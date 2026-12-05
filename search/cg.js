@@ -26,5 +26,33 @@ window.BOE_SEARCH_SHARDS["cg"] = {
       "art-17",
       "Artículo 17. Documentación de las inspecciones."
     ]
+  ],
+  "cgu": [
+    [
+      "BOE-A-2023-3511",
+      "title15",
+      "art-18-11",
+      "Artículo 18. Sistema Mijares-Plana de Castellón."
+    ]
+  ],
+  "cgr": [
+    [
+      "BOE-A-2023-3511",
+      "title15",
+      "art-18-11",
+      "Artículo 18. Sistema Mijares-Plana de Castellón."
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title15",
+      "art-19-11",
+      "Artículo 19. Sistema Palancia-Los Valles."
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title15",
+      "art-24-11",
+      "Artículo 24. Sistema Marina Baja."
+    ]
   ]
 };

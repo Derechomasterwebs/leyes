@@ -3351,6 +3351,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title5",
       "art-82",
       "Artículo 82. Objeto."
+    ],
+    [
+      "BOE-A-2026-18509",
+      "title2",
+      "art-4",
+      "Artículo 4. Principios."
     ]
   ],
   "facultad": [
@@ -5415,6 +5421,36 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title5",
       "art-45",
       "Artículo 45. Preselección o selección de las personas p"
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title9",
+      "art-36",
+      "Artículo 36. La concertación interinstitucional; Conven"
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title11",
+      "art-71",
+      "Artículo 71. Directrices para el fomento de la transpar"
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title15",
+      "art-19-11",
+      "Artículo 19. Sistema Palancia-Los Valles."
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title19",
+      "art-42-2",
+      "Artículo 42. Directrices para el fomento de la transpar"
+    ],
+    [
+      "BOE-A-2026-18509",
+      "title2",
+      "art-4",
+      "Artículo 4. Principios."
     ]
   ],
   "favorables": [
@@ -5849,6 +5885,24 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2026-20270",
+      "title1",
+      "art-5",
+      "Artículo 5. Mesa de Coordinación de Laboratorios de San"
+    ],
+    [
+      "BOE-A-2026-18509",
+      "title3",
+      "art-8",
+      "Artículo 8. Transportes."
+    ],
+    [
+      "BOE-A-1997-1853",
+      "title1",
+      "art-5",
+      "Artículo 5. Procedimiento."
     ]
   ],
   "favorecer": [
@@ -6921,6 +6975,18 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title5",
       "art-30",
       "Artículo 30. Principios básicos de los derechos, facult"
+    ],
+    [
+      "BOE-A-2022-6047",
+      "title8",
+      "art-99",
+      "Artículo 99. Inspección de los centros de formación mar"
+    ],
+    [
+      "BOE-A-1985-26788",
+      "title2",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "facultada": [
@@ -7061,6 +7127,18 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title3",
       "art-10",
       "Artículo 10."
+    ],
+    [
+      "BOE-A-2023-11187",
+      "title3",
+      "art-25",
+      "Artículo 25. Puesta en servicio y ejecución de sondeos "
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title18",
+      "art-34-8",
+      "Artículo 34. Criterios generales para la utilización de"
     ]
   ],
   "facturar": [
@@ -7635,6 +7713,72 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title2",
       "art-31",
       "Artículo 31. Dirección facultativa."
+    ],
+    [
+      "BOE-A-2022-6047",
+      "title2",
+      "art-9",
+      "Artículo 9. Normas comunes sobre obtención de títulos p"
+    ],
+    [
+      "BOE-A-2022-6047",
+      "title3",
+      "art-57",
+      "Artículo 57. Órganos de supervisión y de evaluación."
+    ],
+    [
+      "BOE-A-1966-21116",
+      "title3",
+      "articulo-once-beneficiarios",
+      "Artículo once. Beneficiarios."
+    ],
+    [
+      "BOE-A-2007-22306",
+      "title7",
+      "art-69",
+      "Artículo 69. Situaciones de Incapacidad Temporal."
+    ],
+    [
+      "BOE-A-2007-22306",
+      "title8",
+      "art-82",
+      "Artículo 82. Extinción del derecho a la pensión complem"
+    ],
+    [
+      "BOE-A-1994-28968",
+      "title2",
+      "art-50",
+      "Artículo 50. Régimen Especial de Seguridad Social de lo"
+    ],
+    [
+      "BOE-A-1994-28968",
+      "title2",
+      "art-51",
+      "Artículo 51. Régimen Especial de la Seguridad Social de"
+    ],
+    [
+      "BOE-A-1994-28968",
+      "title2",
+      "art-52",
+      "Artículo 52. Régimen Especial de los Funcionarios de a "
+    ],
+    [
+      "BOE-A-1974-1358",
+      "title1",
+      "art-6",
+      "Artículo 6."
+    ],
+    [
+      "BOE-A-1974-1358",
+      "title1",
+      "art-51",
+      "Artículo 51."
+    ],
+    [
+      "BOE-A-2021-20730",
+      "title4",
+      "art-24",
+      "Artículo 24. Colocación del pasaporte fitosanitario."
     ]
   ],
   "facilitada": [
@@ -8291,6 +8435,72 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title4",
       "art-45",
       "Artículo 45. Efectos transfronterizos."
+    ],
+    [
+      "BOE-A-2026-3810",
+      "title2",
+      "art-4",
+      "Artículo 4. Anticipos a cuenta."
+    ],
+    [
+      "BOE-A-2026-3810",
+      "title3",
+      "art-9",
+      "Artículo 9. Ayuda extraordinaria para compensar la pérd"
+    ],
+    [
+      "BOE-A-2014-4742",
+      "title5",
+      "art-32",
+      "Artículo 32. Análisis de riesgo."
+    ],
+    [
+      "BOE-A-1989-3496",
+      "title2",
+      "art-29",
+      "Art. 29. Información al operador del muelle o terminal."
+    ],
+    [
+      "BOE-A-2013-8565",
+      "title3",
+      "art-14",
+      "Artículo 14. Red de Alerta para la vigilancia de especi"
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title18",
+      "art-27-4",
+      "Artículo 27. Condicionado particular para extracción de"
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title31",
+      "art-37-7",
+      "Artículo 37. Condicionado particular para extracción de"
+    ],
+    [
+      "BOE-A-2026-18509",
+      "title2",
+      "art-5",
+      "Artículo 5. Requisitos generales sobre información y co"
+    ],
+    [
+      "BOE-A-2017-2743",
+      "title2",
+      "art-7",
+      "Artículo 7. Procedimiento para el acceso a los recursos"
+    ],
+    [
+      "BOE-A-2017-2461",
+      "title1",
+      "art-11",
+      "Artículo 11. Información sobre las transacciones comerc"
+    ],
+    [
+      "BOE-A-2015-4605",
+      "title1",
+      "articulo-segundo-modificacion-de-la-ley-de-enjuiciamiento-cr",
+      "Artículo segundo. Modificación de la Ley de Enjuiciamie"
     ]
   ],
   "falta": [
@@ -10295,6 +10505,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title4",
       "art-13",
       "Artículo 13. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-1997-1853",
+      "title2",
+      "art-31",
+      "Artículo 31. Informe de auditoría."
     ]
   ],
   "facultado": [
@@ -12041,6 +12257,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "art-21",
       "Artículo 21. Diversificación del suministro."
+    ],
+    [
+      "BOE-A-2014-4742",
+      "title5",
+      "art-42",
+      "Artículo 42. Fundaciones y asociaciones."
     ]
   ],
   "familiar": [
@@ -14333,6 +14555,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title7",
       "art-76",
       "Artículo 76."
+    ],
+    [
+      "BOE-A-2017-2461",
+      "title1",
+      "art-3",
+      "Artículo 3. Operadores y usuarios de sustancias catalog"
     ]
   ],
   "fases": [
@@ -15229,6 +15457,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title2",
       "art-9",
       "Artículo 9. Adhesión y acreditación de puntos de venta "
+    ],
+    [
+      "BOE-A-2014-4742",
+      "title4",
+      "art-25",
+      "Artículo 25. Examen especial."
     ]
   ],
   "factor": [
@@ -15687,6 +15921,60 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "art-14",
       "Artículo 14. Existencias estratégicas de hidrocarburos "
+    ],
+    [
+      "BOE-A-2014-4742",
+      "title3",
+      "art-20",
+      "Artículo 20. Medidas reforzadas de diligencia debida."
+    ],
+    [
+      "BOE-A-1989-3496",
+      "title4",
+      "art-80",
+      "Art. 80. Definiciones."
+    ],
+    [
+      "BOE-A-2011-3582",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title7",
+      "art-16",
+      "Artículo 16. Registro de Zonas Protegidas y régimen de "
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title16",
+      "art-17-2",
+      "Artículo 17. Registro de Zonas Protegidas y régimen de "
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title18",
+      "art-36-4",
+      "Artículo 36. Costes unitarios del agua a los efectos de"
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title18",
+      "art-62-3",
+      "Artículo 62. Directrices para la recuperación de los co"
+    ],
+    [
+      "BOE-A-1997-1853",
+      "title1",
+      "art-22-bis",
+      "Artículo 22 bis. Presencia de los recursos preventivos."
+    ],
+    [
+      "BOE-A-2008-18702",
+      "title3",
+      "art-62",
+      "Artículo 62. Formación básica en Arquitectura."
     ]
   ],
   "facturas": [
@@ -16627,6 +16915,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title3",
       "art-97",
       "Artículo 97. Requisitos de los edificios, incluidas viv"
+    ],
+    [
+      "BOE-A-1989-8508",
+      "title2",
+      "art-13",
+      "Artículo 13. Hecho imponible."
     ]
   ],
   "fase": [
@@ -18757,6 +19051,168 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title2",
       "art-17",
       "Artículo 17. Objetivos del plan de gestión de residuos "
+    ],
+    [
+      "BOE-A-2013-8565",
+      "title1",
+      "art-2",
+      "Articulo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2013-8565",
+      "title4",
+      "art-15",
+      "Artículo 15. Características de las estrategias de gest"
+    ],
+    [
+      "BOE-A-2011-3582",
+      "title2",
+      "art-6",
+      "Artículo 6. Procedimiento de inclusión, cambio de categ"
+    ],
+    [
+      "BOE-A-2011-3582",
+      "title2",
+      "art-7",
+      "Artículo 7. El comité científico."
+    ],
+    [
+      "BOE-A-2011-3582",
+      "title2",
+      "art-9",
+      "Artículo 9. Evaluación periódica del estado de conserva"
+    ],
+    [
+      "BOE-A-2011-3582",
+      "title3",
+      "art-12",
+      "Artículo 12. Conservación ex situ y propagación de espe"
+    ],
+    [
+      "BOE-A-2011-3582",
+      "title3",
+      "art-13",
+      "Artículo 13. Reintroducción de especies."
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title7",
+      "art-16",
+      "Artículo 16. Registro de Zonas Protegidas y régimen de "
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title9",
+      "art-24",
+      "Artículo 24. Condiciones mínimas para las concesiones d"
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title9",
+      "art-42",
+      "Artículo 42. Limitaciones a los usos en la zona de fluj"
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title9",
+      "art-43",
+      "Artículo 43. Limitaciones a los usos en la zona de fluj"
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title9",
+      "art-47",
+      "Artículo 47. Normas específicas para el diseño de puent"
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title15",
+      "art-16-2",
+      "Artículo 16. Medidas para fomentar un uso eficiente y s"
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title16",
+      "art-17-2",
+      "Artículo 17. Registro de Zonas Protegidas y régimen de "
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title18",
+      "art-30-4",
+      "Artículo 30. Normas generales sobre las autorizaciones "
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title18",
+      "art-39-6",
+      "Artículo 39. Criterios generales de diseño para obras d"
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title18",
+      "art-33-10",
+      "Artículo 33. Mejora de la morfología y calidad ambienta"
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title18",
+      "art-35-8",
+      "Artículo 35. Criterios para la revisión y modificación "
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title22",
+      "art-38-3",
+      "Artículo 38. Medidas relativas a las concesiones para r"
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title22",
+      "art-40-3",
+      "Artículo 40. Medidas relativas a las concesiones para u"
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title22",
+      "art-44-2",
+      "Artículo 44. Medidas y normas a cumplir por las actuaci"
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title31",
+      "art-51-3",
+      "Artículo 51. Medidas relativas a las concesiones de agu"
+    ],
+    [
+      "BOE-A-1974-1358",
+      "title1",
+      "art-7",
+      "Artículo 7."
+    ],
+    [
+      "BOE-A-1974-1358",
+      "title1",
+      "art-30",
+      "Artículo 30."
+    ],
+    [
+      "BOE-A-2018-1869",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2018-1869",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2018-1869",
+      "title1",
+      "art-9",
+      "Artículo 9. Funciones del veterinario oficial, autoriza"
     ]
   ],
   "facilitara": [
@@ -20647,6 +21103,18 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title2",
       "art-29",
       "Artículo 29. Proyecto constructivo de instalaciones de "
+    ],
+    [
+      "BOE-A-2014-4742",
+      "title3",
+      "art-19",
+      "Artículo 19. Supuestos de aplicación de medidas reforza"
+    ],
+    [
+      "BOE-A-2021-18142",
+      "title3",
+      "art-7",
+      "Artículo 7. Competencias profesionales, personales y so"
     ]
   ],
   "fallecimiento": [
@@ -21887,6 +22355,18 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "art-5",
       "Artículo 5. Información."
+    ],
+    [
+      "BOE-A-2007-22306",
+      "title11",
+      "art-106",
+      "Artículo 106. Prestaciones."
+    ],
+    [
+      "BOE-A-2026-18509",
+      "title2",
+      "art-5",
+      "Artículo 5. Requisitos generales sobre información y co"
     ]
   ],
   "facilitado": [
@@ -22243,6 +22723,30 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title3",
       "art-40",
       "Artículo 40. Obligación de informar sobre los titulares"
+    ],
+    [
+      "BOE-A-2022-6047",
+      "title6",
+      "art-89",
+      "Artículo 89. Tripulantes con funciones de asistencia al"
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title16",
+      "art-19-3",
+      "Artículo 19. Perímetros de protección."
+    ],
+    [
+      "BOE-A-2020-9272",
+      "title1",
+      "art-6",
+      "Artículo 6. Obligaciones de lectura de los equipos de c"
+    ],
+    [
+      "BOE-A-2015-4605",
+      "title1",
+      "articulo-segundo-modificacion-de-la-ley-de-enjuiciamiento-cr",
+      "Artículo segundo. Modificación de la Ley de Enjuiciamie"
     ]
   ],
   "familia": [
@@ -24267,6 +24771,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title2",
       "art-31",
       "Artículo 31. Dirección facultativa."
+    ],
+    [
+      "BOE-A-2026-3810",
+      "title3",
+      "art-12",
+      "Artículo 12. Medidas de recuperación de la capacidad pr"
     ]
   ],
   "facultadas": [
@@ -25521,6 +26031,24 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "art-3",
       "Artículo 3."
+    ],
+    [
+      "BOE-A-1989-3496",
+      "title4",
+      "art-65",
+      "Art. 65. Clasificación."
+    ],
+    [
+      "BOE-A-1997-23067",
+      "title5",
+      "art-16",
+      "Artículo 16. Publicidad."
+    ],
+    [
+      "BOE-A-2017-2461",
+      "title1",
+      "art-7",
+      "Artículo 7. Excepciones."
     ]
   ],
   "falsa": [
@@ -25763,6 +26291,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title9",
       "art-234",
       "Artículo 234. Facultades de supervisión e inspección."
+    ],
+    [
+      "BOE-A-2017-2461",
+      "title1",
+      "art-3",
+      "Artículo 3. Operadores y usuarios de sustancias catalog"
     ]
   ],
   "falseados": [
@@ -26193,6 +26727,18 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title5",
       "art-83",
       "Artículo 83."
+    ],
+    [
+      "BOE-A-1997-23067",
+      "title7",
+      "art-18",
+      "Artículo 18. Autorización de actividades."
+    ],
+    [
+      "BOE-A-2007-22306",
+      "title13",
+      "art-126",
+      "Artículo 126. Infracciones de los asegurados y benefici"
     ]
   ],
   "favorecida": [
@@ -26593,6 +27139,42 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title9",
       "art-149",
       "Artículo 149"
+    ],
+    [
+      "BOE-A-2007-22306",
+      "title6",
+      "art-50",
+      "Artículo 50. Objeto."
+    ],
+    [
+      "BOE-A-2007-22306",
+      "title6",
+      "art-56",
+      "Artículo 56. Extensión de la asistencia sanitaria."
+    ],
+    [
+      "BOE-A-2007-22306",
+      "title6",
+      "art-63",
+      "Artículo 63. Prestación farmacéutica."
+    ],
+    [
+      "BOE-A-2007-22306",
+      "title6",
+      "art-65",
+      "Artículo 65. Accidente en acto de servicio."
+    ],
+    [
+      "BOE-A-2008-18702",
+      "title3",
+      "art-18",
+      "Artículo 18. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2008-18702",
+      "title3",
+      "art-32",
+      "Artículo 32. Derechos adquiridos en la República Democr"
     ]
   ],
   "farmaceutica": [
@@ -26889,6 +27471,54 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title2",
       "art-11",
       "Artículo 11."
+    ],
+    [
+      "BOE-A-2007-22306",
+      "title3",
+      "art-10",
+      "Artículo 10. Naturaleza y Régimen Jurídico."
+    ],
+    [
+      "BOE-A-2007-22306",
+      "title6",
+      "art-56",
+      "Artículo 56. Extensión de la asistencia sanitaria."
+    ],
+    [
+      "BOE-A-2007-22306",
+      "title6",
+      "art-63",
+      "Artículo 63. Prestación farmacéutica."
+    ],
+    [
+      "BOE-A-2007-22306",
+      "title6",
+      "art-65",
+      "Artículo 65. Accidente en acto de servicio."
+    ],
+    [
+      "BOE-A-2007-22306",
+      "title12",
+      "art-109",
+      "Artículo 109. Régimen jurídico."
+    ],
+    [
+      "BOE-A-2007-22306",
+      "title12",
+      "art-119",
+      "Artículo 119. Contratación."
+    ],
+    [
+      "BOE-A-2008-18702",
+      "title3",
+      "art-60",
+      "Artículo 60. Formación básica en Farmacia."
+    ],
+    [
+      "BOE-A-2008-18702",
+      "title3",
+      "art-61",
+      "Artículo 61. Ejercicio de las actividades profesionales"
     ]
   ],
   "facilitandoles": [
@@ -27343,6 +27973,60 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title3",
       "art-41",
       "Artículo 41. Generalidades."
+    ],
+    [
+      "BOE-A-2022-6047",
+      "title6",
+      "art-80",
+      "Artículo 80. Obligaciones del naviero y del capitán."
+    ],
+    [
+      "BOE-A-1989-3496",
+      "title2",
+      "art-3",
+      "Art. 3. Definiciones."
+    ],
+    [
+      "BOE-A-1989-3496",
+      "title2",
+      "art-26",
+      "Art. 26. Obligaciones del Capitán."
+    ],
+    [
+      "BOE-A-1989-3496",
+      "title3",
+      "art-38",
+      "Art. 38. Identificación de mercancías peligrosas, marca"
+    ],
+    [
+      "BOE-A-1997-23067",
+      "title3",
+      "art-6",
+      "Artículo 6. Documentación técnica."
+    ],
+    [
+      "BOE-A-1997-23067",
+      "title5",
+      "art-15",
+      "Artículo 15. Etiquetado."
+    ],
+    [
+      "BOE-A-1997-23067",
+      "title6",
+      "art-17",
+      "Artículo 17. Confidencialidad de ingredientes."
+    ],
+    [
+      "BOE-A-1974-1358",
+      "title1",
+      "art-52",
+      "Artículo 52."
+    ],
+    [
+      "BOE-A-2017-2461",
+      "title1",
+      "art-7",
+      "Artículo 7. Excepciones."
     ]
   ],
   "facilite": [
@@ -28089,6 +28773,108 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title2",
       "art-37",
       "Artículo 37. Política de prevención de accidentes grave"
+    ],
+    [
+      "BOE-A-2014-4742",
+      "title3",
+      "art-22",
+      "Artículo 22. Países, territorios o jurisdicciones de ri"
+    ],
+    [
+      "BOE-A-2021-18142",
+      "title3",
+      "art-7",
+      "Artículo 7. Competencias profesionales, personales y so"
+    ],
+    [
+      "BOE-A-2020-343",
+      "title3",
+      "art-7",
+      "Artículo 7. Competencias profesionales, personales y so"
+    ],
+    [
+      "BOE-A-2020-343",
+      "title3",
+      "art-10",
+      "Artículo 10. Competencias profesionales, personales y s"
+    ],
+    [
+      "BOE-A-2012-7707",
+      "title3",
+      "art-7",
+      "Artículo 7. Competencias profesionales, personales y so"
+    ],
+    [
+      "BOE-A-2011-10780",
+      "title3",
+      "art-7",
+      "Artículo 7. Competencias profesionales, personales y so"
+    ],
+    [
+      "BOE-A-2010-13565",
+      "title3",
+      "art-7",
+      "Artículo 7. Competencias profesionales, personales y so"
+    ],
+    [
+      "BOE-A-2010-13565",
+      "title3",
+      "art-10",
+      "Artículo 10. Competencias profesionales, personales y s"
+    ],
+    [
+      "BOE-A-2011-3582",
+      "title2",
+      "art-7",
+      "Artículo 7. El comité científico."
+    ],
+    [
+      "BOE-A-2024-22929",
+      "title3",
+      "art-7",
+      "Artículo 7. Funciones."
+    ],
+    [
+      "BOE-A-2024-22929",
+      "title4",
+      "art-18-bis",
+      "Artículo 18 bis. La Dirección de Tecnologías Disruptiva"
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title16",
+      "art-19-10",
+      "Artículo 19. Registro de zonas protegidas."
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title18",
+      "art-32-4",
+      "Artículo 32. Medidas relativas a las captaciones de mas"
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title22",
+      "art-32-3",
+      "Artículo 32. Normas específicas para el otorgamiento de"
+    ],
+    [
+      "BOE-A-2026-18509",
+      "title3",
+      "art-10",
+      "Artículo 10. Relaciones con las Administraciones Públic"
+    ],
+    [
+      "BOE-A-2021-20730",
+      "title4",
+      "art-22",
+      "Artículo 22. Requisitos y obligaciones de los operadore"
+    ],
+    [
+      "BOE-A-2020-9272",
+      "title1",
+      "art-6",
+      "Artículo 6. Obligaciones de lectura de los equipos de c"
     ]
   ],
   "faculten": [
@@ -28121,6 +28907,18 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title8",
       "art-41-bis",
       "Artículo 41 bis. Solicitud de no divulgación de determi"
+    ],
+    [
+      "BOE-A-2022-6047",
+      "title4",
+      "art-67",
+      "Artículo 67. Condiciones para el reconocimiento de los "
+    ],
+    [
+      "BOE-A-1994-28968",
+      "title1",
+      "art-4",
+      "Artículo 4. Integración de los Impuestos sobre Sociedad"
     ]
   ],
   "facil": [
@@ -28405,6 +29203,144 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title3",
       "art-25",
       "Artículo 25."
+    ],
+    [
+      "BOE-A-1989-3496",
+      "title2",
+      "art-16",
+      "Art. 16. Admisión de contenedores."
+    ],
+    [
+      "BOE-A-1989-3496",
+      "title2",
+      "art-21",
+      "Art. 21. Instalaciones que deben contener."
+    ],
+    [
+      "BOE-A-1989-3496",
+      "title2",
+      "art-26",
+      "Art. 26. Obligaciones del Capitán."
+    ],
+    [
+      "BOE-A-1989-3496",
+      "title4",
+      "art-101",
+      "Art. 101. Manipulación."
+    ],
+    [
+      "BOE-A-1997-23067",
+      "title5",
+      "art-15",
+      "Artículo 15. Etiquetado."
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title11",
+      "art-71",
+      "Artículo 71. Directrices para el fomento de la transpar"
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title19",
+      "art-42-2",
+      "Artículo 42. Directrices para el fomento de la transpar"
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title22",
+      "art-40-3",
+      "Artículo 40. Medidas relativas a las concesiones para u"
+    ],
+    [
+      "BOE-A-1981-12421",
+      "title4",
+      "art-11",
+      "Artículo 11. Requisitos higiénico-sanitarios."
+    ],
+    [
+      "BOE-A-2026-18509",
+      "title2",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2026-18509",
+      "title2",
+      "art-4",
+      "Artículo 4. Principios."
+    ],
+    [
+      "BOE-A-2026-18509",
+      "title2",
+      "art-5",
+      "Artículo 5. Requisitos generales sobre información y co"
+    ],
+    [
+      "BOE-A-2026-18509",
+      "title3",
+      "art-7",
+      "Artículo 7. Espacios públicos urbanizados, infraestruct"
+    ],
+    [
+      "BOE-A-2026-18509",
+      "title3",
+      "art-8",
+      "Artículo 8. Transportes."
+    ],
+    [
+      "BOE-A-2026-18509",
+      "title3",
+      "art-9",
+      "Artículo 9. Bienes y servicios a disposición del públic"
+    ],
+    [
+      "BOE-A-2026-18509",
+      "title3",
+      "art-10",
+      "Artículo 10. Relaciones con las Administraciones Públic"
+    ],
+    [
+      "BOE-A-2026-18509",
+      "title3",
+      "art-12",
+      "Artículo 12. Participación en la vida pública y proceso"
+    ],
+    [
+      "BOE-A-2026-18509",
+      "title3",
+      "art-13",
+      "Artículo 13. Patrimonio cultural y patrimonio histórico"
+    ],
+    [
+      "BOE-A-2026-18509",
+      "title3",
+      "art-14",
+      "Artículo 14. Empleo."
+    ],
+    [
+      "BOE-A-2018-1869",
+      "title1",
+      "art-4",
+      "Artículo 4. Requisitos específicos para la autorización"
+    ],
+    [
+      "BOE-A-2018-1869",
+      "title1",
+      "art-5",
+      "Artículo 5. Transporte y eliminación del material de ri"
+    ],
+    [
+      "BOE-A-1997-1853",
+      "title1",
+      "art-2",
+      "Artículo 2. Plan de prevención de riesgos laborales."
+    ],
+    [
+      "BOE-A-2017-2461",
+      "title1",
+      "art-7",
+      "Artículo 7. Excepciones."
     ]
   ],
   "faculta": [
@@ -28731,6 +29667,66 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "art-20",
       "Artículo 20. Criterios para determinar el contenido de "
+    ],
+    [
+      "BOE-A-2023-11187",
+      "title2",
+      "art-4",
+      "Artículo 4. Ayudas directas a sectores ganaderos."
+    ],
+    [
+      "BOE-A-2023-11187",
+      "title2",
+      "art-5",
+      "Artículo 5. Ayudas directas al sector apícola."
+    ],
+    [
+      "BOE-A-2023-11187",
+      "title2",
+      "art-6",
+      "Artículo 6. Ayudas directas a sectores agrícolas."
+    ],
+    [
+      "BOE-A-2023-11187",
+      "title2",
+      "art-8",
+      "Artículo 8. Ampliación de la línea de financiación esta"
+    ],
+    [
+      "BOE-A-2023-11187",
+      "title2",
+      "art-9",
+      "Artículo 9. Actuaciones en relación con la financiación"
+    ],
+    [
+      "BOE-A-2026-3810",
+      "title3",
+      "art-8",
+      "Artículo 8. Ámbito de aplicación y régimen jurídico."
+    ],
+    [
+      "BOE-A-2026-3810",
+      "title3",
+      "art-17",
+      "Artículo 17. Ayuda extraordinaria para compensar la pér"
+    ],
+    [
+      "BOE-A-2022-6047",
+      "title1",
+      "art-6",
+      "Artículo 6. Definiciones relativas a los documentos y a"
+    ],
+    [
+      "BOE-A-2007-22306",
+      "title6",
+      "art-66",
+      "Artículo 66. Asistencia sanitaria fuera del territorio "
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title15",
+      "art-12-10",
+      "Artículo 12. Prioridad y compatibilidad entre diferente"
     ]
   ],
   "facultativamente": [
@@ -29031,6 +30027,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title16",
       "art-61",
       "Artículo 61. Principios generales."
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title9",
+      "art-64",
+      "Artículo 64. Principios orientadores y medidas de fomen"
     ]
   ],
   "fabricas": [
@@ -30967,6 +31969,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title2",
       "art-6",
       "Artículo 6. Condiciones para el reconocimiento como ent"
+    ],
+    [
+      "BOE-A-1981-12421",
+      "title2",
+      "art-1",
+      "Artículo 1."
     ]
   ],
   "fabricante": [
@@ -31365,6 +32373,48 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title2",
       "art-9",
       "Artículo 9. Adhesión y acreditación de puntos de venta "
+    ],
+    [
+      "BOE-A-1997-23067",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-1997-23067",
+      "title2",
+      "art-4",
+      "Artículo 4. Condiciones generales."
+    ],
+    [
+      "BOE-A-1997-23067",
+      "title3",
+      "art-6",
+      "Artículo 6. Documentación técnica."
+    ],
+    [
+      "BOE-A-1997-23067",
+      "title3",
+      "art-9",
+      "Artículo 9. Declaraciones especiales."
+    ],
+    [
+      "BOE-A-1997-23067",
+      "title5",
+      "art-15",
+      "Artículo 15. Etiquetado."
+    ],
+    [
+      "BOE-A-1997-23067",
+      "title5",
+      "art-16",
+      "Artículo 16. Publicidad."
+    ],
+    [
+      "BOE-A-1994-28968",
+      "title1",
+      "art-26",
+      "Artículo 26. Tasa exigible a la notificación de sustanc"
     ]
   ],
   "facilita": [
@@ -31475,6 +32525,24 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title3",
       "art-10",
       "Artículo 10. Contenido máximo de azufre de los combusti"
+    ],
+    [
+      "BOE-A-2007-22306",
+      "title6",
+      "art-64",
+      "Artículo 64. Sanidad Militar."
+    ],
+    [
+      "BOE-A-2026-18509",
+      "title2",
+      "art-4",
+      "Artículo 4. Principios."
+    ],
+    [
+      "BOE-A-2015-4605",
+      "title1",
+      "articulo-segundo-modificacion-de-la-ley-de-enjuiciamiento-cr",
+      "Artículo segundo. Modificación de la Ley de Enjuiciamie"
     ]
   ],
   "facilitadas": [
@@ -31591,6 +32659,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title6",
       "art-41",
       "Artículo 41. Obligaciones de los fabricantes, importado"
+    ],
+    [
+      "BOE-A-1994-28968",
+      "title1",
+      "art-25",
+      "Artículo 25. Tasas exigibles por los servicios y activi"
     ]
   ],
   "favorecera": [
@@ -31861,6 +32935,24 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title10",
       "art-51",
       "Artículo 51. Graduación de las infracciones."
+    ],
+    [
+      "BOE-A-1997-23067",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-1997-23067",
+      "title3",
+      "art-6",
+      "Artículo 6. Documentación técnica."
+    ],
+    [
+      "BOE-A-1981-12421",
+      "title4",
+      "art-12",
+      "Artículo 12. Condiciones generales de los materiales."
     ]
   ],
   "facturacion": [
@@ -33185,6 +34277,54 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title3",
       "art-19",
       "Artículo 19. Importación de cisternas, vehículos baterí"
+    ],
+    [
+      "BOE-A-1994-28968",
+      "title1",
+      "art-18",
+      "Artículo 18. Devoluciones en los Impuestos especiales s"
+    ],
+    [
+      "BOE-A-1994-28968",
+      "title1",
+      "art-19",
+      "Artículo 19. Exenciones, devoluciones y tipos reducidos"
+    ],
+    [
+      "BOE-A-1994-28968",
+      "title4",
+      "art-81",
+      "Artículo 81. Fábrica Nacional de Moneda y Timbre."
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title9",
+      "art-42",
+      "Artículo 42. Limitaciones a los usos en la zona de fluj"
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title18",
+      "art-30-4",
+      "Artículo 30. Normas generales sobre las autorizaciones "
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title18",
+      "art-37-4",
+      "Artículo 37. Identificación de presas y canales con pos"
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title22",
+      "art-44-2",
+      "Artículo 44. Medidas y normas a cumplir por las actuaci"
+    ],
+    [
+      "BOE-A-1974-1358",
+      "title1",
+      "art-54",
+      "Artículo 54."
     ]
   ],
   "fachadas": [
@@ -33323,6 +34463,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title3",
       "art-41",
       "Artículo 41. Obligación de informar acerca del libramie"
+    ],
+    [
+      "BOE-A-1989-3496",
+      "title4",
+      "art-90",
+      "Art. 90. Manipulación."
     ]
   ],
   "falte": [
@@ -33725,6 +34871,30 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title2",
       "art-9",
       "Artículo 9. Adhesión y acreditación de puntos de venta "
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title9",
+      "art-47",
+      "Artículo 47. Normas específicas para el diseño de puent"
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title15",
+      "art-12-3",
+      "Artículo 12. Orden de preferencia entre diferentes usos"
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title15",
+      "art-11-6",
+      "Artículo 11. Orden de preferencia entre diferentes usos"
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title15",
+      "art-13-6",
+      "Artículo 13. Dotaciones."
     ]
   ],
   "farmacia": [
@@ -34003,6 +35173,72 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title2",
       "art-6",
       "Artículo 6. Condiciones para la integración."
+    ],
+    [
+      "BOE-A-1997-23067",
+      "title3",
+      "art-6",
+      "Artículo 6. Documentación técnica."
+    ],
+    [
+      "BOE-A-1997-23067",
+      "title3",
+      "art-7",
+      "Artículo 7. Registro de responsables de puesta en el me"
+    ],
+    [
+      "BOE-A-1997-23067",
+      "title3",
+      "art-9",
+      "Artículo 9. Declaraciones especiales."
+    ],
+    [
+      "BOE-A-1997-23067",
+      "title3",
+      "art-10",
+      "Artículo 10. Registro."
+    ],
+    [
+      "BOE-A-1997-23067",
+      "title4",
+      "art-11",
+      "Artículo 11. Facultad de actuación."
+    ],
+    [
+      "BOE-A-1997-23067",
+      "title4",
+      "art-14",
+      "Artículo 14. Cooperación con las autoridades de los Est"
+    ],
+    [
+      "BOE-A-1997-23067",
+      "title5",
+      "art-15",
+      "Artículo 15. Etiquetado."
+    ],
+    [
+      "BOE-A-1997-23067",
+      "title6",
+      "art-17",
+      "Artículo 17. Confidencialidad de ingredientes."
+    ],
+    [
+      "BOE-A-2007-22306",
+      "title6",
+      "art-63",
+      "Artículo 63. Prestación farmacéutica."
+    ],
+    [
+      "BOE-A-2008-18702",
+      "title3",
+      "art-60",
+      "Artículo 60. Formación básica en Farmacia."
+    ],
+    [
+      "BOE-A-2008-18702",
+      "title3",
+      "art-61",
+      "Artículo 61. Ejercicio de las actividades profesionales"
     ]
   ],
   "falsificados": [
@@ -34145,6 +35381,24 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title5",
       "art-43",
       "Artículo 43. Requisitos de las obras y servicios."
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title9",
+      "art-33-5",
+      "Artículo 33. Vertidos de aguas residuales."
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title9",
+      "art-34-5",
+      "Artículo 34. Desbordamientos de las redes de saneamient"
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title43",
+      "art-50-6",
+      "Artículo 50. Restitución territorial."
     ]
   ],
   "falsificacion": [
@@ -34553,6 +35807,48 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title6",
       "art-58",
       "Artículo 58. Competencias en el orden penal."
+    ],
+    [
+      "BOE-A-1989-3496",
+      "title4",
+      "art-56",
+      "Art. 56. Gases comprimidos."
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title9",
+      "art-52",
+      "Artículo 52. Sistemas generales de saneamiento urbano."
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title15",
+      "art-20-11",
+      "Artículo 20. Sistema Turia."
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title15",
+      "art-21-11",
+      "Artículo 21. Sistema Júcar."
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title18",
+      "art-24-2",
+      "Artículo 24. Sistemas generales de saneamiento urbano."
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title22",
+      "art-25-3",
+      "Artículo 25. Vertidos procedentes de zonas urbanas."
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title25",
+      "art-11-5",
+      "Artículo 11. Normas complementarias para el mantenimien"
     ]
   ],
   "fallecieren": [
@@ -34907,6 +36203,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title9",
       "art-304",
       "Artículo 304. Infracciones por incumplimiento de las ob"
+    ],
+    [
+      "BOE-A-1997-23067",
+      "title5",
+      "art-16",
+      "Artículo 16. Publicidad."
     ]
   ],
   "farmaceuticas": [
@@ -34969,6 +36271,24 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title6",
       "articulo-ciento",
       "Artículo ciento"
+    ],
+    [
+      "BOE-A-1997-23067",
+      "title5",
+      "art-16",
+      "Artículo 16. Publicidad."
+    ],
+    [
+      "BOE-A-2007-22306",
+      "title3",
+      "art-18",
+      "Artículo 18. El Secretario General Gerente del ISFAS."
+    ],
+    [
+      "BOE-A-2007-22306",
+      "title6",
+      "art-50",
+      "Artículo 50. Objeto."
     ]
   ],
   "faltando": [
@@ -35155,6 +36475,78 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title2",
       "art-38",
       "Artículo 38. Sistema de gestión de la seguridad."
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title8",
+      "art-18",
+      "Artículo 18. Condiciones para admitir el deterioro temp"
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title8",
+      "art-19-5",
+      "Artículo 19. Condiciones para admitir el deterioro temp"
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title8",
+      "art-17-12",
+      "Artículo 17. Condiciones para admitir el deterioro temp"
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title17",
+      "art-19-2",
+      "Artículo 19. Condiciones para admitir el deterioro temp"
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title17",
+      "art-22-4",
+      "Artículo 22. Condiciones para admitir el deterioro temp"
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title17",
+      "art-29-10",
+      "Artículo 29. Condiciones para admitir el deterioro temp"
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title17",
+      "art-37-9",
+      "Artículo 37. Condiciones para admitir el deterioro temp"
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title25",
+      "art-11-5",
+      "Artículo 11. Normas complementarias para el mantenimien"
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title30",
+      "art-19-6",
+      "Artículo 19. Condiciones para admitir el deterioro temp"
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title30",
+      "art-29-7",
+      "Artículo 29. Condiciones para admitir el deterioro temp"
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title30",
+      "art-17-8",
+      "Artículo 17. Condiciones para admitir el deterioro temp"
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title30",
+      "art-17-9",
+      "Artículo 17. Condiciones para admitir el deterioro temp"
     ]
   ],
   "facilitados": [
@@ -35499,6 +36891,36 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title2",
       "art-1",
       "Art. 1.º"
+    ],
+    [
+      "BOE-A-2026-3810",
+      "title3",
+      "art-10",
+      "Artículo 10. Ayuda para compensar el daño no indemnizad"
+    ],
+    [
+      "BOE-A-1997-23067",
+      "title3",
+      "art-7",
+      "Artículo 7. Registro de responsables de puesta en el me"
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title18",
+      "art-38-6",
+      "Artículo 38. Inundaciones y zonas inundables."
+    ],
+    [
+      "BOE-A-1974-1358",
+      "title1",
+      "art-9",
+      "Artículo 9."
+    ],
+    [
+      "BOE-A-2017-2461",
+      "title1",
+      "art-3",
+      "Artículo 3. Operadores y usuarios de sustancias catalog"
     ]
   ],
   "fallado": [
@@ -35787,6 +37209,30 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title6",
       "art-114",
       "Artículo 114. Tasaciones periciales e informes técnicos"
+    ],
+    [
+      "BOE-A-1966-21116",
+      "title3",
+      "articulo-once-beneficiarios",
+      "Artículo once. Beneficiarios."
+    ],
+    [
+      "BOE-A-2007-22306",
+      "title6",
+      "art-61",
+      "Artículo 61. Modalidades de la prestación de asistencia"
+    ],
+    [
+      "BOE-A-2007-22306",
+      "title6",
+      "art-63",
+      "Artículo 63. Prestación farmacéutica."
+    ],
+    [
+      "BOE-A-1994-28968",
+      "title3",
+      "art-55",
+      "Artículo 55. Secretarios de la Administración de Justic"
     ]
   ],
   "faltaren": [
@@ -35899,6 +37345,48 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title6",
       "art-28",
       "Art. 28."
+    ],
+    [
+      "BOE-A-2011-15039",
+      "title1",
+      "art-4",
+      "Artículo 4. Titulares de los derechos y prestaciones."
+    ],
+    [
+      "BOE-A-2011-15039",
+      "title4",
+      "art-33",
+      "Artículo 33. Derechos laborales."
+    ],
+    [
+      "BOE-A-2011-15039",
+      "title4",
+      "art-34",
+      "Artículo 34. De las políticas activas de empleo."
+    ],
+    [
+      "BOE-A-2011-15039",
+      "title6",
+      "art-52",
+      "Artículo 52. Condecoraciones."
+    ],
+    [
+      "BOE-A-1974-1358",
+      "title1",
+      "art-9",
+      "Artículo 9."
+    ],
+    [
+      "BOE-A-1974-1358",
+      "title1",
+      "art-11",
+      "Artículo 11."
+    ],
+    [
+      "BOE-A-1974-1358",
+      "title1",
+      "art-24",
+      "Artículo 24."
     ]
   ],
   "falsedades": [
@@ -35985,6 +37473,18 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title2",
       "articulo-ciento-cuarenta-y-uno-delito-por-infraccion-de-los-",
       "Artículo ciento cuarenta y uno. Delito por infracción d"
+    ],
+    [
+      "BOE-A-2014-4742",
+      "title5",
+      "art-40",
+      "Artículo 40. Altos estándares éticos en la contratación"
+    ],
+    [
+      "BOE-A-2014-4742",
+      "title5",
+      "art-42",
+      "Artículo 42. Fundaciones y asociaciones."
     ]
   ],
   "facultara": [
@@ -36109,6 +37609,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "art-4",
       "Artículo 4. Carreteras y Red de Carreteras del Estado."
+    ],
+    [
+      "BOE-A-2026-18509",
+      "title2",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "favorecen": [
@@ -36205,6 +37711,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title5",
       "art-49",
       "Artículo 49. Infracciones en relación con la coordinaci"
+    ],
+    [
+      "BOE-A-2026-18509",
+      "title3",
+      "art-11",
+      "Artículo 11. Administración de Justicia."
     ]
   ],
   "facticos": [
@@ -36557,6 +38069,24 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title4",
       "art-107",
       "Artículo 107. Actuaciones con sucesores."
+    ],
+    [
+      "BOE-A-2011-15039",
+      "title1",
+      "art-4",
+      "Artículo 4. Titulares de los derechos y prestaciones."
+    ],
+    [
+      "BOE-A-2011-15039",
+      "title2",
+      "art-12",
+      "Artículo 12. Gastos de sepelio e inhumación."
+    ],
+    [
+      "BOE-A-1974-1358",
+      "title1",
+      "art-8",
+      "Artículo 8."
     ]
   ],
   "fair": [
@@ -36591,6 +38121,30 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title6",
       "art-7",
       "Artículo 7. Condiciones generales de las industrias."
+    ],
+    [
+      "BOE-A-1989-3496",
+      "title2",
+      "art-30",
+      "Art. 30. Obligaciones del operador del muelle."
+    ],
+    [
+      "BOE-A-1981-12421",
+      "title4",
+      "art-11",
+      "Artículo 11. Requisitos higiénico-sanitarios."
+    ],
+    [
+      "BOE-A-2026-18509",
+      "title3",
+      "art-8",
+      "Artículo 8. Transportes."
+    ],
+    [
+      "BOE-A-1974-1358",
+      "title1",
+      "art-27",
+      "Artículo 27."
     ]
   ],
   "fajas": [
@@ -36619,6 +38173,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title6",
       "articulo-ciento-tres",
       "Artículo ciento tres"
+    ],
+    [
+      "BOE-A-2008-18702",
+      "title3",
+      "art-61",
+      "Artículo 61. Ejercicio de las actividades profesionales"
     ]
   ],
   "fallecimientos": [
@@ -36695,6 +38255,30 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title7",
       "art-55",
       "Artículo 55."
+    ],
+    [
+      "BOE-A-2026-3810",
+      "title2",
+      "art-3",
+      "Artículo 3. Ayudas destinadas a paliar daños personales"
+    ],
+    [
+      "BOE-A-2011-15039",
+      "title1",
+      "art-4",
+      "Artículo 4. Titulares de los derechos y prestaciones."
+    ],
+    [
+      "BOE-A-2011-15039",
+      "title3",
+      "art-17",
+      "Artículo 17. Resarcimiento por fallecimiento."
+    ],
+    [
+      "BOE-A-2011-15039",
+      "title3",
+      "art-20",
+      "Artículo 20. Abono por el Estado de la responsabilidad "
     ]
   ],
   "fallecido": [
@@ -37003,6 +38587,84 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title7",
       "art-67",
       "Artículo 67."
+    ],
+    [
+      "BOE-A-2026-3810",
+      "title2",
+      "art-3",
+      "Artículo 3. Ayudas destinadas a paliar daños personales"
+    ],
+    [
+      "BOE-A-2011-15039",
+      "title1",
+      "art-4",
+      "Artículo 4. Titulares de los derechos y prestaciones."
+    ],
+    [
+      "BOE-A-2011-15039",
+      "title3",
+      "art-14",
+      "Artículo 14. Delimitación de los derechos y prestacione"
+    ],
+    [
+      "BOE-A-2011-15039",
+      "title3",
+      "art-28",
+      "Artículo 28. Procedimiento para la indemnización por da"
+    ],
+    [
+      "BOE-A-2011-15039",
+      "title4",
+      "art-38",
+      "Artículo 38. Exención de tasas académicas."
+    ],
+    [
+      "BOE-A-2011-15039",
+      "title4",
+      "art-39",
+      "Artículo 39. Concesión de ayudas al estudio."
+    ],
+    [
+      "BOE-A-2011-15039",
+      "title6",
+      "art-52",
+      "Artículo 52. Condecoraciones."
+    ],
+    [
+      "BOE-A-1966-21116",
+      "title5",
+      "articulo-treinta-cuantia-de-la-prestacion",
+      "Artículo treinta. Cuantía de la prestación."
+    ],
+    [
+      "BOE-A-1966-21116",
+      "title5",
+      "articulo-treinta-y-ocho-incremento-de-las-pensiones-de-orfan",
+      "Artículo treinta y ocho. Incremento de las pensiones de"
+    ],
+    [
+      "BOE-A-2007-22306",
+      "title2",
+      "art-7",
+      "Artículo 7. Viudos y huérfanos."
+    ],
+    [
+      "BOE-A-2007-22306",
+      "title6",
+      "art-53",
+      "Artículo 53. Asistencia sanitaria de viudos y huérfanos"
+    ],
+    [
+      "BOE-A-2007-22306",
+      "title10",
+      "art-98",
+      "Artículo 98. Beneficiarios."
+    ],
+    [
+      "BOE-A-1974-1358",
+      "title1",
+      "art-38",
+      "Artículo 38."
     ]
   ],
   "fabriles": [
@@ -37099,6 +38761,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title2",
       "art-4",
       "Artículo 4. Criterios de sostenibilidad aplicables a la"
+    ],
+    [
+      "BOE-A-2017-2461",
+      "title1",
+      "art-6",
+      "Artículo 6. Operaciones con sustancias no catalogadas"
     ]
   ],
   "fabricarse": [
@@ -37277,6 +38945,36 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title2",
       "art-4",
       "Artículo 4. Beneficiarios."
+    ],
+    [
+      "BOE-A-2014-4742",
+      "title3",
+      "art-18",
+      "Artículo 18. Compraventa minorista."
+    ],
+    [
+      "BOE-A-1997-23067",
+      "title3",
+      "art-7",
+      "Artículo 7. Registro de responsables de puesta en el me"
+    ],
+    [
+      "BOE-A-1997-23067",
+      "title5",
+      "art-15",
+      "Artículo 15. Etiquetado."
+    ],
+    [
+      "BOE-A-1997-23067",
+      "title7",
+      "art-18",
+      "Artículo 18. Autorización de actividades."
+    ],
+    [
+      "BOE-A-2026-18509",
+      "title2",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "fabricadas": [
@@ -37539,6 +39237,18 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title2",
       "art-10",
       "Artículo 10. Formalización y presentación de solicitude"
+    ],
+    [
+      "BOE-A-1966-21116",
+      "title5",
+      "articulo-treinta-y-ocho-incremento-de-las-pensiones-de-orfan",
+      "Artículo treinta y ocho. Incremento de las pensiones de"
+    ],
+    [
+      "BOE-A-2007-22306",
+      "title10",
+      "art-98",
+      "Artículo 98. Beneficiarios."
     ]
   ],
   "fallarse": [
@@ -38061,6 +39771,18 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "art-1",
       "Artículo 1. Limitación de la variación del valor del co"
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title33",
+      "art-11-8",
+      "Artículo 11. Dotaciones y demanda de abastecimiento."
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title33",
+      "art-11-9",
+      "Artículo 11. Dotaciones y demanda de abastecimiento."
     ]
   ],
   "faltan": [
@@ -38183,6 +39905,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title4",
       "art-33",
       "Artículo 33. El Departamento de Medicamentos de Uso Hum"
+    ],
+    [
+      "BOE-A-1997-23067",
+      "title6",
+      "art-17",
+      "Artículo 17. Confidencialidad de ingredientes."
     ]
   ],
   "factible": [
@@ -38269,6 +39997,24 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title2",
       "art-11",
       "Artículo 11. Estudios de carreteras."
+    ],
+    [
+      "BOE-A-2022-6047",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title4",
+      "art-9-5",
+      "Artículo 9. Orden de preferencia entre diferentes usos "
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title9",
+      "art-63",
+      "Artículo 63. Reutilización de aguas residuales."
     ]
   ],
   "fabrique": [
@@ -38289,6 +40035,18 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title3",
       "art-10",
       "Artículo 10. Cisternas, vehículos batería y CGEM, vehíc"
+    ],
+    [
+      "BOE-A-1997-23067",
+      "title3",
+      "art-7",
+      "Artículo 7. Registro de responsables de puesta en el me"
+    ],
+    [
+      "BOE-A-1997-23067",
+      "title7",
+      "art-18",
+      "Artículo 18. Autorización de actividades."
     ]
   ],
   "farmaceutico": [
@@ -38453,6 +40211,48 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title8",
       "articulo-ciento-dieciseis-transparencia-y-sostenibilidad-del",
       "Artículo ciento dieciséis. Transparencia y sostenibilid"
+    ],
+    [
+      "BOE-A-2008-18702",
+      "title3",
+      "art-30",
+      "Artículo 30. Reconocimiento automático de cualificacion"
+    ],
+    [
+      "BOE-A-2008-18702",
+      "title3",
+      "art-31",
+      "Artículo 31. Derechos adquiridos. Disposiciones general"
+    ],
+    [
+      "BOE-A-2008-18702",
+      "title3",
+      "art-33",
+      "Artículo 33. Derechos adquiridos en Checoslovaquia, Rep"
+    ],
+    [
+      "BOE-A-2008-18702",
+      "title3",
+      "art-34",
+      "Artículo 34. Derechos adquiridos en la Unión Soviética,"
+    ],
+    [
+      "BOE-A-2008-18702",
+      "title3",
+      "art-35",
+      "Artículo 35. Derechos adquiridos en la antigua Yugoslav"
+    ],
+    [
+      "BOE-A-2008-18702",
+      "title3",
+      "art-60",
+      "Artículo 60. Formación básica en Farmacia."
+    ],
+    [
+      "BOE-A-2008-18702",
+      "title3",
+      "art-61",
+      "Artículo 61. Ejercicio de las actividades profesionales"
     ]
   ],
   "farmacologia": [
@@ -38481,6 +40281,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title3",
       "art-62",
       "Artículo 62. Excepciones a las condiciones de la formac"
+    ],
+    [
+      "BOE-A-2008-18702",
+      "title3",
+      "art-63",
+      "Artículo 63. Excepciones a las condiciones de la formac"
     ]
   ],
   "fachhochschule": [
@@ -38745,6 +40551,18 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title4",
       "art-25",
       "Artículo 25. El Comité de Disponibilidad de Medicamento"
+    ],
+    [
+      "BOE-A-2026-20270",
+      "title1",
+      "art-2",
+      "Artículo 2. Designación de los laboratorios nacionales "
+    ],
+    [
+      "BOE-A-2026-20270",
+      "title1",
+      "art-5",
+      "Artículo 5. Mesa de Coordinación de Laboratorios de San"
     ]
   ],
   "farmacopeas": [
@@ -38781,6 +40599,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title2",
       "art-6",
       "Artículo 6. Objetivos."
+    ],
+    [
+      "BOE-A-2026-18509",
+      "title3",
+      "art-11",
+      "Artículo 11. Administración de Justicia."
     ]
   ],
   "facilitadoras": [
@@ -38909,6 +40733,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title4",
       "art-58",
       "Artículo 58. Instrucción."
+    ],
+    [
+      "BOE-A-2022-6047",
+      "title1",
+      "art-6",
+      "Artículo 6. Definiciones relativas a los documentos y a"
     ]
   ],
   "facilitandose": [
@@ -38929,6 +40759,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title4",
       "art-54",
       "Artículo 54. Delegación de competencias."
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title15",
+      "art-12-10",
+      "Artículo 12. Prioridad y compatibilidad entre diferente"
     ]
   ],
   "farmacos": [
@@ -39463,6 +41299,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title3",
       "art-55",
       "Artículo 55. Disposiciones generales."
+    ],
+    [
+      "BOE-A-2026-20264",
+      "title1",
+      "art-3",
+      "Artículo único. Requisitos y procedimiento para el rein"
     ]
   ],
   "facto": [
@@ -39667,6 +41509,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title3",
       "art-50",
       "Artículo 50. Mecanismos de colaboración entre el Minist"
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title22",
+      "art-45-2",
+      "Artículo 45. Limitaciones a los usos en la zona de poli"
     ]
   ],
   "fardos": [
@@ -39773,6 +41621,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title2",
       "art-16",
       "Artículo 16. Derechos de las personas en situación de d"
+    ],
+    [
+      "BOE-A-2024-22929",
+      "title4",
+      "art-13",
+      "Artículo 13. La Dirección."
     ]
   ],
   "factibilidad": [
@@ -39933,6 +41787,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title4",
       "art-52",
       "Artículo 52. Régimen jurídico."
+    ],
+    [
+      "BOE-A-1974-1358",
+      "title1",
+      "art-24",
+      "Artículo 24."
     ]
   ],
   "fallida": [
@@ -39955,6 +41815,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title5",
       "art-15",
       "Art. 15."
+    ],
+    [
+      "BOE-A-1966-21116",
+      "title5",
+      "articulo-treinta-y-nueve-cuantia-de-la-pension",
+      "Artículo treinta y nueve. Cuantía de la pensión."
     ]
   ],
   "fallecio": [
@@ -39987,6 +41853,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title6",
       "art-51",
       "Artículo 51. Habilitación al Real Patronato sobre Disca"
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title15",
+      "art-20-11",
+      "Artículo 20. Sistema Turia."
     ]
   ],
   "faitanar": [
@@ -39995,6 +41867,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title6",
       "art-51",
       "Artículo 51. Habilitación al Real Patronato sobre Disca"
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title15",
+      "art-20-11",
+      "Artículo 20. Sistema Turia."
     ]
   ],
   "facticas": [
@@ -40011,6 +41889,124 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title6",
       "art-18",
       "Artículo 18. Procedimiento sancionador."
+    ]
+  ],
+  "facility": [
+    [
+      "BOE-A-2024-3796",
+      "title1",
+      "art-6",
+      "Artículo 6. Secretaría de Estado de Telecomunicaciones "
+    ]
+  ],
+  "fatiga": [
+    [
+      "BOE-A-2022-6047",
+      "title6",
+      "art-80",
+      "Artículo 80. Obligaciones del naviero y del capitán."
+    ],
+    [
+      "BOE-A-2026-18509",
+      "title2",
+      "art-4",
+      "Artículo 4. Principios."
+    ]
+  ],
+  "familiarizado": [
+    [
+      "BOE-A-2022-6047",
+      "title6",
+      "art-80",
+      "Artículo 80. Obligaciones del naviero y del capitán."
+    ]
+  ],
+  "familiarizarse": [
+    [
+      "BOE-A-2022-6047",
+      "title6",
+      "art-81",
+      "Artículo 81. Instrucciones escritas sobre familiarizaci"
+    ]
+  ],
+  "familiarice": [
+    [
+      "BOE-A-2022-6047",
+      "title6",
+      "art-81",
+      "Artículo 81. Instrucciones escritas sobre familiarizaci"
+    ]
+  ],
+  "familiarizacion": [
+    [
+      "BOE-A-2022-6047",
+      "title6",
+      "art-81",
+      "Artículo 81. Instrucciones escritas sobre familiarizaci"
+    ],
+    [
+      "BOE-A-2022-6047",
+      "title6",
+      "art-82",
+      "Artículo 82. Especialidades para los buques de pasaje."
+    ],
+    [
+      "BOE-A-2022-6047",
+      "title6",
+      "art-83",
+      "Artículo 83. Especialidades para los buques de pasaje d"
+    ],
+    [
+      "BOE-A-2022-6047",
+      "title6",
+      "art-86",
+      "Artículo 86. Obligaciones de los miembros de la dotació"
+    ]
+  ],
+  "faciales": [
+    [
+      "BOE-A-1994-28968",
+      "title4",
+      "art-81",
+      "Artículo 81. Fábrica Nacional de Moneda y Timbre."
+    ]
+  ],
+  "face": [
+    [
+      "BOE-A-2024-22929",
+      "title4",
+      "art-16",
+      "Artículo 16. La Dirección de Administración Digital."
+    ]
+  ],
+  "farnals": [
+    [
+      "BOE-A-2023-3511",
+      "title15",
+      "art-20-11",
+      "Artículo 20. Sistema Turia."
+    ]
+  ],
+  "fastidiosa": [
+    [
+      "BOE-A-2023-3511",
+      "title15",
+      "art-24-11",
+      "Artículo 24. Sistema Marina Baja."
+    ],
+    [
+      "BOE-A-2021-20730",
+      "title5",
+      "art-26",
+      "Artículo 26. Medidas específicas que deben cumplir los "
+    ]
+  ],
+  "fallas": [
+    [
+      "BOE-A-2023-3511",
+      "title16",
+      "art-18-3",
+      "Artículo 18. Zonas de protección especial de determinad"
     ]
   ]
 };

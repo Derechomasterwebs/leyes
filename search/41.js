@@ -13,6 +13,12 @@ window.BOE_SEARCH_SHARDS["41"] = {
       "title3",
       "art-40",
       "Artículo 40. Partidas presupuestarias en materia agrari"
+    ],
+    [
+      "BOE-A-2023-11187",
+      "title2",
+      "art-10",
+      "Artículo 10. Dotación de créditos."
     ]
   ],
   "411m": [
@@ -45,6 +51,30 @@ window.BOE_SEARCH_SHARDS["41"] = {
       "title4",
       "art-25",
       "Artículo 25. Ampliación temporal de la ayuda extraordin"
+    ],
+    [
+      "BOE-A-2023-11187",
+      "title2",
+      "art-10",
+      "Artículo 10. Dotación de créditos."
+    ],
+    [
+      "BOE-A-2026-3810",
+      "title3",
+      "art-10",
+      "Artículo 10. Ayuda para compensar el daño no indemnizad"
+    ],
+    [
+      "BOE-A-2026-3810",
+      "title3",
+      "art-13",
+      "Artículo 13. Línea de ayudas ICO-MAPA-SAECA BORRASCAS d"
+    ],
+    [
+      "BOE-A-2026-3810",
+      "title3",
+      "art-14",
+      "Artículo 14. Subvenciones destinadas a la obtención de "
     ]
   ],
   "415b": [
@@ -71,6 +101,12 @@ window.BOE_SEARCH_SHARDS["41"] = {
       "title4",
       "art-27",
       "Artículo 27. Ampliación temporal de la ayuda compensato"
+    ],
+    [
+      "BOE-A-2026-3810",
+      "title3",
+      "art-17",
+      "Artículo 17. Ayuda extraordinaria para compensar la pér"
     ]
   ],
   "412m": [
@@ -85,6 +121,24 @@ window.BOE_SEARCH_SHARDS["41"] = {
       "title3",
       "art-40",
       "Artículo 40. Partidas presupuestarias en materia agrari"
+    ],
+    [
+      "BOE-A-2023-11187",
+      "title2",
+      "art-6",
+      "Artículo 6. Ayudas directas a sectores agrícolas."
+    ],
+    [
+      "BOE-A-2023-11187",
+      "title2",
+      "art-10",
+      "Artículo 10. Dotación de créditos."
+    ],
+    [
+      "BOE-A-2026-3810",
+      "title3",
+      "art-9",
+      "Artículo 9. Ayuda extraordinaria para compensar la pérd"
     ]
   ],
   "41a": [
@@ -93,6 +147,28 @@ window.BOE_SEARCH_SHARDS["41"] = {
       "title9",
       "art-307",
       "Artículo 307. Infracciones por incumplimiento de las ob"
+    ]
+  ],
+  "416a": [
+    [
+      "BOE-A-2023-11187",
+      "title2",
+      "art-10",
+      "Artículo 10. Dotación de créditos."
+    ],
+    [
+      "BOE-A-2026-3810",
+      "title3",
+      "art-11",
+      "Artículo 11. Ayuda extraordinaria para incrementar la s"
+    ]
+  ],
+  "414a": [
+    [
+      "BOE-A-2026-3810",
+      "title3",
+      "art-12",
+      "Artículo 12. Medidas de recuperación de la capacidad pr"
     ]
   ]
 };

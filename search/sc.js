@@ -358,5 +358,21 @@ window.BOE_SEARCH_SHARDS["sc"] = {
       "art-76-bis",
       "Artículo 76 bis. Mejora de la empleabilidad e inserción"
     ]
+  ],
+  "scouting": [
+    [
+      "BOE-A-2015-12738",
+      "title3",
+      "art-11",
+      "Artículo 11. Competencias profesionales, personales y s"
+    ]
+  ],
+  "scrofa": [
+    [
+      "BOE-A-1981-12421",
+      "title3",
+      "art-3",
+      "Artículo 3. Grasas animales."
+    ]
   ]
 };

@@ -44,5 +44,13 @@ window.BOE_SEARCH_SHARDS["mh"] = {
       "art-2",
       "Artículo 2. Disponibilidad de espectro radioeléctrico."
     ]
+  ],
+  "mhb": [
+    [
+      "BOE-A-1989-3496",
+      "title2",
+      "art-3",
+      "Art. 3. Definiciones."
+    ]
   ]
 };

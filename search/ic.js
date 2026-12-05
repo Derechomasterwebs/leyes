@@ -185,6 +185,24 @@ window.BOE_SEARCH_SHARDS["ic"] = {
       "title3",
       "art-25",
       "Artículo 25. Línea extraordinaria Fondo Financiero del "
+    ],
+    [
+      "BOE-A-2023-11187",
+      "title2",
+      "art-8",
+      "Artículo 8. Ampliación de la línea de financiación esta"
+    ],
+    [
+      "BOE-A-2026-3810",
+      "title3",
+      "art-13",
+      "Artículo 13. Línea de ayudas ICO-MAPA-SAECA BORRASCAS d"
+    ],
+    [
+      "BOE-A-2026-3810",
+      "title3",
+      "art-14",
+      "Artículo 14. Subvenciones destinadas a la obtención de "
     ]
   ],
   "icom": [
@@ -453,6 +471,52 @@ window.BOE_SEARCH_SHARDS["ic"] = {
       "title5",
       "art-18",
       "Artículo 18. Intercambio de información y alertas."
+    ]
+  ],
+  "icrp": [
+    [
+      "BOE-A-1989-3496",
+      "title4",
+      "art-83",
+      "Art. 83. Segregación."
+    ]
+  ],
+  "ictiofauna": [
+    [
+      "BOE-A-2023-3511",
+      "title9",
+      "art-24",
+      "Artículo 24. Condiciones mínimas para las concesiones d"
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title9",
+      "art-61",
+      "Artículo 61. Condiciones morfológicas de las masas de a"
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title9",
+      "art-29-5",
+      "Artículo 29. Aprovechamientos hidroeléctricos."
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title15",
+      "art-16-2",
+      "Artículo 16. Medidas para fomentar un uso eficiente y s"
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title25",
+      "art-12-5",
+      "Artículo 12. Calidad de las aguas desembalsadas."
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title31",
+      "art-34-7",
+      "Artículo 34. Ruptura de la continuidad del cauce."
     ]
   ]
 };

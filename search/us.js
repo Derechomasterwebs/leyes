@@ -1883,6 +1883,12 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title4",
       "art-80",
       "Artículo 80. Embargo de valores."
+    ],
+    [
+      "BOE-A-2014-4742",
+      "title4",
+      "art-24",
+      "Artículo 24. Operaciones susceptibles de estar relacion"
     ]
   ],
   "uso": [
@@ -3459,6 +3465,48 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title2",
       "art-3",
       "Artículo 3. Principios generales de las actuaciones de "
+    ],
+    [
+      "BOE-A-2026-3810",
+      "title8",
+      "art-45",
+      "Artículo 45. Ejercicio del derecho de desistimiento u o"
+    ],
+    [
+      "BOE-A-2026-3810",
+      "title8",
+      "art-46",
+      "Artículo 46. Obligaciones derivadas de contratos con co"
+    ],
+    [
+      "BOE-A-2024-22929",
+      "title4",
+      "art-17",
+      "Artículo 17. La Dirección de Prestación de Infraestruct"
+    ],
+    [
+      "BOE-A-2026-18509",
+      "title2",
+      "art-4",
+      "Artículo 4. Principios."
+    ],
+    [
+      "BOE-A-2026-18509",
+      "title3",
+      "art-7",
+      "Artículo 7. Espacios públicos urbanizados, infraestruct"
+    ],
+    [
+      "BOE-A-2026-18509",
+      "title3",
+      "art-8",
+      "Artículo 8. Transportes."
+    ],
+    [
+      "BOE-A-2026-18509",
+      "title3",
+      "art-9",
+      "Artículo 9. Bienes y servicios a disposición del públic"
     ]
   ],
   "usar": [
@@ -3725,6 +3773,48 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title2",
       "art-17",
       "Artículo 17. Publicidad."
+    ],
+    [
+      "BOE-A-1989-3496",
+      "title4",
+      "art-76",
+      "Art. 76. Emergencias. Clase 6.1."
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title15",
+      "art-23-11",
+      "Artículo 23. Sistema Marina Alta."
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title25",
+      "art-11-5",
+      "Artículo 11. Normas complementarias para el mantenimien"
+    ],
+    [
+      "BOE-A-2026-18509",
+      "title2",
+      "art-4",
+      "Artículo 4. Principios."
+    ],
+    [
+      "BOE-A-2026-18509",
+      "title3",
+      "art-7",
+      "Artículo 7. Espacios públicos urbanizados, infraestruct"
+    ],
+    [
+      "BOE-A-2008-18702",
+      "title3",
+      "art-64",
+      "Artículo 64. Ejercicio de las actividades profesionales"
+    ],
+    [
+      "BOE-A-2008-18702",
+      "title3",
+      "art-66",
+      "Artículo 66. Derechos adquiridos específicos de los arq"
     ]
   ],
   "usadas": [
@@ -3799,6 +3889,12 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title3",
       "art-30",
       "Artículo 30. Perfiles de cumplimiento específicos y acr"
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title22",
+      "art-39-3",
+      "Artículo 39. Limitaciones para aprovechamientos mineros"
     ]
   ],
   "usados": [
@@ -4131,6 +4227,24 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title2",
       "art-35",
       "Artículo 35. Mantenimiento y control posterior a la cla"
+    ],
+    [
+      "BOE-A-1994-28968",
+      "title1",
+      "art-17",
+      "Artículo 17. Régimen especial de bienes usados, objetos"
+    ],
+    [
+      "BOE-A-1994-28968",
+      "title1",
+      "art-19",
+      "Artículo 19. Exenciones, devoluciones y tipos reducidos"
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title15",
+      "art-14-4",
+      "Artículo 14. Otras reservas."
     ]
   ],
   "usuario": [
@@ -5095,6 +5209,30 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title3",
       "art-25",
       "Artículo 25."
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title3",
+      "art-6-3",
+      "Artículo 6. Condiciones de referencia, límites de cambi"
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title3",
+      "art-6-10",
+      "Artículo 6. Condiciones de referencia y límites de camb"
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title31",
+      "art-35-7",
+      "Artículo 35. Criterios generales de diseño para obras d"
+    ],
+    [
+      "BOE-A-1997-1853",
+      "title2",
+      "art-28",
+      "Artículo 28. Registro."
     ]
   ],
   "usando": [
@@ -5145,6 +5283,18 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title2",
       "art-10",
       "Artículo 10. Cálculo del efecto de los biocarburantes, "
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title15",
+      "art-18-7",
+      "Artículo 18. Previsiones sobre la transformación de tie"
+    ],
+    [
+      "BOE-A-2026-18509",
+      "title3",
+      "art-14",
+      "Artículo 14. Empleo."
     ]
   ],
   "usufructo": [
@@ -5257,6 +5407,12 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title6",
       "art-78",
       "Artículo 78. Base imponible. Regla general."
+    ],
+    [
+      "BOE-A-1981-12421",
+      "title3",
+      "art-6",
+      "Artículo 6. Margarina."
     ]
   ],
   "usarlos": [
@@ -5321,6 +5477,12 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title1",
       "art-8",
       "Artículo 8. Requisitos para la autorización y registro."
+    ],
+    [
+      "BOE-A-2021-20730",
+      "title4",
+      "art-17",
+      "Artículo 17. Formato, contenido y expedición del pasapo"
     ]
   ],
   "usuaria": [
@@ -5431,6 +5593,18 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title6",
       "art-65",
       "Artículo 65. Adhesión a las plataformas de la Administr"
+    ],
+    [
+      "BOE-A-2026-3810",
+      "title8",
+      "art-46",
+      "Artículo 46. Obligaciones derivadas de contratos con co"
+    ],
+    [
+      "BOE-A-2026-18509",
+      "title2",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "usen": [
@@ -5511,6 +5685,18 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title4",
       "art-29",
       "Artículo 29. Sistemas de firma electrónica de las perso"
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title15",
+      "art-12-3",
+      "Artículo 12. Orden de preferencia entre diferentes usos"
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title22",
+      "art-40-3",
+      "Artículo 40. Medidas relativas a las concesiones para u"
     ]
   ],
   "usufructuario": [
@@ -5607,6 +5793,12 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title4",
       "art-280",
       "Artículo 280."
+    ],
+    [
+      "BOE-A-2026-18509",
+      "title2",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "usado": [
@@ -5699,6 +5891,24 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title5",
       "art-92",
       "Artículo 92. Autorizaciones."
+    ],
+    [
+      "BOE-A-2014-4742",
+      "title3",
+      "art-21",
+      "Artículo 21. Requisitos en las relaciones de negocio y "
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title15",
+      "art-22-7",
+      "Artículo 22. Dotaciones objeto de los contratos de cesi"
+    ],
+    [
+      "BOE-A-2026-18509",
+      "title2",
+      "art-4",
+      "Artículo 4. Principios."
     ]
   ],
   "usual": [
@@ -5785,6 +5995,12 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title1",
       "art-3",
       "Artículo 3. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2026-18509",
+      "title2",
+      "art-4",
+      "Artículo 4. Principios."
     ]
   ],
   "usa": [
@@ -5837,6 +6053,12 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title1",
       "articulo-sexto",
       "Artículo sexto"
+    ],
+    [
+      "BOE-A-2022-6047",
+      "title6",
+      "art-90",
+      "Artículo 90. Medios de comunicación a bordo."
     ]
   ],
   "usurarios": [
@@ -5903,6 +6125,12 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title2",
       "art-3",
       "Artículo 3. Plan de restauración: requisitos generales "
+    ],
+    [
+      "BOE-A-1989-3496",
+      "title4",
+      "art-76",
+      "Art. 76. Emergencias. Clase 6.1."
     ]
   ],
   "usb": [
@@ -6003,6 +6231,12 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title3",
       "art-105",
       "Artículo 105. Personas beneficiarias."
+    ],
+    [
+      "BOE-A-2026-3810",
+      "title2",
+      "art-3",
+      "Artículo 3. Ayudas destinadas a paliar daños personales"
     ]
   ],
   "usufructuaria": [
@@ -6073,6 +6307,20 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title4",
       "art-66",
       "Artículo 66. Forma de la afectación."
+    ]
+  ],
+  "usuj": [
+    [
+      "BOE-A-2023-3511",
+      "title15",
+      "art-21-11",
+      "Artículo 21. Sistema Júcar."
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title18",
+      "art-60-4",
+      "Artículo 60. La recuperación de los costes de las medid"
     ]
   ]
 };

@@ -1985,6 +1985,30 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title3",
       "art-10",
       "Artículo 10. Rentas exentas de tributación."
+    ],
+    [
+      "BOE-A-2011-15039",
+      "title4",
+      "art-43",
+      "Artículo 43. Publicidad ilícita."
+    ],
+    [
+      "BOE-A-1966-21116",
+      "title2",
+      "articulo-cuarto-beneficiarios",
+      "Artículo cuarto. Beneficiarios."
+    ],
+    [
+      "BOE-A-2013-8565",
+      "title1",
+      "art-2",
+      "Articulo 2. Definiciones."
+    ],
+    [
+      "BOE-A-1985-26788",
+      "title3",
+      "art-15",
+      "Artículo 15."
     ]
   ],
   "lugares": [
@@ -4245,6 +4269,12 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title3",
       "art-12",
       "Artículo 12. Incentivos fiscales."
+    ],
+    [
+      "BOE-A-2020-9272",
+      "title1",
+      "art-6",
+      "Artículo 6. Obligaciones de lectura de los equipos de c"
     ]
   ],
   "luchar": [
@@ -4503,6 +4533,12 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title1",
       "art-5",
       "Artículo 5. Arrendamientos excluidos."
+    ],
+    [
+      "BOE-A-1994-28968",
+      "title1",
+      "art-24",
+      "Artículo 24. Tasas por expedición de permisos de trabaj"
     ]
   ],
   "lubricantes": [
@@ -4605,6 +4641,12 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title1",
       "art-1",
       "Artículo 1. Ampliación de la plantilla orgánica del Min"
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title19",
+      "art-51-2",
+      "Artículo 51. Organización y procedimiento para hacer ef"
     ]
   ],
   "luz": [
@@ -4733,6 +4775,66 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title1",
       "art-7",
       "Artículo 7. Principio de cautela."
+    ],
+    [
+      "BOE-A-2014-4742",
+      "title5",
+      "art-33",
+      "Artículo 33. Manual de prevención."
+    ],
+    [
+      "BOE-A-1989-3496",
+      "title2",
+      "art-25",
+      "Art. 25. Señalización."
+    ],
+    [
+      "BOE-A-1989-3496",
+      "title4",
+      "art-48",
+      "Art. 48. Manipulación."
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title9",
+      "art-47",
+      "Artículo 47. Normas específicas para el diseño de puent"
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title22",
+      "art-44-2",
+      "Artículo 44. Medidas y normas a cumplir por las actuaci"
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title40",
+      "art-66-2",
+      "Artículo 66. Seguimiento del Plan Hidrológico."
+    ],
+    [
+      "BOE-A-1981-12421",
+      "title4",
+      "art-11",
+      "Artículo 11. Requisitos higiénico-sanitarios."
+    ],
+    [
+      "BOE-A-2026-18509",
+      "title2",
+      "art-4",
+      "Artículo 4. Principios."
+    ],
+    [
+      "BOE-A-2026-18509",
+      "title3",
+      "art-7",
+      "Artículo 7. Espacios públicos urbanizados, infraestruct"
+    ],
+    [
+      "BOE-A-1997-1853",
+      "title1",
+      "art-5",
+      "Artículo 5. Procedimiento."
     ]
   ],
   "lucrativas": [
@@ -4927,6 +5029,48 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title6",
       "art-140",
       "Artículo 140."
+    ],
+    [
+      "BOE-A-1989-3496",
+      "title2",
+      "art-20",
+      "Art. 20. Prohibiciones."
+    ],
+    [
+      "BOE-A-1989-3496",
+      "title2",
+      "art-25",
+      "Art. 25. Señalización."
+    ],
+    [
+      "BOE-A-1989-3496",
+      "title4",
+      "art-48",
+      "Art. 48. Manipulación."
+    ],
+    [
+      "BOE-A-1989-3496",
+      "title4",
+      "art-71",
+      "Art. 71. Manipulación."
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title9",
+      "art-47",
+      "Artículo 47. Normas específicas para el diseño de puent"
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title18",
+      "art-39-6",
+      "Artículo 39. Criterios generales de diseño para obras d"
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title22",
+      "art-44-2",
+      "Artículo 44. Medidas y normas a cumplir por las actuaci"
     ]
   ],
   "lucernarios": [
@@ -4981,6 +5125,18 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title1",
       "art-5-bis",
       "Artículo 5 bis. La educación no formal."
+    ],
+    [
+      "BOE-A-2023-14427",
+      "title3",
+      "art-7",
+      "Artículo 7. Competencias profesionales, personales y so"
+    ],
+    [
+      "BOE-A-2015-12738",
+      "title3",
+      "art-7",
+      "Artículo 7. Competencias profesionales, personales y so"
     ]
   ],
   "ludicas": [
@@ -5147,6 +5303,12 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title1",
       "art-1",
       "Artículo 1. Ampliación de la plantilla orgánica del Min"
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title15",
+      "art-18-11",
+      "Artículo 18. Sistema Mijares-Plana de Castellón."
     ]
   ],
   "lutorio": [
@@ -5215,6 +5377,22 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title3",
       "art-10",
       "Artículo 10. Políticas de memoria democrática."
+    ]
+  ],
+  "ludico": [
+    [
+      "BOE-A-2015-12738",
+      "title3",
+      "art-7",
+      "Artículo 7. Competencias profesionales, personales y so"
+    ]
+  ],
+  "lumbreras": [
+    [
+      "BOE-A-2023-3511",
+      "title15",
+      "art-13-10",
+      "Artículo 13. Asignación de recursos para usos y demanda"
     ]
   ]
 };

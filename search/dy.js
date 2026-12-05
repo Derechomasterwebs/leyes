@@ -8,5 +8,27 @@ window.BOE_SEARCH_SHARDS["dy"] = {
       "art-115",
       "Artículo 115. Necesidad de autorización."
     ]
+  ],
+  "dyplom": [
+    [
+      "BOE-A-2008-18702",
+      "title3",
+      "art-45",
+      "Artículo 45. Derechos adquiridos específicos de las enf"
+    ],
+    [
+      "BOE-A-2008-18702",
+      "title3",
+      "art-58",
+      "Artículo 58. Derechos adquiridos específicos de las mat"
+    ]
+  ],
+  "dyplomowanej": [
+    [
+      "BOE-A-2008-18702",
+      "title3",
+      "art-45",
+      "Artículo 45. Derechos adquiridos específicos de las enf"
+    ]
   ]
 };

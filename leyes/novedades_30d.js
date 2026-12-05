@@ -1,8 +1,8 @@
 // Notificaciones de cambios normativos (últimos 30 días y vacatio legis próxima).
 window.BOE_NOVEDADES_30D = {
-  "generado": "2026-12-04T23:50:04.367242+00:00",
-  "desde": "2026-11-04",
-  "hasta": "2026-12-04",
+  "generado": "2026-12-05T00:03:05.170836+00:00",
+  "desde": "2026-11-05",
+  "hasta": "2026-12-05",
   "total": 78,
   "items": [
     {
@@ -40,6 +40,18 @@ window.BOE_NOVEDADES_30D = {
       "modificados": 0,
       "cambios": [],
       "indiceScript": "leyes/BOE-A-2026-23763/indice.js"
+    },
+    {
+      "idBoe": "BOE-A-2026-18509",
+      "titulo": "Real Decreto 707/2026, de 2 de septiembre, por el que se aprueba el Reglamento de las condiciones básicas de accesibilidad cognitiva.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "tipo": "proxima_entrada_vigor",
+      "fecha": "2027-01-02",
+      "totalArticulos": 22,
+      "modificados": 0,
+      "cambios": [],
+      "indiceScript": "leyes/BOE-A-2026-18509/indice.js"
     },
     {
       "idBoe": "BOE-A-2023-16889",
@@ -2910,73 +2922,6 @@ window.BOE_NOVEDADES_30D = {
         }
       ],
       "indiceScript": "leyes/BOE-A-2026-23176/indice.js"
-    },
-    {
-      "idBoe": "BOE-A-2026-23104",
-      "titulo": "Real Decreto-ley 32/2026, de 3 de noviembre, de ayudas a las víctimas del accidente ferroviario de Urda (Toledo) y por el que se garantiza la accesibilidad equitativa a bienes y servicios en situaciones de emergencia.",
-      "rango": "Real Decreto-ley",
-      "ambito": "Estatal",
-      "tipo": "nueva_norma",
-      "fecha": "2026-11-04",
-      "totalArticulos": 9,
-      "modificados": 9,
-      "cambios": [
-        {
-          "slug": "art-1",
-          "titulo": "Artículo 1. Objeto y ámbito de aplicación.",
-          "nota": "Ref. BOE-A-2026-23104 (vigencia 2026-11-04)",
-          "derogado": false
-        },
-        {
-          "slug": "art-2",
-          "titulo": "Artículo 2. Beneficiarios.",
-          "nota": "Ref. BOE-A-2026-23104 (vigencia 2026-11-04)",
-          "derogado": false
-        },
-        {
-          "slug": "art-3",
-          "titulo": "Artículo 3. Importe de las ayudas.",
-          "nota": "Ref. BOE-A-2026-23104 (vigencia 2026-11-04)",
-          "derogado": false
-        },
-        {
-          "slug": "art-4",
-          "titulo": "Artículo 4. Gestión de las ayudas.",
-          "nota": "Ref. BOE-A-2026-23104 (vigencia 2026-11-04)",
-          "derogado": false
-        },
-        {
-          "slug": "art-5",
-          "titulo": "Artículo 5. Procedimiento de concesión y pago de las ayudas.",
-          "nota": "Ref. BOE-A-2026-23104 (vigencia 2026-11-04)",
-          "derogado": false
-        },
-        {
-          "slug": "art-6",
-          "titulo": "Artículo 6. Compatibilidad de las ayudas.",
-          "nota": "Ref. BOE-A-2026-23104 (vigencia 2026-11-04)",
-          "derogado": false
-        },
-        {
-          "slug": "art-7",
-          "titulo": "Artículo 7. Régimen jurídico de las ayudas.",
-          "nota": "Ref. BOE-A-2026-23104 (vigencia 2026-11-04)",
-          "derogado": false
-        },
-        {
-          "slug": "art-8",
-          "titulo": "Artículo 8. Aspectos financieros.",
-          "nota": "Ref. BOE-A-2026-23104 (vigencia 2026-11-04)",
-          "derogado": false
-        },
-        {
-          "slug": "art-9",
-          "titulo": "Artículo 9. Modificación del Real Decreto Legislativo 1/2007, de 16 de noviembre, por el que se aprueba el texto refundido de la Ley General para la Defensa de los Consumidores y Usuarios y otras leyes complementarias.",
-          "nota": "«c) El precio final completo, incluidos los impuestos, desglosando, en su caso, el importe de los incrementos o descuentos que sean de aplicación a la oferta y los gastos adicionales, incluidos los potenciales gastos de gestión, que se repercutan al consumidor o usuario.",
-          "derogado": false
-        }
-      ],
-      "indiceScript": "leyes/BOE-A-2026-23104/indice.js"
     }
   ]
 };

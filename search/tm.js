@@ -15,6 +15,12 @@ window.BOE_SEARCH_SHARDS["tm"] = {
       "title6",
       "art-70",
       "Artículo 70. Cuantificación de la tasa por reserva del "
+    ],
+    [
+      "BOE-A-2026-18509",
+      "title3",
+      "art-7",
+      "Artículo 7. Espacios públicos urbanizados, infraestruct"
     ]
   ]
 };

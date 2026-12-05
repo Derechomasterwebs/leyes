@@ -139,6 +139,18 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title6",
       "art-51",
       "Artículo 51. Habilitación al Real Patronato sobre Disca"
+    ],
+    [
+      "BOE-A-1989-3496",
+      "title2",
+      "art-25",
+      "Art. 25. Señalización."
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title15",
+      "art-20-11",
+      "Artículo 20. Sistema Turia."
     ]
   ],
   "rol": [
@@ -291,6 +303,24 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title10",
       "art-54",
       "Artículo 54. Infracciones administrativas graves y sanc"
+    ],
+    [
+      "BOE-A-2021-16031",
+      "title4",
+      "art-14",
+      "Artículo 14. Documentación."
+    ],
+    [
+      "BOE-A-2022-6047",
+      "title1",
+      "art-6",
+      "Artículo 6. Definiciones relativas a los documentos y a"
+    ],
+    [
+      "BOE-A-2022-6047",
+      "title6",
+      "art-88",
+      "Artículo 88. Idioma de trabajo en los buques."
     ]
   ],
   "rojo": [
@@ -445,6 +475,24 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title2",
       "art-34",
       "Artículo 34. Calidad de los productos."
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title18",
+      "art-34-4",
+      "Artículo 34. Condiciones específicas para el aprovecham"
+    ],
+    [
+      "BOE-A-1981-12421",
+      "title4",
+      "art-11",
+      "Artículo 11. Requisitos higiénico-sanitarios."
+    ],
+    [
+      "BOE-A-2013-9212",
+      "title3",
+      "art-13",
+      "Artículo 13. Composición de las Salas del Consejo de la"
     ]
   ],
   "roles": [
@@ -725,6 +773,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title7",
       "art-78",
       "Artículo 78."
+    ],
+    [
+      "BOE-A-1989-3496",
+      "title6",
+      "art-120",
+      "Art. 120. Condiciones de permanencia o almacenamiento."
     ]
   ],
   "rodio": [
@@ -831,6 +885,18 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title2",
       "art-11",
       "Artículo 11. Información y formación de los trabajadore"
+    ],
+    [
+      "BOE-A-1989-3496",
+      "title4",
+      "art-77",
+      "Art. 77. Manipulación. Clase 6.2."
+    ],
+    [
+      "BOE-A-1981-12421",
+      "title4",
+      "art-13",
+      "Artículo 13. Condiciones generales referentes al person"
     ]
   ],
   "ropas": [
@@ -875,6 +941,30 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title2",
       "art-6",
       "Artículo 6. Medidas de higiene personal y de protección"
+    ],
+    [
+      "BOE-A-1989-3496",
+      "title2",
+      "art-21",
+      "Art. 21. Instalaciones que deben contener."
+    ],
+    [
+      "BOE-A-1989-3496",
+      "title4",
+      "art-87",
+      "Art. 87. Emergencias."
+    ],
+    [
+      "BOE-A-1974-1358",
+      "title1",
+      "art-42",
+      "Artículo 42."
+    ],
+    [
+      "BOE-A-1974-1358",
+      "title1",
+      "art-52",
+      "Artículo 52."
     ]
   ],
   "ronda": [
@@ -915,6 +1005,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title4",
       "art-182",
       "Artículo 182."
+    ],
+    [
+      "BOE-A-1997-23067",
+      "title5",
+      "art-16",
+      "Artículo 16. Publicidad."
     ]
   ],
   "rollet": [
@@ -1025,6 +1121,18 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title7",
       "art-11",
       "Artículo 11. Rotulación."
+    ],
+    [
+      "BOE-A-1981-12421",
+      "title7",
+      "art-29",
+      "Artículo 29. Prohibiciones."
+    ],
+    [
+      "BOE-A-1981-12421",
+      "title9",
+      "art-32",
+      "Artículo 32. Rotulación y etiquetado."
     ]
   ],
   "roca": [
@@ -1039,6 +1147,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title2",
       "art-3",
       "Artículo 3. Plan de restauración: requisitos generales "
+    ],
+    [
+      "BOE-A-2020-343",
+      "title3",
+      "art-7",
+      "Artículo 7. Competencias profesionales, personales y so"
     ]
   ],
   "rotura": [
@@ -1119,6 +1233,24 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title2",
       "art-27",
       "Artículo 27. Estudios de estabilidad geotécnica."
+    ],
+    [
+      "BOE-A-1989-3496",
+      "title4",
+      "art-60",
+      "Art. 60. Clasificación."
+    ],
+    [
+      "BOE-A-1989-3496",
+      "title4",
+      "art-101",
+      "Art. 101. Manipulación."
+    ],
+    [
+      "BOE-A-1989-3496",
+      "title4",
+      "art-108",
+      "Art. 108. Emergencias."
     ]
   ],
   "rodaje": [
@@ -1351,6 +1483,24 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title3",
       "art-37",
       "Artículo 37. Publicidad."
+    ],
+    [
+      "BOE-A-1989-3496",
+      "title3",
+      "art-38",
+      "Art. 38. Identificación de mercancías peligrosas, marca"
+    ],
+    [
+      "BOE-A-1989-3496",
+      "title4",
+      "art-80",
+      "Art. 80. Definiciones."
+    ],
+    [
+      "BOE-A-1989-3496",
+      "title5",
+      "art-110",
+      "Art. 110. Manipulación."
     ]
   ],
   "rodadura": [
@@ -1585,6 +1735,42 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title4",
       "art-101",
       "Artículo 101."
+    ],
+    [
+      "BOE-A-2022-6047",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones relativas a los buques."
+    ],
+    [
+      "BOE-A-2022-6047",
+      "title6",
+      "art-83",
+      "Artículo 83. Especialidades para los buques de pasaje d"
+    ],
+    [
+      "BOE-A-2022-6047",
+      "title8",
+      "art-97",
+      "Artículo 97. Objeto y contenido de las inspecciones en "
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title9",
+      "art-47",
+      "Artículo 47. Normas específicas para el diseño de puent"
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title18",
+      "art-39-6",
+      "Artículo 39. Criterios generales de diseño para obras d"
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title31",
+      "art-35-7",
+      "Artículo 35. Criterios generales de diseño para obras d"
     ]
   ],
   "rotulo": [
@@ -1623,6 +1809,24 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title6",
       "art-142",
       "Artículo 142."
+    ],
+    [
+      "BOE-A-1989-3496",
+      "title3",
+      "art-38",
+      "Art. 38. Identificación de mercancías peligrosas, marca"
+    ],
+    [
+      "BOE-A-1997-23067",
+      "title5",
+      "art-15",
+      "Artículo 15. Etiquetado."
+    ],
+    [
+      "BOE-A-1997-23067",
+      "title5",
+      "art-16",
+      "Artículo 16. Publicidad."
     ]
   ],
   "rotaciones": [
@@ -1707,6 +1911,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title5",
       "art-16",
       "Artículo 16. Transporte marítimo y puertos."
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title15",
+      "art-20-11",
+      "Artículo 20. Sistema Turia."
     ]
   ],
   "rotativa": [
@@ -1837,6 +2047,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title5",
       "art-35",
       "Artículo 35. Ayudas a los servicios de transporte marít"
+    ],
+    [
+      "BOE-A-2022-6047",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones relativas a los buques."
     ]
   ],
   "rodantes": [
@@ -1969,6 +2185,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title1",
       "art-3",
       "Artículo 3. Condiciones de la familia numerosa."
+    ],
+    [
+      "BOE-A-2007-22306",
+      "title10",
+      "art-89",
+      "Artículo 89. Delimitación del concepto de hijo o menor "
     ]
   ],
   "ropciv": [
@@ -2041,6 +2263,18 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title3",
       "art-8",
       "Artículo 8. Condiciones para la fabricación y el almace"
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title8",
+      "art-18",
+      "Artículo 18. Condiciones para admitir el deterioro temp"
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title17",
+      "art-19-2",
+      "Artículo 19. Condiciones para admitir el deterioro temp"
     ]
   ],
   "robotizacion": [
@@ -2049,6 +2283,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title2",
       "art-28",
       "Artículo 28. Concesión de suplementos de crédito en el "
+    ],
+    [
+      "BOE-A-2024-22929",
+      "title4",
+      "art-18-bis",
+      "Artículo 18 bis. La Dirección de Tecnologías Disruptiva"
     ]
   ],
   "roac": [
@@ -2229,6 +2469,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title6",
       "art-7",
       "Artículo 7. Condiciones generales de las industrias."
+    ],
+    [
+      "BOE-A-1981-12421",
+      "title4",
+      "art-11",
+      "Artículo 11. Requisitos higiénico-sanitarios."
     ]
   ],
   "rodenticida": [
@@ -2331,6 +2577,192 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title3",
       "art-35",
       "Artículo 35."
+    ]
+  ],
+  "rodaduras": [
+    [
+      "BOE-A-1989-3496",
+      "title2",
+      "art-21",
+      "Art. 21. Instalaciones que deben contener."
+    ]
+  ],
+  "rotulado": [
+    [
+      "BOE-A-1989-3496",
+      "title3",
+      "art-38",
+      "Art. 38. Identificación de mercancías peligrosas, marca"
+    ]
+  ],
+  "rough": [
+    [
+      "BOE-A-2023-3511",
+      "title9",
+      "art-28-5",
+      "Artículo 28. Dotaciones de agua para uso industrial."
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title15",
+      "art-20-7",
+      "Artículo 20. Dotaciones y medidas para garantizar la de"
+    ]
+  ],
+  "rosell": [
+    [
+      "BOE-A-2023-3511",
+      "title15",
+      "art-17-11",
+      "Artículo 17. Sistema Cenia-Maestrazgo."
+    ]
+  ],
+  "robella": [
+    [
+      "BOE-A-2023-3511",
+      "title15",
+      "art-20-11",
+      "Artículo 20. Sistema Turia."
+    ]
+  ],
+  "rodamiento": [
+    [
+      "BOE-A-2023-3511",
+      "title18",
+      "art-26-4",
+      "Artículo 26. Caudal sólido."
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title18",
+      "art-33-10",
+      "Artículo 33. Mejora de la morfología y calidad ambienta"
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title22",
+      "art-35-3",
+      "Artículo 35. Medidas relativas a la alteración de las c"
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title31",
+      "art-36-7",
+      "Artículo 36. Caudal sólido."
+    ]
+  ],
+  "roturar": [
+    [
+      "BOE-A-2023-3511",
+      "title18",
+      "art-30-4",
+      "Artículo 30. Normas generales sobre las autorizaciones "
+    ]
+  ],
+  "roig": [
+    [
+      "BOE-A-2023-3511",
+      "title18",
+      "art-48-4",
+      "Artículo 48. Principales determinaciones de los program"
+    ]
+  ],
+  "rojizo": [
+    [
+      "BOE-A-1981-12421",
+      "title6",
+      "art-21",
+      "Artículo 21. Manteca de palma."
+    ]
+  ],
+  "ropveg": [
+    [
+      "BOE-A-2021-20730",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2021-20730",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2021-20730",
+      "title2",
+      "art-3",
+      "Artículo 3. Registro de Operadores Profesionales de Veg"
+    ],
+    [
+      "BOE-A-2021-20730",
+      "title2",
+      "art-4",
+      "Artículo 4. Operadores profesionales con obligación de "
+    ],
+    [
+      "BOE-A-2021-20730",
+      "title2",
+      "art-6",
+      "Artículo 6. Procedimiento de registro de operadores e i"
+    ],
+    [
+      "BOE-A-2021-20730",
+      "title2",
+      "art-7",
+      "Artículo 7. Actualización de datos de registro en el RO"
+    ],
+    [
+      "BOE-A-2021-20730",
+      "title2",
+      "art-9",
+      "Artículo 9. Contenido del registro."
+    ],
+    [
+      "BOE-A-2021-20730",
+      "title2",
+      "art-10",
+      "Artículo 10. Declaraciones a presentar por el operador "
+    ],
+    [
+      "BOE-A-2021-20730",
+      "title3",
+      "art-14",
+      "Artículo 14. Autorización de productores."
+    ],
+    [
+      "BOE-A-2021-20730",
+      "title4",
+      "art-16",
+      "Artículo 16. Pasaporte fitosanitario."
+    ],
+    [
+      "BOE-A-2021-20730",
+      "title4",
+      "art-17",
+      "Artículo 17. Formato, contenido y expedición del pasapo"
+    ],
+    [
+      "BOE-A-2021-20730",
+      "title4",
+      "art-22",
+      "Artículo 22. Requisitos y obligaciones de los operadore"
+    ]
+  ],
+  "ron": [
+    [
+      "BOE-A-2013-3402",
+      "title1",
+      "art-4",
+      "Artículo 4. Derogación parcial del Decreto 1228/1975, d"
+    ]
+  ],
+  "rovellones": [
+    [
+      "BOE-A-2013-3402",
+      "title1",
+      "art-35",
+      "Artículo 35. Derogación parcial de las normas de calida"
     ]
   ]
 };

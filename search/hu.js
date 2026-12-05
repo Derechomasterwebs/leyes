@@ -3729,6 +3729,30 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title5",
       "art-69",
       "Artículo 69. Objetivos de la Red española de Reservas d"
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title3",
+      "art-8-3",
+      "Artículo 8. Valores umbral de las masas de agua subterr"
+    ],
+    [
+      "BOE-A-2018-1869",
+      "title1",
+      "art-6",
+      "Artículo 6. Transporte y eliminación de material de rie"
+    ],
+    [
+      "BOE-A-2018-1869",
+      "title1",
+      "art-7",
+      "Artículo 7. Transporte y eliminación de material de rie"
+    ],
+    [
+      "BOE-A-2008-18702",
+      "title3",
+      "art-62",
+      "Artículo 62. Formación básica en Arquitectura."
     ]
   ],
   "hundimiento": [
@@ -3779,6 +3803,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title4",
       "art-25",
       "Artículo 25. Arrecifes artificiales destinados a la pro"
+    ],
+    [
+      "BOE-A-1997-1853",
+      "title1",
+      "art-22-bis",
+      "Artículo 22 bis. Presencia de los recursos preventivos."
     ]
   ],
   "hundido": [
@@ -8155,6 +8185,180 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-1997-23067",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-1997-23067",
+      "title1",
+      "art-3",
+      "Artículo 3. Exclusiones."
+    ],
+    [
+      "BOE-A-2013-8565",
+      "title1",
+      "art-2",
+      "Articulo 2. Definiciones."
+    ],
+    [
+      "BOE-A-1994-28968",
+      "title1",
+      "art-18",
+      "Artículo 18. Devoluciones en los Impuestos especiales s"
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title7",
+      "art-16",
+      "Artículo 16. Registro de Zonas Protegidas y régimen de "
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title7",
+      "art-16-5",
+      "Artículo 16. Protección de las captaciones de agua pota"
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title7",
+      "art-15-12",
+      "Artículo 15. Zonas de captación de agua para abastecimi"
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title15",
+      "art-15-7",
+      "Artículo 15. Dotaciones y medidas para garantizar la de"
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title16",
+      "art-17-2",
+      "Artículo 17. Registro de Zonas Protegidas y régimen de "
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title16",
+      "art-19-3",
+      "Artículo 19. Perímetros de protección."
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title16",
+      "art-21-10",
+      "Artículo 21. Perímetros de protección."
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title17",
+      "art-25-10",
+      "Artículo 25. Objetivos medioambientales de las masas de"
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title22",
+      "art-37-3",
+      "Artículo 37. Medidas relativas al régimen concesional."
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title24",
+      "art-20-4",
+      "Artículo 20. Perímetros de protección."
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title29",
+      "art-16-6",
+      "Artículo 16. Perímetros de protección."
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title29",
+      "art-27-7",
+      "Artículo 27. Perímetros de protección."
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title33",
+      "art-11-8",
+      "Artículo 11. Dotaciones y demanda de abastecimiento."
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title33",
+      "art-11-9",
+      "Artículo 11. Dotaciones y demanda de abastecimiento."
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title41",
+      "art-33-11",
+      "Artículo 33. Perímetros de protección de captaciones pa"
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title43",
+      "art-24-12",
+      "Artículo 24. Criterios para nuevos aprovechamientos y a"
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title43",
+      "art-25-12",
+      "Artículo 25. Aprovechamiento de las aguas subterráneas."
+    ],
+    [
+      "BOE-A-1981-12421",
+      "title3",
+      "art-3",
+      "Artículo 3. Grasas animales."
+    ],
+    [
+      "BOE-A-1974-1358",
+      "title1",
+      "art-7",
+      "Artículo 7."
+    ],
+    [
+      "BOE-A-1974-1358",
+      "title1",
+      "art-50",
+      "Artículo 50."
+    ],
+    [
+      "BOE-A-2018-1869",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2018-1869",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2018-1869",
+      "title1",
+      "art-4",
+      "Artículo 4. Requisitos específicos para la autorización"
+    ],
+    [
+      "BOE-A-2018-1869",
+      "title1",
+      "art-5",
+      "Artículo 5. Transporte y eliminación del material de ri"
+    ],
+    [
+      "BOE-A-2018-1869",
+      "title1",
+      "art-6",
+      "Artículo 6. Transporte y eliminación de material de rie"
     ]
   ],
   "hueso": [
@@ -8229,6 +8433,42 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title3",
       "art-8",
       "Artículo 8. Condiciones para la fabricación y el almace"
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title6",
+      "art-15",
+      "Artículo 15. Dotaciones de agua para otros usos."
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title15",
+      "art-15-2",
+      "Artículo 15. Dotaciones de agua para otros usos."
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title18",
+      "art-53-3",
+      "Artículo 53. Normas para la protección de la calidad fr"
+    ],
+    [
+      "BOE-A-1981-12421",
+      "title3",
+      "art-5",
+      "Artículo 5. Grasas anhidras."
+    ],
+    [
+      "BOE-A-1981-12421",
+      "title6",
+      "art-24",
+      "Artículo 24. Grasas anhidras."
+    ],
+    [
+      "BOE-A-1981-12421",
+      "title6",
+      "art-26",
+      "Artículo 26. Minarinas."
     ]
   ],
   "huida": [
@@ -8469,6 +8709,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title2",
       "art-28",
       "Artículo 28"
+    ],
+    [
+      "BOE-A-1994-28968",
+      "title2",
+      "art-32",
+      "Artículo 32. Reordenación de la acción protectora del s"
     ]
   ],
   "huespedes": [
@@ -8527,6 +8773,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title6",
       "art-7",
       "Artículo 7. Condiciones generales de las industrias."
+    ],
+    [
+      "BOE-A-2022-6047",
+      "title6",
+      "art-87",
+      "Artículo 87. Condiciones para el ejercicio profesional "
     ]
   ],
   "humos": [
@@ -8541,6 +8793,18 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title1",
       "art-7",
       "Artículo 7. Protección de la salud humana y el medio am"
+    ],
+    [
+      "BOE-A-1989-3496",
+      "title4",
+      "art-48",
+      "Art. 48. Manipulación."
+    ],
+    [
+      "BOE-A-1981-12421",
+      "title4",
+      "art-11",
+      "Artículo 11. Requisitos higiénico-sanitarios."
     ]
   ],
   "humanitaria": [
@@ -9011,6 +9275,18 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title4",
       "art-57",
       "Artículo 57. Prohibiciones y garantía de conservación p"
+    ],
+    [
+      "BOE-A-2013-8565",
+      "title1",
+      "art-2",
+      "Articulo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2013-3402",
+      "title1",
+      "art-54",
+      "Artículo 54. Derogación total de disposiciones."
     ]
   ],
   "humanidades": [
@@ -9397,6 +9673,54 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title1",
       "art-5",
       "Artículo 5. Comités especializados."
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title9",
+      "art-61",
+      "Artículo 61. Condiciones morfológicas de las masas de a"
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title9",
+      "art-21-5",
+      "Artículo 21. Aprovechamiento de las aguas subterráneas."
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title15",
+      "art-11-4",
+      "Artículo 11. Orden de preferencia entre diferentes usos"
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title18",
+      "art-50-4",
+      "Artículo 50. Características de las masas de agua subte"
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title24",
+      "art-17-4",
+      "Artículo 17. Zonas de protección de hábitats y especies"
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title24",
+      "art-20-4",
+      "Artículo 20. Perímetros de protección."
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title28",
+      "art-9-10",
+      "Artículo 9. Definición, control y seguimiento del régim"
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title28",
+      "art-11-10",
+      "Artículo 11. Requerimientos hídricos de zonas húmedas."
     ]
   ],
   "huerfanos": [
@@ -9555,6 +9879,78 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title13",
       "art-51",
       "Art. 51."
+    ],
+    [
+      "BOE-A-1966-21116",
+      "title5",
+      "articulo-treinta-y-seis-cuantia-de-la-pension",
+      "Artículo treinta y seis. Cuantía de la pensión."
+    ],
+    [
+      "BOE-A-1966-21116",
+      "title5",
+      "articulo-treinta-y-siete-indemnizacion-especial-a-tanto-alza",
+      "Artículo treinta y siete. Indemnización especial a tant"
+    ],
+    [
+      "BOE-A-1966-21116",
+      "title5",
+      "articulo-treinta-y-ocho-incremento-de-las-pensiones-de-orfan",
+      "Artículo treinta y ocho. Incremento de las pensiones de"
+    ],
+    [
+      "BOE-A-1966-21116",
+      "title5",
+      "articulo-cuarenta-beneficiarios-de-la-pension",
+      "Artículo cuarenta. Beneficiarios de la pensión."
+    ],
+    [
+      "BOE-A-2007-22306",
+      "title2",
+      "art-7",
+      "Artículo 7. Viudos y huérfanos."
+    ],
+    [
+      "BOE-A-2007-22306",
+      "title4",
+      "art-23",
+      "Artículo 23. Incorporación a instancia de parte."
+    ],
+    [
+      "BOE-A-2007-22306",
+      "title4",
+      "art-26",
+      "Artículo 26. Cotización."
+    ],
+    [
+      "BOE-A-2007-22306",
+      "title6",
+      "art-53",
+      "Artículo 53. Asistencia sanitaria de viudos y huérfanos"
+    ],
+    [
+      "BOE-A-2007-22306",
+      "title6",
+      "art-55",
+      "Artículo 55. Extinción del derecho a la asistencia sani"
+    ],
+    [
+      "BOE-A-2007-22306",
+      "title10",
+      "art-90",
+      "Artículo 90. Beneficiarios."
+    ],
+    [
+      "BOE-A-2007-22306",
+      "title10",
+      "art-98",
+      "Artículo 98. Beneficiarios."
+    ],
+    [
+      "BOE-A-2007-22306",
+      "title11",
+      "art-107",
+      "Artículo 107. Beneficiarios."
     ]
   ],
   "humanizacion": [
@@ -9743,6 +10139,90 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title7",
       "art-80",
       "Artículo 80. Tipificación y clasificación de las infrac"
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title7",
+      "art-16",
+      "Artículo 16. Registro de Zonas Protegidas y régimen de "
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title9",
+      "art-22",
+      "Artículo 22. Modificación y revisión de los caudales co"
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title16",
+      "art-17-2",
+      "Artículo 17. Registro de Zonas Protegidas y régimen de "
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title16",
+      "art-23-10",
+      "Artículo 23. Protección de zonas de uso recreativo."
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title18",
+      "art-34-4",
+      "Artículo 34. Condiciones específicas para el aprovecham"
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title18",
+      "art-23-6",
+      "Artículo 23. Medidas relativas a las aguas subterráneas"
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title18",
+      "art-34-8",
+      "Artículo 34. Criterios generales para la utilización de"
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title21",
+      "art-13-11",
+      "Artículo 13. Requerimientos hídricos de lagos y zonas h"
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title23",
+      "art-10-4",
+      "Artículo 10. Necesidades hídricas de lagos y zonas húme"
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title24",
+      "art-17-4",
+      "Artículo 17. Zonas de protección de hábitats y especies"
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title24",
+      "art-19-4",
+      "Artículo 19. Otras zonas protegidas."
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title24",
+      "art-20-4",
+      "Artículo 20. Perímetros de protección."
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title28",
+      "art-9-6",
+      "Artículo 9. Régimen de caudales ecológicos."
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title28",
+      "art-11-10",
+      "Artículo 11. Requerimientos hídricos de zonas húmedas."
     ]
   ],
   "huerfano": [
@@ -9799,6 +10279,18 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title5",
       "art-59",
       "Artículo 59. Extinción de pensiones."
+    ],
+    [
+      "BOE-A-1966-21116",
+      "title5",
+      "articulo-treinta-y-seis-cuantia-de-la-pension",
+      "Artículo treinta y seis. Cuantía de la pensión."
+    ],
+    [
+      "BOE-A-1966-21116",
+      "title5",
+      "articulo-treinta-y-ocho-incremento-de-las-pensiones-de-orfan",
+      "Artículo treinta y ocho. Incremento de las pensiones de"
     ]
   ],
   "huerfanas": [
@@ -9825,6 +10317,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title6",
       "art-28",
       "Art. 28."
+    ],
+    [
+      "BOE-A-2007-22306",
+      "title4",
+      "art-21",
+      "Artículo 21. Incorporación."
     ]
   ],
   "huertos": [
@@ -9851,6 +10349,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title2",
       "art-81",
       "Artículo 81."
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title9",
+      "art-25-5",
+      "Artículo 25. Dotaciones de agua para el abastecimiento "
     ]
   ],
   "hulla": [
@@ -9941,6 +10445,24 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title2",
       "art-3",
       "Artículo 3. Plan de restauración: requisitos generales "
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title9",
+      "art-53",
+      "Artículo 53. Vertidos procedentes de industrias y de zo"
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title18",
+      "art-25-2",
+      "Artículo 25. Vertidos procedentes de industrias y de zo"
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title22",
+      "art-44-2",
+      "Artículo 44. Medidas y normas a cumplir por las actuaci"
     ]
   ],
   "hungria": [
@@ -9949,6 +10471,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title3",
       "art-65",
       "Artículo 65. Derechos adquiridos específicos de los arq"
+    ],
+    [
+      "BOE-A-2008-18702",
+      "title3",
+      "art-66",
+      "Artículo 66. Derechos adquiridos específicos de los arq"
     ]
   ],
   "hurto": [
@@ -10019,6 +10547,18 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title1",
       "art-1",
       "Artículo 1. Ampliación de la plantilla orgánica del Min"
+    ],
+    [
+      "BOE-A-2026-3810",
+      "title3",
+      "art-16",
+      "Artículo 16. Ámbito de aplicación y régimen jurídico."
+    ],
+    [
+      "BOE-A-2026-3810",
+      "title3",
+      "art-17",
+      "Artículo 17. Ayuda extraordinaria para compensar la pér"
     ]
   ],
   "huella": [
@@ -10117,6 +10657,18 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title1",
       "art-5",
       "Artículo 5. Obligaciones de los beneficiarios."
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title9",
+      "art-24",
+      "Artículo 24. Condiciones mínimas para las concesiones d"
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title18",
+      "art-38-2",
+      "Artículo 38. Utilización con fines hidroeléctricos de i"
     ]
   ],
   "hurtados": [
@@ -10153,6 +10705,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title3",
       "art-37",
       "Artículo 37. Determinación del rendimiento neto en el m"
+    ],
+    [
+      "BOE-A-1994-28968",
+      "title1",
+      "art-5",
+      "Artículo 5. Rentas irregulares."
     ]
   ],
   "humillante": [
@@ -10169,6 +10727,24 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title2",
       "articulo-veintiuno",
       "Artículo veintiuno."
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title15",
+      "art-15-7",
+      "Artículo 15. Dotaciones y medidas para garantizar la de"
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title33",
+      "art-11-8",
+      "Artículo 11. Dotaciones y demanda de abastecimiento."
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title33",
+      "art-11-9",
+      "Artículo 11. Dotaciones y demanda de abastecimiento."
     ]
   ],
   "hunda": [
@@ -10345,6 +10921,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-1989-3496",
+      "title4",
+      "art-65",
+      "Art. 65. Clasificación."
     ]
   ],
   "huyen": [
@@ -10375,6 +10957,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title5",
       "art-62",
       "Artículo 62. Infracciones."
+    ],
+    [
+      "BOE-A-2011-15039",
+      "title7",
+      "art-61",
+      "Artículo 61. Defensa del honor y la dignidad de las víc"
     ]
   ],
   "huerfana": [
@@ -10389,6 +10977,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title6",
       "art-26",
       "Art. 26."
+    ],
+    [
+      "BOE-A-1966-21116",
+      "title5",
+      "articulo-treinta-y-ocho-incremento-de-las-pensiones-de-orfan",
+      "Artículo treinta y ocho. Incremento de las pensiones de"
     ]
   ],
   "humeda": [
@@ -10417,6 +11011,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title1",
       "art-4",
       "Artículo 4. Inclusión y exclusión."
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title15",
+      "art-13-10",
+      "Artículo 13. Asignación de recursos para usos y demanda"
     ]
   ],
   "hubie": [
@@ -10439,6 +11039,86 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title4",
       "art-26",
       "Artículo 26. La Subdirección de Certificación, Evaluaci"
+    ]
+  ],
+  "humedecida": [
+    [
+      "BOE-A-1989-3496",
+      "title4",
+      "art-48",
+      "Art. 48. Manipulación."
+    ]
+  ],
+  "humedecidos": [
+    [
+      "BOE-A-1989-3496",
+      "title4",
+      "art-65",
+      "Art. 65. Clasificación."
+    ]
+  ],
+  "humedecerse": [
+    [
+      "BOE-A-1989-3496",
+      "title4",
+      "art-68",
+      "Art. 68. Emergencias."
+    ]
+  ],
+  "hurchillo": [
+    [
+      "BOE-A-2023-3511",
+      "title15",
+      "art-13-10",
+      "Artículo 13. Asignación de recursos para usos y demanda"
+    ]
+  ],
+  "huerta": [
+    [
+      "BOE-A-2023-3511",
+      "title15",
+      "art-25-11",
+      "Artículo 25. Sistema Vinalopó-Alacantí."
+    ]
+  ],
+  "huso": [
+    [
+      "BOE-A-2023-3511",
+      "title22",
+      "art-32-3",
+      "Artículo 32. Normas específicas para el otorgamiento de"
+    ]
+  ],
+  "huesna": [
+    [
+      "BOE-A-2023-3511",
+      "title31",
+      "art-53-2",
+      "Artículo 53. Identificación de presas y canales constru"
+    ]
+  ],
+  "huesos": [
+    [
+      "BOE-A-1981-12421",
+      "title3",
+      "art-3",
+      "Artículo 3. Grasas animales."
+    ]
+  ],
+  "huevo": [
+    [
+      "BOE-A-1981-12421",
+      "title9",
+      "art-32",
+      "Artículo 32. Rotulación y etiquetado."
+    ]
+  ],
+  "humanisticas": [
+    [
+      "BOE-A-2015-12894",
+      "title1",
+      "art-4",
+      "Artículo 4. Configuración general de las pruebas."
     ]
   ]
 };

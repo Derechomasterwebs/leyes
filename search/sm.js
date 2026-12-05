@@ -81,6 +81,12 @@ window.BOE_SEARCH_SHARDS["sm"] = {
       "title6",
       "art-100",
       "Artículo 100. La Comisión Nacional de los Mercados y la"
+    ],
+    [
+      "BOE-A-2024-3796",
+      "title1",
+      "art-7",
+      "Artículo 7. Secretaría General de Telecomunicaciones, I"
     ]
   ],
   "smjera": [
@@ -115,6 +121,18 @@ window.BOE_SEARCH_SHARDS["sm"] = {
       "title6",
       "art-75",
       "Artículo 75. Importes."
+    ],
+    [
+      "BOE-A-2023-11187",
+      "title4",
+      "art-31",
+      "Artículo 31. Reducción del precio del billete para jóve"
+    ],
+    [
+      "BOE-A-2023-11187",
+      "title4",
+      "art-35",
+      "Artículo 35. Reducción del precio del Pase Interrail pa"
     ]
   ],
   "smn": [
@@ -369,6 +387,68 @@ window.BOE_SEARCH_SHARDS["sm"] = {
       "title9",
       "art-304",
       "Artículo 304. Infracciones por incumplimiento de las ob"
+    ]
+  ],
+  "smssm": [
+    [
+      "BOE-A-2022-6047",
+      "title1",
+      "art-6",
+      "Artículo 6. Definiciones relativas a los documentos y a"
+    ],
+    [
+      "BOE-A-2022-6047",
+      "title2",
+      "art-11",
+      "Artículo 11. Requisitos generales para el departamento "
+    ],
+    [
+      "BOE-A-2022-6047",
+      "title2",
+      "art-24",
+      "Artículo 24. Requisitos generales para el departamento "
+    ],
+    [
+      "BOE-A-2022-6047",
+      "title2",
+      "art-25",
+      "Artículo 25. Oficial Radioelectrónico de Primera Clase "
+    ],
+    [
+      "BOE-A-2022-6047",
+      "title2",
+      "art-26",
+      "Artículo 26. Oficial Radioelectrónico de Segunda Clase "
+    ],
+    [
+      "BOE-A-2022-6047",
+      "title2",
+      "art-27",
+      "Artículo 27. Operador General del Sistema Mundial de So"
+    ],
+    [
+      "BOE-A-2022-6047",
+      "title2",
+      "art-28",
+      "Artículo 28. Operador Restringido del Sistema Mundial d"
+    ],
+    [
+      "BOE-A-2022-6047",
+      "title4",
+      "art-65",
+      "Artículo 65. Exigencia de reconocimiento de los títulos"
+    ],
+    [
+      "BOE-A-2022-6047",
+      "title7",
+      "art-91",
+      "Artículo 91. Patrón Portuario."
+    ],
+    [
+      "BOE-A-2022-6047",
+      "title7",
+      "art-93",
+      "Artículo 93. Patrón Profesional de Embarcaciones de Rec"
     ]
   ]
 };

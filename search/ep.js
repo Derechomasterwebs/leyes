@@ -67,6 +67,84 @@ window.BOE_SEARCH_SHARDS["ep"] = {
       "title3",
       "art-9",
       "Artículo 9. Obras audiovisuales europeas objeto de la o"
+    ],
+    [
+      "BOE-A-2026-3810",
+      "title3",
+      "art-13",
+      "Artículo 13. Línea de ayudas ICO-MAPA-SAECA BORRASCAS d"
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title5",
+      "art-11",
+      "Artículo 11. Caudales mínimos ecológicos."
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title5",
+      "art-12",
+      "Artículo 12. Caudales máximos ecológicos."
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title8",
+      "art-19-5",
+      "Artículo 19. Condiciones para admitir el deterioro temp"
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title9",
+      "art-52",
+      "Artículo 52. Sistemas generales de saneamiento urbano."
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title9",
+      "art-58",
+      "Artículo 58. Autorizaciones de vertido al dominio públi"
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title14",
+      "art-9-2",
+      "Artículo 9. Caudales mínimos ecológicos."
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title14",
+      "art-10-2",
+      "Artículo 10. Caudales máximos ecológicos."
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title17",
+      "art-22-4",
+      "Artículo 22. Condiciones para admitir el deterioro temp"
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title18",
+      "art-24-2",
+      "Artículo 24. Sistemas generales de saneamiento urbano."
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title18",
+      "art-43-8",
+      "Artículo 43. Medidas para reducir la contaminación proc"
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title19",
+      "art-38-4",
+      "Artículo 38. Organización y procedimiento para hacer ef"
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title21",
+      "art-10-11",
+      "Artículo 10. Definición del régimen de caudales ecológi"
     ]
   ],
   "epoca": [
@@ -141,6 +219,36 @@ window.BOE_SEARCH_SHARDS["ep"] = {
       "title7",
       "art-59",
       "Artículo 59."
+    ],
+    [
+      "BOE-A-2021-16031",
+      "title2",
+      "art-3",
+      "Artículo 3. Concepto de buque y embarcación histórico."
+    ],
+    [
+      "BOE-A-2021-16031",
+      "title2",
+      "art-4",
+      "Artículo 4. Concepto de barco clásico, de época o tradi"
+    ],
+    [
+      "BOE-A-2021-16031",
+      "title3",
+      "art-7",
+      "Artículo 7. Solicitud de inscripción en el Registro de "
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title21",
+      "art-13-11",
+      "Artículo 13. Requerimientos hídricos de lagos y zonas h"
+    ],
+    [
+      "BOE-A-2021-20730",
+      "title5",
+      "art-26",
+      "Artículo 26. Medidas específicas que deben cumplir los "
     ]
   ],
   "epidemiologica": [
@@ -251,6 +359,24 @@ window.BOE_SEARCH_SHARDS["ep"] = {
       "title2",
       "art-11",
       "Artículo 11. Coordinación administrativa."
+    ],
+    [
+      "BOE-A-2018-1869",
+      "title1",
+      "art-8",
+      "Artículo 8. Comarcas de especial riesgo."
+    ],
+    [
+      "BOE-A-1997-1853",
+      "title1",
+      "art-6",
+      "Artículo 6. Revisión."
+    ],
+    [
+      "BOE-A-1997-1853",
+      "title2",
+      "art-39",
+      "Artículo 39. Información sanitaria."
     ]
   ],
   "epigrafes": [
@@ -487,6 +613,18 @@ window.BOE_SEARCH_SHARDS["ep"] = {
       "title6",
       "art-36",
       "Artículo 36. Operaciones previas a la carga o la descar"
+    ],
+    [
+      "BOE-A-2026-3810",
+      "title4",
+      "art-21",
+      "Artículo 21. Línea de ayudas directas a empresas y prof"
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title18",
+      "art-31-4",
+      "Artículo 31. Normas generales sobre las autorizaciones "
     ]
   ],
   "epigrafe": [
@@ -885,6 +1023,90 @@ window.BOE_SEARCH_SHARDS["ep"] = {
       "title1",
       "art-14",
       "Artículo 14. Existencias estratégicas de hidrocarburos "
+    ],
+    [
+      "BOE-A-1994-28968",
+      "title1",
+      "art-4",
+      "Artículo 4. Integración de los Impuestos sobre Sociedad"
+    ],
+    [
+      "BOE-A-1994-28968",
+      "title1",
+      "art-19",
+      "Artículo 19. Exenciones, devoluciones y tipos reducidos"
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title2",
+      "art-2-6",
+      "Artículo 2. Definición de los sistemas de explotación d"
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title3",
+      "art-6-4",
+      "Artículo 6. Condiciones de referencia, límites de cambi"
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title9",
+      "art-24",
+      "Artículo 24. Condiciones mínimas para las concesiones d"
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title15",
+      "art-16-2",
+      "Artículo 16. Medidas para fomentar un uso eficiente y s"
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title15",
+      "art-14-4",
+      "Artículo 14. Otras reservas."
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title15",
+      "art-15-4",
+      "Artículo 15. Dotaciones objetivo para los distintos uso"
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title18",
+      "art-25-4",
+      "Artículo 25. Normas singulares sobre autorizaciones de "
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title18",
+      "art-33-4",
+      "Artículo 33. Medidas para la protección del estado de l"
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title18",
+      "art-34-4",
+      "Artículo 34. Condiciones específicas para el aprovecham"
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title18",
+      "art-36-4",
+      "Artículo 36. Costes unitarios del agua a los efectos de"
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title18",
+      "art-37-4",
+      "Artículo 37. Identificación de presas y canales con pos"
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title22",
+      "art-38-3",
+      "Artículo 38. Medidas relativas a las concesiones para r"
     ]
   ],
   "epocas": [
@@ -973,6 +1195,24 @@ window.BOE_SEARCH_SHARDS["ep"] = {
       "title4",
       "articulo-sesenta-y-dos",
       "Artículo sesenta y dos"
+    ],
+    [
+      "BOE-A-1974-1358",
+      "title1",
+      "art-9",
+      "Artículo 9."
+    ],
+    [
+      "BOE-A-1974-1358",
+      "title1",
+      "art-11",
+      "Artículo 11."
+    ],
+    [
+      "BOE-A-1997-1853",
+      "title2",
+      "art-38",
+      "Artículo 38. Colaboración con el Sistema Nacional de Sa"
     ]
   ],
   "epidemiologicos": [
@@ -1023,6 +1263,12 @@ window.BOE_SEARCH_SHARDS["ep"] = {
       "title2",
       "art-10",
       "Artículo 10. Actuaciones de las Administraciones públic"
+    ],
+    [
+      "BOE-A-1997-1853",
+      "title2",
+      "art-37",
+      "Artículo 37. Funciones de nivel superior."
     ]
   ],
   "epizootias": [
@@ -1079,6 +1325,12 @@ window.BOE_SEARCH_SHARDS["ep"] = {
       "title4",
       "art-66",
       "Artículo 66. Reactivos biológicos de diagnóstico."
+    ],
+    [
+      "BOE-A-2018-1869",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "episiotomia": [
@@ -1087,6 +1339,12 @@ window.BOE_SEARCH_SHARDS["ep"] = {
       "title3",
       "art-54",
       "Artículo 54. Ejercicio de las actividades profesionales"
+    ],
+    [
+      "BOE-A-2008-18702",
+      "title3",
+      "art-55",
+      "Artículo 55. Ejercicio de las actividades profesionales"
     ]
   ],
   "epndb": [
@@ -1121,6 +1379,24 @@ window.BOE_SEARCH_SHARDS["ep"] = {
       "title3",
       "art-9",
       "Artículo 9. Obras audiovisuales europeas objeto de la o"
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title22",
+      "art-46-2",
+      "Artículo 46. Riesgo de inundación y planificación terri"
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title23",
+      "art-9-4",
+      "Artículo 9. Régimen de caudales ecológicos."
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title25",
+      "art-11-5",
+      "Artículo 11. Normas complementarias para el mantenimien"
     ]
   ],
   "epidemiologia": [
@@ -1257,6 +1533,12 @@ window.BOE_SEARCH_SHARDS["ep"] = {
       "title5",
       "art-85",
       "Artículo 85. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2018-1869",
+      "title1",
+      "art-9",
+      "Artículo 9. Funciones del veterinario oficial, autoriza"
     ]
   ],
   "epizootiologicos": [
@@ -1315,6 +1597,110 @@ window.BOE_SEARCH_SHARDS["ep"] = {
       "title3",
       "art-17-ter",
       "Artículo 17 ter."
+    ]
+  ],
+  "epep102": [
+    [
+      "BOE-A-2010-2694",
+      "title4",
+      "art-14",
+      "Artículo 14. Estructura de los ciclos inicial y final d"
+    ]
+  ],
+  "epep104": [
+    [
+      "BOE-A-2010-2694",
+      "title4",
+      "art-14",
+      "Artículo 14. Estructura de los ciclos inicial y final d"
+    ]
+  ],
+  "epep103": [
+    [
+      "BOE-A-2010-2694",
+      "title4",
+      "art-14",
+      "Artículo 14. Estructura de los ciclos inicial y final d"
+    ]
+  ],
+  "epep105": [
+    [
+      "BOE-A-2010-2694",
+      "title4",
+      "art-14",
+      "Artículo 14. Estructura de los ciclos inicial y final d"
+    ]
+  ],
+  "epep206": [
+    [
+      "BOE-A-2010-2694",
+      "title4",
+      "art-14",
+      "Artículo 14. Estructura de los ciclos inicial y final d"
+    ]
+  ],
+  "epep204": [
+    [
+      "BOE-A-2010-2694",
+      "title4",
+      "art-14",
+      "Artículo 14. Estructura de los ciclos inicial y final d"
+    ]
+  ],
+  "epep202": [
+    [
+      "BOE-A-2010-2694",
+      "title4",
+      "art-14",
+      "Artículo 14. Estructura de los ciclos inicial y final d"
+    ]
+  ],
+  "epep205": [
+    [
+      "BOE-A-2010-2694",
+      "title4",
+      "art-14",
+      "Artículo 14. Estructura de los ciclos inicial y final d"
+    ]
+  ],
+  "epep207": [
+    [
+      "BOE-A-2010-2694",
+      "title4",
+      "art-14",
+      "Artículo 14. Estructura de los ciclos inicial y final d"
+    ]
+  ],
+  "epep106": [
+    [
+      "BOE-A-2010-2694",
+      "title4",
+      "art-14",
+      "Artículo 14. Estructura de los ciclos inicial y final d"
+    ]
+  ],
+  "epep203": [
+    [
+      "BOE-A-2010-2694",
+      "title4",
+      "art-14",
+      "Artículo 14. Estructura de los ciclos inicial y final d"
+    ]
+  ],
+  "epidermis": [
+    [
+      "BOE-A-1997-23067",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ]
+  ],
+  "eppo": [
+    [
+      "BOE-A-2021-20730",
+      "title5",
+      "art-26",
+      "Artículo 26. Medidas específicas que deben cumplir los "
     ]
   ]
 };

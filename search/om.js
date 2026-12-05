@@ -1853,6 +1853,120 @@ window.BOE_SEARCH_SHARDS["om"] = {
       "title4",
       "art-19",
       "Artículo 19. Rol de despacho y dotación."
+    ],
+    [
+      "BOE-A-2022-6047",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones relativas a los instrumentos i"
+    ],
+    [
+      "BOE-A-2022-6047",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones relativas a las personas y a l"
+    ],
+    [
+      "BOE-A-2022-6047",
+      "title3",
+      "art-31",
+      "Artículo 31. Programas de formación y evaluación."
+    ],
+    [
+      "BOE-A-2022-6047",
+      "title4",
+      "art-70",
+      "Artículo 70. Condiciones previas al reconocimiento de l"
+    ],
+    [
+      "BOE-A-2022-6047",
+      "title4",
+      "art-71",
+      "Artículo 71. Reconocimiento de un tercer país."
+    ],
+    [
+      "BOE-A-2022-6047",
+      "title5",
+      "art-78",
+      "Artículo 78. Remisión de la información relativa a la c"
+    ],
+    [
+      "BOE-A-1989-3496",
+      "title2",
+      "art-3",
+      "Art. 3. Definiciones."
+    ],
+    [
+      "BOE-A-1989-3496",
+      "title2",
+      "art-12",
+      "Art. 12. Centro de control de emergencias."
+    ],
+    [
+      "BOE-A-1989-3496",
+      "title2",
+      "art-14",
+      "Art. 14. Informes anexos a la solicitud."
+    ],
+    [
+      "BOE-A-1989-3496",
+      "title2",
+      "art-26",
+      "Art. 26. Obligaciones del Capitán."
+    ],
+    [
+      "BOE-A-1989-3496",
+      "title4",
+      "art-58",
+      "Art. 58. Emergencias."
+    ],
+    [
+      "BOE-A-1989-3496",
+      "title4",
+      "art-63",
+      "Art. 63. Emergencias."
+    ],
+    [
+      "BOE-A-1989-3496",
+      "title4",
+      "art-66",
+      "Art. 66. Mercancías de esta clase a granel."
+    ],
+    [
+      "BOE-A-1989-3496",
+      "title4",
+      "art-68",
+      "Art. 68. Emergencias."
+    ],
+    [
+      "BOE-A-1989-3496",
+      "title4",
+      "art-76",
+      "Art. 76. Emergencias. Clase 6.1."
+    ],
+    [
+      "BOE-A-1989-3496",
+      "title4",
+      "art-78",
+      "Art. 78. Emergencias. Clase 6.2."
+    ],
+    [
+      "BOE-A-1989-3496",
+      "title4",
+      "art-91",
+      "Art. 91. Emergencias."
+    ],
+    [
+      "BOE-A-1989-3496",
+      "title4",
+      "art-108",
+      "Art. 108. Emergencias."
+    ],
+    [
+      "BOE-A-1989-3496",
+      "title5",
+      "art-113",
+      "Art. 113. Emergencias."
     ]
   ],
   "omitidos": [
@@ -1885,6 +1999,12 @@ window.BOE_SEARCH_SHARDS["om"] = {
       "title4",
       "art-203",
       "Artículo 203 (1)."
+    ],
+    [
+      "BOE-A-2014-4742",
+      "title6",
+      "art-51",
+      "Artículo 51. Declaración por las entidades de crédito."
     ]
   ],
   "omitir": [
@@ -1965,6 +2085,18 @@ window.BOE_SEARCH_SHARDS["om"] = {
       "title2",
       "articulo-ciento-cuarenta-delitos-por-abuso-de-oficio-o-false",
       "Artículo ciento cuarenta. Delitos por abuso de oficio o"
+    ],
+    [
+      "BOE-A-2014-4742",
+      "title3",
+      "art-12",
+      "Artículo 12. Diligencia debida y prohibición de revelac"
+    ],
+    [
+      "BOE-A-2007-22306",
+      "title13",
+      "art-126",
+      "Artículo 126. Infracciones de los asegurados y benefici"
     ]
   ],
   "omitido": [
@@ -2105,6 +2237,12 @@ window.BOE_SEARCH_SHARDS["om"] = {
       "title5",
       "art-153",
       "Artículo 153. Control de presentación de declaraciones,"
+    ],
+    [
+      "BOE-A-1994-28968",
+      "title1",
+      "art-9",
+      "Artículo 9. Deducción por doble imposición internaciona"
     ]
   ],
   "omitida": [
@@ -2467,6 +2605,20 @@ window.BOE_SEARCH_SHARDS["om"] = {
       "title5",
       "art-153",
       "Artículo 153. Control de presentación de declaraciones,"
+    ]
+  ],
+  "omnivoros": [
+    [
+      "BOE-A-2018-1869",
+      "title1",
+      "art-6",
+      "Artículo 6. Transporte y eliminación de material de rie"
+    ],
+    [
+      "BOE-A-2018-1869",
+      "title1",
+      "art-7",
+      "Artículo 7. Transporte y eliminación de material de rie"
     ]
   ]
 };

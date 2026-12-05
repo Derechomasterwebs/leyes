@@ -6843,6 +6843,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title4",
       "art-111",
       "Artículo 111. La representación voluntaria."
+    ],
+    [
+      "BOE-A-2007-22306",
+      "title10",
+      "art-90",
+      "Artículo 90. Beneficiarios."
     ]
   ],
   "obstaculo": [
@@ -7181,6 +7187,42 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title9",
       "art-157",
       "Artículo 157"
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title9",
+      "art-33-5",
+      "Artículo 33. Vertidos de aguas residuales."
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title9",
+      "art-34-5",
+      "Artículo 34. Desbordamientos de las redes de saneamient"
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title18",
+      "art-27-4",
+      "Artículo 27. Condicionado particular para extracción de"
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title18",
+      "art-44-6",
+      "Artículo 44. Normas generales relativas a autorizacione"
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title31",
+      "art-36-7",
+      "Artículo 36. Caudal sólido."
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title31",
+      "art-37-7",
+      "Artículo 37. Condicionado particular para extracción de"
     ]
   ],
   "obstante": [
@@ -11109,6 +11151,18 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title5",
       "art-92",
       "Artículo 92. Autorizaciones."
+    ],
+    [
+      "BOE-A-2007-22306",
+      "title2",
+      "art-2",
+      "Artículo 2. Campo de aplicación."
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title9",
+      "art-36-5",
+      "Artículo 36. Medidas de protección contra la contaminac"
     ]
   ],
   "obtenidos": [
@@ -14321,6 +14375,24 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title1",
       "art-17",
       "Artículo 17. Contabilización de existencias mínimas de "
+    ],
+    [
+      "BOE-A-2014-4742",
+      "title5",
+      "art-34",
+      "Artículo 34. Adecuación de los procedimientos de contro"
+    ],
+    [
+      "BOE-A-2022-6047",
+      "title2",
+      "art-9",
+      "Artículo 9. Normas comunes sobre obtención de títulos p"
+    ],
+    [
+      "BOE-A-2007-22306",
+      "title2",
+      "art-2",
+      "Artículo 2. Campo de aplicación."
     ]
   ],
   "obstruccion": [
@@ -14671,6 +14743,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title2",
       "art-35",
       "Artículo 35. Mantenimiento y control posterior a la cla"
+    ],
+    [
+      "BOE-A-1989-3496",
+      "title2",
+      "art-30",
+      "Art. 30. Obligaciones del operador del muelle."
     ]
   ],
   "obstaculizacion": [
@@ -17047,6 +17125,60 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title1",
       "art-3",
       "Artículo 3. Retribución de las actividades de transport"
+    ],
+    [
+      "BOE-A-2023-11187",
+      "title2",
+      "art-6",
+      "Artículo 6. Ayudas directas a sectores agrícolas."
+    ],
+    [
+      "BOE-A-2022-6047",
+      "title7",
+      "art-92",
+      "Artículo 92. Mecánico Portuario."
+    ],
+    [
+      "BOE-A-2007-22306",
+      "title4",
+      "art-28",
+      "Artículo 28. Cotización individual."
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title5",
+      "art-11",
+      "Artículo 11. Caudales mínimos ecológicos."
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title14",
+      "art-9-2",
+      "Artículo 9. Caudales mínimos ecológicos."
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title15",
+      "art-28-11",
+      "Artículo 28. Dotaciones de agua para regadío."
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title22",
+      "art-50-2",
+      "Artículo 50. Valoración de daños al dominio público hid"
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title31",
+      "art-50-3",
+      "Artículo 50. Medidas relativas a los usos privativos po"
+    ],
+    [
+      "BOE-A-1974-1358",
+      "title1",
+      "art-46",
+      "Artículo 46."
     ]
   ],
   "observatorio": [
@@ -18457,6 +18589,60 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title1",
       "art-5",
       "Artículo 5. Secretaría General de Formación Profesional"
+    ],
+    [
+      "BOE-A-2015-12738",
+      "title3",
+      "art-7",
+      "Artículo 7. Competencias profesionales, personales y so"
+    ],
+    [
+      "BOE-A-2015-12738",
+      "title3",
+      "art-11",
+      "Artículo 11. Competencias profesionales, personales y s"
+    ],
+    [
+      "BOE-A-1966-21116",
+      "title2",
+      "articulo-noveno-duracion-del-periodo-de-observacion-en-enfer",
+      "Artículo noveno. Duración del periodo de observación en"
+    ],
+    [
+      "BOE-A-2007-22306",
+      "title7",
+      "art-67",
+      "Artículo 67. Contingencias Protegidas."
+    ],
+    [
+      "BOE-A-2007-22306",
+      "title7",
+      "art-69",
+      "Artículo 69. Situaciones de Incapacidad Temporal."
+    ],
+    [
+      "BOE-A-2007-22306",
+      "title7",
+      "art-70",
+      "Artículo 70. Duración de las situaciones de incapacidad"
+    ],
+    [
+      "BOE-A-1994-28968",
+      "title2",
+      "art-32",
+      "Artículo 32. Reordenación de la acción protectora del s"
+    ],
+    [
+      "BOE-A-1994-28968",
+      "title2",
+      "art-50",
+      "Artículo 50. Régimen Especial de Seguridad Social de lo"
+    ],
+    [
+      "BOE-A-1994-28968",
+      "title2",
+      "art-51",
+      "Artículo 51. Régimen Especial de la Seguridad Social de"
     ]
   ],
   "obtenida": [
@@ -20039,6 +20225,42 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title3",
       "art-23",
       "Artículo 23."
+    ],
+    [
+      "BOE-A-1989-3496",
+      "title2",
+      "art-19",
+      "Art. 19. Tráficos de obligada realización."
+    ],
+    [
+      "BOE-A-1989-3496",
+      "title4",
+      "art-80",
+      "Art. 80. Definiciones."
+    ],
+    [
+      "BOE-A-1997-23067",
+      "title5",
+      "art-15",
+      "Artículo 15. Etiquetado."
+    ],
+    [
+      "BOE-A-2007-22306",
+      "title2",
+      "art-2",
+      "Artículo 2. Campo de aplicación."
+    ],
+    [
+      "BOE-A-2007-22306",
+      "title10",
+      "art-98",
+      "Artículo 98. Beneficiarios."
+    ],
+    [
+      "BOE-A-1974-1358",
+      "title1",
+      "art-9",
+      "Artículo 9."
     ]
   ],
   "obligatoria": [
@@ -21555,6 +21777,24 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title4",
       "art-33",
       "Artículo 33. Medidas extraordinarias aplicables a las p"
+    ],
+    [
+      "BOE-A-2007-22306",
+      "title13",
+      "art-126",
+      "Artículo 126. Infracciones de los asegurados y benefici"
+    ],
+    [
+      "BOE-A-1994-28968",
+      "title2",
+      "art-39",
+      "Artículo 39. Modificaciones en materia de Mutuas de Acc"
+    ],
+    [
+      "BOE-A-1997-1853",
+      "title2",
+      "art-29",
+      "Artículo 29. Ámbito de aplicación."
     ]
   ],
   "obtendran": [
@@ -21725,6 +21965,18 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title7",
       "art-68",
       "Artículo 68."
+    ],
+    [
+      "BOE-A-2014-4742",
+      "title3",
+      "art-5",
+      "Artículo 5. Identificación formal en el ámbito del segu"
+    ],
+    [
+      "BOE-A-2022-6047",
+      "title2",
+      "art-20",
+      "Artículo 20. Oficial de Máquinas de Segunda Clase de la"
     ]
   ],
   "obran": [
@@ -22143,6 +22395,72 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title7",
       "art-51",
       "Artículo 51."
+    ],
+    [
+      "BOE-A-2010-13562",
+      "title3",
+      "art-13",
+      "Artículo 13. Entorno profesional, laboral y deportivo d"
+    ],
+    [
+      "BOE-A-2010-13562",
+      "title5",
+      "art-27",
+      "Artículo 27. Exención de la superación de la prueba de "
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title9",
+      "art-53",
+      "Artículo 53. Vertidos procedentes de industrias y de zo"
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title18",
+      "art-25-2",
+      "Artículo 25. Vertidos procedentes de industrias y de zo"
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title18",
+      "art-25-4",
+      "Artículo 25. Normas singulares sobre autorizaciones de "
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title18",
+      "art-33-10",
+      "Artículo 33. Mejora de la morfología y calidad ambienta"
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title18",
+      "art-58-3",
+      "Artículo 58. Riesgo de inundación y planificación terri"
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title22",
+      "art-27-3",
+      "Artículo 27. Vertidos procedentes de zonas industriales"
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title22",
+      "art-46-2",
+      "Artículo 46. Riesgo de inundación y planificación terri"
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title31",
+      "art-34-7",
+      "Artículo 34. Ruptura de la continuidad del cauce."
+    ],
+    [
+      "BOE-A-2026-18509",
+      "title2",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "observada": [
@@ -22187,6 +22505,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title5",
       "art-145",
       "Artículo 145. Procedimiento de rectificación censal."
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title18",
+      "art-30-6",
+      "Artículo 30. Protección de las aguas subterráneas frent"
     ]
   ],
   "obtenga": [
@@ -23277,6 +23601,30 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title3",
       "art-5-2",
       "Artículo 5. Ámbito territorial."
+    ],
+    [
+      "BOE-A-1985-26788",
+      "title3",
+      "art-11",
+      "Artículo 11."
+    ],
+    [
+      "BOE-A-1985-26788",
+      "title3",
+      "art-14",
+      "Artículo 14."
+    ],
+    [
+      "BOE-A-1985-26788",
+      "title3",
+      "art-16",
+      "Artículo 16."
+    ],
+    [
+      "BOE-A-1981-12421",
+      "title2",
+      "art-1",
+      "Artículo 1."
     ]
   ],
   "observados": [
@@ -23435,6 +23783,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title1",
       "art-14",
       "Artículo 14. Existencias estratégicas de hidrocarburos "
+    ],
+    [
+      "BOE-A-2014-4742",
+      "title5",
+      "art-33",
+      "Artículo 33. Manual de prevención."
     ]
   ],
   "obrantes": [
@@ -23641,6 +23995,30 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title4",
       "art-38",
       "Artículo 38."
+    ],
+    [
+      "BOE-A-2014-4742",
+      "title6",
+      "art-52",
+      "Artículo 52. Consultas y accesos al Fichero de Titulari"
+    ],
+    [
+      "BOE-A-2026-20264",
+      "title1",
+      "art-3",
+      "Artículo único. Requisitos y procedimiento para el rein"
+    ],
+    [
+      "BOE-A-1966-21116",
+      "title3",
+      "articulo-doce-cuantia-de-las-prestaciones",
+      "Artículo doce. Cuantía de las prestaciones."
+    ],
+    [
+      "BOE-A-1997-1853",
+      "title2",
+      "art-28",
+      "Artículo 28. Registro."
     ]
   ],
   "observar": [
@@ -23967,6 +24345,24 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title2",
       "art-37",
       "Artículo 37. Política de prevención de accidentes grave"
+    ],
+    [
+      "BOE-A-2022-6047",
+      "title8",
+      "art-97",
+      "Artículo 97. Objeto y contenido de las inspecciones en "
+    ],
+    [
+      "BOE-A-1989-3496",
+      "title4",
+      "art-85",
+      "Art. 85. Control del personal."
+    ],
+    [
+      "BOE-A-2024-22929",
+      "title2",
+      "art-4",
+      "Artículo 4. Principios de actuación de la Agencia."
     ]
   ],
   "observaran": [
@@ -24425,6 +24821,18 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title5",
       "art-134",
       "Artículo 134. Especialidades del procedimiento iniciado"
+    ],
+    [
+      "BOE-A-2022-6047",
+      "title3",
+      "art-35",
+      "Artículo 35. Formación y evaluación con simuladores."
+    ],
+    [
+      "BOE-A-1974-1358",
+      "title1",
+      "art-38",
+      "Artículo 38."
     ]
   ],
   "observarse": [
@@ -24577,6 +24985,36 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title3",
       "art-20",
       "Artículo 20. Costes de operación y mantenimiento activa"
+    ],
+    [
+      "BOE-A-1966-21116",
+      "title3",
+      "articulo-veintiseis-normas-particulares-para-la-silicosis",
+      "Artículo veintiséis. Normas particulares para la silico"
+    ],
+    [
+      "BOE-A-1997-23067",
+      "title5",
+      "art-15",
+      "Artículo 15. Etiquetado."
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title18",
+      "art-30-4",
+      "Artículo 30. Normas generales sobre las autorizaciones "
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title22",
+      "art-36-3",
+      "Artículo 36. Medidas relativas a los usos del agua, del"
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title31",
+      "art-44-4",
+      "Artículo 44. Condicionantes a los aprovechamientos subt"
     ]
   ],
   "obedezca": [
@@ -26143,6 +26581,42 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title14",
       "art-54",
       "Art. 54."
+    ],
+    [
+      "BOE-A-2014-4742",
+      "title5",
+      "art-40",
+      "Artículo 40. Altos estándares éticos en la contratación"
+    ],
+    [
+      "BOE-A-2024-22929",
+      "title4",
+      "art-14",
+      "Artículo 14. La Comisión de Control."
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title17",
+      "art-20-3",
+      "Artículo 20. Objetivos medioambientales para las masas "
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title18",
+      "art-34-4",
+      "Artículo 34. Condiciones específicas para el aprovecham"
+    ],
+    [
+      "BOE-A-2013-9212",
+      "title3",
+      "art-10",
+      "Artículo 10. Funciones de la Secretaría del Consejo."
+    ],
+    [
+      "BOE-A-2017-2743",
+      "title4",
+      "art-14",
+      "Artículo 14. Ejercicio de la diligencia debida por los "
     ]
   ],
   "obligada": [
@@ -27827,6 +28301,42 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title2",
       "art-11",
       "Artículo 11. Contenido del derecho de propiedad de la v"
+    ],
+    [
+      "BOE-A-2022-6047",
+      "title3",
+      "art-57",
+      "Artículo 57. Órganos de supervisión y de evaluación."
+    ],
+    [
+      "BOE-A-2026-20270",
+      "title1",
+      "art-5",
+      "Artículo 5. Mesa de Coordinación de Laboratorios de San"
+    ],
+    [
+      "BOE-A-1994-28968",
+      "title3",
+      "art-64",
+      "Artículo 64. Provisión de puestos de trabajo reservados"
+    ],
+    [
+      "BOE-A-2024-22929",
+      "title4",
+      "art-10",
+      "Artículo 10. El Consejo Rector."
+    ],
+    [
+      "BOE-A-2024-22929",
+      "title4",
+      "art-14",
+      "Artículo 14. La Comisión de Control."
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title9",
+      "art-22",
+      "Artículo 22. Modificación y revisión de los caudales co"
     ]
   ],
   "objetos": [
@@ -28693,6 +29203,42 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title7",
       "art-70",
       "Artículo 70."
+    ],
+    [
+      "BOE-A-2014-4742",
+      "title3",
+      "art-18",
+      "Artículo 18. Compraventa minorista."
+    ],
+    [
+      "BOE-A-2011-15039",
+      "title7",
+      "art-61",
+      "Artículo 61. Defensa del honor y la dignidad de las víc"
+    ],
+    [
+      "BOE-A-1994-28968",
+      "title1",
+      "art-15",
+      "Artículo 15. Deducciones."
+    ],
+    [
+      "BOE-A-1994-28968",
+      "title1",
+      "art-17",
+      "Artículo 17. Régimen especial de bienes usados, objetos"
+    ],
+    [
+      "BOE-A-1974-1358",
+      "title1",
+      "art-52",
+      "Artículo 52."
+    ],
+    [
+      "BOE-A-2021-20730",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
     ]
   ],
   "obtenerse": [
@@ -29127,6 +29673,24 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title2",
       "art-6",
       "Artículo 6. Actividades propias."
+    ],
+    [
+      "BOE-A-2014-4742",
+      "title3",
+      "art-6",
+      "Artículo 6. Documentos fehacientes a efectos de identif"
+    ],
+    [
+      "BOE-A-2014-4742",
+      "title3",
+      "art-9",
+      "Artículo 9. Identificación del titular real."
+    ],
+    [
+      "BOE-A-1974-1358",
+      "title1",
+      "art-10",
+      "Artículo 10."
     ]
   ],
   "observando": [
@@ -29267,6 +29831,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title9",
       "art-183",
       "Artículo 183. Principios de las relaciones entre las Ad"
+    ],
+    [
+      "BOE-A-2022-6047",
+      "title3",
+      "art-46",
+      "Artículo 46. Programa de formación a bordo y en el empl"
     ]
   ],
   "obsta": [
@@ -31335,6 +31905,36 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title7",
       "art-75",
       "Artículo 75."
+    ],
+    [
+      "BOE-A-2022-6047",
+      "title8",
+      "art-97",
+      "Artículo 97. Objeto y contenido de las inspecciones en "
+    ],
+    [
+      "BOE-A-1974-1358",
+      "title1",
+      "art-56",
+      "Artículo 56."
+    ],
+    [
+      "BOE-A-2021-20730",
+      "title5",
+      "art-26",
+      "Artículo 26. Medidas específicas que deben cumplir los "
+    ],
+    [
+      "BOE-A-2018-1869",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2008-18702",
+      "title3",
+      "art-25",
+      "Artículo 25. Dispensa de medidas compensatorias en virt"
     ]
   ],
   "obren": [
@@ -31853,6 +32453,36 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title6",
       "art-18",
       "Artículo 18. Procedimiento sancionador."
+    ],
+    [
+      "BOE-A-2023-11187",
+      "title2",
+      "art-6",
+      "Artículo 6. Ayudas directas a sectores agrícolas."
+    ],
+    [
+      "BOE-A-2026-20388",
+      "title1",
+      "art-7",
+      "Artículo 7. Comunicación, incorporación y actualización"
+    ],
+    [
+      "BOE-A-2026-20264",
+      "title1",
+      "art-3",
+      "Artículo único. Requisitos y procedimiento para el rein"
+    ],
+    [
+      "BOE-A-2007-22306",
+      "title13",
+      "art-126",
+      "Artículo 126. Infracciones de los asegurados y benefici"
+    ],
+    [
+      "BOE-A-1997-1853",
+      "title2",
+      "art-28",
+      "Artículo 28. Registro."
     ]
   ],
   "objecion": [
@@ -33025,6 +33655,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title7",
       "art-62",
       "Artículo 62."
+    ],
+    [
+      "BOE-A-1989-3496",
+      "title4",
+      "art-71",
+      "Art. 71. Manipulación."
     ]
   ],
   "obtuviera": [
@@ -33263,6 +33899,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title3",
       "art-55",
       "Artículo 55. Disposiciones generales."
+    ],
+    [
+      "BOE-A-2015-4605",
+      "title1",
+      "articulo-segundo-modificacion-de-la-ley-de-enjuiciamiento-cr",
+      "Artículo segundo. Modificación de la Ley de Enjuiciamie"
     ]
   ],
   "obtuviese": [
@@ -33507,6 +34149,18 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title3",
       "art-10",
       "Artículo 10. Ordenación e integración de conjuntos."
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title21",
+      "art-10-7",
+      "Artículo 10. Régimen de caudales ecológicos. Componente"
+    ],
+    [
+      "BOE-A-1981-12421",
+      "title3",
+      "art-3",
+      "Artículo 3. Grasas animales."
     ]
   ],
   "observara": [
@@ -33725,6 +34379,36 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title7",
       "art-48",
       "Artículo 48. Régimen contable y de información económic"
+    ],
+    [
+      "BOE-A-2024-22929",
+      "title2",
+      "art-4",
+      "Artículo 4. Principios de actuación de la Agencia."
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title8",
+      "art-19",
+      "Artículo 19. Condiciones para las nuevas modificaciones"
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title17",
+      "art-20-2",
+      "Artículo 20. Condiciones para las nuevas modificaciones"
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title17",
+      "art-21-3",
+      "Artículo 21. Condiciones para las nuevas modificaciones"
+    ],
+    [
+      "BOE-A-2013-9212",
+      "title5",
+      "art-44",
+      "Artículo 44. Régimen de contabilidad aplicable."
     ]
   ],
   "observan": [
@@ -33739,6 +34423,18 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title7",
       "art-94",
       "Artículo 94. Policía de aguas."
+    ],
+    [
+      "BOE-A-1989-3496",
+      "title5",
+      "art-110",
+      "Art. 110. Manipulación."
+    ],
+    [
+      "BOE-A-2021-20730",
+      "title5",
+      "art-26",
+      "Artículo 26. Medidas específicas que deben cumplir los "
     ]
   ],
   "obli": [
@@ -33905,6 +34601,18 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title4",
       "art-103",
       "Artículo 103. Períodos de interrupción justificada."
+    ],
+    [
+      "BOE-A-2007-22306",
+      "title6",
+      "art-58",
+      "Artículo 58. Contenido de la asistencia hospitalaria."
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title43",
+      "art-24-12",
+      "Artículo 24. Criterios para nuevos aprovechamientos y a"
     ]
   ],
   "observen": [
@@ -34033,6 +34741,18 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title6",
       "art-140",
       "Artículo 140. Enajenación de inmuebles litigiosos."
+    ],
+    [
+      "BOE-A-1989-3496",
+      "title7",
+      "art-126",
+      "Art. 126. Emergencias imprevistas."
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title12",
+      "art-74",
+      "Artículo 74. Revisión del Plan Hidrológico."
     ]
   ],
   "obre": [
@@ -34233,6 +34953,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title5",
       "art-153",
       "Artículo 153. Control de presentación de declaraciones,"
+    ],
+    [
+      "BOE-A-2014-4742",
+      "title6",
+      "art-56",
+      "Artículo 56. Iniciación de actuaciones previas."
     ]
   ],
   "obstara": [
@@ -34289,6 +35015,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title3",
       "art-12",
       "Artículo 12. Declaración de Manifestación Representativ"
+    ],
+    [
+      "BOE-A-1994-28968",
+      "title2",
+      "art-34",
+      "Artículo 34. Modificación de la regulación de la invali"
     ]
   ],
   "observadas": [
@@ -34423,6 +35155,18 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title4",
       "art-16",
       "Artículo 16. Funciones del Consejo Rector."
+    ],
+    [
+      "BOE-A-2024-22929",
+      "title4",
+      "art-11",
+      "Artículo 11. Funciones del Consejo Rector."
+    ],
+    [
+      "BOE-A-1997-1853",
+      "title1",
+      "art-22-bis",
+      "Artículo 22 bis. Presencia de los recursos preventivos."
     ]
   ],
   "objetivamente": [
@@ -34825,6 +35569,18 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title1",
       "art-5",
       "Artículo 5."
+    ],
+    [
+      "BOE-A-2022-6047",
+      "title6",
+      "art-86",
+      "Artículo 86. Obligaciones de los miembros de la dotació"
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title22",
+      "art-27-3",
+      "Artículo 27. Vertidos procedentes de zonas industriales"
     ]
   ],
   "obrase": [
@@ -34933,6 +35689,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title3",
       "art-9",
       "Artículo 9. Constitución de conjuntos."
+    ],
+    [
+      "BOE-A-2007-22306",
+      "title2",
+      "art-7",
+      "Artículo 7. Viudos y huérfanos."
     ]
   ],
   "obligara": [
@@ -35209,6 +35971,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title2",
       "art-16",
       "Artículo 16."
+    ],
+    [
+      "BOE-A-2011-15039",
+      "title4",
+      "art-37",
+      "Artículo 37. Tratamiento específico en materia de vivie"
     ]
   ],
   "observaren": [
@@ -35333,6 +36101,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title3",
       "art-40",
       "Artículo 40. Utilidad pública y derecho de tanteo y ret"
+    ],
+    [
+      "BOE-A-1989-3496",
+      "title4",
+      "art-43",
+      "Art. 43. Explosivos de compatibilidad «L»."
     ]
   ],
   "obsolescencia": [
@@ -35379,6 +36153,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title10",
       "art-136",
       "Artículo 136. Concepto de bienes usados, objetos de art"
+    ],
+    [
+      "BOE-A-1994-28968",
+      "title1",
+      "art-17",
+      "Artículo 17. Régimen especial de bienes usados, objetos"
     ]
   ],
   "obliterar": [
@@ -35387,6 +36167,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title10",
       "art-136",
       "Artículo 136. Concepto de bienes usados, objetos de art"
+    ],
+    [
+      "BOE-A-1994-28968",
+      "title1",
+      "art-17",
+      "Artículo 17. Régimen especial de bienes usados, objetos"
     ]
   ],
   "obligar": [
@@ -35467,6 +36253,18 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title9",
       "art-155",
       "Artículo 155"
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title9",
+      "art-53",
+      "Artículo 53. Vertidos procedentes de industrias y de zo"
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title18",
+      "art-25-2",
+      "Artículo 25. Vertidos procedentes de industrias y de zo"
     ]
   ],
   "obstaculicen": [
@@ -35731,6 +36529,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title3",
       "articulo-ciento-setenta-y-dos",
       "Artículo ciento setenta y dos"
+    ],
+    [
+      "BOE-A-1997-1853",
+      "title1",
+      "art-3",
+      "Artículo 3. Definición."
     ]
   ],
   "obedecieren": [
@@ -35953,6 +36757,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title4",
       "art-81",
       "Artículo 81. Calificación de la documentación y defecto"
+    ],
+    [
+      "BOE-A-1974-1358",
+      "title1",
+      "art-35",
+      "Artículo 35."
     ]
   ],
   "obstaculizado": [
@@ -36503,6 +37313,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title4",
       "art-11",
       "Artículo 11. Títulos de Doctor."
+    ],
+    [
+      "BOE-A-2021-18142",
+      "title3",
+      "art-8",
+      "Artículo 8. Entorno profesional, laboral y deportivo de"
     ]
   ],
   "obrante": [
@@ -36589,6 +37405,18 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title3",
       "art-23",
       "Artículo 23."
+    ],
+    [
+      "BOE-A-2014-4742",
+      "title4",
+      "art-25",
+      "Artículo 25. Examen especial."
+    ],
+    [
+      "BOE-A-2014-4742",
+      "title5",
+      "art-36",
+      "Artículo 36. Medidas de control interno a nivel de grup"
     ]
   ],
   "objetivadas": [
@@ -36783,6 +37611,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title4",
       "art-8",
       "Art. 8.º"
+    ],
+    [
+      "BOE-A-1997-1853",
+      "title1",
+      "art-22-bis",
+      "Artículo 22 bis. Presencia de los recursos preventivos."
     ]
   ],
   "obtendria": [
@@ -36843,6 +37677,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title6",
       "art-233",
       "Artículo 233. Inicio del expediente de reconstrucción d"
+    ],
+    [
+      "BOE-A-2011-15039",
+      "title3",
+      "art-28",
+      "Artículo 28. Procedimiento para la indemnización por da"
     ]
   ],
   "obligacional": [
@@ -37039,6 +37879,30 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title4",
       "art-26",
       "Artículo 26. Prevención en el ámbito familiar."
+    ],
+    [
+      "BOE-A-2008-18702",
+      "title3",
+      "art-45",
+      "Artículo 45. Derechos adquiridos específicos de las enf"
+    ],
+    [
+      "BOE-A-2008-18702",
+      "title3",
+      "art-53",
+      "Artículo 53. Formación de matrona."
+    ],
+    [
+      "BOE-A-2008-18702",
+      "title3",
+      "art-55",
+      "Artículo 55. Ejercicio de las actividades profesionales"
+    ],
+    [
+      "BOE-A-2008-18702",
+      "title3",
+      "art-58",
+      "Artículo 58. Derechos adquiridos específicos de las mat"
     ]
   ],
   "obstetricia": [
@@ -37083,6 +37947,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title3",
       "articulo-treinta-y-ocho",
       "Artículo treinta y ocho"
+    ],
+    [
+      "BOE-A-2008-18702",
+      "title3",
+      "art-53",
+      "Artículo 53. Formación de matrona."
     ]
   ],
   "obstetrica": [
@@ -37097,6 +37967,18 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title4",
       "art-26",
       "Artículo 26. Apoyo a entidades sociales especializadas."
+    ],
+    [
+      "BOE-A-2007-22306",
+      "title6",
+      "art-57",
+      "Artículo 57. Contenido de las prestaciones sanitarias."
+    ],
+    [
+      "BOE-A-2008-18702",
+      "title3",
+      "art-59",
+      "Artículo 59. Derechos adquiridos específicos de las mat"
     ]
   ],
   "obtentor": [
@@ -37257,6 +38139,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title4",
       "art-249",
       "Artículo 249 (1)."
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title15",
+      "art-13-10",
+      "Artículo 13. Asignación de recursos para usos y demanda"
     ]
   ],
   "obstativo": [
@@ -37639,6 +38527,24 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title4",
       "art-311",
       "Artículo 311 (1)."
+    ],
+    [
+      "BOE-A-1989-3496",
+      "title4",
+      "art-67",
+      "Art. 67. Manipulación."
+    ],
+    [
+      "BOE-A-1989-3496",
+      "title6",
+      "art-120",
+      "Art. 120. Condiciones de permanencia o almacenamiento."
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title40",
+      "art-67-2",
+      "Artículo 67. Seguimiento del Programa de Medidas."
     ]
   ],
   "obsequie": [
@@ -37739,6 +38645,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title8",
       "art-50",
       "Artículo 50. Infracciones por obstrucción a la labor in"
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title22",
+      "art-32-3",
+      "Artículo 32. Normas específicas para el otorgamiento de"
     ]
   ],
   "objetivado": [
@@ -37801,6 +38713,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title4",
       "art-22",
       "Artículo 22. Percepciones anejas a las pensiones de Cla"
+    ],
+    [
+      "BOE-A-1974-1358",
+      "title1",
+      "art-27",
+      "Artículo 27."
     ]
   ],
   "obviarse": [
@@ -37857,6 +38775,76 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title1",
       "art-11",
       "Artículo 11. Existencias mínimas de seguridad de produc"
+    ]
+  ],
+  "obedecer": [
+    [
+      "BOE-A-2014-4742",
+      "title5",
+      "art-33",
+      "Artículo 33. Manual de prevención."
+    ]
+  ],
+  "obstruyan": [
+    [
+      "BOE-A-2023-3511",
+      "title9",
+      "art-25",
+      "Artículo 25. Actuaciones menores de conservación en el "
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title18",
+      "art-37-2",
+      "Artículo 37. Actuaciones menores de conservación en el "
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title18",
+      "art-27-4",
+      "Artículo 27. Condicionado particular para extracción de"
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title18",
+      "art-30-4",
+      "Artículo 30. Normas generales sobre las autorizaciones "
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title18",
+      "art-33-10",
+      "Artículo 33. Mejora de la morfología y calidad ambienta"
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title22",
+      "art-36-3",
+      "Artículo 36. Medidas relativas a los usos del agua, del"
+    ]
+  ],
+  "obligadamente": [
+    [
+      "BOE-A-1974-1358",
+      "title1",
+      "art-51",
+      "Artículo 51."
+    ]
+  ],
+  "obstetras": [
+    [
+      "BOE-A-2008-18702",
+      "title3",
+      "art-53",
+      "Artículo 53. Formación de matrona."
+    ]
+  ],
+  "obvios": [
+    [
+      "BOE-A-2015-12894",
+      "title1",
+      "art-4",
+      "Artículo 4. Configuración general de las pruebas."
     ]
   ]
 };

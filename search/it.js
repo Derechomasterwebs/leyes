@@ -589,6 +589,120 @@ window.BOE_SEARCH_SHARDS["it"] = {
       "title5",
       "art-73",
       "Artículo 73. Objeto."
+    ],
+    [
+      "BOE-A-2020-343",
+      "title3",
+      "art-6",
+      "Artículo 6. Competencia general del ciclo de grado supe"
+    ],
+    [
+      "BOE-A-2020-343",
+      "title3",
+      "art-7",
+      "Artículo 7. Competencias profesionales, personales y so"
+    ],
+    [
+      "BOE-A-2022-6047",
+      "title6",
+      "art-89",
+      "Artículo 89. Tripulantes con funciones de asistencia al"
+    ],
+    [
+      "BOE-A-2010-13562",
+      "title3",
+      "art-8",
+      "Artículo 8. Competencias profesionales, personales y so"
+    ],
+    [
+      "BOE-A-2010-13562",
+      "title3",
+      "art-9",
+      "Artículo 9. Relación de cualificaciones y unidades de c"
+    ],
+    [
+      "BOE-A-2010-13562",
+      "title3",
+      "art-10",
+      "Artículo 10. Entorno profesional, laboral y deportivo d"
+    ],
+    [
+      "BOE-A-2010-13562",
+      "title3",
+      "art-14",
+      "Artículo 14. Competencia general del ciclo final de gra"
+    ],
+    [
+      "BOE-A-2010-13562",
+      "title3",
+      "art-15",
+      "Artículo 15. Competencias profesionales, personales y s"
+    ],
+    [
+      "BOE-A-2010-13562",
+      "title3",
+      "art-16",
+      "Artículo 16. Relación de cualificaciones y unidades de "
+    ],
+    [
+      "BOE-A-2010-13562",
+      "title4",
+      "art-18",
+      "Artículo 18. Estructura de los ciclos, inicial de grado"
+    ],
+    [
+      "BOE-A-2010-2694",
+      "title3",
+      "art-6",
+      "Artículo 6. Competencia general del ciclo inicial de gr"
+    ],
+    [
+      "BOE-A-2010-2694",
+      "title3",
+      "art-7",
+      "Artículo 7. Competencias profesionales, personales y so"
+    ],
+    [
+      "BOE-A-2010-2694",
+      "title3",
+      "art-10",
+      "Artículo 10. Competencia general del ciclo final de gra"
+    ],
+    [
+      "BOE-A-2010-2694",
+      "title3",
+      "art-11",
+      "Artículo 11. Competencias profesionales, personales y s"
+    ],
+    [
+      "BOE-A-2010-2694",
+      "title3",
+      "art-12",
+      "Artículo 12. Relación de cualificaciones y unidades de "
+    ],
+    [
+      "BOE-A-2010-2694",
+      "title3",
+      "art-13",
+      "Artículo 13. Entorno profesional, laboral y deportivo d"
+    ],
+    [
+      "BOE-A-2010-2694",
+      "title4",
+      "art-14",
+      "Artículo 14. Estructura de los ciclos inicial y final d"
+    ],
+    [
+      "BOE-A-2010-2694",
+      "title5",
+      "art-21",
+      "Artículo 21. Requisitos de acceso de carácter específic"
+    ],
+    [
+      "BOE-A-1989-3496",
+      "title2",
+      "art-23",
+      "Art. 23. Itinerarios de buques y vehículos."
     ]
   ],
   "itinerario": [
@@ -1257,6 +1371,30 @@ window.BOE_SEARCH_SHARDS["it"] = {
       "title2",
       "art-4",
       "Artículo 4."
+    ],
+    [
+      "BOE-A-2020-343",
+      "title3",
+      "art-7",
+      "Artículo 7. Competencias profesionales, personales y so"
+    ],
+    [
+      "BOE-A-1989-3496",
+      "title2",
+      "art-23",
+      "Art. 23. Itinerarios de buques y vehículos."
+    ],
+    [
+      "BOE-A-1989-3496",
+      "title2",
+      "art-36",
+      "Art. 36. Circulación y estancia de vehículos en la zona"
+    ],
+    [
+      "BOE-A-1974-1358",
+      "title1",
+      "art-27",
+      "Artículo 27."
     ]
   ],
   "itinerantes": [
@@ -1309,6 +1447,18 @@ window.BOE_SEARCH_SHARDS["it"] = {
       "title4",
       "art-68",
       "Artículo 68 (1)."
+    ],
+    [
+      "BOE-A-2008-18702",
+      "title3",
+      "art-49",
+      "Artículo 49. Derechos adquiridos específicos de los odo"
+    ],
+    [
+      "BOE-A-2008-18702",
+      "title3",
+      "art-50",
+      "Artículo 50. Derechos adquiridos específicos de los odo"
     ]
   ],
   "italiana": [
@@ -1523,6 +1673,12 @@ window.BOE_SEARCH_SHARDS["it"] = {
       "title3",
       "art-49",
       "Artículo 49. Derechos adquiridos específicos de los odo"
+    ],
+    [
+      "BOE-A-2008-18702",
+      "title3",
+      "art-50",
+      "Artículo 50. Derechos adquiridos específicos de los odo"
     ]
   ],
   "itinerancias": [
@@ -1599,6 +1755,12 @@ window.BOE_SEARCH_SHARDS["it"] = {
       "title8",
       "art-107",
       "Artículo 107. Infracciones graves."
+    ],
+    [
+      "BOE-A-2024-3796",
+      "title1",
+      "art-7",
+      "Artículo 7. Secretaría General de Telecomunicaciones, I"
     ]
   ],
   "its": [
@@ -1659,6 +1821,20 @@ window.BOE_SEARCH_SHARDS["it"] = {
       "title1",
       "art-3",
       "Artículo 3. Tipos de reconocimientos."
+    ]
+  ],
+  "it3": [
+    [
+      "BOE-A-2020-9272",
+      "title1",
+      "art-4",
+      "Artículo 4. Determinación de la viabilidad técnica y re"
+    ],
+    [
+      "BOE-A-2020-9272",
+      "title1",
+      "art-5",
+      "Artículo 5. Determinación de la viabilidad técnica y re"
     ]
   ]
 };

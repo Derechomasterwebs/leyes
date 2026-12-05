@@ -61,6 +61,30 @@ window.BOE_SEARCH_SHARDS["00"] = {
       "title4",
       "art-45-bis",
       "Artículo 45 bis. Incremento extraordinario de las pensi"
+    ],
+    [
+      "BOE-A-2023-11187",
+      "title2",
+      "art-10",
+      "Artículo 10. Dotación de créditos."
+    ],
+    [
+      "BOE-A-2026-3810",
+      "title3",
+      "art-9",
+      "Artículo 9. Ayuda extraordinaria para compensar la pérd"
+    ],
+    [
+      "BOE-A-2026-3810",
+      "title3",
+      "art-11",
+      "Artículo 11. Ayuda extraordinaria para incrementar la s"
+    ],
+    [
+      "BOE-A-2026-3810",
+      "title7",
+      "art-42",
+      "Artículo 42. Obras de emergencia para la reparación de "
     ]
   ]
 };

@@ -3005,6 +3005,36 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title5",
       "art-35",
       "Artículo 35. Ayudas a los servicios de transporte marít"
+    ],
+    [
+      "BOE-A-2022-6047",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones relativas a los buques."
+    ],
+    [
+      "BOE-A-2022-6047",
+      "title7",
+      "art-91",
+      "Artículo 91. Patrón Portuario."
+    ],
+    [
+      "BOE-A-2022-6047",
+      "title7",
+      "art-93",
+      "Artículo 93. Patrón Profesional de Embarcaciones de Rec"
+    ],
+    [
+      "BOE-A-2022-6047",
+      "title7",
+      "art-95",
+      "Artículo 95. Patrón de Embarcaciones de Socorrismo en P"
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title18",
+      "art-31-4",
+      "Artículo 31. Normas generales sobre las autorizaciones "
     ]
   ],
   "navegaciones": [
@@ -3127,6 +3157,72 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title5",
       "art-35",
       "Artículo 35. Ayudas a los servicios de transporte marít"
+    ],
+    [
+      "BOE-A-2021-16031",
+      "title5",
+      "art-16",
+      "Artículo 16. Requisitos de seguridad y de la protección"
+    ],
+    [
+      "BOE-A-2022-6047",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones relativas a los buques."
+    ],
+    [
+      "BOE-A-2022-6047",
+      "title2",
+      "art-14",
+      "Artículo 14. Piloto de Segunda Clase de la Marina Merca"
+    ],
+    [
+      "BOE-A-2022-6047",
+      "title2",
+      "art-15",
+      "Artículo 15. Patrón de Altura de la Marina Mercante."
+    ],
+    [
+      "BOE-A-2022-6047",
+      "title2",
+      "art-16",
+      "Artículo 16. Patrón de Litoral de la Marina Mercante."
+    ],
+    [
+      "BOE-A-2022-6047",
+      "title2",
+      "art-26",
+      "Artículo 26. Oficial Radioelectrónico de Segunda Clase "
+    ],
+    [
+      "BOE-A-2022-6047",
+      "title3",
+      "art-48",
+      "Artículo 48. Sucesión de periodos de embarco."
+    ],
+    [
+      "BOE-A-2022-6047",
+      "title6",
+      "art-80",
+      "Artículo 80. Obligaciones del naviero y del capitán."
+    ],
+    [
+      "BOE-A-2022-6047",
+      "title7",
+      "art-91",
+      "Artículo 91. Patrón Portuario."
+    ],
+    [
+      "BOE-A-2022-6047",
+      "title7",
+      "art-92",
+      "Artículo 92. Mecánico Portuario."
+    ],
+    [
+      "BOE-A-2022-6047",
+      "title7",
+      "art-93",
+      "Artículo 93. Patrón Profesional de Embarcaciones de Rec"
     ]
   ],
   "nacionales": [
@@ -4349,6 +4445,48 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title5",
       "art-22",
       "Artículo 22. Enrolamientos múltiples y simultáneos."
+    ],
+    [
+      "BOE-A-2021-16031",
+      "title3",
+      "art-6",
+      "Artículo 6. El Registro de buques y embarcaciones histó"
+    ],
+    [
+      "BOE-A-2021-16031",
+      "title3",
+      "art-7",
+      "Artículo 7. Solicitud de inscripción en el Registro de "
+    ],
+    [
+      "BOE-A-2022-6047",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2022-6047",
+      "title6",
+      "art-82",
+      "Artículo 82. Especialidades para los buques de pasaje."
+    ],
+    [
+      "BOE-A-2022-6047",
+      "title6",
+      "art-83",
+      "Artículo 83. Especialidades para los buques de pasaje d"
+    ],
+    [
+      "BOE-A-2022-6047",
+      "title6",
+      "art-85",
+      "Artículo 85. Disponibilidad a bordo de textos legales a"
+    ],
+    [
+      "BOE-A-1974-1358",
+      "title1",
+      "art-24",
+      "Artículo 24."
     ]
   ],
   "naviera": [
@@ -4501,6 +4639,18 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title2",
       "art-22",
       "Artículo 22. Prolongación voluntaria de los contratos t"
+    ],
+    [
+      "BOE-A-2022-6047",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones relativas a las personas y a l"
+    ],
+    [
+      "BOE-A-2022-6047",
+      "title4",
+      "art-68",
+      "Artículo 68. Procedimiento para el reconocimiento de lo"
     ]
   ],
   "navales": [
@@ -4581,6 +4731,36 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title2",
       "art-1-2",
       "Artículo 1. Escalas a integrar."
+    ],
+    [
+      "BOE-A-2021-16031",
+      "title3",
+      "art-6",
+      "Artículo 6. El Registro de buques y embarcaciones histó"
+    ],
+    [
+      "BOE-A-2021-16031",
+      "title3",
+      "art-9",
+      "Artículo 9. Valoración del carácter histórico de un buq"
+    ],
+    [
+      "BOE-A-2021-16031",
+      "title3",
+      "art-13",
+      "Artículo 13. Colaboración institucional."
+    ],
+    [
+      "BOE-A-2022-6047",
+      "title2",
+      "art-18",
+      "Artículo 18. Jefe de Máquinas de la Marina Mercante."
+    ],
+    [
+      "BOE-A-2022-6047",
+      "title2",
+      "art-20",
+      "Artículo 20. Oficial de Máquinas de Segunda Clase de la"
     ]
   ],
   "naturaleza": [
@@ -5533,6 +5713,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title3",
       "art-21",
       "Artículo 21. Competencias del Consejo de Gobierno."
+    ],
+    [
+      "BOE-A-2014-4742",
+      "title7",
+      "art-66",
+      "Artículo 66. Secretaría de la Comisión."
     ]
   ],
   "naviero": [
@@ -5673,6 +5859,54 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title6",
       "art-28",
       "Artículo 28. Buques que requieren autorización expresa "
+    ],
+    [
+      "BOE-A-2021-16031",
+      "title3",
+      "art-7",
+      "Artículo 7. Solicitud de inscripción en el Registro de "
+    ],
+    [
+      "BOE-A-2021-16031",
+      "title6",
+      "art-25",
+      "Artículo 25. Régimen de entradas y salidas del territor"
+    ],
+    [
+      "BOE-A-2022-6047",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones relativas a las personas y a l"
+    ],
+    [
+      "BOE-A-2022-6047",
+      "title3",
+      "art-42",
+      "Artículo 42. Condiciones para el embarque de los alumno"
+    ],
+    [
+      "BOE-A-2022-6047",
+      "title6",
+      "art-80",
+      "Artículo 80. Obligaciones del naviero y del capitán."
+    ],
+    [
+      "BOE-A-2022-6047",
+      "title6",
+      "art-81",
+      "Artículo 81. Instrucciones escritas sobre familiarizaci"
+    ],
+    [
+      "BOE-A-2022-6047",
+      "title6",
+      "art-88",
+      "Artículo 88. Idioma de trabajo en los buques."
+    ],
+    [
+      "BOE-A-2022-6047",
+      "title9",
+      "art-103",
+      "Artículo 103. Infracciones graves."
     ]
   ],
   "nacionalidad": [
@@ -6601,6 +6835,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title3",
       "art-15",
       "Artículo 15. Régimen de despacho simplificado."
+    ],
+    [
+      "BOE-A-2022-6047",
+      "title2",
+      "art-26",
+      "Artículo 26. Oficial Radioelectrónico de Segunda Clase "
     ]
   ],
   "nautica": [
@@ -6663,6 +6903,30 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title5",
       "art-38",
       "Artículo 38. Balizamiento de los artes menores."
+    ],
+    [
+      "BOE-A-2021-16031",
+      "title2",
+      "art-4",
+      "Artículo 4. Concepto de barco clásico, de época o tradi"
+    ],
+    [
+      "BOE-A-2022-6047",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones relativas a las personas y a l"
+    ],
+    [
+      "BOE-A-2022-6047",
+      "title2",
+      "art-12",
+      "Artículo 12. Capitán de la Marina Mercante."
+    ],
+    [
+      "BOE-A-2022-6047",
+      "title2",
+      "art-14",
+      "Artículo 14. Piloto de Segunda Clase de la Marina Merca"
     ]
   ],
   "naval": [
@@ -6773,6 +7037,66 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title2",
       "art-7",
       "Artículo 7. Régimen del personal de las Escalas de Comp"
+    ],
+    [
+      "BOE-A-2021-16031",
+      "title3",
+      "art-13",
+      "Artículo 13. Colaboración institucional."
+    ],
+    [
+      "BOE-A-2022-6047",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones relativas a las personas y a l"
+    ],
+    [
+      "BOE-A-2022-6047",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones relativas a los buques."
+    ],
+    [
+      "BOE-A-2022-6047",
+      "title2",
+      "art-8",
+      "Artículo 8. Títulos profesionales y tarjetas profesiona"
+    ],
+    [
+      "BOE-A-2022-6047",
+      "title2",
+      "art-22",
+      "Artículo 22. Mecánico Mayor Naval de la Marina Mercante"
+    ],
+    [
+      "BOE-A-2022-6047",
+      "title2",
+      "art-23",
+      "Artículo 23. Mecánico Naval de la Marina Mercante."
+    ],
+    [
+      "BOE-A-2022-6047",
+      "title2",
+      "art-25",
+      "Artículo 25. Oficial Radioelectrónico de Primera Clase "
+    ],
+    [
+      "BOE-A-2022-6047",
+      "title2",
+      "art-26",
+      "Artículo 26. Oficial Radioelectrónico de Segunda Clase "
+    ],
+    [
+      "BOE-A-2022-6047",
+      "title3",
+      "art-40",
+      "Artículo 40. Periodos de embarco para el acceso a títul"
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title9",
+      "art-40",
+      "Artículo 40. Cambio de uso y cambio de actividad en el "
     ]
   ],
   "navieros": [
@@ -6853,6 +7177,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title4",
       "art-14",
       "Artículo 14. Responsables de las infracciones."
+    ],
+    [
+      "BOE-A-2022-6047",
+      "title6",
+      "art-85",
+      "Artículo 85. Disponibilidad a bordo de textos legales a"
     ]
   ],
   "nacida": [
@@ -7017,6 +7347,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title4",
       "art-329",
       "Artículo 329 (1)."
+    ],
+    [
+      "BOE-A-1989-3496",
+      "title4",
+      "art-44",
+      "Art. 44. Exenciones."
     ]
   ],
   "navegable": [
@@ -7031,6 +7367,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title16",
       "art-298",
       "Artículo 298. Protección de la navegación libre."
+    ],
+    [
+      "BOE-A-2022-6047",
+      "title7",
+      "art-93",
+      "Artículo 93. Patrón Profesional de Embarcaciones de Rec"
     ]
   ],
   "navegar": [
@@ -7093,6 +7435,24 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title10",
       "art-55",
       "Artículo 55. Infracciones administrativas graves y sanc"
+    ],
+    [
+      "BOE-A-2022-6047",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones relativas a los buques."
+    ],
+    [
+      "BOE-A-2022-6047",
+      "title8",
+      "art-98",
+      "Artículo 98. Inmovilización."
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title31",
+      "art-59-2",
+      "Artículo 59. Medidas relativas al control de la expansi"
     ]
   ],
   "navegabilidad": [
@@ -9099,6 +9459,72 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title7",
       "art-80",
       "Artículo 80. Tipificación y clasificación de las infrac"
+    ],
+    [
+      "BOE-A-2013-8565",
+      "title4",
+      "art-15",
+      "Artículo 15. Características de las estrategias de gest"
+    ],
+    [
+      "BOE-A-2011-3582",
+      "title3",
+      "art-11",
+      "Artículo 11. Estrategias de conservación de especies am"
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title7",
+      "art-16",
+      "Artículo 16. Registro de Zonas Protegidas y régimen de "
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title15",
+      "art-14-4",
+      "Artículo 14. Otras reservas."
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title16",
+      "art-17-2",
+      "Artículo 17. Registro de Zonas Protegidas y régimen de "
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title16",
+      "art-16-3",
+      "Artículo 16. Registro de zonas protegidas."
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title21",
+      "art-9-3",
+      "Artículo 9. Regímenes de caudales ecológicos."
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title22",
+      "art-36-3",
+      "Artículo 36. Medidas relativas a los usos del agua, del"
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title24",
+      "art-17-4",
+      "Artículo 17. Zonas de protección de hábitats y especies"
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title28",
+      "art-9-10",
+      "Artículo 9. Definición, control y seguimiento del régim"
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title31",
+      "art-50-3",
+      "Artículo 50. Medidas relativas a los usos privativos po"
     ]
   ],
   "nacera": [
@@ -9245,6 +9671,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title3",
       "art-46",
       "Artículo 46. Contenido y nacimiento de la declaración d"
+    ],
+    [
+      "BOE-A-1994-28968",
+      "title1",
+      "art-15",
+      "Artículo 15. Deducciones."
     ]
   ],
   "navidad": [
@@ -9481,6 +9913,48 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title4",
       "art-42",
       "Artículo 42. Prestación económica para personas español"
+    ],
+    [
+      "BOE-A-2023-11187",
+      "title4",
+      "art-30",
+      "Artículo 30. Reducción del precio de los billetes para "
+    ],
+    [
+      "BOE-A-2023-11187",
+      "title4",
+      "art-35",
+      "Artículo 35. Reducción del precio del Pase Interrail pa"
+    ],
+    [
+      "BOE-A-2011-15039",
+      "title3",
+      "art-21",
+      "Artículo 21. Subrogación del Estado por el abono de la "
+    ],
+    [
+      "BOE-A-2007-22306",
+      "title6",
+      "art-54",
+      "Artículo 54. Efectividad del derecho a la asistencia sa"
+    ],
+    [
+      "BOE-A-2007-22306",
+      "title10",
+      "art-97",
+      "Artículo 97. Prestaciones."
+    ],
+    [
+      "BOE-A-2008-18702",
+      "title3",
+      "art-53",
+      "Artículo 53. Formación de matrona."
+    ],
+    [
+      "BOE-A-2008-18702",
+      "title3",
+      "art-55",
+      "Artículo 55. Ejercicio de las actividades profesionales"
     ]
   ],
   "nacion": [
@@ -9963,6 +10437,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title4",
       "art-51",
       "Artículo 51. Régimen jurídico."
+    ],
+    [
+      "BOE-A-2013-9212",
+      "title3",
+      "art-31",
+      "Artículo 31. Departamento de Control Interno."
     ]
   ],
   "natos": [
@@ -10091,6 +10571,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title3",
       "art-6",
       "Artículo 6. Composición del Real Patronato del Museo Na"
+    ],
+    [
+      "BOE-A-2007-22306",
+      "title3",
+      "art-12",
+      "Artículo 12. Composición del Consejo Rector."
     ]
   ],
   "nauticos": [
@@ -10153,6 +10639,18 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title9",
       "art-187",
       "Artículo 187. Criterios para la fijación de la base imp"
+    ],
+    [
+      "BOE-A-2010-13565",
+      "title3",
+      "art-7",
+      "Artículo 7. Competencias profesionales, personales y so"
+    ],
+    [
+      "BOE-A-2010-13565",
+      "title3",
+      "art-10",
+      "Artículo 10. Competencias profesionales, personales y s"
     ]
   ],
   "naciones": [
@@ -10461,6 +10959,42 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title2",
       "art-6",
       "Artículo 6. Criterios en materia de uso de la tierra, c"
+    ],
+    [
+      "BOE-A-2014-4742",
+      "title3",
+      "art-22",
+      "Artículo 22. Países, territorios o jurisdicciones de ri"
+    ],
+    [
+      "BOE-A-2014-4742",
+      "title7",
+      "art-67-bis",
+      "Artículo 67 bis. Remisión de información a sujetos obli"
+    ],
+    [
+      "BOE-A-2023-23537",
+      "title1",
+      "art-18",
+      "Artículo 18. Ministerio de Derechos Sociales, Consumo y"
+    ],
+    [
+      "BOE-A-2013-9212",
+      "title6",
+      "art-46",
+      "Artículo 46. Función arbitral"
+    ],
+    [
+      "BOE-A-2017-2743",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2017-2743",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "navarra": [
@@ -11105,6 +11639,42 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title5",
       "art-31",
       "Artículo 31. Administración competente para la tramitac"
+    ],
+    [
+      "BOE-A-2023-11187",
+      "title2",
+      "art-4",
+      "Artículo 4. Ayudas directas a sectores ganaderos."
+    ],
+    [
+      "BOE-A-2023-11187",
+      "title2",
+      "art-5",
+      "Artículo 5. Ayudas directas al sector apícola."
+    ],
+    [
+      "BOE-A-2014-4742",
+      "title7",
+      "art-63",
+      "Artículo 63. Pleno de la Comisión."
+    ],
+    [
+      "BOE-A-2014-4742",
+      "title7",
+      "art-65",
+      "Artículo 65. Comité de Inteligencia Financiera."
+    ],
+    [
+      "BOE-A-1994-28968",
+      "title4",
+      "art-73",
+      "Artículo 73. Declaración de obras de interés general."
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title26",
+      "art-11-12",
+      "Artículo 11. Asignación y reserva de recursos."
     ]
   ],
   "navarros": [
@@ -11213,6 +11783,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title1",
       "art-2",
       "Artículo 2"
+    ],
+    [
+      "BOE-A-2022-6047",
+      "title6",
+      "art-89",
+      "Artículo 89. Tripulantes con funciones de asistencia al"
     ]
   ],
   "nacientes": [
@@ -11567,6 +12143,30 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title2",
       "articulo-ciento-cincuenta-y-uno",
       "Artículo ciento cincuenta y uno"
+    ],
+    [
+      "BOE-A-2007-22306",
+      "title6",
+      "art-54",
+      "Artículo 54. Efectividad del derecho a la asistencia sa"
+    ],
+    [
+      "BOE-A-2007-22306",
+      "title8",
+      "art-77",
+      "Artículo 77. Nacimiento y ejercicio del derecho a la pe"
+    ],
+    [
+      "BOE-A-2007-22306",
+      "title9",
+      "art-84",
+      "Artículo 84. Lesiones permanentes no invalidantes."
+    ],
+    [
+      "BOE-A-1994-28968",
+      "title1",
+      "art-15",
+      "Artículo 15. Deducciones."
     ]
   ],
   "navegado": [
@@ -11581,6 +12181,24 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title2",
       "art-2-2",
       "Artículo 2. Medios de transporte nuevos."
+    ],
+    [
+      "BOE-A-2022-6047",
+      "title3",
+      "art-39",
+      "Artículo 39. Límites de los periodos de embarco."
+    ],
+    [
+      "BOE-A-2022-6047",
+      "title7",
+      "art-93",
+      "Artículo 93. Patrón Profesional de Embarcaciones de Rec"
+    ],
+    [
+      "BOE-A-1994-28968",
+      "title1",
+      "art-17",
+      "Artículo 17. Régimen especial de bienes usados, objetos"
     ]
   ],
   "nazca": [
@@ -11661,6 +12279,18 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title10",
       "art-193",
       "Artículo 193. Sanciones."
+    ],
+    [
+      "BOE-A-2026-3810",
+      "title8",
+      "art-46",
+      "Artículo 46. Obligaciones derivadas de contratos con co"
+    ],
+    [
+      "BOE-A-1994-28968",
+      "title1",
+      "art-15",
+      "Artículo 15. Deducciones."
     ]
   ],
   "nave": [
@@ -11887,6 +12517,30 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title1",
       "art-9",
       "Artículo 9. Uso, cesión, privacidad y seguridad de los "
+    ],
+    [
+      "BOE-A-2007-22306",
+      "title10",
+      "art-97",
+      "Artículo 97. Prestaciones."
+    ],
+    [
+      "BOE-A-2007-22306",
+      "title10",
+      "art-100",
+      "Artículo 100. Cuantía de las prestaciones."
+    ],
+    [
+      "BOE-A-1994-28968",
+      "title1",
+      "art-24",
+      "Artículo 24. Tasas por expedición de permisos de trabaj"
+    ],
+    [
+      "BOE-A-1974-1358",
+      "title1",
+      "art-11",
+      "Artículo 11."
     ]
   ],
   "nacionalizado": [
@@ -11921,6 +12575,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title8",
       "art-42",
       "Artículo 42. Medidas aplicables."
+    ],
+    [
+      "BOE-A-1989-3496",
+      "title2",
+      "art-27",
+      "Art. 27. Entrada y salidas."
     ]
   ],
   "nacimientos": [
@@ -11947,6 +12607,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title5",
       "art-83",
       "Artículo 83. Infracciones leves."
+    ],
+    [
+      "BOE-A-2007-22306",
+      "title6",
+      "art-60",
+      "Artículo 60. Servicios de información y documentación s"
     ]
   ],
   "naturalmente": [
@@ -12151,6 +12817,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title3",
       "art-54",
       "Artículo 54. Ejercicio de las actividades profesionales"
+    ],
+    [
+      "BOE-A-2008-18702",
+      "title3",
+      "art-55",
+      "Artículo 55. Ejercicio de las actividades profesionales"
     ]
   ],
   "nagoya": [
@@ -12195,6 +12867,84 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title7",
       "art-81",
       "Artículo 81. Clasificación de las sanciones."
+    ],
+    [
+      "BOE-A-2017-2743",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2017-2743",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2017-2743",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2017-2743",
+      "title2",
+      "art-4",
+      "Artículo 4. Acceso a los recursos genéticos españoles p"
+    ],
+    [
+      "BOE-A-2017-2743",
+      "title2",
+      "art-5",
+      "Artículo 5. Autoridades competentes de acceso a los rec"
+    ],
+    [
+      "BOE-A-2017-2743",
+      "title2",
+      "art-6",
+      "Artículo 6. Procedimiento para el acceso a los recursos"
+    ],
+    [
+      "BOE-A-2017-2743",
+      "title2",
+      "art-7",
+      "Artículo 7. Procedimiento para el acceso a los recursos"
+    ],
+    [
+      "BOE-A-2017-2743",
+      "title2",
+      "art-10",
+      "Artículo 10. Notificación de las autorizaciones de acce"
+    ],
+    [
+      "BOE-A-2017-2743",
+      "title4",
+      "art-12",
+      "Artículo 12. Seguimiento y medidas de cumplimiento."
+    ],
+    [
+      "BOE-A-2017-2743",
+      "title4",
+      "art-13",
+      "Artículo 13. Designación de las autoridades competentes"
+    ],
+    [
+      "BOE-A-2017-2743",
+      "title4",
+      "art-14",
+      "Artículo 14. Ejercicio de la diligencia debida por los "
+    ],
+    [
+      "BOE-A-2017-2743",
+      "title4",
+      "art-15",
+      "Artículo 15. Controles para la verificación del cumplim"
+    ],
+    [
+      "BOE-A-2017-2743",
+      "title4",
+      "art-16",
+      "Artículo 16. Plan estatal para el control de la legalid"
     ]
   ],
   "nacen": [
@@ -12451,6 +13201,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title7",
       "art-10",
       "Artículo 10. Etiquetado, presentación y publicidad."
+    ],
+    [
+      "BOE-A-1989-3496",
+      "title3",
+      "art-38",
+      "Art. 38. Identificación de mercancías peligrosas, marca"
     ]
   ],
   "narrajera": [
@@ -12519,6 +13275,24 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title2",
       "art-14",
       "Artículo 14. Parte III: Medidas previstas para la rehab"
+    ],
+    [
+      "BOE-A-2022-6047",
+      "title8",
+      "art-97",
+      "Artículo 97. Objeto y contenido de las inspecciones en "
+    ],
+    [
+      "BOE-A-1989-8508",
+      "title2",
+      "art-17",
+      "Artículo 17. Responsables."
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title22",
+      "art-26-3",
+      "Artículo 26. Vertidos domésticos de escasa entidad."
     ]
   ],
   "nazantini": [
@@ -12835,6 +13609,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2013-8565",
+      "title1",
+      "art-2",
+      "Articulo 2. Definiciones."
     ]
   ],
   "naturalizada": [
@@ -12857,6 +13637,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title4",
       "art-57",
       "Artículo 57. Prohibiciones y garantía de conservación p"
+    ],
+    [
+      "BOE-A-2018-1869",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "naturalizadas": [
@@ -12889,6 +13675,124 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title1",
       "art-10",
       "Artículo 10. Contabilización de existencias mínimas de "
+    ]
+  ],
+  "navegara": [
+    [
+      "BOE-A-1989-3496",
+      "title2",
+      "art-27",
+      "Art. 27. Entrada y salidas."
+    ]
+  ],
+  "narcoticos": [
+    [
+      "BOE-A-1997-23067",
+      "title3",
+      "art-6",
+      "Artículo 6. Documentación técnica."
+    ]
+  ],
+  "nalon": [
+    [
+      "BOE-A-2023-3511",
+      "title2",
+      "art-2-2",
+      "Artículo 2. Definición de los sistemas de explotación d"
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title15",
+      "art-13-2",
+      "Artículo 13. Reserva de recursos. Volumen y plazo."
+    ]
+  ],
+  "navia": [
+    [
+      "BOE-A-2023-3511",
+      "title2",
+      "art-2-2",
+      "Artículo 2. Definición de los sistemas de explotación d"
+    ]
+  ],
+  "nansa": [
+    [
+      "BOE-A-2023-3511",
+      "title2",
+      "art-2-2",
+      "Artículo 2. Definición de los sistemas de explotación d"
+    ]
+  ],
+  "naturalidad": [
+    [
+      "BOE-A-2023-3511",
+      "title7",
+      "art-15-5",
+      "Artículo 15. Reservas hidrológicas."
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title9",
+      "art-47",
+      "Artículo 47. Normas específicas para el diseño de puent"
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title18",
+      "art-39-6",
+      "Artículo 39. Criterios generales de diseño para obras d"
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title22",
+      "art-44-2",
+      "Artículo 44. Medidas y normas a cumplir por las actuaci"
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title43",
+      "art-22-12",
+      "Artículo 22. Plantaciones de arbolado y otros cultivos "
+    ]
+  ],
+  "naturalistica": [
+    [
+      "BOE-A-2023-3511",
+      "title9",
+      "art-61",
+      "Artículo 61. Condiciones morfológicas de las masas de a"
+    ]
+  ],
+  "narcea": [
+    [
+      "BOE-A-2023-3511",
+      "title15",
+      "art-13-2",
+      "Artículo 13. Reserva de recursos. Volumen y plazo."
+    ]
+  ],
+  "navallana": [
+    [
+      "BOE-A-2023-3511",
+      "title31",
+      "art-53-2",
+      "Artículo 53. Identificación de presas y canales constru"
+    ]
+  ],
+  "narrativos": [
+    [
+      "BOE-A-2015-12894",
+      "title1",
+      "art-4",
+      "Artículo 4. Configuración general de las pruebas."
+    ]
+  ],
+  "nata": [
+    [
+      "BOE-A-2013-3402",
+      "title1",
+      "art-25",
+      "Artículo 25. Derogación parcial de los anejos de la Ord"
     ]
   ]
 };

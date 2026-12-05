@@ -127,6 +127,60 @@ window.BOE_SEARCH_SHARDS["xi"] = {
       "title4",
       "art-29",
       "Artículo 29. Procedimientos de tramitación preferente."
+    ],
+    [
+      "BOE-A-2020-343",
+      "title7",
+      "art-29",
+      "Artículo 29. Exención del módulo de formación práctica."
+    ],
+    [
+      "BOE-A-2010-13565",
+      "title7",
+      "art-26",
+      "Artículo 26. Correspondencia formativa de los módulos d"
+    ],
+    [
+      "BOE-A-2023-14427",
+      "title7",
+      "art-30",
+      "Artículo 30. Exención del módulo de formación práctica."
+    ],
+    [
+      "BOE-A-2015-12738",
+      "title7",
+      "art-29",
+      "Artículo 29. Convalidación de estas enseñanzas."
+    ],
+    [
+      "BOE-A-2011-10781",
+      "title7",
+      "art-28",
+      "Artículo 28. Correspondencia formativa de los módulos d"
+    ],
+    [
+      "BOE-A-2010-13562",
+      "title6",
+      "art-32",
+      "Artículo 32. Los requisitos de titulación del profesora"
+    ],
+    [
+      "BOE-A-2010-2694",
+      "title6",
+      "art-26",
+      "Artículo 26. Los requisitos de titulación del profesora"
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title1",
+      "articulo-unico-aprobacion-de-los-planes-hidrologicos-de-las-",
+      "Artículo único. Aprobación de los planes hidrológicos d"
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title11",
+      "art-70",
+      "Artículo 70. Autoridades competentes."
     ]
   ],
   "xiv": [
@@ -237,6 +291,42 @@ window.BOE_SEARCH_SHARDS["xi"] = {
       "title5",
       "art-50",
       "Artículo 50. Asunción de deuda del Ente Público Radiote"
+    ],
+    [
+      "BOE-A-2022-6047",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones relativas a los buques."
+    ],
+    [
+      "BOE-A-2010-13562",
+      "title7",
+      "art-35",
+      "Artículo 35. Exención del módulo de formación práctica."
+    ],
+    [
+      "BOE-A-2010-2694",
+      "title7",
+      "art-29",
+      "Artículo 29. Exención del módulo de formación práctica."
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title8",
+      "art-17",
+      "Artículo 17. Objetivos medioambientales."
+    ],
+    [
+      "BOE-A-2021-20730",
+      "title2",
+      "art-4",
+      "Artículo 4. Operadores profesionales con obligación de "
+    ],
+    [
+      "BOE-A-2021-20730",
+      "title4",
+      "art-16",
+      "Artículo 16. Pasaporte fitosanitario."
     ]
   ],
   "xiii": [
@@ -311,6 +401,42 @@ window.BOE_SEARCH_SHARDS["xi"] = {
       "title6",
       "art-52",
       "Artículo 52. Constitución de los Juzgados."
+    ],
+    [
+      "BOE-A-2015-12738",
+      "title7",
+      "art-30",
+      "Artículo 30. Exención del módulo de formación práctica."
+    ],
+    [
+      "BOE-A-2010-13562",
+      "title7",
+      "art-34",
+      "Artículo 34. Convalidación de estas enseñanzas."
+    ],
+    [
+      "BOE-A-2010-2694",
+      "title7",
+      "art-28",
+      "Artículo 28. Convalidación de estas enseñanzas."
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title1",
+      "articulo-unico-aprobacion-de-los-planes-hidrologicos-de-las-",
+      "Artículo único. Aprobación de los planes hidrológicos d"
+    ],
+    [
+      "BOE-A-2021-20730",
+      "title2",
+      "art-4",
+      "Artículo 4. Operadores profesionales con obligación de "
+    ],
+    [
+      "BOE-A-2021-20730",
+      "title4",
+      "art-16",
+      "Artículo 16. Pasaporte fitosanitario."
     ]
   ],
   "xiphias": [
@@ -359,6 +485,12 @@ window.BOE_SEARCH_SHARDS["xi"] = {
       "title1",
       "art-6",
       "Artículo 6. Determinación de agrupación de partidos jud"
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title22",
+      "art-34-3",
+      "Artículo 34. Medidas relativas a la protección de las a"
     ]
   ],
   "xirivella": [
@@ -367,6 +499,20 @@ window.BOE_SEARCH_SHARDS["xi"] = {
       "title6",
       "art-51",
       "Artículo 51. Habilitación al Real Patronato sobre Disca"
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title15",
+      "art-20-11",
+      "Artículo 20. Sistema Turia."
+    ]
+  ],
+  "xilophilus": [
+    [
+      "BOE-A-2021-20730",
+      "title5",
+      "art-26",
+      "Artículo 26. Medidas específicas que deben cumplir los "
     ]
   ]
 };

@@ -16,5 +16,37 @@ window.BOE_SEARCH_SHARDS["ko"] = {
       "art-5",
       "Artículo 5. Definiciones."
     ]
+  ],
+  "koh": [
+    [
+      "BOE-A-1981-12421",
+      "title6",
+      "art-16",
+      "Articulo 16. Grasa de cerdo."
+    ],
+    [
+      "BOE-A-1981-12421",
+      "title6",
+      "art-17",
+      "Articulo 17. Sebos alimenticios."
+    ],
+    [
+      "BOE-A-1981-12421",
+      "title6",
+      "art-19",
+      "Articulo 19. Manteca de coco."
+    ],
+    [
+      "BOE-A-1981-12421",
+      "title6",
+      "art-20",
+      "Articulo 20. Grasa de palmiste."
+    ],
+    [
+      "BOE-A-1981-12421",
+      "title6",
+      "art-21",
+      "Artículo 21. Manteca de palma."
+    ]
   ]
 };

@@ -37,6 +37,18 @@ window.BOE_SEARCH_SHARDS["ja"] = {
       "title5",
       "art-12",
       "Articulo 12. Características del jamón, la paleta y la "
+    ],
+    [
+      "BOE-A-2013-3402",
+      "title1",
+      "art-24",
+      "Artículo 24. Derogación parcial de los anejos de la Ord"
+    ],
+    [
+      "BOE-A-2013-3402",
+      "title1",
+      "art-54",
+      "Artículo 54. Derogación total de disposiciones."
     ]
   ],
   "jamones": [
@@ -325,6 +337,78 @@ window.BOE_SEARCH_SHARDS["ja"] = {
       "title4",
       "art-62",
       "Artículo 62. Propagación de Especies Silvestres Amenaza"
+    ],
+    [
+      "BOE-A-2011-3582",
+      "title3",
+      "art-12",
+      "Artículo 12. Conservación ex situ y propagación de espe"
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title6",
+      "art-14",
+      "Artículo 14. Dotaciones de agua para abastecimiento urb"
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title9",
+      "art-25-5",
+      "Artículo 25. Dotaciones de agua para el abastecimiento "
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title9",
+      "art-32-5",
+      "Artículo 32. Otros usos."
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title15",
+      "art-14-2",
+      "Artículo 14. Dotaciones de agua para abastecimiento urb"
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title15",
+      "art-15-4",
+      "Artículo 15. Dotaciones objetivo para los distintos uso"
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title15",
+      "art-15-7",
+      "Artículo 15. Dotaciones y medidas para garantizar la de"
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title15",
+      "art-15-10",
+      "Artículo 15. Dotaciones y demanda de abastecimiento."
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title18",
+      "art-49-4",
+      "Artículo 49. Aprovechamientos por disposición legal en "
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title33",
+      "art-11-8",
+      "Artículo 11. Dotaciones y demanda de abastecimiento."
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title33",
+      "art-11-9",
+      "Artículo 11. Dotaciones y demanda de abastecimiento."
+    ],
+    [
+      "BOE-A-1974-1358",
+      "title1",
+      "art-51",
+      "Artículo 51."
     ]
   ],
   "jazz": [
@@ -377,6 +461,12 @@ window.BOE_SEARCH_SHARDS["ja"] = {
       "title3",
       "art-26",
       "Artículo 26. Obligaciones específicas con respecto a lo"
+    ],
+    [
+      "BOE-A-1989-3496",
+      "title4",
+      "art-57",
+      "Art. 57. Manipulación."
     ]
   ],
   "jardin": [
@@ -509,6 +599,30 @@ window.BOE_SEARCH_SHARDS["ja"] = {
       "title1",
       "art-1",
       "Artículo 1. Ampliación de la plantilla orgánica del Min"
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title2",
+      "art-2-7",
+      "Artículo 2. Definición de los sistemas de explotación d"
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title15",
+      "art-13-10",
+      "Artículo 13. Asignación de recursos para usos y demanda"
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title31",
+      "art-38-7",
+      "Artículo 38. Medidas relativas a las masas de agua subt"
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title32",
+      "art-63-2",
+      "Artículo 63. Organización y procedimiento para hacer ef"
     ]
   ],
   "jardinerias": [
@@ -573,6 +687,12 @@ window.BOE_SEARCH_SHARDS["ja"] = {
       "title6",
       "art-87",
       "Artículo 87. Importe."
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title15",
+      "art-13-10",
+      "Artículo 13. Asignación de recursos para usos y demanda"
     ]
   ],
   "jable": [
@@ -633,6 +753,12 @@ window.BOE_SEARCH_SHARDS["ja"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2013-3402",
+      "title1",
+      "art-29",
+      "Artículo 29. Derogación parcial de la Reglamentación Té"
     ]
   ],
   "jabon": [
@@ -641,6 +767,48 @@ window.BOE_SEARCH_SHARDS["ja"] = {
       "title4",
       "art-284",
       "Artículo 284."
+    ],
+    [
+      "BOE-A-1989-3496",
+      "title4",
+      "art-87",
+      "Art. 87. Emergencias."
+    ],
+    [
+      "BOE-A-1997-23067",
+      "title5",
+      "art-15",
+      "Artículo 15. Etiquetado."
+    ],
+    [
+      "BOE-A-1981-12421",
+      "title6",
+      "art-16",
+      "Articulo 16. Grasa de cerdo."
+    ],
+    [
+      "BOE-A-1981-12421",
+      "title6",
+      "art-17",
+      "Articulo 17. Sebos alimenticios."
+    ],
+    [
+      "BOE-A-1981-12421",
+      "title6",
+      "art-19",
+      "Articulo 19. Manteca de coco."
+    ],
+    [
+      "BOE-A-1981-12421",
+      "title6",
+      "art-20",
+      "Articulo 20. Grasa de palmiste."
+    ],
+    [
+      "BOE-A-1981-12421",
+      "title6",
+      "art-21",
+      "Artículo 21. Manteca de palma."
     ]
   ],
   "jabones": [
@@ -649,6 +817,12 @@ window.BOE_SEARCH_SHARDS["ja"] = {
       "title4",
       "art-298",
       "Artículo 298."
+    ],
+    [
+      "BOE-A-2007-22306",
+      "title6",
+      "art-63",
+      "Artículo 63. Prestación farmacéutica."
     ]
   ],
   "jauria": [
@@ -665,6 +839,12 @@ window.BOE_SEARCH_SHARDS["ja"] = {
       "title6",
       "art-99",
       "Artículo 99. Hecho imponible y cuantías."
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title22",
+      "art-40-3",
+      "Artículo 40. Medidas relativas a las concesiones para u"
     ]
   ],
   "jarras": [
@@ -681,6 +861,78 @@ window.BOE_SEARCH_SHARDS["ja"] = {
       "title3",
       "art-41",
       "Artículo 41. Supresión de títulos nobiliarios."
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title2",
+      "art-2-5",
+      "Artículo 2. Definición de los sistemas de explotación d"
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title9",
+      "art-35-5",
+      "Artículo 35. Masas de agua subterránea en riesgo de no "
+    ]
+  ],
+  "javalambre": [
+    [
+      "BOE-A-2023-3511",
+      "title15",
+      "art-18-11",
+      "Artículo 18. Sistema Mijares-Plana de Castellón."
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title15",
+      "art-20-11",
+      "Artículo 20. Sistema Turia."
+    ]
+  ],
+  "jarro": [
+    [
+      "BOE-A-2023-3511",
+      "title15",
+      "art-20-11",
+      "Artículo 20. Sistema Turia."
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title21",
+      "art-14-11",
+      "Artículo 14. Restricciones ambientales al uso de caudal"
+    ]
+  ],
+  "jara": [
+    [
+      "BOE-A-2023-3511",
+      "title18",
+      "art-48-4",
+      "Artículo 48. Principales determinaciones de los program"
+    ]
+  ],
+  "jalon": [
+    [
+      "BOE-A-2023-3511",
+      "title26",
+      "art-11-12",
+      "Artículo 11. Asignación y reserva de recursos."
+    ]
+  ],
+  "jardineros": [
+    [
+      "BOE-A-2021-20730",
+      "title4",
+      "art-16",
+      "Artículo 16. Pasaporte fitosanitario."
+    ]
+  ],
+  "jabali": [
+    [
+      "BOE-A-2018-1869",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ]
 };

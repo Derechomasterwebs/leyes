@@ -421,6 +421,18 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title3",
       "art-34",
       "Artículo 34. Medidas de financiación de los costes adic"
+    ],
+    [
+      "BOE-A-2026-3810",
+      "title3",
+      "art-17",
+      "Artículo 17. Ayuda extraordinaria para compensar la pér"
+    ],
+    [
+      "BOE-A-2021-16031",
+      "title3",
+      "art-10",
+      "Artículo 10. Inscripción de buques y embarcaciones pesq"
     ]
   ],
   "flotante": [
@@ -703,6 +715,66 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title9",
       "art-46",
       "Artículo 46. Restricciones a la navegación en las aguas"
+    ],
+    [
+      "BOE-A-1989-3496",
+      "title2",
+      "art-3",
+      "Art. 3. Definiciones."
+    ],
+    [
+      "BOE-A-1989-3496",
+      "title7",
+      "art-132",
+      "Art. 132. Recursos básicos."
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title9",
+      "art-47",
+      "Artículo 47. Normas específicas para el diseño de puent"
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title9",
+      "art-34-5",
+      "Artículo 34. Desbordamientos de las redes de saneamient"
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title9",
+      "art-38-5",
+      "Artículo 38. Ocupación o utilización de terrenos de dom"
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title16",
+      "art-24-10",
+      "Artículo 24. Protección de la calidad de aguas de los e"
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title18",
+      "art-25-4",
+      "Artículo 25. Normas singulares sobre autorizaciones de "
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title18",
+      "art-43-8",
+      "Artículo 43. Medidas para reducir la contaminación proc"
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title22",
+      "art-44-2",
+      "Artículo 44. Medidas y normas a cumplir por las actuaci"
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title30",
+      "art-29-7",
+      "Artículo 29. Condiciones para admitir el deterioro temp"
     ]
   ],
   "flote": [
@@ -759,6 +831,12 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title17",
       "art-307",
       "Artículo 307. Infracciones graves."
+    ],
+    [
+      "BOE-A-1989-3496",
+      "title2",
+      "art-26",
+      "Art. 26. Obligaciones del Capitán."
     ]
   ],
   "flujos": [
@@ -1127,6 +1205,36 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title2",
       "art-18",
       "Artículo 18. Objetivos."
+    ],
+    [
+      "BOE-A-2014-4742",
+      "title5",
+      "art-33",
+      "Artículo 33. Manual de prevención."
+    ],
+    [
+      "BOE-A-2014-4742",
+      "title6",
+      "art-47",
+      "Artículo 47. Autorización de transferencias de fondos."
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title9",
+      "art-37",
+      "Artículo 37. Criterios para la gestión de las zonas inu"
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title22",
+      "art-26-3",
+      "Artículo 26. Vertidos domésticos de escasa entidad."
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title22",
+      "art-27-3",
+      "Artículo 27. Vertidos procedentes de zonas industriales"
     ]
   ],
   "flexibilizar": [
@@ -1189,6 +1297,18 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title3",
       "art-35",
       "Artículo 35. Medidas de financiación de los costes adic"
+    ],
+    [
+      "BOE-A-2023-11187",
+      "title2",
+      "art-6",
+      "Artículo 6. Ayudas directas a sectores agrícolas."
+    ],
+    [
+      "BOE-A-2023-11187",
+      "title2",
+      "art-14",
+      "Artículo 14. Actuaciones en relación con la Política Ag"
     ]
   ],
   "flexibilidad": [
@@ -1649,6 +1769,30 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-1989-3496",
+      "title4",
+      "art-101",
+      "Art. 101. Manipulación."
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title18",
+      "art-39-6",
+      "Artículo 39. Criterios generales de diseño para obras d"
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title31",
+      "art-35-7",
+      "Artículo 35. Criterios generales de diseño para obras d"
+    ],
+    [
+      "BOE-A-2026-18509",
+      "title2",
+      "art-4",
+      "Artículo 4. Principios."
     ]
   ],
   "flora": [
@@ -1867,6 +2011,54 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title2",
       "art-17",
       "Artículo 17. Objetivos del plan de gestión de residuos "
+    ],
+    [
+      "BOE-A-2013-8565",
+      "title4",
+      "art-15",
+      "Artículo 15. Características de las estrategias de gest"
+    ],
+    [
+      "BOE-A-2011-3582",
+      "title2",
+      "art-6",
+      "Artículo 6. Procedimiento de inclusión, cambio de categ"
+    ],
+    [
+      "BOE-A-2011-3582",
+      "title2",
+      "art-7",
+      "Artículo 7. El comité científico."
+    ],
+    [
+      "BOE-A-2011-3582",
+      "title2",
+      "art-9",
+      "Artículo 9. Evaluación periódica del estado de conserva"
+    ],
+    [
+      "BOE-A-2011-3582",
+      "title3",
+      "art-12",
+      "Artículo 12. Conservación ex situ y propagación de espe"
+    ],
+    [
+      "BOE-A-2011-3582",
+      "title3",
+      "art-13",
+      "Artículo 13. Reintroducción de especies."
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title7",
+      "art-16",
+      "Artículo 16. Registro de Zonas Protegidas y régimen de "
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title16",
+      "art-17-2",
+      "Artículo 17. Registro de Zonas Protegidas y régimen de "
     ]
   ],
   "flagrante": [
@@ -2111,6 +2303,168 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title9",
       "art-148",
       "Artículo 148"
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title9",
+      "art-24",
+      "Artículo 24. Condiciones mínimas para las concesiones d"
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title9",
+      "art-25",
+      "Artículo 25. Actuaciones menores de conservación en el "
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title9",
+      "art-37",
+      "Artículo 37. Criterios para la gestión de las zonas inu"
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title9",
+      "art-40",
+      "Artículo 40. Cambio de uso y cambio de actividad en el "
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title9",
+      "art-60",
+      "Artículo 60. Plantación y tala de árboles."
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title9",
+      "art-33-5",
+      "Artículo 33. Vertidos de aguas residuales."
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title15",
+      "art-16-2",
+      "Artículo 16. Medidas para fomentar un uso eficiente y s"
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title18",
+      "art-37-2",
+      "Artículo 37. Actuaciones menores de conservación en el "
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title18",
+      "art-25-4",
+      "Artículo 25. Normas singulares sobre autorizaciones de "
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title18",
+      "art-27-4",
+      "Artículo 27. Condicionado particular para extracción de"
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title18",
+      "art-30-4",
+      "Artículo 30. Normas generales sobre las autorizaciones "
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title18",
+      "art-33-10",
+      "Artículo 33. Mejora de la morfología y calidad ambienta"
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title18",
+      "art-34-8",
+      "Artículo 34. Criterios generales para la utilización de"
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title18",
+      "art-44-6",
+      "Artículo 44. Normas generales relativas a autorizacione"
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title22",
+      "art-27-3",
+      "Artículo 27. Vertidos procedentes de zonas industriales"
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title22",
+      "art-36-3",
+      "Artículo 36. Medidas relativas a los usos del agua, del"
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title22",
+      "art-38-3",
+      "Artículo 38. Medidas relativas a las concesiones para r"
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title22",
+      "art-40-3",
+      "Artículo 40. Medidas relativas a las concesiones para u"
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title22",
+      "art-41-3",
+      "Artículo 41. Tala y plantación de árboles."
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title22",
+      "art-44-2",
+      "Artículo 44. Medidas y normas a cumplir por las actuaci"
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title22",
+      "art-46-2",
+      "Artículo 46. Riesgo de inundación y planificación terri"
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title24",
+      "art-20-4",
+      "Artículo 20. Perímetros de protección."
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title28",
+      "art-9-10",
+      "Artículo 9. Definición, control y seguimiento del régim"
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title31",
+      "art-34-7",
+      "Artículo 34. Ruptura de la continuidad del cauce."
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title31",
+      "art-37-7",
+      "Artículo 37. Condicionado particular para extracción de"
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title31",
+      "art-51-3",
+      "Artículo 51. Medidas relativas a las concesiones de agu"
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title43",
+      "art-42-9",
+      "Artículo 42. Caudales preventivos."
     ]
   ],
   "flujo": [
@@ -2287,6 +2641,234 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title4",
       "art-37",
       "Artículo 37. Multiplicador aplicable a la inyección y e"
+    ],
+    [
+      "BOE-A-2024-3796",
+      "title1",
+      "art-3",
+      "Artículo 3. Dirección General de Ordenación de los Serv"
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title9",
+      "art-25",
+      "Artículo 25. Actuaciones menores de conservación en el "
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title9",
+      "art-35",
+      "Artículo 35. Sondeos para aprovechamientos de instalaci"
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title9",
+      "art-37",
+      "Artículo 37. Criterios para la gestión de las zonas inu"
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title9",
+      "art-41",
+      "Artículo 41. Régimen jurídico de los edificios e instal"
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title9",
+      "art-42",
+      "Artículo 42. Limitaciones a los usos en la zona de fluj"
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title9",
+      "art-43",
+      "Artículo 43. Limitaciones a los usos en la zona de fluj"
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title9",
+      "art-44",
+      "Artículo 44. Municipios con riesgo de inundabilidad cuy"
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title9",
+      "art-45",
+      "Artículo 45. Limitaciones a los usos en el resto de la "
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title9",
+      "art-47",
+      "Artículo 47. Normas específicas para el diseño de puent"
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title9",
+      "art-53",
+      "Artículo 53. Vertidos procedentes de industrias y de zo"
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title9",
+      "art-33-5",
+      "Artículo 33. Vertidos de aguas residuales."
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title9",
+      "art-34-5",
+      "Artículo 34. Desbordamientos de las redes de saneamient"
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title17",
+      "art-22-4",
+      "Artículo 22. Condiciones para admitir el deterioro temp"
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title17",
+      "art-29-10",
+      "Artículo 29. Condiciones para admitir el deterioro temp"
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title18",
+      "art-25-2",
+      "Artículo 25. Vertidos procedentes de industrias y de zo"
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title18",
+      "art-35-2",
+      "Artículo 35. Sondeos para aprovechamientos de instalaci"
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title18",
+      "art-37-2",
+      "Artículo 37. Actuaciones menores de conservación en el "
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title18",
+      "art-25-6",
+      "Artículo 25. Medidas relativas a las concesiones para a"
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title18",
+      "art-38-6",
+      "Artículo 38. Inundaciones y zonas inundables."
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title18",
+      "art-39-6",
+      "Artículo 39. Criterios generales de diseño para obras d"
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title18",
+      "art-33-10",
+      "Artículo 33. Mejora de la morfología y calidad ambienta"
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title18",
+      "art-58-3",
+      "Artículo 58. Riesgo de inundación y planificación terri"
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title21",
+      "art-13-11",
+      "Artículo 13. Requerimientos hídricos de lagos y zonas h"
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title22",
+      "art-32-3",
+      "Artículo 32. Normas específicas para el otorgamiento de"
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title22",
+      "art-33-3",
+      "Artículo 33. Sondeos para aprovechamientos geotérmicos "
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title22",
+      "art-35-3",
+      "Artículo 35. Medidas relativas a la alteración de las c"
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title22",
+      "art-39-3",
+      "Artículo 39. Limitaciones para aprovechamientos mineros"
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title22",
+      "art-41-3",
+      "Artículo 41. Tala y plantación de árboles."
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title22",
+      "art-44-2",
+      "Artículo 44. Medidas y normas a cumplir por las actuaci"
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title22",
+      "art-45-2",
+      "Artículo 45. Limitaciones a los usos en la zona de poli"
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title22",
+      "art-46-2",
+      "Artículo 46. Riesgo de inundación y planificación terri"
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title24",
+      "art-17-4",
+      "Artículo 17. Zonas de protección de hábitats y especies"
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title24",
+      "art-19-4",
+      "Artículo 19. Otras zonas protegidas."
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title28",
+      "art-8-9",
+      "Artículo 8. Regímenes de caudales ecológicos."
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title31",
+      "art-38-7",
+      "Artículo 38. Medidas relativas a las masas de agua subt"
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title31",
+      "art-47-4",
+      "Artículo 47. Condicionantes a los expedientes de extinc"
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title43",
+      "art-21-12",
+      "Artículo 21. Plantaciones en zona de policía de cauces."
     ]
   ],
   "fluviales": [
@@ -2367,6 +2949,138 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title2",
       "art-21",
       "Artículo 21. Corredores ecológicos y Áreas de montaña."
+    ],
+    [
+      "BOE-A-2013-8565",
+      "title3",
+      "art-8",
+      "Artículo 8. Medidas de seguimiento general y prevención"
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title5",
+      "art-11",
+      "Artículo 11. Caudales mínimos ecológicos."
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title7",
+      "art-16",
+      "Artículo 16. Registro de Zonas Protegidas y régimen de "
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title7",
+      "art-15-5",
+      "Artículo 15. Reservas hidrológicas."
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title7",
+      "art-14-12",
+      "Artículo 14. Reservas hidrológicas."
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title9",
+      "art-47",
+      "Artículo 47. Normas específicas para el diseño de puent"
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title14",
+      "art-9-2",
+      "Artículo 9. Caudales mínimos ecológicos."
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title16",
+      "art-17-2",
+      "Artículo 17. Registro de Zonas Protegidas y régimen de "
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title16",
+      "art-17-3",
+      "Artículo 17. Reservas hidrológicas."
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title16",
+      "art-20-10",
+      "Artículo 20. Reservas hidrológicas."
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title18",
+      "art-27-6",
+      "Artículo 27. Normas generales relativas a las concesion"
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title18",
+      "art-32-10",
+      "Artículo 32. Protección de riberas."
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title21",
+      "art-10-11",
+      "Artículo 10. Definición del régimen de caudales ecológi"
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title21",
+      "art-11-11",
+      "Artículo 11. Circulación preferente por cauces naturale"
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title22",
+      "art-44-2",
+      "Artículo 44. Medidas y normas a cumplir por las actuaci"
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title24",
+      "art-18-4",
+      "Artículo 18. Reservas hidrológicas."
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title24",
+      "art-20-4",
+      "Artículo 20. Perímetros de protección."
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title28",
+      "art-9-10",
+      "Artículo 9. Definición, control y seguimiento del régim"
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title28",
+      "art-10-10",
+      "Artículo 10. Circulación preferente por cauces naturale"
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title29",
+      "art-15-6",
+      "Artículo 15. Reservas naturales fluviales."
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title29",
+      "art-26-7",
+      "Artículo 26. Reservas hidrológicas."
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title41",
+      "art-32-11",
+      "Artículo 32. Reservas hidrológicas."
     ]
   ],
   "fletamento": [
@@ -2749,6 +3463,12 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title1",
       "art-7",
       "Artículo 7. Flexibilización temporal de los contratos d"
+    ],
+    [
+      "BOE-A-2011-15039",
+      "title1",
+      "art-2",
+      "Artículo 2. Valores y finalidad."
     ]
   ],
   "flexibles": [
@@ -2877,6 +3597,12 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title3",
       "art-9",
       "Artículo 9. Derechos específicos del estudiantado de fo"
+    ],
+    [
+      "BOE-A-1989-3496",
+      "title4",
+      "art-101",
+      "Art. 101. Manipulación."
     ]
   ],
   "fluye": [
@@ -2917,6 +3643,12 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title2",
       "art-3",
       "Artículo 3. Plan de restauración: requisitos generales "
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title22",
+      "art-42-3",
+      "Artículo 42. Medidas relativas a la navegación y las ac"
     ]
   ],
   "fluido": [
@@ -3161,6 +3893,12 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-1989-3496",
+      "title2",
+      "art-15",
+      "Art. 15. Mercancías que por su especial peligrosidad ex"
     ]
   ],
   "fluyentes": [
@@ -3187,6 +3925,48 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title3",
       "art-7",
       "Artículo 7. Generación eléctrica en dominio público hid"
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title15",
+      "art-17-11",
+      "Artículo 17. Sistema Cenia-Maestrazgo."
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title15",
+      "art-18-11",
+      "Artículo 18. Sistema Mijares-Plana de Castellón."
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title15",
+      "art-19-11",
+      "Artículo 19. Sistema Palancia-Los Valles."
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title15",
+      "art-20-11",
+      "Artículo 20. Sistema Turia."
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title15",
+      "art-21-11",
+      "Artículo 21. Sistema Júcar."
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title15",
+      "art-22-11",
+      "Artículo 22. Sistema Serpis."
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title18",
+      "art-33-10",
+      "Artículo 33. Mejora de la morfología y calidad ambienta"
     ]
   ],
   "fluctuaciones": [
@@ -3317,6 +4097,12 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title3",
       "art-47",
       "Artículo 47. Obtención de imágenes en visita pública."
+    ],
+    [
+      "BOE-A-1989-3496",
+      "title2",
+      "art-3",
+      "Art. 3. Definiciones."
     ]
   ],
   "flicker": [
@@ -3357,6 +4143,12 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title2",
       "art-5",
       "Artículo 5. Normas de circulación."
+    ],
+    [
+      "BOE-A-2015-12894",
+      "title1",
+      "art-4",
+      "Artículo 4. Configuración general de las pruebas."
     ]
   ],
   "flamenco": [
@@ -3401,6 +4193,12 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title1",
       "art-12",
       "Artículo 12. La Estrategia Española de Apoyo Activo al "
+    ],
+    [
+      "BOE-A-1989-3496",
+      "title2",
+      "art-26",
+      "Art. 26. Obligaciones del Capitán."
     ]
   ],
   "flexibilizada": [
@@ -3531,6 +4329,12 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title5",
       "art-31",
       "Artículo 31. Artes menores de parada."
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title31",
+      "art-59-2",
+      "Artículo 59. Medidas relativas al control de la expansi"
     ]
   ],
   "flotabilidad": [
@@ -3597,6 +4401,12 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title3",
       "art-15",
       "Artículo 15. Régimen de despacho simplificado."
+    ],
+    [
+      "BOE-A-2022-6047",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones relativas a las personas y a l"
     ]
   ],
   "fluidificantes": [
@@ -3619,6 +4429,12 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title3",
       "art-41",
       "Artículo 41. Supresión de títulos nobiliarios."
+    ],
+    [
+      "BOE-A-2026-18509",
+      "title2",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "flag": [
@@ -3627,6 +4443,108 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title2",
       "art-17",
       "Artículo 17. Publicidad."
+    ]
+  ],
+  "florete": [
+    [
+      "BOE-A-2012-7707",
+      "title2",
+      "art-4",
+      "Artículo 4. Especializaciones del título de Técnico Dep"
+    ],
+    [
+      "BOE-A-2012-7707",
+      "title4",
+      "art-9",
+      "Artículo 9. Estructura de ciclo de grado superior de Es"
+    ]
+  ],
+  "fluoruro": [
+    [
+      "BOE-A-1989-3496",
+      "title2",
+      "art-15",
+      "Art. 15. Mercancías que por su especial peligrosidad ex"
+    ]
+  ],
+  "flexion": [
+    [
+      "BOE-A-1989-3496",
+      "title4",
+      "art-101",
+      "Art. 101. Manipulación."
+    ]
+  ],
+  "fluyente": [
+    [
+      "BOE-A-2023-3511",
+      "title9",
+      "art-24",
+      "Artículo 24. Condiciones mínimas para las concesiones d"
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title15",
+      "art-16-2",
+      "Artículo 16. Medidas para fomentar un uso eficiente y s"
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title21",
+      "art-10-11",
+      "Artículo 10. Definición del régimen de caudales ecológi"
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title21",
+      "art-14-11",
+      "Artículo 14. Restricciones ambientales al uso de caudal"
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title22",
+      "art-37-3",
+      "Artículo 37. Medidas relativas al régimen concesional."
+    ]
+  ],
+  "fluyen": [
+    [
+      "BOE-A-2023-3511",
+      "title16",
+      "art-23-10",
+      "Artículo 23. Protección de zonas de uso recreativo."
+    ]
+  ],
+  "fluya": [
+    [
+      "BOE-A-2023-3511",
+      "title21",
+      "art-10-11",
+      "Artículo 10. Definición del régimen de caudales ecológi"
+    ]
+  ],
+  "fluyan": [
+    [
+      "BOE-A-2023-3511",
+      "title24",
+      "art-16-4",
+      "Artículo 16. Definición del Registro de Zonas Protegida"
+    ]
+  ],
+  "fluidas": [
+    [
+      "BOE-A-1981-12421",
+      "title6",
+      "art-24",
+      "Artículo 24. Grasas anhidras."
+    ]
+  ],
+  "flavescencia": [
+    [
+      "BOE-A-2021-20730",
+      "title5",
+      "art-26",
+      "Artículo 26. Medidas específicas que deben cumplir los "
     ]
   ]
 };

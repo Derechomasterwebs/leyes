@@ -2381,6 +2381,96 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title2",
       "art-29",
       "Artículo 29. Proyecto constructivo de instalaciones de "
+    ],
+    [
+      "BOE-A-2011-15039",
+      "title3",
+      "art-17",
+      "Artículo 17. Resarcimiento por fallecimiento."
+    ],
+    [
+      "BOE-A-2011-15039",
+      "title3",
+      "art-19",
+      "Artículo 19. Adecuación en función de las cargas famili"
+    ],
+    [
+      "BOE-A-2007-22306",
+      "title10",
+      "art-89",
+      "Artículo 89. Delimitación del concepto de hijo o menor "
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title2",
+      "art-2-7",
+      "Artículo 2. Definición de los sistemas de explotación d"
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title15",
+      "art-15-7",
+      "Artículo 15. Dotaciones y medidas para garantizar la de"
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title15",
+      "art-13-10",
+      "Artículo 13. Asignación de recursos para usos y demanda"
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title18",
+      "art-30-4",
+      "Artículo 30. Normas generales sobre las autorizaciones "
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title18",
+      "art-41-8",
+      "Artículo 41. Sistemas individuales de tratamiento de ag"
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title22",
+      "art-45-2",
+      "Artículo 45. Limitaciones a los usos en la zona de poli"
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title31",
+      "art-38-7",
+      "Artículo 38. Medidas relativas a las masas de agua subt"
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title43",
+      "art-45-7",
+      "Artículo 45. Medidas de protección del estado de las ma"
+    ],
+    [
+      "BOE-A-2020-9272",
+      "title1",
+      "art-3",
+      "Artículo 3. Obligación de instalación de equipos de con"
+    ],
+    [
+      "BOE-A-2020-9272",
+      "title1",
+      "art-4",
+      "Artículo 4. Determinación de la viabilidad técnica y re"
+    ],
+    [
+      "BOE-A-2020-9272",
+      "title1",
+      "art-7",
+      "Artículo 7. Documentación justificativa."
+    ],
+    [
+      "BOE-A-2017-2461",
+      "title1",
+      "art-7",
+      "Artículo 7. Excepciones."
     ]
   ],
   "economica": [
@@ -6311,6 +6401,48 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title4",
       "art-15",
       "Artículo 15. Contenido de los asientos registrales rela"
+    ],
+    [
+      "BOE-A-2021-18142",
+      "title7",
+      "art-18",
+      "Artículo 18. Acceso a otros estudios."
+    ],
+    [
+      "BOE-A-2020-343",
+      "title5",
+      "art-19",
+      "Artículo 19. Requisitos de acceso específicos al ciclo "
+    ],
+    [
+      "BOE-A-2020-343",
+      "title7",
+      "art-27",
+      "Artículo 27. Acceso a otros estudios."
+    ],
+    [
+      "BOE-A-2012-7707",
+      "title7",
+      "art-18",
+      "Artículo 18. Acceso a otros estudios."
+    ],
+    [
+      "BOE-A-2011-10780",
+      "title5",
+      "art-16",
+      "Artículo 16. Requisitos de acceso específicos al ciclo "
+    ],
+    [
+      "BOE-A-2011-10780",
+      "title7",
+      "art-21",
+      "Artículo 21. Acceso a otros estudios."
+    ],
+    [
+      "BOE-A-2010-13565",
+      "title7",
+      "art-22",
+      "Artículo 22. Acceso a otros estudios."
     ]
   ],
   "ecologia": [
@@ -6753,6 +6885,204 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title1",
       "art-5",
       "Artículo 5. Comités especializados."
+    ],
+    [
+      "BOE-A-2013-8565",
+      "title1",
+      "art-2",
+      "Articulo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2013-8565",
+      "title2",
+      "art-4",
+      "Artículo 4. Contenido y características."
+    ],
+    [
+      "BOE-A-2011-3582",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title2",
+      "art-4",
+      "Artículo 4. Adaptación al cambio climático."
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title2",
+      "art-4-2",
+      "Artículo 4. Adaptación al cambio climático."
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title2",
+      "art-4-3",
+      "Artículo 4. Adaptación al cambio climático."
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title2",
+      "art-4-4",
+      "Artículo 4. Adaptación al cambio climático."
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title2",
+      "art-4-5",
+      "Artículo 4. Adaptación al cambio climático."
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title2",
+      "art-4-6",
+      "Artículo 4. Adaptación al cambio climático."
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title2",
+      "art-4-7",
+      "Artículo 4. Adaptación al cambio climático."
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title2",
+      "art-3-8",
+      "Artículo 3. Adaptación al cambio climático."
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title2",
+      "art-3-9",
+      "Artículo 3. Adaptación al cambio climático."
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title2",
+      "art-4-10",
+      "Artículo 4. Adaptación al cambio climático."
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title2",
+      "art-4-11",
+      "Artículo 4. Adaptación al cambio climático."
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title2",
+      "art-4-12",
+      "Artículo 4. Adaptación al cambio climático."
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title3",
+      "art-8-10",
+      "Artículo 8. Valores umbral en masas de agua subterránea"
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title9",
+      "art-24",
+      "Artículo 24. Condiciones mínimas para las concesiones d"
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title9",
+      "art-27",
+      "Artículo 27. Determinaciones generales sobre actuacione"
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title9",
+      "art-36",
+      "Artículo 36. La concertación interinstitucional; Conven"
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title9",
+      "art-65",
+      "Artículo 65. Costes de los servicios del agua (ciclo ur"
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title15",
+      "art-16-2",
+      "Artículo 16. Medidas para fomentar un uso eficiente y s"
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title18",
+      "art-38-2",
+      "Artículo 38. Utilización con fines hidroeléctricos de i"
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title18",
+      "art-32-10",
+      "Artículo 32. Protección de riberas."
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title18",
+      "art-34-8",
+      "Artículo 34. Criterios generales para la utilización de"
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title18",
+      "art-48-4",
+      "Artículo 48. Principales determinaciones de los program"
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title18",
+      "art-50-4",
+      "Artículo 50. Características de las masas de agua subte"
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title21",
+      "art-11-11",
+      "Artículo 11. Circulación preferente por cauces naturale"
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title22",
+      "art-36-3",
+      "Artículo 36. Medidas relativas a los usos del agua, del"
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title22",
+      "art-40-3",
+      "Artículo 40. Medidas relativas a las concesiones para u"
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title22",
+      "art-41-3",
+      "Artículo 41. Tala y plantación de árboles."
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title22",
+      "art-46-2",
+      "Artículo 46. Riesgo de inundación y planificación terri"
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title28",
+      "art-10-10",
+      "Artículo 10. Circulación preferente por cauces naturale"
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title28",
+      "art-11-10",
+      "Artículo 11. Requerimientos hídricos de zonas húmedas."
     ]
   ],
   "economias": [
@@ -6803,6 +7133,18 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title4",
       "art-27",
       "Artículo 27. La Secretaría General de la Agencia Españo"
+    ],
+    [
+      "BOE-A-2024-22929",
+      "title3",
+      "art-7",
+      "Artículo 7. Funciones."
+    ],
+    [
+      "BOE-A-2024-22929",
+      "title4",
+      "art-18-bis",
+      "Artículo 18 bis. La Dirección de Tecnologías Disruptiva"
     ]
   ],
   "eco": [
@@ -6951,6 +7293,36 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title3",
       "art-46",
       "Artículo 46. Medidas de conservación de la Red Natura 2"
+    ],
+    [
+      "BOE-A-2013-8565",
+      "title1",
+      "art-2",
+      "Articulo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title31",
+      "art-44-4",
+      "Artículo 44. Condicionantes a los aprovechamientos subt"
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title34",
+      "art-21-8",
+      "Artículo 21. Medidas relativas a los aprovechamientos d"
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title34",
+      "art-21-9",
+      "Artículo 21. Medidas relativas a los aprovechamientos d"
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title43",
+      "art-25-12",
+      "Artículo 25. Aprovechamiento de las aguas subterráneas."
     ]
   ],
   "ecologicos": [
@@ -7121,6 +7493,444 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title4",
       "art-54",
       "Artículo 54. Garantía de conservación de especies autóc"
+    ],
+    [
+      "BOE-A-2023-11187",
+      "title3",
+      "art-23",
+      "Artículo 23. Medidas administrativas excepcionales."
+    ],
+    [
+      "BOE-A-2023-11187",
+      "title3",
+      "art-26",
+      "Artículo 26. Contratos de cesión de derechos de usos de"
+    ],
+    [
+      "BOE-A-2011-3582",
+      "title3",
+      "art-11",
+      "Artículo 11. Estrategias de conservación de especies am"
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title5",
+      "art-11",
+      "Artículo 11. Caudales mínimos ecológicos."
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title5",
+      "art-12",
+      "Artículo 12. Caudales máximos ecológicos."
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title7",
+      "art-16",
+      "Artículo 16. Registro de Zonas Protegidas y régimen de "
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title9",
+      "art-20",
+      "Artículo 20. Instalación de dispositivos de control."
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title9",
+      "art-24",
+      "Artículo 24. Condiciones mínimas para las concesiones d"
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title9",
+      "art-30",
+      "Artículo 30. Utilización de aguas subterráneas. Afecció"
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title9",
+      "art-21-5",
+      "Artículo 21. Aprovechamiento de las aguas subterráneas."
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title9",
+      "art-29-5",
+      "Artículo 29. Aprovechamientos hidroeléctricos."
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title9",
+      "art-31-5",
+      "Artículo 31. Acuicultura."
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title9",
+      "art-36-5",
+      "Artículo 36. Medidas de protección contra la contaminac"
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title12",
+      "art-73",
+      "Artículo 73. Seguimiento del Plan Hidrológico."
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title14",
+      "art-9-2",
+      "Artículo 9. Caudales mínimos ecológicos."
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title14",
+      "art-10-2",
+      "Artículo 10. Caudales máximos ecológicos."
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title15",
+      "art-11-2",
+      "Artículo 11. Prioridad y compatibilidad de usos."
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title15",
+      "art-12-2",
+      "Artículo 12. Asignación de recursos."
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title15",
+      "art-13-2",
+      "Artículo 13. Reserva de recursos. Volumen y plazo."
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title15",
+      "art-16-2",
+      "Artículo 16. Medidas para fomentar un uso eficiente y s"
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title15",
+      "art-13-4",
+      "Artículo 13. Reserva de recursos."
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title15",
+      "art-11-6",
+      "Artículo 11. Orden de preferencia entre diferentes usos"
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title15",
+      "art-12-6",
+      "Artículo 12. Asignación y reserva de recursos para usos"
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title15",
+      "art-23-7",
+      "Artículo 23. Reserva de recursos."
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title15",
+      "art-13-10",
+      "Artículo 13. Asignación de recursos para usos y demanda"
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title15",
+      "art-16-11",
+      "Artículo 16. Consideraciones generales sobre la asignac"
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title15",
+      "art-18-11",
+      "Artículo 18. Sistema Mijares-Plana de Castellón."
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title15",
+      "art-21-11",
+      "Artículo 21. Sistema Júcar."
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title15",
+      "art-22-11",
+      "Artículo 22. Sistema Serpis."
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title15",
+      "art-25-11",
+      "Artículo 25. Sistema Vinalopó-Alacantí."
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title15",
+      "art-26-11",
+      "Artículo 26. Demandas no satisfechas con recursos dispo"
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title16",
+      "art-17-2",
+      "Artículo 17. Registro de Zonas Protegidas y régimen de "
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title18",
+      "art-30-2",
+      "Artículo 30. Utilización de aguas subterráneas. Afecció"
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title18",
+      "art-27-6",
+      "Artículo 27. Normas generales relativas a las concesion"
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title18",
+      "art-40-6",
+      "Artículo 40. Actuaciones en situaciones de escasez de r"
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title18",
+      "art-35-8",
+      "Artículo 35. Criterios para la revisión y modificación "
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title18",
+      "art-37-8",
+      "Artículo 37. Evaluación de necesidades y sometimiento a"
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title18",
+      "art-39-8",
+      "Artículo 39. Concesiones para aprovechamientos hidroelé"
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title18",
+      "art-50-4",
+      "Artículo 50. Características de las masas de agua subte"
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title18",
+      "art-45-6",
+      "Artículo 45. Normas generales relativas a las concesion"
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title21",
+      "art-9-3",
+      "Artículo 9. Regímenes de caudales ecológicos."
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title21",
+      "art-11-3",
+      "Artículo 11. Caudales ecológicos de desembalse."
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title21",
+      "art-10-7",
+      "Artículo 10. Régimen de caudales ecológicos. Componente"
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title21",
+      "art-11-7",
+      "Artículo 11. Otros componentes del régimen de caudales "
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title21",
+      "art-10-11",
+      "Artículo 10. Definición del régimen de caudales ecológi"
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title21",
+      "art-11-11",
+      "Artículo 11. Circulación preferente por cauces naturale"
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title21",
+      "art-12-11",
+      "Artículo 12. Control y seguimiento del régimen de cauda"
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title21",
+      "art-13-11",
+      "Artículo 13. Requerimientos hídricos de lagos y zonas h"
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title22",
+      "art-32-3",
+      "Artículo 32. Normas específicas para el otorgamiento de"
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title22",
+      "art-37-3",
+      "Artículo 37. Medidas relativas al régimen concesional."
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title22",
+      "art-38-3",
+      "Artículo 38. Medidas relativas a las concesiones para r"
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title22",
+      "art-40-3",
+      "Artículo 40. Medidas relativas a las concesiones para u"
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title23",
+      "art-9-4",
+      "Artículo 9. Régimen de caudales ecológicos."
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title25",
+      "art-10-5",
+      "Artículo 10. Regímenes de caudales ecológicos."
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title25",
+      "art-11-5",
+      "Artículo 11. Normas complementarias para el mantenimien"
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title26",
+      "art-11-12",
+      "Artículo 11. Asignación y reserva de recursos."
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title28",
+      "art-9-6",
+      "Artículo 9. Régimen de caudales ecológicos."
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title28",
+      "art-10-6",
+      "Artículo 10. Cumplimiento del régimen de caudales ecoló"
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title28",
+      "art-8-8",
+      "Artículo 8. Regímenes de caudales ecológicos."
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title28",
+      "art-8-9",
+      "Artículo 8. Regímenes de caudales ecológicos."
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title28",
+      "art-9-10",
+      "Artículo 9. Definición, control y seguimiento del régim"
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title28",
+      "art-10-10",
+      "Artículo 10. Circulación preferente por cauces naturale"
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title28",
+      "art-11-10",
+      "Artículo 11. Requerimientos hídricos de zonas húmedas."
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title31",
+      "art-44-4",
+      "Artículo 44. Condicionantes a los aprovechamientos subt"
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title31",
+      "art-51-3",
+      "Artículo 51. Medidas relativas a las concesiones de agu"
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title40",
+      "art-66-2",
+      "Artículo 66. Seguimiento del Plan Hidrológico."
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title42",
+      "art-10-12",
+      "Artículo 10. Régimen de caudales ecológicos."
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title43",
+      "art-24-12",
+      "Artículo 24. Criterios para nuevos aprovechamientos y a"
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title43",
+      "art-25-12",
+      "Artículo 25. Aprovechamiento de las aguas subterráneas."
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title43",
+      "art-35-10",
+      "Artículo 35. Autorización de vertidos que ejercen una p"
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title43",
+      "art-42-9",
+      "Artículo 42. Caudales preventivos."
+    ],
+    [
+      "BOE-A-2021-20730",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2017-2743",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "economatos": [
@@ -7205,6 +8015,12 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title3",
       "art-22",
       "Artículo 22. El número de identificación fiscal de las "
+    ],
+    [
+      "BOE-A-1974-1358",
+      "title1",
+      "art-3",
+      "Artículo 3."
     ]
   ],
   "eclesiastica": [
@@ -7323,6 +8139,282 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title3",
       "art-16",
       "Artículo 16. Usos compatibles."
+    ],
+    [
+      "BOE-A-2023-23537",
+      "title1",
+      "art-13",
+      "Artículo 13. Ministerio para la Transición Ecológica y "
+    ],
+    [
+      "BOE-A-2011-3582",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2011-3582",
+      "title2",
+      "art-5",
+      "Artículo 5. Características del Listado y del Catálogo."
+    ],
+    [
+      "BOE-A-2011-3582",
+      "title2",
+      "art-6",
+      "Artículo 6. Procedimiento de inclusión, cambio de categ"
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title3",
+      "art-6-4",
+      "Artículo 6. Condiciones de referencia, límites de cambi"
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title3",
+      "art-8-7",
+      "Artículo 8. Condiciones de referencia y límites de camb"
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title3",
+      "art-6-8",
+      "Artículo 6. Condiciones de referencia y límites de camb"
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title3",
+      "art-6-9",
+      "Artículo 6. Condiciones de referencia y límites de camb"
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title5",
+      "art-11",
+      "Artículo 11. Caudales mínimos ecológicos."
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title8",
+      "art-19",
+      "Artículo 19. Condiciones para las nuevas modificaciones"
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title9",
+      "art-24",
+      "Artículo 24. Condiciones mínimas para las concesiones d"
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title9",
+      "art-50",
+      "Artículo 50. Autorizaciones de vertido al dominio públi"
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title9",
+      "art-52",
+      "Artículo 52. Sistemas generales de saneamiento urbano."
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title9",
+      "art-33-5",
+      "Artículo 33. Vertidos de aguas residuales."
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title14",
+      "art-9-2",
+      "Artículo 9. Caudales mínimos ecológicos."
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title15",
+      "art-16-2",
+      "Artículo 16. Medidas para fomentar un uso eficiente y s"
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title15",
+      "art-11-6",
+      "Artículo 11. Orden de preferencia entre diferentes usos"
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title15",
+      "art-20-11",
+      "Artículo 20. Sistema Turia."
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title16",
+      "art-15-8",
+      "Artículo 15. Perímetros de protección."
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title16",
+      "art-15-9",
+      "Artículo 15. Perímetros de protección."
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title17",
+      "art-20-2",
+      "Artículo 20. Condiciones para las nuevas modificaciones"
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title17",
+      "art-21-3",
+      "Artículo 21. Condiciones para las nuevas modificaciones"
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title18",
+      "art-22-2",
+      "Artículo 22. Autorizaciones de vertido al dominio públi"
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title18",
+      "art-24-2",
+      "Artículo 24. Sistemas generales de saneamiento urbano."
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title18",
+      "art-32-10",
+      "Artículo 32. Protección de riberas."
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title18",
+      "art-39-8",
+      "Artículo 39. Concesiones para aprovechamientos hidroelé"
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title21",
+      "art-9-3",
+      "Artículo 9. Regímenes de caudales ecológicos."
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title21",
+      "art-10-3",
+      "Artículo 10. Caudales máximos, caudales generadores y t"
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title21",
+      "art-11-11",
+      "Artículo 11. Circulación preferente por cauces naturale"
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title22",
+      "art-24-3",
+      "Artículo 24. Autorizaciones de vertido."
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title22",
+      "art-30-3",
+      "Artículo 30. Caudal preventivo."
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title22",
+      "art-38-3",
+      "Artículo 38. Medidas relativas a las concesiones para r"
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title22",
+      "art-41-3",
+      "Artículo 41. Tala y plantación de árboles."
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title23",
+      "art-9-4",
+      "Artículo 9. Régimen de caudales ecológicos."
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title25",
+      "art-10-5",
+      "Artículo 10. Regímenes de caudales ecológicos."
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title25",
+      "art-11-5",
+      "Artículo 11. Normas complementarias para el mantenimien"
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title28",
+      "art-8-9",
+      "Artículo 8. Regímenes de caudales ecológicos."
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title28",
+      "art-9-10",
+      "Artículo 9. Definición, control y seguimiento del régim"
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title30",
+      "art-28-7",
+      "Artículo 28. Objetivos medioambientales de las masas de"
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title34",
+      "art-20-8",
+      "Artículo 20. Medidas relativas a los aprovechamientos d"
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title34",
+      "art-20-9",
+      "Artículo 20. Medidas relativas a los aprovechamientos d"
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title42",
+      "art-10-12",
+      "Artículo 10. Régimen de caudales ecológicos."
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title43",
+      "art-42-9",
+      "Artículo 42. Caudales preventivos."
+    ],
+    [
+      "BOE-A-2021-20730",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2021-20730",
+      "title3",
+      "art-11",
+      "Artículo 11. Tipos de productores."
+    ],
+    [
+      "BOE-A-2021-20730",
+      "title3",
+      "art-13",
+      "Artículo 13. Condiciones para la autorización de los pr"
     ]
   ],
   "economizando": [
@@ -7443,6 +8535,24 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title1",
       "art-9",
       "Artículo 9. Formación pedagógica y didáctica."
+    ],
+    [
+      "BOE-A-2008-18702",
+      "title3",
+      "art-36",
+      "Artículo 36. Formación básica en Medicina."
+    ],
+    [
+      "BOE-A-2008-18702",
+      "title3",
+      "art-51",
+      "Artículo 51. Formación básica en Veterinaria."
+    ],
+    [
+      "BOE-A-2008-18702",
+      "title3",
+      "art-62",
+      "Artículo 62. Formación básica en Arquitectura."
     ]
   ],
   "ecotipo": [
@@ -7783,6 +8893,72 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title4",
       "art-25",
       "Artículo 25. La Subdirección de Informes e Infraestruct"
+    ],
+    [
+      "BOE-A-2024-3796",
+      "title1",
+      "art-7",
+      "Artículo 7. Secretaría General de Telecomunicaciones, I"
+    ],
+    [
+      "BOE-A-2013-8565",
+      "title1",
+      "art-2",
+      "Articulo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title9",
+      "art-25",
+      "Artículo 25. Actuaciones menores de conservación en el "
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title9",
+      "art-60",
+      "Artículo 60. Plantación y tala de árboles."
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title15",
+      "art-16-2",
+      "Artículo 16. Medidas para fomentar un uso eficiente y s"
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title18",
+      "art-37-2",
+      "Artículo 37. Actuaciones menores de conservación en el "
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title18",
+      "art-30-4",
+      "Artículo 30. Normas generales sobre las autorizaciones "
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title21",
+      "art-13-11",
+      "Artículo 13. Requerimientos hídricos de lagos y zonas h"
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title22",
+      "art-41-3",
+      "Artículo 41. Tala y plantación de árboles."
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title22",
+      "art-44-2",
+      "Artículo 44. Medidas y normas a cumplir por las actuaci"
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title22",
+      "art-46-2",
+      "Artículo 46. Riesgo de inundación y planificación terri"
     ]
   ],
   "ecr": [
@@ -8561,6 +9737,202 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title3",
       "art-27",
       "Artículo 27. Programa ICEX Internacionalización para em"
+    ]
+  ],
+  "ecuestre": [
+    [
+      "BOE-A-2010-13562",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2010-13562",
+      "title2",
+      "art-2",
+      "Artículo 2. Identificación de los títulos de Técnico De"
+    ],
+    [
+      "BOE-A-2010-13562",
+      "title2",
+      "art-4",
+      "Artículo 4. Organización de las enseñanzas conducentes "
+    ],
+    [
+      "BOE-A-2010-13562",
+      "title2",
+      "art-5",
+      "Artículo 5. Especializaciones de los títulos de Técnico"
+    ],
+    [
+      "BOE-A-2010-13562",
+      "title3",
+      "art-6",
+      "Artículo 6. Perfil profesional de los ciclos de grado m"
+    ],
+    [
+      "BOE-A-2010-13562",
+      "title3",
+      "art-9",
+      "Artículo 9. Relación de cualificaciones y unidades de c"
+    ],
+    [
+      "BOE-A-2010-13562",
+      "title3",
+      "art-14",
+      "Artículo 14. Competencia general del ciclo final de gra"
+    ],
+    [
+      "BOE-A-2010-13562",
+      "title3",
+      "art-15",
+      "Artículo 15. Competencias profesionales, personales y s"
+    ],
+    [
+      "BOE-A-2010-13562",
+      "title3",
+      "art-16",
+      "Artículo 16. Relación de cualificaciones y unidades de "
+    ],
+    [
+      "BOE-A-2010-13562",
+      "title3",
+      "art-17",
+      "Artículo 17. Entorno profesional, laboral y deportivo d"
+    ],
+    [
+      "BOE-A-2010-13562",
+      "title4",
+      "art-18",
+      "Artículo 18. Estructura de los ciclos, inicial de grado"
+    ],
+    [
+      "BOE-A-2010-13562",
+      "title4",
+      "art-19",
+      "Artículo 19. Ratio profesor/alumno."
+    ],
+    [
+      "BOE-A-2010-13562",
+      "title4",
+      "art-20",
+      "Artículo 20. Módulo de formación práctica."
+    ],
+    [
+      "BOE-A-2010-13562",
+      "title4",
+      "art-22",
+      "Artículo 22. Espacios y equipamientos deportivos."
+    ],
+    [
+      "BOE-A-2010-13562",
+      "title5",
+      "art-23",
+      "Artículo 23. Requisitos generales de acceso a los ciclo"
+    ],
+    [
+      "BOE-A-2010-13562",
+      "title6",
+      "art-31",
+      "Artículo 31. Los requisitos de titulación del profesora"
+    ],
+    [
+      "BOE-A-2010-13562",
+      "title7",
+      "art-33",
+      "Artículo 33. Acceso a otros estudios."
+    ],
+    [
+      "BOE-A-2010-13562",
+      "title7",
+      "art-34",
+      "Artículo 34. Convalidación de estas enseñanzas."
+    ]
+  ],
+  "ecuestres": [
+    [
+      "BOE-A-2010-13562",
+      "title3",
+      "art-9",
+      "Artículo 9. Relación de cualificaciones y unidades de c"
+    ],
+    [
+      "BOE-A-2010-13562",
+      "title3",
+      "art-10",
+      "Artículo 10. Entorno profesional, laboral y deportivo d"
+    ],
+    [
+      "BOE-A-2010-13562",
+      "title3",
+      "art-13",
+      "Artículo 13. Entorno profesional, laboral y deportivo d"
+    ],
+    [
+      "BOE-A-2010-13562",
+      "title3",
+      "art-14",
+      "Artículo 14. Competencia general del ciclo final de gra"
+    ],
+    [
+      "BOE-A-2010-13562",
+      "title3",
+      "art-15",
+      "Artículo 15. Competencias profesionales, personales y s"
+    ],
+    [
+      "BOE-A-2010-13562",
+      "title3",
+      "art-16",
+      "Artículo 16. Relación de cualificaciones y unidades de "
+    ],
+    [
+      "BOE-A-2010-13562",
+      "title3",
+      "art-17",
+      "Artículo 17. Entorno profesional, laboral y deportivo d"
+    ],
+    [
+      "BOE-A-2010-13562",
+      "title4",
+      "art-18",
+      "Artículo 18. Estructura de los ciclos, inicial de grado"
+    ]
+  ],
+  "echarle": [
+    [
+      "BOE-A-1989-3496",
+      "title4",
+      "art-71",
+      "Art. 71. Manipulación."
+    ]
+  ],
+  "ecuatoguineanos": [
+    [
+      "BOE-A-1994-28968",
+      "title1",
+      "art-24",
+      "Artículo 24. Tasas por expedición de permisos de trabaj"
+    ]
+  ],
+  "economista": [
+    [
+      "BOE-A-2013-9212",
+      "title3",
+      "art-31-bis",
+      "Artículo 31 bis. El Economista Jefe/a."
+    ],
+    [
+      "BOE-A-2013-9212",
+      "title3",
+      "art-31-ter",
+      "Artículo 31 ter. La Subdirección de Inteligencia Económ"
+    ],
+    [
+      "BOE-A-2013-9212",
+      "title4",
+      "art-36",
+      "Artículo 36. Personal directivo."
     ]
   ]
 };

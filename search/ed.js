@@ -2027,6 +2027,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title7",
       "art-74",
       "Artículo 74."
+    ],
+    [
+      "BOE-A-1994-28968",
+      "title1",
+      "art-28",
+      "Artículo 28. Modificaciones de la Ley 39/1988, de 28 de"
     ]
   ],
   "edicto": [
@@ -7705,6 +7711,18 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title2",
       "art-6",
       "Artículo 6. Cualificación inicial acelerada."
+    ],
+    [
+      "BOE-A-2023-14427",
+      "title3",
+      "art-6",
+      "Artículo 6. Competencia general del ciclo inicial de Gr"
+    ],
+    [
+      "BOE-A-2023-14427",
+      "title3",
+      "art-10",
+      "Artículo 10. Competencia general del ciclo final de Gra"
     ]
   ],
   "edificio": [
@@ -8103,6 +8121,48 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title3",
       "art-32",
       "Artículo 32."
+    ],
+    [
+      "BOE-A-2020-9272",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2020-9272",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2020-9272",
+      "title1",
+      "art-3",
+      "Artículo 3. Obligación de instalación de equipos de con"
+    ],
+    [
+      "BOE-A-2020-9272",
+      "title1",
+      "art-6",
+      "Artículo 6. Obligaciones de lectura de los equipos de c"
+    ],
+    [
+      "BOE-A-2020-9272",
+      "title1",
+      "art-7",
+      "Artículo 7. Documentación justificativa."
+    ],
+    [
+      "BOE-A-1997-1853",
+      "title1",
+      "art-21",
+      "Artículo 21. Servicios de prevención mancomunados."
+    ],
+    [
+      "BOE-A-2008-18702",
+      "title3",
+      "art-62",
+      "Artículo 62. Formación básica en Arquitectura."
     ]
   ],
   "edificados": [
@@ -9027,6 +9087,96 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title1",
       "art-2",
       "Artículo 2. Instalaciones de transporte incluidas en el"
+    ],
+    [
+      "BOE-A-2026-3810",
+      "title2",
+      "art-5",
+      "Artículo 5. Régimen de ayudas a corporaciones locales."
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title9",
+      "art-40",
+      "Artículo 40. Cambio de uso y cambio de actividad en el "
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title9",
+      "art-41",
+      "Artículo 41. Régimen jurídico de los edificios e instal"
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title9",
+      "art-42",
+      "Artículo 42. Limitaciones a los usos en la zona de fluj"
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title9",
+      "art-43",
+      "Artículo 43. Limitaciones a los usos en la zona de fluj"
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title9",
+      "art-45",
+      "Artículo 45. Limitaciones a los usos en el resto de la "
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title18",
+      "art-41-7",
+      "Artículo 41. Vertidos a dominio público hidráulico de a"
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title18",
+      "art-58-3",
+      "Artículo 58. Riesgo de inundación y planificación terri"
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title22",
+      "art-26-3",
+      "Artículo 26. Vertidos domésticos de escasa entidad."
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title22",
+      "art-46-2",
+      "Artículo 46. Riesgo de inundación y planificación terri"
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title31",
+      "art-57-2",
+      "Artículo 57. Vertido de núcleos aislados de población."
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title34",
+      "art-23-8",
+      "Artículo 23. Vertido de núcleos aislados de población."
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title34",
+      "art-23-9",
+      "Artículo 23. Vertido de núcleos aislados de población."
+    ],
+    [
+      "BOE-A-1974-1358",
+      "title1",
+      "art-50",
+      "Artículo 50."
+    ],
+    [
+      "BOE-A-1974-1358",
+      "title1",
+      "art-51",
+      "Artículo 51."
     ]
   ],
   "edificables": [
@@ -9339,6 +9489,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title1",
       "art-10",
       "Artículo 10. Secretaría General Técnica."
+    ],
+    [
+      "BOE-A-2024-3796",
+      "title1",
+      "art-14",
+      "Artículo 14. Secretaría General Técnica."
     ]
   ],
   "editor": [
@@ -9483,6 +9639,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title6",
       "art-48",
       "Artículo 48. Concesión directa de subvenciones para ent"
+    ],
+    [
+      "BOE-A-2024-3796",
+      "title1",
+      "art-14",
+      "Artículo 14. Secretaría General Técnica."
     ]
   ],
   "ediciones": [
@@ -9845,6 +10007,18 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title3",
       "art-40",
       "Artículo 40."
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title9",
+      "art-38",
+      "Artículo 38. Clasificación urbanística del suelo a efec"
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title9",
+      "art-40",
+      "Artículo 40. Cambio de uso y cambio de actividad en el "
     ]
   ],
   "edificatorio": [
@@ -9853,6 +10027,18 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title2",
       "art-7",
       "Artículo 7. Incidencia de las infraestructuras ferrovia"
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title9",
+      "art-42",
+      "Artículo 42. Limitaciones a los usos en la zona de fluj"
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title9",
+      "art-45",
+      "Artículo 45. Limitaciones a los usos en el resto de la "
     ]
   ],
   "editado": [
@@ -10035,6 +10221,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title5",
       "art-36",
       "Artículo 36. Suelo público disponible para vivienda."
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title9",
+      "art-40",
+      "Artículo 40. Cambio de uso y cambio de actividad en el "
     ]
   ],
   "editen": [
@@ -10425,6 +10617,136 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title6",
       "art-45",
       "Artículo 45. Concesión directa de subvenciones para est"
+    ]
+  ],
+  "edar": [
+    [
+      "BOE-A-1994-28968",
+      "title4",
+      "art-73",
+      "Artículo 73. Declaración de obras de interés general."
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title9",
+      "art-52",
+      "Artículo 52. Sistemas generales de saneamiento urbano."
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title9",
+      "art-54",
+      "Artículo 54. Aplicación de medidas adicionales sobre ve"
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title9",
+      "art-65",
+      "Artículo 65. Costes de los servicios del agua (ciclo ur"
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title15",
+      "art-17-11",
+      "Artículo 17. Sistema Cenia-Maestrazgo."
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title15",
+      "art-18-11",
+      "Artículo 18. Sistema Mijares-Plana de Castellón."
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title15",
+      "art-19-11",
+      "Artículo 19. Sistema Palancia-Los Valles."
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title15",
+      "art-20-11",
+      "Artículo 20. Sistema Turia."
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title15",
+      "art-21-11",
+      "Artículo 21. Sistema Júcar."
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title15",
+      "art-22-11",
+      "Artículo 22. Sistema Serpis."
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title15",
+      "art-23-11",
+      "Artículo 23. Sistema Marina Alta."
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title15",
+      "art-24-11",
+      "Artículo 24. Sistema Marina Baja."
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title15",
+      "art-25-11",
+      "Artículo 25. Sistema Vinalopó-Alacantí."
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title18",
+      "art-24-2",
+      "Artículo 24. Sistemas generales de saneamiento urbano."
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title18",
+      "art-26-2",
+      "Artículo 26. Aplicación de medidas adicionales sobre ve"
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title18",
+      "art-25-4",
+      "Artículo 25. Normas singulares sobre autorizaciones de "
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title18",
+      "art-42-7",
+      "Artículo 42. Directrices de las actuaciones de depuraci"
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title18",
+      "art-44-5",
+      "Artículo 44. Reutilización de aguas regeneradas."
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title18",
+      "art-45-6",
+      "Artículo 45. Normas generales relativas a las concesion"
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title21",
+      "art-14-11",
+      "Artículo 14. Restricciones ambientales al uso de caudal"
+    ]
+  ],
+  "edars": [
+    [
+      "BOE-A-2023-3511",
+      "title31",
+      "art-55-2",
+      "Artículo 55. Control de las autorizaciones de vertido y"
     ]
   ]
 };

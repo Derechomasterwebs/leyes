@@ -43,6 +43,12 @@ window.BOE_SEARCH_SHARDS["eh"] = {
       "title6",
       "art-51",
       "Artículo 51. Habilitación al Real Patronato sobre Disca"
+    ],
+    [
+      "BOE-A-2024-22929",
+      "title7",
+      "art-29",
+      "Artículo 29. Contabilidad."
     ]
   ]
 };

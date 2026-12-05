@@ -281,6 +281,18 @@ window.BOE_SEARCH_SHARDS["az"] = {
       "title3",
       "art-21",
       "Artículo 21. Hallazgo casual de restos humanos."
+    ],
+    [
+      "BOE-A-2014-4742",
+      "title3",
+      "art-4",
+      "Artículo 4. Identificación formal."
+    ],
+    [
+      "BOE-A-2014-4742",
+      "title5",
+      "art-43",
+      "Artículo 43. Medidas de control interno de aplicación a"
     ]
   ],
   "azucares": [
@@ -397,6 +409,12 @@ window.BOE_SEARCH_SHARDS["az"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2013-3402",
+      "title1",
+      "art-42",
+      "Artículo 42. Derogación de la Reglamentación Técnico-Sa"
     ]
   ],
   "azul": [
@@ -501,6 +519,12 @@ window.BOE_SEARCH_SHARDS["az"] = {
       "title1",
       "art-3",
       "Artículo 3."
+    ],
+    [
+      "BOE-A-2021-16031",
+      "title4",
+      "art-15",
+      "Artículo 15. Elementos identificativos de los buques y "
     ]
   ],
   "azudes": [
@@ -509,6 +533,72 @@ window.BOE_SEARCH_SHARDS["az"] = {
       "title10",
       "art-122",
       "Artículo 122. Concepto de obra hidráulica."
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title9",
+      "art-24",
+      "Artículo 24. Condiciones mínimas para las concesiones d"
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title9",
+      "art-61",
+      "Artículo 61. Condiciones morfológicas de las masas de a"
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title15",
+      "art-16-2",
+      "Artículo 16. Medidas para fomentar un uso eficiente y s"
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title18",
+      "art-27-4",
+      "Artículo 27. Condicionado particular para extracción de"
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title18",
+      "art-33-10",
+      "Artículo 33. Mejora de la morfología y calidad ambienta"
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title18",
+      "art-35-8",
+      "Artículo 35. Criterios para la revisión y modificación "
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title22",
+      "art-44-2",
+      "Artículo 44. Medidas y normas a cumplir por las actuaci"
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title25",
+      "art-11-5",
+      "Artículo 11. Normas complementarias para el mantenimien"
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title31",
+      "art-34-7",
+      "Artículo 34. Ruptura de la continuidad del cauce."
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title31",
+      "art-37-7",
+      "Artículo 37. Condicionado particular para extracción de"
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title43",
+      "art-20-12",
+      "Artículo 20. Dispositivos de franqueo para peces en azu"
     ]
   ],
   "azucarado": [
@@ -603,6 +693,12 @@ window.BOE_SEARCH_SHARDS["az"] = {
       "title1",
       "art-10",
       "Artículo 10. Contabilización de existencias mínimas de "
+    ],
+    [
+      "BOE-A-1989-3496",
+      "title2",
+      "art-15",
+      "Art. 15. Mercancías que por su especial peligrosidad ex"
     ]
   ],
   "azulejos": [
@@ -619,6 +715,54 @@ window.BOE_SEARCH_SHARDS["az"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title9",
+      "art-24",
+      "Artículo 24. Condiciones mínimas para las concesiones d"
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title15",
+      "art-16-2",
+      "Artículo 16. Medidas para fomentar un uso eficiente y s"
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title15",
+      "art-13-10",
+      "Artículo 13. Asignación de recursos para usos y demanda"
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title21",
+      "art-14-11",
+      "Artículo 14. Restricciones ambientales al uso de caudal"
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title22",
+      "art-44-2",
+      "Artículo 44. Medidas y normas a cumplir por las actuaci"
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title25",
+      "art-11-5",
+      "Artículo 11. Normas complementarias para el mantenimien"
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title28",
+      "art-9-10",
+      "Artículo 9. Definición, control y seguimiento del régim"
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title28",
+      "art-10-10",
+      "Artículo 10. Circulación preferente por cauces naturale"
     ]
   ],
   "azur": [
@@ -663,6 +807,50 @@ window.BOE_SEARCH_SHARDS["az"] = {
       "title1",
       "art-4",
       "Artículo 4. Tipos de vías pecuarias."
+    ]
+  ],
+  "azucarera": [
+    [
+      "BOE-A-2023-11187",
+      "title2",
+      "art-2",
+      "Artículo 2. Medidas de apoyo a través del seguro agrari"
+    ]
+  ],
+  "azarbe": [
+    [
+      "BOE-A-2023-3511",
+      "title15",
+      "art-13-10",
+      "Artículo 13. Asignación de recursos para usos y demanda"
+    ]
+  ],
+  "azarbes": [
+    [
+      "BOE-A-2023-3511",
+      "title15",
+      "art-13-10",
+      "Artículo 13. Asignación de recursos para usos y demanda"
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title18",
+      "art-25-4",
+      "Artículo 25. Normas singulares sobre autorizaciones de "
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title22",
+      "art-31-3",
+      "Artículo 31. Reutilización de aguas residuales y retorn"
+    ]
+  ],
+  "azuebar": [
+    [
+      "BOE-A-2023-3511",
+      "title15",
+      "art-18-11",
+      "Artículo 18. Sistema Mijares-Plana de Castellón."
     ]
   ]
 };

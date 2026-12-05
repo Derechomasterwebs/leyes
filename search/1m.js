@@ -14,5 +14,13 @@ window.BOE_SEARCH_SHARDS["1m"] = {
       "art-28",
       "Artículo 28. Conexión a la red pública y acceso al serv"
     ]
+  ],
+  "1mg": [
+    [
+      "BOE-A-1981-12421",
+      "title6",
+      "art-17",
+      "Articulo 17. Sebos alimenticios."
+    ]
   ]
 };

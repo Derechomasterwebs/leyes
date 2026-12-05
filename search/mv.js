@@ -56,5 +56,61 @@ window.BOE_SEARCH_SHARDS["mv"] = {
       "art-80",
       "Artículo 80. Cesión de rendimientos recaudatorios del I"
     ]
+  ],
+  "mvr": [
+    [
+      "BOE-A-2021-20730",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2021-20730",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2021-20730",
+      "title2",
+      "art-4",
+      "Artículo 4. Operadores profesionales con obligación de "
+    ],
+    [
+      "BOE-A-2021-20730",
+      "title3",
+      "art-11",
+      "Artículo 11. Tipos de productores."
+    ],
+    [
+      "BOE-A-2021-20730",
+      "title3",
+      "art-13",
+      "Artículo 13. Condiciones para la autorización de los pr"
+    ],
+    [
+      "BOE-A-2021-20730",
+      "title3",
+      "art-14",
+      "Artículo 14. Autorización de productores."
+    ],
+    [
+      "BOE-A-2021-20730",
+      "title3",
+      "art-15",
+      "Artículo 15. Obligaciones de los productores registrado"
+    ],
+    [
+      "BOE-A-2021-20730",
+      "title4",
+      "art-17",
+      "Artículo 17. Formato, contenido y expedición del pasapo"
+    ],
+    [
+      "BOE-A-2021-20730",
+      "title4",
+      "art-19",
+      "Artículo 19. Invalidación y retirada del pasaporte fito"
+    ]
   ]
 };

@@ -643,6 +643,114 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title6",
       "art-50",
       "Artículo 50. Régimen de ayudas a entidades deportivas i"
+    ],
+    [
+      "BOE-A-2026-3810",
+      "title2",
+      "art-7",
+      "Artículo 7. Régimen de ayudas a entidades locales para "
+    ],
+    [
+      "BOE-A-2024-3796",
+      "title1",
+      "art-13",
+      "Artículo 13. Subsecretaría para la Transformación Digit"
+    ],
+    [
+      "BOE-A-2021-18142",
+      "title4",
+      "art-13",
+      "Artículo 13. Espacios y equipamientos deportivos."
+    ],
+    [
+      "BOE-A-2020-343",
+      "title4",
+      "art-16",
+      "Artículo 16. Espacios y equipamientos deportivos."
+    ],
+    [
+      "BOE-A-2012-7707",
+      "title4",
+      "art-13",
+      "Artículo 13. Espacios y equipamientos deportivos."
+    ],
+    [
+      "BOE-A-2011-10780",
+      "title4",
+      "art-13",
+      "Artículo 13. Espacios y equipamientos deportivos."
+    ],
+    [
+      "BOE-A-2010-13565",
+      "title4",
+      "art-16",
+      "Artículo 16. Espacios y equipamientos deportivos."
+    ],
+    [
+      "BOE-A-2023-14427",
+      "title4",
+      "art-17",
+      "Artículo 17. Espacios y equipamientos deportivos."
+    ],
+    [
+      "BOE-A-2015-12738",
+      "title4",
+      "art-17",
+      "Artículo 17. Espacios y equipamientos deportivos."
+    ],
+    [
+      "BOE-A-2011-10781",
+      "title4",
+      "art-17",
+      "Artículo 17. Espacios y equipamientos deportivos."
+    ],
+    [
+      "BOE-A-2010-13562",
+      "title4",
+      "art-22",
+      "Artículo 22. Espacios y equipamientos deportivos."
+    ],
+    [
+      "BOE-A-2010-2694",
+      "title4",
+      "art-18",
+      "Artículo 18. Espacios y equipamientos deportivos."
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title9",
+      "art-45",
+      "Artículo 45. Limitaciones a los usos en el resto de la "
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title11",
+      "art-71",
+      "Artículo 71. Directrices para el fomento de la transpar"
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title15",
+      "art-15-7",
+      "Artículo 15. Dotaciones y medidas para garantizar la de"
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title19",
+      "art-42-2",
+      "Artículo 42. Directrices para el fomento de la transpar"
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title33",
+      "art-11-8",
+      "Artículo 11. Dotaciones y demanda de abastecimiento."
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title33",
+      "art-11-9",
+      "Artículo 11. Dotaciones y demanda de abastecimiento."
     ]
   ],
   "equivalente": [
@@ -3585,6 +3693,24 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title3",
       "art-19",
       "Artículo 19. Derecho a la atención integral."
+    ],
+    [
+      "BOE-A-2017-2743",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2017-2743",
+      "title2",
+      "art-10",
+      "Artículo 10. Notificación de las autorizaciones de acce"
+    ],
+    [
+      "BOE-A-2017-2743",
+      "title3",
+      "art-11",
+      "Artículo 11. Sistema estatal de información sobre acces"
     ]
   ],
   "equivalencia": [
@@ -4433,6 +4559,24 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title2",
       "art-30",
       "Artículo 30. Formas de adquisición y mantenimiento de e"
+    ],
+    [
+      "BOE-A-1989-8508",
+      "title2",
+      "art-7",
+      "Artículo 7. Principio de equivalencia."
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title17",
+      "art-34-9",
+      "Artículo 34. Estado de las masas de agua."
+    ],
+    [
+      "BOE-A-2008-18702",
+      "title3",
+      "art-65",
+      "Artículo 65. Derechos adquiridos específicos de los arq"
     ]
   ],
   "equiparables": [
@@ -5319,6 +5463,18 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title15",
       "art-60",
       "Artículo 60. Principios generales."
+    ],
+    [
+      "BOE-A-2024-3796",
+      "title1",
+      "art-3",
+      "Artículo 3. Dirección General de Ordenación de los Serv"
+    ],
+    [
+      "BOE-A-2013-9212",
+      "title6",
+      "art-46",
+      "Artículo 46. Función arbitral"
     ]
   ],
   "equivaldran": [
@@ -5427,6 +5583,24 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title1",
       "art-12",
       "Artículo 12. Constitución de derechos reales limitados "
+    ],
+    [
+      "BOE-A-1989-3496",
+      "title2",
+      "art-3",
+      "Art. 3. Definiciones."
+    ],
+    [
+      "BOE-A-1989-3496",
+      "title4",
+      "art-80",
+      "Art. 80. Definiciones."
+    ],
+    [
+      "BOE-A-1989-3496",
+      "title4",
+      "art-84",
+      "Art. 84. Almacenamiento."
     ]
   ],
   "eqar": [
@@ -6507,6 +6681,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title1",
       "art-2",
       "Artículo 2. Secretaría de Estado de Igualdad y para la "
+    ],
+    [
+      "BOE-A-2008-18702",
+      "title1",
+      "art-4",
+      "Artículo 4. Profesión regulada."
     ]
   ],
   "equivalentes": [
@@ -7501,6 +7681,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title5",
       "art-134",
       "Artículo 134. Especialidades del procedimiento iniciado"
+    ],
+    [
+      "BOE-A-2026-20388",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "equipajes": [
@@ -8345,6 +8531,84 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title2",
       "art-13",
       "Artículo 13. Condiciones y requisitos básicos para la a"
+    ],
+    [
+      "BOE-A-2020-343",
+      "title3",
+      "art-7",
+      "Artículo 7. Competencias profesionales, personales y so"
+    ],
+    [
+      "BOE-A-2022-6047",
+      "title3",
+      "art-52",
+      "Artículo 52. Formación en el empleo en tierra de taller"
+    ],
+    [
+      "BOE-A-2022-6047",
+      "title8",
+      "art-99",
+      "Artículo 99. Inspección de los centros de formación mar"
+    ],
+    [
+      "BOE-A-2010-2694",
+      "title3",
+      "art-13",
+      "Artículo 13. Entorno profesional, laboral y deportivo d"
+    ],
+    [
+      "BOE-A-2026-20270",
+      "title1",
+      "art-5",
+      "Artículo 5. Mesa de Coordinación de Laboratorios de San"
+    ],
+    [
+      "BOE-A-1989-3496",
+      "title2",
+      "art-12",
+      "Art. 12. Centro de control de emergencias."
+    ],
+    [
+      "BOE-A-1997-23067",
+      "title7",
+      "art-18",
+      "Artículo 18. Autorización de actividades."
+    ],
+    [
+      "BOE-A-2024-22929",
+      "title4",
+      "art-17",
+      "Artículo 17. La Dirección de Prestación de Infraestruct"
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title9",
+      "art-24",
+      "Artículo 24. Condiciones mínimas para las concesiones d"
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title15",
+      "art-16-2",
+      "Artículo 16. Medidas para fomentar un uso eficiente y s"
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title31",
+      "art-44-4",
+      "Artículo 44. Condicionantes a los aprovechamientos subt"
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title31",
+      "art-51-3",
+      "Artículo 51. Medidas relativas a las concesiones de agu"
+    ],
+    [
+      "BOE-A-2026-18509",
+      "title2",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "equilibrado": [
@@ -8527,6 +8791,18 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title3",
       "art-40",
       "Artículo 40. Aplicación de las existencias mínimas de s"
+    ],
+    [
+      "BOE-A-2021-18142",
+      "title3",
+      "art-7",
+      "Artículo 7. Competencias profesionales, personales y so"
+    ],
+    [
+      "BOE-A-2013-9212",
+      "title3",
+      "art-18",
+      "Artículo 18. De los Directores de Instrucción."
     ]
   ],
   "equilibrio": [
@@ -9339,6 +9615,60 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title2",
       "art-27",
       "Artículo 27. Estudios de estabilidad geotécnica."
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title15",
+      "art-12-7",
+      "Artículo 12. Orden de preferencia entre diferentes usos"
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title15",
+      "art-21-11",
+      "Artículo 21. Sistema Júcar."
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title18",
+      "art-32-10",
+      "Artículo 32. Protección de riberas."
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title18",
+      "art-34-8",
+      "Artículo 34. Criterios generales para la utilización de"
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title18",
+      "art-50-4",
+      "Artículo 50. Características de las masas de agua subte"
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title18",
+      "art-45-6",
+      "Artículo 45. Normas generales relativas a las concesion"
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title43",
+      "art-50-6",
+      "Artículo 50. Restitución territorial."
+    ],
+    [
+      "BOE-A-2018-17135",
+      "title1",
+      "art-6",
+      "Artículo 6. Cotización adicional."
+    ],
+    [
+      "BOE-A-2008-18702",
+      "title3",
+      "art-62",
+      "Artículo 62. Formación básica en Arquitectura."
     ]
   ],
   "equipara": [
@@ -9427,6 +9757,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title4",
       "art-47",
       "Artículo 47. Rentas o ingresos computables."
+    ],
+    [
+      "BOE-A-1966-21116",
+      "title3",
+      "articulo-veintiseis-normas-particulares-para-la-silicosis",
+      "Artículo veintiséis. Normas particulares para la silico"
     ]
   ],
   "equitativo": [
@@ -9711,6 +10047,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title5",
       "art-46",
       "Artículo 46. Subvenciones."
+    ],
+    [
+      "BOE-A-2026-18509",
+      "title2",
+      "art-4",
+      "Artículo 4. Principios."
     ]
   ],
   "equiparada": [
@@ -9737,6 +10079,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title3",
       "articulo-treinta-y-cinco",
       "Artículo treinta y cinco"
+    ],
+    [
+      "BOE-A-2008-18702",
+      "title1",
+      "art-4",
+      "Artículo 4. Profesión regulada."
     ]
   ],
   "equipararse": [
@@ -10041,6 +10389,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title6",
       "art-45",
       "Artículo 45. Concesión directa de subvenciones para est"
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title9",
+      "art-38",
+      "Artículo 38. Clasificación urbanística del suelo a efec"
     ]
   ],
   "equiparable": [
@@ -10495,6 +10849,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title5",
       "art-83",
       "Artículo 83. Derechos y deberes de las empresas u organ"
+    ],
+    [
+      "BOE-A-2008-18702",
+      "title1",
+      "art-6",
+      "Artículo 6. Título de formación."
     ]
   ],
   "equilibrar": [
@@ -10551,6 +10911,54 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title1",
       "art-3",
       "Artículo 3. Programas de actuación."
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title9",
+      "art-21-5",
+      "Artículo 21. Aprovechamiento de las aguas subterráneas."
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title15",
+      "art-25-11",
+      "Artículo 25. Sistema Vinalopó-Alacantí."
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title18",
+      "art-32-4",
+      "Artículo 32. Medidas relativas a las captaciones de mas"
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title22",
+      "art-32-3",
+      "Artículo 32. Normas específicas para el otorgamiento de"
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title31",
+      "art-44-4",
+      "Artículo 44. Condicionantes a los aprovechamientos subt"
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title34",
+      "art-21-8",
+      "Artículo 21. Medidas relativas a los aprovechamientos d"
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title34",
+      "art-21-9",
+      "Artículo 21. Medidas relativas a los aprovechamientos d"
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title43",
+      "art-25-12",
+      "Artículo 25. Aprovechamiento de las aguas subterráneas."
     ]
   ],
   "equitativos": [
@@ -10663,6 +11071,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title1",
       "art-2",
       "Artículo 2. Concepto de familia numerosa."
+    ],
+    [
+      "BOE-A-1966-21116",
+      "title3",
+      "articulo-veintiseis-normas-particulares-para-la-silicosis",
+      "Artículo veintiséis. Normas particulares para la silico"
     ]
   ],
   "equiparados": [
@@ -10959,6 +11373,18 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title6",
       "art-93",
       "Artículo 93."
+    ],
+    [
+      "BOE-A-2008-18702",
+      "title3",
+      "art-20",
+      "Artículo 20. Formaciones equiparadas."
+    ],
+    [
+      "BOE-A-2008-18702",
+      "title3",
+      "art-48",
+      "Artículo 48. Ejercicio de las actividades profesionales"
     ]
   ],
   "equiparadas": [
@@ -10970,6 +11396,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
     ],
     [
       "BOE-A-2017-6586",
+      "title3",
+      "art-20",
+      "Artículo 20. Formaciones equiparadas."
+    ],
+    [
+      "BOE-A-2008-18702",
       "title3",
       "art-20",
       "Artículo 20. Formaciones equiparadas."
@@ -11193,6 +11625,18 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title1",
       "art-3",
       "Artículo 3. Especificaciones técnicas de gasóleos."
+    ],
+    [
+      "BOE-A-1989-3496",
+      "title7",
+      "art-130",
+      "Art. 130. Extinción de incendios y salvamento con buque"
+    ],
+    [
+      "BOE-A-2021-20730",
+      "title3",
+      "art-13",
+      "Artículo 13. Condiciones para la autorización de los pr"
     ]
   ],
   "equipar": [
@@ -11201,6 +11645,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title2",
       "art-7",
       "Artículo 7. Derechos y obligaciones de los transportist"
+    ],
+    [
+      "BOE-A-2020-343",
+      "title3",
+      "art-9",
+      "Artículo 9. Competencia general del ciclo de grado supe"
     ]
   ],
   "equivaler": [
@@ -11253,6 +11703,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title8",
       "art-130",
       "Artículo 130"
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title15",
+      "art-13-10",
+      "Artículo 13. Asignación de recursos para usos y demanda"
     ]
   ],
   "eqf": [
@@ -11511,6 +11967,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title1",
       "art-6",
       "Artículo 6. Rentas o ingresos computables."
+    ],
+    [
+      "BOE-A-2007-22306",
+      "title6",
+      "art-54",
+      "Artículo 54. Efectividad del derecho a la asistencia sa"
     ]
   ],
   "equino": [
@@ -11519,6 +11981,18 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title4",
       "art-23",
       "Artículo 23. El Comité de Disponibilidad de Medicamento"
+    ],
+    [
+      "BOE-A-2010-13562",
+      "title3",
+      "art-9",
+      "Artículo 9. Relación de cualificaciones y unidades de c"
+    ],
+    [
+      "BOE-A-2010-13562",
+      "title3",
+      "art-16",
+      "Artículo 16. Relación de cualificaciones y unidades de "
     ]
   ],
   "equilibrios": [
@@ -11647,6 +12121,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title1",
       "art-5",
       "Artículo 5. Arrendamientos excluidos."
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title31",
+      "art-44-4",
+      "Artículo 44. Condicionantes a los aprovechamientos subt"
     ]
   ],
   "equiparando": [
@@ -11669,6 +12149,42 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title6",
       "art-70",
       "Artículo 70. Impuesto sobre Actividades Económicas."
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title9",
+      "art-21-5",
+      "Artículo 21. Aprovechamiento de las aguas subterráneas."
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title18",
+      "art-32-4",
+      "Artículo 32. Medidas relativas a las captaciones de mas"
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title31",
+      "art-44-4",
+      "Artículo 44. Condicionantes a los aprovechamientos subt"
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title34",
+      "art-21-8",
+      "Artículo 21. Medidas relativas a los aprovechamientos d"
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title34",
+      "art-21-9",
+      "Artículo 21. Medidas relativas a los aprovechamientos d"
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title43",
+      "art-25-12",
+      "Artículo 25. Aprovechamiento de las aguas subterráneas."
     ]
   ],
   "equiparse": [
@@ -11787,6 +12303,88 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title5",
       "art-74",
       "Artículo 74. Promoción de los conocimientos tradicional"
+    ]
+  ],
+  "equitacion": [
+    [
+      "BOE-A-2010-13562",
+      "title3",
+      "art-7",
+      "Artículo 7. Competencia general del ciclo inicial de gr"
+    ],
+    [
+      "BOE-A-2010-13562",
+      "title3",
+      "art-8",
+      "Artículo 8. Competencias profesionales, personales y so"
+    ],
+    [
+      "BOE-A-2010-13562",
+      "title3",
+      "art-10",
+      "Artículo 10. Entorno profesional, laboral y deportivo d"
+    ],
+    [
+      "BOE-A-2010-13562",
+      "title3",
+      "art-11",
+      "Artículo 11. Competencia general del ciclo final de gra"
+    ],
+    [
+      "BOE-A-2010-13562",
+      "title3",
+      "art-12",
+      "Artículo 12. Competencias profesionales, personales y s"
+    ],
+    [
+      "BOE-A-2010-13562",
+      "title3",
+      "art-13",
+      "Artículo 13. Entorno profesional, laboral y deportivo d"
+    ],
+    [
+      "BOE-A-2010-13562",
+      "title3",
+      "art-14",
+      "Artículo 14. Competencia general del ciclo final de gra"
+    ],
+    [
+      "BOE-A-2010-13562",
+      "title3",
+      "art-15",
+      "Artículo 15. Competencias profesionales, personales y s"
+    ],
+    [
+      "BOE-A-2010-13562",
+      "title3",
+      "art-17",
+      "Artículo 17. Entorno profesional, laboral y deportivo d"
+    ],
+    [
+      "BOE-A-2010-13562",
+      "title5",
+      "art-25",
+      "Artículo 25. Requisitos de acceso específicos al ciclo "
+    ]
+  ],
+  "equipa": [
+    [
+      "BOE-A-2023-3511",
+      "title18",
+      "art-32-4",
+      "Artículo 32. Medidas relativas a las captaciones de mas"
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title22",
+      "art-32-3",
+      "Artículo 32. Normas específicas para el otorgamiento de"
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title31",
+      "art-44-4",
+      "Artículo 44. Condicionantes a los aprovechamientos subt"
     ]
   ]
 };

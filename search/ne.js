@@ -3427,6 +3427,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title2",
       "art-35",
       "Artículo 35. Mantenimiento y control posterior a la cla"
+    ],
+    [
+      "BOE-A-2008-18702",
+      "title2",
+      "art-15",
+      "Artículo 15. Verificación previa en profesiones que ten"
     ]
   ],
   "necesaria": [
@@ -4571,6 +4577,60 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title2",
       "art-18",
       "Artículo 18. Contenido del plan de gestión de residuos "
+    ],
+    [
+      "BOE-A-2022-6047",
+      "title3",
+      "art-33",
+      "Artículo 33. Formadores a bordo y en el empleo en tierr"
+    ],
+    [
+      "BOE-A-2013-8565",
+      "title3",
+      "art-8",
+      "Artículo 8. Medidas de seguimiento general y prevención"
+    ],
+    [
+      "BOE-A-2011-3582",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title9",
+      "art-39",
+      "Artículo 39. Criterios a considerar en los procedimient"
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title18",
+      "art-58-3",
+      "Artículo 58. Riesgo de inundación y planificación terri"
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title18",
+      "art-49-5",
+      "Artículo 49. Autorizaciones y concesiones de agua subte"
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title22",
+      "art-46-2",
+      "Artículo 46. Riesgo de inundación y planificación terri"
+    ],
+    [
+      "BOE-A-2020-9272",
+      "title1",
+      "art-4",
+      "Artículo 4. Determinación de la viabilidad técnica y re"
+    ],
+    [
+      "BOE-A-1997-1853",
+      "title1",
+      "art-4",
+      "Artículo 4. Contenido general de la evaluación."
     ]
   ],
   "necesario": [
@@ -8691,6 +8751,18 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title3",
       "art-31",
       "Artículo 31. Retribución de instalaciones de almacenami"
+    ],
+    [
+      "BOE-A-2008-18702",
+      "title2",
+      "art-12",
+      "Artículo 12. Principio de libre prestación de servicios"
+    ],
+    [
+      "BOE-A-2008-18702",
+      "title3",
+      "art-70",
+      "Artículo 70. Uso del título profesional español y oblig"
     ]
   ],
   "negativa": [
@@ -9953,6 +10025,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title2",
       "art-4",
       "Artículo 4. Símbolos."
+    ],
+    [
+      "BOE-A-1989-3496",
+      "title4",
+      "art-47",
+      "Art. 47. Grupos de compatibilidad."
     ]
   ],
   "negro": [
@@ -9985,6 +10063,54 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title7",
       "art-10",
       "Artículo 10. Etiquetado, presentación y publicidad."
+    ],
+    [
+      "BOE-A-2011-10780",
+      "title3",
+      "art-7",
+      "Artículo 7. Competencias profesionales, personales y so"
+    ],
+    [
+      "BOE-A-2011-10780",
+      "title5",
+      "art-16",
+      "Artículo 16. Requisitos de acceso específicos al ciclo "
+    ],
+    [
+      "BOE-A-2011-10781",
+      "title3",
+      "art-7",
+      "Artículo 7. Competencias profesionales, personales y so"
+    ],
+    [
+      "BOE-A-2011-10781",
+      "title3",
+      "art-8",
+      "Artículo 8. Relación de cualificaciones y unidades de c"
+    ],
+    [
+      "BOE-A-2011-10781",
+      "title3",
+      "art-11",
+      "Artículo 11. Competencias profesionales, personales y s"
+    ],
+    [
+      "BOE-A-2011-10781",
+      "title5",
+      "art-20",
+      "Artículo 20. Requisitos de acceso específicos a los cic"
+    ],
+    [
+      "BOE-A-1989-3496",
+      "title3",
+      "art-38",
+      "Art. 38. Identificación de mercancías peligrosas, marca"
+    ],
+    [
+      "BOE-A-1994-28968",
+      "title1",
+      "art-17",
+      "Artículo 17. Régimen especial de bienes usados, objetos"
     ]
   ],
   "negociaciones": [
@@ -10383,6 +10509,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title4",
       "art-34",
       "Artículo 34. Plazo del deber de solicitud de concurso."
+    ],
+    [
+      "BOE-A-2022-6047",
+      "title4",
+      "art-71",
+      "Artículo 71. Reconocimiento de un tercer país."
     ]
   ],
   "necrofaga": [
@@ -10429,6 +10561,24 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title1",
       "art-8",
       "Artículo 8. Información."
+    ],
+    [
+      "BOE-A-2018-1869",
+      "title1",
+      "art-4",
+      "Artículo 4. Requisitos específicos para la autorización"
+    ],
+    [
+      "BOE-A-2018-1869",
+      "title1",
+      "art-6",
+      "Artículo 6. Transporte y eliminación de material de rie"
+    ],
+    [
+      "BOE-A-2018-1869",
+      "title1",
+      "art-7",
+      "Artículo 7. Transporte y eliminación de material de rie"
     ]
   ],
   "necesitara": [
@@ -10533,6 +10683,18 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title2",
       "art-21",
       "Artículo 21"
+    ],
+    [
+      "BOE-A-1989-3496",
+      "title4",
+      "art-106",
+      "Art. 106. Trasvase entre buques abarloados."
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title9",
+      "art-40",
+      "Artículo 40. Cambio de uso y cambio de actividad en el "
     ]
   ],
   "negociados": [
@@ -13245,6 +13407,30 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title3",
       "art-58",
       "Artículo 58. Transmisión de datos con trascendencia tri"
+    ],
+    [
+      "BOE-A-2007-22306",
+      "title6",
+      "art-58",
+      "Artículo 58. Contenido de la asistencia hospitalaria."
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title18",
+      "art-38-6",
+      "Artículo 38. Inundaciones y zonas inundables."
+    ],
+    [
+      "BOE-A-2021-20730",
+      "title2",
+      "art-4",
+      "Artículo 4. Operadores profesionales con obligación de "
+    ],
+    [
+      "BOE-A-2015-4605",
+      "title1",
+      "articulo-segundo-modificacion-de-la-ley-de-enjuiciamiento-cr",
+      "Artículo segundo. Modificación de la Ley de Enjuiciamie"
     ]
   ],
   "negociar": [
@@ -13661,6 +13847,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title4",
       "art-46",
       "Artículo 46. Limitación extraordinaria de la actualizac"
+    ],
+    [
+      "BOE-A-2017-2743",
+      "title2",
+      "art-5",
+      "Artículo 5. Autoridades competentes de acceso a los rec"
     ]
   ],
   "neonato": [
@@ -15929,6 +16121,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title3",
       "art-22",
       "Artículo 22. Funciones de las mesas de contratación."
+    ],
+    [
+      "BOE-A-2007-22306",
+      "title12",
+      "art-115",
+      "Artículo 115. Tesorería."
     ]
   ],
   "negociaran": [
@@ -16133,6 +16331,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title9",
       "art-145",
       "Artículo 145"
+    ],
+    [
+      "BOE-A-1989-3496",
+      "title2",
+      "art-15",
+      "Art. 15. Mercancías que por su especial peligrosidad ex"
     ]
   ],
   "negociadores": [
@@ -16227,6 +16431,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title5",
       "art-128",
       "Artículo 128. Clases de empresas de servicios de invers"
+    ],
+    [
+      "BOE-A-2017-2743",
+      "title2",
+      "art-6",
+      "Artículo 6. Procedimiento para el acceso a los recursos"
     ]
   ],
   "negara": [
@@ -16387,6 +16597,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title2",
       "art-10",
       "Artículo 10."
+    ],
+    [
+      "BOE-A-2022-6047",
+      "title6",
+      "art-89",
+      "Artículo 89. Tripulantes con funciones de asistencia al"
     ]
   ],
   "negociara": [
@@ -17251,6 +17467,36 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title2",
       "art-24",
       "Artículo 24. Estudio hidrológico del emplazamiento de u"
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title15",
+      "art-16-7",
+      "Artículo 16. Dotaciones y medidas para garantizar la de"
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title15",
+      "art-16-10",
+      "Artículo 16. Dotaciones y demanda de regadío."
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title15",
+      "art-17-10",
+      "Artículo 17. Dotaciones y demanda de agua para riego de"
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title15",
+      "art-28-11",
+      "Artículo 28. Dotaciones de agua para regadío."
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title15",
+      "art-30-11",
+      "Artículo 30. Dotaciones de agua para uso industrial."
     ]
   ],
   "necesiten": [
@@ -17493,6 +17739,24 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title3",
       "art-13",
       "Artículo 13. Compromiso por la accesibilidad universal "
+    ],
+    [
+      "BOE-A-2007-22306",
+      "title10",
+      "art-88",
+      "Artículo 88. Prestaciones."
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title31",
+      "art-51-3",
+      "Artículo 51. Medidas relativas a las concesiones de agu"
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title43",
+      "art-22-12",
+      "Artículo 22. Plantaciones de arbolado y otros cultivos "
     ]
   ],
   "netos": [
@@ -17897,6 +18161,24 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title4",
       "art-113",
       "Artículo 113. El domicilio fiscal de las personas físic"
+    ],
+    [
+      "BOE-A-2026-3810",
+      "title2",
+      "art-3",
+      "Artículo 3. Ayudas destinadas a paliar daños personales"
+    ],
+    [
+      "BOE-A-1994-28968",
+      "title1",
+      "art-3",
+      "Artículo 3. Gastos deducibles e incrementos y disminuci"
+    ],
+    [
+      "BOE-A-2017-2743",
+      "title2",
+      "art-8",
+      "Artículo 8. Acceso a los recursos genéticos en situacio"
     ]
   ],
   "negativos": [
@@ -18247,6 +18529,30 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title7",
       "art-56",
       "Artículo 56."
+    ],
+    [
+      "BOE-A-2013-8565",
+      "title1",
+      "art-2",
+      "Articulo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title18",
+      "art-30-4",
+      "Artículo 30. Normas generales sobre las autorizaciones "
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title18",
+      "art-38-8",
+      "Artículo 38. Limitaciones a los plazos concesionales."
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title18",
+      "art-46-5",
+      "Artículo 46. Condiciones para la realización de captaci"
     ]
   ],
   "necesitadas": [
@@ -18285,6 +18591,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title4",
       "art-32",
       "Artículo 32. Requisitos generales mínimos exigibles a l"
+    ],
+    [
+      "BOE-A-2026-18509",
+      "title3",
+      "art-7",
+      "Artículo 7. Espacios públicos urbanizados, infraestruct"
     ]
   ],
   "negase": [
@@ -18323,6 +18635,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title6",
       "art-185",
       "Artículo 185. Formalización de las actas."
+    ],
+    [
+      "BOE-A-2017-2461",
+      "title1",
+      "art-13",
+      "Artículo 13. Documentación de las actuaciones inspector"
     ]
   ],
   "negada": [
@@ -18713,6 +19031,18 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title2",
       "art-37",
       "Artículo 37. Política de prevención de accidentes grave"
+    ],
+    [
+      "BOE-A-2011-3582",
+      "title3",
+      "art-13",
+      "Artículo 13. Reintroducción de especies."
+    ],
+    [
+      "BOE-A-1994-28968",
+      "title1",
+      "art-4",
+      "Artículo 4. Integración de los Impuestos sobre Sociedad"
     ]
   ],
   "negare": [
@@ -18905,6 +19235,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title7",
       "articulo-doscientos-veinte",
       "Artículo doscientos veinte."
+    ],
+    [
+      "BOE-A-2026-18509",
+      "title2",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "negar": [
@@ -19147,6 +19483,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title9",
       "art-301",
       "Artículo 301. Infracciones relativas a las ofertas públ"
+    ],
+    [
+      "BOE-A-1981-12421",
+      "title7",
+      "art-29",
+      "Artículo 29. Prohibiciones."
     ]
   ],
   "nes": [
@@ -19427,6 +19769,24 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title10",
       "art-108",
       "Artículo 108. Infracciones."
+    ],
+    [
+      "BOE-A-2026-20388",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2026-20388",
+      "title1",
+      "art-5",
+      "Artículo 5. Estructura del Registro de producción y ges"
+    ],
+    [
+      "BOE-A-2026-20388",
+      "title1",
+      "art-6",
+      "Artículo 6. Contenido del Registro de producción y gest"
     ]
   ],
   "negados": [
@@ -19589,6 +19949,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title1",
       "art-6",
       "Artículo 6. Principio de igualdad y no discriminación e"
+    ],
+    [
+      "BOE-A-1981-12421",
+      "title6",
+      "art-15",
+      "Articulo 15. Grasas comestibles."
     ]
   ],
   "neonatal": [
@@ -19597,6 +19963,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title2",
       "art-7-bis",
       "Artículo 7 bis. Atención a la salud reproductiva."
+    ],
+    [
+      "BOE-A-2007-22306",
+      "title6",
+      "art-58",
+      "Artículo 58. Contenido de la asistencia hospitalaria."
     ]
   ],
   "neurodegenerativos": [
@@ -19901,6 +20273,54 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title1",
       "art-10",
       "Artículo 10. Contabilización de existencias mínimas de "
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title6",
+      "art-15",
+      "Artículo 15. Dotaciones de agua para otros usos."
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title9",
+      "art-26-5",
+      "Artículo 26. Dotaciones de agua para regadío."
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title15",
+      "art-15-2",
+      "Artículo 15. Dotaciones de agua para otros usos."
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title15",
+      "art-15-4",
+      "Artículo 15. Dotaciones objetivo para los distintos uso"
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title15",
+      "art-16-7",
+      "Artículo 16. Dotaciones y medidas para garantizar la de"
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title15",
+      "art-16-10",
+      "Artículo 16. Dotaciones y demanda de regadío."
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title15",
+      "art-28-11",
+      "Artículo 28. Dotaciones de agua para regadío."
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title18",
+      "art-49-5",
+      "Artículo 49. Autorizaciones y concesiones de agua subte"
     ]
   ],
   "necesitase": [
@@ -20005,6 +20425,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title6",
       "art-195-bis",
       "Artículo 195 bis. Negociación algorítmica como estrateg"
+    ],
+    [
+      "BOE-A-2017-2743",
+      "title2",
+      "art-6",
+      "Artículo 6. Procedimiento para el acceso a los recursos"
     ]
   ],
   "negligencias": [
@@ -20027,6 +20453,18 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title10",
       "art-59",
       "Artículo 59. Requisitos de aplicación."
+    ],
+    [
+      "BOE-A-2020-343",
+      "title3",
+      "art-6",
+      "Artículo 6. Competencia general del ciclo de grado supe"
+    ],
+    [
+      "BOE-A-2020-343",
+      "title3",
+      "art-7",
+      "Artículo 7. Competencias profesionales, personales y so"
     ]
   ],
   "net": [
@@ -20235,6 +20673,74 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title2",
       "art-17",
       "Artículo 17. Publicidad."
+    ]
+  ],
+  "nep": [
+    [
+      "BOE-A-1989-3496",
+      "title3",
+      "art-38",
+      "Art. 38. Identificación de mercancías peligrosas, marca"
+    ]
+  ],
+  "nervion": [
+    [
+      "BOE-A-1994-28968",
+      "title4",
+      "art-73",
+      "Artículo 73. Declaración de obras de interés general."
+    ]
+  ],
+  "nerbioi": [
+    [
+      "BOE-A-2023-3511",
+      "title2",
+      "art-3",
+      "Artículo 3. Definición de los sistemas de explotación d"
+    ]
+  ],
+  "negratin": [
+    [
+      "BOE-A-2023-3511",
+      "title15",
+      "art-13-10",
+      "Artículo 13. Asignación de recursos para usos y demanda"
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title15",
+      "art-17-10",
+      "Artículo 17. Dotaciones y demanda de agua para riego de"
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title18",
+      "art-36-8",
+      "Artículo 36. Concesiones destinadas a la regularización"
+    ]
+  ],
+  "neopreno": [
+    [
+      "BOE-A-2023-3511",
+      "title31",
+      "art-59-2",
+      "Artículo 59. Medidas relativas al control de la expansi"
+    ]
+  ],
+  "necropolis": [
+    [
+      "BOE-A-1974-1358",
+      "title1",
+      "art-49",
+      "Artículo 49."
+    ]
+  ],
+  "negaran": [
+    [
+      "BOE-A-2017-2461",
+      "title1",
+      "art-13",
+      "Artículo 13. Documentación de las actuaciones inspector"
     ]
   ]
 };

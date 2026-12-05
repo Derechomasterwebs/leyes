@@ -54,5 +54,21 @@ window.BOE_SEARCH_SHARDS["sp"] = {
       "art-9",
       "Artículo 9. Adhesión y acreditación de puntos de venta "
     ]
+  ],
+  "specified": [
+    [
+      "BOE-A-1989-3496",
+      "title3",
+      "art-38",
+      "Art. 38. Identificación de mercancías peligrosas, marca"
+    ]
+  ],
+  "spreaders": [
+    [
+      "BOE-A-1989-3496",
+      "title5",
+      "art-110",
+      "Art. 110. Manipulación."
+    ]
   ]
 };

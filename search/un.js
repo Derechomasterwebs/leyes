@@ -2027,6 +2027,18 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title5",
       "art-92",
       "Artículo 92. Autorizaciones."
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title9",
+      "art-54",
+      "Artículo 54. Aplicación de medidas adicionales sobre ve"
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title18",
+      "art-26-2",
+      "Artículo 26. Aplicación de medidas adicionales sobre ve"
     ]
   ],
   "uniformes": [
@@ -2125,6 +2137,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title4",
       "art-32",
       "Artículo 32. Planes de colaboración."
+    ],
+    [
+      "BOE-A-2021-20730",
+      "title4",
+      "art-16",
+      "Artículo 16. Pasaporte fitosanitario."
     ]
   ],
   "unicamente": [
@@ -6139,6 +6157,18 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title5",
       "art-16",
       "Artículo 16. Soporte documental o físico y requisitos."
+    ],
+    [
+      "BOE-A-2026-18509",
+      "title2",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-1997-1853",
+      "title1",
+      "art-5",
+      "Artículo 5. Procedimiento."
     ]
   ],
   "unidades": [
@@ -8623,6 +8653,60 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title4",
       "art-15",
       "Artículo 15. Contenido de los asientos registrales rela"
+    ],
+    [
+      "BOE-A-2021-18142",
+      "title7",
+      "art-18",
+      "Artículo 18. Acceso a otros estudios."
+    ],
+    [
+      "BOE-A-2021-18142",
+      "title7",
+      "art-19",
+      "Artículo 19. Convalidación de estas enseñanzas."
+    ],
+    [
+      "BOE-A-2020-343",
+      "title7",
+      "art-27",
+      "Artículo 27. Acceso a otros estudios."
+    ],
+    [
+      "BOE-A-2020-343",
+      "title7",
+      "art-28",
+      "Artículo 28. Convalidación de estas enseñanzas."
+    ],
+    [
+      "BOE-A-2012-7707",
+      "title7",
+      "art-18",
+      "Artículo 18. Acceso a otros estudios."
+    ],
+    [
+      "BOE-A-2011-10780",
+      "title7",
+      "art-21",
+      "Artículo 21. Acceso a otros estudios."
+    ],
+    [
+      "BOE-A-2010-13565",
+      "title7",
+      "art-22",
+      "Artículo 22. Acceso a otros estudios."
+    ],
+    [
+      "BOE-A-2023-14427",
+      "title7",
+      "art-29",
+      "Artículo 29. Convalidación de estas enseñanzas."
+    ],
+    [
+      "BOE-A-2015-12738",
+      "title7",
+      "art-29",
+      "Artículo 29. Convalidación de estas enseñanzas."
     ]
   ],
   "universitarios": [
@@ -12839,6 +12923,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2017-5270",
+      "title1",
+      "art-4",
+      "Artículo 4. Centros portuarios de empleo."
     ]
   ],
   "unanimemente": [
@@ -13029,6 +13119,18 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title7",
       "art-102",
       "Artículo 102. Anticipos a favor de los Ayuntamientos po"
+    ],
+    [
+      "BOE-A-2026-3810",
+      "title2",
+      "art-3",
+      "Artículo 3. Ayudas destinadas a paliar daños personales"
+    ],
+    [
+      "BOE-A-2026-3810",
+      "title2",
+      "art-4",
+      "Artículo 4. Anticipos a cuenta."
     ]
   ],
   "universalmente": [
@@ -13599,6 +13701,48 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title3",
       "art-17",
       "Artículo 17."
+    ],
+    [
+      "BOE-A-2014-4742",
+      "title3",
+      "art-22",
+      "Artículo 22. Países, territorios o jurisdicciones de ri"
+    ],
+    [
+      "BOE-A-2014-4742",
+      "title7",
+      "art-67-bis",
+      "Artículo 67 bis. Remisión de información a sujetos obli"
+    ],
+    [
+      "BOE-A-2023-23537",
+      "title1",
+      "art-18",
+      "Artículo 18. Ministerio de Derechos Sociales, Consumo y"
+    ],
+    [
+      "BOE-A-1974-1358",
+      "title1",
+      "art-40",
+      "Artículo 40."
+    ],
+    [
+      "BOE-A-2013-9212",
+      "title6",
+      "art-46",
+      "Artículo 46. Función arbitral"
+    ],
+    [
+      "BOE-A-2017-2743",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2017-2743",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "undecima": [
@@ -13763,6 +13907,30 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title3",
       "art-53",
       "Artículo 53. Obligación de informar acerca de las aport"
+    ],
+    [
+      "BOE-A-1994-28968",
+      "title2",
+      "art-35",
+      "Artículo 35. Formalización de la cobertura de la presta"
+    ],
+    [
+      "BOE-A-1994-28968",
+      "title2",
+      "art-37",
+      "Artículo 37. Prestación por maternidad en los Regímenes"
+    ],
+    [
+      "BOE-A-1994-28968",
+      "title2",
+      "art-38",
+      "Artículo 38. Gestión de las prestaciones de maternidad."
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title12",
+      "art-74",
+      "Artículo 74. Revisión del Plan Hidrológico."
     ]
   ],
   "universalidad": [
@@ -14001,6 +14169,24 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title2",
       "articulo-cincuenta-y-cuatro",
       "Artículo cincuenta y cuatro"
+    ],
+    [
+      "BOE-A-2011-15039",
+      "title3",
+      "art-29",
+      "Artículo 29. Unificación de los órganos de instrucción."
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title9",
+      "art-33-5",
+      "Artículo 33. Vertidos de aguas residuales."
+    ],
+    [
+      "BOE-A-2026-18509",
+      "title3",
+      "art-10",
+      "Artículo 10. Relaciones con las Administraciones Públic"
     ]
   ],
   "unitario": [
@@ -14291,6 +14477,102 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title1",
       "art-3",
       "Artículo 3. Limitación del precio máximo de venta de lo"
+    ],
+    [
+      "BOE-A-1989-3496",
+      "title3",
+      "art-38",
+      "Art. 38. Identificación de mercancías peligrosas, marca"
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title9",
+      "art-26",
+      "Artículo 26. Valoración de daños al dominio público hid"
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title9",
+      "art-34-5",
+      "Artículo 34. Desbordamientos de las redes de saneamient"
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title9",
+      "art-41-4",
+      "Artículo 41. Información económica sobre el agua."
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title18",
+      "art-39-2",
+      "Artículo 39. Valoración de daños al dominio público hid"
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title18",
+      "art-36-4",
+      "Artículo 36. Costes unitarios del agua a los efectos de"
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title18",
+      "art-37-6",
+      "Artículo 37. Valoración de daños al Dominio Público Hid"
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title18",
+      "art-55-3",
+      "Artículo 55. Valoración de daños al dominio público hid"
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title18",
+      "art-57-4",
+      "Artículo 57. Valoración de daños al dominio público hid"
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title22",
+      "art-50-2",
+      "Artículo 50. Valoración de daños al dominio público hid"
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title31",
+      "art-41-6",
+      "Artículo 41. Valoración de daños al dominio público hid"
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title34",
+      "art-23-8",
+      "Artículo 23. Vertido de núcleos aislados de población."
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title34",
+      "art-29-8",
+      "Artículo 29. Valoración de daños al dominio público hid"
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title34",
+      "art-23-9",
+      "Artículo 23. Vertido de núcleos aislados de población."
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title34",
+      "art-29-9",
+      "Artículo 29. Valoración de daños al dominio público hid"
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title43",
+      "art-46-7",
+      "Artículo 46. Valoración de daños por extracción ilegal "
     ]
   ],
   "unesco": [
@@ -14353,6 +14635,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title3",
       "art-11",
       "Artículo 11. Competencias."
+    ],
+    [
+      "BOE-A-2026-18509",
+      "title2",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "univocamente": [
@@ -14759,6 +15047,36 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title1",
       "art-16",
       "Artículo 16. Suministros firmes."
+    ],
+    [
+      "BOE-A-2014-4742",
+      "title6",
+      "art-52",
+      "Artículo 52. Consultas y accesos al Fichero de Titulari"
+    ],
+    [
+      "BOE-A-2014-4742",
+      "title6",
+      "art-54",
+      "Artículo 54. Contenido de la función del Ministerio Fis"
+    ],
+    [
+      "BOE-A-2024-3796",
+      "title1",
+      "art-7",
+      "Artículo 7. Secretaría General de Telecomunicaciones, I"
+    ],
+    [
+      "BOE-A-1994-28968",
+      "title1",
+      "art-17",
+      "Artículo 17. Régimen especial de bienes usados, objetos"
+    ],
+    [
+      "BOE-A-1974-1358",
+      "title1",
+      "art-34",
+      "Artículo 34."
     ]
   ],
   "unitaria": [
@@ -14911,6 +15229,36 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title2",
       "art-25",
       "Artículo 25. Contribución de los sujetos obligados."
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title9",
+      "art-25-5",
+      "Artículo 25. Dotaciones de agua para el abastecimiento "
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title15",
+      "art-15-4",
+      "Artículo 15. Dotaciones objetivo para los distintos uso"
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title15",
+      "art-21-11",
+      "Artículo 21. Sistema Júcar."
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title33",
+      "art-11-8",
+      "Artículo 11. Dotaciones y demanda de abastecimiento."
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title33",
+      "art-11-9",
+      "Artículo 11. Dotaciones y demanda de abastecimiento."
     ]
   ],
   "unida": [
@@ -15009,6 +15357,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title7",
       "art-65",
       "Artículo 65."
+    ],
+    [
+      "BOE-A-1989-3496",
+      "title2",
+      "art-3",
+      "Art. 3. Definiciones."
     ]
   ],
   "unido": [
@@ -15791,6 +16145,60 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title2",
       "art-19",
       "Artículo 19. Definición, contenido y estructura del pro"
+    ],
+    [
+      "BOE-A-2023-11187",
+      "title2",
+      "art-4",
+      "Artículo 4. Ayudas directas a sectores ganaderos."
+    ],
+    [
+      "BOE-A-2023-11187",
+      "title2",
+      "art-5",
+      "Artículo 5. Ayudas directas al sector apícola."
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title9",
+      "art-52",
+      "Artículo 52. Sistemas generales de saneamiento urbano."
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title18",
+      "art-24-2",
+      "Artículo 24. Sistemas generales de saneamiento urbano."
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title18",
+      "art-25-4",
+      "Artículo 25. Normas singulares sobre autorizaciones de "
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title18",
+      "art-36-4",
+      "Artículo 36. Costes unitarios del agua a los efectos de"
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title18",
+      "art-43-8",
+      "Artículo 43. Medidas para reducir la contaminación proc"
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title22",
+      "art-25-3",
+      "Artículo 25. Vertidos procedentes de zonas urbanas."
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title22",
+      "art-50-2",
+      "Artículo 50. Valoración de daños al dominio público hid"
     ]
   ],
   "uniformidad": [
@@ -15853,6 +16261,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title4",
       "art-36",
       "Artículo 36. Naturaleza y finalidad."
+    ],
+    [
+      "BOE-A-1990-188",
+      "title2",
+      "art-10",
+      "Artículo 10."
     ]
   ],
   "univoca": [
@@ -15985,6 +16399,42 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title9",
+      "art-51",
+      "Artículo 51. Vertidos de naturaleza urbana."
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title15",
+      "art-15-4",
+      "Artículo 15. Dotaciones objetivo para los distintos uso"
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title15",
+      "art-15-7",
+      "Artículo 15. Dotaciones y medidas para garantizar la de"
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title18",
+      "art-23-2",
+      "Artículo 23. Vertidos de naturaleza urbana."
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title33",
+      "art-11-8",
+      "Artículo 11. Dotaciones y demanda de abastecimiento."
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title33",
+      "art-11-9",
+      "Artículo 11. Dotaciones y demanda de abastecimiento."
     ]
   ],
   "unir": [
@@ -16307,6 +16757,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title3",
       "art-31",
       "Artículo 31. Ayudas de Estado por el incremento de los "
+    ],
+    [
+      "BOE-A-2023-11187",
+      "title2",
+      "art-4",
+      "Artículo 4. Ayudas directas a sectores ganaderos."
     ]
   ],
   "unit": [
@@ -16409,6 +16865,30 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title1",
       "art-1",
       "Artículo 1. Mecanismo de apoyo para garantizar la compe"
+    ],
+    [
+      "BOE-A-2024-3796",
+      "title1",
+      "art-8",
+      "Artículo 8. Secretaría de Estado de Función Pública."
+    ],
+    [
+      "BOE-A-2024-22929",
+      "title3",
+      "art-7",
+      "Artículo 7. Funciones."
+    ],
+    [
+      "BOE-A-2024-22929",
+      "title4",
+      "art-16",
+      "Artículo 16. La Dirección de Administración Digital."
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title15",
+      "art-20-11",
+      "Artículo 20. Sistema Turia."
     ]
   ],
   "uniran": [
@@ -16749,6 +17229,30 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title2",
       "art-5",
       "Artículo 5. Modificación de la Ley 34/1998, de 7 de oct"
+    ],
+    [
+      "BOE-A-2022-6047",
+      "title3",
+      "art-35",
+      "Artículo 35. Formación y evaluación con simuladores."
+    ],
+    [
+      "BOE-A-2008-18702",
+      "title2",
+      "art-17",
+      "Artículo 17. Información de carácter suplementario para"
+    ],
+    [
+      "BOE-A-2008-18702",
+      "title5",
+      "art-74",
+      "Artículo 74. Coordinación de las actividades de las aut"
+    ],
+    [
+      "BOE-A-2013-9212",
+      "title3",
+      "art-19",
+      "Artículo 19. Funciones de la Dirección de Competencia."
     ]
   ],
   "unan": [
@@ -16999,6 +17503,18 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title6",
       "art-23",
       "Art. 23."
+    ],
+    [
+      "BOE-A-2022-6047",
+      "title8",
+      "art-98",
+      "Artículo 98. Inmovilización."
+    ],
+    [
+      "BOE-A-1997-23067",
+      "title5",
+      "art-15",
+      "Artículo 15. Etiquetado."
     ]
   ],
   "unificar": [
@@ -17067,6 +17583,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title2",
       "articulo-diecinueve",
       "Artículo diecinueve"
+    ],
+    [
+      "BOE-A-2021-20730",
+      "title4",
+      "art-17",
+      "Artículo 17. Formato, contenido y expedición del pasapo"
     ]
   ],
   "unira": [
@@ -17297,6 +17819,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title4",
       "art-112",
       "Artículo 112. Disposiciones comunes a la representación"
+    ],
+    [
+      "BOE-A-2015-4605",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-de-enjuiciamiento-cr",
+      "Artículo primero. Modificación de la Ley de Enjuiciamie"
     ]
   ],
   "unidos": [
@@ -17463,6 +17991,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title2",
       "art-27",
       "Artículo 27."
+    ],
+    [
+      "BOE-A-2024-22929",
+      "title4",
+      "art-17",
+      "Artículo 17. La Dirección de Prestación de Infraestruct"
     ]
   ],
   "uniprovincial": [
@@ -17679,6 +18213,18 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title2",
       "articulo-ochenta-y-dos",
       "Artículo ochenta y dos"
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title9",
+      "art-53",
+      "Artículo 53. Vertidos procedentes de industrias y de zo"
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title18",
+      "art-25-2",
+      "Artículo 25. Vertidos procedentes de industrias y de zo"
     ]
   ],
   "unificadora": [
@@ -17825,6 +18371,48 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title2",
       "art-26",
       "Artículo 26. Establecimiento de las cuotas."
+    ],
+    [
+      "BOE-A-1989-3496",
+      "title6",
+      "art-114",
+      "Art. 114. Disposición general."
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title9",
+      "art-34-5",
+      "Artículo 34. Desbordamientos de las redes de saneamient"
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title15",
+      "art-15-4",
+      "Artículo 15. Dotaciones objetivo para los distintos uso"
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title15",
+      "art-15-10",
+      "Artículo 15. Dotaciones y demanda de abastecimiento."
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title18",
+      "art-25-4",
+      "Artículo 25. Normas singulares sobre autorizaciones de "
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title18",
+      "art-39-9",
+      "Artículo 39. Condiciones generales de los vertidos."
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title22",
+      "art-25-3",
+      "Artículo 25. Vertidos procedentes de zonas urbanas."
     ]
   ],
   "unifilar": [
@@ -17913,6 +18501,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title3",
       "art-54-ter",
       "Artículo 54 ter. Obligación de información de determina"
+    ],
+    [
+      "BOE-A-1989-3496",
+      "title4",
+      "art-104",
+      "Art. 104. Gases licuados refrigerados."
     ]
   ],
   "unen": [
@@ -18017,6 +18611,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title2",
       "articulo-veinte",
       "Artículo veinte"
+    ],
+    [
+      "BOE-A-2026-20270",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "unid": [
@@ -18087,6 +18687,58 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title2",
       "art-3",
       "Artículo 3."
+    ]
+  ],
+  "unagente": [
+    [
+      "BOE-A-1989-3496",
+      "title4",
+      "art-47",
+      "Art. 47. Grupos de compatibilidad."
+    ]
+  ],
+  "unirlo": [
+    [
+      "BOE-A-1989-3496",
+      "title5",
+      "art-111",
+      "Art. 111. Arrumaje del contenedor dentro del puerto."
+    ]
+  ],
+  "unifique": [
+    [
+      "BOE-A-2023-3511",
+      "title11",
+      "art-71",
+      "Artículo 71. Directrices para el fomento de la transpar"
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title19",
+      "art-42-2",
+      "Artículo 42. Directrices para el fomento de la transpar"
+    ]
+  ],
+  "unitivos": [
+    [
+      "BOE-A-1974-1358",
+      "title1",
+      "art-7",
+      "Artículo 7."
+    ]
+  ],
+  "ungulados": [
+    [
+      "BOE-A-2018-1869",
+      "title1",
+      "art-6",
+      "Artículo 6. Transporte y eliminación de material de rie"
+    ],
+    [
+      "BOE-A-2018-1869",
+      "title1",
+      "art-7",
+      "Artículo 7. Transporte y eliminación de material de rie"
     ]
   ]
 };

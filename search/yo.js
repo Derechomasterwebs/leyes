@@ -97,6 +97,52 @@ window.BOE_SEARCH_SHARDS["yo"] = {
       "title3",
       "art-9",
       "Artículo 9. Requisitos y criterios para la programación"
+    ],
+    [
+      "BOE-A-2013-3402",
+      "title1",
+      "art-53",
+      "Artículo 53. Derogación parcial de la Norma de Calidad "
+    ]
+  ],
+  "yodo": [
+    [
+      "BOE-A-1981-12421",
+      "title6",
+      "art-16",
+      "Articulo 16. Grasa de cerdo."
+    ],
+    [
+      "BOE-A-1981-12421",
+      "title6",
+      "art-17",
+      "Articulo 17. Sebos alimenticios."
+    ],
+    [
+      "BOE-A-1981-12421",
+      "title6",
+      "art-19",
+      "Articulo 19. Manteca de coco."
+    ],
+    [
+      "BOE-A-1981-12421",
+      "title6",
+      "art-20",
+      "Articulo 20. Grasa de palmiste."
+    ],
+    [
+      "BOE-A-1981-12421",
+      "title6",
+      "art-21",
+      "Artículo 21. Manteca de palma."
+    ]
+  ],
+  "yoghourt": [
+    [
+      "BOE-A-2013-3402",
+      "title1",
+      "art-53",
+      "Artículo 53. Derogación parcial de la Norma de Calidad "
     ]
   ]
 };

@@ -595,6 +595,102 @@ window.BOE_SEARCH_SHARDS["aj"] = {
       "title2",
       "art-17",
       "Artículo 17. Publicidad."
+    ],
+    [
+      "BOE-A-2007-22306",
+      "title6",
+      "art-62",
+      "Artículo 62. Asistencia sanitaria prestada por servicio"
+    ],
+    [
+      "BOE-A-2007-22306",
+      "title6",
+      "art-66",
+      "Artículo 66. Asistencia sanitaria fuera del territorio "
+    ],
+    [
+      "BOE-A-1997-1853",
+      "title1",
+      "art-12",
+      "Artículo 12. Designación de trabajadores."
+    ],
+    [
+      "BOE-A-1997-1853",
+      "title1",
+      "art-15",
+      "Artículo 15. Organización y medios de los servicios de "
+    ],
+    [
+      "BOE-A-1997-1853",
+      "title1",
+      "art-16",
+      "Artículo 16. Servicios de prevención ajenos."
+    ],
+    [
+      "BOE-A-1997-1853",
+      "title1",
+      "art-17",
+      "Artículo 17. Requisitos de las entidades especializadas"
+    ],
+    [
+      "BOE-A-1997-1853",
+      "title1",
+      "art-18",
+      "Artículo 18. Recursos materiales y humanos de las entid"
+    ],
+    [
+      "BOE-A-1997-1853",
+      "title1",
+      "art-20",
+      "Artículo 20. Concierto de la actividad preventiva."
+    ],
+    [
+      "BOE-A-1997-1853",
+      "title1",
+      "art-21",
+      "Artículo 21. Servicios de prevención mancomunados."
+    ],
+    [
+      "BOE-A-1997-1853",
+      "title1",
+      "art-22",
+      "Artículo 22. Actuación de las Mutuas de Accidentes de T"
+    ],
+    [
+      "BOE-A-1997-1853",
+      "title2",
+      "art-26",
+      "Artículo 26. Mantenimiento de los requisitos de funcion"
+    ],
+    [
+      "BOE-A-1997-1853",
+      "title2",
+      "art-27",
+      "Artículo 27. Revocación de la acreditación."
+    ],
+    [
+      "BOE-A-1997-1853",
+      "title2",
+      "art-28",
+      "Artículo 28. Registro."
+    ],
+    [
+      "BOE-A-1997-1853",
+      "title2",
+      "art-29",
+      "Artículo 29. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-1997-1853",
+      "title2",
+      "art-31-bis",
+      "Artículo 31 bis. Auditoría del sistema de prevención co"
+    ],
+    [
+      "BOE-A-1997-1853",
+      "title2",
+      "art-32",
+      "Artículo 32. Requisitos."
     ]
   ],
   "ajustaran": [
@@ -4725,6 +4821,12 @@ window.BOE_SEARCH_SHARDS["aj"] = {
       "title5",
       "art-74",
       "Artículo 74. Desarrollo y financiación."
+    ],
+    [
+      "BOE-A-2026-18509",
+      "title3",
+      "art-14",
+      "Artículo 14. Empleo."
     ]
   ],
   "ajustan": [
@@ -4985,6 +5087,12 @@ window.BOE_SEARCH_SHARDS["aj"] = {
       "title1",
       "art-3",
       "Artículo 3. Tipos de reconocimientos."
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title15",
+      "art-18-10",
+      "Artículo 18. Dotaciones y demanda industrial."
     ]
   ],
   "ajusta": [
@@ -5257,6 +5365,24 @@ window.BOE_SEARCH_SHARDS["aj"] = {
       "title6",
       "art-178",
       "Artículo 178. Extensión y alcance de las actuaciones de"
+    ],
+    [
+      "BOE-A-1989-3496",
+      "title4",
+      "art-79",
+      "Art. 79. Admisión."
+    ],
+    [
+      "BOE-A-1997-1853",
+      "title2",
+      "art-30",
+      "Artículo 30. Concepto, contenido, metodología y plazo."
+    ],
+    [
+      "BOE-A-2017-2743",
+      "title5",
+      "art-17",
+      "Artículo 17. Inclusión de colecciones españolas en el r"
     ]
   ],
   "ajustes": [
@@ -5811,6 +5937,78 @@ window.BOE_SEARCH_SHARDS["aj"] = {
       "title3",
       "art-25",
       "Artículo 25."
+    ],
+    [
+      "BOE-A-2021-18142",
+      "title3",
+      "art-7",
+      "Artículo 7. Competencias profesionales, personales y so"
+    ],
+    [
+      "BOE-A-2020-343",
+      "title5",
+      "art-22",
+      "Artículo 22. Requisitos de acceso de personas que acred"
+    ],
+    [
+      "BOE-A-2011-10780",
+      "title5",
+      "art-18",
+      "Artículo 18. Requisitos de acceso de personas que acred"
+    ],
+    [
+      "BOE-A-2010-13565",
+      "title5",
+      "art-19",
+      "Artículo 19. Requisitos de acceso de personas que acred"
+    ],
+    [
+      "BOE-A-2023-14427",
+      "title5",
+      "art-23",
+      "Artículo 23. Requisitos de acceso de las personas con d"
+    ],
+    [
+      "BOE-A-2015-12738",
+      "title5",
+      "art-23",
+      "Artículo 23. Requisitos de acceso de personas que acred"
+    ],
+    [
+      "BOE-A-2011-10781",
+      "title5",
+      "art-22",
+      "Artículo 22. Requisitos de acceso de personas que acred"
+    ],
+    [
+      "BOE-A-2010-13562",
+      "title5",
+      "art-28",
+      "Artículo 28. Requisitos de acceso de personas que acred"
+    ],
+    [
+      "BOE-A-2010-2694",
+      "title5",
+      "art-24",
+      "Artículo 24. Requisitos de acceso de personas que acred"
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title18",
+      "art-29-6",
+      "Artículo 29. Condiciones específicas para el aprovecham"
+    ],
+    [
+      "BOE-A-2026-18509",
+      "title2",
+      "art-4",
+      "Artículo 4. Principios."
+    ],
+    [
+      "BOE-A-2026-18509",
+      "title3",
+      "art-14",
+      "Artículo 14. Empleo."
     ]
   ],
   "ajuste": [
@@ -7105,6 +7303,30 @@ window.BOE_SEARCH_SHARDS["aj"] = {
       "title1",
       "art-1",
       "Artículo 1. Limitación de la variación del valor del co"
+    ],
+    [
+      "BOE-A-2026-3810",
+      "title3",
+      "art-13",
+      "Artículo 13. Línea de ayudas ICO-MAPA-SAECA BORRASCAS d"
+    ],
+    [
+      "BOE-A-2026-3810",
+      "title3",
+      "art-14",
+      "Artículo 14. Subvenciones destinadas a la obtención de "
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title18",
+      "art-40-6",
+      "Artículo 40. Actuaciones en situaciones de escasez de r"
+    ],
+    [
+      "BOE-A-2013-9212",
+      "title3",
+      "art-31",
+      "Artículo 31. Departamento de Control Interno."
     ]
   ],
   "ajustados": [
@@ -7323,6 +7545,12 @@ window.BOE_SEARCH_SHARDS["aj"] = {
       "title3",
       "art-17",
       "Artículo 17. Vivienda asequible incentivada."
+    ],
+    [
+      "BOE-A-1997-23067",
+      "title5",
+      "art-15",
+      "Artículo 15. Etiquetado."
     ]
   ],
   "ajustandose": [
@@ -7559,6 +7787,12 @@ window.BOE_SEARCH_SHARDS["aj"] = {
       "title3",
       "art-12-2",
       "Artículo 12. Funciones de la Junta Directiva."
+    ],
+    [
+      "BOE-A-2023-11187",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y finalidad."
     ]
   ],
   "ajusten": [
@@ -8119,6 +8353,48 @@ window.BOE_SEARCH_SHARDS["aj"] = {
       "title4",
       "art-89",
       "Artículo 89. Subsanación."
+    ],
+    [
+      "BOE-A-2021-16031",
+      "title6",
+      "art-22",
+      "Artículo 22. Régimen de voluntariado."
+    ],
+    [
+      "BOE-A-1997-23067",
+      "title5",
+      "art-16",
+      "Artículo 16. Publicidad."
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title18",
+      "art-58-3",
+      "Artículo 58. Riesgo de inundación y planificación terri"
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title18",
+      "art-45-6",
+      "Artículo 45. Normas generales relativas a las concesion"
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title22",
+      "art-46-2",
+      "Artículo 46. Riesgo de inundación y planificación terri"
+    ],
+    [
+      "BOE-A-1997-1853",
+      "title2",
+      "art-33-bis",
+      "Artículo 33 bis. Auditorías voluntarias."
+    ],
+    [
+      "BOE-A-2008-18702",
+      "title3",
+      "art-30",
+      "Artículo 30. Reconocimiento automático de cualificacion"
     ]
   ],
   "ajenas": [
@@ -8643,6 +8919,30 @@ window.BOE_SEARCH_SHARDS["aj"] = {
       "title3",
       "art-40",
       "Artículo 40. Aplicación de las existencias mínimas de s"
+    ],
+    [
+      "BOE-A-2022-6047",
+      "title6",
+      "art-87",
+      "Artículo 87. Condiciones para el ejercicio profesional "
+    ],
+    [
+      "BOE-A-1989-3496",
+      "title2",
+      "art-20",
+      "Art. 20. Prohibiciones."
+    ],
+    [
+      "BOE-A-1989-3496",
+      "title4",
+      "art-78",
+      "Art. 78. Emergencias. Clase 6.2."
+    ],
+    [
+      "BOE-A-1989-3496",
+      "title6",
+      "art-120",
+      "Art. 120. Condiciones de permanencia o almacenamiento."
     ]
   ],
   "ajustado": [
@@ -8915,6 +9215,18 @@ window.BOE_SEARCH_SHARDS["aj"] = {
       "title12",
       "art-47",
       "Art. 47."
+    ],
+    [
+      "BOE-A-1989-3496",
+      "title4",
+      "art-108",
+      "Art. 108. Emergencias."
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title9",
+      "art-29",
+      "Artículo 29. Informes sobre planeamiento urbanístico y "
     ]
   ],
   "ajeno": [
@@ -9061,6 +9373,48 @@ window.BOE_SEARCH_SHARDS["aj"] = {
       "title3",
       "art-34",
       "Artículo 34. Cumplimentación de la declaración anual de"
+    ],
+    [
+      "BOE-A-2022-6047",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones relativas a las personas y a l"
+    ],
+    [
+      "BOE-A-1997-1853",
+      "title1",
+      "art-10",
+      "Artículo 10. Modalidades."
+    ],
+    [
+      "BOE-A-1997-1853",
+      "title1",
+      "art-12",
+      "Artículo 12. Designación de trabajadores."
+    ],
+    [
+      "BOE-A-1997-1853",
+      "title1",
+      "art-17",
+      "Artículo 17. Requisitos de las entidades especializadas"
+    ],
+    [
+      "BOE-A-1997-1853",
+      "title1",
+      "art-20",
+      "Artículo 20. Concierto de la actividad preventiva."
+    ],
+    [
+      "BOE-A-1997-1853",
+      "title2",
+      "art-27",
+      "Artículo 27. Revocación de la acreditación."
+    ],
+    [
+      "BOE-A-1997-1853",
+      "title2",
+      "art-32",
+      "Artículo 32. Requisitos."
     ]
   ],
   "ajuar": [
@@ -9181,6 +9535,36 @@ window.BOE_SEARCH_SHARDS["aj"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2023-14427",
+      "title3",
+      "art-11",
+      "Artículo 11. Competencias profesionales, personales y s"
+    ],
+    [
+      "BOE-A-2011-10781",
+      "title3",
+      "art-11",
+      "Artículo 11. Competencias profesionales, personales y s"
+    ],
+    [
+      "BOE-A-2010-13562",
+      "title3",
+      "art-12",
+      "Artículo 12. Competencias profesionales, personales y s"
+    ],
+    [
+      "BOE-A-2010-13562",
+      "title3",
+      "art-15",
+      "Artículo 15. Competencias profesionales, personales y s"
+    ],
+    [
+      "BOE-A-2010-2694",
+      "title3",
+      "art-11",
+      "Artículo 11. Competencias profesionales, personales y s"
     ]
   ],
   "ajustarla": [
@@ -9255,6 +9639,36 @@ window.BOE_SEARCH_SHARDS["aj"] = {
       "title3",
       "art-29",
       "Artículo 29. Zona de dominio público."
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title6",
+      "art-15",
+      "Artículo 15. Dotaciones de agua para otros usos."
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title15",
+      "art-15-2",
+      "Artículo 15. Dotaciones de agua para otros usos."
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title15",
+      "art-15-4",
+      "Artículo 15. Dotaciones objetivo para los distintos uso"
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title15",
+      "art-18-10",
+      "Artículo 18. Dotaciones y demanda industrial."
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title15",
+      "art-30-11",
+      "Artículo 30. Dotaciones de agua para uso industrial."
     ]
   ]
 };

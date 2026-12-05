@@ -13,6 +13,12 @@ window.BOE_SEARCH_SHARDS["kv"] = {
       "title2",
       "art-7",
       "Artículo 7. Clasificación de los puntos de medida y fro"
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title18",
+      "art-46-6",
+      "Artículo 46. Limitaciones a los plazos concesionales."
     ]
   ]
 };

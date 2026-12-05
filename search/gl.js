@@ -507,6 +507,42 @@ window.BOE_SEARCH_SHARDS["gl"] = {
       "title2",
       "art-35",
       "Artículo 35. Mantenimiento y control posterior a la cla"
+    ],
+    [
+      "BOE-A-2023-11187",
+      "title2",
+      "art-5",
+      "Artículo 5. Ayudas directas al sector apícola."
+    ],
+    [
+      "BOE-A-2014-4742",
+      "title3",
+      "art-7",
+      "Artículo 7. Obligaciones de identificación de las entid"
+    ],
+    [
+      "BOE-A-2014-4742",
+      "title7",
+      "art-63",
+      "Artículo 63. Pleno de la Comisión."
+    ],
+    [
+      "BOE-A-2024-3796",
+      "title1",
+      "art-2",
+      "Artículo 2. Secretaría de Estado de Digitalización e In"
+    ],
+    [
+      "BOE-A-2023-23537",
+      "title1",
+      "art-2",
+      "Artículo 2. Ministerio de Asuntos Exteriores, Unión Eur"
+    ],
+    [
+      "BOE-A-2013-8565",
+      "title4",
+      "art-15",
+      "Artículo 15. Características de las estrategias de gest"
     ]
   ],
   "global": [
@@ -1713,6 +1749,36 @@ window.BOE_SEARCH_SHARDS["gl"] = {
       "title11",
       "art-58",
       "Artículo 58. Cuantías."
+    ]
+  ],
+  "glifosato": [
+    [
+      "BOE-A-2023-3511",
+      "title3",
+      "art-6-4",
+      "Artículo 6. Condiciones de referencia, límites de cambi"
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title3",
+      "art-6-6",
+      "Artículo 6. Condiciones de referencia y límites de camb"
+    ]
+  ],
+  "gliceridos": [
+    [
+      "BOE-A-1981-12421",
+      "title3",
+      "art-2",
+      "Artículo 2. Grasas comestibles."
+    ]
+  ],
+  "globalizada": [
+    [
+      "BOE-A-1997-1853",
+      "title2",
+      "art-29",
+      "Artículo 29. Ámbito de aplicación."
     ]
   ]
 };

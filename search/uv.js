@@ -37,6 +37,12 @@ window.BOE_SEARCH_SHARDS["uv"] = {
       "title2",
       "art-45",
       "Artículo 45. Ámbito de aplicación de la ayuda a destila"
+    ],
+    [
+      "BOE-A-2013-3402",
+      "title1",
+      "art-35",
+      "Artículo 35. Derogación parcial de las normas de calida"
     ]
   ],
   "uva": [
@@ -153,6 +159,18 @@ window.BOE_SEARCH_SHARDS["uv"] = {
       "title2",
       "art-58",
       "Artículo 58. Duración de los programas."
+    ],
+    [
+      "BOE-A-2023-11187",
+      "title2",
+      "art-2",
+      "Artículo 2. Medidas de apoyo a través del seguro agrari"
+    ],
+    [
+      "BOE-A-2013-3402",
+      "title1",
+      "art-41",
+      "Artículo 41. Derogación parcial del Real Decreto 1044/1"
     ]
   ]
 };

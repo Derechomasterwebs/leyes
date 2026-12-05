@@ -88,5 +88,13 @@ window.BOE_SEARCH_SHARDS["cm"] = {
       "art-9",
       "Artículo 9. Adhesión y acreditación de puntos de venta "
     ]
+  ],
+  "cm3": [
+    [
+      "BOE-A-1994-28968",
+      "title1",
+      "art-17",
+      "Artículo 17. Régimen especial de bienes usados, objetos"
+    ]
   ]
 };

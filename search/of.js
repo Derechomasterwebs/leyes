@@ -7257,6 +7257,42 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title3",
       "art-27",
       "Artículo 27. Ayudas sociales."
+    ],
+    [
+      "BOE-A-1989-8508",
+      "title2",
+      "art-9",
+      "Artículo 9. Fuentes normativas de las tasas."
+    ],
+    [
+      "BOE-A-1974-1358",
+      "title1",
+      "art-21",
+      "Artículo 21."
+    ],
+    [
+      "BOE-A-1974-1358",
+      "title1",
+      "art-45",
+      "Artículo 45."
+    ],
+    [
+      "BOE-A-2021-20730",
+      "title4",
+      "art-22",
+      "Artículo 22. Requisitos y obligaciones de los operadore"
+    ],
+    [
+      "BOE-A-2008-18702",
+      "title1",
+      "art-5",
+      "Artículo 5. Cualificación profesional."
+    ],
+    [
+      "BOE-A-2008-18702",
+      "title1",
+      "art-6",
+      "Artículo 6. Título de formación."
     ]
   ],
   "ofrezcan": [
@@ -7991,6 +8027,132 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title4",
       "art-60",
       "Artículo 60. Derechos y deberes del personal al servici"
+    ],
+    [
+      "BOE-A-2014-4742",
+      "title5",
+      "art-36",
+      "Artículo 36. Medidas de control interno a nivel de grup"
+    ],
+    [
+      "BOE-A-2021-18142",
+      "title3",
+      "art-8",
+      "Artículo 8. Entorno profesional, laboral y deportivo de"
+    ],
+    [
+      "BOE-A-2020-343",
+      "title3",
+      "art-8",
+      "Artículo 8. Entorno profesional, laboral y deportivo de"
+    ],
+    [
+      "BOE-A-2020-343",
+      "title3",
+      "art-11",
+      "Artículo 11. Entorno profesional, laboral y deportivo d"
+    ],
+    [
+      "BOE-A-2012-7707",
+      "title3",
+      "art-8",
+      "Artículo 8. Entorno profesional, laboral y deportivo de"
+    ],
+    [
+      "BOE-A-2011-10780",
+      "title3",
+      "art-8",
+      "Artículo 8. Entorno profesional, laboral y deportivo de"
+    ],
+    [
+      "BOE-A-2010-13565",
+      "title3",
+      "art-8",
+      "Artículo 8. Entorno profesional, laboral y deportivo de"
+    ],
+    [
+      "BOE-A-2010-13565",
+      "title3",
+      "art-11",
+      "Artículo 11. Entorno profesional, laboral y deportivo d"
+    ],
+    [
+      "BOE-A-2023-14427",
+      "title3",
+      "art-9",
+      "Artículo 9. Entorno profesional, laboral y deportivo de"
+    ],
+    [
+      "BOE-A-2023-14427",
+      "title3",
+      "art-12",
+      "Artículo 12. Entorno profesional, laboral y deportivo d"
+    ],
+    [
+      "BOE-A-2015-12738",
+      "title3",
+      "art-9",
+      "Artículo 9. Entorno profesional, laboral y deportivo de"
+    ],
+    [
+      "BOE-A-2015-12738",
+      "title3",
+      "art-12",
+      "Artículo 12. Entorno profesional, laboral y deportivo d"
+    ],
+    [
+      "BOE-A-2011-10781",
+      "title3",
+      "art-9",
+      "Artículo 9. Entorno profesional, laboral y deportivo de"
+    ],
+    [
+      "BOE-A-2011-10781",
+      "title3",
+      "art-12",
+      "Artículo 12. Entorno profesional, laboral y deportivo d"
+    ],
+    [
+      "BOE-A-2010-13562",
+      "title3",
+      "art-10",
+      "Artículo 10. Entorno profesional, laboral y deportivo d"
+    ],
+    [
+      "BOE-A-2010-13562",
+      "title3",
+      "art-13",
+      "Artículo 13. Entorno profesional, laboral y deportivo d"
+    ],
+    [
+      "BOE-A-2010-13562",
+      "title3",
+      "art-17",
+      "Artículo 17. Entorno profesional, laboral y deportivo d"
+    ],
+    [
+      "BOE-A-2010-2694",
+      "title3",
+      "art-9",
+      "Artículo 9. Entorno profesional, laboral y deportivo de"
+    ],
+    [
+      "BOE-A-2010-2694",
+      "title3",
+      "art-13",
+      "Artículo 13. Entorno profesional, laboral y deportivo d"
+    ],
+    [
+      "BOE-A-2026-18509",
+      "title3",
+      "art-8",
+      "Artículo 8. Transportes."
+    ],
+    [
+      "BOE-A-2020-9272",
+      "title1",
+      "art-6",
+      "Artículo 6. Obligaciones de lectura de los equipos de c"
     ]
   ],
   "ofrece": [
@@ -8341,6 +8503,18 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title5",
       "art-79",
       "Artículo 79. Concesión y justificación de subvenciones "
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title2",
+      "art-2",
+      "Artículo 2. Naturaleza jurídica y carácter de las deter"
+    ],
+    [
+      "BOE-A-2015-4605",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-de-enjuiciamiento-cr",
+      "Artículo primero. Modificación de la Ley de Enjuiciamie"
     ]
   ],
   "ofertados": [
@@ -9715,6 +9889,24 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title4",
       "art-27",
       "Artículo 27. La Secretaría General de la Agencia Españo"
+    ],
+    [
+      "BOE-A-2024-22929",
+      "title2",
+      "art-2",
+      "Artículo 2. Fines de la Agencia."
+    ],
+    [
+      "BOE-A-2024-22929",
+      "title4",
+      "art-19",
+      "Artículo 19. Secretaría General."
+    ],
+    [
+      "BOE-A-2026-18509",
+      "title3",
+      "art-9",
+      "Artículo 9. Bienes y servicios a disposición del públic"
     ]
   ],
   "ofertan": [
@@ -10253,6 +10445,18 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title4",
       "art-33",
       "Artículo 33. Principios generales."
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title18",
+      "art-27-4",
+      "Artículo 27. Condicionado particular para extracción de"
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title31",
+      "art-37-7",
+      "Artículo 37. Condicionado particular para extracción de"
     ]
   ],
   "ofrecido": [
@@ -10615,6 +10819,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title7",
       "art-75",
       "Artículo 75."
+    ],
+    [
+      "BOE-A-2026-18509",
+      "title3",
+      "art-9",
+      "Artículo 9. Bienes y servicios a disposición del públic"
     ]
   ],
   "ofensas": [
@@ -11147,6 +11357,30 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title12",
       "art-48",
       "Art. 48."
+    ],
+    [
+      "BOE-A-1989-3496",
+      "title4",
+      "art-98",
+      "Art. 98. Inspección del buque."
+    ],
+    [
+      "BOE-A-1997-23067",
+      "title5",
+      "art-15",
+      "Artículo 15. Etiquetado."
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title15",
+      "art-15-4",
+      "Artículo 15. Dotaciones objetivo para los distintos uso"
+    ],
+    [
+      "BOE-A-1974-1358",
+      "title1",
+      "art-51",
+      "Artículo 51."
     ]
   ],
   "ofrecida": [
@@ -11371,6 +11605,18 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title2",
       "art-12",
       "Artículo 12. Aprobación de estudios y proyectos."
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title18",
+      "art-38-6",
+      "Artículo 38. Inundaciones y zonas inundables."
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title22",
+      "art-45-2",
+      "Artículo 45. Limitaciones a los usos en la zona de poli"
     ]
   ],
   "ofrecen": [
@@ -11631,6 +11877,30 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title3",
       "art-9",
       "Artículo 9. Derechos específicos del estudiantado de fo"
+    ],
+    [
+      "BOE-A-1989-3496",
+      "title4",
+      "art-92",
+      "Art. 92. Admisión."
+    ],
+    [
+      "BOE-A-1989-3496",
+      "title4",
+      "art-93",
+      "Art. 93. Propiedades."
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title18",
+      "art-31-10",
+      "Artículo 31. Protección del dominio público hidráulico."
+    ],
+    [
+      "BOE-A-2015-4605",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-de-enjuiciamiento-cr",
+      "Artículo primero. Modificación de la Ley de Enjuiciamie"
     ]
   ],
   "oferentes": [
@@ -11863,6 +12133,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title5",
       "art-36",
       "Artículo 36. Finalidad."
+    ],
+    [
+      "BOE-A-2008-18702",
+      "title2",
+      "art-15",
+      "Artículo 15. Verificación previa en profesiones que ten"
     ]
   ],
   "ofertado": [
@@ -12033,6 +12309,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title5",
       "art-45",
       "Artículo 45. Preselección o selección de las personas p"
+    ],
+    [
+      "BOE-A-2023-11187",
+      "title4",
+      "art-32",
+      "Artículo 32. Reducción del precio del billete para jóve"
     ]
   ],
   "ofreceran": [
@@ -12475,6 +12757,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title6",
       "art-13",
       "Artículo 13. Contenido de la asistencia sanitaria."
+    ],
+    [
+      "BOE-A-2007-22306",
+      "title6",
+      "art-65",
+      "Artículo 65. Accidente en acto de servicio."
     ]
   ],
   "oferte": [
@@ -12623,6 +12911,18 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title16",
       "art-418",
       "Artículo 418."
+    ],
+    [
+      "BOE-A-2015-12738",
+      "title3",
+      "art-7",
+      "Artículo 7. Competencias profesionales, personales y so"
+    ],
+    [
+      "BOE-A-2015-12738",
+      "title5",
+      "art-20",
+      "Artículo 20. Requisito de acceso específico al ciclo in"
     ]
   ],
   "ofertarse": [
@@ -13143,6 +13443,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2026-18509",
+      "title2",
+      "art-4",
+      "Artículo 4. Principios."
     ]
   ],
   "ofrecerla": [
@@ -13295,6 +13601,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title2",
       "art-7",
       "Artículo 7. Acoso sexual y acoso por razón de sexo."
+    ],
+    [
+      "BOE-A-2021-18142",
+      "title4",
+      "art-9",
+      "Artículo 9. Estructura del ciclo de grado superior en b"
     ]
   ],
   "off": [
@@ -13315,6 +13627,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title2",
       "art-9",
       "Artículo 9. Adhesión y acreditación de puntos de venta "
+    ],
+    [
+      "BOE-A-2014-4742",
+      "title3",
+      "art-22",
+      "Artículo 22. Países, territorios o jurisdicciones de ri"
     ]
   ],
   "ofertantes": [
@@ -13331,6 +13649,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title5",
       "art-46",
       "Artículo 46. Principios generales."
+    ],
+    [
+      "BOE-A-1974-1358",
+      "title1",
+      "art-35",
+      "Artículo 35."
     ]
   ],
   "ofreceria": [
@@ -13445,6 +13769,30 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title7",
       "art-52",
       "Artículo 52."
+    ]
+  ],
+  "ofenderlas": [
+    [
+      "BOE-A-2011-15039",
+      "title5",
+      "art-49",
+      "Artículo 49. Mínima lesividad en la participación en el"
+    ]
+  ],
+  "ofensa": [
+    [
+      "BOE-A-2011-15039",
+      "title5",
+      "art-51",
+      "Artículo 51. Oficina de Información y Asistencia a las "
+    ]
+  ],
+  "oftalmologo": [
+    [
+      "BOE-A-1989-3496",
+      "title4",
+      "art-87",
+      "Art. 87. Emergencias."
     ]
   ]
 };

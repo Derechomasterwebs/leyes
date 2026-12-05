@@ -285,6 +285,36 @@ window.BOE_SEARCH_SHARDS["ki"] = {
       "title1",
       "art-17",
       "Artículo 17. Devolución de las bonificaciones y anticip"
+    ],
+    [
+      "BOE-A-1989-3496",
+      "title2",
+      "art-24",
+      "Art. 24. Caso especial de los explosivos."
+    ],
+    [
+      "BOE-A-1989-3496",
+      "title4",
+      "art-44",
+      "Art. 44. Exenciones."
+    ],
+    [
+      "BOE-A-1989-3496",
+      "title5",
+      "art-113",
+      "Art. 113. Emergencias."
+    ],
+    [
+      "BOE-A-1994-28968",
+      "title1",
+      "art-17",
+      "Artículo 17. Régimen especial de bienes usados, objetos"
+    ],
+    [
+      "BOE-A-1994-28968",
+      "title1",
+      "art-26",
+      "Artículo 26. Tasa exigible a la notificación de sustanc"
     ]
   ],
   "kilovatio": [
@@ -475,6 +505,18 @@ window.BOE_SEARCH_SHARDS["ki"] = {
       "title2",
       "art-7",
       "Artículo 7. Autorización de las entidades colaboradoras"
+    ],
+    [
+      "BOE-A-1994-28968",
+      "title1",
+      "art-17",
+      "Artículo 17. Régimen especial de bienes usados, objetos"
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title15",
+      "art-16-7",
+      "Artículo 16. Dotaciones y medidas para garantizar la de"
     ]
   ],
   "kilogramo": [
@@ -549,6 +591,12 @@ window.BOE_SEARCH_SHARDS["ki"] = {
       "title1",
       "art-21",
       "Artículo 21. Prestación patrimonial de carácter público"
+    ],
+    [
+      "BOE-A-1989-3496",
+      "title4",
+      "art-80",
+      "Art. 80. Definiciones."
     ]
   ],
   "kioto": [
@@ -577,6 +625,12 @@ window.BOE_SEARCH_SHARDS["ki"] = {
       "title4",
       "art-93",
       "Artículo 93. Supuesto de no sujeción."
+    ],
+    [
+      "BOE-A-2022-6047",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones relativas a los buques."
     ]
   ],
   "kilometro": [
@@ -657,6 +711,12 @@ window.BOE_SEARCH_SHARDS["ki"] = {
       "title5",
       "art-66",
       "Artículo 66. Subvenciones de apoyo al desplazamiento."
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title7",
+      "art-16-5",
+      "Artículo 16. Protección de las captaciones de agua pota"
     ]
   ],
   "kilotoneladas": [
@@ -719,6 +779,42 @@ window.BOE_SEARCH_SHARDS["ki"] = {
       "title3",
       "art-41",
       "Artículo 41. Supresión de títulos nobiliarios."
+    ]
+  ],
+  "kiwi": [
+    [
+      "BOE-A-2023-11187",
+      "title2",
+      "art-2",
+      "Artículo 2. Medidas de apoyo a través del seguro agrari"
+    ]
+  ],
+  "kiteboarding": [
+    [
+      "BOE-A-2010-13565",
+      "title2",
+      "art-4",
+      "Artículo 4. Especializaciones de los títulos Técnico De"
+    ]
+  ],
+  "kirchner": [
+    [
+      "BOE-A-1981-12421",
+      "title6",
+      "art-19",
+      "Articulo 19. Manteca de coco."
+    ],
+    [
+      "BOE-A-1981-12421",
+      "title6",
+      "art-20",
+      "Articulo 20. Grasa de palmiste."
+    ],
+    [
+      "BOE-A-1981-12421",
+      "title6",
+      "art-21",
+      "Artículo 21. Manteca de palma."
     ]
   ]
 };

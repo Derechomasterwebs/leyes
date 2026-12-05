@@ -8,5 +8,13 @@ window.BOE_SEARCH_SHARDS["10"] = {
       "art-1",
       "Artículo 1. Bandas de frecuencias."
     ]
+  ],
+  "10m": [
+    [
+      "BOE-A-2026-3810",
+      "title4",
+      "art-21",
+      "Artículo 21. Línea de ayudas directas a empresas y prof"
+    ]
   ]
 };

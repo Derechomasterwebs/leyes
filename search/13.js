@@ -22,5 +22,13 @@ window.BOE_SEARCH_SHARDS["13"] = {
       "art-26",
       "Artículo 26. Suplementos de crédito en el presupuesto d"
     ]
+  ],
+  "134m": [
+    [
+      "BOE-A-2026-3810",
+      "title2",
+      "art-2",
+      "Artículo 2. Disposiciones comunes aplicables a las ayud"
+    ]
   ]
 };

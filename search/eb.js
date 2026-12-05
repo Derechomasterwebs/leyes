@@ -37,6 +37,12 @@ window.BOE_SEARCH_SHARDS["eb"] = {
       "title17",
       "art-308",
       "Artículo 308. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2022-6047",
+      "title6",
+      "art-86",
+      "Artículo 86. Obligaciones de los miembros de la dotació"
     ]
   ],
   "ebro": [
@@ -45,6 +51,126 @@ window.BOE_SEARCH_SHARDS["eb"] = {
       "title1",
       "art-6",
       "Artículo 6. Dirección General del Agua."
+    ],
+    [
+      "BOE-A-2023-11187",
+      "title3",
+      "art-20",
+      "Artículo 20. Ámbito temporal y territorial de aplicació"
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title1",
+      "articulo-unico-aprobacion-de-los-planes-hidrologicos-de-las-",
+      "Artículo único. Aprobación de los planes hidrológicos d"
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title2",
+      "art-1-12",
+      "Artículo 1. Ámbito territorial del Plan Hidrológico."
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title2",
+      "art-2-12",
+      "Artículo 2. Definición de los sistemas de explotación d"
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title2",
+      "art-3-12",
+      "Artículo 3. Delimitación de la demarcación, de los sist"
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title3",
+      "art-5-12",
+      "Artículo 5. Identificación de las masas de agua superfi"
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title3",
+      "art-7-12",
+      "Artículo 7. Identificación de las masas de agua subterr"
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title4",
+      "art-9-12",
+      "Artículo 9. Orden de preferencia entre diferentes usos "
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title8",
+      "art-16-12",
+      "Artículo 16. Objetivos medioambientales de las masas de"
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title8",
+      "art-18-12",
+      "Artículo 18. Condiciones para las nuevas modificaciones"
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title15",
+      "art-12-2",
+      "Artículo 12. Asignación de recursos."
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title18",
+      "art-59-4",
+      "Artículo 59. Medidas de protección contra las sequías."
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title26",
+      "art-11-12",
+      "Artículo 11. Asignación y reserva de recursos."
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title34",
+      "art-27-8",
+      "Artículo 27. Protección contra las sequías."
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title34",
+      "art-27-9",
+      "Artículo 27. Medidas de protección contra las sequías."
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title43",
+      "art-23-12",
+      "Artículo 23. Actuaciones sujetas a declaración responsa"
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title43",
+      "art-25-12",
+      "Artículo 25. Aprovechamiento de las aguas subterráneas."
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title43",
+      "art-29-12",
+      "Artículo 29. Seguimiento y control."
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title43",
+      "art-37-10",
+      "Artículo 37. Informes preliminares."
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title43",
+      "art-48-6",
+      "Artículo 48. Plan especial de sequía."
     ]
   ],
   "ebu": [
@@ -67,6 +193,24 @@ window.BOE_SEARCH_SHARDS["eb"] = {
       "title1",
       "articulo-octavo-creacion-de-la-entidad-publica-empresarial-e",
       "Artículo octavo. Creación de la entidad pública empresa"
+    ],
+    [
+      "BOE-A-1981-12421",
+      "title6",
+      "art-24",
+      "Artículo 24. Grasas anhidras."
+    ],
+    [
+      "BOE-A-1981-12421",
+      "title6",
+      "art-25",
+      "Artículo 25. Margarinas."
+    ],
+    [
+      "BOE-A-1981-12421",
+      "title6",
+      "art-26",
+      "Artículo 26. Minarinas."
     ]
   ],
   "ebanisteria": [
@@ -133,6 +277,14 @@ window.BOE_SEARCH_SHARDS["eb"] = {
       "title9",
       "art-298",
       "Artículo 298. Infracciones relativas al incumplimiento "
+    ]
+  ],
+  "ebola": [
+    [
+      "BOE-A-1974-1358",
+      "title1",
+      "art-8",
+      "Artículo 8."
     ]
   ]
 };

@@ -649,6 +649,54 @@ window.BOE_SEARCH_SHARDS["oi"] = {
       "title4",
       "art-106",
       "Artículo 106. Actuaciones en caso de solidaridad en el "
+    ],
+    [
+      "BOE-A-2011-10780",
+      "title7",
+      "art-21",
+      "Artículo 21. Acceso a otros estudios."
+    ],
+    [
+      "BOE-A-2010-13565",
+      "title7",
+      "art-22",
+      "Artículo 22. Acceso a otros estudios."
+    ],
+    [
+      "BOE-A-1985-26788",
+      "title7",
+      "art-49",
+      "Artículo 49."
+    ],
+    [
+      "BOE-A-2013-9212",
+      "title3",
+      "art-11",
+      "Artículo 11. Estructura de la Secretaría del Consejo."
+    ],
+    [
+      "BOE-A-2013-9212",
+      "title3",
+      "art-18",
+      "Artículo 18. De los Directores de Instrucción."
+    ],
+    [
+      "BOE-A-2013-9212",
+      "title3",
+      "art-29",
+      "Artículo 29. Estructura."
+    ],
+    [
+      "BOE-A-2013-9212",
+      "title3",
+      "art-30",
+      "Artículo 30. Departamento de Promoción de la Competenci"
+    ],
+    [
+      "BOE-A-2013-9212",
+      "title3",
+      "art-31-ter",
+      "Artículo 31 ter. La Subdirección de Inteligencia Económ"
     ]
   ],
   "oida": [
@@ -945,6 +993,24 @@ window.BOE_SEARCH_SHARDS["oi"] = {
       "title6",
       "art-72",
       "Artículo 72. Delegados de la Jefatura de la Fiscalía."
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title15",
+      "art-15-11",
+      "Artículo 15. Orden de preferencia entre diferentes usos"
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title18",
+      "art-25-4",
+      "Artículo 25. Normas singulares sobre autorizaciones de "
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title18",
+      "art-60-4",
+      "Artículo 60. La recuperación de los costes de las medid"
     ]
   ],
   "oidos": [
@@ -1627,6 +1693,18 @@ window.BOE_SEARCH_SHARDS["oi"] = {
       "title6",
       "art-45",
       "Artículo 45."
+    ],
+    [
+      "BOE-A-1974-1358",
+      "title1",
+      "art-10",
+      "Artículo 10."
+    ],
+    [
+      "BOE-A-1997-1853",
+      "title2",
+      "art-37",
+      "Artículo 37. Funciones de nivel superior."
     ]
   ],
   "oicvm": [
@@ -1987,6 +2065,14 @@ window.BOE_SEARCH_SHARDS["oi"] = {
       "title4",
       "art-119",
       "Artículo 119."
+    ]
+  ],
+  "oiartzun": [
+    [
+      "BOE-A-2023-3511",
+      "title2",
+      "art-3",
+      "Artículo 3. Definición de los sistemas de explotación d"
     ]
   ]
 };

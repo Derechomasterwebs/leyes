@@ -16,5 +16,21 @@ window.BOE_SEARCH_SHARDS["sh"] = {
       "art-88",
       "Artículo 88. Acuerdo para la gestión de áreas de regene"
     ]
+  ],
+  "shore": [
+    [
+      "BOE-A-2014-4742",
+      "title3",
+      "art-22",
+      "Artículo 22. Países, territorios o jurisdicciones de ri"
+    ]
+  ],
+  "ship": [
+    [
+      "BOE-A-1989-3496",
+      "title4",
+      "art-106",
+      "Art. 106. Trasvase entre buques abarloados."
+    ]
   ]
 };

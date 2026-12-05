@@ -261,6 +261,12 @@ window.BOE_SEARCH_SHARDS["ya"] = {
       "title4",
       "art-107",
       "Artículo 107. Actuaciones con sucesores."
+    ],
+    [
+      "BOE-A-1989-8508",
+      "title2",
+      "art-16",
+      "Artículo 16. Sujeto pasivo."
     ]
   ],
   "yacente": [
@@ -399,6 +405,22 @@ window.BOE_SEARCH_SHARDS["ya"] = {
       "title6",
       "art-51",
       "Artículo 51. Habilitación al Real Patronato sobre Disca"
+    ]
+  ],
+  "yates": [
+    [
+      "BOE-A-2021-16031",
+      "title6",
+      "art-25",
+      "Artículo 25. Régimen de entradas y salidas del territor"
+    ]
+  ],
+  "yate": [
+    [
+      "BOE-A-2022-6047",
+      "title7",
+      "art-93",
+      "Artículo 93. Patrón Profesional de Embarcaciones de Rec"
     ]
   ]
 };

@@ -1,0 +1,101 @@
+// Índice de artículos de BOE-A-2018-17135 agrupados por Título.
+window.BOE_INDICES = window.BOE_INDICES || {};
+window.BOE_INDICES["BOE-A-2018-17135"] = {
+  "idBoe": "BOE-A-2018-17135",
+  "titulo": "Real Decreto 1449/2018, de 14 de diciembre, por el que se establece el coeficiente reductor de la edad de jubilación en favor de los policías locales al servicio de las entidades que integran la Administración local.",
+  "rango": "Real Decreto",
+  "ambito": "Estatal",
+  "fechaDisposicion": "20181214",
+  "fechaPublicacion": "20181215",
+  "fechaVigencia": "20190102",
+  "fechaActualizacionBoe": "20261015T120236Z",
+  "estatusDerogacion": "",
+  "fechaDerogacion": "",
+  "estatusAnulacion": "",
+  "fechaAnulacion": "",
+  "vigenciaAgotada": "N",
+  "urlEli": "https://www.boe.es/eli/es/rd/2018/12/14/1449",
+  "actualizadoLocal": "2026-12-05",
+  "proximaVigenciaBoe": "",
+  "totalBloques": 1,
+  "articulos": [
+    {
+      "id": "art-1",
+      "titulo": "Artículo 1. Ámbito subjetivo de aplicación.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2018-17135/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-2",
+      "titulo": "Artículo 2. Reducción de la edad de jubilación.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2018-17135/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-3",
+      "titulo": "Artículo 3. Cómputo del tiempo trabajado.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2018-17135/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-4",
+      "titulo": "Artículo 4. Consideración como cotizado del tiempo de reducción.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2018-17135/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-5",
+      "titulo": "Artículo 5. Efectos del coeficiente reductor.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2018-17135/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-6",
+      "titulo": "Artículo 6. Cotización adicional.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2018-17135/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    }
+  ]
+};

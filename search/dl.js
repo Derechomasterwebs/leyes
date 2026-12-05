@@ -8,5 +8,13 @@ window.BOE_SEARCH_SHARDS["dl"] = {
       "art-115",
       "Artículo 115. Necesidad de autorización."
     ]
+  ],
+  "dl50": [
+    [
+      "BOE-A-1989-3496",
+      "title4",
+      "art-74",
+      "Art. 74. Clasificación."
+    ]
   ]
 };

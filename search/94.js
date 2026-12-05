@@ -75,6 +75,12 @@ window.BOE_SEARCH_SHARDS["94"] = {
       "title7",
       "art-106",
       "Artículo 106. Financiación de instituciones del Municip"
+    ],
+    [
+      "BOE-A-2026-3810",
+      "title4",
+      "art-23",
+      "Artículo 23. Beneficios fiscales."
     ]
   ],
   "941m": [
@@ -127,6 +133,14 @@ window.BOE_SEARCH_SHARDS["94"] = {
       "title7",
       "art-114",
       "Artículo 114. Dotación de Compensación de Insularidad."
+    ]
+  ],
+  "942a": [
+    [
+      "BOE-A-2026-3810",
+      "title2",
+      "art-7",
+      "Artículo 7. Régimen de ayudas a entidades locales para "
     ]
   ]
 };

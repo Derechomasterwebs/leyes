@@ -7,6 +7,12 @@ window.BOE_SEARCH_SHARDS["yu"] = {
       "title3",
       "art-34",
       "Artículo 34. Derechos adquiridos en la antigua Yugoslav"
+    ],
+    [
+      "BOE-A-2008-18702",
+      "title3",
+      "art-35",
+      "Artículo 35. Derechos adquiridos en la antigua Yugoslav"
     ]
   ],
   "yuxtaposicion": [
@@ -29,6 +35,12 @@ window.BOE_SEARCH_SHARDS["yu"] = {
       "title4",
       "art-298",
       "Artículo 298."
+    ],
+    [
+      "BOE-A-1989-3496",
+      "title4",
+      "art-71",
+      "Art. 71. Manipulación."
     ]
   ],
   "yugo": [

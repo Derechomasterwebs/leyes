@@ -32,5 +32,27 @@ window.BOE_SEARCH_SHARDS["rf"] = {
       "art-3",
       "Artículo 3. Retribución de las actividades de transport"
     ]
+  ],
+  "rfev": [
+    [
+      "BOE-A-2010-13565",
+      "title2",
+      "art-4",
+      "Artículo 4. Especializaciones de los títulos Técnico De"
+    ]
+  ],
+  "rfejyda": [
+    [
+      "BOE-A-2011-10781",
+      "title3",
+      "art-7",
+      "Artículo 7. Competencias profesionales, personales y so"
+    ],
+    [
+      "BOE-A-2011-10781",
+      "title3",
+      "art-11",
+      "Artículo 11. Competencias profesionales, personales y s"
+    ]
   ]
 };

@@ -235,6 +235,12 @@ window.BOE_SEARCH_SHARDS["gi"] = {
       "title3",
       "art-20",
       "Artículo 20."
+    ],
+    [
+      "BOE-A-2014-4742",
+      "title3",
+      "art-16",
+      "Artículo 16. Productos u operaciones susceptibles de ap"
     ]
   ],
   "gitana": [
@@ -521,6 +527,30 @@ window.BOE_SEARCH_SHARDS["gi"] = {
       "title4",
       "art-26",
       "Artículo 26. Apoyo a entidades sociales especializadas."
+    ],
+    [
+      "BOE-A-2008-18702",
+      "title3",
+      "art-45",
+      "Artículo 45. Derechos adquiridos específicos de las enf"
+    ],
+    [
+      "BOE-A-2008-18702",
+      "title3",
+      "art-53",
+      "Artículo 53. Formación de matrona."
+    ],
+    [
+      "BOE-A-2008-18702",
+      "title3",
+      "art-55",
+      "Artículo 55. Ejercicio de las actividades profesionales"
+    ],
+    [
+      "BOE-A-2008-18702",
+      "title3",
+      "art-58",
+      "Artículo 58. Derechos adquiridos específicos de las mat"
     ]
   ],
   "ginecologia": [
@@ -559,6 +589,12 @@ window.BOE_SEARCH_SHARDS["gi"] = {
       "title4",
       "art-29",
       "Artículo 29. Prevención y formación."
+    ],
+    [
+      "BOE-A-2008-18702",
+      "title3",
+      "art-53",
+      "Artículo 53. Formación de matrona."
     ]
   ],
   "ginecologie": [
@@ -567,6 +603,12 @@ window.BOE_SEARCH_SHARDS["gi"] = {
       "title3",
       "art-58",
       "Artículo 58. Derechos adquiridos específicos de las mat"
+    ],
+    [
+      "BOE-A-2008-18702",
+      "title3",
+      "art-59",
+      "Artículo 59. Derechos adquiridos específicos de las mat"
     ]
   ],
   "ginekolo": [
@@ -625,6 +667,12 @@ window.BOE_SEARCH_SHARDS["gi"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2013-3402",
+      "title1",
+      "art-11",
+      "Artículo 11. Derogación parcial de la Reglamentación Es"
     ]
   ],
   "ginecologicas": [
@@ -677,6 +725,12 @@ window.BOE_SEARCH_SHARDS["gi"] = {
       "title7",
       "art-98",
       "Artículo 98. Caducidad."
+    ],
+    [
+      "BOE-A-1994-28968",
+      "title1",
+      "art-8",
+      "Artículo 8. Supuestos especiales de aplazamiento y frac"
     ]
   ],
   "girona": [
@@ -721,6 +775,12 @@ window.BOE_SEARCH_SHARDS["gi"] = {
       "title1",
       "art-1",
       "Artículo 1. Ampliación de la plantilla orgánica del Min"
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title15",
+      "art-23-11",
+      "Artículo 23. Sistema Marina Alta."
     ]
   ],
   "giran": [
@@ -837,6 +897,12 @@ window.BOE_SEARCH_SHARDS["gi"] = {
       "title4",
       "art-285",
       "Artículo 285."
+    ],
+    [
+      "BOE-A-1994-28968",
+      "title1",
+      "art-24",
+      "Artículo 24. Tasas por expedición de permisos de trabaj"
     ]
   ],
   "gitanas": [
@@ -867,6 +933,28 @@ window.BOE_SEARCH_SHARDS["gi"] = {
       "title3",
       "art-12",
       "Artículo 12. Cesión de inmuebles públicos a Casa 47."
+    ]
+  ],
+  "gis": [
+    [
+      "BOE-A-2023-3511",
+      "title2",
+      "art-5",
+      "Artículo 5. Delimitación de la demarcación, de los sist"
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title16",
+      "art-19-3",
+      "Artículo 19. Perímetros de protección."
+    ]
+  ],
+  "gimnasios": [
+    [
+      "BOE-A-2023-3511",
+      "title9",
+      "art-40",
+      "Artículo 40. Cambio de uso y cambio de actividad en el "
     ]
   ]
 };

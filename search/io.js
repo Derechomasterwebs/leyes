@@ -37,6 +37,18 @@ window.BOE_SEARCH_SHARDS["io"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-1974-1358",
+      "title1",
+      "art-7",
+      "Artículo 7."
+    ],
+    [
+      "BOE-A-1997-1853",
+      "title1",
+      "art-22-bis",
+      "Artículo 22 bis. Presencia de los recursos preventivos."
     ]
   ],
   "ion": [
@@ -89,6 +101,22 @@ window.BOE_SEARCH_SHARDS["io"] = {
       "title8",
       "art-34",
       "Art. 34."
+    ]
+  ],
+  "ionizante": [
+    [
+      "BOE-A-1989-3496",
+      "title4",
+      "art-80",
+      "Art. 80. Definiciones."
+    ]
+  ],
+  "iones": [
+    [
+      "BOE-A-2023-3511",
+      "title3",
+      "art-8-3",
+      "Artículo 8. Valores umbral de las masas de agua subterr"
     ]
   ]
 };

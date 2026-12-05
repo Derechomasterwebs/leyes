@@ -8,5 +8,13 @@ window.BOE_SEARCH_SHARDS["ts"] = {
       "art-16",
       "Artículo 16. Dirección General del Instituto Geográfico"
     ]
+  ],
+  "tsh": [
+    [
+      "BOE-A-1989-3496",
+      "title4",
+      "art-48",
+      "Art. 48. Manipulación."
+    ]
   ]
 };

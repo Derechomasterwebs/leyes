@@ -1,7 +1,7 @@
 // Catálogo maestro de legislación consolidada BOE.
 window.BOE_CATALOGO = {
-  "actualizado": "2026-12-04T23:52:05.063535+00:00",
-  "totalNormas": 382,
+  "actualizado": "2026-12-05T00:05:11.482947+00:00",
+  "totalNormas": 432,
   "meta": {},
   "normas": {
     "BOE-A-2014-318": {
@@ -57021,6 +57021,7496 @@ window.BOE_CATALOGO = {
           "slug": "art-24",
           "titulo": "Artículo 24. Patrimonio y recursos.",
           "nota": "Ref. BOE-A-2004-15457 (vigencia 2004-08-27)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false
+    },
+    "BOE-A-2023-11187": {
+      "idBoe": "BOE-A-2023-11187",
+      "titulo": "Real Decreto-ley 4/2023, de 11 de mayo, por el que se adoptan medidas urgentes en materia agraria y de aguas en respuesta a la sequía y al agravamiento de las condiciones del sector primario derivado del conflicto bélico en Ucrania y de las condiciones climatológicas, así como de promoción del uso del transporte público colectivo terrestre por parte de los jóvenes y prevención de riesgos laborales en episodios de elevadas temperaturas.",
+      "rango": "Real Decreto-ley",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20230511",
+      "fechaPublicacion": "20230512",
+      "fechaActualizacionBoe": "20261022T113826Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20230513",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rdl/2023/05/11/4",
+      "indiceScript": "leyes/BOE-A-2023-11187/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 35,
+      "totalBloques": 4,
+      "articulosConHistorial": 1,
+      "modificadosUltimaPasada": 35,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto y finalidad.",
+          "nota": "Ref. BOE-A-2023-11187 (vigencia 2023-05-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Medidas de apoyo a través del seguro agrario.",
+          "nota": "Ref. BOE-A-2023-11187 (vigencia 2023-05-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Modificación del Cuadragésimo cuarto Plan de Seguros Agrarios Combinados, aprobado por el Acuerdo del Consejo de Ministros de 29 de noviembre de 2022 (publicado mediante Resolución de 30 de noviembre de 2022, de la Subsecretaría de Agricultura, Pesca y Alimentación, por la que se publica el Acuerdo del Consejo de Ministros de 29 de noviembre de 2022).",
+          "nota": "«La aportación del Estado para dar cumplimiento a lo establecido en el artículo 2 del Real Decreto-ley 4/2023, de 11 de mayo, por el que se adoptan medidas urgentes en materia agraria y de aguas en respuesta a la sequía y al agravamiento de las condiciones del sector primario derivado del conflicto bélico en Ucrania y de las condiciones climatológicas, así como de promoción del uso del transporte público colectivo terrestre por parte de los jóvenes y prevención de riesgos laborales en episodios de elevadas temperaturas, asciende a 40.485,8 miles de euros.»",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Ayudas directas a sectores ganaderos.",
+          "nota": "Ref. BOE-A-2023-11187 (vigencia 2023-05-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Ayudas directas al sector apícola.",
+          "nota": "Ref. BOE-A-2023-11187 (vigencia 2023-05-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Ayudas directas a sectores agrícolas.",
+          "nota": "Se modifica el primer párrafo del apartado 5, se añade un párrafo al 6 y se añade el 11 por el art. 199 del Real Decreto-ley 5/2023, de 28 de junio. Ref. BOE-A-2023-15135#a1-111",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Mejora de las condiciones de financiación del sector agrario mediante la modificación del Real Decreto-ley 4/2022, de 15 de marzo, por el que se adoptan medidas urgentes de apoyo al sector agrario por causa de la sequía.",
+          "nota": "«1. El Ministerio de Agricultura, Pesca y Alimentación pondrá a disposición de los operadores agrarios, pesqueros y acuícolas una línea de ayuda, ''LINEA ICO MAPA SAECA'', en régimen de concesión directa, para la bonificación del principal de operaciones de financiación formalizadas a través de las entidades financieras, no reembolsable, que se instrumentará mediante un convenio con el Instituto de Crédito Oficial (ICO) y con la Sociedad Anónima Estatal de Caución Agraria (SAECA) con objeto de fortalecer la viabilidad y normal funcionamiento de las explotaciones del sector agrario y del sector pesquero y acuícola en situaciones excepcionales, ya se trate de condiciones meteorológicas extremas, crisis sanitarias o alimentarias o distorsiones graves en el aprovisionamiento de materias primas ocasionadas por fluctuaciones en el mercado mundial. Estas ayudas tendrán un límite equivalente a la menor de las siguientes cantidades: el 15 por ciento del principal del préstamo o 15.000 euros de ayudas acumuladas para las operaciones de un mismo cliente.»",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Ampliación de la línea de financiación establecida en el artículo 6 del Real Decreto-ley 4/2022, de 15 de marzo, por el que se adoptan medidas urgentes de apoyo al sector agrario por causa de la sequía.",
+          "nota": "Ref. BOE-A-2023-11187 (vigencia 2023-05-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Actuaciones en relación con la financiación de avales en explotaciones agrarias.",
+          "nota": "Ref. BOE-A-2023-11187 (vigencia 2023-05-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Dotación de créditos.",
+          "nota": "Ref. BOE-A-2023-11187 (vigencia 2023-05-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Cumplimiento de la normativa de ayudas de Estado en las ayudas previstas en la sección 2.ª",
+          "nota": "Ref. BOE-A-2023-11187 (vigencia 2023-05-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Exención del Impuesto sobre Bienes Inmuebles de naturaleza rústica.",
+          "nota": "Ref. BOE-A-2023-11187 (vigencia 2023-05-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Modificación de la Ley 27/2014, de 27 de noviembre, del Impuesto sobre Sociedades.",
+          "nota": "«a) La percepción de las siguientes ayudas de la política agraria comunitaria:",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Actuaciones en relación con la Política Agrícola Común (PAC).",
+          "nota": "Ref. BOE-A-2023-11187 (vigencia 2023-05-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Modificación de Real Decreto 1048/2022, de 27 de diciembre, sobre la aplicación, a partir de 2023, de las intervenciones en forma de pagos directos y el establecimiento de requisitos comunes en el marco del Plan Estratégico de la Política Agrícola Común, y la regulación de la solicitud única del sistema integrado de gestión y control.",
+          "nota": "2. No obstante lo dispuesto en el artículo 112.1, para el año 2023, el plazo para modificar o incluir nuevas intervenciones en forma de pagos directos o de desarrollo rural, añadir parcelas individuales o derechos de pago individuales siempre que se cumplan los requisitos fijados en la intervención de que se trate, finalizará el 30 de junio, inclusive.",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Modificación de Real Decreto 1054/2022, de 27 de diciembre, por el que se establece y regula el Sistema de información de explotaciones agrícolas y ganaderas y de la producción agraria, así como el Registro autonómico de explotaciones agrícolas y el Cuaderno digital de explotación agrícola.",
+          "nota": "«Disposición transitoria única. Adaptación del plazo de adecuación del CUE para las campañas 2023 y 2024.",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Modificación del Real Decreto 637/2021, de 27 de julio, por el que se establecen las normas básicas de ordenación de las granjas avícolas.",
+          "nota": "Las comunicaciones recogidas en el apartado i. anterior tendrán validez para las declaraciones realizadas en el año 2024 a los efectos contemplados en artículo 19 d) del presente real decreto y del artículo 5.3 del Real Decreto 988/2022, de 29 de noviembre, por el que se regula el Registro General de las Mejores Técnicas Disponibles en Explotaciones y el soporte para el cálculo, seguimiento y notificación de las emisiones en ganadería, y se modifican diversas normas en materia agraria.»",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Prórroga de la vigencia del artículo 24 del Real Decreto-ley 18/2022, de 18 de octubre, por el que se aprueban medidas de refuerzo de la protección de los consumidores de energía y de contribución a la reducción del consumo de gas natural en aplicación del «Plan + seguridad para tu energía (+SE)», así como medidas en materia de retribuciones del personal al servicio del sector público y de protección de las personas trabajadoras agrarias eventuales afectadas por la sequía.",
+          "nota": "Ref. BOE-A-2023-11187 (vigencia 2023-05-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Aplazamiento en el ingreso de cuotas de la Seguridad Social y por conceptos de recaudación conjunta.",
+          "nota": "Ref. BOE-A-2023-11187 (vigencia 2023-05-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Ámbito temporal y territorial de aplicación de las medidas urgentes para paliar los efectos de la sequía.",
+          "nota": "Ref. BOE-A-2023-11187 (vigencia 2023-05-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Exención del canon de regulación y de la tarifa de utilización del agua recogidos en el artículo 114 del texto refundido de la Ley de Aguas a los usuarios que han sufrido reducciones en las dotaciones por efecto de la sequía.",
+          "nota": "Ref. BOE-A-2023-11187 (vigencia 2023-05-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Actuaciones de ejecución inmediata y prioritarias en las cuencas afectadas por la sequía.",
+          "nota": "Ref. BOE-A-2023-11187 (vigencia 2023-05-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Medidas administrativas excepcionales.",
+          "nota": "Ref. BOE-A-2023-11187 (vigencia 2023-05-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. De la Comisión Permanente de Sequía de la Demarcación Hidrográfica del Guadalquivir.",
+          "nota": "Ref. BOE-A-2023-11187 (vigencia 2023-05-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-25",
+          "titulo": "Artículo 25. Puesta en servicio y ejecución de sondeos de la cuenca del Guadalquivir.",
+          "nota": "Ref. BOE-A-2023-11187 (vigencia 2023-05-13)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false
+    },
+    "BOE-A-2026-3810": {
+      "idBoe": "BOE-A-2026-3810",
+      "titulo": "Real Decreto-ley 5/2026, de 17 de febrero, por el que se adoptan medidas urgentes en respuesta a los daños causados por diversos fenómenos meteorológicos adversos, de especial afectación en las comunidades autónomas de Andalucía y Extremadura.",
+      "rango": "Real Decreto-ley",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20260217",
+      "fechaPublicacion": "20260219",
+      "fechaActualizacionBoe": "20261022T113736Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20260220",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rdl/2026/02/17/5",
+      "indiceScript": "leyes/BOE-A-2026-3810/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 46,
+      "totalBloques": 8,
+      "articulosConHistorial": 1,
+      "modificadosUltimaPasada": 46,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto y ámbito de aplicación.",
+          "nota": "Ref. BOE-A-2026-3810 (vigencia 2026-02-20)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Disposiciones comunes aplicables a las ayudas.",
+          "nota": "Ref. BOE-A-2026-3810 (vigencia 2026-02-20)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Ayudas destinadas a paliar daños personales, daños materiales en vivienda y enseres, en establecimientos industriales, mercantiles y de servicios, y por desalojos.",
+          "nota": "Ref. BOE-A-2026-3810 (vigencia 2026-02-20)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Anticipos a cuenta.",
+          "nota": "Ref. BOE-A-2026-3810 (vigencia 2026-02-20)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Régimen de ayudas a corporaciones locales.",
+          "nota": "Ref. BOE-A-2026-3810 (vigencia 2026-02-20)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Especialidades presupuestarias en el procedimiento de concesión de ayudas a corporaciones locales.",
+          "nota": "Ref. BOE-A-2026-3810 (vigencia 2026-02-20)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Régimen de ayudas a entidades locales para las obras de reparación, restitución, reconstrucción, mejora y ampliación de infraestructuras, equipamientos o instalaciones y servicios de titularidad municipal o provincial.",
+          "nota": "Ref. BOE-A-2026-3810 (vigencia 2026-02-20)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Ámbito de aplicación y régimen jurídico.",
+          "nota": "Redactado el apartado 3 conforme a la corrección de errores publicada en BOE núm. 65, de 14 de marzo de 2026. Ref. BOE-A-2026-6005",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Ayuda extraordinaria para compensar la pérdida de renta en las explotaciones agrarias y acuícolas afectadas.",
+          "nota": "Téngase en cuenta que se amplia el plazo establecido en la letra b) del apartado 8, a quince días, computados desde la fecha que se indique en la resolución de publicación de cada una de las relaciones previstas en la letra a) del apartado 8, según establece el apartado primero de la Orden APA/283/2026, de 27 de marzo. Ref. BOE-A-2026-7168",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Ayuda para compensar el daño no indemnizado por el seguro a los titulares de pólizas del seguro agrario combinado afectados.",
+          "nota": "Ref. BOE-A-2026-3810 (vigencia 2026-02-20)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Ayuda extraordinaria para incrementar la subvención a la prima del seguro de los titulares de pólizas del seguro agrario combinado.",
+          "nota": "Ref. BOE-A-2026-3810 (vigencia 2026-02-20)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Medidas de recuperación de la capacidad productiva a través de la restauración de caminos e infraestructuras asociadas y recuperación de comunidades de regantes afectadas.",
+          "nota": "Ref. BOE-A-2026-3810 (vigencia 2026-02-20)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Línea de ayudas ICO-MAPA-SAECA BORRASCAS destinada a las explotaciones agrarias afectadas.",
+          "nota": "Ref. BOE-A-2026-3810 (vigencia 2026-02-20)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Subvenciones destinadas a la obtención de avales de SAECA a las explotaciones agrarias afectadas.",
+          "nota": "Ref. BOE-A-2026-3810 (vigencia 2026-02-20)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Exención del Impuesto sobre Bienes Inmuebles de naturaleza rústica.",
+          "nota": "Ref. BOE-A-2026-3810 (vigencia 2026-02-20)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Ámbito de aplicación y régimen jurídico.",
+          "nota": "Redactado el apartado 3 conforme a la corrección de errores publicada en BOE núm. 65, de 14 de marzo de 2026. Ref. BOE-A-2026-6005",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Ayuda extraordinaria para compensar la pérdida de renta en los buques de pesca afectados.",
+          "nota": "Ref. BOE-A-2026-3810 (vigencia 2026-02-20)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Consideración de fuerza mayor.",
+          "nota": "Ref. BOE-A-2026-3810 (vigencia 2026-02-20)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Modificación del Cuadragésimo séptimo Plan de Seguros Agrarios Combinados aprobado por el Acuerdo del Consejo de Ministros de 23 de diciembre de 2025, publicado por Resolución de 23 de diciembre de 2025, de la Subsecretaría de Agricultura, Pesca y Alimentación.",
+          "nota": "«De manera adicional al presupuesto asignado en el párrafo primero, la aportación del Estado para dar cumplimiento a lo establecido en el artículo 11 del Real Decreto-ley 5/2026, de 17 de febrero, por el que se adoptan medidas urgentes en respuesta a los daños causados por diversos fenómenos meteorológicos adversos, de especial afectación en las comunidades autónomas de Andalucía y Extremadura, asciende a 28.850 miles de euros.»",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Inembargabilidad de las ayudas.",
+          "nota": "Ref. BOE-A-2026-3810 (vigencia 2026-02-20)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Línea de ayudas directas a empresas y profesionales.",
+          "nota": "Ref. BOE-A-2026-3810 (vigencia 2026-02-20)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Habilitación de un tramo de avales para la cobertura por cuenta del Estado de la financiación otorgada por entidades financieras a empresas y autónomos.",
+          "nota": "Ref. BOE-A-2026-3810 (vigencia 2026-02-20)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Beneficios fiscales.",
+          "nota": "Redactados los apartados 1 y 2 conforme a la corrección de errores publicada en BOE núm. 65, de 14 de marzo de 2026. Ref. BOE-A-2026-6005",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Reducciones fiscales especiales para las actividades agrarias.",
+          "nota": "Ref. BOE-A-2026-3810 (vigencia 2026-02-20)",
+          "derogado": false
+        },
+        {
+          "slug": "art-25",
+          "titulo": "Artículo 25. Destino del superávit presupuestario de 2024 y 2025 de las comunidades autónomas de Andalucía y Extremadura a la financiación de los gastos extraordinarios por las inundaciones y otros sucesos catastróficos.",
+          "nota": "Ref. BOE-A-2026-3810 (vigencia 2026-02-20)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false
+    },
+    "BOE-A-2021-16031": {
+      "idBoe": "BOE-A-2021-16031",
+      "titulo": "Real Decreto 784/2021, de 7 de septiembre, por el que se aprueba el Reglamento de buques y embarcaciones históricos y sus reproducciones singulares.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20210907",
+      "fechaPublicacion": "20211002",
+      "fechaActualizacionBoe": "20261022T104452Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20211101",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2021/09/07/784",
+      "indiceScript": "leyes/BOE-A-2021-16031/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 26,
+      "totalBloques": 6,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 26,
+      "ultimosCambios": [
+        {
+          "slug": "articulo-unico-aprobacion-del-reglamento-de-buques-y-embarca",
+          "titulo": "Artículo único. Aprobación del Reglamento de buques y embarcaciones históricos y sus reproducciones singulares.",
+          "nota": "Ref. BOE-A-2021-16031 (vigencia 2021-11-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2021-16031 (vigencia 2021-11-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Ámbito de aplicación.",
+          "nota": "Ref. BOE-A-2021-16031 (vigencia 2021-11-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Concepto de buque y embarcación histórico.",
+          "nota": "Ref. BOE-A-2021-16031 (vigencia 2021-11-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Concepto de barco clásico, de época o tradicional singular.",
+          "nota": "Ref. BOE-A-2021-16031 (vigencia 2021-11-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Concepto de reproducción singular.",
+          "nota": "Ref. BOE-A-2021-16031 (vigencia 2021-11-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. El Registro de buques y embarcaciones históricos y sus reproducciones singulares.",
+          "nota": "Ref. BOE-A-2021-16031 (vigencia 2021-11-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Solicitud de inscripción en el Registro de buques y embarcaciones históricos y sus reproducciones singulares.",
+          "nota": "Ref. BOE-A-2021-16031 (vigencia 2021-11-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Tramitación y resolución de la inscripción en el Registro de buques y embarcaciones históricos y sus reproducciones singulares.",
+          "nota": "Ref. BOE-A-2021-16031 (vigencia 2021-11-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Valoración del carácter histórico de un buque o embarcación a efectos de su inscripción en el Registro.",
+          "nota": "Ref. BOE-A-2021-16031 (vigencia 2021-11-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Inscripción de buques y embarcaciones pesqueros en el Registro.",
+          "nota": "Ref. BOE-A-2021-16031 (vigencia 2021-11-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Publicidad de la documentación del Registro.",
+          "nota": "Ref. BOE-A-2021-16031 (vigencia 2021-11-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Baja en el Registro.",
+          "nota": "Ref. BOE-A-2021-16031 (vigencia 2021-11-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Colaboración institucional.",
+          "nota": "Ref. BOE-A-2021-16031 (vigencia 2021-11-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Documentación.",
+          "nota": "Ref. BOE-A-2021-16031 (vigencia 2021-11-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Elementos identificativos de los buques y embarcaciones históricos.",
+          "nota": "Ref. BOE-A-2021-16031 (vigencia 2021-11-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Requisitos de seguridad y de la protección de la contaminación.",
+          "nota": "Ref. BOE-A-2021-16031 (vigencia 2021-11-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Control de la seguridad.",
+          "nota": "Ref. BOE-A-2021-16031 (vigencia 2021-11-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Navegación de buques y embarcaciones históricos o reproducciones singulares extranjeros en espacios marítimos españoles.",
+          "nota": "Ref. BOE-A-2021-16031 (vigencia 2021-11-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Emisión de documentos y certificados. Organizaciones autorizadas.",
+          "nota": "Ref. BOE-A-2021-16031 (vigencia 2021-11-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Mantenimiento y mejora de los buques y embarcaciones históricos y sus reproducciones singulares.",
+          "nota": "Ref. BOE-A-2021-16031 (vigencia 2021-11-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Régimen de transmisión y derechos relacionados con la titularidad de los buques y embarcaciones históricos y de sus reproducciones singulares.",
+          "nota": "Ref. BOE-A-2021-16031 (vigencia 2021-11-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Régimen de voluntariado.",
+          "nota": "Ref. BOE-A-2021-16031 (vigencia 2021-11-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Beneficios fiscales.",
+          "nota": "Ref. BOE-A-2021-16031 (vigencia 2021-11-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Inspecciones y auditorías.",
+          "nota": "Ref. BOE-A-2021-16031 (vigencia 2021-11-01)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false
+    },
+    "BOE-A-2014-4742": {
+      "idBoe": "BOE-A-2014-4742",
+      "titulo": "Real Decreto 304/2014, de 5 de mayo, por el que se aprueba el Reglamento de la Ley 10/2010, de 28 de abril, de prevención del blanqueo de capitales y de la financiación del terrorismo.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20140505",
+      "fechaPublicacion": "20140506",
+      "fechaActualizacionBoe": "20261022T102627Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20140506",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2014/05/05/304",
+      "indiceScript": "leyes/BOE-A-2014-4742/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 76,
+      "totalBloques": 7,
+      "articulosConHistorial": 24,
+      "modificadosUltimaPasada": 76,
+      "ultimosCambios": [
+        {
+          "slug": "articulo-unico-aprobacion-del-reglamento-de-la-ley-10-2010-d",
+          "titulo": "Artículo único. Aprobación del Reglamento de la Ley 10/2010, de 28 de abril, de prevención del blanqueo de capitales y de la financiación del terrorismo.",
+          "nota": "Ref. BOE-A-2014-4742 (vigencia 2014-05-06)",
+          "derogado": false
+        },
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Ámbito de aplicación.",
+          "nota": "Ref. BOE-A-2014-4742 (vigencia 2014-05-06)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Fraccionamiento de operaciones y contravalor en moneda extranjera.",
+          "nota": "Ref. BOE-A-2014-4742 (vigencia 2014-05-06)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Actividades excluidas.",
+          "nota": "Se suprime el apartado 2 por el art. 5.1 del Real Decreto 813/2026, de 7 de octubre. Ref. BOE-A-2026-20915",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Identificación formal.",
+          "nota": "Se modifica el apartado 1 por el art. 5.2 del Real Decreto 813/2026, de 7 de octubre. Ref. BOE-A-2026-20915",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Identificación formal en el ámbito del seguro.",
+          "nota": "Ref. BOE-A-2014-4742 (vigencia 2014-05-06)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Documentos fehacientes a efectos de identificación formal.",
+          "nota": "Redacción anterior:",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Obligaciones de identificación de las entidades gestoras de instituciones de inversión colectiva.",
+          "nota": "Ref. BOE-A-2014-4742 (vigencia 2014-05-06)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Titular real.",
+          "nota": "Ref. BOE-A-2014-4742 (vigencia 2014-05-06)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Identificación del titular real.",
+          "nota": "Téngase en cuenta que este apartado 6, modificado por la disposición final 1 del Real Decreto 609/2023, de 11 de julio. Ref. BOE-A-2023-16159#df, entra en vigor el 19 de septiembre de 2023, según determina su disposición final 5.",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Propósito e índole de la relación de negocios.",
+          "nota": "Ref. BOE-A-2014-4742 (vigencia 2014-05-06)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Seguimiento continuo de la relación de negocios.",
+          "nota": "Ref. BOE-A-2014-4742 (vigencia 2014-05-06)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Diligencia debida y prohibición de revelación.",
+          "nota": "Se modifica por el art. 5.4 del Real Decreto 813/2026, de 7 de octubre. Ref. BOE-A-2026-20915",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Aplicación por terceros de las medidas de diligencia debida.",
+          "nota": "Ref. BOE-A-2014-4742 (vigencia 2014-05-06)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Acuerdos relativos al acceso a la información de identificación de las personas con responsabilidad pública.",
+          "nota": "Ref. BOE-A-2014-4742 (vigencia 2014-05-06)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Clientes susceptibles de aplicación de medidas simplificadas de diligencia debida.",
+          "nota": "Ref. BOE-A-2014-4742 (vigencia 2014-05-06)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Productos u operaciones susceptibles de aplicación de medidas simplificadas de diligencia debida.",
+          "nota": "Ref. BOE-A-2014-4742 (vigencia 2014-05-06)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Medidas simplificadas de diligencia debida.",
+          "nota": "Ref. BOE-A-2014-4742 (vigencia 2014-05-06)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Compraventa minorista.",
+          "nota": "Ref. BOE-A-2014-4742 (vigencia 2014-05-06)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Supuestos de aplicación de medidas reforzadas de diligencia debida.",
+          "nota": "Ref. BOE-A-2014-4742 (vigencia 2014-05-06)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Medidas reforzadas de diligencia debida.",
+          "nota": "Se añaden dos párrafos al final del apartado 1 por la disposición final 3 del Real Decreto-ley 7/2021, de 27 de abril. Ref. BOE-A-2021-6872#df-3",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Requisitos en las relaciones de negocio y operaciones no presenciales.",
+          "nota": "Se modifica por el art. 5.5 del Real Decreto 813/2026, de 7 de octubre. Ref. BOE-A-2026-20915",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Países, territorios o jurisdicciones de riesgo.",
+          "nota": "Ref. BOE-A-2014-4742 (vigencia 2014-05-06)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Alertas.",
+          "nota": "Ref. BOE-A-2014-4742 (vigencia 2014-05-06)",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Operaciones susceptibles de estar relacionadas con el blanqueo de capitales o la financiación del terrorismo.",
+          "nota": "Ref. BOE-A-2014-4742 (vigencia 2014-05-06)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false
+    },
+    "BOE-A-2024-3796": {
+      "idBoe": "BOE-A-2024-3796",
+      "titulo": "Real Decreto 210/2024, de 27 de febrero, por el que se establece la estructura orgánica básica del Ministerio para la Transformación Digital y de la Función Pública.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20240227",
+      "fechaPublicacion": "20240228",
+      "fechaActualizacionBoe": "20261022T101942Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20240228",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2024/02/27/210",
+      "indiceScript": "leyes/BOE-A-2024-3796/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 14,
+      "totalBloques": 1,
+      "articulosConHistorial": 12,
+      "modificadosUltimaPasada": 14,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Organización general del departamento.",
+          "nota": "Se modifica el apartado 3.c) por la disposición final 3.1 del Real Decreto 1118/2024, de 5 de noviembre. Ref. BOE-A-2024-22929#df-3",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Secretaría de Estado de Digitalización e Inteligencia Artificial.",
+          "nota": "Se modifica por el art. 1.2 del Real Decreto 1185/2024, de 28 de noviembre. Ref. BOE-A-2024-24853",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Dirección General de Ordenación de los Servicios de Digitalización y de Comunicación Audiovisual.",
+          "nota": "Se modifica por el art. 1.3 del Real Decreto 1185/2024, de 28 de noviembre. Ref. BOE-A-2024-24853",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Dirección General de Inteligencia Artificial.",
+          "nota": "Se modifica por el art. 1.4 del Real Decreto 1185/2024, de 28 de noviembre. Ref. BOE-A-2024-24853",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Dirección General del Dato.",
+          "nota": "Se modifica por el art. 1.5 del Real Decreto 1185/2024, de 28 de noviembre. Ref. BOE-A-2024-24853",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Secretaría de Estado de Telecomunicaciones e Infraestructuras Digitales.",
+          "nota": "Se modifica por el art. 1.6 del Real Decreto 1185/2024, de 28 de noviembre. Ref. BOE-A-2024-24853",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Secretaría General de Telecomunicaciones, Infraestructuras Digitales y Seguridad Digital.",
+          "nota": "Se modifica por el art. 1.7 del Real Decreto 1185/2024, de 28 de noviembre. Ref. BOE-A-2024-24853",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Secretaría de Estado de Función Pública.",
+          "nota": "Se modifican los apartados 6 y 8 por la disposición final 3.4 y 5 del Real Decreto 1118/2024, de 5 de noviembre. Ref. BOE-A-2024-22929#df-3",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Secretaría General de Administración Digital.",
+          "nota": "Se suprime por la disposición final 3.6 del Real Decreto 1118/2024, de 5 de noviembre. Ref. BOE-A-2024-22929#df-3",
+          "derogado": true
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Dirección General de la Función Pública.",
+          "nota": "Se modifica el apartado 1.a).11º por la disposición final 3.7 del Real Decreto 1118/2024, de 5 de noviembre. Ref. BOE-A-2024-22929#df-3",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Dirección General de Gobernanza Pública.",
+          "nota": "Se modifica la letra b) del apartado 2 por el art. 1.8 del Real Decreto 1185/2024, de 28 de noviembre. Ref. BOE-A-2024-24853",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Oficina de Conflictos de Intereses.",
+          "nota": "Ref. BOE-A-2024-3796 (vigencia 2024-02-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Subsecretaría para la Transformación Digital y de la Función Pública.",
+          "nota": "Se modifican los apartados 3 y 6 por la disposición final 1 a 3 del Real Decreto 466/2026, de 10 de junio. Ref. BOE-A-2026-12711#df",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Secretaría General Técnica.",
+          "nota": "Ref. BOE-A-2024-3796 (vigencia 2024-02-28)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false
+    },
+    "BOE-A-2021-18142": {
+      "idBoe": "BOE-A-2021-18142",
+      "titulo": "Real Decreto 901/2021, de 19 de octubre, por el que se establece el título de Técnico Deportivo Superior en Balonmano y se fijan su currículo básico y los requisitos de acceso.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20211019",
+      "fechaPublicacion": "20211106",
+      "fechaActualizacionBoe": "20261022T095510Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20211107",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2021/10/19/901",
+      "indiceScript": "leyes/BOE-A-2021-18142/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 20,
+      "totalBloques": 7,
+      "articulosConHistorial": 1,
+      "modificadosUltimaPasada": 20,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2021-18142 (vigencia 2021-11-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Identificación del título de Técnico Deportivo Superior en Balonmano.",
+          "nota": "Ref. BOE-A-2021-18142 (vigencia 2021-11-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Organización de las enseñanzas conducentes a los títulos de Técnico Deportivo Superior en Balonmano.",
+          "nota": "Ref. BOE-A-2021-18142 (vigencia 2021-11-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Especializaciones del título de Técnico Deportivo Superior en Balonmano.",
+          "nota": "Se modifica la letra a) del apartado 1 por el art. 10.1 del Real Decreto 535/2026, de 30 de junio. Ref. BOE-A-2026-14333",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Perfil profesional del ciclo de grado superior en balonmano.",
+          "nota": "Ref. BOE-A-2021-18142 (vigencia 2021-11-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Competencia general del ciclo de grado superior en balonmano.",
+          "nota": "Ref. BOE-A-2021-18142 (vigencia 2021-11-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Competencias profesionales, personales y sociales del ciclo de grado superior en balonmano.",
+          "nota": "Ref. BOE-A-2021-18142 (vigencia 2021-11-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Entorno profesional, laboral y deportivo del ciclo de grado superior en balonmano.",
+          "nota": "Ref. BOE-A-2021-18142 (vigencia 2021-11-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Estructura del ciclo de grado superior en balonmano.",
+          "nota": "Ref. BOE-A-2021-18142 (vigencia 2021-11-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Ratio profesor/alumno.",
+          "nota": "Ref. BOE-A-2021-18142 (vigencia 2021-11-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Módulo de formación práctica.",
+          "nota": "Ref. BOE-A-2021-18142 (vigencia 2021-11-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Determinación del currículo.",
+          "nota": "Ref. BOE-A-2021-18142 (vigencia 2021-11-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Espacios y equipamientos deportivos.",
+          "nota": "Ref. BOE-A-2021-18142 (vigencia 2021-11-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Requisitos generales de acceso al ciclo de grado superior en balonmano.",
+          "nota": "Ref. BOE-A-2021-18142 (vigencia 2021-11-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Requisitos de acceso al ciclo de grado superior en balonmano para personas sin título de bachiller.",
+          "nota": "Ref. BOE-A-2021-18142 (vigencia 2021-11-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Requisitos de titulación del profesorado en centros públicos de la Administración educativa.",
+          "nota": "Ref. BOE-A-2021-18142 (vigencia 2021-11-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Requisitos de titulación del profesorado en centros privados y de titularidad pública de administraciones distintas a la educativa.",
+          "nota": "Ref. BOE-A-2021-18142 (vigencia 2021-11-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Acceso a otros estudios.",
+          "nota": "Ref. BOE-A-2021-18142 (vigencia 2021-11-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Convalidación de estas enseñanzas.",
+          "nota": "Ref. BOE-A-2021-18142 (vigencia 2021-11-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Exención del módulo de formación práctica.",
+          "nota": "Ref. BOE-A-2021-18142 (vigencia 2021-11-07)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false
+    },
+    "BOE-A-2020-343": {
+      "idBoe": "BOE-A-2020-343",
+      "titulo": "Real Decreto 701/2019, de 29 de noviembre, por el que se establecen los títulos de Técnico Deportivo Superior en Alta Montaña y Técnico Deportivo Superior en Escalada y se fijan sus currículos básicos y los requisitos de acceso.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20191129",
+      "fechaPublicacion": "20200110",
+      "fechaActualizacionBoe": "20261022T095155Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20200111",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2019/11/29/701",
+      "indiceScript": "leyes/BOE-A-2020-343/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 29,
+      "totalBloques": 7,
+      "articulosConHistorial": 1,
+      "modificadosUltimaPasada": 29,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2020-343 (vigencia 2020-01-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Identificación de los títulos de Técnico Deportivo Superior en Alta Montaña y Técnico Deportivo Superior en Escalada.",
+          "nota": "Ref. BOE-A-2020-343 (vigencia 2020-01-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Organización de las enseñanzas conducentes a los títulos de Técnico Deportivo Superior en Alta Montaña y Técnico Deportivo Superior en Escalada.",
+          "nota": "Ref. BOE-A-2020-343 (vigencia 2020-01-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Especializaciones de los títulos de Técnico Deportivo Superior en Alta Montaña y Técnico Deportivo Superior en Escalada.",
+          "nota": "Se modifica por el art. 9.1 y 2 del Real Decreto 535/2026, de 30 de junio. Ref. BOE-A-2026-14333",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Perfil profesional de los ciclos de grado superior en alta montaña y escalada.",
+          "nota": "Ref. BOE-A-2020-343 (vigencia 2020-01-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Competencia general del ciclo de grado superior en alta montaña.",
+          "nota": "Ref. BOE-A-2020-343 (vigencia 2020-01-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Competencias profesionales, personales y sociales del ciclo de grado superior en alta montaña.",
+          "nota": "Ref. BOE-A-2020-343 (vigencia 2020-01-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Entorno profesional, laboral y deportivo del ciclo de grado superior en alta montaña.",
+          "nota": "Ref. BOE-A-2020-343 (vigencia 2020-01-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Competencia general del ciclo de grado superior en escalada.",
+          "nota": "Ref. BOE-A-2020-343 (vigencia 2020-01-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Competencias profesionales, personales y sociales del ciclo de grado superior en escalada.",
+          "nota": "Ref. BOE-A-2020-343 (vigencia 2020-01-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Entorno profesional, laboral y deportivo del ciclo de grado superior en escalada.",
+          "nota": "Ref. BOE-A-2020-343 (vigencia 2020-01-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Estructura de los ciclos de grado superior en alta montaña y grado superior en escalada.",
+          "nota": "Ref. BOE-A-2020-343 (vigencia 2020-01-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Ratio profesor/alumno.",
+          "nota": "Ref. BOE-A-2020-343 (vigencia 2020-01-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Módulo de formación práctica.",
+          "nota": "Ref. BOE-A-2020-343 (vigencia 2020-01-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Determinación del currículo.",
+          "nota": "Ref. BOE-A-2020-343 (vigencia 2020-01-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Espacios y equipamientos deportivos.",
+          "nota": "Ref. BOE-A-2020-343 (vigencia 2020-01-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Requisitos generales de acceso a los ciclos de grado superior en alta montaña y grado superior en escalada.",
+          "nota": "Ref. BOE-A-2020-343 (vigencia 2020-01-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Requisitos de acceso a los ciclos de grado superior en alta montaña y grado superior en escalada para personas sin título de bachiller.",
+          "nota": "Ref. BOE-A-2020-343 (vigencia 2020-01-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Requisitos de acceso específicos al ciclo de grado superior en alta montaña.",
+          "nota": "Ref. BOE-A-2020-343 (vigencia 2020-01-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Efectos y vigencia de la prueba de carácter específico.",
+          "nota": "Ref. BOE-A-2020-343 (vigencia 2020-01-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Exención de la superación de la prueba de carácter específico.",
+          "nota": "Ref. BOE-A-2020-343 (vigencia 2020-01-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Requisitos de acceso de personas que acrediten discapacidades.",
+          "nota": "Ref. BOE-A-2020-343 (vigencia 2020-01-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Composición y perfil del tribunal de la prueba de carácter específico:.",
+          "nota": "Ref. BOE-A-2020-343 (vigencia 2020-01-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Funciones del tribunal evaluador de la prueba de carácter específico.",
+          "nota": "Ref. BOE-A-2020-343 (vigencia 2020-01-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-25",
+          "titulo": "Artículo 25. Requisitos de titulación del profesorado en centros públicos de la administración educativa.",
+          "nota": "Ref. BOE-A-2020-343 (vigencia 2020-01-11)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false
+    },
+    "BOE-A-2012-7707": {
+      "idBoe": "BOE-A-2012-7707",
+      "titulo": "Real Decreto 912/2012, de 8 de junio, por el que se establece el título de Técnico Deportivo Superior en Esgrima y se fijan sus enseñanzas mínimas y los requisitos de acceso.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20120608",
+      "fechaPublicacion": "20120609",
+      "fechaActualizacionBoe": "20261022T094440Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20120610",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2012/06/08/912",
+      "indiceScript": "leyes/BOE-A-2012-7707/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 21,
+      "totalBloques": 7,
+      "articulosConHistorial": 3,
+      "modificadosUltimaPasada": 21,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2012-7707 (vigencia 2012-06-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Identificación del título de Técnico Deportivo Superior en Esgrima.",
+          "nota": "Ref. BOE-A-2012-7707 (vigencia 2012-06-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Organización de las enseñanzas conducentes al título de Técnico Deportivo Superior en Esgrima.",
+          "nota": "Ref. BOE-A-2012-7707 (vigencia 2012-06-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Especializaciones del título de Técnico Deportivo Superior en Esgrima.",
+          "nota": "Se modifica la letra a) del apartado 1 por el art. 5.1 del Real Decreto 535/2026, de 30 de junio. Ref. BOE-A-2026-14333",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Perfil profesional del ciclo de grado superior en Esgrima.",
+          "nota": "Ref. BOE-A-2012-7707 (vigencia 2012-06-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Competencia general del ciclo de grado superior en Esgrima.",
+          "nota": "Ref. BOE-A-2012-7707 (vigencia 2012-06-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Competencias profesionales, personales y sociales del ciclo de grado superior en Esgrima.",
+          "nota": "Ref. BOE-A-2012-7707 (vigencia 2012-06-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Entorno profesional, laboral y deportivo del ciclo de grado superior en Esgrima.",
+          "nota": "Ref. BOE-A-2012-7707 (vigencia 2012-06-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Estructura de ciclo de grado superior de Esgrima.",
+          "nota": "Se modifica el apartado 3 por el art. 5.1 del Real Decreto 94/2014, de 14 de febrero. Ref. BOE-A-2014-2357",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Ratio profesor/alumno.",
+          "nota": "Ref. BOE-A-2012-7707 (vigencia 2012-06-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Módulo de formación práctica.",
+          "nota": "Ref. BOE-A-2012-7707 (vigencia 2012-06-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Determinación del currículo.",
+          "nota": "Ref. BOE-A-2012-7707 (vigencia 2012-06-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Espacios y equipamientos deportivos.",
+          "nota": "Ref. BOE-A-2012-7707 (vigencia 2012-06-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Requisitos generales de acceso al ciclo de grado superior en Esgrima.",
+          "nota": "Ref. BOE-A-2012-7707 (vigencia 2012-06-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Requisitos de acceso al ciclo de grado superior en Esgrima para personas sin el título de Bachiller.",
+          "nota": "Ref. BOE-A-2012-7707 (vigencia 2012-06-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Requisitos de titulación del profesorado en centros públicos de la Administración educativa.",
+          "nota": "Ref. BOE-A-2012-7707 (vigencia 2012-06-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Requisitos de titulación del profesorado en centros privados y de titularidad pública de Administraciones distintas a la educativa.",
+          "nota": "Ref. BOE-A-2012-7707 (vigencia 2012-06-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Acceso a otros estudios.",
+          "nota": "Se modifica el apartado 3 por el art. 5.2 del Real Decreto 94/2014, de 14 de febrero. Ref. BOE-A-2014-2357",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Convalidación de estas enseñanzas.",
+          "nota": "Ref. BOE-A-2012-7707 (vigencia 2012-06-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Exención del módulo de formación práctica.",
+          "nota": "Ref. BOE-A-2012-7707 (vigencia 2012-06-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Correspondencia formativa de los módulos de enseñanza deportiva con la experiencia docente.",
+          "nota": "Ref. BOE-A-2012-7707 (vigencia 2012-06-10)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false
+    },
+    "BOE-A-2011-10780": {
+      "idBoe": "BOE-A-2011-10780",
+      "titulo": "Real Decreto 705/2011, de 20 de mayo, por el que se establece el título de Técnico Deportivo Superior en Judo y Defensa Personal y se fijan sus enseñanzas mínimas y los requisitos de acceso.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20110520",
+      "fechaPublicacion": "20110621",
+      "fechaActualizacionBoe": "20261022T094137Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20110622",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2011/05/20/705",
+      "indiceScript": "leyes/BOE-A-2011-10780/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 24,
+      "totalBloques": 7,
+      "articulosConHistorial": 5,
+      "modificadosUltimaPasada": 24,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2011-10780 (vigencia 2011-06-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Identificación del título de Técnico Deportivo Superior en Judo y Defensa Personal.",
+          "nota": "Se modifica la letra c) por la disposición final 1.1 del Real Decreto 1145/2012, de 27 de julio. Ref. BOE-A-2012-11210",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Organización de las enseñanzas conducentes al título de Técnico Deportivo Superior en Judo y Defensa Personal.",
+          "nota": "Se modifica por la disposición final 1.2 del Real Decreto 1145/2012, de 27 de julio. Ref. BOE-A-2012-11210",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Especializaciones del título de Técnico Deportivo Superior en Judo y Defensa Personal.",
+          "nota": "Se añade la letra i) al apartado 1 por el art. 3.1 del Real Decreto 535/2026, de 30 de junio. Ref. BOE-A-2026-14333",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Perfil profesional del ciclo de grado superior en judo y defensa personal.",
+          "nota": "Ref. BOE-A-2011-10780 (vigencia 2011-06-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Competencia general del ciclo de grado superior en judo y defensa personal.",
+          "nota": "Ref. BOE-A-2011-10780 (vigencia 2011-06-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Competencias profesionales, personales y sociales del ciclo de grado superior en judo y defensa personal.",
+          "nota": "Ref. BOE-A-2011-10780 (vigencia 2011-06-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Entorno profesional, laboral y deportivo del ciclo de grado superior en judo y defensa personal.",
+          "nota": "Ref. BOE-A-2011-10780 (vigencia 2011-06-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Estructura de ciclo de grado superior en judo y defensa personal.",
+          "nota": "Se modifica el apartado 3 por el art. 3.1 del Real Decreto 94/2014, de 14 de febrero. Ref. BOE-A-2014-2357",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Ratio profesor/alumno.",
+          "nota": "Ref. BOE-A-2011-10780 (vigencia 2011-06-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Módulo de formación práctica.",
+          "nota": "Ref. BOE-A-2011-10780 (vigencia 2011-06-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Determinación del currículo.",
+          "nota": "Ref. BOE-A-2011-10780 (vigencia 2011-06-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Espacios y equipamientos deportivos.",
+          "nota": "Ref. BOE-A-2011-10780 (vigencia 2011-06-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Requisitos generales de acceso al ciclo de grado superior en judo y defensa personal.",
+          "nota": "Ref. BOE-A-2011-10780 (vigencia 2011-06-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Requisitos de acceso al ciclo de grado superior en judo y defensa personal para personas sin el título de Bachiller.",
+          "nota": "Ref. BOE-A-2011-10780 (vigencia 2011-06-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Requisitos de acceso específicos al ciclo de grado superior en judo y defensa personal.",
+          "nota": "Ref. BOE-A-2011-10780 (vigencia 2011-06-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Exención de los méritos deportivos a los deportistas de alto nivel o alto rendimiento.",
+          "nota": "Ref. BOE-A-2011-10780 (vigencia 2011-06-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Requisitos de acceso de personas que acrediten discapacidades.",
+          "nota": "Ref. BOE-A-2011-10780 (vigencia 2011-06-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Los requisitos de titulación del profesorado en centros públicos.",
+          "nota": "Ref. BOE-A-2011-10780 (vigencia 2011-06-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Los requisitos de titulación del profesorado en centros privados y de titularidad pública de Administraciones distintas de la educativa.",
+          "nota": "Ref. BOE-A-2011-10780 (vigencia 2011-06-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Acceso a otros estudios.",
+          "nota": "Se modifica el apartado 3 por el art. 3.2 del Real Decreto 94/2014, de 14 de febrero. Ref. BOE-A-2014-2357",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Convalidación de estas enseñanzas.",
+          "nota": "Ref. BOE-A-2011-10780 (vigencia 2011-06-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Exención del módulo de formación práctica.",
+          "nota": "Ref. BOE-A-2011-10780 (vigencia 2011-06-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Correspondencia formativa de los módulos de enseñanza deportiva con la experiencia docente.",
+          "nota": "Ref. BOE-A-2011-10780 (vigencia 2011-06-22)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false
+    },
+    "BOE-A-2010-13565": {
+      "idBoe": "BOE-A-2010-13565",
+      "titulo": "Real Decreto 936/2010, de 23 de julio, por el que se establecen los títulos de Técnico Deportivo Superior en vela con aparejo fijo y Técnico Deportivo Superior en vela con aparejo libre, y se fijan sus enseñanzas mínimas y los requisitos de acceso.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20100723",
+      "fechaPublicacion": "20100831",
+      "fechaActualizacionBoe": "20261022T093521Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20100901",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2010/07/23/936",
+      "indiceScript": "leyes/BOE-A-2010-13565/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 26,
+      "totalBloques": 7,
+      "articulosConHistorial": 3,
+      "modificadosUltimaPasada": 26,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Redactado el apartado 1 conforme a la corrección de errores publicada en BOE núm. 245, de 9 de octubre de 2010. Ref. BOE-A-2010-15436",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Identificación de los títulos de Técnico Deportivo Superior en Vela con aparejo fijo y Técnico Deportivo Superior en Vela con aparejo libre.",
+          "nota": "Redactado el título conforme a la corrección de errores publicada en BOE núm. 245, de 9 de octubre de 2010. Ref. BOE-A-2010-15436",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Organización de las enseñanzas conducentes a los títulos de Técnico Deportivo Superior en Vela con aparejo fijo y Técnico Deportivo Superior en Vela con aparejo libre.",
+          "nota": "Redactado el título conforme a la corrección de errores publicada en BOE núm. 245, de 9 de octubre de 2010. Ref. BOE-A-2010-15436",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Especializaciones de los títulos Técnico Deportivo Superior en Vela con aparejo fijo y Técnico Deportivo Superior en Vela con aparejo libre.",
+          "nota": "Se modifica la letra a) del apartado 1 y la letra b) del apartado 2 por el art. 2.1 y 2 del Real Decreto 535/2026, de 30 de junio. Ref. BOE-A-2026-14333",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Perfil profesional de los ciclos de grado superior en vela con aparejo fijo y vela con aparejo libre.",
+          "nota": "Ref. BOE-A-2010-13565 (vigencia 2010-09-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Competencia general del ciclo de grado superior en vela con aparejo fijo.",
+          "nota": "Ref. BOE-A-2010-13565 (vigencia 2010-09-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Competencias profesionales, personales y sociales del ciclo de grado superior en vela con aparejo fijo.",
+          "nota": "Ref. BOE-A-2010-13565 (vigencia 2010-09-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Entorno profesional, laboral y deportivo del ciclo de grado superior en vela con aparejo fijo.",
+          "nota": "Ref. BOE-A-2010-13565 (vigencia 2010-09-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Competencia general del ciclo de grado superior en vela con aparejo libre.",
+          "nota": "Ref. BOE-A-2010-13565 (vigencia 2010-09-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Competencias profesionales, personales y sociales del ciclo de grado superior en vela con aparejo libre.",
+          "nota": "Ref. BOE-A-2010-13565 (vigencia 2010-09-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Entorno profesional, laboral y deportivo del ciclo de grado superior en vela con aparejo libre.",
+          "nota": "Ref. BOE-A-2010-13565 (vigencia 2010-09-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Estructura de los ciclos de grado superior en vela con aparejo fijo y grado superior en vela con aparejo libre.",
+          "nota": "Se modifica el apartado 5 por el art. 2.1 del Real Decreto 94/2014, de 14 de febrero. Ref. BOE-A-2014-2357",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Ratio profesor/alumno.",
+          "nota": "Ref. BOE-A-2010-13565 (vigencia 2010-09-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Módulo de formación práctica.",
+          "nota": "Ref. BOE-A-2010-13565 (vigencia 2010-09-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Determinación del currículo.",
+          "nota": "Ref. BOE-A-2010-13565 (vigencia 2010-09-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Espacios y equipamientos deportivos.",
+          "nota": "Ref. BOE-A-2010-13565 (vigencia 2010-09-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Requisitos generales de acceso a los ciclos de grado superior en vela con aparejo fijo y grado superior en vela con aparejo libre.",
+          "nota": "Ref. BOE-A-2010-13565 (vigencia 2010-09-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Requisitos de acceso a los ciclos de grado superior en vela con aparejo fijo y grado superior en vela con aparejo libre para personas sin el título de Bachiller.",
+          "nota": "Ref. BOE-A-2010-13565 (vigencia 2010-09-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Requisitos de acceso de personas que acrediten discapacidades.",
+          "nota": "Ref. BOE-A-2010-13565 (vigencia 2010-09-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Los requisitos de titulación del profesorado en centros públicos.",
+          "nota": "Ref. BOE-A-2010-13565 (vigencia 2010-09-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Los requisitos de titulación del profesorado en centros privados y públicos no dependientes de la Administración educativa.",
+          "nota": "Ref. BOE-A-2010-13565 (vigencia 2010-09-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Acceso a otros estudios.",
+          "nota": "Se modifica el apartado 3 por el art. 2.2 del Real Decreto 94/2014, de 14 de febrero. Ref. BOE-A-2014-2357",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Convalidación de estas enseñanzas.",
+          "nota": "Ref. BOE-A-2010-13565 (vigencia 2010-09-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Exención del módulo de formación práctica.",
+          "nota": "Ref. BOE-A-2010-13565 (vigencia 2010-09-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-25",
+          "titulo": "Artículo 25. Correspondencia formativa de los módulos de enseñanza deportiva con la experiencia docente.",
+          "nota": "Ref. BOE-A-2010-13565 (vigencia 2010-09-01)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false
+    },
+    "BOE-A-2022-6047": {
+      "idBoe": "BOE-A-2022-6047",
+      "titulo": "Real Decreto 269/2022, de 12 de abril, por el que se regulan los títulos profesionales y de competencia de la Marina Mercante.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20220412",
+      "fechaPublicacion": "20220413",
+      "fechaActualizacionBoe": "20261022T084441Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20220513",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2022/04/12/269",
+      "indiceScript": "leyes/BOE-A-2022-6047/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 104,
+      "totalBloques": 9,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 104,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2022-6047 (vigencia 2022-05-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Ámbito de aplicación.",
+          "nota": "Ref. BOE-A-2022-6047 (vigencia 2022-05-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Definiciones relativas a los instrumentos internacionales aplicables.",
+          "nota": "Ref. BOE-A-2022-6047 (vigencia 2022-05-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Definiciones relativas a las personas y a los cargos a bordo.",
+          "nota": "Ref. BOE-A-2022-6047 (vigencia 2022-05-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Definiciones relativas a los buques.",
+          "nota": "Ref. BOE-A-2022-6047 (vigencia 2022-05-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Definiciones relativas a los documentos y a su expedición.",
+          "nota": "Ref. BOE-A-2022-6047 (vigencia 2022-05-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Clasificación por departamentos.",
+          "nota": "Ref. BOE-A-2022-6047 (vigencia 2022-05-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Títulos profesionales y tarjetas profesionales de la Marina Mercante por departamentos.",
+          "nota": "Ref. BOE-A-2022-6047 (vigencia 2022-05-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Normas comunes sobre obtención de títulos profesionales y tarjetas profesionales de la Marina Mercante.",
+          "nota": "Ref. BOE-A-2022-6047 (vigencia 2022-05-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Normas comunes sobre atribuciones conferidas por los títulos profesionales y las tarjetas profesionales de la Marina Mercante.",
+          "nota": "Ref. BOE-A-2022-6047 (vigencia 2022-05-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Requisitos generales para el departamento de puente y cubierta.",
+          "nota": "Ref. BOE-A-2022-6047 (vigencia 2022-05-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Capitán de la Marina Mercante.",
+          "nota": "Ref. BOE-A-2022-6047 (vigencia 2022-05-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Piloto de Primera Clase de la Marina Mercante.",
+          "nota": "Ref. BOE-A-2022-6047 (vigencia 2022-05-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Piloto de Segunda Clase de la Marina Mercante.",
+          "nota": "Ref. BOE-A-2022-6047 (vigencia 2022-05-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Patrón de Altura de la Marina Mercante.",
+          "nota": "Ref. BOE-A-2022-6047 (vigencia 2022-05-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Patrón de Litoral de la Marina Mercante.",
+          "nota": "Ref. BOE-A-2022-6047 (vigencia 2022-05-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Requisitos generales para el departamento de máquinas.",
+          "nota": "Ref. BOE-A-2022-6047 (vigencia 2022-05-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Jefe de Máquinas de la Marina Mercante.",
+          "nota": "Ref. BOE-A-2022-6047 (vigencia 2022-05-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Oficial de Máquinas de Primera Clase de la Marina Mercante.",
+          "nota": "Ref. BOE-A-2022-6047 (vigencia 2022-05-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Oficial de Máquinas de Segunda Clase de la Marina Mercante.",
+          "nota": "Ref. BOE-A-2022-6047 (vigencia 2022-05-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Oficial Electrotécnico de la Marina Mercante.",
+          "nota": "Ref. BOE-A-2022-6047 (vigencia 2022-05-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Mecánico Mayor Naval de la Marina Mercante.",
+          "nota": "Ref. BOE-A-2022-6047 (vigencia 2022-05-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Mecánico Naval de la Marina Mercante.",
+          "nota": "Ref. BOE-A-2022-6047 (vigencia 2022-05-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Requisitos generales para el departamento de radioelectrónica y radiocomunicaciones.",
+          "nota": "Ref. BOE-A-2022-6047 (vigencia 2022-05-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-25",
+          "titulo": "Artículo 25. Oficial Radioelectrónico de Primera Clase de la Marina Mercante.",
+          "nota": "Ref. BOE-A-2022-6047 (vigencia 2022-05-13)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false
+    },
+    "BOE-A-2023-14427": {
+      "idBoe": "BOE-A-2023-14427",
+      "titulo": "Real Decreto 427/2023, de 6 de junio, por el que se establece el título de Técnico Deportivo en Atletismo y se fijan su currículo básico y los requisitos de acceso.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20230606",
+      "fechaPublicacion": "20230617",
+      "fechaActualizacionBoe": "20261022T083236Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20230618",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2023/06/06/427",
+      "indiceScript": "leyes/BOE-A-2023-14427/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 30,
+      "totalBloques": 7,
+      "articulosConHistorial": 2,
+      "modificadosUltimaPasada": 30,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2023-14427 (vigencia 2023-06-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Identificación del título de Técnico Deportivo en Atletismo.",
+          "nota": "Ref. BOE-A-2023-14427 (vigencia 2023-06-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Organización de las enseñanzas conducentes al título de Técnico Deportivo en Atletismo.",
+          "nota": "Ref. BOE-A-2023-14427 (vigencia 2023-06-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Especializaciones del título de Técnico Deportivo en Atletismo.",
+          "nota": "Se modifica la letra b) del apartado 1 por el art. 12.1 del Real Decreto 534/2026, de 30 de junio. Ref. BOE-A-2026-14332",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Perfil profesional de los ciclos de Grado Medio en Atletismo.",
+          "nota": "Ref. BOE-A-2023-14427 (vigencia 2023-06-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Competencia general del ciclo inicial de Grado Medio en Atletismo.",
+          "nota": "Ref. BOE-A-2023-14427 (vigencia 2023-06-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Competencias profesionales, personales y sociales del ciclo inicial de Grado Medio en Atletismo.",
+          "nota": "Ref. BOE-A-2023-14427 (vigencia 2023-06-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Relación de cualificaciones y unidades de competencia del Catálogo Nacional de Cualificaciones Profesionales en el ciclo inicial de Grado Medio en Atletismo.",
+          "nota": "Ref. BOE-A-2023-14427 (vigencia 2023-06-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Entorno profesional, laboral y deportivo del ciclo inicial de Grado Medio en Atletismo.",
+          "nota": "Ref. BOE-A-2023-14427 (vigencia 2023-06-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Competencia general del ciclo final de Grado Medio en Atletismo.",
+          "nota": "Ref. BOE-A-2023-14427 (vigencia 2023-06-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Competencias profesionales, personales y sociales propias del sistema deportivo del ciclo final de Grado Medio en Atletismo.",
+          "nota": "Ref. BOE-A-2023-14427 (vigencia 2023-06-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Entorno profesional, laboral y deportivo del ciclo final de Grado Medio en Atletismo.",
+          "nota": "Ref. BOE-A-2023-14427 (vigencia 2023-06-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Estructura de los ciclos inicial y final de Grado Medio en Atletismo.",
+          "nota": "Se modifica la letra a) de los apartados 2 y 3 por el art. 12.2 y 3 del Real Decreto 534/2026, de 30 de junio. Ref. BOE-A-2026-14332",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Ratio profesorado/alumnado.",
+          "nota": "Ref. BOE-A-2023-14427 (vigencia 2023-06-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Módulo de formación práctica.",
+          "nota": "Ref. BOE-A-2023-14427 (vigencia 2023-06-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Determinación del currículo.",
+          "nota": "Ref. BOE-A-2023-14427 (vigencia 2023-06-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Espacios y equipamientos deportivos.",
+          "nota": "Ref. BOE-A-2023-14427 (vigencia 2023-06-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Requisitos generales de acceso a los ciclos inicial y final de Grado Medio en Atletismo.",
+          "nota": "Ref. BOE-A-2023-14427 (vigencia 2023-06-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Requisitos de acceso al ciclo inicial de Grado Medio en Atletismo para personas sin el título de Graduado en Educación Secundaria Obligatoria.",
+          "nota": "Ref. BOE-A-2023-14427 (vigencia 2023-06-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Requisitos de acceso específicos al ciclo inicial de Grado Medio en Atletismo.",
+          "nota": "Ref. BOE-A-2023-14427 (vigencia 2023-06-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Efectos y vigencia de la prueba de acceso de carácter específico.",
+          "nota": "Ref. BOE-A-2023-14427 (vigencia 2023-06-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Exención de la superación de la prueba de carácter específico a los y las deportistas de alto nivel y alto rendimiento.",
+          "nota": "Ref. BOE-A-2023-14427 (vigencia 2023-06-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Requisitos de acceso de las personas con discapacidad.",
+          "nota": "Ref. BOE-A-2023-14427 (vigencia 2023-06-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Composición y perfil del tribunal de la prueba de carácter específico:.",
+          "nota": "Ref. BOE-A-2023-14427 (vigencia 2023-06-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-25",
+          "titulo": "Artículo 25. Funciones del tribunal evaluador de la prueba de carácter específico.",
+          "nota": "Ref. BOE-A-2023-14427 (vigencia 2023-06-18)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false
+    },
+    "BOE-A-2015-12738": {
+      "idBoe": "BOE-A-2015-12738",
+      "titulo": "Real Decreto 980/2015, de 30 de octubre, por el que se establece el título de Técnico Deportivo en Baloncesto y se fijan su currículo básico y los requisitos de acceso, y se modifica el Real Decreto 669/2013, de 6 de septiembre, por el que se establece el título de Técnico Deportivo en Atletismo y se fijan sus enseñanzas mínimas y los requisitos de acceso.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20151030",
+      "fechaPublicacion": "20151125",
+      "fechaActualizacionBoe": "20261022T082845Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20151126",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2015/10/30/980",
+      "indiceScript": "leyes/BOE-A-2015-12738/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 30,
+      "totalBloques": 7,
+      "articulosConHistorial": 2,
+      "modificadosUltimaPasada": 30,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2015-12738 (vigencia 2015-11-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Identificación del título de Técnico Deportivo en Baloncesto.",
+          "nota": "Ref. BOE-A-2015-12738 (vigencia 2015-11-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Organización de las enseñanzas conducentes al título de Técnico Deportivo en Baloncesto.",
+          "nota": "Ref. BOE-A-2015-12738 (vigencia 2015-11-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Especializaciones del título de Técnico Deportivo en Baloncesto.",
+          "nota": "Se modifica la letra b) del apartado 1 por el art. 8.1 del Real Decreto 534/2026, de 30 de junio. Ref. BOE-A-2026-14332",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Perfil profesional de los ciclos de grado medio en baloncesto.",
+          "nota": "Ref. BOE-A-2015-12738 (vigencia 2015-11-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Competencia general del ciclo inicial de grado medio en baloncesto.",
+          "nota": "Ref. BOE-A-2015-12738 (vigencia 2015-11-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Competencias profesionales, personales y sociales del ciclo inicial de grado medio en baloncesto.",
+          "nota": "Ref. BOE-A-2015-12738 (vigencia 2015-11-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Relación de cualificaciones y unidades de competencia del Catálogo Nacional de Cualificaciones Profesionales en el ciclo inicial de grado medio en baloncesto.",
+          "nota": "Ref. BOE-A-2015-12738 (vigencia 2015-11-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Entorno profesional, laboral y deportivo del ciclo inicial de grado medio en baloncesto.",
+          "nota": "Ref. BOE-A-2015-12738 (vigencia 2015-11-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Competencia general del ciclo final de grado medio en baloncesto.",
+          "nota": "Ref. BOE-A-2015-12738 (vigencia 2015-11-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Competencias profesionales, personales y sociales propias del sistema deportivo del ciclo final de grado medio en baloncesto.",
+          "nota": "Ref. BOE-A-2015-12738 (vigencia 2015-11-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Entorno profesional, laboral y deportivo del ciclo final de grado medio en baloncesto.",
+          "nota": "Ref. BOE-A-2015-12738 (vigencia 2015-11-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Estructura de los ciclos inicial y final de grado medio de baloncesto.",
+          "nota": "Se modifica la letra a) de los apartado 2 y 3 por el art. 8.2 y 3 del Real Decreto 534/2026, de 30 de junio. Ref. BOE-A-2026-14332",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Ratio profesor/alumno.",
+          "nota": "Ref. BOE-A-2015-12738 (vigencia 2015-11-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Módulo de formación práctica.",
+          "nota": "Ref. BOE-A-2015-12738 (vigencia 2015-11-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Determinación del currículo.",
+          "nota": "Ref. BOE-A-2015-12738 (vigencia 2015-11-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Espacios y equipamientos deportivos.",
+          "nota": "Ref. BOE-A-2015-12738 (vigencia 2015-11-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Requisitos generales de acceso a los ciclos inicial y final de grado medio en baloncesto.",
+          "nota": "Ref. BOE-A-2015-12738 (vigencia 2015-11-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Requisitos de acceso al ciclo inicial de grado medio en baloncesto para personas sin el título de Graduado en Educación Secundaria Obligatoria.",
+          "nota": "Ref. BOE-A-2015-12738 (vigencia 2015-11-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Requisito de acceso específico al ciclo inicial de grado medio en baloncesto.",
+          "nota": "Ref. BOE-A-2015-12738 (vigencia 2015-11-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Efectos y vigencia de la prueba de acceso carácter específico.",
+          "nota": "Ref. BOE-A-2015-12738 (vigencia 2015-11-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Exención de la superación de la prueba de carácter específico a los deportistas de alto nivel o y alto rendimiento.",
+          "nota": "Ref. BOE-A-2015-12738 (vigencia 2015-11-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Requisitos de acceso de personas que acrediten discapacidades.",
+          "nota": "Ref. BOE-A-2015-12738 (vigencia 2015-11-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Composición y perfil del tribunal de la prueba de carácter específico:.",
+          "nota": "Ref. BOE-A-2015-12738 (vigencia 2015-11-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-25",
+          "titulo": "Artículo 25. Funciones del tribunal evaluador de la prueba de carácter específico.",
+          "nota": "Ref. BOE-A-2015-12738 (vigencia 2015-11-26)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false
+    },
+    "BOE-A-2011-10781": {
+      "idBoe": "BOE-A-2011-10781",
+      "titulo": "Real Decreto 706/2011, de 20 de mayo, por el que se establece el título de Técnico Deportivo en Judo y Defensa Personal y se fijan sus enseñanzas mínimas y los requisitos de acceso.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20110520",
+      "fechaPublicacion": "20110621",
+      "fechaActualizacionBoe": "20261022T082320Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20110622",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2011/05/20/706",
+      "indiceScript": "leyes/BOE-A-2011-10781/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 28,
+      "totalBloques": 7,
+      "articulosConHistorial": 2,
+      "modificadosUltimaPasada": 28,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2011-10781 (vigencia 2011-06-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Identificación del título de Técnico Deportivo en Judo y Defensa Personal.",
+          "nota": "Ref. BOE-A-2011-10781 (vigencia 2011-06-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Organización de las enseñanzas conducentes al título de Técnico Deportivo en Judo y Defensa Personal.",
+          "nota": "Ref. BOE-A-2011-10781 (vigencia 2011-06-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Especializaciones del título de Técnico Deportivo en Judo y Defensa Personal.",
+          "nota": "Se modifica la letra b) del apartado 1 por el art. 5.1 del Real Decreto 534/2026, de 30 de junio. Ref. BOE-A-2026-14332",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Perfil profesional de los ciclos de grado medio en judo y defensa personal.",
+          "nota": "Ref. BOE-A-2011-10781 (vigencia 2011-06-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Competencia general del ciclo inicial de grado medio en judo y defensa personal.",
+          "nota": "Ref. BOE-A-2011-10781 (vigencia 2011-06-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Competencias profesionales, personales y sociales del ciclo inicial de grado medio en judo y defensa personal.",
+          "nota": "Ref. BOE-A-2011-10781 (vigencia 2011-06-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Relación de cualificaciones y unidades de competencia del Catálogo Nacional de Cualificaciones Profesionales del ciclo inicial de grado medio en judo y defensa personal.",
+          "nota": "Ref. BOE-A-2011-10781 (vigencia 2011-06-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Entorno profesional, laboral y deportivo del ciclo inicial de grado medio en judo y defensa personal.",
+          "nota": "Ref. BOE-A-2011-10781 (vigencia 2011-06-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Competencia general del ciclo final de grado medio en judo y defensa personal.",
+          "nota": "Ref. BOE-A-2011-10781 (vigencia 2011-06-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Competencias profesionales, personales y sociales propias del sistema deportivo del ciclo final de grado medio en judo y defensa personal.",
+          "nota": "Ref. BOE-A-2011-10781 (vigencia 2011-06-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Entorno profesional, laboral y deportivo del ciclo final de grado medio en judo y defensa personal.",
+          "nota": "Ref. BOE-A-2011-10781 (vigencia 2011-06-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Estructura de los ciclos inicial y final de grado medio en judo y defensa personal.",
+          "nota": "Se modifica la letra a) de los apartados 2 y 3 por el art. 5.2 y 3 del Real Decreto 534/2026, de 30 de junio. Ref. BOE-A-2026-14332",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Ratio Profesor/alumno.",
+          "nota": "Ref. BOE-A-2011-10781 (vigencia 2011-06-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Módulo de formación práctica.",
+          "nota": "Ref. BOE-A-2011-10781 (vigencia 2011-06-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Determinación del currículo.",
+          "nota": "Ref. BOE-A-2011-10781 (vigencia 2011-06-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Espacios y equipamientos deportivos.",
+          "nota": "Ref. BOE-A-2011-10781 (vigencia 2011-06-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Requisitos generales de acceso a los ciclos inicial y final de grado medio en judo y defensa personal.",
+          "nota": "Ref. BOE-A-2011-10781 (vigencia 2011-06-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Requisitos de acceso al ciclo inicial de grado medio en judo y defensa personal para personas sin el título de Graduado en Educación Secundaria Obligatoria.",
+          "nota": "Ref. BOE-A-2011-10781 (vigencia 2011-06-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Requisitos de acceso específicos a los ciclos inicial y final de grado medio en judo y defensa personal.",
+          "nota": "Ref. BOE-A-2011-10781 (vigencia 2011-06-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Exención de la superación de la prueba de carácter específico de los deportistas de alto nivel y alto rendimiento.",
+          "nota": "Ref. BOE-A-2011-10781 (vigencia 2011-06-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Requisitos de acceso de personas que acrediten discapacidades.",
+          "nota": "Ref. BOE-A-2011-10781 (vigencia 2011-06-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Los requisitos de titulación del profesorado en centros públicos.",
+          "nota": "Ref. BOE-A-2011-10781 (vigencia 2011-06-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Los requisitos de titulación del profesorado en centros privados y de titularidad pública de administraciones distintas de la educativa.",
+          "nota": "Ref. BOE-A-2011-10781 (vigencia 2011-06-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-25",
+          "titulo": "Artículo 25. Acceso a otros estudios.",
+          "nota": "Ref. BOE-A-2011-10781 (vigencia 2011-06-22)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false
+    },
+    "BOE-A-2010-13562": {
+      "idBoe": "BOE-A-2010-13562",
+      "titulo": "Real Decreto 933/2010, de 23 de julio, por el que se establecen los títulos de Técnico Deportivo en las disciplinas hípicas de salto, doma y concurso completo y Técnico Deportivo en las disciplinas hípicas de resistencia, orientación y turismo ecuestre, y se fijan sus enseñanzas mínimas y los requisitos de acceso.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20100723",
+      "fechaPublicacion": "20100831",
+      "fechaActualizacionBoe": "20261022T081411Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20100901",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2010/07/23/933",
+      "indiceScript": "leyes/BOE-A-2010-13562/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 37,
+      "totalBloques": 7,
+      "articulosConHistorial": 3,
+      "modificadosUltimaPasada": 37,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2010-13562 (vigencia 2010-09-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Identificación de los títulos de Técnico Deportivo en las Disciplinas Hípicas de Salto, Doma y Concurso Completo, y Técnico Deportivo en las Disciplinas Hípicas de Resistencia, Orientación y Turismo Ecuestre.",
+          "nota": "Ref. BOE-A-2010-13562 (vigencia 2010-09-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Organización de las enseñanzas conducentes al título de Técnico Deportivo en las Disciplinas Hípicas de Salto, Doma y Concurso Completo.",
+          "nota": "Redactado conforme a la corrección de errores publicada en BOE núm. 244, de 8 de octubre de 2010. Ref. BOE-A-2010-15359",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Organización de las enseñanzas conducentes al título de Técnico Deportivo en las Disciplinas Hípicas de Resistencia, Orientación y Turismo Ecuestre.",
+          "nota": "Ref. BOE-A-2010-13562 (vigencia 2010-09-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Especializaciones de los títulos de Técnico Deportivo en las Disciplinas Hípicas de Salto, Doma y Concurso Completo y Técnico Deportivo en las Disciplinas Hípicas de Resistencia, Orientación y Turismo Ecuestre.",
+          "nota": "Se modifican el apartado 1 y 2 por el art. 3.1 y 2 del Real Decreto 534/2026, de 30 de junio. Ref. BOE-A-2026-14332",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Perfil profesional de los ciclos de grado medio en disciplinas hípicas de salto, doma y concurso completo y ciclos de grado medio en las disciplinas hípicas de resistencia, orientación y turismo ecuestre.",
+          "nota": "Ref. BOE-A-2010-13562 (vigencia 2010-09-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Competencia general del ciclo inicial de grado medio en hípica.",
+          "nota": "Ref. BOE-A-2010-13562 (vigencia 2010-09-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Competencias profesionales, personales y sociales del ciclo inicial de grado medio en hípica.",
+          "nota": "Ref. BOE-A-2010-13562 (vigencia 2010-09-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Relación de cualificaciones y unidades de competencia del Catálogo Nacional de Cualificaciones Profesionales del ciclo inicial de grado medio en hípica.",
+          "nota": "Se modifica el apartado 1 por la disposición final 3.1 del Real Decreto 567/2020, de 16 de junio. Ref. BOE-A-2020-7314",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Entorno profesional, laboral y deportivo del ciclo inicial de grado medio en hípica.",
+          "nota": "Ref. BOE-A-2010-13562 (vigencia 2010-09-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Competencia general del ciclo final de grado medio en las disciplinas hípicas de salto, doma y concurso completo.",
+          "nota": "Ref. BOE-A-2010-13562 (vigencia 2010-09-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Competencias profesionales, personales y sociales propias del sistema deportivo del ciclo final de grado medio en las disciplinas hípicas de salto, doma y concurso completo.",
+          "nota": "Ref. BOE-A-2010-13562 (vigencia 2010-09-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Entorno profesional, laboral y deportivo del ciclo final de grado medio en las disciplinas hípicas de salto, doma y concurso completo.",
+          "nota": "Ref. BOE-A-2010-13562 (vigencia 2010-09-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Competencia general del ciclo final de grado medio en las disciplinas hípicas de resistencia, orientación y turismo ecuestre.",
+          "nota": "Ref. BOE-A-2010-13562 (vigencia 2010-09-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Competencias profesionales, personales y sociales propias del sistema deportivo del ciclo final de grado medio en las disciplinas hípicas de resistencia, orientación y turismo ecuestre.",
+          "nota": "Redactada la letra f) conforme a la corrección de errores publicada en BOE núm. 244, de 8 de octubre de 2010. Ref. BOE-A-2010-15359",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Relación de cualificaciones y unidades de competencia del Catálogo Nacional de Cualificaciones Profesionales del ciclo final de grado medio en las disciplinas hípicas de resistencia, orientación y turismo ecuestre.",
+          "nota": "Ref. BOE-A-2010-13562 (vigencia 2010-09-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Entorno profesional, laboral y deportivo del ciclo final de grado medio en las disciplinas hípicas de resistencia, orientación y turismo ecuestre.",
+          "nota": "Ref. BOE-A-2010-13562 (vigencia 2010-09-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Estructura de los ciclos, inicial de grado medio en hípica, final de grado medio en las disciplinas hípicas de salto, doma y concurso completo y final de grado medio en las disciplinas hípicas de resistencia, orientación y turismo ecuestre.",
+          "nota": "Se modifican el apartado 2 y 3 por el art. 3.3 y 4 del Real Decreto 534/2026, de 30 de junio. Ref. BOE-A-2026-14332",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Ratio profesor/alumno.",
+          "nota": "Ref. BOE-A-2010-13562 (vigencia 2010-09-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Módulo de formación práctica.",
+          "nota": "Ref. BOE-A-2010-13562 (vigencia 2010-09-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Determinación del currículo.",
+          "nota": "Ref. BOE-A-2010-13562 (vigencia 2010-09-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Espacios y equipamientos deportivos.",
+          "nota": "Ref. BOE-A-2010-13562 (vigencia 2010-09-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Requisitos generales de acceso a los ciclos: inicial de grado medio en hípica, final de grado medio en las disciplinas hípicas de salto, doma y concurso completo, y final de grado medio en las disciplinas hípicas de resistencia, orientación y turismo ecuestre.",
+          "nota": "Ref. BOE-A-2010-13562 (vigencia 2010-09-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Requisitos de acceso al ciclo inicial de grado medio en hípica para personas sin el título de Graduado en Educación Secundaria Obligatoria.",
+          "nota": "Ref. BOE-A-2010-13562 (vigencia 2010-09-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-25",
+          "titulo": "Artículo 25. Requisitos de acceso específicos al ciclo inicial de grado medio en hípica y al ciclo final de grado medio en las disciplinas hípicas de salto, doma y concurso completo.",
+          "nota": "Ref. BOE-A-2010-13562 (vigencia 2010-09-01)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false
+    },
+    "BOE-A-2010-2694": {
+      "idBoe": "BOE-A-2010-2694",
+      "titulo": "Real Decreto 64/2010, de 29 de enero, por el que se establece el título de Técnico Deportivo en Espeleología y se fijan sus enseñanzas mínimas y los requisitos de acceso.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20100129",
+      "fechaPublicacion": "20100219",
+      "fechaActualizacionBoe": "20261022T080751Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20100220",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2010/01/29/64",
+      "indiceScript": "leyes/BOE-A-2010-2694/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 30,
+      "totalBloques": 7,
+      "articulosConHistorial": 4,
+      "modificadosUltimaPasada": 30,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2010-2694 (vigencia 2010-02-20)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Identificación del título de Técnico Deportivo en Espeleología.",
+          "nota": "Ref. BOE-A-2010-2694 (vigencia 2010-02-20)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Organización de las enseñanzas conducentes al título de Técnico Deportivo en Espeleología.",
+          "nota": "Ref. BOE-A-2010-2694 (vigencia 2010-02-20)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Especializaciones del título de Técnico Deportivo en Espeleología.",
+          "nota": "Se modifica la letra d) del apartado 1 por el art. 1.1 del Real Decreto 534/2026, de 30 de junio. Ref. BOE-A-2026-14332",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Perfil profesional de los ciclos de grado medio en espeleología.",
+          "nota": "Ref. BOE-A-2010-2694 (vigencia 2010-02-20)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Competencia general del ciclo inicial de grado medio en espeleología.",
+          "nota": "Ref. BOE-A-2010-2694 (vigencia 2010-02-20)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Competencias profesionales, personales y sociales del ciclo inicial de grado medio en espeleología.",
+          "nota": "Ref. BOE-A-2010-2694 (vigencia 2010-02-20)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Relación de cualificaciones y unidades de competencia del Catálogo Nacional de Cualificaciones Profesionales del ciclo inicial de grado medio en espeleología.",
+          "nota": "Se modifica por la disposición final 1.1 del Real Decreto 567/2020, de 16 de junio. Ref. BOE-A-2020-7314",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Entorno profesional, laboral y deportivo del ciclo inicial de grado medio en espeleología.",
+          "nota": "Ref. BOE-A-2010-2694 (vigencia 2010-02-20)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Competencia general del ciclo final de grado medio en espeleología.",
+          "nota": "Ref. BOE-A-2010-2694 (vigencia 2010-02-20)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Competencias profesionales, personales y sociales del ciclo final de grado medio en espeleología.",
+          "nota": "Ref. BOE-A-2010-2694 (vigencia 2010-02-20)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Relación de cualificaciones y unidades de competencia del Catálogo Nacional de Cualificaciones Profesionales del ciclo final de grado medio en espeleología.",
+          "nota": "Se modifica por la disposición final 1.2 del Real Decreto 567/2020, de 16 de junio. Ref. BOE-A-2020-7314",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Entorno profesional, laboral y deportivo del ciclo final de grado medio en espeleología.",
+          "nota": "Ref. BOE-A-2010-2694 (vigencia 2010-02-20)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Estructura de los ciclos inicial y final de grado medio de espeleología.",
+          "nota": "Se modifican la letra a) del apartado 2 y la letra a) del apartado 3 por el art. 1.2 y 3 del Real Decreto 534/2026, de 30 de junio. Ref. BOE-A-2026-14332",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Ratio profesor/alumno.",
+          "nota": "Ref. BOE-A-2010-2694 (vigencia 2010-02-20)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Módulo de formación práctica.",
+          "nota": "Ref. BOE-A-2010-2694 (vigencia 2010-02-20)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Determinación del currículo.",
+          "nota": "Ref. BOE-A-2010-2694 (vigencia 2010-02-20)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Espacios y equipamientos deportivos.",
+          "nota": "Ref. BOE-A-2010-2694 (vigencia 2010-02-20)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Requisitos generales de acceso a los ciclos inicial y final de grado medio en espeleología.",
+          "nota": "Ref. BOE-A-2010-2694 (vigencia 2010-02-20)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Requisitos de acceso al ciclo inicial de grado medio de espeleología para personas sin el título de Graduado en Educación Secundaria Obligatoria.",
+          "nota": "Ref. BOE-A-2010-2694 (vigencia 2010-02-20)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Requisitos de acceso de carácter específico a los ciclos inicial y final de grado medio en espeleología.",
+          "nota": "Ref. BOE-A-2010-2694 (vigencia 2010-02-20)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Efectos y vigencia de las pruebas de carácter específico.",
+          "nota": "Ref. BOE-A-2010-2694 (vigencia 2010-02-20)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Requisitos de acceso de los deportistas de alto nivel o alto rendimiento.",
+          "nota": "Ref. BOE-A-2010-2694 (vigencia 2010-02-20)",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Requisitos de acceso de personas que acrediten discapacidades.",
+          "nota": "Ref. BOE-A-2010-2694 (vigencia 2010-02-20)",
+          "derogado": false
+        },
+        {
+          "slug": "art-25",
+          "titulo": "Artículo 25. Los requisitos de titulación del profesorado en centros públicos de la Administración educativa.",
+          "nota": "Ref. BOE-A-2010-2694 (vigencia 2010-02-20)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false
+    },
+    "BOE-A-2023-23537": {
+      "idBoe": "BOE-A-2023-23537",
+      "titulo": "Real Decreto 829/2023, de 20 de noviembre, por el que se reestructuran los departamentos ministeriales.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20231120",
+      "fechaPublicacion": "20231121",
+      "fechaActualizacionBoe": "20261022T070653Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20231121",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2023/11/20/829",
+      "indiceScript": "leyes/BOE-A-2023-23537/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 23,
+      "totalBloques": 1,
+      "articulosConHistorial": 6,
+      "modificadosUltimaPasada": 23,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Departamentos ministeriales.",
+          "nota": "Se modifica por el art. único.1 del Real Decreto 1230/2023, de 29 de diciembre. Ref. BOE-A-2023-26727",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Ministerio de Asuntos Exteriores, Unión Europea y Cooperación.",
+          "nota": "Ref. BOE-A-2023-23537 (vigencia 2023-11-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Ministerio de la Presidencia, Justicia y Relaciones con las Cortes.",
+          "nota": "Ref. BOE-A-2023-23537 (vigencia 2023-11-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Ministerio de Defensa.",
+          "nota": "Ref. BOE-A-2023-23537 (vigencia 2023-11-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Ministerio de Hacienda.",
+          "nota": "Se modifica por el art. único.2 del Real Decreto 1230/2023, de 29 de diciembre. Ref. BOE-A-2023-26727",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Ministerio del Interior.",
+          "nota": "Ref. BOE-A-2023-23537 (vigencia 2023-11-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Ministerio de Transportes y Movilidad Sostenible.",
+          "nota": "Ref. BOE-A-2023-23537 (vigencia 2023-11-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Ministerio de Educación, Formación Profesional y Deportes.",
+          "nota": "Ref. BOE-A-2023-23537 (vigencia 2023-11-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Ministerio de Trabajo y Economía Social.",
+          "nota": "Ref. BOE-A-2023-23537 (vigencia 2023-11-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Ministerio de Industria y Turismo.",
+          "nota": "Ref. BOE-A-2023-23537 (vigencia 2023-11-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Ministerio de Agricultura, Pesca y Alimentación.",
+          "nota": "Ref. BOE-A-2023-23537 (vigencia 2023-11-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Ministerio de Política Territorial y Memoria Democrática.",
+          "nota": "Ref. BOE-A-2023-23537 (vigencia 2023-11-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Ministerio para la Transición Ecológica y el Reto Demográfico.",
+          "nota": "Ref. BOE-A-2023-23537 (vigencia 2023-11-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Ministerio de Vivienda y Agenda Urbana.",
+          "nota": "Se modifica el apartado 2 por la disposición final 1 del Real Decreto 890/2023 de 27 de noviembre. Ref. BOE-A-2023-24122#df",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Ministerio de Cultura.",
+          "nota": "Ref. BOE-A-2023-23537 (vigencia 2023-11-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Ministerio de Economía, Comercio y Empresa.",
+          "nota": "Ref. BOE-A-2023-23537 (vigencia 2023-11-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Ministerio de Sanidad.",
+          "nota": "Ref. BOE-A-2023-23537 (vigencia 2023-11-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Ministerio de Derechos Sociales, Consumo y Agenda 2030.",
+          "nota": "Se modifica el apartado 4 por el art. único.3 del Real Decreto 1230/2023, de 29 de diciembre. Ref. BOE-A-2023-26727",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Ministerio de Ciencia, Innovación y Universidades.",
+          "nota": "Ref. BOE-A-2023-23537 (vigencia 2023-11-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Ministerio de Igualdad.",
+          "nota": "Se modifica el apartado 2 por el art. único.4 del Real Decreto 1230/2023, de 29 de diciembre. Ref. BOE-A-2023-26727",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Ministerio de Inclusión, Seguridad Social y Migraciones.",
+          "nota": "Ref. BOE-A-2023-23537 (vigencia 2023-11-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Ministerio para la Transformación Digital y de la Función Pública.",
+          "nota": "Se modifica por el art. único.5 del Real Decreto 1230/2023, de 29 de diciembre. Ref. BOE-A-2023-26727",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Ministerio de Juventud e Infancia.",
+          "nota": "Ref. BOE-A-2023-23537 (vigencia 2023-11-21)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false
+    },
+    "BOE-A-2026-20388": {
+      "idBoe": "BOE-A-2026-20388",
+      "titulo": "Real Decreto 764/2026, de 30 de septiembre, por el que se regula el Registro de producción y gestión de residuos.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20260930",
+      "fechaPublicacion": "20261001",
+      "fechaActualizacionBoe": "20261022T065023Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20261002",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2026/09/30/764",
+      "indiceScript": "leyes/BOE-A-2026-20388/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 9,
+      "totalBloques": 1,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 9,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2026-20388 (vigencia 2026-10-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Definiciones.",
+          "nota": "Ref. BOE-A-2026-20388 (vigencia 2026-10-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Fines del Registro de producción y gestión de residuos.",
+          "nota": "Ref. BOE-A-2026-20388 (vigencia 2026-10-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Gestión del Registro de producción y gestión de residuos.",
+          "nota": "Ref. BOE-A-2026-20388 (vigencia 2026-10-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Estructura del Registro de producción y gestión de residuos.",
+          "nota": "Ref. BOE-A-2026-20388 (vigencia 2026-10-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Contenido del Registro de producción y gestión de residuos.",
+          "nota": "Ref. BOE-A-2026-20388 (vigencia 2026-10-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Comunicación, incorporación y actualización de datos al Registro de producción y gestión de residuos.",
+          "nota": "Ref. BOE-A-2026-20388 (vigencia 2026-10-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Acceso a la información del Registro de producción y gestión de residuos.",
+          "nota": "Ref. BOE-A-2026-20388 (vigencia 2026-10-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Información de carácter público.",
+          "nota": "Ref. BOE-A-2026-20388 (vigencia 2026-10-02)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false
+    },
+    "BOE-A-2026-20264": {
+      "idBoe": "BOE-A-2026-20264",
+      "titulo": "Real Decreto-ley 24/2026, de 29 de septiembre, por el que se establecen medidas relacionadas con el plan de respuesta inmediata, reconstrucción y relanzamiento frente a los daños causados por la Depresión Aislada en Niveles Altos (DANA) en diferentes municipios entre el 28 de octubre y el 4 de noviembre de 2024.",
+      "rango": "Real Decreto-ley",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20260929",
+      "fechaPublicacion": "20260930",
+      "fechaActualizacionBoe": "20261022T064817Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20261001",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rdl/2026/09/29/24",
+      "indiceScript": "leyes/BOE-A-2026-20264/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 1,
+      "totalBloques": 1,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 1,
+      "ultimosCambios": [
+        {
+          "slug": "art-3",
+          "titulo": "Artículo único. Requisitos y procedimiento para el reintegro de los anticipos a cuenta de las ayudas previstas en el artículo 3 del Real Decreto-ley 6/2024, de 5 de noviembre, por el que se adoptan medidas urgentes de respuesta ante los daños causados por la Depresión Aislada en Niveles Altos (DANA) en diferentes municipios entre el 28 de octubre y el 4 de noviembre de 2024.",
+          "nota": "Ref. BOE-A-2026-20264 (vigencia 2026-10-01)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false
+    },
+    "BOE-A-2026-20270": {
+      "idBoe": "BOE-A-2026-20270",
+      "titulo": "Real Decreto 682/2026, de 26 de agosto, por el que se regulan los laboratorios nacionales de referencia en materia agroalimentaria y de sanidad de la producción primaria.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20260826",
+      "fechaPublicacion": "20260930",
+      "fechaActualizacionBoe": "20261022T064817Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20261001",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2026/08/26/682",
+      "indiceScript": "leyes/BOE-A-2026-20270/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 6,
+      "totalBloques": 1,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 6,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2026-20270 (vigencia 2026-10-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Designación de los laboratorios nacionales de referencia en materia agroalimentaria y de sanidad de la producción primaria.",
+          "nota": "Ref. BOE-A-2026-20270 (vigencia 2026-10-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Requisitos.",
+          "nota": "Ref. BOE-A-2026-20270 (vigencia 2026-10-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Funciones.",
+          "nota": "Ref. BOE-A-2026-20270 (vigencia 2026-10-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Mesa de Coordinación de Laboratorios de Sanidad Animal, Sanidad Vegetal, Higiene de la Producción Primaria y Genética Molecular Animal y Vegetal.",
+          "nota": "Ref. BOE-A-2026-20270 (vigencia 2026-10-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Suficiencia financiera.",
+          "nota": "Ref. BOE-A-2026-20270 (vigencia 2026-10-01)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false
+    },
+    "BOE-A-1989-8508": {
+      "idBoe": "BOE-A-1989-8508",
+      "titulo": "Ley 8/1989, de 13 de abril, de Tasas y Precios Públicos.",
+      "rango": "Ley",
+      "ambito": "Estatal",
+      "fechaDisposicion": "19890413",
+      "fechaPublicacion": "19890415",
+      "fechaActualizacionBoe": "20261021T114252Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "19890416",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/l/1989/04/13/8",
+      "indiceScript": "leyes/BOE-A-1989-8508/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 27,
+      "totalBloques": 3,
+      "articulosConHistorial": 13,
+      "modificadosUltimaPasada": 27,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-1989-8508 (vigencia 1989-04-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Delimitación del ámbito de aplicación de la Ley.",
+          "nota": "Se añade una letra c) [Sic], con efectos de 9 de marzo de 2018, por la disposición final 9 de la Ley 9/2017, de 8 de noviembre. Ref. BOE-A-2017-12902#df-9",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Medidas Presupuestarias.",
+          "nota": "Ref. BOE-A-1989-8508 (vigencia 1989-04-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Responsabilidades.",
+          "nota": "Ref. BOE-A-1989-8508 (vigencia 1989-04-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Servicios públicos esenciales.",
+          "nota": "Se deroga por la disposición derogatoria única.b) de la Ley 25/1998, de 13 de julio. Ref. BOE-A-1998-16714",
+          "derogado": true
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Concepto.",
+          "nota": "Se modifica por la disposición final 1 de la Ley 58/2003, de 17 de diciembre. Ref. BOE-A-2003-23186",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Principio de equivalencia.",
+          "nota": "Ref. BOE-A-1989-8508 (vigencia 1989-04-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Principio de capacidad económica.",
+          "nota": "Ref. BOE-A-1989-8508 (vigencia 1989-04-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Fuentes normativas de las tasas.",
+          "nota": "Ref. BOE-A-1989-8508 (vigencia 1989-04-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Establecimiento y regulación.",
+          "nota": "Se modifica por el art. 2 de la Ley 25/1998, de 13 de julio. Ref. BOE-A-1998-16714",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Previsión presupuestaria.",
+          "nota": "Ref. BOE-A-1989-8508 (vigencia 1989-04-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Devolución.",
+          "nota": "Ref. BOE-A-1989-8508 (vigencia 1989-04-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Hecho imponible.",
+          "nota": "Se modifica la letra m) por la disposición final 1 de la Ley 10/2012, de 20 de noviembre. Ref. BOE-A-2012-14301.",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Aplicación territorial.",
+          "nota": "Ref. BOE-A-1989-8508 (vigencia 1989-04-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Devengo.",
+          "nota": "Se modifica por el art. 2 de la Ley 25/1998, de 13 de julio. Ref. BOE-A-1998-16714",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Sujeto pasivo.",
+          "nota": "Se modifica por el art. 2 de la Ley 25/1998, de 13 de julio. Ref. BOE-A-1998-16714",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Responsables.",
+          "nota": "Ref. BOE-A-1989-8508 (vigencia 1989-04-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Exenciones y bonificaciones.",
+          "nota": "Ref. BOE-A-1989-8508 (vigencia 1989-04-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Elementos cuantitativos de la tasa.",
+          "nota": "Se añade el apartado 5 por el art. 14 de la Ley 4/2004, de 29 de diciembre. Ref. BOE-A-2004-21831",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Memoria económico-financiera.",
+          "nota": "Se modifica por el art. 2 de la Ley 25/1998, de 13 de julio. Ref. BOE-A-1998-16714",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Pago.",
+          "nota": "Ref. BOE-A-1989-8508 (vigencia 1989-04-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Gestión.",
+          "nota": "Ref. BOE-A-1989-8508 (vigencia 1989-04-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Autoliquidación.",
+          "nota": "Ref. BOE-A-1989-8508 (vigencia 1989-04-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Concepto.",
+          "nota": "Se modifica por el art. 2 de la Ley 25/1998, de 13 de julio. Ref. BOE-A-1998-16714",
+          "derogado": false
+        },
+        {
+          "slug": "art-25",
+          "titulo": "Artículo 25. Cuantía.",
+          "nota": "Se modifica por el art. 2 de la Ley 25/1998, de 13 de julio. Ref. BOE-A-1998-16714",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false
+    },
+    "BOE-A-2011-15039": {
+      "idBoe": "BOE-A-2011-15039",
+      "titulo": "Ley 29/2011, de 22 de septiembre, de Reconocimiento y Protección Integral a las Víctimas del Terrorismo.",
+      "rango": "Ley",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20110922",
+      "fechaPublicacion": "20110923",
+      "fechaActualizacionBoe": "20261021T103248Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20110923",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/l/2011/09/22/29",
+      "indiceScript": "leyes/BOE-A-2011-15039/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 68,
+      "totalBloques": 7,
+      "articulosConHistorial": 16,
+      "modificadosUltimaPasada": 68,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2011-15039 (vigencia 2011-09-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Valores y finalidad.",
+          "nota": "Ref. BOE-A-2011-15039 (vigencia 2011-09-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Destinatarios.",
+          "nota": "Ref. BOE-A-2011-15039 (vigencia 2011-09-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3-bis",
+          "titulo": "Artículo 3 bis. Requisitos para el reconocimiento de las ayudas y prestaciones previstas en la ley.",
+          "nota": "Se modifica por la disposición final 27.1 de la Ley 17/2012, de 27 de diciembre. Ref. BOE-A-2012-15651.",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Titulares de los derechos y prestaciones.",
+          "nota": "Se modifica el apartado 6 por la disposición final 4.1 de la Ley Orgánica 9/2015, de 28 de julio. Ref. BOE-A-2015-8468#dfcuaa.",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. De los amenazados.",
+          "nota": "Se modifica por la disposición final 17.2 de la Ley 2/2012, de 29 de junio. Ref. BOE-A-2012-8745.",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Ámbito de aplicación territorial.",
+          "nota": "Se modifica por la disposición final 19.1 de la Ley 22/2021, de 28 de diciembre. Ref. BOE-A-2021-21653#df-19",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Ámbito de aplicación temporal.",
+          "nota": "Ref. BOE-A-2011-15039 (vigencia 2011-09-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Información general.",
+          "nota": "Ref. BOE-A-2011-15039 (vigencia 2011-09-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Asistencia psicológica y psiquiátrica inmediata.",
+          "nota": "Ref. BOE-A-2011-15039 (vigencia 2011-09-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Asistencia sanitaria de urgencia.",
+          "nota": "Ref. BOE-A-2011-15039 (vigencia 2011-09-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Información específica sobre ayudas, indemnizaciones y demás prestaciones.",
+          "nota": "Ref. BOE-A-2011-15039 (vigencia 2011-09-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Gastos de sepelio e inhumación.",
+          "nota": "Ref. BOE-A-2011-15039 (vigencia 2011-09-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Asistencia consular y diplomática.",
+          "nota": "Ref. BOE-A-2011-15039 (vigencia 2011-09-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Delimitación de los derechos y prestaciones.",
+          "nota": "Ref. BOE-A-2011-15039 (vigencia 2011-09-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Régimen jurídico de las ayudas.",
+          "nota": "Ref. BOE-A-2011-15039 (vigencia 2011-09-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Exenciones tributarias.",
+          "nota": "Ref. BOE-A-2011-15039 (vigencia 2011-09-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Resarcimiento por fallecimiento.",
+          "nota": "Ref. BOE-A-2011-15039 (vigencia 2011-09-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Resarcimiento por daños personales.",
+          "nota": "Ref. BOE-A-2011-15039 (vigencia 2011-09-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Adecuación en función de las cargas familiares.",
+          "nota": "Ref. BOE-A-2011-15039 (vigencia 2011-09-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Abono por el Estado de la responsabilidad civil fijada en sentencia. Carácter extraordinario del abono.",
+          "nota": "Se añade el apartado 8 por el art. 9.1 del Real Decreto-ley 31/2026, de 20 de octubre. Ref. BOE-A-2026-21872#an",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Subrogación del Estado por el abono de la responsabilidad civil.",
+          "nota": "Se modifica por la disposición final 31.1 de la Ley 22/2013, de 23 de diciembre. Ref. BOE-A-2013-13616.",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Ayudas excepcionales por daños sufridos en el extranjero.",
+          "nota": "Se suprime por la disposición final 19.2 de la Ley 22/2021, de 28 de diciembre. Ref. BOE-A-2021-21653#df-19",
+          "derogado": true
+        },
+        {
+          "slug": "art-22-bis",
+          "titulo": "Artículo 22 bis. Resarcimiento por secuestro.",
+          "nota": "Se añade por la disposición final 17.5 de la Ley 2/2012, de 29 de junio. Ref. BOE-A-2012-8745.",
+          "derogado": false
+        },
+        {
+          "slug": "art-22-ter",
+          "titulo": "Artículo 22 ter. Anticipos y pagos a cuenta.",
+          "nota": "Se añade por la disposición final 17.6 de la Ley 2/2012, de 29 de junio. Ref. BOE-A-2012-8745.",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false
+    },
+    "BOE-A-1966-21116": {
+      "idBoe": "BOE-A-1966-21116",
+      "titulo": "Decreto 3158/1966, de 23 de diciembre, por el que se aprueba el Reglamento General que determina la cuantía de las prestaciones económicas del Régimen General de la Seguridad Social y condiciones para el derecho a las mismas.",
+      "rango": "Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "19661223",
+      "fechaPublicacion": "19661230",
+      "fechaActualizacionBoe": "20261021T100315Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "19670101",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/d/1966/12/23/3158",
+      "indiceScript": "leyes/BOE-A-1966-21116/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 50,
+      "totalBloques": 8,
+      "articulosConHistorial": 17,
+      "modificadosUltimaPasada": 50,
+      "ultimosCambios": [
+        {
+          "slug": "articulo-primero-norma-general",
+          "titulo": "Artículo primero. Norma general.",
+          "nota": "Ref. BOE-A-1966-21116 (vigencia 1967-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "articulo-segundo-cuantia-de-la-prestacion",
+          "titulo": "Artículo segundo. Cuantía de la prestación.",
+          "nota": "Se deroga el apartado 2 por la disposición derogatoria única.a) del Real Decreto 1251/2001, de 16 de noviembre. Ref. BOE-A-2001-21491.",
+          "derogado": false
+        },
+        {
+          "slug": "articulo-tercero-alcance-de-la-accion-protectora",
+          "titulo": "Artículo tercero. Alcance de la acción protectora.",
+          "nota": "Ref. BOE-A-1966-21116 (vigencia 1967-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "articulo-cuarto-beneficiarios",
+          "titulo": "Artículo cuarto. Beneficiarios.",
+          "nota": "Se deroga el inciso destacado por la disposición derogatoria única.a) del Real Decreto 1251/2001, de 16 de noviembre. Ref. BOE-A-2001-21491.",
+          "derogado": false
+        },
+        {
+          "slug": "articulo-quinto-pago-del-subsidio-del-dia-de-alta",
+          "titulo": "Artículo quinto. Pago del subsidio del día de alta.",
+          "nota": "Ref. BOE-A-1966-21116 (vigencia 1967-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "articulo-sexto-periodo-de-descanso-obligatorio-por-maternida",
+          "titulo": "Artículo sexto. Periodo de descanso obligatorio por maternidad.",
+          "nota": "Se deroga por la disposición derogatoria única.a) del Real Decreto 1251/2001, de 16 de noviembre. Ref. BOE-A-2001-21491.",
+          "derogado": true
+        },
+        {
+          "slug": "articulo-septimo-periodo-de-descanso-voluntario-por-maternid",
+          "titulo": "Artículo séptimo. Periodo de descanso voluntario por maternidad.",
+          "nota": "Se deroga por la disposición derogatoria única.a) del Real Decreto 1251/2001, de 16 de noviembre. Ref. BOE-A-2001-21491.",
+          "derogado": true
+        },
+        {
+          "slug": "articulo-octavo-normas-comunes-a-los-periodos-de-descanso-po",
+          "titulo": "Artículo octavo. Normas comunes a los periodos de descanso por maternidad.",
+          "nota": "Se deroga por la disposición derogatoria única.a) del Real Decreto 1251/2001, de 16 de noviembre. Ref. BOE-A-2001-21491.",
+          "derogado": true
+        },
+        {
+          "slug": "articulo-noveno-duracion-del-periodo-de-observacion-en-enfer",
+          "titulo": "Artículo noveno. Duración del periodo de observación en enfermedad profesional",
+          "nota": "Ref. BOE-A-1966-21116 (vigencia 1967-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "articulo-diez-cuantia-de-la-prestacion",
+          "titulo": "Artículo diez. Cuantía de la prestación.",
+          "nota": "Ref. BOE-A-1966-21116 (vigencia 1967-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "articulo-once-beneficiarios",
+          "titulo": "Artículo once. Beneficiarios.",
+          "nota": "Ref. BOE-A-1966-21116 (vigencia 1967-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "articulo-doce-cuantia-de-las-prestaciones",
+          "titulo": "Artículo doce. Cuantía de las prestaciones.",
+          "nota": "Ref. BOE-A-1966-21116 (vigencia 1967-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "articulo-trece-beneficiarios",
+          "titulo": "Artículo trece. Beneficiarios.",
+          "nota": "Ref. BOE-A-1966-21116 (vigencia 1967-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "articulo-catorce-devengo-de-los-subsidios-de-espera-y-asiste",
+          "titulo": "Artículo catorce. Devengo de los subsidios de espera y asistencia y de la cantidad a tanto alzado.",
+          "nota": "Ref. BOE-A-1966-21116 (vigencia 1967-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "articulo-quince-compatibilidad-con-el-salario-de-los-subsidi",
+          "titulo": "Artículo quince. Compatibilidad con el salario de los subsidios de espera y de asistencia.",
+          "nota": "Ref. BOE-A-1966-21116 (vigencia 1967-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "articulo-dieciseis-indemnizaciones-por-baremo",
+          "titulo": "Artículo dieciséis. Indemnizaciones por baremo.",
+          "nota": "Ref. BOE-A-1966-21116 (vigencia 1967-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "articulo-diecisiete-supuesto-y-causas-de-revision",
+          "titulo": "Artículo diecisiete. Supuesto y causas de revisión.",
+          "nota": "Ref. BOE-A-1966-21116 (vigencia 1967-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "articulo-dieciocho-sujetos",
+          "titulo": "Artículo dieciocho. Sujetos.",
+          "nota": "Se deroga, en la forma indicada en la disposición transitoria única, por la disposición derogatoria única.a) del Real Decreto 1300/1995, de 21 de julio. Ref. BOE-A-1995-19848.",
+          "derogado": true
+        },
+        {
+          "slug": "articulo-diecinueve-plazos",
+          "titulo": "Artículo diecinueve. Plazos.",
+          "nota": "Se deroga, en cuanto se oponga, por la disposición derogatoria del Real Decreto 1071/1984, de 23 de mayo. Ref. BOE-A-1984-12729.",
+          "derogado": false
+        },
+        {
+          "slug": "articulo-veinte-competencia",
+          "titulo": "Artículo veinte. Competencia.",
+          "nota": "Ref. BOE-A-1966-21116 (vigencia 1967-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "articulo-veintiuno-consecuencias-de-la-revision",
+          "titulo": "Artículo veintiuno. Consecuencias de la revisión.",
+          "nota": "Ref. BOE-A-1966-21116 (vigencia 1967-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "articulo-veintidos-normas-aplicables",
+          "titulo": "Artículo veintidós. Normas aplicables.",
+          "nota": "Ref. BOE-A-1966-21116 (vigencia 1967-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "articulo-veintitres-fecha-inicial-del-devengo-de-las-pension",
+          "titulo": "Artículo veintitrés. Fecha inicial del devengo de las pensiones.",
+          "nota": "Ref. BOE-A-1966-21116 (vigencia 1967-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "articulo-veinticuatro-compatibilidad",
+          "titulo": "Artículo veinticuatro. Compatibilidad.",
+          "nota": "Ref. BOE-A-1966-21116 (vigencia 1967-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "articulo-veinticinco-reconocimientos-periodicos",
+          "titulo": "Artículo veinticinco. Reconocimientos periódicos.",
+          "nota": "Ref. BOE-A-1966-21116 (vigencia 1967-01-01)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false
+    },
+    "BOE-A-1989-3496": {
+      "idBoe": "BOE-A-1989-3496",
+      "titulo": "Real Decreto 145/1989, de 20 de enero, por el que se aprueba el Reglamento Nacional de Admisión, Manipulación y Almacenamiento de Mercancías Peligrosas en los Puertos.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "19890120",
+      "fechaPublicacion": "19890213",
+      "fechaActualizacionBoe": "20261020T122816Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "19890513",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/1989/01/20/145",
+      "indiceScript": "leyes/BOE-A-1989-3496/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 137,
+      "totalBloques": 8,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 137,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1.",
+          "nota": "Ref. BOE-A-1989-3496 (vigencia 1989-05-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Art. 2.",
+          "nota": "Ref. BOE-A-1989-3496 (vigencia 1989-05-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-1-2",
+          "titulo": "Artículo 1. Ámbito de aplicación.",
+          "nota": "Ref. BOE-A-1989-3496 (vigencia 1989-05-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2-2",
+          "titulo": "Art. 2. Exenciones.",
+          "nota": "Ref. BOE-A-1989-3496 (vigencia 1989-05-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Art. 3. Definiciones.",
+          "nota": "Ref. BOE-A-1989-3496 (vigencia 1989-05-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Art. 4. Competencias para la admisión y limitaciones.",
+          "nota": "Ref. BOE-A-1989-3496 (vigencia 1989-05-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Art. 5. Prohibición.",
+          "nota": "Ref. BOE-A-1989-3496 (vigencia 1989-05-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Art. 6. Retirada de mercancías peligrosas.",
+          "nota": "Ref. BOE-A-1989-3496 (vigencia 1989-05-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Art. 7. Embarque y desembarque de mercancías peligrosas.",
+          "nota": "Ref. BOE-A-1989-3496 (vigencia 1989-05-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Art. 8. Limitación de almacenamiento.",
+          "nota": "Ref. BOE-A-1989-3496 (vigencia 1989-05-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Art. 9. Inspección de bultos sospechosos.",
+          "nota": "Ref. BOE-A-1989-3496 (vigencia 1989-05-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Art. 10. Inspecciones aduaneras.",
+          "nota": "Ref. BOE-A-1989-3496 (vigencia 1989-05-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Art. 11. Comunicaciones.",
+          "nota": "Ref. BOE-A-1989-3496 (vigencia 1989-05-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Art. 12. Centro de control de emergencias.",
+          "nota": "Ref. BOE-A-1989-3496 (vigencia 1989-05-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Art. 13. Solicitud de admisión-notificación.",
+          "nota": "Ref. BOE-A-1989-3496 (vigencia 1989-05-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Art. 14. Informes anexos a la solicitud.",
+          "nota": "Ref. BOE-A-1989-3496 (vigencia 1989-05-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Art. 15. Mercancías que por su especial peligrosidad exigen autorización especial.",
+          "nota": "Ref. BOE-A-1989-3496 (vigencia 1989-05-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Art. 16. Admisión de contenedores.",
+          "nota": "Ref. BOE-A-1989-3496 (vigencia 1989-05-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Art. 17. Admisión de mercancías peligrosas en cantidades limitadas.",
+          "nota": "Ref. BOE-A-1989-3496 (vigencia 1989-05-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Art. 18. Atraques especialmente habilitados.",
+          "nota": "Ref. BOE-A-1989-3496 (vigencia 1989-05-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Art. 19. Tráficos de obligada realización.",
+          "nota": "Ref. BOE-A-1989-3496 (vigencia 1989-05-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Art. 20. Prohibiciones.",
+          "nota": "Ref. BOE-A-1989-3496 (vigencia 1989-05-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Art. 21. Instalaciones que deben contener.",
+          "nota": "Ref. BOE-A-1989-3496 (vigencia 1989-05-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Art. 22. Fondeaderos aislados.",
+          "nota": "Ref. BOE-A-1989-3496 (vigencia 1989-05-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Art. 23. Itinerarios de buques y vehículos.",
+          "nota": "Ref. BOE-A-1989-3496 (vigencia 1989-05-13)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false
+    },
+    "BOE-A-1997-23067": {
+      "idBoe": "BOE-A-1997-23067",
+      "titulo": "Real Decreto 1599/1997, de 17 de octubre, sobre productos cosméticos.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "19971017",
+      "fechaPublicacion": "19971031",
+      "fechaActualizacionBoe": "20261020T110808Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "19971120",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/1997/10/17/1599",
+      "indiceScript": "leyes/BOE-A-1997-23067/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 21,
+      "totalBloques": 8,
+      "articulosConHistorial": 15,
+      "modificadosUltimaPasada": 21,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-1997-23067 (vigencia 1997-11-20)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Definiciones.",
+          "nota": "Se modifica por el art. único.1 del Real Decreto 209/2005, de 25 de febrero. Ref. BOE-A-2005-3243.",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Exclusiones.",
+          "nota": "Ref. BOE-A-1997-23067 (vigencia 1997-11-20)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Condiciones generales.",
+          "nota": "Ref. BOE-A-1997-23067 (vigencia 1997-11-20)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Prohibiciones.",
+          "nota": "Se modifica la letra i) del apartado 1 y la d) del apartado 3 por el art. único.2 y 3 del Real Decreto 944/2010, de 23 de julio. Ref. BOE-A-2010-12537.",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Documentación técnica.",
+          "nota": "Se modifica el apartado 4, párrafo segundo por el art. único.4 del Real Decreto 944/2010, de 23 de julio. Ref. BOE-A-2010-12537.",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Registro de responsables de puesta en el mercado.",
+          "nota": "Se modifica el párrafo segundo por el art. único.6 del Real Decreto 209/2005, de 25 de febrero. Ref. BOE-A-2005-3243.",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Información a efectos de tratamiento médico.",
+          "nota": "Se modifica por el art. único.7 del Real Decreto 209/2005, de 25 de febrero. Ref. BOE-A-2005-3243.",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Declaraciones especiales.",
+          "nota": "Se modifica el apartado 2 por el art. único.8 del Real Decreto 209/2005, de 25 de febrero. Ref. BOE-A-2005-3243.",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Registro.",
+          "nota": "Ref. BOE-A-1997-23067 (vigencia 1997-11-20)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Facultad de actuación.",
+          "nota": "Se modifican los apartados 2 y 3 por el art. único.9 del Real Decreto 209/2005, de 25 de febrero. Ref. BOE-A-2005-3243.",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Confidencialidad.",
+          "nota": "Ref. BOE-A-1997-23067 (vigencia 1997-11-20)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Inspección.",
+          "nota": "Se añade el apartado 3 por el art. único.10 del Real Decreto 209/2005, de 25 de febrero. Ref. BOE-A-2005-3243.",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Cooperación con las autoridades de los Estados miembros.",
+          "nota": "Ref. BOE-A-1997-23067 (vigencia 1997-11-20)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Etiquetado.",
+          "nota": "Se modifican los apartados 1.i) y 4 y se añade el 7 por el art. único.11 a 13 del Real Decreto 209/2005, de 25 de febrero. Ref. BOE-A-2005-3243.",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Publicidad.",
+          "nota": "Se modifica por el art. único.14 del Real Decreto 209/2005, de 25 de febrero. Ref. BOE-A-2005-3243.",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Confidencialidad de ingredientes.",
+          "nota": "Se modifican los apartados 6, 7 y 8 por el art. único.15 del Real Decreto 209/2005, de 25 de febrero. Ref. BOE-A-2005-3243.",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Autorización de actividades.",
+          "nota": "Se modifica por el art. único.16 del Real Decreto 209/2005, de 25 de febrero. Ref. BOE-A-2005-3243.",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Infracciones.",
+          "nota": "Se deroga por la disposición derogatoria única de la Ley 10/2013, de 24 de julio. Ref. BOE-A-2013-8083.",
+          "derogado": true
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Calificación de infracciones.",
+          "nota": "Se deroga por la disposición derogatoria única de la Ley 10/2013, de 24 de julio. Ref. BOE-A-2013-8083.",
+          "derogado": true
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Sanciones.",
+          "nota": "Se deroga por la disposición derogatoria única de la Ley 10/2013, de 24 de julio. Ref. BOE-A-2013-8083.",
+          "derogado": true
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false
+    },
+    "BOE-A-1990-188": {
+      "idBoe": "BOE-A-1990-188",
+      "titulo": "Real Decreto 1668/1989, de 29 de diciembre, por el que se crean las Unidades de Intervención Policial y se establecen las especialidades de su régimen estatutario.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "19891229",
+      "fechaPublicacion": "19900105",
+      "fechaActualizacionBoe": "20261020T101931Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "19900106",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/1989/12/29/1668",
+      "indiceScript": "leyes/BOE-A-1990-188/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 10,
+      "totalBloques": 2,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 10,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1.",
+          "nota": "Ref. BOE-A-1990-188 (vigencia 1990-01-06)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2.",
+          "nota": "Ref. BOE-A-1990-188 (vigencia 1990-01-06)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3.",
+          "nota": "Ref. BOE-A-1990-188 (vigencia 1990-01-06)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4.",
+          "nota": "Ref. BOE-A-1990-188 (vigencia 1990-01-06)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5.",
+          "nota": "Ref. BOE-A-1990-188 (vigencia 1990-01-06)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6.",
+          "nota": "Ref. BOE-A-1990-188 (vigencia 1990-01-06)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7.",
+          "nota": "Ref. BOE-A-1990-188 (vigencia 1990-01-06)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8.",
+          "nota": "Ref. BOE-A-1990-188 (vigencia 1990-01-06)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9.",
+          "nota": "Ref. BOE-A-1990-188 (vigencia 1990-01-06)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10.",
+          "nota": "Ref. BOE-A-1990-188 (vigencia 1990-01-06)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false
+    },
+    "BOE-A-1989-28111": {
+      "idBoe": "BOE-A-1989-28111",
+      "titulo": "Real Decreto 1426/1989, de 17 de noviembre, por el que se aprueba el Arancel de los Notarios.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "19891117",
+      "fechaPublicacion": "19891128",
+      "fechaActualizacionBoe": "20261020T094700Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "19891129",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/1989/11/17/1426",
+      "indiceScript": "leyes/BOE-A-1989-28111/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 2,
+      "totalBloques": 1,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 2,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Aprobación del Arancel.",
+          "nota": "Ref. BOE-A-1989-28111 (vigencia 1989-11-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Comisión de seguimiento.",
+          "nota": "Ref. BOE-A-1989-28111 (vigencia 1989-11-29)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false
+    },
+    "BOE-A-2007-22306": {
+      "idBoe": "BOE-A-2007-22306",
+      "titulo": "Real Decreto 1726/2007, de 21 de diciembre, por el que se aprueba el Reglamento General de la Seguridad Social de las Fuerzas Armadas.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20071221",
+      "fechaPublicacion": "20071227",
+      "fechaActualizacionBoe": "20261020T074508Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20080101",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2007/12/21/1726",
+      "indiceScript": "leyes/BOE-A-2007-22306/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 133,
+      "totalBloques": 14,
+      "articulosConHistorial": 18,
+      "modificadosUltimaPasada": 133,
+      "ultimosCambios": [
+        {
+          "slug": "articulo-unico-aprobacion-del-reglamento-general-de-la-segur",
+          "titulo": "Artículo único. Aprobación del Reglamento General de la Seguridad Social de las Fuerzas Armadas.",
+          "nota": "Ref. BOE-A-2007-22306 (vigencia 2008-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Mecanismos de cobertura.",
+          "nota": "Ref. BOE-A-2007-22306 (vigencia 2008-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Campo de aplicación.",
+          "nota": "Se modifica el apartado 4 por la disposición final 1 del Real Decreto 383/2011, de 18 de marzo. Ref. BOE-A-2011-5296.",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Personal retirado o jubilado.",
+          "nota": "Ref. BOE-A-2007-22306 (vigencia 2008-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Afiliación voluntaria.",
+          "nota": "Ref. BOE-A-2007-22306 (vigencia 2008-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Otras situaciones.",
+          "nota": "Ref. BOE-A-2007-22306 (vigencia 2008-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Inclusión en dos regímenes de la Seguridad Social.",
+          "nota": "Ref. BOE-A-2007-22306 (vigencia 2008-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Viudos y huérfanos.",
+          "nota": "Ref. BOE-A-2007-22306 (vigencia 2008-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Información.",
+          "nota": "Ref. BOE-A-2007-22306 (vigencia 2008-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Funciones y adscripción.",
+          "nota": "Se modifica por el art. 7.2 del Real Decreto 466/2026, de 10 de junio. Ref. BOE-A-2026-12711#as-3",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Naturaleza y Régimen Jurídico.",
+          "nota": "Se modifica por el art. 7.3 del Real Decreto 466/2026, de 10 de junio. Ref. BOE-A-2026-12711#as-3",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Órganos de gobierno y ejecutivos.",
+          "nota": "Se modifica por el art. 7.4 del Real Decreto 466/2026, de 10 de junio. Ref. BOE-A-2026-12711#as-3",
+          "derogado": false
+        },
+        {
+          "slug": "art-11-bis",
+          "titulo": "Artículo 11 bis. Funciones de la Presidencia.",
+          "nota": "Se añade por el art. 7.5 del Real Decreto 466/2026, de 10 de junio. Ref. BOE-A-2026-12711#as-3",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Composición del Consejo Rector.",
+          "nota": "Se modifica el apartado 1 por el art. 4.1 del Real Decreto 1656/2012, de 7 de diciembre. Ref. BOE-A-2012-15698.",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Funciones del Consejo Rector.",
+          "nota": "Se modifican las letras b), c) y e) por el art. 7.6 del Real Decreto 466/2026, de 10 de junio. Ref. BOE-A-2026-12711#as-3",
+          "derogado": false
+        },
+        {
+          "slug": "art-13-bis",
+          "titulo": "Artículo 13 bis. Régimen de control de eficacia y supervisión continua.",
+          "nota": "Se añade por el art. 7.7 del Real Decreto 466/2026, de 10 de junio. Ref. BOE-A-2026-12711#as-3",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Composición de la Junta de Gobierno.",
+          "nota": "Se modifica el apartado 1 por el art. único.1 del Real Decreto 551/2020, de 2 de junio. Ref. BOE-A-2020-5604",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Funciones de la Junta de Gobierno.",
+          "nota": "Ref. BOE-A-2007-22306 (vigencia 2008-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Asesores del Consejo Rector y de la Junta de Gobierno.",
+          "nota": "Ref. BOE-A-2007-22306 (vigencia 2008-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Órganos ejecutivos.",
+          "nota": "Se modifica el título por el art. 7.8 del Real Decreto 466/2026, de 10 de junio. Ref. BOE-A-2026-12711#as-3",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. El Secretario General Gerente del ISFAS.",
+          "nota": "Se modifica el apartado 2 por el art. 7.9 del Real Decreto 466/2026, de 10 de junio. Ref. BOE-A-2026-12711#as-3",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Subdirecciones del ISFAS.",
+          "nota": "Ref. BOE-A-2007-22306 (vigencia 2008-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Otros órganos del ISFAS.",
+          "nota": "Ref. BOE-A-2007-22306 (vigencia 2008-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Incorporación.",
+          "nota": "Se modifican los apartados 2 y 3 por el art. único.2 del Real Decreto 551/2020, de 2 de junio. Ref. BOE-A-2020-5604",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Incorporación de oficio.",
+          "nota": "Ref. BOE-A-2007-22306 (vigencia 2008-01-01)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false
+    },
+    "BOE-A-2013-8565": {
+      "idBoe": "BOE-A-2013-8565",
+      "titulo": "Real Decreto 630/2013, de 2 de agosto, por el que se regula el Catálogo español de especies exóticas invasoras.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20130802",
+      "fechaPublicacion": "20130803",
+      "fechaActualizacionBoe": "20261019T121717Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20130804",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2013/08/02/630",
+      "indiceScript": "leyes/BOE-A-2013-8565/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 18,
+      "totalBloques": 5,
+      "articulosConHistorial": 10,
+      "modificadosUltimaPasada": 18,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2013-8565 (vigencia 2013-08-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Articulo 2. Definiciones.",
+          "nota": "Ref. BOE-A-2013-8565 (vigencia 2013-08-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Ámbito territorial de aplicación.",
+          "nota": "Ref. BOE-A-2013-8565 (vigencia 2013-08-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Contenido y características.",
+          "nota": "Se modifica el apartado 2 por la disposición final 1.3 del Real Decreto 216/2019, de 29 de marzo. Ref. BOE-A-2019-4675#df",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Procedimientos de inclusión o exclusión de especies.",
+          "nota": "Se modifica por la disposición final 1.1 y 3 del Real Decreto 216/2019, de 29 de marzo. Ref. BOE-A-2019-4675#df",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Información contenida en el registro.",
+          "nota": "Se modifica el apartado 2 por la disposición final 1.3 del Real Decreto 216/2019, de 29 de marzo. Ref. BOE-A-2019-4675#df",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Efectos de la inclusión de una especie en el catálogo.",
+          "nota": "Se modifican los apartados 1 y 2 por la disposición final 1.2 del Real Decreto 216/2019, de 29 de marzo. Ref. BOE-A-2019-4675#df",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Medidas de seguimiento general y prevención.",
+          "nota": "Se modifican los apartados 1 y 2 por la disposición final 1.3 del Real Decreto 216/2019, de 29 de marzo. Ref. BOE-A-2019-4675#df",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Medidas urgentes.",
+          "nota": "Se modifica por la disposición final 1.3 del Real Decreto 216/2019, de 29 de marzo. Ref. BOE-A-2019-4675#df",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Medidas de lucha contra las especies exóticas invasoras del catálogo.",
+          "nota": "Ref. BOE-A-2013-8565 (vigencia 2013-08-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Medidas de control en las partidas presentadas a inspección en los Puestos de Inspección Fronterizos (PIF).",
+          "nota": "Ref. BOE-A-2013-8565 (vigencia 2013-08-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Medidas de control en los ejemplares detectados en las terminales de viajeros de los puertos y aeropuertos.",
+          "nota": "Ref. BOE-A-2013-8565 (vigencia 2013-08-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Medios para realizar los controles en frontera.",
+          "nota": "Se modifica por la disposición final 1.3 del Real Decreto 216/2019, de 29 de marzo. Ref. BOE-A-2019-4675#df",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Red de Alerta para la vigilancia de especies exóticas invasoras.",
+          "nota": "Se modifica el apartado 1 por la disposición final 1.3 del Real Decreto 216/2019, de 29 de marzo. Ref. BOE-A-2019-4675#df",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Características de las estrategias de gestión, control y posible erradicación.",
+          "nota": "Se modifican los apartados 1 y 5 por la disposición final 1.3 del Real Decreto 216/2019, de 29 de marzo. Ref. BOE-A-2019-4675#df",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Contenido de las estrategias de gestión, control y posible erradicación.",
+          "nota": "Ref. BOE-A-2013-8565 (vigencia 2013-08-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Financiación.",
+          "nota": "Se modifica por la disposición final 1.3 del Real Decreto 216/2019, de 29 de marzo. Ref. BOE-A-2019-4675#df",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Sanciones.",
+          "nota": "Ref. BOE-A-2013-8565 (vigencia 2013-08-04)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false
+    },
+    "BOE-A-1985-26788": {
+      "idBoe": "BOE-A-1985-26788",
+      "titulo": "Real Decreto 2377/1985, de 18 de diciembre, por el que se aprueba el Reglamento de Normas Básicas sobre Conciertos Educativos.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "19851218",
+      "fechaPublicacion": "19851227",
+      "fechaActualizacionBoe": "20261019T112344Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "19851228",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/1985/12/18/2377",
+      "indiceScript": "leyes/BOE-A-1985-26788/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 61,
+      "totalBloques": 7,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 61,
+      "ultimosCambios": [
+        {
+          "slug": "articulo-unico",
+          "titulo": "Artículo único.",
+          "nota": "Ref. BOE-A-1985-26788 (vigencia 1985-12-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1.",
+          "nota": "Ref. BOE-A-1985-26788 (vigencia 1985-12-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2.",
+          "nota": "Ref. BOE-A-1985-26788 (vigencia 1985-12-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3.",
+          "nota": "Ref. BOE-A-1985-26788 (vigencia 1985-12-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4.",
+          "nota": "Ref. BOE-A-1985-26788 (vigencia 1985-12-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5.",
+          "nota": "Ref. BOE-A-1985-26788 (vigencia 1985-12-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6.",
+          "nota": "Ref. BOE-A-1985-26788 (vigencia 1985-12-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7.",
+          "nota": "Ref. BOE-A-1985-26788 (vigencia 1985-12-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8.",
+          "nota": "Ref. BOE-A-1985-26788 (vigencia 1985-12-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9.",
+          "nota": "Ref. BOE-A-1985-26788 (vigencia 1985-12-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10.",
+          "nota": "Ref. BOE-A-1985-26788 (vigencia 1985-12-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11.",
+          "nota": "Ref. BOE-A-1985-26788 (vigencia 1985-12-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12.",
+          "nota": "Redactado conforme a la corrección de erratas publicada en BOE núm. 17, de 20 de enero de 1986. Ref. BOE-A-1986-1480",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13.",
+          "nota": "Ref. BOE-A-1985-26788 (vigencia 1985-12-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14.",
+          "nota": "Ref. BOE-A-1985-26788 (vigencia 1985-12-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15.",
+          "nota": "Ref. BOE-A-1985-26788 (vigencia 1985-12-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16.",
+          "nota": "Ref. BOE-A-1985-26788 (vigencia 1985-12-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17.",
+          "nota": "Redactado el primer párrafo conforme a la corrección de erratas publicada en BOE núm. 17, de 20 de enero de 1986. Ref. BOE-A-1986-1480",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18.",
+          "nota": "Ref. BOE-A-1985-26788 (vigencia 1985-12-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19.",
+          "nota": "Ref. BOE-A-1985-26788 (vigencia 1985-12-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20.",
+          "nota": "Ref. BOE-A-1985-26788 (vigencia 1985-12-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21.",
+          "nota": "Redactado el párrafo final conforme a la corrección de erratas publicada en BOE núm. 17, de 20 de enero de 1986. Ref. BOE-A-1986-1480",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22.",
+          "nota": "Ref. BOE-A-1985-26788 (vigencia 1985-12-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23.",
+          "nota": "Ref. BOE-A-1985-26788 (vigencia 1985-12-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24.",
+          "nota": "Ref. BOE-A-1985-26788 (vigencia 1985-12-28)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false
+    },
+    "BOE-A-2011-3582": {
+      "idBoe": "BOE-A-2011-3582",
+      "titulo": "Real Decreto 139/2011, de 4 de febrero, para el desarrollo del Listado de Especies Silvestres en Régimen de Protección Especial y del Catálogo Español de Especies Amenazadas.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20110204",
+      "fechaPublicacion": "20110223",
+      "fechaActualizacionBoe": "20261019T095813Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20110224",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2011/02/04/139",
+      "indiceScript": "leyes/BOE-A-2011-3582/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 15,
+      "totalBloques": 3,
+      "articulosConHistorial": 2,
+      "modificadosUltimaPasada": 15,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2011-3582 (vigencia 2011-02-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Definiciones.",
+          "nota": "Ref. BOE-A-2011-3582 (vigencia 2011-02-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Ámbito de aplicación.",
+          "nota": "Ref. BOE-A-2011-3582 (vigencia 2011-02-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Contenido del Listado y del Catálogo.",
+          "nota": "Ref. BOE-A-2011-3582 (vigencia 2011-02-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Características del Listado y del Catálogo.",
+          "nota": "Ref. BOE-A-2011-3582 (vigencia 2011-02-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Procedimiento de inclusión, cambio de categoría o exclusión de especies en el Listado y en el Catálogo.",
+          "nota": "Ref. BOE-A-2011-3582 (vigencia 2011-02-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. El comité científico.",
+          "nota": "Se modifica por la disposición final 2 del Real Decreto 1056/2022, de 27 de diciembre. Ref. BOE-A-2022-23750#df-2",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Información contenida en los registros del Listado y del Catálogo.",
+          "nota": "Ref. BOE-A-2011-3582 (vigencia 2011-02-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Evaluación periódica del estado de conservación.",
+          "nota": "Ref. BOE-A-2011-3582 (vigencia 2011-02-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Consideración de situación crítica de una especie.",
+          "nota": "Se deroga por la disposición derogatoria única de la Ley 42/2007, de 13 de diciembre, en la redacción dada por el art. único.71 de la Ley 33/2015, de 21 de septiembre. Ref. BOE-A-2015-10142#aunico.",
+          "derogado": true
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Estrategias de conservación de especies amenazadas y de lucha contra las principales amenazas para la biodiversidad.",
+          "nota": "Ref. BOE-A-2011-3582 (vigencia 2011-02-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Conservación ex situ y propagación de especies silvestres amenazadas.",
+          "nota": "Ref. BOE-A-2011-3582 (vigencia 2011-02-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Reintroducción de especies.",
+          "nota": "Ref. BOE-A-2011-3582 (vigencia 2011-02-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Cooperación con las comunidades autónomas.",
+          "nota": "Ref. BOE-A-2011-3582 (vigencia 2011-02-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Cooperación internacional para la conservación de especies amenazadas.",
+          "nota": "Ref. BOE-A-2011-3582 (vigencia 2011-02-24)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false
+    },
+    "BOE-A-1994-28968": {
+      "idBoe": "BOE-A-1994-28968",
+      "titulo": "Ley 42/1994, de 30 de diciembre, de medidas fiscales, administrativas y de orden social.",
+      "rango": "Ley",
+      "ambito": "Estatal",
+      "fechaDisposicion": "19941230",
+      "fechaPublicacion": "19941231",
+      "fechaActualizacionBoe": "20261019T081842Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "19950101",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/l/1994/12/30/42",
+      "indiceScript": "leyes/BOE-A-1994-28968/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 81,
+      "totalBloques": 4,
+      "articulosConHistorial": 20,
+      "modificadosUltimaPasada": 81,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Reducción del rendimiento neto en estimación objetiva por signos, índices o módulos.",
+          "nota": "Ref. BOE-A-1994-28968 (vigencia 1995-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Inclusión en la base imponible del Impuesto sobre la Renta de las Personas Físicas de determinadas rentas positivas obtenidas por entidades no residentes.",
+          "nota": "Se deroga por la disposición derogatoria única.1.6 de la Ley 40/1998, de 9 de diciembre. Ref. BOE-A-1998-28472",
+          "derogado": true
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Gastos deducibles e incrementos y disminuciones de patrimonio.",
+          "nota": "Ref. BOE-A-1994-28968 (vigencia 1995-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Integración de los Impuestos sobre Sociedades y sobre la Renta de las Personas Físicas.",
+          "nota": "Ref. BOE-A-1994-28968 (vigencia 1995-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Rentas irregulares.",
+          "nota": "Ref. BOE-A-1994-28968 (vigencia 1995-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Comprobación de la situación patrimonial.",
+          "nota": "Ref. BOE-A-1994-28968 (vigencia 1995-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Bienes y derechos exentos.",
+          "nota": "Ref. BOE-A-1994-28968 (vigencia 1995-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Supuestos especiales de aplazamiento y fraccionamiento.",
+          "nota": "Ref. BOE-A-1994-28968 (vigencia 1995-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Deducción por doble imposición internacional en el Impuesto sobre Sociedades.",
+          "nota": "Ref. BOE-A-1994-28968 (vigencia 1995-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Inclusión en la base imponible del Impuesto sobre Sociedades de determinadas rentas positivas obtenidas por entidades no residentes.",
+          "nota": "Se deroga por la disposición derogatoria única.1.31 de la Ley 43/1995, de 27 de diciembre. Ref. BOE-A-1995-27752",
+          "derogado": true
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Deducción de gastos derivados de operaciones realizadas con personas o entidades residentes en paraísos fiscales.",
+          "nota": "Se deroga por la disposición derogatoria única.1.31 de la Ley 43/1995, de 27 de diciembre. Ref. BOE-A-1995-27752",
+          "derogado": true
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Valoración de las operaciones realizadas con personas o entidades residentes en paraísos fiscales.",
+          "nota": "Se deroga por la disposición derogatoria única.1.31 de la Ley 43/1995, de 27 de diciembre. Ref. BOE-A-1995-27752",
+          "derogado": true
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Exenciones.",
+          "nota": "Ref. BOE-A-1994-28968 (vigencia 1995-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Lugar de realización de las prestaciones de servicios. Reglas especiales.",
+          "nota": "Ref. BOE-A-1994-28968 (vigencia 1995-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Deducciones.",
+          "nota": "Ref. BOE-A-1994-28968 (vigencia 1995-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Agencias de viaje.",
+          "nota": "Ref. BOE-A-1994-28968 (vigencia 1995-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Régimen especial de bienes usados, objetos de arte, antigüedades y objetos de colección.",
+          "nota": "Ref. BOE-A-1994-28968 (vigencia 1995-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Devoluciones en los Impuestos especiales sobre el Alcohol y las Bebidas Alcohólicas.",
+          "nota": "Ref. BOE-A-1994-28968 (vigencia 1995-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Exenciones, devoluciones y tipos reducidos del Impuesto sobre Hidrocarburos.",
+          "nota": "Ref. BOE-A-1994-28968 (vigencia 1995-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Impuesto especial sobre Determinados Medios de Transporte.",
+          "nota": "Ref. BOE-A-1994-28968 (vigencia 1995-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Impuesto sobre Vehículos de Tracción Mecánica.",
+          "nota": "Ref. BOE-A-1994-28968 (vigencia 1995-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Impuesto sobre el Incremento de Valor de los Terrenos de Naturaleza Urbana.",
+          "nota": "Ref. BOE-A-1994-28968 (vigencia 1995-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Impuesto sobre Actividades Económicas.",
+          "nota": "Ref. BOE-A-1994-28968 (vigencia 1995-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Tasas por expedición de permisos de trabajo a ciudadanos extranjeros.",
+          "nota": "Ref. BOE-A-1994-28968 (vigencia 1995-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-25",
+          "titulo": "Artículo 25. Tasas exigibles por los servicios y actividades realizados por la Dirección General de la Policía y por el Organismo autónomo Jefatura Central de Tráfico, dependientes del Ministerio de Justicia e Interior.",
+          "nota": "Ref. BOE-A-1994-28968 (vigencia 1995-01-01)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false
+    },
+    "BOE-A-2024-22929": {
+      "idBoe": "BOE-A-2024-22929",
+      "titulo": "Real Decreto 1118/2024, de 5 de noviembre, por el que se aprueba el Estatuto de la Agencia Estatal de Administración Digital.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20241105",
+      "fechaPublicacion": "20241106",
+      "fechaActualizacionBoe": "20261019T075628Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20241107",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2024/11/05/1118",
+      "indiceScript": "leyes/BOE-A-2024-22929/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 39,
+      "totalBloques": 9,
+      "articulosConHistorial": 6,
+      "modificadosUltimaPasada": 39,
+      "ultimosCambios": [
+        {
+          "slug": "articulo-unico-aprobacion-del-estatuto-de-la-agencia-estatal",
+          "titulo": "Artículo único. Aprobación del Estatuto de la Agencia Estatal de Administración Digital.",
+          "nota": "Ref. BOE-A-2024-22929 (vigencia 2024-11-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Naturaleza jurídica, adscripción y sede.",
+          "nota": "Ref. BOE-A-2024-22929 (vigencia 2024-11-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Fines de la Agencia.",
+          "nota": "Ref. BOE-A-2024-22929 (vigencia 2024-11-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Régimen jurídico.",
+          "nota": "Ref. BOE-A-2024-22929 (vigencia 2024-11-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Principios de actuación de la Agencia.",
+          "nota": "Ref. BOE-A-2024-22929 (vigencia 2024-11-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Colaboración administrativa.",
+          "nota": "Ref. BOE-A-2024-22929 (vigencia 2024-11-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Disposiciones y actos administrativos.",
+          "nota": "Ref. BOE-A-2024-22929 (vigencia 2024-11-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Funciones.",
+          "nota": "Ref. BOE-A-2024-22929 (vigencia 2024-11-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Órganos de gobierno.",
+          "nota": "Ref. BOE-A-2024-22929 (vigencia 2024-11-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. La Presidencia.",
+          "nota": "Ref. BOE-A-2024-22929 (vigencia 2024-11-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. El Consejo Rector.",
+          "nota": "Ref. BOE-A-2024-22929 (vigencia 2024-11-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Funciones del Consejo Rector.",
+          "nota": "Ref. BOE-A-2024-22929 (vigencia 2024-11-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. La Secretaría del Consejo Rector.",
+          "nota": "Ref. BOE-A-2024-22929 (vigencia 2024-11-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. La Dirección.",
+          "nota": "Se modifica el apartado 5 por el art. 18.4 del Real Decreto 466/2026, de 10 de junio. Ref. BOE-A-2026-12711#ad-9",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. La Comisión de Control.",
+          "nota": "Ref. BOE-A-2024-22929 (vigencia 2024-11-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Estructura básica.",
+          "nota": "Se modifica por el art. 18.5 del Real Decreto 466/2026, de 10 de junio. Ref. BOE-A-2026-12711#ad-9",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. La Dirección de Administración Digital.",
+          "nota": "Se modifica por el art. 18.6 del Real Decreto 466/2026, de 10 de junio. Ref. BOE-A-2026-12711#ad-9",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. La Dirección de Prestación de Infraestructuras y Operaciones.",
+          "nota": "Se añade el ordinal 5.º al apartado b) por el art. 18.7 del Real Decreto 466/2026, de 10 de junio. Ref. BOE-A-2026-12711#ad-9",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. La Dirección de Ciberseguridad.",
+          "nota": "Se modifica el título, el primer párrafo, se añade el ordinal 10.º en el apartado a) y se suprime la letra c) por el art. 18.8 del Real Decreto 466/2026, de 10 de junio. Ref. BOE-A-2026-12711#ad-9",
+          "derogado": false
+        },
+        {
+          "slug": "art-18-bis",
+          "titulo": "Artículo 18 bis. La Dirección de Tecnologías Disruptivas e Integridad de los Datos.",
+          "nota": "Se añade por el art. 18.9 del Real Decreto 466/2026, de 10 de junio. Ref. BOE-A-2026-12711#ad-9",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Secretaría General.",
+          "nota": "Se modifica por el art. 18.10 del Real Decreto 466/2026, de 10 de junio. Ref. BOE-A-2026-12711#ad-9",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Naturaleza y finalidad.",
+          "nota": "Ref. BOE-A-2024-22929 (vigencia 2024-11-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Contenido.",
+          "nota": "Ref. BOE-A-2024-22929 (vigencia 2024-11-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Modificaciones y adaptaciones anuales.",
+          "nota": "Ref. BOE-A-2024-22929 (vigencia 2024-11-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Contratación.",
+          "nota": "Ref. BOE-A-2024-22929 (vigencia 2024-11-07)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false
+    },
+    "BOE-A-2023-3511": {
+      "idBoe": "BOE-A-2023-3511",
+      "titulo": "Real Decreto 35/2023, de 24 de enero, por el que se aprueba la revisión de los planes hidrológicos de las demarcaciones hidrográficas del Cantábrico Occidental, Guadalquivir, Ceuta, Melilla, Segura y Júcar, y de la parte española de las demarcaciones hidrográficas del Cantábrico Oriental, Miño-Sil, Duero, Tajo, Guadiana y Ebro.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20230124",
+      "fechaPublicacion": "20230210",
+      "fechaActualizacionBoe": "20261019T061513Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20230211",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2023/01/24/35",
+      "indiceScript": "leyes/BOE-A-2023-3511/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 617,
+      "totalBloques": 44,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 617,
+      "ultimosCambios": [
+        {
+          "slug": "articulo-unico-aprobacion-de-los-planes-hidrologicos-de-las-",
+          "titulo": "Artículo único. Aprobación de los planes hidrológicos de las demarcaciones intercomunitarias para el tercer ciclo de planificación.",
+          "nota": "Ref. BOE-A-2023-3511 (vigencia 2023-02-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Ámbito territorial del plan hidrológico.",
+          "nota": "Ref. BOE-A-2023-3511 (vigencia 2023-02-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Naturaleza jurídica y carácter de las determinaciones normativas.",
+          "nota": "Ref. BOE-A-2023-3511 (vigencia 2023-02-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Definición de los sistemas de explotación de recursos.",
+          "nota": "Ref. BOE-A-2023-3511 (vigencia 2023-02-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Adaptación al cambio climático.",
+          "nota": "Ref. BOE-A-2023-3511 (vigencia 2023-02-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Delimitación de la demarcación, de los sistemas de explotación y de las masas de agua.",
+          "nota": "Ref. BOE-A-2023-3511 (vigencia 2023-02-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-1-2",
+          "titulo": "Artículo 1. Ámbito territorial del Plan Hidrológico.",
+          "nota": "Ref. BOE-A-2023-3511 (vigencia 2023-02-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2-2",
+          "titulo": "Artículo 2. Definición de los sistemas de explotación de recursos.",
+          "nota": "Ref. BOE-A-2023-3511 (vigencia 2023-02-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3-2",
+          "titulo": "Artículo 3. Sistema de información de la demarcación hidrográfica.",
+          "nota": "Ref. BOE-A-2023-3511 (vigencia 2023-02-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4-2",
+          "titulo": "Artículo 4. Adaptación al cambio climático.",
+          "nota": "Ref. BOE-A-2023-3511 (vigencia 2023-02-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-1-3",
+          "titulo": "Artículo 1. Ámbito territorial del Plan Hidrológico.",
+          "nota": "Ref. BOE-A-2023-3511 (vigencia 2023-02-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2-3",
+          "titulo": "Artículo 2. Definición de los sistemas de explotación de recursos.",
+          "nota": "Ref. BOE-A-2023-3511 (vigencia 2023-02-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3-3",
+          "titulo": "Artículo 3. Sistema de Información Geográfica de la Demarcación. Delimitación de la demarcación, de los sistemas de explotación y de las masas de agua.",
+          "nota": "Ref. BOE-A-2023-3511 (vigencia 2023-02-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4-3",
+          "titulo": "Artículo 4. Adaptación al cambio climático.",
+          "nota": "Ref. BOE-A-2023-3511 (vigencia 2023-02-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-1-4",
+          "titulo": "Artículo 1. Ámbito territorial del Plan Hidrológico.",
+          "nota": "Ref. BOE-A-2023-3511 (vigencia 2023-02-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2-4",
+          "titulo": "Artículo 2. Definición de los sistemas de explotación de recursos.",
+          "nota": "Ref. BOE-A-2023-3511 (vigencia 2023-02-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3-4",
+          "titulo": "Artículo 3. Delimitación de la demarcación, de los sistemas de explotación y de las masas de agua.",
+          "nota": "Ref. BOE-A-2023-3511 (vigencia 2023-02-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4-4",
+          "titulo": "Artículo 4. Adaptación al cambio climático.",
+          "nota": "Ref. BOE-A-2023-3511 (vigencia 2023-02-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-1-5",
+          "titulo": "Artículo 1. Ámbito territorial del Plan Hidrológico.",
+          "nota": "Ref. BOE-A-2023-3511 (vigencia 2023-02-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2-5",
+          "titulo": "Artículo 2. Definición de los sistemas de explotación de recursos.",
+          "nota": "Ref. BOE-A-2023-3511 (vigencia 2023-02-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3-5",
+          "titulo": "Artículo 3. Delimitación de demarcación, de los sistemas de explotación y de las masas de agua.",
+          "nota": "Ref. BOE-A-2023-3511 (vigencia 2023-02-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4-5",
+          "titulo": "Artículo 4. Adaptación al cambio climático.",
+          "nota": "Ref. BOE-A-2023-3511 (vigencia 2023-02-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-1-6",
+          "titulo": "Artículo 1. Ámbito territorial del Plan Hidrológico.",
+          "nota": "Ref. BOE-A-2023-3511 (vigencia 2023-02-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2-6",
+          "titulo": "Artículo 2. Definición de los sistemas de explotación de recursos.",
+          "nota": "Ref. BOE-A-2023-3511 (vigencia 2023-02-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3-6",
+          "titulo": "Artículo 3. Delimitación de la demarcación, de los sistemas de explotación y de las masas de agua.",
+          "nota": "Ref. BOE-A-2023-3511 (vigencia 2023-02-11)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false
+    },
+    "BOE-A-1981-12421": {
+      "idBoe": "BOE-A-1981-12421",
+      "titulo": "Real Decreto 1011/1981, de 10 de abril, por el que se aprueba la Reglamentación Técnico-Sanitaria para la elaboración, circulación y comercio de grasas comestibles (animales, vegetales y anhidras), margarinas, minarinas y preparados grasos.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "19810410",
+      "fechaPublicacion": "19810601",
+      "fechaActualizacionBoe": "20261016T121940Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "19810621",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/1981/04/10/1011",
+      "indiceScript": "leyes/BOE-A-1981-12421/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 36,
+      "totalBloques": 11,
+      "articulosConHistorial": 19,
+      "modificadosUltimaPasada": 36,
+      "ultimosCambios": [
+        {
+          "slug": "articulo-unico",
+          "titulo": "Artículo único.",
+          "nota": "Ref. BOE-A-1981-12421 (vigencia 1981-06-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1.",
+          "nota": "Ref. BOE-A-1981-12421 (vigencia 1981-06-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Grasas comestibles.",
+          "nota": "Ref. BOE-A-1981-12421 (vigencia 1981-06-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Grasas animales.",
+          "nota": "Ref. BOE-A-1981-12421 (vigencia 1981-06-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Grasas vegetales.",
+          "nota": "Se deroga el punto 5 por la disposición derogatoria.b) del Real Decreto 1086/2020, de 9 de diciembre. Ref. BOE-A-2020-15872#dd",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Grasas anhidras.",
+          "nota": "Ref. BOE-A-1981-12421 (vigencia 1981-06-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Margarina.",
+          "nota": "Ref. BOE-A-1981-12421 (vigencia 1981-06-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Minarina.",
+          "nota": "Ref. BOE-A-1981-12421 (vigencia 1981-06-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Preparados grasos.",
+          "nota": "Se modifica por el art. 2.1 del Real Decreto 142/2026, de 25 de febrero. Ref. BOE-A-2026-4519",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Definiciones complementarias. Ingrediente fundamental.",
+          "nota": "Se suprime por el art. 2.2 del Real Decreto 142/2026, de 25 de febrero. Ref. BOE-A-2026-4519",
+          "derogado": true
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Requisitos industriales.",
+          "nota": "Téngase en cuenta que queda derogado este artículo, en todo lo referente a las grasas animales fundidas, por la disposición derogatoria única.6 del Real Decreto 1904/1993, de 29 de octubre. Ref. BOE-A-1994-3253.",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Requisitos higiénico-sanitarios.",
+          "nota": "Téngase en cuenta que queda derogado este artículo, en todo lo referente a las grasas animales fundidas, por la disposición derogatoria única.6 del Real Decreto 1904/1993, de 29 de octubre. Ref. BOE-A-1994-3253.",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Condiciones generales de los materiales.",
+          "nota": "Téngase en cuenta que queda derogado este artículo, en todo lo referente a las grasas animales fundidas, por la disposición derogatoria única.6 del Real Decreto 1904/1993, de 29 de octubre. Ref. BOE-A-1994-3253.",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Condiciones generales referentes al personal.",
+          "nota": "Téngase en cuenta que queda derogado este artículo, en todo lo referente a las grasas animales fundidas, por la disposición derogatoria única.6 del Real Decreto 1904/1993, de 29 de octubre. Ref. BOE-A-1994-3253.",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Articulo 14. Identificación de la industria.",
+          "nota": "Se deroga por el art. 10 del Real Decreto 176/2013, de 8 de marzo. Ref. BOE-A-2013-3402#a1-2.",
+          "derogado": true
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Articulo 15. Grasas comestibles.",
+          "nota": "Se derogan los límites de metales pesados por el art. 10 del Real Decreto 176/2013, de 8 de marzo. Ref. BOE-A-2013-3402#a1-2.",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Articulo 16. Grasa de cerdo.",
+          "nota": "Se derogan los límites de metales pesados por el art. 10 del Real Decreto 176/2013, de 8 de marzo. Ref. BOE-A-2013-3402#a1-2.",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Articulo 17. Sebos alimenticios.",
+          "nota": "Se derogan los límites de metales pesados por el art. 10 del Real Decreto 176/2013, de 8 de marzo. Ref. BOE-A-2013-3402#a1-2.",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Articulo 18. Otras grasas animales.",
+          "nota": "Se suprime por el art. 2.2 del Real Decreto 142/2026, de 25 de febrero. Ref. BOE-A-2026-4519",
+          "derogado": true
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Articulo 19. Manteca de coco.",
+          "nota": "Se derogan los límites de metales pesados por el art. 10 del Real Decreto 176/2013, de 8 de marzo. Ref. BOE-A-2013-3402#a1-2.",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Articulo 20. Grasa de palmiste.",
+          "nota": "Se derogan los límites de metales pesados por el art. 10 del Real Decreto 176/2013, de 8 de marzo. Ref. BOE-A-2013-3402#a1-2.",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Manteca de palma.",
+          "nota": "Se derogan los límites de metales pesados por el art. 10 del Real Decreto 176/2013, de 8 de marzo. Ref. BOE-A-2013-3402#a1-2.",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Manteca de cacao comestible.",
+          "nota": "Ref. BOE-A-1981-12421 (vigencia 1981-06-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Otras grasas vegetales.",
+          "nota": "Se suprime por el art. 2.2 del Real Decreto 142/2026, de 25 de febrero. Ref. BOE-A-2026-4519",
+          "derogado": true
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Grasas anhidras.",
+          "nota": "Ref. BOE-A-1981-12421 (vigencia 1981-06-21)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false
+    },
+    "BOE-A-2026-18509": {
+      "idBoe": "BOE-A-2026-18509",
+      "titulo": "Real Decreto 707/2026, de 2 de septiembre, por el que se aprueba el Reglamento de las condiciones básicas de accesibilidad cognitiva.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20260902",
+      "fechaPublicacion": "20260903",
+      "fechaActualizacionBoe": "20261016T110918Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20270102",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2026/09/02/707",
+      "indiceScript": "leyes/BOE-A-2026-18509/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 22,
+      "totalBloques": 5,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 22,
+      "ultimosCambios": [
+        {
+          "slug": "articulo-unico-aprobacion-del-reglamento-de-las-condiciones-",
+          "titulo": "Artículo único. Aprobación del Reglamento de las condiciones básicas de accesibilidad cognitiva.",
+          "nota": "Ref. BOE-A-2026-18509 (vigencia 2027-01-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2026-18509 (vigencia 2027-01-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Ámbito de aplicación.",
+          "nota": "Ref. BOE-A-2026-18509 (vigencia 2027-01-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Definiciones.",
+          "nota": "Ref. BOE-A-2026-18509 (vigencia 2027-01-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Principios.",
+          "nota": "Ref. BOE-A-2026-18509 (vigencia 2027-01-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Requisitos generales sobre información y comunicación.",
+          "nota": "Ref. BOE-A-2026-18509 (vigencia 2027-01-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Telecomunicaciones y sociedad de la información.",
+          "nota": "Ref. BOE-A-2026-18509 (vigencia 2027-01-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Espacios públicos urbanizados, infraestructuras y edificación.",
+          "nota": "Ref. BOE-A-2026-18509 (vigencia 2027-01-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Transportes.",
+          "nota": "Ref. BOE-A-2026-18509 (vigencia 2027-01-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Bienes y servicios a disposición del público.",
+          "nota": "Ref. BOE-A-2026-18509 (vigencia 2027-01-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Relaciones con las Administraciones Públicas.",
+          "nota": "Ref. BOE-A-2026-18509 (vigencia 2027-01-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Administración de Justicia.",
+          "nota": "Ref. BOE-A-2026-18509 (vigencia 2027-01-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Participación en la vida pública y procesos electorales.",
+          "nota": "Ref. BOE-A-2026-18509 (vigencia 2027-01-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Patrimonio cultural y patrimonio histórico.",
+          "nota": "Ref. BOE-A-2026-18509 (vigencia 2027-01-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Empleo.",
+          "nota": "Ref. BOE-A-2026-18509 (vigencia 2027-01-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Entorno rural.",
+          "nota": "Ref. BOE-A-2026-18509 (vigencia 2027-01-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Mujeres y niñas.",
+          "nota": "Ref. BOE-A-2026-18509 (vigencia 2027-01-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Ayudas públicas.",
+          "nota": "Ref. BOE-A-2026-18509 (vigencia 2027-01-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Actividades de información, campañas de toma de conciencia y acciones formativas.",
+          "nota": "Ref. BOE-A-2026-18509 (vigencia 2027-01-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Promoción de códigos de conducta y buenas prácticas.",
+          "nota": "Ref. BOE-A-2026-18509 (vigencia 2027-01-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Promoción de la investigación, desarrollo e innovación.",
+          "nota": "Ref. BOE-A-2026-18509 (vigencia 2027-01-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Régimen sancionador.",
+          "nota": "Ref. BOE-A-2026-18509 (vigencia 2027-01-02)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "20270102",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false
+    },
+    "BOE-A-1974-1358": {
+      "idBoe": "BOE-A-1974-1358",
+      "titulo": "Decreto 2263/1974, de 20 de julio, por el que se aprueba el Reglamento de Policía Sanitaria Mortuoria.",
+      "rango": "Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "19740720",
+      "fechaPublicacion": "19740817",
+      "fechaActualizacionBoe": "20261016T090640Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "19740906",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/d/1974/07/20/2263",
+      "indiceScript": "leyes/BOE-A-1974-1358/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 62,
+      "totalBloques": 1,
+      "articulosConHistorial": 1,
+      "modificadosUltimaPasada": 62,
+      "ultimosCambios": [
+        {
+          "slug": "articulo-unico",
+          "titulo": "Artículo único.",
+          "nota": "Ref. BOE-A-1974-1358 (vigencia 1974-09-06)",
+          "derogado": false
+        },
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1.",
+          "nota": "Ref. BOE-A-1974-1358 (vigencia 1974-09-06)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2.",
+          "nota": "Ref. BOE-A-1974-1358 (vigencia 1974-09-06)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3.",
+          "nota": "Ref. BOE-A-1974-1358 (vigencia 1974-09-06)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4.",
+          "nota": "Ref. BOE-A-1974-1358 (vigencia 1974-09-06)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5.",
+          "nota": "Ref. BOE-A-1974-1358 (vigencia 1974-09-06)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6.",
+          "nota": "Ref. BOE-A-1974-1358 (vigencia 1974-09-06)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7.",
+          "nota": "Ref. BOE-A-1974-1358 (vigencia 1974-09-06)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8.",
+          "nota": "Véase la Resolución de 20 de noviembre de 2014 por la que se determina la inclusión de la enfermedad por el virus del Ébola dentro del grupo I de clasificación. Ref. BOE-A-2014-12563.",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9.",
+          "nota": "Ref. BOE-A-1974-1358 (vigencia 1974-09-06)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10.",
+          "nota": "Ref. BOE-A-1974-1358 (vigencia 1974-09-06)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11.",
+          "nota": "Ref. BOE-A-1974-1358 (vigencia 1974-09-06)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12.",
+          "nota": "Ref. BOE-A-1974-1358 (vigencia 1974-09-06)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13.",
+          "nota": "Ref. BOE-A-1974-1358 (vigencia 1974-09-06)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14.",
+          "nota": "Ref. BOE-A-1974-1358 (vigencia 1974-09-06)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15.",
+          "nota": "Ref. BOE-A-1974-1358 (vigencia 1974-09-06)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16.",
+          "nota": "Ref. BOE-A-1974-1358 (vigencia 1974-09-06)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17.",
+          "nota": "Ref. BOE-A-1974-1358 (vigencia 1974-09-06)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18.",
+          "nota": "Ref. BOE-A-1974-1358 (vigencia 1974-09-06)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19.",
+          "nota": "Se deroga el párrafo 2 por la disposición final 3 del Real Decreto 2230/1982, de 18 de junio. Ref. BOE-A-1982-22965.",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20.",
+          "nota": "Ref. BOE-A-1974-1358 (vigencia 1974-09-06)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21.",
+          "nota": "Ref. BOE-A-1974-1358 (vigencia 1974-09-06)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22.",
+          "nota": "Ref. BOE-A-1974-1358 (vigencia 1974-09-06)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23.",
+          "nota": "Ref. BOE-A-1974-1358 (vigencia 1974-09-06)",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24.",
+          "nota": "Ref. BOE-A-1974-1358 (vigencia 1974-09-06)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false
+    },
+    "BOE-A-2021-20730": {
+      "idBoe": "BOE-A-2021-20730",
+      "titulo": "Real Decreto 1054/2021, de 30 de noviembre, por el que se establecen y regulan el Registro de operadores profesionales de vegetales, las medidas a cumplir por los operadores profesionales autorizados a expedir pasaportes fitosanitarios y las obligaciones de los operadores profesionales de material vegetal de reproducción, y se modifican diversos reales decretos en materia de agricultura.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20211130",
+      "fechaPublicacion": "20211216",
+      "fechaActualizacionBoe": "20261016T061931Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20211217",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2021/11/30/1054",
+      "indiceScript": "leyes/BOE-A-2021-20730/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 29,
+      "totalBloques": 6,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 29,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto y ámbito de aplicación.",
+          "nota": "Ref. BOE-A-2021-20730 (vigencia 2021-12-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Definiciones.",
+          "nota": "Ref. BOE-A-2021-20730 (vigencia 2021-12-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Registro de Operadores Profesionales de Vegetales (ROPVEG).",
+          "nota": "Ref. BOE-A-2021-20730 (vigencia 2021-12-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Operadores profesionales con obligación de registro y exenciones.",
+          "nota": "Ref. BOE-A-2021-20730 (vigencia 2021-12-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Clases de operadores registrados.",
+          "nota": "Ref. BOE-A-2021-20730 (vigencia 2021-12-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Procedimiento de registro de operadores e inscripción de sus instalaciones en el ROPVEG.",
+          "nota": "Ref. BOE-A-2021-20730 (vigencia 2021-12-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Actualización de datos de registro en el ROPVEG.",
+          "nota": "Ref. BOE-A-2021-20730 (vigencia 2021-12-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Número de registro.",
+          "nota": "Ref. BOE-A-2021-20730 (vigencia 2021-12-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Contenido del registro.",
+          "nota": "Ref. BOE-A-2021-20730 (vigencia 2021-12-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Declaraciones a presentar por el operador profesional registrado.",
+          "nota": "Ref. BOE-A-2021-20730 (vigencia 2021-12-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Tipos de productores.",
+          "nota": "Ref. BOE-A-2021-20730 (vigencia 2021-12-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Solicitud de autorización para la producción.",
+          "nota": "Ref. BOE-A-2021-20730 (vigencia 2021-12-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Condiciones para la autorización de los productores en función de su tipología.",
+          "nota": "Téngase en cuenta que los apartados 2.c).1.º y 3.b).1.º entran en vigor el 2 de enero de 2027, según establece la disposición final séptima.",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Autorización de productores.",
+          "nota": "Ref. BOE-A-2021-20730 (vigencia 2021-12-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Obligaciones de los productores registrados y modificaciones.",
+          "nota": "Ref. BOE-A-2021-20730 (vigencia 2021-12-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Pasaporte fitosanitario.",
+          "nota": "Ref. BOE-A-2021-20730 (vigencia 2021-12-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Formato, contenido y expedición del pasaporte fitosanitario.",
+          "nota": "Ref. BOE-A-2021-20730 (vigencia 2021-12-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Substitución del pasaporte fitosanitario.",
+          "nota": "Ref. BOE-A-2021-20730 (vigencia 2021-12-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Invalidación y retirada del pasaporte fitosanitario.",
+          "nota": "Ref. BOE-A-2021-20730 (vigencia 2021-12-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Trazabilidad.",
+          "nota": "Ref. BOE-A-2021-20730 (vigencia 2021-12-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Código de trazabilidad del pasaporte fitosanitario.",
+          "nota": "Ref. BOE-A-2021-20730 (vigencia 2021-12-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Requisitos y obligaciones de los operadores profesionales autorizados para expedir pasaporte fitosanitario.",
+          "nota": "Ref. BOE-A-2021-20730 (vigencia 2021-12-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Inspecciones fitosanitarias por parte de las autoridades competentes de las comunidades autónomas en relación con el pasaporte fitosanitario.",
+          "nota": "Ref. BOE-A-2021-20730 (vigencia 2021-12-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Colocación del pasaporte fitosanitario.",
+          "nota": "Ref. BOE-A-2021-20730 (vigencia 2021-12-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-25",
+          "titulo": "Artículo 25. Medidas que deben cumplir los operadores profesionales para proteger los vegetales especificados de plagas cuarentenarias.",
+          "nota": "Ref. BOE-A-2021-20730 (vigencia 2021-12-17)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false
+    },
+    "BOE-A-2020-9272": {
+      "idBoe": "BOE-A-2020-9272",
+      "titulo": "Real Decreto 736/2020, de 4 de agosto, por el que se regula la contabilización de consumos individuales en instalaciones térmicas de edificios.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20200804",
+      "fechaPublicacion": "20200806",
+      "fechaActualizacionBoe": "20261016T061045Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20200807",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2020/08/04/736",
+      "indiceScript": "leyes/BOE-A-2020-9272/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 10,
+      "totalBloques": 1,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 10,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2020-9272 (vigencia 2020-08-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Ámbito de aplicación.",
+          "nota": "Ref. BOE-A-2020-9272 (vigencia 2020-08-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Obligación de instalación de equipos de contabilización individualizada.",
+          "nota": "Ref. BOE-A-2020-9272 (vigencia 2020-08-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Determinación de la viabilidad técnica y rentabilidad económica de la instalación de equipos para la contabilización individualizada del consumo de calefacción.",
+          "nota": "Ref. BOE-A-2020-9272 (vigencia 2020-08-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Determinación de la viabilidad técnica y rentabilidad económica de la instalación de equipos para la contabilización individualizada del consumo de refrigeración.",
+          "nota": "Ref. BOE-A-2020-9272 (vigencia 2020-08-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Obligaciones de lectura de los equipos de contabilización, información al consumidor y reparto de costes.",
+          "nota": "Ref. BOE-A-2020-9272 (vigencia 2020-08-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Documentación justificativa.",
+          "nota": "Ref. BOE-A-2020-9272 (vigencia 2020-08-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Responsabilidad de su aplicación.",
+          "nota": "Ref. BOE-A-2020-9272 (vigencia 2020-08-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Empresas habilitadas.",
+          "nota": "Ref. BOE-A-2020-9272 (vigencia 2020-08-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Régimen sancionador.",
+          "nota": "Ref. BOE-A-2020-9272 (vigencia 2020-08-07)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false
+    },
+    "BOE-A-2018-1869": {
+      "idBoe": "BOE-A-2018-1869",
+      "titulo": "Real Decreto 50/2018, de 2 de febrero, por el que se desarrollan las normas de control de subproductos animales no destinados al consumo humano y de sanidad animal, en la práctica cinegética de caza mayor.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20180202",
+      "fechaPublicacion": "20180212",
+      "fechaActualizacionBoe": "20261015T120416Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20180701",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2018/02/02/50",
+      "indiceScript": "leyes/BOE-A-2018-1869/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 11,
+      "totalBloques": 1,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 11,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2018-1869 (vigencia 2018-07-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Ámbito de aplicación.",
+          "nota": "Ref. BOE-A-2018-1869 (vigencia 2018-07-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Definiciones.",
+          "nota": "Ref. BOE-A-2018-1869 (vigencia 2018-07-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Requisitos específicos para la autorización de gestión de subproductos animales no destinados al consumo humano en relación con las actividades cinegéticas.",
+          "nota": "Ref. BOE-A-2018-1869 (vigencia 2018-07-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Transporte y eliminación del material de riesgo de categoría 1.",
+          "nota": "Ref. BOE-A-2018-1869 (vigencia 2018-07-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Transporte y eliminación de material de riesgo de la categoría 2.",
+          "nota": "Ref. BOE-A-2018-1869 (vigencia 2018-07-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Transporte y eliminación de material de riesgo de la categoría 3.",
+          "nota": "Ref. BOE-A-2018-1869 (vigencia 2018-07-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Comarcas de especial riesgo.",
+          "nota": "Ref. BOE-A-2018-1869 (vigencia 2018-07-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Funciones del veterinario oficial, autorizado o del cazador con formación específica en sanidad animal autorizado por la Comunidad Autónoma en actividades cinegéticas de caza mayor.",
+          "nota": "Ref. BOE-A-2018-1869 (vigencia 2018-07-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Controles.",
+          "nota": "Ref. BOE-A-2018-1869 (vigencia 2018-07-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Infracciones y sanciones.",
+          "nota": "Ref. BOE-A-2018-1869 (vigencia 2018-07-01)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false
+    },
+    "BOE-A-2018-17135": {
+      "idBoe": "BOE-A-2018-17135",
+      "titulo": "Real Decreto 1449/2018, de 14 de diciembre, por el que se establece el coeficiente reductor de la edad de jubilación en favor de los policías locales al servicio de las entidades que integran la Administración local.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20181214",
+      "fechaPublicacion": "20181215",
+      "fechaActualizacionBoe": "20261015T120236Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20190102",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2018/12/14/1449",
+      "indiceScript": "leyes/BOE-A-2018-17135/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 6,
+      "totalBloques": 1,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 6,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Ámbito subjetivo de aplicación.",
+          "nota": "Ref. BOE-A-2018-17135 (vigencia 2019-01-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Reducción de la edad de jubilación.",
+          "nota": "Ref. BOE-A-2018-17135 (vigencia 2019-01-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Cómputo del tiempo trabajado.",
+          "nota": "Ref. BOE-A-2018-17135 (vigencia 2019-01-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Consideración como cotizado del tiempo de reducción.",
+          "nota": "Ref. BOE-A-2018-17135 (vigencia 2019-01-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Efectos del coeficiente reductor.",
+          "nota": "Ref. BOE-A-2018-17135 (vigencia 2019-01-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Cotización adicional.",
+          "nota": "Ref. BOE-A-2018-17135 (vigencia 2019-01-02)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false
+    },
+    "BOE-A-1997-1853": {
+      "idBoe": "BOE-A-1997-1853",
+      "titulo": "Real Decreto 39/1997, de 17 de enero, por el que se aprueba el Reglamento de los Servicios de Prevención.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "19970117",
+      "fechaPublicacion": "19970131",
+      "fechaActualizacionBoe": "20261015T114214Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "19970331",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/1997/01/17/39",
+      "indiceScript": "leyes/BOE-A-1997-1853/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 42,
+      "totalBloques": 2,
+      "articulosConHistorial": 27,
+      "modificadosUltimaPasada": 42,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Integración de la actividad preventiva en la empresa.",
+          "nota": "Se modifica por el art. 1.1 del Real Decreto 604/2006, de 19 de mayo. Ref. BOE-A-2006-9379",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Plan de prevención de riesgos laborales.",
+          "nota": "Se añade el apartado 4 por el art. 1.1 del Real Decreto 337/2010, de 19 de marzo. Ref. BOE-A-2010-4765",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Definición.",
+          "nota": "Ref. BOE-A-1997-1853 (vigencia 1997-03-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Contenido general de la evaluación.",
+          "nota": "Se modifica el apartado 1.b) por el art. único.1 del Real Decreto 298/2009, de 6 de marzo. Ref. BOE-A-2009-3905",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Procedimiento.",
+          "nota": "Ref. BOE-A-1997-1853 (vigencia 1997-03-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Revisión.",
+          "nota": "Ref. BOE-A-1997-1853 (vigencia 1997-03-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Documentación.",
+          "nota": "Se modifica el párrafo primero por el art. 1.3 del Real Decreto 604/2006, de 19 de mayo. Ref. BOE-A-2006-9379",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Necesidad de la planificación.",
+          "nota": "Ref. BOE-A-1997-1853 (vigencia 1997-03-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Contenido.",
+          "nota": "Ref. BOE-A-1997-1853 (vigencia 1997-03-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Modalidades.",
+          "nota": "Ref. BOE-A-1997-1853 (vigencia 1997-03-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Asunción personal por el empresario de la actividad preventiva.",
+          "nota": "Se modifica el apartado 1.a) por el art. único.1 del Real Decreto 899/2015, de 9 de octubre. Ref. BOE-A-2015-10926.",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Designación de trabajadores.",
+          "nota": "Ref. BOE-A-1997-1853 (vigencia 1997-03-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Capacidad y medios de los trabajadores designados.",
+          "nota": "Ref. BOE-A-1997-1853 (vigencia 1997-03-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Servicio de prevención propio.",
+          "nota": "Ref. BOE-A-1997-1853 (vigencia 1997-03-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Organización y medios de los servicios de prevención propios.",
+          "nota": "Se modifica el apartado 5 por el art. 1.3 del Real Decreto 337/2010, de 19 de marzo. Ref. BOE-A-2010-4765",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Servicios de prevención ajenos.",
+          "nota": "Se modifica el apartado 2 por el art. 1.4 del Real Decreto 604/2006, de 19 de mayo. Ref. BOE-A-2006-9379",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Requisitos de las entidades especializadas para poder actuar como servicios de prevención ajenos.",
+          "nota": "Se modifica por el art. 1.4 del Real Decreto 337/2010, de 19 de marzo. Ref. BOE-A-2010-4765",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Recursos materiales y humanos de las entidades especializadas que actúen como servicios de prevención ajenos.",
+          "nota": "Se modifica por el art. único.2 del Real Decreto 899/2015, de 9 de octubre. Ref. BOE-A-2015-10926.",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Funciones de las entidades especializadas que actúen como servicios de prevención.",
+          "nota": "Se modifica el apartado 2 por el art. 1.6 del Real Decreto 337/2010, de 19 de marzo. Ref. BOE-A-2010-4765",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Concierto de la actividad preventiva.",
+          "nota": "Se modifica por el art. 1.7 del Real Decreto 337/2010, de 19 de marzo. Ref. BOE-A-2010-4765",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Servicios de prevención mancomunados.",
+          "nota": "Se modifica por el art. 1.8 del Real Decreto 337/2010, de 19 de marzo. Ref. BOE-A-2010-4765",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Actuación de las Mutuas de Accidentes de Trabajo y Enfermedades Profesionales de la Seguridad Social como servicios de prevención.",
+          "nota": "Se añade el párrafo segundo por el art. 2 del Real Decreto 688/2005, de 10 de junio. Ref. BOE-A-2005-9877",
+          "derogado": false
+        },
+        {
+          "slug": "art-22-bis",
+          "titulo": "Artículo 22 bis. Presencia de los recursos preventivos.",
+          "nota": "Se añade por el art. 1.8 del Real Decreto 604/2006, de 19 de mayo. Ref. BOE-A-2006-9379",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Solicitud de acreditación.",
+          "nota": "Se modifica por el art. único.3 del Real Decreto 899/2015, de 9 de octubre. Ref. BOE-A-2015-10926.",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Autoridad competente.",
+          "nota": "Se modifica por el art. 1.10 del Real Decreto 337/2010, de 19 de marzo. Ref. BOE-A-2010-4765",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false
+    },
+    "BOE-A-2008-18702": {
+      "idBoe": "BOE-A-2008-18702",
+      "titulo": "Real Decreto 1837/2008, de 8 de noviembre, por el que se incorporan al ordenamiento jurídico español la Directiva 2005/36/CE, del Parlamento Europeo y del Consejo, de 7 de septiembre de 2005, y la Directiva 2006/100/CE, del Consejo, de 20 de noviembre de 2006, relativas al reconocimiento de cualificaciones profesionales, así como a determinados aspectos del ejercicio de la profesión de abogado.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20081108",
+      "fechaPublicacion": "20081120",
+      "fechaActualizacionBoe": "20261015T103653Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20081121",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2008/11/08/1837",
+      "indiceScript": "leyes/BOE-A-2008-18702/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 76,
+      "totalBloques": 5,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 76,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2008-18702 (vigencia 2008-11-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Ámbito de aplicación.",
+          "nota": "Ref. BOE-A-2008-18702 (vigencia 2008-11-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Efectos del reconocimiento.",
+          "nota": "Ref. BOE-A-2008-18702 (vigencia 2008-11-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Profesión regulada.",
+          "nota": "Ref. BOE-A-2008-18702 (vigencia 2008-11-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Cualificación profesional.",
+          "nota": "Ref. BOE-A-2008-18702 (vigencia 2008-11-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Título de formación.",
+          "nota": "Ref. BOE-A-2008-18702 (vigencia 2008-11-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Autoridad competente.",
+          "nota": "Ref. BOE-A-2008-18702 (vigencia 2008-11-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Formación regulada.",
+          "nota": "Ref. BOE-A-2008-18702 (vigencia 2008-11-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Experiencia profesional.",
+          "nota": "Ref. BOE-A-2008-18702 (vigencia 2008-11-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Periodo de prácticas y prueba de aptitud.",
+          "nota": "Ref. BOE-A-2008-18702 (vigencia 2008-11-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Personal directivo de empresa.",
+          "nota": "Ref. BOE-A-2008-18702 (vigencia 2008-11-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Principio de libre prestación de servicios.",
+          "nota": "Ref. BOE-A-2008-18702 (vigencia 2008-11-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Declaración previa en los casos de desplazamiento.",
+          "nota": "Ref. BOE-A-2008-18702 (vigencia 2008-11-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Dispensas.",
+          "nota": "Ref. BOE-A-2008-18702 (vigencia 2008-11-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Verificación previa en profesiones que tengan implicaciones para la salud o seguridad pública.",
+          "nota": "Ref. BOE-A-2008-18702 (vigencia 2008-11-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Cooperación administrativa.",
+          "nota": "Ref. BOE-A-2008-18702 (vigencia 2008-11-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Información de carácter suplementario para los destinatarios del servicio.",
+          "nota": "Ref. BOE-A-2008-18702 (vigencia 2008-11-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Ámbito de aplicación.",
+          "nota": "Ref. BOE-A-2008-18702 (vigencia 2008-11-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Niveles de cualificación profesional.",
+          "nota": "Ref. BOE-A-2008-18702 (vigencia 2008-11-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Formaciones equiparadas.",
+          "nota": "Ref. BOE-A-2008-18702 (vigencia 2008-11-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Condiciones para el reconocimiento.",
+          "nota": "Ref. BOE-A-2008-18702 (vigencia 2008-11-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Medidas compensatorias.",
+          "nota": "Ref. BOE-A-2008-18702 (vigencia 2008-11-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Prueba de aptitud.",
+          "nota": "Ref. BOE-A-2008-18702 (vigencia 2008-11-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Periodo de prácticas.",
+          "nota": "Ref. BOE-A-2008-18702 (vigencia 2008-11-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-25",
+          "titulo": "Artículo 25. Dispensa de medidas compensatorias en virtud de plataformas comunes.",
+          "nota": "Ref. BOE-A-2008-18702 (vigencia 2008-11-21)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false
+    },
+    "BOE-A-2013-9212": {
+      "idBoe": "BOE-A-2013-9212",
+      "titulo": "Real Decreto 657/2013, de 30 de agosto, por el que se aprueba el Estatuto Orgánico de la Comisión Nacional de los Mercados y la Competencia.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20130830",
+      "fechaPublicacion": "20130831",
+      "fechaActualizacionBoe": "20261015T092118Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20130901",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2013/08/30/657",
+      "indiceScript": "leyes/BOE-A-2013-9212/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 49,
+      "totalBloques": 6,
+      "articulosConHistorial": 1,
+      "modificadosUltimaPasada": 49,
+      "ultimosCambios": [
+        {
+          "slug": "articulo-unico-aprobacion-del-estatuto-organico-de-la-comisi",
+          "titulo": "Artículo único. Aprobación del Estatuto Orgánico de la Comisión Nacional de los Mercados y la Competencia.",
+          "nota": "Ref. BOE-A-2013-9212 (vigencia 2013-09-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Naturaleza y régimen jurídico.",
+          "nota": "Ref. BOE-A-2013-9212 (vigencia 2013-09-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Autonomía e independencia.",
+          "nota": "Ref. BOE-A-2013-9212 (vigencia 2013-09-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Objeto.",
+          "nota": "Ref. BOE-A-2013-9212 (vigencia 2013-09-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Coordinación y cooperación institucional.",
+          "nota": "Ref. BOE-A-2013-9212 (vigencia 2013-09-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Funciones.",
+          "nota": "Ref. BOE-A-2013-9212 (vigencia 2013-09-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. El Consejo de la Comisión Nacional de los Mercados y la Competencia.",
+          "nota": "Ref. BOE-A-2013-9212 (vigencia 2013-09-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Composición del Consejo de la Comisión Nacional de los Mercados y la Competencia.",
+          "nota": "Ref. BOE-A-2013-9212 (vigencia 2013-09-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Funciones del Consejo de la Comisión Nacional de los Mercados y la Competencia.",
+          "nota": "Ref. BOE-A-2013-9212 (vigencia 2013-09-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. El Secretario del Consejo.",
+          "nota": "Ref. BOE-A-2013-9212 (vigencia 2013-09-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Funciones de la Secretaría del Consejo.",
+          "nota": "Ref. BOE-A-2013-9212 (vigencia 2013-09-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Estructura de la Secretaría del Consejo.",
+          "nota": "Ref. BOE-A-2013-9212 (vigencia 2013-09-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Funciones del Pleno.",
+          "nota": "Ref. BOE-A-2013-9212 (vigencia 2013-09-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Composición de las Salas del Consejo de la Comisión Nacional de los Mercados y la Competencia.",
+          "nota": "Ref. BOE-A-2013-9212 (vigencia 2013-09-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Funciones e Informes de las Salas del Consejo de la Comisión Nacional de los Mercados y la Competencia.",
+          "nota": "Ref. BOE-A-2013-9212 (vigencia 2013-09-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. El Presidente de la Comisión Nacional de los Mercados y la Competencia.",
+          "nota": "Ref. BOE-A-2013-9212 (vigencia 2013-09-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. El Vicepresidente de la Comisión Nacional de los Mercados y la Competencia.",
+          "nota": "Ref. BOE-A-2013-9212 (vigencia 2013-09-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. De las Direcciones de Instrucción.",
+          "nota": "Ref. BOE-A-2013-9212 (vigencia 2013-09-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. De los Directores de Instrucción.",
+          "nota": "Ref. BOE-A-2013-9212 (vigencia 2013-09-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Funciones de la Dirección de Competencia.",
+          "nota": "Ref. BOE-A-2013-9212 (vigencia 2013-09-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Estructura de la Dirección de Competencia.",
+          "nota": "Ref. BOE-A-2013-9212 (vigencia 2013-09-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Funciones de la Dirección de Telecomunicaciones y del Sector Audiovisual.",
+          "nota": "Ref. BOE-A-2013-9212 (vigencia 2013-09-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Estructura de la Dirección de Telecomunicaciones y del Sector Audiovisual.",
+          "nota": "Ref. BOE-A-2013-9212 (vigencia 2013-09-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Funciones de la Dirección de Energía.",
+          "nota": "Ref. BOE-A-2013-9212 (vigencia 2013-09-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Estructura de la Dirección de Energía.",
+          "nota": "Ref. BOE-A-2013-9212 (vigencia 2013-09-01)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false
+    },
+    "BOE-A-2017-5270": {
+      "idBoe": "BOE-A-2017-5270",
+      "titulo": "Real Decreto-ley 8/2017, de 12 de mayo, por el que se modifica el régimen de los trabajadores para la prestación del servicio portuario de manipulación de mercancías dando cumplimiento a la Sentencia del Tribunal de Justicia de la Unión Europea de 11 de diciembre de 2014, recaída en el Asunto C-576/13 (procedimiento de infracción 2009/4052).",
+      "rango": "Real Decreto-ley",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20170512",
+      "fechaPublicacion": "20170513",
+      "fechaActualizacionBoe": "20261015T082942Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20170514",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rdl/2017/05/12/8",
+      "indiceScript": "leyes/BOE-A-2017-5270/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 4,
+      "totalBloques": 1,
+      "articulosConHistorial": 1,
+      "modificadosUltimaPasada": 4,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2017-5270 (vigencia 2017-05-14)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Libertad de contratación de trabajadores portuarios para la prestación del servicio portuario de manipulación de mercancías.",
+          "nota": "Ref. BOE-A-2017-5270 (vigencia 2017-05-14)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Requisitos de capacitación de los trabajadores para la prestación del servicio portuario de manipulación de mercancías.",
+          "nota": "Se modifica el apartado 1 por el art. 5 del Real Decreto-ley 9/2019, de 29 de marzo. Ref. BOE-A-2019-4668#a5",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Centros portuarios de empleo.",
+          "nota": "Ref. BOE-A-2017-5270 (vigencia 2017-05-14)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false
+    },
+    "BOE-A-2017-2743": {
+      "idBoe": "BOE-A-2017-2743",
+      "titulo": "Real Decreto 124/2017, de 24 de febrero, relativo al acceso a los recursos genéticos procedentes de taxones silvestres y al control de la utilización.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20170224",
+      "fechaPublicacion": "20170314",
+      "fechaActualizacionBoe": "20261015T082905Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20170315",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2017/02/24/124",
+      "indiceScript": "leyes/BOE-A-2017-2743/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 19,
+      "totalBloques": 7,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 19,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2017-2743 (vigencia 2017-03-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Definiciones.",
+          "nota": "Ref. BOE-A-2017-2743 (vigencia 2017-03-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Ámbito de aplicación.",
+          "nota": "Ref. BOE-A-2017-2743 (vigencia 2017-03-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Acceso a los recursos genéticos españoles procedentes de taxones silvestres.",
+          "nota": "Ref. BOE-A-2017-2743 (vigencia 2017-03-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Autoridades competentes de acceso a los recursos genéticos españoles procedentes de taxones silvestres.",
+          "nota": "Ref. BOE-A-2017-2743 (vigencia 2017-03-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Procedimiento para el acceso a los recursos genéticos españoles procedentes de taxones silvestres cuando su utilización sea con fines de investigación no comercial.",
+          "nota": "Ref. BOE-A-2017-2743 (vigencia 2017-03-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Procedimiento para el acceso a los recursos genéticos españoles procedentes de taxones silvestres cuando su utilización sea con fines comerciales.",
+          "nota": "Ref. BOE-A-2017-2743 (vigencia 2017-03-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Acceso a los recursos genéticos en situaciones de emergencia.",
+          "nota": "Ref. BOE-A-2017-2743 (vigencia 2017-03-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Cese de la actividad de una institución de conservación ex situ.",
+          "nota": "Ref. BOE-A-2017-2743 (vigencia 2017-03-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Notificación de las autorizaciones de acceso a los recursos genéticos procedentes de taxones silvestres al punto focal nacional y remisión al Centro de Intercambio de Información del Protocolo de Nagoya.",
+          "nota": "Ref. BOE-A-2017-2743 (vigencia 2017-03-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Sistema estatal de información sobre acceso y utilización de los recursos genéticos y conocimientos tradicionales asociados en España.",
+          "nota": "Ref. BOE-A-2017-2743 (vigencia 2017-03-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Seguimiento y medidas de cumplimiento.",
+          "nota": "Ref. BOE-A-2017-2743 (vigencia 2017-03-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Designación de las autoridades competentes españolas para la aplicación del Reglamento (UE) N.º 511/2014 del Parlamento Europeo y del Consejo, de 16 de abril de 2014.",
+          "nota": "Ref. BOE-A-2017-2743 (vigencia 2017-03-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Ejercicio de la diligencia debida por los usuarios.",
+          "nota": "Ref. BOE-A-2017-2743 (vigencia 2017-03-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Controles para la verificación del cumplimiento por los usuarios de la obligación de diligencia debida.",
+          "nota": "Ref. BOE-A-2017-2743 (vigencia 2017-03-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Plan estatal para el control de la legalidad de la utilización de los recursos genéticos y conocimientos tradicionales asociados en España.",
+          "nota": "Ref. BOE-A-2017-2743 (vigencia 2017-03-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Inclusión de colecciones españolas en el registro de colecciones en la Unión Europea.",
+          "nota": "Ref. BOE-A-2017-2743 (vigencia 2017-03-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Comité sobre acceso y utilización de los recursos genéticos y conocimientos tradicionales asociados a los recursos genéticos en España.",
+          "nota": "Ref. BOE-A-2017-2743 (vigencia 2017-03-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Régimen sancionador.",
+          "nota": "Ref. BOE-A-2017-2743 (vigencia 2017-03-15)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false
+    },
+    "BOE-A-2017-2461": {
+      "idBoe": "BOE-A-2017-2461",
+      "titulo": "Real Decreto 129/2017, de 24 de febrero, por el que se aprueba el Reglamento de control de precursores de drogas.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20170224",
+      "fechaPublicacion": "20170308",
+      "fechaActualizacionBoe": "20261015T082809Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20170309",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2017/02/24/129",
+      "indiceScript": "leyes/BOE-A-2017-2461/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 21,
+      "totalBloques": 1,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 21,
+      "ultimosCambios": [
+        {
+          "slug": "articulo-unico-aprobacion-del-reglamento-de-control-de-precu",
+          "titulo": "Artículo único. Aprobación del Reglamento de control de precursores de drogas.",
+          "nota": "Ref. BOE-A-2017-2461 (vigencia 2017-03-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2017-2461 (vigencia 2017-03-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Autoridades competentes.",
+          "nota": "Ref. BOE-A-2017-2461 (vigencia 2017-03-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Operadores y usuarios de sustancias catalogadas de la categoría 1.",
+          "nota": "Ref. BOE-A-2017-2461 (vigencia 2017-03-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Operadores de sustancias catalogadas de la categoría 2.",
+          "nota": "Ref. BOE-A-2017-2461 (vigencia 2017-03-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Operadores de sustancias catalogadas de la categoría 3.",
+          "nota": "Ref. BOE-A-2017-2461 (vigencia 2017-03-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Operaciones con sustancias no catalogadas",
+          "nota": "Ref. BOE-A-2017-2461 (vigencia 2017-03-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Excepciones.",
+          "nota": "Ref. BOE-A-2017-2461 (vigencia 2017-03-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Autorizaciones de exportación e importación.",
+          "nota": "Ref. BOE-A-2017-2461 (vigencia 2017-03-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Procedimiento simplificado de autorización de exportación de sustancias catalogadas de la categoría 3.",
+          "nota": "Ref. BOE-A-2017-2461 (vigencia 2017-03-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Medidas de seguridad.",
+          "nota": "Ref. BOE-A-2017-2461 (vigencia 2017-03-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Información sobre las transacciones comerciales.",
+          "nota": "Ref. BOE-A-2017-2461 (vigencia 2017-03-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Régimen de inspección.",
+          "nota": "Ref. BOE-A-2017-2461 (vigencia 2017-03-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Documentación de las actuaciones inspectoras.",
+          "nota": "Ref. BOE-A-2017-2461 (vigencia 2017-03-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Sustracción de sustancias catalogadas.",
+          "nota": "Ref. BOE-A-2017-2461 (vigencia 2017-03-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Notificación de operaciones sospechosas.",
+          "nota": "Ref. BOE-A-2017-2461 (vigencia 2017-03-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Conservación de la documentación.",
+          "nota": "Ref. BOE-A-2017-2461 (vigencia 2017-03-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Etiquetado.",
+          "nota": "Ref. BOE-A-2017-2461 (vigencia 2017-03-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Autoridades competentes para iniciar e instruir los expedientes sancionadores.",
+          "nota": "Ref. BOE-A-2017-2461 (vigencia 2017-03-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Fraccionamiento del pago de las sanciones.",
+          "nota": "Ref. BOE-A-2017-2461 (vigencia 2017-03-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Publicidad de las sanciones.",
+          "nota": "Ref. BOE-A-2017-2461 (vigencia 2017-03-09)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false
+    },
+    "BOE-A-2015-4605": {
+      "idBoe": "BOE-A-2015-4605",
+      "titulo": "Ley Orgánica 5/2015, de 27 de abril, por la que se modifican la Ley de Enjuiciamiento Criminal y la Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial, para transponer la Directiva 2010/64/UE, de 20 de octubre de 2010, relativa al derecho a interpretación y a traducción en los procesos penales y la Directiva 2012/13/UE, de 22 de mayo de 2012, relativa al derecho a la información en los procesos penales.",
+      "rango": "Ley Orgánica",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20150427",
+      "fechaPublicacion": "20150428",
+      "fechaActualizacionBoe": "20261015T081856Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20151028",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/lo/2015/04/27/5",
+      "indiceScript": "leyes/BOE-A-2015-4605/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 3,
+      "totalBloques": 1,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 3,
+      "ultimosCambios": [
+        {
+          "slug": "articulo-primero-modificacion-de-la-ley-de-enjuiciamiento-cr",
+          "titulo": "Artículo primero. Modificación de la Ley de Enjuiciamiento Criminal, para la transposición de la Directiva 2010/64/UE, del Parlamento Europeo y del Consejo, de 20 de octubre de 2010, relativa al derecho a interpretación y a traducción en los procesos penales.",
+          "nota": "Ref. BOE-A-2015-4605 (vigencia 2015-05-28)",
+          "derogado": false
+        },
+        {
+          "slug": "articulo-segundo-modificacion-de-la-ley-de-enjuiciamiento-cr",
+          "titulo": "Artículo segundo. Modificación de la Ley de Enjuiciamiento Criminal para la transposición de la Directiva 2012/13/UE, del Parlamento Europeo y del Consejo, de 22 de mayo, relativa al derecho a la información en los procesos penales.",
+          "nota": "Ref. BOE-A-2015-4605 (vigencia 2015-10-28)",
+          "derogado": false
+        },
+        {
+          "slug": "articulo-tercero-modificacion-de-la-ley-organica-6-1985-de-1",
+          "titulo": "Artículo tercero. Modificación de la Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial.",
+          "nota": "Ref. BOE-A-2015-4605 (vigencia 2015-10-28)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false
+    },
+    "BOE-A-2015-12894": {
+      "idBoe": "BOE-A-2015-12894",
+      "titulo": "Real Decreto 1058/2015, de 20 de noviembre, por el que se regulan las características generales de las pruebas de la evaluación final de Educación Primaria establecida en la Ley Orgánica 2/2006, de 3 de mayo, de Educación.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20151120",
+      "fechaPublicacion": "20151128",
+      "fechaActualizacionBoe": "20261015T081822Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20151129",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2015/11/20/1058",
+      "indiceScript": "leyes/BOE-A-2015-12894/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 10,
+      "totalBloques": 1,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 10,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2015-12894 (vigencia 2015-11-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Ámbito de aplicación.",
+          "nota": "Ref. BOE-A-2015-12894 (vigencia 2015-11-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Finalidad.",
+          "nota": "Ref. BOE-A-2015-12894 (vigencia 2015-11-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Configuración general de las pruebas.",
+          "nota": "Ref. BOE-A-2015-12894 (vigencia 2015-11-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Estándares de aprendizaje evaluables y criterios de evaluación.",
+          "nota": "Ref. BOE-A-2015-12894 (vigencia 2015-11-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Convocatorias.",
+          "nota": "Ref. BOE-A-2015-12894 (vigencia 2015-11-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Desarrollo y aplicación de las evaluaciones finales de etapa.",
+          "nota": "Téngase en cuenta que se declara la inconstitucionalidad y nulidad de los incisos destacados en los apartados 4 y 5 por Sentencia del TC 109/2019, de 1 de octubre. Ref. BOE-A-2019-15676",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Resultados.",
+          "nota": "Ref. BOE-A-2015-12894 (vigencia 2015-11-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Revisión de los resultados de las evaluaciones.",
+          "nota": "Ref. BOE-A-2015-12894 (vigencia 2015-11-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Calendario escolar.",
+          "nota": "Ref. BOE-A-2015-12894 (vigencia 2015-11-29)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false
+    },
+    "BOE-A-2013-3402": {
+      "idBoe": "BOE-A-2013-3402",
+      "titulo": "Real Decreto 176/2013, de 8 de marzo, por el que se derogan total o parcialmente determinadas reglamentaciones técnico-sanitarias y normas de calidad referidas a productos alimenticios.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20130308",
+      "fechaPublicacion": "20130329",
+      "fechaActualizacionBoe": "20261015T080230Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20130330",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2013/03/08/176",
+      "indiceScript": "leyes/BOE-A-2013-3402/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 54,
+      "totalBloques": 1,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 54,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Derogación parcial del Decreto 644/1973, de 29 de marzo, por el que se establece la Reglamentación Especial para la elaboración, circulación y comercio de whisky.",
+          "nota": "Ref. BOE-A-2013-3402 (vigencia 2013-03-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Derogación parcial de la Orden de 23 de enero de 1974, por la que se reglamenta la elaboración, circulación y comercio de la sangría y de otras bebidas derivadas del vino.",
+          "nota": "Ref. BOE-A-2013-3402 (vigencia 2013-03-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Derogación parcial del Decreto 2484/1974, de 9 de agosto, por el que se aprueba la Reglamentación Especial para la elaboración, circulación y comercio del brandy.",
+          "nota": "Ref. BOE-A-2013-3402 (vigencia 2013-03-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Derogación parcial del Decreto 1228/1975, de 5 de junio, por el que se establece la Reglamentación especial para la elaboración, circulación y comercio del ron.",
+          "nota": "Ref. BOE-A-2013-3402 (vigencia 2013-03-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Derogación parcial de la Reglamentación Técnico-Sanitaria para la elaboración, circulación y comercio de pastas alimenticias, aprobada por Decreto 2181/1975, de 12 de septiembre.",
+          "nota": "Ref. BOE-A-2013-3402 (vigencia 2013-03-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Derogación parcial de la Orden de 31 de enero de 1978 por la que se reglamentan los vinos aromatizados y el bitter-soda.",
+          "nota": "Ref. BOE-A-2013-3402 (vigencia 2013-03-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Derogación parcial de la Reglamentación Técnico-Sanitaria para la elaboración y venta de conservas vegetales aprobada por el Real Decreto 2420/1978, de 2 de junio.",
+          "nota": "Ref. BOE-A-2013-3402 (vigencia 2013-03-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Derogación parcial de la Orden de 1 de agosto de 1979 por la que se reglamentan las sidras y otras bebidas derivadas de la manzana.",
+          "nota": "Ref. BOE-A-2013-3402 (vigencia 2013-03-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Derogación parcial de la Norma de calidad para los productos cárnicos embutidos crudos-curados en el mercado interior aprobada por la Orden de 7 de febrero de 1980.",
+          "nota": "Ref. BOE-A-2013-3402 (vigencia 2013-03-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Derogación parcial de la Reglamentación Técnico-Sanitaria para la elaboración, circulación y comercio de grasas comestibles (animales, vegetales y anhidras) margarinas, minarinas y preparados grasos, aprobada por el Real Decreto 1011/1981, de 10 de abril.",
+          "nota": "Ref. BOE-A-2013-3402 (vigencia 2013-03-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Derogación parcial de la Reglamentación Especial para la elaboración, circulación y comercio de la ginebra aprobada por el Real Decreto 2297/1981, de 20 de agosto.",
+          "nota": "Ref. BOE-A-2013-3402 (vigencia 2013-03-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Derogación parcial de la norma genérica de calidad para productos cárnicos crudos adobados, aprobada por Orden de 5 de noviembre de 1981.",
+          "nota": "Ref. BOE-A-2013-3402 (vigencia 2013-03-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Derogación parcial de la norma de calidad para lomo adobado de cerdo, aprobada por Orden de 5 de noviembre de 1981.",
+          "nota": "Ref. BOE-A-2013-3402 (vigencia 2013-03-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Derogación parcial de la Norma genérica de calidad para productos cárnicos tratados por el calor, aprobada por Orden de 5 de noviembre de 1981.",
+          "nota": "Ref. BOE-A-2013-3402 (vigencia 2013-03-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Derogación parcial de la norma de calidad para los fiambres de lomo, aprobada por Orden de 5 de noviembre de 1981.",
+          "nota": "Redactado conforme a la corrección de errores publicada en BOE núm. 170, de 17 de julio de 2013. Ref. BOE-A-2013-7835",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Derogación parcial de la Reglamentación Especial para elaboración, circulación y comercio del anís, aprobada por el Real Decreto 644/1982, de 5 marzo.",
+          "nota": "Ref. BOE-A-2013-3402 (vigencia 2013-03-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Derogación parcial de la Reglamentación Técnico-Sanitaria para la elaboración, fabricación, circulación y comercio de galletas, aprobada por el Real Decreto 1124/1982, de 30 de abril.",
+          "nota": "Ref. BOE-A-2013-3402 (vigencia 2013-03-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Derogación parcial de la Reglamentación Técnico-Sanitaria para la elaboración y venta de turrones y mazapanes, aprobada por el Real Decreto 1787/1982, de 14 de mayo.",
+          "nota": "Ref. BOE-A-2013-3402 (vigencia 2013-03-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Derogación parcial de la Reglamentación Técnico-Sanitaria para la elaboración, circulación y comercio de aguardientes compuestos, licores, aperitivos sin vino base y otras bebidas derivadas de alcoholes naturales aprobada por el Real Decreto 1416/1982, de 28 de mayo.",
+          "nota": "Ref. BOE-A-2013-3402 (vigencia 2013-03-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Derogación parcial de la Reglamentación Técnico-Sanitaria de aceites vegetales comestibles aprobada por el Real Decreto 308/1983, de 25 de enero.",
+          "nota": "Ref. BOE-A-2013-3402 (vigencia 2013-03-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Derogación parcial de la Reglamentación Técnico-Sanitaria para la elaboración y venta de zumos de frutas y de otros vegetales y de sus derivados aprobada por el Real Decreto 667/1983, de 2 de marzo.",
+          "nota": "Ref. BOE-A-2013-3402 (vigencia 2013-03-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Derogación parcial de la Reglamentación Técnico-Sanitaria para la elaboración, circulación y comercio de té y derivados aprobada por el Real Decreto 1354/1983, de 27 de abril.",
+          "nota": "Ref. BOE-A-2013-3402 (vigencia 2013-03-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Derogación parcial de la Reglamentación Técnico-Sanitaria para la obtención, circulación y venta de la sal y salmueras comestibles aprobada por el Real Decreto 1424/1983, de 27 de abril.",
+          "nota": "Ref. BOE-A-2013-3402 (vigencia 2013-03-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Derogación parcial de los anejos de la Orden de 29 de junio de 1983 por la que se aprueban las normas de calidad para jamón cocido y fiambre de jamón, paleta cocida y fiambre de paleta y magro de cerdo cocido y fiambre de magro de cerdo.",
+          "nota": "Ref. BOE-A-2013-3402 (vigencia 2013-03-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-25",
+          "titulo": "Artículo 25. Derogación parcial de los anejos de la Orden de 12 de julio de 1983, por la que se aprueban las normas generales de calidad para la nata y nata en polvo con destino al mercado interior.",
+          "nota": "Ref. BOE-A-2013-3402 (vigencia 2013-03-30)",
           "derogado": false
         }
       ],

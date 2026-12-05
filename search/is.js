@@ -1085,6 +1085,18 @@ window.BOE_SEARCH_SHARDS["is"] = {
       "title3",
       "art-25",
       "Artículo 25. Especialidades del número de identificació"
+    ],
+    [
+      "BOE-A-1989-3496",
+      "title3",
+      "art-38",
+      "Art. 38. Identificación de mercancías peligrosas, marca"
+    ],
+    [
+      "BOE-A-2026-18509",
+      "title2",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "isla": [
@@ -1387,6 +1399,12 @@ window.BOE_SEARCH_SHARDS["is"] = {
       "title5",
       "art-76-bis",
       "Artículo 76 bis. Mejora de la empleabilidad e inserción"
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title15",
+      "art-13-10",
+      "Artículo 13. Asignación de recursos para usos y demanda"
     ]
   ],
   "islenos": [
@@ -1489,6 +1507,390 @@ window.BOE_SEARCH_SHARDS["is"] = {
       "title8",
       "art-116",
       "Artículo 116. Cotización a las Mutualidades Generales d"
+    ],
+    [
+      "BOE-A-2007-22306",
+      "title2",
+      "art-2",
+      "Artículo 2. Campo de aplicación."
+    ],
+    [
+      "BOE-A-2007-22306",
+      "title2",
+      "art-5",
+      "Artículo 5. Otras situaciones."
+    ],
+    [
+      "BOE-A-2007-22306",
+      "title2",
+      "art-7",
+      "Artículo 7. Viudos y huérfanos."
+    ],
+    [
+      "BOE-A-2007-22306",
+      "title2",
+      "art-8",
+      "Artículo 8. Información."
+    ],
+    [
+      "BOE-A-2007-22306",
+      "title3",
+      "art-9",
+      "Artículo 9. Funciones y adscripción."
+    ],
+    [
+      "BOE-A-2007-22306",
+      "title3",
+      "art-10",
+      "Artículo 10. Naturaleza y Régimen Jurídico."
+    ],
+    [
+      "BOE-A-2007-22306",
+      "title3",
+      "art-12",
+      "Artículo 12. Composición del Consejo Rector."
+    ],
+    [
+      "BOE-A-2007-22306",
+      "title3",
+      "art-13",
+      "Artículo 13. Funciones del Consejo Rector."
+    ],
+    [
+      "BOE-A-2007-22306",
+      "title3",
+      "art-14",
+      "Artículo 14. Composición de la Junta de Gobierno."
+    ],
+    [
+      "BOE-A-2007-22306",
+      "title3",
+      "art-17",
+      "Artículo 17. Órganos ejecutivos."
+    ],
+    [
+      "BOE-A-2007-22306",
+      "title3",
+      "art-18",
+      "Artículo 18. El Secretario General Gerente del ISFAS."
+    ],
+    [
+      "BOE-A-2007-22306",
+      "title3",
+      "art-19",
+      "Artículo 19. Subdirecciones del ISFAS."
+    ],
+    [
+      "BOE-A-2007-22306",
+      "title3",
+      "art-20",
+      "Artículo 20. Otros órganos del ISFAS."
+    ],
+    [
+      "BOE-A-2007-22306",
+      "title4",
+      "art-22",
+      "Artículo 22. Incorporación de oficio."
+    ],
+    [
+      "BOE-A-2007-22306",
+      "title4",
+      "art-23",
+      "Artículo 23. Incorporación a instancia de parte."
+    ],
+    [
+      "BOE-A-2007-22306",
+      "title4",
+      "art-24",
+      "Artículo 24. Documento de afiliación."
+    ],
+    [
+      "BOE-A-2007-22306",
+      "title4",
+      "art-25",
+      "Artículo 25. Altas, bajas y variaciones."
+    ],
+    [
+      "BOE-A-2007-22306",
+      "title4",
+      "art-26",
+      "Artículo 26. Cotización."
+    ],
+    [
+      "BOE-A-2007-22306",
+      "title4",
+      "art-30",
+      "Artículo 30. Deducción de cuotas."
+    ],
+    [
+      "BOE-A-2007-22306",
+      "title4",
+      "art-33",
+      "Artículo 33. Recargo."
+    ],
+    [
+      "BOE-A-2007-22306",
+      "title4",
+      "art-34",
+      "Artículo 34. Control de la recaudación."
+    ],
+    [
+      "BOE-A-2007-22306",
+      "title4",
+      "art-35",
+      "Artículo 35. Recaudación en vía ejecutiva."
+    ],
+    [
+      "BOE-A-2007-22306",
+      "title4",
+      "art-38",
+      "Artículo 38. Devolución de ingresos indebidos."
+    ],
+    [
+      "BOE-A-2007-22306",
+      "title5",
+      "art-47",
+      "Artículo 47. Reintegro de prestaciones indebidas."
+    ],
+    [
+      "BOE-A-2007-22306",
+      "title5",
+      "art-49",
+      "Artículo 49. Revalorización de pensiones."
+    ],
+    [
+      "BOE-A-2007-22306",
+      "title6",
+      "art-53",
+      "Artículo 53. Asistencia sanitaria de viudos y huérfanos"
+    ],
+    [
+      "BOE-A-2007-22306",
+      "title6",
+      "art-54",
+      "Artículo 54. Efectividad del derecho a la asistencia sa"
+    ],
+    [
+      "BOE-A-2007-22306",
+      "title6",
+      "art-57",
+      "Artículo 57. Contenido de las prestaciones sanitarias."
+    ],
+    [
+      "BOE-A-2007-22306",
+      "title6",
+      "art-61",
+      "Artículo 61. Modalidades de la prestación de asistencia"
+    ],
+    [
+      "BOE-A-2007-22306",
+      "title6",
+      "art-62",
+      "Artículo 62. Asistencia sanitaria prestada por servicio"
+    ],
+    [
+      "BOE-A-2007-22306",
+      "title6",
+      "art-63",
+      "Artículo 63. Prestación farmacéutica."
+    ],
+    [
+      "BOE-A-2007-22306",
+      "title6",
+      "art-65",
+      "Artículo 65. Accidente en acto de servicio."
+    ],
+    [
+      "BOE-A-2007-22306",
+      "title6",
+      "art-66",
+      "Artículo 66. Asistencia sanitaria fuera del territorio "
+    ],
+    [
+      "BOE-A-2007-22306",
+      "title7",
+      "art-71",
+      "Artículo 71. Prestación económica."
+    ],
+    [
+      "BOE-A-2007-22306",
+      "title7",
+      "art-72",
+      "Artículo 72. Nacimiento y reconocimiento del derecho."
+    ],
+    [
+      "BOE-A-2007-22306",
+      "title8",
+      "art-76",
+      "Artículo 76. Contingencias protegidas y prestaciones."
+    ],
+    [
+      "BOE-A-2007-22306",
+      "title8",
+      "art-79",
+      "Artículo 79. Reconocimiento de la pensión complementari"
+    ],
+    [
+      "BOE-A-2007-22306",
+      "title8",
+      "art-80",
+      "Artículo 80. Cuantía y régimen de las prestaciones."
+    ],
+    [
+      "BOE-A-2007-22306",
+      "title10",
+      "art-90",
+      "Artículo 90. Beneficiarios."
+    ],
+    [
+      "BOE-A-2007-22306",
+      "title10",
+      "art-95",
+      "Artículo 95. Devengo y pago."
+    ],
+    [
+      "BOE-A-2007-22306",
+      "title10",
+      "art-99",
+      "Artículo 99. Carencia."
+    ],
+    [
+      "BOE-A-2007-22306",
+      "title10",
+      "art-100",
+      "Artículo 100. Cuantía de las prestaciones."
+    ],
+    [
+      "BOE-A-2007-22306",
+      "title11",
+      "art-104",
+      "Artículo 104. Servicios sociales."
+    ],
+    [
+      "BOE-A-2007-22306",
+      "title11",
+      "art-106",
+      "Artículo 106. Prestaciones."
+    ],
+    [
+      "BOE-A-2007-22306",
+      "title11",
+      "art-108",
+      "Artículo 108. Incompatibilidades."
+    ],
+    [
+      "BOE-A-2007-22306",
+      "title12",
+      "art-109",
+      "Artículo 109. Régimen jurídico."
+    ],
+    [
+      "BOE-A-2007-22306",
+      "title12",
+      "art-111",
+      "Artículo 111. Recursos económicos."
+    ],
+    [
+      "BOE-A-2007-22306",
+      "title12",
+      "art-112",
+      "Artículo 112. Aportaciones y subvenciones estatales."
+    ],
+    [
+      "BOE-A-2007-22306",
+      "title12",
+      "art-113",
+      "Artículo 113. Gastos de administración."
+    ],
+    [
+      "BOE-A-2007-22306",
+      "title12",
+      "art-114",
+      "Artículo 114. Presupuestos."
+    ],
+    [
+      "BOE-A-2007-22306",
+      "title12",
+      "art-115",
+      "Artículo 115. Tesorería."
+    ],
+    [
+      "BOE-A-2007-22306",
+      "title12",
+      "art-117",
+      "Artículo 117. Operaciones de crédito a corto plazo."
+    ],
+    [
+      "BOE-A-2007-22306",
+      "title12",
+      "art-118",
+      "Artículo 118. Cuentas anuales."
+    ],
+    [
+      "BOE-A-2007-22306",
+      "title12",
+      "art-119",
+      "Artículo 119. Contratación."
+    ],
+    [
+      "BOE-A-2007-22306",
+      "title12",
+      "art-120",
+      "Artículo 120. Mesa de contratación."
+    ],
+    [
+      "BOE-A-2007-22306",
+      "title12",
+      "art-121",
+      "Artículo 121. Normativa aplicable."
+    ],
+    [
+      "BOE-A-2007-22306",
+      "title12",
+      "art-122",
+      "Artículo 122. Adquisición a título oneroso de bienes in"
+    ],
+    [
+      "BOE-A-2007-22306",
+      "title12",
+      "art-123",
+      "Artículo 123. Arrendamientos y explotación de bienes."
+    ],
+    [
+      "BOE-A-2007-22306",
+      "title12",
+      "art-124",
+      "Artículo 124. Enajenación de bienes inmuebles."
+    ],
+    [
+      "BOE-A-2007-22306",
+      "title13",
+      "art-125",
+      "Artículo 125. Disposiciones generales."
+    ],
+    [
+      "BOE-A-2007-22306",
+      "title13",
+      "art-126",
+      "Artículo 126. Infracciones de los asegurados y benefici"
+    ],
+    [
+      "BOE-A-2007-22306",
+      "title13",
+      "art-128",
+      "Artículo 128. Procedimiento."
+    ],
+    [
+      "BOE-A-2007-22306",
+      "title14",
+      "art-130",
+      "Artículo 130. Recursos y Régimen Jurisdiccional."
+    ],
+    [
+      "BOE-A-1994-28968",
+      "title2",
+      "art-51",
+      "Artículo 51. Régimen Especial de la Seguridad Social de"
     ]
   ],
   "isciii": [
@@ -1555,6 +1957,12 @@ window.BOE_SEARCH_SHARDS["is"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-1989-3496",
+      "title4",
+      "art-80",
+      "Art. 80. Definiciones."
     ]
   ],
   "israel": [
@@ -1593,6 +2001,56 @@ window.BOE_SEARCH_SHARDS["is"] = {
       "title1",
       "art-5",
       "Artículo 5. Laboratorios participantes y acreditación."
+    ]
+  ],
+  "isocrona": [
+    [
+      "BOE-A-2023-3511",
+      "title7",
+      "art-16-5",
+      "Artículo 16. Protección de las captaciones de agua pota"
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title41",
+      "art-33-11",
+      "Artículo 33. Perímetros de protección de captaciones pa"
+    ]
+  ],
+  "isidro": [
+    [
+      "BOE-A-2023-3511",
+      "title15",
+      "art-13-10",
+      "Artículo 13. Asignación de recursos para usos y demanda"
+    ]
+  ],
+  "isoconductividad": [
+    [
+      "BOE-A-2023-3511",
+      "title34",
+      "art-25-8",
+      "Artículo 25. Medidas relativas a la protección de las a"
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title34",
+      "art-25-9",
+      "Artículo 25. Medidas relativas a la protección de las a"
+    ]
+  ],
+  "isopiezas": [
+    [
+      "BOE-A-2023-3511",
+      "title34",
+      "art-25-8",
+      "Artículo 25. Medidas relativas a la protección de las a"
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title34",
+      "art-25-9",
+      "Artículo 25. Medidas relativas a la protección de las a"
     ]
   ]
 };

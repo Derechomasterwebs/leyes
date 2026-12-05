@@ -249,6 +249,12 @@ window.BOE_SEARCH_SHARDS["ib"] = {
       "title3",
       "art-38-ter",
       "Artículo 38 ter. Obligación de informar acerca de las o"
+    ],
+    [
+      "BOE-A-1989-3496",
+      "title3",
+      "art-38",
+      "Art. 38. Identificación de mercancías peligrosas, marca"
     ]
   ],
   "ibiza": [
@@ -563,6 +569,12 @@ window.BOE_SEARCH_SHARDS["ib"] = {
       "title4",
       "art-33",
       "Artículo 33. Otras instituciones ejecutoras."
+    ],
+    [
+      "BOE-A-2023-23537",
+      "title1",
+      "art-2",
+      "Artículo 2. Ministerio de Asuntos Exteriores, Unión Eur"
     ]
   ],
   "iberoamericana": [
@@ -589,6 +601,12 @@ window.BOE_SEARCH_SHARDS["ib"] = {
       "title2",
       "art-7",
       "Artículo 7. Principios rectores de los poderes públicos"
+    ],
+    [
+      "BOE-A-2024-3796",
+      "title1",
+      "art-2",
+      "Artículo 2. Secretaría de Estado de Digitalización e In"
     ]
   ],
   "iberoamericanas": [
@@ -623,6 +641,18 @@ window.BOE_SEARCH_SHARDS["ib"] = {
       "title2",
       "art-11",
       "Artículo 11"
+    ],
+    [
+      "BOE-A-1994-28968",
+      "title1",
+      "art-24",
+      "Artículo 24. Tasas por expedición de permisos de trabaj"
+    ],
+    [
+      "BOE-A-2024-22929",
+      "title3",
+      "art-7",
+      "Artículo 7. Funciones."
     ]
   ],
   "iba": [
@@ -631,6 +661,14 @@ window.BOE_SEARCH_SHARDS["ib"] = {
       "title2",
       "art-27",
       "Artículo 27. Devolución de gastos y concesión de ayudas"
+    ]
+  ],
+  "ibaizabal": [
+    [
+      "BOE-A-2023-3511",
+      "title2",
+      "art-3",
+      "Artículo 3. Definición de los sistemas de explotación d"
     ]
   ]
 };

@@ -31,6 +31,12 @@ window.BOE_SEARCH_SHARDS["xx"] = {
       "title2",
       "art-9",
       "Artículo 9. Actividad."
+    ],
+    [
+      "BOE-A-2024-22929",
+      "title2",
+      "art-2",
+      "Artículo 2. Fines de la Agencia."
     ]
   ],
   "xxii": [
@@ -129,6 +135,14 @@ window.BOE_SEARCH_SHARDS["xx"] = {
       "title1",
       "art-4",
       "Artículo 4. Acreditación de la capacitación."
+    ]
+  ],
+  "xxxxxxxx": [
+    [
+      "BOE-A-2021-20730",
+      "title4",
+      "art-16",
+      "Artículo 16. Pasaporte fitosanitario."
     ]
   ]
 };

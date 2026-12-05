@@ -103,6 +103,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title2",
       "articulo-diecinueve",
       "Artículo diecinueve"
+    ],
+    [
+      "BOE-A-2017-2461",
+      "title1",
+      "art-15",
+      "Artículo 15. Notificación de operaciones sospechosas."
     ]
   ],
   "psicologicos": [
@@ -141,6 +147,48 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title4",
       "articulo-sesenta-y-dos",
       "Artículo sesenta y dos"
+    ],
+    [
+      "BOE-A-2020-343",
+      "title3",
+      "art-7",
+      "Artículo 7. Competencias profesionales, personales y so"
+    ],
+    [
+      "BOE-A-2020-343",
+      "title3",
+      "art-10",
+      "Artículo 10. Competencias profesionales, personales y s"
+    ],
+    [
+      "BOE-A-2012-7707",
+      "title3",
+      "art-7",
+      "Artículo 7. Competencias profesionales, personales y so"
+    ],
+    [
+      "BOE-A-2011-10780",
+      "title3",
+      "art-7",
+      "Artículo 7. Competencias profesionales, personales y so"
+    ],
+    [
+      "BOE-A-2010-13565",
+      "title3",
+      "art-7",
+      "Artículo 7. Competencias profesionales, personales y so"
+    ],
+    [
+      "BOE-A-2010-13565",
+      "title3",
+      "art-10",
+      "Artículo 10. Competencias profesionales, personales y s"
+    ],
+    [
+      "BOE-A-2011-15039",
+      "title3",
+      "art-28",
+      "Artículo 28. Procedimiento para la indemnización por da"
     ]
   ],
   "psicologica": [
@@ -287,6 +335,24 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title3",
       "art-25",
       "Artículo 25. Justificación de las faltas de asistencia."
+    ],
+    [
+      "BOE-A-2011-15039",
+      "title2",
+      "art-9",
+      "Artículo 9. Asistencia psicológica y psiquiátrica inmed"
+    ],
+    [
+      "BOE-A-2011-15039",
+      "title2",
+      "art-10",
+      "Artículo 10. Asistencia sanitaria de urgencia."
+    ],
+    [
+      "BOE-A-2011-15039",
+      "title4",
+      "art-31",
+      "Artículo 31. Sensibilización y tratamiento especifico d"
     ]
   ],
   "psiquiatricos": [
@@ -471,6 +537,18 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title5",
       "art-36",
       "Artículo 36. Protección contra las lesiones."
+    ],
+    [
+      "BOE-A-1994-28968",
+      "title2",
+      "art-34",
+      "Artículo 34. Modificación de la regulación de la invali"
+    ],
+    [
+      "BOE-A-2026-18509",
+      "title2",
+      "art-4",
+      "Artículo 4. Principios."
     ]
   ],
   "psicologos": [
@@ -717,6 +795,18 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title5",
       "art-37",
       "Artículo 37. Protección contra los malos tratos."
+    ],
+    [
+      "BOE-A-1990-188",
+      "title2",
+      "art-5",
+      "Artículo 5."
+    ],
+    [
+      "BOE-A-1994-28968",
+      "title2",
+      "art-34",
+      "Artículo 34. Modificación de la regulación de la invali"
     ]
   ],
   "psiquicamente": [
@@ -751,6 +841,42 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title2",
       "articulo-veinte",
       "Artículo veinte"
+    ],
+    [
+      "BOE-A-2021-18142",
+      "title3",
+      "art-7",
+      "Artículo 7. Competencias profesionales, personales y so"
+    ],
+    [
+      "BOE-A-2021-18142",
+      "title4",
+      "art-9",
+      "Artículo 9. Estructura del ciclo de grado superior en b"
+    ],
+    [
+      "BOE-A-2020-343",
+      "title4",
+      "art-12",
+      "Artículo 12. Estructura de los ciclos de grado superior"
+    ],
+    [
+      "BOE-A-2012-7707",
+      "title4",
+      "art-9",
+      "Artículo 9. Estructura de ciclo de grado superior de Es"
+    ],
+    [
+      "BOE-A-2011-10780",
+      "title4",
+      "art-9",
+      "Artículo 9. Estructura de ciclo de grado superior en ju"
+    ],
+    [
+      "BOE-A-2010-13565",
+      "title4",
+      "art-12",
+      "Artículo 12. Estructura de los ciclos de grado superior"
     ]
   ],
   "psiquicas": [
@@ -801,6 +927,24 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title3",
       "art-19-bis",
       "Artículo 19 bis. Derecho a la atención sanitaria."
+    ],
+    [
+      "BOE-A-2011-15039",
+      "title4",
+      "art-40",
+      "Artículo 40. Régimen específico de asistencia a las víc"
+    ],
+    [
+      "BOE-A-1989-3496",
+      "title2",
+      "art-26",
+      "Art. 26. Obligaciones del Capitán."
+    ],
+    [
+      "BOE-A-1989-3496",
+      "title2",
+      "art-30",
+      "Art. 30. Obligaciones del operador del muelle."
     ]
   ],
   "psiquicos": [
@@ -893,6 +1037,42 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title4",
       "art-32",
       "Artículo 32. Planes de colaboración."
+    ],
+    [
+      "BOE-A-2011-15039",
+      "title1",
+      "art-4",
+      "Artículo 4. Titulares de los derechos y prestaciones."
+    ],
+    [
+      "BOE-A-2011-15039",
+      "title3",
+      "art-20",
+      "Artículo 20. Abono por el Estado de la responsabilidad "
+    ],
+    [
+      "BOE-A-2011-15039",
+      "title4",
+      "art-33",
+      "Artículo 33. Derechos laborales."
+    ],
+    [
+      "BOE-A-2011-15039",
+      "title4",
+      "art-34",
+      "Artículo 34. De las políticas activas de empleo."
+    ],
+    [
+      "BOE-A-2011-15039",
+      "title4",
+      "art-38",
+      "Artículo 38. Exención de tasas académicas."
+    ],
+    [
+      "BOE-A-1994-28968",
+      "title1",
+      "art-3",
+      "Artículo 3. Gastos deducibles e incrementos y disminuci"
     ]
   ],
   "psicotecnicas": [
@@ -953,6 +1133,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title9",
       "art-40",
       "Artículo 40. Tutoría y orientación."
+    ],
+    [
+      "BOE-A-2011-15039",
+      "title4",
+      "art-31",
+      "Artículo 31. Sensibilización y tratamiento especifico d"
     ]
   ],
   "psicofisica": [
@@ -1003,6 +1189,18 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title2",
       "art-46",
       "Artículo 46. Medicamentos que pueden perturbar o dismin"
+    ],
+    [
+      "BOE-A-2007-22306",
+      "title8",
+      "art-76",
+      "Artículo 76. Contingencias protegidas y prestaciones."
+    ],
+    [
+      "BOE-A-1994-28968",
+      "title2",
+      "art-52",
+      "Artículo 52. Régimen Especial de los Funcionarios de a "
     ]
   ],
   "psicofisicas": [
@@ -1065,6 +1263,24 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title3",
       "art-25",
       "Artículo 25. Protección de trabajadores especialmente s"
+    ],
+    [
+      "BOE-A-2007-22306",
+      "title6",
+      "art-64",
+      "Artículo 64. Sanidad Militar."
+    ],
+    [
+      "BOE-A-2007-22306",
+      "title7",
+      "art-75",
+      "Artículo 75. Personal militar."
+    ],
+    [
+      "BOE-A-1994-28968",
+      "title2",
+      "art-51",
+      "Artículo 51. Régimen Especial de la Seguridad Social de"
     ]
   ],
   "psiquiatrico": [
@@ -1219,6 +1435,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title7",
       "art-106",
       "Artículo 106. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2017-2461",
+      "title1",
+      "art-3",
+      "Artículo 3. Operadores y usuarios de sustancias catalog"
     ]
   ],
   "psicologicas": [
@@ -1227,6 +1449,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title3",
       "art-7",
       "Artículo 7. Información común previa al consentimiento "
+    ],
+    [
+      "BOE-A-2015-12738",
+      "title3",
+      "art-11",
+      "Artículo 11. Competencias profesionales, personales y s"
     ]
   ],
   "psicopedagogia": [
@@ -1269,6 +1497,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title3",
       "art-19",
       "Artículo 19. Derecho a la atención integral."
+    ],
+    [
+      "BOE-A-2008-18702",
+      "title3",
+      "art-47",
+      "Artículo 47. Formación en Odontología."
     ]
   ],
   "psicofarmacos": [
@@ -1311,6 +1545,30 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title3",
       "art-19-bis",
       "Artículo 19 bis. Derecho a la atención sanitaria."
+    ],
+    [
+      "BOE-A-2011-15039",
+      "title2",
+      "art-9",
+      "Artículo 9. Asistencia psicológica y psiquiátrica inmed"
+    ],
+    [
+      "BOE-A-2011-15039",
+      "title2",
+      "art-10",
+      "Artículo 10. Asistencia sanitaria de urgencia."
+    ],
+    [
+      "BOE-A-2011-15039",
+      "title4",
+      "art-31",
+      "Artículo 31. Sensibilización y tratamiento especifico d"
+    ],
+    [
+      "BOE-A-2007-22306",
+      "title6",
+      "art-57",
+      "Artículo 57. Contenido de las prestaciones sanitarias."
     ]
   ],
   "psiquiatria": [
@@ -1325,6 +1583,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title2",
       "articulo-veinte",
       "Artículo veinte"
+    ],
+    [
+      "BOE-A-2007-22306",
+      "title6",
+      "art-57",
+      "Artículo 57. Contenido de las prestaciones sanitarias."
     ]
   ],
   "psicopedagogico": [
@@ -1341,6 +1605,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title4",
       "articulo-sesenta-y-seis",
       "Artículo sesenta y seis"
+    ],
+    [
+      "BOE-A-2007-22306",
+      "title6",
+      "art-57",
+      "Artículo 57. Contenido de las prestaciones sanitarias."
     ]
   ],
   "psicogeriatria": [
@@ -1365,6 +1635,26 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title5",
       "art-30",
       "Artículo 30. Parámetro de seguridad individual del cons"
+    ]
+  ],
+  "psicosociologia": [
+    [
+      "BOE-A-1997-1853",
+      "title1",
+      "art-18",
+      "Artículo 18. Recursos materiales y humanos de las entid"
+    ],
+    [
+      "BOE-A-1997-1853",
+      "title1",
+      "art-20",
+      "Artículo 20. Concierto de la actividad preventiva."
+    ],
+    [
+      "BOE-A-1997-1853",
+      "title2",
+      "art-34",
+      "Artículo 34. Clasificación de las funciones."
     ]
   ]
 };

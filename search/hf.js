@@ -77,6 +77,18 @@ window.BOE_SEARCH_SHARDS["hf"] = {
       "title2",
       "art-19",
       "Artículo 19. Régimen jurídico."
+    ],
+    [
+      "BOE-A-2024-3796",
+      "title1",
+      "art-2",
+      "Artículo 2. Secretaría de Estado de Digitalización e In"
+    ],
+    [
+      "BOE-A-2024-3796",
+      "title1",
+      "art-13",
+      "Artículo 13. Subsecretaría para la Transformación Digit"
     ]
   ]
 };

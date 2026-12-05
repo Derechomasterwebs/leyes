@@ -2907,6 +2907,12 @@ window.BOE_SEARCH_SHARDS["ay"] = {
       "title2",
       "art-40",
       "Artículo 40. Plan de emergencia exterior."
+    ],
+    [
+      "BOE-A-2008-18702",
+      "title5",
+      "art-75",
+      "Artículo 75. Punto de contacto."
     ]
   ],
   "ayuntamiento": [

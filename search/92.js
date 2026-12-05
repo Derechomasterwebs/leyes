@@ -51,6 +51,12 @@ window.BOE_SEARCH_SHARDS["92"] = {
       "title2",
       "art-25",
       "Artículo 25. Línea de ayudas directas a empresas y prof"
+    ],
+    [
+      "BOE-A-2026-3810",
+      "title4",
+      "art-21",
+      "Artículo 21. Línea de ayudas directas a empresas y prof"
     ]
   ],
   "923p": [
@@ -81,6 +87,22 @@ window.BOE_SEARCH_SHARDS["92"] = {
       "title3",
       "art-30",
       "Artículo 30. Régimen de disponibilidad de los bienes y "
+    ]
+  ],
+  "922n": [
+    [
+      "BOE-A-2026-3810",
+      "title4",
+      "art-27",
+      "Artículo 27. Financiación por el Fondo de Financiación "
+    ]
+  ],
+  "92bis": [
+    [
+      "BOE-A-2023-3511",
+      "title8",
+      "art-19",
+      "Artículo 19. Condiciones para las nuevas modificaciones"
     ]
   ]
 };

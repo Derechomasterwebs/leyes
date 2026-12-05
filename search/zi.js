@@ -25,6 +25,12 @@ window.BOE_SEARCH_SHARDS["zi"] = {
       "title6",
       "art-75",
       "Artículo 75. Armonización de la normativa del Impuesto "
+    ],
+    [
+      "BOE-A-2013-3402",
+      "title1",
+      "art-41",
+      "Artículo 41. Derogación parcial del Real Decreto 1044/1"
     ]
   ]
 };

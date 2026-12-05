@@ -36,5 +36,13 @@ window.BOE_SEARCH_SHARDS["tf"] = {
       "art-70",
       "Artículo 70. Cuantificación de la tasa por reserva del "
     ]
+  ],
+  "tfp": [
+    [
+      "BOE-A-2024-3796",
+      "title1",
+      "art-11",
+      "Artículo 11. Dirección General de Gobernanza Pública."
+    ]
   ]
 };

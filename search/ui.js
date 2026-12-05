@@ -31,6 +31,12 @@ window.BOE_SEARCH_SHARDS["ui"] = {
       "title1",
       "art-6",
       "Artículo 6. Coordinación internacional."
+    ],
+    [
+      "BOE-A-2022-6047",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones relativas a los instrumentos i"
     ]
   ],
   "uimp": [
@@ -47,6 +53,22 @@ window.BOE_SEARCH_SHARDS["ui"] = {
       "title3",
       "art-51",
       "Artículo 51. Inventario Español de Espacios Naturales P"
+    ]
+  ],
+  "uif": [
+    [
+      "BOE-A-2014-4742",
+      "title7",
+      "art-66-bis",
+      "Artículo 66 bis. Estadísticas."
+    ]
+  ],
+  "uixo": [
+    [
+      "BOE-A-2023-3511",
+      "title15",
+      "art-18-11",
+      "Artículo 18. Sistema Mijares-Plana de Castellón."
     ]
   ]
 };

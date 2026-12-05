@@ -1,7 +1,7 @@
 // Tablón cronológico de cambios normativos consolidados.
 window.BOE_TABLON_CAMBIOS = {
-  "generado": "2026-12-04T23:50:04.367242+00:00",
-  "total": 52,
+  "generado": "2026-12-05T00:03:05.170836+00:00",
+  "total": 56,
   "entradas": [
     {
       "fecha": "2026-11-28",
@@ -5140,6 +5140,120 @@ window.BOE_TABLON_CAMBIOS = {
       "indiceScript": "leyes/BOE-A-2026-20528/indice.js"
     },
     {
+      "fecha": "2026-10-01",
+      "idBoe": "BOE-A-2026-20388",
+      "titulo": "Real Decreto 764/2026, de 30 de septiembre, por el que se regula el Registro de producción y gestión de residuos.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "estado": "Nueva",
+      "proximaVigencia": "",
+      "articulosAfectados": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2026-20388 (vigencia 2026-10-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Definiciones.",
+          "nota": "Ref. BOE-A-2026-20388 (vigencia 2026-10-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Fines del Registro de producción y gestión de residuos.",
+          "nota": "Ref. BOE-A-2026-20388 (vigencia 2026-10-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Gestión del Registro de producción y gestión de residuos.",
+          "nota": "Ref. BOE-A-2026-20388 (vigencia 2026-10-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Estructura del Registro de producción y gestión de residuos.",
+          "nota": "Ref. BOE-A-2026-20388 (vigencia 2026-10-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Contenido del Registro de producción y gestión de residuos.",
+          "nota": "Ref. BOE-A-2026-20388 (vigencia 2026-10-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Comunicación, incorporación y actualización de datos al Registro de producción y gestión de residuos.",
+          "nota": "Ref. BOE-A-2026-20388 (vigencia 2026-10-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Acceso a la información del Registro de producción y gestión de residuos.",
+          "nota": "Ref. BOE-A-2026-20388 (vigencia 2026-10-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Información de carácter público.",
+          "nota": "Ref. BOE-A-2026-20388 (vigencia 2026-10-02)",
+          "derogado": false
+        }
+      ],
+      "indiceScript": "leyes/BOE-A-2026-20388/indice.js"
+    },
+    {
+      "fecha": "2026-09-30",
+      "idBoe": "BOE-A-2026-20270",
+      "titulo": "Real Decreto 682/2026, de 26 de agosto, por el que se regulan los laboratorios nacionales de referencia en materia agroalimentaria y de sanidad de la producción primaria.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "estado": "Nueva",
+      "proximaVigencia": "",
+      "articulosAfectados": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2026-20270 (vigencia 2026-10-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Designación de los laboratorios nacionales de referencia en materia agroalimentaria y de sanidad de la producción primaria.",
+          "nota": "Ref. BOE-A-2026-20270 (vigencia 2026-10-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Requisitos.",
+          "nota": "Ref. BOE-A-2026-20270 (vigencia 2026-10-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Funciones.",
+          "nota": "Ref. BOE-A-2026-20270 (vigencia 2026-10-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Mesa de Coordinación de Laboratorios de Sanidad Animal, Sanidad Vegetal, Higiene de la Producción Primaria y Genética Molecular Animal y Vegetal.",
+          "nota": "Ref. BOE-A-2026-20270 (vigencia 2026-10-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Suficiencia financiera.",
+          "nota": "Ref. BOE-A-2026-20270 (vigencia 2026-10-01)",
+          "derogado": false
+        }
+      ],
+      "indiceScript": "leyes/BOE-A-2026-20270/indice.js"
+    },
+    {
       "fecha": "2026-09-30",
       "idBoe": "BOE-A-2026-20265",
       "titulo": "Real Decreto-ley 25/2026, de 29 de septiembre, por el que se adoptan y se prorrogan determinadas medidas en el marco del Plan Integral de Respuesta a la Crisis en Oriente Medio.",
@@ -5302,6 +5416,24 @@ window.BOE_TABLON_CAMBIOS = {
       "indiceScript": "leyes/BOE-A-2026-20265/indice.js"
     },
     {
+      "fecha": "2026-09-30",
+      "idBoe": "BOE-A-2026-20264",
+      "titulo": "Real Decreto-ley 24/2026, de 29 de septiembre, por el que se establecen medidas relacionadas con el plan de respuesta inmediata, reconstrucción y relanzamiento frente a los daños causados por la Depresión Aislada en Niveles Altos (DANA) en diferentes municipios entre el 28 de octubre y el 4 de noviembre de 2024.",
+      "rango": "Real Decreto-ley",
+      "ambito": "Estatal",
+      "estado": "Nueva",
+      "proximaVigencia": "",
+      "articulosAfectados": [
+        {
+          "slug": "art-3",
+          "titulo": "Artículo único. Requisitos y procedimiento para el reintegro de los anticipos a cuenta de las ayudas previstas en el artículo 3 del Real Decreto-ley 6/2024, de 5 de noviembre, por el que se adoptan medidas urgentes de respuesta ante los daños causados por la Depresión Aislada en Niveles Altos (DANA) en diferentes municipios entre el 28 de octubre y el 4 de noviembre de 2024.",
+          "nota": "Ref. BOE-A-2026-20264 (vigencia 2026-10-01)",
+          "derogado": false
+        }
+      ],
+      "indiceScript": "leyes/BOE-A-2026-20264/indice.js"
+    },
+    {
       "fecha": "2026-09-15",
       "idBoe": "BOE-A-2026-19200",
       "titulo": "Real Decreto 723/2026, de 9 de septiembre, por el que se transpone la Directiva (UE) 2019/1152 del Parlamento Europeo y del Consejo, de 20 de junio de 2019, relativa a unas condiciones laborales transparentes y previsibles en la Unión Europea.",
@@ -5396,6 +5528,150 @@ window.BOE_TABLON_CAMBIOS = {
         }
       ],
       "indiceScript": "leyes/BOE-A-2026-19200/indice.js"
+    },
+    {
+      "fecha": "2026-09-03",
+      "idBoe": "BOE-A-2026-18509",
+      "titulo": "Real Decreto 707/2026, de 2 de septiembre, por el que se aprueba el Reglamento de las condiciones básicas de accesibilidad cognitiva.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "estado": "Nueva",
+      "proximaVigencia": "2027-01-02",
+      "articulosAfectados": [
+        {
+          "slug": "articulo-unico-aprobacion-del-reglamento-de-las-condiciones-",
+          "titulo": "Artículo único. Aprobación del Reglamento de las condiciones básicas de accesibilidad cognitiva.",
+          "nota": "Ref. BOE-A-2026-18509 (vigencia 2027-01-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2026-18509 (vigencia 2027-01-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Ámbito de aplicación.",
+          "nota": "Ref. BOE-A-2026-18509 (vigencia 2027-01-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Definiciones.",
+          "nota": "Ref. BOE-A-2026-18509 (vigencia 2027-01-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Principios.",
+          "nota": "Ref. BOE-A-2026-18509 (vigencia 2027-01-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Requisitos generales sobre información y comunicación.",
+          "nota": "Ref. BOE-A-2026-18509 (vigencia 2027-01-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Telecomunicaciones y sociedad de la información.",
+          "nota": "Ref. BOE-A-2026-18509 (vigencia 2027-01-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Espacios públicos urbanizados, infraestructuras y edificación.",
+          "nota": "Ref. BOE-A-2026-18509 (vigencia 2027-01-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Transportes.",
+          "nota": "Ref. BOE-A-2026-18509 (vigencia 2027-01-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Bienes y servicios a disposición del público.",
+          "nota": "Ref. BOE-A-2026-18509 (vigencia 2027-01-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Relaciones con las Administraciones Públicas.",
+          "nota": "Ref. BOE-A-2026-18509 (vigencia 2027-01-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Administración de Justicia.",
+          "nota": "Ref. BOE-A-2026-18509 (vigencia 2027-01-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Participación en la vida pública y procesos electorales.",
+          "nota": "Ref. BOE-A-2026-18509 (vigencia 2027-01-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Patrimonio cultural y patrimonio histórico.",
+          "nota": "Ref. BOE-A-2026-18509 (vigencia 2027-01-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Empleo.",
+          "nota": "Ref. BOE-A-2026-18509 (vigencia 2027-01-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Entorno rural.",
+          "nota": "Ref. BOE-A-2026-18509 (vigencia 2027-01-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Mujeres y niñas.",
+          "nota": "Ref. BOE-A-2026-18509 (vigencia 2027-01-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Ayudas públicas.",
+          "nota": "Ref. BOE-A-2026-18509 (vigencia 2027-01-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Actividades de información, campañas de toma de conciencia y acciones formativas.",
+          "nota": "Ref. BOE-A-2026-18509 (vigencia 2027-01-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Promoción de códigos de conducta y buenas prácticas.",
+          "nota": "Ref. BOE-A-2026-18509 (vigencia 2027-01-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Promoción de la investigación, desarrollo e innovación.",
+          "nota": "Ref. BOE-A-2026-18509 (vigencia 2027-01-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Régimen sancionador.",
+          "nota": "Ref. BOE-A-2026-18509 (vigencia 2027-01-02)",
+          "derogado": false
+        }
+      ],
+      "indiceScript": "leyes/BOE-A-2026-18509/indice.js"
     },
     {
       "fecha": "2026-09-02",

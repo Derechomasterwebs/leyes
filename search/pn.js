@@ -39,6 +39,12 @@ window.BOE_SEARCH_SHARDS["pn"] = {
       "title2",
       "art-8",
       "Artículo 8. Requerimientos de las Zonas de Bajas Emisio"
+    ],
+    [
+      "BOE-A-2023-3511",
+      "title15",
+      "art-12-7",
+      "Artículo 12. Orden de preferencia entre diferentes usos"
     ]
   ],
   "pnacc": [
@@ -95,6 +101,14 @@ window.BOE_SEARCH_SHARDS["pn"] = {
       "title1",
       "art-6",
       "Artículo 6. Financiación de las inversiones públicas."
+    ]
+  ],
+  "pncoca": [
+    [
+      "BOE-A-2021-20730",
+      "title4",
+      "art-23",
+      "Artículo 23. Inspecciones fitosanitarias por parte de l"
     ]
   ]
 };

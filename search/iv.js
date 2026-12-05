@@ -271,6 +271,12 @@ window.BOE_SEARCH_SHARDS["iv"] = {
       "title3",
       "art-4",
       "Artículo 4. Contenido del Censo de Obligados Tributario"
+    ],
+    [
+      "BOE-A-1994-28968",
+      "title1",
+      "art-16",
+      "Artículo 16. Agencias de viaje."
     ]
   ],
   "ive": [

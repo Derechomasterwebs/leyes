@@ -66,5 +66,13 @@ window.BOE_SEARCH_SHARDS["rc"] = {
       "art-86",
       "Artículo 86. Participación de los municipios en los tri"
     ]
+  ],
+  "rcer": [
+    [
+      "BOE-A-2023-3511",
+      "title15",
+      "art-21-11",
+      "Artículo 21. Sistema Júcar."
+    ]
   ]
 };

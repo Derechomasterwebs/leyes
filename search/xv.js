@@ -57,6 +57,12 @@ window.BOE_SEARCH_SHARDS["xv"] = {
       "title2",
       "art-32",
       "Artículo 32. Evaluación y seguimiento de la intervenció"
+    ],
+    [
+      "BOE-A-2010-13562",
+      "title7",
+      "art-37",
+      "Artículo 37. Correspondencia formativa de los módulos d"
     ]
   ],
   "xviii": [

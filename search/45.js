@@ -20,5 +20,45 @@ window.BOE_SEARCH_SHARDS["45"] = {
       "art-23",
       "Artículo 23. Bonificación a la tasa del buque (T-1) y t"
     ]
+  ],
+  "452a": [
+    [
+      "BOE-A-2026-3810",
+      "title7",
+      "art-42",
+      "Artículo 42. Obras de emergencia para la reparación de "
+    ]
+  ],
+  "456d": [
+    [
+      "BOE-A-2026-3810",
+      "title7",
+      "art-42",
+      "Artículo 42. Obras de emergencia para la reparación de "
+    ]
+  ],
+  "456c": [
+    [
+      "BOE-A-2026-3810",
+      "title7",
+      "art-43",
+      "Artículo 43. Ayudas directas para la recuperación de ca"
+    ]
+  ],
+  "453c": [
+    [
+      "BOE-A-2026-3810",
+      "title7",
+      "art-44",
+      "Artículo 44. Financiación de obras de reposición de inf"
+    ]
+  ],
+  "453a": [
+    [
+      "BOE-A-2026-3810",
+      "title7",
+      "art-44",
+      "Artículo 44. Financiación de obras de reposición de inf"
+    ]
   ]
 };

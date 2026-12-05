@@ -924,5 +924,13 @@ window.BOE_SEARCH_SHARDS["we"] = {
       "art-58",
       "Artículo 58. Cuantías."
     ]
+  ],
+  "webinar": [
+    [
+      "BOE-A-2023-3511",
+      "title19",
+      "art-51-2",
+      "Artículo 51. Organización y procedimiento para hacer ef"
+    ]
   ]
 };

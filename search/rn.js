@@ -24,5 +24,25 @@ window.BOE_SEARCH_SHARDS["rn"] = {
       "art-1",
       "Artículo 1. Objeto, definición y ámbito de aplicación."
     ]
+  ],
+  "rnqps": [
+    [
+      "BOE-A-2021-20730",
+      "title4",
+      "art-16",
+      "Artículo 16. Pasaporte fitosanitario."
+    ],
+    [
+      "BOE-A-2021-20730",
+      "title4",
+      "art-22",
+      "Artículo 22. Requisitos y obligaciones de los operadore"
+    ],
+    [
+      "BOE-A-2021-20730",
+      "title4",
+      "art-23",
+      "Artículo 23. Inspecciones fitosanitarias por parte de l"
+    ]
   ]
 };

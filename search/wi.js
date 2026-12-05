@@ -16,5 +16,45 @@ window.BOE_SEARCH_SHARDS["wi"] = {
       "art-8",
       "Artículo 8. Condiciones y requisitos para la creación y"
     ]
+  ],
+  "windsurfing": [
+    [
+      "BOE-A-2010-13565",
+      "title2",
+      "art-4",
+      "Artículo 4. Especializaciones de los títulos Técnico De"
+    ]
+  ],
+  "wijs": [
+    [
+      "BOE-A-1981-12421",
+      "title6",
+      "art-16",
+      "Articulo 16. Grasa de cerdo."
+    ],
+    [
+      "BOE-A-1981-12421",
+      "title6",
+      "art-17",
+      "Articulo 17. Sebos alimenticios."
+    ],
+    [
+      "BOE-A-1981-12421",
+      "title6",
+      "art-19",
+      "Articulo 19. Manteca de coco."
+    ],
+    [
+      "BOE-A-1981-12421",
+      "title6",
+      "art-20",
+      "Articulo 20. Grasa de palmiste."
+    ],
+    [
+      "BOE-A-1981-12421",
+      "title6",
+      "art-21",
+      "Artículo 21. Manteca de palma."
+    ]
   ]
 };

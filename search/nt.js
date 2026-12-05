@@ -8,5 +8,13 @@ window.BOE_SEARCH_SHARDS["nt"] = {
       "art-6",
       "Artículo 6. Tipologías de demanda."
     ]
+  ],
+  "ntera": [
+    [
+      "BOE-A-2023-3511",
+      "title15",
+      "art-21-11",
+      "Artículo 21. Sistema Júcar."
+    ]
   ]
 };

@@ -16,5 +16,25 @@ window.BOE_SEARCH_SHARDS["pp"] = {
       "art-30",
       "Artículo 30. Explotación u operación de una instalación"
     ]
+  ],
+  "ppg": [
+    [
+      "BOE-A-1989-3496",
+      "title2",
+      "art-3",
+      "Art. 3. Definiciones."
+    ],
+    [
+      "BOE-A-1989-3496",
+      "title4",
+      "art-92",
+      "Art. 92. Admisión."
+    ],
+    [
+      "BOE-A-1989-3496",
+      "title4",
+      "art-93",
+      "Art. 93. Propiedades."
+    ]
   ]
 };

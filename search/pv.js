@@ -38,5 +38,13 @@ window.BOE_SEARCH_SHARDS["pv"] = {
       "art-10",
       "Artículo 10. Aplicación temporal del bono social de ele"
     ]
+  ],
+  "pvc": [
+    [
+      "BOE-A-1989-3496",
+      "title2",
+      "art-21",
+      "Art. 21. Instalaciones que deben contener."
+    ]
   ]
 };

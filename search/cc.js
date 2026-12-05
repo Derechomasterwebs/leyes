@@ -117,6 +117,20 @@ window.BOE_SEARCH_SHARDS["cc"] = {
       "title5",
       "art-35",
       "Artículo 35. Administración digital."
+    ],
+    [
+      "BOE-A-2024-22929",
+      "title4",
+      "art-10",
+      "Artículo 10. El Consejo Rector."
+    ]
+  ],
+  "ccsc": [
+    [
+      "BOE-A-1997-23067",
+      "title2",
+      "art-5",
+      "Artículo 5. Prohibiciones."
     ]
   ]
 };

@@ -52,5 +52,33 @@ window.BOE_SEARCH_SHARDS["cs"] = {
       "art-10",
       "Artículo 10. Formalización y presentación de solicitude"
     ]
+  ],
+  "csc": [
+    [
+      "BOE-A-1989-3496",
+      "title2",
+      "art-3",
+      "Art. 3. Definiciones."
+    ],
+    [
+      "BOE-A-1989-3496",
+      "title2",
+      "art-16",
+      "Art. 16. Admisión de contenedores."
+    ]
+  ],
+  "csae": [
+    [
+      "BOE-A-2024-22929",
+      "title3",
+      "art-7",
+      "Artículo 7. Funciones."
+    ],
+    [
+      "BOE-A-2024-22929",
+      "title4",
+      "art-13",
+      "Artículo 13. La Dirección."
+    ]
   ]
 };

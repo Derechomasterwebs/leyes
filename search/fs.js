@@ -8,5 +8,13 @@ window.BOE_SEARCH_SHARDS["fs"] = {
       "art-20",
       "Artículo 20. Fondo de Suficiencia Global: Determinación"
     ]
+  ],
+  "fsp": [
+    [
+      "BOE-A-2026-3810",
+      "title7",
+      "art-43",
+      "Artículo 43. Ayudas directas para la recuperación de ca"
+    ]
   ]
 };

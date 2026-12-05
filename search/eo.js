@@ -146,5 +146,13 @@ window.BOE_SEARCH_SHARDS["eo"] = {
       "art-3",
       "Artículo 3. Dirección General de Estrategia Industrial "
     ]
+  ],
+  "eori": [
+    [
+      "BOE-A-2021-20730",
+      "title2",
+      "art-9",
+      "Artículo 9. Contenido del registro."
+    ]
   ]
 };
