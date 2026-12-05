@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Paso 5: Motor incremental de remisiones y concordancias jurídicas.
+Paso 5: Motor incremental y bidireccional de remisiones y concordancias jurídicas.
 Combina los metadatos oficiales (/analisis de la API BOE) con el análisis
 léxico de los artículos vigentes agrupados en titleN.md.
 """
@@ -121,6 +121,30 @@ def extraer_relaciones_analisis_boe(analisis: dict, catalogo_ids: set[str]) -> t
     return dedup(salientes), dedup(entrantes)
 
 
+def _agregar_ref_unica(lista: list[dict], id_boe: str, relacion: str, limite: int = 40) -> None:
+    if any(x.get("idBoe") == id_boe and x.get("relacion") == relacion for x in lista):
+        return
+    if len(lista) < limite:
+        lista.append({"idBoe": id_boe, "relacion": relacion})
+
+
+def sincronizar_bidireccional(grafo_normas: dict[str, dict], id_origen: str, salientes: list[dict], entrantes: list[dict]) -> None:
+    """Garantiza que si A modifica/cita a B, B también refleje a A en citadaPor (y viceversa)."""
+    for ref in salientes:
+        dest = ref["idBoe"]
+        if dest == id_origen:
+            continue
+        nodo_dest = grafo_normas.setdefault(dest, {"citasSalientes": [], "citadaPor": [], "articulos": {}})
+        _agregar_ref_unica(nodo_dest["citadaPor"], id_origen, ref["relacion"])
+
+    for ref in entrantes:
+        src = ref["idBoe"]
+        if src == id_origen:
+            continue
+        nodo_src = grafo_normas.setdefault(src, {"citasSalientes": [], "citadaPor": [], "articulos": {}})
+        _agregar_ref_unica(nodo_src["citasSalientes"], id_origen, ref["relacion"])
+
+
 def extraer_citas_articulos_norma(
     id_boe: str,
     por_num_ano: dict[str, str],
@@ -211,16 +235,25 @@ def main() -> int:
             salientes, entrantes = extraer_relaciones_analisis_boe(analisis, catalogo_ids)
             citas_articulos = extraer_citas_articulos_norma(id_boe, por_num_ano, alias_clasicos)
 
+            prev_nodo = grafo["normas"].get(id_boe) or {}
+            # Conservamos enlaces inversos que otras normas hayan registrado ya hacia id_boe
+            for ref_prev in prev_nodo.get("citadaPor", []):
+                _agregar_ref_unica(entrantes, ref_prev["idBoe"], ref_prev["relacion"])
+            for ref_prev in prev_nodo.get("citasSalientes", []):
+                _agregar_ref_unica(salientes, ref_prev["idBoe"], ref_prev["relacion"])
+
             grafo["normas"][id_boe] = {
                 "citasSalientes": salientes,
                 "citadaPor": entrantes,
                 "articulos": citas_articulos,
             }
+            sincronizar_bidireccional(grafo["normas"], id_boe, salientes, entrantes)
+
             meta["remisionesPendientes"] = False
             procesadas += 1
             print(
-                f"[{idx}/{len(lote)}] {id_boe}: {len(salientes)} refs BOE | "
-                f"{sum(len(v) for v in citas_articulos.values())} citas intra/inter-artículos."
+                f"[{idx}/{len(lote)}] {id_boe}: {len(salientes)} salientes | "
+                f"{len(entrantes)} entrantes | {sum(len(v) for v in citas_articulos.values())} citas artículos."
             )
         except Exception as exc:
             print(f"[{idx}/{len(lote)}] [ERROR] {id_boe}: {exc}")
@@ -235,7 +268,7 @@ def main() -> int:
         core.REMISIONES_FILE,
         "window.BOE_REMISIONES",
         grafo,
-        "Grafo de remisiones y concordancias entre normas y artículos.",
+        "Grafo bidireccional de remisiones y concordancias entre normas y artículos.",
     )
     core.guardar_catalogo(catalogo)
 
