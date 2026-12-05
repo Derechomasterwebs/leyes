@@ -15243,6 +15243,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title3",
       "art-43",
       "Artículo 43. Medidas complementarias."
+    ],
+    [
+      "BOE-A-2002-10337",
+      "title4",
+      "art-23",
+      "Artículo 23. Tipos de traslados e indemnización corresp"
     ]
   ],
   "organizativos": [
@@ -22703,6 +22709,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title1",
       "art-9",
       "Artículo 9. Modificación de la Ley 42/1997, de 14 de no"
+    ],
+    [
+      "BOE-A-2002-15456",
+      "title2",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "ordenadas": [
@@ -24463,6 +24475,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title2",
       "art-8",
       "Artículo 8. Competencia funcional."
+    ],
+    [
+      "BOE-A-2002-10337",
+      "title2",
+      "art-10",
+      "Artículo 10. Indemnización por dietas de alojamiento y "
     ]
   ],
   "ordenados": [
@@ -25017,6 +25035,30 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title7",
       "art-24",
       "Artículo 24. Declaraciones y estadísticas."
+    ],
+    [
+      "BOE-A-2002-24045",
+      "title2",
+      "art-9",
+      "Artículo 9. Archivero Copista."
+    ],
+    [
+      "BOE-A-2002-24906",
+      "title5",
+      "art-107",
+      "Artículo 107. Administración del patrimonio."
+    ],
+    [
+      "BOE-A-2002-13758",
+      "title2",
+      "art-11",
+      "Artículo 11. Deber de colaboración de los prestadores d"
+    ],
+    [
+      "BOE-A-2002-13981",
+      "title3",
+      "art-17",
+      "Artículo 17. Presentación y contenido del escrito de op"
     ]
   ],
   "orientadores": [
@@ -28961,6 +29003,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title3",
       "art-7",
       "Artículo 7. Secciones."
+    ],
+    [
+      "BOE-A-2002-19488",
+      "title2",
+      "art-3",
+      "Artículo 3. Composición de la organización colegial de "
     ]
   ],
   "organizan": [
@@ -29847,6 +29895,18 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title4",
       "art-24",
       "Artículo 24. Vicedirector-Tesorero."
+    ],
+    [
+      "BOE-A-2002-21671",
+      "title4",
+      "art-8",
+      "Artículo 8. El Director"
+    ],
+    [
+      "BOE-A-2002-20823",
+      "title1",
+      "articulo-segundo",
+      "Artículo segundo."
     ]
   ],
   "ordenado": [
@@ -34461,6 +34521,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title3",
       "articulo-octavo-ampliacion-de-la-proteccion-por-incapacidad-",
       "Artículo octavo. Ampliación de la protección por incapa"
+    ],
+    [
+      "BOE-A-2002-13758",
+      "title2",
+      "art-14",
+      "Artículo 14. Responsabilidad de los operadores de redes"
     ]
   ],
   "organizados": [
@@ -37793,6 +37859,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title5",
       "art-91",
       "Artículo 91. Modificación de la Ley 54/1997, de 27 de n"
+    ],
+    [
+      "BOE-A-2002-25419",
+      "title1",
+      "art-4",
+      "Artículo 4. Determinación de los costes previstos para "
     ]
   ],
   "organicas": [
@@ -38677,6 +38749,18 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title1",
       "art-9",
       "Artículo 9. Intercambio de información."
+    ],
+    [
+      "BOE-A-2002-9161",
+      "title1",
+      "art-7",
+      "Artículo 7. Relaciones orgánicas y funcionales."
+    ],
+    [
+      "BOE-A-2002-8628",
+      "title2",
+      "art-8",
+      "Artículo 8. Régimen jurídico."
     ]
   ],
   "organicamente": [
@@ -43683,6 +43767,18 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title1",
       "art-2",
       "Artículo 2. Funciones."
+    ],
+    [
+      "BOE-A-2002-21671",
+      "title4",
+      "art-6",
+      "Artículo 6. El Consejo."
+    ],
+    [
+      "BOE-A-2002-19488",
+      "title3",
+      "art-21",
+      "Artículo 21. Del Secretario general."
     ]
   ],
   "originarios": [
@@ -43979,6 +44075,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title1",
       "art-2",
       "Artículo 2. Etiquetado."
+    ],
+    [
+      "BOE-A-2002-18099",
+      "title1",
+      "art-25",
+      "Artículo 25. Reconocimiento mutuo."
     ]
   ],
   "oro": [
@@ -44473,6 +44575,42 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title6",
       "art-56",
       "Artículo 56. Pasadores de las Cruces del Mérito Militar"
+    ],
+    [
+      "BOE-A-2002-19803",
+      "title1",
+      "art-11",
+      "Artículo 11. Descripción de insignias."
+    ],
+    [
+      "BOE-A-2002-15090",
+      "title2",
+      "art-2",
+      "Artículo 2. Modalidades de la recompensa."
+    ],
+    [
+      "BOE-A-2002-15090",
+      "title3",
+      "art-3",
+      "Artículo 3. Requisitos."
+    ],
+    [
+      "BOE-A-2002-15090",
+      "title5",
+      "art-8",
+      "Artículo 8. Cédula."
+    ],
+    [
+      "BOE-A-2002-15090",
+      "title7",
+      "art-14",
+      "Artículo 14. Descripción de las condecoraciones corresp"
+    ],
+    [
+      "BOE-A-2002-15090",
+      "title7",
+      "art-15",
+      "Artículo 15. Pasadores de las condecoraciones."
     ]
   ],
   "originen": [
@@ -45443,6 +45581,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-21-2013-de-9-de-diciem",
       "Artículo único. Modificación de la Ley 21/2013, de 9 de"
+    ],
+    [
+      "BOE-A-2002-21671",
+      "title4",
+      "art-6",
+      "Artículo 6. El Consejo."
     ]
   ],
   "oralmente": [
@@ -45805,6 +45949,18 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title2",
       "art-3",
       "Artículo 3. Requisitos de titulación."
+    ],
+    [
+      "BOE-A-2002-20823",
+      "title1",
+      "articulo-primero",
+      "Artículo primero."
+    ],
+    [
+      "BOE-A-2002-20823",
+      "title1",
+      "articulo-segundo",
+      "Artículo segundo."
     ]
   ],
   "oral": [
@@ -47273,6 +47429,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title7",
       "art-57",
       "Artículo 57. Naturaleza, objeto y ámbito subjetivo de l"
+    ],
+    [
+      "BOE-A-2003-1211",
+      "title4",
+      "art-20",
+      "Artículo 20. Junta de Gobierno."
     ]
   ],
   "organizativo": [
@@ -48267,6 +48429,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title2",
       "art-4",
       "Artículo 4. Pólizas con recargo obligatorio a favor del"
+    ],
+    [
+      "BOE-A-2002-18533",
+      "title3",
+      "art-7",
+      "Artículo 7. Actuaciones subvencionables y límites de la"
     ]
   ],
   "originar": [
@@ -48797,6 +48965,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title3",
       "art-19",
       "Artículo 19. Planes de inversión."
+    ],
+    [
+      "BOE-A-2002-25411",
+      "title3",
+      "art-25",
+      "Artículo 25. Retribuciones de los funcionarios del Esta"
     ]
   ],
   "organizado": [
@@ -51985,6 +52159,30 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title2",
       "art-6",
       "Artículo 6. Certificación y declaración informativa de "
+    ],
+    [
+      "BOE-A-2002-22542",
+      "title4",
+      "art-22",
+      "Artículo 22. El Tesorero."
+    ],
+    [
+      "BOE-A-2002-13981",
+      "title2",
+      "art-2",
+      "Artículo 2. Representación de la marca."
+    ],
+    [
+      "BOE-A-2002-13981",
+      "title9",
+      "art-49",
+      "Artículo 49. Notificaciones y comunicaciones de la Ofic"
+    ],
+    [
+      "BOE-A-2002-13981",
+      "title9",
+      "art-51",
+      "Artículo 51. Impresos normalizados."
     ]
   ],
   "ordenandose": [
@@ -53045,6 +53243,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title6",
       "art-38",
       "Artículo 38. Terminación de las actuaciones."
+    ],
+    [
+      "BOE-A-2002-13248",
+      "title1",
+      "art-10",
+      "Artículo 10. Procedimiento para la habilitación."
     ]
   ],
   "ornamentacion": [
@@ -53865,6 +54069,18 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title1",
       "art-5",
       "Artículo 5. Recaudación en período voluntario y en vía "
+    ],
+    [
+      "BOE-A-2002-10337",
+      "title4",
+      "art-22",
+      "Artículo 22. Normas generales."
+    ],
+    [
+      "BOE-A-2002-10337",
+      "title4",
+      "art-23",
+      "Artículo 23. Tipos de traslados e indemnización corresp"
     ]
   ],
   "originan": [
@@ -54185,6 +54401,18 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title3",
       "art-33",
       "Artículo 33. Exacción del impuesto."
+    ],
+    [
+      "BOE-A-2002-9969",
+      "title2",
+      "art-27",
+      "Artículo 27. Exacción del Impuesto."
+    ],
+    [
+      "BOE-A-2002-9969",
+      "title2",
+      "art-29",
+      "Artículo 29. Gestión e inspección del Impuesto."
     ]
   ],
   "ortopedias": [
@@ -56021,6 +56249,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title1",
       "art-4",
       "Artículo 4. Obligaciones empresariales."
+    ],
+    [
+      "BOE-A-2002-9969",
+      "title2",
+      "art-36",
+      "Artículo 36. Impuesto sobre Actividades de Juego."
     ]
   ],
   "origina": [
@@ -56317,6 +56551,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title1",
       "art-2",
       "Artículo 2. Incorporación de los activos."
+    ],
+    [
+      "BOE-A-2002-10337",
+      "title2",
+      "art-9",
+      "Artículo 9. Concepto de las distintas clases de indemni"
     ]
   ],
   "originarian": [
@@ -57415,6 +57655,30 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title3",
       "art-34",
       "Artículo 34. Gestión e inspección del impuesto."
+    ],
+    [
+      "BOE-A-2002-25411",
+      "title4",
+      "art-39",
+      "Artículo 39. Limitación del señalamiento inicial de las"
+    ],
+    [
+      "BOE-A-2002-25411",
+      "title4",
+      "art-41",
+      "Artículo 41. Pensiones no revalorizables durante el año"
+    ],
+    [
+      "BOE-A-2002-25411",
+      "title4",
+      "art-42",
+      "Artículo 42. Limitación del importe de la revalorizació"
+    ],
+    [
+      "BOE-A-2002-18099",
+      "title1",
+      "art-16",
+      "Artículo 16. Instalaciones interiores o receptoras."
     ]
   ],
   "orfebreria": [
@@ -58581,6 +58845,18 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title2",
       "articulo-tercero-regimen-fiscal-de-entidades-dedicadas-al-ar",
       "Artículo tercero. Régimen fiscal de entidades dedicadas"
+    ],
+    [
+      "BOE-A-2002-20823",
+      "title1",
+      "articulo-segundo",
+      "Artículo segundo."
+    ],
+    [
+      "BOE-A-2002-20823",
+      "title1",
+      "articulo-tercero",
+      "Artículo tercero."
     ]
   ],
   "ordinal": [
@@ -59027,6 +59303,24 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title2",
       "articulo-cuarto-tipo-del-impuesto-sobre-el-valor-anadido-apl",
       "Artículo cuarto. Tipo del Impuesto sobre el Valor Añadi"
+    ],
+    [
+      "BOE-A-2002-20823",
+      "title1",
+      "articulo-segundo",
+      "Artículo segundo."
+    ],
+    [
+      "BOE-A-2002-20823",
+      "title1",
+      "articulo-tercero",
+      "Artículo tercero."
+    ],
+    [
+      "BOE-A-2002-20823",
+      "title1",
+      "articulo-cuarto",
+      "Artículo cuarto."
     ]
   ],
   "originarias": [
@@ -61119,6 +61413,24 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title5",
       "art-28",
       "Artículo 28. Idioma del arbitraje."
+    ],
+    [
+      "BOE-A-2002-21672",
+      "title1",
+      "art-3",
+      "Artículo 3. Niveles de competencia lingüística acredita"
+    ],
+    [
+      "BOE-A-2002-20823",
+      "title1",
+      "articulo-segundo",
+      "Artículo segundo."
+    ],
+    [
+      "BOE-A-2002-10337",
+      "title5",
+      "art-29",
+      "Artículo 29. Autorización de asistencias por la partici"
     ]
   ],
   "originaron": [
@@ -61289,6 +61601,18 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title1",
       "art-3",
       "Artículo 3. Procedimiento de creación o supresión de la"
+    ],
+    [
+      "BOE-A-2002-15090",
+      "title3",
+      "art-3",
+      "Artículo 3. Requisitos."
+    ],
+    [
+      "BOE-A-2002-15090",
+      "title6",
+      "art-11",
+      "Artículo 11. Pérdida del derecho a la recompensa."
     ]
   ],
   "ordeno": [
@@ -61567,6 +61891,18 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title1",
       "art-3",
       "Artículo 3. Registro general de explotaciones ganaderas"
+    ],
+    [
+      "BOE-A-2002-15456",
+      "title2",
+      "art-5",
+      "Artículo 5. Comunicación de la propuesta de requerimien"
+    ],
+    [
+      "BOE-A-2002-10337",
+      "title2",
+      "art-10",
+      "Artículo 10. Indemnización por dietas de alojamiento y "
     ]
   ],
   "originaran": [
@@ -61965,6 +62301,18 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title3",
       "art-26",
       "Artículo 26. Retribuciones del personal de las Fuerzas "
+    ],
+    [
+      "BOE-A-2002-25411",
+      "title3",
+      "art-25",
+      "Artículo 25. Retribuciones de los funcionarios del Esta"
+    ],
+    [
+      "BOE-A-2002-25411",
+      "title3",
+      "art-26",
+      "Artículo 26. Retribuciones del personal de las Fuerzas "
     ]
   ],
   "ordenen": [
@@ -62147,6 +62495,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title3",
       "art-11",
       "Artículo 11. Servidumbres acústicas y planeamiento terr"
+    ],
+    [
+      "BOE-A-2002-10337",
+      "title2",
+      "art-3",
+      "Artículo 3. Definición de las comisiones de servicio co"
     ]
   ],
   "ordenare": [
@@ -62951,6 +63305,84 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title3",
       "art-22",
       "Artículo 22. Relación numérica profesor-alumnado."
+    ],
+    [
+      "BOE-A-2002-24045",
+      "title1",
+      "articulo-unico-aprobacion-del-reglamento",
+      "Artículo único. Aprobación del Reglamento."
+    ],
+    [
+      "BOE-A-2002-24045",
+      "title2",
+      "art-1",
+      "Artículo 1. Naturaleza de la Orquesta Nacional de Españ"
+    ],
+    [
+      "BOE-A-2002-24045",
+      "title2",
+      "art-3",
+      "Artículo 3. Funciones."
+    ],
+    [
+      "BOE-A-2002-24045",
+      "title2",
+      "art-6",
+      "Artículo 6. Violín-Concertino."
+    ],
+    [
+      "BOE-A-2002-24045",
+      "title2",
+      "art-9",
+      "Artículo 9. Archivero Copista."
+    ],
+    [
+      "BOE-A-2002-24045",
+      "title2",
+      "art-15",
+      "Artículo 15. Director titular."
+    ],
+    [
+      "BOE-A-2002-24045",
+      "title2",
+      "art-16",
+      "Artículo 16. Director técnico."
+    ],
+    [
+      "BOE-A-2002-24045",
+      "title2",
+      "art-17",
+      "Artículo 17. Secretario técnico."
+    ],
+    [
+      "BOE-A-2002-24045",
+      "title2",
+      "art-18",
+      "Artículo 18. Consejo Artístico de la ONE. Funciones."
+    ],
+    [
+      "BOE-A-2002-24045",
+      "title2",
+      "art-19",
+      "Artículo 19. Consejo Artístico de la ONE. Composición."
+    ],
+    [
+      "BOE-A-2002-24045",
+      "title2",
+      "art-20",
+      "Artículo 20. Comisión de Profesores. Funciones."
+    ],
+    [
+      "BOE-A-2002-24045",
+      "title2",
+      "art-23",
+      "Artículo 23. Calendario laboral, jornada y horario."
+    ],
+    [
+      "BOE-A-2002-24045",
+      "title2",
+      "art-26",
+      "Artículo 26. Dotación de vestuario."
     ]
   ],
   "organolepticos": [
@@ -63751,6 +64183,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title2",
       "art-6",
       "Artículo 6. Fines y funciones."
+    ],
+    [
+      "BOE-A-2002-22542",
+      "title3",
+      "art-5",
+      "Artículo 5. Funciones."
     ]
   ],
   "ornamentales": [
@@ -65397,6 +65835,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title1",
       "art-4",
       "Artículo 4. Promoción."
+    ],
+    [
+      "BOE-A-2002-19488",
+      "title3",
+      "art-10",
+      "Artículo 10. Competencias."
     ]
   ],
   "origenes": [
@@ -65713,6 +66157,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title6",
       "art-51",
       "Artículo 51. Descripción común y uso de las condecoraci"
+    ],
+    [
+      "BOE-A-2002-19803",
+      "title1",
+      "art-11",
+      "Artículo 11. Descripción de insignias."
     ]
   ],
   "orientandose": [
@@ -66191,6 +66641,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title4",
       "art-19",
       "Artículo 19. Funciones del Consejo."
+    ],
+    [
+      "BOE-A-2002-10337",
+      "title2",
+      "art-14",
+      "Artículo 14. Conciertos y contratos con Empresas de los"
     ]
   ],
   "orografia": [
@@ -67923,6 +68379,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title1",
       "art-3",
       "Artículo 3. Objetivos y fines."
+    ],
+    [
+      "BOE-A-2002-20823",
+      "title1",
+      "articulo-primero",
+      "Artículo primero."
     ]
   ],
   "ordenarte": [
@@ -67965,6 +68427,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title1",
       "art-3",
       "Artículo 3. Funciones."
+    ],
+    [
+      "BOE-A-2002-9855",
+      "title1",
+      "art-2",
+      "Artículo 2. Calificación de los programas."
     ]
   ],
   "orlas": [
@@ -69397,6 +69865,18 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title2",
       "art-10",
       "Artículo 10. Requisitos para el otorgamiento de la lice"
+    ],
+    [
+      "BOE-A-2002-19488",
+      "title2",
+      "art-2",
+      "Artículo 2. De los fisioterapeutas."
+    ],
+    [
+      "BOE-A-2002-10228",
+      "title1",
+      "art-3",
+      "Artículo 3. Requisitos generales exigibles a los fabric"
     ]
   ],
   "ortoprotesis": [
@@ -69721,6 +70201,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title2",
       "art-4",
       "Artículo 4. Emblemas y distintivos."
+    ],
+    [
+      "BOE-A-2002-19803",
+      "title1",
+      "art-11",
+      "Artículo 11. Descripción de insignias."
     ]
   ],
   "organohalogenadas": [
@@ -69771,6 +70257,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title6",
       "art-62",
       "Artículo 62. Ejercicio profesional."
+    ],
+    [
+      "BOE-A-2002-19488",
+      "title3",
+      "art-8",
+      "Artículo 8. Competencia y funciones."
     ]
   ],
   "organologicas": [
@@ -69969,6 +70461,14 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ]
+  ],
+  "orp": [
+    [
+      "BOE-A-2002-21181",
+      "title1",
+      "art-3",
+      "Artículo 3. Calificación de países y territorios de aba"
     ]
   ]
 };

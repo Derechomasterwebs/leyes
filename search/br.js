@@ -1205,6 +1205,18 @@ window.BOE_SEARCH_SHARDS["br"] = {
       "title6",
       "art-54",
       "Artículo 54. Descripción de las condecoraciones corresp"
+    ],
+    [
+      "BOE-A-2002-19803",
+      "title1",
+      "art-11",
+      "Artículo 11. Descripción de insignias."
+    ],
+    [
+      "BOE-A-2002-15090",
+      "title7",
+      "art-14",
+      "Artículo 14. Descripción de las condecoraciones corresp"
     ]
   ],
   "brecha": [
@@ -2551,6 +2563,12 @@ window.BOE_SEARCH_SHARDS["br"] = {
       "title6",
       "art-54",
       "Artículo 54. Descripción de las condecoraciones corresp"
+    ],
+    [
+      "BOE-A-2002-15090",
+      "title7",
+      "art-14",
+      "Artículo 14. Descripción de las condecoraciones corresp"
     ]
   ],
   "bruselas": [
@@ -4697,6 +4715,18 @@ window.BOE_SEARCH_SHARDS["br"] = {
       "title2",
       "art-22",
       "Artículo 22. Del Consejo Superior."
+    ],
+    [
+      "BOE-A-2002-25411",
+      "title7",
+      "art-65",
+      "Artículo 65. Participación de los municipios en los tri"
+    ],
+    [
+      "BOE-A-2002-25411",
+      "title7",
+      "art-66",
+      "Artículo 66. Participación de las provincias, Comunidad"
     ]
   ],
   "bruta": [
@@ -5425,6 +5455,24 @@ window.BOE_SEARCH_SHARDS["br"] = {
       "title3",
       "art-16",
       "Artículo 16. Modificación de la Ley 43/1995, de 27 de d"
+    ],
+    [
+      "BOE-A-2002-25411",
+      "title2",
+      "art-18",
+      "Artículo 18. Agencia Estatal de Administración Tributar"
+    ],
+    [
+      "BOE-A-2002-25411",
+      "title3",
+      "art-22",
+      "Artículo 22. Personal laboral del sector público estata"
+    ],
+    [
+      "BOE-A-2002-9969",
+      "title3",
+      "art-53",
+      "Artículo 53. Ajuste a consumo en el Impuesto sobre el V"
     ]
   ],
   "brinda": [
@@ -7767,6 +7815,36 @@ window.BOE_SEARCH_SHARDS["br"] = {
       "title3",
       "art-55",
       "Artículo 55. Clases de recompensas."
+    ],
+    [
+      "BOE-A-2002-15090",
+      "title2",
+      "art-2",
+      "Artículo 2. Modalidades de la recompensa."
+    ],
+    [
+      "BOE-A-2002-15090",
+      "title3",
+      "art-3",
+      "Artículo 3. Requisitos."
+    ],
+    [
+      "BOE-A-2002-15090",
+      "title5",
+      "art-8",
+      "Artículo 8. Cédula."
+    ],
+    [
+      "BOE-A-2002-15090",
+      "title7",
+      "art-14",
+      "Artículo 14. Descripción de las condecoraciones corresp"
+    ],
+    [
+      "BOE-A-2002-15090",
+      "title7",
+      "art-15",
+      "Artículo 15. Pasadores de las condecoraciones."
     ]
   ],
   "bravura": [

@@ -10591,6 +10591,24 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title6",
       "art-55",
       "Artículo 55. Cálculo de los daños y perjuicios e indemn"
+    ],
+    [
+      "BOE-A-2002-24906",
+      "title3",
+      "art-26",
+      "Artículo 26. Requerimiento de cesación en la incompatib"
+    ],
+    [
+      "BOE-A-2002-13758",
+      "title5",
+      "art-30",
+      "Artículo 30. Acción de cesación."
+    ],
+    [
+      "BOE-A-2002-13758",
+      "title5",
+      "art-31",
+      "Artículo 31. Legitimación activa."
     ]
   ],
   "certificado": [
@@ -13183,6 +13201,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title3",
       "art-8",
       "Artículo 8. Domicilio fiscal y residencia habitual."
+    ],
+    [
+      "BOE-A-2002-13758",
+      "title1",
+      "art-2",
+      "Artículo 2. Prestadores de servicios establecidos en Es"
+    ],
+    [
+      "BOE-A-2002-9969",
+      "title2",
+      "art-43",
+      "Artículo 43. Residencia habitual y domicilio fiscal."
     ]
   ],
   "cerdas": [
@@ -14879,6 +14909,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-2",
       "Artículo 2. Preparación de muestras y métodos de anális"
+    ],
+    [
+      "BOE-A-2002-17870",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
     ]
   ],
   "cebo": [
@@ -18615,6 +18651,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-5",
       "Artículo 5. Requisitos relacionados con la aptitud de l"
+    ],
+    [
+      "BOE-A-2002-18099",
+      "title1",
+      "art-14",
+      "Artículo 14. Especificaciones particulares y Proyectos "
     ]
   ],
   "certificar": [
@@ -19945,6 +19987,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title5",
       "art-37",
       "Artículo 37. Consecuencias de la falta de asistencia a "
+    ],
+    [
+      "BOE-A-2002-10337",
+      "title5",
+      "art-30",
+      "Artículo 30. Regulación de las asistencias de los miemb"
     ]
   ],
   "cedidas": [
@@ -26051,6 +26099,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title3",
       "art-8",
       "Artículo 8. Principios generales."
+    ],
+    [
+      "BOE-A-2002-9969",
+      "title4",
+      "art-67",
+      "Artículo 67. Acuerdos de la Junta Arbitral."
     ]
   ],
   "cesionaria": [
@@ -30247,6 +30301,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title7",
       "art-36",
       "Artículo 36. Competencias de las Juntas Rectoras."
+    ],
+    [
+      "BOE-A-2003-1211",
+      "title4",
+      "art-20",
+      "Artículo 20. Junta de Gobierno."
     ]
   ],
   "cerradas": [
@@ -32829,6 +32889,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title6",
       "art-24",
       "Artículo 24. Cese de los beneficios de la protección te"
+    ],
+    [
+      "BOE-A-2002-21183",
+      "title4",
+      "art-18",
+      "Artículo 18. Directores de centros docentes."
     ]
   ],
   "cesado": [
@@ -34751,6 +34817,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2002-22542",
+      "title4",
+      "art-28",
+      "Artículo 28. Escrutinio y proclamación del resultado."
     ]
   ],
   "celebra": [
@@ -35857,6 +35929,42 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title7",
       "art-23",
       "Artículo 23. Competencias del Consejo General."
+    ],
+    [
+      "BOE-A-2003-1211",
+      "title4",
+      "art-20",
+      "Artículo 20. Junta de Gobierno."
+    ],
+    [
+      "BOE-A-2002-24906",
+      "title5",
+      "art-91",
+      "Artículo 91. Cese en el cargo."
+    ],
+    [
+      "BOE-A-2002-24906",
+      "title5",
+      "art-104",
+      "Artículo 104. Voto de censura."
+    ],
+    [
+      "BOE-A-2002-19488",
+      "title3",
+      "art-10",
+      "Artículo 10. Competencias."
+    ],
+    [
+      "BOE-A-2002-19488",
+      "title3",
+      "art-27",
+      "Artículo 27. Duración y causas de cese de los cargos un"
+    ],
+    [
+      "BOE-A-2002-19488",
+      "title3",
+      "art-31",
+      "Artículo 31. Censura."
     ]
   ],
   "cesara": [
@@ -39113,6 +39221,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title4",
       "art-91",
       "Artículo 91. Entidades reaseguradoras domiciliadas en o"
+    ],
+    [
+      "BOE-A-2002-22187",
+      "title1",
+      "art-1",
+      "Artículo 1. Ámbito de aplicación."
     ]
   ],
   "certificaran": [
@@ -44867,6 +44981,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-2",
       "Artículo 2. Modificación de la Ley 2/1981, de 25 de mar"
+    ],
+    [
+      "BOE-A-2002-15090",
+      "title5",
+      "art-8",
+      "Artículo 8. Cédula."
     ]
   ],
   "cedula": [
@@ -45523,6 +45643,24 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title8",
       "art-62",
       "Artículo 62. Derechos inherentes a la Mención honorífic"
+    ],
+    [
+      "BOE-A-2002-20823",
+      "title1",
+      "articulo-primero",
+      "Artículo primero."
+    ],
+    [
+      "BOE-A-2002-15090",
+      "title5",
+      "art-8",
+      "Artículo 8. Cédula."
+    ],
+    [
+      "BOE-A-2002-15090",
+      "title5",
+      "art-10",
+      "Artículo 10. Imposición."
     ]
   ],
   "cesen": [
@@ -46173,6 +46311,24 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title6",
       "art-54",
       "Artículo 54. Presupuestos de la indemnización de daños "
+    ],
+    [
+      "BOE-A-2002-24906",
+      "title3",
+      "art-11",
+      "Artículo 11. Incapacidades."
+    ],
+    [
+      "BOE-A-2002-24906",
+      "title3",
+      "art-16",
+      "Artículo 16. Procuradores no ejercientes."
+    ],
+    [
+      "BOE-A-2002-9969",
+      "title2",
+      "art-43",
+      "Artículo 43. Residencia habitual y domicilio fiscal."
     ]
   ],
   "cerramientos": [
@@ -47299,6 +47455,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title4",
       "art-65",
       "Artículo 65. Ajustes por impuestos indirectos."
+    ],
+    [
+      "BOE-A-2002-9969",
+      "title3",
+      "art-54",
+      "Artículo 54. Ajuste a consumo en los Impuestos Especial"
     ]
   ],
   "ceremonias": [
@@ -47445,6 +47607,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title4",
       "art-47",
       "Artículo 47. Régimen del reservista de especial disponi"
+    ],
+    [
+      "BOE-A-2002-19803",
+      "title1",
+      "art-4",
+      "Artículo 4. Cancillería de la Orden."
+    ],
+    [
+      "BOE-A-2002-19803",
+      "title1",
+      "art-10",
+      "Artículo 10. Expedición de títulos."
     ]
   ],
   "cementerios": [
@@ -48233,6 +48407,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title3",
       "art-23",
       "Artículo 23. Expedición del certificado de registro."
+    ],
+    [
+      "BOE-A-2002-21672",
+      "title1",
+      "art-7",
+      "Artículo 7. Colaboración con los órganos competentes de"
     ]
   ],
   "cesionarios": [
@@ -50543,6 +50723,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-2",
       "Artículo 2. Requisitos."
+    ],
+    [
+      "BOE-A-2002-10573",
+      "title2",
+      "art-4",
+      "Artículo 4. Certificado de restitución."
     ]
   ],
   "centesima": [
@@ -51525,6 +51711,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title5",
       "art-38",
       "Artículo 38. Régimen de funcionamiento."
+    ],
+    [
+      "BOE-A-2003-1211",
+      "title4",
+      "art-19",
+      "Artículo 19. Asamblea General de colegiados."
+    ],
+    [
+      "BOE-A-2002-22542",
+      "title4",
+      "art-26",
+      "Artículo 26. Convocatoria y celebración de las eleccion"
     ]
   ],
   "censal": [
@@ -52097,6 +52295,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-4",
       "Artículo 4. Encuesta de Infraestructura y Equipamientos"
+    ],
+    [
+      "BOE-A-2002-9969",
+      "title2",
+      "art-43",
+      "Artículo 43. Residencia habitual y domicilio fiscal."
+    ],
+    [
+      "BOE-A-2002-9969",
+      "title2",
+      "art-46",
+      "Artículo 46. Obligaciones de información."
     ]
   ],
   "centrara": [
@@ -53369,6 +53579,48 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-5",
       "Artículo 5. De la cuenta de operaciones comerciales."
+    ],
+    [
+      "BOE-A-2002-25411",
+      "title1",
+      "art-1",
+      "Artículo 1. Ámbito de los Presupuestos Generales del Es"
+    ],
+    [
+      "BOE-A-2002-25411",
+      "title1",
+      "art-5",
+      "Artículo 5. De la cuenta de operaciones comerciales."
+    ],
+    [
+      "BOE-A-2002-21672",
+      "title1",
+      "art-1",
+      "Artículo 1. Niveles de los diplomas y atribución de com"
+    ],
+    [
+      "BOE-A-2002-21672",
+      "title1",
+      "art-5",
+      "Artículo 5. Lugares de examen."
+    ],
+    [
+      "BOE-A-2002-21672",
+      "title1",
+      "art-6",
+      "Artículo 6. Funciones del Instituto Cervantes en relaci"
+    ],
+    [
+      "BOE-A-2002-21672",
+      "title1",
+      "art-7",
+      "Artículo 7. Colaboración con los órganos competentes de"
+    ],
+    [
+      "BOE-A-2002-21672",
+      "title1",
+      "art-8",
+      "Artículo 8. Colaboración con universidades y otras inst"
     ]
   ],
   "certificando": [
@@ -53877,6 +54129,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title15",
       "art-62",
       "Artículo 62. Ejercicio de los cargos e incompatibilidad"
+    ],
+    [
+      "BOE-A-2002-24906",
+      "title3",
+      "art-28",
+      "Artículo 28. Procedimientos y efectos de la abstención."
     ]
   ],
   "cesaron": [
@@ -55575,6 +55833,144 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title3",
       "art-50",
       "Artículo 50. Modificación de la Ley 30/1984, de 2 de ag"
+    ],
+    [
+      "BOE-A-2002-21671",
+      "title2",
+      "art-1",
+      "Artículo 1. Naturaleza y adscripción."
+    ],
+    [
+      "BOE-A-2002-21671",
+      "title2",
+      "art-2",
+      "Artículo 2. Régimen jurídico."
+    ],
+    [
+      "BOE-A-2002-21671",
+      "title3",
+      "art-3",
+      "Artículo 3. Fines."
+    ],
+    [
+      "BOE-A-2002-21671",
+      "title3",
+      "art-4",
+      "Artículo 4. Funciones."
+    ],
+    [
+      "BOE-A-2002-21671",
+      "title4",
+      "art-5",
+      "Artículo 5. Órganos de gobierno."
+    ],
+    [
+      "BOE-A-2002-21671",
+      "title4",
+      "art-6",
+      "Artículo 6. El Consejo."
+    ],
+    [
+      "BOE-A-2002-21671",
+      "title4",
+      "art-7",
+      "Artículo 7. El Presidente."
+    ],
+    [
+      "BOE-A-2002-21671",
+      "title4",
+      "art-8",
+      "Artículo 8. El Director"
+    ],
+    [
+      "BOE-A-2002-21671",
+      "title4",
+      "art-9",
+      "Artículo 9. El Comité de Dirección."
+    ],
+    [
+      "BOE-A-2002-21671",
+      "title5",
+      "art-10",
+      "Artículo 10. Estructura."
+    ],
+    [
+      "BOE-A-2002-21671",
+      "title5",
+      "art-11",
+      "Artículo 11. Centro de Estudios Históricos de Obras Púb"
+    ],
+    [
+      "BOE-A-2002-21671",
+      "title6",
+      "art-13",
+      "Artículo 13. Clases de personal."
+    ],
+    [
+      "BOE-A-2002-21671",
+      "title6",
+      "art-14",
+      "Artículo 14. Personal de investigación."
+    ],
+    [
+      "BOE-A-2002-21671",
+      "title6",
+      "art-15",
+      "Artículo 15. Incompatibilidades."
+    ],
+    [
+      "BOE-A-2002-21671",
+      "title7",
+      "art-16",
+      "Artículo 16. Recursos económicos."
+    ],
+    [
+      "BOE-A-2002-21671",
+      "title7",
+      "art-17",
+      "Artículo 17. Régimen presupuestario, económico-financie"
+    ],
+    [
+      "BOE-A-2002-21671",
+      "title7",
+      "art-18",
+      "Artículo 18. Régimen de contratación."
+    ],
+    [
+      "BOE-A-2002-21671",
+      "title8",
+      "art-19",
+      "Artículo 19. Invenciones y patentes."
+    ],
+    [
+      "BOE-A-2002-21671",
+      "title9",
+      "art-20",
+      "Artículo 20. Patrimonio."
+    ],
+    [
+      "BOE-A-2002-21671",
+      "title9",
+      "art-21",
+      "Artículo 21. Inventario."
+    ],
+    [
+      "BOE-A-2002-21671",
+      "title10",
+      "art-22",
+      "Artículo 22. Actos y resoluciones del Presidente."
+    ],
+    [
+      "BOE-A-2002-21671",
+      "title10",
+      "art-23",
+      "Artículo 23. Actos y resoluciones del Director general."
+    ],
+    [
+      "BOE-A-2002-21671",
+      "title11",
+      "art-24",
+      "Artículo 24. Imagen institucional."
     ]
   ],
   "cercanias": [
@@ -57141,6 +57537,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-17",
       "Artículo 17. Pensión de viudedad."
+    ],
+    [
+      "BOE-A-2002-25411",
+      "title8",
+      "art-81",
+      "Artículo 81. Bases y tipos de cotización a la Seguridad"
     ]
   ],
   "cercas": [
@@ -57689,6 +58091,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title39",
       "art-803",
       "Artículo 803."
+    ],
+    [
+      "BOE-A-2002-20823",
+      "title1",
+      "articulo-segundo",
+      "Artículo segundo."
     ]
   ],
   "ceros": [
@@ -60045,6 +60453,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-1",
       "Artículo 1. Modificación de la Ley 40/1998, de 9 de dic"
+    ],
+    [
+      "BOE-A-2002-25411",
+      "title6",
+      "art-62",
+      "Artículo 62. Tasas."
     ]
   ],
   "certificable": [
@@ -60585,6 +60999,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-8",
       "Artículo 8. Actuación ante situaciones de contaminación"
+    ],
+    [
+      "BOE-A-2002-13981",
+      "title10",
+      "art-61",
+      "Artículo 61. Examen de fondo de la solicitud de nulidad"
     ]
   ],
   "cesadas": [
@@ -61376,6 +61796,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
     ],
     [
       "BOE-A-2003-23935",
+      "title6",
+      "art-62",
+      "Artículo 62. Tasas."
+    ],
+    [
+      "BOE-A-2002-25419",
+      "title1",
+      "art-6",
+      "Artículo 6. Precio medio previsto del mercado de produc"
+    ],
+    [
+      "BOE-A-2002-25411",
       "title6",
       "art-62",
       "Artículo 62. Tasas."
@@ -63707,6 +64139,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title3",
       "art-32",
       "Artículo 32. Deberes de los colegiados."
+    ],
+    [
+      "BOE-A-2002-24906",
+      "title5",
+      "art-98",
+      "Artículo 98. Atribuciones de la Junta de Gobierno."
     ]
   ],
   "cerraran": [
@@ -64009,6 +64447,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title4",
       "art-21",
       "Artículo 21. Del Presidente."
+    ],
+    [
+      "BOE-A-2002-19803",
+      "title1",
+      "art-11",
+      "Artículo 11. Descripción de insignias."
     ]
   ],
   "cepilleria": [
@@ -64251,6 +64695,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title4",
       "art-23",
       "Artículo 23. Responsabilidad del Presidente y de los Co"
+    ],
+    [
+      "BOE-A-2002-19488",
+      "title3",
+      "art-31",
+      "Artículo 31. Censura."
     ]
   ],
   "cenelec": [
@@ -64481,6 +64931,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones, peso y talla de las capturas."
+    ],
+    [
+      "BOE-A-2002-19803",
+      "title1",
+      "art-11",
+      "Artículo 11. Descripción de insignias."
     ]
   ],
   "centralizaran": [
@@ -65165,6 +65621,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title7",
       "art-85",
       "Artículo 85. Subvenciones a las Entidades locales por s"
+    ],
+    [
+      "BOE-A-2002-25411",
+      "title7",
+      "art-69",
+      "Artículo 69. Subvenciones a las Entidades Locales por s"
     ]
   ],
   "cerradura": [
@@ -65265,6 +65727,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title8",
       "art-40",
       "Artículo 40. Medidas especiales dirigidas al ámbito esc"
+    ],
+    [
+      "BOE-A-2002-10337",
+      "title2",
+      "art-10",
+      "Artículo 10. Indemnización por dietas de alojamiento y "
+    ],
+    [
+      "BOE-A-2002-10337",
+      "title2",
+      "art-12",
+      "Artículo 12. Criterios para el devengo y cálculo de las"
     ]
   ],
   "centralizadas": [
@@ -65363,6 +65837,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-45",
       "Artículo 45. Objeto del programa."
+    ],
+    [
+      "BOE-A-2002-9969",
+      "title2",
+      "art-23-quinquies",
+      "Artículo 23 quinquies. Normativa aplicable y exacción d"
     ]
   ],
   "centesimo": [
@@ -65703,6 +66183,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title3",
       "art-11-2",
       "Artículo 11. La Junta Directiva."
+    ],
+    [
+      "BOE-A-2002-10337",
+      "title4",
+      "art-24",
+      "Artículo 24. Otras normas generales sobre traslados al "
     ]
   ],
   "cereza": [
@@ -67817,6 +68303,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title4",
       "art-51",
       "Artículo 51. Cuentas anuales."
+    ],
+    [
+      "BOE-A-2002-19488",
+      "title3",
+      "art-48",
+      "Artículo 48. Ejecución presupuestaria y control de cuen"
     ]
   ],
   "cecina": [
@@ -68473,6 +68965,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-6",
       "Artículo 6. Departamento de Protocolo."
+    ],
+    [
+      "BOE-A-2002-19803",
+      "title1",
+      "art-11",
+      "Artículo 11. Descripción de insignias."
     ]
   ],
   "censuales": [
@@ -70333,6 +70831,36 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title5",
       "art-111",
       "Artículo 111. Declaración de interés general de determi"
+    ]
+  ],
+  "centre": [
+    [
+      "BOE-A-2002-25411",
+      "title1",
+      "art-6",
+      "Artículo 6. De los presupuestos de los entes referidos "
+    ]
+  ],
+  "cehopu": [
+    [
+      "BOE-A-2002-21671",
+      "title5",
+      "art-11",
+      "Artículo 11. Centro de Estudios Históricos de Obras Púb"
+    ],
+    [
+      "BOE-A-2002-21671",
+      "title7",
+      "art-16",
+      "Artículo 16. Recursos económicos."
+    ]
+  ],
+  "celeste": [
+    [
+      "BOE-A-2002-19803",
+      "title1",
+      "art-11",
+      "Artículo 11. Descripción de insignias."
     ]
   ]
 };

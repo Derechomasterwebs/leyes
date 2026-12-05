@@ -3795,6 +3795,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "art-3",
       "Artículo 3. Ámbito de actuación de la función inspector"
+    ],
+    [
+      "BOE-A-2002-21181",
+      "title1",
+      "art-5",
+      "Artículo 5. Capturas procedentes de buques identificado"
     ]
   ],
   "trabajo": [
@@ -37451,6 +37457,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title3",
       "art-14",
       "Artículo 14. Juntas de Expurgo."
+    ],
+    [
+      "BOE-A-2002-9969",
+      "title2",
+      "art-7",
+      "Artículo 7. Retenciones e ingresos a cuenta por rendimi"
     ]
   ],
   "trasladar": [
@@ -40591,6 +40603,18 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "art-4",
       "Artículo 4. Cómputo del tiempo trabajado."
+    ],
+    [
+      "BOE-A-2002-24244",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-general-de-la-seguri",
+      "Artículo primero. Modificación de la Ley General de la "
+    ],
+    [
+      "BOE-A-2002-23037",
+      "title2",
+      "art-3",
+      "Artículo 3. Períodos de cotización."
     ]
   ],
   "tripartito": [
@@ -42636,6 +42660,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
     ],
     [
       "BOE-A-2003-23935",
+      "title1",
+      "art-6",
+      "Artículo 6. De los presupuestos de los entes referidos "
+    ],
+    [
+      "BOE-A-2002-25411",
       "title1",
       "art-6",
       "Artículo 6. De los presupuestos de los entes referidos "
@@ -54819,6 +54849,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title3",
       "art-38",
       "Artículo 38. Exacción por la Comunidad Foral de Navarra"
+    ],
+    [
+      "BOE-A-2002-10573",
+      "title2",
+      "art-8",
+      "Artículo 8. Condiciones para el pago de la restitución."
     ]
   ],
   "trasladara": [
@@ -57243,6 +57279,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title5",
       "art-126",
       "Artículo 126. Modificación de la Ley 4/1989, de 27 de m"
+    ],
+    [
+      "BOE-A-2002-25411",
+      "title7",
+      "art-69",
+      "Artículo 69. Subvenciones a las Entidades Locales por s"
     ]
   ],
   "transferir": [
@@ -60915,6 +60957,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "art-2",
       "Artículo 2. Del ámbito de actuación y funciones del Cen"
+    ],
+    [
+      "BOE-A-2002-13758",
+      "title2",
+      "art-14",
+      "Artículo 14. Responsabilidad de los operadores de redes"
     ]
   ],
   "transmisor": [
@@ -64817,6 +64865,18 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title3",
       "art-39",
       "Artículo 39. Terminación convencional de los procedimie"
+    ],
+    [
+      "BOE-A-2002-10573",
+      "title3",
+      "art-16",
+      "Artículo 16. Aceptación del traslado."
+    ],
+    [
+      "BOE-A-2002-10573",
+      "title3",
+      "art-18",
+      "Artículo 18. Ajustes."
     ]
   ],
   "trimestre": [
@@ -67565,6 +67625,18 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "art-11",
       "Artículo 11. Devengo y pago."
+    ],
+    [
+      "BOE-A-2002-23037",
+      "title2",
+      "art-3",
+      "Artículo 3. Períodos de cotización."
+    ],
+    [
+      "BOE-A-2002-23037",
+      "title2",
+      "art-7",
+      "Artículo 7. Base reguladora."
     ]
   ],
   "transferirse": [
@@ -68175,6 +68247,18 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title4",
       "art-12",
       "Artículo 12. Registro de proveedores, sistema de contro"
+    ],
+    [
+      "BOE-A-2002-10337",
+      "title4",
+      "art-24",
+      "Artículo 24. Otras normas generales sobre traslados al "
+    ],
+    [
+      "BOE-A-2002-10337",
+      "title4",
+      "art-25",
+      "Artículo 25. Gastos de instalación del personal destina"
     ]
   ],
   "tradicion": [
@@ -69869,6 +69953,18 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "art-7",
       "Artículo 7. Responsabilidades familiares."
+    ],
+    [
+      "BOE-A-2002-24244",
+      "title4",
+      "articulo-quinto-modificacion-de-la-ley-sobre-infracciones-y-",
+      "Artículo quinto. Modificación de la Ley sobre Infraccio"
+    ],
+    [
+      "BOE-A-2002-23037",
+      "title2",
+      "art-6",
+      "Artículo 6. Maternidad."
     ]
   ],
   "transmisiones": [
@@ -73873,6 +73969,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title5",
       "art-134",
       "Artículo 134. Modificación de la Ley 7/1995, de 23 de m"
+    ],
+    [
+      "BOE-A-2002-8628",
+      "title2",
+      "art-8",
+      "Artículo 8. Régimen jurídico."
     ]
   ],
   "tramitaran": [
@@ -75059,6 +75161,18 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "art-11",
       "Artículo 11. Devengo y pago."
+    ],
+    [
+      "BOE-A-2002-23037",
+      "title2",
+      "art-3",
+      "Artículo 3. Períodos de cotización."
+    ],
+    [
+      "BOE-A-2002-23037",
+      "title2",
+      "art-4",
+      "Artículo 4. Incapacidad temporal."
     ]
   ],
   "transcurrir": [
@@ -76143,6 +76257,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title6",
       "art-60",
       "Artículo 60. Fundaciones y asociaciones de carácter for"
+    ],
+    [
+      "BOE-A-2002-21672",
+      "title1",
+      "art-3",
+      "Artículo 3. Niveles de competencia lingüística acredita"
     ]
   ],
   "trabajarse": [
@@ -77435,6 +77555,18 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title4",
       "art-37",
       "Artículo 37. Retirada, limitación y modificación de la "
+    ],
+    [
+      "BOE-A-2002-24045",
+      "title2",
+      "art-9",
+      "Artículo 9. Archivero Copista."
+    ],
+    [
+      "BOE-A-2002-13981",
+      "title9",
+      "art-44",
+      "Artículo 44. Rectificación de errores."
     ]
   ],
   "transmitan": [
@@ -77953,6 +78085,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "art-3",
       "Artículo 3. Modificación del Real Decreto 772/1999, de "
+    ],
+    [
+      "BOE-A-2002-13758",
+      "title2",
+      "art-15",
+      "Artículo 15. Responsabilidad de los prestadores de serv"
     ]
   ],
   "transmitidos": [
@@ -81931,6 +82069,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title3",
       "art-24",
       "Artículo 24. Transformación, fusión, escisión y agrupac"
+    ],
+    [
+      "BOE-A-2002-10573",
+      "title2",
+      "art-9",
+      "Artículo 9. Control de la transformación de los product"
     ]
   ],
   "transformaciones": [
@@ -82661,6 +82805,18 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title3",
       "art-34",
       "Artículo 34. Requisitos de los transformadores."
+    ],
+    [
+      "BOE-A-2002-13981",
+      "title3",
+      "art-23",
+      "Artículo 23. Publicación del registro de la marca."
+    ],
+    [
+      "BOE-A-2002-10573",
+      "title2",
+      "art-8",
+      "Artículo 8. Condiciones para el pago de la restitución."
     ]
   ],
   "trienal": [
@@ -85331,6 +85487,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title2",
       "art-13",
       "Artículo 13. Faltas y sanciones."
+    ],
+    [
+      "BOE-A-2002-13981",
+      "title9",
+      "art-55",
+      "Artículo 55. Conservación de expedientes."
     ]
   ],
   "tratados": [
@@ -86915,6 +87077,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title3",
       "art-38",
       "Artículo 38. Fondo de mejoras en montes catalogados."
+    ],
+    [
+      "BOE-A-2002-25411",
+      "title7",
+      "art-66",
+      "Artículo 66. Participación de las provincias, Comunidad"
     ]
   ],
   "tradicional": [
@@ -87619,6 +87787,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y finalidades."
+    ],
+    [
+      "BOE-A-2002-24906",
+      "title5",
+      "art-83",
+      "Artículo 83. Previsiones honoríficas y protocolarias."
     ]
   ],
   "traten": [
@@ -90533,6 +90707,18 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "art-3",
       "Artículo 3. Condiciones personales de la aplicación de "
+    ],
+    [
+      "BOE-A-2002-24906",
+      "title5",
+      "art-101",
+      "Artículo 101. Proposiciones de los colegiados."
+    ],
+    [
+      "BOE-A-2002-19488",
+      "title3",
+      "art-18",
+      "Artículo 18. Funciones."
     ]
   ],
   "transversalidad": [
@@ -94883,6 +95069,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title4",
       "art-61",
       "Artículo 61. Efectos por variación en las competencias "
+    ],
+    [
+      "BOE-A-2002-25411",
+      "title7",
+      "art-79",
+      "Artículo 79. Transferencias a Comunidades Autónomas cor"
     ]
   ],
   "tramitarse": [
@@ -97839,6 +98031,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title3",
       "art-21",
       "Artículo 21. Personal del sector público estatal someti"
+    ],
+    [
+      "BOE-A-2002-25411",
+      "title3",
+      "art-21",
+      "Artículo 21. Personal del sector público estatal someti"
     ]
   ],
   "transferido": [
@@ -98501,6 +98699,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title6",
       "art-50",
       "Artículo 50. Derechos derivados de la utilización anter"
+    ],
+    [
+      "BOE-A-2002-25411",
+      "title7",
+      "art-79",
+      "Artículo 79. Transferencias a Comunidades Autónomas cor"
     ]
   ],
   "transitorio": [
@@ -101097,6 +101301,18 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title7",
       "art-94",
       "Artículo 94. Ejecución."
+    ],
+    [
+      "BOE-A-2002-24906",
+      "title4",
+      "art-71",
+      "Artículo 71. Ejecución de las sanciones."
+    ],
+    [
+      "BOE-A-2002-10337",
+      "title4",
+      "art-23",
+      "Artículo 23. Tipos de traslados e indemnización corresp"
     ]
   ],
   "traspasando": [
@@ -102587,6 +102803,30 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title3",
       "art-38",
       "Artículo 38. Exacción por la Comunidad Foral de Navarra"
+    ],
+    [
+      "BOE-A-2002-9969",
+      "title2",
+      "art-9",
+      "Artículo 9. Retenciones e ingresos a cuenta por rendimi"
+    ],
+    [
+      "BOE-A-2002-9969",
+      "title2",
+      "art-13",
+      "Artículo 13. Entidades en régimen de imputación y atrib"
+    ],
+    [
+      "BOE-A-2002-9969",
+      "title2",
+      "art-22",
+      "Artículo 22. Exacción del Impuesto."
+    ],
+    [
+      "BOE-A-2002-9969",
+      "title2",
+      "art-31",
+      "Artículo 31. Exacción del Impuesto."
     ]
   ],
   "transferiran": [
@@ -102901,6 +103141,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title2",
       "art-48",
       "Artículo 48. Incremento de la multa a imponer a quien e"
+    ],
+    [
+      "BOE-A-2002-25411",
+      "title7",
+      "art-72",
+      "Artículo 72. Normas de gestión presupuestaria de determ"
     ]
   ],
   "transformarlo": [
@@ -103415,6 +103661,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title5",
       "art-67",
       "Artículo 67. Comisión Coordinadora."
+    ],
+    [
+      "BOE-A-2002-9969",
+      "title4",
+      "art-64",
+      "Artículo 64. Funciones de la Comisión de Coordinación y"
     ]
   ],
   "trayectorias": [
@@ -104671,6 +104923,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "articulo-quinto",
       "Artículo quinto."
+    ],
+    [
+      "BOE-A-2002-25411",
+      "title6",
+      "art-58",
+      "Artículo 58. Coeficiente de corrección monetaria."
     ]
   ],
   "transparentes": [
@@ -106411,6 +106669,24 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title3",
       "articulo-undecimo-efecto-de-las-cotizaciones-superpuestas-en",
       "Artículo undécimo. Efecto de las cotizaciones superpues"
+    ],
+    [
+      "BOE-A-2002-24244",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-general-de-la-seguri",
+      "Artículo primero. Modificación de la Ley General de la "
+    ],
+    [
+      "BOE-A-2002-13972",
+      "title1",
+      "art-7",
+      "Artículo 7. Régimen jurídico del convenio especial a su"
+    ],
+    [
+      "BOE-A-2002-13972",
+      "title1",
+      "art-13",
+      "Artículo 13. Exoneración de cuotas de Seguridad Social "
     ]
   ],
   "trasmitida": [
@@ -107431,6 +107707,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title3",
       "art-13",
       "Artículo 13. Régimen jurídico de la contratación en el "
+    ],
+    [
+      "BOE-A-2002-18099",
+      "title1",
+      "art-19",
+      "Artículo 19. Información a los usuarios."
     ]
   ],
   "transigir": [
@@ -110901,6 +111183,42 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title3",
       "art-33",
       "Artículo 33. Exacción del impuesto."
+    ],
+    [
+      "BOE-A-2002-23340",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2002-18533",
+      "title3",
+      "art-9",
+      "Artículo 9. Actuaciones subvencionables."
+    ],
+    [
+      "BOE-A-2002-15888",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2002-10573",
+      "title2",
+      "art-11",
+      "Artículo 11. Fianza."
+    ],
+    [
+      "BOE-A-2002-9969",
+      "title2",
+      "art-16",
+      "Artículo 16. Lugar de realización de las operaciones."
+    ],
+    [
+      "BOE-A-2002-9969",
+      "title2",
+      "art-28",
+      "Artículo 28. Lugar de realización de las operaciones."
     ]
   ],
   "transportaron": [
@@ -111133,6 +111451,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title2",
       "articulo-tercero-regimen-fiscal-de-entidades-dedicadas-al-ar",
       "Artículo tercero. Régimen fiscal de entidades dedicadas"
+    ],
+    [
+      "BOE-A-2002-9969",
+      "title2",
+      "art-20-bis",
+      "Artículo 20 bis. Impuesto Complementario."
     ]
   ],
   "transportado": [
@@ -111689,6 +112013,24 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "art-5",
       "Artículo 5. Concepto de monte."
+    ],
+    [
+      "BOE-A-2002-13981",
+      "title3",
+      "art-23",
+      "Artículo 23. Publicación del registro de la marca."
+    ],
+    [
+      "BOE-A-2002-10573",
+      "title2",
+      "art-8",
+      "Artículo 8. Condiciones para el pago de la restitución."
+    ],
+    [
+      "BOE-A-2002-10573",
+      "title2",
+      "art-12",
+      "Artículo 12. Pagos."
     ]
   ],
   "transeuntes": [
@@ -114537,6 +114879,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title6",
       "art-63",
       "Artículo 63. Cuantificación de la tasa por reserva del "
+    ],
+    [
+      "BOE-A-2002-25411",
+      "title6",
+      "art-63",
+      "Artículo 63. Cuantificación de la tasa por reserva del "
     ]
   ],
   "transmite": [
@@ -114875,6 +115223,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "art-15",
       "Artículo 15. Modificación de la Ley 39/1988, de 28 de d"
+    ],
+    [
+      "BOE-A-2002-13981",
+      "title5",
+      "art-30",
+      "Artículo 30. Contenido de la solicitud de inscripción d"
     ]
   ],
   "trapos": [
@@ -117929,6 +118283,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "art-7",
       "Artículo 7. Medidas provisionales."
+    ],
+    [
+      "BOE-A-2002-13981",
+      "title3",
+      "art-24",
+      "Artículo 24. Expedición del título de registro de la ma"
     ]
   ],
   "transportistas": [
@@ -119539,6 +119899,60 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title3",
       "art-33",
       "Artículo 33. Exacción del impuesto."
+    ],
+    [
+      "BOE-A-2002-9969",
+      "title2",
+      "art-15",
+      "Artículo 15. Exacción del Impuesto."
+    ],
+    [
+      "BOE-A-2002-9969",
+      "title2",
+      "art-16",
+      "Artículo 16. Lugar de realización de las operaciones."
+    ],
+    [
+      "BOE-A-2002-9969",
+      "title2",
+      "art-20-ter",
+      "Artículo 20 ter. Impuesto sobre el margen de intereses "
+    ],
+    [
+      "BOE-A-2002-9969",
+      "title2",
+      "art-27",
+      "Artículo 27. Exacción del Impuesto."
+    ],
+    [
+      "BOE-A-2002-9969",
+      "title2",
+      "art-28",
+      "Artículo 28. Lugar de realización de las operaciones."
+    ],
+    [
+      "BOE-A-2002-9969",
+      "title2",
+      "art-29",
+      "Artículo 29. Gestión e inspección del Impuesto."
+    ],
+    [
+      "BOE-A-2002-9969",
+      "title2",
+      "art-34-bis",
+      "Artículo 34 bis. Normativa aplicable, exacción e inspec"
+    ],
+    [
+      "BOE-A-2002-9969",
+      "title2",
+      "art-34-ter",
+      "Artículo 34 ter. Normativa aplicable, exacción e inspec"
+    ],
+    [
+      "BOE-A-2002-9969",
+      "title2",
+      "art-36",
+      "Artículo 36. Impuesto sobre Actividades de Juego."
     ]
   ],
   "tradiciones": [
@@ -120913,6 +121327,36 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title2",
       "art-35",
       "Artículo 35. Traslados."
+    ],
+    [
+      "BOE-A-2002-10573",
+      "title3",
+      "art-14",
+      "Artículo 14. Requisitos exigidos para el traslado."
+    ],
+    [
+      "BOE-A-2002-10573",
+      "title3",
+      "art-15",
+      "Artículo 15. Comunicación de traslado."
+    ],
+    [
+      "BOE-A-2002-10573",
+      "title3",
+      "art-17",
+      "Artículo 17. Comienzo de la inmovilización del azúcar t"
+    ],
+    [
+      "BOE-A-2002-10573",
+      "title3",
+      "art-18",
+      "Artículo 18. Ajustes."
+    ],
+    [
+      "BOE-A-2002-10573",
+      "title3",
+      "art-19",
+      "Artículo 19. Desinmovilización anticipada."
     ]
   ],
   "tramitador": [
@@ -122391,6 +122835,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title2",
       "art-19",
       "Artículo 19. Obligaciones."
+    ],
+    [
+      "BOE-A-2002-12889",
+      "title1",
+      "art-5",
+      "Artículo 5. Régimen patrimonial."
     ]
   ],
   "tramitarla": [
@@ -123009,6 +123459,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "art-5",
       "Artículo 5. Disposiciones encaminadas a evitar o a redu"
+    ],
+    [
+      "BOE-A-2002-13981",
+      "title9",
+      "art-50",
+      "Artículo 50. Comunicaciones de los interesados."
     ]
   ],
   "transcribirse": [
@@ -125263,6 +125719,30 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "art-3",
       "Artículo 3. Control jurisdiccional."
+    ],
+    [
+      "BOE-A-2002-24906",
+      "title3",
+      "art-16",
+      "Artículo 16. Procuradores no ejercientes."
+    ],
+    [
+      "BOE-A-2002-13758",
+      "title7",
+      "art-44",
+      "Artículo 44. Concurrencia de infracciones y sanciones."
+    ],
+    [
+      "BOE-A-2002-13981",
+      "title9",
+      "art-43",
+      "Artículo 43. Modificación de la solicitud o del registr"
+    ],
+    [
+      "BOE-A-2002-13981",
+      "title9",
+      "art-46",
+      "Artículo 46. División de la solicitud o del registro de"
     ]
   ],
   "trienio": [
@@ -125697,6 +126177,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title5",
       "art-42",
       "Artículo 42. Gastos de administración."
+    ],
+    [
+      "BOE-A-2002-25411",
+      "title4",
+      "art-36",
+      "Artículo 36. Determinación inicial de las pensiones del"
     ]
   ],
   "transcurrida": [
@@ -127077,6 +127563,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "art-5",
       "Artículo 5. Modificación de la Ley 29/1987, de 18 de di"
+    ],
+    [
+      "BOE-A-2002-25411",
+      "title7",
+      "art-72",
+      "Artículo 72. Normas de gestión presupuestaria de determ"
     ]
   ],
   "tranquilidad": [
@@ -128457,6 +128949,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title6",
       "art-61",
       "Artículo 61. Actualización de las tarifas por transmisi"
+    ],
+    [
+      "BOE-A-2002-25411",
+      "title6",
+      "art-61",
+      "Artículo 61. Actualización de las tarifas por transmisi"
     ]
   ],
   "trasposicion": [
@@ -128579,6 +129077,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title2",
       "art-11",
       "Artículo 11. Concesión de servicios aeroportuarios."
+    ],
+    [
+      "BOE-A-2002-18099",
+      "title1",
+      "art-6",
+      "Artículo 6. Equipos y materiales."
     ]
   ],
   "transeuropeos": [
@@ -130221,6 +130725,18 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title7",
       "art-64",
       "Artículo 64. Régimen jurídico y saldos deudores."
+    ],
+    [
+      "BOE-A-2002-25411",
+      "title7",
+      "art-64",
+      "Artículo 64. Liquidación definitiva de la participación"
+    ],
+    [
+      "BOE-A-2002-19488",
+      "title3",
+      "art-47",
+      "Artículo 47. Financiación."
     ]
   ],
   "traspasarle": [
@@ -130755,6 +131271,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "art-2",
       "Artículo 2. Modificación del Real Decreto 263/1996, de "
+    ],
+    [
+      "BOE-A-2002-13981",
+      "title4",
+      "art-29",
+      "Artículo 29. Caducidad por falta de renovación."
     ]
   ],
   "transpuesto": [
@@ -131169,6 +131691,30 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title3",
       "art-34",
       "Artículo 34. Gestión e inspección del impuesto."
+    ],
+    [
+      "BOE-A-2002-9969",
+      "title2",
+      "art-17",
+      "Artículo 17. Pagos a cuenta del Impuesto."
+    ],
+    [
+      "BOE-A-2002-9969",
+      "title2",
+      "art-18",
+      "Artículo 18. Gestión del Impuesto en los supuestos de t"
+    ],
+    [
+      "BOE-A-2002-9969",
+      "title2",
+      "art-24",
+      "Artículo 24. Normativa aplicable y exacción del Impuest"
+    ],
+    [
+      "BOE-A-2002-9969",
+      "title2",
+      "art-29",
+      "Artículo 29. Gestión e inspección del Impuesto."
     ]
   ],
   "transmitentes": [
@@ -131679,6 +132225,24 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title3",
       "art-38",
       "Artículo 38. Exacción por la Comunidad Foral de Navarra"
+    ],
+    [
+      "BOE-A-2002-9969",
+      "title2",
+      "art-20",
+      "Artículo 20. Agrupaciones de interés económico y unione"
+    ],
+    [
+      "BOE-A-2002-9969",
+      "title2",
+      "art-27",
+      "Artículo 27. Exacción del Impuesto."
+    ],
+    [
+      "BOE-A-2002-9969",
+      "title2",
+      "art-31",
+      "Artículo 31. Exacción del Impuesto."
     ]
   ],
   "transcurriesen": [
@@ -132015,6 +132579,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2002-9969",
+      "title2",
+      "art-42",
+      "Artículo 42. Otros tributos locales."
     ]
   ],
   "trabajaran": [
@@ -134099,6 +134669,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title5",
       "art-45",
       "Artículo 45. Comisión consultiva."
+    ],
+    [
+      "BOE-A-2002-23037",
+      "title2",
+      "art-7",
+      "Artículo 7. Base reguladora."
     ]
   ],
   "transcritas": [
@@ -134603,6 +135179,36 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "art-8",
       "Artículo 8. Informaciones y comunicaciones."
+    ],
+    [
+      "BOE-A-2002-15888",
+      "title1",
+      "art-2",
+      "Artículo 2. Autoridad competente."
+    ],
+    [
+      "BOE-A-2002-15888",
+      "title1",
+      "art-3",
+      "Artículo 3. Reconocimiento de transformadores."
+    ],
+    [
+      "BOE-A-2002-15888",
+      "title1",
+      "art-4",
+      "Artículo 4. Comunicaciones para participar en los regím"
+    ],
+    [
+      "BOE-A-2002-15888",
+      "title1",
+      "art-8",
+      "Artículo 8. Informaciones y comunicaciones."
+    ],
+    [
+      "BOE-A-2002-10573",
+      "title2",
+      "art-3",
+      "Artículo 3. Beneficiarios."
     ]
   ],
   "trashumante": [
@@ -137501,6 +138107,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "articulo-segundo-modificacion-del-real-decreto-1955-2000-de-",
       "Artículo segundo. Modificación del Real Decreto 1955/20"
+    ],
+    [
+      "BOE-A-2002-13758",
+      "title6",
+      "art-35-bis",
+      "Artículo 35 bis. Registro nacional de organizaciones re"
     ]
   ],
   "transferira": [
@@ -137983,6 +138595,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "articulo-unico-modificacion-del-real-decreto-2281-1998-de-23",
       "Artículo único. Modificación del Real Decreto 2281/1998"
+    ],
+    [
+      "BOE-A-2002-18533",
+      "title3",
+      "art-12",
+      "Artículo 12. Financiación."
     ]
   ],
   "trabara": [
@@ -138263,6 +138881,36 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "art-8",
       "Artículo 8. Informaciones y comunicaciones."
+    ],
+    [
+      "BOE-A-2002-18099",
+      "title1",
+      "art-10",
+      "Artículo 10. Tipos de suministro."
+    ],
+    [
+      "BOE-A-2002-15888",
+      "title1",
+      "art-8",
+      "Artículo 8. Informaciones y comunicaciones."
+    ],
+    [
+      "BOE-A-2002-10573",
+      "title2",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2002-10573",
+      "title2",
+      "art-3",
+      "Artículo 3. Beneficiarios."
+    ],
+    [
+      "BOE-A-2002-10573",
+      "title2",
+      "art-4",
+      "Artículo 4. Certificado de restitución."
     ]
   ],
   "transformadora": [
@@ -139345,6 +139993,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2002-10337",
+      "title2",
+      "art-17",
+      "Artículo 17. Indemnizaciones por gastos de viaje."
     ]
   ],
   "tranvia": [
@@ -140235,6 +140889,18 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title3",
       "art-13",
       "Artículo 13. Obligaciones."
+    ],
+    [
+      "BOE-A-2002-24906",
+      "title3",
+      "art-35",
+      "Artículo 35. Publicidad."
+    ],
+    [
+      "BOE-A-2002-17522",
+      "title1",
+      "art-4",
+      "Artículo 4. Representación institucional territorial."
     ]
   ],
   "transmitirlas": [
@@ -140651,6 +141317,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-34-1998-de-7-de-octubr",
       "Artículo único. Modificación de la Ley 34/1998, de 7 de"
+    ],
+    [
+      "BOE-A-2002-23340",
+      "title2",
+      "art-5",
+      "Artículo 5. Obligaciones de los operadores."
     ]
   ],
   "traumatologia": [
@@ -142421,6 +143093,18 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2002-13981",
+      "title5",
+      "art-31",
+      "Artículo 31. Transmisión parcial."
+    ],
+    [
+      "BOE-A-2002-9969",
+      "title2",
+      "art-31",
+      "Artículo 31. Exacción del Impuesto."
     ]
   ],
   "traductor": [
@@ -142791,6 +143475,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "articulo-sexto-modificacion-del-real-decreto-436-2004-de-12-",
       "Artículo sexto. Modificación del Real Decreto 436/2004,"
+    ],
+    [
+      "BOE-A-2002-13981",
+      "title9",
+      "art-49",
+      "Artículo 49. Notificaciones y comunicaciones de la Ofic"
     ]
   ],
   "triplicado": [
@@ -143049,6 +143739,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "art-1",
       "Artículo 1. Reconocimiento mutuo de resoluciones penale"
+    ],
+    [
+      "BOE-A-2002-21183",
+      "title1",
+      "art-3",
+      "Artículo 3. Funciones."
     ]
   ],
   "traducciones": [
@@ -143293,6 +143989,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "articulo-cuarto-modificacion-del-texto-refundido-de-la-ley-d",
       "Artículo cuarto. Modificación del Texto Refundido de la"
+    ],
+    [
+      "BOE-A-2002-9969",
+      "title2",
+      "art-29",
+      "Artículo 29. Gestión e inspección del Impuesto."
     ]
   ],
   "tributando": [
@@ -143515,6 +144217,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title7",
       "art-92",
       "Artículo 92. Actos de transmisión y de gravamen."
+    ],
+    [
+      "BOE-A-2002-19488",
+      "title3",
+      "art-47",
+      "Artículo 47. Financiación."
     ]
   ],
   "transportadora": [
@@ -144265,6 +144973,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title10",
       "art-167",
       "Artículo 167. Normas generales."
+    ],
+    [
+      "BOE-A-2002-23340",
+      "title2",
+      "art-6",
+      "Artículo 6. Control de la producción integrada."
     ]
   ],
   "traccionando": [
@@ -145195,6 +145909,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "art-3",
       "Artículo 3. Informe de los proyectos."
+    ],
+    [
+      "BOE-A-2002-25411",
+      "title2",
+      "art-16",
+      "Artículo 16. Generaciones de créditos en los Presupuest"
     ]
   ],
   "transfusional": [
@@ -145881,6 +146601,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "art-13",
       "Artículo 13. Creación del Registro de órganos de repres"
+    ],
+    [
+      "BOE-A-2002-20823",
+      "title1",
+      "articulo-primero",
+      "Artículo primero."
     ]
   ],
   "trasatlanticos": [
@@ -147095,6 +147821,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title6",
       "art-63",
       "Artículo 63. Cuantificación de la tasa por reserva del "
+    ],
+    [
+      "BOE-A-2002-25411",
+      "title6",
+      "art-63",
+      "Artículo 63. Cuantificación de la tasa por reserva del "
     ]
   ],
   "tref": [
@@ -147375,6 +148107,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title7",
       "art-81",
       "Artículo 81. Liquidación definitiva."
+    ],
+    [
+      "BOE-A-2002-25411",
+      "title7",
+      "art-66",
+      "Artículo 66. Participación de las provincias, Comunidad"
     ]
   ],
   "trasgresion": [
@@ -150637,6 +151375,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "art-2",
       "Artículo 2. La colección."
+    ],
+    [
+      "BOE-A-2003-1211",
+      "title2",
+      "art-6",
+      "Artículo 6. Uniforme profesional."
     ]
   ],
   "trazas": [
@@ -151923,6 +152667,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title7",
       "art-82",
       "Artículo 82."
+    ],
+    [
+      "BOE-A-2002-19803",
+      "title1",
+      "art-11",
+      "Artículo 11. Descripción de insignias."
     ]
   ],
   "transportara": [
@@ -152523,6 +153273,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "art-3",
       "Artículo 3. Características de los vehículos."
+    ],
+    [
+      "BOE-A-2002-15090",
+      "title7",
+      "art-14",
+      "Artículo 14. Descripción de las condecoraciones corresp"
     ]
   ],
   "trasero": [
@@ -155099,6 +155855,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title3",
       "art-14",
       "Artículo 14. Requisitos específicos de la solicitud par"
+    ],
+    [
+      "BOE-A-2002-13981",
+      "title2",
+      "art-2",
+      "Artículo 2. Representación de la marca."
     ]
   ],
   "transcribiendose": [
@@ -155151,6 +155913,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title6",
       "art-24",
       "Artículo 24. Cancelación de las inscripciones del Regis"
+    ],
+    [
+      "BOE-A-2002-9969",
+      "title2",
+      "art-47-ter",
+      "Artículo 47 ter. Coordinación de competencias exacciona"
     ]
   ],
   "traumatizadas": [
@@ -155675,6 +156443,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title2",
       "art-7",
       "Artículo 7. Inversiones subvencionables."
+    ],
+    [
+      "BOE-A-2002-18099",
+      "title1",
+      "art-4",
+      "Artículo 4. Clasificación de las tensiones. Frecuencia "
     ]
   ],
   "troquelara": [

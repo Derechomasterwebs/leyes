@@ -1505,6 +1505,12 @@ window.BOE_SEARCH_SHARDS["ja"] = {
       "title5",
       "art-111",
       "Artículo 111. Declaración de interés general de determi"
+    ],
+    [
+      "BOE-A-2002-17522",
+      "title1",
+      "art-4",
+      "Artículo 4. Representación institucional territorial."
     ]
   ],
   "jardinerias": [
@@ -1737,6 +1743,12 @@ window.BOE_SEARCH_SHARDS["ja"] = {
       "title5",
       "art-111",
       "Artículo 111. Declaración de interés general de determi"
+    ],
+    [
+      "BOE-A-2002-25411",
+      "title1",
+      "art-6",
+      "Artículo 6. De los presupuestos de los entes referidos "
     ]
   ],
   "jable": [
@@ -1869,6 +1881,12 @@ window.BOE_SEARCH_SHARDS["ja"] = {
       "title1",
       "art-4",
       "Artículo 4. Materias primas."
+    ],
+    [
+      "BOE-A-2002-10573",
+      "title5",
+      "art-24",
+      "Artículo 24. Azúcar con destino a la industria química."
     ]
   ],
   "jabon": [

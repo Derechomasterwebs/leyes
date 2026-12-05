@@ -45,6 +45,18 @@ window.BOE_SEARCH_SHARDS["91"] = {
       "title7",
       "art-89",
       "Artículo 89. Normas de gestión presupuestaria de determ"
+    ],
+    [
+      "BOE-A-2002-25411",
+      "title7",
+      "art-71",
+      "Artículo 71. Otras subvenciones a las Entidades Locales"
+    ],
+    [
+      "BOE-A-2002-25411",
+      "title7",
+      "art-72",
+      "Artículo 72. Normas de gestión presupuestaria de determ"
     ]
   ],
   "912a": [
@@ -71,6 +83,12 @@ window.BOE_SEARCH_SHARDS["91"] = {
       "title7",
       "art-78",
       "Artículo 78. Determinación de las entregas a cuenta."
+    ],
+    [
+      "BOE-A-2002-25411",
+      "title7",
+      "art-65",
+      "Artículo 65. Participación de los municipios en los tri"
     ]
   ],
   "911b": [
@@ -79,6 +97,18 @@ window.BOE_SEARCH_SHARDS["91"] = {
       "title7",
       "art-92",
       "Artículo 92. Entregas a cuenta del Fondo de suficiencia"
+    ],
+    [
+      "BOE-A-2002-25411",
+      "title7",
+      "art-66",
+      "Artículo 66. Participación de las provincias, Comunidad"
+    ],
+    [
+      "BOE-A-2002-25411",
+      "title7",
+      "art-76",
+      "Artículo 76. Entregas a cuenta del Fondo de suficiencia"
     ]
   ]
 };

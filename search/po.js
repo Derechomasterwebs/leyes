@@ -18085,6 +18085,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title3",
       "art-6",
       "Artículo 6. Miembros de la Academia."
+    ],
+    [
+      "BOE-A-2002-22542",
+      "title5",
+      "art-29",
+      "Artículo 29. Clases de colegiados."
     ]
   ],
   "poseerse": [
@@ -21985,6 +21991,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title4",
       "art-56",
       "Artículo 56. Obligaciones de los inspectores."
+    ],
+    [
+      "BOE-A-2003-1211",
+      "title2",
+      "art-6",
+      "Artículo 6. Uniforme profesional."
     ]
   ],
   "posibilidades": [
@@ -28401,6 +28413,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title5",
       "art-129",
       "Artículo 129. Modificación del texto refundido de la Le"
+    ],
+    [
+      "BOE-A-2002-22187",
+      "title2",
+      "art-3",
+      "Artículo 3. Obligaciones del titular del aparcamiento."
     ]
   ],
   "potenciales": [
@@ -36193,6 +36211,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title1",
       "art-6",
       "Artículo 6. Mesa de coordinación de adjudicaciones."
+    ],
+    [
+      "BOE-A-2002-19803",
+      "title1",
+      "art-11",
+      "Artículo 11. Descripción de insignias."
     ]
   ],
   "pondran": [
@@ -39643,6 +39667,18 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title1",
       "art-3",
       "Artículo 3. Adscripción."
+    ],
+    [
+      "BOE-A-2002-23340",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2002-25411",
+      "title1",
+      "art-6",
+      "Artículo 6. De los presupuestos de los entes referidos "
     ]
   ],
   "porcentajes": [
@@ -44571,6 +44607,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title2",
       "art-40",
       "Artículo 40. Comunicaciones y visitas de familiares y d"
+    ],
+    [
+      "BOE-A-2002-24244",
+      "title2",
+      "articulo-segundo-modificacion-de-la-ley-del-estatuto-de-los-",
+      "Artículo segundo. Modificación de la Ley del Estatuto d"
     ]
   ],
   "portavoces": [
@@ -46429,6 +46471,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title6",
       "art-63",
       "Artículo 63. Cuantificación de la tasa por reserva del "
+    ],
+    [
+      "BOE-A-2002-25411",
+      "title6",
+      "art-63",
+      "Artículo 63. Cuantificación de la tasa por reserva del "
     ]
   ],
   "portados": [
@@ -47683,6 +47731,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title5",
       "art-28",
       "Artículo 28. Derechos, honores y distinciones."
+    ],
+    [
+      "BOE-A-2002-22187",
+      "title2",
+      "art-3",
+      "Artículo 3. Obligaciones del titular del aparcamiento."
     ]
   ],
   "potenciara": [
@@ -55739,6 +55793,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title11",
       "art-52",
       "Artículo 52. Sanciones."
+    ],
+    [
+      "BOE-A-2002-25411",
+      "title7",
+      "art-65",
+      "Artículo 65. Participación de los municipios en los tri"
     ]
   ],
   "ponerse": [
@@ -60209,6 +60269,18 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title2",
       "art-8",
       "Artículo 8. Diseños de componentes de productos complej"
+    ],
+    [
+      "BOE-A-2002-18099",
+      "title1",
+      "art-21",
+      "Artículo 21. Inspecciones."
+    ],
+    [
+      "BOE-A-2002-13981",
+      "title2",
+      "art-1",
+      "Artículo 1. Contenido de la solicitud de registro."
     ]
   ],
   "ponderado": [
@@ -60877,6 +60949,18 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title3",
       "art-42",
       "Artículo 42. Sanciones."
+    ],
+    [
+      "BOE-A-2002-25411",
+      "title6",
+      "art-63",
+      "Artículo 63. Cuantificación de la tasa por reserva del "
+    ],
+    [
+      "BOE-A-2002-25411",
+      "title7",
+      "art-65",
+      "Artículo 65. Participación de los municipios en los tri"
     ]
   ],
   "poliza": [
@@ -63001,6 +63085,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title5",
       "art-129",
       "Artículo 129. Modificación del texto refundido de la Le"
+    ],
+    [
+      "BOE-A-2002-25411",
+      "title7",
+      "art-71",
+      "Artículo 71. Otras subvenciones a las Entidades Locales"
     ]
   ],
   "ponerlo": [
@@ -64355,6 +64445,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2002-20823",
+      "title1",
+      "articulo-tercero",
+      "Artículo tercero."
     ]
   ],
   "postal": [
@@ -67607,6 +67703,18 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title7",
       "art-85",
       "Artículo 85. Subvenciones a las Entidades locales por s"
+    ],
+    [
+      "BOE-A-2002-25411",
+      "title7",
+      "art-65",
+      "Artículo 65. Participación de los municipios en los tri"
+    ],
+    [
+      "BOE-A-2002-25411",
+      "title7",
+      "art-69",
+      "Artículo 69. Subvenciones a las Entidades Locales por s"
     ]
   ],
   "pormenorizado": [
@@ -68763,6 +68871,24 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title3",
       "art-34",
       "Artículo 34. Gestión e inspección del impuesto."
+    ],
+    [
+      "BOE-A-2002-13972",
+      "title1",
+      "art-12",
+      "Artículo 12. Cálculo de la base reguladora en supuestos"
+    ],
+    [
+      "BOE-A-2002-9969",
+      "title2",
+      "art-17",
+      "Artículo 17. Pagos a cuenta del Impuesto."
+    ],
+    [
+      "BOE-A-2002-9969",
+      "title2",
+      "art-29",
+      "Artículo 29. Gestión e inspección del Impuesto."
     ]
   ],
   "positivamente": [
@@ -69675,6 +69801,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title1",
       "articulo-primero-modificacion-del-texto-refundido-de-la-ley-",
       "Artículo primero. Modificación del Texto Refundido de l"
+    ],
+    [
+      "BOE-A-2002-21671",
+      "title3",
+      "art-4",
+      "Artículo 4. Funciones."
     ]
   ],
   "ponerla": [
@@ -70357,6 +70489,24 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title1",
       "art-18",
       "Artículo 18. Intercambio de información con las comunid"
+    ],
+    [
+      "BOE-A-2002-24154",
+      "title1",
+      "art-9",
+      "Artículo 9. Ponencias de trabajo."
+    ],
+    [
+      "BOE-A-2002-20196",
+      "title3",
+      "art-14",
+      "Artículo 14. Ponencias."
+    ],
+    [
+      "BOE-A-2002-19488",
+      "title3",
+      "art-19",
+      "Artículo 19. Del Presidente."
     ]
   ],
   "posponer": [
@@ -71095,6 +71245,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title5",
       "art-111",
       "Artículo 111. Declaración de interés general de determi"
+    ],
+    [
+      "BOE-A-2002-9969",
+      "title2",
+      "art-21",
+      "Artículo 21. Normativa aplicable."
     ]
   ],
   "potencia": [
@@ -72023,6 +72179,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title4",
       "art-18",
       "Artículo 18. Servicios."
+    ],
+    [
+      "BOE-A-2002-22542",
+      "title3",
+      "art-5",
+      "Artículo 5. Funciones."
     ]
   ],
   "portatiles": [
@@ -74585,6 +74747,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title1",
       "articulo-cuarto-modificacion-del-real-decreto-1435-2002-de-2",
       "Artículo cuarto. Modificación del Real Decreto 1435/200"
+    ],
+    [
+      "BOE-A-2002-18099",
+      "title1",
+      "art-15",
+      "Artículo 15. Acometidas e instalaciones de enlace."
     ]
   ],
   "portugues": [
@@ -76935,6 +77103,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title4",
       "art-23",
       "Artículo 23. Del Secretario."
+    ],
+    [
+      "BOE-A-2002-25411",
+      "title6",
+      "art-60",
+      "Artículo 60. Impuesto sobre Bienes Inmuebles."
     ]
   ],
   "potenciarse": [
@@ -77149,6 +77323,18 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2002-17522",
+      "title1",
+      "art-4",
+      "Artículo 4. Representación institucional territorial."
+    ],
+    [
+      "BOE-A-2002-12994",
+      "title1",
+      "art-7",
+      "Artículo 7. Patronato."
     ]
   ],
   "potenciaran": [
@@ -81795,6 +81981,18 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title1",
       "art-6",
       "Artículo 6. Evaluación de los peligros para la salud."
+    ],
+    [
+      "BOE-A-2002-24045",
+      "title2",
+      "art-3",
+      "Artículo 3. Funciones."
+    ],
+    [
+      "BOE-A-2002-25411",
+      "title2",
+      "art-13",
+      "Artículo 13. Módulo económico de distribución de fondos"
     ]
   ],
   "potenciando": [
@@ -83961,6 +84159,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title1",
       "art-5",
       "Artículo 5. Evaluación de los peligros que se derivan d"
+    ],
+    [
+      "BOE-A-2002-13981",
+      "title2",
+      "art-3",
+      "Artículo 3. Lista de productos y servicios."
     ]
   ],
   "portamerica": [
@@ -84991,6 +85195,30 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-1-2000-de-7-de-enero-d",
       "Artículo único. Modificación de la Ley 1/2000, de 7 de "
+    ],
+    [
+      "BOE-A-2002-24906",
+      "title2",
+      "art-5",
+      "Artículo 5. Preceptividad de la intervención profesiona"
+    ],
+    [
+      "BOE-A-2002-24906",
+      "title3",
+      "art-30",
+      "Artículo 30. Sustitución en la representación."
+    ],
+    [
+      "BOE-A-2002-24906",
+      "title3",
+      "art-55",
+      "Artículo 55. Enfermedad y fallecimiento."
+    ],
+    [
+      "BOE-A-2002-13981",
+      "title9",
+      "art-57",
+      "Artículo 57. Acreditación de la representación."
     ]
   ],
   "poseerla": [
@@ -85487,6 +85715,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title1",
       "articulo-segundo",
       "Artículo segundo."
+    ],
+    [
+      "BOE-A-2002-20823",
+      "title1",
+      "articulo-primero",
+      "Artículo primero."
     ]
   ],
   "pormenorizada": [
@@ -85837,6 +86071,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title1",
       "art-6",
       "Artículo 6. Definiciones."
+    ],
+    [
+      "BOE-A-2002-23340",
+      "title3",
+      "art-10",
+      "Artículo 10. Entidades de certificación."
     ]
   ],
   "posesoria": [
@@ -88241,6 +88481,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title1",
       "art-1",
       "Artículo 1. Modificación de la Ley 16/2003, de 28 de ma"
+    ],
+    [
+      "BOE-A-2002-19488",
+      "title2",
+      "art-2",
+      "Artículo 2. De los fisioterapeutas."
     ]
   ],
   "pospondra": [
@@ -88749,6 +88995,18 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title1",
       "art-10",
       "Artículo 10. Convocatoria, constitución y régimen de ad"
+    ],
+    [
+      "BOE-A-2002-24045",
+      "title2",
+      "art-21",
+      "Artículo 21. Comisión de Profesores. Composición."
+    ],
+    [
+      "BOE-A-2002-24906",
+      "title5",
+      "art-111",
+      "Artículo 111. Facultades del Consejo General."
     ]
   ],
   "potencialidad": [
@@ -89541,6 +89799,18 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title2",
       "art-15",
       "Artículo 15. Reintegro de los gastos suplidos."
+    ],
+    [
+      "BOE-A-2002-24906",
+      "title2",
+      "art-3",
+      "Artículo 3. Definición de procurador."
+    ],
+    [
+      "BOE-A-2002-24906",
+      "title3",
+      "art-38",
+      "Artículo 38. Deberes específicos."
     ]
   ],
   "potencie": [
@@ -91117,6 +91387,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title1",
       "art-5",
       "Artículo 5. Requisitos relacionados con la aptitud de l"
+    ],
+    [
+      "BOE-A-2002-13981",
+      "title9",
+      "art-50",
+      "Artículo 50. Comunicaciones de los interesados."
     ]
   ],
   "poca": [
@@ -91999,6 +92275,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title1",
       "art-3",
       "Artículo 3. Catálogo nacional de instalaciones o activi"
+    ],
+    [
+      "BOE-A-2002-13758",
+      "title2",
+      "art-12-ter",
+      "Artículo 12 ter. Obligaciones relativas a la portabilid"
     ]
   ],
   "portarlas": [
@@ -93039,6 +93321,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title2",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2002-18099",
+      "title1",
+      "art-8",
+      "Artículo 8. Redes de distribución."
     ]
   ],
   "postdoctorado": [
@@ -94995,6 +95283,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title1",
       "art-2",
       "Artículo 2. Definición."
+    ],
+    [
+      "BOE-A-2002-18099",
+      "title1",
+      "art-11",
+      "Artículo 11. Locales de características especiales."
     ]
   ],
   "pondera": [
@@ -95835,6 +96129,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title3",
       "art-55",
       "Artículo 55. Clases de recompensas."
+    ],
+    [
+      "BOE-A-2002-22542",
+      "title5",
+      "art-29",
+      "Artículo 29. Clases de colegiados."
     ]
   ],
   "ponderables": [
@@ -96125,6 +96425,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title1",
       "art-7",
       "Artículo 7. Comité de Acceso a las bases e infraestruct"
+    ],
+    [
+      "BOE-A-2002-18099",
+      "title1",
+      "art-8",
+      "Artículo 8. Redes de distribución."
     ]
   ],
   "polimerizacion": [
@@ -97007,6 +97313,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title7",
       "art-62",
       "Artículo 62. Descripción de las condecoraciones."
+    ],
+    [
+      "BOE-A-2002-19803",
+      "title1",
+      "art-11",
+      "Artículo 11. Descripción de insignias."
     ]
   ],
   "potasico": [
@@ -100569,6 +100881,30 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title7",
       "art-25",
       "Artículo 25. Postcontroles."
+    ]
+  ],
+  "pondiente": [
+    [
+      "BOE-A-2002-21671",
+      "title3",
+      "art-4",
+      "Artículo 4. Funciones."
+    ]
+  ],
+  "politecnicas": [
+    [
+      "BOE-A-2002-13248",
+      "title1",
+      "art-3",
+      "Artículo 3. Habilitación para el ejercicio de la profes"
+    ]
+  ],
+  "ponderandolas": [
+    [
+      "BOE-A-2002-10183",
+      "title1",
+      "art-8",
+      "Artículo 8. Criterios generales de los planes de estudi"
     ]
   ]
 };

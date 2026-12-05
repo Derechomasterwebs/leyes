@@ -5381,6 +5381,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title1",
       "art-9",
       "Artículo 9. Etiquetado."
+    ],
+    [
+      "BOE-A-2002-21183",
+      "title2",
+      "art-10",
+      "Artículo 10. Los asesores técnicos."
     ]
   ],
   "llevarse": [
@@ -7823,6 +7829,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title2",
       "art-42",
       "Artículo 42. Comunicaciones telefónicas."
+    ],
+    [
+      "BOE-A-2002-10337",
+      "title2",
+      "art-10",
+      "Artículo 10. Indemnización por dietas de alojamiento y "
     ]
   ],
   "llevando": [
@@ -8413,6 +8425,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title7",
       "art-57",
       "Artículo 57. Naturaleza, objeto y ámbito subjetivo de l"
+    ],
+    [
+      "BOE-A-2002-24906",
+      "title5",
+      "art-97",
+      "Artículo 97. Facultades de los diversos cargos."
     ]
   ],
   "llevan": [
@@ -9947,6 +9965,18 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title4",
       "art-5",
       "Artículo 5. Retribuciones de magistrados suplentes y ju"
+    ],
+    [
+      "BOE-A-2002-20823",
+      "title1",
+      "articulo-primero",
+      "Artículo primero."
+    ],
+    [
+      "BOE-A-2002-20823",
+      "title1",
+      "articulo-cuarto",
+      "Artículo cuarto."
     ]
   ],
   "llegue": [
@@ -10807,6 +10837,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title3",
       "art-14",
       "Artículo 14. Derecho al registro."
+    ],
+    [
+      "BOE-A-2002-24906",
+      "title3",
+      "art-38",
+      "Artículo 38. Deberes específicos."
     ]
   ],
   "llevadas": [
@@ -13009,6 +13045,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title3",
       "art-12",
       "Artículo 12. Puesta en práctica de estas medidas."
+    ],
+    [
+      "BOE-A-2002-13758",
+      "title7",
+      "art-38",
+      "Artículo 38. Infracciones."
     ]
   ],
   "llegasen": [
@@ -19155,6 +19197,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title3",
       "art-22-bis",
       "Artículo 22 bis. Obligaciones relativas a las participa"
+    ],
+    [
+      "BOE-A-2002-24906",
+      "title5",
+      "art-78",
+      "Artículo 78. Modificaciones del ámbito territorial."
     ]
   ],
   "llevarlos": [
@@ -19975,6 +20023,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title2",
       "art-6",
       "Artículo 6. Equipos de trabajo."
+    ],
+    [
+      "BOE-A-2002-20823",
+      "title1",
+      "articulo-segundo",
+      "Artículo segundo."
     ]
   ],
   "llenadores": [
@@ -20643,6 +20697,18 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2002-22187",
+      "title2",
+      "art-3",
+      "Artículo 3. Obligaciones del titular del aparcamiento."
+    ],
+    [
+      "BOE-A-2002-22187",
+      "title2",
+      "art-5",
+      "Artículo 5. Responsabilidades."
     ]
   ],
   "llevo": [
@@ -20881,6 +20947,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title4",
       "art-83",
       "Artículo 83. Almacenes de productos terminados."
+    ],
+    [
+      "BOE-A-2002-19803",
+      "title1",
+      "art-11",
+      "Artículo 11. Descripción de insignias."
     ]
   ],
   "llegase": [
@@ -21047,6 +21119,18 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title3",
       "art-9",
       "Artículo 9. Advertencias y requerimientos."
+    ],
+    [
+      "BOE-A-2002-9969",
+      "title2",
+      "art-47-ter",
+      "Artículo 47 ter. Coordinación de competencias exacciona"
+    ],
+    [
+      "BOE-A-2002-9969",
+      "title4",
+      "art-64",
+      "Artículo 64. Funciones de la Comisión de Coordinación y"
     ]
   ],
   "llegan": [
@@ -21735,6 +21819,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title5",
       "art-111",
       "Artículo 111. Declaración de interés general de determi"
+    ],
+    [
+      "BOE-A-2002-17522",
+      "title1",
+      "art-4",
+      "Artículo 4. Representación institucional territorial."
     ]
   ],
   "llobregat": [
@@ -22715,6 +22805,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title4",
       "art-5-2",
       "Artículo 5. Normas sobre el diseño y construcción de lo"
+    ],
+    [
+      "BOE-A-2002-15090",
+      "title7",
+      "art-14",
+      "Artículo 14. Descripción de las condecoraciones corresp"
     ]
   ],
   "llevaren": [

@@ -1617,6 +1617,18 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title3",
       "art-35",
       "Artículo 35. Contratación de personal laboral con cargo"
+    ],
+    [
+      "BOE-A-2002-25411",
+      "title3",
+      "art-34",
+      "Artículo 34. Requisitos para la determinación o modific"
+    ],
+    [
+      "BOE-A-2002-25411",
+      "title3",
+      "art-35",
+      "Artículo 35. Contratación de personal laboral con cargo"
     ]
   ],
   "verse": [
@@ -13135,6 +13147,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title2",
       "art-10",
       "Artículo 10. Verificación de las donaciones."
+    ],
+    [
+      "BOE-A-2002-18099",
+      "title1",
+      "art-6",
+      "Artículo 6. Equipos y materiales."
     ]
   ],
   "verificacion": [
@@ -15643,6 +15661,18 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title5",
       "art-12",
       "Artículo 12. Producción por el método de «multiplicació"
+    ],
+    [
+      "BOE-A-2002-19803",
+      "title1",
+      "art-11",
+      "Artículo 11. Descripción de insignias."
+    ],
+    [
+      "BOE-A-2002-9855",
+      "title1",
+      "art-3",
+      "Artículo 3. Código de señales ópticas."
     ]
   ],
   "verificado": [
@@ -25131,6 +25161,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title1",
       "articulo-segundo-modificacion-del-real-decreto-225-2006-de-2",
       "Artículo segundo. Modificación del Real Decreto 225/200"
+    ],
+    [
+      "BOE-A-2002-23037",
+      "title3",
+      "art-14",
+      "Artículo 14. Compatibilidad e incompatibilidad."
     ]
   ],
   "versar": [
@@ -25487,6 +25523,24 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title5",
       "art-135",
       "Artículo 135. Modificación del texto refundido de la Le"
+    ],
+    [
+      "BOE-A-2003-1211",
+      "title6",
+      "art-33",
+      "Artículo 33. Competencia y procedimiento."
+    ],
+    [
+      "BOE-A-2002-22542",
+      "title7",
+      "art-38",
+      "Artículo 38. Tramitación de expedientes."
+    ],
+    [
+      "BOE-A-2002-13981",
+      "title9",
+      "art-53",
+      "Artículo 53. Publicidad."
     ]
   ],
   "vendra": [
@@ -43585,6 +43639,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title2",
       "art-4",
       "Artículo 4. Otras definiciones."
+    ],
+    [
+      "BOE-A-2002-24906",
+      "title5",
+      "art-111",
+      "Artículo 111. Facultades del Consejo General."
     ]
   ],
   "verdadera": [
@@ -45309,6 +45369,30 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title1",
       "art-1",
       "Artículo 1. Titularidad del derecho."
+    ],
+    [
+      "BOE-A-2002-25411",
+      "title2",
+      "art-13",
+      "Artículo 13. Módulo económico de distribución de fondos"
+    ],
+    [
+      "BOE-A-2002-25411",
+      "title7",
+      "art-65",
+      "Artículo 65. Participación de los municipios en los tri"
+    ],
+    [
+      "BOE-A-2002-10903",
+      "title1",
+      "art-1",
+      "Artículo 1. Titularidad del derecho."
+    ],
+    [
+      "BOE-A-2002-13758",
+      "title7",
+      "art-40",
+      "Artículo 40. Graduación de la cuantía de las sanciones."
     ]
   ],
   "versen": [
@@ -45881,6 +45965,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title1",
       "articulo-segundo-modificaciones-de-la-ley-organica-del-poder",
       "Artículo segundo. Modificaciones de la Ley Orgánica del"
+    ],
+    [
+      "BOE-A-2002-21672",
+      "title1",
+      "art-3",
+      "Artículo 3. Niveles de competencia lingüística acredita"
     ]
   ],
   "vendedores": [
@@ -49691,6 +49781,24 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title1",
       "articulo-segundo-modificacion-del-texto-refundido-de-la-ley-",
       "Artículo segundo. Modificación del texto refundido de l"
+    ],
+    [
+      "BOE-A-2002-22542",
+      "title4",
+      "art-11",
+      "Artículo 11. Desarrollo de las sesiones."
+    ],
+    [
+      "BOE-A-2002-20823",
+      "title1",
+      "articulo-primero",
+      "Artículo primero."
+    ],
+    [
+      "BOE-A-2002-20823",
+      "title1",
+      "articulo-segundo",
+      "Artículo segundo."
     ]
   ],
   "vencida": [
@@ -51849,6 +51957,18 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title4",
       "art-10",
       "Artículo 10. Pérdida o renuncia de la condición militar"
+    ],
+    [
+      "BOE-A-2002-24906",
+      "title3",
+      "art-50",
+      "Artículo 50. Publicación de la baja."
+    ],
+    [
+      "BOE-A-2002-23037",
+      "title3",
+      "art-13",
+      "Artículo 13. Solicitud y efectos económicos."
     ]
   ],
   "velarse": [
@@ -52603,6 +52723,18 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title1",
       "art-4",
       "Artículo 4. Límite para la sustancia «NOGE»."
+    ],
+    [
+      "BOE-A-2002-19488",
+      "title3",
+      "art-23",
+      "Artículo 23. Del Tesorero."
+    ],
+    [
+      "BOE-A-2002-18099",
+      "title1",
+      "art-18",
+      "Artículo 18. Ejecución y puesta en servicio de las inst"
     ]
   ],
   "ventajosas": [
@@ -59593,6 +59725,18 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title5",
       "art-25",
       "Artículo 25. Derechos y distinciones."
+    ],
+    [
+      "BOE-A-2002-24045",
+      "title2",
+      "art-26",
+      "Artículo 26. Dotación de vestuario."
+    ],
+    [
+      "BOE-A-2002-25411",
+      "title3",
+      "art-26",
+      "Artículo 26. Retribuciones del personal de las Fuerzas "
     ]
   ],
   "verificarlos": [
@@ -60249,6 +60393,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title1",
       "art-4",
       "Artículo 4. Condiciones mínimas que deben reunir las ex"
+    ],
+    [
+      "BOE-A-2002-9969",
+      "title2",
+      "art-34-quater",
+      "Artículo 34 quater. Normativa aplicable y exacción del "
     ]
   ],
   "veintinueve": [
@@ -63467,6 +63617,18 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title2",
       "art-12",
       "Artículo 12. Modificación del Estatuto de los Trabajado"
+    ],
+    [
+      "BOE-A-2002-25411",
+      "title4",
+      "art-37",
+      "Artículo 37. Determinación inicial y cuantía de las pen"
+    ],
+    [
+      "BOE-A-2002-10337",
+      "title4",
+      "art-22",
+      "Artículo 22. Normas generales."
     ]
   ],
   "venza": [
@@ -64779,6 +64941,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title10",
       "art-110",
       "Artículo 110. Ventanilla única."
+    ],
+    [
+      "BOE-A-2002-9969",
+      "title2",
+      "art-27",
+      "Artículo 27. Exacción del Impuesto."
     ]
   ],
   "vertebracion": [
@@ -66885,6 +67053,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title5",
       "art-115",
       "Artículo 115. Modificación de la Ley 50/1998, de 30 de "
+    ],
+    [
+      "BOE-A-2002-25419",
+      "title1",
+      "art-4",
+      "Artículo 4. Determinación de los costes previstos para "
     ]
   ],
   "venderse": [
@@ -67751,6 +67925,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title1",
       "art-19",
       "Artículo 19. Prestaciones familiares de la Seguridad So"
+    ],
+    [
+      "BOE-A-2003-1211",
+      "title2",
+      "art-6",
+      "Artículo 6. Uniforme profesional."
     ]
   ],
   "vejez": [
@@ -68227,6 +68407,18 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title4",
       "art-45",
       "Artículo 45. Pensiones no concurrentes del extinguido S"
+    ],
+    [
+      "BOE-A-2002-25411",
+      "title4",
+      "art-41",
+      "Artículo 41. Pensiones no revalorizables durante el año"
+    ],
+    [
+      "BOE-A-2002-25411",
+      "title4",
+      "art-45",
+      "Artículo 45. Pensiones no concurrentes del extinguido S"
     ]
   ],
   "veda": [
@@ -68609,6 +68801,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title4",
       "art-80",
       "Artículo 80. Medidas de intervención."
+    ],
+    [
+      "BOE-A-2002-15766",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "veleros": [
@@ -69155,6 +69353,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title1",
       "art-15",
       "Artículo 15. Pérdida de la condición de deportista de a"
+    ],
+    [
+      "BOE-A-2002-10337",
+      "title2",
+      "art-5",
+      "Artículo 5. Duración de las comisiones de servicio."
     ]
   ],
   "venciera": [
@@ -71077,6 +71281,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title2",
       "art-7",
       "Artículo 7. Gastos complementarios."
+    ],
+    [
+      "BOE-A-2002-9969",
+      "title2",
+      "art-34-quater",
+      "Artículo 34 quater. Normativa aplicable y exacción del "
     ]
   ],
   "veterinaria": [
@@ -73713,6 +73923,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title4",
       "art-27",
       "Artículo 27. Banco puente."
+    ],
+    [
+      "BOE-A-2002-15766",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "veridica": [
@@ -74219,6 +74435,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title5",
       "art-9",
       "Artículo 9. Obligaciones adicionales de servicio públic"
+    ],
+    [
+      "BOE-A-2002-15766",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "vetar": [
@@ -74587,6 +74809,18 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title1",
       "art-5",
       "Artículo 5. Laboratorios acreditados."
+    ],
+    [
+      "BOE-A-2002-20823",
+      "title1",
+      "articulo-primero",
+      "Artículo primero."
+    ],
+    [
+      "BOE-A-2002-20823",
+      "title1",
+      "articulo-segundo",
+      "Artículo segundo."
     ]
   ],
   "versa": [
@@ -78403,6 +78637,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title4",
       "art-61",
       "Art. 61."
+    ],
+    [
+      "BOE-A-2002-18099",
+      "title1",
+      "art-18",
+      "Artículo 18. Ejecución y puesta en servicio de las inst"
     ]
   ],
   "verterlas": [
@@ -80015,6 +80255,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title6",
       "art-51",
       "Artículo 51. Descripción común y uso de las condecoraci"
+    ],
+    [
+      "BOE-A-2002-19803",
+      "title1",
+      "art-11",
+      "Artículo 11. Descripción de insignias."
     ]
   ],
   "veleta": [

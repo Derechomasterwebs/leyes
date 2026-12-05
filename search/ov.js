@@ -757,6 +757,12 @@ window.BOE_SEARCH_SHARDS["ov"] = {
       "title5",
       "art-31",
       "Artículo 31. Insignias de las Medallas del Ejército, Na"
+    ],
+    [
+      "BOE-A-2002-19803",
+      "title1",
+      "art-11",
+      "Artículo 11. Descripción de insignias."
     ]
   ],
   "oveja": [

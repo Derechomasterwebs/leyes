@@ -229,6 +229,12 @@ window.BOE_SEARCH_SHARDS["ln"] = {
       "title3",
       "art-34",
       "Artículo 34. Requisitos para la determinación o modific"
+    ],
+    [
+      "BOE-A-2002-25411",
+      "title3",
+      "art-34",
+      "Artículo 34. Requisitos para la determinación o modific"
     ]
   ],
   "lnight": [

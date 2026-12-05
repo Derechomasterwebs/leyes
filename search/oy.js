@@ -288,5 +288,13 @@ window.BOE_SEARCH_SHARDS["oy"] = {
       "art-81",
       "Artículo 81. Comparecencia de las partes."
     ]
+  ],
+  "oye": [
+    [
+      "BOE-A-2002-21672",
+      "title1",
+      "art-3",
+      "Artículo 3. Niveles de competencia lingüística acredita"
+    ]
   ]
 };

@@ -871,6 +871,30 @@ window.BOE_SEARCH_SHARDS["bl"] = {
       "title1",
       "art-2",
       "Artículo 2. Etiquetado."
+    ],
+    [
+      "BOE-A-2002-19803",
+      "title1",
+      "art-11",
+      "Artículo 11. Descripción de insignias."
+    ],
+    [
+      "BOE-A-2002-15090",
+      "title7",
+      "art-14",
+      "Artículo 14. Descripción de las condecoraciones corresp"
+    ],
+    [
+      "BOE-A-2002-10573",
+      "title5",
+      "art-24",
+      "Artículo 24. Azúcar con destino a la industria química."
+    ],
+    [
+      "BOE-A-2002-10573",
+      "title5",
+      "art-25",
+      "Artículo 25. Datos de azúcar e isoglucosa."
     ]
   ],
   "blanqueo": [
@@ -2649,6 +2673,12 @@ window.BOE_SEARCH_SHARDS["bl"] = {
       "title6",
       "art-16",
       "Artículo 16. Etiquetado."
+    ],
+    [
+      "BOE-A-2002-19803",
+      "title1",
+      "art-11",
+      "Artículo 11. Descripción de insignias."
     ]
   ],
   "bloqueo": [
@@ -4533,6 +4563,12 @@ window.BOE_SEARCH_SHARDS["bl"] = {
       "title6",
       "art-54",
       "Artículo 54. Descripción de las condecoraciones corresp"
+    ],
+    [
+      "BOE-A-2002-19803",
+      "title1",
+      "art-11",
+      "Artículo 11. Descripción de insignias."
     ]
   ],
   "blandas": [

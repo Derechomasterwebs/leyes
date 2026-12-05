@@ -17825,6 +17825,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title5",
       "art-31",
       "Artículo 31. Competencias de la Junta de Gobierno."
+    ],
+    [
+      "BOE-A-2002-24906",
+      "title5",
+      "art-111",
+      "Artículo 111. Facultades del Consejo General."
     ]
   ],
   "dia": [
@@ -20797,6 +20803,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title5",
       "art-126",
       "Artículo 126. Modificación de la Ley 4/1989, de 27 de m"
+    ],
+    [
+      "BOE-A-2002-19488",
+      "title3",
+      "art-16",
+      "Artículo 16. Reuniones."
     ]
   ],
   "directivos": [
@@ -24653,6 +24665,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title7",
       "art-38",
       "Artículo 38. Los decanos de las demarcaciones."
+    ],
+    [
+      "BOE-A-2002-24045",
+      "title2",
+      "art-21",
+      "Artículo 21. Comisión de Profesores. Composición."
     ]
   ],
   "direccion": [
@@ -31395,6 +31413,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title3",
       "art-10",
       "Artículo 10. Derechos."
+    ],
+    [
+      "BOE-A-2002-22542",
+      "title3",
+      "art-5",
+      "Artículo 5. Funciones."
     ]
   ],
   "directivo": [
@@ -33309,6 +33333,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title4",
       "art-23",
       "Artículo 23. El Presidente."
+    ],
+    [
+      "BOE-A-2002-22542",
+      "title4",
+      "art-16",
+      "Artículo 16. Celebración de reuniones."
     ]
   ],
   "dicte": [
@@ -48687,6 +48717,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title4",
       "articulo-decimotercero-fomento-de-energias-renovables",
       "Artículo decimotercero. Fomento de energías renovables."
+    ],
+    [
+      "BOE-A-2002-25411",
+      "title8",
+      "art-81",
+      "Artículo 81. Bases y tipos de cotización a la Seguridad"
     ]
   ],
   "discriminacion": [
@@ -58119,6 +58155,18 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title1",
       "articulo-cuarto",
       "Artículo cuarto."
+    ],
+    [
+      "BOE-A-2002-25411",
+      "title7",
+      "art-65",
+      "Artículo 65. Participación de los municipios en los tri"
+    ],
+    [
+      "BOE-A-2002-9969",
+      "title3",
+      "art-51",
+      "Artículo 51. Participaciones en favor de las Entidades "
     ]
   ],
   "disenaran": [
@@ -76171,6 +76219,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title5",
       "art-11",
       "Artículo 11. Formación."
+    ],
+    [
+      "BOE-A-2002-13758",
+      "title2",
+      "art-18",
+      "Artículo 18. Códigos de conducta."
     ]
   ],
   "disciplina": [
@@ -79379,6 +79433,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title1",
       "art-8",
       "Artículo 8. Tramitación y pago de la ayuda."
+    ],
+    [
+      "BOE-A-2002-25411",
+      "title1",
+      "art-10",
+      "Artículo 10. Competencias específicas en materia de mod"
     ]
   ],
   "dictando": [
@@ -79899,6 +79959,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title3",
       "art-40",
       "Artículo 40. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2002-21672",
+      "title1",
+      "art-3",
+      "Artículo 3. Niveles de competencia lingüística acredita"
     ]
   ],
   "diferenciando": [
@@ -81127,6 +81193,30 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title3",
       "art-55",
       "Artículo 55. Clases de recompensas."
+    ],
+    [
+      "BOE-A-2002-21672",
+      "title1",
+      "art-1",
+      "Artículo 1. Niveles de los diplomas y atribución de com"
+    ],
+    [
+      "BOE-A-2002-21672",
+      "title1",
+      "art-3",
+      "Artículo 3. Niveles de competencia lingüística acredita"
+    ],
+    [
+      "BOE-A-2002-21672",
+      "title1",
+      "art-4",
+      "Artículo 4. Convalidación y acreditación de los diploma"
+    ],
+    [
+      "BOE-A-2002-10337",
+      "title4",
+      "art-23",
+      "Artículo 23. Tipos de traslados e indemnización corresp"
     ]
   ],
   "discrepancias": [
@@ -84157,6 +84247,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title2",
       "art-14",
       "Artículo 14. Igualdad de trato y de oportunidades de la"
+    ],
+    [
+      "BOE-A-2002-13758",
+      "title2",
+      "art-11",
+      "Artículo 11. Deber de colaboración de los prestadores d"
     ]
   ],
   "diligencia": [
@@ -88301,6 +88397,18 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title2",
       "art-44",
       "Artículo 44. Programa de fomento del empleo para el año"
+    ],
+    [
+      "BOE-A-2002-25411",
+      "title8",
+      "art-81",
+      "Artículo 81. Bases y tipos de cotización a la Seguridad"
+    ],
+    [
+      "BOE-A-2002-24244",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-general-de-la-seguri",
+      "Artículo primero. Modificación de la Ley General de la "
     ]
   ],
   "diera": [
@@ -88837,6 +88945,18 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title1",
       "articulo-primero-restricciones-tecnicas",
       "Artículo primero. Restricciones técnicas."
+    ],
+    [
+      "BOE-A-2002-10337",
+      "title2",
+      "art-4",
+      "Artículo 4. Designación de las comisiones de servicio."
+    ],
+    [
+      "BOE-A-2002-10337",
+      "title4",
+      "art-23",
+      "Artículo 23. Tipos de traslados e indemnización corresp"
     ]
   ],
   "digitalizacion": [
@@ -90565,6 +90685,24 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2002-25411",
+      "title8",
+      "art-81",
+      "Artículo 81. Bases y tipos de cotización a la Seguridad"
+    ],
+    [
+      "BOE-A-2002-23037",
+      "title1",
+      "art-1",
+      "Artículo 1. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2002-23037",
+      "title2",
+      "art-7",
+      "Artículo 7. Base reguladora."
     ]
   ],
   "diaria": [
@@ -91613,6 +91751,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title2",
       "art-14",
       "Artículo 14. Valoración de los resultados de las medici"
+    ],
+    [
+      "BOE-A-2002-13981",
+      "title2",
+      "art-2",
+      "Artículo 2. Representación de la marca."
     ]
   ],
   "discontinua": [
@@ -98245,6 +98389,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title8",
       "art-97",
       "Artículo 97. Bases y tipos de cotización a la Seguridad"
+    ],
+    [
+      "BOE-A-2002-25411",
+      "title8",
+      "art-81",
+      "Artículo 81. Bases y tipos de cotización a la Seguridad"
     ]
   ],
   "diferencias": [
@@ -102821,6 +102971,96 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title2",
       "art-16",
       "Artículo 16. Generaciones de créditos en los Presupuest"
+    ],
+    [
+      "BOE-A-2002-25411",
+      "title2",
+      "art-16",
+      "Artículo 16. Generaciones de créditos en los Presupuest"
+    ],
+    [
+      "BOE-A-2002-22542",
+      "title4",
+      "art-14",
+      "Artículo 14. Composición."
+    ],
+    [
+      "BOE-A-2002-10337",
+      "title2",
+      "art-4",
+      "Artículo 4. Designación de las comisiones de servicio."
+    ],
+    [
+      "BOE-A-2002-10337",
+      "title2",
+      "art-10",
+      "Artículo 10. Indemnización por dietas de alojamiento y "
+    ],
+    [
+      "BOE-A-2002-10337",
+      "title2",
+      "art-11",
+      "Artículo 11. Autorizaciones excepcionales para la modif"
+    ],
+    [
+      "BOE-A-2002-10337",
+      "title2",
+      "art-12",
+      "Artículo 12. Criterios para el devengo y cálculo de las"
+    ],
+    [
+      "BOE-A-2002-10337",
+      "title2",
+      "art-13",
+      "Artículo 13. Comisiones de servicio en representación o"
+    ],
+    [
+      "BOE-A-2002-10337",
+      "title2",
+      "art-15",
+      "Artículo 15. Cuantía de los pluses."
+    ],
+    [
+      "BOE-A-2002-10337",
+      "title2",
+      "art-16",
+      "Artículo 16. Cuantía de la indemnización por residencia"
+    ],
+    [
+      "BOE-A-2002-10337",
+      "title2",
+      "art-19",
+      "Artículo 19. Derecho de anticipo y justificación de la "
+    ],
+    [
+      "BOE-A-2002-10337",
+      "title4",
+      "art-22",
+      "Artículo 22. Normas generales."
+    ],
+    [
+      "BOE-A-2002-10337",
+      "title4",
+      "art-23",
+      "Artículo 23. Tipos de traslados e indemnización corresp"
+    ],
+    [
+      "BOE-A-2002-10337",
+      "title4",
+      "art-24",
+      "Artículo 24. Otras normas generales sobre traslados al "
+    ],
+    [
+      "BOE-A-2002-10337",
+      "title4",
+      "art-26",
+      "Artículo 26. Normas particulares sobre traslados al ext"
+    ],
+    [
+      "BOE-A-2002-10337",
+      "title5",
+      "art-27",
+      "Artículo 27. Normas generales sobre asistencias."
     ]
   ],
   "disconforme": [
@@ -105597,6 +105837,18 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title15",
       "art-62",
       "Artículo 62. Ejercicio de los cargos e incompatibilidad"
+    ],
+    [
+      "BOE-A-2002-24045",
+      "title2",
+      "art-21",
+      "Artículo 21. Comisión de Profesores. Composición."
+    ],
+    [
+      "BOE-A-2002-24906",
+      "title5",
+      "art-92",
+      "Artículo 92. Vacantes extraordinarias en la Junta de Go"
     ]
   ],
   "disenado": [
@@ -108943,6 +109195,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title2",
       "art-20",
       "Artículo 20."
+    ],
+    [
+      "BOE-A-2002-24045",
+      "title2",
+      "art-21",
+      "Artículo 21. Comisión de Profesores. Composición."
     ]
   ],
   "disminuciones": [
@@ -118273,6 +118531,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title16",
       "art-63",
       "Artículo 63. Régimen de funcionamiento de los órganos c"
+    ],
+    [
+      "BOE-A-2002-10183",
+      "title1",
+      "art-5",
+      "Artículo 5. Materias de enseñanza."
     ]
   ],
   "dirigirla": [
@@ -120467,6 +120731,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title2",
       "art-30",
       "Artículo 30. Disolución."
+    ],
+    [
+      "BOE-A-2003-1211",
+      "title8",
+      "art-39",
+      "Artículo 39. Disolución del Colegio."
     ]
   ],
   "dispuestas": [
@@ -121129,6 +121399,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title1",
       "art-1",
       "Artículo 1. Principio de libertad de los movimientos de"
+    ],
+    [
+      "BOE-A-2002-24906",
+      "title5",
+      "art-81",
+      "Artículo 81. Funciones de los Colegios de Procuradores."
     ]
   ],
   "disponen": [
@@ -123461,6 +123737,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title2",
       "art-13",
       "Artículo 13. Modificación de la Ley 21/1992, de 16 de j"
+    ],
+    [
+      "BOE-A-2002-13758",
+      "title2",
+      "art-17",
+      "Artículo 17. Responsabilidad de los prestadores de serv"
     ]
   ],
   "diecinueve": [
@@ -127051,6 +127333,24 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title1",
       "art-7",
       "Artículo 7. Obligaciones de los titulares del pasaporte"
+    ],
+    [
+      "BOE-A-2002-21183",
+      "title1",
+      "art-3",
+      "Artículo 3. Funciones."
+    ],
+    [
+      "BOE-A-2002-21183",
+      "title2",
+      "art-6",
+      "Artículo 6. El Consejero de Educación."
+    ],
+    [
+      "BOE-A-2002-21183",
+      "title2",
+      "art-7",
+      "Artículo 7. Los agregados."
     ]
   ],
   "dictaminara": [
@@ -131139,6 +131439,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2002-24906",
+      "title5",
+      "art-111",
+      "Artículo 111. Facultades del Consejo General."
     ]
   ],
   "dictaminar": [
@@ -132937,6 +133243,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title1",
       "art-2",
       "Artículo 2. De la aprobación de los estados de gastos e"
+    ],
+    [
+      "BOE-A-2002-25411",
+      "title1",
+      "art-2",
+      "Artículo 2. De la aprobación de los estados de gastos e"
     ]
   ],
   "distritos": [
@@ -134395,6 +134707,54 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2002-21672",
+      "title1",
+      "art-1",
+      "Artículo 1. Niveles de los diplomas y atribución de com"
+    ],
+    [
+      "BOE-A-2002-21672",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito subjetivo."
+    ],
+    [
+      "BOE-A-2002-21672",
+      "title1",
+      "art-3",
+      "Artículo 3. Niveles de competencia lingüística acredita"
+    ],
+    [
+      "BOE-A-2002-21672",
+      "title1",
+      "art-4",
+      "Artículo 4. Convalidación y acreditación de los diploma"
+    ],
+    [
+      "BOE-A-2002-21672",
+      "title1",
+      "art-5",
+      "Artículo 5. Lugares de examen."
+    ],
+    [
+      "BOE-A-2002-21672",
+      "title1",
+      "art-6",
+      "Artículo 6. Funciones del Instituto Cervantes en relaci"
+    ],
+    [
+      "BOE-A-2002-21672",
+      "title1",
+      "art-7",
+      "Artículo 7. Colaboración con los órganos competentes de"
+    ],
+    [
+      "BOE-A-2002-21672",
+      "title1",
+      "art-8",
+      "Artículo 8. Colaboración con universidades y otras inst"
     ]
   ],
   "discrecional": [
@@ -135045,6 +135405,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title1",
       "art-6",
       "Artículo 6. Homologación en el supuesto de modificación"
+    ],
+    [
+      "BOE-A-2002-21183",
+      "title2",
+      "art-9",
+      "Artículo 9. Permanencia en el exterior."
     ]
   ],
   "discriminatorios": [
@@ -138235,6 +138601,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title1",
       "art-1",
       "Artículo 1. Definición y funciones."
+    ],
+    [
+      "BOE-A-2002-25411",
+      "title7",
+      "art-78",
+      "Artículo 78. Aplicación del Fondo de Garantía del siste"
     ]
   ],
   "diarios": [
@@ -144423,6 +144795,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title6",
       "art-16",
       "Artículo 16. Etiquetado."
+    ],
+    [
+      "BOE-A-2002-23340",
+      "title2",
+      "art-6",
+      "Artículo 6. Control de la producción integrada."
     ]
   ],
   "distinguiendose": [
@@ -145195,6 +145573,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title2",
       "art-66",
       "Artículo 66. Sanción de separación."
+    ],
+    [
+      "BOE-A-2002-10337",
+      "title2",
+      "art-9",
+      "Artículo 9. Concepto de las distintas clases de indemni"
     ]
   ],
   "divisas": [
@@ -147387,6 +147771,24 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title9",
       "art-63",
       "Artículo 63. Real y Militar Orden de San Hermenegildo y"
+    ],
+    [
+      "BOE-A-2003-1211",
+      "title6",
+      "art-34",
+      "Artículo 34. Distinciones y premios."
+    ],
+    [
+      "BOE-A-2002-25411",
+      "title6",
+      "art-63",
+      "Artículo 63. Cuantificación de la tasa por reserva del "
+    ],
+    [
+      "BOE-A-2002-15090",
+      "title2",
+      "art-1",
+      "Artículo 1. Finalidad de la recompensa."
     ]
   ],
   "divida": [
@@ -149417,6 +149819,24 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title7",
       "art-85",
       "Artículo 85. Subvenciones a las Entidades locales por s"
+    ],
+    [
+      "BOE-A-2002-25411",
+      "title7",
+      "art-65",
+      "Artículo 65. Participación de los municipios en los tri"
+    ],
+    [
+      "BOE-A-2002-25411",
+      "title7",
+      "art-69",
+      "Artículo 69. Subvenciones a las Entidades Locales por s"
+    ],
+    [
+      "BOE-A-2002-13981",
+      "title3",
+      "art-22",
+      "Artículo 22. Resolución del expediente."
     ]
   ],
   "dictarla": [
@@ -149885,6 +150305,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title2",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2002-9969",
+      "title2",
+      "art-3",
+      "Artículo 3. Armonización fiscal."
     ]
   ],
   "dispensarle": [
@@ -151709,6 +152135,18 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title3",
       "art-39",
       "Artículo 39. Infracciones graves."
+    ],
+    [
+      "BOE-A-2002-24906",
+      "title3",
+      "art-25",
+      "Artículo 25. Comunicación de la incompatibilidad."
+    ],
+    [
+      "BOE-A-2002-24906",
+      "title3",
+      "art-28",
+      "Artículo 28. Procedimientos y efectos de la abstención."
     ]
   ],
   "dividiran": [
@@ -151933,6 +152371,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title8",
       "art-97",
       "Artículo 97. Bases y tipos de cotización a la Seguridad"
+    ],
+    [
+      "BOE-A-2002-25411",
+      "title8",
+      "art-81",
+      "Artículo 81. Bases y tipos de cotización a la Seguridad"
     ]
   ],
   "divergentes": [
@@ -153021,6 +153465,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title4",
       "art-15",
       "Artículo 15. Exigencias básicas de ahorro de energía (H"
+    ],
+    [
+      "BOE-A-2002-24906",
+      "title5",
+      "art-98",
+      "Artículo 98. Atribuciones de la Junta de Gobierno."
     ]
   ],
   "dimensiones": [
@@ -155527,6 +155977,18 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title2",
       "art-5",
       "Artículo 5. Modificación del Reglamento del Dominio Púb"
+    ],
+    [
+      "BOE-A-2002-19488",
+      "title3",
+      "art-29",
+      "Artículo 29. Cuestión de confianza."
+    ],
+    [
+      "BOE-A-2002-19488",
+      "title3",
+      "art-30",
+      "Artículo 30. Reprobación."
     ]
   ],
   "dialogar": [
@@ -155887,6 +156349,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title1",
       "articulo-segundo-modificacion-del-texto-refundido-de-la-ley-",
       "Artículo segundo. Modificación del texto refundido de l"
+    ],
+    [
+      "BOE-A-2002-13758",
+      "title7",
+      "art-39-bis",
+      "Artículo 39 bis. Moderación de las sanciones."
     ]
   ],
   "diere": [
@@ -156231,6 +156699,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title10",
       "art-348-bis",
       "Artículo 348 bis. Derecho de separación en caso de falt"
+    ],
+    [
+      "BOE-A-2002-20823",
+      "title1",
+      "articulo-cuarto",
+      "Artículo cuarto."
     ]
   ],
   "difieran": [
@@ -157440,6 +157914,18 @@ window.BOE_SEARCH_SHARDS["di"] = {
     ],
     [
       "BOE-A-2003-23935",
+      "title6",
+      "art-63",
+      "Artículo 63. Cuantificación de la tasa por reserva del "
+    ],
+    [
+      "BOE-A-2002-25419",
+      "title1",
+      "art-4",
+      "Artículo 4. Determinación de los costes previstos para "
+    ],
+    [
+      "BOE-A-2002-25411",
       "title6",
       "art-63",
       "Artículo 63. Cuantificación de la tasa por reserva del "
@@ -159343,6 +159829,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title3",
       "art-18",
       "Artículo 18. Admisión."
+    ],
+    [
+      "BOE-A-2002-20823",
+      "title1",
+      "articulo-primero",
+      "Artículo primero."
     ]
   ],
   "disenara": [
@@ -159737,6 +160229,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title1",
       "art-11",
       "Artículo 11. Participación de la sociedad."
+    ],
+    [
+      "BOE-A-2002-19488",
+      "title2",
+      "art-1",
+      "Artículo 1. De la Fisioterapia."
     ]
   ],
   "distincion": [
@@ -160537,6 +161035,30 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title6",
       "art-63",
       "Artículo 63. Cuantificación de la tasa por reserva del "
+    ],
+    [
+      "BOE-A-2002-25411",
+      "title6",
+      "art-63",
+      "Artículo 63. Cuantificación de la tasa por reserva del "
+    ],
+    [
+      "BOE-A-2002-19803",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto de la Orden."
+    ],
+    [
+      "BOE-A-2002-19803",
+      "title1",
+      "art-5",
+      "Artículo 5. Grados de la Orden."
+    ],
+    [
+      "BOE-A-2002-19803",
+      "title1",
+      "art-11",
+      "Artículo 11. Descripción de insignias."
     ]
   ],
   "difundiendose": [
@@ -161263,6 +161785,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title7",
       "art-88",
       "Artículo 88. Principio de igualdad territorial y proced"
+    ],
+    [
+      "BOE-A-2002-18099",
+      "title1",
+      "art-23",
+      "Artículo 23. Cumplimiento de las prescripciones."
     ]
   ],
   "diplomados": [
@@ -161861,6 +162389,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title1",
       "art-6",
       "Artículo 6. Devolución de pasaportes."
+    ],
+    [
+      "BOE-A-2002-12505",
+      "title1",
+      "art-6",
+      "Artículo 6. Medidas ulteriores."
     ]
   ],
   "diplomaticas": [
@@ -162499,6 +163033,24 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title1",
       "art-4",
       "Artículo 4. Procedimiento de expedición."
+    ],
+    [
+      "BOE-A-2002-21183",
+      "title1",
+      "art-1",
+      "Artículo 1. Definición y dependencia."
+    ],
+    [
+      "BOE-A-2002-21183",
+      "title1",
+      "art-3",
+      "Artículo 3. Funciones."
+    ],
+    [
+      "BOE-A-2002-19803",
+      "title1",
+      "art-12",
+      "Artículo 12. Devolución de las insignias."
     ]
   ],
   "difunto": [
@@ -163419,6 +163971,18 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title3",
       "art-33",
       "Artículo 33. Obligaciones de los interesados."
+    ],
+    [
+      "BOE-A-2002-18099",
+      "title1",
+      "art-2",
+      "Artículo 2. Campo de aplicación."
+    ],
+    [
+      "BOE-A-2002-10183",
+      "title1",
+      "art-9",
+      "Artículo 9. Estructura y relaciones de los planes de es"
     ]
   ],
   "disenos": [
@@ -167317,6 +167881,18 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title1",
       "articulo-cuarto",
       "Artículo cuarto."
+    ],
+    [
+      "BOE-A-2002-23037",
+      "title2",
+      "art-3",
+      "Artículo 3. Períodos de cotización."
+    ],
+    [
+      "BOE-A-2002-23037",
+      "title2",
+      "art-7",
+      "Artículo 7. Base reguladora."
     ]
   ],
   "dicta": [
@@ -167769,6 +168345,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title5",
       "art-130",
       "Artículo 130. Plan de Investigación energética y medioa"
+    ],
+    [
+      "BOE-A-2002-25411",
+      "title3",
+      "art-19",
+      "Artículo 19. Bases y coordinación de la planificación g"
     ]
   ],
   "din": [
@@ -167801,6 +168383,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title9",
       "art-66",
       "Artículo 66. Productos y tarifas."
+    ],
+    [
+      "BOE-A-2002-13981",
+      "title2",
+      "art-2",
+      "Artículo 2. Representación de la marca."
     ]
   ],
   "disfrutara": [
@@ -168703,6 +169291,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title1",
       "art-2",
       "Artículo 2. Declaración de equivalencia."
+    ],
+    [
+      "BOE-A-2002-10183",
+      "title1",
+      "art-14",
+      "Artículo 14. Efectos del cumplimiento de los planes de "
     ]
   ],
   "disciplinares": [
@@ -171109,6 +171703,30 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title7",
       "art-38",
       "Artículo 38. Los decanos de las demarcaciones."
+    ],
+    [
+      "BOE-A-2002-23037",
+      "title3",
+      "art-14",
+      "Artículo 14. Compatibilidad e incompatibilidad."
+    ],
+    [
+      "BOE-A-2002-21183",
+      "title2",
+      "art-10",
+      "Artículo 10. Los asesores técnicos."
+    ],
+    [
+      "BOE-A-2002-21183",
+      "title4",
+      "art-14",
+      "Artículo 14. Personal docente."
+    ],
+    [
+      "BOE-A-2002-13981",
+      "title4",
+      "art-26",
+      "Artículo 26. Presentación y contenido de la solicitud d"
     ]
   ],
   "dieron": [
@@ -172943,6 +173561,30 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title6",
       "art-43",
       "Artículo 43. Faltas."
+    ],
+    [
+      "BOE-A-2003-1211",
+      "title6",
+      "art-29",
+      "Artículo 29. Ejercicio de la función disciplinaria."
+    ],
+    [
+      "BOE-A-2002-24906",
+      "title3",
+      "art-21",
+      "Artículo 21. Comunicación de Jueces y Tribunales."
+    ],
+    [
+      "BOE-A-2002-24906",
+      "title5",
+      "art-87",
+      "Artículo 87. Elecciones."
+    ],
+    [
+      "BOE-A-2002-19488",
+      "title3",
+      "art-34",
+      "Artículo 34. Condiciones de elegibilidad y derecho al v"
     ]
   ],
   "dividan": [
@@ -175625,6 +176267,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title3",
       "art-12",
       "Artículo 12. Formación de aspirantes para adquirir la c"
+    ],
+    [
+      "BOE-A-2002-13981",
+      "title9",
+      "art-46",
+      "Artículo 46. División de la solicitud o del registro de"
     ]
   ],
   "dispensados": [
@@ -178517,6 +179165,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title3",
       "art-19",
       "Artículo 19. Bases y coordinación de la planificación g"
+    ],
+    [
+      "BOE-A-2002-20823",
+      "title1",
+      "articulo-primero",
+      "Artículo primero."
     ]
   ],
   "discriminados": [
@@ -181181,6 +181835,18 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title9",
       "art-63",
       "Artículo 63. Real y Militar Orden de San Hermenegildo y"
+    ],
+    [
+      "BOE-A-2003-1211",
+      "title6",
+      "art-34",
+      "Artículo 34. Distinciones y premios."
+    ],
+    [
+      "BOE-A-2002-24906",
+      "title5",
+      "art-111",
+      "Artículo 111. Facultades del Consejo General."
     ]
   ],
   "disueltas": [
@@ -182825,6 +183491,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title1",
       "art-6",
       "Artículo 6. Diligenciado de los títulos."
+    ],
+    [
+      "BOE-A-2002-10573",
+      "title3",
+      "art-15",
+      "Artículo 15. Comunicación de traslado."
     ]
   ],
   "dificultado": [
@@ -183749,6 +184421,18 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title1",
       "art-2",
       "Artículo 2."
+    ],
+    [
+      "BOE-A-2002-24045",
+      "title2",
+      "art-3",
+      "Artículo 3. Funciones."
+    ],
+    [
+      "BOE-A-2002-10183",
+      "title1",
+      "art-13",
+      "Artículo 13. Modificación de los planes de estudios."
     ]
   ],
   "diagnosis": [
@@ -184841,6 +185525,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-24-1988-de-28-de-jul",
       "Artículo primero. Modificación de la Ley 24/1988, de 28"
+    ],
+    [
+      "BOE-A-2002-24906",
+      "title3",
+      "art-43",
+      "Artículo 43. Criterios de organización del servicio de "
     ]
   ],
   "diagnosticadas": [
@@ -185841,6 +186531,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title6",
       "art-63",
       "Artículo 63. Cuantificación de la tasa por reserva del "
+    ],
+    [
+      "BOE-A-2002-25411",
+      "title6",
+      "art-63",
+      "Artículo 63. Cuantificación de la tasa por reserva del "
     ]
   ],
   "dictan": [
@@ -186449,6 +187145,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title2",
       "art-9",
       "Artículo 9. Procedimiento para el reconocimiento de los"
+    ],
+    [
+      "BOE-A-2002-25411",
+      "title3",
+      "art-20",
+      "Artículo 20. Oferta de empleo público."
     ]
   ],
   "distinguido": [
@@ -187433,6 +188135,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title4",
       "art-36",
       "Artículo 36. Determinación inicial de las pensiones del"
+    ],
+    [
+      "BOE-A-2002-25411",
+      "title4",
+      "art-36",
+      "Artículo 36. Determinación inicial de las pensiones del"
     ]
   ],
   "distribuciones": [
@@ -187597,6 +188305,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title2",
       "art-5-2",
       "Artículo 5. Sociedades asociadas."
+    ],
+    [
+      "BOE-A-2002-18099",
+      "title1",
+      "art-4",
+      "Artículo 4. Clasificación de las tensiones. Frecuencia "
     ]
   ],
   "difundirla": [
@@ -189031,6 +189745,24 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title6",
       "art-42",
       "Artículo 42. Objeto de estas recompensas."
+    ],
+    [
+      "BOE-A-2002-23340",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2002-23340",
+      "title2",
+      "art-7",
+      "Artículo 7. Identificaciones de garantía."
+    ],
+    [
+      "BOE-A-2002-19803",
+      "title1",
+      "art-5",
+      "Artículo 5. Grados de la Orden."
     ]
   ],
   "distinguidas": [
@@ -189713,6 +190445,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title5",
       "art-129",
       "Artículo 129. Modificación del texto refundido de la Le"
+    ],
+    [
+      "BOE-A-2002-10183",
+      "title1",
+      "art-5",
+      "Artículo 5. Materias de enseñanza."
     ]
   ],
   "dictaminado": [
@@ -191163,6 +191901,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title1",
       "art-5",
       "Artículo 5. Recaudación en período voluntario y en vía "
+    ],
+    [
+      "BOE-A-2002-25411",
+      "title7",
+      "art-65",
+      "Artículo 65. Participación de los municipios en los tri"
     ]
   ],
   "diese": [
@@ -192043,6 +192787,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title5",
       "art-47",
       "Artículo 47. Tramitación y resolución por el tribunal e"
+    ],
+    [
+      "BOE-A-2002-24906",
+      "title3",
+      "art-8",
+      "Artículo 8. Condiciones generales para ser procurador."
     ]
   ],
   "dispensadas": [
@@ -192613,6 +193363,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title1",
       "art-5",
       "Artículo 5. Garantías de información sobre demoras máxi"
+    ],
+    [
+      "BOE-A-2002-19488",
+      "title2",
+      "art-1",
+      "Artículo 1. De la Fisioterapia."
     ]
   ],
   "distingan": [
@@ -193087,6 +193843,18 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title1",
       "art-5",
       "Artículo 5. Duración de la renta agraria."
+    ],
+    [
+      "BOE-A-2002-15090",
+      "title7",
+      "art-14",
+      "Artículo 14. Descripción de las condecoraciones corresp"
+    ],
+    [
+      "BOE-A-2002-13981",
+      "title9",
+      "art-46",
+      "Artículo 46. División de la solicitud o del registro de"
     ]
   ],
   "divorciadas": [
@@ -193841,6 +194609,18 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title2",
       "art-5",
       "Artículo 5. Período computable."
+    ],
+    [
+      "BOE-A-2002-24244",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-general-de-la-seguri",
+      "Artículo primero. Modificación de la Ley General de la "
+    ],
+    [
+      "BOE-A-2002-10337",
+      "title4",
+      "art-26",
+      "Artículo 26. Normas particulares sobre traslados al ext"
     ]
   ],
   "divorciado": [
@@ -194355,6 +195135,18 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title3",
       "art-22",
       "Artículo 22. Personal laboral del sector público estata"
+    ],
+    [
+      "BOE-A-2002-18533",
+      "title2",
+      "art-2",
+      "Artículo 2. Requisitos para el reconocimiento."
+    ],
+    [
+      "BOE-A-2002-10183",
+      "title1",
+      "art-6",
+      "Artículo 6. Instrucción y adiestramiento."
     ]
   ],
   "diga": [
@@ -194435,6 +195227,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title22",
       "art-468",
       "Art. 468."
+    ],
+    [
+      "BOE-A-2002-24906",
+      "title5",
+      "art-119",
+      "Artículo 119. Cómputo de plazos y legislación aplicable"
     ]
   ],
   "disminuidos": [
@@ -194693,6 +195491,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title2",
       "art-12",
       "Artículo 12. Efectos de la solicitud y de la proposició"
+    ],
+    [
+      "BOE-A-2002-18099",
+      "title1",
+      "art-18",
+      "Artículo 18. Ejecución y puesta en servicio de las inst"
     ]
   ],
   "distension": [
@@ -195087,6 +195891,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title5",
       "art-29",
       "Artículo 29. Competencias de la Junta General."
+    ],
+    [
+      "BOE-A-2002-22542",
+      "title4",
+      "art-12",
+      "Artículo 12. Acta de las reuniones."
     ]
   ],
   "difiriera": [
@@ -195319,6 +196129,18 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title5",
       "art-23",
       "Artículo 23. Ejercicio de acciones individuales y colec"
+    ],
+    [
+      "BOE-A-2002-13758",
+      "title5",
+      "art-30",
+      "Artículo 30. Acción de cesación."
+    ],
+    [
+      "BOE-A-2002-13758",
+      "title5",
+      "art-31",
+      "Artículo 31. Legitimación activa."
     ]
   ],
   "dificultar": [
@@ -196295,6 +197117,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title1",
       "art-12",
       "Artículo 12. Funciones del ponente."
+    ],
+    [
+      "BOE-A-2002-18099",
+      "title1",
+      "art-18",
+      "Artículo 18. Ejecución y puesta en servicio de las inst"
     ]
   ],
   "dirigiere": [
@@ -197287,6 +198115,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title4",
       "art-103",
       "Artículo 103. Diligenciado de los libros."
+    ],
+    [
+      "BOE-A-2002-18099",
+      "title1",
+      "art-18",
+      "Artículo 18. Ejecución y puesta en servicio de las inst"
     ]
   ],
   "discrepe": [
@@ -201989,6 +202823,18 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title1",
       "art-12",
       "Artículo 12. Modificaciones esenciales en grúas instala"
+    ],
+    [
+      "BOE-A-2002-19803",
+      "title1",
+      "art-11",
+      "Artículo 11. Descripción de insignias."
+    ],
+    [
+      "BOE-A-2002-15090",
+      "title7",
+      "art-14",
+      "Artículo 14. Descripción de las condecoraciones corresp"
     ]
   ],
   "dificultan": [
@@ -203961,6 +204807,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-34-1998-de-7-de-octubr",
       "Artículo único. Modificación de la Ley 34/1998, de 7 de"
+    ],
+    [
+      "BOE-A-2002-23340",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
     ]
   ],
   "dispares": [
@@ -205287,6 +206139,60 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title5",
       "art-24",
       "Artículo 24. Publicación de la concesión e imposición d"
+    ],
+    [
+      "BOE-A-2002-19803",
+      "title1",
+      "articulo-unico-aprobacion-del-reglamento",
+      "Artículo único. Aprobación del Reglamento."
+    ],
+    [
+      "BOE-A-2002-19803",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto de la Orden."
+    ],
+    [
+      "BOE-A-2002-19803",
+      "title1",
+      "art-2",
+      "Artículo 2. Gran Maestre de la Orden."
+    ],
+    [
+      "BOE-A-2002-19803",
+      "title1",
+      "art-3",
+      "Artículo 3. Gran Canciller de la Orden."
+    ],
+    [
+      "BOE-A-2002-19803",
+      "title1",
+      "art-4",
+      "Artículo 4. Cancillería de la Orden."
+    ],
+    [
+      "BOE-A-2002-19803",
+      "title1",
+      "art-5",
+      "Artículo 5. Grados de la Orden."
+    ],
+    [
+      "BOE-A-2002-19803",
+      "title1",
+      "art-6",
+      "Artículo 6. Consejo de la Orden."
+    ],
+    [
+      "BOE-A-2002-19803",
+      "title1",
+      "art-11",
+      "Artículo 11. Descripción de insignias."
+    ],
+    [
+      "BOE-A-2002-19803",
+      "title1",
+      "art-14",
+      "Artículo 14. Separación de la Orden."
     ]
   ],
   "diversificados": [
@@ -209453,6 +210359,24 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title1",
       "art-4",
       "Artículo 4. Promoción."
+    ],
+    [
+      "BOE-A-2002-10337",
+      "title2",
+      "art-9",
+      "Artículo 9. Concepto de las distintas clases de indemni"
+    ],
+    [
+      "BOE-A-2002-10337",
+      "title2",
+      "art-11",
+      "Artículo 11. Autorizaciones excepcionales para la modif"
+    ],
+    [
+      "BOE-A-2002-10337",
+      "title2",
+      "art-12",
+      "Artículo 12. Criterios para el devengo y cálculo de las"
     ]
   ],
   "divulgaran": [
@@ -213167,6 +214091,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title6",
       "art-63",
       "Artículo 63. Cuantificación de la tasa por reserva del "
+    ],
+    [
+      "BOE-A-2002-25411",
+      "title6",
+      "art-63",
+      "Artículo 63. Cuantificación de la tasa por reserva del "
     ]
   ],
   "discrepado": [
@@ -213499,6 +214429,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title1",
       "art-3",
       "Artículo 3. Otros productos de alimentación."
+    ],
+    [
+      "BOE-A-2002-17870",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
     ]
   ],
   "diocesanos": [
@@ -214927,6 +215863,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title1",
       "art-12",
       "Artículo 12. Modificaciones esenciales en grúas instala"
+    ],
+    [
+      "BOE-A-2002-25411",
+      "title6",
+      "art-63",
+      "Artículo 63. Cuantificación de la tasa por reserva del "
     ]
   ],
   "dividiendolo": [
@@ -215049,6 +215991,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title7",
       "art-72",
       "Artículo 72. Participación de los municipios en los tri"
+    ],
+    [
+      "BOE-A-2002-25411",
+      "title7",
+      "art-65",
+      "Artículo 65. Participación de los municipios en los tri"
     ]
   ],
   "dividirlo": [
@@ -215177,6 +216125,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title8",
       "art-97",
       "Artículo 97. Bases y tipos de cotización a la Seguridad"
+    ],
+    [
+      "BOE-A-2002-25411",
+      "title8",
+      "art-81",
+      "Artículo 81. Bases y tipos de cotización a la Seguridad"
     ]
   ],
   "dignos": [
@@ -215803,6 +216757,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title2",
       "art-4",
       "Artículo 4. Funciones."
+    ],
+    [
+      "BOE-A-2003-1211",
+      "title4",
+      "art-15",
+      "Artículo 15. De la representación y defensa de la profe"
     ]
   ],
   "diluyentes": [
@@ -216077,6 +217037,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title7",
       "art-50",
       "Artículo 50. Inscripciones en el Registro de diseños."
+    ],
+    [
+      "BOE-A-2002-18099",
+      "title1",
+      "art-23",
+      "Artículo 23. Cumplimiento de las prescripciones."
     ]
   ],
   "dilatada": [
@@ -217023,6 +217989,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-3-1980-de-22-",
       "Artículo único. Modificación de la Ley Orgánica 3/1980,"
+    ],
+    [
+      "BOE-A-2002-24154",
+      "title1",
+      "art-9",
+      "Artículo 9. Ponencias de trabajo."
     ]
   ],
   "dinamismo": [
@@ -217277,6 +218249,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title2",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2002-13758",
+      "title4",
+      "art-27",
+      "Artículo 27. Obligaciones previas a la contratación."
     ]
   ],
   "disociaran": [
@@ -218159,6 +219137,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title3",
       "art-21",
       "Artículo 21. Infracciones de las personas organizadoras"
+    ],
+    [
+      "BOE-A-2002-24906",
+      "title2",
+      "art-4",
+      "Artículo 4. Libertad, independencia y responsabilidad."
     ]
   ],
   "dinamarca": [
@@ -219669,6 +220653,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title4",
       "art-38",
       "Artículo 38. División de la solicitud o del registro de"
+    ],
+    [
+      "BOE-A-2002-13981",
+      "title9",
+      "art-46",
+      "Artículo 46. División de la solicitud o del registro de"
     ]
   ],
   "divisional": [
@@ -219755,6 +220745,36 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title7",
       "art-50",
       "Artículo 50. Inscripciones en el Registro de diseños."
+    ],
+    [
+      "BOE-A-2002-13981",
+      "title3",
+      "art-12",
+      "Artículo 12. Remisión de la solicitud."
+    ],
+    [
+      "BOE-A-2002-13981",
+      "title3",
+      "art-13",
+      "Artículo 13. Examen de licitud."
+    ],
+    [
+      "BOE-A-2002-13981",
+      "title3",
+      "art-22",
+      "Artículo 22. Resolución del expediente."
+    ],
+    [
+      "BOE-A-2002-13981",
+      "title9",
+      "art-46",
+      "Artículo 46. División de la solicitud o del registro de"
+    ],
+    [
+      "BOE-A-2002-13981",
+      "title9",
+      "art-52",
+      "Artículo 52. Forma y contenido del Registro de Marcas."
     ]
   ],
   "disponiendolo": [
@@ -221385,6 +222405,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title5",
       "art-32",
       "Artículo 32. Nombramiento de peritos por los árbitros."
+    ],
+    [
+      "BOE-A-2002-20823",
+      "title1",
+      "articulo-primero",
+      "Artículo primero."
     ]
   ],
   "discutirlos": [
@@ -221651,6 +222677,90 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title3",
       "art-37",
       "Artículo 37. Impuesto sobre las Primas de Seguros."
+    ],
+    [
+      "BOE-A-2002-9969",
+      "title2",
+      "art-23-ter",
+      "Artículo 23 ter. Normativa aplicable y exacción del Imp"
+    ],
+    [
+      "BOE-A-2002-9969",
+      "title2",
+      "art-23-quater",
+      "Artículo 23 quáter. Normativa aplicable y exacción del "
+    ],
+    [
+      "BOE-A-2002-9969",
+      "title2",
+      "art-23-quinquies",
+      "Artículo 23 quinquies. Normativa aplicable y exacción d"
+    ],
+    [
+      "BOE-A-2002-9969",
+      "title2",
+      "art-23-sexies",
+      "Artículo 23 sexies. Normativa aplicable y exacción del "
+    ],
+    [
+      "BOE-A-2002-9969",
+      "title2",
+      "art-26",
+      "Artículo 26. Normativa aplicable."
+    ],
+    [
+      "BOE-A-2002-9969",
+      "title2",
+      "art-30",
+      "Artículo 30. Normativa aplicable."
+    ],
+    [
+      "BOE-A-2002-9969",
+      "title2",
+      "art-32",
+      "Artículo 32. Normativa aplicable y exacción del Impuest"
+    ],
+    [
+      "BOE-A-2002-9969",
+      "title2",
+      "art-33",
+      "Artículo 33. Normativa aplicable y exacción de los impu"
+    ],
+    [
+      "BOE-A-2002-9969",
+      "title2",
+      "art-33-bis",
+      "Artículo 33 bis. Impuesto especial sobre los envases de"
+    ],
+    [
+      "BOE-A-2002-9969",
+      "title2",
+      "art-34",
+      "Artículo 34. Normativa aplicable y exacción del impuest"
+    ],
+    [
+      "BOE-A-2002-9969",
+      "title2",
+      "art-34-bis",
+      "Artículo 34 bis. Normativa aplicable, exacción e inspec"
+    ],
+    [
+      "BOE-A-2002-9969",
+      "title2",
+      "art-34-ter",
+      "Artículo 34 ter. Normativa aplicable, exacción e inspec"
+    ],
+    [
+      "BOE-A-2002-9969",
+      "title2",
+      "art-34-quater",
+      "Artículo 34 quater. Normativa aplicable y exacción del "
+    ],
+    [
+      "BOE-A-2002-9969",
+      "title2",
+      "art-36",
+      "Artículo 36. Impuesto sobre Actividades de Juego."
     ]
   ],
   "diferen": [
@@ -222065,6 +223175,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title3",
       "art-8",
       "Artículo 8. Servicios extraordinarios."
+    ],
+    [
+      "BOE-A-2002-19803",
+      "title1",
+      "art-9",
+      "Artículo 9. Concesiones a ciudadanos extranjeros."
     ]
   ],
   "diseminarse": [
@@ -222841,6 +223957,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title2",
       "art-4",
       "Artículo 4. Modificación de la Ley 34/2002, de 11 de ju"
+    ],
+    [
+      "BOE-A-2002-13758",
+      "title3",
+      "art-20",
+      "Artículo 20. Información exigida sobre las comunicacion"
     ]
   ],
   "dipuesto": [
@@ -223367,6 +224489,46 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title6",
       "art-16",
       "Artículo 16. Etiquetado."
+    ]
+  ],
+  "digitaciones": [
+    [
+      "BOE-A-2002-24045",
+      "title2",
+      "art-6",
+      "Artículo 6. Violín-Concertino."
+    ]
+  ],
+  "dialectico": [
+    [
+      "BOE-A-2002-21672",
+      "title1",
+      "art-3",
+      "Artículo 3. Niveles de competencia lingüística acredita"
+    ]
+  ],
+  "distintivamente": [
+    [
+      "BOE-A-2002-15766",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ]
+  ],
+  "distan": [
+    [
+      "BOE-A-2002-10337",
+      "title4",
+      "art-23",
+      "Artículo 23. Tipos de traslados e indemnización corresp"
+    ]
+  ],
+  "diversificaran": [
+    [
+      "BOE-A-2002-10183",
+      "title1",
+      "art-6",
+      "Artículo 6. Instrucción y adiestramiento."
     ]
   ]
 };

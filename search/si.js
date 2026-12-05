@@ -16469,6 +16469,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title6",
       "art-119",
       "Artículo 119. Operaciones societarias de las SGIIC."
+    ],
+    [
+      "BOE-A-2002-9969",
+      "title3",
+      "art-48",
+      "Artículo 48. Principios generales."
     ]
   ],
   "simulacion": [
@@ -16855,6 +16861,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title4",
       "art-34",
       "Artículo 34. Elaboración del análisis de riesgos medioa"
+    ],
+    [
+      "BOE-A-2003-1211",
+      "title6",
+      "art-30",
+      "Artículo 30. Tipificación de infracciones."
     ]
   ],
   "signos": [
@@ -18969,6 +18981,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title1",
       "art-11",
       "Artículo 11. Exenciones a los requisitos de etiquetado "
+    ],
+    [
+      "BOE-A-2002-15766",
+      "title1",
+      "art-8",
+      "Artículo 8. Indicaciones, símbolos o inscripciones."
     ]
   ],
   "situarse": [
@@ -27735,6 +27753,18 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2002-25411",
+      "title6",
+      "art-63",
+      "Artículo 63. Cuantificación de la tasa por reserva del "
+    ],
+    [
+      "BOE-A-2002-23037",
+      "title2",
+      "art-4",
+      "Artículo 4. Incapacidad temporal."
     ]
   ],
   "sincronicas": [
@@ -30037,6 +30067,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title3",
       "art-55",
       "Artículo 55. Modificación de la Ley 16/2001, de 21 de n"
+    ],
+    [
+      "BOE-A-2002-25411",
+      "title4",
+      "art-39",
+      "Artículo 39. Limitación del señalamiento inicial de las"
     ]
   ],
   "significativa": [
@@ -32237,6 +32273,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title3",
       "art-7",
       "Artículo 7. Reparaciones o sustituciones de partes de c"
+    ],
+    [
+      "BOE-A-2002-13981",
+      "title9",
+      "art-49",
+      "Artículo 49. Notificaciones y comunicaciones de la Ofic"
     ]
   ],
   "sindicato": [
@@ -33599,6 +33641,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title1",
       "art-5",
       "Artículo 5. Deberes de los inspectores."
+    ],
+    [
+      "BOE-A-2002-23340",
+      "title2",
+      "art-6",
+      "Artículo 6. Control de la producción integrada."
     ]
   ],
   "simultanearse": [
@@ -45057,6 +45105,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title1",
       "art-11",
       "Artículo 11. Reconocimiento mutuo."
+    ],
+    [
+      "BOE-A-2002-18099",
+      "title1",
+      "art-25",
+      "Artículo 25. Reconocimiento mutuo."
     ]
   ],
   "simbolo": [
@@ -45533,6 +45587,30 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title1",
       "art-10",
       "Artículo 10. Cumplimiento de las condiciones de etiquet"
+    ],
+    [
+      "BOE-A-2002-15766",
+      "title1",
+      "art-8",
+      "Artículo 8. Indicaciones, símbolos o inscripciones."
+    ],
+    [
+      "BOE-A-2002-9855",
+      "title1",
+      "art-3",
+      "Artículo 3. Código de señales ópticas."
+    ],
+    [
+      "BOE-A-2002-9855",
+      "title1",
+      "art-4",
+      "Artículo 4. Características técnicas de la señal óptica"
+    ],
+    [
+      "BOE-A-2002-9855",
+      "title1",
+      "art-5",
+      "Artículo 5. Advertencia acústica."
     ]
   ],
   "simple": [
@@ -54381,6 +54459,18 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title6",
       "art-63",
       "Artículo 63. Cuantificación de la tasa por reserva del "
+    ],
+    [
+      "BOE-A-2002-25411",
+      "title6",
+      "art-63",
+      "Artículo 63. Cuantificación de la tasa por reserva del "
+    ],
+    [
+      "BOE-A-2002-21672",
+      "title1",
+      "art-3",
+      "Artículo 3. Niveles de competencia lingüística acredita"
     ]
   ],
   "simples": [
@@ -55043,6 +55133,18 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title4",
       "art-34",
       "Artículo 34. Infracciones."
+    ],
+    [
+      "BOE-A-2002-9969",
+      "title2",
+      "art-9",
+      "Artículo 9. Retenciones e ingresos a cuenta por rendimi"
+    ],
+    [
+      "BOE-A-2002-9969",
+      "title2",
+      "art-31",
+      "Artículo 31. Exacción del Impuesto."
     ]
   ],
   "sirvieron": [
@@ -55549,6 +55651,42 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title8",
       "art-56",
       "Artículo 56. Competencia y procedimiento."
+    ],
+    [
+      "BOE-A-2003-1211",
+      "title6",
+      "art-33",
+      "Artículo 33. Competencia y procedimiento."
+    ],
+    [
+      "BOE-A-2002-22542",
+      "title7",
+      "art-38",
+      "Artículo 38. Tramitación de expedientes."
+    ],
+    [
+      "BOE-A-2002-15090",
+      "title3",
+      "art-3",
+      "Artículo 3. Requisitos."
+    ],
+    [
+      "BOE-A-2002-15090",
+      "title4",
+      "art-6",
+      "Artículo 6. Tramitación de las solicitudes."
+    ],
+    [
+      "BOE-A-2002-15090",
+      "title6",
+      "art-11",
+      "Artículo 11. Pérdida del derecho a la recompensa."
+    ],
+    [
+      "BOE-A-2002-9969",
+      "title3",
+      "art-58",
+      "Artículo 58. Efectos sobre el cupo provisional por vari"
     ]
   ],
   "siga": [
@@ -56741,6 +56879,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title3",
       "art-14",
       "Artículo 14. Zona de necroidentificación y autopsias."
+    ],
+    [
+      "BOE-A-2002-20823",
+      "title1",
+      "articulo-primero",
+      "Artículo primero."
     ]
   ],
   "signifiquen": [
@@ -56815,6 +56959,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title4",
       "art-24",
       "Artículo 24. Del Tesorero."
+    ],
+    [
+      "BOE-A-2002-12994",
+      "title1",
+      "art-4",
+      "Artículo 4. Régimen jurídico de protección."
     ]
   ],
   "sistemicos": [
@@ -58291,6 +58441,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title1",
       "art-23",
       "Artículo 23. Retribuciones adicionales por méritos doce"
+    ],
+    [
+      "BOE-A-2002-20823",
+      "title1",
+      "articulo-primero",
+      "Artículo primero."
     ]
   ],
   "simbologia": [
@@ -59069,6 +59225,48 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title4",
       "art-33",
       "Artículo 33. Motivos de oposición y legitimación para o"
+    ],
+    [
+      "BOE-A-2002-25419",
+      "title1",
+      "art-4",
+      "Artículo 4. Determinación de los costes previstos para "
+    ],
+    [
+      "BOE-A-2002-25411",
+      "title7",
+      "art-78",
+      "Artículo 78. Aplicación del Fondo de Garantía del siste"
+    ],
+    [
+      "BOE-A-2002-13981",
+      "title2",
+      "art-1",
+      "Artículo 1. Contenido de la solicitud de registro."
+    ],
+    [
+      "BOE-A-2002-13981",
+      "title2",
+      "art-2",
+      "Artículo 2. Representación de la marca."
+    ],
+    [
+      "BOE-A-2002-13981",
+      "title7",
+      "art-39",
+      "Artículo 39. Nombres comerciales."
+    ],
+    [
+      "BOE-A-2002-13981",
+      "title9",
+      "art-48",
+      "Artículo 48. Examen y resolución de la solicitud."
+    ],
+    [
+      "BOE-A-2002-13981",
+      "title10",
+      "art-60",
+      "Artículo 60. Fundamentación de la solicitud de nulidad "
     ]
   ],
   "signifique": [
@@ -59355,6 +59553,30 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title3",
       "art-49",
       "Artículo 49. Tributos locales."
+    ],
+    [
+      "BOE-A-2002-13758",
+      "title1",
+      "art-3",
+      "Artículo 3. Prestadores de servicios establecidos en ot"
+    ],
+    [
+      "BOE-A-2002-12994",
+      "title1",
+      "art-7",
+      "Artículo 7. Patronato."
+    ],
+    [
+      "BOE-A-2002-9969",
+      "title2",
+      "art-31",
+      "Artículo 31. Exacción del Impuesto."
+    ],
+    [
+      "BOE-A-2002-9969",
+      "title2",
+      "art-39",
+      "Artículo 39. Impuesto sobre Bienes Inmuebles."
     ]
   ],
   "sirvieren": [
@@ -59607,6 +59829,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title4",
       "art-48",
       "Artículo 48. Planificación para la prevención y defensa"
+    ],
+    [
+      "BOE-A-2002-10337",
+      "title2",
+      "art-11",
+      "Artículo 11. Autorizaciones excepcionales para la modif"
     ]
   ],
   "singularizada": [
@@ -59953,6 +60181,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title1",
       "art-7",
       "Artículo 7. Personas y entidades vinculadas a grupos u "
+    ],
+    [
+      "BOE-A-2002-18099",
+      "title1",
+      "art-18",
+      "Artículo 18. Ejecución y puesta en servicio de las inst"
     ]
   ],
   "situen": [
@@ -62835,6 +63069,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title3",
       "art-58-bis",
       "Artículo 58 bis. Condiciones para el ejercicio de la ac"
+    ],
+    [
+      "BOE-A-2002-13758",
+      "title7",
+      "art-38",
+      "Artículo 38. Infracciones."
     ]
   ],
   "simplificara": [
@@ -65352,6 +65592,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
     ],
     [
       "BOE-A-2003-23935",
+      "title4",
+      "art-39",
+      "Artículo 39. Limitación del señalamiento inicial de las"
+    ],
+    [
+      "BOE-A-2002-25411",
       "title4",
       "art-39",
       "Artículo 39. Limitación del señalamiento inicial de las"
@@ -70421,6 +70667,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title6",
       "art-63",
       "Artículo 63. Cuantificación de la tasa por reserva del "
+    ],
+    [
+      "BOE-A-2002-25411",
+      "title6",
+      "art-63",
+      "Artículo 63. Cuantificación de la tasa por reserva del "
     ]
   ],
   "sintomatologia": [
@@ -71077,6 +71329,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title2",
       "art-22",
       "Artículo 22. Del Consejo Superior."
+    ],
+    [
+      "BOE-A-2002-21671",
+      "title3",
+      "art-4",
+      "Artículo 4. Funciones."
     ]
   ],
   "sismorresistentes": [
@@ -71337,6 +71595,18 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title7",
       "art-91",
       "Artículo 91. Patrón Portuario."
+    ],
+    [
+      "BOE-A-2002-23037",
+      "title3",
+      "art-15",
+      "Artículo 15. Cálculo de las prestaciones de Seguridad S"
+    ],
+    [
+      "BOE-A-2002-23037",
+      "title3",
+      "art-18",
+      "Artículo 18. Particularidades en el cálculo de la pensi"
     ]
   ],
   "simbolizando": [
@@ -72757,6 +73027,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title2",
       "art-3-2",
       "Artículo 3. Lealtad."
+    ],
+    [
+      "BOE-A-2002-19488",
+      "title2",
+      "art-2",
+      "Artículo 2. De los fisioterapeutas."
     ]
   ],
   "sindromica": [
@@ -72791,6 +73067,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title2",
       "art-9",
       "Artículo 9. Accidentes."
+    ],
+    [
+      "BOE-A-2002-18099",
+      "title1",
+      "art-27",
+      "Artículo 27. Accidentes."
     ]
   ],
   "sifco": [
@@ -73983,6 +74265,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title7",
       "art-62",
       "Artículo 62. Descripción de las condecoraciones."
+    ],
+    [
+      "BOE-A-2002-19803",
+      "title1",
+      "art-11",
+      "Artículo 11. Descripción de insignias."
     ]
   ],
   "siperdef": [
@@ -74331,6 +74619,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title3",
       "art-21",
       "Artículo 21. Requisitos de los centros de enseñanzas ar"
+    ],
+    [
+      "BOE-A-2002-24045",
+      "title2",
+      "art-3",
+      "Artículo 3. Funciones."
     ]
   ],
   "simul": [
@@ -74505,6 +74799,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title1",
       "art-6",
       "Artículo 6. De los presupuestos de los entes referidos "
+    ],
+    [
+      "BOE-A-2002-25411",
+      "title1",
+      "art-6",
+      "Artículo 6. De los presupuestos de los entes referidos "
     ]
   ],
   "silo": [
@@ -74513,6 +74813,14 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title3",
       "art-50",
       "Artículo 50. Modificación de la Ley 30/1984, de 2 de ag"
+    ]
+  ],
+  "sinfonico": [
+    [
+      "BOE-A-2002-24045",
+      "title2",
+      "art-1",
+      "Artículo 1. Naturaleza de la Orquesta Nacional de Españ"
     ]
   ]
 };

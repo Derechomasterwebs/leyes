@@ -1,0 +1,101 @@
+// Índice de artículos de BOE-A-2002-9855 agrupados por Título.
+window.BOE_INDICES = window.BOE_INDICES || {};
+window.BOE_INDICES["BOE-A-2002-9855"] = {
+  "idBoe": "BOE-A-2002-9855",
+  "titulo": "Real Decreto 410/2002, de 3 de mayo, por el que se desarrolla el apartado 3 del artículo 17 de la Ley 25/1994, de 12 de julio, modificada por la Ley 22/1999, de 7 de junio, y se establecen criterios uniformes de clasificación y señalización para los programas de televisión.",
+  "rango": "Real Decreto",
+  "ambito": "Estatal",
+  "fechaDisposicion": "20020503",
+  "fechaPublicacion": "20020523",
+  "fechaVigencia": "20020623",
+  "fechaActualizacionBoe": "20251218T194055Z",
+  "estatusDerogacion": "",
+  "fechaDerogacion": "",
+  "estatusAnulacion": "",
+  "fechaAnulacion": "",
+  "vigenciaAgotada": "N",
+  "urlEli": "https://www.boe.es/eli/es/rd/2002/05/03/410",
+  "actualizadoLocal": "2026-12-05",
+  "proximaVigenciaBoe": "",
+  "totalBloques": 1,
+  "articulos": [
+    {
+      "id": "art-1",
+      "titulo": "Artículo 1. Ámbito de aplicación.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2002-9855/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-2",
+      "titulo": "Artículo 2. Calificación de los programas.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2002-9855/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-3",
+      "titulo": "Artículo 3. Código de señales ópticas.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2002-9855/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-4",
+      "titulo": "Artículo 4. Características técnicas de la señal óptica.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2002-9855/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-5",
+      "titulo": "Artículo 5. Advertencia acústica.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2002-9855/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-6",
+      "titulo": "Artículo 6. Información adicional por los operadores de televisión.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2002-9855/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    }
+  ]
+};

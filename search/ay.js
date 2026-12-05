@@ -2875,6 +2875,12 @@ window.BOE_SEARCH_SHARDS["ay"] = {
       "title3",
       "art-50",
       "Artículo 50. Modificación de la Ley 30/1984, de 2 de ag"
+    ],
+    [
+      "BOE-A-2002-24045",
+      "title2",
+      "art-6",
+      "Artículo 6. Violín-Concertino."
     ]
   ],
   "ayudar": [
@@ -4693,6 +4699,12 @@ window.BOE_SEARCH_SHARDS["ay"] = {
       "title3",
       "art-54",
       "Artículo 54. Integración del personal del Instituto de "
+    ],
+    [
+      "BOE-A-2002-25411",
+      "title8",
+      "art-81",
+      "Artículo 81. Bases y tipos de cotización a la Seguridad"
     ]
   ],
   "ayudarse": [
@@ -5051,6 +5063,12 @@ window.BOE_SEARCH_SHARDS["ay"] = {
       "title3",
       "art-13",
       "Artículo 13. Órgano Central del Servicio de Catalogació"
+    ],
+    [
+      "BOE-A-2002-20823",
+      "title1",
+      "articulo-primero",
+      "Artículo primero."
     ]
   ],
   "ayudara": [

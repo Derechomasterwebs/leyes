@@ -7741,6 +7741,18 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2002-12505",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2002-12505",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "medidas": [
@@ -36507,6 +36519,24 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title1",
       "art-5",
       "Artículo 5. Evaluación de los peligros que se derivan d"
+    ],
+    [
+      "BOE-A-2002-25411",
+      "title7",
+      "art-65",
+      "Artículo 65. Participación de los municipios en los tri"
+    ],
+    [
+      "BOE-A-2002-25411",
+      "title7",
+      "art-66",
+      "Artículo 66. Participación de las provincias, Comunidad"
+    ],
+    [
+      "BOE-A-2002-12994",
+      "title1",
+      "art-3",
+      "Artículo 3. Área de influencia socioeconómica."
     ]
   ],
   "metodos": [
@@ -43165,6 +43195,18 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title1",
       "art-8",
       "Artículo 8. Emisión de informes."
+    ],
+    [
+      "BOE-A-2003-1211",
+      "title6",
+      "art-34",
+      "Artículo 34. Distinciones y premios."
+    ],
+    [
+      "BOE-A-2002-22542",
+      "title5",
+      "art-29",
+      "Artículo 29. Clases de colegiados."
     ]
   ],
   "mediacion": [
@@ -44663,6 +44705,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title1",
       "art-2",
       "Artículo 2. Personal de los servicios de inspección de "
+    ],
+    [
+      "BOE-A-2002-19488",
+      "title3",
+      "art-19",
+      "Artículo 19. Del Presidente."
     ]
   ],
   "mensuales": [
@@ -52089,6 +52137,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title5",
       "art-38",
       "Artículo 38. Régimen de funcionamiento."
+    ],
+    [
+      "BOE-A-2003-1211",
+      "title4",
+      "art-14",
+      "Artículo 14. De la ordenación del ejercicio y la activi"
     ]
   ],
   "meteorologicos": [
@@ -53239,6 +53293,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title1",
       "articulo-quinto",
       "Artículo quinto."
+    ],
+    [
+      "BOE-A-2002-22542",
+      "title4",
+      "art-23",
+      "Artículo 23. El Interventor."
     ]
   ],
   "mediara": [
@@ -70277,6 +70337,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title2",
       "art-14",
       "Artículo 14. Criterios para la determinación de la grad"
+    ],
+    [
+      "BOE-A-2002-19488",
+      "title5",
+      "art-52",
+      "Artículo 52. Faltas leves."
     ]
   ],
   "mediando": [
@@ -71595,6 +71661,18 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title4",
       "art-39",
       "Artículo 39. Limitación del señalamiento inicial de las"
+    ],
+    [
+      "BOE-A-2002-25411",
+      "title4",
+      "art-39",
+      "Artículo 39. Limitación del señalamiento inicial de las"
+    ],
+    [
+      "BOE-A-2002-20823",
+      "title1",
+      "articulo-primero",
+      "Artículo primero."
     ]
   ],
   "mencionaran": [
@@ -73745,6 +73823,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title1",
       "art-10",
       "Artículo 10. Contenido."
+    ],
+    [
+      "BOE-A-2002-13981",
+      "title10",
+      "art-60",
+      "Artículo 60. Fundamentación de la solicitud de nulidad "
     ]
   ],
   "medicamentos": [
@@ -75559,6 +75643,18 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title5",
       "art-32",
       "Artículo 32. Pasadores de las Medallas del Ejército, Na"
+    ],
+    [
+      "BOE-A-2002-25411",
+      "title3",
+      "art-32",
+      "Artículo 32. Recompensas, cruces, medallas y pensiones "
+    ],
+    [
+      "BOE-A-2002-24906",
+      "title5",
+      "art-83",
+      "Artículo 83. Previsiones honoríficas y protocolarias."
     ]
   ],
   "mecenazgo": [
@@ -79763,6 +79859,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title5",
       "art-32",
       "Artículo 32. Pasadores de las Medallas del Ejército, Na"
+    ],
+    [
+      "BOE-A-2002-25411",
+      "title3",
+      "art-32",
+      "Artículo 32. Recompensas, cruces, medallas y pensiones "
     ]
   ],
   "merecer": [
@@ -81587,6 +81689,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title3",
       "art-24",
       "Artículo 24. Transformación, fusión, escisión y agrupac"
+    ],
+    [
+      "BOE-A-2002-18099",
+      "title1",
+      "art-4",
+      "Artículo 4. Clasificación de las tensiones. Frecuencia "
     ]
   ],
   "merman": [
@@ -81901,6 +82009,18 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title5",
       "art-30",
       "Artículo 30. La Junta de Gobierno."
+    ],
+    [
+      "BOE-A-2002-25411",
+      "title7",
+      "art-65",
+      "Artículo 65. Participación de los municipios en los tri"
+    ],
+    [
+      "BOE-A-2002-25411",
+      "title7",
+      "art-69",
+      "Artículo 69. Subvenciones a las Entidades Locales por s"
     ]
   ],
   "menosprecien": [
@@ -84083,6 +84203,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title1",
       "art-14",
       "Artículo 14. Composición."
+    ],
+    [
+      "BOE-A-2002-25411",
+      "title7",
+      "art-65",
+      "Artículo 65. Participación de los municipios en los tri"
     ]
   ],
   "metas": [
@@ -85291,6 +85417,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title1",
       "articulo-unico-modificacion-del-real-decreto-2281-1998-de-23",
       "Artículo único. Modificación del Real Decreto 2281/1998"
+    ],
+    [
+      "BOE-A-2002-24244",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-general-de-la-seguri",
+      "Artículo primero. Modificación de la Ley General de la "
     ]
   ],
   "mecanizacion": [
@@ -89777,6 +89909,24 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title6",
       "art-56",
       "Artículo 56. Pasadores de las Cruces del Mérito Militar"
+    ],
+    [
+      "BOE-A-2002-19803",
+      "title1",
+      "art-11",
+      "Artículo 11. Descripción de insignias."
+    ],
+    [
+      "BOE-A-2002-15090",
+      "title7",
+      "art-14",
+      "Artículo 14. Descripción de las condecoraciones corresp"
+    ],
+    [
+      "BOE-A-2002-15090",
+      "title7",
+      "art-15",
+      "Artículo 15. Pasadores de las condecoraciones."
     ]
   ],
   "megavatio": [
@@ -95021,6 +95171,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title2",
       "art-20",
       "Artículo 20. Derechos."
+    ],
+    [
+      "BOE-A-2002-22542",
+      "title5",
+      "art-30",
+      "Artículo 30. Derechos de los colegiados."
     ]
   ],
   "metropolitanos": [
@@ -95245,6 +95401,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title8",
       "art-52",
       "Artículo 52. Infracciones."
+    ],
+    [
+      "BOE-A-2003-1211",
+      "title6",
+      "art-30",
+      "Artículo 30. Tipificación de infracciones."
     ]
   ],
   "mercator": [
@@ -95865,6 +96027,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title1",
       "art-4",
       "Artículo 4. Objetivos del Fondo y principios que lo ins"
+    ],
+    [
+      "BOE-A-2003-1211",
+      "title4",
+      "art-15",
+      "Artículo 15. De la representación y defensa de la profe"
     ]
   ],
   "mezcladas": [
@@ -96463,6 +96631,24 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title2",
       "art-3",
       "Artículo 3. Autorización de los materiales de base."
+    ],
+    [
+      "BOE-A-2002-25411",
+      "title4",
+      "art-39",
+      "Artículo 39. Limitación del señalamiento inicial de las"
+    ],
+    [
+      "BOE-A-2002-25411",
+      "title4",
+      "art-41",
+      "Artículo 41. Pensiones no revalorizables durante el año"
+    ],
+    [
+      "BOE-A-2002-25411",
+      "title4",
+      "art-42",
+      "Artículo 42. Limitación del importe de la revalorizació"
     ]
   ],
   "mecanizado": [
@@ -99115,6 +99301,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title6",
       "art-54",
       "Artículo 54. Hoja de servicios."
+    ],
+    [
+      "BOE-A-2002-19803",
+      "title1",
+      "art-9",
+      "Artículo 9. Concesiones a ciudadanos extranjeros."
     ]
   ],
   "melaza": [
@@ -100875,6 +101067,24 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title2",
       "art-5-ter",
       "Artículo 5 ter. Métodos de producción tradicionales."
+    ],
+    [
+      "BOE-A-2002-15888",
+      "title1",
+      "art-3",
+      "Artículo 3. Reconocimiento de transformadores."
+    ],
+    [
+      "BOE-A-2002-15888",
+      "title1",
+      "art-4",
+      "Artículo 4. Comunicaciones para participar en los regím"
+    ],
+    [
+      "BOE-A-2002-15888",
+      "title1",
+      "art-7",
+      "Artículo 7. Ayuda anticipada."
     ]
   ],
   "medula": [
@@ -101673,6 +101883,14 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title5",
       "art-111",
       "Artículo 111. Declaración de interés general de determi"
+    ]
+  ],
+  "metaanalisis": [
+    [
+      "BOE-A-2002-19488",
+      "title3",
+      "art-8",
+      "Artículo 8. Competencia y funciones."
     ]
   ]
 };

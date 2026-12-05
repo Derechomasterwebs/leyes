@@ -541,6 +541,12 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title6",
       "art-31",
       "Artículo 31. Locales, material e instrumental."
+    ],
+    [
+      "BOE-A-2002-18099",
+      "title1",
+      "art-9",
+      "Artículo 9. Instalaciones de alumbrado exterior."
     ]
   ],
   "ilicitas": [
@@ -2415,6 +2421,30 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title1",
       "articulo-primero-modificacion-del-real-decreto-1449-2000-de-",
       "Artículo primero. Modificación del Real Decreto 1449/20"
+    ],
+    [
+      "BOE-A-2003-1211",
+      "title6",
+      "art-30",
+      "Artículo 30. Tipificación de infracciones."
+    ],
+    [
+      "BOE-A-2002-24906",
+      "title3",
+      "art-35",
+      "Artículo 35. Publicidad."
+    ],
+    [
+      "BOE-A-2002-13758",
+      "title2",
+      "art-16",
+      "Artículo 16. Responsabilidad de los prestadores de serv"
+    ],
+    [
+      "BOE-A-2002-13758",
+      "title2",
+      "art-17",
+      "Artículo 17. Responsabilidad de los prestadores de serv"
     ]
   ],
   "ilicito": [
@@ -3257,6 +3287,18 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title3",
       "art-44",
       "Artículo 44. Graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2003-1211",
+      "title6",
+      "art-33",
+      "Artículo 33. Competencia y procedimiento."
+    ],
+    [
+      "BOE-A-2002-13758",
+      "title7",
+      "art-39",
+      "Artículo 39. Sanciones."
     ]
   ],
   "ilegalidad": [
@@ -3463,6 +3505,12 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title5",
       "art-36",
       "Artículo 36. Tipificación de infracciones."
+    ],
+    [
+      "BOE-A-2002-19488",
+      "title3",
+      "art-8",
+      "Artículo 8. Competencia y funciones."
     ]
   ],
   "ilimitada": [
@@ -3597,6 +3645,12 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title2",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2002-13981",
+      "title5",
+      "art-32",
+      "Artículo 32. Contenido de la solicitud de inscripción d"
     ]
   ],
   "ilegalidades": [
@@ -4215,6 +4269,24 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title1",
       "articulo-segundo-actuaciones-del-observatorio-de-seguimiento",
       "Artículo segundo. Actuaciones del Observatorio de segui"
+    ],
+    [
+      "BOE-A-2003-1211",
+      "title6",
+      "art-33",
+      "Artículo 33. Competencia y procedimiento."
+    ],
+    [
+      "BOE-A-2002-13758",
+      "title2",
+      "art-12-bis",
+      "Artículo 12 bis. Obligaciones de información sobre segu"
+    ],
+    [
+      "BOE-A-2002-13758",
+      "title2",
+      "art-18",
+      "Artículo 18. Códigos de conducta."
     ]
   ],
   "ilustrisima": [
@@ -4289,6 +4361,12 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title1",
       "art-11",
       "Artículo 11. Tratamiento y honores."
+    ],
+    [
+      "BOE-A-2002-19803",
+      "title1",
+      "art-13",
+      "Artículo 13. Tratamiento de los miembros de la Orden."
     ]
   ],
   "illes": [
@@ -5751,6 +5829,12 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title1",
       "art-7-bis",
       "Artículo 7 bis. Suspensión del régimen de liberalizació"
+    ],
+    [
+      "BOE-A-2002-11706",
+      "title1",
+      "art-5",
+      "Artículo 5. Mantenimiento de servicios esenciales."
     ]
   ],
   "ilegitimamente": [
@@ -5953,6 +6037,18 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title2",
       "art-59",
       "Artículo 59. Fundamento y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2002-13758",
+      "title2",
+      "art-16",
+      "Artículo 16. Responsabilidad de los prestadores de serv"
+    ],
+    [
+      "BOE-A-2002-13758",
+      "title2",
+      "art-17",
+      "Artículo 17. Responsabilidad de los prestadores de serv"
     ]
   ],
   "ilegitimos": [
@@ -6303,6 +6399,18 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title2",
       "art-9",
       "Artículo 9. Tratamiento de los Colegios."
+    ],
+    [
+      "BOE-A-2002-24906",
+      "title5",
+      "art-83",
+      "Artículo 83. Previsiones honoríficas y protocolarias."
+    ],
+    [
+      "BOE-A-2002-19488",
+      "title2",
+      "art-5",
+      "Artículo 5. Tratamiento."
     ]
   ],
   "ilustrativa": [
@@ -6445,6 +6553,12 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title8",
       "art-52",
       "Artículo 52. Infracciones."
+    ],
+    [
+      "BOE-A-2003-1211",
+      "title6",
+      "art-30",
+      "Artículo 30. Tipificación de infracciones."
     ]
   ],
   "ilimitado": [
@@ -6567,6 +6681,18 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title1",
       "art-4",
       "Artículo 4. Comunicaciones de participación en el régim"
+    ],
+    [
+      "BOE-A-2002-19803",
+      "title1",
+      "art-9",
+      "Artículo 9. Concesiones a ciudadanos extranjeros."
+    ],
+    [
+      "BOE-A-2002-13981",
+      "title9",
+      "art-55",
+      "Artículo 55. Conservación de expedientes."
     ]
   ],
   "iluminadores": [
@@ -6751,6 +6877,12 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title2",
       "art-27",
       "Artículo 27. Instalaciones radioeléctricas, equipos y a"
+    ],
+    [
+      "BOE-A-2002-18099",
+      "title1",
+      "art-9",
+      "Artículo 9. Instalaciones de alumbrado exterior."
     ]
   ],
   "ilegalizacion": [
@@ -7251,6 +7383,24 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title2",
       "art-10",
       "Articulo 10. Tratamiento de los Presidentes de los Cole"
+    ],
+    [
+      "BOE-A-2002-24906",
+      "title5",
+      "art-83",
+      "Artículo 83. Previsiones honoríficas y protocolarias."
+    ],
+    [
+      "BOE-A-2002-19488",
+      "title2",
+      "art-5",
+      "Artículo 5. Tratamiento."
+    ],
+    [
+      "BOE-A-2002-19803",
+      "title1",
+      "art-13",
+      "Artículo 13. Tratamiento de los miembros de la Orden."
     ]
   ],
   "ilusoria": [

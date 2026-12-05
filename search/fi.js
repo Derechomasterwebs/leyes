@@ -36143,6 +36143,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title6",
       "art-54",
       "Artículo 54. Descripción de las condecoraciones corresp"
+    ],
+    [
+      "BOE-A-2002-15090",
+      "title7",
+      "art-14",
+      "Artículo 14. Descripción de las condecoraciones corresp"
     ]
   ],
   "fileteados": [
@@ -46479,6 +46485,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title5",
       "art-107",
       "Artículo 107. Modificación del texto refundido de la Le"
+    ],
+    [
+      "BOE-A-2002-24906",
+      "title2",
+      "art-3",
+      "Artículo 3. Definición de procurador."
     ]
   ],
   "finalizado": [
@@ -52085,6 +52097,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title1",
       "art-7",
       "Artículo 7. Procedimientos entre graneleros y terminale"
+    ],
+    [
+      "BOE-A-2002-20823",
+      "title1",
+      "articulo-primero",
+      "Artículo primero."
     ]
   ],
   "fijo": [
@@ -57151,6 +57169,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title1",
       "art-12",
       "Artículo 12. De la Seguridad Social."
+    ],
+    [
+      "BOE-A-2002-25411",
+      "title1",
+      "art-12",
+      "Artículo 12. De la Seguridad Social."
     ]
   ],
   "finalizo": [
@@ -58585,6 +58609,18 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title4",
       "art-28",
       "Artículo 28. Tramitación conjunta en el supuesto de act"
+    ],
+    [
+      "BOE-A-2002-25419",
+      "title1",
+      "art-3",
+      "Artículo 3. Determinación de la demanda prevista."
+    ],
+    [
+      "BOE-A-2002-24244",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-general-de-la-seguri",
+      "Artículo primero. Modificación de la Ley General de la "
     ]
   ],
   "fijando": [
@@ -59735,6 +59771,24 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title2",
       "art-13",
       "Artículo 13. Módulo económico de distribución de fondos"
+    ],
+    [
+      "BOE-A-2002-25411",
+      "title2",
+      "art-13",
+      "Artículo 13. Módulo económico de distribución de fondos"
+    ],
+    [
+      "BOE-A-2002-24906",
+      "title3",
+      "art-19",
+      "Artículo 19. Altas, bajas y número de colegiado."
+    ],
+    [
+      "BOE-A-2002-20823",
+      "title1",
+      "articulo-primero",
+      "Artículo primero."
     ]
   ],
   "ficheros": [
@@ -61955,6 +62009,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title3",
       "art-21",
       "Artículo 21. Responsabilidad de los árbitros y de las i"
+    ],
+    [
+      "BOE-A-2002-24906",
+      "title3",
+      "art-37",
+      "Artículo 37. Deberes esenciales de los procuradores."
     ]
   ],
   "financieramente": [
@@ -62805,6 +62865,18 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title3",
       "art-14",
       "Artículo 14. Visado de trabajos profesionales."
+    ],
+    [
+      "BOE-A-2002-23340",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2002-23340",
+      "title3",
+      "art-10",
+      "Artículo 10. Entidades de certificación."
     ]
   ],
   "fiscalizacion": [
@@ -64281,6 +64353,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title7",
       "art-96",
       "Artículo 96. Fondos de Compensación Interterritorial."
+    ],
+    [
+      "BOE-A-2002-25411",
+      "title7",
+      "art-80",
+      "Artículo 80. Fondos de Compensación Interterritorial."
     ]
   ],
   "financie": [
@@ -65071,6 +65149,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title4",
       "art-15",
       "Artículo 15. Presentación y tramitación de las quejas y"
+    ],
+    [
+      "BOE-A-2002-24906",
+      "title5",
+      "art-87",
+      "Artículo 87. Elecciones."
     ]
   ],
   "fiscalizador": [
@@ -66509,6 +66593,18 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title3",
       "art-31",
       "Artículo 31. Planes de ordenación de los recursos fores"
+    ],
+    [
+      "BOE-A-2002-21671",
+      "title3",
+      "art-4",
+      "Artículo 4. Funciones."
+    ],
+    [
+      "BOE-A-2002-9969",
+      "title2",
+      "art-42",
+      "Artículo 42. Otros tributos locales."
     ]
   ],
   "fiscalia": [
@@ -68067,6 +68163,18 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title3",
       "art-38",
       "Artículo 38. Exacción por la Comunidad Foral de Navarra"
+    ],
+    [
+      "BOE-A-2002-24906",
+      "title3",
+      "art-47",
+      "Artículo 47. Cuantía."
+    ],
+    [
+      "BOE-A-2002-9969",
+      "title2",
+      "art-31",
+      "Artículo 31. Exacción del Impuesto."
     ]
   ],
   "firman": [
@@ -68407,6 +68515,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title3",
       "art-50",
       "Artículo 50. Modificación de la Ley 30/1984, de 2 de ag"
+    ],
+    [
+      "BOE-A-2002-9969",
+      "title4",
+      "art-65",
+      "Artículo 65. Composición."
     ]
   ],
   "financiarlas": [
@@ -73553,6 +73667,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title5",
       "art-49",
       "Artículo 49. Importe de los avales del Estado."
+    ],
+    [
+      "BOE-A-2002-25411",
+      "title5",
+      "art-49",
+      "Artículo 49. Importe de los avales del Estado."
     ]
   ],
   "figurando": [
@@ -73819,6 +73939,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title1",
       "art-9",
       "Artículo 9. Características y descripción del pasaporte"
+    ],
+    [
+      "BOE-A-2002-13981",
+      "title9",
+      "art-52",
+      "Artículo 52. Forma y contenido del Registro de Marcas."
     ]
   ],
   "fidelizacion": [
@@ -79505,6 +79631,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title4",
       "articulo-decimotercero-fomento-de-energias-renovables",
       "Artículo decimotercero. Fomento de energías renovables."
+    ],
+    [
+      "BOE-A-2002-18533",
+      "title3",
+      "art-13",
+      "Artículo 13. Gestión."
     ]
   ],
   "finca": [
@@ -82099,6 +82231,24 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title3",
       "art-46",
       "Artículo 46. Obligaciones de información."
+    ],
+    [
+      "BOE-A-2002-9969",
+      "title2",
+      "art-9",
+      "Artículo 9. Retenciones e ingresos a cuenta por rendimi"
+    ],
+    [
+      "BOE-A-2002-9969",
+      "title2",
+      "art-43",
+      "Artículo 43. Residencia habitual y domicilio fiscal."
+    ],
+    [
+      "BOE-A-2002-9969",
+      "title2",
+      "art-46",
+      "Artículo 46. Obligaciones de información."
     ]
   ],
   "firmadas": [
@@ -83213,6 +83363,18 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title5",
       "art-87",
       "Artículo 87. Modificación del texto refundido de la Ley"
+    ],
+    [
+      "BOE-A-2002-20823",
+      "title1",
+      "articulo-primero",
+      "Artículo primero."
+    ],
+    [
+      "BOE-A-2002-10183",
+      "title1",
+      "art-6",
+      "Artículo 6. Instrucción y adiestramiento."
     ]
   ],
   "finalizada": [
@@ -85731,6 +85893,18 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title3",
       "art-29",
       "Artículo 29. Retribuciones de los miembros de las Carre"
+    ],
+    [
+      "BOE-A-2002-25411",
+      "title3",
+      "art-29",
+      "Artículo 29. Retribuciones de los miembros de las Carre"
+    ],
+    [
+      "BOE-A-2002-24906",
+      "title5",
+      "art-111",
+      "Artículo 111. Facultades del Consejo General."
     ]
   ],
   "finalizare": [
@@ -86047,6 +86221,24 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title1",
       "articulo-segundo-modificacion-del-texto-refundido-de-la-ley-",
       "Artículo segundo. Modificación del texto refundido de l"
+    ],
+    [
+      "BOE-A-2003-1211",
+      "title3",
+      "art-12",
+      "Artículo 12. Obligaciones."
+    ],
+    [
+      "BOE-A-2003-1211",
+      "title6",
+      "art-30",
+      "Artículo 30. Tipificación de infracciones."
+    ],
+    [
+      "BOE-A-2002-22542",
+      "title4",
+      "art-26",
+      "Artículo 26. Convocatoria y celebración de las eleccion"
     ]
   ],
   "ficticios": [
@@ -86943,6 +87135,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title4",
       "art-72",
       "Artículo 72. Control de legalidad."
+    ],
+    [
+      "BOE-A-2002-22542",
+      "title4",
+      "art-15",
+      "Artículo 15. Funciones."
     ]
   ],
   "finalizaran": [
@@ -87833,6 +88031,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title6",
       "art-31",
       "Artículo 31. Composición de la Comisión de Protección d"
+    ],
+    [
+      "BOE-A-2002-10228",
+      "title1",
+      "art-3",
+      "Artículo 3. Requisitos generales exigibles a los fabric"
     ]
   ],
   "fisicoquimicas": [
@@ -88411,6 +88615,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title1",
       "art-12",
       "Artículo 12. De la Seguridad Social."
+    ],
+    [
+      "BOE-A-2002-25411",
+      "title1",
+      "art-12",
+      "Artículo 12. De la Seguridad Social."
     ]
   ],
   "finalizando": [
@@ -88703,6 +88913,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title2",
       "art-7",
       "Artículo 7. Licencia de estación de barco (LEB)."
+    ],
+    [
+      "BOE-A-2003-1211",
+      "title4",
+      "art-20",
+      "Artículo 20. Junta de Gobierno."
     ]
   ],
   "filas": [
@@ -90029,6 +90245,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title2",
       "art-10",
       "Artículo 10. Prohibiciones generales en relación con el"
+    ],
+    [
+      "BOE-A-2002-13981",
+      "title2",
+      "art-2",
+      "Artículo 2. Representación de la marca."
     ]
   ],
   "fiscalizadores": [
@@ -90319,6 +90541,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title2",
       "art-5",
       "Artículo 5. Compromisos adicionales."
+    ],
+    [
+      "BOE-A-2002-13758",
+      "title2",
+      "art-12-bis",
+      "Artículo 12 bis. Obligaciones de información sobre segu"
     ]
   ],
   "fisiologicas": [
@@ -90961,6 +91189,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title6",
       "art-51",
       "Artículo 51. Descripción común y uso de las condecoraci"
+    ],
+    [
+      "BOE-A-2002-15090",
+      "title7",
+      "art-14",
+      "Artículo 14. Descripción de las condecoraciones corresp"
     ]
   ],
   "finalistas": [
@@ -91158,6 +91392,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
     ],
     [
       "BOE-A-2003-23935",
+      "title1",
+      "art-12",
+      "Artículo 12. De la Seguridad Social."
+    ],
+    [
+      "BOE-A-2002-25411",
       "title1",
       "art-12",
       "Artículo 12. De la Seguridad Social."
@@ -91937,6 +92177,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title1",
       "art-4",
       "Artículo 4. Actuaciones objeto de subvención."
+    ],
+    [
+      "BOE-A-2002-23340",
+      "title5",
+      "art-13",
+      "Artículo 13. Comisión Nacional de Producción Integrada."
     ]
   ],
   "financiaria": [
@@ -94511,6 +94757,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title7",
       "art-29",
       "Artículo 29. Condecoraciones."
+    ],
+    [
+      "BOE-A-2002-15090",
+      "title7",
+      "art-14",
+      "Artículo 14. Descripción de las condecoraciones corresp"
     ]
   ],
   "fino": [
@@ -95023,6 +95275,24 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title5",
       "art-72",
       "Artículo 72. Competencias y obligaciones de sus miembro"
+    ],
+    [
+      "BOE-A-2002-24906",
+      "title5",
+      "art-111",
+      "Artículo 111. Facultades del Consejo General."
+    ],
+    [
+      "BOE-A-2002-19488",
+      "title3",
+      "art-23",
+      "Artículo 23. Del Tesorero."
+    ],
+    [
+      "BOE-A-2002-19803",
+      "title1",
+      "art-10",
+      "Artículo 10. Expedición de títulos."
     ]
   ],
   "figuradas": [
@@ -96253,6 +96523,36 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title1",
       "art-9",
       "Artículo 9. Medidas para promover la formación y educac"
+    ],
+    [
+      "BOE-A-2002-19488",
+      "title2",
+      "art-1",
+      "Artículo 1. De la Fisioterapia."
+    ],
+    [
+      "BOE-A-2002-19488",
+      "title2",
+      "art-2",
+      "Artículo 2. De los fisioterapeutas."
+    ],
+    [
+      "BOE-A-2002-19488",
+      "title2",
+      "art-3",
+      "Artículo 3. Composición de la organización colegial de "
+    ],
+    [
+      "BOE-A-2002-19488",
+      "title3",
+      "art-8",
+      "Artículo 8. Competencia y funciones."
+    ],
+    [
+      "BOE-A-2002-19488",
+      "title3",
+      "art-14",
+      "Artículo 14. Competencias."
     ]
   ],
   "firmarlas": [
@@ -96971,6 +97271,54 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title6",
       "art-77",
       "Artículo 77. La receta médica y la prescripción hospita"
+    ],
+    [
+      "BOE-A-2002-19488",
+      "title1",
+      "articulo-unico-aprobacion-de-los-estatutos",
+      "Artículo único. Aprobación de los Estatutos."
+    ],
+    [
+      "BOE-A-2002-19488",
+      "title2",
+      "art-2",
+      "Artículo 2. De los fisioterapeutas."
+    ],
+    [
+      "BOE-A-2002-19488",
+      "title2",
+      "art-3",
+      "Artículo 3. Composición de la organización colegial de "
+    ],
+    [
+      "BOE-A-2002-19488",
+      "title3",
+      "art-6",
+      "Artículo 6. Naturaleza."
+    ],
+    [
+      "BOE-A-2002-19488",
+      "title3",
+      "art-7",
+      "Artículo 7. Fines."
+    ],
+    [
+      "BOE-A-2002-19488",
+      "title3",
+      "art-8",
+      "Artículo 8. Competencia y funciones."
+    ],
+    [
+      "BOE-A-2002-19488",
+      "title3",
+      "art-9",
+      "Artículo 9. Composición del Consejo General."
+    ],
+    [
+      "BOE-A-2002-19488",
+      "title3",
+      "art-34",
+      "Artículo 34. Condiciones de elegibilidad y derecho al v"
     ]
   ],
   "filantropicas": [
@@ -98213,6 +98561,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title4",
       "art-16",
       "Artículo 16. Condecoración de la Cruz de Guerra."
+    ],
+    [
+      "BOE-A-2002-15090",
+      "title7",
+      "art-14",
+      "Artículo 14. Descripción de las condecoraciones corresp"
     ]
   ],
   "fisuras": [
@@ -98547,6 +98901,58 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ]
+  ],
+  "fisioterapeuta": [
+    [
+      "BOE-A-2002-19488",
+      "title2",
+      "art-1",
+      "Artículo 1. De la Fisioterapia."
+    ],
+    [
+      "BOE-A-2002-19488",
+      "title2",
+      "art-2",
+      "Artículo 2. De los fisioterapeutas."
+    ]
+  ],
+  "fisioterapico": [
+    [
+      "BOE-A-2002-19488",
+      "title2",
+      "art-1",
+      "Artículo 1. De la Fisioterapia."
+    ],
+    [
+      "BOE-A-2002-19488",
+      "title3",
+      "art-8",
+      "Artículo 8. Competencia y funciones."
+    ]
+  ],
+  "fisioterapeutico": [
+    [
+      "BOE-A-2002-19488",
+      "title2",
+      "art-1",
+      "Artículo 1. De la Fisioterapia."
+    ]
+  ],
+  "fisioterapeuticas": [
+    [
+      "BOE-A-2002-19488",
+      "title3",
+      "art-8",
+      "Artículo 8. Competencia y funciones."
+    ]
+  ],
+  "figurativa": [
+    [
+      "BOE-A-2002-13981",
+      "title2",
+      "art-2",
+      "Artículo 2. Representación de la marca."
     ]
   ]
 };

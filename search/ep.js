@@ -2981,6 +2981,12 @@ window.BOE_SEARCH_SHARDS["ep"] = {
       "title1",
       "art-7",
       "Artículo 7. Medidas provisionales."
+    ],
+    [
+      "BOE-A-2002-10337",
+      "title2",
+      "art-11",
+      "Artículo 11. Autorizaciones excepcionales para la modif"
     ]
   ],
   "epidemiologicas": [

@@ -38,5 +38,13 @@ window.BOE_SEARCH_SHARDS["gc"] = {
       "art-1-2",
       "Artículo 1. Vehículos subvencionables."
     ]
+  ],
+  "gcdsi": [
+    [
+      "BOE-A-2002-25411",
+      "title7",
+      "art-78",
+      "Artículo 78. Aplicación del Fondo de Garantía del siste"
+    ]
   ]
 };

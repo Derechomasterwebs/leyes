@@ -19507,6 +19507,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title4",
       "art-18",
       "Artículo 18. Servicio de Prevención."
+    ],
+    [
+      "BOE-A-2002-20823",
+      "title1",
+      "articulo-primero",
+      "Artículo primero."
+    ],
+    [
+      "BOE-A-2002-20823",
+      "title1",
+      "articulo-segundo",
+      "Artículo segundo."
     ]
   ],
   "autonomo": [
@@ -21505,6 +21517,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title4",
       "art-19",
       "Artículo 19. Autoorganización."
+    ],
+    [
+      "BOE-A-2003-1211",
+      "title4",
+      "art-13",
+      "Artículo 13. Funciones del Colegio."
+    ],
+    [
+      "BOE-A-2003-1211",
+      "title4",
+      "art-17",
+      "Artículo 17. De la autoorganización."
     ]
   ],
   "autoempleo": [
@@ -27119,6 +27143,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title3",
       "art-5",
       "Artículo 5. Solicitud de autorización."
+    ],
+    [
+      "BOE-A-2003-1211",
+      "title3",
+      "art-8",
+      "Artículo 8. Procedimiento de incorporación."
+    ],
+    [
+      "BOE-A-2003-1211",
+      "title4",
+      "art-14",
+      "Artículo 14. De la ordenación del ejercicio y la activi"
     ]
   ],
   "autos": [
@@ -33943,6 +33979,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title2",
       "art-7",
       "Artículo 7. Entorno profesional."
+    ],
+    [
+      "BOE-A-2002-19488",
+      "title3",
+      "art-8",
+      "Artículo 8. Competencia y funciones."
     ]
   ],
   "audiovisuales": [
@@ -36623,6 +36665,24 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title3",
       "art-8",
       "Artículo 8. Domicilio fiscal y residencia habitual."
+    ],
+    [
+      "BOE-A-2002-24906",
+      "title3",
+      "art-52",
+      "Artículo 52. Ausencias."
+    ],
+    [
+      "BOE-A-2002-19488",
+      "title3",
+      "art-16",
+      "Artículo 16. Reuniones."
+    ],
+    [
+      "BOE-A-2002-9969",
+      "title2",
+      "art-43",
+      "Artículo 43. Residencia habitual y domicilio fiscal."
     ]
   ],
   "ausentarse": [
@@ -36901,6 +36961,24 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title2",
       "art-8",
       "Artículo 8. Faltas graves."
+    ],
+    [
+      "BOE-A-2002-24906",
+      "title3",
+      "art-52",
+      "Artículo 52. Ausencias."
+    ],
+    [
+      "BOE-A-2002-24906",
+      "title3",
+      "art-53",
+      "Artículo 53. Prórroga de la autorización."
+    ],
+    [
+      "BOE-A-2002-20823",
+      "title1",
+      "articulo-primero",
+      "Artículo primero."
     ]
   ],
   "automatizados": [
@@ -40881,6 +40959,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title10",
       "art-45",
       "Artículo 45. Presupuesto."
+    ],
+    [
+      "BOE-A-2002-25419",
+      "title1",
+      "art-4",
+      "Artículo 4. Determinación de los costes previstos para "
     ]
   ],
   "autoricen": [
@@ -43175,6 +43259,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title2",
       "art-7",
       "Artículo 7. Prohibición de fumar."
+    ],
+    [
+      "BOE-A-2002-10337",
+      "title2",
+      "art-18",
+      "Artículo 18. Utilización de vehículos particulares y ot"
     ]
   ],
   "autentico": [
@@ -43369,6 +43459,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title2",
       "art-6",
       "Artículo 6. Certificación y declaración informativa de "
+    ],
+    [
+      "BOE-A-2003-1211",
+      "title4",
+      "art-21",
+      "Artículo 21. Órganos unipersonales."
     ]
   ],
   "autentican": [
@@ -45531,6 +45627,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "articulo-segundo-modificaciones-de-la-ley-organica-del-poder",
       "Artículo segundo. Modificaciones de la Ley Orgánica del"
+    ],
+    [
+      "BOE-A-2003-1211",
+      "title6",
+      "art-33",
+      "Artículo 33. Competencia y procedimiento."
+    ],
+    [
+      "BOE-A-2002-20823",
+      "title1",
+      "articulo-primero",
+      "Artículo primero."
     ]
   ],
   "autorizante": [
@@ -46097,6 +46205,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title3",
       "art-11",
       "Artículo 11. Deberes."
+    ],
+    [
+      "BOE-A-2002-15542",
+      "title2",
+      "art-5",
+      "Artículo 5. Comprobación y resolución."
+    ],
+    [
+      "BOE-A-2002-15542",
+      "title3",
+      "art-9",
+      "Artículo 9. Comprobación y resolución."
     ]
   ],
   "auditados": [
@@ -49919,6 +50039,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title2",
       "art-5",
       "Artículo 5. Información que debe remitirse a la Adminis"
+    ],
+    [
+      "BOE-A-2002-24045",
+      "title2",
+      "art-17",
+      "Artículo 17. Secretario técnico."
+    ],
+    [
+      "BOE-A-2002-15090",
+      "title4",
+      "art-6",
+      "Artículo 6. Tramitación de las solicitudes."
     ]
   ],
   "auditores": [
@@ -52547,6 +52679,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "art-3",
       "Artículo 3. Pleno."
+    ],
+    [
+      "BOE-A-2002-10337",
+      "title2",
+      "art-18",
+      "Artículo 18. Utilización de vehículos particulares y ot"
     ]
   ],
   "autoconsumo": [
@@ -53559,6 +53697,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-34-1998-de-7-de-octubr",
       "Artículo único. Modificación de la Ley 34/1998, de 7 de"
+    ],
+    [
+      "BOE-A-2002-25419",
+      "title1",
+      "art-3",
+      "Artículo 3. Determinación de la demanda prevista."
     ]
   ],
   "automovil": [
@@ -53813,6 +53957,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "art-3",
       "Artículo 3. Pleno."
+    ],
+    [
+      "BOE-A-2002-15766",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "audio": [
@@ -53983,6 +54133,24 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title6",
       "art-182-bis",
       "Artículo 182 bis. Junta exclusivamente telemática."
+    ],
+    [
+      "BOE-A-2002-24045",
+      "title2",
+      "art-24",
+      "Artículo 24. Actividades específicas de la ONE."
+    ],
+    [
+      "BOE-A-2002-13981",
+      "title2",
+      "art-2",
+      "Artículo 2. Representación de la marca."
+    ],
+    [
+      "BOE-A-2002-13981",
+      "title7",
+      "art-39",
+      "Artículo 39. Nombres comerciales."
     ]
   ],
   "autoliquidaciones": [
@@ -54813,6 +54981,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "art-5",
       "Artículo 5. Recaudación en período voluntario y en vía "
+    ],
+    [
+      "BOE-A-2002-9969",
+      "title2",
+      "art-20-bis",
+      "Artículo 20 bis. Impuesto Complementario."
     ]
   ],
   "autoturismos": [
@@ -55291,6 +55465,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-6-2001-de-21-",
       "Artículo único. Modificación de la Ley Orgánica 6/2001,"
+    ],
+    [
+      "BOE-A-2002-13758",
+      "title2",
+      "art-12-bis",
+      "Artículo 12 bis. Obligaciones de información sobre segu"
     ]
   ],
   "autorizarla": [
@@ -58667,6 +58847,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "art-5",
       "Artículo 5. Modificación de la Ley 29/1987, de 18 de di"
+    ],
+    [
+      "BOE-A-2002-24906",
+      "title5",
+      "art-87",
+      "Artículo 87. Elecciones."
     ]
   ],
   "autorizare": [
@@ -58811,6 +58997,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "art-3",
       "Artículo 3. Control jurisdiccional."
+    ],
+    [
+      "BOE-A-2002-19488",
+      "title3",
+      "art-22",
+      "Artículo 22. Del Vicesecretario general."
+    ],
+    [
+      "BOE-A-2002-19488",
+      "title3",
+      "art-24",
+      "Artículo 24. Del Vicetesorero."
     ]
   ],
   "autoadministre": [
@@ -59803,6 +60001,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title2",
       "art-20",
       "Artículo 20. Derechos."
+    ],
+    [
+      "BOE-A-2002-25411",
+      "title2",
+      "art-14",
+      "Artículo 14. Autorización de los costes de personal de "
     ]
   ],
   "auditada": [
@@ -62637,6 +62841,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title8",
       "art-97",
       "Artículo 97. Bases y tipos de cotización a la Seguridad"
+    ],
+    [
+      "BOE-A-2002-25411",
+      "title8",
+      "art-81",
+      "Artículo 81. Bases y tipos de cotización a la Seguridad"
+    ],
+    [
+      "BOE-A-2002-23037",
+      "title3",
+      "art-14",
+      "Artículo 14. Compatibilidad e incompatibilidad."
     ]
   ],
   "auna": [
@@ -63165,6 +63381,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "art-3",
       "Artículo 3. Medidas socioeconómicas y condiciones de es"
+    ],
+    [
+      "BOE-A-2002-23037",
+      "title3",
+      "art-14",
+      "Artículo 14. Compatibilidad e incompatibilidad."
     ]
   ],
   "automaticidad": [
@@ -63484,6 +63706,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
     ],
     [
       "BOE-A-2003-23935",
+      "title6",
+      "art-63",
+      "Artículo 63. Cuantificación de la tasa por reserva del "
+    ],
+    [
+      "BOE-A-2002-25411",
       "title6",
       "art-63",
       "Artículo 63. Cuantificación de la tasa por reserva del "
@@ -64937,6 +65165,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title5",
       "art-91",
       "Artículo 91. Modificación de la Ley 54/1997, de 27 de n"
+    ],
+    [
+      "BOE-A-2002-25419",
+      "title1",
+      "art-3",
+      "Artículo 3. Determinación de la demanda prevista."
     ]
   ],
   "autorizandose": [
@@ -66905,6 +67139,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title2",
       "art-7",
       "Artículo 7. Comunicación de modificaciones por las Admi"
+    ],
+    [
+      "BOE-A-2002-20823",
+      "title1",
+      "articulo-primero",
+      "Artículo primero."
     ]
   ],
   "autocontratacion": [
@@ -67211,6 +67451,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title2",
       "art-8",
       "Artículo 8. Calificación de las películas y obras audio"
+    ],
+    [
+      "BOE-A-2002-13758",
+      "title5",
+      "art-32",
+      "Artículo 32. Solución extrajudicial de conflictos."
+    ],
+    [
+      "BOE-A-2002-13758",
+      "title7",
+      "art-40",
+      "Artículo 40. Graduación de la cuantía de las sanciones."
     ]
   ],
   "autoctonos": [
@@ -68131,6 +68383,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title7",
       "art-90",
       "Artículo 90. Información a suministrar por las corporac"
+    ],
+    [
+      "BOE-A-2002-25411",
+      "title7",
+      "art-74",
+      "Artículo 74. Información a suministrar por las Corporac"
     ]
   ],
   "autoliquidado": [
@@ -68373,6 +68631,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title8",
       "art-97",
       "Artículo 97. Bases y tipos de cotización a la Seguridad"
+    ],
+    [
+      "BOE-A-2002-25411",
+      "title8",
+      "art-81",
+      "Artículo 81. Bases y tipos de cotización a la Seguridad"
+    ],
+    [
+      "BOE-A-2002-10573",
+      "title2",
+      "art-11",
+      "Artículo 11. Fianza."
     ]
   ],
   "autoliquidando": [
@@ -70513,6 +70783,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title3",
       "articulo-cincuenta-y-ocho",
       "Artículo cincuenta y ocho"
+    ],
+    [
+      "BOE-A-2002-24045",
+      "title2",
+      "art-12",
+      "Artículo 12. Contratación y control de calidad artístic"
     ]
   ],
   "autodeterminacion": [
@@ -71227,6 +71503,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title3",
       "art-32",
       "Artículo 32. Entrada en funcionamiento de la oficina «a"
+    ],
+    [
+      "BOE-A-2002-20823",
+      "title1",
+      "articulo-primero",
+      "Artículo primero."
     ]
   ],
   "autopsias": [
@@ -74215,6 +74497,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title3",
       "art-21",
       "Artículo 21. Requisitos de los centros de enseñanzas ar"
+    ],
+    [
+      "BOE-A-2002-24045",
+      "title2",
+      "art-2",
+      "Artículo 2. Sede."
+    ],
+    [
+      "BOE-A-2002-24045",
+      "title2",
+      "art-16",
+      "Artículo 16. Director técnico."
     ]
   ],
   "aumentarian": [

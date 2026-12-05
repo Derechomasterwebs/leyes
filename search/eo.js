@@ -235,6 +235,12 @@ window.BOE_SEARCH_SHARDS["eo"] = {
       "title1",
       "art-3",
       "Artículo 3. Régimen jurídico de protección."
+    ],
+    [
+      "BOE-A-2002-12994",
+      "title1",
+      "art-4",
+      "Artículo 4. Régimen jurídico de protección."
     ]
   ],
   "eolicas": [

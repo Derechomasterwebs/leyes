@@ -10421,6 +10421,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title1",
       "art-4",
       "Artículo 4. Funcionamiento."
+    ],
+    [
+      "BOE-A-2002-18099",
+      "title1",
+      "art-14",
+      "Artículo 14. Especificaciones particulares y Proyectos "
     ]
   ],
   "basara": [
@@ -20109,6 +20115,18 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title2",
       "art-4",
       "Artículo 4. Funciones."
+    ],
+    [
+      "BOE-A-2002-22542",
+      "title3",
+      "art-5",
+      "Artículo 5. Funciones."
+    ],
+    [
+      "BOE-A-2002-10337",
+      "title5",
+      "art-33",
+      "Artículo 33. Asistencias por la colaboración en activid"
     ]
   ],
   "bay": [
@@ -23135,6 +23153,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title6",
       "art-56",
       "Artículo 56. Pasadores de las Cruces del Mérito Militar"
+    ],
+    [
+      "BOE-A-2002-15090",
+      "title7",
+      "art-15",
+      "Artículo 15. Pasadores de las condecoraciones."
     ]
   ],
   "barcelona": [
@@ -24429,6 +24453,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title6",
       "art-63",
       "Artículo 63. Cuantificación de la tasa por reserva del "
+    ],
+    [
+      "BOE-A-2002-25411",
+      "title6",
+      "art-63",
+      "Artículo 63. Cuantificación de la tasa por reserva del "
     ]
   ],
   "basa": [
@@ -25163,6 +25193,36 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title1",
       "art-3",
       "Artículo 3. Determinación de las propiedades peligrosas"
+    ],
+    [
+      "BOE-A-2002-13981",
+      "title3",
+      "art-17",
+      "Artículo 17. Presentación y contenido del escrito de op"
+    ],
+    [
+      "BOE-A-2002-13981",
+      "title3",
+      "art-18",
+      "Artículo 18. Presentación de pruebas y documentos."
+    ],
+    [
+      "BOE-A-2002-13981",
+      "title8",
+      "art-41",
+      "Artículo 41. Solicitud de transformación de un registro"
+    ],
+    [
+      "BOE-A-2002-13981",
+      "title10",
+      "art-58",
+      "Artículo 58. Contenido de la solicitud de nulidad o cad"
+    ],
+    [
+      "BOE-A-2002-13981",
+      "title10",
+      "art-60",
+      "Artículo 60. Fundamentación de la solicitud de nulidad "
     ]
   ],
   "bastaran": [
@@ -26621,6 +26681,18 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title4",
       "art-20",
       "Artículo 20. Funcionamiento."
+    ],
+    [
+      "BOE-A-2002-15542",
+      "title2",
+      "art-4",
+      "Artículo 4. Solicitud de autorización."
+    ],
+    [
+      "BOE-A-2002-15542",
+      "title3",
+      "art-8",
+      "Artículo 8. Solicitud de autorización."
     ]
   ],
   "bancarias": [
@@ -27445,6 +27517,18 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title1",
       "articulo-quinto",
       "Artículo quinto."
+    ],
+    [
+      "BOE-A-2003-1211",
+      "title4",
+      "art-21",
+      "Artículo 21. Órganos unipersonales."
+    ],
+    [
+      "BOE-A-2002-24906",
+      "title5",
+      "art-111",
+      "Artículo 111. Facultades del Consejo General."
     ]
   ],
   "bancario": [
@@ -28245,6 +28329,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title1",
       "articulo-quinto",
       "Artículo quinto."
+    ],
+    [
+      "BOE-A-2002-9969",
+      "title2",
+      "art-45",
+      "Artículo 45. Colaboración de las entidades financieras "
     ]
   ],
   "basaran": [
@@ -28841,6 +28931,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title4",
       "art-12",
       "Artículo 12. Denegación."
+    ],
+    [
+      "BOE-A-2002-15766",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "bastantes": [
@@ -29885,6 +29981,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title2",
       "art-13",
       "Artículo 13. Aprobación de los proyectos. Expropiación."
+    ],
+    [
+      "BOE-A-2002-25411",
+      "title7",
+      "art-78",
+      "Artículo 78. Aplicación del Fondo de Garantía del siste"
     ]
   ],
   "basen": [
@@ -30981,6 +31083,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title1",
       "articulo-primero",
       "Artículo primero."
+    ],
+    [
+      "BOE-A-2002-25411",
+      "title6",
+      "art-63",
+      "Artículo 63. Cuantificación de la tasa por reserva del "
     ]
   ],
   "banda": [
@@ -35767,6 +35875,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title1",
       "art-3",
       "Artículo 3. Modificación del Real Decreto 772/1999, de "
+    ],
+    [
+      "BOE-A-2002-17522",
+      "title1",
+      "art-5",
+      "Artículo 5. Comandancias Generales de Baleares, Ceuta y"
     ]
   ],
   "bandos": [
@@ -36409,6 +36523,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title4",
       "art-57",
       "Artículo 57. Índice de imputación."
+    ],
+    [
+      "BOE-A-2002-9969",
+      "title3",
+      "art-57",
+      "Artículo 57. Indices de imputación."
     ]
   ],
   "baile": [
@@ -36951,6 +37071,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2002-19488",
+      "title2",
+      "art-2",
+      "Artículo 2. De los fisioterapeutas."
     ]
   ],
   "barracas": [
@@ -39787,6 +39913,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2002-21181",
+      "title1",
+      "art-4",
+      "Artículo 4. Obligaciones de los titulados españoles."
     ]
   ],
   "baremada": [
@@ -40903,6 +41035,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title5",
       "art-111",
       "Artículo 111. Declaración de interés general de determi"
+    ],
+    [
+      "BOE-A-2002-17522",
+      "title1",
+      "art-4",
+      "Artículo 4. Representación institucional territorial."
     ]
   ],
   "ballesteros": [
@@ -41257,6 +41395,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title5",
       "art-28",
       "Artículo 28. Derechos, honores y distinciones."
+    ],
+    [
+      "BOE-A-2002-19803",
+      "title1",
+      "art-11",
+      "Artículo 11. Descripción de insignias."
     ]
   ],
   "balancin": [
@@ -44315,6 +44459,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title5",
       "art-31",
       "Artículo 31. Insignias de las Medallas del Ejército, Na"
+    ],
+    [
+      "BOE-A-2002-19803",
+      "title1",
+      "art-11",
+      "Artículo 11. Descripción de insignias."
     ]
   ],
   "banderines": [
@@ -44636,6 +44786,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
     ],
     [
       "BOE-A-2003-23935",
+      "title1",
+      "art-6",
+      "Artículo 6. De los presupuestos de los entes referidos "
+    ],
+    [
+      "BOE-A-2002-25411",
       "title1",
       "art-6",
       "Artículo 6. De los presupuestos de los entes referidos "
@@ -45969,6 +46125,14 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title6",
       "art-16",
       "Artículo 16. Etiquetado."
+    ]
+  ],
+  "basto": [
+    [
+      "BOE-A-2002-19803",
+      "title1",
+      "art-11",
+      "Artículo 11. Descripción de insignias."
     ]
   ]
 };

@@ -9039,6 +9039,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title4",
       "art-44",
       "Artículo 44. Prevención de los incendios forestales."
+    ],
+    [
+      "BOE-A-2002-24154",
+      "title1",
+      "art-2",
+      "Artículo 2. Funciones."
     ]
   ],
   "modificara": [
@@ -9761,6 +9767,18 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title3",
       "art-44",
       "Artículo 44. Modificación de las condiciones de la come"
+    ],
+    [
+      "BOE-A-2002-25419",
+      "title1",
+      "art-4",
+      "Artículo 4. Determinación de los costes previstos para "
+    ],
+    [
+      "BOE-A-2002-23037",
+      "title3",
+      "art-12",
+      "Artículo 12. Cuantía de la pensión de jubilación parcia"
     ]
   ],
   "motor": [
@@ -33873,6 +33891,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title8",
       "art-56",
       "Artículo 56. Competencia y procedimiento."
+    ],
+    [
+      "BOE-A-2003-1211",
+      "title6",
+      "art-33",
+      "Artículo 33. Competencia y procedimiento."
     ]
   ],
   "moderar": [
@@ -34355,6 +34379,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "art-3",
       "Artículo 3. Funciones del Presidente del Patronato."
+    ],
+    [
+      "BOE-A-2002-24154",
+      "title1",
+      "art-5",
+      "Artículo 5. Presidente."
     ]
   ],
   "motivar": [
@@ -34975,6 +35005,18 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title3",
       "art-10",
       "Artículo 10. Carga de la prueba."
+    ],
+    [
+      "BOE-A-2002-20823",
+      "title1",
+      "articulo-primero",
+      "Artículo primero."
+    ],
+    [
+      "BOE-A-2002-20823",
+      "title1",
+      "articulo-segundo",
+      "Artículo segundo."
     ]
   ],
   "modifican": [
@@ -37039,6 +37081,18 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-organica-10-1995-de-",
       "Artículo primero. Modificación de la Ley Orgánica 10/19"
+    ],
+    [
+      "BOE-A-2002-25419",
+      "title1",
+      "art-4",
+      "Artículo 4. Determinación de los costes previstos para "
+    ],
+    [
+      "BOE-A-2002-24244",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-general-de-la-seguri",
+      "Artículo primero. Modificación de la Ley General de la "
     ]
   ],
   "modificarse": [
@@ -40205,6 +40259,42 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title5",
       "art-58-bis",
       "Artículo 58 bis. Cuestión prejudicial."
+    ],
+    [
+      "BOE-A-2003-1211",
+      "title4",
+      "art-20",
+      "Artículo 20. Junta de Gobierno."
+    ],
+    [
+      "BOE-A-2002-24906",
+      "title5",
+      "art-91",
+      "Artículo 91. Cese en el cargo."
+    ],
+    [
+      "BOE-A-2002-24906",
+      "title5",
+      "art-104",
+      "Artículo 104. Voto de censura."
+    ],
+    [
+      "BOE-A-2002-19488",
+      "title3",
+      "art-27",
+      "Artículo 27. Duración y causas de cese de los cargos un"
+    ],
+    [
+      "BOE-A-2002-19488",
+      "title3",
+      "art-30",
+      "Artículo 30. Reprobación."
+    ],
+    [
+      "BOE-A-2002-19488",
+      "title3",
+      "art-31",
+      "Artículo 31. Censura."
     ]
   ],
   "mociones": [
@@ -40711,6 +40801,18 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title5",
       "art-23",
       "Artículo 23. Competencias."
+    ],
+    [
+      "BOE-A-2003-1211",
+      "title4",
+      "art-19",
+      "Artículo 19. Asamblea General de colegiados."
+    ],
+    [
+      "BOE-A-2002-19488",
+      "title3",
+      "art-30",
+      "Artículo 30. Reprobación."
     ]
   ],
   "monumental": [
@@ -43017,6 +43119,18 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title6",
       "art-58",
       "Artículo 58. Coeficiente de corrección monetaria."
+    ],
+    [
+      "BOE-A-2002-25411",
+      "title6",
+      "art-57",
+      "Artículo 57. Coeficientes de actualización del valor de"
+    ],
+    [
+      "BOE-A-2002-25411",
+      "title6",
+      "art-58",
+      "Artículo 58. Coeficiente de corrección monetaria."
     ]
   ],
   "moral": [
@@ -43907,6 +44021,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title6",
       "art-55",
       "Artículo 55. Cálculo de los daños y perjuicios e indemn"
+    ],
+    [
+      "BOE-A-2002-19488",
+      "title5",
+      "art-53",
+      "Artículo 53. Faltas graves."
     ]
   ],
   "movimiento": [
@@ -46467,6 +46587,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title5",
       "art-103",
       "Artículo 103. Modificación de la Ley 10/1975, de 10 de "
+    ],
+    [
+      "BOE-A-2002-11706",
+      "title1",
+      "art-2",
+      "Artículo 2. Servicios esenciales de la comunidad."
     ]
   ],
   "mobiliarios": [
@@ -47527,6 +47653,24 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "art-5",
       "Artículo 5. Requisitos de los centros."
+    ],
+    [
+      "BOE-A-2003-1211",
+      "title6",
+      "art-33",
+      "Artículo 33. Competencia y procedimiento."
+    ],
+    [
+      "BOE-A-2002-10337",
+      "title2",
+      "art-11",
+      "Artículo 11. Autorizaciones excepcionales para la modif"
+    ],
+    [
+      "BOE-A-2002-10337",
+      "title4",
+      "art-23",
+      "Artículo 23. Tipos de traslados e indemnización corresp"
     ]
   ],
   "motivara": [
@@ -47979,6 +48123,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title5",
       "art-53",
       "Artículo 53. Incompetencia territorial y jerárquica."
+    ],
+    [
+      "BOE-A-2002-15542",
+      "title3",
+      "art-7",
+      "Artículo 7. Ámbito de aplicación."
     ]
   ],
   "movilizarlo": [
@@ -50893,6 +51043,18 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "art-1",
       "Artículo 1. Cumplimiento alternativo de la obligación d"
+    ],
+    [
+      "BOE-A-2002-24906",
+      "title5",
+      "art-103",
+      "Artículo 103. Juntas Generales extraordinarias."
+    ],
+    [
+      "BOE-A-2002-20823",
+      "title1",
+      "articulo-primero",
+      "Artículo primero."
     ]
   ],
   "motivando": [
@@ -52589,6 +52751,18 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title6",
       "art-56",
       "Artículo 56. Pasadores de las Cruces del Mérito Militar"
+    ],
+    [
+      "BOE-A-2002-19803",
+      "title1",
+      "art-11",
+      "Artículo 11. Descripción de insignias."
+    ],
+    [
+      "BOE-A-2002-15090",
+      "title7",
+      "art-15",
+      "Artículo 15. Pasadores de las condecoraciones."
     ]
   ],
   "monumentos": [
@@ -54305,6 +54479,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "art-12",
       "Artículo 12. Responsabilidad por cotizaciones y otros r"
+    ],
+    [
+      "BOE-A-2002-9969",
+      "title2",
+      "art-25",
+      "Artículo 25. Normativa aplicable y exacción del Impuest"
     ]
   ],
   "motorizados": [
@@ -56199,6 +56379,18 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title2",
       "art-8",
       "Artículo 8. Prospectiva del título en el sector o secto"
+    ],
+    [
+      "BOE-A-2002-20823",
+      "title1",
+      "articulo-primero",
+      "Artículo primero."
+    ],
+    [
+      "BOE-A-2002-20823",
+      "title1",
+      "articulo-tercero",
+      "Artículo tercero."
     ]
   ],
   "monitores": [
@@ -57709,6 +57901,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title6",
       "art-63",
       "Artículo 63. Cuantificación de la tasa por reserva del "
+    ],
+    [
+      "BOE-A-2002-25411",
+      "title6",
+      "art-63",
+      "Artículo 63. Cuantificación de la tasa por reserva del "
     ]
   ],
   "motivaba": [
@@ -58157,6 +58355,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "art-3",
       "Artículo 3. Costes con destinos específicos."
+    ],
+    [
+      "BOE-A-2002-25419",
+      "title1",
+      "art-4",
+      "Artículo 4. Determinación de los costes previstos para "
     ]
   ],
   "modulo": [
@@ -60167,6 +60371,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title3",
       "art-38",
       "Artículo 38. Exacción por la Comunidad Foral de Navarra"
+    ],
+    [
+      "BOE-A-2002-9969",
+      "title2",
+      "art-31",
+      "Artículo 31. Exacción del Impuesto."
     ]
   ],
   "motu": [
@@ -60447,6 +60657,18 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title4",
       "art-41",
       "Artículo 41. Pensiones no revalorizables durante el año"
+    ],
+    [
+      "BOE-A-2002-25411",
+      "title4",
+      "art-41",
+      "Artículo 41. Pensiones no revalorizables durante el año"
+    ],
+    [
+      "BOE-A-2002-9969",
+      "title2",
+      "art-7",
+      "Artículo 7. Retenciones e ingresos a cuenta por rendimi"
     ]
   ],
   "modificandola": [
@@ -62329,6 +62551,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title2",
       "art-4",
       "Artículo 4. Moderación de los intereses moratorios."
+    ],
+    [
+      "BOE-A-2002-13758",
+      "title7",
+      "art-39-bis",
+      "Artículo 39 bis. Moderación de las sanciones."
     ]
   ],
   "modificaran": [
@@ -62511,6 +62739,18 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "art-11",
       "Artículo 11. Situaciones posteriores a la extensión."
+    ],
+    [
+      "BOE-A-2002-18099",
+      "title1",
+      "art-2",
+      "Artículo 2. Campo de aplicación."
+    ],
+    [
+      "BOE-A-2002-18533",
+      "title3",
+      "art-15",
+      "Artículo 15. Resoluciones condicionadas."
     ]
   ],
   "mostrasen": [
@@ -63065,6 +63305,30 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title8",
       "art-73",
       "Artículo 73. Caducidad por falta de renovación."
+    ],
+    [
+      "BOE-A-2002-13981",
+      "title5",
+      "art-33",
+      "Artículo 33. Inscripción de otros derechos."
+    ],
+    [
+      "BOE-A-2002-13981",
+      "title9",
+      "art-52",
+      "Artículo 52. Forma y contenido del Registro de Marcas."
+    ],
+    [
+      "BOE-A-2002-9969",
+      "title2",
+      "art-9",
+      "Artículo 9. Retenciones e ingresos a cuenta por rendimi"
+    ],
+    [
+      "BOE-A-2002-9969",
+      "title2",
+      "art-31",
+      "Artículo 31. Exacción del Impuesto."
     ]
   ],
   "molestia": [
@@ -63995,6 +64259,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "art-2",
       "Artículo 2. Datos disponibles para consulta."
+    ],
+    [
+      "BOE-A-2002-13758",
+      "title7",
+      "art-37",
+      "Artículo 37. Responsables."
     ]
   ],
   "monodosis": [
@@ -66433,6 +66703,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "articulo-tercero",
       "Artículo tercero."
+    ],
+    [
+      "BOE-A-2002-20823",
+      "title1",
+      "articulo-primero",
+      "Artículo primero."
     ]
   ],
   "morales": [
@@ -68145,6 +68421,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "art-12",
       "Artículo 12. Mantenimiento de la eficiencia energética "
+    ],
+    [
+      "BOE-A-2002-18099",
+      "title1",
+      "art-20",
+      "Artículo 20. Mantenimiento de las instalaciones."
     ]
   ],
   "motorizadas": [
@@ -68221,6 +68503,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title38",
       "art-787-ter",
       "Artículo 787 ter."
+    ],
+    [
+      "BOE-A-2002-20823",
+      "title1",
+      "articulo-primero",
+      "Artículo primero."
     ]
   ],
   "moduladas": [
@@ -68701,6 +68989,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title4",
       "art-40",
       "Artículo 40. Revalorización y modificación de los valor"
+    ],
+    [
+      "BOE-A-2002-25411",
+      "title4",
+      "art-40",
+      "Artículo 40. Revalorización y modificación de los valor"
     ]
   ],
   "monofonicos": [
@@ -68811,6 +69105,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title6",
       "art-63",
       "Artículo 63. Cuantificación de la tasa por reserva del "
+    ],
+    [
+      "BOE-A-2002-25411",
+      "title6",
+      "art-63",
+      "Artículo 63. Cuantificación de la tasa por reserva del "
     ]
   ],
   "monocanales": [
@@ -68918,6 +69218,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
     ],
     [
       "BOE-A-2003-23935",
+      "title6",
+      "art-63",
+      "Artículo 63. Cuantificación de la tasa por reserva del "
+    ],
+    [
+      "BOE-A-2002-25411",
       "title6",
       "art-63",
       "Artículo 63. Cuantificación de la tasa por reserva del "
@@ -72869,6 +73175,18 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title3",
       "art-40",
       "Artículo 40. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2002-13248",
+      "title1",
+      "art-2",
+      "Artículo 2. Enólogo."
+    ],
+    [
+      "BOE-A-2002-13248",
+      "title1",
+      "art-4",
+      "Artículo 4. Técnico especialista en vitivinicultura."
     ]
   ],
   "monetizarse": [
@@ -72969,6 +73287,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title5",
       "art-26",
       "Artículo 26. Celebración de las sesiones."
+    ],
+    [
+      "BOE-A-2003-1211",
+      "title4",
+      "art-19",
+      "Artículo 19. Asamblea General de colegiados."
     ]
   ],
   "moribundos": [
@@ -73905,6 +74229,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "articulo-primero-modificacion-del-reglamento-electrotecnico-",
       "Artículo primero. Modificación del Reglamento electroté"
+    ],
+    [
+      "BOE-A-2002-18099",
+      "title1",
+      "art-11",
+      "Artículo 11. Locales de características especiales."
     ]
   ],
   "monofasicos": [
@@ -74047,6 +74377,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title23",
       "art-556",
       "Artículo 556."
+    ],
+    [
+      "BOE-A-2002-19803",
+      "title1",
+      "art-11",
+      "Artículo 11. Descripción de insignias."
     ]
   ],
   "montaneras": [

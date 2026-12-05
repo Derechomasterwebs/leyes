@@ -2179,6 +2179,12 @@ window.BOE_SEARCH_SHARDS["on"] = {
       "title3",
       "art-38",
       "Artículo 38. Exacción por la Comunidad Foral de Navarra"
+    ],
+    [
+      "BOE-A-2002-9969",
+      "title2",
+      "art-31",
+      "Artículo 31. Exacción del Impuesto."
     ]
   ],
   "onzas": [
@@ -2495,6 +2501,18 @@ window.BOE_SEARCH_SHARDS["on"] = {
       "title3",
       "art-44",
       "Artículo 44. Graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2002-12994",
+      "title1",
+      "art-5",
+      "Artículo 5. Utilidad pública."
+    ],
+    [
+      "BOE-A-2002-9969",
+      "title2",
+      "art-31",
+      "Artículo 31. Exacción del Impuesto."
     ]
   ],
   "onomastica": [
@@ -2756,6 +2774,12 @@ window.BOE_SEARCH_SHARDS["on"] = {
     ],
     [
       "BOE-A-2003-23935",
+      "title6",
+      "art-63",
+      "Artículo 63. Cuantificación de la tasa por reserva del "
+    ],
+    [
+      "BOE-A-2002-25411",
       "title6",
       "art-63",
       "Artículo 63. Cuantificación de la tasa por reserva del "
@@ -3343,6 +3367,12 @@ window.BOE_SEARCH_SHARDS["on"] = {
       "title1",
       "art-10",
       "Artículo 10. Inspección técnica de las instalaciones."
+    ],
+    [
+      "BOE-A-2002-20196",
+      "title2",
+      "art-4",
+      "Artículo 4. Vocales."
     ]
   ],
   "ondeara": [
@@ -3967,6 +3997,12 @@ window.BOE_SEARCH_SHARDS["on"] = {
       "title1",
       "art-6",
       "Artículo 6. De los presupuestos de los entes referidos "
+    ],
+    [
+      "BOE-A-2002-25411",
+      "title1",
+      "art-6",
+      "Artículo 6. De los presupuestos de los entes referidos "
     ]
   ],
   "oncologico": [
@@ -4045,6 +4081,116 @@ window.BOE_SEARCH_SHARDS["on"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ]
+  ],
+  "one": [
+    [
+      "BOE-A-2002-24045",
+      "title2",
+      "art-1",
+      "Artículo 1. Naturaleza de la Orquesta Nacional de Españ"
+    ],
+    [
+      "BOE-A-2002-24045",
+      "title2",
+      "art-2",
+      "Artículo 2. Sede."
+    ],
+    [
+      "BOE-A-2002-24045",
+      "title2",
+      "art-3",
+      "Artículo 3. Funciones."
+    ],
+    [
+      "BOE-A-2002-24045",
+      "title2",
+      "art-4",
+      "Artículo 4. Personal de la ONE."
+    ],
+    [
+      "BOE-A-2002-24045",
+      "title2",
+      "art-5",
+      "Artículo 5. Composición de la ONE."
+    ],
+    [
+      "BOE-A-2002-24045",
+      "title2",
+      "art-9",
+      "Artículo 9. Archivero Copista."
+    ],
+    [
+      "BOE-A-2002-24045",
+      "title2",
+      "art-11",
+      "Artículo 11. Cobertura de vacantes."
+    ],
+    [
+      "BOE-A-2002-24045",
+      "title2",
+      "art-12",
+      "Artículo 12. Contratación y control de calidad artístic"
+    ],
+    [
+      "BOE-A-2002-24045",
+      "title2",
+      "art-13",
+      "Artículo 13. Regulación de órganos de selección y contr"
+    ],
+    [
+      "BOE-A-2002-24045",
+      "title2",
+      "art-14",
+      "Artículo 14. Órganos de la ONE."
+    ],
+    [
+      "BOE-A-2002-24045",
+      "title2",
+      "art-15",
+      "Artículo 15. Director titular."
+    ],
+    [
+      "BOE-A-2002-24045",
+      "title2",
+      "art-16",
+      "Artículo 16. Director técnico."
+    ],
+    [
+      "BOE-A-2002-24045",
+      "title2",
+      "art-18",
+      "Artículo 18. Consejo Artístico de la ONE. Funciones."
+    ],
+    [
+      "BOE-A-2002-24045",
+      "title2",
+      "art-19",
+      "Artículo 19. Consejo Artístico de la ONE. Composición."
+    ],
+    [
+      "BOE-A-2002-24045",
+      "title2",
+      "art-21",
+      "Artículo 21. Comisión de Profesores. Composición."
+    ],
+    [
+      "BOE-A-2002-24045",
+      "title2",
+      "art-23",
+      "Artículo 23. Calendario laboral, jornada y horario."
+    ],
+    [
+      "BOE-A-2002-24045",
+      "title2",
+      "art-24",
+      "Artículo 24. Actividades específicas de la ONE."
+    ],
+    [
+      "BOE-A-2002-24045",
+      "title2",
+      "art-26",
+      "Artículo 26. Dotación de vestuario."
     ]
   ]
 };

@@ -8245,6 +8245,18 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title4",
       "art-90",
       "Artículo 90. Exclusión de viajeros."
+    ],
+    [
+      "BOE-A-2002-10337",
+      "title2",
+      "art-17",
+      "Artículo 17. Indemnizaciones por gastos de viaje."
+    ],
+    [
+      "BOE-A-2002-10337",
+      "title4",
+      "art-24",
+      "Artículo 24. Otras normas generales sobre traslados al "
     ]
   ],
   "billetes": [
@@ -8931,6 +8943,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title2",
       "art-7",
       "Artículo 7. Recepción material y ocupación de dinero."
+    ],
+    [
+      "BOE-A-2002-11706",
+      "title1",
+      "art-2",
+      "Artículo 2. Servicios esenciales de la comunidad."
     ]
   ],
   "bienal": [
@@ -13975,6 +13993,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-3-2013-de-20-",
       "Artículo único. Modificación de la Ley Orgánica 3/2013,"
+    ],
+    [
+      "BOE-A-2002-10228",
+      "title1",
+      "art-3",
+      "Artículo 3. Requisitos generales exigibles a los fabric"
     ]
   ],
   "biologico": [
@@ -15406,6 +15430,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
     ],
     [
       "BOE-A-2003-23935",
+      "title4",
+      "art-36",
+      "Artículo 36. Determinación inicial de las pensiones del"
+    ],
+    [
+      "BOE-A-2002-25411",
       "title4",
       "art-36",
       "Artículo 36. Determinación inicial de las pensiones del"
@@ -18665,6 +18695,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title3",
       "art-8",
       "Artículo 8. Composición de la Comisión Técnica."
+    ],
+    [
+      "BOE-A-2002-10337",
+      "title5",
+      "art-28",
+      "Artículo 28. Asistencias por la concurrencia a reunione"
     ]
   ],
   "biografia": [

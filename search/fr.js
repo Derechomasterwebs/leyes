@@ -2521,6 +2521,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title2",
       "art-7",
       "Artículo 7. Registro nacional y Catálogo nacional de ma"
+    ],
+    [
+      "BOE-A-2002-19803",
+      "title1",
+      "art-11",
+      "Artículo 11. Descripción de insignias."
     ]
   ],
   "fresco": [
@@ -2697,6 +2703,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title1",
       "art-6",
       "Artículo 6. Subumbrales de pequeños cítricos."
+    ],
+    [
+      "BOE-A-2002-15888",
+      "title1",
+      "art-5",
+      "Artículo 5. Subumbrales de tomates."
     ]
   ],
   "frondosas": [
@@ -6273,6 +6285,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title3",
       "art-3",
       "Artículo 3. Definiciones de plantas de vivero."
+    ],
+    [
+      "BOE-A-2002-18533",
+      "title3",
+      "art-7",
+      "Artículo 7. Actuaciones subvencionables y límites de la"
     ]
   ],
   "fraccionada": [
@@ -6431,6 +6449,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title1",
       "art-2",
       "Artículo 2. Modificación de la regulación del convenio "
+    ],
+    [
+      "BOE-A-2002-13972",
+      "title1",
+      "art-7",
+      "Artículo 7. Régimen jurídico del convenio especial a su"
     ]
   ],
   "fraccionaria": [
@@ -9071,6 +9095,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title6",
       "art-34",
       "Artículo 34. Funciones de los centros de transfusión."
+    ],
+    [
+      "BOE-A-2002-21672",
+      "title1",
+      "art-3",
+      "Artículo 3. Niveles de competencia lingüística acredita"
     ]
   ],
   "fraccionadas": [
@@ -10887,6 +10917,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title1",
       "art-5",
       "Artículo 5. Disposiciones encaminadas a evitar o a redu"
+    ],
+    [
+      "BOE-A-2002-19488",
+      "title2",
+      "art-2",
+      "Artículo 2. De los fisioterapeutas."
     ]
   ],
   "fronteriza": [
@@ -15893,6 +15929,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title3",
       "art-9",
       "Artículo 9. Distintivo de adhesión al sistema arbitral."
+    ],
+    [
+      "BOE-A-2002-24244",
+      "title5",
+      "articulo-sexto-modificacion-de-la-ley-de-procedimiento-labor",
+      "Artículo sexto. Modificación de la Ley de Procedimiento"
     ]
   ],
   "fraccionados": [
@@ -16675,6 +16717,24 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title3",
       "art-30",
       "Artículo 30. Pagos a cuenta."
+    ],
+    [
+      "BOE-A-2002-25411",
+      "title6",
+      "art-59",
+      "Artículo 59. Pago fraccionado del Impuesto sobre Socied"
+    ],
+    [
+      "BOE-A-2002-9969",
+      "title2",
+      "art-8",
+      "Artículo 8. Pagos a cuenta por rendimientos de activida"
+    ],
+    [
+      "BOE-A-2002-9969",
+      "title2",
+      "art-23",
+      "Artículo 23. Pagos a cuenta."
     ]
   ],
   "frustrado": [
@@ -17291,6 +17351,24 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title1",
       "art-2",
       "Artículo 2. Modificación de la Ley 43/1995, de 27 de di"
+    ],
+    [
+      "BOE-A-2002-25411",
+      "title6",
+      "art-59",
+      "Artículo 59. Pago fraccionado del Impuesto sobre Socied"
+    ],
+    [
+      "BOE-A-2002-9969",
+      "title2",
+      "art-17",
+      "Artículo 17. Pagos a cuenta del Impuesto."
+    ],
+    [
+      "BOE-A-2002-9969",
+      "title2",
+      "art-20-ter",
+      "Artículo 20 ter. Impuesto sobre el margen de intereses "
     ]
   ],
   "franjas": [
@@ -17647,6 +17725,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title2",
       "art-47",
       "Artículo 47. Capacidad de infraestructura ferroviaria."
+    ],
+    [
+      "BOE-A-2002-19803",
+      "title1",
+      "art-11",
+      "Artículo 11. Descripción de insignias."
     ]
   ],
   "frustrar": [
@@ -18631,6 +18715,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title5",
       "art-111",
       "Artículo 111. Declaración de interés general de determi"
+    ],
+    [
+      "BOE-A-2002-25411",
+      "title1",
+      "art-6",
+      "Artículo 6. De los presupuestos de los entes referidos "
     ]
   ],
   "fraccionara": [
@@ -19851,6 +19941,30 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title1",
       "art-14",
       "Artículo 14. Confidencialidad de los nombres químicos."
+    ],
+    [
+      "BOE-A-2002-13981",
+      "title5",
+      "art-30",
+      "Artículo 30. Contenido de la solicitud de inscripción d"
+    ],
+    [
+      "BOE-A-2002-13981",
+      "title9",
+      "art-57",
+      "Artículo 57. Acreditación de la representación."
+    ],
+    [
+      "BOE-A-2002-13981",
+      "title10",
+      "art-59",
+      "Artículo 59. Inadmisión de la solicitud de nulidad o ca"
+    ],
+    [
+      "BOE-A-2002-13981",
+      "title10",
+      "art-61",
+      "Artículo 61. Examen de fondo de la solicitud de nulidad"
     ]
   ],
   "frenar": [
@@ -23367,6 +23481,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title2",
       "art-18",
       "Artículo 18. Requisitos para la autorización y registro"
+    ],
+    [
+      "BOE-A-2002-18533",
+      "title2",
+      "art-2",
+      "Artículo 2. Requisitos para el reconocimiento."
     ]
   ],
   "fritas": [
@@ -24215,6 +24335,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title41",
       "art-795",
       "Artículo 795."
+    ],
+    [
+      "BOE-A-2002-20823",
+      "title1",
+      "articulo-segundo",
+      "Artículo segundo."
     ]
   ],
   "frustren": [

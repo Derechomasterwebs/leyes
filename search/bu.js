@@ -9947,6 +9947,12 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title5",
       "art-12",
       "Artículo 12. Misión, principios y valores de las biblio"
+    ],
+    [
+      "BOE-A-2002-20823",
+      "title1",
+      "articulo-primero",
+      "Artículo primero."
     ]
   ],
   "burgos": [
@@ -10123,6 +10129,12 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title5",
       "art-123",
       "Artículo 123. Declaración de urgente ocupación de deter"
+    ],
+    [
+      "BOE-A-2002-17522",
+      "title1",
+      "art-4",
+      "Artículo 4. Representación institucional territorial."
     ]
   ],
   "burlon": [
@@ -10741,6 +10753,12 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title1",
       "art-3",
       "Artículo 3. Datos objeto de conservación."
+    ],
+    [
+      "BOE-A-2002-13981",
+      "title9",
+      "art-49",
+      "Artículo 49. Notificaciones y comunicaciones de la Ofic"
     ]
   ],
   "buscadores": [
@@ -11885,6 +11903,14 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title2",
       "art-6",
       "Artículo 6. Tramitación del documento único electrónico"
+    ]
+  ],
+  "burlar": [
+    [
+      "BOE-A-2002-24906",
+      "title3",
+      "art-23",
+      "Artículo 23. Prohibiciones."
     ]
   ]
 };

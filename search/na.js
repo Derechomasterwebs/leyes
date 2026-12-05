@@ -4429,6 +4429,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title5",
       "art-109",
       "Artículo 109. Modificación de la Ley 27/1992, de 24 de "
+    ],
+    [
+      "BOE-A-2002-10337",
+      "title2",
+      "art-10",
+      "Artículo 10. Indemnización por dietas de alojamiento y "
     ]
   ],
   "nacionales": [
@@ -6107,6 +6113,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title5",
       "art-113",
       "Artículo 113. Actualización de las inscripciones en el "
+    ],
+    [
+      "BOE-A-2002-25411",
+      "title5",
+      "art-49",
+      "Artículo 49. Importe de los avales del Estado."
     ]
   ],
   "naviera": [
@@ -6903,6 +6915,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title7",
       "art-58",
       "Artículo 58. Procedimiento para la concesión de la reco"
+    ],
+    [
+      "BOE-A-2002-9969",
+      "title2",
+      "art-7",
+      "Artículo 7. Retenciones e ingresos a cuenta por rendimi"
     ]
   ],
   "naturaleza": [
@@ -8307,6 +8325,18 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title3",
       "art-35",
       "Artículo 35. Reglas de funcionamiento de equipos e inst"
+    ],
+    [
+      "BOE-A-2002-12505",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2002-12505",
+      "title1",
+      "art-6",
+      "Artículo 6. Medidas ulteriores."
     ]
   ],
   "nacionalidad": [
@@ -14741,6 +14771,18 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title1",
       "art-8",
       "Artículo 8. Suspensión, reanudación y extinción."
+    ],
+    [
+      "BOE-A-2002-24244",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-general-de-la-seguri",
+      "Artículo primero. Modificación de la Ley General de la "
+    ],
+    [
+      "BOE-A-2002-13981",
+      "title9",
+      "art-54",
+      "Artículo 54. Consulta pública de expedientes."
     ]
   ],
   "navidad": [
@@ -14981,6 +15023,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title1",
       "art-4",
       "Artículo 4. Requisitos de los proyectos."
+    ],
+    [
+      "BOE-A-2002-13758",
+      "title1",
+      "art-3",
+      "Artículo 3. Prestadores de servicios establecidos en ot"
     ]
   ],
   "nacido": [
@@ -15583,6 +15631,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2002-10337",
+      "title4",
+      "art-26",
+      "Artículo 26. Normas particulares sobre traslados al ext"
     ]
   ],
   "nacion": [
@@ -17021,6 +17075,36 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title4",
       "art-80",
       "Artículo 80. Modificación de la disposición adicional 6"
+    ],
+    [
+      "BOE-A-2002-19488",
+      "title3",
+      "art-11",
+      "Artículo 11. Composición y cuota de votos."
+    ],
+    [
+      "BOE-A-2002-19488",
+      "title3",
+      "art-13",
+      "Artículo 13. Nombramientos."
+    ],
+    [
+      "BOE-A-2002-19488",
+      "title3",
+      "art-15",
+      "Artículo 15. Composición, nombramiento y mandato."
+    ],
+    [
+      "BOE-A-2002-19488",
+      "title3",
+      "art-34",
+      "Artículo 34. Condiciones de elegibilidad y derecho al v"
+    ],
+    [
+      "BOE-A-2002-19488",
+      "title3",
+      "art-35",
+      "Artículo 35. Procedimiento electoral."
     ]
   ],
   "nauticos": [
@@ -20295,6 +20379,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title3",
       "art-11",
       "Artículo 11. Procedimiento de cobertura de vacantes."
+    ],
+    [
+      "BOE-A-2002-13981",
+      "title9",
+      "art-56",
+      "Artículo 56. Representación."
     ]
   ],
   "nace": [
@@ -20609,6 +20699,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title1",
       "art-2",
       "Artículo 2. Incorporación de los activos."
+    ],
+    [
+      "BOE-A-2002-24244",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-general-de-la-seguri",
+      "Artículo primero. Modificación de la Ley General de la "
     ]
   ],
   "navegado": [
@@ -20955,6 +21051,18 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title1",
       "art-12",
       "Artículo 12. Impuesto General Indirecto Canario y Arbit"
+    ],
+    [
+      "BOE-A-2002-25411",
+      "title7",
+      "art-75",
+      "Artículo 75. Retenciones a practicar a las Entidades lo"
+    ],
+    [
+      "BOE-A-2002-10337",
+      "title4",
+      "art-22",
+      "Artículo 22. Normas generales."
     ]
   ],
   "nave": [
@@ -24433,6 +24541,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title1",
       "art-5",
       "Artículo 5. Criterios de integración de los espacios pr"
+    ],
+    [
+      "BOE-A-2002-21672",
+      "title1",
+      "art-3",
+      "Artículo 3. Niveles de competencia lingüística acredita"
     ]
   ],
   "naturalistica": [
@@ -24761,6 +24875,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title1",
       "art-11",
       "Artículo 11."
+    ],
+    [
+      "BOE-A-2002-18099",
+      "title1",
+      "art-2",
+      "Artículo 2. Campo de aplicación."
     ]
   ],
   "nacer": [
@@ -25177,6 +25297,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title3",
       "art-55",
       "Artículo 55. Otros requisitos para la realización de la"
+    ],
+    [
+      "BOE-A-2002-13758",
+      "title3",
+      "art-22",
+      "Artículo 22. Derechos de los destinatarios de servicios"
     ]
   ],
   "nacras": [

@@ -2363,6 +2363,24 @@ window.BOE_SEARCH_SHARDS["je"] = {
       "title2",
       "art-33",
       "Artículo 33.Consejo para la Eliminación de la Discrimin"
+    ],
+    [
+      "BOE-A-2002-21183",
+      "title1",
+      "art-1",
+      "Artículo 1. Definición y dependencia."
+    ],
+    [
+      "BOE-A-2002-9161",
+      "title1",
+      "art-7",
+      "Artículo 7. Relaciones orgánicas y funcionales."
+    ],
+    [
+      "BOE-A-2002-8628",
+      "title2",
+      "art-8",
+      "Artículo 8. Régimen jurídico."
     ]
   ],
   "jerarquicamente": [
@@ -3657,6 +3675,24 @@ window.BOE_SEARCH_SHARDS["je"] = {
       "title1",
       "art-5",
       "Artículo 5. Recaudación en período voluntario y en vía "
+    ],
+    [
+      "BOE-A-2002-20823",
+      "title1",
+      "articulo-primero",
+      "Artículo primero."
+    ],
+    [
+      "BOE-A-2002-20823",
+      "title1",
+      "articulo-segundo",
+      "Artículo segundo."
+    ],
+    [
+      "BOE-A-2002-10337",
+      "title4",
+      "art-26",
+      "Artículo 26. Normas particulares sobre traslados al ext"
     ]
   ],
   "jefatura": [
@@ -6457,6 +6493,18 @@ window.BOE_SEARCH_SHARDS["je"] = {
       "title4",
       "art-10",
       "Artículo 10. Personal directivo."
+    ],
+    [
+      "BOE-A-2002-15090",
+      "title4",
+      "art-6",
+      "Artículo 6. Tramitación de las solicitudes."
+    ],
+    [
+      "BOE-A-2002-15090",
+      "title6",
+      "art-12",
+      "Artículo 12. Resolución de pérdida del derecho a la rec"
     ]
   ],
   "jerez": [

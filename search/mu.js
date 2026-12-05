@@ -5843,6 +5843,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title3",
       "art-43",
       "Artículo 43. Pruebas a realizar."
+    ],
+    [
+      "BOE-A-2002-19488",
+      "title2",
+      "art-1",
+      "Artículo 1. De la Fisioterapia."
     ]
   ],
   "municipio": [
@@ -10559,6 +10565,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title3",
       "art-34",
       "Artículo 34. Programas de seguimiento del estado de las"
+    ],
+    [
+      "BOE-A-2002-13981",
+      "title2",
+      "art-2",
+      "Artículo 2. Representación de la marca."
     ]
   ],
   "multidisciplinar": [
@@ -11369,6 +11381,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "articulo-tercero",
       "Artículo tercero."
+    ],
+    [
+      "BOE-A-2002-13981",
+      "title2",
+      "art-2",
+      "Artículo 2. Representación de la marca."
     ]
   ],
   "multidisciplinares": [
@@ -12917,6 +12935,18 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title2",
       "art-2",
       "Artículo 2. Funciones."
+    ],
+    [
+      "BOE-A-2002-24045",
+      "title2",
+      "art-9",
+      "Artículo 9. Archivero Copista."
+    ],
+    [
+      "BOE-A-2002-24045",
+      "title2",
+      "art-15",
+      "Artículo 15. Director titular."
     ]
   ],
   "mutuo": [
@@ -24791,6 +24821,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title2",
       "art-5",
       "Artículo 5. Coordinación."
+    ],
+    [
+      "BOE-A-2002-9969",
+      "title2",
+      "art-4",
+      "Artículo 4. Principio de colaboración."
     ]
   ],
   "mutua": [
@@ -27403,6 +27439,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title2",
       "art-32",
       "Artículo 32. Procedimiento de autorización y sus modifi"
+    ],
+    [
+      "BOE-A-2002-21672",
+      "title1",
+      "art-3",
+      "Artículo 3. Niveles de competencia lingüística acredita"
     ]
   ],
   "multiplex": [
@@ -27845,6 +27887,18 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title4",
       "art-36",
       "Artículo 36. Determinación inicial de las pensiones del"
+    ],
+    [
+      "BOE-A-2002-25411",
+      "title4",
+      "art-36",
+      "Artículo 36. Determinación inicial de las pensiones del"
+    ],
+    [
+      "BOE-A-2002-23037",
+      "title2",
+      "art-3",
+      "Artículo 3. Períodos de cotización."
     ]
   ],
   "mutual": [
@@ -29817,6 +29871,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title6",
       "art-62",
       "Artículo 62. Tasas."
+    ],
+    [
+      "BOE-A-2002-25411",
+      "title6",
+      "art-62",
+      "Artículo 62. Tasas."
     ]
   ],
   "multimedia": [
@@ -29963,6 +30023,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-2",
       "Artículo 2. Centro de Información y Red de Creación de "
+    ],
+    [
+      "BOE-A-2002-13981",
+      "title2",
+      "art-2",
+      "Artículo 2. Representación de la marca."
     ]
   ],
   "murales": [
@@ -30783,6 +30849,24 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title3",
       "art-42",
       "Artículo 42. Sanciones."
+    ],
+    [
+      "BOE-A-2002-25411",
+      "title7",
+      "art-65",
+      "Artículo 65. Participación de los municipios en los tri"
+    ],
+    [
+      "BOE-A-2002-25411",
+      "title7",
+      "art-69",
+      "Artículo 69. Subvenciones a las Entidades Locales por s"
+    ],
+    [
+      "BOE-A-2002-19488",
+      "title3",
+      "art-47",
+      "Artículo 47. Financiación."
     ]
   ],
   "mutilacion": [
@@ -31325,6 +31409,18 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-organica-10-1995-de-",
       "Artículo primero. Modificación de la Ley Orgánica 10/19"
+    ],
+    [
+      "BOE-A-2002-25411",
+      "title3",
+      "art-32",
+      "Artículo 32. Recompensas, cruces, medallas y pensiones "
+    ],
+    [
+      "BOE-A-2002-25411",
+      "title4",
+      "art-37",
+      "Artículo 37. Determinación inicial y cuantía de las pen"
     ]
   ],
   "mutualismo": [
@@ -33139,6 +33235,24 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-4",
       "Artículo 4. Perfil profesional del título de Graduado o"
+    ],
+    [
+      "BOE-A-2002-24045",
+      "title2",
+      "art-3",
+      "Artículo 3. Funciones."
+    ],
+    [
+      "BOE-A-2002-24045",
+      "title2",
+      "art-15",
+      "Artículo 15. Director titular."
+    ],
+    [
+      "BOE-A-2002-13981",
+      "title2",
+      "art-2",
+      "Artículo 2. Representación de la marca."
     ]
   ],
   "municipalizacion": [
@@ -35303,6 +35417,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title5",
       "art-38",
       "Artículo 38. Régimen de funcionamiento."
+    ],
+    [
+      "BOE-A-2002-24906",
+      "title5",
+      "art-120",
+      "Artículo 120. De la Mutualidad de los Procuradores."
     ]
   ],
   "mugeju": [
@@ -35575,6 +35695,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title8",
       "art-98",
       "Artículo 98. Cotización a las Mutualidades Generales de"
+    ],
+    [
+      "BOE-A-2002-25411",
+      "title8",
+      "art-82",
+      "Artículo 82. Cotización a las Mutualidades Generales de"
     ]
   ],
   "mutilaciones": [
@@ -36203,6 +36329,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title8",
       "art-98",
       "Artículo 98. Cotización a las Mutualidades Generales de"
+    ],
+    [
+      "BOE-A-2002-25411",
+      "title8",
+      "art-82",
+      "Artículo 82. Cotización a las Mutualidades Generales de"
     ]
   ],
   "multiplicara": [
@@ -36643,6 +36775,24 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title7",
       "art-75",
       "Artículo 75. Participación de los municipios en los tri"
+    ],
+    [
+      "BOE-A-2002-25411",
+      "title7",
+      "art-65",
+      "Artículo 65. Participación de los municipios en los tri"
+    ],
+    [
+      "BOE-A-2002-25411",
+      "title7",
+      "art-78",
+      "Artículo 78. Aplicación del Fondo de Garantía del siste"
+    ],
+    [
+      "BOE-A-2002-23037",
+      "title2",
+      "art-7",
+      "Artículo 7. Base reguladora."
     ]
   ],
   "mueran": [
@@ -37207,6 +37357,18 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title7",
       "art-72",
       "Artículo 72. Participación de los municipios en los tri"
+    ],
+    [
+      "BOE-A-2002-25411",
+      "title4",
+      "art-36",
+      "Artículo 36. Determinación inicial de las pensiones del"
+    ],
+    [
+      "BOE-A-2002-25411",
+      "title7",
+      "art-65",
+      "Artículo 65. Participación de los municipios en los tri"
     ]
   ],
   "multigrupo": [
@@ -41243,6 +41405,18 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title4",
       "art-45",
       "Artículo 45. Pensiones no concurrentes del extinguido S"
+    ],
+    [
+      "BOE-A-2002-25411",
+      "title4",
+      "art-37",
+      "Artículo 37. Determinación inicial y cuantía de las pen"
+    ],
+    [
+      "BOE-A-2002-25411",
+      "title4",
+      "art-45",
+      "Artículo 45. Pensiones no concurrentes del extinguido S"
     ]
   ],
   "mutatis": [
@@ -41689,6 +41863,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title2",
       "art-9",
       "Artículo 9. Etiquetado y publicidad."
+    ],
+    [
+      "BOE-A-2002-13981",
+      "title10",
+      "art-63",
+      "Artículo 63. Prueba de uso en las solicitudes de nulida"
     ]
   ],
   "mutandis": [
@@ -42111,6 +42291,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title2",
       "art-9",
       "Artículo 9. Etiquetado y publicidad."
+    ],
+    [
+      "BOE-A-2002-13981",
+      "title10",
+      "art-63",
+      "Artículo 63. Prueba de uso en las solicitudes de nulida"
     ]
   ],
   "muestrear": [
@@ -42405,6 +42591,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title3",
       "art-12",
       "Artículo 12. El Estado Mayor de la Defensa."
+    ],
+    [
+      "BOE-A-2002-10183",
+      "title1",
+      "art-8",
+      "Artículo 8. Criterios generales de los planes de estudi"
     ]
   ],
   "muflon": [
@@ -42561,6 +42753,18 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title3",
       "art-33",
       "Artículo 33. Exacción del impuesto."
+    ],
+    [
+      "BOE-A-2002-9969",
+      "title2",
+      "art-16",
+      "Artículo 16. Lugar de realización de las operaciones."
+    ],
+    [
+      "BOE-A-2002-9969",
+      "title2",
+      "art-28",
+      "Artículo 28. Lugar de realización de las operaciones."
     ]
   ],
   "multimodales": [
@@ -43167,6 +43371,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-3",
       "Artículo 3. Normas generales sobre el procedimiento par"
+    ],
+    [
+      "BOE-A-2002-9969",
+      "title2",
+      "art-20-bis",
+      "Artículo 20 bis. Impuesto Complementario."
     ]
   ],
   "multiplicadas": [
@@ -44159,6 +44369,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title2",
       "art-22",
       "Artículo 22. Procedimiento de aprobación del proyecto d"
+    ],
+    [
+      "BOE-A-2002-20823",
+      "title1",
+      "articulo-primero",
+      "Artículo primero."
     ]
   ],
   "mutilado": [
@@ -44438,6 +44654,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
     ],
     [
       "BOE-A-2003-23935",
+      "title6",
+      "art-63",
+      "Artículo 63. Cuantificación de la tasa por reserva del "
+    ],
+    [
+      "BOE-A-2002-25411",
       "title6",
       "art-63",
       "Artículo 63. Cuantificación de la tasa por reserva del "
@@ -44975,6 +45197,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title6",
       "articulo-ciento-tres",
       "Artículo ciento tres"
+    ],
+    [
+      "BOE-A-2002-19488",
+      "title2",
+      "art-1",
+      "Artículo 1. De la Fisioterapia."
     ]
   ],
   "mucosas": [

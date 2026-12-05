@@ -10083,6 +10083,24 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title2",
       "art-7",
       "Artículo 7. Faltas muy graves."
+    ],
+    [
+      "BOE-A-2002-11706",
+      "title1",
+      "art-1",
+      "Artículo 1. Ejercicio del derecho de huelga."
+    ],
+    [
+      "BOE-A-2002-11706",
+      "title1",
+      "art-3",
+      "Artículo 3. Determinación del personal adscrito a los s"
+    ],
+    [
+      "BOE-A-2002-11706",
+      "title1",
+      "art-4",
+      "Artículo 4. Garantías de seguridad."
     ]
   ],
   "huespedes": [
@@ -12881,6 +12899,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title5",
       "art-111",
       "Artículo 111. Declaración de interés general de determi"
+    ],
+    [
+      "BOE-A-2002-17522",
+      "title1",
+      "art-4",
+      "Artículo 4. Representación institucional territorial."
     ]
   ],
   "humedales": [
@@ -13719,6 +13743,24 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title1",
       "art-19",
       "Artículo 19. Prestaciones familiares de la Seguridad So"
+    ],
+    [
+      "BOE-A-2002-25411",
+      "title4",
+      "art-37",
+      "Artículo 37. Determinación inicial y cuantía de las pen"
+    ],
+    [
+      "BOE-A-2002-25411",
+      "title4",
+      "art-41",
+      "Artículo 41. Pensiones no revalorizables durante el año"
+    ],
+    [
+      "BOE-A-2002-19488",
+      "title3",
+      "art-8",
+      "Artículo 8. Competencia y funciones."
     ]
   ],
   "humanizacion": [
@@ -14509,6 +14551,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title4",
       "art-44",
       "Artículo 44. Reconocimiento de los complementos para la"
+    ],
+    [
+      "BOE-A-2002-25411",
+      "title4",
+      "art-44",
+      "Artículo 44. Reconocimiento de los complementos para la"
     ]
   ],
   "huerfanas": [
@@ -15213,6 +15261,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title1",
       "art-7",
       "Artículo 7. Obligaciones de los titulares del pasaporte"
+    ],
+    [
+      "BOE-A-2002-20823",
+      "title1",
+      "articulo-segundo",
+      "Artículo segundo."
     ]
   ],
   "huelva": [
@@ -15473,6 +15527,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2002-17522",
+      "title1",
+      "art-4",
+      "Artículo 4. Representación institucional territorial."
     ]
   ],
   "huella": [
@@ -16589,6 +16649,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title3",
       "art-10",
       "Artículo 10. Módulos profesionales."
+    ],
+    [
+      "BOE-A-2002-18099",
+      "title1",
+      "art-11",
+      "Artículo 11. Locales de características especiales."
     ]
   ],
   "humedal": [

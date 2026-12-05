@@ -23149,6 +23149,18 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title7",
       "art-42",
       "Artículo 42. Procedimiento."
+    ],
+    [
+      "BOE-A-2002-20823",
+      "title1",
+      "articulo-primero",
+      "Artículo primero."
+    ],
+    [
+      "BOE-A-2002-20823",
+      "title1",
+      "articulo-segundo",
+      "Artículo segundo."
     ]
   ],
   "ciertas": [
@@ -24693,6 +24705,30 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "art-3",
       "Artículo 3. Composición."
+    ],
+    [
+      "BOE-A-2002-24906",
+      "title3",
+      "art-39",
+      "Artículo 39. Otros deberes."
+    ],
+    [
+      "BOE-A-2002-20823",
+      "title1",
+      "articulo-primero",
+      "Artículo primero."
+    ],
+    [
+      "BOE-A-2002-20823",
+      "title1",
+      "articulo-segundo",
+      "Artículo segundo."
+    ],
+    [
+      "BOE-A-2002-20823",
+      "title1",
+      "articulo-tercero",
+      "Artículo tercero."
     ]
   ],
   "ciencia": [
@@ -31013,6 +31049,18 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title5",
       "art-77",
       "Artículo 77. Régimen de cesiones y autorizaciones."
+    ],
+    [
+      "BOE-A-2002-20823",
+      "title1",
+      "articulo-tercero",
+      "Artículo tercero."
+    ],
+    [
+      "BOE-A-2002-20823",
+      "title1",
+      "articulo-quinto",
+      "Artículo quinto."
     ]
   ],
   "circular": [
@@ -32103,6 +32151,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "art-7",
       "Artículo 7. Comisión de Evaluación."
+    ],
+    [
+      "BOE-A-2002-19488",
+      "title2",
+      "art-2",
+      "Artículo 2. De los fisioterapeutas."
     ]
   ],
   "circulares": [
@@ -34873,6 +34927,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "art-1",
       "Artículo 1. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2002-25411",
+      "title7",
+      "art-74",
+      "Artículo 74. Información a suministrar por las Corporac"
     ]
   ],
   "cinematograficas": [
@@ -36175,6 +36235,24 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "art-6",
       "Artículo 6. Zonas y períodos de navegación."
+    ],
+    [
+      "BOE-A-2002-18099",
+      "title1",
+      "art-2",
+      "Artículo 2. Campo de aplicación."
+    ],
+    [
+      "BOE-A-2002-18099",
+      "title1",
+      "art-3",
+      "Artículo 3. Instalación eléctrica."
+    ],
+    [
+      "BOE-A-2002-18099",
+      "title1",
+      "art-7",
+      "Artículo 7. Coincidencia con otras tensiones."
     ]
   ],
   "cigarrillos": [
@@ -36675,6 +36753,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title6",
       "art-65",
       "Artículo 65. Actualización de los tipos impositivos esp"
+    ],
+    [
+      "BOE-A-2002-9969",
+      "title3",
+      "art-54",
+      "Artículo 54. Ajuste a consumo en los Impuestos Especial"
     ]
   ],
   "cientificos": [
@@ -39167,6 +39251,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title3",
       "art-41",
       "Artículo 41. Responsabilidad por las infracciones."
+    ],
+    [
+      "BOE-A-2002-21672",
+      "title1",
+      "art-3",
+      "Artículo 3. Niveles de competencia lingüística acredita"
     ]
   ],
   "circos": [
@@ -39849,6 +39939,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "art-3",
       "Artículo 3. Pleno."
+    ],
+    [
+      "BOE-A-2002-20823",
+      "title1",
+      "articulo-primero",
+      "Artículo primero."
     ]
   ],
   "cinegeticas": [
@@ -40193,6 +40289,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "art-6",
       "Artículo 6. Libro de Registro."
+    ],
+    [
+      "BOE-A-2002-12994",
+      "title1",
+      "art-10",
+      "Artículo 10. Régimen sancionador."
     ]
   ],
   "cines": [
@@ -41799,6 +41901,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title2",
       "articulo-cuarto-modificacion-de-la-ley-1-2000-de-7-de-enero-",
       "Artículo cuarto. Modificación de la Ley 1/2000, de 7 de"
+    ],
+    [
+      "BOE-A-2002-20823",
+      "title1",
+      "articulo-primero",
+      "Artículo primero."
     ]
   ],
   "cia": [
@@ -42343,6 +42451,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title6",
       "art-54",
       "Artículo 54. Descripción de las condecoraciones corresp"
+    ],
+    [
+      "BOE-A-2002-25411",
+      "title6",
+      "art-63",
+      "Artículo 63. Cuantificación de la tasa por reserva del "
     ]
   ],
   "cinematografia": [
@@ -46101,6 +46215,18 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title2",
       "art-6",
       "Artículo 6. Tramitación del documento único electrónico"
+    ],
+    [
+      "BOE-A-2002-22542",
+      "title7",
+      "art-38",
+      "Artículo 38. Tramitación de expedientes."
+    ],
+    [
+      "BOE-A-2002-20823",
+      "title1",
+      "articulo-cuarto",
+      "Artículo cuarto."
     ]
   ],
   "cite": [
@@ -46199,6 +46325,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "art-3",
       "Artículo 3. Datos básicos comunes y especificaciones té"
+    ],
+    [
+      "BOE-A-2002-20823",
+      "title1",
+      "articulo-primero",
+      "Artículo primero."
     ]
   ],
   "cinendose": [
@@ -47629,6 +47761,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "art-2",
       "Artículo 2. Competencia."
+    ],
+    [
+      "BOE-A-2002-10228",
+      "title1",
+      "art-3",
+      "Artículo 3. Requisitos generales exigibles a los fabric"
     ]
   ],
   "circulados": [
@@ -48573,6 +48711,24 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title6",
       "art-56",
       "Artículo 56. Pasadores de las Cruces del Mérito Militar"
+    ],
+    [
+      "BOE-A-2002-19803",
+      "title1",
+      "art-11",
+      "Artículo 11. Descripción de insignias."
+    ],
+    [
+      "BOE-A-2002-15090",
+      "title7",
+      "art-14",
+      "Artículo 14. Descripción de las condecoraciones corresp"
+    ],
+    [
+      "BOE-A-2002-15090",
+      "title7",
+      "art-15",
+      "Artículo 15. Pasadores de las condecoraciones."
     ]
   ],
   "circundado": [
@@ -50903,6 +51059,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title6",
       "art-28",
       "Artículo 28. Concepto y motivos de las comisiones de se"
+    ],
+    [
+      "BOE-A-2002-10337",
+      "title2",
+      "art-3",
+      "Artículo 3. Definición de las comisiones de servicio co"
     ]
   ],
   "ciprian": [
@@ -51059,6 +51221,18 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title2",
       "art-24",
       "Artículo 24. Faltas. Su clasificación y prescripción."
+    ],
+    [
+      "BOE-A-2002-22542",
+      "title7",
+      "art-36",
+      "Artículo 36. Infracciones."
+    ],
+    [
+      "BOE-A-2002-18099",
+      "title1",
+      "art-9",
+      "Artículo 9. Instalaciones de alumbrado exterior."
     ]
   ],
   "cinturones": [
@@ -51615,6 +51789,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title7",
       "art-49",
       "Artículo 49. Régimen presupuestario."
+    ],
+    [
+      "BOE-A-2003-1211",
+      "title5",
+      "art-27",
+      "Artículo 27. Régimen presupuestario."
     ]
   ],
   "circuladas": [
@@ -52937,6 +53117,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title2",
       "art-5-ter",
       "Artículo 5 ter. Métodos de producción tradicionales."
+    ],
+    [
+      "BOE-A-2002-15888",
+      "title1",
+      "art-4",
+      "Artículo 4. Comunicaciones para participar en los regím"
     ]
   ],
   "citandole": [
@@ -53955,6 +54141,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "articulo-sexto",
       "Artículo sexto."
+    ],
+    [
+      "BOE-A-2002-20823",
+      "title1",
+      "articulo-primero",
+      "Artículo primero."
     ]
   ],
   "cisticercosis": [
@@ -54449,6 +54641,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title7",
       "art-81",
       "Artículo 81. Liquidación definitiva."
+    ],
+    [
+      "BOE-A-2002-25411",
+      "title7",
+      "art-66",
+      "Artículo 66. Participación de las provincias, Comunidad"
     ]
   ],
   "civismo": [
@@ -55215,6 +55413,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "art-3",
       "Artículo 3. Datos básicos comunes y especificaciones té"
+    ],
+    [
+      "BOE-A-2002-22542",
+      "title6",
+      "art-33",
+      "Artículo 33. Recursos ordinarios."
     ]
   ],
   "cifuentes": [

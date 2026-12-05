@@ -3595,6 +3595,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title7",
       "art-85",
       "Artículo 85. Subvenciones a las Entidades locales por s"
+    ],
+    [
+      "BOE-A-2002-25411",
+      "title7",
+      "art-69",
+      "Artículo 69. Subvenciones a las Entidades Locales por s"
     ]
   ],
   "identificara": [
@@ -13999,6 +14005,18 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title2",
       "art-6",
       "Artículo 6. Tramitación del documento único electrónico"
+    ],
+    [
+      "BOE-A-2002-25411",
+      "title6",
+      "art-63",
+      "Artículo 63. Cuantificación de la tasa por reserva del "
+    ],
+    [
+      "BOE-A-2002-13981",
+      "title10",
+      "art-60",
+      "Artículo 60. Fundamentación de la solicitud de nulidad "
     ]
   ],
   "ideas": [
@@ -18435,6 +18453,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title1",
       "art-1",
       "Artículo segundo. Modificaciones del Reglamento del Imp"
+    ],
+    [
+      "BOE-A-2002-20823",
+      "title1",
+      "articulo-primero",
+      "Artículo primero."
     ]
   ],
   "ideologicas": [
@@ -19195,6 +19219,18 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title1",
       "art-4",
       "Artículo 4. Competencia para emitir informes."
+    ],
+    [
+      "BOE-A-2002-25411",
+      "title1",
+      "art-6",
+      "Artículo 6. De los presupuestos de los entes referidos "
+    ],
+    [
+      "BOE-A-2002-15766",
+      "title1",
+      "art-4",
+      "Artículo 4. Guía de consumo de combustible y emisiones "
     ]
   ],
   "idoneas": [
@@ -20941,6 +20977,18 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2002-13758",
+      "title2",
+      "art-10",
+      "Artículo 10. Información general."
+    ],
+    [
+      "BOE-A-2002-13758",
+      "title3",
+      "art-20",
+      "Artículo 20. Información exigida sobre las comunicacion"
     ]
   ],
   "idiomas": [
@@ -22075,6 +22123,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title2",
       "art-25",
       "Artículo 25. Documentos de servicio."
+    ],
+    [
+      "BOE-A-2002-8628",
+      "title1",
+      "art-5",
+      "Artículo 5. Actividades del Centro Nacional de Intelige"
     ]
   ],
   "identificadores": [
@@ -23359,6 +23413,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title4",
       "art-12",
       "Artículo 12. Registro de proveedores, sistema de contro"
+    ],
+    [
+      "BOE-A-2002-13758",
+      "title3",
+      "art-20",
+      "Artículo 20. Información exigida sobre las comunicacion"
     ]
   ],
   "ida": [
@@ -23751,6 +23811,36 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title7",
       "art-85",
       "Artículo 85. Subvenciones a las Entidades locales por s"
+    ],
+    [
+      "BOE-A-2002-25411",
+      "title7",
+      "art-69",
+      "Artículo 69. Subvenciones a las Entidades Locales por s"
+    ],
+    [
+      "BOE-A-2002-24244",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-general-de-la-seguri",
+      "Artículo primero. Modificación de la Ley General de la "
+    ],
+    [
+      "BOE-A-2002-10337",
+      "title2",
+      "art-7",
+      "Artículo 7. Comisiones derivadas de la asistencia a cur"
+    ],
+    [
+      "BOE-A-2002-10337",
+      "title2",
+      "art-18",
+      "Artículo 18. Utilización de vehículos particulares y ot"
+    ],
+    [
+      "BOE-A-2002-10337",
+      "title4",
+      "art-26",
+      "Artículo 26. Normas particulares sobre traslados al ext"
     ]
   ],
   "idoneamente": [
@@ -25143,6 +25233,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title1",
       "art-5",
       "Artículo 5. Asignación del código de identificación a c"
+    ],
+    [
+      "BOE-A-2002-21672",
+      "title1",
+      "art-7",
+      "Artículo 7. Colaboración con los órganos competentes de"
     ]
   ],
   "identificandose": [
@@ -26719,6 +26815,48 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title3",
       "art-26",
       "Artículo 26. La oficina de recepción de denuncias."
+    ],
+    [
+      "BOE-A-2002-23340",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2002-23340",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2002-23340",
+      "title2",
+      "art-6",
+      "Artículo 6. Control de la producción integrada."
+    ],
+    [
+      "BOE-A-2002-23340",
+      "title2",
+      "art-7",
+      "Artículo 7. Identificaciones de garantía."
+    ],
+    [
+      "BOE-A-2002-23340",
+      "title4",
+      "art-11",
+      "Artículo 11. Identificaciones de garantía de las Comuni"
+    ],
+    [
+      "BOE-A-2002-23340",
+      "title4",
+      "art-12",
+      "Artículo 12. Identificaciones de garantía privadas."
+    ],
+    [
+      "BOE-A-2002-23340",
+      "title5",
+      "art-14",
+      "Artículo 14. Funciones de la Comisión."
     ]
   ],
   "idem": [

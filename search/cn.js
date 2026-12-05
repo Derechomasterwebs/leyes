@@ -1989,6 +1989,12 @@ window.BOE_SEARCH_SHARDS["cn"] = {
       "title6",
       "art-63",
       "Artículo 63. Cuantificación de la tasa por reserva del "
+    ],
+    [
+      "BOE-A-2002-25411",
+      "title6",
+      "art-63",
+      "Artículo 63. Cuantificación de la tasa por reserva del "
     ]
   ],
   "cni": [
@@ -2603,6 +2609,12 @@ window.BOE_SEARCH_SHARDS["cn"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2002-12889",
+      "title1",
+      "art-6",
+      "Artículo 6. Régimen de la contabilidad."
     ]
   ],
   "cnpa": [

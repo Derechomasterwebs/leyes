@@ -5405,6 +5405,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title7",
       "art-111",
       "Artículo 111. Procedimiento abierto."
+    ],
+    [
+      "BOE-A-2002-21671",
+      "title7",
+      "art-18",
+      "Artículo 18. Régimen de contratación."
     ]
   ],
   "ligado": [
@@ -17321,6 +17327,24 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-6",
       "Artículo 6. Datos de carácter personal."
+    ],
+    [
+      "BOE-A-2002-20823",
+      "title1",
+      "articulo-primero",
+      "Artículo primero."
+    ],
+    [
+      "BOE-A-2002-13981",
+      "title2",
+      "art-2",
+      "Artículo 2. Representación de la marca."
+    ],
+    [
+      "BOE-A-2002-13981",
+      "title3",
+      "art-21-bis",
+      "Artículo 21 bis. Prueba de uso."
     ]
   ],
   "libertades": [
@@ -18603,6 +18627,24 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title5",
       "art-42",
       "Artículo 42. Libramiento de las subvenciones."
+    ],
+    [
+      "BOE-A-2003-1211",
+      "title4",
+      "art-21",
+      "Artículo 21. Órganos unipersonales."
+    ],
+    [
+      "BOE-A-2002-20823",
+      "title1",
+      "articulo-primero",
+      "Artículo primero."
+    ],
+    [
+      "BOE-A-2002-9969",
+      "title2",
+      "art-31",
+      "Artículo 31. Exacción del Impuesto."
     ]
   ],
   "listado": [
@@ -21655,6 +21697,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title6",
       "art-78",
       "Artículo 78. Garantías en la publicidad de medicamentos"
+    ],
+    [
+      "BOE-A-2002-12994",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "licito": [
@@ -26581,6 +26629,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title4",
       "art-23",
       "Artículo 23. Cuantía y ejecución de la garantía."
+    ],
+    [
+      "BOE-A-2002-24906",
+      "title5",
+      "art-111",
+      "Artículo 111. Facultades del Consejo General."
     ]
   ],
   "limitrofes": [
@@ -28485,6 +28539,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-7",
       "Artículo 7. Comisión de Evaluación."
+    ],
+    [
+      "BOE-A-2002-25411",
+      "title8",
+      "art-81",
+      "Artículo 81. Bases y tipos de cotización a la Seguridad"
     ]
   ],
   "limiten": [
@@ -31261,6 +31321,18 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title2",
       "art-3",
       "Artículo 3. Fines."
+    ],
+    [
+      "BOE-A-2002-25411",
+      "title1",
+      "art-1",
+      "Artículo 1. Ámbito de los Presupuestos Generales del Es"
+    ],
+    [
+      "BOE-A-2002-12889",
+      "title1",
+      "art-3",
+      "Artículo 3. Régimen presupuestario."
     ]
   ],
   "limitara": [
@@ -32441,6 +32513,24 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2002-24906",
+      "title5",
+      "art-111",
+      "Artículo 111. Facultades del Consejo General."
+    ],
+    [
+      "BOE-A-2002-13758",
+      "title2",
+      "art-15",
+      "Artículo 15. Responsabilidad de los prestadores de serv"
+    ],
+    [
+      "BOE-A-2002-13758",
+      "title3",
+      "art-21",
+      "Artículo 21. Prohibición de comunicaciones comerciales "
     ]
   ],
   "liquidar": [
@@ -35061,6 +35151,18 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title5",
       "art-15",
       "Artículo 15. La cooperación bibliotecaria."
+    ],
+    [
+      "BOE-A-2002-21672",
+      "title1",
+      "art-3",
+      "Artículo 3. Niveles de competencia lingüística acredita"
+    ],
+    [
+      "BOE-A-2002-10183",
+      "title1",
+      "art-8",
+      "Artículo 8. Criterios generales de los planes de estudi"
     ]
   ],
   "linguisticos": [
@@ -37037,6 +37139,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title5",
       "art-129",
       "Artículo 129. Modificación del texto refundido de la Le"
+    ],
+    [
+      "BOE-A-2002-12994",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "literarias": [
@@ -38749,6 +38857,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title4",
       "art-64",
       "Artículo 64. Modificación de la Ley 39/1988, de 28 de d"
+    ],
+    [
+      "BOE-A-2002-25411",
+      "title7",
+      "art-65",
+      "Artículo 65. Participación de los municipios en los tri"
     ]
   ],
   "liquidadores": [
@@ -43683,6 +43797,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title6",
       "art-38",
       "Artículo 38. Terminación de las actuaciones."
+    ],
+    [
+      "BOE-A-2002-19488",
+      "title3",
+      "art-19",
+      "Artículo 19. Del Presidente."
     ]
   ],
   "ligada": [
@@ -44599,6 +44719,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title2",
       "art-9",
       "Artículo 9. Habilitación a CESCE para que pueda instrum"
+    ],
+    [
+      "BOE-A-2002-21671",
+      "title7",
+      "art-18",
+      "Artículo 18. Régimen de contratación."
     ]
   ],
   "licitadores": [
@@ -45755,6 +45881,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title3",
       "art-5",
       "Artículo 5. Promoción de los autores."
+    ],
+    [
+      "BOE-A-2002-13758",
+      "title2",
+      "art-8",
+      "Artículo 8. Restricciones a la prestación de servicios "
     ]
   ],
   "litigiosas": [
@@ -46617,6 +46749,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title7",
       "art-59",
       "Artículo 59. Principios generales."
+    ],
+    [
+      "BOE-A-2002-13981",
+      "title9",
+      "art-53",
+      "Artículo 53. Publicidad."
     ]
   ],
   "licitante": [
@@ -47365,6 +47503,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title6",
       "art-47",
       "Artículo 47. Registro administrativo."
+    ],
+    [
+      "BOE-A-2003-1211",
+      "title8",
+      "art-39",
+      "Artículo 39. Disolución del Colegio."
     ]
   ],
   "liberales": [
@@ -51213,6 +51357,24 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-11",
       "Artículo 11. Exenciones a los requisitos de etiquetado "
+    ],
+    [
+      "BOE-A-2002-25411",
+      "title8",
+      "art-81",
+      "Artículo 81. Bases y tipos de cotización a la Seguridad"
+    ],
+    [
+      "BOE-A-2002-13981",
+      "title3",
+      "art-22",
+      "Artículo 22. Resolución del expediente."
+    ],
+    [
+      "BOE-A-2002-13981",
+      "title3",
+      "art-23",
+      "Artículo 23. Publicación del registro de la marca."
     ]
   ],
   "lienzos": [
@@ -52155,6 +52317,42 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title3",
       "art-34",
       "Artículo 34. Gestión e inspección del impuesto."
+    ],
+    [
+      "BOE-A-2002-9969",
+      "title2",
+      "art-19",
+      "Artículo 19. Inspección del Impuesto."
+    ],
+    [
+      "BOE-A-2002-9969",
+      "title2",
+      "art-20-bis",
+      "Artículo 20 bis. Impuesto Complementario."
+    ],
+    [
+      "BOE-A-2002-9969",
+      "title2",
+      "art-29",
+      "Artículo 29. Gestión e inspección del Impuesto."
+    ],
+    [
+      "BOE-A-2002-9969",
+      "title2",
+      "art-34-bis",
+      "Artículo 34 bis. Normativa aplicable, exacción e inspec"
+    ],
+    [
+      "BOE-A-2002-9969",
+      "title2",
+      "art-34-ter",
+      "Artículo 34 ter. Normativa aplicable, exacción e inspec"
+    ],
+    [
+      "BOE-A-2002-9969",
+      "title2",
+      "art-36",
+      "Artículo 36. Impuesto sobre Actividades de Juego."
     ]
   ],
   "literatura": [
@@ -53407,6 +53605,18 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-5",
       "Artículo 5. Medidas excepcionales."
+    ],
+    [
+      "BOE-A-2002-13981",
+      "title3",
+      "art-22",
+      "Artículo 22. Resolución del expediente."
+    ],
+    [
+      "BOE-A-2002-13981",
+      "title3",
+      "art-23",
+      "Artículo 23. Publicación del registro de la marca."
     ]
   ],
   "limitativas": [
@@ -53829,6 +54039,18 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title3",
       "art-28",
       "Artículo 28. Pólizas, reglamentos de prestaciones, base"
+    ],
+    [
+      "BOE-A-2002-25411",
+      "title4",
+      "art-39",
+      "Artículo 39. Limitación del señalamiento inicial de las"
+    ],
+    [
+      "BOE-A-2002-25411",
+      "title4",
+      "art-42",
+      "Artículo 42. Limitación del importe de la revalorizació"
     ]
   ],
   "liquidatorios": [
@@ -56147,6 +56369,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title8",
       "art-69",
       "Artículo 69. Anotaciones registrales y comunicación de "
+    ],
+    [
+      "BOE-A-2002-25411",
+      "title7",
+      "art-66",
+      "Artículo 66. Participación de las provincias, Comunidad"
     ]
   ],
   "liquidas": [
@@ -57803,6 +58031,18 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title5",
       "art-32",
       "Artículo 32. Atribuciones del Decano-Presidente."
+    ],
+    [
+      "BOE-A-2002-24906",
+      "title5",
+      "art-97",
+      "Artículo 97. Facultades de los diversos cargos."
+    ],
+    [
+      "BOE-A-2002-24906",
+      "title5",
+      "art-111",
+      "Artículo 111. Facultades del Consejo General."
     ]
   ],
   "librados": [
@@ -61087,6 +61327,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title3",
       "art-9",
       "Artículo 9. Exacción por la Comunidad Foral de Navarra."
+    ],
+    [
+      "BOE-A-2002-9969",
+      "title2",
+      "art-6",
+      "Artículo 6. Normativa aplicable y exacción del Impuesto"
     ]
   ],
   "liquidaran": [
@@ -61733,6 +61979,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title3",
       "art-35",
       "Artículo 35. Plan de liquidación."
+    ],
+    [
+      "BOE-A-2002-21671",
+      "title3",
+      "art-4",
+      "Artículo 4. Funciones."
     ]
   ],
   "librador": [
@@ -63247,6 +63499,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title2",
       "art-24",
       "Artículo 24. Fiscalización previa de las órdenes de pag"
+    ],
+    [
+      "BOE-A-2002-20823",
+      "title1",
+      "articulo-primero",
+      "Artículo primero."
     ]
   ],
   "limitante": [
@@ -63521,6 +63779,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2002-24906",
+      "title3",
+      "art-46",
+      "Artículo 46. Régimen especial de los miembros de la Jun"
     ]
   ],
   "limito": [
@@ -65669,6 +65933,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-1",
       "Artículo 1. Revisión de los costes y tarifas a partir d"
+    ],
+    [
+      "BOE-A-2002-25419",
+      "title1",
+      "art-4",
+      "Artículo 4. Determinación de los costes previstos para "
     ]
   ],
   "liberen": [
@@ -66287,6 +66557,18 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "articulo-cuarto-modificacion-de-la-ley-1-2000-de-7-de-enero-",
       "Artículo cuarto. Modificación de la Ley 1/2000, de 7 de"
+    ],
+    [
+      "BOE-A-2002-24906",
+      "title3",
+      "art-32",
+      "Artículo 32. Conflicto de intereses."
+    ],
+    [
+      "BOE-A-2002-24906",
+      "title3",
+      "art-38",
+      "Artículo 38. Deberes específicos."
     ]
   ],
   "literales": [
@@ -66427,6 +66709,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title2",
       "art-12",
       "Artículo 12. Medidas especiales en competiciones o encu"
+    ],
+    [
+      "BOE-A-2002-20823",
+      "title1",
+      "articulo-primero",
+      "Artículo primero."
     ]
   ],
   "litigado": [
@@ -67399,6 +67687,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-7-bis",
       "Artículo 7 bis. Suspensión del régimen de liberalizació"
+    ],
+    [
+      "BOE-A-2002-25411",
+      "title6",
+      "art-57",
+      "Artículo 57. Coeficientes de actualización del valor de"
     ]
   ],
   "liberaliza": [
@@ -68385,6 +68679,30 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title6",
       "art-42",
       "Artículo 42. Cancelación y modificación de la inscripci"
+    ],
+    [
+      "BOE-A-2002-13981",
+      "title3",
+      "art-17",
+      "Artículo 17. Presentación y contenido del escrito de op"
+    ],
+    [
+      "BOE-A-2002-13981",
+      "title5",
+      "art-32",
+      "Artículo 32. Contenido de la solicitud de inscripción d"
+    ],
+    [
+      "BOE-A-2002-13981",
+      "title5",
+      "art-35",
+      "Artículo 35. Cancelación y modificación de la inscripci"
+    ],
+    [
+      "BOE-A-2002-13981",
+      "title10",
+      "art-58",
+      "Artículo 58. Contenido de la solicitud de nulidad o cad"
     ]
   ],
   "licenciada": [
@@ -69653,6 +69971,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title3",
       "art-29",
       "Artículo 29. Plan Director de la Red de Áreas Marinas P"
+    ],
+    [
+      "BOE-A-2002-24154",
+      "title1",
+      "art-8",
+      "Artículo 8. Comité Ejecutivo de Salvamento Marítimo."
     ]
   ],
   "life": [
@@ -69765,6 +70089,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title5",
       "art-23",
       "Artículo 23. Pagos a justificar."
+    ],
+    [
+      "BOE-A-2003-1211",
+      "title4",
+      "art-21",
+      "Artículo 21. Órganos unipersonales."
     ]
   ],
   "libraran": [
@@ -70019,6 +70349,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title7",
       "art-88",
       "Artículo 88. Anticipos a favor de los Ayuntamientos por"
+    ],
+    [
+      "BOE-A-2002-25411",
+      "title7",
+      "art-73",
+      "Artículo 73. Anticipos a favor de los Ayuntamientos por"
     ]
   ],
   "libretas": [
@@ -70123,6 +70459,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-2",
       "Artículo 2. Períodos y actividades computables para la "
+    ],
+    [
+      "BOE-A-2002-24906",
+      "title5",
+      "art-111",
+      "Artículo 111. Facultades del Consejo General."
     ]
   ],
   "listadas": [
@@ -70799,6 +71141,24 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title7",
       "art-50",
       "Artículo 50. Examen de fondo."
+    ],
+    [
+      "BOE-A-2002-13758",
+      "title1",
+      "art-3",
+      "Artículo 3. Prestadores de servicios establecidos en ot"
+    ],
+    [
+      "BOE-A-2002-13981",
+      "title3",
+      "art-13",
+      "Artículo 13. Examen de licitud."
+    ],
+    [
+      "BOE-A-2002-13981",
+      "title3",
+      "art-14",
+      "Artículo 14. Examen conjunto de licitud y forma."
     ]
   ],
   "licitatorio": [
@@ -71253,6 +71613,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title3",
       "art-47",
       "Artículo 47. Seguridad de las instalaciones."
+    ],
+    [
+      "BOE-A-2002-19803",
+      "title1",
+      "art-11",
+      "Artículo 11. Descripción de insignias."
     ]
   ],
   "liofilizado": [
@@ -73391,6 +73757,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title5",
       "art-12",
       "Artículo 12. Condiciones y requisitos del patrocinio pa"
+    ],
+    [
+      "BOE-A-2002-13981",
+      "title5",
+      "art-32",
+      "Artículo 32. Contenido de la solicitud de inscripción d"
     ]
   ],
   "litografia": [
@@ -74401,6 +74773,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title3",
       "art-4",
       "Artículo 4. Miembros del Colegio."
+    ],
+    [
+      "BOE-A-2002-13981",
+      "title5",
+      "art-32",
+      "Artículo 32. Contenido de la solicitud de inscripción d"
     ]
   ],
   "liebres": [
@@ -74719,6 +75097,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-2",
       "Artículo 2. Modificación del Reglamento."
+    ],
+    [
+      "BOE-A-2002-19803",
+      "title1",
+      "art-11",
+      "Artículo 11. Descripción de insignias."
     ]
   ],
   "limitarles": [
@@ -74985,6 +75369,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-6",
       "Artículo 6. De los presupuestos de los entes referidos "
+    ],
+    [
+      "BOE-A-2002-25411",
+      "title1",
+      "art-6",
+      "Artículo 6. De los presupuestos de los entes referidos "
     ]
   ],
   "linden": [
@@ -75001,6 +75391,22 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title5",
       "art-111",
       "Artículo 111. Declaración de interés general de determi"
+    ]
+  ],
+  "lictor": [
+    [
+      "BOE-A-2002-19803",
+      "title1",
+      "art-11",
+      "Artículo 11. Descripción de insignias."
+    ]
+  ],
+  "literas": [
+    [
+      "BOE-A-2002-10337",
+      "title2",
+      "art-17",
+      "Artículo 17. Indemnizaciones por gastos de viaje."
     ]
   ]
 };

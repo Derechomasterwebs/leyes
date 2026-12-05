@@ -5689,6 +5689,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title4",
       "art-37",
       "Artículo 37. Competencias de la Junta de Gobierno."
+    ],
+    [
+      "BOE-A-2002-24906",
+      "title5",
+      "art-98",
+      "Artículo 98. Atribuciones de la Junta de Gobierno."
     ]
   ],
   "bellas": [
@@ -6153,6 +6159,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title1",
       "art-1",
       "Artículo 1. Definición y funciones."
+    ],
+    [
+      "BOE-A-2002-24045",
+      "title2",
+      "art-19",
+      "Artículo 19. Consejo Artístico de la ONE. Composición."
     ]
   ],
   "beneficas": [
@@ -6461,6 +6473,18 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title5",
       "art-112",
       "Artículo 112. Modificación de la Ley 3/2001, de 26 de m"
+    ],
+    [
+      "BOE-A-2003-1211",
+      "title8",
+      "art-39",
+      "Artículo 39. Disolución del Colegio."
+    ],
+    [
+      "BOE-A-2002-9969",
+      "title2",
+      "art-36",
+      "Artículo 36. Impuesto sobre Actividades de Juego."
     ]
   ],
   "benefico": [
@@ -14849,6 +14873,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title1",
       "art-3",
       "Artículo 3. Concesión."
+    ],
+    [
+      "BOE-A-2002-19803",
+      "title1",
+      "art-9",
+      "Artículo 9. Concesiones a ciudadanos extranjeros."
     ]
   ],
   "becarias": [

@@ -16803,6 +16803,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title3",
       "art-10",
       "Artículo 10. Retenciones e ingresos a cuenta por rendim"
+    ],
+    [
+      "BOE-A-2002-13981",
+      "title2",
+      "art-2",
+      "Artículo 2. Representación de la marca."
+    ],
+    [
+      "BOE-A-2002-9969",
+      "title2",
+      "art-7",
+      "Artículo 7. Retenciones e ingresos a cuenta por rendimi"
     ]
   ],
   "geografico": [
@@ -19911,6 +19923,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title6",
       "art-13",
       "Artículo 13. Materiales que se pueden comercializar."
+    ],
+    [
+      "BOE-A-2002-12994",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "genealogico": [
@@ -21435,6 +21453,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title3",
       "art-16",
       "Artículo 16. Modificación de la Ley 43/1995, de 27 de d"
+    ],
+    [
+      "BOE-A-2003-1211",
+      "title4",
+      "art-20",
+      "Artículo 20. Junta de Gobierno."
     ]
   ],
   "generador": [
@@ -26157,6 +26181,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title2",
       "art-6",
       "Artículo 6. Presentación de la solicitud."
+    ],
+    [
+      "BOE-A-2002-13981",
+      "title2",
+      "art-5",
+      "Artículo 5. Presentación de la solicitud."
     ]
   ],
   "generada": [
@@ -29079,6 +29109,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title2",
       "art-16",
       "Artículo 16. Generaciones de créditos en los Presupuest"
+    ],
+    [
+      "BOE-A-2002-25411",
+      "title1",
+      "art-10",
+      "Artículo 10. Competencias específicas en materia de mod"
+    ],
+    [
+      "BOE-A-2002-25411",
+      "title2",
+      "art-16",
+      "Artículo 16. Generaciones de créditos en los Presupuest"
     ]
   ],
   "generaus": [
@@ -31055,6 +31097,24 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2002-12505",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2002-12505",
+      "title1",
+      "art-4",
+      "Artículo 4. Inspección e inspección más detallada."
+    ],
+    [
+      "BOE-A-2002-12505",
+      "title1",
+      "art-5",
+      "Artículo 5. Rectificación de deficiencias."
     ]
   ],
   "generado": [
@@ -32217,6 +32277,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title2",
       "art-4",
       "Artículo 4. Programa de reducción de emisiones en insta"
+    ],
+    [
+      "BOE-A-2002-18099",
+      "title1",
+      "art-2",
+      "Artículo 2. Campo de aplicación."
     ]
   ],
   "generadora": [
@@ -33031,6 +33097,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title4",
       "art-19",
       "Artículo 19. Funciones del Consejo."
+    ],
+    [
+      "BOE-A-2002-10337",
+      "title2",
+      "art-18",
+      "Artículo 18. Utilización de vehículos particulares y ot"
     ]
   ],
   "generica": [
@@ -35491,6 +35563,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-1",
       "Artículo 1. Cumplimiento alternativo de la obligación d"
+    ],
+    [
+      "BOE-A-2002-13758",
+      "title7",
+      "art-37",
+      "Artículo 37. Responsables."
     ]
   ],
   "generico": [
@@ -36219,6 +36297,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title3",
       "art-20",
       "Artículo 20. Oferta de empleo público."
+    ],
+    [
+      "BOE-A-2002-25411",
+      "title3",
+      "art-20",
+      "Artículo 20. Oferta de empleo público."
+    ],
+    [
+      "BOE-A-2002-12994",
+      "title1",
+      "art-10",
+      "Artículo 10. Régimen sancionador."
     ]
   ],
   "geotecnico": [
@@ -37203,6 +37293,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-5",
       "Artículo 5. Evaluación de los peligros que se derivan d"
+    ],
+    [
+      "BOE-A-2002-9969",
+      "title2",
+      "art-16",
+      "Artículo 16. Lugar de realización de las operaciones."
+    ],
+    [
+      "BOE-A-2002-9969",
+      "title2",
+      "art-28",
+      "Artículo 28. Lugar de realización de las operaciones."
     ]
   ],
   "gerencia": [
@@ -41079,6 +41181,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-5",
       "Artículo 5. Requisitos y procedimiento."
+    ],
+    [
+      "BOE-A-2002-13981",
+      "title10",
+      "art-60",
+      "Artículo 60. Fundamentación de la solicitud de nulidad "
     ]
   ],
   "gerencias": [
@@ -41767,6 +41875,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-6",
       "Artículo 6. Acciones de inserción laboral."
+    ],
+    [
+      "BOE-A-2002-15888",
+      "title1",
+      "art-2",
+      "Artículo 2. Autoridad competente."
+    ],
+    [
+      "BOE-A-2002-15090",
+      "title5",
+      "art-8",
+      "Artículo 8. Cédula."
     ]
   ],
   "gestoria": [
@@ -42285,6 +42405,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title5",
       "art-28",
       "Artículo 28. Competencias."
+    ],
+    [
+      "BOE-A-2002-24906",
+      "title5",
+      "art-97",
+      "Artículo 97. Facultades de los diversos cargos."
     ]
   ],
   "genericamente": [
@@ -49587,6 +49713,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-6",
       "Artículo 6. De los presupuestos de los entes referidos "
+    ],
+    [
+      "BOE-A-2002-25411",
+      "title1",
+      "art-6",
+      "Artículo 6. De los presupuestos de los entes referidos "
     ]
   ],
   "generalhasta": [
@@ -50535,6 +50667,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title3",
       "art-15",
       "Artículo 15. Condiciones para el arrendamiento de inmue"
+    ],
+    [
+      "BOE-A-2002-19488",
+      "title2",
+      "art-2",
+      "Artículo 2. De los fisioterapeutas."
     ]
   ],
   "geomorfologia": [

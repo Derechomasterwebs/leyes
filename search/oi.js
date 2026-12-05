@@ -4393,6 +4393,18 @@ window.BOE_SEARCH_SHARDS["oi"] = {
       "title3",
       "art-14",
       "Artículo 14. Revocación y modificación de autorizacione"
+    ],
+    [
+      "BOE-A-2002-20823",
+      "title1",
+      "articulo-segundo",
+      "Artículo segundo."
+    ],
+    [
+      "BOE-A-2002-20823",
+      "title1",
+      "articulo-tercero",
+      "Artículo tercero."
     ]
   ],
   "oiran": [

@@ -3249,6 +3249,18 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title5",
       "art-32",
       "Artículo 32. Atribuciones del Decano-Presidente."
+    ],
+    [
+      "BOE-A-2002-20196",
+      "title2",
+      "art-5",
+      "Artículo 5. Secretaría del Consejo."
+    ],
+    [
+      "BOE-A-2002-19488",
+      "title3",
+      "art-19",
+      "Artículo 19. Del Presidente."
     ]
   ],
   "legales": [
@@ -15219,6 +15231,30 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "art-3",
       "Artículo 3. Procedimiento general. Requisitos del títul"
+    ],
+    [
+      "BOE-A-2002-10183",
+      "title1",
+      "art-5",
+      "Artículo 5. Materias de enseñanza."
+    ],
+    [
+      "BOE-A-2002-10183",
+      "title1",
+      "art-10",
+      "Artículo 10. Contenido de los planes de estudios."
+    ],
+    [
+      "BOE-A-2002-10183",
+      "title1",
+      "art-11",
+      "Artículo 11. Carga lectiva y carga global."
+    ],
+    [
+      "BOE-A-2002-10183",
+      "title1",
+      "art-15",
+      "Artículo 15. De los diferentes planes de estudios, segú"
     ]
   ],
   "legitimada": [
@@ -15905,6 +15941,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title8",
       "art-66",
       "Artículo 66. Legitimación para el ejercicio de la acció"
+    ],
+    [
+      "BOE-A-2002-13981",
+      "title3",
+      "art-17",
+      "Artículo 17. Presentación y contenido del escrito de op"
     ]
   ],
   "lesiona": [
@@ -15949,6 +15991,18 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title4",
       "articulo-setenta-y-cinco-quater",
       "Artículo setenta y cinco quater"
+    ],
+    [
+      "BOE-A-2002-13758",
+      "title2",
+      "art-16",
+      "Artículo 16. Responsabilidad de los prestadores de serv"
+    ],
+    [
+      "BOE-A-2002-13758",
+      "title2",
+      "art-17",
+      "Artículo 17. Responsabilidad de los prestadores de serv"
     ]
   ],
   "lesionados": [
@@ -16185,6 +16239,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title2",
       "art-20",
       "Artículo 20. Derechos."
+    ],
+    [
+      "BOE-A-2002-22542",
+      "title5",
+      "art-30",
+      "Artículo 30. Derechos de los colegiados."
     ]
   ],
   "legitimados": [
@@ -19187,6 +19247,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "art-1",
       "Artículo 1. Modificación de la Ley 26/1984, de 19 de ju"
+    ],
+    [
+      "BOE-A-2003-1211",
+      "title3",
+      "art-8",
+      "Artículo 8. Procedimiento de incorporación."
     ]
   ],
   "legitimacion": [
@@ -20859,6 +20925,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "art-5",
       "Artículo 5. Administración."
+    ],
+    [
+      "BOE-A-2002-24906",
+      "title5",
+      "art-117",
+      "Artículo 117. Especialidades en materia de recursos adm"
     ]
   ],
   "legitima": [
@@ -22561,6 +22633,18 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "articulo-segundo-modificacion-del-texto-refundido-de-la-ley-",
       "Artículo segundo. Modificación del texto refundido de l"
+    ],
+    [
+      "BOE-A-2002-24906",
+      "title3",
+      "art-37",
+      "Artículo 37. Deberes esenciales de los procuradores."
+    ],
+    [
+      "BOE-A-2002-22542",
+      "title4",
+      "art-26",
+      "Artículo 26. Convocatoria y celebración de las eleccion"
     ]
   ],
   "legislativas": [
@@ -23855,6 +23939,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title4",
       "art-17",
       "Artículo 17. Criterios de asignación."
+    ],
+    [
+      "BOE-A-2002-20196",
+      "title1",
+      "art-2",
+      "Artículo 2. Funciones del Consejo Asesor de las Telecom"
     ]
   ],
   "legislador": [
@@ -32829,6 +32919,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title4",
       "art-27",
       "Artículo 27. Examen de admisibilidad y de forma."
+    ],
+    [
+      "BOE-A-2002-24906",
+      "title5",
+      "art-111",
+      "Artículo 111. Facultades del Consejo General."
     ]
   ],
   "leyendas": [
@@ -38453,6 +38549,18 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title6",
       "art-52",
       "Artículo 52. Posibilidad de ejercitar acciones civiles "
+    ],
+    [
+      "BOE-A-2003-1211",
+      "title7",
+      "art-36",
+      "Artículo 36. Actos nulos de pleno derecho y actos anula"
+    ],
+    [
+      "BOE-A-2002-13758",
+      "title5",
+      "art-30",
+      "Artículo 30. Acción de cesación."
     ]
   ],
   "legitime": [
@@ -39057,6 +39165,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title3",
       "art-31",
       "Artículo 31. Exacción del impuesto."
+    ],
+    [
+      "BOE-A-2002-24906",
+      "title5",
+      "art-106",
+      "Artículo 106. Ingresos ordinarios y extraordinarios."
     ]
   ],
   "lectivo": [
@@ -39459,6 +39573,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title3",
       "art-35",
       "Artículo 35. Medidas cautelares."
+    ],
+    [
+      "BOE-A-2002-13758",
+      "title7",
+      "art-41",
+      "Artículo 41. Medidas de carácter provisional."
     ]
   ],
   "legalizada": [
@@ -40975,6 +41095,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "art-4",
       "Artículo 4. Asignación de créditos."
+    ],
+    [
+      "BOE-A-2002-25411",
+      "title2",
+      "art-13",
+      "Artículo 13. Módulo económico de distribución de fondos"
     ]
   ],
   "lechos": [
@@ -43063,6 +43189,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title9",
       "art-106",
       "Artículo 106. Acción de cesación."
+    ],
+    [
+      "BOE-A-2002-13758",
+      "title5",
+      "art-31",
+      "Artículo 31. Legitimación activa."
     ]
   ],
   "lesbianas": [
@@ -44009,6 +44141,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "art-2",
       "Artículo 2. Etiquetado."
+    ],
+    [
+      "BOE-A-2002-19803",
+      "title1",
+      "art-11",
+      "Artículo 11. Descripción de insignias."
     ]
   ],
   "ler": [
@@ -44565,6 +44703,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "art-3-3",
       "Artículo 3.ter. Conjuntos de datos de alto valor."
+    ],
+    [
+      "BOE-A-2002-9855",
+      "title1",
+      "art-4",
+      "Artículo 4. Características técnicas de la señal óptica"
     ]
   ],
   "lenguajes": [
@@ -45113,6 +45257,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title9",
       "art-47",
       "Artículo 47. Faltas disciplinarias muy graves."
+    ],
+    [
+      "BOE-A-2002-19488",
+      "title3",
+      "art-8",
+      "Artículo 8. Competencia y funciones."
     ]
   ],
   "leidos": [
@@ -46583,6 +46733,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2002-21672",
+      "title1",
+      "art-3",
+      "Artículo 3. Niveles de competencia lingüística acredita"
     ]
   ],
   "levantarlas": [
@@ -46729,6 +46885,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title5",
       "art-29",
       "Artículo 29. Condecoraciones de las Medallas del Ejérci"
+    ],
+    [
+      "BOE-A-2002-19803",
+      "title1",
+      "art-11",
+      "Artículo 11. Descripción de insignias."
     ]
   ],
   "letreros": [
@@ -46845,6 +47007,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title42",
       "art-28-5",
       "Artículo 28. Medidas de seguridad."
+    ],
+    [
+      "BOE-A-2002-23340",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "legionella": [
@@ -47243,6 +47411,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title2",
       "art-11",
       "Artículo 11. Deberes de los miembros de la Junta."
+    ],
+    [
+      "BOE-A-2002-24906",
+      "title5",
+      "art-88",
+      "Artículo 88. Toma de posesión."
     ]
   ],
   "legitimar": [
@@ -47717,6 +47891,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title6",
       "art-53",
       "Artículo 53. Acciones civiles que puede ejercitar el ti"
+    ],
+    [
+      "BOE-A-2002-20823",
+      "title1",
+      "articulo-primero",
+      "Artículo primero."
     ]
   ],
   "legitimaban": [
@@ -49503,6 +49683,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title6",
       "art-51",
       "Artículo 51. Descripción común y uso de las condecoraci"
+    ],
+    [
+      "BOE-A-2002-19803",
+      "title1",
+      "art-11",
+      "Artículo 11. Descripción de insignias."
     ]
   ],
   "leoneses": [

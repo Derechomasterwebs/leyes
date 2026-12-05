@@ -565,6 +565,24 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title3",
       "art-38",
       "Artículo 38. Exacción por la Comunidad Foral de Navarra"
+    ],
+    [
+      "BOE-A-2003-1211",
+      "title4",
+      "art-21",
+      "Artículo 21. Órganos unipersonales."
+    ],
+    [
+      "BOE-A-2002-24906",
+      "title5",
+      "art-111",
+      "Artículo 111. Facultades del Consejo General."
+    ],
+    [
+      "BOE-A-2002-9969",
+      "title2",
+      "art-31",
+      "Artículo 31. Exacción del Impuesto."
     ]
   ],
   "historico": [
@@ -13791,6 +13809,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title5",
       "art-129",
       "Artículo 129. Modificación del texto refundido de la Le"
+    ],
+    [
+      "BOE-A-2002-25419",
+      "title1",
+      "art-4",
+      "Artículo 4. Determinación de los costes previstos para "
     ]
   ],
   "hidricos": [
@@ -22033,6 +22057,18 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title3",
       "art-38",
       "Artículo 38. Exacción por la Comunidad Foral de Navarra"
+    ],
+    [
+      "BOE-A-2002-9969",
+      "title2",
+      "art-9",
+      "Artículo 9. Retenciones e ingresos a cuenta por rendimi"
+    ],
+    [
+      "BOE-A-2002-9969",
+      "title2",
+      "art-31",
+      "Artículo 31. Exacción del Impuesto."
     ]
   ],
   "historial": [
@@ -23957,6 +23993,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title1",
       "art-8",
       "Artículo 8. Solicitudes."
+    ],
+    [
+      "BOE-A-2002-20823",
+      "title1",
+      "articulo-cuarto",
+      "Artículo cuarto."
     ]
   ],
   "hipotecarias": [
@@ -24807,6 +24849,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title5",
       "art-112",
       "Artículo 112. Modificación de la Ley 3/2001, de 26 de m"
+    ],
+    [
+      "BOE-A-2002-12994",
+      "title1",
+      "art-4",
+      "Artículo 4. Régimen jurídico de protección."
     ]
   ],
   "hicieren": [
@@ -25079,6 +25127,18 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title3",
       "art-21",
       "Artículo 21. Responsabilidad de los árbitros y de las i"
+    ],
+    [
+      "BOE-A-2002-24906",
+      "title5",
+      "art-98",
+      "Artículo 98. Atribuciones de la Junta de Gobierno."
+    ],
+    [
+      "BOE-A-2002-20823",
+      "title1",
+      "articulo-primero",
+      "Artículo primero."
     ]
   ],
   "hicieran": [
@@ -27089,6 +27149,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title3",
       "art-11",
       "Artículo 11. Inventario de recursos hídricos naturales."
+    ],
+    [
+      "BOE-A-2002-21671",
+      "title5",
+      "art-10",
+      "Artículo 10. Estructura."
     ]
   ],
   "hizo": [
@@ -27367,6 +27433,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title4",
       "art-16",
       "Artículo 16. Rectificación de errores."
+    ],
+    [
+      "BOE-A-2002-13758",
+      "title4",
+      "art-28",
+      "Artículo 28. Información posterior a la celebración del"
     ]
   ],
   "higienicas": [
@@ -35747,6 +35819,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title3",
       "art-40",
       "Artículo 40. Exacción de los tributos y normativa aplic"
+    ],
+    [
+      "BOE-A-2002-9969",
+      "title2",
+      "art-36",
+      "Artículo 36. Impuesto sobre Actividades de Juego."
     ]
   ],
   "hidromasaje": [
@@ -37807,6 +37885,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title2",
       "art-7",
       "Artículo 7."
+    ],
+    [
+      "BOE-A-2002-21672",
+      "title1",
+      "art-3",
+      "Artículo 3. Niveles de competencia lingüística acredita"
     ]
   ],
   "hispanistas": [
@@ -38329,6 +38413,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title2",
       "art-5-ter",
       "Artículo 5 ter. Métodos de producción tradicionales."
+    ],
+    [
+      "BOE-A-2002-15888",
+      "title1",
+      "art-4",
+      "Artículo 4. Comunicaciones para participar en los regím"
     ]
   ],
   "hierven": [
@@ -38749,6 +38839,14 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ]
+  ],
+  "hispanico": [
+    [
+      "BOE-A-2002-21672",
+      "title1",
+      "art-3",
+      "Artículo 3. Niveles de competencia lingüística acredita"
     ]
   ]
 };

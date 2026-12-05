@@ -291,6 +291,66 @@ window.BOE_SEARCH_SHARDS["az"] = {
       "title1",
       "art-12",
       "Artículo 12. Cotizaciones de las empresas al fondo temp"
+    ],
+    [
+      "BOE-A-2002-10573",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2002-10573",
+      "title3",
+      "art-13",
+      "Artículo 13. Traslado de producción."
+    ],
+    [
+      "BOE-A-2002-10573",
+      "title3",
+      "art-14",
+      "Artículo 14. Requisitos exigidos para el traslado."
+    ],
+    [
+      "BOE-A-2002-10573",
+      "title3",
+      "art-15",
+      "Artículo 15. Comunicación de traslado."
+    ],
+    [
+      "BOE-A-2002-10573",
+      "title3",
+      "art-16",
+      "Artículo 16. Aceptación del traslado."
+    ],
+    [
+      "BOE-A-2002-10573",
+      "title3",
+      "art-17",
+      "Artículo 17. Comienzo de la inmovilización del azúcar t"
+    ],
+    [
+      "BOE-A-2002-10573",
+      "title3",
+      "art-18",
+      "Artículo 18. Ajustes."
+    ],
+    [
+      "BOE-A-2002-10573",
+      "title3",
+      "art-19",
+      "Artículo 19. Desinmovilización anticipada."
+    ],
+    [
+      "BOE-A-2002-10573",
+      "title5",
+      "art-24",
+      "Artículo 24. Azúcar con destino a la industria química."
+    ],
+    [
+      "BOE-A-2002-10573",
+      "title5",
+      "art-25",
+      "Artículo 25. Datos de azúcar e isoglucosa."
     ]
   ],
   "azar": [
@@ -827,6 +887,24 @@ window.BOE_SEARCH_SHARDS["az"] = {
       "title3",
       "art-40",
       "Artículo 40. Exacción de los tributos y normativa aplic"
+    ],
+    [
+      "BOE-A-2002-25411",
+      "title6",
+      "art-62",
+      "Artículo 62. Tasas."
+    ],
+    [
+      "BOE-A-2002-13758",
+      "title1",
+      "art-5",
+      "Artículo 5. Servicios excluidos del ámbito de aplicació"
+    ],
+    [
+      "BOE-A-2002-9969",
+      "title2",
+      "art-37",
+      "Artículo 37. Otros tributos sobre el juego."
     ]
   ],
   "azucares": [
@@ -1581,6 +1659,12 @@ window.BOE_SEARCH_SHARDS["az"] = {
       "title6",
       "art-16",
       "Artículo 16. Etiquetado."
+    ],
+    [
+      "BOE-A-2002-19803",
+      "title1",
+      "art-11",
+      "Artículo 11. Descripción de insignias."
     ]
   ],
   "azudes": [
@@ -2295,6 +2379,12 @@ window.BOE_SEARCH_SHARDS["az"] = {
       "title5",
       "art-31",
       "Artículo 31. Insignias de las Medallas del Ejército, Na"
+    ],
+    [
+      "BOE-A-2002-15090",
+      "title7",
+      "art-14",
+      "Artículo 14. Descripción de las condecoraciones corresp"
     ]
   ],
   "azoteas": [
@@ -2629,6 +2719,18 @@ window.BOE_SEARCH_SHARDS["az"] = {
       "title7",
       "art-109",
       "Artículo 109. Comunicaciones de las comunidades autónom"
+    ],
+    [
+      "BOE-A-2002-10573",
+      "title3",
+      "art-13",
+      "Artículo 13. Traslado de producción."
+    ],
+    [
+      "BOE-A-2002-10573",
+      "title3",
+      "art-14",
+      "Artículo 14. Requisitos exigidos para el traslado."
     ]
   ],
   "azimut": [

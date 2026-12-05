@@ -8563,6 +8563,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title4",
       "art-12",
       "Artículo 12. Solicitud de certificado."
+    ],
+    [
+      "BOE-A-2002-24906",
+      "title3",
+      "art-16",
+      "Artículo 16. Procuradores no ejercientes."
     ]
   ],
   "quality": [
@@ -9795,6 +9801,36 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-24-1988-de-28-de-jul",
       "Artículo primero. Modificación de la Ley 24/1988, de 28"
+    ],
+    [
+      "BOE-A-2003-1211",
+      "title4",
+      "art-19",
+      "Artículo 19. Asamblea General de colegiados."
+    ],
+    [
+      "BOE-A-2002-24906",
+      "title5",
+      "art-96",
+      "Artículo 96. Quórum y adopción de acuerdos."
+    ],
+    [
+      "BOE-A-2002-24906",
+      "title5",
+      "art-102",
+      "Artículo 102. Quórum y adopción de acuerdos."
+    ],
+    [
+      "BOE-A-2002-22542",
+      "title4",
+      "art-10",
+      "Artículo 10. Constitución, asistencia y quórum."
+    ],
+    [
+      "BOE-A-2002-19488",
+      "title3",
+      "art-16",
+      "Artículo 16. Reuniones."
     ]
   ],
   "quejas": [
@@ -16653,6 +16689,18 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title1",
       "art-3",
       "Artículo 3. Legitimación."
+    ],
+    [
+      "BOE-A-2002-18099",
+      "title1",
+      "art-14",
+      "Artículo 14. Especificaciones particulares y Proyectos "
+    ],
+    [
+      "BOE-A-2002-18533",
+      "title2",
+      "art-2",
+      "Artículo 2. Requisitos para el reconocimiento."
     ]
   ],
   "quebrantos": [
@@ -20477,6 +20525,18 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title1",
       "art-4",
       "Artículo 4. Régimen general aplicable a las instalacion"
+    ],
+    [
+      "BOE-A-2002-19488",
+      "title3",
+      "art-35",
+      "Artículo 35. Procedimiento electoral."
+    ],
+    [
+      "BOE-A-2002-9969",
+      "title2",
+      "art-29",
+      "Artículo 29. Gestión e inspección del Impuesto."
     ]
   ],
   "quaterdecies": [
@@ -21389,6 +21449,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title4",
       "art-22",
       "Artículo 22. Terminación del procedimiento."
+    ],
+    [
+      "BOE-A-2002-20823",
+      "title1",
+      "articulo-tercero",
+      "Artículo tercero."
     ]
   ],
   "querella": [
@@ -21907,6 +21973,18 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2002-20823",
+      "title1",
+      "articulo-primero",
+      "Artículo primero."
+    ],
+    [
+      "BOE-A-2002-20823",
+      "title1",
+      "articulo-tercero",
+      "Artículo tercero."
     ]
   ],
   "quebrantamiento": [
@@ -22371,6 +22449,18 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title2",
       "art-45",
       "Artículo 45. Permisos de salida ordinarios."
+    ],
+    [
+      "BOE-A-2002-24906",
+      "title4",
+      "art-74",
+      "Artículo 74. Prescripción de las sanciones."
+    ],
+    [
+      "BOE-A-2002-20823",
+      "title1",
+      "articulo-primero",
+      "Artículo primero."
     ]
   ],
   "quebrantado": [
@@ -24607,6 +24697,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2002-10573",
+      "title2",
+      "art-4",
+      "Artículo 4. Certificado de restitución."
     ]
   ],
   "quiebra": [
@@ -24951,6 +25047,18 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title7",
       "art-50",
       "Artículo 50. Inscripciones en el Registro de diseños."
+    ],
+    [
+      "BOE-A-2002-24244",
+      "title2",
+      "articulo-segundo-modificacion-de-la-ley-del-estatuto-de-los-",
+      "Artículo segundo. Modificación de la Ley del Estatuto d"
+    ],
+    [
+      "BOE-A-2002-13981",
+      "title5",
+      "art-33",
+      "Artículo 33. Inscripción de otros derechos."
     ]
   ],
   "quieres": [
@@ -25299,6 +25407,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title3",
       "art-42",
       "Artículo 42. Sanciones."
+    ],
+    [
+      "BOE-A-2002-25411",
+      "title7",
+      "art-65",
+      "Artículo 65. Participación de los municipios en los tri"
     ]
   ],
   "quincena": [
@@ -25663,6 +25777,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title2",
       "art-4",
       "Artículo 4. Programas."
+    ],
+    [
+      "BOE-A-2002-10228",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "quirurgicas": [
@@ -27287,6 +27407,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title12",
       "art-60",
       "Artículo 60. De la publicidad."
+    ],
+    [
+      "BOE-A-2002-24906",
+      "title4",
+      "art-74",
+      "Artículo 74. Prescripción de las sanciones."
     ]
   ],
   "quisieren": [
@@ -27525,6 +27651,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title1",
       "art-7",
       "Artículo 7. De la solicitud para iniciar una investigac"
+    ],
+    [
+      "BOE-A-2002-20823",
+      "title1",
+      "articulo-tercero",
+      "Artículo tercero."
     ]
   ],
   "quinquenales": [
@@ -28057,6 +28189,24 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title3",
       "art-42",
       "Artículo 42. Sanciones."
+    ],
+    [
+      "BOE-A-2002-25411",
+      "title7",
+      "art-78",
+      "Artículo 78. Aplicación del Fondo de Garantía del siste"
+    ],
+    [
+      "BOE-A-2002-9969",
+      "title3",
+      "art-50",
+      "Artículo 50. Periodicidad y actualización del cupo."
+    ],
+    [
+      "BOE-A-2002-9969",
+      "title4",
+      "art-62",
+      "Artículo 62. Funciones."
     ]
   ],
   "quedasen": [
@@ -28519,6 +28669,18 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title1",
       "art-6",
       "Artículo 6. Definiciones."
+    ],
+    [
+      "BOE-A-2002-13981",
+      "title3",
+      "art-22",
+      "Artículo 22. Resolución del expediente."
+    ],
+    [
+      "BOE-A-2002-13981",
+      "title3",
+      "art-23",
+      "Artículo 23. Publicación del registro de la marca."
     ]
   ],
   "quehaceres": [
@@ -30015,6 +30177,22 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title3",
       "art-5",
       "Artículo 5. Medidas obligatorias."
+    ]
+  ],
+  "quedaba": [
+    [
+      "BOE-A-2002-22542",
+      "title4",
+      "art-26",
+      "Artículo 26. Convocatoria y celebración de las eleccion"
+    ]
+  ],
+  "quiropraxia": [
+    [
+      "BOE-A-2002-19488",
+      "title2",
+      "art-2",
+      "Artículo 2. De los fisioterapeutas."
     ]
   ]
 };

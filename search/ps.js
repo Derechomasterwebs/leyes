@@ -1337,6 +1337,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title1",
       "articulo-segundo",
       "Artículo segundo."
+    ],
+    [
+      "BOE-A-2002-10183",
+      "title1",
+      "art-8",
+      "Artículo 8. Criterios generales de los planes de estudi"
     ]
   ],
   "psiquiatricos": [
@@ -1971,6 +1977,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-organica-10-1995-de-",
       "Artículo primero. Modificación de la Ley Orgánica 10/19"
+    ],
+    [
+      "BOE-A-2002-20823",
+      "title1",
+      "articulo-segundo",
+      "Artículo segundo."
     ]
   ],
   "psicologos": [
@@ -3123,6 +3135,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title3",
       "art-19",
       "Artículo 19. Discapacidades."
+    ],
+    [
+      "BOE-A-2002-13758",
+      "title2",
+      "art-18",
+      "Artículo 18. Códigos de conducta."
     ]
   ],
   "psiquicos": [
@@ -5195,6 +5213,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title7",
       "art-80",
       "Artículo 80. Determinación de las entregas a cuenta."
+    ],
+    [
+      "BOE-A-2002-25411",
+      "title7",
+      "art-66",
+      "Artículo 66. Participación de las provincias, Comunidad"
     ]
   ],
   "psicosocial": [

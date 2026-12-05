@@ -20631,6 +20631,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title5",
       "art-15",
       "Artículo 15. Importación de países terceros."
+    ],
+    [
+      "BOE-A-2002-13981",
+      "title2",
+      "art-2",
+      "Artículo 2. Representación de la marca."
     ]
   ],
   "patrones": [
@@ -27935,6 +27941,18 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title3",
       "art-23",
       "Artículo 23. Órganos de seguimiento y control de los fo"
+    ],
+    [
+      "BOE-A-2002-10337",
+      "title1",
+      "art-1",
+      "Artículo 1. Principios generales."
+    ],
+    [
+      "BOE-A-2002-10337",
+      "title3",
+      "art-21",
+      "Artículo 21. Pago de las indemnizaciones por desplazami"
     ]
   ],
   "paritario": [
@@ -38729,6 +38747,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title2",
       "art-3",
       "Artículo 3. Medidas de bienestar animal, profilácticas "
+    ],
+    [
+      "BOE-A-2002-19488",
+      "title3",
+      "art-8",
+      "Artículo 8. Competencia y funciones."
     ]
   ],
   "parametros": [
@@ -41131,6 +41155,18 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "art-2",
       "Artículo 2. Modificación de la Ley 43/1995, de 27 de di"
+    ],
+    [
+      "BOE-A-2002-18099",
+      "title1",
+      "art-10",
+      "Artículo 10. Tipos de suministro."
+    ],
+    [
+      "BOE-A-2002-9969",
+      "title3",
+      "art-59",
+      "Artículo 59. Liquidaciones provisional y definitiva."
     ]
   ],
   "pasara": [
@@ -55591,6 +55627,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "art-3",
       "Artículo 3. Modificación de la Ley 40/2002, de 14 de no"
+    ],
+    [
+      "BOE-A-2002-22187",
+      "title1",
+      "art-1",
+      "Artículo 1. Ámbito de aplicación."
     ]
   ],
   "pacten": [
@@ -57559,6 +57601,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title5",
       "art-129",
       "Artículo 129. Modificación del texto refundido de la Le"
+    ],
+    [
+      "BOE-A-2002-25411",
+      "title3",
+      "art-25",
+      "Artículo 25. Retribuciones de los funcionarios del Esta"
     ]
   ],
   "pagar": [
@@ -58799,6 +58847,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title7",
       "art-53",
       "Artículo 53. Consulta pública de expedientes."
+    ],
+    [
+      "BOE-A-2002-13981",
+      "title9",
+      "art-54",
+      "Artículo 54. Consulta pública de expedientes."
     ]
   ],
   "pagandose": [
@@ -61599,6 +61653,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title3",
       "art-33",
       "Artículo 33. Ley aplicable a otras medidas de protecció"
+    ],
+    [
+      "BOE-A-2002-9855",
+      "title1",
+      "art-6",
+      "Artículo 6. Información adicional por los operadores de"
     ]
   ],
   "paso": [
@@ -63137,6 +63197,24 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title14",
       "art-60",
       "Artículo 60. Elecciones de los órganos colegiales."
+    ],
+    [
+      "BOE-A-2002-22542",
+      "title4",
+      "art-27",
+      "Artículo 27. Mesa electoral y desarrollo de la votación"
+    ],
+    [
+      "BOE-A-2002-19488",
+      "title3",
+      "art-12",
+      "Artículo 12. Reuniones."
+    ],
+    [
+      "BOE-A-2002-19488",
+      "title3",
+      "art-35",
+      "Artículo 35. Procedimiento electoral."
     ]
   ],
   "paralizada": [
@@ -64307,6 +64385,18 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title7",
       "art-80",
       "Artículo 80. Prescripción de las sanciones."
+    ],
+    [
+      "BOE-A-2002-24906",
+      "title4",
+      "art-73",
+      "Artículo 73. Prescripción de las infracciones."
+    ],
+    [
+      "BOE-A-2002-22542",
+      "title7",
+      "art-40",
+      "Artículo 40. Extinción de la responsabilidad disciplina"
     ]
   ],
   "padrones": [
@@ -64711,6 +64801,18 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "art-10",
       "Artículo 10. Tramitación."
+    ],
+    [
+      "BOE-A-2002-25411",
+      "title7",
+      "art-73",
+      "Artículo 73. Anticipos a favor de los Ayuntamientos por"
+    ],
+    [
+      "BOE-A-2002-25411",
+      "title7",
+      "art-74",
+      "Artículo 74. Información a suministrar por las Corporac"
     ]
   ],
   "participando": [
@@ -72257,6 +72359,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title4",
       "art-25",
       "Artículo 25. Prioridad de exposición."
+    ],
+    [
+      "BOE-A-2002-25411",
+      "title5",
+      "art-55",
+      "Artículo 55. Fondo de Ayuda al Desarrollo."
     ]
   ],
   "pasajero": [
@@ -76437,6 +76545,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title2",
       "art-4",
       "Artículo 4. Venta y suministro a través de máquinas exp"
+    ],
+    [
+      "BOE-A-2002-13981",
+      "title10",
+      "art-61",
+      "Artículo 61. Examen de fondo de la solicitud de nulidad"
     ]
   ],
   "participa": [
@@ -81685,6 +81799,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title6",
       "art-65",
       "Artículo 65. Incentivos por las externalidades ambienta"
+    ],
+    [
+      "BOE-A-2002-12994",
+      "title1",
+      "art-4",
+      "Artículo 4. Régimen jurídico de protección."
     ]
   ],
   "paridad": [
@@ -82765,6 +82885,18 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "articulo-tercero-principios-rectores-de-la-politica-espanola",
       "Artículo tercero. Principios rectores de la política es"
+    ],
+    [
+      "BOE-A-2002-8628",
+      "title1",
+      "art-2",
+      "Artículo 2. Principios."
+    ],
+    [
+      "BOE-A-2002-8628",
+      "title3",
+      "art-11",
+      "Artículo 11. Control parlamentario."
     ]
   ],
   "parcelaria": [
@@ -85977,6 +86109,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title3",
       "art-50",
       "Artículo 50. Etiquetado."
+    ],
+    [
+      "BOE-A-2002-13981",
+      "title2",
+      "art-2",
+      "Artículo 2. Representación de la marca."
     ]
   ],
   "pasado": [
@@ -87857,6 +87995,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title6",
       "art-63",
       "Artículo 63. Cuantificación de la tasa por reserva del "
+    ],
+    [
+      "BOE-A-2002-25411",
+      "title6",
+      "art-63",
+      "Artículo 63. Cuantificación de la tasa por reserva del "
     ]
   ],
   "paralice": [
@@ -88553,6 +88697,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title3",
       "art-38",
       "Artículo 38. Exacción por la Comunidad Foral de Navarra"
+    ],
+    [
+      "BOE-A-2002-9969",
+      "title2",
+      "art-31",
+      "Artículo 31. Exacción del Impuesto."
     ]
   ],
   "paginas": [
@@ -93079,6 +93229,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title2",
       "art-3",
       "Artículo 3. Fines."
+    ],
+    [
+      "BOE-A-2002-25411",
+      "title2",
+      "art-13",
+      "Artículo 13. Módulo económico de distribución de fondos"
     ]
   ],
   "paralimpico": [
@@ -94289,6 +94445,24 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title3",
       "art-9",
       "Artículo 9. Pequeños agricultores."
+    ],
+    [
+      "BOE-A-2002-18533",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2002-18533",
+      "title2",
+      "art-2",
+      "Artículo 2. Requisitos para el reconocimiento."
+    ],
+    [
+      "BOE-A-2002-18533",
+      "title3",
+      "art-9",
+      "Artículo 9. Actuaciones subvencionables."
     ]
   ],
   "pagadas": [
@@ -94867,6 +95041,18 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title3",
       "art-6",
       "Artículo 6. Financiación comunitaria."
+    ],
+    [
+      "BOE-A-2002-13981",
+      "title3",
+      "art-9",
+      "Artículo 9. Examen de los requisitos formales de la sol"
+    ],
+    [
+      "BOE-A-2002-13981",
+      "title4",
+      "art-28",
+      "Artículo 28. Procedimiento de renovación."
     ]
   ],
   "participaba": [
@@ -95261,6 +95447,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title4",
       "art-27",
       "Artículo 27. Funciones del Bibliotecario y de los Deleg"
+    ],
+    [
+      "BOE-A-2002-24045",
+      "title2",
+      "art-9",
+      "Artículo 9. Archivero Copista."
     ]
   ],
   "paleontologico": [
@@ -95849,6 +96041,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title2",
       "art-10",
       "Artículo 10. Modificación del Código Civil en materia d"
+    ],
+    [
+      "BOE-A-2002-24906",
+      "title5",
+      "art-111",
+      "Artículo 111. Facultades del Consejo General."
     ]
   ],
   "paritariamente": [
@@ -98075,6 +98273,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "art-10",
       "Artículo 10. Contenido."
+    ],
+    [
+      "BOE-A-2002-10337",
+      "title2",
+      "art-4",
+      "Artículo 4. Designación de las comisiones de servicio."
     ]
   ],
   "padecen": [
@@ -99931,6 +100135,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "art-8",
       "Artículo 8. Vigilancia de la salud."
+    ],
+    [
+      "BOE-A-2002-13981",
+      "title3",
+      "art-13",
+      "Artículo 13. Examen de licitud."
     ]
   ],
   "pair": [
@@ -100629,6 +100839,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-6-1985-de-1-d",
       "Artículo único. Modificación de la Ley Orgánica 6/1985,"
+    ],
+    [
+      "BOE-A-2002-20823",
+      "title1",
+      "articulo-cuarto",
+      "Artículo cuarto."
     ]
   ],
   "pasiva": [
@@ -106661,6 +106877,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title4",
       "art-50",
       "Artículo 50. Penalización por incumplimiento del rendim"
+    ],
+    [
+      "BOE-A-2002-23037",
+      "title2",
+      "art-5",
+      "Artículo 5. Riesgo durante el embarazo."
     ]
   ],
   "parque": [
@@ -108461,6 +108683,18 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title2",
       "art-10",
       "Artículo 10. Modificación del Código Civil en materia d"
+    ],
+    [
+      "BOE-A-2002-13972",
+      "title1",
+      "art-3",
+      "Artículo 3. Jubilación anticipada."
+    ],
+    [
+      "BOE-A-2002-13972",
+      "title1",
+      "art-9",
+      "Artículo 9. Cuantía de la pensión de incapacidad perman"
     ]
   ],
   "pacifico": [
@@ -110255,6 +110489,24 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title3",
       "art-29",
       "Artículo 29. Rentas obtenidas en territorio navarro por"
+    ],
+    [
+      "BOE-A-2002-9969",
+      "title2",
+      "art-7",
+      "Artículo 7. Retenciones e ingresos a cuenta por rendimi"
+    ],
+    [
+      "BOE-A-2002-9969",
+      "title2",
+      "art-9",
+      "Artículo 9. Retenciones e ingresos a cuenta por rendimi"
+    ],
+    [
+      "BOE-A-2002-9969",
+      "title2",
+      "art-22",
+      "Artículo 22. Exacción del Impuesto."
     ]
   ],
   "particional": [
@@ -113305,6 +113557,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title5",
       "art-275",
       "Artículo 275. Modificación del destino por el fletador."
+    ],
+    [
+      "BOE-A-2002-24906",
+      "title3",
+      "art-20",
+      "Artículo 20. Pérdida de la condición de colegiado."
     ]
   ],
   "patronal": [
@@ -113789,6 +114047,18 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title7",
       "art-89",
       "Artículo 89. Procedimiento para la financiación pública"
+    ],
+    [
+      "BOE-A-2002-19488",
+      "title3",
+      "art-8",
+      "Artículo 8. Competencia y funciones."
+    ],
+    [
+      "BOE-A-2002-10228",
+      "title1",
+      "art-3",
+      "Artículo 3. Requisitos generales exigibles a los fabric"
     ]
   ],
   "pagara": [
@@ -114223,6 +114493,18 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "articulo-undecimo-ejecucion-de-las-garantias",
       "Artículo undécimo. Ejecución de las garantías."
+    ],
+    [
+      "BOE-A-2002-18533",
+      "title3",
+      "art-7",
+      "Artículo 7. Actuaciones subvencionables y límites de la"
+    ],
+    [
+      "BOE-A-2002-10573",
+      "title2",
+      "art-12",
+      "Artículo 12. Pagos."
     ]
   ],
   "padecida": [
@@ -116767,6 +117049,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "art-8",
       "Artículo 8. Adjudicación al Estado de la propiedad de l"
+    ],
+    [
+      "BOE-A-2002-20823",
+      "title1",
+      "articulo-primero",
+      "Artículo primero."
     ]
   ],
   "participaron": [
@@ -117119,6 +117407,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title4",
       "art-45",
       "Artículo 45. Pensiones no concurrentes del extinguido S"
+    ],
+    [
+      "BOE-A-2002-25411",
+      "title4",
+      "art-45",
+      "Artículo 45. Pensiones no concurrentes del extinguido S"
     ]
   ],
   "partirse": [
@@ -117297,6 +117591,18 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "art-5",
       "Artículo 5. Necesidades y gastos subvencionables."
+    ],
+    [
+      "BOE-A-2002-24045",
+      "title2",
+      "art-6",
+      "Artículo 6. Violín-Concertino."
+    ],
+    [
+      "BOE-A-2002-10337",
+      "title4",
+      "art-24",
+      "Artículo 24. Otras normas generales sobre traslados al "
     ]
   ],
   "parezca": [
@@ -120053,6 +120359,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2002-19803",
+      "title1",
+      "art-11",
+      "Artículo 11. Descripción de insignias."
     ]
   ],
   "paneles": [
@@ -122673,6 +122985,18 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title2",
       "art-21",
       "Artículo 21. Modificación de las normas sobre gestión p"
+    ],
+    [
+      "BOE-A-2002-10337",
+      "title1",
+      "art-1",
+      "Artículo 1. Principios generales."
+    ],
+    [
+      "BOE-A-2002-10337",
+      "title3",
+      "art-21",
+      "Artículo 21. Pago de las indemnizaciones por desplazami"
     ]
   ],
   "parentalidad": [
@@ -123045,6 +123369,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title2",
       "art-30",
       "Artículo 30. Equipos de seguridad de la navegación."
+    ],
+    [
+      "BOE-A-2002-9855",
+      "title1",
+      "art-4",
+      "Artículo 4. Características técnicas de la señal óptica"
     ]
   ],
   "pauta": [
@@ -124431,6 +124761,24 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title3",
       "art-50",
       "Artículo 50. Modificación de la Ley 30/1984, de 2 de ag"
+    ],
+    [
+      "BOE-A-2002-10573",
+      "title5",
+      "art-23",
+      "Artículo 23. Actuaciones de coordinación técnica."
+    ],
+    [
+      "BOE-A-2002-10337",
+      "title5",
+      "art-27",
+      "Artículo 27. Normas generales sobre asistencias."
+    ],
+    [
+      "BOE-A-2002-9969",
+      "title2",
+      "art-23",
+      "Artículo 23. Pagos a cuenta."
     ]
   ],
   "pasto": [
@@ -125231,6 +125579,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title3",
       "art-38",
       "Artículo 38."
+    ],
+    [
+      "BOE-A-2002-9969",
+      "title2",
+      "art-43",
+      "Artículo 43. Residencia habitual y domicilio fiscal."
     ]
   ],
   "parametricas": [
@@ -125553,6 +125907,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2002-17522",
+      "title1",
+      "art-4",
+      "Artículo 4. Representación institucional territorial."
     ]
   ],
   "pausa": [
@@ -125897,6 +126257,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title9",
       "art-218",
       "Artículo 218. Hecho imponible."
+    ],
+    [
+      "BOE-A-2002-11706",
+      "title1",
+      "art-5",
+      "Artículo 5. Mantenimiento de servicios esenciales."
     ]
   ],
   "panoramico": [
@@ -126435,6 +126801,18 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "art-6",
       "Artículo 6. De los presupuestos de los entes referidos "
+    ],
+    [
+      "BOE-A-2002-25411",
+      "title1",
+      "art-6",
+      "Artículo 6. De los presupuestos de los entes referidos "
+    ],
+    [
+      "BOE-A-2002-17522",
+      "title1",
+      "art-4",
+      "Artículo 4. Representación institucional territorial."
     ]
   ],
   "palinurus": [
@@ -127355,6 +127733,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "art-4",
       "Artículo 4. Disposiciones encaminadas a evitar o a redu"
+    ],
+    [
+      "BOE-A-2002-13758",
+      "title4",
+      "art-27",
+      "Artículo 27. Obligaciones previas a la contratación."
     ]
   ],
   "patentados": [
@@ -127609,6 +127993,66 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title7",
       "art-109",
       "Artículo 109. Comunicaciones de las comunidades autónom"
+    ],
+    [
+      "BOE-A-2002-18533",
+      "title2",
+      "art-2",
+      "Artículo 2. Requisitos para el reconocimiento."
+    ],
+    [
+      "BOE-A-2002-18533",
+      "title2",
+      "art-3",
+      "Artículo 3. Reconocimiento y registro de agrupaciones."
+    ],
+    [
+      "BOE-A-2002-18533",
+      "title2",
+      "art-4",
+      "Artículo 4. Registro General de agrupaciones de product"
+    ],
+    [
+      "BOE-A-2002-18533",
+      "title2",
+      "art-5",
+      "Artículo 5. Reconocimiento temporal."
+    ],
+    [
+      "BOE-A-2002-18533",
+      "title3",
+      "art-6",
+      "Artículo 6. Beneficiarios."
+    ],
+    [
+      "BOE-A-2002-18533",
+      "title3",
+      "art-7",
+      "Artículo 7. Actuaciones subvencionables y límites de la"
+    ],
+    [
+      "BOE-A-2002-18533",
+      "title3",
+      "art-8",
+      "Artículo 8. Beneficiarios."
+    ],
+    [
+      "BOE-A-2002-18533",
+      "title3",
+      "art-9",
+      "Artículo 9. Actuaciones subvencionables."
+    ],
+    [
+      "BOE-A-2002-18533",
+      "title3",
+      "art-10",
+      "Artículo 10. Límites y cuantías de las ayudas."
+    ],
+    [
+      "BOE-A-2002-18533",
+      "title3",
+      "art-11",
+      "Artículo 11. Condiciones para su otorgamiento."
     ]
   ],
   "palanca": [
@@ -128393,6 +128837,18 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title6",
       "art-43",
       "Artículo 43. Procedimiento de votación."
+    ],
+    [
+      "BOE-A-2002-24906",
+      "title5",
+      "art-87",
+      "Artículo 87. Elecciones."
+    ],
+    [
+      "BOE-A-2002-22542",
+      "title4",
+      "art-27",
+      "Artículo 27. Mesa electoral y desarrollo de la votación"
     ]
   ],
   "paperia": [
@@ -129138,6 +129594,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
     ],
     [
       "BOE-A-2003-23935",
+      "title6",
+      "art-63",
+      "Artículo 63. Cuantificación de la tasa por reserva del "
+    ],
+    [
+      "BOE-A-2002-25411",
       "title6",
       "art-63",
       "Artículo 63. Cuantificación de la tasa por reserva del "
@@ -129938,6 +130400,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
     ],
     [
       "BOE-A-2003-23935",
+      "title6",
+      "art-63",
+      "Artículo 63. Cuantificación de la tasa por reserva del "
+    ],
+    [
+      "BOE-A-2002-25411",
       "title6",
       "art-63",
       "Artículo 63. Cuantificación de la tasa por reserva del "
@@ -133431,6 +133899,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title4",
       "art-8",
       "Artículo 8. Modificación del Real Decreto-ley 6/2012, d"
+    ],
+    [
+      "BOE-A-2002-13981",
+      "title9",
+      "art-55",
+      "Artículo 55. Conservación de expedientes."
     ]
   ],
   "parasitologia": [
@@ -134519,6 +134993,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "art-2",
       "Artículo 2. Preparación de muestras y métodos de anális"
+    ],
+    [
+      "BOE-A-2002-15888",
+      "title1",
+      "art-4",
+      "Artículo 4. Comunicaciones para participar en los regím"
     ]
   ],
   "panadera": [
@@ -135123,6 +135603,24 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title6",
       "art-56",
       "Artículo 56. Pasadores de las Cruces del Mérito Militar"
+    ],
+    [
+      "BOE-A-2002-19803",
+      "title1",
+      "art-11",
+      "Artículo 11. Descripción de insignias."
+    ],
+    [
+      "BOE-A-2002-15090",
+      "title5",
+      "art-9",
+      "Artículo 9. Uso y empleo de las condecoraciones de la C"
+    ],
+    [
+      "BOE-A-2002-15090",
+      "title7",
+      "art-15",
+      "Artículo 15. Pasadores de las condecoraciones."
     ]
   ],
   "pasador": [
@@ -135161,6 +135659,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title6",
       "art-56",
       "Artículo 56. Pasadores de las Cruces del Mérito Militar"
+    ],
+    [
+      "BOE-A-2002-19803",
+      "title1",
+      "art-11",
+      "Artículo 11. Descripción de insignias."
     ]
   ],
   "participandolo": [
@@ -136087,6 +136591,22 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ]
+  ],
+  "particellas": [
+    [
+      "BOE-A-2002-24045",
+      "title2",
+      "art-9",
+      "Artículo 9. Archivero Copista."
+    ]
+  ],
+  "parentesto": [
+    [
+      "BOE-A-2002-20823",
+      "title1",
+      "articulo-cuarto",
+      "Artículo cuarto."
     ]
   ]
 };

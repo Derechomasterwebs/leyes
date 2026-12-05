@@ -343,6 +343,24 @@ window.BOE_SEARCH_SHARDS["ip"] = {
       "title3",
       "articulo-sexto-exoneracion-de-cuotas-de-la-seguridad-social-",
       "Artículo sexto. Exoneración de cuotas de la Seguridad S"
+    ],
+    [
+      "BOE-A-2002-25411",
+      "title7",
+      "art-66",
+      "Artículo 66. Participación de las provincias, Comunidad"
+    ],
+    [
+      "BOE-A-2002-13972",
+      "title1",
+      "art-12",
+      "Artículo 12. Cálculo de la base reguladora en supuestos"
+    ],
+    [
+      "BOE-A-2002-13972",
+      "title1",
+      "art-13",
+      "Artículo 13. Exoneración de cuotas de Seguridad Social "
     ]
   ],
   "iprem": [

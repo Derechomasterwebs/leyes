@@ -709,6 +709,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title5",
       "art-35",
       "Artículo 35. Aprobación de proyectos. Informes."
+    ],
+    [
+      "BOE-A-2002-25411",
+      "title3",
+      "art-34",
+      "Artículo 34. Requisitos para la determinación o modific"
     ]
   ],
   "evaluacion": [
@@ -17081,6 +17087,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title1",
       "art-3",
       "Artículo 3. Determinación de las propiedades peligrosas"
+    ],
+    [
+      "BOE-A-2002-10228",
+      "title1",
+      "art-3",
+      "Artículo 3. Requisitos generales exigibles a los fabric"
     ]
   ],
   "evacuar": [
@@ -17473,6 +17485,18 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title3",
       "art-28",
       "Artículo 28. Primeras actuaciones instructoras."
+    ],
+    [
+      "BOE-A-2002-22542",
+      "title3",
+      "art-5",
+      "Artículo 5. Funciones."
+    ],
+    [
+      "BOE-A-2002-19803",
+      "title1",
+      "art-6",
+      "Artículo 6. Consejo de la Orden."
     ]
   ],
   "evaluadas": [
@@ -18947,6 +18971,18 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title2",
       "art-4",
       "Artículo 4. Información que debe remitirse a la Adminis"
+    ],
+    [
+      "BOE-A-2002-13981",
+      "title2",
+      "art-2",
+      "Artículo 2. Representación de la marca."
+    ],
+    [
+      "BOE-A-2002-13981",
+      "title9",
+      "art-44",
+      "Artículo 44. Rectificación de errores."
     ]
   ],
   "evaporada": [
@@ -23069,6 +23105,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title2",
       "art-4",
       "Artículo 4. Principios de la acción preventiva."
+    ],
+    [
+      "BOE-A-2003-1211",
+      "title4",
+      "art-14",
+      "Artículo 14. De la ordenación del ejercicio y la activi"
     ]
   ],
   "evacuen": [
@@ -23413,6 +23455,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title3",
       "art-7",
       "Artículo 7. Evaluación."
+    ],
+    [
+      "BOE-A-2002-21183",
+      "title4",
+      "art-14",
+      "Artículo 14. Personal docente."
     ]
   ],
   "evaluadores": [
@@ -24247,6 +24295,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title1",
       "art-3",
       "Artículo 3. Identificación y evaluación de las necesida"
+    ],
+    [
+      "BOE-A-2002-19803",
+      "title1",
+      "art-4",
+      "Artículo 4. Cancillería de la Orden."
     ]
   ],
   "evacue": [
@@ -24309,6 +24363,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title7",
       "art-85",
       "Artículo 85. Recursos económicos ordinarios de los Cole"
+    ],
+    [
+      "BOE-A-2002-24906",
+      "title5",
+      "art-106",
+      "Artículo 106. Ingresos ordinarios y extraordinarios."
     ]
   ],
   "evitados": [
@@ -25221,6 +25281,18 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title1",
       "art-5",
       "Artículo 5. Obligaciones en relación con el almacenamie"
+    ],
+    [
+      "BOE-A-2002-24906",
+      "title3",
+      "art-35",
+      "Artículo 35. Publicidad."
+    ],
+    [
+      "BOE-A-2002-12505",
+      "title1",
+      "art-6",
+      "Artículo 6. Medidas ulteriores."
     ]
   ],
   "eventualidad": [

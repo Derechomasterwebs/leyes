@@ -5655,6 +5655,18 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title6",
       "art-43",
       "Artículo 43. Faltas."
+    ],
+    [
+      "BOE-A-2003-1211",
+      "title4",
+      "art-18",
+      "Artículo 18. Órganos colegiales."
+    ],
+    [
+      "BOE-A-2002-24906",
+      "title3",
+      "art-40",
+      "Artículo 40. Derechos de los procuradores."
     ]
   ],
   "etnologico": [
@@ -7341,6 +7353,24 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title6",
       "art-17",
       "Artículo 17. Conservación de las etiquetas."
+    ],
+    [
+      "BOE-A-2002-23340",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2002-15766",
+      "title1",
+      "art-8",
+      "Artículo 8. Indicaciones, símbolos o inscripciones."
+    ],
+    [
+      "BOE-A-2002-13981",
+      "title3",
+      "art-21-bis",
+      "Artículo 21 bis. Prueba de uso."
     ]
   ],
   "etico": [
@@ -8009,6 +8039,12 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title1",
       "art-5",
       "Artículo 5. Requisitos de los centros."
+    ],
+    [
+      "BOE-A-2003-1211",
+      "title3",
+      "art-12",
+      "Artículo 12. Obligaciones."
     ]
   ],
   "etnicas": [
@@ -10677,6 +10713,12 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title6",
       "art-63",
       "Artículo 63. Cuantificación de la tasa por reserva del "
+    ],
+    [
+      "BOE-A-2002-25411",
+      "title6",
+      "art-63",
+      "Artículo 63. Cuantificación de la tasa por reserva del "
     ]
   ],
   "etologicas": [
@@ -11402,6 +11444,12 @@ window.BOE_SEARCH_SHARDS["et"] = {
   "etiquete": [
     [
       "BOE-A-2009-17606",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2002-23340",
       "title1",
       "art-2",
       "Artículo 2. Definiciones."

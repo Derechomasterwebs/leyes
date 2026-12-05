@@ -4843,6 +4843,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title1",
       "articulo-segundo-modificaciones-de-la-ley-organica-del-poder",
       "Artículo segundo. Modificaciones de la Ley Orgánica del"
+    ],
+    [
+      "BOE-A-2002-13248",
+      "title1",
+      "art-11",
+      "Artículo 11. Documentación justificativa."
     ]
   ],
   "bolsa": [
@@ -9301,6 +9307,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title5",
       "art-129",
       "Artículo 129. Modificación del texto refundido de la Le"
+    ],
+    [
+      "BOE-A-2002-19488",
+      "title3",
+      "art-14",
+      "Artículo 14. Competencias."
     ]
   ],
   "borrara": [
@@ -9785,6 +9797,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title1",
       "art-1",
       "Artículo 1. Modificación de la Ley 40/1998, de 9 de dic"
+    ],
+    [
+      "BOE-A-2003-1211",
+      "title4",
+      "art-19",
+      "Artículo 19. Asamblea General de colegiados."
     ]
   ],
   "bonificara": [
@@ -11685,6 +11703,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title5",
       "art-30",
       "Artículo 30. Condecoraciones de las Medallas del Ejérci"
+    ],
+    [
+      "BOE-A-2002-19803",
+      "title1",
+      "art-11",
+      "Artículo 11. Descripción de insignias."
     ]
   ],
   "bombas": [
@@ -14333,6 +14357,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title4",
       "art-281",
       "Artículo 281."
+    ],
+    [
+      "BOE-A-2003-1211",
+      "title2",
+      "art-6",
+      "Artículo 6. Uniforme profesional."
     ]
   ],
   "bordadas": [
@@ -16947,6 +16977,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title1",
       "art-6",
       "Artículo 6. De los presupuestos de los entes referidos "
+    ],
+    [
+      "BOE-A-2002-25411",
+      "title1",
+      "art-6",
+      "Artículo 6. De los presupuestos de los entes referidos "
     ]
   ],
   "bocina": [
@@ -16999,6 +17035,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title4",
       "art-16",
       "Artículo 16. Condecoración de la Cruz de Guerra."
+    ],
+    [
+      "BOE-A-2002-15090",
+      "title7",
+      "art-14",
+      "Artículo 14. Descripción de las condecoraciones corresp"
     ]
   ],
   "bola": [
@@ -17333,6 +17375,22 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title5",
       "art-31",
       "Artículo 31. Insignias de las Medallas del Ejército, Na"
+    ]
+  ],
+  "bocamanga": [
+    [
+      "BOE-A-2003-1211",
+      "title2",
+      "art-6",
+      "Artículo 6. Uniforme profesional."
+    ]
+  ],
+  "botonadura": [
+    [
+      "BOE-A-2003-1211",
+      "title2",
+      "art-6",
+      "Artículo 6. Uniforme profesional."
     ]
   ]
 };

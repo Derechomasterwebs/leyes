@@ -4855,6 +4855,12 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title6",
       "art-86",
       "Artículo 86. Falta de presentación de declaraciones."
+    ],
+    [
+      "BOE-A-2002-20823",
+      "title1",
+      "articulo-cuarto",
+      "Artículo cuarto."
     ]
   ],
   "ninos": [
@@ -11761,6 +11767,14 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ]
+  ],
+  "niza": [
+    [
+      "BOE-A-2002-13981",
+      "title2",
+      "art-3",
+      "Artículo 3. Lista de productos y servicios."
     ]
   ]
 };

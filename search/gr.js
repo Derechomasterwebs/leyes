@@ -5905,6 +5905,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title4",
       "art-27",
       "Artículo 27. Funciones del Bibliotecario y de los Deleg"
+    ],
+    [
+      "BOE-A-2002-24045",
+      "title2",
+      "art-3",
+      "Artículo 3. Funciones."
     ]
   ],
   "gravemente": [
@@ -11073,6 +11079,18 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title3",
       "art-38",
       "Artículo 38. Exacción por la Comunidad Foral de Navarra"
+    ],
+    [
+      "BOE-A-2002-25419",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2002-9969",
+      "title2",
+      "art-31",
+      "Artículo 31. Exacción del Impuesto."
     ]
   ],
   "grafica": [
@@ -13055,6 +13073,24 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title5",
       "art-79",
       "Artículo 79. Documentación catastral."
+    ],
+    [
+      "BOE-A-2002-24045",
+      "title2",
+      "art-24",
+      "Artículo 24. Actividades específicas de la ONE."
+    ],
+    [
+      "BOE-A-2002-20823",
+      "title1",
+      "articulo-primero",
+      "Artículo primero."
+    ],
+    [
+      "BOE-A-2002-20823",
+      "title1",
+      "articulo-segundo",
+      "Artículo segundo."
     ]
   ],
   "graduado": [
@@ -15511,6 +15547,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title3",
       "art-26",
       "Artículo 26. Retribuciones del personal de las Fuerzas "
+    ],
+    [
+      "BOE-A-2002-25411",
+      "title3",
+      "art-26",
+      "Artículo 26. Retribuciones del personal de las Fuerzas "
     ]
   ],
   "gratificaciones": [
@@ -16407,6 +16449,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title3",
       "art-26",
       "Artículo 26. Retribuciones del personal de las Fuerzas "
+    ],
+    [
+      "BOE-A-2002-25411",
+      "title3",
+      "art-25",
+      "Artículo 25. Retribuciones de los funcionarios del Esta"
     ]
   ],
   "gran": [
@@ -24021,6 +24069,24 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title2",
       "art-8",
       "Artículo 8. Requisitos de los gastos, actividades u ope"
+    ],
+    [
+      "BOE-A-2002-24906",
+      "title5",
+      "art-85",
+      "Artículo 85. Composición de la Junta de Gobierno."
+    ],
+    [
+      "BOE-A-2002-13758",
+      "title3",
+      "art-22",
+      "Artículo 22. Derechos de los destinatarios de servicios"
+    ],
+    [
+      "BOE-A-2002-10337",
+      "title2",
+      "art-17",
+      "Artículo 17. Indemnizaciones por gastos de viaje."
     ]
   ],
   "gramos": [
@@ -26165,6 +26231,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title4",
       "art-22",
       "Artículo 22. Solicitudes múltiples."
+    ],
+    [
+      "BOE-A-2002-25411",
+      "title6",
+      "art-63",
+      "Artículo 63. Cuantificación de la tasa por reserva del "
     ]
   ],
   "grasas": [
@@ -27407,6 +27479,18 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title3",
       "art-34",
       "Artículo 34. Gestión e inspección del impuesto."
+    ],
+    [
+      "BOE-A-2002-9969",
+      "title2",
+      "art-29",
+      "Artículo 29. Gestión e inspección del Impuesto."
+    ],
+    [
+      "BOE-A-2002-9969",
+      "title2",
+      "art-36",
+      "Artículo 36. Impuesto sobre Actividades de Juego."
     ]
   ],
   "gravado": [
@@ -28179,6 +28263,36 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title3",
       "art-49",
       "Artículo 49. Tributos locales."
+    ],
+    [
+      "BOE-A-2002-12994",
+      "title1",
+      "art-8",
+      "Artículo 8. Régimen económico."
+    ],
+    [
+      "BOE-A-2002-9969",
+      "title2",
+      "art-21",
+      "Artículo 21. Normativa aplicable."
+    ],
+    [
+      "BOE-A-2002-9969",
+      "title2",
+      "art-22",
+      "Artículo 22. Exacción del Impuesto."
+    ],
+    [
+      "BOE-A-2002-9969",
+      "title2",
+      "art-23-bis",
+      "Artículo 23 bis. Gestión e inspección del impuesto."
+    ],
+    [
+      "BOE-A-2002-9969",
+      "title2",
+      "art-31",
+      "Artículo 31. Exacción del Impuesto."
     ]
   ],
   "granalla": [
@@ -28747,6 +28861,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title1",
       "art-2",
       "Artículo 2. Modificación de la Ley 43/1995, de 27 de di"
+    ],
+    [
+      "BOE-A-2002-9969",
+      "title2",
+      "art-36",
+      "Artículo 36. Impuesto sobre Actividades de Juego."
     ]
   ],
   "grandeza": [
@@ -28914,6 +29034,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
     ],
     [
       "BOE-A-2003-23935",
+      "title6",
+      "art-61",
+      "Artículo 61. Actualización de las tarifas por transmisi"
+    ],
+    [
+      "BOE-A-2002-25411",
       "title6",
       "art-61",
       "Artículo 61. Actualización de las tarifas por transmisi"
@@ -29525,6 +29651,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-31-1987-de-18-de-dic",
       "Artículo primero. Modificación de la Ley 31/1987, de 18"
+    ],
+    [
+      "BOE-A-2002-13758",
+      "title7",
+      "art-40",
+      "Artículo 40. Graduación de la cuantía de las sanciones."
     ]
   ],
   "grabado": [
@@ -30083,6 +30215,18 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title2",
       "art-1",
       "Artículo 1. Naturaleza jurídica y relaciones con la Adm"
+    ],
+    [
+      "BOE-A-2002-24906",
+      "title5",
+      "art-98",
+      "Artículo 98. Atribuciones de la Junta de Gobierno."
+    ],
+    [
+      "BOE-A-2002-24906",
+      "title5",
+      "art-111",
+      "Artículo 111. Facultades del Consejo General."
     ]
   ],
   "gravimetrica": [
@@ -30189,6 +30333,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title6",
       "art-63",
       "Artículo 63. Tipos de gravamen del ahorro."
+    ],
+    [
+      "BOE-A-2002-9969",
+      "title2",
+      "art-39",
+      "Artículo 39. Impuesto sobre Bienes Inmuebles."
     ]
   ],
   "grandezas": [
@@ -30374,6 +30524,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
     ],
     [
       "BOE-A-2003-23935",
+      "title6",
+      "art-61",
+      "Artículo 61. Actualización de las tarifas por transmisi"
+    ],
+    [
+      "BOE-A-2002-25411",
       "title6",
       "art-61",
       "Artículo 61. Actualización de las tarifas por transmisi"
@@ -31613,6 +31769,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title1",
       "art-4",
       "Artículo 4. Censo de zonas de aguas de baño."
+    ],
+    [
+      "BOE-A-2002-13981",
+      "title2",
+      "art-2",
+      "Artículo 2. Representación de la marca."
     ]
   ],
   "grande": [
@@ -32099,6 +32261,18 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title2",
       "art-8",
       "Artículo 8. Requisitos de los gastos, actividades u ope"
+    ],
+    [
+      "BOE-A-2002-9855",
+      "title1",
+      "art-4",
+      "Artículo 4. Características técnicas de la señal óptica"
+    ],
+    [
+      "BOE-A-2002-9855",
+      "title1",
+      "art-5",
+      "Artículo 5. Advertencia acústica."
     ]
   ],
   "granada": [
@@ -32371,6 +32545,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title6",
       "art-54",
       "Artículo 54. Descripción de las condecoraciones corresp"
+    ],
+    [
+      "BOE-A-2002-17522",
+      "title1",
+      "art-4",
+      "Artículo 4. Representación institucional territorial."
     ]
   ],
   "graciable": [
@@ -32939,6 +33119,18 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title3",
       "art-33",
       "Artículo 33. Exacción del impuesto."
+    ],
+    [
+      "BOE-A-2002-9969",
+      "title2",
+      "art-16",
+      "Artículo 16. Lugar de realización de las operaciones."
+    ],
+    [
+      "BOE-A-2002-9969",
+      "title2",
+      "art-28",
+      "Artículo 28. Lugar de realización de las operaciones."
     ]
   ],
   "grada": [
@@ -34133,6 +34325,18 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title3",
       "art-51",
       "Artículo 51. Junta Arbitral."
+    ],
+    [
+      "BOE-A-2002-25411",
+      "title6",
+      "art-63",
+      "Artículo 63. Cuantificación de la tasa por reserva del "
+    ],
+    [
+      "BOE-A-2002-9969",
+      "title4",
+      "art-66",
+      "Artículo 66. Funciones."
     ]
   ],
   "gradualidad": [
@@ -35149,6 +35353,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title3",
       "art-13",
       "Artículo 13. Características básicas de los ejercicios "
+    ],
+    [
+      "BOE-A-2002-21672",
+      "title1",
+      "art-3",
+      "Artículo 3. Niveles de competencia lingüística acredita"
     ]
   ],
   "griego": [

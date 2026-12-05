@@ -1115,6 +1115,18 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title2",
       "art-8",
       "Artículo 8. Construcción, integridad de estanqueidad y "
+    ],
+    [
+      "BOE-A-2002-12994",
+      "title1",
+      "art-4",
+      "Artículo 4. Régimen jurídico de protección."
+    ],
+    [
+      "BOE-A-2002-12994",
+      "title1",
+      "art-10",
+      "Artículo 10. Régimen sancionador."
     ]
   ],
   "ambiente": [
@@ -7569,6 +7581,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title2",
       "art-13",
       "Artículo 13. Excepciones a la obligación de facilitar l"
+    ],
+    [
+      "BOE-A-2002-24906",
+      "title3",
+      "art-39",
+      "Artículo 39. Otros deberes."
     ]
   ],
   "ampliara": [
@@ -12213,6 +12231,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "art-3",
       "Artículo 3. Medidas socioeconómicas y condiciones de es"
+    ],
+    [
+      "BOE-A-2002-19488",
+      "title2",
+      "art-1",
+      "Artículo 1. De la Fisioterapia."
     ]
   ],
   "ampliando": [
@@ -12475,6 +12499,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title7",
       "art-44",
       "Artículo 44. Procedimiento Sancionador."
+    ],
+    [
+      "BOE-A-2002-20823",
+      "title1",
+      "articulo-cuarto",
+      "Artículo cuarto."
     ]
   ],
   "ampliables": [
@@ -14945,6 +14975,18 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title6",
       "art-16",
       "Artículo 16. Etiquetado."
+    ],
+    [
+      "BOE-A-2002-15090",
+      "title7",
+      "art-14",
+      "Artículo 14. Descripción de las condecoraciones corresp"
+    ],
+    [
+      "BOE-A-2002-9855",
+      "title1",
+      "art-3",
+      "Artículo 3. Código de señales ópticas."
     ]
   ],
   "ampara": [
@@ -16161,6 +16203,18 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "art-6",
       "Artículo 6. Contenido básico."
+    ],
+    [
+      "BOE-A-2002-23037",
+      "title3",
+      "art-12",
+      "Artículo 12. Cuantía de la pensión de jubilación parcia"
+    ],
+    [
+      "BOE-A-2002-13981",
+      "title2",
+      "art-2",
+      "Artículo 2. Representación de la marca."
     ]
   ],
   "amortizacion": [
@@ -19235,6 +19289,36 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title6",
       "art-58",
       "Artículo 58. Coeficiente de corrección monetaria."
+    ],
+    [
+      "BOE-A-2002-25411",
+      "title1",
+      "art-10",
+      "Artículo 10. Competencias específicas en materia de mod"
+    ],
+    [
+      "BOE-A-2002-25411",
+      "title5",
+      "art-48",
+      "Artículo 48. Información de la evolución de la Deuda de"
+    ],
+    [
+      "BOE-A-2002-25411",
+      "title6",
+      "art-57",
+      "Artículo 57. Coeficientes de actualización del valor de"
+    ],
+    [
+      "BOE-A-2002-25411",
+      "title6",
+      "art-58",
+      "Artículo 58. Coeficiente de corrección monetaria."
+    ],
+    [
+      "BOE-A-2002-24906",
+      "title5",
+      "art-111",
+      "Artículo 111. Facultades del Consejo General."
     ]
   ],
   "ampliada": [
@@ -21547,6 +21631,18 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2002-24906",
+      "title5",
+      "art-111",
+      "Artículo 111. Facultades del Consejo General."
+    ],
+    [
+      "BOE-A-2002-21672",
+      "title1",
+      "art-3",
+      "Artículo 3. Niveles de competencia lingüística acredita"
     ]
   ],
   "amplie": [
@@ -25689,6 +25785,36 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title6",
       "art-47",
       "Artículo 47. Registro administrativo."
+    ],
+    [
+      "BOE-A-2003-1211",
+      "title6",
+      "art-31",
+      "Artículo 31. Sanciones aplicables."
+    ],
+    [
+      "BOE-A-2002-24906",
+      "title4",
+      "art-63",
+      "Artículo 63. Clases de sanciones disciplinarias."
+    ],
+    [
+      "BOE-A-2002-24906",
+      "title4",
+      "art-68",
+      "Artículo 68. Sanciones."
+    ],
+    [
+      "BOE-A-2002-24906",
+      "title4",
+      "art-75",
+      "Artículo 75. Anotación de las sanciones: caducidad."
+    ],
+    [
+      "BOE-A-2002-19488",
+      "title5",
+      "art-55",
+      "Artículo 55. Sanciones."
     ]
   ],
   "amparada": [
@@ -26243,6 +26369,18 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title6",
       "art-18",
       "Artículo 18. Albarán."
+    ],
+    [
+      "BOE-A-2003-1211",
+      "title2",
+      "art-1",
+      "Artículo 1. Configuración y naturaleza jurídica del Col"
+    ],
+    [
+      "BOE-A-2002-23340",
+      "title2",
+      "art-4",
+      "Artículo 4. Inscripción y registro de los operadores."
     ]
   ],
   "amortizadas": [
@@ -27649,6 +27787,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2002-18099",
+      "title1",
+      "art-18",
+      "Artículo 18. Ejecución y puesta en servicio de las inst"
     ]
   ],
   "amparar": [
@@ -32509,6 +32653,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-29-1994-de-24-de-nov",
       "Artículo primero. Modificación de la Ley 29/1994, de 24"
+    ],
+    [
+      "BOE-A-2002-10337",
+      "title4",
+      "art-25",
+      "Artículo 25. Gastos de instalación del personal destina"
     ]
   ],
   "amonico": [
@@ -32727,6 +32877,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "articulo-primero",
       "Artículo primero."
+    ],
+    [
+      "BOE-A-2002-8628",
+      "title1",
+      "art-4",
+      "Artículo 4. Funciones del Centro Nacional de Inteligenc"
     ]
   ],
   "amarilla": [

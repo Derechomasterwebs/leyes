@@ -8,5 +8,13 @@ window.BOE_SEARCH_SHARDS["t3"] = {
       "art-2",
       "Artículo 2. Ámbito de aplicación."
     ]
+  ],
+  "t30": [
+    [
+      "BOE-A-2002-25411",
+      "title6",
+      "art-63",
+      "Artículo 63. Cuantificación de la tasa por reserva del "
+    ]
   ]
 };

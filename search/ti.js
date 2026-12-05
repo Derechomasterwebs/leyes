@@ -12339,6 +12339,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title1",
       "art-7",
       "Artículo 7. Medidas provisionales."
+    ],
+    [
+      "BOE-A-2002-25411",
+      "title6",
+      "art-63",
+      "Artículo 63. Cuantificación de la tasa por reserva del "
     ]
   ],
   "tiempos": [
@@ -13633,6 +13639,18 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title1",
       "art-1",
       "Artículo 1. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2002-20823",
+      "title1",
+      "articulo-cuarto",
+      "Artículo cuarto."
+    ],
+    [
+      "BOE-A-2002-20823",
+      "title1",
+      "articulo-quinto",
+      "Artículo quinto."
     ]
   ],
   "titulados": [
@@ -15301,6 +15319,24 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title7",
       "art-67",
       "Artículo 67. Tipificación de las infracciones."
+    ],
+    [
+      "BOE-A-2003-1211",
+      "title6",
+      "art-30",
+      "Artículo 30. Tipificación de infracciones."
+    ],
+    [
+      "BOE-A-2002-20823",
+      "title1",
+      "articulo-primero",
+      "Artículo primero."
+    ],
+    [
+      "BOE-A-2002-15766",
+      "title1",
+      "art-10",
+      "Artículo 10. Infracciones y sanciones."
     ]
   ],
   "tipicidad": [
@@ -16059,6 +16095,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title5",
       "art-102",
       "Artículo 102. Modificación de la Ley 42/1994, de 30 de "
+    ],
+    [
+      "BOE-A-2002-25411",
+      "title1",
+      "art-6",
+      "Artículo 6. De los presupuestos de los entes referidos "
     ]
   ],
   "tiendas": [
@@ -16343,6 +16385,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title1",
       "art-5",
       "Artículo 5. Establecimientos con régimen especial de ho"
+    ],
+    [
+      "BOE-A-2002-9969",
+      "title2",
+      "art-21",
+      "Artículo 21. Normativa aplicable."
     ]
   ],
   "tiendan": [
@@ -22155,6 +22203,30 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title5",
       "art-15",
       "Artículo 15. Otras sanciones"
+    ],
+    [
+      "BOE-A-2002-24244",
+      "title4",
+      "articulo-quinto-modificacion-de-la-ley-sobre-infracciones-y-",
+      "Artículo quinto. Modificación de la Ley sobre Infraccio"
+    ],
+    [
+      "BOE-A-2002-20823",
+      "title1",
+      "articulo-tercero",
+      "Artículo tercero."
+    ],
+    [
+      "BOE-A-2002-13758",
+      "title7",
+      "art-44",
+      "Artículo 44. Concurrencia de infracciones y sanciones."
+    ],
+    [
+      "BOE-A-2002-12994",
+      "title1",
+      "art-10",
+      "Artículo 10. Régimen sancionador."
     ]
   ],
   "tie": [
@@ -22871,6 +22943,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto de la ley."
+    ],
+    [
+      "BOE-A-2002-13981",
+      "title2",
+      "art-2",
+      "Artículo 2. Representación de la marca."
     ]
   ],
   "titulado": [
@@ -23551,6 +23629,18 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title1",
       "art-3",
       "Artículo 3. Ámbito de actuación de la función inspector"
+    ],
+    [
+      "BOE-A-2002-23340",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2002-21181",
+      "title1",
+      "art-4",
+      "Artículo 4. Obligaciones de los titulados españoles."
     ]
   ],
   "ticket": [
@@ -25150,6 +25240,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
     ],
     [
       "BOE-A-2003-23935",
+      "title6",
+      "art-63",
+      "Artículo 63. Cuantificación de la tasa por reserva del "
+    ],
+    [
+      "BOE-A-2002-25411",
       "title6",
       "art-63",
       "Artículo 63. Cuantificación de la tasa por reserva del "

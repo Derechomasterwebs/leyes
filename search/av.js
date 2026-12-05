@@ -4479,6 +4479,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title5",
       "art-29",
       "Artículo 29. Competencias de la Junta General."
+    ],
+    [
+      "BOE-A-2002-19488",
+      "title3",
+      "art-34",
+      "Artículo 34. Condiciones de elegibilidad y derecho al v"
     ]
   ],
   "avalados": [
@@ -4721,6 +4727,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title4",
       "art-64",
       "Artículo 64. Modificación de la Ley 39/1988, de 28 de d"
+    ],
+    [
+      "BOE-A-2002-25411",
+      "title5",
+      "art-52",
+      "Artículo 52. Avales para garantizar valores de renta fi"
     ]
   ],
   "avanza": [
@@ -7327,6 +7339,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title1",
       "art-1",
       "Artículo segundo. Modificaciones del Reglamento del Imp"
+    ],
+    [
+      "BOE-A-2002-18099",
+      "title1",
+      "art-16",
+      "Artículo 16. Instalaciones interiores o receptoras."
     ]
   ],
   "aviones": [
@@ -7811,6 +7829,18 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title4",
       "art-21",
       "Artículo 21. Emisión de ruido de las aeronaves subsónic"
+    ],
+    [
+      "BOE-A-2003-1211",
+      "title3",
+      "art-7",
+      "Artículo 7. Condiciones de ingreso en el Colegio."
+    ],
+    [
+      "BOE-A-2002-10337",
+      "title2",
+      "art-17",
+      "Artículo 17. Indemnizaciones por gastos de viaje."
     ]
   ],
   "aviacion": [
@@ -9425,6 +9455,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title2",
       "art-13",
       "Artículo 13. Módulo económico de distribución de fondos"
+    ],
+    [
+      "BOE-A-2002-25411",
+      "title2",
+      "art-13",
+      "Artículo 13. Módulo económico de distribución de fondos"
     ]
   ],
   "averiguacion": [
@@ -10051,6 +10087,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title2",
       "art-14",
       "Artículo 14. Transferencias a la Cuenta de Fondos Provi"
+    ],
+    [
+      "BOE-A-2002-20823",
+      "title1",
+      "articulo-primero",
+      "Artículo primero."
     ]
   ],
   "avenidas": [
@@ -11165,6 +11207,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title4",
       "art-24",
       "Artículo 24. Documentación complementaria."
+    ],
+    [
+      "BOE-A-2002-21671",
+      "title3",
+      "art-3",
+      "Artículo 3. Fines."
     ]
   ],
   "avanzados": [
@@ -13287,6 +13335,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title5",
       "art-229",
       "Artículo 229. Presentación de las mercancías para su em"
+    ],
+    [
+      "BOE-A-2002-24906",
+      "title3",
+      "art-41",
+      "Artículo 41. Entrada y registro en oficina de procurado"
     ]
   ],
   "averia": [
@@ -15467,6 +15521,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title5",
       "art-49",
       "Artículo 49. Importe de los avales del Estado."
+    ],
+    [
+      "BOE-A-2002-25411",
+      "title5",
+      "art-49",
+      "Artículo 49. Importe de los avales del Estado."
     ]
   ],
   "avise": [
@@ -15745,6 +15805,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2002-17522",
+      "title1",
+      "art-4",
+      "Artículo 4. Representación institucional territorial."
     ]
   ],
   "averiguando": [
@@ -16105,6 +16171,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title10",
       "art-162",
       "Artículo 162. Normas generales."
+    ],
+    [
+      "BOE-A-2002-24045",
+      "title2",
+      "art-10",
+      "Artículo 10. Avisador."
     ]
   ],
   "averiada": [
@@ -17101,6 +17173,18 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title14",
       "art-22-2",
       "Artículo 22. Trasvase a/o desde equipos de transporte."
+    ],
+    [
+      "BOE-A-2002-24045",
+      "title2",
+      "art-5",
+      "Artículo 5. Composición de la ONE."
+    ],
+    [
+      "BOE-A-2002-24045",
+      "title2",
+      "art-10",
+      "Artículo 10. Avisador."
     ]
   ],
   "avisa": [

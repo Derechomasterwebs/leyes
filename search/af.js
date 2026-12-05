@@ -12159,6 +12159,18 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title1",
       "art-5",
       "Artículo 5. Requisitos de los centros."
+    ],
+    [
+      "BOE-A-2002-23340",
+      "title2",
+      "art-4",
+      "Artículo 4. Inscripción y registro de los operadores."
+    ],
+    [
+      "BOE-A-2002-19488",
+      "title2",
+      "art-2",
+      "Artículo 2. De los fisioterapeutas."
     ]
   ],
   "afinidad": [
@@ -15299,6 +15311,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title8",
       "art-45",
       "Artículo 45. Suspensión, sobreseimiento y reanudación d"
+    ],
+    [
+      "BOE-A-2002-12889",
+      "title1",
+      "art-3",
+      "Artículo 3. Régimen presupuestario."
     ]
   ],
   "afiliado": [
@@ -15627,6 +15645,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title3",
       "art-38",
       "Artículo 38. Exacción por la Comunidad Foral de Navarra"
+    ],
+    [
+      "BOE-A-2002-9969",
+      "title2",
+      "art-31",
+      "Artículo 31. Exacción del Impuesto."
     ]
   ],
   "afiliadas": [
@@ -16237,6 +16261,18 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title20",
       "art-68",
       "Artículo 68. Procedimiento."
+    ],
+    [
+      "BOE-A-2002-20823",
+      "title1",
+      "articulo-primero",
+      "Artículo primero."
+    ],
+    [
+      "BOE-A-2002-13981",
+      "title10",
+      "art-61",
+      "Artículo 61. Examen de fondo de la solicitud de nulidad"
     ]
   ],
   "afectarse": [
@@ -17149,6 +17185,18 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title2",
       "art-12",
       "Artículo 12. Información y confidencialidad."
+    ],
+    [
+      "BOE-A-2002-24906",
+      "title5",
+      "art-98",
+      "Artículo 98. Atribuciones de la Junta de Gobierno."
+    ],
+    [
+      "BOE-A-2002-13758",
+      "title2",
+      "art-18",
+      "Artículo 18. Códigos de conducta."
     ]
   ],
   "afronta": [
@@ -20913,6 +20961,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title4",
       "art-43",
       "Artículo 43. Comisión Permanente."
+    ],
+    [
+      "BOE-A-2002-19488",
+      "title3",
+      "art-45",
+      "Artículo 45. Régimen general y competencias."
     ]
   ],
   "aforo": [
@@ -23297,6 +23351,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title1",
       "articulo-sexto",
       "Artículo sexto."
+    ],
+    [
+      "BOE-A-2002-20823",
+      "title1",
+      "articulo-primero",
+      "Artículo primero."
     ]
   ],
   "afianzase": [
@@ -23741,6 +23801,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title6",
       "art-63",
       "Artículo 63. Cuantificación de la tasa por reserva del "
+    ],
+    [
+      "BOE-A-2002-25411",
+      "title6",
+      "art-63",
+      "Artículo 63. Cuantificación de la tasa por reserva del "
     ]
   ],
   "afianzar": [
@@ -23899,6 +23965,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title1",
       "art-6",
       "Artículo 6. Centros escolares."
+    ],
+    [
+      "BOE-A-2002-20823",
+      "title1",
+      "articulo-primero",
+      "Artículo primero."
     ]
   ],
   "afinidades": [
@@ -24835,6 +24907,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title2",
       "art-1",
       "Artículo 1. Contenido de la solicitud de registro."
+    ],
+    [
+      "BOE-A-2002-24244",
+      "title5",
+      "articulo-sexto-modificacion-de-la-ley-de-procedimiento-labor",
+      "Artículo sexto. Modificación de la Ley de Procedimiento"
     ]
   ],
   "afirmativa": [
@@ -25731,6 +25809,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title3",
       "art-23",
       "Artículo 23. Obligaciones relativas al cierre y al peri"
+    ],
+    [
+      "BOE-A-2002-13758",
+      "title7",
+      "art-38",
+      "Artículo 38. Infracciones."
     ]
   ],
   "afectarlas": [
@@ -25893,6 +25977,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title54",
       "art-969",
       "Artículo 969."
+    ],
+    [
+      "BOE-A-2002-20823",
+      "title1",
+      "articulo-tercero",
+      "Artículo tercero."
     ]
   ],
   "afd539": [
@@ -26067,6 +26157,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title1",
       "art-3",
       "Artículo 3. Objetivos específicos de las enseñanzas pro"
+    ],
+    [
+      "BOE-A-2002-24045",
+      "title2",
+      "art-6",
+      "Artículo 6. Violín-Concertino."
     ]
   ],
   "aforados": [
@@ -26389,6 +26485,14 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title1",
       "art-2",
       "Artículo 2. Adopción de los acuerdos por la Comisión de"
+    ]
+  ],
+  "afinar": [
+    [
+      "BOE-A-2002-24045",
+      "title2",
+      "art-6",
+      "Artículo 6. Violín-Concertino."
     ]
   ]
 };

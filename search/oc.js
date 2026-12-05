@@ -1563,6 +1563,18 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title2",
       "art-27",
       "Artículo 27. Distancias."
+    ],
+    [
+      "BOE-A-2002-21183",
+      "title2",
+      "art-6",
+      "Artículo 6. El Consejero de Educación."
+    ],
+    [
+      "BOE-A-2002-10337",
+      "title4",
+      "art-26",
+      "Artículo 26. Normas particulares sobre traslados al ext"
     ]
   ],
   "oceanografia": [
@@ -6569,6 +6581,18 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title5",
       "art-13",
       "Artículo 13. Infracciones."
+    ],
+    [
+      "BOE-A-2003-1211",
+      "title6",
+      "art-30",
+      "Artículo 30. Tipificación de infracciones."
+    ],
+    [
+      "BOE-A-2002-19488",
+      "title5",
+      "art-53",
+      "Artículo 53. Faltas graves."
     ]
   ],
   "ocupada": [
@@ -7147,6 +7171,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title1",
       "art-4",
       "Artículo 4. Modificación de la Ley 27/1992, de 24 de no"
+    ],
+    [
+      "BOE-A-2002-24244",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-general-de-la-seguri",
+      "Artículo primero. Modificación de la Ley General de la "
     ]
   ],
   "ocasione": [
@@ -8001,6 +8031,18 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title2",
       "art-8",
       "Artículo 8. Instalaciones equipadas con caldera mixta."
+    ],
+    [
+      "BOE-A-2002-22187",
+      "title2",
+      "art-5",
+      "Artículo 5. Responsabilidades."
+    ],
+    [
+      "BOE-A-2002-18099",
+      "title1",
+      "art-27",
+      "Artículo 27. Accidentes."
     ]
   ],
   "ocupabilidad": [
@@ -8171,6 +8213,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title1",
       "art-16",
       "Artículo 16. Entidades autorizadas a colaborar en la ge"
+    ],
+    [
+      "BOE-A-2002-24244",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-general-de-la-seguri",
+      "Artículo primero. Modificación de la Ley General de la "
     ]
   ],
   "ocupacional": [
@@ -8575,6 +8623,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title2",
       "art-46",
       "Artículo 46. Modificación del texto refundido de la Ley"
+    ],
+    [
+      "BOE-A-2002-24244",
+      "title4",
+      "articulo-quinto-modificacion-de-la-ley-sobre-infracciones-y-",
+      "Artículo quinto. Modificación de la Ley sobre Infraccio"
     ]
   ],
   "ocupaciones": [
@@ -19251,6 +19305,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2002-22542",
+      "title7",
+      "art-36",
+      "Artículo 36. Infracciones."
     ]
   ],
   "ocurridas": [
@@ -20407,6 +20467,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title4",
       "art-71",
       "Artículo 71. Modificación del texto articulado de la Le"
+    ],
+    [
+      "BOE-A-2002-15090",
+      "title5",
+      "art-10",
+      "Artículo 10. Imposición."
     ]
   ],
   "oculten": [
@@ -22469,6 +22535,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title1",
       "art-2",
       "Artículo 2. Incapacidad permanente."
+    ],
+    [
+      "BOE-A-2002-23037",
+      "title2",
+      "art-7",
+      "Artículo 7. Base reguladora."
     ]
   ],
   "occitana": [
@@ -23927,6 +23999,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title3",
       "articulo-decimo-delimitacion-del-medio-fundamental-de-vida-a",
       "Artículo décimo. Delimitación del medio fundamental de "
+    ],
+    [
+      "BOE-A-2002-10337",
+      "title5",
+      "art-33",
+      "Artículo 33. Asistencias por la colaboración en activid"
     ]
   ],
   "octiesdecies": [
@@ -24557,6 +24635,18 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title1",
       "art-4",
       "Artículo 4. Funcionamiento."
+    ],
+    [
+      "BOE-A-2002-24906",
+      "title5",
+      "art-83",
+      "Artículo 83. Previsiones honoríficas y protocolarias."
+    ],
+    [
+      "BOE-A-2002-10183",
+      "title1",
+      "art-6",
+      "Artículo 6. Instrucción y adiestramiento."
     ]
   ],
   "ocasionan": [
@@ -27347,6 +27437,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title4",
       "art-5",
       "Artículo 5. Servicio activo."
+    ],
+    [
+      "BOE-A-2002-20823",
+      "title1",
+      "articulo-primero",
+      "Artículo primero."
     ]
   ],
   "ocurrido": [
@@ -30505,6 +30601,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title2",
       "art-4",
       "Artículo 4. Modificación de la Ley 34/2002, de 11 de ju"
+    ],
+    [
+      "BOE-A-2002-13758",
+      "title3",
+      "art-20",
+      "Artículo 20. Información exigida sobre las comunicacion"
     ]
   ],
   "ocasionare": [
@@ -30791,6 +30893,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title5",
       "art-206",
       "Artículo 206."
+    ],
+    [
+      "BOE-A-2002-11706",
+      "title1",
+      "art-5",
+      "Artículo 5. Mantenimiento de servicios esenciales."
     ]
   ],
   "ocasionarseles": [
@@ -31107,6 +31215,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title7",
       "art-40",
       "Artículo 40. Régimen disciplinario."
+    ],
+    [
+      "BOE-A-2002-22542",
+      "title7",
+      "art-36",
+      "Artículo 36. Infracciones."
     ]
   ],
   "ocupables": [
@@ -31233,6 +31347,14 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title1",
       "art-2",
       "Artículo 2. Preparación de muestras y métodos de anális"
+    ]
+  ],
+  "ochocientas": [
+    [
+      "BOE-A-2002-23037",
+      "title2",
+      "art-3",
+      "Artículo 3. Períodos de cotización."
     ]
   ]
 };

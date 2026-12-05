@@ -17115,6 +17115,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-4",
       "Artículo 4. Obligaciones de los titulares de explotació"
+    ],
+    [
+      "BOE-A-2002-13758",
+      "title2",
+      "art-14",
+      "Artículo 14. Responsabilidad de los operadores de redes"
     ]
   ],
   "alimenticias": [
@@ -22139,6 +22145,18 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title3",
       "art-22-bis",
       "Artículo 22 bis. Obligaciones relativas a las participa"
+    ],
+    [
+      "BOE-A-2002-10183",
+      "title1",
+      "art-9",
+      "Artículo 9. Estructura y relaciones de los planes de es"
+    ],
+    [
+      "BOE-A-2002-10183",
+      "title1",
+      "art-15",
+      "Artículo 15. De los diferentes planes de estudios, segú"
     ]
   ],
   "altas": [
@@ -23361,6 +23379,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title4",
       "art-25",
       "Artículo 25. Contenido del escrito de oposición."
+    ],
+    [
+      "BOE-A-2002-13981",
+      "title10",
+      "art-63",
+      "Artículo 63. Prueba de uso en las solicitudes de nulida"
     ]
   ],
   "alegado": [
@@ -23729,6 +23753,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title5",
       "art-38",
       "Artículo 38. Interesados."
+    ],
+    [
+      "BOE-A-2002-20823",
+      "title1",
+      "articulo-primero",
+      "Artículo primero."
     ]
   ],
   "alternativa": [
@@ -27265,6 +27295,18 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-7",
       "Artículo 7. Procedimiento para la actualización del reg"
+    ],
+    [
+      "BOE-A-2003-1211",
+      "title3",
+      "art-9",
+      "Artículo 9. Pérdida de la condición de colegiado."
+    ],
+    [
+      "BOE-A-2002-13758",
+      "title2",
+      "art-8",
+      "Artículo 8. Restricciones a la prestación de servicios "
     ]
   ],
   "alegada": [
@@ -30409,6 +30451,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title4",
       "art-90",
       "Artículo 90. Exclusión de viajeros."
+    ],
+    [
+      "BOE-A-2002-12994",
+      "title1",
+      "art-4",
+      "Artículo 4. Régimen jurídico de protección."
     ]
   ],
   "alcanzados": [
@@ -31179,6 +31227,18 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title5",
       "art-129",
       "Artículo 129. Modificación del texto refundido de la Le"
+    ],
+    [
+      "BOE-A-2002-21671",
+      "title4",
+      "art-6",
+      "Artículo 6. El Consejo."
+    ],
+    [
+      "BOE-A-2002-21671",
+      "title4",
+      "art-8",
+      "Artículo 8. El Director"
     ]
   ],
   "alcanzarse": [
@@ -32263,6 +32323,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-2",
       "Artículo 2. Centro de Información y Red de Creación de "
+    ],
+    [
+      "BOE-A-2002-9969",
+      "title2",
+      "art-29",
+      "Artículo 29. Gestión e inspección del Impuesto."
     ]
   ],
   "alegar": [
@@ -35067,6 +35133,18 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title8",
       "art-101-ter",
       "Artículo 101 ter. Infracciones de productos cosméticos "
+    ],
+    [
+      "BOE-A-2002-13758",
+      "title2",
+      "art-12-ter",
+      "Artículo 12 ter. Obligaciones relativas a la portabilid"
+    ],
+    [
+      "BOE-A-2002-13758",
+      "title2",
+      "art-15",
+      "Artículo 15. Responsabilidad de los prestadores de serv"
     ]
   ],
   "almacenaran": [
@@ -44235,6 +44313,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title3",
       "art-12",
       "Artículo 12. Puesta en práctica de estas medidas."
+    ],
+    [
+      "BOE-A-2002-13248",
+      "title1",
+      "art-2",
+      "Artículo 2. Enólogo."
     ]
   ],
   "altera": [
@@ -44429,6 +44513,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title10",
       "art-44",
       "Artículo 44. Inscripción en el Registro."
+    ],
+    [
+      "BOE-A-2002-10337",
+      "title2",
+      "art-3",
+      "Artículo 3. Definición de las comisiones de servicio co"
     ]
   ],
   "alterado": [
@@ -46821,6 +46911,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title3",
       "art-10",
       "Artículo 10. Carga de la prueba."
+    ],
+    [
+      "BOE-A-2002-13981",
+      "title10",
+      "art-63",
+      "Artículo 63. Prueba de uso en las solicitudes de nulida"
     ]
   ],
   "alusiones": [
@@ -48027,6 +48123,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-4",
       "Artículo 4. Atribuciones competenciales."
+    ],
+    [
+      "BOE-A-2002-19488",
+      "title3",
+      "art-16",
+      "Artículo 16. Reuniones."
     ]
   ],
   "alza": [
@@ -49351,6 +49453,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-19",
       "Artículo 19. Prestaciones familiares de la Seguridad So"
+    ],
+    [
+      "BOE-A-2002-10903",
+      "title1",
+      "art-2",
+      "Artículo 2. Ayudas sociales."
     ]
   ],
   "alterando": [
@@ -49831,6 +49939,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title6",
       "art-53",
       "Artículo 53. Acciones civiles que puede ejercitar el ti"
+    ],
+    [
+      "BOE-A-2002-20823",
+      "title1",
+      "articulo-tercero",
+      "Artículo tercero."
     ]
   ],
   "alzara": [
@@ -50073,6 +50187,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title8",
       "art-45",
       "Artículo 45. Suspensión, sobreseimiento y reanudación d"
+    ],
+    [
+      "BOE-A-2002-24906",
+      "title3",
+      "art-26",
+      "Artículo 26. Requerimiento de cesación en la incompatib"
     ]
   ],
   "alcanzan": [
@@ -51865,6 +51985,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title5",
       "art-19",
       "Artículo 19. Personal militar que participe en navegaci"
+    ],
+    [
+      "BOE-A-2002-10337",
+      "title2",
+      "art-15",
+      "Artículo 15. Cuantía de los pluses."
     ]
   ],
   "alojarlos": [
@@ -52001,6 +52127,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-4",
       "Artículo 4. Obligaciones de los titulares de explotació"
+    ],
+    [
+      "BOE-A-2002-13758",
+      "title2",
+      "art-12-ter",
+      "Artículo 12 ter. Obligaciones relativas a la portabilid"
     ]
   ],
   "alojados": [
@@ -53277,6 +53409,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title2",
       "art-20",
       "Artículo 20. Prestaciones en beneficio de la comunidad."
+    ],
+    [
+      "BOE-A-2002-24906",
+      "title3",
+      "art-39",
+      "Artículo 39. Otros deberes."
     ]
   ],
   "alojamiento": [
@@ -54713,6 +54851,18 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title3",
       "art-40",
       "Artículo 40. Exacción de los tributos y normativa aplic"
+    ],
+    [
+      "BOE-A-2002-9969",
+      "title2",
+      "art-10",
+      "Artículo 10. Retenciones e ingresos a cuenta por determ"
+    ],
+    [
+      "BOE-A-2002-9969",
+      "title2",
+      "art-37",
+      "Artículo 37. Otros tributos sobre el juego."
     ]
   ],
   "alcohol": [
@@ -60187,6 +60337,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "articulo-segundo-modificaciones-de-la-ley-organica-del-poder",
       "Artículo segundo. Modificaciones de la Ley Orgánica del"
+    ],
+    [
+      "BOE-A-2002-17522",
+      "title1",
+      "art-4",
+      "Artículo 4. Representación institucional territorial."
     ]
   ],
   "alcanzable": [
@@ -63451,6 +63607,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title4",
       "art-33",
       "Artículo 33. Motivos de oposición y legitimación para o"
+    ],
+    [
+      "BOE-A-2002-20823",
+      "title1",
+      "articulo-tercero",
+      "Artículo tercero."
     ]
   ],
   "alcanzando": [
@@ -63657,6 +63819,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title7",
       "art-131",
       "Artículo 131. Fondos de Compensación Interterritorial."
+    ],
+    [
+      "BOE-A-2002-22187",
+      "title2",
+      "art-3",
+      "Artículo 3. Obligaciones del titular del aparcamiento."
     ]
   ],
   "alegasen": [
@@ -63891,6 +64059,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "articulo-segundo-modificacion-de-la-ley-organica-6-1985-de-1",
       "Artículo segundo. Modificación de la Ley Orgánica 6/198"
+    ],
+    [
+      "BOE-A-2002-17522",
+      "title1",
+      "art-4",
+      "Artículo 4. Representación institucional territorial."
     ]
   ],
   "aldaia": [
@@ -66601,6 +66775,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title2",
       "art-3",
       "Artículo 3. Elementos que integran la infraestructura f"
+    ],
+    [
+      "BOE-A-2002-18099",
+      "title1",
+      "art-9",
+      "Artículo 9. Instalaciones de alumbrado exterior."
     ]
   ],
   "alcantarillado": [
@@ -69147,6 +69327,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title5",
       "art-71",
       "Artículo 71. Clausura o cierre del biobanco."
+    ],
+    [
+      "BOE-A-2002-13758",
+      "title4",
+      "art-27",
+      "Artículo 27. Obligaciones previas a la contratación."
     ]
   ],
   "alivio": [
@@ -69805,6 +69991,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-2",
       "Artículo 2. Del ámbito de actuación y funciones del Cen"
+    ],
+    [
+      "BOE-A-2002-13758",
+      "title2",
+      "art-16",
+      "Artículo 16. Responsabilidad de los prestadores de serv"
     ]
   ],
   "alianzas": [
@@ -71263,6 +71455,18 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title3",
       "art-13",
       "Artículo 13. Condicionantes para el acceso."
+    ],
+    [
+      "BOE-A-2002-15888",
+      "title1",
+      "art-3",
+      "Artículo 3. Reconocimiento de transformadores."
+    ],
+    [
+      "BOE-A-2002-15888",
+      "title1",
+      "art-4",
+      "Artículo 4. Comunicaciones para participar en los regím"
     ]
   ],
   "aludidas": [
@@ -73549,6 +73753,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title4",
       "art-41",
       "Artículo 41. Medidas cautelares."
+    ],
+    [
+      "BOE-A-2002-20823",
+      "title1",
+      "articulo-primero",
+      "Artículo primero."
     ]
   ],
   "alegaren": [
@@ -74849,6 +75059,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2002-13758",
+      "title2",
+      "art-16",
+      "Artículo 16. Responsabilidad de los prestadores de serv"
     ]
   ],
   "alimentarias": [
@@ -75535,6 +75751,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-10",
       "Artículo 10. Competencias específicas en materia de mod"
+    ],
+    [
+      "BOE-A-2002-25411",
+      "title1",
+      "art-10",
+      "Artículo 10. Competencias específicas en materia de mod"
     ]
   ],
   "alineacion": [
@@ -76149,6 +76371,24 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title5",
       "art-6-2",
       "Artículo 6. Condiciones de almacenamiento."
+    ],
+    [
+      "BOE-A-2002-13758",
+      "title2",
+      "art-15",
+      "Artículo 15. Responsabilidad de los prestadores de serv"
+    ],
+    [
+      "BOE-A-2002-13758",
+      "title4",
+      "art-28",
+      "Artículo 28. Información posterior a la celebración del"
+    ],
+    [
+      "BOE-A-2002-10573",
+      "title3",
+      "art-14",
+      "Artículo 14. Requisitos exigidos para el traslado."
     ]
   ],
   "alteradores": [
@@ -76779,6 +77019,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title3",
       "art-12",
       "Artículo 12. Planes de control."
+    ],
+    [
+      "BOE-A-2002-25411",
+      "title6",
+      "art-63",
+      "Artículo 63. Cuantificación de la tasa por reserva del "
     ]
   ],
   "alineamiento": [
@@ -79341,6 +79587,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title5",
       "art-123",
       "Artículo 123. Declaración de urgente ocupación de deter"
+    ],
+    [
+      "BOE-A-2002-17522",
+      "title1",
+      "art-4",
+      "Artículo 4. Representación institucional territorial."
     ]
   ],
   "almadraba": [
@@ -80469,6 +80721,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-34-1998-de-7-de-octubr",
       "Artículo único. Modificación de la Ley 34/1998, de 7 de"
+    ],
+    [
+      "BOE-A-2002-18099",
+      "title1",
+      "art-2",
+      "Artículo 2. Campo de aplicación."
     ]
   ],
   "alimentarse": [
@@ -83153,6 +83411,18 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title2",
       "art-26",
       "Artículo 26. Fuentes de energía."
+    ],
+    [
+      "BOE-A-2002-18099",
+      "title1",
+      "art-2",
+      "Artículo 2. Campo de aplicación."
+    ],
+    [
+      "BOE-A-2002-18099",
+      "title1",
+      "art-4",
+      "Artículo 4. Clasificación de las tensiones. Frecuencia "
     ]
   ],
   "alternar": [
@@ -83795,6 +84065,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-4",
       "Artículo 4. Condiciones mínimas de las explotaciones po"
+    ],
+    [
+      "BOE-A-2002-20823",
+      "title1",
+      "articulo-primero",
+      "Artículo primero."
     ]
   ],
   "alcoholemia": [
@@ -83887,6 +84163,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title2",
       "art-20",
       "Artículo 20. Comisión Estatal contra la Violencia, el R"
+    ],
+    [
+      "BOE-A-2002-20823",
+      "title1",
+      "articulo-segundo",
+      "Artículo segundo."
     ]
   ],
   "albacete": [
@@ -84087,6 +84369,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title5",
       "art-111",
       "Artículo 111. Declaración de interés general de determi"
+    ],
+    [
+      "BOE-A-2002-17522",
+      "title1",
+      "art-4",
+      "Artículo 4. Representación institucional territorial."
     ]
   ],
   "algeciras": [
@@ -85679,6 +85967,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-16-1987-de-30-de-jul",
       "Artículo primero. Modificación de la Ley 16/1987, de 30"
+    ],
+    [
+      "BOE-A-2002-9969",
+      "title2",
+      "art-34",
+      "Artículo 34. Normativa aplicable y exacción del impuest"
     ]
   ],
   "almidon": [
@@ -85923,6 +86217,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title2",
       "art-20",
       "Artículo 20. Planes nacionales."
+    ],
+    [
+      "BOE-A-2002-15766",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "alferez": [
@@ -86758,6 +87058,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
     ],
     [
       "BOE-A-2003-23935",
+      "title6",
+      "art-63",
+      "Artículo 63. Cuantificación de la tasa por reserva del "
+    ],
+    [
+      "BOE-A-2002-25411",
       "title6",
       "art-63",
       "Artículo 63. Cuantificación de la tasa por reserva del "
@@ -87645,6 +87951,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title4",
       "art-39",
       "Artículo 39. Limitación del señalamiento inicial de las"
+    ],
+    [
+      "BOE-A-2002-25411",
+      "title4",
+      "art-39",
+      "Artículo 39. Limitación del señalamiento inicial de las"
     ]
   ],
   "aliscafos": [
@@ -87789,6 +88101,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title2",
       "art-7",
       "Artículo 7. Condiciones sobre ubicación y separación sa"
+    ],
+    [
+      "BOE-A-2002-18099",
+      "title1",
+      "art-15",
+      "Artículo 15. Acometidas e instalaciones de enlace."
     ]
   ],
   "alcalino": [
@@ -88819,6 +89137,18 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title2",
       "art-5",
       "Artículo 5. Concepto y delimitación."
+    ],
+    [
+      "BOE-A-2002-23340",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2002-9969",
+      "title2",
+      "art-23-quinquies",
+      "Artículo 23 quinquies. Normativa aplicable y exacción d"
     ]
   ],
   "alfalfa": [
@@ -90005,6 +90335,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2002-18099",
+      "title1",
+      "art-15",
+      "Artículo 15. Acometidas e instalaciones de enlace."
     ]
   ],
   "alineara": [
@@ -90075,6 +90411,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-7",
       "Artículo 7. Mantenimiento de instalaciones y aparatos. "
+    ],
+    [
+      "BOE-A-2002-18099",
+      "title1",
+      "art-16",
+      "Artículo 16. Instalaciones interiores o receptoras."
     ]
   ],
   "alelado": [
@@ -90182,6 +90524,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
     ],
     [
       "BOE-A-2003-23935",
+      "title1",
+      "art-6",
+      "Artículo 6. De los presupuestos de los entes referidos "
+    ],
+    [
+      "BOE-A-2002-25411",
       "title1",
       "art-6",
       "Artículo 6. De los presupuestos de los entes referidos "
@@ -90323,6 +90671,42 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title7",
       "art-36",
       "Artículo 36. Creación del Sistema nacional para la segu"
+    ],
+    [
+      "BOE-A-2002-25411",
+      "title2",
+      "art-16",
+      "Artículo 16. Generaciones de créditos en los Presupuest"
+    ],
+    [
+      "BOE-A-2002-13758",
+      "title6",
+      "art-35",
+      "Artículo 35. Supervisión y control."
+    ],
+    [
+      "BOE-A-2002-13758",
+      "title6",
+      "art-35-bis",
+      "Artículo 35 bis. Registro nacional de organizaciones re"
+    ],
+    [
+      "BOE-A-2002-13758",
+      "title7",
+      "art-37",
+      "Artículo 37. Responsables."
+    ],
+    [
+      "BOE-A-2002-13758",
+      "title7",
+      "art-38",
+      "Artículo 38. Infracciones."
+    ],
+    [
+      "BOE-A-2002-13758",
+      "title7",
+      "art-39",
+      "Artículo 39. Sanciones."
     ]
   ],
   "alogenicas": [
@@ -90757,6 +91141,24 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-3",
       "Artículo 3. Vocales."
+    ],
+    [
+      "BOE-A-2002-24154",
+      "title1",
+      "art-4",
+      "Artículo 4. Composición."
+    ],
+    [
+      "BOE-A-2002-24154",
+      "title1",
+      "art-8",
+      "Artículo 8. Comité Ejecutivo de Salvamento Marítimo."
+    ],
+    [
+      "BOE-A-2002-17522",
+      "title1",
+      "art-4",
+      "Artículo 4. Representación institucional territorial."
     ]
   ],
   "alquilacion": [
@@ -91525,6 +91927,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title4",
       "art-55",
       "Artículo 55. Funcionamiento de la Junta de Gobierno."
+    ],
+    [
+      "BOE-A-2002-24906",
+      "title5",
+      "art-91",
+      "Artículo 91. Cese en el cargo."
     ]
   ],
   "alholva": [
@@ -92661,6 +93069,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-3",
       "Artículo 3. Vocales."
+    ],
+    [
+      "BOE-A-2002-10337",
+      "title2",
+      "art-8",
+      "Artículo 8. Régimen de resarcimiento de los altos cargo"
     ]
   ],
   "albergare": [
@@ -94219,6 +94633,38 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "articulo-segundo",
       "Artículo segundo."
+    ]
+  ],
+  "alt": [
+    [
+      "BOE-A-2002-25411",
+      "title1",
+      "art-6",
+      "Artículo 6. De los presupuestos de los entes referidos "
+    ]
+  ],
+  "alfabeticas": [
+    [
+      "BOE-A-2002-22542",
+      "title4",
+      "art-27",
+      "Artículo 27. Mesa electoral y desarrollo de la votación"
+    ]
+  ],
+  "almorzar": [
+    [
+      "BOE-A-2002-10337",
+      "title2",
+      "art-7",
+      "Artículo 7. Comisiones derivadas de la asistencia a cur"
+    ]
+  ],
+  "algebraicamente": [
+    [
+      "BOE-A-2002-9969",
+      "title3",
+      "art-59",
+      "Artículo 59. Liquidaciones provisional y definitiva."
     ]
   ]
 };

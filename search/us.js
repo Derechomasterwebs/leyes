@@ -2045,6 +2045,12 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title6",
       "art-51",
       "Artículo 51. Descripción común y uso de las condecoraci"
+    ],
+    [
+      "BOE-A-2002-15090",
+      "title7",
+      "art-14",
+      "Artículo 14. Descripción de las condecoraciones corresp"
     ]
   ],
   "uso": [
@@ -5131,6 +5137,12 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title6",
       "art-63",
       "Artículo 63. Cuantificación de la tasa por reserva del "
+    ],
+    [
+      "BOE-A-2002-25411",
+      "title6",
+      "art-63",
+      "Artículo 63. Cuantificación de la tasa por reserva del "
     ]
   ],
   "usados": [
@@ -7425,6 +7437,12 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title1",
       "art-3",
       "Artículo 3. Estimación de las emisiones de los años 200"
+    ],
+    [
+      "BOE-A-2002-13981",
+      "title2",
+      "art-2",
+      "Artículo 2. Representación de la marca."
     ]
   ],
   "usufructo": [
@@ -8347,6 +8365,12 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title10",
       "art-17",
       "Artículo 17. Modificación de la Ley 20/1991, de 7 de ju"
+    ],
+    [
+      "BOE-A-2002-18099",
+      "title1",
+      "art-4",
+      "Artículo 4. Clasificación de las tensiones. Frecuencia "
     ]
   ],
   "usarlos": [
@@ -10219,6 +10243,18 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title6",
       "art-38",
       "Artículo 38. Recursos extraordinarios."
+    ],
+    [
+      "BOE-A-2002-24906",
+      "title5",
+      "art-111",
+      "Artículo 111. Facultades del Consejo General."
+    ],
+    [
+      "BOE-A-2002-22542",
+      "title6",
+      "art-34",
+      "Artículo 34. Recursos extraordinarios."
     ]
   ],
   "usan": [
@@ -10855,6 +10891,18 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title3",
       "art-9",
       "Artículo 9. Cuantificación de las ayudas."
+    ],
+    [
+      "BOE-A-2002-18099",
+      "title1",
+      "art-4",
+      "Artículo 4. Clasificación de las tensiones. Frecuencia "
+    ],
+    [
+      "BOE-A-2002-13981",
+      "title2",
+      "art-1",
+      "Artículo 1. Contenido de la solicitud de registro."
     ]
   ],
   "usura": [
@@ -11561,6 +11609,12 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title3",
       "art-16",
       "Artículo 16. Beneficios generales en materia de viviend"
+    ],
+    [
+      "BOE-A-2002-13981",
+      "title2",
+      "art-7",
+      "Artículo 7. Reivindicación del derecho de prioridad de "
     ]
   ],
   "usb": [
@@ -12015,6 +12069,12 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title4",
       "art-68",
       "Artículo 68. Ejercicio de la recuperación de la posesió"
+    ],
+    [
+      "BOE-A-2002-19488",
+      "title3",
+      "art-38",
+      "Artículo 38. Facultades de los cargos del Consejo Gener"
     ]
   ],
   "usurpados": [

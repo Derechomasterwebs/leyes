@@ -785,6 +785,12 @@ window.BOE_SEARCH_SHARDS["ic"] = {
       "title1",
       "art-7",
       "Artículo 7. Agente financiero."
+    ],
+    [
+      "BOE-A-2002-25411",
+      "title1",
+      "art-6",
+      "Artículo 6. De los presupuestos de los entes referidos "
     ]
   ],
   "icom": [
@@ -1206,6 +1212,12 @@ window.BOE_SEARCH_SHARDS["ic"] = {
     ],
     [
       "BOE-A-2003-23935",
+      "title1",
+      "art-1",
+      "Artículo 1. Ámbito de los Presupuestos Generales del Es"
+    ],
+    [
+      "BOE-A-2002-25411",
       "title1",
       "art-1",
       "Artículo 1. Ámbito de los Presupuestos Generales del Es"
@@ -2523,6 +2535,14 @@ window.BOE_SEARCH_SHARDS["ic"] = {
       "title5",
       "art-12",
       "Artículo 12. Misión, principios y valores de las biblio"
+    ]
+  ],
+  "icono": [
+    [
+      "BOE-A-2002-9855",
+      "title1",
+      "art-4",
+      "Artículo 4. Características técnicas de la señal óptica"
     ]
   ]
 };

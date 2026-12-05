@@ -11949,6 +11949,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title3",
       "art-36",
       "Artículo 36. Junta general de acreedores."
+    ],
+    [
+      "BOE-A-2003-1211",
+      "title8",
+      "art-39",
+      "Artículo 39. Disolución del Colegio."
     ]
   ],
   "volviendo": [
@@ -13181,6 +13187,18 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title5",
       "art-24",
       "Artículo 24. Proclamación de electos y acta de proclama"
+    ],
+    [
+      "BOE-A-2003-1211",
+      "title4",
+      "art-20",
+      "Artículo 20. Junta de Gobierno."
+    ],
+    [
+      "BOE-A-2002-9969",
+      "title3",
+      "art-50",
+      "Artículo 50. Periodicidad y actualización del cupo."
     ]
   ],
   "voluntariado": [
@@ -17855,6 +17873,36 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title5",
       "art-37",
       "Artículo 37. Consecuencias de la falta de asistencia a "
+    ],
+    [
+      "BOE-A-2003-1211",
+      "title3",
+      "art-11",
+      "Artículo 11. Derechos."
+    ],
+    [
+      "BOE-A-2003-1211",
+      "title4",
+      "art-24",
+      "Artículo 24. Votación."
+    ],
+    [
+      "BOE-A-2002-22542",
+      "title4",
+      "art-27",
+      "Artículo 27. Mesa electoral y desarrollo de la votación"
+    ],
+    [
+      "BOE-A-2002-22542",
+      "title9",
+      "art-43",
+      "Artículo 43. Modificación de los Estatutos."
+    ],
+    [
+      "BOE-A-2002-19488",
+      "title3",
+      "art-34",
+      "Artículo 34. Condiciones de elegibilidad y derecho al v"
     ]
   ],
   "votarse": [
@@ -17917,6 +17965,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title6",
       "art-197-bis",
       "Artículo 197 bis. Votación separada por asuntos."
+    ],
+    [
+      "BOE-A-2002-22542",
+      "title4",
+      "art-11",
+      "Artículo 11. Desarrollo de las sesiones."
     ]
   ],
   "votaran": [
@@ -18497,6 +18551,18 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title5",
       "art-38",
       "Artículo 38."
+    ],
+    [
+      "BOE-A-2002-22542",
+      "title4",
+      "art-10",
+      "Artículo 10. Constitución, asistencia y quórum."
+    ],
+    [
+      "BOE-A-2002-22542",
+      "title4",
+      "art-27",
+      "Artículo 27. Mesa electoral y desarrollo de la votación"
     ]
   ],
   "volantes": [
@@ -21101,6 +21167,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title14",
       "art-60",
       "Artículo 60. Elecciones de los órganos colegiales."
+    ],
+    [
+      "BOE-A-2003-1211",
+      "title4",
+      "art-24",
+      "Artículo 24. Votación."
     ]
   ],
   "voluntades": [
@@ -22015,6 +22087,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2002-18099",
+      "title1",
+      "art-2",
+      "Artículo 2. Campo de aplicación."
     ]
   ],
   "vodka": [

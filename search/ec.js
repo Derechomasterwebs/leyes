@@ -10955,6 +10955,12 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title4",
       "art-40",
       "Artículo 40. Mesa de Asociaciones de Desarrollo Rural."
+    ],
+    [
+      "BOE-A-2002-12994",
+      "title1",
+      "art-7",
+      "Artículo 7. Patronato."
     ]
   ],
   "ecodiseno": [
@@ -12223,6 +12229,12 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title7",
       "art-77",
       "Artículo 77. Reparación del daño e indemnización."
+    ],
+    [
+      "BOE-A-2002-12994",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "ecr": [

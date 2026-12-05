@@ -3115,6 +3115,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title2",
       "art-11",
       "Artículo 11. Modificación del Código Civil en materia d"
+    ],
+    [
+      "BOE-A-2002-19488",
+      "title3",
+      "art-8",
+      "Artículo 8. Competencia y funciones."
     ]
   ],
   "tuviere": [
@@ -10355,6 +10361,30 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title2",
       "art-11",
       "Artículo 11. Junta de Gobierno."
+    ],
+    [
+      "BOE-A-2002-24906",
+      "title3",
+      "art-42",
+      "Artículo 42. Servicio de representación gratuita."
+    ],
+    [
+      "BOE-A-2002-24906",
+      "title5",
+      "art-98",
+      "Artículo 98. Atribuciones de la Junta de Gobierno."
+    ],
+    [
+      "BOE-A-2002-22542",
+      "title4",
+      "art-15",
+      "Artículo 15. Funciones."
+    ],
+    [
+      "BOE-A-2002-12505",
+      "title1",
+      "art-5",
+      "Artículo 5. Rectificación de deficiencias."
     ]
   ],
   "tuviese": [
@@ -13861,6 +13891,18 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title4",
       "art-43",
       "Artículo 43. Reconocimiento de complementos para mínimo"
+    ],
+    [
+      "BOE-A-2002-25411",
+      "title4",
+      "art-43",
+      "Artículo 43. Reconocimiento de complementos para mínimo"
+    ],
+    [
+      "BOE-A-2002-20823",
+      "title1",
+      "articulo-primero",
+      "Artículo primero."
     ]
   ],
   "tuviesen": [
@@ -19227,6 +19269,36 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title1",
       "art-3",
       "Artículo 3. Conceptos subvencionables."
+    ],
+    [
+      "BOE-A-2002-15766",
+      "title1",
+      "art-1",
+      "Artículo 1. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2002-15766",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2002-15766",
+      "title1",
+      "art-4",
+      "Artículo 4. Guía de consumo de combustible y emisiones "
+    ],
+    [
+      "BOE-A-2002-15766",
+      "title1",
+      "art-7",
+      "Artículo 7. Impresos de promoción."
+    ],
+    [
+      "BOE-A-2002-15766",
+      "title1",
+      "art-8",
+      "Artículo 8. Indicaciones, símbolos o inscripciones."
     ]
   ],
   "turba": [
@@ -21647,6 +21719,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title2",
       "art-10",
       "Artículo 10. Subvenciones para facilitar la movilidad g"
+    ],
+    [
+      "BOE-A-2002-10337",
+      "title2",
+      "art-17",
+      "Artículo 17. Indemnizaciones por gastos de viaje."
     ]
   ],
   "turia": [
@@ -22297,6 +22375,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title1",
       "art-11",
       "Artículo 11. Reconocimiento mutuo."
+    ],
+    [
+      "BOE-A-2002-18099",
+      "title1",
+      "art-25",
+      "Artículo 25. Reconocimiento mutuo."
     ]
   ],
   "tunelillos": [
@@ -22649,6 +22733,14 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title2",
       "art-8",
       "Artículo 8. Requisitos de los gastos, actividades u ope"
+    ]
+  ],
+  "tutti": [
+    [
+      "BOE-A-2002-24045",
+      "title2",
+      "art-5",
+      "Artículo 5. Composición de la ONE."
     ]
   ]
 };

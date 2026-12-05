@@ -6279,6 +6279,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "art-4",
       "Artículo 4. Promoción."
+    ],
+    [
+      "BOE-A-2002-25411",
+      "title6",
+      "art-63",
+      "Artículo 63. Cuantificación de la tasa por reserva del "
     ]
   ],
   "favorables": [
@@ -8817,6 +8823,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "art-4",
       "Artículo 4. Facultades de los inspectores."
+    ],
+    [
+      "BOE-A-2002-13758",
+      "title7",
+      "art-38",
+      "Artículo 38. Infracciones."
     ]
   ],
   "facultada": [
@@ -9389,6 +9401,24 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "art-7",
       "Artículo 7. Sindicato de cuotapartícipes."
+    ],
+    [
+      "BOE-A-2002-19803",
+      "title1",
+      "art-4",
+      "Artículo 4. Cancillería de la Orden."
+    ],
+    [
+      "BOE-A-2002-13981",
+      "title3",
+      "art-17",
+      "Artículo 17. Presentación y contenido del escrito de op"
+    ],
+    [
+      "BOE-A-2002-13981",
+      "title10",
+      "art-58",
+      "Artículo 58. Contenido de la solicitud de nulidad o cad"
     ]
   ],
   "facturar": [
@@ -13763,6 +13793,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title4",
       "art-34",
       "Artículo 34. Infracciones."
+    ],
+    [
+      "BOE-A-2003-1211",
+      "title6",
+      "art-30",
+      "Artículo 30. Tipificación de infracciones."
     ]
   ],
   "facultado": [
@@ -22105,6 +22141,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title3",
       "art-62",
       "Artículo 62. Modificación de la Ley 42/1999, de 25 de n"
+    ],
+    [
+      "BOE-A-2002-10183",
+      "title1",
+      "art-8",
+      "Artículo 8. Criterios generales de los planes de estudi"
     ]
   ],
   "fase": [
@@ -32619,6 +32661,18 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "art-5",
       "Artículo 5. Instalación y puesta en servicio."
+    ],
+    [
+      "BOE-A-2002-20823",
+      "title1",
+      "articulo-primero",
+      "Artículo primero."
+    ],
+    [
+      "BOE-A-2002-13981",
+      "title10",
+      "art-61",
+      "Artículo 61. Examen de fondo de la solicitud de nulidad"
     ]
   ],
   "facultadas": [
@@ -40019,6 +40073,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "articulo-segundo-modificacion-del-codigo-civil",
       "Artículo segundo. Modificación del Código Civil."
+    ],
+    [
+      "BOE-A-2002-9969",
+      "title2",
+      "art-40",
+      "Artículo 40. Impuesto sobre Actividades Económicas."
     ]
   ],
   "facil": [
@@ -42103,6 +42163,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title2",
       "art-20",
       "Artículo 20. Servicios de emergencia aeronáuticos."
+    ],
+    [
+      "BOE-A-2002-13758",
+      "title6",
+      "art-33",
+      "Artículo 33. Información a los destinatarios y prestado"
     ]
   ],
   "favoreceran": [
@@ -44025,6 +44091,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title2",
       "art-10",
       "Artículo 10. Comunicaciones entre registros."
+    ],
+    [
+      "BOE-A-2002-20823",
+      "title1",
+      "articulo-primero",
+      "Artículo primero."
     ]
   ],
   "favoritismo": [
@@ -47851,6 +47923,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title2",
       "art-46",
       "Artículo 46. Modificación del texto refundido de la Ley"
+    ],
+    [
+      "BOE-A-2002-9969",
+      "title2",
+      "art-27",
+      "Artículo 27. Exacción del Impuesto."
     ]
   ],
   "favorecera": [
@@ -48985,6 +49063,18 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "art-5",
       "Artículo 5. Instalación y puesta en servicio."
+    ],
+    [
+      "BOE-A-2002-10573",
+      "title2",
+      "art-4",
+      "Artículo 4. Certificado de restitución."
+    ],
+    [
+      "BOE-A-2002-10228",
+      "title1",
+      "art-3",
+      "Artículo 3. Requisitos generales exigibles a los fabric"
     ]
   ],
   "facturacion": [
@@ -51955,6 +52045,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title4",
       "art-94",
       "Artículo 94. Límite de responsabilidad."
+    ],
+    [
+      "BOE-A-2002-13972",
+      "title1",
+      "art-3",
+      "Artículo 3. Jubilación anticipada."
     ]
   ],
   "facture": [
@@ -57007,6 +57103,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "art-19",
       "Artículo 19. Tasa exigible por especialidades farmacéut"
+    ],
+    [
+      "BOE-A-2002-23037",
+      "title3",
+      "art-17",
+      "Artículo 17. Derecho a determinadas prestaciones de los"
     ]
   ],
   "faltando": [
@@ -60313,6 +60415,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title4",
       "art-37",
       "Artículo 37. Determinación inicial y cuantía de las pen"
+    ],
+    [
+      "BOE-A-2002-25411",
+      "title4",
+      "art-37",
+      "Artículo 37. Determinación inicial y cuantía de las pen"
     ]
   ],
   "falsedades": [
@@ -60797,6 +60905,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title4",
       "art-80",
       "Artículo 80. Título habilitante necesario para solicita"
+    ],
+    [
+      "BOE-A-2002-10183",
+      "title1",
+      "art-14",
+      "Artículo 14. Efectos del cumplimiento de los planes de "
     ]
   ],
   "facilitan": [
@@ -61655,6 +61769,18 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title3",
       "art-49",
       "Artículo 49. Tributos locales."
+    ],
+    [
+      "BOE-A-2002-13981",
+      "title9",
+      "art-57",
+      "Artículo 57. Acreditación de la representación."
+    ],
+    [
+      "BOE-A-2002-13981",
+      "title10",
+      "art-58",
+      "Artículo 58. Contenido de la solicitud de nulidad o cad"
     ]
   ],
   "farmacologicos": [
@@ -62252,6 +62378,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
     ],
     [
       "BOE-A-2003-6380",
+      "title1",
+      "art-1",
+      "Artículo 1. Titularidad del derecho."
+    ],
+    [
+      "BOE-A-2002-10903",
       "title1",
       "art-1",
       "Artículo 1. Titularidad del derecho."
@@ -68095,6 +68227,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "art-4",
       "Artículo 4. Régimen general aplicable a las instalacion"
+    ],
+    [
+      "BOE-A-2002-18099",
+      "title1",
+      "art-24",
+      "Artículo 24. Excepciones."
     ]
   ],
   "fabrique": [
@@ -70709,6 +70847,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title6",
       "art-63",
       "Artículo 63. Cuantificación de la tasa por reserva del "
+    ],
+    [
+      "BOE-A-2002-25411",
+      "title6",
+      "art-63",
+      "Artículo 63. Cuantificación de la tasa por reserva del "
     ]
   ],
   "facilitadores": [
@@ -73261,6 +73405,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "art-3",
       "Artículo 3. Obligaciones de activación."
+    ],
+    [
+      "BOE-A-2002-24244",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-general-de-la-seguri",
+      "Artículo primero. Modificación de la Ley General de la "
     ]
   ],
   "fallecieran": [
@@ -73921,6 +74071,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title2",
       "art-8",
       "Artículo 8. Nacimiento, duración y extinción del derech"
+    ],
+    [
+      "BOE-A-2002-23037",
+      "title3",
+      "art-15",
+      "Artículo 15. Cálculo de las prestaciones de Seguridad S"
     ]
   ],
   "fallezcan": [
@@ -74287,6 +74443,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title4",
       "art-22",
       "Artículo 22. Tropa y marinería de guardia."
+    ],
+    [
+      "BOE-A-2002-12505",
+      "title1",
+      "art-5",
+      "Artículo 5. Rectificación de deficiencias."
     ]
   ],
   "familiarizado": [
@@ -74379,6 +74541,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title2",
       "art-8",
       "Artículo 8. Formación de unidad en casos de cambio de p"
+    ],
+    [
+      "BOE-A-2002-21672",
+      "title1",
+      "art-3",
+      "Artículo 3. Niveles de competencia lingüística acredita"
     ]
   ],
   "faciales": [
@@ -76445,6 +76613,20 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "art-8",
       "Artículo 8. Sustitución y anulación del pasaporte."
+    ]
+  ],
+  "fatigada": [
+    [
+      "BOE-A-2002-12505",
+      "title1",
+      "art-4",
+      "Artículo 4. Inspección e inspección más detallada."
+    ],
+    [
+      "BOE-A-2002-12505",
+      "title1",
+      "art-5",
+      "Artículo 5. Rectificación de deficiencias."
     ]
   ]
 };

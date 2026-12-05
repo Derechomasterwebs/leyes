@@ -3043,6 +3043,42 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title2",
       "art-54",
       "Artículo 54. Vigilancia y seguridad."
+    ],
+    [
+      "BOE-A-2002-22187",
+      "title2",
+      "art-3",
+      "Artículo 3. Obligaciones del titular del aparcamiento."
+    ],
+    [
+      "BOE-A-2002-22187",
+      "title2",
+      "art-4",
+      "Artículo 4. Deberes del usuario."
+    ],
+    [
+      "BOE-A-2002-19488",
+      "title3",
+      "art-23",
+      "Artículo 23. Del Tesorero."
+    ],
+    [
+      "BOE-A-2002-10337",
+      "title4",
+      "art-22",
+      "Artículo 22. Normas generales."
+    ],
+    [
+      "BOE-A-2002-10337",
+      "title4",
+      "art-23",
+      "Artículo 23. Tipos de traslados e indemnización corresp"
+    ],
+    [
+      "BOE-A-2002-10337",
+      "title4",
+      "art-24",
+      "Artículo 24. Otras normas generales sobre traslados al "
     ]
   ],
   "entendiendo": [
@@ -16327,6 +16363,18 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title3",
       "art-10",
       "Artículo 10. Examen de forma y legitimación."
+    ],
+    [
+      "BOE-A-2002-13758",
+      "title7",
+      "art-39-bis",
+      "Artículo 39 bis. Moderación de las sanciones."
+    ],
+    [
+      "BOE-A-2002-13981",
+      "title3",
+      "art-9",
+      "Artículo 9. Examen de los requisitos formales de la sol"
     ]
   ],
   "encomiende": [
@@ -25843,6 +25891,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title2",
       "art-11",
       "Artículo 11. Funciones de los Jefes de Distritos Maríti"
+    ],
+    [
+      "BOE-A-2002-21181",
+      "title1",
+      "art-4",
+      "Artículo 4. Obligaciones de los titulados españoles."
     ]
   ],
   "entreguen": [
@@ -26517,6 +26571,18 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title3",
       "art-14",
       "Artículo 14. Retenciones e ingresos a cuenta por determ"
+    ],
+    [
+      "BOE-A-2002-9969",
+      "title2",
+      "art-10",
+      "Artículo 10. Retenciones e ingresos a cuenta por determ"
+    ],
+    [
+      "BOE-A-2002-9969",
+      "title2",
+      "art-34-quater",
+      "Artículo 34 quater. Normativa aplicable y exacción del "
     ]
   ],
   "encomendar": [
@@ -37043,6 +37109,18 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title1",
       "art-5",
       "Artículo 5. Iniciación."
+    ],
+    [
+      "BOE-A-2002-23340",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2002-23340",
+      "title3",
+      "art-10",
+      "Artículo 10. Entidades de certificación."
     ]
   ],
   "entendimiento": [
@@ -38971,6 +39049,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title1",
       "art-1",
       "Artículo 1. Modificación de la Ley 35/2006, de 28 de no"
+    ],
+    [
+      "BOE-A-2002-15888",
+      "title1",
+      "art-5",
+      "Artículo 5. Subumbrales de tomates."
     ]
   ],
   "encefalopatias": [
@@ -48363,6 +48447,18 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2002-25411",
+      "title6",
+      "art-63",
+      "Artículo 63. Cuantificación de la tasa por reserva del "
+    ],
+    [
+      "BOE-A-2002-13758",
+      "title2",
+      "art-17",
+      "Artículo 17. Responsabilidad de los prestadores de serv"
     ]
   ],
   "entenderan": [
@@ -49711,6 +49807,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title1",
       "art-1",
       "Artículo 1. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2002-24906",
+      "title5",
+      "art-111",
+      "Artículo 111. Facultades del Consejo General."
     ]
   ],
   "entregando": [
@@ -52475,6 +52577,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title7",
       "art-20",
       "Artículo 20. Controles por los productores."
+    ],
+    [
+      "BOE-A-2002-23340",
+      "title3",
+      "art-10",
+      "Artículo 10. Entidades de certificación."
     ]
   ],
   "enferma": [
@@ -55173,6 +55281,18 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title4",
       "art-18",
       "Artículo 18. Extinción del contrato de trabajo."
+    ],
+    [
+      "BOE-A-2002-24244",
+      "title2",
+      "articulo-segundo-modificacion-de-la-ley-del-estatuto-de-los-",
+      "Artículo segundo. Modificación de la Ley del Estatuto d"
+    ],
+    [
+      "BOE-A-2002-20823",
+      "title1",
+      "articulo-primero",
+      "Artículo primero."
     ]
   ],
   "entregado": [
@@ -56951,6 +57071,18 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2002-21671",
+      "title7",
+      "art-18",
+      "Artículo 18. Régimen de contratación."
+    ],
+    [
+      "BOE-A-2002-19803",
+      "title1",
+      "art-7",
+      "Artículo 7. Restricción de las concesiones."
     ]
   ],
   "encomendante": [
@@ -56983,6 +57115,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title8",
       "art-20",
       "Artículo 20. Medio propio instrumental y servicio técni"
+    ],
+    [
+      "BOE-A-2002-21671",
+      "title7",
+      "art-18",
+      "Artículo 18. Régimen de contratación."
     ]
   ],
   "encontrarse": [
@@ -63857,6 +63995,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title4",
       "art-65",
       "Artículo 65. Modificación de la disposición adicional d"
+    ],
+    [
+      "BOE-A-2002-23037",
+      "title3",
+      "art-13",
+      "Artículo 13. Solicitud y efectos económicos."
     ]
   ],
   "enmendados": [
@@ -74205,6 +74349,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title5",
       "art-14",
       "Artículo 14. Expedición y vigencia del certificado de r"
+    ],
+    [
+      "BOE-A-2002-24244",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-general-de-la-seguri",
+      "Artículo primero. Modificación de la Ley General de la "
     ]
   ],
   "enumeren": [
@@ -75055,6 +75205,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title2",
       "art-5",
       "Artículo 5. Requisitos de los materiales forestales de "
+    ],
+    [
+      "BOE-A-2002-10573",
+      "title2",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "enumeracion": [
@@ -75435,6 +75591,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title3",
       "art-10",
       "Artículo 10. Contenido de la autorización."
+    ],
+    [
+      "BOE-A-2002-13981",
+      "title9",
+      "art-44",
+      "Artículo 44. Rectificación de errores."
     ]
   ],
   "ensayo": [
@@ -76579,6 +76741,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title1",
       "art-1",
       "Artículo 1. Departamentos ministeriales competentes."
+    ],
+    [
+      "BOE-A-2002-20823",
+      "title1",
+      "articulo-primero",
+      "Artículo primero."
     ]
   ],
   "entregas": [
@@ -79339,6 +79507,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title2",
       "art-6",
       "Artículo 6. Composición del Consejo."
+    ],
+    [
+      "BOE-A-2002-24244",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-general-de-la-seguri",
+      "Artículo primero. Modificación de la Ley General de la "
     ]
   ],
   "entredicho": [
@@ -83803,6 +83977,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2002-25411",
+      "title1",
+      "art-5",
+      "Artículo 5. De la cuenta de operaciones comerciales."
     ]
   ],
   "entregare": [
@@ -85617,6 +85797,24 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title3",
       "art-34",
       "Artículo 34. Gestión e inspección del impuesto."
+    ],
+    [
+      "BOE-A-2002-9969",
+      "title2",
+      "art-21",
+      "Artículo 21. Normativa aplicable."
+    ],
+    [
+      "BOE-A-2002-9969",
+      "title2",
+      "art-22",
+      "Artículo 22. Exacción del Impuesto."
+    ],
+    [
+      "BOE-A-2002-9969",
+      "title2",
+      "art-23",
+      "Artículo 23. Pagos a cuenta."
     ]
   ],
   "enclavadas": [
@@ -86581,6 +86779,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title2",
       "art-4",
       "Artículo 4. Programas."
+    ],
+    [
+      "BOE-A-2002-20823",
+      "title1",
+      "articulo-primero",
+      "Artículo primero."
     ]
   ],
   "entregue": [
@@ -87273,6 +87477,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title2",
       "art-10",
       "Artículo 10. Inicio de la ejecución."
+    ],
+    [
+      "BOE-A-2002-18099",
+      "title1",
+      "art-19",
+      "Artículo 19. Información a los usuarios."
     ]
   ],
   "envien": [
@@ -90565,6 +90775,24 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title1",
       "art-4",
       "Artículo 4. Fabricación y comercialización."
+    ],
+    [
+      "BOE-A-2002-22542",
+      "title4",
+      "art-27",
+      "Artículo 27. Mesa electoral y desarrollo de la votación"
+    ],
+    [
+      "BOE-A-2002-20823",
+      "title1",
+      "articulo-primero",
+      "Artículo primero."
+    ],
+    [
+      "BOE-A-2002-15090",
+      "title5",
+      "art-8",
+      "Artículo 8. Cédula."
     ]
   ],
   "encuentro": [
@@ -93431,6 +93659,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title5",
       "art-46",
       "Artículo 46. Suspensión por el tribunal económico-admin"
+    ],
+    [
+      "BOE-A-2002-19803",
+      "title1",
+      "art-11",
+      "Artículo 11. Descripción de insignias."
     ]
   ],
   "enfermeria": [
@@ -95191,6 +95425,18 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title7",
       "art-90",
       "Artículo 90. Información a suministrar por las corporac"
+    ],
+    [
+      "BOE-A-2002-25411",
+      "title7",
+      "art-65",
+      "Artículo 65. Participación de los municipios en los tri"
+    ],
+    [
+      "BOE-A-2002-25411",
+      "title7",
+      "art-74",
+      "Artículo 74. Información a suministrar por las Corporac"
     ]
   ],
   "entenderlo": [
@@ -95973,6 +96219,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title7",
       "art-368",
       "Artículo 368. Bienes salvados de propiedad desconocida."
+    ],
+    [
+      "BOE-A-2002-20823",
+      "title1",
+      "articulo-primero",
+      "Artículo primero."
     ]
   ],
   "entablada": [
@@ -96115,6 +96367,18 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title2",
       "art-8",
       "Artículo 8. Fines de la información obtenida."
+    ],
+    [
+      "BOE-A-2002-20823",
+      "title1",
+      "articulo-primero",
+      "Artículo primero."
+    ],
+    [
+      "BOE-A-2002-19488",
+      "title5",
+      "art-59",
+      "Artículo 59. Competencia."
     ]
   ],
   "enjuiciarlas": [
@@ -96457,6 +96721,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title3",
       "art-9",
       "Artículo 9. Escritura de constitución."
+    ],
+    [
+      "BOE-A-2002-24906",
+      "title3",
+      "art-55",
+      "Artículo 55. Enfermedad y fallecimiento."
     ]
   ],
   "encomendara": [
@@ -97263,6 +97533,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title4",
       "art-18",
       "Artículo 18. Pruebas en la sangre del receptor."
+    ],
+    [
+      "BOE-A-2002-24906",
+      "title3",
+      "art-55",
+      "Artículo 55. Enfermedad y fallecimiento."
     ]
   ],
   "enfrentamientos": [
@@ -97707,6 +97983,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title1",
       "art-4",
       "Artículo 4. Grupos de trabajo."
+    ],
+    [
+      "BOE-A-2002-22542",
+      "title4",
+      "art-24",
+      "Artículo 24. Los vocales."
     ]
   ],
   "entorpezca": [
@@ -104325,6 +104607,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title1",
       "articulo-unico-modificacion-del-texto-refundido-de-la-ley-ge",
       "Artículo único. Modificación del texto refundido de la "
+    ],
+    [
+      "BOE-A-2002-19488",
+      "title3",
+      "art-8",
+      "Artículo 8. Competencia y funciones."
     ]
   ],
   "entablados": [
@@ -107437,6 +107725,18 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title3",
       "articulo-octavo-ampliacion-de-la-proteccion-por-incapacidad-",
       "Artículo octavo. Ampliación de la protección por incapa"
+    ],
+    [
+      "BOE-A-2002-25411",
+      "title7",
+      "art-65",
+      "Artículo 65. Participación de los municipios en los tri"
+    ],
+    [
+      "BOE-A-2002-23037",
+      "title2",
+      "art-2",
+      "Artículo 2. Alcance de la acción protectora."
     ]
   ],
   "enviadas": [
@@ -108029,6 +108329,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title4",
       "art-15",
       "Artículo 15. Formación a bordo."
+    ],
+    [
+      "BOE-A-2002-21181",
+      "title1",
+      "art-4",
+      "Artículo 4. Obligaciones de los titulados españoles."
     ]
   ],
   "enarenado": [
@@ -109091,6 +109397,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title3",
       "art-40",
       "Artículo 40. Infracciones administrativas."
+    ],
+    [
+      "BOE-A-2002-24906",
+      "title5",
+      "art-117",
+      "Artículo 117. Especialidades en materia de recursos adm"
     ]
   ],
   "encausados": [
@@ -109701,6 +110013,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title1",
       "articulo-cuarto-modificacion-de-la-ley-1-2000-de-7-de-enero-",
       "Artículo cuarto. Modificación de la Ley 1/2000, de 7 de"
+    ],
+    [
+      "BOE-A-2002-20823",
+      "title1",
+      "articulo-primero",
+      "Artículo primero."
     ]
   ],
   "encontrada": [
@@ -110021,6 +110339,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title1",
       "articulo-sexto",
       "Artículo sexto."
+    ],
+    [
+      "BOE-A-2002-20823",
+      "title1",
+      "articulo-primero",
+      "Artículo primero."
     ]
   ],
   "enemigo": [
@@ -110205,6 +110529,18 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title2",
       "art-24",
       "Artículo 24. Actuaciones en caso de conflicto de intere"
+    ],
+    [
+      "BOE-A-2002-9969",
+      "title2",
+      "art-19",
+      "Artículo 19. Inspección del Impuesto."
+    ],
+    [
+      "BOE-A-2002-9969",
+      "title2",
+      "art-29",
+      "Artículo 29. Gestión e inspección del Impuesto."
     ]
   ],
   "entregandole": [
@@ -110311,6 +110647,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title1",
       "articulo-unico-modificacion-del-texto-articulado-de-la-ley-s",
       "Artículo único. Modificación del texto articulado de la"
+    ],
+    [
+      "BOE-A-2002-24906",
+      "title5",
+      "art-98",
+      "Artículo 98. Atribuciones de la Junta de Gobierno."
     ]
   ],
   "enajenen": [
@@ -112107,6 +112449,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title8",
       "art-97",
       "Artículo 97. Bases y tipos de cotización a la Seguridad"
+    ],
+    [
+      "BOE-A-2002-25411",
+      "title8",
+      "art-81",
+      "Artículo 81. Bases y tipos de cotización a la Seguridad"
     ]
   ],
   "enmarcarse": [
@@ -114757,6 +115105,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title3",
       "art-23",
       "Artículo 23. Ayudas a proyectos culturales y de formaci"
+    ],
+    [
+      "BOE-A-2002-21671",
+      "title3",
+      "art-4",
+      "Artículo 4. Funciones."
     ]
   ],
   "enclavamiento": [
@@ -114941,6 +115295,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title4",
       "art-16",
       "Artículo 16. Condecoración de la Cruz de Guerra."
+    ],
+    [
+      "BOE-A-2002-21672",
+      "title1",
+      "art-3",
+      "Artículo 3. Niveles de competencia lingüística acredita"
     ]
   ],
   "enriquece": [
@@ -115347,6 +115707,18 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title5",
       "art-72",
       "Artículo 72. Reingreso de los rehabilitados."
+    ],
+    [
+      "BOE-A-2002-20823",
+      "title1",
+      "articulo-primero",
+      "Artículo primero."
+    ],
+    [
+      "BOE-A-2002-13758",
+      "title2",
+      "art-15",
+      "Artículo 15. Responsabilidad de los prestadores de serv"
     ]
   ],
   "encuadernados": [
@@ -115711,6 +116083,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title1",
       "art-2",
       "Artículo 2. Excepciones."
+    ],
+    [
+      "BOE-A-2002-24906",
+      "title2",
+      "art-3",
+      "Artículo 3. Definición de procurador."
     ]
   ],
   "encargando": [
@@ -116131,6 +116509,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title1",
       "art-6",
       "Artículo 6. De los presupuestos de los entes referidos "
+    ],
+    [
+      "BOE-A-2002-25411",
+      "title1",
+      "art-6",
+      "Artículo 6. De los presupuestos de los entes referidos "
     ]
   ],
   "enld": [
@@ -116285,6 +116669,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title7",
       "art-41",
       "Artículo 41. Documentos que deben acompañar la solicitu"
+    ],
+    [
+      "BOE-A-2002-10337",
+      "title2",
+      "art-16",
+      "Artículo 16. Cuantía de la indemnización por residencia"
     ]
   ],
   "envite": [
@@ -116479,6 +116869,18 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title3",
       "art-40",
       "Artículo 40. Exacción de los tributos y normativa aplic"
+    ],
+    [
+      "BOE-A-2002-25411",
+      "title6",
+      "art-62",
+      "Artículo 62. Tasas."
+    ],
+    [
+      "BOE-A-2002-9969",
+      "title2",
+      "art-37",
+      "Artículo 37. Otros tributos sobre el juego."
     ]
   ],
   "enmarcaran": [
@@ -116525,6 +116927,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title3",
       "art-4",
       "Artículo 4. Situaciones de preferencia."
+    ],
+    [
+      "BOE-A-2002-19488",
+      "title2",
+      "art-1",
+      "Artículo 1. De la Fisioterapia."
     ]
   ],
   "entrenados": [
@@ -116727,6 +117135,24 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title2",
       "art-24",
       "Artículo 24. Faltas. Su clasificación y prescripción."
+    ],
+    [
+      "BOE-A-2003-1211",
+      "title6",
+      "art-30",
+      "Artículo 30. Tipificación de infracciones."
+    ],
+    [
+      "BOE-A-2002-24906",
+      "title4",
+      "art-65",
+      "Artículo 65. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2002-19488",
+      "title5",
+      "art-54",
+      "Artículo 54. Faltas muy graves."
     ]
   ],
   "entablan": [
@@ -118827,6 +119253,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title2",
       "art-21",
       "Artículo 21. Realización de tareas socioeducativas."
+    ],
+    [
+      "BOE-A-2002-20823",
+      "title1",
+      "articulo-primero",
+      "Artículo primero."
     ]
   ],
   "entendiendola": [
@@ -119277,6 +119709,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title3",
       "art-10",
       "Artículo 10. Información contenida en la inscripción de"
+    ],
+    [
+      "BOE-A-2002-20823",
+      "title1",
+      "articulo-segundo",
+      "Artículo segundo."
     ]
   ],
   "encerrandolo": [
@@ -119391,6 +119829,18 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title37",
       "art-800",
       "Artículo 800."
+    ],
+    [
+      "BOE-A-2002-20823",
+      "title1",
+      "articulo-segundo",
+      "Artículo segundo."
+    ],
+    [
+      "BOE-A-2002-20823",
+      "title1",
+      "articulo-tercero",
+      "Artículo tercero."
     ]
   ],
   "entregarseles": [
@@ -120179,6 +120629,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title2",
       "art-44",
       "Artículo 44. Retirada de orujos de uva y lías de vino m"
+    ],
+    [
+      "BOE-A-2002-13248",
+      "title1",
+      "art-3",
+      "Artículo 3. Habilitación para el ejercicio de la profes"
     ]
   ],
   "enfoscadas": [
@@ -121197,6 +121653,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title3",
       "art-7",
       "Artículo 7. Forma y contenido del contrato."
+    ],
+    [
+      "BOE-A-2002-13981",
+      "title2",
+      "art-5",
+      "Artículo 5. Presentación de la solicitud."
     ]
   ],
   "entraron": [
@@ -121375,6 +121837,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title4",
       "art-135-bis",
       "Artículo 135 bis."
+    ],
+    [
+      "BOE-A-2002-22542",
+      "title4",
+      "art-26",
+      "Artículo 26. Convocatoria y celebración de las eleccion"
     ]
   ],
   "encerados": [
@@ -122002,6 +122470,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
     ],
     [
       "BOE-A-2003-23935",
+      "title6",
+      "art-63",
+      "Artículo 63. Cuantificación de la tasa por reserva del "
+    ],
+    [
+      "BOE-A-2002-25411",
       "title6",
       "art-63",
       "Artículo 63. Cuantificación de la tasa por reserva del "
@@ -125177,6 +125651,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title5",
       "art-102",
       "Artículo 102. Grados de perjuicio estético."
+    ],
+    [
+      "BOE-A-2002-21672",
+      "title1",
+      "art-3",
+      "Artículo 3. Niveles de competencia lingüística acredita"
     ]
   ],
   "enajenada": [
@@ -127399,6 +127879,18 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title6",
       "art-56",
       "Artículo 56. Pasadores de las Cruces del Mérito Militar"
+    ],
+    [
+      "BOE-A-2002-21183",
+      "title2",
+      "art-10",
+      "Artículo 10. Los asesores técnicos."
+    ],
+    [
+      "BOE-A-2002-15090",
+      "title7",
+      "art-15",
+      "Artículo 15. Pasadores de las condecoraciones."
     ]
   ],
   "endurecidas": [
@@ -127735,6 +128227,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title4",
       "art-49",
       "Artículo 49. Consideración de los hechos como falta de "
+    ],
+    [
+      "BOE-A-2002-20823",
+      "title1",
+      "articulo-primero",
+      "Artículo primero."
     ]
   ],
   "entorpecimientos": [
@@ -128623,6 +129121,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title6",
       "art-110",
       "Artículo 110. Ámbito de aplicación de la resolución sob"
+    ],
+    [
+      "BOE-A-2002-20823",
+      "title1",
+      "articulo-primero",
+      "Artículo primero."
     ]
   ],
   "enfermare": [
@@ -128631,6 +129135,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title32",
       "art-746",
       "Artículo 746."
+    ],
+    [
+      "BOE-A-2002-24906",
+      "title3",
+      "art-55",
+      "Artículo 55. Enfermedad y fallecimiento."
     ]
   ],
   "encabezados": [
@@ -130097,6 +130607,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title3",
       "art-6",
       "Artículo 6. Funciones."
+    ],
+    [
+      "BOE-A-2002-24906",
+      "title5",
+      "art-111",
+      "Artículo 111. Facultades del Consejo General."
     ]
   ],
   "entrepenas": [
@@ -130233,6 +130749,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title3",
       "art-6",
       "Artículo 6. Modelo de Red de Referencia."
+    ],
+    [
+      "BOE-A-2002-18099",
+      "title1",
+      "art-15",
+      "Artículo 15. Acometidas e instalaciones de enlace."
     ]
   ],
   "enriquecida": [
@@ -130515,6 +131037,18 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title2",
       "art-6",
       "Artículo 6. Relación de cualificaciones y unidades de c"
+    ],
+    [
+      "BOE-A-2002-13248",
+      "title1",
+      "art-4",
+      "Artículo 4. Técnico especialista en vitivinicultura."
+    ],
+    [
+      "BOE-A-2002-13248",
+      "title1",
+      "art-5",
+      "Artículo 5. Habilitación para el ejercicio de la profes"
     ]
   ],
   "enfocan": [
@@ -130531,6 +131065,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title3",
       "art-10",
       "Artículo 10. Módulos profesionales."
+    ],
+    [
+      "BOE-A-2002-13248",
+      "title1",
+      "art-2",
+      "Artículo 2. Enólogo."
     ]
   ],
   "endulzamiento": [
@@ -130723,6 +131263,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title3",
       "art-39",
       "Artículo 39. Infracciones graves."
+    ],
+    [
+      "BOE-A-2002-13248",
+      "title1",
+      "art-11",
+      "Artículo 11. Documentación justificativa."
     ]
   ],
   "entranasen": [
@@ -130755,6 +131301,80 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title3",
       "art-3",
       "Artículo 3. Definiciones de plantas de vivero."
+    ]
+  ],
+  "encabezando": [
+    [
+      "BOE-A-2002-21671",
+      "title3",
+      "art-3",
+      "Artículo 3. Fines."
+    ]
+  ],
+  "enjuciamiento": [
+    [
+      "BOE-A-2002-20823",
+      "title1",
+      "articulo-primero",
+      "Artículo primero."
+    ]
+  ],
+  "entrebrazo": [
+    [
+      "BOE-A-2002-19803",
+      "title1",
+      "art-11",
+      "Artículo 11. Descripción de insignias."
+    ]
+  ],
+  "entregandosela": [
+    [
+      "BOE-A-2002-13981",
+      "title2",
+      "art-5",
+      "Artículo 5. Presentación de la solicitud."
+    ]
+  ],
+  "enologo": [
+    [
+      "BOE-A-2002-13248",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2002-13248",
+      "title1",
+      "art-2",
+      "Artículo 2. Enólogo."
+    ],
+    [
+      "BOE-A-2002-13248",
+      "title1",
+      "art-3",
+      "Artículo 3. Habilitación para el ejercicio de la profes"
+    ]
+  ],
+  "enologos": [
+    [
+      "BOE-A-2002-13248",
+      "title1",
+      "art-2",
+      "Artículo 2. Enólogo."
+    ]
+  ],
+  "enologia": [
+    [
+      "BOE-A-2002-13248",
+      "title1",
+      "art-2",
+      "Artículo 2. Enólogo."
+    ],
+    [
+      "BOE-A-2002-13248",
+      "title1",
+      "art-3",
+      "Artículo 3. Habilitación para el ejercicio de la profes"
     ]
   ]
 };

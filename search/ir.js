@@ -3059,6 +3059,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title15",
       "art-62",
       "Artículo 62. Ejercicio de los cargos e incompatibilidad"
+    ],
+    [
+      "BOE-A-2002-24906",
+      "title5",
+      "art-94",
+      "Artículo 94. Obligaciones de los colegiados y de los in"
     ]
   ],
   "irretroactividad": [
@@ -4979,6 +4985,30 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title4",
       "art-30",
       "Artículo 30. Suspensión de la tramitación: desistimient"
+    ],
+    [
+      "BOE-A-2002-13981",
+      "title4",
+      "art-28",
+      "Artículo 28. Procedimiento de renovación."
+    ],
+    [
+      "BOE-A-2002-13981",
+      "title5",
+      "art-34",
+      "Artículo 34. Procedimiento de inscripción."
+    ],
+    [
+      "BOE-A-2002-13981",
+      "title8",
+      "art-40",
+      "Artículo 40. Examen preliminar de la solicitud de regis"
+    ],
+    [
+      "BOE-A-2002-13981",
+      "title9",
+      "art-48",
+      "Artículo 48. Examen y resolución de la solicitud."
     ]
   ],
   "irrevocable": [
@@ -5371,6 +5401,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title2",
       "art-6",
       "Artículo 6. Certificación y declaración informativa de "
+    ],
+    [
+      "BOE-A-2002-10573",
+      "title3",
+      "art-13",
+      "Artículo 13. Traslado de producción."
     ]
   ],
   "irse": [
@@ -7059,6 +7095,18 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title7",
       "art-74",
       "Artículo 74. Cesión de rendimientos recaudatorios del I"
+    ],
+    [
+      "BOE-A-2002-25411",
+      "title7",
+      "art-78",
+      "Artículo 78. Aplicación del Fondo de Garantía del siste"
+    ],
+    [
+      "BOE-A-2002-10337",
+      "title5",
+      "art-27",
+      "Artículo 27. Normas generales sobre asistencias."
     ]
   ],
   "irrogase": [

@@ -475,6 +475,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title3",
       "art-13",
       "Artículo 13. Notificación de mercancías peligrosas o co"
+    ],
+    [
+      "BOE-A-2002-12994",
+      "title1",
+      "art-10",
+      "Artículo 10. Régimen sancionador."
     ]
   ],
   "fondeados": [
@@ -26597,6 +26603,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title2",
       "art-8",
       "Artículo 8. Requisitos de los gastos, actividades u ope"
+    ],
+    [
+      "BOE-A-2002-15766",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "formados": [
@@ -34177,6 +34189,18 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title2",
       "art-4",
       "Artículo 4. Compromisos nacionales de reducción de emis"
+    ],
+    [
+      "BOE-A-2002-23340",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2002-23340",
+      "title3",
+      "art-10",
+      "Artículo 10. Entidades de certificación."
     ]
   ],
   "formada": [
@@ -44479,6 +44503,18 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title2",
       "art-33",
       "Artículo 33.Consejo para la Eliminación de la Discrimin"
+    ],
+    [
+      "BOE-A-2003-1211",
+      "title3",
+      "art-11",
+      "Artículo 11. Derechos."
+    ],
+    [
+      "BOE-A-2002-20823",
+      "title1",
+      "articulo-primero",
+      "Artículo primero."
     ]
   ],
   "formadas": [
@@ -47459,6 +47495,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title4",
       "art-15",
       "Artículo 15. Presentación y tramitación de las quejas y"
+    ],
+    [
+      "BOE-A-2002-20823",
+      "title1",
+      "articulo-primero",
+      "Artículo primero."
     ]
   ],
   "fomente": [
@@ -51197,6 +51239,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title2",
       "art-7",
       "Artículo 7. Áreas en las que pueden formarse atmósferas"
+    ],
+    [
+      "BOE-A-2002-22542",
+      "title7",
+      "art-36",
+      "Artículo 36. Infracciones."
     ]
   ],
   "forense": [
@@ -51847,6 +51895,18 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title3",
       "art-12",
       "Artículo 12. Tribunales."
+    ],
+    [
+      "BOE-A-2002-20823",
+      "title1",
+      "articulo-primero",
+      "Artículo primero."
+    ],
+    [
+      "BOE-A-2002-20823",
+      "title1",
+      "articulo-segundo",
+      "Artículo segundo."
     ]
   ],
   "foros": [
@@ -56703,6 +56763,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title2",
       "art-44",
       "Artículo 44. Programa de fomento del empleo para el año"
+    ],
+    [
+      "BOE-A-2002-20823",
+      "title1",
+      "articulo-primero",
+      "Artículo primero."
     ]
   ],
   "formulasen": [
@@ -56789,6 +56855,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title2",
       "art-16",
       "Artículo 16. Régimen de autorización."
+    ],
+    [
+      "BOE-A-2002-15456",
+      "title2",
+      "art-5",
+      "Artículo 5. Comunicación de la propuesta de requerimien"
     ]
   ],
   "fotografias": [
@@ -57367,6 +57439,18 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title4",
       "art-27",
       "Artículo 27. Funciones del Bibliotecario y de los Deleg"
+    ],
+    [
+      "BOE-A-2002-20823",
+      "title1",
+      "articulo-primero",
+      "Artículo primero."
+    ],
+    [
+      "BOE-A-2002-13981",
+      "title3",
+      "art-21-bis",
+      "Artículo 21 bis. Prueba de uso."
     ]
   ],
   "formularse": [
@@ -60265,6 +60349,18 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title1",
       "articulo-primero-modificacion-del-real-decreto-2019-1997-de-",
       "Artículo primero. Modificación del Real Decreto 2019/19"
+    ],
+    [
+      "BOE-A-2002-15542",
+      "title2",
+      "art-4",
+      "Artículo 4. Solicitud de autorización."
+    ],
+    [
+      "BOE-A-2002-15542",
+      "title3",
+      "art-8",
+      "Artículo 8. Solicitud de autorización."
     ]
   ],
   "forzoso": [
@@ -61125,6 +61221,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title2",
       "art-4",
       "Artículo 4. Pólizas con recargo obligatorio a favor del"
+    ],
+    [
+      "BOE-A-2002-10337",
+      "title4",
+      "art-23",
+      "Artículo 23. Tipos de traslados e indemnización corresp"
     ]
   ],
   "fotocopias": [
@@ -65793,6 +65895,24 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title1",
       "art-3",
       "Artículo 3. Edad mínima."
+    ],
+    [
+      "BOE-A-2002-24906",
+      "title5",
+      "art-87",
+      "Artículo 87. Elecciones."
+    ],
+    [
+      "BOE-A-2002-20823",
+      "title1",
+      "articulo-primero",
+      "Artículo primero."
+    ],
+    [
+      "BOE-A-2002-10573",
+      "title3",
+      "art-15",
+      "Artículo 15. Comunicación de traslado."
     ]
   ],
   "fortalecimiento": [
@@ -67774,6 +67894,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
     ],
     [
       "BOE-A-2003-23935",
+      "title3",
+      "art-35",
+      "Artículo 35. Contratación de personal laboral con cargo"
+    ],
+    [
+      "BOE-A-2002-25411",
       "title3",
       "art-35",
       "Artículo 35. Contratación de personal laboral con cargo"
@@ -71861,6 +71987,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title4",
       "art-37",
       "Artículo 37. Determinación inicial y cuantía de las pen"
+    ],
+    [
+      "BOE-A-2002-25411",
+      "title4",
+      "art-37",
+      "Artículo 37. Determinación inicial y cuantía de las pen"
     ]
   ],
   "focit": [
@@ -72455,6 +72587,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title6",
       "art-63",
       "Artículo 63. Cuantificación de la tasa por reserva del "
+    ],
+    [
+      "BOE-A-2002-25411",
+      "title6",
+      "art-63",
+      "Artículo 63. Cuantificación de la tasa por reserva del "
     ]
   ],
   "formalizarlos": [
@@ -72635,6 +72773,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title2",
       "art-4",
       "Artículo 4. Representación gráfica del diseño."
+    ],
+    [
+      "BOE-A-2002-13981",
+      "title2",
+      "art-2",
+      "Artículo 2. Representación de la marca."
     ]
   ],
   "fonas": [

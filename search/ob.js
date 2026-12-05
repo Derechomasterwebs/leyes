@@ -27617,6 +27617,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title1",
       "art-3",
       "Artículo 3. Listas de votación."
+    ],
+    [
+      "BOE-A-2002-24244",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-general-de-la-seguri",
+      "Artículo primero. Modificación de la Ley General de la "
     ]
   ],
   "obran": [
@@ -30543,6 +30549,18 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title1",
       "art-2",
       "Artículo 2. Información obligatoria."
+    ],
+    [
+      "BOE-A-2002-22187",
+      "title1",
+      "art-1",
+      "Artículo 1. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2002-19803",
+      "title1",
+      "art-12",
+      "Artículo 12. Devolución de las insignias."
     ]
   ],
   "observados": [
@@ -31037,6 +31055,48 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title4",
       "art-30",
       "Artículo 30. Suspensión de la tramitación: desistimient"
+    ],
+    [
+      "BOE-A-2002-19488",
+      "title5",
+      "art-55",
+      "Artículo 55. Sanciones."
+    ],
+    [
+      "BOE-A-2002-13981",
+      "title3",
+      "art-9",
+      "Artículo 9. Examen de los requisitos formales de la sol"
+    ],
+    [
+      "BOE-A-2002-13981",
+      "title3",
+      "art-20",
+      "Artículo 20. Examen de oficio y suspensión del expedien"
+    ],
+    [
+      "BOE-A-2002-13981",
+      "title5",
+      "art-34",
+      "Artículo 34. Procedimiento de inscripción."
+    ],
+    [
+      "BOE-A-2002-13981",
+      "title7",
+      "art-38",
+      "Artículo 38. Reglamento de uso de las marcas colectivas"
+    ],
+    [
+      "BOE-A-2002-13981",
+      "title8",
+      "art-41",
+      "Artículo 41. Solicitud de transformación de un registro"
+    ],
+    [
+      "BOE-A-2002-13981",
+      "title9",
+      "art-43",
+      "Artículo 43. Modificación de la solicitud o del registr"
     ]
   ],
   "obrantes": [
@@ -34387,6 +34447,18 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title4",
       "art-56",
       "Artículo 56. Obligaciones de los inspectores."
+    ],
+    [
+      "BOE-A-2002-13981",
+      "title5",
+      "art-34",
+      "Artículo 34. Procedimiento de inscripción."
+    ],
+    [
+      "BOE-A-2002-13981",
+      "title8",
+      "art-40",
+      "Artículo 40. Examen preliminar de la solicitud de regis"
     ]
   ],
   "obedezca": [
@@ -34653,6 +34725,18 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title1",
       "art-24",
       "Artículo 24. Modificaciones de la Ley sobre Infraccione"
+    ],
+    [
+      "BOE-A-2002-10337",
+      "title2",
+      "art-11",
+      "Artículo 11. Autorizaciones excepcionales para la modif"
+    ],
+    [
+      "BOE-A-2002-10337",
+      "title4",
+      "art-24",
+      "Artículo 24. Otras normas generales sobre traslados al "
     ]
   ],
   "objetividad": [
@@ -40523,6 +40607,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title3",
       "art-15",
       "Artículo 15. Dirección efectiva de las entidades asegur"
+    ],
+    [
+      "BOE-A-2003-1211",
+      "title3",
+      "art-12",
+      "Artículo 12. Obligaciones."
     ]
   ],
   "obsta": [
@@ -42943,6 +43033,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title1",
       "art-2",
       "Artículo 2. Información obligatoria."
+    ],
+    [
+      "BOE-A-2002-25411",
+      "title6",
+      "art-63",
+      "Artículo 63. Cuantificación de la tasa por reserva del "
     ]
   ],
   "observado": [
@@ -43407,6 +43503,18 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title3",
       "art-4",
       "Artículo 4. Categorías de plantas de vivero."
+    ],
+    [
+      "BOE-A-2002-15090",
+      "title3",
+      "art-3",
+      "Artículo 3. Requisitos."
+    ],
+    [
+      "BOE-A-2002-13981",
+      "title3",
+      "art-14",
+      "Artículo 14. Examen conjunto de licitud y forma."
     ]
   ],
   "obren": [
@@ -45767,6 +45875,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title2",
       "art-16",
       "Artículo 16. Régimen de autorización."
+    ],
+    [
+      "BOE-A-2002-19488",
+      "title3",
+      "art-21",
+      "Artículo 21. Del Secretario general."
     ]
   ],
   "observaciones": [
@@ -48279,6 +48393,18 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title3",
       "art-19",
       "Artículo 19. Ampliación de prestaciones."
+    ],
+    [
+      "BOE-A-2002-25411",
+      "title6",
+      "art-63",
+      "Artículo 63. Cuantificación de la tasa por reserva del "
+    ],
+    [
+      "BOE-A-2002-12505",
+      "title1",
+      "art-3",
+      "Artículo 3. Preparación y envío de informes."
     ]
   ],
   "observara": [
@@ -49835,6 +49961,18 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title1",
       "art-4",
       "Artículo 4. Procedimiento de incorporación de nuevos u "
+    ],
+    [
+      "BOE-A-2002-20823",
+      "title1",
+      "articulo-tercero",
+      "Artículo tercero."
+    ],
+    [
+      "BOE-A-2002-10337",
+      "title2",
+      "art-12",
+      "Artículo 12. Criterios para el devengo y cálculo de las"
     ]
   ],
   "observen": [
@@ -50955,6 +51093,24 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title2",
       "art-7",
       "Artículo 7. Confidencialidad y protección de la informa"
+    ],
+    [
+      "BOE-A-2002-24906",
+      "title3",
+      "art-30",
+      "Artículo 30. Sustitución en la representación."
+    ],
+    [
+      "BOE-A-2002-19488",
+      "title5",
+      "art-53",
+      "Artículo 53. Faltas graves."
+    ],
+    [
+      "BOE-A-2002-13981",
+      "title9",
+      "art-49",
+      "Artículo 49. Notificaciones y comunicaciones de la Ofic"
     ]
   ],
   "obstara": [
@@ -51709,6 +51865,30 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title7",
       "art-64",
       "Artículo 64. Procedimiento de inscripción."
+    ],
+    [
+      "BOE-A-2002-13981",
+      "title3",
+      "art-8",
+      "Artículo 8. Examen de los requisitos formales de la sol"
+    ],
+    [
+      "BOE-A-2002-13981",
+      "title3",
+      "art-19",
+      "Artículo 19. Inadmisión o desistimiento de la oposición"
+    ],
+    [
+      "BOE-A-2002-13981",
+      "title4",
+      "art-28",
+      "Artículo 28. Procedimiento de renovación."
+    ],
+    [
+      "BOE-A-2002-13981",
+      "title10",
+      "art-59",
+      "Artículo 59. Inadmisión de la solicitud de nulidad o ca"
     ]
   ],
   "objetivamente": [
@@ -52867,6 +53047,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title3",
       "art-5",
       "Artículo 5. Necesidad de autorización administrativa."
+    ],
+    [
+      "BOE-A-2002-20823",
+      "title1",
+      "articulo-primero",
+      "Artículo primero."
     ]
   ],
   "obrase": [
@@ -53421,6 +53607,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title1",
       "art-7",
       "Artículo 7. Descontaminación de suelos."
+    ],
+    [
+      "BOE-A-2002-10337",
+      "title2",
+      "art-12",
+      "Artículo 12. Criterios para el devengo y cálculo de las"
     ]
   ],
   "obstaculizada": [
@@ -55943,6 +56135,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title5",
       "art-20",
       "Artículo 20. Reglas esenciales del comportamiento de lo"
+    ],
+    [
+      "BOE-A-2002-22542",
+      "title4",
+      "art-26",
+      "Artículo 26. Convocatoria y celebración de las eleccion"
     ]
   ],
   "obtuviere": [
@@ -56359,6 +56557,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title1",
       "art-1",
       "Artículo 1. Modificación de la Ley 58/2003, de 17 de di"
+    ],
+    [
+      "BOE-A-2002-12505",
+      "title1",
+      "art-5",
+      "Artículo 5. Rectificación de deficiencias."
     ]
   ],
   "obstaculizarles": [
@@ -58505,6 +58709,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title6",
       "art-63",
       "Artículo 63. Cuantificación de la tasa por reserva del "
+    ],
+    [
+      "BOE-A-2002-25411",
+      "title6",
+      "art-63",
+      "Artículo 63. Cuantificación de la tasa por reserva del "
     ]
   ],
   "obrante": [
@@ -59499,6 +59709,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title3",
       "art-8",
       "Artículo 8. Principios generales."
+    ],
+    [
+      "BOE-A-2002-22187",
+      "title2",
+      "art-3",
+      "Artículo 3. Obligaciones del titular del aparcamiento."
     ]
   ],
   "obtendria": [
@@ -59759,6 +59975,18 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title7",
       "art-72",
       "Artículo 72. Participación de los municipios en los tri"
+    ],
+    [
+      "BOE-A-2002-25411",
+      "title7",
+      "art-65",
+      "Artículo 65. Participación de los municipios en los tri"
+    ],
+    [
+      "BOE-A-2002-25411",
+      "title7",
+      "art-66",
+      "Artículo 66. Participación de las provincias, Comunidad"
     ]
   ],
   "obedeciere": [
@@ -60879,6 +61107,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones relativas a los productos y a "
+    ],
+    [
+      "BOE-A-2002-20823",
+      "title1",
+      "articulo-primero",
+      "Artículo primero."
     ]
   ],
   "obstativo": [
@@ -61257,6 +61491,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title2",
       "art-10",
       "Artículo 10. Ingresos específicos en el orden penal."
+    ],
+    [
+      "BOE-A-2002-10337",
+      "title4",
+      "art-23",
+      "Artículo 23. Tipos de traslados e indemnización corresp"
     ]
   ],
   "observandose": [
@@ -61475,6 +61715,18 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title3",
       "art-25",
       "Artículo 25. Zonas de Protección Acústica Especial."
+    ],
+    [
+      "BOE-A-2002-20823",
+      "title1",
+      "articulo-primero",
+      "Artículo primero."
+    ],
+    [
+      "BOE-A-2002-20823",
+      "title1",
+      "articulo-tercero",
+      "Artículo tercero."
     ]
   ],
   "obtenerlo": [
@@ -62437,6 +62689,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title3",
       "art-26",
       "Artículo 26. Obtención y utilización de muestras biológ"
+    ],
+    [
+      "BOE-A-2002-19803",
+      "title1",
+      "art-12",
+      "Artículo 12. Devolución de las insignias."
     ]
   ],
   "obviarse": [
@@ -63841,6 +64099,14 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title5",
       "art-29",
       "Artículo 29. Condecoraciones de las Medallas del Ejérci"
+    ]
+  ],
+  "observantes": [
+    [
+      "BOE-A-2002-15090",
+      "title6",
+      "art-11",
+      "Artículo 11. Pérdida del derecho a la recompensa."
     ]
   ]
 };

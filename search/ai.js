@@ -2953,6 +2953,18 @@ window.BOE_SEARCH_SHARDS["ai"] = {
       "title7",
       "art-85",
       "Artículo 85. Subvenciones a las Entidades locales por s"
+    ],
+    [
+      "BOE-A-2002-25411",
+      "title7",
+      "art-69",
+      "Artículo 69. Subvenciones a las Entidades Locales por s"
+    ],
+    [
+      "BOE-A-2002-18533",
+      "title3",
+      "art-14",
+      "Artículo 14. Compatibilidad de las ayudas."
     ]
   ],
   "aislada": [

@@ -3415,6 +3415,12 @@ window.BOE_SEARCH_SHARDS["jo"] = {
       "title4",
       "art-45",
       "Artículo 45. Mesa Electoral y campaña electoral."
+    ],
+    [
+      "BOE-A-2002-19488",
+      "title3",
+      "art-35",
+      "Artículo 35. Procedimiento electoral."
     ]
   ],
   "joyas": [

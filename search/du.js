@@ -3067,6 +3067,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title4",
       "art-6",
       "Artículo 6. Servicios especiales."
+    ],
+    [
+      "BOE-A-2002-22542",
+      "title4",
+      "art-27",
+      "Artículo 27. Mesa electoral y desarrollo de la votación"
     ]
   ],
   "duplicidades": [
@@ -3587,6 +3593,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2002-24244",
+      "title2",
+      "articulo-segundo-modificacion-de-la-ley-del-estatuto-de-los-",
+      "Artículo segundo. Modificación de la Ley del Estatuto d"
     ]
   ],
   "dudas": [
@@ -4689,6 +4701,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title5",
       "art-69",
       "Artículo 69. Domicilio, composición y cargos directivos"
+    ],
+    [
+      "BOE-A-2002-10337",
+      "title2",
+      "art-5",
+      "Artículo 5. Duración de las comisiones de servicio."
     ]
   ],
   "duradero": [
@@ -6555,6 +6573,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title2",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2002-20823",
+      "title1",
+      "articulo-primero",
+      "Artículo primero."
     ]
   ],
   "duren": [
@@ -8699,6 +8723,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title1",
       "art-8",
       "Artículo 8. Sustitución y anulación del pasaporte."
+    ],
+    [
+      "BOE-A-2002-18099",
+      "title1",
+      "art-10",
+      "Artículo 10. Tipos de suministro."
     ]
   ],
   "duodecimo": [
@@ -10103,6 +10133,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title7",
       "art-20",
       "Artículo 20. Controles por los productores."
+    ],
+    [
+      "BOE-A-2002-13981",
+      "title2",
+      "art-2",
+      "Artículo 2. Representación de la marca."
     ]
   ],
   "dudar": [
@@ -13501,6 +13537,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title2",
       "art-2",
       "Artículo 2. Actuación de la Policía Judicial."
+    ],
+    [
+      "BOE-A-2002-13981",
+      "title9",
+      "art-45",
+      "Artículo 45. Cambios de nombre o dirección del interesa"
     ]
   ],
   "dunar": [
@@ -13517,6 +13559,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title41",
       "art-795",
       "Artículo 795."
+    ],
+    [
+      "BOE-A-2002-20823",
+      "title1",
+      "articulo-segundo",
+      "Artículo segundo."
     ]
   ],
   "dulcis": [
@@ -13677,6 +13725,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title7",
       "art-45",
       "Artículo 45. Corrección de errores."
+    ],
+    [
+      "BOE-A-2002-13981",
+      "title9",
+      "art-44",
+      "Artículo 44. Rectificación de errores."
     ]
   ],
   "dumbria": [

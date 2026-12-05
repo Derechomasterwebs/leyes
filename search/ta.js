@@ -4169,6 +4169,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title2",
       "articulo-trigesimo-segundo-regulacion-de-cambio-de-suministr",
       "Artículo trigésimo segundo. Regulación de cambio de sum"
+    ],
+    [
+      "BOE-A-2002-25419",
+      "title1",
+      "art-4",
+      "Artículo 4. Determinación de los costes previstos para "
     ]
   ],
   "tasa": [
@@ -10073,6 +10079,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title2",
       "art-26",
       "Artículo 26. Notificación de las sanciones."
+    ],
+    [
+      "BOE-A-2002-22542",
+      "title4",
+      "art-26",
+      "Artículo 26. Convocatoria y celebración de las eleccion"
     ]
   ],
   "tablones": [
@@ -12333,6 +12345,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title2",
       "art-7",
       "Artículo 7. Prohibición de fumar."
+    ],
+    [
+      "BOE-A-2002-10337",
+      "title2",
+      "art-18",
+      "Artículo 18. Utilización de vehículos particulares y ot"
     ]
   ],
   "tabaquica": [
@@ -20291,6 +20309,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title8",
       "art-97",
       "Artículo 97. Bases y tipos de cotización a la Seguridad"
+    ],
+    [
+      "BOE-A-2002-25411",
+      "title8",
+      "art-81",
+      "Artículo 81. Bases y tipos de cotización a la Seguridad"
     ]
   ],
   "tarjeta": [
@@ -24007,6 +24031,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title7",
       "art-58",
       "Artículo 58. Régimen de cotitularidad."
+    ],
+    [
+      "BOE-A-2002-12994",
+      "title1",
+      "art-5",
+      "Artículo 5. Utilidad pública."
     ]
   ],
   "tangible": [
@@ -24583,6 +24613,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title5",
       "art-111",
       "Artículo 111. Declaración de interés general de determi"
+    ],
+    [
+      "BOE-A-2002-17522",
+      "title1",
+      "art-4",
+      "Artículo 4. Representación institucional territorial."
     ]
   ],
   "taximetro": [
@@ -24749,6 +24785,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title1",
       "art-8",
       "Artículo 8. Transporte en taxi adaptado."
+    ],
+    [
+      "BOE-A-2002-10337",
+      "title2",
+      "art-18",
+      "Artículo 18. Utilización de vehículos particulares y ot"
     ]
   ],
   "tardia": [
@@ -25367,6 +25409,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title5",
       "art-93",
       "Artículo 93. Régimen de los fondos de inversión inmobil"
+    ],
+    [
+      "BOE-A-2002-20823",
+      "title1",
+      "articulo-segundo",
+      "Artículo segundo."
     ]
   ],
   "tasan": [
@@ -25907,6 +25955,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title3",
       "art-25",
       "Artículo 25. Estatutos, pólizas y tarifas."
+    ],
+    [
+      "BOE-A-2002-13758",
+      "title2",
+      "art-10",
+      "Artículo 10. Información general."
     ]
   ],
   "tarifarios": [
@@ -28293,6 +28347,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title1",
       "art-6",
       "Artículo 6. Ensayos de pre y postcontrol."
+    ],
+    [
+      "BOE-A-2002-24045",
+      "title2",
+      "art-10",
+      "Artículo 10. Avisador."
     ]
   ],
   "talla": [
@@ -29465,6 +29525,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title4",
       "art-36",
       "Artículo 36. Determinación inicial de las pensiones del"
+    ],
+    [
+      "BOE-A-2002-25411",
+      "title4",
+      "art-36",
+      "Artículo 36. Determinación inicial de las pensiones del"
     ]
   ],
   "tabulado": [
@@ -29572,6 +29638,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
     ],
     [
       "BOE-A-2003-23935",
+      "title6",
+      "art-63",
+      "Artículo 63. Cuantificación de la tasa por reserva del "
+    ],
+    [
+      "BOE-A-2002-25411",
       "title6",
       "art-63",
       "Artículo 63. Cuantificación de la tasa por reserva del "
@@ -29691,6 +29763,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title6",
       "art-63",
       "Artículo 63. Cuantificación de la tasa por reserva del "
+    ],
+    [
+      "BOE-A-2002-25411",
+      "title6",
+      "art-63",
+      "Artículo 63. Cuantificación de la tasa por reserva del "
     ]
   ],
   "tabulacion": [
@@ -29798,6 +29876,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
     ],
     [
       "BOE-A-2003-23935",
+      "title6",
+      "art-63",
+      "Artículo 63. Cuantificación de la tasa por reserva del "
+    ],
+    [
+      "BOE-A-2002-25411",
       "title6",
       "art-63",
       "Artículo 63. Cuantificación de la tasa por reserva del "
@@ -32001,6 +32085,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title5",
       "art-44",
       "Artículo 44. Control de acceso al recinto."
+    ],
+    [
+      "BOE-A-2002-24045",
+      "title2",
+      "art-16",
+      "Artículo 16. Director técnico."
     ]
   ],
   "taurinas": [
@@ -32640,6 +32730,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
   "tacs": [
     [
       "BOE-A-2003-23935",
+      "title6",
+      "art-63",
+      "Artículo 63. Cuantificación de la tasa por reserva del "
+    ],
+    [
+      "BOE-A-2002-25411",
       "title6",
       "art-63",
       "Artículo 63. Cuantificación de la tasa por reserva del "

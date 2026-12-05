@@ -3173,6 +3173,18 @@ window.BOE_SEARCH_SHARDS["om"] = {
       "title1",
       "art-2",
       "Artículo 2. Modificación de la Ley 43/1995, de 27 de di"
+    ],
+    [
+      "BOE-A-2002-13981",
+      "title9",
+      "art-47",
+      "Artículo 47. Solicitud de restablecimiento de derechos."
+    ],
+    [
+      "BOE-A-2002-13981",
+      "title9",
+      "art-48",
+      "Artículo 48. Examen y resolución de la solicitud."
     ]
   ],
   "omitida": [
@@ -4237,6 +4249,12 @@ window.BOE_SEARCH_SHARDS["om"] = {
       "title1",
       "articulo-sexto",
       "Artículo sexto."
+    ],
+    [
+      "BOE-A-2002-20823",
+      "title1",
+      "articulo-primero",
+      "Artículo primero."
     ]
   ],
   "omitio": [
@@ -4257,6 +4275,12 @@ window.BOE_SEARCH_SHARDS["om"] = {
       "title7",
       "art-48",
       "Artículo 48. Petición de restablecimiento."
+    ],
+    [
+      "BOE-A-2002-13981",
+      "title9",
+      "art-47",
+      "Artículo 47. Solicitud de restablecimiento de derechos."
     ]
   ],
   "omel": [

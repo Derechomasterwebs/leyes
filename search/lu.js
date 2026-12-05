@@ -6015,6 +6015,12 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title5",
       "art-123",
       "Artículo 123. Declaración de urgente ocupación de deter"
+    ],
+    [
+      "BOE-A-2002-17522",
+      "title1",
+      "art-4",
+      "Artículo 4. Representación institucional territorial."
     ]
   ],
   "luz": [
@@ -6797,6 +6803,18 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title1",
       "art-6",
       "Artículo 6. Zonas y períodos de navegación."
+    ],
+    [
+      "BOE-A-2002-19488",
+      "title2",
+      "art-2",
+      "Artículo 2. De los fisioterapeutas."
+    ],
+    [
+      "BOE-A-2002-13981",
+      "title10",
+      "art-61",
+      "Artículo 61. Examen de fondo de la solicitud de nulidad"
     ]
   ],
   "lucrativas": [
@@ -9117,6 +9135,14 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ]
+  ],
+  "lustre": [
+    [
+      "BOE-A-2002-19803",
+      "title1",
+      "art-6",
+      "Artículo 6. Consejo de la Orden."
     ]
   ]
 };

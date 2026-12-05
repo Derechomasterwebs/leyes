@@ -4583,6 +4583,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title5",
       "art-129",
       "Artículo 129. Modificación del texto refundido de la Le"
+    ],
+    [
+      "BOE-A-2002-12889",
+      "title1",
+      "art-7",
+      "Artículo 7. Régimen de control."
     ]
   ],
   "ejecucion": [
@@ -17057,6 +17063,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title3",
       "art-38",
       "Artículo 38. Exacción por la Comunidad Foral de Navarra"
+    ],
+    [
+      "BOE-A-2002-9969",
+      "title2",
+      "art-31",
+      "Artículo 31. Exacción del Impuesto."
     ]
   ],
   "ejercido": [
@@ -21453,6 +21465,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title8",
       "art-66",
       "Artículo 66. Legitimación para el ejercicio de la acció"
+    ],
+    [
+      "BOE-A-2002-25411",
+      "title7",
+      "art-78",
+      "Artículo 78. Aplicación del Fondo de Garantía del siste"
     ]
   ],
   "ejercitarse": [
@@ -26101,6 +26119,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title7",
       "art-61",
       "Artículo 61. Legitimación del titular de la licencia."
+    ],
+    [
+      "BOE-A-2002-20823",
+      "title1",
+      "articulo-primero",
+      "Artículo primero."
     ]
   ],
   "ejemplo": [
@@ -28243,6 +28267,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title5",
       "art-28",
       "Artículo 28. Competencias."
+    ],
+    [
+      "BOE-A-2002-20823",
+      "title1",
+      "articulo-primero",
+      "Artículo primero."
     ]
   ],
   "ejecutoriedad": [
@@ -32901,6 +32931,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title2",
       "art-10",
       "Artículo 10. Decano."
+    ],
+    [
+      "BOE-A-2002-10573",
+      "title2",
+      "art-11",
+      "Artículo 11. Fianza."
     ]
   ],
   "ejecutarla": [
@@ -33917,6 +33953,18 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title6",
       "art-53",
       "Artículo 53. Acciones civiles que puede ejercitar el ti"
+    ],
+    [
+      "BOE-A-2002-24906",
+      "title4",
+      "art-71",
+      "Artículo 71. Ejecución de las sanciones."
+    ],
+    [
+      "BOE-A-2002-18099",
+      "title1",
+      "art-22",
+      "Artículo 22. Empresas instaladoras."
     ]
   ],
   "ejecutarlas": [
@@ -35791,6 +35839,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title3",
       "art-29",
       "Artículo 29. Bonificaciones y exenciones."
+    ],
+    [
+      "BOE-A-2002-25411",
+      "title3",
+      "art-35",
+      "Artículo 35. Contratación de personal laboral con cargo"
     ]
   ],
   "ejercitadas": [
@@ -37245,6 +37299,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title1",
       "art-2",
       "Artículo 2. Personal de los servicios de inspección de "
+    ],
+    [
+      "BOE-A-2002-9969",
+      "title2",
+      "art-22",
+      "Artículo 22. Exacción del Impuesto."
     ]
   ],
   "ejercerlo": [
@@ -37313,6 +37373,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title12",
       "art-421",
       "Artículo 421. Comisario."
+    ],
+    [
+      "BOE-A-2002-19488",
+      "title3",
+      "art-38",
+      "Artículo 38. Facultades de los cargos del Consejo Gener"
     ]
   ],
   "ejecutables": [
@@ -37675,6 +37741,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title11",
       "art-78",
       "Artículo 78. Atribuciones de la Junta de Gobierno y del"
+    ],
+    [
+      "BOE-A-2002-24906",
+      "title5",
+      "art-98",
+      "Artículo 98. Atribuciones de la Junta de Gobierno."
     ]
   ],
   "ejercidos": [
@@ -38533,6 +38605,36 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title1",
       "art-3",
       "Artículo 3. Devengo."
+    ],
+    [
+      "BOE-A-2002-24906",
+      "title3",
+      "art-15",
+      "Artículo 15. Procuradores ejercientes."
+    ],
+    [
+      "BOE-A-2002-24906",
+      "title3",
+      "art-16",
+      "Artículo 16. Procuradores no ejercientes."
+    ],
+    [
+      "BOE-A-2002-24906",
+      "title5",
+      "art-87",
+      "Artículo 87. Elecciones."
+    ],
+    [
+      "BOE-A-2002-24906",
+      "title5",
+      "art-93",
+      "Artículo 93. Junta Provisional."
+    ],
+    [
+      "BOE-A-2002-24906",
+      "title5",
+      "art-104",
+      "Artículo 104. Voto de censura."
     ]
   ],
   "ejerciente": [
@@ -38883,6 +38985,60 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title2",
       "art-1",
       "Artículo 1. Ámbito subjetivo."
+    ],
+    [
+      "BOE-A-2002-24906",
+      "title3",
+      "art-15",
+      "Artículo 15. Procuradores ejercientes."
+    ],
+    [
+      "BOE-A-2002-24906",
+      "title3",
+      "art-16",
+      "Artículo 16. Procuradores no ejercientes."
+    ],
+    [
+      "BOE-A-2002-24906",
+      "title3",
+      "art-17",
+      "Artículo 17. Representación y defensa por procurador no"
+    ],
+    [
+      "BOE-A-2002-24906",
+      "title3",
+      "art-19",
+      "Artículo 19. Altas, bajas y número de colegiado."
+    ],
+    [
+      "BOE-A-2002-24906",
+      "title3",
+      "art-20",
+      "Artículo 20. Pérdida de la condición de colegiado."
+    ],
+    [
+      "BOE-A-2002-24906",
+      "title3",
+      "art-22",
+      "Artículo 22. Reincorporación al Colegio."
+    ],
+    [
+      "BOE-A-2002-24906",
+      "title3",
+      "art-40",
+      "Artículo 40. Derechos de los procuradores."
+    ],
+    [
+      "BOE-A-2002-24906",
+      "title5",
+      "art-86",
+      "Artículo 86. Condiciones para ser candidato."
+    ],
+    [
+      "BOE-A-2002-24906",
+      "title5",
+      "art-120",
+      "Artículo 120. De la Mutualidad de los Procuradores."
     ]
   ],
   "ejercitando": [
@@ -39047,6 +39203,18 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title3",
       "art-17",
       "Artículo 17. Efectos de la presentación de la demanda."
+    ],
+    [
+      "BOE-A-2002-24906",
+      "title5",
+      "art-111",
+      "Artículo 111. Facultades del Consejo General."
+    ],
+    [
+      "BOE-A-2002-9969",
+      "title2",
+      "art-47-ter",
+      "Artículo 47 ter. Coordinación de competencias exacciona"
     ]
   ],
   "ejercitasen": [
@@ -39257,6 +39425,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title7",
       "art-61",
       "Artículo 61. Legitimación del titular de la licencia."
+    ],
+    [
+      "BOE-A-2002-20823",
+      "title1",
+      "articulo-primero",
+      "Artículo primero."
     ]
   ],
   "ejercitaran": [
@@ -40549,6 +40723,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title3",
       "art-29",
       "Artículo 29. Comunicación de incompatibilidades y recur"
+    ],
+    [
+      "BOE-A-2002-21181",
+      "title1",
+      "art-2",
+      "Artículo 2. Responsabilidad por incumplimiento del dere"
     ]
   ],
   "ejercitados": [
@@ -42613,6 +42793,60 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title5",
       "art-32",
       "Artículo 32. Pasadores de las Medallas del Ejército, Na"
+    ],
+    [
+      "BOE-A-2002-25411",
+      "title1",
+      "art-10",
+      "Artículo 10. Competencias específicas en materia de mod"
+    ],
+    [
+      "BOE-A-2002-17522",
+      "title1",
+      "art-3",
+      "Artículo 3. Del Jefe del Estado Mayor de la Defensa y d"
+    ],
+    [
+      "BOE-A-2002-15090",
+      "title4",
+      "art-5",
+      "Artículo 5. Solicitudes."
+    ],
+    [
+      "BOE-A-2002-15090",
+      "title4",
+      "art-6",
+      "Artículo 6. Tramitación de las solicitudes."
+    ],
+    [
+      "BOE-A-2002-15090",
+      "title5",
+      "art-8",
+      "Artículo 8. Cédula."
+    ],
+    [
+      "BOE-A-2002-15090",
+      "title6",
+      "art-11",
+      "Artículo 11. Pérdida del derecho a la recompensa."
+    ],
+    [
+      "BOE-A-2002-10183",
+      "title1",
+      "art-5",
+      "Artículo 5. Materias de enseñanza."
+    ],
+    [
+      "BOE-A-2002-10183",
+      "title1",
+      "art-6",
+      "Artículo 6. Instrucción y adiestramiento."
+    ],
+    [
+      "BOE-A-2002-10183",
+      "title1",
+      "art-14",
+      "Artículo 14. Efectos del cumplimiento de los planes de "
     ]
   ],
   "ejercieren": [
@@ -42831,6 +43065,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title2",
       "art-81",
       "Artículo 81. Ejecución y cumplimiento de las sanciones."
+    ],
+    [
+      "BOE-A-2002-18099",
+      "title1",
+      "art-18",
+      "Artículo 18. Ejecución y puesta en servicio de las inst"
     ]
   ],
   "ejercito": [

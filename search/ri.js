@@ -3013,6 +3013,18 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title3",
       "art-13",
       "Artículo 13. Modos del ejercicio de la profesión."
+    ],
+    [
+      "BOE-A-2002-25411",
+      "title6",
+      "art-60",
+      "Artículo 60. Impuesto sobre Bienes Inmuebles."
+    ],
+    [
+      "BOE-A-2002-24906",
+      "title5",
+      "art-110",
+      "Artículo 110. Naturaleza y órganos que lo integran."
     ]
   ],
   "rinones": [
@@ -7029,6 +7041,24 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title4",
       "art-41",
       "Artículo 41. Revisión de los actos en vía administrativ"
+    ],
+    [
+      "BOE-A-2003-1211",
+      "title4",
+      "art-14",
+      "Artículo 14. De la ordenación del ejercicio y la activi"
+    ],
+    [
+      "BOE-A-2003-1211",
+      "title4",
+      "art-22",
+      "Artículo 22. Régimen electoral."
+    ],
+    [
+      "BOE-A-2002-22542",
+      "title3",
+      "art-5",
+      "Artículo 5. Funciones."
     ]
   ],
   "riego": [
@@ -12231,6 +12261,18 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title3",
       "art-40",
       "Artículo 40. Exacción de los tributos y normativa aplic"
+    ],
+    [
+      "BOE-A-2002-9969",
+      "title2",
+      "art-10",
+      "Artículo 10. Retenciones e ingresos a cuenta por determ"
+    ],
+    [
+      "BOE-A-2002-9969",
+      "title2",
+      "art-37",
+      "Artículo 37. Otros tributos sobre el juego."
     ]
   ],
   "rinda": [
@@ -13281,6 +13323,18 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title2",
       "art-5",
       "Artículo 5. Ámbito territorial de los colegios."
+    ],
+    [
+      "BOE-A-2002-25411",
+      "title7",
+      "art-66",
+      "Artículo 66. Participación de las provincias, Comunidad"
+    ],
+    [
+      "BOE-A-2002-17522",
+      "title1",
+      "art-4",
+      "Artículo 4. Representación institucional territorial."
     ]
   ],
   "rico": [

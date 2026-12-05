@@ -1,0 +1,2769 @@
+<!-- ART:art-1 -->
+# Artículo 1. Competencias de las Instituciones de los Territorios Históricos.
+
+Uno. Las Instituciones competentes de los Territorios Históricos podrán mantener, establecer y regular, dentro de su territorio, su régimen tributario.
+
+Dos. La exacción, gestión, liquidación, inspección, revisión y recaudación de los tributos que integran el sistema tributario de los Territorios Históricos corresponderá a las respectivas Diputaciones Forales.
+
+Tres. Para la gestión, inspección, revisión y recaudación de los tributos concertados, las instituciones competentes de los Territorios Históricos ostentarán las mismas facultades y prerrogativas que tiene reconocidas la Hacienda Pública del Estado.
+
+<!-- HISTORIAL_BOE -->
+
+## 📜 Historial de redacciones anteriores
+
+### Anterior (vigente hasta el 2014-04-23 — en vigor desde 2002-05-25 | redacción BOE-A-2002-9969)
+
+# Artículo 1. Competencias de las Instituciones de los Territorios Históricos.
+
+Uno. Las Instituciones competentes de los Territorios Históricos podrán mantener, establecer y regular, dentro de su territorio, su régimen tributario.
+
+Dos. La exacción, gestión, liquidación, inspección, revisión y recaudación de los tributos que integran el sistema tributario de los Territorios Históricos corresponderá a las respectivas Diputaciones Forales.
+
+<!-- ART:art-2 -->
+# Artículo 2. Principios generales.
+
+Uno. El sistema tributario que establezcan los Territorios Históricos seguirá los siguientes principios:
+
+Primero. Respeto de la solidaridad en los términos prevenidos en la Constitución y en el Estatuto de Autonomía.
+
+Segundo. Atención a la estructura general impositiva del Estado.
+
+Tercero. Coordinación, armonización fiscal y colaboración con el Estado, de acuerdo con las normas del presente Concierto Económico.
+
+Cuarto. Coordinación, armonización fiscal y colaboración mutua entre las instituciones de los Territorios Históricos según las normas que, a tal efecto, dicte el Parlamento Vasco.
+
+Quinto. Sometimiento a los Tratados o Convenios internacionales firmados y ratificados por el Estado español o a los que éste se adhiera.
+
+En particular deberá atenerse a lo dispuesto en los Convenios internacionales suscritos por España para evitar la doble imposición y en las normas de armonización fiscal de la Unión Europea, debiendo asumir las devoluciones que proceda practicar como consecuencia de la aplicación de tales Convenios y normas.
+
+Dos. Las normas de este Concierto se interpretarán de acuerdo con lo establecido en la Ley General Tributaria para la interpretación de las normas tributarias.
+
+<!-- ART:art-3 -->
+# Artículo 3. Armonización fiscal.
+
+Los Territorios Históricos en la elaboración de la normativa tributaria:
+
+a) Se adecuarán a la Ley General Tributaria en cuanto a terminología y conceptos, sin perjuicio de las peculiaridades establecidas en el presente Concierto Económico.
+
+b) Mantendrán una presión fiscal efectiva global equivalente a la existente en el resto del Estado.
+
+c) Respetarán y garantizarán la libertad de circulación y establecimiento de las personas y la libre circulación de bienes, capitales y servicios en todo el territorio español, sin que se produzcan efectos discriminatorios, ni menoscabo de las posibilidades de competencia empresarial ni distorsión en la asignación de recursos.
+
+d) Utilizarán la misma clasificación de actividades ganaderas, mineras, industriales, comerciales, de servicios, profesionales y artísticas que en territorio común, sin perjuicio del mayor desglose que de las mismas pueda llevarse a cabo.
+
+<!-- ART:art-4 -->
+# Artículo 4. Principio de colaboración.
+
+Uno. Las instituciones competentes de los Territorios Históricos comunicarán a la Administración del Estado, con la debida antelación a su entrada en vigor, los proyectos de disposiciones normativas en materia tributaria.
+
+De igual modo, la Administración del Estado practicará idéntica comunicación a dichas instituciones.
+
+Dos. El Estado arbitrará los mecanismos que permitan la colaboración de las Instituciones del País Vasco en los Acuerdos internacionales que incidan en la aplicación del presente Concierto Económico.
+
+Tres. El Estado y los Territorios Históricos, en el ejercicio de las funciones que les competen en orden a la gestión, inspección y recaudación de sus tributos, se facilitarán mutuamente, en tiempo y forma adecuados, cuantos datos y antecedentes estimen precisos para su mejor exacción.
+
+En particular, ambas Administraciones:
+
+a) Se facilitarán, a través de sus centros de proceso de datos, toda la información que precisen. A tal efecto, se establecerá la intercomunicación técnica necesaria.
+
+Anualmente se elaborará un plan conjunto y coordinado de informática fiscal.
+
+b) Los servicios de inspección prepararán planes conjuntos de inspección sobre objetivos, sectores y procedimientos selectivos coordinados, así como sobre contribuyentes que hayan cambiado de domicilio, entidades en régimen de transparencia fiscal y sociedades sujetas a tributación en proporción al volumen de operaciones en el Impuesto sobre Sociedades.
+
+Cuatro. El Estado y las Instituciones del País Vasco arbitrarán los procedimientos de intercambio de información que garanticen el adecuado cumplimiento de los Tratados y Convenios internacionales del Estado y, en particular, de la normativa procedente de la Unión Europea en materia de cooperación administrativa y asistencia mutua.
+
+<!-- HISTORIAL_BOE -->
+
+## 📜 Historial de redacciones anteriores
+
+### Anterior (vigente hasta el 2007-10-27 — en vigor desde 2002-05-25 | redacción BOE-A-2002-9969)
+
+# Artículo 4. Principio de colaboración.
+
+Uno. Las instituciones competentes de los Territorios Históricos comunicarán a la Administración del Estado, con la debida antelación a su entrada en vigor, los proyectos de disposiciones normativas en materia tributaria.
+
+De igual modo, la Administración del Estado practicará idéntica comunicación a dichas instituciones.
+
+Dos. El Estado arbitrará los mecanismos que permitan la colaboración de las Instituciones del País Vasco en los Acuerdos internacionales que incidan en la aplicación del presente Concierto Económico.
+
+Tres. El Estado y los Territorios Históricos, en el ejercicio de las funciones que les competen en orden a la gestión, inspección y recaudación de sus tributos, se facilitarán mutuamente, en tiempo y forma adecuados, cuantos datos y antecedentes estimen precisos para su mejor exacción.
+
+En particular, ambas Administraciones:
+
+a) Se facilitarán, a través de sus centros de proceso de datos, toda la información que precisen. A tal efecto, se establecerá la intercomunicación técnica necesaria. Anualmente se elaborará un plan conjunto y coordinado de informática fiscal.
+
+b) Los servicios de inspección prepararán planes conjuntos de inspección sobre objetivos, sectores y procedimientos selectivos coordinados, así como sobre contribuyentes que hayan cambiado de domicilio, entidades en régimen de transparencia fiscal y sociedades sujetas a tributación en proporción al volumen de operaciones en el Impuesto sobre Sociedades.
+
+<!-- ART:art-5 -->
+# Artículo 5. Competencias exclusivas del Estado.
+
+Constituirán competencias exclusivas del Estado las siguientes:
+
+Primera. La regulación, gestión, inspección, revisión y recaudación de los derechos de importación y de los gravámenes a la importación en los Impuestos Especiales y en el Impuesto sobre el Valor Añadido.
+
+Segunda. La alta inspección de la aplicación del presente Concierto Económico, a cuyo efecto los órganos del Estado encargados de la misma emitirán anualmente, con la colaboración del Gobierno Vasco y de las Diputaciones Forales, un informe sobre los resultados de la referida aplicación.
+
+<!-- ART:art-6 -->
+# Artículo 6. Normativa aplicable y exacción del Impuesto.
+
+Uno. El Impuesto sobre la Renta de las Personas Físicas es un tributo concertado de normativa autónoma. Su exacción corresponderá a la Diputación Foral competente por razón del territorio cuando el contribuyente tenga su residencia habitual en el País Vasco.
+
+Dos. Cuando los contribuyentes integrados en una unidad familiar tuvieran su residencia habitual en territorios distintos y optasen por la tributación conjunta, se entenderá competente la Administración del territorio donde tenga su residencia habitual el miembro de dicha unidad con mayor base liquidable, calculada conforme a su respectiva normativa.
+
+<!-- ART:art-7 -->
+# Artículo 7. Retenciones e ingresos a cuenta por rendimientos del trabajo.
+
+Uno. Las retenciones e ingresos a cuenta por rendimientos del trabajo se exigirán, conforme a su respectiva normativa, por la Diputación Foral competente por razón del territorio cuando correspondan a los que a continuación se señalan:
+
+a) Los procedentes de trabajos o servicios que se presten en el País Vasco.
+
+En el supuesto de que los trabajos o servicios se presten en territorio común y vasco o no se pueda determinar el lugar en donde se realicen los trabajos o servicios, se considerará que los trabajos o servicios se prestan en el territorio donde se ubique el centro de trabajo al que esté adscrita la persona trabajadora.
+
+Asimismo en el caso de teletrabajo y en los supuestos en que los trabajos o servicios se presten en el extranjero, o en buques, embarcaciones, artefactos navales o plataformas fijas en el mar se entenderán prestados en el centro de trabajo al que esté adscrita la persona trabajadora.
+
+b) Los procedentes de pensiones, haberes pasivos y prestaciones percibidas de los Regímenes Públicos de la Seguridad Social y Clases Pasivas, Instituto Nacional de Empleo, Montepíos, Mutualidades, fondos de promoción de empleo, planes de pensiones, entidades de previsión social voluntaria así como las prestaciones pasivas de empresas y otras entidades, cuando el perceptor tenga su residencia habitual en el País Vasco.
+
+c) Las retribuciones que se perciban por la condición de administradores y miembros de los Consejos de Administración, de las Juntas que hagan sus veces y de otros órganos representativos, cuando la entidad pagadora tenga su domicilio fiscal en el País Vasco.
+
+Tratándose de entidades que sean sujetos pasivos del Impuesto sobre Sociedades exigible por el Estado y las Diputaciones Forales, las retenciones corresponderán a ambas Administraciones en proporción al volumen de operaciones efectuado en cada territorio. A estos efectos, se aplicará la proporción determinada en la última declaración-liquidación efectuada por el Impuesto sobre Sociedades. Estas retenciones se exigirán conforme a la normativa foral o común, según que a la entidad pagadora le resulte de aplicación la normativa foral o común del Impuesto sobre Sociedades, y la inspección se realizará por los órganos de la Administración que corresponda por aplicación de este mismo criterio. No obstante lo anterior, las normas relativas al lugar, forma y plazo de presentación de las correspondientes declaraciones-liquidaciones serán las establecidas por la Administración competente para su exacción.
+
+Dos. No obstante lo dispuesto en el apartado anterior, corresponderán a la Administración del Estado las retenciones relativas a las retribuciones, tanto activas como pasivas, incluidas las pensiones generadas por persona distinta del perceptor, satisfechas por aquélla a los funcionarios y empleados en régimen de contratación laboral o administrativa del Estado.
+
+Se exceptúan de lo dispuesto en el párrafo anterior los funcionarios y empleados de los Organismos autónomos y entidades públicas empresariales, Sociedades mercantiles estatales, Consorcios de adscripción estatal, Fundaciones estatales, Universidades públicas no transferidas, Autoridades Portuarias de los puertos que se encuentran en territorio vasco.
+
+<!-- HISTORIAL_BOE -->
+
+## 📜 Historial de redacciones anteriores
+
+### Anterior (vigente hasta el 2017-12-30 — en vigor desde 2002-05-25 | redacción BOE-A-2002-9969)
+
+# Artículo 7. Retenciones e ingresos a cuenta por rendimientos del trabajo.
+
+Uno. Las retenciones e ingresos a cuenta por rendimientos del trabajo se exigirán, conforme a su respectiva normativa, por la Diputación Foral competente por razón del territorio cuando correspondan a los que a continuación se señalan:
+
+a) Los procedentes de trabajos o servicios que se presten en el País Vasco.
+
+En el supuesto de que los trabajos o servicios se presten en territorio común y vasco, se presumirá, salvo prueba en contrario, que los servicios se prestan en el País Vasco, cuando en este territorio se ubique el centro de trabajo al que esté adscrito el trabajador.
+
+b) Los procedentes de pensiones, haberes pasivos y prestaciones percibidas de los Regímenes Públicos de la Seguridad Social y Clases Pasivas, Instituto Nacional de Empleo, Montepíos, Mutualidades, fondos de promoción de empleo, planes de pensiones, entidades de previsión social voluntaria así como las prestaciones pasivas de empresas y otras entidades, cuando el perceptor tenga su residencia habitual en el País Vasco.
+
+c) Las retribuciones que se perciban por la condición de administradores y miembros de los Consejos de Administración, de las Juntas que hagan sus veces y de otros órganos representativos, cuando la entidad pagadora tenga su domicilio fiscal en el País Vasco.
+
+Tratándose de entidades que sean sujetos pasivos del Impuesto sobre Sociedades exigible por el Estado y las Diputaciones Forales, las retenciones corresponderán a ambas Administraciones en proporción al volumen de operaciones efectuado en cada territorio. A estos efectos, se aplicará la proporción determinada en la última declaración-liquidación efectuada por el Impuesto sobre Sociedades. Estas retenciones se exigirán conforme a la normativa foral o común, según que a la entidad pagadora le resulte de aplicación la normativa foral o común del Impuesto sobre Sociedades, y la inspección se realizará por los órganos de la Administración que corresponda por aplicación de este mismo criterio. No obstante lo anterior, las normas relativas al lugar, forma y plazo de presentación de las correspondientes declaraciones-liquidaciones serán las establecidas por la Administración competente para su exacción.
+
+Dos. No obstante lo dispuesto en el apartado anterior, corresponderán a la Administración del Estado las retenciones relativas a las retribuciones, tanto activas como pasivas, incluidas las pensiones generadas por persona distinta del perceptor, satisfechas por aquélla a los funcionarios y empleados en régimen de contratación laboral o administrativa del Estado.
+
+Se exceptúan de lo dispuesto en el párrafo anterior los funcionarios y empleados de Organismos autónomos y Entidades públicas empresariales.
+
+<!-- ART:art-8 -->
+# Artículo 8. Pagos a cuenta por rendimientos de actividades económicas.
+
+Uno. Las retenciones e ingresos a cuenta por rendimientos derivados de actividades económicas se exigirán, conforme a su respectiva normativa, por la Diputación Foral competente por razón del territorio cuando el obligado a retener o a ingresar a cuenta tenga su residencia habitual o domicilio fiscal en el País Vasco. En cualquier caso, se exigirán por la Administración del Estado o por las respectivas Diputaciones Forales cuando correspondan a rendimientos por ellas satisfechos.
+
+En la exacción de estas retenciones e ingresos a cuenta, las Diputaciones Forales aplicarán idénticos tipos a los de territorio común.
+
+Dos. Los pagos fraccionados a cuenta del Impuesto sobre la Renta de las Personas Físicas se exigirán, conforme a su respectiva normativa, por la Diputación Foral competente por razón del territorio cuando el contribuyente tenga su residencia habitual en el País Vasco.
+
+<!-- ART:art-9 -->
+# Artículo 9. Retenciones e ingresos a cuenta por rendimientos del capital mobiliario.
+
+Uno. Las retenciones e ingresos a cuenta por rendimientos del capital mobiliario se exigirán, conforme a su respectiva normativa, por la Administración del Estado o por la Diputación Foral competente, de acuerdo con las siguientes normas:
+
+Primera. Se exigirán por la Diputación Foral competente por razón del territorio las correspondientes a:
+
+a) Rendimientos obtenidos por la participación en fondos propios de cualquier entidad, así como los intereses y demás contraprestaciones de obligaciones y títulos similares, cuando tales rendimientos sean satisfechos por entidades que tributen exclusivamente por el Impuesto sobre Sociedades en el País Vasco.
+
+Tratándose de sujetos pasivos del Impuesto sobre Sociedades exigible por el Estado y las Diputaciones Forales del País Vasco, la retención corresponderá a ambas Administraciones en proporción al volumen de operaciones efectuado en cada territorio. A estos efectos, se aplicará la proporción determinada en la última declaración-liquidación efectuada por el Impuesto sobre Sociedades. Estas retenciones se exigirán conforme a la normativa foral o común según que a la entidad pagadora le resulte de aplicación la normativa foral o común del Impuesto sobre Sociedades, y la inspección se realizará por los órganos de la Administración que corresponda por aplicación de este mismo criterio. No obstante lo anterior, las normas relativas al lugar, forma y plazo de presentación de las correspondientes declaraciones-liquidaciones serán las establecidas por la Administración competente para su exacción.
+
+b) Intereses y demás contraprestaciones de las deudas y empréstitos emitidos por la Comunidad Autónoma, Diputaciones Forales, Ayuntamientos y demás Entes de la Administración territorial e institucional del País Vasco, cualquiera que sea el lugar en el que se hagan efectivas. Los que correspondan a emisiones realizadas por el Estado, otras Comunidades Autónomas, Corporaciones de territorio común y demás Entes de sus Administraciones territoriales e institucionales, aun cuando se satisfagan en territorio vasco, serán exigidas por el Estado.
+
+c) Los intereses y demás contraprestaciones de operaciones pasivas de los Bancos, Cajas de Ahorro, Cooperativas de Crédito y entidades equiparadas a las mismas, así como de las efectuadas en cualquier otro establecimiento de crédito o institución financiera, cuando el perceptor del rendimiento tenga su residencia habitual o domicilio fiscal en el País Vasco.
+
+d) Los rendimientos derivados de operaciones de capitalización y de contratos de seguros de vida o invalidez, cuando el beneficiario de los mismos o el tomador del seguro en caso de rescate tenga su residencia habitual o domicilio fiscal en el País Vasco.
+
+e) Las rentas vitalicias y otras temporales que tengan por causa la imposición de capitales, cuando el beneficiario de las mismas tenga su residencia habitual o domicilio fiscal en el País Vasco.
+
+f) Los rendimientos procedentes de la propiedad intelectual, cuando el sujeto pasivo no sea el autor y, en todo caso, los de la propiedad industrial y de la prestación de asistencia técnica, cuando la persona o entidad que los satisfaga se halle domiciliada fiscalmente en el País Vasco.
+
+g) Los procedentes del arrendamiento de bienes, derechos, negocios o minas y análogos, cuando estén situados en territorio vasco.
+
+Segunda. Cuando se trate de intereses de préstamos garantizados con hipoteca inmobiliaria, será competente para exigir la retención la Administración del territorio donde radiquen los bienes objeto de la garantía.
+
+Cuando los bienes hipotecados estuvieran situados en territorio común y vasco, corresponderá a ambas Administraciones exigir la retención, a cuyo fin se prorratearán los intereses proporcionalmente al valor de los bienes objeto de hipoteca, salvo en el supuesto de que hubiese especial asignación de garantía, en cuyo caso será esta cifra la que sirva de base para el prorrateo.
+
+Tercera. Cuando se trate de intereses de préstamos garantizados con hipoteca mobiliaria o prenda sin desplazamiento, la retención se exigirá por la Administración del territorio donde la garantía se inscriba.
+
+Cuarta. Cuando se trate de intereses de préstamos simples, del precio aplazado en la compraventa y otros rendimientos derivados de la colocación de capitales, las retenciones se exigirán por la Administración del territorio donde se halle situado el establecimiento o tenga su residencia habitual o domicilio fiscal la entidad o persona obligada a retener.
+
+Dos. En la exacción de las retenciones e ingresos a cuenta a que se refiere este artículo, las Diputaciones Forales aplicarán idénticos tipos a los de territorio común.
+
+<!-- HISTORIAL_BOE -->
+
+## 📜 Historial de redacciones anteriores
+
+### Anterior (vigente hasta el 2017-12-30 — en vigor desde 2002-05-25 | redacción BOE-A-2002-9969)
+
+# Artículo 9. Retenciones e ingresos a cuenta por rendimientos del capital mobiliario.
+
+Uno. Las retenciones e ingresos a cuenta por rendimientos del capital mobiliario se exigirán, conforme a su respectiva normativa, por la Administración del Estado o por la Diputación Foral competente, de acuerdo con las siguientes normas:
+
+Primera. Se exigirán por la Diputación Foral competente por razón del territorio las correspondientes a:
+
+a) Rendimientos obtenidos por la participación en fondos propios de cualquier entidad, así como los intereses y demás contraprestaciones de obligaciones y títulos similares, cuando tales rendimientos sean satisfechos por entidades que tributen exclusivamente por el Impuesto sobre Sociedades en el País Vasco.
+
+Tratándose de sujetos pasivos del Impuesto sobre Sociedades exigible por el Estado y las Diputaciones Forales del País Vasco, la retención corresponderá a ambas Administraciones en proporción al volumen de operaciones efectuado en cada territorio. A estos efectos, se aplicará la proporción determinada en la última declaración-liquidación efectuada por el Impuesto sobre Sociedades. Estas retenciones se exigirán conforme a la normativa foral o común según que a la entidad pagadora le resulte de aplicación la normativa foral o común del Impuesto sobre Sociedades, y la inspección se realizará por los órganos de la Administración que corresponda por aplicación de este mismo criterio. No obstante lo anterior, las normas relativas al lugar, forma y plazo de presentación de las correspondientes declaraciones-liquidaciones serán las establecidas por la Administración competente para su exacción.
+
+b) Intereses y demás contraprestaciones de las deudas y empréstitos emitidos por la Comunidad Autónoma, Diputaciones Forales, Ayuntamientos y demás Entes de la Administración territorial e institucional del País Vasco, cualquiera que sea el lugar en el que se hagan efectivas. Los que correspondan a emisiones realizadas por el Estado, otras Comunidades Autónomas, Corporaciones de territorio común y demás Entes de sus Administraciones territoriales e institucionales, aun cuando se satisfagan en territorio vasco, serán exigidas por el Estado.
+
+c) Los intereses y demás contraprestaciones de operaciones pasivas de los Bancos, Cajas de Ahorro, Cooperativas de Crédito y entidades equiparadas a las mismas, así como de las efectuadas en cualquier otro establecimiento de crédito o institución financiera, cuando el perceptor del rendimiento tenga su residencia habitual o domicilio fiscal en el País Vasco.
+
+d) Los rendimientos derivados de operaciones de capitalización y de contratos de seguros de vida o invalidez, cuando el beneficiario de los mismos o el tomador del seguro en caso de rescate tenga su residencia habitual o domicilio fiscal en el País Vasco.
+
+e) Las rentas vitalicias y otras temporales que tengan por causa la imposición de capitales, cuando el beneficiario de las mismas tenga su residencia habitual o domicilio fiscal en el País Vasco.
+
+Cuando se trate de pensiones cuyo derecho hubiese sido generado por persona distinta del perceptor y el pagador sea la Administración del Estado, la retención será exigida por ésta.
+
+f) Los rendimientos procedentes de la propiedad intelectual, cuando el sujeto pasivo no sea el autor y, en todo caso, los de la propiedad industrial y de la prestación de asistencia técnica, cuando la persona o entidad que los satisfaga se halle domiciliada fiscalmente en el País Vasco.
+
+g) Los procedentes del arrendamiento de bienes, derechos, negocios o minas y análogos, cuando estén situados en territorio vasco.
+
+Segunda. Cuando se trate de intereses de préstamos garantizados con hipoteca inmobiliaria, será competente para exigir la retención la Administración del territorio donde radiquen los bienes objeto de la garantía.
+
+Cuando los bienes hipotecados estuvieran situados en territorio común y vasco, corresponderá a ambas Administraciones exigir la retención, a cuyo fin se prorratearán los intereses proporcionalmente al valor de los bienes objeto de hipoteca, salvo en el supuesto de que hubiese especial asignación de garantía, en cuyo caso será esta cifra la que sirva de base para el prorrateo.
+
+Tercera. Cuando se trate de intereses de préstamos garantizados con hipoteca mobiliaria o prenda sin desplazamiento, la retención se exigirá por la Administración del territorio donde la garantía se inscriba.
+
+Cuarta. Cuando se trate de intereses de préstamos simples, del precio aplazado en la compraventa y otros rendimientos derivados de la colocación de capitales, las retenciones se exigirán por la Administración del territorio donde se halle situado el establecimiento o tenga su residencia habitual o domicilio fiscal la entidad o persona obligada a retener.
+
+Dos. En la exacción de las retenciones e ingresos a cuenta a que se refiere este artículo, las Diputaciones Forales aplicarán idénticos tipos a los de territorio común.
+
+<!-- ART:art-10 -->
+# Artículo 10. Retenciones e ingresos a cuenta por determinadas ganancias patrimoniales.
+
+Uno. Las retenciones relativas a las ganancias patrimoniales derivadas de la transmisión o reembolso de acciones y participaciones de Instituciones de Inversión Colectiva, así como de la transmisión de derechos de suscripción, se exigirán, conforme a su respectiva normativa, por la Administración del Estado o por la Diputación Foral competente por razón del territorio, según que el accionista o partícipe tenga su residencia habitual o domicilio fiscal en territorio común o vasco.
+
+Dos. Las retenciones correspondientes al Gravamen especial sobre los premios de determinadas loterías y apuestas se exigirán, conforme a su respectiva normativa, por la Administración del Estado o por la Diputación Foral competente por razón del territorio según que el perceptor de los mismos tenga su residencia habitual o domicilio fiscal en territorio común o vasco.
+
+Las retenciones e ingresos a cuenta correspondientes a premios distintos de los especificados en el párrafo anterior que se entreguen como consecuencia de la participación en juegos, concursos, rifas o combinaciones aleatorias, estén o no vinculados a la oferta, promoción o venta de determinados bienes, productos o servicios, se exigirán, conforme a su respectiva normativa, por la Administración del Estado o por la Diputación Foral competente por razón del territorio, según que el pagador de los mismos tenga su residencia habitual o domicilio fiscal en territorio común o vasco.
+
+En la exacción de las retenciones e ingresos a cuenta a que se refiere este apartado, las Diputaciones Forales aplicarán idénticos tipos a los de territorio común.
+
+<!-- HISTORIAL_BOE -->
+
+## 📜 Historial de redacciones anteriores
+
+### Anterior (vigente hasta el 2017-12-30 — en vigor desde 2014-04-23 | redacción BOE-A-2014-4284 | Se modifica por el art. único y anexo de la Ley 7/2014, de 21 de abril. Ref. BOE-A-2014-4284.)
+
+# Artículo 10. Retenciones e ingresos a cuenta por determinadas ganancias patrimoniales.
+
+Uno. Las retenciones relativas a las ganancias patrimoniales derivadas de la transmisión o reembolso de acciones y participaciones de Instituciones de Inversión Colectiva se exigirán, conforme a su respectiva normativa, por la Administración del Estado o por la Diputación Foral competente por razón del territorio, según que el accionista o partícipe tenga su residencia habitual o domicilio fiscal en territorio común o vasco.
+
+Dos. Las retenciones correspondientes al Gravamen especial sobre los premios de determinadas loterías y apuestas se exigirán, conforme a su respectiva normativa, por la Administración del Estado o por la Diputación Foral competente por razón del territorio según que el perceptor de los mismos tenga su residencia habitual o domicilio fiscal en territorio común o vasco.
+
+Las retenciones e ingresos a cuenta correspondientes a premios distintos de los especificados en el párrafo anterior que se entreguen como consecuencia de la participación en juegos, concursos, rifas o combinaciones aleatorias, estén o no vinculados a la oferta, promoción o venta de determinados bienes, productos o servicios, se exigirán, conforme a su respectiva normativa, por la Administración del Estado o por la Diputación Foral competente por razón del territorio, según que el pagador de los mismos tenga su residencia habitual o domicilio fiscal en territorio común o vasco.
+
+En la exacción de las retenciones e ingresos a cuenta a que se refiere este apartado, las Diputaciones Forales aplicarán idénticos tipos a los de territorio común.
+
+---
+
+### Anterior (vigente hasta el 2014-04-23 — en vigor desde 2002-05-25 | redacción BOE-A-2002-9969)
+
+# Artículo 10. Retenciones e ingresos a cuenta por determinadas ganancias patrimoniales.
+
+Uno. Las retenciones relativas a las ganancias patrimoniales derivadas de la transmisión o reembolso de acciones y participaciones de Instituciones de Inversión Colectiva se exigirán, conforme a su respectiva normativa, por la Administración del Estado o por la Diputación Foral competente por razón del territorio, según que el accionista o partícipe tenga su residencia habitual o domicilio fiscal en el País Vasco.
+
+Dos. Las retenciones e ingresos a cuenta correspondientes a premios que se entreguen como consecuencia de la participación en juegos, concursos, rifas o combinaciones aleatorias, estén o no vinculados a la oferta, promoción o venta de determinados bienes, productos o servicios, se exigirán, conforme a su respectiva normativa, por la Administración del Estado o por la Diputación Foral competente por razón del territorio, según que el pagador de los mismos tenga su residencia habitual o domicilio fiscal en territorio común o vasco. En cualquier caso, se exigirán por la Administración del Estado o por las respectivas Diputaciones Forales cuando correspondan a premios por ellas satisfechos.
+
+En la exacción de las retenciones e ingresos a cuenta a que se refiere este apartado, las Diputaciones Forales aplicarán idénticos tipos a los de territorio común.
+
+<!-- ART:art-11 -->
+# Artículo 11. Otros pagos a cuenta.
+
+Uno. Las retenciones e ingresos a cuenta correspondientes a rendimientos derivados del arrendamiento y subarrendamiento de bienes inmuebles se exigirán, conforme a su respectiva normativa, por la Diputación Foral competente por razón del territorio, cuando el obligado a retener o a ingresar a cuenta tenga su residencia habitual o domicilio fiscal en el País Vasco.
+
+Dos. Las retenciones e ingresos a cuenta por cantidades abonadas a entidades y que, en virtud del régimen de imputación de rentas, deban imputarse a contribuyentes del Impuesto sobre la Renta de las Personas Físicas se exigirán, conforme a su respectiva normativa, por la Diputación Foral competente por razón del territorio, cuando el obligado a retener o ingresar a cuenta tenga su residencia habitual o domicilio fiscal en el País Vasco.
+
+<!-- ART:art-12 -->
+# Artículo 12. Eficacia de los pagos a cuenta.
+
+A efectos de la liquidación del Impuesto sobre la Renta del perceptor, tendrán validez los pagos a cuenta que se hayan realizado en uno y otro territorio, sin que ello implique, caso de que dichos pagos se hubieran ingresado en Administración no competente, la renuncia de la otra a percibir la cantidad a que tuviera derecho, pudiendo reclamarla a la Administración en la que se hubiera ingresado.
+
+<!-- ART:art-13 -->
+# Artículo 13. Entidades en régimen de imputación y atribución de rentas.
+
+Uno. A las entidades en régimen de imputación de rentas se les aplicarán las normas establecidas en la sección 3.ª de este capítulo. Para la exacción de las bases imputadas a sus socios, se tendrán en cuenta las normas del Impuesto sobre la Renta de las Personas Físicas, del Impuesto sobre la Renta de no Residentes o del Impuesto sobre Sociedades a que se refiere este Concierto, según el impuesto por el que tributen.
+
+Dos. En los supuestos de atribución de rentas, la gestión e inspección de los entes sometidos a dicho régimen corresponderá a la Administración de su domicilio fiscal.
+
+Para la exacción de la renta atribuida a sus socios, comuneros o partícipes, se aplicarán las normas del Impuesto sobre la Renta de las Personas Físicas, Impuesto sobre la Renta de no Residentes o del Impuesto sobre Sociedades a que se refiere este Concierto, según el impuesto por el que tributen.
+
+<!-- ART:art-14 -->
+# Artículo 14. Normativa aplicable.
+
+Uno. El Impuesto sobre Sociedades es un tributo concertado de normativa autónoma para los sujetos pasivos que tengan su domicilio fiscal en el País Vasco.
+
+No obstante, los sujetos pasivos cuyo volumen de operaciones en el ejercicio anterior hubiera excedido de 12 millones de euros, y en dicho ejercicio hubieran realizado en territorio común el 75 por ciento o más de su volumen de operaciones, quedarán sometidos a la normativa de dicho territorio.
+
+Será de aplicación la normativa autónoma a los sujetos pasivos cuyo domicilio fiscal radique en territorio común, su volumen de operaciones en el ejercicio anterior hubiera excedido de 12 millones de euros y en dicho ejercicio hubieran realizado en el País Vasco el 75 por ciento o más de su volumen de operaciones, salvo que se trate de sujetos pasivos que formen parte de un grupo fiscal y cuyo domicilio fiscal radique en territorio común, su volumen de operaciones en el ejercicio anterior hubiera excedido de 12 millones de euros, en cuyo caso, será de aplicación la normativa autónoma únicamente si en dicho ejercicio hubieran realizado en el País Vasco la totalidad de las operaciones.
+
+Dos. Se entenderá por volumen de operaciones el importe total de las contraprestaciones, excluido el Impuesto sobre el Valor Añadido y el recargo de equivalencia, en su caso, obtenido en un ejercicio por el sujeto pasivo en las entregas de bienes y prestaciones de servicios realizadas en su actividad.
+
+Tendrán la consideración de entregas de bienes y prestaciones de servicios las operaciones definidas como tales en la legislación reguladora del Impuesto sobre el Valor Añadido.
+
+Si el ejercicio anterior fuese inferior a un año, el volumen de operaciones a que se refiere al apartado Uno anterior será el resultado de elevar al año las operaciones realizadas durante el ejercicio.
+
+Tres. A los efectos de lo previsto en esta Sección, se entenderá que un sujeto pasivo opera en uno u otro territorio cuando, de acuerdo con los criterios establecidos en el artículo 16, realice en ellos entregas de bienes o prestaciones de servicios.
+
+Cuatro. En el supuesto de inicio de la actividad se atenderá al volumen de las operaciones realizadas en el primer ejercicio, y si éste fuese inferior a un año, el volumen de operaciones será el resultado de elevar al año las operaciones realizadas durante el ejercicio. Hasta que se conozcan el volumen y el lugar de realización de las operaciones en este ejercicio, se tomarán como tales, a todos los efectos, los que el sujeto pasivo estime en función de las operaciones que prevea realizar durante el ejercicio de inicio de la actividad.
+
+<!-- HISTORIAL_BOE -->
+
+## 📜 Historial de redacciones anteriores
+
+### Anterior (vigente hasta el 2025-05-01 — en vigor desde 2017-12-30 | redacción BOE-A-2017-15713 | Se modifica por el art. único, en los términos establecidos en el anexo de la Ley 10/2017, de 28 de diciembre. Ref. BOE-A-2017-15713)
+
+# Artículo 14. Normativa aplicable.
+
+Uno. El Impuesto sobre Sociedades es un tributo concertado de normativa autónoma para los sujetos pasivos que tengan su domicilio fiscal en el País Vasco.
+
+No obstante, los sujetos pasivos cuyo volumen de operaciones en el ejercicio anterior hubiera excedido de 10 millones de euros, y en dicho ejercicio hubieran realizado en territorio común el 75 por ciento o más de su volumen de operaciones, quedarán sometidos a la normativa de dicho territorio.
+
+Será de aplicación la normativa autónoma a los sujetos pasivos cuyo domicilio fiscal radique en territorio común, su volumen de operaciones en el ejercicio anterior hubiera excedido de 10 millones de euros y en dicho ejercicio hubieran realizado en el País Vasco el 75 por ciento o más de su volumen de operaciones, salvo que se trate de sujetos pasivos que formen parte de un grupo fiscal y cuyo domicilio fiscal radique en territorio común, su volumen de operaciones en el ejercicio anterior hubiera excedido de 10 millones de euros, en cuyo caso, será de aplicación la normativa autónoma únicamente si en dicho ejercicio hubieran realizado en el País Vasco la totalidad de las operaciones.
+
+Dos. Se entenderá por volumen de operaciones el importe total de las contraprestaciones, excluido el Impuesto sobre el Valor Añadido y el recargo de equivalencia, en su caso, obtenido en un ejercicio por el sujeto pasivo en las entregas de bienes y prestaciones de servicios realizadas en su actividad.
+
+Tendrán la consideración de entregas de bienes y prestaciones de servicios las operaciones definidas como tales en la legislación reguladora del Impuesto sobre el Valor Añadido.
+
+Si el ejercicio anterior fuese inferior a un año, el volumen de operaciones a que se refiere al apartado Uno anterior será el resultado de elevar al año las operaciones realizadas durante el ejercicio.
+
+Tres. A los efectos de lo previsto en esta Sección, se entenderá que un sujeto pasivo opera en uno u otro territorio cuando, de acuerdo con los criterios establecidos en el artículo 16, realice en ellos entregas de bienes o prestaciones de servicios.
+
+Cuatro. En el supuesto de inicio de la actividad se atenderá al volumen de las operaciones realizadas en el primer ejercicio, y si éste fuese inferior a un año, el volumen de operaciones será el resultado de elevar al año las operaciones realizadas durante el ejercicio. Hasta que se conozcan el volumen y el lugar de realización de las operaciones en este ejercicio, se tomarán como tales, a todos los efectos, los que el sujeto pasivo estime en función de las operaciones que prevea realizar durante el ejercicio de inicio de la actividad.
+
+---
+
+### Anterior (vigente hasta el 2017-12-30 — en vigor desde 2007-10-27 | redacción BOE-A-2007-18576 | Se modifica por el anexo de la Ley 28/2007, de 25 de octubre. Ref. BOE-A-2007-18576)
+
+# Artículo 14. Normativa aplicable.
+
+Uno. El Impuesto sobre Sociedades es un tributo concertado de normativa autónoma para los sujetos pasivos que tengan su domicilio fiscal en el País Vasco.
+
+No obstante, los sujetos pasivos cuyo volumen de operaciones en el ejercicio anterior hubiera excedido de 7 millones de euros, y en dicho ejercicio hubieran realizado en territorio común el 75 por ciento o más de su volumen de operaciones, quedarán sometidos a la normativa de dicho territorio.
+
+Asimismo, será de aplicación la normativa autónoma a los sujetos pasivos cuyo domicilio fiscal radique en territorio común, su volumen de operaciones en el ejercicio anterior hubiera excedido de 7 millones de euros y hubieran realizado la totalidad de sus operaciones en el País Vasco.
+
+Dos. Se entenderá por volumen de operaciones el importe total de las contraprestaciones, excluido el Impuesto sobre el Valor Añadido y el recargo de equivalencia, en su caso, obtenido en un ejercicio por el sujeto pasivo en las entregas de bienes y prestaciones de servicios realizadas en su actividad.
+
+Tendrán la consideración de entregas de bienes y prestaciones de servicios las operaciones definidas como tales en la legislación reguladora del Impuesto sobre el Valor Añadido.
+
+Si el ejercicio anterior fuese inferior a un año, el volumen de operaciones a que se refiere al apartado Uno anterior será el resultado de elevar al año las operaciones realizadas durante el ejercicio.
+
+Tres. A los efectos de lo previsto en esta Sección, se entenderá que un sujeto pasivo opera en uno u otro territorio cuando, de acuerdo con los criterios establecidos en el artículo 16, realice en ellos entregas de bienes o prestaciones de servicios.
+
+Cuatro. En el supuesto de inicio de la actividad se atenderá al volumen de las operaciones realizadas en el primer ejercicio, y si éste fuese inferior a un año, el volumen de operaciones será el resultado de elevar al año las operaciones realizadas durante el ejercicio. Hasta que se conozcan el volumen y el lugar de realización de las operaciones en este ejercicio, se tomarán como tales, a todos los efectos, los que el sujeto pasivo estime en función de las operaciones que prevea realizar durante el ejercicio de inicio de la actividad.
+
+---
+
+### Anterior (vigente hasta el 2007-10-27 — en vigor desde 2002-05-25 | redacción BOE-A-2002-9969)
+
+# Artículo 14. Normativa aplicable.
+
+Uno. El Impuesto sobre Sociedades es un tributo concertado de normativa autónoma para los sujetos pasivos que tengan su domicilio fiscal en el País Vasco.
+
+No obstante, los sujetos pasivos cuyo volumen de operaciones en el ejercicio anterior hubiera excedido de 6 millones de euros, y en dicho ejercicio hubieran realizado en territorio común el 75 por 100 o más de su volumen de operaciones, quedarán sometidos a la normativa de dicho territorio.
+
+Asimismo, será de aplicación la normativa autónoma a los sujetos pasivos cuyo domicilio fiscal radique en territorio común, su volumen de operaciones en el ejercicio anterior hubiera excedido de 6 millones de euros y hubieran realizado la totalidad de sus operaciones en el País Vasco.
+
+Dos. Se entenderá por volumen de operaciones el importe total de las contraprestaciones, excluido el Impuesto sobre el Valor Añadido y el recargo de equivalencia, en su caso, obtenido en un ejercicio por el sujeto pasivo en las entregas de bienes y prestaciones de servicios realizadas en su actividad.
+
+Tendrán la consideración de entregas de bienes y prestaciones de servicios las operaciones definidas como tales en la legislación reguladora del Impuesto sobre el Valor Añadido.
+
+Si el ejercicio anterior fuese inferior a un año, el volumen de operaciones a que se refiere el apartado uno anterior será el resultado de elevar al año las operaciones realizadas durante el ejercicio.
+
+Tres. A los efectos de lo previsto en esta sección, se entenderá que un sujeto pasivo opera en uno u otro territorio cuando, de acuerdo con los criterios establecidos en el artículo 16, realice en ellos entregas de bienes o prestaciones de servicios.
+
+Cuatro. En el supuesto de inicio de la actividad, se atenderá al volumen de las operaciones realizadas en el primer ejercicio y si éste fuese inferior a un año, el volumen de operaciones será el resultado de elevar al año las operaciones realizadas durante el ejercicio. Hasta que se conozcan el volumen y el lugar de realización de las operaciones en este ejercicio, se tomarán como tales, a todos los efectos, los que el sujeto pasivo estime en función de las operaciones que prevea realizar durante el ejercicio de inicio de la actividad.
+
+<!-- ART:art-15 -->
+# Artículo 15. Exacción del Impuesto.
+
+Uno. Corresponderá de forma exclusiva a las Diputaciones Forales la exacción del Impuesto sobre Sociedades de los sujetos pasivos que tengan su domicilio fiscal en el País Vasco y su volumen de operaciones en el ejercicio anterior no hubiere excedido de 12 millones de euros.
+
+Dos. Los sujetos pasivos cuyo volumen de operaciones en el ejercicio anterior hubiere excedido de 12 millones de euros tributarán, cualquiera que sea el lugar en que tengan su domicilio fiscal, a las Diputaciones Forales, a la Administración del Estado o a ambas Administraciones en proporción al volumen de operaciones realizado en cada territorio durante el ejercicio.
+
+La proporción del volumen de operaciones realizada en cada territorio durante el ejercicio se determinará por aplicación de las reglas que se establecen en el artículo siguiente y se expresará en porcentaje redondeado con dos decimales.
+
+<!-- HISTORIAL_BOE -->
+
+## 📜 Historial de redacciones anteriores
+
+### Anterior (vigente hasta el 2025-05-01 — en vigor desde 2017-12-30 | redacción BOE-A-2017-15713 | Se modifica por el art. único, en los términos establecidos en el anexo de la Ley 10/2017, de 28 de diciembre. Ref. BOE-A-2017-15713)
+
+# Artículo 15. Exacción del Impuesto.
+
+Uno. Corresponderá de forma exclusiva a las Diputaciones Forales la exacción del Impuesto sobre Sociedades de los sujetos pasivos que tengan su domicilio fiscal en el País Vasco y su volumen de operaciones en el ejercicio anterior no hubiere excedido de 10 millones de euros.
+
+Dos. Los sujetos pasivos cuyo volumen de operaciones en el ejercicio anterior hubiere excedido de 10 millones de euros tributarán, cualquiera que sea el lugar en que tengan su domicilio fiscal, a las Diputaciones Forales, a la Administración del Estado o a ambas Administraciones en proporción al volumen de operaciones realizado en cada territorio durante el ejercicio.
+
+La proporción del volumen de operaciones realizada en cada territorio durante el ejercicio se determinará por aplicación de las reglas que se establecen en el artículo siguiente y se expresará en porcentaje redondeado con dos decimales.
+
+---
+
+### Anterior (vigente hasta el 2017-12-30 — en vigor desde 2007-10-27 | redacción BOE-A-2007-18576 | Se modifica por el anexo de la Ley 28/2007, de 25 de octubre. Ref. BOE-A-2007-18576)
+
+# Artículo 15. Exacción del Impuesto.
+
+Uno. Corresponderá de forma exclusiva a las Diputaciones Forales la exacción del Impuesto sobre Sociedades de los sujetos pasivos que tengan su domicilio fiscal en el País Vasco y su volumen de operaciones en el ejercicio anterior no hubiere excedido de 7 millones de euros.
+
+Dos. Los sujetos pasivos cuyo volumen de operaciones en el ejercicio anterior hubiere excedido de 7 millones de euros tributarán, cualquiera que sea el lugar en que tengan su domicilio fiscal, a las Diputaciones Forales, a la Administración del Estado o a ambas Administraciones en proporción al volumen de operaciones realizado en cada territorio durante el ejercicio.
+
+La proporción del volumen de operaciones realizada en cada territorio durante el ejercicio se determinará por aplicación de las reglas que se establecen en el artículo siguiente y se expresará en porcentaje redondeado con dos decimales.
+
+---
+
+### Anterior (vigente hasta el 2007-10-27 — en vigor desde 2002-05-25 | redacción BOE-A-2002-9969 | Redactado el párrafo segundo del apartado 2 conforme a la corrección de errores publicada en BOE núm. 143, de 15 de junio de 2002. Ref. BOE-A-2002-11704)
+
+# Artículo 15. Exacción del Impuesto.
+
+Uno. Corresponderá de forma exclusiva a las Diputaciones Forales la exacción del Impuesto sobre Sociedades de los sujetos pasivos que tengan su domicilio fiscal en el País Vasco y su volumen de operaciones en el ejercicio anterior no hubiere excedido de 6 millones de euros.
+
+Dos. Los sujetos pasivos cuyo volumen de operaciones en el ejercicio anterior hubiere excedido de 6 millones de euros tributarán, cualquiera que sea el lugar en que tengan su domicilio fiscal, a las Diputaciones Forales, a la Administración del Estado o a ambas Administraciones en proporción al volumen de operaciones realizado en cada territorio durante el ejercicio.
+
+La proporción del volumen de operaciones realizado en cada territorio durante el ejercicio se determinará por aplicación de las reglas que se establecen en el artículo siguiente y se expresará en porcentaje redondeado con dos decimales.
+
+<!-- ART:art-16 -->
+# Artículo 16. Lugar de realización de las operaciones.
+
+Se entenderán realizadas en el País Vasco las operaciones siguientes:
+
+A) Entregas de bienes:
+
+1.º Las entregas de bienes muebles corporales cuando se realice desde territorio vasco la puesta a disposición del adquirente. Cuando los bienes deban ser objeto de transporte para su puesta a disposición del adquirente, las entregas se entenderán realizadas en el lugar en que se encuentren aquéllos al tiempo de iniciarse la expedición o el transporte. Esta regla tendrá las siguientes excepciones:
+
+a) Si se trata de bienes transformados por quien realiza la entrega, se entenderá efectuada ésta en el territorio vasco si se realizó en dicho territorio el último proceso de transformación de los bienes entregados.
+
+b) Si se trata de entregas con instalación de elementos industriales fuera del País Vasco, se entenderán realizadas en territorio vasco si los trabajos de preparación y fabricación se efectúan en dicho territorio y el coste de la instalación o montaje no excede del 15 por 100 del total de la contraprestación.
+
+Correlativamente, no se entenderán realizadas en territorio vasco las entregas de elementos industriales con instalación en dicho territorio, si los trabajos de preparación y fabricación de dichos elementos se efectúan en territorio común y el coste de la instalación o montaje no excede del 15 por 100 del total de la contraprestación.
+
+2.º Las entregas realizadas por los productores de energía eléctrica, cuando radiquen en territorio vasco los centros generadores de la misma.
+
+3.º Las entregas de bienes inmuebles cuando los bienes estén situados en territorio vasco.
+
+B) Prestaciones de servicios:
+
+1.º Las prestaciones de servicios se entenderán realizadas en territorio vasco, cuando se efectúen desde dicho territorio.
+
+2.º Se exceptúan de lo dispuesto en el apartado anterior las prestaciones directamente relacionadas con bienes inmuebles, las cuales se entenderán realizadas en el País Vasco cuando dichos bienes radiquen en territorio vasco.
+
+3.º Asimismo, se exceptúan de lo dispuesto en los apartados anteriores las operaciones de seguro y capitalización, respecto de las cuales se aplicarán las reglas contenidas en el artículo 32 del presente Concierto Económico.
+
+C) No obstante lo dispuesto en las letras A) y B) anteriores, se entenderán realizadas en el País Vasco las operaciones que a continuación se especifican, cuando el sujeto pasivo que las realice tenga su domicilio fiscal en territorio vasco:
+
+1.º Las entregas realizadas por explotaciones agrícolas, forestales, ganaderas o pesqueras y armadores de buques de pesca de productos naturales no sometidos a procesos de transformación que procedan directamente de sus cultivos, explotaciones o capturas.
+
+2.º Los servicios de transporte, incluso los de mudanza, remolque y grúa.
+
+3.º Los arrendamientos de medios de transporte.
+
+D) Las operaciones que, con arreglo a los criterios establecidos en este artículo, se consideren realizadas en el extranjero, se atribuirán a una u otra Administración en igual proporción que el resto de las operaciones.
+
+E) Las entidades que no realicen las operaciones previstas en el párrafo segundo del apartado dos del artículo 14 tributarán a las Diputaciones Forales cuando tengan su domicilio fiscal en territorio vasco.
+
+<!-- ART:art-17 -->
+# Artículo 17. Pagos a cuenta del Impuesto.
+
+Uno. Las retenciones e ingresos a cuenta del Impuesto sobre Sociedades corresponderán a una u otra Administración, conforme a los criterios establecidos a tal efecto en el presente Concierto para el Impuesto sobre la Renta de las Personas Físicas. Asimismo, será de aplicación lo dispuesto en el artículo 12 respecto de la eficacia de los pagos a cuenta realizados en una u otra Administración.
+
+Dos. Los sujetos pasivos que deban tributar a ambas Administraciones ingresarán el pago fraccionado del impuesto en proporción al volumen de operaciones realizado en cada territorio. A estos efectos, se aplicará la proporción determinada en la última declaración-liquidación del Impuesto.
+
+No obstante lo dispuesto en el párrafo anterior podrá aplicarse, previa comunicación a la Comisión de Coordinación y Evaluación Normativa prevista en la sección 2.ª del capítulo III del presente Concierto Económico, una proporción diferente en los siguientes supuestos:
+
+a) Fusión, escisión, aportación de activos y canje de valores.
+
+b) Inicio, cese, ampliación o reducción de actividad en territorio común o foral que implique una variación significativa de la proporción calculada según el criterio especificado en el primer párrafo de este apartado.
+
+En todo caso, se considerará que la variación es significativa cuando suponga la alteración de 15 o más puntos porcentuales en la proporción aplicable a cualquiera de los territorios.
+
+Tres. El pago fraccionado efectivamente satisfecho a cada Administración se deducirá de la parte de la cuota que corresponda a ésta.
+
+<!-- ART:art-18 -->
+# Artículo 18. Gestión del Impuesto en los supuestos de tributación a ambas Administraciones.
+
+En los casos de tributación a ambas Administraciones se aplicarán las siguientes reglas:
+
+Primera. El resultado de las liquidaciones del Impuesto se imputará a las Administraciones del Estado y del País Vasco en proporción al volumen de operaciones realizado en uno y otro territorio en cada período impositivo.
+
+Segunda. Los sujetos pasivos que deban tributar a ambas Administraciones presentarán ante las mismas, dentro de los plazos y con las formalidades reglamentarias, las declaraciones-liquidaciones procedentes en las que constarán, en todo caso, la proporción aplicable y las cuotas o devoluciones que resulten ante cada una de las Administraciones.
+
+Tercera. Las devoluciones que procedan serán efectuadas por las respectivas Administraciones en la proporción que a cada una le corresponda.
+
+<!-- ART:art-19 -->
+# Artículo 19. Inspección del Impuesto.
+
+Uno. La inspección del impuesto se realizará por la Diputación Foral competente por razón del territorio cuando el sujeto pasivo tenga su domicilio fiscal en el País Vasco.
+
+No obstante, la inspección de los sujetos pasivos cuyo volumen de operaciones en el ejercicio anterior hubiera excedido de 12 millones de euros y en dicho ejercicio hubieran realizado en territorio común el 75 por ciento o más de su volumen de operaciones corresponderá a la Administración del Estado.
+
+Asimismo, la inspección de los sujetos pasivos cuyo domicilio fiscal radique en territorio común, su volumen de operaciones en el ejercicio anterior hubiera excedido de 12 millones de euros y en dicho ejercicio hubieran realizado en el País Vasco el 75 por ciento o más de su volumen de operaciones, se realizará por la Diputación Foral competente por razón del territorio.
+
+Dos. Las actuaciones inspectoras se ajustarán a la normativa de la Administración competente, de acuerdo con lo previsto en el apartado anterior, sin perjuicio de la colaboración del resto de las Administraciones.
+
+Si como consecuencia de las actuaciones inspectoras resultase una deuda a ingresar o una cantidad a devolver que corresponda a ambas Administraciones, el cobro o el pago correspondiente será efectuado por la Administración actuante, sin perjuicio de las compensaciones que entre aquéllas procedan. Los órganos de la inspección competente comunicarán los resultados de sus actuaciones al resto de las Administraciones afectadas.
+
+Tres. Lo establecido en el apartado anterior se entenderá sin perjuicio de las facultades que corresponden en su territorio a las Diputaciones Forales en materia de comprobación e investigación, sin que sus actuaciones puedan tener efectos económicos frente a los contribuyentes en relación con las liquidaciones definitivas practicadas como consecuencia de actuaciones de los órganos de las Administraciones competentes.
+
+Cuatro. Las proporciones fijadas en las comprobaciones por la Administración competente surtirán efectos frente al sujeto pasivo en relación con las obligaciones liquidadas, sin perjuicio de las que, con posterioridad a dichas comprobaciones, se acuerden con carácter definitivo entre ambas Administraciones.
+
+Cinco. Las Administraciones Tributarias que no ostenten la competencia inspectora podrán verificar, con independencia de dónde se entendieran realizadas, todas aquellas operaciones que pudieran afectar al cálculo del volumen de operaciones atribuido por aquellas, a los solos efectos de comunicar lo actuado a la Administración tributaria con competencia inspectora, sin que ello produzca efectos económicos para el contribuyente.
+
+<!-- HISTORIAL_BOE -->
+
+## 📜 Historial de redacciones anteriores
+
+### Anterior (vigente hasta el 2025-05-01 — en vigor desde 2017-12-30 | redacción BOE-A-2017-15713 | Se modifica por el art. único, en los términos establecidos en el anexo de la Ley 10/2017, de 28 de diciembre. Ref. BOE-A-2017-15713)
+
+# Artículo 19. Inspección del Impuesto.
+
+Uno. La inspección del Impuesto se realizará por la Diputación Foral competente por razón del territorio cuando el sujeto pasivo tenga su domicilio fiscal en el País Vasco.
+
+No obstante, la inspección de los sujetos pasivos cuyo volumen de operaciones en el ejercicio anterior hubiera excedido de 10 millones de euros y en dicho ejercicio hubieran realizado en territorio común el 75 por ciento o más de su volumen de operaciones corresponderá a la Administración del Estado.
+
+Asimismo, la inspección de los sujetos pasivos cuyo domicilio fiscal radique en territorio común, su volumen de operaciones en el ejercicio anterior hubiera excedido de 10 millones de euros y en dicho ejercicio hubieran realizado en el País Vasco el 75 por ciento o más de su volumen de operaciones, se realizará por la Diputación Foral competente por razón del territorio.
+
+Dos. Las actuaciones inspectoras se ajustarán a la normativa de la Administración competente, de acuerdo con lo previsto en el apartado anterior, sin perjuicio de la colaboración del resto de las Administraciones.
+
+Si como consecuencia de las actuaciones inspectoras resultase una deuda a ingresar o una cantidad a devolver que corresponda a ambas Administraciones, el cobro o el pago correspondiente será efectuado por la Administración actuante, sin perjuicio de las compensaciones que entre aquéllas procedan. Los órganos de la inspección competente comunicarán los resultados de sus actuaciones al resto de las Administraciones afectadas.
+
+Tres. Lo establecido en el apartado anterior se entenderá sin perjuicio de las facultades que corresponden en su territorio a las Diputaciones Forales en materia de comprobación e investigación, sin que sus actuaciones puedan tener efectos económicos frente a los contribuyentes en relación con las liquidaciones definitivas practicadas como consecuencia de actuaciones de los órganos de las Administraciones competentes.
+
+Cuatro. Las proporciones fijadas en las comprobaciones por la Administración competente surtirán efectos frente al sujeto pasivo en relación con las obligaciones liquidadas, sin perjuicio de las que, con posterioridad a dichas comprobaciones, se acuerden con carácter definitivo entre ambas Administraciones.
+
+Cinco. Las Administraciones Tributarias que no ostenten la competencia inspectora podrán verificar, con independencia de dónde se entendieran realizadas, todas aquellas operaciones que pudieran afectar al cálculo del volumen de operaciones atribuido por aquellas, a los solos efectos de comunicar lo actuado a la Administración tributaria con competencia inspectora, sin que ello produzca efectos económicos para el contribuyente.
+
+---
+
+### Anterior (vigente hasta el 2017-12-30 — en vigor desde 2007-10-27 | redacción BOE-A-2007-18576 | Se modifica por el anexo de la Ley 28/2007, de 25 de octubre. Ref. BOE-A-2007-18576)
+
+# Artículo 19. Inspección del Impuesto.
+
+Uno. La inspección del Impuesto se realizará por la Diputación Foral competente por razón del territorio cuando el sujeto pasivo tenga su domicilio fiscal en el País Vasco.
+
+No obstante, la inspección de los sujetos pasivos cuyo volumen de operaciones en el ejercicio anterior hubiera excedido de 7 millones de euros y en dicho ejercicio hubieran realizado en territorio común el 75 por ciento o más de su volumen de operaciones corresponderá a la Administración del Estado.
+
+Asimismo, la inspección de los sujetos pasivos cuyo domicilio fiscal radique en territorio común, su volumen de operaciones en el ejercicio anterior hubiera excedido de 7 millones de euros y hubieran realizado la totalidad de sus operaciones en territorio vasco, se realizará por la Diputación Foral competente por razón del territorio.
+
+Dos. Las actuaciones inspectoras se ajustarán a la normativa de la Administración competente, de acuerdo con lo previsto en el apartado anterior, sin perjuicio de la colaboración del resto de las Administraciones.
+
+Si como consecuencia de las actuaciones inspectoras resultase una deuda a ingresar o una cantidad a devolver que corresponda a ambas Administraciones, el cobro o el pago correspondiente será efectuado por la Administración actuante, sin perjuicio de las compensaciones que entre aquéllas procedan. Los órganos de la inspección competente comunicarán los resultados de sus actuaciones al resto de las Administraciones afectadas.
+
+Tres. Lo establecido en el apartado anterior se entenderá sin perjuicio de las facultades que corresponden en su territorio a las Diputaciones Forales en materia de comprobación e investigación, sin que sus actuaciones puedan tener efectos económicos frente a los contribuyentes en relación con las liquidaciones definitivas practicadas como consecuencia de actuaciones de los órganos de las Administraciones competentes.
+
+Cuatro. Las proporciones fijadas en las comprobaciones por la Administración competente surtirán efectos frente al sujeto pasivo en relación con las obligaciones liquidadas, sin perjuicio de las que, con posterioridad a dichas comprobaciones, se acuerden con carácter definitivo entre ambas Administraciones.
+
+---
+
+### Anterior (vigente hasta el 2007-10-27 — en vigor desde 2002-05-25 | redacción BOE-A-2002-9969)
+
+# Artículo 19. Inspección del Impuesto.
+
+Uno. La inspección del Impuesto se realizará por la Diputación Foral competente por razón del territorio cuando el sujeto pasivo tenga su domicilio fiscal en el País Vasco.
+
+No obstante, la inspección de los sujetos pasivos cuyo volumen de operaciones en el ejercicio anterior hubiera excedido de 6 millones de euros y en dicho ejercicio hubieran realizado en territorio común el 75 por 100 o más de su volumen de operaciones, corresponderá a la Administración del Estado.
+
+Asimismo, la inspección de los sujetos pasivos cuyo domicilio fiscal radique en territorio común, su volumen de operaciones en el ejercicio anterior hubiera excedido de 6 millones de euros y hubieran realizado la totalidad de sus operaciones en territorio vasco, se realizará por la Diputación Foral competente por razón del territorio.
+
+Dos. Las actuaciones inspectoras se ajustarán a la normativa de la Administración competente de acuerdo con lo previsto en el apartado anterior, sin perjuicio de la colaboración del resto de las Administraciones.
+
+Si, como consecuencia de las actuaciones inspectoras, resultase una deuda a ingresar o una cantidad a devolver que corresponda a ambas Administraciones, el cobro o el pago correspondiente será efectuado por la Administración actuante, sin perjuicio de las compensaciones que entre aquéllas procedan. Los órganos de la inspección competente comunicarán los resultados de sus actuaciones al resto de las Administraciones afectadas.
+
+Tres. Lo establecido en el apartado anterior se entenderá sin perjuicio de las facultades que corresponden en su territorio a las Diputaciones Forales en materia de comprobación e investigación, sin que sus actuaciones puedan tener efectos económicos frente a los contribuyentes en relación con las liquidaciones definitivas practicadas como consecuencia de actuaciones de los órganos de las Administraciones competentes.
+
+Cuatro. Las proporciones fijadas en las comprobaciones por la Administración competente surtirán efectos frente al sujeto pasivo en relación con las obligaciones liquidadas, sin perjuicio de las que, con posterioridad a dichas comprobaciones, se acuerden con carácter definitivo entre ambas Administraciones.
+
+<!-- ART:art-20 -->
+# Artículo 20. Agrupaciones de interés económico y uniones temporales de empresas, y grupos fiscales.
+
+Uno. El régimen tributario de las agrupaciones de interés económico y uniones temporales de empresas, corresponderá al País Vasco cuando la totalidad de las entidades que las integren estén sujetas a normativa foral.
+
+Estas entidades imputarán a sus socios la parte correspondiente del importe de las operaciones realizadas en uno y otro territorio, que será tenida en cuenta por éstos para determinar la proporción de sus operaciones.
+
+Dos. 1. Los grupos fiscales estarán sujetos al régimen de consolidación fiscal foral cuando todas las entidades que forman el grupo fiscal estuvieran sujetas a normativa foral en régimen de tributación individual, y estarán sujetos al régimen de consolidación fiscal de territorio común cuando todas las entidades que forman el grupo fiscal estuvieran sujetas a normativa de territorio común en régimen de tributación individual.
+
+A estos efectos, se considerarán excluidas del grupo fiscal las entidades que estuvieran sujetas a la otra normativa.
+
+La competencia inspectora de los grupos fiscales corresponderá a la Administración Tributaria cuya normativa sea aplicable de acuerdo con las normas establecidas en el presente artículo.
+
+En todo caso, se aplicará idéntica normativa a la establecida en cada momento por el Estado para la definición de grupo fiscal, entidad dominante, entidades dependientes, entidad representante, grado de dominio y operaciones internas del grupo.
+
+2. Para la aplicación del régimen de consolidación fiscal de los grupos fiscales se seguirán las reglas siguientes:
+
+Primera. Las entidades integrantes del grupo presentarán, de conformidad con las normas generales a que se refiere este Concierto, la declaración establecida para el régimen de tributación individual.
+
+Sin perjuicio de lo dispuesto en el párrafo anterior, la entidad representante del grupo fiscal presentará a cada una de las Administraciones los estados contables consolidados del grupo fiscal.
+
+Segunda. El grupo fiscal tributará, en todo caso, a una y otra Administración en función del volumen de operaciones realizado en uno y otro territorio.
+
+A estos efectos, el volumen de operaciones realizado en cada territorio estará constituido por la suma o agregación de las operaciones que cada una de las entidades integrantes del grupo fiscal efectúen en el mismo, antes de las eliminaciones intergrupo que procedan.
+
+3. Para la determinación de la proporción del volumen de operaciones efectuado en cada territorio en los casos a que se refiere el segundo párrafo de la letra c) del apartado Uno del artículo 7, el segundo párrafo de la letra a) del apartado Uno del artículo 9 y el segundo párrafo del apartado Dos del artículo 23, se atenderá en todo caso al volumen de operaciones del grupo definido en la regla segunda del apartado anterior.
+
+<!-- HISTORIAL_BOE -->
+
+## 📜 Historial de redacciones anteriores
+
+### Anterior (vigente hasta el 2017-12-30 — en vigor desde 2002-05-25 | redacción BOE-A-2002-9969 | Redactado el párrafo primero del apartado 2.1 conforme a la corrección de errores publicada en BOE núm. 143, de 15 de junio de 2002. Ref. BOE-A-2002-11704)
+
+# Artículo 20. Agrupaciones de interés económico y uniones temporales de empresas, y grupos fiscales.
+
+Uno. El régimen tributario de las agrupaciones de interés económico y uniones temporales de empresas, corresponderá al País Vasco cuando la totalidad de las entidades que las integren estén sujetas a normativa foral.
+
+Estas entidades imputarán a sus socios la parte correspondiente del importe de las operaciones realizadas en uno y otro territorio, que será tenida en cuenta por éstos para determinar la proporción de sus operaciones.
+
+Dos. 1. Los grupos fiscales estarán sujetos al régimen de consolidación fiscal foral cuando la sociedad dominante y todas las dependientes estuvieran sujetas a normativa foral en régimen de tributación individual, y estarán sujetos al régimen de consolidación fiscal de territorio común cuando la sociedad dominante y todas las dependientes estuvieran sujetas al régimen tributario de territorio común en régimen de tributación individual. A estos efectos, se considerarán excluidas del grupo fiscal las sociedades que estuvieran sujetas a la otra normativa.
+
+En todo caso, se aplicará idéntica normativa a la establecida en cada momento por el Estado para la definición de grupo fiscal, sociedad dominante, sociedades dependientes, grado de dominio y operaciones internas del grupo.
+
+2. Para la aplicación del régimen de consolidación fiscal de los grupos fiscales se seguirán las reglas siguientes:
+
+Primera. Las sociedades integrantes del grupo presentarán, de conformidad con las normas generales a que se refiere este Concierto, la declaración establecida para el régimen de tributación individual.
+
+Sin perjuicio de lo dispuesto en el párrafo anterior, la sociedad dominante presentará a cada una de las Administraciones los estados contables consolidados del grupo fiscal.
+
+Segunda. El grupo fiscal tributará a una y otra Administración en función del volumen de operaciones realizado en uno y otro territorio.
+
+A estos efectos, el volumen de operaciones realizado en cada territorio estará constituido por la suma o agregación de las operaciones que cada una de las sociedades integrantes del grupo fiscal efectúen en el mismo, antes de las eliminaciones intergrupo que procedan.
+
+<!-- ART:art-20-bis -->
+# Artículo 20 bis. Impuesto Complementario.
+
+Uno. El Impuesto Complementario es un tributo concertado de normativa autónoma para aquellos contribuyentes que formen parte de un grupo multinacional o de un grupo nacional de gran magnitud a cuyo sustituto del contribuyente le resulte de aplicación la normativa foral del Impuesto sobre Sociedades de acuerdo con las normas del artículo 14 o, en su caso, la del Impuesto sobre la Renta de no Residentes de conformidad con lo previsto en el artículo 21, siempre que el grupo multinacional o nacional de gran magnitud cuente en territorio español, a su vez, con un grupo fiscal sujeto al régimen de consolidación fiscal foral y otro sujeto al régimen de consolidación fiscal de territorio común.
+
+A los efectos de lo dispuesto en el párrafo anterior, se tomará en consideración la normativa del Impuesto sobre Sociedades o del Impuesto sobre la Renta de no Residentes correspondiente al último período impositivo de los citados impuestos que finalice o hubiera finalizado a la fecha de devengo del Impuesto Complementario.
+
+Por el contrario, a los contribuyentes que formen parte de un grupo multinacional o de un grupo nacional de gran magnitud que no cuente en territorio español con dos grupos fiscales sujetos respectivamente al régimen de consolidación fiscal foral y común se les aplicará la normativa autónoma cuando el sustituto del contribuyente del grupo multinacional o de gran magnitud tenga su domicilio fiscal en el País Vasco. No obstante, cuando el volumen de operaciones de dicho grupo hubiese excedido de 12 millones de euros en el ejercicio anterior y en dicho ejercicio el grupo hubiese realizado en territorio común el 75 por ciento o más de su volumen de operaciones, los contribuyentes que formen parte de dicho grupo quedarán sometidos a la normativa de territorio común.
+
+En el supuesto de contribuyentes que formen parte de un grupo multinacional o de un grupo nacional de gran magnitud que no cuente en territorio español con dos grupos fiscales sujetos respectivamente al régimen de consolidación fiscal foral y común, les será de aplicación la normativa común cuando formen parte de un grupo multinacional o nacional de gran magnitud cuyo sustituto del contribuyente tenga su domicilio fiscal en territorio común. No obstante, cuando el volumen de operaciones del grupo hubiese excedido de 12 millones de euros en el ejercicio anterior y en dicho ejercicio el grupo hubiese realizado en el País Vasco el 75 por ciento o más de su volumen de operaciones, los contribuyentes que formen parte de dicho grupo quedarán sometidos a la normativa autónoma.
+
+A efectos de lo dispuesto en los dos párrafos anteriores, el volumen de operaciones del grupo estará constituido por la suma o agregación del volumen de operaciones, determinado a efectos del Impuesto sobre Sociedades o del Impuesto sobre la Renta de no Residentes, de cada entidad constitutiva radicada en territorio español, antes de las eliminaciones intergrupo que procedan, correspondiente al período impositivo anterior al último período de los citados impuestos que finalice o hubiera finalizado a la fecha de devengo del Impuesto Complementario y el volumen de operaciones realizado por el grupo en cada territorio estará constituido por la suma o agregación de las operaciones realizadas en cada territorio por cada entidad constitutiva, antes de las eliminaciones intergrupo que procedan, determinadas o que se determinen a estos efectos según las reglas del Impuesto sobre Sociedades o del Impuesto sobre la Renta de no Residentes para el mismo período.
+
+En todo caso se aplicará idéntica normativa a la establecida en cada momento por el Estado para la definición del contribuyente, del sustituto del contribuyente y de las reglas para la atribución a cada entidad constitutiva del Impuesto Complementario nacional, del primario y del secundario.
+
+Dos. La entidad que tenga la consideración de sustituto del contribuyente presentará la autoliquidación del impuesto y procederá al pago de la deuda tributaria ante las Administraciones competentes de acuerdo con las reglas establecidas en este apartado.
+
+El Impuesto Complementario nacional, primario o secundario de cada contribuyente se ingresará ante las Administraciones competentes, común o foral, en función o bien de su domicilio fiscal, o bien en idéntica proporción a su volumen de operaciones, de conformidad con lo previsto en el artículo 15, correspondiente al último período impositivo del Impuesto sobre Sociedades o, en su caso, del Impuesto sobre la Renta de no Residentes, que finalice o hubiera finalizado a la fecha de devengo del Impuesto Complementario.
+
+Tratándose de contribuyentes que en el mencionado período impositivo hayan tributado en el Impuesto sobre Sociedades o, en su caso, en el Impuesto sobre la Renta de no Residentes, aplicando el régimen de consolidación fiscal de los grupos fiscales, se atenderá en todo caso al volumen de operaciones del grupo fiscal.
+
+Tres. En los casos de tributación a ambas Administraciones se aplicarán las siguientes reglas:
+
+Primera. El resultado de las liquidaciones del impuesto se imputará a las Administraciones del Estado y del País Vasco de conformidad con los criterios establecidos en el apartado dos anterior.
+
+Segunda. El sustituto del contribuyente obligado a la presentación de la autoliquidación y al pago de la deuda tributaria del impuesto presentará ante las Administraciones competentes para su exacción, dentro de los plazos y con las formalidades reglamentarias, las autoliquidaciones procedentes en las que constarán, en todo caso, la proporción aplicable y las cuotas que resulten ante cada una de las Administraciones.
+
+Cuatro. La declaración informativa y las demás comunicaciones y obligaciones formales exigidas en la normativa del Impuesto Complementario se presentarán ante la Administración a quien corresponda la competencia inspectora en el Impuesto sobre Sociedades, o en el Impuesto sobre la Renta de no Residentes de la entidad constitutiva o, en su caso, de la entidad designada por el grupo multinacional o nacional de gran magnitud.
+
+Cinco. La competencia inspectora sobre los sujetos pasivos corresponderá a la Administración Tributaria cuya normativa sea aplicable de acuerdo con las normas establecidas en el apartado uno de este artículo.
+
+No obstante, la competencia para la comprobación del volumen de operaciones señalado en los apartados uno y dos anteriores se realizará por la Administración común o foral, en función de que las entidades del grupo cuyo volumen de operaciones se comprueba apliquen en el Impuesto sobre Sociedades, o en su caso, en el Impuesto sobre la Renta de no Residentes, normativa de territorio común o foral.
+
+Las actuaciones inspectoras se ajustarán a la normativa de la Administración competente, sin perjuicio de la colaboración del resto de las Administraciones tributarias. A estos efectos, la Administración competente solicitará la colaboración de los órganos inspectores de la Administración que tenga la competencia inspectora del Impuesto sobre Sociedades o del Impuesto sobre la Renta de no Residentes, cuando sea necesario realizar actuaciones con entidades cuya competencia en los citados impuestos no le corresponda. La colaboración de los órganos inspectores de la Administración no competente se plasmará en un informe que no tendrá efectos vinculantes frente a la Administración competente.
+
+Si como consecuencia de dichas actuaciones resultase una deuda a ingresar que corresponda a ambas Administraciones, el cobro o el pago correspondiente se efectuará por la Administración actuante, sin perjuicio de las compensaciones que entre aquéllas procedan.
+
+Los órganos de la inspección competente comunicarán los resultados de sus actuaciones al resto de las Administraciones afectadas.
+
+Lo establecido en los párrafos anteriores se entenderá sin perjuicio de las facultades que corresponden en su territorio a las Diputaciones Forales en materia de comprobación e investigación, sin que sus actuaciones puedan tener efectos económicos frente a los contribuyentes en relación con las liquidaciones definitivas practicadas como consecuencia de actuaciones de los órganos de las Administraciones competentes.
+
+Las proporciones para la atribución a cada entidad constitutiva del Impuesto Complementario nacional, del primario y del secundario serán fijadas en las comprobaciones por la Administración competente y surtirán efectos frente al contribuyente en relación con las obligaciones liquidadas, sin perjuicio de las que con posterioridad a dichas comprobaciones se acuerden con carácter definitivo entre las Administraciones competentes.
+
+<!-- ART:art-20-ter -->
+# Artículo 20 ter. Impuesto sobre el margen de intereses y comisiones de determinadas entidades financieras.
+
+Uno. El Impuesto sobre el margen de intereses y comisiones de determinadas entidades financieras es un tributo concertado de normativa autónoma para los contribuyentes del impuesto a quienes, según lo previsto en el artículo 14, resulte de aplicación la normativa foral en el Impuesto sobre Sociedades.
+
+En el caso de que el contribuyente sea una sucursal en territorio español de una entidad de crédito extranjera, la normativa autónoma se aplicará a los contribuyentes del impuesto a quienes, según lo previsto en el artículo 21 resulte de aplicación la normativa foral en el Impuesto sobre la Renta de no Residentes.
+
+Dos. Los contribuyentes tributarán, en todo caso, a una y otra Administración en función del volumen de operaciones realizado en uno y otro territorio.
+
+A estos efectos, la proporción del volumen de operaciones realizado en cada territorio será la establecida en el artículo 15 para la exacción del Impuesto sobre Sociedades.
+
+Tres. La gestión del impuesto así como el ingreso del pago fraccionado en los supuestos de tributación a ambas Administraciones se realizarán conforme a las reglas previstas en los artículos 17 y 18. Las devoluciones que procedan serán efectuadas por las respectivas Administraciones en la cuantía que a cada una le corresponda.
+
+Cuatro. La inspección del impuesto se realizará por la Administración que, según lo establecido en el apartado Uno de este artículo, ostente la competencia normativa respecto al contribuyente y conforme a las reglas previstas en el artículo 19.
+
+<!-- ART:art-21 -->
+# Artículo 21. Normativa aplicable.
+
+Uno. El Impuesto sobre la Renta de no Residentes es un tributo concertado de normativa autónoma.
+
+Cuando se graven rentas obtenidas mediante establecimientos permanentes de personas o entidades residentes en el extranjero, la normativa autónoma se aplicará de conformidad con lo dispuesto en el artículo 14.
+
+Cuando se graven rentas obtenidas sin mediación de establecimiento permanente, resultará de aplicación la normativa correspondiente a la Diputación Foral competente por razón del territorio, cuando las rentas se entiendan obtenidas o producidas en el País Vasco de acuerdo con lo dispuesto en los apartados Dos a Seis del artículo 22. En los supuestos a que se refiere el apartado Cuatro del artículo 22 resultará de aplicación la normativa, foral o común, según que a las entidades o establecimientos permanentes que satisfagan las correspondientes rentas les resulte de aplicación la normativa foral o común del Impuesto sobre Sociedades o el Impuesto sobre la Renta de no Residentes y la inspección se realizará por los órganos de la Administración que corresponda por aplicación de este mismo criterio. No obstante lo anterior, las normas relativas al lugar, forma y plazo de presentación de las correspondientes declaraciones-liquidaciones serán las establecidas por la Administración competente para su exacción.
+
+La opción de tributación por el Impuesto sobre la Renta de las Personas Físicas se ejercerá ante la Diputación Foral competente por razón del territorio cuando la renta obtenida en territorio vasco represente la mayor parte de la totalidad de la renta obtenida en España. En el caso de que el contribuyente tenga derecho a la devolución, esta será satisfecha por las Diputaciones Forales con independencia del lugar de obtención de las rentas dentro del territorio español.
+
+Dos. Se entenderá que una persona física o una entidad opera mediante establecimiento permanente cuando por cualquier título disponga, de forma continuada o habitual, de instalaciones o lugares de trabajo de cualquier índole, en los que se realice toda o parte de su actividad, o actúe en él por medio de un agente autorizado para contratar, en nombre y por cuenta del sujeto pasivo no residente, que ejerza con habitualidad dichos poderes.
+
+En particular, se entenderá que constituyen establecimiento permanente las sedes de dirección, las sucursales, las oficinas, las fábricas, los talleres, los almacenes, tiendas u otros establecimientos, las minas, los pozos de petróleo o de gas, las canteras, las explotaciones agrícolas, forestales o pecuarias o cualquier otro lugar de exploración o de extracción de recursos naturales, y las obras de construcción, instalación o montaje cuya duración exceda de seis meses.
+
+<!-- HISTORIAL_BOE -->
+
+## 📜 Historial de redacciones anteriores
+
+### Anterior (vigente hasta el 2025-05-01 — en vigor desde 2017-12-30 | redacción BOE-A-2017-15713 | Se modifica por el art. único, en los términos establecidos en el anexo de la Ley 10/2017, de 28 de diciembre. Ref. BOE-A-2017-15713)
+
+# Artículo 21. Normativa aplicable.
+
+Uno. El Impuesto sobre la Renta de no Residentes es un tributo concertado que se regirá por las mismas normas sustantivas y formales que las establecidas en cada momento por el Estado.
+
+No obstante lo anterior, a los establecimientos permanentes domiciliados en el País Vasco de personas o entidades residentes en el extranjero, les será de aplicación la normativa autónoma de este Impuesto de acuerdo con lo establecido en el artículo 14.
+
+Cuando el contribuyente ejercite la opción de tributación por el Impuesto sobre la Renta de las Personas Físicas por cumplir los requisitos previstos en la normativa reguladora del Impuesto sobre la Renta de no Residentes, a efectos de la aplicación del régimen opcional será tenida en cuenta la normativa de la Diputación Foral competente por razón del territorio siempre y cuando la renta obtenida en territorio vasco represente la mayor parte de la totalidad de la renta obtenida en España. En el caso de que el contribuyente tenga derecho a la devolución, esta será satisfecha por las Diputaciones Forales con independencia del lugar de obtención de las rentas dentro del territorio español.
+
+Dos. Se entenderá que una persona física o una entidad opera mediante establecimiento permanente cuando por cualquier título disponga, de forma continuada o habitual, de instalaciones o lugares de trabajo de cualquier índole, en los que se realice toda o parte de su actividad, o actúe en él por medio de un agente autorizado para contratar, en nombre y por cuenta del sujeto pasivo no residente, que ejerza con habitualidad dichos poderes.
+
+En particular, se entenderá que constituyen establecimiento permanente las sedes de dirección, las sucursales, las oficinas, las fábricas, los talleres, los almacenes, tiendas u otros establecimientos, las minas, los pozos de petróleo o de gas, las canteras, las explotaciones agrícolas, forestales o pecuarias o cualquier otro lugar de exploración o de extracción de recursos naturales, y las obras de construcción, instalación o montaje cuya duración exceda de seis meses.
+
+---
+
+### Anterior (vigente hasta el 2017-12-30 — en vigor desde 2002-05-25 | redacción BOE-A-2002-9969)
+
+# Artículo 21. Normativa aplicable.
+
+Uno. El Impuesto sobre la Renta de no Residentes es un tributo concertado que se regirá por las mismas normas sustantivas y formales que las establecidas en cada momento por el Estado.
+
+No obstante lo anterior, a los establecimientos permanentes domiciliados en el País Vasco de personas o entidades residentes en el extranjero, les será de aplicación la normativa autónoma de este Impuesto de acuerdo con lo establecido en el artículo 14.
+
+Cuando el contribuyente ejercite la opción de tributación por el Impuesto sobre la Renta de las Personas Físicas, por cumplir los requisitos previstos en la normativa reguladora del Impuesto sobre la Renta de no Residentes, a efectos de la aplicación del régimen opcional, será tenida en cuenta la normativa de la Diputación Foral competente por razón del territorio, siempre y cuando los rendimientos del trabajo y de actividades económicas obtenidos en territorio vasco representen la mayor parte de la totalidad de renta obtenida en España. En el caso de que el contribuyente tenga derecho a la devolución, ésta será satisfecha por dicha Diputación Foral con independencia del lugar de obtención de las rentas dentro del territorio español.
+
+Dos. Se entenderá que una persona física o una entidad opera mediante establecimiento permanente cuando por cualquier título disponga, de forma continuada o habitual, de instalaciones o lugares de trabajo de cualquier índole, en los que se realice toda o parte de su actividad, o actúe en él por medio de un agente autorizado para contratar, en nombre y por cuenta del sujeto pasivo no residente, que ejerza con habitualidad dichos poderes.
+
+En particular, se entenderá que constituyen establecimiento permanente las sedes de dirección, las sucursales, las oficinas, las fábricas, los talleres, los almacenes, tiendas u otros establecimientos, las minas, los pozos de petróleo o de gas, las canteras, las explotaciones agrícolas, forestales o pecuarias o cualquier otro lugar de exploración o de extracción de recursos naturales, y las obras de construcción, instalación o montaje cuya duración exceda de doce meses.
+
+<!-- ART:art-22 -->
+# Artículo 22. Exacción del Impuesto.
+
+Uno. Cuando se graven rentas obtenidas mediante establecimiento permanente, la exacción del Impuesto corresponderá a una u otra Administración o a ambas conjuntamente, en los términos especificados en el artículo 15 anterior.
+
+Dos. Cuando se graven rentas obtenidas sin mediación de establecimiento permanente, la exacción del Impuesto corresponderá a la Diputación Foral competente por razón del territorio, cuando las rentas se entiendan obtenidas o producidas en el País Vasco por aplicación de los siguientes criterios:
+
+a) Los rendimientos de explotaciones económicas, cuando las actividades se realicen en territorio vasco.
+
+b) Los rendimientos derivados de prestaciones de servicios, tales como la realización de estudios, proyectos, asistencia técnica, apoyo a la gestión, así como de servicios profesionales, cuando la prestación se realice o se utilice en territorio vasco. Se entenderán utilizadas en territorio vasco las prestaciones que sirvan a actividades empresariales o profesionales realizadas en territorio vasco o se refieran a bienes situados en el mismo.
+
+Se atenderá al lugar de la utilización del servicio cuando éste no coincida con el de su realización.
+
+c) Los rendimientos que deriven, directa o indirectamente, del trabajo:
+
+a’) Cuando provengan de una actividad personal desarrollada en el País Vasco.
+
+b’) Las pensiones y demás prestaciones similares, cuando deriven de un empleo prestado en territorio vasco.
+
+c’) Las retribuciones que se perciban por la condición de administradores y miembros de los Consejos de Administración, de las Juntas que hagan sus veces o de órganos representativos en toda clase de entidades, conforme a lo previsto en el apartado Cuatro de este artículo.
+
+d) Los rendimientos derivados, directa o indirectamente, de la actuación personal en territorio vasco de artistas o deportistas o de cualquier otra actividad relacionada con dicha actuación, aun cuando se perciban por persona o entidad distinta del artista o deportista.
+
+e) Los dividendos y otros rendimientos derivados de la participación en fondos propios de entidades públicas vascas, así como los derivados de la participación en fondos propios de entidades privadas en la cuantía prevista en el apartado Cuatro de este artículo.
+
+f) Los intereses, cánones y otros rendimientos del capital mobiliario:
+
+a’) Satisfechos por personas físicas con residencia habitual en el País Vasco o entidades públicas vascas, así como los satisfechos por entidades privadas o establecimientos permanentes en la cuantía prevista en el apartado Cuatro de este artículo.
+
+b’) Cuando retribuyan prestaciones de capital utilizadas en territorio vasco.
+
+Cuando estos criterios no coincidan, se atenderá al lugar de utilización del capital cuya prestación se retribuye.
+
+g) Los rendimientos derivados, directa o indirectamente, de bienes inmuebles situados en territorio vasco o de derechos relativos a los mismos.
+
+h) Las rentas imputadas a los contribuyentes personas físicas titulares de bienes inmuebles urbanos situados en territorio vasco.
+
+i) Las ganancias patrimoniales derivadas de valores emitidos por personas o entidades públicas vascas, así como las derivadas de valores emitidos por entidades privadas en la cuantía prevista en el apartado Cuatro de este artículo.
+
+j) Las ganancias patrimoniales derivadas de bienes inmuebles situados en territorio vasco o de derechos que deban cumplirse o se ejerciten en dicho territorio.
+
+En particular, se consideran incluidas en esta letra:
+
+a’) Las ganancias patrimoniales derivadas de derechos o participaciones en una entidad, residente o no, cuyo activo esté constituido, principalmente, por bienes inmuebles situados en territorio vasco.
+
+b’) Las ganancias patrimoniales derivadas de la transmisión de derechos o participaciones en una entidad, residente o no, que atribuyan a su titular el derecho de disfrute sobre bienes inmuebles situados en territorio vasco.
+
+k) Las ganancias patrimoniales derivadas de otros bienes muebles situados en territorio vasco o de derechos que deban cumplirse o se ejerciten en dicho territorio.
+
+Tres. Cuando con arreglo a los criterios señalados en el apartado anterior, una renta se pudiera entender obtenida simultáneamente en ambos territorios, su exacción corresponderá a los Territorios Históricos cuando el pagador, si es persona física, tenga su residencia habitual en el País Vasco; si fuera persona jurídica o establecimiento permanente, se atenderá a lo dispuesto en el apartado Cuatro de este artículo.
+
+Cuatro. En los supuestos a que se refieren la letra c´) de la letra c) y las letras e), f) e i) del apartado Dos anterior, así como en el supuesto previsto en el apartado Tres, las rentas satisfechas por entidades privadas o establecimientos permanentes se entenderán obtenidas o producidas en territorio vasco en la cuantía siguiente:
+
+a) Cuando se trate de entidades o establecimientos permanentes que tributen exclusivamente al País Vasco la totalidad de las rentas que satisfagan.
+
+b) Cuando se trate de entidades o establecimientos permanentes que tributen conjuntamente a ambas Administraciones la parte de las rentas que satisfagan, en proporción al volumen de operaciones realizado en el País Vasco.
+
+No obstante, en los supuestos a que se refiere esta letra, la Administración competente para la exacción de la totalidad de los rendimientos será la del territorio a quien corresponda la competencia inspectora de las personas, entidades o establecimientos permanentes que presenten la liquidación en representación del no residente conforme a los criterios establecidos en el presente Concierto Económico, sin perjuicio de la compensación que proceda practicar a la otra Administración por la parte correspondiente a la proporción del volumen de operaciones realizado en el territorio de esta última.
+
+Asimismo, las devoluciones que proceda practicar a los no residentes serán a cargo de la Administración del territorio a quien corresponda la competencia inspectora de las personas, entidades o establecimientos permanentes que presenten la liquidación en representación del no residente conforme a los criterios establecidos en el presente Concierto Económico, sin perjuicio de la compensación que proceda practicar a la otra Administración por la parte correspondiente al volumen de operaciones de la entidad pagadora realizado en el territorio de esta última.
+
+Cinco. El Gravamen Especial sobre Bienes Inmuebles de entidades no residentes corresponderá a la Diputación Foral competente por razón del territorio, cuando el bien inmueble esté situado en territorio vasco.
+
+Seis. El Gravamen especial sobre los premios de determinadas loterías y apuestas exigible a no residentes sin establecimiento permanente corresponderá a la Administración del Estado o Diputación Foral competente por razón del territorio según que el punto de venta donde se adquiera el décimo fracción o cupón de lotería o apuesta premiados se localice en territorio común o vasco.
+
+<!-- HISTORIAL_BOE -->
+
+## 📜 Historial de redacciones anteriores
+
+### Anterior (vigente hasta el 2017-12-30 — en vigor desde 2014-04-23 | redacción BOE-A-2014-4284 | Se modifica por el art. único y anexo de la Ley 7/2014, de 21 de abril. Ref. BOE-A-2014-4284.)
+
+# Artículo 22. Exacción del Impuesto.
+
+Uno. Cuando se graven rentas obtenidas mediante establecimiento permanente, la exacción del Impuesto corresponderá a una u otra Administración o a ambas conjuntamente, en los términos especificados en el artículo 15 anterior.
+
+Dos. Cuando se graven rentas obtenidas sin mediación de establecimiento permanente, la exacción del Impuesto corresponderá a la Diputación Foral competente por razón del territorio, cuando las rentas se entiendan obtenidas o producidas en el País Vasco por aplicación de los siguientes criterios:
+
+a) Los rendimientos de explotaciones económicas, cuando las actividades se realicen en territorio vasco.
+
+b) Los rendimientos derivados de prestaciones de servicios, tales como la realización de estudios, proyectos, asistencia técnica, apoyo a la gestión, así como de servicios profesionales, cuando la prestación se realice o se utilice en territorio vasco. Se entenderán utilizadas en territorio vasco las prestaciones que sirvan a actividades empresariales o profesionales realizadas en territorio vasco o se refieran a bienes situados en el mismo.
+
+Se atenderá al lugar de la utilización del servicio cuando éste no coincida con el de su realización.
+
+c) Los rendimientos que deriven, directa o indirectamente, del trabajo:
+
+a') Cuando provengan de una actividad personal desarrollada en el País Vasco.
+
+b') Las pensiones y demás prestaciones similares, cuando deriven de un empleo prestado en territorio vasco.
+
+c') Las retribuciones que se perciban por la condición de administradores y miembros de los Consejos de Administración, de las Juntas que hagan sus veces o de órganos representativos en toda clase de entidades, conforme a lo previsto en el apartado Cuatro de este artículo.
+
+d) Los rendimientos derivados, directa o indirectamente, de la actuación personal en territorio vasco de artistas o deportistas o de cualquier otra actividad relacionada con dicha actuación, aun cuando se perciban por persona o entidad distinta del artista o deportista.
+
+e) Los dividendos y otros rendimientos derivados de la participación en fondos propios de entidades públicas vascas, así como los derivados de la participación en fondos propios de entidades privadas en la cuantía prevista en el apartado Cuatro de este artículo.
+
+f) Los intereses, cánones y otros rendimientos del capital mobiliario:
+
+a') Satisfechos por personas físicas con residencia habitual en el País Vasco o entidades públicas vascas, así como los satisfechos por entidades privadas o establecimientos permanentes en la cuantía prevista en el apartado Cuatro de este artículo.
+
+b') Cuando retribuyan prestaciones de capital utilizadas en territorio vasco.
+
+Cuando estos criterios no coincidan, se atenderá al lugar de utilización del capital cuya prestación se retribuye.
+
+g) Los rendimientos derivados, directa o indirectamente, de bienes inmuebles situados en territorio vasco o de derechos relativos a los mismos.
+
+h) Las rentas imputadas a los contribuyentes personas físicas titulares de bienes inmuebles urbanos situados en territorio vasco.
+
+i) Las ganancias patrimoniales derivadas de valores emitidos por personas o entidades públicas vascas, así como las derivadas de valores emitidos por entidades privadas en la cuantía prevista en el apartado Cuatro de este artículo.
+
+j) Las ganancias patrimoniales derivadas de bienes inmuebles situados en territorio vasco o de derechos que deban cumplirse o se ejerciten en dicho territorio.
+
+En particular, se consideran incluidas en esta letra:
+
+a') Las ganancias patrimoniales derivadas de derechos o participaciones en una entidad, residente o no, cuyo activo esté constituido, principalmente, por bienes inmuebles situados en territorio vasco.
+
+b') Las ganancias patrimoniales derivadas de la transmisión de derechos o participaciones en una entidad, residente o no, que atribuyan a su titular el derecho de disfrute sobre bienes inmuebles situados en territorio vasco.
+
+k) Las ganancias patrimoniales derivadas de otros bienes muebles situados en territorio vasco o de derechos que deban cumplirse o se ejerciten en dicho territorio.
+
+Tres. Cuando con arreglo a los criterios señalados en el apartado anterior, una renta se pudiera entender obtenida simultáneamente en ambos territorios, su exacción corresponderá a los Territorios Históricos cuando el pagador, si es persona física, tenga su residencia habitual en el País Vasco; si fuera persona jurídica o establecimiento permanente, se atenderá a lo dispuesto en el apartado Cuatro de este artículo.
+
+Cuatro. En los supuestos a que se refieren la letra c´) de la letra c) y las letras e), f) e i) del apartado Dos anterior, así como en el supuesto previsto en el apartado Tres, las rentas satisfechas por entidades privadas o establecimientos permanentes se entenderán obtenidas o producidas en territorio vasco en la cuantía siguiente:
+
+a) Cuando se trate de entidades o establecimientos permanentes que tributen exclusivamente al País Vasco la totalidad de las rentas que satisfagan.
+
+b) Cuando se trate de entidades o establecimientos permanentes que tributen conjuntamente a ambas Administraciones la parte de las rentas que satisfagan, en proporción al volumen de operaciones realizado en el País Vasco.
+
+No obstante, en los supuestos a que se refiere esta letra, la Administración competente para la exacción de la totalidad de los rendimientos será la del territorio donde tengan su residencia habitual o domicilio fiscal las personas, entidades o establecimientos permanentes que presenten la liquidación en representación del no residente, sin perjuicio de la compensación que proceda practicar a la otra Administración por la parte correspondiente a la proporción del volumen de operaciones realizado en el territorio de esta última.
+
+Asimismo, las devoluciones que proceda practicar a los no residentes serán a cargo de la Administración del territorio donde tengan su residencia habitual o domicilio fiscal las personas, entidades o establecimientos permanentes que presenten la liquidación en representación del no residente, sin perjuicio de la compensación que proceda practicar a la otra Administración por la parte correspondiente al volumen de operaciones de la entidad pagadora realizado en el territorio de esta última.
+
+Cinco. El Gravamen Especial sobre Bienes Inmuebles de entidades no residentes corresponderá a la Diputación Foral competente por razón del territorio, cuando el bien inmueble esté situado en territorio vasco.
+
+---
+
+### Anterior (vigente hasta el 2014-04-23 — en vigor desde 2002-05-25 | redacción BOE-A-2002-9969)
+
+# Artículo 22. Exacción del Impuesto.
+
+Uno. Cuando se graven rentas obtenidas mediante establecimiento permanente, la exacción del Impuesto corresponderá a una u otra Administración o a ambas conjuntamente, en los términos especificados en el artículo 15 anterior.
+
+Dos. Cuando se graven rentas obtenidas sin mediación de establecimiento permanente, la exacción del Impuesto corresponderá a la Diputación Foral competente por razón del territorio, cuando las rentas se entiendan obtenidas o producidas en el País Vasco por aplicación de los siguientes criterios:
+
+a) Los rendimientos de explotaciones económicas, cuando las actividades se realicen en territorio vasco.
+
+b) Los rendimientos derivados de prestaciones de servicios, tales como la realización de estudios, proyectos, asistencia técnica, apoyo a la gestión, así como de servicios profesionales, cuando la prestación se realice o se utilice en territorio vasco. Se entenderán utilizadas en territorio vasco las prestaciones que sirvan a actividades empresariales o profesionales realizadas en territorio vasco o se refieran a bienes situados en el mismo.
+
+Se atenderá al lugar de la utilización del servicio cuando éste no coincida con el de su realización.
+
+c) Los rendimientos que deriven, directa o indirectamente, del trabajo dependiente cuando el trabajo se preste en territorio vasco.
+
+d) Los rendimientos derivados, directa o indirectamente, de la actuación personal en territorio vasco de artistas o deportistas o de cualquier otra actividad relacionada con dicha actuación, aun cuando se perciban por persona o entidad distinta del artista o deportista.
+
+e) Los dividendos y otros rendimientos derivados de la participación en fondos propios de entidades públicas vascas, así como los derivados de la participación en fondos propios de entidades privadas en la cuantía prevista en el apartado cuatro de este artículo.
+
+f) Los intereses, cánones y otros rendimientos del capital mobiliario:
+
+a’) Satisfechos por personas físicas con residencia habitual en el País Vasco o entidades públicas vascas, así como los satisfechos por entidades privadas o establecimientos permanentes en la cuantía prevista en el apartado cuatro de este artículo.
+
+b’) Cuando retribuyan prestaciones de capital utilizadas en territorio vasco.
+
+Cuando estos criterios no coincidan, se atenderá al lugar de utilización del capital cuya prestación se retribuye.
+
+g) Los rendimientos derivados, directa o indirectamente, de bienes inmuebles situados en territorio vasco o de derechos relativos a los mismos.
+
+h) Las rentas imputadas a los contribuyentes personas físicas titulares de bienes inmuebles urbanos situados en territorio vasco.
+
+i) Las ganancias patrimoniales derivadas de valores emitidos por personas o entidades públicas vascas, así como las derivadas de valores emitidos por entidades privadas en la cuantía prevista en el apartado cuatro de este artículo.
+
+j) Las ganancias patrimoniales derivadas de bienes inmuebles situados en territorio vasco o de derechos que deban cumplirse o se ejerciten en dicho territorio. En particular, se consideran incluidas en esta letra:
+
+a’) Las ganancias patrimoniales derivadas de derechos o participaciones en una entidad, residente o no, cuyo activo esté constituido, principalmente, por bienes inmuebles situados en territorio vasco.
+
+b’) Las ganancias patrimoniales derivadas de la transmisión de derechos o participaciones en una entidad, residente o no, que atribuyan a su titular el derecho de disfrute sobre bienes inmuebles situados en territorio vasco.
+
+k) Las ganancias patrimoniales derivadas de otros bienes muebles situados en territorio vasco o de derechos que deban cumplirse o se ejerciten en dicho territorio.
+
+Tres. Cuando con arreglo a los criterios señalados en el apartado anterior, una renta se pudiera entender obtenida simultáneamente en ambos territorios, su exacción corresponderá a los Territorios Históricos cuando el pagador, si es persona física, tenga su residencia habitual en el País Vasco; si fuera persona jurídica o establecimiento permanente, se atenderá a lo dispuesto en el apartado cuatro de este artículo.
+
+Cuatro. En los supuestos a que se refieren las letras e), f) e i) del apartado dos anterior, así como en el supuesto previsto en el apartado tres, las rentas satisfechas por entidades privadas o establecimientos permanentes se entenderán obtenidas o producidas en territorio vasco en la cuantía siguiente:
+
+a) Cuando se trate de entidades o establecimientos permanentes que tributen exclusivamente al País Vasco la totalidad de las rentas que satisfagan.
+
+b) Cuando se trate de entidades o establecimientos permanentes que tributen conjuntamente a ambas Administraciones la parte de las rentas que satisfagan, en proporción al volumen de operaciones realizado en el País Vasco.
+
+No obstante, en los supuestos a que se refiere esta letra, la Administración competente para la exacción de la totalidad de los rendimientos será la del territorio donde tengan su residencia habitual o domicilio fiscal las personas, entidades o establecimientos permanentes que presenten la liquidación en representación del no residente, sin perjuicio de la compensación que proceda practicar a la otra Administración por la parte correspondiente a la proporción del volumen de operaciones realizado en el territorio de esta última.
+
+Asimismo, las devoluciones que proceda practicar a los no residentes serán a cargo de la Administración del territorio donde tengan su residencia habitual o domicilio fiscal las personas, entidades o establecimientos permanentes que presenten la liquidación en representación del no residente, sin perjuicio de la compensación que proceda practicar a la otra Administración por la parte correspondiente al volumen de operaciones de la entidad pagadora realizado en el territorio de esta última.
+
+Cinco. El Gravamen Especial sobre Bienes Inmuebles de entidades no residentes corresponderá a la Diputación Foral competente por razón del territorio, cuando el bien inmueble esté situado en territorio vasco.
+
+<!-- ART:art-23 -->
+# Artículo 23. Pagos a cuenta.
+
+Uno. Los pagos fraccionados que realicen los establecimientos permanentes y las retenciones e ingresos a cuenta del Impuesto que se les practiquen por las rentas que perciban, se exigirán de acuerdo con las reglas establecidas en las secciones 2.ª y 3.ª anteriores.
+
+Dos. Las retenciones e ingresos a cuenta correspondientes a las rentas obtenidas por los contribuyentes que operen sin establecimiento permanente se exigirán, conforme a su respectiva normativa, por la Administración del territorio en el que se entiendan obtenidas las correspondientes rentas, conforme a lo dispuesto en el artículo anterior. Asimismo, la inspección se realizará por los órganos de la Administración que corresponda conforme a lo dispuesto en el mismo artículo.
+
+No obstante lo anterior, en los supuestos a los que se refieren la letra c´) de la letra c) y las letras e), f) e i) del apartado dos y en el supuesto previsto en el apartado tres, ambos del artículo anterior, se exigirán por las Diputaciones Forales en proporción al volumen de operaciones realizado en el País Vasco correspondiente al obligado a retener, aplicando las reglas especificadas en la sección 3.ª anterior. En estos supuestos las retenciones se ingresarán conforme la normativa foral o común, según que a la entidad o establecimiento pagadores les resulte de aplicación la normativa foral o común del Impuesto sobre Sociedades o del Impuesto sobre la Renta de no Residentes. Asimismo, la inspección se realizará por los órganos de la Administración a la que corresponda la competencia normativa, conforme a lo dispuesto anteriormente.
+
+Sin perjuicio de lo indicado en el párrafo anterior, las normas relativas al lugar, forma y plazo de presentación de las correspondientes declaraciones-liquidaciones serán las establecidas por la Administración competente para su exacción.
+
+Tres. Asimismo, será de aplicación lo dispuesto en el artículo 12 respecto de la eficacia de los pagos a cuenta realizados en una u otra Administración.
+
+Cuatro. Las retenciones correspondientes al Gravamen especial sobre los premios de determinadas loterías y apuestas realizadas a contribuyentes no residentes sin establecimiento permanente, se exigirán por la administración del Estado o Diputación Foral competente por razón del territorio según que el punto de venta donde se adquiera el décimo, fracción, o cupón de lotería o apuesta premiados se localice en territorio común o vasco.
+
+<!-- HISTORIAL_BOE -->
+
+## 📜 Historial de redacciones anteriores
+
+### Anterior (vigente hasta el 2025-05-01 — en vigor desde 2017-12-30 | redacción BOE-A-2017-15713 | Se modifica por el art. único, en los términos establecidos en el anexo de la Ley 10/2017, de 28 de diciembre. Ref. BOE-A-2017-15713)
+
+# Artículo 23. Pagos a cuenta.
+
+Uno. Los pagos fraccionados que realicen los establecimientos permanentes y las retenciones e ingresos a cuenta del Impuesto que se les practiquen por las rentas que perciban, se exigirán de acuerdo con las reglas establecidas en las secciones 2.ª y 3.ª anteriores.
+
+Dos. Las retenciones e ingresos a cuenta correspondientes a las rentas obtenidas por los contribuyentes que operen sin establecimiento permanente se exigirán por la Administración del territorio en el que se entiendan obtenidas las correspondientes rentas, conforme a lo dispuesto en el artículo anterior. Asimismo, la inspección se realizará por los órganos de la Administración que corresponda conforme a lo dispuesto en el mismo artículo.
+
+No obstante lo dispuesto en el párrafo anterior, en los supuestos a los que se refieren las letras e), f) e i) del apartado Dos y en el supuesto previsto en el apartado Tres, ambos del artículo anterior, se exigirán por las Diputaciones Forales en proporción al volumen de operaciones realizado en el País Vasco correspondiente al obligado a retener, aplicando las reglas especificadas en la sección 3.ª anterior.
+
+Tres. Asimismo, será de aplicación lo dispuesto en el artículo 12 respecto de la eficacia de los pagos a cuenta realizados en una u otra Administración.
+
+Cuatro. Las retenciones correspondientes al Gravamen especial sobre los premios de determinadas loterías y apuestas realizadas a contribuyentes no residentes sin establecimiento permanente, se exigirán por la administración del Estado o Diputación Foral competente por razón del territorio según que el punto de venta donde se adquiera el décimo, fracción, o cupón de lotería o apuesta premiados se localice en territorio común o vasco.
+
+---
+
+### Anterior (vigente hasta el 2017-12-30 — en vigor desde 2002-05-25 | redacción BOE-A-2002-9969)
+
+# Artículo 23. Pagos a cuenta.
+
+Uno. Los pagos fraccionados que realicen los establecimientos permanentes y las retenciones e ingresos a cuenta del Impuesto que se les practiquen por las rentas que perciban, se exigirán de acuerdo con las reglas establecidas en las secciones 2.ª y 3.ª anteriores.
+
+Dos. Las retenciones e ingresos a cuenta correspondientes a las rentas obtenidas por los contribuyentes que operen sin establecimiento permanente se exigirán por la Administración del territorio en el que se entiendan obtenidas las correspondientes rentas, conforme a lo dispuesto en el artículo anterior. Asimismo, la inspección se realizará por los órganos de la Administración que corresponda conforme a lo dispuesto en el mismo artículo.
+
+No obstante lo dispuesto en el párrafo anterior, en los supuestos a los que se refieren las letras e), f) e i) del apartado dos y en el supuesto previsto en el apartado tres, ambos del artículo anterior, se exigirán por las Diputaciones Forales en proporción al volumen de operaciones realizado en el País Vasco correspondiente al obligado a retener, aplicando las reglas especificadas en la sección 3.ª anterior.
+
+Tres. Asimismo, será de aplicación lo dispuesto en el artículo 12 respecto de la eficacia de los pagos a cuenta realizados en una u otra Administración.
+
+<!-- ART:art-23-bis -->
+# Artículo 23 bis. Gestión e inspección del impuesto.
+
+Uno. Cuando se graven rentas obtenidas mediante establecimiento permanente, en los casos de tributación a ambas Administraciones, se aplicarán las reglas de gestión del impuesto previstas en el artículo 18 anterior y la inspección se realizará por la Administración que resulte competente aplicando las reglas previstas en el artículo 19.
+
+Dos. Cuando se graven rentas obtenidas sin mediación de establecimiento permanente, la gestión e inspección del impuesto se realizará por la Administración que resulte competente aplicando las reglas previstas en el apartado uno del artículo 21 anterior, sin perjuicio de lo establecido en el apartado cuatro del artículo 22.
+
+<!-- HISTORIAL_BOE -->
+
+## 📜 Historial de redacciones anteriores
+
+### Anterior (vigente hasta el 2025-05-01 — en vigor desde 2014-04-23 | redacción BOE-A-2014-4284 | Se modifica por el art. único y anexo de la Ley 7/2014, de 21 de abril. Ref. BOE-A-2014-4284.)
+
+# Artículo 23 bis. Gestión e inspección del Impuesto cuando se graven rentas obtenidas mediante establecimiento permanente.
+
+Uno. Cuando se graven rentas obtenidas mediante establecimiento permanente, en los casos de tributación a ambas Administraciones, se aplicarán las reglas de gestión del Impuesto previstas en el artículo 18 anterior.
+
+Dos. La inspección del Impuesto, cuando se graven rentas obtenidas mediante establecimiento permanente, se realizará por la Administración que resulte competente aplicando las reglas previstas en el artículo 19 anterior.
+
+<!-- ART:art-23-ter -->
+# Artículo 23 ter. Normativa aplicable y exacción del Impuesto.
+
+Uno. El Impuesto sobre los Depósitos en las Entidades de Crédito es un tributo concertado que se regirá por las mismas normas sustantivas y formales establecidas en cada momento por el Estado.
+
+No obstante lo anterior, las instituciones competentes de los Territorios Históricos podrán establecer los tipos de gravamen de este impuesto dentro de los límites y en las condiciones vigentes en cada momento en territorio común.
+
+Asimismo, las instituciones competentes de los Territorios Históricos podrán aprobar los modelos de declaración e ingreso que contendrán, al menos, los mismos datos que los del territorio común, y señalar plazos de ingreso para cada período de liquidación, que no diferirán sustancialmente de los establecidos por la Administración del Estado. Cuando las instituciones competentes de los Territorios Históricos establezcan nuevas formas de cumplimiento de las obligaciones formales de facturación o registro con apoyo en los avances tecnológicos o modifiquen las existentes, también podrán establecer las normas de gestión y procedimiento y las obligaciones formales exigibles en este impuesto adaptadas a las nuevas formas de cumplimiento, garantizando la disponibilidad de los datos precisos para desarrollar los intercambios de información entre las Administraciones común y forales a que se refiere el artículo 4 del presente Concierto Económico y el tratamiento de los mismos.
+
+Dos. La exacción del Impuesto corresponderá a la Administración del Estado o a la Diputación Foral competente por razón del territorio según que la sede central, sucursales u oficinas donde se mantengan los fondos de terceros estén situadas en territorio común o vasco.
+
+No obstante, la exacción del impuesto derivada de fondos mantenidos mediante sistemas de comercialización no presenciales y de aquellos otros no susceptibles de territorialización se atribuirá a los Territorios Históricos del País Vasco en la proporción que les corresponda según su participación en los depósitos territorializados.
+
+Tres. Los pagos a cuenta del Impuesto se exigirán por una u otra Administración conforme al criterio contenido en el apartado anterior.
+
+<!-- HISTORIAL_BOE -->
+
+## 📜 Historial de redacciones anteriores
+
+### Anterior (vigente hasta el 2025-05-01 — en vigor desde 2017-12-30 | redacción BOE-A-2017-15713 | Se modifica por el art. único, en los términos establecidos en el anexo de la Ley 10/2017, de 28 de diciembre. Ref. BOE-A-2017-15713)
+
+# Artículo 23 ter. Normativa aplicable y exacción del Impuesto.
+
+Uno. El Impuesto sobre los Depósitos en las Entidades de Crédito es un tributo concertado que se regirá por las mismas normas sustantivas y formales establecidas en cada momento por el Estado.
+
+No obstante lo anterior, las Instituciones competentes de los Territorios Históricos podrán establecer los tipos de gravamen de este Impuesto dentro de los límites y en las condiciones vigentes en cada momento en territorio común.
+
+Asimismo, las instituciones competentes de los Territorios Históricos podrán aprobar los modelos de declaración e ingreso que contendrán, al menos, los mismos datos que los del territorio común, y señalar plazos de ingreso para cada período de liquidación, que no diferirán sustancialmente de los establecidos por la Administración del Estado.
+
+Dos. La exacción del Impuesto corresponderá a la Administración del Estado o a la Diputación Foral competente por razón del territorio según que la sede central, sucursales u oficinas donde se mantengan los fondos de terceros estén situadas en territorio común o vasco.
+
+No obstante, la exacción del impuesto derivada de fondos mantenidos mediante sistemas de comercialización no presenciales y de aquellos otros no susceptibles de territorialización se atribuirá a los Territorios Históricos del País Vasco en la proporción que les corresponda según su participación en los depósitos territorializados.
+
+Tres. Los pagos a cuenta del Impuesto se exigirán por una u otra Administración conforme al criterio contenido en el apartado anterior.
+
+---
+
+### Anterior (vigente hasta el 2017-12-30 — en vigor desde 2014-04-23 | redacción BOE-A-2014-4284 | Se añade por el art. único y anexo de la Ley 7/2014, de 21 de abril. Ref. BOE-A-2014-4284.)
+
+# Artículo 23 ter. Normativa aplicable y exacción del Impuesto.
+
+Uno. El Impuesto sobre los Depósitos en las Entidades de Crédito es un tributo concertado que se regirá por las mismas normas sustantivas y formales establecidas en cada momento por el Estado.
+
+No obstante lo anterior, las Instituciones competentes de los Territorios Históricos podrán establecer los tipos de gravamen de este Impuesto dentro de los límites y en las condiciones vigentes en cada momento en territorio común.
+
+Asimismo, las instituciones competentes de los Territorios Históricos podrán aprobar los modelos de declaración e ingreso que contendrán, al menos, los mismos datos que los del territorio común, y señalar plazos de ingreso para cada período de liquidación, que no diferirán sustancialmente de los establecidos por la Administración del Estado.
+
+Dos. La exacción del Impuesto corresponderá a la Administración del Estado o a la Diputación Foral competente por razón del territorio según que la sede central o sucursales donde se mantengan los fondos de terceros estén situadas en territorio común o vasco.
+
+Tres. Los pagos a cuenta del Impuesto se exigirán por una u otra Administración conforme al criterio contenido en el apartado anterior.
+
+<!-- ART:art-23-quater -->
+# Artículo 23 quáter. Normativa aplicable y exacción del Impuesto.
+
+Uno. El Impuesto sobre el Valor de la Producción de la Energía Eléctrica es un tributo concertado que se regirá por las mismas normas sustantivas y formales establecidas en cada momento por el Estado.
+
+No obstante, las instituciones competentes de los Territorios Históricos podrán aprobar los modelos de declaración e ingreso que contendrán, al menos, los mismos datos que los del territorio común, y señalar plazos de ingreso para cada período de liquidación, que no diferirán sustancialmente de los establecidos por la Administración del Estado. Cuando las instituciones competentes de los Territorios Históricos establezcan nuevas formas de cumplimiento de las obligaciones formales de facturación o registro con apoyo en los avances tecnológicos o modifiquen las existentes, también podrán establecer las normas de gestión y procedimiento y las obligaciones formales exigibles en este impuesto adaptadas a las nuevas formas de cumplimiento, garantizando la disponibilidad de los datos precisos para desarrollar los intercambios de información entre las Administraciones común y forales a que se refiere el artículo 4 del presente Concierto Económico y el tratamiento de los mismos.
+
+Dos. La exacción del Impuesto corresponderá a la Administración del Estado o a la Diputación Foral competente por razón del territorio según que las instalaciones de producción de energía eléctrica radiquen en territorio común o vasco.
+
+Tres. Los pagos a cuenta del Impuesto se exigirán por una u otra Administración, conforme al criterio contenido en el apartado Dos anterior.
+
+Cuatro. Las devoluciones que procedan serán efectuadas por las respectivas Administraciones en la cuantía que a cada una corresponda.
+
+<!-- HISTORIAL_BOE -->
+
+## 📜 Historial de redacciones anteriores
+
+### Anterior (vigente hasta el 2025-05-01 — en vigor desde 2014-04-23 | redacción BOE-A-2014-4284 | Se añade por el art. único y anexo de la Ley 7/2014, de 21 de abril. Ref. BOE-A-2014-4284.)
+
+# Artículo 23 quáter. Normativa aplicable y exacción del Impuesto.
+
+Uno. El Impuesto sobre el Valor de la Producción de la Energía Eléctrica es un tributo concertado que se regirá por las mismas normas sustantivas y formales establecidas en cada momento por el Estado.
+
+No obstante, las instituciones competentes de los Territorios Históricos podrán aprobar los modelos de declaración e ingreso que contendrán, al menos, los mismos datos que los del territorio común, y señalar plazos de ingreso para cada período de liquidación, que no diferirán sustancialmente de los establecidos por la Administración del Estado.
+
+Dos. La exacción del Impuesto corresponderá a la Administración del Estado o a la Diputación Foral competente por razón del territorio según que las instalaciones de producción de energía eléctrica radiquen en territorio común o vasco.
+
+Tres. Los pagos a cuenta del Impuesto se exigirán por una u otra Administración, conforme al criterio contenido en el apartado Dos anterior.
+
+Cuatro. Las devoluciones que procedan serán efectuadas por las respectivas Administraciones en la cuantía que a cada una corresponda.
+
+<!-- ART:art-23-quinquies -->
+# Artículo 23 quinquies. Normativa aplicable y exacción de los impuestos.
+
+Uno. El Impuesto sobre la producción de combustible nuclear gastado y residuos radiactivos resultantes de la generación de energía nucleoeléctrica y el Impuesto sobre el almacenamiento de combustible nuclear gastado y residuos radiactivos en instalaciones centralizadas son tributos concertados que se regirán por las mismas normas sustantivas y formales establecidas en cada momento por el Estado.
+
+No obstante, las instituciones competentes de los Territorios Históricos podrán aprobar los modelos de declaración e ingreso que contendrán, al menos, los mismos datos que los del territorio común, y señalar plazos de ingreso para cada período de liquidación, que no diferirán sustancialmente de los establecidos por la Administración del Estado. Cuando las instituciones competentes de los Territorios Históricos establezcan nuevas formas de cumplimiento de las obligaciones formales de facturación o registro con apoyo en los avances tecnológicos o modifiquen las existentes, también podrán establecer las normas de gestión y procedimiento y las obligaciones formales exigibles en este impuesto adaptadas a las nuevas formas de cumplimiento, garantizando la disponibilidad de los datos precisos para desarrollar los intercambios de información entre las Administraciones común y forales a que se refiere el artículo 4 del presente Concierto Económico y el tratamiento de los mismos.
+
+Dos. La exacción del Impuesto sobre la Producción de Combustible Nuclear Gastado y Residuos Radiactivos Resultantes de la Generación de Energía Nucleoeléctrica corresponderá a la Administración del Estado o a la Diputación Foral competente por razón del territorio según que las instalaciones donde se produzca el combustible nuclear gastado y los residuos radiactivos resultantes de la generación de energía nucleoeléctrica radiquen en territorio común o vasco.
+
+Tres. La exacción del Impuesto sobre el Almacenamiento de Combustible Nuclear Gastado y Residuos Radiactivos en Instalaciones Centralizadas corresponderá a la Administración del Estado o a la Diputación Foral competente por razón del territorio según que las instalaciones donde se almacene el combustible y los residuos radiquen en territorio común o vasco.
+
+Cuatro. Los pagos a cuenta de estos impuestos se exigirán por una u otra Administración, conforme a los criterios contenidos en los apartados Dos y Tres anteriores.
+
+<!-- HISTORIAL_BOE -->
+
+## 📜 Historial de redacciones anteriores
+
+### Anterior (vigente hasta el 2025-05-01 — en vigor desde 2014-04-23 | redacción BOE-A-2014-4284 | Se añade por el art. único y anexo de la Ley 7/2014, de 21 de abril. Ref. BOE-A-2014-4284.)
+
+# Artículo 23 quinquies. Normativa aplicable y exacción de los impuestos.
+
+Uno. El Impuesto sobre la Producción de Combustible Nuclear Gastado y Residuos Radiactivos Resultantes de la Generación de Energía Nucleoeléctrica y el Impuesto sobre el Almacenamiento de Combustible Nuclear Gastado y Residuos Radiactivos en Instalaciones Centralizadas son tributos concertados que se regirán por las mismas normas sustantivas y formales establecidas en cada momento por el Estado.
+
+No obstante, las instituciones competentes de los Territorios Históricos podrán aprobar los modelos de declaración e ingreso que contendrán, al menos, los mismos datos que los del territorio común, y señalar plazos de ingreso para cada período de liquidación, que no diferirán sustancialmente de los establecidos por la Administración del Estado.
+
+Dos. La exacción del Impuesto sobre la Producción de Combustible Nuclear Gastado y Residuos Radiactivos Resultantes de la Generación de Energía Nucleoeléctrica corresponderá a la Administración del Estado o a la Diputación Foral competente por razón del territorio según que las instalaciones donde se produzca el combustible nuclear gastado y los residuos radiactivos resultantes de la generación de energía nucleoeléctrica radiquen en territorio común o vasco.
+
+Tres. La exacción del Impuesto sobre el Almacenamiento de Combustible Nuclear Gastado y Residuos Radiactivos en Instalaciones Centralizadas corresponderá a la Administración del Estado o a la Diputación Foral competente por razón del territorio según que las instalaciones donde se almacene el combustible y los residuos radiquen en territorio común o vasco.
+
+Cuatro. Los pagos a cuenta de estos impuestos se exigirán por una u otra Administración, conforme a los criterios contenidos en los apartados Dos y Tres anteriores.
+
+<!-- ART:art-23-sexies -->
+# Artículo 23 sexies. Normativa aplicable y exacción del impuesto.
+
+Uno. El Impuesto sobre el Valor de Extracción de Gas, Petróleo y Condensados es un tributo concertado que se regirá por las mismas normas sustantivas y formales establecidas en cada momento por el Estado.
+
+No obstante, las instituciones competentes de los Territorios Históricos podrán aprobar los modelos de declaración e ingreso que contendrán, al menos, los mismos datos que los del territorio común, y señalar plazos de ingreso para cada período de liquidación, que no diferirán sustancialmente de los establecidos por la Administración del Estado. Cuando las instituciones competentes de los Territorios Históricos establezcan nuevas formas de cumplimiento de las obligaciones formales de facturación o registro con apoyo en los avances tecnológicos o modifiquen las existentes, también podrán establecer las normas de gestión y procedimiento y las obligaciones formales exigibles en este impuesto adaptadas a las nuevas formas de cumplimiento, garantizando la disponibilidad de los datos precisos para desarrollar los intercambios de información entre las Administraciones común y forales a que se refiere el artículo 4 del presente Concierto Económico y el tratamiento de los mismos.
+
+Dos. La exacción del Impuesto corresponderá a la Administración del Estado o a la Diputación Foral competente por razón del territorio en función del lugar donde se ubique el área incluida dentro del perímetro de referencia de la concesión de explotación del yacimiento a que se refiere el artículo 22 de la Ley 8/2015, de 21 de mayo, por la que se modifica la Ley 34/1998, de 7 de octubre, del Sector de Hidrocarburos, y por la que se regulan determinadas medidas tributarias y no tributarias en relación con la exploración, investigación y explotación de hidrocarburos.
+
+En caso de que el área incluida dentro del perímetro señalado en el párrafo anterior se encuentre en territorio común y vasco, la exacción de impuesto se distribuirá proporcionalmente entre ambas administraciones.
+
+Tres. Los pagos a cuenta del Impuesto se exigirán por una u otra Administración, conforme al criterio contenido en el apartado Dos anterior.
+
+Cuatro. Las devoluciones que procedan serán efectuadas por las respectivas Administraciones en la cuantía que a cada una corresponda.
+
+<!-- HISTORIAL_BOE -->
+
+## 📜 Historial de redacciones anteriores
+
+### Anterior (vigente hasta el 2025-05-01 — en vigor desde 2017-12-30 | redacción BOE-A-2017-15713 | Se añade por el art. único, en los términos establecidos en el anexo de la Ley 10/2017, de 28 de diciembre. Ref. BOE-A-2017-15713)
+
+# Artículo 23 sexies. Normativa aplicable y exacción del impuesto.
+
+Uno. El Impuesto sobre el Valor de Extracción de Gas, Petróleo y Condensados es un tributo concertado que se regirá por las mismas normas sustantivas y formales establecidas en cada momento por el Estado.
+
+No obstante, las instituciones competentes de los Territorios Históricos podrán aprobar los modelos de declaración e ingreso que contendrán, al menos, los mismos datos que los del territorio común, y señalar plazos de ingreso para cada período de liquidación, que no diferirán sustancialmente de los establecidos por la Administración del Estado.
+
+Dos. La exacción del Impuesto corresponderá a la Administración del Estado o a la Diputación Foral competente por razón del territorio en función del lugar donde se ubique el área incluida dentro del perímetro de referencia de la concesión de explotación del yacimiento a que se refiere el artículo 22 de la Ley 8/2015, de 21 de mayo, por la que se modifica la Ley 34/1998, de 7 de octubre, del Sector de Hidrocarburos, y por la que se regulan determinadas medidas tributarias y no tributarias en relación con la exploración, investigación y explotación de hidrocarburos.
+
+En caso de que el área incluida dentro del perímetro señalado en el párrafo anterior se encuentre en territorio común y vasco, la exacción de impuesto se distribuirá proporcionalmente entre ambas administraciones.
+
+Tres. Los pagos a cuenta del Impuesto se exigirán por una u otra Administración, conforme al criterio contenido en el apartado Dos anterior.
+
+Cuatro. Las devoluciones que procedan serán efectuadas por las respectivas Administraciones en la cuantía que a cada una corresponda.
+
+<!-- ART:art-24 -->
+# Artículo 24. Normativa aplicable y exacción del Impuesto.
+
+El Impuesto sobre el Patrimonio es un tributo concertado de normativa autónoma.
+
+Se exigirá por la Diputación Foral competente por razón del territorio o por el Estado, según que el contribuyente esté sujeto por el Impuesto sobre la Renta de las Personas Físicas a una u otra Administración, con independencia del territorio donde radiquen los elementos patrimoniales objeto de tributación.
+
+Tratándose de sujetos pasivos por obligación real de contribuir, la exacción del Impuesto corresponderá a las Diputaciones Forales cuando el mayor valor de los bienes y derechos radique en territorio vasco. A estos efectos, se entenderá que radican en territorio vasco los bienes y derechos que estuvieran situados, pudieran ejercitarse o hubieran de cumplirse en dicho territorio.
+
+Cuando el no residente que hubiera tenido en el País Vasco su última residencia opte por tributar conforme a la obligación personal, podrá tributar en territorio común o foral conforme a su respectiva normativa.
+
+<!-- ART:art-25 -->
+# Artículo 25. Normativa aplicable y exacción del Impuesto.
+
+Uno. El Impuesto sobre Sucesiones y Donaciones es un tributo concertado de normativa autónoma.
+
+Corresponderá su exacción a la Diputación Foral competente por razón del territorio en los siguientes casos:
+
+a) En las adquisiciones «mortis causa» y las cantidades percibidas por los beneficiarios de seguros sobre la vida para caso de fallecimiento, cuando el causante tenga su residencia habitual en el País Vasco a la fecha del devengo. En el caso de que el causante tuviera su residencia en el extranjero cuando los contribuyentes tuvieran su residencia en el País Vasco.
+
+b) En las donaciones de bienes inmuebles y derechos sobre los mismos, cuando éstos bienes radiquen en territorio vasco. Si los bienes inmuebles radican en el extranjero, cuando el donatario tenga su residencia habitual en el País Vasco a la fecha del devengo.
+
+A efectos de lo previsto en esta letra, tendrán la consideración de donaciones de bienes inmuebles las transmisiones a título gratuito de los valores a que se refiere el artículo 314 del Real Decreto Legislativo 4/2015, de 23 de octubre, por el que se aprueba el texto refundido de la Ley del Mercado de Valores.
+
+c) En las donaciones de los demás bienes y derechos, cuando el donatario tenga su residencia habitual en el País Vasco a la fecha del devengo.
+
+d) En el supuesto en el que el contribuyente tuviera su residencia en el extranjero, cuando el mayor valor de los bienes o derechos radique en territorio vasco, así como por la percepción de cantidades derivadas de contratos de seguros sobre la vida, cuando el contrato haya sido realizado con entidades aseguradoras residentes en el territorio vasco, o se hayan celebrado en el País Vasco con entidades extranjeras que operen en él.
+
+A efectos de esta letra se entenderá que radican en territorio vasco los bienes y derechos que estuvieran situados, pudieran ejercitarse o hubieran de cumplirse en dicho territorio.
+
+Dos. En los supuestos contemplados en las letras a) y c) del apartado anterior, las Diputaciones Forales aplicarán las normas de territorio común cuando el causante o donatario hubiera permanecido en territorio común un mayor número de días del periodo de los 5 años inmediatos anteriores, contados desde la fecha del devengo del impuesto. Esta norma no será aplicable a quienes hayan conservado la condición política de vascos con arreglo al artículo 7.º 2 del Estatuto de Autonomía.
+
+Tres. Cuando en un documento se donasen por un mismo donante a favor de un mismo donatario bienes o derechos y, por aplicación de los criterios especificados en el apartado Uno anterior, el rendimiento deba entenderse producido en territorio común y vasco, corresponderá a cada uno de ellos la cuota que resulte de aplicar al valor de los donados cuyo rendimiento se le atribuye, el tipo medio que, según sus normas, correspondería al valor de la totalidad de los transmitidos.
+
+Cuatro. Cuando proceda acumular donaciones, corresponderá al País Vasco la cuota que resulte de aplicar al valor de los bienes y derechos actualmente transmitidos, el tipo medio que, según sus normas, correspondería al valor de la totalidad de los acumulados.
+
+A estos efectos se entenderá por totalidad de los bienes y derechos acumulados, los procedentes de donaciones anteriores y los que son objeto de la transmisión actual.
+
+<!-- HISTORIAL_BOE -->
+
+## 📜 Historial de redacciones anteriores
+
+### Anterior (vigente hasta el 2017-12-30 — en vigor desde 2014-04-23 | redacción BOE-A-2014-4284 | Se modifica por el art. único y anexo de la Ley 7/2014, de 21 de abril. Ref. BOE-A-2014-4284.)
+
+# Artículo 25. Normativa aplicable y exacción del Impuesto.
+
+Uno. El Impuesto sobre Sucesiones y Donaciones es un tributo concertado de normativa autónoma.
+
+Corresponderá su exacción a la Diputación Foral competente por razón del territorio en los siguientes casos:
+
+a) En las adquisiciones «mortis causa» y las cantidades percibidas por los beneficiarios de seguros sobre la vida para caso de fallecimiento, cuando el causante tenga su residencia habitual en el País Vasco a la fecha del devengo.
+
+b) En las donaciones de bienes inmuebles y derechos sobre los mismos, cuando éstos bienes radiquen en territorio vasco.
+
+A efectos de lo previsto en esta letra, tendrán la consideración de donaciones de bienes inmuebles las transmisiones a título gratuito de los valores a que se refiere el artículo 108 de la Ley 24/1988, de 28 de julio, del Mercado de Valores.
+
+c) En las donaciones de los demás bienes y derechos, cuando el donatario tenga su residencia habitual en el País Vasco a la fecha del devengo.
+
+d) En el supuesto en el que el contribuyente tuviera su residencia en el extranjero, cuando la totalidad de los bienes o derechos estuvieran situados, pudieran ejercitarse o hubieran de cumplirse en territorio vasco, así como por la percepción de cantidades derivadas de contratos de seguros sobre la vida, cuando el contrato haya sido realizado con entidades aseguradoras residentes en el territorio vasco, o se hayan celebrado en el País Vasco con entidades extranjeras que operen en él.
+
+Dos. En los supuestos contemplados en las letras a) y c) del apartado anterior, las Diputaciones Forales aplicarán las normas de territorio común cuando el causante o donatario hubiere adquirido la residencia en el País Vasco con menos de 5 años de antelación a la fecha del devengo del Impuesto. Esta norma no será aplicable a quienes hayan conservado la condición política de vascos con arreglo al artículo 7.º 2 del Estatuto de Autonomía.
+
+Tres. Cuando en un documento se donasen por un mismo donante a favor de un mismo donatario bienes o derechos y, por aplicación de los criterios especificados en el apartado uno anterior, el rendimiento deba entenderse producido en territorio común y vasco, corresponderá a cada uno de ellos la cuota que resulte de aplicar al valor de los donados cuyo rendimiento se le atribuye, el tipo medio que, según sus normas, correspondería al valor de la totalidad de los transmitidos.
+
+Cuatro. Cuando proceda acumular donaciones, corresponderá al País Vasco la cuota que resulte de aplicar al valor de los bienes y derechos actualmente transmitidos, el tipo medio que, según sus normas, correspondería al valor de la totalidad de los acumulados.
+
+A estos efectos se entenderá por totalidad de los bienes y derechos acumulados, los procedentes de donaciones anteriores y los que son objeto de la transmisión actual.
+
+---
+
+### Anterior (vigente hasta el 2014-04-23 — en vigor desde 2002-05-25 | redacción BOE-A-2002-9969)
+
+# Artículo 25. Normativa aplicable y exacción del Impuesto.
+
+Uno. El Impuesto sobre Sucesiones y Donaciones es un tributo concertado de normativa autónoma.
+
+Corresponderá su exacción a la Diputación Foral competente por razón del territorio en los siguientes casos:
+
+a) En las adquisiciones «mortis causa» y las cantidades percibidas por los beneficiarios de seguros sobre la vida para caso de fallecimiento, cuando el causante tenga su residencia habitual en el País Vasco a la fecha del devengo.
+
+b) En las donaciones de bienes inmuebles, cuando éstos radiquen en territorio vasco.
+
+A efectos de lo previsto en esta letra, tendrán la consideración de donaciones de bienes inmuebles las transmisiones a título gratuito de los valores a que se refiere el artículo 108 de la Ley 24/1988, de 28 de julio, del Mercado de Valores.
+
+c) En las donaciones de los demás bienes y derechos, cuando el donatario tenga su residencia habitual en el País Vasco a la fecha del devengo.
+
+d) En el supuesto en el que el contribuyente tuviera su residencia en el extranjero, cuando la totalidad de los bienes o derechos estuvieran situados, pudieran ejercitarse o hubieran de cumplirse en territorio vasco, así como por la percepción de cantidades derivadas de contratos de seguros sobre la vida, cuando el contrato haya sido realizado con entidades aseguradoras residentes en el territorio vasco, o se hayan celebrado en el País Vasco con entidades extranjeras que operen en él.
+
+Dos. En los supuestos contemplados en las letras a) y c) del apartado anterior, las Diputaciones Forales aplicarán las normas de territorio común cuando el causante o donatario hubiere adquirido la residencia en el País Vasco con menos de 5 años de antelación a la fecha del devengo del Impuesto. Esta norma no será aplicable a quienes hayan conservado la condición política de vascos con arreglo al artículo 7.º 2 del Estatuto de Autonomía.
+
+Tres. Cuando en un documento se donasen por un mismo donante a favor de un mismo donatario bienes o derechos y, por aplicación de los criterios especificados en el apartado uno anterior, el rendimiento deba entenderse producido en territorio común y vasco, corresponderá a cada uno de ellos la cuota que resulte de aplicar al valor de los donados cuyo rendimiento se le atribuye, el tipo medio que, según sus normas, correspondería al valor de la totalidad de los transmitidos.
+
+Cuatro. Cuando proceda acumular donaciones, corresponderá al País Vasco la cuota que resulte de aplicar al valor de los bienes y derechos actualmente transmitidos, el tipo medio que, según sus normas, correspondería al valor de la totalidad de los acumulados.
+
+A estos efectos se entenderá por totalidad de los bienes y derechos acumulados, los procedentes de donaciones anteriores y los que son objeto de la transmisión actual.
+
+<!-- ART:art-26 -->
+# Artículo 26. Normativa aplicable.
+
+El Impuesto sobre el Valor Añadido es un tributo concertado que se regirá por las mismas normas sustantivas y formales establecidas en cada momento por el Estado.
+
+No obstante, las instituciones competentes de los Territorios Históricos podrán aprobar los modelos de declaración e ingreso que contendrán, al menos, los mismos datos que los del territorio común, y señalar plazos de ingreso para cada período de liquidación, que no diferirán sustancialmente de los establecidos por la Administración del Estado. Cuando las instituciones competentes de los Territorios Históricos establezcan nuevas formas de cumplimiento de las obligaciones formales de facturación o registro con apoyo en los avances tecnológicos o modifiquen las existentes, también podrán establecer las normas de gestión y procedimiento y las obligaciones formales exigibles en este impuesto adaptadas a las nuevas formas de cumplimiento, garantizando la disponibilidad de los datos precisos para desarrollar los intercambios de información entre las Administraciones común y forales a que se refiere el artículo 4 del presente Concierto Económico y el tratamiento de los mismos.
+
+<!-- HISTORIAL_BOE -->
+
+## 📜 Historial de redacciones anteriores
+
+### Anterior (vigente hasta el 2025-05-01 — en vigor desde 2002-05-25 | redacción BOE-A-2002-9969)
+
+# Artículo 26. Normativa aplicable.
+
+El Impuesto sobre el Valor Añadido es un tributo concertado que se regirá por las mismas normas sustantivas y formales establecidas en cada momento por el Estado. No obstante, las instituciones competentes de los Territorios Históricos podrán aprobar los modelos de declaración e ingreso que contendrán, al menos, los mismos datos que los del territorio común, y señalar plazos de ingreso para cada período de liquidación, que no diferirán sustancialmente de los establecidos por la Administración del Estado.
+
+<!-- ART:art-27 -->
+# Artículo 27. Exacción del Impuesto.
+
+Uno. La exacción del Impuesto sobre el Valor Añadido se ajustará a las siguientes normas:
+
+Primera. Los sujetos pasivos que operen exclusivamente en territorio vasco tributarán íntegramente a las correspondientes Diputaciones Forales y los que operen exclusivamente en territorio común lo harán a la Administración del Estado.
+
+Segunda. Cuando un sujeto pasivo opere en territorio común y vasco tributará a ambas Administraciones en proporción al volumen de operaciones efectuado en cada territorio, determinado de acuerdo con los puntos de conexión que se establecen en el artículo siguiente.
+
+Tercera. Los sujetos pasivos cuyo volumen total de operaciones en el año anterior no hubiera excedido de 12 millones de euros tributarán en todo caso, y cualquiera que sea el lugar donde efectúen sus operaciones, a la Administración del Estado, cuando su domicilio fiscal esté situado en territorio común y a la Diputación Foral correspondiente cuando su domicilio fiscal esté situado en el País Vasco.
+
+Dos. Se entenderá como volumen total de operaciones el importe de las contraprestaciones, excluido el Impuesto sobre el Valor Añadido y el recargo de equivalencia, en su caso, obtenido por el sujeto pasivo en las entregas de bienes y prestaciones de servicios realizadas en su actividad.
+
+En el supuesto de inicio de la actividad, para el cómputo de la cifra de 12 millones de euros, se atenderá al volumen de operaciones realizado en el primer año natural.
+
+Si el primer año de actividad no coincidiera con el año natural, para el cómputo de la cifra anterior, las operaciones realizadas desde el inicio de las actividades se elevarán al año.
+
+Tres. A los efectos de lo previsto en esta Sección, se entenderá que un sujeto pasivo opera en uno u otro territorio cuando, de acuerdo con los criterios establecidos en el artículo 28, realice en ellos entregas de bienes o prestaciones de servicios.
+
+Cuatro. La exacción del Impuesto correspondiente a las operaciones relacionadas con el tráfico intracomunitario de bienes se realizará, salvo los supuestos especificados en los apartados siguientes de este artículo, en los términos especificados en el apartado Uno anterior.
+
+Cinco. La exacción del Impuesto por las adquisiciones intracomunitarias de medios de transporte nuevos efectuadas por particulares o por personas o entidades cuyas operaciones estén totalmente exentas o no sujetas al Impuesto sobre el Valor Añadido, corresponderá a la Administración del territorio común o vasco en el que dichos medios de transporte se matriculen definitivamente.
+
+Seis. La exacción del Impuesto se exigirá por la Administración del Estado o por la Diputación Foral competente por razón del territorio, según que el sujeto pasivo esté domiciliado en territorio común o foral, en los siguientes supuestos:
+
+a) Las adquisiciones intracomunitarias de bienes sujetas al Impuesto por opción o por haberse superado el límite cuantitativo establecido en la normativa reguladora del Impuesto, efectuadas por sujetos pasivos que realicen exclusivamente operaciones que no originan derecho a deducción total o parcial de aquel, o por personas jurídicas que no actúen como empresarios o profesionales.
+
+b) Las adquisiciones intracomunitarias de bienes en régimen simplificado, régimen especial de la agricultura, ganadería y pesca y régimen de recargo de equivalencia.
+
+Siete. La exacción del Impuesto correspondiente al régimen especial aplicable a los servicios prestados por empresarios o profesionales establecidos en la Comunidad, pero no en el Estado miembro de consumo, a destinatarios que no tengan la condición de empresarios o profesionales actuando como tales, a las ventas a distancia intracomunitarias de bienes y a determinadas entregas interiores de bienes facilitadas a través de una interfaz digital y al régimen especial aplicable a las ventas a distancia de bienes importados de países o territorios terceros, caracterizados por la tributación en destino e instrumentalizados mediante el mecanismo de ventanilla única, cuando España sea el Estado miembro de identificación, corresponderá a la Administración del Estado o a la Diputación Foral que ostente la competencia inspectora sobre los empresarios o profesionales establecidos en el territorio de aplicación del Impuesto que hayan optado por la aplicación de dichos regímenes, de acuerdo con las reglas establecidas en el apartado Seis del artículo 29.
+
+No obstante, cuando en el régimen especial aplicable a las ventas a distancia de bienes importados de países o territorios terceros se hubiese designado intermediario, la exacción del Impuesto corresponderá a la Administración del Estado o a la Diputación Foral que ostente la competencia inspectora sobre los intermediarios designados, de acuerdo con las reglas establecidas en el apartado seis del artículo 29.
+
+<!-- HISTORIAL_BOE -->
+
+## 📜 Historial de redacciones anteriores
+
+### Anterior (vigente hasta el 2025-05-01 — en vigor desde 2022-02-10 | redacción BOE-A-2022-2051 | Se modifica por el art. único de la Ley 1/2022, de 8 de febrero, en los términos establecidos en el anexo. Ref. BOE-A-2022-2051)
+
+# Artículo 27. Exacción del Impuesto.
+
+Uno. La exacción del Impuesto sobre el Valor Añadido se ajustará a las siguientes normas:
+
+Primera. Los sujetos pasivos que operen exclusivamente en territorio vasco tributarán íntegramente a las correspondientes Diputaciones Forales y los que operen exclusivamente en territorio común lo harán a la Administración del Estado.
+
+Segunda. Cuando un sujeto pasivo opere en territorio común y vasco tributará a ambas Administraciones en proporción al volumen de operaciones efectuado en cada territorio, determinado de acuerdo con los puntos de conexión que se establecen en el artículo siguiente.
+
+Tercera. Los sujetos pasivos cuyo volumen total de operaciones en el año anterior no hubiera excedido de 10 millones de euros tributarán en todo caso, y cualquiera que sea el lugar donde efectúen sus operaciones, a la Administración del Estado, cuando su domicilio fiscal esté situado en territorio común y a la Diputación Foral correspondiente cuando su domicilio fiscal esté situado en el País Vasco.
+
+Dos. Se entenderá como volumen total de operaciones el importe de las contraprestaciones, excluido el Impuesto sobre el Valor Añadido y el recargo de equivalencia, en su caso, obtenido por el sujeto pasivo en las entregas de bienes y prestaciones de servicios realizadas en su actividad.
+
+En el supuesto de inicio de la actividad, para el cómputo de la cifra de 10 millones de euros, se atenderá al volumen de operaciones realizado en el primer año natural.
+
+Si el primer año de actividad no coincidiera con el año natural, para el cómputo de la cifra anterior, las operaciones realizadas desde el inicio de las actividades se elevarán al año.
+
+Tres. A los efectos de lo previsto en esta Sección, se entenderá que un sujeto pasivo opera en uno u otro territorio cuando, de acuerdo con los criterios establecidos en el artículo 28, realice en ellos entregas de bienes o prestaciones de servicios.
+
+Cuatro. La exacción del Impuesto correspondiente a las operaciones relacionadas con el tráfico intracomunitario de bienes se realizará, salvo los supuestos especificados en los apartados siguientes de este artículo, en los términos especificados en el apartado Uno anterior.
+
+Cinco. La exacción del Impuesto por las adquisiciones intracomunitarias de medios de transporte nuevos efectuadas por particulares o por personas o entidades cuyas operaciones estén totalmente exentas o no sujetas al Impuesto sobre el Valor Añadido, corresponderá a la Administración del territorio común o vasco en el que dichos medios de transporte se matriculen definitivamente.
+
+Seis. La exacción del Impuesto se exigirá por la Administración del Estado o por la Diputación Foral competente por razón del territorio, según que el sujeto pasivo esté domiciliado en territorio común o foral, en los siguientes supuestos:
+
+a) Las adquisiciones intracomunitarias de bienes sujetas al Impuesto por opción o por haberse superado el límite cuantitativo establecido en la normativa reguladora del Impuesto, efectuadas por sujetos pasivos que realicen exclusivamente operaciones que no originan derecho a deducción total o parcial de aquel, o por personas jurídicas que no actúen como empresarios o profesionales.
+
+b) Las adquisiciones intracomunitarias de bienes en régimen simplificado, régimen especial de la agricultura, ganadería y pesca y régimen de recargo de equivalencia.
+
+Siete. La exacción del Impuesto correspondiente al régimen especial aplicable a los servicios prestados por empresarios o profesionales establecidos en la Comunidad, pero no en el Estado miembro de consumo, a destinatarios que no tengan la condición de empresarios o profesionales actuando como tales, a las ventas a distancia intracomunitarias de bienes y a determinadas entregas interiores de bienes facilitadas a través de una interfaz digital y al régimen especial aplicable a las ventas a distancia de bienes importados de países o territorios terceros, caracterizados por la tributación en destino e instrumentalizados mediante el mecanismo de ventanilla única, cuando España sea el Estado miembro de identificación, corresponderá a la Administración del Estado o a la Diputación Foral que ostente la competencia inspectora sobre los empresarios o profesionales establecidos en el territorio de aplicación del Impuesto que hayan optado por la aplicación de dichos regímenes, de acuerdo con las reglas establecidas en el apartado Seis del artículo 29.
+
+No obstante, cuando en el régimen especial aplicable a las ventas a distancia de bienes importados de países o territorios terceros se hubiese designado intermediario, la exacción del Impuesto corresponderá a la Administración del Estado o a la Diputación Foral que ostente la competencia inspectora sobre los intermediarios designados, de acuerdo con las reglas establecidas en el apartado seis del artículo 29.
+
+---
+
+### Anterior (vigente hasta el 2022-02-10 — en vigor desde 2017-12-30 | redacción BOE-A-2017-15713 | Se modifica por el art. único, en los términos establecidos en el anexo de la Ley 10/2017, de 28 de diciembre. Ref. BOE-A-2017-15713)
+
+# Artículo 27. Exacción del Impuesto.
+
+Uno. La exacción del Impuesto sobre el Valor Añadido se ajustará a las siguientes normas:
+
+Primera. Los sujetos pasivos que operen exclusivamente en territorio vasco tributarán íntegramente a las correspondientes Diputaciones Forales y los que operen exclusivamente en territorio común lo harán a la Administración del Estado.
+
+Segunda. Cuando un sujeto pasivo opere en territorio común y vasco tributará a ambas Administraciones en proporción al volumen de operaciones efectuado en cada territorio, determinado de acuerdo con los puntos de conexión que se establecen en el artículo siguiente.
+
+Tercera. Los sujetos pasivos cuyo volumen total de operaciones en el año anterior no hubiera excedido de 10 millones de euros tributarán en todo caso, y cualquiera que sea el lugar donde efectúen sus operaciones, a la Administración del Estado, cuando su domicilio fiscal esté situado en territorio común y a la Diputación Foral correspondiente cuando su domicilio fiscal esté situado en el País Vasco.
+
+Dos. Se entenderá como volumen total de operaciones el importe de las contraprestaciones, excluido el Impuesto sobre el Valor Añadido y el recargo de equivalencia, en su caso, obtenido por el sujeto pasivo en las entregas de bienes y prestaciones de servicios realizadas en su actividad.
+
+En el supuesto de inicio de la actividad, para el cómputo de la cifra de 10 millones de euros, se atenderá al volumen de operaciones realizado en el primer año natural.
+
+Si el primer año de actividad no coincidiera con el año natural, para el cómputo de la cifra anterior, las operaciones realizadas desde el inicio de las actividades se elevarán al año.
+
+Tres. A los efectos de lo previsto en esta Sección, se entenderá que un sujeto pasivo opera en uno u otro territorio cuando, de acuerdo con los criterios establecidos en el artículo 28, realice en ellos entregas de bienes o prestaciones de servicios.
+
+Cuatro. La exacción del Impuesto correspondiente a las operaciones relacionadas con el tráfico intracomunitario de bienes se realizará, salvo los supuestos especificados en los apartados siguientes de este artículo, en los términos especificados en el apartado Uno anterior.
+
+Cinco. La exacción del Impuesto por las adquisiciones intracomunitarias de medios de transporte nuevos efectuadas por particulares o por personas o entidades cuyas operaciones estén totalmente exentas o no sujetas al Impuesto sobre el Valor Añadido, corresponderá a la Administración del territorio común o vasco en el que dichos medios de transporte se matriculen definitivamente.
+
+Seis. La exacción del Impuesto se exigirá por la Administración del Estado o por la Diputación Foral competente por razón del territorio, según que el sujeto pasivo esté domiciliado en territorio común o foral, en los siguientes supuestos:
+
+a) Las adquisiciones intracomunitarias de bienes sujetas al Impuesto por opción o por haberse superado el límite cuantitativo establecido en la normativa reguladora del Impuesto, efectuadas por sujetos pasivos que realicen exclusivamente operaciones que no originan derecho a deducción total o parcial de aquel, o por personas jurídicas que no actúen como empresarios o profesionales.
+
+b) Las adquisiciones intracomunitarias de bienes en régimen simplificado, régimen especial de la agricultura, ganadería y pesca y régimen de recargo de equivalencia.
+
+---
+
+### Anterior (vigente hasta el 2017-12-30 — en vigor desde 2007-10-27 | redacción BOE-A-2007-18576 | Se modifica por el anexo de la Ley 28/2007, de 25 de octubre. Ref. BOE-A-2007-18576)
+
+# Artículo 27. Exacción del Impuesto.
+
+Uno. La exacción del Impuesto sobre el Valor Añadido se ajustará a las siguientes normas:
+
+Primera. Los sujetos pasivos que operen exclusivamente en territorio vasco tributarán íntegramente a las correspondientes Diputaciones Forales y los que operen exclusivamente en territorio común lo harán a la Administración del Estado.
+
+Segunda. Cuando un sujeto pasivo opere en territorio común y vasco tributará a ambas Administraciones en proporción al volumen de operaciones efectuado en cada territorio, determinado de acuerdo con los puntos de conexión que se establecen en el artículo siguiente.
+
+Tercera. Los sujetos pasivos cuyo volumen total de operaciones en el año anterior no hubiera excedido de 7 millones de euros tributarán en todo caso, y cualquiera que sea el lugar donde efectúen sus operaciones, a la Administración del Estado, cuando su domicilio fiscal esté situado en territorio común y a la Diputación Foral correspondiente cuando su domicilio fiscal esté situado en el País Vasco.
+
+Dos. Se entenderá como volumen total de operaciones el importe de las contraprestaciones, excluido el Impuesto sobre el Valor Añadido y el recargo de equivalencia, en su caso, obtenido por el sujeto pasivo en las entregas de bienes y prestaciones de servicios realizadas en su actividad.
+
+En el supuesto de inicio de la actividad, para el cómputo de la cifra de 7 millones de euros, se atenderá al volumen de operaciones realizado en el primer año natural.
+
+Si el primer año de actividad no coincidiera con el año natural, para el cómputo de la cifra anterior, las operaciones realizadas desde el inicio de las actividades se elevarán al año.
+
+Tres. A los efectos de lo previsto en esta Sección, se entenderá que un sujeto pasivo opera en uno u otro territorio cuando, de acuerdo con los criterios establecidos en el artículo 28, realice en ellos entregas de bienes o prestaciones de servicios.
+
+Cuatro. La exacción del Impuesto correspondiente a las operaciones relacionadas con el tráfico intracomunitario de bienes se realizará, salvo los supuestos especificados en los apartados siguientes de este artículo, en los términos especificados en el apartado Uno anterior.
+
+Cinco. La exacción del Impuesto por las adquisiciones intracomunitarias de medios de transporte nuevos efectuadas por particulares o por personas o entidades cuyas operaciones estén totalmente exentas o no sujetas al Impuesto sobre el Valor Añadido, corresponderá a la Administración del territorio común o vasco en el que dichos medios de transporte se matriculen definitivamente.
+
+Seis. La exacción del Impuesto se exigirá por la Administración del Estado o por la Diputación Foral competente por razón del territorio, según que el sujeto pasivo esté domiciliado en territorio común o foral, en los siguientes supuestos:
+
+a) Las adquisiciones intracomunitarias de bienes sujetas al Impuesto por opción o por haberse superado el límite cuantitativo establecido en la normativa reguladora del Impuesto, efectuadas por sujetos pasivos que realicen exclusivamente operaciones que no originan derecho a deducción total o parcial de aquél, o por personas jurídicas que no actúen como empresarios o profesionales.
+
+b) Las adquisiciones intracomunitarias de bienes en régimen simplificado, régimen especial de la agricultura, ganadería y pesca y régimen de recargo de equivalencia.
+
+---
+
+### Anterior (vigente hasta el 2007-10-27 — en vigor desde 2002-05-25 | redacción BOE-A-2002-9969)
+
+# Artículo 27. Exacción del Impuesto.
+
+Uno. La exacción del Impuesto sobre el Valor Añadido se ajustará a las siguientes normas:
+
+Primera. Los sujetos pasivos que operen exclusivamente en territorio vasco tributarán íntegramente a las correspondientes Diputaciones Forales, y los que operen exclusivamente en territorio común lo harán a la Administración del Estado.
+
+Segunda. Cuando un sujeto pasivo opere en territorio común y vasco tributará a ambas Administraciones en proporción al volumen de operaciones efectuado en cada territorio, determinado de acuerdo con los puntos de conexión que se establecen en el artículo siguiente.
+
+Tercera. Los sujetos pasivos cuyo volumen total de operaciones en el año anterior no hubiera excedido de 6 millones de euros tributarán, en todo caso, y cualquiera que sea el lugar donde efectúen sus operaciones a la Administración del Estado, cuando su domicilio fiscal esté situado en territorio común y a la Diputación Foral correspondiente cuando su domicilio fiscal esté situado en el País Vasco.
+
+Dos. Se entenderá como volumen total de operaciones el importe de las contraprestaciones, excluido el Impuesto sobre el Valor Añadido y el recargo de equivalencia, en su caso, obtenido por el sujeto pasivo en las entregas de bienes y prestaciones de servicios realizadas en su actividad.
+
+En el supuesto de inicio de la actividad, para el cómputo de la cifra de 6 millones de euros, se atenderá al volumen de operaciones realizado en el primer año natural.
+
+Si el primer año de actividad no coincidiera con el año natural para el cómputo de la cifra anterior, las operaciones realizadas desde el inicio de las actividades se elevarán al año.
+
+Tres. A los efectos de lo previsto en esta Sección, se entenderá que un sujeto pasivo opera en uno u otro territorio cuando, de acuerdo con los criterios establecidos en el artículo 28, realice en ellos entregas de bienes o prestaciones de servicios.
+
+Cuatro. La exacción del Impuesto correspondiente a las operaciones relacionadas con el tráfico intracomunitario de bienes se realizará, salvo los supuestos especificados en los apartados siguientes de este artículo, en los términos especificados en el apartado uno anterior.
+
+Cinco. La exacción del Impuesto por las adquisiciones intracomunitarias de medios de transporte nuevos, efectuadas por particulares o por personas o entidades cuyas operaciones estén totalmente exentas o no sujetas al Impuesto sobre el Valor Añadido, corresponderá a la Administración del territorio común o vasco en el que dichos medios de transporte se matriculen definitivamente.
+
+Seis. La exacción del Impuesto se exigirá por la Administración del Estado o por la Diputación Foral competente por razón del territorio, según que el sujeto pasivo esté domiciliado en territorio común o foral, en los siguientes supuestos:
+
+a) Las adquisiciones intracomunitarias de bienes sujetas al Impuesto por opción o por haberse superado el límite cuantitativo establecido en la normativa reguladora del Impuesto, efectuadas por sujetos pasivos que realicen exclusivamente operaciones que no originan derecho a deducción total o parcial de aquél, o por personas jurídicas que no actúen como empresarios o profesionales.
+
+b) Las adquisiciones intracomunitarias de bienes en régimen simplificado, régimen especial de la agricultura, ganadería y pesca y régimen de recargo de equivalencia.
+
+<!-- ART:art-28 -->
+# Artículo 28. Lugar de realización de las operaciones.
+
+Uno. A los efectos de este Concierto Económico, se entenderán realizadas en los Territorios Históricos del País Vasco las operaciones sujetas al Impuesto de acuerdo con las siguientes reglas:
+
+A) Entregas de bienes:
+
+1 º. Las entregas de bienes muebles corporales, cuando se realice desde territorio vasco la puesta a disposición del adquirente. Cuando los bienes deban ser objeto de transporte para su puesta a disposición del adquirente, las entregas se entenderán realizadas en el lugar en que se encuentren aquéllos al tiempo de iniciarse la expedición o el transporte. Esta regla tendrá las siguientes excepciones:
+
+a) Si se trata de bienes transformados por quien realiza la entrega, se entenderá efectuada ésta en el territorio vasco si se realizó en dicho territorio el último proceso de transformación de los bienes entregados.
+
+b) Si se trata de entregas con instalación de elementos industriales fuera del País Vasco, se entenderán realizadas en territorio vasco si los trabajos de preparación y fabricación se efectúan en dicho territorio y el coste de la instalación o montaje no excede del 15 por 100 del total de la contraprestación.
+
+Correlativamente, no se entenderán realizadas en territorio vasco las entregas de elementos industriales con instalación en dicho territorio si los trabajos de preparación y fabricación de dichos elementos se efectúan en territorio común, y el coste de la instalación o montaje no excede del 15 por 100 del total de la contraprestación.
+
+c) Si se trata de bienes que deben ser objeto de expedición o transporte iniciado en otro Estado miembro, y se cumplen los requisitos previstos en la normativa reguladora del Impuesto sobre el Valor Añadido para la aplicación del régimen de ventas a distancia, la entrega se entenderá realizada en el País Vasco cuando finalice en dicho territorio el referido transporte.
+
+2 º. Las entregas realizadas por los productores de energía eléctrica, cuando radiquen en territorio vasco los centros generadores de la misma.
+
+3 º. Las entregas de bienes inmuebles, cuando los bienes estén situados en territorio vasco.
+
+B) Prestaciones de servicios:
+
+1 º. Las prestaciones de servicios se entenderán realizadas en territorio vasco cuando se efectúen desde dicho territorio.
+
+2 º. Se exceptúan de lo dispuesto en el apartado anterior, las prestaciones directamente relacionadas con bienes inmuebles, las cuales se entenderán realizadas en el País Vasco cuando dichos bienes radiquen en territorio vasco.
+
+3 º. Asimismo, se exceptúan de lo dispuesto en los apartados anteriores las operaciones de seguro y capitalización, respecto de las cuales se aplicarán las reglas contenidas en el artículo 32 del presente Concierto Económico.
+
+C) No obstante lo dispuesto en las letras anteriores, será competente para la exacción del Impuesto la Administración del Estado cuando el domicilio fiscal del sujeto pasivo esté situado en territorio común, y la Diputación Foral correspondiente cuando su domicilio fiscal esté situado en el País Vasco, en las operaciones siguientes:
+
+1.ª Las entregas realizadas por explotaciones agrícolas, forestales, ganaderas o pesqueras y armadores de buques de pesca de productos naturales no sometidos a procesos de transformación, que procedan directamente de sus cultivos, explotaciones o capturas.
+
+2.ª Los servicios de transporte, incluso los de mudanza, remolque y grúa.
+
+3.ª Los arrendamientos de medios de transporte.
+
+Dos. Las entidades que no realicen las operaciones previstas en este artículo, tributarán a las Diputaciones Forales cuando tengan su domicilio fiscal en territorio vasco.
+
+<!-- ART:art-29 -->
+# Artículo 29. Gestión e inspección del Impuesto.
+
+Uno. El resultado de las liquidaciones del Impuesto se imputará a las Administraciones competentes en proporción al volumen de las contraprestaciones, excluido el Impuesto sobre el Valor Añadido, correspondientes a las entregas de bienes y prestaciones de servicios gravadas y las exentas que originan derecho a la deducción que se hayan realizado en los territorios respectivos durante cada año natural.
+
+Dos. Las proporciones provisionalmente aplicables durante cada año natural serán las determinadas en función de las operaciones del año precedente. La proporción provisional aplicable en los períodos de liquidación del primer año natural del ejercicio de la actividad será fijada por el sujeto pasivo según su previsión de las operaciones a realizar en cada territorio, sin perjuicio de la regularización final correspondiente.
+
+No obstante lo previsto en el párrafo anterior, podrá aplicarse, previa comunicación a la Comisión de Coordinación y Evaluación Normativa prevista en la sección 2.ª del capítulo III del presente Concierto Económico, una proporción diferente en los siguientes supuestos:
+
+a) Fusión, escisión y aportación de activos.
+
+b) Inicio, cese, ampliación o reducción de actividad en territorio común o foral que implique una variación significativa de la proporción calculada según el criterio especificado en el primer párrafo de este apartado.
+
+En todo caso, se considerará que la variación es significativa, cuando suponga la alteración de 15 o más puntos porcentuales en la proporción aplicable a cualquiera de los territorios.
+
+Tres. En la última declaración-liquidación del Impuesto correspondiente a cada año natural, el sujeto pasivo calculará las proporciones definitivas según las operaciones realizadas en dicho período, y practicará la consiguiente regularización de las declaraciones efectuadas en los anteriores períodos de liquidación con cada una de las Administraciones.
+
+Cuatro. Los sujetos pasivos presentarán las declaraciones-liquidaciones del Impuesto ante las Administraciones competentes para su exacción, en las que constarán, en todo caso, la proporción aplicable y las cuotas que resulten ante cada una de las Administraciones.
+
+Cinco. Las devoluciones que procedan serán efectuadas por las respectivas Administraciones en la cuantía que a cada una le corresponda.
+
+Seis. La inspección se realizará de acuerdo con los siguientes criterios:
+
+a) La inspección de los sujetos pasivos que deban tributar exclusivamente a las Diputaciones Forales o, en su caso, a la Administración del Estado, se llevará a cabo por las inspecciones de los tributos de cada una de dichas Administraciones.
+
+b) La inspección de los sujetos pasivos que deban tributar en proporción al volumen de sus operaciones realizadas en territorio común y vasco se realizará de acuerdo con las siguientes reglas:
+
+Primera. Sujetos pasivos con domicilio fiscal en territorio común: la comprobación e investigación será realizada por los órganos de la Administración del Estado, que regularizarán la situación tributaria del sujeto pasivo frente a todas las Administraciones competentes, incluyendo la proporción de tributación que corresponda a las distintas Administraciones.
+
+En el caso de que el sujeto pasivo haya realizado en el ejercicio anterior en territorio vasco el 75 por 100 o más de sus operaciones o el cien por cien en el caso de entidades acogidas al régimen especial de grupos de entidades, de acuerdo con los puntos de conexión establecidos, la comprobación e investigación será realizada por la Diputación Foral competente por razón del territorio, sin perjuicio de la colaboración de la Administración del Estado.
+
+Segunda. Sujetos pasivos con domicilio fiscal en territorio vasco: la comprobación e investigación será realizada por los órganos competentes de la Administración Foral correspondiente al domicilio fiscal, sin perjuicio de la colaboración de la Administración del Estado, y surtirá efectos frente a todas las Administraciones competentes, incluyendo la proporción de tributación que corresponda a las mismas. En el caso de que el sujeto pasivo haya realizado en el ejercicio anterior en territorio común el 75 por 100 o más de sus operaciones, de acuerdo con los puntos de conexión establecidos, será competente la Administración del Estado sin perjuicio de la colaboración de las Diputaciones Forales.
+
+Si como consecuencia de dichas actuaciones resultase una deuda a ingresar o una cantidad a devolver que corresponda a ambas Administraciones, el cobro o el pago correspondiente será efectuado por la Administración actuante, sin perjuicio de las compensaciones que entre aquéllas procedan. Los órganos de la inspección competente comunicarán los resultados de sus actuaciones al resto de las Administraciones afectadas.
+
+Tercera. Lo establecido en el apartado anterior se entenderá sin perjuicio de las facultades que corresponden a las Diputaciones Forales en el ámbito de sus respectivos territorios en materia de comprobación e investigación, sin que sus actuaciones puedan tener efectos económicos frente a los contribuyentes en relación con las liquidaciones definitivas practicadas como consecuencia de actuaciones de los órganos de las Administraciones competentes.
+
+Cuarta. Las proporciones fijadas en las comprobaciones por la Administración competente surtirán efectos frente al sujeto pasivo en relación con las obligaciones liquidadas, sin perjuicio de las que, con posterioridad a dichas comprobaciones, se acuerden con carácter definitivo entre las Administraciones competentes.
+
+Quinta. Las Administraciones Tributarias que no ostenten la competencia inspectora podrán verificar, con independencia de dónde se entendieran realizadas, todas aquellas operaciones que pudieran afectar al cálculo del volumen de operaciones atribuido por aquellas, a los solos efectos de comunicar lo actuado a la Administración tributaria con competencia inspectora, sin que ello produzca efectos económicos para el contribuyente.
+
+Siete. Las entidades acogidas al régimen especial del grupo de entidades tributarán aplicando las reglas contenidas en la presente Sección 7.ª, con las siguientes especialidades:
+
+Primera. Se considerarán excluidas del grupo de entidades las entidades dependientes cuya inspección, de acuerdo con las reglas contenidas en el apartado Seis anterior, se encuentre encomendada a los órganos de una Administración, foral o común, distinta de la aplicable a la entidad dominante.
+
+Segunda. Las entidades integrantes del grupo de entidades presentarán, de conformidad con las normas generales a que se refiere este Concierto, la declaración establecida para el régimen de tributación individual, conteniendo los importes que resulten de la aplicación individual de las normas reguladoras del Impuesto, incluyendo, en su caso, las propias del régimen especial del grupo de entidades.
+
+Cada entidad integrante del grupo calculará de forma individual el resultado de la declaración imputable a cada Administración aplicando el resto de reglas establecidas en la presente Sección 7.ª
+
+Tercera. Los importes a computar en las declaraciones-liquidaciones agregadas del grupo de entidades serán la suma de los resultados calculados conforme a la regla anterior correspondientes a cada una de las Diputaciones Forales o a la Administración del Estado, sin que quepa la agregación de cantidades que correspondan a Administraciones tributarias distintas.
+
+Cuarta. Las obligaciones específicas de las entidades dominantes habrán de ser cumplidas ante las Administraciones tributarias en cuyo territorio operen las entidades que integran el grupo.
+
+Quinta. El régimen especial del grupo de entidades no alterará en ningún caso las reglas previstas en este Concierto y en particular las aplicables para determinar el volumen de operaciones en cada territorio.
+
+Ocho. Las declaraciones recapitulativas de entregas y adquisiciones intracomunitarias se presentarán ante la Administración tributaria que tenga atribuida la competencia para la comprobación e investigación de los sujetos pasivos.
+
+Nueve. Sin perjuicio de lo dispuesto en los apartados anteriores de este artículo, en los supuestos en los que los contribuyentes hubieran estado sometidos a la competencia exaccionadora de una Administración tributaria en los períodos de liquidación anteriores al momento en que inicien la realización habitual de las entregas de bienes o prestaciones de servicios correspondientes a su actividad y a otra diferente en los períodos de liquidación posteriores, o cuando haya variado sustancialmente la proporción en la que tributan a las distintas Administraciones, común o forales, en los mencionados períodos de liquidación, procederán a la regularización de cuotas devueltas en los términos previstos en este apartado.
+
+Los contribuyentes a que se refiere el párrafo anterior deberán regularizar las proporciones de tributación a las distintas Administraciones correspondientes a los períodos de liquidación anteriores al momento en que inicien la realización habitual de las entregas de bienes o prestaciones de servicios correspondientes a su actividad, de conformidad con los porcentajes de tributación a cada una de ellas correspondientes al primer año natural completo posterior al inicio de la mencionada realización habitual de las entregas de bienes o prestaciones de servicios correspondientes a su actividad.
+
+Para ello, los sujetos pasivos presentarán una declaración específica ante todas las Administraciones afectadas por la regularización en el mismo plazo en que corresponda presentar la última declaración-liquidación del primer año natural completo posterior al inicio de la mencionada realización habitual de las entregas de bienes o prestaciones de servicios correspondientes a su actividad.
+
+De esta forma, las Administraciones deberán asumir la devolución de las cuotas correspondientes a los períodos de liquidación anteriores al momento en que inicien la realización habitual de las entregas de bienes o prestaciones de servicios correspondientes a su actividad conforme a la proporción establecida en el párrafo segundo, lo que dará lugar a que deban compensarse entre sí las cantidades que correspondan, sin que esta regularización pueda tener efectos económicos frente a los contribuyentes.
+
+A estos efectos, se entenderá que ha variado sustancialmente la proporción en la que tributan a las distintas Administraciones, común o forales, en los períodos de liquidación a que hace referencia el primer párrafo de este apartado, cuando la proporción correspondiente a alguna de las Administraciones haya variado en, al menos, 40 puntos porcentuales.
+
+Diez. Cuando la exacción del Impuesto corresponda a las Diputaciones Forales, en los regímenes especiales y según los términos previstos en el apartado siete del artículo 27, los empresarios o profesionales a que hace referencia dicho apartado que se acojan a dichos regímenes especiales, cumplirán ante la Diputación Foral correspondiente las obligaciones formales y materiales que se deriven de los mismos, sin perjuicio de los flujos de información y fondos que correspondan entre Administraciones.
+
+<!-- HISTORIAL_BOE -->
+
+## 📜 Historial de redacciones anteriores
+
+### Anterior (vigente hasta el 2022-02-10 — en vigor desde 2017-12-30 | redacción BOE-A-2017-15713 | Se modifica por el art. único, en los términos establecidos en el anexo de la Ley 10/2017, de 28 de diciembre. Ref. BOE-A-2017-15713)
+
+# Artículo 29. Gestión e inspección del Impuesto.
+
+Uno. El resultado de las liquidaciones del Impuesto se imputará a las Administraciones competentes en proporción al volumen de las contraprestaciones, excluido el Impuesto sobre el Valor Añadido, correspondientes a las entregas de bienes y prestaciones de servicios gravadas y las exentas que originan derecho a la deducción que se hayan realizado en los territorios respectivos durante cada año natural.
+
+Dos. Las proporciones provisionalmente aplicables durante cada año natural serán las determinadas en función de las operaciones del año precedente. La proporción provisional aplicable en los períodos de liquidación del primer año natural del ejercicio de la actividad será fijada por el sujeto pasivo según su previsión de las operaciones a realizar en cada territorio, sin perjuicio de la regularización final correspondiente.
+
+No obstante lo previsto en el párrafo anterior, podrá aplicarse, previa comunicación a la Comisión de Coordinación y Evaluación Normativa prevista en la sección 2.ª del capítulo III del presente Concierto Económico, una proporción diferente en los siguientes supuestos:
+
+a) Fusión, escisión y aportación de activos.
+
+b) Inicio, cese, ampliación o reducción de actividad en territorio común o foral que implique una variación significativa de la proporción calculada según el criterio especificado en el primer párrafo de este apartado.
+
+En todo caso, se considerará que la variación es significativa, cuando suponga la alteración de 15 o más puntos porcentuales en la proporción aplicable a cualquiera de los territorios.
+
+Tres. En la última declaración-liquidación del Impuesto correspondiente a cada año natural, el sujeto pasivo calculará las proporciones definitivas según las operaciones realizadas en dicho período, y practicará la consiguiente regularización de las declaraciones efectuadas en los anteriores períodos de liquidación con cada una de las Administraciones.
+
+Cuatro. Los sujetos pasivos presentarán las declaraciones-liquidaciones del Impuesto ante las Administraciones competentes para su exacción, en las que constarán, en todo caso, la proporción aplicable y las cuotas que resulten ante cada una de las Administraciones.
+
+Cinco. Las devoluciones que procedan serán efectuadas por las respectivas Administraciones en la cuantía que a cada una le corresponda.
+
+Seis. La inspección se realizará de acuerdo con los siguientes criterios:
+
+a) La inspección de los sujetos pasivos que deban tributar exclusivamente a las Diputaciones Forales o, en su caso, a la Administración del Estado, se llevará a cabo por las inspecciones de los tributos de cada una de dichas Administraciones.
+
+b) La inspección de los sujetos pasivos que deban tributar en proporción al volumen de sus operaciones realizadas en territorio común y vasco se realizará de acuerdo con las siguientes reglas:
+
+Primera. Sujetos pasivos con domicilio fiscal en territorio común: la comprobación e investigación será realizada por los órganos de la Administración del Estado, que regularizarán la situación tributaria del sujeto pasivo frente a todas las Administraciones competentes, incluyendo la proporción de tributación que corresponda a las distintas Administraciones.
+
+En el caso de que el sujeto pasivo haya realizado en el ejercicio anterior en territorio vasco el 75 por ciento o más de sus operaciones o el cien por cien en el caso de entidades acogidas al régimen especial de grupos de entidades, de acuerdo con los puntos de conexión establecidos, la comprobación e investigación será realizada por la Diputación Foral competente por razón del territorio, sin perjuicio de la colaboración de la Administración del Estado.
+
+Segunda. Sujetos pasivos con domicilio fiscal en territorio vasco: la comprobación e investigación será realizada por los órganos competentes de la Administración Foral correspondiente al domicilio fiscal, sin perjuicio de la colaboración de la Administración del Estado, y surtirá efectos frente a todas las Administraciones competentes, incluyendo la proporción de tributación que corresponda a las mismas. En el caso de que el sujeto pasivo haya realizado en el ejercicio anterior en territorio común el 75 por ciento o más de sus operaciones, de acuerdo con los puntos de conexión establecidos, será competente la Administración del Estado sin perjuicio de la colaboración de las Diputaciones Forales.
+
+Si como consecuencia de dichas actuaciones resultase una deuda a ingresar o una cantidad a devolver que corresponda a ambas Administraciones, el cobro o el pago correspondiente será efectuado por la Administración actuante, sin perjuicio de las compensaciones que entre aquéllas procedan. Los órganos de la inspección competente comunicarán los resultados de sus actuaciones al resto de las Administraciones afectadas.
+
+Tercera. Lo establecido en el apartado anterior se entenderá sin perjuicio de las facultades que corresponden a las Diputaciones Forales en el ámbito de sus respectivos territorios en materia de comprobación e investigación, sin que sus actuaciones puedan tener efectos económicos frente a los contribuyentes en relación con las liquidaciones definitivas practicadas como consecuencia de actuaciones de los órganos de las Administraciones competentes.
+
+Cuarta. Las proporciones fijadas en las comprobaciones por la Administración competente surtirán efectos frente al sujeto pasivo en relación con las obligaciones liquidadas, sin perjuicio de las que, con posterioridad a dichas comprobaciones, se acuerden con carácter definitivo entre las Administraciones competentes.
+
+Quinta. Las Administraciones Tributarias que no ostenten la competencia inspectora podrán verificar, con independencia de dónde se entendieran realizadas, todas aquellas operaciones que pudieran afectar al cálculo del volumen de operaciones atribuido por aquellas, a los solos efectos de comunicar lo actuado a la Administración tributaria con competencia inspectora, sin que ello produzca efectos económicos para el contribuyente.
+
+Siete. Las entidades acogidas al régimen especial del grupo de entidades tributarán aplicando las reglas contenidas en la presente Sección 7.ª, con las siguientes especialidades:
+
+Primera. Se considerarán excluidas del grupo de entidades las entidades dependientes cuya inspección, de acuerdo con las reglas contenidas en el apartado Seis anterior, se encuentre encomendada a los órganos de una Administración, foral o común, distinta de la aplicable a la entidad dominante.
+
+Segunda. Las entidades integrantes del grupo de entidades presentarán, de conformidad con las normas generales a que se refiere este Concierto, la declaración establecida para el régimen de tributación individual, conteniendo los importes que resulten de la aplicación individual de las normas reguladoras del impuesto, incluyendo, en su caso, las propias del régimen especial del grupo de entidades.
+
+Cada entidad integrante del grupo calculará de forma individual el resultado de la declaración imputable a cada Administración aplicando el resto de reglas establecidas en la presente Sección 7.ª
+
+Tercera. Los importes a computar en las declaraciones-liquidaciones agregadas del grupo de entidades serán la suma de los resultados calculados conforme a la regla anterior correspondientes a cada una de las Diputaciones Forales o a la Administración del Estado, sin que quepa la agregación de cantidades que correspondan a Administraciones tributarias distintas.
+
+Cuarta. Las obligaciones específicas de las entidades dominantes habrán de ser cumplidas ante las Administraciones tributarias en cuyo territorio operen las entidades que integran el grupo.
+
+Quinta. El régimen especial del grupo de entidades no alterará en ningún caso las reglas previstas en este Concierto y en particular las aplicables para determinar el volumen de operaciones en cada territorio.
+
+Ocho. Las declaraciones recapitulativas de entregas y adquisiciones intracomunitarias se presentarán ante la Administración tributaria que tenga atribuida la competencia para la comprobación e investigación de los sujetos pasivos.
+
+Nueve. Sin perjuicio de lo dispuesto en los apartados anteriores de este artículo, en los supuestos en los que los contribuyentes hubieran estado sometidos a la competencia exaccionadora de una Administración tributaria en los períodos de liquidación anteriores al momento en que inicien la realización habitual de las entregas de bienes o prestaciones de servicios correspondientes a su actividad y a otra diferente en los períodos de liquidación posteriores, o cuando haya variado sustancialmente la proporción en la que tributan a las distintas Administraciones, común o forales, en los mencionados períodos de liquidación, procederán a la regularización de cuotas devueltas en los términos previstos en este apartado.
+
+Los contribuyentes a que se refiere el párrafo anterior deberán regularizar las proporciones de tributación a las distintas Administraciones correspondientes a los períodos de liquidación anteriores al momento en que inicien la realización habitual de las entregas de bienes o prestaciones de servicios correspondientes a su actividad, de conformidad con los porcentajes de tributación a cada una de ellas correspondientes al primer año natural completo posterior al inicio de la mencionada realización habitual de las entregas de bienes o prestaciones de servicios correspondientes a su actividad.
+
+Para ello, los sujetos pasivos presentarán una declaración específica ante todas las Administraciones afectadas por la regularización en el mismo plazo en que corresponda presentar la última declaración-liquidación del primer año natural completo posterior al inicio de la mencionada realización habitual de las entregas de bienes o prestaciones de servicios correspondientes a su actividad.
+
+De esta forma, las Administraciones deberán asumir la devolución de las cuotas correspondientes a los períodos de liquidación anteriores al momento en que inicien la realización habitual de las entregas de bienes o prestaciones de servicios correspondientes a su actividad conforme a la proporción establecida en el párrafo segundo, lo que dará lugar a que deban compensarse entre sí las cantidades que correspondan, sin que esta regularización pueda tener efectos económicos frente a los contribuyentes.
+
+A estos efectos, se entenderá que ha variado sustancialmente la proporción en la que tributan a las distintas Administraciones, común o forales, en los períodos de liquidación a que hace referencia el primer párrafo de este apartado, cuando la proporción correspondiente a alguna de las Administraciones haya variado en, al menos, 40 puntos porcentuales.
+
+---
+
+### Anterior (vigente hasta el 2017-12-30 — en vigor desde 2007-10-27 | redacción BOE-A-2007-18576 | Se modifica por el anexo de la Ley 28/2007, de 25 de octubre. Ref. BOE-A-2007-18576)
+
+# Artículo 29. Gestión e inspección del Impuesto.
+
+Uno. El resultado de las liquidaciones del Impuesto se imputará a las Administraciones competentes en proporción al volumen de las contraprestaciones, excluido el Impuesto sobre el Valor Añadido, correspondientes a las entregas de bienes y prestaciones de servicios gravadas y las exentas que originan derecho a la deducción que se hayan realizado en los territorios respectivos durante cada año natural.
+
+Dos. Las proporciones provisionalmente aplicables durante cada año natural serán las determinadas en función de las operaciones del año precedente. La proporción provisional aplicable en los períodos de liquidación del primer año natural del ejercicio de la actividad será fijada por el sujeto pasivo según su previsión de las operaciones a realizar en cada territorio, sin perjuicio de la regularización final correspondiente.
+
+No obstante lo previsto en el párrafo anterior, podrá aplicarse, previa comunicación a la Comisión de Coordinación y Evaluación Normativa prevista en la sección 2.ª del capítulo III del presente Concierto Económico, una proporción diferente en los siguientes supuestos:
+
+a) Fusión, escisión y aportación de activos.
+
+b) Inicio, cese, ampliación o reducción de actividad en territorio común o foral que implique una variación significativa de la proporción calculada según el criterio especificado en el primer párrafo de este apartado.
+
+En todo caso, se considerará que la variación es significativa, cuando suponga la alteración de 15 o más puntos porcentuales en la proporción aplicable a cualquiera de los territorios.
+
+Tres. En la última declaración-liquidación del Impuesto correspondiente a cada año natural, el sujeto pasivo calculará las proporciones definitivas según las operaciones realizadas en dicho período, y practicará la consiguiente regularización de las declaraciones efectuadas en los anteriores períodos de liquidación con cada una de las Administraciones.
+
+Cuatro. Los sujetos pasivos presentarán las declaraciones-liquidaciones del Impuesto ante las Administraciones competentes para su exacción, en las que constarán, en todo caso, la proporción aplicable y las cuotas que resulten ante cada una de las Administraciones.
+
+Cinco. Las devoluciones que procedan serán efectuadas por las respectivas Administraciones en la cuantía que a cada una le corresponda.
+
+Seis. La inspección se realizará de acuerdo con los siguientes criterios:
+
+a) La inspección de los sujetos pasivos que deban tributar exclusivamente a las Diputaciones Forales o, en su caso, a la Administración del Estado, se llevará a cabo por las inspecciones de los tributos de cada una de dichas Administraciones.
+
+b) La inspección de los sujetos pasivos que deban tributar en proporción al volumen de sus operaciones realizadas en territorio común y vasco se realizará de acuerdo con las siguientes reglas:
+
+Primera. Sujetos pasivos con domicilio fiscal en territorio común: la comprobación e investigación será realizada por los órganos de la Administración del Estado, que regularizarán la situación tributaria del sujeto pasivo frente a todas las Administraciones competentes, incluyendo la proporción de tributación que corresponda a las distintas Administraciones.
+
+Segunda. Sujetos pasivos con domicilio fiscal en territorio vasco: la comprobación e investigación será realizada por los órganos competentes de la Administración Foral correspondiente al domicilio fiscal, sin perjuicio de la colaboración de la Administración del Estado, y surtirá efectos frente a todas las Administraciones competentes, incluyendo la proporción de tributación que corresponda a las mismas. En el caso de que el sujeto pasivo haya realizado en el ejercicio anterior en territorio común el 75 por ciento o más de sus operaciones, de acuerdo con los puntos de conexión establecidos, será competente la Administración del Estado sin perjuicio de la colaboración de las Diputaciones Forales.
+
+Si como consecuencia de dichas actuaciones resultase una deuda a ingresar o una cantidad a devolver que corresponda a ambas Administraciones, el cobro o el pago correspondiente será efectuado por la Administración actuante, sin perjuicio de las compensaciones que entre aquéllas procedan. Los órganos de la inspección competente comunicarán los resultados de sus actuaciones al resto de las Administraciones afectadas.
+
+Tercera. Lo establecido en las reglas anteriores se entenderá sin perjuicio de las facultades que corresponden a las Diputaciones Forales en el ámbito de sus respectivos territorios en materia de comprobación e investigación, sin que sus actuaciones puedan tener efectos económicos frente a los contribuyentes en relación con las liquidaciones definitivas practicadas como consecuencia de actuaciones de los órganos de las Administraciones competentes.
+
+Cuarta. Las proporciones fijadas en las comprobaciones por la Administración competente surtirán efectos frente al sujeto pasivo en relación con las obligaciones liquidadas, sin perjuicio de las que con posterioridad a dichas comprobaciones se acuerden con carácter definitivo entre las Administraciones competentes.
+
+Siete. Las entidades acogidas al régimen especial del grupo de entidades tributarán aplicando las reglas contenidas en la presente Sección 7.ª, con las siguientes especialidades:
+
+Primera. Se considerarán excluidas del grupo de entidades las entidades dependientes cuya inspección, de acuerdo con las reglas contenidas en el apartado Seis anterior, se encuentre encomendada a los órganos de una Administración, foral o común, distinta de la aplicable a la entidad dominante.
+
+Segunda. Las entidades integrantes del grupo de entidades presentarán, de conformidad con las normas generales a que se refiere este Concierto, la declaración establecida para el régimen de tributación individual, conteniendo los importes que resulten de la aplicación individual de las normas reguladoras del impuesto, incluyendo, en su caso, las propias del régimen especial del grupo de entidades.
+
+Cada entidad integrante del grupo calculará de forma individual el resultado de la declaración imputable a cada Administración aplicando el resto de reglas establecidas en la presente Sección 7.ª
+
+Tercera. Los importes a computar en las declaraciones-liquidaciones agregadas del grupo de entidades serán la suma de los resultados calculados conforme a la regla anterior correspondientes a cada una de las Diputaciones Forales o a la Administración del Estado, sin que quepa la agregación de cantidades que correspondan a Administraciones tributarias distintas.
+
+Cuarta. Las obligaciones específicas de las entidades dominantes habrán de ser cumplidas ante las Administraciones tributarias en cuyo territorio operen las entidades que integran el grupo.
+
+Quinta. El régimen especial del grupo de entidades no alterará en ningún caso las reglas previstas en este Concierto y en particular las aplicables para determinar el volumen de operaciones en cada territorio.
+
+Ocho. Las declaraciones recapitulativas de entregas y adquisiciones intracomunitarias se presentarán ante la Administración tributaria que tenga atribuida la competencia para la comprobación e investigación de los sujetos pasivos.
+
+---
+
+### Anterior (vigente hasta el 2007-10-27 — en vigor desde 2002-05-25 | redacción BOE-A-2002-9969 | Redactado el párrafo primero del apartado 2 conforme a la corrección de errores publicada en BOE núm. 143, de 15 de junio de 2002. Ref. BOE-A-2002-11704)
+
+# Artículo 29. Gestión e inspección del Impuesto.
+
+Uno. El resultado de las liquidaciones del Impuesto se imputará a las Administraciones competentes en proporción al volumen de las contraprestaciones, excluido el Impuesto sobre el Valor Añadido, correspondientes a las entregas de bienes y prestaciones de servicios gravadas y las exentas que originan derecho a la deducción que se hayan realizado en los territorios respectivos durante cada año natural.
+
+Dos. Las proporciones provisionalmente aplicables durante cada año natural serán las determinadas en función de las operaciones del año precedente. La proporción provisional aplicable en los períodos de liquidación del primer año natural del ejercicio de la actividad será fijada por el sujeto pasivo según su previsión de las operaciones a realizar en cada territorio, sin perjuicio de la regularización final correspondiente.
+
+No obstante lo previsto en el párrafo anterior, podrá aplicarse, previa comunicación a la Comisión de Coordinación y Evaluación Normativa prevista en la sección 2.ª del capítulo III del presente Concierto Económico, una proporción diferente en los siguientes supuestos:
+
+a) Fusión, escisión y aportación de activos.
+
+b) Inicio, cese, ampliación o reducción de actividad en territorio común o foral que implique una variación significativa de la proporción calculada según el criterio especificado en el primer párrafo de este apartado.
+
+En todo caso, se considerará que la variación es significativa, cuando suponga la alteración de 15 o más puntos porcentuales en la proporción aplicable a cualquiera de los territorios.
+
+Tres. En la última declaración-liquidación del Impuesto correspondiente a cada año natural, el sujeto pasivo calculará las proporciones definitivas según las operaciones realizadas en dicho período, y practicará la consiguiente regularización de las declaraciones efectuadas en los anteriores períodos de liquidación con cada una de las Administraciones.
+
+Cuatro. Los sujetos pasivos presentarán las declaraciones-liquidaciones del Impuesto ante las Administraciones competentes para su exacción, en las que constarán, en todo caso, la proporción aplicable y las cuotas que resulten ante cada una de las Administraciones.
+
+Cinco. Las devoluciones que procedan serán efectuadas por las respectivas Administraciones en la cuantía que a cada una le corresponda.
+
+Seis. La inspección se realizará de acuerdo con los siguientes criterios:
+
+a) La inspección de los sujetos pasivos que deban tributar exclusivamente a las Diputaciones Forales o, en su caso, a la Administración del Estado, se llevará a cabo por las inspecciones de los tributos de cada una de dichas Administraciones.
+
+b) La inspección de los sujetos pasivos que deban tributar en proporción al volumen de sus operaciones realizadas en territorio común y vasco se realizará de acuerdo con las siguientes reglas:
+
+Primera. Sujetos pasivos con domicilio fiscal en territorio común: la comprobación e investigación será realizada por los órganos de la Administración del Estado, que regularizarán la situación tributaria del sujeto pasivo frente a todas las Administraciones competentes, incluyendo la proporción de tributación que corresponda a las distintas Administraciones.
+
+Segunda. Sujetos pasivos con domicilio fiscal en territorio vasco: la comprobación e investigación será realizada por los órganos competentes de la Administración Foral correspondiente al domicilio fiscal, sin perjuicio de la colaboración de la Administración del Estado, y surtirá efectos frente a todas las Administraciones competentes, incluyendo la proporción de tributación que corresponda a las mismas. En el caso de que el sujeto pasivo haya realizado en el ejercicio anterior en territorio común el 75 por 100 o más de sus operaciones, de acuerdo con los puntos de conexión establecidos, será competente la Administración del Estado sin perjuicio de la colaboración de las Diputaciones Forales.
+
+Si como consecuencia de dichas actuaciones resultase una deuda a ingresar o una cantidad a devolver que corresponda a ambas Administraciones, el cobro o el pago correspondiente será efectuado por la Administración actuante, sin perjuicio de las compensaciones que entre aquéllas procedan. Los órganos de la inspección competente comunicarán los resultados de sus actuaciones al resto de las Administraciones afectadas.
+
+Tercera. Lo establecido en las reglas anteriores se entenderá sin perjuicio de las facultades que corresponden a las Diputaciones Forales en el ámbito de sus respectivos territorios en materia de comprobación e investigación, sin que sus actuaciones puedan tener efectos económicos frente a los contribuyentes en relación con las liquidaciones definitivas practicadas como consecuencia de actuaciones de los órganos de las Administraciones competentes.
+
+Cuarta. Las proporciones fijadas en las comprobaciones por la Administración competente surtirán efectos frente al sujeto pasivo en relación con las obligaciones liquidadas, sin perjuicio de las que con posterioridad a dichas comprobaciones se acuerden con carácter definitivo entre las Administraciones competentes.
+
+Siete. Las declaraciones recapitulativas de entregas y adquisiciones intracomunitarias se presentarán ante la Administración tributaria que tenga atribuida la competencia para la comprobación e investigación de los sujetos pasivos.
+
+<!-- ART:art-30 -->
+# Artículo 30. Normativa aplicable.
+
+El Impuesto sobre Transmisiones Patrimoniales y Actos Jurídicos Documentados, tendrá el carácter de tributo concertado de normativa autónoma, salvo en las operaciones societarias, letras de cambio y documentos que suplan a las mismas o realicen función de giro, que se regirán por las mismas normas sustantivas y formales establecidas en cada momento por el Estado, en cuyo caso las instituciones competentes de los Territorios Históricos podrán aprobar los modelos de declaración e ingreso que contendrán, al menos, los mismos datos que los del territorio común, y señalar plazos de ingreso para cada período de liquidación, que no diferirán sustancialmente de los establecidos por la Administración del Estado. Cuando las instituciones competentes de los Territorios Históricos establezcan nuevas formas de cumplimiento de las obligaciones formales de facturación o registro con apoyo en los avances tecnológicos o modifiquen las existentes, también podrán establecer las normas de gestión y procedimiento y las obligaciones formales exigibles en este impuesto adaptadas a las nuevas formas de cumplimiento, garantizando la disponibilidad de los datos precisos para desarrollar los intercambios de información entre las Administraciones común y forales a que se refiere el artículo 4 del presente Concierto Económico y el tratamiento de los mismos.
+
+<!-- HISTORIAL_BOE -->
+
+## 📜 Historial de redacciones anteriores
+
+### Anterior (vigente hasta el 2025-05-01 — en vigor desde 2002-05-25 | redacción BOE-A-2002-9969)
+
+# Artículo 30. Normativa aplicable.
+
+El Impuesto sobre Transmisiones Patrimoniales y Actos Jurídicos Documentados, tendrá el carácter de tributo concertado de normativa autónoma, salvo en las operaciones societarias, letras de cambio y documentos que suplan a las mismas o realicen función de giro, que se regirán por la normativa común, en cuyo caso las instituciones competentes de los Territorios Históricos podrán aprobar los modelos de declaración e ingreso que contendrán, al menos, los mismos datos que los de territorio común, y señalar plazos de ingreso para cada período de liquidación, que no diferirán sustancialmente de los establecidos por la Administración del Estado.
+
+<!-- ART:art-31 -->
+# Artículo 31. Exacción del Impuesto.
+
+La exacción del Impuesto corresponderá a las respectivas Diputaciones Forales en los siguientes casos:
+
+1. En las transmisiones onerosas y arrendamientos de bienes inmuebles y en la constitución y cesión onerosa de derechos reales, incluso de garantía, que recaigan sobre los mismos, cuando éstos radiquen en territorio vasco.
+
+En los supuestos previstos en el artículo 314 del Real Decreto Legislativo 4/2015, de 23 de octubre, por el que se aprueba el texto refundido de la Ley del Mercado de Valores, cuando radiquen en territorio vasco los bienes inmuebles integrantes del activo de la entidad cuyos valores se transmiten.
+
+2. En las transmisiones onerosas de bienes muebles, semovientes y créditos, así como en la constitución y cesión onerosa de derechos sobre los mismos, cuando el adquirente, siendo persona física, tenga su residencia habitual en el País Vasco y siendo persona jurídica tenga en él su domicilio fiscal.
+
+No obstante lo anterior, se establecen las dos salvedades siguientes:
+
+a) En la transmisión de acciones, derechos de suscripción, obligaciones y títulos análogos y demás valores, así como participaciones sociales, se atenderá al lugar de formalización de la operación.
+
+b) En la constitución de hipoteca mobiliaria o prenda sin desplazamiento o se refiera a buques, embarcaciones o aeronaves, se tomará en consideración el territorio donde tales actos hayan de ser inscritos.
+
+3. En la constitución de préstamos simples, fianzas, arrendamientos no inmobiliarios y pensiones, cuando el prestatario, afianzado, arrendatario o pensionista, siendo persona física, tenga su residencia habitual en el País Vasco o, siendo persona jurídica tenga en él su domicilio fiscal.
+
+Sin embargo, si se trata de préstamos con garantía real, cuando los bienes inmuebles hipotecados radiquen en territorio vasco o sean inscribibles en éste las correspondientes hipotecas mobiliarias o prendas sin desplazamiento.
+
+Si un mismo préstamo estuviese garantizado con hipoteca sobre bienes inmuebles sitos en territorio común y foral o con hipoteca mobiliaria o prenda sin desplazamiento inscribible en ambos territorios, tributará a cada Administración en proporción a la responsabilidad que se señale a unos y otros y, en ausencia de esta especificación expresa en la escritura, en proporción a los valores comprobados de los bienes.
+
+4. En las concesiones administrativas de bienes, cuando éstos radiquen en el País Vasco y en las ejecuciones de obra o explotaciones de servicios, cuando se ejecuten o presten en el País Vasco. Estas mismas reglas serán aplicables cuando se trate de actos y negocios administrativos que tributen por equiparación a las concesiones administrativas.
+
+Tratándose de concesiones de explotación de bienes que superen el ámbito territorial del País Vasco, se exigirá el Impuesto en proporción a la extensión que ocupen en el territorio vasco.
+
+Tratándose de concesiones de ejecución de obras que superen el ámbito territorial del País Vasco, se exigirá el Impuesto en proporción al importe estimado de las obras a realizar en territorio vasco.
+
+Tratándose de concesiones de explotación de servicios que superen el ámbito territorial del País Vasco, se exigirá el Impuesto en función de la media aritmética de los porcentajes que representen su población y su superficie sobre el total de las Comunidades implicadas.
+
+Tratándose de concesiones mixtas que superen el ámbito territorial del País Vasco, se exigirá el Impuesto mediante la aplicación de los criterios recogidos en los tres párrafos anteriores a la parte correspondiente de la concesión.
+
+En el caso de concesiones administrativas que superen el ámbito territorial del País Vasco, la inspección del Impuesto corresponderá a la Diputación Foral competente por razón del territorio cuando el domicilio fiscal de la entidad concesionaria radique en el mismo.
+
+5. En las operaciones societarias, cuando concurra alguna de las siguientes circunstancias:
+
+a) Que la entidad tenga en el País Vasco su domicilio fiscal.
+
+b) Que la entidad tenga en el País Vasco su domicilio social, siempre que la sede de dirección efectiva no se encuentre situada en el ámbito territorial de otra Administración tributaria de un Estado miembro de la Unión Europea o, estándolo, dicho Estado no grave la operación societaria con un impuesto similar.
+
+c) Que la entidad realice en el País Vasco operaciones de su tráfico, cuando su sede de dirección efectiva y su domicilio social no se encuentren situadas en el ámbito territorial de otra Administración tributaria de un Estado miembro de la Unión Europea o, estándolo, estos Estados no graven la operación societaria con un impuesto similar.
+
+6. En las escrituras, actas y testimonios notariales, cuando unas y otros se autoricen u otorguen en territorio vasco.
+
+No obstante lo dispuesto en el párrafo anterior, en los supuestos sujetos a la cuota gradual del gravamen de Actos Jurídicos Documentados, cuando radique en el País Vasco el Registro en el que deba procederse a la inscripción o anotación de los bienes o actos.
+
+7. En las letras de cambio y documentos que suplan a las mismas o realicen funciones de giro así como en los pagarés, bonos, obligaciones y títulos análogos, cuando su libramiento o emisión tenga lugar en el País Vasco; si el libramiento se hubiera producido en el extranjero, cuando su primer tenedor tenga su residencia habitual o domicilio fiscal en dicho territorio.
+
+8. En las anotaciones preventivas, cuando se practiquen en los Registros públicos sitos en el País Vasco.
+
+<!-- HISTORIAL_BOE -->
+
+## 📜 Historial de redacciones anteriores
+
+### Anterior (vigente hasta el 2017-12-30 — en vigor desde 2002-05-25 | redacción BOE-A-2002-9969)
+
+# Artículo 31. Exacción del Impuesto.
+
+La exacción del Impuesto corresponderá a las respectivas Diputaciones Forales en los siguientes casos:
+
+1. En las transmisiones onerosas y arrendamientos de bienes inmuebles y en la constitución y cesión onerosa de derechos reales, incluso de garantía, que recaigan sobre los mismos, cuando éstos radiquen en territorio vasco.
+
+En los supuestos previstos en el artículo 108 de la Ley 24/1988, de 28 de julio, del Mercado de Valores, cuando radiquen en territorio vasco los bienes inmuebles integrantes del activo de la entidad cuyos valores se transmiten.
+
+2. En las transmisiones onerosas de bienes muebles, semovientes y créditos, así como en la constitución y cesión onerosa de derechos sobre los mismos, cuando el adquirente, siendo persona física, tenga su residencia habitual en el País Vasco y siendo persona jurídica tenga en él su domicilio fiscal.
+
+No obstante lo anterior, se establecen las dos salvedades siguientes:
+
+a) En la transmisión de acciones, derechos de suscripción, obligaciones y títulos análogos y demás valores, así como participaciones sociales, se atenderá al lugar de formalización de la operación.
+
+b) En la constitución de hipoteca mobiliaria o prenda sin desplazamiento o se refiera a buques, embarcaciones o aeronaves, se tomará en consideración el territorio donde tales actos hayan de ser inscritos.
+
+3. En la constitución de préstamos simples, fianzas, arrendamientos no inmobiliarios y pensiones, cuando el prestatario, afianzado, arrendatario o pensionista, siendo persona física, tenga su residencia habitual en el País Vasco o, siendo persona jurídica tenga en él su domicilio fiscal.
+
+Sin embargo, si se trata de préstamos con garantía real, cuando los bienes inmuebles hipotecados radiquen en territorio vasco o sean inscribibles en éste las correspondientes hipotecas mobiliarias o prendas sin desplazamiento.
+
+Si un mismo préstamo estuviese garantizado con hipoteca sobre bienes inmuebles sitos en territorio común y foral o con hipoteca mobiliaria o prenda sin desplazamiento inscribible en ambos territorios, tributará a cada Administración en proporción a la responsabilidad que se señale a unos y otros y, en ausencia de esta especificación expresa en la escritura, en proporción a los valores comprobados de los bienes.
+
+4. En las concesiones administrativas de bienes, cuando éstos radiquen en el País Vasco y en las ejecuciones de obra o explotaciones de servicios, cuando se ejecuten o presten en el País Vasco. Estas mismas reglas serán aplicables cuando se trate de actos y negocios administrativos que tributen por equiparación a las concesiones administrativas.
+
+Tratándose de concesiones de explotación de bienes que superen el ámbito territorial del País Vasco, se exigirá el Impuesto en proporción a la extensión que ocupen en el territorio vasco.
+
+Tratándose de concesiones de ejecución de obras que superen el ámbito territorial del País Vasco, se exigirá el Impuesto en proporción al importe estimado de las obras a realizar en territorio vasco.
+
+Tratándose de concesiones de explotación de servicios que superen el ámbito territorial del País Vasco, se exigirá el Impuesto en función de la media aritmética de los porcentajes que representen su población y su superficie sobre el total de las Comunidades implicadas.
+
+Tratándose de concesiones mixtas que superen el ámbito territorial del País Vasco, se exigirá el Impuesto mediante la aplicación de los criterios recogidos en los tres párrafos anteriores a la parte correspondiente de la concesión.
+
+En el caso de concesiones administrativas que superen el ámbito territorial del País Vasco, la inspección del Impuesto corresponderá a la Diputación Foral competente por razón del territorio cuando el domicilio fiscal de la entidad concesionaria radique en el mismo.
+
+5. En las operaciones societarias, cuando concurra alguna de las siguientes circunstancias:
+
+a) Que la entidad tenga en el País Vasco su domicilio fiscal.
+
+b) Que la entidad tenga en el País Vasco su domicilio social, siempre que la sede de dirección efectiva no se encuentre situada en el ámbito territorial de otra Administración tributaria de un Estado miembro de la Unión Europea o, estándolo, dicho Estado no grave la operación societaria con un impuesto similar.
+
+c) Que la entidad realice en el País Vasco operaciones de su tráfico, cuando su sede de dirección efectiva y su domicilio social no se encuentren situadas en el ámbito territorial de otra Administración tributaria de un Estado miembro de la Unión Europea o, estándolo, estos Estados no graven la operación societaria con un impuesto similar.
+
+6. En las escrituras, actas y testimonios notariales, cuando unas y otros se autoricen u otorguen en territorio vasco.
+
+No obstante lo dispuesto en el párrafo anterior, en los supuestos sujetos a la cuota gradual del gravamen de Actos Jurídicos Documentados, cuando radique en el País Vasco el Registro en el que deba procederse a la inscripción o anotación de los bienes o actos.
+
+7. En las letras de cambio y documentos que suplan a las mismas o realicen funciones de giro así como en los pagarés, bonos, obligaciones y títulos análogos, cuando su libramiento o emisión tenga lugar en el País Vasco ; si el libramiento se hubiera producido en el extranjero, cuando su primer tenedor tenga su residencia habitual o domicilio fiscal en dicho territorio.
+
+8. En las anotaciones preventivas, cuando se practiquen en los Registros públicos sitos en el País Vasco.
+
+<!-- ART:art-32 -->
+# Artículo 32. Normativa aplicable y exacción del Impuesto.
+
+Uno. El Impuesto sobre las Primas de Seguro es un tributo concertado que se regirá por las mismas normas sustantivas y formales que las establecidas en cada momento por el Estado.
+
+No obstante, las instituciones competentes de los Territorios Históricos podrán aprobar los modelos de declaración e ingreso que contendrán, al menos, los mismos datos que los del territorio común, y señalar plazos de ingreso para cada período de liquidación, que no diferirán sustancialmente de los establecidos por la Administración del Estado. Cuando las instituciones competentes de los Territorios Históricos establezcan nuevas formas de cumplimiento de las obligaciones formales de facturación o registro con apoyo en los avances tecnológicos o modifiquen las existentes, también podrán establecer las normas de gestión y procedimiento y las obligaciones formales exigibles en este impuesto adaptadas a las nuevas formas de cumplimiento, garantizando la disponibilidad de los datos precisos para desarrollar los intercambios de información entre las Administraciones común y forales a que se refiere el artículo 4 del presente Concierto Económico y el tratamiento de los mismos.
+
+Dos. La exacción del Impuesto corresponderá a las respectivas Diputaciones Forales cuando la localización del riesgo o del compromiso, en las operaciones de seguro y capitalización, se produzca en territorio vasco.
+
+Tres. A estos efectos, se entenderá que la localización del riesgo se produce en territorio vasco, de acuerdo con las reglas siguientes:
+
+Primera. En el caso de que el seguro se refiera a inmuebles, cuando los bienes radiquen en dicho territorio. La misma regla se aplicará cuando el seguro se refiera a bienes inmuebles y a su contenido, si este último está cubierto por la misma póliza de seguro. Si el seguro se refiere exclusivamente a bienes muebles que se encuentran en un inmueble, con excepción de los bienes en tránsito comercial, cuando el bien inmueble en el que se encuentran los bienes radique en dicho territorio.
+
+Cuando en un mismo seguro se cubra el riesgo de inmuebles ubicados en territorio común y vasco, se localizará en cada uno de ellos en función del valor de los inmuebles radicados en uno y otro territorio.
+
+Segunda. En el caso de que el seguro se refiera a vehículos de cualquier naturaleza, cuando la persona o entidad a cuyo nombre se encuentre matriculado tenga su residencia habitual o domicilio fiscal en el País Vasco.
+
+Tercera. En el caso de que el seguro se refiera a riesgos que sobrevengan durante un viaje o fuera de la residencia habitual del tomador del seguro, y su duración sea inferior o igual a cuatro meses, cuando se produzca en territorio vasco la firma del contrato por parte del tomador del seguro.
+
+Cuarta. En todos los casos no explícitamente contemplados en las reglas anteriores, cuando el tomador del seguro, si es persona física, tenga su residencia habitual en el País Vasco y, en otro caso, cuando el domicilio social o sucursal a que se refiere el contrato se encuentre en dicho territorio.
+
+Cuatro. Se entenderá que la localización del compromiso se produce en territorio vasco cuando, en el caso de seguros sobre la vida, el contratante del seguro tenga en el mismo su residencia habitual, si es una persona física, o su domicilio social o una sucursal, caso de que el contrato se refiera a esta última, si es una persona jurídica.
+
+Cinco. En defecto de normas específicas de localización de acuerdo con los números anteriores, se entienden realizadas en territorio vasco las operaciones de seguro y capitalización cuando el contratante sea un empresario o profesional que concierte las operaciones en el ejercicio de sus actividades empresariales o profesionales y radique en dicho territorio la sede de su actividad económica o tenga en el mismo un establecimiento permanente o en su defecto, el lugar de su domicilio.
+
+<!-- HISTORIAL_BOE -->
+
+## 📜 Historial de redacciones anteriores
+
+### Anterior (vigente hasta el 2025-05-01 — en vigor desde 2002-05-25 | redacción BOE-A-2002-9969)
+
+# Artículo 32. Normativa aplicable y exacción del Impuesto.
+
+Uno. El Impuesto sobre las Primas de Seguro es un tributo concertado que se regirá por las mismas normas sustantivas y formales que las establecidas en cada momento por el Estado.
+
+No obstante, las instituciones competentes de los Territorios Históricos podrán aprobar los modelos de declaración e ingreso que contendrán, al menos, los mismos datos que los de territorio común, y señalar plazos de ingreso para cada período de liquidación, que no diferirán sustancialmente de los establecidos por la Administración del Estado.
+
+Dos. La exacción del Impuesto corresponderá a las respectivas Diputaciones Forales cuando la localización del riesgo o del compromiso, en las operaciones de seguro y capitalización, se produzca en territorio vasco.
+
+Tres. A estos efectos, se entenderá que la localización del riesgo se produce en territorio vasco, de acuerdo con las reglas siguientes:
+
+Primera. En el caso de que el seguro se refiera a inmuebles, cuando los bienes radiquen en dicho territorio. La misma regla se aplicará cuando el seguro se refiera a bienes inmuebles y a su contenido, si este último está cubierto por la misma póliza de seguro. Si el seguro se refiere exclusivamente a bienes muebles que se encuentran en un inmueble, con excepción de los bienes en tránsito comercial, cuando el bien inmueble en el que se encuentran los bienes radique en dicho territorio.
+
+Cuando en un mismo seguro se cubra el riesgo de inmuebles ubicados en territorio común y vasco, se localizará en cada uno de ellos en función del valor de los inmuebles radicados en uno y otro territorio.
+
+Segunda. En el caso de que el seguro se refiera a vehículos de cualquier naturaleza, cuando la persona o entidad a cuyo nombre se encuentre matriculado tenga su residencia habitual o domicilio fiscal en el País Vasco.
+
+Tercera. En el caso de que el seguro se refiera a riesgos que sobrevengan durante un viaje o fuera de la residencia habitual del tomador del seguro, y su duración sea inferior o igual a cuatro meses, cuando se produzca en territorio vasco la firma del contrato por parte del tomador del seguro.
+
+Cuarta. En todos los casos no explícitamente contemplados en las reglas anteriores, cuando el tomador del seguro, si es persona física, tenga su residencia habitual en el País Vasco y, en otro caso, cuando el domicilio social o sucursal a que se refiere el contrato se encuentre en dicho territorio.
+
+Cuatro. Se entenderá que la localización del compromiso se produce en territorio vasco cuando, en el caso de seguros sobre la vida, el contratante del seguro tenga en el mismo su residencia habitual, si es una persona física, o su domicilio social o una sucursal, caso de que el contrato se refiera a esta última, si es una persona jurídica.
+
+Cinco. En defecto de normas específicas de localización de acuerdo con los números anteriores, se entienden realizadas en territorio vasco las operaciones de seguro y capitalización cuando el contratante sea un empresario o profesional que concierte las operaciones en el ejercicio de sus actividades empresariales o profesionales y radique en dicho territorio la sede de su actividad económica o tenga en el mismo un establecimiento permanente o en su defecto, el lugar de su domicilio.
+
+<!-- ART:art-33 -->
+# Artículo 33. Normativa aplicable y exacción de los impuestos.
+
+Uno. Los Impuestos Especiales tienen el carácter de tributos concertados que se regirán por las mismas normas sustantivas y formales establecidas en cada momento por el Estado.
+
+No obstante lo anterior, las instituciones competentes de los Territorios Históricos podrán establecer los tipos de gravamen de estos impuestos dentro de los límites y en las condiciones vigentes en cada momento en territorio común.
+
+Asimismo, las instituciones competentes de los Territorios Históricos podrán aprobar los modelos de declaración e ingreso que contendrán, al menos, los mismos datos que los del territorio común, y señalar plazos de ingreso para cada período de liquidación, que no diferirán sustancialmente de los establecidos por la Administración del Estado. Cuando las instituciones competentes de los Territorios Históricos establezcan nuevas formas de cumplimiento de las obligaciones formales de facturación o registro con apoyo en los avances tecnológicos o modifiquen las existentes, también podrán establecer las normas de gestión y procedimiento y las obligaciones formales exigibles en este impuesto adaptadas a las nuevas formas de cumplimiento, garantizando la disponibilidad de los datos precisos para desarrollar los intercambios de información entre las Administraciones común y forales a que se refiere el artículo 4 del presente Concierto Económico y el tratamiento de los mismos.
+
+Dos. Los Impuestos Especiales de Fabricación se exigirán por las respectivas Diputaciones Forales cuando su devengo se produzca en el País Vasco.
+
+Las devoluciones de los Impuestos Especiales de Fabricación serán efectuadas por la Administración en la que hubieran sido ingresadas las cuotas cuya devolución se solicita. No obstante, en los casos en que no sea posible determinar en qué Administración fueron ingresadas las cuotas, la devolución se efectuará por la Administración correspondiente al territorio donde se genere el derecho a la devolución. El control de los establecimientos situados en el País Vasco, así como su autorización, en cualquiera de sus regímenes, será realizado por las respectivas Diputaciones Forales, no obstante lo cual será necesaria la previa comunicación a la Administración del Estado y a la Comisión de Coordinación y Evaluación Normativa.
+
+Tres. El Impuesto Especial sobre Determinados Medios de Transporte se exigirá por las respectivas Diputaciones Forales cuando radique en territorio vasco el domicilio fiscal de la persona física o jurídica que realice el hecho imponible.
+
+No obstante lo dispuesto en el apartado Uno, las Instituciones competentes de los Territorios Históricos podrán incrementar los tipos de gravamen hasta un máximo del 15 por ciento de los tipos establecidos en cada momento por el Estado.
+
+Cuatro. El Impuesto Especial sobre el Carbón se exigirá por las respectivas Diputaciones Forales cuando el devengo del mismo se produzca en el País Vasco.
+
+Se considerará producido el devengo en el momento de la puesta a consumo o autoconsumo.
+
+Se entiende producida la puesta a consumo en el momento de la primera venta o entrega de carbón tras la producción, extracción, importación o adquisición intracomunitaria.
+
+Tendrán asimismo la consideración de primera venta o entrega las ventas o entregas subsiguientes que realicen los empresarios que destinen el carbón a su reventa cuando les haya sido aplicable en la adquisición la exención por destino a reventa.
+
+Tendrá la consideración de autoconsumo la utilización o consumo del carbón realizado por los productores o extractores, importadores, adquirentes intracomunitarios o empresarios a que se refiere el párrafo anterior.
+
+Cinco. La exacción del Impuesto Especial sobre la Electricidad corresponderá a la Diputación Foral competente por razón del territorio en los siguientes casos:
+
+En el caso de suministro de energía eléctrica, cuando esté ubicado en el País Vasco el punto de suministro de la persona o entidad que adquiera la electricidad para su propio consumo.
+
+En el caso del consumo por los productores de energía eléctrica de aquella electricidad generada por ellos mismos, cuando se produzca en el País Vasco dicho consumo.
+
+<!-- HISTORIAL_BOE -->
+
+## 📜 Historial de redacciones anteriores
+
+### Anterior (vigente hasta el 2025-05-01 — en vigor desde 2017-12-30 | redacción BOE-A-2017-15713 | Se modifica por el art. único, en los términos establecidos en el anexo de la Ley 10/2017, de 28 de diciembre. Ref. BOE-A-2017-15713)
+
+# Artículo 33. Normativa aplicable y exacción de los impuestos.
+
+Uno. Los Impuestos Especiales tienen el carácter de tributos concertados que se regirán por las mismas normas sustantivas y formales establecidas en cada momento por el Estado.
+
+No obstante lo anterior, las Instituciones competentes de los Territorios Históricos podrán establecer los tipos de gravamen de estos impuestos dentro de los límites y en las condiciones vigentes en cada momento en territorio común.
+
+Asimismo, las Instituciones competentes de los Territorios Históricos podrán aprobar los modelos de declaración e ingreso, que contendrán al menos los mismos datos que los de territorio común, y señalar plazos de ingreso para cada período de liquidación, que no diferirán sustancialmente de los establecidos por la Administración del Estado.
+
+Dos. Los Impuestos Especiales de Fabricación se exigirán por las respectivas Diputaciones Forales cuando su devengo se produzca en el País Vasco.
+
+Las devoluciones de los Impuestos Especiales de Fabricación serán efectuadas por la Administración en la que hubieran sido ingresadas las cuotas cuya devolución se solicita. No obstante, en los casos en que no sea posible determinar en qué Administración fueron ingresadas las cuotas, la devolución se efectuará por la Administración correspondiente al territorio donde se genere el derecho a la devolución. El control de los establecimientos situados en el País Vasco, así como su autorización, en cualquiera de sus regímenes, será realizado por las respectivas Diputaciones Forales, no obstante lo cual será necesaria la previa comunicación a la Administración del Estado y a la Comisión de Coordinación y Evaluación Normativa.
+
+Tres. El Impuesto Especial sobre Determinados Medios de Transporte se exigirá por las respectivas Diputaciones Forales cuando radique en territorio vasco el domicilio fiscal de la persona física o jurídica que realice el hecho imponible.
+
+No obstante lo dispuesto en el apartado Uno, las Instituciones competentes de los Territorios Históricos podrán incrementar los tipos de gravamen hasta un máximo del 15 por ciento de los tipos establecidos en cada momento por el Estado.
+
+Cuatro. El Impuesto Especial sobre el Carbón se exigirá por las respectivas Diputaciones Forales cuando el devengo del mismo se produzca en el País Vasco.
+
+Se considerará producido el devengo en el momento de la puesta a consumo o autoconsumo.
+
+Se entiende producida la puesta a consumo en el momento de la primera venta o entrega de carbón tras la producción, extracción, importación o adquisición intracomunitaria.
+
+Tendrán asimismo la consideración de primera venta o entrega las ventas o entregas subsiguientes que realicen los empresarios que destinen el carbón a su reventa cuando les haya sido aplicable en la adquisición la exención por destino a reventa.
+
+Tendrá la consideración de autoconsumo la utilización o consumo del carbón realizado por los productores o extractores, importadores, adquirentes intracomunitarios o empresarios a que se refiere el párrafo anterior.
+
+Cinco. La exacción del Impuesto Especial sobre la Electricidad corresponderá a la Diputación Foral competente por razón del territorio en los siguientes casos:
+
+En el caso de suministro de energía eléctrica, cuando esté ubicado en el País Vasco el punto de suministro de la persona o entidad que adquiera la electricidad para su propio consumo.
+
+En el caso del consumo por los productores de energía eléctrica de aquella electricidad generada por ellos mismos, cuando se produzca en el País Vasco dicho consumo.
+
+---
+
+### Anterior (vigente hasta el 2017-12-30 — en vigor desde 2014-04-23 | redacción BOE-A-2014-4284 | Se modifica por el art. único y anexo de la Ley 7/2014, de 21 de abril. Ref. BOE-A-2014-4284.)
+
+# Artículo 33. Normativa aplicable y exacción de los impuestos.
+
+Uno. Los Impuestos Especiales tienen el carácter de tributos concertados que se regirán por las mismas normas sustantivas y formales establecidas en cada momento por el Estado.
+
+No obstante lo anterior, las Instituciones competentes de los Territorios Históricos podrán establecer los tipos de gravamen de estos impuestos dentro de los límites y en las condiciones vigentes en cada momento en territorio común.
+
+Asimismo, las Instituciones competentes de los Territorios Históricos podrán aprobar los modelos de declaración e ingreso, que contendrán al menos los mismos datos que los de territorio común, y señalar plazos de ingreso para cada período de liquidación, que no diferirán sustancialmente de los establecidos por la Administración del Estado.
+
+Dos. Los Impuestos Especiales de Fabricación se exigirán por las respectivas Diputaciones Forales cuando su devengo se produzca en el País Vasco.
+
+Las devoluciones de los Impuestos Especiales de Fabricación serán efectuadas por la Administración en la que hubieran sido ingresadas las cuotas cuya devolución se solicita. No obstante, en los casos en que no sea posible determinar en qué Administración fueron ingresadas las cuotas, la devolución se efectuará por la Administración correspondiente al territorio donde se genere el derecho a la devolución. El control de los establecimientos situados en el País Vasco, así como su autorización, en cualquiera de sus regímenes, será realizado por las respectivas Diputaciones Forales, no obstante lo cual será necesaria la previa comunicación a la Administración del Estado y a la Comisión de Coordinación y Evaluación Normativa.
+
+Tres. El Impuesto Especial sobre Determinados Medios de Transporte se exigirá por las respectivas Diputaciones Forales, cuando los medios de transporte sean objeto de matriculación definitiva en territorio vasco.
+
+No obstante lo dispuesto en el apartado Uno, las Instituciones competentes de los Territorios Históricos podrán incrementar los tipos de gravamen hasta un máximo del 15 por ciento de los tipos establecidos en cada momento por el Estado.
+
+La matriculación se efectuará conforme a los criterios establecidos por la normativa vigente sobre la materia. En particular, las personas físicas efectuarán la matriculación del medio de transporte en la provincia en que se encuentre su residencia habitual.
+
+Cuatro. El Impuesto Especial sobre el Carbón se exigirá por las respectivas Diputaciones Forales cuando el devengo del mismo se produzca en el País Vasco.
+
+Se considerará producido el devengo en el momento de la puesta a consumo o autoconsumo.
+
+Se entiende producida la puesta a consumo en el momento de la primera venta o entrega de carbón tras la producción, extracción, importación o adquisición intracomunitaria.
+
+Tendrán asimismo la consideración de primera venta o entrega las ventas o entregas subsiguientes que realicen los empresarios que destinen el carbón a su reventa cuando les haya sido aplicable en la adquisición la exención por destino a reventa.
+
+Tendrá la consideración de autoconsumo la utilización o consumo del carbón realizado por los productores o extractores, importadores, adquirentes intracomunitarios o empresarios a que se refiere el párrafo anterior.
+
+---
+
+### Anterior (vigente hasta el 2014-04-23 — en vigor desde 2007-10-27 | redacción BOE-A-2007-18576 | Se modifica por el anexo de la Ley 28/2007, de 25 de octubre. Ref. BOE-A-2007-18576)
+
+# Artículo 33. Normativa aplicable y exacción de los impuestos.
+
+Uno. Los Impuestos Especiales tienen el carácter de tributos concertados que se regirán por las mismas normas sustantivas y formales establecidas en cada momento por el Estado. No obstante, las Instituciones competentes de los Territorios Históricos podrán aprobar los modelos de declaración e ingreso, que contendrán al menos los mismos datos que los del territorio común, y señalar plazos de ingreso para cada período de liquidación, que no diferirán sustancialmente de los establecidos por la Administración del Estado.
+
+Dos. Los Impuestos Especiales de Fabricación se exigirán por las respectivas Diputaciones Forales cuando el devengo de los mismos se produzca en el País Vasco.
+
+Las devoluciones de los Impuestos Especiales de Fabricación serán efectuadas por la Administración en la que hubieran sido ingresadas las cuotas cuya devolución se solicita. No obstante, en los casos en que no sea posible determinar en qué Administración fueron ingresadas las cuotas, la devolución se efectuará por la Administración correspondiente al territorio donde se genere el derecho a la devolución. El control de los establecimientos situados en el País Vasco, así como su autorización, en cualquiera de sus regímenes, será realizado por las respectivas Diputaciones Forales, no obstante lo cual será necesaria la previa comunicación a la Administración del Estado y a la Comisión de Coordinación y Evaluación Normativa.
+
+Tres. El Impuesto Especial sobre Determinados Medios de Transporte se exigirá por las respectivas Diputaciones Forales, cuando los medios de transporte sean objeto de matriculación definitiva en territorio vasco.
+
+No obstante lo dispuesto en el apartado Uno, las Instituciones competentes de los Territorios Históricos podrán incrementar los tipos de gravamen hasta un máximo del 15 por ciento de los tipos establecidos en cada momento por el Estado.
+
+La matriculación se efectuará conforme a los criterios establecidos por la normativa vigente sobre la materia. En particular, las personas físicas efectuarán la matriculación del medio de transporte en la provincia en que se encuentre su residencia habitual.
+
+Cuatro. El Impuesto Especial sobre el Carbón se exigirá por las respectivas Diputaciones Forales cuando el devengo del mismo se produzca en el País Vasco.
+
+Se considerará producido el devengo en el momento de la puesta a consumo o autoconsumo.
+
+Se entiende producida la puesta a consumo en el momento de la primera venta o entrega de carbón tras la producción, extracción, importación o adquisición intracomunitaria.
+
+Tendrán asimismo, la consideración de primera venta o entrega las ventas o entregas subsiguientes que realicen los empresarios que destinen el carbón a su reventa cuando les haya sido aplicable en la adquisición la exención por destino a reventa.
+
+Tendrá la consideración de autoconsumo la utilización o consumo del carbón realizado por los productores o extractores, importadores, adquirentes intracomunitarios o empresarios a que se refiere el párrafo anterior.
+
+---
+
+### Anterior (vigente hasta el 2007-10-27 — en vigor desde 2002-05-25 | redacción BOE-A-2002-9969)
+
+# Artículo 33. Normativa aplicable y exacción de los impuestos.
+
+Uno. Los Impuestos Especiales tienen el carácter de tributos concertados que se regirán por las mismas normas sustantivas y formales establecidas en cada momento por el Estado. No obstante, las instituciones competentes de los Territorios Históricos podrán aprobar los modelos de declaración e ingreso que contendrán, al menos, los mismos datos que los del territorio común, y señalar plazos de ingreso para cada período de liquidación, que no diferirán sustancialmente de los establecidos por la Administración del Estado.
+
+Dos. Los Impuestos Especiales de Fabricación se exigirán por las respectivas Diputaciones Forales cuando el devengo de los mismos se produzca en el País Vasco.
+
+Las devoluciones de los Impuestos Especiales de Fabricación serán efectuadas por la Administración en la que hubieran sido ingresadas las cuotas cuya devolución se solicita. No obstante, en los casos en que no sea posible determinar en qué Administración fueron ingresadas las cuotas, la devolución se efectuará por la Administración correspondiente al territorio donde se genere el derecho a la devolución. El control de los establecimientos situados en el País Vasco así como su autorización, en cualquiera de sus regímenes, será realizado por las respectivas Diputaciones Forales, no obstante lo cual será necesaria la previa comunicación a la Administración del Estado y a la Comisión de Coordinación y Evaluación Normativa.
+
+Tres. El Impuesto Especial sobre Determinados Medios de Transporte se exigirá por las respectivas Diputaciones Forales, cuando los medios de transporte sean objeto de matriculación definitiva en territorio vasco.
+
+No obstante lo dispuesto en el apartado uno, las instituciones competentes de los Territorios Históricos podrán incrementar los tipos de gravamen hasta un máximo del 10 por 100 de los tipos establecidos en cada momento por el Estado.
+
+La matriculación se efectuará conforme a los criterios establecidos por la normativa vigente sobre la materia. En particular, las personas físicas efectuarán la matriculación del medio de transporte en la provincia en que se encuentre su residencia habitual.
+
+<!-- ART:art-33-bis -->
+# Artículo 33 bis. Impuesto especial sobre los envases de plástico no reutilizables.
+
+Uno. El impuesto especial sobre los envases de plástico no reutilizables es un tributo concertado que se regirá por las mismas normas sustantivas y formales establecidas en cada momento por el Estado.
+
+No obstante, las instituciones competentes de los Territorios Históricos podrán aprobar los modelos de declaración e ingreso que contendrán, al menos, los mismos datos que los del territorio común, y señalar plazos de ingreso para cada período de liquidación, que no diferirán sustancialmente de los establecidos por la Administración del Estado. Cuando las instituciones competentes de los Territorios Históricos establezcan nuevas formas de cumplimiento de las obligaciones formales de facturación o registro con apoyo en los avances tecnológicos o modifiquen las existentes, también podrán establecer las normas de gestión y procedimiento y las obligaciones formales exigibles en este impuesto adaptadas a las nuevas formas de cumplimiento, garantizando la disponibilidad de los datos precisos para desarrollar los intercambios de información entre las Administraciones común y forales a que se refiere el artículo 4 del presente Concierto Económico y el tratamiento de los mismos.
+
+Dos. La exacción del impuesto corresponderá a la Administración del Estado o a la Diputación Foral competente por razón del territorio con arreglo a las siguientes reglas:
+
+Primera. En los supuestos de fabricación de productos que forman parte del ámbito objetivo del impuesto, la exacción corresponderá a la Administración del territorio donde radiquen los establecimientos en los que se desarrolle la actividad.
+
+Segunda. En los supuestos de adquisición intracomunitaria de productos que forman parte del ámbito objetivo del impuesto, la exacción corresponderá a la Administración del territorio en el que se encuentre el domicilio fiscal del contribuyente. Si las adquisiciones intracomunitarias se realizan por un contribuyente no establecido, la exacción corresponderá a la Administración del territorio donde radique el domicilio fiscal de su representante.
+
+Tercera. En los supuestos de introducción irregular de los productos objeto del impuesto, la exacción corresponderá a la Administración del territorio en el que se encuentren los mismos en el momento en que se constate la introducción irregular.
+
+Tres. Las devoluciones que procedan serán efectuadas por la Administración en la que hubieran sido ingresadas las cuotas cuya devolución se solicita. No obstante, en los casos en que no sea posible determinar en qué Administración fueron ingresadas las cuotas, la devolución se efectuará por la Administración correspondiente al territorio donde se genere el derecho a la devolución.
+
+Cuatro. La inscripción y el censo de los obligados tributarios del impuesto serán realizadas por la Administración del Estado o por la Diputación Foral competente por razón del territorio con arreglo a lo establecido en el apartado Dos de este artículo.
+
+Cinco. La comprobación e investigación del impuesto se realizará por los órganos de la Administración competente para la exacción del impuesto, sin perjuicio de la colaboración entre Administraciones tributarias.
+
+<!-- HISTORIAL_BOE -->
+
+## 📜 Historial de redacciones anteriores
+
+### Anterior (vigente hasta el 2025-05-01 — en vigor desde 2023-04-05 | redacción BOE-A-2023-8455 | Se añade por el art. único de la Ley 9/2023, de 3 de abril, en los téminos establecidos en su anexo.Uno Ref. BOE-A-2023-8455)
+
+# Artículo 33 bis. Impuesto especial sobre los envases de plástico no reutilizables.
+
+Uno. El impuesto especial sobre los envases de plástico no reutilizables es un tributo concertado que se regirá por las mismas normas sustantivas y formales establecidas en cada momento por el Estado.
+
+No obstante, las instituciones competentes de los Territorios Históricos podrán aprobar los modelos de declaración e ingreso que contendrán, al menos, los mismos datos que los del territorio común y señalar plazos de ingreso para cada período de liquidación, que no diferirán sustancialmente de los establecidos por la Administración del Estado.
+
+Dos. La exacción del impuesto corresponderá a la Administración del Estado o a la Diputación Foral competente por razón del territorio con arreglo a las siguientes reglas:
+
+Primera. En los supuestos de fabricación de productos que forman parte del ámbito objetivo del impuesto, la exacción corresponderá a la Administración del territorio donde radiquen los establecimientos en los que se desarrolle la actividad.
+
+Segunda. En los supuestos de adquisición intracomunitaria de productos que forman parte del ámbito objetivo del impuesto, la exacción corresponderá a la Administración del territorio en el que se encuentre el domicilio fiscal del contribuyente. Si las adquisiciones intracomunitarias se realizan por un contribuyente no establecido, la exacción corresponderá a la Administración del territorio donde radique el domicilio fiscal de su representante.
+
+Tercera. En los supuestos de introducción irregular de los productos objeto del impuesto, la exacción corresponderá a la Administración del territorio en el que se encuentren los mismos en el momento en que se constate la introducción irregular.
+
+Tres. Las devoluciones que procedan serán efectuadas por la Administración en la que hubieran sido ingresadas las cuotas cuya devolución se solicita. No obstante, en los casos en que no sea posible determinar en qué Administración fueron ingresadas las cuotas, la devolución se efectuará por la Administración correspondiente al territorio donde se genere el derecho a la devolución.
+
+Cuatro. La inscripción y el censo de los obligados tributarios del impuesto serán realizadas por la Administración del Estado o por la Diputación Foral competente por razón del territorio con arreglo a lo establecido en el apartado Dos de este artículo.
+
+Cinco. La comprobación e investigación del impuesto se realizará por los órganos de la Administración competente para la exacción del impuesto, sin perjuicio de la colaboración entre Administraciones tributarias.
+
+<!-- ART:art-34 -->
+# Artículo 34. Normativa aplicable y exacción del impuesto.
+
+Uno. El Impuesto sobre los Gases Fluorados de Efecto Invernadero es un tributo concertado que se regirá por las mismas normas sustantivas y formales que las establecidas en cada momento por el Estado.
+
+No obstante, las instituciones competentes de los Territorios Históricos podrán aprobar los modelos de declaración e ingreso que contendrán, al menos, los mismos datos que los del territorio común, y señalar plazos de ingreso para cada período de liquidación, que no diferirán sustancialmente de los establecidos por la Administración del Estado. Cuando las instituciones competentes de los Territorios Históricos establezcan nuevas formas de cumplimiento de las obligaciones formales de facturación o registro con apoyo en los avances tecnológicos o modifiquen las existentes, también podrán establecer las normas de gestión y procedimiento y las obligaciones formales exigibles en este impuesto adaptadas a las nuevas formas de cumplimiento, garantizando la disponibilidad de los datos precisos para desarrollar los intercambios de información entre las Administraciones común y forales a que se refiere el artículo 4 del presente Concierto Económico y el tratamiento de los mismos.
+
+Dos. La exacción del impuesto corresponderá a la Administración del Estado o a la Diputación Foral competente por razón del territorio con arreglo a las siguientes normas:
+
+Primera. En los supuestos de fabricación de gases que forman parte del ámbito objetivo del impuesto, la exacción corresponderá a la Administración del territorio donde radiquen los establecimientos en los que se desarrolle la actividad.
+
+Segunda. En los supuestos de ventas o entregas, así como consumo de gases realizados por contribuyentes autorizados como almacenistas de acuerdo con la normativa reguladora del impuesto, la exacción corresponderá a la Administración del territorio donde radiquen los establecimientos en los que desarrolle su actividad.
+
+Tercera. En los supuestos de adquisición intracomunitaria de gases que forman parte del ámbito objetivo del impuesto, la exacción corresponderá a la Administración del territorio en el que se encuentre el domicilio fiscal del contribuyente, salvo que se trate de contribuyentes autorizados como almacenistas, en cuyo caso se aplicará la regla segunda anterior. Si las adquisiciones intracomunitarias se realizan por un contribuyente no establecido la exacción corresponderá a la Administración del territorio donde radique el domicilio fiscal de su representante.
+
+Cuarta. En los supuestos de tenencia irregular de los gases objeto del impuesto, la exacción corresponderá a la Administración del territorio en el que se encuentren los mismos en el momento en que se constate la tenencia irregular.
+
+Tres. Las devoluciones que procedan serán efectuadas por la Administración en la que hubieran sido ingresadas las cuotas cuya devolución se solicita. No obstante, en los casos en que no sea posible determinar en qué Administración fueron ingresadas las cuotas, la devolución se efectuará por la Administración correspondiente al territorio donde se genere el derecho a la devolución.
+
+Cuatro. La inscripción y el censo de los obligados tributarios del impuesto serán realizadas por la Administración del Estado o por la Diputación Foral competente por razón del territorio con arreglo a lo establecido en el apartado Dos de este artículo.
+
+Cinco. La comprobación e investigación del impuesto se realizará por los órganos de la Administración competente para la exacción del impuesto, sin perjuicio de la colaboración entre Administraciones tributarias.
+
+<!-- HISTORIAL_BOE -->
+
+## 📜 Historial de redacciones anteriores
+
+### Anterior (vigente hasta el 2025-05-01 — en vigor desde 2023-04-05 | redacción BOE-A-2023-8455 | Se modifica por el art. único de la Ley 9/2023, de 3 de abril, en los téminos establecidos en su anexo.Dos. Ref. BOE-A-2023-8455)
+
+# Artículo 34. Normativa aplicable y exacción del impuesto.
+
+Uno. El Impuesto sobre los Gases Fluorados de Efecto Invernadero es un tributo concertado que se regirá por las mismas normas sustantivas y formales que las establecidas en cada momento por el Estado.
+
+No obstante, las Instituciones competentes de los Territorios Históricos podrán aprobar los modelos de declaración e ingreso, que contendrán al menos los mismos datos que los de territorio común, y señalar plazos de ingreso para cada período de liquidación, que no diferirán sustancialmente de los establecidos por la Administración del Estado.
+
+Dos. La exacción del impuesto corresponderá a la Administración del Estado o a la Diputación Foral competente por razón del territorio con arreglo a las siguientes normas:
+
+Primera. En los supuestos de fabricación de gases que forman parte del ámbito objetivo del impuesto, la exacción corresponderá a la Administración del territorio donde radiquen los establecimientos en los que se desarrolle la actividad.
+
+Segunda. En los supuestos de ventas o entregas, así como consumo de gases realizados por contribuyentes autorizados como almacenistas de acuerdo con la normativa reguladora del impuesto, la exacción corresponderá a la Administración del territorio donde radiquen los establecimientos en los que desarrolle su actividad.
+
+Tercera. En los supuestos de adquisición intracomunitaria de gases que forman parte del ámbito objetivo del impuesto, la exacción corresponderá a la Administración del territorio en el que se encuentre el domicilio fiscal del contribuyente, salvo que se trate de contribuyentes autorizados como almacenistas, en cuyo caso se aplicará la regla segunda anterior. Si las adquisiciones intracomunitarias se realizan por un contribuyente no establecido la exacción corresponderá a la Administración del territorio donde radique el domicilio fiscal de su representante.
+
+Cuarta. En los supuestos de tenencia irregular de los gases objeto del impuesto, la exacción corresponderá a la Administración del territorio en el que se encuentren los mismos en el momento en que se constate la tenencia irregular.
+
+Tres. Las devoluciones que procedan serán efectuadas por la Administración en la que hubieran sido ingresadas las cuotas cuya devolución se solicita. No obstante, en los casos en que no sea posible determinar en qué Administración fueron ingresadas las cuotas, la devolución se efectuará por la Administración correspondiente al territorio donde se genere el derecho a la devolución.
+
+Cuatro. La inscripción y el censo de los obligados tributarios del impuesto serán realizadas por la Administración del Estado o por la Diputación Foral competente por razón del territorio con arreglo a lo establecido en el apartado Dos de este artículo.
+
+Cinco. La comprobación e investigación del impuesto se realizará por los órganos de la Administración competente para la exacción del impuesto, sin perjuicio de la colaboración entre Administraciones tributarias.
+
+---
+
+### Anterior (vigente hasta el 2023-04-05 — en vigor desde 2014-04-23 | redacción BOE-A-2014-4284 | Se modifica por el art. único y anexo de la Ley 7/2014, de 21 de abril. Ref. BOE-A-2014-4284.)
+
+# Artículo 34. Normativa aplicable y exacción del impuesto.
+
+Uno. El Impuesto sobre los Gases Fluorados de Efecto Invernadero es un tributo concertado que se regirá por las mismas normas sustantivas y formales que las establecidas en cada momento por el Estado.
+
+No obstante, las Instituciones competentes de los Territorios Históricos podrán aprobar los modelos de declaración e ingreso, que contendrán al menos los mismos datos que los de territorio común, y señalar plazos de ingreso para cada período de liquidación, que no diferirán sustancialmente de los establecidos por la Administración del Estado.
+
+Dos. La exacción del Impuesto corresponderá a la Administración del Estado o a la Diputación competente por razón del territorio cuando los consumidores finales a los que se refiere la normativa estatal utilicen los productos objeto del Impuesto en instalaciones, equipos o aparatos radicados en territorio común o vasco.
+
+Cuando los gases fluorados de efecto invernadero sean objeto de autoconsumo, la exacción del Impuesto corresponderá a la Administración del Estado o a la Diputación competente por razón del territorio donde este se produzca.
+
+En el resto de supuestos no contemplados en los párrafos anteriores, la exacción corresponderá a la Administración donde radique el establecimiento del contribuyente en el que se produzca el hecho imponible.
+
+Tres. La devolución que proceda será efectuada por la Administración en la que hubiera sido ingresada la cuota cuya devolución se solicita con el límite de dicho importe.
+
+---
+
+### Anterior (vigente hasta el 2014-04-23 — en vigor desde 2007-10-27 | redacción BOE-A-2007-18576 | Se modifica por el anexo de la Ley 28/2007, de 25 de octubre. Ref. BOE-A-2007-18576)
+
+# Artículo 34. Normativa aplicable y exacción del Impuesto.
+
+Uno. El Impuesto sobre las Ventas Minoristas de Determinados Hidrocarburos es un tributo concertado que se regirá por las mismas normas sustantivas y formales que las establecidas en cada momento por el Estado.
+
+No obstante lo anterior, las Instituciones competentes de los Territorios Históricos podrán establecer los tipos de gravamen del Impuesto dentro de los límites y en las condiciones vigentes en cada momento en territorio común.
+
+Asimismo, las Instituciones competentes de los Territorios Históricos podrán aprobar los modelos de declaración e ingreso, que contendrán al menos los mismos datos que los de territorio común, y señalar plazos de ingreso para cada período de liquidación, que no diferirán sustancialmente de los establecidos por la Administración del Estado.
+
+Dos. Corresponderá a las respectivas Diputaciones Forales la exacción del Impuesto sobre las Ventas Minoristas de Determinados Hidrocarburos en los siguientes casos:
+
+a) Ventas o entregas de los productos comprendidos en el ámbito objetivo del impuesto efectuadas en los establecimientos de venta al público al por menor situados en territorio vasco, con excepción de los suministros que se efectúen a consumidores finales que dispongan de las instalaciones necesarias para recibirlos y consumirlos fuera de dicho territorio. Correlativamente, corresponderá a las Diputaciones Forales la exacción del impuesto por los suministros que se efectúen desde territorio común a consumidores finales que dispongan de las instalaciones necesarias para recibirlos y consumirlos en el País Vasco.
+
+b) Importaciones y adquisiciones intracomunitarias de los productos comprendidos en el ámbito objetivo del impuesto, cuando se destinen directamente al consumo del importador o del adquirente en un establecimiento de consumo propio situado en el País Vasco.
+
+---
+
+### Anterior (vigente hasta el 2007-10-27 — en vigor desde 2002-05-25 | redacción BOE-A-2002-9969)
+
+# Artículo 34. Normativa aplicable y exacción del Impuesto.
+
+Uno. El Impuesto sobre las Ventas Minoristas de Determinados Hidrocarburos es un tributo concertado que se regirá por las mismas normas sustantivas y formales que las establecidas en cada momento por el Estado.
+
+No obstante lo anterior, las instituciones competentes de los Territorios Históricos podrán establecer los tipos de gravamen del Impuesto dentro de los límites vigentes en cada momento en territorio común.
+
+Asimismo, las instituciones competentes de los Territorios Históricos podrán aprobar los modelos de declaración e ingreso que contendrán, al menos, los mismos datos que los de territorio común, y señalar plazos de ingreso para cada período de liquidación, que no diferirán sustancialmente de los establecidos por la Administración del Estado.
+
+Dos. Corresponderá a las respectivas Diputaciones Forales la exacción del Impuesto sobre las Ventas Minoristas de Determinados Hidrocarburos en los siguientes casos:
+
+a) Ventas o entregas de los productos comprendidos en el ámbito objetivo del Impuesto efectuadas en los establecimientos de venta al público al por menor situados en territorio vasco, con excepción de los suministros que se efectúen a consumidores finales que dispongan de las instalaciones necesarias para recibirlos y consumirlos fuera de dicho territorio. Correlativamente, corresponderá a las Diputaciones Forales la exacción del Impuesto por los suministros que se efectúen desde territorio común a consumidores finales que dispongan de las instalaciones necesarias para recibirlos y consumirlos en el País Vasco.
+
+b) Importaciones y adquisiciones intracomunitarias de los productos comprendidos en el ámbito objetivo del Impuesto, cuando se destinen directamente al consumo del importador o del adquirente en un establecimiento de consumo propio situado en el País Vasco.
+
+<!-- ART:art-34-bis -->
+# Artículo 34 bis. Normativa aplicable, exacción e inspección del Impuesto.
+
+Uno. El Impuesto sobre las Transacciones Financieras es un tributo concertado que se regirá por las mismas normas sustantivas y formales establecidas en cada momento por el Estado.
+
+No obstante, las instituciones competentes de los Territorios Históricos podrán aprobar los modelos de declaración e ingreso que contendrán, al menos, los mismos datos que los del territorio común, y señalar plazos de ingreso para cada período de liquidación, que no diferirán sustancialmente de los establecidos por la Administración del Estado.
+
+Dos. Los sujetos pasivos tributarán, cualquiera que sea el lugar en que tengan su domicilio fiscal, a las Diputaciones Forales, a la Administración del Estado o a ambas Administraciones en proporción al volumen de operaciones realizado en cada territorio durante el período de liquidación.
+
+La proporción del volumen de operaciones realizada en cada territorio se determinará en función del porcentaje que representa la base imponible del Impuesto correspondiente a operaciones relativas a acciones de sociedades con domicilio social en territorio común o foral respecto a la base imponible total de cada sujeto pasivo. Esta proporción se expresará en porcentaje redondeado en dos decimales.
+
+Tres. La inspección del Impuesto se llevará a cabo por los órganos de la Diputación Foral competente por razón del territorio cuando el sujeto pasivo tenga su domicilio fiscal en el País Vasco, sin perjuicio de la colaboración del resto de Administraciones tributarias concernidas, y surtirá efectos frente a todas las Administraciones competentes, incluyendo la proporción de tributación que corresponda a las mismas.
+
+Si como consecuencia de dichas actuaciones resultase una deuda a ingresar o una cantidad a devolver que corresponda a ambas Administraciones, el cobro o el pago correspondiente se efectuará por la Administración actuante, sin perjuicio de las compensaciones que entre aquéllas procedan.
+
+Los órganos de la inspección competente comunicarán los resultados de sus actuaciones al resto de las Administraciones afectadas.
+
+Las proporciones fijadas en las comprobaciones por la Administración competente surtirán efectos frente al sujeto pasivo en relación con las obligaciones liquidadas, sin perjuicio de las que con posterioridad a dichas comprobaciones se acuerden con carácter definitivo entre las Administraciones competentes.
+
+<!-- ART:art-34-ter -->
+# Artículo 34 ter. Normativa aplicable, exacción e inspección del Impuesto.
+
+Uno. El Impuesto sobre Determinados Servicios Digitales es un tributo concertado que se regirá por las mismas normas sustantivas y formales establecidas en cada momento por el Estado.
+
+No obstante, las instituciones competentes de los Territorios Históricos podrán aprobar los modelos de declaración e ingreso que contendrán, al menos, los mismos datos que los del territorio común, y señalar plazos de ingreso para cada período de liquidación, que no diferirán sustancialmente de los establecidos por la Administración del Estado. Cuando las instituciones competentes de los Territorios Históricos establezcan nuevas formas de cumplimiento de las obligaciones formales de facturación o registro con apoyo en los avances tecnológicos o modifiquen las existentes, también podrán establecer las normas de gestión y procedimiento y las obligaciones formales exigibles en este impuesto adaptadas a las nuevas formas de cumplimiento, garantizando la disponibilidad de los datos precisos para desarrollar los intercambios de información entre las Administraciones común y forales a que se refiere el artículo 4 del presente Concierto Económico y el tratamiento de los mismos.
+
+Dos. Los contribuyentes tributarán, cualquiera que sea el lugar en que tengan su domicilio fiscal, a las Diputaciones Forales, a la Administración del Estado o a ambas Administraciones en proporción al volumen de prestaciones de servicios digitales realizado en cada territorio.
+
+Esta proporción, que se expresará en porcentaje redondeado en dos decimales, se determinará en función del porcentaje que representen los ingresos obtenidos por las prestaciones de servicios sujetas realizadas en el territorio de cada Administración respecto a los ingresos totales obtenidos en territorio español. A estos efectos, del importe de los ingresos se excluirá el Impuesto sobre el Valor Añadido u otros impuestos equivalentes.
+
+Tres. Las prestaciones de servicios digitales se entenderán realizadas en territorio común o foral, según el lugar en el que estén situados los usuarios, determinado de acuerdo con las reglas de localización contenidas en la normativa reguladora del Impuesto.
+
+Cuatro. Los contribuyentes presentarán las auto-liquidaciones del Impuesto ante las Administraciones competentes para su exacción, en las que constarán, en todo caso, las proporciones aplicables y cuotas que correspondan a cada una de las Administraciones.
+
+Las devoluciones que procedan serán efectuadas por las respectivas Administraciones en la cuantía que a cada una le corresponda.
+
+Cinco. La inspección del Impuesto se realizará por los órganos de la Diputación Foral competente por razón del territorio cuando el contribuyente tenga su domicilio fiscal en el País Vasco, sin perjuicio de la colaboración del resto de Administraciones tributarias concernidas, y surtirá efectos frente a todas las Administraciones competentes, incluyendo la proporción de tributación que corresponda a las mismas.
+
+Si como consecuencia de dichas actuaciones resultase una deuda a ingresar o una cantidad a devolver que corresponda a ambas Administraciones, el cobro o el pago correspondiente se efectuará por la Administración actuante, sin perjuicio de las compensaciones que entre aquéllas procedan.
+
+Los órganos de la inspección competente comunicarán los resultados de sus actuaciones al resto de las Administraciones afectadas. Las proporciones fijadas en las comprobaciones por la Administración competente surtirán efectos frente al contribuyente en relación con las obligaciones liquidadas, sin perjuicio de las que con posterioridad a dichas comprobaciones se acuerden con carácter definitivo entre las Administraciones competentes.
+
+<!-- HISTORIAL_BOE -->
+
+## 📜 Historial de redacciones anteriores
+
+### Anterior (vigente hasta el 2025-05-01 — en vigor desde 2022-02-10 | redacción BOE-A-2022-2051 | Se añade por el art. único de la Ley 1/2022, de 8 de febrero, en los términos establecidos en el anexo. Ref. BOE-A-2022-2051)
+
+# Artículo 34 ter. Normativa aplicable, exacción e inspección del Impuesto.
+
+Uno. El Impuesto sobre Determinados Servicios Digitales es un tributo concertado que se regirá por las mismas normas sustantivas y formales establecidas en cada momento por el Estado.
+
+No obstante, las instituciones competentes de los Territorios Históricos podrán aprobar los modelos de declaración e ingreso que contendrán, al menos, los mismos datos que los del territorio común, y señalar plazos de ingreso para cada período de liquidación, que no diferirán sustancialmente de los establecidos por la Administración del Estado.
+
+Dos. Los contribuyentes tributarán, cualquiera que sea el lugar en que tengan su domicilio fiscal, a las Diputaciones Forales, a la Administración del Estado o a ambas Administraciones en proporción al volumen de prestaciones de servicios digitales realizado en cada territorio.
+
+Esta proporción, que se expresará en porcentaje redondeado en dos decimales, se determinará en función del porcentaje que representen los ingresos obtenidos por las prestaciones de servicios sujetas realizadas en el territorio de cada Administración respecto a los ingresos totales obtenidos en territorio español. A estos efectos, del importe de los ingresos se excluirá el Impuesto sobre el Valor Añadido u otros impuestos equivalentes.
+
+Tres. Las prestaciones de servicios digitales se entenderán realizadas en territorio común o foral, según el lugar en el que estén situados los usuarios, determinado de acuerdo con las reglas de localización contenidas en la normativa reguladora del Impuesto.
+
+Cuatro. Los contribuyentes presentarán las auto-liquidaciones del Impuesto ante las Administraciones competentes para su exacción, en las que constarán, en todo caso, las proporciones aplicables y cuotas que correspondan a cada una de las Administraciones.
+
+Las devoluciones que procedan serán efectuadas por las respectivas Administraciones en la cuantía que a cada una le corresponda.
+
+Cinco. La inspección del Impuesto se realizará por los órganos de la Diputación Foral competente por razón del territorio cuando el contribuyente tenga su domicilio fiscal en el País Vasco, sin perjuicio de la colaboración del resto de Administraciones tributarias concernidas, y surtirá efectos frente a todas las Administraciones competentes, incluyendo la proporción de tributación que corresponda a las mismas.
+
+Si como consecuencia de dichas actuaciones resultase una deuda a ingresar o una cantidad a devolver que corresponda a ambas Administraciones, el cobro o el pago correspondiente se efectuará por la Administración actuante, sin perjuicio de las compensaciones que entre aquéllas procedan.
+
+Los órganos de la inspección competente comunicarán los resultados de sus actuaciones al resto de las Administraciones afectadas. Las proporciones fijadas en las comprobaciones por la Administración competente surtirán efectos frente al contribuyente en relación con las obligaciones liquidadas, sin perjuicio de las que con posterioridad a dichas comprobaciones se acuerden con carácter definitivo entre las Administraciones competentes.
+
+<!-- ART:art-34-quater -->
+# Artículo 34 quater. Normativa aplicable y exacción del impuesto.
+
+Uno. El impuesto sobre el depósito de residuos en vertederos, la incineración y la coincineración de residuos es un tributo concertado que se regirá por las mismas normas sustantivas y formales que las establecidas en cada momento por el Estado.
+
+No obstante, las instituciones competentes de los Territorios Históricos podrán incrementar los tipos de gravamen de este impuesto dentro de los límites y en las condiciones vigentes en cada momento en territorio común.
+
+Asimismo, las instituciones competentes de los Territorios Históricos podrán aprobar los modelos de declaración e ingreso que contendrán, al menos, los mismos datos que los del territorio común, y señalar plazos de ingreso para cada período de liquidación, que no diferirán sustancialmente de los establecidos por la Administración del Estado. Cuando las instituciones competentes de los Territorios Históricos establezcan nuevas formas de cumplimiento de las obligaciones formales de facturación o registro con apoyo en los avances tecnológicos o modifiquen las existentes, también podrán establecer las normas de gestión y procedimiento y las obligaciones formales exigibles en este impuesto adaptadas a las nuevas formas de cumplimiento, garantizando la disponibilidad de los datos precisos para desarrollar los intercambios de información entre las Administraciones común y forales a que se refiere el artículo 4 del presente Concierto Económico y el tratamiento de los mismos.
+
+Dos. La exacción del impuesto corresponderá a las respectivas Diputaciones Forales cuando se ubique en su territorio el vertedero o la instalación de incineración o coincineración en la que se entreguen los residuos objeto de este impuesto.
+
+Tres. La inscripción y el censo de los obligados tributarios sometidos a este impuesto corresponderá a las Diputaciones Forales competentes por razón del territorio cuando los vertederos, instalaciones de incineración o coincineración en los que se entreguen los residuos objeto de este impuesto se localicen en el País Vasco.»
+
+<!-- HISTORIAL_BOE -->
+
+## 📜 Historial de redacciones anteriores
+
+### Anterior (vigente hasta el 2025-05-01 — en vigor desde 2023-04-05 | redacción BOE-A-2023-8455 | Se añade por el art. único de la Ley 9/2023, de 3 de abril, en los téminos establecidos en su anexo.Tres. Ref. BOE-A-2023-8455)
+
+# Artículo 34 quater. Normativa aplicable y exacción del impuesto.
+
+Uno. El impuesto sobre el depósito de residuos en vertederos, la incineración y la coincineración de residuos es un tributo concertado que se regirá por las mismas normas sustantivas y formales que las establecidas en cada momento por el Estado.
+
+No obstante, las instituciones competentes de los Territorios Históricos podrán incrementar los tipos de gravamen de este impuesto dentro de los límites y en las condiciones vigentes en cada momento en territorio común.
+
+Asimismo, las Instituciones competentes de los Territorios Históricos podrán aprobar los modelos de autoliquidación e ingreso que contendrán, al menos, los mismos datos que los de territorio común, y señalar plazos de ingreso para cada período de liquidación, que no diferirán sustancialmente de los establecidos por la Administración del Estado.
+
+Dos. La exacción del impuesto corresponderá a las respectivas Diputaciones Forales cuando se ubique en su territorio el vertedero o la instalación de incineración o coincineración en la que se entreguen los residuos objeto de este impuesto.
+
+Tres. La inscripción y el censo de los obligados tributarios sometidos a este impuesto corresponderá a las Diputaciones Forales competentes por razón del territorio cuando los vertederos, instalaciones de incineración o coincineración en los que se entreguen los residuos objeto de este impuesto se localicen en el País Vasco.»
+
+<!-- ART:art-35 -->
+# Artículo 35. Normativa aplicable.
+
+Los demás impuestos indirectos se regirán por los mismos principios básicos, normas sustantivas, hechos imponibles, exenciones, devengos, bases, tipos, tarifas y deducciones que los establecidos en cada momento por el Estado.
+
+<!-- ART:art-36 -->
+# Artículo 36. Impuesto sobre Actividades de Juego.
+
+Uno. El Impuesto sobre Actividades de Juego es un tributo concertado que se regirá por las mismas normas sustantivas y formales que las establecidas en cada momento por el Estado.
+
+En todo caso, los sujetos pasivos del impuesto incorporarán en los modelos a presentar ante cada una de las Administraciones implicadas la totalidad de la información correspondiente a las actividades gravadas por este impuesto.
+
+No obstante lo anterior, respecto de las actividades que sean ejercidas por operadores, organizadores o por quienes desarrollen la actividad gravada por este impuesto con residencia fiscal en el País Vasco, las instituciones competentes de los Territorios Históricos podrán elevar los tipos del impuesto hasta un máximo del 20 por ciento de los tipos establecidos en cada momento por el Estado. Este incremento se aplicará, exclusivamente, sobre la parte proporcional de la base imponible correspondiente a la participación en el juego de los residentes fiscales en territorio vasco.
+
+Asimismo, las instituciones competentes de los Territorios Históricos podrán aprobar los modelos de declaración e ingreso que contendrán, al menos, los mismos datos que los del territorio común, y señalar plazos de ingreso para cada período de liquidación, que no diferirán sustancialmente de los establecidos por la Administración del Estado. Cuando las instituciones competentes de los Territorios Históricos establezcan nuevas formas de cumplimiento de las obligaciones formales de facturación o registro con apoyo en los avances tecnológicos o modifiquen las existentes, también podrán establecer las normas de gestión y procedimiento y las obligaciones formales exigibles en este impuesto adaptadas a las nuevas formas de cumplimiento, garantizando la disponibilidad de los datos precisos para desarrollar los intercambios de información entre las Administraciones común y forales a que se refiere el artículo 4 del presente Concierto Económico y el tratamiento de los mismos.
+
+Dos. Los sujetos pasivos tributarán, cualquiera que sea el lugar en que tengan su domicilio fiscal, a las Diputaciones Forales, a la Administración del Estado o a ambas Administraciones en proporción al volumen de operaciones realizado en cada territorio durante el ejercicio.
+
+La proporción del volumen de operaciones realizada en cada territorio durante el ejercicio se determinará en función del peso relativo de las cantidades jugadas a cada modalidad de juego correspondientes a jugadores residentes en el País Vasco y en territorio común. Esta proporción, que se expresará en porcentaje redondeado en dos decimales, se aplicará también a las cuotas correspondientes a jugadores no residentes en territorio español.
+
+Las cuotas liquidadas derivadas de las modalidades de juego en las que no sea exigible la identificación de la residencia del jugador se imputarán de forma exclusiva a la respectiva Diputación Foral o a la Administración del Estado correspondiente al domicilio fiscal del sujeto pasivo, sin perjuicio de las compensaciones que corresponda realizar posteriormente entre las Administraciones.
+
+No obstante lo dispuesto en los párrafos anteriores, la exacción del Impuesto derivada de la realización de apuestas mutuas deportivo-benéficas y apuestas mutuas hípicas estatales, en las que no se identifique la residencia del jugador, corresponderá a la Administración del Estado o a la Diputación Foral competente por razón del territorio según que el punto de venta donde se realice la apuesta se localice en territorio común o vasco.
+
+Tres. Los sujetos pasivos presentarán las declaraciones-liquidaciones del Impuesto ante las Administraciones competentes para su exacción, en las que constarán, en todo caso, la proporción aplicable y las cuotas que resulten ante cada una de las Administraciones.
+
+Cuatro. Las devoluciones que procedan serán efectuadas por las respectivas Administraciones en la cuantía que a cada una le corresponda.
+
+Cinco. La inspección de los sujetos pasivos se llevará a cabo por los órganos de la Administración donde radique el domicilio fiscal del sujeto pasivo o de su representante en el caso de sujetos pasivos no residentes, sin perjuicio de la colaboración del resto de Administraciones tributarias concernidas, y surtirá efectos frente a todas las Administraciones competentes, incluyendo la proporción de tributación que corresponda a las mismas.
+
+No obstante, corresponderá a la Administración del Estado la inspección de los sujetos pasivos cuyo domicilio fiscal radique en territorio vasco cuando en el año anterior, el importe agregado de las cantidades jugadas hubiera excedido de 12 millones de euros y la proporción de éstas realizada en territorio común, de acuerdo con los puntos de conexión especificados en el apartado Dos anterior, fuera igual o superior al 75 por 100.
+
+Asimismo, corresponderá a los órganos de la Diputación competente por razón del territorio la inspección de los sujetos pasivos cuyo domicilio fiscal radique en territorio común cuando en el año anterior, el importe agregado de las cantidades jugadas hubiera excedido de 12 millones de euros y hubieran realizado de acuerdo con los puntos de conexión especificados en el apartado Dos anterior, la totalidad de sus operaciones en territorio vasco.
+
+Si como consecuencia de dichas actuaciones resultase una deuda a ingresar o una cantidad a devolver que corresponda a ambas Administraciones, el cobro o el pago correspondiente se efectuará por la Administración actuante, sin perjuicio de las compensaciones que entre aquéllas procedan.
+
+Los órganos de la inspección competente comunicarán los resultados de sus actuaciones al resto de las Administraciones afectadas.
+
+Lo establecido en los párrafos anteriores de este apartado se entenderá sin perjuicio de las facultades que corresponden a las Administraciones tributarias en el ámbito de sus respectivos territorios en materia de comprobación e investigación, sin que sus actuaciones puedan tener efectos económicos frente a los contribuyentes en relación con las liquidaciones definitivas practicadas como consecuencia de actuaciones de los órganos de las Administraciones competentes.
+
+Las proporciones fijadas en las comprobaciones por la Administración competente surtirán efectos frente al sujeto pasivo en relación con las obligaciones liquidadas, sin perjuicio de las que con posterioridad a dichas comprobaciones se acuerden con carácter definitivo entre las Administraciones competentes.
+
+<!-- HISTORIAL_BOE -->
+
+## 📜 Historial de redacciones anteriores
+
+### Anterior (vigente hasta el 2025-05-01 — en vigor desde 2017-12-30 | redacción BOE-A-2017-15713 | Se modifica por el art. único, en los términos establecidos en el anexo de la Ley 10/2017, de 28 de diciembre. Ref. BOE-A-2017-15713)
+
+# Artículo 36. Impuesto sobre Actividades de Juego.
+
+Uno. El Impuesto sobre Actividades de Juego es un tributo concertado que se regirá por las mismas normas sustantivas y formales que las establecidas en cada momento por el Estado.
+
+En todo caso, los sujetos pasivos del Impuesto incorporarán en los modelos a presentar ante cada una de las Administraciones implicadas la totalidad de la información correspondiente a las actividades gravadas por este Impuesto.
+
+No obstante lo anterior, respecto de las actividades que sean ejercidas por operadores, organizadores o por quienes desarrollen la actividad gravada por este Impuesto con residencia fiscal en el País Vasco, las Instituciones competentes de los Territorios Históricos podrán elevar los tipos del Impuesto hasta un máximo del 20 por ciento de los tipos establecidos en cada momento por el Estado. Este incremento se aplicará, exclusivamente, sobre la parte proporcional de la base imponible correspondiente a la participación en el juego de los residentes fiscales en territorio vasco.
+
+Asimismo, las instituciones competentes de los Territorios Históricos podrán aprobar los modelos de declaración e ingreso que contendrán, al menos, los mismos datos que los del territorio común, y señalar plazos de ingreso para cada período de liquidación, que no diferirán sustancialmente de los establecidos por la Administración del Estado.
+
+Dos. Los sujetos pasivos tributarán, cualquiera que sea el lugar en que tengan su domicilio fiscal, a las Diputaciones Forales, a la Administración del Estado o a ambas Administraciones en proporción al volumen de operaciones realizado en cada territorio durante el ejercicio.
+
+La proporción del volumen de operaciones realizada en cada territorio durante el ejercicio se determinará en función del peso relativo de las cantidades jugadas a cada modalidad de juego correspondientes a jugadores residentes en el País Vasco y en territorio común. Esta proporción, que se expresará en porcentaje redondeado en dos decimales, se aplicará también a las cuotas correspondientes a jugadores no residentes en territorio español.
+
+Las cuotas liquidadas derivadas de las modalidades de juego en las que no sea exigible la identificación de la residencia del jugador se imputarán de forma exclusiva a la respectiva Diputación Foral o a la Administración del Estado correspondiente al domicilio fiscal del sujeto pasivo, sin perjuicio de las compensaciones que corresponda realizar posteriormente entre las Administraciones.
+
+No obstante lo dispuesto en los párrafos anteriores, la exacción del Impuesto derivada de la realización de apuestas mutuas deportivo-benéficas y apuestas mutuas hípicas estatales, en las que no se identifique la residencia del jugador, corresponderá a la Administración del Estado o a la Diputación Foral competente por razón del territorio según que el punto de venta donde se realice la apuesta se localice en territorio común o vasco.
+
+Tres. Los sujetos pasivos presentarán las declaraciones-liquidaciones del Impuesto ante las Administraciones competentes para su exacción, en las que constarán, en todo caso, la proporción aplicable y las cuotas que resulten ante cada una de las Administraciones.
+
+Cuatro. Las devoluciones que procedan serán efectuadas por las respectivas Administraciones en la cuantía que a cada una le corresponda.
+
+Cinco. La inspección de los sujetos pasivos se llevará a cabo por los órganos de la Administración donde radique el domicilio fiscal del sujeto pasivo o de su representante en el caso de sujetos pasivos no residentes, sin perjuicio de la colaboración del resto de Administraciones tributarias concernidas, y surtirá efectos frente a todas las Administraciones competentes, incluyendo la proporción de tributación que corresponda a las mismas.
+
+No obstante, corresponderá a la Administración del Estado la inspección de los sujetos pasivos cuyo domicilio fiscal radique en territorio vasco cuando en el año anterior, el importe agregado de las cantidades jugadas hubiera excedido de 7 millones de euros y la proporción de éstas realizada en territorio común, de acuerdo con los puntos de conexión especificados en el apartado Dos anterior, fuera igual o superior al 75 por 100.
+
+Asimismo, corresponderá a los órganos de la Diputación competente por razón del territorio la inspección de los sujetos pasivos cuyo domicilio fiscal radique en territorio común cuando en el año anterior, el importe agregado de las cantidades jugadas hubiera excedido de 7 millones de euros y hubieran realizado de acuerdo con los puntos de conexión especificados en el apartado Dos anterior, la totalidad de sus operaciones en territorio vasco.
+
+Si como consecuencia de dichas actuaciones resultase una deuda a ingresar o una cantidad a devolver que corresponda a ambas Administraciones, el cobro o el pago correspondiente se efectuará por la Administración actuante, sin perjuicio de las compensaciones que entre aquéllas procedan.
+
+Los órganos de la inspección competente comunicarán los resultados de sus actuaciones al resto de las Administraciones afectadas.
+
+Lo establecido en los párrafos anteriores de este apartado se entenderá sin perjuicio de las facultades que corresponden a las Administraciones tributarias en el ámbito de sus respectivos territorios en materia de comprobación e investigación, sin que sus actuaciones puedan tener efectos económicos frente a los contribuyentes en relación con las liquidaciones definitivas practicadas como consecuencia de actuaciones de los órganos de las Administraciones competentes.
+
+Las proporciones fijadas en las comprobaciones por la Administración competente surtirán efectos frente al sujeto pasivo en relación con las obligaciones liquidadas, sin perjuicio de las que con posterioridad a dichas comprobaciones se acuerden con carácter definitivo entre las Administraciones competentes.
+
+---
+
+### Anterior (vigente hasta el 2017-12-30 — en vigor desde 2014-04-23 | redacción BOE-A-2014-4284 | Se modifica por el art. único y anexo de la Ley 7/2014, de 21 de abril. Ref. BOE-A-2014-4284.)
+
+# Artículo 36. Impuesto sobre Actividades de Juego.
+
+Uno. El Impuesto sobre Actividades de Juego es un tributo concertado que se regirá por las mismas normas sustantivas y formales que las establecidas en cada momento por el Estado.
+
+En todo caso, los sujetos pasivos del Impuesto incorporarán en los modelos a presentar ante cada una de las Administraciones implicadas la totalidad de la información correspondiente a las actividades gravadas por este Impuesto.
+
+No obstante lo anterior, respecto de las actividades que sean ejercidas por operadores, organizadores o por quienes desarrollen la actividad gravada por este Impuesto con residencia fiscal en el País Vasco, las Instituciones competentes de los Territorios Históricos podrán elevar los tipos del Impuesto hasta un máximo del 20 por ciento de los tipos establecidos en cada momento por el Estado. Este incremento se aplicará, exclusivamente, sobre la parte proporcional de la base imponible correspondiente a la participación en el juego de los residentes fiscales en territorio vasco.
+
+Asimismo, las instituciones competentes de los Territorios Históricos podrán aprobar los modelos de declaración e ingreso que contendrán, al menos, los mismos datos que los del territorio común, y señalar plazos de ingreso para cada período de liquidación, que no diferirán sustancialmente de los establecidos por la Administración del Estado.
+
+Dos. Los sujetos pasivos tributarán, cualquiera que sea el lugar en que tengan su domicilio fiscal, a las Diputaciones Forales, a la Administración del Estado o a ambas Administraciones en proporción al volumen de operaciones realizado en cada territorio durante el ejercicio.
+
+La proporción del volumen de operaciones realizada en cada territorio durante el ejercicio se determinará en función del peso relativo de las cantidades jugadas correspondientes a jugadores residentes en el País Vasco y en territorio común. Esta proporción se aplicará también a las cuotas liquidadas derivadas de modalidades de juego en las que no se pueda identificar la residencia del jugador y a las cuotas correspondientes a jugadores no residentes en territorio español.
+
+No obstante lo dispuesto en el párrafo anterior, la exacción del Impuesto derivada de la realización de apuestas mutuas deportivo-benéficas y apuestas mutuas hípicas estatales, en las que no se identifique la residencia del jugador, corresponderá a la Administración del Estado o a la Diputación Foral competente por razón del territorio según que el punto de venta donde se realice la apuesta se localice en territorio común o vasco.
+
+Tres. Los sujetos pasivos presentarán las declaraciones-liquidaciones del Impuesto ante las Administraciones competentes para su exacción, en las que constarán, en todo caso, la proporción aplicable y las cuotas que resulten ante cada una de las Administraciones.
+
+Cuatro. Las devoluciones que procedan serán efectuadas por las respectivas Administraciones en la cuantía que a cada una le corresponda.
+
+Cinco. La inspección de los sujetos pasivos se llevará a cabo por los órganos de la Administración donde radique el domicilio fiscal del sujeto pasivo o de su representante en el caso de sujetos pasivos no residentes, sin perjuicio de la colaboración del resto de Administraciones tributarias concernidas, y surtirá efectos frente a todas las Administraciones competentes, incluyendo la proporción de tributación que corresponda a las mismas.
+
+No obstante, corresponderá a la Administración del Estado la inspección de los sujetos pasivos cuyo domicilio fiscal radique en territorio vasco cuando en el año anterior, el importe agregado de las cantidades jugadas hubiera excedido de 7 millones de euros y la proporción de éstas realizada en territorio común, de acuerdo con los puntos de conexión especificados en el apartado Dos anterior, fuera igual o superior al 75 por 100.
+
+Asimismo, corresponderá a los órganos de la Diputación competente por razón del territorio la inspección de los sujetos pasivos cuyo domicilio fiscal radique en territorio común cuando en el año anterior, el importe agregado de las cantidades jugadas hubiera excedido de 7 millones de euros y hubieran realizado de acuerdo con los puntos de conexión especificados en el apartado Dos anterior, la totalidad de sus operaciones en territorio vasco.
+
+Si como consecuencia de dichas actuaciones resultase una deuda a ingresar o una cantidad a devolver que corresponda a ambas Administraciones, el cobro o el pago correspondiente se efectuará por la Administración actuante, sin perjuicio de las compensaciones que entre aquéllas procedan.
+
+Los órganos de la inspección competente comunicarán los resultados de sus actuaciones al resto de las Administraciones afectadas.
+
+Lo establecido en los párrafos anteriores de este apartado se entenderá sin perjuicio de las facultades que corresponden a las Administraciones tributarias en el ámbito de sus respectivos territorios en materia de comprobación e investigación, sin que sus actuaciones puedan tener efectos económicos frente a los contribuyentes en relación con las liquidaciones definitivas practicadas como consecuencia de actuaciones de los órganos de las Administraciones competentes.
+
+Las proporciones fijadas en las comprobaciones por la Administración competente surtirán efectos frente al sujeto pasivo en relación con las obligaciones liquidadas, sin perjuicio de las que con posterioridad a dichas comprobaciones se acuerden con carácter definitivo entre las Administraciones competentes.
+
+---
+
+### Anterior (vigente hasta el 2014-04-23 — en vigor desde 2002-05-25 | redacción BOE-A-2002-9969)
+
+# Artículo 36. Normativa aplicable.
+
+Los tributos que recaen sobre el juego tienen el carácter de tributos concertados de normativa autónoma, cuando su autorización deba realizarse en el País Vasco.
+
+Se aplicará la misma normativa que la establecida en cada momento por el Estado en lo que se refiere al hecho imponible y sujeto pasivo.
+
+<!-- ART:art-37 -->
+# Artículo 37. Otros tributos sobre el juego.
+
+Uno. El resto de los tributos que recaen sobre el juego tienen el carácter de tributos concertados de normativa autónoma, cuando su autorización deba realizarse en el País Vasco. Se aplicará la misma normativa que la establecida en cada momento por el Estado en lo que se refiere al hecho imponible y sujeto pasivo.
+
+Dos. La Tasa sobre los Juegos de Suerte, Envite o Azar será exaccionada por la Diputación Foral competente por razón del territorio, cuando el hecho imponible se realice en el País Vasco.
+
+Tres. La Tasa Fiscal sobre Rifas, Tómbolas, Apuestas y Combinaciones Aleatorias será exaccionada por la Diputación Foral competente por razón de territorio, cuando su autorización deba realizarse en el País Vasco.
+
+<!-- HISTORIAL_BOE -->
+
+## 📜 Historial de redacciones anteriores
+
+### Anterior (vigente hasta el 2014-04-23 — en vigor desde 2002-05-25 | redacción BOE-A-2002-9969)
+
+# Artículo 37. Exacción de los tributos.
+
+Uno. La Tasa sobre los Juegos de Suerte, Envite o Azar será exaccionada por la Diputación Foral competente por razón del territorio, cuando el hecho imponible se realice en el País Vasco.
+
+Dos. La Tasa Fiscal sobre Rifas, Tómbolas, Apuestas y Combinaciones Aleatorias será exaccionada por la Diputación Foral competente por razón de territorio, cuando su autorización deba realizarse en el País Vasco.
+
+<!-- ART:art-38 -->
+# Artículo 38. Competencia para la exacción de las tasas.
+
+Corresponderá a las Diputaciones Forales la exacción de las tasas exigibles por la utilización o aprovechamiento especial de su propio dominio público, por la prestación de servicios o la realización de actividades en régimen de Derecho público efectuadas por las mismas.
+
+<!-- ART:art-39 -->
+# Artículo 39. Impuesto sobre Bienes Inmuebles.
+
+El Impuesto sobre Bienes Inmuebles se regulará por las normas que dicten las instituciones competentes de los Territorios Históricos y gravará los bienes de naturaleza rústica y urbana sitos en su respectivo Territorio Histórico.
+
+<!-- ART:art-40 -->
+# Artículo 40. Impuesto sobre Actividades Económicas.
+
+Uno. El Impuesto sobre Actividades Económicas se regulará por las normas que dicten las instituciones competentes de los Territorios Históricos.
+
+Dos. Corresponderá a las instituciones competentes de los Territorios Históricos la exacción del Impuesto sobre Actividades Económicas por las actividades ejercidas en su territorio, de acuerdo con las siguientes normas:
+
+a) Tratándose de cuotas mínimas municipales o modificadas, cuando éstas se devenguen a favor de los municipios del Territorio Histórico.
+
+b) Tratándose de cuotas provinciales, cuando se ejerza la actividad en el Territorio Histórico correspondiente.
+
+c) Tratándose de cuotas que faculten para ejercer en más de una provincia, cuando el sujeto pasivo tenga su residencia habitual o domicilio fiscal en el País Vasco, según proceda. El pago de dicha cuota a la Administración correspondiente de territorio común o foral, faculta para el ejercicio de la actividad en ambos territorios.
+
+<!-- ART:art-41 -->
+# Artículo 41. Impuesto sobre Vehículos de Tracción Mecánica.
+
+El Impuesto sobre Vehículos de Tracción Mecánica se regulará por las normas que dicten las instituciones competentes de los Territorios Históricos, cuando el domicilio que conste en el permiso de circulación corresponda a un municipio de su territorio.
+
+<!-- ART:art-42 -->
+# Artículo 42. Otros tributos locales.
+
+Las Instituciones competentes de los Territorios Históricos podrán mantener, establecer y regular, dentro de su territorio, el régimen tributario de otros tributos propios de las Entidades locales, siguiendo los criterios que a continuación se señalan:
+
+a) Atención a la estructura general establecida para el sistema tributario local de régimen común y a los principios que la inspiran, respetando las normas de armonización previstas en el artículo 3 que sean de aplicación en esta materia.
+
+b) No establecimiento de figuras impositivas de naturaleza indirecta distintas a las de régimen común cuyo rendimiento pueda ser objeto de traslación o repercusión fuera del territorio del País Vasco.
+
+<!-- ART:art-43 -->
+# Artículo 43. Residencia habitual y domicilio fiscal.
+
+Uno. A efectos de lo dispuesto en el presente Concierto Económico, se entiende que las personas físicas residentes tienen su residencia habitual en el País Vasco aplicando sucesivamente las siguientes reglas:
+
+Primera. Cuando permanezcan en dicho territorio un mayor número de días del período impositivo, en el Impuesto sobre la Renta de las Personas Físicas; del año inmediato anterior, contado de fecha a fecha, que finalice el día anterior al de devengo, en el Impuesto sobre Sucesiones y Donaciones, en el Impuesto sobre Transmisiones Patrimoniales y Actos Jurídicos Documentados, y en el Impuesto Especial sobre Determinados Medios de Transporte.
+
+En el resto de tributos, la residencia habitual de las personas físicas será la misma que corresponda para el Impuesto sobre la Renta de las Personas Físicas a la fecha del devengo de aquéllos.
+
+Para determinar el período de permanencia se computarán las ausencias temporales.
+
+Salvo prueba en contrario, se considerará que una persona física permanece en el País Vasco cuando radique en él su vivienda habitual.
+
+Segunda. Cuando tengan en éste su principal centro de intereses, considerándose como tal el territorio donde obtengan la mayor parte de la base imponible del Impuesto sobre la Renta de las Personas Físicas excluyéndose, a estos efectos, las rentas y ganancias patrimoniales derivadas del capital mobiliario, así como las bases imputadas en el régimen de transparencia fiscal excepto el profesional.
+
+Tercera. Cuando sea éste el territorio de su última residencia declarada a efectos del Impuesto sobre la Renta de las Personas Físicas.
+
+Dos. Las personas físicas residentes en territorio español, que no permanezcan en dicho territorio más de ciento ochenta y tres días durante el año natural, se considerarán residentes en el territorio del País Vasco, cuando en el mismo radique el núcleo principal o la base de sus actividades empresariales o profesionales o de sus intereses económicos.
+
+Tres. Cuando se presuma que una persona física es residente en territorio español, por tener su residencia habitual en el País Vasco su cónyuge no separado legalmente y los hijos menores de edad que dependan de aquél, se considerará que tiene su residencia habitual en el País Vasco.
+
+Cuatro. A los efectos del presente Concierto Económico se entenderán domiciliados fiscalmente en el País Vasco:
+
+a) Las personas físicas que tengan su residencia habitual en el País Vasco.
+
+b) Las personas jurídicas y demás entidades sometidas al Impuesto sobre Sociedades que tengan en el País Vasco su domicilio social, siempre que en el mismo esté efectivamente centralizada su gestión administrativa y la dirección de sus negocios. En otro caso, cuando se realice en el País Vasco dicha gestión o dirección.
+
+En los supuestos en que no pueda establecerse el lugar del domicilio de acuerdo con estos criterios, se atenderá al lugar donde radique el mayor valor de su inmovilizado.
+
+c) Los establecimientos permanentes cuando su gestión administrativa o la dirección de sus negocios se efectúe en el País Vasco. En los supuestos en que no pueda establecerse el lugar del domicilio de acuerdo con este criterio, se atenderá al lugar donde radique el mayor valor de su inmovilizado.
+
+d) Las sociedades civiles y los entes sin personalidad jurídica, cuando su gestión y dirección se efectúe en el País Vasco. Si con este criterio fuese imposible determinar su domicilio fiscal, se atenderá al territorio donde radique el mayor valor de su inmovilizado.
+
+Cinco. Los sujetos pasivos del Impuesto sobre Sociedades así como los establecimientos permanentes de entidades no residentes, vendrán obligados a comunicar a ambas Administraciones los cambios de domicilio fiscal que originen modificaciones en la competencia para exigir este Impuesto. En el Impuesto sobre la Renta de las Personas Físicas la comunicación se entenderá producida por la presentación de la declaración del Impuesto.
+
+Seis. Las discrepancias entre Administraciones que puedan producirse respecto a la domiciliación de los contribuyentes serán resueltas, previa audiencia de éstos, por la Junta Arbitral que se regula en la sección 3.ª del capítulo III de este Concierto Económico.
+
+Siete. Las personas físicas residentes en territorio común o foral que pasasen a tener su residencia habitual de uno al otro, cumplimentarán sus obligaciones tributarias de acuerdo con la nueva residencia, cuando ésta actúe como punto de conexión, a partir de ese momento.
+
+Además, cuando en virtud de lo previsto en este apartado deba considerarse que no ha existido cambio de residencia, las personas físicas deberán presentar las declaraciones complementarias que correspondan, con inclusión de los intereses de demora.
+
+No producirán efecto los cambios de residencia que tengan por objeto principal lograr una menor tributación efectiva.
+
+Se presumirá, salvo que la nueva residencia se prolongue de manera continuada durante, al menos, tres años, que no ha existido cambio en relación con el Impuesto sobre la Renta de las Personas Físicas y el Impuesto sobre el Patrimonio, cuando concurran las siguientes circunstancias:
+
+a) Que en el año en el cual se produce el cambio de residencia o en el siguiente, la base imponible del Impuesto sobre la Renta de las Personas Físicas sea superior en, al menos, un 50 por 100 a la del año anterior al cambio. En el caso de tributación conjunta se determinará de acuerdo con las normas de individualización.
+
+b) Que en el año en el cual se produzca dicha situación, la tributación efectiva por el Impuesto sobre la Renta de las Personas Físicas sea inferior a la que hubiese correspondido de acuerdo con la normativa aplicable del territorio de residencia anterior al cambio.
+
+c) Que en el año siguiente a aquel en el que se produce la situación a que se refiere la letra a) o en el siguiente, vuelva a tener la residencia habitual en dicho territorio.
+
+Ocho. Se presumirá, salvo prueba en contrario, que no se ha producido cambio de domicilio fiscal de las personas jurídicas, cuando en el año anterior o siguiente a dicho cambio devengan inactivas o cesen en su actividad.
+
+Nueve. El cambio de domicilio del contribuyente se podrá promover por cualquiera de las Administraciones implicadas. Dicha Administración dará traslado de su propuesta, con los antecedentes necesarios, a la otra para que se pronuncie en el plazo de cuatro meses sobre el cambio de domicilio y la fecha a que se retrotraen los efectos. Si ésta responde confirmando la propuesta, la Administración que resulte competente lo comunicará al contribuyente.
+
+Si no hubiera conformidad podrá continuarse el procedimiento en la forma prevista en el apartado seis de este artículo.
+
+Con carácter previo a la remisión de una propuesta de cambio de domicilio, la Administración interesada podrá llevar a cabo, en colaboración con la otra Administración, actuaciones de verificación censal del domicilio fiscal.
+
+Cuando se produzca un cambio de oficio de domicilio, previo acuerdo de ambas Administraciones, o como consecuencia de una resolución de la Junta Arbitral, se presumirá, salvo prueba en contrario, que el nuevo domicilio fiscal así determinado se mantendrá durante los tres años siguientes a la fecha de resolución.
+
+<!-- HISTORIAL_BOE -->
+
+## 📜 Historial de redacciones anteriores
+
+### Anterior (vigente hasta el 2014-04-23 — en vigor desde 2002-05-25 | redacción BOE-A-2002-9969)
+
+# Artículo 43. Residencia habitual y domicilio fiscal.
+
+Uno. A efectos de lo dispuesto en el presente Concierto Económico, se entiende que las personas físicas residentes tienen su residencia habitual en el País Vasco aplicando sucesivamente las siguientes reglas:
+
+Primera. Cuando permanezcan en dicho territorio un mayor número de días del período impositivo, en el Impuesto sobre la Renta de las Personas Físicas ; del año inmediato anterior, contado de fecha a fecha, que finalice el día anterior al de devengo, en el Impuesto sobre Sucesiones y Donaciones, en el Impuesto sobre Transmisiones Patrimoniales y Actos Jurídicos Documentados, y en el Impuesto Especial sobre Determinados Medios de Transporte.
+
+En el resto de tributos, la residencia habitual de las personas físicas será la misma que corresponda para el Impuesto sobre la Renta de las Personas Físicas a la fecha del devengo de aquéllos.
+
+Para determinar el período de permanencia se computarán las ausencias temporales.
+
+Salvo prueba en contrario, se considerará que una persona física permanece en el País Vasco cuando radique en él su vivienda habitual.
+
+Segunda. Cuando tengan en éste su principal centro de intereses, considerándose como tal el territorio donde obtengan la mayor parte de la base imponible del Impuesto sobre la Renta de las Personas Físicas excluyéndose, a estos efectos, las rentas y ganancias patrimoniales derivadas del capital mobiliario, así como las bases imputadas en el régimen de transparencia fiscal excepto el profesional.
+
+Tercera. Cuando sea éste el territorio de su última residencia declarada a efectos del Impuesto sobre la Renta de las Personas Físicas.
+
+Dos. Las personas físicas residentes en territorio español, que no permanezcan en dicho territorio más de ciento ochenta y tres días durante el año natural, se considerarán residentes en el territorio del País Vasco, cuando en el mismo radique el núcleo principal o la base de sus actividades empresariales o profesionales o de sus intereses económicos.
+
+Tres. Cuando se presuma que una persona física es residente en territorio español, por tener su residencia habitual en el País Vasco su cónyuge no separado legalmente y los hijos menores de edad que dependan de aquél, se considerará que tiene su residencia habitual en el País Vasco.
+
+Cuatro. A los efectos del presente Concierto Económico se entenderán domiciliados fiscalmente en el País Vasco:
+
+a) Las personas físicas que tengan su residencia habitual en el País Vasco.
+
+b) Las personas jurídicas y demás entidades sometidas al Impuesto sobre Sociedades que tengan en el País Vasco su domicilio social, siempre que en el mismo esté efectivamente centralizada su gestión administrativa y la dirección de sus negocios. En otro caso, cuando se realice en el País Vasco dicha gestión o dirección. En los supuestos en que no pueda establecerse el lugar del domicilio de acuerdo con estos criterios, se atenderá al lugar donde radique el mayor valor de su inmovilizado.
+
+c) Los establecimientos permanentes cuando su gestión administrativa o la dirección de sus negocios se efectúe en el País Vasco. En los supuestos en que no pueda establecerse el lugar del domicilio de acuerdo con este criterio, se atenderá al lugar donde radique el mayor valor de su inmovilizado.
+
+d) Las sociedades civiles y los entes sin personalidad jurídica, cuando su gestión y dirección se efectúe en el País Vasco. Si con este criterio fuese imposible determinar su domicilio fiscal, se atenderá al territorio donde radique el mayor valor de su inmovilizado.
+
+Cinco. Los sujetos pasivos del Impuesto sobre Sociedades así como los establecimientos permanentes de entidades no residentes, vendrán obligados a comunicar a ambas Administraciones los cambios de domicilio fiscal que originen modificaciones en la competencia para exigir este Impuesto. En el Impuesto sobre la Renta de las Personas Físicas la comunicación se entenderá producida por la presentación de la declaración del Impuesto.
+
+Seis. Las discrepancias entre Administraciones que puedan producirse respecto a la domiciliación de los contribuyentes serán resueltas, previa audiencia de éstos, por la Junta Arbitral que se regula en la sección 3.ª del capítulo III de este Concierto Económico.
+
+Siete. Las personas físicas residentes en territorio común o foral que pasasen a tener su residencia habitual de uno al otro, cumplimentarán sus obligaciones tributarias de acuerdo con la nueva residencia, cuando ésta actúe como punto de conexión, a partir de ese momento.
+
+Además, cuando en virtud de lo previsto en este apartado deba considerarse que no ha existido cambio de residencia, las personas físicas deberán presentar las declaraciones complementarias que correspondan, con inclusión de los intereses de demora.
+
+No producirán efecto los cambios de residencia que tengan por objeto principal lograr una menor tributación efectiva.
+
+Se presumirá, salvo que la nueva residencia se prolongue de manera continuada durante, al menos, tres años, que no ha existido cambio en relación con el Impuesto sobre la Renta de las Personas Físicas y el Impuesto sobre el Patrimonio, cuando concurran las siguientes circunstancias:
+
+a) Que en el año en el cual se produce el cambio de residencia o en el siguiente, la base imponible del Impuesto sobre la Renta de las Personas Físicas sea superior en, al menos, un 50 por 100 a la del año anterior al cambio. En el caso de tributación conjunta se determinará de acuerdo con las normas de individualización.
+
+b) Que en el año en el cual se produzca dicha situación, la tributación efectiva por el Impuesto sobre la Renta de las Personas Físicas sea inferior a la que hubiese correspondido de acuerdo con la normativa aplicable del territorio de residencia anterior al cambio.
+
+c) Que en el año siguiente a aquel en el que se produce la situación a que se refiere la letra a) o en el siguiente, vuelva a tener la residencia habitual en dicho territorio.
+
+Ocho. Se presumirá, salvo prueba en contrario, que no se ha producido cambio de domicilio fiscal de las personas jurídicas, cuando en el año anterior o siguiente a dicho cambio devengan inactivas o cesen en su actividad.
+
+Nueve. El cambio de domicilio del contribuyente se podrá promover por cualquiera de las Administraciones implicadas. Dicha Administración dará traslado de su propuesta, con los antecedentes necesarios, a la otra para que se pronuncie en el plazo de dos meses sobre el cambio de domicilio y la fecha a que se retrotraen los efectos. Si ésta responde confirmando la propuesta, la Administración que resulte competente lo comunicará al contribuyente.
+
+Si no hubiera conformidad podrá continuarse el procedimiento en la forma prevista en el apartado seis de este artículo.
+
+<!-- ART:art-44 -->
+# Artículo 44. Delito fiscal.
+
+En los supuestos en los que la Administración tributaria estime que las infracciones pudieran ser constitutivas de delitos contra la Hacienda Pública pasará el tanto de culpa a la jurisdicción competente de acuerdo con lo establecido en el Código Penal.
+
+Cuando, de conformidad con lo dispuesto en el artículo 305.5 del Código Penal, sea posible continuar las actuaciones para la determinación y cobro de la deuda tributaria, éstas se practicarán por la Administración con competencia inspectora y aplicando la normativa tributaria que corresponda según lo dispuesto en el presente Concierto Económico.
+
+Cuando, de conformidad con lo dispuesto en el artículo 305.7 del Código Penal, resulte procedente que el Juez o Tribunal recabe el auxilio de los servicios de la Administración Tributaria para la exacción de la responsabilidad civil derivada del delito y de la multa, dicho auxilio será prestado por la Administración tributaria competente en virtud de este Concierto.
+
+Lo establecido en este artículo se entenderá sin perjuicio de las compensaciones que procedan entre las distintas Administraciones.
+
+<!-- HISTORIAL_BOE -->
+
+## 📜 Historial de redacciones anteriores
+
+### Anterior (vigente hasta el 2017-12-30 — en vigor desde 2002-05-25 | redacción BOE-A-2002-9969)
+
+# Artículo 44. Delito fiscal.
+
+En los supuestos en los que la Administración tributaria estime que las infracciones pudieran ser constitutivas de delitos contra la Hacienda Pública regulados en el Código Penal, pasará el tanto de culpa a la jurisdicción competente y se abstendrá de seguir el procedimiento administrativo mientras la autoridad judicial no dicte sentencia firme, tenga lugar el sobreseimiento o archivo de las actuaciones o se produzca la devolución del expediente por el Ministerio Fiscal.
+
+<!-- ART:art-45 -->
+# Artículo 45. Colaboración de las entidades financieras en la gestión de los tributos y actuaciones de la inspección de los tributos.
+
+Uno. Corresponderá a las Diputaciones Forales del País Vasco la investigación tributaria de cuentas y operaciones, activas y pasivas, de las Entidades financieras y cuantas personas físicas o jurídicas se dediquen al tráfico bancario o crediticio, en orden a la exacción de los tributos cuya competencia les corresponda.
+
+Dos. Las actuaciones comprobadoras e investigadoras que, en el ámbito de las competencias atribuidas por el presente Concierto Económico a las Diputaciones Forales deban efectuarse fuera de su territorio, serán practicadas por los órganos competentes del Estado o la de las Comunidades Autónomas competentes por razón del territorio cuando se trate de tributos cedidos a las mismas, a requerimiento del órgano competente de dichas Diputaciones Forales. En relación con las citadas actuaciones, la Administración del Estado y las Diputaciones Forales arbitrarán los oportunos convenios de colaboración y asistencia mutua para la coordinación de las actuaciones de acuerdo con lo dispuesto en el artículo 4 del presente Concierto Económico.
+
+Tres. Las actuaciones de obtención de información en orden a la exacción de los tributos cuya competencia corresponda a las Diputaciones Forales, serán efectuadas por los órganos competentes de dichas Diputaciones Forales, sin perjuicio de los oportunos convenios de colaboración y asistencia mutua que para la coordinación de las citadas actuaciones puedan formalizarse de acuerdo con lo dispuesto en el artículo 4 del presente Concierto Económico.
+
+Cuatro. Cuando los órganos competentes del Estado o de las Comunidades Autónomas, o las Diputaciones Forales conocieren, con ocasión de sus actuaciones comprobadoras e investigadoras y de obtención de información en orden a la exacción de los tributos, hechos con trascendencia tributaria para la otra Administración, lo comunicarán a esta en la forma que reglamentariamente se determine.
+
+<!-- HISTORIAL_BOE -->
+
+## 📜 Historial de redacciones anteriores
+
+### Anterior (vigente hasta el 2017-12-30 — en vigor desde 2002-05-25 | redacción BOE-A-2002-9969)
+
+# Artículo 45. Colaboración de las entidades financieras en la gestión de los tributos y actuaciones de la inspección de los tributos.
+
+Uno. Corresponderá a las Diputaciones Forales del País Vasco la investigación tributaria de cuentas y operaciones, activas y pasivas, de las entidades financieras y cuantas personas físicas o jurídicas se dediquen al tráfico bancario o crediticio, en orden a la exacción de los tributos cuya competencia les corresponda.
+
+En relación con las actuaciones de obtención de información a que se refiere el párrafo anterior que hayan de practicarse fuera del territorio vasco, se estará a lo dispuesto en el apartado dos siguiente.
+
+Dos. Las actuaciones comprobadoras e investigadoras que, en el ámbito de las competencias atribuidas por el presente Concierto Económico a las Diputaciones Forales deban efectuarse fuera de su territorio, serán practicadas por la Inspección de los Tributos del Estado o la de las Comunidades Autónomas competentes por razón del territorio cuando se trate de tributos cedidos a las mismas, a requerimiento del órgano competente de dichas Diputaciones Forales.
+
+Cuando la Inspección Tributaria del Estado o de las Diputaciones Forales conocieren, con ocasión de sus actuaciones comprobadoras e investigadoras, hechos con trascendencia tributaria para la otra Administración, lo comunicará a ésta en la forma que reglamentariamente se determine.
+
+<!-- ART:art-46 -->
+# Artículo 46. Obligaciones de información.
+
+Uno. Los resúmenes de las retenciones e ingresos a cuenta practicados deberán presentarse con arreglo a su respectiva normativa, en la Administración competente para la exacción de las retenciones e ingresos a cuenta que deban incluirse en los mismos.
+
+Las entidades que sean depositarias o gestionen el cobro de rentas de valores que, de acuerdo con la normativa correspondiente, vengan obligadas a la presentación de los resúmenes anuales de retenciones e ingresos a cuenta, deberán presentar los mismos con arreglo a su respectiva normativa, ante la Administración a la que corresponda la competencia para la comprobación e investigación de dichas entidades.
+
+Las entidades que sean sujetos pasivos del Impuesto sobre Sociedades exigible por el Estado y las Diputaciones Forales deberán presentar resúmenes anuales de retenciones e ingresos a cuenta correspondientes a los rendimientos a que se refieren los artículos 7.Uno.c) y 9.Uno.primera.a) y 23.Dos del presente Concierto Económico, conforme a las normas sobre lugar, forma y plazo de presentación de declaraciones que establezca cada una de las Administraciones competentes para su exacción, incluyendo el total de los rendimientos y de las retenciones correspondientes a los mismos en la declaración presentada a cada una de ellas.
+
+Dos. Las declaraciones que tengan por objeto dar cumplimiento a las distintas obligaciones de suministro general de información tributaria legalmente exigidas deberán presentarse, con arreglo a su respectiva normativa, ante la Administración del Estado o ante la Diputación Foral competente por razón del territorio, con arreglo a los siguientes criterios:
+
+a) Tratándose de obligados tributarios que desarrollen actividades económicas, ante la Administración a la que corresponda la competencia para la comprobación e investigación de dichas actividades empresariales o profesionales.
+
+b) Tratándose de obligados tributarios que no desarrollen actividades económicas, según que estén domiciliados fiscalmente en territorio común o foral.
+
+A los efectos de lo dispuesto en las letras anteriores, cuando se trate de herencias yacentes, comunidades de bienes u otras entidades carentes de personalidad jurídica, las referidas declaraciones deberán asimismo presentarse ante la Administración en la que estén domiciliados fiscalmente sus miembros o partícipes.
+
+Tres. Las declaraciones de carácter censal deberán presentarse, con arreglo a su respectiva normativa, ante la Administración en la que radique el domicilio fiscal de la persona o entidad obligada a efectuarlas y además ante la Administración en la que dicha persona o entidad deba presentar, conforme a las reglas previstas en el presente Concierto Económico, alguna de las siguientes declaraciones:
+
+Declaración de retenciones e ingresos a cuenta.
+
+Declaración-liquidación por el Impuesto sobre Sociedades.
+
+Declaración-liquidación por el Impuesto sobre el Valor Añadido.
+
+Declaración por el Impuesto sobre Actividades Económicas.
+
+Declaración por el Impuesto sobre Determinados Servicios Digitales.
+
+<!-- HISTORIAL_BOE -->
+
+## 📜 Historial de redacciones anteriores
+
+### Anterior (vigente hasta el 2022-02-10 — en vigor desde 2014-04-23 | redacción BOE-A-2014-4284 | Se modifica por el art. único y anexo de la Ley 7/2014, de 21 de abril. Ref. BOE-A-2014-4284.)
+
+# Artículo 46. Obligaciones de información.
+
+Uno. Los resúmenes de las retenciones e ingresos a cuenta practicados deberán presentarse con arreglo a su respectiva normativa, en la Administración competente para la exacción de las retenciones e ingresos a cuenta que deban incluirse en los mismos.
+
+Las entidades que sean depositarias o gestionen el cobro de rentas de valores que, de acuerdo con la normativa correspondiente, vengan obligadas a la presentación de los resúmenes anuales de retenciones e ingresos a cuenta, deberán presentar los mismos con arreglo a su respectiva normativa, ante la Administración a la que corresponda la competencia para la comprobación e investigación de dichas entidades.
+
+Las entidades que sean sujetos pasivos del Impuesto sobre Sociedades exigible por el Estado y las Diputaciones Forales deberán presentar resúmenes anuales de retenciones e ingresos a cuenta correspondientes a los rendimientos a que se refieren los artículos 7.Uno.c) y 9.Uno.primera.a) y 23.Dos del presente Concierto Económico, conforme a las normas sobre lugar, forma y plazo de presentación de declaraciones que establezca cada una de las Administraciones competentes para su exacción, incluyendo el total de los rendimientos y de las retenciones correspondientes a los mismos en la declaración presentada a cada una de ellas.
+
+Dos. Las declaraciones que tengan por objeto dar cumplimiento a las distintas obligaciones de suministro general de información tributaria legalmente exigidas deberán presentarse, con arreglo a su respectiva normativa, ante la Administración del Estado o ante la Diputación Foral competente por razón del territorio, con arreglo a los siguientes criterios:
+
+a) Tratándose de obligados tributarios que desarrollen actividades económicas, ante la Administración a la que corresponda la competencia para la comprobación e investigación de dichas actividades empresariales o profesionales.
+
+b) Tratándose de obligados tributarios que no desarrollen actividades económicas, según que estén domiciliados fiscalmente en territorio común o foral.
+
+A los efectos de lo dispuesto en las letras anteriores, cuando se trate de herencias yacentes, comunidades de bienes u otras entidades carentes de personalidad jurídica, las referidas declaraciones deberán asimismo presentarse ante la administración en la que estén domiciliados fiscalmente sus miembros o partícipes.
+
+Tres. Las declaraciones de carácter censal deberán presentarse, con arreglo a su respectiva normativa, ante la Administración en la que radique el domicilio fiscal de la persona o entidad obligada a efectuarlas y además ante la Administración en la que dicha persona o entidad deba presentar, conforme a las reglas previstas en el presente Concierto Económico, alguna de las siguientes declaraciones:
+
+Declaración de retenciones e ingresos a cuenta.
+
+Declaración-liquidación por el Impuesto sobre Sociedades.
+
+Declaración-liquidación por el Impuesto sobre el Valor Añadido.
+
+Declaración por el Impuesto sobre Actividades Económicas.
+
+---
+
+### Anterior (vigente hasta el 2014-04-23 — en vigor desde 2002-05-25 | redacción BOE-A-2002-9969)
+
+# Artículo 46. Obligaciones de información.
+
+Uno. Los resúmenes de las retenciones e ingresos a cuenta practicados deberán presentarse con arreglo a su respectiva normativa, en la Administración competente para la exacción de las retenciones e ingresos a cuenta que deban incluirse en los mismos.
+
+Las entidades que sean depositarias o gestionen el cobro de rentas de valores que, de acuerdo con la normativa correspondiente, vengan obligadas a la presentación de los resúmenes anuales de retenciones e ingresos a cuenta, deberán presentar los mismos con arreglo a su respectiva normativa, ante la Administración a la que corresponda la competencia para la comprobación e investigación de dichas entidades.
+
+Las entidades que sean sujetos pasivos del Impuesto sobre Sociedades exigible por el Estado y las Diputaciones Forales deberán presentar resúmenes anuales de retenciones e ingresos a cuenta correspondientes a los rendimientos a que se refieren los artículos 7.uno.c) y 9.uno.primera.a) del presente Concierto Económico, conforme a las normas sobre lugar, forma y plazo de presentación de declaraciones que establezca cada una de las Administraciones competentes para su exacción.
+
+Dos. Las declaraciones que tengan por objeto dar cumplimiento a las distintas obligaciones de suministro general de información tributaria legalmente exigidas deberán presentarse, con arreglo a su respectiva normativa, ante la Administración del Estado o ante la Diputación Foral competente por razón del territorio, con arreglo a los siguientes criterios:
+
+a) Tratándose de obligados tributarios que desarrollen actividades económicas, ante la Administración a la que corresponda la competencia para la comprobación e investigación de dichas actividades empresariales o profesionales.
+
+b) Tratándose de obligados tributarios que no desarrollen actividades económicas, según que estén domiciliados fiscalmente en territorio común o foral.
+
+Tres. Las declaraciones de carácter censal deberán presentarse, con arreglo a su respectiva normativa, ante la Administración en la que radique el domicilio fiscal de la persona o entidad obligada a efectuarlas y además ante la Administración en la que dicha persona o entidad deba presentar, conforme a las reglas previstas en el presente Concierto Económico, alguna de las siguientes declaraciones:
+
+Declaración de retenciones e ingresos a cuenta.
+
+Declaración-liquidación por el Impuesto sobre Sociedades.
+
+Declaración-liquidación por el Impuesto sobre el Valor Añadido.
+
+Declaración por el Impuesto sobre Actividades Económicas.
+
+<!-- ART:art-47 -->
+# Artículo 47. Fusiones y escisiones de empresas.
+
+En las operaciones de fusiones y escisiones de empresas en las que los beneficios tributarios, que en su caso procedan, hayan de ser reconocidos por ambas Administraciones conforme a los criterios de tributación contenidos en el artículo 14 precedente, las Diputaciones Forales aplicarán idéntica normativa que la vigente en cada momento en territorio común, tramitándose los correspondientes expedientes administrativos ante cada una de las Administraciones.
+
+<!-- ART:art-47-bis -->
+# Artículo 47 bis. Asignación y revocación del número de identificación fiscal.
+
+Las personas jurídicas y entidades sin personalidad jurídica deberán solicitar la asignación de número de identificación fiscal ante la administración correspondiente a su domicilio fiscal.
+
+Las entidades no residentes sin establecimiento permanente deberán solicitar la asignación del número de identificación fiscal a la administración del territorio en el que vayan a realizar actos u operaciones de naturaleza o con trascendencia tributaria, salvo que con anterioridad se les haya asignado un número de identificación fiscal por otra Administración tributaria.
+
+La revocación del número de identificación fiscal corresponderá a la Administración de su domicilio fiscal, salvo que la competencia para comprobación e investigación esté atribuida a otra Administración, en cuyo caso, corresponderá a esta. En el caso de las entidades no residentes sin establecimiento permanente será competente para la revocación la administración que lo asignó.
+
+En ambos casos se garantizará la adecuada coordinación y el intercambio de información entre ambas Administraciones.
+
+<!-- ART:art-47-ter -->
+# Artículo 47 ter. Coordinación de competencias exaccionadoras e inspectoras.
+
+Uno. En los supuestos en los que conforme a los criterios establecidos en el presente Concierto Económico, corresponda a distintas Administraciones la competencia inspectora para regularizar las operaciones a que hace referencia el apartado Dos siguiente, deberán coordinar sus competencias de exacción o inspección con el resto de administraciones afectadas por la regularización conforme a lo previsto en el presente artículo.
+
+Dos. La coordinación de competencias será procedente en relación con los siguientes supuestos:
+
+a) Regularización de operaciones realizadas entre personas o entidades vinculadas.
+
+b) Calificación de operaciones de manera diferente a como las haya declarado el contribuyente cuando ello implique una modificación de las cuotas soportadas o repercutidas en los impuestos indirectos en los que se haya establecido el mecanismo de la repercusión.
+
+Tres. En los supuestos a que se refiere el apartado anterior, la Administración que esté ejercitando sus competencias en relación con alguno de esos supuestos, deberá comunicar, con anterioridad a formular propuesta de resolución al contribuyente o de formalizar la correspondiente acta de inspección, a las otras Administraciones afectadas los elementos de hecho y fundamentos de derecho de la regularización que entienda procedente.
+
+En el caso de que en el plazo de dos meses no se hubieran formulado observaciones sobre la propuesta de resolución por parte de las otras Administraciones concernidas, ésta se entenderá aprobada y todas ellas quedarán vinculadas frente a los contribuyentes, a quienes deberán aplicar esos criterios.
+
+De existir observaciones, se dará traslado de las mismas a la Comisión de Coordinación y Evaluación Normativa donde podrá llegarse a un acuerdo sobre las observaciones planteadas.
+
+En todo caso, transcurridos dos meses desde que dichas observaciones hayan sido formuladas sin llegar a un acuerdo sobre las mismas, la Comisión de Coordinación y Evaluación Normativa así como cualquiera de las Administraciones concernidas podrá proceder a trasladar el desacuerdo a la Junta Arbitral en el plazo de un mes, quien deberá resolver la controversia, previa audiencia del contribuyente, por medio del procedimiento abreviado previsto en el artículo 68 del presente concierto económico.
+
+Cuatro. Una vez resuelta la controversia o en su defecto trascurridos los plazos previstos en el apartado dos del artículo 68 de este Concierto sin pronunciamiento de la Junta Arbitral, la Administración actuante podrá continuar las actuaciones y dictar los actos administrativos correspondientes, cuyos efectos entre administraciones se suspenderán hasta la resolución de la Junta Arbitral.

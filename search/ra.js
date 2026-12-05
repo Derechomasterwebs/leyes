@@ -3813,6 +3813,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title6",
       "art-63",
       "Artículo 63. Cuantificación de la tasa por reserva del "
+    ],
+    [
+      "BOE-A-2002-25411",
+      "title6",
+      "art-63",
+      "Artículo 63. Cuantificación de la tasa por reserva del "
     ]
   ],
   "radioelectronico": [
@@ -9439,6 +9445,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-6-2001-de-21-",
       "Artículo único. Modificación de la Ley Orgánica 6/2001,"
+    ],
+    [
+      "BOE-A-2003-1211",
+      "title4",
+      "art-20",
+      "Artículo 20. Junta de Gobierno."
     ]
   ],
   "razonables": [
@@ -10907,6 +10919,18 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title3",
       "art-3",
       "Artículo 3. Definiciones de plantas de vivero."
+    ],
+    [
+      "BOE-A-2002-22542",
+      "title2",
+      "art-3",
+      "Artículo 3. Obligatoriedad de colegiación."
+    ],
+    [
+      "BOE-A-2002-19803",
+      "title1",
+      "art-11",
+      "Artículo 11. Descripción de insignias."
     ]
   ],
   "razonable": [
@@ -15463,6 +15487,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "art-6",
       "Artículo 6. Mesa de coordinación de adjudicaciones."
+    ],
+    [
+      "BOE-A-2002-9969",
+      "title2",
+      "art-2",
+      "Artículo 2. Principios generales."
     ]
   ],
   "razonablemente": [
@@ -18015,6 +18045,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title5",
       "art-36",
       "Artículo 36. Asamblea general: composición y facultades"
+    ],
+    [
+      "BOE-A-2002-15456",
+      "title2",
+      "art-6",
+      "Artículo 6. Supuestos de paralización."
     ]
   ],
   "rastrojeras": [
@@ -20507,6 +20543,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title6",
       "art-13",
       "Artículo 13. Materiales que se pueden comercializar."
+    ],
+    [
+      "BOE-A-2002-9969",
+      "title2",
+      "art-32",
+      "Artículo 32. Normativa aplicable y exacción del Impuest"
     ]
   ],
   "racismo": [
@@ -22127,6 +22169,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title20",
       "art-68",
       "Artículo 68. Procedimiento."
+    ],
+    [
+      "BOE-A-2003-1211",
+      "title4",
+      "art-19",
+      "Artículo 19. Asamblea General de colegiados."
     ]
   ],
   "ratifican": [
@@ -22153,6 +22201,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "articulo-sexto",
       "Artículo sexto."
+    ],
+    [
+      "BOE-A-2002-20823",
+      "title1",
+      "articulo-primero",
+      "Artículo primero."
     ]
   ],
   "rapida": [
@@ -23511,6 +23565,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title6",
       "art-63",
       "Artículo 63. Cuantificación de la tasa por reserva del "
+    ],
+    [
+      "BOE-A-2002-25411",
+      "title6",
+      "art-63",
+      "Artículo 63. Cuantificación de la tasa por reserva del "
     ]
   ],
   "radiofonica": [
@@ -24411,6 +24471,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title2",
       "art-40",
       "Artículo 40. Comunicaciones y visitas de familiares y d"
+    ],
+    [
+      "BOE-A-2002-10337",
+      "title2",
+      "art-5",
+      "Artículo 5. Duración de las comisiones de servicio."
     ]
   ],
   "ratio": [
@@ -25025,6 +25091,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title2",
       "art-13",
       "Artículo 13. Módulo económico de distribución de fondos"
+    ],
+    [
+      "BOE-A-2002-25411",
+      "title2",
+      "art-13",
+      "Artículo 13. Módulo económico de distribución de fondos"
     ]
   ],
   "ratios": [
@@ -25395,6 +25467,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title3",
       "art-10",
       "Artículo 10. Caracterización de las masas de agua subte"
+    ],
+    [
+      "BOE-A-2002-13758",
+      "title2",
+      "art-10",
+      "Artículo 10. Información general."
     ]
   ],
   "raiz": [
@@ -25967,6 +26045,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2002-19488",
+      "title5",
+      "art-55",
+      "Artículo 55. Sanciones."
     ]
   ],
   "racionalizar": [
@@ -29513,6 +29597,18 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "art-18",
       "Artículo 18. Intercambio de información con las comunid"
+    ],
+    [
+      "BOE-A-2002-20823",
+      "title1",
+      "articulo-primero",
+      "Artículo primero."
+    ],
+    [
+      "BOE-A-2002-20823",
+      "title1",
+      "articulo-segundo",
+      "Artículo segundo."
     ]
   ],
   "racionales": [
@@ -30169,6 +30265,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "articulo-primero-efectos-del-concurso-sobre-derechos-fundame",
       "Artículo primero. Efectos del concurso sobre derechos f"
+    ],
+    [
+      "BOE-A-2002-20823",
+      "title1",
+      "articulo-primero",
+      "Artículo primero."
     ]
   ],
   "razonar": [
@@ -30747,6 +30849,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title4",
       "art-22",
       "Artículo 22. Creación. Adscripción de colegiados."
+    ],
+    [
+      "BOE-A-2003-1211",
+      "title2",
+      "art-2",
+      "Artículo 2. Ámbito del Colegio."
     ]
   ],
   "radiotelevision": [
@@ -31070,6 +31178,36 @@ window.BOE_SEARCH_SHARDS["ra"] = {
     ],
     [
       "BOE-A-2003-23935",
+      "title3",
+      "art-34",
+      "Artículo 34. Requisitos para la determinación o modific"
+    ],
+    [
+      "BOE-A-2002-25411",
+      "title1",
+      "art-1",
+      "Artículo 1. Ámbito de los Presupuestos Generales del Es"
+    ],
+    [
+      "BOE-A-2002-25411",
+      "title1",
+      "art-6",
+      "Artículo 6. De los presupuestos de los entes referidos "
+    ],
+    [
+      "BOE-A-2002-25411",
+      "title3",
+      "art-19",
+      "Artículo 19. Bases y coordinación de la planificación g"
+    ],
+    [
+      "BOE-A-2002-25411",
+      "title3",
+      "art-20",
+      "Artículo 20. Oferta de empleo público."
+    ],
+    [
+      "BOE-A-2002-25411",
       "title3",
       "art-34",
       "Artículo 34. Requisitos para la determinación o modific"
@@ -31539,6 +31677,24 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title4",
       "art-16",
       "Artículo 16. Ámbito y domicilio."
+    ],
+    [
+      "BOE-A-2002-24906",
+      "title5",
+      "art-110",
+      "Artículo 110. Naturaleza y órganos que lo integran."
+    ],
+    [
+      "BOE-A-2002-22542",
+      "title2",
+      "art-2",
+      "Artículo 2. Ámbito, alcance y domicilio."
+    ],
+    [
+      "BOE-A-2002-19488",
+      "title3",
+      "art-6",
+      "Artículo 6. Naturaleza."
     ]
   ],
   "radioelectrico": [
@@ -34115,6 +34271,18 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-organica-10-1995-de-",
       "Artículo primero. Modificación de la Ley Orgánica 10/19"
+    ],
+    [
+      "BOE-A-2002-22187",
+      "title2",
+      "art-6",
+      "Artículo 6. Retirada del vehículo."
+    ],
+    [
+      "BOE-A-2002-13758",
+      "title7",
+      "art-44",
+      "Artículo 44. Concurrencia de infracciones y sanciones."
     ]
   ],
   "ratificando": [
@@ -34461,6 +34629,18 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "art-2",
       "Artículo 2. Beneficiarios."
+    ],
+    [
+      "BOE-A-2002-19803",
+      "title1",
+      "art-4",
+      "Artículo 4. Cancillería de la Orden."
+    ],
+    [
+      "BOE-A-2002-9969",
+      "title2",
+      "art-20-bis",
+      "Artículo 20 bis. Impuesto Complementario."
     ]
   ],
   "ratificarla": [
@@ -35185,6 +35365,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-58-2003-de-17-de-dicie",
       "Artículo único. Modificación de la Ley 58/2003, de 17 d"
+    ],
+    [
+      "BOE-A-2002-20823",
+      "title1",
+      "articulo-segundo",
+      "Artículo segundo."
     ]
   ],
   "rato": [
@@ -37783,6 +37969,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title3",
       "art-14",
       "Artículo 14. Actividades a realizar durante los accesos"
+    ],
+    [
+      "BOE-A-2002-25411",
+      "title6",
+      "art-63",
+      "Artículo 63. Cuantificación de la tasa por reserva del "
     ]
   ],
   "rastreo": [
@@ -39459,6 +39651,18 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "art-2",
       "Artículo 2. Procedimiento de concesión directa y razone"
+    ],
+    [
+      "BOE-A-2002-9969",
+      "title2",
+      "art-24",
+      "Artículo 24. Normativa aplicable y exacción del Impuest"
+    ],
+    [
+      "BOE-A-2002-9969",
+      "title2",
+      "art-25",
+      "Artículo 25. Normativa aplicable y exacción del Impuest"
     ]
   ],
   "radioavisos": [
@@ -40291,6 +40495,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title6",
       "art-63",
       "Artículo 63. Cuantificación de la tasa por reserva del "
+    ],
+    [
+      "BOE-A-2002-25411",
+      "title6",
+      "art-63",
+      "Artículo 63. Cuantificación de la tasa por reserva del "
     ]
   ],
   "rasantes": [
@@ -40833,6 +41043,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title3",
       "art-36",
       "Artículo 36. Junta general de acreedores."
+    ],
+    [
+      "BOE-A-2002-20823",
+      "title1",
+      "articulo-primero",
+      "Artículo primero."
     ]
   ],
   "raspadura": [
@@ -41520,6 +41736,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
     ],
     [
       "BOE-A-2003-23935",
+      "title6",
+      "art-63",
+      "Artículo 63. Cuantificación de la tasa por reserva del "
+    ],
+    [
+      "BOE-A-2002-25411",
       "title6",
       "art-63",
       "Artículo 63. Cuantificación de la tasa por reserva del "
@@ -42251,6 +42473,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title6",
       "art-63",
       "Artículo 63. Cuantificación de la tasa por reserva del "
+    ],
+    [
+      "BOE-A-2002-25411",
+      "title6",
+      "art-63",
+      "Artículo 63. Cuantificación de la tasa por reserva del "
     ]
   ],
   "ralentizaran": [
@@ -42617,6 +42845,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title6",
       "art-63",
       "Artículo 63. Cuantificación de la tasa por reserva del "
+    ],
+    [
+      "BOE-A-2002-25411",
+      "title6",
+      "art-63",
+      "Artículo 63. Cuantificación de la tasa por reserva del "
     ]
   ],
   "radiolocalizacion": [
@@ -42733,6 +42967,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title6",
       "art-63",
       "Artículo 63. Cuantificación de la tasa por reserva del "
+    ],
+    [
+      "BOE-A-2002-25411",
+      "title6",
+      "art-63",
+      "Artículo 63. Cuantificación de la tasa por reserva del "
     ]
   ],
   "radioenlace": [
@@ -42840,6 +43080,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
     ],
     [
       "BOE-A-2003-23935",
+      "title6",
+      "art-63",
+      "Artículo 63. Cuantificación de la tasa por reserva del "
+    ],
+    [
+      "BOE-A-2002-25411",
       "title6",
       "art-63",
       "Artículo 63. Cuantificación de la tasa por reserva del "
@@ -43111,6 +43357,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title6",
       "art-63",
       "Artículo 63. Cuantificación de la tasa por reserva del "
+    ],
+    [
+      "BOE-A-2002-25411",
+      "title6",
+      "art-63",
+      "Artículo 63. Cuantificación de la tasa por reserva del "
     ]
   ],
   "radioenlaces": [
@@ -43218,6 +43470,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
     ],
     [
       "BOE-A-2003-23935",
+      "title6",
+      "art-63",
+      "Artículo 63. Cuantificación de la tasa por reserva del "
+    ],
+    [
+      "BOE-A-2002-25411",
       "title6",
       "art-63",
       "Artículo 63. Cuantificación de la tasa por reserva del "
@@ -43340,6 +43598,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
     ],
     [
       "BOE-A-2003-23935",
+      "title6",
+      "art-63",
+      "Artículo 63. Cuantificación de la tasa por reserva del "
+    ],
+    [
+      "BOE-A-2002-25411",
       "title6",
       "art-63",
       "Artículo 63. Cuantificación de la tasa por reserva del "
@@ -44861,6 +45125,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title2",
       "art-6",
       "Artículo 6. Funciones."
+    ],
+    [
+      "BOE-A-2002-24906",
+      "title5",
+      "art-111",
+      "Artículo 111. Facultades del Consejo General."
     ]
   ],
   "radioinmunoensayo": [
@@ -50231,6 +50501,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title5",
       "art-31",
       "Artículo 31. Insignias de las Medallas del Ejército, Na"
+    ],
+    [
+      "BOE-A-2002-19803",
+      "title1",
+      "art-11",
+      "Artículo 11. Descripción de insignias."
     ]
   ],
   "ramets": [
@@ -50245,6 +50521,14 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title2",
       "art-7",
       "Artículo 7. Registro nacional y Catálogo nacional de ma"
+    ]
+  ],
+  "radiocasettes": [
+    [
+      "BOE-A-2002-22187",
+      "title2",
+      "art-3",
+      "Artículo 3. Obligaciones del titular del aparcamiento."
     ]
   ]
 };

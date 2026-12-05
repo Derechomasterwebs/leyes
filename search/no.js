@@ -13467,6 +13467,18 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title2",
       "art-8",
       "Artículo 8. Faltas graves."
+    ],
+    [
+      "BOE-A-2002-13981",
+      "title3",
+      "art-18",
+      "Artículo 18. Presentación de pruebas y documentos."
+    ],
+    [
+      "BOE-A-2002-13981",
+      "title10",
+      "art-60",
+      "Artículo 60. Fundamentación de la solicitud de nulidad "
     ]
   ],
   "normalidad": [
@@ -18539,6 +18551,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title7",
       "art-64",
       "Artículo 64. Procedimiento de inscripción."
+    ],
+    [
+      "BOE-A-2002-20823",
+      "title1",
+      "articulo-primero",
+      "Artículo primero."
     ]
   ],
   "notificacion": [
@@ -24529,6 +24547,18 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title1",
       "art-3",
       "Artículo 3. Control jurisdiccional."
+    ],
+    [
+      "BOE-A-2002-20823",
+      "title1",
+      "articulo-primero",
+      "Artículo primero."
+    ],
+    [
+      "BOE-A-2002-20823",
+      "title1",
+      "articulo-tercero",
+      "Artículo tercero."
     ]
   ],
   "notaria": [
@@ -26757,6 +26787,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title2",
       "art-53",
       "Artículo 53. Trabajo."
+    ],
+    [
+      "BOE-A-2002-10337",
+      "title2",
+      "art-17",
+      "Artículo 17. Indemnizaciones por gastos de viaje."
     ]
   ],
   "noventa": [
@@ -35409,6 +35445,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title1",
       "art-12",
       "Artículo 12. Impuesto General Indirecto Canario y Arbit"
+    ],
+    [
+      "BOE-A-2002-25411",
+      "title3",
+      "art-31",
+      "Artículo 31. Prohibición de ingresos atípicos."
     ]
   ],
   "nombraran": [
@@ -36427,6 +36469,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title1",
       "art-17",
       "Artículo 17. Normas especiales para las sociedades de c"
+    ],
+    [
+      "BOE-A-2002-18533",
+      "title2",
+      "art-2",
+      "Artículo 2. Requisitos para el reconocimiento."
     ]
   ],
   "nomenclatura": [
@@ -38919,6 +38967,18 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title3",
       "art-38",
       "Artículo 38. Exacción por la Comunidad Foral de Navarra"
+    ],
+    [
+      "BOE-A-2002-24906",
+      "title5",
+      "art-111",
+      "Artículo 111. Facultades del Consejo General."
+    ],
+    [
+      "BOE-A-2002-9969",
+      "title2",
+      "art-31",
+      "Artículo 31. Exacción del Impuesto."
     ]
   ],
   "nombrarle": [
@@ -44095,6 +44155,30 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title8",
       "art-97",
       "Artículo 97. Bases y tipos de cotización a la Seguridad"
+    ],
+    [
+      "BOE-A-2002-25411",
+      "title8",
+      "art-81",
+      "Artículo 81. Bases y tipos de cotización a la Seguridad"
+    ],
+    [
+      "BOE-A-2002-21672",
+      "title1",
+      "art-3",
+      "Artículo 3. Niveles de competencia lingüística acredita"
+    ],
+    [
+      "BOE-A-2002-18099",
+      "title1",
+      "art-4",
+      "Artículo 4. Clasificación de las tensiones. Frecuencia "
+    ],
+    [
+      "BOE-A-2002-18099",
+      "title1",
+      "art-14",
+      "Artículo 14. Especificaciones particulares y Proyectos "
     ]
   ],
   "nominados": [
@@ -44159,6 +44243,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title1",
       "articulo-sexto",
       "Artículo sexto."
+    ],
+    [
+      "BOE-A-2002-20823",
+      "title1",
+      "articulo-primero",
+      "Artículo primero."
     ]
   ],
   "nombraron": [
@@ -44825,6 +44915,30 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title7",
       "art-58-bis",
       "Artículo 58 bis. Composición integra del expediente adm"
+    ],
+    [
+      "BOE-A-2002-13981",
+      "title3",
+      "art-17",
+      "Artículo 17. Presentación y contenido del escrito de op"
+    ],
+    [
+      "BOE-A-2002-13981",
+      "title3",
+      "art-18",
+      "Artículo 18. Presentación de pruebas y documentos."
+    ],
+    [
+      "BOE-A-2002-13981",
+      "title10",
+      "art-58",
+      "Artículo 58. Contenido de la solicitud de nulidad o cad"
+    ],
+    [
+      "BOE-A-2002-13981",
+      "title10",
+      "art-60",
+      "Artículo 60. Fundamentación de la solicitud de nulidad "
     ]
   ],
   "notifican": [
@@ -45335,6 +45449,24 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title1",
       "art-7",
       "Artículo 7. Utilización."
+    ],
+    [
+      "BOE-A-2003-1211",
+      "title4",
+      "art-19",
+      "Artículo 19. Asamblea General de colegiados."
+    ],
+    [
+      "BOE-A-2002-18099",
+      "title1",
+      "art-2",
+      "Artículo 2. Campo de aplicación."
+    ],
+    [
+      "BOE-A-2002-18099",
+      "title1",
+      "art-4",
+      "Artículo 4. Clasificación de las tensiones. Frecuencia "
     ]
   ],
   "notificados": [
@@ -46479,6 +46611,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title5",
       "art-49",
       "Artículo 49. Normas de funcionamiento."
+    ],
+    [
+      "BOE-A-2002-18533",
+      "title2",
+      "art-2",
+      "Artículo 2. Requisitos para el reconocimiento."
     ]
   ],
   "norte": [
@@ -51081,6 +51219,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title3",
       "art-13",
       "Artículo 13. Obligaciones de los Académicos de Número."
+    ],
+    [
+      "BOE-A-2002-24906",
+      "title2",
+      "art-2",
+      "Artículo 2. Reglas generales del ejercicio profesional."
     ]
   ],
   "nombro": [
@@ -52187,6 +52331,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title4",
       "art-15",
       "Artículo 15. Funciones."
+    ],
+    [
+      "BOE-A-2002-22542",
+      "title4",
+      "art-15",
+      "Artículo 15. Funciones."
     ]
   ],
   "notorios": [
@@ -52339,6 +52489,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title3",
       "art-15",
       "Artículo 15. Nombramiento de los árbitros."
+    ],
+    [
+      "BOE-A-2002-24906",
+      "title3",
+      "art-18",
+      "Artículo 18. Decanos y Colegiados de Honor."
     ]
   ],
   "nominas": [
@@ -53191,6 +53347,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title7",
       "art-93",
       "Artículo 93. Sistema de precios de referencia."
+    ],
+    [
+      "BOE-A-2002-13981",
+      "title5",
+      "art-31",
+      "Artículo 31. Transmisión parcial."
     ]
   ],
   "notificando": [
@@ -53571,6 +53733,18 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title2",
       "art-13",
       "Artículo 13. Obligaciones administrativas."
+    ],
+    [
+      "BOE-A-2002-20823",
+      "title1",
+      "articulo-primero",
+      "Artículo primero."
+    ],
+    [
+      "BOE-A-2002-13981",
+      "title5",
+      "art-34",
+      "Artículo 34. Procedimiento de inscripción."
     ]
   ],
   "notificarla": [
@@ -53717,6 +53891,18 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title4",
       "art-41",
       "Artículo 41. Revisión de los actos en vía administrativ"
+    ],
+    [
+      "BOE-A-2002-15542",
+      "title2",
+      "art-5",
+      "Artículo 5. Comprobación y resolución."
+    ],
+    [
+      "BOE-A-2002-15542",
+      "title3",
+      "art-9",
+      "Artículo 9. Comprobación y resolución."
     ]
   ],
   "nocivos": [
@@ -54391,6 +54577,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title7",
       "art-21",
       "Artículo 21. Presencia de organismos nocivos."
+    ],
+    [
+      "BOE-A-2002-13758",
+      "title2",
+      "art-12-bis",
+      "Artículo 12 bis. Obligaciones de información sobre segu"
     ]
   ],
   "notifica": [
@@ -54591,6 +54783,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title5",
       "art-122",
       "Artículo 122. Modificación del texto refundido de la Le"
+    ],
+    [
+      "BOE-A-2002-24906",
+      "title3",
+      "art-36",
+      "Artículo 36. Autorización de la publicidad."
     ]
   ],
   "notificante": [
@@ -55885,6 +56083,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title6",
       "art-61",
       "Artículo 61. Actualización de las tarifas por transmisi"
+    ],
+    [
+      "BOE-A-2002-25411",
+      "title6",
+      "art-61",
+      "Artículo 61. Actualización de las tarifas por transmisi"
     ]
   ],
   "novaciones": [
@@ -56417,6 +56621,18 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title3",
       "art-59",
       "Artículo 59. Modificación del texto refundido de la Ley"
+    ],
+    [
+      "BOE-A-2002-25411",
+      "title2",
+      "art-13",
+      "Artículo 13. Módulo económico de distribución de fondos"
+    ],
+    [
+      "BOE-A-2002-25411",
+      "title3",
+      "art-26",
+      "Artículo 26. Retribuciones del personal de las Fuerzas "
     ]
   ],
   "notifico": [
@@ -59207,6 +59423,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title8",
       "art-97",
       "Artículo 97. Bases y tipos de cotización a la Seguridad"
+    ],
+    [
+      "BOE-A-2002-25411",
+      "title8",
+      "art-81",
+      "Artículo 81. Bases y tipos de cotización a la Seguridad"
     ]
   ],
   "noia": [
@@ -60653,6 +60875,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title2",
       "art-30",
       "Artículo 30. Forma y contenido mínimo del contrato."
+    ],
+    [
+      "BOE-A-2002-20823",
+      "title1",
+      "articulo-primero",
+      "Artículo primero."
     ]
   ],
   "nombrandosele": [
@@ -60683,6 +60911,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title2",
       "art-4",
       "Artículo 4. Modificaciones de la Ley 34/2002, de 11 de "
+    ],
+    [
+      "BOE-A-2002-13758",
+      "title2",
+      "art-8",
+      "Artículo 8. Restricciones a la prestación de servicios "
     ]
   ],
   "nombran": [
@@ -61377,6 +61611,14 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title1",
       "art-1",
       "Artículo 1. Ámbito de aplicación."
+    ]
+  ],
+  "notacion": [
+    [
+      "BOE-A-2002-13981",
+      "title2",
+      "art-2",
+      "Artículo 2. Representación de la marca."
     ]
   ]
 };

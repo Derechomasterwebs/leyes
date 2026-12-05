@@ -46,5 +46,13 @@ window.BOE_SEARCH_SHARDS["10"] = {
       "art-12-3",
       "Artículo 12. Información que deberá figurar en el instr"
     ]
+  ],
+  "1000v": [
+    [
+      "BOE-A-2002-18099",
+      "title1",
+      "art-4",
+      "Artículo 4. Clasificación de las tensiones. Frecuencia "
+    ]
   ]
 };

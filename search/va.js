@@ -14749,6 +14749,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title6",
       "art-15",
       "Artículo 15. Medidas por razones de orden público, segu"
+    ],
+    [
+      "BOE-A-2002-25419",
+      "title1",
+      "art-4",
+      "Artículo 4. Determinación de los costes previstos para "
     ]
   ],
   "validaciones": [
@@ -19207,6 +19213,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "articulo-quinto",
       "Artículo quinto."
+    ],
+    [
+      "BOE-A-2002-25419",
+      "title1",
+      "art-4",
+      "Artículo 4. Determinación de los costes previstos para "
     ]
   ],
   "variables": [
@@ -23465,6 +23477,18 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title7",
       "art-42",
       "Artículo 42. Procedimiento."
+    ],
+    [
+      "BOE-A-2003-1211",
+      "title6",
+      "art-33",
+      "Artículo 33. Competencia y procedimiento."
+    ],
+    [
+      "BOE-A-2002-20823",
+      "title1",
+      "articulo-tercero",
+      "Artículo tercero."
     ]
   ],
   "valoraciones": [
@@ -26725,6 +26749,18 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title4",
       "art-41",
       "Artículo 41. Plan Nacional de Actuaciones Prioritarias "
+    ],
+    [
+      "BOE-A-2002-25419",
+      "title1",
+      "art-4",
+      "Artículo 4. Determinación de los costes previstos para "
+    ],
+    [
+      "BOE-A-2002-10228",
+      "title1",
+      "art-3",
+      "Artículo 3. Requisitos generales exigibles a los fabric"
     ]
   ],
   "vagones": [
@@ -31087,6 +31123,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title4",
       "art-42",
       "Artículo 42. Arbitraje."
+    ],
+    [
+      "BOE-A-2002-13981",
+      "title9",
+      "art-54",
+      "Artículo 54. Consulta pública de expedientes."
     ]
   ],
   "varien": [
@@ -31287,6 +31329,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title2",
       "art-9",
       "Artículo 9. Ampliación del ámbito de actuación."
+    ],
+    [
+      "BOE-A-2002-18099",
+      "title1",
+      "art-26",
+      "Artículo 26. Normas de referencia."
     ]
   ],
   "validas": [
@@ -32533,6 +32581,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title4",
       "art-22",
       "Artículo 22. Solicitudes múltiples."
+    ],
+    [
+      "BOE-A-2002-15766",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "variaran": [
@@ -33706,6 +33760,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
     ],
     [
       "BOE-A-2003-23935",
+      "title6",
+      "art-60",
+      "Artículo 60. Impuesto sobre Bienes Inmuebles."
+    ],
+    [
+      "BOE-A-2002-25411",
       "title6",
       "art-60",
       "Artículo 60. Impuesto sobre Bienes Inmuebles."
@@ -35763,6 +35823,18 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title5",
       "art-111",
       "Artículo 111. Declaración de interés general de determi"
+    ],
+    [
+      "BOE-A-2002-25411",
+      "title7",
+      "art-80",
+      "Artículo 80. Fondos de Compensación Interterritorial."
+    ],
+    [
+      "BOE-A-2002-17522",
+      "title1",
+      "art-4",
+      "Artículo 4. Representación institucional territorial."
     ]
   ],
   "valenciana": [
@@ -36497,6 +36569,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title2",
       "art-5",
       "Artículo 5. Ámbito territorial de los colegios."
+    ],
+    [
+      "BOE-A-2002-25411",
+      "title1",
+      "art-6",
+      "Artículo 6. De los presupuestos de los entes referidos "
     ]
   ],
   "valenciano": [
@@ -37512,6 +37590,18 @@ window.BOE_SEARCH_SHARDS["va"] = {
     ],
     [
       "BOE-A-2003-23935",
+      "title6",
+      "art-63",
+      "Artículo 63. Cuantificación de la tasa por reserva del "
+    ],
+    [
+      "BOE-A-2002-25411",
+      "title6",
+      "art-62",
+      "Artículo 62. Tasas."
+    ],
+    [
+      "BOE-A-2002-25411",
       "title6",
       "art-63",
       "Artículo 63. Cuantificación de la tasa por reserva del "
@@ -39285,6 +39375,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title6",
       "art-86",
       "Artículo 86. Falta de presentación de declaraciones."
+    ],
+    [
+      "BOE-A-2002-9969",
+      "title2",
+      "art-29",
+      "Artículo 29. Gestión e inspección del Impuesto."
     ]
   ],
   "variedades": [
@@ -40845,6 +40941,18 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title5",
       "art-46",
       "Artículo 46. Indicación de los análisis genéticos."
+    ],
+    [
+      "BOE-A-2002-21672",
+      "title1",
+      "art-3",
+      "Artículo 3. Niveles de competencia lingüística acredita"
+    ],
+    [
+      "BOE-A-2002-15766",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "vaselina": [
@@ -41133,6 +41241,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title2",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2002-11706",
+      "title1",
+      "art-2",
+      "Artículo 2. Servicios esenciales de la comunidad."
     ]
   ],
   "valle": [
@@ -45517,6 +45631,18 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title3",
       "art-31",
       "Artículo 31. Línea directa de ayuda a personas físicas "
+    ],
+    [
+      "BOE-A-2002-9969",
+      "title2",
+      "art-22",
+      "Artículo 22. Exacción del Impuesto."
+    ],
+    [
+      "BOE-A-2002-9969",
+      "title3",
+      "art-48",
+      "Artículo 48. Principios generales."
     ]
   ],
   "vall": [
@@ -46007,6 +46133,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2002-17522",
+      "title1",
+      "art-4",
+      "Artículo 4. Representación institucional territorial."
     ]
   ],
   "valoran": [
@@ -46162,6 +46294,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
     ],
     [
       "BOE-A-2003-23935",
+      "title6",
+      "art-63",
+      "Artículo 63. Cuantificación de la tasa por reserva del "
+    ],
+    [
+      "BOE-A-2002-25411",
       "title6",
       "art-63",
       "Artículo 63. Cuantificación de la tasa por reserva del "
@@ -47743,6 +47881,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title6",
       "art-63",
       "Artículo 63. Cuantificación de la tasa por reserva del "
+    ],
+    [
+      "BOE-A-2002-25411",
+      "title6",
+      "art-63",
+      "Artículo 63. Cuantificación de la tasa por reserva del "
     ]
   ],
   "vano": [
@@ -48435,6 +48579,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-7-1985-de-2-de-abril",
       "Artículo primero. Modificación de la Ley 7/1985, de 2 d"
+    ],
+    [
+      "BOE-A-2002-9969",
+      "title2",
+      "art-25",
+      "Artículo 25. Normativa aplicable y exacción del Impuest"
     ]
   ],
   "valija": [

@@ -3669,6 +3669,12 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title2",
       "art-20",
       "Artículo 20. Prestaciones en beneficio de la comunidad."
+    ],
+    [
+      "BOE-A-2002-21672",
+      "title1",
+      "art-3",
+      "Artículo 3. Niveles de competencia lingüística acredita"
     ]
   ],
   "flexible": [
@@ -4271,6 +4277,12 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title2",
       "art-25",
       "Artículo 25. Internamiento en régimen semiabierto."
+    ],
+    [
+      "BOE-A-2002-13972",
+      "title1",
+      "art-1",
+      "Artículo 1. Jubilación flexible."
     ]
   ],
   "flora": [
@@ -5065,6 +5077,18 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title3",
       "art-40",
       "Artículo 40. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2002-12994",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2002-9576",
+      "title1",
+      "art-1",
+      "Artículo 1. Aprobación."
     ]
   ],
   "flagrante": [
@@ -5337,6 +5361,18 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title7",
       "art-46",
       "Artículo 46. Otros invitados y funcionarios de la organ"
+    ],
+    [
+      "BOE-A-2002-20823",
+      "title1",
+      "articulo-segundo",
+      "Artículo segundo."
+    ],
+    [
+      "BOE-A-2002-20823",
+      "title1",
+      "articulo-tercero",
+      "Artículo tercero."
     ]
   ],
   "fluvial": [
@@ -9781,6 +9817,18 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title1",
       "art-5",
       "Artículo 5. Impuesto sobre los Gases Fluorados de Efect"
+    ],
+    [
+      "BOE-A-2002-9969",
+      "title2",
+      "art-34",
+      "Artículo 34. Normativa aplicable y exacción del impuest"
+    ],
+    [
+      "BOE-A-2002-9969",
+      "title3",
+      "art-54-ter",
+      "Artículo 54 ter. Ajuste a consumo por el Impuesto sobre"
     ]
   ],
   "fluorado": [
@@ -10377,6 +10425,12 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title2",
       "art-18",
       "Artículo 18. Potestad normativa. Regulación del tráfico"
+    ],
+    [
+      "BOE-A-2002-21672",
+      "title1",
+      "art-3",
+      "Artículo 3. Niveles de competencia lingüística acredita"
     ]
   ],
   "flamenco": [
@@ -11591,6 +11645,12 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title2",
       "art-6",
       "Artículo 6. Relación de cualificaciones y unidades de c"
+    ],
+    [
+      "BOE-A-2002-19803",
+      "title1",
+      "art-11",
+      "Artículo 11. Descripción de insignias."
     ]
   ],
   "flecha": [
@@ -11805,6 +11865,12 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title5",
       "art-32",
       "Artículo 32. Intervención ante delitos flagrantes."
+    ],
+    [
+      "BOE-A-2002-20823",
+      "title1",
+      "articulo-segundo",
+      "Artículo segundo."
     ]
   ],
   "flama": [

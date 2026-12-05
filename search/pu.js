@@ -21095,6 +21095,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title3",
       "art-4",
       "Artículo 4. Categorías de plantas de vivero."
+    ],
+    [
+      "BOE-A-2002-17870",
+      "title1",
+      "art-3",
+      "Articulo 3. Criterios de pureza."
     ]
   ],
   "puro": [
@@ -21831,6 +21837,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title2",
       "art-14",
       "Artículo 14. Informe anual de publicidad y comunicación"
+    ],
+    [
+      "BOE-A-2002-13758",
+      "title3",
+      "art-21",
+      "Artículo 21. Prohibición de comunicaciones comerciales "
     ]
   ],
   "publicara": [
@@ -27927,6 +27939,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title1",
       "articulo-quinto",
       "Artículo quinto."
+    ],
+    [
+      "BOE-A-2002-22542",
+      "title4",
+      "art-28",
+      "Artículo 28. Escrutinio y proclamación del resultado."
     ]
   ],
   "publicitaria": [
@@ -28343,6 +28361,24 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title5",
       "art-21",
       "Artículo 21. Personas responsables."
+    ],
+    [
+      "BOE-A-2002-13758",
+      "title7",
+      "art-37",
+      "Artículo 37. Responsables."
+    ],
+    [
+      "BOE-A-2002-13758",
+      "title7",
+      "art-40",
+      "Artículo 40. Graduación de la cuantía de las sanciones."
+    ],
+    [
+      "BOE-A-2002-12994",
+      "title1",
+      "art-4",
+      "Artículo 4. Régimen jurídico de protección."
     ]
   ],
   "pura": [
@@ -28693,6 +28729,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title1",
       "art-3",
       "Artículo 3. Clasificación zootécnica de las explotacion"
+    ],
+    [
+      "BOE-A-2002-24906",
+      "title5",
+      "art-111",
+      "Artículo 111. Facultades del Consejo General."
     ]
   ],
   "puntual": [
@@ -29397,6 +29439,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title5",
       "art-129",
       "Artículo 129. Modificación del texto refundido de la Le"
+    ],
+    [
+      "BOE-A-2002-24906",
+      "title5",
+      "art-102",
+      "Artículo 102. Quórum y adopción de acuerdos."
     ]
   ],
   "puestas": [
@@ -30723,6 +30771,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title3",
       "art-19",
       "Artículo 19. Resolución del procedimiento de concesión."
+    ],
+    [
+      "BOE-A-2002-18099",
+      "title1",
+      "art-14",
+      "Artículo 14. Especificaciones particulares y Proyectos "
     ]
   ],
   "publicaciones": [
@@ -33711,6 +33765,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title2",
       "art-5",
       "Artículo 5. Notas de condena relativas a españoles deri"
+    ],
+    [
+      "BOE-A-2002-20823",
+      "title1",
+      "articulo-primero",
+      "Artículo primero."
     ]
   ],
   "pueblos": [
@@ -35025,6 +35085,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title4",
       "art-16",
       "Artículo 16. Condecoración de la Cruz de Guerra."
+    ],
+    [
+      "BOE-A-2002-19803",
+      "title1",
+      "art-11",
+      "Artículo 11. Descripción de insignias."
     ]
   ],
   "pubica": [
@@ -37529,6 +37595,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title6",
       "art-57",
       "Artículo 57. Prescripción de acciones civiles."
+    ],
+    [
+      "BOE-A-2002-25411",
+      "title4",
+      "art-37",
+      "Artículo 37. Determinación inicial y cuantía de las pen"
     ]
   ],
   "publicandolos": [
@@ -40289,6 +40361,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title5",
       "art-129",
       "Artículo 129. Modificación del texto refundido de la Le"
+    ],
+    [
+      "BOE-A-2002-22542",
+      "title4",
+      "art-24",
+      "Artículo 24. Los vocales."
     ]
   ],
   "punible": [
@@ -40519,6 +40597,18 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title1",
       "articulo-tercero",
       "Artículo tercero."
+    ],
+    [
+      "BOE-A-2002-20823",
+      "title1",
+      "articulo-primero",
+      "Artículo primero."
+    ],
+    [
+      "BOE-A-2002-20823",
+      "title1",
+      "articulo-segundo",
+      "Artículo segundo."
     ]
   ],
   "pudiesen": [
@@ -41085,6 +41175,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title2",
       "art-60",
       "Artículo 60. Principios de la potestad disciplinaria."
+    ],
+    [
+      "BOE-A-2002-22542",
+      "title5",
+      "art-30",
+      "Artículo 30. Derechos de los colegiados."
     ]
   ],
   "pudiere": [
@@ -42513,6 +42609,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title2",
       "art-3",
       "Artículo 3. Beneficiarios."
+    ],
+    [
+      "BOE-A-2002-20823",
+      "title1",
+      "articulo-primero",
+      "Artículo primero."
     ]
   ],
   "puso": [
@@ -43385,6 +43487,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title3",
       "art-8",
       "Artículo 8. Académicos de Número por sección."
+    ],
+    [
+      "BOE-A-2002-22542",
+      "title4",
+      "art-26",
+      "Artículo 26. Convocatoria y celebración de las eleccion"
     ]
   ],
   "purificado": [
@@ -44623,6 +44731,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title5",
       "art-131",
       "Artículo 131. Modificación de la Ley 14/1986, de 25 de "
+    ],
+    [
+      "BOE-A-2003-1211",
+      "title3",
+      "art-12",
+      "Artículo 12. Obligaciones."
     ]
   ],
   "puntuaciones": [
@@ -47041,6 +47155,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title1",
       "art-5",
       "Artículo 5. Composición del Patronato del Museo Naciona"
+    ],
+    [
+      "BOE-A-2002-19803",
+      "title1",
+      "art-11",
+      "Artículo 11. Descripción de insignias."
     ]
   ],
   "pulpi": [
@@ -48101,6 +48221,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title2",
       "art-4",
       "Artículo 4. Presentación de las canales."
+    ],
+    [
+      "BOE-A-2002-19803",
+      "title1",
+      "art-11",
+      "Artículo 11. Descripción de insignias."
     ]
   ],
   "pulverizadoras": [
@@ -48375,6 +48501,22 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ]
+  ],
+  "pulida": [
+    [
+      "BOE-A-2002-19803",
+      "title1",
+      "art-11",
+      "Artículo 11. Descripción de insignias."
+    ]
+  ],
+  "punteadas": [
+    [
+      "BOE-A-2002-13981",
+      "title2",
+      "art-2",
+      "Artículo 2. Representación de la marca."
     ]
   ]
 };

@@ -197,6 +197,12 @@ window.BOE_SEARCH_SHARDS["rc"] = {
       "title7",
       "art-72",
       "Artículo 72. Participación de los municipios en los tri"
+    ],
+    [
+      "BOE-A-2002-25411",
+      "title7",
+      "art-65",
+      "Artículo 65. Participación de los municipios en los tri"
     ]
   ],
   "rcer": [

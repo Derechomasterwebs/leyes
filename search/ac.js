@@ -14425,6 +14425,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title4",
       "art-31",
       "Artículo 31. Registro y publicación."
+    ],
+    [
+      "BOE-A-2002-20823",
+      "title1",
+      "articulo-primero",
+      "Artículo primero."
     ]
   ],
   "acordar": [
@@ -32119,6 +32125,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title1",
       "art-5",
       "Artículo 5. Evaluación de los peligros que se derivan d"
+    ],
+    [
+      "BOE-A-2002-9855",
+      "title1",
+      "art-5",
+      "Artículo 5. Advertencia acústica."
     ]
   ],
   "actualizara": [
@@ -46969,6 +46981,18 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title1",
       "art-7",
       "Artículo 7. Procedimientos entre graneleros y terminale"
+    ],
+    [
+      "BOE-A-2002-24906",
+      "title5",
+      "art-78",
+      "Artículo 78. Modificaciones del ámbito territorial."
+    ],
+    [
+      "BOE-A-2002-20823",
+      "title1",
+      "articulo-primero",
+      "Artículo primero."
     ]
   ],
   "acordes": [
@@ -56111,6 +56135,18 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title1",
       "articulo-primero-modificacion-del-reglamento-general-sobre-c",
       "Artículo primero. Modificación del Reglamento general s"
+    ],
+    [
+      "BOE-A-2002-21671",
+      "title2",
+      "art-1",
+      "Artículo 1. Naturaleza y adscripción."
+    ],
+    [
+      "BOE-A-2002-21671",
+      "title5",
+      "art-11",
+      "Artículo 11. Centro de Estudios Históricos de Obras Púb"
     ]
   ],
   "acreditadas": [
@@ -63533,6 +63569,42 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title1",
       "art-2",
       "Artículo 2. Modificación del Real Decreto 263/1996, de "
+    ],
+    [
+      "BOE-A-2002-23037",
+      "title3",
+      "art-10",
+      "Artículo 10. Beneficiarios."
+    ],
+    [
+      "BOE-A-2002-23037",
+      "title3",
+      "art-12",
+      "Artículo 12. Cuantía de la pensión de jubilación parcia"
+    ],
+    [
+      "BOE-A-2002-13758",
+      "title2",
+      "art-15",
+      "Artículo 15. Responsabilidad de los prestadores de serv"
+    ],
+    [
+      "BOE-A-2002-13972",
+      "title1",
+      "art-7",
+      "Artículo 7. Régimen jurídico del convenio especial a su"
+    ],
+    [
+      "BOE-A-2002-13972",
+      "title1",
+      "art-9",
+      "Artículo 9. Cuantía de la pensión de incapacidad perman"
+    ],
+    [
+      "BOE-A-2002-13972",
+      "title1",
+      "art-10",
+      "Artículo 10. Cuantía de la pensión de jubilación para t"
     ]
   ],
   "aceptado": [
@@ -64895,6 +64967,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title3",
       "art-31",
       "Artículo 31. Exacción del impuesto."
+    ],
+    [
+      "BOE-A-2002-9969",
+      "title2",
+      "art-25",
+      "Artículo 25. Normativa aplicable y exacción del Impuest"
     ]
   ],
   "acotado": [
@@ -72571,6 +72649,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2002-10228",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "accesibles": [
@@ -74575,6 +74659,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title2",
       "art-11",
       "Artículo 11. Activación de terminales de Inmarsat."
+    ],
+    [
+      "BOE-A-2002-20823",
+      "title1",
+      "articulo-primero",
+      "Artículo primero."
     ]
   ],
   "activados": [
@@ -80609,6 +80699,18 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title1",
       "art-2",
       "Artículo 2. Acreditación de la minusvalía."
+    ],
+    [
+      "BOE-A-2003-1211",
+      "title3",
+      "art-8",
+      "Artículo 8. Procedimiento de incorporación."
+    ],
+    [
+      "BOE-A-2002-18533",
+      "title2",
+      "art-2",
+      "Artículo 2. Requisitos para el reconocimiento."
     ]
   ],
   "aceptada": [
@@ -88825,6 +88927,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title6",
       "art-51",
       "Artículo 51. Descripción común y uso de las condecoraci"
+    ],
+    [
+      "BOE-A-2002-20823",
+      "title1",
+      "articulo-primero",
+      "Artículo primero."
     ]
   ],
   "acumular": [
@@ -89259,6 +89367,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title3",
       "art-31",
       "Artículo 31. Exacción del impuesto."
+    ],
+    [
+      "BOE-A-2002-9969",
+      "title2",
+      "art-25",
+      "Artículo 25. Normativa aplicable y exacción del Impuest"
     ]
   ],
   "acumularlo": [
@@ -96863,6 +96977,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title3",
       "art-24",
       "Artículo 24. Sanciones."
+    ],
+    [
+      "BOE-A-2002-24154",
+      "title1",
+      "art-2",
+      "Artículo 2. Funciones."
     ]
   ],
   "actuara": [
@@ -98873,6 +98993,18 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title1",
       "art-9",
       "Artículo 9. Obligaciones de los beneficiarios."
+    ],
+    [
+      "BOE-A-2002-19488",
+      "title3",
+      "art-8",
+      "Artículo 8. Competencia y funciones."
+    ],
+    [
+      "BOE-A-2002-13981",
+      "title10",
+      "art-58",
+      "Artículo 58. Contenido de la solicitud de nulidad o cad"
     ]
   ],
   "acusar": [
@@ -104087,6 +104219,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title3",
       "art-14",
       "Artículo 14. Retenciones e ingresos a cuenta por determ"
+    ],
+    [
+      "BOE-A-2002-9969",
+      "title2",
+      "art-10",
+      "Artículo 10. Retenciones e ingresos a cuenta por determ"
     ]
   ],
   "actualicen": [
@@ -106457,6 +106595,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title3",
       "art-23",
       "Artículo 23. Prestación de juramento o promesa."
+    ],
+    [
+      "BOE-A-2002-24906",
+      "title3",
+      "art-10",
+      "Artículo 10. Condiciones para el ejercicio de la Procur"
     ]
   ],
   "actualiza": [
@@ -108475,6 +108619,18 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title4",
       "art-21",
       "Artículo 21."
+    ],
+    [
+      "BOE-A-2002-10183",
+      "title1",
+      "art-3",
+      "Artículo 3. Enseñanzas militares de formación para la i"
+    ],
+    [
+      "BOE-A-2002-10183",
+      "title1",
+      "art-6",
+      "Artículo 6. Instrucción y adiestramiento."
     ]
   ],
   "acuatico": [
@@ -109595,6 +109751,18 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title1",
       "art-3",
       "Artículo 3. Definición."
+    ],
+    [
+      "BOE-A-2002-15766",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2002-13981",
+      "title5",
+      "art-34",
+      "Artículo 34. Procedimiento de inscripción."
     ]
   ],
   "actuariales": [
@@ -112291,6 +112459,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title5",
       "art-24",
       "Artículo 24. Publicación de la concesión e imposición d"
+    ],
+    [
+      "BOE-A-2002-20823",
+      "title1",
+      "articulo-primero",
+      "Artículo primero."
     ]
   ],
   "acompanando": [
@@ -120971,6 +121145,18 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title1",
       "art-10",
       "Artículo 10. Contenido."
+    ],
+    [
+      "BOE-A-2002-13981",
+      "title9",
+      "art-47",
+      "Artículo 47. Solicitud de restablecimiento de derechos."
+    ],
+    [
+      "BOE-A-2002-10337",
+      "title3",
+      "art-21",
+      "Artículo 21. Pago de las indemnizaciones por desplazami"
     ]
   ],
   "actor": [
@@ -122703,6 +122889,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title7",
       "art-36",
       "Artículo 36. Competencias de las Juntas Rectoras."
+    ],
+    [
+      "BOE-A-2002-15888",
+      "title1",
+      "art-8",
+      "Artículo 8. Informaciones y comunicaciones."
     ]
   ],
   "acreditando": [
@@ -123569,6 +123761,18 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title1",
       "art-5",
       "Artículo 5. Requisitos de los centros."
+    ],
+    [
+      "BOE-A-2002-20823",
+      "title1",
+      "articulo-primero",
+      "Artículo primero."
+    ],
+    [
+      "BOE-A-2002-13972",
+      "title1",
+      "art-4",
+      "Artículo 4. Reducción de los coeficientes reductores en"
     ]
   ],
   "acogiendose": [
@@ -124107,6 +124311,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title1",
       "art-7",
       "Artículo 7. Procedimientos entre graneleros y terminale"
+    ],
+    [
+      "BOE-A-2002-13758",
+      "title5",
+      "art-31",
+      "Artículo 31. Legitimación activa."
     ]
   ],
   "aclaraciones": [
@@ -124961,6 +125171,18 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title4",
       "art-32",
       "Artículo 32. Derechos y obligaciones de los mutualistas"
+    ],
+    [
+      "BOE-A-2002-22542",
+      "title4",
+      "art-11",
+      "Artículo 11. Desarrollo de las sesiones."
+    ],
+    [
+      "BOE-A-2002-18099",
+      "title1",
+      "art-29",
+      "Artículo 29. Guía técnica."
     ]
   ],
   "acaezcan": [
@@ -126009,6 +126231,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title2",
       "art-3",
       "Artículo 3. Elementos que integran la infraestructura f"
+    ],
+    [
+      "BOE-A-2002-18099",
+      "title1",
+      "art-15",
+      "Artículo 15. Acometidas e instalaciones de enlace."
     ]
   ],
   "acabadas": [
@@ -127203,6 +127431,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title3",
       "art-28",
       "Artículo 28. Liquidación de entidades aseguradoras."
+    ],
+    [
+      "BOE-A-2002-24906",
+      "title5",
+      "art-112",
+      "Artículo 112. Recursos económicos del Consejo General."
     ]
   ],
   "acuse": [
@@ -127727,6 +127961,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title4",
       "art-23",
       "Artículo 23. Fecha de presentación de la solicitud."
+    ],
+    [
+      "BOE-A-2002-13758",
+      "title4",
+      "art-28",
+      "Artículo 28. Información posterior a la celebración del"
     ]
   ],
   "acuda": [
@@ -128653,6 +128893,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title5",
       "art-48",
       "Artículo 48. Méritos."
+    ],
+    [
+      "BOE-A-2002-20823",
+      "title1",
+      "articulo-primero",
+      "Artículo primero."
     ]
   ],
   "accidentales": [
@@ -130069,6 +130315,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title4",
       "articulo-decimoseptimo-modificacion-de-la-ley-2-1994-de-30-d",
       "Artículo decimoséptimo. Modificación de la Ley 2/1994, "
+    ],
+    [
+      "BOE-A-2003-1211",
+      "title6",
+      "art-33",
+      "Artículo 33. Competencia y procedimiento."
     ]
   ],
   "acogidas": [
@@ -135107,6 +135359,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title2",
       "art-1",
       "Artículo 1. Naturaleza jurídica y relaciones con la Adm"
+    ],
+    [
+      "BOE-A-2002-24906",
+      "title5",
+      "art-77",
+      "Artículo 77. Naturaleza y ámbito territorial."
     ]
   ],
   "aceites": [
@@ -138193,6 +138451,18 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title7",
       "art-59",
       "Artículo 59. Principios generales."
+    ],
+    [
+      "BOE-A-2002-13972",
+      "title1",
+      "art-1",
+      "Artículo 1. Jubilación flexible."
+    ],
+    [
+      "BOE-A-2002-10183",
+      "title1",
+      "art-11",
+      "Artículo 11. Carga lectiva y carga global."
     ]
   ],
   "acceden": [
@@ -138261,6 +138531,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title3",
       "art-23",
       "Artículo 23. Aportación de documentación."
+    ],
+    [
+      "BOE-A-2002-10183",
+      "title1",
+      "art-14",
+      "Artículo 14. Efectos del cumplimiento de los planes de "
     ]
   ],
   "acad": [
@@ -141317,6 +141593,18 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title1",
       "art-19",
       "Artículo 19. Prestaciones familiares de la Seguridad So"
+    ],
+    [
+      "BOE-A-2002-25411",
+      "title3",
+      "art-34",
+      "Artículo 34. Requisitos para la determinación o modific"
+    ],
+    [
+      "BOE-A-2002-25411",
+      "title6",
+      "art-60",
+      "Artículo 60. Impuesto sobre Bienes Inmuebles."
     ]
   ],
   "activaran": [
@@ -141491,6 +141779,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title3",
       "art-64",
       "Artículo 64. Concepto y requisitos."
+    ],
+    [
+      "BOE-A-2002-25411",
+      "title7",
+      "art-66",
+      "Artículo 66. Participación de las provincias, Comunidad"
     ]
   ],
   "accione": [
@@ -141933,6 +142227,24 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title3",
       "art-41",
       "Artículo 41. Procedimiento de renovación de la autoriza"
+    ],
+    [
+      "BOE-A-2002-20823",
+      "title1",
+      "articulo-primero",
+      "Artículo primero."
+    ],
+    [
+      "BOE-A-2002-20823",
+      "title1",
+      "articulo-segundo",
+      "Artículo segundo."
+    ],
+    [
+      "BOE-A-2002-20823",
+      "title1",
+      "articulo-tercero",
+      "Artículo tercero."
     ]
   ],
   "accediere": [
@@ -142761,6 +143073,24 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title1",
       "art-7",
       "Artículo 7. Acreditación de la situación legal de cese "
+    ],
+    [
+      "BOE-A-2002-20823",
+      "title1",
+      "articulo-primero",
+      "Artículo primero."
+    ],
+    [
+      "BOE-A-2002-20823",
+      "title1",
+      "articulo-segundo",
+      "Artículo segundo."
+    ],
+    [
+      "BOE-A-2002-20823",
+      "title1",
+      "articulo-tercero",
+      "Artículo tercero."
     ]
   ],
   "acusador": [
@@ -142949,6 +143279,18 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title1",
       "articulo-sexto",
       "Artículo sexto."
+    ],
+    [
+      "BOE-A-2002-20823",
+      "title1",
+      "articulo-primero",
+      "Artículo primero."
+    ],
+    [
+      "BOE-A-2002-20823",
+      "title1",
+      "articulo-segundo",
+      "Artículo segundo."
     ]
   ],
   "aceptare": [
@@ -144211,6 +144553,18 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title3",
       "art-36",
       "Artículo 36. Aprovechamientos forestales."
+    ],
+    [
+      "BOE-A-2002-19488",
+      "title3",
+      "art-47",
+      "Artículo 47. Financiación."
+    ],
+    [
+      "BOE-A-2002-18099",
+      "title1",
+      "art-18",
+      "Artículo 18. Ejecución y puesta en servicio de las inst"
     ]
   ],
   "accedieran": [
@@ -144821,6 +145175,18 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title5",
       "art-52",
       "Artículo 52. Envío del expediente administrativo objeto"
+    ],
+    [
+      "BOE-A-2002-24906",
+      "title5",
+      "art-116",
+      "Artículo 116. Recursos administrativos."
+    ],
+    [
+      "BOE-A-2002-24906",
+      "title5",
+      "art-117",
+      "Artículo 117. Especialidades en materia de recursos adm"
     ]
   ],
   "acumule": [
@@ -145443,6 +145809,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2002-13981",
+      "title2",
+      "art-3",
+      "Artículo 3. Lista de productos y servicios."
     ]
   ],
   "academia": [
@@ -146977,6 +147349,24 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title1",
       "art-4",
       "Artículo 4. Procedimiento de incorporación de nuevos u "
+    ],
+    [
+      "BOE-A-2002-24906",
+      "title3",
+      "art-30",
+      "Artículo 30. Sustitución en la representación."
+    ],
+    [
+      "BOE-A-2002-24244",
+      "title2",
+      "articulo-segundo-modificacion-de-la-ley-del-estatuto-de-los-",
+      "Artículo segundo. Modificación de la Ley del Estatuto d"
+    ],
+    [
+      "BOE-A-2002-22187",
+      "title2",
+      "art-3",
+      "Artículo 3. Obligaciones del titular del aparcamiento."
     ]
   ],
   "acentuarse": [
@@ -147617,6 +148007,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title4",
       "art-31",
       "Artículo 31. Medidas provisionales."
+    ],
+    [
+      "BOE-A-2002-9855",
+      "title1",
+      "art-5",
+      "Artículo 5. Advertencia acústica."
     ]
   ],
   "accidental": [
@@ -148785,6 +149181,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title3",
       "art-23",
       "Artículo 23. Identificación de las medidas de reparació"
+    ],
+    [
+      "BOE-A-2002-24154",
+      "title1",
+      "art-2",
+      "Artículo 2. Funciones."
     ]
   ],
   "actuante": [
@@ -151405,6 +151807,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title4",
       "art-14",
       "Artículo 14. Control y seguimiento de la utilización."
+    ],
+    [
+      "BOE-A-2002-13758",
+      "title4",
+      "art-27",
+      "Artículo 27. Obligaciones previas a la contratación."
     ]
   ],
   "actuarse": [
@@ -154569,6 +154977,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title6",
       "art-42",
       "Artículo 42. Modificación del Texto Refundido de la Ley"
+    ],
+    [
+      "BOE-A-2002-24906",
+      "title3",
+      "art-38",
+      "Artículo 38. Deberes específicos."
     ]
   ],
   "acarree": [
@@ -155151,6 +155565,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title7",
       "art-42",
       "Artículo 42. Procedimiento."
+    ],
+    [
+      "BOE-A-2002-23340",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "acabados": [
@@ -156043,6 +156463,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title2",
       "art-6",
       "Artículo 6. Reserva de plazas en las convocatorias de p"
+    ],
+    [
+      "BOE-A-2002-19487",
+      "title1",
+      "art-3",
+      "Artículo 3. Reserva de plazas para los militares profes"
     ]
   ],
   "acudan": [
@@ -156165,6 +156591,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title4",
       "art-46",
       "Artículo 46. Procedimiento electivo."
+    ],
+    [
+      "BOE-A-2002-22542",
+      "title4",
+      "art-27",
+      "Artículo 27. Mesa electoral y desarrollo de la votación"
     ]
   ],
   "acosada": [
@@ -156969,6 +157401,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title6",
       "art-43",
       "Artículo 43. Renuncia al diseño registrado."
+    ],
+    [
+      "BOE-A-2002-13981",
+      "title6",
+      "art-36",
+      "Artículo 36. Renuncia total o parcial de la marca."
     ]
   ],
   "acordare": [
@@ -157157,6 +157595,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title1",
       "articulo-cuarto-modificacion-de-la-ley-1-2000-de-7-de-enero-",
       "Artículo cuarto. Modificación de la Ley 1/2000, de 7 de"
+    ],
+    [
+      "BOE-A-2002-20823",
+      "title1",
+      "articulo-primero",
+      "Artículo primero."
     ]
   ],
   "acude": [
@@ -157519,6 +157963,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title4",
       "art-43",
       "Artículo 43. Reposición de avales y reservas técnicas."
+    ],
+    [
+      "BOE-A-2002-22542",
+      "title4",
+      "art-27",
+      "Artículo 27. Mesa electoral y desarrollo de la votación"
     ]
   ],
   "accesoriamente": [
@@ -158969,6 +159419,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title3",
       "art-5",
       "Artículo 5. Colegiación."
+    ],
+    [
+      "BOE-A-2002-22542",
+      "title7",
+      "art-36",
+      "Artículo 36. Infracciones."
     ]
   ],
   "aconsejare": [
@@ -160117,6 +160573,18 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title2",
       "articulo-vigesimo-primero-racionalizacion-de-los-costes-del-",
       "Artículo vigésimo primero. Racionalización de los coste"
+    ],
+    [
+      "BOE-A-2002-18099",
+      "title1",
+      "art-14",
+      "Artículo 14. Especificaciones particulares y Proyectos "
+    ],
+    [
+      "BOE-A-2002-18099",
+      "title1",
+      "art-15",
+      "Artículo 15. Acometidas e instalaciones de enlace."
     ]
   ],
   "actitud": [
@@ -162195,6 +162663,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title3",
       "art-40",
       "Artículo 40. Presentación de la solicitud de renovación"
+    ],
+    [
+      "BOE-A-2002-13981",
+      "title9",
+      "art-49",
+      "Artículo 49. Notificaciones y comunicaciones de la Ofic"
     ]
   ],
   "accionariales": [
@@ -163867,6 +164341,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title1",
       "art-3",
       "Artículo 3. Formación del enfermero especialista."
+    ],
+    [
+      "BOE-A-2002-21672",
+      "title1",
+      "art-3",
+      "Artículo 3. Niveles de competencia lingüística acredita"
     ]
   ],
   "acertadas": [
@@ -164053,6 +164533,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title7",
       "art-35",
       "Artículo 35. Cargaderos."
+    ],
+    [
+      "BOE-A-2002-18099",
+      "title1",
+      "art-10",
+      "Artículo 10. Tipos de suministro."
     ]
   ],
   "acopiados": [
@@ -165319,6 +165805,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title9",
       "art-43",
       "Artículo 43. Declaraciones de aceptación de las ofertas"
+    ],
+    [
+      "BOE-A-2002-13758",
+      "title4",
+      "art-28",
+      "Artículo 28. Información posterior a la celebración del"
     ]
   ],
   "aceros": [
@@ -165693,6 +166185,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title4",
       "art-21",
       "Artículo 21. Reglas para la denominación de venta de lo"
+    ],
+    [
+      "BOE-A-2003-1211",
+      "title6",
+      "art-33",
+      "Artículo 33. Competencia y procedimiento."
     ]
   ],
   "acompanarlas": [
@@ -166097,6 +166595,18 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title4",
       "art-28",
       "Artículo 28. Infracciones."
+    ],
+    [
+      "BOE-A-2002-9855",
+      "title1",
+      "art-2",
+      "Artículo 2. Calificación de los programas."
+    ],
+    [
+      "BOE-A-2002-9855",
+      "title1",
+      "art-5",
+      "Artículo 5. Advertencia acústica."
     ]
   ],
   "aclaratorio": [
@@ -166305,6 +166815,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title7",
       "art-27",
       "Artículo 27. Miembros y régimen de funcionamiento de la"
+    ],
+    [
+      "BOE-A-2002-22542",
+      "title4",
+      "art-26",
+      "Artículo 26. Convocatoria y celebración de las eleccion"
     ]
   ],
   "acusados": [
@@ -166421,6 +166937,18 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-de-enjuiciamiento-cr",
       "Artículo primero. Modificación de la Ley de Enjuiciamie"
+    ],
+    [
+      "BOE-A-2002-20823",
+      "title1",
+      "articulo-primero",
+      "Artículo primero."
+    ],
+    [
+      "BOE-A-2002-20823",
+      "title1",
+      "articulo-tercero",
+      "Artículo tercero."
     ]
   ],
   "acusadora": [
@@ -166489,6 +167017,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title7",
       "art-131",
       "Artículo 131. Emplazamiento de las partes ante el tribu"
+    ],
+    [
+      "BOE-A-2002-20823",
+      "title1",
+      "articulo-primero",
+      "Artículo primero."
     ]
   ],
   "acompanandolos": [
@@ -166685,6 +167219,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title3",
       "art-14",
       "Artículo 14. Celebración de actos procesales mediante p"
+    ],
+    [
+      "BOE-A-2002-20823",
+      "title1",
+      "articulo-primero",
+      "Artículo primero."
     ]
   ],
   "acusadores": [
@@ -168241,6 +168781,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title4",
       "art-15",
       "Artículo 15. Convocatorias y sesiones."
+    ],
+    [
+      "BOE-A-2003-1211",
+      "title4",
+      "art-19",
+      "Artículo 19. Asamblea General de colegiados."
     ]
   ],
   "actuare": [
@@ -170409,6 +170955,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title2",
       "art-5",
       "Artículo 5. Modificación del Reglamento del Dominio Púb"
+    ],
+    [
+      "BOE-A-2002-12994",
+      "title1",
+      "art-4",
+      "Artículo 4. Régimen jurídico de protección."
     ]
   ],
   "acampada": [
@@ -171883,6 +172435,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title41",
       "art-795",
       "Artículo 795."
+    ],
+    [
+      "BOE-A-2002-20823",
+      "title1",
+      "articulo-segundo",
+      "Artículo segundo."
     ]
   ],
   "acueductos": [
@@ -173475,6 +174033,18 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title1",
       "articulo-sexto",
       "Artículo sexto."
+    ],
+    [
+      "BOE-A-2002-20823",
+      "title1",
+      "articulo-primero",
+      "Artículo primero."
+    ],
+    [
+      "BOE-A-2002-20823",
+      "title1",
+      "articulo-segundo",
+      "Artículo segundo."
     ]
   ],
   "aconsejarse": [
@@ -174085,6 +174655,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title4",
       "art-28",
       "Artículo 28. Reuniones del Comité Ejecutivo."
+    ],
+    [
+      "BOE-A-2002-19488",
+      "title3",
+      "art-16",
+      "Artículo 16. Reuniones."
     ]
   ],
   "acataran": [
@@ -174451,6 +175027,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title7",
       "art-29",
       "Artículo 29. Condecoraciones."
+    ],
+    [
+      "BOE-A-2002-15090",
+      "title7",
+      "art-14",
+      "Artículo 14. Descripción de las condecoraciones corresp"
     ]
   ],
   "acolado": [
@@ -175285,6 +175867,20 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ]
+  ],
+  "acreditation": [
+    [
+      "BOE-A-2002-23340",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2002-23340",
+      "title3",
+      "art-10",
+      "Artículo 10. Entidades de certificación."
     ]
   ]
 };

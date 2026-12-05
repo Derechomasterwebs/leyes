@@ -3947,6 +3947,12 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title1",
       "art-6",
       "Artículo 6. Mesa de coordinación de adjudicaciones."
+    ],
+    [
+      "BOE-A-2002-24906",
+      "title5",
+      "art-98",
+      "Artículo 98. Atribuciones de la Junta de Gobierno."
     ]
   ],
   "goce": [
@@ -4513,6 +4519,12 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title2",
       "art-11",
       "Artículo 11. Cartas de garantía."
+    ],
+    [
+      "BOE-A-2002-13981",
+      "title3",
+      "art-17",
+      "Artículo 17. Presentación y contenido del escrito de op"
     ]
   ],
   "gozara": [
@@ -5259,6 +5271,18 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title2",
       "art-20",
       "Artículo 20. Prestaciones en beneficio de la comunidad."
+    ],
+    [
+      "BOE-A-2002-22542",
+      "title2",
+      "art-1",
+      "Artículo 1. Naturaleza, régimen jurídico y relaciones c"
+    ],
+    [
+      "BOE-A-2002-13981",
+      "title3",
+      "art-16",
+      "Artículo 16. Publicación de la solicitud."
     ]
   ],
   "gozan": [
@@ -6157,6 +6181,12 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title7",
       "art-31",
       "Artículo 31. El Comité de Deontología."
+    ],
+    [
+      "BOE-A-2002-13981",
+      "title10",
+      "art-60",
+      "Artículo 60. Fundamentación de la solicitud de nulidad "
     ]
   ],
   "gocen": [
@@ -9935,6 +9965,12 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title6",
       "art-62",
       "Artículo 62."
+    ],
+    [
+      "BOE-A-2002-12505",
+      "title1",
+      "art-5",
+      "Artículo 5. Rectificación de deficiencias."
     ]
   ],
   "gofrado": [
@@ -10147,6 +10183,12 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title6",
       "art-43",
       "Artículo 43. Faltas."
+    ],
+    [
+      "BOE-A-2002-24906",
+      "title4",
+      "art-65",
+      "Artículo 65. Infracciones muy graves."
     ]
   ],
   "gonadal": [
@@ -10315,6 +10357,14 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-organica-10-1995-de-",
       "Artículo primero. Modificación de la Ley Orgánica 10/19"
+    ]
+  ],
+  "gorro": [
+    [
+      "BOE-A-2003-1211",
+      "title2",
+      "art-6",
+      "Artículo 6. Uniforme profesional."
     ]
   ]
 };

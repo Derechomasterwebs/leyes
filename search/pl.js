@@ -14907,6 +14907,18 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "articulo-primero",
       "Artículo primero."
+    ],
+    [
+      "BOE-A-2003-1211",
+      "title4",
+      "art-21",
+      "Artículo 21. Órganos unipersonales."
+    ],
+    [
+      "BOE-A-2002-10183",
+      "title1",
+      "art-14",
+      "Artículo 14. Efectos del cumplimiento de los planes de "
     ]
   ],
   "plenamente": [
@@ -19413,6 +19425,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title3",
       "art-20",
       "Artículo 20. Oferta de empleo público."
+    ],
+    [
+      "BOE-A-2002-25411",
+      "title3",
+      "art-20",
+      "Artículo 20. Oferta de empleo público."
     ]
   ],
   "plantee": [
@@ -19709,6 +19727,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title4",
       "art-22",
       "Artículo 22. Potestad de los árbitros para decidir sobr"
+    ],
+    [
+      "BOE-A-2002-24906",
+      "title5",
+      "art-91",
+      "Artículo 91. Cese en el cargo."
     ]
   ],
   "planteara": [
@@ -20741,6 +20765,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title7",
       "art-59",
       "Artículo 59. Oposiciones a la concesión del título de o"
+    ],
+    [
+      "BOE-A-2002-24906",
+      "title5",
+      "art-104",
+      "Artículo 104. Voto de censura."
     ]
   ],
   "planteamiento": [
@@ -21421,6 +21451,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title5",
       "art-58-bis",
       "Artículo 58 bis. Cuestión prejudicial."
+    ],
+    [
+      "BOE-A-2002-20823",
+      "title1",
+      "articulo-primero",
+      "Artículo primero."
     ]
   ],
   "planteada": [
@@ -24463,6 +24499,18 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title6",
       "art-24",
       "Artículo 24. Cancelación de las inscripciones del Regis"
+    ],
+    [
+      "BOE-A-2002-19488",
+      "title2",
+      "art-2",
+      "Artículo 2. De los fisioterapeutas."
+    ],
+    [
+      "BOE-A-2002-19488",
+      "title3",
+      "art-21",
+      "Artículo 21. Del Secretario general."
     ]
   ],
   "plenaria": [
@@ -28959,6 +29007,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title5",
       "art-67",
       "Artículo 67. Comisión Coordinadora."
+    ],
+    [
+      "BOE-A-2002-9969",
+      "title4",
+      "art-64",
+      "Artículo 64. Funciones de la Comisión de Coordinación y"
     ]
   ],
   "planos": [
@@ -30061,6 +30115,42 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title6",
       "art-51",
       "Artículo 51. Descripción común y uso de las condecoraci"
+    ],
+    [
+      "BOE-A-2002-19803",
+      "title1",
+      "art-11",
+      "Artículo 11. Descripción de insignias."
+    ],
+    [
+      "BOE-A-2002-15090",
+      "title2",
+      "art-2",
+      "Artículo 2. Modalidades de la recompensa."
+    ],
+    [
+      "BOE-A-2002-15090",
+      "title3",
+      "art-3",
+      "Artículo 3. Requisitos."
+    ],
+    [
+      "BOE-A-2002-15090",
+      "title5",
+      "art-8",
+      "Artículo 8. Cédula."
+    ],
+    [
+      "BOE-A-2002-15090",
+      "title7",
+      "art-14",
+      "Artículo 14. Descripción de las condecoraciones corresp"
+    ],
+    [
+      "BOE-A-2002-15090",
+      "title7",
+      "art-15",
+      "Artículo 15. Pasadores de las condecoraciones."
     ]
   ],
   "platino": [
@@ -31645,6 +31735,18 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title6",
       "art-51",
       "Artículo 51. Descripción común y uso de las condecoraci"
+    ],
+    [
+      "BOE-A-2002-24906",
+      "title5",
+      "art-83",
+      "Artículo 83. Previsiones honoríficas y protocolarias."
+    ],
+    [
+      "BOE-A-2002-22187",
+      "title2",
+      "art-6",
+      "Artículo 6. Retirada del vehículo."
     ]
   ],
   "plastico": [
@@ -32283,6 +32385,18 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "art-4",
       "Artículo 4. Límite para la sustancia «NOGE»."
+    ],
+    [
+      "BOE-A-2002-9969",
+      "title2",
+      "art-33-bis",
+      "Artículo 33 bis. Impuesto especial sobre los envases de"
+    ],
+    [
+      "BOE-A-2002-9969",
+      "title3",
+      "art-54-bis",
+      "Artículo 54 bis. Ajuste a consumo por el impuesto espec"
     ]
   ],
   "plaguicidas": [
@@ -35533,6 +35647,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "art-4",
       "Artículo 4. Cálculo del valor económico de la caja."
+    ],
+    [
+      "BOE-A-2002-24244",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-general-de-la-seguri",
+      "Artículo primero. Modificación de la Ley General de la "
     ]
   ],
   "planchas": [
@@ -36395,6 +36515,30 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "art-2",
       "Artículo 2. Declaración de equivalencia de titulaciones"
+    ],
+    [
+      "BOE-A-2002-24817",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación de especialidades."
+    ],
+    [
+      "BOE-A-2002-24817",
+      "title1",
+      "art-2",
+      "Artículo 2. Adscripción del profesorado actual."
+    ],
+    [
+      "BOE-A-2002-24817",
+      "title1",
+      "art-3",
+      "Artículo 3. Competencia docente."
+    ],
+    [
+      "BOE-A-2002-24817",
+      "title1",
+      "art-4",
+      "Artículo 4. Adscripción de los módulos, materias o asig"
     ]
   ],
   "platicas": [
@@ -36847,6 +36991,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title3",
       "art-15",
       "Artículo 15. Funciones de la Presidencia del Consejo Ge"
+    ],
+    [
+      "BOE-A-2003-1211",
+      "title4",
+      "art-21",
+      "Artículo 21. Órganos unipersonales."
     ]
   ],
   "placa": [
@@ -38303,6 +38453,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "articulo-tercero-modificacion-de-la-ley-29-1998-de-13-de-jul",
       "Artículo tercero. Modificación de la Ley 29/1998, de 13"
+    ],
+    [
+      "BOE-A-2002-24906",
+      "title3",
+      "art-17",
+      "Artículo 17. Representación y defensa por procurador no"
     ]
   ],
   "plano": [
@@ -39819,6 +39975,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "art-8",
       "Artículo 8. Órganos competentes para el seguimiento del"
+    ],
+    [
+      "BOE-A-2002-24154",
+      "title1",
+      "art-3",
+      "Artículo 3. Sede."
     ]
   ],
   "plenarios": [
@@ -40823,6 +40985,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title7",
       "art-44",
       "Artículo 44. Facultades de la Dirección General de Fond"
+    ],
+    [
+      "BOE-A-2002-9969",
+      "title2",
+      "art-20-bis",
+      "Artículo 20 bis. Impuesto Complementario."
     ]
   ],
   "planificadas": [
@@ -41841,6 +42009,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title3",
       "articulo-undecimo-efecto-de-las-cotizaciones-superpuestas-en",
       "Artículo undécimo. Efecto de las cotizaciones superpues"
+    ],
+    [
+      "BOE-A-2002-23037",
+      "title2",
+      "art-3",
+      "Artículo 3. Períodos de cotización."
     ]
   ],
   "platano": [
@@ -41989,6 +42163,18 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title4",
       "art-34",
       "Artículo 34. Cálculo de la prestación."
+    ],
+    [
+      "BOE-A-2002-23037",
+      "title2",
+      "art-3",
+      "Artículo 3. Períodos de cotización."
+    ],
+    [
+      "BOE-A-2002-23037",
+      "title3",
+      "art-12",
+      "Artículo 12. Cuantía de la pensión de jubilación parcia"
     ]
   ],
   "plasmadas": [
@@ -42107,6 +42293,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title6",
       "art-65",
       "Artículo 65. Actualización de los tipos impositivos esp"
+    ],
+    [
+      "BOE-A-2003-1211",
+      "title2",
+      "art-6",
+      "Artículo 6. Uniforme profesional."
     ]
   ],
   "plancha": [
@@ -43517,6 +43709,18 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title3",
       "art-12",
       "Artículo 12. Requisitos para obtener la condición de de"
+    ],
+    [
+      "BOE-A-2002-10337",
+      "title2",
+      "art-9",
+      "Artículo 9. Concepto de las distintas clases de indemni"
+    ],
+    [
+      "BOE-A-2002-10337",
+      "title2",
+      "art-15",
+      "Artículo 15. Cuantía de los pluses."
     ]
   ],
   "platanos": [
@@ -45379,6 +45583,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title6",
       "art-65",
       "Artículo 65. Incentivos por las externalidades ambienta"
+    ],
+    [
+      "BOE-A-2002-25411",
+      "title6",
+      "art-63",
+      "Artículo 63. Cuantificación de la tasa por reserva del "
     ]
   ],
   "plasencia": [
@@ -46547,6 +46757,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title3",
       "art-9",
       "Artículo 9. Reducción en 2020 del rendimiento neto calc"
+    ],
+    [
+      "BOE-A-2002-10337",
+      "title2",
+      "art-10",
+      "Artículo 10. Indemnización por dietas de alojamiento y "
     ]
   ],
   "planeadores": [
@@ -46685,6 +46901,24 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title2",
       "art-17",
       "Artículo 17. Modificación del Texto Refundido de la Ley"
+    ],
+    [
+      "BOE-A-2002-10337",
+      "title2",
+      "art-13",
+      "Artículo 13. Comisiones de servicio en representación o"
+    ],
+    [
+      "BOE-A-2002-10337",
+      "title2",
+      "art-15",
+      "Artículo 15. Cuantía de los pluses."
+    ],
+    [
+      "BOE-A-2002-10337",
+      "title2",
+      "art-19",
+      "Artículo 19. Derecho de anticipo y justificación de la "
     ]
   ],
   "platerias": [

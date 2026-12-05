@@ -11039,6 +11039,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title5",
       "art-94",
       "Artículo 94. Modificación de la Ley 55/1999, de 29 de d"
+    ],
+    [
+      "BOE-A-2002-20823",
+      "title1",
+      "articulo-primero",
+      "Artículo primero."
     ]
   ],
   "dada": [
@@ -12243,6 +12249,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title1",
       "art-3",
       "Artículo 3. Registro general de explotaciones ganaderas"
+    ],
+    [
+      "BOE-A-2002-24906",
+      "title3",
+      "art-54",
+      "Artículo 54. Baja."
     ]
   ],
   "danoso": [
@@ -12979,6 +12991,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title1",
       "art-5",
       "Artículo 5. Procedimiento de las convalidaciones o exen"
+    ],
+    [
+      "BOE-A-2002-24045",
+      "title2",
+      "art-19",
+      "Artículo 19. Consejo Artístico de la ONE. Composición."
     ]
   ],
   "darsele": [
@@ -14101,6 +14119,18 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title1",
       "art-5",
       "Artículo 5. Iniciación."
+    ],
+    [
+      "BOE-A-2002-24906",
+      "title3",
+      "art-16",
+      "Artículo 16. Procuradores no ejercientes."
+    ],
+    [
+      "BOE-A-2002-15766",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "darles": [
@@ -14259,6 +14289,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title1",
       "art-7",
       "Artículo 7. Medidas provisionales."
+    ],
+    [
+      "BOE-A-2002-13758",
+      "title2",
+      "art-18",
+      "Artículo 18. Códigos de conducta."
     ]
   ],
   "dacion": [
@@ -16011,6 +16047,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title4",
       "art-10",
       "Artículo 10. Órgano competente para la concesión y reti"
+    ],
+    [
+      "BOE-A-2002-19488",
+      "title3",
+      "art-23",
+      "Artículo 23. Del Tesorero."
     ]
   ],
   "danen": [
@@ -16073,6 +16115,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title2",
       "art-24",
       "Artículo 24. Faltas. Su clasificación y prescripción."
+    ],
+    [
+      "BOE-A-2002-24906",
+      "title4",
+      "art-57",
+      "Artículo 57. Responsabilidad penal y civil."
     ]
   ],
   "danada": [
@@ -16354,6 +16402,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
     ],
     [
       "BOE-A-2003-23935",
+      "title6",
+      "art-63",
+      "Artículo 63. Cuantificación de la tasa por reserva del "
+    ],
+    [
+      "BOE-A-2002-25411",
       "title6",
       "art-63",
       "Artículo 63. Cuantificación de la tasa por reserva del "
@@ -17907,6 +17961,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title1",
       "articulo-sexto",
       "Artículo sexto."
+    ],
+    [
+      "BOE-A-2002-20823",
+      "title1",
+      "articulo-primero",
+      "Artículo primero."
     ]
   ],
   "dactyls": [
@@ -17981,6 +18041,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2002-19803",
+      "title1",
+      "art-3",
+      "Artículo 3. Gran Canciller de la Orden."
     ]
   ],
   "dactiloscopicos": [
@@ -18051,6 +18117,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title3",
       "art-50",
       "Artículo 50. Modificación de la Ley 30/1984, de 2 de ag"
+    ],
+    [
+      "BOE-A-2002-19803",
+      "title1",
+      "art-13",
+      "Artículo 13. Tratamiento de los miembros de la Orden."
     ]
   ],
   "damasco": [
@@ -18213,6 +18285,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title2",
       "art-6",
       "Artículo 6. Presentación de la solicitud."
+    ],
+    [
+      "BOE-A-2002-13981",
+      "title2",
+      "art-5",
+      "Artículo 5. Presentación de la solicitud."
     ]
   ],
   "daganzo": [

@@ -531,6 +531,12 @@ window.BOE_SEARCH_SHARDS["uv"] = {
       "title3",
       "art-39",
       "Artículo 39. Infracciones graves."
+    ],
+    [
+      "BOE-A-2002-13248",
+      "title1",
+      "art-4",
+      "Artículo 4. Técnico especialista en vitivinicultura."
     ]
   ],
   "uve": [

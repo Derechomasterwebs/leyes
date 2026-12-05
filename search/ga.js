@@ -25791,6 +25791,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title5",
       "art-100",
       "Artículo 100. Modificación de la Ley 13/1985, de 25 de "
+    ],
+    [
+      "BOE-A-2002-13758",
+      "title2",
+      "art-8",
+      "Artículo 8. Restricciones a la prestación de servicios "
     ]
   ],
   "garantes": [
@@ -29293,6 +29299,66 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title2",
       "art-5",
       "Artículo 5. Ámbito territorial de los colegios."
+    ],
+    [
+      "BOE-A-2002-25411",
+      "title7",
+      "art-80",
+      "Artículo 80. Fondos de Compensación Interterritorial."
+    ],
+    [
+      "BOE-A-2002-12994",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2002-12994",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial."
+    ],
+    [
+      "BOE-A-2002-12994",
+      "title1",
+      "art-3",
+      "Artículo 3. Área de influencia socioeconómica."
+    ],
+    [
+      "BOE-A-2002-12994",
+      "title1",
+      "art-4",
+      "Artículo 4. Régimen jurídico de protección."
+    ],
+    [
+      "BOE-A-2002-12994",
+      "title1",
+      "art-6",
+      "Artículo 6. Órganos de gestión."
+    ],
+    [
+      "BOE-A-2002-12994",
+      "title1",
+      "art-7",
+      "Artículo 7. Patronato."
+    ],
+    [
+      "BOE-A-2002-12994",
+      "title1",
+      "art-8",
+      "Artículo 8. Régimen económico."
+    ],
+    [
+      "BOE-A-2002-12994",
+      "title1",
+      "art-9",
+      "Artículo 9. Instrumentos de programación y planificació"
+    ],
+    [
+      "BOE-A-2002-12994",
+      "title1",
+      "art-10",
+      "Artículo 10. Régimen sancionador."
     ]
   ],
   "gallego": [
@@ -30116,6 +30182,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
     ],
     [
       "BOE-A-2003-23935",
+      "title6",
+      "art-57",
+      "Artículo 57. Coeficientes de actualización del valor de"
+    ],
+    [
+      "BOE-A-2002-25411",
       "title6",
       "art-57",
       "Artículo 57. Coeficientes de actualización del valor de"
@@ -33987,6 +34059,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title5",
       "art-35",
       "Artículo 35. El Presidente."
+    ],
+    [
+      "BOE-A-2003-1211",
+      "title4",
+      "art-21",
+      "Artículo 21. Órganos unipersonales."
     ]
   ],
   "gastados": [
@@ -35125,6 +35203,24 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title2",
       "articulo-vigesimo-quinto-fondo-para-la-financiacion-de-las-a",
       "Artículo vigésimo quinto. Fondo para la financiación de"
+    ],
+    [
+      "BOE-A-2002-10337",
+      "title2",
+      "art-10",
+      "Artículo 10. Indemnización por dietas de alojamiento y "
+    ],
+    [
+      "BOE-A-2002-10337",
+      "title2",
+      "art-18",
+      "Artículo 18. Utilización de vehículos particulares y ot"
+    ],
+    [
+      "BOE-A-2002-9969",
+      "title2",
+      "art-23-quinquies",
+      "Artículo 23 quinquies. Normativa aplicable y exacción d"
     ]
   ],
   "gatos": [
@@ -36761,6 +36857,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title2",
       "art-12",
       "Artículo 12."
+    ],
+    [
+      "BOE-A-2002-24906",
+      "title4",
+      "art-71",
+      "Artículo 71. Ejecución de las sanciones."
     ]
   ],
   "gajias": [
@@ -37163,6 +37265,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title1",
       "art-4",
       "Artículo 4. Medidas y accesorios de la bandera de Españ"
+    ],
+    [
+      "BOE-A-2002-19803",
+      "title1",
+      "art-11",
+      "Artículo 11. Descripción de insignias."
     ]
   ],
   "garantizaron": [
@@ -37401,6 +37509,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title1",
       "art-6",
       "Artículo 6. De los presupuestos de los entes referidos "
+    ],
+    [
+      "BOE-A-2002-25411",
+      "title1",
+      "art-6",
+      "Artículo 6. De los presupuestos de los entes referidos "
     ]
   ],
   "gafarrons": [
@@ -37431,6 +37545,22 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title1",
       "art-5",
       "Artículo 5. Instalación y puesta en servicio."
+    ]
+  ],
+  "galones": [
+    [
+      "BOE-A-2003-1211",
+      "title2",
+      "art-6",
+      "Artículo 6. Uniforme profesional."
+    ]
+  ],
+  "galardones": [
+    [
+      "BOE-A-2002-19488",
+      "title3",
+      "art-10",
+      "Artículo 10. Competencias."
     ]
   ]
 };

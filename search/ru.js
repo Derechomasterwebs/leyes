@@ -1889,6 +1889,18 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title3",
       "art-10",
       "Artículo 10. Retenciones e ingresos a cuenta por rendim"
+    ],
+    [
+      "BOE-A-2002-25411",
+      "title6",
+      "art-63",
+      "Artículo 63. Cuantificación de la tasa por reserva del "
+    ],
+    [
+      "BOE-A-2002-10337",
+      "title4",
+      "art-24",
+      "Artículo 24. Otras normas generales sobre traslados al "
     ]
   ],
   "ruct": [
@@ -4763,6 +4775,24 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title1",
       "art-1",
       "Artículo 1. Modificación de la Ley 6/1998, de 13 de abr"
+    ],
+    [
+      "BOE-A-2002-25411",
+      "title6",
+      "art-60",
+      "Artículo 60. Impuesto sobre Bienes Inmuebles."
+    ],
+    [
+      "BOE-A-2002-25411",
+      "title7",
+      "art-65",
+      "Artículo 65. Participación de los municipios en los tri"
+    ],
+    [
+      "BOE-A-2002-9969",
+      "title2",
+      "art-39",
+      "Artículo 39. Impuesto sobre Bienes Inmuebles."
     ]
   ],
   "rusticos": [
@@ -7405,6 +7435,12 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title2",
       "art-15",
       "Artículo 15. Competencias específicas en materia de tra"
+    ],
+    [
+      "BOE-A-2002-25411",
+      "title2",
+      "art-15",
+      "Artículo 15. Transferencias de crédito del Instituto Na"
     ]
   ],
   "ruidos": [
@@ -7587,6 +7623,12 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title6",
       "art-65",
       "Artículo 65. Incentivos por las externalidades ambienta"
+    ],
+    [
+      "BOE-A-2002-12994",
+      "title1",
+      "art-10",
+      "Artículo 10. Régimen sancionador."
     ]
   ],
   "rumania": [
@@ -8619,6 +8661,12 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title2",
       "art-2",
       "Artículo 2. Actuación de la Policía Judicial."
+    ],
+    [
+      "BOE-A-2002-20823",
+      "title1",
+      "articulo-segundo",
+      "Artículo segundo."
     ]
   ],
   "rutinaria": [

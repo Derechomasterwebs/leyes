@@ -1083,6 +1083,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title2",
       "art-5",
       "Artículo 5. Requisitos de los materiales forestales de "
+    ],
+    [
+      "BOE-A-2002-21671",
+      "title5",
+      "art-10",
+      "Artículo 10. Estructura."
     ]
   ],
   "artefacto": [
@@ -1947,6 +1953,18 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title3",
       "art-29",
       "Artículo 29. Estrategia Forestal Española."
+    ],
+    [
+      "BOE-A-2002-19488",
+      "title2",
+      "art-1",
+      "Artículo 1. De la Fisioterapia."
+    ],
+    [
+      "BOE-A-2002-9969",
+      "title4",
+      "art-64",
+      "Artículo 64. Funciones de la Comisión de Coordinación y"
     ]
   ],
   "areas": [
@@ -6381,6 +6399,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title2",
       "art-6",
       "Artículo 6. Tramitación del documento único electrónico"
+    ],
+    [
+      "BOE-A-2002-9969",
+      "title2",
+      "art-7",
+      "Artículo 7. Retenciones e ingresos a cuenta por rendimi"
     ]
   ],
   "arqueo": [
@@ -8361,6 +8385,18 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title3",
       "art-33",
       "Artículo 33. Exacción del impuesto."
+    ],
+    [
+      "BOE-A-2002-9969",
+      "title2",
+      "art-16",
+      "Artículo 16. Lugar de realización de las operaciones."
+    ],
+    [
+      "BOE-A-2002-9969",
+      "title2",
+      "art-28",
+      "Artículo 28. Lugar de realización de las operaciones."
     ]
   ],
   "armas": [
@@ -9903,6 +9939,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title3",
       "art-10",
       "Artículo 10. Estatutos."
+    ],
+    [
+      "BOE-A-2002-9969",
+      "title4",
+      "art-64",
+      "Artículo 64. Funciones de la Comisión de Coordinación y"
     ]
   ],
   "articulara": [
@@ -10651,6 +10693,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-2",
       "Artículo 2. Sistema de información sanitaria en materia"
+    ],
+    [
+      "BOE-A-2002-15090",
+      "title7",
+      "art-14",
+      "Artículo 14. Descripción de las condecoraciones corresp"
     ]
   ],
   "articule": [
@@ -17343,6 +17391,24 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title3",
       "art-29",
       "Artículo 29. Rentas obtenidas en territorio navarro por"
+    ],
+    [
+      "BOE-A-2002-24045",
+      "title2",
+      "art-6",
+      "Artículo 6. Violín-Concertino."
+    ],
+    [
+      "BOE-A-2002-25411",
+      "title8",
+      "art-81",
+      "Artículo 81. Bases y tipos de cotización a la Seguridad"
+    ],
+    [
+      "BOE-A-2002-9969",
+      "title2",
+      "art-22",
+      "Artículo 22. Exacción del Impuesto."
     ]
   ],
   "artes": [
@@ -20767,6 +20833,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title3",
       "art-51",
       "Artículo 51. Junta Arbitral."
+    ],
+    [
+      "BOE-A-2002-9969",
+      "title4",
+      "art-65",
+      "Artículo 65. Composición."
     ]
   ],
   "arbitro": [
@@ -22024,6 +22096,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
     ],
     [
       "BOE-A-2003-23935",
+      "title2",
+      "art-13",
+      "Artículo 13. Módulo económico de distribución de fondos"
+    ],
+    [
+      "BOE-A-2002-25411",
       "title2",
       "art-13",
       "Artículo 13. Módulo económico de distribución de fondos"
@@ -24370,6 +24448,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
     ],
     [
       "BOE-A-2003-23935",
+      "title1",
+      "art-6",
+      "Artículo 6. De los presupuestos de los entes referidos "
+    ],
+    [
+      "BOE-A-2002-25411",
       "title1",
       "art-6",
       "Artículo 6. De los presupuestos de los entes referidos "
@@ -27641,6 +27725,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto de la ley."
+    ],
+    [
+      "BOE-A-2002-12994",
+      "title1",
+      "art-4",
+      "Artículo 4. Régimen jurídico de protección."
     ]
   ],
   "archiveros": [
@@ -27814,6 +27904,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
     ],
     [
       "BOE-A-2003-23935",
+      "title4",
+      "art-36",
+      "Artículo 36. Determinación inicial de las pensiones del"
+    ],
+    [
+      "BOE-A-2002-25411",
       "title4",
       "art-36",
       "Artículo 36. Determinación inicial de las pensiones del"
@@ -29155,6 +29251,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title2",
       "art-9",
       "Artículo 9. Aranceles."
+    ],
+    [
+      "BOE-A-2002-22542",
+      "title3",
+      "art-5",
+      "Artículo 5. Funciones."
     ]
   ],
   "arbitrarse": [
@@ -29423,6 +29525,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title2",
       "art-5",
       "Artículo 5. Coordinación."
+    ],
+    [
+      "BOE-A-2002-9969",
+      "title2",
+      "art-4",
+      "Artículo 4. Principio de colaboración."
     ]
   ],
   "armonizadas": [
@@ -33421,6 +33529,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-5",
       "Artículo 5. Recaudación en período voluntario y en vía "
+    ],
+    [
+      "BOE-A-2002-18099",
+      "title1",
+      "art-4",
+      "Artículo 4. Clasificación de las tensiones. Frecuencia "
     ]
   ],
   "arbitraran": [
@@ -33633,6 +33747,18 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-11",
       "Artículo 11. Consecuencias de la suspensión o revocació"
+    ],
+    [
+      "BOE-A-2002-9969",
+      "title2",
+      "art-4",
+      "Artículo 4. Principio de colaboración."
+    ],
+    [
+      "BOE-A-2002-9969",
+      "title2",
+      "art-45",
+      "Artículo 45. Colaboración de las entidades financieras "
     ]
   ],
   "arquitectura": [
@@ -34505,6 +34631,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title3",
       "art-7",
       "Artículo 7. Secciones de la Academia."
+    ],
+    [
+      "BOE-A-2002-21671",
+      "title4",
+      "art-6",
+      "Artículo 6. El Consejo."
     ]
   ],
   "art": [
@@ -37151,6 +37283,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2002-9969",
+      "title2",
+      "art-31",
+      "Artículo 31. Exacción del Impuesto."
     ]
   ],
   "arriendo": [
@@ -38939,6 +39077,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-2",
       "Artículo 2. Declaración de equivalencia."
+    ],
+    [
+      "BOE-A-2002-10183",
+      "title1",
+      "art-14",
+      "Artículo 14. Efectos del cumplimiento de los planes de "
     ]
   ],
   "arrendamientos": [
@@ -41485,6 +41629,18 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title6",
       "art-46",
       "Artículo 46."
+    ],
+    [
+      "BOE-A-2002-24045",
+      "title2",
+      "art-16",
+      "Artículo 16. Director técnico."
+    ],
+    [
+      "BOE-A-2002-24045",
+      "title2",
+      "art-18",
+      "Artículo 18. Consejo Artístico de la ONE. Funciones."
     ]
   ],
   "arroz": [
@@ -43335,6 +43491,18 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title3",
       "art-29",
       "Artículo 29. Rentas obtenidas en territorio navarro por"
+    ],
+    [
+      "BOE-A-2002-25411",
+      "title8",
+      "art-81",
+      "Artículo 81. Bases y tipos de cotización a la Seguridad"
+    ],
+    [
+      "BOE-A-2002-9969",
+      "title2",
+      "art-22",
+      "Artículo 22. Exacción del Impuesto."
     ]
   ],
   "arancelarios": [
@@ -43909,6 +44077,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title2",
       "art-12",
       "Artículo 12. Acceso a la documentación del Archivo Judi"
+    ],
+    [
+      "BOE-A-2002-13758",
+      "title4",
+      "art-28",
+      "Artículo 28. Información posterior a la celebración del"
     ]
   ],
   "armonia": [
@@ -44211,6 +44385,42 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title2",
       "art-6",
       "Artículo 6. Fines y funciones."
+    ],
+    [
+      "BOE-A-2003-1211",
+      "title4",
+      "art-14",
+      "Artículo 14. De la ordenación del ejercicio y la activi"
+    ],
+    [
+      "BOE-A-2002-24906",
+      "title5",
+      "art-81",
+      "Artículo 81. Funciones de los Colegios de Procuradores."
+    ],
+    [
+      "BOE-A-2002-24906",
+      "title5",
+      "art-98",
+      "Artículo 98. Atribuciones de la Junta de Gobierno."
+    ],
+    [
+      "BOE-A-2002-22542",
+      "title3",
+      "art-5",
+      "Artículo 5. Funciones."
+    ],
+    [
+      "BOE-A-2002-19488",
+      "title3",
+      "art-8",
+      "Artículo 8. Competencia y funciones."
+    ],
+    [
+      "BOE-A-2002-19488",
+      "title3",
+      "art-19",
+      "Artículo 19. Del Presidente."
     ]
   ],
   "arco": [
@@ -44579,6 +44789,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title4",
       "art-74",
       "Artículo 74. Modificación de la Ley 15/1980, de 22 de a"
+    ],
+    [
+      "BOE-A-2002-13758",
+      "title4",
+      "art-27",
+      "Artículo 27. Obligaciones previas a la contratación."
     ]
   ],
   "archivarse": [
@@ -46041,6 +46257,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title2",
       "art-10",
       "Artículo 10. Subvenciones para facilitar la movilidad g"
+    ],
+    [
+      "BOE-A-2002-12994",
+      "title1",
+      "art-10",
+      "Artículo 10. Régimen sancionador."
     ]
   ],
   "archipielago": [
@@ -46547,6 +46769,18 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-3",
       "Artículo 3. Modificación del Real Decreto 772/1999, de "
+    ],
+    [
+      "BOE-A-2002-25411",
+      "title7",
+      "art-69",
+      "Artículo 69. Subvenciones a las Entidades Locales por s"
+    ],
+    [
+      "BOE-A-2002-17522",
+      "title1",
+      "art-5",
+      "Artículo 5. Comandancias Generales de Baleares, Ceuta y"
     ]
   ],
   "armonizar": [
@@ -46969,6 +47203,18 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title7",
       "art-25",
       "Artículo 25. Postcontroles."
+    ],
+    [
+      "BOE-A-2002-23340",
+      "title5",
+      "art-14",
+      "Artículo 14. Funciones de la Comisión."
+    ],
+    [
+      "BOE-A-2002-19488",
+      "title3",
+      "art-8",
+      "Artículo 8. Competencia y funciones."
     ]
   ],
   "aragones": [
@@ -50037,6 +50283,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-13",
       "Artículo 13. Régimen sancionador."
+    ],
+    [
+      "BOE-A-2002-12994",
+      "title1",
+      "art-4",
+      "Artículo 4. Régimen jurídico de protección."
     ]
   ],
   "arborea": [
@@ -51629,6 +51881,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title3",
       "art-43",
       "Artículo 43. Medidas complementarias."
+    ],
+    [
+      "BOE-A-2002-25411",
+      "title4",
+      "art-43",
+      "Artículo 43. Reconocimiento de complementos para mínimo"
     ]
   ],
   "armonizara": [
@@ -52273,6 +52531,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-12",
       "Artículo 12. Impuesto General Indirecto Canario y Arbit"
+    ],
+    [
+      "BOE-A-2002-12994",
+      "title1",
+      "art-10",
+      "Artículo 10. Régimen sancionador."
     ]
   ],
   "arrastre": [
@@ -54019,6 +54283,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title3",
       "art-32",
       "Artículo 32. Solicitud de autorización."
+    ],
+    [
+      "BOE-A-2002-13981",
+      "title10",
+      "art-60",
+      "Artículo 60. Fundamentación de la solicitud de nulidad "
     ]
   ],
   "articulo134": [
@@ -55221,6 +55491,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-organica-10-1995-de-",
       "Artículo primero. Modificación de la Ley Orgánica 10/19"
+    ],
+    [
+      "BOE-A-2002-20823",
+      "title1",
+      "articulo-tercero",
+      "Artículo tercero."
     ]
   ],
   "arrojaren": [
@@ -55411,6 +55687,24 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title2",
       "art-4",
       "Artículo 4. Funciones."
+    ],
+    [
+      "BOE-A-2003-1211",
+      "title4",
+      "art-16",
+      "Artículo 16. De servicio."
+    ],
+    [
+      "BOE-A-2002-22542",
+      "title6",
+      "art-33",
+      "Artículo 33. Recursos ordinarios."
+    ],
+    [
+      "BOE-A-2002-13758",
+      "title5",
+      "art-32",
+      "Artículo 32. Solución extrajudicial de conflictos."
     ]
   ],
   "aridas": [
@@ -57131,6 +57425,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title9",
       "art-47",
       "Artículo 47. Faltas disciplinarias muy graves."
+    ],
+    [
+      "BOE-A-2002-19488",
+      "title3",
+      "art-8",
+      "Artículo 8. Competencia y funciones."
     ]
   ],
   "articulados": [
@@ -58009,6 +58309,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title7",
       "art-90",
       "Artículo 90. Competencia y procedimiento"
+    ],
+    [
+      "BOE-A-2002-12889",
+      "title1",
+      "art-5",
+      "Artículo 5. Régimen patrimonial."
     ]
   ],
   "arrendando": [
@@ -60111,6 +60417,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title7",
       "art-57",
       "Artículo 57. Naturaleza, objeto y ámbito subjetivo de l"
+    ],
+    [
+      "BOE-A-2002-25411",
+      "title4",
+      "art-37",
+      "Artículo 37. Determinación inicial y cuantía de las pen"
     ]
   ],
   "armazon": [
@@ -60155,6 +60467,18 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title6",
       "art-56",
       "Artículo 56. Pasadores de las Cruces del Mérito Militar"
+    ],
+    [
+      "BOE-A-2002-19803",
+      "title1",
+      "art-11",
+      "Artículo 11. Descripción de insignias."
+    ],
+    [
+      "BOE-A-2002-15090",
+      "title7",
+      "art-15",
+      "Artículo 15. Pasadores de las condecoraciones."
     ]
   ],
   "arpon": [
@@ -60785,6 +61109,30 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-12",
       "Artículo 12. Impuesto General Indirecto Canario y Arbit"
+    ],
+    [
+      "BOE-A-2002-24906",
+      "title3",
+      "art-34",
+      "Artículo 34. Arancel."
+    ],
+    [
+      "BOE-A-2002-24906",
+      "title3",
+      "art-40",
+      "Artículo 40. Derechos de los procuradores."
+    ],
+    [
+      "BOE-A-2002-24906",
+      "title4",
+      "art-65",
+      "Artículo 65. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2002-10573",
+      "title5",
+      "art-24",
+      "Artículo 24. Azúcar con destino a la industria química."
     ]
   ],
   "armar": [
@@ -61065,6 +61413,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title2",
       "art-4",
       "Artículo 4. Consumo y venta de bebidas alcohólicas y de"
+    ],
+    [
+      "BOE-A-2002-25411",
+      "title7",
+      "art-78",
+      "Artículo 78. Aplicación del Fondo de Garantía del siste"
     ]
   ],
   "arrojado": [
@@ -61145,6 +61499,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title7",
       "art-94",
       "Artículo 94. Aplicación de las garantías de financiació"
+    ],
+    [
+      "BOE-A-2002-25411",
+      "title7",
+      "art-78",
+      "Artículo 78. Aplicación del Fondo de Garantía del siste"
     ]
   ],
   "arreglados": [
@@ -66523,6 +66883,30 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title3",
       "art-86",
       "Artículo 86. Servicio de Publicaciones."
+    ],
+    [
+      "BOE-A-2002-24045",
+      "title2",
+      "art-5",
+      "Artículo 5. Composición de la ONE."
+    ],
+    [
+      "BOE-A-2002-24045",
+      "title2",
+      "art-6",
+      "Artículo 6. Violín-Concertino."
+    ],
+    [
+      "BOE-A-2002-24045",
+      "title2",
+      "art-9",
+      "Artículo 9. Archivero Copista."
+    ],
+    [
+      "BOE-A-2002-24045",
+      "title2",
+      "art-17",
+      "Artículo 17. Secretario técnico."
     ]
   ],
   "arriesgados": [
@@ -66665,6 +67049,18 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title5",
       "art-111",
       "Artículo 111. Declaración de interés general de determi"
+    ],
+    [
+      "BOE-A-2002-24045",
+      "title2",
+      "art-6",
+      "Artículo 6. Violín-Concertino."
+    ],
+    [
+      "BOE-A-2002-24045",
+      "title2",
+      "art-9",
+      "Artículo 9. Archivero Copista."
     ]
   ],
   "arnes": [
@@ -68367,6 +68763,14 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ]
+  ],
+  "articularlos": [
+    [
+      "BOE-A-2002-21672",
+      "title1",
+      "art-3",
+      "Artículo 3. Niveles de competencia lingüística acredita"
     ]
   ]
 };

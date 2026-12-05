@@ -4365,6 +4365,24 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title1",
       "art-1",
       "Artículo 1. Modificación de la Ley 26/1984, de 19 de ju"
+    ],
+    [
+      "BOE-A-2002-24906",
+      "title3",
+      "art-42",
+      "Artículo 42. Servicio de representación gratuita."
+    ],
+    [
+      "BOE-A-2002-24906",
+      "title5",
+      "art-111",
+      "Artículo 111. Facultades del Consejo General."
+    ],
+    [
+      "BOE-A-2002-24906",
+      "title5",
+      "art-120",
+      "Artículo 120. De la Mutualidad de los Procuradores."
     ]
   ],
   "equivalencia": [
@@ -8133,6 +8151,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title3",
       "art-38",
       "Artículo 38. Exacción por la Comunidad Foral de Navarra"
+    ],
+    [
+      "BOE-A-2002-9969",
+      "title2",
+      "art-31",
+      "Artículo 31. Exacción del Impuesto."
     ]
   ],
   "equivalentes": [
@@ -9337,6 +9361,18 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title4",
       "art-45",
       "Artículo 45. Mesa Electoral y campaña electoral."
+    ],
+    [
+      "BOE-A-2002-22542",
+      "title4",
+      "art-26",
+      "Artículo 26. Convocatoria y celebración de las eleccion"
+    ],
+    [
+      "BOE-A-2002-15090",
+      "title5",
+      "art-10",
+      "Artículo 10. Imposición."
     ]
   ],
   "equipajes": [
@@ -9897,6 +9933,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title3",
       "art-6",
       "Artículo 6. Ramos de seguro."
+    ],
+    [
+      "BOE-A-2002-10337",
+      "title2",
+      "art-12",
+      "Artículo 12. Criterios para el devengo y cálculo de las"
     ]
   ],
   "equipamiento": [
@@ -12553,6 +12595,18 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title4",
       "art-44",
       "Artículo 44. Reconocimiento de los complementos para la"
+    ],
+    [
+      "BOE-A-2002-25411",
+      "title4",
+      "art-43",
+      "Artículo 43. Reconocimiento de complementos para mínimo"
+    ],
+    [
+      "BOE-A-2002-25411",
+      "title4",
+      "art-44",
+      "Artículo 44. Reconocimiento de los complementos para la"
     ]
   ],
   "equitativo": [
@@ -14097,6 +14151,24 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title1",
       "art-5",
       "Artículo 5. Registro de equivalencias."
+    ],
+    [
+      "BOE-A-2002-10337",
+      "title5",
+      "art-33",
+      "Artículo 33. Asistencias por la colaboración en activid"
+    ],
+    [
+      "BOE-A-2002-10183",
+      "title1",
+      "art-7",
+      "Artículo 7. Crédito."
+    ],
+    [
+      "BOE-A-2002-10183",
+      "title1",
+      "art-11",
+      "Artículo 11. Carga lectiva y carga global."
     ]
   ],
   "equiparable": [
@@ -14351,6 +14423,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title5",
       "art-19",
       "Artículo 19. Ámbito objetivo de las recompensas."
+    ],
+    [
+      "BOE-A-2002-18099",
+      "title1",
+      "art-23",
+      "Artículo 23. Cumplimiento de las prescripciones."
     ]
   ],
   "equiparado": [
@@ -15037,6 +15115,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title4",
       "art-15",
       "Artículo 15. Convalidaciones y exenciones."
+    ],
+    [
+      "BOE-A-2002-22542",
+      "title2",
+      "art-2",
+      "Artículo 2. Ámbito, alcance y domicilio."
     ]
   ],
   "equilibrar": [
@@ -15881,6 +15965,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title6",
       "art-50",
       "Artículo 50. Revocación, disolución y liquidación."
+    ],
+    [
+      "BOE-A-2002-9969",
+      "title2",
+      "art-9",
+      "Artículo 9. Retenciones e ingresos a cuenta por rendimi"
     ]
   ],
   "equiparen": [

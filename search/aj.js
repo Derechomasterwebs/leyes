@@ -10857,6 +10857,12 @@ window.BOE_SEARCH_SHARDS["aj"] = {
       "title3",
       "art-10",
       "Artículo 10. Estatutos."
+    ],
+    [
+      "BOE-A-2002-13981",
+      "title8",
+      "art-41",
+      "Artículo 41. Solicitud de transformación de un registro"
     ]
   ],
   "ajustandose": [
@@ -11543,6 +11549,12 @@ window.BOE_SEARCH_SHARDS["aj"] = {
       "title5",
       "art-129",
       "Artículo 129. Modificación del texto refundido de la Le"
+    ],
+    [
+      "BOE-A-2002-24906",
+      "title3",
+      "art-35",
+      "Artículo 35. Publicidad."
     ]
   ],
   "ajusten": [
@@ -14971,6 +14983,12 @@ window.BOE_SEARCH_SHARDS["aj"] = {
       "title5",
       "art-13",
       "Artículo 13. Designación de una o más personas encargad"
+    ],
+    [
+      "BOE-A-2002-10337",
+      "title2",
+      "art-4",
+      "Artículo 4. Designación de las comisiones de servicio."
     ]
   ],
   "ajuar": [

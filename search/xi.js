@@ -769,6 +769,12 @@ window.BOE_SEARCH_SHARDS["xi"] = {
       "title5",
       "art-15",
       "Artículo 15. Importación de países terceros."
+    ],
+    [
+      "BOE-A-2002-10573",
+      "title5",
+      "art-25",
+      "Artículo 25. Datos de azúcar e isoglucosa."
     ]
   ],
   "xiv": [
@@ -1787,6 +1793,12 @@ window.BOE_SEARCH_SHARDS["xi"] = {
       "title5",
       "art-111",
       "Artículo 111. Declaración de interés general de determi"
+    ],
+    [
+      "BOE-A-2002-10573",
+      "title5",
+      "art-25",
+      "Artículo 25. Datos de azúcar e isoglucosa."
     ]
   ],
   "xiphias": [

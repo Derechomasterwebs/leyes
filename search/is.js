@@ -3601,6 +3601,12 @@ window.BOE_SEARCH_SHARDS["is"] = {
       "title2",
       "art-26",
       "Artículo 26. Modificación del texto refundido de la Ley"
+    ],
+    [
+      "BOE-A-2002-25411",
+      "title8",
+      "art-82",
+      "Artículo 82. Cotización a las Mutualidades Generales de"
     ]
   ],
   "isciii": [
@@ -4295,6 +4301,42 @@ window.BOE_SEARCH_SHARDS["is"] = {
       "title1",
       "art-12",
       "Artículo 12. Cotizaciones de las empresas al fondo temp"
+    ],
+    [
+      "BOE-A-2002-10573",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2002-10573",
+      "title4",
+      "art-20",
+      "Artículo 20. Fusión de la producción de isoglucosa."
+    ],
+    [
+      "BOE-A-2002-10573",
+      "title4",
+      "art-21",
+      "Artículo 21. Aceptación de la fusión."
+    ],
+    [
+      "BOE-A-2002-10573",
+      "title4",
+      "art-22",
+      "Artículo 22. Documentación."
+    ],
+    [
+      "BOE-A-2002-10573",
+      "title5",
+      "art-24",
+      "Artículo 24. Azúcar con destino a la industria química."
+    ],
+    [
+      "BOE-A-2002-10573",
+      "title5",
+      "art-25",
+      "Artículo 25. Datos de azúcar e isoglucosa."
     ]
   ],
   "isomerizacion": [

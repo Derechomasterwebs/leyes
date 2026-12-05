@@ -8319,6 +8319,18 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title5",
       "art-102",
       "Artículo 102. Modificación de la Ley 42/1994, de 30 de "
+    ],
+    [
+      "BOE-A-2002-25411",
+      "title7",
+      "art-73",
+      "Artículo 73. Anticipos a favor de los Ayuntamientos por"
+    ],
+    [
+      "BOE-A-2002-9969",
+      "title2",
+      "art-5",
+      "Artículo 5. Competencias exclusivas del Estado."
     ]
   ],
   "emitir": [
@@ -10905,6 +10917,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title3",
       "art-14",
       "Artículo 14. Juntas de Expurgo."
+    ],
+    [
+      "BOE-A-2002-19488",
+      "title3",
+      "art-16",
+      "Artículo 16. Reuniones."
     ]
   ],
   "emergencias": [
@@ -15819,6 +15837,30 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title7",
       "art-48",
       "Artículo 48. Tipos de recursos."
+    ],
+    [
+      "BOE-A-2003-1211",
+      "title6",
+      "art-29",
+      "Artículo 29. Ejercicio de la función disciplinaria."
+    ],
+    [
+      "BOE-A-2002-24906",
+      "title5",
+      "art-118",
+      "Artículo 118. Revisión jurisdiccional."
+    ],
+    [
+      "BOE-A-2002-22542",
+      "title8",
+      "art-41",
+      "Artículo 41. Recursos contra los actos colegiales."
+    ],
+    [
+      "BOE-A-2002-19488",
+      "title4",
+      "art-50",
+      "Artículo 50. Actos emanados del Consejo General."
     ]
   ],
   "emanadas": [
@@ -16391,6 +16433,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title2",
       "art-10",
       "Artículo 10. Funciones."
+    ],
+    [
+      "BOE-A-2002-24045",
+      "title2",
+      "art-16",
+      "Artículo 16. Director técnico."
     ]
   ],
   "embargo": [
@@ -24137,6 +24185,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title2",
       "art-44",
       "Artículo 44. Programa de fomento del empleo para el año"
+    ],
+    [
+      "BOE-A-2002-25411",
+      "title8",
+      "art-81",
+      "Artículo 81. Bases y tipos de cotización a la Seguridad"
     ]
   ],
   "empresarios": [
@@ -25647,6 +25701,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title1",
       "art-6",
       "Artículo 6. Evaluación de los peligros para la salud."
+    ],
+    [
+      "BOE-A-2002-20823",
+      "title1",
+      "articulo-primero",
+      "Artículo primero."
     ]
   ],
   "embutida": [
@@ -26017,6 +26077,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title4",
       "art-19",
       "Artículo 19. Funciones del Consejo."
+    ],
+    [
+      "BOE-A-2002-19488",
+      "title5",
+      "art-55",
+      "Artículo 55. Sanciones."
     ]
   ],
   "empleen": [
@@ -26847,6 +26913,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title3",
       "art-16",
       "Artículo 16. Previsión de riesgos sobre las cosas."
+    ],
+    [
+      "BOE-A-2002-21672",
+      "title1",
+      "art-3",
+      "Artículo 3. Niveles de competencia lingüística acredita"
     ]
   ],
   "empleadas": [
@@ -29791,6 +29863,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title6",
       "art-63",
       "Artículo 63. Cuantificación de la tasa por reserva del "
+    ],
+    [
+      "BOE-A-2002-25411",
+      "title6",
+      "art-63",
+      "Artículo 63. Cuantificación de la tasa por reserva del "
     ]
   ],
   "empleado": [
@@ -32083,6 +32161,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title1",
       "art-7",
       "Artículo 7. Evaluación de los peligros para el medio am"
+    ],
+    [
+      "BOE-A-2002-13758",
+      "title3",
+      "art-21",
+      "Artículo 21. Prohibición de comunicaciones comerciales "
     ]
   ],
   "emitidos": [
@@ -33701,6 +33785,24 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title1",
       "articulo-primero-cuenta-ahorro-empresa",
       "Artículo primero. Cuenta ahorro-empresa."
+    ],
+    [
+      "BOE-A-2002-23340",
+      "title3",
+      "art-9",
+      "Artículo 9. Identificación de garantía nacional de prod"
+    ],
+    [
+      "BOE-A-2002-18099",
+      "title1",
+      "art-4",
+      "Artículo 4. Clasificación de las tensiones. Frecuencia "
+    ],
+    [
+      "BOE-A-2002-13758",
+      "title2",
+      "art-15",
+      "Artículo 15. Responsabilidad de los prestadores de serv"
     ]
   ],
   "empleando": [
@@ -37941,6 +38043,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title2",
       "art-8",
       "Artículo 8. Faltas graves."
+    ],
+    [
+      "BOE-A-2003-1211",
+      "title6",
+      "art-30",
+      "Artículo 30. Tipificación de infracciones."
     ]
   ],
   "empate": [
@@ -47701,6 +47809,24 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2002-24906",
+      "title3",
+      "art-39",
+      "Artículo 39. Otros deberes."
+    ],
+    [
+      "BOE-A-2002-20823",
+      "title1",
+      "articulo-primero",
+      "Artículo primero."
+    ],
+    [
+      "BOE-A-2002-18099",
+      "title1",
+      "art-11",
+      "Artículo 11. Locales de características especiales."
     ]
   ],
   "empieza": [
@@ -52495,6 +52621,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title2",
       "art-6",
       "Artículo 6. Restricciones a las medidas obligatorias."
+    ],
+    [
+      "BOE-A-2002-20823",
+      "title1",
+      "articulo-segundo",
+      "Artículo segundo."
     ]
   ],
   "emanaron": [
@@ -54081,6 +54213,24 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title1",
       "art-3",
       "Artículo 3. Solicitud del ejercicio del derecho de sufr"
+    ],
+    [
+      "BOE-A-2002-21183",
+      "title2",
+      "art-7",
+      "Artículo 7. Los agregados."
+    ],
+    [
+      "BOE-A-2002-21183",
+      "title2",
+      "art-10",
+      "Artículo 10. Los asesores técnicos."
+    ],
+    [
+      "BOE-A-2002-19803",
+      "title1",
+      "art-9",
+      "Artículo 9. Concesiones a ciudadanos extranjeros."
     ]
   ],
   "emanen": [
@@ -54423,6 +54573,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title4",
       "art-64",
       "Artículo 64. Modificación de la Ley 39/1988, de 28 de d"
+    ],
+    [
+      "BOE-A-2002-9969",
+      "title2",
+      "art-9",
+      "Artículo 9. Retenciones e ingresos a cuenta por rendimi"
     ]
   ],
   "embarcar": [
@@ -56349,6 +56505,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title8",
       "art-74",
       "Artículo 74. Renuncia."
+    ],
+    [
+      "BOE-A-2002-13981",
+      "title5",
+      "art-33",
+      "Artículo 33. Inscripción de otros derechos."
     ]
   ],
   "empezando": [
@@ -56495,6 +56657,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-organica-10-1995-de-",
       "Artículo primero. Modificación de la Ley Orgánica 10/19"
+    ],
+    [
+      "BOE-A-2002-20823",
+      "title1",
+      "articulo-primero",
+      "Artículo primero."
     ]
   ],
   "emancipadas": [
@@ -58133,6 +58301,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title6",
       "art-54",
       "Artículo 54. Descripción de las condecoraciones corresp"
+    ],
+    [
+      "BOE-A-2003-1211",
+      "title2",
+      "art-6",
+      "Artículo 6. Uniforme profesional."
     ]
   ],
   "emprestito": [
@@ -61681,6 +61855,18 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title3",
       "art-35",
       "Artículo 35. Actuaciones iniciales."
+    ],
+    [
+      "BOE-A-2002-20823",
+      "title1",
+      "articulo-primero",
+      "Artículo primero."
+    ],
+    [
+      "BOE-A-2002-20823",
+      "title1",
+      "articulo-segundo",
+      "Artículo segundo."
     ]
   ],
   "emplazandolas": [
@@ -63707,6 +63893,18 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-3-1980-de-22-",
       "Artículo único. Modificación de la Ley Orgánica 3/1980,"
+    ],
+    [
+      "BOE-A-2002-21183",
+      "title1",
+      "art-1",
+      "Artículo 1. Definición y dependencia."
+    ],
+    [
+      "BOE-A-2002-21183",
+      "title3",
+      "art-12",
+      "Artículo 12. Los Consejeros de Educación de las Represe"
     ]
   ],
   "empatia": [
@@ -66349,6 +66547,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title1",
       "art-1",
       "Artículo 1. Orden Civil del Mérito Medioambiental."
+    ],
+    [
+      "BOE-A-2002-19803",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto de la Orden."
     ]
   ],
   "embates": [
@@ -68111,6 +68315,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title1",
       "art-4",
       "Artículo 4. Funciones."
+    ],
+    [
+      "BOE-A-2002-24244",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-general-de-la-seguri",
+      "Artículo primero. Modificación de la Ley General de la "
     ]
   ],
   "emplease": [

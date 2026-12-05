@@ -27025,6 +27025,18 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title4",
       "art-18",
       "Artículo 18. Elecciones de los miembros."
+    ],
+    [
+      "BOE-A-2002-20823",
+      "title1",
+      "articulo-primero",
+      "Artículo primero."
+    ],
+    [
+      "BOE-A-2002-20823",
+      "title1",
+      "articulo-cuarto",
+      "Artículo cuarto."
     ]
   ],
   "terminacion": [
@@ -31513,6 +31525,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title5",
       "art-129",
       "Artículo 129. Modificación del texto refundido de la Le"
+    ],
+    [
+      "BOE-A-2002-25411",
+      "title6",
+      "art-63",
+      "Artículo 63. Cuantificación de la tasa por reserva del "
     ]
   ],
   "ter": [
@@ -41645,6 +41663,30 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "art-4",
       "Artículo 4. Asignación de créditos."
+    ],
+    [
+      "BOE-A-2002-10183",
+      "title1",
+      "art-6",
+      "Artículo 6. Instrucción y adiestramiento."
+    ],
+    [
+      "BOE-A-2002-10183",
+      "title1",
+      "art-8",
+      "Artículo 8. Criterios generales de los planes de estudi"
+    ],
+    [
+      "BOE-A-2002-10183",
+      "title1",
+      "art-11",
+      "Artículo 11. Carga lectiva y carga global."
+    ],
+    [
+      "BOE-A-2002-10183",
+      "title1",
+      "art-15",
+      "Artículo 15. De los diferentes planes de estudios, segú"
     ]
   ],
   "teorica": [
@@ -42439,6 +42481,24 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title4",
       "art-64",
       "Artículo 64. Modificación de la Ley 39/1988, de 28 de d"
+    ],
+    [
+      "BOE-A-2002-10183",
+      "title1",
+      "art-7",
+      "Artículo 7. Crédito."
+    ],
+    [
+      "BOE-A-2002-10183",
+      "title1",
+      "art-10",
+      "Artículo 10. Contenido de los planes de estudios."
+    ],
+    [
+      "BOE-A-2002-10183",
+      "title1",
+      "art-11",
+      "Artículo 11. Carga lectiva y carga global."
     ]
   ],
   "tematicamente": [
@@ -47767,6 +47827,24 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "art-3",
       "Artículo 3. Modificación de la Ley 41/1998, de 9 de dic"
+    ],
+    [
+      "BOE-A-2002-24045",
+      "title2",
+      "art-16",
+      "Artículo 16. Director técnico."
+    ],
+    [
+      "BOE-A-2002-24045",
+      "title2",
+      "art-20",
+      "Artículo 20. Comisión de Profesores. Funciones."
+    ],
+    [
+      "BOE-A-2002-24244",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-general-de-la-seguri",
+      "Artículo primero. Modificación de la Ley General de la "
     ]
   ],
   "tenidas": [
@@ -54733,6 +54811,24 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title4",
       "art-101",
       "Artículo 101. Formulación de reclamaciones."
+    ],
+    [
+      "BOE-A-2002-20823",
+      "title1",
+      "articulo-primero",
+      "Artículo primero."
+    ],
+    [
+      "BOE-A-2002-20823",
+      "title1",
+      "articulo-segundo",
+      "Artículo segundo."
+    ],
+    [
+      "BOE-A-2002-20823",
+      "title1",
+      "articulo-cuarto",
+      "Artículo cuarto."
     ]
   ],
   "tenerla": [
@@ -57785,6 +57881,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "art-6",
       "Artículo 6. De los presupuestos de los entes referidos "
+    ],
+    [
+      "BOE-A-2002-25411",
+      "title1",
+      "art-6",
+      "Artículo 6. De los presupuestos de los entes referidos "
     ]
   ],
   "telefericos": [
@@ -59167,6 +59269,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title2",
       "art-2",
       "Artículo 2. El sistema de información del Ministerio Fi"
+    ],
+    [
+      "BOE-A-2002-21672",
+      "title1",
+      "art-3",
+      "Artículo 3. Niveles de competencia lingüística acredita"
     ]
   ],
   "termales": [
@@ -64013,6 +64121,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title6",
       "art-63",
       "Artículo 63. Cuantificación de la tasa por reserva del "
+    ],
+    [
+      "BOE-A-2002-25411",
+      "title6",
+      "art-63",
+      "Artículo 63. Cuantificación de la tasa por reserva del "
     ]
   ],
   "tenerse": [
@@ -66261,6 +66375,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title6",
       "art-63",
       "Artículo 63. Cuantificación de la tasa por reserva del "
+    ],
+    [
+      "BOE-A-2002-25411",
+      "title6",
+      "art-63",
+      "Artículo 63. Cuantificación de la tasa por reserva del "
     ]
   ],
   "tendranla": [
@@ -66865,6 +66985,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title3",
       "art-41",
       "Artículo 41. Responsabilidad por las infracciones."
+    ],
+    [
+      "BOE-A-2002-9969",
+      "title2",
+      "art-31",
+      "Artículo 31. Exacción del Impuesto."
     ]
   ],
   "terminados": [
@@ -67569,6 +67695,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title5",
       "art-45",
       "Artículo 45. Plazo para la justificación de la subvenci"
+    ],
+    [
+      "BOE-A-2002-24154",
+      "title1",
+      "art-9",
+      "Artículo 9. Ponencias de trabajo."
     ]
   ],
   "tendrian": [
@@ -70869,6 +71001,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title3",
       "art-7",
       "Artículo 7. Criterios generales de armonización."
+    ],
+    [
+      "BOE-A-2002-9969",
+      "title2",
+      "art-3",
+      "Artículo 3. Armonización fiscal."
     ]
   ],
   "tecnicamente": [
@@ -72551,6 +72689,18 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title2",
       "art-2",
       "Artículo 2. Modificación de la Ley 2/1981, de 25 de mar"
+    ],
+    [
+      "BOE-A-2002-15542",
+      "title2",
+      "art-4",
+      "Artículo 4. Solicitud de autorización."
+    ],
+    [
+      "BOE-A-2002-15542",
+      "title3",
+      "art-8",
+      "Artículo 8. Solicitud de autorización."
     ]
   ],
   "telecomunicacion": [
@@ -74861,6 +75011,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "art-5",
       "Artículo 5. Garantías de información sobre demoras máxi"
+    ],
+    [
+      "BOE-A-2002-19488",
+      "title2",
+      "art-2",
+      "Artículo 2. De los fisioterapeutas."
     ]
   ],
   "telex": [
@@ -77891,6 +78047,132 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title5",
       "art-39",
       "Artículo 39. Recursos económicos del colegio."
+    ],
+    [
+      "BOE-A-2003-1211",
+      "title4",
+      "art-20",
+      "Artículo 20. Junta de Gobierno."
+    ],
+    [
+      "BOE-A-2003-1211",
+      "title4",
+      "art-21",
+      "Artículo 21. Órganos unipersonales."
+    ],
+    [
+      "BOE-A-2002-24906",
+      "title5",
+      "art-85",
+      "Artículo 85. Composición de la Junta de Gobierno."
+    ],
+    [
+      "BOE-A-2002-24906",
+      "title5",
+      "art-87",
+      "Artículo 87. Elecciones."
+    ],
+    [
+      "BOE-A-2002-24906",
+      "title5",
+      "art-97",
+      "Artículo 97. Facultades de los diversos cargos."
+    ],
+    [
+      "BOE-A-2002-24906",
+      "title5",
+      "art-98",
+      "Artículo 98. Atribuciones de la Junta de Gobierno."
+    ],
+    [
+      "BOE-A-2002-24906",
+      "title5",
+      "art-107",
+      "Artículo 107. Administración del patrimonio."
+    ],
+    [
+      "BOE-A-2002-24906",
+      "title5",
+      "art-113",
+      "Artículo 113. Composición y funcionamiento."
+    ],
+    [
+      "BOE-A-2002-22542",
+      "title4",
+      "art-14",
+      "Artículo 14. Composición."
+    ],
+    [
+      "BOE-A-2002-22542",
+      "title4",
+      "art-17",
+      "Artículo 17. La Comisión Permanente."
+    ],
+    [
+      "BOE-A-2002-22542",
+      "title4",
+      "art-22",
+      "Artículo 22. El Tesorero."
+    ],
+    [
+      "BOE-A-2002-22542",
+      "title4",
+      "art-25",
+      "Artículo 25. El Administrador general."
+    ],
+    [
+      "BOE-A-2002-22542",
+      "title4",
+      "art-28",
+      "Artículo 28. Escrutinio y proclamación del resultado."
+    ],
+    [
+      "BOE-A-2002-19488",
+      "title3",
+      "art-9",
+      "Artículo 9. Composición del Consejo General."
+    ],
+    [
+      "BOE-A-2002-19488",
+      "title3",
+      "art-12",
+      "Artículo 12. Reuniones."
+    ],
+    [
+      "BOE-A-2002-19488",
+      "title3",
+      "art-15",
+      "Artículo 15. Composición, nombramiento y mandato."
+    ],
+    [
+      "BOE-A-2002-19488",
+      "title3",
+      "art-16",
+      "Artículo 16. Reuniones."
+    ],
+    [
+      "BOE-A-2002-19488",
+      "title3",
+      "art-19",
+      "Artículo 19. Del Presidente."
+    ],
+    [
+      "BOE-A-2002-19488",
+      "title3",
+      "art-23",
+      "Artículo 23. Del Tesorero."
+    ],
+    [
+      "BOE-A-2002-19488",
+      "title3",
+      "art-24",
+      "Artículo 24. Del Vicetesorero."
+    ],
+    [
+      "BOE-A-2002-19488",
+      "title3",
+      "art-28",
+      "Artículo 28. Ocupación de cargos vacantes durante un ma"
     ]
   ],
   "terdecies": [
@@ -78273,6 +78555,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title2",
       "art-27",
       "Artículo 27. Instalaciones radioeléctricas, equipos y a"
+    ],
+    [
+      "BOE-A-2002-22187",
+      "title2",
+      "art-3",
+      "Artículo 3. Obligaciones del titular del aparcamiento."
     ]
   ],
   "teleasistencia": [
@@ -78995,6 +79283,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title2",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2002-18099",
+      "title1",
+      "art-11",
+      "Artículo 11. Locales de características especiales."
     ]
   ],
   "temperatura": [
@@ -82833,6 +83127,18 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title3",
       "art-38",
       "Artículo 38. Exacción por la Comunidad Foral de Navarra"
+    ],
+    [
+      "BOE-A-2003-1211",
+      "title6",
+      "art-33",
+      "Artículo 33. Competencia y procedimiento."
+    ],
+    [
+      "BOE-A-2002-9969",
+      "title2",
+      "art-31",
+      "Artículo 31. Exacción del Impuesto."
     ]
   ],
   "temporero": [
@@ -83347,6 +83653,24 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title3",
       "art-28",
       "Artículo 28. Normativa aplicable y exacción del Impuest"
+    ],
+    [
+      "BOE-A-2002-13981",
+      "title3",
+      "art-12",
+      "Artículo 12. Remisión de la solicitud."
+    ],
+    [
+      "BOE-A-2002-13981",
+      "title9",
+      "art-55",
+      "Artículo 55. Conservación de expedientes."
+    ],
+    [
+      "BOE-A-2002-9969",
+      "title2",
+      "art-20",
+      "Artículo 20. Agrupaciones de interés económico y unione"
     ]
   ],
   "testamentaria": [
@@ -83915,6 +84239,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title2",
       "art-10",
       "Artículo 10. Certificaciones del consorcio o del órgano"
+    ],
+    [
+      "BOE-A-2002-24906",
+      "title4",
+      "art-69",
+      "Artículo 69. Procedimiento sancionador."
     ]
   ],
   "tenerlos": [
@@ -84191,6 +84521,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-34-1998-de-7-de-octubr",
       "Artículo único. Modificación de la Ley 34/1998, de 7 de"
+    ],
+    [
+      "BOE-A-2002-25411",
+      "title2",
+      "art-13",
+      "Artículo 13. Módulo económico de distribución de fondos"
     ]
   ],
   "terna": [
@@ -85125,6 +85461,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title3",
       "art-29",
       "Artículo 29. Retribuciones de los miembros de las Carre"
+    ],
+    [
+      "BOE-A-2002-25411",
+      "title3",
+      "art-29",
+      "Artículo 29. Retribuciones de los miembros de las Carre"
     ]
   ],
   "telepresencia": [
@@ -85395,6 +85737,24 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title3",
       "art-34",
       "Artículo 34. Requisitos para la determinación o modific"
+    ],
+    [
+      "BOE-A-2002-25411",
+      "title3",
+      "art-21",
+      "Artículo 21. Personal del sector público estatal someti"
+    ],
+    [
+      "BOE-A-2002-25411",
+      "title3",
+      "art-33",
+      "Artículo 33. Otras normas comunes."
+    ],
+    [
+      "BOE-A-2002-25411",
+      "title3",
+      "art-34",
+      "Artículo 34. Requisitos para la determinación o modific"
     ]
   ],
   "teletrabajo": [
@@ -85517,6 +85877,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title2",
       "art-7",
       "Artículo 7. Centros de trabajo."
+    ],
+    [
+      "BOE-A-2002-9969",
+      "title2",
+      "art-7",
+      "Artículo 7. Retenciones e ingresos a cuenta por rendimi"
     ]
   ],
   "terrorista": [
@@ -86419,6 +86785,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title5",
       "art-111",
       "Artículo 111. Declaración de interés general de determi"
+    ],
+    [
+      "BOE-A-2002-17522",
+      "title1",
+      "art-4",
+      "Artículo 4. Representación institucional territorial."
     ]
   ],
   "tendente": [
@@ -88093,6 +88465,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "art-6",
       "Artículo 6. El Consejo de Gestores de Reservas de la Bi"
+    ],
+    [
+      "BOE-A-2002-21671",
+      "title3",
+      "art-4",
+      "Artículo 4. Funciones."
     ]
   ],
   "tensiones": [
@@ -88365,6 +88743,30 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title2",
       "art-27",
       "Artículo 27. Instalaciones radioeléctricas, equipos y a"
+    ],
+    [
+      "BOE-A-2002-18099",
+      "title1",
+      "art-2",
+      "Artículo 2. Campo de aplicación."
+    ],
+    [
+      "BOE-A-2002-18099",
+      "title1",
+      "art-4",
+      "Artículo 4. Clasificación de las tensiones. Frecuencia "
+    ],
+    [
+      "BOE-A-2002-18099",
+      "title1",
+      "art-7",
+      "Artículo 7. Coincidencia con otras tensiones."
+    ],
+    [
+      "BOE-A-2002-18099",
+      "title1",
+      "art-11",
+      "Artículo 11. Locales de características especiales."
     ]
   ],
   "tenedora": [
@@ -90283,6 +90685,18 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title2",
       "art-59",
       "Artículo 59. Fundamento y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2002-19488",
+      "title2",
+      "art-2",
+      "Artículo 2. De los fisioterapeutas."
+    ],
+    [
+      "BOE-A-2002-19488",
+      "title3",
+      "art-8",
+      "Artículo 8. Competencia y funciones."
     ]
   ],
   "telefonico": [
@@ -90747,6 +91161,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "articulo-quinto-modificacion-del-real-decreto-ley-1-1998-de-",
       "Artículo quinto. Modificación del Real Decreto-Ley 1/19"
+    ],
+    [
+      "BOE-A-2002-13758",
+      "title2",
+      "art-10",
+      "Artículo 10. Información general."
     ]
   ],
   "temeraria": [
@@ -91957,6 +92377,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title2",
       "art-30",
       "Artículo 30. Medidas de protección."
+    ],
+    [
+      "BOE-A-2002-12994",
+      "title1",
+      "art-10",
+      "Artículo 10. Régimen sancionador."
     ]
   ],
   "tendria": [
@@ -94389,6 +94815,24 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "articulo-primero-efectos-del-concurso-sobre-derechos-fundame",
       "Artículo primero. Efectos del concurso sobre derechos f"
+    ],
+    [
+      "BOE-A-2002-20823",
+      "title1",
+      "articulo-primero",
+      "Artículo primero."
+    ],
+    [
+      "BOE-A-2002-20823",
+      "title1",
+      "articulo-segundo",
+      "Artículo segundo."
+    ],
+    [
+      "BOE-A-2002-13758",
+      "title5",
+      "art-30",
+      "Artículo 30. Acción de cesación."
     ]
   ],
   "testimoniarlos": [
@@ -96415,6 +96859,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "art-16",
       "Artículo 16. Sistema de información sanitaria."
+    ],
+    [
+      "BOE-A-2002-13758",
+      "title2",
+      "art-10",
+      "Artículo 10. Información general."
     ]
   ],
   "telegestion": [
@@ -97237,6 +97687,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "art-4",
       "Artículo 4. Acceso a la formación en especialidades de "
+    ],
+    [
+      "BOE-A-2002-23037",
+      "title2",
+      "art-3",
+      "Artículo 3. Períodos de cotización."
     ]
   ],
   "teleformacion": [
@@ -99113,6 +99569,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2002-17522",
+      "title1",
+      "art-4",
+      "Artículo 4. Representación institucional territorial."
     ]
   ],
   "termia": [
@@ -99933,6 +100395,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "articulo-sexto-modificacion-de-la-ley-22-1999-de-7-de-junio-",
       "Artículo sexto. Modificación de la Ley 22/1999, de 7 de"
+    ],
+    [
+      "BOE-A-2002-9855",
+      "title1",
+      "art-1",
+      "Artículo 1. Ámbito de aplicación."
     ]
   ],
   "terapias": [
@@ -100115,6 +100583,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title7",
       "art-95",
       "Artículo 95. Valoración de la prescripción."
+    ],
+    [
+      "BOE-A-2002-19488",
+      "title2",
+      "art-2",
+      "Artículo 2. De los fisioterapeutas."
     ]
   ],
   "tecnologos": [
@@ -101597,6 +102071,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title7",
       "art-120",
       "Artículo 120. Proposición de prueba."
+    ],
+    [
+      "BOE-A-2002-20823",
+      "title1",
+      "articulo-primero",
+      "Artículo primero."
     ]
   ],
   "testimoniarse": [
@@ -101629,6 +102109,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title7",
       "art-129",
       "Artículo 129. Prohibición de acceso al juicio oral de d"
+    ],
+    [
+      "BOE-A-2002-20823",
+      "title1",
+      "articulo-primero",
+      "Artículo primero."
     ]
   ],
   "testimoniara": [
@@ -101859,6 +102345,18 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "articulo-tercero-modificacion-del-real-decreto-1164-2001-de-",
       "Artículo tercero. Modificación del Real Decreto 1164/20"
+    ],
+    [
+      "BOE-A-2002-24045",
+      "title2",
+      "art-6",
+      "Artículo 6. Violín-Concertino."
+    ],
+    [
+      "BOE-A-2002-23037",
+      "title2",
+      "art-7",
+      "Artículo 7. Base reguladora."
     ]
   ],
   "telescopicas": [
@@ -102091,6 +102589,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "art-4",
       "Artículo 4. Medidas y accesorios de la bandera de Españ"
+    ],
+    [
+      "BOE-A-2002-19803",
+      "title1",
+      "art-11",
+      "Artículo 11. Descripción de insignias."
     ]
   ],
   "tejiendo": [
@@ -103601,6 +104105,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title6",
       "art-63",
       "Artículo 63. Cuantificación de la tasa por reserva del "
+    ],
+    [
+      "BOE-A-2002-25411",
+      "title6",
+      "art-63",
+      "Artículo 63. Cuantificación de la tasa por reserva del "
     ]
   ],
   "telemandos": [
@@ -103708,6 +104218,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
     ],
     [
       "BOE-A-2003-23935",
+      "title6",
+      "art-63",
+      "Artículo 63. Cuantificación de la tasa por reserva del "
+    ],
+    [
+      "BOE-A-2002-25411",
       "title6",
       "art-63",
       "Artículo 63. Cuantificación de la tasa por reserva del "
@@ -103985,6 +104501,18 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title3",
       "art-7",
       "Artículo 7. Ingresos derivados de la actividad."
+    ],
+    [
+      "BOE-A-2002-9855",
+      "title1",
+      "art-2",
+      "Artículo 2. Calificación de los programas."
+    ],
+    [
+      "BOE-A-2002-9855",
+      "title1",
+      "art-4",
+      "Artículo 4. Características técnicas de la señal óptica"
     ]
   ],
   "telepromocion": [
@@ -104553,6 +105081,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "art-3",
       "Artículo 3. Financiación."
+    ],
+    [
+      "BOE-A-2002-9969",
+      "title2",
+      "art-23-ter",
+      "Artículo 23 ter. Normativa aplicable y exacción del Imp"
     ]
   ],
   "terraza": [
@@ -104862,6 +105396,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
     ],
     [
       "BOE-A-2003-23935",
+      "title6",
+      "art-63",
+      "Artículo 63. Cuantificación de la tasa por reserva del "
+    ],
+    [
+      "BOE-A-2002-25411",
       "title6",
       "art-63",
       "Artículo 63. Cuantificación de la tasa por reserva del "
@@ -106083,6 +106623,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "art-20",
       "Artículo 20. Financiación del Plan."
+    ],
+    [
+      "BOE-A-2002-9969",
+      "title2",
+      "art-23-ter",
+      "Artículo 23 ter. Normativa aplicable y exacción del Imp"
     ]
   ],
   "telepeaje": [
@@ -106451,6 +106997,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "art-4",
       "Artículo 4. Producción de patata de siembra."
+    ],
+    [
+      "BOE-A-2002-18533",
+      "title2",
+      "art-2",
+      "Artículo 2. Requisitos para el reconocimiento."
     ]
   ],
   "techa": [
@@ -107757,6 +108309,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title5",
       "art-9",
       "Artículo 9. Obligaciones adicionales de servicio públic"
+    ],
+    [
+      "BOE-A-2002-9855",
+      "title1",
+      "art-4",
+      "Artículo 4. Características técnicas de la señal óptica"
     ]
   ],
   "telediario": [
@@ -107987,6 +108545,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title6",
       "art-63",
       "Artículo 63. Cuantificación de la tasa por reserva del "
+    ],
+    [
+      "BOE-A-2002-25411",
+      "title6",
+      "art-63",
+      "Artículo 63. Cuantificación de la tasa por reserva del "
     ]
   ],
   "teflon": [
@@ -108131,6 +108695,14 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ]
+  ],
+  "terciado": [
+    [
+      "BOE-A-2002-10573",
+      "title5",
+      "art-24",
+      "Artículo 24. Azúcar con destino a la industria química."
     ]
   ]
 };

@@ -1133,6 +1133,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title3",
       "art-18",
       "Artículo 18. Fondo de garantía."
+    ],
+    [
+      "BOE-A-2002-10228",
+      "title1",
+      "art-3",
+      "Artículo 3. Requisitos generales exigibles a los fabric"
     ]
   ],
   "dominio": [
@@ -6065,6 +6071,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-24-1988-de-28-de-jul",
       "Artículo primero. Modificación de la Ley 24/1988, de 28"
+    ],
+    [
+      "BOE-A-2002-9969",
+      "title2",
+      "art-29",
+      "Artículo 29. Gestión e inspección del Impuesto."
     ]
   ],
   "documentos": [
@@ -8099,6 +8111,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title3",
       "art-31",
       "Artículo 31. Exacción del impuesto."
+    ],
+    [
+      "BOE-A-2002-9969",
+      "title2",
+      "art-25",
+      "Artículo 25. Normativa aplicable y exacción del Impuest"
     ]
   ],
   "donaciones": [
@@ -14125,6 +14143,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "art-2",
       "Artículo 2. Modificación de la Ley 43/1995, de 27 de di"
+    ],
+    [
+      "BOE-A-2002-25411",
+      "title2",
+      "art-13",
+      "Artículo 13. Módulo económico de distribución de fondos"
     ]
   ],
   "dotaran": [
@@ -14547,6 +14571,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title5",
       "art-118",
       "Artículo 118. Modificación de la Ley 2/2000, de 7 de en"
+    ],
+    [
+      "BOE-A-2002-25411",
+      "title7",
+      "art-79",
+      "Artículo 79. Transferencias a Comunidades Autónomas cor"
     ]
   ],
   "doctorado": [
@@ -22457,6 +22487,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "art-4",
       "Artículo 4. Domingos y festivos."
+    ],
+    [
+      "BOE-A-2002-24045",
+      "title2",
+      "art-23",
+      "Artículo 23. Calendario laboral, jornada y horario."
     ]
   ],
   "domingo": [
@@ -24355,6 +24391,30 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title5",
       "art-99",
       "Artículo 99. Modificación de la Ley 26/2003, de 17 de j"
+    ],
+    [
+      "BOE-A-2002-25411",
+      "title2",
+      "art-15",
+      "Artículo 15. Transferencias de crédito del Instituto Na"
+    ],
+    [
+      "BOE-A-2002-25411",
+      "title3",
+      "art-20",
+      "Artículo 20. Oferta de empleo público."
+    ],
+    [
+      "BOE-A-2002-18099",
+      "title1",
+      "art-5",
+      "Artículo 5. Perturbaciones en las redes."
+    ],
+    [
+      "BOE-A-2002-18099",
+      "title1",
+      "art-10",
+      "Artículo 10. Tipos de suministro."
     ]
   ],
   "dota": [
@@ -24675,6 +24735,18 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "art-24",
       "Artículo 24. Modificaciones de la Ley sobre Infraccione"
+    ],
+    [
+      "BOE-A-2002-25411",
+      "title7",
+      "art-70",
+      "Artículo 70. Compensación a los Ayuntamientos de los be"
+    ],
+    [
+      "BOE-A-2002-25411",
+      "title7",
+      "art-78",
+      "Artículo 78. Aplicación del Fondo de Garantía del siste"
     ]
   ],
   "dotada": [
@@ -29139,6 +29211,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title3",
       "art-50",
       "Artículo 50. Cesión de cartera y fusión transfronteriza"
+    ],
+    [
+      "BOE-A-2002-9969",
+      "title2",
+      "art-27",
+      "Artículo 27. Exacción del Impuesto."
     ]
   ],
   "domiciliados": [
@@ -29699,6 +29777,30 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title4",
       "art-20",
       "Artículo 20. Presentación de la solicitud."
+    ],
+    [
+      "BOE-A-2002-13758",
+      "title1",
+      "art-2",
+      "Artículo 2. Prestadores de servicios establecidos en Es"
+    ],
+    [
+      "BOE-A-2002-13981",
+      "title9",
+      "art-56",
+      "Artículo 56. Representación."
+    ],
+    [
+      "BOE-A-2002-9969",
+      "title2",
+      "art-43",
+      "Artículo 43. Residencia habitual y domicilio fiscal."
+    ],
+    [
+      "BOE-A-2002-9969",
+      "title2",
+      "art-46",
+      "Artículo 46. Obligaciones de información."
     ]
   ],
   "dolencia": [
@@ -30653,6 +30755,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title3",
       "art-12",
       "Artículo 12. Retenciones e ingresos a cuenta por rendim"
+    ],
+    [
+      "BOE-A-2002-9969",
+      "title2",
+      "art-9",
+      "Artículo 9. Retenciones e ingresos a cuenta por rendimi"
     ]
   ],
   "documentaran": [
@@ -31917,6 +32025,18 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title6",
       "art-43",
       "Artículo 43. Faltas."
+    ],
+    [
+      "BOE-A-2002-24906",
+      "title4",
+      "art-65",
+      "Artículo 65. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2002-22542",
+      "title7",
+      "art-36",
+      "Artículo 36. Infracciones."
     ]
   ],
   "dominadas": [
@@ -33177,6 +33297,18 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "art-1",
       "Artículo 1. Definición y funciones."
+    ],
+    [
+      "BOE-A-2002-20823",
+      "title1",
+      "articulo-primero",
+      "Artículo primero."
+    ],
+    [
+      "BOE-A-2002-20823",
+      "title1",
+      "articulo-segundo",
+      "Artículo segundo."
     ]
   ],
   "dotar": [
@@ -35453,6 +35585,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title3",
       "art-42",
       "Artículo 42. Responsabilidad de los que ejercen cargos "
+    ],
+    [
+      "BOE-A-2002-19488",
+      "title5",
+      "art-54",
+      "Artículo 54. Faltas muy graves."
     ]
   ],
   "dotandola": [
@@ -36145,6 +36283,36 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title5",
       "art-39",
       "Artículo 39. Recursos económicos del colegio."
+    ],
+    [
+      "BOE-A-2003-1211",
+      "title5",
+      "art-25",
+      "Artículo 25. Recursos económicos."
+    ],
+    [
+      "BOE-A-2002-24906",
+      "title5",
+      "art-106",
+      "Artículo 106. Ingresos ordinarios y extraordinarios."
+    ],
+    [
+      "BOE-A-2002-24906",
+      "title5",
+      "art-112",
+      "Artículo 112. Recursos económicos del Consejo General."
+    ],
+    [
+      "BOE-A-2002-22542",
+      "title6",
+      "art-34",
+      "Artículo 34. Recursos extraordinarios."
+    ],
+    [
+      "BOE-A-2002-19488",
+      "title3",
+      "art-47",
+      "Artículo 47. Financiación."
     ]
   ],
   "documenten": [
@@ -37969,6 +38137,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "art-5",
       "Artículo 5. Requisitos de los centros."
+    ],
+    [
+      "BOE-A-2002-9969",
+      "title2",
+      "art-25",
+      "Artículo 25. Normativa aplicable y exacción del Impuest"
     ]
   ],
   "domestica": [
@@ -38915,6 +39089,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "art-3",
       "Artículo 3. Arbitraje internacional."
+    ],
+    [
+      "BOE-A-2002-19488",
+      "title2",
+      "art-2",
+      "Artículo 2. De los fisioterapeutas."
     ]
   ],
   "doctrinal": [
@@ -42939,6 +43119,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title3",
       "art-31",
       "Artículo 31. Exacción del impuesto."
+    ],
+    [
+      "BOE-A-2002-9969",
+      "title2",
+      "art-25",
+      "Artículo 25. Normativa aplicable y exacción del Impuest"
     ]
   ],
   "donativo": [
@@ -43217,6 +43403,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title4",
       "art-50",
       "Artículo 50. Informe técnico y otros documentos."
+    ],
+    [
+      "BOE-A-2002-25419",
+      "title1",
+      "art-4",
+      "Artículo 4. Determinación de los costes previstos para "
     ]
   ],
   "domiciliacion": [
@@ -43435,6 +43627,18 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title3",
       "art-51",
       "Artículo 51. Junta Arbitral."
+    ],
+    [
+      "BOE-A-2002-9969",
+      "title2",
+      "art-43",
+      "Artículo 43. Residencia habitual y domicilio fiscal."
+    ],
+    [
+      "BOE-A-2002-9969",
+      "title4",
+      "art-66",
+      "Artículo 66. Funciones."
     ]
   ],
   "dolencias": [
@@ -43859,6 +44063,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "articulo-tercero-modificacion-del-capitulo-viii-del-titulo-v",
       "Artículo tercero. Modificación del Capítulo VIII del Tí"
+    ],
+    [
+      "BOE-A-2002-15090",
+      "title4",
+      "art-6",
+      "Artículo 6. Tramitación de las solicitudes."
     ]
   ],
   "dolosas": [
@@ -43983,6 +44193,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-de-enjuiciamiento-crim",
       "Artículo único. Modificación de la Ley de Enjuiciamient"
+    ],
+    [
+      "BOE-A-2002-20823",
+      "title1",
+      "articulo-primero",
+      "Artículo primero."
     ]
   ],
   "dondequiera": [
@@ -46901,6 +47117,18 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title6",
       "art-56",
       "Artículo 56. Pasadores de las Cruces del Mérito Militar"
+    ],
+    [
+      "BOE-A-2002-19803",
+      "title1",
+      "art-11",
+      "Artículo 11. Descripción de insignias."
+    ],
+    [
+      "BOE-A-2002-15090",
+      "title7",
+      "art-15",
+      "Artículo 15. Pasadores de las condecoraciones."
     ]
   ],
   "doradas": [
@@ -48961,6 +49189,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "art-10",
       "Artículo 10. Tratamiento de datos de carácter personal."
+    ],
+    [
+      "BOE-A-2002-19803",
+      "title1",
+      "art-10",
+      "Artículo 10. Expedición de títulos."
     ]
   ],
   "documentaciones": [
@@ -49083,6 +49317,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title11",
       "art-196",
       "Artículo 196. Infracciones graves."
+    ],
+    [
+      "BOE-A-2002-18099",
+      "title1",
+      "art-18",
+      "Artículo 18. Ejecución y puesta en servicio de las inst"
     ]
   ],
   "domicliaria": [
@@ -49387,6 +49627,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title7",
       "art-89",
       "Artículo 89. Normas de gestión presupuestaria de determ"
+    ],
+    [
+      "BOE-A-2002-25411",
+      "title7",
+      "art-67",
+      "Artículo 67. Entregas a cuenta de las participaciones a"
     ]
   ],
   "dotan": [
@@ -49509,6 +49755,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title7",
       "art-96",
       "Artículo 96. Fondos de Compensación Interterritorial."
+    ],
+    [
+      "BOE-A-2002-25411",
+      "title7",
+      "art-80",
+      "Artículo 80. Fondos de Compensación Interterritorial."
     ]
   ],
   "donasen": [
@@ -49529,6 +49781,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title3",
       "art-31",
       "Artículo 31. Exacción del impuesto."
+    ],
+    [
+      "BOE-A-2002-9969",
+      "title2",
+      "art-25",
+      "Artículo 25. Normativa aplicable y exacción del Impuest"
     ]
   ],
   "don": [
@@ -49787,6 +50045,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title5",
       "art-9",
       "Artículo 9. Obligaciones adicionales de servicio públic"
+    ],
+    [
+      "BOE-A-2002-22542",
+      "title4",
+      "art-27",
+      "Artículo 27. Mesa electoral y desarrollo de la votación"
     ]
   ],
   "domesticidad": [
@@ -50539,6 +50803,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title6",
       "art-51",
       "Artículo 51. Descripción común y uso de las condecoraci"
+    ],
+    [
+      "BOE-A-2002-15090",
+      "title7",
+      "art-14",
+      "Artículo 14. Descripción de las condecoraciones corresp"
     ]
   ],
   "dotes": [
@@ -51779,6 +52049,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title6",
       "art-51",
       "Artículo 51. Descripción común y uso de las condecoraci"
+    ],
+    [
+      "BOE-A-2003-1211",
+      "title2",
+      "art-6",
+      "Artículo 6. Uniforme profesional."
     ]
   ],
   "domi": [

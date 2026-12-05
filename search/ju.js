@@ -23585,6 +23585,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title6",
       "art-74",
       "Artículo 74. Tasas."
+    ],
+    [
+      "BOE-A-2002-9969",
+      "title2",
+      "art-36",
+      "Artículo 36. Impuesto sobre Actividades de Juego."
     ]
   ],
   "jugadores": [
@@ -23863,6 +23869,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title3",
       "art-26",
       "Artículo 26. Sujetos responsables."
+    ],
+    [
+      "BOE-A-2002-9969",
+      "title2",
+      "art-36",
+      "Artículo 36. Impuesto sobre Actividades de Juego."
     ]
   ],
   "jugada": [
@@ -23933,6 +23945,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title7",
       "art-17",
       "Artículo 17. Disposiciones comunes."
+    ],
+    [
+      "BOE-A-2002-9969",
+      "title2",
+      "art-36",
+      "Artículo 36. Impuesto sobre Actividades de Juego."
     ]
   ],
   "justo": [
@@ -24625,6 +24643,24 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title4",
       "art-19",
       "Artículo 19. Medidas relativas a los incidentes o accid"
+    ],
+    [
+      "BOE-A-2002-24906",
+      "title5",
+      "art-98",
+      "Artículo 98. Atribuciones de la Junta de Gobierno."
+    ],
+    [
+      "BOE-A-2002-20823",
+      "title1",
+      "articulo-segundo",
+      "Artículo segundo."
+    ],
+    [
+      "BOE-A-2002-20823",
+      "title1",
+      "articulo-tercero",
+      "Artículo tercero."
     ]
   ],
   "justifican": [
@@ -26785,6 +26821,36 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title9",
       "art-41",
       "Artículo 41. Los servicios de las demarcaciones."
+    ],
+    [
+      "BOE-A-2002-24906",
+      "title3",
+      "art-19",
+      "Artículo 19. Altas, bajas y número de colegiado."
+    ],
+    [
+      "BOE-A-2002-23037",
+      "title3",
+      "art-12",
+      "Artículo 12. Cuantía de la pensión de jubilación parcia"
+    ],
+    [
+      "BOE-A-2002-23037",
+      "title3",
+      "art-13",
+      "Artículo 13. Solicitud y efectos económicos."
+    ],
+    [
+      "BOE-A-2002-23037",
+      "title3",
+      "art-16",
+      "Artículo 16. Extinción de la pensión de jubilación parc"
+    ],
+    [
+      "BOE-A-2002-23037",
+      "title3",
+      "art-17",
+      "Artículo 17. Derecho a determinadas prestaciones de los"
     ]
   ],
   "justifique": [
@@ -29101,6 +29167,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title1",
       "articulo-primero-efectos-del-concurso-sobre-derechos-fundame",
       "Artículo primero. Efectos del concurso sobre derechos f"
+    ],
+    [
+      "BOE-A-2002-24154",
+      "title1",
+      "art-9",
+      "Artículo 9. Ponencias de trabajo."
     ]
   ],
   "justificado": [
@@ -30467,6 +30539,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title5",
       "art-45",
       "Artículo 45. Plazo para la justificación de la subvenci"
+    ],
+    [
+      "BOE-A-2002-13981",
+      "title10",
+      "art-63",
+      "Artículo 63. Prueba de uso en las solicitudes de nulida"
     ]
   ],
   "juntas": [
@@ -36035,6 +36113,24 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title5",
       "art-112",
       "Artículo 112. Modificación de la Ley 3/2001, de 26 de m"
+    ],
+    [
+      "BOE-A-2002-21181",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2002-21181",
+      "title1",
+      "art-2",
+      "Artículo 2. Responsabilidad por incumplimiento del dere"
+    ],
+    [
+      "BOE-A-2002-10337",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "jueces": [
@@ -38573,6 +38669,24 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title4",
       "art-20",
       "Artículo 20. Funcionamiento."
+    ],
+    [
+      "BOE-A-2002-24906",
+      "title5",
+      "art-113",
+      "Artículo 113. Composición y funcionamiento."
+    ],
+    [
+      "BOE-A-2002-21671",
+      "title4",
+      "art-6",
+      "Artículo 6. El Consejo."
+    ],
+    [
+      "BOE-A-2002-21671",
+      "title4",
+      "art-9",
+      "Artículo 9. El Comité de Dirección."
     ]
   ],
   "juvenil": [
@@ -40655,6 +40769,30 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title5",
       "art-28",
       "Artículo 28. Idioma del arbitraje."
+    ],
+    [
+      "BOE-A-2002-24906",
+      "title3",
+      "art-10",
+      "Artículo 10. Condiciones para el ejercicio de la Procur"
+    ],
+    [
+      "BOE-A-2002-24906",
+      "title5",
+      "art-88",
+      "Artículo 88. Toma de posesión."
+    ],
+    [
+      "BOE-A-2002-22542",
+      "title4",
+      "art-26",
+      "Artículo 26. Convocatoria y celebración de las eleccion"
+    ],
+    [
+      "BOE-A-2002-22542",
+      "title4",
+      "art-28",
+      "Artículo 28. Escrutinio y proclamación del resultado."
     ]
   ],
   "juventud": [
@@ -43721,6 +43859,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title2",
       "art-10",
       "Artículo 10. Remisión al Ministerio de Administraciones"
+    ],
+    [
+      "BOE-A-2002-25411",
+      "title7",
+      "art-72",
+      "Artículo 72. Normas de gestión presupuestaria de determ"
     ]
   ],
   "justificandose": [
@@ -46431,6 +46575,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title3",
       "art-34",
       "Artículo 34. Procedimiento."
+    ],
+    [
+      "BOE-A-2002-20823",
+      "title1",
+      "articulo-primero",
+      "Artículo primero."
     ]
   ],
   "jurado": [
@@ -46847,6 +46997,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title1",
       "art-1",
       "Artículo 1. Concesión de la nacionalidad española por c"
+    ],
+    [
+      "BOE-A-2002-20823",
+      "title1",
+      "articulo-primero",
+      "Artículo primero."
     ]
   ],
   "justifica": [
@@ -48627,6 +48783,18 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title2",
       "art-1",
       "Artículo 1. Naturaleza jurídica y relaciones con la Adm"
+    ],
+    [
+      "BOE-A-2002-24906",
+      "title5",
+      "art-111",
+      "Artículo 111. Facultades del Consejo General."
+    ],
+    [
+      "BOE-A-2002-19488",
+      "title4",
+      "art-50",
+      "Artículo 50. Actos emanados del Consejo General."
     ]
   ],
   "juveniles": [
@@ -50549,6 +50717,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title2",
       "art-18",
       "Artículo 18. Efectos jurídicos de la inclusión de los m"
+    ],
+    [
+      "BOE-A-2002-24906",
+      "title5",
+      "art-111",
+      "Artículo 111. Facultades del Consejo General."
     ]
   ],
   "jubilados": [
@@ -50893,6 +51067,24 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title7",
       "art-20",
       "Artículo 20. El Consejo General."
+    ],
+    [
+      "BOE-A-2002-23037",
+      "title3",
+      "art-12",
+      "Artículo 12. Cuantía de la pensión de jubilación parcia"
+    ],
+    [
+      "BOE-A-2002-23037",
+      "title3",
+      "art-17",
+      "Artículo 17. Derecho a determinadas prestaciones de los"
+    ],
+    [
+      "BOE-A-2002-19488",
+      "title3",
+      "art-8",
+      "Artículo 8. Competencia y funciones."
     ]
   ],
   "jurista": [
@@ -51459,6 +51651,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title3",
       "art-16",
       "Artículo 16. Convocatorias."
+    ],
+    [
+      "BOE-A-2002-20823",
+      "title1",
+      "articulo-primero",
+      "Artículo primero."
     ]
   ],
   "jurisprudencial": [
@@ -52451,6 +52649,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title2",
       "art-2",
       "Artículo 2. Funciones."
+    ],
+    [
+      "BOE-A-2002-24906",
+      "title5",
+      "art-111",
+      "Artículo 111. Facultades del Consejo General."
     ]
   ],
   "juan": [
@@ -55567,6 +55771,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title3",
       "art-9",
       "Artículo 9. Contrato a tiempo parcial y contrato de rel"
+    ],
+    [
+      "BOE-A-2002-23037",
+      "title3",
+      "art-10",
+      "Artículo 10. Beneficiarios."
     ]
   ],
   "juzgarse": [
@@ -55673,6 +55883,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title32",
       "art-733",
       "Artículo 733."
+    ],
+    [
+      "BOE-A-2002-24906",
+      "title3",
+      "art-45",
+      "Artículo 45. Del turno de oficio."
     ]
   ],
   "juzgarles": [

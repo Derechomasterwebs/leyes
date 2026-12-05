@@ -5293,6 +5293,30 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title5",
       "art-39",
       "Artículo 39. Recursos económicos del colegio."
+    ],
+    [
+      "BOE-A-2003-1211",
+      "title5",
+      "art-25",
+      "Artículo 25. Recursos económicos."
+    ],
+    [
+      "BOE-A-2002-24906",
+      "title5",
+      "art-111",
+      "Artículo 111. Facultades del Consejo General."
+    ],
+    [
+      "BOE-A-2002-19488",
+      "title3",
+      "art-45",
+      "Artículo 45. Régimen general y competencias."
+    ],
+    [
+      "BOE-A-2002-9969",
+      "title2",
+      "art-46",
+      "Artículo 46. Obligaciones de información."
     ]
   ],
   "helipuertos": [
@@ -9513,6 +9537,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title3",
       "art-42",
       "Artículo 42. Objeto de las pruebas de aptitud."
+    ],
+    [
+      "BOE-A-2002-20823",
+      "title1",
+      "articulo-primero",
+      "Artículo primero."
     ]
   ],
   "herbicidas": [
@@ -10349,6 +10379,18 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title1",
       "art-6",
       "Artículo 6. Solicitud de inclusión en el censo."
+    ],
+    [
+      "BOE-A-2002-10903",
+      "title1",
+      "art-1",
+      "Artículo 1. Titularidad del derecho."
+    ],
+    [
+      "BOE-A-2002-10903",
+      "title1",
+      "art-3",
+      "Artículo 3. Solicitudes de las ayudas."
     ]
   ],
   "hemofilia": [
@@ -13979,6 +14021,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-21-2003-de-7-de-julio-",
       "Artículo único. Modificación de la Ley 21/2003, de 7 de"
+    ],
+    [
+      "BOE-A-2003-1211",
+      "title3",
+      "art-7",
+      "Artículo 7. Condiciones de ingreso en el Colegio."
     ]
   ],
   "helipuerto": [
@@ -14741,6 +14789,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title9",
       "art-63",
       "Artículo 63. Real y Militar Orden de San Hermenegildo y"
+    ],
+    [
+      "BOE-A-2002-25411",
+      "title3",
+      "art-32",
+      "Artículo 32. Recompensas, cruces, medallas y pensiones "
     ]
   ],
   "henares": [
@@ -16635,6 +16689,18 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title2",
       "art-4",
       "Artículo 4. Funciones."
+    ],
+    [
+      "BOE-A-2002-24906",
+      "title3",
+      "art-35",
+      "Artículo 35. Publicidad."
+    ],
+    [
+      "BOE-A-2002-19488",
+      "title3",
+      "art-19",
+      "Artículo 19. Del Presidente."
     ]
   ],
   "hemeroteca": [
@@ -17079,6 +17145,18 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title6",
       "art-51",
       "Artículo 51. Descripción común y uso de las condecoraci"
+    ],
+    [
+      "BOE-A-2002-19803",
+      "title1",
+      "art-11",
+      "Artículo 11. Descripción de insignias."
+    ],
+    [
+      "BOE-A-2002-15090",
+      "title7",
+      "art-14",
+      "Artículo 14. Descripción de las condecoraciones corresp"
     ]
   ],
   "herrumbres": [
@@ -17345,6 +17423,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title1",
       "art-7",
       "Artículo 7. Comisión de Evaluación."
+    ],
+    [
+      "BOE-A-2002-10903",
+      "title1",
+      "art-1",
+      "Artículo 1. Titularidad del derecho."
     ]
   ]
 };

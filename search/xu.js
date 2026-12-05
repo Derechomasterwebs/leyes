@@ -39,6 +39,30 @@ window.BOE_SEARCH_SHARDS["xu"] = {
       "title1",
       "art-2",
       "Artículo 2. La colección."
+    ],
+    [
+      "BOE-A-2002-12994",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial."
+    ],
+    [
+      "BOE-A-2002-12994",
+      "title1",
+      "art-6",
+      "Artículo 6. Órganos de gestión."
+    ],
+    [
+      "BOE-A-2002-12994",
+      "title1",
+      "art-7",
+      "Artículo 7. Patronato."
+    ],
+    [
+      "BOE-A-2002-12994",
+      "title1",
+      "art-8",
+      "Artículo 8. Régimen económico."
     ]
   ],
   "xulo": [

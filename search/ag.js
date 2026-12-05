@@ -3333,6 +3333,18 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title7",
       "art-46",
       "Artículo 46. Cambio de nombre o dirección del interesad"
+    ],
+    [
+      "BOE-A-2002-22542",
+      "title2",
+      "art-2",
+      "Artículo 2. Ámbito, alcance y domicilio."
+    ],
+    [
+      "BOE-A-2002-13981",
+      "title9",
+      "art-45",
+      "Artículo 45. Cambios de nombre o dirección del interesa"
     ]
   ],
   "agente": [
@@ -9195,6 +9207,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "art-4",
       "Artículo 4. Determinación del plazo de pago."
+    ],
+    [
+      "BOE-A-2002-23340",
+      "title2",
+      "art-8",
+      "Artículo 8. Fomento de la producción integrada."
     ]
   ],
   "agroalimentaria": [
@@ -10803,6 +10821,18 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title3",
       "art-75",
       "Artículo 75. Deber de secreto profesional."
+    ],
+    [
+      "BOE-A-2002-21183",
+      "title2",
+      "art-5",
+      "Artículo 5. Estructura."
+    ],
+    [
+      "BOE-A-2002-21183",
+      "title2",
+      "art-7",
+      "Artículo 7. Los agregados."
     ]
   ],
   "agroalimentario": [
@@ -15841,6 +15871,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title2",
       "art-6",
       "Artículo 6. Requisitos de adecuación de capital adicion"
+    ],
+    [
+      "BOE-A-2002-15766",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "agoten": [
@@ -19007,6 +19043,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "art-6",
       "Artículo 6. Datos de carácter personal."
+    ],
+    [
+      "BOE-A-2002-24906",
+      "title5",
+      "art-85",
+      "Artículo 85. Composición de la Junta de Gobierno."
     ]
   ],
   "agota": [
@@ -19417,6 +19459,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title2",
       "art-28",
       "Artículo 28. Recursos."
+    ],
+    [
+      "BOE-A-2002-12505",
+      "title1",
+      "art-7",
+      "Artículo 7. Recursos."
     ]
   ],
   "agrupadas": [
@@ -21429,6 +21477,24 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "art-13",
       "Artículo 13. Dirección General de Desarrollo Industrial"
+    ],
+    [
+      "BOE-A-2002-21183",
+      "title2",
+      "art-7",
+      "Artículo 7. Los agregados."
+    ],
+    [
+      "BOE-A-2002-21183",
+      "title2",
+      "art-10",
+      "Artículo 10. Los asesores técnicos."
+    ],
+    [
+      "BOE-A-2002-9969",
+      "title2",
+      "art-36",
+      "Artículo 36. Impuesto sobre Actividades de Juego."
     ]
   ],
   "agravamiento": [
@@ -22321,6 +22387,30 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title7",
       "art-50",
       "Artículo 50. Inscripciones en el Registro de diseños."
+    ],
+    [
+      "BOE-A-2002-13981",
+      "title3",
+      "art-16",
+      "Artículo 16. Publicación de la solicitud."
+    ],
+    [
+      "BOE-A-2002-13981",
+      "title4",
+      "art-26",
+      "Artículo 26. Presentación y contenido de la solicitud d"
+    ],
+    [
+      "BOE-A-2002-13981",
+      "title6",
+      "art-36",
+      "Artículo 36. Renuncia total o parcial de la marca."
+    ],
+    [
+      "BOE-A-2002-13981",
+      "title9",
+      "art-52",
+      "Artículo 52. Forma y contenido del Registro de Marcas."
     ]
   ],
   "agiles": [
@@ -22613,6 +22703,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2002-9969",
+      "title2",
+      "art-29",
+      "Artículo 29. Gestión e inspección del Impuesto."
     ]
   ],
   "agilizacion": [
@@ -22863,6 +22959,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title2",
       "art-14",
       "Artículo 14. Alcance."
+    ],
+    [
+      "BOE-A-2002-10228",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "agenda": [
@@ -26075,6 +26177,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title3",
       "art-13",
       "Artículo 13. El Ejército de Tierra, la Armada y el Ejér"
+    ],
+    [
+      "BOE-A-2002-10228",
+      "title1",
+      "art-1",
+      "Artículo 1. Ámbito de aplicación."
     ]
   ],
   "agricultores": [
@@ -27987,6 +28095,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title2",
       "art-7",
       "Artículo 7. Faltas muy graves."
+    ],
+    [
+      "BOE-A-2002-8628",
+      "title1",
+      "art-1",
+      "Artículo 1. El Centro Nacional de Inteligencia."
     ]
   ],
   "agrupado": [
@@ -28225,6 +28339,18 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title7",
       "art-47",
       "Artículo 47. Régimen jurídico de los actos colegiales."
+    ],
+    [
+      "BOE-A-2002-24906",
+      "title5",
+      "art-118",
+      "Artículo 118. Revisión jurisdiccional."
+    ],
+    [
+      "BOE-A-2002-22542",
+      "title8",
+      "art-41",
+      "Artículo 41. Recursos contra los actos colegiales."
     ]
   ],
   "agregarla": [
@@ -30421,6 +30547,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "art-10",
       "Artículo 10. Tramitación."
+    ],
+    [
+      "BOE-A-2002-24244",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-general-de-la-seguri",
+      "Artículo primero. Modificación de la Ley General de la "
     ]
   ],
   "agrarios": [
@@ -31631,6 +31763,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "art-3",
       "Artículo 3. Control jurisdiccional."
+    ],
+    [
+      "BOE-A-2003-1211",
+      "title7",
+      "art-38",
+      "Artículo 38. Recursos corporativos."
     ]
   ],
   "agruparan": [
@@ -32127,6 +32265,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-organica-10-1995-de-",
       "Artículo primero. Modificación de la Ley Orgánica 10/19"
+    ],
+    [
+      "BOE-A-2002-20823",
+      "title1",
+      "articulo-primero",
+      "Artículo primero."
     ]
   ],
   "agotar": [
@@ -35095,6 +35239,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title5",
       "art-118",
       "Artículo 118. Modificación de la Ley 2/2000, de 7 de en"
+    ],
+    [
+      "BOE-A-2002-15888",
+      "title1",
+      "art-6",
+      "Artículo 6. Contratos."
     ]
   ],
   "agrifish": [
@@ -35609,6 +35759,24 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title5",
       "art-29",
       "Artículo 29. Infraestructura de Datos Espaciales de Esp"
+    ],
+    [
+      "BOE-A-2002-22189",
+      "title1",
+      "art-2",
+      "Artículo 2."
+    ],
+    [
+      "BOE-A-2002-22542",
+      "title2",
+      "art-2",
+      "Artículo 2. Ámbito, alcance y domicilio."
+    ],
+    [
+      "BOE-A-2002-13981",
+      "title2",
+      "art-3",
+      "Artículo 3. Lista de productos y servicios."
     ]
   ],
   "age": [
@@ -36290,6 +36458,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
     ],
     [
       "BOE-A-2003-23935",
+      "title5",
+      "art-53",
+      "Artículo 53. Reembolsos del Estado al Instituto de Créd"
+    ],
+    [
+      "BOE-A-2002-25411",
       "title5",
       "art-53",
       "Artículo 53. Reembolsos del Estado al Instituto de Créd"
@@ -37113,6 +37287,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title8",
       "art-97",
       "Artículo 97. Bases y tipos de cotización a la Seguridad"
+    ],
+    [
+      "BOE-A-2002-25411",
+      "title8",
+      "art-81",
+      "Artículo 81. Bases y tipos de cotización a la Seguridad"
     ]
   ],
   "aglutina": [
@@ -40073,6 +40253,14 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title3",
       "art-3",
       "Artículo 3. Definiciones de plantas de vivero."
+    ]
+  ],
+  "agrupador": [
+    [
+      "BOE-A-2002-10228",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ]
 };

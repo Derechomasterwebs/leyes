@@ -13423,6 +13423,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title2",
       "art-64",
       "Artículo 64. Faltas leves."
+    ],
+    [
+      "BOE-A-2002-22542",
+      "title4",
+      "art-28",
+      "Artículo 28. Escrutinio y proclamación del resultado."
     ]
   ],
   "salvaguardar": [
@@ -30879,6 +30885,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title2",
       "art-27",
       "Artículo 27. Tramitación del expediente sancionador."
+    ],
+    [
+      "BOE-A-2002-19488",
+      "title5",
+      "art-55",
+      "Artículo 55. Sanciones."
     ]
   ],
   "satisfaga": [
@@ -31739,6 +31751,18 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title3",
       "art-38",
       "Artículo 38. Exacción por la Comunidad Foral de Navarra"
+    ],
+    [
+      "BOE-A-2002-25411",
+      "title3",
+      "art-30",
+      "Artículo 30. Retribuciones del personal de la Seguridad"
+    ],
+    [
+      "BOE-A-2002-9969",
+      "title2",
+      "art-9",
+      "Artículo 9. Retenciones e ingresos a cuenta por rendimi"
     ]
   ],
   "satisfechas": [
@@ -35987,6 +36011,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title5",
       "art-129",
       "Artículo 129. Modificación del texto refundido de la Le"
+    ],
+    [
+      "BOE-A-2002-25411",
+      "title3",
+      "art-22",
+      "Artículo 22. Personal laboral del sector público estata"
     ]
   ],
   "sancionarse": [
@@ -38735,6 +38765,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title5",
       "art-13",
       "Artículo 13. Prohibiciones a la comercialización."
+    ],
+    [
+      "BOE-A-2002-10337",
+      "title2",
+      "art-12",
+      "Artículo 12. Criterios para el devengo y cálculo de las"
     ]
   ],
   "sanitario": [
@@ -39927,6 +39963,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title4",
       "art-23",
       "Artículo 23. Cuantía y ejecución de la garantía."
+    ],
+    [
+      "BOE-A-2002-10183",
+      "title1",
+      "art-9",
+      "Artículo 9. Estructura y relaciones de los planes de es"
     ]
   ],
   "satisfactorio": [
@@ -42801,6 +42843,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-1",
       "Artículo segundo. Modificaciones del Reglamento del Imp"
+    ],
+    [
+      "BOE-A-2002-9969",
+      "title2",
+      "art-31",
+      "Artículo 31. Exacción del Impuesto."
     ]
   ],
   "satisfacerlas": [
@@ -45147,6 +45195,18 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title9",
       "art-46",
       "Artículo 46. Infracciones."
+    ],
+    [
+      "BOE-A-2002-25411",
+      "title2",
+      "art-16",
+      "Artículo 16. Generaciones de créditos en los Presupuest"
+    ],
+    [
+      "BOE-A-2002-20823",
+      "title1",
+      "articulo-segundo",
+      "Artículo segundo."
     ]
   ],
   "sanatorios": [
@@ -45313,6 +45373,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title3",
       "art-19",
       "Artículo 19. Falta o imposibilidad de ejercicio de las "
+    ],
+    [
+      "BOE-A-2002-24906",
+      "title4",
+      "art-58",
+      "Artículo 58. Firma al solo efecto de la representación."
     ]
   ],
   "salgan": [
@@ -46859,6 +46925,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-10",
       "Artículo 10. Régimen sancionador."
+    ],
+    [
+      "BOE-A-2003-1211",
+      "title6",
+      "art-29",
+      "Artículo 29. Ejercicio de la función disciplinaria."
     ]
   ],
   "satisfara": [
@@ -47131,6 +47203,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title3",
       "art-38",
       "Artículo 38. Exacción por la Comunidad Foral de Navarra"
+    ],
+    [
+      "BOE-A-2002-25411",
+      "title7",
+      "art-66",
+      "Artículo 66. Participación de las provincias, Comunidad"
     ]
   ],
   "sano": [
@@ -47651,6 +47729,18 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title5",
       "art-111",
       "Artículo 111. Declaración de interés general de determi"
+    ],
+    [
+      "BOE-A-2002-25411",
+      "title1",
+      "art-6",
+      "Artículo 6. De los presupuestos de los entes referidos "
+    ],
+    [
+      "BOE-A-2002-17522",
+      "title1",
+      "art-4",
+      "Artículo 4. Representación institucional territorial."
     ]
   ],
   "salvoconductos": [
@@ -49439,6 +49529,24 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-6",
       "Artículo 6. Supervisión y régimen sancionador."
+    ],
+    [
+      "BOE-A-2002-24906",
+      "title5",
+      "art-111",
+      "Artículo 111. Facultades del Consejo General."
+    ],
+    [
+      "BOE-A-2002-21181",
+      "title1",
+      "art-2",
+      "Artículo 2. Responsabilidad por incumplimiento del dere"
+    ],
+    [
+      "BOE-A-2002-19488",
+      "title5",
+      "art-59",
+      "Artículo 59. Competencia."
     ]
   ],
   "sabados": [
@@ -49675,6 +49783,18 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title6",
       "art-81",
       "Artículo 81. Tasa por prestación de servicios y utiliza"
+    ],
+    [
+      "BOE-A-2002-24045",
+      "title2",
+      "art-23",
+      "Artículo 23. Calendario laboral, jornada y horario."
+    ],
+    [
+      "BOE-A-2002-10337",
+      "title5",
+      "art-30",
+      "Artículo 30. Regulación de las asistencias de los miemb"
     ]
   ],
   "sancione": [
@@ -50153,6 +50273,18 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title5",
       "art-111",
       "Artículo 111. Declaración de interés general de determi"
+    ],
+    [
+      "BOE-A-2002-19488",
+      "title3",
+      "art-33",
+      "Artículo 33. Causas de convocatoria de elecciones y com"
+    ],
+    [
+      "BOE-A-2002-19488",
+      "title3",
+      "art-34",
+      "Artículo 34. Condiciones de elegibilidad y derecho al v"
     ]
   ],
   "salientes": [
@@ -51639,6 +51771,18 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title3",
       "art-47",
       "Artículo 47. Normas complementarias para el ejercicio d"
+    ],
+    [
+      "BOE-A-2002-13758",
+      "title7",
+      "art-39",
+      "Artículo 39. Sanciones."
+    ],
+    [
+      "BOE-A-2002-13758",
+      "title7",
+      "art-44",
+      "Artículo 44. Concurrencia de infracciones y sanciones."
     ]
   ],
   "salvado": [
@@ -51978,6 +52122,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
     ],
     [
       "BOE-A-2003-23935",
+      "title1",
+      "art-6",
+      "Artículo 6. De los presupuestos de los entes referidos "
+    ],
+    [
+      "BOE-A-2002-25411",
       "title1",
       "art-6",
       "Artículo 6. De los presupuestos de los entes referidos "
@@ -52915,6 +53065,18 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-6",
       "Artículo 6. Actas de inspección."
+    ],
+    [
+      "BOE-A-2002-25411",
+      "title6",
+      "art-63",
+      "Artículo 63. Cuantificación de la tasa por reserva del "
+    ],
+    [
+      "BOE-A-2002-20196",
+      "title2",
+      "art-4",
+      "Artículo 4. Vocales."
     ]
   ],
   "saludables": [
@@ -56123,6 +56285,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title2",
       "art-4",
       "Artículo 4. Programas."
+    ],
+    [
+      "BOE-A-2002-17870",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
     ]
   ],
   "sanas": [
@@ -58727,6 +58895,18 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title5",
       "art-111",
       "Artículo 111. Declaración de interés general de determi"
+    ],
+    [
+      "BOE-A-2002-15090",
+      "title7",
+      "art-14",
+      "Artículo 14. Descripción de las condecoraciones corresp"
+    ],
+    [
+      "BOE-A-2002-15090",
+      "title7",
+      "art-15",
+      "Artículo 15. Pasadores de las condecoraciones."
     ]
   ],
   "salamanca": [
@@ -58975,6 +59155,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title5",
       "art-111",
       "Artículo 111. Declaración de interés general de determi"
+    ],
+    [
+      "BOE-A-2002-17522",
+      "title1",
+      "art-4",
+      "Artículo 4. Representación institucional territorial."
     ]
   ],
   "satisfaciendose": [

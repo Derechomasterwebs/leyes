@@ -451,6 +451,12 @@ window.BOE_SEARCH_SHARDS["kw"] = {
       "title1",
       "articulo-septimo-modificacion-de-los-valores-de-las-primas-d",
       "Artículo séptimo. Modificación de los valores de las pr"
+    ],
+    [
+      "BOE-A-2002-25419",
+      "title1",
+      "art-6",
+      "Artículo 6. Precio medio previsto del mercado de produc"
     ]
   ],
   "kwe": [

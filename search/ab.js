@@ -651,6 +651,24 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title1",
       "art-3",
       "Artículo 3. Ámbito de actuación de la función inspector"
+    ],
+    [
+      "BOE-A-2002-21181",
+      "title1",
+      "art-3",
+      "Artículo 3. Calificación de países y territorios de aba"
+    ],
+    [
+      "BOE-A-2002-21181",
+      "title1",
+      "art-4",
+      "Artículo 4. Obligaciones de los titulados españoles."
+    ],
+    [
+      "BOE-A-2002-12505",
+      "title1",
+      "art-6",
+      "Artículo 6. Medidas ulteriores."
     ]
   ],
   "abril": [
@@ -8561,6 +8579,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title1",
       "art-9",
       "Artículo 9. Cláusulas y prácticas abusivas."
+    ],
+    [
+      "BOE-A-2002-24244",
+      "title5",
+      "articulo-sexto-modificacion-de-la-ley-de-procedimiento-labor",
+      "Artículo sexto. Modificación de la Ley de Procedimiento"
     ]
   ],
   "abono": [
@@ -12531,6 +12555,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title3",
       "art-59",
       "Artículo 59. Garantías de idoneidad."
+    ],
+    [
+      "BOE-A-2002-24906",
+      "title3",
+      "art-54",
+      "Artículo 54. Baja."
     ]
   ],
   "absorcion": [
@@ -18461,6 +18491,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title3",
       "art-14",
       "Artículo 14. Visado de trabajos profesionales."
+    ],
+    [
+      "BOE-A-2002-25411",
+      "title4",
+      "art-41",
+      "Artículo 41. Pensiones no revalorizables durante el año"
     ]
   ],
   "abandonar": [
@@ -19285,6 +19321,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title1",
       "art-2",
       "Artículo 2. Derecho a la obtención del pasaporte ordina"
+    ],
+    [
+      "BOE-A-2002-12505",
+      "title1",
+      "art-6",
+      "Artículo 6. Medidas ulteriores."
     ]
   ],
   "abuso": [
@@ -20623,6 +20665,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title5",
       "art-37",
       "Artículo 37. Delegaciones."
+    ],
+    [
+      "BOE-A-2002-15766",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "abstenerse": [
@@ -22857,6 +22905,24 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title3",
       "art-51",
       "Artículo 51. Junta Arbitral."
+    ],
+    [
+      "BOE-A-2003-1211",
+      "title4",
+      "art-20",
+      "Artículo 20. Junta de Gobierno."
+    ],
+    [
+      "BOE-A-2002-24906",
+      "title4",
+      "art-71",
+      "Artículo 71. Ejecución de las sanciones."
+    ],
+    [
+      "BOE-A-2002-9969",
+      "title4",
+      "art-66",
+      "Artículo 66. Funciones."
     ]
   ],
   "abonada": [
@@ -23663,6 +23729,30 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title2",
       "art-13",
       "Artículo 13. Módulo económico de distribución de fondos"
+    ],
+    [
+      "BOE-A-2002-25411",
+      "title2",
+      "art-13",
+      "Artículo 13. Módulo económico de distribución de fondos"
+    ],
+    [
+      "BOE-A-2002-13981",
+      "title3",
+      "art-9",
+      "Artículo 9. Examen de los requisitos formales de la sol"
+    ],
+    [
+      "BOE-A-2002-13981",
+      "title4",
+      "art-28",
+      "Artículo 28. Procedimiento de renovación."
+    ],
+    [
+      "BOE-A-2002-13981",
+      "title10",
+      "art-62",
+      "Artículo 62. Suspensión y sobreseimiento de solicitudes"
     ]
   ],
   "abogacia": [
@@ -25213,6 +25303,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title1",
       "art-4",
       "Artículo 4. Disposiciones encaminadas a evitar o a redu"
+    ],
+    [
+      "BOE-A-2002-13758",
+      "title7",
+      "art-39-bis",
+      "Artículo 39 bis. Moderación de las sanciones."
     ]
   ],
   "abiertas": [
@@ -29105,6 +29201,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title3",
       "art-43",
       "Artículo 43. Medidas complementarias."
+    ],
+    [
+      "BOE-A-2002-15090",
+      "title3",
+      "art-4",
+      "Artículo 4. Validación de tiempos."
     ]
   ],
   "absoluto": [
@@ -31497,6 +31599,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title2",
       "art-28",
       "Artículo 28. Recursos."
+    ],
+    [
+      "BOE-A-2002-13981",
+      "title3",
+      "art-23",
+      "Artículo 23. Publicación del registro de la marca."
     ]
   ],
   "abran": [
@@ -32089,6 +32197,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title1",
       "articulo-unico-modificacion-del-real-decreto-2281-1998-de-23",
       "Artículo único. Modificación del Real Decreto 2281/1998"
+    ],
+    [
+      "BOE-A-2002-24244",
+      "title5",
+      "articulo-sexto-modificacion-de-la-ley-de-procedimiento-labor",
+      "Artículo sexto. Modificación de la Ley de Procedimiento"
     ]
   ],
   "abstractas": [
@@ -33003,6 +33117,30 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title2",
       "art-6",
       "Artículo 6. Tramitación del documento único electrónico"
+    ],
+    [
+      "BOE-A-2002-10337",
+      "title2",
+      "art-10",
+      "Artículo 10. Indemnización por dietas de alojamiento y "
+    ],
+    [
+      "BOE-A-2002-10337",
+      "title4",
+      "art-24",
+      "Artículo 24. Otras normas generales sobre traslados al "
+    ],
+    [
+      "BOE-A-2002-10337",
+      "title4",
+      "art-26",
+      "Artículo 26. Normas particulares sobre traslados al ext"
+    ],
+    [
+      "BOE-A-2002-10337",
+      "title5",
+      "art-27",
+      "Artículo 27. Normas generales sobre asistencias."
     ]
   ],
   "abonables": [
@@ -33655,6 +33793,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title1",
       "art-9",
       "Artículo 9. Características de las cualificaciones de n"
+    ],
+    [
+      "BOE-A-2002-21672",
+      "title1",
+      "art-3",
+      "Artículo 3. Niveles de competencia lingüística acredita"
     ]
   ],
   "abandonen": [
@@ -34585,6 +34729,36 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title5",
       "art-107",
       "Artículo 107. Modificación del texto refundido de la Le"
+    ],
+    [
+      "BOE-A-2002-20823",
+      "title1",
+      "articulo-primero",
+      "Artículo primero."
+    ],
+    [
+      "BOE-A-2002-20823",
+      "title1",
+      "articulo-segundo",
+      "Artículo segundo."
+    ],
+    [
+      "BOE-A-2002-15542",
+      "title2",
+      "art-3",
+      "Artículo 3. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2002-9969",
+      "title2",
+      "art-47-ter",
+      "Artículo 47 ter. Coordinación de competencias exacciona"
+    ],
+    [
+      "BOE-A-2002-9969",
+      "title4",
+      "art-68",
+      "Artículo 68. Procedimientos especiales."
     ]
   ],
   "abusivo": [
@@ -36131,6 +36305,18 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title2",
       "art-20",
       "Artículo 20. Confidencialidad e información al público."
+    ],
+    [
+      "BOE-A-2002-24906",
+      "title3",
+      "art-27",
+      "Artículo 27. Causas de abstención."
+    ],
+    [
+      "BOE-A-2002-22542",
+      "title7",
+      "art-38",
+      "Artículo 38. Tramitación de expedientes."
     ]
   ],
   "absolutoria": [
@@ -36711,6 +36897,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title3",
       "art-52",
       "Artículo 52. Deber de cooperación de los solicitantes d"
+    ],
+    [
+      "BOE-A-2002-20823",
+      "title1",
+      "articulo-primero",
+      "Artículo primero."
     ]
   ],
   "abstenido": [
@@ -37559,6 +37751,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title2",
       "art-6",
       "Artículo 6. Otros deberes de productores y distribuidor"
+    ],
+    [
+      "BOE-A-2002-18099",
+      "title1",
+      "art-20",
+      "Artículo 20. Mantenimiento de las instalaciones."
     ]
   ],
   "abstracta": [
@@ -37757,6 +37955,18 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2002-13981",
+      "title2",
+      "art-4",
+      "Artículo 4. Justificante del pago de la tasa de solicit"
+    ],
+    [
+      "BOE-A-2002-10337",
+      "title2",
+      "art-9",
+      "Artículo 9. Concepto de las distintas clases de indemni"
     ]
   ],
   "abonandose": [
@@ -38065,6 +38275,24 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title7",
       "art-46",
       "Artículo 46. Cambio de nombre o dirección del interesad"
+    ],
+    [
+      "BOE-A-2002-13981",
+      "title9",
+      "art-44",
+      "Artículo 44. Rectificación de errores."
+    ],
+    [
+      "BOE-A-2002-13981",
+      "title9",
+      "art-45",
+      "Artículo 45. Cambios de nombre o dirección del interesa"
+    ],
+    [
+      "BOE-A-2002-10337",
+      "title2",
+      "art-12",
+      "Artículo 12. Criterios para el devengo y cálculo de las"
     ]
   ],
   "abarque": [
@@ -38511,6 +38739,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title3",
       "art-31",
       "Artículo 31. Planes de ordenación de los recursos fores"
+    ],
+    [
+      "BOE-A-2002-10183",
+      "title1",
+      "art-9",
+      "Artículo 9. Estructura y relaciones de los planes de es"
     ]
   ],
   "abreviados": [
@@ -39345,6 +39579,24 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title7",
       "art-49",
       "Artículo 49. Nulidad de los actos de los órganos colegi"
+    ],
+    [
+      "BOE-A-2003-1211",
+      "title7",
+      "art-36",
+      "Artículo 36. Actos nulos de pleno derecho y actos anula"
+    ],
+    [
+      "BOE-A-2002-20823",
+      "title1",
+      "articulo-primero",
+      "Artículo primero."
+    ],
+    [
+      "BOE-A-2002-18099",
+      "title1",
+      "art-2",
+      "Artículo 2. Campo de aplicación."
     ]
   ],
   "abastezca": [
@@ -40573,6 +40825,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title4",
       "art-48",
       "Artículo 48. Planificación para la prevención y defensa"
+    ],
+    [
+      "BOE-A-2002-13972",
+      "title1",
+      "art-7",
+      "Artículo 7. Régimen jurídico del convenio especial a su"
     ]
   ],
   "abogadas": [
@@ -41297,6 +41555,18 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title7",
       "art-326-bis",
       "Artículo 326 bis. Valoración de daños al dominio públic"
+    ],
+    [
+      "BOE-A-2002-25419",
+      "title1",
+      "art-3",
+      "Artículo 3. Determinación de la demanda prevista."
+    ],
+    [
+      "BOE-A-2002-25419",
+      "title1",
+      "art-4",
+      "Artículo 4. Determinación de los costes previstos para "
     ]
   ],
   "abastecera": [
@@ -41713,6 +41983,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title3",
       "art-10",
       "Artículo 10. Anticipos y abono de la financiación."
+    ],
+    [
+      "BOE-A-2002-22542",
+      "title2",
+      "art-2",
+      "Artículo 2. Ámbito, alcance y domicilio."
     ]
   ],
   "abrazaderas": [
@@ -43236,6 +43512,18 @@ window.BOE_SEARCH_SHARDS["ab"] = {
     ],
     [
       "BOE-A-2003-23935",
+      "title4",
+      "art-42",
+      "Artículo 42. Limitación del importe de la revalorizació"
+    ],
+    [
+      "BOE-A-2002-25411",
+      "title4",
+      "art-39",
+      "Artículo 39. Limitación del señalamiento inicial de las"
+    ],
+    [
+      "BOE-A-2002-25411",
       "title4",
       "art-42",
       "Artículo 42. Limitación del importe de la revalorizació"
@@ -45001,6 +45289,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title3",
       "art-50",
       "Artículo 50. Áreas protegidas por instrumentos internac"
+    ],
+    [
+      "BOE-A-2002-17522",
+      "title1",
+      "art-4",
+      "Artículo 4. Representación institucional territorial."
     ]
   ],
   "abasto": [
@@ -45225,6 +45519,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title1",
       "art-18",
       "Artículo 18. Comunicaciones."
+    ],
+    [
+      "BOE-A-2002-24045",
+      "title2",
+      "art-21",
+      "Artículo 21. Comisión de Profesores. Composición."
     ]
   ],
   "abanderen": [
@@ -45343,6 +45643,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title2",
       "art-9",
       "Artículo 9. Instancia de la solicitud."
+    ],
+    [
+      "BOE-A-2002-13981",
+      "title2",
+      "art-1",
+      "Artículo 1. Contenido de la solicitud de registro."
     ]
   ],
   "abanderado": [
@@ -45704,6 +46010,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
     ],
     [
       "BOE-A-2003-23935",
+      "title4",
+      "art-41",
+      "Artículo 41. Pensiones no revalorizables durante el año"
+    ],
+    [
+      "BOE-A-2002-25411",
       "title4",
       "art-41",
       "Artículo 41. Pensiones no revalorizables durante el año"
@@ -47851,6 +48163,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title6",
       "art-80",
       "Artículo 80. Acciones de daños ejercitadas por demandan"
+    ],
+    [
+      "BOE-A-2002-18099",
+      "title1",
+      "art-14",
+      "Artículo 14. Especificaciones particulares y Proyectos "
     ]
   ],
   "abstienen": [
@@ -48247,6 +48565,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title4",
       "art-16",
       "Artículo 16. Condecoración de la Cruz de Guerra."
+    ],
+    [
+      "BOE-A-2002-15090",
+      "title7",
+      "art-14",
+      "Artículo 14. Descripción de las condecoraciones corresp"
     ]
   ],
   "abonarselo": [
@@ -48531,6 +48855,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title6",
       "art-51",
       "Artículo 51. Descripción común y uso de las condecoraci"
+    ],
+    [
+      "BOE-A-2002-19803",
+      "title1",
+      "art-11",
+      "Artículo 11. Descripción de insignias."
     ]
   ],
   "abundantes": [
@@ -48539,6 +48869,14 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ]
+  ],
+  "abstraccion": [
+    [
+      "BOE-A-2002-21672",
+      "title1",
+      "art-3",
+      "Artículo 3. Niveles de competencia lingüística acredita"
     ]
   ]
 };

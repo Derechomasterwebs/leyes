@@ -4801,6 +4801,18 @@ window.BOE_SEARCH_SHARDS["eu"] = {
       "title1",
       "art-3",
       "Artículo 3. Sistema de Referencia Geodésico."
+    ],
+    [
+      "BOE-A-2002-23340",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2002-23340",
+      "title3",
+      "art-10",
+      "Artículo 10. Entidades de certificación."
     ]
   ],
   "eutanasia": [
@@ -6907,6 +6919,12 @@ window.BOE_SEARCH_SHARDS["eu"] = {
       "title1",
       "articulo-sexto-instalaciones-acogidas-a-la-disposicion-trans",
       "Artículo sexto. Instalaciones acogidas a la disposición"
+    ],
+    [
+      "BOE-A-2002-25419",
+      "title1",
+      "art-5",
+      "Artículo 5. Revisión de los CTC por tecnologías en el c"
     ]
   ],
   "euromediterraneo": [
@@ -8311,6 +8329,14 @@ window.BOE_SEARCH_SHARDS["eu"] = {
       "title1",
       "art-6",
       "Artículo 6. Modificación de la Ley 49/2002, de 23 de di"
+    ]
+  ],
+  "eurosiberiana": [
+    [
+      "BOE-A-2002-12994",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ]
 };

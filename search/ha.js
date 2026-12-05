@@ -15023,6 +15023,18 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2002-24906",
+      "title5",
+      "art-90",
+      "Artículo 90. Facultades de la Junta de Gobierno para im"
+    ],
+    [
+      "BOE-A-2002-20823",
+      "title1",
+      "articulo-primero",
+      "Artículo primero."
     ]
   ],
   "hacerlo": [
@@ -17507,6 +17519,30 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title4",
       "art-66",
       "Artículo 66. Documentación justificativa de la capacida"
+    ],
+    [
+      "BOE-A-2002-24906",
+      "title3",
+      "art-26",
+      "Artículo 26. Requerimiento de cesación en la incompatib"
+    ],
+    [
+      "BOE-A-2002-24906",
+      "title5",
+      "art-102",
+      "Artículo 102. Quórum y adopción de acuerdos."
+    ],
+    [
+      "BOE-A-2002-20823",
+      "title1",
+      "articulo-primero",
+      "Artículo primero."
+    ],
+    [
+      "BOE-A-2002-19488",
+      "title3",
+      "art-40",
+      "Artículo 40. Incompatibilidades para el desempeño de ca"
     ]
   ],
   "haciendo": [
@@ -23793,6 +23829,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title5",
       "art-91",
       "Artículo 91. Modificación de la Ley 54/1997, de 27 de n"
+    ],
+    [
+      "BOE-A-2002-24154",
+      "title1",
+      "art-9",
+      "Artículo 9. Ponencias de trabajo."
     ]
   ],
   "habilitadas": [
@@ -26307,6 +26349,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title2",
       "art-4",
       "Artículo 4. Programas."
+    ],
+    [
+      "BOE-A-2002-12994",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "habitadas": [
@@ -28047,6 +28095,18 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title1",
       "art-2",
       "Artículo 2. Modificación del Real Decreto 263/1996, de "
+    ],
+    [
+      "BOE-A-2002-24906",
+      "title3",
+      "art-17",
+      "Artículo 17. Representación y defensa por procurador no"
+    ],
+    [
+      "BOE-A-2002-13758",
+      "title3",
+      "art-22",
+      "Artículo 22. Derechos de los destinatarios de servicios"
     ]
   ],
   "hardware": [
@@ -29571,6 +29631,18 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title4",
       "art-90",
       "Artículo 90. Exclusión de viajeros."
+    ],
+    [
+      "BOE-A-2002-20823",
+      "title1",
+      "articulo-primero",
+      "Artículo primero."
+    ],
+    [
+      "BOE-A-2002-13981",
+      "title9",
+      "art-57",
+      "Artículo 57. Acreditación de la representación."
     ]
   ],
   "habilidades": [
@@ -30763,6 +30835,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title1",
       "art-1",
       "Artículo 1. Departamentos ministeriales competentes."
+    ],
+    [
+      "BOE-A-2002-19488",
+      "title2",
+      "art-1",
+      "Artículo 1. De la Fisioterapia."
     ]
   ],
   "habilita": [
@@ -32065,6 +32143,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title1",
       "art-9",
       "Artículo 9. Reparación de daños sobrevenidos durante la"
+    ],
+    [
+      "BOE-A-2002-10337",
+      "title4",
+      "art-23",
+      "Artículo 23. Tipos de traslados e indemnización corresp"
     ]
   ],
   "habil": [
@@ -33689,6 +33773,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title3",
       "art-18",
       "Artículo 18. Intervención administrativa sobre los emis"
+    ],
+    [
+      "BOE-A-2003-1211",
+      "title3",
+      "art-7",
+      "Artículo 7. Condiciones de ingreso en el Colegio."
     ]
   ],
   "hacersele": [
@@ -34041,6 +34131,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title1",
       "art-5",
       "Artículo 5. Muerte y supervivencia."
+    ],
+    [
+      "BOE-A-2002-20823",
+      "title1",
+      "articulo-cuarto",
+      "Artículo cuarto."
     ]
   ],
   "habituales": [
@@ -37109,6 +37205,18 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title2",
       "art-21",
       "Artículo 21. Permisos válidos para conducir en España."
+    ],
+    [
+      "BOE-A-2002-20823",
+      "title1",
+      "articulo-segundo",
+      "Artículo segundo."
+    ],
+    [
+      "BOE-A-2002-20823",
+      "title1",
+      "articulo-tercero",
+      "Artículo tercero."
     ]
   ],
   "habidas": [
@@ -37393,6 +37501,24 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title1",
       "articulo-primero-modificacion-del-texto-refundido-de-la-ley-",
       "Artículo primero. Modificación del Texto Refundido de l"
+    ],
+    [
+      "BOE-A-2002-23037",
+      "title3",
+      "art-12",
+      "Artículo 12. Cuantía de la pensión de jubilación parcia"
+    ],
+    [
+      "BOE-A-2002-19488",
+      "title5",
+      "art-53",
+      "Artículo 53. Faltas graves."
+    ],
+    [
+      "BOE-A-2002-19488",
+      "title5",
+      "art-54",
+      "Artículo 54. Faltas muy graves."
     ]
   ],
   "haberle": [
@@ -39649,6 +39775,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title1",
       "art-3",
       "Artículo 3. Tipos de identificadores obtenidos a partir"
+    ],
+    [
+      "BOE-A-2002-20823",
+      "title1",
+      "articulo-primero",
+      "Artículo primero."
     ]
   ],
   "habilitada": [
@@ -41275,6 +41407,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title2",
       "art-7",
       "Artículo 7. Prohibición de fumar."
+    ],
+    [
+      "BOE-A-2002-13248",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "habitaciones": [
@@ -45879,6 +46017,18 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2002-23037",
+      "title2",
+      "art-7",
+      "Artículo 7. Base reguladora."
+    ],
+    [
+      "BOE-A-2002-20823",
+      "title1",
+      "articulo-primero",
+      "Artículo primero."
     ]
   ],
   "hacerlas": [
@@ -46887,6 +47037,30 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title6",
       "art-137",
       "Artículo 137. Sección de centros de mantenimiento de ma"
+    ],
+    [
+      "BOE-A-2002-13248",
+      "title1",
+      "art-12",
+      "Artículo 12. Registro de habilitaciones."
+    ],
+    [
+      "BOE-A-2002-10337",
+      "title1",
+      "art-1",
+      "Artículo 1. Principios generales."
+    ],
+    [
+      "BOE-A-2002-10337",
+      "title3",
+      "art-21",
+      "Artículo 21. Pago de las indemnizaciones por desplazami"
+    ],
+    [
+      "BOE-A-2002-8628",
+      "title1",
+      "art-2",
+      "Artículo 2. Principios."
     ]
   ],
   "haberlos": [
@@ -47087,6 +47261,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title3",
       "art-52",
       "Artículo 52. Actuaciones de obtención de información."
+    ],
+    [
+      "BOE-A-2002-20823",
+      "title1",
+      "articulo-segundo",
+      "Artículo segundo."
     ]
   ],
   "habrian": [
@@ -49249,6 +49429,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-organica-10-1995-de-",
       "Artículo primero. Modificación de la Ley Orgánica 10/19"
+    ],
+    [
+      "BOE-A-2002-9969",
+      "title2",
+      "art-21",
+      "Artículo 21. Normativa aplicable."
     ]
   ],
   "habiendolos": [
@@ -49607,6 +49793,18 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title7",
       "art-58",
       "Artículo 58. Régimen de cotitularidad."
+    ],
+    [
+      "BOE-A-2002-15888",
+      "title1",
+      "art-3",
+      "Artículo 3. Reconocimiento de transformadores."
+    ],
+    [
+      "BOE-A-2002-15888",
+      "title1",
+      "art-4",
+      "Artículo 4. Comunicaciones para participar en los regím"
     ]
   ],
   "habria": [
@@ -50787,6 +50985,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title7",
       "art-72",
       "Artículo 72. Participación de los municipios en los tri"
+    ],
+    [
+      "BOE-A-2002-25411",
+      "title7",
+      "art-65",
+      "Artículo 65. Participación de los municipios en los tri"
     ]
   ],
   "hallada": [
@@ -51503,6 +51707,18 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title2",
       "art-5",
       "Artículo 5. Extensión de la cobertura."
+    ],
+    [
+      "BOE-A-2002-20823",
+      "title1",
+      "articulo-primero",
+      "Artículo primero."
+    ],
+    [
+      "BOE-A-2002-20823",
+      "title1",
+      "articulo-tercero",
+      "Artículo tercero."
     ]
   ],
   "habitan": [
@@ -54467,6 +54683,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title2",
       "art-3",
       "Artículo 3. Víctimas."
+    ],
+    [
+      "BOE-A-2002-21672",
+      "title1",
+      "art-3",
+      "Artículo 3. Niveles de competencia lingüística acredita"
     ]
   ],
   "habiendole": [
@@ -54727,6 +54949,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title3",
       "art-16",
       "Artículo 16. Asesoramiento científico y Comisión Técnic"
+    ],
+    [
+      "BOE-A-2002-20823",
+      "title1",
+      "articulo-primero",
+      "Artículo primero."
     ]
   ],
   "haberlas": [
@@ -56309,6 +56537,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title6",
       "art-123",
       "Artículo 123."
+    ],
+    [
+      "BOE-A-2002-21672",
+      "title1",
+      "art-3",
+      "Artículo 3. Niveles de competencia lingüística acredita"
     ]
   ],
   "hablas": [
@@ -57433,6 +57667,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title3",
       "art-66",
       "Artículo 66. Ampliación de prestaciones."
+    ],
+    [
+      "BOE-A-2002-20823",
+      "title1",
+      "articulo-tercero",
+      "Artículo tercero."
     ]
   ],
   "hangar": [
@@ -57949,6 +58189,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title6",
       "art-63",
       "Artículo 63. Cuantificación de la tasa por reserva del "
+    ],
+    [
+      "BOE-A-2002-19803",
+      "title1",
+      "art-11",
+      "Artículo 11. Descripción de insignias."
     ]
   ],
   "hayase": [
@@ -58767,6 +59013,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title3",
       "art-48",
       "Artículo 48. Prueba de control de aptitudes y comportam"
+    ],
+    [
+      "BOE-A-2002-10183",
+      "title1",
+      "art-6",
+      "Artículo 6. Instrucción y adiestramiento."
     ]
   ],
   "haciendolas": [
@@ -59139,6 +59391,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title1",
       "articulo-sexto",
       "Artículo sexto."
+    ],
+    [
+      "BOE-A-2002-20823",
+      "title1",
+      "articulo-primero",
+      "Artículo primero."
     ]
   ],
   "hablara": [
@@ -59155,6 +59413,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title54",
       "art-969",
       "Artículo 969."
+    ],
+    [
+      "BOE-A-2002-20823",
+      "title1",
+      "articulo-tercero",
+      "Artículo tercero."
     ]
   ],
   "habituacion": [
@@ -59213,6 +59477,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title3",
       "art-51",
       "Artículo 51. Junta Arbitral."
+    ],
+    [
+      "BOE-A-2002-9969",
+      "title4",
+      "art-65",
+      "Artículo 65. Composición."
     ]
   ],
   "habiendoseles": [

@@ -591,6 +591,12 @@ window.BOE_SEARCH_SHARDS["ya"] = {
       "title1",
       "articulo-segundo-modificacion-de-la-ley-20-1991-de-7-de-juni",
       "Artículo segundo. Modificación de la Ley 20/1991, de 7 "
+    ],
+    [
+      "BOE-A-2002-9969",
+      "title2",
+      "art-46",
+      "Artículo 46. Obligaciones de información."
     ]
   ],
   "yacente": [
@@ -841,6 +847,12 @@ window.BOE_SEARCH_SHARDS["ya"] = {
       "title2",
       "art-23",
       "Artículo 23. Bienes inmuebles de características especi"
+    ],
+    [
+      "BOE-A-2002-9969",
+      "title2",
+      "art-23-sexies",
+      "Artículo 23 sexies. Normativa aplicable y exacción del "
     ]
   ],
   "yacijas": [

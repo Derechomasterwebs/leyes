@@ -8971,6 +8971,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title1",
       "art-10",
       "Artículo 10. Subsecretaría de Industria, Turismo y Come"
+    ],
+    [
+      "BOE-A-2002-20823",
+      "title1",
+      "articulo-tercero",
+      "Artículo tercero."
     ]
   ],
   "crudo": [
@@ -10599,6 +10605,24 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title8",
       "art-62",
       "Artículo 62. Derechos inherentes a la Mención honorífic"
+    ],
+    [
+      "BOE-A-2002-25411",
+      "title3",
+      "art-32",
+      "Artículo 32. Recompensas, cruces, medallas y pensiones "
+    ],
+    [
+      "BOE-A-2002-19803",
+      "title1",
+      "art-6",
+      "Artículo 6. Consejo de la Orden."
+    ],
+    [
+      "BOE-A-2002-19803",
+      "title1",
+      "art-7",
+      "Artículo 7. Restricción de las concesiones."
     ]
   ],
   "cria": [
@@ -15635,6 +15659,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title5",
       "art-129",
       "Artículo 129. Modificación del texto refundido de la Le"
+    ],
+    [
+      "BOE-A-2002-24906",
+      "title5",
+      "art-78",
+      "Artículo 78. Modificaciones del ámbito territorial."
     ]
   ],
   "crearse": [
@@ -16447,6 +16477,24 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title2",
       "art-4",
       "Artículo 4. Evaluación de los riesgos de explosión."
+    ],
+    [
+      "BOE-A-2003-1211",
+      "title2",
+      "art-2",
+      "Artículo 2. Ámbito del Colegio."
+    ],
+    [
+      "BOE-A-2002-23340",
+      "title5",
+      "art-13",
+      "Artículo 13. Comisión Nacional de Producción Integrada."
+    ],
+    [
+      "BOE-A-2002-24906",
+      "title5",
+      "art-78",
+      "Artículo 78. Modificaciones del ámbito territorial."
     ]
   ],
   "creen": [
@@ -17259,6 +17307,30 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title5",
       "art-129",
       "Artículo 129. Modificación del texto refundido de la Le"
+    ],
+    [
+      "BOE-A-2003-1211",
+      "title4",
+      "art-18",
+      "Artículo 18. Órganos colegiales."
+    ],
+    [
+      "BOE-A-2003-1211",
+      "title4",
+      "art-20",
+      "Artículo 20. Junta de Gobierno."
+    ],
+    [
+      "BOE-A-2002-24906",
+      "title5",
+      "art-77",
+      "Artículo 77. Naturaleza y ámbito territorial."
+    ],
+    [
+      "BOE-A-2002-19488",
+      "title3",
+      "art-25",
+      "Artículo 25. De los vocales."
     ]
   ],
   "cree": [
@@ -17789,6 +17861,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title1",
       "art-8",
       "Artículo 8. Obligación de cesión de información."
+    ],
+    [
+      "BOE-A-2003-1211",
+      "title6",
+      "art-33",
+      "Artículo 33. Competencia y procedimiento."
     ]
   ],
   "creados": [
@@ -25325,6 +25403,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title3",
       "art-32",
       "Artículo 32. Retribuciones de los miembros de las Carre"
+    ],
+    [
+      "BOE-A-2002-20823",
+      "title1",
+      "articulo-primero",
+      "Artículo primero."
     ]
   ],
   "credenciales": [
@@ -25689,6 +25773,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title1",
       "articulo-undecimo",
       "Artículo undécimo."
+    ],
+    [
+      "BOE-A-2002-24045",
+      "title2",
+      "art-3",
+      "Artículo 3. Funciones."
     ]
   ],
   "creibles": [
@@ -27357,6 +27447,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-43-2003-de-21-de-novie",
       "Artículo único. Modificación de la Ley 43/2003, de 21 d"
+    ],
+    [
+      "BOE-A-2002-18099",
+      "title1",
+      "art-19",
+      "Artículo 19. Información a los usuarios."
     ]
   ],
   "crediticio": [
@@ -27503,6 +27599,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title3",
       "art-44",
       "Artículo 44. Colaboración de las entidades financieras "
+    ],
+    [
+      "BOE-A-2002-9969",
+      "title2",
+      "art-45",
+      "Artículo 45. Colaboración de las entidades financieras "
     ]
   ],
   "criptografica": [
@@ -28733,6 +28835,24 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title3",
       "art-34",
       "Artículo 34. Requisitos para la determinación o modific"
+    ],
+    [
+      "BOE-A-2002-25411",
+      "title3",
+      "art-19",
+      "Artículo 19. Bases y coordinación de la planificación g"
+    ],
+    [
+      "BOE-A-2002-25411",
+      "title3",
+      "art-22",
+      "Artículo 22. Personal laboral del sector público estata"
+    ],
+    [
+      "BOE-A-2002-25411",
+      "title3",
+      "art-34",
+      "Artículo 34. Requisitos para la determinación o modific"
     ]
   ],
   "crecimientoyalamejora": [
@@ -29617,6 +29737,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2002-13248",
+      "title1",
+      "art-6",
+      "Artículo 6. Técnico en elaboración de vinos."
     ]
   ],
   "criminalizacion": [
@@ -32755,6 +32881,24 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title1",
       "art-2",
       "Artículo 2. Del ámbito de actuación y funciones del Cen"
+    ],
+    [
+      "BOE-A-2002-9161",
+      "title1",
+      "art-2",
+      "Artículo 2. Secretario de Estado Director."
+    ],
+    [
+      "BOE-A-2002-8628",
+      "title1",
+      "art-4",
+      "Artículo 4. Funciones del Centro Nacional de Inteligenc"
+    ],
+    [
+      "BOE-A-2002-8628",
+      "title2",
+      "art-9",
+      "Artículo 9. Secretario de Estado Director del Centro Na"
     ]
   ],
   "cronogramas": [

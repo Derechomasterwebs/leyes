@@ -2661,6 +2661,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title2",
       "art-4",
       "Artículo 4. Funciones."
+    ],
+    [
+      "BOE-A-2002-19488",
+      "title3",
+      "art-8",
+      "Artículo 8. Competencia y funciones."
     ]
   ],
   "educacion": [
@@ -14933,6 +14939,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title4",
       "art-9",
       "Artículo 9. El precio fijo."
+    ],
+    [
+      "BOE-A-2002-18099",
+      "title1",
+      "art-26",
+      "Artículo 26. Normas de referencia."
     ]
   ],
   "editarse": [

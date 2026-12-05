@@ -7933,6 +7933,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title6",
       "art-63",
       "Artículo 63. Cuantificación de la tasa por reserva del "
+    ],
+    [
+      "BOE-A-2002-25411",
+      "title6",
+      "art-63",
+      "Artículo 63. Cuantificación de la tasa por reserva del "
     ]
   ],
   "funcionarios": [
@@ -25421,6 +25427,24 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title4",
       "art-41",
       "Artículo 41. Revisión de los actos en vía administrativ"
+    ],
+    [
+      "BOE-A-2002-19488",
+      "title3",
+      "art-30",
+      "Artículo 30. Reprobación."
+    ],
+    [
+      "BOE-A-2002-13981",
+      "title3",
+      "art-17",
+      "Artículo 17. Presentación y contenido del escrito de op"
+    ],
+    [
+      "BOE-A-2002-13981",
+      "title3",
+      "art-22",
+      "Artículo 22. Resolución del expediente."
     ]
   ],
   "funcionalmente": [
@@ -28473,6 +28497,18 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title1",
       "art-3",
       "Artículo 3. Competencias específicas del título de Grad"
+    ],
+    [
+      "BOE-A-2002-19488",
+      "title2",
+      "art-2",
+      "Artículo 2. De los fisioterapeutas."
+    ],
+    [
+      "BOE-A-2002-13981",
+      "title10",
+      "art-60",
+      "Artículo 60. Fundamentación de la solicitud de nulidad "
     ]
   ],
   "futura": [
@@ -33173,6 +33209,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title3",
       "art-51",
       "Artículo 51. Junta Arbitral."
+    ],
+    [
+      "BOE-A-2002-9969",
+      "title4",
+      "art-66",
+      "Artículo 66. Funciones."
     ]
   ],
   "funcionara": [
@@ -33871,6 +33913,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title1",
       "art-2",
       "Artículo 2. Estructura orgánica."
+    ],
+    [
+      "BOE-A-2002-20196",
+      "title3",
+      "art-9",
+      "Artículo 9. Pleno, Comisión Permanente y ponencias."
     ]
   ],
   "fuesen": [
@@ -37499,6 +37547,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title4",
       "art-24",
       "Artículo 24. Procedimiento de actuación."
+    ],
+    [
+      "BOE-A-2002-13981",
+      "title10",
+      "art-61",
+      "Artículo 61. Examen de fondo de la solicitud de nulidad"
     ]
   ],
   "funde": [
@@ -38149,6 +38203,18 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title8",
       "art-66",
       "Artículo 66. Legitimación para el ejercicio de la acció"
+    ],
+    [
+      "BOE-A-2002-24906",
+      "title5",
+      "art-104",
+      "Artículo 104. Voto de censura."
+    ],
+    [
+      "BOE-A-2002-19488",
+      "title3",
+      "art-31",
+      "Artículo 31. Censura."
     ]
   ],
   "fundadamente": [
@@ -38849,6 +38915,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title1",
       "art-2",
       "Artículo 2. Adopción de los acuerdos por la Comisión de"
+    ],
+    [
+      "BOE-A-2002-24244",
+      "title5",
+      "articulo-sexto-modificacion-de-la-ley-de-procedimiento-labor",
+      "Artículo sexto. Modificación de la Ley de Procedimiento"
     ]
   ],
   "fundacionales": [
@@ -39249,6 +39321,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title1",
       "art-8",
       "Artículo 8. Modificaciones estructurales de entidades d"
+    ],
+    [
+      "BOE-A-2002-10573",
+      "title4",
+      "art-21",
+      "Artículo 21. Aceptación de la fusión."
     ]
   ],
   "fundados": [
@@ -40927,6 +41005,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title2",
       "art-1",
       "Artículo 1. Contenido de la solicitud de registro."
+    ],
+    [
+      "BOE-A-2002-21671",
+      "title3",
+      "art-3",
+      "Artículo 3. Fines."
     ]
   ],
   "fundamentara": [
@@ -43095,6 +43179,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title5",
       "art-46",
       "Artículo 46. Suspensión por el tribunal económico-admin"
+    ],
+    [
+      "BOE-A-2002-19803",
+      "title1",
+      "art-8",
+      "Artículo 8. Propuestas de concesión."
     ]
   ],
   "fundamentadas": [
@@ -44287,6 +44377,18 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title2",
       "art-3",
       "Artículo 3. Fines."
+    ],
+    [
+      "BOE-A-2002-22542",
+      "title2",
+      "art-3",
+      "Artículo 3. Obligatoriedad de colegiación."
+    ],
+    [
+      "BOE-A-2002-15456",
+      "title2",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "fundarse": [
@@ -44925,6 +45027,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-7-1985-de-2-de-abril",
       "Artículo primero. Modificación de la Ley 7/1985, de 2 d"
+    ],
+    [
+      "BOE-A-2002-13981",
+      "title9",
+      "art-52",
+      "Artículo 52. Forma y contenido del Registro de Marcas."
     ]
   ],
   "fusionen": [
@@ -46463,6 +46571,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
     [
       "BOE-A-2003-14188",
       "title3",
+      "art-47",
+      "Artículo 47. Fusiones y escisiones de empresas."
+    ],
+    [
+      "BOE-A-2002-9969",
+      "title2",
       "art-47",
       "Artículo 47. Fusiones y escisiones de empresas."
     ]
@@ -48737,6 +48851,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title1",
       "art-8",
       "Artículo 8. Atribuciones del Consejo de Administración."
+    ],
+    [
+      "BOE-A-2002-21671",
+      "title9",
+      "art-21",
+      "Artículo 21. Inventario."
     ]
   ],
   "fumadoras": [
@@ -52331,6 +52451,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title4",
       "art-14",
       "Artículo 14. Programas operativos presentados por organ"
+    ],
+    [
+      "BOE-A-2002-10573",
+      "title4",
+      "art-20",
+      "Artículo 20. Fusión de la producción de isoglucosa."
     ]
   ],
   "fundido": [
@@ -52651,6 +52777,14 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title5",
       "art-111",
       "Artículo 111. Declaración de interés general de determi"
+    ]
+  ],
+  "fundaban": [
+    [
+      "BOE-A-2002-24906",
+      "title3",
+      "art-26",
+      "Artículo 26. Requerimiento de cesación en la incompatib"
     ]
   ]
 };

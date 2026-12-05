@@ -397,6 +397,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title5",
       "art-119",
       "Artículo 119. Modificación de la Ley 38/1994, de 30 de "
+    ],
+    [
+      "BOE-A-2002-24906",
+      "title4",
+      "art-61",
+      "Artículo 61. Acuerdos de suspensión y de expulsión."
     ]
   ],
   "totalidad": [
@@ -2785,6 +2791,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title5",
       "art-28",
       "Artículo 28. Derechos, honores y distinciones."
+    ],
+    [
+      "BOE-A-2002-25411",
+      "title8",
+      "art-81",
+      "Artículo 81. Bases y tipos de cotización a la Seguridad"
     ]
   ],
   "toxicas": [
@@ -7959,6 +7971,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title1",
       "art-4",
       "Artículo 4. Procedimiento de expedición."
+    ],
+    [
+      "BOE-A-2003-1211",
+      "title8",
+      "art-39",
+      "Artículo 39. Disolución del Colegio."
     ]
   ],
   "tomo": [
@@ -8203,6 +8221,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title1",
       "articulo-primero-modificacion-del-real-decreto-1449-2000-de-",
       "Artículo primero. Modificación del Real Decreto 1449/20"
+    ],
+    [
+      "BOE-A-2003-1211",
+      "title6",
+      "art-30",
+      "Artículo 30. Tipificación de infracciones."
     ]
   ],
   "toma": [
@@ -13563,6 +13587,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title1",
       "art-16",
       "Artículo 16. Sistema de información sanitaria."
+    ],
+    [
+      "BOE-A-2002-20823",
+      "title1",
+      "articulo-segundo",
+      "Artículo segundo."
     ]
   ],
   "toponimos": [
@@ -14497,6 +14527,18 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title2",
       "art-11",
       "Artículo 11. Contenido del proyecto de construcción."
+    ],
+    [
+      "BOE-A-2003-1211",
+      "title4",
+      "art-19",
+      "Artículo 19. Asamblea General de colegiados."
+    ],
+    [
+      "BOE-A-2002-13758",
+      "title4",
+      "art-26",
+      "Artículo 26. Ley aplicable."
     ]
   ],
   "toman": [
@@ -16955,6 +16997,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title3",
       "art-9",
       "Artículo 9. Procedimiento de emergencia."
+    ],
+    [
+      "BOE-A-2003-1211",
+      "title8",
+      "art-39",
+      "Artículo 39. Disolución del Colegio."
     ]
   ],
   "tomen": [
@@ -17593,6 +17641,42 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title7",
       "art-23",
       "Artículo 23. Inspecciones oficiales."
+    ],
+    [
+      "BOE-A-2002-24906",
+      "title5",
+      "art-88",
+      "Artículo 88. Toma de posesión."
+    ],
+    [
+      "BOE-A-2002-24906",
+      "title5",
+      "art-93",
+      "Artículo 93. Junta Provisional."
+    ],
+    [
+      "BOE-A-2002-22542",
+      "title4",
+      "art-7",
+      "Artículo 7. La Junta General del COICE. Clases."
+    ],
+    [
+      "BOE-A-2002-18099",
+      "title1",
+      "art-2",
+      "Artículo 2. Campo de aplicación."
+    ],
+    [
+      "BOE-A-2002-13758",
+      "title7",
+      "art-39",
+      "Artículo 39. Sanciones."
+    ],
+    [
+      "BOE-A-2002-10573",
+      "title2",
+      "art-11",
+      "Artículo 11. Fianza."
     ]
   ],
   "toxicomanos": [
@@ -17731,6 +17815,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2002-15090",
+      "title7",
+      "art-14",
+      "Artículo 14. Descripción de las condecoraciones corresp"
     ]
   ],
   "tostar": [
@@ -18893,6 +18983,18 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title4",
       "art-37",
       "Artículo 37. Competencias de la Junta de Gobierno."
+    ],
+    [
+      "BOE-A-2002-24906",
+      "title3",
+      "art-40",
+      "Artículo 40. Derechos de los procuradores."
+    ],
+    [
+      "BOE-A-2002-24906",
+      "title5",
+      "art-83",
+      "Artículo 83. Previsiones honoríficas y protocolarias."
     ]
   ],
   "togados": [
@@ -21397,6 +21499,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title1",
       "art-5",
       "Artículo 5. Régimen especial de las instalaciones en la"
+    ],
+    [
+      "BOE-A-2002-12994",
+      "title1",
+      "art-4",
+      "Artículo 4. Régimen jurídico de protección."
     ]
   ],
   "totalizacion": [
@@ -21581,6 +21689,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title2",
       "art-58",
       "Artículo 58. Períodos de cotización condicionantes del "
+    ],
+    [
+      "BOE-A-2002-10337",
+      "title5",
+      "art-27",
+      "Artículo 27. Normas generales sobre asistencias."
     ]
   ],
   "topes": [
@@ -21919,6 +22033,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title8",
       "art-97",
       "Artículo 97. Bases y tipos de cotización a la Seguridad"
+    ],
+    [
+      "BOE-A-2002-25411",
+      "title8",
+      "art-81",
+      "Artículo 81. Bases y tipos de cotización a la Seguridad"
     ]
   ],
   "toxicidad": [
@@ -22471,6 +22591,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title8",
       "art-97",
       "Artículo 97. Bases y tipos de cotización a la Seguridad"
+    ],
+    [
+      "BOE-A-2002-25411",
+      "title8",
+      "art-81",
+      "Artículo 81. Bases y tipos de cotización a la Seguridad"
     ]
   ],
   "toldos": [
@@ -24281,6 +24407,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title8",
       "art-97",
       "Artículo 97. Bases y tipos de cotización a la Seguridad"
+    ],
+    [
+      "BOE-A-2002-25411",
+      "title8",
+      "art-81",
+      "Artículo 81. Bases y tipos de cotización a la Seguridad"
     ]
   ],
   "tomare": [
@@ -24761,6 +24893,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title7",
       "art-101",
       "Artículo 101. Comunicación de no siembra."
+    ],
+    [
+      "BOE-A-2002-15888",
+      "title1",
+      "art-5",
+      "Artículo 5. Subumbrales de tomates."
     ]
   ],
   "toxicomanias": [
@@ -25059,6 +25197,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2002-17522",
+      "title1",
+      "art-4",
+      "Artículo 4. Representación institucional territorial."
     ]
   ],
   "tortugas": [
@@ -25701,6 +25845,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title4",
       "art-91",
       "Art. 91. Emergencias."
+    ],
+    [
+      "BOE-A-2002-24045",
+      "title2",
+      "art-8",
+      "Artículo 8. Ayudas de solistas."
     ]
   ],
   "tocando": [
@@ -26207,6 +26357,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title3",
       "art-40",
       "Artículo 40. Exacción de los tributos y normativa aplic"
+    ],
+    [
+      "BOE-A-2002-9969",
+      "title2",
+      "art-37",
+      "Artículo 37. Otros tributos sobre el juego."
     ]
   ],
   "torremolinos": [
@@ -27467,6 +27623,30 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title7",
       "art-109",
       "Artículo 109. Comunicaciones de las comunidades autónom"
+    ],
+    [
+      "BOE-A-2002-15888",
+      "title1",
+      "art-3",
+      "Artículo 3. Reconocimiento de transformadores."
+    ],
+    [
+      "BOE-A-2002-15888",
+      "title1",
+      "art-4",
+      "Artículo 4. Comunicaciones para participar en los regím"
+    ],
+    [
+      "BOE-A-2002-15888",
+      "title1",
+      "art-5",
+      "Artículo 5. Subumbrales de tomates."
+    ],
+    [
+      "BOE-A-2002-15888",
+      "title1",
+      "art-7",
+      "Artículo 7. Ayuda anticipada."
     ]
   ],
   "tolerados": [
@@ -28067,6 +28247,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title3",
       "art-17",
       "Artículo 17. Dispensa de la utilización de togas."
+    ],
+    [
+      "BOE-A-2002-24906",
+      "title5",
+      "art-83",
+      "Artículo 83. Previsiones honoríficas y protocolarias."
     ]
   ],
   "totalizadora": [

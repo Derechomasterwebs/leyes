@@ -4577,6 +4577,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title3",
       "art-37",
       "Artículo 37. Promoción exterior."
+    ],
+    [
+      "BOE-A-2002-10183",
+      "title1",
+      "art-8",
+      "Artículo 8. Criterios generales de los planes de estudi"
     ]
   ],
   "numeracion": [
@@ -7929,6 +7935,18 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title3",
       "art-28",
       "Artículo 28. Tarifas."
+    ],
+    [
+      "BOE-A-2002-24906",
+      "title5",
+      "art-117",
+      "Artículo 117. Especialidades en materia de recursos adm"
+    ],
+    [
+      "BOE-A-2002-24244",
+      "title2",
+      "articulo-segundo-modificacion-de-la-ley-del-estatuto-de-los-",
+      "Artículo segundo. Modificación de la Ley del Estatuto d"
     ]
   ],
   "nula": [
@@ -8633,6 +8651,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title1",
       "art-7-bis",
       "Artículo 7 bis. Suspensión del régimen de liberalizació"
+    ],
+    [
+      "BOE-A-2002-10337",
+      "title1",
+      "art-1",
+      "Artículo 1. Principios generales."
     ]
   ],
   "nulas": [
@@ -13993,6 +14017,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title3",
       "art-8",
       "Artículo 8. Domicilio fiscal y residencia habitual."
+    ],
+    [
+      "BOE-A-2002-9969",
+      "title2",
+      "art-43",
+      "Artículo 43. Residencia habitual y domicilio fiscal."
     ]
   ],
   "numerados": [
@@ -15949,6 +15979,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title3",
       "art-39",
       "Artículo 39. Infracciones graves."
+    ],
+    [
+      "BOE-A-2002-13981",
+      "title2",
+      "art-2",
+      "Artículo 2. Representación de la marca."
     ]
   ],
   "numericas": [
@@ -18671,6 +18707,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title1",
       "art-1",
       "Artículo 1. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2002-18533",
+      "title2",
+      "art-4",
+      "Artículo 4. Registro General de agrupaciones de product"
     ]
   ],
   "nuda": [
@@ -19933,6 +19975,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title5",
       "art-111",
       "Artículo 111. Declaración de interés general de determi"
+    ],
+    [
+      "BOE-A-2002-25411",
+      "title1",
+      "art-6",
+      "Artículo 6. De los presupuestos de los entes referidos "
     ]
   ],
   "nube": [
@@ -20723,6 +20771,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-3-1980-de-22-",
       "Artículo único. Modificación de la Ley Orgánica 3/1980,"
+    ],
+    [
+      "BOE-A-2002-24045",
+      "title2",
+      "art-19",
+      "Artículo 19. Consejo Artístico de la ONE. Composición."
     ]
   ],
   "numerarse": [
@@ -21523,6 +21577,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title3",
       "art-20",
       "Artículo 20. Sistema de registro."
+    ],
+    [
+      "BOE-A-2002-13981",
+      "title10",
+      "art-60",
+      "Artículo 60. Fundamentación de la solicitud de nulidad "
     ]
   ],
   "nuestros": [
@@ -21637,6 +21697,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title2",
       "articulo-vigesimo-quinto-fondo-para-la-financiacion-de-las-a",
       "Artículo vigésimo quinto. Fondo para la financiación de"
+    ],
+    [
+      "BOE-A-2002-9969",
+      "title2",
+      "art-23-quinquies",
+      "Artículo 23 quinquies. Normativa aplicable y exacción d"
     ]
   ],
   "nutricionales": [
@@ -21855,6 +21921,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title1",
       "art-7",
       "Artículo 7. Etiquetado específico de los preparados par"
+    ],
+    [
+      "BOE-A-2002-17870",
+      "title1",
+      "art-2",
+      "Artículo 2. Condiciones de uso."
     ]
   ],
   "nutritivas": [
@@ -21905,6 +21977,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2002-17870",
+      "title1",
+      "art-2",
+      "Artículo 2. Condiciones de uso."
     ]
   ],
   "nutriran": [

@@ -13187,6 +13187,24 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title1",
       "art-5-2",
       "Artículo 5. Emplazamiento de las estaciones transmisora"
+    ],
+    [
+      "BOE-A-2003-1211",
+      "title3",
+      "art-7",
+      "Artículo 7. Condiciones de ingreso en el Colegio."
+    ],
+    [
+      "BOE-A-2003-1211",
+      "title4",
+      "art-14",
+      "Artículo 14. De la ordenación del ejercicio y la activi"
+    ],
+    [
+      "BOE-A-2003-1211",
+      "title4",
+      "art-15",
+      "Artículo 15. De la representación y defensa de la profe"
     ]
   ],
   "aeroespaciales": [
@@ -15127,6 +15145,12 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title4",
       "art-78",
       "Artículo 78. Modificación de la Ley 53/2002, de 30 de d"
+    ],
+    [
+      "BOE-A-2002-25411",
+      "title1",
+      "art-6",
+      "Artículo 6. De los presupuestos de los entes referidos "
     ]
   ],
   "aede": [
@@ -16155,6 +16179,12 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title3",
       "art-50",
       "Artículo 50. Modificación de la Ley 30/1984, de 2 de ag"
+    ],
+    [
+      "BOE-A-2003-1211",
+      "title3",
+      "art-7",
+      "Artículo 7. Condiciones de ingreso en el Colegio."
     ]
   ],
   "aeronautico": [
@@ -17009,6 +17039,18 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title8",
       "art-62",
       "Artículo 62. Derechos inherentes a la Mención honorífic"
+    ],
+    [
+      "BOE-A-2003-1211",
+      "title8",
+      "art-39",
+      "Artículo 39. Disolución del Colegio."
+    ],
+    [
+      "BOE-A-2002-25411",
+      "title6",
+      "art-63",
+      "Artículo 63. Cuantificación de la tasa por reserva del "
     ]
   ],
   "aeronavegabilidad": [

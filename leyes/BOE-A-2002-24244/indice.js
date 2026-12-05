@@ -1,0 +1,101 @@
+// Índice de artículos de BOE-A-2002-24244 agrupados por Título.
+window.BOE_INDICES = window.BOE_INDICES || {};
+window.BOE_INDICES["BOE-A-2002-24244"] = {
+  "idBoe": "BOE-A-2002-24244",
+  "titulo": "Ley 45/2002, de 12 de diciembre, de medidas urgentes para la reforma del sistema de protección por desempleo y mejora de la ocupabilidad.",
+  "rango": "Ley",
+  "ambito": "Estatal",
+  "fechaDisposicion": "20021212",
+  "fechaPublicacion": "20021213",
+  "fechaVigencia": "20021214",
+  "fechaActualizacionBoe": "20251218T194154Z",
+  "estatusDerogacion": "",
+  "fechaDerogacion": "",
+  "estatusAnulacion": "",
+  "fechaAnulacion": "",
+  "vigenciaAgotada": "N",
+  "urlEli": "https://www.boe.es/eli/es/l/2002/12/12/45",
+  "actualizadoLocal": "2026-12-05",
+  "proximaVigenciaBoe": "",
+  "totalBloques": 5,
+  "articulos": [
+    {
+      "id": "articulo-primero-modificacion-de-la-ley-general-de-la-seguri",
+      "titulo": "Artículo primero. Modificación de la Ley General de la Seguridad Social, texto refundido aprobado por Real Decreto legislativo 1/1994, de 20 de junio.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2002-24244/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "CAPÍTULO I — Modificaciones que se introducen en el sistema de protección por desempleo",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "articulo-segundo-modificacion-de-la-ley-del-estatuto-de-los-",
+      "titulo": "Artículo segundo. Modificación de la Ley del Estatuto de los Trabajadores, texto refundido aprobado por Real Decreto legislativo 1/1995, de 24 de marzo.",
+      "bloque": "title2",
+      "archivo": "leyes/BOE-A-2002-24244/title2.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "CAPÍTULO II — Modificaciones que se introducen en la Ley del Estatuto de los Trabajadores",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "articulo-tercero-acceso-al-subsidio-por-desempleo-establecid",
+      "titulo": "Artículo tercero. Acceso al subsidio por desempleo establecido en el Real Decreto 5/1997, de 10 de enero.",
+      "bloque": "title3",
+      "archivo": "leyes/BOE-A-2002-24244/title3.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "CAPÍTULO III — Protección por desempleo de los trabajadores eventuales agrarios",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "articulo-cuarto-prestacion-por-desempleo-de-nivel-contributi",
+      "titulo": "Artículo cuarto. Prestación por desempleo de nivel contributivo para los trabajadores eventuales del Régimen especial Agrario de la Seguridad Social.",
+      "bloque": "title3",
+      "archivo": "leyes/BOE-A-2002-24244/title3.md",
+      "historial": true,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "CAPÍTULO III — Protección por desempleo de los trabajadores eventuales agrarios",
+      "seccion": "",
+      "derogado": true,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "articulo-quinto-modificacion-de-la-ley-sobre-infracciones-y-",
+      "titulo": "Artículo quinto. Modificación de la Ley sobre Infracciones y Sanciones en el Orden Social, texto refundido aprobado por Real Decreto legislativo 5/2000, de 4 de agosto.",
+      "bloque": "title4",
+      "archivo": "leyes/BOE-A-2002-24244/title4.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "CAPÍTULO IV — Infracciones y sanciones",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "articulo-sexto-modificacion-de-la-ley-de-procedimiento-labor",
+      "titulo": "Artículo sexto. Modificación de la Ley de Procedimiento Laboral, texto refundido aprobado por Real Decreto legislativo 2/1995, de 7 de abril.",
+      "bloque": "title5",
+      "archivo": "leyes/BOE-A-2002-24244/title5.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "CAPÍTULO V — Modificaciones que se introducen en la Ley de Procedimiento Laboral",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    }
+  ]
+};

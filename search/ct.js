@@ -332,5 +332,25 @@ window.BOE_SEARCH_SHARDS["ct"] = {
       "art-1",
       "Artículo 1. Actualización de los criterios de distribuc"
     ]
+  ],
+  "ctc": [
+    [
+      "BOE-A-2002-25419",
+      "title1",
+      "art-4",
+      "Artículo 4. Determinación de los costes previstos para "
+    ],
+    [
+      "BOE-A-2002-25419",
+      "title1",
+      "art-5",
+      "Artículo 5. Revisión de los CTC por tecnologías en el c"
+    ],
+    [
+      "BOE-A-2002-25419",
+      "title1",
+      "art-6",
+      "Artículo 6. Precio medio previsto del mercado de produc"
+    ]
   ]
 };

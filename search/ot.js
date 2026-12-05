@@ -9899,6 +9899,12 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title8",
       "art-101-bis",
       "Artículo 101 bis. Infracciones de productos sanitarios."
+    ],
+    [
+      "BOE-A-2002-22542",
+      "title2",
+      "art-1",
+      "Artículo 1. Naturaleza, régimen jurídico y relaciones c"
     ]
   ],
   "otorgaron": [
@@ -10475,6 +10481,36 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title1",
       "art-6",
       "Artículo 6. Procedimiento de rendición de cuentas de la"
+    ],
+    [
+      "BOE-A-2002-13981",
+      "title3",
+      "art-9",
+      "Artículo 9. Examen de los requisitos formales de la sol"
+    ],
+    [
+      "BOE-A-2002-13981",
+      "title3",
+      "art-13",
+      "Artículo 13. Examen de licitud."
+    ],
+    [
+      "BOE-A-2002-13981",
+      "title5",
+      "art-34",
+      "Artículo 34. Procedimiento de inscripción."
+    ],
+    [
+      "BOE-A-2002-13981",
+      "title8",
+      "art-40",
+      "Artículo 40. Examen preliminar de la solicitud de regis"
+    ],
+    [
+      "BOE-A-2002-13981",
+      "title8",
+      "art-42",
+      "Artículo 42. Solicitud de transformación de una marca d"
     ]
   ],
   "otorgantes": [
@@ -13013,6 +13049,12 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title1",
       "art-10",
       "Artículo 10. Competencias específicas en materia de mod"
+    ],
+    [
+      "BOE-A-2002-25411",
+      "title1",
+      "art-10",
+      "Artículo 10. Competencias específicas en materia de mod"
     ]
   ],
   "otpce": [
@@ -13071,6 +13113,12 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title1",
       "art-5",
       "Artículo 5. Sujetos obligados al pago de la remuneració"
+    ],
+    [
+      "BOE-A-2002-24906",
+      "title5",
+      "art-111",
+      "Artículo 111. Facultades del Consejo General."
     ]
   ],
   "otorgasen": [

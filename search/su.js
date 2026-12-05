@@ -10045,6 +10045,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title7",
       "art-48",
       "Artículo 48. Tipos de recursos."
+    ],
+    [
+      "BOE-A-2002-25411",
+      "title1",
+      "art-8",
+      "Artículo 8. Principios generales."
     ]
   ],
   "superen": [
@@ -22175,6 +22181,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title4",
       "art-22",
       "Artículo 22. Del Vicepresidente."
+    ],
+    [
+      "BOE-A-2002-9969",
+      "title4",
+      "art-65",
+      "Artículo 65. Composición."
     ]
   ],
   "suficientes": [
@@ -35155,6 +35167,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title7",
       "art-47",
       "Artículo 47. Régimen jurídico de los actos colegiales."
+    ],
+    [
+      "BOE-A-2002-22542",
+      "title4",
+      "art-28",
+      "Artículo 28. Escrutinio y proclamación del resultado."
     ]
   ],
   "subasta": [
@@ -36839,6 +36857,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title1",
       "articulo-cuarto",
       "Artículo cuarto."
+    ],
+    [
+      "BOE-A-2002-24906",
+      "title5",
+      "art-112",
+      "Artículo 112. Recursos económicos del Consejo General."
     ]
   ],
   "suministrada": [
@@ -55051,6 +55075,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title2",
       "art-4",
       "Artículo 4. Organismos genéticamente modificados."
+    ],
+    [
+      "BOE-A-2002-21672",
+      "title1",
+      "art-3",
+      "Artículo 3. Niveles de competencia lingüística acredita"
     ]
   ],
   "suplementario": [
@@ -63437,6 +63467,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title3",
       "art-5",
       "Artículo 5. Colegiación."
+    ],
+    [
+      "BOE-A-2003-1211",
+      "title3",
+      "art-8",
+      "Artículo 8. Procedimiento de incorporación."
     ]
   ],
   "suministren": [
@@ -66115,6 +66151,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title8",
       "art-72",
       "Artículo 72. Efectos de la caducidad."
+    ],
+    [
+      "BOE-A-2002-10337",
+      "title1",
+      "art-1",
+      "Artículo 1. Principios generales."
     ]
   ],
   "suspender": [
@@ -67607,6 +67649,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title2",
       "art-44",
       "Artículo 44. Programa de fomento del empleo para el año"
+    ],
+    [
+      "BOE-A-2003-1211",
+      "title4",
+      "art-23",
+      "Artículo 23. Derecho de sufragio."
     ]
   ],
   "subjetivas": [
@@ -70147,6 +70195,18 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title3",
       "art-16",
       "Artículo 16. Clasificación de productos y posibilidad d"
+    ],
+    [
+      "BOE-A-2002-13981",
+      "title3",
+      "art-23",
+      "Artículo 23. Publicación del registro de la marca."
+    ],
+    [
+      "BOE-A-2002-10183",
+      "title1",
+      "art-14",
+      "Artículo 14. Efectos del cumplimiento de los planes de "
     ]
   ],
   "supervisada": [
@@ -71829,6 +71889,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title4",
       "art-26",
       "Artículo 26. Evaluaciones y proceso selectivo para el a"
+    ],
+    [
+      "BOE-A-2002-10183",
+      "title1",
+      "art-15",
+      "Artículo 15. De los diferentes planes de estudios, segú"
     ]
   ],
   "subsanaciones": [
@@ -72235,6 +72301,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title4",
       "art-83",
       "Artículo 83. Solicitud de la habilitación."
+    ],
+    [
+      "BOE-A-2002-20823",
+      "title1",
+      "articulo-primero",
+      "Artículo primero."
     ]
   ],
   "sustanciara": [
@@ -72981,6 +73053,24 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title9",
       "art-46",
       "Artículo 46. Carácter extranjero del laudo. Normas apli"
+    ],
+    [
+      "BOE-A-2002-24906",
+      "title3",
+      "art-52",
+      "Artículo 52. Ausencias."
+    ],
+    [
+      "BOE-A-2002-24906",
+      "title4",
+      "art-69",
+      "Artículo 69. Procedimiento sancionador."
+    ],
+    [
+      "BOE-A-2002-20823",
+      "title1",
+      "articulo-segundo",
+      "Artículo segundo."
     ]
   ],
   "supraautonomico": [
@@ -75191,6 +75281,24 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title3",
       "art-9",
       "Artículo 9. Asignación de fecha de presentación."
+    ],
+    [
+      "BOE-A-2002-13981",
+      "title3",
+      "art-8",
+      "Artículo 8. Examen de los requisitos formales de la sol"
+    ],
+    [
+      "BOE-A-2002-13981",
+      "title3",
+      "art-9",
+      "Artículo 9. Examen de los requisitos formales de la sol"
+    ],
+    [
+      "BOE-A-2002-13981",
+      "title6",
+      "art-36",
+      "Artículo 36. Renuncia total o parcial de la marca."
     ]
   ],
   "sufrir": [
@@ -82825,6 +82933,30 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title3",
       "art-22",
       "Artículo 22. Personal laboral del sector público estata"
+    ],
+    [
+      "BOE-A-2002-25411",
+      "title3",
+      "art-22",
+      "Artículo 22. Personal laboral del sector público estata"
+    ],
+    [
+      "BOE-A-2002-24906",
+      "title3",
+      "art-30",
+      "Artículo 30. Sustitución en la representación."
+    ],
+    [
+      "BOE-A-2002-24906",
+      "title3",
+      "art-34",
+      "Artículo 34. Arancel."
+    ],
+    [
+      "BOE-A-2002-24154",
+      "title1",
+      "art-10",
+      "Artículo 10. Régimen de sesiones y sustituciones."
     ]
   ],
   "subrogara": [
@@ -83765,6 +83897,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title5",
       "art-11",
       "Artículo 11. Responsabilidad."
+    ],
+    [
+      "BOE-A-2002-20823",
+      "title1",
+      "articulo-primero",
+      "Artículo primero."
     ]
   ],
   "sustenta": [
@@ -84525,6 +84663,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title5",
       "art-129",
       "Artículo 129. Modificación del texto refundido de la Le"
+    ],
+    [
+      "BOE-A-2002-13758",
+      "title2",
+      "art-17",
+      "Artículo 17. Responsabilidad de los prestadores de serv"
     ]
   ],
   "sucesivamente": [
@@ -85337,6 +85481,24 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title3",
       "art-8",
       "Artículo 8. Domicilio fiscal y residencia habitual."
+    ],
+    [
+      "BOE-A-2002-25411",
+      "title7",
+      "art-69",
+      "Artículo 69. Subvenciones a las Entidades Locales por s"
+    ],
+    [
+      "BOE-A-2002-17522",
+      "title1",
+      "art-4",
+      "Artículo 4. Representación institucional territorial."
+    ],
+    [
+      "BOE-A-2002-9969",
+      "title2",
+      "art-43",
+      "Artículo 43. Residencia habitual y domicilio fiscal."
     ]
   ],
   "sustituirlo": [
@@ -89839,6 +90001,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title4",
       "art-10",
       "Artículo 10. Deber de vigilancia del empresario princip"
+    ],
+    [
+      "BOE-A-2002-15456",
+      "title2",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "subcontraten": [
@@ -95295,6 +95463,36 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title2",
       "art-6",
       "Artículo 6. Iniciación del procedimiento."
+    ],
+    [
+      "BOE-A-2002-24906",
+      "title3",
+      "art-29",
+      "Artículo 29. Sustitución del procurador en determinadas"
+    ],
+    [
+      "BOE-A-2002-24906",
+      "title3",
+      "art-52",
+      "Artículo 52. Ausencias."
+    ],
+    [
+      "BOE-A-2002-24906",
+      "title5",
+      "art-111",
+      "Artículo 111. Facultades del Consejo General."
+    ],
+    [
+      "BOE-A-2002-24154",
+      "title1",
+      "art-10",
+      "Artículo 10. Régimen de sesiones y sustituciones."
+    ],
+    [
+      "BOE-A-2002-19488",
+      "title3",
+      "art-16",
+      "Artículo 16. Reuniones."
     ]
   ],
   "suplentes": [
@@ -98545,6 +98743,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title1",
       "art-2",
       "Artículo 2. Reorganización de determinados organismos p"
+    ],
+    [
+      "BOE-A-2002-19803",
+      "title1",
+      "art-11",
+      "Artículo 11. Descripción de insignias."
     ]
   ],
   "surgir": [
@@ -103833,6 +104037,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title4",
       "art-7",
       "Artículo 7. Incompatibilidades retributivas."
+    ],
+    [
+      "BOE-A-2002-20196",
+      "title2",
+      "art-6",
+      "Artículo 6. Suplencia del Presidente, del Secretario y "
     ]
   ],
   "sustantivos": [
@@ -105351,6 +105561,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title1",
       "articulo-segundo",
       "Artículo segundo."
+    ],
+    [
+      "BOE-A-2002-24906",
+      "title5",
+      "art-111",
+      "Artículo 111. Facultades del Consejo General."
     ]
   ],
   "suplido": [
@@ -105781,6 +105997,18 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title3",
       "art-38",
       "Artículo 38. Exacción por la Comunidad Foral de Navarra"
+    ],
+    [
+      "BOE-A-2002-9969",
+      "title2",
+      "art-30",
+      "Artículo 30. Normativa aplicable."
+    ],
+    [
+      "BOE-A-2002-9969",
+      "title2",
+      "art-31",
+      "Artículo 31. Exacción del Impuesto."
     ]
   ],
   "sustituir": [
@@ -108543,6 +108771,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2002-25411",
+      "title7",
+      "art-75",
+      "Artículo 75. Retenciones a practicar a las Entidades lo"
     ]
   ],
   "sustituirse": [
@@ -111591,6 +111825,18 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title6",
       "art-18",
       "Artículo 18. Resolución."
+    ],
+    [
+      "BOE-A-2002-17522",
+      "title1",
+      "art-3",
+      "Artículo 3. Del Jefe del Estado Mayor de la Defensa y d"
+    ],
+    [
+      "BOE-A-2002-17522",
+      "title1",
+      "art-4",
+      "Artículo 4. Representación institucional territorial."
     ]
   ],
   "subsecretarios": [
@@ -112301,6 +112547,18 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title3",
       "art-23",
       "Artículo 23. Retribuciones de los Altos Cargos del Gobi"
+    ],
+    [
+      "BOE-A-2002-25411",
+      "title3",
+      "art-23",
+      "Artículo 23. Retribuciones de los Altos Cargos del Gobi"
+    ],
+    [
+      "BOE-A-2002-10337",
+      "title2",
+      "art-8",
+      "Artículo 8. Régimen de resarcimiento de los altos cargo"
     ]
   ],
   "subsecretario": [
@@ -113391,6 +113649,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title5",
       "art-29",
       "Artículo 29. El Tribunal Económico-administrativo Centr"
+    ],
+    [
+      "BOE-A-2002-21671",
+      "title4",
+      "art-9",
+      "Artículo 9. El Comité de Dirección."
     ]
   ],
   "subdirector": [
@@ -120229,6 +120493,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title1",
       "art-8",
       "Artículo 8. Comisiones de Tráfico y Seguridad de la Cir"
+    ],
+    [
+      "BOE-A-2002-24906",
+      "title3",
+      "art-42",
+      "Artículo 42. Servicio de representación gratuita."
     ]
   ],
   "subdelegacion": [
@@ -123399,6 +123669,18 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title2",
       "art-12",
       "Artículo 12. Transformación de los incentivos regionale"
+    ],
+    [
+      "BOE-A-2002-23037",
+      "title2",
+      "art-3",
+      "Artículo 3. Períodos de cotización."
+    ],
+    [
+      "BOE-A-2002-9969",
+      "title3",
+      "art-59",
+      "Artículo 59. Liquidaciones provisional y definitiva."
     ]
   ],
   "supletorio": [
@@ -125191,6 +125473,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title3",
       "art-21",
       "Artículo 21. Personal del sector público estatal someti"
+    ],
+    [
+      "BOE-A-2002-25411",
+      "title3",
+      "art-21",
+      "Artículo 21. Personal del sector público estatal someti"
     ]
   ],
   "suscribirla": [
@@ -126935,6 +127223,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title3",
       "art-39",
       "Artículo 39. Infracciones graves."
+    ],
+    [
+      "BOE-A-2002-20823",
+      "title1",
+      "articulo-primero",
+      "Artículo primero."
     ]
   ],
   "suspendio": [
@@ -127167,6 +127461,24 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title1",
       "articulo-undecimo-modificacion-del-reglamento-por-el-que-se-",
       "Artículo undécimo. Modificación del Reglamento por el q"
+    ],
+    [
+      "BOE-A-2002-18099",
+      "title1",
+      "art-10",
+      "Artículo 10. Tipos de suministro."
+    ],
+    [
+      "BOE-A-2002-18099",
+      "title1",
+      "art-15",
+      "Artículo 15. Acometidas e instalaciones de enlace."
+    ],
+    [
+      "BOE-A-2002-18099",
+      "title1",
+      "art-23",
+      "Artículo 23. Cumplimiento de las prescripciones."
     ]
   ],
   "suburbano": [
@@ -127789,6 +128101,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title1",
       "art-5",
       "Artículo 5. Instalación y puesta en servicio."
+    ],
+    [
+      "BOE-A-2002-13981",
+      "title10",
+      "art-62",
+      "Artículo 62. Suspensión y sobreseimiento de solicitudes"
     ]
   ],
   "supremo": [
@@ -130019,6 +130337,24 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title7",
       "art-87",
       "Artículo 87. Otras subvenciones a las entidades locales"
+    ],
+    [
+      "BOE-A-2002-25411",
+      "title7",
+      "art-71",
+      "Artículo 71. Otras subvenciones a las Entidades Locales"
+    ],
+    [
+      "BOE-A-2002-18533",
+      "title2",
+      "art-3",
+      "Artículo 3. Reconocimiento y registro de agrupaciones."
+    ],
+    [
+      "BOE-A-2002-9969",
+      "title2",
+      "art-33",
+      "Artículo 33. Normativa aplicable y exacción de los impu"
     ]
   ],
   "sufragios": [
@@ -130161,6 +130497,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title4",
       "art-41",
       "Artículo 41. Junta General de Representantes."
+    ],
+    [
+      "BOE-A-2002-19803",
+      "title1",
+      "art-6",
+      "Artículo 6. Consejo de la Orden."
     ]
   ],
   "superficiales": [
@@ -131227,6 +131569,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title1",
       "art-4",
       "Artículo 4. Procedimiento de expedición."
+    ],
+    [
+      "BOE-A-2002-24154",
+      "title1",
+      "art-6",
+      "Artículo 6. Vicepresidente."
     ]
   ],
   "supramunicipales": [
@@ -132337,6 +132685,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title1",
       "art-2",
       "Artículo 2. Modificación del Real Decreto 263/1996, de "
+    ],
+    [
+      "BOE-A-2002-25411",
+      "title2",
+      "art-15",
+      "Artículo 15. Transferencias de crédito del Instituto Na"
     ]
   ],
   "subrogatoria": [
@@ -135305,6 +135659,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title1",
       "art-3",
       "Artículo 3. Pleno."
+    ],
+    [
+      "BOE-A-2002-24906",
+      "title3",
+      "art-52",
+      "Artículo 52. Ausencias."
     ]
   ],
   "sufren": [
@@ -145605,6 +145965,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title7",
       "art-80",
       "Artículo 80. Determinación de las entregas a cuenta."
+    ],
+    [
+      "BOE-A-2002-25411",
+      "title7",
+      "art-66",
+      "Artículo 66. Participación de las provincias, Comunidad"
     ]
   ],
   "sustitutorios": [
@@ -146219,6 +146585,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title2",
       "art-12",
       "Artículo 12. Modificación del Código Civil en materia d"
+    ],
+    [
+      "BOE-A-2002-9969",
+      "title3",
+      "art-56",
+      "Artículo 56. Compensaciones."
     ]
   ],
   "suplementarias": [
@@ -146659,6 +147031,24 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title4",
       "art-22",
       "Artículo 22. Solicitudes múltiples."
+    ],
+    [
+      "BOE-A-2002-25411",
+      "title4",
+      "art-37",
+      "Artículo 37. Determinación inicial y cuantía de las pen"
+    ],
+    [
+      "BOE-A-2002-25411",
+      "title6",
+      "art-63",
+      "Artículo 63. Cuantificación de la tasa por reserva del "
+    ],
+    [
+      "BOE-A-2002-10573",
+      "title2",
+      "art-9",
+      "Artículo 9. Control de la transformación de los product"
     ]
   ],
   "suspenso": [
@@ -151629,6 +152019,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title3",
       "art-12",
       "Artículo 12. El Estado Mayor de la Defensa."
+    ],
+    [
+      "BOE-A-2002-20823",
+      "title1",
+      "articulo-primero",
+      "Artículo primero."
     ]
   ],
   "supusiesen": [
@@ -152601,6 +152997,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title1",
       "art-7",
       "Artículo 7. Cumplimiento de valores límite de emisión y"
+    ],
+    [
+      "BOE-A-2002-24244",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-general-de-la-seguri",
+      "Artículo primero. Modificación de la Ley General de la "
     ]
   ],
   "supedite": [
@@ -153907,6 +154309,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title5",
       "art-42",
       "Artículo 42. Libramiento de las subvenciones."
+    ],
+    [
+      "BOE-A-2002-25411",
+      "title5",
+      "art-53",
+      "Artículo 53. Reembolsos del Estado al Instituto de Créd"
     ]
   ],
   "sustancialmente": [
@@ -155911,6 +156319,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title6",
       "art-26",
       "Artículo 26. Reducción de plazos y otros trámites en ca"
+    ],
+    [
+      "BOE-A-2002-17522",
+      "title1",
+      "art-4",
+      "Artículo 4. Representación institucional territorial."
     ]
   ],
   "subvencionado": [
@@ -156899,6 +157313,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title5",
       "art-42",
       "Artículo 42. Gastos de administración."
+    ],
+    [
+      "BOE-A-2002-20196",
+      "title3",
+      "art-13",
+      "Artículo 13. Comisión Permanente."
     ]
   ],
   "subcontratadas": [
@@ -157063,6 +157483,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title2",
       "art-4",
       "Artículo 4. Requisitos exigibles a los contratistas y s"
+    ],
+    [
+      "BOE-A-2002-10228",
+      "title1",
+      "art-1",
+      "Artículo 1. Ámbito de aplicación."
     ]
   ],
   "sujetara": [
@@ -157887,6 +158313,18 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title4",
       "art-13",
       "Artículo 13. Registro."
+    ],
+    [
+      "BOE-A-2002-13758",
+      "title1",
+      "art-3",
+      "Artículo 3. Prestadores de servicios establecidos en ot"
+    ],
+    [
+      "BOE-A-2002-13758",
+      "title4",
+      "art-24",
+      "Artículo 24. Prueba de los contratos celebrados por vía"
     ]
   ],
   "sufragara": [
@@ -158319,6 +158757,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title2",
       "art-13",
       "Artículo 13. Ámbito territorial."
+    ],
+    [
+      "BOE-A-2002-19488",
+      "title3",
+      "art-16",
+      "Artículo 16. Reuniones."
     ]
   ],
   "subcontratar": [
@@ -160713,6 +161157,24 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title2",
       "art-81",
       "Artículo 81. Ejecución y cumplimiento de las sanciones."
+    ],
+    [
+      "BOE-A-2002-24906",
+      "title2",
+      "art-1",
+      "Artículo 1. Función de la Procura."
+    ],
+    [
+      "BOE-A-2002-24906",
+      "title3",
+      "art-38",
+      "Artículo 38. Deberes específicos."
+    ],
+    [
+      "BOE-A-2002-20823",
+      "title1",
+      "articulo-primero",
+      "Artículo primero."
     ]
   ],
   "subseccion": [
@@ -162265,6 +162727,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title2",
       "art-4",
       "Artículo 4. Funciones."
+    ],
+    [
+      "BOE-A-2002-13758",
+      "title4",
+      "art-27",
+      "Artículo 27. Obligaciones previas a la contratación."
     ]
   ],
   "subrogados": [
@@ -163257,6 +163725,18 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title18",
       "art-65",
       "Artículo 65. Contenidos del Boletín de Información, de "
+    ],
+    [
+      "BOE-A-2002-24906",
+      "title5",
+      "art-101",
+      "Artículo 101. Proposiciones de los colegiados."
+    ],
+    [
+      "BOE-A-2002-15888",
+      "title1",
+      "art-6",
+      "Artículo 6. Contratos."
     ]
   ],
   "subsanables": [
@@ -164127,6 +164607,18 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title2",
       "art-13",
       "Artículo 13. Responsables solidarios y subsidiarios."
+    ],
+    [
+      "BOE-A-2002-23037",
+      "title2",
+      "art-3",
+      "Artículo 3. Períodos de cotización."
+    ],
+    [
+      "BOE-A-2002-19488",
+      "title3",
+      "art-13",
+      "Artículo 13. Nombramientos."
     ]
   ],
   "subsanable": [
@@ -164339,6 +164831,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title1",
       "art-3",
       "Artículo 3. Procedimiento registral."
+    ],
+    [
+      "BOE-A-2002-20823",
+      "title1",
+      "articulo-primero",
+      "Artículo primero."
     ]
   ],
   "subsistan": [
@@ -164593,6 +165091,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title1",
       "art-2",
       "Artículo 2. Adopción de los acuerdos por la Comisión de"
+    ],
+    [
+      "BOE-A-2002-24906",
+      "title5",
+      "art-87",
+      "Artículo 87. Elecciones."
     ]
   ],
   "sub": [
@@ -164790,6 +165294,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
     ],
     [
       "BOE-A-2003-23935",
+      "title6",
+      "art-63",
+      "Artículo 63. Cuantificación de la tasa por reserva del "
+    ],
+    [
+      "BOE-A-2002-25411",
       "title6",
       "art-63",
       "Artículo 63. Cuantificación de la tasa por reserva del "
@@ -168981,6 +169491,18 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title6",
       "art-51",
       "Artículo 51. Límites al ejercicio del derecho."
+    ],
+    [
+      "BOE-A-2002-12994",
+      "title1",
+      "art-4",
+      "Artículo 4. Régimen jurídico de protección."
+    ],
+    [
+      "BOE-A-2002-10573",
+      "title2",
+      "art-5",
+      "Artículo 5. Garantía para la obtención del certificado."
     ]
   ],
   "sufrira": [
@@ -169641,6 +170163,18 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title1",
       "articulo-segundo-modificaciones-de-la-ley-organica-del-poder",
       "Artículo segundo. Modificaciones de la Ley Orgánica del"
+    ],
+    [
+      "BOE-A-2002-24906",
+      "title3",
+      "art-52",
+      "Artículo 52. Ausencias."
+    ],
+    [
+      "BOE-A-2002-18099",
+      "title1",
+      "art-2",
+      "Artículo 2. Campo de aplicación."
     ]
   ],
   "sufriera": [
@@ -170617,6 +171151,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title5",
       "art-135",
       "Artículo 135. Modificación del texto refundido de la Le"
+    ],
+    [
+      "BOE-A-2002-13981",
+      "title3",
+      "art-9",
+      "Artículo 9. Examen de los requisitos formales de la sol"
     ]
   ],
   "subhipotecados": [
@@ -171765,6 +172305,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title3",
       "art-5",
       "Artículo 5. Otras definiciones."
+    ],
+    [
+      "BOE-A-2002-13981",
+      "title9",
+      "art-52",
+      "Artículo 52. Forma y contenido del Registro de Marcas."
     ]
   ],
   "suerte": [
@@ -172169,6 +172715,24 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title3",
       "art-40",
       "Artículo 40. Exacción de los tributos y normativa aplic"
+    ],
+    [
+      "BOE-A-2002-25411",
+      "title6",
+      "art-62",
+      "Artículo 62. Tasas."
+    ],
+    [
+      "BOE-A-2002-24906",
+      "title3",
+      "art-44",
+      "Artículo 44. Representación en el supuesto de asistenci"
+    ],
+    [
+      "BOE-A-2002-9969",
+      "title2",
+      "art-37",
+      "Artículo 37. Otros tributos sobre el juego."
     ]
   ],
   "subrogaran": [
@@ -173487,6 +174051,18 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title4",
       "art-83",
       "Artículo 83. Solicitud de la habilitación."
+    ],
+    [
+      "BOE-A-2002-15542",
+      "title2",
+      "art-4",
+      "Artículo 4. Solicitud de autorización."
+    ],
+    [
+      "BOE-A-2002-15542",
+      "title3",
+      "art-8",
+      "Artículo 8. Solicitud de autorización."
     ]
   ],
   "sucesos": [
@@ -174793,6 +175369,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title8",
       "art-68",
       "Artículo 68. Efectos de la declaración de nulidad."
+    ],
+    [
+      "BOE-A-2002-25411",
+      "title4",
+      "art-44",
+      "Artículo 44. Reconocimiento de los complementos para la"
     ]
   ],
   "subjetivos": [
@@ -175329,6 +175911,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title4",
       "art-65",
       "Artículo 65. Documentación de la solicitud de licencia "
+    ],
+    [
+      "BOE-A-2002-13981",
+      "title9",
+      "art-48",
+      "Artículo 48. Examen y resolución de la solicitud."
     ]
   ],
   "subvencionables": [
@@ -177915,6 +178503,24 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title3",
       "art-31",
       "Artículo 31. Exacción del impuesto."
+    ],
+    [
+      "BOE-A-2002-13758",
+      "title4",
+      "art-23",
+      "Artículo 23. Validez y eficacia de los contratos celebr"
+    ],
+    [
+      "BOE-A-2002-9969",
+      "title2",
+      "art-25",
+      "Artículo 25. Normativa aplicable y exacción del Impuest"
+    ],
+    [
+      "BOE-A-2002-9969",
+      "title2",
+      "art-43",
+      "Artículo 43. Residencia habitual y domicilio fiscal."
     ]
   ],
   "subsidiaria": [
@@ -179163,6 +179769,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title4",
       "art-26",
       "Artículo 26. El Secretario."
+    ],
+    [
+      "BOE-A-2002-19488",
+      "title3",
+      "art-16",
+      "Artículo 16. Reuniones."
     ]
   ],
   "suspensivo": [
@@ -180487,6 +181099,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title1",
       "articulo-sexto",
       "Artículo sexto."
+    ],
+    [
+      "BOE-A-2002-20823",
+      "title1",
+      "articulo-primero",
+      "Artículo primero."
     ]
   ],
   "subsisten": [
@@ -181323,6 +181941,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title7",
       "art-88",
       "Artículo 88. Anticipos a favor de los Ayuntamientos por"
+    ],
+    [
+      "BOE-A-2002-25411",
+      "title7",
+      "art-73",
+      "Artículo 73. Anticipos a favor de los Ayuntamientos por"
     ]
   ],
   "subsumibles": [
@@ -183025,6 +183649,18 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title7",
       "art-22",
       "Artículo 22. Extensión de efectos de la resolución firm"
+    ],
+    [
+      "BOE-A-2002-24906",
+      "title3",
+      "art-17",
+      "Artículo 17. Representación y defensa por procurador no"
+    ],
+    [
+      "BOE-A-2002-9969",
+      "title4",
+      "art-68",
+      "Artículo 68. Procedimientos especiales."
     ]
   ],
   "sucintamente": [
@@ -183411,6 +184047,24 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title7",
       "art-64",
       "Artículo 64. Procedimiento de inscripción."
+    ],
+    [
+      "BOE-A-2003-1211",
+      "title6",
+      "art-33",
+      "Artículo 33. Competencia y procedimiento."
+    ],
+    [
+      "BOE-A-2002-20823",
+      "title1",
+      "articulo-tercero",
+      "Artículo tercero."
+    ],
+    [
+      "BOE-A-2002-13981",
+      "title3",
+      "art-22",
+      "Artículo 22. Resolución del expediente."
     ]
   ],
   "sumaria": [
@@ -184089,6 +184743,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title1",
       "articulo-segundo",
       "Artículo segundo."
+    ],
+    [
+      "BOE-A-2002-20823",
+      "title1",
+      "articulo-primero",
+      "Artículo primero."
     ]
   ],
   "suspenderan": [
@@ -184721,6 +185381,30 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title7",
       "art-88",
       "Artículo 88. Anticipos a favor de los Ayuntamientos por"
+    ],
+    [
+      "BOE-A-2002-25411",
+      "title7",
+      "art-73",
+      "Artículo 73. Anticipos a favor de los Ayuntamientos por"
+    ],
+    [
+      "BOE-A-2002-24906",
+      "title5",
+      "art-87",
+      "Artículo 87. Elecciones."
+    ],
+    [
+      "BOE-A-2002-20823",
+      "title1",
+      "articulo-primero",
+      "Artículo primero."
+    ],
+    [
+      "BOE-A-2002-9969",
+      "title2",
+      "art-47-ter",
+      "Artículo 47 ter. Coordinación de competencias exacciona"
     ]
   ],
   "sustanciado": [
@@ -186679,6 +187363,18 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title3",
       "art-51",
       "Artículo 51. Junta Arbitral."
+    ],
+    [
+      "BOE-A-2002-13758",
+      "title2",
+      "art-18",
+      "Artículo 18. Códigos de conducta."
+    ],
+    [
+      "BOE-A-2002-9969",
+      "title4",
+      "art-66",
+      "Artículo 66. Funciones."
     ]
   ],
   "suscribiran": [
@@ -187885,6 +188581,36 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title7",
       "art-64",
       "Artículo 64. Procedimiento de inscripción."
+    ],
+    [
+      "BOE-A-2002-24244",
+      "title5",
+      "articulo-sexto-modificacion-de-la-ley-de-procedimiento-labor",
+      "Artículo sexto. Modificación de la Ley de Procedimiento"
+    ],
+    [
+      "BOE-A-2002-13981",
+      "title3",
+      "art-9",
+      "Artículo 9. Examen de los requisitos formales de la sol"
+    ],
+    [
+      "BOE-A-2002-13981",
+      "title3",
+      "art-15",
+      "Artículo 15. Búsqueda de anterioridades."
+    ],
+    [
+      "BOE-A-2002-13981",
+      "title9",
+      "art-46",
+      "Artículo 46. División de la solicitud o del registro de"
+    ],
+    [
+      "BOE-A-2002-13981",
+      "title9",
+      "art-48",
+      "Artículo 48. Examen y resolución de la solicitud."
     ]
   ],
   "sustituyendose": [
@@ -188317,6 +189043,30 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title7",
       "art-64",
       "Artículo 64. Procedimiento de inscripción."
+    ],
+    [
+      "BOE-A-2002-13981",
+      "title3",
+      "art-12",
+      "Artículo 12. Remisión de la solicitud."
+    ],
+    [
+      "BOE-A-2002-13981",
+      "title4",
+      "art-28",
+      "Artículo 28. Procedimiento de renovación."
+    ],
+    [
+      "BOE-A-2002-13981",
+      "title10",
+      "art-59",
+      "Artículo 59. Inadmisión de la solicitud de nulidad o ca"
+    ],
+    [
+      "BOE-A-2002-13981",
+      "title10",
+      "art-60",
+      "Artículo 60. Fundamentación de la solicitud de nulidad "
     ]
   ],
   "sustanciar": [
@@ -190079,6 +190829,30 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title7",
       "art-90",
       "Artículo 90. Información a suministrar por las corporac"
+    ],
+    [
+      "BOE-A-2002-25411",
+      "title7",
+      "art-69",
+      "Artículo 69. Subvenciones a las Entidades Locales por s"
+    ],
+    [
+      "BOE-A-2002-25411",
+      "title7",
+      "art-71",
+      "Artículo 71. Otras subvenciones a las Entidades Locales"
+    ],
+    [
+      "BOE-A-2002-25411",
+      "title7",
+      "art-74",
+      "Artículo 74. Información a suministrar por las Corporac"
+    ],
+    [
+      "BOE-A-2002-24244",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-general-de-la-seguri",
+      "Artículo primero. Modificación de la Ley General de la "
     ]
   ],
   "suprimidos": [
@@ -190431,6 +191205,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title6",
       "art-114",
       "Artículo 114. Procedimiento para la transmisión de la r"
+    ],
+    [
+      "BOE-A-2002-13758",
+      "title2",
+      "art-11",
+      "Artículo 11. Deber de colaboración de los prestadores d"
     ]
   ],
   "suministre": [
@@ -191481,6 +192261,18 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title4",
       "art-42",
       "Artículo 42. Arbitraje."
+    ],
+    [
+      "BOE-A-2002-20823",
+      "title1",
+      "articulo-primero",
+      "Artículo primero."
+    ],
+    [
+      "BOE-A-2002-15542",
+      "title3",
+      "art-7",
+      "Artículo 7. Ámbito de aplicación."
     ]
   ],
   "sustitutoria": [
@@ -191897,6 +192689,18 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title4",
       "art-37",
       "Artículo 37. Determinación inicial y cuantía de las pen"
+    ],
+    [
+      "BOE-A-2002-25411",
+      "title4",
+      "art-37",
+      "Artículo 37. Determinación inicial y cuantía de las pen"
+    ],
+    [
+      "BOE-A-2002-20823",
+      "title1",
+      "articulo-primero",
+      "Artículo primero."
     ]
   ],
   "suprainsular": [
@@ -193525,6 +194329,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title2",
       "art-12",
       "Artículo 12. Libramiento de las subvenciones."
+    ],
+    [
+      "BOE-A-2002-25411",
+      "title7",
+      "art-69",
+      "Artículo 69. Subvenciones a las Entidades Locales por s"
     ]
   ],
   "subsistiran": [
@@ -195849,6 +196659,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title3",
       "art-51",
       "Artículo 51. Junta Arbitral."
+    ],
+    [
+      "BOE-A-2002-9969",
+      "title4",
+      "art-66",
+      "Artículo 66. Funciones."
     ]
   ],
   "supervisores": [
@@ -198875,6 +199691,24 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title5",
       "art-35",
       "Artículo 35. Atribuciones del Tesorero-Contador."
+    ],
+    [
+      "BOE-A-2002-19488",
+      "title3",
+      "art-10",
+      "Artículo 10. Competencias."
+    ],
+    [
+      "BOE-A-2002-19488",
+      "title3",
+      "art-45",
+      "Artículo 45. Régimen general y competencias."
+    ],
+    [
+      "BOE-A-2002-19488",
+      "title3",
+      "art-46",
+      "Artículo 46. Presupuestos y normativa presupuestaria."
     ]
   ],
   "subordinar": [
@@ -199139,6 +199973,36 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title1",
       "articulo-segundo-modificacion-del-real-decreto-1955-2000-de-",
       "Artículo segundo. Modificación del Real Decreto 1955/20"
+    ],
+    [
+      "BOE-A-2002-18099",
+      "title1",
+      "art-10",
+      "Artículo 10. Tipos de suministro."
+    ],
+    [
+      "BOE-A-2002-18099",
+      "title1",
+      "art-12",
+      "Artículo 12. Ordenación de cargas."
+    ],
+    [
+      "BOE-A-2002-18099",
+      "title1",
+      "art-15",
+      "Artículo 15. Acometidas e instalaciones de enlace."
+    ],
+    [
+      "BOE-A-2002-18099",
+      "title1",
+      "art-18",
+      "Artículo 18. Ejecución y puesta en servicio de las inst"
+    ],
+    [
+      "BOE-A-2002-18099",
+      "title1",
+      "art-27",
+      "Artículo 27. Accidentes."
     ]
   ],
   "sufrida": [
@@ -200173,6 +201037,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title7",
       "art-89",
       "Artículo 89. Normas de gestión presupuestaria de determ"
+    ],
+    [
+      "BOE-A-2002-25411",
+      "title7",
+      "art-72",
+      "Artículo 72. Normas de gestión presupuestaria de determ"
     ]
   ],
   "surtan": [
@@ -200478,6 +201348,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
     ],
     [
       "BOE-A-2003-23935",
+      "title4",
+      "art-36",
+      "Artículo 36. Determinación inicial de las pensiones del"
+    ],
+    [
+      "BOE-A-2002-25411",
       "title4",
       "art-36",
       "Artículo 36. Determinación inicial de las pensiones del"
@@ -201397,6 +202273,96 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title3",
       "art-37",
       "Artículo 37. Impuesto sobre las Primas de Seguros."
+    ],
+    [
+      "BOE-A-2002-9969",
+      "title2",
+      "art-23-ter",
+      "Artículo 23 ter. Normativa aplicable y exacción del Imp"
+    ],
+    [
+      "BOE-A-2002-9969",
+      "title2",
+      "art-23-quater",
+      "Artículo 23 quáter. Normativa aplicable y exacción del "
+    ],
+    [
+      "BOE-A-2002-9969",
+      "title2",
+      "art-23-quinquies",
+      "Artículo 23 quinquies. Normativa aplicable y exacción d"
+    ],
+    [
+      "BOE-A-2002-9969",
+      "title2",
+      "art-23-sexies",
+      "Artículo 23 sexies. Normativa aplicable y exacción del "
+    ],
+    [
+      "BOE-A-2002-9969",
+      "title2",
+      "art-26",
+      "Artículo 26. Normativa aplicable."
+    ],
+    [
+      "BOE-A-2002-9969",
+      "title2",
+      "art-30",
+      "Artículo 30. Normativa aplicable."
+    ],
+    [
+      "BOE-A-2002-9969",
+      "title2",
+      "art-32",
+      "Artículo 32. Normativa aplicable y exacción del Impuest"
+    ],
+    [
+      "BOE-A-2002-9969",
+      "title2",
+      "art-33",
+      "Artículo 33. Normativa aplicable y exacción de los impu"
+    ],
+    [
+      "BOE-A-2002-9969",
+      "title2",
+      "art-33-bis",
+      "Artículo 33 bis. Impuesto especial sobre los envases de"
+    ],
+    [
+      "BOE-A-2002-9969",
+      "title2",
+      "art-34",
+      "Artículo 34. Normativa aplicable y exacción del impuest"
+    ],
+    [
+      "BOE-A-2002-9969",
+      "title2",
+      "art-34-bis",
+      "Artículo 34 bis. Normativa aplicable, exacción e inspec"
+    ],
+    [
+      "BOE-A-2002-9969",
+      "title2",
+      "art-34-ter",
+      "Artículo 34 ter. Normativa aplicable, exacción e inspec"
+    ],
+    [
+      "BOE-A-2002-9969",
+      "title2",
+      "art-34-quater",
+      "Artículo 34 quater. Normativa aplicable y exacción del "
+    ],
+    [
+      "BOE-A-2002-9969",
+      "title2",
+      "art-35",
+      "Artículo 35. Normativa aplicable."
+    ],
+    [
+      "BOE-A-2002-9969",
+      "title2",
+      "art-36",
+      "Artículo 36. Impuesto sobre Actividades de Juego."
     ]
   ],
   "subcuencas": [
@@ -203843,6 +204809,18 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title4",
       "art-36",
       "Artículo 36. Determinación inicial de las pensiones del"
+    ],
+    [
+      "BOE-A-2002-25411",
+      "title4",
+      "art-36",
+      "Artículo 36. Determinación inicial de las pensiones del"
+    ],
+    [
+      "BOE-A-2002-25411",
+      "title7",
+      "art-78",
+      "Artículo 78. Aplicación del Fondo de Garantía del siste"
     ]
   ],
   "suministrara": [
@@ -204447,6 +205425,30 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title1",
       "art-1",
       "Artículo 1. Cumplimiento alternativo de la obligación d"
+    ],
+    [
+      "BOE-A-2002-23037",
+      "title3",
+      "art-14",
+      "Artículo 14. Compatibilidad e incompatibilidad."
+    ],
+    [
+      "BOE-A-2002-23037",
+      "title3",
+      "art-15",
+      "Artículo 15. Cálculo de las prestaciones de Seguridad S"
+    ],
+    [
+      "BOE-A-2002-23037",
+      "title3",
+      "art-16",
+      "Artículo 16. Extinción de la pensión de jubilación parc"
+    ],
+    [
+      "BOE-A-2002-23037",
+      "title3",
+      "art-18",
+      "Artículo 18. Particularidades en el cálculo de la pensi"
     ]
   ],
   "supeditaran": [
@@ -204787,6 +205789,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title5",
       "art-30",
       "Artículo 30. Forma de las actuaciones arbitrales."
+    ],
+    [
+      "BOE-A-2002-20823",
+      "title1",
+      "articulo-primero",
+      "Artículo primero."
     ]
   ],
   "surta": [
@@ -205239,6 +206247,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title6",
       "art-13",
       "Artículo 13. Modificación de la Ley 2/1994, de 30 de ma"
+    ],
+    [
+      "BOE-A-2002-23037",
+      "title3",
+      "art-13",
+      "Artículo 13. Solicitud y efectos económicos."
     ]
   ],
   "subrogasen": [
@@ -205621,6 +206635,18 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title1",
       "articulo-primero-cuenta-ahorro-empresa",
       "Artículo primero. Cuenta ahorro-empresa."
+    ],
+    [
+      "BOE-A-2002-13972",
+      "title1",
+      "art-3",
+      "Artículo 3. Jubilación anticipada."
+    ],
+    [
+      "BOE-A-2002-13972",
+      "title1",
+      "art-10",
+      "Artículo 10. Cuantía de la pensión de jubilación para t"
     ]
   ],
   "superviviente": [
@@ -206099,6 +207125,18 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title4",
       "art-41",
       "Artículo 41. Pensiones no revalorizables durante el año"
+    ],
+    [
+      "BOE-A-2002-25411",
+      "title4",
+      "art-41",
+      "Artículo 41. Pensiones no revalorizables durante el año"
+    ],
+    [
+      "BOE-A-2002-15090",
+      "title7",
+      "art-14",
+      "Artículo 14. Descripción de las condecoraciones corresp"
     ]
   ],
   "superstite": [
@@ -207135,6 +208173,18 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title1",
       "art-19",
       "Artículo 19. Prestaciones familiares de la Seguridad So"
+    ],
+    [
+      "BOE-A-2002-25411",
+      "title4",
+      "art-39",
+      "Artículo 39. Limitación del señalamiento inicial de las"
+    ],
+    [
+      "BOE-A-2002-25411",
+      "title4",
+      "art-42",
+      "Artículo 42. Limitación del importe de la revalorizació"
     ]
   ],
   "subalterno": [
@@ -207865,6 +208915,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title1",
       "art-8",
       "Artículo 8. Principios generales."
+    ],
+    [
+      "BOE-A-2002-25411",
+      "title1",
+      "art-8",
+      "Artículo 8. Principios generales."
     ]
   ],
   "subordinara": [
@@ -207989,6 +209045,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title5",
       "art-25",
       "Artículo 25. Otros mecanismos de cooperación con las co"
+    ],
+    [
+      "BOE-A-2002-24906",
+      "title5",
+      "art-104",
+      "Artículo 104. Voto de censura."
     ]
   ],
   "suspensivos": [
@@ -208969,6 +210031,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title7",
       "art-72",
       "Artículo 72. Participación de los municipios en los tri"
+    ],
+    [
+      "BOE-A-2002-25411",
+      "title7",
+      "art-65",
+      "Artículo 65. Participación de los municipios en los tri"
     ]
   ],
   "suprimiendo": [
@@ -210083,6 +211151,18 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title2",
       "art-27",
       "Artículo 27. Tramitación del expediente sancionador."
+    ],
+    [
+      "BOE-A-2003-1211",
+      "title6",
+      "art-33",
+      "Artículo 33. Competencia y procedimiento."
+    ],
+    [
+      "BOE-A-2002-22542",
+      "title7",
+      "art-38",
+      "Artículo 38. Tramitación de expedientes."
     ]
   ],
   "suscitase": [
@@ -211665,6 +212745,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title2",
       "art-9",
       "Artículo 9. Aranceles."
+    ],
+    [
+      "BOE-A-2002-13758",
+      "title2",
+      "art-17",
+      "Artículo 17. Responsabilidad de los prestadores de serv"
     ]
   ],
   "superfluo": [
@@ -212291,6 +213377,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title6",
       "art-67",
       "Artículo 67. Reducción proporcional de garantías aporta"
+    ],
+    [
+      "BOE-A-2002-13981",
+      "title6",
+      "art-36",
+      "Artículo 36. Renuncia total o parcial de la marca."
     ]
   ],
   "sustanciada": [
@@ -213823,6 +214915,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title7",
       "art-60",
       "Artículo 60. Licencias."
+    ],
+    [
+      "BOE-A-2002-13981",
+      "title5",
+      "art-32",
+      "Artículo 32. Contenido de la solicitud de inscripción d"
     ]
   ],
   "sublicencia": [
@@ -214067,6 +215165,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-3-1980-de-22-",
       "Artículo único. Modificación de la Ley Orgánica 3/1980,"
+    ],
+    [
+      "BOE-A-2002-23340",
+      "title2",
+      "art-7",
+      "Artículo 7. Identificaciones de garantía."
     ]
   ],
   "suelos": [
@@ -215553,6 +216657,18 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title1",
       "art-10",
       "Artículo 10. Competencias específicas en materia de mod"
+    ],
+    [
+      "BOE-A-2002-25411",
+      "title1",
+      "art-2",
+      "Artículo 2. De la aprobación de los estados de gastos e"
+    ],
+    [
+      "BOE-A-2002-25411",
+      "title1",
+      "art-10",
+      "Artículo 10. Competencias específicas en materia de mod"
     ]
   ],
   "subsistiesen": [
@@ -216395,6 +217511,18 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title2",
       "art-42",
       "Artículo 42. Financiación."
+    ],
+    [
+      "BOE-A-2002-18533",
+      "title3",
+      "art-10",
+      "Artículo 10. Límites y cuantías de las ayudas."
+    ],
+    [
+      "BOE-A-2002-18533",
+      "title3",
+      "art-12",
+      "Artículo 12. Financiación."
     ]
   ],
   "sufragaran": [
@@ -222213,6 +223341,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title3",
       "art-13",
       "Artículo 13. Otros pagos a cuenta."
+    ],
+    [
+      "BOE-A-2002-9969",
+      "title2",
+      "art-11",
+      "Artículo 11. Otros pagos a cuenta."
     ]
   ],
   "suntuario": [
@@ -222401,6 +223535,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title2",
       "art-10",
       "Artículo 10. Requisitos para el otorgamiento de la lice"
+    ],
+    [
+      "BOE-A-2002-10228",
+      "title1",
+      "art-3",
+      "Artículo 3. Requisitos generales exigibles a los fabric"
     ]
   ],
   "subfondo": [
@@ -222593,6 +223733,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title1",
       "art-9",
       "Artículo 9. Causas de suspensión y revocación de la hom"
+    ],
+    [
+      "BOE-A-2002-13758",
+      "title7",
+      "art-38",
+      "Artículo 38. Infracciones."
     ]
   ],
   "substancialmente": [
@@ -222607,6 +223753,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title1",
       "art-4",
       "Artículo 4. Marcado."
+    ],
+    [
+      "BOE-A-2002-13981",
+      "title9",
+      "art-44",
+      "Artículo 44. Rectificación de errores."
     ]
   ],
   "sufrieron": [
@@ -223597,6 +224749,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title3",
       "art-5",
       "Artículo 5. Declaración general del Consejo de la Unión"
+    ],
+    [
+      "BOE-A-2002-10573",
+      "title2",
+      "art-8",
+      "Artículo 8. Condiciones para el pago de la restitución."
     ]
   ],
   "subedificacion": [
@@ -223952,6 +225110,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
     ],
     [
       "BOE-A-2003-23935",
+      "title4",
+      "art-39",
+      "Artículo 39. Limitación del señalamiento inicial de las"
+    ],
+    [
+      "BOE-A-2002-25411",
       "title4",
       "art-39",
       "Artículo 39. Limitación del señalamiento inicial de las"
@@ -224321,6 +225485,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title1",
       "art-5",
       "Artículo 5. Cambios en la estructura de la CNAE-2009."
+    ],
+    [
+      "BOE-A-2002-18099",
+      "title1",
+      "art-16",
+      "Artículo 16. Instalaciones interiores o receptoras."
     ]
   ],
   "subsumirse": [
@@ -225009,6 +226179,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title7",
       "art-69",
       "Artículo 69. Delimitación de los Espacios y Usos Portua"
+    ],
+    [
+      "BOE-A-2002-18099",
+      "title1",
+      "art-16",
+      "Artículo 16. Instalaciones interiores o receptoras."
     ]
   ],
   "suelta": [
@@ -227697,6 +228873,18 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title1",
       "articulo-octavo-modificacion-del-codigo-de-comercio",
       "Artículo octavo. Modificación del Código de Comercio."
+    ],
+    [
+      "BOE-A-2002-24045",
+      "title2",
+      "art-8",
+      "Artículo 8. Ayudas de solistas."
+    ],
+    [
+      "BOE-A-2002-19488",
+      "title3",
+      "art-16",
+      "Artículo 16. Reuniones."
     ]
   ],
   "subcaladero": [
@@ -228013,6 +229201,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title3",
       "art-50",
       "Artículo 50. Modificación de la Ley 30/1984, de 2 de ag"
+    ],
+    [
+      "BOE-A-2002-25411",
+      "title8",
+      "art-81",
+      "Artículo 81. Bases y tipos de cotización a la Seguridad"
     ]
   ],
   "supraautonomicas": [
@@ -228771,6 +229965,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title3",
       "art-50",
       "Artículo 50. Modificación de la Ley 30/1984, de 2 de ag"
+    ],
+    [
+      "BOE-A-2002-24906",
+      "title3",
+      "art-24",
+      "Artículo 24. Incompatibilidades."
     ]
   ],
   "suero": [
@@ -229979,6 +231179,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title6",
       "art-63",
       "Artículo 63. Cuantificación de la tasa por reserva del "
+    ],
+    [
+      "BOE-A-2002-25411",
+      "title6",
+      "art-63",
+      "Artículo 63. Cuantificación de la tasa por reserva del "
     ]
   ],
   "subiendo": [
@@ -230086,6 +231292,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
     ],
     [
       "BOE-A-2003-23935",
+      "title6",
+      "art-63",
+      "Artículo 63. Cuantificación de la tasa por reserva del "
+    ],
+    [
+      "BOE-A-2002-25411",
       "title6",
       "art-63",
       "Artículo 63. Cuantificación de la tasa por reserva del "
@@ -230297,6 +231509,18 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title3",
       "art-9",
       "Artículo 9. Asignación de fecha de presentación."
+    ],
+    [
+      "BOE-A-2002-13981",
+      "title3",
+      "art-8",
+      "Artículo 8. Examen de los requisitos formales de la sol"
+    ],
+    [
+      "BOE-A-2002-13981",
+      "title3",
+      "art-13",
+      "Artículo 13. Examen de licitud."
     ]
   ],
   "suelen": [
@@ -230593,6 +231817,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title1",
       "articulo-quinto",
       "Artículo quinto."
+    ],
+    [
+      "BOE-A-2002-25411",
+      "title7",
+      "art-69",
+      "Artículo 69. Subvenciones a las Entidades Locales por s"
     ]
   ],
   "subsanarlos": [
@@ -231133,6 +232363,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title4",
       "art-18",
       "Artículo 18. Condiciones de uso de la marca."
+    ],
+    [
+      "BOE-A-2002-13981",
+      "title9",
+      "art-46",
+      "Artículo 46. División de la solicitud o del registro de"
     ]
   ],
   "subarrendada": [
@@ -231819,6 +233055,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title4",
       "art-36",
       "Artículo 36. Determinación inicial de las pensiones del"
+    ],
+    [
+      "BOE-A-2002-25411",
+      "title4",
+      "art-36",
+      "Artículo 36. Determinación inicial de las pensiones del"
     ]
   ],
   "subscriba": [
@@ -231868,6 +233110,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
     ],
     [
       "BOE-A-2003-23935",
+      "title6",
+      "art-63",
+      "Artículo 63. Cuantificación de la tasa por reserva del "
+    ],
+    [
+      "BOE-A-2002-25411",
       "title6",
       "art-63",
       "Artículo 63. Cuantificación de la tasa por reserva del "
@@ -234245,6 +235493,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title20",
       "art-420",
       "Artículo 420."
+    ],
+    [
+      "BOE-A-2002-20823",
+      "title1",
+      "articulo-cuarto",
+      "Artículo cuarto."
     ]
   ],
   "sustituirles": [
@@ -234773,6 +236027,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title3",
       "art-11",
       "Artículo 11. Planes y programas de producción cartográf"
+    ],
+    [
+      "BOE-A-2002-15456",
+      "title2",
+      "art-4",
+      "Artículo 4. Desarrollo de la actuación inspectora."
     ]
   ],
   "subcriticidad": [
@@ -235425,6 +236685,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title3",
       "art-22",
       "Artículo 22. Prácticas señuelo y prácticas promocionale"
+    ],
+    [
+      "BOE-A-2002-15766",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "subobjetivo": [
@@ -237735,6 +239001,18 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title7",
       "art-44",
       "Artículo 44. Requisitos y práctica de las modificacione"
+    ],
+    [
+      "BOE-A-2002-13981",
+      "title3",
+      "art-8",
+      "Artículo 8. Examen de los requisitos formales de la sol"
+    ],
+    [
+      "BOE-A-2002-13981",
+      "title9",
+      "art-43",
+      "Artículo 43. Modificación de la solicitud o del registr"
     ]
   ],
   "sucias": [
@@ -238717,6 +239995,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title41",
       "art-795",
       "Artículo 795."
+    ],
+    [
+      "BOE-A-2002-20823",
+      "title1",
+      "articulo-segundo",
+      "Artículo segundo."
     ]
   ],
   "sustrayendola": [
@@ -240269,6 +241553,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title7",
       "art-68",
       "Artículo 68. Clasificación de las infracciones."
+    ],
+    [
+      "BOE-A-2002-25411",
+      "title7",
+      "art-75",
+      "Artículo 75. Retenciones a practicar a las Entidades lo"
     ]
   ],
   "sustituyendolas": [
@@ -241153,6 +242443,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title1",
       "art-8",
       "Artículo 8. Informaciones y comunicaciones."
+    ],
+    [
+      "BOE-A-2002-15888",
+      "title1",
+      "art-5",
+      "Artículo 5. Subumbrales de tomates."
     ]
   ],
   "subumbrales": [
@@ -241167,6 +242463,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title1",
       "art-8",
       "Artículo 8. Informaciones y comunicaciones."
+    ],
+    [
+      "BOE-A-2002-15888",
+      "title1",
+      "art-5",
+      "Artículo 5. Subumbrales de tomates."
     ]
   ],
   "sufli": [
@@ -241391,6 +242693,28 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title7",
       "art-20",
       "Artículo 20. Controles por los productores."
+    ]
+  ],
+  "submarinismo": [
+    [
+      "BOE-A-2002-12994",
+      "title1",
+      "art-4",
+      "Artículo 4. Régimen jurídico de protección."
+    ],
+    [
+      "BOE-A-2002-12994",
+      "title1",
+      "art-10",
+      "Artículo 10. Régimen sancionador."
+    ]
+  ],
+  "surtida": [
+    [
+      "BOE-A-2002-12889",
+      "title1",
+      "art-7",
+      "Artículo 7. Régimen de control."
     ]
   ]
 };

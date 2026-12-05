@@ -6453,6 +6453,24 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title1",
       "articulo-quinto",
       "Artículo quinto."
+    ],
+    [
+      "BOE-A-2003-1211",
+      "title4",
+      "art-22",
+      "Artículo 22. Régimen electoral."
+    ],
+    [
+      "BOE-A-2002-24906",
+      "title5",
+      "art-110",
+      "Artículo 110. Naturaleza y órganos que lo integran."
+    ],
+    [
+      "BOE-A-2002-24906",
+      "title5",
+      "art-113",
+      "Artículo 113. Composición y funcionamiento."
     ]
   ],
   "elaborando": [
@@ -25845,6 +25863,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title3",
       "art-33",
       "Artículo 33. Obligaciones de los interesados."
+    ],
+    [
+      "BOE-A-2002-10183",
+      "title1",
+      "art-1",
+      "Artículo 1. Directrices generales. Ámbito de aplicación"
     ]
   ],
   "elegir": [
@@ -27253,6 +27277,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title2",
       "art-8",
       "Artículo 8. Faltas graves."
+    ],
+    [
+      "BOE-A-2002-13758",
+      "title4",
+      "art-28",
+      "Artículo 28. Información posterior a la celebración del"
     ]
   ],
   "elegiran": [
@@ -27753,6 +27783,18 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title7",
       "art-31",
       "Artículo 31. El Comité de Deontología."
+    ],
+    [
+      "BOE-A-2002-24906",
+      "title5",
+      "art-113",
+      "Artículo 113. Composición y funcionamiento."
+    ],
+    [
+      "BOE-A-2002-20196",
+      "title3",
+      "art-13",
+      "Artículo 13. Comisión Permanente."
     ]
   ],
   "electorales": [
@@ -29077,6 +29119,18 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title3",
       "art-22",
       "Artículo 22. Identificación de los planes."
+    ],
+    [
+      "BOE-A-2002-18099",
+      "title1",
+      "art-18",
+      "Artículo 18. Ejecución y puesta en servicio de las inst"
+    ],
+    [
+      "BOE-A-2002-13758",
+      "title2",
+      "art-18",
+      "Artículo 18. Códigos de conducta."
     ]
   ],
   "electoral": [
@@ -33257,6 +33311,24 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title4",
       "art-32",
       "Artículo 32. Derechos y obligaciones de los mutualistas"
+    ],
+    [
+      "BOE-A-2003-1211",
+      "title4",
+      "art-24",
+      "Artículo 24. Votación."
+    ],
+    [
+      "BOE-A-2002-24906",
+      "title5",
+      "art-87",
+      "Artículo 87. Elecciones."
+    ],
+    [
+      "BOE-A-2002-22542",
+      "title4",
+      "art-26",
+      "Artículo 26. Convocatoria y celebración de las eleccion"
     ]
   ],
   "elige": [
@@ -34137,6 +34209,24 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title1",
       "articulo-quinto",
       "Artículo quinto."
+    ],
+    [
+      "BOE-A-2002-24906",
+      "title5",
+      "art-87",
+      "Artículo 87. Elecciones."
+    ],
+    [
+      "BOE-A-2002-24906",
+      "title5",
+      "art-88",
+      "Artículo 88. Toma de posesión."
+    ],
+    [
+      "BOE-A-2002-19488",
+      "title3",
+      "art-35",
+      "Artículo 35. Procedimiento electoral."
     ]
   ],
   "electronicamente": [
@@ -39389,6 +39479,18 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title2",
       "art-8",
       "Artículo 8. Documento de protección contra explosiones."
+    ],
+    [
+      "BOE-A-2002-23340",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2002-25411",
+      "title2",
+      "art-17",
+      "Artículo 17. Aplicación de remanentes de tesorería en e"
     ]
   ],
   "eleven": [
@@ -40823,6 +40925,24 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title1",
       "art-8",
       "Artículo 8. Comisiones de Tráfico y Seguridad de la Cir"
+    ],
+    [
+      "BOE-A-2002-24154",
+      "title1",
+      "art-9",
+      "Artículo 9. Ponencias de trabajo."
+    ],
+    [
+      "BOE-A-2002-20196",
+      "title3",
+      "art-14",
+      "Artículo 14. Ponencias."
+    ],
+    [
+      "BOE-A-2002-9969",
+      "title2",
+      "art-27",
+      "Artículo 27. Exacción del Impuesto."
     ]
   ],
   "elevado": [
@@ -42119,6 +42239,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title2",
       "art-31",
       "Artículo 31. La Junta de Gobierno."
+    ],
+    [
+      "BOE-A-2002-10183",
+      "title1",
+      "art-5",
+      "Artículo 5. Materias de enseñanza."
     ]
   ],
   "electivos": [
@@ -42583,6 +42709,36 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title2",
       "art-16",
       "Artículo 16. Funcionamiento."
+    ],
+    [
+      "BOE-A-2002-19488",
+      "title3",
+      "art-11",
+      "Artículo 11. Composición y cuota de votos."
+    ],
+    [
+      "BOE-A-2002-19488",
+      "title3",
+      "art-13",
+      "Artículo 13. Nombramientos."
+    ],
+    [
+      "BOE-A-2002-19488",
+      "title3",
+      "art-15",
+      "Artículo 15. Composición, nombramiento y mandato."
+    ],
+    [
+      "BOE-A-2002-19488",
+      "title3",
+      "art-34",
+      "Artículo 34. Condiciones de elegibilidad y derecho al v"
+    ],
+    [
+      "BOE-A-2002-19488",
+      "title3",
+      "art-35",
+      "Artículo 35. Procedimiento electoral."
     ]
   ],
   "elaborarlo": [
@@ -45215,6 +45371,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-organica-10-1995-de-",
       "Artículo primero. Modificación de la Ley Orgánica 10/19"
+    ],
+    [
+      "BOE-A-2002-10337",
+      "title2",
+      "art-11",
+      "Artículo 11. Autorizaciones excepcionales para la modif"
     ]
   ],
   "elegidas": [
@@ -46523,6 +46685,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title1",
       "art-7",
       "Artículo 7. Funciones de la Comisión Permanente."
+    ],
+    [
+      "BOE-A-2002-24906",
+      "title5",
+      "art-111",
+      "Artículo 111. Facultades del Consejo General."
     ]
   ],
   "electas": [
@@ -46893,6 +47061,18 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title5",
       "art-41",
       "Artículo 41."
+    ],
+    [
+      "BOE-A-2003-1211",
+      "title4",
+      "art-20",
+      "Artículo 20. Junta de Gobierno."
+    ],
+    [
+      "BOE-A-2002-19488",
+      "title3",
+      "art-35",
+      "Artículo 35. Procedimiento electoral."
     ]
   ],
   "eliminatorias": [
@@ -50151,6 +50331,18 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-24-1988-de-28-de-jul",
       "Artículo primero. Modificación de la Ley 24/1988, de 28"
+    ],
+    [
+      "BOE-A-2002-25419",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2002-19488",
+      "title3",
+      "art-34",
+      "Artículo 34. Condiciones de elegibilidad y derecho al v"
     ]
   ],
   "elusion": [
@@ -50719,6 +50911,18 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title3",
       "art-19",
       "Artículo 19. Actas y certificaciones."
+    ],
+    [
+      "BOE-A-2002-18099",
+      "title1",
+      "art-11",
+      "Artículo 11. Locales de características especiales."
+    ],
+    [
+      "BOE-A-2002-15766",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "eliminarse": [
@@ -51165,6 +51369,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title3",
       "art-41",
       "Artículo 41. Responsabilidad por las infracciones."
+    ],
+    [
+      "BOE-A-2002-13248",
+      "title1",
+      "art-7",
+      "Artículo 7. Habilitación para el ejercicio de la profes"
     ]
   ],
   "electroliticos": [
@@ -51513,6 +51723,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title1",
       "articulo-septimo-modificacion-del-real-decreto-2392-2004-de-",
       "Artículo séptimo. Modificación del Real Decreto 2392/20"
+    ],
+    [
+      "BOE-A-2002-18099",
+      "title1",
+      "articulo-unico-aprobacion-del-reglamento-electrotecnico-para",
+      "Artículo único. Aprobación del Reglamento electrotécnic"
     ]
   ],
   "electrodependencia": [
@@ -51691,6 +51907,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title1",
       "art-11",
       "Artículo 11. Funciones de la Junta Técnica Territorial."
+    ],
+    [
+      "BOE-A-2002-24906",
+      "title5",
+      "art-116",
+      "Artículo 116. Recursos administrativos."
     ]
   ],
   "elevarla": [
@@ -52545,6 +52767,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title3",
       "art-54",
       "Artículo 54. Integración del personal del Instituto de "
+    ],
+    [
+      "BOE-A-2002-21672",
+      "title1",
+      "art-3",
+      "Artículo 3. Niveles de competencia lingüística acredita"
     ]
   ],
   "electromecanicos": [
@@ -53380,6 +53608,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
     ],
     [
       "BOE-A-2003-23935",
+      "title6",
+      "art-62",
+      "Artículo 62. Tasas."
+    ],
+    [
+      "BOE-A-2002-25411",
       "title6",
       "art-62",
       "Artículo 62. Tasas."
@@ -54687,6 +54921,18 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title3",
       "art-27",
       "Artículo 27. Régimen tributario de las agrupaciones, un"
+    ],
+    [
+      "BOE-A-2002-9969",
+      "title2",
+      "art-20",
+      "Artículo 20. Agrupaciones de interés económico y unione"
+    ],
+    [
+      "BOE-A-2002-9969",
+      "title2",
+      "art-20-bis",
+      "Artículo 20 bis. Impuesto Complementario."
     ]
   ],
   "elaboradoras": [

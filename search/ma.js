@@ -19361,6 +19361,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title4",
       "art-83-quinquies",
       "Artículo 83 quinquies. Elaboración y aprobación de los "
+    ],
+    [
+      "BOE-A-2002-19488",
+      "title3",
+      "art-23",
+      "Artículo 23. Del Tesorero."
     ]
   ],
   "maniobras": [
@@ -20901,6 +20907,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title3",
       "art-10",
       "Artículo 10. Estatutos."
+    ],
+    [
+      "BOE-A-2002-17522",
+      "title1",
+      "art-4",
+      "Artículo 4. Representación institucional territorial."
     ]
   ],
   "maquinas": [
@@ -25299,6 +25311,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title3",
       "art-37",
       "Artículo 37. Impuesto sobre las Primas de Seguros."
+    ],
+    [
+      "BOE-A-2002-9969",
+      "title2",
+      "art-32",
+      "Artículo 32. Normativa aplicable y exacción del Impuest"
     ]
   ],
   "marcadas": [
@@ -27673,6 +27691,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title4",
       "art-18",
       "Artículo 18. Niveles de capacitación."
+    ],
+    [
+      "BOE-A-2002-23340",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "manifiesto": [
@@ -46705,6 +46729,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title8",
       "art-69",
       "Artículo 69. Anotaciones registrales y comunicación de "
+    ],
+    [
+      "BOE-A-2002-20823",
+      "title1",
+      "articulo-primero",
+      "Artículo primero."
     ]
   ],
   "matriz": [
@@ -52747,6 +52777,24 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title2",
       "art-5",
       "Artículo 5. Contenido del acuerdo."
+    ],
+    [
+      "BOE-A-2003-1211",
+      "title3",
+      "art-9",
+      "Artículo 9. Pérdida de la condición de colegiado."
+    ],
+    [
+      "BOE-A-2002-24906",
+      "title3",
+      "art-29",
+      "Artículo 29. Sustitución del procurador en determinadas"
+    ],
+    [
+      "BOE-A-2002-20823",
+      "title1",
+      "articulo-primero",
+      "Artículo primero."
     ]
   ],
   "marcados": [
@@ -55809,6 +55857,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title1",
       "art-10",
       "Artículo 10. Instrumentos de colaboración y coordinació"
+    ],
+    [
+      "BOE-A-2002-20823",
+      "title1",
+      "articulo-cuarto",
+      "Artículo cuarto."
     ]
   ],
   "manana": [
@@ -57803,6 +57857,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title5",
       "art-22",
       "Artículo 22. Convenio de Gestión."
+    ],
+    [
+      "BOE-A-2002-25419",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "manteniendole": [
@@ -58265,6 +58325,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title7",
       "art-44",
       "Artículo 44. Procedimiento Sancionador."
+    ],
+    [
+      "BOE-A-2002-13981",
+      "title9",
+      "art-56",
+      "Artículo 56. Representación."
     ]
   ],
   "mayorias": [
@@ -71787,6 +71853,18 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title5",
       "art-135",
       "Artículo 135. Modificación del texto refundido de la Le"
+    ],
+    [
+      "BOE-A-2002-20823",
+      "title1",
+      "articulo-tercero",
+      "Artículo tercero."
+    ],
+    [
+      "BOE-A-2002-13981",
+      "title9",
+      "art-54",
+      "Artículo 54. Consulta pública de expedientes."
     ]
   ],
   "mantienen": [
@@ -74045,6 +74123,30 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title15",
       "art-62",
       "Artículo 62. Ejercicio de los cargos e incompatibilidad"
+    ],
+    [
+      "BOE-A-2003-1211",
+      "title4",
+      "art-20",
+      "Artículo 20. Junta de Gobierno."
+    ],
+    [
+      "BOE-A-2002-24906",
+      "title5",
+      "art-111",
+      "Artículo 111. Facultades del Consejo General."
+    ],
+    [
+      "BOE-A-2002-19488",
+      "title3",
+      "art-19",
+      "Artículo 19. Del Presidente."
+    ],
+    [
+      "BOE-A-2002-19488",
+      "title3",
+      "art-27",
+      "Artículo 27. Duración y causas de cese de los cargos un"
     ]
   ],
   "mancomunidades": [
@@ -75265,6 +75367,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title6",
       "art-70",
       "Artículo 70. Tasa de seguridad."
+    ],
+    [
+      "BOE-A-2002-19488",
+      "title3",
+      "art-11",
+      "Artículo 11. Composición y cuota de votos."
     ]
   ],
   "mantenidos": [
@@ -75993,6 +76101,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title5",
       "art-106",
       "Artículo 106. Modificación del Código de Comercio, publ"
+    ],
+    [
+      "BOE-A-2002-9969",
+      "title2",
+      "art-23-ter",
+      "Artículo 23 ter. Normativa aplicable y exacción del Imp"
     ]
   ],
   "margen": [
@@ -78887,6 +79001,30 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title4",
       "art-65",
       "Artículo 65. Ajustes por impuestos indirectos."
+    ],
+    [
+      "BOE-A-2002-9969",
+      "title3",
+      "art-53",
+      "Artículo 53. Ajuste a consumo en el Impuesto sobre el V"
+    ],
+    [
+      "BOE-A-2002-9969",
+      "title3",
+      "art-54",
+      "Artículo 54. Ajuste a consumo en los Impuestos Especial"
+    ],
+    [
+      "BOE-A-2002-9969",
+      "title3",
+      "art-54-bis",
+      "Artículo 54 bis. Ajuste a consumo por el impuesto espec"
+    ],
+    [
+      "BOE-A-2002-9969",
+      "title3",
+      "art-54-ter",
+      "Artículo 54 ter. Ajuste a consumo por el Impuesto sobre"
     ]
   ],
   "materializacion": [
@@ -79459,6 +79597,18 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title4",
       "articulo-decimoquinto-acceso-de-las-personas-discapacitadas-",
       "Artículo decimoquinto. Acceso de las personas discapaci"
+    ],
+    [
+      "BOE-A-2002-25411",
+      "title5",
+      "art-49",
+      "Artículo 49. Importe de los avales del Estado."
+    ],
+    [
+      "BOE-A-2002-9969",
+      "title4",
+      "art-64",
+      "Artículo 64. Funciones de la Comisión de Coordinación y"
     ]
   ],
   "magnitud": [
@@ -80939,6 +81089,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title1",
       "art-12",
       "Artículo 12. Impuesto General Indirecto Canario y Arbit"
+    ],
+    [
+      "BOE-A-2002-9969",
+      "title3",
+      "art-59",
+      "Artículo 59. Liquidaciones provisional y definitiva."
     ]
   ],
   "materializan": [
@@ -81171,6 +81327,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title1",
       "art-13",
       "Artículo 13. Modificación de la Ley 19/1994, de 6 de ju"
+    ],
+    [
+      "BOE-A-2002-24906",
+      "title5",
+      "art-120",
+      "Artículo 120. De la Mutualidad de los Procuradores."
     ]
   ],
   "marcan": [
@@ -84597,6 +84759,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title1",
       "art-9",
       "Artículo 9. Etiquetado."
+    ],
+    [
+      "BOE-A-2002-18099",
+      "title1",
+      "art-24",
+      "Artículo 24. Excepciones."
     ]
   ],
   "maremotos": [
@@ -85521,6 +85689,30 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title4",
       "art-68",
       "Artículo 68. Documentación justificativa de la competen"
+    ],
+    [
+      "BOE-A-2002-19488",
+      "title2",
+      "art-1",
+      "Artículo 1. De la Fisioterapia."
+    ],
+    [
+      "BOE-A-2002-19488",
+      "title2",
+      "art-2",
+      "Artículo 2. De los fisioterapeutas."
+    ],
+    [
+      "BOE-A-2002-15766",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2002-13248",
+      "title1",
+      "art-6",
+      "Artículo 6. Técnico en elaboración de vinos."
     ]
   ],
   "mantenido": [
@@ -86255,6 +86447,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title2",
       "art-44",
       "Artículo 44. Programa de fomento del empleo para el año"
+    ],
+    [
+      "BOE-A-2003-1211",
+      "title3",
+      "art-11",
+      "Artículo 11. Derechos."
     ]
   ],
   "man": [
@@ -91009,6 +91207,48 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title1",
       "articulo-unico-aprobacion-de-la-instruccion-tecnica-compleme",
       "Artículo único. Aprobación de la Instrucción técnica co"
+    ],
+    [
+      "BOE-A-2002-10337",
+      "title2",
+      "art-7",
+      "Artículo 7. Comisiones derivadas de la asistencia a cur"
+    ],
+    [
+      "BOE-A-2002-10337",
+      "title2",
+      "art-10",
+      "Artículo 10. Indemnización por dietas de alojamiento y "
+    ],
+    [
+      "BOE-A-2002-10337",
+      "title2",
+      "art-11",
+      "Artículo 11. Autorizaciones excepcionales para la modif"
+    ],
+    [
+      "BOE-A-2002-10337",
+      "title2",
+      "art-12",
+      "Artículo 12. Criterios para el devengo y cálculo de las"
+    ],
+    [
+      "BOE-A-2002-10337",
+      "title2",
+      "art-15",
+      "Artículo 15. Cuantía de los pluses."
+    ],
+    [
+      "BOE-A-2002-10337",
+      "title4",
+      "art-24",
+      "Artículo 24. Otras normas generales sobre traslados al "
+    ],
+    [
+      "BOE-A-2002-10337",
+      "title4",
+      "art-26",
+      "Artículo 26. Normas particulares sobre traslados al ext"
     ]
   ],
   "manifestase": [
@@ -92313,6 +92553,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title7",
       "art-89",
       "Artículo 89. Normas de gestión presupuestaria de determ"
+    ],
+    [
+      "BOE-A-2002-25411",
+      "title7",
+      "art-72",
+      "Artículo 72. Normas de gestión presupuestaria de determ"
     ]
   ],
   "materialicen": [
@@ -94987,6 +95233,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title4",
       "art-9",
       "Artículo 9. Registro de los parques zoológicos."
+    ],
+    [
+      "BOE-A-2002-21671",
+      "title7",
+      "art-16",
+      "Artículo 16. Recursos económicos."
     ]
   ],
   "mantenida": [
@@ -97713,6 +97965,18 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title1",
       "art-3",
       "Artículo 3. Implantación de las nuevas tecnologías."
+    ],
+    [
+      "BOE-A-2002-20823",
+      "title1",
+      "articulo-primero",
+      "Artículo primero."
+    ],
+    [
+      "BOE-A-2002-13981",
+      "title2",
+      "art-5",
+      "Artículo 5. Presentación de la solicitud."
     ]
   ],
   "mareografos": [
@@ -100019,6 +100283,24 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title2",
       "art-11",
       "Artículo 11. Modificación del Código Civil en materia d"
+    ],
+    [
+      "BOE-A-2002-24906",
+      "title3",
+      "art-37",
+      "Artículo 37. Deberes esenciales de los procuradores."
+    ],
+    [
+      "BOE-A-2002-24906",
+      "title3",
+      "art-38",
+      "Artículo 38. Deberes específicos."
+    ],
+    [
+      "BOE-A-2002-24906",
+      "title4",
+      "art-65",
+      "Artículo 65. Infracciones muy graves."
     ]
   ],
   "maliciosamente": [
@@ -101075,6 +101357,18 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title6",
       "art-66",
       "Artículo 66. Ejecución de las resoluciones administrati"
+    ],
+    [
+      "BOE-A-2002-24906",
+      "title5",
+      "art-87",
+      "Artículo 87. Elecciones."
+    ],
+    [
+      "BOE-A-2002-15090",
+      "title4",
+      "art-5",
+      "Artículo 5. Solicitudes."
     ]
   ],
   "mariscadores": [
@@ -101301,6 +101595,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title5",
       "art-39",
       "Artículo 39. Recursos económicos del colegio."
+    ],
+    [
+      "BOE-A-2002-8628",
+      "title1",
+      "art-5",
+      "Artículo 5. Actividades del Centro Nacional de Intelige"
     ]
   ],
   "marquesinas": [
@@ -102873,6 +103173,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title1",
       "art-3",
       "Artículo 3. Modificación de la Ley 40/2002, de 14 de no"
+    ],
+    [
+      "BOE-A-2002-22187",
+      "title2",
+      "art-3",
+      "Artículo 3. Obligaciones del titular del aparcamiento."
     ]
   ],
   "maquinarias": [
@@ -103379,6 +103685,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title3",
       "art-33",
       "Artículo 33. Exacción del impuesto."
+    ],
+    [
+      "BOE-A-2002-9969",
+      "title2",
+      "art-27",
+      "Artículo 27. Exacción del Impuesto."
     ]
   ],
   "manejada": [
@@ -104507,6 +104819,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title3",
       "art-8",
       "Artículo 8. Aprobación de contenedores existentes que n"
+    ],
+    [
+      "BOE-A-2002-20823",
+      "title1",
+      "articulo-primero",
+      "Artículo primero."
     ]
   ],
   "manifestare": [
@@ -104587,6 +104905,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-hipotecaria-en-su-re",
       "Artículo primero. Modificación de la Ley Hipotecaria en"
+    ],
+    [
+      "BOE-A-2002-20823",
+      "title1",
+      "articulo-segundo",
+      "Artículo segundo."
     ]
   ],
   "manifestarlo": [
@@ -106141,6 +106465,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2002-13248",
+      "title1",
+      "art-6",
+      "Artículo 6. Técnico en elaboración de vinos."
     ]
   ],
   "maestro": [
@@ -106563,6 +106893,18 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title3",
       "art-50",
       "Artículo 50. Modificación de la Ley 30/1984, de 2 de ag"
+    ],
+    [
+      "BOE-A-2002-19803",
+      "title1",
+      "art-4",
+      "Artículo 4. Cancillería de la Orden."
+    ],
+    [
+      "BOE-A-2002-19803",
+      "title1",
+      "art-10",
+      "Artículo 10. Expedición de títulos."
     ]
   ],
   "maestros": [
@@ -106847,6 +107189,24 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title3",
       "art-50",
       "Artículo 50. Modificación de la Ley 30/1984, de 2 de ag"
+    ],
+    [
+      "BOE-A-2002-24817",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación de especialidades."
+    ],
+    [
+      "BOE-A-2002-24817",
+      "title1",
+      "art-2",
+      "Artículo 2. Adscripción del profesorado actual."
+    ],
+    [
+      "BOE-A-2002-24817",
+      "title1",
+      "art-3",
+      "Artículo 3. Competencia docente."
     ]
   ],
   "mamparas": [
@@ -108191,6 +108551,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2002-23340",
+      "title2",
+      "art-5",
+      "Artículo 5. Obligaciones de los operadores."
     ]
   ],
   "marquista": [
@@ -108649,6 +109015,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title7",
       "art-88",
       "Artículo 88. Anticipos a favor de los Ayuntamientos por"
+    ],
+    [
+      "BOE-A-2002-25411",
+      "title7",
+      "art-73",
+      "Artículo 73. Anticipos a favor de los Ayuntamientos por"
     ]
   ],
   "marginales": [
@@ -109773,6 +110145,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title2",
       "art-13",
       "Artículo 13. Módulo económico de distribución de fondos"
+    ],
+    [
+      "BOE-A-2002-25411",
+      "title2",
+      "art-13",
+      "Artículo 13. Módulo económico de distribución de fondos"
     ]
   ],
   "matematico": [
@@ -110201,6 +110579,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-de-enjuiciamiento-crim",
       "Artículo único. Modificación de la Ley de Enjuiciamient"
+    ],
+    [
+      "BOE-A-2002-13758",
+      "title7",
+      "art-38",
+      "Artículo 38. Infracciones."
     ]
   ],
   "macro": [
@@ -112625,6 +113009,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2002-17522",
+      "title1",
+      "art-4",
+      "Artículo 4. Representación institucional territorial."
     ]
   ],
   "marismas": [
@@ -113077,6 +113467,36 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title2",
       "art-1",
       "Artículo 1. Naturaleza jurídica."
+    ],
+    [
+      "BOE-A-2002-19803",
+      "title1",
+      "art-2",
+      "Artículo 2. Gran Maestre de la Orden."
+    ],
+    [
+      "BOE-A-2002-19803",
+      "title1",
+      "art-6",
+      "Artículo 6. Consejo de la Orden."
+    ],
+    [
+      "BOE-A-2002-19803",
+      "title1",
+      "art-8",
+      "Artículo 8. Propuestas de concesión."
+    ],
+    [
+      "BOE-A-2002-19803",
+      "title1",
+      "art-10",
+      "Artículo 10. Expedición de títulos."
+    ],
+    [
+      "BOE-A-2002-17522",
+      "title1",
+      "art-1",
+      "Artículo 1. De Su Majestad el Rey."
     ]
   ],
   "maximice": [
@@ -117071,6 +117491,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title3",
       "art-4",
       "Artículo 4. Condiciones básicas de accesibilidad al ser"
+    ],
+    [
+      "BOE-A-2002-13758",
+      "title2",
+      "art-10",
+      "Artículo 10. Información general."
     ]
   ],
   "maliciosas": [
@@ -117517,6 +117943,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title2",
       "art-12",
       "Artículo 12. Equipos y materiales."
+    ],
+    [
+      "BOE-A-2002-18099",
+      "title1",
+      "art-6",
+      "Artículo 6. Equipos y materiales."
     ]
   ],
   "marchamar": [
@@ -118249,6 +118681,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title2",
       "art-27",
       "Artículo 27. Instalaciones radioeléctricas, equipos y a"
+    ],
+    [
+      "BOE-A-2002-13758",
+      "title2",
+      "art-10",
+      "Artículo 10. Información general."
     ]
   ],
   "masculino": [
@@ -118989,6 +119427,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title2",
       "art-17",
       "Artículo 17. Nacimiento, duración y extinción."
+    ],
+    [
+      "BOE-A-2002-20823",
+      "title1",
+      "articulo-cuarto",
+      "Artículo cuarto."
     ]
   ],
   "malnutricion": [
@@ -121551,6 +121995,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title1",
       "art-9",
       "Artículo 9. Características de las cualificaciones de n"
+    ],
+    [
+      "BOE-A-2002-21672",
+      "title1",
+      "art-3",
+      "Artículo 3. Niveles de competencia lingüística acredita"
     ]
   ],
   "maritalmente": [
@@ -121869,6 +122319,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title2",
       "art-11",
       "Artículo 11. Medidas extraordinarias para la dinamizaci"
+    ],
+    [
+      "BOE-A-2002-22542",
+      "title4",
+      "art-26",
+      "Artículo 26. Convocatoria y celebración de las eleccion"
     ]
   ],
   "manchuela": [
@@ -123679,6 +124135,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title6",
       "art-30",
       "Artículo 30. Atribuciones del Decano o Decana."
+    ],
+    [
+      "BOE-A-2003-1211",
+      "title4",
+      "art-21",
+      "Artículo 21. Órganos unipersonales."
     ]
   ],
   "majada": [
@@ -126911,6 +127373,18 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2002-19803",
+      "title1",
+      "art-2",
+      "Artículo 2. Gran Maestre de la Orden."
+    ],
+    [
+      "BOE-A-2002-19803",
+      "title1",
+      "art-5",
+      "Artículo 5. Grados de la Orden."
     ]
   ],
   "malpica": [
@@ -127331,6 +127805,30 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title1",
       "art-7",
       "Artículo 7. Cumplimiento de valores límite de emisión y"
+    ]
+  ],
+  "masaje": [
+    [
+      "BOE-A-2002-19488",
+      "title2",
+      "art-2",
+      "Artículo 2. De los fisioterapeutas."
+    ]
+  ],
+  "maternales": [
+    [
+      "BOE-A-2002-19488",
+      "title2",
+      "art-2",
+      "Artículo 2. De los fisioterapeutas."
+    ]
+  ],
+  "manejable": [
+    [
+      "BOE-A-2002-15766",
+      "title1",
+      "art-5",
+      "Artículo 5. Puesta a disposición de los consumidores de"
     ]
   ]
 };

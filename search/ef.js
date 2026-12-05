@@ -12279,6 +12279,24 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title3",
       "art-33",
       "Artículo 33. Exacción del impuesto."
+    ],
+    [
+      "BOE-A-2002-25411",
+      "title7",
+      "art-79",
+      "Artículo 79. Transferencias a Comunidades Autónomas cor"
+    ],
+    [
+      "BOE-A-2002-9969",
+      "title2",
+      "art-16",
+      "Artículo 16. Lugar de realización de las operaciones."
+    ],
+    [
+      "BOE-A-2002-9969",
+      "title2",
+      "art-28",
+      "Artículo 28. Lugar de realización de las operaciones."
     ]
   ],
   "efectuara": [
@@ -22753,6 +22771,12 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title3",
       "art-11",
       "Artículo 11. Régimen de las ayudas agrarias."
+    ],
+    [
+      "BOE-A-2002-15542",
+      "title3",
+      "art-8",
+      "Artículo 8. Solicitud de autorización."
     ]
   ],
   "efectuarla": [
@@ -24879,6 +24903,12 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title2",
       "art-17",
       "Artículo 17. Funciones."
+    ],
+    [
+      "BOE-A-2002-24244",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-general-de-la-seguri",
+      "Artículo primero. Modificación de la Ley General de la "
     ]
   ],
   "efectuarlas": [
@@ -25023,6 +25053,12 @@ window.BOE_SEARCH_SHARDS["ef"] = {
     [
       "BOE-A-2003-14188",
       "title3",
+      "art-46",
+      "Artículo 46. Obligaciones de información."
+    ],
+    [
+      "BOE-A-2002-9969",
+      "title2",
       "art-46",
       "Artículo 46. Obligaciones de información."
     ]
@@ -25527,6 +25563,12 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title3",
       "art-16",
       "Artículo 16. Modificación de la Ley 43/1995, de 27 de d"
+    ],
+    [
+      "BOE-A-2002-25411",
+      "title7",
+      "art-75",
+      "Artículo 75. Retenciones a practicar a las Entidades lo"
     ]
   ],
   "efluente": [
@@ -26079,6 +26121,12 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title1",
       "art-6",
       "Artículo 6. De los presupuestos de los entes referidos "
+    ],
+    [
+      "BOE-A-2002-25411",
+      "title1",
+      "art-6",
+      "Artículo 6. De los presupuestos de los entes referidos "
     ]
   ],
   "efc": [
@@ -26151,6 +26199,12 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title5",
       "art-67",
       "Artículo 67. Comisión Coordinadora."
+    ],
+    [
+      "BOE-A-2002-9969",
+      "title4",
+      "art-64",
+      "Artículo 64. Funciones de la Comisión de Coordinación y"
     ]
   ],
   "efimero": [
@@ -26347,6 +26401,12 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title7",
       "art-72",
       "Artículo 72. Participación de los municipios en los tri"
+    ],
+    [
+      "BOE-A-2002-25411",
+      "title7",
+      "art-65",
+      "Artículo 65. Participación de los municipios en los tri"
     ]
   ],
   "efp": [

@@ -3073,6 +3073,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title2",
       "art-5",
       "Artículo 5. Información que debe remitirse a la Adminis"
+    ],
+    [
+      "BOE-A-2002-12505",
+      "title1",
+      "art-3",
+      "Artículo 3. Preparación y envío de informes."
     ]
   ],
   "optimas": [
@@ -10279,6 +10285,24 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title2",
       "art-3",
       "Artículo 3. Denominación social."
+    ],
+    [
+      "BOE-A-2002-23340",
+      "title5",
+      "art-15",
+      "Artículo 15. Registro General de Producción Integrada."
+    ],
+    [
+      "BOE-A-2002-25411",
+      "title6",
+      "art-63",
+      "Artículo 63. Cuantificación de la tasa por reserva del "
+    ],
+    [
+      "BOE-A-2002-20196",
+      "title2",
+      "art-4",
+      "Artículo 4. Vocales."
     ]
   ],
   "operador": [
@@ -11501,6 +11525,18 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title3",
       "art-28",
       "Artículo 28. Normativa aplicable y exacción del Impuest"
+    ],
+    [
+      "BOE-A-2003-1211",
+      "title2",
+      "art-6",
+      "Artículo 6. Uniforme profesional."
+    ],
+    [
+      "BOE-A-2002-9855",
+      "title1",
+      "art-2",
+      "Artículo 2. Calificación de los programas."
     ]
   ],
   "operadores": [
@@ -15485,6 +15521,24 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title3",
       "art-8",
       "Artículo 8. Características de las pruebas selectivas."
+    ],
+    [
+      "BOE-A-2002-10183",
+      "title1",
+      "art-5",
+      "Artículo 5. Materias de enseñanza."
+    ],
+    [
+      "BOE-A-2002-10183",
+      "title1",
+      "art-10",
+      "Artículo 10. Contenido de los planes de estudios."
+    ],
+    [
+      "BOE-A-2002-10183",
+      "title1",
+      "art-11",
+      "Artículo 11. Carga lectiva y carga global."
     ]
   ],
   "oportuna": [
@@ -17845,6 +17899,30 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title7",
       "art-72",
       "Artículo 72. Participación de los municipios en los tri"
+    ],
+    [
+      "BOE-A-2002-25411",
+      "title7",
+      "art-65",
+      "Artículo 65. Participación de los municipios en los tri"
+    ],
+    [
+      "BOE-A-2002-13758",
+      "title2",
+      "art-16",
+      "Artículo 16. Responsabilidad de los prestadores de serv"
+    ],
+    [
+      "BOE-A-2002-13758",
+      "title2",
+      "art-17",
+      "Artículo 17. Responsabilidad de los prestadores de serv"
+    ],
+    [
+      "BOE-A-2002-9969",
+      "title3",
+      "art-56",
+      "Artículo 56. Compensaciones."
     ]
   ],
   "optara": [
@@ -21329,6 +21407,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title8",
       "art-97",
       "Artículo 97. Bases y tipos de cotización a la Seguridad"
+    ],
+    [
+      "BOE-A-2002-25411",
+      "title8",
+      "art-81",
+      "Artículo 81. Bases y tipos de cotización a la Seguridad"
     ]
   ],
   "opte": [
@@ -23121,6 +23205,18 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title18",
       "art-65",
       "Artículo 65. Contenidos del Boletín de Información, de "
+    ],
+    [
+      "BOE-A-2002-24154",
+      "title1",
+      "art-9",
+      "Artículo 9. Ponencias de trabajo."
+    ],
+    [
+      "BOE-A-2002-21672",
+      "title1",
+      "art-3",
+      "Artículo 3. Niveles de competencia lingüística acredita"
     ]
   ],
   "oportunidad": [
@@ -26465,6 +26561,48 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title9",
       "art-76",
       "Artículo 76. Denegación y concesión de la protección en"
+    ],
+    [
+      "BOE-A-2002-24906",
+      "title5",
+      "art-97",
+      "Artículo 97. Facultades de los diversos cargos."
+    ],
+    [
+      "BOE-A-2002-13981",
+      "title3",
+      "art-20",
+      "Artículo 20. Examen de oficio y suspensión del expedien"
+    ],
+    [
+      "BOE-A-2002-13981",
+      "title3",
+      "art-23",
+      "Artículo 23. Publicación del registro de la marca."
+    ],
+    [
+      "BOE-A-2002-13981",
+      "title9",
+      "art-46",
+      "Artículo 46. División de la solicitud o del registro de"
+    ],
+    [
+      "BOE-A-2002-10337",
+      "title1",
+      "art-1",
+      "Artículo 1. Principios generales."
+    ],
+    [
+      "BOE-A-2002-10337",
+      "title5",
+      "art-27",
+      "Artículo 27. Normas generales sobre asistencias."
+    ],
+    [
+      "BOE-A-2002-10337",
+      "title5",
+      "art-29",
+      "Artículo 29. Autorización de asistencias por la partici"
     ]
   ],
   "operaran": [
@@ -27483,6 +27621,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title4",
       "art-80",
       "Artículo 80. Medidas de intervención."
+    ],
+    [
+      "BOE-A-2002-24906",
+      "title3",
+      "art-29",
+      "Artículo 29. Sustitución del procurador en determinadas"
     ]
   ],
   "operar": [
@@ -30795,6 +30939,30 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title3",
       "art-33",
       "Artículo 33. Exacción del impuesto."
+    ],
+    [
+      "BOE-A-2002-13758",
+      "title1",
+      "art-2",
+      "Artículo 2. Prestadores de servicios establecidos en Es"
+    ],
+    [
+      "BOE-A-2002-9969",
+      "title2",
+      "art-14",
+      "Artículo 14. Normativa aplicable."
+    ],
+    [
+      "BOE-A-2002-9969",
+      "title2",
+      "art-21",
+      "Artículo 21. Normativa aplicable."
+    ],
+    [
+      "BOE-A-2002-9969",
+      "title2",
+      "art-27",
+      "Artículo 27. Exacción del Impuesto."
     ]
   ],
   "operarse": [
@@ -32149,6 +32317,18 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title14",
       "art-60",
       "Artículo 60. Elecciones de los órganos colegiales."
+    ],
+    [
+      "BOE-A-2002-22542",
+      "title4",
+      "art-27",
+      "Artículo 27. Mesa electoral y desarrollo de la votación"
+    ],
+    [
+      "BOE-A-2002-12994",
+      "title1",
+      "art-8",
+      "Artículo 8. Régimen económico."
     ]
   ],
   "optase": [
@@ -32573,6 +32753,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title1",
       "art-2",
       "Artículo 2. Relaciones con la Administración General de"
+    ],
+    [
+      "BOE-A-2002-9855",
+      "title1",
+      "art-2",
+      "Artículo 2. Calificación de los programas."
     ]
   ],
   "optico": [
@@ -32665,6 +32851,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title6",
       "art-37",
       "Artículo 37. Plazo, forma, contenido y notificación del"
+    ],
+    [
+      "BOE-A-2002-10228",
+      "title1",
+      "art-3",
+      "Artículo 3. Requisitos generales exigibles a los fabric"
     ]
   ],
   "opalo": [
@@ -33445,6 +33637,24 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title3",
       "art-19",
       "Artículo 19. Bases y coordinación de la planificación g"
+    ],
+    [
+      "BOE-A-2002-25411",
+      "title3",
+      "art-19",
+      "Artículo 19. Bases y coordinación de la planificación g"
+    ],
+    [
+      "BOE-A-2002-19488",
+      "title3",
+      "art-8",
+      "Artículo 8. Competencia y funciones."
+    ],
+    [
+      "BOE-A-2002-19488",
+      "title4",
+      "art-49",
+      "Artículo 49. Recurso de alzada."
     ]
   ],
   "oponga": [
@@ -34239,6 +34449,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title6",
       "art-38",
       "Artículo 38. Terminación de las actuaciones."
+    ],
+    [
+      "BOE-A-2002-25411",
+      "title6",
+      "art-63",
+      "Artículo 63. Cuantificación de la tasa por reserva del "
     ]
   ],
   "oponen": [
@@ -34781,6 +34997,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title10",
       "art-43",
       "Artículo 43. Ingresos del colegio."
+    ],
+    [
+      "BOE-A-2002-10183",
+      "title1",
+      "art-9",
+      "Artículo 9. Estructura y relaciones de los planes de es"
     ]
   ],
   "opositor": [
@@ -35759,6 +35981,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title5",
       "art-112",
       "Artículo 112. Modificación de la Ley 3/2001, de 26 de m"
+    ],
+    [
+      "BOE-A-2002-25411",
+      "title5",
+      "art-53",
+      "Artículo 53. Reembolsos del Estado al Instituto de Créd"
     ]
   ],
   "operatividad": [
@@ -37993,6 +38221,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title3",
       "art-9",
       "Artículo 9. Exacción por la Comunidad Foral de Navarra."
+    ],
+    [
+      "BOE-A-2002-9969",
+      "title2",
+      "art-6",
+      "Artículo 6. Normativa aplicable y exacción del Impuesto"
     ]
   ],
   "oponibles": [
@@ -38891,6 +39125,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title3",
       "art-22-ter",
       "Artículo 22 ter. Evaluación de la adquisición de partic"
+    ],
+    [
+      "BOE-A-2002-20823",
+      "title1",
+      "articulo-primero",
+      "Artículo primero."
     ]
   ],
   "optare": [
@@ -39257,6 +39497,18 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title1",
       "art-2",
       "Artículo 2."
+    ],
+    [
+      "BOE-A-2002-13981",
+      "title9",
+      "art-51",
+      "Artículo 51. Impresos normalizados."
+    ],
+    [
+      "BOE-A-2002-9855",
+      "title1",
+      "art-4",
+      "Artículo 4. Características técnicas de la señal óptica"
     ]
   ],
   "opcionales": [
@@ -39693,6 +39945,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title8",
       "art-9-4",
       "Artículo 9. Modelos y tipologías de los precintos."
+    ],
+    [
+      "BOE-A-2002-10183",
+      "title1",
+      "art-5",
+      "Artículo 5. Materias de enseñanza."
     ]
   ],
   "operados": [
@@ -40183,6 +40441,30 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title4",
       "art-40",
       "Artículo 40. Suspensión de procedimientos."
+    ],
+    [
+      "BOE-A-2002-13981",
+      "title3",
+      "art-17",
+      "Artículo 17. Presentación y contenido del escrito de op"
+    ],
+    [
+      "BOE-A-2002-13981",
+      "title3",
+      "art-19",
+      "Artículo 19. Inadmisión o desistimiento de la oposición"
+    ],
+    [
+      "BOE-A-2002-13981",
+      "title3",
+      "art-21",
+      "Artículo 21. Contestación al suspenso."
+    ],
+    [
+      "BOE-A-2002-13981",
+      "title3",
+      "art-21-bis",
+      "Artículo 21 bis. Prueba de uso."
     ]
   ],
   "operabilidad": [
@@ -40931,6 +41213,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title3",
       "art-10",
       "Artículo 10. Obligaciones de las personas embarcadas."
+    ],
+    [
+      "BOE-A-2002-9855",
+      "title1",
+      "art-3",
+      "Artículo 3. Código de señales ópticas."
     ]
   ],
   "optimistas": [
@@ -41984,6 +42272,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
   "opti": [
     [
       "BOE-A-2003-23935",
+      "title1",
+      "art-6",
+      "Artículo 6. De los presupuestos de los entes referidos "
+    ],
+    [
+      "BOE-A-2002-25411",
       "title1",
       "art-6",
       "Artículo 6. De los presupuestos de los entes referidos "

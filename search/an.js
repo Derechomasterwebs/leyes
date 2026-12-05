@@ -8301,6 +8301,24 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title4",
       "art-19",
       "Artículo 19. Funciones del Consejo."
+    ],
+    [
+      "BOE-A-2002-22542",
+      "title3",
+      "art-5",
+      "Artículo 5. Funciones."
+    ],
+    [
+      "BOE-A-2002-22542",
+      "title5",
+      "art-30",
+      "Artículo 30. Derechos de los colegiados."
+    ],
+    [
+      "BOE-A-2002-19488",
+      "title3",
+      "art-14",
+      "Artículo 14. Competencias."
     ]
   ],
   "anuales": [
@@ -15275,6 +15293,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title3",
       "art-11",
       "Artículo 11. Régimen sancionador."
+    ],
+    [
+      "BOE-A-2002-13758",
+      "title7",
+      "art-39-bis",
+      "Artículo 39 bis. Moderación de las sanciones."
     ]
   ],
   "analogicamente": [
@@ -16041,6 +16065,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title2",
       "art-12",
       "Artículo 12. Junta General."
+    ],
+    [
+      "BOE-A-2002-19488",
+      "title3",
+      "art-12",
+      "Artículo 12. Reuniones."
     ]
   ],
   "analizar": [
@@ -19609,6 +19639,18 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title7",
       "art-88",
       "Artículo 88. Anticipos a favor de los Ayuntamientos por"
+    ],
+    [
+      "BOE-A-2002-25411",
+      "title7",
+      "art-73",
+      "Artículo 73. Anticipos a favor de los Ayuntamientos por"
+    ],
+    [
+      "BOE-A-2002-10573",
+      "title2",
+      "art-10",
+      "Artículo 10. Anticipos."
     ]
   ],
   "animales": [
@@ -22581,6 +22623,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-6",
       "Artículo 6. Información del desarrollo del proyecto."
+    ],
+    [
+      "BOE-A-2002-15456",
+      "title2",
+      "art-5",
+      "Artículo 5. Comunicación de la propuesta de requerimien"
     ]
   ],
   "anuncios": [
@@ -31015,6 +31063,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title3",
       "art-26",
       "Artículo 26. Baja en la colegiación."
+    ],
+    [
+      "BOE-A-2002-10337",
+      "title4",
+      "art-23",
+      "Artículo 23. Tipos de traslados e indemnización corresp"
     ]
   ],
   "anticipos": [
@@ -33601,6 +33655,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-7",
       "Artículo 7. Cumplimiento de valores límite de emisión y"
+    ],
+    [
+      "BOE-A-2002-25411",
+      "title4",
+      "art-42",
+      "Artículo 42. Limitación del importe de la revalorizació"
     ]
   ],
   "anulabilidad": [
@@ -33807,6 +33867,18 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title13",
       "art-58",
       "Artículo 58. Nulidad y anulabilidad de los actos de los"
+    ],
+    [
+      "BOE-A-2002-24906",
+      "title5",
+      "art-115",
+      "Artículo 115. Nulidad y anulación de actos."
+    ],
+    [
+      "BOE-A-2002-22542",
+      "title8",
+      "art-42",
+      "Artículo 42. Nulidad y anulabilidad."
     ]
   ],
   "aneja": [
@@ -34141,6 +34213,24 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title6",
       "art-63",
       "Artículo 63. Cuantificación de la tasa por reserva del "
+    ],
+    [
+      "BOE-A-2002-25411",
+      "title6",
+      "art-63",
+      "Artículo 63. Cuantificación de la tasa por reserva del "
+    ],
+    [
+      "BOE-A-2002-20196",
+      "title2",
+      "art-4",
+      "Artículo 4. Vocales."
+    ],
+    [
+      "BOE-A-2002-20196",
+      "title3",
+      "art-13",
+      "Artículo 13. Comisión Permanente."
     ]
   ],
   "anormal": [
@@ -42109,6 +42199,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-1",
       "Artículo 1. Departamentos ministeriales competentes."
+    ],
+    [
+      "BOE-A-2002-25411",
+      "title4",
+      "art-39",
+      "Artículo 39. Limitación del señalamiento inicial de las"
     ]
   ],
   "antiguo": [
@@ -42801,6 +42897,24 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-2",
       "Artículo 2. La colección."
+    ],
+    [
+      "BOE-A-2002-19488",
+      "title3",
+      "art-30",
+      "Artículo 30. Reprobación."
+    ],
+    [
+      "BOE-A-2002-19488",
+      "title3",
+      "art-31",
+      "Artículo 31. Censura."
+    ],
+    [
+      "BOE-A-2002-17522",
+      "title1",
+      "art-3",
+      "Artículo 3. Del Jefe del Estado Mayor de la Defensa y d"
     ]
   ],
   "analoga": [
@@ -45077,6 +45191,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title2",
       "art-7",
       "Artículo 7. Composición."
+    ],
+    [
+      "BOE-A-2002-20823",
+      "title1",
+      "articulo-primero",
+      "Artículo primero."
     ]
   ],
   "analogo": [
@@ -48131,6 +48251,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title2",
       "art-13",
       "Artículo 13. Módulo económico de distribución de fondos"
+    ],
+    [
+      "BOE-A-2002-25411",
+      "title2",
+      "art-13",
+      "Artículo 13. Módulo económico de distribución de fondos"
     ]
   ],
   "anticipo": [
@@ -49797,6 +49923,18 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title3",
       "art-17",
       "Artículo 17. Efectos de la presentación de la demanda."
+    ],
+    [
+      "BOE-A-2002-13981",
+      "title9",
+      "art-43",
+      "Artículo 43. Modificación de la solicitud o del registr"
+    ],
+    [
+      "BOE-A-2002-13981",
+      "title9",
+      "art-52",
+      "Artículo 52. Forma y contenido del Registro de Marcas."
     ]
   ],
   "anejas": [
@@ -51945,6 +52083,18 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title7",
       "art-49",
       "Artículo 49. Nulidad de los actos de los órganos colegi"
+    ],
+    [
+      "BOE-A-2003-1211",
+      "title7",
+      "art-36",
+      "Artículo 36. Actos nulos de pleno derecho y actos anula"
+    ],
+    [
+      "BOE-A-2002-22542",
+      "title8",
+      "art-42",
+      "Artículo 42. Nulidad y anulabilidad."
     ]
   ],
   "anormalmente": [
@@ -52513,6 +52663,18 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title3",
       "art-12",
       "Artículo 12. Plazo de toma de posesión."
+    ],
+    [
+      "BOE-A-2002-24906",
+      "title3",
+      "art-50",
+      "Artículo 50. Publicación de la baja."
+    ],
+    [
+      "BOE-A-2002-22542",
+      "title4",
+      "art-26",
+      "Artículo 26. Convocatoria y celebración de las eleccion"
     ]
   ],
   "anadido": [
@@ -53911,6 +54073,18 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2002-19803",
+      "title1",
+      "art-6",
+      "Artículo 6. Consejo de la Orden."
+    ],
+    [
+      "BOE-A-2002-18099",
+      "title1",
+      "art-26",
+      "Artículo 26. Normas de referencia."
     ]
   ],
   "anormales": [
@@ -54473,6 +54647,18 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-5",
       "Artículo 5. Sistema de calificaciones."
+    ],
+    [
+      "BOE-A-2002-17870",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2002-13981",
+      "title2",
+      "art-2",
+      "Artículo 2. Representación de la marca."
     ]
   ],
   "anunciados": [
@@ -55309,6 +55495,18 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title3",
       "art-5",
       "Artículo 5. Comisión repetida de infracciones tributari"
+    ],
+    [
+      "BOE-A-2003-1211",
+      "title6",
+      "art-32",
+      "Artículo 32. Prescripción de infracciones y sanciones. "
+    ],
+    [
+      "BOE-A-2002-19488",
+      "title5",
+      "art-57",
+      "Artículo 57. Prescripción de infracciones y sanciones. "
     ]
   ],
   "anonimato": [
@@ -56929,6 +57127,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title2",
       "art-12",
       "Artículo 12. Modificación del Código Civil en materia d"
+    ],
+    [
+      "BOE-A-2002-24045",
+      "title2",
+      "art-21",
+      "Artículo 21. Comisión de Profesores. Composición."
     ]
   ],
   "anticipadas": [
@@ -58437,6 +58641,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title2",
       "art-8",
       "Artículo 8. Definiciones."
+    ],
+    [
+      "BOE-A-2002-10228",
+      "title1",
+      "art-3",
+      "Artículo 3. Requisitos generales exigibles a los fabric"
     ]
   ],
   "anadira": [
@@ -60165,6 +60375,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title6",
       "art-66",
       "Artículo 66. Ejecución de las resoluciones administrati"
+    ],
+    [
+      "BOE-A-2002-22542",
+      "title4",
+      "art-27",
+      "Artículo 27. Mesa electoral y desarrollo de la votación"
     ]
   ],
   "antisemitas": [
@@ -61721,6 +61937,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title2",
       "art-17",
       "Artículo 17. Funciones."
+    ],
+    [
+      "BOE-A-2002-17522",
+      "title1",
+      "art-3",
+      "Artículo 3. Del Jefe del Estado Mayor de la Defensa y d"
     ]
   ],
   "andalucia": [
@@ -64857,6 +65079,18 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-10",
       "Artículo 10. Contenido."
+    ],
+    [
+      "BOE-A-2002-23340",
+      "title2",
+      "art-4",
+      "Artículo 4. Inscripción y registro de los operadores."
+    ],
+    [
+      "BOE-A-2002-15456",
+      "title2",
+      "art-6",
+      "Artículo 6. Supuestos de paralización."
     ]
   ],
   "ancianidad": [
@@ -68271,6 +68505,18 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-4",
       "Artículo 4. Jubilación parcial."
+    ],
+    [
+      "BOE-A-2002-23037",
+      "title3",
+      "art-9",
+      "Artículo 9. Concepto."
+    ],
+    [
+      "BOE-A-2002-23037",
+      "title3",
+      "art-10",
+      "Artículo 10. Beneficiarios."
     ]
   ],
   "anexa": [
@@ -68865,6 +69111,54 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title5",
       "art-38",
       "Artículo 38. Concurrencia de procedimientos penales, ad"
+    ],
+    [
+      "BOE-A-2002-24906",
+      "title3",
+      "art-8",
+      "Artículo 8. Condiciones generales para ser procurador."
+    ],
+    [
+      "BOE-A-2002-24906",
+      "title4",
+      "art-67",
+      "Artículo 67. Infracciones leves."
+    ],
+    [
+      "BOE-A-2002-24906",
+      "title5",
+      "art-111",
+      "Artículo 111. Facultades del Consejo General."
+    ],
+    [
+      "BOE-A-2002-24906",
+      "title5",
+      "art-112",
+      "Artículo 112. Recursos económicos del Consejo General."
+    ],
+    [
+      "BOE-A-2002-24906",
+      "title5",
+      "art-113",
+      "Artículo 113. Composición y funcionamiento."
+    ],
+    [
+      "BOE-A-2002-20823",
+      "title1",
+      "articulo-primero",
+      "Artículo primero."
+    ],
+    [
+      "BOE-A-2002-15090",
+      "title3",
+      "art-3",
+      "Artículo 3. Requisitos."
+    ],
+    [
+      "BOE-A-2002-13981",
+      "title10",
+      "art-61",
+      "Artículo 61. Examen de fondo de la solicitud de nulidad"
     ]
   ],
   "andamios": [
@@ -69231,6 +69525,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-7",
       "Artículo 7. Evaluación de los peligros para el medio am"
+    ],
+    [
+      "BOE-A-2002-24906",
+      "title3",
+      "art-16",
+      "Artículo 16. Procuradores no ejercientes."
     ]
   ],
   "antieconomicos": [
@@ -70005,6 +70305,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title7",
       "art-90",
       "Artículo 90. Información a suministrar por las corporac"
+    ],
+    [
+      "BOE-A-2002-25411",
+      "title7",
+      "art-74",
+      "Artículo 74. Información a suministrar por las Corporac"
     ]
   ],
   "analcoholica": [
@@ -70779,6 +71085,36 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title6",
       "art-56",
       "Artículo 56. Pasadores de las Cruces del Mérito Militar"
+    ],
+    [
+      "BOE-A-2002-25411",
+      "title6",
+      "art-63",
+      "Artículo 63. Cuantificación de la tasa por reserva del "
+    ],
+    [
+      "BOE-A-2002-19803",
+      "title1",
+      "art-11",
+      "Artículo 11. Descripción de insignias."
+    ],
+    [
+      "BOE-A-2002-15090",
+      "title7",
+      "art-14",
+      "Artículo 14. Descripción de las condecoraciones corresp"
+    ],
+    [
+      "BOE-A-2002-15090",
+      "title7",
+      "art-15",
+      "Artículo 15. Pasadores de las condecoraciones."
+    ],
+    [
+      "BOE-A-2002-13981",
+      "title2",
+      "art-2",
+      "Artículo 2. Representación de la marca."
     ]
   ],
   "anclajes": [
@@ -71061,6 +71397,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title7",
       "art-97",
       "Artículo 97. Organización, edición y distribución."
+    ],
+    [
+      "BOE-A-2002-19488",
+      "title3",
+      "art-34",
+      "Artículo 34. Condiciones de elegibilidad y derecho al v"
     ]
   ],
   "anunciar": [
@@ -72093,6 +72435,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title2",
       "art-7",
       "Artículo 7. Requisitos de bienestar animal de las explo"
+    ],
+    [
+      "BOE-A-2002-23340",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "anadidas": [
@@ -72209,6 +72557,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title3",
       "art-34",
       "Artículo 34. Requisitos de los transformadores."
+    ],
+    [
+      "BOE-A-2002-17870",
+      "title1",
+      "art-2",
+      "Artículo 2. Condiciones de uso."
     ]
   ],
   "analiticas": [
@@ -73151,6 +73505,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title4",
       "art-16",
       "Artículo 16. Condecoración de la Cruz de Guerra."
+    ],
+    [
+      "BOE-A-2002-15090",
+      "title7",
+      "art-14",
+      "Artículo 14. Descripción de las condecoraciones corresp"
     ]
   ],
   "anunciaran": [
@@ -73815,6 +74175,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-3",
       "Artículo 3. Valores mensuales de los consumos de refere"
+    ],
+    [
+      "BOE-A-2002-25411",
+      "title7",
+      "art-66",
+      "Artículo 66. Participación de las provincias, Comunidad"
     ]
   ],
   "anotando": [
@@ -74941,6 +75307,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title2",
       "art-9",
       "Artículo 9. Espíritu de sacrificio."
+    ],
+    [
+      "BOE-A-2002-24906",
+      "title4",
+      "art-58",
+      "Artículo 58. Firma al solo efecto de la representación."
     ]
   ],
   "anoten": [
@@ -75051,6 +75423,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-1",
       "Artículo segundo. Modificaciones del Reglamento del Imp"
+    ],
+    [
+      "BOE-A-2002-23340",
+      "title2",
+      "art-5",
+      "Artículo 5. Obligaciones de los operadores."
     ]
   ],
   "anzuelos": [
@@ -75789,6 +76167,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title4",
       "art-46",
       "Artículo 46. Ejercicio del voto y escrutinio."
+    ],
+    [
+      "BOE-A-2002-22542",
+      "title4",
+      "art-27",
+      "Artículo 27. Mesa electoral y desarrollo de la votación"
     ]
   ],
   "anverso": [
@@ -75971,6 +76355,18 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title6",
       "art-53",
       "Artículo 53. Descripción de las condecoraciones corresp"
+    ],
+    [
+      "BOE-A-2002-19803",
+      "title1",
+      "art-11",
+      "Artículo 11. Descripción de insignias."
+    ],
+    [
+      "BOE-A-2002-15090",
+      "title7",
+      "art-14",
+      "Artículo 14. Descripción de las condecoraciones corresp"
     ]
   ],
   "anotandolo": [
@@ -76663,6 +77059,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title6",
       "art-63",
       "Artículo 63. Cuantificación de la tasa por reserva del "
+    ],
+    [
+      "BOE-A-2002-25411",
+      "title6",
+      "art-63",
+      "Artículo 63. Cuantificación de la tasa por reserva del "
     ]
   ],
   "antedicha": [
@@ -76851,6 +77253,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title7",
       "art-96",
       "Artículo 96. Fondos de Compensación Interterritorial."
+    ],
+    [
+      "BOE-A-2002-25411",
+      "title7",
+      "art-80",
+      "Artículo 80. Fondos de Compensación Interterritorial."
     ]
   ],
   "analogias": [
@@ -77660,6 +78068,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
     ],
     [
       "BOE-A-2003-23935",
+      "title6",
+      "art-63",
+      "Artículo 63. Cuantificación de la tasa por reserva del "
+    ],
+    [
+      "BOE-A-2002-25411",
       "title6",
       "art-63",
       "Artículo 63. Cuantificación de la tasa por reserva del "
@@ -81517,6 +81931,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title2",
       "art-15",
       "Artículo 15. Suspensión del encuentro o prueba y desalo"
+    ],
+    [
+      "BOE-A-2002-22542",
+      "title4",
+      "art-28",
+      "Artículo 28. Escrutinio y proclamación del resultado."
     ]
   ],
   "antidiscriminatorios": [
@@ -81803,6 +82223,36 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-9",
       "Artículo 9. Etiquetado."
+    ]
+  ],
+  "anil": [
+    [
+      "BOE-A-2002-19803",
+      "title1",
+      "art-11",
+      "Artículo 11. Descripción de insignias."
+    ]
+  ],
+  "anudadas": [
+    [
+      "BOE-A-2002-19803",
+      "title1",
+      "art-11",
+      "Artículo 11. Descripción de insignias."
+    ]
+  ],
+  "anterioridades": [
+    [
+      "BOE-A-2002-13981",
+      "title3",
+      "art-15",
+      "Artículo 15. Búsqueda de anterioridades."
+    ],
+    [
+      "BOE-A-2002-13981",
+      "title3",
+      "art-16",
+      "Artículo 16. Publicación de la solicitud."
     ]
   ]
 };

@@ -39,6 +39,30 @@ window.BOE_SEARCH_SHARDS["rr"] = {
       "title4",
       "art-65",
       "Artículo 65. Ajustes por impuestos indirectos."
+    ],
+    [
+      "BOE-A-2002-9969",
+      "title3",
+      "art-53",
+      "Artículo 53. Ajuste a consumo en el Impuesto sobre el V"
+    ],
+    [
+      "BOE-A-2002-9969",
+      "title3",
+      "art-54",
+      "Artículo 54. Ajuste a consumo en los Impuestos Especial"
+    ],
+    [
+      "BOE-A-2002-9969",
+      "title3",
+      "art-54-bis",
+      "Artículo 54 bis. Ajuste a consumo por el impuesto espec"
+    ],
+    [
+      "BOE-A-2002-9969",
+      "title3",
+      "art-54-ter",
+      "Artículo 54 ter. Ajuste a consumo por el Impuesto sobre"
     ]
   ],
   "rrtc": [
@@ -47,6 +71,30 @@ window.BOE_SEARCH_SHARDS["rr"] = {
       "title4",
       "art-65",
       "Artículo 65. Ajustes por impuestos indirectos."
+    ],
+    [
+      "BOE-A-2002-9969",
+      "title3",
+      "art-53",
+      "Artículo 53. Ajuste a consumo en el Impuesto sobre el V"
+    ],
+    [
+      "BOE-A-2002-9969",
+      "title3",
+      "art-54",
+      "Artículo 54. Ajuste a consumo en los Impuestos Especial"
+    ],
+    [
+      "BOE-A-2002-9969",
+      "title3",
+      "art-54-bis",
+      "Artículo 54 bis. Ajuste a consumo por el impuesto espec"
+    ],
+    [
+      "BOE-A-2002-9969",
+      "title3",
+      "art-54-ter",
+      "Artículo 54 ter. Ajuste a consumo por el Impuesto sobre"
     ]
   ],
   "rra": [
@@ -71,6 +119,40 @@ window.BOE_SEARCH_SHARDS["rr"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ]
+  ],
+  "rrvd": [
+    [
+      "BOE-A-2002-9969",
+      "title3",
+      "art-53",
+      "Artículo 53. Ajuste a consumo en el Impuesto sobre el V"
+    ]
+  ],
+  "rrpv": [
+    [
+      "BOE-A-2002-9969",
+      "title3",
+      "art-53",
+      "Artículo 53. Ajuste a consumo en el Impuesto sobre el V"
+    ],
+    [
+      "BOE-A-2002-9969",
+      "title3",
+      "art-54",
+      "Artículo 54. Ajuste a consumo en los Impuestos Especial"
+    ],
+    [
+      "BOE-A-2002-9969",
+      "title3",
+      "art-54-bis",
+      "Artículo 54 bis. Ajuste a consumo por el impuesto espec"
+    ],
+    [
+      "BOE-A-2002-9969",
+      "title3",
+      "art-54-ter",
+      "Artículo 54 ter. Ajuste a consumo por el Impuesto sobre"
     ]
   ]
 };

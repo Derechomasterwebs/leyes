@@ -7,6 +7,12 @@ window.BOE_SEARCH_SHARDS["oj"] = {
       "title4",
       "art-280",
       "Artículo 280."
+    ],
+    [
+      "BOE-A-2002-19803",
+      "title1",
+      "art-11",
+      "Artículo 11. Descripción de insignias."
     ]
   ],
   "ojos": [

@@ -1575,6 +1575,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title1",
       "art-5",
       "Artículo 5. Trazabilidad."
+    ],
+    [
+      "BOE-A-2002-20823",
+      "title1",
+      "articulo-primero",
+      "Artículo primero."
     ]
   ],
   "piensos": [
@@ -3419,6 +3425,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title2",
       "art-21",
       "Artículo 21. Receptores NAVTEX y de llamada a grupos (L"
+    ],
+    [
+      "BOE-A-2002-15090",
+      "title4",
+      "art-6",
+      "Artículo 6. Tramitación de las solicitudes."
     ]
   ],
   "piden": [
@@ -3879,6 +3891,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title6",
       "art-116",
       "Artículo 116. Financiación ajena de las SGIIC."
+    ],
+    [
+      "BOE-A-2002-24906",
+      "title5",
+      "art-111",
+      "Artículo 111. Facultades del Consejo General."
     ]
   ],
   "pidiese": [
@@ -5321,6 +5339,84 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title1",
       "art-5",
       "Artículo 5. Presentación de solicitudes."
+    ],
+    [
+      "BOE-A-2003-1211",
+      "title1",
+      "articulo-unico-aprobacion-de-los-estatutos-generales",
+      "Artículo único. Aprobación de los Estatutos generales."
+    ],
+    [
+      "BOE-A-2003-1211",
+      "title2",
+      "art-1",
+      "Artículo 1. Configuración y naturaleza jurídica del Col"
+    ],
+    [
+      "BOE-A-2003-1211",
+      "title2",
+      "art-2",
+      "Artículo 2. Ámbito del Colegio."
+    ],
+    [
+      "BOE-A-2003-1211",
+      "title2",
+      "art-3",
+      "Artículo 3. Relación con las Administraciones."
+    ],
+    [
+      "BOE-A-2003-1211",
+      "title2",
+      "art-4",
+      "Artículo 4. Fines esenciales."
+    ],
+    [
+      "BOE-A-2003-1211",
+      "title2",
+      "art-6",
+      "Artículo 6. Uniforme profesional."
+    ],
+    [
+      "BOE-A-2003-1211",
+      "title3",
+      "art-7",
+      "Artículo 7. Condiciones de ingreso en el Colegio."
+    ],
+    [
+      "BOE-A-2003-1211",
+      "title3",
+      "art-8",
+      "Artículo 8. Procedimiento de incorporación."
+    ],
+    [
+      "BOE-A-2003-1211",
+      "title3",
+      "art-11",
+      "Artículo 11. Derechos."
+    ],
+    [
+      "BOE-A-2003-1211",
+      "title4",
+      "art-18",
+      "Artículo 18. Órganos colegiales."
+    ],
+    [
+      "BOE-A-2003-1211",
+      "title5",
+      "art-25",
+      "Artículo 25. Recursos económicos."
+    ],
+    [
+      "BOE-A-2003-1211",
+      "title5",
+      "art-27",
+      "Artículo 27. Régimen presupuestario."
+    ],
+    [
+      "BOE-A-2003-1211",
+      "title7",
+      "art-35",
+      "Artículo 35. Normas aplicables."
     ]
   ],
   "piedras": [
@@ -6871,6 +6967,18 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title7",
       "art-87",
       "Artículo 87. Otras subvenciones a las entidades locales"
+    ],
+    [
+      "BOE-A-2002-25411",
+      "title7",
+      "art-71",
+      "Artículo 71. Otras subvenciones a las Entidades Locales"
+    ],
+    [
+      "BOE-A-2002-25411",
+      "title7",
+      "art-78",
+      "Artículo 78. Aplicación del Fondo de Garantía del siste"
     ]
   ],
   "piscinas": [
@@ -7053,6 +7161,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title4",
       "art-12",
       "Artículo 12. Exigencias básicas de seguridad de utiliza"
+    ],
+    [
+      "BOE-A-2002-18099",
+      "title1",
+      "art-11",
+      "Artículo 11. Locales de características especiales."
     ]
   ],
   "pivat": [
@@ -9601,6 +9715,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title4",
       "art-16",
       "Artículo 16. Ámbito y domicilio."
+    ],
+    [
+      "BOE-A-2002-20823",
+      "title1",
+      "articulo-primero",
+      "Artículo primero."
     ]
   ],
   "pide": [
@@ -9813,6 +9933,18 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title4",
       "art-32",
       "Artículo 32. Aplazamiento de la publicación."
+    ],
+    [
+      "BOE-A-2002-20823",
+      "title1",
+      "articulo-segundo",
+      "Artículo segundo."
+    ],
+    [
+      "BOE-A-2002-13981",
+      "title4",
+      "art-26",
+      "Artículo 26. Presentación y contenido de la solicitud d"
     ]
   ],
   "pidiera": [
@@ -9851,6 +9983,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title1",
       "articulo-sexto",
       "Artículo sexto."
+    ],
+    [
+      "BOE-A-2002-20823",
+      "title1",
+      "articulo-primero",
+      "Artículo primero."
     ]
   ],
   "pignorados": [
@@ -12419,6 +12557,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2002-19803",
+      "title1",
+      "art-11",
+      "Artículo 11. Descripción de insignias."
     ]
   ],
   "piel": [
@@ -14891,6 +15035,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title1",
       "art-5",
       "Artículo 5. Instalación y puesta en servicio."
+    ],
+    [
+      "BOE-A-2002-19803",
+      "title1",
+      "art-11",
+      "Artículo 11. Descripción de insignias."
     ]
   ],
   "piezometrica": [
@@ -16961,6 +17111,18 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title7",
       "art-3-3",
       "Artículo 3. Requisitos esenciales."
+    ],
+    [
+      "BOE-A-2002-9576",
+      "title1",
+      "art-1",
+      "Artículo 1. Aprobación."
+    ],
+    [
+      "BOE-A-2002-9576",
+      "title1",
+      "art-2",
+      "Artículo 2. Régimen sancionador."
     ]
   ],
   "pistacia": [
@@ -18003,6 +18165,14 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ]
+  ],
+  "pigno": [
+    [
+      "BOE-A-2002-24906",
+      "title5",
+      "art-111",
+      "Artículo 111. Facultades del Consejo General."
     ]
   ]
 };

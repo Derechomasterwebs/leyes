@@ -2213,6 +2213,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title1",
       "art-18",
       "Artículo 18. Convenios de colaboración con las entidade"
+    ],
+    [
+      "BOE-A-2002-21671",
+      "title7",
+      "art-18",
+      "Artículo 18. Régimen de contratación."
     ]
   ],
   "uniformes": [
@@ -2665,6 +2671,18 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2002-23340",
+      "title5",
+      "art-14",
+      "Artículo 14. Funciones de la Comisión."
+    ],
+    [
+      "BOE-A-2002-19803",
+      "title1",
+      "art-11",
+      "Artículo 11. Descripción de insignias."
     ]
   ],
   "unicamente": [
@@ -14389,6 +14407,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title2",
       "art-38",
       "Artículo 38. Modificaciones de la Ley 13/1982, de 7 de "
+    ],
+    [
+      "BOE-A-2002-25411",
+      "title3",
+      "art-34",
+      "Artículo 34. Requisitos para la determinación o modific"
     ]
   ],
   "unilaterales": [
@@ -17227,6 +17251,18 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title4",
       "art-20",
       "Artículo 20. Funcionamiento."
+    ],
+    [
+      "BOE-A-2002-19488",
+      "title3",
+      "art-21",
+      "Artículo 21. Del Secretario general."
+    ],
+    [
+      "BOE-A-2002-9969",
+      "title4",
+      "art-61",
+      "Artículo 61. Composición y acuerdos."
     ]
   ],
   "unidas": [
@@ -18971,6 +19007,18 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title7",
       "art-59",
       "Artículo 59. Principios generales."
+    ],
+    [
+      "BOE-A-2002-25419",
+      "title1",
+      "art-4",
+      "Artículo 4. Determinación de los costes previstos para "
+    ],
+    [
+      "BOE-A-2002-25411",
+      "title6",
+      "art-63",
+      "Artículo 63. Cuantificación de la tasa por reserva del "
     ]
   ],
   "universalidad": [
@@ -22773,6 +22821,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title6",
       "art-51",
       "Artículo 51. Descripción común y uso de las condecoraci"
+    ],
+    [
+      "BOE-A-2002-24906",
+      "title3",
+      "art-44",
+      "Artículo 44. Representación en el supuesto de asistenci"
     ]
   ],
   "unido": [
@@ -23321,6 +23375,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title2",
       "art-9",
       "Artículo 9. Premoriencia del marido."
+    ],
+    [
+      "BOE-A-2002-20823",
+      "title1",
+      "articulo-primero",
+      "Artículo primero."
     ]
   ],
   "unipersonales": [
@@ -23977,6 +24037,60 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title2",
       "art-27-bis",
       "Artículo 27 bis. Montes de socios."
+    ],
+    [
+      "BOE-A-2003-1211",
+      "title4",
+      "art-21",
+      "Artículo 21. Órganos unipersonales."
+    ],
+    [
+      "BOE-A-2002-21671",
+      "title4",
+      "art-5",
+      "Artículo 5. Órganos de gobierno."
+    ],
+    [
+      "BOE-A-2002-19488",
+      "title3",
+      "art-9",
+      "Artículo 9. Composición del Consejo General."
+    ],
+    [
+      "BOE-A-2002-19488",
+      "title3",
+      "art-26",
+      "Artículo 26. Posibilidad de remuneración de los cargos "
+    ],
+    [
+      "BOE-A-2002-19488",
+      "title3",
+      "art-27",
+      "Artículo 27. Duración y causas de cese de los cargos un"
+    ],
+    [
+      "BOE-A-2002-19488",
+      "title3",
+      "art-30",
+      "Artículo 30. Reprobación."
+    ],
+    [
+      "BOE-A-2002-19488",
+      "title3",
+      "art-32",
+      "Artículo 32. Normativa aplicable."
+    ],
+    [
+      "BOE-A-2002-19488",
+      "title3",
+      "art-34",
+      "Artículo 34. Condiciones de elegibilidad y derecho al v"
+    ],
+    [
+      "BOE-A-2002-19488",
+      "title3",
+      "art-39",
+      "Artículo 39. Ausencia y desplazamientos de los cargos d"
     ]
   ],
   "unspsc": [
@@ -25387,6 +25501,24 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2002-19803",
+      "title1",
+      "art-11",
+      "Artículo 11. Descripción de insignias."
+    ],
+    [
+      "BOE-A-2002-18099",
+      "title1",
+      "art-14",
+      "Artículo 14. Especificaciones particulares y Proyectos "
+    ],
+    [
+      "BOE-A-2002-15090",
+      "title5",
+      "art-9",
+      "Artículo 9. Uso y empleo de las condecoraciones de la C"
     ]
   ],
   "univoca": [
@@ -29905,6 +30037,36 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title1",
       "art-9",
       "Artículo 9. Etiquetado."
+    ],
+    [
+      "BOE-A-2002-23340",
+      "title2",
+      "art-8",
+      "Artículo 8. Fomento de la producción integrada."
+    ],
+    [
+      "BOE-A-2002-25411",
+      "title8",
+      "art-81",
+      "Artículo 81. Bases y tipos de cotización a la Seguridad"
+    ],
+    [
+      "BOE-A-2002-20823",
+      "title1",
+      "articulo-primero",
+      "Artículo primero."
+    ],
+    [
+      "BOE-A-2002-20823",
+      "title1",
+      "articulo-segundo",
+      "Artículo segundo."
+    ],
+    [
+      "BOE-A-2002-18099",
+      "title1",
+      "art-14",
+      "Artículo 14. Especificaciones particulares y Proyectos "
     ]
   ],
   "unificar": [
@@ -30587,6 +30749,18 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title1",
       "art-7",
       "Artículo 7. Medidas provisionales."
+    ],
+    [
+      "BOE-A-2002-20823",
+      "title1",
+      "articulo-primero",
+      "Artículo primero."
+    ],
+    [
+      "BOE-A-2002-19803",
+      "title1",
+      "art-11",
+      "Artículo 11. Descripción de insignias."
     ]
   ],
   "unidos": [
@@ -31141,6 +31315,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title6",
       "art-16",
       "Artículo 16. Etiquetado."
+    ],
+    [
+      "BOE-A-2002-25411",
+      "title7",
+      "art-71",
+      "Artículo 71. Otras subvenciones a las Entidades Locales"
     ]
   ],
   "unificadas": [
@@ -31479,6 +31659,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title5",
       "art-32",
       "Artículo 32. Atribuciones del Decano-Presidente."
+    ],
+    [
+      "BOE-A-2002-19488",
+      "title3",
+      "art-23",
+      "Artículo 23. Del Tesorero."
     ]
   ],
   "unipersonal": [
@@ -31973,6 +32159,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title2",
       "art-11",
       "Artículo 11. Junta de Gobierno."
+    ],
+    [
+      "BOE-A-2002-19488",
+      "title3",
+      "art-29",
+      "Artículo 29. Cuestión de confianza."
     ]
   ],
   "unifican": [
@@ -32629,6 +32821,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title5",
       "art-17",
       "Artículo 17. Solicitud para la constitución de una red "
+    ],
+    [
+      "BOE-A-2002-18099",
+      "title1",
+      "art-19",
+      "Artículo 19. Información a los usuarios."
     ]
   ],
   "universo": [
@@ -32831,6 +33029,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title4",
       "art-21",
       "Artículo 21. Organización de la información sobre Delim"
+    ],
+    [
+      "BOE-A-2002-18099",
+      "title1",
+      "art-15",
+      "Artículo 15. Acometidas e instalaciones de enlace."
     ]
   ],
   "unicliente": [
@@ -33107,6 +33311,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title1",
       "art-3",
       "Artículo 3. Dirección General de Ordenación de la Segur"
+    ],
+    [
+      "BOE-A-2002-25419",
+      "title1",
+      "art-4",
+      "Artículo 4. Determinación de los costes previstos para "
     ]
   ],
   "unid": [
@@ -33166,6 +33376,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
     ],
     [
       "BOE-A-2003-23935",
+      "title6",
+      "art-63",
+      "Artículo 63. Cuantificación de la tasa por reserva del "
+    ],
+    [
+      "BOE-A-2002-25411",
       "title6",
       "art-63",
       "Artículo 63. Cuantificación de la tasa por reserva del "
@@ -33787,6 +34003,30 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title4",
       "art-24",
       "Artículo 24. Derecho de Prioridad Unionista."
+    ],
+    [
+      "BOE-A-2002-13981",
+      "title2",
+      "art-6",
+      "Artículo 6. Reivindicación del derecho de prioridad uni"
+    ],
+    [
+      "BOE-A-2002-13981",
+      "title3",
+      "art-16",
+      "Artículo 16. Publicación de la solicitud."
+    ],
+    [
+      "BOE-A-2002-13981",
+      "title3",
+      "art-23",
+      "Artículo 23. Publicación del registro de la marca."
+    ],
+    [
+      "BOE-A-2002-13981",
+      "title9",
+      "art-52",
+      "Artículo 52. Forma y contenido del Registro de Marcas."
     ]
   ],
   "unionistas": [
@@ -33811,6 +34051,14 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title3",
       "art-50",
       "Artículo 50. Modificación de la Ley 30/1984, de 2 de ag"
+    ]
+  ],
+  "uniformar": [
+    [
+      "BOE-A-2002-21672",
+      "title1",
+      "art-1",
+      "Artículo 1. Niveles de los diplomas y atribución de com"
     ]
   ]
 };

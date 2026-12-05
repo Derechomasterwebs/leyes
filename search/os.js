@@ -3685,6 +3685,12 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title5",
       "art-39",
       "Artículo 39. De las garantías."
+    ],
+    [
+      "BOE-A-2002-10337",
+      "title2",
+      "art-11",
+      "Artículo 11. Autorizaciones excepcionales para la modif"
     ]
   ],
   "ostentaran": [
@@ -4239,6 +4245,36 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title6",
       "art-56",
       "Artículo 56. Pasadores de las Cruces del Mérito Militar"
+    ],
+    [
+      "BOE-A-2002-24906",
+      "title5",
+      "art-83",
+      "Artículo 83. Previsiones honoríficas y protocolarias."
+    ],
+    [
+      "BOE-A-2002-17522",
+      "title1",
+      "art-3",
+      "Artículo 3. Del Jefe del Estado Mayor de la Defensa y d"
+    ],
+    [
+      "BOE-A-2002-17522",
+      "title1",
+      "art-4",
+      "Artículo 4. Representación institucional territorial."
+    ],
+    [
+      "BOE-A-2002-17522",
+      "title1",
+      "art-5",
+      "Artículo 5. Comandancias Generales de Baleares, Ceuta y"
+    ],
+    [
+      "BOE-A-2002-9969",
+      "title2",
+      "art-1",
+      "Artículo 1. Competencias de las Instituciones de los Te"
     ]
   ],
   "ostentada": [
@@ -5997,6 +6033,12 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title6",
       "art-43",
       "Artículo 43. Faltas."
+    ],
+    [
+      "BOE-A-2002-17522",
+      "title1",
+      "art-4",
+      "Artículo 4. Representación institucional territorial."
     ]
   ],
   "ostentando": [
@@ -6503,6 +6545,12 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title4",
       "art-27",
       "Artículo 27. Banco puente."
+    ],
+    [
+      "BOE-A-2002-10183",
+      "title1",
+      "art-14",
+      "Artículo 14. Efectos del cumplimiento de los planes de "
     ]
   ],
   "ostentadas": [
@@ -6803,6 +6851,18 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title2",
       "articulo-cuarto-modificacion-de-la-ley-1-2000-de-7-de-enero-",
       "Artículo cuarto. Modificación de la Ley 1/2000, de 7 de"
+    ],
+    [
+      "BOE-A-2002-10183",
+      "title1",
+      "art-11",
+      "Artículo 11. Carga lectiva y carga global."
+    ],
+    [
+      "BOE-A-2002-10183",
+      "title1",
+      "art-15",
+      "Artículo 15. De los diferentes planes de estudios, segú"
     ]
   ],
   "ostensiblemente": [
@@ -6995,6 +7055,12 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title6",
       "art-16",
       "Artículo 16. Etiquetado."
+    ],
+    [
+      "BOE-A-2003-1211",
+      "title2",
+      "art-6",
+      "Artículo 6. Uniforme profesional."
     ]
   ],
   "ostentarse": [
@@ -7057,6 +7123,12 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title5",
       "art-30",
       "Artículo 30. Condecoraciones de las Medallas del Ejérci"
+    ],
+    [
+      "BOE-A-2003-1211",
+      "title4",
+      "art-20",
+      "Artículo 20. Junta de Gobierno."
     ]
   ],
   "ostentaban": [
@@ -8093,6 +8165,14 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title5",
       "art-111",
       "Artículo 111. Declaración de interés general de determi"
+    ]
+  ],
+  "osteopatia": [
+    [
+      "BOE-A-2002-19488",
+      "title2",
+      "art-2",
+      "Artículo 2. De los fisioterapeutas."
     ]
   ]
 };

@@ -8517,6 +8517,12 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title1",
       "art-2",
       "Artículo 2. Modificación del Real Decreto 263/1996, de "
+    ],
+    [
+      "BOE-A-2002-25411",
+      "title7",
+      "art-66",
+      "Artículo 66. Participación de las provincias, Comunidad"
     ]
   ],
   "utilizan": [
@@ -12363,6 +12369,12 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title6",
       "art-50",
       "Artículo 50. Derechos derivados de la utilización anter"
+    ],
+    [
+      "BOE-A-2002-24045",
+      "title2",
+      "art-26",
+      "Artículo 26. Dotación de vestuario."
     ]
   ],
   "utilizadas": [
@@ -15395,6 +15407,12 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2003-1211",
+      "title6",
+      "art-33",
+      "Artículo 33. Competencia y procedimiento."
     ]
   ],
   "utensilios": [
@@ -16953,6 +16971,12 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title3",
       "art-48",
       "Artículo 48. Ejercicio de actividades y uso de denomina"
+    ],
+    [
+      "BOE-A-2002-18099",
+      "title1",
+      "art-20",
+      "Artículo 20. Mantenimiento de las instalaciones."
     ]
   ],
   "utilizarlas": [
@@ -17729,6 +17753,12 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title2",
       "art-8",
       "Artículo 8. Comunicación previa a la Administración."
+    ],
+    [
+      "BOE-A-2002-25411",
+      "title6",
+      "art-63",
+      "Artículo 63. Cuantificación de la tasa por reserva del "
     ]
   ],
   "uti": [

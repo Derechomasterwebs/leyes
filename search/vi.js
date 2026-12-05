@@ -14719,6 +14719,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title2",
       "art-40",
       "Artículo 40. Comunicaciones y visitas de familiares y d"
+    ],
+    [
+      "BOE-A-2002-13758",
+      "title3",
+      "art-20",
+      "Artículo 20. Información exigida sobre las comunicacion"
     ]
   ],
   "visualizacion": [
@@ -15003,6 +15009,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title5",
       "art-11",
       "Artículo 11. Condiciones básicas de accesibilidad a la "
+    ],
+    [
+      "BOE-A-2002-15766",
+      "title1",
+      "art-6",
+      "Artículo 6. Cartel informativo."
     ]
   ],
   "violencia": [
@@ -27453,6 +27465,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-6",
       "Artículo 6. Zonas y períodos de navegación."
+    ],
+    [
+      "BOE-A-2002-10183",
+      "title1",
+      "art-6",
+      "Artículo 6. Instrucción y adiestramiento."
     ]
   ],
   "vinculos": [
@@ -32945,6 +32963,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title3",
       "art-51",
       "Artículo 51. Junta Arbitral."
+    ],
+    [
+      "BOE-A-2002-9969",
+      "title4",
+      "art-66",
+      "Artículo 66. Funciones."
     ]
   ],
   "vigesimoquinta": [
@@ -33873,6 +33897,18 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title7",
       "art-91",
       "Artículo 91. Retenciones a practicar a las Entidades lo"
+    ],
+    [
+      "BOE-A-2002-25411",
+      "title7",
+      "art-75",
+      "Artículo 75. Retenciones a practicar a las Entidades lo"
+    ],
+    [
+      "BOE-A-2002-10183",
+      "title1",
+      "art-9",
+      "Artículo 9. Estructura y relaciones de los planes de es"
     ]
   ],
   "violacion": [
@@ -37953,6 +37989,24 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title5",
       "art-32",
       "Artículo 32. Atribuciones del Decano-Presidente."
+    ],
+    [
+      "BOE-A-2002-22542",
+      "title3",
+      "art-5",
+      "Artículo 5. Funciones."
+    ],
+    [
+      "BOE-A-2002-22542",
+      "title7",
+      "art-36",
+      "Artículo 36. Infracciones."
+    ],
+    [
+      "BOE-A-2002-19488",
+      "title3",
+      "art-19",
+      "Artículo 19. Del Presidente."
     ]
   ],
   "vinculo": [
@@ -41341,6 +41395,18 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-22",
       "Artículo 22. Régimen de la asistencia sanitaria de los "
+    ],
+    [
+      "BOE-A-2002-25411",
+      "title4",
+      "art-40",
+      "Artículo 40. Revalorización y modificación de los valor"
+    ],
+    [
+      "BOE-A-2002-25411",
+      "title8",
+      "art-81",
+      "Artículo 81. Bases y tipos de cotización a la Seguridad"
     ]
   ],
   "videoconferencia": [
@@ -43499,6 +43565,18 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title5",
       "art-37",
       "Artículo 37. Documentación complementaria."
+    ],
+    [
+      "BOE-A-2002-25411",
+      "title6",
+      "art-63",
+      "Artículo 63. Cuantificación de la tasa por reserva del "
+    ],
+    [
+      "BOE-A-2002-24906",
+      "title3",
+      "art-30",
+      "Artículo 30. Sustitución en la representación."
     ]
   ],
   "vial": [
@@ -45709,6 +45787,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title3",
       "art-16",
       "Artículo 16. Convocatorias."
+    ],
+    [
+      "BOE-A-2002-20823",
+      "title1",
+      "articulo-primero",
+      "Artículo primero."
     ]
   ],
   "viviendas": [
@@ -49461,6 +49545,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title3",
       "art-12",
       "Artículo 12. Retenciones e ingresos a cuenta por rendim"
+    ],
+    [
+      "BOE-A-2002-9969",
+      "title2",
+      "art-9",
+      "Artículo 9. Retenciones e ingresos a cuenta por rendimi"
     ]
   ],
   "vitalicia": [
@@ -49999,6 +50089,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title3",
       "art-25",
       "Artículo 25. Iniciación del procedimiento."
+    ],
+    [
+      "BOE-A-2002-10183",
+      "title1",
+      "art-10",
+      "Artículo 10. Contenido de los planes de estudios."
     ]
   ],
   "vital": [
@@ -52615,6 +52711,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title5",
       "art-34",
       "Artículo 34. Atribuciones del Secretario."
+    ],
+    [
+      "BOE-A-2002-22542",
+      "title4",
+      "art-20",
+      "Artículo 20. El Secretario."
     ]
   ],
   "viniese": [
@@ -52839,6 +52941,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title2",
       "art-12",
       "Artículo 12. Acceso a la documentación del Archivo Judi"
+    ],
+    [
+      "BOE-A-2002-23037",
+      "title3",
+      "art-11",
+      "Artículo 11. Hecho causante."
     ]
   ],
   "viables": [
@@ -55199,6 +55307,72 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title4",
       "art-26",
       "Artículo 26. El Secretario."
+    ],
+    [
+      "BOE-A-2003-1211",
+      "title4",
+      "art-20",
+      "Artículo 20. Junta de Gobierno."
+    ],
+    [
+      "BOE-A-2003-1211",
+      "title4",
+      "art-21",
+      "Artículo 21. Órganos unipersonales."
+    ],
+    [
+      "BOE-A-2002-24906",
+      "title5",
+      "art-85",
+      "Artículo 85. Composición de la Junta de Gobierno."
+    ],
+    [
+      "BOE-A-2002-24906",
+      "title5",
+      "art-113",
+      "Artículo 113. Composición y funcionamiento."
+    ],
+    [
+      "BOE-A-2002-22542",
+      "title4",
+      "art-11",
+      "Artículo 11. Desarrollo de las sesiones."
+    ],
+    [
+      "BOE-A-2002-22542",
+      "title4",
+      "art-14",
+      "Artículo 14. Composición."
+    ],
+    [
+      "BOE-A-2002-22542",
+      "title4",
+      "art-21",
+      "Artículo 21. El Vicesecretario."
+    ],
+    [
+      "BOE-A-2002-19488",
+      "title3",
+      "art-9",
+      "Artículo 9. Composición del Consejo General."
+    ],
+    [
+      "BOE-A-2002-19488",
+      "title3",
+      "art-16",
+      "Artículo 16. Reuniones."
+    ],
+    [
+      "BOE-A-2002-19488",
+      "title3",
+      "art-22",
+      "Artículo 22. Del Vicesecretario general."
+    ],
+    [
+      "BOE-A-2002-19488",
+      "title3",
+      "art-28",
+      "Artículo 28. Ocupación de cargos vacantes durante un ma"
     ]
   ],
   "visado": [
@@ -58887,6 +59061,36 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title3",
       "art-40",
       "Artículo 40. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2002-13248",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2002-13248",
+      "title1",
+      "art-2",
+      "Artículo 2. Enólogo."
+    ],
+    [
+      "BOE-A-2002-13248",
+      "title1",
+      "art-4",
+      "Artículo 4. Técnico especialista en vitivinicultura."
+    ],
+    [
+      "BOE-A-2002-13248",
+      "title1",
+      "art-6",
+      "Artículo 6. Técnico en elaboración de vinos."
+    ],
+    [
+      "BOE-A-2002-13248",
+      "title1",
+      "art-7",
+      "Artículo 7. Habilitación para el ejercicio de la profes"
     ]
   ],
   "vino": [
@@ -60181,6 +60385,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title5",
       "art-18",
       "Artículo 18. Ingresos por acceso a las colecciones y ce"
+    ],
+    [
+      "BOE-A-2002-12994",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "visuales": [
@@ -60579,6 +60789,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title7",
       "art-23",
       "Artículo 23. Inspecciones oficiales."
+    ],
+    [
+      "BOE-A-2002-9855",
+      "title1",
+      "art-3",
+      "Artículo 3. Código de señales ópticas."
     ]
   ],
   "vistos": [
@@ -60939,6 +61155,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-2",
       "Artículo 2. Etiquetado."
+    ],
+    [
+      "BOE-A-2002-25411",
+      "title1",
+      "art-6",
+      "Artículo 6. De los presupuestos de los entes referidos "
     ]
   ],
   "videomagneticos": [
@@ -61279,6 +61501,18 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title3",
       "art-34",
       "Artículo 34. Nuevas tecnologías."
+    ],
+    [
+      "BOE-A-2002-13981",
+      "title2",
+      "art-2",
+      "Artículo 2. Representación de la marca."
+    ],
+    [
+      "BOE-A-2002-13981",
+      "title7",
+      "art-39",
+      "Artículo 39. Nombres comerciales."
     ]
   ],
   "videocasetes": [
@@ -63623,6 +63857,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-5",
       "Artículo 5. Copias del censo electoral."
+    ],
+    [
+      "BOE-A-2002-10337",
+      "title4",
+      "art-22",
+      "Artículo 22. Normas generales."
     ]
   ],
   "violencias": [
@@ -64287,6 +64527,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-3",
       "Artículo 3. Clasificación de los puestos tipo a efectos"
+    ],
+    [
+      "BOE-A-2002-17522",
+      "title1",
+      "art-4",
+      "Artículo 4. Representación institucional territorial."
     ]
   ],
   "violentando": [
@@ -65077,6 +65323,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title5",
       "art-48",
       "Artículo 48. Información de la evolución de la Deuda de"
+    ],
+    [
+      "BOE-A-2002-25411",
+      "title5",
+      "art-48",
+      "Artículo 48. Información de la evolución de la Deuda de"
     ]
   ],
   "vinieren": [
@@ -65717,6 +65969,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "articulo-quinto",
       "Artículo quinto."
+    ],
+    [
+      "BOE-A-2002-13972",
+      "title1",
+      "art-10",
+      "Artículo 10. Cuantía de la pensión de jubilación para t"
     ]
   ],
   "vinculaciones": [
@@ -65833,6 +66091,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title7",
       "art-228",
       "Artículo 228. Obligaciones básicas derivadas del deber "
+    ],
+    [
+      "BOE-A-2002-19488",
+      "title3",
+      "art-46",
+      "Artículo 46. Presupuestos y normativa presupuestaria."
     ]
   ],
   "vinculandose": [
@@ -66269,6 +66533,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-9",
       "Artículo 9. Efectos de los informes."
+    ],
+    [
+      "BOE-A-2002-25411",
+      "title1",
+      "art-9",
+      "Artículo 9. Créditos vinculantes."
     ]
   ],
   "viese": [
@@ -67299,6 +67569,18 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-2",
       "Artículo 2. Ayudas sociales."
+    ],
+    [
+      "BOE-A-2002-10903",
+      "title1",
+      "art-3",
+      "Artículo 3. Solicitudes de las ayudas."
+    ],
+    [
+      "BOE-A-2002-13758",
+      "title2",
+      "art-12-bis",
+      "Artículo 12 bis. Obligaciones de información sobre segu"
     ]
   ],
   "visibilidad": [
@@ -71221,6 +71503,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title2",
       "art-2",
       "Artículo 2. Funciones del Consejo General."
+    ],
+    [
+      "BOE-A-2002-19488",
+      "title3",
+      "art-8",
+      "Artículo 8. Competencia y funciones."
     ]
   ],
   "viudas": [
@@ -71567,6 +71855,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-17",
       "Artículo 17. Pensión de viudedad."
+    ],
+    [
+      "BOE-A-2002-24906",
+      "title5",
+      "art-83",
+      "Artículo 83. Previsiones honoríficas y protocolarias."
     ]
   ],
   "videollamada": [
@@ -72081,6 +72375,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title2",
       "art-10",
       "Artículo 10. Proyecto de construcción y reformas."
+    ],
+    [
+      "BOE-A-2002-10337",
+      "title2",
+      "art-8",
+      "Artículo 8. Régimen de resarcimiento de los altos cargo"
     ]
   ],
   "viernes": [
@@ -72393,6 +72693,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title2",
       "art-15",
       "Artículo 15. Medidas de protección de la maternidad."
+    ],
+    [
+      "BOE-A-2002-20823",
+      "title1",
+      "articulo-primero",
+      "Artículo primero."
     ]
   ],
   "viudo": [
@@ -72898,6 +73204,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
     ],
     [
       "BOE-A-2003-23935",
+      "title4",
+      "art-44",
+      "Artículo 44. Reconocimiento de los complementos para la"
+    ],
+    [
+      "BOE-A-2002-25411",
       "title4",
       "art-44",
       "Artículo 44. Reconocimiento de los complementos para la"
@@ -74323,6 +74635,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-5",
       "Artículo 5. Validez del pasaporte."
+    ],
+    [
+      "BOE-A-2002-10337",
+      "title2",
+      "art-17",
+      "Artículo 17. Indemnizaciones por gastos de viaje."
     ]
   ],
   "virgen": [
@@ -75379,6 +75697,18 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title6",
       "art-17",
       "Artículo 17. Conservación de las etiquetas."
+    ],
+    [
+      "BOE-A-2002-13248",
+      "title1",
+      "art-2",
+      "Artículo 2. Enólogo."
+    ],
+    [
+      "BOE-A-2002-13248",
+      "title1",
+      "art-4",
+      "Artículo 4. Técnico especialista en vitivinicultura."
     ]
   ],
   "visitados": [
@@ -76275,6 +76605,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title2",
       "art-14",
       "Artículo 14. Identificación de los mapas de ruido."
+    ],
+    [
+      "BOE-A-2002-25411",
+      "title6",
+      "art-63",
+      "Artículo 63. Cuantificación de la tasa por reserva del "
     ]
   ],
   "vigesimocuarta": [
@@ -76993,6 +77329,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title3",
       "art-43",
       "Artículo 43. Medidas complementarias."
+    ],
+    [
+      "BOE-A-2002-13248",
+      "title1",
+      "art-2",
+      "Artículo 2. Enólogo."
     ]
   ],
   "vitivinicola": [
@@ -80207,6 +80549,24 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title3",
       "art-34",
       "Artículo 34. Inspección."
+    ],
+    [
+      "BOE-A-2002-13248",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2002-13248",
+      "title1",
+      "art-4",
+      "Artículo 4. Técnico especialista en vitivinicultura."
+    ],
+    [
+      "BOE-A-2002-13248",
+      "title1",
+      "art-5",
+      "Artículo 5. Habilitación para el ejercicio de la profes"
     ]
   ],
   "viejas": [
@@ -80950,6 +81310,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
     ],
     [
       "BOE-A-2003-23935",
+      "title1",
+      "art-10",
+      "Artículo 10. Competencias específicas en materia de mod"
+    ],
+    [
+      "BOE-A-2002-25411",
       "title1",
       "art-10",
       "Artículo 10. Competencias específicas en materia de mod"
@@ -83343,6 +83709,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title3",
       "art-4",
       "Artículo 4. Homogeneidad."
+    ],
+    [
+      "BOE-A-2002-13981",
+      "title2",
+      "art-2",
+      "Artículo 2. Representación de la marca."
     ]
   ],
   "vinalopo": [
@@ -84507,6 +84879,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title5",
       "art-19",
       "Artículo 19. Ámbito objetivo de las recompensas."
+    ],
+    [
+      "BOE-A-2002-10183",
+      "title1",
+      "art-8",
+      "Artículo 8. Criterios generales de los planes de estudi"
     ]
   ],
   "vistiendo": [
@@ -84805,6 +85183,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title3",
       "art-59",
       "Artículo 59. Garantías de idoneidad."
+    ],
+    [
+      "BOE-A-2002-24045",
+      "title2",
+      "art-6",
+      "Artículo 6. Violín-Concertino."
     ]
   ],
   "viceconsejero": [
@@ -86047,6 +86431,60 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title5",
       "art-30",
       "Artículo 30. La Junta de Gobierno."
+    ],
+    [
+      "BOE-A-2003-1211",
+      "title4",
+      "art-20",
+      "Artículo 20. Junta de Gobierno."
+    ],
+    [
+      "BOE-A-2003-1211",
+      "title4",
+      "art-21",
+      "Artículo 21. Órganos unipersonales."
+    ],
+    [
+      "BOE-A-2002-24906",
+      "title5",
+      "art-85",
+      "Artículo 85. Composición de la Junta de Gobierno."
+    ],
+    [
+      "BOE-A-2002-24906",
+      "title5",
+      "art-97",
+      "Artículo 97. Facultades de los diversos cargos."
+    ],
+    [
+      "BOE-A-2002-22542",
+      "title4",
+      "art-11",
+      "Artículo 11. Desarrollo de las sesiones."
+    ],
+    [
+      "BOE-A-2002-22542",
+      "title4",
+      "art-14",
+      "Artículo 14. Composición."
+    ],
+    [
+      "BOE-A-2002-22542",
+      "title4",
+      "art-16",
+      "Artículo 16. Celebración de reuniones."
+    ],
+    [
+      "BOE-A-2002-22542",
+      "title4",
+      "art-19",
+      "Artículo 19. El Vicedecano."
+    ],
+    [
+      "BOE-A-2002-19488",
+      "title5",
+      "art-55",
+      "Artículo 55. Sanciones."
     ]
   ],
   "vigesimosexta": [
@@ -86291,6 +86729,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title3",
       "art-30",
       "Artículo 30."
+    ],
+    [
+      "BOE-A-2002-24045",
+      "title2",
+      "art-6",
+      "Artículo 6. Violín-Concertino."
     ]
   ],
   "visuals": [
@@ -86827,6 +87271,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title3",
       "art-14",
       "Artículo 14. Itinerario o plan de actuación."
+    ],
+    [
+      "BOE-A-2002-13981",
+      "title2",
+      "art-2",
+      "Artículo 2. Representación de la marca."
     ]
   ],
   "vinculandolas": [
@@ -86967,6 +87417,42 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title5",
       "art-72",
       "Artículo 72. Competencias y obligaciones de sus miembro"
+    ],
+    [
+      "BOE-A-2002-24906",
+      "title5",
+      "art-113",
+      "Artículo 113. Composición y funcionamiento."
+    ],
+    [
+      "BOE-A-2002-19488",
+      "title3",
+      "art-9",
+      "Artículo 9. Composición del Consejo General."
+    ],
+    [
+      "BOE-A-2002-19488",
+      "title3",
+      "art-15",
+      "Artículo 15. Composición, nombramiento y mandato."
+    ],
+    [
+      "BOE-A-2002-19488",
+      "title3",
+      "art-16",
+      "Artículo 16. Reuniones."
+    ],
+    [
+      "BOE-A-2002-19488",
+      "title3",
+      "art-24",
+      "Artículo 24. Del Vicetesorero."
+    ],
+    [
+      "BOE-A-2002-19488",
+      "title3",
+      "art-28",
+      "Artículo 28. Ocupación de cargos vacantes durante un ma"
     ]
   ],
   "vitral": [
@@ -87383,6 +87869,30 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title3",
       "art-42",
       "Artículo 42. Sanciones."
+    ],
+    [
+      "BOE-A-2002-13248",
+      "title1",
+      "art-2",
+      "Artículo 2. Enólogo."
+    ],
+    [
+      "BOE-A-2002-13248",
+      "title1",
+      "art-3",
+      "Artículo 3. Habilitación para el ejercicio de la profes"
+    ],
+    [
+      "BOE-A-2002-13248",
+      "title1",
+      "art-4",
+      "Artículo 4. Técnico especialista en vitivinicultura."
+    ],
+    [
+      "BOE-A-2002-13248",
+      "title1",
+      "art-5",
+      "Artículo 5. Habilitación para el ejercicio de la profes"
     ]
   ],
   "visbreaking": [
@@ -87927,6 +88437,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-6",
       "Artículo 6. De los presupuestos de los entes referidos "
+    ],
+    [
+      "BOE-A-2002-25411",
+      "title1",
+      "art-6",
+      "Artículo 6. De los presupuestos de los entes referidos "
     ]
   ],
   "viv": [
@@ -87991,6 +88507,36 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title3",
       "art-38",
       "Artículo 38. Infracciones leves."
+    ]
+  ],
+  "violines": [
+    [
+      "BOE-A-2002-24045",
+      "title2",
+      "art-5",
+      "Artículo 5. Composición de la ONE."
+    ],
+    [
+      "BOE-A-2002-24045",
+      "title2",
+      "art-6",
+      "Artículo 6. Violín-Concertino."
+    ]
+  ],
+  "violonchelo": [
+    [
+      "BOE-A-2002-24045",
+      "title2",
+      "art-6",
+      "Artículo 6. Violín-Concertino."
+    ]
+  ],
+  "virtuti": [
+    [
+      "BOE-A-2002-19803",
+      "title1",
+      "art-11",
+      "Artículo 11. Descripción de insignias."
     ]
   ]
 };

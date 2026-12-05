@@ -3907,6 +3907,12 @@ window.BOE_SEARCH_SHARDS["it"] = {
       "title1",
       "art-12",
       "Artículo 12. Normas."
+    ],
+    [
+      "BOE-A-2002-18099",
+      "title1",
+      "art-2",
+      "Artículo 2. Campo de aplicación."
     ]
   ],
   "itaca": [

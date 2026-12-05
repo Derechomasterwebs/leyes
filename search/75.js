@@ -20,5 +20,21 @@ window.BOE_SEARCH_SHARDS["75"] = {
       "art-87",
       "Artículo 87. Tasa de Aterrizaje."
     ]
+  ],
+  "750v": [
+    [
+      "BOE-A-2002-18099",
+      "title1",
+      "art-4",
+      "Artículo 4. Clasificación de las tensiones. Frecuencia "
+    ]
+  ],
+  "75v": [
+    [
+      "BOE-A-2002-18099",
+      "title1",
+      "art-4",
+      "Artículo 4. Clasificación de las tensiones. Frecuencia "
+    ]
   ]
 };

@@ -165,6 +165,12 @@ window.BOE_SEARCH_SHARDS["cd"] = {
       "title1",
       "art-4",
       "Artículo 4. Competencia para emitir informes."
+    ],
+    [
+      "BOE-A-2002-25411",
+      "title1",
+      "art-6",
+      "Artículo 6. De los presupuestos de los entes referidos "
     ]
   ],
   "cdgae": [
