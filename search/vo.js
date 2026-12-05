@@ -12209,6 +12209,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title2",
       "art-11",
       "Artículo 11. Prescripción de las infracciones y sancion"
+    ],
+    [
+      "BOE-A-2009-9973",
+      "title2",
+      "art-10",
+      "Artículo 10. Prescripción de infracciones."
     ]
   ],
   "votado": [
@@ -15067,6 +15073,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2009-1111",
+      "title1",
+      "art-3",
+      "Artículo 3. Fines."
     ]
   ],
   "volcanicas": [
@@ -15771,6 +15783,18 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title1",
       "articulo-unico-modificacion-del-reglamento-de-los-impuestos-",
       "Artículo único. Modificación del Reglamento de los Impu"
+    ],
+    [
+      "BOE-A-2008-20802",
+      "title1",
+      "articulo-quinto-modificacion-de-la-ley-37-1992-de-28-de-dici",
+      "Artículo quinto. Modificación de la Ley 37/1992, de 28 "
+    ],
+    [
+      "BOE-A-2008-20802",
+      "title1",
+      "articulo-sexto-modificacion-de-la-ley-20-1991-de-7-de-junio-",
+      "Artículo sexto. Modificación de la Ley 20/1991, de 7 de"
     ]
   ],
   "volvera": [
@@ -16049,6 +16073,30 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title2",
       "art-8",
       "Artículo 8. Simplificación de los requisitos para recup"
+    ],
+    [
+      "BOE-A-2009-2508",
+      "title4",
+      "art-27",
+      "Artículo 27. Declaración de no aptitud para el ascenso."
+    ],
+    [
+      "BOE-A-2009-2508",
+      "title4",
+      "art-33",
+      "Artículo 33. Renuncias al curso."
+    ],
+    [
+      "BOE-A-2008-20802",
+      "title1",
+      "articulo-quinto-modificacion-de-la-ley-37-1992-de-28-de-dici",
+      "Artículo quinto. Modificación de la Ley 37/1992, de 28 "
+    ],
+    [
+      "BOE-A-2008-20802",
+      "title1",
+      "articulo-sexto-modificacion-de-la-ley-20-1991-de-7-de-junio-",
+      "Artículo sexto. Modificación de la Ley 20/1991, de 7 de"
     ]
   ],
   "voluntarios": [
@@ -17447,6 +17495,30 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title15",
       "art-523",
       "Artículo 523. Conflicto de intereses del representante."
+    ],
+    [
+      "BOE-A-2009-2552",
+      "title3",
+      "art-8",
+      "Artículo 8. Procedimiento de cobertura de vacantes."
+    ],
+    [
+      "BOE-A-2009-2552",
+      "title3",
+      "art-10",
+      "Artículo 10. Obligaciones de los Académicos de Número."
+    ],
+    [
+      "BOE-A-2009-2552",
+      "title4",
+      "art-34",
+      "Artículo 34. Elección de cargos directivos."
+    ],
+    [
+      "BOE-A-2009-2552",
+      "title5",
+      "art-43",
+      "Artículo 43. Consecuencias de la falta de asistencia a "
     ]
   ],
   "votarse": [
@@ -17681,6 +17753,18 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title6",
       "art-186",
       "Artículo 186. Solicitud pública de representación en la"
+    ],
+    [
+      "BOE-A-2009-2552",
+      "title3",
+      "art-8",
+      "Artículo 8. Procedimiento de cobertura de vacantes."
+    ],
+    [
+      "BOE-A-2009-2552",
+      "title4",
+      "art-34",
+      "Artículo 34. Elección de cargos directivos."
     ]
   ],
   "votaron": [
@@ -21071,6 +21155,18 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title2",
       "art-16",
       "Artículo 16. El Presidente. Designación. Duración del m"
+    ],
+    [
+      "BOE-A-2009-2552",
+      "title3",
+      "art-8",
+      "Artículo 8. Procedimiento de cobertura de vacantes."
+    ],
+    [
+      "BOE-A-2009-2552",
+      "title4",
+      "art-34",
+      "Artículo 34. Elección de cargos directivos."
     ]
   ],
   "votasen": [

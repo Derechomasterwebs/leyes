@@ -104,5 +104,43 @@ window.BOE_SEARCH_SHARDS["mb"] = {
       "art-25",
       "Artículo 25. Cumplimiento del principio de «no causar d"
     ]
+  ],
+  "mbe": [
+    [
+      "BOE-A-2008-20751",
+      "title1",
+      "art-9",
+      "Artículo 9. Módulo Básico Estatal."
+    ],
+    [
+      "BOE-A-2008-20751",
+      "title1",
+      "art-10",
+      "Artículo 10. Precios máximos de las viviendas protegida"
+    ],
+    [
+      "BOE-A-2008-20751",
+      "title2",
+      "art-22",
+      "Artículo 22. Viviendas protegidas para arrendamiento."
+    ],
+    [
+      "BOE-A-2008-20751",
+      "title2",
+      "art-31",
+      "Artículo 31. Cofinanciación de las viviendas de promoci"
+    ],
+    [
+      "BOE-A-2008-20751",
+      "title2",
+      "art-32",
+      "Artículo 32. Viviendas protegidas para venta."
+    ],
+    [
+      "BOE-A-2008-20751",
+      "title2",
+      "art-66",
+      "Artículo 66. Financiación de las actuaciones protegidas"
+    ]
   ]
 };

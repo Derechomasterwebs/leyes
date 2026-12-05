@@ -13055,6 +13055,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2009-9973",
+      "title2",
+      "art-8",
+      "Artículo 8. Infracciones muy graves."
     ]
   ],
   "salido": [
@@ -19689,6 +19695,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "articulo-unico-modificacion-del-texto-articulado-de-la-ley-s",
       "Artículo único. Modificación del texto articulado de la"
+    ],
+    [
+      "BOE-A-2009-17606",
+      "title10",
+      "art-34",
+      "Artículo 34. Inspección."
     ]
   ],
   "salazones": [
@@ -20113,6 +20125,30 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title7",
       "art-109",
       "Artículo 109. Comunicaciones de las comunidades autónom"
+    ],
+    [
+      "BOE-A-2009-5129",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2009-5129",
+      "title1",
+      "art-3",
+      "Artículo 3. Responsabilidades de los operadores de expl"
+    ],
+    [
+      "BOE-A-2009-5129",
+      "title1",
+      "art-8",
+      "Artículo 8. Actuaciones en caso de incumplimiento. [Ane"
+    ],
+    [
+      "BOE-A-2009-5129",
+      "title1",
+      "art-9",
+      "Artículo 9. Comunicación de los resultados de la inspec"
     ]
   ],
   "sacrificio": [
@@ -21059,6 +21095,18 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title2",
       "art-5",
       "Artículo 5. Pesaje, clasificación y marcado."
+    ],
+    [
+      "BOE-A-2009-17606",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2009-5129",
+      "title1",
+      "art-7",
+      "Artículo 7. Verificación de la información por el veter"
     ]
   ],
   "salado": [
@@ -29423,6 +29471,24 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title6",
       "art-43",
       "Artículo 43. Modificación de la Ley 13/1998, de 4 de ma"
+    ],
+    [
+      "BOE-A-2009-13988",
+      "title5",
+      "art-9",
+      "Artículo 9. Obligaciones adicionales de servicio públic"
+    ],
+    [
+      "BOE-A-2009-9481",
+      "title2",
+      "art-15",
+      "Artículo 15. Validez del permiso de conducción en Españ"
+    ],
+    [
+      "BOE-A-2009-9043",
+      "title2",
+      "art-22",
+      "Artículo 22. Requisitos y procedimiento."
     ]
   ],
   "salario": [
@@ -31445,6 +31511,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title5",
       "art-11",
       "Artículo 11. Estándares aplicables."
+    ],
+    [
+      "BOE-A-2008-20802",
+      "title1",
+      "articulo-septimo-modificacion-del-texto-refundido-de-la-ley-",
+      "Artículo séptimo. Modificación del Texto Refundido de l"
     ]
   ],
   "satisfechas": [
@@ -33207,6 +33279,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title5",
       "art-11",
       "Artículo 11. Estándares aplicables."
+    ],
+    [
+      "BOE-A-2008-20802",
+      "title1",
+      "articulo-septimo-modificacion-del-texto-refundido-de-la-ley-",
+      "Artículo séptimo. Modificación del Texto Refundido de l"
     ]
   ],
   "satisfechos": [
@@ -35773,6 +35851,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "articulo-unico-modificacion-del-texto-articulado-de-la-ley-s",
       "Artículo único. Modificación del texto articulado de la"
+    ],
+    [
+      "BOE-A-2009-9973",
+      "title2",
+      "art-9",
+      "Artículo 9. Concurso con otros procedimientos."
     ]
   ],
   "satisfactoria": [
@@ -36117,6 +36201,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title6",
       "art-21",
       "Artículo 21. Requisitos de los centros de formación ini"
+    ],
+    [
+      "BOE-A-2009-12002",
+      "title2",
+      "art-8",
+      "Artículo 8. Procedimiento para la autorización de acces"
     ]
   ],
   "sancionaran": [
@@ -38123,6 +38213,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title4",
       "art-16",
       "Artículo 16. Homogeneización temporal."
+    ],
+    [
+      "BOE-A-2009-2029",
+      "title3",
+      "art-14",
+      "Artículo 14. Zona de necroidentificación y autopsias."
     ]
   ],
   "sanitario": [
@@ -39993,6 +40089,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title7",
       "art-70",
       "Artículo 70. Ejecutoriedad."
+    ],
+    [
+      "BOE-A-2009-9973",
+      "title3",
+      "art-20",
+      "Artículo 20. Ejecución de las sanciones."
     ]
   ],
   "sana": [
@@ -40523,6 +40625,30 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title5",
       "art-46",
       "Artículo 46. Objeto y requisitos."
+    ],
+    [
+      "BOE-A-2009-18476",
+      "title2",
+      "art-8",
+      "Artículo 8. Prospectiva del título en el sector o secto"
+    ],
+    [
+      "BOE-A-2009-10751",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-24-1988-de-28-de-jul",
+      "Artículo primero. Modificación de la Ley 24/1988, de 28"
+    ],
+    [
+      "BOE-A-2009-10751",
+      "title1",
+      "articulo-segundo-modificacion-de-la-ley-26-1988-de-29-de-jul",
+      "Artículo segundo. Modificación de la Ley 26/1988, de 29"
+    ],
+    [
+      "BOE-A-2009-10751",
+      "title1",
+      "articulo-tercero-modificacion-del-texto-refundido-de-la-ley-",
+      "Artículo tercero. Modificación del Texto Refundido de l"
     ]
   ],
   "saldos": [
@@ -42373,6 +42499,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-4",
       "Artículo 4. Modificación del Texto Refundido de la Ley "
+    ],
+    [
+      "BOE-A-2009-12002",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "satisface": [
@@ -42717,6 +42849,36 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title6",
       "art-70",
       "Artículo 70. Rentas exentas."
+    ],
+    [
+      "BOE-A-2009-17606",
+      "title5",
+      "art-18",
+      "Artículo 18. Organismos notificados."
+    ],
+    [
+      "BOE-A-2009-17606",
+      "title5",
+      "art-19",
+      "Artículo 19. Actuaciones del organismo notificado."
+    ],
+    [
+      "BOE-A-2009-17607",
+      "title5",
+      "art-16",
+      "Artículo 16. Organismos notificados."
+    ],
+    [
+      "BOE-A-2009-17607",
+      "title5",
+      "art-17",
+      "Artículo 17. Actuaciones del organismo notificado."
+    ],
+    [
+      "BOE-A-2008-20802",
+      "title1",
+      "articulo-primero-modificacion-del-texto-refundido-de-la-ley-",
+      "Artículo primero. Modificación del Texto Refundido de l"
     ]
   ],
   "satisfagan": [
@@ -43947,6 +44109,24 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2009-17606",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2009-17606",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito de aplicación y exclusiones."
+    ],
+    [
+      "BOE-A-2009-17607",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito de aplicación y exclusiones."
     ]
   ],
   "sanatorios": [
@@ -44469,6 +44649,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title3",
       "art-30",
       "Artículo 30. Forma, contenido y fecha de celebración de"
+    ],
+    [
+      "BOE-A-2009-12937",
+      "title1",
+      "art-4",
+      "Artículo 4. Condiciones mínimas de las explotaciones po"
     ]
   ],
   "sake": [
@@ -44483,6 +44669,18 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title3",
       "art-36",
       "Artículo 36. Importaciones de pequeños envíos."
+    ],
+    [
+      "BOE-A-2008-20802",
+      "title1",
+      "articulo-quinto-modificacion-de-la-ley-37-1992-de-28-de-dici",
+      "Artículo quinto. Modificación de la Ley 37/1992, de 28 "
+    ],
+    [
+      "BOE-A-2008-20802",
+      "title1",
+      "articulo-sexto-modificacion-de-la-ley-20-1991-de-7-de-junio-",
+      "Artículo sexto. Modificación de la Ley 20/1991, de 7 de"
     ]
   ],
   "sanguineas": [
@@ -44494,6 +44692,18 @@ window.BOE_SEARCH_SHARDS["sa"] = {
     ],
     [
       "BOE-A-2007-19249",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito de aplicación y exclusiones."
+    ],
+    [
+      "BOE-A-2009-17606",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito de aplicación y exclusiones."
+    ],
+    [
+      "BOE-A-2009-17607",
       "title1",
       "art-3",
       "Artículo 3. Ámbito de aplicación y exclusiones."
@@ -45347,6 +45557,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "articulo-unico-modificacion-del-texto-articulado-de-la-ley-s",
       "Artículo único. Modificación del texto articulado de la"
+    ],
+    [
+      "BOE-A-2009-3145",
+      "title5",
+      "art-34",
+      "Artículo 34. Cumplimiento de trámites por los inspeccio"
     ]
   ],
   "satisfara": [
@@ -45577,6 +45793,18 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-3",
       "Artículo 3. Subvención extraordinaria para el fomento d"
+    ],
+    [
+      "BOE-A-2009-5311",
+      "title2",
+      "art-5",
+      "Artículo 5. Modificación del Real Decreto-ley 7/2008, d"
+    ],
+    [
+      "BOE-A-2008-20751",
+      "title1",
+      "art-13",
+      "Artículo 13. Ayudas financieras del Plan."
     ]
   ],
   "sano": [
@@ -46043,6 +46271,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "articulo-unico-determinacion-del-numero-maximo-de-fiscales-d",
       "Artículo único. Determinación del número máximo de fisc"
+    ],
+    [
+      "BOE-A-2009-1170",
+      "title1",
+      "articulo-unico-valor-unitario-especifico-por-central-a-aplic",
+      "Artículo único. Valor unitario específico por central a"
     ]
   ],
   "salvoconductos": [
@@ -47657,6 +47891,18 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "articulo-unico-modificacion-del-texto-articulado-de-la-ley-s",
       "Artículo único. Modificación del texto articulado de la"
+    ],
+    [
+      "BOE-A-2009-9043",
+      "title2",
+      "art-27",
+      "Artículo 27. Régimen sancionador."
+    ],
+    [
+      "BOE-A-2009-3145",
+      "title5",
+      "art-41",
+      "Artículo 41. Falta de subsanación de las deficiencias, "
     ]
   ],
   "sabados": [
@@ -48305,6 +48551,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-10",
       "Artículo 10. Cese de los vocales de la Comisión."
+    ],
+    [
+      "BOE-A-2009-16482",
+      "title2",
+      "art-8",
+      "Artículo 8. Formación de unidad en casos de cambio de p"
     ]
   ],
   "salientes": [
@@ -49367,6 +49619,18 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title2",
       "art-5",
       "Artículo 5. Modificación del Reglamento del Dominio Púb"
+    ],
+    [
+      "BOE-A-2008-20751",
+      "title2",
+      "art-54",
+      "Artículo 54. Objeto del programa."
+    ],
+    [
+      "BOE-A-2008-20751",
+      "title2",
+      "art-58",
+      "Artículo 58. Actuaciones protegidas."
     ]
   ],
   "salvaguardarse": [
@@ -49587,6 +49851,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title3",
       "art-36",
       "Artículo 36. Pliego de cargos."
+    ],
+    [
+      "BOE-A-2009-9973",
+      "title2",
+      "art-10",
+      "Artículo 10. Prescripción de infracciones."
     ]
   ],
   "salvado": [
@@ -54925,6 +55195,18 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title3",
       "art-37",
       "Artículo 37. Régimen económico."
+    ],
+    [
+      "BOE-A-2009-2508",
+      "title4",
+      "art-15",
+      "Artículo 15. Ascenso a los diferentes empleos"
+    ],
+    [
+      "BOE-A-2009-2508",
+      "title4",
+      "art-16",
+      "Artículo 16. Condiciones para el ascenso."
     ]
   ],
   "sat": [
@@ -55037,6 +55319,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title3",
       "art-5",
       "Artículo 5. Ceremonial para recibir y despedir a la Ban"
+    ],
+    [
+      "BOE-A-2009-2552",
+      "title4",
+      "art-34",
+      "Artículo 34. Elección de cargos directivos."
     ]
   ],
   "satelitales": [
@@ -59205,6 +59493,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title4",
       "art-59",
       "Artículo 59. Plan Sanitario del Agua."
+    ],
+    [
+      "BOE-A-2009-15439",
+      "title1",
+      "art-4",
+      "Artículo 4. Objetivos del Fondo y principios que lo ins"
     ]
   ],
   "sars": [
@@ -59361,6 +59655,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title3",
       "art-18",
       "Artículo 18. Transformación complementaria previa al co"
+    ],
+    [
+      "BOE-A-2009-5129",
+      "title1",
+      "art-7",
+      "Artículo 7. Verificación de la información por el veter"
     ]
   ],
   "sacrifiquen": [
@@ -59435,6 +59735,18 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title4",
       "art-42",
       "Artículo 42. Condiciones de concesión."
+    ],
+    [
+      "BOE-A-2009-12937",
+      "title1",
+      "art-4",
+      "Artículo 4. Condiciones mínimas de las explotaciones po"
+    ],
+    [
+      "BOE-A-2009-5129",
+      "title1",
+      "art-7",
+      "Artículo 7. Verificación de la información por el veter"
     ]
   ],
   "salmonela": [
@@ -61719,6 +62031,14 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-4",
       "Artículo 4. Vocalías y Secretaría."
+    ]
+  ],
+  "salvia": [
+    [
+      "BOE-A-2009-2552",
+      "title2",
+      "art-2",
+      "Artículo 2. Emblema."
     ]
   ]
 };

@@ -19,6 +19,12 @@ window.BOE_SEARCH_SHARDS["sw"] = {
       "title2",
       "art-12",
       "Artículo 12. Límites de emisión de los bonos de interna"
+    ],
+    [
+      "BOE-A-2008-20751",
+      "title1",
+      "art-12",
+      "Artículo 12. Préstamos convenidos: Características."
     ]
   ],
   "swaps": [

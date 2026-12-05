@@ -1429,6 +1429,24 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2009-12937",
+      "title1",
+      "art-4",
+      "Artículo 4. Condiciones mínimas de las explotaciones po"
+    ],
+    [
+      "BOE-A-2009-12937",
+      "title1",
+      "art-8",
+      "Artículo 8. Obligaciones de los titulares."
+    ],
+    [
+      "BOE-A-2009-10221",
+      "title1",
+      "art-4",
+      "Artículo 4. Nombramiento y mandato."
     ]
   ],
   "roles": [
@@ -2615,6 +2633,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title7",
       "art-54",
       "Artículo 54. Vigilancia del centro y control de accesos"
+    ],
+    [
+      "BOE-A-2009-2029",
+      "title3",
+      "art-17",
+      "Artículo 17. La autopsia judicial."
     ]
   ],
   "ronda": [
@@ -2743,6 +2767,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-6-1985-de-1-d",
       "Artículo único. Modificación de la Ley Orgánica 6/1985,"
+    ],
+    [
+      "BOE-A-2009-11932",
+      "title2",
+      "art-19",
+      "Artículo 19. Programa de Protección Radiológica."
     ]
   ],
   "rotatorio": [
@@ -2907,6 +2937,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title1",
       "art-3",
       "Artículo 3. Composición."
+    ],
+    [
+      "BOE-A-2009-10221",
+      "title1",
+      "art-4",
+      "Artículo 4. Nombramiento y mandato."
     ]
   ],
   "rotulacion": [
@@ -3351,6 +3387,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2009-15056",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito de aplicación."
     ]
   ],
   "rodaje": [
@@ -3643,6 +3685,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2008-20802",
+      "title1",
+      "articulo-octavo-modificacion-de-la-ley-38-1992-de-28-de-dici",
+      "Artículo octavo. Modificación de la Ley 38/1992, de 28 "
     ]
   ],
   "rogada": [
@@ -4877,6 +4925,18 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title7",
       "art-109",
       "Artículo 109. Comunicaciones de las comunidades autónom"
+    ],
+    [
+      "BOE-A-2009-18476",
+      "title2",
+      "art-5",
+      "Artículo 5. Competencias profesionales, personales y so"
+    ],
+    [
+      "BOE-A-2009-18476",
+      "title3",
+      "art-9",
+      "Artículo 9. Objetivos generales."
     ]
   ],
   "romper": [
@@ -8053,6 +8113,20 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title1",
       "art-5",
       "Artículo 5. Colección."
+    ]
+  ],
+  "rodilla": [
+    [
+      "BOE-A-2009-17606",
+      "title3",
+      "art-11",
+      "Artículo 11. Clasificación."
+    ],
+    [
+      "BOE-A-2009-17606",
+      "title9",
+      "art-33",
+      "Artículo 33. Tarjeta de implantación."
     ]
   ]
 };

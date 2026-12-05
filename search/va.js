@@ -19093,6 +19093,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title10",
       "art-353",
       "Artículo 353. Valoración de las participaciones o de la"
+    ],
+    [
+      "BOE-A-2009-1111",
+      "title1",
+      "art-6",
+      "Artículo 6. Procedimiento."
     ]
   ],
   "variables": [
@@ -25595,6 +25601,36 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title15",
       "art-529-decies",
       "Artículo 529 decies. Nombramiento y reelección de conse"
+    ],
+    [
+      "BOE-A-2009-15439",
+      "title4",
+      "art-21",
+      "Artículo 21. Evaluación."
+    ],
+    [
+      "BOE-A-2009-10221",
+      "title1",
+      "art-2",
+      "Artículo 2. Funciones."
+    ],
+    [
+      "BOE-A-2009-4724",
+      "title2",
+      "art-2",
+      "Artículo 2. Situaciones protegidas."
+    ],
+    [
+      "BOE-A-2009-4724",
+      "title2",
+      "art-8",
+      "Artículo 8. Nacimiento, duración y extinción del derech"
+    ],
+    [
+      "BOE-A-2009-4724",
+      "title3",
+      "art-22",
+      "Artículo 22. Situaciones protegidas."
     ]
   ],
   "valorando": [
@@ -26359,6 +26395,18 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title3",
       "art-9",
       "Artículo 9. Objetivos generales."
+    ],
+    [
+      "BOE-A-2009-18476",
+      "title3",
+      "art-9",
+      "Artículo 9. Objetivos generales."
+    ],
+    [
+      "BOE-A-2009-10221",
+      "title1",
+      "art-2",
+      "Artículo 2. Funciones."
     ]
   ],
   "vagones": [
@@ -28725,6 +28773,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title8",
       "art-260",
       "Artículo 260. Contenido de la memoria."
+    ],
+    [
+      "BOE-A-2009-2508",
+      "title3",
+      "art-13",
+      "Artículo 13. Evaluaciones extraordinarias para determin"
     ]
   ],
   "valoren": [
@@ -29437,6 +29491,18 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title3",
       "art-5",
       "Artículo 5. Comisiones y gastos."
+    ],
+    [
+      "BOE-A-2009-2508",
+      "title4",
+      "art-23",
+      "Artículo 23. Evaluaciones para el ascenso por el sistem"
+    ],
+    [
+      "BOE-A-2009-2508",
+      "title4",
+      "art-24",
+      "Artículo 24. Evaluaciones para el ascenso por el sistem"
     ]
   ],
   "valorativas": [
@@ -31771,6 +31837,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2009-14788",
+      "title7",
+      "art-110",
+      "Artículo 110. Pliego de condiciones particulares."
     ]
   ],
   "variaran": [
@@ -34159,6 +34231,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title2",
       "art-8",
       "Artículo 8. Prospectiva del título en el sector o secto"
+    ],
+    [
+      "BOE-A-2009-17606",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "valencia": [
@@ -35827,6 +35905,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-3-2004-de-29-de-dici",
       "Artículo primero. Modificación de la Ley 3/2004, de 29 "
+    ],
+    [
+      "BOE-A-2009-13988",
+      "title5",
+      "art-9",
+      "Artículo 9. Obligaciones adicionales de servicio públic"
     ]
   ],
   "valorarlo": [
@@ -36325,6 +36409,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title15",
       "art-529-bis",
       "Artículo 529 bis. Carácter necesario del consejo de adm"
+    ],
+    [
+      "BOE-A-2009-14788",
+      "title4",
+      "art-55",
+      "Artículo 55. Inicio del procedimiento."
     ]
   ],
   "valora": [
@@ -36727,6 +36817,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title8",
       "art-52",
       "Artículo 52. Importación de medicamentos autorizados."
+    ],
+    [
+      "BOE-A-2009-4724",
+      "title3",
+      "art-30",
+      "Artículo 30. Solicitud de la prestación económica por p"
     ]
   ],
   "variabilidad": [
@@ -38103,6 +38199,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title3",
       "art-27",
       "Artículo 27. Demostraciones aéreas de realización perió"
+    ],
+    [
+      "BOE-A-2009-9481",
+      "title2",
+      "art-11",
+      "Artículo 11. Duplicados."
     ]
   ],
   "variedades": [
@@ -40285,6 +40387,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title3",
       "art-23",
       "Artículo 23. Instalaciones."
+    ],
+    [
+      "BOE-A-2009-12937",
+      "title1",
+      "art-4",
+      "Artículo 4. Condiciones mínimas de las explotaciones po"
     ]
   ],
   "valorizar": [
@@ -40619,6 +40727,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title2",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2009-14788",
+      "title7",
+      "art-93",
+      "Artículo 93. Subasta."
     ]
   ],
   "varian": [
@@ -44495,6 +44609,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "articulo-unico-determinacion-del-numero-maximo-de-fiscales-d",
       "Artículo único. Determinación del número máximo de fisc"
+    ],
+    [
+      "BOE-A-2009-17496",
+      "title1",
+      "art-2",
+      "Artículo 2. Composición."
     ]
   ],
   "valoran": [
@@ -46669,6 +46789,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "articulo-unico-modificacion-del-reglamento-de-los-impuestos-",
       "Artículo único. Modificación del Reglamento de los Impu"
+    ],
+    [
+      "BOE-A-2009-16109",
+      "title1",
+      "art-5",
+      "Artículo 5. Etiquetado, presentación y publicidad."
     ]
   ],
   "vascos": [
@@ -46985,6 +47111,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title4",
       "art-47",
       "Artículo 47. Actuaciones sujetas a autorización."
+    ],
+    [
+      "BOE-A-2009-12206",
+      "title1",
+      "art-4",
+      "Artículo 4. Controles y toma de muestras previos al mov"
     ]
   ],
   "valiosa": [
@@ -49087,6 +49219,22 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title10",
       "art-353",
       "Artículo 353. Valoración de las participaciones o de la"
+    ]
+  ],
+  "vasculares": [
+    [
+      "BOE-A-2009-17606",
+      "title9",
+      "art-33",
+      "Artículo 33. Tarjeta de implantación."
+    ]
+  ],
+  "vandellos": [
+    [
+      "BOE-A-2009-1170",
+      "title1",
+      "articulo-unico-valor-unitario-especifico-por-central-a-aplic",
+      "Artículo único. Valor unitario específico por central a"
     ]
   ]
 };

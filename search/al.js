@@ -13019,6 +13019,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title3",
       "art-12",
       "Artículo 12. Contratos formativos."
+    ],
+    [
+      "BOE-A-2009-14828",
+      "title1",
+      "art-7",
+      "Artículo 7. Contratos para la formación y el aprendizaj"
     ]
   ],
   "alcanzar": [
@@ -17019,6 +17025,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title3",
       "art-53",
       "Artículo 53. Obligaciones relativas a los depósitos."
+    ],
+    [
+      "BOE-A-2009-12937",
+      "title1",
+      "art-4",
+      "Artículo 4. Condiciones mínimas de las explotaciones po"
     ]
   ],
   "alimenticias": [
@@ -17231,6 +17243,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-4",
       "Artículo 4. Disolventes de extracción autorizados."
+    ],
+    [
+      "BOE-A-2008-20751",
+      "title1",
+      "art-1",
+      "Artículo 1. Beneficiarios de las ayudas del Plan."
     ]
   ],
   "alejado": [
@@ -19641,6 +19659,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title9",
       "art-18",
       "Artículo 18. Interoperabilidad en la política de firma "
+    ],
+    [
+      "BOE-A-2008-20802",
+      "title1",
+      "articulo-primero-modificacion-del-texto-refundido-de-la-ley-",
+      "Artículo primero. Modificación del Texto Refundido de l"
     ]
   ],
   "alcanzado": [
@@ -21947,6 +21971,24 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2009-10751",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-24-1988-de-28-de-jul",
+      "Artículo primero. Modificación de la Ley 24/1988, de 28"
+    ],
+    [
+      "BOE-A-2009-10751",
+      "title1",
+      "articulo-segundo-modificacion-de-la-ley-26-1988-de-29-de-jul",
+      "Artículo segundo. Modificación de la Ley 26/1988, de 29"
+    ],
+    [
+      "BOE-A-2009-10751",
+      "title1",
+      "articulo-tercero-modificacion-del-texto-refundido-de-la-ley-",
+      "Artículo tercero. Modificación del Texto Refundido de l"
     ]
   ],
   "altas": [
@@ -23483,6 +23525,18 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-6",
       "Artículo 6. Acreditación de la situación legal de cese "
+    ],
+    [
+      "BOE-A-2009-14788",
+      "title3",
+      "art-42",
+      "Artículo 42. Reversión de los bienes y derechos."
+    ],
+    [
+      "BOE-A-2009-14788",
+      "title4",
+      "art-57",
+      "Artículo 57. Instrucción del procedimiento."
     ]
   ],
   "alternativa": [
@@ -26917,6 +26971,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title2",
       "art-5",
       "Artículo 5. Modificaciones sustanciales de las condicio"
+    ],
+    [
+      "BOE-A-2009-11932",
+      "title2",
+      "art-28",
+      "Artículo 28. Obligaciones de los Servicios y Unidades T"
     ]
   ],
   "alegada": [
@@ -27429,6 +27489,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-8",
       "Artículo 8. Comité de Evaluación. Informes propuesta de"
+    ],
+    [
+      "BOE-A-2009-9481",
+      "title2",
+      "art-11",
+      "Artículo 11. Duplicados."
     ]
   ],
   "altere": [
@@ -27989,6 +28055,18 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2009-14788",
+      "title5",
+      "art-77",
+      "Artículo 77. Mutación demanial de bienes muebles."
+    ],
+    [
+      "BOE-A-2008-20802",
+      "title1",
+      "articulo-cuarto-bonificacion-en-el-impuesto-sobre-actividade",
+      "Artículo cuarto. Bonificación en el Impuesto sobre Acti"
     ]
   ],
   "alegarse": [
@@ -28587,6 +28665,18 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title11",
       "art-196",
       "Artículo 196. Infracciones graves."
+    ],
+    [
+      "BOE-A-2009-17606",
+      "title5",
+      "art-21",
+      "Artículo 21. Procedimiento del organismo notificado."
+    ],
+    [
+      "BOE-A-2009-17607",
+      "title5",
+      "art-18",
+      "Artículo 18. Procedimiento del organismo notificado."
     ]
   ],
   "alertas": [
@@ -29821,6 +29911,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "articulo-unico-modificacion-del-texto-articulado-de-la-ley-s",
       "Artículo único. Modificación del texto articulado de la"
+    ],
+    [
+      "BOE-A-2009-3145",
+      "title5",
+      "art-33",
+      "Artículo 33. Medidas provisionales."
     ]
   ],
   "alcanzados": [
@@ -47013,6 +47109,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "articulo-tercero-modificacion-de-la-ley-24-1988-de-28-de-jul",
       "Artículo tercero. Modificación de la Ley 24/1988, de 28"
+    ],
+    [
+      "BOE-A-2009-13988",
+      "title2",
+      "art-4",
+      "Artículo 4. Porcentaje sobre el rendimiento de la tasa "
     ]
   ],
   "alza": [
@@ -47453,6 +47555,36 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title7",
       "art-18",
       "Artículo 18. Funciones."
+    ],
+    [
+      "BOE-A-2009-14788",
+      "title7",
+      "art-93",
+      "Artículo 93. Subasta."
+    ],
+    [
+      "BOE-A-2009-14788",
+      "title7",
+      "art-104",
+      "Artículo 104. Subasta al alza."
+    ],
+    [
+      "BOE-A-2009-14788",
+      "title7",
+      "art-108",
+      "Artículo 108. Subasta con proposición económica en sobr"
+    ],
+    [
+      "BOE-A-2008-20802",
+      "title1",
+      "articulo-quinto-modificacion-de-la-ley-37-1992-de-28-de-dici",
+      "Artículo quinto. Modificación de la Ley 37/1992, de 28 "
+    ],
+    [
+      "BOE-A-2008-20802",
+      "title1",
+      "articulo-sexto-modificacion-de-la-ley-20-1991-de-7-de-junio-",
+      "Artículo sexto. Modificación de la Ley 20/1991, de 7 de"
     ]
   ],
   "alzado": [
@@ -48625,6 +48757,18 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-4",
       "Artículo 4. Acreditación de la situación legal de cese "
+    ],
+    [
+      "BOE-A-2009-14788",
+      "title4",
+      "art-57",
+      "Artículo 57. Instrucción del procedimiento."
+    ],
+    [
+      "BOE-A-2009-14788",
+      "title4",
+      "art-65",
+      "Artículo 65. Instrucción del procedimiento."
     ]
   ],
   "alzara": [
@@ -49903,6 +50047,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-2",
       "Artículo 2. Sustitución parcial del Decreto 2484/1967, "
+    ],
+    [
+      "BOE-A-2009-12937",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
     ]
   ],
   "alquileres": [
@@ -50079,6 +50229,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-4",
       "Artículo 4. Modificación de la Ley 3/1993, de 22 de mar"
+    ],
+    [
+      "BOE-A-2008-20751",
+      "title2",
+      "art-26",
+      "Artículo 26. Viviendas protegidas para arrendamiento co"
     ]
   ],
   "alcanzasen": [
@@ -50537,6 +50693,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title3",
       "art-14",
       "Artículo 14. Transporte y alojamiento de los familiares"
+    ],
+    [
+      "BOE-A-2008-20751",
+      "title2",
+      "art-35",
+      "Artículo 35. Características básicas y superficies."
     ]
   ],
   "alojarse": [
@@ -50681,6 +50843,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title2",
       "art-7",
       "Artículo 7. Responsable de la seguridad."
+    ],
+    [
+      "BOE-A-2009-12206",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "alojados": [
@@ -51855,6 +52023,24 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-6",
       "Artículo 6. Cuantía de las ayudas."
+    ],
+    [
+      "BOE-A-2009-10220",
+      "title1",
+      "art-2",
+      "Artículo 2. Composición."
+    ],
+    [
+      "BOE-A-2009-9481",
+      "title3",
+      "art-51",
+      "Artículo 51. Organización y regulación de las pruebas d"
+    ],
+    [
+      "BOE-A-2009-4724",
+      "title2",
+      "art-3",
+      "Artículo 3. Beneficiarios."
     ]
   ],
   "alojamiento": [
@@ -52977,6 +53163,18 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-37-1992-de-28-de-dic",
       "Artículo primero. Modificación de la Ley 37/1992, de 28"
+    ],
+    [
+      "BOE-A-2008-20802",
+      "title1",
+      "articulo-quinto-modificacion-de-la-ley-37-1992-de-28-de-dici",
+      "Artículo quinto. Modificación de la Ley 37/1992, de 28 "
+    ],
+    [
+      "BOE-A-2008-20802",
+      "title1",
+      "articulo-sexto-modificacion-de-la-ley-20-1991-de-7-de-junio-",
+      "Artículo sexto. Modificación de la Ley 20/1991, de 7 de"
     ]
   ],
   "aleatorias": [
@@ -54333,6 +54531,18 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-16-2002-de-1-de-juli",
       "Artículo primero. Modificación de la Ley 16/2002, de 1 "
+    ],
+    [
+      "BOE-A-2008-20802",
+      "title1",
+      "articulo-quinto-modificacion-de-la-ley-37-1992-de-28-de-dici",
+      "Artículo quinto. Modificación de la Ley 37/1992, de 28 "
+    ],
+    [
+      "BOE-A-2008-20802",
+      "title1",
+      "articulo-sexto-modificacion-de-la-ley-20-1991-de-7-de-junio-",
+      "Artículo sexto. Modificación de la Ley 20/1991, de 7 de"
     ]
   ],
   "alcoholica": [
@@ -54503,6 +54713,18 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title4",
       "art-22",
       "Artículo 22. Modificación del Texto Articulado de la Le"
+    ],
+    [
+      "BOE-A-2008-20802",
+      "title1",
+      "articulo-quinto-modificacion-de-la-ley-37-1992-de-28-de-dici",
+      "Artículo quinto. Modificación de la Ley 37/1992, de 28 "
+    ],
+    [
+      "BOE-A-2008-20802",
+      "title1",
+      "articulo-sexto-modificacion-de-la-ley-20-1991-de-7-de-junio-",
+      "Artículo sexto. Modificación de la Ley 20/1991, de 7 de"
     ]
   ],
   "alcoholicas": [
@@ -55159,6 +55381,24 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "articulo-unico-modificacion-del-texto-articulado-de-la-ley-s",
       "Artículo único. Modificación del texto articulado de la"
+    ],
+    [
+      "BOE-A-2009-9481",
+      "title3",
+      "art-43",
+      "Artículo 43. Pruebas a realizar."
+    ],
+    [
+      "BOE-A-2008-20802",
+      "title1",
+      "articulo-quinto-modificacion-de-la-ley-37-1992-de-28-de-dici",
+      "Artículo quinto. Modificación de la Ley 37/1992, de 28 "
+    ],
+    [
+      "BOE-A-2008-20802",
+      "title1",
+      "articulo-sexto-modificacion-de-la-ley-20-1991-de-7-de-junio-",
+      "Artículo sexto. Modificación de la Ley 20/1991, de 7 de"
     ]
   ],
   "albumina": [
@@ -57243,6 +57483,60 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2008-20751",
+      "title1",
+      "art-2",
+      "Artículo 2. Actuaciones protegidas."
+    ],
+    [
+      "BOE-A-2008-20751",
+      "title1",
+      "art-3",
+      "Artículo 3. Condiciones generales de los demandantes de"
+    ],
+    [
+      "BOE-A-2008-20751",
+      "title1",
+      "art-6",
+      "Artículo 6. Duración del régimen de protección de las v"
+    ],
+    [
+      "BOE-A-2008-20751",
+      "title1",
+      "art-12",
+      "Artículo 12. Préstamos convenidos: Características."
+    ],
+    [
+      "BOE-A-2008-20751",
+      "title1",
+      "art-17",
+      "Artículo 17. Participación de los Ayuntamientos."
+    ],
+    [
+      "BOE-A-2008-20751",
+      "title2",
+      "art-21",
+      "Artículo 21. Ejes básicos y programas del Plan."
+    ],
+    [
+      "BOE-A-2008-20751",
+      "title2",
+      "art-35",
+      "Artículo 35. Características básicas y superficies."
+    ],
+    [
+      "BOE-A-2008-20751",
+      "title2",
+      "art-36",
+      "Artículo 36. Condiciones de uso y gestión."
+    ],
+    [
+      "BOE-A-2008-20751",
+      "title2",
+      "art-37",
+      "Artículo 37. Financiación de la promoción de alojamient"
     ]
   ],
   "alimento": [
@@ -57677,6 +57971,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2009-16109",
+      "title1",
+      "art-3",
+      "Artículo 3. Ingredientes y criterios de pureza."
     ]
   ],
   "alhajas": [
@@ -61139,6 +61439,18 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title3",
       "art-44",
       "Artículo 44. Devolución del expediente al instructor."
+    ],
+    [
+      "BOE-A-2009-14788",
+      "title4",
+      "art-68",
+      "Artículo 68. Ejercicio de la recuperación de la posesió"
+    ],
+    [
+      "BOE-A-2009-3145",
+      "title5",
+      "art-36",
+      "Artículo 36. Trámite de audiencia."
     ]
   ],
   "alegando": [
@@ -63071,6 +63383,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-organica-1-1996-de-1",
       "Artículo primero. Modificación de la Ley Orgánica 1/199"
+    ],
+    [
+      "BOE-A-2009-2029",
+      "title3",
+      "art-22",
+      "Artículo 22. Entrega y traslado."
     ]
   ],
   "alcaldes": [
@@ -63385,6 +63703,18 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "articulo-unico-modificacion-del-texto-articulado-de-la-ley-s",
       "Artículo único. Modificación del texto articulado de la"
+    ],
+    [
+      "BOE-A-2009-17001",
+      "title2",
+      "art-12",
+      "Artículo 12. Solicitud de financiación."
+    ],
+    [
+      "BOE-A-2009-17001",
+      "title3",
+      "art-19",
+      "Artículo 19. Solicitud de financiación."
     ]
   ],
   "alterados": [
@@ -63501,6 +63831,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-5",
       "Artículo 5. Impuesto sobre los Gases Fluorados de Efect"
+    ],
+    [
+      "BOE-A-2009-11932",
+      "title2",
+      "art-13",
+      "Artículo 13. Declaración de modificación y baja de inst"
     ]
   ],
   "alcaldias": [
@@ -64725,6 +65061,18 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-3",
       "Artículo 3. Ampliación del concepto de rehabilitación e"
+    ],
+    [
+      "BOE-A-2008-20802",
+      "title1",
+      "articulo-sexto-modificacion-de-la-ley-20-1991-de-7-de-junio-",
+      "Artículo sexto. Modificación de la Ley 20/1991, de 7 de"
+    ],
+    [
+      "BOE-A-2008-20751",
+      "title2",
+      "art-58",
+      "Artículo 58. Actuaciones protegidas."
     ]
   ],
   "alzar": [
@@ -64983,6 +65331,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "articulo-cuarto-modificacion-de-la-ley-1-2000-de-7-de-enero-",
       "Artículo cuarto. Modificación de la Ley 1/2000, de 7 de"
+    ],
+    [
+      "BOE-A-2009-18733",
+      "title1",
+      "articulo-segundo-modificacion-de-la-ley-1-2000-de-7-de-enero",
+      "Artículo segundo. Modificación de la Ley 1/2000, de 7 d"
     ]
   ],
   "altamente": [
@@ -65309,6 +65663,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title6",
       "art-65",
       "Artículo 65. Contabilidad de coberturas de transaccione"
+    ],
+    [
+      "BOE-A-2009-15439",
+      "title3",
+      "art-11",
+      "Artículo 11. Criterios geográficos de actuación."
     ]
   ],
   "alquilen": [
@@ -67043,6 +67403,18 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2009-17606",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2009-17607",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "almacenada": [
@@ -67441,6 +67813,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title4",
       "art-26",
       "Artículo 26. Modificación de la Ley 24/1998, de 13 de j"
+    ],
+    [
+      "BOE-A-2009-3145",
+      "title3",
+      "art-13",
+      "Artículo 13. Tratamiento de la información."
     ]
   ],
   "alianzas": [
@@ -69113,6 +69491,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title4",
       "art-17",
       "Artículo 17. Medidas provisionales."
+    ],
+    [
+      "BOE-A-2009-3145",
+      "title5",
+      "art-33",
+      "Artículo 33. Medidas provisionales."
     ]
   ],
   "alzo": [
@@ -70025,6 +70409,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "articulo-tercero-modificacion-de-la-ley-38-1992-de-28-de-dic",
       "Artículo tercero. Modificación de la Ley 38/1992, de 28"
+    ],
+    [
+      "BOE-A-2009-5129",
+      "title1",
+      "art-7",
+      "Artículo 7. Verificación de la información por el veter"
     ]
   ],
   "alambiques": [
@@ -71219,6 +71609,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-2",
       "Artículo 2. Definición, naturaleza y caracteres de las "
+    ],
+    [
+      "BOE-A-2009-14788",
+      "title7",
+      "art-98",
+      "Artículo 98. Garantía, formalización y pago."
     ]
   ],
   "allanare": [
@@ -71491,6 +71887,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-hipotecaria-en-su-re",
       "Artículo primero. Modificación de la Ley Hipotecaria en"
+    ],
+    [
+      "BOE-A-2009-14788",
+      "title4",
+      "art-50",
+      "Artículo 50. Informe técnico y otros documentos."
     ]
   ],
   "alzare": [
@@ -71871,6 +72273,24 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2009-16109",
+      "title1",
+      "art-5",
+      "Artículo 5. Etiquetado, presentación y publicidad."
+    ],
+    [
+      "BOE-A-2009-16109",
+      "title1",
+      "art-10",
+      "Artículo 10. Medidas cautelares."
+    ],
+    [
+      "BOE-A-2009-12937",
+      "title1",
+      "art-4",
+      "Artículo 4. Condiciones mínimas de las explotaciones po"
     ]
   ],
   "albergar": [
@@ -72125,6 +72545,36 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title2",
       "art-5",
       "Artículo 5. Modificación del Reglamento del Dominio Púb"
+    ],
+    [
+      "BOE-A-2009-12937",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2009-12937",
+      "title1",
+      "art-4",
+      "Artículo 4. Condiciones mínimas de las explotaciones po"
+    ],
+    [
+      "BOE-A-2009-5129",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2008-20751",
+      "title2",
+      "art-35",
+      "Artículo 35. Características básicas y superficies."
+    ],
+    [
+      "BOE-A-2008-20751",
+      "title2",
+      "art-36",
+      "Artículo 36. Condiciones de uso y gestión."
     ]
   ],
   "alimentarias": [
@@ -73551,6 +74001,24 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title3",
       "art-9",
       "Artículo 9. Requisitos para la obtención de órganos de "
+    ],
+    [
+      "BOE-A-2009-2029",
+      "title3",
+      "art-25",
+      "Artículo 25. El punto de información."
+    ],
+    [
+      "BOE-A-2009-2029",
+      "title3",
+      "art-26",
+      "Artículo 26. La oficina de recepción de denuncias."
+    ],
+    [
+      "BOE-A-2009-2029",
+      "title3",
+      "art-33",
+      "Artículo 33. La zona de asistencia sanitaria, social y "
     ]
   ],
   "alzarse": [
@@ -77663,6 +78131,18 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title2",
       "art-5",
       "Artículo 5. Sujetos obligados a permitir el depósito le"
+    ],
+    [
+      "BOE-A-2008-20751",
+      "title2",
+      "art-35",
+      "Artículo 35. Características básicas y superficies."
+    ],
+    [
+      "BOE-A-2008-20751",
+      "title2",
+      "art-37",
+      "Artículo 37. Financiación de la promoción de alojamient"
     ]
   ],
   "albufeira": [
@@ -79391,6 +79871,18 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title11",
       "art-367",
       "Artículo 367. Responsabilidad solidaria por las deudas "
+    ],
+    [
+      "BOE-A-2009-9481",
+      "title4",
+      "art-73",
+      "Artículo 73. Canje de los permisos de conducción y de l"
+    ],
+    [
+      "BOE-A-2009-2552",
+      "title5",
+      "art-41",
+      "Artículo 41. Votaciones."
     ]
   ],
   "alfabeticamente": [
@@ -80501,6 +80993,18 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2009-12937",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2009-12937",
+      "title1",
+      "art-4",
+      "Artículo 4. Condiciones mínimas de las explotaciones po"
     ]
   ],
   "alcoholemia": [
@@ -81067,6 +81571,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2009-11932",
+      "title2",
+      "art-12",
+      "Artículo 12. Declaración de instalaciones."
     ]
   ],
   "aloja": [
@@ -84325,6 +84835,18 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-1",
       "Artículo 1. Modificación de la Ley 26/2009, de 23 de di"
+    ],
+    [
+      "BOE-A-2009-10220",
+      "title1",
+      "art-2",
+      "Artículo 2. Composición."
+    ],
+    [
+      "BOE-A-2009-2508",
+      "title2",
+      "art-1",
+      "Artículo 1. Definiciones."
     ]
   ],
   "alterarla": [
@@ -86169,6 +86691,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "articulo-decimotercero-modificacion-del-real-decreto-919-200",
       "Artículo decimotercero. Modificación del Real Decreto 9"
+    ],
+    [
+      "BOE-A-2008-20751",
+      "title2",
+      "art-45",
+      "Artículo 45. Objeto del programa."
     ]
   ],
   "alelado": [
@@ -86313,6 +86841,18 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title3",
       "art-30",
       "Artículo 30. Gratuidad de la donación y utilización de "
+    ],
+    [
+      "BOE-A-2009-6646",
+      "title1",
+      "art-2",
+      "Artículo 2. Condecoraciones."
+    ],
+    [
+      "BOE-A-2009-6646",
+      "title1",
+      "art-8",
+      "Artículo 8. Criterios de valoración."
     ]
   ],
   "altruistas": [
@@ -86433,6 +86973,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title4",
       "art-62",
       "Artículo 62. Depósitos."
+    ],
+    [
+      "BOE-A-2009-12937",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "alelicas": [
@@ -87953,6 +88499,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title2",
       "art-5",
       "Artículo 5. Emblemas y distintivos."
+    ],
+    [
+      "BOE-A-2009-2552",
+      "title2",
+      "art-2",
+      "Artículo 2. Emblema."
     ]
   ],
   "alterador": [
@@ -88085,6 +88637,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title3",
       "art-10",
       "Artículo 10. Bonificaciones de cuotas por la contrataci"
+    ],
+    [
+      "BOE-A-2009-9481",
+      "title4",
+      "art-73",
+      "Artículo 73. Canje de los permisos de conducción y de l"
     ]
   ],
   "alteraren": [
@@ -88517,6 +89075,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2009-17606",
+      "title1",
+      "art-5",
+      "Artículo 5. Requisitos esenciales."
     ]
   ],
   "alargar": [
@@ -88875,6 +89439,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title2",
       "art-7",
       "Artículo 7. Contenido de la información."
+    ],
+    [
+      "BOE-A-2009-2073",
+      "title3",
+      "art-8",
+      "Artículo 8. Información de carácter general contenida e"
     ]
   ],
   "albuferas": [
@@ -89125,6 +89695,14 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title3",
       "art-16",
       "Artículo 16. Objeto y requisitos."
+    ]
+  ],
+  "almaraz": [
+    [
+      "BOE-A-2009-1170",
+      "title1",
+      "articulo-unico-valor-unitario-especifico-por-central-a-aplic",
+      "Artículo único. Valor unitario específico por central a"
     ]
   ]
 };

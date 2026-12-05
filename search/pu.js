@@ -21047,6 +21047,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title1",
       "art-4",
       "Artículo 4. Criterios de identidad y pureza de las mate"
+    ],
+    [
+      "BOE-A-2009-16109",
+      "title1",
+      "art-3",
+      "Artículo 3. Ingredientes y criterios de pureza."
     ]
   ],
   "puro": [
@@ -21723,6 +21729,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title1",
       "art-3",
       "Artículo 3. Funciones."
+    ],
+    [
+      "BOE-A-2009-13988",
+      "title3",
+      "art-7",
+      "Artículo 7. Ingresos derivados de la actividad."
     ]
   ],
   "publicara": [
@@ -27687,6 +27699,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title3",
       "art-9",
       "Artículo 9. Acceso a la documentación de los Archivos J"
+    ],
+    [
+      "BOE-A-2009-2029",
+      "title3",
+      "art-29",
+      "Artículo 29. Las funciones generales del equipo «ante m"
     ]
   ],
   "publicitaria": [
@@ -29049,6 +29067,24 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title2",
       "art-9",
       "Artículo 9. Derecho de información sobre los servicios "
+    ],
+    [
+      "BOE-A-2009-4724",
+      "title2",
+      "art-3",
+      "Artículo 3. Beneficiarios."
+    ],
+    [
+      "BOE-A-2009-2552",
+      "title4",
+      "art-30",
+      "Artículo 30. Censor."
+    ],
+    [
+      "BOE-A-2009-2029",
+      "title5",
+      "art-37",
+      "Artículo 37. Centro de Integración de Datos."
     ]
   ],
   "puestas": [
@@ -35699,6 +35735,18 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title1",
       "art-8",
       "Artículo 8. Límites en la disponibilidad de frecuencias"
+    ],
+    [
+      "BOE-A-2009-14788",
+      "title7",
+      "art-104",
+      "Artículo 104. Subasta al alza."
+    ],
+    [
+      "BOE-A-2009-14788",
+      "title7",
+      "art-108",
+      "Artículo 108. Subasta con proposición económica en sobr"
     ]
   ],
   "pujar": [
@@ -36977,6 +37025,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title4",
       "art-40",
       "Artículo 40. Determinación inicial de las pensiones esp"
+    ],
+    [
+      "BOE-A-2009-3145",
+      "title5",
+      "art-33",
+      "Artículo 33. Medidas provisionales."
     ]
   ],
   "publicandolos": [
@@ -38011,6 +38065,18 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title6",
       "art-47",
       "Artículo 47. Modificación de la Ley 29/2006, de 26 de j"
+    ],
+    [
+      "BOE-A-2009-17606",
+      "title11",
+      "art-38",
+      "Artículo 38. Publicidad y promoción de los productos."
+    ],
+    [
+      "BOE-A-2009-5131",
+      "title1",
+      "art-5",
+      "Artículo 5. Carácter de las distinciones."
     ]
   ],
   "publicitario": [
@@ -38337,6 +38403,18 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title6",
       "art-47",
       "Artículo 47. Modificación de la Ley 29/2006, de 26 de j"
+    ],
+    [
+      "BOE-A-2009-17606",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2009-17607",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "puros": [
@@ -38465,6 +38543,18 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title1",
       "art-4",
       "Artículo 4. Conceptos subvencionables."
+    ],
+    [
+      "BOE-A-2008-20802",
+      "title1",
+      "articulo-quinto-modificacion-de-la-ley-37-1992-de-28-de-dici",
+      "Artículo quinto. Modificación de la Ley 37/1992, de 28 "
+    ],
+    [
+      "BOE-A-2008-20802",
+      "title1",
+      "articulo-sexto-modificacion-de-la-ley-20-1991-de-7-de-junio-",
+      "Artículo sexto. Modificación de la Ley 20/1991, de 7 de"
     ]
   ],
   "puritos": [
@@ -38485,6 +38575,18 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title1",
       "art-11",
       "Artículo 11. Arbitrio sobre Importaciones y Entregas de"
+    ],
+    [
+      "BOE-A-2008-20802",
+      "title1",
+      "articulo-quinto-modificacion-de-la-ley-37-1992-de-28-de-dici",
+      "Artículo quinto. Modificación de la Ley 37/1992, de 28 "
+    ],
+    [
+      "BOE-A-2008-20802",
+      "title1",
+      "articulo-sexto-modificacion-de-la-ley-20-1991-de-7-de-junio-",
+      "Artículo sexto. Modificación de la Ley 20/1991, de 7 de"
     ]
   ],
   "puertas": [
@@ -39509,6 +39611,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title3",
       "art-21",
       "Artículo 21. Inspecciones."
+    ],
+    [
+      "BOE-A-2009-16772",
+      "title1",
+      "art-5",
+      "Artículo 5. Determinación e inversión de tendencias sig"
     ]
   ],
   "punible": [
@@ -40949,6 +41057,24 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2009-18733",
+      "title1",
+      "articulo-segundo-modificacion-de-la-ley-1-2000-de-7-de-enero",
+      "Artículo segundo. Modificación de la Ley 1/2000, de 7 d"
+    ],
+    [
+      "BOE-A-2009-18733",
+      "title1",
+      "articulo-tercero-modificacion-de-la-ley-49-1960-de-21-de-jul",
+      "Artículo tercero. Modificación de la Ley 49/1960, de 21"
+    ],
+    [
+      "BOE-A-2009-14788",
+      "title4",
+      "art-65",
+      "Artículo 65. Instrucción del procedimiento."
     ]
   ],
   "publiquen": [
@@ -41401,6 +41527,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title15",
       "art-537",
       "Artículo 537. Deber de información complementaria."
+    ],
+    [
+      "BOE-A-2009-2552",
+      "title3",
+      "art-16",
+      "Artículo 16. Obligaciones de los Académicos Correspondi"
     ]
   ],
   "pudo": [
@@ -41625,6 +41757,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
       "Artículo único. Modificación de la Ley 22/2003, de 9 de"
+    ],
+    [
+      "BOE-A-2009-4724",
+      "title2",
+      "art-3",
+      "Artículo 3. Beneficiarios."
     ]
   ],
   "puso": [
@@ -42641,6 +42779,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-1-2000-de-7-de-enero",
       "Artículo primero. Modificación de la Ley 1/2000, de 7 d"
+    ],
+    [
+      "BOE-A-2009-14788",
+      "title7",
+      "art-104",
+      "Artículo 104. Subasta al alza."
     ]
   ],
   "punta": [
@@ -43955,6 +44099,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title5",
       "art-20",
       "Artículo 20. Resolución de autorización de la red de di"
+    ],
+    [
+      "BOE-A-2009-14788",
+      "title3",
+      "art-19",
+      "Artículo 19. Actuaciones posteriores a la adjudicación."
     ]
   ],
   "publicitando": [
@@ -45257,6 +45407,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title2",
       "art-8",
       "Artículo 8. Condiciones sobre ubicación y separación sa"
+    ],
+    [
+      "BOE-A-2009-12937",
+      "title1",
+      "art-4",
+      "Artículo 4. Condiciones mínimas de las explotaciones po"
     ]
   ],
   "publicitarlos": [
@@ -45459,6 +45615,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title6",
       "art-44",
       "Artículo 44. Valores límite de emisión."
+    ],
+    [
+      "BOE-A-2009-16772",
+      "title1",
+      "art-4",
+      "Artículo 4. Procedimiento de evaluación del estado quím"
     ]
   ],
   "pubicas": [
@@ -46593,6 +46755,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title2",
       "art-7-2",
       "Artículo 7. Sistemas de vigilancia de las calderas."
+    ],
+    [
+      "BOE-A-2009-11932",
+      "title2",
+      "art-19",
+      "Artículo 19. Programa de Protección Radiológica."
     ]
   ],
   "punzon": [
@@ -46861,6 +47029,14 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title2",
       "art-23",
       "Artículo 23. Ámbitos objetivo y subjetivo."
+    ]
+  ],
+  "pulseras": [
+    [
+      "BOE-A-2009-2029",
+      "title3",
+      "art-8",
+      "Artículo 8. Actuaciones básicas."
     ]
   ]
 };

@@ -15731,6 +15731,18 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title1",
       "art-3",
       "Artículo 3. Legitimación para la negociación de los con"
+    ],
+    [
+      "BOE-A-2009-4724",
+      "title4",
+      "art-32",
+      "Artículo 32. Beneficiarias."
+    ],
+    [
+      "BOE-A-2009-4724",
+      "title4",
+      "art-41",
+      "Artículo 41. Beneficiarias."
     ]
   ],
   "afirmativo": [
@@ -16787,6 +16799,18 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title3",
       "art-30",
       "Artículo 30. Forma, contenido y fecha de celebración de"
+    ],
+    [
+      "BOE-A-2009-4724",
+      "title2",
+      "art-3",
+      "Artículo 3. Beneficiarios."
+    ],
+    [
+      "BOE-A-2009-4724",
+      "title3",
+      "art-23",
+      "Artículo 23. Beneficiarios."
     ]
   ],
   "afectarles": [
@@ -16885,6 +16909,18 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title3",
       "art-12",
       "Artículo 12. Difusión del plan de seguridad."
+    ],
+    [
+      "BOE-A-2009-14788",
+      "title7",
+      "art-103",
+      "Artículo 103. Convocatoria."
+    ],
+    [
+      "BOE-A-2009-14788",
+      "title7",
+      "art-112",
+      "Artículo 112. Convocatoria."
     ]
   ],
   "afronta": [
@@ -17443,6 +17479,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title3",
       "art-19",
       "Artículo 19. Modificación de la Ley 34/1998, de 7 de oc"
+    ],
+    [
+      "BOE-A-2009-3145",
+      "title2",
+      "art-4",
+      "Artículo 4. Objeto de la inspección aeronáutica."
     ]
   ],
   "afectaran": [
@@ -18273,6 +18315,18 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title1",
       "art-5",
       "Artículo 5. Modificación la Ley 33/2003, de 3 de noviem"
+    ],
+    [
+      "BOE-A-2009-14788",
+      "title5",
+      "art-71",
+      "Artículo 71. Afectaciones concurrentes."
+    ],
+    [
+      "BOE-A-2009-14788",
+      "title8",
+      "art-136",
+      "Artículo 136. Funciones."
     ]
   ],
   "afectarlo": [
@@ -20885,6 +20939,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title2",
       "art-7",
       "Artículo 7. Entorno profesional."
+    ],
+    [
+      "BOE-A-2009-12937",
+      "title1",
+      "art-4",
+      "Artículo 4. Condiciones mínimas de las explotaciones po"
     ]
   ],
   "aficiones": [
@@ -22345,6 +22405,18 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title2",
       "art-8",
       "Artículo 8. Definiciones."
+    ],
+    [
+      "BOE-A-2009-17606",
+      "title10",
+      "art-35",
+      "Artículo 35. Medidas de protección de la salud."
+    ],
+    [
+      "BOE-A-2009-17607",
+      "title10",
+      "art-31",
+      "Artículo 31. Medidas de protección de la salud."
     ]
   ],
   "afectasen": [
@@ -22413,6 +22485,18 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title4",
       "art-66",
       "Artículo 66. Aportación de empresa."
+    ],
+    [
+      "BOE-A-2009-4724",
+      "title4",
+      "art-31",
+      "Artículo 31. Situación protegida."
+    ],
+    [
+      "BOE-A-2009-4724",
+      "title5",
+      "art-49",
+      "Artículo 49. Situación protegida."
     ]
   ],
   "afirmativas": [
@@ -23021,6 +23105,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title2",
       "art-8",
       "Artículo 8. Prospectiva del título en el sector o secto"
+    ],
+    [
+      "BOE-A-2009-4724",
+      "title2",
+      "art-14",
+      "Artículo 14. Solicitud de la prestación económica por m"
     ]
   ],
   "afianzar": [
@@ -23755,6 +23845,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-19-1994-de-6-de-julio-",
       "Artículo único. Modificación de la Ley 19/1994, de 6 de"
+    ],
+    [
+      "BOE-A-2009-10221",
+      "title1",
+      "art-2",
+      "Artículo 2. Funciones."
     ]
   ],
   "aflore": [
@@ -23921,6 +24017,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-3-2013-de-20-",
       "Artículo único. Modificación de la Ley Orgánica 3/2013,"
+    ],
+    [
+      "BOE-A-2009-16109",
+      "title1",
+      "art-5",
+      "Artículo 5. Etiquetado, presentación y publicidad."
     ]
   ],
   "afectaria": [

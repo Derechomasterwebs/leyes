@@ -5381,6 +5381,30 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-8",
       "Artículo 8. Límites en la disponibilidad de frecuencias"
+    ],
+    [
+      "BOE-A-2009-14788",
+      "title7",
+      "art-104",
+      "Artículo 104. Subasta al alza."
+    ],
+    [
+      "BOE-A-2009-14788",
+      "title7",
+      "art-108",
+      "Artículo 108. Subasta con proposición económica en sobr"
+    ],
+    [
+      "BOE-A-2009-14788",
+      "title7",
+      "art-109",
+      "Artículo 109. Criterios aplicables."
+    ],
+    [
+      "BOE-A-2009-14788",
+      "title7",
+      "art-111",
+      "Artículo 111. Procedimiento abierto."
     ]
   ],
   "ligado": [
@@ -17195,6 +17219,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title6",
       "art-88",
       "Artículo 88. Requisitos y compromisos."
+    ],
+    [
+      "BOE-A-2009-17606",
+      "title3",
+      "art-14",
+      "Artículo 14. Sistemas, conjuntos y equipos para procedi"
     ]
   ],
   "libertades": [
@@ -18399,6 +18429,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title4",
       "art-11",
       "Artículo 11. Justificación y documentación a remitir po"
+    ],
+    [
+      "BOE-A-2009-17001",
+      "title2",
+      "art-15",
+      "Artículo 15. Adjudicaciones de las obras, suministros y"
     ]
   ],
   "listado": [
@@ -20403,6 +20439,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title4",
       "art-4",
       "Artículo 4. Modificación de la Ley 29/2006, de 26 de ju"
+    ],
+    [
+      "BOE-A-2009-13988",
+      "title2",
+      "art-6",
+      "Artículo 6. Aportación a realizar por los prestadores d"
     ]
   ],
   "liderazgo": [
@@ -21253,6 +21295,18 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-8",
       "Artículo 8. Elaboración de la Estrategia de Coordinació"
+    ],
+    [
+      "BOE-A-2009-17001",
+      "title2",
+      "art-16",
+      "Artículo 16. Justificación y última remesa de fondos."
+    ],
+    [
+      "BOE-A-2009-15439",
+      "title1",
+      "art-2",
+      "Artículo 2. Naturaleza y finalidad del Fondo de Coopera"
     ]
   ],
   "licito": [
@@ -21555,6 +21609,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2009-9973",
+      "title3",
+      "art-19",
+      "Artículo 19. Comiso y enajenación cautelar."
     ]
   ],
   "limitada": [
@@ -27649,6 +27709,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "articulo-tercero-modificacion-de-la-ley-29-1998-de-13-de-jul",
       "Artículo tercero. Modificación de la Ley 29/1998, de 13"
+    ],
+    [
+      "BOE-A-2009-14788",
+      "title7",
+      "art-97",
+      "Artículo 97. Pliego de condiciones."
     ]
   ],
   "licenciados": [
@@ -28721,6 +28787,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-5",
       "Artículo 5. Modificación de la Ley 2/1974, de 13 de feb"
+    ],
+    [
+      "BOE-A-2008-20802",
+      "title1",
+      "articulo-septimo-modificacion-del-texto-refundido-de-la-ley-",
+      "Artículo séptimo. Modificación del Texto Refundido de l"
     ]
   ],
   "liquidador": [
@@ -29663,6 +29735,24 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title5",
       "art-22",
       "Artículo 22. Mecanismo transitorio de financiación del "
+    ],
+    [
+      "BOE-A-2009-14788",
+      "title3",
+      "art-13",
+      "Artículo 13. Cuenta general del abintestato."
+    ],
+    [
+      "BOE-A-2009-6856",
+      "title1",
+      "art-1",
+      "Artículo 1. Ámbito subjetivo y objetivo de aplicación."
+    ],
+    [
+      "BOE-A-2009-1111",
+      "title1",
+      "art-5",
+      "Artículo 5. Requisitos."
     ]
   ],
   "limitativo": [
@@ -34161,6 +34251,24 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-3",
       "Artículo 3. Componentes del currículo mixto."
+    ],
+    [
+      "BOE-A-2009-16482",
+      "title1",
+      "art-3",
+      "Artículo 3. Competencia lingüística en castellano de lo"
+    ],
+    [
+      "BOE-A-2009-16482",
+      "title3",
+      "art-10",
+      "Artículo 10. Autoridad militar nacional de supervisión."
+    ],
+    [
+      "BOE-A-2009-13988",
+      "title5",
+      "art-9",
+      "Artículo 9. Obligaciones adicionales de servicio públic"
     ]
   ],
   "linguisticos": [
@@ -36253,6 +36361,18 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2009-2552",
+      "title3",
+      "art-16",
+      "Artículo 16. Obligaciones de los Académicos Correspondi"
+    ],
+    [
+      "BOE-A-2009-2552",
+      "title5",
+      "art-38",
+      "Artículo 38. Asistencia de Académicos."
     ]
   ],
   "licuados": [
@@ -37615,6 +37735,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title6",
       "art-14",
       "Artículo 14. Aplicación a las entidades locales."
+    ],
+    [
+      "BOE-A-2009-14788",
+      "title3",
+      "art-13",
+      "Artículo 13. Cuenta general del abintestato."
     ]
   ],
   "liquidadores": [
@@ -41099,6 +41225,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title7",
       "art-109",
       "Artículo 109. Comunicaciones de las comunidades autónom"
+    ],
+    [
+      "BOE-A-2009-13988",
+      "title2",
+      "art-6",
+      "Artículo 6. Aportación a realizar por los prestadores d"
     ]
   ],
   "liquidativo": [
@@ -43019,6 +43151,24 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-11",
       "Artículo 11. Supervisión y seguimiento del Doctorado."
+    ],
+    [
+      "BOE-A-2009-17606",
+      "title9",
+      "art-32",
+      "Artículo 32. Sistema de vigilancia."
+    ],
+    [
+      "BOE-A-2009-17607",
+      "title9",
+      "art-28",
+      "Artículo 28. Sistema de vigilancia."
+    ],
+    [
+      "BOE-A-2009-2073",
+      "title2",
+      "art-7",
+      "Artículo 7. Acceso a la información contenida en el Reg"
     ]
   ],
   "licitaciones": [
@@ -46443,6 +46593,24 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2008-20802",
+      "title1",
+      "articulo-quinto-modificacion-de-la-ley-37-1992-de-28-de-dici",
+      "Artículo quinto. Modificación de la Ley 37/1992, de 28 "
+    ],
+    [
+      "BOE-A-2008-20802",
+      "title1",
+      "articulo-sexto-modificacion-de-la-ley-20-1991-de-7-de-junio-",
+      "Artículo sexto. Modificación de la Ley 20/1991, de 7 de"
+    ],
+    [
+      "BOE-A-2008-20802",
+      "title1",
+      "articulo-octavo-modificacion-de-la-ley-38-1992-de-28-de-dici",
+      "Artículo octavo. Modificación de la Ley 38/1992, de 28 "
     ]
   ],
   "litros": [
@@ -47339,6 +47507,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title4",
       "art-15",
       "Artículo 15. Modificación del Real Decreto 679/2006, de"
+    ],
+    [
+      "BOE-A-2008-20802",
+      "title1",
+      "articulo-quinto-modificacion-de-la-ley-37-1992-de-28-de-dici",
+      "Artículo quinto. Modificación de la Ley 37/1992, de 28 "
     ]
   ],
   "ligadas": [
@@ -47911,6 +48085,18 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title7",
       "art-109",
       "Artículo 109. Comunicaciones de las comunidades autónom"
+    ],
+    [
+      "BOE-A-2009-12002",
+      "title3",
+      "art-13",
+      "Artículo 13. Requisitos para el acceso a medicamentos e"
+    ],
+    [
+      "BOE-A-2009-12002",
+      "title3",
+      "art-15",
+      "Artículo 15. Obligaciones del médico responsable del tr"
     ]
   ],
   "lingotes": [
@@ -50415,6 +50601,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title3",
       "art-11",
       "Artículo 11. Revisión de la cuantía de la aportación."
+    ],
+    [
+      "BOE-A-2008-20802",
+      "title1",
+      "articulo-cuarto-bonificacion-en-el-impuesto-sobre-actividade",
+      "Artículo cuarto. Bonificación en el Impuesto sobre Acti"
     ]
   ],
   "literatura": [
@@ -51583,6 +51775,18 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title5",
       "art-121",
       "Artículo 121. Constitución de derechos reales limitados"
+    ],
+    [
+      "BOE-A-2009-13988",
+      "title3",
+      "art-7",
+      "Artículo 7. Ingresos derivados de la actividad."
+    ],
+    [
+      "BOE-A-2009-10751",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-24-1988-de-28-de-jul",
+      "Artículo primero. Modificación de la Ley 24/1988, de 28"
     ]
   ],
   "limitativas": [
@@ -52391,6 +52595,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "articulo-tercero-modificacion-de-la-ley-29-1998-de-13-de-jul",
       "Artículo tercero. Modificación de la Ley 29/1998, de 13"
+    ],
+    [
+      "BOE-A-2009-14788",
+      "title7",
+      "art-117",
+      "Artículo 117. Comunicación al adquirente."
     ]
   ],
   "litispendencia": [
@@ -54149,6 +54359,24 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title7",
       "art-114",
       "Artículo 114. Determinación de las entregas a cuenta."
+    ],
+    [
+      "BOE-A-2009-17001",
+      "title2",
+      "art-14",
+      "Artículo 14. Ejecución directa de las obras."
+    ],
+    [
+      "BOE-A-2009-17001",
+      "title2",
+      "art-15",
+      "Artículo 15. Adjudicaciones de las obras, suministros y"
+    ],
+    [
+      "BOE-A-2009-17001",
+      "title3",
+      "art-20",
+      "Artículo 20. Procedimiento para la autorización de la f"
     ]
   ],
   "liquidas": [
@@ -54709,6 +54937,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title7",
       "art-108",
       "Artículo 108. Cesión de rendimientos recaudatorios del "
+    ],
+    [
+      "BOE-A-2009-15056",
+      "title1",
+      "art-2",
+      "Artículo 2. Definición de generador de aerosol."
     ]
   ],
   "liberado": [
@@ -55595,6 +55829,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title4",
       "art-12",
       "Artículo 12. Remanentes."
+    ],
+    [
+      "BOE-A-2009-15439",
+      "title4",
+      "art-16",
+      "Artículo 16. Desembolso de los fondos."
     ]
   ],
   "librados": [
@@ -56163,6 +56403,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title8",
       "art-272",
       "Artículo 272. Aprobación de las cuentas."
+    ],
+    [
+      "BOE-A-2009-12937",
+      "title1",
+      "art-3",
+      "Artículo 3. Clasificación de las explotaciones porcinas"
     ]
   ],
   "limpias": [
@@ -59141,6 +59387,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title6",
       "art-36",
       "Artículo 36. Régimen de la transmisión de activos."
+    ],
+    [
+      "BOE-A-2009-14788",
+      "title7",
+      "art-96",
+      "Artículo 96. Objeto y condiciones."
     ]
   ],
   "librador": [
@@ -59715,6 +59967,24 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title3",
       "art-35",
       "Artículo 35. Descripción registral de las fincas que in"
+    ],
+    [
+      "BOE-A-2009-14788",
+      "title4",
+      "art-53",
+      "Artículo 53. Requisitos y contenido de la certificación"
+    ],
+    [
+      "BOE-A-2009-14788",
+      "title4",
+      "art-62",
+      "Artículo 62. Inicio del procedimiento."
+    ],
+    [
+      "BOE-A-2009-14788",
+      "title4",
+      "art-65",
+      "Artículo 65. Instrucción del procedimiento."
     ]
   ],
   "limitativos": [
@@ -60558,6 +60828,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
     ],
     [
       "BOE-A-2011-1643",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2009-12937",
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
@@ -62317,6 +62593,18 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2009-9481",
+      "title2",
+      "art-4",
+      "Artículo 4. Clases de permiso de conducción y edad requ"
+    ],
+    [
+      "BOE-A-2008-20802",
+      "title1",
+      "articulo-octavo-modificacion-de-la-ley-38-1992-de-28-de-dici",
+      "Artículo octavo. Modificación de la Ley 38/1992, de 28 "
     ]
   ],
   "licuado": [
@@ -62769,6 +63057,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-2",
       "Artículo 2. Modificación de la Ley 34/1998, de 7 de oct"
+    ],
+    [
+      "BOE-A-2009-15056",
+      "title1",
+      "art-2",
+      "Artículo 2. Definición de generador de aerosol."
     ]
   ],
   "linealmente": [
@@ -64127,6 +64421,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title10",
       "art-168",
       "Artículo 168. Normas generales."
+    ],
+    [
+      "BOE-A-2009-17606",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "liberalizacion": [
@@ -64411,6 +64711,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title4",
       "art-26",
       "Artículo 26. Modificación de la Ley 24/1998, de 13 de j"
+    ],
+    [
+      "BOE-A-2009-10220",
+      "title1",
+      "art-3",
+      "Artículo 3. Funciones."
     ]
   ],
   "liberaliza": [
@@ -66967,6 +67273,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title3",
       "art-6",
       "Artículo 6. Funciones."
+    ],
+    [
+      "BOE-A-2009-14788",
+      "title3",
+      "art-41",
+      "Artículo 41. Adquisición a título gratuito de bienes mu"
     ]
   ],
   "listadas": [
@@ -67707,6 +68019,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-hipotecaria-en-su-re",
       "Artículo primero. Modificación de la Ley Hipotecaria en"
+    ],
+    [
+      "BOE-A-2009-14788",
+      "title4",
+      "art-63",
+      "Artículo 63. Actuaciones registrales."
     ]
   ],
   "librando": [
@@ -67875,6 +68193,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2009-1171",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "liberalidad": [
@@ -70123,6 +70447,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title5",
       "art-36",
       "Artículo 36. Infracciones graves."
+    ],
+    [
+      "BOE-A-2009-1171",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "liechtenstein": [
@@ -70975,6 +71305,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title3",
       "art-17",
       "Artículo 17. Restricción y eliminación de obstáculos."
+    ],
+    [
+      "BOE-A-2009-9043",
+      "title2",
+      "art-13",
+      "Artículo 13. Estructura y contenido del manual del aero"
     ]
   ],
   "liberalizarlas": [
@@ -71147,6 +71483,24 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title5",
       "art-22",
       "Artículo 22. Apertura de sobres."
+    ],
+    [
+      "BOE-A-2009-14788",
+      "title3",
+      "art-31",
+      "Artículo 31. Mesa de licitación."
+    ],
+    [
+      "BOE-A-2009-14788",
+      "title6",
+      "art-86",
+      "Artículo 86. Mesa de licitación."
+    ],
+    [
+      "BOE-A-2009-14788",
+      "title6",
+      "art-87",
+      "Artículo 87. Apertura de sobres."
     ]
   ],
   "limonero": [

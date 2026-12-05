@@ -10115,6 +10115,30 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title2",
       "art-15",
       "Artículo 15. Delimitación de los servicios de asistenci"
+    ],
+    [
+      "BOE-A-2009-17001",
+      "title2",
+      "art-9",
+      "Artículo 9. Tipos de obras, equipamiento y otras invers"
+    ],
+    [
+      "BOE-A-2009-11932",
+      "title2",
+      "art-19",
+      "Artículo 19. Programa de Protección Radiológica."
+    ],
+    [
+      "BOE-A-2008-20751",
+      "title2",
+      "art-60",
+      "Artículo 60. Financiación de la rehabilitación de edifi"
+    ],
+    [
+      "BOE-A-2008-20751",
+      "title2",
+      "art-61",
+      "Artículo 61. Financiación de la rehabilitación de vivie"
     ]
   ],
   "basara": [
@@ -13711,6 +13735,18 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title3",
       "art-21",
       "Artículo 21. Cuantía de las ayudas y financiación."
+    ],
+    [
+      "BOE-A-2009-16109",
+      "title1",
+      "art-10",
+      "Artículo 10. Medidas cautelares."
+    ],
+    [
+      "BOE-A-2009-12937",
+      "title1",
+      "art-4",
+      "Artículo 4. Condiciones mínimas de las explotaciones po"
     ]
   ],
   "basicas": [
@@ -16173,6 +16209,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title3",
       "art-25",
       "Artículo 25. Superficies admisibles, variedades, prácti"
+    ],
+    [
+      "BOE-A-2009-5129",
+      "title1",
+      "art-3",
+      "Artículo 3. Responsabilidades de los operadores de expl"
     ]
   ],
   "baremar": [
@@ -18209,6 +18251,18 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title2",
       "art-8",
       "Artículo 8. Prospectiva del título en el sector o secto"
+    ],
+    [
+      "BOE-A-2009-17606",
+      "title8",
+      "art-30",
+      "Artículo 30. Investigaciones clínicas."
+    ],
+    [
+      "BOE-A-2009-17607",
+      "title8",
+      "art-26",
+      "Artículo 26. Investigaciones clínicas."
     ]
   ],
   "bajas": [
@@ -24419,6 +24473,18 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title15",
       "art-529-10",
       "Artículo 529 duovicies. Aprobación de las operaciones v"
+    ],
+    [
+      "BOE-A-2009-17606",
+      "title8",
+      "art-30",
+      "Artículo 30. Investigaciones clínicas."
+    ],
+    [
+      "BOE-A-2009-17607",
+      "title8",
+      "art-26",
+      "Artículo 26. Investigaciones clínicas."
     ]
   ],
   "bastaran": [
@@ -25781,6 +25847,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title12",
       "art-411",
       "Artículo 411. Reducción del capital y reservas."
+    ],
+    [
+      "BOE-A-2008-20802",
+      "title1",
+      "articulo-primero-modificacion-del-texto-refundido-de-la-ley-",
+      "Artículo primero. Modificación del Texto Refundido de l"
     ]
   ],
   "bancarias": [
@@ -27237,6 +27309,18 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title4",
       "art-32",
       "Artículo 32. Disposiciones generales."
+    ],
+    [
+      "BOE-A-2009-14788",
+      "title7",
+      "art-99",
+      "Artículo 99. Pago aplazado."
+    ],
+    [
+      "BOE-A-2009-6856",
+      "title1",
+      "art-1",
+      "Artículo 1. Ámbito subjetivo y objetivo de aplicación."
     ]
   ],
   "basaran": [
@@ -27797,6 +27881,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title3",
       "art-10",
       "Artículo 10. Disposiciones comunes a la cartografía de "
+    ],
+    [
+      "BOE-A-2009-12002",
+      "title3",
+      "art-14",
+      "Artículo 14. Actuaciones de la Agencia."
     ]
   ],
   "bastantes": [
@@ -31549,6 +31639,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title1",
       "art-14",
       "Artículo 14. Consorcio de Compensación de Seguros."
+    ],
+    [
+      "BOE-A-2009-4724",
+      "title2",
+      "art-8",
+      "Artículo 8. Nacimiento, duración y extinción del derech"
     ]
   ],
   "barnices": [
@@ -34203,6 +34299,30 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title9",
       "art-37",
       "Artículo 37. Objeto del programa."
+    ],
+    [
+      "BOE-A-2008-20751",
+      "title1",
+      "art-2",
+      "Artículo 2. Actuaciones protegidas."
+    ],
+    [
+      "BOE-A-2008-20751",
+      "title2",
+      "art-21",
+      "Artículo 21. Ejes básicos y programas del Plan."
+    ],
+    [
+      "BOE-A-2008-20751",
+      "title2",
+      "art-45",
+      "Artículo 45. Objeto del programa."
+    ],
+    [
+      "BOE-A-2008-20751",
+      "title2",
+      "art-49",
+      "Artículo 49. Objeto del programa."
     ]
   ],
   "barrio": [
@@ -35035,6 +35155,18 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2009-17606",
+      "title11",
+      "art-38",
+      "Artículo 38. Publicidad y promoción de los productos."
+    ],
+    [
+      "BOE-A-2009-17607",
+      "title11",
+      "art-34",
+      "Artículo 34. Publicidad y promoción de los productos."
     ]
   ],
   "baile": [
@@ -35333,6 +35465,18 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title2",
       "art-8",
       "Artículo 8. Prospectiva del título en el sector o secto"
+    ],
+    [
+      "BOE-A-2009-15439",
+      "title3",
+      "art-11",
+      "Artículo 11. Criterios geográficos de actuación."
+    ],
+    [
+      "BOE-A-2009-11932",
+      "title2",
+      "art-19",
+      "Artículo 19. Programa de Protección Radiológica."
     ]
   ],
   "bateas": [
@@ -36499,6 +36643,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title6",
       "art-43",
       "Artículo 43. Honores fúnebres al Heredero de la Corona."
+    ],
+    [
+      "BOE-A-2009-9481",
+      "title3",
+      "art-70",
+      "Artículo 70. Exenciones."
     ]
   ],
   "basura": [
@@ -36865,6 +37015,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title6",
       "art-25",
       "Artículo 25. Protección con agua."
+    ],
+    [
+      "BOE-A-2009-13988",
+      "title1",
+      "art-3",
+      "Artículo 3. Límites de la financiación y dimensión econ"
     ]
   ],
   "basando": [

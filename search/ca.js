@@ -9635,6 +9635,36 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-6",
       "Artículo 6. Comité de Evaluación. Funciones."
+    ],
+    [
+      "BOE-A-2009-15442",
+      "title1",
+      "art-7",
+      "Artículo 7. Prolongación de efectos de la incapacidad t"
+    ],
+    [
+      "BOE-A-2009-9481",
+      "title3",
+      "art-41",
+      "Artículo 41. De la enseñanza de la conducción."
+    ],
+    [
+      "BOE-A-2009-9481",
+      "title3",
+      "art-49",
+      "Artículo 49. Prueba de control de aptitudes y comportam"
+    ],
+    [
+      "BOE-A-2009-9481",
+      "title3",
+      "art-53",
+      "Artículo 53. Calificación de las pruebas."
+    ],
+    [
+      "BOE-A-2008-20802",
+      "title1",
+      "articulo-primero-modificacion-del-texto-refundido-de-la-ley-",
+      "Artículo primero. Modificación del Texto Refundido de l"
     ]
   ],
   "casos": [
@@ -23503,6 +23533,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title2",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2009-9481",
+      "title3",
+      "art-49",
+      "Artículo 49. Prueba de control de aptitudes y comportam"
     ]
   ],
   "canales": [
@@ -34319,6 +34355,24 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title2",
       "art-4",
       "Artículo 4. Locales y almacenes."
+    ],
+    [
+      "BOE-A-2009-17606",
+      "title6",
+      "art-27",
+      "Artículo 27. Distribución y venta."
+    ],
+    [
+      "BOE-A-2009-17607",
+      "title6",
+      "art-23",
+      "Artículo 23. Distribución y venta."
+    ],
+    [
+      "BOE-A-2009-9481",
+      "title2",
+      "art-13",
+      "Artículo 13. Solicitud de prórroga de la vigencia."
     ]
   ],
   "causen": [
@@ -44411,6 +44465,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title2",
       "art-6",
       "Artículo 6. Relación de cualificaciones y unidades de c"
+    ],
+    [
+      "BOE-A-2009-12937",
+      "title1",
+      "art-4",
+      "Artículo 4. Condiciones mínimas de las explotaciones po"
     ]
   ],
   "capa": [
@@ -47051,6 +47111,18 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title6",
       "art-89",
       "Artículo 89. Condiciones de concesión."
+    ],
+    [
+      "BOE-A-2009-17606",
+      "title1",
+      "art-5",
+      "Artículo 5. Requisitos esenciales."
+    ],
+    [
+      "BOE-A-2009-12937",
+      "title1",
+      "art-5",
+      "Artículo 5. Identificación de los animales."
     ]
   ],
   "cabeza": [
@@ -47903,6 +47975,24 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title7",
       "art-129",
       "Artículo 129. Liquidación definitiva de los recursos de"
+    ],
+    [
+      "BOE-A-2009-14788",
+      "title4",
+      "art-46",
+      "Artículo 46. Deberes de inscripción y depuración de los"
+    ],
+    [
+      "BOE-A-2009-6856",
+      "title1",
+      "art-5",
+      "Artículo 5. Plazo de amortización de la operación de en"
+    ],
+    [
+      "BOE-A-2009-2073",
+      "title1",
+      "art-4",
+      "Artículo 4. Organización."
     ]
   ],
   "campanas": [
@@ -50461,6 +50551,18 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "articulo-unico-modificacion-del-texto-articulado-de-la-ley-s",
       "Artículo único. Modificación del texto articulado de la"
+    ],
+    [
+      "BOE-A-2009-2073",
+      "title6",
+      "art-19",
+      "Artículo 19. Cancelación de inscripciones de antecedent"
+    ],
+    [
+      "BOE-A-2009-2073",
+      "title6",
+      "art-28",
+      "Artículo 28. Cancelación de inscripciones de sentencias"
     ]
   ],
   "categoria": [
@@ -51893,6 +51995,126 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-3",
       "Artículo 3. Criterios para establecer una zona remota."
+    ],
+    [
+      "BOE-A-2009-12937",
+      "title1",
+      "art-4",
+      "Artículo 4. Condiciones mínimas de las explotaciones po"
+    ],
+    [
+      "BOE-A-2009-2029",
+      "title3",
+      "art-4",
+      "Artículo 4. Fases de actuación."
+    ],
+    [
+      "BOE-A-2009-2029",
+      "title3",
+      "art-5",
+      "Artículo 5. Fases preliminares de actuación al tratamie"
+    ],
+    [
+      "BOE-A-2009-2029",
+      "title3",
+      "art-6",
+      "Artículo 6. Áreas de trabajo de la fase de tratamiento "
+    ],
+    [
+      "BOE-A-2009-2029",
+      "title3",
+      "art-7",
+      "Artículo 7. Equipos actuantes."
+    ],
+    [
+      "BOE-A-2009-2029",
+      "title3",
+      "art-8",
+      "Artículo 8. Actuaciones básicas."
+    ],
+    [
+      "BOE-A-2009-2029",
+      "title3",
+      "art-9",
+      "Artículo 9. Procedimientos y modelos de recogida de dat"
+    ],
+    [
+      "BOE-A-2009-2029",
+      "title3",
+      "art-10",
+      "Artículo 10. Traslado de cadáveres y restos humanos al "
+    ],
+    [
+      "BOE-A-2009-2029",
+      "title3",
+      "art-11",
+      "Artículo 11. Depósito de cadáveres."
+    ],
+    [
+      "BOE-A-2009-2029",
+      "title3",
+      "art-12",
+      "Artículo 12. Zonas de trabajo en el área de depósito de"
+    ],
+    [
+      "BOE-A-2009-2029",
+      "title3",
+      "art-13",
+      "Artículo 13. Zona de recepción de cadáveres y restos hu"
+    ],
+    [
+      "BOE-A-2009-2029",
+      "title3",
+      "art-14",
+      "Artículo 14. Zona de necroidentificación y autopsias."
+    ],
+    [
+      "BOE-A-2009-2029",
+      "title3",
+      "art-15",
+      "Artículo 15. Tratamiento de los cadáveres identificados"
+    ],
+    [
+      "BOE-A-2009-2029",
+      "title3",
+      "art-16",
+      "Artículo 16. Tratamiento de los cadáveres no identifica"
+    ],
+    [
+      "BOE-A-2009-2029",
+      "title3",
+      "art-20",
+      "Artículo 20. Los equipos actuantes «post mortem»."
+    ],
+    [
+      "BOE-A-2009-2029",
+      "title3",
+      "art-21",
+      "Artículo 21. La zona de conservación y custodia de cadá"
+    ],
+    [
+      "BOE-A-2009-2029",
+      "title3",
+      "art-22",
+      "Artículo 22. Entrega y traslado."
+    ],
+    [
+      "BOE-A-2009-2029",
+      "title3",
+      "art-23",
+      "Artículo 23. La zona de conservación y de custodia de o"
+    ],
+    [
+      "BOE-A-2009-2029",
+      "title3",
+      "art-32",
+      "Artículo 32. Entrada en funcionamiento de la oficina «a"
+    ],
+    [
+      "BOE-A-2009-2029",
+      "title5",
+      "art-37",
+      "Artículo 37. Centro de Integración de Datos."
     ]
   ],
   "cautelarmente": [
@@ -52345,6 +52567,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "articulo-decimotercero-modificacion-del-real-decreto-919-200",
       "Artículo decimotercero. Modificación del Real Decreto 9"
+    ],
+    [
+      "BOE-A-2009-4724",
+      "title2",
+      "art-5",
+      "Artículo 5. Períodos mínimos de cotización."
     ]
   ],
   "cargan": [
@@ -54821,6 +55049,36 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title2",
       "art-12",
       "Artículo 12. Criterios de graduación de sanciones."
+    ],
+    [
+      "BOE-A-2009-2073",
+      "title2",
+      "art-6",
+      "Artículo 6. Acceso a la información contenida en el Reg"
+    ],
+    [
+      "BOE-A-2009-2073",
+      "title6",
+      "art-19",
+      "Artículo 19. Cancelación de inscripciones de antecedent"
+    ],
+    [
+      "BOE-A-2009-2073",
+      "title6",
+      "art-22",
+      "Artículo 22. Cancelación de inscripciones de medidas ca"
+    ],
+    [
+      "BOE-A-2009-2073",
+      "title6",
+      "art-23",
+      "Artículo 23. Cancelación de las inscripciones de rebeld"
+    ],
+    [
+      "BOE-A-2009-2073",
+      "title6",
+      "art-24",
+      "Artículo 24. Cancelación de las inscripciones del Regis"
     ]
   ],
   "campos": [
@@ -71275,6 +71533,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title5",
       "art-146",
       "Artículo 146. Adquisiciones derivativas condicionadas."
+    ],
+    [
+      "BOE-A-2009-18733",
+      "title1",
+      "articulo-segundo-modificacion-de-la-ley-1-2000-de-7-de-enero",
+      "Artículo segundo. Modificación de la Ley 1/2000, de 7 d"
     ]
   ],
   "causadas": [
@@ -72761,6 +73025,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title3",
       "art-14",
       "Artículo 14. Simplificación de las obligaciones de docu"
+    ],
+    [
+      "BOE-A-2008-20802",
+      "title1",
+      "articulo-primero-modificacion-del-texto-refundido-de-la-ley-",
+      "Artículo primero. Modificación del Texto Refundido de l"
     ]
   ],
   "caducara": [
@@ -73339,6 +73609,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title15",
       "art-495",
       "Artículo 495. Concepto de sociedad cotizada y ámbito de"
+    ],
+    [
+      "BOE-A-2009-9481",
+      "title3",
+      "art-68",
+      "Artículo 68. Calificación y vigencia de las pruebas de "
     ]
   ],
   "catastrofes": [
@@ -73923,6 +74199,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-9",
       "Artículo 9. Medidas laborales y de Seguridad Social."
+    ],
+    [
+      "BOE-A-2009-2029",
+      "title3",
+      "art-5",
+      "Artículo 5. Fases preliminares de actuación al tratamie"
     ]
   ],
   "candidatura": [
@@ -78555,6 +78837,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title2",
       "art-10",
       "Artículo 10. Concesión de almacenamiento."
+    ],
+    [
+      "BOE-A-2009-12937",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "causalidad": [
@@ -79833,6 +80121,18 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title20",
       "art-2-16",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2009-15439",
+      "title1",
+      "art-2",
+      "Artículo 2. Naturaleza y finalidad del Fondo de Coopera"
+    ],
+    [
+      "BOE-A-2009-14788",
+      "title4",
+      "art-60",
+      "Artículo 60. Inscripción."
     ]
   ],
   "carentes": [
@@ -80731,6 +81031,36 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-11",
       "Artículo 11. Supervisión y seguimiento del Doctorado."
+    ],
+    [
+      "BOE-A-2009-4724",
+      "title2",
+      "art-3",
+      "Artículo 3. Beneficiarios."
+    ],
+    [
+      "BOE-A-2009-4724",
+      "title2",
+      "art-10",
+      "Artículo 10. Maternidad, incapacidad temporal y extinci"
+    ],
+    [
+      "BOE-A-2009-4724",
+      "title3",
+      "art-23",
+      "Artículo 23. Beneficiarios."
+    ],
+    [
+      "BOE-A-2009-4724",
+      "title3",
+      "art-27",
+      "Artículo 27. Paternidad, incapacidad temporal y extinci"
+    ],
+    [
+      "BOE-A-2009-2508",
+      "title4",
+      "art-34",
+      "Artículo 34. Bajas."
     ]
   ],
   "carpetas": [
@@ -85779,6 +86109,60 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title15",
       "art-535-quater",
       "Artículo 535 quater. Especialidades de las sociedades c"
+    ],
+    [
+      "BOE-A-2009-9481",
+      "title2",
+      "art-18",
+      "Artículo 18. Canje del permiso por otro español equival"
+    ],
+    [
+      "BOE-A-2009-9481",
+      "title2",
+      "art-19",
+      "Artículo 19. Canje de oficio."
+    ],
+    [
+      "BOE-A-2009-9481",
+      "title2",
+      "art-20",
+      "Artículo 20. Remisión del permiso canjeado."
+    ],
+    [
+      "BOE-A-2009-9481",
+      "title2",
+      "art-22",
+      "Artículo 22. Canje de los permisos de conducción por su"
+    ],
+    [
+      "BOE-A-2009-9481",
+      "title2",
+      "art-23",
+      "Artículo 23. Procedimiento para solicitar el canje de l"
+    ],
+    [
+      "BOE-A-2009-9481",
+      "title3",
+      "art-60",
+      "Artículo 60. Requisitos específicos."
+    ],
+    [
+      "BOE-A-2009-9481",
+      "title4",
+      "art-73",
+      "Artículo 73. Canje de los permisos de conducción y de l"
+    ],
+    [
+      "BOE-A-2009-9481",
+      "title6",
+      "art-77",
+      "Artículo 77. Datos que han de figurar en el Registro."
+    ],
+    [
+      "BOE-A-2008-20802",
+      "title1",
+      "articulo-septimo-modificacion-del-texto-refundido-de-la-ley-",
+      "Artículo séptimo. Modificación del Texto Refundido de l"
     ]
   ],
   "carta": [
@@ -89765,6 +90149,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "articulo-segundo-modificacion-de-la-ley-20-1991-de-7-de-juni",
       "Artículo segundo. Modificación de la Ley 20/1991, de 7 "
+    ],
+    [
+      "BOE-A-2009-11932",
+      "title2",
+      "art-19",
+      "Artículo 19. Programa de Protección Radiológica."
     ]
   ],
   "carreteras": [
@@ -92165,6 +92555,24 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title5",
       "art-29",
       "Artículo 29. Modificación de la Ley 1/1970, de 4 de abr"
+    ],
+    [
+      "BOE-A-2009-12206",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2009-12206",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2009-5129",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
     ]
   ],
   "cajas": [
@@ -95969,6 +96377,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title3",
       "art-3",
       "Artículo 3. Fondo de Garantía Asistencial."
+    ],
+    [
+      "BOE-A-2009-7581",
+      "title1",
+      "art-2",
+      "Artículo 2. Bonificación en las facturas domésticas."
     ]
   ],
   "canalizacion": [
@@ -101969,6 +102383,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title8",
       "art-54",
       "Artículo 54. Gobierno del Fondo de Reestructuración Ord"
+    ],
+    [
+      "BOE-A-2009-9481",
+      "title2",
+      "art-21",
+      "Artículo 21. Permisos válidos para conducir en España."
     ]
   ],
   "cancelado": [
@@ -102247,6 +102667,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2008-20751",
+      "title2",
+      "art-40",
+      "Artículo 40. Condiciones de los solicitantes."
     ]
   ],
   "calculen": [
@@ -102721,6 +103147,18 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-11",
       "Artículo 11. Supervisión y seguimiento del Doctorado."
+    ],
+    [
+      "BOE-A-2009-9973",
+      "title2",
+      "art-7",
+      "Artículo 7. Infracciones graves."
+    ],
+    [
+      "BOE-A-2009-9973",
+      "title2",
+      "art-8",
+      "Artículo 8. Infracciones muy graves."
     ]
   ],
   "canalice": [
@@ -104913,6 +105351,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2009-2508",
+      "title4",
+      "art-31",
+      "Artículo 31. Aplazamientos."
     ]
   ],
   "campana": [
@@ -108671,6 +109115,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title2",
       "art-17",
       "Artículo 17. Modificación del Texto Refundido de la Ley"
+    ],
+    [
+      "BOE-A-2008-20751",
+      "title2",
+      "art-26",
+      "Artículo 26. Viviendas protegidas para arrendamiento co"
     ]
   ],
   "calificaran": [
@@ -109063,6 +109513,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-4",
       "Artículo 4. Incumplimientos."
+    ],
+    [
+      "BOE-A-2009-9481",
+      "title3",
+      "art-68",
+      "Artículo 68. Calificación y vigencia de las pruebas de "
     ]
   ],
   "cautelares": [
@@ -111631,6 +112087,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title6",
       "art-66",
       "Artículo 66. Priorización de la ayuda por explotación p"
+    ],
+    [
+      "BOE-A-2008-20751",
+      "title2",
+      "art-33",
+      "Artículo 33. Financiación de la promoción de viviendas "
     ]
   ],
   "capitalizar": [
@@ -111729,6 +112191,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "articulo-segundo-modificacion-del-texto-refundido-de-la-ley-",
       "Artículo segundo. Modificación del texto refundido de l"
+    ],
+    [
+      "BOE-A-2008-20802",
+      "title1",
+      "articulo-septimo-modificacion-del-texto-refundido-de-la-ley-",
+      "Artículo séptimo. Modificación del Texto Refundido de l"
     ]
   ],
   "cancelada": [
@@ -112127,6 +112595,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title5",
       "art-14",
       "Artículo 14. Suspensión y cese de las actividades del c"
+    ],
+    [
+      "BOE-A-2009-1111",
+      "title1",
+      "art-11",
+      "Artículo 11. Validez de la inscripción."
     ]
   ],
   "catastroficos": [
@@ -114041,6 +114515,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-4",
       "Artículo 4. Beneficiarios de las ayudas y requisitos."
+    ],
+    [
+      "BOE-A-2009-7581",
+      "title1",
+      "art-2",
+      "Artículo 2. Bonificación en las facturas domésticas."
     ]
   ],
   "capacitados": [
@@ -114157,6 +114637,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title2",
       "art-15",
       "Artículo 15. Modificación de la Ley 38/1999, de 5 de no"
+    ],
+    [
+      "BOE-A-2009-2508",
+      "title4",
+      "art-14",
+      "Artículo 14. Sistemas de ascensos."
     ]
   ],
   "causales": [
@@ -116867,6 +117353,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title5",
       "art-47",
       "Artículo 47. Operaciones de crédito autorizadas a Organ"
+    ],
+    [
+      "BOE-A-2008-20802",
+      "title1",
+      "articulo-primero-modificacion-del-texto-refundido-de-la-ley-",
+      "Artículo primero. Modificación del Texto Refundido de l"
     ]
   ],
   "campione": [
@@ -120263,6 +120755,30 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-4",
       "Artículo 4. Ayudas excepcionales en materia de vivienda"
+    ],
+    [
+      "BOE-A-2008-20751",
+      "title1",
+      "art-3",
+      "Artículo 3. Condiciones generales de los demandantes de"
+    ],
+    [
+      "BOE-A-2008-20751",
+      "title2",
+      "art-25",
+      "Artículo 25. Precios máximos de venta."
+    ],
+    [
+      "BOE-A-2008-20751",
+      "title2",
+      "art-34",
+      "Artículo 34. Precios máximos de las viviendas protegida"
+    ],
+    [
+      "BOE-A-2008-20751",
+      "title2",
+      "art-52",
+      "Artículo 52. Financiación de las actuaciones protegidas"
     ]
   ],
   "carbon": [
@@ -125157,6 +125673,24 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title3",
       "art-14",
       "Artículo 14. Secciones de Catalogación. Segundo Escalón"
+    ],
+    [
+      "BOE-A-2009-14788",
+      "title4",
+      "art-44",
+      "Artículo 44. Acceso al Inventario General de Bienes y D"
+    ],
+    [
+      "BOE-A-2009-14788",
+      "title4",
+      "art-45",
+      "Artículo 45. Acceso al Inventario General de Bienes y D"
+    ],
+    [
+      "BOE-A-2009-2552",
+      "title4",
+      "art-32",
+      "Artículo 32. Anticuario."
     ]
   ],
   "calendarios": [
@@ -129997,6 +130531,18 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "articulo-segundo-modificacion-de-la-ley-20-1991-de-7-de-juni",
       "Artículo segundo. Modificación de la Ley 20/1991, de 7 "
+    ],
+    [
+      "BOE-A-2008-20802",
+      "title1",
+      "articulo-primero-modificacion-del-texto-refundido-de-la-ley-",
+      "Artículo primero. Modificación del Texto Refundido de l"
+    ],
+    [
+      "BOE-A-2008-20802",
+      "title1",
+      "articulo-sexto-modificacion-de-la-ley-20-1991-de-7-de-junio-",
+      "Artículo sexto. Modificación de la Ley 20/1991, de 7 de"
     ]
   ],
   "canario": [
@@ -130605,6 +131151,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "articulo-segundo-modificacion-de-la-ley-20-1991-de-7-de-juni",
       "Artículo segundo. Modificación de la Ley 20/1991, de 7 "
+    ],
+    [
+      "BOE-A-2008-20802",
+      "title1",
+      "articulo-sexto-modificacion-de-la-ley-20-1991-de-7-de-junio-",
+      "Artículo sexto. Modificación de la Ley 20/1991, de 7 de"
     ]
   ],
   "castellana": [
@@ -132845,6 +133397,36 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "articulo-unico-modificacion-del-texto-articulado-de-la-ley-s",
       "Artículo único. Modificación del texto articulado de la"
+    ],
+    [
+      "BOE-A-2009-17001",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación del Fondo Estatal para el Empleo y"
+    ],
+    [
+      "BOE-A-2009-14788",
+      "title4",
+      "art-48",
+      "Artículo 48. Supuestos de regularización registral."
+    ],
+    [
+      "BOE-A-2009-14788",
+      "title4",
+      "art-54",
+      "Artículo 54. Objeto y competencia."
+    ],
+    [
+      "BOE-A-2009-9973",
+      "title2",
+      "art-8",
+      "Artículo 8. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2009-9481",
+      "title2",
+      "art-36",
+      "Artículo 36. Procedimiento para la declaración de pérdi"
     ]
   ],
   "casados": [
@@ -134059,6 +134641,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "articulo-unico-modificacion-del-texto-articulado-de-la-ley-s",
       "Artículo único. Modificación del texto articulado de la"
+    ],
+    [
+      "BOE-A-2008-20751",
+      "title2",
+      "art-31",
+      "Artículo 31. Cofinanciación de las viviendas de promoci"
     ]
   ],
   "castigado": [
@@ -135709,6 +136297,18 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title3",
       "art-21",
       "Artículo 21. Abstención y recusación."
+    ],
+    [
+      "BOE-A-2009-4724",
+      "title4",
+      "art-39",
+      "Artículo 39. Procedimiento para el reconocimiento del d"
+    ],
+    [
+      "BOE-A-2009-4724",
+      "title4",
+      "art-47",
+      "Artículo 47. Procedimiento para el reconocimiento del d"
     ]
   ],
   "cardinal": [
@@ -138377,6 +138977,30 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title7",
       "art-217",
       "Artículo 217. Remuneración de los administradores."
+    ],
+    [
+      "BOE-A-2009-14788",
+      "title3",
+      "art-29",
+      "Artículo 29. Convocatoria."
+    ],
+    [
+      "BOE-A-2009-14788",
+      "title6",
+      "art-84",
+      "Artículo 84. Convocatoria pública."
+    ],
+    [
+      "BOE-A-2009-14788",
+      "title7",
+      "art-108",
+      "Artículo 108. Subasta con proposición económica en sobr"
+    ],
+    [
+      "BOE-A-2009-14788",
+      "title7",
+      "art-112",
+      "Artículo 112. Convocatoria."
     ]
   ],
   "carecera": [
@@ -138617,6 +139241,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title4",
       "art-14",
       "Artículo 14. Autocontroles."
+    ],
+    [
+      "BOE-A-2009-16109",
+      "title1",
+      "art-5",
+      "Artículo 5. Etiquetado, presentación y publicidad."
     ]
   ],
   "casco": [
@@ -139081,6 +139711,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "articulo-unico-modificacion-del-texto-articulado-de-la-ley-s",
       "Artículo único. Modificación del texto articulado de la"
+    ],
+    [
+      "BOE-A-2008-20802",
+      "title1",
+      "articulo-octavo-modificacion-de-la-ley-38-1992-de-28-de-dici",
+      "Artículo octavo. Modificación de la Ley 38/1992, de 28 "
     ]
   ],
   "cartografico": [
@@ -139955,6 +140591,30 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-3",
       "Artículo 3. Ámbito objetivo de aplicación."
+    ],
+    [
+      "BOE-A-2009-14788",
+      "title4",
+      "art-53",
+      "Artículo 53. Requisitos y contenido de la certificación"
+    ],
+    [
+      "BOE-A-2009-14788",
+      "title7",
+      "art-97",
+      "Artículo 97. Pliego de condiciones."
+    ],
+    [
+      "BOE-A-2009-14788",
+      "title7",
+      "art-103",
+      "Artículo 103. Convocatoria."
+    ],
+    [
+      "BOE-A-2009-14788",
+      "title7",
+      "art-112",
+      "Artículo 112. Convocatoria."
     ]
   ],
   "carpeta": [
@@ -142693,6 +143353,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-22-1988-de-28-de-jul",
       "Artículo primero. Modificación de la Ley 22/1988, de 28"
+    ],
+    [
+      "BOE-A-2009-14788",
+      "title5",
+      "art-72",
+      "Artículo 72. Procedimiento de desafectación y desadscri"
     ]
   ],
   "cambian": [
@@ -146423,6 +147089,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title15",
       "art-531",
       "Artículo 531. Publicidad de los pactos parasociales."
+    ],
+    [
+      "BOE-A-2009-9481",
+      "title4",
+      "art-73",
+      "Artículo 73. Canje de los permisos de conducción y de l"
     ]
   ],
   "cantado": [
@@ -147313,6 +147985,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title4",
       "art-16",
       "Artículo 16. Capitalización de la renta en caso de impo"
+    ],
+    [
+      "BOE-A-2008-20802",
+      "title1",
+      "articulo-septimo-modificacion-del-texto-refundido-de-la-ley-",
+      "Artículo séptimo. Modificación del Texto Refundido de l"
     ]
   ],
   "capitalizara": [
@@ -147321,6 +147999,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title3",
       "art-13",
       "Artículo 13."
+    ],
+    [
+      "BOE-A-2008-20802",
+      "title1",
+      "articulo-septimo-modificacion-del-texto-refundido-de-la-ley-",
+      "Artículo séptimo. Modificación del Texto Refundido de l"
     ]
   ],
   "cartuja": [
@@ -148339,6 +149023,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2009-16772",
+      "title1",
+      "art-6",
+      "Artículo 6. Medidas para prevenir o limitar las entrada"
     ]
   ],
   "capten": [
@@ -149581,6 +150271,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title3",
       "art-11",
       "Artículo 11. Autocontroles."
+    ],
+    [
+      "BOE-A-2009-14788",
+      "title3",
+      "art-15",
+      "Artículo 15. Abintestatos acaecidos fuera del territori"
     ]
   ],
   "calculando": [
@@ -150209,6 +150905,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title11",
       "art-197",
       "Artículo 197. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2009-16772",
+      "title1",
+      "art-6",
+      "Artículo 6. Medidas para prevenir o limitar las entrada"
     ]
   ],
   "calculadas": [
@@ -152925,6 +153627,78 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title6",
       "art-43",
       "Artículo 43. Honores fúnebres al Heredero de la Corona."
+    ],
+    [
+      "BOE-A-2009-2029",
+      "title3",
+      "art-5",
+      "Artículo 5. Fases preliminares de actuación al tratamie"
+    ],
+    [
+      "BOE-A-2009-2029",
+      "title3",
+      "art-8",
+      "Artículo 8. Actuaciones básicas."
+    ],
+    [
+      "BOE-A-2009-2029",
+      "title3",
+      "art-9",
+      "Artículo 9. Procedimientos y modelos de recogida de dat"
+    ],
+    [
+      "BOE-A-2009-2029",
+      "title3",
+      "art-13",
+      "Artículo 13. Zona de recepción de cadáveres y restos hu"
+    ],
+    [
+      "BOE-A-2009-2029",
+      "title3",
+      "art-14",
+      "Artículo 14. Zona de necroidentificación y autopsias."
+    ],
+    [
+      "BOE-A-2009-2029",
+      "title3",
+      "art-15",
+      "Artículo 15. Tratamiento de los cadáveres identificados"
+    ],
+    [
+      "BOE-A-2009-2029",
+      "title3",
+      "art-16",
+      "Artículo 16. Tratamiento de los cadáveres no identifica"
+    ],
+    [
+      "BOE-A-2009-2029",
+      "title3",
+      "art-17",
+      "Artículo 17. La autopsia judicial."
+    ],
+    [
+      "BOE-A-2009-2029",
+      "title3",
+      "art-18",
+      "Artículo 18. Tratamiento de Restos Humanos."
+    ],
+    [
+      "BOE-A-2009-2029",
+      "title3",
+      "art-19",
+      "Artículo 19. Control de Calidad."
+    ],
+    [
+      "BOE-A-2009-2029",
+      "title3",
+      "art-21",
+      "Artículo 21. La zona de conservación y custodia de cadá"
+    ],
+    [
+      "BOE-A-2009-2029",
+      "title3",
+      "art-22",
+      "Artículo 22. Entrega y traslado."
     ]
   ],
   "canerias": [
@@ -154039,6 +154813,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title6",
       "art-94",
       "Artículo 94. Objeto y dotación."
+    ],
+    [
+      "BOE-A-2009-12937",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "cartilla": [
@@ -154433,6 +155213,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-5",
       "Artículo 5. Impuesto sobre los Gases Fluorados de Efect"
+    ],
+    [
+      "BOE-A-2009-12937",
+      "title1",
+      "art-4",
+      "Artículo 4. Condiciones mínimas de las explotaciones po"
     ]
   ],
   "calamidades": [
@@ -156299,6 +157085,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-4",
       "Artículo 4. Modificación del Plan General de Contabilid"
+    ],
+    [
+      "BOE-A-2008-20751",
+      "title2",
+      "art-42",
+      "Artículo 42. Préstamos convenidos a los adquirentes."
     ]
   ],
   "cancelando": [
@@ -156337,6 +157129,18 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-3",
       "Artículo 3. Registro de empresas instaladoras de teleco"
+    ],
+    [
+      "BOE-A-2009-18733",
+      "title1",
+      "articulo-segundo-modificacion-de-la-ley-1-2000-de-7-de-enero",
+      "Artículo segundo. Modificación de la Ley 1/2000, de 7 d"
+    ],
+    [
+      "BOE-A-2009-14788",
+      "title3",
+      "art-20",
+      "Artículo 20. Bienes procedentes de adjudicaciones por i"
     ]
   ],
   "canonica": [
@@ -157085,6 +157889,48 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title3",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2009-9973",
+      "title1",
+      "art-3",
+      "Artículo 3. Registros de Operadores."
+    ],
+    [
+      "BOE-A-2009-9973",
+      "title2",
+      "art-7",
+      "Artículo 7. Infracciones graves."
+    ],
+    [
+      "BOE-A-2009-9973",
+      "title2",
+      "art-8",
+      "Artículo 8. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2009-9973",
+      "title3",
+      "art-13",
+      "Artículo 13. Sanciones por infracciones muy graves."
+    ],
+    [
+      "BOE-A-2009-9973",
+      "title3",
+      "art-14",
+      "Artículo 14. Graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2009-9973",
+      "title3",
+      "art-18",
+      "Artículo 18. Adopción de medidas provisionales."
+    ],
+    [
+      "BOE-A-2009-9973",
+      "title3",
+      "art-19",
+      "Artículo 19. Comiso y enajenación cautelar."
     ]
   ],
   "cargoso": [
@@ -157343,6 +158189,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title4",
       "art-103",
       "Artículo 103. Almacenamiento en armerías, empresas de s"
+    ],
+    [
+      "BOE-A-2009-16109",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "capsula": [
@@ -157689,6 +158541,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-16-2002-de-1-de-juli",
       "Artículo primero. Modificación de la Ley 16/2002, de 1 "
+    ],
+    [
+      "BOE-A-2009-16772",
+      "title1",
+      "art-6",
+      "Artículo 6. Medidas para prevenir o limitar las entrada"
     ]
   ],
   "caras": [
@@ -158157,6 +159015,18 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title3",
       "art-33",
       "Artículo 33. Requisitos relativos a las instalaciones d"
+    ],
+    [
+      "BOE-A-2008-20751",
+      "title2",
+      "art-45",
+      "Artículo 45. Objeto del programa."
+    ],
+    [
+      "BOE-A-2008-20751",
+      "title2",
+      "art-58",
+      "Artículo 58. Actuaciones protegidas."
     ]
   ],
   "cannabidiol": [
@@ -161423,6 +162293,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-4",
       "Artículo 4. Funciones."
+    ],
+    [
+      "BOE-A-2009-504",
+      "title1",
+      "art-2",
+      "Artículo 2. Funciones relativas a la gestión del ISBN."
     ]
   ],
   "catalogados": [
@@ -161695,6 +162571,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title5",
       "art-21",
       "Artículo 21. Cláusula contractual de catalogación."
+    ],
+    [
+      "BOE-A-2009-13988",
+      "title5",
+      "art-9",
+      "Artículo 9. Obligaciones adicionales de servicio públic"
     ]
   ],
   "catalizadores": [
@@ -161869,6 +162751,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title4",
       "art-21",
       "Artículo 21. Comercialización de las acciones y partici"
+    ],
+    [
+      "BOE-A-2009-2029",
+      "title3",
+      "art-17",
+      "Artículo 17. La autopsia judicial."
     ]
   ],
   "canalizada": [
@@ -162075,6 +162963,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-10",
       "Artículo 10. Instrumentos de control."
+    ],
+    [
+      "BOE-A-2009-15439",
+      "title4",
+      "art-14",
+      "Artículo 14. Presentación de propuestas."
     ]
   ],
   "cafeteria": [
@@ -162233,6 +163127,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title4",
       "art-36",
       "Artículo 36. Renuncias a la evaluación para los cursos "
+    ],
+    [
+      "BOE-A-2009-2508",
+      "title2",
+      "art-1",
+      "Artículo 1. Definiciones."
     ]
   ],
   "casuales": [
@@ -162739,6 +163639,24 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title7",
       "art-63",
       "Artículo 63. Expedición de títulos y Libro Registro."
+    ],
+    [
+      "BOE-A-2009-6646",
+      "title1",
+      "art-6",
+      "Artículo 6. Consejo de la Orden Civil del Mérito de tel"
+    ],
+    [
+      "BOE-A-2009-6646",
+      "title1",
+      "art-7",
+      "Artículo 7. Cancillería."
+    ],
+    [
+      "BOE-A-2009-6646",
+      "title1",
+      "art-9",
+      "Artículo 9. Procedimiento de concesión."
     ]
   ],
   "canciller": [
@@ -165219,6 +166137,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title2",
       "art-5",
       "Artículo 5. Modificación del Reglamento del Dominio Púb"
+    ],
+    [
+      "BOE-A-2009-14788",
+      "title4",
+      "art-65",
+      "Artículo 65. Instrucción del procedimiento."
     ]
   ],
   "castigo": [
@@ -166005,6 +166929,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title14",
       "art-313",
       "Artículo 313."
+    ],
+    [
+      "BOE-A-2009-9481",
+      "title3",
+      "art-55",
+      "Artículo 55. Otros requisitos para la realización de la"
     ]
   ],
   "casillas": [
@@ -166665,6 +167595,18 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-8",
       "Artículo 8. Comisión Delegada del Gobierno para Asuntos"
+    ],
+    [
+      "BOE-A-2009-15439",
+      "title2",
+      "art-5",
+      "Artículo 5. La Oficina del Fondo de Cooperación para Ag"
+    ],
+    [
+      "BOE-A-2009-15439",
+      "title2",
+      "art-6",
+      "Artículo 6. El Comité Ejecutivo del Fondo de Cooperació"
     ]
   ],
   "casado": [
@@ -167227,6 +168169,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-4",
       "Artículo 4. Modificación de la regla especial de valora"
+    ],
+    [
+      "BOE-A-2009-14788",
+      "title3",
+      "art-21",
+      "Artículo 21. Gestión y Administración."
     ]
   ],
   "calificables": [
@@ -167485,6 +168433,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "articulo-decimotercero-modificacion-del-real-decreto-919-200",
       "Artículo decimotercero. Modificación del Real Decreto 9"
+    ],
+    [
+      "BOE-A-2009-11932",
+      "title2",
+      "art-22",
+      "Artículo 22. Capacitación del personal que opera las in"
     ]
   ],
   "canjearse": [
@@ -169405,6 +170359,18 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title8",
       "art-35",
       "Artículo 35. Medidas específicas para zonas tratadas re"
+    ],
+    [
+      "BOE-A-2009-17606",
+      "title11",
+      "art-41",
+      "Artículo 41. Exhibiciones."
+    ],
+    [
+      "BOE-A-2009-17607",
+      "title11",
+      "art-37",
+      "Artículo 37. Exhibiciones."
     ]
   ],
   "carcel": [
@@ -169803,6 +170769,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title6",
       "art-35",
       "Artículo 35. Deducción por actividades de investigación"
+    ],
+    [
+      "BOE-A-2008-20802",
+      "title1",
+      "articulo-primero-modificacion-del-texto-refundido-de-la-ley-",
+      "Artículo primero. Modificación del Texto Refundido de l"
     ]
   ],
   "calzado": [
@@ -170129,6 +171101,18 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title3",
       "art-58",
       "Artículo 58. Personal y edificios del taller."
+    ],
+    [
+      "BOE-A-2009-12937",
+      "title1",
+      "art-4",
+      "Artículo 4. Condiciones mínimas de las explotaciones po"
+    ],
+    [
+      "BOE-A-2008-20802",
+      "title1",
+      "articulo-primero-modificacion-del-texto-refundido-de-la-ley-",
+      "Artículo primero. Modificación del Texto Refundido de l"
     ]
   ],
   "canjeados": [
@@ -170167,6 +171151,18 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title2",
       "art-12",
       "Artículo 12. Clases de permisos de conducción."
+    ],
+    [
+      "BOE-A-2009-9481",
+      "title4",
+      "art-72",
+      "Artículo 72. Escuelas y Organismos autorizados para exp"
+    ],
+    [
+      "BOE-A-2009-9481",
+      "title4",
+      "art-73",
+      "Artículo 73. Canje de los permisos de conducción y de l"
     ]
   ],
   "cautiva": [
@@ -173489,6 +174485,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title4",
       "art-4",
       "Artículo 4. Modificación de la Ley 29/2006, de 26 de ju"
+    ],
+    [
+      "BOE-A-2009-3424",
+      "title1",
+      "art-5",
+      "Artículo 5. Procedimiento de las convalidaciones o exen"
     ]
   ],
   "cacion": [
@@ -177391,6 +178393,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title2",
       "art-3",
       "Artículo 3. Trazabilidad, exactitud e incertidumbre de "
+    ],
+    [
+      "BOE-A-2009-11932",
+      "title2",
+      "art-11",
+      "Artículo 11. Obligaciones que entraña la autorización."
     ]
   ],
   "capitalinas": [
@@ -178239,6 +179247,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-16-1987-de-30-de-jul",
       "Artículo primero. Modificación de la Ley 16/1987, de 30"
+    ],
+    [
+      "BOE-A-2009-9481",
+      "title2",
+      "art-4",
+      "Artículo 4. Clases de permiso de conducción y edad requ"
     ]
   ],
   "calders": [
@@ -179113,6 +180127,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title7",
       "art-69",
       "Artículo 69. Exposición del personal de intervención en"
+    ],
+    [
+      "BOE-A-2008-20751",
+      "title1",
+      "art-1",
+      "Artículo 1. Beneficiarios de las ayudas del Plan."
     ]
   ],
   "capacitada": [
@@ -179545,6 +180565,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2009-2029",
+      "title3",
+      "art-17",
+      "Artículo 17. La autopsia judicial."
     ]
   ],
   "cardiopatia": [
@@ -179957,6 +180983,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "articulo-unico-modificacion-del-texto-articulado-de-la-ley-s",
       "Artículo único. Modificación del texto articulado de la"
+    ],
+    [
+      "BOE-A-2009-12937",
+      "title1",
+      "art-9",
+      "Artículo 9. Autorización de nuevas explotaciones, ampli"
     ]
   ],
   "cabana": [
@@ -183229,6 +184261,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title2",
       "art-22",
       "Artículo 22."
+    ],
+    [
+      "BOE-A-2009-9481",
+      "title2",
+      "art-20",
+      "Artículo 20. Remisión del permiso canjeado."
     ]
   ],
   "capridos": [
@@ -183323,6 +184361,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title2",
       "art-7",
       "Artículo 7. Condiciones de bienestar de las aves de cor"
+    ],
+    [
+      "BOE-A-2009-12937",
+      "title1",
+      "art-4",
+      "Artículo 4. Condiciones mínimas de las explotaciones po"
     ]
   ],
   "caquexia": [
@@ -183391,6 +184435,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title6",
       "art-58",
       "Artículo 58."
+    ],
+    [
+      "BOE-A-2009-17606",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "cales": [
@@ -183499,6 +184549,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title5",
       "art-20",
       "Artículo 20. Actuaciones subvencionables."
+    ],
+    [
+      "BOE-A-2008-20751",
+      "title2",
+      "art-58",
+      "Artículo 58. Actuaciones protegidas."
     ]
   ],
   "canticos": [
@@ -184367,6 +185423,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title2",
       "art-7",
       "Artículo 7. Derivados cárnicos pasteurizados."
+    ],
+    [
+      "BOE-A-2009-2029",
+      "title3",
+      "art-17",
+      "Artículo 17. La autopsia judicial."
     ]
   ],
   "caracterizantes": [
@@ -184585,6 +185647,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title4",
       "art-22",
       "Artículo 22. Modificación del Texto Articulado de la Le"
+    ],
+    [
+      "BOE-A-2009-9481",
+      "title4",
+      "art-73",
+      "Artículo 73. Canje de los permisos de conducción y de l"
     ]
   ],
   "caninos": [
@@ -184593,6 +185661,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title3",
       "art-75",
       "Artículo 75. Equipos caninos."
+    ],
+    [
+      "BOE-A-2009-2029",
+      "title3",
+      "art-17",
+      "Artículo 17. La autopsia judicial."
     ]
   ],
   "castellanos": [
@@ -185815,6 +186889,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-6",
       "Artículo 6. Evaluación de los riesgos."
+    ],
+    [
+      "BOE-A-2009-17606",
+      "title9",
+      "art-33",
+      "Artículo 33. Tarjeta de implantación."
     ]
   ],
   "calibradores": [
@@ -186541,6 +187621,52 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-2",
       "Artículo 2. Modificación de la regulación del convenio "
+    ]
+  ],
+  "cadera": [
+    [
+      "BOE-A-2009-17606",
+      "title3",
+      "art-11",
+      "Artículo 11. Clasificación."
+    ],
+    [
+      "BOE-A-2009-17606",
+      "title9",
+      "art-33",
+      "Artículo 33. Tarjeta de implantación."
+    ]
+  ],
+  "canaricultura": [
+    [
+      "BOE-A-2009-12206",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ]
+  ],
+  "canjearlo": [
+    [
+      "BOE-A-2009-9481",
+      "title2",
+      "art-22",
+      "Artículo 22. Canje de los permisos de conducción por su"
+    ]
+  ],
+  "cardiovascular": [
+    [
+      "BOE-A-2009-9481",
+      "title3",
+      "art-43",
+      "Artículo 43. Pruebas a realizar."
+    ]
+  ],
+  "cadavericas": [
+    [
+      "BOE-A-2009-2029",
+      "title3",
+      "art-8",
+      "Artículo 8. Actuaciones básicas."
     ]
   ]
 };

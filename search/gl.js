@@ -2095,6 +2095,12 @@ window.BOE_SEARCH_SHARDS["gl"] = {
       "title2",
       "art-6",
       "Artículo 6. Actividad docente e investigadora."
+    ],
+    [
+      "BOE-A-2009-9481",
+      "title3",
+      "art-49",
+      "Artículo 49. Prueba de control de aptitudes y comportam"
     ]
   ],
   "glp": [

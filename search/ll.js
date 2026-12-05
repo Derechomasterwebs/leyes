@@ -5309,6 +5309,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title4",
       "art-24",
       "Artículo 24. Modificación de la Ley 39/2003, de 17 de n"
+    ],
+    [
+      "BOE-A-2009-4724",
+      "title4",
+      "art-47",
+      "Artículo 47. Procedimiento para el reconocimiento del d"
     ]
   ],
   "llevarse": [
@@ -9689,6 +9695,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title5",
       "art-20",
       "Artículo 20. De las votaciones y adopción de acuerdos."
+    ],
+    [
+      "BOE-A-2009-4724",
+      "title4",
+      "art-36",
+      "Artículo 36. Reconocimiento, denegación, anulación y su"
     ]
   ],
   "llegue": [
@@ -10489,6 +10501,18 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title2",
       "art-8",
       "Artículo 8. Simplificación de los requisitos para recup"
+    ],
+    [
+      "BOE-A-2009-10751",
+      "title1",
+      "articulo-tercero-modificacion-del-texto-refundido-de-la-ley-",
+      "Artículo tercero. Modificación del Texto Refundido de l"
+    ],
+    [
+      "BOE-A-2009-3145",
+      "title4",
+      "art-23",
+      "Artículo 23. Diligencias."
     ]
   ],
   "llevadas": [
@@ -12643,6 +12667,18 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title1",
       "art-7",
       "Artículo 7. Servicios de Prevención."
+    ],
+    [
+      "BOE-A-2009-10751",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-24-1988-de-28-de-jul",
+      "Artículo primero. Modificación de la Ley 24/1988, de 28"
+    ],
+    [
+      "BOE-A-2009-9481",
+      "title2",
+      "art-25",
+      "Artículo 25. Autorización especial para conducir vehícu"
     ]
   ],
   "llegasen": [
@@ -15133,6 +15169,24 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title1",
       "articulo-tercero-modificacion-de-la-ley-38-1992-de-28-de-dic",
       "Artículo tercero. Modificación de la Ley 38/1992, de 28"
+    ],
+    [
+      "BOE-A-2009-14788",
+      "title7",
+      "art-94",
+      "Artículo 94. Venta directa."
+    ],
+    [
+      "BOE-A-2009-5129",
+      "title1",
+      "art-5",
+      "Artículo 5. Responsabilidades y obligaciones de los ope"
+    ],
+    [
+      "BOE-A-2008-20802",
+      "title1",
+      "articulo-quinto-modificacion-de-la-ley-37-1992-de-28-de-dici",
+      "Artículo quinto. Modificación de la Ley 37/1992, de 28 "
     ]
   ],
   "llegaren": [
@@ -15419,6 +15473,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title1",
       "articulo-tercero-modificacion-de-la-ley-38-1992-de-28-de-dic",
       "Artículo tercero. Modificación de la Ley 38/1992, de 28"
+    ],
+    [
+      "BOE-A-2009-14788",
+      "title7",
+      "art-98",
+      "Artículo 98. Garantía, formalización y pago."
     ]
   ],
   "llengua": [
@@ -18191,6 +18251,24 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title3",
       "art-5",
       "Artículo 5. Funciones."
+    ],
+    [
+      "BOE-A-2009-3145",
+      "title3",
+      "art-11",
+      "Artículo 11. Ordenación de las actuaciones de inspecció"
+    ],
+    [
+      "BOE-A-2009-3145",
+      "title4",
+      "art-22",
+      "Artículo 22. Comunicaciones o requerimientos."
+    ],
+    [
+      "BOE-A-2009-3145",
+      "title5",
+      "art-30",
+      "Artículo 30. Denuncia de infracción aeronáutica."
     ]
   ],
   "llevare": [
@@ -18387,6 +18465,30 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2009-10751",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-24-1988-de-28-de-jul",
+      "Artículo primero. Modificación de la Ley 24/1988, de 28"
+    ],
+    [
+      "BOE-A-2009-10751",
+      "title1",
+      "articulo-segundo-modificacion-de-la-ley-26-1988-de-29-de-jul",
+      "Artículo segundo. Modificación de la Ley 26/1988, de 29"
+    ],
+    [
+      "BOE-A-2009-10751",
+      "title1",
+      "articulo-tercero-modificacion-del-texto-refundido-de-la-ley-",
+      "Artículo tercero. Modificación del Texto Refundido de l"
+    ],
+    [
+      "BOE-A-2009-2029",
+      "title3",
+      "art-13",
+      "Artículo 13. Zona de recepción de cadáveres y restos hu"
     ]
   ],
   "llevarlos": [
@@ -19841,6 +19943,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title2",
       "art-16",
       "Artículo 16. Prescripción de las sanciones."
+    ],
+    [
+      "BOE-A-2009-3145",
+      "title4",
+      "art-27",
+      "Artículo 27. Actas de inspección y dictámenes técnicos."
     ]
   ],
   "llama": [

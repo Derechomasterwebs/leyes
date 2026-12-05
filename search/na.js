@@ -3773,6 +3773,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title1",
       "articulo-segundo-modificacion-de-la-ley-20-1991-de-7-de-juni",
       "Artículo segundo. Modificación de la Ley 20/1991, de 7 "
+    ],
+    [
+      "BOE-A-2008-20802",
+      "title1",
+      "articulo-octavo-modificacion-de-la-ley-38-1992-de-28-de-dici",
+      "Artículo octavo. Modificación de la Ley 38/1992, de 28 "
     ]
   ],
   "navegaciones": [
@@ -9129,6 +9135,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title1",
       "art-8",
       "Artículo 8. Requisitos exigidos a los tripulantes y per"
+    ],
+    [
+      "BOE-A-2008-20802",
+      "title1",
+      "articulo-octavo-modificacion-de-la-ley-38-1992-de-28-de-dici",
+      "Artículo octavo. Modificación de la Ley 38/1992, de 28 "
     ]
   ],
   "naval": [
@@ -14647,6 +14659,36 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title14",
       "art-462",
       "Artículo 462. Protección de los acreedores."
+    ],
+    [
+      "BOE-A-2009-17606",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2009-4724",
+      "title2",
+      "art-14",
+      "Artículo 14. Solicitud de la prestación económica por m"
+    ],
+    [
+      "BOE-A-2009-4724",
+      "title2",
+      "art-17",
+      "Artículo 17. Nacimiento, duración y extinción."
+    ],
+    [
+      "BOE-A-2009-4724",
+      "title3",
+      "art-26",
+      "Artículo 26. Nacimiento, duración y extinción del derec"
+    ],
+    [
+      "BOE-A-2009-4724",
+      "title3",
+      "art-30",
+      "Artículo 30. Solicitud de la prestación económica por p"
     ]
   ],
   "nacion": [
@@ -15965,6 +16007,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title2",
       "art-4",
       "Artículo 4. Composición y funcionamiento."
+    ],
+    [
+      "BOE-A-2009-17496",
+      "title1",
+      "art-2",
+      "Artículo 2. Composición."
     ]
   ],
   "nauticos": [
@@ -16165,6 +16213,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title6",
       "art-127",
       "Artículo 127. Venta y puesta a disposición del público "
+    ],
+    [
+      "BOE-A-2008-20802",
+      "title1",
+      "articulo-octavo-modificacion-de-la-ley-38-1992-de-28-de-dici",
+      "Artículo octavo. Modificación de la Ley 38/1992, de 28 "
     ]
   ],
   "naciones": [
@@ -18963,6 +19017,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title1",
       "articulo-unico-modificacion-del-texto-articulado-de-la-ley-s",
       "Artículo único. Modificación del texto articulado de la"
+    ],
+    [
+      "BOE-A-2009-2552",
+      "title3",
+      "art-8",
+      "Artículo 8. Procedimiento de cobertura de vacantes."
     ]
   ],
   "nace": [
@@ -19235,6 +19295,24 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title1",
       "art-6",
       "Artículo 6. Modificación de la Ley 38/1992, de 28 de di"
+    ],
+    [
+      "BOE-A-2009-4724",
+      "title4",
+      "art-35",
+      "Artículo 35. Nacimiento, duración y extinción del derec"
+    ],
+    [
+      "BOE-A-2009-4724",
+      "title4",
+      "art-43",
+      "Artículo 43. Nacimiento, duración y extinción del derec"
+    ],
+    [
+      "BOE-A-2008-20802",
+      "title1",
+      "articulo-sexto-modificacion-de-la-ley-20-1991-de-7-de-junio-",
+      "Artículo sexto. Modificación de la Ley 20/1991, de 7 de"
     ]
   ],
   "navegado": [
@@ -19539,6 +19617,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title7",
       "art-125",
       "Artículo 125. Retenciones a practicar a las Entidades l"
+    ],
+    [
+      "BOE-A-2008-20802",
+      "title1",
+      "articulo-quinto-modificacion-de-la-ley-37-1992-de-28-de-dici",
+      "Artículo quinto. Modificación de la Ley 37/1992, de 28 "
     ]
   ],
   "nave": [
@@ -20197,6 +20281,24 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title5",
       "art-53",
       "Artículo 53. Objeto, importes y dotación."
+    ],
+    [
+      "BOE-A-2009-4724",
+      "title2",
+      "art-8",
+      "Artículo 8. Nacimiento, duración y extinción del derech"
+    ],
+    [
+      "BOE-A-2009-4724",
+      "title2",
+      "art-14",
+      "Artículo 14. Solicitud de la prestación económica por m"
+    ],
+    [
+      "BOE-A-2009-4724",
+      "title2",
+      "art-17",
+      "Artículo 17. Nacimiento, duración y extinción."
     ]
   ],
   "nacionalizado": [
@@ -23479,6 +23581,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title2",
       "art-4",
       "Artículo 4. Modificación de la Ley 34/2002, de 11 de ju"
+    ],
+    [
+      "BOE-A-2009-9481",
+      "title3",
+      "art-55",
+      "Artículo 55. Otros requisitos para la realización de la"
     ]
   ],
   "nacras": [

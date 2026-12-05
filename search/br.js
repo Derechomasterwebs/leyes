@@ -3823,6 +3823,48 @@ window.BOE_SEARCH_SHARDS["br"] = {
       "title3",
       "art-20",
       "Artículo 20. Honores a oficiales generales."
+    ],
+    [
+      "BOE-A-2009-2508",
+      "title3",
+      "art-5",
+      "Artículo 5. Órganos de evaluación y sus funciones."
+    ],
+    [
+      "BOE-A-2009-2508",
+      "title4",
+      "art-15",
+      "Artículo 15. Ascenso a los diferentes empleos"
+    ],
+    [
+      "BOE-A-2009-2508",
+      "title4",
+      "art-16",
+      "Artículo 16. Condiciones para el ascenso."
+    ],
+    [
+      "BOE-A-2009-2508",
+      "title4",
+      "art-18",
+      "Artículo 18. Concesión de los ascensos."
+    ],
+    [
+      "BOE-A-2009-2508",
+      "title4",
+      "art-23",
+      "Artículo 23. Evaluaciones para el ascenso por el sistem"
+    ],
+    [
+      "BOE-A-2009-2508",
+      "title4",
+      "art-28",
+      "Artículo 28. Normas generales."
+    ],
+    [
+      "BOE-A-2009-2508",
+      "title4",
+      "art-29",
+      "Artículo 29. Designación de los oficiales y suboficiale"
     ]
   ],
   "brigadas": [
@@ -4481,6 +4523,18 @@ window.BOE_SEARCH_SHARDS["br"] = {
       "title8",
       "art-141",
       "Artículo 141. Uso de los artículos pirotécnicos de las "
+    ],
+    [
+      "BOE-A-2009-13988",
+      "title2",
+      "art-6",
+      "Artículo 6. Aportación a realizar por los prestadores d"
+    ],
+    [
+      "BOE-A-2009-7581",
+      "title1",
+      "art-3",
+      "Artículo 3. Modificación de las disposiciones adicional"
     ]
   ],
   "bruta": [
@@ -5089,6 +5143,12 @@ window.BOE_SEARCH_SHARDS["br"] = {
       "title1",
       "art-1",
       "Artículo 1. Modificación de la Ley 26/2009, de 23 de di"
+    ],
+    [
+      "BOE-A-2009-7581",
+      "title1",
+      "art-3",
+      "Artículo 3. Modificación de las disposiciones adicional"
     ]
   ],
   "brinda": [
@@ -6661,6 +6721,12 @@ window.BOE_SEARCH_SHARDS["br"] = {
       "title1",
       "articulo-unico-modificacion-del-reglamento-de-los-impuestos-",
       "Artículo único. Modificación del Reglamento de los Impu"
+    ],
+    [
+      "BOE-A-2009-2029",
+      "title3",
+      "art-8",
+      "Artículo 8. Actuaciones básicas."
     ]
   ],
   "bravas": [
@@ -7275,6 +7341,18 @@ window.BOE_SEARCH_SHARDS["br"] = {
       "title10",
       "art-47",
       "Artículo 47. Almacenamiento de líquidos de la subclase "
+    ],
+    [
+      "BOE-A-2009-12205",
+      "title1",
+      "art-2",
+      "Artículo 2. Categorías."
+    ],
+    [
+      "BOE-A-2009-6646",
+      "title1",
+      "art-3",
+      "Artículo 3. Categorías."
     ]
   ],
   "bravura": [
@@ -7455,6 +7533,14 @@ window.BOE_SEARCH_SHARDS["br"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ]
+  ],
+  "brindada": [
+    [
+      "BOE-A-2009-9043",
+      "title2",
+      "art-13",
+      "Artículo 13. Estructura y contenido del manual del aero"
     ]
   ]
 };

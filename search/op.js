@@ -3043,6 +3043,30 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title2",
       "art-10",
       "Artículo 10. Requisitos de los participantes."
+    ],
+    [
+      "BOE-A-2009-11932",
+      "title2",
+      "art-19",
+      "Artículo 19. Programa de Protección Radiológica."
+    ],
+    [
+      "BOE-A-2009-9043",
+      "title2",
+      "art-3-2",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2009-9043",
+      "title2",
+      "art-12",
+      "Artículo 12. Características del manual del aeropuerto."
+    ],
+    [
+      "BOE-A-2009-9043",
+      "title2",
+      "art-13",
+      "Artículo 13. Estructura y contenido del manual del aero"
     ]
   ],
   "optimas": [
@@ -3977,6 +4001,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title5",
       "art-23",
       "Artículo 23. Habilitación legal del gestor de cargas."
+    ],
+    [
+      "BOE-A-2009-14788",
+      "title8",
+      "art-136",
+      "Artículo 136. Funciones."
     ]
   ],
   "operen": [
@@ -10123,6 +10153,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title3",
       "art-19",
       "Artículo 19. Modificación de la Ley 34/1998, de 7 de oc"
+    ],
+    [
+      "BOE-A-2009-3145",
+      "title2",
+      "art-4",
+      "Artículo 4. Objeto de la inspección aeronáutica."
     ]
   ],
   "operador": [
@@ -11315,6 +11351,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title1",
       "art-10",
       "Artículo 10. Soporte documental y personalización del S"
+    ],
+    [
+      "BOE-A-2009-4724",
+      "title4",
+      "art-46",
+      "Artículo 46. Gestión y pago de la prestación económica."
     ]
   ],
   "operadores": [
@@ -13253,6 +13295,18 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title2",
       "art-8",
       "Artículo 8. Prospectiva del título en el sector o secto"
+    ],
+    [
+      "BOE-A-2009-12937",
+      "title1",
+      "art-4",
+      "Artículo 4. Condiciones mínimas de las explotaciones po"
+    ],
+    [
+      "BOE-A-2009-12937",
+      "title1",
+      "art-8",
+      "Artículo 8. Obligaciones de los titulares."
     ]
   ],
   "opciones": [
@@ -17545,6 +17599,36 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title4",
       "art-15",
       "Artículo 15. Geoportal de la Infraestructura de Informa"
+    ],
+    [
+      "BOE-A-2009-14788",
+      "title3",
+      "art-26",
+      "Artículo 26. Adquisición por reducción de fondos propio"
+    ],
+    [
+      "BOE-A-2009-14788",
+      "title7",
+      "art-90",
+      "Artículo 90. Competencia y procedimiento"
+    ],
+    [
+      "BOE-A-2009-13988",
+      "title1",
+      "art-3",
+      "Artículo 3. Límites de la financiación y dimensión econ"
+    ],
+    [
+      "BOE-A-2009-9043",
+      "title1",
+      "art-3",
+      "Artículo 3. Flexibilidad de uso en los aeródromos de us"
+    ],
+    [
+      "BOE-A-2008-20802",
+      "title1",
+      "articulo-sexto-modificacion-de-la-ley-20-1991-de-7-de-junio-",
+      "Artículo sexto. Modificación de la Ley 20/1991, de 7 de"
     ]
   ],
   "optara": [
@@ -26017,6 +26101,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title2",
       "art-1",
       "Artículo 1. Ámbito de aplicación, concepto, forma y cla"
+    ],
+    [
+      "BOE-A-2009-14788",
+      "title7",
+      "art-110",
+      "Artículo 110. Pliego de condiciones particulares."
     ]
   ],
   "opere": [
@@ -26829,6 +26919,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title15",
       "art-496",
       "Artículo 496. Representación de las acciones de socieda"
+    ],
+    [
+      "BOE-A-2009-11932",
+      "title2",
+      "art-22",
+      "Artículo 22. Capacitación del personal que opera las in"
     ]
   ],
   "operar": [
@@ -30075,6 +30171,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title6",
       "art-59",
       "Artículo 59. Moneda funcional."
+    ],
+    [
+      "BOE-A-2009-11932",
+      "title2",
+      "art-22",
+      "Artículo 22. Capacitación del personal que opera las in"
     ]
   ],
   "operarse": [
@@ -30319,6 +30421,18 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title2",
       "art-8",
       "Artículo 8. Operaciones en el espacio aéreo asociado al"
+    ],
+    [
+      "BOE-A-2009-9043",
+      "title1",
+      "art-3",
+      "Artículo 3. Flexibilidad de uso en los aeródromos de us"
+    ],
+    [
+      "BOE-A-2009-9043",
+      "title2",
+      "art-3-2",
+      "Artículo 3. Definiciones."
     ]
   ],
   "opcionalmente": [
@@ -31357,6 +31471,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title12",
       "art-422",
       "Artículo 422. Facultad y obligación de convocar la asam"
+    ],
+    [
+      "BOE-A-2009-10751",
+      "title1",
+      "articulo-segundo-modificacion-de-la-ley-26-1988-de-29-de-jul",
+      "Artículo segundo. Modificación de la Ley 26/1988, de 29"
     ]
   ],
   "optase": [
@@ -33213,6 +33333,36 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title7",
       "art-248",
       "Artículo 248. Adopción de acuerdos por el consejo de ad"
+    ],
+    [
+      "BOE-A-2009-10751",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-24-1988-de-28-de-jul",
+      "Artículo primero. Modificación de la Ley 24/1988, de 28"
+    ],
+    [
+      "BOE-A-2009-10751",
+      "title1",
+      "articulo-segundo-modificacion-de-la-ley-26-1988-de-29-de-jul",
+      "Artículo segundo. Modificación de la Ley 26/1988, de 29"
+    ],
+    [
+      "BOE-A-2009-4724",
+      "title1",
+      "art-1",
+      "Artículo 1. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2009-3673",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2009-3673",
+      "title2",
+      "art-10",
+      "Artículo 10. Contrato de agencia de seguros."
     ]
   ],
   "oponen": [
@@ -33686,6 +33836,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
     ],
     [
       "BOE-A-2009-19149",
+      "title3",
+      "art-10",
+      "Artículo 10. Módulos profesionales."
+    ],
+    [
+      "BOE-A-2009-18476",
       "title3",
       "art-10",
       "Artículo 10. Módulos profesionales."
@@ -34565,6 +34721,18 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title6",
       "art-77",
       "Artículo 77. Requisitos."
+    ],
+    [
+      "BOE-A-2009-18476",
+      "title2",
+      "art-5",
+      "Artículo 5. Competencias profesionales, personales y so"
+    ],
+    [
+      "BOE-A-2009-15439",
+      "title4",
+      "art-17",
+      "Artículo 17. Gestión financiera del Fondo."
     ]
   ],
   "operatividad": [
@@ -35053,6 +35221,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title1",
       "art-7",
       "Artículo 7. Servicios de Prevención."
+    ],
+    [
+      "BOE-A-2009-9043",
+      "title1",
+      "art-1",
+      "Artículo 1. Normas técnicas de diseño y operación de ae"
     ]
   ],
   "optimicen": [
@@ -35781,6 +35955,18 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title1",
       "art-2",
       "Artículo 2. Modificación de la Ley 34/1998, de 7 de oct"
+    ],
+    [
+      "BOE-A-2009-9481",
+      "title3",
+      "art-55",
+      "Artículo 55. Otros requisitos para la realización de la"
+    ],
+    [
+      "BOE-A-2009-9481",
+      "title3",
+      "art-58",
+      "Artículo 58. Lugar de realización de las pruebas de con"
     ]
   ],
   "oponible": [
@@ -36881,6 +37067,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title7",
       "art-53",
       "Artículo 53. Facultades de la inspección y deber de col"
+    ],
+    [
+      "BOE-A-2009-18733",
+      "title1",
+      "articulo-segundo-modificacion-de-la-ley-1-2000-de-7-de-enero",
+      "Artículo segundo. Modificación de la Ley 1/2000, de 7 d"
     ]
   ],
   "opuesto": [
@@ -37183,6 +37375,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title5",
       "art-104",
       "Artículo 104. Libro registro de socios."
+    ],
+    [
+      "BOE-A-2009-18733",
+      "title1",
+      "articulo-segundo-modificacion-de-la-ley-1-2000-de-7-de-enero",
+      "Artículo segundo. Modificación de la Ley 1/2000, de 7 d"
     ]
   ],
   "opuestas": [
@@ -37451,6 +37649,18 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title4",
       "art-10",
       "Artículo 10. Tramitación de las quejas."
+    ],
+    [
+      "BOE-A-2009-10751",
+      "title1",
+      "articulo-tercero-modificacion-del-texto-refundido-de-la-ley-",
+      "Artículo tercero. Modificación del Texto Refundido de l"
+    ],
+    [
+      "BOE-A-2009-3145",
+      "title4",
+      "art-19",
+      "Artículo 19. Presencia del inspeccionado en las actuaci"
     ]
   ],
   "optare": [
@@ -38128,6 +38338,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
     ],
     [
       "BOE-A-2009-19149",
+      "title3",
+      "art-12",
+      "Artículo 12. Profesorado."
+    ],
+    [
+      "BOE-A-2009-18476",
       "title3",
       "art-12",
       "Artículo 12. Profesorado."
@@ -39867,6 +40083,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title5",
       "art-342",
       "Artículo 342. Recusación del experto."
+    ],
+    [
+      "BOE-A-2009-14788",
+      "title8",
+      "art-136",
+      "Artículo 136. Funciones."
     ]
   ],
   "optimacion": [

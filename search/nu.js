@@ -6467,6 +6467,18 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title2",
       "art-20",
       "Artículo 20. Planes nacionales."
+    ],
+    [
+      "BOE-A-2009-14788",
+      "title4",
+      "art-44",
+      "Artículo 44. Acceso al Inventario General de Bienes y D"
+    ],
+    [
+      "BOE-A-2009-14788",
+      "title4",
+      "art-45",
+      "Artículo 45. Acceso al Inventario General de Bienes y D"
     ]
   ],
   "numerica": [
@@ -7057,6 +7069,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title1",
       "articulo-segundo-modificacion-de-la-ley-20-1991-de-7-de-juni",
       "Artículo segundo. Modificación de la Ley 20/1991, de 7 "
+    ],
+    [
+      "BOE-A-2009-16109",
+      "title1",
+      "art-6",
+      "Artículo 6. Etiquetado específico."
     ]
   ],
   "nulo": [
@@ -10397,6 +10415,30 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title2",
       "art-3",
       "Artículo 3. Definición del umbral de exclusión."
+    ],
+    [
+      "BOE-A-2009-4724",
+      "title2",
+      "art-17",
+      "Artículo 17. Nacimiento, duración y extinción."
+    ],
+    [
+      "BOE-A-2009-4724",
+      "title2",
+      "art-21",
+      "Artículo 21. Solicitud de la prestación económica por m"
+    ],
+    [
+      "BOE-A-2009-4724",
+      "title3",
+      "art-26",
+      "Artículo 26. Nacimiento, duración y extinción del derec"
+    ],
+    [
+      "BOE-A-2009-4724",
+      "title3",
+      "art-30",
+      "Artículo 30. Solicitud de la prestación económica por p"
     ]
   ],
   "nuclear": [
@@ -12779,6 +12821,24 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title5",
       "art-25",
       "Artículo 25. Cese en los destinos."
+    ],
+    [
+      "BOE-A-2009-4724",
+      "title2",
+      "art-17",
+      "Artículo 17. Nacimiento, duración y extinción."
+    ],
+    [
+      "BOE-A-2009-4724",
+      "title3",
+      "art-26",
+      "Artículo 26. Nacimiento, duración y extinción del derec"
+    ],
+    [
+      "BOE-A-2008-20751",
+      "title1",
+      "art-1",
+      "Artículo 1. Beneficiarios de las ayudas del Plan."
     ]
   ],
   "nucleo": [
@@ -13531,6 +13591,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title1",
       "art-4",
       "Artículo 4. Banda de frecuencias de 900 MHz."
+    ],
+    [
+      "BOE-A-2009-12206",
+      "title1",
+      "art-4",
+      "Artículo 4. Controles y toma de muestras previos al mov"
     ]
   ],
   "numerados": [
@@ -13959,6 +14025,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title3",
       "art-8",
       "Artículo 8. Ordenación, custodia y conservación de los "
+    ],
+    [
+      "BOE-A-2009-2029",
+      "title3",
+      "art-9",
+      "Artículo 9. Procedimientos y modelos de recogida de dat"
     ]
   ],
   "numismatico": [
@@ -15065,6 +15137,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title7",
       "art-115",
       "Artículo 115. Liquidación definitiva de los recursos de"
+    ],
+    [
+      "BOE-A-2008-20802",
+      "title1",
+      "articulo-primero-modificacion-del-texto-refundido-de-la-ley-",
+      "Artículo primero. Modificación del Texto Refundido de l"
     ]
   ],
   "numeradas": [
@@ -15367,6 +15445,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title12",
       "art-401",
       "Artículo 401. Sociedad emisora."
+    ],
+    [
+      "BOE-A-2009-2029",
+      "title3",
+      "art-21",
+      "Artículo 21. La zona de conservación y custodia de cadá"
     ]
   ],
   "numericas": [
@@ -16147,6 +16231,18 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title3",
       "art-9",
       "Artículo 9. Suministro de información e inteligencia."
+    ],
+    [
+      "BOE-A-2009-9481",
+      "title2",
+      "art-21",
+      "Artículo 21. Permisos válidos para conducir en España."
+    ],
+    [
+      "BOE-A-2009-504",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
     ]
   ],
   "nucleares": [
@@ -17213,6 +17309,24 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title3",
       "art-7",
       "Artículo 7. Secciones."
+    ],
+    [
+      "BOE-A-2009-17606",
+      "title4",
+      "art-16",
+      "Artículo 16. Productos a medida."
+    ],
+    [
+      "BOE-A-2009-2029",
+      "title3",
+      "art-13",
+      "Artículo 13. Zona de recepción de cadáveres y restos hu"
+    ],
+    [
+      "BOE-A-2009-504",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
     ]
   ],
   "num": [
@@ -17677,6 +17791,24 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title4",
       "art-8",
       "Artículo 8. Requisitos aplicables."
+    ],
+    [
+      "BOE-A-2009-16109",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2009-16109",
+      "title1",
+      "art-3",
+      "Artículo 3. Ingredientes y criterios de pureza."
+    ],
+    [
+      "BOE-A-2009-16109",
+      "title1",
+      "art-6",
+      "Artículo 6. Etiquetado específico."
     ]
   ],
   "number": [
@@ -17709,6 +17841,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title3",
       "art-6",
       "Artículo 6. Gestión del depósito legal de las publicaci"
+    ],
+    [
+      "BOE-A-2009-504",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
     ]
   ],
   "nutrira": [
@@ -19507,6 +19645,24 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title3",
       "art-13",
       "Artículo 13. Elementos de calidad para la clasificación"
+    ],
+    [
+      "BOE-A-2009-16109",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2009-16109",
+      "title1",
+      "art-5",
+      "Artículo 5. Etiquetado, presentación y publicidad."
+    ],
+    [
+      "BOE-A-2009-16109",
+      "title1",
+      "art-6",
+      "Artículo 6. Etiquetado específico."
     ]
   ],
   "numera": [
@@ -20115,6 +20271,18 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title4",
       "art-27",
       "Artículo 27. Secciones: composición y funciones."
+    ],
+    [
+      "BOE-A-2009-2552",
+      "title3",
+      "art-11",
+      "Artículo 11. Académicos de Honor."
+    ],
+    [
+      "BOE-A-2009-2552",
+      "title5",
+      "art-40",
+      "Artículo 40. Adopción de acuerdos."
     ]
   ],
   "numeran": [
@@ -20557,6 +20725,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title2",
       "art-8",
       "Artículo 8. Organización y contenido del Registro estat"
+    ],
+    [
+      "BOE-A-2009-3673",
+      "title3",
+      "art-20",
+      "Artículo 20. Sistema de registro."
     ]
   ],
   "nuestros": [
@@ -20647,6 +20821,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title1",
       "art-10",
       "Artículo 10. Modificación a la Ley 15/2012, de 27 de di"
+    ],
+    [
+      "BOE-A-2009-7581",
+      "title1",
+      "art-3",
+      "Artículo 3. Modificación de las disposiciones adicional"
     ]
   ],
   "nutricionales": [
@@ -20879,6 +21059,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title2",
       "art-9",
       "Artículo 9. Prohibiciones generales en relación con el "
+    ],
+    [
+      "BOE-A-2009-16109",
+      "title1",
+      "art-6",
+      "Artículo 6. Etiquetado específico."
     ]
   ],
   "nutriran": [

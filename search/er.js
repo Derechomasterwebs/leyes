@@ -3883,6 +3883,12 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title3",
       "art-12",
       "Artículo 12. Fuentes de información y su carácter públi"
+    ],
+    [
+      "BOE-A-2009-11932",
+      "title2",
+      "art-12",
+      "Artículo 12. Declaración de instalaciones."
     ]
   ],
   "eruptivos": [
@@ -4235,6 +4241,18 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title1",
       "articulo-unico-modificacion-del-texto-articulado-de-la-ley-s",
       "Artículo único. Modificación del texto articulado de la"
+    ],
+    [
+      "BOE-A-2009-9481",
+      "title2",
+      "art-38",
+      "Artículo 38. Requisitos para recuperar el permiso o la "
+    ],
+    [
+      "BOE-A-2009-9481",
+      "title2",
+      "art-40",
+      "Artículo 40. Efectos de la declaración de nulidad, lesi"
     ]
   ],
   "erasmus": [
@@ -5098,6 +5116,12 @@ window.BOE_SEARCH_SHARDS["er"] = {
     ],
     [
       "BOE-A-2009-19149",
+      "title3",
+      "art-11",
+      "Artículo 11. Espacios y equipamientos."
+    ],
+    [
+      "BOE-A-2009-18476",
       "title3",
       "art-11",
       "Artículo 11. Espacios y equipamientos."

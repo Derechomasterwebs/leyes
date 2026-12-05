@@ -7605,6 +7605,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title9",
       "art-158",
       "Artículo 158. Medidas de seguridad."
+    ],
+    [
+      "BOE-A-2009-17001",
+      "title1",
+      "art-2",
+      "Artículo 2. Proyectos de inversión y actuaciones financ"
     ]
   ],
   "ocupabilidad": [
@@ -8089,6 +8095,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title3",
       "art-12",
       "Artículo 12. Contratos formativos."
+    ],
+    [
+      "BOE-A-2009-14828",
+      "title1",
+      "art-6",
+      "Artículo 6. Formadores."
     ]
   ],
   "ocupaciones": [
@@ -9647,6 +9659,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title3",
       "art-11",
       "Artículo 11. Bonificaciones de cuotas en los contratos "
+    ],
+    [
+      "BOE-A-2008-20751",
+      "title1",
+      "art-5",
+      "Artículo 5. Destino y ocupación de las viviendas. Limit"
     ]
   ],
   "octies": [
@@ -9943,6 +9961,18 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title15",
       "art-529-octies",
       "Artículo 529 octies. Secretario del consejo de administ"
+    ],
+    [
+      "BOE-A-2008-20802",
+      "title1",
+      "articulo-quinto-modificacion-de-la-ley-37-1992-de-28-de-dici",
+      "Artículo quinto. Modificación de la Ley 37/1992, de 28 "
+    ],
+    [
+      "BOE-A-2008-20802",
+      "title1",
+      "articulo-sexto-modificacion-de-la-ley-20-1991-de-7-de-junio-",
+      "Artículo sexto. Modificación de la Ley 20/1991, de 7 de"
     ]
   ],
   "ocupados": [
@@ -12241,6 +12271,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title4",
       "art-26",
       "Artículo 26. Presidencia de actos militares."
+    ],
+    [
+      "BOE-A-2009-2552",
+      "title3",
+      "art-9",
+      "Artículo 9. Toma de posesión de los Académicos de Númer"
     ]
   ],
   "ocupe": [
@@ -14945,6 +14981,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title3",
       "art-18",
       "Artículo 18. Transporte."
+    ],
+    [
+      "BOE-A-2009-2552",
+      "title3",
+      "art-9",
+      "Artículo 9. Toma de posesión de los Académicos de Númer"
     ]
   ],
   "octavo": [
@@ -15829,6 +15871,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title1",
       "articulo-primero-modificacion-del-real-decreto-1882-1978-de-",
       "Artículo primero. Modificación del Real Decreto 1882/19"
+    ],
+    [
+      "BOE-A-2008-20802",
+      "title1",
+      "articulo-octavo-modificacion-de-la-ley-38-1992-de-28-de-dici",
+      "Artículo octavo. Modificación de la Ley 38/1992, de 28 "
     ]
   ],
   "ocupen": [
@@ -18679,6 +18727,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title2",
       "articulo-tercero-modificacion-de-la-ley-15-2007-de-3-de-juli",
       "Artículo tercero. Modificación de la Ley 15/2007, de 3 "
+    ],
+    [
+      "BOE-A-2009-2508",
+      "title4",
+      "art-19",
+      "Artículo 19. Fecha de antigüedad en el empleo."
     ]
   ],
   "ocasionaron": [
@@ -21955,6 +22009,24 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2009-14788",
+      "title4",
+      "art-68",
+      "Artículo 68. Ejercicio de la recuperación de la posesió"
+    ],
+    [
+      "BOE-A-2009-14788",
+      "title7",
+      "art-90",
+      "Artículo 90. Competencia y procedimiento"
+    ],
+    [
+      "BOE-A-2008-20751",
+      "title2",
+      "art-61",
+      "Artículo 61. Financiación de la rehabilitación de vivie"
     ]
   ],
   "ocde": [
@@ -22937,6 +23009,24 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2009-6646",
+      "title1",
+      "art-2",
+      "Artículo 2. Condecoraciones."
+    ],
+    [
+      "BOE-A-2008-20802",
+      "title1",
+      "articulo-quinto-modificacion-de-la-ley-37-1992-de-28-de-dici",
+      "Artículo quinto. Modificación de la Ley 37/1992, de 28 "
+    ],
+    [
+      "BOE-A-2008-20802",
+      "title1",
+      "articulo-sexto-modificacion-de-la-ley-20-1991-de-7-de-junio-",
+      "Artículo sexto. Modificación de la Ley 20/1991, de 7 de"
     ]
   ],
   "octiesdecies": [
@@ -23519,6 +23609,36 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title2",
       "art-8",
       "Artículo 8. Segunda noche local."
+    ],
+    [
+      "BOE-A-2009-9481",
+      "title2",
+      "art-36",
+      "Artículo 36. Procedimiento para la declaración de pérdi"
+    ],
+    [
+      "BOE-A-2009-2508",
+      "title4",
+      "art-22",
+      "Artículo 22. Renuncia a la evaluación."
+    ],
+    [
+      "BOE-A-2009-2508",
+      "title4",
+      "art-28",
+      "Artículo 28. Normas generales."
+    ],
+    [
+      "BOE-A-2009-2508",
+      "title4",
+      "art-33",
+      "Artículo 33. Renuncias al curso."
+    ],
+    [
+      "BOE-A-2009-2552",
+      "title5",
+      "art-44",
+      "Artículo 44. Casos en que las Juntas extraordinarias se"
     ]
   ],
   "ocasionan": [
@@ -24521,6 +24641,60 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title1",
       "articulo-unico-modificacion-del-texto-articulado-de-la-ley-s",
       "Artículo único. Modificación del texto articulado de la"
+    ],
+    [
+      "BOE-A-2009-14788",
+      "title5",
+      "art-72",
+      "Artículo 72. Procedimiento de desafectación y desadscri"
+    ],
+    [
+      "BOE-A-2009-9481",
+      "title3",
+      "art-55",
+      "Artículo 55. Otros requisitos para la realización de la"
+    ],
+    [
+      "BOE-A-2008-20802",
+      "title1",
+      "articulo-noveno-bonificacion-en-el-impuesto-sobre-las-primas",
+      "Artículo noveno. Bonificación en el Impuesto sobre las "
+    ],
+    [
+      "BOE-A-2008-20751",
+      "title2",
+      "art-36",
+      "Artículo 36. Condiciones de uso y gestión."
+    ],
+    [
+      "BOE-A-2008-20751",
+      "title2",
+      "art-48",
+      "Artículo 48. Financiación de las actuaciones protegidas"
+    ],
+    [
+      "BOE-A-2008-20751",
+      "title2",
+      "art-52",
+      "Artículo 52. Financiación de las actuaciones protegidas"
+    ],
+    [
+      "BOE-A-2008-20751",
+      "title2",
+      "art-56",
+      "Artículo 56. Financiación de las actuaciones protegidas"
+    ],
+    [
+      "BOE-A-2008-20751",
+      "title2",
+      "art-60",
+      "Artículo 60. Financiación de la rehabilitación de edifi"
+    ],
+    [
+      "BOE-A-2008-20751",
+      "title2",
+      "art-61",
+      "Artículo 61. Financiación de la rehabilitación de vivie"
     ]
   ],
   "ocasionadas": [
@@ -26637,6 +26811,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title6",
       "art-71",
       "Artículo 71. Modificación de las definiciones de gasoli"
+    ],
+    [
+      "BOE-A-2008-20802",
+      "title1",
+      "articulo-sexto-modificacion-de-la-ley-20-1991-de-7-de-junio-",
+      "Artículo sexto. Modificación de la Ley 20/1991, de 7 de"
     ]
   ],
   "ocultar": [
@@ -27607,6 +27787,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2009-2029",
+      "title3",
+      "art-5",
+      "Artículo 5. Fases preliminares de actuación al tratamie"
     ]
   ],
   "oceano": [

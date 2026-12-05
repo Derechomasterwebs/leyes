@@ -7979,6 +7979,18 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2009-17606",
+      "title11",
+      "art-40",
+      "Artículo 40. Patrocinio de reuniones científicas."
+    ],
+    [
+      "BOE-A-2009-17607",
+      "title11",
+      "art-36",
+      "Artículo 36. Patrocinio de reuniones científicas."
     ]
   ],
   "donaciones": [
@@ -13897,6 +13909,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title2",
       "art-17",
       "Artículo 17. Módulo económico de distribución de fondos"
+    ],
+    [
+      "BOE-A-2009-15439",
+      "title2",
+      "art-7",
+      "Artículo 7. El Consejo Asesor."
     ]
   ],
   "dotaran": [
@@ -15373,6 +15391,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "art-3",
       "Artículo 3. Finalidad de las enseñanzas artísticas de g"
+    ],
+    [
+      "BOE-A-2009-9481",
+      "title3",
+      "art-42",
+      "Artículo 42. Objeto de las pruebas de aptitud."
     ]
   ],
   "doctor": [
@@ -16083,6 +16107,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title4",
       "art-10",
       "Artículo 10. Comisiones de Acreditación Nacional para e"
+    ],
+    [
+      "BOE-A-2009-1111",
+      "title1",
+      "art-5",
+      "Artículo 5. Requisitos."
     ]
   ],
   "doctora": [
@@ -19467,6 +19497,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title15",
       "art-527-sexies",
       "Artículo 527 sexies. Cláusula de extinción y eliminació"
+    ],
+    [
+      "BOE-A-2009-9481",
+      "title3",
+      "art-61",
+      "Artículo 61. Vehículos adaptados."
     ]
   ],
   "documental": [
@@ -21759,6 +21795,18 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "art-5",
       "Artículo 5. Poder de representación en aduanas."
+    ],
+    [
+      "BOE-A-2009-3145",
+      "title4",
+      "art-16",
+      "Artículo 16. Modalidades de actuaciones de inspección a"
+    ],
+    [
+      "BOE-A-2009-3145",
+      "title4",
+      "art-27",
+      "Artículo 27. Actas de inspección y dictámenes técnicos."
     ]
   ],
   "domingos": [
@@ -25443,6 +25491,18 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2009-15439",
+      "title1",
+      "art-4",
+      "Artículo 4. Objetivos del Fondo y principios que lo ins"
+    ],
+    [
+      "BOE-A-2009-7581",
+      "title1",
+      "art-2",
+      "Artículo 2. Bonificación en las facturas domésticas."
     ]
   ],
   "doctrina": [
@@ -27251,6 +27311,24 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "art-9",
       "Artículo 9. Funcionamiento."
+    ],
+    [
+      "BOE-A-2009-16482",
+      "title2",
+      "art-8",
+      "Artículo 8. Formación de unidad en casos de cambio de p"
+    ],
+    [
+      "BOE-A-2009-11932",
+      "title2",
+      "art-25",
+      "Artículo 25. Autorización."
+    ],
+    [
+      "BOE-A-2008-20751",
+      "title2",
+      "art-70",
+      "Artículo 70. Financiación."
     ]
   ],
   "documentar": [
@@ -27775,6 +27853,18 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "art-3",
       "Artículo 3. Fines del Museo Nacional del Romanticismo."
+    ],
+    [
+      "BOE-A-2009-9043",
+      "title2",
+      "art-13",
+      "Artículo 13. Estructura y contenido del manual del aero"
+    ],
+    [
+      "BOE-A-2009-2552",
+      "title2",
+      "art-3",
+      "Artículo 3. Funciones."
     ]
   ],
   "domiciliado": [
@@ -28817,6 +28907,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title4",
       "art-36",
       "Artículo 36. Segregación."
+    ],
+    [
+      "BOE-A-2009-3673",
+      "title3",
+      "art-12",
+      "Artículo 12. Creación del Registro."
     ]
   ],
   "dolencia": [
@@ -30843,6 +30939,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title2",
       "art-15",
       "Artículo 15. Prescripción de las faltas."
+    ],
+    [
+      "BOE-A-2009-2073",
+      "title2",
+      "art-7",
+      "Artículo 7. Acceso a la información contenida en el Reg"
     ]
   ],
   "dominadas": [
@@ -33445,6 +33547,36 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title4",
       "art-29",
       "Artículo 29. Programa de instrucción."
+    ],
+    [
+      "BOE-A-2009-17606",
+      "title6",
+      "art-22",
+      "Artículo 22. Comunicación de comercialización y puesta "
+    ],
+    [
+      "BOE-A-2009-17606",
+      "title6",
+      "art-27",
+      "Artículo 27. Distribución y venta."
+    ],
+    [
+      "BOE-A-2009-17607",
+      "title6",
+      "art-19",
+      "Artículo 19. Comunicación de comercialización y puesta "
+    ],
+    [
+      "BOE-A-2009-17607",
+      "title6",
+      "art-23",
+      "Artículo 23. Distribución y venta."
+    ],
+    [
+      "BOE-A-2009-2029",
+      "title3",
+      "art-19",
+      "Artículo 19. Control de Calidad."
     ]
   ],
   "documentada": [
@@ -34541,6 +34673,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-16-1987-de-30-de-jul",
       "Artículo primero. Modificación de la Ley 16/1987, de 30"
+    ],
+    [
+      "BOE-A-2009-5129",
+      "title1",
+      "art-7",
+      "Artículo 7. Verificación de la información por el veter"
     ]
   ],
   "donativos": [
@@ -36487,6 +36625,24 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title3",
       "art-5",
       "Artículo 5. Funciones."
+    ],
+    [
+      "BOE-A-2009-14788",
+      "title3",
+      "art-37",
+      "Artículo 37. Competencia y formalización."
+    ],
+    [
+      "BOE-A-2009-14788",
+      "title3",
+      "art-38",
+      "Artículo 38. Adquisición intervivos."
+    ],
+    [
+      "BOE-A-2009-14788",
+      "title3",
+      "art-41",
+      "Artículo 41. Adquisición a título gratuito de bienes mu"
     ]
   ],
   "domestica": [
@@ -36771,6 +36927,72 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title4",
       "art-25",
       "Artículo 25. Planes de acción a corto plazo."
+    ],
+    [
+      "BOE-A-2009-12206",
+      "title1",
+      "art-5",
+      "Artículo 5. Movimiento."
+    ],
+    [
+      "BOE-A-2009-2073",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2009-2073",
+      "title1",
+      "art-2",
+      "Artículo 2. Naturaleza del sistema de registros de apoy"
+    ],
+    [
+      "BOE-A-2009-2073",
+      "title2",
+      "art-7",
+      "Artículo 7. Acceso a la información contenida en el Reg"
+    ],
+    [
+      "BOE-A-2009-2073",
+      "title3",
+      "art-8",
+      "Artículo 8. Información de carácter general contenida e"
+    ],
+    [
+      "BOE-A-2009-2073",
+      "title3",
+      "art-10",
+      "Artículo 10. Información contenida en la inscripción de"
+    ],
+    [
+      "BOE-A-2009-2073",
+      "title3",
+      "art-13",
+      "Artículo 13. Inclusión de datos en el sistema."
+    ],
+    [
+      "BOE-A-2009-2073",
+      "title5",
+      "art-16",
+      "Artículo 16. Certificación de los datos inscritos en el"
+    ],
+    [
+      "BOE-A-2009-2073",
+      "title5",
+      "art-17",
+      "Artículo 17. Certificación a petición del titular inter"
+    ],
+    [
+      "BOE-A-2009-2073",
+      "title6",
+      "art-27",
+      "Artículo 27. Información estadística."
+    ],
+    [
+      "BOE-A-2009-2073",
+      "title6",
+      "art-28",
+      "Artículo 28. Cancelación de inscripciones de sentencias"
     ]
   ],
   "domicilios": [
@@ -37283,6 +37505,18 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "articulo-unico-modificacion-del-texto-articulado-de-la-ley-s",
       "Artículo único. Modificación del texto articulado de la"
+    ],
+    [
+      "BOE-A-2009-18733",
+      "title1",
+      "articulo-segundo-modificacion-de-la-ley-1-2000-de-7-de-enero",
+      "Artículo segundo. Modificación de la Ley 1/2000, de 7 d"
+    ],
+    [
+      "BOE-A-2009-2073",
+      "title3",
+      "art-8",
+      "Artículo 8. Información de carácter general contenida e"
     ]
   ],
   "doctrinal": [
@@ -39299,6 +39533,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "art-1",
       "Artículo 1. Modificación de la Ley 54/1997, de 27 de no"
+    ],
+    [
+      "BOE-A-2009-441",
+      "title1",
+      "art-4",
+      "Artículo 4. Instrucción del procedimiento y resolución."
     ]
   ],
   "dominada": [
@@ -41285,6 +41525,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title8",
       "art-133",
       "Artículo 133. Cotización a derechos pasivos y a las Mut"
+    ],
+    [
+      "BOE-A-2009-14788",
+      "title4",
+      "art-50",
+      "Artículo 50. Informe técnico y otros documentos."
     ]
   ],
   "domiciliacion": [
@@ -41553,6 +41799,30 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title4",
       "art-23",
       "Artículo 23. Modificación de la Ley 37/1992, de 28 de d"
+    ],
+    [
+      "BOE-A-2009-15442",
+      "title1",
+      "art-4",
+      "Artículo 4. Procedimiento administrativo de revisión de"
+    ],
+    [
+      "BOE-A-2009-15442",
+      "title1",
+      "art-6",
+      "Artículo 6. Procedimiento administrativo de determinaci"
+    ],
+    [
+      "BOE-A-2009-4724",
+      "title2",
+      "art-21",
+      "Artículo 21. Solicitud de la prestación económica por m"
+    ],
+    [
+      "BOE-A-2009-4724",
+      "title3",
+      "art-30",
+      "Artículo 30. Solicitud de la prestación económica por p"
     ]
   ],
   "dominicales": [
@@ -43379,6 +43649,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "art-2",
       "Artículo 2. Exclusiones."
+    ],
+    [
+      "BOE-A-2009-7581",
+      "title1",
+      "art-2",
+      "Artículo 2. Bonificación en las facturas domésticas."
     ]
   ],
   "donantes": [
@@ -43675,6 +43951,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "art-3",
       "Artículo 3. Funciones."
+    ],
+    [
+      "BOE-A-2009-15439",
+      "title4",
+      "art-14",
+      "Artículo 14. Presentación de propuestas."
     ]
   ],
   "dote": [
@@ -44371,6 +44653,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-43-2003-de-21-de-novie",
       "Artículo único. Modificación de la Ley 43/2003, de 21 d"
+    ],
+    [
+      "BOE-A-2009-3145",
+      "title3",
+      "art-7",
+      "Artículo 7. Atribución de las funciones de inspección a"
     ]
   ],
   "dotacional": [
@@ -44439,6 +44727,18 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title5",
       "art-21",
       "Artículo 21. Edificabilidad media del ámbito espacial h"
+    ],
+    [
+      "BOE-A-2009-14788",
+      "title7",
+      "art-93",
+      "Artículo 93. Subasta."
+    ],
+    [
+      "BOE-A-2008-20751",
+      "title1",
+      "art-6",
+      "Artículo 6. Duración del régimen de protección de las v"
     ]
   ],
   "dorado": [
@@ -47057,6 +47357,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title2",
       "art-7",
       "Artículo 7. Exenciones y flexibilización relativas al c"
+    ],
+    [
+      "BOE-A-2009-13988",
+      "title5",
+      "art-9",
+      "Artículo 9. Obligaciones adicionales de servicio públic"
     ]
   ],
   "domesticidad": [
@@ -47861,6 +48167,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "art-16",
       "Artículo 16. Equipos."
+    ],
+    [
+      "BOE-A-2009-11932",
+      "title2",
+      "art-19",
+      "Artículo 19. Programa de Protección Radiológica."
     ]
   ],
   "dosimetria": [
@@ -48037,6 +48349,30 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "art-13",
       "Artículo 13. Formación en protección radiológica."
+    ],
+    [
+      "BOE-A-2009-11932",
+      "title2",
+      "art-11",
+      "Artículo 11. Obligaciones que entraña la autorización."
+    ],
+    [
+      "BOE-A-2009-11932",
+      "title2",
+      "art-18",
+      "Artículo 18. Obligaciones del titular de la instalación"
+    ],
+    [
+      "BOE-A-2009-11932",
+      "title2",
+      "art-19",
+      "Artículo 19. Programa de Protección Radiológica."
+    ],
+    [
+      "BOE-A-2009-11932",
+      "title2",
+      "art-28",
+      "Artículo 28. Obligaciones de los Servicios y Unidades T"
     ]
   ],
   "dosimetros": [
@@ -48057,6 +48393,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title5",
       "art-36",
       "Artículo 36. Sistemática aplicable a la dosimetría de á"
+    ],
+    [
+      "BOE-A-2009-11932",
+      "title2",
+      "art-19",
+      "Artículo 19. Programa de Protección Radiológica."
     ]
   ],
   "dosimetrico": [
@@ -48253,6 +48595,18 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title5",
       "art-56",
       "Artículo 56. Obligaciones del titular de la instalación"
+    ],
+    [
+      "BOE-A-2009-11932",
+      "title2",
+      "art-11",
+      "Artículo 11. Obligaciones que entraña la autorización."
+    ],
+    [
+      "BOE-A-2009-11932",
+      "title2",
+      "art-19",
+      "Artículo 19. Programa de Protección Radiológica."
     ]
   ],
   "dosimetricas": [
@@ -48529,6 +48883,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2009-14788",
+      "title3",
+      "art-38",
+      "Artículo 38. Adquisición intervivos."
     ]
   ],
   "donador": [
@@ -48981,6 +49341,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title8",
       "art-60",
       "Artículo 60. Infracciones leves."
+    ],
+    [
+      "BOE-A-2009-11932",
+      "title2",
+      "art-11",
+      "Artículo 11. Obligaciones que entraña la autorización."
     ]
   ],
   "domados": [
@@ -49431,6 +49797,22 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "art-3",
       "Artículo 3. Finalidad de las enseñanzas artísticas de g"
+    ]
+  ],
+  "domine": [
+    [
+      "BOE-A-2009-18476",
+      "title2",
+      "art-8",
+      "Artículo 8. Prospectiva del título en el sector o secto"
+    ]
+  ],
+  "dosificada": [
+    [
+      "BOE-A-2009-16109",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ]
 };

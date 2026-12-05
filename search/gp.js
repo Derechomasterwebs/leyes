@@ -27,6 +27,12 @@ window.BOE_SEARCH_SHARDS["gp"] = {
       "title1",
       "art-3",
       "Artículo 3. Características de los vehículos."
+    ],
+    [
+      "BOE-A-2009-9481",
+      "title3",
+      "art-55",
+      "Artículo 55. Otros requisitos para la realización de la"
     ]
   ],
   "gpotn": [

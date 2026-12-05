@@ -757,6 +757,48 @@ window.BOE_SEARCH_SHARDS["ww"] = {
       "title4",
       "art-10",
       "Artículo 10. Acreditación de los centros de reconocimie"
+    ],
+    [
+      "BOE-A-2009-17001",
+      "title1",
+      "art-3",
+      "Artículo 3. Criterios de reparto."
+    ],
+    [
+      "BOE-A-2009-17001",
+      "title2",
+      "art-12",
+      "Artículo 12. Solicitud de financiación."
+    ],
+    [
+      "BOE-A-2009-17001",
+      "title2",
+      "art-15",
+      "Artículo 15. Adjudicaciones de las obras, suministros y"
+    ],
+    [
+      "BOE-A-2009-17001",
+      "title2",
+      "art-16",
+      "Artículo 16. Justificación y última remesa de fondos."
+    ],
+    [
+      "BOE-A-2009-17001",
+      "title3",
+      "art-19",
+      "Artículo 19. Solicitud de financiación."
+    ],
+    [
+      "BOE-A-2009-17001",
+      "title3",
+      "art-20",
+      "Artículo 20. Procedimiento para la autorización de la f"
+    ],
+    [
+      "BOE-A-2009-17001",
+      "title3",
+      "art-21",
+      "Artículo 21. Justificación y última remesa de fondos."
     ]
   ],
   "wwwx": [

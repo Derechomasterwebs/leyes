@@ -7539,6 +7539,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "articulo-unico-modificacion-del-reglamento-de-los-impuestos-",
       "Artículo único. Modificación del Reglamento de los Impu"
+    ],
+    [
+      "BOE-A-2009-3145",
+      "title3",
+      "art-11",
+      "Artículo 11. Ordenación de las actuaciones de inspecció"
     ]
   ],
   "ampliara": [
@@ -8147,6 +8153,18 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title8",
       "art-259",
       "Artículo 259. Objeto de la memoria."
+    ],
+    [
+      "BOE-A-2009-4724",
+      "title2",
+      "art-8",
+      "Artículo 8. Nacimiento, duración y extinción del derech"
+    ],
+    [
+      "BOE-A-2009-4724",
+      "title3",
+      "art-26",
+      "Artículo 26. Nacimiento, duración y extinción del derec"
     ]
   ],
   "ambientales": [
@@ -11985,6 +12003,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title2",
       "art-18",
       "Artículo 18. Coordinación del espacio aéreo."
+    ],
+    [
+      "BOE-A-2009-2552",
+      "title2",
+      "art-3",
+      "Artículo 3. Funciones."
     ]
   ],
   "ampliando": [
@@ -12735,6 +12759,18 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "art-3",
       "Artículo 3. Régimen aplicable a las ayudas a personas f"
+    ],
+    [
+      "BOE-A-2009-15958",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación del Real Decreto Legislativo 1"
+    ],
+    [
+      "BOE-A-2009-4724",
+      "title3",
+      "art-26",
+      "Artículo 26. Nacimiento, duración y extinción del derec"
     ]
   ],
   "ampare": [
@@ -14007,6 +14043,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title3",
       "art-13",
       "Artículo 13. Obligaciones de seguridad de la informació"
+    ],
+    [
+      "BOE-A-2008-20751",
+      "title2",
+      "art-52",
+      "Artículo 52. Financiación de las actuaciones protegidas"
     ]
   ],
   "ambulancias": [
@@ -14833,6 +14875,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title10",
       "art-172",
       "Artículo 172. Guía de circulación."
+    ],
+    [
+      "BOE-A-2009-3145",
+      "title5",
+      "art-31",
+      "Artículo 31. Inicio del procedimiento de inspección de "
     ]
   ],
   "ampliarse": [
@@ -15579,6 +15627,42 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title5",
       "art-17",
       "Artículo 17. Convocatoria de órganos colegiados."
+    ],
+    [
+      "BOE-A-2009-17606",
+      "title5",
+      "art-21",
+      "Artículo 21. Procedimiento del organismo notificado."
+    ],
+    [
+      "BOE-A-2009-17607",
+      "title5",
+      "art-18",
+      "Artículo 18. Procedimiento del organismo notificado."
+    ],
+    [
+      "BOE-A-2009-17001",
+      "title2",
+      "art-15",
+      "Artículo 15. Adjudicaciones de las obras, suministros y"
+    ],
+    [
+      "BOE-A-2009-5129",
+      "title1",
+      "art-7",
+      "Artículo 7. Verificación de la información por el veter"
+    ],
+    [
+      "BOE-A-2009-4724",
+      "title2",
+      "art-8",
+      "Artículo 8. Nacimiento, duración y extinción del derech"
+    ],
+    [
+      "BOE-A-2008-20751",
+      "title2",
+      "art-42",
+      "Artículo 42. Préstamos convenidos a los adquirentes."
     ]
   ],
   "amortizacion": [
@@ -17253,6 +17337,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "art-1",
       "Artículo 1. Bonificación en la cotización empresarial a"
+    ],
+    [
+      "BOE-A-2008-20802",
+      "title1",
+      "articulo-septimo-modificacion-del-texto-refundido-de-la-ley-",
+      "Artículo séptimo. Modificación del Texto Refundido de l"
     ]
   ],
   "amortizar": [
@@ -18395,6 +18485,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title4",
       "art-10",
       "Artículo 10. Flujos de pago generados por los derechos "
+    ],
+    [
+      "BOE-A-2008-20802",
+      "title1",
+      "articulo-primero-modificacion-del-texto-refundido-de-la-ley-",
+      "Artículo primero. Modificación del Texto Refundido de l"
     ]
   ],
   "ampliada": [
@@ -19707,6 +19803,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title4",
       "art-16-bis",
       "Artículo 16 bis. Acceso a cuentas abiertas en entidades"
+    ],
+    [
+      "BOE-A-2009-2029",
+      "title3",
+      "art-27",
+      "Artículo 27. La zona de obtención de datos «ante mortem"
     ]
   ],
   "amparandose": [
@@ -19781,6 +19883,18 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "articulo-unico-modificacion-del-reglamento-de-los-impuestos-",
       "Artículo único. Modificación del Reglamento de los Impu"
+    ],
+    [
+      "BOE-A-2009-17606",
+      "title3",
+      "art-12",
+      "Artículo 12. Marcado de conformidad CE."
+    ],
+    [
+      "BOE-A-2009-17607",
+      "title3",
+      "art-11",
+      "Artículo 11. Marcado de conformidad CE."
     ]
   ],
   "amplia": [
@@ -20539,6 +20653,30 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title3",
       "art-40-ter",
       "Artículo 40 ter. Aportaciones."
+    ],
+    [
+      "BOE-A-2009-16772",
+      "title1",
+      "art-4",
+      "Artículo 4. Procedimiento de evaluación del estado quím"
+    ],
+    [
+      "BOE-A-2009-15439",
+      "title2",
+      "art-7",
+      "Artículo 7. El Consejo Asesor."
+    ],
+    [
+      "BOE-A-2009-15439",
+      "title3",
+      "art-11",
+      "Artículo 11. Criterios geográficos de actuación."
+    ],
+    [
+      "BOE-A-2009-4724",
+      "title2",
+      "art-17",
+      "Artículo 17. Nacimiento, duración y extinción."
     ]
   ],
   "amplie": [
@@ -20721,6 +20859,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title3",
       "art-7",
       "Artículo 7. Personas y empresas usuarias de los servici"
+    ],
+    [
+      "BOE-A-2009-9481",
+      "title2",
+      "art-29",
+      "Artículo 29. Ampliación de la autorización especial."
     ]
   ],
   "amortizada": [
@@ -21019,6 +21163,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title2",
       "art-6",
       "Artículo 6. Ampliación de la libertad de amortización c"
+    ],
+    [
+      "BOE-A-2008-20802",
+      "title1",
+      "articulo-primero-modificacion-del-texto-refundido-de-la-ley-",
+      "Artículo primero. Modificación del Texto Refundido de l"
     ]
   ],
   "amueblados": [
@@ -21739,6 +21889,18 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title10",
       "art-170",
       "Artículo 170. Documentación exigida."
+    ],
+    [
+      "BOE-A-2009-3145",
+      "title3",
+      "art-12",
+      "Artículo 12. Acreditación del personal actuario frente "
+    ],
+    [
+      "BOE-A-2009-3145",
+      "title5",
+      "art-29",
+      "Artículo 29. Inicio de la función inspectora."
     ]
   ],
   "amparara": [
@@ -21873,6 +22035,18 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "articulo-unico-modificacion-del-reglamento-de-los-impuestos-",
       "Artículo único. Modificación del Reglamento de los Impu"
+    ],
+    [
+      "BOE-A-2009-17606",
+      "title2",
+      "art-9",
+      "Artículo 9. Licencia previa de funcionamiento de instal"
+    ],
+    [
+      "BOE-A-2009-17607",
+      "title2",
+      "art-9",
+      "Artículo 9. Licencia previa de funcionamiento de instal"
     ]
   ],
   "amortizado": [
@@ -22857,6 +23031,24 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "art-1",
       "Artículo 1. Contratos temporales."
+    ],
+    [
+      "BOE-A-2008-20751",
+      "title1",
+      "art-8",
+      "Artículo 8. Superficies mínima y máxima de las vivienda"
+    ],
+    [
+      "BOE-A-2008-20751",
+      "title2",
+      "art-48",
+      "Artículo 48. Financiación de las actuaciones protegidas"
+    ],
+    [
+      "BOE-A-2008-20751",
+      "title2",
+      "art-60",
+      "Artículo 60. Financiación de la rehabilitación de edifi"
     ]
   ],
   "amenazados": [
@@ -23185,6 +23377,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title3",
       "art-30",
       "Artículo 30. Efectos del deslinde."
+    ],
+    [
+      "BOE-A-2009-14788",
+      "title4",
+      "art-67",
+      "Artículo 67. Resolución."
     ]
   ],
   "amarres": [
@@ -23477,6 +23675,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title6",
       "art-127",
       "Artículo 127. Venta y puesta a disposición del público "
+    ],
+    [
+      "BOE-A-2009-17606",
+      "title6",
+      "art-27",
+      "Artículo 27. Distribución y venta."
     ]
   ],
   "amenazada": [
@@ -25935,6 +26139,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-58-2003-de-17-de-dicie",
       "Artículo único. Modificación de la Ley 58/2003, de 17 d"
+    ],
+    [
+      "BOE-A-2008-20802",
+      "title1",
+      "articulo-segundo-modificacion-del-texto-refundido-de-la-ley-",
+      "Artículo segundo. Modificación del Texto Refundido de l"
     ]
   ],
   "amistoso": [
@@ -26561,6 +26771,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title3",
       "art-47",
       "Artículo 47. Tormentas."
+    ],
+    [
+      "BOE-A-2009-9481",
+      "title3",
+      "art-49",
+      "Artículo 49. Prueba de control de aptitudes y comportam"
     ]
   ],
   "amigo": [
@@ -26667,6 +26883,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "art-8",
       "Artículo 8. Criterios específicos aplicables por microe"
+    ],
+    [
+      "BOE-A-2008-20802",
+      "title1",
+      "articulo-primero-modificacion-del-texto-refundido-de-la-ley-",
+      "Artículo primero. Modificación del Texto Refundido de l"
     ]
   ],
   "aminoradas": [
@@ -26731,6 +26953,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title5",
       "art-31",
       "Artículo 31. Fondos económicos."
+    ],
+    [
+      "BOE-A-2009-2029",
+      "title3",
+      "art-27",
+      "Artículo 27. La zona de obtención de datos «ante mortem"
     ]
   ],
   "amiotrofica": [
@@ -27765,6 +27993,18 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2009-12206",
+      "title1",
+      "art-9",
+      "Artículo 9. Especies amenazadas."
+    ],
+    [
+      "BOE-A-2009-10221",
+      "title1",
+      "art-2",
+      "Artículo 2. Funciones."
     ]
   ],
   "america": [
@@ -27923,6 +28163,30 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-58-2003-de-17-de-dicie",
       "Artículo único. Modificación de la Ley 58/2003, de 17 d"
+    ],
+    [
+      "BOE-A-2009-15439",
+      "title1",
+      "art-2",
+      "Artículo 2. Naturaleza y finalidad del Fondo de Coopera"
+    ],
+    [
+      "BOE-A-2009-15439",
+      "title2",
+      "art-5",
+      "Artículo 5. La Oficina del Fondo de Cooperación para Ag"
+    ],
+    [
+      "BOE-A-2009-15439",
+      "title2",
+      "art-6",
+      "Artículo 6. El Comité Ejecutivo del Fondo de Cooperació"
+    ],
+    [
+      "BOE-A-2009-15439",
+      "title3",
+      "art-11",
+      "Artículo 11. Criterios geográficos de actuación."
     ]
   ],
   "amperios": [
@@ -29851,6 +30115,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title3",
       "art-23",
       "Artículo 23. Oferta de empleo público u otro instrument"
+    ],
+    [
+      "BOE-A-2009-6856",
+      "title1",
+      "art-5",
+      "Artículo 5. Plazo de amortización de la operación de en"
     ]
   ],
   "amortizando": [
@@ -30723,6 +30993,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title20",
       "art-454",
       "Artículo 454."
+    ],
+    [
+      "BOE-A-2009-9481",
+      "title3",
+      "art-55",
+      "Artículo 55. Otros requisitos para la realización de la"
     ]
   ],
   "amarilla": [
@@ -31423,6 +31699,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "art-11",
       "Artículo 11. Arbitrio sobre Importaciones y Entregas de"
+    ],
+    [
+      "BOE-A-2009-16109",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "ampurdan": [

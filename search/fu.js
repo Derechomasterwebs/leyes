@@ -2621,6 +2621,24 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title2",
       "art-8",
       "Artículo 8. Prospectiva del título en el sector o secto"
+    ],
+    [
+      "BOE-A-2009-17606",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito de aplicación y exclusiones."
+    ],
+    [
+      "BOE-A-2009-17607",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito de aplicación y exclusiones."
+    ],
+    [
+      "BOE-A-2009-13988",
+      "title5",
+      "art-9",
+      "Artículo 9. Obligaciones adicionales de servicio públic"
     ]
   ],
   "fuera": [
@@ -22993,6 +23011,18 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title3",
       "art-9",
       "Artículo 9. Objetivos generales."
+    ],
+    [
+      "BOE-A-2009-15439",
+      "title4",
+      "art-14",
+      "Artículo 14. Presentación de propuestas."
+    ],
+    [
+      "BOE-A-2009-14788",
+      "title4",
+      "art-52",
+      "Artículo 52. Resolución y certificación administrativa."
     ]
   ],
   "fundamento": [
@@ -25175,6 +25205,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
       "Artículo único. Modificación de la Ley 22/2003, de 9 de"
+    ],
+    [
+      "BOE-A-2009-15056",
+      "title1",
+      "art-5",
+      "Artículo 5. Comercialización."
     ]
   ],
   "funcionalmente": [
@@ -31119,6 +31155,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title3",
       "art-39",
       "Artículo 39. Composición del patronato."
+    ],
+    [
+      "BOE-A-2009-3673",
+      "title3",
+      "art-16",
+      "Artículo 16. Inscripción en el Registro."
     ]
   ],
   "funcionalidades": [
@@ -32005,6 +32047,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title3",
       "art-11",
       "Artículo 11. Servicios interoperables de información ge"
+    ],
+    [
+      "BOE-A-2009-17607",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "fumando": [
@@ -32497,6 +32545,18 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title10",
       "art-167",
       "Artículo 167. Normas generales."
+    ],
+    [
+      "BOE-A-2008-20802",
+      "title1",
+      "articulo-quinto-modificacion-de-la-ley-37-1992-de-28-de-dici",
+      "Artículo quinto. Modificación de la Ley 37/1992, de 28 "
+    ],
+    [
+      "BOE-A-2008-20802",
+      "title1",
+      "articulo-sexto-modificacion-de-la-ley-20-1991-de-7-de-junio-",
+      "Artículo sexto. Modificación de la Ley 20/1991, de 7 de"
     ]
   ],
   "funiculares": [
@@ -34489,6 +34549,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title1",
       "art-6",
       "Artículo 6. Banda de frecuencias de 800 MHz."
+    ],
+    [
+      "BOE-A-2009-9043",
+      "title1",
+      "art-3",
+      "Artículo 3. Flexibilidad de uso en los aeródromos de us"
     ]
   ],
   "fundacional": [
@@ -35049,6 +35115,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title3",
       "art-47",
       "Artículo 47. Convocatoria de la junta constituyente."
+    ],
+    [
+      "BOE-A-2009-3673",
+      "title3",
+      "art-16",
+      "Artículo 16. Inscripción en el Registro."
     ]
   ],
   "fundar": [
@@ -36151,6 +36223,24 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title1",
       "art-16",
       "Artículo 16. El Consejo del Circo."
+    ],
+    [
+      "BOE-A-2009-4724",
+      "title4",
+      "art-31",
+      "Artículo 31. Situación protegida."
+    ],
+    [
+      "BOE-A-2009-4724",
+      "title5",
+      "art-49",
+      "Artículo 49. Situación protegida."
+    ],
+    [
+      "BOE-A-2009-1111",
+      "title1",
+      "art-6",
+      "Artículo 6. Procedimiento."
     ]
   ],
   "funerario": [
@@ -36701,6 +36791,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title1",
       "art-3",
       "Artículo 3. Finalidad de las enseñanzas artísticas de g"
+    ],
+    [
+      "BOE-A-2009-3145",
+      "title4",
+      "art-24",
+      "Artículo 24. Informes."
     ]
   ],
   "funde": [
@@ -37587,6 +37683,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title3",
       "art-29",
       "Artículo 29. Procedimientos incoados a funcionarios de "
+    ],
+    [
+      "BOE-A-2009-9481",
+      "title2",
+      "art-36",
+      "Artículo 36. Procedimiento para la declaración de pérdi"
     ]
   ],
   "fundamente": [
@@ -39233,6 +39335,18 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title4",
       "art-92",
       "Artículo 92. Paralización de la actividad."
+    ],
+    [
+      "BOE-A-2009-15056",
+      "title1",
+      "art-5",
+      "Artículo 5. Comercialización."
+    ],
+    [
+      "BOE-A-2009-14788",
+      "title3",
+      "art-8",
+      "Artículo 8. Tramitación."
     ]
   ],
   "funcionalidad": [
@@ -39931,6 +40045,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title5",
       "art-11",
       "Artículo 11. Estándares aplicables."
+    ],
+    [
+      "BOE-A-2009-18476",
+      "title2",
+      "art-8",
+      "Artículo 8. Prospectiva del título en el sector o secto"
     ]
   ],
   "fundamentara": [
@@ -42009,6 +42129,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title1",
       "art-7",
       "Artículo 7. Emisión de dictámenes preceptivos."
+    ],
+    [
+      "BOE-A-2009-3145",
+      "title5",
+      "art-30",
+      "Artículo 30. Denuncia de infracción aeronáutica."
     ]
   ],
   "fundamentadas": [
@@ -42291,6 +42417,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title1",
       "art-5",
       "Artículo 5. Obligaciones generales y responsabilidad."
+    ],
+    [
+      "BOE-A-2009-14788",
+      "title4",
+      "art-57",
+      "Artículo 57. Instrucción del procedimiento."
     ]
   ],
   "funcionarias": [
@@ -42785,6 +42917,18 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title3",
       "art-18",
       "Artículo 18. Derecho de concurrencia."
+    ],
+    [
+      "BOE-A-2009-4724",
+      "title1",
+      "art-1",
+      "Artículo 1. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2009-1111",
+      "title1",
+      "art-6",
+      "Artículo 6. Procedimiento."
     ]
   ],
   "funcionarial": [
@@ -43533,6 +43677,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-1-2000-de-7-de-enero-d",
       "Artículo único. Modificación de la Ley 1/2000, de 7 de "
+    ],
+    [
+      "BOE-A-2009-10751",
+      "title1",
+      "articulo-tercero-modificacion-del-texto-refundido-de-la-ley-",
+      "Artículo tercero. Modificación del Texto Refundido de l"
     ]
   ],
   "funcionado": [
@@ -45133,6 +45283,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title2",
       "art-4",
       "Artículo 4. Los Colegios Profesionales. Ámbito territor"
+    ],
+    [
+      "BOE-A-2009-10751",
+      "title1",
+      "articulo-tercero-modificacion-del-texto-refundido-de-la-ley-",
+      "Artículo tercero. Modificación del Texto Refundido de l"
     ]
   ],
   "funcionariado": [
@@ -45259,6 +45415,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title2",
       "art-3",
       "Artículo 3. Información precontractual al potencial fra"
+    ],
+    [
+      "BOE-A-2008-20751",
+      "title1",
+      "art-3",
+      "Artículo 3. Condiciones generales de los demandantes de"
     ]
   ],
   "funebres": [
@@ -50825,6 +50987,22 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title6",
       "art-39",
       "Artículo 39. Normas de ejecución."
+    ]
+  ],
+  "fulget": [
+    [
+      "BOE-A-2009-2552",
+      "title2",
+      "art-2",
+      "Artículo 2. Emblema."
+    ]
+  ],
+  "fugit": [
+    [
+      "BOE-A-2009-2552",
+      "title2",
+      "art-2",
+      "Artículo 2. Emblema."
     ]
   ]
 };

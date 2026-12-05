@@ -6325,6 +6325,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title4",
       "art-17",
       "Artículo 17. Empresas de trabajo temporal."
+    ],
+    [
+      "BOE-A-2009-3673",
+      "title1",
+      "art-4",
+      "Artículo 4. Forma y contenido del contrato."
     ]
   ],
   "fenomenos": [
@@ -6813,6 +6819,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title5",
       "art-14",
       "Artículo 14. Coordinación con los planes hidrológicos d"
+    ],
+    [
+      "BOE-A-2009-12937",
+      "title1",
+      "art-4",
+      "Artículo 4. Condiciones mínimas de las explotaciones po"
     ]
   ],
   "fechadas": [
@@ -11971,6 +11983,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title6",
       "art-93",
       "Artículo 93. Tasas en materia de Telecomunicaciones."
+    ],
+    [
+      "BOE-A-2009-12937",
+      "title1",
+      "art-4",
+      "Artículo 4. Condiciones mínimas de las explotaciones po"
     ]
   ],
   "fedatarios": [
@@ -14717,6 +14735,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title4",
       "art-84",
       "Artículo 84. Reintegración de la sociedad."
+    ],
+    [
+      "BOE-A-2009-2552",
+      "title4",
+      "art-26",
+      "Artículo 26. Secretaría."
     ]
   ],
   "federal": [
@@ -16245,6 +16269,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title2",
       "art-6",
       "Artículo 6. Relación de cualificaciones y unidades de c"
+    ],
+    [
+      "BOE-A-2008-20802",
+      "title1",
+      "articulo-octavo-modificacion-de-la-ley-38-1992-de-28-de-dici",
+      "Artículo octavo. Modificación de la Ley 38/1992, de 28 "
     ]
   ],
   "feto": [
@@ -16451,6 +16481,42 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-6-1985-de-1-d",
       "Artículo único. Modificación de la Ley Orgánica 6/1985,"
+    ],
+    [
+      "BOE-A-2009-4724",
+      "title2",
+      "art-8",
+      "Artículo 8. Nacimiento, duración y extinción del derech"
+    ],
+    [
+      "BOE-A-2009-4724",
+      "title2",
+      "art-17",
+      "Artículo 17. Nacimiento, duración y extinción."
+    ],
+    [
+      "BOE-A-2009-4724",
+      "title4",
+      "art-31",
+      "Artículo 31. Situación protegida."
+    ],
+    [
+      "BOE-A-2009-4724",
+      "title4",
+      "art-35",
+      "Artículo 35. Nacimiento, duración y extinción del derec"
+    ],
+    [
+      "BOE-A-2009-4724",
+      "title4",
+      "art-40",
+      "Artículo 40. Situación protegida."
+    ],
+    [
+      "BOE-A-2009-4724",
+      "title4",
+      "art-43",
+      "Artículo 43. Nacimiento, duración y extinción del derec"
     ]
   ],
   "felicitaciones": [
@@ -20453,6 +20519,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title6",
       "art-67",
       "Artículo 67. Compatibilidad del Programa Nacional para "
+    ],
+    [
+      "BOE-A-2009-12937",
+      "title1",
+      "art-9",
+      "Artículo 9. Autorización de nuevas explotaciones, ampli"
     ]
   ],
   "feaga": [
@@ -21281,6 +21353,24 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title1",
       "art-10",
       "Artículo 10. El Comité Técnico Permanente."
+    ],
+    [
+      "BOE-A-2009-18476",
+      "title2",
+      "art-4",
+      "Artículo 4. Competencia general."
+    ],
+    [
+      "BOE-A-2009-18476",
+      "title2",
+      "art-5",
+      "Artículo 5. Competencias profesionales, personales y so"
+    ],
+    [
+      "BOE-A-2009-18476",
+      "title3",
+      "art-9",
+      "Artículo 9. Objetivos generales."
     ]
   ],
   "fechara": [
@@ -23325,6 +23415,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title1",
       "art-1",
       "Artículo 1. Creación del guión y el estandarte de Su Ma"
+    ],
+    [
+      "BOE-A-2009-2552",
+      "title2",
+      "art-1",
+      "Artículo 1. Naturaleza."
     ]
   ],
   "feuc": [

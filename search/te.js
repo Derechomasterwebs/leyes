@@ -18881,6 +18881,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2009-2029",
+      "title4",
+      "art-36",
+      "Artículo 36. Tratamiento de los resultados de los análi"
     ]
   ],
   "termino": [
@@ -26899,6 +26905,24 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "art-3",
       "Artículo 3. Ampliación del concepto de rehabilitación e"
+    ],
+    [
+      "BOE-A-2009-18733",
+      "title1",
+      "articulo-segundo-modificacion-de-la-ley-1-2000-de-7-de-enero",
+      "Artículo segundo. Modificación de la Ley 1/2000, de 7 d"
+    ],
+    [
+      "BOE-A-2009-14788",
+      "title7",
+      "art-108",
+      "Artículo 108. Subasta con proposición económica en sobr"
+    ],
+    [
+      "BOE-A-2009-2552",
+      "title5",
+      "art-44",
+      "Artículo 44. Casos en que las Juntas extraordinarias se"
     ]
   ],
   "terminacion": [
@@ -31309,6 +31333,24 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title3",
       "art-10",
       "Artículo 10. Módulos profesionales."
+    ],
+    [
+      "BOE-A-2009-16772",
+      "title1",
+      "art-4",
+      "Artículo 4. Procedimiento de evaluación del estado quím"
+    ],
+    [
+      "BOE-A-2009-16772",
+      "title1",
+      "art-5",
+      "Artículo 5. Determinación e inversión de tendencias sig"
+    ],
+    [
+      "BOE-A-2009-16772",
+      "title1",
+      "art-6",
+      "Artículo 6. Medidas para prevenir o limitar las entrada"
     ]
   ],
   "ter": [
@@ -34629,6 +34671,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title2",
       "art-13",
       "Artículo 13. Participación ciudadana."
+    ],
+    [
+      "BOE-A-2009-17606",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "tendones": [
@@ -39809,6 +39857,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title2",
       "art-3",
       "Artículo 3. Modificación de la Ley 32/2003, de 3 de nov"
+    ],
+    [
+      "BOE-A-2009-9043",
+      "title2",
+      "art-13",
+      "Artículo 13. Estructura y contenido del manual del aero"
     ]
   ],
   "telematico": [
@@ -40549,6 +40603,30 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title15",
       "art-539",
       "Artículo 539. Instrumentos especiales de información."
+    ],
+    [
+      "BOE-A-2009-10220",
+      "title1",
+      "art-3",
+      "Artículo 3. Funciones."
+    ],
+    [
+      "BOE-A-2009-10220",
+      "title1",
+      "art-5",
+      "Artículo 5. Acceso gratuito y telemático."
+    ],
+    [
+      "BOE-A-2009-6856",
+      "title1",
+      "art-11",
+      "Artículo 11. Transmisión electrónica de la información."
+    ],
+    [
+      "BOE-A-2009-3673",
+      "title1",
+      "art-6",
+      "Artículo 6. Registro."
     ]
   ],
   "temporalidad": [
@@ -41081,6 +41159,42 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title3",
       "art-34",
       "Artículo 34. Relación numérica profesor-alumnado."
+    ],
+    [
+      "BOE-A-2009-9481",
+      "title2",
+      "art-7",
+      "Artículo 7. Requisitos para obtener un permiso o una li"
+    ],
+    [
+      "BOE-A-2009-9481",
+      "title3",
+      "art-65",
+      "Artículo 65. Centros en los que se realizarán las prueb"
+    ],
+    [
+      "BOE-A-2009-9481",
+      "title3",
+      "art-66",
+      "Artículo 66. Convocatorias."
+    ],
+    [
+      "BOE-A-2009-9481",
+      "title3",
+      "art-67",
+      "Artículo 67. Forma de realizar las pruebas."
+    ],
+    [
+      "BOE-A-2009-9481",
+      "title3",
+      "art-68",
+      "Artículo 68. Calificación y vigencia de las pruebas de "
+    ],
+    [
+      "BOE-A-2009-9481",
+      "title3",
+      "art-69",
+      "Artículo 69. Duración de las pruebas."
     ]
   ],
   "teorica": [
@@ -41839,6 +41953,24 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "articulo-tercero-modificacion-del-real-decreto-1955-2000-de-",
       "Artículo tercero. Modificación del Real Decreto 1955/20"
+    ],
+    [
+      "BOE-A-2009-9481",
+      "title3",
+      "art-63",
+      "Artículo 63. Pruebas de control de conocimientos sobre "
+    ],
+    [
+      "BOE-A-2009-9481",
+      "title3",
+      "art-65",
+      "Artículo 65. Centros en los que se realizarán las prueb"
+    ],
+    [
+      "BOE-A-2009-9481",
+      "title3",
+      "art-70",
+      "Artículo 70. Exenciones."
     ]
   ],
   "tematicamente": [
@@ -46963,6 +47095,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title5",
       "art-30",
       "Artículo 30. Modificación de la Ley 22/1988, de 28 de j"
+    ],
+    [
+      "BOE-A-2008-20802",
+      "title1",
+      "articulo-primero-modificacion-del-texto-refundido-de-la-ley-",
+      "Artículo primero. Modificación del Texto Refundido de l"
     ]
   ],
   "tenidas": [
@@ -48719,6 +48857,42 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title4",
       "art-11",
       "Artículo 11. Estructura orgánica básica."
+    ],
+    [
+      "BOE-A-2009-17606",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2009-17606",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito de aplicación y exclusiones."
+    ],
+    [
+      "BOE-A-2009-17606",
+      "title1",
+      "art-5",
+      "Artículo 5. Requisitos esenciales."
+    ],
+    [
+      "BOE-A-2009-17606",
+      "title5",
+      "art-20",
+      "Artículo 20. Actuación de los organismos notificados en"
+    ],
+    [
+      "BOE-A-2009-17607",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito de aplicación y exclusiones."
+    ],
+    [
+      "BOE-A-2008-20751",
+      "title2",
+      "art-45",
+      "Artículo 45. Objeto del programa."
     ]
   ],
   "terminado": [
@@ -53895,6 +54069,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title5",
       "art-39",
       "Artículo 39. Modificación de la Ley 34/1998, de 7 de oc"
+    ],
+    [
+      "BOE-A-2009-9481",
+      "title4",
+      "art-73",
+      "Artículo 73. Canje de los permisos de conducción y de l"
     ]
   ],
   "tecnologicos": [
@@ -58045,6 +58225,18 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "articulo-segundo-modificacion-de-la-ley-20-1991-de-7-de-juni",
       "Artículo segundo. Modificación de la Ley 20/1991, de 7 "
+    ],
+    [
+      "BOE-A-2009-17606",
+      "title11",
+      "art-38",
+      "Artículo 38. Publicidad y promoción de los productos."
+    ],
+    [
+      "BOE-A-2009-17607",
+      "title11",
+      "art-34",
+      "Artículo 34. Publicidad y promoción de los productos."
     ]
   ],
   "termales": [
@@ -63771,6 +63963,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title4",
       "art-15",
       "Artículo 15. Terminación de los procedimientos."
+    ],
+    [
+      "BOE-A-2009-18733",
+      "title1",
+      "articulo-segundo-modificacion-de-la-ley-1-2000-de-7-de-enero",
+      "Artículo segundo. Modificación de la Ley 1/2000, de 7 d"
     ]
   ],
   "telematicas": [
@@ -64097,6 +64295,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title6",
       "art-182-bis",
       "Artículo 182 bis. Junta exclusivamente telemática."
+    ],
+    [
+      "BOE-A-2009-3673",
+      "title2",
+      "art-9",
+      "Artículo 9. Ejercicio de la actividad del agente de seg"
     ]
   ],
   "telematicamente": [
@@ -64827,6 +65031,24 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title6",
       "art-59",
       "Artículo 59. Objeto, ámbito de aplicación y dotación."
+    ],
+    [
+      "BOE-A-2009-16772",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2009-16772",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2009-16772",
+      "title1",
+      "art-5",
+      "Artículo 5. Determinación e inversión de tendencias sig"
     ]
   ],
   "tendranla": [
@@ -65401,6 +65623,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title5",
       "art-17",
       "Artículo 17. Responsabilidades."
+    ],
+    [
+      "BOE-A-2009-1171",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "terminados": [
@@ -66075,6 +66303,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title2",
       "art-5",
       "Artículo 5. Modificación del Reglamento del Dominio Púb"
+    ],
+    [
+      "BOE-A-2009-2073",
+      "title2",
+      "art-7",
+      "Artículo 7. Acceso a la información contenida en el Reg"
     ]
   ],
   "tendrian": [
@@ -72633,6 +72867,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "art-3",
       "Artículo 3. Ampliación del concepto de rehabilitación e"
+    ],
+    [
+      "BOE-A-2008-20751",
+      "title2",
+      "art-58",
+      "Artículo 58. Actuaciones protegidas."
     ]
   ],
   "terapeuticas": [
@@ -73055,6 +73295,30 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "art-3",
       "Artículo 3. Funciones."
+    ],
+    [
+      "BOE-A-2009-17606",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2009-12002",
+      "title2",
+      "art-8",
+      "Artículo 8. Procedimiento para la autorización de acces"
+    ],
+    [
+      "BOE-A-2009-12002",
+      "title2",
+      "art-11",
+      "Artículo 11. Obligaciones del médico responsable del tr"
+    ],
+    [
+      "BOE-A-2009-12002",
+      "title3",
+      "art-13",
+      "Artículo 13. Requisitos para el acceso a medicamentos e"
     ]
   ],
   "telex": [
@@ -73311,6 +73575,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "art-4",
       "Artículo 4. Título de Graduado o Graduada en Conservaci"
+    ],
+    [
+      "BOE-A-2008-20802",
+      "title1",
+      "articulo-primero-modificacion-del-texto-refundido-de-la-ley-",
+      "Artículo primero. Modificación del Texto Refundido de l"
     ]
   ],
   "tema": [
@@ -74473,6 +74743,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "art-5",
       "Artículo 5. Notificación de los datos de emisiones."
+    ],
+    [
+      "BOE-A-2008-20751",
+      "title2",
+      "art-58",
+      "Artículo 58. Actuaciones protegidas."
     ]
   ],
   "termico": [
@@ -75111,6 +75387,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title2",
       "art-6",
       "Artículo 6. Relación de cualificaciones y unidades de c"
+    ],
+    [
+      "BOE-A-2008-20751",
+      "title2",
+      "art-58",
+      "Artículo 58. Actuaciones protegidas."
     ]
   ],
   "tesorero": [
@@ -75617,6 +75899,42 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title2",
       "art-8",
       "Artículo 8. Simplificación de los requisitos para recup"
+    ],
+    [
+      "BOE-A-2009-6856",
+      "title1",
+      "art-8",
+      "Artículo 8. Aplicación de la financiación obtenida."
+    ],
+    [
+      "BOE-A-2009-6856",
+      "title1",
+      "art-11",
+      "Artículo 11. Transmisión electrónica de la información."
+    ],
+    [
+      "BOE-A-2009-2552",
+      "title4",
+      "art-21",
+      "Artículo 21. Cargos directivos y Junta de Gobierno."
+    ],
+    [
+      "BOE-A-2009-2552",
+      "title4",
+      "art-29",
+      "Artículo 29. Vicetesorería."
+    ],
+    [
+      "BOE-A-2009-2552",
+      "title5",
+      "art-46",
+      "Artículo 46. Régimen de sustitución de los cargos direc"
+    ],
+    [
+      "BOE-A-2009-2552",
+      "title6",
+      "art-48",
+      "Artículo 48. Caudales de la Academia."
     ]
   ],
   "terdecies": [
@@ -78837,6 +79155,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title2",
       "art-14",
       "Artículo 14. Reordenación de la actividad de Loterías y"
+    ],
+    [
+      "BOE-A-2009-1111",
+      "title1",
+      "art-5",
+      "Artículo 5. Requisitos."
     ]
   ],
   "templo": [
@@ -80223,6 +80547,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title6",
       "art-47",
       "Artículo 47. Modificación de la Ley 29/2006, de 26 de j"
+    ],
+    [
+      "BOE-A-2009-14788",
+      "title4",
+      "art-50",
+      "Artículo 50. Informe técnico y otros documentos."
     ]
   ],
   "temporero": [
@@ -80689,6 +81019,18 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title4",
       "art-27",
       "Artículo 27. Documento maestro y conservación de la doc"
+    ],
+    [
+      "BOE-A-2009-9043",
+      "title2",
+      "art-13",
+      "Artículo 13. Estructura y contenido del manual del aero"
+    ],
+    [
+      "BOE-A-2008-20802",
+      "title1",
+      "articulo-primero-modificacion-del-texto-refundido-de-la-ley-",
+      "Artículo primero. Modificación del Texto Refundido de l"
     ]
   ],
   "testamentaria": [
@@ -81221,6 +81563,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "art-11",
       "Artículo 11. Líneas preferenciales de crédito."
+    ],
+    [
+      "BOE-A-2009-15442",
+      "title1",
+      "art-4",
+      "Artículo 4. Procedimiento administrativo de revisión de"
     ]
   ],
   "tenerlos": [
@@ -82341,6 +82689,30 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "art-1",
       "Artículo 1. Modificación de la Ley 26/2009, de 23 de di"
+    ],
+    [
+      "BOE-A-2009-2508",
+      "title4",
+      "art-15",
+      "Artículo 15. Ascenso a los diferentes empleos"
+    ],
+    [
+      "BOE-A-2009-2508",
+      "title4",
+      "art-16",
+      "Artículo 16. Condiciones para el ascenso."
+    ],
+    [
+      "BOE-A-2009-2508",
+      "title4",
+      "art-28",
+      "Artículo 28. Normas generales."
+    ],
+    [
+      "BOE-A-2009-2508",
+      "title4",
+      "art-29",
+      "Artículo 29. Designación de los oficiales y suboficiale"
     ]
   ],
   "telepresencia": [
@@ -83823,6 +84195,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title3",
       "art-13",
       "Artículo 13. Actuación del mediador."
+    ],
+    [
+      "BOE-A-2009-17001",
+      "title1",
+      "art-6",
+      "Artículo 6. Reintegros."
     ]
   ],
   "terrenales": [
@@ -87007,6 +87385,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title3",
       "art-5",
       "Artículo 5. Funciones."
+    ],
+    [
+      "BOE-A-2009-12002",
+      "title3",
+      "art-13",
+      "Artículo 13. Requisitos para el acceso a medicamentos e"
     ]
   ],
   "telefonico": [
@@ -88159,6 +88543,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title3",
       "art-5",
       "Artículo 5. Funciones."
+    ],
+    [
+      "BOE-A-2009-12002",
+      "title4",
+      "art-18",
+      "Artículo 18. Procedimiento para el acceso individualiza"
     ]
   ],
   "terrazas": [
@@ -90513,6 +90903,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title3",
       "art-23",
       "Artículo 23. Prueba."
+    ],
+    [
+      "BOE-A-2009-14788",
+      "title3",
+      "art-8",
+      "Artículo 8. Tramitación."
     ]
   ],
   "temporaneamente": [
@@ -93487,6 +93883,18 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "art-12",
       "Artículo 12. Características y organización de las prue"
+    ],
+    [
+      "BOE-A-2009-9481",
+      "title2",
+      "art-24",
+      "Artículo 24. Obtención de permiso de conducción español"
+    ],
+    [
+      "BOE-A-2009-3145",
+      "title2",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "teleformacion": [
@@ -93663,6 +94071,18 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "art-7",
       "Artículo 7. Formación mediante teleformación."
+    ],
+    [
+      "BOE-A-2009-14828",
+      "title1",
+      "art-6",
+      "Artículo 6. Formadores."
+    ],
+    [
+      "BOE-A-2009-14828",
+      "title1",
+      "art-8",
+      "Artículo 8. Formación mediante teleformación."
     ]
   ],
   "termofilo": [
@@ -94317,6 +94737,24 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title6",
       "art-15",
       "Artículo 15. Actuaciones del farmacéutico de oficina de"
+    ],
+    [
+      "BOE-A-2009-12937",
+      "title1",
+      "art-4",
+      "Artículo 4. Condiciones mínimas de las explotaciones po"
+    ],
+    [
+      "BOE-A-2009-12002",
+      "title3",
+      "art-13",
+      "Artículo 13. Requisitos para el acceso a medicamentos e"
+    ],
+    [
+      "BOE-A-2009-12002",
+      "title3",
+      "art-15",
+      "Artículo 15. Obligaciones del médico responsable del tr"
     ]
   ],
   "teorias": [
@@ -96553,6 +96991,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title4",
       "art-6",
       "Artículo 6. Medidas relativas a la atención farmacéutic"
+    ],
+    [
+      "BOE-A-2009-5129",
+      "title1",
+      "art-7",
+      "Artículo 7. Verificación de la información por el veter"
     ]
   ],
   "teniendola": [
@@ -96635,6 +97079,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title9",
       "art-138",
       "Artículo 138. Contenido del acuerdo escrito del deposit"
+    ],
+    [
+      "BOE-A-2009-14788",
+      "title4",
+      "art-65",
+      "Artículo 65. Instrucción del procedimiento."
     ]
   ],
   "teletransmision": [
@@ -97185,6 +97635,24 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "art-8",
       "Artículo 8. Fase 2. Condiciones e indicadores para su e"
+    ],
+    [
+      "BOE-A-2009-13988",
+      "title1",
+      "art-2",
+      "Artículo 2. Financiación."
+    ],
+    [
+      "BOE-A-2009-13988",
+      "title2",
+      "art-6",
+      "Artículo 6. Aportación a realizar por los prestadores d"
+    ],
+    [
+      "BOE-A-2009-13988",
+      "title5",
+      "art-9",
+      "Artículo 9. Obligaciones adicionales de servicio públic"
     ]
   ],
   "telegraficas": [
@@ -97565,6 +98033,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "art-5",
       "Artículo 5. Documentación exigida."
+    ],
+    [
+      "BOE-A-2008-20751",
+      "title1",
+      "art-7",
+      "Artículo 7. Inscripción registral del régimen de protec"
     ]
   ],
   "telegrafo": [
@@ -97713,6 +98187,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title5",
       "art-113",
       "Artículo 113. Autorizaciones de explotación de servicio"
+    ],
+    [
+      "BOE-A-2009-4724",
+      "title4",
+      "art-36",
+      "Artículo 36. Reconocimiento, denegación, anulación y su"
     ]
   ],
   "telescopicas": [
@@ -97801,6 +98281,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "art-1",
       "Artículo 1. Modificación de la Ley 43/1995, de 27 de di"
+    ],
+    [
+      "BOE-A-2008-20802",
+      "title1",
+      "articulo-primero-modificacion-del-texto-refundido-de-la-ley-",
+      "Artículo primero. Modificación del Texto Refundido de l"
     ]
   ],
   "terminan": [
@@ -98611,6 +99097,24 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title4",
       "art-10",
       "Artículo 10. Registro de Proyectos de Investigación."
+    ],
+    [
+      "BOE-A-2009-17606",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2009-17607",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2009-11932",
+      "title2",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
     ]
   ],
   "terremoto": [
@@ -98855,6 +99359,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title4",
       "art-17",
       "Artículo 17. Factor de corrección por localización."
+    ],
+    [
+      "BOE-A-2009-14788",
+      "title7",
+      "art-93",
+      "Artículo 93. Subasta."
     ]
   ],
   "televisivos": [
@@ -99019,6 +99529,18 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title2",
       "art-3",
       "Artículo 3. Interrupciones de programas."
+    ],
+    [
+      "BOE-A-2009-13988",
+      "title2",
+      "art-6",
+      "Artículo 6. Aportación a realizar por los prestadores d"
+    ],
+    [
+      "BOE-A-2009-13988",
+      "title5",
+      "art-9",
+      "Artículo 9. Obligaciones adicionales de servicio públic"
     ]
   ],
   "tenadas": [
@@ -99515,6 +100037,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title5",
       "art-12",
       "Artículo 12. Condiciones y requisitos del patrocinio pa"
+    ],
+    [
+      "BOE-A-2009-13988",
+      "title3",
+      "art-7",
+      "Artículo 7. Ingresos derivados de la actividad."
     ]
   ],
   "telepromocion": [
@@ -99637,6 +100165,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title2",
       "art-7",
       "Artículo 7. Entorno profesional."
+    ],
+    [
+      "BOE-A-2009-5129",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "terrarios": [
@@ -101071,6 +101605,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title3",
       "art-11",
       "Artículo 11. Toma de muestras y métodos de diagnóstico."
+    ],
+    [
+      "BOE-A-2009-17606",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "tentemozos": [
@@ -101283,6 +101823,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title5",
       "art-40",
       "Artículo 40. Becas convocadas sin número predeterminado"
+    ],
+    [
+      "BOE-A-2009-13988",
+      "title5",
+      "art-9",
+      "Artículo 9. Obligaciones adicionales de servicio públic"
     ]
   ],
   "temporizados": [
@@ -101475,6 +102021,18 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title2",
       "art-42",
       "Artículo 42. Obligaciones de los sistemas de responsabi"
+    ],
+    [
+      "BOE-A-2008-20751",
+      "title1",
+      "art-16",
+      "Artículo 16. Convenios de colaboración con Comunidades "
+    ],
+    [
+      "BOE-A-2008-20751",
+      "title1",
+      "art-20",
+      "Artículo 20. Financiación del Plan."
     ]
   ],
   "telepeaje": [
@@ -101711,6 +102269,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title2",
       "art-7",
       "Artículo 7. Banco de Datos de la Naturaleza."
+    ],
+    [
+      "BOE-A-2009-5129",
+      "title1",
+      "art-4",
+      "Artículo 4. Información sobre la cadena alimentaria. [A"
     ]
   ],
   "testing": [
@@ -103065,6 +103629,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title7",
       "art-16",
       "Artículo 16. Inserción de comunicación comercial que no"
+    ],
+    [
+      "BOE-A-2009-13988",
+      "title5",
+      "art-9",
+      "Artículo 9. Obligaciones adicionales de servicio públic"
     ]
   ],
   "telediario": [

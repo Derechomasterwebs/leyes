@@ -36771,6 +36771,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title4",
       "art-34",
       "Artículo 34. Adquisición del control sin transferir con"
+    ],
+    [
+      "BOE-A-2009-5129",
+      "title1",
+      "art-6",
+      "Artículo 6. Obligaciones de las autoridades competentes"
     ]
   ],
   "fijan": [
@@ -40747,6 +40753,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title4",
       "art-21",
       "Artículo 21. Modificación de la Ley 16/1987, de 30 de j"
+    ],
+    [
+      "BOE-A-2009-14788",
+      "title7",
+      "art-104",
+      "Artículo 104. Subasta al alza."
     ]
   ],
   "firmeza": [
@@ -46323,6 +46335,18 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title10",
       "art-24",
       "Artículo 24. Digitalización de documentos en soporte pa"
+    ],
+    [
+      "BOE-A-2009-17606",
+      "title6",
+      "art-23",
+      "Artículo 23. Contenido de la comunicación."
+    ],
+    [
+      "BOE-A-2009-17607",
+      "title6",
+      "art-20",
+      "Artículo 20. Contenido de la comunicación."
     ]
   ],
   "finalizado": [
@@ -56559,6 +56583,18 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title8",
       "art-17",
       "Artículo 17. Directorios de aplicaciones reutilizables."
+    ],
+    [
+      "BOE-A-2009-4724",
+      "title2",
+      "art-8",
+      "Artículo 8. Nacimiento, duración y extinción del derech"
+    ],
+    [
+      "BOE-A-2009-2029",
+      "title3",
+      "art-5",
+      "Artículo 5. Fases preliminares de actuación al tratamie"
     ]
   ],
   "finiquito": [
@@ -57767,6 +57803,18 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title10",
       "art-22",
       "Artículo 22. Seguridad."
+    ],
+    [
+      "BOE-A-2009-2552",
+      "title3",
+      "art-8",
+      "Artículo 8. Procedimiento de cobertura de vacantes."
+    ],
+    [
+      "BOE-A-2009-2073",
+      "title3",
+      "art-13",
+      "Artículo 13. Inclusión de datos en el sistema."
     ]
   ],
   "finaliza": [
@@ -61433,6 +61481,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title5",
       "art-22",
       "Artículo 22. De las actas."
+    ],
+    [
+      "BOE-A-2009-11932",
+      "title2",
+      "art-18",
+      "Artículo 18. Obligaciones del titular de la instalación"
     ]
   ],
   "financieramente": [
@@ -62103,6 +62157,24 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title3",
       "art-19",
       "Artículo 19. Inicio del procedimiento y derecho de defe"
+    ],
+    [
+      "BOE-A-2009-9043",
+      "title2",
+      "art-15",
+      "Artículo 15. Inicio del procedimiento de certificación."
+    ],
+    [
+      "BOE-A-2009-9043",
+      "title2",
+      "art-20",
+      "Artículo 20. Modificación del certificado."
+    ],
+    [
+      "BOE-A-2009-3145",
+      "title4",
+      "art-25",
+      "Artículo 25. Partes técnicos."
     ]
   ],
   "fiscalizacion": [
@@ -63501,6 +63573,42 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title6",
       "art-47",
       "Artículo 47. Modificación de la Ley 29/2006, de 26 de j"
+    ],
+    [
+      "BOE-A-2009-17001",
+      "title1",
+      "art-2",
+      "Artículo 2. Proyectos de inversión y actuaciones financ"
+    ],
+    [
+      "BOE-A-2009-17001",
+      "title2",
+      "art-9",
+      "Artículo 9. Tipos de obras, equipamiento y otras invers"
+    ],
+    [
+      "BOE-A-2009-17001",
+      "title2",
+      "art-10",
+      "Artículo 10. Requisitos de las obras y otras inversione"
+    ],
+    [
+      "BOE-A-2009-17001",
+      "title2",
+      "art-11",
+      "Artículo 11. Importe financiable."
+    ],
+    [
+      "BOE-A-2009-17001",
+      "title2",
+      "art-17",
+      "Artículo 17. Especialidades en la contratación a realiz"
+    ],
+    [
+      "BOE-A-2009-17001",
+      "title3",
+      "art-18",
+      "Artículo 18. Tipos de gastos corrientes financiables."
     ]
   ],
   "financie": [
@@ -63725,6 +63833,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title1",
       "art-12",
       "Artículo 12. Cooperación con las Administraciones Local"
+    ],
+    [
+      "BOE-A-2009-14788",
+      "title3",
+      "art-34",
+      "Artículo 34. Procedimiento."
     ]
   ],
   "firmara": [
@@ -67059,6 +67173,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-21-2003-de-7-de-julio-",
       "Artículo único. Modificación de la Ley 21/2003, de 7 de"
+    ],
+    [
+      "BOE-A-2009-3145",
+      "title2",
+      "art-4",
+      "Artículo 4. Objeto de la inspección aeronáutica."
     ]
   ],
   "firman": [
@@ -67381,6 +67501,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title4",
       "art-19",
       "Artículo 19. Obligación de carácter informativo de la C"
+    ],
+    [
+      "BOE-A-2009-2552",
+      "title4",
+      "art-28",
+      "Artículo 28. Tesorería."
     ]
   ],
   "financiarlas": [
@@ -68827,6 +68953,18 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title1",
       "art-3",
       "Artículo 3. Medidas de promoción de la competencia."
+    ],
+    [
+      "BOE-A-2009-2029",
+      "title3",
+      "art-29",
+      "Artículo 29. Las funciones generales del equipo «ante m"
+    ],
+    [
+      "BOE-A-2009-2029",
+      "title3",
+      "art-31",
+      "Artículo 31. Actuación específica de los miembros de la"
     ]
   ],
   "finalizados": [
@@ -71637,6 +71775,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title2",
       "art-18",
       "Artículo 18. Coordinación del espacio aéreo."
+    ],
+    [
+      "BOE-A-2009-3673",
+      "title1",
+      "art-3",
+      "Artículo 3. Duración del contrato."
     ]
   ],
   "financiado": [
@@ -72353,6 +72497,24 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title1",
       "art-6",
       "Artículo 6. Financiación."
+    ],
+    [
+      "BOE-A-2009-17606",
+      "title11",
+      "art-38",
+      "Artículo 38. Publicidad y promoción de los productos."
+    ],
+    [
+      "BOE-A-2009-17001",
+      "title1",
+      "art-5",
+      "Artículo 5. Verificación de la aplicación de los recurs"
+    ],
+    [
+      "BOE-A-2009-6856",
+      "title1",
+      "art-2",
+      "Artículo 2. Importe máximo de endeudamiento."
     ]
   ],
   "figurando": [
@@ -72855,6 +73017,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2009-15439",
+      "title3",
+      "art-13",
+      "Artículo 13. Acuerdos con organismos multilaterales de "
     ]
   ],
   "fincas": [
@@ -73903,6 +74071,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title6",
       "art-48",
       "Artículo 48. Iniciación del procedimiento. Forma y luga"
+    ],
+    [
+      "BOE-A-2009-2073",
+      "title5",
+      "art-17",
+      "Artículo 17. Certificación a petición del titular inter"
     ]
   ],
   "fisicamente": [
@@ -75191,6 +75365,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title6",
       "art-47",
       "Artículo 47. Modificación de la Ley 29/2006, de 26 de j"
+    ],
+    [
+      "BOE-A-2009-15439",
+      "title2",
+      "art-8",
+      "Artículo 8. Autorizaciones del Consejo de Ministros."
     ]
   ],
   "figurase": [
@@ -76385,6 +76565,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title1",
       "articulo-unico-modificacion-del-texto-articulado-de-la-ley-s",
       "Artículo único. Modificación del texto articulado de la"
+    ],
+    [
+      "BOE-A-2009-14788",
+      "title3",
+      "art-8",
+      "Artículo 8. Tramitación."
     ]
   ],
   "figurado": [
@@ -78095,6 +78281,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title7",
       "art-106",
       "Artículo 106. Resoluciones y pago."
+    ],
+    [
+      "BOE-A-2009-17001",
+      "title1",
+      "art-6",
+      "Artículo 6. Reintegros."
     ]
   ],
   "finca": [
@@ -79233,6 +79425,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title5",
       "art-12",
       "Artículo 12. Condiciones y requisitos del patrocinio pa"
+    ],
+    [
+      "BOE-A-2009-13988",
+      "title5",
+      "art-9",
+      "Artículo 9. Obligaciones adicionales de servicio públic"
     ]
   ],
   "fitosanitario": [
@@ -79997,6 +80195,18 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title3",
       "art-10",
       "Artículo 10. Módulos profesionales."
+    ],
+    [
+      "BOE-A-2009-18476",
+      "title2",
+      "art-5",
+      "Artículo 5. Competencias profesionales, personales y so"
+    ],
+    [
+      "BOE-A-2009-18476",
+      "title3",
+      "art-9",
+      "Artículo 9. Objetivos generales."
     ]
   ],
   "fiscalmente": [
@@ -80569,6 +80779,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title1",
       "articulo-cuarto-modificacion-del-texto-refundido-de-la-ley-d",
       "Artículo cuarto. Modificación del Texto Refundido de la"
+    ],
+    [
+      "BOE-A-2008-20802",
+      "title1",
+      "articulo-primero-modificacion-del-texto-refundido-de-la-ley-",
+      "Artículo primero. Modificación del Texto Refundido de l"
     ]
   ],
   "firmadas": [
@@ -81273,6 +81489,24 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title3",
       "art-34",
       "Artículo 34. Requisitos de los transformadores."
+    ],
+    [
+      "BOE-A-2009-3145",
+      "title4",
+      "art-22",
+      "Artículo 22. Comunicaciones o requerimientos."
+    ],
+    [
+      "BOE-A-2009-2508",
+      "title3",
+      "art-6",
+      "Artículo 6. Normas de funcionamiento de los órganos de "
+    ],
+    [
+      "BOE-A-2009-2552",
+      "title3",
+      "art-8",
+      "Artículo 8. Procedimiento de cobertura de vacantes."
     ]
   ],
   "filatelico": [
@@ -83223,6 +83457,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title1",
       "articulo-segundo-modificacion-de-la-ley-20-2011-de-21-de-jul",
       "Artículo segundo. Modificación de la Ley 20/2011, de 21"
+    ],
+    [
+      "BOE-A-2009-2073",
+      "title6",
+      "art-18",
+      "Artículo 18. Normas generales de cancelación o rectific"
     ]
   ],
   "finalizadora": [
@@ -84913,6 +85153,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
       "Artículo único. Modificación de la Ley 22/2003, de 9 de"
+    ],
+    [
+      "BOE-A-2009-18733",
+      "title1",
+      "articulo-segundo-modificacion-de-la-ley-1-2000-de-7-de-enero",
+      "Artículo segundo. Modificación de la Ley 1/2000, de 7 d"
     ]
   ],
   "fiscalizar": [
@@ -85581,6 +85827,42 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title1",
       "art-6",
       "Artículo 6. Criterios de inclusión de productos dietéti"
+    ],
+    [
+      "BOE-A-2009-17001",
+      "title1",
+      "art-2",
+      "Artículo 2. Proyectos de inversión y actuaciones financ"
+    ],
+    [
+      "BOE-A-2009-17001",
+      "title2",
+      "art-9",
+      "Artículo 9. Tipos de obras, equipamiento y otras invers"
+    ],
+    [
+      "BOE-A-2009-17001",
+      "title2",
+      "art-10",
+      "Artículo 10. Requisitos de las obras y otras inversione"
+    ],
+    [
+      "BOE-A-2009-17001",
+      "title3",
+      "art-18",
+      "Artículo 18. Tipos de gastos corrientes financiables."
+    ],
+    [
+      "BOE-A-2009-15439",
+      "title3",
+      "art-10",
+      "Artículo 10. Líneas de actuación y actuaciones financia"
+    ],
+    [
+      "BOE-A-2008-20751",
+      "title1",
+      "art-16",
+      "Artículo 16. Convenios de colaboración con Comunidades "
     ]
   ],
   "figueres": [
@@ -86445,6 +86727,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title1",
       "articulo-unico-modificacion-del-reglamento-general-sobre-pro",
       "Artículo único. Modificación del Reglamento general sob"
+    ],
+    [
+      "BOE-A-2009-2508",
+      "title2",
+      "art-1",
+      "Artículo 1. Definiciones."
     ]
   ],
   "figuracion": [
@@ -93057,6 +93345,42 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2009-17606",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2009-17607",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2009-16109",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2009-16109",
+      "title1",
+      "art-3",
+      "Artículo 3. Ingredientes y criterios de pureza."
+    ],
+    [
+      "BOE-A-2009-16109",
+      "title1",
+      "art-6",
+      "Artículo 6. Etiquetado específico."
+    ],
+    [
+      "BOE-A-2009-12937",
+      "title1",
+      "art-4",
+      "Artículo 4. Condiciones mínimas de las explotaciones po"
     ]
   ],
   "fideicomisaria": [
@@ -93907,6 +94231,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title1",
       "art-9",
       "Artículo 9. Obligaciones de las empresas."
+    ],
+    [
+      "BOE-A-2009-17001",
+      "title2",
+      "art-11",
+      "Artículo 11. Importe financiable."
     ]
   ],
   "fieles": [

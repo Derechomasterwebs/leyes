@@ -1729,6 +1729,24 @@ window.BOE_SEARCH_SHARDS["ep"] = {
       "title6",
       "art-47",
       "Artículo 47. Modificación de la Ley 29/2006, de 26 de j"
+    ],
+    [
+      "BOE-A-2009-9043",
+      "title2",
+      "art-13",
+      "Artículo 13. Estructura y contenido del manual del aero"
+    ],
+    [
+      "BOE-A-2009-2552",
+      "title2",
+      "art-3",
+      "Artículo 3. Funciones."
+    ],
+    [
+      "BOE-A-2008-20802",
+      "title1",
+      "articulo-octavo-modificacion-de-la-ley-38-1992-de-28-de-dici",
+      "Artículo octavo. Modificación de la Ley 38/1992, de 28 "
     ]
   ],
   "epigrafe": [
@@ -4041,6 +4059,12 @@ window.BOE_SEARCH_SHARDS["ep"] = {
       "title6",
       "art-239",
       "Artículo 239."
+    ],
+    [
+      "BOE-A-2009-12206",
+      "title1",
+      "art-5",
+      "Artículo 5. Movimiento."
     ]
   ],
   "epizootiologicos": [
@@ -4651,6 +4675,26 @@ window.BOE_SEARCH_SHARDS["ep"] = {
       "title1",
       "art-3",
       "Artículo 3. Competencias específicas del título de Grad"
+    ]
+  ],
+  "epsilon": [
+    [
+      "BOE-A-2009-15056",
+      "title1",
+      "art-4",
+      "Artículo 4. Marcado."
+    ],
+    [
+      "BOE-A-2009-15056",
+      "title1",
+      "art-6",
+      "Artículo 6. Etiquetado."
+    ],
+    [
+      "BOE-A-2009-15056",
+      "title1",
+      "art-7",
+      "Artículo 7. Otras marcas."
     ]
   ]
 };

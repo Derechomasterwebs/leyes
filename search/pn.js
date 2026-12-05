@@ -378,5 +378,13 @@ window.BOE_SEARCH_SHARDS["pn"] = {
       "art-6",
       "Artículo 6. Funcionamiento de los centros de limpieza y"
     ]
+  ],
+  "pnd": [
+    [
+      "BOE-A-2009-15439",
+      "title4",
+      "art-15",
+      "Artículo 15. Valoración y aprobación de las propuestas."
+    ]
   ]
 };

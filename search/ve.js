@@ -1539,6 +1539,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title2",
       "art-5",
       "Artículo 5. Modificaciones sustanciales de las condicio"
+    ],
+    [
+      "BOE-A-2009-9481",
+      "title3",
+      "art-51",
+      "Artículo 51. Organización y regulación de las pruebas d"
     ]
   ],
   "verse": [
@@ -13015,6 +13021,18 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title6",
       "art-96",
       "Artículo 96. Condiciones de concesión."
+    ],
+    [
+      "BOE-A-2009-17001",
+      "title2",
+      "art-13",
+      "Artículo 13. Procedimiento para la autorización de la f"
+    ],
+    [
+      "BOE-A-2009-17001",
+      "title3",
+      "art-20",
+      "Artículo 20. Procedimiento para la autorización de la f"
     ]
   ],
   "verificacion": [
@@ -22857,6 +22875,18 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title4",
       "art-24",
       "Artículo 24. Modificación de la Ley 39/2003, de 17 de n"
+    ],
+    [
+      "BOE-A-2009-3673",
+      "title1",
+      "art-4",
+      "Artículo 4. Forma y contenido del contrato."
+    ],
+    [
+      "BOE-A-2009-3673",
+      "title1",
+      "art-5",
+      "Artículo 5. Precisiones específicas del contrato."
     ]
   ],
   "veinticinco": [
@@ -28453,6 +28483,18 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title3",
       "art-7",
       "Artículo 7. Precio de cesión de los derechos de cobro."
+    ],
+    [
+      "BOE-A-2009-4724",
+      "title2",
+      "art-8",
+      "Artículo 8. Nacimiento, duración y extinción del derech"
+    ],
+    [
+      "BOE-A-2009-4724",
+      "title2",
+      "art-17",
+      "Artículo 17. Nacimiento, duración y extinción."
     ]
   ],
   "veintidos": [
@@ -31497,6 +31539,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
       "Artículo único. Modificación de la Ley 22/2003, de 9 de"
+    ],
+    [
+      "BOE-A-2009-18733",
+      "title1",
+      "articulo-segundo-modificacion-de-la-ley-1-2000-de-7-de-enero",
+      "Artículo segundo. Modificación de la Ley 1/2000, de 7 d"
     ]
   ],
   "veintiuno": [
@@ -33295,6 +33343,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title1",
       "articulo-unico-modificacion-del-texto-articulado-de-la-ley-s",
       "Artículo único. Modificación del texto articulado de la"
+    ],
+    [
+      "BOE-A-2009-9481",
+      "title2",
+      "art-12",
+      "Artículo 12. Vigencia del permiso y de la licencia de c"
     ]
   ],
   "vehiculo": [
@@ -34661,6 +34715,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title2",
       "art-14",
       "Artículo 14. Modificación de la Ley 23/1992, de 30 de j"
+    ],
+    [
+      "BOE-A-2009-12937",
+      "title1",
+      "art-4",
+      "Artículo 4. Condiciones mínimas de las explotaciones po"
     ]
   ],
   "veintisiete": [
@@ -37795,6 +37855,18 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title2",
       "art-3",
       "Artículo 3. Información precontractual al potencial fra"
+    ],
+    [
+      "BOE-A-2009-17606",
+      "title1",
+      "art-4",
+      "Artículo 4. Garantías sanitarias de los productos."
+    ],
+    [
+      "BOE-A-2009-17607",
+      "title1",
+      "art-4",
+      "Artículo 4. Garantías sanitarias de los productos sanit"
     ]
   ],
   "vela": [
@@ -42811,6 +42883,18 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title3",
       "art-34",
       "Artículo 34. Requisitos de los transformadores."
+    ],
+    [
+      "BOE-A-2009-14788",
+      "title7",
+      "art-117",
+      "Artículo 117. Comunicación al adquirente."
+    ],
+    [
+      "BOE-A-2009-10220",
+      "title1",
+      "art-2",
+      "Artículo 2. Composición."
     ]
   ],
   "verdadera": [
@@ -43101,6 +43185,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title1",
       "articulo-segundo-modificacion-del-real-decreto-225-2006-de-2",
       "Artículo segundo. Modificación del Real Decreto 225/200"
+    ],
+    [
+      "BOE-A-2009-5129",
+      "title1",
+      "art-8",
+      "Artículo 8. Actuaciones en caso de incumplimiento. [Ane"
     ]
   ],
   "vencimientos": [
@@ -44939,6 +45029,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title1",
       "art-3",
       "Artículo 3. Funciones."
+    ],
+    [
+      "BOE-A-2009-18733",
+      "title1",
+      "articulo-segundo-modificacion-de-la-ley-1-2000-de-7-de-enero",
+      "Artículo segundo. Modificación de la Ley 1/2000, de 7 d"
     ]
   ],
   "vendedores": [
@@ -45585,6 +45681,36 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title1",
       "art-9",
       "Artículo 9. Contratación pública e incentivos."
+    ],
+    [
+      "BOE-A-2009-14788",
+      "title3",
+      "art-32",
+      "Artículo 32. Apertura de proposiciones y adjudicación."
+    ],
+    [
+      "BOE-A-2009-14788",
+      "title6",
+      "art-87",
+      "Artículo 87. Apertura de sobres."
+    ],
+    [
+      "BOE-A-2009-14788",
+      "title7",
+      "art-92",
+      "Artículo 92. Concurso."
+    ],
+    [
+      "BOE-A-2009-14788",
+      "title7",
+      "art-114",
+      "Artículo 114. Apertura de proposiciones y adjudicación."
+    ],
+    [
+      "BOE-A-2009-14788",
+      "title7",
+      "art-115",
+      "Artículo 115. Renuncia o incumplimiento."
     ]
   ],
   "venga": [
@@ -47347,6 +47473,24 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title5",
       "art-34",
       "Artículo 34. Modificación de la Ley 43/2003, de 21 de n"
+    ],
+    [
+      "BOE-A-2009-17606",
+      "title11",
+      "art-39",
+      "Artículo 39. Incentivos."
+    ],
+    [
+      "BOE-A-2009-17607",
+      "title11",
+      "art-35",
+      "Artículo 35. Incentivos."
+    ],
+    [
+      "BOE-A-2009-14788",
+      "title9",
+      "art-142",
+      "Artículo 142. Intereses económicos generales."
     ]
   ],
   "vertical": [
@@ -48413,6 +48557,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title15",
       "art-520",
       "Artículo 520. Ejercicio del derecho de información del "
+    ],
+    [
+      "BOE-A-2009-14788",
+      "title4",
+      "art-68",
+      "Artículo 68. Ejercicio de la recuperación de la posesió"
     ]
   ],
   "vencida": [
@@ -49473,6 +49623,30 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title1",
       "articulo-unico-modificacion-del-texto-articulado-de-la-ley-s",
       "Artículo único. Modificación del texto articulado de la"
+    ],
+    [
+      "BOE-A-2009-18733",
+      "title1",
+      "articulo-segundo-modificacion-de-la-ley-1-2000-de-7-de-enero",
+      "Artículo segundo. Modificación de la Ley 1/2000, de 7 d"
+    ],
+    [
+      "BOE-A-2009-17606",
+      "title5",
+      "art-19",
+      "Artículo 19. Actuaciones del organismo notificado."
+    ],
+    [
+      "BOE-A-2009-17607",
+      "title5",
+      "art-17",
+      "Artículo 17. Actuaciones del organismo notificado."
+    ],
+    [
+      "BOE-A-2009-2073",
+      "title6",
+      "art-22",
+      "Artículo 22. Cancelación de inscripciones de medidas ca"
     ]
   ],
   "verificables": [
@@ -49897,6 +50071,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title4",
       "art-72",
       "Artículo 72. Adquisiciones onerosas."
+    ],
+    [
+      "BOE-A-2009-12002",
+      "title2",
+      "art-7",
+      "Artículo 7. Acceso al uso compasivo de medicamentos en "
     ]
   ],
   "venia": [
@@ -52795,6 +52975,36 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title12",
       "art-429",
       "Artículo 429. Ejecución de garantías."
+    ],
+    [
+      "BOE-A-2009-18733",
+      "title1",
+      "articulo-segundo-modificacion-de-la-ley-1-2000-de-7-de-enero",
+      "Artículo segundo. Modificación de la Ley 1/2000, de 7 d"
+    ],
+    [
+      "BOE-A-2009-4724",
+      "title2",
+      "art-12",
+      "Artículo 12. Gestión de las prestaciones económicas por"
+    ],
+    [
+      "BOE-A-2009-4724",
+      "title2",
+      "art-19",
+      "Artículo 19. Gestión de la prestación."
+    ],
+    [
+      "BOE-A-2009-4724",
+      "title4",
+      "art-38",
+      "Artículo 38. Pago de la prestación económica."
+    ],
+    [
+      "BOE-A-2009-4724",
+      "title4",
+      "art-46",
+      "Artículo 46. Gestión y pago de la prestación económica."
     ]
   ],
   "vencidas": [
@@ -53283,6 +53493,24 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title2",
       "art-6",
       "Artículo 6. Importe máximo de endeudamiento."
+    ],
+    [
+      "BOE-A-2009-18733",
+      "title1",
+      "articulo-segundo-modificacion-de-la-ley-1-2000-de-7-de-enero",
+      "Artículo segundo. Modificación de la Ley 1/2000, de 7 d"
+    ],
+    [
+      "BOE-A-2009-6856",
+      "title1",
+      "art-1",
+      "Artículo 1. Ámbito subjetivo y objetivo de aplicación."
+    ],
+    [
+      "BOE-A-2009-6856",
+      "title1",
+      "art-2",
+      "Artículo 2. Importe máximo de endeudamiento."
     ]
   ],
   "venzan": [
@@ -53411,6 +53639,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title1",
       "articulo-cuarto-modificacion-de-la-ley-1-2000-de-7-de-enero-",
       "Artículo cuarto. Modificación de la Ley 1/2000, de 7 de"
+    ],
+    [
+      "BOE-A-2008-20802",
+      "title1",
+      "articulo-primero-modificacion-del-texto-refundido-de-la-ley-",
+      "Artículo primero. Modificación del Texto Refundido de l"
     ]
   ],
   "venderlos": [
@@ -53485,6 +53719,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title3",
       "art-17",
       "Artículo 17. Operaciones sobre cédulas y bonos de inter"
+    ],
+    [
+      "BOE-A-2009-1171",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "vegetales": [
@@ -55437,6 +55677,18 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title3",
       "art-34",
       "Artículo 34. Requisitos de los transformadores."
+    ],
+    [
+      "BOE-A-2009-11932",
+      "title2",
+      "art-11",
+      "Artículo 11. Obligaciones que entraña la autorización."
+    ],
+    [
+      "BOE-A-2009-1171",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "veterinario": [
@@ -57841,6 +58093,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title3",
       "art-25",
       "Artículo 25. Requisitos de los centros de enseñanzas ar"
+    ],
+    [
+      "BOE-A-2009-12937",
+      "title1",
+      "art-4",
+      "Artículo 4. Condiciones mínimas de las explotaciones po"
     ]
   ],
   "verificarlos": [
@@ -60357,6 +60615,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title2",
       "art-8",
       "Artículo 8. Faltas graves."
+    ],
+    [
+      "BOE-A-2009-2552",
+      "title2",
+      "art-1",
+      "Artículo 1. Naturaleza."
     ]
   ],
   "versaran": [
@@ -60503,6 +60767,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-21-2003-de-7-de-julio-",
       "Artículo único. Modificación de la Ley 21/2003, de 7 de"
+    ],
+    [
+      "BOE-A-2009-9481",
+      "title3",
+      "art-63",
+      "Artículo 63. Pruebas de control de conocimientos sobre "
     ]
   ],
   "versado": [
@@ -63993,6 +64263,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title5",
       "art-21",
       "Artículo 21. Cláusula contractual de catalogación."
+    ],
+    [
+      "BOE-A-2009-5129",
+      "title1",
+      "art-8",
+      "Artículo 8. Actuaciones en caso de incumplimiento. [Ane"
     ]
   ],
   "verificando": [
@@ -64226,6 +64502,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
     ],
     [
       "BOE-A-2009-19149",
+      "title2",
+      "art-5",
+      "Artículo 5. Competencias profesionales, personales y so"
+    ],
+    [
+      "BOE-A-2009-18476",
       "title2",
       "art-5",
       "Artículo 5. Competencias profesionales, personales y so"
@@ -64773,6 +65055,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title3",
       "art-22",
       "Artículo 22. Objeto y requisitos."
+    ],
+    [
+      "BOE-A-2009-10220",
+      "title1",
+      "art-2",
+      "Artículo 2. Composición."
     ]
   ],
   "venderse": [
@@ -64973,6 +65261,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title6",
       "art-127",
       "Artículo 127. Venta y puesta a disposición del público "
+    ],
+    [
+      "BOE-A-2008-20751",
+      "title2",
+      "art-25",
+      "Artículo 25. Precios máximos de venta."
     ]
   ],
   "vegetacion": [
@@ -66999,6 +67293,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title6",
       "art-123",
       "Artículo 123. Responsables de la venta y puesta a dispo"
+    ],
+    [
+      "BOE-A-2009-17607",
+      "title6",
+      "art-23",
+      "Artículo 23. Distribución y venta."
     ]
   ],
   "vendiendo": [
@@ -67155,6 +67455,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title1",
       "art-3",
       "Artículo 3. Condiciones generales de aplicación del pea"
+    ],
+    [
+      "BOE-A-2008-20751",
+      "title2",
+      "art-66",
+      "Artículo 66. Financiación de las actuaciones protegidas"
     ]
   ],
   "velen": [
@@ -67419,6 +67725,24 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title4",
       "art-44",
       "Artículo 44. Eliminación de resultados por operaciones "
+    ],
+    [
+      "BOE-A-2009-17606",
+      "title6",
+      "art-27",
+      "Artículo 27. Distribución y venta."
+    ],
+    [
+      "BOE-A-2009-17607",
+      "title6",
+      "art-23",
+      "Artículo 23. Distribución y venta."
+    ],
+    [
+      "BOE-A-2009-5129",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "ventanillas": [
@@ -67481,6 +67805,18 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title3",
       "art-6",
       "Artículo 6. Integración de ventanillas electrónicas."
+    ],
+    [
+      "BOE-A-2008-20751",
+      "title1",
+      "art-16",
+      "Artículo 16. Convenios de colaboración con Comunidades "
+    ],
+    [
+      "BOE-A-2008-20751",
+      "title2",
+      "art-68",
+      "Artículo 68. Objeto del programa."
     ]
   ],
   "verticalmente": [
@@ -68575,6 +68911,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title4",
       "art-10",
       "Artículo 10. Modificación del Real Decreto 1481/2001, d"
+    ],
+    [
+      "BOE-A-2009-16772",
+      "title1",
+      "art-6",
+      "Artículo 6. Medidas para prevenir o limitar las entrada"
     ]
   ],
   "veterinaria": [
@@ -71033,6 +71375,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title3",
       "art-9",
       "Artículo 9. Objetivos generales."
+    ],
+    [
+      "BOE-A-2009-18476",
+      "title3",
+      "art-9",
+      "Artículo 9. Objetivos generales."
     ]
   ],
   "venal": [
@@ -71429,6 +71777,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title2",
       "art-4",
       "Artículo 4. Publicaciones objeto de depósito legal."
+    ],
+    [
+      "BOE-A-2009-13988",
+      "title5",
+      "art-9",
+      "Artículo 9. Obligaciones adicionales de servicio públic"
     ]
   ],
   "vetar": [
@@ -72133,6 +72487,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title6",
       "art-74",
       "Artículo 74. Amortización fiscal del fondo de comercio "
+    ],
+    [
+      "BOE-A-2008-20802",
+      "title1",
+      "articulo-primero-modificacion-del-texto-refundido-de-la-ley-",
+      "Artículo primero. Modificación del Texto Refundido de l"
     ]
   ],
   "veinticincoavos": [
@@ -74035,6 +74395,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2009-12937",
+      "title1",
+      "art-4",
+      "Artículo 4. Condiciones mínimas de las explotaciones po"
     ]
   ],
   "vejatorio": [
@@ -75545,6 +75911,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title5",
       "art-27",
       "Artículo 27. Deberes académicos del alumnado."
+    ],
+    [
+      "BOE-A-2009-2029",
+      "title3",
+      "art-29",
+      "Artículo 29. Las funciones generales del equipo «ante m"
     ]
   ],
   "velo": [
@@ -75583,6 +75955,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title4",
       "art-16",
       "Artículo 16. El Consejo Consultivo para la Igualdad de "
+    ],
+    [
+      "BOE-A-2009-13988",
+      "title5",
+      "art-9",
+      "Artículo 9. Obligaciones adicionales de servicio públic"
     ]
   ],
   "vedamiento": [
@@ -76211,6 +76589,18 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2009-12937",
+      "title1",
+      "art-4",
+      "Artículo 4. Condiciones mínimas de las explotaciones po"
+    ],
+    [
+      "BOE-A-2009-12937",
+      "title1",
+      "art-8",
+      "Artículo 8. Obligaciones de los titulares."
     ]
   ],
   "vencible": [
@@ -76361,6 +76751,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title4",
       "art-26",
       "Artículo 26. Manipulación del material especificado de "
+    ],
+    [
+      "BOE-A-2009-17606",
+      "title9",
+      "art-33",
+      "Artículo 33. Tarjeta de implantación."
     ]
   ],
   "verificarlas": [
@@ -76729,6 +77125,14 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title1",
       "art-3",
       "Artículo 3. Condiciones generales de aplicación del pea"
+    ]
+  ],
+  "vendiera": [
+    [
+      "BOE-A-2008-20751",
+      "title1",
+      "art-10",
+      "Artículo 10. Precios máximos de las viviendas protegida"
     ]
   ]
 };

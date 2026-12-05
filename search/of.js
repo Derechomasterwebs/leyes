@@ -3927,6 +3927,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title3",
       "art-7",
       "Artículo 7. Provisión anual de plazas."
+    ],
+    [
+      "BOE-A-2009-2508",
+      "title4",
+      "art-26",
+      "Artículo 26. Evaluaciones y proceso selectivo para el a"
     ]
   ],
   "ofrecer": [
@@ -9775,6 +9781,42 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title3",
       "art-9",
       "Artículo 9. Objetivos generales."
+    ],
+    [
+      "BOE-A-2009-18476",
+      "title3",
+      "art-9",
+      "Artículo 9. Objetivos generales."
+    ],
+    [
+      "BOE-A-2009-14788",
+      "title3",
+      "art-23",
+      "Artículo 23. Objeto."
+    ],
+    [
+      "BOE-A-2009-14788",
+      "title3",
+      "art-27",
+      "Artículo 27. Documentación y procedimiento."
+    ],
+    [
+      "BOE-A-2009-14788",
+      "title3",
+      "art-30",
+      "Artículo 30. Presentación de documentación."
+    ],
+    [
+      "BOE-A-2009-14788",
+      "title7",
+      "art-123",
+      "Artículo 123. Disposiciones generales."
+    ],
+    [
+      "BOE-A-2009-14788",
+      "title7",
+      "art-124",
+      "Artículo 124. Procedimiento."
     ]
   ],
   "ofertados": [
@@ -10257,6 +10299,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title4",
       "art-14",
       "Artículo 14. Políticas de empleo y Agencias de colocaci"
+    ],
+    [
+      "BOE-A-2009-14788",
+      "title7",
+      "art-104",
+      "Artículo 104. Subasta al alza."
     ]
   ],
   "oficina": [
@@ -12025,6 +12073,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title1",
       "art-2",
       "Artículo 2. Derechos y obligaciones de los suministrado"
+    ],
+    [
+      "BOE-A-2008-20802",
+      "title1",
+      "articulo-sexto-modificacion-de-la-ley-20-1991-de-7-de-junio-",
+      "Artículo sexto. Modificación de la Ley 20/1991, de 7 de"
     ]
   ],
   "ofertan": [
@@ -12299,6 +12353,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title9",
       "art-338",
       "Artículo 338. Requisitos de la reducción."
+    ],
+    [
+      "BOE-A-2009-14788",
+      "title7",
+      "art-99",
+      "Artículo 99. Pago aplazado."
     ]
   ],
   "ofertadas": [
@@ -14155,6 +14215,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title8",
       "art-17",
       "Artículo 17. Directorios de aplicaciones reutilizables."
+    ],
+    [
+      "BOE-A-2009-14788",
+      "title3",
+      "art-38",
+      "Artículo 38. Adquisición intervivos."
     ]
   ],
   "ofensas": [
@@ -15697,6 +15763,24 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title1",
       "art-14",
       "Artículo 14. Consorcio de Compensación de Seguros."
+    ],
+    [
+      "BOE-A-2009-17606",
+      "title11",
+      "art-40",
+      "Artículo 40. Patrocinio de reuniones científicas."
+    ],
+    [
+      "BOE-A-2009-17607",
+      "title11",
+      "art-36",
+      "Artículo 36. Patrocinio de reuniones científicas."
+    ],
+    [
+      "BOE-A-2009-14788",
+      "title7",
+      "art-104",
+      "Artículo 104. Subasta al alza."
     ]
   ],
   "ofrecen": [
@@ -16413,6 +16497,18 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title1",
       "art-4",
       "Artículo 4. Modificación del Texto Refundido de la Ley "
+    ],
+    [
+      "BOE-A-2009-9481",
+      "title3",
+      "art-61",
+      "Artículo 61. Vehículos adaptados."
+    ],
+    [
+      "BOE-A-2009-5311",
+      "title2",
+      "art-4",
+      "Artículo 4. Condiciones básicas de la aceptación en rea"
     ]
   ],
   "oferentes": [
@@ -17457,6 +17553,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title1",
       "art-4",
       "Artículo 4. Modificación del Texto Refundido de la Ley "
+    ],
+    [
+      "BOE-A-2009-14788",
+      "title7",
+      "art-111",
+      "Artículo 111. Procedimiento abierto."
     ]
   ],
   "ofreceran": [
@@ -18905,6 +19007,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-6-1985-de-1-d",
       "Artículo único. Modificación de la Ley Orgánica 6/1985,"
+    ],
+    [
+      "BOE-A-2009-2073",
+      "title2",
+      "art-7",
+      "Artículo 7. Acceso a la información contenida en el Reg"
     ]
   ],
   "ofertaran": [
@@ -19507,6 +19615,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-organica-5-2002-de-1",
       "Artículo primero. Modificación de la Ley Orgánica 5/200"
+    ],
+    [
+      "BOE-A-2009-14828",
+      "title1",
+      "art-8",
+      "Artículo 8. Formación mediante teleformación."
     ]
   ],
   "oficios": [
@@ -20283,6 +20397,24 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title15",
       "art-527",
       "Artículo 527. Cláusulas limitativas del derecho de voto"
+    ],
+    [
+      "BOE-A-2009-14788",
+      "title3",
+      "art-30",
+      "Artículo 30. Presentación de documentación."
+    ],
+    [
+      "BOE-A-2009-14788",
+      "title6",
+      "art-85",
+      "Artículo 85. Presentación de documentación."
+    ],
+    [
+      "BOE-A-2009-10751",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-24-1988-de-28-de-jul",
+      "Artículo primero. Modificación de la Ley 24/1988, de 28"
     ]
   ],
   "ofreciese": [
@@ -20625,6 +20757,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title4",
       "art-12",
       "Artículo 12. Procedimiento de ejecución extrajudicial"
+    ],
+    [
+      "BOE-A-2009-18476",
+      "title2",
+      "art-8",
+      "Artículo 8. Prospectiva del título en el sector o secto"
     ]
   ],
   "ofrecerla": [

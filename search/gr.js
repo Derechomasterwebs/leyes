@@ -11801,6 +11801,30 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title2",
       "art-2",
       "Artículo 2. Definición de documento judicial militar."
+    ],
+    [
+      "BOE-A-2009-16109",
+      "title1",
+      "art-6",
+      "Artículo 6. Etiquetado específico."
+    ],
+    [
+      "BOE-A-2008-20751",
+      "title1",
+      "art-3",
+      "Artículo 3. Condiciones generales de los demandantes de"
+    ],
+    [
+      "BOE-A-2008-20751",
+      "title2",
+      "art-48",
+      "Artículo 48. Financiación de las actuaciones protegidas"
+    ],
+    [
+      "BOE-A-2008-20751",
+      "title2",
+      "art-52",
+      "Artículo 52. Financiación de las actuaciones protegidas"
     ]
   ],
   "grosor": [
@@ -18429,6 +18453,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title1",
       "articulo-unico-modificacion-del-reglamento-general-sobre-pro",
       "Artículo único. Modificación del Reglamento general sob"
+    ],
+    [
+      "BOE-A-2009-9973",
+      "title2",
+      "art-8",
+      "Artículo 8. Infracciones muy graves."
     ]
   ],
   "graduaran": [
@@ -18665,6 +18695,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title5",
       "art-31",
       "Artículo 31. Medidas generales de protección física en "
+    ],
+    [
+      "BOE-A-2009-9973",
+      "title3",
+      "art-14",
+      "Artículo 14. Graduación de las sanciones."
     ]
   ],
   "grandes": [
@@ -21945,6 +21981,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title1",
       "art-1",
       "Artículo 1. Modificación de la Ley 58/2003, de 17 de di"
+    ],
+    [
+      "BOE-A-2008-20751",
+      "title2",
+      "art-42",
+      "Artículo 42. Préstamos convenidos a los adquirentes."
     ]
   ],
   "gratuitas": [
@@ -23073,6 +23115,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title3",
       "art-14",
       "Artículo 14. Condiciones de acceso a los servicios de i"
+    ],
+    [
+      "BOE-A-2009-14788",
+      "title7",
+      "art-98",
+      "Artículo 98. Garantía, formalización y pago."
     ]
   ],
   "gramos": [
@@ -23417,6 +23465,18 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title2",
       "art-9",
       "Artículo 9. Clasificación de la cartuchería."
+    ],
+    [
+      "BOE-A-2008-20802",
+      "title1",
+      "articulo-quinto-modificacion-de-la-ley-37-1992-de-28-de-dici",
+      "Artículo quinto. Modificación de la Ley 37/1992, de 28 "
+    ],
+    [
+      "BOE-A-2008-20802",
+      "title1",
+      "articulo-sexto-modificacion-de-la-ley-20-1991-de-7-de-junio-",
+      "Artículo sexto. Modificación de la Ley 20/1991, de 7 de"
     ]
   ],
   "gratuitamente": [
@@ -24441,6 +24501,24 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title4",
       "art-23",
       "Artículo 23. Modificación de la Ley 37/1992, de 28 de d"
+    ],
+    [
+      "BOE-A-2009-13988",
+      "title5",
+      "art-9",
+      "Artículo 9. Obligaciones adicionales de servicio públic"
+    ],
+    [
+      "BOE-A-2009-2552",
+      "title2",
+      "art-3",
+      "Artículo 3. Funciones."
+    ],
+    [
+      "BOE-A-2009-2552",
+      "title6",
+      "art-49",
+      "Artículo 49. Aplicación de los haberes."
     ]
   ],
   "gravados": [
@@ -25073,6 +25151,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title4",
       "art-19",
       "Artículo 19. Modificación de la Ley 38/1992, de 28 de d"
+    ],
+    [
+      "BOE-A-2009-13988",
+      "title2",
+      "art-6",
+      "Artículo 6. Aportación a realizar por los prestadores d"
     ]
   ],
   "grasas": [
@@ -26225,6 +26309,18 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-37-1992-de-28-de-dic",
       "Artículo primero. Modificación de la Ley 37/1992, de 28"
+    ],
+    [
+      "BOE-A-2008-20802",
+      "title1",
+      "articulo-quinto-modificacion-de-la-ley-37-1992-de-28-de-dici",
+      "Artículo quinto. Modificación de la Ley 37/1992, de 28 "
+    ],
+    [
+      "BOE-A-2008-20802",
+      "title1",
+      "articulo-sexto-modificacion-de-la-ley-20-1991-de-7-de-junio-",
+      "Artículo sexto. Modificación de la Ley 20/1991, de 7 de"
     ]
   ],
   "gravado": [
@@ -26437,6 +26533,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-21-2003-de-7-de-julio-",
       "Artículo único. Modificación de la Ley 21/2003, de 7 de"
+    ],
+    [
+      "BOE-A-2009-14788",
+      "title7",
+      "art-129",
+      "Artículo 129. Destino."
     ]
   ],
   "graven": [
@@ -27415,6 +27517,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title4",
       "art-19",
       "Artículo 19. Modificación de la Ley 38/1992, de 28 de d"
+    ],
+    [
+      "BOE-A-2008-20802",
+      "title1",
+      "articulo-primero-modificacion-del-texto-refundido-de-la-ley-",
+      "Artículo primero. Modificación del Texto Refundido de l"
     ]
   ],
   "grandeza": [
@@ -29264,6 +29372,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
     ],
     [
       "BOE-A-2009-19149",
+      "title2",
+      "art-7",
+      "Artículo 7. Entorno profesional."
+    ],
+    [
+      "BOE-A-2009-18476",
       "title2",
       "art-7",
       "Artículo 7. Entorno profesional."
@@ -32479,6 +32593,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title1",
       "art-12",
       "Artículo 12. Plazo de justificación."
+    ],
+    [
+      "BOE-A-2008-20751",
+      "title2",
+      "art-39",
+      "Artículo 39. Cuantía y gestión de la ayuda."
     ]
   ],
   "grabo": [
@@ -33297,6 +33417,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title5",
       "art-20",
       "Artículo 20. Actuaciones subvencionables."
+    ],
+    [
+      "BOE-A-2008-20751",
+      "title2",
+      "art-58",
+      "Artículo 58. Actuaciones protegidas."
     ]
   ],
   "gradas": [

@@ -1743,6 +1743,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "articulo-unico-modificacion-del-texto-articulado-de-la-ley-s",
       "Artículo único. Modificación del texto articulado de la"
+    ],
+    [
+      "BOE-A-2009-17606",
+      "title3",
+      "art-11",
+      "Artículo 11. Clasificación."
     ]
   ],
   "areas": [
@@ -12977,6 +12983,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title15",
       "art-497",
       "Artículo 497. Derecho a conocer la identidad de los acc"
+    ],
+    [
+      "BOE-A-2009-14788",
+      "title3",
+      "art-14",
+      "Artículo 14. Distribución del caudal hereditario."
     ]
   ],
   "arbitral": [
@@ -16605,6 +16617,42 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title6",
       "art-42",
       "Artículo 42. Modificación del Texto Refundido de la Ley"
+    ],
+    [
+      "BOE-A-2009-4724",
+      "title2",
+      "art-4",
+      "Artículo 4. Situaciones asimiladas a la de alta."
+    ],
+    [
+      "BOE-A-2009-4724",
+      "title2",
+      "art-7",
+      "Artículo 7. Cálculo de la prestación."
+    ],
+    [
+      "BOE-A-2009-4724",
+      "title3",
+      "art-24",
+      "Artículo 24. Situaciones asimiladas a la de alta."
+    ],
+    [
+      "BOE-A-2009-4724",
+      "title3",
+      "art-25",
+      "Artículo 25. Prestación económica."
+    ],
+    [
+      "BOE-A-2009-4724",
+      "title4",
+      "art-34",
+      "Artículo 34. Cálculo de la prestación."
+    ],
+    [
+      "BOE-A-2009-4724",
+      "title4",
+      "art-39",
+      "Artículo 39. Procedimiento para el reconocimiento del d"
     ]
   ],
   "artes": [
@@ -20785,6 +20833,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "articulo-segundo-modificacion-del-real-decreto-225-2006-de-2",
       "Artículo segundo. Modificación del Real Decreto 225/200"
+    ],
+    [
+      "BOE-A-2009-16772",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "arancel": [
@@ -32957,6 +33011,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title2",
       "art-2",
       "Artículo 2. Identificación."
+    ],
+    [
+      "BOE-A-2009-14788",
+      "title8",
+      "art-135",
+      "Artículo 135. Composición."
     ]
   ],
   "art": [
@@ -38319,6 +38379,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title2",
       "art-14",
       "Artículo 14. Reordenación de la actividad de Loterías y"
+    ],
+    [
+      "BOE-A-2008-20802",
+      "title1",
+      "articulo-quinto-modificacion-de-la-ley-37-1992-de-28-de-dici",
+      "Artículo quinto. Modificación de la Ley 37/1992, de 28 "
     ]
   ],
   "arrendados": [
@@ -38561,6 +38627,18 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title4",
       "art-21",
       "Artículo 21. Modificación de la Ley 16/1987, de 30 de j"
+    ],
+    [
+      "BOE-A-2008-20802",
+      "title1",
+      "articulo-quinto-modificacion-de-la-ley-37-1992-de-28-de-dici",
+      "Artículo quinto. Modificación de la Ley 37/1992, de 28 "
+    ],
+    [
+      "BOE-A-2008-20802",
+      "title1",
+      "articulo-sexto-modificacion-de-la-ley-20-1991-de-7-de-junio-",
+      "Artículo sexto. Modificación de la Ley 20/1991, de 7 de"
     ]
   ],
   "arquitectonicas": [
@@ -38731,6 +38809,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-3",
       "Artículo 3. Ampliación del concepto de rehabilitación e"
+    ],
+    [
+      "BOE-A-2009-17001",
+      "title2",
+      "art-9",
+      "Artículo 9. Tipos de obras, equipamiento y otras invers"
     ]
   ],
   "arrendada": [
@@ -39117,6 +39201,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title3",
       "art-11",
       "Artículo 11. Beneficiarios."
+    ],
+    [
+      "BOE-A-2009-18733",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-29-1994-de-24-de-nov",
+      "Artículo primero. Modificación de la Ley 29/1994, de 24"
     ]
   ],
   "argumento": [
@@ -42587,6 +42677,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-9",
       "Artículo 9. Definición de referentes temáticos para los"
+    ],
+    [
+      "BOE-A-2009-11932",
+      "title2",
+      "art-11",
+      "Artículo 11. Obligaciones que entraña la autorización."
     ]
   ],
   "archivarse": [
@@ -42655,6 +42751,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title4",
       "art-90",
       "Artículo 90. Registro de inspecciones."
+    ],
+    [
+      "BOE-A-2009-3145",
+      "title5",
+      "art-30",
+      "Artículo 30. Denuncia de infracción aeronáutica."
     ]
   ],
   "armado": [
@@ -43541,6 +43643,24 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2009-17606",
+      "title9",
+      "art-33",
+      "Artículo 33. Tarjeta de implantación."
+    ],
+    [
+      "BOE-A-2009-17607",
+      "title9",
+      "art-29",
+      "Artículo 29. Tarjeta de implantación."
+    ],
+    [
+      "BOE-A-2009-14788",
+      "title4",
+      "art-57",
+      "Artículo 57. Instrucción del procedimiento."
     ]
   ],
   "arbitrariedad": [
@@ -50591,6 +50711,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title2",
       "art-5",
       "Artículo 5. Actuaciones subvencionables."
+    ],
+    [
+      "BOE-A-2008-20751",
+      "title2",
+      "art-60",
+      "Artículo 60. Financiación de la rehabilitación de edifi"
     ]
   ],
   "artificiosos": [
@@ -51485,6 +51611,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-29-1994-de-24-de-nov",
       "Artículo primero. Modificación de la Ley 29/1994, de 24"
+    ],
+    [
+      "BOE-A-2009-18733",
+      "title1",
+      "articulo-segundo-modificacion-de-la-ley-1-2000-de-7-de-enero",
+      "Artículo segundo. Modificación de la Ley 1/2000, de 7 d"
     ]
   ],
   "arrendaticia": [
@@ -51751,6 +51883,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-19",
       "Artículo 19. Moratoria de deuda hipotecaria."
+    ],
+    [
+      "BOE-A-2009-18733",
+      "title1",
+      "articulo-segundo-modificacion-de-la-ley-1-2000-de-7-de-enero",
+      "Artículo segundo. Modificación de la Ley 1/2000, de 7 d"
     ]
   ],
   "arbol": [
@@ -54821,6 +54959,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title4",
       "art-83",
       "Artículo 83. Almacenes de productos terminados."
+    ],
+    [
+      "BOE-A-2009-15439",
+      "title1",
+      "art-4",
+      "Artículo 4. Objetivos del Fondo y principios que lo ins"
     ]
   ],
   "arrendar": [
@@ -54979,6 +55123,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title3",
       "art-11",
       "Artículo 11. Beneficiarios."
+    ],
+    [
+      "BOE-A-2009-14788",
+      "title7",
+      "art-90",
+      "Artículo 90. Competencia y procedimiento"
     ]
   ],
   "arrendando": [
@@ -57887,6 +58037,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title7",
       "art-115",
       "Artículo 115. Garantía de financiación de los servicios"
+    ],
+    [
+      "BOE-A-2009-5129",
+      "title1",
+      "art-3",
+      "Artículo 3. Responsabilidades de los operadores de expl"
     ]
   ],
   "arreglados": [
@@ -59061,6 +59217,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title4",
       "art-23",
       "Artículo 23. Derecho de acceso a documentos y archivos."
+    ],
+    [
+      "BOE-A-2009-441",
+      "title1",
+      "art-4",
+      "Artículo 4. Instrucción del procedimiento y resolución."
     ]
   ],
   "archivisticos": [
@@ -60357,6 +60519,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title2",
       "art-7",
       "Artículo 7. Manipulaciones permitidas."
+    ],
+    [
+      "BOE-A-2009-16772",
+      "title1",
+      "art-6",
+      "Artículo 6. Medidas para prevenir o limitar las entrada"
     ]
   ],
   "arm": [
@@ -60715,6 +60883,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title3",
       "art-9",
       "Artículo 9. Objetivos generales."
+    ],
+    [
+      "BOE-A-2009-18476",
+      "title2",
+      "art-5",
+      "Artículo 5. Competencias profesionales, personales y so"
     ]
   ],
   "arpsis": [
@@ -60745,6 +60919,30 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title18",
       "art-39-9",
       "Artículo 39. Condiciones generales de los vertidos."
+    ],
+    [
+      "BOE-A-2008-20751",
+      "title2",
+      "art-50",
+      "Artículo 50. Condiciones de las áreas de renovación urb"
+    ],
+    [
+      "BOE-A-2008-20751",
+      "title2",
+      "art-51",
+      "Artículo 51. Condiciones generales de los beneficiarios"
+    ],
+    [
+      "BOE-A-2008-20751",
+      "title2",
+      "art-52",
+      "Artículo 52. Financiación de las actuaciones protegidas"
+    ],
+    [
+      "BOE-A-2008-20751",
+      "title2",
+      "art-53",
+      "Artículo 53. Precios máximos y financiación de la adqui"
     ]
   ],
   "arrastradas": [
@@ -61809,6 +62007,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title3",
       "art-9",
       "Artículo 9. Objetivos generales."
+    ],
+    [
+      "BOE-A-2009-18476",
+      "title2",
+      "art-5",
+      "Artículo 5. Competencias profesionales, personales y so"
     ]
   ],
   "arpcc": [
@@ -61981,6 +62185,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-6",
       "Artículo 6. Creación de nueva plaza."
+    ],
+    [
+      "BOE-A-2009-2552",
+      "title2",
+      "art-1",
+      "Artículo 1. Naturaleza."
     ]
   ],
   "ard": [
@@ -63727,6 +63937,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title2",
       "art-5",
       "Artículo 5. Operaciones de congelación, descongelación "
+    ],
+    [
+      "BOE-A-2009-2029",
+      "title3",
+      "art-21",
+      "Artículo 21. La zona de conservación y custodia de cadá"
     ]
   ],
   "arados": [
@@ -63909,6 +64125,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title33",
       "art-20-6",
       "Artículo 20. Cargaderos."
+    ],
+    [
+      "BOE-A-2009-17606",
+      "title3",
+      "art-11",
+      "Artículo 11. Clasificación."
     ]
   ],
   "artesanias": [
@@ -64179,6 +64401,124 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title3",
       "art-17",
       "Artículo 17. Objeto y requisitos."
+    ]
+  ],
+  "articulares": [
+    [
+      "BOE-A-2009-17606",
+      "title3",
+      "art-11",
+      "Artículo 11. Clasificación."
+    ]
+  ],
+  "arrendara": [
+    [
+      "BOE-A-2008-20751",
+      "title1",
+      "art-10",
+      "Artículo 10. Precios máximos de las viviendas protegida"
+    ]
+  ],
+  "arus": [
+    [
+      "BOE-A-2008-20751",
+      "title2",
+      "art-21",
+      "Artículo 21. Ejes básicos y programas del Plan."
+    ],
+    [
+      "BOE-A-2008-20751",
+      "title2",
+      "art-49",
+      "Artículo 49. Objeto del programa."
+    ],
+    [
+      "BOE-A-2008-20751",
+      "title2",
+      "art-50",
+      "Artículo 50. Condiciones de las áreas de renovación urb"
+    ],
+    [
+      "BOE-A-2008-20751",
+      "title2",
+      "art-52",
+      "Artículo 52. Financiación de las actuaciones protegidas"
+    ],
+    [
+      "BOE-A-2008-20751",
+      "title2",
+      "art-59",
+      "Artículo 59. Financiación de las actuaciones protegidas"
+    ],
+    [
+      "BOE-A-2008-20751",
+      "title2",
+      "art-63",
+      "Artículo 63. Ayudas en la promoción de viviendas proteg"
+    ]
+  ],
+  "aris": [
+    [
+      "BOE-A-2008-20751",
+      "title2",
+      "art-21",
+      "Artículo 21. Ejes básicos y programas del Plan."
+    ],
+    [
+      "BOE-A-2008-20751",
+      "title2",
+      "art-45",
+      "Artículo 45. Objeto del programa."
+    ],
+    [
+      "BOE-A-2008-20751",
+      "title2",
+      "art-46",
+      "Artículo 46. Condiciones de las áreas de rehabilitación"
+    ],
+    [
+      "BOE-A-2008-20751",
+      "title2",
+      "art-48",
+      "Artículo 48. Financiación de las actuaciones protegidas"
+    ],
+    [
+      "BOE-A-2008-20751",
+      "title2",
+      "art-59",
+      "Artículo 59. Financiación de las actuaciones protegidas"
+    ],
+    [
+      "BOE-A-2008-20751",
+      "title2",
+      "art-63",
+      "Artículo 63. Ayudas en la promoción de viviendas proteg"
+    ]
+  ],
+  "ari": [
+    [
+      "BOE-A-2008-20751",
+      "title2",
+      "art-45",
+      "Artículo 45. Objeto del programa."
+    ],
+    [
+      "BOE-A-2008-20751",
+      "title2",
+      "art-46",
+      "Artículo 46. Condiciones de las áreas de rehabilitación"
+    ],
+    [
+      "BOE-A-2008-20751",
+      "title2",
+      "art-47",
+      "Artículo 47. Condiciones generales de los beneficiarios"
+    ],
+    [
+      "BOE-A-2008-20751",
+      "title2",
+      "art-48",
+      "Artículo 48. Financiación de las actuaciones protegidas"
     ]
   ]
 };

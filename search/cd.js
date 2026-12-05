@@ -129,6 +129,12 @@ window.BOE_SEARCH_SHARDS["cd"] = {
       "title1",
       "art-3",
       "Artículo 3. Composición."
+    ],
+    [
+      "BOE-A-2009-1111",
+      "title1",
+      "art-6",
+      "Artículo 6. Procedimiento."
     ]
   ],
   "cdgae": [

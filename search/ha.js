@@ -12881,6 +12881,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title7",
       "art-43",
       "Artículo 43. Aspectos generales de las inspecciones."
+    ],
+    [
+      "BOE-A-2009-2029",
+      "title3",
+      "art-17",
+      "Artículo 17. La autopsia judicial."
     ]
   ],
   "halle": [
@@ -15005,6 +15011,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2009-2552",
+      "title3",
+      "art-8",
+      "Artículo 8. Procedimiento de cobertura de vacantes."
     ]
   ],
   "hacerlo": [
@@ -16803,6 +16815,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title1",
       "articulo-unico-modificacion-del-texto-articulado-de-la-ley-s",
       "Artículo único. Modificación del texto articulado de la"
+    ],
+    [
+      "BOE-A-2009-9481",
+      "title2",
+      "art-3",
+      "Artículo 3. Deberes de los titulares de un permiso o de"
     ]
   ],
   "halla": [
@@ -19221,6 +19239,24 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title1",
       "articulo-tercero-modificacion-de-la-ley-38-1992-de-28-de-dic",
       "Artículo tercero. Modificación de la Ley 38/1992, de 28"
+    ],
+    [
+      "BOE-A-2009-4724",
+      "title2",
+      "art-5",
+      "Artículo 5. Períodos mínimos de cotización."
+    ],
+    [
+      "BOE-A-2009-4724",
+      "title2",
+      "art-9",
+      "Artículo 9. Opción en favor del otro progenitor."
+    ],
+    [
+      "BOE-A-2009-2073",
+      "title6",
+      "art-19",
+      "Artículo 19. Cancelación de inscripciones de antecedent"
     ]
   ],
   "habilitante": [
@@ -26091,6 +26127,18 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title1",
       "art-13",
       "Artículo 13. Actuaciones de restauración forestal y med"
+    ],
+    [
+      "BOE-A-2009-10221",
+      "title1",
+      "art-2",
+      "Artículo 2. Funciones."
+    ],
+    [
+      "BOE-A-2009-10221",
+      "title1",
+      "art-3",
+      "Artículo 3. Composición."
     ]
   ],
   "habitadas": [
@@ -30433,6 +30481,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title2",
       "art-16",
       "Artículo 16. Formación pedagógica y didáctica del profe"
+    ],
+    [
+      "BOE-A-2008-20751",
+      "title1",
+      "art-13",
+      "Artículo 13. Ayudas financieras del Plan."
     ]
   ],
   "habilita": [
@@ -31693,6 +31747,18 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title1",
       "articulo-unico-modificacion-del-texto-articulado-de-la-ley-s",
       "Artículo único. Modificación del texto articulado de la"
+    ],
+    [
+      "BOE-A-2009-10751",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-24-1988-de-28-de-jul",
+      "Artículo primero. Modificación de la Ley 24/1988, de 28"
+    ],
+    [
+      "BOE-A-2009-10751",
+      "title1",
+      "articulo-segundo-modificacion-de-la-ley-26-1988-de-29-de-jul",
+      "Artículo segundo. Modificación de la Ley 26/1988, de 29"
     ]
   ],
   "habil": [
@@ -33287,6 +33353,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title5",
       "art-19",
       "Artículo 19. Modificación del Real Decreto 178/2004, de"
+    ],
+    [
+      "BOE-A-2009-6856",
+      "title2",
+      "art-12",
+      "Artículo 12. Aplicación prevista en la disposición adic"
     ]
   ],
   "hacersele": [
@@ -33621,6 +33693,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title3",
       "art-9",
       "Artículo 9. Funcionamiento."
+    ],
+    [
+      "BOE-A-2008-20802",
+      "title1",
+      "articulo-octavo-modificacion-de-la-ley-38-1992-de-28-de-dici",
+      "Artículo octavo. Modificación de la Ley 38/1992, de 28 "
     ]
   ],
   "habituales": [
@@ -36683,6 +36761,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title2",
       "art-21",
       "Artículo 21. Adopción de acuerdos. Acta del Consejo."
+    ],
+    [
+      "BOE-A-2009-9481",
+      "title2",
+      "art-21",
+      "Artículo 21. Permisos válidos para conducir en España."
     ]
   ],
   "habidas": [
@@ -36961,6 +37045,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title4",
       "art-42",
       "Artículo 42. Eliminación de resultados por operaciones "
+    ],
+    [
+      "BOE-A-2008-20802",
+      "title1",
+      "articulo-primero-modificacion-del-texto-refundido-de-la-ley-",
+      "Artículo primero. Modificación del Texto Refundido de l"
     ]
   ],
   "haberle": [
@@ -42349,6 +42439,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title2",
       "art-6",
       "Artículo 6. Infracciones derivadas del Reglamento (CE) "
+    ],
+    [
+      "BOE-A-2009-4724",
+      "title2",
+      "art-8",
+      "Artículo 8. Nacimiento, duración y extinción del derech"
     ]
   ],
   "hallarse": [
@@ -43727,6 +43823,30 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title9",
       "art-37",
       "Artículo 37. Objeto del programa."
+    ],
+    [
+      "BOE-A-2008-20751",
+      "title2",
+      "art-45",
+      "Artículo 45. Objeto del programa."
+    ],
+    [
+      "BOE-A-2008-20751",
+      "title2",
+      "art-48",
+      "Artículo 48. Financiación de las actuaciones protegidas"
+    ],
+    [
+      "BOE-A-2008-20751",
+      "title2",
+      "art-50",
+      "Artículo 50. Condiciones de las áreas de renovación urb"
+    ],
+    [
+      "BOE-A-2008-20751",
+      "title2",
+      "art-54",
+      "Artículo 54. Objeto del programa."
     ]
   ],
   "habilitara": [
@@ -45401,6 +45521,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title6",
       "art-81",
       "Artículo 81. Agrupaciones de agricultores productores d"
+    ],
+    [
+      "BOE-A-2009-6646",
+      "title1",
+      "art-11",
+      "Artículo 11. Tratamiento y honores."
     ]
   ],
   "habersela": [
@@ -46191,6 +46317,30 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title3",
       "art-30",
       "Artículo 30. Informes preceptivos y verificación."
+    ],
+    [
+      "BOE-A-2009-9481",
+      "title2",
+      "art-1",
+      "Artículo 1. El permiso y la licencia de conducción."
+    ],
+    [
+      "BOE-A-2009-3145",
+      "title4",
+      "art-14",
+      "Artículo 14. Actuaciones inspectoras de control normati"
+    ],
+    [
+      "BOE-A-2009-3145",
+      "title4",
+      "art-28",
+      "Artículo 28. Valor de la documentación."
+    ],
+    [
+      "BOE-A-2009-3145",
+      "title5",
+      "art-41",
+      "Artículo 41. Falta de subsanación de las deficiencias, "
     ]
   ],
   "haberlos": [
@@ -46699,6 +46849,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title7",
       "art-44",
       "Artículo 44. Contenido de las acciones de gestión de in"
+    ],
+    [
+      "BOE-A-2008-20802",
+      "title1",
+      "articulo-octavo-modificacion-de-la-ley-38-1992-de-28-de-dici",
+      "Artículo octavo. Modificación de la Ley 38/1992, de 28 "
     ]
   ],
   "habida": [
@@ -47583,6 +47739,24 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title4",
       "art-15",
       "Artículo 15. Correspondencia de los módulos profesional"
+    ],
+    [
+      "BOE-A-2009-18476",
+      "title4",
+      "art-15",
+      "Artículo 15. Correspondencia de los módulos profesional"
+    ],
+    [
+      "BOE-A-2009-17606",
+      "title3",
+      "art-11",
+      "Artículo 11. Clasificación."
+    ],
+    [
+      "BOE-A-2009-17606",
+      "title6",
+      "art-23",
+      "Artículo 23. Contenido de la comunicación."
     ]
   ],
   "hallan": [
@@ -48453,6 +48627,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title4",
       "art-55",
       "Artículo 55. Sanciones."
+    ],
+    [
+      "BOE-A-2009-16482",
+      "title2",
+      "art-6",
+      "Artículo 6. Validez del certificado."
     ]
   ],
   "habidos": [
@@ -48737,6 +48917,18 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title7",
       "art-80",
       "Artículo 80. Estado de cambios en el patrimonio neto co"
+    ],
+    [
+      "BOE-A-2009-14788",
+      "title3",
+      "art-13",
+      "Artículo 13. Cuenta general del abintestato."
+    ],
+    [
+      "BOE-A-2009-14788",
+      "title4",
+      "art-62",
+      "Artículo 62. Inicio del procedimiento."
     ]
   ],
   "habria": [
@@ -51119,6 +51311,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title4",
       "art-21",
       "Artículo 21. Modificación de la Ley 16/1987, de 30 de j"
+    ],
+    [
+      "BOE-A-2009-3145",
+      "title3",
+      "art-12",
+      "Artículo 12. Acreditación del personal actuario frente "
     ]
   ],
   "habilitaba": [
@@ -53365,6 +53563,24 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title6",
       "art-21",
       "Artículo 21. Régimen de participaciones significativas."
+    ],
+    [
+      "BOE-A-2009-10751",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-24-1988-de-28-de-jul",
+      "Artículo primero. Modificación de la Ley 24/1988, de 28"
+    ],
+    [
+      "BOE-A-2009-10751",
+      "title1",
+      "articulo-segundo-modificacion-de-la-ley-26-1988-de-29-de-jul",
+      "Artículo segundo. Modificación de la Ley 26/1988, de 29"
+    ],
+    [
+      "BOE-A-2009-10751",
+      "title1",
+      "articulo-tercero-modificacion-del-texto-refundido-de-la-ley-",
+      "Artículo tercero. Modificación del Texto Refundido de l"
     ]
   ],
   "habitaria": [
@@ -54015,6 +54231,18 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title1",
       "articulo-tercero-modificacion-de-la-ley-38-1992-de-28-de-dic",
       "Artículo tercero. Modificación de la Ley 38/1992, de 28"
+    ],
+    [
+      "BOE-A-2009-4724",
+      "title2",
+      "art-10",
+      "Artículo 10. Maternidad, incapacidad temporal y extinci"
+    ],
+    [
+      "BOE-A-2009-4724",
+      "title2",
+      "art-21",
+      "Artículo 21. Solicitud de la prestación económica por m"
     ]
   ],
   "habitacional": [
@@ -54434,6 +54662,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
     ],
     [
       "BOE-A-2013-5941",
+      "title1",
+      "articulo-segundo-modificacion-de-la-ley-1-2000-de-7-de-enero",
+      "Artículo segundo. Modificación de la Ley 1/2000, de 7 d"
+    ],
+    [
+      "BOE-A-2009-18733",
       "title1",
       "articulo-segundo-modificacion-de-la-ley-1-2000-de-7-de-enero",
       "Artículo segundo. Modificación de la Ley 1/2000, de 7 d"
@@ -56521,6 +56755,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title6",
       "art-93",
       "Artículo 93. Tasas en materia de Telecomunicaciones."
+    ],
+    [
+      "BOE-A-2009-11932",
+      "title2",
+      "art-19",
+      "Artículo 19. Programa de Protección Radiológica."
     ]
   ],
   "hayase": [
@@ -56657,6 +56897,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title3",
       "art-12",
       "Artículo 12. Modificación del límite de ingresos de la "
+    ],
+    [
+      "BOE-A-2008-20751",
+      "title2",
+      "art-54",
+      "Artículo 54. Objeto del programa."
     ]
   ],
   "hablado": [
@@ -57285,6 +57531,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2009-9481",
+      "title3",
+      "art-48",
+      "Artículo 48. Prueba de control de aptitudes y comportam"
     ]
   ],
   "haciendolas": [
@@ -57601,6 +57853,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title33",
       "art-483",
       "Artículo 483."
+    ],
+    [
+      "BOE-A-2009-2073",
+      "title6",
+      "art-20",
+      "Artículo 20. Cómputo del plazo de cancelación de inscri"
     ]
   ],
   "haciendola": [

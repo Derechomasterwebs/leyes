@@ -2285,6 +2285,18 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y ámbito de aplicación de la disposi"
+    ],
+    [
+      "BOE-A-2009-3673",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2009-3673",
+      "title1",
+      "art-2",
+      "Artículo 2. Determinación, comunicación y acreditación "
     ]
   ],
   "lugares": [
@@ -6467,6 +6479,12 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title1",
       "articulo-unico-modificacion-del-texto-articulado-de-la-ley-s",
       "Artículo único. Modificación del texto articulado de la"
+    ],
+    [
+      "BOE-A-2009-2552",
+      "title3",
+      "art-19",
+      "Artículo 19. Responsabilidad de los autores de las obra"
     ]
   ],
   "lucrativas": [
@@ -7069,6 +7087,12 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title3",
       "art-10",
       "Artículo 10. Funciones del servicio de dirección en la "
+    ],
+    [
+      "BOE-A-2009-2552",
+      "title3",
+      "art-16",
+      "Artículo 16. Obligaciones de los Académicos Correspondi"
     ]
   ],
   "lucernarios": [
@@ -8433,6 +8457,14 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title4",
       "art-48",
       "Artículo 48. Adquisición a terceros de pasivos financie"
+    ]
+  ],
+  "lumen": [
+    [
+      "BOE-A-2009-2552",
+      "title2",
+      "art-2",
+      "Artículo 2. Emblema."
     ]
   ]
 };

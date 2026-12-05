@@ -135,6 +135,12 @@ window.BOE_SEARCH_SHARDS["fc"] = {
       "title1",
       "articulo-segundo-modificacion-del-real-decreto-1460-2009-de-",
       "Artículo segundo. Modificación del Real Decreto 1460/20"
+    ],
+    [
+      "BOE-A-2009-15439",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "fcr": [

@@ -10931,6 +10931,42 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-4",
       "Artículo 4. Título de Graduado o Graduada Artes Plástic"
+    ],
+    [
+      "BOE-A-2009-9481",
+      "title2",
+      "art-7",
+      "Artículo 7. Requisitos para obtener un permiso o una li"
+    ],
+    [
+      "BOE-A-2009-4724",
+      "title2",
+      "art-11",
+      "Artículo 11. Denegación, anulación y suspensión del der"
+    ],
+    [
+      "BOE-A-2009-4724",
+      "title2",
+      "art-18",
+      "Artículo 18. Denegación, anulación y suspensión del der"
+    ],
+    [
+      "BOE-A-2009-4724",
+      "title3",
+      "art-28",
+      "Artículo 28. Denegación, anulación y suspensión del der"
+    ],
+    [
+      "BOE-A-2009-4724",
+      "title4",
+      "art-36",
+      "Artículo 36. Reconocimiento, denegación, anulación y su"
+    ],
+    [
+      "BOE-A-2009-4724",
+      "title4",
+      "art-44",
+      "Artículo 44. Reconocimiento, denegación, anulación y su"
     ]
   ],
   "anteproyecto": [
@@ -14155,6 +14191,18 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title5",
       "art-150",
       "Artículo 150. Asistencia financiera para la adquisición"
+    ],
+    [
+      "BOE-A-2009-2029",
+      "title3",
+      "art-17",
+      "Artículo 17. La autopsia judicial."
+    ],
+    [
+      "BOE-A-2009-2073",
+      "title6",
+      "art-23",
+      "Artículo 23. Cancelación de las inscripciones de rebeld"
     ]
   ],
   "anulacion": [
@@ -15825,6 +15873,18 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title3",
       "art-10",
       "Artículo 10. Bonificaciones de cuotas por la contrataci"
+    ],
+    [
+      "BOE-A-2009-9481",
+      "title3",
+      "art-49",
+      "Artículo 49. Prueba de control de aptitudes y comportam"
+    ],
+    [
+      "BOE-A-2009-2552",
+      "title5",
+      "art-44",
+      "Artículo 44. Casos en que las Juntas extraordinarias se"
     ]
   ],
   "analizar": [
@@ -16933,6 +16993,18 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title2",
       "art-5",
       "Artículo 5. El Servicio Público de Empleo Estatal."
+    ],
+    [
+      "BOE-A-2009-14788",
+      "title7",
+      "art-127",
+      "Artículo 127. Procedimiento."
+    ],
+    [
+      "BOE-A-2009-9043",
+      "title1",
+      "art-1",
+      "Artículo 1. Normas técnicas de diseño y operación de ae"
     ]
   ],
   "animo": [
@@ -18641,6 +18713,30 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-10",
       "Artículo 10. El Comité Técnico Permanente."
+    ],
+    [
+      "BOE-A-2009-14788",
+      "title3",
+      "art-32",
+      "Artículo 32. Apertura de proposiciones y adjudicación."
+    ],
+    [
+      "BOE-A-2009-14788",
+      "title6",
+      "art-87",
+      "Artículo 87. Apertura de sobres."
+    ],
+    [
+      "BOE-A-2009-14788",
+      "title7",
+      "art-114",
+      "Artículo 114. Apertura de proposiciones y adjudicación."
+    ],
+    [
+      "BOE-A-2009-9043",
+      "title2",
+      "art-17",
+      "Artículo 17. Instrucción y resolución del expediente."
     ]
   ],
   "anticipar": [
@@ -21469,6 +21565,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title6",
       "art-134",
       "Artículo 134. Registros."
+    ],
+    [
+      "BOE-A-2009-14788",
+      "title3",
+      "art-11",
+      "Artículo 11. Excepción de venta de bienes del caudal he"
     ]
   ],
   "anomalias": [
@@ -24473,6 +24575,18 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
       "Artículo único. Modificación de la Ley 22/2003, de 9 de"
+    ],
+    [
+      "BOE-A-2009-2073",
+      "title6",
+      "art-22",
+      "Artículo 22. Cancelación de inscripciones de medidas ca"
+    ],
+    [
+      "BOE-A-2009-2073",
+      "title6",
+      "art-28",
+      "Artículo 28. Cancelación de inscripciones de sentencias"
     ]
   ],
   "anuncio": [
@@ -25509,6 +25623,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title6",
       "art-46",
       "Artículo 46. Régimen disciplinario."
+    ],
+    [
+      "BOE-A-2009-10220",
+      "title1",
+      "art-3",
+      "Artículo 3. Funciones."
     ]
   ],
   "anulados": [
@@ -41197,6 +41317,54 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title4",
       "art-41",
       "Artículo 41. Limitación del señalamiento inicial de las"
+    ],
+    [
+      "BOE-A-2009-5129",
+      "title1",
+      "art-4",
+      "Artículo 4. Información sobre la cadena alimentaria. [A"
+    ],
+    [
+      "BOE-A-2008-20802",
+      "title1",
+      "articulo-septimo-modificacion-del-texto-refundido-de-la-ley-",
+      "Artículo séptimo. Modificación del Texto Refundido de l"
+    ],
+    [
+      "BOE-A-2008-20751",
+      "title1",
+      "art-5",
+      "Artículo 5. Destino y ocupación de las viviendas. Limit"
+    ],
+    [
+      "BOE-A-2008-20751",
+      "title1",
+      "art-8",
+      "Artículo 8. Superficies mínima y máxima de las vivienda"
+    ],
+    [
+      "BOE-A-2008-20751",
+      "title1",
+      "art-10",
+      "Artículo 10. Precios máximos de las viviendas protegida"
+    ],
+    [
+      "BOE-A-2008-20751",
+      "title2",
+      "art-27",
+      "Artículo 27. Financiación de la promoción de viviendas "
+    ],
+    [
+      "BOE-A-2008-20751",
+      "title2",
+      "art-28",
+      "Artículo 28. Financiación de la promoción de viviendas "
+    ],
+    [
+      "BOE-A-2008-20751",
+      "title2",
+      "art-59",
+      "Artículo 59. Financiación de las actuaciones protegidas"
     ]
   ],
   "antiguo": [
@@ -41811,6 +41979,36 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title3",
       "art-5",
       "Artículo 5. Ceremonial para recibir y despedir a la Ban"
+    ],
+    [
+      "BOE-A-2009-2508",
+      "title3",
+      "art-5",
+      "Artículo 5. Órganos de evaluación y sus funciones."
+    ],
+    [
+      "BOE-A-2009-2552",
+      "title2",
+      "art-2",
+      "Artículo 2. Emblema."
+    ],
+    [
+      "BOE-A-2009-2552",
+      "title4",
+      "art-22",
+      "Artículo 22. Comisiones."
+    ],
+    [
+      "BOE-A-2009-2552",
+      "title4",
+      "art-34",
+      "Artículo 34. Elección de cargos directivos."
+    ],
+    [
+      "BOE-A-2009-2552",
+      "title5",
+      "art-46",
+      "Artículo 46. Régimen de sustitución de los cargos direc"
     ]
   ],
   "analoga": [
@@ -44027,6 +44225,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title15",
       "art-521",
       "Artículo 521. Participación a distancia."
+    ],
+    [
+      "BOE-A-2008-20751",
+      "title2",
+      "art-66",
+      "Artículo 66. Financiación de las actuaciones protegidas"
     ]
   ],
   "analogo": [
@@ -45021,6 +45225,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title2",
       "art-7",
       "Artículo 7. Medidas excepcionales de carácter social y "
+    ],
+    [
+      "BOE-A-2009-4724",
+      "title2",
+      "art-5",
+      "Artículo 5. Períodos mínimos de cotización."
     ]
   ],
   "anticipado": [
@@ -48609,6 +48819,18 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "articulo-unico-modificacion-del-texto-articulado-de-la-ley-s",
       "Artículo único. Modificación del texto articulado de la"
+    ],
+    [
+      "BOE-A-2009-14788",
+      "title3",
+      "art-12",
+      "Artículo 12. Enajenación de bienes y derechos."
+    ],
+    [
+      "BOE-A-2009-2073",
+      "title3",
+      "art-9",
+      "Artículo 9. Información contenida en la inscripción de "
     ]
   ],
   "anejas": [
@@ -50109,6 +50331,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title4",
       "art-89",
       "Artículo 89. Frecuencia de las inspecciones."
+    ],
+    [
+      "BOE-A-2009-17606",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "analizadas": [
@@ -50435,6 +50663,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title4",
       "art-10",
       "Artículo 10. Tramitación de las quejas."
+    ],
+    [
+      "BOE-A-2009-15439",
+      "title4",
+      "art-15",
+      "Artículo 15. Valoración y aprobación de las propuestas."
     ]
   ],
   "antieconomica": [
@@ -51163,6 +51397,18 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title5",
       "art-117",
       "Artículo 117. Sustitución de títulos."
+    ],
+    [
+      "BOE-A-2009-2552",
+      "title3",
+      "art-8",
+      "Artículo 8. Procedimiento de cobertura de vacantes."
+    ],
+    [
+      "BOE-A-2009-2552",
+      "title3",
+      "art-9",
+      "Artículo 9. Toma de posesión de los Académicos de Númer"
     ]
   ],
   "anadido": [
@@ -53009,6 +53255,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title8",
       "art-255",
       "Artículo 255. Separación de partidas."
+    ],
+    [
+      "BOE-A-2009-16109",
+      "title1",
+      "art-3",
+      "Artículo 3. Ingredientes y criterios de pureza."
     ]
   ],
   "anunciados": [
@@ -53459,6 +53711,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2009-17606",
+      "title11",
+      "art-38",
+      "Artículo 38. Publicidad y promoción de los productos."
     ]
   ],
   "antecedente": [
@@ -54397,6 +54655,18 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title3",
       "art-27",
       "Artículo 27. Evaluaciones para el ascenso."
+    ],
+    [
+      "BOE-A-2009-2508",
+      "title3",
+      "art-4",
+      "Artículo 4. Normas generales."
+    ],
+    [
+      "BOE-A-2009-2508",
+      "title4",
+      "art-24",
+      "Artículo 24. Evaluaciones para el ascenso por el sistem"
     ]
   ],
   "antiguedades": [
@@ -54699,6 +54969,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title4",
       "art-23",
       "Artículo 23. Modificación de la Ley 37/1992, de 28 de d"
+    ],
+    [
+      "BOE-A-2009-2552",
+      "title4",
+      "art-32",
+      "Artículo 32. Anticuario."
     ]
   ],
   "anuarios": [
@@ -55461,6 +55737,18 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title2",
       "art-8",
       "Artículo 8. Plazos de vigencia de la línea financiera."
+    ],
+    [
+      "BOE-A-2009-6856",
+      "title1",
+      "art-5",
+      "Artículo 5. Plazo de amortización de la operación de en"
+    ],
+    [
+      "BOE-A-2008-20751",
+      "title2",
+      "art-29",
+      "Artículo 29. Anticipo de las subvenciones."
     ]
   ],
   "anomalo": [
@@ -56583,6 +56871,18 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title5",
       "art-18",
       "Artículo 18. Centros de trasplante de órganos humanos: "
+    ],
+    [
+      "BOE-A-2009-17606",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2009-17607",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "anadira": [
@@ -57269,6 +57569,18 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title7",
       "art-112",
       "Artículo 112. Determinación de las entregas a cuenta."
+    ],
+    [
+      "BOE-A-2009-17001",
+      "title2",
+      "art-16",
+      "Artículo 16. Justificación y última remesa de fondos."
+    ],
+    [
+      "BOE-A-2009-2508",
+      "title4",
+      "art-23",
+      "Artículo 23. Evaluaciones para el ascenso por el sistem"
     ]
   ],
   "anadirla": [
@@ -57807,6 +58119,18 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title3",
       "art-9",
       "Artículo 9. Objetivos generales."
+    ],
+    [
+      "BOE-A-2008-20802",
+      "title1",
+      "articulo-quinto-modificacion-de-la-ley-37-1992-de-28-de-dici",
+      "Artículo quinto. Modificación de la Ley 37/1992, de 28 "
+    ],
+    [
+      "BOE-A-2008-20802",
+      "title1",
+      "articulo-sexto-modificacion-de-la-ley-20-1991-de-7-de-junio-",
+      "Artículo sexto. Modificación de la Ley 20/1991, de 7 de"
     ]
   ],
   "angulo": [
@@ -58999,6 +59323,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title3",
       "art-50",
       "Artículo 50. Anotación y cancelación."
+    ],
+    [
+      "BOE-A-2009-14788",
+      "title3",
+      "art-10",
+      "Artículo 10. Administración de los bienes y derechos."
     ]
   ],
   "anotada": [
@@ -59139,6 +59469,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-3",
       "Artículo 3. Registro de empresas instaladoras de teleco"
+    ],
+    [
+      "BOE-A-2009-2073",
+      "title6",
+      "art-19",
+      "Artículo 19. Cancelación de inscripciones de antecedent"
     ]
   ],
   "antiguos": [
@@ -59519,6 +59855,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title3",
       "art-28",
       "Artículo 28. Traslado de talleres."
+    ],
+    [
+      "BOE-A-2009-2508",
+      "title3",
+      "art-5",
+      "Artículo 5. Órganos de evaluación y sus funciones."
     ]
   ],
   "andalucia": [
@@ -60899,6 +61241,18 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title4",
       "art-25",
       "Artículo 25. Normas generales en los actos militares."
+    ],
+    [
+      "BOE-A-2009-3145",
+      "title5",
+      "art-31",
+      "Artículo 31. Inicio del procedimiento de inspección de "
+    ],
+    [
+      "BOE-A-2009-2508",
+      "title4",
+      "art-26",
+      "Artículo 26. Evaluaciones y proceso selectivo para el a"
     ]
   ],
   "anuncie": [
@@ -61473,6 +61827,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-4",
       "Artículo 4. Producción de patata de siembra."
+    ],
+    [
+      "BOE-A-2009-1171",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "animacion": [
@@ -61799,6 +62159,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-1",
       "Artículo 1. Modificación del texto refundido de la Ley "
+    ],
+    [
+      "BOE-A-2009-13988",
+      "title5",
+      "art-9",
+      "Artículo 9. Obligaciones adicionales de servicio públic"
     ]
   ],
   "anule": [
@@ -63168,6 +63534,18 @@ window.BOE_SEARCH_SHARDS["an"] = {
     ],
     [
       "BOE-A-2009-19149",
+      "title3",
+      "art-9",
+      "Artículo 9. Objetivos generales."
+    ],
+    [
+      "BOE-A-2009-18476",
+      "title2",
+      "art-5",
+      "Artículo 5. Competencias profesionales, personales y so"
+    ],
+    [
+      "BOE-A-2009-18476",
       "title3",
       "art-9",
       "Artículo 9. Objetivos generales."
@@ -66141,6 +66519,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title9",
       "art-165",
       "Artículo 165. Transferencias sin autorización."
+    ],
+    [
+      "BOE-A-2009-4724",
+      "title2",
+      "art-9",
+      "Artículo 9. Opción en favor del otro progenitor."
     ]
   ],
   "andamios": [
@@ -68059,6 +68443,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title3",
       "art-6",
       "Artículo 6. Funciones."
+    ],
+    [
+      "BOE-A-2009-10751",
+      "title1",
+      "articulo-tercero-modificacion-del-texto-refundido-de-la-ley-",
+      "Artículo tercero. Modificación del Texto Refundido de l"
     ]
   ],
   "antedicho": [
@@ -68267,6 +68657,18 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title15",
       "art-529-9",
       "Artículo 529 unvicies. Publicación de información sobre"
+    ],
+    [
+      "BOE-A-2009-18733",
+      "title1",
+      "articulo-segundo-modificacion-de-la-ley-1-2000-de-7-de-enero",
+      "Artículo segundo. Modificación de la Ley 1/2000, de 7 d"
+    ],
+    [
+      "BOE-A-2009-2552",
+      "title5",
+      "art-45",
+      "Artículo 45. Juntas públicas."
     ]
   ],
   "anunciadores": [
@@ -69501,6 +69903,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2009-12937",
+      "title1",
+      "art-4",
+      "Artículo 4. Condiciones mínimas de las explotaciones po"
     ]
   ],
   "analizandolos": [
@@ -71107,6 +71515,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2009-16772",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "anunciadas": [
@@ -71769,6 +72183,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title6",
       "art-23",
       "Artículo 23. Libro Registro de informes."
+    ],
+    [
+      "BOE-A-2009-12937",
+      "title1",
+      "art-4",
+      "Artículo 4. Condiciones mínimas de las explotaciones po"
     ]
   ],
   "anzuelos": [
@@ -72435,6 +72855,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title2",
       "art-6",
       "Artículo 6. Fecha y frecuencia de las inspecciones técn"
+    ],
+    [
+      "BOE-A-2009-2073",
+      "title1",
+      "art-2",
+      "Artículo 2. Naturaleza del sistema de registros de apoy"
     ]
   ],
   "anverso": [
@@ -74165,6 +74591,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title3",
       "art-10-bis",
       "Artículo 10 bis. Filmoteca Española."
+    ],
+    [
+      "BOE-A-2009-13988",
+      "title5",
+      "art-9",
+      "Artículo 9. Obligaciones adicionales de servicio públic"
     ]
   ],
   "anticipe": [
@@ -74185,6 +74617,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-9",
       "Artículo 9. Beneficios por cuidados de hijos."
+    ],
+    [
+      "BOE-A-2008-20751",
+      "title2",
+      "art-29",
+      "Artículo 29. Anticipo de las subvenciones."
     ]
   ],
   "anonimo": [
@@ -74988,6 +75426,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
     ],
     [
       "BOE-A-2020-2109",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2009-17606",
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
@@ -76201,6 +76645,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title2",
       "art-7",
       "Artículo 7. Requisitos de bienestar animal de las explo"
+    ],
+    [
+      "BOE-A-2009-12937",
+      "title1",
+      "art-4",
+      "Artículo 4. Condiciones mínimas de las explotaciones po"
     ]
   ],
   "analgesicos": [
@@ -76661,6 +77111,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title2",
       "art-13",
       "Artículo 13. Derivados cárnicos marinado-adobados."
+    ],
+    [
+      "BOE-A-2009-2029",
+      "title3",
+      "art-9",
+      "Artículo 9. Procedimientos y modelos de recogida de dat"
     ]
   ],
   "androlla": [
@@ -77623,6 +78079,58 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-2",
       "Artículo 2. Composición."
+    ]
+  ],
+  "anexadas": [
+    [
+      "BOE-A-2009-10220",
+      "title1",
+      "art-4",
+      "Artículo 4. Discrepancias, sugerencias u observaciones."
+    ]
+  ],
+  "anticiparlas": [
+    [
+      "BOE-A-2009-4724",
+      "title4",
+      "art-36",
+      "Artículo 36. Reconocimiento, denegación, anulación y su"
+    ]
+  ],
+  "anticuario": [
+    [
+      "BOE-A-2009-2552",
+      "title4",
+      "art-21",
+      "Artículo 21. Cargos directivos y Junta de Gobierno."
+    ],
+    [
+      "BOE-A-2009-2552",
+      "title4",
+      "art-32",
+      "Artículo 32. Anticuario."
+    ],
+    [
+      "BOE-A-2009-2552",
+      "title5",
+      "art-46",
+      "Artículo 46. Régimen de sustitución de los cargos direc"
+    ]
+  ],
+  "antropometricos": [
+    [
+      "BOE-A-2009-2029",
+      "title3",
+      "art-29",
+      "Artículo 29. Las funciones generales del equipo «ante m"
+    ]
+  ],
+  "andigena": [
+    [
+      "BOE-A-2009-1171",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ]
 };

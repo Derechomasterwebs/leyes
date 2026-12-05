@@ -361,6 +361,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title2",
       "art-33",
       "Artículo 33. Facultades del titular de derechos de apro"
+    ],
+    [
+      "BOE-A-2009-3145",
+      "title5",
+      "art-35",
+      "Artículo 35. Alegaciones y pruebas."
     ]
   ],
   "totalidad": [
@@ -2647,6 +2653,24 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title4",
       "art-32",
       "Artículo 32. Izado y arriado de estandartes e insignias"
+    ],
+    [
+      "BOE-A-2009-4724",
+      "title2",
+      "art-3",
+      "Artículo 3. Beneficiarios."
+    ],
+    [
+      "BOE-A-2009-4724",
+      "title3",
+      "art-23",
+      "Artículo 23. Beneficiarios."
+    ],
+    [
+      "BOE-A-2009-4724",
+      "title4",
+      "art-34",
+      "Artículo 34. Cálculo de la prestación."
     ]
   ],
   "toxicas": [
@@ -3189,6 +3213,24 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title2",
       "art-5",
       "Artículo 5. Infracciones derivadas del Reglamento (CE) "
+    ],
+    [
+      "BOE-A-2009-18476",
+      "title2",
+      "art-8",
+      "Artículo 8. Prospectiva del título en el sector o secto"
+    ],
+    [
+      "BOE-A-2009-16772",
+      "title1",
+      "art-6",
+      "Artículo 6. Medidas para prevenir o limitar las entrada"
+    ],
+    [
+      "BOE-A-2009-9481",
+      "title3",
+      "art-43",
+      "Artículo 43. Pruebas a realizar."
     ]
   ],
   "totalmente": [
@@ -10417,6 +10459,24 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title3",
       "art-2",
       "Artículo 2. Composición."
+    ],
+    [
+      "BOE-A-2009-4724",
+      "title2",
+      "art-7",
+      "Artículo 7. Cálculo de la prestación."
+    ],
+    [
+      "BOE-A-2009-4724",
+      "title2",
+      "art-16",
+      "Artículo 16. Prestación económica."
+    ],
+    [
+      "BOE-A-2009-4724",
+      "title3",
+      "art-25",
+      "Artículo 25. Prestación económica."
     ]
   ],
   "tomaran": [
@@ -12927,6 +12987,54 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title2",
       "art-6",
       "Artículo 6. Infracciones derivadas del Reglamento (CE) "
+    ],
+    [
+      "BOE-A-2009-2029",
+      "title2",
+      "art-2",
+      "Artículo 2. Ámbito subjetivo de aplicación."
+    ],
+    [
+      "BOE-A-2009-2029",
+      "title2",
+      "art-3",
+      "Artículo 3. Funciones."
+    ],
+    [
+      "BOE-A-2009-2029",
+      "title3",
+      "art-28",
+      "Artículo 28. Equipos actuantes en la oficina «ante mort"
+    ],
+    [
+      "BOE-A-2009-2029",
+      "title3",
+      "art-30",
+      "Artículo 30. Actuación específica del médico-forense."
+    ],
+    [
+      "BOE-A-2009-2029",
+      "title3",
+      "art-31",
+      "Artículo 31. Actuación específica de los miembros de la"
+    ],
+    [
+      "BOE-A-2009-2029",
+      "title4",
+      "art-34",
+      "Artículo 34. Laboratorios."
+    ],
+    [
+      "BOE-A-2009-2029",
+      "title4",
+      "art-35",
+      "Artículo 35. Reparto de muestras."
+    ],
+    [
+      "BOE-A-2009-2029",
+      "title5",
+      "art-37",
+      "Artículo 37. Centro de Integración de Datos."
     ]
   ],
   "toponimos": [
@@ -13807,6 +13915,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title5",
       "art-50",
       "Artículo 50. Requisitos."
+    ],
+    [
+      "BOE-A-2009-16109",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "toman": [
@@ -15435,6 +15549,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title1",
       "art-1",
       "Artículo 1. Modificación de la Ley 58/2003, de 17 de di"
+    ],
+    [
+      "BOE-A-2008-20802",
+      "title1",
+      "articulo-noveno-bonificacion-en-el-impuesto-sobre-las-primas",
+      "Artículo noveno. Bonificación en el Impuesto sobre las "
     ]
   ],
   "tome": [
@@ -16645,6 +16765,18 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title2",
       "art-8",
       "Artículo 8. Prospectiva del título en el sector o secto"
+    ],
+    [
+      "BOE-A-2009-2552",
+      "title3",
+      "art-18",
+      "Artículo 18. Retribución por participación en trabajos "
+    ],
+    [
+      "BOE-A-2008-20802",
+      "title1",
+      "articulo-septimo-modificacion-del-texto-refundido-de-la-ley-",
+      "Artículo séptimo. Modificación del Texto Refundido de l"
     ]
   ],
   "toxicomanos": [
@@ -16880,6 +17012,18 @@ window.BOE_SEARCH_SHARDS["to"] = {
     ],
     [
       "BOE-A-2009-19149",
+      "title3",
+      "art-9",
+      "Artículo 9. Objetivos generales."
+    ],
+    [
+      "BOE-A-2009-18476",
+      "title2",
+      "art-5",
+      "Artículo 5. Competencias profesionales, personales y so"
+    ],
+    [
+      "BOE-A-2009-18476",
       "title3",
       "art-9",
       "Artículo 9. Objetivos generales."
@@ -19619,6 +19763,18 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title6",
       "art-93",
       "Artículo 93. Tasas en materia de Telecomunicaciones."
+    ],
+    [
+      "BOE-A-2009-18733",
+      "title1",
+      "articulo-segundo-modificacion-de-la-ley-1-2000-de-7-de-enero",
+      "Artículo segundo. Modificación de la Ley 1/2000, de 7 d"
+    ],
+    [
+      "BOE-A-2009-4724",
+      "title2",
+      "art-5",
+      "Artículo 5. Períodos mínimos de cotización."
     ]
   ],
   "toxicos": [
@@ -20077,6 +20233,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title4",
       "art-15",
       "Artículo 15. Modificación del Real Decreto 679/2006, de"
+    ],
+    [
+      "BOE-A-2009-2029",
+      "title3",
+      "art-17",
+      "Artículo 17. La autopsia judicial."
     ]
   ],
   "totalizacion": [
@@ -21549,6 +21711,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title6",
       "art-47",
       "Artículo 47. Modificación de la Ley 29/2006, de 26 de j"
+    ],
+    [
+      "BOE-A-2009-2029",
+      "title3",
+      "art-17",
+      "Artículo 17. La autopsia judicial."
     ]
   ],
   "tolerancias": [
@@ -22457,6 +22625,18 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title8",
       "art-132",
       "Artículo 132. Bases y tipos de cotización a la Segurida"
+    ],
+    [
+      "BOE-A-2009-4724",
+      "title2",
+      "art-3",
+      "Artículo 3. Beneficiarios."
+    ],
+    [
+      "BOE-A-2009-4724",
+      "title3",
+      "art-23",
+      "Artículo 23. Beneficiarios."
     ]
   ],
   "tomare": [
@@ -22509,6 +22689,18 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-21-2003-de-7-de-julio-",
       "Artículo único. Modificación de la Ley 21/2003, de 7 de"
+    ],
+    [
+      "BOE-A-2009-16772",
+      "title1",
+      "art-3",
+      "Artículo 3. Criterios para evaluar el estado químico de"
+    ],
+    [
+      "BOE-A-2009-2029",
+      "title3",
+      "art-14",
+      "Artículo 14. Zona de necroidentificación y autopsias."
     ]
   ],
   "torrejon": [
@@ -24143,6 +24335,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title1",
       "art-3",
       "Artículo 3. Ámbito objetivo."
+    ],
+    [
+      "BOE-A-2009-4724",
+      "title2",
+      "art-3",
+      "Artículo 3. Beneficiarios."
     ]
   ],
   "tolerasen": [
@@ -26245,6 +26443,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title17",
       "art-10-4",
       "Artículo 10. Tuberías y accesorios."
+    ],
+    [
+      "BOE-A-2009-17606",
+      "title3",
+      "art-11",
+      "Artículo 11. Clasificación."
     ]
   ],
   "tolerandose": [
@@ -26401,6 +26605,14 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title1",
       "art-5",
       "Artículo 5. Criterios de pureza."
+    ]
+  ],
+  "tocara": [
+    [
+      "BOE-A-2009-2029",
+      "title3",
+      "art-5",
+      "Artículo 5. Fases preliminares de actuación al tratamie"
     ]
   ]
 };

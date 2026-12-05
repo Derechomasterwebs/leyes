@@ -7253,6 +7253,18 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title6",
       "art-71",
       "Artículo 71. Beneficiarios."
+    ],
+    [
+      "BOE-A-2009-3673",
+      "title3",
+      "art-16",
+      "Artículo 16. Inscripción en el Registro."
+    ],
+    [
+      "BOE-A-2009-3673",
+      "title3",
+      "art-19",
+      "Artículo 19. Cancelación."
     ]
   ],
   "nie": [
@@ -7597,6 +7609,24 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title6",
       "art-136",
       "Artículo 136. Adquisición de cartuchería."
+    ],
+    [
+      "BOE-A-2009-9043",
+      "title2",
+      "art-15",
+      "Artículo 15. Inicio del procedimiento de certificación."
+    ],
+    [
+      "BOE-A-2009-2073",
+      "title3",
+      "art-8",
+      "Artículo 8. Información de carácter general contenida e"
+    ],
+    [
+      "BOE-A-2009-2073",
+      "title6",
+      "art-18",
+      "Artículo 18. Normas generales de cancelación o rectific"
     ]
   ],
   "nietos": [

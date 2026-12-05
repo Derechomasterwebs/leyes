@@ -19471,6 +19471,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "art-8",
       "Artículo 8. Modificación de la Ley 31/1995, de 8 de nov"
+    ],
+    [
+      "BOE-A-2009-9481",
+      "title3",
+      "art-65",
+      "Artículo 65. Centros en los que se realizarán las prueb"
     ]
   ],
   "autonomo": [
@@ -21690,6 +21696,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
     ],
     [
       "BOE-A-2009-19149",
+      "title2",
+      "art-8",
+      "Artículo 8. Prospectiva del título en el sector o secto"
+    ],
+    [
+      "BOE-A-2009-18476",
+      "title2",
+      "art-5",
+      "Artículo 5. Competencias profesionales, personales y so"
+    ],
+    [
+      "BOE-A-2009-18476",
       "title2",
       "art-8",
       "Artículo 8. Prospectiva del título en el sector o secto"
@@ -26963,6 +26981,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "art-8",
       "Artículo 8. Control e inspecciones."
+    ],
+    [
+      "BOE-A-2009-2073",
+      "title6",
+      "art-18",
+      "Artículo 18. Normas generales de cancelación o rectific"
+    ],
+    [
+      "BOE-A-2009-441",
+      "title1",
+      "art-5",
+      "Artículo 5. Restitución material."
     ]
   ],
   "autos": [
@@ -33721,6 +33751,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title2",
       "art-7",
       "Artículo 7. Entorno profesional."
+    ],
+    [
+      "BOE-A-2009-18476",
+      "title2",
+      "art-7",
+      "Artículo 7. Entorno profesional."
     ]
   ],
   "audiovisuales": [
@@ -34889,6 +34925,24 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title3",
       "art-33",
       "Artículo 33. Requisitos relativos a las instalaciones d"
+    ],
+    [
+      "BOE-A-2009-9481",
+      "title3",
+      "art-65",
+      "Artículo 65. Centros en los que se realizarán las prueb"
+    ],
+    [
+      "BOE-A-2009-9481",
+      "title3",
+      "art-66",
+      "Artículo 66. Convocatorias."
+    ],
+    [
+      "BOE-A-2009-9481",
+      "title3",
+      "art-67",
+      "Artículo 67. Forma de realizar las pruebas."
     ]
   ],
   "automaticas": [
@@ -37065,6 +37119,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "articulo-unico-modificacion-del-texto-articulado-de-la-ley-s",
       "Artículo único. Modificación del texto articulado de la"
+    ],
+    [
+      "BOE-A-2009-9481",
+      "title6",
+      "art-76",
+      "Artículo 76. El Registro de Conductores e Infractores."
     ]
   ],
   "automaticamente": [
@@ -39607,6 +39667,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title7",
       "art-24",
       "Artículo 24. El Registro de centros de reconocimiento p"
+    ],
+    [
+      "BOE-A-2009-9481",
+      "title6",
+      "art-76",
+      "Artículo 76. El Registro de Conductores e Infractores."
     ]
   ],
   "auditadas": [
@@ -42683,6 +42749,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "art-4",
       "Artículo 4. Cuantía de las ayudas."
+    ],
+    [
+      "BOE-A-2009-9481",
+      "title2",
+      "art-5",
+      "Artículo 5. Condiciones de expedición de los permisos d"
     ]
   ],
   "autentico": [
@@ -48687,6 +48759,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title2",
       "art-14",
       "Artículo 14. Área de presentación y distancias de separ"
+    ],
+    [
+      "BOE-A-2009-9481",
+      "title2",
+      "art-4",
+      "Artículo 4. Clases de permiso de conducción y edad requ"
+    ],
+    [
+      "BOE-A-2009-9481",
+      "title2",
+      "art-21",
+      "Artículo 21. Permisos válidos para conducir en España."
     ]
   ],
   "aumentos": [
@@ -51665,6 +51749,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "articulo-unico-modificacion-del-texto-articulado-de-la-ley-s",
       "Artículo único. Modificación del texto articulado de la"
+    ],
+    [
+      "BOE-A-2009-12937",
+      "title1",
+      "art-4",
+      "Artículo 4. Condiciones mínimas de las explotaciones po"
+    ],
+    [
+      "BOE-A-2009-9481",
+      "title3",
+      "art-58",
+      "Artículo 58. Lugar de realización de las pruebas de con"
     ]
   ],
   "autoconsumo": [
@@ -52889,6 +52985,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "art-9",
       "Artículo 9. Formación a impartir, pruebas a realizar y "
+    ],
+    [
+      "BOE-A-2009-9481",
+      "title4",
+      "art-72",
+      "Artículo 72. Escuelas y Organismos autorizados para exp"
     ]
   ],
   "audio": [
@@ -53823,6 +53925,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "art-1",
       "Artículo 1. Modificación de la Ley 58/2003, de 17 de di"
+    ],
+    [
+      "BOE-A-2008-20802",
+      "title1",
+      "articulo-quinto-modificacion-de-la-ley-37-1992-de-28-de-dici",
+      "Artículo quinto. Modificación de la Ley 37/1992, de 28 "
+    ],
+    [
+      "BOE-A-2008-20802",
+      "title1",
+      "articulo-sexto-modificacion-de-la-ley-20-1991-de-7-de-junio-",
+      "Artículo sexto. Modificación de la Ley 20/1991, de 7 de"
     ]
   ],
   "autoturismos": [
@@ -55241,6 +55355,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title3",
       "art-26",
       "Artículo 26. Organizaciones interprofesionales autoriza"
+    ],
+    [
+      "BOE-A-2008-20751",
+      "title2",
+      "art-36",
+      "Artículo 36. Condiciones de uso y gestión."
     ]
   ],
   "autorizo": [
@@ -56807,6 +56927,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "articulo-noveno-modificacion-del-real-decreto-837-2003-de-27",
       "Artículo noveno. Modificación del Real Decreto 837/2003"
+    ],
+    [
+      "BOE-A-2009-9481",
+      "title3",
+      "art-43",
+      "Artículo 43. Pruebas a realizar."
+    ],
+    [
+      "BOE-A-2009-9481",
+      "title3",
+      "art-46",
+      "Artículo 46. Permisos y licencias de conducción ordinar"
     ]
   ],
   "aumentandose": [
@@ -56919,6 +57051,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title7",
       "art-43",
       "Artículo 43. Aspectos generales de las inspecciones."
+    ],
+    [
+      "BOE-A-2009-17606",
+      "title10",
+      "art-34",
+      "Artículo 34. Inspección."
+    ],
+    [
+      "BOE-A-2009-17607",
+      "title10",
+      "art-30",
+      "Artículo 30. Inspección."
     ]
   ],
   "ausente": [
@@ -58381,6 +58525,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "art-1",
       "Artículo 1. Modificación de la Ley 26/2009, de 23 de di"
+    ],
+    [
+      "BOE-A-2009-9481",
+      "title2",
+      "art-2",
+      "Artículo 2. Competencia para expedir los permisos y las"
+    ],
+    [
+      "BOE-A-2009-9481",
+      "title2",
+      "art-4",
+      "Artículo 4. Clases de permiso de conducción y edad requ"
     ]
   ],
   "auditada": [
@@ -59709,6 +59865,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title2",
       "art-8",
       "Artículo 8. Prospectiva del título en el sector o secto"
+    ],
+    [
+      "BOE-A-2009-18476",
+      "title2",
+      "art-8",
+      "Artículo 8. Prospectiva del título en el sector o secto"
     ]
   ],
   "autofinanciacion": [
@@ -60551,6 +60713,36 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title3",
       "art-9",
       "Artículo 9. Director General de Armamento y Material."
+    ],
+    [
+      "BOE-A-2009-17606",
+      "title8",
+      "art-31",
+      "Artículo 31. Procedimiento para la autorización de las "
+    ],
+    [
+      "BOE-A-2009-17607",
+      "title8",
+      "art-27",
+      "Artículo 27. Procedimiento para la autorización de las "
+    ],
+    [
+      "BOE-A-2009-14788",
+      "title3",
+      "art-27",
+      "Artículo 27. Documentación y procedimiento."
+    ],
+    [
+      "BOE-A-2009-14788",
+      "title7",
+      "art-124",
+      "Artículo 124. Procedimiento."
+    ],
+    [
+      "BOE-A-2009-9043",
+      "title1",
+      "art-3",
+      "Artículo 3. Flexibilidad de uso en los aeródromos de us"
     ]
   ],
   "autocartera": [
@@ -61017,6 +61209,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title12",
       "art-411",
       "Artículo 411. Reducción del capital y reservas."
+    ],
+    [
+      "BOE-A-2009-10751",
+      "title1",
+      "articulo-tercero-modificacion-del-texto-refundido-de-la-ley-",
+      "Artículo tercero. Modificación del Texto Refundido de l"
     ]
   ],
   "auna": [
@@ -61387,6 +61585,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title6",
       "art-82",
       "Artículo 82. Adecuación al ordenamiento comunitario de "
+    ],
+    [
+      "BOE-A-2009-13988",
+      "title2",
+      "art-6",
+      "Artículo 6. Aportación a realizar por los prestadores d"
     ]
   ],
   "aumentarse": [
@@ -62295,6 +62499,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "articulo-segundo-modificacion-del-reglamento-general-de-vehi",
       "Artículo segundo. Modificación del Reglamento General d"
+    ],
+    [
+      "BOE-A-2009-9481",
+      "title2",
+      "art-5",
+      "Artículo 5. Condiciones de expedición de los permisos d"
+    ],
+    [
+      "BOE-A-2009-9481",
+      "title2",
+      "art-6",
+      "Artículo 6. Clases de licencia de conducción y edad req"
     ]
   ],
   "autocaravanas": [
@@ -62345,6 +62561,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "art-5",
       "Artículo 5. Impuesto sobre los Gases Fluorados de Efect"
+    ],
+    [
+      "BOE-A-2008-20802",
+      "title1",
+      "articulo-octavo-modificacion-de-la-ley-38-1992-de-28-de-dici",
+      "Artículo octavo. Modificación de la Ley 38/1992, de 28 "
     ]
   ],
   "autoliquidadas": [
@@ -63045,6 +63267,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title4",
       "art-12",
       "Artículo 12. Acuerdos."
+    ],
+    [
+      "BOE-A-2009-2552",
+      "title3",
+      "art-8",
+      "Artículo 8. Procedimiento de cobertura de vacantes."
+    ],
+    [
+      "BOE-A-2009-2552",
+      "title4",
+      "art-34",
+      "Artículo 34. Elección de cargos directivos."
     ]
   ],
   "autoproductores": [
@@ -64955,6 +65189,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title7",
       "art-24",
       "Artículo 24. El Registro de centros de reconocimiento p"
+    ],
+    [
+      "BOE-A-2009-9481",
+      "title6",
+      "art-76",
+      "Artículo 76. El Registro de Conductores e Infractores."
     ]
   ],
   "autocontratacion": [
@@ -65249,6 +65489,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title3",
       "art-12",
       "Artículo 12. Calidad y autorregulación de la mediación."
+    ],
+    [
+      "BOE-A-2009-13988",
+      "title5",
+      "art-9",
+      "Artículo 9. Obligaciones adicionales de servicio públic"
     ]
   ],
   "autoctonos": [
@@ -65843,6 +66089,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "articulo-unico-modificacion-del-texto-articulado-de-la-ley-s",
       "Artículo único. Modificación del texto articulado de la"
+    ],
+    [
+      "BOE-A-2009-2029",
+      "title4",
+      "art-35",
+      "Artículo 35. Reparto de muestras."
     ]
   ],
   "autolesion": [
@@ -67049,6 +67301,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title4",
       "art-312",
       "Artículo 312 (1)."
+    ],
+    [
+      "BOE-A-2009-2508",
+      "title4",
+      "art-26",
+      "Artículo 26. Evaluaciones y proceso selectivo para el a"
     ]
   ],
   "aumentadas": [
@@ -67501,6 +67759,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "articulo-unico-modificacion-del-texto-articulado-de-la-ley-s",
       "Artículo único. Modificación del texto articulado de la"
+    ],
+    [
+      "BOE-A-2009-12937",
+      "title1",
+      "art-4",
+      "Artículo 4. Condiciones mínimas de las explotaciones po"
+    ],
+    [
+      "BOE-A-2009-9481",
+      "title3",
+      "art-58",
+      "Artículo 58. Lugar de realización de las pruebas de con"
     ]
   ],
   "autopromocion": [
@@ -68839,6 +69109,48 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title8",
       "art-116",
       "Artículo 116"
+    ],
+    [
+      "BOE-A-2009-2029",
+      "title3",
+      "art-14",
+      "Artículo 14. Zona de necroidentificación y autopsias."
+    ],
+    [
+      "BOE-A-2009-2029",
+      "title3",
+      "art-16",
+      "Artículo 16. Tratamiento de los cadáveres no identifica"
+    ],
+    [
+      "BOE-A-2009-2029",
+      "title3",
+      "art-17",
+      "Artículo 17. La autopsia judicial."
+    ],
+    [
+      "BOE-A-2009-2029",
+      "title3",
+      "art-18",
+      "Artículo 18. Tratamiento de Restos Humanos."
+    ],
+    [
+      "BOE-A-2009-2029",
+      "title3",
+      "art-19",
+      "Artículo 19. Control de Calidad."
+    ],
+    [
+      "BOE-A-2009-2029",
+      "title3",
+      "art-22",
+      "Artículo 22. Entrega y traslado."
+    ],
+    [
+      "BOE-A-2009-2029",
+      "title3",
+      "art-32",
+      "Artículo 32. Entrada en funcionamiento de la oficina «a"
     ]
   ],
   "autopsias": [
@@ -68871,6 +69183,42 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2009-2029",
+      "title3",
+      "art-11",
+      "Artículo 11. Depósito de cadáveres."
+    ],
+    [
+      "BOE-A-2009-2029",
+      "title3",
+      "art-12",
+      "Artículo 12. Zonas de trabajo en el área de depósito de"
+    ],
+    [
+      "BOE-A-2009-2029",
+      "title3",
+      "art-14",
+      "Artículo 14. Zona de necroidentificación y autopsias."
+    ],
+    [
+      "BOE-A-2009-2029",
+      "title3",
+      "art-15",
+      "Artículo 15. Tratamiento de los cadáveres identificados"
+    ],
+    [
+      "BOE-A-2009-2029",
+      "title3",
+      "art-18",
+      "Artículo 18. Tratamiento de Restos Humanos."
+    ],
+    [
+      "BOE-A-2009-2029",
+      "title3",
+      "art-21",
+      "Artículo 21. La zona de conservación y custodia de cadá"
     ]
   ],
   "autolectura": [
@@ -69281,6 +69629,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "art-9",
       "Artículo 9. Traslado de animales entre explotaciones de"
+    ],
+    [
+      "BOE-A-2009-12937",
+      "title1",
+      "art-3",
+      "Artículo 3. Clasificación de las explotaciones porcinas"
     ]
   ],
   "autodeclaracion": [
@@ -69701,6 +70055,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title2",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2009-9481",
+      "title3",
+      "art-46",
+      "Artículo 46. Permisos y licencias de conducción ordinar"
     ]
   ],
   "audibles": [
@@ -70663,6 +71023,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "art-3",
       "Artículo 3. Clasificación de las explotaciones de ganad"
+    ],
+    [
+      "BOE-A-2009-12937",
+      "title1",
+      "art-3",
+      "Artículo 3. Clasificación de las explotaciones porcinas"
     ]
   ],
   "ausenta": [
@@ -70745,6 +71111,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title3",
       "art-23",
       "Artículo 23. Bienes y servicios de carácter cultural e "
+    ],
+    [
+      "BOE-A-2009-13988",
+      "title5",
+      "art-9",
+      "Artículo 9. Obligaciones adicionales de servicio públic"
     ]
   ],
   "audifono": [
@@ -71455,6 +71827,36 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title3",
       "art-21",
       "Artículo 21. Requisitos de los centros de enseñanzas ar"
+    ]
+  ],
+  "aumentarian": [
+    [
+      "BOE-A-2009-16772",
+      "title1",
+      "art-6",
+      "Artículo 6. Medidas para prevenir o limitar las entrada"
+    ]
+  ],
+  "autocopiativa": [
+    [
+      "BOE-A-2009-2029",
+      "title3",
+      "art-9",
+      "Artículo 9. Procedimientos y modelos de recogida de dat"
+    ]
+  ],
+  "aup": [
+    [
+      "BOE-A-2008-20751",
+      "title2",
+      "art-64",
+      "Artículo 64. Condiciones de las actuaciones protegidas."
+    ],
+    [
+      "BOE-A-2008-20751",
+      "title2",
+      "art-65",
+      "Artículo 65. Requisitos para acceder a la financiación."
     ]
   ]
 };

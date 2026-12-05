@@ -757,6 +757,60 @@ window.BOE_SEARCH_SHARDS["io"] = {
       "title4",
       "art-17",
       "Artículo 17. Empresas de trabajo temporal."
+    ],
+    [
+      "BOE-A-2009-17606",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito de aplicación y exclusiones."
+    ],
+    [
+      "BOE-A-2009-11932",
+      "title2",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2009-11932",
+      "title2",
+      "art-6",
+      "Artículo 6. Responsabilidad del titular de la instalaci"
+    ],
+    [
+      "BOE-A-2009-11932",
+      "title2",
+      "art-11",
+      "Artículo 11. Obligaciones que entraña la autorización."
+    ],
+    [
+      "BOE-A-2009-11932",
+      "title2",
+      "art-19",
+      "Artículo 19. Programa de Protección Radiológica."
+    ],
+    [
+      "BOE-A-2009-11932",
+      "title2",
+      "art-20",
+      "Artículo 20. Encomienda de funciones en materia de prot"
+    ],
+    [
+      "BOE-A-2009-11932",
+      "title2",
+      "art-24",
+      "Artículo 24. Actividades reguladas."
+    ],
+    [
+      "BOE-A-2009-11932",
+      "title2",
+      "art-26",
+      "Artículo 26. Del personal de los Servicios y Unidades T"
+    ],
+    [
+      "BOE-A-2009-11932",
+      "title2",
+      "art-27",
+      "Artículo 27. Obligaciones del Jefe de Servicio."
     ]
   ],
   "ion": [

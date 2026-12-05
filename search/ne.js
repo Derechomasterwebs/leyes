@@ -5219,6 +5219,30 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title1",
       "art-4",
       "Artículo 4. Incumplimientos."
+    ],
+    [
+      "BOE-A-2009-4724",
+      "title4",
+      "art-31",
+      "Artículo 31. Situación protegida."
+    ],
+    [
+      "BOE-A-2009-4724",
+      "title4",
+      "art-40",
+      "Artículo 40. Situación protegida."
+    ],
+    [
+      "BOE-A-2009-4724",
+      "title5",
+      "art-49",
+      "Artículo 49. Situación protegida."
+    ],
+    [
+      "BOE-A-2009-4724",
+      "title5",
+      "art-51",
+      "Artículo 51. Gestión y procedimiento."
     ]
   ],
   "necesario": [
@@ -17163,6 +17187,24 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title2",
       "art-15",
       "Artículo 15. Utilización de los derechos de ayuda."
+    ],
+    [
+      "BOE-A-2009-17001",
+      "title2",
+      "art-17",
+      "Artículo 17. Especialidades en la contratación a realiz"
+    ],
+    [
+      "BOE-A-2009-9481",
+      "title2",
+      "art-3",
+      "Artículo 3. Deberes de los titulares de un permiso o de"
+    ],
+    [
+      "BOE-A-2009-2552",
+      "title6",
+      "art-47",
+      "Artículo 47. Personal empleado y dependiente."
     ]
   ],
   "negociar": [
@@ -18109,6 +18151,24 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title1",
       "art-3",
       "Artículo 3. Modificación del texto refundido de la Ley "
+    ],
+    [
+      "BOE-A-2009-4724",
+      "title2",
+      "art-7",
+      "Artículo 7. Cálculo de la prestación."
+    ],
+    [
+      "BOE-A-2009-4724",
+      "title2",
+      "art-8",
+      "Artículo 8. Nacimiento, duración y extinción del derech"
+    ],
+    [
+      "BOE-A-2009-4724",
+      "title2",
+      "art-21",
+      "Artículo 21. Solicitud de la prestación económica por m"
     ]
   ],
   "negocios": [
@@ -21623,6 +21683,18 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title4",
       "art-40",
       "Artículo 40. Ámbito y condiciones de las declaraciones "
+    ],
+    [
+      "BOE-A-2009-17001",
+      "title2",
+      "art-10",
+      "Artículo 10. Requisitos de las obras y otras inversione"
+    ],
+    [
+      "BOE-A-2009-17001",
+      "title2",
+      "art-17",
+      "Artículo 17. Especialidades en la contratación a realiz"
     ]
   ],
   "negociaran": [
@@ -22641,6 +22713,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title3",
       "art-14",
       "Artículo 14. Productos negociados en el Mercado Organiz"
+    ],
+    [
+      "BOE-A-2009-15439",
+      "title3",
+      "art-13",
+      "Artículo 13. Acuerdos con organismos multilaterales de "
     ]
   ],
   "negligentes": [
@@ -25011,6 +25089,18 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title2",
       "art-5",
       "Artículo 5. Modificación del Reglamento del Dominio Púb"
+    ],
+    [
+      "BOE-A-2009-17606",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2009-17607",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "netos": [
@@ -27215,6 +27305,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title3",
       "art-16",
       "Artículo 16. Identificación de personas."
+    ],
+    [
+      "BOE-A-2009-3145",
+      "title4",
+      "art-23",
+      "Artículo 23. Diligencias."
     ]
   ],
   "negada": [
@@ -28217,6 +28313,18 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title2",
       "art-6",
       "Artículo 6. Contenido mínimo de la evaluación prelimina"
+    ],
+    [
+      "BOE-A-2009-2073",
+      "title5",
+      "art-17",
+      "Artículo 17. Certificación a petición del titular inter"
+    ],
+    [
+      "BOE-A-2008-20802",
+      "title1",
+      "articulo-primero-modificacion-del-texto-refundido-de-la-ley-",
+      "Artículo primero. Modificación del Texto Refundido de l"
     ]
   ],
   "negare": [
@@ -28751,6 +28859,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title2",
       "art-8",
       "Artículo 8. Prospectiva del título en el sector o secto"
+    ],
+    [
+      "BOE-A-2009-9043",
+      "title2",
+      "art-16",
+      "Artículo 16. Documentación técnica a aportar por el ges"
     ]
   ],
   "negar": [
@@ -28921,6 +29035,18 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title2",
       "art-3",
       "Artículo 3. Del reconocimiento."
+    ],
+    [
+      "BOE-A-2009-9973",
+      "title2",
+      "art-8",
+      "Artículo 8. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2009-3145",
+      "title5",
+      "art-34",
+      "Artículo 34. Cumplimiento de trámites por los inspeccio"
     ]
   ],
   "negociable": [
@@ -31015,6 +31141,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title5",
       "art-18",
       "Artículo 18. Examen bienal del rendimiento."
+    ],
+    [
+      "BOE-A-2009-4724",
+      "title2",
+      "art-10",
+      "Artículo 10. Maternidad, incapacidad temporal y extinci"
     ]
   ],
   "negarsele": [
@@ -31537,6 +31669,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title1",
       "articulo-sexto",
       "Artículo sexto."
+    ],
+    [
+      "BOE-A-2009-2552",
+      "title3",
+      "art-10",
+      "Artículo 10. Obligaciones de los Académicos de Número."
     ]
   ],
   "neumaticos": [
@@ -31885,6 +32023,18 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title1",
       "art-5",
       "Artículo 5. Requisitos específicos en la identificación"
+    ],
+    [
+      "BOE-A-2009-4724",
+      "title2",
+      "art-17",
+      "Artículo 17. Nacimiento, duración y extinción."
+    ],
+    [
+      "BOE-A-2009-4724",
+      "title3",
+      "art-26",
+      "Artículo 26. Nacimiento, duración y extinción del derec"
     ]
   ],
   "negarla": [
@@ -32201,6 +32351,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title2",
       "art-8",
       "Artículo 8. Prospectiva del título en el sector o secto"
+    ],
+    [
+      "BOE-A-2009-4724",
+      "title2",
+      "art-10",
+      "Artículo 10. Maternidad, incapacidad temporal y extinci"
     ]
   ],
   "neutrones": [
@@ -32505,6 +32661,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title15",
       "art-25-2",
       "Artículo 25. Operación, mantenimiento y revisiones peri"
+    ],
+    [
+      "BOE-A-2009-2073",
+      "title2",
+      "art-6",
+      "Artículo 6. Acceso a la información contenida en el Reg"
     ]
   ],
   "nevada": [
@@ -33369,6 +33531,18 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title1",
       "art-8",
       "Artículo 8. Información y formación de los trabajadores"
+    ],
+    [
+      "BOE-A-2009-17606",
+      "title9",
+      "art-33",
+      "Artículo 33. Tarjeta de implantación."
+    ],
+    [
+      "BOE-A-2009-9481",
+      "title3",
+      "art-43",
+      "Artículo 43. Pruebas a realizar."
     ]
   ],
   "nefelometrica": [
@@ -33595,6 +33769,62 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title2",
       "art-8",
       "Artículo 8. Prospectiva del título en el sector o secto"
+    ]
+  ],
+  "necrorresena": [
+    [
+      "BOE-A-2009-2029",
+      "title3",
+      "art-8",
+      "Artículo 8. Actuaciones básicas."
+    ],
+    [
+      "BOE-A-2009-2029",
+      "title3",
+      "art-16",
+      "Artículo 16. Tratamiento de los cadáveres no identifica"
+    ]
+  ],
+  "necroidentificacion": [
+    [
+      "BOE-A-2009-2029",
+      "title3",
+      "art-9",
+      "Artículo 9. Procedimientos y modelos de recogida de dat"
+    ],
+    [
+      "BOE-A-2009-2029",
+      "title3",
+      "art-11",
+      "Artículo 11. Depósito de cadáveres."
+    ],
+    [
+      "BOE-A-2009-2029",
+      "title3",
+      "art-12",
+      "Artículo 12. Zonas de trabajo en el área de depósito de"
+    ],
+    [
+      "BOE-A-2009-2029",
+      "title3",
+      "art-14",
+      "Artículo 14. Zona de necroidentificación y autopsias."
+    ]
+  ],
+  "necrorresenas": [
+    [
+      "BOE-A-2009-2029",
+      "title3",
+      "art-14",
+      "Artículo 14. Zona de necroidentificación y autopsias."
+    ]
+  ],
+  "necroidentificador": [
+    [
+      "BOE-A-2009-2029",
+      "title3",
+      "art-19",
+      "Artículo 19. Control de Calidad."
     ]
   ]
 };

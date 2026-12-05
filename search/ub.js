@@ -5053,6 +5053,30 @@ window.BOE_SEARCH_SHARDS["ub"] = {
       "title3",
       "art-26",
       "Artículo 26. Organizaciones interprofesionales autoriza"
+    ],
+    [
+      "BOE-A-2009-12937",
+      "title1",
+      "art-3",
+      "Artículo 3. Clasificación de las explotaciones porcinas"
+    ],
+    [
+      "BOE-A-2009-12937",
+      "title1",
+      "art-7",
+      "Artículo 7. Registro de explotaciones."
+    ],
+    [
+      "BOE-A-2008-20751",
+      "title2",
+      "art-27",
+      "Artículo 27. Financiación de la promoción de viviendas "
+    ],
+    [
+      "BOE-A-2008-20751",
+      "title2",
+      "art-28",
+      "Artículo 28. Financiación de la promoción de viviendas "
     ]
   ],
   "ubica": [
@@ -5523,6 +5547,24 @@ window.BOE_SEARCH_SHARDS["ub"] = {
       "title2",
       "art-7",
       "Artículo 7. Entorno profesional."
+    ],
+    [
+      "BOE-A-2009-18476",
+      "title2",
+      "art-7",
+      "Artículo 7. Entorno profesional."
+    ],
+    [
+      "BOE-A-2008-20751",
+      "title2",
+      "art-22",
+      "Artículo 22. Viviendas protegidas para arrendamiento."
+    ],
+    [
+      "BOE-A-2008-20751",
+      "title2",
+      "art-32",
+      "Artículo 32. Viviendas protegidas para venta."
     ]
   ],
   "ubicada": [
@@ -6395,6 +6437,18 @@ window.BOE_SEARCH_SHARDS["ub"] = {
       "title5",
       "art-32",
       "Artículo 32. Modificación de la Ley 10/1998, de 21 de a"
+    ],
+    [
+      "BOE-A-2009-11932",
+      "title2",
+      "art-12",
+      "Artículo 12. Declaración de instalaciones."
+    ],
+    [
+      "BOE-A-2009-5129",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
     ]
   ],
   "ubicarla": [
@@ -7513,6 +7567,12 @@ window.BOE_SEARCH_SHARDS["ub"] = {
       "title5",
       "art-70",
       "Artículo 70. Instalaciones destinadas a actividades dep"
+    ],
+    [
+      "BOE-A-2009-2029",
+      "title3",
+      "art-33",
+      "Artículo 33. La zona de asistencia sanitaria, social y "
     ]
   ],
   "ubicar": [
@@ -7781,6 +7841,30 @@ window.BOE_SEARCH_SHARDS["ub"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-16-2002-de-1-de-juli",
       "Artículo primero. Modificación de la Ley 16/2002, de 1 "
+    ],
+    [
+      "BOE-A-2009-18733",
+      "title1",
+      "articulo-tercero-modificacion-de-la-ley-49-1960-de-21-de-jul",
+      "Artículo tercero. Modificación de la Ley 49/1960, de 21"
+    ],
+    [
+      "BOE-A-2009-12937",
+      "title1",
+      "art-9",
+      "Artículo 9. Autorización de nuevas explotaciones, ampli"
+    ],
+    [
+      "BOE-A-2009-2029",
+      "title3",
+      "art-11",
+      "Artículo 11. Depósito de cadáveres."
+    ],
+    [
+      "BOE-A-2008-20751",
+      "title1",
+      "art-10",
+      "Artículo 10. Precios máximos de las viviendas protegida"
     ]
   ],
   "ubicuidad": [

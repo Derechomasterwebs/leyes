@@ -1,0 +1,198 @@
+<!-- ART:art-1 -->
+# Artículo 1. Comunicación informática por parte de los servicios públicos de salud del cumplimiento del duodécimo mes en los procesos de incapacidad temporal.
+
+De conformidad con lo dispuesto en el artículo 128.1.a), párrafo segundo, de la Ley General de la Seguridad Social, una vez agotado el plazo de duración de la incapacidad temporal de doce meses, el Instituto Nacional de la Seguridad Social y el Instituto Social de la Marina serán los únicos competentes, en sus respectivos ámbitos gestores, para reconocer la situación de prórroga expresa, determinar la iniciación de un expediente de incapacidad permanente o emitir el alta médica.
+
+A efectos de la adecuada coordinación, el servicio público de salud, cuando expida el último parte médico de confirmación antes de agotarse el referido plazo, comunicará al interesado en el acto del reconocimiento médico que, a partir de dicho momento, corresponde a la entidad gestora competente, el control de su situación, circunstancia que pondrá en conocimiento de la misma mediante procedimiento informático. En consecuencia, una vez cumplido el plazo indicado, el servicio público de salud no emitirá partes de confirmación de la baja médica. La entidad gestora correspondiente en estos supuestos, efectuará las comunicaciones que procedan al interesado, a la empresa, al servicio público de salud y, en su caso, a las entidades colaboradoras y al Servicio Público de Empleo Estatal.
+
+<!-- ART:art-2 -->
+# Artículo 2. Pago de la prestación económica por incapacidad temporal.
+
+1. La colaboración obligatoria de las empresas en el pago de la prestación económica por incapacidad temporal cesará el último día del mes en que la entidad gestora competente haya dictado la resolución en la que se declare expresamente la prórroga de dicha situación o la iniciación de un expediente de incapacidad permanente, de conformidad con lo previsto en el artículo 128.1.a) de la Ley General de la Seguridad Social.
+
+2. No obstante lo dispuesto en el apartado anterior, seguirán abonando la mencionada prestación en los supuestos señalados en el mismo, bien hasta la extinción de la situación de incapacidad temporal bien hasta la calificación de la incapacidad permanente, las empresas autorizadas para colaborar en la gestión de aquélla y las corporaciones locales respecto del personal al que vinieran reconociendo y abonando la prestación por incapacidad temporal, de conformidad con la disposición transitoria quinta del Real Decreto 480/1993, de 2 de abril, por el que se integra en el Régimen General de la Seguridad Social el Régimen Especial de la Seguridad Social de los funcionarios de la Administración Local.
+
+3. Cuando se trate de trabajadores que vinieran percibiendo prestaciones contributivas por desempleo y hubieran pasado a la situación de incapacidad temporal, en los casos regulados en el artículo 222.3 de la Ley General de la Seguridad Social, el Servicio Público de Empleo Estatal únicamente seguirá abonando la prestación económica por incapacidad temporal cuando se declare por la entidad gestora la prórroga expresa de dicha situación, en virtud de las competencias establecidas en el artículo 128.1.a) de la misma ley, con el límite máximo de la duración de la prestación por desempleo.
+
+<!-- ART:art-3 -->
+# Artículo 3. Procedimiento de disconformidad con el alta médica emitida por las entidades gestoras.
+
+El procedimiento de disconformidad con la resolución del Instituto Nacional de la Seguridad Social o, en su caso, del Instituto Social de la Marina, que declare la extinción de la incapacidad temporal por alta médica del interesado, previsto en el artículo 128.1.a) de la Ley General de la Seguridad Social, se ajustará a las siguientes reglas:
+
+Primera.–El interesado podrá manifestar su disconformidad en el plazo máximo de los cuatro días naturales siguientes a la notificación de la resolución.
+
+Dicha disconformidad se cumplimentará en el modelo aprobado a tal efecto por la correspondiente entidad gestora, que estará a disposición de los interesados en las correspondientes páginas web de dichas entidades.
+
+Segunda.–La manifestación de disconformidad se presentará ante la inspección médica del servicio público de salud. Asimismo, podrá presentarse ante alguno de los órganos señalados en el artículo 38.4 de la Ley 30/1992, de 26 de noviembre, de Régimen Jurídico de las Administraciones Públicas y del Procedimiento Administrativo Común.
+
+Tercera.–El interesado que inicie el procedimiento de disconformidad, lo comunicará a la empresa en el mismo día en que presente dicha disconformidad o en el siguiente día hábil.
+
+Cuarta.–El Instituto Nacional de la Seguridad Social o, en su caso, el Instituto Social de la Marina, y los servicios públicos de salud deben comunicarse recíprocamente, a la mayor brevedad posible, el inicio del procedimiento de disconformidad así como todas las decisiones que adopten en el desarrollo del procedimiento.
+
+La entidad gestora competente, bien por sus propios medios o, en su caso, a través del servicio común, comunicará a su vez a la empresa, a la mayor brevedad posible, todas las decisiones que puedan afectar a la duración de la situación de incapacidad temporal del interesado.
+
+Quinta.–Las comunicaciones entre las entidades gestoras, los servicios públicos de salud y las dirigidas a la empresa se realizarán preferentemente por medios electrónicos, informáticos o telemáticos.
+
+<!-- ART:art-4 -->
+# Artículo 4. Procedimiento administrativo de revisión de las altas médicas expedidas en los procesos de incapacidad temporal.
+
+1. Frente a las altas médicas emitidas por las mutuas de accidentes de trabajo y enfermedades profesionales de la Seguridad Social y por las empresas colaboradoras, en los procesos de incapacidad temporal derivados de contingencias profesionales con anterioridad al agotamiento del plazo de doce meses de duración de dicha situación, el interesado podrá iniciar ante la entidad gestora competente, el procedimiento administrativo especial de revisión de dicha alta, de acuerdo con lo previsto en los siguientes apartados.
+
+La tramitación del procedimiento indicado debe considerarse preferente por la entidad gestora, con el fin de que se dicte la resolución correspondiente en el menor tiempo posible.
+
+2. El interesado podrá instar la revisión del alta médica emitida por la entidad colaboradora a la que se refiere el apartado anterior, en el plazo de los diez días hábiles siguientes al de su notificación, mediante solicitud presentada a tal efecto ante la entidad gestora competente, en la que manifestará los motivos de su disconformidad con dicha alta médica. A la indicada solicitud, que estará disponible en la página web de las correspondientes entidades gestoras, y con el fin de que la entidad gestora conozca los antecedentes médico-clínicos existentes con anterioridad, se acompañará necesariamente el historial médico previo relacionado con el proceso de incapacidad temporal de que se trate o, en su caso, copia de la solicitud de dicho historial a la entidad colaboradora.
+
+El interesado que inicie el procedimiento de revisión, lo comunicará a la empresa en el mismo día en que presente su solicitud o en el siguiente día hábil.
+
+3. La mera iniciación del procedimiento especial de revisión suspenderá los efectos del alta médica emitida, debiendo entenderse prorrogada la situación de incapacidad temporal derivada de contingencia profesional durante la tramitación de dicho procedimiento, manteniéndose, en su caso, el abono de la prestación en la modalidad de pago delegado, sin perjuicio de que posteriormente puedan considerarse indebidamente percibidas las prestaciones económicas de la incapacidad temporal, en los términos previstos en el apartado 8 de este artículo.
+
+4. El Instituto Nacional de la Seguridad Social o el Instituto Social de la Marina, en su caso, comunicará a la mutua de accidentes de trabajo y enfermedades profesionales de la Seguridad Social competente el inicio del procedimiento especial de revisión para que, en el plazo improrrogable de cuatro días hábiles, aporte los antecedentes relacionados con el proceso de incapacidad temporal de que se trate e informe sobre las causas que motivaron la emisión del alta médica. En el caso de que no se presentara la citada documentación, se dictará la resolución que proceda, teniendo en cuenta la información facilitada por el interesado.
+
+La mutua de accidentes de trabajo y enfermedades profesionales de la Seguridad Social correspondiente podrá pronunciarse reconociendo la improcedencia del alta emitida, lo que motivará, sin más trámite, el archivo inmediato del procedimiento iniciado por el interesado ante la entidad gestora.
+
+5. Asimismo, la entidad gestora competente comunicará a la empresa el inicio del procedimiento en el plazo de los dos días hábiles siguientes a la presentación de la solicitud por parte del interesado. Cuando el interesado hubiera presentado a la empresa parte médico de baja emitido por el servicio público de salud, aquélla, con el fin de coordinar las actuaciones procedentes, deberá informar de dicha circunstancia al Instituto Nacional de la Seguridad Social o al Instituto Social de la Marina, con carácter inmediato.
+
+A su vez, cuando el interesado solicite una baja médica derivada de contingencia común y se conociera la existencia de un proceso previo de incapacidad temporal derivada de contingencia profesional en el que se hubiera emitido un alta médica, el servicio público de salud deberá informar al interesado sobre la posibilidad de iniciar, en el plazo de los diez días hábiles siguientes al de notificación del alta médica emitida por la entidad colaboradora, este procedimiento especial de revisión y, además, con carácter inmediato comunicará a la entidad gestora competente la existencia de dos procesos distintos de incapacidad temporal que pudieran estar relacionados.
+
+En estos casos, se iniciará el abono de la prestación de incapacidad temporal por contingencias comunes hasta la fecha de resolución del procedimiento, sin perjuicio de que cuando el alta expedida por la mutua de accidentes de trabajo y enfermedades profesionales de la Seguridad Social no produzca efecto alguno, ésta deba reintegrar a la entidad gestora la prestación abonada al interesado y a éste la diferencia que resulte a su favor.
+
+6. El director provincial competente de la entidad gestora correspondiente dictará, en el plazo máximo de quince días hábiles, a contar desde la aportación de la documentación por parte de la entidad colaboradora, la resolución que corresponda, previo informe preceptivo del equipo de valoración de incapacidades, que debe examinar y valorar el caso concreto.
+
+7. La resolución que se dicte determinará la fecha y efectos del alta médica o el mantenimiento de la baja médica, fijando, en su caso, la contingencia de la que deriva el proceso de incapacidad temporal, así como, en su caso, la improcedencia de otras bajas médicas que pudieran haberse emitido durante la tramitación del procedimiento especial de revisión por el servicio público de salud. En consecuencia, el procedimiento terminará con alguno de los siguientes pronunciamientos:
+
+a) Confirmación del alta médica emitida por la mutua de accidentes de trabajo y enfermedades profesionales de la Seguridad Social y declaración de la extinción del proceso de incapacidad temporal en la fecha de la mencionada alta.
+
+b) Mantenimiento de la situación de incapacidad temporal derivada de contingencia profesional, por considerar que el interesado continúa con dolencias que le impiden trabajar. Por tanto, el alta médica emitida por la entidad colaboradora no producirá efecto alguno.
+
+c) Determinación de la contingencia, común o profesional, de la que derive la situación de incapacidad temporal, cuando coincidan procesos intercurrentes en el mismo periodo de tiempo, y, por tanto, existan distintas bajas médicas. Asimismo, se fijarán los efectos que correspondan, en el proceso de incapacidad temporal, como consecuencia de la determinación de la contingencia causante.
+
+d) Cuando el interesado hubiera recuperado la capacidad laboral durante la tramitación del procedimiento, se podrá declarar sin efectos el alta médica emitida por la entidad colaboradora por considerarla prematura. En estos casos, la resolución determinará la nueva fecha de efectos del alta médica y de extinción del proceso de incapacidad temporal.
+
+8. Cuando la entidad gestora competente confirme el alta médica emitida por la entidad colaboradora o establezca una nueva fecha de extinción de la situación de incapacidad temporal, se considerarán indebidamente percibidas las prestaciones económicas de la incapacidad temporal, derivada de contingencias profesionales, que se hubieran abonado al interesado a partir de la fecha establecida en la resolución.
+
+9. Las comunicaciones efectuadas entre las entidades gestoras, la entidad colaboradora, el servicio público de salud y la empresa se realizarán preferentemente por medios electrónicos, informáticos o telemáticos que permitan la mayor rapidez en la información.
+
+10. Si durante la tramitación de este procedimiento especial de revisión se cumpliera el plazo de doce meses de duración de la situación de incapacidad temporal, la entidad gestora competente resolverá de conformidad con lo previsto en el artículo 128.1.a) de la Ley General de la Seguridad Social.
+
+11. El abono de la prestación de incapacidad temporal durante la tramitación de este procedimiento especial será incompatible con las rentas derivadas del ejercicio de la actividad profesional.
+
+12. Las resoluciones emitidas por la entidad gestora, en el ejercicio de las competencias establecidas en este artículo, podrán considerarse dictadas con los efectos atribuidos a la resolución de una reclamación previa, de conformidad con lo dispuesto en el artículo 71 del texto refundido de la Ley de Procedimiento Laboral, aprobado por el Real Decreto Legislativo 2/1995, de 7 de abril, lo que se hará constar en la resolución que se dicte.
+
+<!-- HISTORIAL_BOE -->
+
+## 📜 Historial de redacciones anteriores
+
+### Anterior (vigente hasta el 2014-09-01 — en vigor desde 2009-10-01 | redacción BOE-A-2009-15442)
+
+# Artículo 4. Procedimiento administrativo de revisión de las altas médicas expedidas en los procesos de incapacidad temporal.
+
+1. Frente a las altas médicas emitidas por las mutuas de accidentes de trabajo y enfermedades profesionales de la Seguridad Social y por las empresas colaboradoras, en los procesos de incapacidad temporal derivados de contingencias profesionales con anterioridad al agotamiento del plazo de doce meses de duración de dicha situación, el interesado podrá iniciar ante la entidad gestora competente, el procedimiento administrativo especial de revisión de dicha alta, de acuerdo con lo previsto en los siguientes apartados.
+
+La tramitación del procedimiento indicado debe considerarse preferente por la entidad gestora, con el fin de que se dicte la resolución correspondiente en el menor tiempo posible.
+
+2. El interesado podrá instar la revisión del alta médica emitida por la entidad colaboradora a la que se refiere el apartado anterior, en el plazo de los cuatro días naturales siguientes al de su notificación, mediante solicitud presentada a tal efecto ante la entidad gestora competente, en la que manifestará los motivos de su disconformidad con dicha alta médica. A la indicada solicitud, que estará disponible en la página web de las correspondientes entidades gestoras, y con el fin de que la entidad gestora conozca los antecedentes médico-clínicos existentes con anterioridad, se acompañará necesariamente el historial médico previo relacionado con el proceso de incapacidad temporal de que se trate o, en su caso, copia de la solicitud de dicho historial a la entidad colaboradora.
+
+El interesado que inicie el procedimiento de revisión, lo comunicará a la empresa en el mismo día en que presente su solicitud o en el siguiente día hábil.
+
+3. La mera iniciación del procedimiento especial de revisión suspenderá los efectos del alta médica emitida, debiendo entenderse prorrogada la situación de incapacidad temporal derivada de contingencia profesional durante la tramitación de dicho procedimiento, manteniéndose, en su caso, el abono de la prestación en la modalidad de pago delegado, sin perjuicio de que posteriormente puedan considerarse indebidamente percibidas las prestaciones económicas de la incapacidad temporal, en los términos previstos en el apartado 8 de este artículo.
+
+4. El Instituto Nacional de la Seguridad Social o el Instituto Social de la Marina, en su caso, comunicará a la mutua de accidentes de trabajo y enfermedades profesionales de la Seguridad Social competente el inicio del procedimiento especial de revisión para que, en el plazo improrrogable de dos días hábiles, aporte los antecedentes relacionados con el proceso de incapacidad temporal de que se trate e informe sobre las causas que motivaron la emisión del alta médica. En el caso de que no se presentara la citada documentación, se dictará la resolución que proceda, teniendo en cuenta la información facilitada por el interesado.
+
+La mutua correspondiente podrá pronunciarse reconociendo la improcedencia del alta emitida, lo que motivará, sin más trámite, el archivo inmediato del procedimiento iniciado por el interesado ante la entidad gestora.
+
+5. Asimismo, la entidad gestora competente comunicará a la empresa el inicio del procedimiento en el plazo de los dos días hábiles siguientes a la presentación de la solicitud por parte del interesado. Cuando el interesado hubiera presentado a la empresa parte médico de baja emitido por el servicio público de salud, aquélla, con el fin de coordinar las actuaciones procedentes, deberá informar de dicha circunstancia al Instituto Nacional de la Seguridad Social o al Instituto Social de la Marina, con carácter inmediato.
+
+A su vez, cuando el interesado solicite una baja médica derivada de contingencia común y, del reconocimiento médico, se desprendiera la existencia de un proceso previo de incapacidad temporal derivada de contingencia profesional en el que se hubiera emitido un alta médica, el servicio público de salud deberá informar al interesado sobre la posibilidad de iniciar, en el plazo de los cuatro días naturales siguientes al de notificación del alta médica emitida por la entidad colaboradora, este procedimiento especial de revisión y, además, con carácter inmediato comunicará a la entidad gestora competente la existencia de dos procesos distintos de incapacidad temporal que pudieran estar relacionados.
+
+En estos casos, se iniciará el abono de la prestación de incapacidad temporal por contingencias comunes hasta la fecha de resolución del procedimiento, sin perjuicio de que cuando el alta expedida por la mutua de accidentes de trabajo y enfermedades profesionales de la Seguridad Social no produzca efecto alguno, ésta deba reintegrar a la entidad gestora la prestación abonada al interesado y a éste la diferencia que resulte a su favor.
+
+6. El director provincial competente de la entidad gestora correspondiente dictará, en el plazo máximo de quince días hábiles, a contar desde la aportación de la documentación por parte de la entidad colaboradora, la resolución que corresponda, previo informe preceptivo del equipo de valoración de incapacidades, que debe examinar y valorar el caso concreto.
+
+7. La resolución que se dicte determinará la fecha y efectos del alta médica o el mantenimiento de la baja médica, fijando, en su caso, la contingencia de la que deriva el proceso de incapacidad temporal, así como, en su caso, la improcedencia de otras bajas médicas que pudieran haberse emitido durante la tramitación del procedimiento especial de revisión por el servicio público de salud. En consecuencia, el procedimiento terminará con alguno de los siguientes pronunciamientos:
+
+a) Confirmación del alta médica emitida por la mutua de accidentes de trabajo y enfermedades profesionales de la Seguridad Social y declaración de la extinción del proceso de incapacidad temporal en la fecha de la mencionada alta.
+
+b) Mantenimiento de la situación de incapacidad temporal derivada de contingencia profesional, por considerar que el interesado continúa con dolencias que le impiden trabajar. Por tanto, el alta médica emitida por la entidad colaboradora no producirá efecto alguno.
+
+c) Determinación de la contingencia, común o profesional, de la que derive la situación de incapacidad temporal, cuando coincidan procesos intercurrentes en el mismo periodo de tiempo, y, por tanto, existan distintas bajas médicas. Asimismo, se fijarán los efectos que correspondan, en el proceso de incapacidad temporal, como consecuencia de la determinación de la contingencia causante.
+
+d) Cuando el interesado hubiera recuperado la capacidad laboral durante la tramitación del procedimiento, se podrá declarar sin efectos el alta médica emitida por la entidad colaboradora por considerarla prematura. En estos casos, la resolución determinará la nueva fecha de efectos del alta médica y de extinción del proceso de incapacidad temporal.
+
+8. Cuando la entidad gestora competente confirme el alta médica emitida por la entidad colaboradora o establezca una nueva fecha de extinción de la situación de incapacidad temporal, se considerarán indebidamente percibidas las prestaciones económicas de la incapacidad temporal, derivada de contingencias profesionales, que se hubieran abonado al interesado a partir de la fecha establecida en la resolución.
+
+9. Las comunicaciones efectuadas entre las entidades gestoras, la entidad colaboradora, el servicio público de salud y la empresa se realizarán preferentemente por medios electrónicos, informáticos o telemáticos que permitan la mayor rapidez en la información.
+
+10. Si durante la tramitación de este procedimiento especial de revisión se cumpliera el plazo de doce meses de duración de la situación de incapacidad temporal, la entidad gestora competente resolverá de conformidad con lo previsto en el artículo 128.1.a) de la Ley General de la Seguridad Social.
+
+11. El abono de la prestación de incapacidad temporal durante la tramitación de este procedimiento especial será incompatible con las rentas derivadas del ejercicio de la actividad profesional.
+
+12. Las resoluciones emitidas por la entidad gestora, en el ejercicio de las competencias establecidas en este artículo, podrán considerarse dictadas con los efectos atribuidos a la resolución de una reclamación previa, de conformidad con lo dispuesto en el artículo 71 del texto refundido de la Ley de Procedimiento Laboral, aprobado por el Real Decreto Legislativo 2/1995, de 7 de abril, lo que se hará constar en la resolución que se dicte.
+
+<!-- ART:art-5 -->
+# Artículo 5. Reducciones de aportaciones empresariales a la Seguridad Social en caso de traslado de un trabajador con enfermedad profesional a un puesto compatible con su estado.
+
+(Derogado)
+
+<!-- HISTORIAL_BOE -->
+
+## 📜 Historial de redacciones anteriores
+
+### Anterior (vigente hasta el 2023-09-01 — en vigor desde 2009-10-01 | redacción BOE-A-2009-15442)
+
+# Artículo 5. Reducciones de aportaciones empresariales a la Seguridad Social en caso de traslado de un trabajador con enfermedad profesional a un puesto compatible con su estado.
+
+1. Cuando los trabajadores a los que se les haya diagnosticado una enfermedad profesional en un grado que no dé origen a prestación económica, sean trasladados a un puesto de trabajo alternativo y compatible con su estado de salud, con objeto de interrumpir la desfavorable evolución de su enfermedad, las aportaciones empresariales a la cotización a la Seguridad Social por contingencias comunes serán objeto de una reducción del 50 por ciento.
+
+En idénticas situaciones de diagnóstico, la misma reducción se aplicará en los casos en que los trabajadores con enfermedad profesional sean contratados por otra empresa, diferente de aquella en que prestaban servicios cuando se constató la existencia de dicha enfermedad, para desempeñar un puesto de trabajo compatible con su estado de salud.
+
+2. La existencia de la enfermedad profesional se acreditará mediante certificación del correspondiente equipo de valoración de incapacidades del Instituto Nacional de la Seguridad Social.
+
+La constatación de la compatibilidad del nuevo puesto de trabajo con el estado de salud del trabajador se efectuará por la Inspección de Trabajo y Seguridad Social.
+
+<!-- ART:art-6 -->
+# Artículo 6. Procedimiento administrativo de determinación de la contingencia causante de los procesos de incapacidad temporal.
+
+1. El procedimiento para la determinación de la contingencia causante de los procesos de incapacidad temporal se podrá iniciar, a partir de la fecha de emisión del parte de baja médica:
+
+a) De oficio, por propia iniciativa del Instituto Nacional de la Seguridad Social, o como consecuencia de petición motivada de la Inspección de Trabajo y Seguridad Social, del servicio público de salud competente para gestionar la asistencia sanitaria de la Seguridad Social, o a propuesta del Instituto Social de la Marina.
+
+b) A instancia del trabajador o su representante legal.
+
+c) A instancia de las mutuas de accidentes de trabajo y enfermedades profesionales de la Seguridad Social o de las empresas colaboradoras, en aquellos asuntos que les afecten directamente.
+
+Las solicitudes deberán ir acompañadas de toda la documentación necesaria para poder determinar la contingencia, incluidos, en su caso, los informes y pruebas médicas realizados.
+
+2. El Instituto Nacional de la Seguridad Social comunicará la iniciación del procedimiento al servicio público de salud competente, a la mutua de accidentes de trabajo y enfermedades profesionales de la Seguridad Social o a la empresa colaboradora, según corresponda, cuando el procedimiento no se hubiera iniciado a su instancia y en aquellos asuntos que les afecten, para que, en el plazo improrrogable de cuatro días hábiles, aporten los antecedentes relacionados con el caso de que dispongan e informen sobre la contingencia de la que consideran que deriva el proceso patológico y los motivos del mismo. También se dará traslado al trabajador de la iniciación del procedimiento, cuando esta no hubiera sido a instancia suya, comunicándole que dispone de un plazo de diez días hábiles para aportar la documentación y hacer las alegaciones que estime oportunas.
+
+Asimismo, el Instituto Nacional de la Seguridad Social podrá solicitar los informes y realizar cuantas actuaciones considere necesarias para la determinación, conocimiento y comprobación de los datos en virtud de los cuales debe dictar resolución.
+
+3. Cuando por el servicio público de salud se hubiera emitido parte de baja por contingencias comunes, se iniciará el abono de la prestación de incapacidad temporal que por estas corresponda hasta la fecha de resolución del procedimiento, sin perjuicio de que cuando la resolución determine el carácter profesional de la contingencia, la mutua que la cubra deba abonar al interesado la diferencia que resulte a su favor, y reintegrar tanto a la entidad gestora, en su caso, la prestación abonada a su cargo, mediante la compensación de las cuantías que procedan, como al servicio público de salud el coste de la asistencia sanitaria prestada. Asimismo, cuando la contingencia profesional estuviera a cargo de la entidad gestora, esta abonará al interesado las diferencias que le correspondan.
+
+De igual modo se procederá cuando la resolución determine el carácter común de la contingencia, modificando la anterior calificación como profesional y su protección hubiera sido dispensada por una mutua. Esta deberá ser reintegrada por la entidad gestora y el servicio público de salud de los gastos generados por las prestaciones económicas y asistenciales hasta la cuantía que corresponda a dichas prestaciones en consideración a su carácter común. Asimismo, la mutua, cuando ambas contingencias fueran protegidas por la misma, realizará las correspondientes compensaciones en sus cuentas.
+
+4. El equipo de valoración de incapacidades emitirá un informe preceptivo, que elevará al director provincial del Instituto Nacional de la Seguridad Social, en el que se pronunciará sobre la contingencia que ha originado el proceso de dicha incapacidad.
+
+5. Emitido el informe del equipo de valoración de incapacidades, el director provincial competente del Instituto Nacional de la Seguridad Social dictará la resolución que corresponda, en el plazo máximo de quince días hábiles a contar desde la aportación de la documentación por las partes interesadas, o del agotamiento de los plazos fijados para ello en el apartado 2 de este artículo.
+
+En el ámbito de aplicación del Régimen Especial de Trabajadores del Mar, el informe preceptivo del correspondiente equipo de valoración de incapacidades será formulado ante el director provincial del Instituto Social de la Marina, para que este adopte la resolución que corresponda y proceda a su posterior notificación a las partes interesadas.
+
+6. La resolución que se dicte deberá pronunciarse sobre los siguientes extremos:
+
+a) Determinación de la contingencia, común o profesional, de la que derive la situación de incapacidad temporal y si el proceso es o no recaída de otro anterior.
+
+b) Efectos que correspondan, en el proceso de incapacidad temporal, como consecuencia de la determinación de la contingencia causante, cuando coincidan en el tiempo dolencias derivadas de distintas contingencias.
+
+c) Sujeto responsable de las prestaciones económicas y sanitarias.
+
+7. La resolución será comunicada al interesado, a la empresa, a la mutua y al servicio público de salud. Las comunicaciones efectuadas entre las entidades gestoras, la mutua y la empresa se realizarán preferentemente por medios electrónicos, informáticos o telemáticos que permitan la mayor rapidez en la información.
+
+8. Las resoluciones emitidas por la entidad gestora, en el ejercicio de las competencias establecidas en este artículo, podrán considerarse dictadas con los efectos atribuidos a la resolución de una reclamación previa, de conformidad con lo dispuesto en el artículo 71 de la Ley 36/2011, de 10 de octubre, reguladora de la jurisdicción social.
+
+<!-- ART:art-7 -->
+# Artículo 7. Prolongación de efectos de la incapacidad temporal y agotamiento de la misma.
+
+1. La prolongación de los efectos de la incapacidad temporal, en los supuestos contenidos en el artículo 131 bis.2, párrafo segundo, de la Ley General de la Seguridad Social, requerirá que el órgano competente para evaluar, calificar y revisar la situación de incapacidad temporal determine la conveniencia de no proceder de inmediato a la calificación de la incapacidad permanente, atendida la situación clínica del interesado y su capacidad laboral.
+
+El director provincial de la entidad gestora, a propuesta de los órganos competentes para evaluar, calificar y revisar la situación de incapacidad laboral y previa audiencia de la mutua por un plazo máximo de siete días hábiles, respecto de los procesos correspondientes a trabajadores protegidos por las mismas, dictará resolución expresa demorando, en su caso, la calificación, que no podrá sobrepasar los setecientos treinta días naturales siguientes a la fecha en que se haya iniciado la incapacidad temporal.
+
+2. Cuando se dicte resolución administrativa por el director provincial del Instituto Nacional de la Seguridad Social o del Instituto Social de la Marina, en virtud de lo establecido en el apartado anterior, las entidades gestoras remitirán a las empresas, por vía telemática, el resultado de la referida resolución.

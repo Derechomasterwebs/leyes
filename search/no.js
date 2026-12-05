@@ -13099,6 +13099,24 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title1",
       "art-14",
       "Artículo 14. Evaluación y defensa de la tesis doctoral."
+    ],
+    [
+      "BOE-A-2009-10751",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-24-1988-de-28-de-jul",
+      "Artículo primero. Modificación de la Ley 24/1988, de 28"
+    ],
+    [
+      "BOE-A-2009-10751",
+      "title1",
+      "articulo-segundo-modificacion-de-la-ley-26-1988-de-29-de-jul",
+      "Artículo segundo. Modificación de la Ley 26/1988, de 29"
+    ],
+    [
+      "BOE-A-2009-10751",
+      "title1",
+      "articulo-tercero-modificacion-del-texto-refundido-de-la-ley-",
+      "Artículo tercero. Modificación del Texto Refundido de l"
     ]
   ],
   "notorio": [
@@ -13769,6 +13787,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title1",
       "art-7",
       "Artículo 7. Beneficios fiscales."
+    ],
+    [
+      "BOE-A-2009-9481",
+      "title3",
+      "art-57",
+      "Artículo 57. Interrupción de las pruebas."
     ]
   ],
   "notificado": [
@@ -24313,6 +24337,18 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title1",
       "articulo-unico-modificacion-del-texto-articulado-de-la-ley-s",
       "Artículo único. Modificación del texto articulado de la"
+    ],
+    [
+      "BOE-A-2009-14788",
+      "title3",
+      "art-6",
+      "Artículo 6. Deber de comunicación."
+    ],
+    [
+      "BOE-A-2009-2029",
+      "title3",
+      "art-5",
+      "Artículo 5. Fases preliminares de actuación al tratamie"
     ]
   ],
   "notaria": [
@@ -30663,6 +30699,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title2",
       "art-2",
       "Artículo 2. Identificación."
+    ],
+    [
+      "BOE-A-2009-18476",
+      "title2",
+      "art-2",
+      "Artículo 2. Identificación."
     ]
   ],
   "notifique": [
@@ -34947,6 +34989,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title3",
       "art-14",
       "Artículo 14. Condiciones de acceso a los servicios de i"
+    ],
+    [
+      "BOE-A-2009-17001",
+      "title2",
+      "art-9",
+      "Artículo 9. Tipos de obras, equipamiento y otras invers"
     ]
   ],
   "nombraran": [
@@ -35249,6 +35297,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title3",
       "art-20",
       "Artículo 20. Nombramiento de instructor y secretario."
+    ],
+    [
+      "BOE-A-2009-2508",
+      "title3",
+      "art-5",
+      "Artículo 5. Órganos de evaluación y sus funciones."
     ]
   ],
   "nominativas": [
@@ -36303,6 +36357,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2009-5129",
+      "title1",
+      "art-9",
+      "Artículo 9. Comunicación de los resultados de la inspec"
     ]
   ],
   "normativos": [
@@ -38307,6 +38367,18 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title6",
       "art-203",
       "Artículo 203. Acta notarial."
+    ],
+    [
+      "BOE-A-2009-14788",
+      "title4",
+      "art-57",
+      "Artículo 57. Instrucción del procedimiento."
+    ],
+    [
+      "BOE-A-2009-2552",
+      "title4",
+      "art-23",
+      "Artículo 23. Dirección."
     ]
   ],
   "nombrarle": [
@@ -42147,6 +42219,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title9",
       "art-32",
       "Artículo 32. Inspección, supervisión de actividades y m"
+    ],
+    [
+      "BOE-A-2009-5129",
+      "title1",
+      "art-5",
+      "Artículo 5. Responsabilidades y obligaciones de los ope"
     ]
   ],
   "normalizados": [
@@ -44033,6 +44111,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title11",
       "art-205",
       "Artículo 205. Medidas cautelares."
+    ],
+    [
+      "BOE-A-2009-9481",
+      "title2",
+      "art-39",
+      "Artículo 39. Suspensión cautelar de la vigencia del per"
     ]
   ],
   "notifican": [
@@ -47787,6 +47871,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title1",
       "articulo-primero-modificacion-del-real-decreto-1882-1978-de-",
       "Artículo primero. Modificación del Real Decreto 1882/19"
+    ],
+    [
+      "BOE-A-2008-20802",
+      "title1",
+      "articulo-noveno-bonificacion-en-el-impuesto-sobre-las-primas",
+      "Artículo noveno. Bonificación en el Impuesto sobre las "
     ]
   ],
   "nonies": [
@@ -47969,6 +48059,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title15",
       "art-529-2",
       "Artículo 529 nonies. Evaluación del desempeño."
+    ],
+    [
+      "BOE-A-2008-20802",
+      "title1",
+      "articulo-quinto-modificacion-de-la-ley-37-1992-de-28-de-dici",
+      "Artículo quinto. Modificación de la Ley 37/1992, de 28 "
     ]
   ],
   "novovicies": [
@@ -48663,6 +48759,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2009-6646",
+      "title1",
+      "art-8",
+      "Artículo 8. Criterios de valoración."
     ]
   ],
   "nombrarse": [
@@ -49893,6 +49995,18 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2009-13988",
+      "title5",
+      "art-9",
+      "Artículo 9. Obligaciones adicionales de servicio públic"
+    ],
+    [
+      "BOE-A-2009-2552",
+      "title3",
+      "art-16",
+      "Artículo 16. Obligaciones de los Académicos Correspondi"
     ]
   ],
   "nombro": [
@@ -49997,6 +50111,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title3",
       "art-13",
       "Artículo 13. Abstención y recusación."
+    ],
+    [
+      "BOE-A-2009-2508",
+      "title3",
+      "art-7",
+      "Artículo 7. Abstención y recusación."
     ]
   ],
   "nombrada": [
@@ -53073,6 +53193,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title6",
       "art-44",
       "Artículo 44. Modificación del Real Decreto Ley 6/2000, "
+    ],
+    [
+      "BOE-A-2009-9481",
+      "title2",
+      "art-39",
+      "Artículo 39. Suspensión cautelar de la vigencia del per"
     ]
   ],
   "notificante": [
@@ -53877,6 +54003,18 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title1",
       "articulo-cuarto-modificacion-de-la-ley-1-2000-de-7-de-enero-",
       "Artículo cuarto. Modificación de la Ley 1/2000, de 7 de"
+    ],
+    [
+      "BOE-A-2009-14788",
+      "title7",
+      "art-90",
+      "Artículo 90. Competencia y procedimiento"
+    ],
+    [
+      "BOE-A-2008-20751",
+      "title2",
+      "art-30",
+      "Artículo 30. Gestión de las viviendas protegidas en arr"
     ]
   ],
   "notoriedad": [
@@ -54047,6 +54185,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title6",
       "art-47",
       "Artículo 47. Modificación de la Ley 29/2006, de 26 de j"
+    ],
+    [
+      "BOE-A-2009-17606",
+      "title11",
+      "art-38",
+      "Artículo 38. Publicidad y promoción de los productos."
     ]
   ],
   "nobiliarios": [
@@ -54957,6 +55101,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title1",
       "art-5",
       "Artículo 5. Poder de representación en aduanas."
+    ],
+    [
+      "BOE-A-2009-18733",
+      "title1",
+      "articulo-segundo-modificacion-de-la-ley-1-2000-de-7-de-enero",
+      "Artículo segundo. Modificación de la Ley 1/2000, de 7 d"
     ]
   ],
   "notificase": [
@@ -55059,6 +55209,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title6",
       "art-67",
       "Artículo 67. Admisión en el espacio controlado de prueb"
+    ],
+    [
+      "BOE-A-2009-5129",
+      "title1",
+      "art-5",
+      "Artículo 5. Responsabilidades y obligaciones de los ope"
     ]
   ],
   "notare": [
@@ -55421,6 +55577,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title1",
       "art-10",
       "Artículo 10. Vigilancia de la salud."
+    ],
+    [
+      "BOE-A-2009-17606",
+      "title1",
+      "art-4",
+      "Artículo 4. Garantías sanitarias de los productos."
     ]
   ],
   "nociva": [
@@ -55925,6 +56087,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title1",
       "art-12",
       "Artículo 12. Dirección de tesis."
+    ],
+    [
+      "BOE-A-2008-20802",
+      "title1",
+      "articulo-primero-modificacion-del-texto-refundido-de-la-ley-",
+      "Artículo primero. Modificación del Texto Refundido de l"
     ]
   ],
   "novedosas": [
@@ -56045,6 +56213,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title3",
       "art-13",
       "Artículo 13. Coordinación archivística."
+    ],
+    [
+      "BOE-A-2009-504",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
     ]
   ],
   "notificarselo": [
@@ -56407,6 +56581,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title5",
       "art-37",
       "Artículo 37. Periodicidad de las mediciones a la atmósf"
+    ],
+    [
+      "BOE-A-2009-2552",
+      "title2",
+      "art-2",
+      "Artículo 2. Emblema."
     ]
   ],
   "noroeste": [
@@ -56741,6 +56921,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title5",
       "art-34",
       "Artículo 34. Contenido de la cartografía catastral."
+    ],
+    [
+      "BOE-A-2009-2508",
+      "title3",
+      "art-12",
+      "Artículo 12. Evaluaciones extraordinarias para determin"
     ]
   ],
   "notificarselos": [

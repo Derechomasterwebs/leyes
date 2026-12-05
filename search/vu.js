@@ -3629,6 +3629,18 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title4",
       "art-34",
       "Artículo 34. Características del seguro para la demostr"
+    ],
+    [
+      "BOE-A-2009-9043",
+      "title2",
+      "art-20",
+      "Artículo 20. Modificación del certificado."
+    ],
+    [
+      "BOE-A-2009-3145",
+      "title2",
+      "art-4",
+      "Artículo 4. Objeto de la inspección aeronáutica."
     ]
   ],
   "vuelo": [

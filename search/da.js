@@ -4553,6 +4553,18 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title2",
       "art-8",
       "Artículo 8. Director suplente."
+    ],
+    [
+      "BOE-A-2009-9481",
+      "title3",
+      "art-55",
+      "Artículo 55. Otros requisitos para la realización de la"
+    ],
+    [
+      "BOE-A-2008-20751",
+      "title1",
+      "art-12",
+      "Artículo 12. Préstamos convenidos: Características."
     ]
   ],
   "datos": [
@@ -10853,6 +10865,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title1",
       "articulo-unico-modificacion-del-texto-articulado-de-la-ley-s",
       "Artículo único. Modificación del texto articulado de la"
+    ],
+    [
+      "BOE-A-2009-9973",
+      "title2",
+      "art-9",
+      "Artículo 9. Concurso con otros procedimientos."
     ]
   ],
   "dada": [
@@ -12739,6 +12757,36 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title3",
       "art-24",
       "Artículo 24. Relación numérica profesor-alumnado."
+    ],
+    [
+      "BOE-A-2009-3424",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2009-3424",
+      "title1",
+      "art-2",
+      "Artículo 2. Convalidación de la materia de Música de la"
+    ],
+    [
+      "BOE-A-2009-3424",
+      "title1",
+      "art-3",
+      "Artículo 3. Convalidaciones entre diversas materias del"
+    ],
+    [
+      "BOE-A-2009-3424",
+      "title1",
+      "art-4",
+      "Artículo 4. Exención de la materia de Educación Física "
+    ],
+    [
+      "BOE-A-2009-3424",
+      "title1",
+      "art-5",
+      "Artículo 5. Procedimiento de las convalidaciones o exen"
     ]
   ],
   "darsele": [
@@ -12973,6 +13021,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title3",
       "art-17",
       "Artículo 17. Restricción del tránsito y controles en la"
+    ],
+    [
+      "BOE-A-2009-18476",
+      "title2",
+      "art-8",
+      "Artículo 8. Prospectiva del título en el sector o secto"
     ]
   ],
   "dandosele": [
@@ -13777,6 +13831,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title3",
       "art-44",
       "Artículo 44. Derechos de carácter laboral y de segurida"
+    ],
+    [
+      "BOE-A-2009-12206",
+      "title1",
+      "art-5",
+      "Artículo 5. Movimiento."
     ]
   ],
   "darles": [
@@ -14285,6 +14345,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2009-10751",
+      "title1",
+      "articulo-tercero-modificacion-del-texto-refundido-de-la-ley-",
+      "Artículo tercero. Modificación del Texto Refundido de l"
     ]
   ],
   "danar": [
@@ -14523,6 +14589,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2009-10751",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-24-1988-de-28-de-jul",
+      "Artículo primero. Modificación de la Ley 24/1988, de 28"
     ]
   ],
   "dana": [
@@ -16273,6 +16345,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title1",
       "articulo-unico-modificacion-del-reglamento-de-los-impuestos-",
       "Artículo único. Modificación del Reglamento de los Impu"
+    ],
+    [
+      "BOE-A-2009-2029",
+      "title3",
+      "art-8",
+      "Artículo 8. Actuaciones básicas."
     ]
   ],
   "daten": [
@@ -17093,6 +17171,18 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title2",
       "art-7",
       "Artículo 7. Contenido de la información."
+    ],
+    [
+      "BOE-A-2009-2029",
+      "title3",
+      "art-14",
+      "Artículo 14. Zona de necroidentificación y autopsias."
+    ],
+    [
+      "BOE-A-2009-2029",
+      "title3",
+      "art-16",
+      "Artículo 16. Tratamiento de los cadáveres no identifica"
     ]
   ],
   "dancistico": [
@@ -17469,6 +17559,32 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title3",
       "art-5",
       "Artículo 5. Características de la receta médica oficial"
+    ]
+  ],
+  "dactilarmente": [
+    [
+      "BOE-A-2009-2029",
+      "title3",
+      "art-13",
+      "Artículo 13. Zona de recepción de cadáveres y restos hu"
+    ],
+    [
+      "BOE-A-2009-2029",
+      "title3",
+      "art-14",
+      "Artículo 14. Zona de necroidentificación y autopsias."
+    ],
+    [
+      "BOE-A-2009-2029",
+      "title3",
+      "art-15",
+      "Artículo 15. Tratamiento de los cadáveres identificados"
+    ],
+    [
+      "BOE-A-2009-2029",
+      "title3",
+      "art-16",
+      "Artículo 16. Tratamiento de los cadáveres no identifica"
     ]
   ]
 };

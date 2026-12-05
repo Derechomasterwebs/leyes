@@ -12279,6 +12279,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title2",
       "art-6",
       "Artículo 6. Infracciones derivadas del Reglamento (CE) "
+    ],
+    [
+      "BOE-A-2009-9973",
+      "title2",
+      "art-5",
+      "Artículo 5. Infracciones en materia de precursores de d"
     ]
   ],
   "tiempos": [
@@ -13537,6 +13543,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title6",
       "art-33",
       "Artículo 33. Modificación de la Ley 34/2007, de 15 de n"
+    ],
+    [
+      "BOE-A-2009-9973",
+      "title2",
+      "art-8",
+      "Artículo 8. Infracciones muy graves."
     ]
   ],
   "titulados": [
@@ -14421,6 +14433,24 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title1",
       "art-4",
       "Artículo 4. Registros de las Administraciones públicas."
+    ],
+    [
+      "BOE-A-2009-11932",
+      "title2",
+      "art-22",
+      "Artículo 22. Capacitación del personal que opera las in"
+    ],
+    [
+      "BOE-A-2009-11932",
+      "title2",
+      "art-23",
+      "Artículo 23. Acreditación de la capacitación."
+    ],
+    [
+      "BOE-A-2009-1111",
+      "title1",
+      "art-5",
+      "Artículo 5. Requisitos."
     ]
   ],
   "tituladas": [
@@ -16829,6 +16859,18 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title1",
       "art-4",
       "Artículo 4. Ayudas excepcionales en materia de vivienda"
+    ],
+    [
+      "BOE-A-2009-17001",
+      "title2",
+      "art-9",
+      "Artículo 9. Tipos de obras, equipamiento y otras invers"
+    ],
+    [
+      "BOE-A-2008-20751",
+      "title2",
+      "art-65",
+      "Artículo 65. Requisitos para acceder a la financiación."
     ]
   ],
   "tipologia": [
@@ -19325,6 +19367,36 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title1",
       "articulo-quinto-modificacion-del-texto-refundido-de-la-ley-d",
       "Artículo quinto. Modificación del Texto Refundido de la"
+    ],
+    [
+      "BOE-A-2009-12751",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y adscripción."
+    ],
+    [
+      "BOE-A-2009-12751",
+      "title1",
+      "art-3",
+      "Artículo 3. Funciones."
+    ],
+    [
+      "BOE-A-2009-12751",
+      "title1",
+      "art-7",
+      "Artículo 7. Extinción de la comisión."
+    ],
+    [
+      "BOE-A-2009-7581",
+      "title1",
+      "art-1",
+      "Artículo 1. Financiación del déficit de tarifa."
+    ],
+    [
+      "BOE-A-2008-20802",
+      "title1",
+      "articulo-septimo-modificacion-del-texto-refundido-de-la-ley-",
+      "Artículo séptimo. Modificación del Texto Refundido de l"
     ]
   ],
   "timbrados": [
@@ -20349,6 +20421,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title7",
       "art-109",
       "Artículo 109. Comunicaciones de las comunidades autónom"
+    ],
+    [
+      "BOE-A-2009-10221",
+      "title1",
+      "art-2",
+      "Artículo 2. Funciones."
     ]
   ],
   "tirada": [
@@ -22645,6 +22723,24 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title4",
       "art-69",
       "Artículo 69. Solicitudes."
+    ],
+    [
+      "BOE-A-2009-17606",
+      "title2",
+      "art-10",
+      "Artículo 10. Requisitos para el otorgamiento de la lice"
+    ],
+    [
+      "BOE-A-2009-17607",
+      "title2",
+      "art-10",
+      "Artículo 10. Requisitos para el otorgamiento de la lice"
+    ],
+    [
+      "BOE-A-2009-11932",
+      "title2",
+      "art-22",
+      "Artículo 22. Capacitación del personal que opera las in"
     ]
   ],
   "ticket": [
@@ -22861,6 +22957,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title2",
       "art-8",
       "Artículo 8. Prospectiva del título en el sector o secto"
+    ],
+    [
+      "BOE-A-2009-3145",
+      "title5",
+      "art-34",
+      "Artículo 34. Cumplimiento de trámites por los inspeccio"
     ]
   ],
   "tipologicas": [
@@ -25355,6 +25457,22 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title2",
       "art-11",
       "Artículo 11. Utilización agraria de las tierras."
+    ]
+  ],
+  "tiroides": [
+    [
+      "BOE-A-2009-16772",
+      "title1",
+      "art-6",
+      "Artículo 6. Medidas para prevenir o limitar las entrada"
+    ]
+  ],
+  "tiroideos": [
+    [
+      "BOE-A-2009-11932",
+      "title2",
+      "art-19",
+      "Artículo 19. Programa de Protección Radiológica."
     ]
   ]
 };

@@ -2267,6 +2267,36 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title3",
       "art-35",
       "Artículo 35. Actuaciones iniciales."
+    ],
+    [
+      "BOE-A-2009-18733",
+      "title1",
+      "articulo-segundo-modificacion-de-la-ley-1-2000-de-7-de-enero",
+      "Artículo segundo. Modificación de la Ley 1/2000, de 7 d"
+    ],
+    [
+      "BOE-A-2009-14788",
+      "title4",
+      "art-56",
+      "Artículo 56. Contenido y publicidad del acuerdo de inic"
+    ],
+    [
+      "BOE-A-2009-14788",
+      "title4",
+      "art-57",
+      "Artículo 57. Instrucción del procedimiento."
+    ],
+    [
+      "BOE-A-2009-14788",
+      "title4",
+      "art-64",
+      "Artículo 64. Contenido y publicidad del acuerdo de inic"
+    ],
+    [
+      "BOE-A-2009-2073",
+      "title3",
+      "art-12",
+      "Artículo 12. Información contenida en las inscripciones"
     ]
   ],
   "edicto": [
@@ -8461,6 +8491,18 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title4",
       "art-43",
       "Artículo 43. Declaración de participación de los establ"
+    ],
+    [
+      "BOE-A-2009-13988",
+      "title5",
+      "art-9",
+      "Artículo 9. Obligaciones adicionales de servicio públic"
+    ],
+    [
+      "BOE-A-2009-9481",
+      "title2",
+      "art-4",
+      "Artículo 4. Clases de permiso de conducción y edad requ"
     ]
   ],
   "edificio": [
@@ -9739,6 +9781,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title5",
       "art-86",
       "Artículo 86. Delimitación del objeto."
+    ],
+    [
+      "BOE-A-2008-20751",
+      "title2",
+      "art-65",
+      "Artículo 65. Requisitos para acceder a la financiación."
     ]
   ],
   "edificaciones": [
@@ -10885,6 +10933,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title3",
       "art-9",
       "Artículo 9. Centros depositarios y de conservación."
+    ],
+    [
+      "BOE-A-2009-504",
+      "title1",
+      "art-2",
+      "Artículo 2. Funciones relativas a la gestión del ISBN."
     ]
   ],
   "editorial": [
@@ -11361,6 +11415,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2009-504",
+      "title1",
+      "art-2",
+      "Artículo 2. Funciones relativas a la gestión del ISBN."
     ]
   ],
   "editor": [
@@ -11579,6 +11639,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title4",
       "art-14",
       "Artículo 14. El número de depósito legal en las publica"
+    ],
+    [
+      "BOE-A-2009-504",
+      "title1",
+      "art-2",
+      "Artículo 2. Funciones relativas a la gestión del ISBN."
     ]
   ],
   "edulcorantes": [
@@ -12847,6 +12913,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title1",
       "articulo-unico-modificacion-del-texto-articulado-de-la-ley-s",
       "Artículo único. Modificación del texto articulado de la"
+    ],
+    [
+      "BOE-A-2009-2073",
+      "title3",
+      "art-13",
+      "Artículo 13. Inclusión de datos en el sistema."
     ]
   ],
   "edificabilidad": [
@@ -13065,6 +13137,24 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title6",
       "art-28",
       "Artículo 28. Indemnización de la facultad de participar"
+    ],
+    [
+      "BOE-A-2008-20751",
+      "title2",
+      "art-50",
+      "Artículo 50. Condiciones de las áreas de renovación urb"
+    ],
+    [
+      "BOE-A-2008-20751",
+      "title2",
+      "art-64",
+      "Artículo 64. Condiciones de las actuaciones protegidas."
+    ],
+    [
+      "BOE-A-2008-20751",
+      "title2",
+      "art-65",
+      "Artículo 65. Requisitos para acceder a la financiación."
     ]
   ],
   "editoras": [
@@ -13219,6 +13309,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title2",
       "art-5",
       "Artículo 5. Publicaciones excluidas del depósito legal."
+    ],
+    [
+      "BOE-A-2009-504",
+      "title1",
+      "art-2",
+      "Artículo 2. Funciones relativas a la gestión del ISBN."
     ]
   ],
   "editara": [
@@ -13507,6 +13603,18 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title6",
       "art-44",
       "Artículo 44. Modificación del Real Decreto Ley 6/2000, "
+    ],
+    [
+      "BOE-A-2009-14788",
+      "title7",
+      "art-94",
+      "Artículo 94. Venta directa."
+    ],
+    [
+      "BOE-A-2008-20751",
+      "title2",
+      "art-66",
+      "Artículo 66. Financiación de las actuaciones protegidas"
     ]
   ],
   "editando": [
@@ -14601,6 +14709,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title32",
       "art-13-6",
       "Artículo 13. Distancias entre instalaciones."
+    ],
+    [
+      "BOE-A-2008-20751",
+      "title2",
+      "art-35",
+      "Artículo 35. Características básicas y superficies."
     ]
   ],
   "edificarlos": [
@@ -14679,6 +14793,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title4",
       "art-15",
       "Artículo 15. Viviendas de alquiler en rotación y de alq"
+    ],
+    [
+      "BOE-A-2008-20751",
+      "title2",
+      "art-22",
+      "Artículo 22. Viviendas protegidas para arrendamiento."
     ]
   ],
   "edifica": [
@@ -15037,6 +15157,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title3",
       "art-9",
       "Artículo 9. Objetivos generales."
+    ],
+    [
+      "BOE-A-2009-18476",
+      "title3",
+      "art-9",
+      "Artículo 9. Objetivos generales."
     ]
   ],
   "educacionfpydeportes": [
@@ -15267,6 +15393,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title3",
       "art-10",
       "Artículo 10. Biblioteca Nacional de España."
+    ],
+    [
+      "BOE-A-2009-504",
+      "title1",
+      "art-2",
+      "Artículo 2. Funciones relativas a la gestión del ISBN."
     ]
   ],
   "edifact": [
@@ -15740,6 +15872,18 @@ window.BOE_SEARCH_SHARDS["ed"] = {
     ],
     [
       "BOE-A-2009-19149",
+      "title3",
+      "art-9",
+      "Artículo 9. Objetivos generales."
+    ],
+    [
+      "BOE-A-2009-18476",
+      "title2",
+      "art-5",
+      "Artículo 5. Competencias profesionales, personales y so"
+    ],
+    [
+      "BOE-A-2009-18476",
       "title3",
       "art-9",
       "Artículo 9. Objetivos generales."

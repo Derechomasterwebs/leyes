@@ -79,6 +79,18 @@ window.BOE_SEARCH_SHARDS["ee"] = {
       "title3",
       "art-13",
       "Artículo 13. Programa de formación y divulgación."
+    ],
+    [
+      "BOE-A-2009-17606",
+      "title1",
+      "art-5",
+      "Artículo 5. Requisitos esenciales."
+    ],
+    [
+      "BOE-A-2009-17606",
+      "title5",
+      "art-20",
+      "Artículo 20. Actuación de los organismos notificados en"
     ]
   ],
   "eees": [
@@ -441,6 +453,32 @@ window.BOE_SEARCH_SHARDS["ee"] = {
       "title1",
       "art-10",
       "Artículo 10. Chip y personalización de las estructuras "
+    ]
+  ],
+  "eecc": [
+    [
+      "BOE-A-2008-20751",
+      "title1",
+      "art-12",
+      "Artículo 12. Préstamos convenidos: Características."
+    ],
+    [
+      "BOE-A-2008-20751",
+      "title1",
+      "art-14",
+      "Artículo 14. Subsidiación de préstamos convenidos."
+    ],
+    [
+      "BOE-A-2008-20751",
+      "title1",
+      "art-18",
+      "Artículo 18. Convenios de colaboración con las entidade"
+    ],
+    [
+      "BOE-A-2008-20751",
+      "title1",
+      "art-20",
+      "Artículo 20. Financiación del Plan."
     ]
   ]
 };

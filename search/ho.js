@@ -3215,6 +3215,42 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title2",
       "art-20",
       "Artículo 20. Servicios de emergencia aeronáuticos."
+    ],
+    [
+      "BOE-A-2009-17606",
+      "title9",
+      "art-33",
+      "Artículo 33. Tarjeta de implantación."
+    ],
+    [
+      "BOE-A-2009-17607",
+      "title9",
+      "art-29",
+      "Artículo 29. Tarjeta de implantación."
+    ],
+    [
+      "BOE-A-2009-4724",
+      "title2",
+      "art-8",
+      "Artículo 8. Nacimiento, duración y extinción del derech"
+    ],
+    [
+      "BOE-A-2009-4724",
+      "title2",
+      "art-14",
+      "Artículo 14. Solicitud de la prestación económica por m"
+    ],
+    [
+      "BOE-A-2009-4724",
+      "title2",
+      "art-21",
+      "Artículo 21. Solicitud de la prestación económica por m"
+    ],
+    [
+      "BOE-A-2009-4724",
+      "title3",
+      "art-30",
+      "Artículo 30. Solicitud de la prestación económica por p"
     ]
   ],
   "hora": [
@@ -6265,6 +6301,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y finalidad."
+    ],
+    [
+      "BOE-A-2009-3145",
+      "title3",
+      "art-13",
+      "Artículo 13. Tratamiento de la información."
     ]
   ],
   "homogeneidad": [
@@ -15121,6 +15163,24 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title3",
       "art-10",
       "Artículo 10. Conservación del contrato de empleados de "
+    ],
+    [
+      "BOE-A-2009-4724",
+      "title2",
+      "art-8",
+      "Artículo 8. Nacimiento, duración y extinción del derech"
+    ],
+    [
+      "BOE-A-2009-4724",
+      "title2",
+      "art-14",
+      "Artículo 14. Solicitud de la prestación económica por m"
+    ],
+    [
+      "BOE-A-2009-4724",
+      "title2",
+      "art-17",
+      "Artículo 17. Nacimiento, duración y extinción."
     ]
   ],
   "hospitalizados": [
@@ -15333,6 +15393,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title1",
       "art-6",
       "Artículo 6. Criterios de inclusión de productos dietéti"
+    ],
+    [
+      "BOE-A-2009-4724",
+      "title3",
+      "art-26",
+      "Artículo 26. Nacimiento, duración y extinción del derec"
     ]
   ],
   "hospitalaria": [
@@ -16025,6 +16091,36 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title1",
       "art-3",
       "Artículo 3. Incompatibilidades."
+    ],
+    [
+      "BOE-A-2009-4724",
+      "title2",
+      "art-7",
+      "Artículo 7. Cálculo de la prestación."
+    ],
+    [
+      "BOE-A-2009-4724",
+      "title2",
+      "art-8",
+      "Artículo 8. Nacimiento, duración y extinción del derech"
+    ],
+    [
+      "BOE-A-2009-4724",
+      "title2",
+      "art-10",
+      "Artículo 10. Maternidad, incapacidad temporal y extinci"
+    ],
+    [
+      "BOE-A-2009-4724",
+      "title3",
+      "art-26",
+      "Artículo 26. Nacimiento, duración y extinción del derec"
+    ],
+    [
+      "BOE-A-2009-4724",
+      "title3",
+      "art-27",
+      "Artículo 27. Paternidad, incapacidad temporal y extinci"
     ]
   ],
   "hospitalizado": [
@@ -16093,6 +16189,18 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title2",
       "art-6",
       "Artículo 6. Duración."
+    ],
+    [
+      "BOE-A-2009-4724",
+      "title2",
+      "art-7",
+      "Artículo 7. Cálculo de la prestación."
+    ],
+    [
+      "BOE-A-2009-4724",
+      "title2",
+      "art-8",
+      "Artículo 8. Nacimiento, duración y extinción del derech"
     ]
   ],
   "homogeneas": [
@@ -17135,6 +17243,24 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title7",
       "art-129",
       "Artículo 129. Liquidación definitiva de los recursos de"
+    ],
+    [
+      "BOE-A-2009-12937",
+      "title1",
+      "art-10",
+      "Artículo 10. Inspección y control."
+    ],
+    [
+      "BOE-A-2009-12206",
+      "title1",
+      "art-8",
+      "Artículo 8. Régimen de control oficial y deber de infor"
+    ],
+    [
+      "BOE-A-2009-9481",
+      "title3",
+      "art-53",
+      "Artículo 53. Calificación de las pruebas."
     ]
   ],
   "homogeneizar": [
@@ -19761,6 +19887,42 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title1",
       "art-3",
       "Artículo 3. Requisitos previos y solicitud."
+    ],
+    [
+      "BOE-A-2009-12002",
+      "title2",
+      "art-8",
+      "Artículo 8. Procedimiento para la autorización de acces"
+    ],
+    [
+      "BOE-A-2009-12002",
+      "title2",
+      "art-9",
+      "Artículo 9. Autorización temporal de utilización de med"
+    ],
+    [
+      "BOE-A-2009-12002",
+      "title2",
+      "art-11",
+      "Artículo 11. Obligaciones del médico responsable del tr"
+    ],
+    [
+      "BOE-A-2009-12002",
+      "title4",
+      "art-18",
+      "Artículo 18. Procedimiento para el acceso individualiza"
+    ],
+    [
+      "BOE-A-2009-12002",
+      "title4",
+      "art-19",
+      "Artículo 19. Procedimiento para el acceso a medicamento"
+    ],
+    [
+      "BOE-A-2009-4724",
+      "title2",
+      "art-14",
+      "Artículo 14. Solicitud de la prestación económica por m"
     ]
   ],
   "honorables": [
@@ -23805,6 +23967,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title2",
       "art-7",
       "Artículo 7. Entorno profesional."
+    ],
+    [
+      "BOE-A-2009-18476",
+      "title2",
+      "art-7",
+      "Artículo 7. Entorno profesional."
     ]
   ],
   "homenaje": [
@@ -25227,6 +25395,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2009-2073",
+      "title2",
+      "art-7",
+      "Artículo 7. Acceso a la información contenida en el Reg"
     ]
   ],
   "honores": [
@@ -25673,6 +25847,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title6",
       "art-44",
       "Artículo 44. Honores fúnebres a los Infantes de España."
+    ],
+    [
+      "BOE-A-2009-6646",
+      "title1",
+      "art-11",
+      "Artículo 11. Tratamiento y honores."
     ]
   ],
   "horarias": [
@@ -26167,6 +26347,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title2",
       "art-6",
       "Artículo 6. Descanso adicional por efecto de las difere"
+    ],
+    [
+      "BOE-A-2009-3145",
+      "title2",
+      "art-4",
+      "Artículo 4. Objeto de la inspección aeronáutica."
     ]
   ],
   "honorifica": [
@@ -27845,6 +28031,18 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title7",
       "art-115",
       "Artículo 115. Liquidación definitiva."
+    ],
+    [
+      "BOE-A-2009-4724",
+      "title2",
+      "art-8",
+      "Artículo 8. Nacimiento, duración y extinción del derech"
+    ],
+    [
+      "BOE-A-2009-2029",
+      "title3",
+      "art-27",
+      "Artículo 27. La zona de obtención de datos «ante mortem"
     ]
   ],
   "hospederia": [
@@ -28095,6 +28293,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title3",
       "art-12",
       "Artículo 12. Normas relativas a ciclomotores y motocicl"
+    ],
+    [
+      "BOE-A-2008-20802",
+      "title1",
+      "articulo-octavo-modificacion-de-la-ley-38-1992-de-28-de-dici",
+      "Artículo octavo. Modificación de la Ley 38/1992, de 28 "
     ]
   ],
   "homologue": [
@@ -28139,6 +28343,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-1-2000-de-7-de-enero-d",
       "Artículo único. Modificación de la Ley 1/2000, de 7 de "
+    ],
+    [
+      "BOE-A-2009-18733",
+      "title1",
+      "articulo-segundo-modificacion-de-la-ley-1-2000-de-7-de-enero",
+      "Artículo segundo. Modificación de la Ley 1/2000, de 7 d"
     ]
   ],
   "honorificos": [
@@ -28509,6 +28719,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title1",
       "art-2",
       "Artículo 2. Modificación de la Ley 43/1995, de 27 de di"
+    ],
+    [
+      "BOE-A-2008-20802",
+      "title1",
+      "articulo-primero-modificacion-del-texto-refundido-de-la-ley-",
+      "Artículo primero. Modificación del Texto Refundido de l"
     ]
   ],
   "homologa": [
@@ -28657,6 +28873,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title11",
       "art-90",
       "Artículo 90. Funciones."
+    ],
+    [
+      "BOE-A-2009-11932",
+      "title2",
+      "art-23",
+      "Artículo 23. Acreditación de la capacitación."
     ]
   ],
   "homologarse": [
@@ -29287,6 +29509,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title1",
       "art-7",
       "Artículo 7. El Patronato."
+    ],
+    [
+      "BOE-A-2009-5131",
+      "title1",
+      "art-5",
+      "Artículo 5. Carácter de las distinciones."
     ]
   ],
   "horquillas": [
@@ -31173,6 +31401,18 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title3",
       "art-18",
       "Artículo 18. Patrocinio de reuniones científicas."
+    ],
+    [
+      "BOE-A-2009-17606",
+      "title11",
+      "art-40",
+      "Artículo 40. Patrocinio de reuniones científicas."
+    ],
+    [
+      "BOE-A-2009-17607",
+      "title11",
+      "art-36",
+      "Artículo 36. Patrocinio de reuniones científicas."
     ]
   ],
   "hondas": [
@@ -31927,6 +32167,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title6",
       "art-39",
       "Artículo 39. Normas de ejecución."
+    ],
+    [
+      "BOE-A-2009-17606",
+      "title3",
+      "art-11",
+      "Artículo 11. Clasificación."
     ]
   ],
   "holistica": [

@@ -427,6 +427,12 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title1",
       "art-6",
       "Artículo 6. Evaluación de los riesgos."
+    ],
+    [
+      "BOE-A-2009-9043",
+      "title2",
+      "art-13",
+      "Artículo 13. Estructura y contenido del manual del aero"
     ]
   ],
   "ilicitas": [
@@ -2211,6 +2217,24 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2009-9973",
+      "title2",
+      "art-7",
+      "Artículo 7. Infracciones graves."
+    ],
+    [
+      "BOE-A-2009-9973",
+      "title2",
+      "art-8",
+      "Artículo 8. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2009-3145",
+      "title2",
+      "art-5",
+      "Artículo 5. Alcance de la inspección aeronáutica."
     ]
   ],
   "ilicito": [
@@ -2975,6 +2999,24 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title11",
       "art-197",
       "Artículo 197. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2009-9973",
+      "title2",
+      "art-8",
+      "Artículo 8. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2009-9973",
+      "title3",
+      "art-14",
+      "Artículo 14. Graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2009-2073",
+      "title2",
+      "art-6",
+      "Artículo 6. Acceso a la información contenida en el Reg"
     ]
   ],
   "ilegalidad": [
@@ -3965,6 +4007,12 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title7",
       "art-61",
       "Artículo 61. Carácter de las condecoraciones y tratamie"
+    ],
+    [
+      "BOE-A-2009-6646",
+      "title1",
+      "art-11",
+      "Artículo 11. Tratamiento y honores."
     ]
   ],
   "illes": [
@@ -6785,6 +6833,24 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title1",
       "art-3",
       "Artículo 3. Fines del Museo Nacional del Romanticismo."
+    ],
+    [
+      "BOE-A-2009-2552",
+      "title2",
+      "art-1",
+      "Artículo 1. Naturaleza."
+    ],
+    [
+      "BOE-A-2009-2029",
+      "title3",
+      "art-17",
+      "Artículo 17. La autopsia judicial."
+    ],
+    [
+      "BOE-A-2009-2029",
+      "title3",
+      "art-18",
+      "Artículo 18. Tratamiento de Restos Humanos."
     ]
   ],
   "ilimitados": [
@@ -6815,6 +6881,12 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title2",
       "art-7",
       "Artículo 7. Contenido y forma de las reivindicaciones."
+    ],
+    [
+      "BOE-A-2009-2552",
+      "title2",
+      "art-2",
+      "Artículo 2. Emblema."
     ]
   ],
   "iluminado": [

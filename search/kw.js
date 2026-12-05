@@ -367,6 +367,18 @@ window.BOE_SEARCH_SHARDS["kw"] = {
       "title1",
       "art-3",
       "Artículo 3. Medidas de promoción de la competencia."
+    ],
+    [
+      "BOE-A-2009-7581",
+      "title1",
+      "art-3",
+      "Artículo 3. Modificación de las disposiciones adicional"
+    ],
+    [
+      "BOE-A-2009-1170",
+      "title1",
+      "articulo-unico-valor-unitario-especifico-por-central-a-aplic",
+      "Artículo único. Valor unitario específico por central a"
     ]
   ]
 };

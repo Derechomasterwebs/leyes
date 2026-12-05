@@ -2123,6 +2123,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title1",
       "articulo-tercero-modificacion-de-la-ley-38-1992-de-28-de-dic",
       "Artículo tercero. Modificación de la Ley 38/1992, de 28"
+    ],
+    [
+      "BOE-A-2009-7581",
+      "title2",
+      "art-5",
+      "Artículo 5. Transportista único de la red troncal de tr"
     ]
   ],
   "ganancias": [
@@ -6857,6 +6863,18 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title1",
       "art-4",
       "Artículo 4. Iniciación, instrucción e impulso del proce"
+    ],
+    [
+      "BOE-A-2009-9043",
+      "title1",
+      "art-1",
+      "Artículo 1. Normas técnicas de diseño y operación de ae"
+    ],
+    [
+      "BOE-A-2009-9043",
+      "title2",
+      "art-8",
+      "Artículo 8. Exenciones."
     ]
   ],
   "garantizara": [
@@ -11097,6 +11115,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title4",
       "art-14",
       "Artículo 14. Agencias de colocación."
+    ],
+    [
+      "BOE-A-2009-1111",
+      "title1",
+      "art-8",
+      "Artículo 8. Pérdida del reconocimiento y cancelación de"
     ]
   ],
   "garantizando": [
@@ -26143,6 +26167,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title7",
       "art-111",
       "Artículo 111. Cesión de la recaudación líquida por Impu"
+    ],
+    [
+      "BOE-A-2008-20802",
+      "title1",
+      "articulo-sexto-modificacion-de-la-ley-20-1991-de-7-de-junio-",
+      "Artículo sexto. Modificación de la Ley 20/1991, de 7 de"
     ]
   ],
   "gasoleos": [
@@ -26535,6 +26565,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title7",
       "art-111",
       "Artículo 111. Cesión de la recaudación líquida por Impu"
+    ],
+    [
+      "BOE-A-2008-20802",
+      "title1",
+      "articulo-sexto-modificacion-de-la-ley-20-1991-de-7-de-junio-",
+      "Artículo sexto. Modificación de la Ley 20/1991, de 7 de"
     ]
   ],
   "garajes": [
@@ -26771,6 +26807,18 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title1",
       "articulo-unico-modificacion-del-texto-articulado-de-la-ley-s",
       "Artículo único. Modificación del texto articulado de la"
+    ],
+    [
+      "BOE-A-2008-20751",
+      "title1",
+      "art-10",
+      "Artículo 10. Precios máximos de las viviendas protegida"
+    ],
+    [
+      "BOE-A-2008-20751",
+      "title2",
+      "art-59",
+      "Artículo 59. Financiación de las actuaciones protegidas"
     ]
   ],
   "galvanicos": [
@@ -27865,6 +27913,48 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title1",
       "art-4",
       "Artículo 4. Ayudas excepcionales en materia de vivienda"
+    ],
+    [
+      "BOE-A-2009-18733",
+      "title1",
+      "articulo-tercero-modificacion-de-la-ley-49-1960-de-21-de-jul",
+      "Artículo tercero. Modificación de la Ley 49/1960, de 21"
+    ],
+    [
+      "BOE-A-2008-20751",
+      "title1",
+      "art-8",
+      "Artículo 8. Superficies mínima y máxima de las vivienda"
+    ],
+    [
+      "BOE-A-2008-20751",
+      "title1",
+      "art-10",
+      "Artículo 10. Precios máximos de las viviendas protegida"
+    ],
+    [
+      "BOE-A-2008-20751",
+      "title2",
+      "art-22",
+      "Artículo 22. Viviendas protegidas para arrendamiento."
+    ],
+    [
+      "BOE-A-2008-20751",
+      "title2",
+      "art-32",
+      "Artículo 32. Viviendas protegidas para venta."
+    ],
+    [
+      "BOE-A-2008-20751",
+      "title2",
+      "art-35",
+      "Artículo 35. Características básicas y superficies."
+    ],
+    [
+      "BOE-A-2008-20751",
+      "title2",
+      "art-42",
+      "Artículo 42. Préstamos convenidos a los adquirentes."
     ]
   ],
   "gaseosas": [
@@ -29417,6 +29507,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title6",
       "art-65",
       "Artículo 65. Contabilidad de coberturas de transaccione"
+    ],
+    [
+      "BOE-A-2008-20802",
+      "title1",
+      "articulo-primero-modificacion-del-texto-refundido-de-la-ley-",
+      "Artículo primero. Modificación del Texto Refundido de l"
     ]
   ],
   "gama": [
@@ -32653,6 +32749,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title3",
       "art-19",
       "Artículo 19. Modificación de la Ley 34/1998, de 7 de oc"
+    ],
+    [
+      "BOE-A-2009-7581",
+      "title2",
+      "art-5",
+      "Artículo 5. Transportista único de la red troncal de tr"
     ]
   ],
   "galvanica": [
@@ -34075,6 +34177,18 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title1",
       "art-10",
       "Artículo 10. Modificación a la Ley 15/2012, de 27 de di"
+    ],
+    [
+      "BOE-A-2009-7581",
+      "title1",
+      "art-3",
+      "Artículo 3. Modificación de las disposiciones adicional"
+    ],
+    [
+      "BOE-A-2009-1170",
+      "title1",
+      "articulo-unico-valor-unitario-especifico-por-central-a-aplic",
+      "Artículo único. Valor unitario específico por central a"
     ]
   ],
   "gatos": [
@@ -34275,6 +34389,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title1",
       "art-15",
       "Artículo 15. Usos especiales en alimentación animal."
+    ],
+    [
+      "BOE-A-2009-17606",
+      "title1",
+      "art-5",
+      "Artículo 5. Requisitos esenciales."
     ]
   ],
   "gala": [
@@ -34631,6 +34751,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title3",
       "art-5-12",
       "Artículo 5. Identificación de las masas de agua superfi"
+    ],
+    [
+      "BOE-A-2009-1170",
+      "title1",
+      "articulo-unico-valor-unitario-especifico-por-central-a-aplic",
+      "Artículo único. Valor unitario específico por central a"
     ]
   ],
   "gallocanta": [
@@ -35169,6 +35295,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title4",
       "art-23",
       "Artículo 23. Modificación de la Ley 37/1992, de 28 de d"
+    ],
+    [
+      "BOE-A-2009-11932",
+      "title2",
+      "art-19",
+      "Artículo 19. Programa de Protección Radiológica."
     ]
   ],
   "galisancho": [

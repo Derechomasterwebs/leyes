@@ -489,6 +489,18 @@ window.BOE_SEARCH_SHARDS["sc"] = {
       "title1",
       "art-4",
       "Artículo 4. Funciones y obligaciones del órgano evaluad"
+    ],
+    [
+      "BOE-A-2009-17606",
+      "title9",
+      "art-33",
+      "Artículo 33. Tarjeta de implantación."
+    ],
+    [
+      "BOE-A-2009-17607",
+      "title9",
+      "art-29",
+      "Artículo 29. Tarjeta de implantación."
     ]
   ],
   "scb": [

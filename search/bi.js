@@ -5683,6 +5683,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2009-4724",
+      "title2",
+      "art-5",
+      "Artículo 5. Períodos mínimos de cotización."
     ]
   ],
   "bilaterales": [
@@ -7355,6 +7361,36 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2009-12206",
+      "title1",
+      "art-4",
+      "Artículo 4. Controles y toma de muestras previos al mov"
+    ],
+    [
+      "BOE-A-2009-2029",
+      "title3",
+      "art-8",
+      "Artículo 8. Actuaciones básicas."
+    ],
+    [
+      "BOE-A-2009-2029",
+      "title3",
+      "art-29",
+      "Artículo 29. Las funciones generales del equipo «ante m"
+    ],
+    [
+      "BOE-A-2009-2029",
+      "title3",
+      "art-30",
+      "Artículo 30. Actuación específica del médico-forense."
+    ],
+    [
+      "BOE-A-2009-2029",
+      "title3",
+      "art-31",
+      "Artículo 31. Actuación específica de los miembros de la"
     ]
   ],
   "billete": [
@@ -8837,6 +8873,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title1",
       "art-4",
       "Artículo 4. Condición de representante aduanero."
+    ],
+    [
+      "BOE-A-2009-11932",
+      "title2",
+      "art-18",
+      "Artículo 18. Obligaciones del titular de la instalación"
     ]
   ],
   "biblioteca": [
@@ -11711,6 +11753,24 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title5",
       "art-25",
       "Artículo 25. Cargos directivos de la Academia."
+    ],
+    [
+      "BOE-A-2009-2552",
+      "title4",
+      "art-21",
+      "Artículo 21. Cargos directivos y Junta de Gobierno."
+    ],
+    [
+      "BOE-A-2009-2552",
+      "title4",
+      "art-31",
+      "Artículo 31. Bibliotecario."
+    ],
+    [
+      "BOE-A-2009-2552",
+      "title5",
+      "art-46",
+      "Artículo 46. Régimen de sustitución de los cargos direc"
     ]
   ],
   "bibliografico": [
@@ -13989,6 +14049,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2009-12937",
+      "title1",
+      "art-4",
+      "Artículo 4. Condiciones mínimas de las explotaciones po"
     ]
   ],
   "bibliografia": [
@@ -14539,6 +14605,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title1",
       "articulo-unico-modificacion-del-reglamento-de-los-impuestos-",
       "Artículo único. Modificación del Reglamento de los Impu"
+    ],
+    [
+      "BOE-A-2008-20802",
+      "title1",
+      "articulo-sexto-modificacion-de-la-ley-20-1991-de-7-de-junio-",
+      "Artículo sexto. Modificación de la Ley 20/1991, de 7 de"
     ]
   ],
   "biodiesel": [
@@ -14625,6 +14697,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title1",
       "art-2",
       "Artículo 2. Modificación de la Ley 43/1995, de 27 de di"
+    ],
+    [
+      "BOE-A-2008-20802",
+      "title1",
+      "articulo-sexto-modificacion-de-la-ley-20-1991-de-7-de-junio-",
+      "Artículo sexto. Modificación de la Ley 20/1991, de 7 de"
     ]
   ],
   "biocombustibles": [
@@ -14893,6 +14971,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title1",
       "articulo-unico-modificacion-del-reglamento-de-los-impuestos-",
       "Artículo único. Modificación del Reglamento de los Impu"
+    ],
+    [
+      "BOE-A-2008-20802",
+      "title1",
+      "articulo-sexto-modificacion-de-la-ley-20-1991-de-7-de-junio-",
+      "Artículo sexto. Modificación de la Ley 20/1991, de 7 de"
     ]
   ],
   "biogas": [
@@ -15343,6 +15427,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title1",
       "articulo-unico-modificacion-del-reglamento-de-los-impuestos-",
       "Artículo único. Modificación del Reglamento de los Impu"
+    ],
+    [
+      "BOE-A-2008-20802",
+      "title1",
+      "articulo-sexto-modificacion-de-la-ley-20-1991-de-7-de-junio-",
+      "Artículo sexto. Modificación de la Ley 20/1991, de 7 de"
     ]
   ],
   "bituminosas": [
@@ -16629,6 +16719,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title5",
       "art-38",
       "Artículo 38. Modificación de la Ley 8/2003, de 24 de ab"
+    ],
+    [
+      "BOE-A-2009-16772",
+      "title1",
+      "art-6",
+      "Artículo 6. Medidas para prevenir o limitar las entrada"
     ]
   ],
   "biomedica": [
@@ -18249,6 +18345,24 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title5",
       "art-19",
       "Artículo 19. Modificación del Real Decreto 178/2004, de"
+    ],
+    [
+      "BOE-A-2009-12937",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2009-12937",
+      "title1",
+      "art-4",
+      "Artículo 4. Condiciones mínimas de las explotaciones po"
+    ],
+    [
+      "BOE-A-2009-12937",
+      "title1",
+      "art-8",
+      "Artículo 8. Obligaciones de los titulares."
     ]
   ],
   "bifobico": [
@@ -19265,6 +19379,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title1",
       "art-2",
       "Artículo 2. Objetivos del depósito legal."
+    ],
+    [
+      "BOE-A-2009-17606",
+      "title5",
+      "art-20",
+      "Artículo 20. Actuación de los organismos notificados en"
     ]
   ],
   "bibliometria": [
@@ -19433,6 +19553,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title1",
       "art-2",
       "Artículo 2. Composición."
+    ],
+    [
+      "BOE-A-2009-10221",
+      "title1",
+      "art-4",
+      "Artículo 4. Nombramiento y mandato."
     ]
   ],
   "biocida": [
@@ -19699,6 +19825,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title2",
       "art-5",
       "Artículo 5. Infracciones derivadas del Reglamento (CE) "
+    ],
+    [
+      "BOE-A-2009-16772",
+      "title1",
+      "art-6",
+      "Artículo 6. Medidas para prevenir o limitar las entrada"
     ]
   ],
   "bioacumule": [
@@ -20943,6 +21075,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title3",
       "art-14",
       "Artículo 14."
+    ],
+    [
+      "BOE-A-2009-13988",
+      "title1",
+      "art-3",
+      "Artículo 3. Límites de la financiación y dimensión econ"
     ]
   ],
   "bioclimaticas": [
@@ -21933,6 +22071,36 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title2",
       "art-4",
       "Artículo 4. Horas de presentación al servicio."
+    ]
+  ],
+  "biografias": [
+    [
+      "BOE-A-2009-2552",
+      "title2",
+      "art-3",
+      "Artículo 3. Funciones."
+    ]
+  ],
+  "biografico": [
+    [
+      "BOE-A-2009-2552",
+      "title2",
+      "art-3",
+      "Artículo 3. Funciones."
+    ],
+    [
+      "BOE-A-2009-2552",
+      "title4",
+      "art-23",
+      "Artículo 23. Dirección."
+    ]
+  ],
+  "biograficos": [
+    [
+      "BOE-A-2009-2552",
+      "title4",
+      "art-23",
+      "Artículo 23. Dirección."
     ]
   ]
 };

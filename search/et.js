@@ -6361,6 +6361,18 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title1",
       "art-2",
       "Artículo 2. Composición."
+    ],
+    [
+      "BOE-A-2009-17606",
+      "title8",
+      "art-30",
+      "Artículo 30. Investigaciones clínicas."
+    ],
+    [
+      "BOE-A-2009-17607",
+      "title8",
+      "art-26",
+      "Artículo 26. Investigaciones clínicas."
     ]
   ],
   "etiquetas": [
@@ -7089,6 +7101,12 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title10",
       "art-174",
       "Artículo 174. Competencias."
+    ],
+    [
+      "BOE-A-2009-2029",
+      "title3",
+      "art-9",
+      "Artículo 9. Procedimientos y modelos de recogida de dat"
     ]
   ],
   "etico": [
@@ -7673,6 +7691,30 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title1",
       "articulo-segundo-modificacion-de-la-ley-organica-2-2006-de-3",
       "Artículo segundo. Modificación de la Ley Orgánica 2/200"
+    ],
+    [
+      "BOE-A-2009-17606",
+      "title8",
+      "art-30",
+      "Artículo 30. Investigaciones clínicas."
+    ],
+    [
+      "BOE-A-2009-17606",
+      "title8",
+      "art-31",
+      "Artículo 31. Procedimiento para la autorización de las "
+    ],
+    [
+      "BOE-A-2009-17607",
+      "title8",
+      "art-26",
+      "Artículo 26. Investigaciones clínicas."
+    ],
+    [
+      "BOE-A-2009-17607",
+      "title8",
+      "art-27",
+      "Artículo 27. Procedimiento para la autorización de las "
     ]
   ],
   "etnicas": [
@@ -7881,6 +7923,18 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title4",
       "art-23",
       "Artículo 23. Modificación de la Ley 37/1992, de 28 de d"
+    ],
+    [
+      "BOE-A-2008-20802",
+      "title1",
+      "articulo-quinto-modificacion-de-la-ley-37-1992-de-28-de-dici",
+      "Artículo quinto. Modificación de la Ley 37/1992, de 28 "
+    ],
+    [
+      "BOE-A-2008-20802",
+      "title1",
+      "articulo-sexto-modificacion-de-la-ley-20-1991-de-7-de-junio-",
+      "Artículo sexto. Modificación de la Ley 20/1991, de 7 de"
     ]
   ],
   "etnografico": [
@@ -9089,6 +9143,18 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title5",
       "art-113",
       "Artículo 113. Garantía del etiquetado."
+    ],
+    [
+      "BOE-A-2009-17606",
+      "title7",
+      "art-29",
+      "Artículo 29. Exportación."
+    ],
+    [
+      "BOE-A-2009-17607",
+      "title7",
+      "art-25",
+      "Artículo 25. Exportación."
     ]
   ],
   "etnica": [
@@ -10353,6 +10419,18 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title2",
       "art-5",
       "Artículo 5. Valoración y selección del trabajo."
+    ],
+    [
+      "BOE-A-2009-2029",
+      "title4",
+      "art-35",
+      "Artículo 35. Reparto de muestras."
+    ],
+    [
+      "BOE-A-2009-2029",
+      "title4",
+      "art-36",
+      "Artículo 36. Tratamiento de los resultados de los análi"
     ]
   ],
   "etileno": [
@@ -10833,6 +10911,14 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title3",
       "art-10-bis",
       "Artículo 10 bis. Filmoteca Española."
+    ]
+  ],
+  "etiquete": [
+    [
+      "BOE-A-2009-17606",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ]
 };

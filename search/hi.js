@@ -7701,6 +7701,42 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title1",
       "art-2",
       "Artículo 2. Currículo mixto."
+    ],
+    [
+      "BOE-A-2009-17496",
+      "title1",
+      "art-2",
+      "Artículo 2. Composición."
+    ],
+    [
+      "BOE-A-2009-2552",
+      "title2",
+      "art-3",
+      "Artículo 3. Funciones."
+    ],
+    [
+      "BOE-A-2009-441",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2009-441",
+      "title1",
+      "art-3",
+      "Artículo 3. Iniciación del procedimiento. Solicitud de "
+    ],
+    [
+      "BOE-A-2009-441",
+      "title1",
+      "art-4",
+      "Artículo 4. Instrucción del procedimiento y resolución."
+    ],
+    [
+      "BOE-A-2009-441",
+      "title1",
+      "art-5",
+      "Artículo 5. Restitución material."
     ]
   ],
   "historicos": [
@@ -8923,6 +8959,18 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title2",
       "art-7",
       "Artículo 7. Elaboración de la evaluación preliminar del"
+    ],
+    [
+      "BOE-A-2009-2552",
+      "title2",
+      "art-3",
+      "Artículo 3. Funciones."
+    ],
+    [
+      "BOE-A-2009-2073",
+      "title2",
+      "art-6",
+      "Artículo 6. Acceso a la información contenida en el Reg"
     ]
   ],
   "hidraulicos": [
@@ -13985,6 +14033,30 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title3",
       "art-9",
       "Artículo 9. Objetivos generales."
+    ],
+    [
+      "BOE-A-2009-18476",
+      "title3",
+      "art-9",
+      "Artículo 9. Objetivos generales."
+    ],
+    [
+      "BOE-A-2009-17001",
+      "title2",
+      "art-9",
+      "Artículo 9. Tipos de obras, equipamiento y otras invers"
+    ],
+    [
+      "BOE-A-2009-15439",
+      "title2",
+      "art-7",
+      "Artículo 7. El Consejo Asesor."
+    ],
+    [
+      "BOE-A-2009-12205",
+      "title1",
+      "art-1",
+      "Artículo 1. Orden Civil del Mérito Medioambiental."
     ]
   ],
   "hidraulico": [
@@ -16451,6 +16523,18 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title6",
       "art-20",
       "Artículo 20. Cooperación internacional."
+    ],
+    [
+      "BOE-A-2009-16772",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2009-16772",
+      "title1",
+      "art-3",
+      "Artículo 3. Criterios para evaluar el estado químico de"
     ]
   ],
   "hipotecarios": [
@@ -17263,6 +17347,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title6",
       "art-67",
       "Artículo 67. Deducción por inversión en vivienda habitu"
+    ],
+    [
+      "BOE-A-2008-20802",
+      "title1",
+      "articulo-septimo-modificacion-del-texto-refundido-de-la-ley-",
+      "Artículo séptimo. Modificación del Texto Refundido de l"
     ]
   ],
   "hidrologicos": [
@@ -17889,6 +17979,24 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title5",
       "art-14",
       "Artículo 14. Coordinación con los planes hidrológicos d"
+    ],
+    [
+      "BOE-A-2009-16772",
+      "title1",
+      "art-3",
+      "Artículo 3. Criterios para evaluar el estado químico de"
+    ],
+    [
+      "BOE-A-2009-16772",
+      "title1",
+      "art-4",
+      "Artículo 4. Procedimiento de evaluación del estado quím"
+    ],
+    [
+      "BOE-A-2009-16772",
+      "title1",
+      "art-5",
+      "Artículo 5. Determinación e inversión de tendencias sig"
     ]
   ],
   "hicieron": [
@@ -22889,6 +22997,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2009-2552",
+      "title3",
+      "art-16",
+      "Artículo 16. Obligaciones de los Académicos Correspondi"
     ]
   ],
   "hipotecarias": [
@@ -25771,6 +25885,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2009-9481",
+      "title3",
+      "art-55",
+      "Artículo 55. Otros requisitos para la realización de la"
     ]
   ],
   "hipocarbonicos": [
@@ -28575,6 +28695,18 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title5",
       "art-20",
       "Artículo 20. Actuaciones subvencionables."
+    ],
+    [
+      "BOE-A-2009-15439",
+      "title1",
+      "art-4",
+      "Artículo 4. Objetivos del Fondo y principios que lo ins"
+    ],
+    [
+      "BOE-A-2009-15439",
+      "title3",
+      "art-10",
+      "Artículo 10. Líneas de actuación y actuaciones financia"
     ]
   ],
   "hidrogeologicas": [
@@ -30229,6 +30361,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title6",
       "art-96",
       "Artículo 96. Condiciones de concesión."
+    ],
+    [
+      "BOE-A-2009-12937",
+      "title1",
+      "art-4",
+      "Artículo 4. Condiciones mínimas de las explotaciones po"
     ]
   ],
   "hibridada": [
@@ -30993,6 +31131,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title7",
       "art-105",
       "Artículo 105. Subvenciones a las Entidades locales por "
+    ],
+    [
+      "BOE-A-2009-12937",
+      "title1",
+      "art-3",
+      "Artículo 3. Clasificación de las explotaciones porcinas"
     ]
   ],
   "hibridaciones": [
@@ -32043,6 +32187,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title1",
       "art-10",
       "Artículo 10. Vigilancia de la salud."
+    ],
+    [
+      "BOE-A-2009-2029",
+      "title3",
+      "art-29",
+      "Artículo 29. Las funciones generales del equipo «ante m"
     ]
   ],
   "hincapie": [
@@ -32331,6 +32481,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title4",
       "art-14",
       "Artículo 14. Autocontroles."
+    ],
+    [
+      "BOE-A-2009-18733",
+      "title1",
+      "articulo-tercero-modificacion-de-la-ley-49-1960-de-21-de-jul",
+      "Artículo tercero. Modificación de la Ley 49/1960, de 21"
     ]
   ],
   "hidromorfologicas": [
@@ -32695,6 +32851,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2009-13988",
+      "title1",
+      "art-2",
+      "Artículo 2. Financiación."
     ]
   ],
   "hipoteticos": [
@@ -33421,6 +33583,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title3",
       "art-30",
       "Artículo 30. Historial militar."
+    ],
+    [
+      "BOE-A-2009-11932",
+      "title2",
+      "art-19",
+      "Artículo 19. Programa de Protección Radiológica."
     ]
   ],
   "hipodermicas": [
@@ -34717,6 +34885,18 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title3",
       "art-9",
       "Artículo 9. Objetivos generales."
+    ],
+    [
+      "BOE-A-2009-18476",
+      "title2",
+      "art-5",
+      "Artículo 5. Competencias profesionales, personales y so"
+    ],
+    [
+      "BOE-A-2009-18476",
+      "title3",
+      "art-9",
+      "Artículo 9. Objetivos generales."
     ]
   ],
   "hidronivel": [
@@ -35429,6 +35609,18 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title6",
       "art-57",
       "Artículo 57. Modificación de la Ley 11/2010, de 28 de j"
+    ],
+    [
+      "BOE-A-2009-15439",
+      "title3",
+      "art-11",
+      "Artículo 11. Criterios geográficos de actuación."
+    ],
+    [
+      "BOE-A-2009-15439",
+      "title4",
+      "art-18",
+      "Artículo 18. Cofinanciación."
     ]
   ],
   "higienista": [
@@ -36385,6 +36577,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title1",
       "art-3",
       "Artículo 3. Principios generales de evaluación de certi"
+    ],
+    [
+      "BOE-A-2009-9481",
+      "title3",
+      "art-55",
+      "Artículo 55. Otros requisitos para la realización de la"
     ]
   ],
   "hidrolizados": [
@@ -36593,6 +36791,22 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title4",
       "art-25",
       "Artículo 25. Normas generales en los actos militares."
+    ]
+  ],
+  "historiae": [
+    [
+      "BOE-A-2009-2552",
+      "title2",
+      "art-2",
+      "Artículo 2. Emblema."
+    ]
+  ],
+  "historiadores": [
+    [
+      "BOE-A-2009-2552",
+      "title4",
+      "art-32",
+      "Artículo 32. Anticuario."
     ]
   ]
 };

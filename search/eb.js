@@ -331,6 +331,12 @@ window.BOE_SEARCH_SHARDS["eb"] = {
       "title1",
       "art-4",
       "Artículo 4. Evaluación de peligros de accidente grave p"
+    ],
+    [
+      "BOE-A-2009-7581",
+      "title1",
+      "art-3",
+      "Artículo 3. Modificación de las disposiciones adicional"
     ]
   ],
   "ebanisteria": [

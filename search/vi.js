@@ -8853,6 +8853,18 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-2",
       "Artículo 2. Garantía en la prestación de servicios de t"
+    ],
+    [
+      "BOE-A-2009-9043",
+      "title2",
+      "art-6",
+      "Artículo 6. Obligaciones generales del gestor certifica"
+    ],
+    [
+      "BOE-A-2009-3145",
+      "title2",
+      "art-4",
+      "Artículo 4. Objeto de la inspección aeronáutica."
     ]
   ],
   "vicepresidente": [
@@ -22275,6 +22287,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-5",
       "Artículo 5. De la hoja de asiento."
+    ],
+    [
+      "BOE-A-2009-2508",
+      "title2",
+      "art-1",
+      "Artículo 1. Definiciones."
     ]
   ],
   "vinculada": [
@@ -24359,6 +24377,18 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "articulo-cuarto-modificacion-real-decreto-661-2007-de-25-de-",
       "Artículo cuarto. Modificación Real Decreto 661/2007, de"
+    ],
+    [
+      "BOE-A-2009-14788",
+      "title7",
+      "art-105",
+      "Artículo 105. Adjudicación."
+    ],
+    [
+      "BOE-A-2009-14788",
+      "title7",
+      "art-114",
+      "Artículo 114. Apertura de proposiciones y adjudicación."
     ]
   ],
   "virtuales": [
@@ -32615,6 +32645,18 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title6",
       "art-87",
       "Artículo 87. Tasa de Aterrizaje."
+    ],
+    [
+      "BOE-A-2009-4724",
+      "title2",
+      "art-7",
+      "Artículo 7. Cálculo de la prestación."
+    ],
+    [
+      "BOE-A-2009-4724",
+      "title4",
+      "art-48",
+      "Artículo 48. Situaciones de pluriactividad."
     ]
   ],
   "vigesimoquinta": [
@@ -33447,6 +33489,18 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title6",
       "art-42",
       "Artículo 42. Modificación del Texto Refundido de la Ley"
+    ],
+    [
+      "BOE-A-2009-9043",
+      "title1",
+      "art-1",
+      "Artículo 1. Normas técnicas de diseño y operación de ae"
+    ],
+    [
+      "BOE-A-2009-9043",
+      "title2",
+      "art-8",
+      "Artículo 8. Exenciones."
     ]
   ],
   "violacion": [
@@ -37383,6 +37437,24 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title4",
       "art-4",
       "Artículo 4. Presidencia."
+    ],
+    [
+      "BOE-A-2009-17496",
+      "title1",
+      "art-3",
+      "Artículo 3. Funciones del Presidente del Patronato."
+    ],
+    [
+      "BOE-A-2009-2552",
+      "title4",
+      "art-23",
+      "Artículo 23. Dirección."
+    ],
+    [
+      "BOE-A-2009-2552",
+      "title4",
+      "art-28",
+      "Artículo 28. Tesorería."
     ]
   ],
   "vinculo": [
@@ -40651,6 +40723,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-7-2010-de-31-de-marzo-",
       "Artículo único. Modificación de la Ley 7/2010, de 31 de"
+    ],
+    [
+      "BOE-A-2009-15442",
+      "title1",
+      "art-2",
+      "Artículo 2. Pago de la prestación económica por incapac"
     ]
   ],
   "videoconferencia": [
@@ -42145,6 +42223,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación espacial."
+    ],
+    [
+      "BOE-A-2009-9481",
+      "title2",
+      "art-21",
+      "Artículo 21. Permisos válidos para conducir en España."
     ]
   ],
   "visiblemente": [
@@ -42713,6 +42797,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "articulo-segundo-modificacion-del-real-decreto-225-2006-de-2",
       "Artículo segundo. Modificación del Real Decreto 225/200"
+    ],
+    [
+      "BOE-A-2009-7581",
+      "title1",
+      "art-3",
+      "Artículo 3. Modificación de las disposiciones adicional"
     ]
   ],
   "vial": [
@@ -44651,6 +44741,18 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title5",
       "art-20",
       "Artículo 20. De las votaciones y adopción de acuerdos."
+    ],
+    [
+      "BOE-A-2009-17496",
+      "title1",
+      "art-2",
+      "Artículo 2. Composición."
+    ],
+    [
+      "BOE-A-2009-17496",
+      "title1",
+      "art-4",
+      "Artículo 4. Funcionamiento del Patronato."
     ]
   ],
   "vinculan": [
@@ -46001,6 +46103,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title4",
       "art-27",
       "Artículo 27. Modificación de la Ley 32/2003, de 3 de no"
+    ],
+    [
+      "BOE-A-2008-20802",
+      "title1",
+      "articulo-primero-modificacion-del-texto-refundido-de-la-ley-",
+      "Artículo primero. Modificación del Texto Refundido de l"
     ]
   ],
   "vicepresidencia": [
@@ -52253,6 +52361,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-5",
       "Artículo 5. Principios inspiradores en la determinación"
+    ],
+    [
+      "BOE-A-2009-16772",
+      "title1",
+      "art-6",
+      "Artículo 6. Medidas para prevenir o limitar las entrada"
     ]
   ],
   "vincular": [
@@ -52559,6 +52673,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title36",
       "art-8-9",
       "Artículo 8. Condiciones de almacenamiento."
+    ],
+    [
+      "BOE-A-2008-20751",
+      "title2",
+      "art-58",
+      "Artículo 58. Actuaciones protegidas."
     ]
   ],
   "viarias": [
@@ -52759,6 +52879,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title8",
       "art-23",
       "Artículo 23. Sistema de notificación voluntaria."
+    ],
+    [
+      "BOE-A-2009-17001",
+      "title2",
+      "art-9",
+      "Artículo 9. Tipos de obras, equipamiento y otras invers"
     ]
   ],
   "visitas": [
@@ -53933,6 +54059,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title15",
       "art-529-octies",
       "Artículo 529 octies. Secretario del consejo de administ"
+    ],
+    [
+      "BOE-A-2009-2552",
+      "title5",
+      "art-46",
+      "Artículo 46. Régimen de sustitución de los cargos direc"
     ]
   ],
   "visado": [
@@ -56537,6 +56669,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-3",
       "Artículo 3. Ampliación del concepto de rehabilitación e"
+    ],
+    [
+      "BOE-A-2008-20802",
+      "title1",
+      "articulo-sexto-modificacion-de-la-ley-20-1991-de-7-de-junio-",
+      "Artículo sexto. Modificación de la Ley 20/1991, de 7 de"
     ]
   ],
   "viajero": [
@@ -56929,6 +57067,18 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title3",
       "art-45",
       "Artículo 45. Derechos y deberes de carácter económico."
+    ],
+    [
+      "BOE-A-2008-20802",
+      "title1",
+      "articulo-quinto-modificacion-de-la-ley-37-1992-de-28-de-dici",
+      "Artículo quinto. Modificación de la Ley 37/1992, de 28 "
+    ],
+    [
+      "BOE-A-2008-20802",
+      "title1",
+      "articulo-sexto-modificacion-de-la-ley-20-1991-de-7-de-junio-",
+      "Artículo sexto. Modificación de la Ley 20/1991, de 7 de"
     ]
   ],
   "vinos": [
@@ -57327,6 +57477,24 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2008-20802",
+      "title1",
+      "articulo-quinto-modificacion-de-la-ley-37-1992-de-28-de-dici",
+      "Artículo quinto. Modificación de la Ley 37/1992, de 28 "
+    ],
+    [
+      "BOE-A-2008-20802",
+      "title1",
+      "articulo-sexto-modificacion-de-la-ley-20-1991-de-7-de-junio-",
+      "Artículo sexto. Modificación de la Ley 20/1991, de 7 de"
+    ],
+    [
+      "BOE-A-2008-20802",
+      "title1",
+      "articulo-octavo-modificacion-de-la-ley-38-1992-de-28-de-dici",
+      "Artículo octavo. Modificación de la Ley 38/1992, de 28 "
     ]
   ],
   "vino": [
@@ -58549,6 +58717,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title6",
       "art-89",
       "Artículo 89. Tasa por prestación de servicios y utiliza"
+    ],
+    [
+      "BOE-A-2009-12937",
+      "title1",
+      "art-4",
+      "Artículo 4. Condiciones mínimas de las explotaciones po"
     ]
   ],
   "visuales": [
@@ -58911,6 +59085,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "articulo-decimosexto-modificacion-del-real-decreto-2060-2008",
       "Artículo decimosexto. Modificación del Real Decreto 206"
+    ],
+    [
+      "BOE-A-2009-9043",
+      "title2",
+      "art-13",
+      "Artículo 13. Estructura y contenido del manual del aero"
     ]
   ],
   "vistos": [
@@ -59205,6 +59385,24 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title6",
       "art-77",
       "Artículo 77. Requisitos."
+    ],
+    [
+      "BOE-A-2009-15056",
+      "title1",
+      "art-2",
+      "Artículo 2. Definición de generador de aerosol."
+    ],
+    [
+      "BOE-A-2009-15056",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2009-11932",
+      "title2",
+      "art-19",
+      "Artículo 19. Programa de Protección Radiológica."
     ]
   ],
   "videomagneticos": [
@@ -63665,6 +63863,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-14",
       "Artículo 14. Trámite de audiencia y resolución del proc"
+    ],
+    [
+      "BOE-A-2008-20802",
+      "title1",
+      "articulo-primero-modificacion-del-texto-refundido-de-la-ley-",
+      "Artículo primero. Modificación del Texto Refundido de l"
     ]
   ],
   "vinculaciones": [
@@ -65861,6 +66065,24 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "articulo-unico-modificacion-del-texto-articulado-de-la-ley-s",
       "Artículo único. Modificación del texto articulado de la"
+    ],
+    [
+      "BOE-A-2009-17606",
+      "title3",
+      "art-12",
+      "Artículo 12. Marcado de conformidad CE."
+    ],
+    [
+      "BOE-A-2009-17607",
+      "title3",
+      "art-11",
+      "Artículo 11. Marcado de conformidad CE."
+    ],
+    [
+      "BOE-A-2009-9043",
+      "title2",
+      "art-13",
+      "Artículo 13. Estructura y contenido del manual del aero"
     ]
   ],
   "viario": [
@@ -66701,6 +66923,18 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title3",
       "art-11",
       "Artículo 11. Servicios interoperables de información ge"
+    ],
+    [
+      "BOE-A-2009-15439",
+      "title1",
+      "art-4",
+      "Artículo 4. Objetivos del Fondo y principios que lo ins"
+    ],
+    [
+      "BOE-A-2009-13988",
+      "title2",
+      "art-6",
+      "Artículo 6. Aportación a realizar por los prestadores d"
     ]
   ],
   "vicesecretaria": [
@@ -67069,6 +67303,18 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-6",
       "Artículo 6. Secretaría General de la Presidencia del Go"
+    ],
+    [
+      "BOE-A-2009-2552",
+      "title4",
+      "art-21",
+      "Artículo 21. Cargos directivos y Junta de Gobierno."
+    ],
+    [
+      "BOE-A-2009-2552",
+      "title4",
+      "art-27",
+      "Artículo 27. Vicesecretaría."
     ]
   ],
   "vitales": [
@@ -67571,6 +67817,18 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title5",
       "art-27",
       "Artículo 27. Modificación de la Ley 1/2004, de 21 de di"
+    ],
+    [
+      "BOE-A-2009-13988",
+      "title1",
+      "art-2",
+      "Artículo 2. Financiación."
+    ],
+    [
+      "BOE-A-2009-13988",
+      "title2",
+      "art-6",
+      "Artículo 6. Aportación a realizar por los prestadores d"
     ]
   ],
   "victimizacion": [
@@ -69083,6 +69341,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-3",
       "Artículo 3. Modificación del Real Decreto-ley 20/2020, "
+    ],
+    [
+      "BOE-A-2009-14788",
+      "title3",
+      "art-6",
+      "Artículo 6. Deber de comunicación."
     ]
   ],
   "vivieran": [
@@ -69741,6 +70005,18 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "articulo-segundo-modificacion-del-codigo-civil",
       "Artículo segundo. Modificación del Código Civil."
+    ],
+    [
+      "BOE-A-2009-4724",
+      "title2",
+      "art-10",
+      "Artículo 10. Maternidad, incapacidad temporal y extinci"
+    ],
+    [
+      "BOE-A-2009-4724",
+      "title3",
+      "art-27",
+      "Artículo 27. Paternidad, incapacidad temporal y extinci"
     ]
   ],
   "viudo": [
@@ -71243,6 +71519,24 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title6",
       "art-96",
       "Artículo 96. Condiciones de concesión."
+    ],
+    [
+      "BOE-A-2009-16109",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2009-16109",
+      "title1",
+      "art-3",
+      "Artículo 3. Ingredientes y criterios de pureza."
+    ],
+    [
+      "BOE-A-2009-16109",
+      "title1",
+      "art-6",
+      "Artículo 6. Etiquetado específico."
     ]
   ],
   "vitalizantes": [
@@ -72059,6 +72353,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title5",
       "art-39",
       "Artículo 39. Modificación de la Ley 30/2006, de 26 de j"
+    ],
+    [
+      "BOE-A-2009-1171",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "vid": [
@@ -72559,6 +72859,18 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title2",
       "art-7",
       "Artículo 7. Entorno profesional."
+    ],
+    [
+      "BOE-A-2009-18476",
+      "title2",
+      "art-7",
+      "Artículo 7. Entorno profesional."
+    ],
+    [
+      "BOE-A-2009-17001",
+      "title2",
+      "art-9",
+      "Artículo 9. Tipos de obras, equipamiento y otras invers"
     ]
   ],
   "visitan": [
@@ -72657,6 +72969,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-8",
       "Artículo 8. Modificación de la Ley 55/2007, de 28 de di"
+    ],
+    [
+      "BOE-A-2009-2029",
+      "title3",
+      "art-8",
+      "Artículo 8. Actuaciones básicas."
     ]
   ],
   "vivencia": [
@@ -74747,6 +75065,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title10",
       "art-59",
       "Artículo 59. Requisitos de aplicación."
+    ],
+    [
+      "BOE-A-2009-17606",
+      "title1",
+      "art-5",
+      "Artículo 5. Requisitos esenciales."
     ]
   ],
   "viceconsules": [
@@ -77005,6 +77329,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title2",
       "art-16",
       "Artículo 16. Información para el público."
+    ],
+    [
+      "BOE-A-2009-13988",
+      "title2",
+      "art-6",
+      "Artículo 6. Aportación a realizar por los prestadores d"
     ]
   ],
   "visionarios": [
@@ -78375,6 +78705,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-43-2003-de-21-de-novie",
       "Artículo único. Modificación de la Ley 43/2003, de 21 d"
+    ],
+    [
+      "BOE-A-2009-12206",
+      "title1",
+      "art-5",
+      "Artículo 5. Movimiento."
     ]
   ],
   "vigi": [
@@ -78651,6 +78987,18 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2009-17606",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2009-17606",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito de aplicación y exclusiones."
     ]
   ],
   "viscosidad": [
@@ -80353,6 +80701,18 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title2",
       "art-14",
       "Artículo 14."
+    ],
+    [
+      "BOE-A-2009-2552",
+      "title5",
+      "art-42",
+      "Artículo 42. Escrutinio."
+    ],
+    [
+      "BOE-A-2009-2552",
+      "title5",
+      "art-46",
+      "Artículo 46. Régimen de sustitución de los cargos direc"
     ]
   ],
   "videocamaras": [
@@ -82057,6 +82417,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title2",
       "art-7",
       "Artículo 7. Entorno profesional."
+    ],
+    [
+      "BOE-A-2009-18476",
+      "title2",
+      "art-7",
+      "Artículo 7. Entorno profesional."
     ]
   ],
   "vidaoaladeseguros": [
@@ -82217,6 +82583,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title4",
       "art-20",
       "Artículo 20. Tesorería y Vicetesorería."
+    ],
+    [
+      "BOE-A-2009-2552",
+      "title4",
+      "art-29",
+      "Artículo 29. Vicetesorería."
     ]
   ],
   "vison": [
@@ -82425,6 +82797,18 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title2",
       "art-23",
       "Artículo 23. El Vicetesorero."
+    ],
+    [
+      "BOE-A-2009-2552",
+      "title4",
+      "art-21",
+      "Artículo 21. Cargos directivos y Junta de Gobierno."
+    ],
+    [
+      "BOE-A-2009-2552",
+      "title5",
+      "art-46",
+      "Artículo 46. Régimen de sustitución de los cargos direc"
     ]
   ],
   "vitral": [
@@ -82537,6 +82921,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title3",
       "art-12",
       "Artículo 12. Comercialización y puesta en servicio."
+    ],
+    [
+      "BOE-A-2009-11932",
+      "title2",
+      "art-19",
+      "Artículo 19. Programa de Protección Radiológica."
     ]
   ],
   "viroticas": [
@@ -82723,6 +83113,28 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title3",
       "art-2",
       "Artículo 2. Composición."
+    ]
+  ],
+  "vicecancilleria": [
+    [
+      "BOE-A-2009-6646",
+      "title1",
+      "art-6",
+      "Artículo 6. Consejo de la Orden Civil del Mérito de tel"
+    ]
+  ],
+  "vicedireccion": [
+    [
+      "BOE-A-2009-2552",
+      "title4",
+      "art-21",
+      "Artículo 21. Cargos directivos y Junta de Gobierno."
+    ],
+    [
+      "BOE-A-2009-2552",
+      "title4",
+      "art-25",
+      "Artículo 25. Vicedirección."
     ]
   ]
 };

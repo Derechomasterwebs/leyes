@@ -30311,6 +30311,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title1",
       "art-4",
       "Artículo 4. Condición de representante aduanero."
+    ],
+    [
+      "BOE-A-2009-17001",
+      "title1",
+      "art-5",
+      "Artículo 5. Verificación de la aplicación de los recurs"
     ]
   ],
   "juntas": [
@@ -34465,6 +34471,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title3",
       "art-9",
       "Artículo 9. Objetivos generales."
+    ],
+    [
+      "BOE-A-2009-18476",
+      "title3",
+      "art-9",
+      "Artículo 9. Objetivos generales."
     ]
   ],
   "justificados": [
@@ -35723,6 +35735,30 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title1",
       "art-2",
       "Artículo 2. Medidas consideradas equivalentes."
+    ],
+    [
+      "BOE-A-2009-14788",
+      "title7",
+      "art-125",
+      "Artículo 125. Requisitos."
+    ],
+    [
+      "BOE-A-2009-14788",
+      "title7",
+      "art-132",
+      "Artículo 132. Reversión."
+    ],
+    [
+      "BOE-A-2009-4724",
+      "title2",
+      "art-2",
+      "Artículo 2. Situaciones protegidas."
+    ],
+    [
+      "BOE-A-2009-4724",
+      "title3",
+      "art-22",
+      "Artículo 22. Situaciones protegidas."
     ]
   ],
   "jueces": [
@@ -38129,6 +38165,42 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title2",
       "art-7",
       "Artículo 7. Facultades del director de la demostración "
+    ],
+    [
+      "BOE-A-2009-17606",
+      "title5",
+      "art-19",
+      "Artículo 19. Actuaciones del organismo notificado."
+    ],
+    [
+      "BOE-A-2009-17607",
+      "title5",
+      "art-17",
+      "Artículo 17. Actuaciones del organismo notificado."
+    ],
+    [
+      "BOE-A-2009-10751",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-24-1988-de-28-de-jul",
+      "Artículo primero. Modificación de la Ley 24/1988, de 28"
+    ],
+    [
+      "BOE-A-2009-3145",
+      "title5",
+      "art-33",
+      "Artículo 33. Medidas provisionales."
+    ],
+    [
+      "BOE-A-2009-2552",
+      "title2",
+      "art-3",
+      "Artículo 3. Funciones."
+    ],
+    [
+      "BOE-A-2009-2552",
+      "title3",
+      "art-13",
+      "Artículo 13. Académicos Correspondientes."
     ]
   ],
   "juvenil": [
@@ -43145,6 +43217,18 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title3",
       "art-33",
       "Artículo 33. Autorización de los transformadores."
+    ],
+    [
+      "BOE-A-2009-14788",
+      "title3",
+      "art-27",
+      "Artículo 27. Documentación y procedimiento."
+    ],
+    [
+      "BOE-A-2009-9481",
+      "title2",
+      "art-22",
+      "Artículo 22. Canje de los permisos de conducción por su"
     ]
   ],
   "justificandose": [
@@ -47427,6 +47511,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title4",
       "art-25",
       "Artículo 25. Modificación de la Ley 48/2003, de 26 de n"
+    ],
+    [
+      "BOE-A-2009-3145",
+      "title5",
+      "art-36",
+      "Artículo 36. Trámite de audiencia."
     ]
   ],
   "justificase": [
@@ -49631,6 +49721,24 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title1",
       "art-5",
       "Artículo 5. Competencias que debe adquirir la doctorand"
+    ],
+    [
+      "BOE-A-2009-18733",
+      "title1",
+      "articulo-segundo-modificacion-de-la-ley-1-2000-de-7-de-enero",
+      "Artículo segundo. Modificación de la Ley 1/2000, de 7 d"
+    ],
+    [
+      "BOE-A-2009-3145",
+      "title5",
+      "art-30",
+      "Artículo 30. Denuncia de infracción aeronáutica."
+    ],
+    [
+      "BOE-A-2009-2552",
+      "title2",
+      "art-4",
+      "Artículo 4. Consultas y dictámenes."
     ]
   ],
   "jubilados": [
@@ -50451,6 +50559,30 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title5",
       "art-23",
       "Artículo 23. Obligaciones de los agentes económicos."
+    ],
+    [
+      "BOE-A-2009-17606",
+      "title6",
+      "art-26",
+      "Artículo 26. Obligaciones de los agentes económicos."
+    ],
+    [
+      "BOE-A-2009-17606",
+      "title11",
+      "art-38",
+      "Artículo 38. Publicidad y promoción de los productos."
+    ],
+    [
+      "BOE-A-2009-17607",
+      "title6",
+      "art-22",
+      "Artículo 22. Obligaciones de los agentes económicos."
+    ],
+    [
+      "BOE-A-2009-17607",
+      "title11",
+      "art-34",
+      "Artículo 34. Publicidad y promoción de los productos."
     ]
   ],
   "jurisprudencial": [
@@ -51371,6 +51503,18 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2009-9481",
+      "title2",
+      "art-21",
+      "Artículo 21. Permisos válidos para conducir en España."
+    ],
+    [
+      "BOE-A-2009-2552",
+      "title2",
+      "art-3",
+      "Artículo 3. Funciones."
     ]
   ],
   "juan": [
@@ -51965,6 +52109,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-60-2003-de-23-de-dicie",
       "Artículo único. Modificación de la Ley 60/2003, de 23 d"
+    ],
+    [
+      "BOE-A-2009-18733",
+      "title1",
+      "articulo-segundo-modificacion-de-la-ley-1-2000-de-7-de-enero",
+      "Artículo segundo. Modificación de la Ley 1/2000, de 7 d"
     ]
   ],
   "juzgador": [
@@ -52067,6 +52217,18 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2009-9043",
+      "title2",
+      "art-17",
+      "Artículo 17. Instrucción y resolución del expediente."
+    ],
+    [
+      "BOE-A-2009-9043",
+      "title2",
+      "art-20",
+      "Artículo 20. Modificación del certificado."
     ]
   ],
   "justificasen": [
@@ -53119,6 +53281,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title2",
       "art-7",
       "Artículo 7. Edades mínimas de los pilotos a distancia e"
+    ],
+    [
+      "BOE-A-2008-20802",
+      "title1",
+      "articulo-primero-modificacion-del-texto-refundido-de-la-ley-",
+      "Artículo primero. Modificación del Texto Refundido de l"
     ]
   ],
   "jugo": [
@@ -54053,6 +54221,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title2",
       "art-11",
       "Artículo 11. Medidas extraordinarias para la dinamizaci"
+    ],
+    [
+      "BOE-A-2009-2552",
+      "title2",
+      "art-3",
+      "Artículo 3. Funciones."
     ]
   ],
   "jubile": [
@@ -54665,6 +54839,14 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title1",
       "articulo-tercero-modificacion-de-la-ley-38-1992-de-28-de-dic",
       "Artículo tercero. Modificación de la Ley 38/1992, de 28"
+    ]
+  ],
+  "juz": [
+    [
+      "BOE-A-2009-1171",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ]
 };

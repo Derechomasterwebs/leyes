@@ -136,5 +136,13 @@ window.BOE_SEARCH_SHARDS["13"] = {
       "art-7",
       "Artículo 7. El Centro de Sistemas y Tecnologías de la I"
     ]
+  ],
+  "131bis": [
+    [
+      "BOE-A-2009-4724",
+      "title3",
+      "art-27",
+      "Artículo 27. Paternidad, incapacidad temporal y extinci"
+    ]
   ]
 };

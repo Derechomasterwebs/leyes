@@ -6291,6 +6291,48 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title1",
       "articulo-segundo-modificacion-del-real-decreto-2291-1985-de-",
       "Artículo segundo. Modificación del Real Decreto 2291/19"
+    ],
+    [
+      "BOE-A-2009-12002",
+      "title2",
+      "art-8",
+      "Artículo 8. Procedimiento para la autorización de acces"
+    ],
+    [
+      "BOE-A-2009-12002",
+      "title2",
+      "art-9",
+      "Artículo 9. Autorización temporal de utilización de med"
+    ],
+    [
+      "BOE-A-2009-12002",
+      "title2",
+      "art-11",
+      "Artículo 11. Obligaciones del médico responsable del tr"
+    ],
+    [
+      "BOE-A-2009-3145",
+      "title4",
+      "art-27",
+      "Artículo 27. Actas de inspección y dictámenes técnicos."
+    ],
+    [
+      "BOE-A-2009-2508",
+      "title3",
+      "art-6",
+      "Artículo 6. Normas de funcionamiento de los órganos de "
+    ],
+    [
+      "BOE-A-2009-2552",
+      "title3",
+      "art-8",
+      "Artículo 8. Procedimiento de cobertura de vacantes."
+    ],
+    [
+      "BOE-A-2009-2552",
+      "title3",
+      "art-16",
+      "Artículo 16. Obligaciones de los Académicos Correspondi"
     ]
   ],
   "bulto": [
@@ -9737,6 +9779,12 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2009-2073",
+      "title6",
+      "art-22",
+      "Artículo 22. Cancelación de inscripciones de medidas ca"
     ]
   ],
   "burgos": [
@@ -11447,6 +11495,14 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title1",
       "art-2",
       "Artículo 2. Funciones."
+    ]
+  ],
+  "buk": [
+    [
+      "BOE-A-2009-1171",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ]
 };

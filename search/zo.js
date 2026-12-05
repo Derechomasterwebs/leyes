@@ -2009,6 +2009,42 @@ window.BOE_SEARCH_SHARDS["zo"] = {
       "title1",
       "art-15",
       "Artículo 15. Usos especiales en alimentación animal."
+    ],
+    [
+      "BOE-A-2009-12206",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2009-12206",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2009-12206",
+      "title1",
+      "art-3",
+      "Artículo 3. Comunicación de enfermedades y de sospechas"
+    ],
+    [
+      "BOE-A-2009-12206",
+      "title1",
+      "art-4",
+      "Artículo 4. Controles y toma de muestras previos al mov"
+    ],
+    [
+      "BOE-A-2009-12206",
+      "title1",
+      "art-5",
+      "Artículo 5. Movimiento."
+    ],
+    [
+      "BOE-A-2009-12206",
+      "title1",
+      "art-6",
+      "Artículo 6. Libro de Registro."
     ]
   ],
   "zoologia": [
@@ -2737,6 +2773,36 @@ window.BOE_SEARCH_SHARDS["zo"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2009-12937",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2009-12937",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2009-12937",
+      "title1",
+      "art-3",
+      "Artículo 3. Clasificación de las explotaciones porcinas"
+    ],
+    [
+      "BOE-A-2009-12937",
+      "title1",
+      "art-8",
+      "Artículo 8. Obligaciones de los titulares."
+    ],
+    [
+      "BOE-A-2009-12937",
+      "title1",
+      "art-9",
+      "Artículo 9. Autorización de nuevas explotaciones, ampli"
     ]
   ],
   "zootecnico": [
@@ -2909,6 +2975,18 @@ window.BOE_SEARCH_SHARDS["zo"] = {
       "title3",
       "art-10",
       "Artículo 10. Módulos profesionales."
+    ],
+    [
+      "BOE-A-2009-18476",
+      "title3",
+      "art-10",
+      "Artículo 10. Módulos profesionales."
+    ],
+    [
+      "BOE-A-2009-12937",
+      "title1",
+      "art-3",
+      "Artículo 3. Clasificación de las explotaciones porcinas"
     ]
   ],
   "zootecnicas": [
@@ -3097,6 +3175,12 @@ window.BOE_SEARCH_SHARDS["zo"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2009-12937",
+      "title1",
+      "art-3",
+      "Artículo 3. Clasificación de las explotaciones porcinas"
     ]
   ],
   "zorro": [
@@ -3687,6 +3771,12 @@ window.BOE_SEARCH_SHARDS["zo"] = {
       "title1",
       "art-15",
       "Artículo 15. Usos especiales en alimentación animal."
+    ],
+    [
+      "BOE-A-2009-12206",
+      "title1",
+      "art-4",
+      "Artículo 4. Controles y toma de muestras previos al mov"
     ]
   ],
   "zoo": [

@@ -5005,6 +5005,48 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title6",
       "art-93",
       "Artículo 93. Tasas en materia de Telecomunicaciones."
+    ],
+    [
+      "BOE-A-2008-20751",
+      "title1",
+      "art-2",
+      "Artículo 2. Actuaciones protegidas."
+    ],
+    [
+      "BOE-A-2008-20751",
+      "title1",
+      "art-6",
+      "Artículo 6. Duración del régimen de protección de las v"
+    ],
+    [
+      "BOE-A-2008-20751",
+      "title1",
+      "art-11",
+      "Artículo 11. Ámbitos territoriales de precio máximo sup"
+    ],
+    [
+      "BOE-A-2008-20751",
+      "title2",
+      "art-21",
+      "Artículo 21. Ejes básicos y programas del Plan."
+    ],
+    [
+      "BOE-A-2008-20751",
+      "title2",
+      "art-40",
+      "Artículo 40. Condiciones de los solicitantes."
+    ],
+    [
+      "BOE-A-2008-20751",
+      "title2",
+      "art-42",
+      "Artículo 42. Préstamos convenidos a los adquirentes."
+    ],
+    [
+      "BOE-A-2008-20751",
+      "title2",
+      "art-43",
+      "Artículo 43. Subsidiación de préstamos convenidos a los"
     ]
   ],
   "usados": [
@@ -7093,6 +7135,12 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title8",
       "art-141",
       "Artículo 141. Uso de los artículos pirotécnicos de las "
+    ],
+    [
+      "BOE-A-2009-17606",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "usando": [
@@ -9893,6 +9941,12 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title1",
       "art-4",
       "Artículo 4. Ayudas excepcionales en materia de vivienda"
+    ],
+    [
+      "BOE-A-2009-18733",
+      "title1",
+      "articulo-segundo-modificacion-de-la-ley-1-2000-de-7-de-enero",
+      "Artículo segundo. Modificación de la Ley 1/2000, de 7 d"
     ]
   ],
   "usufructos": [
@@ -10325,6 +10379,12 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title2",
       "art-5",
       "Artículo 5. Infracciones derivadas del Reglamento (CE) "
+    ],
+    [
+      "BOE-A-2008-20802",
+      "title1",
+      "articulo-octavo-modificacion-de-la-ley-38-1992-de-28-de-dici",
+      "Artículo octavo. Modificación de la Ley 38/1992, de 28 "
     ]
   ],
   "usual": [
@@ -10495,6 +10555,12 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title1",
       "articulo-unico-modificacion-del-texto-articulado-de-la-ley-s",
       "Artículo único. Modificación del texto articulado de la"
+    ],
+    [
+      "BOE-A-2009-14788",
+      "title7",
+      "art-99",
+      "Artículo 99. Pago aplazado."
     ]
   ],
   "usura": [
@@ -11559,6 +11625,18 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title3",
       "art-16",
       "Artículo 16. Procedimiento de recuperación posesoria de"
+    ],
+    [
+      "BOE-A-2009-14788",
+      "title4",
+      "art-61",
+      "Artículo 61. Objeto y competencia."
+    ],
+    [
+      "BOE-A-2009-14788",
+      "title4",
+      "art-68",
+      "Artículo 68. Ejercicio de la recuperación de la posesió"
     ]
   ],
   "usurpados": [
@@ -11775,6 +11853,12 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title3",
       "art-55",
       "Artículo 55."
+    ],
+    [
+      "BOE-A-2009-14788",
+      "title4",
+      "art-68",
+      "Artículo 68. Ejercicio de la recuperación de la posesió"
     ]
   ],
   "usucapir": [

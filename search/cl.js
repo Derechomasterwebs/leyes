@@ -12273,6 +12273,18 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title3",
       "art-7",
       "Artículo 7. Archivos Judiciales Militares de Gestión."
+    ],
+    [
+      "BOE-A-2009-12937",
+      "title1",
+      "art-3",
+      "Artículo 3. Clasificación de las explotaciones porcinas"
+    ],
+    [
+      "BOE-A-2009-11932",
+      "title2",
+      "art-17",
+      "Artículo 17. Clasificación de las instalaciones de rayo"
     ]
   ],
   "clases": [
@@ -14065,6 +14077,18 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title2",
       "art-7",
       "Artículo 7. Clasificación de las sanciones."
+    ],
+    [
+      "BOE-A-2009-9043",
+      "title2",
+      "art-5",
+      "Artículo 5. Órgano competente."
+    ],
+    [
+      "BOE-A-2009-7581",
+      "title1",
+      "art-3",
+      "Artículo 3. Modificación de las disposiciones adicional"
     ]
   ],
   "clandestinamente": [
@@ -16583,6 +16607,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title1",
       "art-13-bis",
       "Artículo 13 bis. Modificaciones."
+    ],
+    [
+      "BOE-A-2008-20751",
+      "title2",
+      "art-58",
+      "Artículo 58. Actuaciones protegidas."
     ]
   ],
   "claramente": [
@@ -18829,6 +18859,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title5",
       "art-39",
       "Artículo 39. Modificación de la Ley 34/1998, de 7 de oc"
+    ],
+    [
+      "BOE-A-2009-14788",
+      "title7",
+      "art-134",
+      "Artículo 134. Requisitos y procedimiento."
     ]
   ],
   "claras": [
@@ -19541,6 +19577,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title2",
       "art-4",
       "Artículo 4. Funciones en relación con la Infraestructur"
+    ],
+    [
+      "BOE-A-2009-12937",
+      "title1",
+      "art-7",
+      "Artículo 7. Registro de explotaciones."
     ]
   ],
   "clemencia": [
@@ -23963,6 +24005,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title1",
       "art-3",
       "Artículo 3. Ampliación del concepto de rehabilitación e"
+    ],
+    [
+      "BOE-A-2008-20751",
+      "title2",
+      "art-45",
+      "Artículo 45. Objeto del programa."
     ]
   ],
   "clinicas": [
@@ -24643,6 +24691,102 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title1",
       "art-8",
       "Artículo 8. Comité de Evaluación. Informes propuesta de"
+    ],
+    [
+      "BOE-A-2009-17606",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2009-17606",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2009-17606",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito de aplicación y exclusiones."
+    ],
+    [
+      "BOE-A-2009-17606",
+      "title3",
+      "art-12",
+      "Artículo 12. Marcado de conformidad CE."
+    ],
+    [
+      "BOE-A-2009-17606",
+      "title4",
+      "art-17",
+      "Artículo 17. Productos destinados a investigaciones clí"
+    ],
+    [
+      "BOE-A-2009-17606",
+      "title7",
+      "art-28",
+      "Artículo 28. Circulación comunitaria e importación."
+    ],
+    [
+      "BOE-A-2009-17606",
+      "title8",
+      "art-30",
+      "Artículo 30. Investigaciones clínicas."
+    ],
+    [
+      "BOE-A-2009-17606",
+      "title8",
+      "art-31",
+      "Artículo 31. Procedimiento para la autorización de las "
+    ],
+    [
+      "BOE-A-2009-17607",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2009-17607",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2009-17607",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito de aplicación y exclusiones."
+    ],
+    [
+      "BOE-A-2009-17607",
+      "title3",
+      "art-11",
+      "Artículo 11. Marcado de conformidad CE."
+    ],
+    [
+      "BOE-A-2009-17607",
+      "title4",
+      "art-15",
+      "Artículo 15. Productos destinados a investigaciones clí"
+    ],
+    [
+      "BOE-A-2009-17607",
+      "title7",
+      "art-24",
+      "Artículo 24. Circulación comunitaria e importación."
+    ],
+    [
+      "BOE-A-2009-17607",
+      "title8",
+      "art-26",
+      "Artículo 26. Investigaciones clínicas."
+    ],
+    [
+      "BOE-A-2009-17607",
+      "title8",
+      "art-27",
+      "Artículo 27. Procedimiento para la autorización de las "
     ]
   ],
   "cliches": [
@@ -27617,6 +27761,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title3",
       "art-9",
       "Artículo 9. Objetivos generales."
+    ],
+    [
+      "BOE-A-2009-18476",
+      "title3",
+      "art-9",
+      "Artículo 9. Objetivos generales."
     ]
   ],
   "climaticamente": [
@@ -28903,6 +29053,18 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title3",
       "art-9",
       "Artículo 9. Objetivos generales."
+    ],
+    [
+      "BOE-A-2009-18476",
+      "title2",
+      "art-5",
+      "Artículo 5. Competencias profesionales, personales y so"
+    ],
+    [
+      "BOE-A-2009-18476",
+      "title3",
+      "art-9",
+      "Artículo 9. Objetivos generales."
     ]
   ],
   "cloro": [
@@ -29371,6 +29533,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title2",
       "art-3",
       "Artículo 3. Solicitud de reconocimiento como EAP."
+    ],
+    [
+      "BOE-A-2009-12937",
+      "title1",
+      "art-7",
+      "Artículo 7. Registro de explotaciones."
     ]
   ],
   "clarificar": [
@@ -30857,6 +31025,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title5",
       "art-49",
       "Artículo 49. Régimen de evaluaciones y calificaciones."
+    ],
+    [
+      "BOE-A-2009-17606",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "climatologica": [

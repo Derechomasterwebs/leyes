@@ -15039,6 +15039,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title7",
       "art-107",
       "Artículo 107. Periodos de pago y anticipos."
+    ],
+    [
+      "BOE-A-2008-20751",
+      "title2",
+      "art-48",
+      "Artículo 48. Financiación de las actuaciones protegidas"
     ]
   ],
   "abonara": [
@@ -18203,6 +18209,18 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title1",
       "art-4",
       "Artículo 4. Modificación del Plan General de Contabilid"
+    ],
+    [
+      "BOE-A-2009-15442",
+      "title1",
+      "art-2",
+      "Artículo 2. Pago de la prestación económica por incapac"
+    ],
+    [
+      "BOE-A-2009-4724",
+      "title2",
+      "art-7",
+      "Artículo 7. Cálculo de la prestación."
     ]
   ],
   "abandonar": [
@@ -20257,6 +20275,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title2",
       "art-18",
       "Artículo 18. Coordinación del espacio aéreo."
+    ],
+    [
+      "BOE-A-2009-3145",
+      "title2",
+      "art-4",
+      "Artículo 4. Objeto de la inspección aeronáutica."
     ]
   ],
   "abstenerse": [
@@ -23201,6 +23225,18 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title1",
       "articulo-unico-modificacion-del-texto-articulado-de-la-ley-s",
       "Artículo único. Modificación del texto articulado de la"
+    ],
+    [
+      "BOE-A-2009-15442",
+      "title1",
+      "art-4",
+      "Artículo 4. Procedimiento administrativo de revisión de"
+    ],
+    [
+      "BOE-A-2009-15442",
+      "title1",
+      "art-6",
+      "Artículo 6. Procedimiento administrativo de determinaci"
     ]
   ],
   "abogacia": [
@@ -28487,6 +28523,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title9",
       "art-318",
       "Artículo 318. El acuerdo de reducción del capital socia"
+    ],
+    [
+      "BOE-A-2009-14788",
+      "title3",
+      "art-11",
+      "Artículo 11. Excepción de venta de bienes del caudal he"
     ]
   ],
   "absoluto": [
@@ -29035,6 +29077,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title2",
       "art-5",
       "Artículo 5. Sujeción al Código de Buenas Prácticas."
+    ],
+    [
+      "BOE-A-2009-16109",
+      "title1",
+      "art-5",
+      "Artículo 5. Etiquetado, presentación y publicidad."
     ]
   ],
   "absorbidas": [
@@ -30795,6 +30843,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title2",
       "art-3",
       "Artículo 3. Información precontractual al potencial fra"
+    ],
+    [
+      "BOE-A-2009-14788",
+      "title7",
+      "art-111",
+      "Artículo 111. Procedimiento abierto."
     ]
   ],
   "abran": [
@@ -32229,6 +32283,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title1",
       "art-1",
       "Artículo 1. Modificación de la Ley 26/2009, de 23 de di"
+    ],
+    [
+      "BOE-A-2008-20802",
+      "title1",
+      "articulo-primero-modificacion-del-texto-refundido-de-la-ley-",
+      "Artículo primero. Modificación del Texto Refundido de l"
     ]
   ],
   "abonables": [
@@ -32801,6 +32861,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title9",
       "art-145",
       "Artículo 145. Depósito reglamentario."
+    ],
+    [
+      "BOE-A-2009-14788",
+      "title3",
+      "art-21",
+      "Artículo 21. Gestión y Administración."
     ]
   ],
   "abstractos": [
@@ -34129,6 +34195,42 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title1",
       "art-4",
       "Artículo 4. La Dirección General de Servicios para la F"
+    ],
+    [
+      "BOE-A-2009-14788",
+      "title3",
+      "art-4",
+      "Artículo 4. Normativa aplicable."
+    ],
+    [
+      "BOE-A-2009-14788",
+      "title3",
+      "art-5",
+      "Artículo 5. Inicio del procedimiento."
+    ],
+    [
+      "BOE-A-2009-14788",
+      "title3",
+      "art-8",
+      "Artículo 8. Tramitación."
+    ],
+    [
+      "BOE-A-2009-14788",
+      "title3",
+      "art-9",
+      "Artículo 9. Entrega de los bienes."
+    ],
+    [
+      "BOE-A-2009-14788",
+      "title3",
+      "art-13",
+      "Artículo 13. Cuenta general del abintestato."
+    ],
+    [
+      "BOE-A-2009-14788",
+      "title3",
+      "art-14",
+      "Artículo 14. Distribución del caudal hereditario."
     ]
   ],
   "absuelto": [
@@ -37597,6 +37699,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2008-20802",
+      "title1",
+      "articulo-primero-modificacion-del-texto-refundido-de-la-ley-",
+      "Artículo primero. Modificación del Texto Refundido de l"
     ]
   ],
   "abreviaturas": [
@@ -38521,6 +38629,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title2",
       "art-1",
       "Artículo 1. Naturaleza jurídica de la Organización Cole"
+    ],
+    [
+      "BOE-A-2009-15439",
+      "title1",
+      "art-4",
+      "Artículo 4. Objetivos del Fondo y principios que lo ins"
     ]
   ],
   "abonasen": [
@@ -42093,6 +42207,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title1",
       "art-2",
       "Artículo 2. Secretaría de Estado de Servicios Sociales "
+    ],
+    [
+      "BOE-A-2009-16482",
+      "title2",
+      "art-8",
+      "Artículo 8. Formación de unidad en casos de cambio de p"
     ]
   ],
   "abastecer": [
@@ -42339,6 +42459,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title2",
       "art-8",
       "Artículo 8. Prospectiva del título en el sector o secto"
+    ],
+    [
+      "BOE-A-2009-12937",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "abe": [
@@ -42965,6 +43091,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title6",
       "art-163",
       "Artículo 163."
+    ],
+    [
+      "BOE-A-2009-14788",
+      "title7",
+      "art-108",
+      "Artículo 108. Subasta con proposición económica en sobr"
     ]
   ],
   "abastecidos": [
@@ -43549,6 +43681,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title5",
       "art-243-quinquies",
       "Artículo 243 quinquies. Zonificación de los perímetros "
+    ],
+    [
+      "BOE-A-2009-16772",
+      "title1",
+      "art-4",
+      "Artículo 4. Procedimiento de evaluación del estado quím"
     ]
   ],
   "absorban": [
@@ -45959,6 +46097,18 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title4",
       "art-14",
       "Artículo 14. Gastos deducibles."
+    ],
+    [
+      "BOE-A-2009-14788",
+      "title3",
+      "art-14",
+      "Artículo 14. Distribución del caudal hereditario."
+    ],
+    [
+      "BOE-A-2009-14788",
+      "title3",
+      "art-15",
+      "Artículo 15. Abintestatos acaecidos fuera del territori"
     ]
   ],
   "abandonare": [

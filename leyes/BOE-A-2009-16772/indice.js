@@ -1,0 +1,101 @@
+// Índice de artículos de BOE-A-2009-16772 agrupados por Título.
+window.BOE_INDICES = window.BOE_INDICES || {};
+window.BOE_INDICES["BOE-A-2009-16772"] = {
+  "idBoe": "BOE-A-2009-16772",
+  "titulo": "Real Decreto 1514/2009, de 2 de octubre, por el que se regula la protección de las aguas subterráneas contra la contaminación y el deterioro.",
+  "rango": "Real Decreto",
+  "ambito": "Estatal",
+  "fechaDisposicion": "20091002",
+  "fechaPublicacion": "20091022",
+  "fechaVigencia": "20091023",
+  "fechaActualizacionBoe": "20251219T120445Z",
+  "estatusDerogacion": "",
+  "fechaDerogacion": "",
+  "estatusAnulacion": "",
+  "fechaAnulacion": "",
+  "vigenciaAgotada": "N",
+  "urlEli": "https://www.boe.es/eli/es/rd/2009/10/02/1514",
+  "actualizadoLocal": "2026-12-05",
+  "proximaVigenciaBoe": "",
+  "totalBloques": 1,
+  "articulos": [
+    {
+      "id": "art-1",
+      "titulo": "Artículo 1. Objeto.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2009-16772/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-2",
+      "titulo": "Artículo 2. Definiciones.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2009-16772/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-3",
+      "titulo": "Artículo 3. Criterios para evaluar el estado químico de las aguas subterráneas y para el establecimiento de valores umbral.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2009-16772/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-4",
+      "titulo": "Artículo 4. Procedimiento de evaluación del estado químico de las aguas subterráneas.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2009-16772/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-5",
+      "titulo": "Artículo 5. Determinación e inversión de tendencias significativas y sostenidas al aumento de contaminación.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2009-16772/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-6",
+      "titulo": "Artículo 6. Medidas para prevenir o limitar las entradas de contaminantes en las aguas subterráneas.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2009-16772/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    }
+  ]
+};

@@ -219,6 +219,12 @@ window.BOE_SEARCH_SHARDS["ib"] = {
       "title1",
       "art-4",
       "Artículo 4. Compatibilidad del logotipo raza autóctona "
+    ],
+    [
+      "BOE-A-2009-12937",
+      "title1",
+      "art-8",
+      "Artículo 8. Obligaciones de los titulares."
     ]
   ],
   "iberico": [
@@ -503,6 +509,12 @@ window.BOE_SEARCH_SHARDS["ib"] = {
       "title1",
       "articulo-unico-objeto-de-la-norma",
       "Artículo único. Objeto de la norma."
+    ],
+    [
+      "BOE-A-2009-12937",
+      "title1",
+      "art-4",
+      "Artículo 4. Condiciones mínimas de las explotaciones po"
     ]
   ],
   "ibericas": [
@@ -615,6 +627,12 @@ window.BOE_SEARCH_SHARDS["ib"] = {
       "title5",
       "art-28",
       "Artículo 28. Justificación y reembolso de gastos."
+    ],
+    [
+      "BOE-A-2009-17001",
+      "title1",
+      "art-5",
+      "Artículo 5. Verificación de la aplicación de los recurs"
     ]
   ],
   "ibiza": [
@@ -1375,6 +1393,12 @@ window.BOE_SEARCH_SHARDS["ib"] = {
       "title2",
       "art-3",
       "Artículo 3. Fines."
+    ],
+    [
+      "BOE-A-2009-15439",
+      "title2",
+      "art-6",
+      "Artículo 6. El Comité Ejecutivo del Fondo de Cooperació"
     ]
   ],
   "iberoamericanas": [
@@ -1419,6 +1443,24 @@ window.BOE_SEARCH_SHARDS["ib"] = {
       "title8",
       "art-32",
       "Artículo 32. Relaciones científicas y culturales."
+    ],
+    [
+      "BOE-A-2009-15439",
+      "title2",
+      "art-7",
+      "Artículo 7. El Consejo Asesor."
+    ],
+    [
+      "BOE-A-2009-2552",
+      "title2",
+      "art-3",
+      "Artículo 3. Funciones."
+    ],
+    [
+      "BOE-A-2009-2552",
+      "title3",
+      "art-13",
+      "Artículo 13. Académicos Correspondientes."
     ]
   ],
   "iberoamericanos": [
@@ -1535,6 +1577,12 @@ window.BOE_SEARCH_SHARDS["ib"] = {
       "title3",
       "art-21",
       "Artículo 21. Intensidad de las ayudas a la producción."
+    ],
+    [
+      "BOE-A-2009-15439",
+      "title2",
+      "art-7",
+      "Artículo 7. El Consejo Asesor."
     ]
   ],
   "iba": [
@@ -1763,6 +1811,14 @@ window.BOE_SEARCH_SHARDS["ib"] = {
       "title6",
       "art-61",
       "Artículo 61. Requisitos."
+    ]
+  ],
+  "iberis": [
+    [
+      "BOE-A-2009-2552",
+      "title2",
+      "art-2",
+      "Artículo 2. Emblema."
     ]
   ]
 };

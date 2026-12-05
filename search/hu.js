@@ -9927,6 +9927,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title1",
       "art-2",
       "Artículo 2. Contenido y vigencia de los convenios colec"
+    ],
+    [
+      "BOE-A-2009-4724",
+      "title2",
+      "art-8",
+      "Artículo 8. Nacimiento, duración y extinción del derech"
     ]
   ],
   "huespedes": [
@@ -11235,6 +11241,18 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title1",
       "art-17",
       "Artículo 17. Indemnizaciones por muerte o daños físicos"
+    ],
+    [
+      "BOE-A-2009-6646",
+      "title1",
+      "art-2",
+      "Artículo 2. Condecoraciones."
+    ],
+    [
+      "BOE-A-2009-6646",
+      "title1",
+      "art-8",
+      "Artículo 8. Criterios de valoración."
     ]
   ],
   "huevos": [
@@ -11699,6 +11717,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title3",
       "art-10",
       "Artículo 10. Módulos profesionales."
+    ],
+    [
+      "BOE-A-2009-18476",
+      "title2",
+      "art-7",
+      "Artículo 7. Entorno profesional."
     ]
   ],
   "humanidades": [
@@ -14387,6 +14411,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title5",
       "art-20",
       "Artículo 20. Actuaciones subvencionables."
+    ],
+    [
+      "BOE-A-2008-20751",
+      "title2",
+      "art-58",
+      "Artículo 58. Actuaciones protegidas."
     ]
   ],
   "hungria": [
@@ -14541,6 +14571,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title1",
       "articulo-unico-modificacion-del-texto-articulado-de-la-ley-s",
       "Artículo único. Modificación del texto articulado de la"
+    ],
+    [
+      "BOE-A-2009-2073",
+      "title3",
+      "art-9",
+      "Artículo 9. Información contenida en la inscripción de "
     ]
   ],
   "huelva": [
@@ -15272,6 +15308,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
     ],
     [
       "BOE-A-2009-19149",
+      "title2",
+      "art-7",
+      "Artículo 7. Entorno profesional."
+    ],
+    [
+      "BOE-A-2009-18476",
       "title2",
       "art-7",
       "Artículo 7. Entorno profesional."
@@ -16429,6 +16471,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title6",
       "art-23",
       "Artículo 23. Declaración de las empresas de primera tra"
+    ],
+    [
+      "BOE-A-2008-20751",
+      "title2",
+      "art-58",
+      "Artículo 58. Actuaciones protegidas."
     ]
   ],
   "hundan": [

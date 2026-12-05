@@ -3827,6 +3827,18 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title2",
       "art-8",
       "Artículo 8. Prospectiva del título en el sector o secto"
+    ],
+    [
+      "BOE-A-2009-4724",
+      "title2",
+      "art-4",
+      "Artículo 4. Situaciones asimiladas a la de alta."
+    ],
+    [
+      "BOE-A-2009-4724",
+      "title3",
+      "art-24",
+      "Artículo 24. Situaciones asimiladas a la de alta."
     ]
   ],
   "goce": [
@@ -5073,6 +5085,12 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title1",
       "art-6",
       "Artículo 6. Financiación."
+    ],
+    [
+      "BOE-A-2009-1111",
+      "title1",
+      "art-9",
+      "Artículo 9. Derechos y deberes derivados de la inscripc"
     ]
   ],
   "gozan": [
@@ -6567,6 +6585,30 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title2",
       "art-5",
       "Artículo 5. Modificación del Reglamento del Dominio Púb"
+    ],
+    [
+      "BOE-A-2009-14788",
+      "title3",
+      "art-22",
+      "Artículo 22. Capacidad y competencia."
+    ],
+    [
+      "BOE-A-2009-14788",
+      "title6",
+      "art-79",
+      "Artículo 79. Capacidad y competencia."
+    ],
+    [
+      "BOE-A-2009-14788",
+      "title7",
+      "art-95",
+      "Artículo 95. Capacidad y competencia."
+    ],
+    [
+      "BOE-A-2009-1111",
+      "title1",
+      "art-2",
+      "Artículo 2. Régimen jurídico de los Centros Tecnológico"
     ]
   ],
   "gob": [
@@ -7373,6 +7415,12 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title1",
       "art-8",
       "Artículo 8. Régimen especial de las embarcaciones de re"
+    ],
+    [
+      "BOE-A-2009-1111",
+      "title1",
+      "art-6",
+      "Artículo 6. Procedimiento."
     ]
   ],
   "goya": [
@@ -9807,6 +9855,14 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title1",
       "art-3",
       "Artículo 3. Exenciones."
+    ]
+  ],
+  "gonadales": [
+    [
+      "BOE-A-2009-11932",
+      "title2",
+      "art-19",
+      "Artículo 19. Programa de Protección Radiológica."
     ]
   ]
 };

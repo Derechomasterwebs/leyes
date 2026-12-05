@@ -4577,6 +4577,12 @@ window.BOE_SEARCH_SHARDS["ig"] = {
       "title7",
       "art-70",
       "Artículo 70."
+    ],
+    [
+      "BOE-A-2009-2552",
+      "title2",
+      "art-1",
+      "Artículo 1. Naturaleza."
     ]
   ],
   "igualitaria": [
@@ -5403,6 +5409,12 @@ window.BOE_SEARCH_SHARDS["ig"] = {
       "title2",
       "art-2-12",
       "Artículo 2. Campo de aplicación."
+    ],
+    [
+      "BOE-A-2009-10751",
+      "title1",
+      "articulo-tercero-modificacion-del-texto-refundido-de-la-ley-",
+      "Artículo tercero. Modificación del Texto Refundido de l"
     ]
   ],
   "igd": [

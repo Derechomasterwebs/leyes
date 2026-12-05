@@ -2651,6 +2651,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title6",
       "art-66",
       "Artículo 66. Priorización de la ayuda por explotación p"
+    ],
+    [
+      "BOE-A-2009-9481",
+      "title2",
+      "art-1",
+      "Artículo 1. El permiso y la licencia de conducción."
     ]
   ],
   "identicas": [
@@ -3451,6 +3457,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title1",
       "articulo-decimotercero-modificacion-del-real-decreto-919-200",
       "Artículo decimotercero. Modificación del Real Decreto 9"
+    ],
+    [
+      "BOE-A-2009-17606",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "identificara": [
@@ -10499,6 +10511,18 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title1",
       "art-4",
       "Artículo 4. Condición de representante aduanero."
+    ],
+    [
+      "BOE-A-2009-17606",
+      "title7",
+      "art-29",
+      "Artículo 29. Exportación."
+    ],
+    [
+      "BOE-A-2009-17607",
+      "title7",
+      "art-25",
+      "Artículo 25. Exportación."
     ]
   ],
   "idioma": [
@@ -13711,6 +13735,24 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title6",
       "art-134",
       "Artículo 134. Registros."
+    ],
+    [
+      "BOE-A-2009-2029",
+      "title3",
+      "art-17",
+      "Artículo 17. La autopsia judicial."
+    ],
+    [
+      "BOE-A-2009-2029",
+      "title3",
+      "art-29",
+      "Artículo 29. Las funciones generales del equipo «ante m"
+    ],
+    [
+      "BOE-A-2009-504",
+      "title1",
+      "art-5",
+      "Artículo 5. Efectos de la asignación del ISBN."
     ]
   ],
   "ideas": [
@@ -14765,6 +14807,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title2",
       "art-9",
       "Artículo 9. Criterios adicionales para arsénico, cadmio"
+    ],
+    [
+      "BOE-A-2009-3145",
+      "title3",
+      "art-12",
+      "Artículo 12. Acreditación del personal actuario frente "
     ]
   ],
   "idoneos": [
@@ -15355,6 +15403,36 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title2",
       "art-5",
       "Artículo 5. Competencias profesionales, personales y so"
+    ],
+    [
+      "BOE-A-2009-17606",
+      "title10",
+      "art-35",
+      "Artículo 35. Medidas de protección de la salud."
+    ],
+    [
+      "BOE-A-2009-17607",
+      "title10",
+      "art-31",
+      "Artículo 31. Medidas de protección de la salud."
+    ],
+    [
+      "BOE-A-2009-10751",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-24-1988-de-28-de-jul",
+      "Artículo primero. Modificación de la Ley 24/1988, de 28"
+    ],
+    [
+      "BOE-A-2009-2508",
+      "title3",
+      "art-9",
+      "Artículo 9. Evaluaciones para la renovación del comprom"
+    ],
+    [
+      "BOE-A-2009-2508",
+      "title4",
+      "art-14",
+      "Artículo 14. Sistemas de ascensos."
     ]
   ],
   "identica": [
@@ -16859,6 +16937,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title6",
       "art-89",
       "Artículo 89. Condiciones de concesión."
+    ],
+    [
+      "BOE-A-2009-2029",
+      "title3",
+      "art-14",
+      "Artículo 14. Zona de necroidentificación y autopsias."
     ]
   ],
   "identificativa": [
@@ -17311,6 +17395,42 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title1",
       "art-5",
       "Artículo 5. Registro central de títulos."
+    ],
+    [
+      "BOE-A-2009-14788",
+      "title3",
+      "art-27",
+      "Artículo 27. Documentación y procedimiento."
+    ],
+    [
+      "BOE-A-2009-14788",
+      "title5",
+      "art-72",
+      "Artículo 72. Procedimiento de desafectación y desadscri"
+    ],
+    [
+      "BOE-A-2009-14788",
+      "title5",
+      "art-74",
+      "Artículo 74. Procedimiento."
+    ],
+    [
+      "BOE-A-2009-14788",
+      "title6",
+      "art-82",
+      "Artículo 82. Documentación y procedimiento."
+    ],
+    [
+      "BOE-A-2009-14788",
+      "title7",
+      "art-100",
+      "Artículo 100. Enajenaciones por organismos públicos."
+    ],
+    [
+      "BOE-A-2009-14788",
+      "title7",
+      "art-124",
+      "Artículo 124. Procedimiento."
     ]
   ],
   "idoneo": [
@@ -17835,6 +17955,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title10",
       "art-192",
       "Artículo 192. Zona de carga y descarga."
+    ],
+    [
+      "BOE-A-2009-17606",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "ideologicas": [
@@ -18565,6 +18691,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title1",
       "art-13",
       "Artículo 13. Compatibilidad de las ayudas."
+    ],
+    [
+      "BOE-A-2008-20751",
+      "title2",
+      "art-63",
+      "Artículo 63. Ayudas en la promoción de viviendas proteg"
     ]
   ],
   "idoneas": [
@@ -21129,6 +21261,18 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title1",
       "art-4",
       "Artículo 4. Formación pedagógica y didáctica."
+    ],
+    [
+      "BOE-A-2009-16482",
+      "title1",
+      "art-3",
+      "Artículo 3. Competencia lingüística en castellano de lo"
+    ],
+    [
+      "BOE-A-2009-15056",
+      "title1",
+      "art-6",
+      "Artículo 6. Etiquetado."
     ]
   ],
   "idea": [
@@ -21239,6 +21383,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title1",
       "art-3",
       "Artículo 3. Competencias específicas del título de Grad"
+    ],
+    [
+      "BOE-A-2009-9481",
+      "title3",
+      "art-49",
+      "Artículo 49. Prueba de control de aptitudes y comportam"
     ]
   ],
   "identidades": [
@@ -22453,6 +22603,18 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title6",
       "art-70",
       "Artículo 70. Homogeneización, eliminaciones de resultad"
+    ],
+    [
+      "BOE-A-2009-5129",
+      "title1",
+      "art-7",
+      "Artículo 7. Verificación de la información por el veter"
+    ],
+    [
+      "BOE-A-2009-2029",
+      "title3",
+      "art-9",
+      "Artículo 9. Procedimientos y modelos de recogida de dat"
     ]
   ],
   "ida": [
@@ -24233,6 +24395,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title1",
       "art-6",
       "Artículo 6. Práctica de notificaciones."
+    ],
+    [
+      "BOE-A-2009-2029",
+      "title3",
+      "art-9",
+      "Artículo 9. Procedimientos y modelos de recogida de dat"
     ]
   ],
   "idiomaticos": [
@@ -24901,6 +25069,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title3",
       "art-8",
       "Artículo 8. Número de identificación."
+    ],
+    [
+      "BOE-A-2009-2508",
+      "title2",
+      "art-1",
+      "Artículo 1. Definiciones."
     ]
   ],
   "identification": [
@@ -25051,6 +25225,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title1",
       "art-7",
       "Artículo 7. Asignación de señales identificativas."
+    ],
+    [
+      "BOE-A-2009-2029",
+      "title3",
+      "art-9",
+      "Artículo 9. Procedimientos y modelos de recogida de dat"
     ]
   ],
   "idi": [
@@ -25633,6 +25813,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title7",
       "art-109",
       "Artículo 109. Comunicaciones de las comunidades autónom"
+    ],
+    [
+      "BOE-A-2009-2029",
+      "title3",
+      "art-26",
+      "Artículo 26. La oficina de recepción de denuncias."
     ]
   ],
   "idem": [

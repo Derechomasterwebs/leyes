@@ -1101,6 +1101,12 @@ window.BOE_SEARCH_SHARDS["py"] = {
       "title3",
       "art-12",
       "Artículo 12. Programa del Instituto de Crédito Oficial "
+    ],
+    [
+      "BOE-A-2009-1111",
+      "title1",
+      "art-3",
+      "Artículo 3. Fines."
     ]
   ],
   "pygmaeus": [

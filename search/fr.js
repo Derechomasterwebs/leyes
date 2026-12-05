@@ -2473,6 +2473,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title2",
       "art-6",
       "Artículo 6. Contenido mínimo de la evaluación prelimina"
+    ],
+    [
+      "BOE-A-2009-13988",
+      "title5",
+      "art-9",
+      "Artículo 9. Obligaciones adicionales de servicio públic"
     ]
   ],
   "fresco": [
@@ -6117,6 +6123,24 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title2",
       "art-14",
       "Artículo 14. Consideraciones sobre la justificación de "
+    ],
+    [
+      "BOE-A-2009-4724",
+      "title4",
+      "art-34",
+      "Artículo 34. Cálculo de la prestación."
+    ],
+    [
+      "BOE-A-2009-1111",
+      "title1",
+      "art-5",
+      "Artículo 5. Requisitos."
+    ],
+    [
+      "BOE-A-2008-20751",
+      "title1",
+      "art-14",
+      "Artículo 14. Subsidiación de préstamos convenidos."
     ]
   ],
   "fraccionada": [
@@ -9159,6 +9183,18 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title3",
       "art-9",
       "Artículo 9. Tiempo de trabajo."
+    ],
+    [
+      "BOE-A-2009-17001",
+      "title2",
+      "art-9",
+      "Artículo 9. Tipos de obras, equipamiento y otras invers"
+    ],
+    [
+      "BOE-A-2009-17001",
+      "title2",
+      "art-10",
+      "Artículo 10. Requisitos de las obras y otras inversione"
     ]
   ],
   "frecuentes": [
@@ -10093,6 +10129,18 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title2",
       "art-3",
       "Artículo 3. Información precontractual al potencial fra"
+    ],
+    [
+      "BOE-A-2008-20802",
+      "title1",
+      "articulo-quinto-modificacion-de-la-ley-37-1992-de-28-de-dici",
+      "Artículo quinto. Modificación de la Ley 37/1992, de 28 "
+    ],
+    [
+      "BOE-A-2008-20802",
+      "title1",
+      "articulo-sexto-modificacion-de-la-ley-20-1991-de-7-de-junio-",
+      "Artículo sexto. Modificación de la Ley 20/1991, de 7 de"
     ]
   ],
   "frio": [
@@ -10563,6 +10611,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title3",
       "art-33",
       "Artículo 33. Requisitos relativos a las instalaciones d"
+    ],
+    [
+      "BOE-A-2009-2029",
+      "title3",
+      "art-21",
+      "Artículo 21. La zona de conservación y custodia de cadá"
     ]
   ],
   "fronteriza": [
@@ -14767,6 +14821,36 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title1",
       "articulo-cuarto-modificacion-del-texto-refundido-de-la-ley-d",
       "Artículo cuarto. Modificación del texto refundido de la"
+    ],
+    [
+      "BOE-A-2009-4724",
+      "title2",
+      "art-11",
+      "Artículo 11. Denegación, anulación y suspensión del der"
+    ],
+    [
+      "BOE-A-2009-4724",
+      "title2",
+      "art-18",
+      "Artículo 18. Denegación, anulación y suspensión del der"
+    ],
+    [
+      "BOE-A-2009-4724",
+      "title3",
+      "art-28",
+      "Artículo 28. Denegación, anulación y suspensión del der"
+    ],
+    [
+      "BOE-A-2009-4724",
+      "title4",
+      "art-36",
+      "Artículo 36. Reconocimiento, denegación, anulación y su"
+    ],
+    [
+      "BOE-A-2009-4724",
+      "title4",
+      "art-44",
+      "Artículo 44. Reconocimiento, denegación, anulación y su"
     ]
   ],
   "fronterizas": [
@@ -16957,6 +17041,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title2",
       "art-7",
       "Artículo 7. Prestación de servicios de control y AFIS e"
+    ],
+    [
+      "BOE-A-2009-3145",
+      "title2",
+      "art-4",
+      "Artículo 4. Objeto de la inspección aeronáutica."
     ]
   ],
   "frustrar": [
@@ -18637,6 +18727,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title1",
       "articulo-decimosexto-modificacion-del-real-decreto-2060-2008",
       "Artículo decimosexto. Modificación del Real Decreto 206"
+    ],
+    [
+      "BOE-A-2009-2029",
+      "title3",
+      "art-21",
+      "Artículo 21. La zona de conservación y custodia de cadá"
     ]
   ],
   "frigorificas": [
@@ -21715,6 +21811,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title1",
       "art-10",
       "Artículo 10. Documento de transporte."
+    ],
+    [
+      "BOE-A-2009-1171",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "franquista": [
@@ -21967,6 +22069,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones y denominaciones."
+    ],
+    [
+      "BOE-A-2009-2029",
+      "title3",
+      "art-18",
+      "Artículo 18. Tratamiento de Restos Humanos."
     ]
   ],
   "friccion": [
@@ -22571,6 +22679,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title1",
       "art-3",
       "Artículo 3. Características de los vehículos."
+    ],
+    [
+      "BOE-A-2009-9481",
+      "title3",
+      "art-61",
+      "Artículo 61. Vehículos adaptados."
     ]
   ],
   "franquearlas": [
@@ -23133,6 +23247,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2009-2029",
+      "title3",
+      "art-17",
+      "Artículo 17. La autopsia judicial."
     ]
   ],
   "fraganti": [
@@ -23320,6 +23440,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
     ],
     [
       "BOE-A-2009-19149",
+      "title2",
+      "art-7",
+      "Artículo 7. Entorno profesional."
+    ],
+    [
+      "BOE-A-2009-18476",
       "title2",
       "art-7",
       "Artículo 7. Entorno profesional."

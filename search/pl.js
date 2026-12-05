@@ -17603,6 +17603,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title4",
       "art-10",
       "Artículo 10. Consejo Asesor."
+    ],
+    [
+      "BOE-A-2009-9481",
+      "title3",
+      "art-52",
+      "Artículo 52. Forma de realizar las pruebas de control d"
     ]
   ],
   "plurianuales": [
@@ -19167,6 +19173,18 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title3",
       "art-21",
       "Artículo 21. Requisitos de los centros de enseñanzas ar"
+    ],
+    [
+      "BOE-A-2009-2508",
+      "title4",
+      "art-17",
+      "Artículo 17. Vacantes para el ascenso."
+    ],
+    [
+      "BOE-A-2009-2508",
+      "title4",
+      "art-21",
+      "Artículo 21. Determinación de las zonas de escalafón."
     ]
   ],
   "plantee": [
@@ -19415,6 +19433,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title4",
       "art-27",
       "Artículo 27. Solución de conflictos."
+    ],
+    [
+      "BOE-A-2009-5129",
+      "title1",
+      "art-5",
+      "Artículo 5. Responsabilidades y obligaciones de los ope"
     ]
   ],
   "planteara": [
@@ -19651,6 +19675,24 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title6",
       "art-204",
       "Artículo 204. Acuerdos impugnables."
+    ],
+    [
+      "BOE-A-2009-10751",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-24-1988-de-28-de-jul",
+      "Artículo primero. Modificación de la Ley 24/1988, de 28"
+    ],
+    [
+      "BOE-A-2009-10751",
+      "title1",
+      "articulo-segundo-modificacion-de-la-ley-26-1988-de-29-de-jul",
+      "Artículo segundo. Modificación de la Ley 26/1988, de 29"
+    ],
+    [
+      "BOE-A-2009-10751",
+      "title1",
+      "articulo-tercero-modificacion-del-texto-refundido-de-la-ley-",
+      "Artículo tercero. Modificación del Texto Refundido de l"
     ]
   ],
   "planteados": [
@@ -20357,6 +20399,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-13-1982-de-10",
       "Artículo único. Modificación de la Ley Orgánica 13/1982"
+    ],
+    [
+      "BOE-A-2009-2029",
+      "title3",
+      "art-8",
+      "Artículo 8. Actuaciones básicas."
     ]
   ],
   "planteamiento": [
@@ -23845,6 +23893,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title3",
       "art-27",
       "Artículo 27. Secretario General."
+    ],
+    [
+      "BOE-A-2009-2073",
+      "title6",
+      "art-24",
+      "Artículo 24. Cancelación de las inscripciones del Regis"
     ]
   ],
   "plenaria": [
@@ -24683,6 +24737,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "art-13",
       "Artículo 13. Régimen de funcionamiento del Comité Consu"
+    ],
+    [
+      "BOE-A-2009-2073",
+      "title1",
+      "art-2",
+      "Artículo 2. Naturaleza del sistema de registros de apoy"
     ]
   ],
   "pluralismo": [
@@ -28203,6 +28263,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title5",
       "art-23",
       "Artículo 23. De las modalidades procesales"
+    ],
+    [
+      "BOE-A-2009-14788",
+      "title7",
+      "art-111",
+      "Artículo 111. Procedimiento abierto."
     ]
   ],
   "planos": [
@@ -29257,6 +29323,18 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title6",
       "art-79",
       "Artículo 79. Adaptación de la Ley del Impuesto sobre el"
+    ],
+    [
+      "BOE-A-2009-12205",
+      "title1",
+      "art-2",
+      "Artículo 2. Categorías."
+    ],
+    [
+      "BOE-A-2009-6646",
+      "title1",
+      "art-3",
+      "Artículo 3. Categorías."
     ]
   ],
   "platino": [
@@ -29603,6 +29681,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title5",
       "art-28",
       "Artículo 28. Información al público."
+    ],
+    [
+      "BOE-A-2008-20802",
+      "title1",
+      "articulo-sexto-modificacion-de-la-ley-20-1991-de-7-de-junio-",
+      "Artículo sexto. Modificación de la Ley 20/1991, de 7 de"
     ]
   ],
   "plasticos": [
@@ -29985,6 +30069,18 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title5",
       "art-26",
       "Artículo 26. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2009-17606",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito de aplicación y exclusiones."
+    ],
+    [
+      "BOE-A-2009-17607",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito de aplicación y exclusiones."
     ]
   ],
   "plasmaticas": [
@@ -30583,6 +30679,36 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "articulo-unico-modificacion-del-texto-articulado-de-la-ley-s",
       "Artículo único. Modificación del texto articulado de la"
+    ],
+    [
+      "BOE-A-2009-17606",
+      "title3",
+      "art-11",
+      "Artículo 11. Clasificación."
+    ],
+    [
+      "BOE-A-2009-11932",
+      "title2",
+      "art-19",
+      "Artículo 19. Programa de Protección Radiológica."
+    ],
+    [
+      "BOE-A-2009-6646",
+      "title1",
+      "art-9",
+      "Artículo 9. Procedimiento de concesión."
+    ],
+    [
+      "BOE-A-2009-6646",
+      "title1",
+      "art-10",
+      "Artículo 10. Número de concesiones."
+    ],
+    [
+      "BOE-A-2009-6646",
+      "title1",
+      "art-11",
+      "Artículo 11. Tratamiento y honores."
     ]
   ],
   "plastico": [
@@ -31161,6 +31287,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2009-15056",
+      "title1",
+      "art-2",
+      "Artículo 2. Definición de generador de aerosol."
     ]
   ],
   "plaguicidas": [
@@ -32092,6 +32224,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
     ],
     [
       "BOE-A-2009-19149",
+      "title3",
+      "art-9",
+      "Artículo 9. Objetivos generales."
+    ],
+    [
+      "BOE-A-2009-18476",
       "title3",
       "art-9",
       "Artículo 9. Objetivos generales."
@@ -34219,6 +34357,24 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title6",
       "art-70",
       "Artículo 70. Homogeneización, eliminaciones de resultad"
+    ],
+    [
+      "BOE-A-2009-14788",
+      "title7",
+      "art-96",
+      "Artículo 96. Objeto y condiciones."
+    ],
+    [
+      "BOE-A-2009-3673",
+      "title1",
+      "art-2",
+      "Artículo 2. Determinación, comunicación y acreditación "
+    ],
+    [
+      "BOE-A-2008-20802",
+      "title1",
+      "articulo-primero-modificacion-del-texto-refundido-de-la-ley-",
+      "Artículo primero. Modificación del Texto Refundido de l"
     ]
   ],
   "planchas": [
@@ -35289,6 +35445,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title15",
       "art-529-3",
       "Artículo 529 quindecies. Comisión de nombramientos y re"
+    ],
+    [
+      "BOE-A-2008-20802",
+      "title1",
+      "articulo-primero-modificacion-del-texto-refundido-de-la-ley-",
+      "Artículo primero. Modificación del Texto Refundido de l"
     ]
   ],
   "pluripatologias": [
@@ -36273,6 +36435,66 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title4",
       "art-84",
       "Artículo 84. Señalización."
+    ],
+    [
+      "BOE-A-2009-12205",
+      "title1",
+      "art-2",
+      "Artículo 2. Categorías."
+    ],
+    [
+      "BOE-A-2009-12205",
+      "title1",
+      "art-3",
+      "Artículo 3. Concesión."
+    ],
+    [
+      "BOE-A-2009-9481",
+      "title3",
+      "art-59",
+      "Artículo 59. Requisitos generales."
+    ],
+    [
+      "BOE-A-2009-6646",
+      "title1",
+      "art-3",
+      "Artículo 3. Categorías."
+    ],
+    [
+      "BOE-A-2009-6646",
+      "title1",
+      "art-6",
+      "Artículo 6. Consejo de la Orden Civil del Mérito de tel"
+    ],
+    [
+      "BOE-A-2009-6646",
+      "title1",
+      "art-11",
+      "Artículo 11. Tratamiento y honores."
+    ],
+    [
+      "BOE-A-2009-5131",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación."
+    ],
+    [
+      "BOE-A-2009-5131",
+      "title1",
+      "art-2",
+      "Artículo 2. Distinciones."
+    ],
+    [
+      "BOE-A-2009-5131",
+      "title1",
+      "art-3",
+      "Artículo 3. Concesión."
+    ],
+    [
+      "BOE-A-2009-5131",
+      "title1",
+      "art-5",
+      "Artículo 5. Carácter de las distinciones."
     ]
   ],
   "pleito": [
@@ -39439,6 +39661,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "art-11",
       "Artículo 11. Características y organización de los peri"
+    ],
+    [
+      "BOE-A-2009-3145",
+      "title3",
+      "art-11",
+      "Artículo 11. Ordenación de las actuaciones de inspecció"
     ]
   ],
   "pluviales": [
@@ -40047,6 +40275,54 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title8",
       "art-132",
       "Artículo 132. Bases y tipos de cotización a la Segurida"
+    ],
+    [
+      "BOE-A-2009-4724",
+      "title2",
+      "art-3",
+      "Artículo 3. Beneficiarios."
+    ],
+    [
+      "BOE-A-2009-4724",
+      "title2",
+      "art-9",
+      "Artículo 9. Opción en favor del otro progenitor."
+    ],
+    [
+      "BOE-A-2009-4724",
+      "title2",
+      "art-11",
+      "Artículo 11. Denegación, anulación y suspensión del der"
+    ],
+    [
+      "BOE-A-2009-4724",
+      "title3",
+      "art-23",
+      "Artículo 23. Beneficiarios."
+    ],
+    [
+      "BOE-A-2009-4724",
+      "title3",
+      "art-26",
+      "Artículo 26. Nacimiento, duración y extinción del derec"
+    ],
+    [
+      "BOE-A-2009-4724",
+      "title3",
+      "art-28",
+      "Artículo 28. Denegación, anulación y suspensión del der"
+    ],
+    [
+      "BOE-A-2009-4724",
+      "title4",
+      "art-34",
+      "Artículo 34. Cálculo de la prestación."
+    ],
+    [
+      "BOE-A-2009-4724",
+      "title4",
+      "art-48",
+      "Artículo 48. Situaciones de pluriactividad."
     ]
   ],
   "platano": [
@@ -40153,6 +40429,48 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title2",
       "art-8",
       "Artículo 8. Modificación del acuerdo de trabajo a dista"
+    ],
+    [
+      "BOE-A-2009-4724",
+      "title2",
+      "art-3",
+      "Artículo 3. Beneficiarios."
+    ],
+    [
+      "BOE-A-2009-4724",
+      "title2",
+      "art-9",
+      "Artículo 9. Opción en favor del otro progenitor."
+    ],
+    [
+      "BOE-A-2009-4724",
+      "title2",
+      "art-11",
+      "Artículo 11. Denegación, anulación y suspensión del der"
+    ],
+    [
+      "BOE-A-2009-4724",
+      "title3",
+      "art-23",
+      "Artículo 23. Beneficiarios."
+    ],
+    [
+      "BOE-A-2009-4724",
+      "title3",
+      "art-26",
+      "Artículo 26. Nacimiento, duración y extinción del derec"
+    ],
+    [
+      "BOE-A-2009-4724",
+      "title3",
+      "art-28",
+      "Artículo 28. Denegación, anulación y suspensión del der"
+    ],
+    [
+      "BOE-A-2009-4724",
+      "title4",
+      "art-34",
+      "Artículo 34. Cálculo de la prestación."
     ]
   ],
   "plasmadas": [
@@ -40191,6 +40509,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title5",
       "art-26",
       "Artículo 26. Informes del Consejo de Personal."
+    ],
+    [
+      "BOE-A-2009-2073",
+      "title3",
+      "art-13",
+      "Artículo 13. Inclusión de datos en el sistema."
     ]
   ],
   "plato": [
@@ -40940,6 +41264,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
     ],
     [
       "BOE-A-2009-19149",
+      "title2",
+      "art-5",
+      "Artículo 5. Competencias profesionales, personales y so"
+    ],
+    [
+      "BOE-A-2009-18476",
       "title2",
       "art-5",
       "Artículo 5. Competencias profesionales, personales y so"
@@ -44679,6 +45009,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title3",
       "art-23",
       "Artículo 23. Prórroga de los plazos de cumplimiento y e"
+    ],
+    [
+      "BOE-A-2009-9043",
+      "title2",
+      "art-8",
+      "Artículo 8. Exenciones."
     ]
   ],
   "pluripotentes": [
@@ -44695,6 +45031,38 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title3",
       "art-9",
       "Artículo 9. Objetivos generales."
+    ]
+  ],
+  "plastificados": [
+    [
+      "BOE-A-2009-15056",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito de aplicación."
+    ]
+  ],
+  "plomados": [
+    [
+      "BOE-A-2009-11932",
+      "title2",
+      "art-19",
+      "Artículo 19. Programa de Protección Radiológica."
+    ]
+  ],
+  "plomado": [
+    [
+      "BOE-A-2009-11932",
+      "title2",
+      "art-19",
+      "Artículo 19. Programa de Protección Radiológica."
+    ]
+  ],
+  "plomadas": [
+    [
+      "BOE-A-2009-11932",
+      "title2",
+      "art-19",
+      "Artículo 19. Programa de Protección Radiológica."
     ]
   ]
 };

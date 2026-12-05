@@ -1,0 +1,101 @@
+// Índice de artículos de BOE-A-2009-5131 agrupados por Título.
+window.BOE_INDICES = window.BOE_INDICES || {};
+window.BOE_INDICES["BOE-A-2009-5131"] = {
+  "idBoe": "BOE-A-2009-5131",
+  "titulo": "Real Decreto 300/2009, de 6 de marzo, por el que se crean la Medalla y la Placa a la Promoción de los Valores de Igualdad.",
+  "rango": "Real Decreto",
+  "ambito": "Estatal",
+  "fechaDisposicion": "20090306",
+  "fechaPublicacion": "20090328",
+  "fechaVigencia": "20090329",
+  "fechaActualizacionBoe": "20251219T120328Z",
+  "estatusDerogacion": "",
+  "fechaDerogacion": "",
+  "estatusAnulacion": "",
+  "fechaAnulacion": "",
+  "vigenciaAgotada": "N",
+  "urlEli": "https://www.boe.es/eli/es/rd/2009/03/06/300",
+  "actualizadoLocal": "2026-12-05",
+  "proximaVigenciaBoe": "",
+  "totalBloques": 1,
+  "articulos": [
+    {
+      "id": "art-1",
+      "titulo": "Artículo 1. Creación.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2009-5131/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-2",
+      "titulo": "Artículo 2. Distinciones.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2009-5131/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-3",
+      "titulo": "Artículo 3. Concesión.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2009-5131/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-4",
+      "titulo": "Artículo 4. Imposición.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2009-5131/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-5",
+      "titulo": "Artículo 5. Carácter de las distinciones.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2009-5131/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-6",
+      "titulo": "Artículo 6. Seguimiento.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2009-5131/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    }
+  ]
+};

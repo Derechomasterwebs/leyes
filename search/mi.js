@@ -12517,6 +12517,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title6",
       "art-69",
       "Artículo 69. Objeto, ámbito de aplicación y dotación."
+    ],
+    [
+      "BOE-A-2008-20802",
+      "title1",
+      "articulo-primero-modificacion-del-texto-refundido-de-la-ley-",
+      "Artículo primero. Modificación del Texto Refundido de l"
     ]
   ],
   "mientras": [
@@ -22097,6 +22103,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title4",
       "art-3",
       "Artículo 3. De los órganos del Consejo de Universidades"
+    ],
+    [
+      "BOE-A-2009-13988",
+      "title5",
+      "art-9",
+      "Artículo 9. Obligaciones adicionales de servicio públic"
     ]
   ],
   "minero": [
@@ -26943,6 +26955,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2009-2029",
+      "title3",
+      "art-27",
+      "Artículo 27. La zona de obtención de datos «ante mortem"
     ]
   ],
   "minoraran": [
@@ -27227,6 +27245,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title4",
       "art-12",
       "Artículo 12. Remanentes."
+    ],
+    [
+      "BOE-A-2008-20802",
+      "title1",
+      "articulo-primero-modificacion-del-texto-refundido-de-la-ley-",
+      "Artículo primero. Modificación del Texto Refundido de l"
     ]
   ],
   "minusvalias": [
@@ -30081,6 +30105,18 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title6",
       "art-82",
       "Artículo 82. Adecuación al ordenamiento comunitario de "
+    ],
+    [
+      "BOE-A-2009-4724",
+      "title2",
+      "art-2",
+      "Artículo 2. Situaciones protegidas."
+    ],
+    [
+      "BOE-A-2009-4724",
+      "title2",
+      "art-21",
+      "Artículo 21. Solicitud de la prestación económica por m"
     ]
   ],
   "minorias": [
@@ -30245,6 +30281,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title5",
       "art-29",
       "Artículo 29. Clases de votaciones."
+    ],
+    [
+      "BOE-A-2009-13988",
+      "title5",
+      "art-9",
+      "Artículo 9. Obligaciones adicionales de servicio públic"
     ]
   ],
   "microfilmes": [
@@ -31151,6 +31193,18 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title2",
       "art-2",
       "Artículo 2. Derechos de Cobro susceptibles de cesión al"
+    ],
+    [
+      "BOE-A-2008-20802",
+      "title1",
+      "articulo-primero-modificacion-del-texto-refundido-de-la-ley-",
+      "Artículo primero. Modificación del Texto Refundido de l"
+    ],
+    [
+      "BOE-A-2008-20802",
+      "title1",
+      "articulo-septimo-modificacion-del-texto-refundido-de-la-ley-",
+      "Artículo séptimo. Modificación del Texto Refundido de l"
     ]
   ],
   "mineralogia": [
@@ -32861,6 +32915,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title2",
       "art-2",
       "Artículo 2. Actividad comercial en régimen de franquici"
+    ],
+    [
+      "BOE-A-2008-20802",
+      "title1",
+      "articulo-sexto-modificacion-de-la-ley-20-1991-de-7-de-junio-",
+      "Artículo sexto. Modificación de la Ley 20/1991, de 7 de"
     ]
   ],
   "milesima": [
@@ -36417,6 +36477,18 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "art-10",
       "Artículo 10. Contratación indefinida de un joven por mi"
+    ],
+    [
+      "BOE-A-2009-13988",
+      "title2",
+      "art-6",
+      "Artículo 6. Aportación a realizar por los prestadores d"
+    ],
+    [
+      "BOE-A-2008-20802",
+      "title1",
+      "articulo-primero-modificacion-del-texto-refundido-de-la-ley-",
+      "Artículo primero. Modificación del Texto Refundido de l"
     ]
   ],
   "miento": [
@@ -38137,6 +38209,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title4",
       "art-17",
       "Artículo 17. Empresas de trabajo temporal."
+    ],
+    [
+      "BOE-A-2009-7581",
+      "title1",
+      "art-3",
+      "Artículo 3. Modificación de las disposiciones adicional"
     ]
   ],
   "minoritarios": [
@@ -38199,6 +38277,18 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title14",
       "art-494",
       "Artículo 494. Inclusión de nuevos asuntos en el orden d"
+    ],
+    [
+      "BOE-A-2009-14788",
+      "title9",
+      "art-139",
+      "Artículo 139. Organización."
+    ],
+    [
+      "BOE-A-2009-10220",
+      "title1",
+      "art-8",
+      "Artículo 8. Consejo de Administración."
     ]
   ],
   "minorando": [
@@ -38921,6 +39011,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "art-5",
       "Artículo 5. Impuesto sobre los Gases Fluorados de Efect"
+    ],
+    [
+      "BOE-A-2009-15056",
+      "title1",
+      "art-6",
+      "Artículo 6. Etiquetado."
     ]
   ],
   "miles": [
@@ -41301,6 +41397,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title11",
       "art-46",
       "Artículo 46. Ámbitos distintos de la producción primari"
+    ],
+    [
+      "BOE-A-2008-20751",
+      "title2",
+      "art-58",
+      "Artículo 58. Actuaciones protegidas."
     ]
   ],
   "minuto": [
@@ -42187,6 +42289,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title8",
       "art-60",
       "Artículo 60. Aplicación de la normativa de competencia."
+    ],
+    [
+      "BOE-A-2009-11932",
+      "title2",
+      "art-19",
+      "Artículo 19. Programa de Protección Radiológica."
     ]
   ],
   "minimizando": [
@@ -42336,6 +42444,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
     ],
     [
       "BOE-A-2010-8068",
+      "title2",
+      "art-8",
+      "Artículo 8. Prospectiva del título en el sector o secto"
+    ],
+    [
+      "BOE-A-2009-18476",
       "title2",
       "art-8",
       "Artículo 8. Prospectiva del título en el sector o secto"
@@ -46477,6 +46591,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title3",
       "art-44",
       "Artículo 44. Materiales que entren en contacto con el a"
+    ],
+    [
+      "BOE-A-2009-18476",
+      "title2",
+      "art-5",
+      "Artículo 5. Competencias profesionales, personales y so"
     ]
   ],
   "micronutriente": [
@@ -46797,6 +46917,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title2",
       "art-5",
       "Artículo 5. Identificación de acciones."
+    ],
+    [
+      "BOE-A-2009-15439",
+      "title1",
+      "art-4",
+      "Artículo 4. Objetivos del Fondo y principios que lo ins"
     ]
   ],
   "miranda": [
@@ -47547,6 +47673,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title2",
       "art-11",
       "Artículo 11. Aportaciones."
+    ],
+    [
+      "BOE-A-2009-10220",
+      "title1",
+      "art-8",
+      "Artículo 8. Consejo de Administración."
     ]
   ],
   "minetur": [
@@ -47747,6 +47879,14 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "articulo-tercero-modificacion-de-la-ley-38-1992-de-28-de-dic",
       "Artículo tercero. Modificación de la Ley 38/1992, de 28"
+    ]
+  ],
+  "micinn": [
+    [
+      "BOE-A-2009-1111",
+      "title1",
+      "art-6",
+      "Artículo 6. Procedimiento."
     ]
   ]
 };

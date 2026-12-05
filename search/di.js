@@ -31107,6 +31107,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title5",
       "art-12",
       "Artículo 12. Recursos económicos."
+    ],
+    [
+      "BOE-A-2009-3145",
+      "title5",
+      "art-42",
+      "Artículo 42. Utilización de datos dimanantes de una ins"
     ]
   ],
   "directivo": [
@@ -37339,6 +37345,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title6",
       "art-14",
       "Artículo 14. Aplicación a las entidades locales."
+    ],
+    [
+      "BOE-A-2009-12937",
+      "title1",
+      "art-4",
+      "Artículo 4. Condiciones mínimas de las explotaciones po"
     ]
   ],
   "dictadas": [
@@ -40851,6 +40863,18 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title11",
       "art-28",
       "Artículo 28. Publicación de conformidad."
+    ],
+    [
+      "BOE-A-2009-17606",
+      "title1",
+      "art-4",
+      "Artículo 4. Garantías sanitarias de los productos."
+    ],
+    [
+      "BOE-A-2009-9481",
+      "title3",
+      "art-65",
+      "Artículo 65. Centros en los que se realizarán las prueb"
     ]
   ],
   "dispuesta": [
@@ -41591,6 +41615,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title3",
       "art-56",
       "Artículo 56. Cantidades máximas permitidas."
+    ],
+    [
+      "BOE-A-2009-9481",
+      "title3",
+      "art-49",
+      "Artículo 49. Prueba de control de aptitudes y comportam"
     ]
   ],
   "diferente": [
@@ -45145,6 +45175,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title1",
       "art-8",
       "Artículo 8. Reducciones fiscales especiales para las ac"
+    ],
+    [
+      "BOE-A-2009-2029",
+      "title3",
+      "art-22",
+      "Artículo 22. Entrega y traslado."
     ]
   ],
   "dificultades": [
@@ -48051,6 +48087,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title1",
       "art-3",
       "Artículo 3. Ampliación del concepto de rehabilitación e"
+    ],
+    [
+      "BOE-A-2009-4724",
+      "title2",
+      "art-14",
+      "Artículo 14. Solicitud de la prestación económica por m"
     ]
   ],
   "discriminacion": [
@@ -57315,6 +57357,18 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title4",
       "art-13",
       "Artículo 13. Servicios Públicos de Empleo."
+    ],
+    [
+      "BOE-A-2009-17606",
+      "title11",
+      "art-38",
+      "Artículo 38. Publicidad y promoción de los productos."
+    ],
+    [
+      "BOE-A-2009-17607",
+      "title11",
+      "art-34",
+      "Artículo 34. Publicidad y promoción de los productos."
     ]
   ],
   "disenaran": [
@@ -59475,6 +59529,24 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title1",
       "articulo-tercero-modificacion-del-real-decreto-1955-2000-de-",
       "Artículo tercero. Modificación del Real Decreto 1955/20"
+    ],
+    [
+      "BOE-A-2009-10751",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-24-1988-de-28-de-jul",
+      "Artículo primero. Modificación de la Ley 24/1988, de 28"
+    ],
+    [
+      "BOE-A-2009-10751",
+      "title1",
+      "articulo-segundo-modificacion-de-la-ley-26-1988-de-29-de-jul",
+      "Artículo segundo. Modificación de la Ley 26/1988, de 29"
+    ],
+    [
+      "BOE-A-2009-10751",
+      "title1",
+      "articulo-tercero-modificacion-del-texto-refundido-de-la-ley-",
+      "Artículo tercero. Modificación del Texto Refundido de l"
     ]
   ],
   "discriminatorias": [
@@ -75151,6 +75223,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title2",
       "art-3",
       "Artículo 3. Modificación de la Ley 32/2003, de 3 de nov"
+    ],
+    [
+      "BOE-A-2009-13988",
+      "title5",
+      "art-9",
+      "Artículo 9. Obligaciones adicionales de servicio públic"
     ]
   ],
   "disciplina": [
@@ -79963,6 +80041,30 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title4",
       "art-18",
       "Artículo 18. Requisitos para el reconocimiento."
+    ],
+    [
+      "BOE-A-2009-11932",
+      "title2",
+      "art-25",
+      "Artículo 25. Autorización."
+    ],
+    [
+      "BOE-A-2009-11932",
+      "title2",
+      "art-28",
+      "Artículo 28. Obligaciones de los Servicios y Unidades T"
+    ],
+    [
+      "BOE-A-2009-2552",
+      "title3",
+      "art-15",
+      "Artículo 15. Toma de posesión de los Académicos Corresp"
+    ],
+    [
+      "BOE-A-2009-2552",
+      "title5",
+      "art-44",
+      "Artículo 44. Casos en que las Juntas extraordinarias se"
     ]
   ],
   "discrepancias": [
@@ -86945,6 +87047,18 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title1",
       "art-3",
       "Artículo 3. Acreditación de la cualificación específica"
+    ],
+    [
+      "BOE-A-2009-4724",
+      "title2",
+      "art-4",
+      "Artículo 4. Situaciones asimiladas a la de alta."
+    ],
+    [
+      "BOE-A-2009-4724",
+      "title3",
+      "art-24",
+      "Artículo 24. Situaciones asimiladas a la de alta."
     ]
   ],
   "diera": [
@@ -87439,6 +87553,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title6",
       "art-26",
       "Artículo 26. Reducción de plazos y otros trámites en ca"
+    ],
+    [
+      "BOE-A-2008-20751",
+      "title1",
+      "art-9",
+      "Artículo 9. Módulo Básico Estatal."
     ]
   ],
   "digitalizacion": [
@@ -88745,6 +88865,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title8",
       "art-262",
       "Artículo 262. Contenido del informe de gestión."
+    ],
+    [
+      "BOE-A-2009-15442",
+      "title1",
+      "art-6",
+      "Artículo 6. Procedimiento administrativo de determinaci"
     ]
   ],
   "discontinuo": [
@@ -90137,6 +90263,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title6",
       "art-24",
       "Artículo 24. Retribuciones complementarias."
+    ],
+    [
+      "BOE-A-2009-4724",
+      "title4",
+      "art-36",
+      "Artículo 36. Reconocimiento, denegación, anulación y su"
     ]
   ],
   "discontinua": [
@@ -96673,6 +96805,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title6",
       "art-80",
       "Artículo 80. Entregas de tabaco."
+    ],
+    [
+      "BOE-A-2009-16109",
+      "title1",
+      "art-3",
+      "Artículo 3. Ingredientes y criterios de pureza."
     ]
   ],
   "diferencias": [
@@ -99479,6 +99617,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title1",
       "art-6",
       "Artículo 6. Acreditación de la situación legal de cese "
+    ],
+    [
+      "BOE-A-2009-18733",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-29-1994-de-24-de-nov",
+      "Artículo primero. Modificación de la Ley 29/1994, de 24"
     ]
   ],
   "disfrutar": [
@@ -101403,6 +101547,18 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title2",
       "art-5",
       "Artículo 5. Modificaciones sustanciales de las condicio"
+    ],
+    [
+      "BOE-A-2009-4724",
+      "title2",
+      "art-4",
+      "Artículo 4. Situaciones asimiladas a la de alta."
+    ],
+    [
+      "BOE-A-2009-4724",
+      "title3",
+      "art-24",
+      "Artículo 24. Situaciones asimiladas a la de alta."
     ]
   ],
   "disciplinarias": [
@@ -102649,6 +102805,18 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title1",
       "art-2",
       "Artículo 2. Extinción del contrato de trabajo."
+    ],
+    [
+      "BOE-A-2009-14788",
+      "title3",
+      "art-7",
+      "Artículo 7. Denuncia."
+    ],
+    [
+      "BOE-A-2009-4724",
+      "title2",
+      "art-10",
+      "Artículo 10. Maternidad, incapacidad temporal y extinci"
     ]
   ],
   "disfrutarse": [
@@ -102789,6 +102957,18 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title1",
       "art-3",
       "Artículo 3. Modificación del texto refundido de la Ley "
+    ],
+    [
+      "BOE-A-2009-15958",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación del Real Decreto Legislativo 1"
+    ],
+    [
+      "BOE-A-2009-4724",
+      "title2",
+      "art-5",
+      "Artículo 5. Períodos mínimos de cotización."
     ]
   ],
   "distribuirse": [
@@ -103025,6 +103205,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title1",
       "art-4",
       "Artículo 4. Modificación del Plan General de Contabilid"
+    ],
+    [
+      "BOE-A-2009-15439",
+      "title3",
+      "art-11",
+      "Artículo 11. Criterios geográficos de actuación."
     ]
   ],
   "distribuye": [
@@ -103255,6 +103441,24 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title3",
       "art-24",
       "Artículo 24. Obligaciones de los laboratorios farmacéut"
+    ],
+    [
+      "BOE-A-2009-17606",
+      "title6",
+      "art-27",
+      "Artículo 27. Distribución y venta."
+    ],
+    [
+      "BOE-A-2009-17607",
+      "title6",
+      "art-23",
+      "Artículo 23. Distribución y venta."
+    ],
+    [
+      "BOE-A-2009-14788",
+      "title3",
+      "art-14",
+      "Artículo 14. Distribución del caudal hereditario."
     ]
   ],
   "dimision": [
@@ -112803,6 +113007,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title1",
       "art-5",
       "Artículo 5. Presidencia."
+    ],
+    [
+      "BOE-A-2009-10220",
+      "title1",
+      "art-8",
+      "Artículo 8. Consejo de Administración."
     ]
   ],
   "dictamenes": [
@@ -116167,6 +116377,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title2",
       "art-15",
       "Artículo 15. Delimitación de los servicios de asistenci"
+    ],
+    [
+      "BOE-A-2009-3145",
+      "title4",
+      "art-22",
+      "Artículo 22. Comunicaciones o requerimientos."
     ]
   ],
   "dirigirla": [
@@ -118227,6 +118443,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title11",
       "art-383",
       "Artículo 383. Deber inicial de los liquidadores."
+    ],
+    [
+      "BOE-A-2009-15056",
+      "title1",
+      "art-2",
+      "Artículo 2. Definición de generador de aerosol."
     ]
   ],
   "disolverse": [
@@ -118927,6 +119149,18 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title5",
       "art-12",
       "Artículo 12. Procedimiento de selección de las entidade"
+    ],
+    [
+      "BOE-A-2009-12937",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2008-20751",
+      "title2",
+      "art-33",
+      "Artículo 33. Financiación de la promoción de viviendas "
     ]
   ],
   "disponen": [
@@ -124741,6 +124975,24 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title1",
       "art-3",
       "Artículo 3. Requisitos previos y solicitud."
+    ],
+    [
+      "BOE-A-2009-9481",
+      "title2",
+      "art-17",
+      "Artículo 17. Sustitución del permiso en caso de sustrac"
+    ],
+    [
+      "BOE-A-2009-9481",
+      "title2",
+      "art-20",
+      "Artículo 20. Remisión del permiso canjeado."
+    ],
+    [
+      "BOE-A-2009-9481",
+      "title2",
+      "art-23",
+      "Artículo 23. Procedimiento para solicitar el canje de l"
     ]
   ],
   "dictaminara": [
@@ -128317,6 +128569,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title2",
       "art-3",
       "Artículo 3. Modificación de la Ley 32/2003, de 3 de nov"
+    ],
+    [
+      "BOE-A-2009-17001",
+      "title1",
+      "art-6",
+      "Artículo 6. Reintegros."
     ]
   ],
   "dificulta": [
@@ -128759,6 +129017,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title3",
       "art-11",
       "Artículo 11. Funciones de los Colegios."
+    ],
+    [
+      "BOE-A-2009-9043",
+      "title2",
+      "art-20",
+      "Artículo 20. Modificación del certificado."
     ]
   ],
   "dictaminadoras": [
@@ -129243,6 +129507,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title3",
       "art-18",
       "Artículo 18. Modificación de la Ley 54/1997, de 27 de n"
+    ],
+    [
+      "BOE-A-2009-2029",
+      "title3",
+      "art-8",
+      "Artículo 8. Actuaciones básicas."
     ]
   ],
   "distribuidoras": [
@@ -133237,6 +133507,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title2",
       "art-5",
       "Artículo 5. Creación de un Diploma de Acreditación o de"
+    ],
+    [
+      "BOE-A-2009-14788",
+      "title9",
+      "art-142",
+      "Artículo 142. Intereses económicos generales."
     ]
   ],
   "diligencias": [
@@ -136409,6 +136685,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title6",
       "art-28",
       "Artículo 28. Difusión externa de información."
+    ],
+    [
+      "BOE-A-2009-2552",
+      "title2",
+      "art-3",
+      "Artículo 3. Funciones."
     ]
   ],
   "dirija": [
@@ -138529,6 +138811,24 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title4",
       "art-46",
       "Artículo 46. Eliminación de resultados por operaciones "
+    ],
+    [
+      "BOE-A-2009-4724",
+      "title2",
+      "art-14",
+      "Artículo 14. Solicitud de la prestación económica por m"
+    ],
+    [
+      "BOE-A-2009-4724",
+      "title2",
+      "art-21",
+      "Artículo 21. Solicitud de la prestación económica por m"
+    ],
+    [
+      "BOE-A-2009-4724",
+      "title3",
+      "art-30",
+      "Artículo 30. Solicitud de la prestación económica por p"
     ]
   ],
   "dinerario": [
@@ -140213,6 +140513,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title12",
       "art-401",
       "Artículo 401. Sociedad emisora."
+    ],
+    [
+      "BOE-A-2008-20802",
+      "title1",
+      "articulo-septimo-modificacion-del-texto-refundido-de-la-ley-",
+      "Artículo séptimo. Modificación del Texto Refundido de l"
     ]
   ],
   "diferido": [
@@ -141201,6 +141507,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title7",
       "art-109",
       "Artículo 109. Comunicaciones de las comunidades autónom"
+    ],
+    [
+      "BOE-A-2009-12206",
+      "title1",
+      "art-4",
+      "Artículo 4. Controles y toma de muestras previos al mov"
     ]
   ],
   "distinguiendose": [
@@ -143997,6 +144309,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title1",
       "art-14",
       "Artículo 14. Pago de las ayudas al desmantelamiento."
+    ],
+    [
+      "BOE-A-2009-5131",
+      "title1",
+      "art-2",
+      "Artículo 2. Distinciones."
     ]
   ],
   "divida": [
@@ -145183,6 +145501,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title4",
       "art-84",
       "Artículo 84. Señalización."
+    ],
+    [
+      "BOE-A-2009-9973",
+      "title3",
+      "art-19",
+      "Artículo 19. Comiso y enajenación cautelar."
     ]
   ],
   "dinamicos": [
@@ -146169,6 +146493,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title1",
       "art-10",
       "Artículo 10. Transparencia."
+    ],
+    [
+      "BOE-A-2009-14788",
+      "title9",
+      "art-143",
+      "Artículo 143. Publicidad de la actividad societaria."
     ]
   ],
   "distorsion": [
@@ -147105,6 +147435,24 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title1",
       "articulo-unico-modificacion-del-texto-articulado-de-la-ley-s",
       "Artículo único. Modificación del texto articulado de la"
+    ],
+    [
+      "BOE-A-2009-17606",
+      "title10",
+      "art-37",
+      "Artículo 37. Audiencia al interesado y recursos."
+    ],
+    [
+      "BOE-A-2009-17607",
+      "title10",
+      "art-33",
+      "Artículo 33. Audiencia al interesado y recursos."
+    ],
+    [
+      "BOE-A-2009-2508",
+      "title6",
+      "art-39",
+      "Artículo 39. Recursos."
     ]
   ],
   "dilacion": [
@@ -147947,6 +148295,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title3",
       "art-8",
       "Artículo 8. Legitimación, forma y lugares de presentaci"
+    ],
+    [
+      "BOE-A-2009-5129",
+      "title1",
+      "art-5",
+      "Artículo 5. Responsabilidades y obligaciones de los ope"
     ]
   ],
   "dividiran": [
@@ -149103,6 +149457,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title6",
       "art-44",
       "Artículo 44. Modificación del Real Decreto Ley 6/2000, "
+    ],
+    [
+      "BOE-A-2009-11932",
+      "title2",
+      "art-7",
+      "Artículo 7. Requisitos de los equipos."
     ]
   ],
   "dimensiones": [
@@ -151879,6 +152239,24 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title9",
       "art-136",
       "Artículo 136. Acción de responsabilidad."
+    ],
+    [
+      "BOE-A-2009-17001",
+      "title1",
+      "art-6",
+      "Artículo 6. Reintegros."
+    ],
+    [
+      "BOE-A-2009-14788",
+      "title3",
+      "art-8",
+      "Artículo 8. Tramitación."
+    ],
+    [
+      "BOE-A-2009-9973",
+      "title2",
+      "art-7",
+      "Artículo 7. Infracciones graves."
     ]
   ],
   "diere": [
@@ -152417,6 +152795,24 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title8",
       "art-260",
       "Artículo 260. Contenido de la memoria."
+    ],
+    [
+      "BOE-A-2009-12002",
+      "title4",
+      "art-21",
+      "Artículo 21. Obligaciones del médico."
+    ],
+    [
+      "BOE-A-2009-9481",
+      "title2",
+      "art-21",
+      "Artículo 21. Permisos válidos para conducir en España."
+    ],
+    [
+      "BOE-A-2008-20802",
+      "title1",
+      "articulo-primero-modificacion-del-texto-refundido-de-la-ley-",
+      "Artículo primero. Modificación del Texto Refundido de l"
     ]
   ],
   "dispusiera": [
@@ -152803,6 +153199,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title1",
       "art-2",
       "Artículo 2. Formación profesional."
+    ],
+    [
+      "BOE-A-2009-9481",
+      "title2",
+      "art-23",
+      "Artículo 23. Procedimiento para solicitar el canje de l"
     ]
   ],
   "distinguiendo": [
@@ -153321,6 +153723,18 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title2",
       "art-3",
       "Artículo 3. Información precontractual al potencial fra"
+    ],
+    [
+      "BOE-A-2009-12937",
+      "title1",
+      "art-8",
+      "Artículo 8. Obligaciones de los titulares."
+    ],
+    [
+      "BOE-A-2009-2029",
+      "title3",
+      "art-13",
+      "Artículo 13. Zona de recepción de cadáveres y restos hu"
     ]
   ],
   "diferencial": [
@@ -153827,6 +154241,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title1",
       "art-11",
       "Artículo 11. Líneas preferenciales de crédito."
+    ],
+    [
+      "BOE-A-2008-20751",
+      "title1",
+      "art-12",
+      "Artículo 12. Préstamos convenidos: Características."
     ]
   ],
   "dividendos": [
@@ -155391,6 +155811,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title2",
       "art-4",
       "Artículo 4. Funciones en relación con la Infraestructur"
+    ],
+    [
+      "BOE-A-2009-16482",
+      "title2",
+      "art-8",
+      "Artículo 8. Formación de unidad en casos de cambio de p"
     ]
   ],
   "disfunciones": [
@@ -156205,6 +156631,42 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title1",
       "art-4",
       "Artículo 4. Procedimiento."
+    ],
+    [
+      "BOE-A-2009-6646",
+      "title1",
+      "art-2",
+      "Artículo 2. Condecoraciones."
+    ],
+    [
+      "BOE-A-2009-6646",
+      "title1",
+      "art-5",
+      "Artículo 5. Otorgamiento."
+    ],
+    [
+      "BOE-A-2009-5131",
+      "title1",
+      "art-2",
+      "Artículo 2. Distinciones."
+    ],
+    [
+      "BOE-A-2009-5131",
+      "title1",
+      "art-3",
+      "Artículo 3. Concesión."
+    ],
+    [
+      "BOE-A-2009-2552",
+      "title3",
+      "art-13",
+      "Artículo 13. Académicos Correspondientes."
+    ],
+    [
+      "BOE-A-2009-2029",
+      "title3",
+      "art-14",
+      "Artículo 14. Zona de necroidentificación y autopsias."
     ]
   ],
   "difundiendose": [
@@ -156407,6 +156869,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title2",
       "art-7",
       "Artículo 7. Reducción de los tiempos de descanso."
+    ],
+    [
+      "BOE-A-2009-10751",
+      "title1",
+      "articulo-tercero-modificacion-del-texto-refundido-de-la-ley-",
+      "Artículo tercero. Modificación del Texto Refundido de l"
     ]
   ],
   "dinerarios": [
@@ -156883,6 +157351,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title1",
       "articulo-unico-aprobacion-del-procedimiento-de-resolucion-de",
       "Artículo único. Aprobación del procedimiento de resoluc"
+    ],
+    [
+      "BOE-A-2009-14788",
+      "title9",
+      "art-138",
+      "Artículo 138. Principios generales."
     ]
   ],
   "diplomados": [
@@ -158005,6 +158479,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title6",
       "art-82",
       "Artículo 82. Adecuación al ordenamiento comunitario de "
+    ],
+    [
+      "BOE-A-2009-9481",
+      "title2",
+      "art-24",
+      "Artículo 24. Obtención de permiso de conducción español"
     ]
   ],
   "difunto": [
@@ -158799,6 +159279,24 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title2",
       "art-15",
       "Artículo 15. Obligaciones generales."
+    ],
+    [
+      "BOE-A-2009-17606",
+      "title9",
+      "art-33",
+      "Artículo 33. Tarjeta de implantación."
+    ],
+    [
+      "BOE-A-2009-17607",
+      "title6",
+      "art-23",
+      "Artículo 23. Distribución y venta."
+    ],
+    [
+      "BOE-A-2009-17607",
+      "title9",
+      "art-29",
+      "Artículo 29. Tarjeta de implantación."
     ]
   ],
   "disenos": [
@@ -159119,6 +159617,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title3",
       "art-10",
       "Artículo 10. Módulos profesionales."
+    ],
+    [
+      "BOE-A-2008-20802",
+      "title1",
+      "articulo-primero-modificacion-del-texto-refundido-de-la-ley-",
+      "Artículo primero. Modificación del Texto Refundido de l"
     ]
   ],
   "dibujos": [
@@ -159625,6 +160129,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title1",
       "art-6",
       "Artículo 6. Criterios de inclusión de productos dietéti"
+    ],
+    [
+      "BOE-A-2008-20802",
+      "title1",
+      "articulo-primero-modificacion-del-texto-refundido-de-la-ley-",
+      "Artículo primero. Modificación del Texto Refundido de l"
     ]
   ],
   "diapositivas": [
@@ -160111,6 +160621,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title15",
       "art-535-bis",
       "Artículo 535 bis. Sociedad cotizada con propósito para "
+    ],
+    [
+      "BOE-A-2009-3673",
+      "title1",
+      "art-2",
+      "Artículo 2. Determinación, comunicación y acreditación "
     ]
   ],
   "diversa": [
@@ -160691,6 +161207,36 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title2",
       "art-8",
       "Artículo 8. Simplificación de los requisitos para recup"
+    ],
+    [
+      "BOE-A-2009-4724",
+      "title2",
+      "art-2",
+      "Artículo 2. Situaciones protegidas."
+    ],
+    [
+      "BOE-A-2009-4724",
+      "title2",
+      "art-3",
+      "Artículo 3. Beneficiarios."
+    ],
+    [
+      "BOE-A-2009-4724",
+      "title2",
+      "art-8",
+      "Artículo 8. Nacimiento, duración y extinción del derech"
+    ],
+    [
+      "BOE-A-2009-4724",
+      "title3",
+      "art-22",
+      "Artículo 22. Situaciones protegidas."
+    ],
+    [
+      "BOE-A-2009-4724",
+      "title3",
+      "art-23",
+      "Artículo 23. Beneficiarios."
     ]
   ],
   "dibujo": [
@@ -161619,6 +162165,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title4",
       "art-98",
       "Artículo 98. Almacenes auxiliares asociados a talleres."
+    ],
+    [
+      "BOE-A-2009-9481",
+      "title2",
+      "art-4",
+      "Artículo 4. Clases de permiso de conducción y edad requ"
     ]
   ],
   "diamante": [
@@ -162595,6 +163147,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title4",
       "art-7",
       "Artículo 7. Modificación de la Ley 43/2006, de 29 de di"
+    ],
+    [
+      "BOE-A-2009-4724",
+      "title2",
+      "art-3",
+      "Artículo 3. Beneficiarios."
     ]
   ],
   "digitalizados": [
@@ -164729,6 +165287,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title6",
       "art-67",
       "Artículo 67. Deducción por inversión en vivienda habitu"
+    ],
+    [
+      "BOE-A-2009-2552",
+      "title3",
+      "art-13",
+      "Artículo 13. Académicos Correspondientes."
     ]
   ],
   "diagonal": [
@@ -165529,6 +166093,18 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title2",
       "art-12",
       "Artículo 12. Incompatibilidades."
+    ],
+    [
+      "BOE-A-2009-4724",
+      "title2",
+      "art-4",
+      "Artículo 4. Situaciones asimiladas a la de alta."
+    ],
+    [
+      "BOE-A-2009-4724",
+      "title3",
+      "art-24",
+      "Artículo 24. Situaciones asimiladas a la de alta."
     ]
   ],
   "dieron": [
@@ -166239,6 +166815,18 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title3",
       "art-33",
       "Artículo 33. Medidas cautelares."
+    ],
+    [
+      "BOE-A-2008-20751",
+      "title2",
+      "art-39",
+      "Artículo 39. Cuantía y gestión de la ayuda."
+    ],
+    [
+      "BOE-A-2008-20751",
+      "title2",
+      "art-56",
+      "Artículo 56. Financiación de las actuaciones protegidas"
     ]
   ],
   "dictandose": [
@@ -167381,6 +167969,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-6-1985-de-1-d",
       "Artículo único. Modificación de la Ley Orgánica 6/1985,"
+    ],
+    [
+      "BOE-A-2008-20802",
+      "title1",
+      "articulo-septimo-modificacion-del-texto-refundido-de-la-ley-",
+      "Artículo séptimo. Modificación del Texto Refundido de l"
     ]
   ],
   "disidencia": [
@@ -169635,6 +170229,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title1",
       "art-15-bis",
       "Artículo 15 bis. Mención Industrial en el título de Doc"
+    ],
+    [
+      "BOE-A-2009-12751",
+      "title1",
+      "art-2",
+      "Artículo 2. Composición."
     ]
   ],
   "dividirse": [
@@ -171999,6 +172599,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title2",
       "art-33",
       "Artículo 33. Excedencia por cuidado de familiares."
+    ],
+    [
+      "BOE-A-2009-4724",
+      "title2",
+      "art-8",
+      "Artículo 8. Nacimiento, duración y extinción del derech"
     ]
   ],
   "diferencian": [
@@ -173187,6 +173793,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title2",
       "art-8",
       "Artículo 8. Unidades con períodos de baja densidad de t"
+    ],
+    [
+      "BOE-A-2009-4724",
+      "title2",
+      "art-8",
+      "Artículo 8. Nacimiento, duración y extinción del derech"
     ]
   ],
   "diagnosticado": [
@@ -174887,6 +175499,30 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title1",
       "art-3",
       "Artículo 3. Derechos inherentes."
+    ],
+    [
+      "BOE-A-2009-5131",
+      "title1",
+      "art-2",
+      "Artículo 2. Distinciones."
+    ],
+    [
+      "BOE-A-2009-5131",
+      "title1",
+      "art-4",
+      "Artículo 4. Imposición."
+    ],
+    [
+      "BOE-A-2009-5131",
+      "title1",
+      "art-5",
+      "Artículo 5. Carácter de las distinciones."
+    ],
+    [
+      "BOE-A-2009-5131",
+      "title1",
+      "art-6",
+      "Artículo 6. Seguimiento."
     ]
   ],
   "disueltas": [
@@ -176323,6 +176959,24 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title5",
       "art-101",
       "Artículo 101. Privilegio en la cuota de liquidación."
+    ],
+    [
+      "BOE-A-2009-17606",
+      "title6",
+      "art-27",
+      "Artículo 27. Distribución y venta."
+    ],
+    [
+      "BOE-A-2009-17607",
+      "title6",
+      "art-23",
+      "Artículo 23. Distribución y venta."
+    ],
+    [
+      "BOE-A-2008-20802",
+      "title1",
+      "articulo-primero-modificacion-del-texto-refundido-de-la-ley-",
+      "Artículo primero. Modificación del Texto Refundido de l"
     ]
   ],
   "distorsionadores": [
@@ -176721,6 +177375,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title3",
       "art-115",
       "Artículo 115. Excusa, negativa o resistencia a la actua"
+    ],
+    [
+      "BOE-A-2009-3145",
+      "title5",
+      "art-34",
+      "Artículo 34. Cumplimiento de trámites por los inspeccio"
     ]
   ],
   "discuta": [
@@ -178925,6 +179585,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title3",
       "art-11",
       "Artículo 11. Espacios y equipamientos."
+    ],
+    [
+      "BOE-A-2009-18476",
+      "title3",
+      "art-11",
+      "Artículo 11. Espacios y equipamientos."
     ]
   ],
   "disolveran": [
@@ -179217,6 +179883,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title1",
       "art-3",
       "Artículo 3. Categorías de patata de siembra."
+    ],
+    [
+      "BOE-A-2009-2552",
+      "title5",
+      "art-44",
+      "Artículo 44. Casos en que las Juntas extraordinarias se"
     ]
   ],
   "dictan": [
@@ -179995,6 +180667,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title2",
       "art-7",
       "Artículo 7. Composición."
+    ],
+    [
+      "BOE-A-2009-5131",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación."
     ]
   ],
   "disponente": [
@@ -182247,6 +182925,18 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title6",
       "art-38",
       "Artículo 38. Sesiones de la Academia."
+    ],
+    [
+      "BOE-A-2009-6646",
+      "title1",
+      "art-11",
+      "Artículo 11. Tratamiento y honores."
+    ],
+    [
+      "BOE-A-2009-2552",
+      "title3",
+      "art-7",
+      "Artículo 7. Requisitos de los Académicos/académicas de "
     ]
   ],
   "difusa": [
@@ -182465,6 +183155,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title7",
       "art-31",
       "Artículo 31. Medidas para evitar la contaminación difus"
+    ],
+    [
+      "BOE-A-2009-16772",
+      "title1",
+      "art-6",
+      "Artículo 6. Medidas para prevenir o limitar las entrada"
     ]
   ],
   "discurren": [
@@ -182717,6 +183413,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title1",
       "art-10",
       "Artículo 10. Plan Rector de Uso y Gestión."
+    ],
+    [
+      "BOE-A-2009-2029",
+      "title3",
+      "art-12",
+      "Artículo 12. Zonas de trabajo en el área de depósito de"
     ]
   ],
   "dictaminado": [
@@ -185799,6 +186501,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title4",
       "art-38",
       "Artículo 38. Condiciones del derecho a la pensión."
+    ],
+    [
+      "BOE-A-2008-20751",
+      "title1",
+      "art-1",
+      "Artículo 1. Beneficiarios de las ayudas del Plan."
     ]
   ],
   "disminuira": [
@@ -186461,6 +187169,36 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title2",
       "art-6",
       "Artículo 6. Descanso adicional por efecto de las difere"
+    ],
+    [
+      "BOE-A-2009-15958",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación del Real Decreto Legislativo 1"
+    ],
+    [
+      "BOE-A-2009-4724",
+      "title2",
+      "art-3",
+      "Artículo 3. Beneficiarios."
+    ],
+    [
+      "BOE-A-2009-4724",
+      "title2",
+      "art-7",
+      "Artículo 7. Cálculo de la prestación."
+    ],
+    [
+      "BOE-A-2009-4724",
+      "title2",
+      "art-8",
+      "Artículo 8. Nacimiento, duración y extinción del derech"
+    ],
+    [
+      "BOE-A-2009-4724",
+      "title3",
+      "art-23",
+      "Artículo 23. Beneficiarios."
     ]
   ],
   "divorciado": [
@@ -186927,6 +187665,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title2",
       "art-6",
       "Artículo 6. Períodos consecutivos de actividad aeronáut"
+    ],
+    [
+      "BOE-A-2008-20802",
+      "title1",
+      "articulo-primero-modificacion-del-texto-refundido-de-la-ley-",
+      "Artículo primero. Modificación del Texto Refundido de l"
     ]
   ],
   "diga": [
@@ -187451,6 +188195,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title5",
       "art-19",
       "Artículo 19. Inicio del procedimiento."
+    ],
+    [
+      "BOE-A-2009-13988",
+      "title5",
+      "art-9",
+      "Artículo 9. Obligaciones adicionales de servicio públic"
     ]
   ],
   "dictarlo": [
@@ -188481,6 +189231,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title3",
       "art-8",
       "Artículo 8. Mapas de peligrosidad por inundación."
+    ],
+    [
+      "BOE-A-2009-12002",
+      "title4",
+      "art-18",
+      "Artículo 18. Procedimiento para el acceso individualiza"
     ]
   ],
   "dispusiere": [
@@ -188611,6 +189367,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title1",
       "articulo-segundo-modificacion-del-codigo-civil",
       "Artículo segundo. Modificación del Código Civil."
+    ],
+    [
+      "BOE-A-2009-18733",
+      "title1",
+      "articulo-segundo-modificacion-de-la-ley-1-2000-de-7-de-enero",
+      "Artículo segundo. Modificación de la Ley 1/2000, de 7 d"
     ]
   ],
   "dirigirsele": [
@@ -189589,6 +190351,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title1",
       "articulo-decimosexto-modificacion-del-real-decreto-2060-2008",
       "Artículo decimosexto. Modificación del Real Decreto 206"
+    ],
+    [
+      "BOE-A-2009-14788",
+      "title4",
+      "art-57",
+      "Artículo 57. Instrucción del procedimiento."
     ]
   ],
   "discrepe": [
@@ -191721,6 +192489,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title2",
       "art-42",
       "Artículo 42. Obligaciones de los sistemas de responsabi"
+    ],
+    [
+      "BOE-A-2009-11932",
+      "title2",
+      "art-19",
+      "Artículo 19. Programa de Protección Radiológica."
     ]
   ],
   "diferenciandose": [
@@ -191819,6 +192593,18 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title1",
       "art-2",
       "Artículo 2. Modificación de la Ley 34/1998, de 7 de oct"
+    ],
+    [
+      "BOE-A-2009-17606",
+      "title7",
+      "art-29",
+      "Artículo 29. Exportación."
+    ],
+    [
+      "BOE-A-2009-17607",
+      "title7",
+      "art-25",
+      "Artículo 25. Exportación."
     ]
   ],
   "discriminando": [
@@ -194641,6 +195427,18 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title1",
       "art-6",
       "Artículo 6. Indemnización de daños en producciones agrí"
+    ],
+    [
+      "BOE-A-2009-17606",
+      "title6",
+      "art-26",
+      "Artículo 26. Obligaciones de los agentes económicos."
+    ],
+    [
+      "BOE-A-2009-17607",
+      "title6",
+      "art-22",
+      "Artículo 22. Obligaciones de los agentes económicos."
     ]
   ],
   "disimular": [
@@ -198183,6 +198981,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title2",
       "art-16",
       "Artículo 16. Formación pedagógica y didáctica del profe"
+    ],
+    [
+      "BOE-A-2009-14828",
+      "title1",
+      "art-6",
+      "Artículo 6. Formadores."
     ]
   ],
   "dinamice": [
@@ -198417,6 +199221,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title1",
       "art-3",
       "Artículo 3. Funciones."
+    ],
+    [
+      "BOE-A-2009-13988",
+      "title3",
+      "art-7",
+      "Artículo 7. Ingresos derivados de la actividad."
     ]
   ],
   "difusas": [
@@ -198651,6 +199461,18 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title3",
       "art-6",
       "Artículo 6. Académicos y Académicas de número."
+    ],
+    [
+      "BOE-A-2009-2552",
+      "title3",
+      "art-9",
+      "Artículo 9. Toma de posesión de los Académicos de Númer"
+    ],
+    [
+      "BOE-A-2009-2552",
+      "title5",
+      "art-44",
+      "Artículo 44. Casos en que las Juntas extraordinarias se"
     ]
   ],
   "diagnosticos": [
@@ -199127,6 +199949,18 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title1",
       "art-3",
       "Artículo 3. Funciones."
+    ],
+    [
+      "BOE-A-2009-17606",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2009-1111",
+      "title1",
+      "art-3",
+      "Artículo 3. Fines."
     ]
   ],
   "diversificaciones": [
@@ -199709,6 +200543,18 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-21-2003-de-7-de-julio-",
       "Artículo único. Modificación de la Ley 21/2003, de 7 de"
+    ],
+    [
+      "BOE-A-2009-17606",
+      "title6",
+      "art-27",
+      "Artículo 27. Distribución y venta."
+    ],
+    [
+      "BOE-A-2009-12937",
+      "title1",
+      "art-4",
+      "Artículo 4. Condiciones mínimas de las explotaciones po"
     ]
   ],
   "difunden": [
@@ -199997,6 +200843,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title2",
       "art-1",
       "Artículo 1. Naturaleza jurídica."
+    ],
+    [
+      "BOE-A-2008-20802",
+      "title1",
+      "articulo-primero-modificacion-del-texto-refundido-de-la-ley-",
+      "Artículo primero. Modificación del Texto Refundido de l"
     ]
   ],
   "distribuirlos": [
@@ -200559,6 +201411,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title15",
       "art-499",
       "Artículo 499. Régimen legal del dividendo preferente."
+    ],
+    [
+      "BOE-A-2008-20802",
+      "title1",
+      "articulo-primero-modificacion-del-texto-refundido-de-la-ley-",
+      "Artículo primero. Modificación del Texto Refundido de l"
     ]
   ],
   "displays": [
@@ -200849,6 +201707,18 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title2",
       "art-11",
       "Artículo 11. Actuaciones subvencionables."
+    ],
+    [
+      "BOE-A-2009-16109",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2009-16109",
+      "title1",
+      "art-5",
+      "Artículo 5. Etiquetado, presentación y publicidad."
     ]
   ],
   "divulgaran": [
@@ -201405,6 +202275,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title2",
       "art-3",
       "Artículo 3. Modificación de la Ley 32/2003, de 3 de nov"
+    ],
+    [
+      "BOE-A-2009-13988",
+      "title5",
+      "art-9",
+      "Artículo 9. Obligaciones adicionales de servicio públic"
     ]
   ],
   "discurrira": [
@@ -201729,6 +202605,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title1",
       "art-4",
       "Artículo 4. Particularidades en la cotización de los tr"
+    ],
+    [
+      "BOE-A-2009-2029",
+      "title3",
+      "art-14",
+      "Artículo 14. Zona de necroidentificación y autopsias."
     ]
   ],
   "discursos": [
@@ -201827,6 +202709,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title7",
       "art-37",
       "Artículo 37. Publicaciones."
+    ],
+    [
+      "BOE-A-2009-2552",
+      "title5",
+      "art-45",
+      "Artículo 45. Juntas públicas."
     ]
   ],
   "divorcios": [
@@ -202115,6 +203003,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title3",
       "art-4",
       "Artículo 4. Participación."
+    ],
+    [
+      "BOE-A-2009-14788",
+      "title9",
+      "art-143",
+      "Artículo 143. Publicidad de la actividad societaria."
     ]
   ],
   "discriminaran": [
@@ -203357,6 +204251,18 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2009-4724",
+      "title2",
+      "art-8",
+      "Artículo 8. Nacimiento, duración y extinción del derech"
+    ],
+    [
+      "BOE-A-2009-4724",
+      "title2",
+      "art-21",
+      "Artículo 21. Solicitud de la prestación económica por m"
     ]
   ],
   "disparidad": [
@@ -204009,6 +204915,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title1",
       "art-2",
       "Artículo 2. Modificación de la Ley 43/1995, de 27 de di"
+    ],
+    [
+      "BOE-A-2008-20802",
+      "title1",
+      "articulo-primero-modificacion-del-texto-refundido-de-la-ley-",
+      "Artículo primero. Modificación del Texto Refundido de l"
     ]
   ],
   "diferenciadamente": [
@@ -204709,6 +205621,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title6",
       "art-10",
       "Artículo 10. Etiquetado y rotulación."
+    ],
+    [
+      "BOE-A-2009-9481",
+      "title3",
+      "art-42",
+      "Artículo 42. Objeto de las pruebas de aptitud."
     ]
   ],
   "diversificarse": [
@@ -204869,6 +205787,24 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title2",
       "art-8",
       "Artículo 8. Unidades con períodos de baja densidad de t"
+    ],
+    [
+      "BOE-A-2009-4724",
+      "title2",
+      "art-3",
+      "Artículo 3. Beneficiarios."
+    ],
+    [
+      "BOE-A-2009-4724",
+      "title2",
+      "art-8",
+      "Artículo 8. Nacimiento, duración y extinción del derech"
+    ],
+    [
+      "BOE-A-2009-4724",
+      "title3",
+      "art-23",
+      "Artículo 23. Beneficiarios."
     ]
   ],
   "dirimentes": [
@@ -205425,6 +206361,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-21-2013-de-9-de-diciem",
       "Artículo único. Modificación de la Ley 21/2013, de 9 de"
+    ],
+    [
+      "BOE-A-2009-1111",
+      "title1",
+      "art-3",
+      "Artículo 3. Fines."
     ]
   ],
   "disputa": [
@@ -206895,6 +207837,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title4",
       "art-43",
       "Artículo 43. Reconocimiento de los complementos para la"
+    ],
+    [
+      "BOE-A-2009-4724",
+      "title3",
+      "art-30",
+      "Artículo 30. Solicitud de la prestación económica por p"
     ]
   ],
   "dirigian": [
@@ -210423,6 +211371,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2009-12937",
+      "title1",
+      "art-4",
+      "Artículo 4. Condiciones mínimas de las explotaciones po"
     ]
   ],
   "divulgativa": [
@@ -211043,6 +211997,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title4",
       "art-54",
       "Artículo 54. La Asamblea General. Competencias."
+    ],
+    [
+      "BOE-A-2009-9043",
+      "title2",
+      "art-23",
+      "Artículo 23. Verificación por los órganos competentes d"
     ]
   ],
   "disentimiento": [
@@ -211281,6 +212241,18 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title5",
       "art-21",
       "Artículo 21. Comisiones y Secciones."
+    ],
+    [
+      "BOE-A-2009-2552",
+      "title2",
+      "art-3",
+      "Artículo 3. Funciones."
+    ],
+    [
+      "BOE-A-2009-2552",
+      "title4",
+      "art-23",
+      "Artículo 23. Dirección."
     ]
   ],
   "dispensadora": [
@@ -213121,6 +214093,36 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title4",
       "art-15",
       "Artículo 15. Transferencia de documentos judiciales mil"
+    ]
+  ],
+  "dificultarla": [
+    [
+      "BOE-A-2009-16482",
+      "title2",
+      "art-8",
+      "Artículo 8. Formación de unidad en casos de cambio de p"
+    ]
+  ],
+  "dictaminadora": [
+    [
+      "BOE-A-2009-2552",
+      "title3",
+      "art-14",
+      "Artículo 14. Elección y nombramiento de Académicos Corr"
+    ]
+  ],
+  "diem": [
+    [
+      "BOE-A-2009-2552",
+      "title5",
+      "art-39",
+      "Artículo 39. Quórum de las sesiones."
+    ],
+    [
+      "BOE-A-2009-2552",
+      "title7",
+      "art-52",
+      "Artículo 52. Procedimiento de revisión de los Estatutos"
     ]
   ]
 };

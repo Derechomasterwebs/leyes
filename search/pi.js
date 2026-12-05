@@ -3051,6 +3051,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title1",
       "art-4",
       "Artículo 4. Modificación del Plan General de Contabilid"
+    ],
+    [
+      "BOE-A-2008-20751",
+      "title1",
+      "art-5",
+      "Artículo 5. Destino y ocupación de las viviendas. Limit"
     ]
   ],
   "pierdan": [
@@ -3325,6 +3331,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title5",
       "art-27",
       "Artículo 27. Elección de destinos."
+    ],
+    [
+      "BOE-A-2009-18733",
+      "title1",
+      "articulo-segundo-modificacion-de-la-ley-1-2000-de-7-de-enero",
+      "Artículo segundo. Modificación de la Ley 1/2000, de 7 d"
     ]
   ],
   "piscicolas": [
@@ -3423,6 +3435,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title2",
       "art-8",
       "Artículo 8. Prospectiva del título en el sector o secto"
+    ],
+    [
+      "BOE-A-2009-12206",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "pisos": [
@@ -4115,6 +4133,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title5",
       "art-44",
       "Artículo 44. Bajas."
+    ],
+    [
+      "BOE-A-2009-2552",
+      "title3",
+      "art-16",
+      "Artículo 16. Obligaciones de los Académicos Correspondi"
     ]
   ],
   "pignoracion": [
@@ -4327,6 +4351,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title1",
       "art-3",
       "Artículo 3. Ampliación del concepto de rehabilitación e"
+    ],
+    [
+      "BOE-A-2008-20751",
+      "title2",
+      "art-58",
+      "Artículo 58. Actuaciones protegidas."
     ]
   ],
   "pinacotecas": [
@@ -4585,6 +4615,18 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title3",
       "art-11-7",
       "Artículo 11. Sistemas de protección contra la corrosión"
+    ],
+    [
+      "BOE-A-2009-2552",
+      "title2",
+      "art-3",
+      "Artículo 3. Funciones."
+    ],
+    [
+      "BOE-A-2009-2552",
+      "title6",
+      "art-49",
+      "Artículo 49. Aplicación de los haberes."
     ]
   ],
   "pintados": [
@@ -5695,6 +5737,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title11",
       "art-514",
       "Artículo 514. Procedimiento."
+    ],
+    [
+      "BOE-A-2009-18733",
+      "title1",
+      "articulo-segundo-modificacion-de-la-ley-1-2000-de-7-de-enero",
+      "Artículo segundo. Modificación de la Ley 1/2000, de 7 d"
     ]
   ],
   "pidieren": [
@@ -6189,6 +6237,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title1",
       "art-1",
       "Artículo 1. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2009-2552",
+      "title2",
+      "art-2",
+      "Artículo 2. Emblema."
     ]
   ],
   "piezometros": [
@@ -7789,6 +7843,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title5",
       "art-35",
       "Artículo 35. Responsabilidad de los participantes de la"
+    ],
+    [
+      "BOE-A-2008-20802",
+      "title1",
+      "articulo-primero-modificacion-del-texto-refundido-de-la-ley-",
+      "Artículo primero. Modificación del Texto Refundido de l"
     ]
   ],
   "pie": [
@@ -8373,6 +8433,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title6",
       "art-39",
       "Artículo 39. Normas de ejecución."
+    ],
+    [
+      "BOE-A-2008-20802",
+      "title1",
+      "articulo-octavo-modificacion-de-la-ley-38-1992-de-28-de-dici",
+      "Artículo octavo. Modificación de la Ley 38/1992, de 28 "
     ]
   ],
   "pilas": [
@@ -8809,6 +8875,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title10",
       "art-50",
       "Artículo 50. Disolución y cambio de denominación del Co"
+    ],
+    [
+      "BOE-A-2009-2552",
+      "title5",
+      "art-41",
+      "Artículo 41. Votaciones."
     ]
   ],
   "pide": [
@@ -9869,6 +9941,24 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title2",
       "art-14",
       "Artículo 14. Área de presentación y distancias de separ"
+    ],
+    [
+      "BOE-A-2009-9481",
+      "title3",
+      "art-58",
+      "Artículo 58. Lugar de realización de las pruebas de con"
+    ],
+    [
+      "BOE-A-2009-9043",
+      "title2",
+      "art-2-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2009-9043",
+      "title2",
+      "art-20",
+      "Artículo 20. Modificación del certificado."
     ]
   ],
   "pipa": [
@@ -11659,6 +11749,18 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title1",
       "art-3",
       "Artículo 3. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2009-17606",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito de aplicación y exclusiones."
+    ],
+    [
+      "BOE-A-2009-17606",
+      "title1",
+      "art-5",
+      "Artículo 5. Requisitos esenciales."
     ]
   ],
   "picadas": [
@@ -16583,6 +16685,14 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title2",
       "art-12",
       "Artículo 12. Sustituciones de los participantes y de la"
+    ]
+  ],
+  "pildoras": [
+    [
+      "BOE-A-2009-16109",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ]
 };

@@ -100,5 +100,13 @@ window.BOE_SEARCH_SHARDS["tv"] = {
       "articulo-primero-modificacion-del-real-decreto-949-2001-de-3",
       "Artículo primero. Modificación del Real Decreto 949/200"
     ]
+  ],
+  "tve": [
+    [
+      "BOE-A-2009-13988",
+      "title5",
+      "art-9",
+      "Artículo 9. Obligaciones adicionales de servicio públic"
+    ]
   ]
 };

@@ -12997,6 +12997,18 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title1",
       "art-2",
       "Artículo 2. Ayudas al comercio de Lorca."
+    ],
+    [
+      "BOE-A-2008-20751",
+      "title1",
+      "art-2",
+      "Artículo 2. Actuaciones protegidas."
+    ],
+    [
+      "BOE-A-2008-20751",
+      "title2",
+      "art-21",
+      "Artículo 21. Ejes básicos y programas del Plan."
     ]
   ],
   "eje": [
@@ -16793,6 +16805,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title1",
       "articulo-segundo-modificacion-de-la-ley-20-1991-de-7-de-juni",
       "Artículo segundo. Modificación de la Ley 20/1991, de 7 "
+    ],
+    [
+      "BOE-A-2008-20802",
+      "title1",
+      "articulo-sexto-modificacion-de-la-ley-20-1991-de-7-de-junio-",
+      "Artículo sexto. Modificación de la Ley 20/1991, de 7 de"
     ]
   ],
   "ejercido": [
@@ -22153,6 +22171,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title1",
       "art-16",
       "Artículo 16. Separación y exclusión de socios."
+    ],
+    [
+      "BOE-A-2009-4724",
+      "title2",
+      "art-14",
+      "Artículo 14. Solicitud de la prestación económica por m"
     ]
   ],
   "ejercerlos": [
@@ -23125,6 +23149,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title1",
       "articulo-unico-modificacion-del-texto-articulado-de-la-ley-s",
       "Artículo único. Modificación del texto articulado de la"
+    ],
+    [
+      "BOE-A-2009-12751",
+      "title1",
+      "art-3",
+      "Artículo 3. Funciones."
     ]
   ],
   "ejecutivos": [
@@ -25591,6 +25621,24 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title2",
       "art-6",
       "Artículo 6. Ampliación de la libertad de amortización c"
+    ],
+    [
+      "BOE-A-2009-18733",
+      "title1",
+      "articulo-segundo-modificacion-de-la-ley-1-2000-de-7-de-enero",
+      "Artículo segundo. Modificación de la Ley 1/2000, de 7 d"
+    ],
+    [
+      "BOE-A-2009-4724",
+      "title2",
+      "art-8",
+      "Artículo 8. Nacimiento, duración y extinción del derech"
+    ],
+    [
+      "BOE-A-2008-20802",
+      "title1",
+      "articulo-primero-modificacion-del-texto-refundido-de-la-ley-",
+      "Artículo primero. Modificación del Texto Refundido de l"
     ]
   ],
   "ejemplo": [
@@ -28837,6 +28885,24 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title6",
       "art-21",
       "Artículo 21. Régimen de participaciones significativas."
+    ],
+    [
+      "BOE-A-2009-10751",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-24-1988-de-28-de-jul",
+      "Artículo primero. Modificación de la Ley 24/1988, de 28"
+    ],
+    [
+      "BOE-A-2009-10751",
+      "title1",
+      "articulo-segundo-modificacion-de-la-ley-26-1988-de-29-de-jul",
+      "Artículo segundo. Modificación de la Ley 26/1988, de 29"
+    ],
+    [
+      "BOE-A-2009-10751",
+      "title1",
+      "articulo-tercero-modificacion-del-texto-refundido-de-la-ley-",
+      "Artículo tercero. Modificación del Texto Refundido de l"
     ]
   ],
   "ejecuten": [
@@ -32187,6 +32253,18 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title1",
       "art-6",
       "Artículo 6. Cuantía de las ayudas."
+    ],
+    [
+      "BOE-A-2009-3673",
+      "title1",
+      "art-5",
+      "Artículo 5. Precisiones específicas del contrato."
+    ],
+    [
+      "BOE-A-2008-20802",
+      "title1",
+      "articulo-cuarto-bonificacion-en-el-impuesto-sobre-actividade",
+      "Artículo cuarto. Bonificación en el Impuesto sobre Acti"
     ]
   ],
   "ejecutarla": [
@@ -34059,6 +34137,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title2",
       "art-5",
       "Artículo 5. Modificación del Reglamento del Dominio Púb"
+    ],
+    [
+      "BOE-A-2009-3673",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
     ]
   ],
   "ejerciendolos": [
@@ -34825,6 +34909,18 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title5",
       "art-21",
       "Artículo 21. Cobertura financiera de eventuales desfase"
+    ],
+    [
+      "BOE-A-2009-15439",
+      "title4",
+      "art-19",
+      "Artículo 19. Licitación y adjudicación."
+    ],
+    [
+      "BOE-A-2009-7581",
+      "title1",
+      "art-1",
+      "Artículo 1. Financiación del déficit de tarifa."
     ]
   ],
   "ejercitadas": [
@@ -35127,6 +35223,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title5",
       "art-23",
       "Artículo 23. Habilitación legal del gestor de cargas."
+    ],
+    [
+      "BOE-A-2009-18733",
+      "title1",
+      "articulo-segundo-modificacion-de-la-ley-1-2000-de-7-de-enero",
+      "Artículo segundo. Modificación de la Ley 1/2000, de 7 d"
     ]
   ],
   "ejercio": [
@@ -35581,6 +35683,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title7",
       "art-240",
       "Artículo 240. Legitimación subsidiaria de los acreedore"
+    ],
+    [
+      "BOE-A-2009-4724",
+      "title2",
+      "art-9",
+      "Artículo 9. Opción en favor del otro progenitor."
     ]
   ],
   "ejerciten": [
@@ -36459,6 +36567,18 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title5",
       "art-148",
       "Artículo 148. Obligaciones del titular de la concesión."
+    ],
+    [
+      "BOE-A-2009-2073",
+      "title3",
+      "art-9",
+      "Artículo 9. Información contenida en la inscripción de "
+    ],
+    [
+      "BOE-A-2009-2073",
+      "title3",
+      "art-11",
+      "Artículo 11. Información contenida en las inscripciones"
     ]
   ],
   "ejecutorias": [
@@ -37625,6 +37745,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title3",
       "art-6",
       "Artículo 6. Funciones."
+    ],
+    [
+      "BOE-A-2009-14788",
+      "title3",
+      "art-35",
+      "Artículo 35. Ejercicio de la potestad expropiatoria sob"
     ]
   ],
   "ejercitasen": [
@@ -38005,6 +38131,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
       "Artículo único. Modificación de la Ley 22/2003, de 9 de"
+    ],
+    [
+      "BOE-A-2009-14788",
+      "title9",
+      "art-142",
+      "Artículo 142. Intereses económicos generales."
     ]
   ],
   "ejecutoriados": [
@@ -39073,6 +39205,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title1",
       "art-5",
       "Artículo 5. Situación legal de cese de actividad."
+    ],
+    [
+      "BOE-A-2008-20751",
+      "title2",
+      "art-26",
+      "Artículo 26. Viviendas protegidas para arrendamiento co"
     ]
   ],
   "ejercitados": [
@@ -39783,6 +39921,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title5",
       "art-39",
       "Artículo 39."
+    ],
+    [
+      "BOE-A-2009-2073",
+      "title6",
+      "art-21",
+      "Artículo 21. Comunicación telemática del expediente de "
     ]
   ],
   "ejerciere": [
@@ -40951,6 +41095,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title3",
       "art-15",
       "Artículo 15. Equipos de Identificación. Primer Escalón."
+    ],
+    [
+      "BOE-A-2009-2508",
+      "title2",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación y competencias."
     ]
   ],
   "ejercieren": [

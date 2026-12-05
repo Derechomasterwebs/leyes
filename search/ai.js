@@ -3753,6 +3753,12 @@ window.BOE_SEARCH_SHARDS["ai"] = {
       "title6",
       "art-81",
       "Artículo 81. Agrupaciones de agricultores productores d"
+    ],
+    [
+      "BOE-A-2008-20751",
+      "title2",
+      "art-62",
+      "Artículo 62. Financiación de la rehabilitación de vivie"
     ]
   ],
   "aisladas": [
@@ -4289,6 +4295,18 @@ window.BOE_SEARCH_SHARDS["ai"] = {
       "title1",
       "art-1",
       "Artículo 1."
+    ],
+    [
+      "BOE-A-2008-20751",
+      "title2",
+      "art-30",
+      "Artículo 30. Gestión de las viviendas protegidas en arr"
+    ],
+    [
+      "BOE-A-2008-20751",
+      "title2",
+      "art-62",
+      "Artículo 62. Financiación de la rehabilitación de vivie"
     ]
   ],
   "aislando": [
@@ -4937,6 +4955,12 @@ window.BOE_SEARCH_SHARDS["ai"] = {
       "title6",
       "art-128",
       "Artículo 128. Establecimientos permanentes."
+    ],
+    [
+      "BOE-A-2009-12206",
+      "title1",
+      "art-4",
+      "Artículo 4. Controles y toma de muestras previos al mov"
     ]
   ],
   "aires": [
@@ -5115,6 +5139,12 @@ window.BOE_SEARCH_SHARDS["ai"] = {
       "title10",
       "art-48",
       "Artículo 48. Vaporizadores."
+    ],
+    [
+      "BOE-A-2009-12206",
+      "title1",
+      "art-4",
+      "Artículo 4. Controles y toma de muestras previos al mov"
     ]
   ],
   "airef": [
@@ -5767,6 +5797,24 @@ window.BOE_SEARCH_SHARDS["ai"] = {
       "title2",
       "art-8",
       "Artículo 8. Operaciones en el espacio aéreo asociado al"
+    ],
+    [
+      "BOE-A-2009-9043",
+      "title1",
+      "art-1",
+      "Artículo 1. Normas técnicas de diseño y operación de ae"
+    ],
+    [
+      "BOE-A-2009-9043",
+      "title1",
+      "art-3",
+      "Artículo 3. Flexibilidad de uso en los aeródromos de us"
+    ],
+    [
+      "BOE-A-2009-9043",
+      "title2",
+      "art-8",
+      "Artículo 8. Exenciones."
     ]
   ],
   "aiv": [

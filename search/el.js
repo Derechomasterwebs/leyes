@@ -19537,6 +19537,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title4",
       "art-12",
       "Artículo 12. Ámbito territorial de los planes de gestió"
+    ],
+    [
+      "BOE-A-2009-10220",
+      "title1",
+      "art-4",
+      "Artículo 4. Discrepancias, sugerencias u observaciones."
     ]
   ],
   "elaborada": [
@@ -20385,6 +20391,18 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title5",
       "art-18",
       "Artículo 18. Producción de la información geográfica y "
+    ],
+    [
+      "BOE-A-2009-9481",
+      "title3",
+      "art-67",
+      "Artículo 67. Forma de realizar las pruebas."
+    ],
+    [
+      "BOE-A-2009-3145",
+      "title4",
+      "art-25",
+      "Artículo 25. Partes técnicos."
     ]
   ],
   "electronicas": [
@@ -25581,6 +25599,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title2",
       "art-5",
       "Artículo 5. Del Presidente del Consejo para la Defensa "
+    ],
+    [
+      "BOE-A-2009-17606",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "elegir": [
@@ -28639,6 +28663,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title4",
       "art-10",
       "Artículo 10. Tramitación de las quejas."
+    ],
+    [
+      "BOE-A-2009-11932",
+      "title2",
+      "art-19",
+      "Artículo 19. Programa de Protección Radiológica."
     ]
   ],
   "electoral": [
@@ -33465,6 +33495,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title9",
       "art-30",
       "Artículo 30. Constitución."
+    ],
+    [
+      "BOE-A-2009-2552",
+      "title5",
+      "art-44",
+      "Artículo 44. Casos en que las Juntas extraordinarias se"
     ]
   ],
   "electronicamente": [
@@ -38483,6 +38519,18 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title1",
       "art-10",
       "Artículo 10. El Pleno del Patronato."
+    ],
+    [
+      "BOE-A-2009-17496",
+      "title1",
+      "art-5",
+      "Artículo 5. Funciones del Pleno."
+    ],
+    [
+      "BOE-A-2009-10220",
+      "title1",
+      "art-3",
+      "Artículo 3. Funciones."
     ]
   ],
   "eleven": [
@@ -39809,6 +39857,18 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title6",
       "art-14",
       "Artículo 14. Funcionamiento."
+    ],
+    [
+      "BOE-A-2009-14788",
+      "title3",
+      "art-13",
+      "Artículo 13. Cuenta general del abintestato."
+    ],
+    [
+      "BOE-A-2009-2508",
+      "title3",
+      "art-9",
+      "Artículo 9. Evaluaciones para la renovación del comprom"
     ]
   ],
   "elevado": [
@@ -41075,6 +41135,18 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title4",
       "art-29",
       "Artículo 29. Presidencia del Consejo General."
+    ],
+    [
+      "BOE-A-2009-17606",
+      "title3",
+      "art-12",
+      "Artículo 12. Marcado de conformidad CE."
+    ],
+    [
+      "BOE-A-2009-17607",
+      "title3",
+      "art-11",
+      "Artículo 11. Marcado de conformidad CE."
     ]
   ],
   "electivos": [
@@ -44063,6 +44135,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2008-20751",
+      "title1",
+      "art-11",
+      "Artículo 11. Ámbitos territoriales de precio máximo sup"
     ]
   ],
   "elegidas": [
@@ -44979,6 +45057,18 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title2",
       "art-8",
       "Artículo 8. Prospectiva del título en el sector o secto"
+    ],
+    [
+      "BOE-A-2009-14788",
+      "title3",
+      "art-10",
+      "Artículo 10. Administración de los bienes y derechos."
+    ],
+    [
+      "BOE-A-2009-2508",
+      "title4",
+      "art-26",
+      "Artículo 26. Evaluaciones y proceso selectivo para el a"
     ]
   ],
   "elevando": [
@@ -45543,6 +45633,18 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title4",
       "art-21",
       "Artículo 21. Consejo de Administración."
+    ],
+    [
+      "BOE-A-2009-2552",
+      "title3",
+      "art-8",
+      "Artículo 8. Procedimiento de cobertura de vacantes."
+    ],
+    [
+      "BOE-A-2009-2552",
+      "title3",
+      "art-9",
+      "Artículo 9. Toma de posesión de los Académicos de Númer"
     ]
   ],
   "eliminatorias": [
@@ -45557,6 +45659,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title1",
       "articulo-unico-modificaciones-de-la-ley-organica-del-poder-j",
       "Artículo único. Modificaciones de la Ley Orgánica del P"
+    ],
+    [
+      "BOE-A-2009-9481",
+      "title3",
+      "art-53",
+      "Artículo 53. Calificación de las pruebas."
     ]
   ],
   "electrificacion": [
@@ -49207,6 +49315,24 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title1",
       "art-10",
       "Artículo 10. El Pleno."
+    ],
+    [
+      "BOE-A-2009-15439",
+      "title4",
+      "art-15",
+      "Artículo 15. Valoración y aprobación de las propuestas."
+    ],
+    [
+      "BOE-A-2009-13988",
+      "title1",
+      "art-3",
+      "Artículo 3. Límites de la financiación y dimensión econ"
+    ],
+    [
+      "BOE-A-2009-2508",
+      "title4",
+      "art-23",
+      "Artículo 23. Evaluaciones para el ascenso por el sistem"
     ]
   ],
   "eliminarse": [
@@ -50477,6 +50603,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title2",
       "art-8",
       "Artículo 8. Prospectiva del título en el sector o secto"
+    ],
+    [
+      "BOE-A-2008-20802",
+      "title1",
+      "articulo-primero-modificacion-del-texto-refundido-de-la-ley-",
+      "Artículo primero. Modificación del Texto Refundido de l"
     ]
   ],
   "eliminado": [
@@ -51037,6 +51169,18 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2009-17606",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito de aplicación y exclusiones."
+    ],
+    [
+      "BOE-A-2009-17607",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito de aplicación y exclusiones."
     ]
   ],
   "elevarle": [
@@ -52101,6 +52245,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title1",
       "art-2",
       "Artículo 2. Extinción del contrato de trabajo."
+    ],
+    [
+      "BOE-A-2009-2073",
+      "title6",
+      "art-27",
+      "Artículo 27. Información estadística."
     ]
   ],
   "elite": [
@@ -52791,6 +52941,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title7",
       "art-81",
       "Artículo 81. Estado de flujos de efectivo consolidado."
+    ],
+    [
+      "BOE-A-2008-20802",
+      "title1",
+      "articulo-primero-modificacion-del-texto-refundido-de-la-ley-",
+      "Artículo primero. Modificación del Texto Refundido de l"
     ]
   ],
   "elaboradoras": [
@@ -52895,6 +53051,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title5",
       "art-38",
       "Artículo 38. Modificación de la Ley 8/2003, de 24 de ab"
+    ],
+    [
+      "BOE-A-2009-16109",
+      "title1",
+      "art-4",
+      "Artículo 4. Condiciones de las industrias."
     ]
   ],
   "elevo": [
@@ -53545,6 +53707,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title7",
       "art-37",
       "Artículo 37. Establecimiento de medidas en los sistemas"
+    ],
+    [
+      "BOE-A-2009-17606",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "eligio": [

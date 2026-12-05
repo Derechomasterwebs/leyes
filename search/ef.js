@@ -12183,6 +12183,12 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title2",
       "art-14",
       "Artículo 14. Área de presentación y distancias de separ"
+    ],
+    [
+      "BOE-A-2009-14788",
+      "title2",
+      "art-3",
+      "Artículo 3. Referencias a la Ley del Patrimonio de las "
     ]
   ],
   "efectuara": [
@@ -23049,6 +23055,12 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title2",
       "art-12",
       "Artículo 12. Solicitud del ejercicio de derecho de esta"
+    ],
+    [
+      "BOE-A-2009-2508",
+      "title4",
+      "art-18",
+      "Artículo 18. Concesión de los ascensos."
     ]
   ],
   "eficazmente": [
@@ -24561,6 +24573,30 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title6",
       "art-136",
       "Artículo 136. Adquisición de cartuchería."
+    ],
+    [
+      "BOE-A-2009-10751",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-24-1988-de-28-de-jul",
+      "Artículo primero. Modificación de la Ley 24/1988, de 28"
+    ],
+    [
+      "BOE-A-2009-10751",
+      "title1",
+      "articulo-segundo-modificacion-de-la-ley-26-1988-de-29-de-jul",
+      "Artículo segundo. Modificación de la Ley 26/1988, de 29"
+    ],
+    [
+      "BOE-A-2009-10751",
+      "title1",
+      "articulo-tercero-modificacion-del-texto-refundido-de-la-ley-",
+      "Artículo tercero. Modificación del Texto Refundido de l"
+    ],
+    [
+      "BOE-A-2009-7581",
+      "title1",
+      "art-3",
+      "Artículo 3. Modificación de las disposiciones adicional"
     ]
   ],
   "efectuarlas": [
@@ -25107,6 +25143,12 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title1",
       "articulo-primero-modificacion-real-decreto-3099-1977-de-8-de",
       "Artículo primero. Modificación Real Decreto 3099/1977, "
+    ],
+    [
+      "BOE-A-2009-14788",
+      "title3",
+      "art-42",
+      "Artículo 42. Reversión de los bienes y derechos."
     ]
   ],
   "efluente": [
@@ -25500,6 +25542,12 @@ window.BOE_SEARCH_SHARDS["ef"] = {
     ],
     [
       "BOE-A-2013-5941",
+      "title1",
+      "articulo-segundo-modificacion-de-la-ley-1-2000-de-7-de-enero",
+      "Artículo segundo. Modificación de la Ley 1/2000, de 7 d"
+    ],
+    [
+      "BOE-A-2009-18733",
       "title1",
       "articulo-segundo-modificacion-de-la-ley-1-2000-de-7-de-enero",
       "Artículo segundo. Modificación de la Ley 1/2000, de 7 d"

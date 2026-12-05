@@ -2661,6 +2661,12 @@ window.BOE_SEARCH_SHARDS["uc"] = {
       "title2",
       "art-6",
       "Artículo 6. Relación de cualificaciones y unidades de c"
+    ],
+    [
+      "BOE-A-2009-18476",
+      "title2",
+      "art-6",
+      "Artículo 6. Relación de cualificaciones y unidades de c"
     ]
   ],
   "uc0531": [
@@ -3173,6 +3179,12 @@ window.BOE_SEARCH_SHARDS["uc"] = {
       "title2",
       "art-6",
       "Artículo 6. Relación de cualificaciones y unidades de c"
+    ],
+    [
+      "BOE-A-2009-18476",
+      "title2",
+      "art-6",
+      "Artículo 6. Relación de cualificaciones y unidades de c"
     ]
   ],
   "uc2307": [
@@ -3218,6 +3230,62 @@ window.BOE_SEARCH_SHARDS["uc"] = {
   "uc0282": [
     [
       "BOE-A-2009-19149",
+      "title2",
+      "art-6",
+      "Artículo 6. Relación de cualificaciones y unidades de c"
+    ]
+  ],
+  "uc0723": [
+    [
+      "BOE-A-2009-18476",
+      "title2",
+      "art-6",
+      "Artículo 6. Relación de cualificaciones y unidades de c"
+    ]
+  ],
+  "uc0725": [
+    [
+      "BOE-A-2009-18476",
+      "title2",
+      "art-6",
+      "Artículo 6. Relación de cualificaciones y unidades de c"
+    ]
+  ],
+  "uc0717": [
+    [
+      "BOE-A-2009-18476",
+      "title2",
+      "art-6",
+      "Artículo 6. Relación de cualificaciones y unidades de c"
+    ]
+  ],
+  "uc0726": [
+    [
+      "BOE-A-2009-18476",
+      "title2",
+      "art-6",
+      "Artículo 6. Relación de cualificaciones y unidades de c"
+    ]
+  ],
+  "uc0718": [
+    [
+      "BOE-A-2009-18476",
+      "title2",
+      "art-6",
+      "Artículo 6. Relación de cualificaciones y unidades de c"
+    ]
+  ],
+  "uc0716": [
+    [
+      "BOE-A-2009-18476",
+      "title2",
+      "art-6",
+      "Artículo 6. Relación de cualificaciones y unidades de c"
+    ]
+  ],
+  "uc0724": [
+    [
+      "BOE-A-2009-18476",
       "title2",
       "art-6",
       "Artículo 6. Relación de cualificaciones y unidades de c"

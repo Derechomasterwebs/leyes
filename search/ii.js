@@ -1953,6 +1953,36 @@ window.BOE_SEARCH_SHARDS["ii"] = {
       "title4",
       "art-22",
       "Artículo 22. Requisitos de admisión."
+    ],
+    [
+      "BOE-A-2009-17606",
+      "title3",
+      "art-11",
+      "Artículo 11. Clasificación."
+    ],
+    [
+      "BOE-A-2009-17606",
+      "title3",
+      "art-13",
+      "Artículo 13. Condiciones para la colocación del marcado"
+    ],
+    [
+      "BOE-A-2009-17606",
+      "title4",
+      "art-16",
+      "Artículo 16. Productos a medida."
+    ],
+    [
+      "BOE-A-2009-17606",
+      "title6",
+      "art-22",
+      "Artículo 22. Comunicación de comercialización y puesta "
+    ],
+    [
+      "BOE-A-2009-17606",
+      "title8",
+      "art-31",
+      "Artículo 31. Procedimiento para la autorización de las "
     ]
   ],
   "iia": [
@@ -1991,6 +2021,36 @@ window.BOE_SEARCH_SHARDS["ii"] = {
       "title8",
       "art-36",
       "Artículo 36. Productos implantables, tarjeta de implant"
+    ],
+    [
+      "BOE-A-2009-17606",
+      "title3",
+      "art-11",
+      "Artículo 11. Clasificación."
+    ],
+    [
+      "BOE-A-2009-17606",
+      "title3",
+      "art-13",
+      "Artículo 13. Condiciones para la colocación del marcado"
+    ],
+    [
+      "BOE-A-2009-17606",
+      "title4",
+      "art-16",
+      "Artículo 16. Productos a medida."
+    ],
+    [
+      "BOE-A-2009-17606",
+      "title6",
+      "art-22",
+      "Artículo 22. Comunicación de comercialización y puesta "
+    ],
+    [
+      "BOE-A-2009-17606",
+      "title8",
+      "art-31",
+      "Artículo 31. Procedimiento para la autorización de las "
     ]
   ],
   "iiib": [

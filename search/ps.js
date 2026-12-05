@@ -523,6 +523,24 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title6",
       "art-47",
       "Artículo 47. Modificación de la Ley 29/2006, de 26 de j"
+    ],
+    [
+      "BOE-A-2009-9973",
+      "title2",
+      "art-7",
+      "Artículo 7. Infracciones graves."
+    ],
+    [
+      "BOE-A-2009-9973",
+      "title2",
+      "art-8",
+      "Artículo 8. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2009-9481",
+      "title3",
+      "art-43",
+      "Artículo 43. Pruebas a realizar."
     ]
   ],
   "psicologicos": [
@@ -1193,6 +1211,24 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title3",
       "art-6",
       "Artículo 6. El director."
+    ],
+    [
+      "BOE-A-2009-2029",
+      "title3",
+      "art-24",
+      "Artículo 24. El área de asistencia a familiares y obten"
+    ],
+    [
+      "BOE-A-2009-2029",
+      "title3",
+      "art-25",
+      "Artículo 25. El punto de información."
+    ],
+    [
+      "BOE-A-2009-2029",
+      "title3",
+      "art-33",
+      "Artículo 33. La zona de asistencia sanitaria, social y "
     ]
   ],
   "psiquiatricos": [
@@ -1841,6 +1877,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title6",
       "art-15",
       "Artículo 15. Informe de aptitud psicofísica."
+    ],
+    [
+      "BOE-A-2009-2029",
+      "title3",
+      "art-33",
+      "Artículo 33. La zona de asistencia sanitaria, social y "
     ]
   ],
   "psicologico": [
@@ -3757,6 +3799,42 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title6",
       "art-23",
       "Artículo 23. Libro Registro de informes."
+    ],
+    [
+      "BOE-A-2009-9481",
+      "title2",
+      "art-1",
+      "Artículo 1. El permiso y la licencia de conducción."
+    ],
+    [
+      "BOE-A-2009-9481",
+      "title2",
+      "art-36",
+      "Artículo 36. Procedimiento para la declaración de pérdi"
+    ],
+    [
+      "BOE-A-2009-9481",
+      "title3",
+      "art-43",
+      "Artículo 43. Pruebas a realizar."
+    ],
+    [
+      "BOE-A-2009-9481",
+      "title3",
+      "art-44",
+      "Artículo 44. Personas obligadas a someterse a las prueb"
+    ],
+    [
+      "BOE-A-2009-9481",
+      "title6",
+      "art-77",
+      "Artículo 77. Datos que han de figurar en el Registro."
+    ],
+    [
+      "BOE-A-2009-2508",
+      "title3",
+      "art-9",
+      "Artículo 9. Evaluaciones para la renovación del comprom"
     ]
   ],
   "psicofisicas": [
@@ -5067,6 +5145,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title3",
       "art-13",
       "Artículo 13. Lugar, horario y modo de cumplimiento."
+    ],
+    [
+      "BOE-A-2009-9481",
+      "title2",
+      "art-36",
+      "Artículo 36. Procedimiento para la declaración de pérdi"
     ]
   ],
   "psicoactivas": [
@@ -5439,6 +5523,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title1",
       "articulo-octavo-modificacion-del-real-decreto-836-2003-de-27",
       "Artículo octavo. Modificación del Real Decreto 836/2003"
+    ],
+    [
+      "BOE-A-2009-2508",
+      "title3",
+      "art-13",
+      "Artículo 13. Evaluaciones extraordinarias para determin"
     ]
   ],
   "psicopedagogia": [
@@ -5525,6 +5615,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title1",
       "art-5",
       "Artículo 5. Condiciones de formación para ejercer funci"
+    ],
+    [
+      "BOE-A-2009-14828",
+      "title1",
+      "art-6",
+      "Artículo 6. Formadores."
     ]
   ],
   "psicomotriz": [
@@ -5841,6 +5937,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title1",
       "art-5",
       "Artículo 5. Condiciones de formación para ejercer funci"
+    ],
+    [
+      "BOE-A-2009-14828",
+      "title1",
+      "art-6",
+      "Artículo 6. Formadores."
     ]
   ],
   "psicofarmacos": [
@@ -6365,6 +6467,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title2",
       "art-7",
       "Artículo 7. Efectos de la autorización de residencia te"
+    ],
+    [
+      "BOE-A-2009-9481",
+      "title2",
+      "art-36",
+      "Artículo 36. Procedimiento para la declaración de pérdi"
     ]
   ],
   "psicologo": [
@@ -6397,6 +6505,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title3",
       "art-4",
       "Artículo 4. Elementos personales."
+    ],
+    [
+      "BOE-A-2009-9481",
+      "title6",
+      "art-77",
+      "Artículo 77. Datos que han de figurar en el Registro."
     ]
   ],
   "psicometricas": [

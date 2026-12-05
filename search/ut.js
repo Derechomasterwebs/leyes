@@ -8487,6 +8487,12 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title2",
       "art-3",
       "Artículo 3. Declaración y autorización de aprovechamien"
+    ],
+    [
+      "BOE-A-2009-11932",
+      "title2",
+      "art-19",
+      "Artículo 19. Programa de Protección Radiológica."
     ]
   ],
   "utilizan": [
@@ -16711,6 +16717,12 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title2",
       "art-15",
       "Artículo 15. Modificación de la Ley 38/1999, de 5 de no"
+    ],
+    [
+      "BOE-A-2009-2552",
+      "title2",
+      "art-2",
+      "Artículo 2. Emblema."
     ]
   ],
   "utilizandolas": [
@@ -17035,6 +17047,12 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title3",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2009-2552",
+      "title6",
+      "art-48",
+      "Artículo 48. Caudales de la Academia."
     ]
   ],
   "utilizable": [
@@ -17641,6 +17659,12 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title4",
       "art-15",
       "Artículo 15. Requisitos de las empresas mantenedoras."
+    ],
+    [
+      "BOE-A-2009-12937",
+      "title1",
+      "art-4",
+      "Artículo 4. Condiciones mínimas de las explotaciones po"
     ]
   ],
   "uterinos": [
@@ -17747,6 +17771,12 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title2",
       "art-6",
       "Artículo 6. Condiciones higiénico-sanitarias y de biose"
+    ],
+    [
+      "BOE-A-2009-12937",
+      "title1",
+      "art-4",
+      "Artículo 4. Condiciones mínimas de las explotaciones po"
     ]
   ],
   "utilizaron": [

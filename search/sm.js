@@ -123,6 +123,12 @@ window.BOE_SEARCH_SHARDS["sm"] = {
       "title3",
       "art-7",
       "Artículo 7. Información de programación y productos no "
+    ],
+    [
+      "BOE-A-2009-9043",
+      "title1",
+      "art-1",
+      "Artículo 1. Normas técnicas de diseño y operación de ae"
     ]
   ],
   "smjera": [

@@ -6557,6 +6557,48 @@ window.BOE_SEARCH_SHARDS["aj"] = {
       "title1",
       "art-4",
       "Artículo 4. Verificación de los datos de emisiones."
+    ],
+    [
+      "BOE-A-2009-17606",
+      "title5",
+      "art-18",
+      "Artículo 18. Organismos notificados."
+    ],
+    [
+      "BOE-A-2009-17607",
+      "title5",
+      "art-16",
+      "Artículo 16. Organismos notificados."
+    ],
+    [
+      "BOE-A-2009-15056",
+      "title1",
+      "art-4",
+      "Artículo 4. Marcado."
+    ],
+    [
+      "BOE-A-2009-14788",
+      "title6",
+      "art-86",
+      "Artículo 86. Mesa de licitación."
+    ],
+    [
+      "BOE-A-2009-14788",
+      "title7",
+      "art-113",
+      "Artículo 113. Mesa de licitación y selección de licitad"
+    ],
+    [
+      "BOE-A-2009-9043",
+      "title2",
+      "art-3-2",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2009-1171",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "ajusta": [
@@ -7375,6 +7417,12 @@ window.BOE_SEARCH_SHARDS["aj"] = {
       "title2",
       "art-10",
       "Artículo 10. Objeto."
+    ],
+    [
+      "BOE-A-2009-12002",
+      "title4",
+      "art-19",
+      "Artículo 19. Procedimiento para el acceso a medicamento"
     ]
   ],
   "ajustes": [
@@ -13859,6 +13907,12 @@ window.BOE_SEARCH_SHARDS["aj"] = {
       "title1",
       "art-3",
       "Artículo 3. Superación de superficies o del número de a"
+    ],
+    [
+      "BOE-A-2009-3673",
+      "title3",
+      "art-16",
+      "Artículo 16. Inscripción en el Registro."
     ]
   ],
   "ajeno": [
@@ -14629,6 +14683,18 @@ window.BOE_SEARCH_SHARDS["aj"] = {
       "title1",
       "articulo-unico-modificacion-del-texto-articulado-de-la-ley-s",
       "Artículo único. Modificación del texto articulado de la"
+    ],
+    [
+      "BOE-A-2009-11932",
+      "title2",
+      "art-19",
+      "Artículo 19. Programa de Protección Radiológica."
+    ],
+    [
+      "BOE-A-2009-4724",
+      "title4",
+      "art-39",
+      "Artículo 39. Procedimiento para el reconocimiento del d"
     ]
   ],
   "ajuar": [

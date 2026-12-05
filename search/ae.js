@@ -2303,6 +2303,12 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title1",
       "art-1",
       "Artículo 1. Designación de proveedores civiles de servi"
+    ],
+    [
+      "BOE-A-2009-9043",
+      "title2",
+      "art-13",
+      "Artículo 13. Estructura y contenido del manual del aero"
     ]
   ],
   "aereas": [
@@ -5515,6 +5521,24 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title2",
       "art-13",
       "Artículo 13. Comités de Coordinación Aeroportuaria"
+    ],
+    [
+      "BOE-A-2009-3145",
+      "title2",
+      "art-4",
+      "Artículo 4. Objeto de la inspección aeronáutica."
+    ],
+    [
+      "BOE-A-2009-3145",
+      "title2",
+      "art-5",
+      "Artículo 5. Alcance de la inspección aeronáutica."
+    ],
+    [
+      "BOE-A-2009-3145",
+      "title4",
+      "art-18",
+      "Artículo 18. De los interesados en las actuaciones de i"
     ]
   ],
   "aeroportuarias": [
@@ -6147,6 +6171,36 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title2",
       "art-13",
       "Artículo 13. Comités de Coordinación Aeroportuaria"
+    ],
+    [
+      "BOE-A-2009-9043",
+      "title2",
+      "art-10",
+      "Artículo 10. Eficacia del certificado."
+    ],
+    [
+      "BOE-A-2009-9043",
+      "title2",
+      "art-26",
+      "Artículo 26. De la inspección aeronáutica en el ámbito "
+    ],
+    [
+      "BOE-A-2009-3145",
+      "title4",
+      "art-14",
+      "Artículo 14. Actuaciones inspectoras de control normati"
+    ],
+    [
+      "BOE-A-2009-3145",
+      "title4",
+      "art-18",
+      "Artículo 18. De los interesados en las actuaciones de i"
+    ],
+    [
+      "BOE-A-2009-3145",
+      "title4",
+      "art-28",
+      "Artículo 28. Valor de la documentación."
     ]
   ],
   "aespj": [
@@ -7743,6 +7797,90 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title2",
       "art-13",
       "Artículo 13. Comités de Coordinación Aeroportuaria"
+    ],
+    [
+      "BOE-A-2009-9043",
+      "title2",
+      "art-2-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2009-9043",
+      "title2",
+      "art-3-2",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2009-9043",
+      "title2",
+      "art-8",
+      "Artículo 8. Exenciones."
+    ],
+    [
+      "BOE-A-2009-9043",
+      "title2",
+      "art-9",
+      "Artículo 9. Certificado de aeropuerto."
+    ],
+    [
+      "BOE-A-2009-9043",
+      "title2",
+      "art-10",
+      "Artículo 10. Eficacia del certificado."
+    ],
+    [
+      "BOE-A-2009-9043",
+      "title2",
+      "art-12",
+      "Artículo 12. Características del manual del aeropuerto."
+    ],
+    [
+      "BOE-A-2009-9043",
+      "title2",
+      "art-13",
+      "Artículo 13. Estructura y contenido del manual del aero"
+    ],
+    [
+      "BOE-A-2009-9043",
+      "title2",
+      "art-15",
+      "Artículo 15. Inicio del procedimiento de certificación."
+    ],
+    [
+      "BOE-A-2009-9043",
+      "title2",
+      "art-16",
+      "Artículo 16. Documentación técnica a aportar por el ges"
+    ],
+    [
+      "BOE-A-2009-9043",
+      "title2",
+      "art-20",
+      "Artículo 20. Modificación del certificado."
+    ],
+    [
+      "BOE-A-2009-9043",
+      "title2",
+      "art-21",
+      "Artículo 21. Resolución favorable de verificación de ae"
+    ],
+    [
+      "BOE-A-2009-9043",
+      "title2",
+      "art-22",
+      "Artículo 22. Requisitos y procedimiento."
+    ],
+    [
+      "BOE-A-2009-9043",
+      "title2",
+      "art-23",
+      "Artículo 23. Verificación por los órganos competentes d"
+    ],
+    [
+      "BOE-A-2009-9043",
+      "title2",
+      "art-24",
+      "Artículo 24. Solicitud."
     ]
   ],
   "aeronave": [
@@ -9529,6 +9667,24 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title3",
       "art-28",
       "Artículo 28. Presentación de la solicitud."
+    ],
+    [
+      "BOE-A-2009-16482",
+      "title2",
+      "art-8",
+      "Artículo 8. Formación de unidad en casos de cambio de p"
+    ],
+    [
+      "BOE-A-2009-3145",
+      "title2",
+      "art-4",
+      "Artículo 4. Objeto de la inspección aeronáutica."
+    ],
+    [
+      "BOE-A-2009-3145",
+      "title4",
+      "art-18",
+      "Artículo 18. De los interesados en las actuaciones de i"
     ]
   ],
   "aeronautica": [
@@ -10419,6 +10575,18 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title4",
       "art-34",
       "Artículo 34. Características del seguro para la demostr"
+    ],
+    [
+      "BOE-A-2009-16482",
+      "title1",
+      "art-3",
+      "Artículo 3. Competencia lingüística en castellano de lo"
+    ],
+    [
+      "BOE-A-2009-9043",
+      "title1",
+      "art-1",
+      "Artículo 1. Normas técnicas de diseño y operación de ae"
     ]
   ],
   "aerodromo": [
@@ -11123,6 +11291,90 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title3",
       "art-30",
       "Artículo 30. Informes preceptivos y verificación."
+    ],
+    [
+      "BOE-A-2009-9043",
+      "title1",
+      "art-1",
+      "Artículo 1. Normas técnicas de diseño y operación de ae"
+    ],
+    [
+      "BOE-A-2009-9043",
+      "title1",
+      "art-3",
+      "Artículo 3. Flexibilidad de uso en los aeródromos de us"
+    ],
+    [
+      "BOE-A-2009-9043",
+      "title2",
+      "art-1-2",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2009-9043",
+      "title2",
+      "art-3-2",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2009-9043",
+      "title2",
+      "art-4",
+      "Artículo 4. Bases aéreas y aeródromos de utilización co"
+    ],
+    [
+      "BOE-A-2009-9043",
+      "title2",
+      "art-6",
+      "Artículo 6. Obligaciones generales del gestor certifica"
+    ],
+    [
+      "BOE-A-2009-9043",
+      "title2",
+      "art-7",
+      "Artículo 7. Requisitos para obtener y mantener en vigor"
+    ],
+    [
+      "BOE-A-2009-9043",
+      "title2",
+      "art-8",
+      "Artículo 8. Exenciones."
+    ],
+    [
+      "BOE-A-2009-9043",
+      "title2",
+      "art-21",
+      "Artículo 21. Resolución favorable de verificación de ae"
+    ],
+    [
+      "BOE-A-2009-9043",
+      "title2",
+      "art-22",
+      "Artículo 22. Requisitos y procedimiento."
+    ],
+    [
+      "BOE-A-2009-9043",
+      "title2",
+      "art-23",
+      "Artículo 23. Verificación por los órganos competentes d"
+    ],
+    [
+      "BOE-A-2009-9043",
+      "title2",
+      "art-27",
+      "Artículo 27. Régimen sancionador."
+    ],
+    [
+      "BOE-A-2009-3145",
+      "title4",
+      "art-18",
+      "Artículo 18. De los interesados en las actuaciones de i"
+    ],
+    [
+      "BOE-A-2009-3145",
+      "title5",
+      "art-31",
+      "Artículo 31. Inicio del procedimiento de inspección de "
     ]
   ],
   "aerodromos": [
@@ -11947,6 +12199,84 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title2",
       "art-21",
       "Artículo 21. Servicios y equipos obligatorios para la c"
+    ],
+    [
+      "BOE-A-2009-16482",
+      "title1",
+      "art-3",
+      "Artículo 3. Competencia lingüística en castellano de lo"
+    ],
+    [
+      "BOE-A-2009-9043",
+      "title1",
+      "art-1",
+      "Artículo 1. Normas técnicas de diseño y operación de ae"
+    ],
+    [
+      "BOE-A-2009-9043",
+      "title1",
+      "art-2",
+      "Artículo 2. Reglamento de certificación y verificación "
+    ],
+    [
+      "BOE-A-2009-9043",
+      "title1",
+      "art-3",
+      "Artículo 3. Flexibilidad de uso en los aeródromos de us"
+    ],
+    [
+      "BOE-A-2009-9043",
+      "title2",
+      "art-1-2",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2009-9043",
+      "title2",
+      "art-2-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2009-9043",
+      "title2",
+      "art-3-2",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2009-9043",
+      "title2",
+      "art-4",
+      "Artículo 4. Bases aéreas y aeródromos de utilización co"
+    ],
+    [
+      "BOE-A-2009-9043",
+      "title2",
+      "art-5",
+      "Artículo 5. Órgano competente."
+    ],
+    [
+      "BOE-A-2009-9043",
+      "title2",
+      "art-6",
+      "Artículo 6. Obligaciones generales del gestor certifica"
+    ],
+    [
+      "BOE-A-2009-9043",
+      "title2",
+      "art-7",
+      "Artículo 7. Requisitos para obtener y mantener en vigor"
+    ],
+    [
+      "BOE-A-2009-9043",
+      "title2",
+      "art-8",
+      "Artículo 8. Exenciones."
+    ],
+    [
+      "BOE-A-2009-9043",
+      "title2",
+      "art-9",
+      "Artículo 9. Certificado de aeropuerto."
     ]
   ],
   "aesa": [
@@ -12701,6 +13031,66 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title4",
       "art-20",
       "Artículo 20. Modificación de la Ley 48/1960, de 21 de j"
+    ],
+    [
+      "BOE-A-2009-9043",
+      "title1",
+      "art-1",
+      "Artículo 1. Normas técnicas de diseño y operación de ae"
+    ],
+    [
+      "BOE-A-2009-9043",
+      "title2",
+      "art-13",
+      "Artículo 13. Estructura y contenido del manual del aero"
+    ],
+    [
+      "BOE-A-2009-3145",
+      "title3",
+      "art-9",
+      "Artículo 9. Facultades del personal actuario."
+    ],
+    [
+      "BOE-A-2009-3145",
+      "title3",
+      "art-13",
+      "Artículo 13. Tratamiento de la información."
+    ],
+    [
+      "BOE-A-2009-3145",
+      "title4",
+      "art-14",
+      "Artículo 14. Actuaciones inspectoras de control normati"
+    ],
+    [
+      "BOE-A-2009-3145",
+      "title4",
+      "art-23",
+      "Artículo 23. Diligencias."
+    ],
+    [
+      "BOE-A-2009-3145",
+      "title4",
+      "art-27",
+      "Artículo 27. Actas de inspección y dictámenes técnicos."
+    ],
+    [
+      "BOE-A-2009-3145",
+      "title4",
+      "art-28",
+      "Artículo 28. Valor de la documentación."
+    ],
+    [
+      "BOE-A-2009-3145",
+      "title5",
+      "art-30",
+      "Artículo 30. Denuncia de infracción aeronáutica."
+    ],
+    [
+      "BOE-A-2009-3145",
+      "title5",
+      "art-37",
+      "Artículo 37. Duración de las actuaciones."
     ]
   ],
   "aeroespaciales": [
@@ -12899,6 +13289,42 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2009-15056",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2009-15056",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2009-15056",
+      "title1",
+      "art-4",
+      "Artículo 4. Marcado."
+    ],
+    [
+      "BOE-A-2009-15056",
+      "title1",
+      "art-5",
+      "Artículo 5. Comercialización."
+    ],
+    [
+      "BOE-A-2009-15056",
+      "title1",
+      "art-6",
+      "Artículo 6. Etiquetado."
+    ],
+    [
+      "BOE-A-2009-15056",
+      "title1",
+      "art-7",
+      "Artículo 7. Otras marcas."
     ]
   ],
   "aeepp": [
@@ -12933,6 +13359,18 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title11",
       "art-48",
       "Artículo 48. Condicionamientos para los usos no profesi"
+    ],
+    [
+      "BOE-A-2009-15056",
+      "title1",
+      "art-2",
+      "Artículo 2. Definición de generador de aerosol."
+    ],
+    [
+      "BOE-A-2009-15056",
+      "title1",
+      "art-6",
+      "Artículo 6. Etiquetado."
     ]
   ],
   "aesf": [
@@ -14547,6 +14985,18 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title5",
       "art-83",
       "Artículo 83. Ayuda estatal directa para el primer acces"
+    ],
+    [
+      "BOE-A-2008-20751",
+      "title1",
+      "art-18",
+      "Artículo 18. Convenios de colaboración con las entidade"
+    ],
+    [
+      "BOE-A-2008-20751",
+      "title2",
+      "art-41",
+      "Artículo 41. Financiación de la adquisición de vivienda"
     ]
   ],
   "aevm": [
@@ -15495,6 +15945,48 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title2",
       "art-21",
       "Artículo 21. Servicios y equipos obligatorios para la c"
+    ],
+    [
+      "BOE-A-2009-9043",
+      "title2",
+      "art-8",
+      "Artículo 8. Exenciones."
+    ],
+    [
+      "BOE-A-2009-9043",
+      "title2",
+      "art-13",
+      "Artículo 13. Estructura y contenido del manual del aero"
+    ],
+    [
+      "BOE-A-2009-9043",
+      "title2",
+      "art-16",
+      "Artículo 16. Documentación técnica a aportar por el ges"
+    ],
+    [
+      "BOE-A-2009-9043",
+      "title2",
+      "art-23",
+      "Artículo 23. Verificación por los órganos competentes d"
+    ],
+    [
+      "BOE-A-2009-3145",
+      "title2",
+      "art-4",
+      "Artículo 4. Objeto de la inspección aeronáutica."
+    ],
+    [
+      "BOE-A-2009-3145",
+      "title2",
+      "art-5",
+      "Artículo 5. Alcance de la inspección aeronáutica."
+    ],
+    [
+      "BOE-A-2009-3145",
+      "title4",
+      "art-18",
+      "Artículo 18. De los interesados en las actuaciones de i"
     ]
   ],
   "aeronautico": [
@@ -16139,6 +16631,30 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title4",
       "art-32",
       "Artículo 32. Disposiciones generales."
+    ],
+    [
+      "BOE-A-2009-9043",
+      "title1",
+      "art-1",
+      "Artículo 1. Normas técnicas de diseño y operación de ae"
+    ],
+    [
+      "BOE-A-2009-3145",
+      "title2",
+      "art-4",
+      "Artículo 4. Objeto de la inspección aeronáutica."
+    ],
+    [
+      "BOE-A-2009-3145",
+      "title2",
+      "art-5",
+      "Artículo 5. Alcance de la inspección aeronáutica."
+    ],
+    [
+      "BOE-A-2009-3145",
+      "title4",
+      "art-18",
+      "Artículo 18. De los interesados en las actuaciones de i"
     ]
   ],
   "aeronavegabilidad": [
@@ -16747,6 +17263,12 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title3",
       "art-29",
       "Artículo 29. Contenido de la solicitud."
+    ],
+    [
+      "BOE-A-2009-3145",
+      "title2",
+      "art-4",
+      "Artículo 4. Objeto de la inspección aeronáutica."
     ]
   ],
   "aeroclubes": [
@@ -16767,6 +17289,12 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title2",
       "art-53",
       "Artículo 53. Modificación de la Ley 21/2003, de 7 de ju"
+    ],
+    [
+      "BOE-A-2009-3145",
+      "title4",
+      "art-18",
+      "Artículo 18. De los interesados en las actuaciones de i"
     ]
   ],
   "aeromodelismo": [
@@ -18013,6 +18541,12 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title1",
       "art-16",
       "Artículo 16. Cumplimiento de las obligaciones de las en"
+    ],
+    [
+      "BOE-A-2009-15439",
+      "title2",
+      "art-6",
+      "Artículo 6. El Comité Ejecutivo del Fondo de Cooperació"
     ]
   ],
   "aerodeslizadores": [
@@ -18889,6 +19423,12 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title2",
       "art-9",
       "Artículo 9. Estudios aeronáuticos de seguridad."
+    ],
+    [
+      "BOE-A-2009-9043",
+      "title1",
+      "art-1",
+      "Artículo 1. Normas técnicas de diseño y operación de ae"
     ]
   ],
   "aegh": [

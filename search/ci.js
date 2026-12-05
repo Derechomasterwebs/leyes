@@ -18013,6 +18013,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title2",
       "art-13",
       "Artículo 13. Participación ciudadana."
+    ],
+    [
+      "BOE-A-2009-2073",
+      "title5",
+      "art-17",
+      "Artículo 17. Certificación a petición del titular inter"
     ]
   ],
   "ciclo": [
@@ -22301,6 +22307,24 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title4",
       "art-27",
       "Artículo 27. Patrullas."
+    ],
+    [
+      "BOE-A-2009-18733",
+      "title1",
+      "articulo-segundo-modificacion-de-la-ley-1-2000-de-7-de-enero",
+      "Artículo segundo. Modificación de la Ley 1/2000, de 7 d"
+    ],
+    [
+      "BOE-A-2009-14788",
+      "title4",
+      "art-54",
+      "Artículo 54. Objeto y competencia."
+    ],
+    [
+      "BOE-A-2009-2552",
+      "title3",
+      "art-10",
+      "Artículo 10. Obligaciones de los Académicos de Número."
     ]
   ],
   "citara": [
@@ -23011,6 +23035,18 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-60-2003-de-23-de-dicie",
       "Artículo único. Modificación de la Ley 60/2003, de 23 d"
+    ],
+    [
+      "BOE-A-2009-18733",
+      "title1",
+      "articulo-segundo-modificacion-de-la-ley-1-2000-de-7-de-enero",
+      "Artículo segundo. Modificación de la Ley 1/2000, de 7 d"
+    ],
+    [
+      "BOE-A-2009-14788",
+      "title4",
+      "art-65",
+      "Artículo 65. Instrucción del procedimiento."
     ]
   ],
   "ciertas": [
@@ -27233,6 +27269,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title5",
       "art-28",
       "Artículo 28. Registro de lugares de almacenamiento."
+    ],
+    [
+      "BOE-A-2009-2029",
+      "title3",
+      "art-5",
+      "Artículo 5. Fases preliminares de actuación al tratamie"
     ]
   ],
   "cine": [
@@ -27691,6 +27733,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title2",
       "art-2",
       "Artículo 2. Identificación."
+    ],
+    [
+      "BOE-A-2009-18476",
+      "title2",
+      "art-2",
+      "Artículo 2. Identificación."
     ]
   ],
   "cigarritos": [
@@ -28085,6 +28133,18 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title4",
       "art-19",
       "Artículo 19. Modificación de la Ley 38/1992, de 28 de d"
+    ],
+    [
+      "BOE-A-2008-20802",
+      "title1",
+      "articulo-quinto-modificacion-de-la-ley-37-1992-de-28-de-dici",
+      "Artículo quinto. Modificación de la Ley 37/1992, de 28 "
+    ],
+    [
+      "BOE-A-2008-20802",
+      "title1",
+      "articulo-sexto-modificacion-de-la-ley-20-1991-de-7-de-junio-",
+      "Artículo sexto. Modificación de la Ley 20/1991, de 7 de"
     ]
   ],
   "circunscripciones": [
@@ -29775,6 +29835,18 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title2",
       "art-8",
       "Artículo 8. Prospectiva del título en el sector o secto"
+    ],
+    [
+      "BOE-A-2009-12206",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2009-12206",
+      "title1",
+      "art-5",
+      "Artículo 5. Movimiento."
     ]
   ],
   "cinematografica": [
@@ -32569,6 +32641,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "art-3",
       "Artículo 3. Ampliación del concepto de rehabilitación e"
+    ],
+    [
+      "BOE-A-2008-20751",
+      "title2",
+      "art-58",
+      "Artículo 58. Actuaciones protegidas."
     ]
   ],
   "citacion": [
@@ -33545,6 +33623,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title2",
       "art-6",
       "Artículo 6. Fecha y frecuencia de las inspecciones técn"
+    ],
+    [
+      "BOE-A-2009-9481",
+      "title2",
+      "art-4",
+      "Artículo 4. Clases de permiso de conducción y edad requ"
     ]
   ],
   "citan": [
@@ -34779,6 +34863,18 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title3",
       "art-10-bis",
       "Artículo 10 bis. Filmoteca Española."
+    ],
+    [
+      "BOE-A-2009-13988",
+      "title2",
+      "art-6",
+      "Artículo 6. Aportación a realizar por los prestadores d"
+    ],
+    [
+      "BOE-A-2009-13988",
+      "title5",
+      "art-9",
+      "Artículo 9. Obligaciones adicionales de servicio públic"
     ]
   ],
   "ciegos": [
@@ -35751,6 +35847,18 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title4",
       "art-19",
       "Artículo 19. Modificación de la Ley 38/1992, de 28 de d"
+    ],
+    [
+      "BOE-A-2008-20802",
+      "title1",
+      "articulo-quinto-modificacion-de-la-ley-37-1992-de-28-de-dici",
+      "Artículo quinto. Modificación de la Ley 37/1992, de 28 "
+    ],
+    [
+      "BOE-A-2008-20802",
+      "title1",
+      "articulo-sexto-modificacion-de-la-ley-20-1991-de-7-de-junio-",
+      "Artículo sexto. Modificación de la Ley 20/1991, de 7 de"
     ]
   ],
   "cientificos": [
@@ -38183,6 +38291,42 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title2",
       "art-2",
       "Artículo 2. Actividad comercial en régimen de franquici"
+    ],
+    [
+      "BOE-A-2009-17606",
+      "title1",
+      "art-4",
+      "Artículo 4. Garantías sanitarias de los productos."
+    ],
+    [
+      "BOE-A-2009-17607",
+      "title1",
+      "art-4",
+      "Artículo 4. Garantías sanitarias de los productos sanit"
+    ],
+    [
+      "BOE-A-2009-14788",
+      "title7",
+      "art-127",
+      "Artículo 127. Procedimiento."
+    ],
+    [
+      "BOE-A-2009-9043",
+      "title2",
+      "art-19",
+      "Artículo 19. Suspensión, limitación y revocación del ce"
+    ],
+    [
+      "BOE-A-2009-3145",
+      "title5",
+      "art-33",
+      "Artículo 33. Medidas provisionales."
+    ],
+    [
+      "BOE-A-2009-3145",
+      "title5",
+      "art-43",
+      "Artículo 43. Medidas extraordinarias."
     ]
   ],
   "circos": [
@@ -38709,6 +38853,102 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "articulo-unico-modificacion-del-texto-articulado-de-la-ley-s",
       "Artículo único. Modificación del texto articulado de la"
+    ],
+    [
+      "BOE-A-2009-9481",
+      "title2",
+      "art-1",
+      "Artículo 1. El permiso y la licencia de conducción."
+    ],
+    [
+      "BOE-A-2009-9481",
+      "title2",
+      "art-4",
+      "Artículo 4. Clases de permiso de conducción y edad requ"
+    ],
+    [
+      "BOE-A-2009-9481",
+      "title2",
+      "art-7",
+      "Artículo 7. Requisitos para obtener un permiso o una li"
+    ],
+    [
+      "BOE-A-2009-9481",
+      "title2",
+      "art-14",
+      "Artículo 14. Actuación de la Jefatura Provincial de Trá"
+    ],
+    [
+      "BOE-A-2009-9481",
+      "title2",
+      "art-22",
+      "Artículo 22. Canje de los permisos de conducción por su"
+    ],
+    [
+      "BOE-A-2009-9481",
+      "title2",
+      "art-26",
+      "Artículo 26. Requisitos para su obtención."
+    ],
+    [
+      "BOE-A-2009-9481",
+      "title2",
+      "art-28",
+      "Artículo 28. Vigencia de la autorización especial y pró"
+    ],
+    [
+      "BOE-A-2009-9481",
+      "title2",
+      "art-29",
+      "Artículo 29. Ampliación de la autorización especial."
+    ],
+    [
+      "BOE-A-2009-9481",
+      "title2",
+      "art-32",
+      "Artículo 32. Requisitos para obtener el permiso interna"
+    ],
+    [
+      "BOE-A-2009-9481",
+      "title2",
+      "art-38",
+      "Artículo 38. Requisitos para recuperar el permiso o la "
+    ],
+    [
+      "BOE-A-2009-9481",
+      "title2",
+      "art-40",
+      "Artículo 40. Efectos de la declaración de nulidad, lesi"
+    ],
+    [
+      "BOE-A-2009-9481",
+      "title3",
+      "art-42",
+      "Artículo 42. Objeto de las pruebas de aptitud."
+    ],
+    [
+      "BOE-A-2009-9481",
+      "title3",
+      "art-61",
+      "Artículo 61. Vehículos adaptados."
+    ],
+    [
+      "BOE-A-2009-2073",
+      "title2",
+      "art-6",
+      "Artículo 6. Acceso a la información contenida en el Reg"
+    ],
+    [
+      "BOE-A-2009-2073",
+      "title2",
+      "art-7",
+      "Artículo 7. Acceso a la información contenida en el Reg"
+    ],
+    [
+      "BOE-A-2008-20802",
+      "title1",
+      "articulo-octavo-modificacion-de-la-ley-38-1992-de-28-de-dici",
+      "Artículo octavo. Modificación de la Ley 38/1992, de 28 "
     ]
   ],
   "cinegeticas": [
@@ -39035,6 +39275,24 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title2",
       "art-7",
       "Artículo 7. Entorno profesional."
+    ],
+    [
+      "BOE-A-2009-12206",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2009-12206",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2009-12206",
+      "title1",
+      "art-6",
+      "Artículo 6. Libro de Registro."
     ]
   ],
   "cines": [
@@ -40029,6 +40287,42 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title2",
       "art-4",
       "Artículo 4. Obligaciones de los explotadores de la empr"
+    ],
+    [
+      "BOE-A-2009-9481",
+      "title3",
+      "art-43",
+      "Artículo 43. Pruebas a realizar."
+    ],
+    [
+      "BOE-A-2009-9481",
+      "title3",
+      "art-48",
+      "Artículo 48. Prueba de control de aptitudes y comportam"
+    ],
+    [
+      "BOE-A-2009-9481",
+      "title3",
+      "art-51",
+      "Artículo 51. Organización y regulación de las pruebas d"
+    ],
+    [
+      "BOE-A-2009-9481",
+      "title3",
+      "art-53",
+      "Artículo 53. Calificación de las pruebas."
+    ],
+    [
+      "BOE-A-2009-9481",
+      "title3",
+      "art-55",
+      "Artículo 55. Otros requisitos para la realización de la"
+    ],
+    [
+      "BOE-A-2009-9481",
+      "title3",
+      "art-58",
+      "Artículo 58. Lugar de realización de las pruebas de con"
     ]
   ],
   "circunstanciada": [
@@ -40725,6 +41019,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title4",
       "art-17",
       "Artículo 17. Empresas de trabajo temporal."
+    ],
+    [
+      "BOE-A-2009-9043",
+      "title2",
+      "art-13",
+      "Artículo 13. Estructura y contenido del manual del aero"
     ]
   ],
   "cifrada": [
@@ -43361,6 +43661,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "art-2",
       "Artículo 2. Modificación de la Ley 34/1998, de 7 de oct"
+    ],
+    [
+      "BOE-A-2009-9481",
+      "title3",
+      "art-70",
+      "Artículo 70. Exenciones."
     ]
   ],
   "cisterna": [
@@ -43795,6 +44101,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-16-1987-de-30-de-jul",
       "Artículo primero. Modificación de la Ley 16/1987, de 30"
+    ],
+    [
+      "BOE-A-2009-9481",
+      "title3",
+      "art-70",
+      "Artículo 70. Exenciones."
     ]
   ],
   "circularan": [
@@ -45435,6 +45747,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title4",
       "art-11",
       "Artículo 11. Requisitos de medida de las instalaciones "
+    ],
+    [
+      "BOE-A-2009-10220",
+      "title1",
+      "art-2",
+      "Artículo 2. Composición."
     ]
   ],
   "cigarrito": [
@@ -46209,6 +46527,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title3",
       "art-34",
       "Artículo 34. Cesión de muestras biológicas de origen hu"
+    ],
+    [
+      "BOE-A-2009-10221",
+      "title1",
+      "art-2",
+      "Artículo 2. Funciones."
     ]
   ],
   "cin": [
@@ -46381,6 +46705,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "art-1",
       "Artículo 1. Modificación de la Ley 54/1997, de 27 de no"
+    ],
+    [
+      "BOE-A-2009-7581",
+      "title1",
+      "art-2",
+      "Artículo 2. Bonificación en las facturas domésticas."
     ]
   ],
   "cic": [
@@ -48011,6 +48341,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title2",
       "art-7",
       "Artículo 7. Entorno profesional."
+    ],
+    [
+      "BOE-A-2009-12206",
+      "title1",
+      "art-4",
+      "Artículo 4. Controles y toma de muestras previos al mov"
     ]
   ],
   "citandoles": [
@@ -48221,6 +48557,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title3",
       "art-10-bis",
       "Artículo 10 bis. Filmoteca Española."
+    ],
+    [
+      "BOE-A-2009-13988",
+      "title5",
+      "art-9",
+      "Artículo 9. Obligaciones adicionales de servicio públic"
     ]
   ],
   "circunscritos": [
@@ -50549,6 +50891,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "art-11",
       "Artículo 11. Requisitos sanitarios para el traslado de "
+    ],
+    [
+      "BOE-A-2009-17606",
+      "title1",
+      "art-5",
+      "Artículo 5. Requisitos esenciales."
     ]
   ],
   "cinca": [
@@ -51041,6 +51389,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title4",
       "art-8",
       "Artículo 8. De la prescripción en la receta médica elec"
+    ],
+    [
+      "BOE-A-2009-15056",
+      "title1",
+      "art-6",
+      "Artículo 6. Etiquetado."
     ]
   ],
   "citas": [
@@ -51983,6 +52337,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title7",
       "art-91",
       "Artículo 91. Participación de las Provincias, Comunidad"
+    ],
+    [
+      "BOE-A-2008-20751",
+      "title1",
+      "art-14",
+      "Artículo 14. Subsidiación de préstamos convenidos."
     ]
   ],
   "civismo": [
@@ -52147,6 +52507,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "art-4",
       "Artículo 4. Operación de auxilio."
+    ],
+    [
+      "BOE-A-2009-17606",
+      "title9",
+      "art-33",
+      "Artículo 33. Tarjeta de implantación."
     ]
   ],
   "ciberamenazas": [
@@ -52447,6 +52813,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-16-2002-de-1-de-juli",
       "Artículo primero. Modificación de la Ley 16/2002, de 1 "
+    ],
+    [
+      "BOE-A-2009-16772",
+      "title1",
+      "art-6",
+      "Artículo 6. Medidas para prevenir o limitar las entrada"
     ]
   ],
   "cianatos": [

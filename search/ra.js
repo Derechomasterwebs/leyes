@@ -337,6 +337,42 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "articulo-cuarto-informacion-y-documentacion",
       "Artículo cuarto. Información y documentación."
+    ],
+    [
+      "BOE-A-2009-17606",
+      "title10",
+      "art-35",
+      "Artículo 35. Medidas de protección de la salud."
+    ],
+    [
+      "BOE-A-2009-17607",
+      "title10",
+      "art-31",
+      "Artículo 31. Medidas de protección de la salud."
+    ],
+    [
+      "BOE-A-2009-15442",
+      "title1",
+      "art-4",
+      "Artículo 4. Procedimiento administrativo de revisión de"
+    ],
+    [
+      "BOE-A-2009-15442",
+      "title1",
+      "art-6",
+      "Artículo 6. Procedimiento administrativo de determinaci"
+    ],
+    [
+      "BOE-A-2009-5311",
+      "title2",
+      "art-4",
+      "Artículo 4. Condiciones básicas de la aceptación en rea"
+    ],
+    [
+      "BOE-A-2009-2029",
+      "title4",
+      "art-35",
+      "Artículo 35. Reparto de muestras."
     ]
   ],
   "razon": [
@@ -6101,6 +6137,24 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title6",
       "art-92",
       "Artículo 92. Condiciones de concesión."
+    ],
+    [
+      "BOE-A-2009-12937",
+      "title1",
+      "art-3",
+      "Artículo 3. Clasificación de las explotaciones porcinas"
+    ],
+    [
+      "BOE-A-2009-12937",
+      "title1",
+      "art-4",
+      "Artículo 4. Condiciones mínimas de las explotaciones po"
+    ],
+    [
+      "BOE-A-2009-12937",
+      "title1",
+      "art-8",
+      "Artículo 8. Obligaciones de los titulares."
     ]
   ],
   "raza": [
@@ -12047,6 +12101,30 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "art-10",
       "Artículo 10. Características y organización de los peri"
+    ],
+    [
+      "BOE-A-2009-14788",
+      "title4",
+      "art-58",
+      "Artículo 58. Resolución y actuaciones posteriores."
+    ],
+    [
+      "BOE-A-2009-14788",
+      "title4",
+      "art-66",
+      "Artículo 66. Propuesta de resolución."
+    ],
+    [
+      "BOE-A-2009-9481",
+      "title3",
+      "art-42",
+      "Artículo 42. Objeto de las pruebas de aptitud."
+    ],
+    [
+      "BOE-A-2009-9481",
+      "title3",
+      "art-47",
+      "Artículo 47. Pruebas de control de conocimientos."
     ]
   ],
   "racionalizacion": [
@@ -22113,6 +22191,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title4",
       "art-10",
       "Artículo 10. Tramitación de las quejas."
+    ],
+    [
+      "BOE-A-2009-12206",
+      "title1",
+      "art-5",
+      "Artículo 5. Movimiento."
     ]
   ],
   "ratificadas": [
@@ -23053,6 +23137,18 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-37-1992-de-28-de-dic",
       "Artículo primero. Modificación de la Ley 37/1992, de 28"
+    ],
+    [
+      "BOE-A-2008-20802",
+      "title1",
+      "articulo-quinto-modificacion-de-la-ley-37-1992-de-28-de-dici",
+      "Artículo quinto. Modificación de la Ley 37/1992, de 28 "
+    ],
+    [
+      "BOE-A-2008-20802",
+      "title1",
+      "articulo-sexto-modificacion-de-la-ley-20-1991-de-7-de-junio-",
+      "Artículo sexto. Modificación de la Ley 20/1991, de 7 de"
     ]
   ],
   "razonadamente": [
@@ -25599,6 +25695,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title2",
       "art-9",
       "Artículo 9. Habilitación a CESCE para que pueda instrum"
+    ],
+    [
+      "BOE-A-2009-5311",
+      "title2",
+      "art-4",
+      "Artículo 4. Condiciones básicas de la aceptación en rea"
     ]
   ],
   "radiologicas": [
@@ -28639,6 +28741,42 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "articulo-unico-modificacion-del-texto-articulado-de-la-ley-s",
       "Artículo único. Modificación del texto articulado de la"
+    ],
+    [
+      "BOE-A-2009-10751",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-24-1988-de-28-de-jul",
+      "Artículo primero. Modificación de la Ley 24/1988, de 28"
+    ],
+    [
+      "BOE-A-2009-10751",
+      "title1",
+      "articulo-segundo-modificacion-de-la-ley-26-1988-de-29-de-jul",
+      "Artículo segundo. Modificación de la Ley 26/1988, de 29"
+    ],
+    [
+      "BOE-A-2009-10751",
+      "title1",
+      "articulo-tercero-modificacion-del-texto-refundido-de-la-ley-",
+      "Artículo tercero. Modificación del Texto Refundido de l"
+    ],
+    [
+      "BOE-A-2009-9481",
+      "title3",
+      "art-44",
+      "Artículo 44. Personas obligadas a someterse a las prueb"
+    ],
+    [
+      "BOE-A-2009-9481",
+      "title3",
+      "art-57",
+      "Artículo 57. Interrupción de las pruebas."
+    ],
+    [
+      "BOE-A-2009-2073",
+      "title6",
+      "art-23",
+      "Artículo 23. Cancelación de las inscripciones de rebeld"
     ]
   ],
   "razonar": [
@@ -28733,6 +28871,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title4",
       "art-27",
       "Artículo 27. Secciones: composición y funciones."
+    ],
+    [
+      "BOE-A-2009-9481",
+      "title3",
+      "art-63",
+      "Artículo 63. Pruebas de control de conocimientos sobre "
     ]
   ],
   "racionalidad": [
@@ -28987,6 +29131,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-7-2010-de-31-de-marzo-",
       "Artículo único. Modificación de la Ley 7/2010, de 31 de"
+    ],
+    [
+      "BOE-A-2009-14788",
+      "title4",
+      "art-45",
+      "Artículo 45. Acceso al Inventario General de Bienes y D"
     ]
   ],
   "radica": [
@@ -29865,6 +30015,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title2",
       "art-2",
       "Artículo 2. Ámbito. Domicilio."
+    ],
+    [
+      "BOE-A-2009-3673",
+      "title3",
+      "art-13",
+      "Artículo 13. Organización administrativa."
     ]
   ],
   "radioelectrico": [
@@ -32375,6 +32531,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title4",
       "art-28",
       "Artículo 28. Vigilantes."
+    ],
+    [
+      "BOE-A-2009-9973",
+      "title2",
+      "art-10",
+      "Artículo 10. Prescripción de infracciones."
     ]
   ],
   "ratificando": [
@@ -35339,6 +35501,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "art-10",
       "Artículo 10. Vigilancia de la salud."
+    ],
+    [
+      "BOE-A-2009-17606",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito de aplicación y exclusiones."
     ]
   ],
   "radiacion": [
@@ -35887,6 +36055,18 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "art-6",
       "Artículo 6. Evaluación de los riesgos."
+    ],
+    [
+      "BOE-A-2009-11932",
+      "title2",
+      "art-18",
+      "Artículo 18. Obligaciones del titular de la instalación"
+    ],
+    [
+      "BOE-A-2009-11932",
+      "title2",
+      "art-19",
+      "Artículo 19. Programa de Protección Radiológica."
     ]
   ],
   "rastreo": [
@@ -36141,6 +36321,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "art-15",
       "Artículo 15. Regulación de usos que puedan dar lugar a "
+    ],
+    [
+      "BOE-A-2009-12937",
+      "title1",
+      "art-4",
+      "Artículo 4. Condiciones mínimas de las explotaciones po"
     ]
   ],
   "rampas": [
@@ -36257,6 +36443,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title2",
       "art-5",
       "Artículo 5. Modificación del Reglamento del Dominio Púb"
+    ],
+    [
+      "BOE-A-2008-20751",
+      "title2",
+      "art-58",
+      "Artículo 58. Actuaciones protegidas."
     ]
   ],
   "radios": [
@@ -36621,6 +36813,18 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title11",
       "art-239",
       "Artículo 239."
+    ],
+    [
+      "BOE-A-2009-14788",
+      "title3",
+      "art-10",
+      "Artículo 10. Administración de los bienes y derechos."
+    ],
+    [
+      "BOE-A-2009-14788",
+      "title3",
+      "art-19",
+      "Artículo 19. Actuaciones posteriores a la adjudicación."
     ]
   ],
   "rafagas": [
@@ -38125,6 +38329,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title6",
       "art-93",
       "Artículo 93. Tasas en materia de Telecomunicaciones."
+    ],
+    [
+      "BOE-A-2009-9043",
+      "title2",
+      "art-13",
+      "Artículo 13. Estructura y contenido del manual del aero"
     ]
   ],
   "rasantes": [
@@ -38511,6 +38721,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title4",
       "art-26",
       "Artículo 26. Asambleas Autonómicas o Territoriales."
+    ],
+    [
+      "BOE-A-2009-14788",
+      "title3",
+      "art-33",
+      "Artículo 33. Procedimiento."
     ]
   ],
   "raspadura": [
@@ -39513,6 +39729,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title5",
       "art-62",
       "Artículo 62. Títulos habilitantes para el uso del domin"
+    ],
+    [
+      "BOE-A-2009-6646",
+      "title1",
+      "art-2",
+      "Artículo 2. Condecoraciones."
     ]
   ],
   "radiofrecuencias": [
@@ -41081,6 +41303,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2009-11932",
+      "title2",
+      "art-8",
+      "Artículo 8. Actividades reguladas."
     ]
   ],
   "radiofaros": [
@@ -41229,6 +41457,138 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title2",
       "art-6",
       "Artículo 6. Manipulaciones permitidas."
+    ],
+    [
+      "BOE-A-2009-17606",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito de aplicación y exclusiones."
+    ],
+    [
+      "BOE-A-2009-11932",
+      "title1",
+      "articulo-unico-aprobacion-del-reglamento-sobre-instalacion-y",
+      "Artículo único. Aprobación del Reglamento sobre instala"
+    ],
+    [
+      "BOE-A-2009-11932",
+      "title2",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2009-11932",
+      "title2",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2009-11932",
+      "title2",
+      "art-3",
+      "Artículo 3. Autoridades y competencias."
+    ],
+    [
+      "BOE-A-2009-11932",
+      "title2",
+      "art-4",
+      "Artículo 4. Coordinación de registros."
+    ],
+    [
+      "BOE-A-2009-11932",
+      "title2",
+      "art-6",
+      "Artículo 6. Responsabilidad del titular de la instalaci"
+    ],
+    [
+      "BOE-A-2009-11932",
+      "title2",
+      "art-7",
+      "Artículo 7. Requisitos de los equipos."
+    ],
+    [
+      "BOE-A-2009-11932",
+      "title2",
+      "art-8",
+      "Artículo 8. Actividades reguladas."
+    ],
+    [
+      "BOE-A-2009-11932",
+      "title2",
+      "art-10",
+      "Artículo 10. Inscripción en el registro."
+    ],
+    [
+      "BOE-A-2009-11932",
+      "title2",
+      "art-11",
+      "Artículo 11. Obligaciones que entraña la autorización."
+    ],
+    [
+      "BOE-A-2009-11932",
+      "title2",
+      "art-12",
+      "Artículo 12. Declaración de instalaciones."
+    ],
+    [
+      "BOE-A-2009-11932",
+      "title2",
+      "art-15",
+      "Artículo 15. Registro e inscripción."
+    ],
+    [
+      "BOE-A-2009-11932",
+      "title2",
+      "art-16",
+      "Artículo 16. Especificación de diseño de las instalacio"
+    ],
+    [
+      "BOE-A-2009-11932",
+      "title2",
+      "art-17",
+      "Artículo 17. Clasificación de las instalaciones de rayo"
+    ],
+    [
+      "BOE-A-2009-11932",
+      "title2",
+      "art-18",
+      "Artículo 18. Obligaciones del titular de la instalación"
+    ],
+    [
+      "BOE-A-2009-11932",
+      "title2",
+      "art-19",
+      "Artículo 19. Programa de Protección Radiológica."
+    ],
+    [
+      "BOE-A-2009-11932",
+      "title2",
+      "art-21",
+      "Artículo 21. Retirada de equipos."
+    ],
+    [
+      "BOE-A-2009-11932",
+      "title2",
+      "art-22",
+      "Artículo 22. Capacitación del personal que opera las in"
+    ],
+    [
+      "BOE-A-2009-11932",
+      "title2",
+      "art-23",
+      "Artículo 23. Acreditación de la capacitación."
+    ],
+    [
+      "BOE-A-2009-11932",
+      "title2",
+      "art-24",
+      "Artículo 24. Actividades reguladas."
+    ],
+    [
+      "BOE-A-2009-11932",
+      "title2",
+      "art-27",
+      "Artículo 27. Obligaciones del Jefe de Servicio."
     ]
   ],
   "rastreos": [
@@ -41251,6 +41611,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title4",
       "art-49",
       "Artículo 49. Adopción de medidas cautelares."
+    ],
+    [
+      "BOE-A-2009-9973",
+      "title3",
+      "art-18",
+      "Artículo 18. Adopción de medidas provisionales."
     ]
   ],
   "rac": [
@@ -41735,6 +42101,30 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title3",
       "art-8-3",
       "Artículo 8. Reparaciones."
+    ],
+    [
+      "BOE-A-2009-2029",
+      "title3",
+      "art-17",
+      "Artículo 17. La autopsia judicial."
+    ],
+    [
+      "BOE-A-2009-2029",
+      "title3",
+      "art-29",
+      "Artículo 29. Las funciones generales del equipo «ante m"
+    ],
+    [
+      "BOE-A-2009-2029",
+      "title3",
+      "art-30",
+      "Artículo 30. Actuación específica del médico-forense."
+    ],
+    [
+      "BOE-A-2009-2029",
+      "title3",
+      "art-31",
+      "Artículo 31. Actuación específica de los miembros de la"
     ]
   ],
   "raros": [
@@ -42837,6 +43227,30 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "art-6",
       "Artículo 6. Planificación y dirección de emergencias."
+    ],
+    [
+      "BOE-A-2009-11932",
+      "title2",
+      "art-19",
+      "Artículo 19. Programa de Protección Radiológica."
+    ],
+    [
+      "BOE-A-2009-11932",
+      "title2",
+      "art-22",
+      "Artículo 22. Capacitación del personal que opera las in"
+    ],
+    [
+      "BOE-A-2009-2029",
+      "title3",
+      "art-15",
+      "Artículo 15. Tratamiento de los cadáveres identificados"
+    ],
+    [
+      "BOE-A-2009-2029",
+      "title3",
+      "art-17",
+      "Artículo 17. La autopsia judicial."
     ]
   ],
   "radionucleido": [
@@ -43103,6 +43517,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "art-4",
       "Artículo 4. Criterios y recomendaciones aplicables a em"
+    ],
+    [
+      "BOE-A-2009-11932",
+      "title2",
+      "art-19",
+      "Artículo 19. Programa de Protección Radiológica."
     ]
   ],
   "radiofisica": [
@@ -44817,6 +45237,30 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "art-17",
       "Artículo 17. Estimación de las dosis a la población."
+    ],
+    [
+      "BOE-A-2009-11932",
+      "title2",
+      "art-11",
+      "Artículo 11. Obligaciones que entraña la autorización."
+    ],
+    [
+      "BOE-A-2009-11932",
+      "title2",
+      "art-18",
+      "Artículo 18. Obligaciones del titular de la instalación"
+    ],
+    [
+      "BOE-A-2009-11932",
+      "title2",
+      "art-19",
+      "Artículo 19. Programa de Protección Radiológica."
+    ],
+    [
+      "BOE-A-2009-11932",
+      "title2",
+      "art-20",
+      "Artículo 20. Encomienda de funciones en materia de prot"
     ]
   ],
   "razonaran": [
@@ -45743,6 +46187,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title8",
       "art-8-8",
       "Artículo 8. Reparaciones."
+    ],
+    [
+      "BOE-A-2009-11932",
+      "title2",
+      "art-19",
+      "Artículo 19. Programa de Protección Radiológica."
     ]
   ],
   "rabiza": [
@@ -45849,6 +46299,18 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "art-17",
       "Artículo 17. Estimación de las dosis a la población."
+    ],
+    [
+      "BOE-A-2009-11932",
+      "title2",
+      "art-17",
+      "Artículo 17. Clasificación de las instalaciones de rayo"
+    ],
+    [
+      "BOE-A-2009-11932",
+      "title2",
+      "art-19",
+      "Artículo 19. Programa de Protección Radiológica."
     ]
   ],
   "radioterapeuticas": [
@@ -46107,6 +46569,62 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ]
+  ],
+  "radiografia": [
+    [
+      "BOE-A-2009-11932",
+      "title2",
+      "art-19",
+      "Artículo 19. Programa de Protección Radiológica."
+    ]
+  ],
+  "radiotecnia": [
+    [
+      "BOE-A-2009-6646",
+      "title1",
+      "art-2",
+      "Artículo 2. Condecoraciones."
+    ],
+    [
+      "BOE-A-2009-6646",
+      "title1",
+      "art-8",
+      "Artículo 8. Criterios de valoración."
+    ]
+  ],
+  "radioaficion": [
+    [
+      "BOE-A-2009-6646",
+      "title1",
+      "art-2",
+      "Artículo 2. Condecoraciones."
+    ],
+    [
+      "BOE-A-2009-6646",
+      "title1",
+      "art-3",
+      "Artículo 3. Categorías."
+    ],
+    [
+      "BOE-A-2009-6646",
+      "title1",
+      "art-6",
+      "Artículo 6. Consejo de la Orden Civil del Mérito de tel"
+    ],
+    [
+      "BOE-A-2009-6646",
+      "title1",
+      "art-8",
+      "Artículo 8. Criterios de valoración."
+    ]
+  ],
+  "radiografica": [
+    [
+      "BOE-A-2009-2029",
+      "title3",
+      "art-17",
+      "Artículo 17. La autopsia judicial."
     ]
   ]
 };

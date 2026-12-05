@@ -20579,6 +20579,18 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title1",
       "art-14",
       "Artículo 14. Pago de las ayudas al desmantelamiento."
+    ],
+    [
+      "BOE-A-2009-11932",
+      "title2",
+      "art-19",
+      "Artículo 19. Programa de Protección Radiológica."
+    ],
+    [
+      "BOE-A-2009-2508",
+      "title4",
+      "art-26",
+      "Artículo 26. Evaluaciones y proceso selectivo para el a"
     ]
   ],
   "cuadro": [
@@ -27937,6 +27949,24 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title4",
       "art-17",
       "Artículo 17. Factor de corrección por localización."
+    ],
+    [
+      "BOE-A-2009-2508",
+      "title2",
+      "art-1",
+      "Artículo 1. Definiciones."
+    ],
+    [
+      "BOE-A-2009-2508",
+      "title3",
+      "art-12",
+      "Artículo 12. Evaluaciones extraordinarias para determin"
+    ],
+    [
+      "BOE-A-2009-2508",
+      "title4",
+      "art-27",
+      "Artículo 27. Declaración de no aptitud para el ascenso."
     ]
   ],
   "cubierto": [
@@ -43627,6 +43657,24 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title2",
       "art-11",
       "Artículo 11. Tramitación de concesiones de almacenamien"
+    ],
+    [
+      "BOE-A-2009-14788",
+      "title3",
+      "art-8",
+      "Artículo 8. Tramitación."
+    ],
+    [
+      "BOE-A-2009-3424",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2009-3424",
+      "title1",
+      "art-5",
+      "Artículo 5. Procedimiento de las convalidaciones o exen"
     ]
   ],
   "cuentan": [
@@ -44169,6 +44217,18 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title2",
       "art-15",
       "Artículo 15. Modificación de la Ley 38/1999, de 5 de no"
+    ],
+    [
+      "BOE-A-2009-10751",
+      "title1",
+      "articulo-segundo-modificacion-de-la-ley-26-1988-de-29-de-jul",
+      "Artículo segundo. Modificación de la Ley 26/1988, de 29"
+    ],
+    [
+      "BOE-A-2009-10751",
+      "title1",
+      "articulo-tercero-modificacion-del-texto-refundido-de-la-ley-",
+      "Artículo tercero. Modificación del Texto Refundido de l"
     ]
   ],
   "cursadas": [
@@ -45627,6 +45687,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title3",
       "art-12",
       "Artículo 12. Profesorado."
+    ],
+    [
+      "BOE-A-2009-18476",
+      "title3",
+      "art-12",
+      "Artículo 12. Profesorado."
     ]
   ],
   "cultural": [
@@ -46969,6 +47035,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title2",
       "art-5",
       "Artículo 5. Modificación del Reglamento del Dominio Púb"
+    ],
+    [
+      "BOE-A-2009-504",
+      "title1",
+      "art-2",
+      "Artículo 2. Funciones relativas a la gestión del ISBN."
     ]
   ],
   "cursar": [
@@ -48229,6 +48301,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title3",
       "art-34",
       "Artículo 34."
+    ],
+    [
+      "BOE-A-2009-4724",
+      "title2",
+      "art-5",
+      "Artículo 5. Períodos mínimos de cotización."
     ]
   ],
   "cursando": [
@@ -48555,6 +48633,18 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title1",
       "art-10",
       "Artículo 10. Reconocimiento y transferencia de créditos"
+    ],
+    [
+      "BOE-A-2009-9481",
+      "title3",
+      "art-41",
+      "Artículo 41. De la enseñanza de la conducción."
+    ],
+    [
+      "BOE-A-2009-3424",
+      "title1",
+      "art-5",
+      "Artículo 5. Procedimiento de las convalidaciones o exen"
     ]
   ],
   "cumplimentaran": [
@@ -48767,6 +48857,18 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title7",
       "art-82",
       "Artículo 82. Memoria consolidada."
+    ],
+    [
+      "BOE-A-2009-2029",
+      "title3",
+      "art-17",
+      "Artículo 17. La autopsia judicial."
+    ],
+    [
+      "BOE-A-2009-2029",
+      "title3",
+      "art-29",
+      "Artículo 29. Las funciones generales del equipo «ante m"
     ]
   ],
   "cumplimentacion": [
@@ -50969,6 +51071,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title7",
       "art-98",
       "Artículo 98. Contenido de la solicitud única."
+    ],
+    [
+      "BOE-A-2009-15442",
+      "title1",
+      "art-3",
+      "Artículo 3. Procedimiento de disconformidad con el alta"
     ]
   ],
   "cumplimentados": [
@@ -53975,6 +54083,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title1",
       "art-3",
       "Artículo 3. Requisitos previos y solicitud."
+    ],
+    [
+      "BOE-A-2009-9043",
+      "title1",
+      "art-3",
+      "Artículo 3. Flexibilidad de uso en los aeródromos de us"
     ]
   ],
   "cuidado": [
@@ -58005,6 +58119,18 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title6",
       "art-39",
       "Artículo 39. Normas de ejecución."
+    ],
+    [
+      "BOE-A-2009-17001",
+      "title2",
+      "art-11",
+      "Artículo 11. Importe financiable."
+    ],
+    [
+      "BOE-A-2009-7581",
+      "title1",
+      "art-2",
+      "Artículo 2. Bonificación en las facturas domésticas."
     ]
   ],
   "cualificados": [
@@ -63599,6 +63725,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title2",
       "art-8",
       "Artículo 8. Prospectiva del título en el sector o secto"
+    ],
+    [
+      "BOE-A-2009-10220",
+      "title1",
+      "art-7",
+      "Artículo 7. Junta general."
     ]
   ],
   "cuantias": [
@@ -65471,6 +65603,18 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title3",
       "art-4",
       "Artículo 4. Fines generales."
+    ],
+    [
+      "BOE-A-2009-10220",
+      "title1",
+      "art-3",
+      "Artículo 3. Funciones."
+    ],
+    [
+      "BOE-A-2009-2552",
+      "title4",
+      "art-32",
+      "Artículo 32. Anticuario."
     ]
   ],
   "cuadros": [
@@ -69215,6 +69359,66 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title1",
       "art-4",
       "Artículo 4. Ayudas excepcionales en materia de vivienda"
+    ],
+    [
+      "BOE-A-2008-20751",
+      "title1",
+      "art-8",
+      "Artículo 8. Superficies mínima y máxima de las vivienda"
+    ],
+    [
+      "BOE-A-2008-20751",
+      "title1",
+      "art-10",
+      "Artículo 10. Precios máximos de las viviendas protegida"
+    ],
+    [
+      "BOE-A-2008-20751",
+      "title2",
+      "art-27",
+      "Artículo 27. Financiación de la promoción de viviendas "
+    ],
+    [
+      "BOE-A-2008-20751",
+      "title2",
+      "art-28",
+      "Artículo 28. Financiación de la promoción de viviendas "
+    ],
+    [
+      "BOE-A-2008-20751",
+      "title2",
+      "art-31",
+      "Artículo 31. Cofinanciación de las viviendas de promoci"
+    ],
+    [
+      "BOE-A-2008-20751",
+      "title2",
+      "art-35",
+      "Artículo 35. Características básicas y superficies."
+    ],
+    [
+      "BOE-A-2008-20751",
+      "title2",
+      "art-37",
+      "Artículo 37. Financiación de la promoción de alojamient"
+    ],
+    [
+      "BOE-A-2008-20751",
+      "title2",
+      "art-48",
+      "Artículo 48. Financiación de las actuaciones protegidas"
+    ],
+    [
+      "BOE-A-2008-20751",
+      "title2",
+      "art-52",
+      "Artículo 52. Financiación de las actuaciones protegidas"
+    ],
+    [
+      "BOE-A-2008-20751",
+      "title2",
+      "art-59",
+      "Artículo 59. Financiación de las actuaciones protegidas"
     ]
   ],
   "custodiara": [
@@ -70867,6 +71071,18 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title6",
       "art-20",
       "Artículo 20. Cooperación internacional."
+    ],
+    [
+      "BOE-A-2009-16772",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2009-15439",
+      "title1",
+      "art-4",
+      "Artículo 4. Objetivos del Fondo y principios que lo ins"
     ]
   ],
   "cumple": [
@@ -72241,6 +72457,30 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title2",
       "art-5",
       "Artículo 5. Tecnologías de la información y las comunic"
+    ],
+    [
+      "BOE-A-2009-441",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2009-441",
+      "title1",
+      "art-3",
+      "Artículo 3. Iniciación del procedimiento. Solicitud de "
+    ],
+    [
+      "BOE-A-2009-441",
+      "title1",
+      "art-4",
+      "Artículo 4. Instrucción del procedimiento y resolución."
+    ],
+    [
+      "BOE-A-2009-441",
+      "title1",
+      "art-5",
+      "Artículo 5. Restitución material."
     ]
   ],
   "cuestionar": [
@@ -72527,6 +72767,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title1",
       "art-9",
       "Artículo 9. Informe anual nacional del estado de aplica"
+    ],
+    [
+      "BOE-A-2009-9837",
+      "title1",
+      "art-1",
+      "Artículo 1. Realización del Censo Agrario 2009."
     ]
   ],
   "cumplimentarse": [
@@ -74911,6 +75157,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title2",
       "art-13",
       "Artículo 13. Modificación de la Ley 21/1992, de 16 de j"
+    ],
+    [
+      "BOE-A-2008-20802",
+      "title1",
+      "articulo-noveno-bonificacion-en-el-impuesto-sobre-las-primas",
+      "Artículo noveno. Bonificación en el Impuesto sobre las "
     ]
   ],
   "cuantifique": [
@@ -75449,6 +75701,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title4",
       "art-16",
       "Artículo 16. Información a los ciudadanos."
+    ],
+    [
+      "BOE-A-2009-14788",
+      "title7",
+      "art-115",
+      "Artículo 115. Renuncia o incumplimiento."
     ]
   ],
   "cumplirlos": [
@@ -79655,6 +79913,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title1",
       "art-4",
       "Artículo 4. Enseñanzas de las materias especificas."
+    ],
+    [
+      "BOE-A-2009-3424",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "cuidar": [
@@ -80047,6 +80311,24 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title4",
       "art-4",
       "Artículo 4. Presidencia."
+    ],
+    [
+      "BOE-A-2009-17496",
+      "title1",
+      "art-6",
+      "Artículo 6. Funciones de la Comisión Permanente."
+    ],
+    [
+      "BOE-A-2009-2552",
+      "title4",
+      "art-26",
+      "Artículo 26. Secretaría."
+    ],
+    [
+      "BOE-A-2009-2552",
+      "title4",
+      "art-31",
+      "Artículo 31. Bibliotecario."
     ]
   ],
   "cumpliera": [
@@ -80571,6 +80853,18 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title1",
       "art-4",
       "Artículo 4. Requisitos para el nacimiento del derecho a"
+    ],
+    [
+      "BOE-A-2009-15442",
+      "title1",
+      "art-4",
+      "Artículo 4. Procedimiento administrativo de revisión de"
+    ],
+    [
+      "BOE-A-2009-9481",
+      "title4",
+      "art-73",
+      "Artículo 73. Canje de los permisos de conducción y de l"
     ]
   ],
   "cuantificandolos": [
@@ -80911,6 +81205,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title3",
       "art-9",
       "Artículo 9. Iniciación de procedimiento."
+    ],
+    [
+      "BOE-A-2009-4724",
+      "title2",
+      "art-10",
+      "Artículo 10. Maternidad, incapacidad temporal y extinci"
     ]
   ],
   "cuantitativo": [
@@ -81615,6 +81915,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title8",
       "art-52",
       "Artículo 52. Importación de medicamentos autorizados."
+    ],
+    [
+      "BOE-A-2009-13988",
+      "title3",
+      "art-7",
+      "Artículo 7. Ingresos derivados de la actividad."
     ]
   ],
   "cuerdas": [
@@ -82041,6 +82347,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title3",
       "art-9",
       "Artículo 9. Objetivos generales."
+    ],
+    [
+      "BOE-A-2009-18476",
+      "title2",
+      "art-5",
+      "Artículo 5. Competencias profesionales, personales y so"
     ]
   ],
   "cuadernos": [
@@ -82357,6 +82669,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title6",
       "art-79",
       "Artículo 79. Contrato de cultivo."
+    ],
+    [
+      "BOE-A-2009-1171",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "cuarter": [
@@ -83458,6 +83776,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
     ],
     [
       "BOE-A-2009-19149",
+      "title3",
+      "art-10",
+      "Artículo 10. Módulos profesionales."
+    ],
+    [
+      "BOE-A-2009-18476",
       "title3",
       "art-10",
       "Artículo 10. Módulos profesionales."
@@ -84631,6 +84955,18 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title3",
       "art-11",
       "Artículo 11. Espacios y equipamientos."
+    ],
+    [
+      "BOE-A-2009-18476",
+      "title3",
+      "art-11",
+      "Artículo 11. Espacios y equipamientos."
+    ],
+    [
+      "BOE-A-2009-3424",
+      "title1",
+      "art-4",
+      "Artículo 4. Exención de la materia de Educación Física "
     ]
   ],
   "cuidador": [
@@ -84759,6 +85095,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title2",
       "art-7",
       "Artículo 7. Entorno profesional."
+    ],
+    [
+      "BOE-A-2009-12206",
+      "title1",
+      "art-3",
+      "Artículo 3. Comunicación de enfermedades y de sospechas"
     ]
   ],
   "culto": [
@@ -86409,6 +86751,24 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title3",
       "art-7",
       "Artículo 7. Archivos Judiciales Militares de Gestión."
+    ],
+    [
+      "BOE-A-2009-2029",
+      "title3",
+      "art-15",
+      "Artículo 15. Tratamiento de los cadáveres identificados"
+    ],
+    [
+      "BOE-A-2009-2029",
+      "title3",
+      "art-16",
+      "Artículo 16. Tratamiento de los cadáveres no identifica"
+    ],
+    [
+      "BOE-A-2009-2029",
+      "title3",
+      "art-23",
+      "Artículo 23. La zona de conservación y de custodia de o"
     ]
   ],
   "curacion": [
@@ -86927,6 +87287,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-7-1985-de-2-de-abril",
       "Artículo primero. Modificación de la Ley 7/1985, de 2 d"
+    ],
+    [
+      "BOE-A-2008-20802",
+      "title1",
+      "articulo-primero-modificacion-del-texto-refundido-de-la-ley-",
+      "Artículo primero. Modificación del Texto Refundido de l"
     ]
   ],
   "cuarteles": [
@@ -89639,6 +90005,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title3",
       "art-43",
       "Artículo 43. Sistema de intercambio de información para"
+    ],
+    [
+      "BOE-A-2009-10220",
+      "title1",
+      "art-3",
+      "Artículo 3. Funciones."
     ]
   ],
   "cumplieran": [
@@ -90123,6 +90495,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title1",
       "art-4",
       "Artículo 4. Jubilación."
+    ],
+    [
+      "BOE-A-2009-9481",
+      "title4",
+      "art-73",
+      "Artículo 73. Canje de los permisos de conducción y de l"
     ]
   ],
   "curatelar": [
@@ -90397,6 +90775,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title3",
       "art-37",
       "Artículo 37. Régimen económico."
+    ],
+    [
+      "BOE-A-2009-6856",
+      "title1",
+      "art-3",
+      "Artículo 3. Requisitos para concertar la operación de e"
     ]
   ],
   "cuatrienal": [
@@ -90615,6 +90999,24 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title4",
       "art-17",
       "Artículo 17. Funciones del Ministerio de Agricultura y "
+    ],
+    [
+      "BOE-A-2009-3673",
+      "title3",
+      "art-18",
+      "Artículo 18. Comunicación de modificaciones."
+    ],
+    [
+      "BOE-A-2009-2508",
+      "title4",
+      "art-21",
+      "Artículo 21. Determinación de las zonas de escalafón."
+    ],
+    [
+      "BOE-A-2009-2552",
+      "title4",
+      "art-21",
+      "Artículo 21. Cargos directivos y Junta de Gobierno."
     ]
   ],
   "cuadriciclos": [
@@ -90683,6 +91085,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title1",
       "art-3",
       "Artículo 3. Conceptos subvencionables."
+    ],
+    [
+      "BOE-A-2008-20802",
+      "title1",
+      "articulo-octavo-modificacion-de-la-ley-38-1992-de-28-de-dici",
+      "Artículo octavo. Modificación de la Ley 38/1992, de 28 "
     ]
   ],
   "cuatriciclos": [
@@ -90721,6 +91129,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title1",
       "art-3",
       "Artículo 3. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2009-9481",
+      "title2",
+      "art-4",
+      "Artículo 4. Clases de permiso de conducción y edad requ"
     ]
   ],
   "cuestiona": [
@@ -92059,6 +92473,24 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title3",
       "art-14",
       "Artículo 14. Secciones de Catalogación. Segundo Escalón"
+    ],
+    [
+      "BOE-A-2009-17606",
+      "title9",
+      "art-33",
+      "Artículo 33. Tarjeta de implantación."
+    ],
+    [
+      "BOE-A-2009-17607",
+      "title9",
+      "art-29",
+      "Artículo 29. Tarjeta de implantación."
+    ],
+    [
+      "BOE-A-2009-2073",
+      "title3",
+      "art-13",
+      "Artículo 13. Inclusión de datos en el sistema."
     ]
   ],
   "curativos": [
@@ -92669,6 +93101,78 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2008-20751",
+      "title1",
+      "art-9",
+      "Artículo 9. Módulo Básico Estatal."
+    ],
+    [
+      "BOE-A-2008-20751",
+      "title1",
+      "art-10",
+      "Artículo 10. Precios máximos de las viviendas protegida"
+    ],
+    [
+      "BOE-A-2008-20751",
+      "title2",
+      "art-22",
+      "Artículo 22. Viviendas protegidas para arrendamiento."
+    ],
+    [
+      "BOE-A-2008-20751",
+      "title2",
+      "art-24",
+      "Artículo 24. Rentas máximas del arrendamiento."
+    ],
+    [
+      "BOE-A-2008-20751",
+      "title2",
+      "art-31",
+      "Artículo 31. Cofinanciación de las viviendas de promoci"
+    ],
+    [
+      "BOE-A-2008-20751",
+      "title2",
+      "art-32",
+      "Artículo 32. Viviendas protegidas para venta."
+    ],
+    [
+      "BOE-A-2008-20751",
+      "title2",
+      "art-35",
+      "Artículo 35. Características básicas y superficies."
+    ],
+    [
+      "BOE-A-2008-20751",
+      "title2",
+      "art-36",
+      "Artículo 36. Condiciones de uso y gestión."
+    ],
+    [
+      "BOE-A-2008-20751",
+      "title2",
+      "art-37",
+      "Artículo 37. Financiación de la promoción de alojamient"
+    ],
+    [
+      "BOE-A-2008-20751",
+      "title2",
+      "art-43",
+      "Artículo 43. Subsidiación de préstamos convenidos a los"
+    ],
+    [
+      "BOE-A-2008-20751",
+      "title2",
+      "art-59",
+      "Artículo 59. Financiación de las actuaciones protegidas"
+    ],
+    [
+      "BOE-A-2008-20751",
+      "title2",
+      "art-64",
+      "Artículo 64. Condiciones de las actuaciones protegidas."
     ]
   ],
   "cuantificable": [
@@ -93317,6 +93821,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title2",
       "art-5",
       "Artículo 5. Publicaciones excluidas del depósito legal."
+    ],
+    [
+      "BOE-A-2009-9481",
+      "title3",
+      "art-67",
+      "Artículo 67. Forma de realizar las pruebas."
     ]
   ],
   "cunicultura": [
@@ -93850,6 +94360,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
     ],
     [
       "BOE-A-2009-19149",
+      "title3",
+      "art-10",
+      "Artículo 10. Módulos profesionales."
+    ],
+    [
+      "BOE-A-2009-18476",
       "title3",
       "art-10",
       "Artículo 10. Módulos profesionales."
@@ -95909,6 +96425,18 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title3",
       "art-25",
       "Artículo 25. Registro de empresas fabricantes, importad"
+    ],
+    [
+      "BOE-A-2009-2029",
+      "title3",
+      "art-10",
+      "Artículo 10. Traslado de cadáveres y restos humanos al "
+    ],
+    [
+      "BOE-A-2009-2029",
+      "title3",
+      "art-17",
+      "Artículo 17. La autopsia judicial."
     ]
   ],
   "cumpliesen": [
@@ -96129,6 +96657,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-16-2002-de-1-de-juli",
       "Artículo primero. Modificación de la Ley 16/2002, de 1 "
+    ],
+    [
+      "BOE-A-2008-20802",
+      "title1",
+      "articulo-primero-modificacion-del-texto-refundido-de-la-ley-",
+      "Artículo primero. Modificación del Texto Refundido de l"
     ]
   ],
   "cuadrada": [
@@ -96705,6 +97239,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title2",
       "art-14",
       "Artículo 14. Medidas cautelares."
+    ],
+    [
+      "BOE-A-2009-12206",
+      "title1",
+      "art-5",
+      "Artículo 5. Movimiento."
     ]
   ],
   "cultivando": [
@@ -97211,6 +97751,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title10",
       "art-191",
       "Artículo 191. Disposiciones generales."
+    ],
+    [
+      "BOE-A-2009-2029",
+      "title3",
+      "art-17",
+      "Artículo 17. La autopsia judicial."
     ]
   ],
   "cubicados": [
@@ -97783,6 +98329,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title7",
       "art-62",
       "Artículo 62. Descripción de las condecoraciones."
+    ],
+    [
+      "BOE-A-2009-2552",
+      "title5",
+      "art-44",
+      "Artículo 44. Casos en que las Juntas extraordinarias se"
     ]
   ],
   "cura": [
@@ -99473,6 +100025,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title33",
       "art-20-6",
       "Artículo 20. Cargaderos."
+    ],
+    [
+      "BOE-A-2009-17606",
+      "title3",
+      "art-11",
+      "Artículo 11. Clasificación."
     ]
   ],
   "cubriciones": [
@@ -99983,6 +100541,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title4",
       "art-23",
       "Artículo 23. Modificación de la Ley 37/1992, de 28 de d"
+    ],
+    [
+      "BOE-A-2009-16109",
+      "title1",
+      "art-5",
+      "Artículo 5. Etiquetado, presentación y publicidad."
     ]
   ],
   "cuzcurrita": [
@@ -100853,6 +101417,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title1",
       "art-16",
       "Artículo 16. Obligaciones de los beneficiarios."
+    ],
+    [
+      "BOE-A-2009-3145",
+      "title4",
+      "art-16",
+      "Artículo 16. Modalidades de actuaciones de inspección a"
     ]
   ],
   "cuidada": [
@@ -101461,6 +102031,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title1",
       "art-4",
       "Artículo 4. Estructura del MECES."
+    ],
+    [
+      "BOE-A-2008-20751",
+      "title2",
+      "art-33",
+      "Artículo 33. Financiación de la promoción de viviendas "
     ]
   ],
   "cumpliendola": [
@@ -101531,6 +102107,22 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title2",
       "art-6",
       "Artículo 6. Relación de cualificaciones y unidades de c"
+    ]
+  ],
+  "cuentagotas": [
+    [
+      "BOE-A-2009-16109",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ]
+  ],
+  "cuadriculado": [
+    [
+      "BOE-A-2009-2029",
+      "title3",
+      "art-5",
+      "Artículo 5. Fases preliminares de actuación al tratamie"
     ]
   ]
 };

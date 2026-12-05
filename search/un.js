@@ -2195,6 +2195,24 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title1",
       "articulo-cuarto-modificacion-de-la-ley-1-2000-de-7-de-enero-",
       "Artículo cuarto. Modificación de la Ley 1/2000, de 7 de"
+    ],
+    [
+      "BOE-A-2009-3145",
+      "title4",
+      "art-22",
+      "Artículo 22. Comunicaciones o requerimientos."
+    ],
+    [
+      "BOE-A-2008-20751",
+      "title1",
+      "art-12",
+      "Artículo 12. Préstamos convenidos: Características."
+    ],
+    [
+      "BOE-A-2008-20751",
+      "title1",
+      "art-18",
+      "Artículo 18. Convenios de colaboración con las entidade"
     ]
   ],
   "uniformes": [
@@ -2587,6 +2605,18 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title4",
       "art-17",
       "Artículo 17. Homogeneización valorativa."
+    ],
+    [
+      "BOE-A-2009-3145",
+      "title3",
+      "art-8",
+      "Artículo 8. Designación del personal para el ejercicio "
+    ],
+    [
+      "BOE-A-2009-3145",
+      "title3",
+      "art-11",
+      "Artículo 11. Ordenación de las actuaciones de inspecció"
     ]
   ],
   "unicamente": [
@@ -14227,6 +14257,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title2",
       "art-5",
       "Artículo 5. Modificaciones sustanciales de las condicio"
+    ],
+    [
+      "BOE-A-2009-14788",
+      "title7",
+      "art-134",
+      "Artículo 134. Requisitos y procedimiento."
     ]
   ],
   "unilaterales": [
@@ -14613,6 +14649,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title2",
       "art-21",
       "Artículo 21. Adopción de acuerdos. Acta del Consejo."
+    ],
+    [
+      "BOE-A-2009-3145",
+      "title4",
+      "art-20",
+      "Artículo 20. Representación voluntaria."
     ]
   ],
   "uniones": [
@@ -15443,6 +15485,36 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title6",
       "art-86",
       "Artículo 86. Condiciones de concesión."
+    ],
+    [
+      "BOE-A-2009-3673",
+      "title3",
+      "art-12",
+      "Artículo 12. Creación del Registro."
+    ],
+    [
+      "BOE-A-2009-3673",
+      "title3",
+      "art-15",
+      "Artículo 15. Funciones del Registro."
+    ],
+    [
+      "BOE-A-2009-3673",
+      "title3",
+      "art-16",
+      "Artículo 16. Inscripción en el Registro."
+    ],
+    [
+      "BOE-A-2009-3673",
+      "title3",
+      "art-18",
+      "Artículo 18. Comunicación de modificaciones."
+    ],
+    [
+      "BOE-A-2009-3673",
+      "title3",
+      "art-19",
+      "Artículo 19. Cancelación."
     ]
   ],
   "unanimemente": [
@@ -16299,6 +16371,18 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title1",
       "art-1",
       "Artículo 1. Modificación de la Ley 26/2009, de 23 de di"
+    ],
+    [
+      "BOE-A-2009-17001",
+      "title2",
+      "art-12",
+      "Artículo 12. Solicitud de financiación."
+    ],
+    [
+      "BOE-A-2009-17001",
+      "title3",
+      "art-19",
+      "Artículo 19. Solicitud de financiación."
     ]
   ],
   "universalmente": [
@@ -16795,6 +16879,18 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title9",
       "art-333",
       "Artículo 333. Derecho estatutario de oposición."
+    ],
+    [
+      "BOE-A-2009-2552",
+      "title3",
+      "art-11",
+      "Artículo 11. Académicos de Honor."
+    ],
+    [
+      "BOE-A-2009-2552",
+      "title3",
+      "art-12",
+      "Artículo 12. Nombramiento de Académicos de Honor."
     ]
   ],
   "unidas": [
@@ -18407,6 +18503,18 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title5",
       "art-23",
       "Artículo 23. Habilitación legal del gestor de cargas."
+    ],
+    [
+      "BOE-A-2009-4724",
+      "title2",
+      "art-15",
+      "Artículo 15. Beneficiarias."
+    ],
+    [
+      "BOE-A-2008-20802",
+      "title1",
+      "articulo-primero-modificacion-del-texto-refundido-de-la-ley-",
+      "Artículo primero. Modificación del Texto Refundido de l"
     ]
   ],
   "universalidad": [
@@ -21631,6 +21739,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title7",
       "art-109",
       "Artículo 109. Comunicaciones de las comunidades autónom"
+    ],
+    [
+      "BOE-A-2009-7581",
+      "title1",
+      "art-3",
+      "Artículo 3. Modificación de las disposiciones adicional"
     ]
   ],
   "unida": [
@@ -24481,6 +24595,18 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title4",
       "art-20",
       "Artículo 20. Acuerdos de colaboración y cooperación."
+    ],
+    [
+      "BOE-A-2009-17606",
+      "title1",
+      "art-8",
+      "Artículo 8. Cooperación administrativa."
+    ],
+    [
+      "BOE-A-2009-17607",
+      "title1",
+      "art-8",
+      "Artículo 8. Cooperación administrativa."
     ]
   ],
   "univoca": [
@@ -25123,6 +25249,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title1",
       "art-3",
       "Artículo 3. Ampliación del concepto de rehabilitación e"
+    ],
+    [
+      "BOE-A-2008-20751",
+      "title2",
+      "art-62",
+      "Artículo 62. Financiación de la rehabilitación de vivie"
     ]
   ],
   "unir": [
@@ -27055,6 +27187,18 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
       "Artículo único. Modificación de la Ley 22/2003, de 9 de"
+    ],
+    [
+      "BOE-A-2009-14788",
+      "title3",
+      "art-13",
+      "Artículo 13. Cuenta general del abintestato."
+    ],
+    [
+      "BOE-A-2009-2029",
+      "title3",
+      "art-17",
+      "Artículo 17. La autopsia judicial."
     ]
   ],
   "uniforme": [
@@ -28699,6 +28843,18 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title5",
       "art-48",
       "Artículo 48. Objeto, requisitos y dotación."
+    ],
+    [
+      "BOE-A-2008-20751",
+      "title1",
+      "art-16",
+      "Artículo 16. Convenios de colaboración con Comunidades "
+    ],
+    [
+      "BOE-A-2008-20751",
+      "title2",
+      "art-68",
+      "Artículo 68. Objeto del programa."
     ]
   ],
   "unificar": [
@@ -29327,6 +29483,24 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title5",
       "art-22",
       "Artículo 22. De las actas."
+    ],
+    [
+      "BOE-A-2009-14788",
+      "title3",
+      "art-27",
+      "Artículo 27. Documentación y procedimiento."
+    ],
+    [
+      "BOE-A-2009-14788",
+      "title6",
+      "art-82",
+      "Artículo 82. Documentación y procedimiento."
+    ],
+    [
+      "BOE-A-2009-14788",
+      "title7",
+      "art-127",
+      "Artículo 127. Procedimiento."
     ]
   ],
   "unidos": [
@@ -29889,6 +30063,18 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title1",
       "articulo-unico-modificacion-del-reglamento-general-sobre-pro",
       "Artículo único. Modificación del Reglamento general sob"
+    ],
+    [
+      "BOE-A-2009-2508",
+      "title3",
+      "art-5",
+      "Artículo 5. Órganos de evaluación y sus funciones."
+    ],
+    [
+      "BOE-A-2009-2508",
+      "title3",
+      "art-9",
+      "Artículo 9. Evaluaciones para la renovación del comprom"
     ]
   ],
   "uniprovincial": [
@@ -30699,6 +30885,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title4",
       "art-35",
       "Artículo 35. De las solicitudes de información de Derec"
+    ],
+    [
+      "BOE-A-2009-14788",
+      "title4",
+      "art-50",
+      "Artículo 50. Informe técnico y otros documentos."
     ]
   ],
   "unificadora": [
@@ -31175,6 +31367,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title3",
       "art-21",
       "Artículo 21. Cuantía de las ayudas y financiación."
+    ],
+    [
+      "BOE-A-2009-16109",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "unifilar": [
@@ -31493,6 +31691,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title4",
       "art-9",
       "Artículo 9. Ámbito de actuación de las empresas instala"
+    ],
+    [
+      "BOE-A-2008-20751",
+      "title2",
+      "art-62",
+      "Artículo 62. Financiación de la rehabilitación de vivie"
     ]
   ],
   "uniformados": [
@@ -31873,6 +32077,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title1",
       "art-23",
       "Artículo 23. Alimentos para animales de compañía y otro"
+    ],
+    [
+      "BOE-A-2009-12937",
+      "title1",
+      "art-4",
+      "Artículo 4. Condiciones mínimas de las explotaciones po"
     ]
   ],
   "univoco": [

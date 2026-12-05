@@ -397,6 +397,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title3",
       "art-8",
       "Artículo 8. Mapas de peligrosidad por inundación."
+    ],
+    [
+      "BOE-A-2009-17001",
+      "title2",
+      "art-9",
+      "Artículo 9. Tipos de obras, equipamiento y otras invers"
     ]
   ],
   "rias": [
@@ -2767,6 +2773,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title9",
       "art-148",
       "Artículo 148. Exenciones."
+    ],
+    [
+      "BOE-A-2009-2552",
+      "title6",
+      "art-47",
+      "Artículo 47. Personal empleado y dependiente."
     ]
   ],
   "rinones": [
@@ -6687,6 +6699,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title2",
       "art-3",
       "Artículo 3. Régimen legal."
+    ],
+    [
+      "BOE-A-2009-14788",
+      "title7",
+      "art-94",
+      "Artículo 94. Venta directa."
     ]
   ],
   "riego": [
@@ -8007,6 +8025,18 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title12",
       "art-405",
       "Artículo 405. De la emisión de obligaciones en el extra"
+    ],
+    [
+      "BOE-A-2009-15439",
+      "title4",
+      "art-14",
+      "Artículo 14. Presentación de propuestas."
+    ],
+    [
+      "BOE-A-2009-3145",
+      "title4",
+      "art-17",
+      "Artículo 17. Desarrollo de las actuaciones."
     ]
   ],
   "rite": [
@@ -8825,6 +8855,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title6",
       "art-24",
       "Artículo 24. Generalidades."
+    ],
+    [
+      "BOE-A-2009-2029",
+      "title3",
+      "art-16",
+      "Artículo 16. Tratamiento de los cadáveres no identifica"
     ]
   ],
   "riqueza": [
@@ -10199,6 +10235,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title2",
       "art-5",
       "Artículo 5. Modificación del Reglamento del Dominio Púb"
+    ],
+    [
+      "BOE-A-2009-2552",
+      "title2",
+      "art-2",
+      "Artículo 2. Emblema."
     ]
   ],
   "riberenos": [

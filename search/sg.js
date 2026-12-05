@@ -1202,5 +1202,19 @@ window.BOE_SEARCH_SHARDS["sg"] = {
       "art-41",
       "Artículo 41. Cuotas."
     ]
+  ],
+  "sgs": [
+    [
+      "BOE-A-2009-9043",
+      "title2",
+      "art-3-2",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2009-9043",
+      "title2",
+      "art-13",
+      "Artículo 13. Estructura y contenido del manual del aero"
+    ]
   ]
 };

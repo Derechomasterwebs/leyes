@@ -4707,6 +4707,12 @@ window.BOE_SEARCH_SHARDS["ay"] = {
       "title1",
       "art-2",
       "Artículo 2. Funciones."
+    ],
+    [
+      "BOE-A-2009-11932",
+      "title2",
+      "art-19",
+      "Artículo 19. Programa de Protección Radiológica."
     ]
   ],
   "ayude": [
@@ -5035,6 +5041,14 @@ window.BOE_SEARCH_SHARDS["ay"] = {
       "title6",
       "art-91",
       "Artículo 91. Requisitos."
+    ]
+  ],
+  "ayudan": [
+    [
+      "BOE-A-2009-18476",
+      "title2",
+      "art-8",
+      "Artículo 8. Prospectiva del título en el sector o secto"
     ]
   ]
 };

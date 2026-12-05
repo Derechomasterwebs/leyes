@@ -1,7 +1,7 @@
 // Catálogo maestro de legislación consolidada BOE.
 window.BOE_CATALOGO = {
-  "actualizado": "2026-12-05T17:35:24.825555+00:00",
-  "totalNormas": 2380,
+  "actualizado": "2026-12-05T18:04:27.363539+00:00",
+  "totalNormas": 2430,
   "meta": {},
   "normas": {
     "BOE-A-2014-318": {
@@ -299536,6 +299536,5880 @@ window.BOE_CATALOGO = {
       "alias": [
         "18/2009",
         "339/1990"
+      ]
+    },
+    "BOE-A-2009-18733": {
+      "idBoe": "BOE-A-2009-18733",
+      "titulo": "Ley 19/2009, de 23 de noviembre, de medidas de fomento y agilización procesal del alquiler y de la eficiencia energética de los edificios.",
+      "rango": "Ley",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20091123",
+      "fechaPublicacion": "20091124",
+      "fechaActualizacionBoe": "20251219T120456Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20091224",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/l/2009/11/23/19",
+      "indiceScript": "leyes/BOE-A-2009-18733/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 3,
+      "totalBloques": 1,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 3,
+      "ultimosCambios": [
+        {
+          "slug": "articulo-primero-modificacion-de-la-ley-29-1994-de-24-de-nov",
+          "titulo": "Artículo primero. Modificación de la Ley 29/1994, de 24 de noviembre, de Arrendamientos Urbanos.",
+          "nota": "Ref. BOE-A-2009-18733 (vigencia 2009-12-24)",
+          "derogado": false
+        },
+        {
+          "slug": "articulo-segundo-modificacion-de-la-ley-1-2000-de-7-de-enero",
+          "titulo": "Artículo segundo. Modificación de la Ley 1/2000, de 7 de enero, de Enjuiciamiento Civil.",
+          "nota": "Ref. BOE-A-2009-18733 (vigencia 2009-12-24)",
+          "derogado": false
+        },
+        {
+          "slug": "articulo-tercero-modificacion-de-la-ley-49-1960-de-21-de-jul",
+          "titulo": "Artículo tercero. Modificación de la Ley 49/1960, de 21 de julio, de Propiedad Horizontal.",
+          "nota": "Ref. BOE-A-2009-18733 (vigencia 2009-12-24)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 3,
+      "alias": [
+        "19/2009"
+      ]
+    },
+    "BOE-A-2009-18476": {
+      "idBoe": "BOE-A-2009-18476",
+      "titulo": "Real Decreto 1633/2009, de 30 de octubre, por el que se establece el título de Técnico en Producción Agroecológica y se fijan sus enseñanzas mínimas.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20091030",
+      "fechaPublicacion": "20091120",
+      "fechaActualizacionBoe": "20251219T120455Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20091121",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2009/10/30/1633",
+      "indiceScript": "leyes/BOE-A-2009-18476/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 15,
+      "totalBloques": 4,
+      "articulosConHistorial": 4,
+      "modificadosUltimaPasada": 15,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2009-18476 (vigencia 2009-11-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Identificación.",
+          "nota": "Se añade un párrafo por el art. 2 del Real Decreto 499/2024, de 21 de mayo. Ref. BOE-A-2024-10684",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Perfil profesional del título.",
+          "nota": "Ref. BOE-A-2009-18476 (vigencia 2009-11-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Competencia general.",
+          "nota": "Ref. BOE-A-2009-18476 (vigencia 2009-11-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Competencias profesionales, personales y sociales.",
+          "nota": "Ref. BOE-A-2009-18476 (vigencia 2009-11-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Relación de cualificaciones y unidades de competencia del Catálogo Nacional de Cualificaciones Profesionales incluidas en el título.",
+          "nota": "Ref. BOE-A-2009-18476 (vigencia 2009-11-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Entorno profesional.",
+          "nota": "Ref. BOE-A-2009-18476 (vigencia 2009-11-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Prospectiva del título en el sector o sectores.",
+          "nota": "Ref. BOE-A-2009-18476 (vigencia 2009-11-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Objetivos generales.",
+          "nota": "Ref. BOE-A-2009-18476 (vigencia 2009-11-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Módulos profesionales.",
+          "nota": "Se modifica por el art. 4.1 del Real Decreto 499/2024, de 21 de mayo. Ref. BOE-A-2024-10684",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Espacios y equipamientos.",
+          "nota": "Ref. BOE-A-2009-18476 (vigencia 2009-11-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Profesorado.",
+          "nota": "Se modifica por el art. 5 del Real Decreto 499/2024, de 21 de mayo. Ref. BOE-A-2024-10684",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Acceso y vinculación a otros estudios.",
+          "nota": "Ref. BOE-A-2009-18476 (vigencia 2009-11-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Convalidaciones y exenciones.",
+          "nota": "Ref. BOE-A-2009-18476 (vigencia 2009-11-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Correspondencia de los módulos profesionales con las unidades de competencia para su acreditación, convalidación o exención.",
+          "nota": "Se modifica por el art. 6 del Real Decreto 499/2024, de 21 de mayo. Ref. BOE-A-2024-10684",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "1633/2009"
+      ]
+    },
+    "BOE-A-2009-17606": {
+      "idBoe": "BOE-A-2009-17606",
+      "titulo": "Real Decreto 1591/2009, de 16 de octubre, por el que se regulan los productos sanitarios.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20091016",
+      "fechaPublicacion": "20091106",
+      "fechaActualizacionBoe": "20251219T120451Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20100321",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2009/10/16/1591",
+      "indiceScript": "leyes/BOE-A-2009-17606/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 43,
+      "totalBloques": 12,
+      "articulosConHistorial": 2,
+      "modificadosUltimaPasada": 43,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2009-17606 (vigencia 2010-03-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Definiciones.",
+          "nota": "Ref. BOE-A-2009-17606 (vigencia 2010-03-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Ámbito de aplicación y exclusiones.",
+          "nota": "Ref. BOE-A-2009-17606 (vigencia 2010-03-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Garantías sanitarias de los productos.",
+          "nota": "Ref. BOE-A-2009-17606 (vigencia 2010-03-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Requisitos esenciales.",
+          "nota": "Ref. BOE-A-2009-17606 (vigencia 2010-03-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Presunción de conformidad con los requisitos esenciales.",
+          "nota": "Ref. BOE-A-2009-17606 (vigencia 2010-03-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Confidencialidad.",
+          "nota": "Ref. BOE-A-2009-17606 (vigencia 2010-03-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Cooperación administrativa.",
+          "nota": "Ref. BOE-A-2009-17606 (vigencia 2010-03-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Licencia previa de funcionamiento de instalaciones.",
+          "nota": "Ref. BOE-A-2009-17606 (vigencia 2010-03-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Requisitos para el otorgamiento de la licencia previa de funcionamiento.",
+          "nota": "Ref. BOE-A-2009-17606 (vigencia 2010-03-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Clasificación.",
+          "nota": "Ref. BOE-A-2009-17606 (vigencia 2010-03-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Marcado de conformidad CE.",
+          "nota": "Ref. BOE-A-2009-17606 (vigencia 2010-03-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Condiciones para la colocación del marcado CE.",
+          "nota": "Ref. BOE-A-2009-17606 (vigencia 2010-03-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Sistemas, conjuntos y equipos para procedimientos médicos o quirúrgicos y procedimientos de esterilización.",
+          "nota": "Ref. BOE-A-2009-17606 (vigencia 2010-03-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Autorizaciones expresas.",
+          "nota": "Ref. BOE-A-2009-17606 (vigencia 2010-03-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Productos a medida.",
+          "nota": "Ref. BOE-A-2009-17606 (vigencia 2010-03-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Productos destinados a investigaciones clínicas",
+          "nota": "Ref. BOE-A-2009-17606 (vigencia 2010-03-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Organismos notificados.",
+          "nota": "Ref. BOE-A-2009-17606 (vigencia 2010-03-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Actuaciones del organismo notificado.",
+          "nota": "Téngase en cuenta que los apartados 5 y 6 de este artículo se derogan con efectos a partir de los dieciocho meses después de la fecha posterior de las mencionadas en el apartado 3.d) del artículo 123, del Reglamento (UE) 2017/745 del Parlamento Europeo y del Consejo, de 5 de abril de 2017, según establece la disposición derogatoria única.1.a) del Real Decreto 192/2023, de 21 de marzo, Ref. BOE-A-2023-7416#dd.",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Actuación de los organismos notificados en relación con los productos en cuya elaboración se utilizan tejidos de origen animal.",
+          "nota": "Ref. BOE-A-2009-17606 (vigencia 2010-03-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Procedimiento del organismo notificado.",
+          "nota": "Téngase en cuenta que este artículo se mantiene vigente hasta el desarrollo de su legislación específica, según establece la disposición derogatoria única.1.a) del Real Decreto 192/2023, de 21 de marzo, Ref. BOE-A-2023-7416#dd.",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Comunicación de comercialización y puesta en servicio y registros de trazabilidad.",
+          "nota": "Téngase en cuenta que este artículo se deroga con efectos a partir de los dieciocho meses después de la fecha posterior de las mencionadas en el apartado 3.d) del artículo 123, del Reglamento (UE) 2017/745 del Parlamento Europeo y del Consejo, de 5 de abril de 2017, según establece la disposición derogatoria única.1.a) del Real Decreto 192/2023, de 21 de marzo, Ref. BOE-A-2023-7416#dd.",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Contenido de la comunicación.",
+          "nota": "Téngase en cuenta que este artículo se deroga con efectos a partir de los dieciocho meses después de la fecha posterior de las mencionadas en el apartado 3.d) del artículo 123, del Reglamento (UE) 2017/745 del Parlamento Europeo y del Consejo, de 5 de abril de 2017, según establece la disposición derogatoria única.1.a) del Real Decreto 192/2023, de 21 de marzo, Ref. BOE-A-2023-7416#dd.",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Registro de Responsables de la puesta en el mercado de productos sanitarios.",
+          "nota": "Téngase en cuenta que este artículo se deroga con efectos a partir de los dieciocho meses después de la fecha posterior de las mencionadas en el apartado 3.d) del artículo 123, del Reglamento (UE) 2017/745 del Parlamento Europeo y del Consejo, de 5 de abril de 2017, según establece la disposición derogatoria única.1.a) del Real Decreto 192/2023, de 21 de marzo, Ref. BOE-A-2023-7416#dd.",
+          "derogado": false
+        },
+        {
+          "slug": "art-25",
+          "titulo": "Artículo 25. Información a las comunidades autónomas.",
+          "nota": "Téngase en cuenta que este artículo se deroga con efectos a partir de los dieciocho meses después de la fecha posterior de las mencionadas en el apartado 3.d) del artículo 123, del Reglamento (UE) 2017/745 del Parlamento Europeo y del Consejo, de 5 de abril de 2017, según establece la disposición derogatoria única.1.a) del Real Decreto 192/2023, de 21 de marzo, Ref. BOE-A-2023-7416#dd.",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "1591/2009"
+      ]
+    },
+    "BOE-A-2009-17496": {
+      "idBoe": "BOE-A-2009-17496",
+      "titulo": "Real Decreto 1517/2009, de 2 de octubre, por el que se crea el Patronato del Archivo General de Simancas.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20091002",
+      "fechaPublicacion": "20091104",
+      "fechaActualizacionBoe": "20251219T120450Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20091105",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2009/10/02/1517",
+      "indiceScript": "leyes/BOE-A-2009-17496/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 7,
+      "totalBloques": 1,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 7,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2009-17496 (vigencia 2009-11-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Composición.",
+          "nota": "Ref. BOE-A-2009-17496 (vigencia 2009-11-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Funciones del Presidente del Patronato.",
+          "nota": "Ref. BOE-A-2009-17496 (vigencia 2009-11-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Funcionamiento del Patronato.",
+          "nota": "Ref. BOE-A-2009-17496 (vigencia 2009-11-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Funciones del Pleno.",
+          "nota": "Ref. BOE-A-2009-17496 (vigencia 2009-11-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Funciones de la Comisión Permanente.",
+          "nota": "Ref. BOE-A-2009-17496 (vigencia 2009-11-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Sesiones del Patronato.",
+          "nota": "Ref. BOE-A-2009-17496 (vigencia 2009-11-05)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "1517/2009"
+      ]
+    },
+    "BOE-A-2009-17607": {
+      "idBoe": "BOE-A-2009-17607",
+      "titulo": "Real Decreto 1616/2009, de 26 de octubre, por el que se regulan los productos sanitarios implantables activos.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20091026",
+      "fechaPublicacion": "20091106",
+      "fechaActualizacionBoe": "20251219T120450Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20100321",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2009/10/26/1616",
+      "indiceScript": "leyes/BOE-A-2009-17607/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 39,
+      "totalBloques": 12,
+      "articulosConHistorial": 2,
+      "modificadosUltimaPasada": 39,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2009-17607 (vigencia 2010-03-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Definiciones.",
+          "nota": "Ref. BOE-A-2009-17607 (vigencia 2010-03-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Ámbito de aplicación y exclusiones.",
+          "nota": "Ref. BOE-A-2009-17607 (vigencia 2010-03-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Garantías sanitarias de los productos sanitarios implantables activos.",
+          "nota": "Ref. BOE-A-2009-17607 (vigencia 2010-03-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Requisitos esenciales.",
+          "nota": "Ref. BOE-A-2009-17607 (vigencia 2010-03-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Presunción de conformidad con los requisitos esenciales.",
+          "nota": "Ref. BOE-A-2009-17607 (vigencia 2010-03-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Confidencialidad.",
+          "nota": "Ref. BOE-A-2009-17607 (vigencia 2010-03-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Cooperación administrativa.",
+          "nota": "Ref. BOE-A-2009-17607 (vigencia 2010-03-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Licencia previa de funcionamiento de instalaciones.",
+          "nota": "Ref. BOE-A-2009-17607 (vigencia 2010-03-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Requisitos para el otorgamiento de la licencia previa de funcionamiento.",
+          "nota": "Ref. BOE-A-2009-17607 (vigencia 2010-03-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Marcado de conformidad CE.",
+          "nota": "Ref. BOE-A-2009-17607 (vigencia 2010-03-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Condiciones para la colocación del marcado CE.",
+          "nota": "Ref. BOE-A-2009-17607 (vigencia 2010-03-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Autorizaciones expresas.",
+          "nota": "Ref. BOE-A-2009-17607 (vigencia 2010-03-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Productos a medida.",
+          "nota": "Ref. BOE-A-2009-17607 (vigencia 2010-03-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Productos destinados a investigaciones clínicas.",
+          "nota": "Ref. BOE-A-2009-17607 (vigencia 2010-03-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Organismos notificados.",
+          "nota": "Ref. BOE-A-2009-17607 (vigencia 2010-03-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Actuaciones del organismo notificado.",
+          "nota": "Téngase en cuenta que los apartados 5 y 6 de este artículo se deroga con efectos a partir de los dieciocho meses después de la fecha posterior de las mencionadas en el apartado 3.d) del artículo 123, del Reglamento (UE) 2017/745 del Parlamento Europeo y del Consejo, de 5 de abril de 2017, según establece la disposición derogatoria única.1.b) del Real Decreto 192/2023, de 21 de marzo. Ref. BOE-A-2023-7416#dd",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Procedimiento del organismo notificado.",
+          "nota": "Téngase en cuenta que este artículo se mantiene vigente hasta el desarrollo de su legislación específica, según establece la disposición derogatoria única.1.b) del Real Decreto 192/2023, de 21 de marzo. Ref. BOE-A-2023-7416#dd",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Comunicación de comercialización y puesta en servicio y registros de trazabilidad.",
+          "nota": "Téngase en cuenta que este artículo se deroga con efectos a partir de los dieciocho meses después de la fecha posterior de las mencionadas en el apartado 3.d) del artículo 123, del Reglamento (UE) 2017/745 del Parlamento Europeo y del Consejo, de 5 de abril de 2017, según establece la disposición derogatoria única.1.b) del Real Decreto 192/2023, de 21 de marzo. Ref. BOE-A-2023-7416#dd",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Contenido de la comunicación.",
+          "nota": "Téngase en cuenta que los apartados 5 y 6 de este artículo se deroga con efectos a partir de los dieciocho meses después de la fecha posterior de las mencionadas en el apartado 3.d) del artículo 123, del Reglamento (UE) 2017/745 del Parlamento Europeo y del Consejo, de 5 de abril de 2017, según establece la disposición derogatoria única.1.b) del Real Decreto 192/2023, de 21 de marzo. Ref. BOE-A-2023-7416#dd",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Información a las comunidades autónomas.",
+          "nota": "Ref. BOE-A-2009-17607 (vigencia 2010-03-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Obligaciones de los agentes económicos.",
+          "nota": "Ref. BOE-A-2009-17607 (vigencia 2010-03-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Distribución y venta.",
+          "nota": "Ref. BOE-A-2009-17607 (vigencia 2010-03-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Circulación comunitaria e importación.",
+          "nota": "Ref. BOE-A-2009-17607 (vigencia 2010-03-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-25",
+          "titulo": "Artículo 25. Exportación.",
+          "nota": "Ref. BOE-A-2009-17607 (vigencia 2010-03-21)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "1616/2009"
+      ]
+    },
+    "BOE-A-2009-16772": {
+      "idBoe": "BOE-A-2009-16772",
+      "titulo": "Real Decreto 1514/2009, de 2 de octubre, por el que se regula la protección de las aguas subterráneas contra la contaminación y el deterioro.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20091002",
+      "fechaPublicacion": "20091022",
+      "fechaActualizacionBoe": "20251219T120445Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20091023",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2009/10/02/1514",
+      "indiceScript": "leyes/BOE-A-2009-16772/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 6,
+      "totalBloques": 1,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 6,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2009-16772 (vigencia 2009-10-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Definiciones.",
+          "nota": "Ref. BOE-A-2009-16772 (vigencia 2009-10-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Criterios para evaluar el estado químico de las aguas subterráneas y para el establecimiento de valores umbral.",
+          "nota": "Ref. BOE-A-2009-16772 (vigencia 2009-10-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Procedimiento de evaluación del estado químico de las aguas subterráneas.",
+          "nota": "Ref. BOE-A-2009-16772 (vigencia 2009-10-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Determinación e inversión de tendencias significativas y sostenidas al aumento de contaminación.",
+          "nota": "Ref. BOE-A-2009-16772 (vigencia 2009-10-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Medidas para prevenir o limitar las entradas de contaminantes en las aguas subterráneas.",
+          "nota": "Ref. BOE-A-2009-16772 (vigencia 2009-10-23)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "1514/2009"
+      ]
+    },
+    "BOE-A-2009-16482": {
+      "idBoe": "BOE-A-2009-16482",
+      "titulo": "Real Decreto 1516/2009, de 2 de octubre, por el que se regula la licencia comunitaria de controlador de tránsito aéreo.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20091002",
+      "fechaPublicacion": "20091016",
+      "fechaActualizacionBoe": "20251219T120444Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20091017",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2009/10/02/1516",
+      "indiceScript": "leyes/BOE-A-2009-16482/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 36,
+      "totalBloques": 10,
+      "articulosConHistorial": 36,
+      "modificadosUltimaPasada": 36,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Se modifica por la disposición final 2.2 del Real Decreto 728/2022, de 6 de septiembre de 2022. Ref. BOE-A-2022-15286#df-2",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Ámbito de aplicación.",
+          "nota": "Se modifica por la disposición final 2.2 del Real Decreto 728/2022, de 6 de septiembre de 2022. Ref. BOE-A-2022-15286#df-2",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Competencia lingüística en castellano de los controladores de tránsito aéreo y alumnos controladores de tránsito aéreo.",
+          "nota": "Se modifica por la disposición final 2.2 del Real Decreto 728/2022, de 6 de septiembre de 2022. Ref. BOE-A-2022-15286#df-2",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Disposiciones complementarias en materia de certificación de proveedores civiles de formación.",
+          "nota": "Se modifica por la disposición final 2.2 del Real Decreto 728/2022, de 6 de septiembre de 2022. Ref. BOE-A-2022-15286#df-2",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Procedimiento para la certificación de organizaciones de formación.",
+          "nota": "Se modifica por la disposición final 2.2 del Real Decreto 728/2022, de 6 de septiembre de 2022. Ref. BOE-A-2022-15286#df-2",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Validez del certificado.",
+          "nota": "Se modifica por la disposición final 2.2 del Real Decreto 728/2022, de 6 de septiembre de 2022. Ref. BOE-A-2022-15286#df-2",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Procedimiento para la aprobación de los cambios en la organización de formación.",
+          "nota": "Se modifica por la disposición final 2.2 del Real Decreto 728/2022, de 6 de septiembre de 2022. Ref. BOE-A-2022-15286#df-2",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Formación de unidad en casos de cambio de prestador de servicios de tránsito aéreo o inicio en la prestación de servicios.",
+          "nota": "Se modifica por la disposición final 2.2 del Real Decreto 728/2022, de 6 de septiembre de 2022. Ref. BOE-A-2022-15286#df-2",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Competencias de la Agencia Estatal de Seguridad Aérea.",
+          "nota": "Se modifica por la disposición final 2.2 del Real Decreto 728/2022, de 6 de septiembre de 2022. Ref. BOE-A-2022-15286#df-2",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Autoridad militar nacional de supervisión.",
+          "nota": "Se modifica por la disposición final 2.2 del Real Decreto 728/2022, de 6 de septiembre de 2022. Ref. BOE-A-2022-15286#df-2",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Régimen sancionador.",
+          "nota": "Se modifica por la disposición final 2.2 del Real Decreto 728/2022, de 6 de septiembre de 2022. Ref. BOE-A-2022-15286#df-2",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Anotación de unidad.",
+          "nota": "Se deroga por la disposición derogatoria sexta.1 del Real Decreto 728/2022, de 6 de septiembre de 2022. Ref. BOE-A-2022-15286#df-2",
+          "derogado": true
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Anotación de idioma.",
+          "nota": "Se deroga por la disposición derogatoria sexta.1 del Real Decreto 728/2022, de 6 de septiembre de 2022. Ref. BOE-A-2022-15286#df-2",
+          "derogado": true
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Anotación de instructor.",
+          "nota": "Se deroga por la disposición derogatoria sexta.1 del Real Decreto 728/2022, de 6 de septiembre de 2022. Ref. BOE-A-2022-15286#df-2",
+          "derogado": true
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Formación inicial.",
+          "nota": "Se deroga por la disposición derogatoria sexta.1 del Real Decreto 728/2022, de 6 de septiembre de 2022. Ref. BOE-A-2022-15286#df-2",
+          "derogado": true
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Competencia lingüística.",
+          "nota": "Se deroga por la disposición derogatoria sexta.1 del Real Decreto 728/2022, de 6 de septiembre de 2022. Ref. BOE-A-2022-15286#df-2",
+          "derogado": true
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Evaluación de la competencia lingüística.",
+          "nota": "Se deroga por la disposición derogatoria sexta.1 del Real Decreto 728/2022, de 6 de septiembre de 2022. Ref. BOE-A-2022-15286#df-2",
+          "derogado": true
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Formación de unidad.",
+          "nota": "Se deroga por la disposición derogatoria sexta.1 del Real Decreto 728/2022, de 6 de septiembre de 2022. Ref. BOE-A-2022-15286#df-2",
+          "derogado": true
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Formación continua de los controladores de tránsito aéreo.",
+          "nota": "Se deroga por la disposición derogatoria sexta.1 del Real Decreto 728/2022, de 6 de septiembre de 2022. Ref. BOE-A-2022-15286#df-2",
+          "derogado": true
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Instructor de controlador de tránsito aéreo.",
+          "nota": "Se deroga por la disposición derogatoria sexta.1 del Real Decreto 728/2022, de 6 de septiembre de 2022. Ref. BOE-A-2022-15286#df-2",
+          "derogado": true
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Examinadores o evaluadores de la aptitud.",
+          "nota": "Se deroga por la disposición derogatoria sexta.1 del Real Decreto 728/2022, de 6 de septiembre de 2022. Ref. BOE-A-2022-15286#df-2",
+          "derogado": true
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Condiciones para mantener las anotaciones de unidad en vigor.",
+          "nota": "Se deroga por la disposición derogatoria sexta.1 del Real Decreto 728/2022, de 6 de septiembre de 2022. Ref. BOE-A-2022-15286#df-2",
+          "derogado": true
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Revalidación de las habilitaciones y anotaciones.",
+          "nota": "Se deroga por la disposición derogatoria sexta.1 del Real Decreto 728/2022, de 6 de septiembre de 2022. Ref. BOE-A-2022-15286#df-2",
+          "derogado": true
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Eficacia de la anotación de idioma.",
+          "nota": "Se deroga por la disposición derogatoria sexta.1 del Real Decreto 728/2022, de 6 de septiembre de 2022. Ref. BOE-A-2022-15286#df-2",
+          "derogado": true
+        },
+        {
+          "slug": "art-25",
+          "titulo": "Artículo 25. Certificados médicos.",
+          "nota": "Se deroga por la disposición derogatoria sexta.1 del Real Decreto 728/2022, de 6 de septiembre de 2022. Ref. BOE-A-2022-15286#df-2",
+          "derogado": true
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "1516/2009"
+      ]
+    },
+    "BOE-A-2009-17001": {
+      "idBoe": "BOE-A-2009-17001",
+      "titulo": "Real Decreto-ley 13/2009, de 26 de octubre, por el que se crea el Fondo Estatal para el Empleo y la Sostenibilidad Local.",
+      "rango": "Real Decreto-ley",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20091026",
+      "fechaPublicacion": "20091027",
+      "fechaActualizacionBoe": "20251219T120444Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20091027",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rdl/2009/10/26/13",
+      "indiceScript": "leyes/BOE-A-2009-17001/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 21,
+      "totalBloques": 3,
+      "articulosConHistorial": 2,
+      "modificadosUltimaPasada": 21,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Creación del Fondo Estatal para el Empleo y la Sostenibilidad Local.",
+          "nota": "Ref. BOE-A-2009-17001 (vigencia 2009-10-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Proyectos de inversión y actuaciones financiables con cargo a este fondo.",
+          "nota": "Ref. BOE-A-2009-17001 (vigencia 2009-10-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Criterios de reparto.",
+          "nota": "Ref. BOE-A-2009-17001 (vigencia 2009-10-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Plazo de presentación de solicitudes de financiación.",
+          "nota": "Ref. BOE-A-2009-17001 (vigencia 2009-10-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Verificación de la aplicación de los recursos del Fondo a los fines a los que iban destinados.",
+          "nota": "Ref. BOE-A-2009-17001 (vigencia 2009-10-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Reintegros.",
+          "nota": "Se modifica, con efectos desde el 1 de julio de 2012, por la disposición final 25 de la Ley 2/2012, de 29 de junio. Ref. BOE-A-2012-8745.",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Seguimiento de los proyectos.",
+          "nota": "Ref. BOE-A-2009-17001 (vigencia 2009-10-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Comisiones informativas.",
+          "nota": "Ref. BOE-A-2009-17001 (vigencia 2009-10-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Tipos de obras, equipamiento y otras inversiones financiables.",
+          "nota": "Ref. BOE-A-2009-17001 (vigencia 2009-10-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Requisitos de las obras y otras inversiones financiables.",
+          "nota": "Ref. BOE-A-2009-17001 (vigencia 2009-10-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Importe financiable.",
+          "nota": "Ref. BOE-A-2009-17001 (vigencia 2009-10-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Solicitud de financiación.",
+          "nota": "Ref. BOE-A-2009-17001 (vigencia 2009-10-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Procedimiento para la autorización de la financiación.",
+          "nota": "Ref. BOE-A-2009-17001 (vigencia 2009-10-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Ejecución directa de las obras.",
+          "nota": "Ref. BOE-A-2009-17001 (vigencia 2009-10-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Adjudicaciones de las obras, suministros y servicios.",
+          "nota": "Ref. BOE-A-2009-17001 (vigencia 2009-10-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Justificación y última remesa de fondos.",
+          "nota": "Se modifica el apartado 2 por la disposición final 1 del Real Decreto 4/2011, de 8 de abril. Ref. BOE-A-2011-6550.",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Especialidades en la contratación a realizar por los Ayuntamientos.",
+          "nota": "Ref. BOE-A-2009-17001 (vigencia 2009-10-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Tipos de gastos corrientes financiables.",
+          "nota": "Ref. BOE-A-2009-17001 (vigencia 2009-10-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Solicitud de financiación.",
+          "nota": "Ref. BOE-A-2009-17001 (vigencia 2009-10-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Procedimiento para la autorización de la financiación.",
+          "nota": "Ref. BOE-A-2009-17001 (vigencia 2009-10-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Justificación y última remesa de fondos.",
+          "nota": "Ref. BOE-A-2009-17001 (vigencia 2009-10-27)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "13/2009"
+      ]
+    },
+    "BOE-A-2009-16109": {
+      "idBoe": "BOE-A-2009-16109",
+      "titulo": "Real Decreto 1487/2009, de 26 de septiembre, relativo a los complementos alimenticios.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20090926",
+      "fechaPublicacion": "20091009",
+      "fechaActualizacionBoe": "20251219T120441Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20091010",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2009/09/26/1487",
+      "indiceScript": "leyes/BOE-A-2009-16109/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 11,
+      "totalBloques": 1,
+      "articulosConHistorial": 3,
+      "modificadosUltimaPasada": 11,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto y ámbito de aplicación.",
+          "nota": "Ref. BOE-A-2009-16109 (vigencia 2009-10-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Definiciones.",
+          "nota": "Ref. BOE-A-2009-16109 (vigencia 2009-10-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Ingredientes y criterios de pureza.",
+          "nota": "Se modifica por el art. único.1 del Real Decreto 130/2018, de 16 de marzo. Ref. BOE-A-2018-4245",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Condiciones de las industrias.",
+          "nota": "Ref. BOE-A-2009-16109 (vigencia 2009-10-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Etiquetado, presentación y publicidad.",
+          "nota": "Se añade la letra f) al apartado 5 por el art. único.2 del Real Decreto 130/2018, de 16 de marzo. Ref. BOE-A-2018-4245",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Etiquetado específico.",
+          "nota": "Se modifica el primer párrafo por el art. único.3 del Real Decreto 130/2018, de 16 de marzo. Ref. BOE-A-2018-4245",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Valores medios.",
+          "nota": "Ref. BOE-A-2009-16109 (vigencia 2009-10-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Registros administrativos.",
+          "nota": "Ref. BOE-A-2009-16109 (vigencia 2009-10-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Información sobre comercialización de los productos.",
+          "nota": "Ref. BOE-A-2009-16109 (vigencia 2009-10-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Medidas cautelares.",
+          "nota": "Ref. BOE-A-2009-16109 (vigencia 2009-10-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Régimen sancionador.",
+          "nota": "Ref. BOE-A-2009-16109 (vigencia 2009-10-10)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "1487/2009"
+      ]
+    },
+    "BOE-A-2009-15958": {
+      "idBoe": "BOE-A-2009-15958",
+      "titulo": "Ley 9/2009, de 6 de octubre, de ampliación de la duración del permiso de paternidad en los casos de nacimiento, adopción o acogida.",
+      "rango": "Ley",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20091006",
+      "fechaPublicacion": "20091007",
+      "fechaActualizacionBoe": "20251219T120440Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20110101",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/l/2009/10/06/9",
+      "indiceScript": "leyes/BOE-A-2009-15958/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 3,
+      "totalBloques": 1,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 3,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Modificación del Real Decreto Legislativo 1/1995, de 24 de marzo, por el que se aprueba el texto refundido de la Ley del Estatuto de los Trabajadores.",
+          "nota": "Ref. BOE-A-2009-15958 (vigencia 2017-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Modificación de la Ley 30/1984, de 2 de agosto, de Medidas para la Reforma de la Función Pública.",
+          "nota": "Ref. BOE-A-2009-15958 (vigencia 2017-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Modificación de la Ley Orgánica 3/2007, de 22 de marzo.",
+          "nota": "Ref. BOE-A-2009-15958 (vigencia 2017-01-01)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 3,
+      "alias": [
+        "9/2009"
+      ]
+    },
+    "BOE-A-2009-15439": {
+      "idBoe": "BOE-A-2009-15439",
+      "titulo": "Real Decreto 1460/2009, de 28 de septiembre, sobre organización y funcionamiento del Fondo de Cooperación para Agua y Saneamiento.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20090928",
+      "fechaPublicacion": "20090929",
+      "fechaActualizacionBoe": "20251219T120436Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20090930",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2009/09/28/1460",
+      "indiceScript": "leyes/BOE-A-2009-15439/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 22,
+      "totalBloques": 4,
+      "articulosConHistorial": 4,
+      "modificadosUltimaPasada": 22,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Se modifica por el art. 2.1 del Real Decreto 705/2020, de 28 de julio. Ref. BOE-A-2020-8683#as",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Naturaleza y finalidad del Fondo de Cooperación para Agua y Saneamiento.",
+          "nota": "Ref. BOE-A-2009-15439 (vigencia 2009-09-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Recursos del Fondo.",
+          "nota": "Ref. BOE-A-2009-15439 (vigencia 2009-09-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Objetivos del Fondo y principios que lo inspiran.",
+          "nota": "Ref. BOE-A-2009-15439 (vigencia 2009-09-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. La Oficina del Fondo de Cooperación para Agua y Saneamiento.",
+          "nota": "Se modifica el apartado 1 por el art. 5.1 del Real Decreto 1424/2012, de 11 de octubre. Ref. BOE-A-2012-12912.",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. El Comité Ejecutivo del Fondo de Cooperación para Agua y Saneamiento.",
+          "nota": "Se modifica el apartado 3 por el art. 2.2 del Real Decreto 705/2020, de 28 de julio. Ref. BOE-A-2020-8683#as",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. El Consejo Asesor.",
+          "nota": "Se modifica por el art. 2.3 del Real Decreto 705/2020, de 28 de julio. Ref. BOE-A-2020-8683#as",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Autorizaciones del Consejo de Ministros.",
+          "nota": "Ref. BOE-A-2009-15439 (vigencia 2009-09-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Convenios de financiación con el Instituto de Crédito Oficial.",
+          "nota": "Ref. BOE-A-2009-15439 (vigencia 2009-09-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Líneas de actuación y actuaciones financiables.",
+          "nota": "Ref. BOE-A-2009-15439 (vigencia 2009-09-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Criterios geográficos de actuación.",
+          "nota": "Ref. BOE-A-2009-15439 (vigencia 2009-09-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Entidades elegibles en los países socios de la cooperación española.",
+          "nota": "Ref. BOE-A-2009-15439 (vigencia 2009-09-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Acuerdos con organismos multilaterales de desarrollo.",
+          "nota": "Ref. BOE-A-2009-15439 (vigencia 2009-09-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Presentación de propuestas.",
+          "nota": "Ref. BOE-A-2009-15439 (vigencia 2009-09-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Valoración y aprobación de las propuestas.",
+          "nota": "Ref. BOE-A-2009-15439 (vigencia 2009-09-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Desembolso de los fondos.",
+          "nota": "Ref. BOE-A-2009-15439 (vigencia 2009-09-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Gestión financiera del Fondo.",
+          "nota": "Ref. BOE-A-2009-15439 (vigencia 2009-09-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Cofinanciación.",
+          "nota": "Ref. BOE-A-2009-15439 (vigencia 2009-09-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Licitación y adjudicación.",
+          "nota": "Ref. BOE-A-2009-15439 (vigencia 2009-09-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Seguimiento.",
+          "nota": "Ref. BOE-A-2009-15439 (vigencia 2009-09-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Evaluación.",
+          "nota": "Ref. BOE-A-2009-15439 (vigencia 2009-09-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Informes anuales y publicidad.",
+          "nota": "Ref. BOE-A-2009-15439 (vigencia 2009-09-30)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "1460/2009"
+      ]
+    },
+    "BOE-A-2009-15442": {
+      "idBoe": "BOE-A-2009-15442",
+      "titulo": "Real Decreto 1430/2009, de 11 de septiembre, por el que se desarrolla reglamentariamente la Ley 40/2007, de 4 de diciembre, de medidas en materia de Seguridad Social, en relación con la prestación de incapacidad temporal.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20090911",
+      "fechaPublicacion": "20090929",
+      "fechaActualizacionBoe": "20251219T120436Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20091001",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2009/09/11/1430",
+      "indiceScript": "leyes/BOE-A-2009-15442/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 7,
+      "totalBloques": 1,
+      "articulosConHistorial": 2,
+      "modificadosUltimaPasada": 7,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Comunicación informática por parte de los servicios públicos de salud del cumplimiento del duodécimo mes en los procesos de incapacidad temporal.",
+          "nota": "Ref. BOE-A-2009-15442 (vigencia 2009-10-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Pago de la prestación económica por incapacidad temporal.",
+          "nota": "Ref. BOE-A-2009-15442 (vigencia 2009-10-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Procedimiento de disconformidad con el alta médica emitida por las entidades gestoras.",
+          "nota": "Ref. BOE-A-2009-15442 (vigencia 2009-10-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Procedimiento administrativo de revisión de las altas médicas expedidas en los procesos de incapacidad temporal.",
+          "nota": "Redacción anterior:",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Reducciones de aportaciones empresariales a la Seguridad Social en caso de traslado de un trabajador con enfermedad profesional a un puesto compatible con su estado.",
+          "nota": "Téngase en cuenta que este artículo se deroga, con efectos de 1 de septiembre de 2023, por la disposición derogatoria única.e) del Real Decreto-ley 1/2023, de 10 de enero. Ref. BOE-A-2023-625#dd, según establece su disposición final 13.",
+          "derogado": true
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Procedimiento administrativo de determinación de la contingencia causante de los procesos de incapacidad temporal.",
+          "nota": "Se añade por la disposición final 3.4 del Real Decreto 625/2014, de 18 de julio. Ref. BOE-A-2014-7684.",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Prolongación de efectos de la incapacidad temporal y agotamiento de la misma.",
+          "nota": "Se añade por la disposición final 3.5 del Real Decreto 625/2014, de 18 de julio. Ref. BOE-A-2014-7684.",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "1430/2009",
+        "40/2007"
+      ]
+    },
+    "BOE-A-2009-15056": {
+      "idBoe": "BOE-A-2009-15056",
+      "titulo": "Real Decreto 1381/2009, de 28 de agosto, por el que se establecen los requisitos para la fabricación y comercialización de los generadores de aerosoles.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20090828",
+      "fechaPublicacion": "20090923",
+      "fechaActualizacionBoe": "20251219T120434Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20100429",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2009/08/28/1381",
+      "indiceScript": "leyes/BOE-A-2009-15056/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 7,
+      "totalBloques": 1,
+      "articulosConHistorial": 1,
+      "modificadosUltimaPasada": 7,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2009-15056 (vigencia 2010-04-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Definición de generador de aerosol.",
+          "nota": "Ref. BOE-A-2009-15056 (vigencia 2010-04-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Ámbito de aplicación.",
+          "nota": "Ref. BOE-A-2009-15056 (vigencia 2010-04-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Marcado.",
+          "nota": "Ref. BOE-A-2009-15056 (vigencia 2010-04-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Comercialización.",
+          "nota": "Ref. BOE-A-2009-15056 (vigencia 2010-04-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Etiquetado.",
+          "nota": "Se modifica el apartado 1 por el artículo único.1 del Real Decreto 473/2014, de 13 de junio. Ref. BOE-A-2014-6798.",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Otras marcas.",
+          "nota": "Ref. BOE-A-2009-15056 (vigencia 2010-04-29)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "1381/2009"
+      ]
+    },
+    "BOE-A-2009-14828": {
+      "idBoe": "BOE-A-2009-14828",
+      "titulo": "Real Decreto 1376/2009, de 28 de agosto, por el que se establecen dos certificados de profesionalidad de la familia profesional Marítimo pesquera que se incluyen en el Repertorio Nacional de certificados de profesionalidad.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20090828",
+      "fechaPublicacion": "20090919",
+      "fechaActualizacionBoe": "20251219T120432Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20090920",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2009/08/28/1376",
+      "indiceScript": "leyes/BOE-A-2009-14828/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 10,
+      "totalBloques": 1,
+      "articulosConHistorial": 6,
+      "modificadosUltimaPasada": 10,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto y ámbito de aplicación.",
+          "nota": "Ref. BOE-A-2009-14828 (vigencia 2009-09-20)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Certificados de Profesionalidad que se establecen.",
+          "nota": "Ref. BOE-A-2009-14828 (vigencia 2009-09-20)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Estructura y contenido.",
+          "nota": "Ref. BOE-A-2009-14828 (vigencia 2009-09-20)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Requisitos de acceso a la formación de los certificados de profesionalidad.",
+          "nota": "Se modifica por el art. 4.1 del Real Decreto 189/2013, de 15 de marzo. Ref. BOE-A-2013-3092",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Módulo de formación práctica en centros de trabajo.",
+          "nota": "Se suprime por el art. 2.2 del Real Decreto 1675/2010, de 10 de diciembre. Ref. BOE-A-2010-20148",
+          "derogado": true
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Formadores.",
+          "nota": "Se modifica el apartado 4 por el art. 2.1 del Real Decreto 189/2013, de 15 de marzo. Ref. BOE-A-2013-3092",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Contratos para la formación y el aprendizaje.",
+          "nota": "Se modifica por el art. 2.2 del Real Decreto 189/2013, de 15 de marzo. Ref. BOE-A-2013-3092",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Formación mediante teleformación.",
+          "nota": "Se modifica por el art. 2.3 del Real Decreto 189/2013, de 15 de marzo. Ref. BOE-A-2013-3092",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Centros autorizados para su impartición.",
+          "nota": "Se modifica por el art. 2.4 del Real Decreto 189/2013, de 15 de marzo. Ref. BOE-A-2013-3092",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Articulo 10. Correspondencia con los títulos de formación profesional.",
+          "nota": "Ref. BOE-A-2009-14828 (vigencia 2009-09-20)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "1376/2009"
+      ]
+    },
+    "BOE-A-2009-14788": {
+      "idBoe": "BOE-A-2009-14788",
+      "titulo": "Real Decreto 1373/2009, de 28 de agosto, por el que se aprueba el Reglamento General de la Ley 33/2003, de 3 de noviembre, del Patrimonio de las Administraciones Públicas.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20090828",
+      "fechaPublicacion": "20090918",
+      "fechaActualizacionBoe": "20251219T120431Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20091018",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2009/08/28/1373",
+      "indiceScript": "leyes/BOE-A-2009-14788/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 144,
+      "totalBloques": 9,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 144,
+      "ultimosCambios": [
+        {
+          "slug": "articulo-unico-aprobacion-del-reglamento-general-de-la-ley-d",
+          "titulo": "Artículo único. Aprobación del Reglamento general de la Ley del Patrimonio de las Administraciones Públicas.",
+          "nota": "Ref. BOE-A-2009-14788 (vigencia 2009-10-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto del reglamento.",
+          "nota": "Ref. BOE-A-2009-14788 (vigencia 2009-10-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Ámbito de aplicación.",
+          "nota": "Ref. BOE-A-2009-14788 (vigencia 2009-10-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Referencias a la Ley del Patrimonio de las Administraciones Públicas.",
+          "nota": "Ref. BOE-A-2009-14788 (vigencia 2009-10-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Normativa aplicable.",
+          "nota": "Ref. BOE-A-2009-14788 (vigencia 2009-10-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Inicio del procedimiento.",
+          "nota": "Ref. BOE-A-2009-14788 (vigencia 2009-10-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Deber de comunicación.",
+          "nota": "Ref. BOE-A-2009-14788 (vigencia 2009-10-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Denuncia.",
+          "nota": "Ref. BOE-A-2009-14788 (vigencia 2009-10-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Tramitación.",
+          "nota": "Ref. BOE-A-2009-14788 (vigencia 2009-10-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Entrega de los bienes.",
+          "nota": "Ref. BOE-A-2009-14788 (vigencia 2009-10-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Administración de los bienes y derechos.",
+          "nota": "Ref. BOE-A-2009-14788 (vigencia 2009-10-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Excepción de venta de bienes del caudal hereditario.",
+          "nota": "Ref. BOE-A-2009-14788 (vigencia 2009-10-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Enajenación de bienes y derechos.",
+          "nota": "Ref. BOE-A-2009-14788 (vigencia 2009-10-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Cuenta general del abintestato.",
+          "nota": "Ref. BOE-A-2009-14788 (vigencia 2009-10-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Distribución del caudal hereditario.",
+          "nota": "Ref. BOE-A-2009-14788 (vigencia 2009-10-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Abintestatos acaecidos fuera del territorio nacional.",
+          "nota": "Ref. BOE-A-2009-14788 (vigencia 2009-10-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Informe previo a las adjudicaciones de bienes o derechos.",
+          "nota": "Ref. BOE-A-2009-14788 (vigencia 2009-10-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Adjudicaciones en procedimientos de apremio administrativo.",
+          "nota": "Ref. BOE-A-2009-14788 (vigencia 2009-10-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Adjudicaciones en procedimientos judiciales.",
+          "nota": "Ref. BOE-A-2009-14788 (vigencia 2009-10-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Actuaciones posteriores a la adjudicación.",
+          "nota": "Ref. BOE-A-2009-14788 (vigencia 2009-10-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Bienes procedentes de adjudicaciones por infracción administrativa de contrabando.",
+          "nota": "Ref. BOE-A-2009-14788 (vigencia 2009-10-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Gestión y Administración.",
+          "nota": "Ref. BOE-A-2009-14788 (vigencia 2009-10-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Capacidad y competencia.",
+          "nota": "Ref. BOE-A-2009-14788 (vigencia 2009-10-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Objeto.",
+          "nota": "Ref. BOE-A-2009-14788 (vigencia 2009-10-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Formalización y gastos.",
+          "nota": "Ref. BOE-A-2009-14788 (vigencia 2009-10-18)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "1373/2009",
+        "33/2003"
+      ]
+    },
+    "BOE-A-2009-13988": {
+      "idBoe": "BOE-A-2009-13988",
+      "titulo": "Ley 8/2009, de 28 de agosto, de financiación de la Corporación de Radio y Televisión Española.",
+      "rango": "Ley",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20090828",
+      "fechaPublicacion": "20090831",
+      "fechaActualizacionBoe": "20251219T120422Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20090901",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/l/2009/08/28/8",
+      "indiceScript": "leyes/BOE-A-2009-13988/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 9,
+      "totalBloques": 5,
+      "articulosConHistorial": 6,
+      "modificadosUltimaPasada": 9,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2009-13988 (vigencia 2009-09-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Financiación.",
+          "nota": "Se modifica el apartado 1 por la disposición final 4.1 de la Ley 13/2022, de 7 de julio. Ref. BOE-A-2022-11311#df-4",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Límites de la financiación y dimensión económica de la Corporación RTVE.",
+          "nota": "Se modifica el apartado 1 por la disposición final 4.2 de la Ley 13/2022, de 7 de julio. Ref. BOE-A-2022-11311#df-4",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Porcentaje sobre el rendimiento de la tasa sobre reserva de dominio público radioeléctrico.",
+          "nota": "Se modifica por la disposición final 4.3 de la Ley 13/2022, de 7 de julio. Ref. BOE-A-2022-11311#df-4",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Aportación a realizar por los operadores de telecomunicaciones de ámbito geográfico estatal o superior al de una Comunidad Autónoma.",
+          "nota": "Se suprime por la disposición final 4.4 de la Ley 13/2022, de 7 de julio. Ref. BOE-A-2022-11311#df-4",
+          "derogado": true
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Aportación a realizar por los prestadores del servicio de comunicación audiovisual televisivo y por los prestadores del servicio de intercambio de vídeos a través de plataforma de ámbito geográfico estatal o superior al de una Comunidad Autónoma.",
+          "nota": "Se modifica por la disposición final 4.5 de la Ley 13/2022, de 7 de julio. Ref. BOE-A-2022-11311#df-4",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Ingresos derivados de la actividad.",
+          "nota": "Se modifica por la disposición final 4.6 de la Ley 13/2022, de 7 de julio. Ref. BOE-A-2022-11311#df-4",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Fondo de reserva.",
+          "nota": "Ref. BOE-A-2009-13988 (vigencia 2009-09-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Obligaciones adicionales de servicio público.",
+          "nota": "Ref. BOE-A-2009-13988 (vigencia 2009-09-01)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 3,
+      "alias": [
+        "8/2009"
+      ]
+    },
+    "BOE-A-2009-12937": {
+      "idBoe": "BOE-A-2009-12937",
+      "titulo": "Real Decreto 1221/2009, de 17 de julio, por el que se establecen normas básicas de ordenación de las explotaciones de ganado porcino extensivo y por el que se modifica el Real Decreto 1547/2004, de 25 de junio, por el que se establecen las normas de ordenación de las explotaciones cunícolas.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20090717",
+      "fechaPublicacion": "20090804",
+      "fechaActualizacionBoe": "20251219T120414Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20090805",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2009/07/17/1221",
+      "indiceScript": "leyes/BOE-A-2009-12937/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 11,
+      "totalBloques": 1,
+      "articulosConHistorial": 4,
+      "modificadosUltimaPasada": 11,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto y ámbito de aplicación.",
+          "nota": "Ref. BOE-A-2009-12937 (vigencia 2009-08-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Definiciones.",
+          "nota": "Ref. BOE-A-2009-12937 (vigencia 2009-08-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Clasificación de las explotaciones porcinas extensivas.",
+          "nota": "Redacción anterior:",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Condiciones mínimas de las explotaciones porcinas extensivas.",
+          "nota": "Se modifica el apartado 1 por el art. único.2 del Real Decreto 1089/2010, de 3 de septiembre. Ref. BOE-A-2010-13705.",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Identificación de los animales.",
+          "nota": "Ref. BOE-A-2009-12937 (vigencia 2009-08-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Libro de registro de explotación.",
+          "nota": "Ref. BOE-A-2009-12937 (vigencia 2009-08-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Registro de explotaciones.",
+          "nota": "Ref. BOE-A-2009-12937 (vigencia 2009-08-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Obligaciones de los titulares.",
+          "nota": "Se modifica la letra c) del apartado 2 por la disposición final 1.2 del Real Decreto 306/2020, de 11 de febrero. Ref. BOE-A-2020-2110#df",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Autorización de nuevas explotaciones, ampliación o cambio de orientación zootécnica de las explotaciones existentes.",
+          "nota": "Se modifica por el art. único del Real Decreto 93/2021, de 16 de febrero. Ref. BOE-A-2021-2394",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Inspección y control.",
+          "nota": "Ref. BOE-A-2009-12937 (vigencia 2009-08-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Régimen sancionador.",
+          "nota": "Ref. BOE-A-2009-12937 (vigencia 2009-08-05)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 1,
+      "alias": [
+        "1221/2009",
+        "1547/2004"
+      ]
+    },
+    "BOE-A-2009-12206": {
+      "idBoe": "BOE-A-2009-12206",
+      "titulo": "Real Decreto 1082/2009, de 3 de julio, por el que se establecen los requisitos de sanidad animal para el movimiento de animales de explotaciones cinegéticas, de acuicultura continental y de núcleos zoológicos, así como de animales de fauna silvestre.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20090703",
+      "fechaPublicacion": "20090723",
+      "fechaActualizacionBoe": "20251219T120410Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20091023",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2009/07/03/1082",
+      "indiceScript": "leyes/BOE-A-2009-12206/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 10,
+      "totalBloques": 1,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 10,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto y ámbito de aplicación.",
+          "nota": "Ref. BOE-A-2009-12206 (vigencia 2009-10-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Definiciones.",
+          "nota": "Ref. BOE-A-2009-12206 (vigencia 2009-10-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Comunicación de enfermedades y de sospechas.",
+          "nota": "Ref. BOE-A-2009-12206 (vigencia 2009-10-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Controles y toma de muestras previos al movimiento.",
+          "nota": "Ref. BOE-A-2009-12206 (vigencia 2009-10-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Movimiento.",
+          "nota": "Ref. BOE-A-2009-12206 (vigencia 2009-10-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Libro de Registro.",
+          "nota": "Ref. BOE-A-2009-12206 (vigencia 2009-10-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Laboratorios nacionales de referencia y laboratorios autorizados.",
+          "nota": "Ref. BOE-A-2009-12206 (vigencia 2009-10-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Régimen de control oficial y deber de información.",
+          "nota": "Ref. BOE-A-2009-12206 (vigencia 2009-10-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Especies amenazadas.",
+          "nota": "Ref. BOE-A-2009-12206 (vigencia 2009-10-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Infracciones y sanciones.",
+          "nota": "Ref. BOE-A-2009-12206 (vigencia 2009-10-23)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "1082/2009"
+      ]
+    },
+    "BOE-A-2009-12751": {
+      "idBoe": "BOE-A-2009-12751",
+      "titulo": "Real Decreto 1301/2009, de 31 de julio, por el que se crea la Comisión interministerial para la designación de la sociedad gestora del Fondo de Titulización del Déficit del Sistema Eléctrico.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20090731",
+      "fechaPublicacion": "20090801",
+      "fechaActualizacionBoe": "20251219T120410Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20090802",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2009/07/31/1301",
+      "indiceScript": "leyes/BOE-A-2009-12751/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 7,
+      "totalBloques": 1,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 7,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Creación y adscripción.",
+          "nota": "Ref. BOE-A-2009-12751 (vigencia 2009-08-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Composición.",
+          "nota": "Ref. BOE-A-2009-12751 (vigencia 2009-08-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Funciones.",
+          "nota": "Redactadas las letras a) y b) conforme a la corrección de errores publicada en BOE núm. 196, de 14 de agosto de 2009. Ref. BOE-A-2009-13485",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Funcionamiento.",
+          "nota": "Ref. BOE-A-2009-12751 (vigencia 2009-08-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Participación y colaboración con la comisión.",
+          "nota": "Redactado conforme a la corrección de errores publicada en BOE núm. 196, de 14 de agosto de 2009. Ref. BOE-A-2009-13485",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Asesoramiento técnico.",
+          "nota": "Ref. BOE-A-2009-12751 (vigencia 2009-08-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Extinción de la comisión.",
+          "nota": "Ref. BOE-A-2009-12751 (vigencia 2009-08-02)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "1301/2009"
+      ]
+    },
+    "BOE-A-2009-12205": {
+      "idBoe": "BOE-A-2009-12205",
+      "titulo": "Real Decreto 1036/2009, de 29 de junio, por el que se crea la Orden Civil del Mérito Medioambiental.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20090629",
+      "fechaPublicacion": "20090723",
+      "fechaActualizacionBoe": "20251219T120409Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20090724",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2009/06/29/1036",
+      "indiceScript": "leyes/BOE-A-2009-12205/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 3,
+      "totalBloques": 1,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 3,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Orden Civil del Mérito Medioambiental.",
+          "nota": "Ref. BOE-A-2009-12205 (vigencia 2009-07-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Categorías.",
+          "nota": "Ref. BOE-A-2009-12205 (vigencia 2009-07-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Concesión.",
+          "nota": "Ref. BOE-A-2009-12205 (vigencia 2009-07-24)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "1036/2009"
+      ]
+    },
+    "BOE-A-2009-12002": {
+      "idBoe": "BOE-A-2009-12002",
+      "titulo": "Real Decreto 1015/2009, de 19 de junio, por el que se regula la disponibilidad de medicamentos en situaciones especiales.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20090619",
+      "fechaPublicacion": "20090720",
+      "fechaActualizacionBoe": "20251219T120405Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20090721",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2009/06/19/1015",
+      "indiceScript": "leyes/BOE-A-2009-12002/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 22,
+      "totalBloques": 4,
+      "articulosConHistorial": 1,
+      "modificadosUltimaPasada": 22,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto y ámbito de aplicación.",
+          "nota": "Ref. BOE-A-2009-12002 (vigencia 2009-07-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Definiciones.",
+          "nota": "Ref. BOE-A-2009-12002 (vigencia 2009-07-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Garantías de transparencia.",
+          "nota": "Ref. BOE-A-2009-12002 (vigencia 2009-07-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Cobertura de responsabilidad.",
+          "nota": "Ref. BOE-A-2009-12002 (vigencia 2009-07-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Importaciones.",
+          "nota": "Ref. BOE-A-2009-12002 (vigencia 2009-07-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Presentación telemática de las solicitudes.",
+          "nota": "Ref. BOE-A-2009-12002 (vigencia 2009-07-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Acceso al uso compasivo de medicamentos en investigación.",
+          "nota": "Ref. BOE-A-2009-12002 (vigencia 2009-07-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Procedimiento para la autorización de acceso individualizado.",
+          "nota": "Ref. BOE-A-2009-12002 (vigencia 2009-07-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Autorización temporal de utilización de medicamentos en investigación al margen de un ensayo clínico.",
+          "nota": "Ref. BOE-A-2009-12002 (vigencia 2009-07-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Actuaciones de la Agencia.",
+          "nota": "Ref. BOE-A-2009-12002 (vigencia 2009-07-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Obligaciones del médico responsable del tratamiento y de la dirección del centro hospitalario.",
+          "nota": "Se modifica el apartado 1.c) por la disposición final 1 del Real Decreto 577/2013, de 26 de julio. Ref. BOE-A-2013-8191#dfprimera.",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Obligaciones del promotor de los ensayos clínicos o solicitante de la autorización de comercialización.",
+          "nota": "Ref. BOE-A-2009-12002 (vigencia 2009-07-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Requisitos para el acceso a medicamentos en condiciones diferentes a las autorizadas en España.",
+          "nota": "Ref. BOE-A-2009-12002 (vigencia 2009-07-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Actuaciones de la Agencia.",
+          "nota": "Ref. BOE-A-2009-12002 (vigencia 2009-07-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Obligaciones del médico responsable del tratamiento.",
+          "nota": "Ref. BOE-A-2009-12002 (vigencia 2009-07-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Obligaciones del titular de la autorización de comercialización del medicamento.",
+          "nota": "Ref. BOE-A-2009-12002 (vigencia 2009-07-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Requisitos para solicitar la autorización del uso de medicamentos no autorizados en España pero sí en otros países.",
+          "nota": "Ref. BOE-A-2009-12002 (vigencia 2009-07-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Procedimiento para el acceso individualizado a medicamentos no autorizados en España.",
+          "nota": "Ref. BOE-A-2009-12002 (vigencia 2009-07-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Procedimiento para el acceso a medicamentos no autorizados en España a través de un protocolo de utilización.",
+          "nota": "Ref. BOE-A-2009-12002 (vigencia 2009-07-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Actuaciones de la Agencia.",
+          "nota": "Ref. BOE-A-2009-12002 (vigencia 2009-07-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Obligaciones del médico.",
+          "nota": "Ref. BOE-A-2009-12002 (vigencia 2009-07-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Articulo 22. Obligaciones del titular de la autorización de comercialización.",
+          "nota": "Ref. BOE-A-2009-12002 (vigencia 2009-07-21)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "1015/2009"
+      ]
+    },
+    "BOE-A-2009-11932": {
+      "idBoe": "BOE-A-2009-11932",
+      "titulo": "Real Decreto 1085/2009, de 3 de julio, por el que se aprueba el Reglamento sobre instalación y utilización de aparatos de rayos X con fines de diagnóstico médico.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20090703",
+      "fechaPublicacion": "20090718",
+      "fechaActualizacionBoe": "20251219T120404Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20090719",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2009/07/03/1085",
+      "indiceScript": "leyes/BOE-A-2009-11932/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 30,
+      "totalBloques": 2,
+      "articulosConHistorial": 1,
+      "modificadosUltimaPasada": 30,
+      "ultimosCambios": [
+        {
+          "slug": "articulo-unico-aprobacion-del-reglamento-sobre-instalacion-y",
+          "titulo": "Artículo único. Aprobación del Reglamento sobre instalación y utilización de aparatos de rayos X con fines de diagnóstico médico.",
+          "nota": "Ref. BOE-A-2009-11932 (vigencia 2009-07-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto y ámbito de aplicación.",
+          "nota": "Ref. BOE-A-2009-11932 (vigencia 2009-07-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Definiciones.",
+          "nota": "Ref. BOE-A-2009-11932 (vigencia 2009-07-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Autoridades y competencias.",
+          "nota": "Ref. BOE-A-2009-11932 (vigencia 2009-07-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Coordinación de registros.",
+          "nota": "Ref. BOE-A-2009-11932 (vigencia 2009-07-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Informe, inspección y control del Consejo de Seguridad Nuclear.",
+          "nota": "Ref. BOE-A-2009-11932 (vigencia 2009-07-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Responsabilidad del titular de la instalación de rayos X con fines de diagnóstico médico.",
+          "nota": "Ref. BOE-A-2009-11932 (vigencia 2009-07-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Requisitos de los equipos.",
+          "nota": "Ref. BOE-A-2009-11932 (vigencia 2009-07-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Actividades reguladas.",
+          "nota": "Ref. BOE-A-2009-11932 (vigencia 2009-07-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Autorización.",
+          "nota": "Ref. BOE-A-2009-11932 (vigencia 2009-07-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Inscripción en el registro.",
+          "nota": "Ref. BOE-A-2009-11932 (vigencia 2009-07-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Obligaciones que entraña la autorización.",
+          "nota": "Ref. BOE-A-2009-11932 (vigencia 2009-07-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Declaración de instalaciones.",
+          "nota": "Se modifican los apartados 4 y 5 por la disposición final 1 del Real Decreto 1029/2022, de 20 de diciembre. Ref. BOE-A-2022-21682#df",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Declaración de modificación y baja de instalaciones.",
+          "nota": "Ref. BOE-A-2009-11932 (vigencia 2009-07-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Cambio de titularidad y notificación de cese.",
+          "nota": "Ref. BOE-A-2009-11932 (vigencia 2009-07-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Registro e inscripción.",
+          "nota": "Ref. BOE-A-2009-11932 (vigencia 2009-07-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Especificación de diseño de las instalaciones.",
+          "nota": "Ref. BOE-A-2009-11932 (vigencia 2009-07-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Clasificación de las instalaciones de rayos X de diagnóstico médico.",
+          "nota": "Ref. BOE-A-2009-11932 (vigencia 2009-07-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Obligaciones del titular de la instalación.",
+          "nota": "Ref. BOE-A-2009-11932 (vigencia 2009-07-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Programa de Protección Radiológica.",
+          "nota": "Ref. BOE-A-2009-11932 (vigencia 2009-07-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Encomienda de funciones en materia de protección radiológica.",
+          "nota": "Ref. BOE-A-2009-11932 (vigencia 2009-07-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Retirada de equipos.",
+          "nota": "Ref. BOE-A-2009-11932 (vigencia 2009-07-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Capacitación del personal que opera las instalaciones de rayos X de diagnóstico médico.",
+          "nota": "Ref. BOE-A-2009-11932 (vigencia 2009-07-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Acreditación de la capacitación.",
+          "nota": "Ref. BOE-A-2009-11932 (vigencia 2009-07-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Actividades reguladas.",
+          "nota": "Ref. BOE-A-2009-11932 (vigencia 2009-07-19)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "1085/2009"
+      ]
+    },
+    "BOE-A-2009-10751": {
+      "idBoe": "BOE-A-2009-10751",
+      "titulo": "Ley 5/2009, de 29 de junio, por la que se modifican la Ley 24/1988, de 28 de julio, del mercado de valores, la Ley 26/1988, de 29 de julio, sobre disciplina e intervención de las entidades de crédito y el texto refundido de la Ley de ordenación y supervisión de los seguros privados, aprobado por Real Decreto Legislativo 6/2004, de 29 de octubre, para la reforma del régimen de participaciones significativas en empresas de servicios de inversión, en entidades de crédito y en entidades aseguradoras.",
+      "rango": "Ley",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20090629",
+      "fechaPublicacion": "20090630",
+      "fechaActualizacionBoe": "20251219T120401Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20090701",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/l/2009/06/29/5",
+      "indiceScript": "leyes/BOE-A-2009-10751/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 3,
+      "totalBloques": 1,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 3,
+      "ultimosCambios": [
+        {
+          "slug": "articulo-primero-modificacion-de-la-ley-24-1988-de-28-de-jul",
+          "titulo": "Artículo primero. Modificación de la Ley 24/1988, de 28 de julio, del Mercado de Valores.",
+          "nota": "Ref. BOE-A-2009-10751 (vigencia 2009-07-01)",
+          "derogado": false
+        },
+        {
+          "slug": "articulo-segundo-modificacion-de-la-ley-26-1988-de-29-de-jul",
+          "titulo": "Artículo segundo. Modificación de la Ley 26/1988, de 29 de julio, sobre Disciplina e Intervención de las Entidades de Crédito.",
+          "nota": "Ref. BOE-A-2009-10751 (vigencia 2009-07-01)",
+          "derogado": false
+        },
+        {
+          "slug": "articulo-tercero-modificacion-del-texto-refundido-de-la-ley-",
+          "titulo": "Artículo tercero. Modificación del Texto Refundido de la Ley de ordenación y supervisión de los seguros privados, aprobado por el Real Decreto Legislativo 6/2004, de 29 de octubre.",
+          "nota": "Ref. BOE-A-2009-10751 (vigencia 2009-07-01)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 1,
+      "alias": [
+        "5/2009",
+        "24/1988",
+        "26/1988",
+        "6/2004"
+      ]
+    },
+    "BOE-A-2009-10220": {
+      "idBoe": "BOE-A-2009-10220",
+      "titulo": "Real Decreto 1011/2009, de 19 de junio, por el que se regula la Oficina de Cambios de Suministrador.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20090619",
+      "fechaPublicacion": "20090620",
+      "fechaActualizacionBoe": "20251219T120358Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20090621",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2009/06/19/1011",
+      "indiceScript": "leyes/BOE-A-2009-10220/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 11,
+      "totalBloques": 1,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 11,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Naturaleza.",
+          "nota": "Ref. BOE-A-2009-10220 (vigencia 2009-06-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Composición.",
+          "nota": "Ref. BOE-A-2009-10220 (vigencia 2009-06-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Funciones.",
+          "nota": "Ref. BOE-A-2009-10220 (vigencia 2009-06-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Discrepancias, sugerencias u observaciones.",
+          "nota": "Ref. BOE-A-2009-10220 (vigencia 2009-06-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Acceso gratuito y telemático.",
+          "nota": "Ref. BOE-A-2009-10220 (vigencia 2009-06-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Resolución de discrepancias sobre la clase o contenido de la información que ha de suministrarse.",
+          "nota": "Ref. BOE-A-2009-10220 (vigencia 2009-06-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Junta general.",
+          "nota": "Ref. BOE-A-2009-10220 (vigencia 2009-06-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Consejo de Administración.",
+          "nota": "Ref. BOE-A-2009-10220 (vigencia 2009-06-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Financiación de la Oficina.",
+          "nota": "Ref. BOE-A-2009-10220 (vigencia 2009-06-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Centro de información sobre el cambio de suministrador.",
+          "nota": "Ref. BOE-A-2009-10220 (vigencia 2009-06-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Comisión Nacional de Energía.",
+          "nota": "Ref. BOE-A-2009-10220 (vigencia 2009-06-21)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "1011/2009"
+      ]
+    },
+    "BOE-A-2009-10221": {
+      "idBoe": "BOE-A-2009-10221",
+      "titulo": "Real Decreto 948/2009, de 5 de junio, por el que se determinan la composición, las funciones y las normas de funcionamiento del Consejo Estatal para el Patrimonio Natural y la Biodiversidad.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20090605",
+      "fechaPublicacion": "20090620",
+      "fechaActualizacionBoe": "20251219T120358Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20090621",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2009/06/05/948",
+      "indiceScript": "leyes/BOE-A-2009-10221/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 6,
+      "totalBloques": 1,
+      "articulosConHistorial": 2,
+      "modificadosUltimaPasada": 6,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2009-10221 (vigencia 2009-06-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Funciones.",
+          "nota": "Se modifican las letras a) y m) y se añade la n) y ñ) por el art. 2.1 del Real Decreto 105/2025, de 18 de febrero. Ref. BOE-A-2025-4822",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Composición.",
+          "nota": "Se modifica el párrafo final por el art. 2.2 del Real Decreto 105/2025, de 18 de febrero. Ref. BOE-A-2025-4822",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Nombramiento y mandato.",
+          "nota": "Ref. BOE-A-2009-10221 (vigencia 2009-06-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Secretaría del Consejo.",
+          "nota": "Ref. BOE-A-2009-10221 (vigencia 2009-06-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Régimen de funcionamiento.",
+          "nota": "Ref. BOE-A-2009-10221 (vigencia 2009-06-21)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "948/2009"
+      ]
+    },
+    "BOE-A-2009-9973": {
+      "idBoe": "BOE-A-2009-9973",
+      "titulo": "Ley 4/2009, de 15 de junio, de control de precursores de drogas.",
+      "rango": "Ley",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20090615",
+      "fechaPublicacion": "20090616",
+      "fechaActualizacionBoe": "20251219T120356Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20090617",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/l/2009/06/15/4",
+      "indiceScript": "leyes/BOE-A-2009-9973/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 21,
+      "totalBloques": 3,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 21,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2009-9973 (vigencia 2009-06-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Autoridades competentes.",
+          "nota": "Ref. BOE-A-2009-9973 (vigencia 2009-06-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Registros de Operadores.",
+          "nota": "Ref. BOE-A-2009-9973 (vigencia 2009-06-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Licencias de actividad.",
+          "nota": "Ref. BOE-A-2009-9973 (vigencia 2009-06-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Infracciones en materia de precursores de drogas.",
+          "nota": "Ref. BOE-A-2009-9973 (vigencia 2009-06-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Infracciones leves.",
+          "nota": "Ref. BOE-A-2009-9973 (vigencia 2009-06-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Infracciones graves.",
+          "nota": "Ref. BOE-A-2009-9973 (vigencia 2009-06-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Infracciones muy graves.",
+          "nota": "Ref. BOE-A-2009-9973 (vigencia 2009-06-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Concurso con otros procedimientos.",
+          "nota": "Ref. BOE-A-2009-9973 (vigencia 2009-06-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Prescripción de infracciones.",
+          "nota": "Ref. BOE-A-2009-9973 (vigencia 2009-06-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Sanciones por infracciones leves.",
+          "nota": "Ref. BOE-A-2009-9973 (vigencia 2009-06-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Sanciones por infracciones graves.",
+          "nota": "Ref. BOE-A-2009-9973 (vigencia 2009-06-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Sanciones por infracciones muy graves.",
+          "nota": "Ref. BOE-A-2009-9973 (vigencia 2009-06-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Graduación de las sanciones.",
+          "nota": "Ref. BOE-A-2009-9973 (vigencia 2009-06-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Prescripción de las sanciones.",
+          "nota": "Ref. BOE-A-2009-9973 (vigencia 2009-06-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Competencia para la imposición de sanciones.",
+          "nota": "Ref. BOE-A-2009-9973 (vigencia 2009-06-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Instrucción del procedimiento.",
+          "nota": "Ref. BOE-A-2009-9973 (vigencia 2009-06-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Adopción de medidas provisionales.",
+          "nota": "Ref. BOE-A-2009-9973 (vigencia 2009-06-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Comiso y enajenación cautelar.",
+          "nota": "Ref. BOE-A-2009-9973 (vigencia 2009-06-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Ejecución de las sanciones.",
+          "nota": "Ref. BOE-A-2009-9973 (vigencia 2009-06-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Publicidad de las sanciones.",
+          "nota": "Ref. BOE-A-2009-9973 (vigencia 2009-06-17)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 3,
+      "alias": [
+        "4/2009"
+      ]
+    },
+    "BOE-A-2009-9837": {
+      "idBoe": "BOE-A-2009-9837",
+      "titulo": "Real Decreto 972/2009, de 12 de junio, por el que se dispone la formación del Censo Agrario de 2009.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20090612",
+      "fechaPublicacion": "20090613",
+      "fechaActualizacionBoe": "20251219T120355Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20090614",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2009/06/12/972",
+      "indiceScript": "leyes/BOE-A-2009-9837/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 4,
+      "totalBloques": 1,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 4,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Realización del Censo Agrario 2009.",
+          "nota": "Ref. BOE-A-2009-9837 (vigencia 2009-06-14)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Colaboración de otras Administraciones.",
+          "nota": "Ref. BOE-A-2009-9837 (vigencia 2009-06-14)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Trabajos previos del Censo Agrario.",
+          "nota": "Ref. BOE-A-2009-9837 (vigencia 2009-06-14)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Costes económicos.",
+          "nota": "Ref. BOE-A-2009-9837 (vigencia 2009-06-14)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "972/2009"
+      ]
+    },
+    "BOE-A-2009-9481": {
+      "idBoe": "BOE-A-2009-9481",
+      "titulo": "Real Decreto 818/2009, de 8 de mayo, por el que se aprueba el Reglamento General de Conductores.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20090508",
+      "fechaPublicacion": "20090608",
+      "fechaActualizacionBoe": "20251219T120350Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20091208",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2009/05/08/818",
+      "indiceScript": "leyes/BOE-A-2009-9481/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 80,
+      "totalBloques": 6,
+      "articulosConHistorial": 23,
+      "modificadosUltimaPasada": 80,
+      "ultimosCambios": [
+        {
+          "slug": "articulo-unico-aprobacion-del-reglamento-general-de-conducto",
+          "titulo": "Artículo único. Aprobación del Reglamento General de Conductores.",
+          "nota": "Ref. BOE-A-2009-9481 (vigencia 2009-12-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. El permiso y la licencia de conducción.",
+          "nota": "Ref. BOE-A-2009-9481 (vigencia 2009-12-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Competencia para expedir los permisos y las licencias de conducción.",
+          "nota": "Ref. BOE-A-2009-9481 (vigencia 2009-12-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Deberes de los titulares de un permiso o de una licencia de conducción.",
+          "nota": "Ref. BOE-A-2009-9481 (vigencia 2009-12-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Clases de permiso de conducción y edad requerida para obtenerlo.",
+          "nota": "Se modifica el apartado 2 por el art. único.1 del Real Decreto 971/2020, de 10 de noviembre. Ref. BOE-A-2020-13970",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Condiciones de expedición de los permisos de conducción.",
+          "nota": "Se modifica el primer párrafo del apartado 7 y se suprimen los apartados 10 y 11 por el art. único.2 del Real Decreto 971/2020, de 10 de noviembre. Ref. BOE-A-2020-13970",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Clases de licencia de conducción y edad requerida para obtenerla.",
+          "nota": "Ref. BOE-A-2009-9481 (vigencia 2009-12-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Requisitos para obtener un permiso o una licencia de conducción.",
+          "nota": "Se modifica el apartado 1.f) por el art. único.3 del Real Decreto 1055/2015, de 20 de noviembre. Ref. BOE-A-2015-12572.",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Solicitud del permiso o de la licencia de conducción. Documentación a presentar.",
+          "nota": "Ref. BOE-A-2009-9481 (vigencia 2009-12-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Modelo del permiso y de la licencia de conducción.",
+          "nota": "Ref. BOE-A-2009-9481 (vigencia 2009-12-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Variación de datos.",
+          "nota": "Ref. BOE-A-2009-9481 (vigencia 2009-12-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Duplicados.",
+          "nota": "Ref. BOE-A-2009-9481 (vigencia 2009-12-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Vigencia del permiso y de la licencia de conducción.",
+          "nota": "Se modifica el apartado 1 por el art. único.4 del Real Decreto 1055/2015, de 20 de noviembre. Ref. BOE-A-2015-12572.",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Solicitud de prórroga de la vigencia.",
+          "nota": "Ref. BOE-A-2009-9481 (vigencia 2009-12-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Actuación de la Jefatura Provincial de Tráfico.",
+          "nota": "Ref. BOE-A-2009-9481 (vigencia 2009-12-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Validez del permiso de conducción en España.",
+          "nota": "Se suprime el apartado 5 por el art. único.5 del Real Decreto 1055/2015, de 20 de noviembre. Ref. BOE-A-2015-12572.",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Inscripción de los permisos de conducción en el Registro de Conductores e Infractores.",
+          "nota": "Ref. BOE-A-2009-9481 (vigencia 2009-12-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Sustitución del permiso en caso de sustracción, extravío o deterioro del original por el correspondiente español.",
+          "nota": "Ref. BOE-A-2009-9481 (vigencia 2009-12-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Canje del permiso por otro español equivalente.",
+          "nota": "Ref. BOE-A-2009-9481 (vigencia 2009-12-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Canje de oficio.",
+          "nota": "Ref. BOE-A-2009-9481 (vigencia 2009-12-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Remisión del permiso canjeado.",
+          "nota": "Ref. BOE-A-2009-9481 (vigencia 2009-12-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Permisos válidos para conducir en España.",
+          "nota": "Ref. BOE-A-2009-9481 (vigencia 2009-12-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Canje de los permisos de conducción por su equivalente español.",
+          "nota": "Ref. BOE-A-2009-9481 (vigencia 2009-12-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Procedimiento para solicitar el canje de los permisos de conducción por su permiso equivalente español.",
+          "nota": "Ref. BOE-A-2009-9481 (vigencia 2009-12-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Obtención de permiso de conducción español.",
+          "nota": "Ref. BOE-A-2009-9481 (vigencia 2009-12-08)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "818/2009"
+      ]
+    },
+    "BOE-A-2009-9043": {
+      "idBoe": "BOE-A-2009-9043",
+      "titulo": "Real Decreto 862/2009, de 14 de mayo, por el que se aprueban las normas técnicas de diseño y operación de aeródromos de uso público y se regula la certificación de los aeropuertos de competencia del Estado.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20090514",
+      "fechaPublicacion": "20090601",
+      "fechaActualizacionBoe": "20251219T120348Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20090602",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2009/05/14/862",
+      "indiceScript": "leyes/BOE-A-2009-9043/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 30,
+      "totalBloques": 2,
+      "articulosConHistorial": 22,
+      "modificadosUltimaPasada": 30,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Normas técnicas de diseño y operación de aeródromos de uso público.",
+          "nota": "Se modifican los apartados 2 y 3 por el artículo 1.1 y 1.2 del Real Decreto 217/2014, de 28 de marzo. Ref. BOE-A-2014-3958.",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Reglamento de certificación y verificación de aeropuertos y otros aeródromos de uso público.",
+          "nota": "Se añade por la disposición final 1.3 del Real Decreto 1189/2011, de 19 de agosto. Ref. BOE-A-2011-14118.",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Flexibilidad de uso en los aeródromos de uso público y adecuación de operaciones y usos según periodos de tiempo.",
+          "nota": "Se añade por el artículo 1.3 del Real Decreto 217/2014, de 28 de marzo. Ref. BOE-A-2014-3958.",
+          "derogado": false
+        },
+        {
+          "slug": "art-1-2",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Se modifica por la disposición final 1.7 del Real Decreto 1189/2011, de 19 de agosto. Ref. BOE-A-2011-14118",
+          "derogado": false
+        },
+        {
+          "slug": "art-2-2",
+          "titulo": "Artículo 2. Ámbito de aplicación.",
+          "nota": "Se modifica por la disposición final 1.7 del Real Decreto 1189/2011, de 19 de agosto. Ref. BOE-A-2011-14118",
+          "derogado": false
+        },
+        {
+          "slug": "art-3-2",
+          "titulo": "Artículo 3. Definiciones.",
+          "nota": "Se modifica por la disposición final 1.7 del Real Decreto 1189/2011, de 19 de agosto. Ref. BOE-A-2011-14118",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Bases aéreas y aeródromos de utilización conjunta.",
+          "nota": "Se modifica por la disposición final 1.7 del Real Decreto 1189/2011, de 19 de agosto. Ref. BOE-A-2011-14118",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Órgano competente.",
+          "nota": "Se modifica por la disposición final 1.7 del Real Decreto 1189/2011, de 19 de agosto. Ref. BOE-A-2011-14118",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Obligaciones generales del gestor certificado o verificado.",
+          "nota": "Se modifica por la disposición final 1.7 del Real Decreto 1189/2011, de 19 de agosto. Ref. BOE-A-2011-14118",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Requisitos para obtener y mantener en vigor el certificado de aeropuerto o la resolución favorable de verificación.",
+          "nota": "Se modifica por la disposición final 1.7 del Real Decreto 1189/2011, de 19 de agosto. Ref. BOE-A-2011-14118",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Exenciones.",
+          "nota": "Se modifica por la disposición final 1.7 del Real Decreto 1189/2011, de 19 de agosto. Ref. BOE-A-2011-14118",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Certificado de aeropuerto.",
+          "nota": "Se modifica por la disposición final 1.7 del Real Decreto 1189/2011, de 19 de agosto. Ref. BOE-A-2011-14118",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Eficacia del certificado.",
+          "nota": "Se modifica por la disposición final 1.7 del Real Decreto 1189/2011, de 19 de agosto. Ref. BOE-A-2011-14118",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Causas de pérdida de la eficacia del certificado de aeropuerto.",
+          "nota": "Se modifica por la disposición final 1.7 del Real Decreto 1189/2011, de 19 de agosto. Ref. BOE-A-2011-14118",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Características del manual del aeropuerto.",
+          "nota": "Se modifica por la disposición final 1.7 del Real Decreto 1189/2011, de 19 de agosto. Ref. BOE-A-2011-14118",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Estructura y contenido del manual del aeropuerto.",
+          "nota": "Se modifica por la disposición final 1.7 del Real Decreto 1189/2011, de 19 de agosto. Ref. BOE-A-2011-14118",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Formato y conservación del manual del aeropuerto.",
+          "nota": "Se modifica por la disposición final 1.7 del Real Decreto 1189/2011, de 19 de agosto. Ref. BOE-A-2011-14118",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Inicio del procedimiento de certificación.",
+          "nota": "Se modifica por la disposición final 1.7 del Real Decreto 1189/2011, de 19 de agosto. Ref. BOE-A-2011-14118",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Documentación técnica a aportar por el gestor de la infraestructura aeroportuaria.",
+          "nota": "Se modifica por la disposición final 1.7 del Real Decreto 1189/2011, de 19 de agosto. Ref. BOE-A-2011-14118",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Instrucción y resolución del expediente.",
+          "nota": "Se modifica por la disposición final 1.7 del Real Decreto 1189/2011, de 19 de agosto. Ref. BOE-A-2011-14118",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Régimen de recursos.",
+          "nota": "Se modifica por la disposición final 1.7 del Real Decreto 1189/2011, de 19 de agosto. Ref. BOE-A-2011-14118",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Suspensión, limitación y revocación del certificado de aeropuerto.",
+          "nota": "Se modifica por la disposición final 1.7 del Real Decreto 1189/2011, de 19 de agosto. Ref. BOE-A-2011-14118",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Modificación del certificado.",
+          "nota": "Se modifica por la disposición final 1.7 del Real Decreto 1189/2011, de 19 de agosto. Ref. BOE-A-2011-14118",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Resolución favorable de verificación de aeródromos de uso público.",
+          "nota": "Se modifica por la disposición final 1.7 del Real Decreto 1189/2011, de 19 de agosto. Ref. BOE-A-2011-14118",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Requisitos y procedimiento.",
+          "nota": "Se añade por la disposición final 1.7 del Real Decreto 1189/2011, de 19 de agosto. Ref. BOE-A-2011-14118",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "862/2009"
+      ]
+    },
+    "BOE-A-2009-7581": {
+      "idBoe": "BOE-A-2009-7581",
+      "titulo": "Real Decreto-ley 6/2009, de 30 de abril, por el que se adoptan determinadas medidas en el sector energético y se aprueba el bono social.",
+      "rango": "Real Decreto-ley",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20090430",
+      "fechaPublicacion": "20090507",
+      "fechaActualizacionBoe": "20251219T120340Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20090507",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rdl/2009/04/30/6",
+      "indiceScript": "leyes/BOE-A-2009-7581/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 5,
+      "totalBloques": 2,
+      "articulosConHistorial": 1,
+      "modificadosUltimaPasada": 5,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Financiación del déficit de tarifa.",
+          "nota": "Ref. BOE-A-2009-7581 (vigencia 2009-05-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Bonificación en las facturas domésticas.",
+          "nota": "Declarado inaplicable el apartado 5 por Sentencia del TS de 7 de febrero de 2012. Ref. BOE-A-2012-4184.",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Modificación de las disposiciones adicionales sexta y sexta bis de la Ley 54/1997, de 27 de noviembre, del Sector Eléctrico.",
+          "nota": "Ref. BOE-A-2009-7581 (vigencia 2009-05-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Mecanismo de registro de pre-asignación de retribución para las instalaciones del régimen especial.",
+          "nota": "Se deroga por la disposición derogatoria única.2.c) del Real Decreto-ley 9/2013, de 12 de julio. Ref. BOE-A-2013-7705.",
+          "derogado": true
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Transportista único de la red troncal de transporte primario de gas.",
+          "nota": "Ref. BOE-A-2009-7581 (vigencia 2009-05-07)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "6/2009"
+      ]
+    },
+    "BOE-A-2009-6856": {
+      "idBoe": "BOE-A-2009-6856",
+      "titulo": "Real Decreto-ley 5/2009, de 24 de abril, de medidas extraordinarias y urgentes para facilitar a las Entidades Locales el saneamiento de deudas pendientes de pago con empresas y autónomos.",
+      "rango": "Real Decreto-ley",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20090424",
+      "fechaPublicacion": "20090425",
+      "fechaActualizacionBoe": "20251219T120338Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20090426",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rdl/2009/04/24/5",
+      "indiceScript": "leyes/BOE-A-2009-6856/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 13,
+      "totalBloques": 2,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 13,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Ámbito subjetivo y objetivo de aplicación.",
+          "nota": "Ref. BOE-A-2009-6856 (vigencia 2009-04-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Importe máximo de endeudamiento.",
+          "nota": "Ref. BOE-A-2009-6856 (vigencia 2009-04-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Requisitos para concertar la operación de endeudamiento.",
+          "nota": "Ref. BOE-A-2009-6856 (vigencia 2009-04-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Plazo para concertar la operación de endeudamiento.",
+          "nota": "Ref. BOE-A-2009-6856 (vigencia 2009-04-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Plazo de amortización de la operación de endeudamiento.",
+          "nota": "Ref. BOE-A-2009-6856 (vigencia 2009-04-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Aprobación de la operación de endeudamiento: competencia.",
+          "nota": "Ref. BOE-A-2009-6856 (vigencia 2009-04-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Obligación de comunicación de la operación de endeudamiento al Ministerio de Economía y Hacienda.",
+          "nota": "Ref. BOE-A-2009-6856 (vigencia 2009-04-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Aplicación de la financiación obtenida.",
+          "nota": "Ref. BOE-A-2009-6856 (vigencia 2009-04-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Ejecución del Plan de Saneamiento Financiero.",
+          "nota": "Ref. BOE-A-2009-6856 (vigencia 2009-04-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Comunicaciones de los órganos a los que corresponde la tutela financiera.",
+          "nota": "Ref. BOE-A-2009-6856 (vigencia 2009-04-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Transmisión electrónica de la información.",
+          "nota": "Ref. BOE-A-2009-6856 (vigencia 2009-04-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Aplicación prevista en la disposición adicional cuarta del texto refundido de la Ley Reguladora de las Haciendas Locales aprobado por Real Decreto Legislativo 2/2004, de 5 de marzo.",
+          "nota": "Ref. BOE-A-2009-6856 (vigencia 2009-04-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Ámbito objetivo de aplicación de la retención a favor del Instituto de Crédito Oficial.",
+          "nota": "Ref. BOE-A-2009-6856 (vigencia 2009-04-26)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "5/2009"
+      ]
+    },
+    "BOE-A-2009-6646": {
+      "idBoe": "BOE-A-2009-6646",
+      "titulo": "Real Decreto 484/2009, de 3 de abril, por el se regula el régimen jurídico de las condecoraciones en el ámbito de las telecomunicaciones y el desarrollo de la sociedad de la información, así como su adecuación a la estructura organizativa del Ministerio de Industria, Turismo y Comercio.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20090403",
+      "fechaPublicacion": "20090422",
+      "fechaActualizacionBoe": "20251219T120336Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20090423",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2009/04/03/484",
+      "indiceScript": "leyes/BOE-A-2009-6646/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 11,
+      "totalBloques": 1,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 11,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2009-6646 (vigencia 2009-04-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Condecoraciones.",
+          "nota": "Ref. BOE-A-2009-6646 (vigencia 2009-04-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Categorías.",
+          "nota": "Ref. BOE-A-2009-6646 (vigencia 2009-04-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Descripción de las condecoraciones.",
+          "nota": "Ref. BOE-A-2009-6646 (vigencia 2009-04-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Otorgamiento.",
+          "nota": "Ref. BOE-A-2009-6646 (vigencia 2009-04-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Consejo de la Orden Civil del Mérito de telecomunicaciones y de la sociedad de la información.",
+          "nota": "Ref. BOE-A-2009-6646 (vigencia 2009-04-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Cancillería.",
+          "nota": "Ref. BOE-A-2009-6646 (vigencia 2009-04-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Criterios de valoración.",
+          "nota": "Ref. BOE-A-2009-6646 (vigencia 2009-04-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Procedimiento de concesión.",
+          "nota": "Ref. BOE-A-2009-6646 (vigencia 2009-04-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Número de concesiones.",
+          "nota": "Ref. BOE-A-2009-6646 (vigencia 2009-04-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Tratamiento y honores.",
+          "nota": "Ref. BOE-A-2009-6646 (vigencia 2009-04-23)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "484/2009"
+      ]
+    },
+    "BOE-A-2009-5131": {
+      "idBoe": "BOE-A-2009-5131",
+      "titulo": "Real Decreto 300/2009, de 6 de marzo, por el que se crean la Medalla y la Placa a la Promoción de los Valores de Igualdad.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20090306",
+      "fechaPublicacion": "20090328",
+      "fechaActualizacionBoe": "20251219T120328Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20090329",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2009/03/06/300",
+      "indiceScript": "leyes/BOE-A-2009-5131/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 6,
+      "totalBloques": 1,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 6,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Creación.",
+          "nota": "Ref. BOE-A-2009-5131 (vigencia 2009-03-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Distinciones.",
+          "nota": "Ref. BOE-A-2009-5131 (vigencia 2009-03-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Concesión.",
+          "nota": "Ref. BOE-A-2009-5131 (vigencia 2009-03-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Imposición.",
+          "nota": "Ref. BOE-A-2009-5131 (vigencia 2009-03-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Carácter de las distinciones.",
+          "nota": "Ref. BOE-A-2009-5131 (vigencia 2009-03-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Seguimiento.",
+          "nota": "Ref. BOE-A-2009-5131 (vigencia 2009-03-29)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "300/2009"
+      ]
+    },
+    "BOE-A-2009-5129": {
+      "idBoe": "BOE-A-2009-5129",
+      "titulo": "Real Decreto 361/2009, de 20 de marzo, por el que se regula la información sobre la cadena alimentaria que debe acompañar a los animales destinados a sacrificio.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20090320",
+      "fechaPublicacion": "20090328",
+      "fechaActualizacionBoe": "20251219T120327Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20090329",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2009/03/20/361",
+      "indiceScript": "leyes/BOE-A-2009-5129/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 10,
+      "totalBloques": 1,
+      "articulosConHistorial": 2,
+      "modificadosUltimaPasada": 10,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto y ámbito de aplicación.",
+          "nota": "Ref. BOE-A-2009-5129 (vigencia 2009-03-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Definiciones.",
+          "nota": "Ref. BOE-A-2009-5129 (vigencia 2009-03-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Responsabilidades de los operadores de explotaciones ganaderas. [Anexo I Parte A - III del Reglamento (CE) n.º 852/2004; Anexo II Sección III del Reglamento (CE) n.º 853/2004; Anexo I Sección I del Reglamento (CE) n.º 2074/2005].",
+          "nota": "Se modifican los apartados 3 y 4 por la disposición final 3.1 del Real Decreto 1086/2020, de 9 de diciembre. Ref. BOE-A-2020-15872#df-2",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Información sobre la cadena alimentaria. [Anexo II Sección III del Reglamento (CE) n.º 853/2004].",
+          "nota": "Ref. BOE-A-2009-5129 (vigencia 2009-03-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Responsabilidades y obligaciones de los operadores de los mataderos. [Anexo II Sección III del Reglamento (CE) n.º 853/2004].",
+          "nota": "Se modifica el apartado 4 por la disposición final 3.2 del Real Decreto 1086/2020, de 9 de diciembre. Ref. BOE-A-2020-15872#df-2",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Obligaciones de las autoridades competentes. [Anexo I Sección II Capítulo I del Reglamento (CE) n.º 2074/2005].",
+          "nota": "Ref. BOE-A-2009-5129 (vigencia 2009-03-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Verificación de la información por el veterinario oficial. [Anexo I Sección I Capítulo II Parte A y Sección II Capítulo II del Reglamento (CE) n.º 854/2004; Anexo I Sección I del Reglamento (CE) n.º 2074/2005].",
+          "nota": "Ref. BOE-A-2009-5129 (vigencia 2009-03-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Actuaciones en caso de incumplimiento. [Anexo I Sección II Capítulo II del Reglamento (CE) n.º 854/2004].",
+          "nota": "Ref. BOE-A-2009-5129 (vigencia 2009-03-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Comunicación de los resultados de la inspección. [Anexo I Sección II Capítulo I del Reglamento (CE) n.º 854/2004; Anexo I Sección II Capítulo II del Reglamento (CE) n.º 2074/2005].",
+          "nota": "Ref. BOE-A-2009-5129 (vigencia 2009-03-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Infracciones y sanciones.",
+          "nota": "Ref. BOE-A-2009-5129 (vigencia 2009-03-29)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "361/2009"
+      ]
+    },
+    "BOE-A-2009-5311": {
+      "idBoe": "BOE-A-2009-5311",
+      "titulo": "Real Decreto-ley 3/2009, de 27 de marzo, de medidas urgentes en materia tributaria, financiera y concursal ante la evolución de la situación económica.",
+      "rango": "Real Decreto-ley",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20090327",
+      "fechaPublicacion": "20090331",
+      "fechaActualizacionBoe": "20251219T120327Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20090401",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rdl/2009/03/27/3",
+      "indiceScript": "leyes/BOE-A-2009-5311/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 12,
+      "totalBloques": 3,
+      "articulosConHistorial": 7,
+      "modificadosUltimaPasada": 12,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Modificación de la Ley 2/2008, de 23 de diciembre, de Presupuestos Generales del Estado para el año 2009.",
+          "nota": "Ref. BOE-A-2009-5311 (vigencia 2009-04-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Modificación de la Ley 35/2006, de 28 de noviembre, del Impuesto sobre la Renta de las Personas Físicas, y de modificación parcial de las leyes de los Impuestos sobre Sociedades, sobre la Renta de no Residentes y sobre el Patrimonio.",
+          "nota": "Ref. BOE-A-2009-5311 (vigencia 2009-04-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Modificación del texto refundido de la Ley del Impuesto sobre Sociedades, aprobado por el Real Decreto Legislativo 4/2004, de 5 de marzo.",
+          "nota": "Ref. BOE-A-2009-5311 (vigencia 2009-04-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Condiciones básicas de la aceptación en reaseguro por parte del Consorcio de Compensación de Seguros de los riesgos del seguro de crédito asumidos por las entidades aseguradoras privadas.",
+          "nota": "Ref. BOE-A-2009-5311 (vigencia 2009-04-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Modificación del Real Decreto-ley 7/2008, de 13 de octubre, de Medidas Urgentes en Materia Económico-Financiera en relación con el Plan de Acción Concertada de los Países de la Zona Euro.",
+          "nota": "Ref. BOE-A-2009-5311 (vigencia 2009-04-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Publicidad del concurso.",
+          "nota": "Téngase en cuenta que este artículo se deroga con efectos de 1 de septiembre de 2020, por la disposición derogatoria única.2.e) del Real Decreto Legislativo 1/2020, de 5 de mayo. Ref. BOE-A-2020-4859#dd",
+          "derogado": true
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Administración concursal.",
+          "nota": "Téngase en cuenta que este artículo se deroga con efectos de 1 de septiembre de 2020, por la disposición derogatoria única.2.e) del Real Decreto Legislativo 1/2020, de 5 de mayo. Ref. BOE-A-2020-4859#dd",
+          "derogado": true
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Reintegración de la masa y acuerdos de refinanciación.",
+          "nota": "Téngase en cuenta que este artículo se deroga con efectos de 1 de septiembre de 2020, por la disposición derogatoria única.2.e) del Real Decreto Legislativo 1/2020, de 5 de mayo. Ref. BOE-A-2020-4859#dd",
+          "derogado": true
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Reconocimiento y subordinación de créditos.",
+          "nota": "Téngase en cuenta que este artículo se deroga con efectos de 1 de septiembre de 2020, por la disposición derogatoria única.2.e) del Real Decreto Legislativo 1/2020, de 5 de mayo. Ref. BOE-A-2020-4859#dd",
+          "derogado": true
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Convenio.",
+          "nota": "Téngase en cuenta que este artículo se deroga con efectos de 1 de septiembre de 2020, por la disposición derogatoria única.2.e) del Real Decreto Legislativo 1/2020, de 5 de mayo. Ref. BOE-A-2020-4859#dd",
+          "derogado": true
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Liquidación anticipada.",
+          "nota": "Téngase en cuenta que este artículo se deroga con efectos de 1 de septiembre de 2020, por la disposición derogatoria única.2.e) del Real Decreto Legislativo 1/2020, de 5 de mayo. Ref. BOE-A-2020-4859#dd",
+          "derogado": true
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Normas procesales.",
+          "nota": "Téngase en cuenta que este artículo se deroga, con efectos de 1 de septiembre de 2020, por la disposición derogatoria única.2.e) del Real Decreto Legislativo 1/2020, de 5 de mayo. Ref. BOE-A-2020-4859#dd",
+          "derogado": true
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "3/2009"
+      ]
+    },
+    "BOE-A-2009-4724": {
+      "idBoe": "BOE-A-2009-4724",
+      "titulo": "Real Decreto 295/2009, de 6 de marzo, por el que se regulan las prestaciones económicas del sistema de la Seguridad Social por maternidad, paternidad, riesgo durante el embarazo y riesgo durante la lactancia natural.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20090306",
+      "fechaPublicacion": "20090321",
+      "fechaActualizacionBoe": "20251219T120326Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20090401",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2009/03/06/295",
+      "indiceScript": "leyes/BOE-A-2009-4724/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 51,
+      "totalBloques": 5,
+      "articulosConHistorial": 7,
+      "modificadosUltimaPasada": 51,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Ámbito de aplicación.",
+          "nota": "Ref. BOE-A-2009-4724 (vigencia 2009-04-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Situaciones protegidas.",
+          "nota": "Redacción anterior:",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Beneficiarios.",
+          "nota": "Se añaden los párrafos 3º y 4º al apartado 8 por la disposición final 2.1 del Real Decreto 625/2014, de 18 de julio. Ref. BOE-A-2014-7684.",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Situaciones asimiladas a la de alta.",
+          "nota": "Ref. BOE-A-2009-4724 (vigencia 2009-04-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Períodos mínimos de cotización.",
+          "nota": "Ref. BOE-A-2009-4724 (vigencia 2009-04-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Prestación económica.",
+          "nota": "Ref. BOE-A-2009-4724 (vigencia 2009-04-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Cálculo de la prestación.",
+          "nota": "Ref. BOE-A-2009-4724 (vigencia 2009-04-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Nacimiento, duración y extinción del derecho.",
+          "nota": "Ref. BOE-A-2009-4724 (vigencia 2009-04-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Opción en favor del otro progenitor.",
+          "nota": "Ref. BOE-A-2009-4724 (vigencia 2009-04-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Maternidad, incapacidad temporal y extinción del contrato.",
+          "nota": "Ref. BOE-A-2009-4724 (vigencia 2009-04-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Denegación, anulación y suspensión del derecho.",
+          "nota": "Ref. BOE-A-2009-4724 (vigencia 2009-04-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Gestión de las prestaciones económicas por maternidad.",
+          "nota": "Ref. BOE-A-2009-4724 (vigencia 2009-04-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Informe de maternidad.",
+          "nota": "Téngase en cuenta que la redacción de este apartado, establecida por la disposición final 2.2 del Real Decreto 625/2014, de 18 de julio. Ref. BOE-A-2014-7684. entra en vigor el 1 de septiembre de 2014.",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Solicitud de la prestación económica por maternidad y resolución de la misma.",
+          "nota": "Téngase en cuenta que la modificación del apartado 2.1º establecida por la disposición final 2.3 del Real Decreto 625/2014, de 18 de julio. Ref. BOE-A-2014-7684. entra en vigor el 1 de septiembre de 2014.",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Beneficiarias.",
+          "nota": "Ref. BOE-A-2009-4724 (vigencia 2009-04-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Prestación económica.",
+          "nota": "Ref. BOE-A-2009-4724 (vigencia 2009-04-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Nacimiento, duración y extinción.",
+          "nota": "Ref. BOE-A-2009-4724 (vigencia 2009-04-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Denegación, anulación y suspensión del derecho.",
+          "nota": "Ref. BOE-A-2009-4724 (vigencia 2009-04-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Gestión de la prestación.",
+          "nota": "Ref. BOE-A-2009-4724 (vigencia 2009-04-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Informe de maternidad.",
+          "nota": "Ref. BOE-A-2009-4724 (vigencia 2009-04-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Solicitud de la prestación económica por maternidad y resolución de la misma.",
+          "nota": "Ref. BOE-A-2009-4724 (vigencia 2009-04-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Situaciones protegidas.",
+          "nota": "Ref. BOE-A-2009-4724 (vigencia 2009-04-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Beneficiarios.",
+          "nota": "Se añade un párrafo tercero al apartado 6 por la disposición final 2.4 del Real Decreto 625/2014, de 18 de julio. Ref. BOE-A-2014-7684.",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Situaciones asimiladas a la de alta.",
+          "nota": "Ref. BOE-A-2009-4724 (vigencia 2009-04-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-25",
+          "titulo": "Artículo 25. Prestación económica.",
+          "nota": "Ref. BOE-A-2009-4724 (vigencia 2009-04-01)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "295/2009"
+      ]
+    },
+    "BOE-A-2009-3673": {
+      "idBoe": "BOE-A-2009-3673",
+      "titulo": "Real Decreto 197/2009, de 23 de febrero, por el que se desarrolla el Estatuto del Trabajo Autónomo en materia de contrato del trabajador autónomo económicamente dependiente y su registro y se crea el Registro Estatal de asociaciones profesionales de trabajadores autónomos.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20090223",
+      "fechaPublicacion": "20090304",
+      "fechaActualizacionBoe": "20251219T120320Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20090305",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2009/02/23/197",
+      "indiceScript": "leyes/BOE-A-2009-3673/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 20,
+      "totalBloques": 3,
+      "articulosConHistorial": 5,
+      "modificadosUltimaPasada": 20,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto y ámbito de aplicación.",
+          "nota": "Ref. BOE-A-2009-3673 (vigencia 2009-03-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Determinación, comunicación y acreditación de la condición de trabajador autónomo económicamente dependiente.",
+          "nota": "Redactados los apartados 1 a 3 conforme a la corrección de errores publicada en BOE núm. 124, de 22 de mayo de 2009. Ref. BOE-A-2009-8479",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Duración del contrato.",
+          "nota": "Ref. BOE-A-2009-3673 (vigencia 2009-03-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Forma y contenido del contrato.",
+          "nota": "Ref. BOE-A-2009-3673 (vigencia 2009-03-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Precisiones específicas del contrato.",
+          "nota": "Ref. BOE-A-2009-3673 (vigencia 2009-03-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Registro.",
+          "nota": "Ref. BOE-A-2009-3673 (vigencia 2009-03-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Información sobre los contratos.",
+          "nota": "Ref. BOE-A-2009-3673 (vigencia 2009-03-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Ámbito de aplicación",
+          "nota": "Ref. BOE-A-2009-3673 (vigencia 2009-03-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Ejercicio de la actividad del agente de seguros y uso de instrumentos y herramientas proporcionados por la entidad aseguradora.",
+          "nota": "Ref. BOE-A-2009-3673 (vigencia 2009-03-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Contrato de agencia de seguros.",
+          "nota": "Ref. BOE-A-2009-3673 (vigencia 2009-03-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Procedimientos no jurisdiccionales de solución de conflictos.",
+          "nota": "Ref. BOE-A-2009-3673 (vigencia 2009-03-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Creación del Registro.",
+          "nota": "Se modifica la referencia al Registro del apartado 1 por la disposición final 3.1 del Real Decreto 499/2020, de 28 de abril. Ref. BOE-A-2020-4765#df-3",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Organización administrativa.",
+          "nota": "Se modifica la referencia al Registro por la disposición final 3.1 del Real Decreto 499/2020, de 28 de abril. Ref. BOE-A-2020-4765#df-3",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Encargado del Registro.",
+          "nota": "Se modifica la referencia al Registro por la disposición final 3.1 del Real Decreto 499/2020, de 28 de abril. Ref. BOE-A-2020-4765#df-3",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Funciones del Registro.",
+          "nota": "Se modifica la referencia al Registro por la disposición final 3.1 del Real Decreto 499/2020, de 28 de abril. Ref. BOE-A-2020-4765#df-3",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Inscripción en el Registro.",
+          "nota": "Ref. BOE-A-2009-3673 (vigencia 2009-03-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Procedimiento.",
+          "nota": "Se modifica la referencia al Registro por la disposición final 3.1 del Real Decreto 499/2020, de 28 de abril. Ref. BOE-A-2020-4765#df-3",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Comunicación de modificaciones.",
+          "nota": "Ref. BOE-A-2009-3673 (vigencia 2009-03-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Cancelación.",
+          "nota": "Ref. BOE-A-2009-3673 (vigencia 2009-03-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Sistema de registro.",
+          "nota": "Ref. BOE-A-2009-3673 (vigencia 2009-03-05)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "197/2009"
+      ]
+    },
+    "BOE-A-2009-3424": {
+      "idBoe": "BOE-A-2009-3424",
+      "titulo": "Real Decreto 242/2009, de 27 de febrero, por el que se establecen convalidaciones entre las enseñanzas profesionales de Música y de Danza y la Educación secundaria obligatoria y el Bachillerato, así como los efectos que sobre la materia de Educación física deben tener la condición de deportista de alto nivel o alto rendimiento y las enseñanzas profesionales de Danza.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20090227",
+      "fechaPublicacion": "20090228",
+      "fechaActualizacionBoe": "20251219T120319Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20090301",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2009/02/27/242",
+      "indiceScript": "leyes/BOE-A-2009-3424/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 5,
+      "totalBloques": 1,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 5,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2009-3424 (vigencia 2009-03-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Convalidación de la materia de Música de la Educación Secundaria Obligatoria con determinadas asignaturas de las enseñanzas profesionales de Música o de Danza.",
+          "nota": "Ref. BOE-A-2009-3424 (vigencia 2009-03-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Convalidaciones entre diversas materias del Bachillerato y determinadas asignaturas de las enseñanzas profesionales de Música o de Danza.",
+          "nota": "Ref. BOE-A-2009-3424 (vigencia 2009-03-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Exención de la materia de Educación Física de la Educación Secundaria Obligatoria y del Bachillerato.",
+          "nota": "Ref. BOE-A-2009-3424 (vigencia 2009-03-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Procedimiento de las convalidaciones o exenciones.",
+          "nota": "Ref. BOE-A-2009-3424 (vigencia 2009-03-01)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "242/2009"
+      ]
+    },
+    "BOE-A-2009-3145": {
+      "idBoe": "BOE-A-2009-3145",
+      "titulo": "Real Decreto 98/2009, de 6 de febrero, por el que se aprueba el Reglamento de inspección aeronáutica.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20090206",
+      "fechaPublicacion": "20090225",
+      "fechaActualizacionBoe": "20251219T120316Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20090525",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2009/02/06/98",
+      "indiceScript": "leyes/BOE-A-2009-3145/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 44,
+      "totalBloques": 5,
+      "articulosConHistorial": 7,
+      "modificadosUltimaPasada": 44,
+      "ultimosCambios": [
+        {
+          "slug": "articulo-unico-aprobacion-del-reglamento-de-inspeccion-aeron",
+          "titulo": "Artículo único. Aprobación del Reglamento de inspección aeronáutica.",
+          "nota": "Ref. BOE-A-2009-3145 (vigencia 2009-05-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2009-3145 (vigencia 2009-05-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Definiciones.",
+          "nota": "Ref. BOE-A-2009-3145 (vigencia 2009-05-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Ámbito de aplicación.",
+          "nota": "Ref. BOE-A-2009-3145 (vigencia 2009-05-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Objeto de la inspección aeronáutica.",
+          "nota": "Ref. BOE-A-2009-3145 (vigencia 2009-05-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Alcance de la inspección aeronáutica.",
+          "nota": "Se deroga el párrafo segundo del apartado 1 por la disposición derogatoria única.i) de la Ley 8/2025, de 29 de septiembre. Ref. BOE-A-2025-19339",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Normas aplicables.",
+          "nota": "Ref. BOE-A-2009-3145 (vigencia 2009-05-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Atribución de las funciones de inspección aeronáutica.",
+          "nota": "Ref. BOE-A-2009-3145 (vigencia 2009-05-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Designación del personal para el ejercicio de las actuaciones de inspección.",
+          "nota": "Ref. BOE-A-2009-3145 (vigencia 2009-05-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Facultades del personal actuario.",
+          "nota": "Ref. BOE-A-2009-3145 (vigencia 2009-05-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Obligaciones del personal.",
+          "nota": "Ref. BOE-A-2009-3145 (vigencia 2009-05-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Ordenación de las actuaciones de inspección aeronáutica.",
+          "nota": "Ref. BOE-A-2009-3145 (vigencia 2009-05-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Acreditación del personal actuario frente a terceros.",
+          "nota": "Ref. BOE-A-2009-3145 (vigencia 2009-05-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Tratamiento de la información.",
+          "nota": "Ref. BOE-A-2009-3145 (vigencia 2009-05-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Actuaciones inspectoras de control normativo.",
+          "nota": "Ref. BOE-A-2009-3145 (vigencia 2009-05-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Actuaciones inspectoras de supervisión.",
+          "nota": "Se deroga por la disposición derogatoria única.i) de la Ley 8/2025, de 29 de septiembre. Ref. BOE-A-2025-19339",
+          "derogado": true
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Modalidades de actuaciones de inspección aeronáutica.",
+          "nota": "Ref. BOE-A-2009-3145 (vigencia 2009-05-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Desarrollo de las actuaciones.",
+          "nota": "Ref. BOE-A-2009-3145 (vigencia 2009-05-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. De los interesados en las actuaciones de inspección.",
+          "nota": "Se deroga el apartado 3 por la disposición derogatoria única.i) de la Ley 8/2025, de 29 de septiembre. Ref. BOE-A-2025-19339",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Presencia del inspeccionado en las actuaciones inspectoras.",
+          "nota": "Ref. BOE-A-2009-3145 (vigencia 2009-05-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Representación voluntaria.",
+          "nota": "Ref. BOE-A-2009-3145 (vigencia 2009-05-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Normas generales.",
+          "nota": "Ref. BOE-A-2009-3145 (vigencia 2009-05-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Comunicaciones o requerimientos.",
+          "nota": "Ref. BOE-A-2009-3145 (vigencia 2009-05-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Diligencias.",
+          "nota": "Ref. BOE-A-2009-3145 (vigencia 2009-05-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Informes.",
+          "nota": "Ref. BOE-A-2009-3145 (vigencia 2009-05-25)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "98/2009"
+      ]
+    },
+    "BOE-A-2009-2508": {
+      "idBoe": "BOE-A-2009-2508",
+      "titulo": "Real Decreto 168/2009, de 13 de febrero, por el que se aprueba el Reglamento de evaluaciones y ascensos en las Fuerzas Armadas y sobre el acceso a la condición de militar de carrera de militares de tropa y marinería.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20090213",
+      "fechaPublicacion": "20090214",
+      "fechaActualizacionBoe": "20251219T120312Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20090215",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2009/02/13/168",
+      "indiceScript": "leyes/BOE-A-2009-2508/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 40,
+      "totalBloques": 6,
+      "articulosConHistorial": 3,
+      "modificadosUltimaPasada": 40,
+      "ultimosCambios": [
+        {
+          "slug": "articulo-unico-aprobacion-del-reglamento",
+          "titulo": "Artículo único. Aprobación del Reglamento.",
+          "nota": "Ref. BOE-A-2009-2508 (vigencia 2009-02-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Definiciones.",
+          "nota": "Ref. BOE-A-2009-2508 (vigencia 2009-02-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Ámbito de aplicación y competencias.",
+          "nota": "Ref. BOE-A-2009-2508 (vigencia 2009-02-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Finalidad de las evaluaciones.",
+          "nota": "Ref. BOE-A-2009-2508 (vigencia 2009-02-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Normas generales.",
+          "nota": "Se añade el apartado 3 por el art. único del Real Decreto 918/2017, de 23 de octubre. Ref. BOE-A-2017-13360",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Órganos de evaluación y sus funciones.",
+          "nota": "Ref. BOE-A-2009-2508 (vigencia 2009-02-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Normas de funcionamiento de los órganos de evaluación.",
+          "nota": "Ref. BOE-A-2009-2508 (vigencia 2009-02-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Abstención y recusación.",
+          "nota": "Ref. BOE-A-2009-2508 (vigencia 2009-02-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Evaluaciones para el ascenso y para la asistencia a determinados cursos de actualización.",
+          "nota": "Ref. BOE-A-2009-2508 (vigencia 2009-02-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Evaluaciones para la renovación del compromiso.",
+          "nota": "Ref. BOE-A-2009-2508 (vigencia 2009-02-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Evaluaciones para la suscripción del compromiso de larga duración.",
+          "nota": "Ref. BOE-A-2009-2508 (vigencia 2009-02-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Evaluaciones para el acceso a la condición de militar de carrera.",
+          "nota": "Ref. BOE-A-2009-2508 (vigencia 2009-02-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Evaluaciones extraordinarias para determinar si existe insuficiencia de facultades profesionales.",
+          "nota": "Ref. BOE-A-2009-2508 (vigencia 2009-02-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Evaluaciones extraordinarias para determinar si existe insuficiencia de condiciones psicofísicas.",
+          "nota": "Ref. BOE-A-2009-2508 (vigencia 2009-02-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Sistemas de ascensos.",
+          "nota": "Ref. BOE-A-2009-2508 (vigencia 2009-02-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Ascenso a los diferentes empleos",
+          "nota": "Ref. BOE-A-2009-2508 (vigencia 2009-02-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Condiciones para el ascenso.",
+          "nota": "Se modifica el apartado 4 por el art. único.1 del Real Decreto 635/2021, de 27 de julio. Ref. BOE-A-2021-12607",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Vacantes para el ascenso.",
+          "nota": "Ref. BOE-A-2009-2508 (vigencia 2009-02-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Concesión de los ascensos.",
+          "nota": "Ref. BOE-A-2009-2508 (vigencia 2009-02-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Fecha de antigüedad en el empleo.",
+          "nota": "Ref. BOE-A-2009-2508 (vigencia 2009-02-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Efectos administrativos.",
+          "nota": "Ref. BOE-A-2009-2508 (vigencia 2009-02-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Determinación de las zonas de escalafón.",
+          "nota": "Ref. BOE-A-2009-2508 (vigencia 2009-02-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Renuncia a la evaluación.",
+          "nota": "Ref. BOE-A-2009-2508 (vigencia 2009-02-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Evaluaciones para el ascenso por el sistema de elección.",
+          "nota": "Ref. BOE-A-2009-2508 (vigencia 2009-02-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Evaluaciones para el ascenso por el sistema de clasificación.",
+          "nota": "Ref. BOE-A-2009-2508 (vigencia 2009-02-15)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "168/2009"
+      ]
+    },
+    "BOE-A-2009-2552": {
+      "idBoe": "BOE-A-2009-2552",
+      "titulo": "Real Decreto 39/2009, de 23 de enero, por el que se aprueban los Estatutos de la Real Academia de la Historia.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20090123",
+      "fechaPublicacion": "20090216",
+      "fechaActualizacionBoe": "20251219T120312Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20090217",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2009/01/23/39",
+      "indiceScript": "leyes/BOE-A-2009-2552/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 53,
+      "totalBloques": 7,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 53,
+      "ultimosCambios": [
+        {
+          "slug": "articulo-unico-aprobacion-de-los-estatutos-de-la-real-academ",
+          "titulo": "Artículo único. Aprobación de los Estatutos de la Real Academia de la Historia.",
+          "nota": "Ref. BOE-A-2009-2552 (vigencia 2009-02-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Naturaleza.",
+          "nota": "Ref. BOE-A-2009-2552 (vigencia 2009-02-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Emblema.",
+          "nota": "Ref. BOE-A-2009-2552 (vigencia 2009-02-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Funciones.",
+          "nota": "Ref. BOE-A-2009-2552 (vigencia 2009-02-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Consultas y dictámenes.",
+          "nota": "Ref. BOE-A-2009-2552 (vigencia 2009-02-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Reglamentos.",
+          "nota": "Ref. BOE-A-2009-2552 (vigencia 2009-02-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Miembros de la Academia.",
+          "nota": "Ref. BOE-A-2009-2552 (vigencia 2009-02-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Requisitos de los Académicos/académicas de Número.",
+          "nota": "Ref. BOE-A-2009-2552 (vigencia 2009-02-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Procedimiento de cobertura de vacantes.",
+          "nota": "Ref. BOE-A-2009-2552 (vigencia 2009-02-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Toma de posesión de los Académicos de Número.",
+          "nota": "Ref. BOE-A-2009-2552 (vigencia 2009-02-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Obligaciones de los Académicos de Número.",
+          "nota": "Ref. BOE-A-2009-2552 (vigencia 2009-02-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Académicos de Honor.",
+          "nota": "Ref. BOE-A-2009-2552 (vigencia 2009-02-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Nombramiento de Académicos de Honor.",
+          "nota": "Ref. BOE-A-2009-2552 (vigencia 2009-02-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Académicos Correspondientes.",
+          "nota": "Ref. BOE-A-2009-2552 (vigencia 2009-02-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Elección y nombramiento de Académicos Correspondientes.",
+          "nota": "Ref. BOE-A-2009-2552 (vigencia 2009-02-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Toma de posesión de los Académicos Correspondientes.",
+          "nota": "Ref. BOE-A-2009-2552 (vigencia 2009-02-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Obligaciones de los Académicos Correspondientes.",
+          "nota": "Ref. BOE-A-2009-2552 (vigencia 2009-02-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Percepciones por asistencias.",
+          "nota": "Ref. BOE-A-2009-2552 (vigencia 2009-02-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Retribución por participación en trabajos de la Academia.",
+          "nota": "Ref. BOE-A-2009-2552 (vigencia 2009-02-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Responsabilidad de los autores de las obras publicadas.",
+          "nota": "Ref. BOE-A-2009-2552 (vigencia 2009-02-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Medalla de Oro de la Real Academia de la Historia.",
+          "nota": "Ref. BOE-A-2009-2552 (vigencia 2009-02-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Cargos directivos y Junta de Gobierno.",
+          "nota": "Ref. BOE-A-2009-2552 (vigencia 2009-02-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Comisiones.",
+          "nota": "Ref. BOE-A-2009-2552 (vigencia 2009-02-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Dirección.",
+          "nota": "Ref. BOE-A-2009-2552 (vigencia 2009-02-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Memoria anual.",
+          "nota": "Ref. BOE-A-2009-2552 (vigencia 2009-02-17)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "39/2009"
+      ]
+    },
+    "BOE-A-2009-2029": {
+      "idBoe": "BOE-A-2009-2029",
+      "titulo": "Real Decreto 32/2009, de 16 de enero, por el que se aprueba el Protocolo nacional de actuación Médico-forense y de Policía Científica en sucesos con víctimas múltiples.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20090116",
+      "fechaPublicacion": "20090206",
+      "fechaActualizacionBoe": "20251219T120310Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20090207",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2009/01/16/32",
+      "indiceScript": "leyes/BOE-A-2009-2029/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 38,
+      "totalBloques": 5,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 38,
+      "ultimosCambios": [
+        {
+          "slug": "articulo-unico-aprobacion-del-protocolo",
+          "titulo": "Artículo único. Aprobación del Protocolo.",
+          "nota": "Ref. BOE-A-2009-2029 (vigencia 2009-02-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Naturaleza y dependencia orgánica.",
+          "nota": "Ref. BOE-A-2009-2029 (vigencia 2009-02-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Ámbito subjetivo de aplicación.",
+          "nota": "Ref. BOE-A-2009-2029 (vigencia 2009-02-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Funciones.",
+          "nota": "Ref. BOE-A-2009-2029 (vigencia 2009-02-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Fases de actuación.",
+          "nota": "Ref. BOE-A-2009-2029 (vigencia 2009-02-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Fases preliminares de actuación al tratamiento de cadáveres y restos humanos.",
+          "nota": "Ref. BOE-A-2009-2029 (vigencia 2009-02-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Áreas de trabajo de la fase de tratamiento de cadáveres y restos humanos.",
+          "nota": "Ref. BOE-A-2009-2029 (vigencia 2009-02-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Equipos actuantes.",
+          "nota": "Ref. BOE-A-2009-2029 (vigencia 2009-02-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Actuaciones básicas.",
+          "nota": "Ref. BOE-A-2009-2029 (vigencia 2009-02-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Procedimientos y modelos de recogida de datos relativos a los cadáveres y a los restos humanos.",
+          "nota": "Ref. BOE-A-2009-2029 (vigencia 2009-02-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Traslado de cadáveres y restos humanos al depósito.",
+          "nota": "Ref. BOE-A-2009-2029 (vigencia 2009-02-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Depósito de cadáveres.",
+          "nota": "Ref. BOE-A-2009-2029 (vigencia 2009-02-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Zonas de trabajo en el área de depósito de cadáveres.",
+          "nota": "Ref. BOE-A-2009-2029 (vigencia 2009-02-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Zona de recepción de cadáveres y restos humanos.",
+          "nota": "Ref. BOE-A-2009-2029 (vigencia 2009-02-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Zona de necroidentificación y autopsias.",
+          "nota": "Ref. BOE-A-2009-2029 (vigencia 2009-02-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Tratamiento de los cadáveres identificados dactilarmente.",
+          "nota": "Ref. BOE-A-2009-2029 (vigencia 2009-02-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Tratamiento de los cadáveres no identificados dactilarmente.",
+          "nota": "Ref. BOE-A-2009-2029 (vigencia 2009-02-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. La autopsia judicial.",
+          "nota": "Ref. BOE-A-2009-2029 (vigencia 2009-02-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Tratamiento de Restos Humanos.",
+          "nota": "Ref. BOE-A-2009-2029 (vigencia 2009-02-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Control de Calidad.",
+          "nota": "Ref. BOE-A-2009-2029 (vigencia 2009-02-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Los equipos actuantes «post mortem».",
+          "nota": "Ref. BOE-A-2009-2029 (vigencia 2009-02-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. La zona de conservación y custodia de cadáveres y restos humanos.",
+          "nota": "Ref. BOE-A-2009-2029 (vigencia 2009-02-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Entrega y traslado.",
+          "nota": "Ref. BOE-A-2009-2029 (vigencia 2009-02-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. La zona de conservación y de custodia de objetos personales.",
+          "nota": "Ref. BOE-A-2009-2029 (vigencia 2009-02-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. El área de asistencia a familiares y obtención de datos «ante mortem».",
+          "nota": "Ref. BOE-A-2009-2029 (vigencia 2009-02-07)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "32/2009"
+      ]
+    },
+    "BOE-A-2009-2073": {
+      "idBoe": "BOE-A-2009-2073",
+      "titulo": "Real Decreto 95/2009, de 6 de febrero, por el que se regula el Sistema de registros administrativos de apoyo a la Administración de Justicia.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20090206",
+      "fechaPublicacion": "20090207",
+      "fechaActualizacionBoe": "20251219T120310Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20090208",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2009/02/06/95",
+      "indiceScript": "leyes/BOE-A-2009-2073/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 28,
+      "totalBloques": 6,
+      "articulosConHistorial": 20,
+      "modificadosUltimaPasada": 28,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Se modifica el apartado 2 por el art. único.1 del Real Decreto 607/2025, de 8 de julio. Ref. BOE-A-2025-14085",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Naturaleza del sistema de registros de apoyo a la Administración de Justicia.",
+          "nota": "Se modifica el apartado 3 por el art. único.2 del Real Decreto 607/2025, de 8 de julio. Ref. BOE-A-2025-14085",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Información procedente de órganos jurisdiccionales extranjeros.",
+          "nota": "Ref. BOE-A-2009-2073 (vigencia 2009-02-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Organización.",
+          "nota": "Se modifica por el art. único.3 del Real Decreto 607/2025, de 8 de julio. Ref. BOE-A-2025-14085",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Acceso general a la información contenida en el Sistema de Registros.",
+          "nota": "Se modifica por el art. único.4 del Real Decreto 607/2025, de 8 de julio. Ref. BOE-A-2025-14085",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Acceso a la información contenida en el Registro Central de Penados y en el Registro Central de Medidas Cautelares, Requisitorias y Sentencias no Firmes.",
+          "nota": "Se modifica por el art. único.5 del Real Decreto 607/2025, de 8 de julio. Ref. BOE-A-2025-14085",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Acceso a la información contenida en el Registro Central de Protección a las Victimas de la Violencia Doméstica y de Género.",
+          "nota": "Se modifica por el art. único.6 del Real Decreto 607/2025, de 8 de julio. Ref. BOE-A-2025-14085",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Información de carácter general contenida en los Registros integrados en el Sistema.",
+          "nota": "Se modifica por el art. único.7 del Real Decreto 607/2025, de 8 de julio. Ref. BOE-A-2025-14085",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Información contenida en la inscripción de sentencias firmes.",
+          "nota": "Se modifica la letra l) y se añade la letra v) por el art. único.8 del Real Decreto 607/2025, de 8 de julio. Ref. BOE-A-2025-14085",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Información contenida en la inscripción de medidas cautelares, requisitorias, autos de rebeldía o sentencias no firmes.",
+          "nota": "Se modifica por el art. único.9 del Real Decreto 607/2025, de 8 de julio. Ref. BOE-A-2025-14085",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Información contenida en las inscripciones en el Registro Central de Sentencias Firmes de Menores.",
+          "nota": "Ref. BOE-A-2009-2073 (vigencia 2009-02-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Información contenida en las inscripciones en el Registro Central de Rebeldes Civiles.",
+          "nota": "Ref. BOE-A-2009-2073 (vigencia 2009-02-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Inclusión de datos en el sistema.",
+          "nota": "Se modifica el apartado 1 por el art. único.2 del Real Decreto 913/2024, de 17 de septiembre. Ref. BOE-A-2024-18615",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Seguridad del sistema.",
+          "nota": "Ref. BOE-A-2009-2073 (vigencia 2009-02-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Seguridad de los datos.",
+          "nota": "Ref. BOE-A-2009-2073 (vigencia 2009-02-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Certificación de los datos inscritos en el Sistema de registros administrativos de apoyo a la Administración de Justicia.",
+          "nota": "Se modifica por el art. único.10 del Real Decreto 607/2025, de 8 de julio. Ref. BOE-A-2025-14085",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Certificación a petición del titular interesado.",
+          "nota": "Se modifica por el art. único.11 del Real Decreto 607/2025, de 8 de julio. Ref. BOE-A-2025-14085",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Normas generales de cancelación o rectificación de inscripciones.",
+          "nota": "Se modifica por el art. único.12 del Real Decreto 607/2025, de 8 de julio. Ref. BOE-A-2025-14085",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Cancelación de inscripciones de antecedentes penales.",
+          "nota": "Se modifica por el art. único.13 del Real Decreto 607/2025, de 8 de julio. Ref. BOE-A-2025-14085",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Cómputo del plazo de cancelación de inscripciones de penas suspendidas.",
+          "nota": "Ref. BOE-A-2009-2073 (vigencia 2009-02-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Comunicación telemática del expediente de cancelación.",
+          "nota": "Se modifica por el art. único.14 del Real Decreto 607/2025, de 8 de julio. Ref. BOE-A-2025-14085",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Cancelación de inscripciones de medidas cautelares, órdenes de protección, órdenes de busca, Sentencias No Firmes y autos de rebeldía penal.",
+          "nota": "Se modifica por el art. único.15 del Real Decreto 607/2025, de 8 de julio. Ref. BOE-A-2025-14085",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Cancelación de las inscripciones de rebeldes civiles.",
+          "nota": "Se modifica por el art. único.16 del Real Decreto 607/2025, de 8 de julio. Ref. BOE-A-2025-14085",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Cancelación de las inscripciones del Registro Central de Menores.",
+          "nota": "Se modifica por el art. único.17 del Real Decreto 607/2025, de 8 de julio. Ref. BOE-A-2025-14085",
+          "derogado": false
+        },
+        {
+          "slug": "art-25",
+          "titulo": "Artículo 25. Efectos de la cancelación.",
+          "nota": "Ref. BOE-A-2009-2073 (vigencia 2009-02-08)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "95/2009"
+      ]
+    },
+    "BOE-A-2009-1171": {
+      "idBoe": "BOE-A-2009-1171",
+      "titulo": "Real Decreto 31/2009, de 16 de enero, por el que se aprueba la norma de calidad comercial para las patatas de consumo en el mercado nacional y se modifica el anexo I del Real Decreto 2192/1984, de 28 de noviembre, por el que se aprueba el Reglamento de aplicación de las normas de calidad para las frutas y hortalizas frescas comercializadas en el mercado interior.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20090116",
+      "fechaPublicacion": "20090124",
+      "fechaActualizacionBoe": "20251219T120304Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20090125",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2009/01/16/31",
+      "indiceScript": "leyes/BOE-A-2009-1171/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 2,
+      "totalBloques": 1,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 2,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Aprobación de la norma de calidad comercial para las patatas de consumo en el mercado nacional.",
+          "nota": "Ref. BOE-A-2009-1171 (vigencia 2009-01-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Ámbito de aplicación.",
+          "nota": "Ref. BOE-A-2009-1171 (vigencia 2009-01-25)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "31/2009",
+        "2192/1984"
+      ]
+    },
+    "BOE-A-2009-1170": {
+      "idBoe": "BOE-A-2009-1170",
+      "titulo": "Real Decreto 40/2009, de 23 de enero, por el que se determinan los valores a aplicar para la financiación de los costes correspondientes a la gestión de los residuos radiactivos y del combustible gastado, y al desmantelamiento y clausura de instalaciones.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20090123",
+      "fechaPublicacion": "20090124",
+      "fechaActualizacionBoe": "20251219T120303Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20090125",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2009/01/23/40",
+      "indiceScript": "leyes/BOE-A-2009-1170/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 1,
+      "totalBloques": 1,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 1,
+      "ultimosCambios": [
+        {
+          "slug": "articulo-unico-valor-unitario-especifico-por-central-a-aplic",
+          "titulo": "Artículo único. Valor unitario específico por central a aplicar por ENRESA para la financiación de los costes correspondientes a la gestión de los residuos radiactivos y del combustible gastado, y al desmantelamiento y clausura.",
+          "nota": "Ref. BOE-A-2009-1170 (vigencia 2009-01-25)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "40/2009"
+      ]
+    },
+    "BOE-A-2009-1111": {
+      "idBoe": "BOE-A-2009-1111",
+      "titulo": "Real Decreto 2093/2008, de 19 de diciembre, por el que se regulan los Centros Tecnológicos y los Centros de Apoyo a la Innovación Tecnológica de ámbito estatal y se crea el Registro de tales Centros.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20081219",
+      "fechaPublicacion": "20090123",
+      "fechaActualizacionBoe": "20251219T120302Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20090423",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2008/12/19/2093",
+      "indiceScript": "leyes/BOE-A-2009-1111/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 11,
+      "totalBloques": 1,
+      "articulosConHistorial": 3,
+      "modificadosUltimaPasada": 11,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2009-1111 (vigencia 2009-04-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Régimen jurídico de los Centros Tecnológicos y de los Centros de Apoyo a la Innovación Tecnológica.",
+          "nota": "Ref. BOE-A-2009-1111 (vigencia 2009-04-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Fines.",
+          "nota": "Ref. BOE-A-2009-1111 (vigencia 2009-04-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Creación y regulación del Registro.",
+          "nota": "Se modifica el apartado 1 por el art. único.1 del Real Decreto 652/2011, de 9 de mayo. Ref. BOE-A-2011-9676.",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Requisitos.",
+          "nota": "Ref. BOE-A-2009-1111 (vigencia 2009-04-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Procedimiento.",
+          "nota": "Se modifica el apartado 6 por la disposición final 1 del Real Decreto 984/2022, de 22 de noviembre. Ref. BOE-A-2022-19918#df",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Contenido de la inscripción y condiciones de acceso al Registro.",
+          "nota": "Ref. BOE-A-2009-1111 (vigencia 2009-04-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Pérdida del reconocimiento y cancelación de la inscripción en el Registro.",
+          "nota": "Se modifica por el art. único.3 del Real Decreto 652/2011, de 9 de mayo. Ref. BOE-A-2011-9676.",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Derechos y deberes derivados de la inscripción en el Registro.",
+          "nota": "Ref. BOE-A-2009-1111 (vigencia 2009-04-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Supervisión por el Ministerio de Ciencia e Innovación.",
+          "nota": "Ref. BOE-A-2009-1111 (vigencia 2009-04-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Validez de la inscripción.",
+          "nota": "Ref. BOE-A-2009-1111 (vigencia 2009-04-23)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "2093/2008"
+      ]
+    },
+    "BOE-A-2009-441": {
+      "idBoe": "BOE-A-2009-441",
+      "titulo": "Real Decreto 2134/2008, de 26 de diciembre, por el que se regula el procedimiento a seguir para la restitución a particulares de los documentos incautados con motivo de la Guerra Civil.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20081226",
+      "fechaPublicacion": "20090110",
+      "fechaActualizacionBoe": "20251219T120301Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20090111",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2008/12/26/2134",
+      "indiceScript": "leyes/BOE-A-2009-441/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 6,
+      "totalBloques": 1,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 6,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2009-441 (vigencia 2009-01-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Órganos competentes para la restitución.",
+          "nota": "Ref. BOE-A-2009-441 (vigencia 2009-01-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Iniciación del procedimiento. Solicitud de restitución.",
+          "nota": "Ref. BOE-A-2009-441 (vigencia 2009-01-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Instrucción del procedimiento y resolución.",
+          "nota": "Ref. BOE-A-2009-441 (vigencia 2009-01-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Restitución material.",
+          "nota": "Ref. BOE-A-2009-441 (vigencia 2009-01-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Deber de protección.",
+          "nota": "Ref. BOE-A-2009-441 (vigencia 2009-01-11)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "2134/2008"
+      ]
+    },
+    "BOE-A-2009-504": {
+      "idBoe": "BOE-A-2009-504",
+      "titulo": "Real Decreto 2063/2008, de 12 de diciembre, por el que se desarrolla la Ley 10/2007, de 22 de junio, de la Lectura, del Libro y de las Bibliotecas en lo relativo al ISBN.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20081212",
+      "fechaPublicacion": "20090112",
+      "fechaActualizacionBoe": "20251219T120301Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20090113",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2008/12/12/2063",
+      "indiceScript": "leyes/BOE-A-2009-504/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 5,
+      "totalBloques": 1,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 5,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto y ámbito de aplicación.",
+          "nota": "Ref. BOE-A-2009-504 (vigencia 2009-01-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Funciones relativas a la gestión del ISBN.",
+          "nota": "Ref. BOE-A-2009-504 (vigencia 2009-01-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Relación con la Agencia internacional del ISBN.",
+          "nota": "Ref. BOE-A-2009-504 (vigencia 2009-01-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Estructura e indicación del ISBN.",
+          "nota": "Ref. BOE-A-2009-504 (vigencia 2009-01-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Efectos de la asignación del ISBN.",
+          "nota": "Ref. BOE-A-2009-504 (vigencia 2009-01-13)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "2063/2008",
+        "10/2007"
+      ]
+    },
+    "BOE-A-2008-20802": {
+      "idBoe": "BOE-A-2008-20802",
+      "titulo": "Ley 4/2008, de 23 de diciembre, por la que se suprime el gravamen del Impuesto sobre el Patrimonio, se generaliza el sistema de devolución mensual en el Impuesto sobre el Valor Añadido, y se introducen otras modificaciones en la normativa tributaria.",
+      "rango": "Ley",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20081223",
+      "fechaPublicacion": "20081225",
+      "fechaActualizacionBoe": "20251219T114649Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20081226",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/l/2008/12/23/4",
+      "indiceScript": "leyes/BOE-A-2008-20802/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 10,
+      "totalBloques": 1,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 10,
+      "ultimosCambios": [
+        {
+          "slug": "articulo-primero-modificacion-del-texto-refundido-de-la-ley-",
+          "titulo": "Artículo primero. Modificación del Texto Refundido de la Ley del Impuesto sobre Sociedades, aprobado por el Real Decreto Legislativo 4/2004, de 5 de marzo.",
+          "nota": "Ref. BOE-A-2008-20802 (vigencia 2008-12-26)",
+          "derogado": false
+        },
+        {
+          "slug": "articulo-segundo-modificacion-del-texto-refundido-de-la-ley-",
+          "titulo": "Artículo segundo. Modificación del Texto Refundido de la Ley del Impuesto sobre la Renta de no Residentes, aprobado por el Real Decreto Legislativo 5/2004, de 5 de marzo.",
+          "nota": "Ref. BOE-A-2008-20802 (vigencia 2008-12-26)",
+          "derogado": false
+        },
+        {
+          "slug": "articulo-tercero-modificacion-de-la-ley-19-1991-de-6-de-juni",
+          "titulo": "Artículo tercero. Modificación de la Ley 19/1991, de 6 de junio, del Impuesto sobre el Patrimonio.",
+          "nota": "Ref. BOE-A-2008-20802 (vigencia 2008-12-26)",
+          "derogado": false
+        },
+        {
+          "slug": "articulo-cuarto-bonificacion-en-el-impuesto-sobre-actividade",
+          "titulo": "Artículo cuarto. Bonificación en el Impuesto sobre Actividades Económicas para el transporte por carretera para el año 2008.",
+          "nota": "Ref. BOE-A-2008-20802 (vigencia 2008-12-26)",
+          "derogado": false
+        },
+        {
+          "slug": "articulo-quinto-modificacion-de-la-ley-37-1992-de-28-de-dici",
+          "titulo": "Artículo quinto. Modificación de la Ley 37/1992, de 28 de diciembre, del Impuesto sobre el Valor Añadido.",
+          "nota": "Los apartados 4 y 5 entran en vigor el 1 de diciembre de 2008, según establece la disposición final 5.",
+          "derogado": false
+        },
+        {
+          "slug": "articulo-sexto-modificacion-de-la-ley-20-1991-de-7-de-junio-",
+          "titulo": "Artículo sexto. Modificación de la Ley 20/1991, de 7 de junio, de modificación de los aspectos fiscales del Régimen Económico Fiscal de Canarias.",
+          "nota": "Los apartados 5 y 6 entran en vigor el 1 de diciembre de 2008, según establece la disposición final 5.",
+          "derogado": false
+        },
+        {
+          "slug": "articulo-septimo-modificacion-del-texto-refundido-de-la-ley-",
+          "titulo": "Artículo séptimo. Modificación del Texto Refundido de la Ley del Impuesto sobre Transmisiones Patrimoniales y Actos Jurídicos Documentados, aprobado por el Real Decreto Legislativo 1/1993, de 24 de septiembre.",
+          "nota": "Ref. BOE-A-2008-20802 (vigencia 2008-12-26)",
+          "derogado": false
+        },
+        {
+          "slug": "articulo-octavo-modificacion-de-la-ley-38-1992-de-28-de-dici",
+          "titulo": "Artículo octavo. Modificación de la Ley 38/1992, de 28 de diciembre, de Impuestos Especiales.",
+          "nota": "Redactado el apartado 5 conforme a la corrección de erratas publicada en BOE núm. 62, de 13 de marzo de 2009. Ref. BOE-A-2009-4207.",
+          "derogado": false
+        },
+        {
+          "slug": "articulo-noveno-bonificacion-en-el-impuesto-sobre-las-primas",
+          "titulo": "Artículo noveno. Bonificación en el Impuesto sobre las Primas de Seguros de las operaciones de seguro de transporte público urbano y por carretera.",
+          "nota": "Ref. BOE-A-2008-20802 (vigencia 2008-12-26)",
+          "derogado": false
+        },
+        {
+          "slug": "articulo-decimo-modificacion-de-la-ley-58-2003-de-17-de-dici",
+          "titulo": "Artículo décimo. Modificación de la Ley 58/2003, de 17 de diciembre, General Tributaria.",
+          "nota": "Ref. BOE-A-2008-20802 (vigencia 2008-12-26)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 3,
+      "alias": [
+        "4/2008"
+      ]
+    },
+    "BOE-A-2008-20751": {
+      "idBoe": "BOE-A-2008-20751",
+      "titulo": "Real Decreto 2066/2008, de 12 de diciembre, por el que se regula el Plan Estatal de Vivienda y Rehabilitación 2009-2012.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20081212",
+      "fechaPublicacion": "20081224",
+      "fechaActualizacionBoe": "20251219T114648Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20081225",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2008/12/12/2066",
+      "indiceScript": "leyes/BOE-A-2008-20751/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 70,
+      "totalBloques": 2,
+      "articulosConHistorial": 23,
+      "modificadosUltimaPasada": 70,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Beneficiarios de las ayudas del Plan.",
+          "nota": "Ref. BOE-A-2008-20751 (vigencia 2008-12-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Actuaciones protegidas.",
+          "nota": "Se modifica el apartado 2 por art. único.1 del Real Decreto 1713/2010, de 17 de diciembre. Ref. BOE-A-2010-19461.",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Condiciones generales de los demandantes de vivienda y financiación.",
+          "nota": "Ref. BOE-A-2008-20751 (vigencia 2008-12-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Determinación y acreditación de los ingresos familiares.",
+          "nota": "Ref. BOE-A-2008-20751 (vigencia 2008-12-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Destino y ocupación de las viviendas. Limitaciones a la facultad de disponer. Derechos de tanteo y retracto.",
+          "nota": "Ref. BOE-A-2008-20751 (vigencia 2008-12-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Duración del régimen de protección de las viviendas y alojamientos protegidos y limitación del precio de las viviendas usadas.",
+          "nota": "Ref. BOE-A-2008-20751 (vigencia 2008-12-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Inscripción registral del régimen de protección.",
+          "nota": "Ref. BOE-A-2008-20751 (vigencia 2008-12-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Superficies mínima y máxima de las viviendas y ocupación máxima de las mismas.",
+          "nota": "Ref. BOE-A-2008-20751 (vigencia 2008-12-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Módulo Básico Estatal.",
+          "nota": "Véase, sobre actualización de la cuantía del MBE para 2012, la Resolución de 13 de febrero de 2012. Ref. BOE-A-2012-2828.",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Precios máximos de las viviendas protegidas.",
+          "nota": "Se modifica el apartado 2 por el art. único.2 del Real Decreto 1713/2010, de 17 de diciembre.",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Ámbitos territoriales de precio máximo superior.",
+          "nota": "Ref. BOE-A-2008-20751 (vigencia 2008-12-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Préstamos convenidos: Características.",
+          "nota": "Se modifica el apartado 1.c) por el art. único.3 del Real Decreto 1713/2010, de 17 de diciembre. Ref. BOE-A-2010-19461.",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Ayudas financieras del Plan.",
+          "nota": "Se modifica el apartado 1 por el art. único.4 del Real Decreto 1973/2010, de 17 de diciembre. Ref. BOE-A-2010-19461.",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Subsidiación de préstamos convenidos.",
+          "nota": "Se añade un párrafo al apartado 2 por el art. único.5 del Real Decreto 1713/2010, de 17 de diciembre. Ref. BOE-A-2010-19461.",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Ayuda estatal directa a la entrada (AEDE).",
+          "nota": "Se deja sin contenido por el art. único.7 del Real decreto 1713/2010, de 17 de diciembre. Ref. BOE-A-2010-19461.",
+          "derogado": true
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Convenios de colaboración con Comunidades autónomas y ciudades de Ceuta y Melilla.",
+          "nota": "Se modifica el apartado 1.c) por el art. úncio.6 del Real Decreto 1713/2010, de 17 de diciembre. Ref. BOE-A-2010-19461.",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Participación de los Ayuntamientos.",
+          "nota": "Se modifica por el art. único.8 del Real Decreto 1713/2010, de 17 de diciembre. Ref. BOE-A-2010-19461.",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Convenios de colaboración con las entidades de crédito.",
+          "nota": "Ref. BOE-A-2008-20751 (vigencia 2008-12-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Órganos para el seguimiento del Plan.",
+          "nota": "Ref. BOE-A-2008-20751 (vigencia 2008-12-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Financiación del Plan.",
+          "nota": "Ref. BOE-A-2008-20751 (vigencia 2008-12-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Ejes básicos y programas del Plan.",
+          "nota": "Ref. BOE-A-2008-20751 (vigencia 2008-12-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Viviendas protegidas para arrendamiento.",
+          "nota": "Se modifica el último párrafo del apartado 1 por el art. único.9 del Real Decreto 1713/2010, de 17 de diciembre. Ref. BOE-A-2010-19461.",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Duración mínima del régimen de arrendamiento.",
+          "nota": "Ref. BOE-A-2008-20751 (vigencia 2008-12-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Rentas máximas del arrendamiento.",
+          "nota": "Ref. BOE-A-2008-20751 (vigencia 2008-12-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-25",
+          "titulo": "Artículo 25. Precios máximos de venta.",
+          "nota": "Se modifica el apartado 2 por el art. único.10 del Real Decreto 1713/2010, de 17 de diciembre. Ref. BOE-A-2010-19461.",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "2066/2008"
       ]
     }
   }

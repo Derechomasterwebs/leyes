@@ -1,0 +1,101 @@
+// Índice de artículos de BOE-A-2009-441 agrupados por Título.
+window.BOE_INDICES = window.BOE_INDICES || {};
+window.BOE_INDICES["BOE-A-2009-441"] = {
+  "idBoe": "BOE-A-2009-441",
+  "titulo": "Real Decreto 2134/2008, de 26 de diciembre, por el que se regula el procedimiento a seguir para la restitución a particulares de los documentos incautados con motivo de la Guerra Civil.",
+  "rango": "Real Decreto",
+  "ambito": "Estatal",
+  "fechaDisposicion": "20081226",
+  "fechaPublicacion": "20090110",
+  "fechaVigencia": "20090111",
+  "fechaActualizacionBoe": "20251219T120301Z",
+  "estatusDerogacion": "",
+  "fechaDerogacion": "",
+  "estatusAnulacion": "",
+  "fechaAnulacion": "",
+  "vigenciaAgotada": "N",
+  "urlEli": "https://www.boe.es/eli/es/rd/2008/12/26/2134",
+  "actualizadoLocal": "2026-12-05",
+  "proximaVigenciaBoe": "",
+  "totalBloques": 1,
+  "articulos": [
+    {
+      "id": "art-1",
+      "titulo": "Artículo 1. Objeto.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2009-441/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-2",
+      "titulo": "Artículo 2. Órganos competentes para la restitución.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2009-441/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-3",
+      "titulo": "Artículo 3. Iniciación del procedimiento. Solicitud de restitución.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2009-441/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-4",
+      "titulo": "Artículo 4. Instrucción del procedimiento y resolución.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2009-441/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-5",
+      "titulo": "Artículo 5. Restitución material.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2009-441/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-6",
+      "titulo": "Artículo 6. Deber de protección.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2009-441/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    }
+  ]
+};

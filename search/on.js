@@ -2131,6 +2131,30 @@ window.BOE_SEARCH_SHARDS["on"] = {
       "title4",
       "art-72",
       "Artículo 72. Adquisiciones onerosas."
+    ],
+    [
+      "BOE-A-2009-14788",
+      "title3",
+      "art-22",
+      "Artículo 22. Capacidad y competencia."
+    ],
+    [
+      "BOE-A-2009-14788",
+      "title3",
+      "art-23",
+      "Artículo 23. Objeto."
+    ],
+    [
+      "BOE-A-2009-14788",
+      "title3",
+      "art-25",
+      "Artículo 25. Adquisición por organismos públicos."
+    ],
+    [
+      "BOE-A-2008-20802",
+      "title1",
+      "articulo-septimo-modificacion-del-texto-refundido-de-la-ley-",
+      "Artículo séptimo. Modificación del Texto Refundido de l"
     ]
   ],
   "onzas": [
@@ -2417,6 +2441,24 @@ window.BOE_SEARCH_SHARDS["on"] = {
       "title5",
       "art-146",
       "Artículo 146. Adquisiciones derivativas condicionadas."
+    ],
+    [
+      "BOE-A-2009-14788",
+      "title3",
+      "art-22",
+      "Artículo 22. Capacidad y competencia."
+    ],
+    [
+      "BOE-A-2009-14788",
+      "title3",
+      "art-34",
+      "Artículo 34. Procedimiento."
+    ],
+    [
+      "BOE-A-2008-20751",
+      "title2",
+      "art-64",
+      "Artículo 64. Condiciones de las actuaciones protegidas."
     ]
   ],
   "onomastica": [

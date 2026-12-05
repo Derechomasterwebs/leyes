@@ -2315,6 +2315,12 @@ window.BOE_SEARCH_SHARDS["je"] = {
       "title3",
       "art-9",
       "Artículo 9. Objetivos generales."
+    ],
+    [
+      "BOE-A-2009-3145",
+      "title3",
+      "art-8",
+      "Artículo 8. Designación del personal para el ejercicio "
     ]
   ],
   "jerarquicamente": [
@@ -2749,6 +2755,12 @@ window.BOE_SEARCH_SHARDS["je"] = {
       "title5",
       "art-30",
       "Artículo 30. Medidas generales de protección física de "
+    ],
+    [
+      "BOE-A-2009-3145",
+      "title3",
+      "art-8",
+      "Artículo 8. Designación del personal para el ejercicio "
     ]
   ],
   "jerarquico": [
@@ -3501,6 +3513,30 @@ window.BOE_SEARCH_SHARDS["je"] = {
       "title5",
       "art-21",
       "Artículo 21. Cobertura financiera de eventuales desfase"
+    ],
+    [
+      "BOE-A-2009-17606",
+      "title10",
+      "art-37",
+      "Artículo 37. Audiencia al interesado y recursos."
+    ],
+    [
+      "BOE-A-2009-17607",
+      "title10",
+      "art-33",
+      "Artículo 33. Audiencia al interesado y recursos."
+    ],
+    [
+      "BOE-A-2009-7581",
+      "title1",
+      "art-1",
+      "Artículo 1. Financiación del déficit de tarifa."
+    ],
+    [
+      "BOE-A-2009-2508",
+      "title6",
+      "art-39",
+      "Artículo 39. Recursos."
     ]
   ],
   "jefatura": [
@@ -6211,6 +6247,48 @@ window.BOE_SEARCH_SHARDS["je"] = {
       "title3",
       "art-10",
       "Artículo 10. Comisión de Catalogación de Defensa."
+    ],
+    [
+      "BOE-A-2009-9481",
+      "title2",
+      "art-2",
+      "Artículo 2. Competencia para expedir los permisos y las"
+    ],
+    [
+      "BOE-A-2009-9481",
+      "title2",
+      "art-11",
+      "Artículo 11. Duplicados."
+    ],
+    [
+      "BOE-A-2009-9481",
+      "title2",
+      "art-13",
+      "Artículo 13. Solicitud de prórroga de la vigencia."
+    ],
+    [
+      "BOE-A-2009-9481",
+      "title2",
+      "art-14",
+      "Artículo 14. Actuación de la Jefatura Provincial de Trá"
+    ],
+    [
+      "BOE-A-2009-9481",
+      "title2",
+      "art-19",
+      "Artículo 19. Canje de oficio."
+    ],
+    [
+      "BOE-A-2009-9481",
+      "title3",
+      "art-51",
+      "Artículo 51. Organización y regulación de las pruebas d"
+    ],
+    [
+      "BOE-A-2009-2508",
+      "title2",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación y competencias."
     ]
   ],
   "jerez": [

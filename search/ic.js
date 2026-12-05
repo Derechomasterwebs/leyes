@@ -713,6 +713,18 @@ window.BOE_SEARCH_SHARDS["ic"] = {
       "title1",
       "art-11",
       "Artículo 11. Líneas preferenciales de crédito."
+    ],
+    [
+      "BOE-A-2009-15439",
+      "title4",
+      "art-15",
+      "Artículo 15. Valoración y aprobación de las propuestas."
+    ],
+    [
+      "BOE-A-2009-15439",
+      "title4",
+      "art-16",
+      "Artículo 16. Desembolso de los fondos."
     ]
   ],
   "icom": [

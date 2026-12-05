@@ -12209,6 +12209,24 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title5",
       "art-113",
       "Artículo 113. Garantía del etiquetado."
+    ],
+    [
+      "BOE-A-2009-17606",
+      "title3",
+      "art-12",
+      "Artículo 12. Marcado de conformidad CE."
+    ],
+    [
+      "BOE-A-2009-17607",
+      "title3",
+      "art-11",
+      "Artículo 11. Marcado de conformidad CE."
+    ],
+    [
+      "BOE-A-2009-15056",
+      "title1",
+      "art-6",
+      "Artículo 6. Etiquetado."
     ]
   ],
   "legitimo": [
@@ -13479,6 +13497,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "articulo-segundo-modificacion-de-la-ley-20-1991-de-7-de-juni",
       "Artículo segundo. Modificación de la Ley 20/1991, de 7 "
+    ],
+    [
+      "BOE-A-2009-18733",
+      "title1",
+      "articulo-segundo-modificacion-de-la-ley-1-2000-de-7-de-enero",
+      "Artículo segundo. Modificación de la Ley 1/2000, de 7 d"
     ]
   ],
   "lenguaje": [
@@ -15569,6 +15593,18 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "art-5",
       "Artículo 5. Poder de representación en aduanas."
+    ],
+    [
+      "BOE-A-2009-10751",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-24-1988-de-28-de-jul",
+      "Artículo primero. Modificación de la Ley 24/1988, de 28"
+    ],
+    [
+      "BOE-A-2009-10751",
+      "title1",
+      "articulo-tercero-modificacion-del-texto-refundido-de-la-ley-",
+      "Artículo tercero. Modificación del Texto Refundido de l"
     ]
   ],
   "lesiona": [
@@ -22105,6 +22141,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title15",
       "art-527-undecies",
       "Artículo 527 undecies. Beneficiario último de las accio"
+    ],
+    [
+      "BOE-A-2009-14788",
+      "title4",
+      "art-44",
+      "Artículo 44. Acceso al Inventario General de Bienes y D"
     ]
   ],
   "legislativas": [
@@ -24605,6 +24647,42 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title4",
       "art-21",
       "Artículo 21. Datos que han de figurar en los Registros."
+    ],
+    [
+      "BOE-A-2009-9481",
+      "title2",
+      "art-15",
+      "Artículo 15. Validez del permiso de conducción en Españ"
+    ],
+    [
+      "BOE-A-2009-9481",
+      "title2",
+      "art-19",
+      "Artículo 19. Canje de oficio."
+    ],
+    [
+      "BOE-A-2009-9481",
+      "title2",
+      "art-34",
+      "Artículo 34. Declaración de nulidad o lesividad."
+    ],
+    [
+      "BOE-A-2009-9481",
+      "title2",
+      "art-39",
+      "Artículo 39. Suspensión cautelar de la vigencia del per"
+    ],
+    [
+      "BOE-A-2009-9481",
+      "title2",
+      "art-40",
+      "Artículo 40. Efectos de la declaración de nulidad, lesi"
+    ],
+    [
+      "BOE-A-2009-9481",
+      "title6",
+      "art-77",
+      "Artículo 77. Datos que han de figurar en el Registro."
     ]
   ],
   "legados": [
@@ -31075,6 +31153,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title11",
       "art-515",
       "Artículo 515. Oposición al pago."
+    ],
+    [
+      "BOE-A-2009-9481",
+      "title2",
+      "art-14",
+      "Artículo 14. Actuación de la Jefatura Provincial de Trá"
     ]
   ],
   "levantarse": [
@@ -31989,6 +32073,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2009-10751",
+      "title1",
+      "articulo-segundo-modificacion-de-la-ley-26-1988-de-29-de-jul",
+      "Artículo segundo. Modificación de la Ley 26/1988, de 29"
     ]
   ],
   "leyendas": [
@@ -33275,6 +33365,18 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title2",
       "art-19",
       "Artículo 19. Marcado CE."
+    ],
+    [
+      "BOE-A-2009-17606",
+      "title3",
+      "art-12",
+      "Artículo 12. Marcado de conformidad CE."
+    ],
+    [
+      "BOE-A-2009-17607",
+      "title3",
+      "art-11",
+      "Artículo 11. Marcado de conformidad CE."
     ]
   ],
   "lectora": [
@@ -36851,6 +36953,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title5",
       "art-104",
       "Artículo 104. Aseguramiento de la fuente de prueba."
+    ],
+    [
+      "BOE-A-2009-2073",
+      "title1",
+      "art-4",
+      "Artículo 4. Organización."
     ]
   ],
   "leera": [
@@ -36955,6 +37063,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "articulo-segundo-modificacion-del-codigo-civil",
       "Artículo segundo. Modificación del Código Civil."
+    ],
+    [
+      "BOE-A-2009-2552",
+      "title4",
+      "art-24",
+      "Artículo 24. Memoria anual."
     ]
   ],
   "legitimas": [
@@ -38031,6 +38145,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "art-3",
       "Artículo 3. Competencias específicas del título de Grad"
+    ],
+    [
+      "BOE-A-2009-14788",
+      "title3",
+      "art-41",
+      "Artículo 41. Adquisición a título gratuito de bienes mu"
     ]
   ],
   "lectivo": [
@@ -38385,6 +38505,18 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title11",
       "art-505",
       "Artículo 505. Tasación pericial."
+    ],
+    [
+      "BOE-A-2009-14788",
+      "title4",
+      "art-65",
+      "Artículo 65. Instrucción del procedimiento."
+    ],
+    [
+      "BOE-A-2009-9973",
+      "title3",
+      "art-18",
+      "Artículo 18. Adopción de medidas provisionales."
     ]
   ],
   "legalizada": [
@@ -38553,6 +38685,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title4",
       "art-62",
       "Artículo 62. La moción de censura."
+    ],
+    [
+      "BOE-A-2009-2552",
+      "title4",
+      "art-26",
+      "Artículo 26. Secretaría."
     ]
   ],
   "leido": [
@@ -38857,6 +38995,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title15",
       "art-521",
       "Artículo 521. Participación a distancia."
+    ],
+    [
+      "BOE-A-2009-14788",
+      "title5",
+      "art-76",
+      "Artículo 76. Resolución."
     ]
   ],
   "legatarios": [
@@ -42647,6 +42791,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title3",
       "art-14",
       "Artículo 14. Datos a consignar."
+    ],
+    [
+      "BOE-A-2009-2552",
+      "title2",
+      "art-2",
+      "Artículo 2. Emblema."
     ]
   ],
   "ler": [
@@ -43259,6 +43409,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "art-3",
       "Artículo 3. Finalidad de las enseñanzas artísticas de g"
+    ],
+    [
+      "BOE-A-2008-20802",
+      "title1",
+      "articulo-primero-modificacion-del-texto-refundido-de-la-ley-",
+      "Artículo primero. Modificación del Texto Refundido de l"
     ]
   ],
   "lecto": [
@@ -43987,6 +44143,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title7",
       "art-20",
       "Artículo 20. Desarrollo de las votaciones."
+    ],
+    [
+      "BOE-A-2009-2029",
+      "title3",
+      "art-31",
+      "Artículo 31. Actuación específica de los miembros de la"
     ]
   ],
   "leader": [
@@ -45033,6 +45195,24 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2009-12937",
+      "title1",
+      "art-3",
+      "Artículo 3. Clasificación de las explotaciones porcinas"
+    ],
+    [
+      "BOE-A-2009-12937",
+      "title1",
+      "art-4",
+      "Artículo 4. Condiciones mínimas de las explotaciones po"
+    ],
+    [
+      "BOE-A-2009-12937",
+      "title1",
+      "art-8",
+      "Artículo 8. Obligaciones de los titulares."
     ]
   ],
   "lee": [
@@ -47591,6 +47771,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title16",
       "art-9-6",
       "Artículo 9. Utilización."
+    ],
+    [
+      "BOE-A-2009-2552",
+      "title5",
+      "art-44",
+      "Artículo 44. Casos en que las Juntas extraordinarias se"
     ]
   ],
   "lesionadas": [
@@ -47847,6 +48033,24 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title6",
       "art-61",
       "Artículo 61. Tipos impositivos. Equipos médicos, aparat"
+    ],
+    [
+      "BOE-A-2009-17606",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito de aplicación y exclusiones."
+    ],
+    [
+      "BOE-A-2009-17606",
+      "title9",
+      "art-33",
+      "Artículo 33. Tarjeta de implantación."
+    ],
+    [
+      "BOE-A-2009-9481",
+      "title3",
+      "art-46",
+      "Artículo 46. Permisos y licencias de conducción ordinar"
     ]
   ],
   "leonor": [

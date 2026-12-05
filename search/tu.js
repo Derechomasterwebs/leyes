@@ -10211,6 +10211,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title5",
       "art-19",
       "Artículo 19. De las deliberaciones."
+    ],
+    [
+      "BOE-A-2009-11932",
+      "title2",
+      "art-19",
+      "Artículo 19. Programa de Protección Radiológica."
     ]
   ],
   "tuviese": [
@@ -13645,6 +13651,18 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title1",
       "art-6",
       "Artículo 6. Acreditación de la situación legal de cese "
+    ],
+    [
+      "BOE-A-2009-441",
+      "title1",
+      "art-2",
+      "Artículo 2. Órganos competentes para la restitución."
+    ],
+    [
+      "BOE-A-2009-441",
+      "title1",
+      "art-3",
+      "Artículo 3. Iniciación del procedimiento. Solicitud de "
     ]
   ],
   "tuviesen": [
@@ -16455,6 +16473,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title4",
       "art-23",
       "Artículo 23. Modificación de la Ley 37/1992, de 28 de d"
+    ],
+    [
+      "BOE-A-2009-1171",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "tunel": [
@@ -17043,6 +17067,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title1",
       "art-11",
       "Artículo 11. Características y organización de los peri"
+    ],
+    [
+      "BOE-A-2009-14788",
+      "title9",
+      "art-141",
+      "Artículo 141. Administradores en sociedades tuteladas."
     ]
   ],
   "tutelando": [
@@ -19827,6 +19857,18 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title1",
       "articulo-decimosexto-modificacion-del-real-decreto-2060-2008",
       "Artículo decimosexto. Modificación del Real Decreto 206"
+    ],
+    [
+      "BOE-A-2009-11932",
+      "title2",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2009-11932",
+      "title2",
+      "art-13",
+      "Artículo 13. Declaración de modificación y baja de inst"
     ]
   ],
   "tur": [
@@ -20251,6 +20293,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title2",
       "art-9",
       "Artículo 9. Restricciones a la circulación de vegetales"
+    ],
+    [
+      "BOE-A-2009-1171",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "tuberizacion": [
@@ -20591,6 +20639,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title1",
       "articulo-decimosexto-modificacion-del-real-decreto-2060-2008",
       "Artículo decimosexto. Modificación del Real Decreto 206"
+    ],
+    [
+      "BOE-A-2009-11932",
+      "title2",
+      "art-19",
+      "Artículo 19. Programa de Protección Radiológica."
     ]
   ],
   "tupidos": [
@@ -21477,6 +21531,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title4",
       "art-8",
       "Art. 8. Prácticas obligatorias."
+    ],
+    [
+      "BOE-A-2009-1171",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "turoperadores": [

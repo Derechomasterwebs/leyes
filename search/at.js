@@ -10855,6 +10855,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title4",
       "art-14",
       "Artículo 14. Agencias de colocación."
+    ],
+    [
+      "BOE-A-2009-2029",
+      "title3",
+      "art-25",
+      "Artículo 25. El punto de información."
     ]
   ],
   "atienden": [
@@ -13077,6 +13083,24 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title4",
       "art-84",
       "Artículo 84. Reintegración de la sociedad."
+    ],
+    [
+      "BOE-A-2009-15442",
+      "title1",
+      "art-7",
+      "Artículo 7. Prolongación de efectos de la incapacidad t"
+    ],
+    [
+      "BOE-A-2009-14788",
+      "title4",
+      "art-45",
+      "Artículo 45. Acceso al Inventario General de Bienes y D"
+    ],
+    [
+      "BOE-A-2009-2029",
+      "title3",
+      "art-26",
+      "Artículo 26. La oficina de recepción de denuncias."
     ]
   ],
   "atenuar": [
@@ -14227,6 +14251,18 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title1",
       "art-4",
       "Artículo 4. Registros de las Administraciones públicas."
+    ],
+    [
+      "BOE-A-2009-17606",
+      "title1",
+      "art-4",
+      "Artículo 4. Garantías sanitarias de los productos."
+    ],
+    [
+      "BOE-A-2008-20751",
+      "title1",
+      "art-18",
+      "Artículo 18. Convenios de colaboración con las entidade"
     ]
   ],
   "atribuyendose": [
@@ -15091,6 +15127,18 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title5",
       "art-106",
       "Artículo 106. Acondicionamiento de las materias reglame"
+    ],
+    [
+      "BOE-A-2009-16109",
+      "title1",
+      "art-5",
+      "Artículo 5. Etiquetado, presentación y publicidad."
+    ],
+    [
+      "BOE-A-2009-3673",
+      "title3",
+      "art-20",
+      "Artículo 20. Sistema de registro."
     ]
   ],
   "atribuyen": [
@@ -23777,6 +23825,18 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title1",
       "art-2",
       "Artículo 2. Solicitudes de autorización."
+    ],
+    [
+      "BOE-A-2009-4724",
+      "title2",
+      "art-13",
+      "Artículo 13. Informe de maternidad."
+    ],
+    [
+      "BOE-A-2009-4724",
+      "title2",
+      "art-20",
+      "Artículo 20. Informe de maternidad."
     ]
   ],
   "atraido": [
@@ -24111,6 +24171,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title1",
       "art-14",
       "Artículo 14. Imputaciones de crédito."
+    ],
+    [
+      "BOE-A-2009-17001",
+      "title1",
+      "art-2",
+      "Artículo 2. Proyectos de inversión y actuaciones financ"
     ]
   ],
   "atribuyendola": [
@@ -25077,6 +25143,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title10",
       "art-177",
       "Artículo 177. Helicópteros."
+    ],
+    [
+      "BOE-A-2008-20802",
+      "title1",
+      "articulo-quinto-modificacion-de-la-ley-37-1992-de-28-de-dici",
+      "Artículo quinto. Modificación de la Ley 37/1992, de 28 "
     ]
   ],
   "ataudes": [
@@ -25857,6 +25929,24 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title4",
       "art-15",
       "Artículo 15. Correspondencia de los módulos profesional"
+    ],
+    [
+      "BOE-A-2009-18476",
+      "title4",
+      "art-15",
+      "Artículo 15. Correspondencia de los módulos profesional"
+    ],
+    [
+      "BOE-A-2009-12937",
+      "title1",
+      "art-7",
+      "Artículo 7. Registro de explotaciones."
+    ],
+    [
+      "BOE-A-2008-20751",
+      "title2",
+      "art-36",
+      "Artículo 36. Condiciones de uso y gestión."
     ]
   ],
   "atribuyese": [
@@ -26879,6 +26969,24 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title1",
       "art-12",
       "Artículo 12. Cooperación con las Administraciones Local"
+    ],
+    [
+      "BOE-A-2009-14788",
+      "title4",
+      "art-43",
+      "Artículo 43. Normas generales de acceso."
+    ],
+    [
+      "BOE-A-2009-14788",
+      "title7",
+      "art-92",
+      "Artículo 92. Concurso."
+    ],
+    [
+      "BOE-A-2009-14788",
+      "title7",
+      "art-109",
+      "Artículo 109. Criterios aplicables."
     ]
   ],
   "atribuyendoles": [
@@ -27544,6 +27652,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
     ],
     [
       "BOE-A-2009-19149",
+      "title4",
+      "art-15",
+      "Artículo 15. Correspondencia de los módulos profesional"
+    ],
+    [
+      "BOE-A-2009-18476",
       "title4",
       "art-15",
       "Artículo 15. Correspondencia de los módulos profesional"
@@ -28887,6 +29001,18 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title9",
       "art-18",
       "Artículo 18. Interoperabilidad en la política de firma "
+    ],
+    [
+      "BOE-A-2009-14788",
+      "title3",
+      "art-33",
+      "Artículo 33. Procedimiento."
+    ],
+    [
+      "BOE-A-2008-20751",
+      "title2",
+      "art-30",
+      "Artículo 30. Gestión de las viviendas protegidas en arr"
     ]
   ],
   "atentar": [
@@ -30231,6 +30357,24 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title5",
       "art-25",
       "Artículo 25. Garantía y pago del precio."
+    ],
+    [
+      "BOE-A-2009-14788",
+      "title7",
+      "art-105",
+      "Artículo 105. Adjudicación."
+    ],
+    [
+      "BOE-A-2009-14788",
+      "title7",
+      "art-115",
+      "Artículo 115. Renuncia o incumplimiento."
+    ],
+    [
+      "BOE-A-2009-14788",
+      "title7",
+      "art-117",
+      "Artículo 117. Comunicación al adquirente."
     ]
   ],
   "atribuirseles": [
@@ -32923,6 +33067,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title3",
       "art-15",
       "Artículo 15. Entrada y registro en domicilio y edificio"
+    ],
+    [
+      "BOE-A-2009-2073",
+      "title3",
+      "art-8",
+      "Artículo 8. Información de carácter general contenida e"
     ]
   ],
   "atraso": [
@@ -33415,6 +33565,18 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title20",
       "art-159",
       "Artículo 159. Estatutos."
+    ],
+    [
+      "BOE-A-2009-17606",
+      "title4",
+      "art-17",
+      "Artículo 17. Productos destinados a investigaciones clí"
+    ],
+    [
+      "BOE-A-2009-17607",
+      "title4",
+      "art-15",
+      "Artículo 15. Productos destinados a investigaciones clí"
     ]
   ],
   "atrapar": [
@@ -34157,6 +34319,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title3",
       "art-33",
       "Artículo 33. Prohibición de ingresos atípicos."
+    ],
+    [
+      "BOE-A-2009-13988",
+      "title2",
+      "art-6",
+      "Artículo 6. Aportación a realizar por los prestadores d"
     ]
   ],
   "atentados": [
@@ -35579,6 +35747,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title3",
       "art-14",
       "Artículo 14. Criterios de modificación sustancial."
+    ],
+    [
+      "BOE-A-2008-20751",
+      "title2",
+      "art-58",
+      "Artículo 58. Actuaciones protegidas."
     ]
   ],
   "atomos": [
@@ -35959,6 +36133,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title6",
       "art-25",
       "Artículo 25. Baja de personal retirado, o con la condic"
+    ],
+    [
+      "BOE-A-2009-14788",
+      "title4",
+      "art-68",
+      "Artículo 68. Ejercicio de la recuperación de la posesió"
     ]
   ],
   "atraidos": [
@@ -37105,6 +37285,82 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title1",
       "art-2",
       "Artículo 2. Derechos y obligaciones de los suministrado"
+    ]
+  ],
+  "atco": [
+    [
+      "BOE-A-2009-16482",
+      "title1",
+      "art-3",
+      "Artículo 3. Competencia lingüística en castellano de lo"
+    ],
+    [
+      "BOE-A-2009-16482",
+      "title2",
+      "art-6",
+      "Artículo 6. Validez del certificado."
+    ],
+    [
+      "BOE-A-2009-16482",
+      "title2",
+      "art-7",
+      "Artículo 7. Procedimiento para la aprobación de los cam"
+    ],
+    [
+      "BOE-A-2009-16482",
+      "title2",
+      "art-8",
+      "Artículo 8. Formación de unidad en casos de cambio de p"
+    ]
+  ],
+  "atpms": [
+    [
+      "BOE-A-2008-20751",
+      "title1",
+      "art-4",
+      "Artículo 4. Determinación y acreditación de los ingreso"
+    ],
+    [
+      "BOE-A-2008-20751",
+      "title1",
+      "art-10",
+      "Artículo 10. Precios máximos de las viviendas protegida"
+    ],
+    [
+      "BOE-A-2008-20751",
+      "title1",
+      "art-11",
+      "Artículo 11. Ámbitos territoriales de precio máximo sup"
+    ],
+    [
+      "BOE-A-2008-20751",
+      "title2",
+      "art-22",
+      "Artículo 22. Viviendas protegidas para arrendamiento."
+    ],
+    [
+      "BOE-A-2008-20751",
+      "title2",
+      "art-27",
+      "Artículo 27. Financiación de la promoción de viviendas "
+    ],
+    [
+      "BOE-A-2008-20751",
+      "title2",
+      "art-28",
+      "Artículo 28. Financiación de la promoción de viviendas "
+    ],
+    [
+      "BOE-A-2008-20751",
+      "title2",
+      "art-32",
+      "Artículo 32. Viviendas protegidas para venta."
+    ],
+    [
+      "BOE-A-2008-20751",
+      "title2",
+      "art-43",
+      "Artículo 43. Subsidiación de préstamos convenidos a los"
     ]
   ]
 };

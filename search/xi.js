@@ -649,6 +649,12 @@ window.BOE_SEARCH_SHARDS["xi"] = {
       "title1",
       "art-2",
       "Artículo 2. Modelo general de título."
+    ],
+    [
+      "BOE-A-2009-17606",
+      "title3",
+      "art-12",
+      "Artículo 12. Marcado de conformidad CE."
     ]
   ],
   "xiv": [
@@ -1571,6 +1577,18 @@ window.BOE_SEARCH_SHARDS["xi"] = {
       "title4",
       "art-32",
       "Artículo 32. Disposiciones generales."
+    ],
+    [
+      "BOE-A-2009-17606",
+      "title1",
+      "art-5",
+      "Artículo 5. Requisitos esenciales."
+    ],
+    [
+      "BOE-A-2009-17606",
+      "title3",
+      "art-13",
+      "Artículo 13. Condiciones para la colocación del marcado"
     ]
   ],
   "xiphias": [

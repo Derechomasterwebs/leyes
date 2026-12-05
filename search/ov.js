@@ -301,6 +301,18 @@ window.BOE_SEARCH_SHARDS["ov"] = {
       "title6",
       "art-89",
       "Artículo 89. Condiciones de concesión."
+    ],
+    [
+      "BOE-A-2009-17606",
+      "title1",
+      "art-5",
+      "Artículo 5. Requisitos esenciales."
+    ],
+    [
+      "BOE-A-2009-12937",
+      "title1",
+      "art-5",
+      "Artículo 5. Identificación de los animales."
     ]
   ],
   "ovino": [
@@ -691,6 +703,12 @@ window.BOE_SEARCH_SHARDS["ov"] = {
       "title1",
       "art-3",
       "Artículo 3. Descripción de la condecoración."
+    ],
+    [
+      "BOE-A-2009-2552",
+      "title2",
+      "art-2",
+      "Artículo 2. Emblema."
     ]
   ],
   "oveja": [
@@ -1359,6 +1377,12 @@ window.BOE_SEARCH_SHARDS["ov"] = {
       "title5",
       "art-49",
       "Artículo 49. Importe de los avales del Estado."
+    ],
+    [
+      "BOE-A-2009-5311",
+      "title2",
+      "art-5",
+      "Artículo 5. Modificación del Real Decreto-ley 7/2008, d"
     ]
   ]
 };

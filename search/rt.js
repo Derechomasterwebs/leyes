@@ -333,6 +333,48 @@ window.BOE_SEARCH_SHARDS["rt"] = {
       "title6",
       "art-94",
       "Artículo 94. Porcentaje sobre el rendimiento de la tasa"
+    ],
+    [
+      "BOE-A-2009-13988",
+      "title1",
+      "art-2",
+      "Artículo 2. Financiación."
+    ],
+    [
+      "BOE-A-2009-13988",
+      "title1",
+      "art-3",
+      "Artículo 3. Límites de la financiación y dimensión econ"
+    ],
+    [
+      "BOE-A-2009-13988",
+      "title2",
+      "art-4",
+      "Artículo 4. Porcentaje sobre el rendimiento de la tasa "
+    ],
+    [
+      "BOE-A-2009-13988",
+      "title2",
+      "art-6",
+      "Artículo 6. Aportación a realizar por los prestadores d"
+    ],
+    [
+      "BOE-A-2009-13988",
+      "title3",
+      "art-7",
+      "Artículo 7. Ingresos derivados de la actividad."
+    ],
+    [
+      "BOE-A-2009-13988",
+      "title4",
+      "art-8",
+      "Artículo 8. Fondo de reserva."
+    ],
+    [
+      "BOE-A-2009-13988",
+      "title5",
+      "art-9",
+      "Artículo 9. Obligaciones adicionales de servicio públic"
     ]
   ],
   "rtc": [

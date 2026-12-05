@@ -9827,6 +9827,24 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title1",
       "art-10",
       "Artículo 10. Prórrogas de los permisos."
+    ],
+    [
+      "BOE-A-2009-17606",
+      "title2",
+      "art-9",
+      "Artículo 9. Licencia previa de funcionamiento de instal"
+    ],
+    [
+      "BOE-A-2009-17607",
+      "title2",
+      "art-9",
+      "Artículo 9. Licencia previa de funcionamiento de instal"
+    ],
+    [
+      "BOE-A-2009-11932",
+      "title2",
+      "art-9",
+      "Artículo 9. Autorización."
     ]
   ],
   "otorgaron": [
@@ -13195,6 +13213,12 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title4",
       "art-11",
       "Artículo 11. Inscripción de los centros de reconocimien"
+    ],
+    [
+      "BOE-A-2009-14788",
+      "title3",
+      "art-14",
+      "Artículo 14. Distribución del caudal hereditario."
     ]
   ],
   "otorgaren": [

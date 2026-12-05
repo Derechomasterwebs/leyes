@@ -1745,6 +1745,12 @@ window.BOE_SEARCH_SHARDS["is"] = {
       "title2",
       "art-8",
       "Artículo 8. Actuaciones subvencionables."
+    ],
+    [
+      "BOE-A-2008-20802",
+      "title1",
+      "articulo-primero-modificacion-del-texto-refundido-de-la-ley-",
+      "Artículo primero. Modificación del Texto Refundido de l"
     ]
   ],
   "isla": [
@@ -4557,6 +4563,36 @@ window.BOE_SEARCH_SHARDS["is"] = {
       "title4",
       "art-14",
       "Artículo 14. El número de depósito legal en las publica"
+    ],
+    [
+      "BOE-A-2009-504",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2009-504",
+      "title1",
+      "art-2",
+      "Artículo 2. Funciones relativas a la gestión del ISBN."
+    ],
+    [
+      "BOE-A-2009-504",
+      "title1",
+      "art-3",
+      "Artículo 3. Relación con la Agencia internacional del I"
+    ],
+    [
+      "BOE-A-2009-504",
+      "title1",
+      "art-4",
+      "Artículo 4. Estructura e indicación del ISBN."
+    ],
+    [
+      "BOE-A-2009-504",
+      "title1",
+      "art-5",
+      "Artículo 5. Efectos de la asignación del ISBN."
     ]
   ],
   "isocianatos": [

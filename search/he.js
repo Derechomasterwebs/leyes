@@ -739,6 +739,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title7",
       "art-109",
       "Artículo 109. Comunicaciones de las comunidades autónom"
+    ],
+    [
+      "BOE-A-2009-12937",
+      "title1",
+      "art-4",
+      "Artículo 4. Condiciones mínimas de las explotaciones po"
     ]
   ],
   "hecha": [
@@ -3699,6 +3705,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title6",
       "art-96",
       "Artículo 96. Condiciones de concesión."
+    ],
+    [
+      "BOE-A-2009-12937",
+      "title1",
+      "art-4",
+      "Artículo 4. Condiciones mínimas de las explotaciones po"
     ]
   ],
   "herramientas": [
@@ -5155,6 +5167,24 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title1",
       "articulo-segundo-modificacion-de-la-ley-20-1991-de-7-de-juni",
       "Artículo segundo. Modificación de la Ley 20/1991, de 7 "
+    ],
+    [
+      "BOE-A-2009-14788",
+      "title3",
+      "art-41",
+      "Artículo 41. Adquisición a título gratuito de bienes mu"
+    ],
+    [
+      "BOE-A-2009-13988",
+      "title1",
+      "art-2",
+      "Artículo 2. Financiación."
+    ],
+    [
+      "BOE-A-2009-2552",
+      "title6",
+      "art-48",
+      "Artículo 48. Caudales de la Academia."
     ]
   ],
   "helipuertos": [
@@ -5613,6 +5643,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title2",
       "art-5",
       "Artículo 5. Necesidad y suficiencia del servicio AFIS."
+    ],
+    [
+      "BOE-A-2009-3145",
+      "title2",
+      "art-5",
+      "Artículo 5. Alcance de la inspección aeronáutica."
     ]
   ],
   "hemerotecas": [
@@ -6687,6 +6723,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title2",
       "art-31",
       "Artículo 31. Personas menores de edad en familias LGTBI"
+    ],
+    [
+      "BOE-A-2009-15439",
+      "title1",
+      "art-4",
+      "Artículo 4. Objetivos del Fondo y principios que lo ins"
     ]
   ],
   "hechas": [
@@ -9297,6 +9339,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2009-9481",
+      "title3",
+      "art-42",
+      "Artículo 42. Objeto de las pruebas de aptitud."
     ]
   ],
   "herbicidas": [
@@ -11539,6 +11587,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title6",
       "art-43",
       "Artículo 43. Honores fúnebres al Heredero de la Corona."
+    ],
+    [
+      "BOE-A-2009-14788",
+      "title3",
+      "art-5",
+      "Artículo 5. Inicio del procedimiento."
     ]
   ],
   "hereditarias": [
@@ -11771,6 +11825,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title5",
       "art-110",
       "Artículo 110. Régimen de la transmisión mortis causa."
+    ],
+    [
+      "BOE-A-2009-14788",
+      "title3",
+      "art-8",
+      "Artículo 8. Tramitación."
     ]
   ],
   "hereditario": [
@@ -11995,6 +12055,48 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title1",
       "articulo-segundo-modificacion-del-codigo-civil",
       "Artículo segundo. Modificación del Código Civil."
+    ],
+    [
+      "BOE-A-2009-14788",
+      "title3",
+      "art-4",
+      "Artículo 4. Normativa aplicable."
+    ],
+    [
+      "BOE-A-2009-14788",
+      "title3",
+      "art-10",
+      "Artículo 10. Administración de los bienes y derechos."
+    ],
+    [
+      "BOE-A-2009-14788",
+      "title3",
+      "art-11",
+      "Artículo 11. Excepción de venta de bienes del caudal he"
+    ],
+    [
+      "BOE-A-2009-14788",
+      "title3",
+      "art-12",
+      "Artículo 12. Enajenación de bienes y derechos."
+    ],
+    [
+      "BOE-A-2009-14788",
+      "title3",
+      "art-13",
+      "Artículo 13. Cuenta general del abintestato."
+    ],
+    [
+      "BOE-A-2009-14788",
+      "title3",
+      "art-14",
+      "Artículo 14. Distribución del caudal hereditario."
+    ],
+    [
+      "BOE-A-2009-14788",
+      "title3",
+      "art-15",
+      "Artículo 15. Abintestatos acaecidos fuera del territori"
     ]
   ],
   "heredera": [
@@ -12069,6 +12171,24 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title4",
       "art-15",
       "Artículo 15. Ingreso del Heredero o la Heredera de la C"
+    ],
+    [
+      "BOE-A-2009-14788",
+      "title3",
+      "art-4",
+      "Artículo 4. Normativa aplicable."
+    ],
+    [
+      "BOE-A-2009-14788",
+      "title3",
+      "art-5",
+      "Artículo 5. Inicio del procedimiento."
+    ],
+    [
+      "BOE-A-2009-14788",
+      "title3",
+      "art-9",
+      "Artículo 9. Entrega de los bienes."
     ]
   ],
   "helvetica": [
@@ -12379,6 +12499,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title4",
       "art-53",
       "Artículo 53."
+    ],
+    [
+      "BOE-A-2009-14788",
+      "title3",
+      "art-12",
+      "Artículo 12. Enajenación de bienes y derechos."
     ]
   ],
   "hermanas": [
@@ -13653,6 +13779,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title2",
       "art-21",
       "Artículo 21. Servicios y equipos obligatorios para la c"
+    ],
+    [
+      "BOE-A-2009-9043",
+      "title2",
+      "art-2-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "hemoterapia": [
@@ -14261,6 +14393,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2009-12937",
+      "title1",
+      "art-4",
+      "Artículo 4. Condiciones mínimas de las explotaciones po"
     ]
   ],
   "hertzianas": [
@@ -14633,6 +14771,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title33",
       "art-20-6",
       "Artículo 20. Cargaderos."
+    ],
+    [
+      "BOE-A-2009-2029",
+      "title3",
+      "art-9",
+      "Artículo 9. Procedimientos y modelos de recogida de dat"
     ]
   ],
   "hervido": [
@@ -14897,6 +15041,24 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title3",
       "art-9",
       "Artículo 9. Objetivos generales."
+    ],
+    [
+      "BOE-A-2009-18476",
+      "title2",
+      "art-5",
+      "Artículo 5. Competencias profesionales, personales y so"
+    ],
+    [
+      "BOE-A-2009-18476",
+      "title2",
+      "art-6",
+      "Artículo 6. Relación de cualificaciones y unidades de c"
+    ],
+    [
+      "BOE-A-2009-18476",
+      "title2",
+      "art-7",
+      "Artículo 7. Entorno profesional."
     ]
   ],
   "hemicelulosa": [
@@ -16367,6 +16529,14 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title3",
       "art-19",
       "Artículo 19. Difusión de los documentos de archivo y de"
+    ]
+  ],
+  "hematologicos": [
+    [
+      "BOE-A-2009-9481",
+      "title3",
+      "art-43",
+      "Artículo 43. Pruebas a realizar."
     ]
   ]
 };

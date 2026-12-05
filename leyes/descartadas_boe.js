@@ -1955,5 +1955,141 @@ window.BOE_DESCARTADAS = {
   "BOE-A-2009-19768": {
     "fechaAct": "20251219T120502Z",
     "motivo": "sin fecha informada"
+  },
+  "BOE-A-2009-18003": {
+    "fechaAct": "20251219T120454Z",
+    "motivo": "sin fecha informada"
+  },
+  "BOE-A-2009-18118": {
+    "fechaAct": "20251219T120454Z",
+    "motivo": "sin fecha informada"
+  },
+  "BOE-A-2009-18119": {
+    "fechaAct": "20251219T120454Z",
+    "motivo": "sin fecha informada"
+  },
+  "BOE-A-2009-18358": {
+    "fechaAct": "20251219T120454Z",
+    "motivo": "sin fecha informada"
+  },
+  "BOE-A-2009-17893": {
+    "fechaAct": "20251219T120452Z",
+    "motivo": "sin fecha informada"
+  },
+  "BOE-A-2009-16726": {
+    "fechaAct": "20251219T120445Z",
+    "motivo": "sin fecha informada"
+  },
+  "BOE-A-2009-16796": {
+    "fechaAct": "20251219T120445Z",
+    "motivo": "sin fecha informada"
+  },
+  "BOE-A-2009-16144": {
+    "fechaAct": "20251219T120441Z",
+    "motivo": "sin fecha informada"
+  },
+  "BOE-A-2009-16021": {
+    "fechaAct": "20251219T120440Z",
+    "motivo": "sin fecha informada"
+  },
+  "BOE-A-2009-16022": {
+    "fechaAct": "20251219T120440Z",
+    "motivo": "sin fecha informada"
+  },
+  "BOE-A-2009-14790": {
+    "fechaAct": "20251219T120431Z",
+    "motivo": "sin fecha informada"
+  },
+  "BOE-A-2009-13781": {
+    "fechaAct": "20251219T120428Z",
+    "motivo": "sin fecha informada"
+  },
+  "BOE-A-2009-13496": {
+    "fechaAct": "20251219T120421Z",
+    "motivo": "sin fecha informada"
+  },
+  "BOE-A-2009-12753": {
+    "fechaAct": "20251219T120410Z",
+    "motivo": "sin fecha informada"
+  },
+  "BOE-A-2009-11678": {
+    "fechaAct": "20251219T120408Z",
+    "motivo": "sin fecha informada"
+  },
+  "BOE-A-2009-10900": {
+    "fechaAct": "20251219T120356Z",
+    "motivo": "sin fecha informada"
+  },
+  "BOE-A-2009-10759": {
+    "fechaAct": "20251219T120354Z",
+    "motivo": "sin fecha informada"
+  },
+  "BOE-A-2009-10762": {
+    "fechaAct": "20251219T120354Z",
+    "motivo": "sin fecha informada"
+  },
+  "BOE-A-2009-10331": {
+    "fechaAct": "20251219T120352Z",
+    "motivo": "sin fecha informada"
+  },
+  "BOE-A-2009-7628": {
+    "fechaAct": "20251219T120337Z",
+    "motivo": "sin fecha informada"
+  },
+  "BOE-A-2009-6647": {
+    "fechaAct": "20251219T120336Z",
+    "motivo": "sin fecha informada"
+  },
+  "BOE-A-2009-6168": {
+    "fechaAct": "20251219T120335Z",
+    "motivo": "sin fecha informada"
+  },
+  "BOE-A-2009-6414": {
+    "fechaAct": "20251219T120335Z",
+    "motivo": "sin fecha informada"
+  },
+  "BOE-A-2009-5824": {
+    "fechaAct": "20251219T120332Z",
+    "motivo": "sin fecha informada"
+  },
+  "BOE-A-2009-5614": {
+    "fechaAct": "20251219T120331Z",
+    "motivo": "sin fecha informada"
+  },
+  "BOE-A-2009-5618": {
+    "fechaAct": "20251219T120331Z",
+    "motivo": "sin fecha informada"
+  },
+  "BOE-A-2009-4726": {
+    "fechaAct": "20251219T120326Z",
+    "motivo": "sin fecha informada"
+  },
+  "BOE-A-2009-4688": {
+    "fechaAct": "20251219T120325Z",
+    "motivo": "sin fecha informada"
+  },
+  "BOE-A-2009-3025": {
+    "fechaAct": "20251219T120319Z",
+    "motivo": "sin fecha informada"
+  },
+  "BOE-A-2009-3428": {
+    "fechaAct": "20251219T120319Z",
+    "motivo": "sin fecha informada"
+  },
+  "BOE-A-2009-1964": {
+    "fechaAct": "20251219T120310Z",
+    "motivo": "sin fecha informada"
+  },
+  "BOE-A-2009-1312": {
+    "fechaAct": "20251219T120305Z",
+    "motivo": "sin fecha informada"
+  },
+  "BOE-A-2009-503": {
+    "fechaAct": "20251219T120301Z",
+    "motivo": "sin fecha informada"
+  },
+  "BOE-A-2009-654": {
+    "fechaAct": "20251219T120301Z",
+    "motivo": "sin fecha informada"
   }
 };
