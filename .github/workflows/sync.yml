@@ -33,6 +33,7 @@ jobs:
       - name: Ejecutar orquestador BOE
         env:
           SITE_URL: ${{ vars.SITE_URL }}
+          GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
         run: python3 scripts/main.py
 
       - name: Guardar cambios en el repositorio
