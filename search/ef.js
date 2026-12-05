@@ -12099,6 +12099,24 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title4",
       "art-115",
       "Artículo 115. Referencias a los programas públicos de e"
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title3",
+      "art-28",
+      "Artículo 28. Otras obligaciones de servicio público."
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title3",
+      "art-53",
+      "Artículo 53. Contratos."
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title3",
+      "art-54",
+      "Artículo 54. Transparencia y publicación de información"
     ]
   ],
   "efectuara": [
@@ -23297,6 +23315,12 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-43-2003-de-21-de-novie",
       "Artículo único. Modificación de la Ley 43/2003, de 21 d"
+    ],
+    [
+      "BOE-A-2014-2599",
+      "title2",
+      "art-3",
+      "Artículo 3. Fines."
     ]
   ],
   "eficientes": [
@@ -23899,6 +23923,36 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title2",
       "art-16",
       "Artículo 16. Finalidad y objeto."
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title5",
+      "art-64",
+      "Artículo 64. Duración, modificación, extinción y revoca"
+    ],
+    [
+      "BOE-A-2014-3376",
+      "title7",
+      "art-24",
+      "Artículo 24. Metodología para la fijación de la retribu"
+    ],
+    [
+      "BOE-A-2013-13767",
+      "title2",
+      "art-9",
+      "Artículo 9. Herramientas regulatorias para el cálculo d"
+    ],
+    [
+      "BOE-A-2013-13767",
+      "title3",
+      "art-14",
+      "Artículo 14. Tasa de retribución financiera del activo "
+    ],
+    [
+      "BOE-A-2013-13767",
+      "title5",
+      "art-19",
+      "Artículo 19. Valores unitarios de inversión y de operac"
     ]
   ],
   "efectuando": [
@@ -24213,6 +24267,12 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title1",
       "art-6",
       "Artículo 6. Propuestas de alta médica formuladas por la"
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title5",
+      "art-65",
+      "Artículo 65. Protección activa del dominio público radi"
     ]
   ],
   "efectuarlas": [

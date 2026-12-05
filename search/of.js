@@ -3873,6 +3873,24 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title2",
       "art-6",
       "Artículo 6. Condiciones y criterios básicos de las conv"
+    ],
+    [
+      "BOE-A-2014-6008",
+      "title4",
+      "art-13",
+      "Artículo 13. Convocatoria de la prueba de acceso para m"
+    ],
+    [
+      "BOE-A-2014-6008",
+      "title4",
+      "art-17",
+      "Artículo 17. Acceso para mayores de 45 años."
+    ],
+    [
+      "BOE-A-2014-6008",
+      "title5",
+      "art-23",
+      "Artículo 23. Porcentajes de reserva de plazas."
     ]
   ],
   "ofrecer": [
@@ -9601,6 +9619,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title3",
       "art-14",
       "Artículo 14. Acreditación institucional de centros de u"
+    ],
+    [
+      "BOE-A-2014-3329",
+      "title1",
+      "articulo-unico-modificacion-del-texto-refundido-de-la-ley-ge",
+      "Artículo único. Modificación del texto refundido de la "
     ]
   ],
   "ofertados": [
@@ -10041,6 +10065,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title4",
       "art-117",
       "Artículo 117. Modificación de la Ley 56/2003, de 16 de "
+    ],
+    [
+      "BOE-A-2014-3329",
+      "title1",
+      "articulo-unico-modificacion-del-texto-refundido-de-la-ley-ge",
+      "Artículo único. Modificación del texto refundido de la "
     ]
   ],
   "oficina": [
@@ -11731,6 +11761,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title2",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title3",
+      "art-53",
+      "Artículo 53. Contratos."
     ]
   ],
   "ofertan": [
@@ -11969,6 +12005,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title4",
       "art-69",
       "Artículo 69. Resolución de reclamaciones por los provee"
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title8",
+      "art-82",
+      "Artículo 82. Medidas cautelares en el procedimiento san"
     ]
   ],
   "ofertadas": [
@@ -12487,6 +12529,36 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title5",
       "art-152",
       "Artículo 152. Tramitación de las solicitudes de autoriz"
+    ],
+    [
+      "BOE-A-2014-6008",
+      "title3",
+      "art-7",
+      "Artículo 7. Establecimiento de procedimientos de admisi"
+    ],
+    [
+      "BOE-A-2014-6008",
+      "title4",
+      "art-16",
+      "Artículo 16. Acceso mediante acreditación de experienci"
+    ],
+    [
+      "BOE-A-2014-6008",
+      "title5",
+      "art-23",
+      "Artículo 23. Porcentajes de reserva de plazas."
+    ],
+    [
+      "BOE-A-2014-6008",
+      "title5",
+      "art-26",
+      "Artículo 26. Plazas reservadas a estudiantes con discap"
+    ],
+    [
+      "BOE-A-2014-6008",
+      "title5",
+      "art-27",
+      "Artículo 27. Plazas reservadas a deportistas de alto ni"
     ]
   ],
   "ofertada": [
@@ -12669,6 +12741,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title4",
       "art-105",
       "Artículo 105. Requisitos y proceso de atención."
+    ],
+    [
+      "BOE-A-2014-2360",
+      "title4",
+      "art-9",
+      "Artículo 9. Tipos de módulos profesionales."
     ]
   ],
   "ofertar": [
@@ -12995,6 +13073,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title2",
       "art-6",
       "Artículo 6. Condiciones y criterios básicos de las conv"
+    ],
+    [
+      "BOE-A-2014-2360",
+      "title6",
+      "art-18",
+      "Artículo 18. Oferta de las enseñanzas de Formación Prof"
     ]
   ],
   "ofrecido": [
@@ -13627,6 +13711,24 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title1",
       "art-4",
       "Artículo 4. Coordinación."
+    ],
+    [
+      "BOE-A-2014-3376",
+      "title3",
+      "art-5",
+      "Artículo 5. Definición y condiciones de aplicación de l"
+    ],
+    [
+      "BOE-A-2014-3376",
+      "title6",
+      "art-19",
+      "Artículo 19. Contenido mínimo de los contratos."
+    ],
+    [
+      "BOE-A-2014-3329",
+      "title1",
+      "articulo-unico-modificacion-del-texto-refundido-de-la-ley-ge",
+      "Artículo único. Modificación del texto refundido de la "
     ]
   ],
   "ofensas": [
@@ -15723,6 +15825,18 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title3",
       "art-6",
       "Artículo 6. Disponibilidad y colocación."
+    ],
+    [
+      "BOE-A-2014-6008",
+      "title3",
+      "art-7",
+      "Artículo 7. Establecimiento de procedimientos de admisi"
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title3",
+      "art-53",
+      "Artículo 53. Contratos."
     ]
   ],
   "oferentes": [
@@ -16351,6 +16465,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title11",
       "art-223",
       "Artículo 223. Ejecución de una orden europea de investi"
+    ],
+    [
+      "BOE-A-2014-3329",
+      "title1",
+      "articulo-unico-modificacion-del-texto-refundido-de-la-ley-ge",
+      "Artículo único. Modificación del texto refundido de la "
     ]
   ],
   "ofertado": [
@@ -16653,6 +16773,24 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title1",
       "art-5",
       "Artículo 5. Modificación del título VI de la Ley 34/199"
+    ],
+    [
+      "BOE-A-2014-3376",
+      "title2",
+      "art-4",
+      "Artículo 4. Suministros de los comercializadores de ref"
+    ],
+    [
+      "BOE-A-2014-3376",
+      "title6",
+      "art-19",
+      "Artículo 19. Contenido mínimo de los contratos."
+    ],
+    [
+      "BOE-A-2014-3329",
+      "title1",
+      "articulo-unico-modificacion-del-texto-refundido-de-la-ley-ge",
+      "Artículo único. Modificación del texto refundido de la "
     ]
   ],
   "ofreceran": [
@@ -17021,6 +17159,18 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title2",
       "art-5",
       "Artículo 5. Ventanilla única."
+    ],
+    [
+      "BOE-A-2013-13647",
+      "title5",
+      "art-33",
+      "Artículo 33. Formularios."
+    ],
+    [
+      "BOE-A-2013-13722",
+      "title3",
+      "art-6",
+      "Artículo 6. Punto general de entrada de facturas electr"
     ]
   ],
   "ofreciera": [
@@ -17615,6 +17765,18 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title4",
       "art-95",
       "Artículo 95. Conjunto de datos."
+    ],
+    [
+      "BOE-A-2014-6008",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title4",
+      "art-56",
+      "Artículo 56. Normalización técnica."
     ]
   ],
   "oficinales": [
@@ -18493,6 +18655,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title2",
       "art-6",
       "Artículo 6. Actividad docente e investigadora."
+    ],
+    [
+      "BOE-A-2014-1218",
+      "title1",
+      "art-7",
+      "Artículo 7. Formación mediante teleformación."
     ]
   ],
   "oficios": [
@@ -20937,6 +21105,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2014-2599",
+      "title5",
+      "art-32",
+      "Artículo 32. Aplicación de los fondos."
     ]
   ],
   "oficialias": [
@@ -20993,6 +21167,14 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title1",
       "art-12",
       "Artículo 12. Transmisión de la información."
+    ]
+  ],
+  "ofrezcamos": [
+    [
+      "BOE-A-2014-3329",
+      "title1",
+      "articulo-unico-modificacion-del-texto-refundido-de-la-ley-ge",
+      "Artículo único. Modificación del texto refundido de la "
     ]
   ]
 };

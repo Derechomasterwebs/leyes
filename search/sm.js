@@ -99,6 +99,18 @@ window.BOE_SEARCH_SHARDS["sm"] = {
       "title8",
       "articulo-decimosexto-modificacion-del-texto-refundido-de-la-",
       "Artículo decimosexto. Modificación del texto refundido "
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title3",
+      "art-49",
+      "Artículo 49. Guías de abonados."
+    ],
+    [
+      "BOE-A-2014-3329",
+      "title1",
+      "articulo-unico-modificacion-del-texto-refundido-de-la-ley-ge",
+      "Artículo único. Modificación del texto refundido de la "
     ]
   ],
   "smjera": [
@@ -701,6 +713,14 @@ window.BOE_SEARCH_SHARDS["sm"] = {
       "title1",
       "art-4",
       "Artículo 4. Producción de patata de siembra."
+    ]
+  ],
+  "small": [
+    [
+      "BOE-A-2014-458",
+      "title1",
+      "art-2",
+      "Artículo 2. Funciones."
     ]
   ]
 };

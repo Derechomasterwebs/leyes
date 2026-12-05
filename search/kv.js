@@ -57,6 +57,12 @@ window.BOE_SEARCH_SHARDS["kv"] = {
       "title1",
       "art-16",
       "Artículo 16. Modificación del Real Decreto 1164/2001, d"
+    ],
+    [
+      "BOE-A-2014-3376",
+      "title3",
+      "art-7",
+      "Artículo 7. Estructura general de los precios voluntari"
     ]
   ]
 };

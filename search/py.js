@@ -553,6 +553,60 @@ window.BOE_SEARCH_SHARDS["py"] = {
       "title6",
       "art-28",
       "Artículo 28. Estructuras paritarias sectoriales."
+    ],
+    [
+      "BOE-A-2014-458",
+      "title1",
+      "art-1",
+      "Artículo 1. Naturaleza y adscripción."
+    ],
+    [
+      "BOE-A-2014-458",
+      "title1",
+      "art-2",
+      "Artículo 2. Funciones."
+    ],
+    [
+      "BOE-A-2014-458",
+      "title1",
+      "art-3",
+      "Artículo 3. Composición."
+    ],
+    [
+      "BOE-A-2014-458",
+      "title1",
+      "art-5",
+      "Artículo 5. Pleno."
+    ],
+    [
+      "BOE-A-2014-458",
+      "title1",
+      "art-6",
+      "Artículo 6. Comisión Permanente."
+    ],
+    [
+      "BOE-A-2014-458",
+      "title2",
+      "art-9",
+      "Artículo 9. Naturaleza y adscripción."
+    ],
+    [
+      "BOE-A-2014-458",
+      "title2",
+      "art-10",
+      "Artículo 10. Fines y funciones."
+    ],
+    [
+      "BOE-A-2014-458",
+      "title2",
+      "art-13",
+      "Artículo 13. Informe Anual sobre la situación de plazos"
+    ],
+    [
+      "BOE-A-2014-458",
+      "title2",
+      "art-14",
+      "Artículo 14. Composición y organización."
     ]
   ],
   "pymes": [

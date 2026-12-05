@@ -2817,6 +2817,66 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title2",
       "art-11",
       "Artículo 11. Periodicidad y medios de remisión de la in"
+    ],
+    [
+      "BOE-A-2014-7065",
+      "title5",
+      "art-33",
+      "Artículo 33. Trazabilidad."
+    ],
+    [
+      "BOE-A-2014-6277",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2014-6277",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2014-6277",
+      "title2",
+      "art-5",
+      "Artículo 5. Solicitudes de autorización de uso."
+    ],
+    [
+      "BOE-A-2014-6277",
+      "title2",
+      "art-7",
+      "Artículo 7. Identificación del medicamento, garantías d"
+    ],
+    [
+      "BOE-A-2014-6277",
+      "title2",
+      "art-9",
+      "Artículo 9. Procedimiento de autorización."
+    ],
+    [
+      "BOE-A-2014-6277",
+      "title3",
+      "art-13",
+      "Artículo 13. Informe anual."
+    ],
+    [
+      "BOE-A-2014-6277",
+      "title3",
+      "art-14",
+      "Artículo 14. Situaciones excepcionales."
+    ],
+    [
+      "BOE-A-2014-3329",
+      "title1",
+      "articulo-unico-modificacion-del-texto-refundido-de-la-ley-ge",
+      "Artículo único. Modificación del texto refundido de la "
+    ],
+    [
+      "BOE-A-2013-13722",
+      "title3",
+      "art-5",
+      "Artículo 5. Formato de las facturas electrónicas y su f"
     ]
   ],
   "aviso": [
@@ -4239,6 +4299,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-42-2007-de-13-de-dicie",
       "Artículo único. Modificación de la Ley 42/2007, de 13 d"
+    ],
+    [
+      "BOE-A-2014-2599",
+      "title3",
+      "art-11",
+      "Artículo 11. Académicos y Académicas correspondientes."
     ]
   ],
   "avalados": [
@@ -4409,6 +4475,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title1",
       "art-4",
       "Artículo 4. Actuaciones objeto de subvención."
+    ],
+    [
+      "BOE-A-2014-2599",
+      "title4",
+      "art-15",
+      "Artículo 15. Junta Plenaria."
     ]
   ],
   "avanza": [
@@ -4677,6 +4749,18 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title7",
       "art-70-bis",
       "Artículo 70 bis. Facultades de suspensión tras la apert"
+    ],
+    [
+      "BOE-A-2014-6277",
+      "title2",
+      "art-5",
+      "Artículo 5. Solicitudes de autorización de uso."
+    ],
+    [
+      "BOE-A-2014-3372",
+      "title3",
+      "art-12",
+      "Artículo 12. Informe sobre las previsiones macroeconómi"
     ]
   ],
   "avalar": [
@@ -6035,6 +6119,18 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title7",
       "art-92",
       "Artículo 92. Subvenciones a las Entidades locales por s"
+    ],
+    [
+      "BOE-A-2014-5738",
+      "title2",
+      "art-3",
+      "Artículo 3. Funciones."
+    ],
+    [
+      "BOE-A-2014-2489",
+      "title1",
+      "art-6",
+      "Artículo 6. Contenido del Plan General de Residuos Radi"
     ]
   ],
   "averias": [
@@ -8307,6 +8403,24 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title2",
       "art-50",
       "Artículo 50. Operación de aeronaves civiles pilotadas p"
+    ],
+    [
+      "BOE-A-2014-1687",
+      "title2",
+      "art-10",
+      "Artículo 10. Mecánico mayor naval."
+    ],
+    [
+      "BOE-A-2014-1687",
+      "title2",
+      "art-11",
+      "Artículo 11. Mecánico naval."
+    ],
+    [
+      "BOE-A-2013-13722",
+      "title3",
+      "art-5",
+      "Artículo 5. Formato de las facturas electrónicas y su f"
     ]
   ],
   "avanzar": [
@@ -8525,6 +8639,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title2",
       "art-4",
       "Artículo 4. Planificación energética."
+    ],
+    [
+      "BOE-A-2014-458",
+      "title2",
+      "art-10",
+      "Artículo 10. Fines y funciones."
     ]
   ],
   "averiguacion": [
@@ -10049,6 +10169,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title1",
       "art-5",
       "Artículo 5. Comercialización y registro."
+    ],
+    [
+      "BOE-A-2014-2599",
+      "title4",
+      "art-27",
+      "Artículo 27. Secciones: composición y funciones."
     ]
   ],
   "avanzados": [
@@ -12645,6 +12771,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title4",
       "art-57-bis",
       "Artículo 57 bis. Derechos de los consumidores en relaci"
+    ],
+    [
+      "BOE-A-2014-3376",
+      "title6",
+      "art-19",
+      "Artículo 19. Contenido mínimo de los contratos."
     ]
   ],
   "avicultura": [
@@ -13431,6 +13563,30 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-43-2003-de-21-de-novie",
       "Artículo único. Modificación de la Ley 43/2003, de 21 d"
+    ],
+    [
+      "BOE-A-2014-6085",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2014-5438",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2014-5438",
+      "title1",
+      "art-3",
+      "Artículo 3. Condiciones generales para la autorización "
+    ],
+    [
+      "BOE-A-2014-5438",
+      "title1",
+      "art-5",
+      "Artículo 5. Condiciones para la autorización específica"
     ]
   ],
   "avocarlas": [
@@ -13655,6 +13811,18 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title5",
       "art-52",
       "Artículo 52. Importe de los Avales del Estado."
+    ],
+    [
+      "BOE-A-2014-3372",
+      "title3",
+      "art-10",
+      "Artículo 10. Contenido de los informes."
+    ],
+    [
+      "BOE-A-2014-2599",
+      "title3",
+      "art-6",
+      "Artículo 6. Académicos y Académicas de número."
     ]
   ],
   "avise": [
@@ -13817,6 +13985,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title2",
       "art-40",
       "Artículo 40. Aprobación de material."
+    ],
+    [
+      "BOE-A-2014-5399",
+      "title1",
+      "art-3",
+      "Artículo 3. Requisitos aplicables."
     ]
   ],
   "avila": [

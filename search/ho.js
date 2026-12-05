@@ -813,6 +813,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title1",
       "art-3",
       "Artículo 3. Modificación del título IV de la Ley 34/199"
+    ],
+    [
+      "BOE-A-2013-13767",
+      "title2",
+      "art-5",
+      "Artículo 5. Distribuidores y Gestores de las redes de d"
     ]
   ],
   "homologaciones": [
@@ -2703,6 +2709,30 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2014-7065",
+      "title3",
+      "art-17",
+      "Artículo 17. Responsable técnico y personal adscrito."
+    ],
+    [
+      "BOE-A-2014-6008",
+      "title2",
+      "art-3",
+      "Artículo 3. Acceso a los estudios universitarios oficia"
+    ],
+    [
+      "BOE-A-2014-6008",
+      "title3",
+      "art-9",
+      "Artículo 9. Formas de admisión a las enseñanzas univers"
+    ],
+    [
+      "BOE-A-2014-747",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-39-2003-de-17-de-nov",
+      "Artículo primero. Modificación de la Ley 39/2003, de 17"
     ]
   ],
   "hospital": [
@@ -3005,6 +3035,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title9",
       "art-43",
       "Artículo 43. Contenido y conservación del archivo maest"
+    ],
+    [
+      "BOE-A-2014-7065",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "hora": [
@@ -5977,6 +6013,18 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title3",
       "art-9",
       "Artículo 9. Efectos de la actualización del catálogo ho"
+    ],
+    [
+      "BOE-A-2014-7065",
+      "title6",
+      "art-36",
+      "Artículo 36. Inspección y evaluación."
+    ],
+    [
+      "BOE-A-2013-13767",
+      "title8",
+      "art-32",
+      "Artículo 32. Auditoría de inversiones"
     ]
   ],
   "homogeneidad": [
@@ -6795,6 +6843,18 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title3",
       "art-11",
       "Artículo 11. Establecimiento de circunscripciones econó"
+    ],
+    [
+      "BOE-A-2014-6084",
+      "title2",
+      "art-12",
+      "Artículo 12. Proyecto de las instalaciones."
+    ],
+    [
+      "BOE-A-2014-6084",
+      "title2",
+      "art-14",
+      "Artículo 14. Especificaciones particulares de las insta"
     ]
   ],
   "hombre": [
@@ -7133,6 +7193,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title10",
       "art-47",
       "Artículo 47. Almacenamiento de líquidos de la subclase "
+    ],
+    [
+      "BOE-A-2014-7065",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "homologado": [
@@ -7927,6 +7993,18 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title3",
       "art-30",
       "Artículo 30. Retribuciones del personal estatutario y d"
+    ],
+    [
+      "BOE-A-2014-747",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-39-2003-de-17-de-nov",
+      "Artículo primero. Modificación de la Ley 39/2003, de 17"
+    ],
+    [
+      "BOE-A-2013-13808",
+      "title1",
+      "art-20",
+      "Artículo 20. Reglas especiales sobre usos y aguas abrig"
     ]
   ],
   "homologara": [
@@ -14261,6 +14339,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title5",
       "art-16",
       "Artículo 16. Peajes de acceso a las redes de aplicación"
+    ],
+    [
+      "BOE-A-2014-3376",
+      "title3",
+      "art-9",
+      "Artículo 9. Determinación del coste de producción de la"
     ]
   ],
   "hospitalizacion": [
@@ -14578,6 +14662,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
     ],
     [
       "BOE-A-2015-14082",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2014-7065",
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
@@ -15317,6 +15407,66 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title4",
       "art-15",
       "Artículo 15. Composición de los Comités de Ética de la "
+    ],
+    [
+      "BOE-A-2014-7065",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2014-6277",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2014-6277",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2014-6277",
+      "title1",
+      "art-3",
+      "Artículo 3. Carácter de la autorización de uso."
+    ],
+    [
+      "BOE-A-2014-6277",
+      "title2",
+      "art-4",
+      "Artículo 4. Requisitos del solicitante de una autorizac"
+    ],
+    [
+      "BOE-A-2014-6277",
+      "title2",
+      "art-5",
+      "Artículo 5. Solicitudes de autorización de uso."
+    ],
+    [
+      "BOE-A-2014-6277",
+      "title2",
+      "art-6",
+      "Artículo 6. Documentación sobre la fabricación del medi"
+    ],
+    [
+      "BOE-A-2014-6277",
+      "title2",
+      "art-7",
+      "Artículo 7. Identificación del medicamento, garantías d"
+    ],
+    [
+      "BOE-A-2014-6277",
+      "title3",
+      "art-11",
+      "Artículo 11. Trazabilidad."
+    ],
+    [
+      "BOE-A-2014-6277",
+      "title3",
+      "art-12",
+      "Artículo 12. Farmacovigilancia."
     ]
   ],
   "hospitalizado": [
@@ -18367,6 +18517,30 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title5",
       "art-27",
       "Artículo 27. Adecuación de los recursos y medios para l"
+    ],
+    [
+      "BOE-A-2013-13723",
+      "title2",
+      "art-3",
+      "Artículo 3. Órganos de gobierno."
+    ],
+    [
+      "BOE-A-2013-13723",
+      "title2",
+      "art-17",
+      "Artículo 17. Vocales del consejo de administración."
+    ],
+    [
+      "BOE-A-2013-13723",
+      "title3",
+      "art-40",
+      "Artículo 40. Requisitos de los patronos."
+    ],
+    [
+      "BOE-A-2013-13723",
+      "title3",
+      "art-43",
+      "Artículo 43. Protocolo de gestión de la participación f"
     ]
   ],
   "hospitalario": [
@@ -18717,6 +18891,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title2",
       "art-18",
       "Artículo 18. Salidas de internos para consultas o ingre"
+    ],
+    [
+      "BOE-A-2014-7065",
+      "title2",
+      "art-9",
+      "Artículo 9. Autorización de actividades en los centros "
     ]
   ],
   "honorables": [
@@ -22317,6 +22497,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-hipotecaria-en-su-re",
       "Artículo primero. Modificación de la Ley Hipotecaria en"
+    ],
+    [
+      "BOE-A-2014-6277",
+      "title2",
+      "art-7",
+      "Artículo 7. Identificación del medicamento, garantías d"
     ]
   ],
   "homologada": [
@@ -22733,6 +22919,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title6",
       "art-22",
       "Artículo 22. Sesiones públicas."
+    ],
+    [
+      "BOE-A-2014-2599",
+      "title6",
+      "art-34",
+      "Artículo 34. Clases de reuniones."
     ]
   ],
   "hoteleras": [
@@ -23477,6 +23669,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title3",
       "art-5",
       "Artículo 5. Requisitos de la información alimentaria ob"
+    ],
+    [
+      "BOE-A-2014-4515",
+      "title1",
+      "art-4",
+      "Artículo 4. Materias primas."
     ]
   ],
   "hospedaje": [
@@ -24511,6 +24709,90 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title3",
       "art-5",
       "Artículo 5. Mecanismo de reconocimiento y control de la"
+    ],
+    [
+      "BOE-A-2014-3376",
+      "title7",
+      "art-24",
+      "Artículo 24. Metodología para la fijación de la retribu"
+    ],
+    [
+      "BOE-A-2014-747",
+      "title1",
+      "articulo-tercero-modificacion-de-la-ley-21-2003-de-7-de-juli",
+      "Artículo tercero. Modificación de la Ley 21/2003, de 7 "
+    ],
+    [
+      "BOE-A-2014-508",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2014-508",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2014-508",
+      "title2",
+      "art-3",
+      "Artículo 3. Determinación de la capacidad aeroportuaria"
+    ],
+    [
+      "BOE-A-2014-508",
+      "title3",
+      "art-5",
+      "Artículo 5. Designación del Coordinador y revocación."
+    ],
+    [
+      "BOE-A-2014-508",
+      "title4",
+      "art-13",
+      "Artículo 13. Financiación."
+    ],
+    [
+      "BOE-A-2014-508",
+      "title4",
+      "art-14",
+      "Artículo 14. Director de Coordinación."
+    ],
+    [
+      "BOE-A-2014-508",
+      "title4",
+      "art-15",
+      "Artículo 15. Nombramiento y cese del Director de Coordi"
+    ],
+    [
+      "BOE-A-2014-508",
+      "title5",
+      "art-18",
+      "Artículo 18. Competencias del Ministerio de Fomento."
+    ],
+    [
+      "BOE-A-2014-508",
+      "title5",
+      "art-19",
+      "Artículo 19. Deberes de información del Coordinador."
+    ],
+    [
+      "BOE-A-2014-508",
+      "title6",
+      "art-20",
+      "Artículo 20. Comités de Coordinación de Franjas Horaria"
+    ],
+    [
+      "BOE-A-2014-508",
+      "title6",
+      "art-21",
+      "Artículo 21. Composición de los Comités de Coordinación"
+    ],
+    [
+      "BOE-A-2014-508",
+      "title6",
+      "art-22",
+      "Artículo 22. Subcomités de Seguimiento del uso de franj"
     ]
   ],
   "honorifica": [
@@ -26427,6 +26709,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title5",
       "art-33",
       "Artículo 33. Estatuto de las Fuerzas Armadas visitantes"
+    ],
+    [
+      "BOE-A-2014-6277",
+      "title2",
+      "art-4",
+      "Artículo 4. Requisitos del solicitante de una autorizac"
     ]
   ],
   "horariamente": [
@@ -29776,6 +30064,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
   "hojada": [
     [
       "BOE-A-2015-11729",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación del Reglamento."
+    ],
+    [
+      "BOE-A-2014-6525",
       "title1",
       "art-2",
       "Artículo 2. Modificación del Reglamento."

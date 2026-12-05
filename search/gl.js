@@ -2551,6 +2551,12 @@ window.BOE_SEARCH_SHARDS["gl"] = {
       "title1",
       "art-11",
       "Artículo 11. Horario."
+    ],
+    [
+      "BOE-A-2014-2360",
+      "title4",
+      "art-12",
+      "Artículo 12. Organización y metodología de estas enseña"
     ]
   ],
   "globalizadas": [
@@ -2613,6 +2619,12 @@ window.BOE_SEARCH_SHARDS["gl"] = {
       "title3",
       "art-17",
       "Artículo 17. Ingredientes facultativos de los derivados"
+    ],
+    [
+      "BOE-A-2014-3251",
+      "title1",
+      "art-3",
+      "Artículo 3. Normas complementarias para la producción, "
     ]
   ],
   "glucosas": [

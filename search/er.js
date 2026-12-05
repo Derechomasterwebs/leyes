@@ -4873,6 +4873,12 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title3",
       "art-11",
       "Artículo 11. Espacios y equipamientos."
+    ],
+    [
+      "BOE-A-2014-2360",
+      "title6",
+      "art-21",
+      "Artículo 21. Espacios y equipamientos."
     ]
   ],
   "erratica": [

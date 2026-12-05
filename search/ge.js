@@ -9459,6 +9459,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title10",
       "art-56",
       "Artículo 56. La oficina de asignación de recogidas de R"
+    ],
+    [
+      "BOE-A-2013-13727",
+      "title3",
+      "art-12",
+      "Artículo 12. La gestión de un registro telemático por A"
     ]
   ],
   "genere": [
@@ -10495,6 +10501,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-6-1985-de-1-d",
       "Artículo único. Modificación de la Ley Orgánica 6/1985,"
+    ],
+    [
+      "BOE-A-2013-13723",
+      "title2",
+      "art-10",
+      "Artículo 10. Incompatibilidad de los consejeros general"
     ]
   ],
   "geograficos": [
@@ -11013,6 +11025,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title3",
       "art-16",
       "Artículo 16. Coordinación en la extensión de normas ent"
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title2",
+      "art-19",
+      "Artículo 19. Principios generales."
     ]
   ],
   "generar": [
@@ -27357,6 +27375,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-11",
       "Artículo 11. De las limitaciones presupuestarias."
+    ],
+    [
+      "BOE-A-2014-2489",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
     ]
   ],
   "generaus": [
@@ -28733,6 +28757,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title4",
       "art-164",
       "Artículo 164. Contratación de dotaciones."
+    ],
+    [
+      "BOE-A-2014-1687",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "generado": [
@@ -29841,6 +29871,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-5",
       "Artículo 5. Obligaciones de información."
+    ],
+    [
+      "BOE-A-2013-13767",
+      "title7",
+      "art-30",
+      "Artículo 30. Pagos por estudios de acceso y conexión a "
     ]
   ],
   "generadora": [
@@ -30023,6 +30059,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "articulo-tercero-modificacion-del-real-decreto-1159-2010-de-",
       "Artículo tercero. Modificación del Real Decreto 1159/20"
+    ],
+    [
+      "BOE-A-2014-6432",
+      "title1",
+      "articulo-unico-aprobacion-y-objeto-del-plan-sectorial-de-tur",
+      "Artículo único. Aprobación y objeto del Plan sectorial "
     ]
   ],
   "gestiones": [
@@ -30511,6 +30553,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title7",
       "art-378",
       "Artículo 378. Titulares del derecho a la extracción."
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title3",
+      "art-47",
+      "Artículo 47. Derechos específicos de los usuarios final"
     ]
   ],
   "generica": [
@@ -32659,6 +32707,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title5",
       "art-20",
       "Artículo 20. Conflicto de interés."
+    ],
+    [
+      "BOE-A-2014-2489",
+      "title1",
+      "art-13",
+      "Artículo 13. Almacenamiento definitivo de residuos radi"
     ]
   ],
   "generico": [
@@ -33189,6 +33243,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title2",
       "art-50",
       "Artículo 50. Operación de aeronaves civiles pilotadas p"
+    ],
+    [
+      "BOE-A-2014-4515",
+      "title1",
+      "art-7",
+      "Artículo 7. Etiquetado."
+    ],
+    [
+      "BOE-A-2014-834",
+      "title3",
+      "art-10",
+      "Artículo 10. El Director General."
     ]
   ],
   "geotecnico": [
@@ -33331,6 +33397,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title3",
       "art-13",
       "Artículo 13. Zonas de protección."
+    ],
+    [
+      "BOE-A-2013-13617",
+      "title2",
+      "art-7",
+      "Artículo 7. Modificación del texto refundido de la Ley "
     ]
   ],
   "generalizar": [
@@ -33885,6 +33957,36 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title3",
       "art-17",
       "Artículo 17. Restricción del tránsito y controles en la"
+    ],
+    [
+      "BOE-A-2014-2489",
+      "title1",
+      "art-4",
+      "Artículo 4. Responsabilidad sobre el combustible nuclea"
+    ],
+    [
+      "BOE-A-2014-2489",
+      "title1",
+      "art-9",
+      "Artículo 9. Objeto y funciones de la «Empresa Nacional "
+    ],
+    [
+      "BOE-A-2013-13767",
+      "title2",
+      "art-9",
+      "Artículo 9. Herramientas regulatorias para el cálculo d"
+    ],
+    [
+      "BOE-A-2013-13767",
+      "title7",
+      "art-25",
+      "Artículo 25. Criterios para la determinación de los pag"
+    ],
+    [
+      "BOE-A-2013-13647",
+      "title4",
+      "art-28",
+      "Artículo 28. Suma asegurada."
     ]
   ],
   "gerencia": [
@@ -35581,6 +35683,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title4",
       "art-38",
       "Artículo 38. Determinación inicial de las pensiones del"
+    ],
+    [
+      "BOE-A-2014-6277",
+      "title2",
+      "art-4",
+      "Artículo 4. Requisitos del solicitante de una autorizac"
+    ],
+    [
+      "BOE-A-2013-13723",
+      "title2",
+      "art-18",
+      "Artículo 18. Causas de incompatibilidad."
     ]
   ],
   "genericos": [
@@ -37669,6 +37783,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title4",
       "art-20",
       "Artículo 20. Finalidad de los Registros de Conductores."
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title3",
+      "art-44",
+      "Artículo 44. Integridad y seguridad de las redes y de l"
+    ],
+    [
+      "BOE-A-2014-2489",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios generales."
     ]
   ],
   "gestoria": [
@@ -39897,6 +40023,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title7",
       "art-208",
       "Artículo 208. Abono de las cantidades procedentes de mu"
+    ],
+    [
+      "BOE-A-2013-13647",
+      "title5",
+      "art-34",
+      "Artículo 34. Documentación y expediente."
     ]
   ],
   "generarse": [
@@ -40797,6 +40929,24 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title3",
       "art-60",
       "Artículo 60. Retribución de las actividades reguladas."
+    ],
+    [
+      "BOE-A-2014-3376",
+      "title7",
+      "art-21",
+      "Artículo 21. Retribución correspondiente a los costes d"
+    ],
+    [
+      "BOE-A-2014-508",
+      "title6",
+      "art-21",
+      "Artículo 21. Composición de los Comités de Coordinación"
+    ],
+    [
+      "BOE-A-2013-13767",
+      "title7",
+      "art-24",
+      "Artículo 24. Retribución por acometidas."
     ]
   ],
   "germenes": [
@@ -41851,6 +42001,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title4",
       "art-14",
       "Artículo 14. Evaluación inicial del emplazamiento."
+    ],
+    [
+      "BOE-A-2014-2360",
+      "title6",
+      "art-19",
+      "Artículo 19. Convalidaciones y exenciones."
     ]
   ],
   "ged": [
@@ -43709,6 +43865,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title9",
       "art-3-5",
       "Artículo 3. Generalidades."
+    ],
+    [
+      "BOE-A-2014-1687",
+      "title7",
+      "art-28",
+      "Artículo 28. Generalidades."
     ]
   ],
   "gerona": [
@@ -45107,6 +45269,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title5",
       "art-17",
       "Artículo 17. Requisitos para la realización de ensayos "
+    ],
+    [
+      "BOE-A-2014-6277",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "gestual": [
@@ -45245,6 +45413,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2014-4515",
+      "title1",
+      "art-5",
+      "Artículo 5. Adiciones esenciales y facultativas."
     ]
   ],
   "genotipicas": [
@@ -45931,6 +46105,14 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title3",
       "art-26",
       "Artículo 26. Aprobación del deslinde."
+    ]
+  ],
+  "genciana": [
+    [
+      "BOE-A-2014-3251",
+      "title1",
+      "art-7",
+      "Artículo 7. Indicaciones facultativas para la categoría"
     ]
   ]
 };

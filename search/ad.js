@@ -3223,6 +3223,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title2",
       "art-23",
       "Artículo 23. Régimen especial de navegación por la zona"
+    ],
+    [
+      "BOE-A-2014-7065",
+      "title3",
+      "art-23",
+      "Artículo 23. Importación y exportación de células y tej"
     ]
   ],
   "administrativo": [
@@ -12469,6 +12475,192 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title6",
       "art-72",
       "Artículo 72. Canon por utilización de las instalaciones"
+    ],
+    [
+      "BOE-A-2013-13727",
+      "title1",
+      "articulo-unico-aprobacion-del-estatuto-de-la-entidad-publica",
+      "Artículo único. Aprobación del Estatuto de la entidad p"
+    ],
+    [
+      "BOE-A-2013-13727",
+      "title2",
+      "art-1",
+      "Artículo 1. Naturaleza y régimen jurídico."
+    ],
+    [
+      "BOE-A-2013-13727",
+      "title2",
+      "art-2",
+      "Artículo 2. Autonomía de gestión."
+    ],
+    [
+      "BOE-A-2013-13727",
+      "title3",
+      "art-3",
+      "Artículo 3. Competencias y funciones de ADIF-Alta Veloc"
+    ],
+    [
+      "BOE-A-2013-13727",
+      "title3",
+      "art-4",
+      "Artículo 4. Convenios."
+    ],
+    [
+      "BOE-A-2013-13727",
+      "title3",
+      "art-5",
+      "Artículo 5. Redes de telecomunicaciones."
+    ],
+    [
+      "BOE-A-2013-13727",
+      "title3",
+      "art-6",
+      "Artículo 6. Proyectos y construcción."
+    ],
+    [
+      "BOE-A-2013-13727",
+      "title3",
+      "art-7",
+      "Artículo 7. Expropiaciones."
+    ],
+    [
+      "BOE-A-2013-13727",
+      "title3",
+      "art-8",
+      "Artículo 8. Puesta en funcionamiento de la infraestruct"
+    ],
+    [
+      "BOE-A-2013-13727",
+      "title3",
+      "art-9",
+      "Artículo 9. Ámbito."
+    ],
+    [
+      "BOE-A-2013-13727",
+      "title3",
+      "art-10",
+      "Artículo 10. Mantenimiento de la infraestructura ferrov"
+    ],
+    [
+      "BOE-A-2013-13727",
+      "title3",
+      "art-11",
+      "Artículo 11. Explotación de la infraestructura ferrovia"
+    ],
+    [
+      "BOE-A-2013-13727",
+      "title3",
+      "art-12",
+      "Artículo 12. La gestión de un registro telemático por A"
+    ],
+    [
+      "BOE-A-2013-13727",
+      "title3",
+      "art-13",
+      "Artículo 13. Régimen jurídico de la contratación en ADI"
+    ],
+    [
+      "BOE-A-2013-13727",
+      "title4",
+      "art-14",
+      "Artículo 14. Órganos de gobierno."
+    ],
+    [
+      "BOE-A-2013-13727",
+      "title4",
+      "art-15",
+      "Artículo 15. El Consejo de Administración."
+    ],
+    [
+      "BOE-A-2013-13727",
+      "title4",
+      "art-16",
+      "Artículo 16. Competencias del Consejo de Administración"
+    ],
+    [
+      "BOE-A-2013-13727",
+      "title4",
+      "art-23",
+      "Artículo 23. El Presidente."
+    ],
+    [
+      "BOE-A-2013-13727",
+      "title4",
+      "art-25",
+      "Artículo 25. El Secretario."
+    ],
+    [
+      "BOE-A-2013-13727",
+      "title4",
+      "art-26",
+      "Artículo 26. El Director General."
+    ],
+    [
+      "BOE-A-2013-13727",
+      "title5",
+      "art-27",
+      "Artículo 27. Régimen del personal."
+    ],
+    [
+      "BOE-A-2013-13727",
+      "title6",
+      "art-30",
+      "Artículo 30. Patrimonio de la entidad."
+    ],
+    [
+      "BOE-A-2013-13727",
+      "title6",
+      "art-31",
+      "Artículo 31. Desafectación."
+    ],
+    [
+      "BOE-A-2013-13727",
+      "title7",
+      "art-33",
+      "Artículo 33. Recursos de ADIF-Alta Velocidad."
+    ],
+    [
+      "BOE-A-2013-13727",
+      "title7",
+      "art-34",
+      "Artículo 34. Afectación del importe de las tasas y los "
+    ],
+    [
+      "BOE-A-2013-13727",
+      "title7",
+      "art-35",
+      "Artículo 35. Operaciones financieras."
+    ],
+    [
+      "BOE-A-2013-13727",
+      "title7",
+      "art-36",
+      "Artículo 36. Contabilidad."
+    ],
+    [
+      "BOE-A-2013-13727",
+      "title7",
+      "art-37",
+      "Artículo 37. Control de eficacia."
+    ],
+    [
+      "BOE-A-2013-13727",
+      "title7",
+      "art-38",
+      "Artículo 38. Control económico y financiero."
+    ],
+    [
+      "BOE-A-2013-13727",
+      "title7",
+      "art-42",
+      "Artículo 42. Aplicación de resultados."
+    ],
+    [
+      "BOE-A-2013-13727",
+      "title7",
+      "art-43",
+      "Artículo 43. Régimen tributario."
     ]
   ],
   "adecuado": [
@@ -15115,6 +15307,18 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title2",
       "art-71",
       "Artículo 71. Bases imponibles, tipos de gravamen y cuot"
+    ],
+    [
+      "BOE-A-2014-2599",
+      "title4",
+      "art-23",
+      "Artículo 23. Tesorería."
+    ],
+    [
+      "BOE-A-2013-13723",
+      "title3",
+      "art-38",
+      "Artículo 38. Patronato."
     ]
   ],
   "adecuadamente": [
@@ -40813,6 +41017,24 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-37-2007-de-16-de-novie",
       "Artículo único. Modificación de la Ley 37/2007, de 16 d"
+    ],
+    [
+      "BOE-A-2014-4515",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2014-3251",
+      "title1",
+      "art-7",
+      "Artículo 7. Indicaciones facultativas para la categoría"
+    ],
+    [
+      "BOE-A-2014-3251",
+      "title1",
+      "art-8",
+      "Artículo 8. Indicaciones facultativas para las bebidas "
     ]
   ],
   "adultos": [
@@ -40995,6 +41217,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title2",
       "art-6",
       "Artículo 6. Ensayos clínicos con personas con la capaci"
+    ],
+    [
+      "BOE-A-2014-1218",
+      "title1",
+      "art-5",
+      "Artículo 5. Formadores."
     ]
   ],
   "admisible": [
@@ -42633,6 +42861,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title3",
       "art-33",
       "Artículo 33. Autoridad Autonómica de la Inspección de T"
+    ],
+    [
+      "BOE-A-2013-13767",
+      "title2",
+      "art-9",
+      "Artículo 9. Herramientas regulatorias para el cálculo d"
     ]
   ],
   "advertidos": [
@@ -42887,6 +43121,18 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title3",
       "art-13",
       "Artículo 13. Tramitación del procedimiento."
+    ],
+    [
+      "BOE-A-2014-3673",
+      "title2",
+      "art-7",
+      "Artículo 7. Estudio de iniciativas."
+    ],
+    [
+      "BOE-A-2013-13809",
+      "title3",
+      "art-16",
+      "Artículo 16. Medidas en caso de incumplimiento."
     ]
   ],
   "adoptara": [
@@ -47309,6 +47555,24 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title3",
       "art-36",
       "Artículo 36. Normas aplicables a las segundas y posteri"
+    ],
+    [
+      "BOE-A-2014-3372",
+      "title5",
+      "art-37",
+      "Artículo 37. Personal laboral."
+    ],
+    [
+      "BOE-A-2014-3376",
+      "title6",
+      "art-18",
+      "Artículo 18. Contratos necesarios para el suministro de"
+    ],
+    [
+      "BOE-A-2013-13809",
+      "title3",
+      "art-10",
+      "Artículo 10. Metas de rendimiento en materia de segurid"
     ]
   ],
   "adaptar": [
@@ -48477,6 +48741,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title3",
       "art-13",
       "Artículo 13. Secretarios."
+    ],
+    [
+      "BOE-A-2014-2599",
+      "title4",
+      "art-27",
+      "Artículo 27. Secciones: composición y funciones."
     ]
   ],
   "adquiridos": [
@@ -50067,6 +50337,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title4",
       "art-13",
       "Artículo 13. Promoción de la eficiencia energética en l"
+    ],
+    [
+      "BOE-A-2014-1687",
+      "title4",
+      "art-14",
+      "Artículo 14. Calidad de la formación."
     ]
   ],
   "adquiere": [
@@ -52349,6 +52625,24 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title1",
       "articulo-unico-objeto",
       "Artículo único. Objeto."
+    ],
+    [
+      "BOE-A-2014-7065",
+      "title5",
+      "art-34",
+      "Artículo 34. Sistema europeo de codificación."
+    ],
+    [
+      "BOE-A-2014-7065",
+      "title5",
+      "art-34-bis",
+      "Artículo 34 bis. Obligaciones de los establecimientos d"
+    ],
+    [
+      "BOE-A-2013-13808",
+      "title1",
+      "art-9",
+      "Artículo 9. Tramitación."
     ]
   ],
   "admitidos": [
@@ -55273,6 +55567,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title6",
       "art-46",
       "Artículo 46. Reconocimiento contractual de la recapital"
+    ],
+    [
+      "BOE-A-2014-3329",
+      "title1",
+      "articulo-unico-modificacion-del-texto-refundido-de-la-ley-ge",
+      "Artículo único. Modificación del texto refundido de la "
     ]
   ],
   "adaptado": [
@@ -55761,6 +56061,24 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title5",
       "art-112",
       "Artículo 112. Revocación de autorizaciones y retirada d"
+    ],
+    [
+      "BOE-A-2014-3376",
+      "title3",
+      "art-8",
+      "Artículo 8. Determinación de los componentes de la fact"
+    ],
+    [
+      "BOE-A-2013-13809",
+      "title2",
+      "art-7",
+      "Artículo 7. Promoción de la seguridad operacional entre"
+    ],
+    [
+      "BOE-A-2013-13767",
+      "title7",
+      "art-26",
+      "Artículo 26. Reserva de uso de locales."
     ]
   ],
   "adverso": [
@@ -56027,6 +56345,18 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title6",
       "art-44-ter",
       "Artículo 44 ter. Criterios para la fijación del requeri"
+    ],
+    [
+      "BOE-A-2014-7065",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2014-7065",
+      "title5",
+      "art-35",
+      "Artículo 35. Sistema de biovigilancia."
     ]
   ],
   "adoptantes": [
@@ -60177,6 +60507,24 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title2",
       "art-11",
       "Artículo 11. Gestión de la información posterior sobre "
+    ],
+    [
+      "BOE-A-2014-7065",
+      "title3",
+      "art-16",
+      "Artículo 16. Gestión de calidad."
+    ],
+    [
+      "BOE-A-2014-7065",
+      "title5",
+      "art-35",
+      "Artículo 35. Sistema de biovigilancia."
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title3",
+      "art-41",
+      "Artículo 41. Protección de los datos de carácter person"
     ]
   ],
   "adelante": [
@@ -62935,6 +63283,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title4",
       "art-11",
       "Artículo 11. Cobertura mediante garantías."
+    ],
+    [
+      "BOE-A-2014-2360",
+      "title2",
+      "art-5",
+      "Artículo 5. El currículo de los ciclos de Formación Pro"
     ]
   ],
   "adaptando": [
@@ -63227,6 +63581,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title2",
       "art-6",
       "Artículo 6. Tipos de certificados y requisitos de expor"
+    ],
+    [
+      "BOE-A-2014-747",
+      "title1",
+      "articulo-quinto-modificacion-del-texto-refundido-de-la-ley-d",
+      "Artículo quinto. Modificación del texto refundido de la"
     ]
   ],
   "adherirse": [
@@ -63727,6 +64087,18 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
       "Artículo único. Modificación de la Ley 22/2003, de 9 de"
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title3",
+      "art-35",
+      "Artículo 35. Mecanismos de colaboración entre el Minist"
+    ],
+    [
+      "BOE-A-2013-13722",
+      "title3",
+      "art-6",
+      "Artículo 6. Punto general de entrada de facturas electr"
     ]
   ],
   "adicionalmente": [
@@ -65255,6 +65627,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title3",
       "art-85",
       "Artículo 85. Naturaleza de las sanciones y responsabili"
+    ],
+    [
+      "BOE-A-2014-2599",
+      "title2",
+      "art-2",
+      "Artículo 2. Ámbito territorial, sede y relación adminis"
     ]
   ],
   "admitidas": [
@@ -66495,6 +66873,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title1",
       "art-12",
       "Artículo 12. Régimen patrimonial."
+    ],
+    [
+      "BOE-A-2014-3372",
+      "title6",
+      "art-43",
+      "Artículo 43. Patrimonio y régimen de financiación."
     ]
   ],
   "adjudicador": [
@@ -66815,6 +67199,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title1",
       "art-13-ter",
       "Artículo 13 ter. Obligaciones vinculadas al Plan de Rec"
+    ],
+    [
+      "BOE-A-2014-834",
+      "title8",
+      "art-20",
+      "Artículo 20. Medio propio instrumental y servicio técni"
     ]
   ],
   "adjudicadores": [
@@ -74057,6 +74447,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title2",
       "art-13",
       "Artículo 13. Estructura."
+    ],
+    [
+      "BOE-A-2014-2599",
+      "title3",
+      "art-14",
+      "Artículo 14. Deberes de los Académicos y Académicas."
     ]
   ],
   "adapten": [
@@ -74425,6 +74821,24 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title4",
       "art-90",
       "Artículo 90. Objetivos."
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title2",
+      "art-8",
+      "Artículo 8. Condiciones para la prestación de servicios"
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title5",
+      "art-64",
+      "Artículo 64. Duración, modificación, extinción y revoca"
+    ],
+    [
+      "BOE-A-2013-13767",
+      "title5",
+      "art-19",
+      "Artículo 19. Valores unitarios de inversión y de operac"
     ]
   ],
   "adopta": [
@@ -78451,6 +78865,18 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title1",
       "art-10",
       "Artículo 10. Definiciones."
+    ],
+    [
+      "BOE-A-2014-3329",
+      "title1",
+      "articulo-unico-modificacion-del-texto-refundido-de-la-ley-ge",
+      "Artículo único. Modificación del texto refundido de la "
+    ],
+    [
+      "BOE-A-2014-1218",
+      "title1",
+      "art-2",
+      "Artículo 2. Certificados de profesionalidad que se esta"
     ]
   ],
   "adaptara": [
@@ -79095,6 +79521,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title6",
       "art-123",
       "Artículo 123. Adaptación de la resolución sobre medidas"
+    ],
+    [
+      "BOE-A-2014-2360",
+      "title4",
+      "art-12",
+      "Artículo 12. Organización y metodología de estas enseña"
     ]
   ],
   "adhieran": [
@@ -79907,6 +80339,18 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title2",
       "articulo-segundo-modificacion-de-la-ley-38-2015-de-29-de-sep",
       "Artículo segundo. Modificación de la Ley 38/2015, de 29"
+    ],
+    [
+      "BOE-A-2013-13727",
+      "title3",
+      "art-3",
+      "Artículo 3. Competencias y funciones de ADIF-Alta Veloc"
+    ],
+    [
+      "BOE-A-2013-13727",
+      "title4",
+      "art-16",
+      "Artículo 16. Competencias del Consejo de Administración"
     ]
   ],
   "admitir": [
@@ -82209,6 +82653,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title3",
       "art-6",
       "Artículo 6. Disponibilidad y colocación."
+    ],
+    [
+      "BOE-A-2014-3251",
+      "title1",
+      "art-10",
+      "Artículo 10. Requisitos de comercialización."
     ]
   ],
   "admisibles": [
@@ -83551,6 +84001,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title3",
       "art-17",
       "Artículo 17. Solicitud."
+    ],
+    [
+      "BOE-A-2013-13808",
+      "title1",
+      "art-9",
+      "Artículo 9. Tramitación."
     ]
   ],
   "advertencia": [
@@ -85767,6 +86223,24 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title3",
       "art-15",
       "Artículo 15. Evaluación de la resolubilidad de entidade"
+    ],
+    [
+      "BOE-A-2014-7065",
+      "title5",
+      "art-35",
+      "Artículo 35. Sistema de biovigilancia."
+    ],
+    [
+      "BOE-A-2014-6277",
+      "title2",
+      "art-5",
+      "Artículo 5. Solicitudes de autorización de uso."
+    ],
+    [
+      "BOE-A-2014-6277",
+      "title3",
+      "art-12",
+      "Artículo 12. Farmacovigilancia."
     ]
   ],
   "administrado": [
@@ -86925,6 +87399,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title7",
       "art-68",
       "Artículo 68. Obligaciones estadísticas respecto de los "
+    ],
+    [
+      "BOE-A-2013-13726",
+      "title1",
+      "art-3",
+      "Artículo 3. Reserva de Competencias."
     ]
   ],
   "adjudicar": [
@@ -87551,6 +88031,24 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title3",
       "art-34",
       "Artículo 34. Colaboración en las actuaciones de auditor"
+    ],
+    [
+      "BOE-A-2013-13808",
+      "title1",
+      "art-13",
+      "Artículo 13. Resoluciones provisionales."
+    ],
+    [
+      "BOE-A-2013-13727",
+      "title3",
+      "art-3",
+      "Artículo 3. Competencias y funciones de ADIF-Alta Veloc"
+    ],
+    [
+      "BOE-A-2013-13727",
+      "title4",
+      "art-16",
+      "Artículo 16. Competencias del Consejo de Administración"
     ]
   ],
   "adjudicarse": [
@@ -89325,6 +89823,18 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title2",
       "articulo-segundo-modificacion-de-la-ley-10-2010-de-28-de-abr",
       "Artículo segundo. Modificación de la Ley 10/2010, de 28"
+    ],
+    [
+      "BOE-A-2014-6277",
+      "title2",
+      "art-7",
+      "Artículo 7. Identificación del medicamento, garantías d"
+    ],
+    [
+      "BOE-A-2013-13727",
+      "title3",
+      "art-3",
+      "Artículo 3. Competencias y funciones de ADIF-Alta Veloc"
     ]
   ],
   "admitira": [
@@ -91813,6 +92323,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title1",
       "art-3",
       "Artículo 3. Cancelación de las operaciones de préstamo "
+    ],
+    [
+      "BOE-A-2013-13767",
+      "title3",
+      "art-10",
+      "Artículo 10. Retribución anual de la actividad de distr"
     ]
   ],
   "adquieran": [
@@ -92927,6 +93443,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
       "Artículo único. Modificación de la Ley 22/2003, de 9 de"
+    ],
+    [
+      "BOE-A-2014-3329",
+      "title1",
+      "articulo-unico-modificacion-del-texto-refundido-de-la-ley-ge",
+      "Artículo único. Modificación del texto refundido de la "
     ]
   ],
   "adjunte": [
@@ -95469,6 +95991,24 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title1",
       "art-2",
       "Artículo 2. Declaraciones médicas de baja y de confirma"
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title3",
+      "art-35",
+      "Artículo 35. Mecanismos de colaboración entre el Minist"
+    ],
+    [
+      "BOE-A-2013-13722",
+      "title3",
+      "art-6",
+      "Artículo 6. Punto general de entrada de facturas electr"
+    ],
+    [
+      "BOE-A-2013-13722",
+      "title4",
+      "art-9",
+      "Artículo 9. Procedimiento para la tramitación de factur"
     ]
   ],
   "adyacentes": [
@@ -97145,6 +97685,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title1",
       "art-3",
       "Artículo 3. Contenido del marco nacional de desarrollo "
+    ],
+    [
+      "BOE-A-2013-13810",
+      "title1",
+      "art-2",
+      "Artículo 2. Nivel mínimo de protección del Sistema para"
     ]
   ],
   "adaptada": [
@@ -97627,6 +98173,18 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title6",
       "art-123",
       "Artículo 123. Adaptación de la resolución sobre medidas"
+    ],
+    [
+      "BOE-A-2014-6008",
+      "title4",
+      "art-17",
+      "Artículo 17. Acceso para mayores de 45 años."
+    ],
+    [
+      "BOE-A-2014-2360",
+      "title6",
+      "art-23",
+      "Artículo 23. Evaluación."
     ]
   ],
   "adaptadas": [
@@ -98121,6 +98679,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title5",
       "art-70",
       "Artículo 70. Instalaciones destinadas a actividades dep"
+    ],
+    [
+      "BOE-A-2014-6275",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "adoptivos": [
@@ -99781,6 +100345,18 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title4",
       "art-58",
       "Artículo 58. Limitaciones sobre los yacimientos de árid"
+    ],
+    [
+      "BOE-A-2014-3376",
+      "title2",
+      "art-3",
+      "Artículo 3. Requisitos de los comercializadores de refe"
+    ],
+    [
+      "BOE-A-2013-13767",
+      "title4",
+      "art-16",
+      "Artículo 16. Planes de inversión y autorización del vol"
     ]
   ],
   "adjuntado": [
@@ -101591,6 +102167,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title2",
       "articulo-segundo-modificacion-de-la-ley-38-2015-de-29-de-sep",
       "Artículo segundo. Modificación de la Ley 38/2015, de 29"
+    ],
+    [
+      "BOE-A-2014-4515",
+      "title1",
+      "art-5",
+      "Artículo 5. Adiciones esenciales y facultativas."
     ]
   ],
   "adolezcan": [
@@ -102459,6 +103041,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title5",
       "art-254",
       "Artículo 254. Protección del adquirente de buena fe."
+    ],
+    [
+      "BOE-A-2014-3329",
+      "title1",
+      "articulo-unico-modificacion-del-texto-refundido-de-la-ley-ge",
+      "Artículo único. Modificación del texto refundido de la "
     ]
   ],
   "adjudico": [
@@ -103875,6 +104463,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title2",
       "art-14",
       "Artículo 14. Tipo de proyectos."
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title3",
+      "art-23",
+      "Artículo 23. Delimitación de las obligaciones de servic"
     ]
   ],
   "adiestramiento": [
@@ -104677,6 +105271,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title4",
       "art-26",
       "Artículo 26. Comisiones permanentes."
+    ],
+    [
+      "BOE-A-2014-2599",
+      "title4",
+      "art-29",
+      "Artículo 29. Composición y funciones de las Comisiones "
     ]
   ],
   "adelantar": [
@@ -105397,6 +105997,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title1",
       "art-1",
       "Artículo 1. Concesión de la nacionalidad española por c"
+    ],
+    [
+      "BOE-A-2013-13727",
+      "title4",
+      "art-16",
+      "Artículo 16. Competencias del Consejo de Administración"
     ]
   ],
   "adhiera": [
@@ -105593,6 +106199,30 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title12",
       "art-51",
       "Artículo 51. Notificación de sospechas de reacción adve"
+    ],
+    [
+      "BOE-A-2014-7065",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2014-7065",
+      "title5",
+      "art-35",
+      "Artículo 35. Sistema de biovigilancia."
+    ],
+    [
+      "BOE-A-2014-7065",
+      "title6",
+      "art-36",
+      "Artículo 36. Inspección y evaluación."
+    ],
+    [
+      "BOE-A-2014-6277",
+      "title2",
+      "art-5",
+      "Artículo 5. Solicitudes de autorización de uso."
     ]
   ],
   "adaptable": [
@@ -106683,6 +107313,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2014-4515",
+      "title1",
+      "art-5",
+      "Artículo 5. Adiciones esenciales y facultativas."
     ]
   ],
   "adaptables": [
@@ -107469,6 +108105,18 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title7",
       "art-92",
       "Artículo 92. Subvenciones a las Entidades locales por s"
+    ],
+    [
+      "BOE-A-2013-13647",
+      "title3",
+      "art-14",
+      "Artículo 14. Información que deben proporcionar los med"
+    ],
+    [
+      "BOE-A-2013-13647",
+      "title3",
+      "art-21",
+      "Artículo 21. Información a proporcionar al Registro."
     ]
   ],
   "adquirirla": [
@@ -107869,6 +108517,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title1",
       "art-6",
       "Artículo 6. Propuestas de alta médica formuladas por la"
+    ],
+    [
+      "BOE-A-2014-1054",
+      "title1",
+      "art-9-bis",
+      "Artículo 9 bis. Registro de permanencia de los animales"
     ]
   ],
   "adicionen": [
@@ -108467,6 +109121,24 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title4",
       "art-64",
       "Artículo 64. Documentos que deben adjuntarse a la solic"
+    ],
+    [
+      "BOE-A-2014-7065",
+      "title4",
+      "art-27",
+      "Artículo 27. Acceso a las células y tejidos y condicion"
+    ],
+    [
+      "BOE-A-2014-1687",
+      "title4",
+      "art-16",
+      "Artículo 16. Acreditación de los períodos de embarco."
+    ],
+    [
+      "BOE-A-2013-13808",
+      "title1",
+      "art-8",
+      "Artículo 8. Contenido de las solicitudes."
     ]
   ],
   "aditivo": [
@@ -109793,6 +110465,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title3",
       "art-34",
       "Artículo 34. Medidas en materia de contratación pública"
+    ],
+    [
+      "BOE-A-2014-747",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-39-2003-de-17-de-nov",
+      "Artículo primero. Modificación de la Ley 39/2003, de 17"
     ]
   ],
   "adaptandose": [
@@ -109961,6 +110639,18 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title3",
       "art-18",
       "Artículo 18. Tarifas de último recurso."
+    ],
+    [
+      "BOE-A-2014-3376",
+      "title3",
+      "art-6",
+      "Artículo 6. Cálculo de los precios voluntarios para el "
+    ],
+    [
+      "BOE-A-2014-3376",
+      "title5",
+      "art-17",
+      "Artículo 17. Precio de la tarifa de último recurso para"
     ]
   ],
   "adheriran": [
@@ -110501,6 +111191,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title1",
       "art-16",
       "Artículo 16. Base de Datos para el Control Integral de "
+    ],
+    [
+      "BOE-A-2014-3329",
+      "title1",
+      "articulo-unico-modificacion-del-texto-refundido-de-la-ley-ge",
+      "Artículo único. Modificación del texto refundido de la "
     ]
   ],
   "adecuaciones": [
@@ -110677,6 +111373,18 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title3",
       "art-20",
       "Artículo 20. Bases y coordinación de la planificación g"
+    ],
+    [
+      "BOE-A-2013-13767",
+      "title6",
+      "art-21",
+      "Artículo 21. Extensión de las redes de distribución."
+    ],
+    [
+      "BOE-A-2013-13767",
+      "title7",
+      "art-25",
+      "Artículo 25. Criterios para la determinación de los pag"
     ]
   ],
   "adaptandolas": [
@@ -111479,6 +112187,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-37-2007-de-16-de-novie",
       "Artículo único. Modificación de la Ley 37/2007, de 16 d"
+    ],
+    [
+      "BOE-A-2014-3329",
+      "title1",
+      "articulo-unico-modificacion-del-texto-refundido-de-la-ley-ge",
+      "Artículo único. Modificación del texto refundido de la "
     ]
   ],
   "adiciona": [
@@ -111775,6 +112489,18 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title2",
       "art-53",
       "Artículo 53. Modificación de la Ley 21/2003, de 7 de ju"
+    ],
+    [
+      "BOE-A-2014-3329",
+      "title1",
+      "articulo-unico-modificacion-del-texto-refundido-de-la-ley-ge",
+      "Artículo único. Modificación del texto refundido de la "
+    ],
+    [
+      "BOE-A-2014-747",
+      "title1",
+      "articulo-tercero-modificacion-de-la-ley-21-2003-de-7-de-juli",
+      "Artículo tercero. Modificación de la Ley 21/2003, de 7 "
     ]
   ],
   "adenda": [
@@ -111915,6 +112641,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2013-13722",
+      "title3",
+      "art-7",
+      "Artículo 7. Archivo y custodia de la información."
     ]
   ],
   "adoleciera": [
@@ -112015,6 +112747,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title2",
       "art-11",
       "Artículo 11. Contratos de acceso a las instalaciones."
+    ],
+    [
+      "BOE-A-2014-747",
+      "title1",
+      "articulo-cuarto-modificacion-de-la-ley-17-2012-de-27-de-dici",
+      "Artículo cuarto. Modificación de la Ley 17/2012, de 27 "
     ]
   ],
   "adopciones": [
@@ -112635,6 +113373,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title3",
       "art-66",
       "Artículo 66. Costes del sistema gasista reconocidos par"
+    ],
+    [
+      "BOE-A-2014-3376",
+      "title7",
+      "art-24",
+      "Artículo 24. Metodología para la fijación de la retribu"
     ]
   ],
   "adaptandolo": [
@@ -115329,6 +116073,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title2",
       "art-6",
       "Artículo 6. Solicitud de autorización de comercializaci"
+    ],
+    [
+      "BOE-A-2014-6277",
+      "title2",
+      "art-5",
+      "Artículo 5. Solicitudes de autorización de uso."
     ]
   ],
   "adoptiva": [

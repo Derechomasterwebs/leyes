@@ -25031,6 +25031,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2014-6277",
+      "title2",
+      "art-5",
+      "Artículo 5. Solicitudes de autorización de uso."
     ]
   ],
   "cualitativa": [
@@ -25549,6 +25555,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title1",
       "art-5",
       "Artículo 5. Obligaciones generales y responsabilidad."
+    ],
+    [
+      "BOE-A-2014-6277",
+      "title2",
+      "art-5",
+      "Artículo 5. Solicitudes de autorización de uso."
     ]
   ],
   "cultura": [
@@ -27679,6 +27691,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title2",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2014-7065",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "cubierto": [
@@ -28551,6 +28569,18 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title9",
       "art-429",
       "Artículo 429. Obligación de indemnizar."
+    ],
+    [
+      "BOE-A-2014-5399",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2014-3376",
+      "title3",
+      "art-9",
+      "Artículo 9. Determinación del coste de producción de la"
     ]
   ],
   "cumplen": [
@@ -42659,6 +42689,18 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title1",
       "art-17",
       "Artículo 17. Oferta, difusión y adjudicación de las prá"
+    ],
+    [
+      "BOE-A-2014-6008",
+      "title3",
+      "art-5",
+      "Artículo 5. Principios generales de admisión a las ense"
+    ],
+    [
+      "BOE-A-2014-6008",
+      "title4",
+      "art-21",
+      "Artículo 21. Personas que presentan algún tipo de disca"
     ]
   ],
   "curse": [
@@ -43189,6 +43231,36 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title3",
       "art-21",
       "Artículo 21. Procedimiento."
+    ],
+    [
+      "BOE-A-2014-6275",
+      "title2",
+      "art-3",
+      "Artículo 3. Cuantías de las becas y ayudas al estudio d"
+    ],
+    [
+      "BOE-A-2014-6275",
+      "title2",
+      "art-4",
+      "Artículo 4. Cuantías de las becas y ayudas al estudio d"
+    ],
+    [
+      "BOE-A-2014-6275",
+      "title3",
+      "art-7",
+      "Artículo 7. Estudios comprendidos."
+    ],
+    [
+      "BOE-A-2014-6275",
+      "title4",
+      "art-10",
+      "Artículo 10. Deducciones de la renta familiar."
+    ],
+    [
+      "BOE-A-2014-2360",
+      "title5",
+      "art-15",
+      "Artículo 15. Acceso a los ciclos formativos de Formació"
     ]
   ],
   "cuentan": [
@@ -43641,6 +43713,18 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title3",
       "art-7",
       "Artículo 7. Procedimiento de conexión y acceso en las m"
+    ],
+    [
+      "BOE-A-2014-6084",
+      "title2",
+      "art-15",
+      "Artículo 15. Capacidad técnica de las entidades de prod"
+    ],
+    [
+      "BOE-A-2014-1054",
+      "title1",
+      "art-3",
+      "Artículo 3. Disposiciones generales sobre la competenci"
     ]
   ],
   "cursadas": [
@@ -44045,6 +44129,24 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title2",
       "art-40",
       "Artículo 40. Buques que comporten riesgos especiales."
+    ],
+    [
+      "BOE-A-2014-6008",
+      "title3",
+      "art-10",
+      "Artículo 10. Procedimientos generales de admisión."
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title2",
+      "art-19",
+      "Artículo 19. Principios generales."
+    ],
+    [
+      "BOE-A-2014-2360",
+      "title5",
+      "art-17",
+      "Artículo 17. Títulos profesionales básicos y sus efecto"
     ]
   ],
   "cursados": [
@@ -44365,6 +44467,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title1",
       "art-6",
       "Artículo 6. El proyecto formativo."
+    ],
+    [
+      "BOE-A-2014-6008",
+      "title3",
+      "art-10",
+      "Artículo 10. Procedimientos generales de admisión."
     ]
   ],
   "curricular": [
@@ -46129,6 +46237,18 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-6-1985-de-1-d",
       "Artículo único. Modificación de la Ley Orgánica 6/1985,"
+    ],
+    [
+      "BOE-A-2014-6008",
+      "title5",
+      "art-23",
+      "Artículo 23. Porcentajes de reserva de plazas."
+    ],
+    [
+      "BOE-A-2014-6008",
+      "title5",
+      "art-27",
+      "Artículo 27. Plazas reservadas a deportistas de alto ni"
     ]
   ],
   "cursar": [
@@ -47297,6 +47417,18 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-42-2007-de-13-de-dicie",
       "Artículo único. Modificación de la Ley 42/2007, de 13 d"
+    ],
+    [
+      "BOE-A-2014-6008",
+      "title5",
+      "art-22",
+      "Artículo 22. Establecimiento por las Universidades públ"
+    ],
+    [
+      "BOE-A-2014-6008",
+      "title5",
+      "art-27",
+      "Artículo 27. Plazas reservadas a deportistas de alto ni"
     ]
   ],
   "culminara": [
@@ -47631,6 +47763,24 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title1",
       "art-8",
       "Artículo 8. Destinatarios de las prácticas y requisitos"
+    ],
+    [
+      "BOE-A-2014-2360",
+      "title2",
+      "art-6",
+      "Artículo 6. Duración de los ciclos formativos de la For"
+    ],
+    [
+      "BOE-A-2014-2360",
+      "title6",
+      "art-23",
+      "Artículo 23. Evaluación."
+    ],
+    [
+      "BOE-A-2013-13808",
+      "title1",
+      "art-17",
+      "Artículo 17. Alumnos."
     ]
   ],
   "cumplimentaran": [
@@ -49967,6 +50117,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title2",
       "art-3",
       "Artículo 3. Solicitud de reconocimiento como EAP."
+    ],
+    [
+      "BOE-A-2014-6436",
+      "title1",
+      "art-4",
+      "Articulo 4. Obligaciones de los operadores."
     ]
   ],
   "cumplimentados": [
@@ -56751,6 +56907,18 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title3",
       "art-4",
       "Artículo 4. Delimitación de los riesgos susceptibles de"
+    ],
+    [
+      "BOE-A-2014-7065",
+      "title3",
+      "art-15",
+      "Artículo 15. Condiciones generales de funcionamiento de"
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title3",
+      "art-54",
+      "Artículo 54. Transparencia y publicación de información"
     ]
   ],
   "cualificados": [
@@ -62225,6 +62393,18 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title3",
       "art-81",
       "Artículo 81. Sanciones por las infracciones tipificadas"
+    ],
+    [
+      "BOE-A-2014-6277",
+      "title2",
+      "art-5",
+      "Artículo 5. Solicitudes de autorización de uso."
+    ],
+    [
+      "BOE-A-2013-13723",
+      "title2",
+      "art-21",
+      "Artículo 21. Organización y funcionamiento del consejo "
     ]
   ],
   "cuantias": [
@@ -63971,6 +64151,18 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title2",
       "art-35",
       "Artículo 35. Información suministrada."
+    ],
+    [
+      "BOE-A-2014-2599",
+      "title4",
+      "art-21",
+      "Artículo 21. Secretaría General."
+    ],
+    [
+      "BOE-A-2013-13727",
+      "title4",
+      "art-25",
+      "Artículo 25. El Secretario."
     ]
   ],
   "cuadros": [
@@ -64405,6 +64597,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title2",
       "art-28",
       "Artículo 28. Reconocimiento intermedio."
+    ],
+    [
+      "BOE-A-2014-6084",
+      "title2",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "cuantitativos": [
@@ -65265,6 +65463,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title2",
       "art-6",
       "Artículo 6. Plan de recuperación."
+    ],
+    [
+      "BOE-A-2014-6275",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "cultivo": [
@@ -67771,6 +67975,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title2",
       "art-4",
       "Artículo 4. Transparencia del procedimiento."
+    ],
+    [
+      "BOE-A-2013-13727",
+      "title4",
+      "art-20",
+      "Artículo 20. Adopción de acuerdos."
     ]
   ],
   "cualitativos": [
@@ -70001,6 +70211,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-de-enjuiciamiento-crim",
       "Artículo único. Modificación de la Ley de Enjuiciamient"
+    ],
+    [
+      "BOE-A-2014-7065",
+      "title1",
+      "art-6",
+      "Artículo 6. Confidencialidad."
     ]
   ],
   "custodiados": [
@@ -70315,6 +70531,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title4",
       "art-101",
       "Artículo 101. Modificación de los datos y baja en el si"
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title3",
+      "art-40",
+      "Artículo 40. Interceptación de las comunicaciones elect"
     ]
   ],
   "cuestionar": [
@@ -72799,6 +73021,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title3",
       "art-6",
       "Artículo 6. Riesgos políticos."
+    ],
+    [
+      "BOE-A-2014-2489",
+      "title1",
+      "art-9",
+      "Artículo 9. Objeto y funciones de la «Empresa Nacional "
     ]
   ],
   "cuantifique": [
@@ -73277,6 +73505,18 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title7",
       "art-98",
       "Artículo 98. Retenciones a practicar a las Entidades Lo"
+    ],
+    [
+      "BOE-A-2014-3372",
+      "title3",
+      "art-19",
+      "Artículo 19. Informe sobre el análisis de la ejecución "
+    ],
+    [
+      "BOE-A-2014-747",
+      "title1",
+      "articulo-cuarto-modificacion-de-la-ley-17-2012-de-27-de-dici",
+      "Artículo cuarto. Modificación de la Ley 17/2012, de 27 "
     ]
   ],
   "cumplirlos": [
@@ -73375,6 +73615,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title3",
       "art-13",
       "Artículo 13. Deberes específicos en materia de investig"
+    ],
+    [
+      "BOE-A-2014-2360",
+      "title5",
+      "art-15",
+      "Artículo 15. Acceso a los ciclos formativos de Formació"
     ]
   ],
   "cumplida": [
@@ -74509,6 +74755,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title2",
       "art-12",
       "Artículo 12. Límites de emisión de los bonos de interna"
+    ],
+    [
+      "BOE-A-2014-3376",
+      "title3",
+      "art-9",
+      "Artículo 9. Determinación del coste de producción de la"
     ]
   ],
   "cursara": [
@@ -75003,6 +75255,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title3",
       "art-62",
       "Artículo 62. Extradición ulterior."
+    ],
+    [
+      "BOE-A-2013-13727",
+      "title4",
+      "art-19",
+      "Artículo 19. Convocatoria y quórum del Consejo de Admin"
     ]
   ],
   "cuantitativas": [
@@ -75239,6 +75497,18 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title9",
       "art-467",
       "Artículo 467. Limitaciones de responsabilidad indemniza"
+    ],
+    [
+      "BOE-A-2014-458",
+      "title2",
+      "art-10",
+      "Artículo 10. Fines y funciones."
+    ],
+    [
+      "BOE-A-2014-458",
+      "title2",
+      "art-13",
+      "Artículo 13. Informe Anual sobre la situación de plazos"
     ]
   ],
   "cualitativas": [
@@ -75409,6 +75679,18 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title2",
       "art-5",
       "Artículo 5. Materiales de referencia."
+    ],
+    [
+      "BOE-A-2014-458",
+      "title2",
+      "art-10",
+      "Artículo 10. Fines y funciones."
+    ],
+    [
+      "BOE-A-2014-458",
+      "title2",
+      "art-13",
+      "Artículo 13. Informe Anual sobre la situación de plazos"
     ]
   ],
   "cumplimente": [
@@ -75755,6 +76037,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-6-1985-de-1-d",
       "Artículo único. Modificación de la Ley Orgánica 6/1985,"
+    ],
+    [
+      "BOE-A-2014-2599",
+      "title4",
+      "art-17",
+      "Artículo 17. Junta de Gobierno: elección de cargos y du"
     ]
   ],
   "cumpliria": [
@@ -76481,6 +76769,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title5",
       "art-290",
       "Artículo 290. Estado de navegabilidad."
+    ],
+    [
+      "BOE-A-2014-6084",
+      "title2",
+      "art-21",
+      "Artículo 21. Inspecciones periódicas de las instalacion"
     ]
   ],
   "cumpliendose": [
@@ -77153,6 +77447,36 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title4",
       "art-13",
       "Artículo 13. Preferencias para el acceso a este ciclo f"
+    ],
+    [
+      "BOE-A-2014-6008",
+      "title2",
+      "art-3",
+      "Artículo 3. Acceso a los estudios universitarios oficia"
+    ],
+    [
+      "BOE-A-2014-6008",
+      "title3",
+      "art-9",
+      "Artículo 9. Formas de admisión a las enseñanzas univers"
+    ],
+    [
+      "BOE-A-2014-6008",
+      "title4",
+      "art-21",
+      "Artículo 21. Personas que presentan algún tipo de disca"
+    ],
+    [
+      "BOE-A-2014-2360",
+      "title5",
+      "art-15",
+      "Artículo 15. Acceso a los ciclos formativos de Formació"
+    ],
+    [
+      "BOE-A-2014-2360",
+      "title6",
+      "art-19",
+      "Artículo 19. Convalidaciones y exenciones."
     ]
   ],
   "cuidar": [
@@ -77991,6 +78315,24 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title3",
       "art-21",
       "Artículo 21. Recolocaciones de trabajadores excedentes."
+    ],
+    [
+      "BOE-A-2014-747",
+      "title1",
+      "articulo-sexto-modificacion-de-la-ley-8-1972-de-10-de-mayo-d",
+      "Artículo sexto. Modificación de la Ley 8/1972, de 10 de"
+    ],
+    [
+      "BOE-A-2014-747",
+      "title1",
+      "articulo-septimo-modificacion-del-texto-refundido-de-la-ley-",
+      "Artículo séptimo. Modificación del texto refundido de l"
+    ],
+    [
+      "BOE-A-2013-13809",
+      "title3",
+      "art-16",
+      "Artículo 16. Medidas en caso de incumplimiento."
     ]
   ],
   "cuantificandolos": [
@@ -78289,6 +78631,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title5",
       "art-213",
       "Artículo 213. Características del buque."
+    ],
+    [
+      "BOE-A-2013-13767",
+      "title4",
+      "art-17",
+      "Artículo 17. Control de ejecución de los planes de inve"
     ]
   ],
   "cuantitativo": [
@@ -79281,6 +79629,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title3",
       "art-8",
       "Artículo 8. Inicio del procedimiento."
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title6",
+      "art-70",
+      "Artículo 70. La Comisión Nacional de los Mercados y la "
     ]
   ],
   "cuadernos": [
@@ -81445,6 +81799,30 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación y competencial."
+    ],
+    [
+      "BOE-A-2014-6275",
+      "title2",
+      "art-3",
+      "Artículo 3. Cuantías de las becas y ayudas al estudio d"
+    ],
+    [
+      "BOE-A-2014-6275",
+      "title2",
+      "art-4",
+      "Artículo 4. Cuantías de las becas y ayudas al estudio d"
+    ],
+    [
+      "BOE-A-2014-6275",
+      "title2",
+      "art-6",
+      "Artículo 6. Cuantías adicionales."
+    ],
+    [
+      "BOE-A-2014-2360",
+      "title6",
+      "art-21",
+      "Artículo 21. Espacios y equipamientos."
     ]
   ],
   "cuidador": [
@@ -81543,6 +81921,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title1",
       "art-3",
       "Artículo 3. Modificación de la Ley 1/2013, de 14 de may"
+    ],
+    [
+      "BOE-A-2013-13810",
+      "title1",
+      "art-4",
+      "Artículo 4. Asignación del nivel mínimo de protección a"
     ]
   ],
   "culto": [
@@ -82299,6 +82683,30 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title3",
       "art-18",
       "Artículo 18. Presentación de candidaturas para la elecc"
+    ],
+    [
+      "BOE-A-2014-6277",
+      "title2",
+      "art-5",
+      "Artículo 5. Solicitudes de autorización de uso."
+    ],
+    [
+      "BOE-A-2014-3372",
+      "title4",
+      "art-24",
+      "Artículo 24. Presidente de la Autoridad Independiente d"
+    ],
+    [
+      "BOE-A-2014-3372",
+      "title4",
+      "art-29",
+      "Artículo 29. Directores de División."
+    ],
+    [
+      "BOE-A-2014-2599",
+      "title3",
+      "art-6",
+      "Artículo 6. Académicos y Académicas de número."
     ]
   ],
   "cubriran": [
@@ -82595,6 +83003,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title1",
       "art-9",
       "Artículo 9. Cuantificación de las ayudas."
+    ],
+    [
+      "BOE-A-2014-2599",
+      "title3",
+      "art-8",
+      "Artículo 8. Académicos y Académicas supernumerarios."
     ]
   ],
   "cubre": [
@@ -82933,6 +83347,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title9",
       "art-443",
       "Artículo 443. Responsabilidad por abordajes."
+    ],
+    [
+      "BOE-A-2014-7065",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "custodiaran": [
@@ -83377,6 +83797,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2014-2599",
+      "title3",
+      "art-14",
+      "Artículo 14. Deberes de los Académicos y Académicas."
     ]
   ],
   "cuartel": [
@@ -87209,6 +87635,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title9",
       "art-85",
       "Artículo 85. Sanciones por la comisión de infracciones "
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title3",
+      "art-50",
+      "Artículo 50. Calidad de servicio."
     ]
   ],
   "culposas": [
@@ -87509,6 +87941,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title3",
       "art-9",
       "Artículo 9. Bonificación del transporte aéreo y marítim"
+    ],
+    [
+      "BOE-A-2014-747",
+      "title1",
+      "articulo-cuarto-modificacion-de-la-ley-17-2012-de-27-de-dici",
+      "Artículo cuarto. Modificación de la Ley 17/2012, de 27 "
     ]
   ],
   "culpas": [
@@ -88321,6 +88759,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title1",
       "art-5",
       "Artículo 5. Comercialización y registro."
+    ],
+    [
+      "BOE-A-2014-3329",
+      "title1",
+      "articulo-unico-modificacion-del-texto-refundido-de-la-ley-ge",
+      "Artículo único. Modificación del texto refundido de la "
     ]
   ],
   "curativos": [
@@ -89583,6 +90027,18 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title3",
       "art-66",
       "Artículo 66. Coordinación entre Registros."
+    ],
+    [
+      "BOE-A-2014-3372",
+      "title3",
+      "art-23",
+      "Artículo 23. Elaboración de estudios por la Autoridad I"
+    ],
+    [
+      "BOE-A-2014-2360",
+      "title4",
+      "art-10",
+      "Artículo 10. Módulo profesional de formación en centros"
     ]
   ],
   "cualificar": [
@@ -89707,6 +90163,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title1",
       "art-10",
       "Artículo 10. Dirección del Museo."
+    ],
+    [
+      "BOE-A-2014-2599",
+      "title3",
+      "art-14",
+      "Artículo 14. Deberes de los Académicos y Académicas."
     ]
   ],
   "cursarla": [
@@ -90741,6 +91203,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title1",
       "art-8",
       "Artículo 8. Especialidades en la comercialización y rep"
+    ],
+    [
+      "BOE-A-2014-2599",
+      "title4",
+      "art-15",
+      "Artículo 15. Junta Plenaria."
     ]
   ],
   "cuestan": [
@@ -92289,6 +92757,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title1",
       "art-5",
       "Artículo 5. Presentación de solicitudes."
+    ],
+    [
+      "BOE-A-2014-7065",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "cultivando": [
@@ -92667,6 +93141,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2013-13808",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "custodiadas": [
@@ -92729,6 +93209,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title10",
       "art-191",
       "Artículo 191. Disposiciones generales."
+    ],
+    [
+      "BOE-A-2014-7065",
+      "title3",
+      "art-20",
+      "Artículo 20. Almacenamiento de células y tejidos."
     ]
   ],
   "cubicados": [
@@ -93279,6 +93765,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title7",
       "art-83",
       "Artículo 83."
+    ],
+    [
+      "BOE-A-2014-3251",
+      "title1",
+      "art-8",
+      "Artículo 8. Indicaciones facultativas para las bebidas "
     ]
   ],
   "cuarentenas": [
@@ -93999,6 +94491,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title1",
       "art-5",
       "Artículo 5. Información a suministrar."
+    ],
+    [
+      "BOE-A-2014-2599",
+      "title4",
+      "art-21",
+      "Artículo 21. Secretaría General."
     ]
   ],
   "cumplirian": [
@@ -96041,6 +96539,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title1",
       "art-2",
       "Artículo 2. Modificación del Reglamento."
+    ],
+    [
+      "BOE-A-2014-6525",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación del Reglamento."
     ]
   ],
   "cuartelada": [
@@ -96668,6 +97172,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
   "cuadra": [
     [
       "BOE-A-2015-11729",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación del Reglamento."
+    ],
+    [
+      "BOE-A-2014-6525",
       "title1",
       "art-2",
       "Artículo 2. Modificación del Reglamento."

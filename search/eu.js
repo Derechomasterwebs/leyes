@@ -6379,6 +6379,12 @@ window.BOE_SEARCH_SHARDS["eu"] = {
       "title1",
       "art-3",
       "Artículo 3. Respeto a los derechos y libertades fundame"
+    ],
+    [
+      "BOE-A-2014-458",
+      "title1",
+      "art-2",
+      "Artículo 2. Funciones."
     ]
   ],
   "euromediterranea": [
@@ -6803,6 +6809,18 @@ window.BOE_SEARCH_SHARDS["eu"] = {
       "title1",
       "art-13-ter",
       "Artículo 13 ter. Obligaciones vinculadas al Plan de Rec"
+    ],
+    [
+      "BOE-A-2014-2489",
+      "title1",
+      "art-13",
+      "Artículo 13. Almacenamiento definitivo de residuos radi"
+    ],
+    [
+      "BOE-A-2014-2489",
+      "title1",
+      "art-14",
+      "Artículo 14. Notificaciones e informes a la Comisión Eu"
     ]
   ],
   "eurogrupo": [
@@ -7711,6 +7729,12 @@ window.BOE_SEARCH_SHARDS["eu"] = {
       "title3",
       "articulo-quinto-modificacion-del-real-decreto-ley-9-2014-de-",
       "Artículo quinto. Modificación del Real Decreto-ley 9/20"
+    ],
+    [
+      "BOE-A-2014-7065",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "eurocode": [
@@ -7719,6 +7743,12 @@ window.BOE_SEARCH_SHARDS["eu"] = {
       "title3",
       "articulo-quinto-modificacion-del-real-decreto-ley-9-2014-de-",
       "Artículo quinto. Modificación del Real Decreto-ley 9/20"
+    ],
+    [
+      "BOE-A-2014-7065",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "eudract": [

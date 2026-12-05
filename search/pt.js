@@ -72,5 +72,13 @@ window.BOE_SEARCH_SHARDS["pt"] = {
       "art-3",
       "Artículo 3. Definiciones."
     ]
+  ],
+  "pto": [
+    [
+      "BOE-A-2014-1687",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ]
   ]
 };

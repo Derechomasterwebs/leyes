@@ -631,6 +631,24 @@ window.BOE_SEARCH_SHARDS["bl"] = {
       "title2",
       "art-20",
       "Artículo 20. Matrícula."
+    ],
+    [
+      "BOE-A-2014-3251",
+      "title1",
+      "art-2",
+      "Artículo 2. Indicaciones facultativas para la categoría"
+    ],
+    [
+      "BOE-A-2014-3251",
+      "title1",
+      "art-4",
+      "Artículo 4. Indicaciones facultativas para la categoría"
+    ],
+    [
+      "BOE-A-2014-2599",
+      "title2",
+      "art-4",
+      "Artículo 4. Emblemas y distintivos."
     ]
   ],
   "blanqueo": [
@@ -1907,6 +1925,18 @@ window.BOE_SEARCH_SHARDS["bl"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2014-2360",
+      "title4",
+      "art-9",
+      "Artículo 9. Tipos de módulos profesionales."
+    ],
+    [
+      "BOE-A-2014-2360",
+      "title6",
+      "art-20",
+      "Artículo 20. Profesorado."
     ]
   ],
   "bloqueada": [
@@ -2699,6 +2729,12 @@ window.BOE_SEARCH_SHARDS["bl"] = {
       "title9",
       "art-418",
       "Artículo 418. Exclusión de algunos riesgos."
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title3",
+      "art-51",
+      "Artículo 51. Acceso a números o servicios."
     ]
   ],
   "bloque": [
@@ -3925,6 +3961,12 @@ window.BOE_SEARCH_SHARDS["bl"] = {
       "title1",
       "articulo-primero-modificacion-del-reglamento-de-armas-aproba",
       "Artículo primero. Modificación del Reglamento de Armas,"
+    ],
+    [
+      "BOE-A-2014-3251",
+      "title1",
+      "art-2",
+      "Artículo 2. Indicaciones facultativas para la categoría"
     ]
   ],
   "bloquearan": [
@@ -4081,6 +4123,12 @@ window.BOE_SEARCH_SHARDS["bl"] = {
       "title4",
       "art-127",
       "Artículo 127. Medidas de seguridad aplicables."
+    ],
+    [
+      "BOE-A-2013-13767",
+      "title2",
+      "art-8",
+      "Artículo 8. Criterios generales de redes."
     ]
   ],
   "blindaje": [

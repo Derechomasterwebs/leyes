@@ -5261,6 +5261,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title2",
       "art-66",
       "Artículo 66. Bases imponibles, tipos de gravamen y cuot"
+    ],
+    [
+      "BOE-A-2014-5438",
+      "title1",
+      "art-4",
+      "Artículo 4. Cualificación y formación del personal asis"
     ]
   ],
   "llevarse": [
@@ -7607,6 +7613,54 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title1",
       "art-19",
       "Artículo 19. Información que el órgano competente de la"
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title2",
+      "art-19",
+      "Artículo 19. Principios generales."
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title3",
+      "art-25",
+      "Artículo 25. Concepto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title3",
+      "art-28",
+      "Artículo 28. Otras obligaciones de servicio público."
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title3",
+      "art-47",
+      "Artículo 47. Derechos específicos de los usuarios final"
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title3",
+      "art-48",
+      "Artículo 48. Derecho a la protección de datos personale"
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title3",
+      "art-49",
+      "Artículo 49. Guías de abonados."
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title3",
+      "art-54",
+      "Artículo 54. Transparencia y publicación de información"
+    ],
+    [
+      "BOE-A-2014-3329",
+      "title1",
+      "articulo-unico-modificacion-del-texto-refundido-de-la-ley-ge",
+      "Artículo único. Modificación del texto refundido de la "
     ]
   ],
   "llevando": [
@@ -8113,6 +8167,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title11",
       "art-217",
       "Artículo 217. Ejecución de una orden europea de investi"
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title2",
+      "art-17",
+      "Artículo 17. Separación funcional voluntaria."
     ]
   ],
   "llevan": [
@@ -8805,6 +8865,24 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title4",
       "art-167",
       "Artículo 167. Obligaciones de los armadores."
+    ],
+    [
+      "BOE-A-2014-7065",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2014-7065",
+      "title6",
+      "art-36-bis",
+      "Artículo 36 bis. Inspección y otras medidas de control "
+    ],
+    [
+      "BOE-A-2014-1054",
+      "title1",
+      "art-4",
+      "Artículo 4. Requisitos para la matanza en las explotaci"
     ]
   ],
   "llamamiento": [
@@ -10063,6 +10141,18 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title9",
       "art-442",
       "Artículo 442. Prórroga de la cobertura en el seguro por"
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title2",
+      "art-16",
+      "Artículo 16. Separación funcional obligatoria."
+    ],
+    [
+      "BOE-A-2014-747",
+      "title1",
+      "articulo-cuarto-modificacion-de-la-ley-17-2012-de-27-de-dici",
+      "Artículo cuarto. Modificación de la Ley 17/2012, de 27 "
     ]
   ],
   "llevadas": [
@@ -12187,6 +12277,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title5",
       "art-170",
       "Artículo 170. Vencimiento del plazo del título de otorg"
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title3",
+      "art-41",
+      "Artículo 41. Protección de los datos de carácter person"
     ]
   ],
   "llegasen": [
@@ -13953,6 +14049,18 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title2",
       "art-34",
       "Artículo 34. Establecimiento de las tarifas aeroportuar"
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title2",
+      "art-16",
+      "Artículo 16. Separación funcional obligatoria."
+    ],
+    [
+      "BOE-A-2014-508",
+      "title5",
+      "art-19",
+      "Artículo 19. Deberes de información del Coordinador."
     ]
   ],
   "llevaron": [
@@ -14801,6 +14909,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title10",
       "art-471",
       "Artículo 471. Competencia."
+    ],
+    [
+      "BOE-A-2014-508",
+      "title4",
+      "art-17",
+      "Artículo 17. Acceso a los sistemas de información y her"
     ]
   ],
   "llengua": [
@@ -15473,6 +15587,48 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title2",
       "art-32",
       "Artículo 32. Reconocimiento de las instalaciones radioe"
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title2",
+      "art-19",
+      "Artículo 19. Principios generales."
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title3",
+      "art-39",
+      "Artículo 39. Secreto de las comunicaciones."
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title3",
+      "art-47",
+      "Artículo 47. Derechos específicos de los usuarios final"
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title3",
+      "art-49",
+      "Artículo 49. Guías de abonados."
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title3",
+      "art-53",
+      "Artículo 53. Contratos."
+    ],
+    [
+      "BOE-A-2014-3329",
+      "title1",
+      "articulo-unico-modificacion-del-texto-refundido-de-la-ley-ge",
+      "Artículo único. Modificación del texto refundido de la "
+    ],
+    [
+      "BOE-A-2014-876",
+      "title1",
+      "art-5",
+      "Artículo 5. Cuentas de situación de fondos destinadas a"
     ]
   ],
   "llamamientos": [
@@ -16161,6 +16317,24 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title2",
       "art-66",
       "Artículo 66. Bases imponibles, tipos de gravamen y cuot"
+    ],
+    [
+      "BOE-A-2014-6277",
+      "title2",
+      "art-5",
+      "Artículo 5. Solicitudes de autorización de uso."
+    ],
+    [
+      "BOE-A-2014-2599",
+      "title7",
+      "art-36",
+      "Artículo 36. Propiedad académica de los textos."
+    ],
+    [
+      "BOE-A-2014-458",
+      "title1",
+      "art-2",
+      "Artículo 2. Funciones."
     ]
   ],
   "llamados": [
@@ -17351,6 +17525,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title1",
       "art-4",
       "Artículo 4. Obligaciones de los titulares de las autori"
+    ],
+    [
+      "BOE-A-2014-2489",
+      "title1",
+      "art-5",
+      "Artículo 5. Plan General de Residuos Radiactivos."
     ]
   ],
   "llevare": [
@@ -19021,6 +19201,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title2",
       "art-3",
       "Artículo 3. Composición y símbolos."
+    ],
+    [
+      "BOE-A-2014-3329",
+      "title1",
+      "articulo-unico-modificacion-del-texto-refundido-de-la-ley-ge",
+      "Artículo único. Modificación del texto refundido de la "
     ]
   ],
   "llegase": [

@@ -51,6 +51,12 @@ window.BOE_SEARCH_SHARDS["dc"] = {
       "title4",
       "art-18",
       "Artículo 18. Distancia entre recipientes."
+    ],
+    [
+      "BOE-A-2014-6277",
+      "title2",
+      "art-5",
+      "Artículo 5. Solicitudes de autorización de uso."
     ]
   ],
   "dca": [

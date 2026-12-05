@@ -23721,6 +23721,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "art-6",
       "Artículo 6. Mecanismo de transferencia de fondos entre "
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title3",
+      "art-47",
+      "Artículo 47. Derechos específicos de los usuarios final"
     ]
   ],
   "auditoria": [
@@ -31795,6 +31801,24 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "art-9",
       "Artículo 9. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2014-3329",
+      "title1",
+      "articulo-unico-modificacion-del-texto-refundido-de-la-ley-ge",
+      "Artículo único. Modificación del texto refundido de la "
+    ],
+    [
+      "BOE-A-2013-13809",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2013-13808",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "audiovisual": [
@@ -34681,6 +34705,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title3",
       "art-9",
       "Artículo 9. Incumplimiento de la obligación de remisión"
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title3",
+      "art-48",
+      "Artículo 48. Derecho a la protección de datos personale"
     ]
   ],
   "auxiliar": [
@@ -36573,6 +36603,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title4",
       "art-20",
       "Artículo 20. Finalidad de los Registros de Conductores."
+    ],
+    [
+      "BOE-A-2014-7065",
+      "title1",
+      "art-6",
+      "Artículo 6. Confidencialidad."
     ]
   ],
   "automaticamente": [
@@ -39801,6 +39837,30 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title2",
       "art-6",
       "Artículo 6. Obligación de comunicación anual de las EAP"
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title2",
+      "art-8",
+      "Artículo 8. Condiciones para la prestación de servicios"
+    ],
+    [
+      "BOE-A-2014-3372",
+      "title7",
+      "art-46",
+      "Artículo 46. Cuentas anuales."
+    ],
+    [
+      "BOE-A-2014-508",
+      "title5",
+      "art-19",
+      "Artículo 19. Deberes de información del Coordinador."
+    ],
+    [
+      "BOE-A-2013-13767",
+      "title8",
+      "art-32",
+      "Artículo 32. Auditoría de inversiones"
     ]
   ],
   "autoricen": [
@@ -44977,6 +45037,24 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title2",
       "art-31",
       "Artículo 31. Supervisión y seguimiento del Documento de"
+    ],
+    [
+      "BOE-A-2013-13767",
+      "title3",
+      "art-12",
+      "Artículo 12. Cálculo del término de retribución por inv"
+    ],
+    [
+      "BOE-A-2013-13767",
+      "title3",
+      "art-13",
+      "Artículo 13. Cálculo del término de retribución por otr"
+    ],
+    [
+      "BOE-A-2013-13767",
+      "title3",
+      "art-14",
+      "Artículo 14. Tasa de retribución financiera del activo "
     ]
   ],
   "aumentar": [
@@ -47017,6 +47095,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "art-11",
       "Artículo 11. Actualización de datos inscritos."
+    ],
+    [
+      "BOE-A-2013-13647",
+      "title5",
+      "art-31",
+      "Artículo 31. Responsables del procedimiento de mediació"
     ]
   ],
   "automoviles": [
@@ -48113,6 +48197,30 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title7",
       "art-64",
       "Artículo 64. Facultades administrativas generales."
+    ],
+    [
+      "BOE-A-2014-6084",
+      "title2",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2013-13767",
+      "title5",
+      "art-19",
+      "Artículo 19. Valores unitarios de inversión y de operac"
+    ],
+    [
+      "BOE-A-2013-13767",
+      "title7",
+      "art-28",
+      "Artículo 28. Vigencia de los derechos de extensión."
+    ],
+    [
+      "BOE-A-2013-13767",
+      "title7",
+      "art-29",
+      "Artículo 29. Pagos por derechos de enganche, verificaci"
     ]
   ],
   "auditores": [
@@ -50597,6 +50705,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "articulo-unico-modificacion-del-reglamento-general-de-la-ley",
       "Artículo único. Modificación del Reglamento general de "
+    ],
+    [
+      "BOE-A-2014-747",
+      "title1",
+      "articulo-sexto-modificacion-de-la-ley-8-1972-de-10-de-mayo-d",
+      "Artículo sexto. Modificación de la Ley 8/1972, de 10 de"
     ]
   ],
   "autoconsumo": [
@@ -51973,6 +52087,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title5",
       "art-18",
       "Artículo 18. Sello y certificación de los Traductores J"
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title3",
+      "art-39",
+      "Artículo 39. Secreto de las comunicaciones."
     ]
   ],
   "autoliquidaciones": [
@@ -54283,6 +54403,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
       "Artículo único. Modificación de la Ley 22/2003, de 9 de"
+    ],
+    [
+      "BOE-A-2014-6084",
+      "title2",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "ausentado": [
@@ -56087,6 +56213,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title6",
       "art-23",
       "Artículo 23. De la Vicesecretaría General."
+    ],
+    [
+      "BOE-A-2014-2599",
+      "title4",
+      "art-22",
+      "Artículo 22. Vicesecretaría."
     ]
   ],
   "autoadministre": [
@@ -57465,6 +57597,30 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title3",
       "art-33",
       "Artículo 33. Ejecución de las actuaciones de auditoría "
+    ],
+    [
+      "BOE-A-2013-13767",
+      "title3",
+      "art-12",
+      "Artículo 12. Cálculo del término de retribución por inv"
+    ],
+    [
+      "BOE-A-2013-13767",
+      "title4",
+      "art-17",
+      "Artículo 17. Control de ejecución de los planes de inve"
+    ],
+    [
+      "BOE-A-2013-13767",
+      "title8",
+      "art-31",
+      "Artículo 31. Obligaciones de información."
+    ],
+    [
+      "BOE-A-2013-13767",
+      "title8",
+      "art-32",
+      "Artículo 32. Auditoría de inversiones"
     ]
   ],
   "aumentando": [
@@ -58341,6 +58497,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title3",
       "art-12",
       "Artículo 12. Funciones de la Asamblea General."
+    ],
+    [
+      "BOE-A-2013-13767",
+      "title8",
+      "art-32",
+      "Artículo 32. Auditoría de inversiones"
     ]
   ],
   "autorizando": [
@@ -58847,6 +59009,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title7",
       "art-95",
       "Artículo 95. Anticipos a favor de los Ayuntamientos por"
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title5",
+      "art-64",
+      "Artículo 64. Duración, modificación, extinción y revoca"
     ]
   ],
   "autocartera": [
@@ -59929,6 +60097,24 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title6",
       "art-66",
       "Artículo 66. Tasa por reserva del dominio público radio"
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title2",
+      "art-6",
+      "Artículo 6. Requisitos exigibles para la explotación de"
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title2",
+      "art-7",
+      "Artículo 7. Registro de operadores."
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title5",
+      "art-62",
+      "Artículo 62. Títulos habilitantes para el uso del domin"
     ]
   ],
   "autorizarlas": [
@@ -60323,6 +60509,30 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title7",
       "art-92",
       "Artículo 92. Subvenciones a las Entidades locales por s"
+    ],
+    [
+      "BOE-A-2013-13767",
+      "title3",
+      "art-11",
+      "Artículo 11. Cálculo de la retribución base."
+    ],
+    [
+      "BOE-A-2013-13767",
+      "title3",
+      "art-12",
+      "Artículo 12. Cálculo del término de retribución por inv"
+    ],
+    [
+      "BOE-A-2013-13767",
+      "title8",
+      "art-31",
+      "Artículo 31. Obligaciones de información."
+    ],
+    [
+      "BOE-A-2013-13723",
+      "title3",
+      "art-34",
+      "Artículo 34. Obligación de transformación de las cajas "
     ]
   ],
   "autoconsumidos": [
@@ -60609,6 +60819,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-37-2007-de-16-de-novie",
       "Artículo único. Modificación de la Ley 37/2007, de 16 d"
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title8",
+      "art-73",
+      "Artículo 73. Facultades de inspección."
     ]
   ],
   "autoliquidada": [
@@ -61035,6 +61251,42 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2014-2599",
+      "title3",
+      "art-6",
+      "Artículo 6. Académicos y Académicas de número."
+    ],
+    [
+      "BOE-A-2014-2599",
+      "title3",
+      "art-8",
+      "Artículo 8. Académicos y Académicas supernumerarios."
+    ],
+    [
+      "BOE-A-2014-2599",
+      "title4",
+      "art-17",
+      "Artículo 17. Junta de Gobierno: elección de cargos y du"
+    ],
+    [
+      "BOE-A-2014-2599",
+      "title9",
+      "art-44",
+      "Artículo 44. Modificación de los Estatutos de la Academ"
+    ],
+    [
+      "BOE-A-2013-13723",
+      "title2",
+      "art-14",
+      "Artículo 14. Organización y funcionamiento de la asambl"
+    ],
+    [
+      "BOE-A-2013-13723",
+      "title2",
+      "art-18",
+      "Artículo 18. Causas de incompatibilidad."
     ]
   ],
   "autoproductores": [
@@ -62377,6 +62629,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title3",
       "art-32",
       "Artículo 32. Plan de apoyo psicológico."
+    ],
+    [
+      "BOE-A-2014-2360",
+      "title4",
+      "art-14",
+      "Artículo 14. Tutoría."
     ]
   ],
   "autoaprendizaje": [
@@ -62795,6 +63053,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title4",
       "art-111",
       "Artículo 111. Creación de un fichero de datos de caráct"
+    ],
+    [
+      "BOE-A-2014-3329",
+      "title1",
+      "articulo-unico-modificacion-del-texto-refundido-de-la-ley-ge",
+      "Artículo único. Modificación del texto refundido de la "
     ]
   ],
   "autocontratacion": [
@@ -63647,6 +63911,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title8",
       "art-59",
       "Artículo 59. Infracciones graves."
+    ],
+    [
+      "BOE-A-2014-3329",
+      "title1",
+      "articulo-unico-modificacion-del-texto-refundido-de-la-ley-ge",
+      "Artículo único. Modificación del texto refundido de la "
     ]
   ],
   "autolesion": [
@@ -64351,6 +64621,24 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "art-5",
       "Artículo 5. Presentación de solicitudes."
+    ],
+    [
+      "BOE-A-2014-2599",
+      "title3",
+      "art-6",
+      "Artículo 6. Académicos y Académicas de número."
+    ],
+    [
+      "BOE-A-2014-2599",
+      "title3",
+      "art-8",
+      "Artículo 8. Académicos y Académicas supernumerarios."
+    ],
+    [
+      "BOE-A-2014-2599",
+      "title4",
+      "art-17",
+      "Artículo 17. Junta de Gobierno: elección de cargos y du"
     ]
   ],
   "autocamiones": [
@@ -64719,6 +65007,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title4",
       "art-48",
       "Artículo 48."
+    ],
+    [
+      "BOE-A-2014-2599",
+      "title4",
+      "art-15",
+      "Artículo 15. Junta Plenaria."
+    ],
+    [
+      "BOE-A-2014-2599",
+      "title4",
+      "art-17",
+      "Artículo 17. Junta de Gobierno: elección de cargos y du"
     ]
   ],
   "aune": [
@@ -65535,6 +65835,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title3",
       "art-10",
       "Artículo 10. Módulos profesionales."
+    ],
+    [
+      "BOE-A-2013-13808",
+      "title1",
+      "art-21",
+      "Artículo 21. Reglas especiales para actividades pesquer"
     ]
   ],
   "autopromocionada": [
@@ -67859,6 +68165,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "art-25",
       "Artículo 25. Cumplimiento del principio de «no causar d"
+    ],
+    [
+      "BOE-A-2014-2489",
+      "title1",
+      "art-15",
+      "Artículo 15. Autoevaluaciones periódicas."
     ]
   ],
   "auspiciados": [
@@ -68253,6 +68565,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title10",
       "art-60",
       "Artículo 60. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2013-13767",
+      "title4",
+      "art-16",
+      "Artículo 16. Planes de inversión y autorización del vol"
     ]
   ],
   "automovilisticas": [
@@ -68351,6 +68669,30 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "art-3",
       "Artículo 3. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2014-7065",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2014-7065",
+      "title1",
+      "art-4",
+      "Artículo 4. Promoción y publicidad."
+    ],
+    [
+      "BOE-A-2014-7065",
+      "title3",
+      "art-15",
+      "Artículo 15. Condiciones generales de funcionamiento de"
+    ],
+    [
+      "BOE-A-2014-7065",
+      "title4",
+      "art-27",
+      "Artículo 27. Acceso a las células y tejidos y condicion"
     ]
   ],
   "auxiliandole": [
@@ -68485,6 +68827,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title3",
       "articulo-quinto-modificacion-del-real-decreto-ley-9-2014-de-",
       "Artículo quinto. Modificación del Real Decreto-ley 9/20"
+    ],
+    [
+      "BOE-A-2014-7065",
+      "title4",
+      "art-27",
+      "Artículo 27. Acceso a las células y tejidos y condicion"
     ]
   ],
   "autologo": [
@@ -68493,6 +68841,24 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "art-3",
       "Artículo 3. Documentos a adjuntar a la solicitud."
+    ],
+    [
+      "BOE-A-2014-7065",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2014-7065",
+      "title2",
+      "art-7",
+      "Artículo 7. Donación y obtención de células y tejidos e"
+    ],
+    [
+      "BOE-A-2014-7065",
+      "title3",
+      "art-15",
+      "Artículo 15. Condiciones generales de funcionamiento de"
     ]
   ],
   "autodestructiva": [
@@ -68611,6 +68977,14 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title11",
       "art-221",
       "Artículo 221. Ejecución de una orden europea de investi"
+    ]
+  ],
+  "autonotificacion": [
+    [
+      "BOE-A-2013-13809",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ]
 };

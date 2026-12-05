@@ -3027,6 +3027,48 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "art-12",
       "Artículo 12. Autorización para navegar con más de 12 pa"
+    ],
+    [
+      "BOE-A-2014-1687",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2014-1687",
+      "title2",
+      "art-8",
+      "Artículo 8. Patrón Costero Polivalente."
+    ],
+    [
+      "BOE-A-2014-1687",
+      "title2",
+      "art-9",
+      "Artículo 9. Patrón local de pesca."
+    ],
+    [
+      "BOE-A-2013-13808",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2013-13808",
+      "title1",
+      "art-16",
+      "Artículo 16. Simultáneo de funciones."
+    ],
+    [
+      "BOE-A-2013-13808",
+      "title1",
+      "art-20",
+      "Artículo 20. Reglas especiales sobre usos y aguas abrig"
+    ],
+    [
+      "BOE-A-2013-13808",
+      "title1",
+      "art-21",
+      "Artículo 21. Reglas especiales para actividades pesquer"
     ]
   ],
   "militar": [
@@ -19095,6 +19137,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "art-2",
       "Artículo 2. Especialidades."
+    ],
+    [
+      "BOE-A-2014-3376",
+      "title3",
+      "art-9",
+      "Artículo 9. Determinación del coste de producción de la"
     ]
   ],
   "ministerial": [
@@ -26301,6 +26349,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "art-6",
       "Artículo 6. Desagregación de la base imponible en las i"
+    ],
+    [
+      "BOE-A-2014-458",
+      "title2",
+      "art-15",
+      "Artículo 15. Estructura y funcionamiento."
     ]
   ],
   "minoraran": [
@@ -26531,6 +26585,24 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "art-1",
       "Artículo 1. Recuperación de la paga extraordinaria y ad"
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title3",
+      "art-27",
+      "Artículo 27. Coste y financiación del servicio universa"
+    ],
+    [
+      "BOE-A-2014-747",
+      "title1",
+      "articulo-sexto-modificacion-de-la-ley-8-1972-de-10-de-mayo-d",
+      "Artículo sexto. Modificación de la Ley 8/1972, de 10 de"
+    ],
+    [
+      "BOE-A-2014-747",
+      "title1",
+      "articulo-septimo-modificacion-del-texto-refundido-de-la-ley-",
+      "Artículo séptimo. Modificación del texto refundido de l"
     ]
   ],
   "minusvalias": [
@@ -26635,6 +26707,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "art-2",
       "Artículo 2. Creación de un Fondo de apoyo a la solvenci"
+    ],
+    [
+      "BOE-A-2014-7065",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "mitigacion": [
@@ -28771,6 +28849,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title3",
       "art-68",
       "Artículo 68. Modificación de la Ley 22/1973, de 21 de j"
+    ],
+    [
+      "BOE-A-2014-2489",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
     ]
   ],
   "minusvalia": [
@@ -30035,6 +30119,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title2",
       "art-12",
       "Artículo 12. Límites de emisión de los bonos de interna"
+    ],
+    [
+      "BOE-A-2013-13767",
+      "title4",
+      "art-17",
+      "Artículo 17. Control de ejecución de los planes de inve"
     ]
   ],
   "mineralogia": [
@@ -30933,6 +31023,24 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title2",
       "art-61",
       "Artículo 61. Bases imponibles, tipos de gravamen y cuot"
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title2",
+      "art-10",
+      "Artículo 10. Obligaciones de suministro de información."
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title2",
+      "art-17",
+      "Artículo 17. Separación funcional voluntaria."
+    ],
+    [
+      "BOE-A-2013-13723",
+      "title2",
+      "art-2",
+      "Artículo 2. Definición, finalidad y normativa aplicable"
     ]
   ],
   "minorista": [
@@ -31673,6 +31781,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "art-6",
       "Artículo 6. Modificación de la Ley 7/1996, de 15 de ene"
+    ],
+    [
+      "BOE-A-2014-3376",
+      "title3",
+      "art-5",
+      "Artículo 5. Definición y condiciones de aplicación de l"
     ]
   ],
   "milesima": [
@@ -32859,6 +32973,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "art-2",
       "Artículo 2. Determinación de la base imponible y del im"
+    ],
+    [
+      "BOE-A-2013-13767",
+      "title4",
+      "art-17",
+      "Artículo 17. Control de ejecución de los planes de inve"
     ]
   ],
   "migracion": [
@@ -34477,6 +34597,18 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title8",
       "art-103",
       "Artículo 103. Bases y tipos de cotización a la Segurida"
+    ],
+    [
+      "BOE-A-2014-3376",
+      "title3",
+      "art-8",
+      "Artículo 8. Determinación de los componentes de la fact"
+    ],
+    [
+      "BOE-A-2013-13722",
+      "title3",
+      "art-5",
+      "Artículo 5. Formato de las facturas electrónicas y su f"
     ]
   ],
   "microempresas": [
@@ -34887,6 +35019,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title7",
       "art-70-quater",
       "Artículo 70 quater. Ámbito de aplicación de las faculta"
+    ],
+    [
+      "BOE-A-2014-3376",
+      "title3",
+      "art-5",
+      "Artículo 5. Definición y condiciones de aplicación de l"
     ]
   ],
   "miento": [
@@ -35589,6 +35727,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2014-3673",
+      "title3",
+      "art-13",
+      "Artículo 13. Informe del análisis de las quejas."
     ]
   ],
   "minimamente": [
@@ -35743,6 +35887,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title4",
       "art-57",
       "Artículo 57. Efectivo ingresado en una cuenta de pago."
+    ],
+    [
+      "BOE-A-2014-3376",
+      "title3",
+      "art-5",
+      "Artículo 5. Definición y condiciones de aplicación de l"
     ]
   ],
   "minimizacion": [
@@ -35985,6 +36135,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title5",
       "art-93",
       "Artículo 93. Contenido del estudio básico de dinámica l"
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title3",
+      "art-49",
+      "Artículo 49. Guías de abonados."
     ]
   ],
   "microrredes": [
@@ -38349,6 +38505,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "art-2",
       "Artículo 2. Modificación del Reglamento."
+    ],
+    [
+      "BOE-A-2014-6525",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación del Reglamento."
     ]
   ],
   "mililitro": [
@@ -38381,6 +38543,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones generales."
+    ],
+    [
+      "BOE-A-2014-4515",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "miligramos": [
@@ -39745,6 +39913,18 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-42-2007-de-13-de-dicie",
       "Artículo único. Modificación de la Ley 42/2007, de 13 d"
+    ],
+    [
+      "BOE-A-2014-7065",
+      "title2",
+      "art-12",
+      "Artículo 12. Empaquetado, etiquetado y transporte hasta"
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title7",
+      "art-71",
+      "Artículo 71. Tasas en materia de telecomunicaciones."
     ]
   ],
   "minimizados": [
@@ -39989,6 +40169,42 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title2",
       "art-4",
       "Artículo 4. Trazabilidad y certificación de los materia"
+    ],
+    [
+      "BOE-A-2014-7065",
+      "title3",
+      "art-23",
+      "Artículo 23. Importación y exportación de células y tej"
+    ],
+    [
+      "BOE-A-2014-6085",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2014-6085",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2014-6085",
+      "title1",
+      "art-5",
+      "Artículo 5. Autorización y registro de operadores produ"
+    ],
+    [
+      "BOE-A-2014-6085",
+      "title1",
+      "art-6",
+      "Artículo 6. Criterios microbiológicos."
+    ],
+    [
+      "BOE-A-2014-6085",
+      "title1",
+      "art-9",
+      "Artículo 9. Requisitos de certificación aplicables a la"
     ]
   ],
   "mitiguen": [
@@ -40441,6 +40657,18 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title2",
       "art-3",
       "Artículo 3. Mandato y cese de los miembros del Consejo "
+    ],
+    [
+      "BOE-A-2014-2599",
+      "title4",
+      "art-17",
+      "Artículo 17. Junta de Gobierno: elección de cargos y du"
+    ],
+    [
+      "BOE-A-2013-13723",
+      "title2",
+      "art-5",
+      "Artículo 5. Consejeros generales elegidos en representa"
     ]
   ],
   "milimetro": [
@@ -40461,6 +40689,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title27",
       "art-11-5",
       "Artículo 11. Diseño."
+    ],
+    [
+      "BOE-A-2014-3329",
+      "title1",
+      "articulo-unico-modificacion-del-texto-refundido-de-la-ley-ge",
+      "Artículo único. Modificación del texto refundido de la "
     ]
   ],
   "migrantes": [
@@ -42557,6 +42791,18 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-42-2007-de-13-de-dicie",
       "Artículo único. Modificación de la Ley 42/2007, de 13 d"
+    ],
+    [
+      "BOE-A-2014-6085",
+      "title1",
+      "art-7",
+      "Artículo 7. Laboratorios."
+    ],
+    [
+      "BOE-A-2014-4515",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "migas": [
@@ -43327,6 +43573,18 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "art-7",
       "Artículo 7. Instalación de despachos."
+    ],
+    [
+      "BOE-A-2014-4515",
+      "title1",
+      "art-4",
+      "Artículo 4. Materias primas."
+    ],
+    [
+      "BOE-A-2014-3251",
+      "title1",
+      "art-8",
+      "Artículo 8. Indicaciones facultativas para las bebidas "
     ]
   ],
   "microbios": [
@@ -43415,6 +43673,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title7",
       "art-57",
       "Artículo 57. Cooperación y coordinación con otras autor"
+    ],
+    [
+      "BOE-A-2013-13767",
+      "title2",
+      "art-9",
+      "Artículo 9. Herramientas regulatorias para el cálculo d"
     ]
   ],
   "mitocondrial": [
@@ -43493,6 +43757,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "art-4",
       "Artículo 4. Comarcas o unidades veterinarias de riesgo "
+    ],
+    [
+      "BOE-A-2014-7065",
+      "title2",
+      "art-11",
+      "Artículo 11. Procedimiento de obtención."
     ]
   ],
   "microcredencial": [
@@ -43781,6 +44051,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "art-3",
       "Artículo 3. Aguas afectadas por la contaminación por ni"
+    ],
+    [
+      "BOE-A-2014-6277",
+      "title2",
+      "art-5",
+      "Artículo 5. Solicitudes de autorización de uso."
     ]
   ],
   "miera": [
@@ -45195,6 +45471,14 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "art-9",
       "Artículo 9. Derechos y deberes de los estudiantes en pr"
+    ]
+  ],
+  "minimizan": [
+    [
+      "BOE-A-2014-7065",
+      "title2",
+      "art-11",
+      "Artículo 11. Procedimiento de obtención."
     ]
   ]
 };

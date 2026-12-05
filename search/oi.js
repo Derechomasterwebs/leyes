@@ -2609,6 +2609,18 @@ window.BOE_SEARCH_SHARDS["oi"] = {
       "title3",
       "art-21",
       "Artículo 21. Procedimiento."
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title2",
+      "art-5",
+      "Artículo 5. Principios aplicables."
+    ],
+    [
+      "BOE-A-2014-3372",
+      "title4",
+      "art-27",
+      "Artículo 27. Designación y cese del Presidente."
     ]
   ],
   "oidas": [
@@ -3451,6 +3463,12 @@ window.BOE_SEARCH_SHARDS["oi"] = {
       "title8",
       "art-149",
       "Artículo 149. Competencias de la autoridad de emisión e"
+    ],
+    [
+      "BOE-A-2014-2489",
+      "title1",
+      "art-5",
+      "Artículo 5. Plan General de Residuos Radiactivos."
     ]
   ],
   "oicvm": [
@@ -4457,6 +4475,12 @@ window.BOE_SEARCH_SHARDS["oi"] = {
       "title1",
       "art-15",
       "Artículo 15. Métodos analíticos."
+    ],
+    [
+      "BOE-A-2014-3251",
+      "title1",
+      "art-9",
+      "Artículo 9. Métodos de análisis."
     ]
   ],
   "oimbra": [

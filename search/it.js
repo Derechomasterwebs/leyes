@@ -1955,6 +1955,12 @@ window.BOE_SEARCH_SHARDS["it"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2014-6008",
+      "title4",
+      "art-12",
+      "Artículo 12. Prueba de acceso a la universidad para may"
     ]
   ],
   "itet": [
@@ -3697,6 +3703,24 @@ window.BOE_SEARCH_SHARDS["it"] = {
       "title1",
       "art-12",
       "Artículo 12. Normas de referencia."
+    ],
+    [
+      "BOE-A-2014-6084",
+      "title2",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2014-6084",
+      "title2",
+      "art-8",
+      "Artículo 8. Normas de obligado cumplimiento."
+    ],
+    [
+      "BOE-A-2014-6084",
+      "title2",
+      "art-21",
+      "Artículo 21. Inspecciones periódicas de las instalacion"
     ]
   ],
   "itaca": [

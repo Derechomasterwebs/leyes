@@ -325,6 +325,12 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title2",
       "art-53",
       "Artículo 53. Modificación de la Ley 21/2003, de 7 de ju"
+    ],
+    [
+      "BOE-A-2014-508",
+      "title5",
+      "art-18",
+      "Artículo 18. Competencias del Ministerio de Fomento."
     ]
   ],
   "rural": [
@@ -5223,6 +5229,12 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title2",
       "art-14",
       "Artículo 14. Requisitos para la obtención del permiso d"
+    ],
+    [
+      "BOE-A-2014-5399",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "rubi": [
@@ -6018,6 +6030,12 @@ window.BOE_SEARCH_SHARDS["ru"] = {
     ],
     [
       "BOE-A-2015-7455",
+      "title4",
+      "art-11",
+      "Artículo 11. Umbrales indicativos de patrimonio familia"
+    ],
+    [
+      "BOE-A-2014-6275",
       "title4",
       "art-11",
       "Artículo 11. Umbrales indicativos de patrimonio familia"
@@ -7569,6 +7587,30 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title1",
       "articulo-unico-modificacion-del-real-decreto-216-2014-de-28-",
       "Artículo único. Modificación del Real Decreto 216/2014,"
+    ],
+    [
+      "BOE-A-2014-3376",
+      "title7",
+      "art-23",
+      "Artículo 23. Facturación de los costes de comercializac"
+    ],
+    [
+      "BOE-A-2014-3376",
+      "title7",
+      "art-24",
+      "Artículo 24. Metodología para la fijación de la retribu"
+    ],
+    [
+      "BOE-A-2014-3376",
+      "title7",
+      "art-25",
+      "Artículo 25. Metodología para la fijación de la retribu"
+    ],
+    [
+      "BOE-A-2014-3376",
+      "title7",
+      "art-26",
+      "Artículo 26. Revisión de los costes de comercialización"
     ]
   ],
   "ruede": [

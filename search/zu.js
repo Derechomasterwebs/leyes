@@ -127,6 +127,36 @@ window.BOE_SEARCH_SHARDS["zu"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones relativas a los productos y a "
+    ],
+    [
+      "BOE-A-2014-4515",
+      "title1",
+      "art-3",
+      "Artículo 3. Tipos de yogur y denominaciones."
+    ],
+    [
+      "BOE-A-2014-4515",
+      "title1",
+      "art-4",
+      "Artículo 4. Materias primas."
+    ],
+    [
+      "BOE-A-2014-4515",
+      "title1",
+      "art-5",
+      "Artículo 5. Adiciones esenciales y facultativas."
+    ],
+    [
+      "BOE-A-2014-4515",
+      "title1",
+      "art-6",
+      "Artículo 6. Factores esenciales de composición y calida"
+    ],
+    [
+      "BOE-A-2014-4515",
+      "title1",
+      "art-7",
+      "Artículo 7. Etiquetado."
     ]
   ],
   "zumo": [
@@ -189,6 +219,12 @@ window.BOE_SEARCH_SHARDS["zu"] = {
       "title1",
       "art-3",
       "Artículo 3. Declaración de cosecha."
+    ],
+    [
+      "BOE-A-2014-4515",
+      "title1",
+      "art-7",
+      "Artículo 7. Etiquetado."
     ]
   ],
   "zujar": [

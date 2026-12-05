@@ -11417,6 +11417,18 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-42-2007-de-13-de-dicie",
       "Artículo único. Modificación de la Ley 42/2007, de 13 d"
+    ],
+    [
+      "BOE-A-2014-1054",
+      "title1",
+      "art-1",
+      "Artículo 1. Objetivos y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2014-1054",
+      "title1",
+      "art-4",
+      "Artículo 4. Requisitos para la matanza en las explotaci"
     ]
   ],
   "humanidades": [
@@ -11503,6 +11515,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title3",
       "art-4",
       "Artículo 4. Miembros del Colegio."
+    ],
+    [
+      "BOE-A-2014-6008",
+      "title4",
+      "art-12",
+      "Artículo 12. Prueba de acceso a la universidad para may"
     ]
   ],
   "humanitarios": [
@@ -13447,6 +13465,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title4",
       "art-45",
       "Artículo 45. Reconocimiento de los complementos para mí"
+    ],
+    [
+      "BOE-A-2014-6275",
+      "title4",
+      "art-10",
+      "Artículo 10. Deducciones de la renta familiar."
     ]
   ],
   "huerfanas": [

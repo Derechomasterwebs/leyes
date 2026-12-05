@@ -663,6 +663,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title3",
       "art-22",
       "Artículo 22. La asistencia psicológica."
+    ],
+    [
+      "BOE-A-2013-13647",
+      "title2",
+      "art-4",
+      "Artículo 4. Contenido de la formación del mediador."
     ]
   ],
   "psicologica": [
@@ -2625,6 +2631,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito subjetivo. Concepto general de vícti"
+    ],
+    [
+      "BOE-A-2014-7065",
+      "title2",
+      "art-7",
+      "Artículo 7. Donación y obtención de células y tejidos e"
     ]
   ],
   "psiquicos": [
@@ -3295,6 +3307,54 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title4",
       "art-21",
       "Artículo 21. Datos que han de figurar en los Registros."
+    ],
+    [
+      "BOE-A-2014-1687",
+      "title2",
+      "art-5",
+      "Artículo 5. Capitán de pesca."
+    ],
+    [
+      "BOE-A-2014-1687",
+      "title2",
+      "art-6",
+      "Artículo 6. Patrón de altura."
+    ],
+    [
+      "BOE-A-2014-1687",
+      "title2",
+      "art-7",
+      "Artículo 7. Patrón de litoral."
+    ],
+    [
+      "BOE-A-2014-1687",
+      "title2",
+      "art-8",
+      "Artículo 8. Patrón Costero Polivalente."
+    ],
+    [
+      "BOE-A-2014-1687",
+      "title2",
+      "art-9",
+      "Artículo 9. Patrón local de pesca."
+    ],
+    [
+      "BOE-A-2014-1687",
+      "title2",
+      "art-10",
+      "Artículo 10. Mecánico mayor naval."
+    ],
+    [
+      "BOE-A-2014-1687",
+      "title2",
+      "art-11",
+      "Artículo 11. Mecánico naval."
+    ],
+    [
+      "BOE-A-2014-1687",
+      "title5",
+      "art-19",
+      "Artículo 19. Revalidación y renovación de títulos."
     ]
   ],
   "psicofisicas": [
@@ -4769,6 +4829,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title6",
       "art-35",
       "Artículo 35. Evaluación de las actitudes y valores del "
+    ],
+    [
+      "BOE-A-2014-1218",
+      "title1",
+      "art-5",
+      "Artículo 5. Formadores."
     ]
   ],
   "psicomotriz": [
@@ -5049,6 +5115,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title7",
       "art-39",
       "Artículo 39. Relaciones científicas y culturales."
+    ],
+    [
+      "BOE-A-2014-1218",
+      "title1",
+      "art-5",
+      "Artículo 5. Formadores."
     ]
   ],
   "psicofarmacos": [

@@ -4679,6 +4679,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2013-13767",
+      "title3",
+      "art-10",
+      "Artículo 10. Retribución anual de la actividad de distr"
     ]
   ],
   "desatraque": [
@@ -9397,6 +9403,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title6",
       "art-330",
       "Artículo 330. Obligaciones."
+    ],
+    [
+      "BOE-A-2014-1218",
+      "title1",
+      "art-2",
+      "Artículo 2. Certificados de profesionalidad que se esta"
     ]
   ],
   "destinados": [
@@ -23163,6 +23175,18 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title2",
       "art-54",
       "Artículo 54. Modificación del Real Decreto-ley 13/2010,"
+    ],
+    [
+      "BOE-A-2014-5738",
+      "title2",
+      "art-5",
+      "Artículo 5. Composición del Pleno."
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title2",
+      "art-20",
+      "Artículo 20. Planes nacionales."
     ]
   ],
   "departamentos": [
@@ -34063,6 +34087,18 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title8",
       "art-222",
       "Artículo 222. Supuestos de informe preceptivo y vincula"
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title5",
+      "art-62",
+      "Artículo 62. Títulos habilitantes para el uso del domin"
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title8",
+      "art-78",
+      "Artículo 78. Infracciones leves."
     ]
   ],
   "declaracion": [
@@ -47945,6 +47981,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title3",
       "art-39",
       "Artículo 39. Cesión gratuita de los terrenos desafectad"
+    ],
+    [
+      "BOE-A-2013-13727",
+      "title6",
+      "art-31",
+      "Artículo 31. Desafectación."
     ]
   ],
   "designados": [
@@ -49701,6 +49743,18 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-19-1994-de-6-de-julio-",
       "Artículo único. Modificación de la Ley 19/1994, de 6 de"
+    ],
+    [
+      "BOE-A-2014-7065",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2014-1054",
+      "title1",
+      "art-7",
+      "Artículo 7. Matanza fuera del matadero."
     ]
   ],
   "declarar": [
@@ -67755,6 +67809,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title2",
       "art-53",
       "Artículo 53. Modificación de la Ley 21/2003, de 7 de ju"
+    ],
+    [
+      "BOE-A-2014-834",
+      "title3",
+      "art-7",
+      "Artículo 7. Funciones del Consejo de Administración."
     ]
   ],
   "denegar": [
@@ -74679,6 +74739,24 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title4",
       "art-162",
       "Artículo 162. Nacionalidad de las dotaciones."
+    ],
+    [
+      "BOE-A-2014-3372",
+      "title5",
+      "art-39",
+      "Artículo 39. Relación de puestos de trabajo."
+    ],
+    [
+      "BOE-A-2014-1687",
+      "title6",
+      "art-26",
+      "Artículo 26. Reconocimiento de títulos expedidos por es"
+    ],
+    [
+      "BOE-A-2013-13808",
+      "title1",
+      "art-8",
+      "Artículo 8. Contenido de las solicitudes."
     ]
   ],
   "derivarse": [
@@ -77735,6 +77813,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title4",
       "art-119",
       "Artículo 119. Modificación del texto refundido de la Le"
+    ],
+    [
+      "BOE-A-2013-13723",
+      "title2",
+      "art-2",
+      "Artículo 2. Definición, finalidad y normativa aplicable"
     ]
   ],
   "denominarse": [
@@ -78615,6 +78699,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title3",
       "art-13",
       "Artículo 13. Funciones."
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title1",
+      "art-3",
+      "Artículo 3. Objetivos y principios de la Ley."
     ]
   ],
   "denominadas": [
@@ -78971,6 +79061,18 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title6",
       "art-66",
       "Artículo 66. Tasa por reserva del dominio público radio"
+    ],
+    [
+      "BOE-A-2014-6084",
+      "title2",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2013-13808",
+      "title1",
+      "art-15",
+      "Artículo 15. Reglas sobre buques que practican diferent"
     ]
   ],
   "determinados": [
@@ -85079,6 +85181,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title2",
       "art-14",
       "Artículo 14. Restablecimiento de la proporción."
+    ],
+    [
+      "BOE-A-2014-3329",
+      "title1",
+      "articulo-unico-modificacion-del-texto-refundido-de-la-ley-ge",
+      "Artículo único. Modificación del texto refundido de la "
     ]
   ],
   "desempeno": [
@@ -89447,6 +89555,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title3",
       "art-28",
       "Artículo 28. Infracciones."
+    ],
+    [
+      "BOE-A-2014-3372",
+      "title3",
+      "art-22",
+      "Artículo 22. Elaboración y emisión de opiniones por la "
     ]
   ],
   "defecto": [
@@ -91827,6 +91941,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title2",
       "art-4",
       "Artículo 4. Acceso a infraestructuras físicas susceptib"
+    ],
+    [
+      "BOE-A-2014-747",
+      "title1",
+      "articulo-quinto-modificacion-del-texto-refundido-de-la-ley-d",
+      "Artículo quinto. Modificación del texto refundido de la"
     ]
   ],
   "derivadas": [
@@ -96199,6 +96319,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title2",
       "art-50",
       "Artículo 50. Operación de aeronaves civiles pilotadas p"
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title8",
+      "art-76",
+      "Artículo 76. Infracciones muy graves."
     ]
   ],
   "detencion": [
@@ -97663,6 +97789,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title5",
       "art-313",
       "Artículo 313. Prescripción."
+    ],
+    [
+      "BOE-A-2014-1687",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "deficiente": [
@@ -110961,6 +111093,18 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title8",
       "art-155",
       "Artículo 155. Imposibilidad de ejecución de una resoluc"
+    ],
+    [
+      "BOE-A-2014-7065",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title3",
+      "art-40",
+      "Artículo 40. Interceptación de las comunicaciones elect"
     ]
   ],
   "denuncias": [
@@ -122561,6 +122705,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title4",
       "art-18",
       "Artículo 18. Competencias de supervisión."
+    ],
+    [
+      "BOE-A-2013-13809",
+      "title6",
+      "art-24",
+      "Artículo 24. Normativa de seguridad operacional del Est"
     ]
   ],
   "desagregados": [
@@ -122917,6 +123067,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title4",
       "art-108",
       "Artículo 108. Modificación de la Ley 11/2013, de 26 de "
+    ],
+    [
+      "BOE-A-2014-458",
+      "title1",
+      "art-2",
+      "Artículo 2. Funciones."
     ]
   ],
   "devolucion": [
@@ -125293,6 +125449,18 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title3",
       "art-12",
       "Artículo 12. Sistema auditado de autocontroles."
+    ],
+    [
+      "BOE-A-2013-13767",
+      "title8",
+      "art-32",
+      "Artículo 32. Auditoría de inversiones"
+    ],
+    [
+      "BOE-A-2013-13767",
+      "title11",
+      "art-40",
+      "Artículo 40. Incentivo a la reducción del fraude."
     ]
   ],
   "desarrolladas": [
@@ -131863,6 +132031,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title2",
       "art-5",
       "Artículo 5. Creación de un Diploma de Acreditación o de"
+    ],
+    [
+      "BOE-A-2014-3376",
+      "title6",
+      "art-19",
+      "Artículo 19. Contenido mínimo de los contratos."
     ]
   ],
   "despiece": [
@@ -135267,6 +135441,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title3",
       "art-67",
       "Artículo 67. Modificación de la Ley 34/1998, de 7 de oc"
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title8",
+      "art-77",
+      "Artículo 77. Infracciones graves."
     ]
   ],
   "define": [
@@ -143531,6 +143711,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title2",
       "art-3",
       "Artículo 3. Fines y funciones del Colegio."
+    ],
+    [
+      "BOE-A-2014-3329",
+      "title1",
+      "articulo-unico-modificacion-del-texto-refundido-de-la-ley-ge",
+      "Artículo único. Modificación del texto refundido de la "
     ]
   ],
   "depende": [
@@ -152363,6 +152549,24 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title5",
       "art-85",
       "Artículo 85. Proyecto para la ocupación o utilización d"
+    ],
+    [
+      "BOE-A-2014-3329",
+      "title1",
+      "articulo-unico-modificacion-del-texto-refundido-de-la-ley-ge",
+      "Artículo único. Modificación del texto refundido de la "
+    ],
+    [
+      "BOE-A-2014-2599",
+      "title4",
+      "art-27",
+      "Artículo 27. Secciones: composición y funciones."
+    ],
+    [
+      "BOE-A-2013-13809",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "desestimarlo": [
@@ -154445,6 +154649,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "art-7",
       "Artículo 7. Expedición de duplicados."
+    ],
+    [
+      "BOE-A-2014-1054",
+      "title1",
+      "art-9-bis",
+      "Artículo 9 bis. Registro de permanencia de los animales"
     ]
   ],
   "deshabilitar": [
@@ -158545,6 +158755,18 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title3",
       "art-14",
       "Artículo 14. Programación y gestión de las ofertas form"
+    ],
+    [
+      "BOE-A-2014-3376",
+      "title6",
+      "art-20",
+      "Artículo 20. Obligaciones de información."
+    ],
+    [
+      "BOE-A-2013-13810",
+      "title1",
+      "art-6",
+      "Artículo 6. Acreditación de la aportación de las comuni"
     ]
   ],
   "definitivo": [
@@ -162287,6 +162509,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title3",
       "art-67",
       "Artículo 67. Modificación de la Ley 34/1998, de 7 de oc"
+    ],
+    [
+      "BOE-A-2013-13767",
+      "title3",
+      "art-12",
+      "Artículo 12. Cálculo del término de retribución por inv"
     ]
   ],
   "denominados": [
@@ -166641,6 +166869,18 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title2",
       "art-50",
       "Artículo 50. Operación de aeronaves civiles pilotadas p"
+    ],
+    [
+      "BOE-A-2014-2489",
+      "title1",
+      "art-6",
+      "Artículo 6. Contenido del Plan General de Residuos Radi"
+    ],
+    [
+      "BOE-A-2014-2489",
+      "title1",
+      "art-12",
+      "Artículo 12. Control de la seguridad de la gestión del "
     ]
   ],
   "definirse": [
@@ -170427,6 +170667,30 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title2",
       "art-5",
       "Artículo 5. Retirada del reconocimiento."
+    ],
+    [
+      "BOE-A-2014-7065",
+      "title5",
+      "art-34-ter",
+      "Artículo 34 ter. Actuaciones de las autoridades compete"
+    ],
+    [
+      "BOE-A-2014-3372",
+      "title3",
+      "art-18",
+      "Artículo 18. Informe sobre los Presupuestos iniciales d"
+    ],
+    [
+      "BOE-A-2014-508",
+      "title6",
+      "art-22",
+      "Artículo 22. Subcomités de Seguimiento del uso de franj"
+    ],
+    [
+      "BOE-A-2013-13809",
+      "title3",
+      "art-11",
+      "Artículo 11. Desviaciones de seguridad operacional y me"
     ]
   ],
   "denegando": [
@@ -175391,6 +175655,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title3",
       "art-69",
       "Artículo 69. Creación de un sistema nacional de obligac"
+    ],
+    [
+      "BOE-A-2014-2599",
+      "title7",
+      "art-41",
+      "Artículo 41. Medalla Carlos Luis de Cuenca y González O"
     ]
   ],
   "demuestre": [
@@ -178825,6 +179095,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "art-7",
       "Artículo 7. Instalación de despachos."
+    ],
+    [
+      "BOE-A-2013-13767",
+      "title3",
+      "art-12",
+      "Artículo 12. Cálculo del término de retribución por inv"
     ]
   ],
   "deriven": [
@@ -180623,6 +180899,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title3",
       "art-31",
       "Artículo 31. Prohibición de ingresos atípicos."
+    ],
+    [
+      "BOE-A-2014-1687",
+      "title2",
+      "art-10",
+      "Artículo 10. Mecánico mayor naval."
     ]
   ],
   "desempenarse": [
@@ -181161,6 +181443,18 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title4",
       "art-25",
       "Artículo 25. Secciones y comisiones."
+    ],
+    [
+      "BOE-A-2014-3372",
+      "title2",
+      "art-7",
+      "Artículo 7. Relaciones internacionales."
+    ],
+    [
+      "BOE-A-2014-3372",
+      "title5",
+      "art-35",
+      "Artículo 35. Régimen general de personal."
     ]
   ],
   "dedicado": [
@@ -182317,6 +182611,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title2",
       "art-12",
       "Artículo 12. De la función inspectora."
+    ],
+    [
+      "BOE-A-2014-3372",
+      "title2",
+      "art-7",
+      "Artículo 7. Relaciones internacionales."
     ]
   ],
   "desfavorables": [
@@ -182945,6 +183245,18 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title16",
       "art-282",
       "Artículo 282. Ejecución del fallo de la sentencia."
+    ],
+    [
+      "BOE-A-2014-6434",
+      "title1",
+      "art-2",
+      "Artículo 2. Legitimación."
+    ],
+    [
+      "BOE-A-2014-6434",
+      "title1",
+      "art-5",
+      "Artículo 5. Documentación exigida."
     ]
   ],
   "dejada": [
@@ -185601,6 +185913,18 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title2",
       "art-5",
       "Artículo 5. Requisitos generales para acogerse a una mo"
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title2",
+      "art-19",
+      "Artículo 19. Principios generales."
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title3",
+      "art-47",
+      "Artículo 47. Derechos específicos de los usuarios final"
     ]
   ],
   "dedicacion": [
@@ -188645,6 +188969,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title4",
       "art-107",
       "Artículo 107. Bonificación por la contratación de perso"
+    ],
+    [
+      "BOE-A-2014-2220",
+      "title1",
+      "articulo-unico-reduccion-de-las-cotizaciones-empresariales-p",
+      "Artículo único. Reducción de las cotizaciones empresari"
     ]
   ],
   "descanso": [
@@ -194117,6 +194447,18 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title4",
       "art-29",
       "Artículo 29. Actuaciones previas y expediente sancionad"
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title2",
+      "art-18",
+      "Artículo 18. Obligaciones específicas adicionales a la "
+    ],
+    [
+      "BOE-A-2014-3329",
+      "title1",
+      "articulo-unico-modificacion-del-texto-refundido-de-la-ley-ge",
+      "Artículo único. Modificación del texto refundido de la "
     ]
   ],
   "decaigan": [
@@ -194997,6 +195339,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title10",
       "art-492",
       "Artículo 492. Auto de admisión y de denegación."
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title3",
+      "art-35",
+      "Artículo 35. Mecanismos de colaboración entre el Minist"
     ]
   ],
   "descontara": [
@@ -195323,6 +195671,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "art-8",
       "Artículo 8. Compatibilidad e incompatibilidad de la ayu"
+    ],
+    [
+      "BOE-A-2013-13767",
+      "title4",
+      "art-16",
+      "Artículo 16. Planes de inversión y autorización del vol"
     ]
   ],
   "desaparezcan": [
@@ -195631,6 +195985,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title2",
       "art-23",
       "Artículo 23. Suspensión de la ejecución de la resolució"
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title5",
+      "art-63",
+      "Artículo 63. Títulos habilitantes otorgados mediante un"
     ]
   ],
   "desplazamientos": [
@@ -197511,6 +197871,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title4",
       "art-9",
       "Artículo 9. Modificación del texto refundido de la Ley "
+    ],
+    [
+      "BOE-A-2014-5738",
+      "title2",
+      "art-7",
+      "Artículo 7. Elección de los miembros del Comité Científ"
     ]
   ],
   "descubiertos": [
@@ -199675,6 +200041,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title7",
       "art-70",
       "Artículo 70."
+    ],
+    [
+      "BOE-A-2014-1525",
+      "title1",
+      "art-2",
+      "Artículo 2. Composición y funcionamiento."
     ]
   ],
   "definitivamente": [
@@ -202335,6 +202707,18 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title2",
       "art-12",
       "Artículo 12. Límites de emisión de los bonos de interna"
+    ],
+    [
+      "BOE-A-2014-6275",
+      "title4",
+      "art-11",
+      "Artículo 11. Umbrales indicativos de patrimonio familia"
+    ],
+    [
+      "BOE-A-2013-13617",
+      "title2",
+      "art-7",
+      "Artículo 7. Modificación del texto refundido de la Ley "
     ]
   ],
   "desobediencia": [
@@ -208453,6 +208837,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title2",
       "art-6",
       "Artículo 6. Obligación de comunicación anual de las EAP"
+    ],
+    [
+      "BOE-A-2014-1054",
+      "title1",
+      "art-6",
+      "Artículo 6. Comercialización de productos de equipamien"
     ]
   ],
   "desaparicion": [
@@ -210961,6 +211351,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-58-2003-de-17-de-dicie",
       "Artículo único. Modificación de la Ley 58/2003, de 17 d"
+    ],
+    [
+      "BOE-A-2013-13726",
+      "title1",
+      "art-2",
+      "Artículo 2. Autoridades en las que se desconcentra."
     ]
   ],
   "determinantes": [
@@ -213919,6 +214315,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title4",
       "art-22",
       "Artículo 22. Comisión de Evaluación de Productos Fitosa"
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title3",
+      "art-34",
+      "Artículo 34. Colaboración entre administraciones públic"
     ]
   ],
   "debates": [
@@ -214641,6 +215043,18 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "art-8",
       "Artículo 8. Funciones del Presidente y del Pleno del Re"
+    ],
+    [
+      "BOE-A-2014-1525",
+      "title1",
+      "art-4",
+      "Artículo 4. Competencias del Presidente."
+    ],
+    [
+      "BOE-A-2014-1050",
+      "title1",
+      "art-4",
+      "Artículo 4. Reuniones por medios electrónicos."
     ]
   ],
   "desempenan": [
@@ -219807,6 +220221,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "art-4",
       "Artículo 4. Contenido de la norma de comercialización."
+    ],
+    [
+      "BOE-A-2014-6275",
+      "title2",
+      "art-5",
+      "Artículo 5. Cuantía variable."
     ]
   ],
   "dependeran": [
@@ -220439,6 +220859,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-6-1985-de-1-d",
       "Artículo único. Modificación de la Ley Orgánica 6/1985,"
+    ],
+    [
+      "BOE-A-2014-3372",
+      "title4",
+      "art-28",
+      "Artículo 28. Organización en Divisiones."
     ]
   ],
   "dependen": [
@@ -226013,6 +226439,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title2",
       "art-11",
       "Artículo 11. Extinción y prescripción."
+    ],
+    [
+      "BOE-A-2014-458",
+      "title2",
+      "art-12",
+      "Artículo 12. Aprobación y publicación del listado de em"
     ]
   ],
   "desequilibrio": [
@@ -230967,6 +231399,18 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title5",
       "art-20",
       "Artículo 20. Conflicto de interés."
+    ],
+    [
+      "BOE-A-2013-13723",
+      "title3",
+      "art-32",
+      "Artículo 32. Fundación bancaria."
+    ],
+    [
+      "BOE-A-2013-13723",
+      "title3",
+      "art-36",
+      "Artículo 36. Procedimiento de transformación de las fun"
     ]
   ],
   "desembolsos": [
@@ -231711,6 +232155,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title3",
       "art-16",
       "Artículo 16. Evaluación de la resolubilidad de grupos."
+    ],
+    [
+      "BOE-A-2014-2489",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios generales."
     ]
   ],
   "delitos": [
@@ -237695,6 +238145,24 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title4",
       "art-29",
       "Artículo 29. Objetivos de recogida separada de RAEE."
+    ],
+    [
+      "BOE-A-2014-7065",
+      "title3",
+      "art-17",
+      "Artículo 17. Responsable técnico y personal adscrito."
+    ],
+    [
+      "BOE-A-2014-7065",
+      "title4",
+      "art-27",
+      "Artículo 27. Acceso a las células y tejidos y condicion"
+    ],
+    [
+      "BOE-A-2013-13767",
+      "title3",
+      "art-13",
+      "Artículo 13. Cálculo del término de retribución por otr"
     ]
   ],
   "degusten": [
@@ -238529,6 +238997,18 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title5",
       "art-22",
       "Artículo 22. Sistema integrado de información."
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title2",
+      "art-13",
+      "Artículo 13. Mercados de referencia y operadores con po"
+    ],
+    [
+      "BOE-A-2014-2599",
+      "title3",
+      "art-6",
+      "Artículo 6. Académicos y Académicas de número."
     ]
   ],
   "desigualdades": [
@@ -241553,6 +242033,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title3",
       "art-113",
       "Artículo 113. Responsabilidad del constructor."
+    ],
+    [
+      "BOE-A-2013-13809",
+      "title3",
+      "art-16",
+      "Artículo 16. Medidas en caso de incumplimiento."
     ]
   ],
   "deberia": [
@@ -241885,6 +242371,18 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title9",
       "art-437",
       "Artículo 437. Liquidación del siniestro y pago de la in"
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title3",
+      "art-41",
+      "Artículo 41. Protección de los datos de carácter person"
+    ],
+    [
+      "BOE-A-2013-13767",
+      "title3",
+      "art-11",
+      "Artículo 11. Cálculo de la retribución base."
     ]
   ],
   "desempena": [
@@ -242457,6 +242955,18 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title2",
       "art-32",
       "Artículo 32. Régimen de las tarifas aeroportuarias."
+    ],
+    [
+      "BOE-A-2014-5438",
+      "title1",
+      "art-3",
+      "Artículo 3. Condiciones generales para la autorización "
+    ],
+    [
+      "BOE-A-2014-1687",
+      "title7",
+      "art-29",
+      "Artículo 29. Inspección de buques pesqueros con pabelló"
     ]
   ],
   "delictivos": [
@@ -244765,6 +245275,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2013-13723",
+      "title2",
+      "art-4",
+      "Artículo 4. Grupos de representación en la asamblea gen"
     ]
   ],
   "derogados": [
@@ -247829,6 +248345,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-6-1985-de-1-d",
       "Artículo único. Modificación de la Ley Orgánica 6/1985,"
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title2",
+      "art-14",
+      "Artículo 14. Obligaciones específicas aplicables a los "
     ]
   ],
   "demarcaciones": [
@@ -249549,6 +250071,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title7",
       "art-72",
       "Artículo 72. Régimen jurídico y saldos deudores."
+    ],
+    [
+      "BOE-A-2013-13722",
+      "title3",
+      "art-7",
+      "Artículo 7. Archivo y custodia de la información."
     ]
   ],
   "debidos": [
@@ -250223,6 +250751,30 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title2",
       "art-7",
       "Artículo 7. Emisión de bonos de internacionalización."
+    ],
+    [
+      "BOE-A-2014-3376",
+      "title7",
+      "art-22",
+      "Artículo 22. Estructura de los costes de explotación a "
+    ],
+    [
+      "BOE-A-2014-3376",
+      "title7",
+      "art-24",
+      "Artículo 24. Metodología para la fijación de la retribu"
+    ],
+    [
+      "BOE-A-2014-3376",
+      "title7",
+      "art-26",
+      "Artículo 26. Revisión de los costes de comercialización"
+    ],
+    [
+      "BOE-A-2013-13767",
+      "title3",
+      "art-13",
+      "Artículo 13. Cálculo del término de retribución por otr"
     ]
   ],
   "deleguen": [
@@ -250525,6 +251077,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title5",
       "art-35",
       "Artículo 35. Juntas de Gobierno Territoriales."
+    ],
+    [
+      "BOE-A-2013-13727",
+      "title4",
+      "art-26",
+      "Artículo 26. El Director General."
     ]
   ],
   "delegando": [
@@ -251983,6 +252541,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title8",
       "art-227",
       "Artículo 227. Tramitación del planeamiento territorial "
+    ],
+    [
+      "BOE-A-2013-13727",
+      "title6",
+      "art-30",
+      "Artículo 30. Patrimonio de la entidad."
     ]
   ],
   "deduzcan": [
@@ -253177,6 +253741,30 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title9",
       "art-411",
       "Artículo 411. Interés en el flete."
+    ],
+    [
+      "BOE-A-2014-2599",
+      "title4",
+      "art-15",
+      "Artículo 15. Junta Plenaria."
+    ],
+    [
+      "BOE-A-2014-876",
+      "title1",
+      "art-6",
+      "Artículo 6. Programas de armamento y material."
+    ],
+    [
+      "BOE-A-2013-13767",
+      "title3",
+      "art-14",
+      "Artículo 14. Tasa de retribución financiera del activo "
+    ],
+    [
+      "BOE-A-2013-13767",
+      "title4",
+      "art-16",
+      "Artículo 16. Planes de inversión y autorización del vol"
     ]
   ],
   "despilfarro": [
@@ -254867,6 +255455,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title4",
       "art-181",
       "Artículo 181. Entrega de bienes y de documentación."
+    ],
+    [
+      "BOE-A-2013-13723",
+      "title2",
+      "art-12",
+      "Artículo 12. Irrevocabilidad del nombramiento de los co"
     ]
   ],
   "defensores": [
@@ -257043,6 +257637,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "art-2",
       "Artículo 2. Requisitos."
+    ],
+    [
+      "BOE-A-2014-7065",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "depositados": [
@@ -258655,6 +259255,42 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title5",
       "art-203",
       "Artículo 203. Concepto."
+    ],
+    [
+      "BOE-A-2014-3376",
+      "title7",
+      "art-23",
+      "Artículo 23. Facturación de los costes de comercializac"
+    ],
+    [
+      "BOE-A-2013-13767",
+      "title2",
+      "art-6",
+      "Artículo 6. Criterios generales de retribución de la ac"
+    ],
+    [
+      "BOE-A-2013-13767",
+      "title3",
+      "art-13",
+      "Artículo 13. Cálculo del término de retribución por otr"
+    ],
+    [
+      "BOE-A-2013-13767",
+      "title3",
+      "art-15",
+      "Artículo 15. Extensión de la vida útil de las instalaci"
+    ],
+    [
+      "BOE-A-2013-13767",
+      "title9",
+      "art-33",
+      "Artículo 33. Incentivo a la reducción de pérdidas en la"
+    ],
+    [
+      "BOE-A-2013-13767",
+      "title10",
+      "art-37",
+      "Artículo 37. Incentivo a la mejora de la calidad de sum"
     ]
   ],
   "desamparados": [
@@ -260459,6 +261095,18 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title8",
       "art-228",
       "Artículo 228. Impugnación de actos y acuerdos que infri"
+    ],
+    [
+      "BOE-A-2014-7065",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2014-3376",
+      "title3",
+      "art-5",
+      "Artículo 5. Definición y condiciones de aplicación de l"
     ]
   ],
   "detalladas": [
@@ -261187,6 +261835,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title2",
       "art-29",
       "Artículo 29. Contenido del Documento de Regulación Aero"
+    ],
+    [
+      "BOE-A-2013-13767",
+      "title7",
+      "art-25",
+      "Artículo 25. Criterios para la determinación de los pag"
     ]
   ],
   "decimales": [
@@ -261711,6 +262365,24 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title6",
       "art-67",
       "Artículo 67. Tasa de aproximación."
+    ],
+    [
+      "BOE-A-2014-6008",
+      "title4",
+      "art-14",
+      "Artículo 14. Calificación de la prueba de acceso para m"
+    ],
+    [
+      "BOE-A-2014-6008",
+      "title4",
+      "art-19",
+      "Artículo 19. Calificación de la prueba de acceso para m"
+    ],
+    [
+      "BOE-A-2013-13617",
+      "title2",
+      "art-7",
+      "Artículo 7. Modificación del texto refundido de la Ley "
     ]
   ],
   "demostrable": [
@@ -263159,6 +263831,48 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title2",
       "art-10",
       "Artículo 10. Registro contable especial."
+    ],
+    [
+      "BOE-A-2014-6434",
+      "title1",
+      "art-5",
+      "Artículo 5. Documentación exigida."
+    ],
+    [
+      "BOE-A-2014-5738",
+      "title2",
+      "art-5",
+      "Artículo 5. Composición del Pleno."
+    ],
+    [
+      "BOE-A-2014-3376",
+      "title3",
+      "art-9",
+      "Artículo 9. Determinación del coste de producción de la"
+    ],
+    [
+      "BOE-A-2014-747",
+      "title1",
+      "articulo-tercero-modificacion-de-la-ley-21-2003-de-7-de-juli",
+      "Artículo tercero. Modificación de la Ley 21/2003, de 7 "
+    ],
+    [
+      "BOE-A-2013-13767",
+      "title3",
+      "art-10",
+      "Artículo 10. Retribución anual de la actividad de distr"
+    ],
+    [
+      "BOE-A-2013-13767",
+      "title7",
+      "art-25",
+      "Artículo 25. Criterios para la determinación de los pag"
+    ],
+    [
+      "BOE-A-2013-13647",
+      "title5",
+      "art-38",
+      "Artículo 38. Posiciones de las partes."
     ]
   ],
   "descrito": [
@@ -264957,6 +265671,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "art-9",
       "Artículo 9. Funciones del Organismo de coordinación de "
+    ],
+    [
+      "BOE-A-2014-2489",
+      "title1",
+      "art-9",
+      "Artículo 9. Objeto y funciones de la «Empresa Nacional "
     ]
   ],
   "depositarias": [
@@ -265669,6 +266389,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title6",
       "art-78",
       "Artículo 78. Tipos impositivos."
+    ],
+    [
+      "BOE-A-2014-747",
+      "title1",
+      "articulo-noveno-modificacion-de-la-ley-37-1992-de-28-de-dici",
+      "Artículo noveno. Modificación de la Ley 37/1992, de 28 "
     ]
   ],
   "definan": [
@@ -266295,6 +267021,18 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title3",
       "art-71",
       "Artículo 71. Cumplimiento de las obligaciones y Certifi"
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title2",
+      "art-19",
+      "Artículo 19. Principios generales."
+    ],
+    [
+      "BOE-A-2014-3376",
+      "title7",
+      "art-27",
+      "Artículo 27. Obligaciones de información de las COR."
     ]
   ],
   "designarse": [
@@ -266633,6 +267371,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title3",
       "art-52",
       "Artículo 52. Decisión sobre el traslado temporal o toma"
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title3",
+      "art-26",
+      "Artículo 26. Designación de los operadores encargados d"
     ]
   ],
   "determinandose": [
@@ -268581,6 +269325,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "art-6",
       "Artículo 6. Tipos de financiación en función de la titu"
+    ],
+    [
+      "BOE-A-2013-13767",
+      "title3",
+      "art-12",
+      "Artículo 12. Cálculo del término de retribución por inv"
     ]
   ],
   "depositarios": [
@@ -270563,6 +271313,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title4",
       "art-69",
       "Artículo 69. Documentación de la resolución por la que "
+    ],
+    [
+      "BOE-A-2014-6084",
+      "title2",
+      "art-13",
+      "Artículo 13. Interrupción y alteración del servicio."
     ]
   ],
   "deducidas": [
@@ -271713,6 +272469,24 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title2",
       "art-22",
       "Artículo 22. Pagos a los propietarios de los terrenos s"
+    ],
+    [
+      "BOE-A-2014-6084",
+      "title2",
+      "art-16",
+      "Artículo 16. Documentación y puesta en servicio de las "
+    ],
+    [
+      "BOE-A-2014-834",
+      "title8",
+      "art-20",
+      "Artículo 20. Medio propio instrumental y servicio técni"
+    ],
+    [
+      "BOE-A-2013-13767",
+      "title6",
+      "art-21",
+      "Artículo 21. Extensión de las redes de distribución."
     ]
   ],
   "denegara": [
@@ -272775,6 +273549,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title4",
       "art-15",
       "Artículo 15. Liquidación y facturación en la modalidad "
+    ],
+    [
+      "BOE-A-2014-3329",
+      "title1",
+      "articulo-unico-modificacion-del-texto-refundido-de-la-ley-ge",
+      "Artículo único. Modificación del texto refundido de la "
     ]
   ],
   "dejen": [
@@ -274753,6 +275533,24 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title2",
       "art-31",
       "Artículo 31. Supervisión y seguimiento del Documento de"
+    ],
+    [
+      "BOE-A-2014-3372",
+      "title3",
+      "art-20",
+      "Artículo 20. Informe sobre la aplicación de los mecanis"
+    ],
+    [
+      "BOE-A-2013-13809",
+      "title3",
+      "art-11",
+      "Artículo 11. Desviaciones de seguridad operacional y me"
+    ],
+    [
+      "BOE-A-2013-13809",
+      "title3",
+      "art-16",
+      "Artículo 16. Medidas en caso de incumplimiento."
     ]
   ],
   "deficitaria": [
@@ -275299,6 +276097,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title3",
       "art-69",
       "Artículo 69. Creación de un sistema nacional de obligac"
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title3",
+      "art-27",
+      "Artículo 27. Coste y financiación del servicio universa"
     ]
   ],
   "devengada": [
@@ -275643,6 +276447,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title6",
       "art-66",
       "Artículo 66. Tasa por reserva del dominio público radio"
+    ],
+    [
+      "BOE-A-2013-13767",
+      "title3",
+      "art-15",
+      "Artículo 15. Extensión de la vida útil de las instalaci"
     ]
   ],
   "destinaran": [
@@ -277053,6 +277863,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "art-9",
       "Artículo 9. Créditos vinculantes."
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title3",
+      "art-54",
+      "Artículo 54. Transparencia y publicación de información"
     ]
   ],
   "detallado": [
@@ -278317,6 +279133,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title5",
       "art-248",
       "Artículo 248. Menciones obligatorias del conocimiento d"
+    ],
+    [
+      "BOE-A-2014-3329",
+      "title1",
+      "articulo-unico-modificacion-del-texto-refundido-de-la-ley-ge",
+      "Artículo único. Modificación del texto refundido de la "
     ]
   ],
   "desglosados": [
@@ -278571,6 +279393,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title4",
       "art-29",
       "Artículo 29. Objetivos de recogida separada de RAEE."
+    ],
+    [
+      "BOE-A-2013-13767",
+      "title3",
+      "art-10",
+      "Artículo 10. Retribución anual de la actividad de distr"
     ]
   ],
   "destinatario": [
@@ -280207,6 +281035,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "articulo-unico-modificacion-del-reglamento-general-de-la-ley",
       "Artículo único. Modificación del Reglamento general de "
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title3",
+      "art-41",
+      "Artículo 41. Protección de los datos de carácter person"
     ]
   ],
   "descripciones": [
@@ -282491,6 +283325,24 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "art-2",
       "Artículo 2. Títulos de Técnico Básico que se establecen"
+    ],
+    [
+      "BOE-A-2014-7065",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2014-5591",
+      "title1",
+      "art-2",
+      "Artículo 2. Títulos de Técnico Básico que se establecen"
+    ],
+    [
+      "BOE-A-2014-1218",
+      "title1",
+      "art-2",
+      "Artículo 2. Certificados de profesionalidad que se esta"
     ]
   ],
   "demoras": [
@@ -282739,6 +283591,18 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title9",
       "art-432",
       "Artículo 432. Daños y perjuicios excluidos."
+    ],
+    [
+      "BOE-A-2014-3329",
+      "title1",
+      "articulo-unico-modificacion-del-texto-refundido-de-la-ley-ge",
+      "Artículo único. Modificación del texto refundido de la "
+    ],
+    [
+      "BOE-A-2014-1054",
+      "title1",
+      "art-9-bis",
+      "Artículo 9 bis. Registro de permanencia de los animales"
     ]
   ],
   "desgloses": [
@@ -283865,6 +284729,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title7",
       "art-102",
       "Artículo 102. Fondos de Compensación Interterritorial."
+    ],
+    [
+      "BOE-A-2013-13767",
+      "title3",
+      "art-11",
+      "Artículo 11. Cálculo de la retribución base."
     ]
   ],
   "desplegadas": [
@@ -284335,6 +285205,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title11",
       "art-192",
       "Artículo 192. Comunicación con la autoridad de ejecució"
+    ],
+    [
+      "BOE-A-2014-3329",
+      "title1",
+      "articulo-unico-modificacion-del-texto-refundido-de-la-ley-ge",
+      "Artículo único. Modificación del texto refundido de la "
     ]
   ],
   "dejando": [
@@ -285269,6 +286145,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-3-2013-de-20-",
       "Artículo único. Modificación de la Ley Orgánica 3/2013,"
+    ],
+    [
+      "BOE-A-2014-1687",
+      "title7",
+      "art-29",
+      "Artículo 29. Inspección de buques pesqueros con pabelló"
     ]
   ],
   "desindexacion": [
@@ -285755,6 +286637,18 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title2",
       "art-5",
       "Artículo 5. Ventanilla única."
+    ],
+    [
+      "BOE-A-2014-3372",
+      "title3",
+      "art-10",
+      "Artículo 10. Contenido de los informes."
+    ],
+    [
+      "BOE-A-2014-3372",
+      "title3",
+      "art-11",
+      "Artículo 11. Remisión de la propuesta de informe."
     ]
   ],
   "determinarlo": [
@@ -286677,6 +287571,18 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title5",
       "art-297",
       "Artículo 297. Extinción del contrato."
+    ],
+    [
+      "BOE-A-2014-3673",
+      "title2",
+      "art-7",
+      "Artículo 7. Estudio de iniciativas."
+    ],
+    [
+      "BOE-A-2013-13647",
+      "title3",
+      "art-22",
+      "Artículo 22. Alta y baja en el Registro de Mediadores e"
     ]
   ],
   "deducirse": [
@@ -287309,6 +288215,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title4",
       "art-187",
       "Artículo 187. Protesta de mar."
+    ],
+    [
+      "BOE-A-2013-13723",
+      "title2",
+      "art-22",
+      "Artículo 22. Dedicación exclusiva."
     ]
   ],
   "desestimado": [
@@ -290139,6 +291051,24 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title4",
       "art-108",
       "Artículo 108. Modificación de la Ley 11/2013, de 26 de "
+    ],
+    [
+      "BOE-A-2014-6277",
+      "title2",
+      "art-5",
+      "Artículo 5. Solicitudes de autorización de uso."
+    ],
+    [
+      "BOE-A-2013-13767",
+      "title7",
+      "art-24",
+      "Artículo 24. Retribución por acometidas."
+    ],
+    [
+      "BOE-A-2013-13767",
+      "title7",
+      "art-25",
+      "Artículo 25. Criterios para la determinación de los pag"
     ]
   ],
   "detallara": [
@@ -290711,6 +291641,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title2",
       "art-29",
       "Artículo 29. Contenido del Documento de Regulación Aero"
+    ],
+    [
+      "BOE-A-2013-13767",
+      "title7",
+      "art-24",
+      "Artículo 24. Retribución por acometidas."
     ]
   ],
   "desglosada": [
@@ -291121,6 +292057,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title6",
       "art-24",
       "Artículo 24. Comunicaciones de las comunidades autónoma"
+    ],
+    [
+      "BOE-A-2013-13767",
+      "title8",
+      "art-31",
+      "Artículo 31. Obligaciones de información."
     ]
   ],
   "desglosara": [
@@ -292097,6 +293039,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title3",
       "art-6",
       "Artículo 6. Gestión del depósito legal de las publicaci"
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title3",
+      "art-27",
+      "Artículo 27. Coste y financiación del servicio universa"
     ]
   ],
   "devuelta": [
@@ -292695,6 +293643,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title2",
       "art-11",
       "Artículo 11. Designación y renovación de los cargos que"
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title3",
+      "art-27",
+      "Artículo 27. Coste y financiación del servicio universa"
     ]
   ],
   "decretarse": [
@@ -293475,6 +294429,18 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title3",
       "art-21",
       "Artículo 21. Oferta de Empleo Público u otro instrument"
+    ],
+    [
+      "BOE-A-2014-3329",
+      "title1",
+      "articulo-unico-modificacion-del-texto-refundido-de-la-ley-ge",
+      "Artículo único. Modificación del texto refundido de la "
+    ],
+    [
+      "BOE-A-2013-13723",
+      "title2",
+      "art-20",
+      "Artículo 20. Funciones del consejo de administración."
     ]
   ],
   "descriptivo": [
@@ -293657,6 +294623,18 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title2",
       "art-3",
       "Artículo 3. Solicitud de reconocimiento como EAP."
+    ],
+    [
+      "BOE-A-2014-6084",
+      "title2",
+      "art-9",
+      "Artículo 9. Accidentes."
+    ],
+    [
+      "BOE-A-2013-13808",
+      "title1",
+      "art-8",
+      "Artículo 8. Contenido de las solicitudes."
     ]
   ],
   "defectuoso": [
@@ -293911,6 +294889,18 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title2",
       "art-53",
       "Artículo 53. Modificación de la Ley 21/2003, de 7 de ju"
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title8",
+      "art-77",
+      "Artículo 77. Infracciones graves."
+    ],
+    [
+      "BOE-A-2014-508",
+      "title4",
+      "art-15",
+      "Artículo 15. Nombramiento y cese del Director de Coordi"
     ]
   ],
   "definidores": [
@@ -297533,6 +298523,42 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title2",
       "art-3",
       "Artículo 3. Asignación de la administración de las inst"
+    ],
+    [
+      "BOE-A-2014-2489",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2014-2489",
+      "title1",
+      "art-4",
+      "Artículo 4. Responsabilidad sobre el combustible nuclea"
+    ],
+    [
+      "BOE-A-2014-2489",
+      "title1",
+      "art-5",
+      "Artículo 5. Plan General de Residuos Radiactivos."
+    ],
+    [
+      "BOE-A-2014-2489",
+      "title1",
+      "art-6",
+      "Artículo 6. Contenido del Plan General de Residuos Radi"
+    ],
+    [
+      "BOE-A-2014-2489",
+      "title1",
+      "art-9",
+      "Artículo 9. Objeto y funciones de la «Empresa Nacional "
+    ],
+    [
+      "BOE-A-2014-2489",
+      "title1",
+      "art-11",
+      "Artículo 11. Especificaciones técnico-administrativas d"
     ]
   ],
   "desglosen": [
@@ -299247,6 +300273,24 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title2",
       "art-3",
       "Artículo 3. Asignación de la administración de las inst"
+    ],
+    [
+      "BOE-A-2013-13767",
+      "title2",
+      "art-9",
+      "Artículo 9. Herramientas regulatorias para el cálculo d"
+    ],
+    [
+      "BOE-A-2013-13767",
+      "title6",
+      "art-21",
+      "Artículo 21. Extensión de las redes de distribución."
+    ],
+    [
+      "BOE-A-2013-13767",
+      "title8",
+      "art-31",
+      "Artículo 31. Obligaciones de información."
     ]
   ],
   "demande": [
@@ -299611,6 +300655,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title4",
       "articulo-sexto-modificacion-de-la-ley-45-1999-de-29-de-novie",
       "Artículo sexto. Modificación de la Ley 45/1999, de 29 d"
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title3",
+      "art-34",
+      "Artículo 34. Colaboración entre administraciones públic"
     ]
   ],
   "debatirse": [
@@ -301095,6 +302145,18 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title6",
       "art-54",
       "Artículo 54. Proceso."
+    ],
+    [
+      "BOE-A-2014-3376",
+      "title3",
+      "art-8",
+      "Artículo 8. Determinación de los componentes de la fact"
+    ],
+    [
+      "BOE-A-2014-3376",
+      "title3",
+      "art-9",
+      "Artículo 9. Determinación del coste de producción de la"
     ]
   ],
   "desperdicio": [
@@ -302661,6 +303723,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title2",
       "art-8",
       "Artículo 8. Mínimo exento de cotización a la Seguridad "
+    ],
+    [
+      "BOE-A-2014-2220",
+      "title1",
+      "articulo-unico-reduccion-de-las-cotizaciones-empresariales-p",
+      "Artículo único. Reducción de las cotizaciones empresari"
     ]
   ],
   "desahucio": [
@@ -304551,6 +305619,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "art-8",
       "Artículo 8. Procedimientos de tramitación de quejas y m"
+    ],
+    [
+      "BOE-A-2014-5438",
+      "title1",
+      "art-3",
+      "Artículo 3. Condiciones generales para la autorización "
     ]
   ],
   "destinandose": [
@@ -305083,6 +306157,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title3",
       "art-64",
       "Artículo 64. Determinación de la retribución de las act"
+    ],
+    [
+      "BOE-A-2013-13767",
+      "title9",
+      "art-33",
+      "Artículo 33. Incentivo a la reducción de pérdidas en la"
     ]
   ],
   "desistir": [
@@ -305631,6 +306711,18 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title2",
       "art-10",
       "Artículo 10. Emisión de certificados veterinarios de ex"
+    ],
+    [
+      "BOE-A-2014-3372",
+      "title3",
+      "art-23",
+      "Artículo 23. Elaboración de estudios por la Autoridad I"
+    ],
+    [
+      "BOE-A-2014-3329",
+      "title1",
+      "articulo-unico-modificacion-del-texto-refundido-de-la-ley-ge",
+      "Artículo único. Modificación del texto refundido de la "
     ]
   ],
   "desistiera": [
@@ -306213,6 +307305,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title7",
       "art-211",
       "Artículo 211. Tramitación del procedimiento sancionador"
+    ],
+    [
+      "BOE-A-2014-508",
+      "title3",
+      "art-5",
+      "Artículo 5. Designación del Coordinador y revocación."
     ]
   ],
   "denegarse": [
@@ -307827,6 +308925,18 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title8",
       "art-220",
       "Artículo 220. Competencias de la Administración General"
+    ],
+    [
+      "BOE-A-2013-13727",
+      "title4",
+      "art-16",
+      "Artículo 16. Competencias del Consejo de Administración"
+    ],
+    [
+      "BOE-A-2013-13727",
+      "title6",
+      "art-31",
+      "Artículo 31. Desafectación."
     ]
   ],
   "dejandolos": [
@@ -308169,6 +309279,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "art-7",
       "Artículo 7. Expedición de duplicados."
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title5",
+      "art-65",
+      "Artículo 65. Protección activa del dominio público radi"
     ]
   ],
   "decidiese": [
@@ -308225,6 +309341,24 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title2",
       "art-32",
       "Artículo 32. Régimen de las tarifas aeroportuarias."
+    ],
+    [
+      "BOE-A-2014-508",
+      "title3",
+      "art-6",
+      "Artículo 6. Cese de actividad del Coordinador."
+    ],
+    [
+      "BOE-A-2013-13767",
+      "title7",
+      "art-24",
+      "Artículo 24. Retribución por acometidas."
+    ],
+    [
+      "BOE-A-2013-13767",
+      "title7",
+      "art-29",
+      "Artículo 29. Pagos por derechos de enganche, verificaci"
     ]
   ],
   "desviare": [
@@ -309019,6 +310153,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title2",
       "art-7",
       "Artículo 7. Emisión de bonos de internacionalización."
+    ],
+    [
+      "BOE-A-2013-13727",
+      "title3",
+      "art-3",
+      "Artículo 3. Competencias y funciones de ADIF-Alta Veloc"
     ]
   ],
   "detalla": [
@@ -309657,6 +310797,30 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title2",
       "art-7",
       "Artículo 7. Emisión de bonos de internacionalización."
+    ],
+    [
+      "BOE-A-2014-7065",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2014-6084",
+      "title2",
+      "art-17",
+      "Artículo 17. Mantenimiento, verificaciones periódicas e"
+    ],
+    [
+      "BOE-A-2014-6084",
+      "title2",
+      "art-21",
+      "Artículo 21. Inspecciones periódicas de las instalacion"
+    ],
+    [
+      "BOE-A-2014-5399",
+      "title1",
+      "art-4",
+      "Artículo 4. Responsabilidades de los agentes económicos"
     ]
   ],
   "devengar": [
@@ -309797,6 +310961,18 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title2",
       "art-11",
       "Artículo 11. Extinción y prescripción."
+    ],
+    [
+      "BOE-A-2013-13767",
+      "title2",
+      "art-7",
+      "Artículo 7. Devengo y cobro de la retribución."
+    ],
+    [
+      "BOE-A-2013-13767",
+      "title3",
+      "art-12",
+      "Artículo 12. Cálculo del término de retribución por inv"
     ]
   ],
   "descontados": [
@@ -310151,6 +311327,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title3",
       "art-132",
       "Artículo 132. Contenido del documento de constitución."
+    ],
+    [
+      "BOE-A-2013-13727",
+      "title7",
+      "art-34",
+      "Artículo 34. Afectación del importe de las tasas y los "
     ]
   ],
   "destinarlos": [
@@ -310735,6 +311917,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title4",
       "art-18",
       "Artículo 18. Del destino de los bienes y productos rete"
+    ],
+    [
+      "BOE-A-2014-3329",
+      "title1",
+      "articulo-unico-modificacion-del-texto-refundido-de-la-ley-ge",
+      "Artículo único. Modificación del texto refundido de la "
     ]
   ],
   "despegue": [
@@ -314089,6 +315277,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title3",
+      "art-39",
+      "Artículo 39. Secreto de las comunicaciones."
     ]
   ],
   "decoracion": [
@@ -317251,6 +318445,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-13-1989-de-26-de-may",
       "Artículo primero. Modificación de la Ley 13/1989, de 26"
+    ],
+    [
+      "BOE-A-2014-747",
+      "title1",
+      "articulo-decimo-modificacion-del-texto-refundido-de-la-ley-d",
+      "Artículo décimo. Modificación del texto refundido de la"
     ]
   ],
   "debieran": [
@@ -321997,6 +323197,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title2",
       "art-32",
       "Artículo 32. Reconocimiento de las instalaciones radioe"
+    ],
+    [
+      "BOE-A-2013-13767",
+      "title7",
+      "art-27",
+      "Artículo 27. Suministros eventuales y de temporada."
     ]
   ],
   "descuente": [
@@ -323763,6 +324969,18 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "art-4",
       "Artículo 4. Diseño de pruebas de certificación."
+    ],
+    [
+      "BOE-A-2014-2489",
+      "title1",
+      "art-9",
+      "Artículo 9. Objeto y funciones de la «Empresa Nacional "
+    ],
+    [
+      "BOE-A-2014-2360",
+      "title4",
+      "art-14",
+      "Artículo 14. Tutoría."
     ]
   ],
   "decir": [
@@ -325447,6 +326665,24 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "art-6",
       "Artículo 6. Obligaciones de las entidades participantes"
+    ],
+    [
+      "BOE-A-2014-6008",
+      "title5",
+      "art-27",
+      "Artículo 27. Plazas reservadas a deportistas de alto ni"
+    ],
+    [
+      "BOE-A-2014-1050",
+      "title1",
+      "art-1",
+      "Artículo 1. Naturaleza y funciones."
+    ],
+    [
+      "BOE-A-2014-1050",
+      "title1",
+      "art-8",
+      "Artículo 8. Procedimiento."
     ]
   ],
   "decimoctava": [
@@ -325779,6 +327015,18 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "art-4",
       "Artículo 4. Beneficiarios y requisitos."
+    ],
+    [
+      "BOE-A-2014-747",
+      "title1",
+      "articulo-tercero-modificacion-de-la-ley-21-2003-de-7-de-juli",
+      "Artículo tercero. Modificación de la Ley 21/2003, de 7 "
+    ],
+    [
+      "BOE-A-2013-13723",
+      "title2",
+      "art-26",
+      "Artículo 26. Funciones de la comisión de control."
     ]
   ],
   "desempenaba": [
@@ -326545,6 +327793,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "art-6",
       "Artículo 6. Mesa de coordinación de la producción ecoló"
+    ],
+    [
+      "BOE-A-2014-1687",
+      "title2",
+      "art-10",
+      "Artículo 10. Mecánico mayor naval."
     ]
   ],
   "depender": [
@@ -327795,6 +329049,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "art-7",
       "Artículo 7. Organización de la actividad preventiva."
+    ],
+    [
+      "BOE-A-2014-834",
+      "title3",
+      "art-10",
+      "Artículo 10. El Director General."
     ]
   ],
   "declarasen": [
@@ -328419,6 +329679,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title2",
       "art-7",
       "Artículo 7. Solicitud de emisión del certificado veteri"
+    ],
+    [
+      "BOE-A-2014-6275",
+      "title2",
+      "art-6",
+      "Artículo 6. Cuantías adicionales."
     ]
   ],
   "desplegarse": [
@@ -330153,6 +331419,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title5",
       "art-75",
       "Artículo 75. Denegación de las solicitudes de utilizaci"
+    ],
+    [
+      "BOE-A-2014-6275",
+      "title4",
+      "art-11",
+      "Artículo 11. Umbrales indicativos de patrimonio familia"
     ]
   ],
   "devuelto": [
@@ -332867,6 +334139,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title5",
       "art-15",
       "Artículo 15. Respuesta ante emergencias."
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title3",
+      "art-41",
+      "Artículo 41. Protección de los datos de carácter person"
     ]
   ],
   "denunciarse": [
@@ -334711,6 +335989,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title3",
       "articulo-tercero-modificacion-de-la-ley-14-2013-de-27-de-sep",
       "Artículo tercero. Modificación de la Ley 14/2013, de 27"
+    ],
+    [
+      "BOE-A-2014-747",
+      "title1",
+      "articulo-tercero-modificacion-de-la-ley-21-2003-de-7-de-juli",
+      "Artículo tercero. Modificación de la Ley 21/2003, de 7 "
     ]
   ],
   "desplazado": [
@@ -336111,6 +337395,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title2",
       "art-49",
       "Artículo 49. Conducción a puerto nacional."
+    ],
+    [
+      "BOE-A-2014-1687",
+      "title7",
+      "art-29",
+      "Artículo 29. Inspección de buques pesqueros con pabelló"
     ]
   ],
   "determinaron": [
@@ -336503,6 +337793,18 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-43-2003-de-21-de-novie",
       "Artículo único. Modificación de la Ley 43/2003, de 21 d"
+    ],
+    [
+      "BOE-A-2014-458",
+      "title1",
+      "art-3",
+      "Artículo 3. Composición."
+    ],
+    [
+      "BOE-A-2014-458",
+      "title2",
+      "art-14",
+      "Artículo 14. Composición y organización."
     ]
   ],
   "desempenaran": [
@@ -342649,6 +343951,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title4",
       "art-41",
       "Artículo 41. Junta General de Representantes."
+    ],
+    [
+      "BOE-A-2014-747",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-39-2003-de-17-de-nov",
+      "Artículo primero. Modificación de la Ley 39/2003, de 17"
     ]
   ],
   "deliberaran": [
@@ -342725,6 +344033,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "art-9",
       "Artículo 9. Convocatorias y sesiones."
+    ],
+    [
+      "BOE-A-2014-2599",
+      "title4",
+      "art-15",
+      "Artículo 15. Junta Plenaria."
     ]
   ],
   "debiere": [
@@ -344651,6 +345965,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "art-3",
       "Artículo 3. Sistema unificado de información del sector"
+    ],
+    [
+      "BOE-A-2014-1687",
+      "title5",
+      "art-22",
+      "Artículo 22. Registro de profesionales del sector pesqu"
     ]
   ],
   "deberian": [
@@ -347327,6 +348647,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title4",
       "art-40",
       "Artículo 40. Convocatoria electoral y proceso de elecci"
+    ],
+    [
+      "BOE-A-2014-3376",
+      "title7",
+      "art-24",
+      "Artículo 24. Metodología para la fijación de la retribu"
     ]
   ],
   "demostrativo": [
@@ -347899,6 +349225,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title2",
       "art-6",
       "Art. 6."
+    ],
+    [
+      "BOE-A-2013-13726",
+      "title1",
+      "art-3",
+      "Artículo 3. Reserva de Competencias."
     ]
   ],
   "detecte": [
@@ -348567,6 +349899,24 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title3",
       "art-8",
       "Artículo 8. Inicio del procedimiento."
+    ],
+    [
+      "BOE-A-2014-7065",
+      "title5",
+      "art-34-bis",
+      "Artículo 34 bis. Obligaciones de los establecimientos d"
+    ],
+    [
+      "BOE-A-2014-3372",
+      "title3",
+      "art-20",
+      "Artículo 20. Informe sobre la aplicación de los mecanis"
+    ],
+    [
+      "BOE-A-2013-13809",
+      "title3",
+      "art-11",
+      "Artículo 11. Desviaciones de seguridad operacional y me"
     ]
   ],
   "decimocuarta": [
@@ -348971,6 +350321,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title2",
       "art-53",
       "Artículo 53. Modificación de la Ley 21/2003, de 7 de ju"
+    ],
+    [
+      "BOE-A-2014-747",
+      "title1",
+      "articulo-decimo-modificacion-del-texto-refundido-de-la-ley-d",
+      "Artículo décimo. Modificación del texto refundido de la"
     ]
   ],
   "demorarse": [
@@ -349539,6 +350895,24 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title6",
       "art-184",
       "Artículo 184. Criterios para la fijación del canon."
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title5",
+      "art-63",
+      "Artículo 63. Títulos habilitantes otorgados mediante un"
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title8",
+      "art-78",
+      "Artículo 78. Infracciones leves."
+    ],
+    [
+      "BOE-A-2013-13727",
+      "title6",
+      "art-30",
+      "Artículo 30. Patrimonio de la entidad."
     ]
   ],
   "demandar": [
@@ -349781,6 +351155,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title2",
       "art-9",
       "Artículo 9. Procesos relativos a transacciones mercanti"
+    ],
+    [
+      "BOE-A-2014-6434",
+      "title1",
+      "art-8",
+      "Artículo 8. Desestimación."
     ]
   ],
   "deliberantes": [
@@ -351783,6 +353163,18 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-19-1994-de-6-de-julio-",
       "Artículo único. Modificación de la Ley 19/1994, de 6 de"
+    ],
+    [
+      "BOE-A-2014-834",
+      "title2",
+      "art-2",
+      "Artículo 2. Régimen jurídico."
+    ],
+    [
+      "BOE-A-2014-747",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-39-2003-de-17-de-nov",
+      "Artículo primero. Modificación de la Ley 39/2003, de 17"
     ]
   ],
   "deseado": [
@@ -351881,6 +353273,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "art-2",
       "Artículo 2. Predicción de aportaciones mensuales."
+    ],
+    [
+      "BOE-A-2014-3251",
+      "title1",
+      "art-3",
+      "Artículo 3. Normas complementarias para la producción, "
     ]
   ],
   "depositada": [
@@ -353265,6 +354663,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "articulo-segundo-modificacion-de-la-ley-20-2011-de-21-de-jul",
       "Artículo segundo. Modificación de la Ley 20/2011, de 21"
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title3",
+      "art-34",
+      "Artículo 34. Colaboración entre administraciones públic"
     ]
   ],
   "deudores": [
@@ -355437,6 +356841,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "art-5",
       "Artículo 5. Informes de seguimiento."
+    ],
+    [
+      "BOE-A-2013-13647",
+      "title5",
+      "art-34",
+      "Artículo 34. Documentación y expediente."
     ]
   ],
   "descendente": [
@@ -355661,6 +357071,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title6",
       "art-66",
       "Artículo 66. Tasa por reserva del dominio público radio"
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title3",
+      "art-25",
+      "Artículo 25. Concepto y ámbito de aplicación."
     ]
   ],
   "desafios": [
@@ -356491,6 +357907,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2014-834",
+      "title2",
+      "art-3",
+      "Artículo 3. Fines y funciones."
     ]
   ],
   "derogatoria": [
@@ -356773,6 +358195,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title5",
       "art-66",
       "Artículo 66. Eventos de interés general con repercusión"
+    ],
+    [
+      "BOE-A-2013-13809",
+      "title6",
+      "art-25",
+      "Artículo 25. Seguimiento del cumplimiento de la polític"
     ]
   ],
   "desigualdad": [
@@ -359425,6 +360853,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title4",
       "art-25",
       "Artículo 25. Obligaciones de registro documental."
+    ],
+    [
+      "BOE-A-2014-2489",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "describir": [
@@ -361065,6 +362499,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title7",
       "art-54",
       "Artículo 54. Comisión Rectora."
+    ],
+    [
+      "BOE-A-2013-13723",
+      "title3",
+      "art-44",
+      "Artículo 44. Plan financiero."
     ]
   ],
   "detecta": [
@@ -362265,6 +363705,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title4",
       "art-101",
       "Artículo 101. Modificación de los datos y baja en el si"
+    ],
+    [
+      "BOE-A-2013-13722",
+      "title3",
+      "art-6",
+      "Artículo 6. Punto general de entrada de facturas electr"
     ]
   ],
   "desburocratizacion": [
@@ -363505,6 +364951,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title2",
       "art-15",
       "Artículo 15. Garantías en el ejercicio de las funciones"
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title3",
+      "art-37",
+      "Artículo 37. Acceso a las infraestructuras susceptibles"
     ]
   ],
   "decano": [
@@ -364663,6 +366115,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title6",
       "art-22",
       "Artículo 22. Sesiones públicas."
+    ],
+    [
+      "BOE-A-2014-2599",
+      "title6",
+      "art-34",
+      "Artículo 34. Clases de reuniones."
     ]
   ],
   "destacados": [
@@ -366445,6 +367903,18 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title5",
       "art-137",
       "Artículo 137. Tramitación de la solicitud de la concesi"
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title3",
+      "art-33",
+      "Artículo 33. Otras servidumbres y limitaciones a la pro"
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title3",
+      "art-50",
+      "Artículo 50. Calidad de servicio."
     ]
   ],
   "deterioren": [
@@ -368591,6 +370061,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title3",
       "art-24",
       "Artículo 24. Fondo de políticas de empleo."
+    ],
+    [
+      "BOE-A-2013-13723",
+      "title2",
+      "art-28",
+      "Artículo 28. Comisión de inversiones."
     ]
   ],
   "devengaron": [
@@ -369043,6 +370519,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title6",
       "art-38",
       "Artículo 38. Amortización y conversión de instrumentos "
+    ],
+    [
+      "BOE-A-2013-13808",
+      "title1",
+      "art-15",
+      "Artículo 15. Reglas sobre buques que practican diferent"
     ]
   ],
   "descartadas": [
@@ -369315,6 +370797,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "art-6",
       "Artículo 6. Procedimiento de gestión de las aportacione"
+    ],
+    [
+      "BOE-A-2013-13767",
+      "title7",
+      "art-27",
+      "Artículo 27. Suministros eventuales y de temporada."
     ]
   ],
   "decididas": [
@@ -369591,6 +371079,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title2",
       "art-9",
       "Artículo 9. Cuantificación de las ayudas."
+    ],
+    [
+      "BOE-A-2014-3376",
+      "title5",
+      "art-16",
+      "Artículo 16. Precio de la tarifa de último recurso para"
     ]
   ],
   "descontar": [
@@ -370081,6 +371575,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title2",
       "art-11",
       "Artículo 11. Polizones."
+    ],
+    [
+      "BOE-A-2014-1687",
+      "title4",
+      "art-16",
+      "Artículo 16. Acreditación de los períodos de embarco."
     ]
   ],
   "desinsectacion": [
@@ -371593,6 +373093,18 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title4",
       "art-51",
       "Artículo 51. Tesorería."
+    ],
+    [
+      "BOE-A-2014-2599",
+      "title4",
+      "art-16",
+      "Artículo 16. Junta de Gobierno: composición y cargos."
+    ],
+    [
+      "BOE-A-2013-13727",
+      "title4",
+      "art-17",
+      "Artículo 17. Delegación de competencias por el Consejo "
     ]
   ],
   "desnaturalizacion": [
@@ -372935,6 +374447,18 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "art-5",
       "Artículo 5. Modificación de la Ley 38/1992, de 28 de di"
+    ],
+    [
+      "BOE-A-2014-3251",
+      "title1",
+      "art-7",
+      "Artículo 7. Indicaciones facultativas para la categoría"
+    ],
+    [
+      "BOE-A-2014-3251",
+      "title1",
+      "art-8",
+      "Artículo 8. Indicaciones facultativas para las bebidas "
     ]
   ],
   "destilado": [
@@ -372991,6 +374515,18 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title2",
       "art-12",
       "Artículo 12. Pagos."
+    ],
+    [
+      "BOE-A-2014-3251",
+      "title1",
+      "art-6",
+      "Artículo 6. Indicaciones facultativas para las categorí"
+    ],
+    [
+      "BOE-A-2014-3251",
+      "title1",
+      "art-7",
+      "Artículo 7. Indicaciones facultativas para la categoría"
     ]
   ],
   "destilaciones": [
@@ -373933,6 +375469,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title6",
       "art-37",
       "Artículo 37. Régimen de recursos."
+    ],
+    [
+      "BOE-A-2014-7065",
+      "title4",
+      "art-26",
+      "Artículo 26. Autorización de la aplicación de células y"
     ]
   ],
   "desestimados": [
@@ -374001,6 +375543,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title2",
       "art-40",
       "Artículo 40. Plazo para resolver y decisión provisional"
+    ],
+    [
+      "BOE-A-2014-7065",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "designan": [
@@ -374225,6 +375773,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title4",
       "art-10",
       "Artículo 10. Funciones de la Presidencia."
+    ],
+    [
+      "BOE-A-2014-508",
+      "title2",
+      "art-4",
+      "Artículo 4. Designación de los aeropuertos coordinados "
     ]
   ],
   "deducibilidad": [
@@ -375519,6 +377073,18 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-58-2003-de-17-de-dicie",
       "Artículo único. Modificación de la Ley 58/2003, de 17 d"
+    ],
+    [
+      "BOE-A-2014-3376",
+      "title7",
+      "art-22",
+      "Artículo 22. Estructura de los costes de explotación a "
+    ],
+    [
+      "BOE-A-2014-3376",
+      "title7",
+      "art-24",
+      "Artículo 24. Metodología para la fijación de la retribu"
     ]
   ],
   "desatender": [
@@ -380367,6 +381933,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title4",
       "art-24",
       "Artículo 24. Casos especiales de legitimación."
+    ],
+    [
+      "BOE-A-2013-13767",
+      "title7",
+      "art-27",
+      "Artículo 27. Suministros eventuales y de temporada."
     ]
   ],
   "despachare": [
@@ -381741,6 +383313,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title2",
       "art-20",
       "Artículo 20. Diseño y ejecución de las Instalaciones fr"
+    ],
+    [
+      "BOE-A-2014-3329",
+      "title1",
+      "articulo-unico-modificacion-del-texto-refundido-de-la-ley-ge",
+      "Artículo único. Modificación del texto refundido de la "
     ]
   ],
   "demandare": [
@@ -382079,6 +383657,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title6",
       "art-72",
       "Artículo 72. Canon por utilización de las instalaciones"
+    ],
+    [
+      "BOE-A-2014-3376",
+      "title3",
+      "art-11",
+      "Artículo 11. Determinación del coste de los servicios d"
     ]
   ],
   "derivaciones": [
@@ -382371,6 +383955,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title3",
       "art-66",
       "Artículo 66. Costes del sistema gasista reconocidos par"
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title3",
+      "art-47",
+      "Artículo 47. Derechos específicos de los usuarios final"
     ]
   ],
   "desviar": [
@@ -382501,6 +384091,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title2",
       "art-32",
       "Artículo 32. Práctica en España de la prueba solicitada"
+    ],
+    [
+      "BOE-A-2014-3329",
+      "title1",
+      "articulo-unico-modificacion-del-texto-refundido-de-la-ley-ge",
+      "Artículo único. Modificación del texto refundido de la "
     ]
   ],
   "demuestran": [
@@ -383811,6 +385407,18 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title3",
       "art-11",
       "Artículo 11. Extensión de normas de las organizaciones "
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title3",
+      "art-48",
+      "Artículo 48. Derecho a la protección de datos personale"
+    ],
+    [
+      "BOE-A-2014-3329",
+      "title1",
+      "articulo-unico-modificacion-del-texto-refundido-de-la-ley-ge",
+      "Artículo único. Modificación del texto refundido de la "
     ]
   ],
   "desechado": [
@@ -387687,6 +389295,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title4",
       "art-29",
       "Artículo 29. Objetivos de recogida separada de RAEE."
+    ],
+    [
+      "BOE-A-2014-747",
+      "title1",
+      "articulo-cuarto-modificacion-de-la-ley-17-2012-de-27-de-dici",
+      "Artículo cuarto. Modificación de la Ley 17/2012, de 27 "
     ]
   ],
   "devueltas": [
@@ -388235,6 +389849,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title2",
       "art-6",
       "Artículo 6. Modificación de la Ley 7/1996, de 15 de ene"
+    ],
+    [
+      "BOE-A-2014-3329",
+      "title1",
+      "articulo-unico-modificacion-del-texto-refundido-de-la-ley-ge",
+      "Artículo único. Modificación del texto refundido de la "
     ]
   ],
   "desenvuelven": [
@@ -388421,6 +390041,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title4",
       "art-26",
       "Artículo 26. Gestión de casilleros domiciliarios por lo"
+    ],
+    [
+      "BOE-A-2014-3329",
+      "title1",
+      "articulo-unico-modificacion-del-texto-refundido-de-la-ley-ge",
+      "Artículo único. Modificación del texto refundido de la "
     ]
   ],
   "detectarse": [
@@ -389651,6 +391277,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title2",
       "art-66",
       "Artículo 66. Bases imponibles, tipos de gravamen y cuot"
+    ],
+    [
+      "BOE-A-2013-13767",
+      "title8",
+      "art-31",
+      "Artículo 31. Obligaciones de información."
     ]
   ],
   "designarlas": [
@@ -390815,6 +392447,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "art-6",
       "Artículo 6. Plazo de constitución del fondo de reserva."
+    ],
+    [
+      "BOE-A-2014-7065",
+      "title3",
+      "art-24",
+      "Artículo 24. Relaciones entre los establecimientos de t"
     ]
   ],
   "defenderse": [
@@ -391331,6 +392969,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title17",
       "art-7-4",
       "Artículo 7. Diseño, construcción y número de recipiente"
+    ],
+    [
+      "BOE-A-2014-3329",
+      "title1",
+      "articulo-unico-modificacion-del-texto-refundido-de-la-ley-ge",
+      "Artículo único. Modificación del texto refundido de la "
     ]
   ],
   "desease": [
@@ -393533,6 +395177,72 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title1",
+      "art-3",
+      "Artículo 3. Objetivos y principios de la Ley."
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title2",
+      "art-9",
+      "Artículo 9. Instalación y explotación de redes públicas"
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title2",
+      "art-10",
+      "Artículo 10. Obligaciones de suministro de información."
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title2",
+      "art-11",
+      "Artículo 11. Normas técnicas."
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title3",
+      "art-31",
+      "Artículo 31. Normativa aplicable a la ocupación del dom"
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title3",
+      "art-32",
+      "Artículo 32. Ubicación compartida y uso compartido de l"
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title3",
+      "art-34",
+      "Artículo 34. Colaboración entre administraciones públic"
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title3",
+      "art-35",
+      "Artículo 35. Mecanismos de colaboración entre el Minist"
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title3",
+      "art-36",
+      "Artículo 36. Previsión de infraestructuras de comunicac"
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title3",
+      "art-37",
+      "Artículo 37. Acceso a las infraestructuras susceptibles"
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title3",
+      "art-45",
+      "Artículo 45. Infraestructuras comunes y redes de comuni"
     ]
   ],
   "desarme": [
@@ -395649,6 +397359,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title13",
       "articulo-ciento-uno",
       "Artículo ciento uno."
+    ],
+    [
+      "BOE-A-2014-3329",
+      "title1",
+      "articulo-unico-modificacion-del-texto-refundido-de-la-ley-ge",
+      "Artículo único. Modificación del texto refundido de la "
     ]
   ],
   "desproporcionadamente": [
@@ -395683,6 +397399,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title9",
       "art-103",
       "Artículo 103. Excepciones al derecho de desistimiento."
+    ],
+    [
+      "BOE-A-2014-3329",
+      "title1",
+      "articulo-unico-modificacion-del-texto-refundido-de-la-ley-ge",
+      "Artículo único. Modificación del texto refundido de la "
     ]
   ],
   "destreza": [
@@ -397095,6 +398817,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title5",
       "art-35",
       "Artículo 35. Adquisición de la condición de colegiado."
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title4",
+      "art-59",
+      "Artículo 59. Condiciones que deben cumplir las instalac"
     ]
   ],
   "desinviertan": [
@@ -397383,6 +399111,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title3",
       "art-15",
       "Artículo 15. Procedimiento de autorización."
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title3",
+      "art-47",
+      "Artículo 47. Derechos específicos de los usuarios final"
     ]
   ],
   "delegatarios": [
@@ -398243,6 +399977,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title8",
       "art-42",
       "Artículo 42. Régimen disciplinario."
+    ],
+    [
+      "BOE-A-2014-2599",
+      "title4",
+      "art-26",
+      "Artículo 26. Secciones: número y contenido."
     ]
   ],
   "debatira": [
@@ -398631,6 +400371,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title2",
       "art-56",
       "Artículo 56. Modificación del Texto Refundido de la Ley"
+    ],
+    [
+      "BOE-A-2014-2489",
+      "title1",
+      "art-13",
+      "Artículo 13. Almacenamiento definitivo de residuos radi"
     ]
   ],
   "demorada": [
@@ -398919,6 +400665,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title2",
       "art-83",
       "Artículo 83."
+    ],
+    [
+      "BOE-A-2014-3656",
+      "title1",
+      "articulo-unico-modificacion-de-la-cuantia-de-la-tasa-por-ins",
+      "Artículo único. Modificación de la cuantía de la tasa p"
     ]
   ],
   "desembarquen": [
@@ -399595,6 +401347,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title3",
       "art-7",
       "Artículo 7. Cálculo de la cuantía de la minoración."
+    ],
+    [
+      "BOE-A-2013-13727",
+      "title7",
+      "art-42",
+      "Artículo 42. Aplicación de resultados."
     ]
   ],
   "deliberado": [
@@ -399669,6 +401427,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title5",
       "art-39",
       "Artículo 39. Infracciones."
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title8",
+      "art-77",
+      "Artículo 77. Infracciones graves."
     ]
   ],
   "desigual": [
@@ -400121,6 +401885,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title33",
       "art-20-6",
       "Artículo 20. Cargaderos."
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title3",
+      "art-47",
+      "Artículo 47. Derechos específicos de los usuarios final"
     ]
   ],
   "desplazara": [
@@ -400883,6 +402653,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title4",
       "art-145",
       "Artículo 145. Concepto de armador y de naviero."
+    ],
+    [
+      "BOE-A-2013-13808",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "desalentar": [
@@ -402339,6 +404115,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title3",
       "art-42",
       "Artículo 42. Coste y financiación del servicio universa"
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title3",
+      "art-27",
+      "Artículo 27. Coste y financiación del servicio universa"
     ]
   ],
   "desactivar": [
@@ -405269,6 +407051,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "art-6",
       "Artículo 6. Comercialización de piensos medicamentosos "
+    ],
+    [
+      "BOE-A-2014-3251",
+      "title1",
+      "art-10",
+      "Artículo 10. Requisitos de comercialización."
     ]
   ],
   "deusto": [
@@ -405669,6 +407457,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title6",
       "art-66",
       "Artículo 66. Tasa por reserva del dominio público radio"
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title3",
+      "art-34",
+      "Artículo 34. Colaboración entre administraciones públic"
     ]
   ],
   "destruida": [
@@ -410087,6 +411881,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title4",
       "art-11",
       "Art. 11."
+    ],
+    [
+      "BOE-A-2014-6277",
+      "title3",
+      "art-11",
+      "Artículo 11. Trazabilidad."
     ]
   ],
   "desafectasen": [
@@ -410729,6 +412529,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title8",
       "art-98",
       "Artículo 98. Inmovilización."
+    ],
+    [
+      "BOE-A-2014-1687",
+      "title7",
+      "art-29",
+      "Artículo 29. Inspección de buques pesqueros con pabelló"
     ]
   ],
   "defensivas": [
@@ -412883,6 +414689,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title7",
       "art-74",
       "Artículo 74."
+    ],
+    [
+      "BOE-A-2014-834",
+      "title3",
+      "art-9",
+      "Artículo 9. Funcionamiento."
     ]
   ],
   "denegase": [
@@ -413841,6 +415653,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title5",
       "art-23",
       "Artículo 23. Descarga de aguas sucias."
+    ],
+    [
+      "BOE-A-2014-1054",
+      "title1",
+      "art-9-bis",
+      "Artículo 9 bis. Registro de permanencia de los animales"
     ]
   ],
   "deformar": [
@@ -415199,6 +417017,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title3",
       "art-8",
       "Artículo 8. Desconcentración de competencias."
+    ],
+    [
+      "BOE-A-2013-13726",
+      "title1",
+      "art-2",
+      "Artículo 2. Autoridades en las que se desconcentra."
     ]
   ],
   "desatenciones": [
@@ -415790,6 +417614,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
     ],
     [
       "BOE-A-2015-7455",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2014-6275",
       "title1",
       "art-1",
       "Artículo 1. Objeto."
@@ -420149,6 +421979,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title3",
       "art-78",
       "Artículo 78. Ámbito de aplicación y competencia."
+    ],
+    [
+      "BOE-A-2014-7065",
+      "title1",
+      "art-4",
+      "Artículo 4. Promoción y publicidad."
     ]
   ],
   "derogue": [
@@ -420611,6 +422447,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "art-4",
       "Artículo 4. Autoridad nacional competente."
+    ],
+    [
+      "BOE-A-2013-13726",
+      "title1",
+      "art-2",
+      "Artículo 2. Autoridades en las que se desconcentra."
     ]
   ],
   "decorado": [
@@ -421999,6 +423841,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title3",
       "art-11",
       "Artículo 11. Incapacidad para el ejercicio de la Abogac"
+    ],
+    [
+      "BOE-A-2013-13767",
+      "title7",
+      "art-26",
+      "Artículo 26. Reserva de uso de locales."
     ]
   ],
   "desarrollandolos": [
@@ -423153,6 +425001,130 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title3",
       "art-82",
       "Artículo 82. Sanciones por las infracciones tipificadas"
+    ]
+  ],
+  "desnatadas": [
+    [
+      "BOE-A-2014-4515",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2014-4515",
+      "title1",
+      "art-4",
+      "Artículo 4. Materias primas."
+    ]
+  ],
+  "delbrueckii": [
+    [
+      "BOE-A-2014-4515",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2014-4515",
+      "title1",
+      "art-5",
+      "Artículo 5. Adiciones esenciales y facultativas."
+    ]
+  ],
+  "desnatados": [
+    [
+      "BOE-A-2014-4515",
+      "title1",
+      "art-6",
+      "Artículo 6. Factores esenciales de composición y calida"
+    ]
+  ],
+  "desnatado": [
+    [
+      "BOE-A-2014-4515",
+      "title1",
+      "art-7",
+      "Artículo 7. Etiquetado."
+    ]
+  ],
+  "demandapvpch": [
+    [
+      "BOE-A-2014-3376",
+      "title3",
+      "art-9",
+      "Artículo 9. Determinación del coste de producción de la"
+    ]
+  ],
+  "de5": [
+    [
+      "BOE-A-2014-3376",
+      "title7",
+      "art-22",
+      "Artículo 22. Estructura de los costes de explotación a "
+    ]
+  ],
+  "devolveremos": [
+    [
+      "BOE-A-2014-3329",
+      "title1",
+      "articulo-unico-modificacion-del-texto-refundido-de-la-ley-ge",
+      "Artículo único. Modificación del texto refundido de la "
+    ]
+  ],
+  "devolvernos": [
+    [
+      "BOE-A-2014-3329",
+      "title1",
+      "articulo-unico-modificacion-del-texto-refundido-de-la-ley-ge",
+      "Artículo único. Modificación del texto refundido de la "
+    ]
+  ],
+  "desisto": [
+    [
+      "BOE-A-2014-3329",
+      "title1",
+      "articulo-unico-modificacion-del-texto-refundido-de-la-ley-ge",
+      "Artículo único. Modificación del texto refundido de la "
+    ]
+  ],
+  "desistimos": [
+    [
+      "BOE-A-2014-3329",
+      "title1",
+      "articulo-unico-modificacion-del-texto-refundido-de-la-ley-ge",
+      "Artículo único. Modificación del texto refundido de la "
+    ]
+  ],
+  "desidentificacion": [
+    [
+      "BOE-A-2013-13809",
+      "title3",
+      "art-15",
+      "Artículo 15. Protección de la información facilitada po"
+    ]
+  ],
+  "desidentificada": [
+    [
+      "BOE-A-2013-13809",
+      "title6",
+      "art-28",
+      "Artículo 28. Difusión externa de información."
+    ]
+  ],
+  "devanado": [
+    [
+      "BOE-A-2013-13767",
+      "title2",
+      "art-4",
+      "Artículo 4. Redes de distribución."
+    ]
+  ],
+  "defraudados": [
+    [
+      "BOE-A-2013-13767",
+      "title11",
+      "art-40",
+      "Artículo 40. Incentivo a la reducción del fraude."
     ]
   ]
 };

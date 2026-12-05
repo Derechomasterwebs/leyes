@@ -485,6 +485,12 @@ window.BOE_SEARCH_SHARDS["oe"] = {
       "title6",
       "art-59",
       "Artículo 59. Protección nacional temporal de las indica"
+    ],
+    [
+      "BOE-A-2014-458",
+      "title1",
+      "art-3",
+      "Artículo 3. Composición."
     ]
   ],
   "oece": [

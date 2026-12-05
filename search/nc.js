@@ -262,5 +262,13 @@ window.BOE_SEARCH_SHARDS["nc"] = {
       "art-8",
       "Artículo 8. Niveles de Capacitación (NC)."
     ]
+  ],
+  "ncf": [
+    [
+      "BOE-A-2014-6277",
+      "title2",
+      "art-8",
+      "Artículo 8. Cumplimiento de Normas de correcta fabricac"
+    ]
   ]
 };

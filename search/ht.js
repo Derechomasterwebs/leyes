@@ -795,6 +795,12 @@ window.BOE_SEARCH_SHARDS["ht"] = {
       "title1",
       "art-7",
       "Artículo 7. Iniciación del procedimiento."
+    ],
+    [
+      "BOE-A-2014-3656",
+      "title1",
+      "articulo-unico-modificacion-de-la-cuantia-de-la-tasa-por-ins",
+      "Artículo único. Modificación de la cuantía de la tasa p"
     ]
   ],
   "htm": [

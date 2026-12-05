@@ -8773,6 +8773,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title2",
       "art-19",
       "Artículo 19. Definiciones en el ámbito aeroportuario."
+    ],
+    [
+      "BOE-A-2014-508",
+      "title5",
+      "art-19",
+      "Artículo 19. Deberes de información del Coordinador."
     ]
   ],
   "hidraulicos": [
@@ -9389,6 +9395,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2014-3251",
+      "title1",
+      "art-8",
+      "Artículo 8. Indicaciones facultativas para las bebidas "
     ]
   ],
   "higiene": [
@@ -19089,6 +19101,18 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title5",
       "art-123",
       "Artículo 123. Modificación del texto refundido de la Le"
+    ],
+    [
+      "BOE-A-2014-2489",
+      "title1",
+      "art-7",
+      "Artículo 7. Financiación de las actividades del Plan Ge"
+    ],
+    [
+      "BOE-A-2013-13722",
+      "title3",
+      "art-4",
+      "Artículo 4. Uso de la factura electrónica en el sector "
     ]
   ],
   "hipotesis": [
@@ -19697,6 +19721,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title2",
       "art-29",
       "Artículo 29. Contenido del Documento de Regulación Aero"
+    ],
+    [
+      "BOE-A-2014-2489",
+      "title1",
+      "art-6",
+      "Artículo 6. Contenido del Plan General de Residuos Radi"
     ]
   ],
   "hipotecados": [
@@ -20985,6 +21015,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title4",
       "art-111",
       "Artículo 111. Creación de un fichero de datos de caráct"
+    ],
+    [
+      "BOE-A-2014-5438",
+      "title1",
+      "art-5",
+      "Artículo 5. Condiciones para la autorización específica"
     ]
   ],
   "hipotecar": [
@@ -22597,6 +22633,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title1",
       "art-2",
       "Artículo 2. Modificación del Reglamento."
+    ],
+    [
+      "BOE-A-2014-6525",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación del Reglamento."
     ]
   ],
   "historicamente": [
@@ -23895,6 +23937,18 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title1",
       "art-13-ter",
       "Artículo 13 ter. Obligaciones vinculadas al Plan de Rec"
+    ],
+    [
+      "BOE-A-2014-876",
+      "title1",
+      "art-6",
+      "Artículo 6. Programas de armamento y material."
+    ],
+    [
+      "BOE-A-2013-13809",
+      "title3",
+      "art-10",
+      "Artículo 10. Metas de rendimiento en materia de segurid"
     ]
   ],
   "hidroelectricos": [
@@ -24613,6 +24667,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title4",
       "art-18",
       "Artículo 18. Del destino de los bienes y productos rete"
+    ],
+    [
+      "BOE-A-2014-3329",
+      "title1",
+      "articulo-unico-modificacion-del-texto-refundido-de-la-ley-ge",
+      "Artículo único. Modificación del texto refundido de la "
     ]
   ],
   "hipocarbonicos": [
@@ -24985,6 +25045,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title6",
       "art-333",
       "Artículo 333. Fundamento de la responsabilidad del mani"
+    ],
+    [
+      "BOE-A-2014-7065",
+      "title4",
+      "art-28",
+      "Artículo 28. Sistema de recogida y custodia de la infor"
     ]
   ],
   "higienicas": [
@@ -30057,6 +30123,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-19-1994-de-6-de-julio-",
       "Artículo único. Modificación de la Ley 19/1994, de 6 de"
+    ],
+    [
+      "BOE-A-2014-6275",
+      "title2",
+      "art-6",
+      "Artículo 6. Cuantías adicionales."
     ]
   ],
   "higienica": [
@@ -31075,6 +31147,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title1",
       "art-4",
       "Artículo 4. Zonas vulnerables."
+    ],
+    [
+      "BOE-A-2014-7065",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "hipoteticos": [
@@ -33699,6 +33777,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title2",
       "art-56-bis",
       "Artículo 56 bis. Desalcoholización parcial de productos"
+    ],
+    [
+      "BOE-A-2014-3251",
+      "title1",
+      "art-7",
+      "Artículo 7. Indicaciones facultativas para la categoría"
     ]
   ],
   "hidrocraqueo": [
@@ -34447,6 +34531,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title2",
       "art-7",
       "Artículo 7. Centros de trabajo."
+    ],
+    [
+      "BOE-A-2014-3251",
+      "title1",
+      "art-3",
+      "Artículo 3. Normas complementarias para la producción, "
     ]
   ],
   "hidroalcoholicas": [

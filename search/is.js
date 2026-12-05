@@ -1661,6 +1661,24 @@ window.BOE_SEARCH_SHARDS["is"] = {
       "title1",
       "art-7",
       "Artículo 7. Diseño y personalización gráfica."
+    ],
+    [
+      "BOE-A-2014-7065",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2014-6085",
+      "title1",
+      "art-7",
+      "Artículo 7. Laboratorios."
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title2",
+      "art-11",
+      "Artículo 11. Normas técnicas."
     ]
   ],
   "isla": [
@@ -4325,6 +4343,18 @@ window.BOE_SEARCH_SHARDS["is"] = {
       "title3",
       "articulo-quinto-modificacion-del-real-decreto-ley-9-2014-de-",
       "Artículo quinto. Modificación del Real Decreto-ley 9/20"
+    ],
+    [
+      "BOE-A-2014-7065",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2014-7065",
+      "title5",
+      "art-34-bis",
+      "Artículo 34 bis. Obligaciones de los establecimientos d"
     ]
   ],
   "isoacidos": [

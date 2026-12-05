@@ -2081,6 +2081,48 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title5",
       "art-313",
       "Artículo 313. Prescripción."
+    ],
+    [
+      "BOE-A-2014-1687",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2014-1687",
+      "title4",
+      "art-14",
+      "Artículo 14. Calidad de la formación."
+    ],
+    [
+      "BOE-A-2014-1687",
+      "title5",
+      "art-20",
+      "Artículo 20. Sobre la expedición, renovación y revalida"
+    ],
+    [
+      "BOE-A-2014-1687",
+      "title5",
+      "art-22",
+      "Artículo 22. Registro de profesionales del sector pesqu"
+    ],
+    [
+      "BOE-A-2014-1687",
+      "title7",
+      "art-31",
+      "Artículo 31. Infracciones y sanciones."
+    ],
+    [
+      "BOE-A-2014-747",
+      "title1",
+      "articulo-quinto-modificacion-del-texto-refundido-de-la-ley-d",
+      "Artículo quinto. Modificación del texto refundido de la"
+    ],
+    [
+      "BOE-A-2013-13808",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "nacional": [
@@ -3665,6 +3707,24 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title3",
       "art-83",
       "Artículo 83. Cuaderno de Bitácora."
+    ],
+    [
+      "BOE-A-2014-1687",
+      "title4",
+      "art-15",
+      "Artículo 15. Formación a bordo."
+    ],
+    [
+      "BOE-A-2014-1218",
+      "title1",
+      "art-2",
+      "Artículo 2. Certificados de profesionalidad que se esta"
+    ],
+    [
+      "BOE-A-2013-13808",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "navegaciones": [
@@ -3955,6 +4015,18 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title3",
       "art-100",
       "Artículo 100. Paralización del buque."
+    ],
+    [
+      "BOE-A-2013-13808",
+      "title1",
+      "art-14",
+      "Artículo 14. Vigencia de las resoluciones."
+    ],
+    [
+      "BOE-A-2013-13808",
+      "title1",
+      "art-19",
+      "Artículo 19. Enrole en categoría superior."
     ]
   ],
   "nacionales": [
@@ -5779,6 +5851,18 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title4",
       "art-145",
       "Artículo 145. Concepto de armador y de naviero."
+    ],
+    [
+      "BOE-A-2014-1687",
+      "title4",
+      "art-16",
+      "Artículo 16. Acreditación de los períodos de embarco."
+    ],
+    [
+      "BOE-A-2014-1687",
+      "title6",
+      "art-25",
+      "Artículo 25. Normas generales para el reconocimiento de"
     ]
   ],
   "navales": [
@@ -6147,6 +6231,18 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title1",
       "art-10",
       "Artículo 10. Dirección del Museo."
+    ],
+    [
+      "BOE-A-2014-1687",
+      "title2",
+      "art-10",
+      "Artículo 10. Mecánico mayor naval."
+    ],
+    [
+      "BOE-A-2014-1687",
+      "title2",
+      "art-11",
+      "Artículo 11. Mecánico naval."
     ]
   ],
   "naturaleza": [
@@ -7195,6 +7291,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title4",
       "art-26",
       "Artículo 26. Comisiones permanentes."
+    ],
+    [
+      "BOE-A-2014-3372",
+      "title4",
+      "art-24",
+      "Artículo 24. Presidente de la Autoridad Independiente d"
     ]
   ],
   "naviero": [
@@ -9557,6 +9659,30 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title1",
       "art-12",
       "Artículo 12. La Junta de Gobierno."
+    ],
+    [
+      "BOE-A-2014-1687",
+      "title2",
+      "art-4",
+      "Artículo 4. Determinación de los títulos profesionales "
+    ],
+    [
+      "BOE-A-2014-1687",
+      "title2",
+      "art-10",
+      "Artículo 10. Mecánico mayor naval."
+    ],
+    [
+      "BOE-A-2014-1687",
+      "title2",
+      "art-11",
+      "Artículo 11. Mecánico naval."
+    ],
+    [
+      "BOE-A-2013-13808",
+      "title1",
+      "art-21",
+      "Artículo 21. Reglas especiales para actividades pesquer"
     ]
   ],
   "navieros": [
@@ -10399,6 +10525,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title9",
       "art-449",
       "Artículo 449. Casos de abandono."
+    ],
+    [
+      "BOE-A-2014-1687",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "navegabilidad": [
@@ -13175,6 +13307,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title4",
       "art-54",
       "Artículo 54. El cobro de las cuotas."
+    ],
+    [
+      "BOE-A-2013-13810",
+      "title1",
+      "art-5",
+      "Artículo 5. Gestión, liquidación y pago del nivel mínim"
     ]
   ],
   "navidad": [
@@ -13373,6 +13511,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title8",
       "art-392",
       "Artículo 392. Derecho a limitar la responsabilidad."
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title2",
+      "art-10",
+      "Artículo 10. Obligaciones de suministro de información."
     ]
   ],
   "nacido": [
@@ -15125,6 +15269,42 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title1",
       "art-7",
       "Artículo 7. Del Real Patronato."
+    ],
+    [
+      "BOE-A-2014-2599",
+      "title2",
+      "art-4",
+      "Artículo 4. Emblemas y distintivos."
+    ],
+    [
+      "BOE-A-2014-2599",
+      "title3",
+      "art-5",
+      "Artículo 5. Clases de Académicos y Académicas."
+    ],
+    [
+      "BOE-A-2014-2599",
+      "title3",
+      "art-9",
+      "Artículo 9. Académicos y Académicas correspondientes na"
+    ],
+    [
+      "BOE-A-2014-2599",
+      "title3",
+      "art-10",
+      "Artículo 10. Académicos y Académicas correspondientes h"
+    ],
+    [
+      "BOE-A-2014-2599",
+      "title3",
+      "art-11",
+      "Artículo 11. Académicos y Académicas correspondientes."
+    ],
+    [
+      "BOE-A-2014-2599",
+      "title4",
+      "art-16",
+      "Artículo 16. Junta de Gobierno: composición y cargos."
     ]
   ],
   "nauticos": [
@@ -18881,6 +19061,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title3",
       "art-69",
       "Artículo 69. Bienes inscribibles."
+    ],
+    [
+      "BOE-A-2014-747",
+      "title1",
+      "articulo-cuarto-modificacion-de-la-ley-17-2012-de-27-de-dici",
+      "Artículo cuarto. Modificación de la Ley 17/2012, de 27 "
     ]
   ],
   "nacidos": [
@@ -21245,6 +21431,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title36",
       "art-614",
       "Artículo 614."
+    ],
+    [
+      "BOE-A-2013-13808",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "naufrague": [
@@ -21773,6 +21965,24 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title1",
       "art-3",
       "Artículo 3. Composición."
+    ],
+    [
+      "BOE-A-2014-4515",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2014-4515",
+      "title1",
+      "art-4",
+      "Artículo 4. Materias primas."
+    ],
+    [
+      "BOE-A-2014-4515",
+      "title1",
+      "art-5",
+      "Artículo 5. Adiciones esenciales y facultativas."
     ]
   ],
   "naturally": [
@@ -22521,6 +22731,14 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title7",
       "art-370",
       "Artículo 370. Obligación de notificación."
+    ]
+  ],
+  "naranjas": [
+    [
+      "BOE-A-2014-3251",
+      "title1",
+      "art-8",
+      "Artículo 8. Indicaciones facultativas para las bebidas "
     ]
   ]
 };

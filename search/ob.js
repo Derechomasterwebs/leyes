@@ -16957,6 +16957,36 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title7",
       "art-202",
       "Artículo 202. Multa para las infracciones leves."
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title8",
+      "art-73",
+      "Artículo 73. Facultades de inspección."
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title8",
+      "art-77",
+      "Artículo 77. Infracciones graves."
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title8",
+      "art-80",
+      "Artículo 80. Criterios para la determinación de la cuan"
+    ],
+    [
+      "BOE-A-2014-3329",
+      "title1",
+      "articulo-unico-modificacion-del-texto-refundido-de-la-ley-ge",
+      "Artículo único. Modificación del texto refundido de la "
+    ],
+    [
+      "BOE-A-2014-747",
+      "title1",
+      "articulo-cuarto-modificacion-de-la-ley-17-2012-de-27-de-dici",
+      "Artículo cuarto. Modificación de la Ley 17/2012, de 27 "
     ]
   ],
   "obstaculizacion": [
@@ -17133,6 +17163,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title5",
       "art-165",
       "Artículo 165. Supuestos de caducidad de las autorizacio"
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title3",
+      "art-50",
+      "Artículo 50. Calidad de servicio."
     ]
   ],
   "obstaculizar": [
@@ -27241,6 +27277,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title3",
       "art-17",
       "Artículo 17. Protección de datos."
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title3",
+      "art-39",
+      "Artículo 39. Secreto de las comunicaciones."
     ]
   ],
   "obstaculos": [
@@ -28259,6 +28301,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title3",
       "art-8",
       "Artículo 8. Inicio del procedimiento."
+    ],
+    [
+      "BOE-A-2014-7065",
+      "title5",
+      "art-35",
+      "Artículo 35. Sistema de biovigilancia."
     ]
   ],
   "obtenga": [
@@ -39479,6 +39527,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title8",
       "art-147",
       "Artículo 147. Documentación de la resolución de embargo"
+    ],
+    [
+      "BOE-A-2013-13727",
+      "title2",
+      "art-2",
+      "Artículo 2. Autonomía de gestión."
     ]
   ],
   "obsta": [
@@ -41707,6 +41761,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title9",
       "art-436",
       "Artículo 436. Efectos del abandono."
+    ],
+    [
+      "BOE-A-2013-13723",
+      "title2",
+      "art-14",
+      "Artículo 14. Organización y funcionamiento de la asambl"
     ]
   ],
   "observado": [
@@ -43369,6 +43429,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title7",
       "art-138",
       "Artículo 138. Seguridad del producto."
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title2",
+      "art-13",
+      "Artículo 13. Mercados de referencia y operadores con po"
     ]
   ],
   "obligarse": [
@@ -44237,6 +44303,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title8",
       "art-222",
       "Artículo 222. Supuestos de informe preceptivo y vincula"
+    ],
+    [
+      "BOE-A-2014-6277",
+      "title2",
+      "art-10",
+      "Artículo 10. Validez y renovación de la autorización."
     ]
   ],
   "observaciones": [
@@ -46401,6 +46473,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title4",
       "art-111",
       "Artículo 111. Creación de un fichero de datos de caráct"
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title3",
+      "art-39",
+      "Artículo 39. Secreto de las comunicaciones."
     ]
   ],
   "observara": [
@@ -47323,6 +47401,18 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-43-2003-de-21-de-novie",
       "Artículo único. Modificación de la Ley 43/2003, de 21 d"
+    ],
+    [
+      "BOE-A-2014-7065",
+      "title3",
+      "art-23",
+      "Artículo 23. Importación y exportación de células y tej"
+    ],
+    [
+      "BOE-A-2014-1687",
+      "title7",
+      "art-29",
+      "Artículo 29. Inspección de buques pesqueros con pabelló"
     ]
   ],
   "obli": [
@@ -47783,6 +47873,18 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title3",
       "art-87",
       "Artículo 87. Publicidad de los libros."
+    ],
+    [
+      "BOE-A-2014-1687",
+      "title6",
+      "art-25",
+      "Artículo 25. Normas generales para el reconocimiento de"
+    ],
+    [
+      "BOE-A-2013-13647",
+      "title4",
+      "art-26",
+      "Artículo 26. Obligación de aseguramiento de la responsa"
     ]
   ],
   "observen": [
@@ -48121,6 +48223,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title4",
       "art-43",
       "Artículo 43. Consultas previas a las Comunidades autóno"
+    ],
+    [
+      "BOE-A-2014-1687",
+      "title7",
+      "art-29",
+      "Artículo 29. Inspección de buques pesqueros con pabelló"
     ]
   ],
   "obre": [
@@ -48669,6 +48777,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title2",
       "art-4",
       "Artículo 4. Información que deben contener los bonos de"
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title3",
+      "art-34",
+      "Artículo 34. Colaboración entre administraciones públic"
     ]
   ],
   "obstara": [
@@ -50055,6 +50169,18 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title1",
       "art-4",
       "Artículo 4. Principios rectores de la acción de los pod"
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title7",
+      "art-71",
+      "Artículo 71. Tasas en materia de telecomunicaciones."
+    ],
+    [
+      "BOE-A-2014-834",
+      "title8",
+      "art-20",
+      "Artículo 20. Medio propio instrumental y servicio técni"
     ]
   ],
   "obtenerlos": [
@@ -51271,6 +51397,18 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title3",
       "art-6",
       "Artículo 6. Ejercicio de la profesión."
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title8",
+      "art-77",
+      "Artículo 77. Infracciones graves."
+    ],
+    [
+      "BOE-A-2014-1687",
+      "title2",
+      "art-4",
+      "Artículo 4. Determinación de los títulos profesionales "
     ]
   ],
   "observaren": [
@@ -52397,6 +52535,18 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title3",
       "art-10",
       "Artículo 10. Miembros Supernumerarios."
+    ],
+    [
+      "BOE-A-2014-2599",
+      "title3",
+      "art-8",
+      "Artículo 8. Académicos y Académicas supernumerarios."
+    ],
+    [
+      "BOE-A-2013-13767",
+      "title2",
+      "art-6",
+      "Artículo 6. Criterios generales de retribución de la ac"
     ]
   ],
   "obteniendo": [
@@ -53245,6 +53395,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
       "Artículo único. Modificación de la Ley 22/2003, de 9 de"
+    ],
+    [
+      "BOE-A-2014-508",
+      "title4",
+      "art-9",
+      "Artículo 9. Composición."
     ]
   ],
   "obstaculizarles": [
@@ -54235,6 +54391,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title3",
       "articulo-quinto-modificacion-del-real-decreto-ley-9-2014-de-",
       "Artículo quinto. Modificación del Real Decreto-ley 9/20"
+    ],
+    [
+      "BOE-A-2014-7065",
+      "title5",
+      "art-33",
+      "Artículo 33. Trazabilidad."
     ]
   ],
   "obligaran": [
@@ -55139,6 +55301,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title7",
       "art-54",
       "Artículo 54. Comisión Rectora."
+    ],
+    [
+      "BOE-A-2014-508",
+      "title6",
+      "art-21",
+      "Artículo 21. Composición de los Comités de Coordinación"
     ]
   ],
   "obste": [
@@ -55551,6 +55719,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title6",
       "art-190",
       "Artículo 190. Valoración de los rescates de las concesi"
+    ],
+    [
+      "BOE-A-2014-6084",
+      "title2",
+      "art-13",
+      "Artículo 13. Interrupción y alteración del servicio."
     ]
   ],
   "obtendria": [
@@ -56095,6 +56269,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title1",
       "art-5",
       "Artículo 5. Planificación y programación."
+    ],
+    [
+      "BOE-A-2014-3372",
+      "title2",
+      "art-5",
+      "Artículo 5. Programación y evaluación externa."
     ]
   ],
   "obstruir": [
@@ -58005,6 +58185,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title4",
       "art-25",
       "Artículo 25. Equipo de inspección nacional."
+    ],
+    [
+      "BOE-A-2014-508",
+      "title6",
+      "art-22",
+      "Artículo 22. Subcomités de Seguimiento del uso de franj"
     ]
   ],
   "obligatario": [
@@ -58113,6 +58299,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title1",
       "art-3",
       "Artículo 3. Empleos."
+    ],
+    [
+      "BOE-A-2014-6434",
+      "title1",
+      "art-5",
+      "Artículo 5. Documentación exigida."
     ]
   ],
   "objetivable": [

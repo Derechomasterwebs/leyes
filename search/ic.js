@@ -623,6 +623,12 @@ window.BOE_SEARCH_SHARDS["ic"] = {
       "title1",
       "art-2",
       "Artículo 2. Programa de garantías del Instituto de Créd"
+    ],
+    [
+      "BOE-A-2014-458",
+      "title1",
+      "art-3",
+      "Artículo 3. Composición."
     ]
   ],
   "icom": [
@@ -837,6 +843,12 @@ window.BOE_SEARCH_SHARDS["ic"] = {
       "title2",
       "art-7",
       "Artículo 7. Obligaciones de las Cámaras."
+    ],
+    [
+      "BOE-A-2014-458",
+      "title1",
+      "art-3",
+      "Artículo 3. Composición."
     ]
   ],
   "icts": [
@@ -1899,6 +1911,14 @@ window.BOE_SEARCH_SHARDS["ic"] = {
       "title3",
       "art-12",
       "Artículo 12. Elementos de calidad para la clasificación"
+    ]
+  ],
+  "icierre": [
+    [
+      "BOE-A-2013-13767",
+      "title3",
+      "art-11",
+      "Artículo 11. Cálculo de la retribución base."
     ]
   ]
 };

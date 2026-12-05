@@ -2207,6 +2207,30 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title2",
       "art-53",
       "Artículo 53. Modificación de la Ley 21/2003, de 7 de ju"
+    ],
+    [
+      "BOE-A-2014-747",
+      "title1",
+      "articulo-tercero-modificacion-de-la-ley-21-2003-de-7-de-juli",
+      "Artículo tercero. Modificación de la Ley 21/2003, de 7 "
+    ],
+    [
+      "BOE-A-2014-508",
+      "title2",
+      "art-3",
+      "Artículo 3. Determinación de la capacidad aeroportuaria"
+    ],
+    [
+      "BOE-A-2014-508",
+      "title2",
+      "art-4",
+      "Artículo 4. Designación de los aeropuertos coordinados "
+    ],
+    [
+      "BOE-A-2014-508",
+      "title4",
+      "art-9",
+      "Artículo 9. Composición."
     ]
   ],
   "aereas": [
@@ -3043,6 +3067,30 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title2",
       "art-53",
       "Artículo 53. Modificación de la Ley 21/2003, de 7 de ju"
+    ],
+    [
+      "BOE-A-2014-747",
+      "title1",
+      "articulo-cuarto-modificacion-de-la-ley-17-2012-de-27-de-dici",
+      "Artículo cuarto. Modificación de la Ley 17/2012, de 27 "
+    ],
+    [
+      "BOE-A-2014-508",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2014-508",
+      "title3",
+      "art-5",
+      "Artículo 5. Designación del Coordinador y revocación."
+    ],
+    [
+      "BOE-A-2014-508",
+      "title6",
+      "art-21",
+      "Artículo 21. Composición de los Comités de Coordinación"
     ]
   ],
   "aeronaves": [
@@ -5263,6 +5311,42 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title2",
       "art-53",
       "Artículo 53. Modificación de la Ley 21/2003, de 7 de ju"
+    ],
+    [
+      "BOE-A-2014-747",
+      "title1",
+      "articulo-tercero-modificacion-de-la-ley-21-2003-de-7-de-juli",
+      "Artículo tercero. Modificación de la Ley 21/2003, de 7 "
+    ],
+    [
+      "BOE-A-2014-508",
+      "title2",
+      "art-3",
+      "Artículo 3. Determinación de la capacidad aeroportuaria"
+    ],
+    [
+      "BOE-A-2014-508",
+      "title4",
+      "art-9",
+      "Artículo 9. Composición."
+    ],
+    [
+      "BOE-A-2014-508",
+      "title4",
+      "art-10",
+      "Artículo 10. Organización y funcionamiento."
+    ],
+    [
+      "BOE-A-2014-508",
+      "title4",
+      "art-13",
+      "Artículo 13. Financiación."
+    ],
+    [
+      "BOE-A-2014-508",
+      "title4",
+      "art-17",
+      "Artículo 17. Acceso a los sistemas de información y her"
     ]
   ],
   "aeroportuarias": [
@@ -7275,6 +7359,18 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title2",
       "art-55",
       "Artículo 55. Modificación de la Ley 3/2013, de 4 de jun"
+    ],
+    [
+      "BOE-A-2014-508",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2014-508",
+      "title2",
+      "art-3",
+      "Artículo 3. Determinación de la capacidad aeroportuaria"
     ]
   ],
   "aeronave": [
@@ -8875,6 +8971,60 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title2",
       "art-53",
       "Artículo 53. Modificación de la Ley 21/2003, de 7 de ju"
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title3",
+      "art-34",
+      "Artículo 34. Colaboración entre administraciones públic"
+    ],
+    [
+      "BOE-A-2014-747",
+      "title1",
+      "articulo-tercero-modificacion-de-la-ley-21-2003-de-7-de-juli",
+      "Artículo tercero. Modificación de la Ley 21/2003, de 7 "
+    ],
+    [
+      "BOE-A-2014-747",
+      "title1",
+      "articulo-cuarto-modificacion-de-la-ley-17-2012-de-27-de-dici",
+      "Artículo cuarto. Modificación de la Ley 17/2012, de 27 "
+    ],
+    [
+      "BOE-A-2014-508",
+      "title4",
+      "art-9",
+      "Artículo 9. Composición."
+    ],
+    [
+      "BOE-A-2014-508",
+      "title4",
+      "art-10",
+      "Artículo 10. Organización y funcionamiento."
+    ],
+    [
+      "BOE-A-2014-508",
+      "title4",
+      "art-12",
+      "Artículo 12. Servicios."
+    ],
+    [
+      "BOE-A-2014-508",
+      "title4",
+      "art-13",
+      "Artículo 13. Financiación."
+    ],
+    [
+      "BOE-A-2014-508",
+      "title4",
+      "art-17",
+      "Artículo 17. Acceso a los sistemas de información y her"
+    ],
+    [
+      "BOE-A-2014-508",
+      "title6",
+      "art-22",
+      "Artículo 22. Subcomités de Seguimiento del uso de franj"
     ]
   ],
   "aeronautica": [
@@ -9477,6 +9627,24 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title2",
       "art-53",
       "Artículo 53. Modificación de la Ley 21/2003, de 7 de ju"
+    ],
+    [
+      "BOE-A-2014-508",
+      "title5",
+      "art-18",
+      "Artículo 18. Competencias del Ministerio de Fomento."
+    ],
+    [
+      "BOE-A-2014-508",
+      "title5",
+      "art-19",
+      "Artículo 19. Deberes de información del Coordinador."
+    ],
+    [
+      "BOE-A-2013-13809",
+      "title3",
+      "art-16",
+      "Artículo 16. Medidas en caso de incumplimiento."
     ]
   ],
   "aerodromo": [
@@ -10525,6 +10693,24 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title2",
       "art-53",
       "Artículo 53. Modificación de la Ley 21/2003, de 7 de ju"
+    ],
+    [
+      "BOE-A-2014-6525",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación del Reglamento."
+    ],
+    [
+      "BOE-A-2014-508",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2013-13809",
+      "title1",
+      "art-4",
+      "Artículo 4. Proveedores de productos y servicios aeroná"
     ]
   ],
   "aesa": [
@@ -11153,6 +11339,12 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title2",
       "art-53",
       "Artículo 53. Modificación de la Ley 21/2003, de 7 de ju"
+    ],
+    [
+      "BOE-A-2013-13809",
+      "title1",
+      "art-3",
+      "Artículo 3. Organismos públicos supervisores y organism"
     ]
   ],
   "aeroespaciales": [
@@ -11955,6 +12147,12 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title7",
       "art-28",
       "Artículo 28. Importación de productos cosméticos."
+    ],
+    [
+      "BOE-A-2014-6277",
+      "title2",
+      "art-7",
+      "Artículo 7. Identificación del medicamento, garantías d"
     ]
   ],
   "aesap": [
@@ -12799,6 +12997,12 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title2",
       "art-55",
       "Artículo 55. Modificación de la Ley 3/2013, de 4 de jun"
+    ],
+    [
+      "BOE-A-2014-508",
+      "title6",
+      "art-21",
+      "Artículo 21. Composición de los Comités de Coordinación"
     ]
   ],
   "aede": [
@@ -13635,6 +13839,66 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title2",
       "art-53",
       "Artículo 53. Modificación de la Ley 21/2003, de 7 de ju"
+    ],
+    [
+      "BOE-A-2013-13809",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2013-13809",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2013-13809",
+      "title1",
+      "art-4",
+      "Artículo 4. Proveedores de productos y servicios aeroná"
+    ],
+    [
+      "BOE-A-2013-13809",
+      "title2",
+      "art-5",
+      "Artículo 5. Funciones de los organismos públicos superv"
+    ],
+    [
+      "BOE-A-2013-13809",
+      "title3",
+      "art-10",
+      "Artículo 10. Metas de rendimiento en materia de segurid"
+    ],
+    [
+      "BOE-A-2013-13809",
+      "title3",
+      "art-11",
+      "Artículo 11. Desviaciones de seguridad operacional y me"
+    ],
+    [
+      "BOE-A-2013-13809",
+      "title3",
+      "art-15",
+      "Artículo 15. Protección de la información facilitada po"
+    ],
+    [
+      "BOE-A-2013-13809",
+      "title3",
+      "art-16",
+      "Artículo 16. Medidas en caso de incumplimiento."
+    ],
+    [
+      "BOE-A-2013-13809",
+      "title5",
+      "art-21",
+      "Artículo 21. Coordinación."
+    ],
+    [
+      "BOE-A-2013-13809",
+      "title6",
+      "art-25",
+      "Artículo 25. Seguimiento del cumplimiento de la polític"
     ]
   ],
   "aeronautico": [
@@ -14153,6 +14417,12 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title2",
       "art-53",
       "Artículo 53. Modificación de la Ley 21/2003, de 7 de ju"
+    ],
+    [
+      "BOE-A-2013-13809",
+      "title4",
+      "art-17",
+      "Artículo 17. Elaboración, tramitación y aprobación."
     ]
   ],
   "aeronavegabilidad": [
@@ -14935,6 +15205,18 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title8",
       "art-107",
       "Artículo 107. Infracciones graves."
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title8",
+      "art-76",
+      "Artículo 76. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title8",
+      "art-77",
+      "Artículo 77. Infracciones graves."
     ]
   ],
   "aect": [
@@ -16593,6 +16875,12 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title11",
       "articulo-setenta",
       "Artículo setenta."
+    ],
+    [
+      "BOE-A-2014-747",
+      "title1",
+      "articulo-cuarto-modificacion-de-la-ley-17-2012-de-27-de-dici",
+      "Artículo cuarto. Modificación de la Ley 17/2012, de 27 "
     ]
   ],
   "aerolitos": [

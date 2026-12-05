@@ -1940,5 +1940,19 @@ window.BOE_SEARCH_SHARDS["um"] = {
       "art-3",
       "Artículo 3. Definiciones."
     ]
+  ],
+  "ums": [
+    [
+      "BOE-A-2013-13808",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2013-13808",
+      "title1",
+      "art-21",
+      "Artículo 21. Reglas especiales para actividades pesquer"
+    ]
   ]
 };

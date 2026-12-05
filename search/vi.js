@@ -8667,6 +8667,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title4",
       "art-108",
       "Artículo 108. Modificación de la Ley 11/2013, de 26 de "
+    ],
+    [
+      "BOE-A-2013-13723",
+      "title2",
+      "art-26",
+      "Artículo 26. Funciones de la comisión de control."
     ]
   ],
   "vicepresidente": [
@@ -11579,6 +11585,18 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title5",
       "art-222",
       "Artículo 222. Desviación."
+    ],
+    [
+      "BOE-A-2013-13767",
+      "title2",
+      "art-6",
+      "Artículo 6. Criterios generales de retribución de la ac"
+    ],
+    [
+      "BOE-A-2013-13767",
+      "title3",
+      "art-10",
+      "Artículo 10. Retribución anual de la actividad de distr"
     ]
   ],
   "vinculado": [
@@ -14643,6 +14661,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-de-enjuiciamiento-crim",
       "Artículo único. Modificación de la Ley de Enjuiciamient"
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title3",
+      "art-47",
+      "Artículo 47. Derechos específicos de los usuarios final"
     ]
   ],
   "violencia": [
@@ -20825,6 +20849,18 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-2",
       "Artículo 2. Programa de garantías del Instituto de Créd"
+    ],
+    [
+      "BOE-A-2014-7065",
+      "title1",
+      "art-3",
+      "Artículo 3. Gratuidad y carácter no lucrativo."
+    ],
+    [
+      "BOE-A-2014-7065",
+      "title2",
+      "art-7",
+      "Artículo 7. Donación y obtención de células y tejidos e"
     ]
   ],
   "vii": [
@@ -26685,6 +26721,30 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title9",
       "art-75",
       "Artículo 75. Disposiciones generales."
+    ],
+    [
+      "BOE-A-2014-7065",
+      "title1",
+      "art-6",
+      "Artículo 6. Confidencialidad."
+    ],
+    [
+      "BOE-A-2014-7065",
+      "title3",
+      "art-23-bis",
+      "Artículo 23 bis. Autorización de actividades de los est"
+    ],
+    [
+      "BOE-A-2014-7065",
+      "title3",
+      "art-23-ter",
+      "Artículo 23 ter. Acuerdos escritos con proveedores de t"
+    ],
+    [
+      "BOE-A-2014-7065",
+      "title5",
+      "art-33",
+      "Artículo 33. Trazabilidad."
     ]
   ],
   "vinculos": [
@@ -32721,6 +32781,18 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title3",
       "art-80",
       "Artículo 80. Infracciones en materia de auditorías ener"
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title3",
+      "art-45",
+      "Artículo 45. Infraestructuras comunes y redes de comuni"
+    ],
+    [
+      "BOE-A-2013-13809",
+      "title3",
+      "art-10",
+      "Artículo 10. Metas de rendimiento en materia de segurid"
     ]
   ],
   "violacion": [
@@ -33503,6 +33575,18 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title2",
       "art-28",
       "Artículo 28. Tratamiento de la información confidencial"
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title3",
+      "art-41",
+      "Artículo 41. Protección de los datos de carácter person"
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title3",
+      "art-44",
+      "Artículo 44. Integridad y seguridad de las redes y de l"
     ]
   ],
   "viii": [
@@ -34895,6 +34979,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title3",
       "art-21",
       "Artículo 21. Despachos de trabajo y locales anexos."
+    ],
+    [
+      "BOE-A-2014-5738",
+      "title3",
+      "art-13",
+      "Artículo 13. Uso de las nuevas tecnologías."
     ]
   ],
   "visto": [
@@ -36381,6 +36471,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-8",
       "Artículo 8. Funciones del Presidente y del Pleno del Re"
+    ],
+    [
+      "BOE-A-2014-2599",
+      "title4",
+      "art-19",
+      "Artículo 19. Presidencia."
     ]
   ],
   "vinculo": [
@@ -39993,6 +40089,18 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title11",
       "art-216",
       "Artículo 216. Ejecución de una orden europea de investi"
+    ],
+    [
+      "BOE-A-2014-1050",
+      "title1",
+      "art-4",
+      "Artículo 4. Reuniones por medios electrónicos."
+    ],
+    [
+      "BOE-A-2014-458",
+      "title2",
+      "art-15",
+      "Artículo 15. Estructura y funcionamiento."
     ]
   ],
   "viajeros": [
@@ -43289,6 +43397,18 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title3",
       "art-22",
       "Artículo 22. Retribuciones de los Altos Cargos del Gobi"
+    ],
+    [
+      "BOE-A-2013-13723",
+      "title2",
+      "art-4",
+      "Artículo 4. Grupos de representación en la asamblea gen"
+    ],
+    [
+      "BOE-A-2013-13723",
+      "title2",
+      "art-21",
+      "Artículo 21. Organización y funcionamiento del consejo "
     ]
   ],
   "vinculan": [
@@ -44591,6 +44711,24 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title2",
       "art-2",
       "Artículo 2. Sistema y unidades legales de medida."
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title2",
+      "art-6",
+      "Artículo 6. Requisitos exigibles para la explotación de"
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title4",
+      "art-59",
+      "Artículo 59. Condiciones que deben cumplir las instalac"
+    ],
+    [
+      "BOE-A-2013-13727",
+      "title5",
+      "art-27",
+      "Artículo 27. Régimen del personal."
     ]
   ],
   "vicepresidencia": [
@@ -46957,6 +47095,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title2",
       "art-32",
       "Artículo 32. Régimen de las tarifas aeroportuarias."
+    ],
+    [
+      "BOE-A-2013-13727",
+      "title4",
+      "art-24",
+      "Artículo 24. Adopción excepcional de acuerdos."
     ]
   ],
   "vitalicias": [
@@ -50627,6 +50771,18 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-9",
       "Artículo 9. Requisitos de los proyectos."
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title3",
+      "art-29",
+      "Artículo 29. Derecho de ocupación de la propiedad priva"
+    ],
+    [
+      "BOE-A-2014-4515",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "vincular": [
@@ -51049,6 +51205,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title2",
       "art-10",
       "Artículo 10. Limitación de alturas."
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title3",
+      "art-37",
+      "Artículo 37. Acceso a las infraestructuras susceptibles"
     ]
   ],
   "visitas": [
@@ -52181,6 +52343,24 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title4",
       "art-40",
       "Artículo 40. Convocatoria electoral y proceso de elecci"
+    ],
+    [
+      "BOE-A-2014-2599",
+      "title4",
+      "art-16",
+      "Artículo 16. Junta de Gobierno: composición y cargos."
+    ],
+    [
+      "BOE-A-2014-2599",
+      "title4",
+      "art-17",
+      "Artículo 17. Junta de Gobierno: elección de cargos y du"
+    ],
+    [
+      "BOE-A-2014-1050",
+      "title1",
+      "art-2",
+      "Artículo 2. Composición."
     ]
   ],
   "visado": [
@@ -56309,6 +56489,24 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title11",
       "art-518",
       "Artículo 518. Contenido del requerimiento."
+    ],
+    [
+      "BOE-A-2014-3251",
+      "title1",
+      "art-3",
+      "Artículo 3. Normas complementarias para la producción, "
+    ],
+    [
+      "BOE-A-2014-3251",
+      "title1",
+      "art-8",
+      "Artículo 8. Indicaciones facultativas para las bebidas "
+    ],
+    [
+      "BOE-A-2014-3251",
+      "title1",
+      "art-9",
+      "Artículo 9. Métodos de análisis."
     ]
   ],
   "visitantes": [
@@ -57451,6 +57649,24 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-19-1994-de-6-de-julio-",
       "Artículo único. Modificación de la Ley 19/1994, de 6 de"
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title2",
+      "art-22",
+      "Artículo 22. Números armonizados para los servicios arm"
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title3",
+      "art-39",
+      "Artículo 39. Secreto de las comunicaciones."
+    ],
+    [
+      "BOE-A-2014-3329",
+      "title1",
+      "articulo-unico-modificacion-del-texto-refundido-de-la-ley-ge",
+      "Artículo único. Modificación del texto refundido de la "
     ]
   ],
   "videocasetes": [
@@ -59115,6 +59331,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title7",
       "art-368",
       "Artículo 368. Bienes salvados de propiedad desconocida."
+    ],
+    [
+      "BOE-A-2014-7065",
+      "title3",
+      "art-15",
+      "Artículo 15. Condiciones generales de funcionamiento de"
     ]
   ],
   "viajen": [
@@ -59207,6 +59429,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title8",
       "art-399",
       "Artículo 399. Límites especiales."
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title3",
+      "art-28",
+      "Artículo 28. Otras obligaciones de servicio público."
     ]
   ],
   "viajado": [
@@ -60829,6 +61057,18 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title3",
       "art-29",
       "Artículo 29. Terrenos en situación de regresión grave."
+    ],
+    [
+      "BOE-A-2014-7065",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2014-7065",
+      "title2",
+      "art-7",
+      "Artículo 7. Donación y obtención de células y tejidos e"
     ]
   ],
   "vinieren": [
@@ -61247,6 +61487,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-58-2003-de-17-de-dicie",
       "Artículo único. Modificación de la Ley 58/2003, de 17 d"
+    ],
+    [
+      "BOE-A-2014-2220",
+      "title1",
+      "articulo-unico-reduccion-de-las-cotizaciones-empresariales-p",
+      "Artículo único. Reducción de las cotizaciones empresari"
     ]
   ],
   "vinculaciones": [
@@ -64495,6 +64741,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title4",
       "art-50",
       "Artículo 50. Secretaría y Vicesecretaría."
+    ],
+    [
+      "BOE-A-2014-2599",
+      "title4",
+      "art-22",
+      "Artículo 22. Vicesecretaría."
     ]
   ],
   "vitales": [
@@ -64949,6 +65201,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title2",
       "art-13",
       "Artículo 13. Facultades de los inspectores de Trabajo y"
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title8",
+      "art-73",
+      "Artículo 73. Facultades de inspección."
     ]
   ],
   "victimizacion": [
@@ -65327,6 +65585,18 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title5",
       "art-29",
       "Artículo 29. Cooperación en lo relativo a los incidente"
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title3",
+      "art-41",
+      "Artículo 41. Protección de los datos de carácter person"
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title3",
+      "art-44",
+      "Artículo 44. Integridad y seguridad de las redes y de l"
     ]
   ],
   "viera": [
@@ -65443,6 +65713,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title5",
       "art-202",
       "Artículo 202. Prescripción de acciones."
+    ],
+    [
+      "BOE-A-2014-3372",
+      "title3",
+      "art-11",
+      "Artículo 11. Remisión de la propuesta de informe."
     ]
   ],
   "vieran": [
@@ -65707,6 +65983,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-2",
       "Artículo 2. Composición."
+    ],
+    [
+      "BOE-A-2013-13722",
+      "title3",
+      "art-5",
+      "Artículo 5. Formato de las facturas electrónicas y su f"
     ]
   ],
   "vicerrectoras": [
@@ -67887,6 +68169,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-13-ter",
       "Artículo 13 ter. Obligaciones vinculadas al Plan de Rec"
+    ],
+    [
+      "BOE-A-2014-6525",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación del Reglamento."
     ]
   ],
   "vispera": [
@@ -69949,6 +70237,24 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title3",
       "art-18",
       "Artículo 18. Presentación de candidaturas para la elecc"
+    ],
+    [
+      "BOE-A-2014-3372",
+      "title4",
+      "art-24",
+      "Artículo 24. Presidente de la Autoridad Independiente d"
+    ],
+    [
+      "BOE-A-2014-3372",
+      "title4",
+      "art-29",
+      "Artículo 29. Directores de División."
+    ],
+    [
+      "BOE-A-2014-2599",
+      "title3",
+      "art-6",
+      "Artículo 6. Académicos y Académicas de número."
     ]
   ],
   "visibilizacion": [
@@ -71471,6 +71777,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title4",
       "art-303",
       "Artículo 303 (1)."
+    ],
+    [
+      "BOE-A-2014-3329",
+      "title1",
+      "articulo-unico-modificacion-del-texto-refundido-de-la-ley-ge",
+      "Artículo único. Modificación del texto refundido de la "
     ]
   ],
   "visillos": [
@@ -73839,6 +74151,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title9",
       "art-448",
       "Artículo 448. Nuevo a viejo."
+    ],
+    [
+      "BOE-A-2014-3251",
+      "title1",
+      "art-2",
+      "Artículo 2. Indicaciones facultativas para la categoría"
     ]
   ],
   "vigilada": [
@@ -76103,6 +76421,18 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-7",
       "Artículo 7. Infracciones y sanciones."
+    ],
+    [
+      "BOE-A-2014-3251",
+      "title1",
+      "art-3",
+      "Artículo 3. Normas complementarias para la producción, "
+    ],
+    [
+      "BOE-A-2014-3251",
+      "title1",
+      "art-9",
+      "Artículo 9. Métodos de análisis."
     ]
   ],
   "victorias": [
@@ -78837,6 +79167,22 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-7",
       "Artículo 7. Instalación de despachos."
+    ]
+  ],
+  "vidrieria": [
+    [
+      "BOE-A-2014-2360",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ]
+  ],
+  "vigia": [
+    [
+      "BOE-A-2014-1687",
+      "title3",
+      "art-13",
+      "Artículo 13. Reconocimiento médico de embarque marítimo"
     ]
   ]
 };

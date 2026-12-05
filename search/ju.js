@@ -16163,6 +16163,18 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title1",
       "art-6",
       "Artículo 6. Declaraciones obligatorias de entregas y ve"
+    ],
+    [
+      "BOE-A-2014-2599",
+      "title4",
+      "art-19",
+      "Artículo 19. Presidencia."
+    ],
+    [
+      "BOE-A-2014-2599",
+      "title4",
+      "art-21",
+      "Artículo 21. Secretaría General."
     ]
   ],
   "jurisdiccional": [
@@ -24469,6 +24481,18 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title3",
       "art-63",
       "Artículo 63. Adquisición del buque."
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title2",
+      "art-5",
+      "Artículo 5. Principios aplicables."
+    ],
+    [
+      "BOE-A-2014-3329",
+      "title1",
+      "articulo-unico-modificacion-del-texto-refundido-de-la-ley-ge",
+      "Artículo único. Modificación del texto refundido de la "
     ]
   ],
   "justifican": [
@@ -28759,6 +28783,30 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title5",
       "art-109",
       "Artículo 109. Reversión de bienes de dominio público ma"
+    ],
+    [
+      "BOE-A-2014-7065",
+      "title2",
+      "art-9",
+      "Artículo 9. Autorización de actividades en los centros "
+    ],
+    [
+      "BOE-A-2014-7065",
+      "title3",
+      "art-14",
+      "Artículo 14. Autorización de actividades en los estable"
+    ],
+    [
+      "BOE-A-2014-7065",
+      "title4",
+      "art-26",
+      "Artículo 26. Autorización de la aplicación de células y"
+    ],
+    [
+      "BOE-A-2014-6085",
+      "title1",
+      "art-5",
+      "Artículo 5. Autorización y registro de operadores produ"
     ]
   ],
   "justificado": [
@@ -35303,6 +35351,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title5",
       "art-112",
       "Artículo 112. Revocación de autorizaciones y retirada d"
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title3",
+      "art-33",
+      "Artículo 33. Otras servidumbres y limitaciones a la pro"
     ]
   ],
   "jueces": [
@@ -37649,6 +37703,18 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title4",
       "art-182",
       "Artículo 182. Obligaciones técnicas del capitán."
+    ],
+    [
+      "BOE-A-2014-3372",
+      "title4",
+      "art-25",
+      "Artículo 25. Funciones del Presidente."
+    ],
+    [
+      "BOE-A-2014-508",
+      "title2",
+      "art-3",
+      "Artículo 3. Determinación de la capacidad aeroportuaria"
     ]
   ],
   "juvenil": [
@@ -40519,6 +40585,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title4",
       "art-112",
       "Artículo 112. Coordinación y seguimiento."
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title1",
+      "art-3",
+      "Artículo 3. Objetivos y principios de la Ley."
     ]
   ],
   "juristas": [
@@ -41101,6 +41173,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title5",
       "art-146",
       "Artículo 146. Renuncia a la ocupación de parte del domi"
+    ],
+    [
+      "BOE-A-2013-13727",
+      "title3",
+      "art-7",
+      "Artículo 7. Expropiaciones."
     ]
   ],
   "judicialmente": [
@@ -42983,6 +43061,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title1",
       "art-2",
       "Artículo 2. Procedimiento."
+    ],
+    [
+      "BOE-A-2013-13647",
+      "title3",
+      "art-14",
+      "Artículo 14. Información que deben proporcionar los med"
     ]
   ],
   "justificante": [
@@ -44765,6 +44849,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title1",
       "art-9",
       "Artículo 9. Requerimientos a los trabajadores para reco"
+    ],
+    [
+      "BOE-A-2014-2599",
+      "title5",
+      "art-33",
+      "Artículo 33. Contabilidad."
     ]
   ],
   "justificables": [
@@ -45087,6 +45177,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title2",
       "art-7",
       "Artículo 7. Acuerdos de ayuda financiera dentro de un g"
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title5",
+      "art-64",
+      "Artículo 64. Duración, modificación, extinción y revoca"
     ]
   ],
   "jurado": [
@@ -45985,6 +46081,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title1",
       "art-9",
       "Artículo 9. Requerimientos a los trabajadores para reco"
+    ],
+    [
+      "BOE-A-2014-2360",
+      "title5",
+      "art-15",
+      "Artículo 15. Acceso a los ciclos formativos de Formació"
     ]
   ],
   "justificaciones": [
@@ -48737,6 +48839,24 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title3",
       "art-15",
       "Artículo 15. Funciones de la Presidencia del Consejo Ge"
+    ],
+    [
+      "BOE-A-2014-6434",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2014-3372",
+      "title3",
+      "art-22",
+      "Artículo 22. Elaboración y emisión de opiniones por la "
+    ],
+    [
+      "BOE-A-2014-2599",
+      "title7",
+      "art-37",
+      "Artículo 37. Publicaciones."
     ]
   ],
   "jubilados": [
@@ -49381,6 +49501,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2013-13723",
+      "title2",
+      "art-18",
+      "Artículo 18. Causas de incompatibilidad."
     ]
   ],
   "juzgar": [
@@ -50473,6 +50599,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title1",
       "art-5",
       "Artículo 5. Amortización de Notarías."
+    ],
+    [
+      "BOE-A-2014-6476",
+      "title1",
+      "articulo-unico-abdicacion-de-su-majestad-el-rey-don-juan-car",
+      "Artículo único. Abdicación de Su Majestad el Rey Don Ju"
     ]
   ],
   "jubilaciones": [
@@ -51277,6 +51409,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title2",
       "art-1",
       "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2014-5399",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
     ]
   ],
   "justos": [
@@ -52055,6 +52193,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title1",
       "art-9",
       "Artículo 9. Arbitrio sobre Importaciones y Entregas de "
+    ],
+    [
+      "BOE-A-2014-3251",
+      "title1",
+      "art-8",
+      "Artículo 8. Indicaciones facultativas para las bebidas "
     ]
   ],
   "jubilada": [
@@ -52907,6 +53051,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title3",
       "art-76",
       "Artículo 76."
+    ],
+    [
+      "BOE-A-2014-3376",
+      "title3",
+      "art-8",
+      "Artículo 8. Determinación de los componentes de la fact"
     ]
   ],
   "jubile": [

@@ -14,5 +14,13 @@ window.BOE_SEARCH_SHARDS["kc"] = {
       "art-25",
       "Artículo 25. Protección con agua."
     ]
+  ],
+  "kconsumidores": [
+    [
+      "BOE-A-2013-13767",
+      "title9",
+      "art-35",
+      "Artículo 35. Definiciones de pérdidas a efectos del inc"
+    ]
   ]
 };

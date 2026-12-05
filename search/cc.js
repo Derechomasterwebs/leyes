@@ -301,6 +301,18 @@ window.BOE_SEARCH_SHARDS["cc"] = {
       "title1",
       "articulo-unico-modificacion-del-real-decreto-216-2014-de-28-",
       "Artículo único. Modificación del Real Decreto 216/2014,"
+    ],
+    [
+      "BOE-A-2014-3376",
+      "title3",
+      "art-12",
+      "Artículo 12. Determinación del término de otros costes "
+    ],
+    [
+      "BOE-A-2014-3376",
+      "title7",
+      "art-24",
+      "Artículo 24. Metodología para la fijación de la retribu"
     ]
   ],
   "ccosh": [
@@ -309,6 +321,18 @@ window.BOE_SEARCH_SHARDS["cc"] = {
       "title1",
       "articulo-unico-modificacion-del-real-decreto-216-2014-de-28-",
       "Artículo único. Modificación del Real Decreto 216/2014,"
+    ],
+    [
+      "BOE-A-2014-3376",
+      "title3",
+      "art-12",
+      "Artículo 12. Determinación del término de otros costes "
+    ],
+    [
+      "BOE-A-2014-3376",
+      "title7",
+      "art-24",
+      "Artículo 24. Metodología para la fijación de la retribu"
     ]
   ],
   "ccf": [
@@ -317,6 +341,24 @@ window.BOE_SEARCH_SHARDS["cc"] = {
       "title1",
       "articulo-unico-modificacion-del-real-decreto-216-2014-de-28-",
       "Artículo único. Modificación del Real Decreto 216/2014,"
+    ],
+    [
+      "BOE-A-2014-3376",
+      "title3",
+      "art-8",
+      "Artículo 8. Determinación de los componentes de la fact"
+    ],
+    [
+      "BOE-A-2014-3376",
+      "title7",
+      "art-23",
+      "Artículo 23. Facturación de los costes de comercializac"
+    ],
+    [
+      "BOE-A-2014-3376",
+      "title7",
+      "art-26",
+      "Artículo 26. Revisión de los costes de comercialización"
     ]
   ],
   "ccvh": [
@@ -325,6 +367,18 @@ window.BOE_SEARCH_SHARDS["cc"] = {
       "title1",
       "articulo-unico-modificacion-del-real-decreto-216-2014-de-28-",
       "Artículo único. Modificación del Real Decreto 216/2014,"
+    ],
+    [
+      "BOE-A-2014-3376",
+      "title3",
+      "art-12",
+      "Artículo 12. Determinación del término de otros costes "
+    ],
+    [
+      "BOE-A-2014-3376",
+      "title7",
+      "art-23",
+      "Artículo 23. Facturación de los costes de comercializac"
     ]
   ],
   "ccse": [
@@ -347,6 +401,22 @@ window.BOE_SEARCH_SHARDS["cc"] = {
       "title4",
       "art-28",
       "Artículo 28. El Consejo General."
+    ]
+  ],
+  "ccbase": [
+    [
+      "BOE-A-2013-13724",
+      "title1",
+      "art-1",
+      "Artículo 1. Determinación del coste de producción de en"
+    ]
+  ],
+  "ccpunta": [
+    [
+      "BOE-A-2013-13724",
+      "title1",
+      "art-1",
+      "Artículo 1. Determinación del coste de producción de en"
     ]
   ]
 };

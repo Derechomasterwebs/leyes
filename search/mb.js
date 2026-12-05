@@ -13,6 +13,12 @@ window.BOE_SEARCH_SHARDS["mb"] = {
       "title3",
       "art-37",
       "Artículo 37. Concepto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title3",
+      "art-25",
+      "Artículo 25. Concepto y ámbito de aplicación."
     ]
   ],
   "mbar": [

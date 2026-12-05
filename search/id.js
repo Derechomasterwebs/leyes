@@ -2585,6 +2585,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title2",
       "art-8",
       "Artículo 8. Concurrencia de procedimientos y sanciones."
+    ],
+    [
+      "BOE-A-2014-747",
+      "title1",
+      "articulo-quinto-modificacion-del-texto-refundido-de-la-ley-d",
+      "Artículo quinto. Modificación del texto refundido de la"
     ]
   ],
   "identicas": [
@@ -10265,6 +10271,18 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title4",
       "art-19",
       "Artículo 19. Recogida separada de RAEE de las Entidades"
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title5",
+      "art-67",
+      "Artículo 67. Mercado secundario en el dominio público r"
+    ],
+    [
+      "BOE-A-2013-13809",
+      "title6",
+      "art-25",
+      "Artículo 25. Seguimiento del cumplimiento de la polític"
     ]
   ],
   "idioma": [
@@ -14429,6 +14447,18 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title4",
       "art-99",
       "Artículo 99. Lista única de demanda."
+    ],
+    [
+      "BOE-A-2014-2360",
+      "title4",
+      "art-11",
+      "Artículo 11. Competencias y contenidos de carácter tran"
+    ],
+    [
+      "BOE-A-2013-13722",
+      "title4",
+      "art-9",
+      "Artículo 9. Procedimiento para la tramitación de factur"
     ]
   ],
   "idoneos": [
@@ -16439,6 +16469,24 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title3",
       "art-74",
       "Artículo 74. Dotación económica del Fondo Nacional de E"
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title3",
+      "art-39",
+      "Artículo 39. Secreto de las comunicaciones."
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title3",
+      "art-47",
+      "Artículo 47. Derechos específicos de los usuarios final"
+    ],
+    [
+      "BOE-A-2013-13809",
+      "title5",
+      "art-21",
+      "Artículo 21. Coordinación."
     ]
   ],
   "identificativa": [
@@ -16837,6 +16885,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title4",
       "art-95",
       "Artículo 95. Conjunto de datos."
+    ],
+    [
+      "BOE-A-2014-3329",
+      "title1",
+      "articulo-unico-modificacion-del-texto-refundido-de-la-ley-ge",
+      "Artículo único. Modificación del texto refundido de la "
     ]
   ],
   "idoneo": [
@@ -17289,6 +17343,30 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title10",
       "art-482",
       "Artículo 482. Plazo y contenido de la notificación."
+    ],
+    [
+      "BOE-A-2014-1687",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2014-1687",
+      "title5",
+      "art-21",
+      "Artículo 21. Dispensas."
+    ],
+    [
+      "BOE-A-2014-1687",
+      "title7",
+      "art-29",
+      "Artículo 29. Inspección de buques pesqueros con pabelló"
+    ],
+    [
+      "BOE-A-2014-834",
+      "title2",
+      "art-3",
+      "Artículo 3. Fines y funciones."
     ]
   ],
   "ideologicas": [
@@ -17911,6 +17989,84 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title7",
       "art-92",
       "Artículo 92. Subvenciones a las Entidades locales por s"
+    ],
+    [
+      "BOE-A-2014-834",
+      "title2",
+      "art-1",
+      "Artículo 1. Naturaleza, adscripción y denominación."
+    ],
+    [
+      "BOE-A-2014-834",
+      "title2",
+      "art-2",
+      "Artículo 2. Régimen jurídico."
+    ],
+    [
+      "BOE-A-2014-834",
+      "title3",
+      "art-5",
+      "Artículo 5. El Presidente."
+    ],
+    [
+      "BOE-A-2014-834",
+      "title3",
+      "art-6",
+      "Artículo 6. Consejo de Administración."
+    ],
+    [
+      "BOE-A-2014-834",
+      "title3",
+      "art-7",
+      "Artículo 7. Funciones del Consejo de Administración."
+    ],
+    [
+      "BOE-A-2014-834",
+      "title3",
+      "art-10",
+      "Artículo 10. El Director General."
+    ],
+    [
+      "BOE-A-2014-834",
+      "title4",
+      "art-12",
+      "Artículo 12. La Comisión Consultiva de Ahorro y Eficien"
+    ],
+    [
+      "BOE-A-2014-834",
+      "title6",
+      "art-15",
+      "Artículo 15. Patrimonio y recursos."
+    ],
+    [
+      "BOE-A-2014-834",
+      "title7",
+      "art-16",
+      "Artículo 16. Régimen presupuestario."
+    ],
+    [
+      "BOE-A-2014-834",
+      "title7",
+      "art-17",
+      "Artículo 17. Régimen contable y Control financiero."
+    ],
+    [
+      "BOE-A-2014-834",
+      "title8",
+      "art-19",
+      "Artículo 19. Régimen aplicable en materia de contrataci"
+    ],
+    [
+      "BOE-A-2014-834",
+      "title8",
+      "art-20",
+      "Artículo 20. Medio propio instrumental y servicio técni"
+    ],
+    [
+      "BOE-A-2014-747",
+      "title1",
+      "articulo-octavo-concesion-de-un-credito-extraordinario-en-el",
+      "Artículo octavo. Concesión de un crédito extraordinario"
     ]
   ],
   "idoneas": [
@@ -18291,6 +18447,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title1",
       "articulo-tercero-modificacion-de-la-ley-54-2007-de-28-de-dic",
       "Artículo tercero. Modificación de la Ley 54/2007, de 28"
+    ],
+    [
+      "BOE-A-2014-5738",
+      "title2",
+      "art-3",
+      "Artículo 3. Funciones."
     ]
   ],
   "identifique": [
@@ -19519,6 +19681,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title5",
       "art-23",
       "Artículo 23. Evaluación de la formación: Impacto y efic"
+    ],
+    [
+      "BOE-A-2014-3329",
+      "title1",
+      "articulo-unico-modificacion-del-texto-refundido-de-la-ley-ge",
+      "Artículo único. Modificación del texto refundido de la "
     ]
   ],
   "idiomas": [
@@ -20277,6 +20445,18 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title4",
       "art-106",
       "Artículo 106. Medidas y acciones."
+    ],
+    [
+      "BOE-A-2014-6275",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2014-1218",
+      "title1",
+      "art-5",
+      "Artículo 5. Formadores."
     ]
   ],
   "idea": [
@@ -20473,6 +20653,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-2-2006-de-3-d",
       "Artículo único. Modificación de la Ley Orgánica 2/2006,"
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title3",
+      "art-39",
+      "Artículo 39. Secreto de las comunicaciones."
     ]
   ],
   "identificadores": [
@@ -20715,6 +20901,18 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title1",
       "articulo-segundo-modificacion-del-texto-refundido-de-la-ley-",
       "Artículo segundo. Modificación del texto refundido de l"
+    ],
+    [
+      "BOE-A-2014-7065",
+      "title1",
+      "art-6",
+      "Artículo 6. Confidencialidad."
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title3",
+      "art-53",
+      "Artículo 53. Contratos."
     ]
   ],
   "identificador": [
@@ -21185,6 +21383,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title1",
       "art-7",
       "Artículo 7. Diseño y personalización gráfica."
+    ],
+    [
+      "BOE-A-2014-7065",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "identificables": [
@@ -22669,6 +22873,18 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title2",
       "art-31",
       "Artículo 31. Supervisión y seguimiento del Documento de"
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title3",
+      "art-34",
+      "Artículo 34. Colaboración entre administraciones públic"
+    ],
+    [
+      "BOE-A-2013-13809",
+      "title3",
+      "art-10",
+      "Artículo 10. Metas de rendimiento en materia de segurid"
     ]
   ],
   "identifica": [
@@ -23043,6 +23259,30 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title5",
       "art-249",
       "Artículo 249. Firma del conocimiento de embarque."
+    ],
+    [
+      "BOE-A-2014-7065",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2014-3376",
+      "title3",
+      "art-7",
+      "Artículo 7. Estructura general de los precios voluntari"
+    ],
+    [
+      "BOE-A-2014-3376",
+      "title3",
+      "art-8",
+      "Artículo 8. Determinación de los componentes de la fact"
+    ],
+    [
+      "BOE-A-2014-508",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "identificandose": [
@@ -23385,6 +23625,18 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title11",
       "art-206",
       "Artículo 206. Ejecución de las medidas de investigación"
+    ],
+    [
+      "BOE-A-2014-6084",
+      "title2",
+      "art-11",
+      "Artículo 11. Equipos y materiales."
+    ],
+    [
+      "BOE-A-2013-13727",
+      "title3",
+      "art-7",
+      "Artículo 7. Expropiaciones."
     ]
   ],
   "ideales": [
@@ -23671,6 +23923,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title3",
       "art-12",
       "Artículo 12. Reparación o modificación de instrumentos "
+    ],
+    [
+      "BOE-A-2014-6085",
+      "title1",
+      "art-5",
+      "Artículo 5. Autorización y registro de operadores produ"
     ]
   ],
   "identification": [
@@ -24343,6 +24601,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title6",
       "art-22",
       "Artículo 22. Clasificación de las infracciones."
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title3",
+      "art-39",
+      "Artículo 39. Secreto de las comunicaciones."
     ]
   ],
   "idem": [
@@ -24707,6 +24971,14 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ]
+  ],
+  "idoneidades": [
+    [
+      "BOE-A-2014-7065",
+      "title4",
+      "art-27",
+      "Artículo 27. Acceso a las células y tejidos y condicion"
     ]
   ]
 };

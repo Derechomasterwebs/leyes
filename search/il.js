@@ -627,6 +627,30 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title4",
       "art-157",
       "Artículo 157. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title3",
+      "art-53",
+      "Artículo 53. Contratos."
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title3",
+      "art-54",
+      "Artículo 54. Transparencia y publicación de información"
+    ],
+    [
+      "BOE-A-2014-1525",
+      "title1",
+      "art-3",
+      "Artículo 3. Competencias de la Comisión intersectorial."
+    ],
+    [
+      "BOE-A-2014-1687",
+      "title7",
+      "art-29",
+      "Artículo 29. Inspección de buques pesqueros con pabelló"
     ]
   ],
   "ilegal": [
@@ -2097,6 +2121,12 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title2",
       "art-50",
       "Artículo 50. Operación de aeronaves civiles pilotadas p"
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title3",
+      "art-41",
+      "Artículo 41. Protección de los datos de carácter person"
     ]
   ],
   "ilicito": [
@@ -3609,6 +3639,12 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title5",
       "art-36",
       "Artículo 36. Infracciones graves."
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title3",
+      "art-41",
+      "Artículo 41. Protección de los datos de carácter person"
     ]
   ],
   "ilustrisima": [
@@ -6017,6 +6053,12 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title1",
       "art-2",
       "Artículo 2. Naturaleza y adscripción del Museo Naval y "
+    ],
+    [
+      "BOE-A-2014-2599",
+      "title7",
+      "art-38",
+      "Artículo 38. Biblioteca."
     ]
   ],
   "ilesas": [
@@ -6267,6 +6309,12 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title4",
       "art-29",
       "Artículo 29. Funciones de la Presidencia."
+    ],
+    [
+      "BOE-A-2014-2599",
+      "title3",
+      "art-13",
+      "Artículo 13. Derechos de los Académicos y Académicas."
     ]
   ],
   "ilusoria": [

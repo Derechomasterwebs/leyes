@@ -308,5 +308,19 @@ window.BOE_SEARCH_SHARDS["cp"] = {
       "art-6",
       "Artículo 6. Cálculo de los precios de los términos de p"
     ]
+  ],
+  "cph": [
+    [
+      "BOE-A-2014-3376",
+      "title3",
+      "art-7",
+      "Artículo 7. Estructura general de los precios voluntari"
+    ],
+    [
+      "BOE-A-2014-3376",
+      "title3",
+      "art-9",
+      "Artículo 9. Determinación del coste de producción de la"
+    ]
   ]
 };

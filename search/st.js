@@ -697,6 +697,78 @@ window.BOE_SEARCH_SHARDS["st"] = {
       "title2",
       "art-9",
       "Artículo 9. Expedición de certificados médicos."
+    ],
+    [
+      "BOE-A-2014-1687",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2014-1687",
+      "title1",
+      "art-3",
+      "Artículo 3. Condiciones para el ejercicio de la activid"
+    ],
+    [
+      "BOE-A-2014-1687",
+      "title2",
+      "art-6",
+      "Artículo 6. Patrón de altura."
+    ],
+    [
+      "BOE-A-2014-1687",
+      "title2",
+      "art-7",
+      "Artículo 7. Patrón de litoral."
+    ],
+    [
+      "BOE-A-2014-1687",
+      "title2",
+      "art-11",
+      "Artículo 11. Mecánico naval."
+    ],
+    [
+      "BOE-A-2014-1687",
+      "title4",
+      "art-14",
+      "Artículo 14. Calidad de la formación."
+    ],
+    [
+      "BOE-A-2014-1687",
+      "title4",
+      "art-17",
+      "Artículo 17. Simuladores."
+    ],
+    [
+      "BOE-A-2014-1687",
+      "title5",
+      "art-18",
+      "Artículo 18. Títulos profesionales."
+    ],
+    [
+      "BOE-A-2014-1687",
+      "title6",
+      "art-25",
+      "Artículo 25. Normas generales para el reconocimiento de"
+    ],
+    [
+      "BOE-A-2014-1687",
+      "title7",
+      "art-29",
+      "Artículo 29. Inspección de buques pesqueros con pabelló"
+    ],
+    [
+      "BOE-A-2013-13808",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2013-13808",
+      "title1",
+      "art-19",
+      "Artículo 19. Enrole en categoría superior."
     ]
   ],
   "stop": [
@@ -911,6 +983,28 @@ window.BOE_SEARCH_SHARDS["st"] = {
       "title9",
       "art-36",
       "Artículo 36. Refrendo del certificado de conformidad."
+    ]
+  ],
+  "streptococcus": [
+    [
+      "BOE-A-2014-4515",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2014-4515",
+      "title1",
+      "art-5",
+      "Artículo 5. Adiciones esenciales y facultativas."
+    ]
+  ],
+  "stcwf": [
+    [
+      "BOE-A-2014-1687",
+      "title2",
+      "art-8",
+      "Artículo 8. Patrón Costero Polivalente."
     ]
   ]
 };

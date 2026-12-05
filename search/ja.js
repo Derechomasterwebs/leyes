@@ -1425,6 +1425,12 @@ window.BOE_SEARCH_SHARDS["ja"] = {
       "title1",
       "art-10",
       "Artículo 10. Prácticas permitidas en las diferentes cat"
+    ],
+    [
+      "BOE-A-2014-4515",
+      "title1",
+      "art-4",
+      "Artículo 4. Materias primas."
     ]
   ],
   "jabon": [
@@ -1941,6 +1947,14 @@ window.BOE_SEARCH_SHARDS["ja"] = {
       "title18",
       "art-2-14",
       "Artículo 2. Definiciones."
+    ]
+  ],
+  "jat": [
+    [
+      "BOE-A-2013-13767",
+      "title3",
+      "art-11",
+      "Artículo 11. Cálculo de la retribución base."
     ]
   ]
 };

@@ -30,5 +30,13 @@ window.BOE_SEARCH_SHARDS["hy"] = {
       "articulo-octavo-modificacion-del-reglamento-tecnico-de-distr",
       "Artículo octavo. Modificación del Reglamento técnico de"
     ]
+  ],
+  "hygia": [
+    [
+      "BOE-A-2014-2599",
+      "title2",
+      "art-4",
+      "Artículo 4. Emblemas y distintivos."
+    ]
   ]
 };

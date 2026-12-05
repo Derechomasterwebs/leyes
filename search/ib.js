@@ -437,6 +437,30 @@ window.BOE_SEARCH_SHARDS["ib"] = {
       "title1",
       "art-3",
       "Artículo 3. Modificación del título IV de la Ley 34/199"
+    ],
+    [
+      "BOE-A-2014-3376",
+      "title3",
+      "art-12",
+      "Artículo 12. Determinación del término de otros costes "
+    ],
+    [
+      "BOE-A-2014-3376",
+      "title7",
+      "art-24",
+      "Artículo 24. Metodología para la fijación de la retribu"
+    ],
+    [
+      "BOE-A-2013-13724",
+      "title1",
+      "art-1",
+      "Artículo 1. Determinación del coste de producción de en"
+    ],
+    [
+      "BOE-A-2013-13724",
+      "title1",
+      "art-2",
+      "Artículo 2. Mecanismo de cobertura de los comercializad"
     ]
   ],
   "ibericas": [
@@ -1163,6 +1187,12 @@ window.BOE_SEARCH_SHARDS["ib"] = {
       "title2",
       "art-6",
       "Artículo 6. Comité de selección."
+    ],
+    [
+      "BOE-A-2014-2599",
+      "title8",
+      "art-43",
+      "Artículo 43. Relaciones científicas, técnicas y cultura"
     ]
   ],
   "iberoamericana": [
@@ -1249,6 +1279,12 @@ window.BOE_SEARCH_SHARDS["ib"] = {
       "title1",
       "articulo-segundo-modificacion-del-real-decreto-1460-2009-de-",
       "Artículo segundo. Modificación del Real Decreto 1460/20"
+    ],
+    [
+      "BOE-A-2014-2599",
+      "title2",
+      "art-3",
+      "Artículo 3. Fines."
     ]
   ],
   "iberoamericanas": [
@@ -1481,6 +1517,12 @@ window.BOE_SEARCH_SHARDS["ib"] = {
       "title1",
       "art-11",
       "Artículo 11. Control oficial y mapas epidemiológicos de"
+    ],
+    [
+      "BOE-A-2013-13767",
+      "title3",
+      "art-11",
+      "Artículo 11. Cálculo de la retribución base."
     ]
   ],
   "ibr4": [
@@ -1541,6 +1583,44 @@ window.BOE_SEARCH_SHARDS["ib"] = {
       "title1",
       "art-9",
       "Artículo 9. Métodos analíticos."
+    ]
+  ],
+  "ibo": [
+    [
+      "BOE-A-2013-13767",
+      "title3",
+      "art-11",
+      "Artículo 11. Cálculo de la retribución base."
+    ]
+  ],
+  "ibase": [
+    [
+      "BOE-A-2013-13767",
+      "title3",
+      "art-11",
+      "Artículo 11. Cálculo de la retribución base."
+    ],
+    [
+      "BOE-A-2013-13767",
+      "title3",
+      "art-15",
+      "Artículo 15. Extensión de la vida útil de las instalaci"
+    ]
+  ],
+  "ibbt": [
+    [
+      "BOE-A-2013-13767",
+      "title3",
+      "art-11",
+      "Artículo 11. Cálculo de la retribución base."
+    ]
+  ],
+  "ibat": [
+    [
+      "BOE-A-2013-13767",
+      "title3",
+      "art-11",
+      "Artículo 11. Cálculo de la retribución base."
     ]
   ]
 };

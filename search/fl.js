@@ -835,6 +835,12 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title2",
       "art-35",
       "Artículo 35. Información suministrada."
+    ],
+    [
+      "BOE-A-2013-13808",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "flotante": [
@@ -1047,6 +1053,24 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title9",
       "art-459",
       "Artículo 459. Deber de aviso en la póliza flotante."
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title8",
+      "art-76",
+      "Artículo 76. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title8",
+      "art-77",
+      "Artículo 77. Infracciones graves."
+    ],
+    [
+      "BOE-A-2014-1687",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "fletes": [
@@ -3321,6 +3345,18 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title3",
       "art-10",
       "Artículo 10. Formación programada por las empresas."
+    ],
+    [
+      "BOE-A-2014-3372",
+      "title2",
+      "art-6",
+      "Artículo 6. Facultades y deber de colaboración en la re"
+    ],
+    [
+      "BOE-A-2014-508",
+      "title4",
+      "art-14",
+      "Artículo 14. Director de Coordinación."
     ]
   ],
   "flexible": [
@@ -3869,6 +3905,12 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title2",
       "art-53",
       "Artículo 53. Modificación de la Ley 21/2003, de 7 de ju"
+    ],
+    [
+      "BOE-A-2014-2360",
+      "title4",
+      "art-12",
+      "Artículo 12. Organización y metodología de estas enseña"
     ]
   ],
   "flora": [
@@ -6911,6 +6953,12 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title1",
       "art-2",
       "Artículo 2. Modificación del Reglamento."
+    ],
+    [
+      "BOE-A-2014-6525",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación del Reglamento."
     ]
   ],
   "fletadores": [
@@ -8041,6 +8089,18 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title2",
       "art-33",
       "Artículo 33. Reconocimiento del peso en rosca."
+    ],
+    [
+      "BOE-A-2014-1687",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2013-13808",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "fluido": [
@@ -8931,6 +8991,12 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title7",
       "art-10-3",
       "Artículo 10. Aptitud."
+    ],
+    [
+      "BOE-A-2014-3329",
+      "title1",
+      "articulo-unico-modificacion-del-texto-refundido-de-la-ley-ge",
+      "Artículo único. Modificación del texto refundido de la "
     ]
   ],
   "fluctuacion": [
@@ -9527,6 +9593,12 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title7",
       "art-92",
       "Artículo 92. Subvenciones a las Entidades locales por s"
+    ],
+    [
+      "BOE-A-2013-13808",
+      "title1",
+      "art-15",
+      "Artículo 15. Reglas sobre buques que practican diferent"
     ]
   ],
   "flojamente": [
@@ -10687,11 +10759,23 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title1",
       "art-4",
       "Artículo 4. Medidas y accesorios de la bandera de Españ"
+    ],
+    [
+      "BOE-A-2014-6525",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación del Reglamento."
     ]
   ],
   "florones": [
     [
       "BOE-A-2015-11729",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación del Reglamento."
+    ],
+    [
+      "BOE-A-2014-6525",
       "title1",
       "art-2",
       "Artículo 2. Modificación del Reglamento."
@@ -10729,6 +10813,14 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title5",
       "art-276",
       "Artículo 276. Venta del buque."
+    ]
+  ],
+  "florales": [
+    [
+      "BOE-A-2014-2360",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ]
 };

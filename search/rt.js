@@ -399,6 +399,32 @@ window.BOE_SEARCH_SHARDS["rt"] = {
       "title1",
       "articulo-unico-modificacion-del-real-decreto-216-2014-de-28-",
       "Artículo único. Modificación del Real Decreto 216/2014,"
+    ],
+    [
+      "BOE-A-2014-3376",
+      "title7",
+      "art-23",
+      "Artículo 23. Facturación de los costes de comercializac"
+    ],
+    [
+      "BOE-A-2014-3376",
+      "title7",
+      "art-24",
+      "Artículo 24. Metodología para la fijación de la retribu"
+    ],
+    [
+      "BOE-A-2014-3376",
+      "title7",
+      "art-26",
+      "Artículo 26. Revisión de los costes de comercialización"
+    ]
+  ],
+  "rta": [
+    [
+      "BOE-A-2013-13767",
+      "title3",
+      "art-13",
+      "Artículo 13. Cálculo del término de retribución por otr"
     ]
   ]
 };

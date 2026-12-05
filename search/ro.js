@@ -555,6 +555,18 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title4",
       "art-159",
       "Artículo 159. Embarque y desembarque."
+    ],
+    [
+      "BOE-A-2014-1687",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2014-747",
+      "title1",
+      "articulo-quinto-modificacion-del-texto-refundido-de-la-ley-d",
+      "Artículo quinto. Modificación del texto refundido de la"
     ]
   ],
   "rojo": [
@@ -812,6 +824,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
     ],
     [
       "BOE-A-2015-11729",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación del Reglamento."
+    ],
+    [
+      "BOE-A-2014-6525",
       "title1",
       "art-2",
       "Artículo 2. Modificación del Reglamento."
@@ -1219,6 +1237,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title2",
       "art-18",
       "Artículo 18. Despacho de buques."
+    ],
+    [
+      "BOE-A-2014-5738",
+      "title2",
+      "art-5",
+      "Artículo 5. Composición del Pleno."
     ]
   ],
   "roles": [
@@ -1364,6 +1388,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
     ],
     [
       "BOE-A-2015-11729",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación del Reglamento."
+    ],
+    [
+      "BOE-A-2014-6525",
       "title1",
       "art-2",
       "Artículo 2. Modificación del Reglamento."
@@ -1629,6 +1659,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title2",
       "art-10",
       "Artículo 10. El Consejo Asesor de Asistencia a las Víct"
+    ],
+    [
+      "BOE-A-2014-5738",
+      "title2",
+      "art-5",
+      "Artículo 5. Composición del Pleno."
     ]
   ],
   "robo": [
@@ -2547,6 +2583,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title1",
       "art-6",
       "Artículo 6. Organización y funcionamiento."
+    ],
+    [
+      "BOE-A-2014-458",
+      "title2",
+      "art-14",
+      "Artículo 14. Composición y organización."
     ]
   ],
   "rotulacion": [
@@ -3809,6 +3851,24 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title2",
       "articulo-segundo-modificacion-de-la-ley-38-2015-de-29-de-sep",
       "Artículo segundo. Modificación de la Ley 38/2015, de 29"
+    ],
+    [
+      "BOE-A-2014-747",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-39-2003-de-17-de-nov",
+      "Artículo primero. Modificación de la Ley 39/2003, de 17"
+    ],
+    [
+      "BOE-A-2014-747",
+      "title1",
+      "articulo-segundo-modificacion-de-la-ley-28-2006-de-18-de-jul",
+      "Artículo segundo. Modificación de la Ley 28/2006, de 18"
+    ],
+    [
+      "BOE-A-2013-13727",
+      "title7",
+      "art-34",
+      "Artículo 34. Afectación del importe de las tasas y los "
     ]
   ],
   "rodado": [
@@ -4555,6 +4615,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2014-1218",
+      "title1",
+      "art-2",
+      "Artículo 2. Certificados de profesionalidad que se esta"
     ]
   ],
   "roj": [
@@ -4771,6 +4837,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title4",
       "articulo-sexto-modificacion-de-la-ley-45-1999-de-29-de-novie",
       "Artículo sexto. Modificación de la Ley 45/1999, de 29 d"
+    ],
+    [
+      "BOE-A-2014-3329",
+      "title1",
+      "articulo-unico-modificacion-del-texto-refundido-de-la-ley-ge",
+      "Artículo único. Modificación del texto refundido de la "
     ]
   ],
   "robustos": [
@@ -4805,6 +4877,30 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title8",
       "articulo-decimosexto-modificacion-del-texto-refundido-de-la-",
       "Artículo decimosexto. Modificación del texto refundido "
+    ],
+    [
+      "BOE-A-2014-3329",
+      "title1",
+      "articulo-unico-modificacion-del-texto-refundido-de-la-ley-ge",
+      "Artículo único. Modificación del texto refundido de la "
+    ],
+    [
+      "BOE-A-2013-13767",
+      "title3",
+      "art-11",
+      "Artículo 11. Cálculo de la retribución base."
+    ],
+    [
+      "BOE-A-2013-13767",
+      "title3",
+      "art-12",
+      "Artículo 12. Cálculo del término de retribución por inv"
+    ],
+    [
+      "BOE-A-2013-13767",
+      "title3",
+      "art-15",
+      "Artículo 15. Extensión de la vida útil de las instalaci"
     ]
   ],
   "rodada": [
@@ -5947,6 +6043,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title1",
       "art-11",
       "Artículo 11. Arbitrio sobre Importaciones y Entregas de"
+    ],
+    [
+      "BOE-A-2014-3251",
+      "title1",
+      "art-2",
+      "Artículo 2. Indicaciones facultativas para la categoría"
     ]
   ],
   "rovellones": [
@@ -6583,6 +6685,18 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title2",
       "art-6",
       "Artículo 6. Símbolos."
+    ],
+    [
+      "BOE-A-2014-3251",
+      "title1",
+      "art-2",
+      "Artículo 2. Indicaciones facultativas para la categoría"
+    ],
+    [
+      "BOE-A-2014-3251",
+      "title1",
+      "art-3",
+      "Artículo 3. Normas complementarias para la producción, "
     ]
   ],
   "rodeen": [
@@ -6737,6 +6851,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title6",
       "art-67",
       "Artículo 67."
+    ],
+    [
+      "BOE-A-2014-1687",
+      "title4",
+      "art-17",
+      "Artículo 17. Simuladores."
     ]
   ],
   "rouladas": [
@@ -6929,6 +7049,18 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2014-1687",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2013-13808",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "robada": [
@@ -7123,6 +7255,60 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title3",
       "art-6",
       "Artículo 6. Disponibilidad y colocación."
+    ]
+  ],
+  "rones": [
+    [
+      "BOE-A-2014-3251",
+      "title1",
+      "art-2",
+      "Artículo 2. Indicaciones facultativas para la categoría"
+    ]
+  ],
+  "rotd": [
+    [
+      "BOE-A-2013-13767",
+      "title3",
+      "art-10",
+      "Artículo 10. Retribución anual de la actividad de distr"
+    ],
+    [
+      "BOE-A-2013-13767",
+      "title3",
+      "art-13",
+      "Artículo 13. Cálculo del término de retribución por otr"
+    ]
+  ],
+  "romat": [
+    [
+      "BOE-A-2013-13767",
+      "title3",
+      "art-11",
+      "Artículo 11. Cálculo de la retribución base."
+    ]
+  ],
+  "rombt": [
+    [
+      "BOE-A-2013-13767",
+      "title3",
+      "art-11",
+      "Artículo 11. Cálculo de la retribución base."
+    ]
+  ],
+  "rombasei": [
+    [
+      "BOE-A-2013-13767",
+      "title3",
+      "art-11",
+      "Artículo 11. Cálculo de la retribución base."
+    ]
+  ],
+  "romnlae": [
+    [
+      "BOE-A-2013-13767",
+      "title3",
+      "art-11",
+      "Artículo 11. Cálculo de la retribución base."
     ]
   ]
 };

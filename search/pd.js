@@ -53,6 +53,20 @@ window.BOE_SEARCH_SHARDS["pd"] = {
       "title3",
       "art-17",
       "Artículo 17. Documentos originales en soporte informáti"
+    ],
+    [
+      "BOE-A-2014-458",
+      "title2",
+      "art-12",
+      "Artículo 12. Aprobación y publicación del listado de em"
+    ]
+  ],
+  "pdj": [
+    [
+      "BOE-A-2014-3376",
+      "title3",
+      "art-8",
+      "Artículo 8. Determinación de los componentes de la fact"
     ]
   ]
 };

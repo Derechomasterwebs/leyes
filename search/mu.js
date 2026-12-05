@@ -355,6 +355,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-3",
       "Artículo 3. Lugares para efectuar el desembarque o desc"
+    ],
+    [
+      "BOE-A-2014-747",
+      "title1",
+      "articulo-quinto-modificacion-del-texto-refundido-de-la-ley-d",
+      "Artículo quinto. Modificación del texto refundido de la"
     ]
   ],
   "municipal": [
@@ -5825,6 +5831,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2014-5399",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "municipio": [
@@ -8949,6 +8961,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-42-2007-de-13-de-dicie",
       "Artículo único. Modificación de la Ley 42/2007, de 13 d"
+    ],
+    [
+      "BOE-A-2014-6436",
+      "title1",
+      "art-4",
+      "Articulo 4. Obligaciones de los operadores."
     ]
   ],
   "muladares": [
@@ -10023,6 +10041,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title4",
       "art-15",
       "Artículo 15. Programa de control de partidas."
+    ],
+    [
+      "BOE-A-2014-6084",
+      "title2",
+      "art-21",
+      "Artículo 21. Inspecciones periódicas de las instalacion"
     ]
   ],
   "muestre": [
@@ -10355,6 +10379,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title2",
       "art-5",
       "Artículo 5. Indicaciones de magnitud en los instrumento"
+    ],
+    [
+      "BOE-A-2014-3372",
+      "title7",
+      "art-45",
+      "Artículo 45. Contabilidad de la Autoridad Independiente"
     ]
   ],
   "multidisciplinar": [
@@ -10801,6 +10831,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title4",
       "art-27",
       "Artículo 27. Comisiones de carácter técnico."
+    ],
+    [
+      "BOE-A-2014-2599",
+      "title4",
+      "art-29",
+      "Artículo 29. Composición y funciones de las Comisiones "
     ]
   ],
   "multilingues": [
@@ -15865,6 +15901,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title9",
       "art-415",
       "Artículo 415. Seguro múltiple."
+    ],
+    [
+      "BOE-A-2013-13809",
+      "title1",
+      "art-4",
+      "Artículo 4. Proveedores de productos y servicios aeroná"
     ]
   ],
   "muerte": [
@@ -24011,6 +24053,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title5",
       "art-204",
       "Artículo 204. Fletamento por tiempo y por viaje."
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title6",
+      "art-68",
+      "Artículo 68. Competencias de la Administración General "
     ]
   ],
   "mutua": [
@@ -28447,6 +28495,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title7",
       "art-79",
       "Artículo 79. Participación de los municipios en los tri"
+    ],
+    [
+      "BOE-A-2014-3376",
+      "title3",
+      "art-8",
+      "Artículo 8. Determinación de los componentes de la fact"
     ]
   ],
   "multiplo": [
@@ -31285,6 +31339,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-19-1994-de-6-de-julio-",
       "Artículo único. Modificación de la Ley 19/1994, de 6 de"
+    ],
+    [
+      "BOE-A-2014-7069",
+      "title1",
+      "art-2",
+      "Artículo 2. Asignaturas que constituyen el currículo."
     ]
   ],
   "municipalizacion": [
@@ -32709,6 +32769,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title3",
       "art-60",
       "Artículo 60. Naturaleza e identificación del buque."
+    ],
+    [
+      "BOE-A-2014-2360",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "mutualista": [
@@ -34405,6 +34471,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title7",
       "art-79",
       "Artículo 79. Participación de los municipios en los tri"
+    ],
+    [
+      "BOE-A-2014-6275",
+      "title4",
+      "art-11",
+      "Artículo 11. Umbrales indicativos de patrimonio familia"
     ]
   ],
   "mueran": [
@@ -34553,6 +34625,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title8",
       "art-399",
       "Artículo 399. Límites especiales."
+    ],
+    [
+      "BOE-A-2013-13767",
+      "title3",
+      "art-15",
+      "Artículo 15. Extensión de la vida útil de las instalaci"
     ]
   ],
   "multiplicadores": [
@@ -37737,6 +37815,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title4",
       "art-11",
       "Artículo 11. Umbrales indicativos de patrimonio familia"
+    ],
+    [
+      "BOE-A-2014-6275",
+      "title4",
+      "art-11",
+      "Artículo 11. Umbrales indicativos de patrimonio familia"
     ]
   ],
   "mutilados": [
@@ -40097,6 +40181,18 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-6",
       "Artículo 6. Funcionamiento."
+    ],
+    [
+      "BOE-A-2014-458",
+      "title1",
+      "art-3",
+      "Artículo 3. Composición."
+    ],
+    [
+      "BOE-A-2014-458",
+      "title2",
+      "art-14",
+      "Artículo 14. Composición y organización."
     ]
   ],
   "musculatura": [
@@ -41519,6 +41615,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title2",
       "art-21",
       "Artículo 21. Marcas en la obra muerta del buque."
+    ],
+    [
+      "BOE-A-2014-7065",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "muda": [

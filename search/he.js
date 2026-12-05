@@ -4915,6 +4915,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title1",
       "art-8",
       "Artículo 8. Funciones del Presidente y del Pleno del Re"
+    ],
+    [
+      "BOE-A-2014-2599",
+      "title5",
+      "art-31",
+      "Artículo 31. Fondos económicos."
     ]
   ],
   "helipuertos": [
@@ -7717,6 +7723,24 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title4",
       "art-92",
       "Artículo 92. Creación y naturaleza."
+    ],
+    [
+      "BOE-A-2014-3376",
+      "title3",
+      "art-8",
+      "Artículo 8. Determinación de los componentes de la fact"
+    ],
+    [
+      "BOE-A-2014-3376",
+      "title6",
+      "art-20",
+      "Artículo 20. Obligaciones de información."
+    ],
+    [
+      "BOE-A-2013-13767",
+      "title2",
+      "art-9",
+      "Artículo 9. Herramientas regulatorias para el cálculo d"
     ]
   ],
   "herencia": [
@@ -9555,6 +9579,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title5",
       "art-101",
       "Artículo 101. Requisitos para la transmisión a España d"
+    ],
+    [
+      "BOE-A-2014-6275",
+      "title4",
+      "art-10",
+      "Artículo 10. Deducciones de la renta familiar."
     ]
   ],
   "hepatitis": [
@@ -9881,6 +9911,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title2",
       "art-4",
       "Artículo 4. Modificación de la Ley 35/2006, de 28 de no"
+    ],
+    [
+      "BOE-A-2014-6275",
+      "title4",
+      "art-10",
+      "Artículo 10. Deducciones de la renta familiar."
     ]
   ],
   "heligoland": [
@@ -13643,6 +13679,18 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title1",
       "art-10",
       "Artículo 10. Dirección General de Salud Pública, Calida"
+    ],
+    [
+      "BOE-A-2014-7065",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2014-6277",
+      "title3",
+      "art-11",
+      "Artículo 11. Trazabilidad."
     ]
   ],
   "he1": [
@@ -15381,6 +15429,18 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title1",
       "art-3",
       "Artículo 3. Documentos a adjuntar a la solicitud."
+    ],
+    [
+      "BOE-A-2014-7065",
+      "title2",
+      "art-7",
+      "Artículo 7. Donación y obtención de células y tejidos e"
+    ],
+    [
+      "BOE-A-2014-7065",
+      "title5",
+      "art-31",
+      "Artículo 31. Registro de donantes de progenitores hemat"
     ]
   ],
   "hexano": [

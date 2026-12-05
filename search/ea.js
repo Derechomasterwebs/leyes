@@ -276,5 +276,13 @@ window.BOE_SEARCH_SHARDS["ea"] = {
       "art-41",
       "Artículo 41. Cuotas."
     ]
+  ],
+  "easp": [
+    [
+      "BOE-A-2013-13809",
+      "title6",
+      "art-25",
+      "Artículo 25. Seguimiento del cumplimiento de la polític"
+    ]
   ]
 };

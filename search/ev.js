@@ -559,6 +559,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title2",
       "art-52",
       "Artículo 52. Modificación de la ley 13/1996, de 30 de d"
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title3",
+      "art-35",
+      "Artículo 35. Mecanismos de colaboración entre el Minist"
     ]
   ],
   "evaluacion": [
@@ -3333,6 +3339,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title6",
       "art-66",
       "Artículo 66. Equipamiento en relación con los efluentes"
+    ],
+    [
+      "BOE-A-2014-2489",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
     ]
   ],
   "evaluar": [
@@ -7397,6 +7409,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-43-2003-de-21-de-novie",
       "Artículo único. Modificación de la Ley 43/2003, de 21 d"
+    ],
+    [
+      "BOE-A-2014-1687",
+      "title7",
+      "art-29",
+      "Artículo 29. Inspección de buques pesqueros con pabelló"
     ]
   ],
   "evaluara": [
@@ -10683,6 +10701,18 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title2",
       "art-50",
       "Artículo 50. Operación de aeronaves civiles pilotadas p"
+    ],
+    [
+      "BOE-A-2014-7065",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2014-7065",
+      "title5",
+      "art-35",
+      "Artículo 35. Sistema de biovigilancia."
     ]
   ],
   "evaluado": [
@@ -11405,6 +11435,36 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title2",
       "art-6",
       "Artículo 6. Actividad docente e investigadora."
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title4",
+      "art-57",
+      "Artículo 57. Evaluación de la conformidad."
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title4",
+      "art-58",
+      "Artículo 58. Reconocimiento mutuo."
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title8",
+      "art-76",
+      "Artículo 76. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title8",
+      "art-77",
+      "Artículo 77. Infracciones graves."
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title8",
+      "art-82",
+      "Artículo 82. Medidas cautelares en el procedimiento san"
     ]
   ],
   "evaluativo": [
@@ -13153,6 +13213,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title2",
       "art-15",
       "Artículo 15. Garantías en el ejercicio de las funciones"
+    ],
+    [
+      "BOE-A-2014-7065",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "evaluaran": [
@@ -15133,6 +15199,18 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title1",
       "art-3",
       "Artículo 3. Contenido del marco nacional de desarrollo "
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title3",
+      "art-53",
+      "Artículo 53. Contratos."
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title3",
+      "art-54",
+      "Artículo 54. Transparencia y publicación de información"
     ]
   ],
   "evaluada": [
@@ -15459,6 +15537,24 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title9",
       "art-4-5",
       "Artículo 4. Modificación del software."
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title8",
+      "art-76",
+      "Artículo 76. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title8",
+      "art-77",
+      "Artículo 77. Infracciones graves."
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title8",
+      "art-82",
+      "Artículo 82. Medidas cautelares en el procedimiento san"
     ]
   ],
   "evita": [
@@ -16297,6 +16393,24 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title4",
       "art-29",
       "Artículo 29. Actuaciones previas y expediente sancionad"
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title1",
+      "art-4",
+      "Artículo 4. Servicios de telecomunicaciones para la def"
+    ],
+    [
+      "BOE-A-2013-13767",
+      "title2",
+      "art-9",
+      "Artículo 9. Herramientas regulatorias para el cálculo d"
+    ],
+    [
+      "BOE-A-2013-13767",
+      "title4",
+      "art-16",
+      "Artículo 16. Planes de inversión y autorización del vol"
     ]
   ],
   "evaluadas": [
@@ -17035,6 +17149,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title1",
       "art-3",
       "Artículo 3. Información que se publicará a través de la"
+    ],
+    [
+      "BOE-A-2013-13727",
+      "title4",
+      "art-16",
+      "Artículo 16. Competencias del Consejo de Administración"
     ]
   ],
   "evacuara": [
@@ -18423,6 +18543,24 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title3",
       "art-17",
       "Artículo 17. Obstáculos a la resolubilidad de entidades"
+    ],
+    [
+      "BOE-A-2014-6085",
+      "title1",
+      "art-7",
+      "Artículo 7. Laboratorios."
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title3",
+      "art-41",
+      "Artículo 41. Protección de los datos de carácter person"
+    ],
+    [
+      "BOE-A-2013-13809",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "evitarla": [
@@ -20009,6 +20147,18 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title6",
       "art-22",
       "Artículo 22. Situación de riesgo durante el embarazo o "
+    ],
+    [
+      "BOE-A-2014-1054",
+      "title1",
+      "art-3",
+      "Artículo 3. Disposiciones generales sobre la competenci"
+    ],
+    [
+      "BOE-A-2014-1054",
+      "title1",
+      "art-9-bis",
+      "Artículo 9 bis. Registro de permanencia de los animales"
     ]
   ],
   "evidencias": [
@@ -20981,6 +21131,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-3-2013-de-20-",
       "Artículo único. Modificación de la Ley Orgánica 3/2013,"
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title5",
+      "art-66",
+      "Artículo 66. Neutralidad tecnológica y de servicios en "
     ]
   ],
   "evacuen": [
@@ -21645,6 +21801,18 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title2",
       "articulo-segundo-modificacion-de-la-ley-38-2015-de-29-de-sep",
       "Artículo segundo. Modificación de la Ley 38/2015, de 29"
+    ],
+    [
+      "BOE-A-2014-3372",
+      "title2",
+      "art-5",
+      "Artículo 5. Programación y evaluación externa."
+    ],
+    [
+      "BOE-A-2014-1687",
+      "title4",
+      "art-14",
+      "Artículo 14. Calidad de la formación."
     ]
   ],
   "evaluarlos": [
@@ -22027,6 +22195,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-de-enjuiciamiento-crim",
       "Artículo único. Modificación de la Ley de Enjuiciamient"
+    ],
+    [
+      "BOE-A-2013-13809",
+      "title3",
+      "art-10",
+      "Artículo 10. Metas de rendimiento en materia de segurid"
     ]
   ],
   "evacue": [
@@ -23879,6 +24053,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title10",
       "art-109",
       "Artículo 109. Protección activa del dominio público rad"
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title5",
+      "art-65",
+      "Artículo 65. Protección activa del dominio público radi"
     ]
   ],
   "evidenciado": [

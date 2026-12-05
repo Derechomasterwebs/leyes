@@ -5115,6 +5115,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title1",
       "art-9",
       "Artículo 9. Derechos y deberes de los estudiantes en pr"
+    ],
+    [
+      "BOE-A-2014-2489",
+      "title1",
+      "art-7",
+      "Artículo 7. Financiación de las actividades del Plan Ge"
     ]
   ],
   "bolsas": [
@@ -5819,6 +5825,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title3",
       "art-5",
       "Artículo 5. Requisitos de la información alimentaria ob"
+    ],
+    [
+      "BOE-A-2014-2489",
+      "title1",
+      "art-7",
+      "Artículo 7. Financiación de las actividades del Plan Ge"
     ]
   ],
   "bonificacion": [
@@ -7509,6 +7521,24 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title2",
       "art-11",
       "Artículo 11. Extinción y prescripción."
+    ],
+    [
+      "BOE-A-2014-3376",
+      "title3",
+      "art-8",
+      "Artículo 8. Determinación de los componentes de la fact"
+    ],
+    [
+      "BOE-A-2014-3376",
+      "title5",
+      "art-16",
+      "Artículo 16. Precio de la tarifa de último recurso para"
+    ],
+    [
+      "BOE-A-2014-3376",
+      "title6",
+      "art-20",
+      "Artículo 20. Obligaciones de información."
     ]
   ],
   "botanicos": [
@@ -8605,6 +8635,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title4",
       "art-44",
       "Artículo 44. Funciones."
+    ],
+    [
+      "BOE-A-2014-3372",
+      "title3",
+      "art-22",
+      "Artículo 22. Elaboración y emisión de opiniones por la "
     ]
   ],
   "borrara": [
@@ -8987,6 +9023,18 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title2",
       "art-10",
       "Artículo 10. Determinación del límite máximo de residuo"
+    ],
+    [
+      "BOE-A-2014-2599",
+      "title4",
+      "art-22",
+      "Artículo 22. Vicesecretaría."
+    ],
+    [
+      "BOE-A-2014-458",
+      "title2",
+      "art-15",
+      "Artículo 15. Estructura y funcionamiento."
     ]
   ],
   "bonificara": [
@@ -9477,6 +9525,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title1",
       "art-8",
       "Artículo 8. Cálculo del Canon."
+    ],
+    [
+      "BOE-A-2014-1218",
+      "title1",
+      "art-2",
+      "Artículo 2. Certificados de profesionalidad que se esta"
     ]
   ],
   "bonald": [
@@ -9755,6 +9809,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title3",
       "art-25",
       "Artículo 25. Incentivos fiscales por inversión de benef"
+    ],
+    [
+      "BOE-A-2014-747",
+      "title1",
+      "articulo-cuarto-modificacion-de-la-ley-17-2012-de-27-de-dici",
+      "Artículo cuarto. Modificación de la Ley 17/2012, de 27 "
     ]
   ],
   "bombones": [
@@ -9941,6 +10001,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title1",
       "articulo-quinto-modificacion-de-la-ley-12-2001-de-9-de-julio",
       "Artículo quinto. Modificación de la Ley 12/2001, de 9 d"
+    ],
+    [
+      "BOE-A-2014-747",
+      "title1",
+      "articulo-cuarto-modificacion-de-la-ley-17-2012-de-27-de-dici",
+      "Artículo cuarto. Modificación de la Ley 17/2012, de 27 "
     ]
   ],
   "bomberos": [
@@ -11587,6 +11653,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title1",
       "art-10",
       "Artículo 10. Solicitudes."
+    ],
+    [
+      "BOE-A-2014-3376",
+      "title3",
+      "art-5",
+      "Artículo 5. Definición y condiciones de aplicación de l"
     ]
   ],
   "bovino": [
@@ -11935,6 +12007,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title3",
       "art-93",
       "Artículo 93. Insignias."
+    ],
+    [
+      "BOE-A-2014-3329",
+      "title1",
+      "articulo-unico-modificacion-del-texto-refundido-de-la-ley-ge",
+      "Artículo único. Modificación del texto refundido de la "
     ]
   ],
   "bodegas": [
@@ -12687,6 +12765,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title4",
       "art-107",
       "Artículo 107. Bonificación por la contratación de perso"
+    ],
+    [
+      "BOE-A-2014-747",
+      "title1",
+      "articulo-cuarto-modificacion-de-la-ley-17-2012-de-27-de-dici",
+      "Artículo cuarto. Modificación de la Ley 17/2012, de 27 "
     ]
   ],
   "bolonia": [
@@ -13455,6 +13539,18 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title1",
       "art-2",
       "Artículo 2. Modificación del Reglamento."
+    ],
+    [
+      "BOE-A-2014-6525",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación del Reglamento."
+    ],
+    [
+      "BOE-A-2014-6476",
+      "title1",
+      "articulo-unico-abdicacion-de-su-majestad-el-rey-don-juan-car",
+      "Artículo único. Abdicación de Su Majestad el Rey Don Ju"
     ]
   ],
   "bordes": [
@@ -13508,6 +13604,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
     ],
     [
       "BOE-A-2015-11729",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación del Reglamento."
+    ],
+    [
+      "BOE-A-2014-6525",
       "title1",
       "art-2",
       "Artículo 2. Modificación del Reglamento."
@@ -14733,6 +14835,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title2",
       "art-16",
       "Artículo 16. Módulos económicos y costes de formación."
+    ],
+    [
+      "BOE-A-2014-747",
+      "title1",
+      "articulo-cuarto-modificacion-de-la-ley-17-2012-de-27-de-dici",
+      "Artículo cuarto. Modificación de la Ley 17/2012, de 27 "
     ]
   ],
   "borrar": [
@@ -15187,6 +15295,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title1",
       "art-2",
       "Artículo 2. Modificación del Reglamento."
+    ],
+    [
+      "BOE-A-2014-6525",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación del Reglamento."
     ]
   ],
   "bola": [
@@ -15239,6 +15353,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title1",
       "art-4",
       "Artículo 4. Medidas y accesorios de la bandera de Españ"
+    ],
+    [
+      "BOE-A-2014-6525",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación del Reglamento."
     ]
   ],
   "book": [
@@ -15271,6 +15391,14 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title2",
       "art-31",
       "Artículo 31. Reconocimiento del sistema propulsivo."
+    ]
+  ],
+  "bonificase": [
+    [
+      "BOE-A-2014-747",
+      "title1",
+      "articulo-cuarto-modificacion-de-la-ley-17-2012-de-27-de-dici",
+      "Artículo cuarto. Modificación de la Ley 17/2012, de 27 "
     ]
   ]
 };

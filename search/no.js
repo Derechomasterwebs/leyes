@@ -13625,6 +13625,24 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title1",
       "art-3",
       "Artículo 3. Fines."
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title1",
+      "art-4",
+      "Artículo 4. Servicios de telecomunicaciones para la def"
+    ],
+    [
+      "BOE-A-2013-13727",
+      "title3",
+      "art-3",
+      "Artículo 3. Competencias y funciones de ADIF-Alta Veloc"
+    ],
+    [
+      "BOE-A-2013-13727",
+      "title4",
+      "art-16",
+      "Artículo 16. Competencias del Consejo de Administración"
     ]
   ],
   "notificado": [
@@ -28517,6 +28535,24 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title1",
       "art-8",
       "Artículo 8. Atribuciones del Consejo de Administración."
+    ],
+    [
+      "BOE-A-2014-7065",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title3",
+      "art-54",
+      "Artículo 54. Transparencia y publicación de información"
+    ],
+    [
+      "BOE-A-2014-3329",
+      "title1",
+      "articulo-unico-modificacion-del-texto-refundido-de-la-ley-ge",
+      "Artículo único. Modificación del texto refundido de la "
     ]
   ],
   "notificadas": [
@@ -30033,6 +30069,18 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title2",
       "art-9",
       "Artículo 9. Cuantificación de las ayudas."
+    ],
+    [
+      "BOE-A-2013-13767",
+      "title7",
+      "art-25",
+      "Artículo 25. Criterios para la determinación de los pag"
+    ],
+    [
+      "BOE-A-2013-13767",
+      "title7",
+      "art-26",
+      "Artículo 26. Reserva de uso de locales."
     ]
   ],
   "notifique": [
@@ -34245,6 +34293,18 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title4",
       "art-98",
       "Artículo 98. Procedimiento para la inscripción."
+    ],
+    [
+      "BOE-A-2014-5438",
+      "title1",
+      "art-5",
+      "Artículo 5. Condiciones para la autorización específica"
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title8",
+      "art-78",
+      "Artículo 78. Infracciones leves."
     ]
   ],
   "nombraran": [
@@ -34517,6 +34577,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title3",
       "art-11",
       "Artículo 11. Composición y funciones de los órganos de "
+    ],
+    [
+      "BOE-A-2014-876",
+      "title1",
+      "art-4",
+      "Artículo 4. Comisión de Seguimiento del contrato Gobier"
     ]
   ],
   "nominativas": [
@@ -35047,6 +35113,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title2",
       "art-3",
       "Artículo 3. Información que deben contener las cédulas "
+    ],
+    [
+      "BOE-A-2014-3372",
+      "title7",
+      "art-44",
+      "Artículo 44. Régimen presupuestario."
     ]
   ],
   "nomenclatura": [
@@ -41903,6 +41975,30 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title1",
       "art-6",
       "Artículo 6. Periodicidad y medios de suministro de la i"
+    ],
+    [
+      "BOE-A-2014-1054",
+      "title1",
+      "art-3",
+      "Artículo 3. Disposiciones generales sobre la competenci"
+    ],
+    [
+      "BOE-A-2014-1054",
+      "title1",
+      "art-4",
+      "Artículo 4. Requisitos para la matanza en las explotaci"
+    ],
+    [
+      "BOE-A-2014-1054",
+      "title1",
+      "art-5",
+      "Artículo 5. Vaciado sanitario."
+    ],
+    [
+      "BOE-A-2013-13647",
+      "title5",
+      "art-33",
+      "Artículo 33. Formularios."
     ]
   ],
   "normalizadas": [
@@ -42157,6 +42253,18 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title2",
       "art-9",
       "Artículo 9. Cuantificación de las ayudas."
+    ],
+    [
+      "BOE-A-2014-6084",
+      "title2",
+      "art-14",
+      "Artículo 14. Especificaciones particulares de las insta"
+    ],
+    [
+      "BOE-A-2013-13722",
+      "title3",
+      "art-6",
+      "Artículo 6. Punto general de entrada de facturas electr"
     ]
   ],
   "nominados": [
@@ -43223,6 +43331,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title2",
       "art-10",
       "Artículo 10. Registro contable especial."
+    ],
+    [
+      "BOE-A-2014-6084",
+      "title2",
+      "art-3",
+      "Artículo 3. Tensiones nominales. Clasificación de las i"
     ]
   ],
   "notificados": [
@@ -46419,6 +46533,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title1",
       "art-6",
       "Artículo 6. Dotación al Plan de Seguros Agrarios Combin"
+    ],
+    [
+      "BOE-A-2014-747",
+      "title1",
+      "articulo-noveno-modificacion-de-la-ley-37-1992-de-28-de-dici",
+      "Artículo noveno. Modificación de la Ley 37/1992, de 28 "
     ]
   ],
   "nonies": [
@@ -47971,6 +48091,18 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title3",
       "art-10",
       "Artículo 10. Vocales."
+    ],
+    [
+      "BOE-A-2014-458",
+      "title1",
+      "art-3",
+      "Artículo 3. Composición."
+    ],
+    [
+      "BOE-A-2014-458",
+      "title2",
+      "art-14",
+      "Artículo 14. Composición y organización."
     ]
   ],
   "noticias": [
@@ -50451,6 +50583,18 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title3",
       "art-36",
       "Artículo 36. Normas aplicables a las segundas y posteri"
+    ],
+    [
+      "BOE-A-2013-13647",
+      "title3",
+      "art-15",
+      "Artículo 15. Alta en el Registro y comprobación de dato"
+    ],
+    [
+      "BOE-A-2013-13647",
+      "title3",
+      "art-22",
+      "Artículo 22. Alta y baja en el Registro de Mediadores e"
     ]
   ],
   "notificarla": [
@@ -51031,6 +51175,18 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title2",
       "art-11",
       "Artículo 11. Gestión de la información posterior sobre "
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title3",
+      "art-53",
+      "Artículo 53. Contratos."
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title3",
+      "art-54",
+      "Artículo 54. Transparencia y publicación de información"
     ]
   ],
   "notifica": [
@@ -55203,6 +55359,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title1",
       "articulo-duodecimo-tasa-por-replanteo-de-lineas-limite-juris",
       "Artículo duodécimo. Tasa por replanteo de líneas límite"
+    ],
+    [
+      "BOE-A-2014-3329",
+      "title1",
+      "articulo-unico-modificacion-del-texto-refundido-de-la-ley-ge",
+      "Artículo único. Modificación del texto refundido de la "
     ]
   ],
   "notificadores": [
@@ -55923,6 +56085,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title4",
       "art-18",
       "Artículo 18. Menciones relativas a la fermentación o en"
+    ],
+    [
+      "BOE-A-2014-2599",
+      "title7",
+      "art-42",
+      "Artículo 42. Placa de la Real Academia."
     ]
   ],
   "nominado": [
@@ -55963,6 +56131,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title7",
       "art-88",
       "Artículo 88. Determinación de las entregas a cuenta."
+    ],
+    [
+      "BOE-A-2014-747",
+      "title1",
+      "articulo-undecimo-modificacion-de-la-ley-22-2013-de-23-de-di",
+      "Artículo undécimo. Modificación de la ley 22/2013, de 2"
     ]
   ],
   "nodosa": [
@@ -56533,6 +56707,14 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title3",
       "art-142",
       "Artículo 142. Prescripción."
+    ]
+  ],
+  "notificarnos": [
+    [
+      "BOE-A-2014-3329",
+      "title1",
+      "articulo-unico-modificacion-del-texto-refundido-de-la-ley-ge",
+      "Artículo único. Modificación del texto refundido de la "
     ]
   ]
 };

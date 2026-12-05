@@ -2171,6 +2171,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title5",
       "art-112",
       "Artículo 112. Revocación de autorizaciones y retirada d"
+    ],
+    [
+      "BOE-A-2014-834",
+      "title8",
+      "art-20",
+      "Artículo 20. Medio propio instrumental y servicio técni"
     ]
   ],
   "uniformes": [
@@ -2527,6 +2533,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title3",
       "art-14",
       "Artículo 14. Requisitos."
+    ],
+    [
+      "BOE-A-2013-13767",
+      "title2",
+      "art-9",
+      "Artículo 9. Herramientas regulatorias para el cálculo d"
     ]
   ],
   "unicamente": [
@@ -13577,6 +13589,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title3",
       "articulo-quinto-modificacion-del-real-decreto-ley-9-2014-de-",
       "Artículo quinto. Modificación del Real Decreto-ley 9/20"
+    ],
+    [
+      "BOE-A-2014-7065",
+      "title5",
+      "art-34-bis",
+      "Artículo 34 bis. Obligaciones de los establecimientos d"
     ]
   ],
   "unilateral": [
@@ -14047,6 +14065,18 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title5",
       "art-261",
       "Artículo 261. Cartas de garantía."
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title3",
+      "art-47",
+      "Artículo 47. Derechos específicos de los usuarios final"
+    ],
+    [
+      "BOE-A-2014-3376",
+      "title6",
+      "art-19",
+      "Artículo 19. Contenido mínimo de los contratos."
     ]
   ],
   "unilaterales": [
@@ -15167,6 +15197,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-hipotecaria-en-su-re",
       "Artículo primero. Modificación de la Ley Hipotecaria en"
+    ],
+    [
+      "BOE-A-2013-13722",
+      "title3",
+      "art-4",
+      "Artículo 4. Uso de la factura electrónica en el sector "
     ]
   ],
   "unanimemente": [
@@ -16345,6 +16381,18 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title4",
       "art-7",
       "Artículo 7. Régimen de adopción de acuerdos."
+    ],
+    [
+      "BOE-A-2014-1050",
+      "title1",
+      "art-3",
+      "Artículo 3. Régimen de funcionamiento."
+    ],
+    [
+      "BOE-A-2014-834",
+      "title3",
+      "art-9",
+      "Artículo 9. Funcionamiento."
     ]
   ],
   "unidas": [
@@ -17813,6 +17861,18 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title1",
       "art-5",
       "Artículo 5. Declaración de zonas de gran afluencia turí"
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title3",
+      "art-34",
+      "Artículo 34. Colaboración entre administraciones públic"
+    ],
+    [
+      "BOE-A-2013-13810",
+      "title1",
+      "art-4",
+      "Artículo 4. Asignación del nivel mínimo de protección a"
     ]
   ],
   "universalidad": [
@@ -20881,6 +20941,36 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title6",
       "art-67",
       "Artículo 67. Tasa de aproximación."
+    ],
+    [
+      "BOE-A-2014-3376",
+      "title7",
+      "art-23",
+      "Artículo 23. Facturación de los costes de comercializac"
+    ],
+    [
+      "BOE-A-2014-3376",
+      "title7",
+      "art-24",
+      "Artículo 24. Metodología para la fijación de la retribu"
+    ],
+    [
+      "BOE-A-2014-3376",
+      "title7",
+      "art-25",
+      "Artículo 25. Metodología para la fijación de la retribu"
+    ],
+    [
+      "BOE-A-2014-3376",
+      "title7",
+      "art-26",
+      "Artículo 26. Revisión de los costes de comercialización"
+    ],
+    [
+      "BOE-A-2014-747",
+      "title1",
+      "articulo-tercero-modificacion-de-la-ley-21-2003-de-7-de-juli",
+      "Artículo tercero. Modificación de la Ley 21/2003, de 7 "
     ]
   ],
   "unida": [
@@ -23593,6 +23683,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title1",
       "art-2",
       "Artículo 2. Fuentes e interpretación."
+    ],
+    [
+      "BOE-A-2014-6084",
+      "title2",
+      "art-14",
+      "Artículo 14. Especificaciones particulares de las insta"
     ]
   ],
   "univoca": [
@@ -23885,6 +23981,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-37-2007-de-16-de-novie",
       "Artículo único. Modificación de la Ley 37/2007, de 16 d"
+    ],
+    [
+      "BOE-A-2014-747",
+      "title1",
+      "articulo-undecimo-modificacion-de-la-ley-22-2013-de-23-de-di",
+      "Artículo undécimo. Modificación de la ley 22/2013, de 2"
     ]
   ],
   "unifamiliares": [
@@ -24809,6 +24911,18 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title1",
       "art-3",
       "Artículo 3. Sistema unificado de información del sector"
+    ],
+    [
+      "BOE-A-2014-3376",
+      "title3",
+      "art-8",
+      "Artículo 8. Determinación de los componentes de la fact"
+    ],
+    [
+      "BOE-A-2014-3376",
+      "title6",
+      "art-19",
+      "Artículo 19. Contenido mínimo de los contratos."
     ]
   ],
   "unit": [
@@ -25751,6 +25865,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-1-2000-de-7-de-enero-d",
       "Artículo único. Modificación de la Ley 1/2000, de 7 de "
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title2",
+      "art-19",
+      "Artículo 19. Principios generales."
     ]
   ],
   "uniran": [
@@ -27505,6 +27625,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title1",
       "art-7",
       "Artículo 7. Tramitación de los partes médicos y expedic"
+    ],
+    [
+      "BOE-A-2014-6084",
+      "title2",
+      "art-14",
+      "Artículo 14. Especificaciones particulares de las insta"
     ]
   ],
   "unificar": [
@@ -28555,6 +28681,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title7",
       "art-94",
       "Artículo 94. Otras compensaciones y subvenciones a las "
+    ],
+    [
+      "BOE-A-2014-7065",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "unificadas": [

@@ -8,5 +8,13 @@ window.BOE_SEARCH_SHARDS["i2"] = {
       "art-209",
       "Artículo 209. Base reguladora de la pensión de jubilaci"
     ]
+  ],
+  "i2011": [
+    [
+      "BOE-A-2013-13767",
+      "title3",
+      "art-11",
+      "Artículo 11. Cálculo de la retribución base."
+    ]
   ]
 };

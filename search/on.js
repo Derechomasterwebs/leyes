@@ -951,6 +951,12 @@ window.BOE_SEARCH_SHARDS["on"] = {
       "title2",
       "art-8",
       "Artículo 8. Prácticas agresivas."
+    ],
+    [
+      "BOE-A-2013-13726",
+      "title1",
+      "art-2",
+      "Artículo 2. Autoridades en las que se desconcentra."
     ]
   ],
   "oneroso": [

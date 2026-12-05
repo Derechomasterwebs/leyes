@@ -2185,6 +2185,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title2",
       "art-56",
       "Artículo 56. Modificación del Texto Refundido de la Ley"
+    ],
+    [
+      "BOE-A-2014-747",
+      "title1",
+      "articulo-quinto-modificacion-del-texto-refundido-de-la-ley-d",
+      "Artículo quinto. Modificación del texto refundido de la"
     ]
   ],
   "atribuido": [
@@ -10699,6 +10705,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title4",
       "art-117",
       "Artículo 117. Modificación de la Ley 56/2003, de 16 de "
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title3",
+      "art-28",
+      "Artículo 28. Otras obligaciones de servicio público."
     ]
   ],
   "atienden": [
@@ -10956,6 +10968,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
     ],
     [
       "BOE-A-2015-7455",
+      "title3",
+      "art-7",
+      "Artículo 7. Estudios comprendidos."
+    ],
+    [
+      "BOE-A-2014-6275",
       "title3",
       "art-7",
       "Artículo 7. Estudios comprendidos."
@@ -12861,6 +12879,18 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title3",
       "art-81",
       "Artículo 81. Sanciones por las infracciones tipificadas"
+    ],
+    [
+      "BOE-A-2014-3673",
+      "title3",
+      "art-12",
+      "Artículo 12. Presentación, tramitación y acuerdo de que"
+    ],
+    [
+      "BOE-A-2013-13767",
+      "title7",
+      "art-27",
+      "Artículo 27. Suministros eventuales y de temporada."
     ]
   ],
   "atenuar": [
@@ -13079,6 +13109,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title5",
       "art-298",
       "Artículo 298. Régimen de responsabilidad."
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title3",
+      "art-41",
+      "Artículo 41. Protección de los datos de carácter person"
     ]
   ],
   "atribuir": [
@@ -13711,6 +13747,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-6-1985-de-1-d",
       "Artículo único. Modificación de la Ley Orgánica 6/1985,"
+    ],
+    [
+      "BOE-A-2013-13723",
+      "title2",
+      "art-29",
+      "Artículo 29. Comisión de retribuciones y nombramientos."
     ]
   ],
   "atribuyendose": [
@@ -13985,6 +14027,18 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title5",
       "art-34",
       "Artículo 34. Régimen especial de la suscripción o adqui"
+    ],
+    [
+      "BOE-A-2014-6008",
+      "title4",
+      "art-15",
+      "Artículo 15. Comisión organizadora de la prueba de acce"
+    ],
+    [
+      "BOE-A-2014-6008",
+      "title4",
+      "art-20",
+      "Artículo 20. Comisión organizadora de la prueba de acce"
     ]
   ],
   "atribuira": [
@@ -14461,6 +14515,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title7",
       "art-341",
       "Artículo 341. Abordaje por culpa compartida."
+    ],
+    [
+      "BOE-A-2013-13723",
+      "title2",
+      "art-5",
+      "Artículo 5. Consejeros generales elegidos en representa"
     ]
   ],
   "atribuyen": [
@@ -15659,6 +15719,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title2",
       "art-3",
       "Artículo 3. Composición y funcionamiento del Consejo."
+    ],
+    [
+      "BOE-A-2014-7065",
+      "title5",
+      "art-35",
+      "Artículo 35. Sistema de biovigilancia."
     ]
   ],
   "atendera": [
@@ -17951,6 +18017,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title1",
       "art-6",
       "Artículo 6. Propuestas de alta médica formuladas por la"
+    ],
+    [
+      "BOE-A-2014-3372",
+      "title7",
+      "art-44",
+      "Artículo 44. Régimen presupuestario."
     ]
   ],
   "atribuirle": [
@@ -19103,6 +19175,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title4",
       "art-18",
       "Artículo 18. Infracciones de las normas de convivencia."
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title3",
+      "art-54",
+      "Artículo 54. Transparencia y publicación de información"
     ]
   ],
   "atmosferico": [
@@ -23809,6 +23887,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title1",
       "art-3",
       "Artículo 3. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2014-2489",
+      "title1",
+      "art-13",
+      "Artículo 13. Almacenamiento definitivo de residuos radi"
     ]
   ],
   "aterrizar": [
@@ -24429,6 +24513,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title6",
       "art-190",
       "Artículo 190. Valoración de los rescates de las concesi"
+    ],
+    [
+      "BOE-A-2014-6277",
+      "title2",
+      "art-7",
+      "Artículo 7. Identificación del medicamento, garantías d"
     ]
   ],
   "atribuyese": [
@@ -25367,6 +25457,18 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title1",
       "art-6",
       "Artículo 6. Modificación de la Ley 7/1996, de 15 de ene"
+    ],
+    [
+      "BOE-A-2014-6275",
+      "title3",
+      "art-7",
+      "Artículo 7. Estudios comprendidos."
+    ],
+    [
+      "BOE-A-2013-13767",
+      "title5",
+      "art-19",
+      "Artículo 19. Valores unitarios de inversión y de operac"
     ]
   ],
   "atribuyendoles": [
@@ -26255,6 +26357,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title1",
       "articulo-quinto",
       "Artículo quinto."
+    ],
+    [
+      "BOE-A-2013-13723",
+      "title2",
+      "art-23",
+      "Artículo 23. La comisión de control."
     ]
   ],
   "atmosferas": [
@@ -27111,6 +27219,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title1",
       "art-11",
       "Artículo 11. Control de la gestión de fondos públicos."
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title2",
+      "art-14",
+      "Artículo 14. Obligaciones específicas aplicables a los "
     ]
   ],
   "atentar": [
@@ -28485,6 +28599,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title3",
       "art-33",
       "Artículo 33. Suspensión de plazos en el ámbito tributar"
+    ],
+    [
+      "BOE-A-2014-3673",
+      "title3",
+      "art-11",
+      "Artículo 11. Presentación, tramitación y resolución ini"
     ]
   ],
   "atrasadas": [
@@ -29465,6 +29585,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title4",
       "art-93",
       "Artículo 93. Funciones del fichero."
+    ],
+    [
+      "BOE-A-2014-7065",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "atendiendose": [
@@ -30337,6 +30463,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title1",
       "art-3",
       "Artículo 3. Requisitos para la obtención de las ayudas."
+    ],
+    [
+      "BOE-A-2013-13808",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "atpu": [
@@ -32925,6 +33057,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title6",
       "art-18",
       "Artículo 18. Procedimiento sancionador."
+    ],
+    [
+      "BOE-A-2014-834",
+      "title8",
+      "art-20",
+      "Artículo 20. Medio propio instrumental y servicio técni"
     ]
   ],
   "atendimiento": [
@@ -34233,6 +34371,30 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title4",
       "art-24",
       "Artículo 24. Comercialización de carne de reses lidiada"
+    ],
+    [
+      "BOE-A-2014-1054",
+      "title1",
+      "art-1",
+      "Artículo 1. Objetivos y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2014-1054",
+      "title1",
+      "art-4",
+      "Artículo 4. Requisitos para la matanza en las explotaci"
+    ],
+    [
+      "BOE-A-2014-1054",
+      "title1",
+      "art-6",
+      "Artículo 6. Comercialización de productos de equipamien"
+    ],
+    [
+      "BOE-A-2014-1054",
+      "title1",
+      "art-7",
+      "Artículo 7. Matanza fuera del matadero."
     ]
   ],
   "atmb": [

@@ -17297,6 +17297,18 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title3",
       "art-103",
       "Artículo 103. Efecto de los certificados."
+    ],
+    [
+      "BOE-A-2014-1687",
+      "title7",
+      "art-29",
+      "Artículo 29. Inspección de buques pesqueros con pabelló"
+    ],
+    [
+      "BOE-A-2013-13808",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "haciendo": [
@@ -18969,6 +18981,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title7",
       "art-191",
       "Artículo 191. Infracciones graves."
+    ],
+    [
+      "BOE-A-2014-3376",
+      "title2",
+      "art-3",
+      "Artículo 3. Requisitos de los comercializadores de refe"
     ]
   ],
   "habilitante": [
@@ -23331,6 +23349,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title1",
       "art-3",
       "Artículo 3. Modificación del título IV de la Ley 34/199"
+    ],
+    [
+      "BOE-A-2014-834",
+      "title3",
+      "art-9",
+      "Artículo 9. Funcionamiento."
     ]
   ],
   "habilitadas": [
@@ -25769,6 +25793,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title5",
       "art-23",
       "Artículo 23. Límites exteriores de las instalaciones: v"
+    ],
+    [
+      "BOE-A-2013-13808",
+      "title1",
+      "art-20",
+      "Artículo 20. Reglas especiales sobre usos y aguas abrig"
     ]
   ],
   "habilitantes": [
@@ -26575,6 +26605,54 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title2",
       "art-3",
       "Artículo 3. Asignación de la administración de las inst"
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title5",
+      "art-61",
+      "Artículo 61. Facultades del Gobierno para la administra"
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title5",
+      "art-62",
+      "Artículo 62. Títulos habilitantes para el uso del domin"
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title5",
+      "art-63",
+      "Artículo 63. Títulos habilitantes otorgados mediante un"
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title5",
+      "art-64",
+      "Artículo 64. Duración, modificación, extinción y revoca"
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title5",
+      "art-67",
+      "Artículo 67. Mercado secundario en el dominio público r"
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title6",
+      "art-69",
+      "Artículo 69. Ministerio de Industria, Energía y Turismo"
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title8",
+      "art-77",
+      "Artículo 77. Infracciones graves."
+    ],
+    [
+      "BOE-A-2014-747",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-39-2003-de-17-de-nov",
+      "Artículo primero. Modificación de la Ley 39/2003, de 17"
     ]
   ],
   "habilitar": [
@@ -27195,6 +27273,18 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title5",
       "art-23",
       "Artículo 23. Habilitación del Agente Gestor."
+    ],
+    [
+      "BOE-A-2014-3376",
+      "title6",
+      "art-20",
+      "Artículo 20. Obligaciones de información."
+    ],
+    [
+      "BOE-A-2013-13647",
+      "title5",
+      "art-31",
+      "Artículo 31. Responsables del procedimiento de mediació"
     ]
   ],
   "hardware": [
@@ -27329,6 +27419,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title1",
       "art-8",
       "Artículo 8. Inversiones y gastos subvencionables."
+    ],
+    [
+      "BOE-A-2013-13726",
+      "title1",
+      "art-3",
+      "Artículo 3. Reserva de Competencias."
     ]
   ],
   "habilitados": [
@@ -32513,6 +32609,24 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title4",
       "art-105",
       "Artículo 105. Requisitos y proceso de atención."
+    ],
+    [
+      "BOE-A-2014-1687",
+      "title6",
+      "art-25",
+      "Artículo 25. Normas generales para el reconocimiento de"
+    ],
+    [
+      "BOE-A-2014-1687",
+      "title6",
+      "art-26",
+      "Artículo 26. Reconocimiento de títulos expedidos por es"
+    ],
+    [
+      "BOE-A-2013-13808",
+      "title1",
+      "art-20",
+      "Artículo 20. Reglas especiales sobre usos y aguas abrig"
     ]
   ],
   "hacersele": [
@@ -32835,6 +32949,18 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title5",
       "art-276",
       "Artículo 276. Venta del buque."
+    ],
+    [
+      "BOE-A-2014-1687",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2014-834",
+      "title3",
+      "art-9",
+      "Artículo 9. Funcionamiento."
     ]
   ],
   "habituales": [
@@ -35837,6 +35963,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title11",
       "art-515",
       "Artículo 515. Oposición al pago."
+    ],
+    [
+      "BOE-A-2014-3673",
+      "title3",
+      "art-11",
+      "Artículo 11. Presentación, tramitación y resolución ini"
     ]
   ],
   "habidas": [
@@ -41413,6 +41545,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title2",
       "art-50",
       "Artículo 50. Operación de aeronaves civiles pilotadas p"
+    ],
+    [
+      "BOE-A-2013-13767",
+      "title7",
+      "art-25",
+      "Artículo 25. Criterios para la determinación de los pag"
     ]
   ],
   "hallarse": [
@@ -45057,6 +45195,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title6",
       "art-22",
       "Artículo 22. Clasificación de las infracciones."
+    ],
+    [
+      "BOE-A-2013-13809",
+      "title1",
+      "art-4",
+      "Artículo 4. Proveedores de productos y servicios aeroná"
     ]
   ],
   "haberlos": [
@@ -45239,6 +45383,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title4",
       "art-28",
       "Artículo 28. Remisión del expediente."
+    ],
+    [
+      "BOE-A-2014-1687",
+      "title2",
+      "art-10",
+      "Artículo 10. Mecánico mayor naval."
     ]
   ],
   "habrian": [
@@ -46215,6 +46365,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title8",
       "art-103",
       "Artículo 103. Bases y tipos de cotización a la Segurida"
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title2",
+      "art-14",
+      "Artículo 14. Obligaciones específicas aplicables a los "
     ]
   ],
   "hallan": [
@@ -46463,6 +46619,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title2",
       "art-30",
       "Artículo 30. Inspecciones del exterior de la obra viva."
+    ],
+    [
+      "BOE-A-2014-1687",
+      "title5",
+      "art-18",
+      "Artículo 18. Títulos profesionales."
     ]
   ],
   "hayanse": [
@@ -48893,6 +49055,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-1-2000-de-7-de-enero-d",
       "Artículo único. Modificación de la Ley 1/2000, de 7 de "
+    ],
+    [
+      "BOE-A-2014-1687",
+      "title5",
+      "art-22",
+      "Artículo 22. Registro de profesionales del sector pesqu"
     ]
   ],
   "habitan": [
@@ -52735,6 +52903,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title6",
       "art-114",
       "Artículo 114. Procedimiento para la transmisión de la r"
+    ],
+    [
+      "BOE-A-2014-7065",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "habitando": [
@@ -55251,6 +55425,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title1",
       "art-13",
       "Artículo 13. Informe de seguimiento intermedio e inform"
+    ],
+    [
+      "BOE-A-2013-13809",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "haciendolas": [
@@ -55763,6 +55943,22 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title4",
       "art-44",
       "Artículo 44. Extensión de la zona de servidumbre de pro"
+    ]
+  ],
+  "haremos": [
+    [
+      "BOE-A-2014-3329",
+      "title1",
+      "articulo-unico-modificacion-del-texto-refundido-de-la-ley-ge",
+      "Artículo único. Modificación del texto refundido de la "
+    ]
+  ],
+  "handling": [
+    [
+      "BOE-A-2014-508",
+      "title6",
+      "art-21",
+      "Artículo 21. Composición de los Comités de Coordinación"
     ]
   ]
 };

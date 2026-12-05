@@ -25827,6 +25827,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title2",
       "art-28",
       "Artículo 28. Tratamiento de la información confidencial"
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title8",
+      "art-79",
+      "Artículo 79. Sanciones."
     ]
   ],
   "folletos": [
@@ -27159,6 +27165,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-6-1985-de-1-d",
       "Artículo único. Modificación de la Ley Orgánica 6/1985,"
+    ],
+    [
+      "BOE-A-2014-876",
+      "title1",
+      "art-3",
+      "Artículo 3. Condiciones del contrato entre Gobiernos."
     ]
   ],
   "fomentaran": [
@@ -33245,6 +33257,18 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title1",
       "art-1",
       "Artículo 1. Modificación de la Ley 66/1997, de 30 de di"
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title3",
+      "art-31",
+      "Artículo 31. Normativa aplicable a la ocupación del dom"
+    ],
+    [
+      "BOE-A-2014-2360",
+      "title4",
+      "art-11",
+      "Artículo 11. Competencias y contenidos de carácter tran"
     ]
   ],
   "for": [
@@ -38539,6 +38563,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title4",
       "art-108",
       "Artículo 108. Modificación de la Ley 11/2013, de 26 de "
+    ],
+    [
+      "BOE-A-2013-13723",
+      "title3",
+      "art-36",
+      "Artículo 36. Procedimiento de transformación de las fun"
     ]
   ],
   "formalizarse": [
@@ -43013,6 +43043,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title4",
       "art-16",
       "Artículo 16. Pago de la indemnización."
+    ],
+    [
+      "BOE-A-2014-834",
+      "title8",
+      "art-20",
+      "Artículo 20. Medio propio instrumental y servicio técni"
     ]
   ],
   "formulando": [
@@ -49831,6 +49867,66 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-6-1985-de-1-d",
       "Artículo único. Modificación de la Ley Orgánica 6/1985,"
+    ],
+    [
+      "BOE-A-2014-5738",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y naturaleza."
+    ],
+    [
+      "BOE-A-2014-5738",
+      "title1",
+      "art-2",
+      "Artículo 2. Sede y ámbito de actuación."
+    ],
+    [
+      "BOE-A-2014-5738",
+      "title2",
+      "art-3",
+      "Artículo 3. Funciones."
+    ],
+    [
+      "BOE-A-2014-5738",
+      "title2",
+      "art-4",
+      "Artículo 4. Estructura del Consejo Médico Forense."
+    ],
+    [
+      "BOE-A-2014-5738",
+      "title2",
+      "art-5",
+      "Artículo 5. Composición del Pleno."
+    ],
+    [
+      "BOE-A-2014-5738",
+      "title2",
+      "art-7",
+      "Artículo 7. Elección de los miembros del Comité Científ"
+    ],
+    [
+      "BOE-A-2014-5738",
+      "title2",
+      "art-8",
+      "Artículo 8. Remuneración por el desempeño de funciones."
+    ],
+    [
+      "BOE-A-2014-5738",
+      "title3",
+      "art-9",
+      "Artículo 9. Normas de funcionamiento."
+    ],
+    [
+      "BOE-A-2014-5738",
+      "title3",
+      "art-10",
+      "Artículo 10. Reuniones del Pleno del Consejo Médico-For"
+    ],
+    [
+      "BOE-A-2014-5738",
+      "title3",
+      "art-12",
+      "Artículo 12. Acuerdos del Consejo Médico Forense."
     ]
   ],
   "foros": [
@@ -54031,6 +54127,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title3",
       "art-10",
       "Artículo 10. Vigilancia e inspección."
+    ],
+    [
+      "BOE-A-2014-3376",
+      "title5",
+      "art-15",
+      "Artículo 15. Tarifas de último recurso."
     ]
   ],
   "formalizaran": [
@@ -54949,6 +55051,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title3",
       "art-19",
       "Artículo 19. Incoación."
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title8",
+      "art-73",
+      "Artículo 73. Facultades de inspección."
     ]
   ],
   "formularse": [
@@ -57197,6 +57305,30 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title2",
       "art-4",
       "Artículo 4. Servicios."
+    ],
+    [
+      "BOE-A-2014-7065",
+      "title3",
+      "art-16",
+      "Artículo 16. Gestión de calidad."
+    ],
+    [
+      "BOE-A-2013-13647",
+      "title3",
+      "art-11",
+      "Artículo 11. Voluntariedad de la inscripción."
+    ],
+    [
+      "BOE-A-2013-13647",
+      "title5",
+      "art-33",
+      "Artículo 33. Formularios."
+    ],
+    [
+      "BOE-A-2013-13647",
+      "title5",
+      "art-34",
+      "Artículo 34. Documentación y expediente."
     ]
   ],
   "fotograficas": [
@@ -57649,6 +57781,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title1",
       "art-3",
       "Artículo 3. Cancelación de las operaciones de préstamo "
+    ],
+    [
+      "BOE-A-2014-6008",
+      "title3",
+      "art-7",
+      "Artículo 7. Establecimiento de procedimientos de admisi"
     ]
   ],
   "forzoso": [
@@ -60697,6 +60835,30 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title3",
       "art-29",
       "Artículo 29. Retribuciones de los miembros de las Carre"
+    ],
+    [
+      "BOE-A-2014-5738",
+      "title2",
+      "art-3",
+      "Artículo 3. Funciones."
+    ],
+    [
+      "BOE-A-2014-5738",
+      "title2",
+      "art-5",
+      "Artículo 5. Composición del Pleno."
+    ],
+    [
+      "BOE-A-2014-5738",
+      "title2",
+      "art-7",
+      "Artículo 7. Elección de los miembros del Comité Científ"
+    ],
+    [
+      "BOE-A-2014-5738",
+      "title3",
+      "art-12",
+      "Artículo 12. Acuerdos del Consejo Médico Forense."
     ]
   ],
   "formasen": [
@@ -61835,6 +61997,18 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title4",
       "art-106",
       "Artículo 106. Medidas y acciones."
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title1",
+      "art-3",
+      "Artículo 3. Objetivos y principios de la Ley."
+    ],
+    [
+      "BOE-A-2014-834",
+      "title3",
+      "art-7",
+      "Artículo 7. Funciones del Consejo de Administración."
     ]
   ],
   "formulo": [
@@ -62211,6 +62385,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title1",
       "art-4",
       "Artículo 4. Registro de primeros compradores."
+    ],
+    [
+      "BOE-A-2014-1687",
+      "title4",
+      "art-16",
+      "Artículo 16. Acreditación de los períodos de embarco."
     ]
   ],
   "fortalecimiento": [
@@ -62907,6 +63087,24 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title5",
       "art-24",
       "Artículo 24. Calidad de la formación."
+    ],
+    [
+      "BOE-A-2014-1687",
+      "title4",
+      "art-14",
+      "Artículo 14. Calidad de la formación."
+    ],
+    [
+      "BOE-A-2014-1218",
+      "title1",
+      "art-3",
+      "Artículo 3. Estructura y contenido."
+    ],
+    [
+      "BOE-A-2014-1218",
+      "title1",
+      "art-5",
+      "Artículo 5. Formadores."
     ]
   ],
   "fotogrametria": [
@@ -63399,6 +63597,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title2",
       "art-47",
       "Artículo 47. Administración y gestión ordinaria del per"
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title3",
+      "art-37",
+      "Artículo 37. Acceso a las infraestructuras susceptibles"
     ]
   ],
   "fotovoltaicas": [
@@ -63775,6 +63979,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title2",
       "art-2",
       "Artículo 2. Concesión de una ampliación de crédito dest"
+    ],
+    [
+      "BOE-A-2014-1687",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "forestalmente": [
@@ -65313,6 +65523,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title4",
       "art-21",
       "Artículo 21. Datos que han de figurar en los Registros."
+    ],
+    [
+      "BOE-A-2014-1218",
+      "title1",
+      "art-5",
+      "Artículo 5. Formadores."
     ]
   ],
   "formadoras": [
@@ -65393,6 +65609,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title3",
       "art-13",
       "Artículo 13. Forma de acreditar los conocimientos y apt"
+    ],
+    [
+      "BOE-A-2014-4515",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "focos": [
@@ -66497,6 +66719,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-42-2007-de-13-de-dicie",
       "Artículo único. Modificación de la Ley 42/2007, de 13 d"
+    ],
+    [
+      "BOE-A-2014-6085",
+      "title1",
+      "art-3",
+      "Artículo 3. Administraciones competentes."
     ]
   ],
   "focales": [
@@ -68587,6 +68815,18 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title1",
       "art-11",
       "Artículo 11. Tarjeta del centro técnico."
+    ],
+    [
+      "BOE-A-2014-1687",
+      "title2",
+      "art-10",
+      "Artículo 10. Mecánico mayor naval."
+    ],
+    [
+      "BOE-A-2014-1687",
+      "title2",
+      "art-11",
+      "Artículo 11. Mecánico naval."
     ]
   ],
   "fosfatasa": [
@@ -68627,6 +68867,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title1",
       "art-4",
       "Artículo 4. Medidas y accesorios de la bandera de Españ"
+    ],
+    [
+      "BOE-A-2014-6525",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación del Reglamento."
     ]
   ],
   "fotografiara": [
@@ -69265,6 +69511,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title1",
       "art-6",
       "Artículo 6. Autorización para la instalación de sistema"
+    ],
+    [
+      "BOE-A-2013-13808",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "fotometria": [
@@ -69579,6 +69831,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title2",
       "art-5-2",
       "Artículo 5. Documentación a presentar."
+    ],
+    [
+      "BOE-A-2014-458",
+      "title2",
+      "art-12",
+      "Artículo 12. Aprobación y publicación del listado de em"
     ]
   ],
   "formulandolos": [
@@ -69809,6 +70067,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title1",
       "art-4",
       "Artículo 4. Emisión del certificado de trabajo marítimo"
+    ],
+    [
+      "BOE-A-2013-13808",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "fontarron": [

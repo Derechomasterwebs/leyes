@@ -4635,6 +4635,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title8",
       "art-392",
       "Artículo 392. Derecho a limitar la responsabilidad."
+    ],
+    [
+      "BOE-A-2013-13808",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "lomo": [
@@ -6627,6 +6633,24 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title1",
       "art-4",
       "Artículo 4. Condiciones de comercialización conjunta de"
+    ],
+    [
+      "BOE-A-2014-7065",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2014-7065",
+      "title5",
+      "art-34-bis",
+      "Artículo 34 bis. Obligaciones de los establecimientos d"
+    ],
+    [
+      "BOE-A-2014-6277",
+      "title3",
+      "art-13",
+      "Artículo 13. Informe anual."
     ]
   ],
   "lonchas": [
@@ -7395,6 +7419,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title9",
       "art-2-5",
       "Artículo 2. Términos y definiciones."
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title3",
+      "art-39",
+      "Artículo 39. Secreto de las comunicaciones."
     ]
   ],
   "logicas": [
@@ -9411,6 +9441,24 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title1",
       "art-14",
       "Artículo 14. Protección y mejora del dominio público hi"
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title5",
+      "art-66",
+      "Artículo 66. Neutralidad tecnológica y de servicios en "
+    ],
+    [
+      "BOE-A-2014-2360",
+      "title5",
+      "art-15",
+      "Artículo 15. Acceso a los ciclos formativos de Formació"
+    ],
+    [
+      "BOE-A-2014-2360",
+      "title6",
+      "art-21",
+      "Artículo 21. Espacios y equipamientos."
     ]
   ],
   "logistico": [
@@ -11129,6 +11177,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title2",
       "articulo-segundo-modificacion-de-la-ley-10-2010-de-28-de-abr",
       "Artículo segundo. Modificación de la Ley 10/2010, de 28"
+    ],
+    [
+      "BOE-A-2014-3329",
+      "title1",
+      "articulo-unico-modificacion-del-texto-refundido-de-la-ley-ge",
+      "Artículo único. Modificación del texto refundido de la "
     ]
   ],
   "logopedas": [
@@ -14859,6 +14913,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2014-7065",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "logo": [
@@ -15167,6 +15227,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title5",
       "art-26",
       "Artículo 26. Forma de calificación."
+    ],
+    [
+      "BOE-A-2013-13767",
+      "title3",
+      "art-10",
+      "Artículo 10. Retribución anual de la actividad de distr"
     ]
   ],
   "localiza": [

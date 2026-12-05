@@ -6253,6 +6253,24 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title3",
       "art-23",
       "Artículo 23. Sustitución y refuerzo de letrados de la A"
+    ],
+    [
+      "BOE-A-2014-2360",
+      "title2",
+      "art-5",
+      "Artículo 5. El currículo de los ciclos de Formación Pro"
+    ],
+    [
+      "BOE-A-2014-2360",
+      "title4",
+      "art-9",
+      "Artículo 9. Tipos de módulos profesionales."
+    ],
+    [
+      "BOE-A-2014-2360",
+      "title4",
+      "art-14",
+      "Artículo 14. Tutoría."
     ]
   ],
   "tutora": [
@@ -6585,6 +6603,18 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title1",
       "articulo-segundo-modificacion-del-codigo-civil",
       "Artículo segundo. Modificación del Código Civil."
+    ],
+    [
+      "BOE-A-2014-2360",
+      "title4",
+      "art-10",
+      "Artículo 10. Módulo profesional de formación en centros"
+    ],
+    [
+      "BOE-A-2014-2360",
+      "title4",
+      "art-14",
+      "Artículo 14. Tutoría."
     ]
   ],
   "tutor": [
@@ -12443,6 +12473,24 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title11",
       "art-505",
       "Artículo 505. Tasación pericial."
+    ],
+    [
+      "BOE-A-2013-13647",
+      "title3",
+      "art-14",
+      "Artículo 14. Información que deben proporcionar los med"
+    ],
+    [
+      "BOE-A-2013-13647",
+      "title3",
+      "art-17",
+      "Artículo 17. Baja en el Registro."
+    ],
+    [
+      "BOE-A-2013-13647",
+      "title3",
+      "art-21",
+      "Artículo 21. Información a proporcionar al Registro."
     ]
   ],
   "tuvo": [
@@ -13075,6 +13123,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title9",
       "art-459",
       "Artículo 459. Deber de aviso en la póliza flotante."
+    ],
+    [
+      "BOE-A-2014-6434",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
     ]
   ],
   "tuviesen": [
@@ -14753,6 +14807,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title5",
       "art-66",
       "Artículo 66. Eventos de interés general con repercusión"
+    ],
+    [
+      "BOE-A-2014-3329",
+      "title1",
+      "articulo-unico-modificacion-del-texto-refundido-de-la-ley-ge",
+      "Artículo único. Modificación del texto refundido de la "
     ]
   ],
   "tumultuosos": [
@@ -15335,6 +15395,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title5",
       "art-64",
       "Artículo 64. Usos e instalaciones de embarque."
+    ],
+    [
+      "BOE-A-2014-458",
+      "title1",
+      "art-3",
+      "Artículo 3. Composición."
     ]
   ],
   "tumbas": [
@@ -18151,6 +18217,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title3",
       "art-21",
       "Artículo 21. Equipos docentes."
+    ],
+    [
+      "BOE-A-2014-2360",
+      "title4",
+      "art-14",
+      "Artículo 14. Tutoría."
     ]
   ],
   "tutoras": [
@@ -18597,6 +18669,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title1",
       "art-5",
       "Artículo 5. Modificación del título VI de la Ley 34/199"
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title3",
+      "art-37",
+      "Artículo 37. Acceso a las infraestructuras susceptibles"
     ]
   ],
   "tur": [
@@ -18653,6 +18731,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title1",
       "articulo-unico-modificacion-del-real-decreto-216-2014-de-28-",
       "Artículo único. Modificación del Real Decreto 216/2014,"
+    ],
+    [
+      "BOE-A-2014-3376",
+      "title7",
+      "art-24",
+      "Artículo 24. Metodología para la fijación de la retribu"
     ]
   ],
   "tue": [
@@ -19969,6 +20053,18 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title1",
       "art-3",
       "Artículo 3. Requisitos aplicables."
+    ],
+    [
+      "BOE-A-2014-6084",
+      "title2",
+      "art-7",
+      "Artículo 7. Reconocimiento mutuo."
+    ],
+    [
+      "BOE-A-2014-5399",
+      "title1",
+      "art-3",
+      "Artículo 3. Requisitos aplicables."
     ]
   ],
   "tunelillos": [
@@ -20217,6 +20313,14 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title2",
       "art-31",
       "Artículo 31. Reconocimiento del sistema propulsivo."
+    ]
+  ],
+  "tua": [
+    [
+      "BOE-A-2014-3376",
+      "title3",
+      "art-8",
+      "Artículo 8. Determinación de los componentes de la fact"
     ]
   ]
 };

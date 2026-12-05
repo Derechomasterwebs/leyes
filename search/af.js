@@ -2375,6 +2375,18 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title5",
       "art-122",
       "Artículo 122. Modificación de la Ley 35/2006, de 28 de "
+    ],
+    [
+      "BOE-A-2014-1687",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2013-13723",
+      "title3",
+      "art-34",
+      "Artículo 34. Obligación de transformación de las cajas "
     ]
   ],
   "afectos": [
@@ -11907,6 +11919,54 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title6",
       "art-28",
       "Artículo 28. Estructuras paritarias sectoriales."
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title3",
+      "art-54",
+      "Artículo 54. Transparencia y publicación de información"
+    ],
+    [
+      "BOE-A-2014-2599",
+      "title2",
+      "art-3",
+      "Artículo 3. Fines."
+    ],
+    [
+      "BOE-A-2014-2599",
+      "title3",
+      "art-6",
+      "Artículo 6. Académicos y Académicas de número."
+    ],
+    [
+      "BOE-A-2014-2599",
+      "title3",
+      "art-7",
+      "Artículo 7. Académicos y Académicas de honor."
+    ],
+    [
+      "BOE-A-2014-2599",
+      "title3",
+      "art-13",
+      "Artículo 13. Derechos de los Académicos y Académicas."
+    ],
+    [
+      "BOE-A-2014-2599",
+      "title7",
+      "art-39",
+      "Artículo 39. Cursos."
+    ],
+    [
+      "BOE-A-2014-2599",
+      "title7",
+      "art-40",
+      "Artículo 40. Premios y becas."
+    ],
+    [
+      "BOE-A-2014-2599",
+      "title8",
+      "art-43",
+      "Artículo 43. Relaciones científicas, técnicas y cultura"
     ]
   ],
   "afinidad": [
@@ -14939,6 +14999,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
       "Artículo único. Modificación de la Ley 22/2003, de 9 de"
+    ],
+    [
+      "BOE-A-2014-3372",
+      "title7",
+      "art-44",
+      "Artículo 44. Régimen presupuestario."
     ]
   ],
   "afiliado": [
@@ -17661,6 +17727,24 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title2",
       "art-49",
       "Artículo 49. Incentivos comerciales."
+    ],
+    [
+      "BOE-A-2014-6008",
+      "title3",
+      "art-6",
+      "Artículo 6. Límites máximos de plazas."
+    ],
+    [
+      "BOE-A-2014-2220",
+      "title1",
+      "articulo-unico-reduccion-de-las-cotizaciones-empresariales-p",
+      "Artículo único. Reducción de las cotizaciones empresari"
+    ],
+    [
+      "BOE-A-2013-13723",
+      "title3",
+      "art-35",
+      "Artículo 35. Procedimiento de transformación de las caj"
     ]
   ],
   "afectiva": [
@@ -17871,6 +17955,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title4",
       "art-23",
       "Artículo 23. Activos de cobertura admisibles para las c"
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title8",
+      "art-78",
+      "Artículo 78. Infracciones leves."
     ]
   ],
   "afectarlo": [
@@ -19753,6 +19843,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title1",
       "articulo-tercero-modificacion-de-la-ley-54-2007-de-28-de-dic",
       "Artículo tercero. Modificación de la Ley 54/2007, de 28"
+    ],
+    [
+      "BOE-A-2014-2489",
+      "title1",
+      "art-10",
+      "Artículo 10. Control de actuaciones y planes de ENRESA."
     ]
   ],
   "afirmativos": [
@@ -21483,6 +21579,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-42-2007-de-13-de-dicie",
       "Artículo único. Modificación de la Ley 42/2007, de 13 d"
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title3",
+      "art-29",
+      "Artículo 29. Derecho de ocupación de la propiedad priva"
     ]
   ],
   "afectarla": [
@@ -21897,6 +21999,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title4",
       "art-17",
       "Artículo 17. Declaración UE de conformidad."
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title3",
+      "art-45",
+      "Artículo 45. Infraestructuras comunes y redes de comuni"
     ]
   ],
   "afiance": [
@@ -22247,6 +22355,18 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title6",
       "art-66",
       "Artículo 66. Tasa por reserva del dominio público radio"
+    ],
+    [
+      "BOE-A-2014-6084",
+      "title2",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title3",
+      "art-44",
+      "Artículo 44. Integridad y seguridad de las redes y de l"
     ]
   ],
   "afianzar": [
@@ -22419,6 +22539,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title2",
       "art-9",
       "Artículo 9. Evaluación periódica del estado de conserva"
+    ],
+    [
+      "BOE-A-2014-2599",
+      "title4",
+      "art-27",
+      "Artículo 27. Secciones: composición y funciones."
     ]
   ],
   "afectivo": [
@@ -23337,6 +23463,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title5",
       "art-29",
       "Artículo 29. Clases de votaciones."
+    ],
+    [
+      "BOE-A-2014-2599",
+      "title3",
+      "art-8",
+      "Artículo 8. Académicos y Académicas supernumerarios."
     ]
   ],
   "afis": [
@@ -24459,6 +24591,14 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title2",
       "art-53",
       "Artículo 53. Modificación de la Ley 21/2003, de 7 de ju"
+    ]
+  ],
+  "afrutado": [
+    [
+      "BOE-A-2014-3251",
+      "title1",
+      "art-7",
+      "Artículo 7. Indicaciones facultativas para la categoría"
     ]
   ]
 };

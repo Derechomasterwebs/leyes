@@ -5039,6 +5039,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
       "Artículo único. Modificación de la Ley 22/2003, de 9 de"
+    ],
+    [
+      "BOE-A-2014-6275",
+      "title4",
+      "art-8",
+      "Artículo 8. Umbrales de renta familiar."
     ]
   ],
   "situadas": [
@@ -16633,6 +16639,18 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title4",
       "art-21",
       "Artículo 21. Modificación del texto refundido de la Ley"
+    ],
+    [
+      "BOE-A-2014-3372",
+      "title3",
+      "art-22",
+      "Artículo 22. Elaboración y emisión de opiniones por la "
+    ],
+    [
+      "BOE-A-2013-13647",
+      "title2",
+      "art-4",
+      "Artículo 4. Contenido de la formación del mediador."
     ]
   ],
   "signos": [
@@ -18543,6 +18561,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title2",
       "art-3",
       "Artículo 3. Nombres, símbolos y otras reglas relativas "
+    ],
+    [
+      "BOE-A-2014-2599",
+      "title2",
+      "art-4",
+      "Artículo 4. Emblemas y distintivos."
     ]
   ],
   "situarse": [
@@ -25397,6 +25421,18 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title2",
       "art-6",
       "Artículo 6. Constitución de federaciones y confederacio"
+    ],
+    [
+      "BOE-A-2014-7065",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2013-13808",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "simultanea": [
@@ -26799,6 +26835,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title3",
       "art-122",
       "Artículo 122. Régimen jurídico de los privilegios marít"
+    ],
+    [
+      "BOE-A-2013-13809",
+      "title2",
+      "art-5",
+      "Artículo 5. Funciones de los organismos públicos superv"
     ]
   ],
   "sincronicas": [
@@ -31663,6 +31705,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title2",
       "art-11",
       "Artículo 11. Extinción y prescripción."
+    ],
+    [
+      "BOE-A-2013-13723",
+      "title2",
+      "art-3",
+      "Artículo 3. Órganos de gobierno."
     ]
   ],
   "sindicacion": [
@@ -32219,6 +32267,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title1",
       "art-10",
       "Artículo 10. Deber de sigilo e incompatibilidades."
+    ],
+    [
+      "BOE-A-2014-834",
+      "title5",
+      "art-14",
+      "Artículo 14. Régimen de personal."
     ]
   ],
   "simultanearse": [
@@ -34417,6 +34471,18 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title3",
       "art-21",
       "Artículo 21. Procedimiento."
+    ],
+    [
+      "BOE-A-2013-13808",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2013-13808",
+      "title1",
+      "art-16",
+      "Artículo 16. Simultáneo de funciones."
     ]
   ],
   "siniestralidad": [
@@ -37041,6 +37107,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title2",
       "art-35",
       "Artículo 35. Información suministrada."
+    ],
+    [
+      "BOE-A-2014-3251",
+      "title1",
+      "art-6",
+      "Artículo 6. Indicaciones facultativas para las categorí"
     ]
   ],
   "simplicidad": [
@@ -37151,6 +37223,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title7",
       "art-12-3",
       "Artículo 12. Información que deberá figurar en el instr"
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title3",
+      "art-34",
+      "Artículo 34. Colaboración entre administraciones públic"
     ]
   ],
   "siendole": [
@@ -38999,6 +39077,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title2",
       "art-17",
       "Artículo 17. Solicitud de abanderamiento de buques proc"
+    ],
+    [
+      "BOE-A-2013-13647",
+      "title3",
+      "art-25",
+      "Artículo 25. Convenios de colaboración."
     ]
   ],
   "singularidades": [
@@ -39271,6 +39355,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-6-1985-de-1-d",
       "Artículo único. Modificación de la Ley Orgánica 6/1985,"
+    ],
+    [
+      "BOE-A-2013-13809",
+      "title3",
+      "art-10",
+      "Artículo 10. Metas de rendimiento en materia de segurid"
     ]
   ],
   "situa": [
@@ -42969,6 +43059,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title1",
       "art-5",
       "Artículo 5. Competencias de la Agencia Estatal de Segur"
+    ],
+    [
+      "BOE-A-2014-6084",
+      "title2",
+      "art-7",
+      "Artículo 7. Reconocimiento mutuo."
     ]
   ],
   "simbolo": [
@@ -43343,6 +43439,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title2",
       "art-2",
       "Artículo 2. Sistema y unidades legales de medida."
+    ],
+    [
+      "BOE-A-2014-2599",
+      "title2",
+      "art-4",
+      "Artículo 4. Emblemas y distintivos."
     ]
   ],
   "simple": [
@@ -45911,6 +46013,24 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title1",
       "art-4",
       "Artículo 4. Principios de resolución."
+    ],
+    [
+      "BOE-A-2014-3372",
+      "title2",
+      "art-6",
+      "Artículo 6. Facultades y deber de colaboración en la re"
+    ],
+    [
+      "BOE-A-2013-13647",
+      "title5",
+      "art-31",
+      "Artículo 31. Responsables del procedimiento de mediació"
+    ],
+    [
+      "BOE-A-2013-13647",
+      "title5",
+      "art-33",
+      "Artículo 33. Formularios."
     ]
   ],
   "significativos": [
@@ -53573,6 +53693,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title2",
       "art-3",
       "Artículo 3. Funciones."
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title3",
+      "art-35",
+      "Artículo 35. Mecanismos de colaboración entre el Minist"
     ]
   ],
   "signifiquen": [
@@ -55421,6 +55547,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title1",
       "art-3",
       "Artículo 3. Cancelación de las operaciones de préstamo "
+    ],
+    [
+      "BOE-A-2013-13767",
+      "title9",
+      "art-35",
+      "Artículo 35. Definiciones de pérdidas a efectos del inc"
     ]
   ],
   "signifique": [
@@ -56963,6 +57095,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title1",
       "art-1",
       "Artículo 1. Modificación del texto refundido de la Ley "
+    ],
+    [
+      "BOE-A-2014-747",
+      "title1",
+      "articulo-quinto-modificacion-del-texto-refundido-de-la-ley-d",
+      "Artículo quinto. Modificación del texto refundido de la"
     ]
   ],
   "sindrome": [
@@ -57675,6 +57813,18 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title11",
       "art-49",
       "Artículo 49. Definición y clasificación de las reparaci"
+    ],
+    [
+      "BOE-A-2014-7065",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2014-7065",
+      "title5",
+      "art-34-ter",
+      "Artículo 34 ter. Actuaciones de las autoridades compete"
     ]
   ],
   "sintomas": [
@@ -58581,6 +58731,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title1",
       "art-13-ter",
       "Artículo 13 ter. Obligaciones vinculadas al Plan de Rec"
+    ],
+    [
+      "BOE-A-2013-13809",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "simplificara": [
@@ -59349,6 +59505,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title4",
       "art-21",
       "Artículo 21. Modificación del texto refundido de la Ley"
+    ],
+    [
+      "BOE-A-2014-3376",
+      "title6",
+      "art-20",
+      "Artículo 20. Obligaciones de información."
     ]
   ],
   "simultaneos": [
@@ -59841,6 +60003,18 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title5",
       "art-169",
       "Artículo 169. Efectos de la declaración de caducidad y "
+    ],
+    [
+      "BOE-A-2013-13810",
+      "title1",
+      "art-5",
+      "Artículo 5. Gestión, liquidación y pago del nivel mínim"
+    ],
+    [
+      "BOE-A-2013-13767",
+      "title3",
+      "art-12",
+      "Artículo 12. Cálculo del término de retribución por inv"
     ]
   ],
   "simultaneas": [
@@ -59957,6 +60131,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title2",
       "art-66",
       "Artículo 66. Bases imponibles, tipos de gravamen y cuot"
+    ],
+    [
+      "BOE-A-2013-13808",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "sintesis": [
@@ -60375,6 +60555,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-42-2007-de-13-de-dicie",
       "Artículo único. Modificación de la Ley 42/2007, de 13 d"
+    ],
+    [
+      "BOE-A-2014-6525",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación del Reglamento."
     ]
   ],
   "sito": [
@@ -60663,6 +60849,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title5",
       "art-79",
       "Artículo 79. Facultades de la Administración General de"
+    ],
+    [
+      "BOE-A-2014-3329",
+      "title1",
+      "articulo-unico-modificacion-del-texto-refundido-de-la-ley-ge",
+      "Artículo único. Modificación del texto refundido de la "
     ]
   ],
   "sinteticos": [
@@ -61123,6 +61315,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title8",
       "art-2-4",
       "Artículo 2. Verificación después de reparación o modifi"
+    ],
+    [
+      "BOE-A-2013-13647",
+      "title3",
+      "art-19",
+      "Artículo 19. Remisión a la Agencia «Boletín Oficial del"
     ]
   ],
   "sincrona": [
@@ -61517,6 +61715,18 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title2",
       "art-9",
       "Artículo 9. Clasificación de la cartuchería."
+    ],
+    [
+      "BOE-A-2014-1687",
+      "title4",
+      "art-17",
+      "Artículo 17. Simuladores."
+    ],
+    [
+      "BOE-A-2013-13726",
+      "title1",
+      "art-3",
+      "Artículo 3. Reserva de Competencias."
     ]
   ],
   "sistematizacion": [
@@ -64037,6 +64247,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title5",
       "art-74",
       "Artículo 74. Normas generales para la ocupación de las "
+    ],
+    [
+      "BOE-A-2014-2599",
+      "title2",
+      "art-4",
+      "Artículo 4. Emblemas y distintivos."
     ]
   ],
   "sistematizar": [
@@ -64323,6 +64539,24 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title1",
       "art-3",
       "Artículo 3. Solicitud y documentación."
+    ],
+    [
+      "BOE-A-2013-13810",
+      "title1",
+      "art-3",
+      "Artículo 3. Requisitos para la asignación del nivel mín"
+    ],
+    [
+      "BOE-A-2013-13810",
+      "title1",
+      "art-5",
+      "Artículo 5. Gestión, liquidación y pago del nivel mínim"
+    ],
+    [
+      "BOE-A-2013-13810",
+      "title1",
+      "art-6",
+      "Artículo 6. Acreditación de la aportación de las comuni"
     ]
   ],
   "siguenza": [
@@ -65659,6 +65893,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title3",
       "art-15",
       "Artículo 15. Reglas generales sobre la realización de l"
+    ],
+    [
+      "BOE-A-2014-3376",
+      "title3",
+      "art-8",
+      "Artículo 8. Determinación de los componentes de la fact"
     ]
   ],
   "simultaneado": [
@@ -66091,6 +66331,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title2",
       "art-7",
       "Artículo 7. Derechos y obligaciones de la empresa prove"
+    ],
+    [
+      "BOE-A-2013-13647",
+      "title3",
+      "art-19",
+      "Artículo 19. Remisión a la Agencia «Boletín Oficial del"
     ]
   ],
   "sinopsis": [
@@ -68035,6 +68281,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title1",
       "art-2",
       "Artículo 2. Modificación del Reglamento."
+    ],
+    [
+      "BOE-A-2014-6525",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación del Reglamento."
     ]
   ],
   "siniestra": [
@@ -68225,6 +68477,14 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title3",
       "art-16",
       "Artículo 16. Cuantificación de las ayudas."
+    ]
+  ],
+  "simultanean": [
+    [
+      "BOE-A-2013-13808",
+      "title1",
+      "art-16",
+      "Artículo 16. Simultáneo de funciones."
     ]
   ]
 };

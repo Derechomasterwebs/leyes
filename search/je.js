@@ -2273,6 +2273,12 @@ window.BOE_SEARCH_SHARDS["je"] = {
       "title1",
       "art-2",
       "Artículo 2. Dependencia."
+    ],
+    [
+      "BOE-A-2014-3673",
+      "title3",
+      "art-11",
+      "Artículo 11. Presentación, tramitación y resolución ini"
     ]
   ],
   "jerarquicamente": [
@@ -3357,6 +3363,18 @@ window.BOE_SEARCH_SHARDS["je"] = {
       "title4",
       "art-28",
       "Artículo 28. Resolución."
+    ],
+    [
+      "BOE-A-2014-3673",
+      "title1",
+      "art-4",
+      "Artículo 4. Competencias."
+    ],
+    [
+      "BOE-A-2014-3673",
+      "title3",
+      "art-11",
+      "Artículo 11. Presentación, tramitación y resolución ini"
     ]
   ],
   "jefatura": [

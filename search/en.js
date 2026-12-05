@@ -16177,6 +16177,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-organica-1-1996-de-1",
       "Artículo primero. Modificación de la Ley Orgánica 1/199"
+    ],
+    [
+      "BOE-A-2014-3329",
+      "title1",
+      "articulo-unico-modificacion-del-texto-refundido-de-la-ley-ge",
+      "Artículo único. Modificación del texto refundido de la "
     ]
   ],
   "encomiende": [
@@ -25657,6 +25663,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title4",
       "art-159",
       "Artículo 159. Embarque y desembarque."
+    ],
+    [
+      "BOE-A-2014-1687",
+      "title4",
+      "art-16",
+      "Artículo 16. Acreditación de los períodos de embarco."
     ]
   ],
   "entreguen": [
@@ -26187,6 +26199,18 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title11",
       "art-517",
       "Artículo 517. Requerimiento del tenedor desposeído."
+    ],
+    [
+      "BOE-A-2013-13767",
+      "title8",
+      "art-31",
+      "Artículo 31. Obligaciones de información."
+    ],
+    [
+      "BOE-A-2013-13647",
+      "title2",
+      "art-7",
+      "Artículo 7. Centros de formación."
     ]
   ],
   "encomendar": [
@@ -26939,6 +26963,24 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title1",
       "art-3",
       "Artículo 3. Emisión de la tarjeta de movimiento equina."
+    ],
+    [
+      "BOE-A-2014-7065",
+      "title5",
+      "art-31",
+      "Artículo 31. Registro de donantes de progenitores hemat"
+    ],
+    [
+      "BOE-A-2014-7065",
+      "title5",
+      "art-34-bis",
+      "Artículo 34 bis. Obligaciones de los establecimientos d"
+    ],
+    [
+      "BOE-A-2014-1525",
+      "title1",
+      "art-3",
+      "Artículo 3. Competencias de la Comisión intersectorial."
     ]
   ],
   "enfoque": [
@@ -30433,6 +30475,18 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title4",
       "art-165",
       "Artículo 165. Titulación y certificación obligatoria."
+    ],
+    [
+      "BOE-A-2014-2489",
+      "title1",
+      "art-4",
+      "Artículo 4. Responsabilidad sobre el combustible nuclea"
+    ],
+    [
+      "BOE-A-2014-2489",
+      "title1",
+      "art-9",
+      "Artículo 9. Objeto y funciones de la «Empresa Nacional "
     ]
   ],
   "encomienda": [
@@ -32509,6 +32563,24 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title4",
       "art-114",
       "Artículo 114. Modificación de la Ley 56/2003, de 16 de "
+    ],
+    [
+      "BOE-A-2014-6008",
+      "title4",
+      "art-16",
+      "Artículo 16. Acceso mediante acreditación de experienci"
+    ],
+    [
+      "BOE-A-2014-6008",
+      "title4",
+      "art-17",
+      "Artículo 17. Acceso para mayores de 45 años."
+    ],
+    [
+      "BOE-A-2014-6008",
+      "title4",
+      "art-19",
+      "Artículo 19. Calificación de la prueba de acceso para m"
     ]
   ],
   "envolturas": [
@@ -36217,6 +36289,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title2",
       "articulo-segundo-modificacion-de-la-ley-10-2010-de-28-de-abr",
       "Artículo segundo. Modificación de la Ley 10/2010, de 28"
+    ],
+    [
+      "BOE-A-2013-13726",
+      "title1",
+      "art-1",
+      "Artículo 1. Ámbito de aplicación."
     ]
   ],
   "enviar": [
@@ -37631,6 +37709,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title6",
       "art-337",
       "Artículo 337. Prescripción de acciones."
+    ],
+    [
+      "BOE-A-2014-3329",
+      "title1",
+      "articulo-unico-modificacion-del-texto-refundido-de-la-ley-ge",
+      "Artículo único. Modificación del texto refundido de la "
     ]
   ],
   "enteros": [
@@ -40077,6 +40161,24 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title7",
       "art-135",
       "Artículo 135. Documentación de la orden europea de prot"
+    ],
+    [
+      "BOE-A-2014-7065",
+      "title2",
+      "art-10",
+      "Artículo 10. Selección y evaluación del donante."
+    ],
+    [
+      "BOE-A-2014-7065",
+      "title2",
+      "art-11",
+      "Artículo 11. Procedimiento de obtención."
+    ],
+    [
+      "BOE-A-2014-747",
+      "title1",
+      "articulo-cuarto-modificacion-de-la-ley-17-2012-de-27-de-dici",
+      "Artículo cuarto. Modificación de la Ley 17/2012, de 27 "
     ]
   ],
   "entienda": [
@@ -40877,6 +40979,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title10",
       "art-482",
       "Artículo 482. Plazo y contenido de la notificación."
+    ],
+    [
+      "BOE-A-2013-13723",
+      "title2",
+      "art-26",
+      "Artículo 26. Funciones de la comisión de control."
     ]
   ],
   "energetica": [
@@ -42725,6 +42833,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title3",
       "art-8",
       "Artículo 8. Marco estratégico de seguridad de las redes"
+    ],
+    [
+      "BOE-A-2014-2599",
+      "title2",
+      "art-4",
+      "Artículo 4. Emblemas y distintivos."
     ]
   ],
   "engloba": [
@@ -45347,6 +45461,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title2",
       "art-24",
       "Artículo 24. Propuesta de Aena, S.A., de Documento de R"
+    ],
+    [
+      "BOE-A-2014-3329",
+      "title1",
+      "articulo-unico-modificacion-del-texto-refundido-de-la-ley-ge",
+      "Artículo único. Modificación del texto refundido de la "
     ]
   ],
   "entregara": [
@@ -50313,6 +50433,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title2",
       "art-22",
       "Artículo 22. Medidas derivadas de la actividad inspecto"
+    ],
+    [
+      "BOE-A-2014-876",
+      "title1",
+      "art-6",
+      "Artículo 6. Programas de armamento y material."
     ]
   ],
   "encargarse": [
@@ -50549,6 +50675,18 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title1",
       "art-16",
       "Artículo 16. Régimen de contratación."
+    ],
+    [
+      "BOE-A-2014-7065",
+      "title2",
+      "art-10",
+      "Artículo 10. Selección y evaluación del donante."
+    ],
+    [
+      "BOE-A-2014-834",
+      "title8",
+      "art-20",
+      "Artículo 20. Medio propio instrumental y servicio técni"
     ]
   ],
   "enferma": [
@@ -54387,6 +54525,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title1",
       "articulo-segundo-modificacion-de-la-ley-20-2011-de-21-de-jul",
       "Artículo segundo. Modificación de la Ley 20/2011, de 21"
+    ],
+    [
+      "BOE-A-2014-3329",
+      "title1",
+      "articulo-unico-modificacion-del-texto-refundido-de-la-ley-ge",
+      "Artículo único. Modificación del texto refundido de la "
     ]
   ],
   "encomiendas": [
@@ -54821,6 +54965,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title1",
       "art-16",
       "Artículo 16. Régimen de contratación."
+    ],
+    [
+      "BOE-A-2014-834",
+      "title8",
+      "art-20",
+      "Artículo 20. Medio propio instrumental y servicio técni"
     ]
   ],
   "encomendante": [
@@ -54847,6 +54997,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title7",
       "art-30",
       "Artículo 30. Régimen de contratación y actuaciones como"
+    ],
+    [
+      "BOE-A-2014-834",
+      "title8",
+      "art-20",
+      "Artículo 20. Medio propio instrumental y servicio técni"
     ]
   ],
   "encontrarse": [
@@ -59051,6 +59207,30 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title11",
       "art-216",
       "Artículo 216. Ejecución de una orden europea de investi"
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title3",
+      "art-27",
+      "Artículo 27. Coste y financiación del servicio universa"
+    ],
+    [
+      "BOE-A-2014-2599",
+      "title4",
+      "art-23",
+      "Artículo 23. Tesorería."
+    ],
+    [
+      "BOE-A-2014-2599",
+      "title4",
+      "art-29",
+      "Artículo 29. Composición y funciones de las Comisiones "
+    ],
+    [
+      "BOE-A-2014-1525",
+      "title1",
+      "art-6",
+      "Artículo 6. Grupos de trabajo."
     ]
   ],
   "enumeradas": [
@@ -60141,6 +60321,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title7",
       "art-138",
       "Artículo 138. Seguridad del producto."
+    ],
+    [
+      "BOE-A-2014-1687",
+      "title5",
+      "art-21",
+      "Artículo 21. Dispensas."
     ]
   ],
   "entendido": [
@@ -61301,6 +61487,24 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2014-2489",
+      "title1",
+      "art-13",
+      "Artículo 13. Almacenamiento definitivo de residuos radi"
+    ],
+    [
+      "BOE-A-2014-1687",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2013-13767",
+      "title8",
+      "art-31",
+      "Artículo 31. Obligaciones de información."
     ]
   ],
   "enmendados": [
@@ -61749,6 +61953,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title1",
       "art-6",
       "Artículo 6. Propuestas de alta médica formuladas por la"
+    ],
+    [
+      "BOE-A-2014-3329",
+      "title1",
+      "articulo-unico-modificacion-del-texto-refundido-de-la-ley-ge",
+      "Artículo único. Modificación del texto refundido de la "
     ]
   ],
   "enjuiciamiento": [
@@ -65075,6 +65285,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-42-2007-de-13-de-dicie",
       "Artículo único. Modificación de la Ley 42/2007, de 13 d"
+    ],
+    [
+      "BOE-A-2014-3329",
+      "title1",
+      "articulo-unico-modificacion-del-texto-refundido-de-la-ley-ge",
+      "Artículo único. Modificación del texto refundido de la "
     ]
   ],
   "encuestas": [
@@ -65497,6 +65713,36 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title2",
       "art-29",
       "Artículo 29. Contenido del Documento de Regulación Aero"
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title3",
+      "art-49",
+      "Artículo 49. Guías de abonados."
+    ],
+    [
+      "BOE-A-2014-458",
+      "title2",
+      "art-10",
+      "Artículo 10. Fines y funciones."
+    ],
+    [
+      "BOE-A-2014-458",
+      "title2",
+      "art-13",
+      "Artículo 13. Informe Anual sobre la situación de plazos"
+    ],
+    [
+      "BOE-A-2013-13809",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2013-13809",
+      "title3",
+      "art-12",
+      "Artículo 12. Suministro de datos e información."
     ]
   ],
   "enriquecimiento": [
@@ -68139,6 +68385,18 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title3",
       "art-18",
       "Artículo 18. Ayudas visuales y sistemas eléctricos."
+    ],
+    [
+      "BOE-A-2014-7065",
+      "title1",
+      "art-4",
+      "Artículo 4. Promoción y publicidad."
+    ],
+    [
+      "BOE-A-2014-3329",
+      "title1",
+      "articulo-unico-modificacion-del-texto-refundido-de-la-ley-ge",
+      "Artículo único. Modificación del texto refundido de la "
     ]
   ],
   "encuadrarse": [
@@ -69421,6 +69679,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title3",
       "art-12",
       "Artículo 12. Profesorado."
+    ],
+    [
+      "BOE-A-2014-2360",
+      "title6",
+      "art-20",
+      "Artículo 20. Profesorado."
     ]
   ],
   "entres": [
@@ -70037,6 +70301,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title5",
       "art-229",
       "Artículo 229. Presentación de las mercancías para su em"
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title3",
+      "art-45",
+      "Artículo 45. Infraestructuras comunes y redes de comuni"
     ]
   ],
   "encomendarse": [
@@ -70267,6 +70537,18 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title1",
       "art-18",
       "Artículo 18. Asistencia jurídica."
+    ],
+    [
+      "BOE-A-2013-13727",
+      "title3",
+      "art-4",
+      "Artículo 4. Convenios."
+    ],
+    [
+      "BOE-A-2013-13727",
+      "title3",
+      "art-11",
+      "Artículo 11. Explotación de la infraestructura ferrovia"
     ]
   ],
   "encontrandose": [
@@ -71353,6 +71635,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title6",
       "art-121",
       "Artículo 121. Ejecución en España de la resolución sobr"
+    ],
+    [
+      "BOE-A-2014-7065",
+      "title3",
+      "art-23-ter",
+      "Artículo 23 ter. Acuerdos escritos con proveedores de t"
     ]
   ],
   "enumeracion": [
@@ -71685,6 +71973,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title9",
       "art-409",
       "Artículo 409. Enumeración de los intereses."
+    ],
+    [
+      "BOE-A-2014-834",
+      "title3",
+      "art-7",
+      "Artículo 7. Funciones del Consejo de Administración."
     ]
   ],
   "ensayo": [
@@ -72757,6 +73051,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title1",
       "art-6",
       "Artículo 6. Funcionamiento."
+    ],
+    [
+      "BOE-A-2013-13724",
+      "title1",
+      "art-2",
+      "Artículo 2. Mecanismo de cobertura de los comercializad"
     ]
   ],
   "entregas": [
@@ -74431,6 +74731,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title3",
       "art-13",
       "Artículo 13. Deberes."
+    ],
+    [
+      "BOE-A-2014-2599",
+      "title7",
+      "art-36",
+      "Artículo 36. Propiedad académica de los textos."
     ]
   ],
   "encargarseles": [
@@ -75259,6 +75565,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title2",
       "art-10",
       "Artículo 10. Organización y funcionamiento."
+    ],
+    [
+      "BOE-A-2013-13767",
+      "title2",
+      "art-6",
+      "Artículo 6. Criterios generales de retribución de la ac"
     ]
   ],
   "entredicho": [
@@ -77351,6 +77663,18 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title2",
       "art-7",
       "Artículo 7. Procedimientos de autorización o de modific"
+    ],
+    [
+      "BOE-A-2014-7065",
+      "title3",
+      "art-24",
+      "Artículo 24. Relaciones entre los establecimientos de t"
+    ],
+    [
+      "BOE-A-2014-7065",
+      "title5",
+      "art-32",
+      "Artículo 32. Sistema de información general."
     ]
   ],
   "enumeraran": [
@@ -78133,6 +78457,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title2",
       "art-17",
       "Artículo 17. Competencias específicas en materia de mod"
+    ],
+    [
+      "BOE-A-2014-6085",
+      "title1",
+      "art-8",
+      "Artículo 8. Requisitos en materia de trazabilidad de lo"
     ]
   ],
   "enmendar": [
@@ -82227,6 +82557,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title6",
       "art-332",
       "Artículo 332. Documentación."
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title3",
+      "art-25",
+      "Artículo 25. Concepto y ámbito de aplicación."
     ]
   ],
   "envien": [
@@ -82549,6 +82885,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title3",
       "art-13",
       "Artículo 13. Entrega del AEE usado para la reutilizació"
+    ],
+    [
+      "BOE-A-2014-3329",
+      "title1",
+      "articulo-unico-modificacion-del-texto-refundido-de-la-ley-ge",
+      "Artículo único. Modificación del texto refundido de la "
     ]
   ],
   "encontrasen": [
@@ -84189,6 +84531,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title5",
       "art-214",
       "Artículo 214. Falta de puesta a disposición."
+    ],
+    [
+      "BOE-A-2013-13767",
+      "title8",
+      "art-31",
+      "Artículo 31. Obligaciones de información."
     ]
   ],
   "envejecimiento": [
@@ -84407,6 +84755,18 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title3",
       "art-6-7",
       "Artículo 6. Diseño y construcción de recipientes y tube"
+    ],
+    [
+      "BOE-A-2014-3251",
+      "title1",
+      "art-2",
+      "Artículo 2. Indicaciones facultativas para la categoría"
+    ],
+    [
+      "BOE-A-2014-3251",
+      "title1",
+      "art-3",
+      "Artículo 3. Normas complementarias para la producción, "
     ]
   ],
   "entregaran": [
@@ -84919,6 +85279,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title4",
       "art-23",
       "Artículo 23. Información sobre la recogida y transporte"
+    ],
+    [
+      "BOE-A-2014-6084",
+      "title2",
+      "art-21",
+      "Artículo 21. Inspecciones periódicas de las instalacion"
     ]
   ],
   "encuentro": [
@@ -85267,6 +85633,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title3",
       "art-28",
       "Artículo 28. Gestión colegial de cobro."
+    ],
+    [
+      "BOE-A-2014-1525",
+      "title1",
+      "art-6",
+      "Artículo 6. Grupos de trabajo."
     ]
   ],
   "entradas": [
@@ -86151,6 +86523,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title5",
       "art-49",
       "Artículo 49. Medidas de carácter provisional."
+    ],
+    [
+      "BOE-A-2013-13808",
+      "title1",
+      "art-20",
+      "Artículo 20. Reglas especiales sobre usos y aguas abrig"
     ]
   ],
   "enfermas": [
@@ -88557,6 +88935,24 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2014-7065",
+      "title5",
+      "art-33",
+      "Artículo 33. Trazabilidad."
+    ],
+    [
+      "BOE-A-2014-6277",
+      "title3",
+      "art-11",
+      "Artículo 11. Trazabilidad."
+    ],
+    [
+      "BOE-A-2014-508",
+      "title4",
+      "art-11",
+      "Artículo 11. Fines y actividades."
     ]
   ],
   "enroladas": [
@@ -89353,6 +89749,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title5",
       "art-277",
       "Artículo 277. Régimen de responsabilidad."
+    ],
+    [
+      "BOE-A-2014-5399",
+      "title1",
+      "art-5",
+      "Artículo 5. Vigilancia del mercado."
     ]
   ],
   "encontraren": [
@@ -91011,6 +91413,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title4",
       "art-26",
       "Artículo 26. Recogida de RAEE profesionales por los pro"
+    ],
+    [
+      "BOE-A-2014-1687",
+      "title4",
+      "art-14",
+      "Artículo 14. Calidad de la formación."
     ]
   ],
   "entorpezca": [
@@ -91423,6 +91831,24 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title4",
       "art-18",
       "Artículo 18. Seguimiento y control."
+    ],
+    [
+      "BOE-A-2014-6008",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2014-458",
+      "title2",
+      "art-10",
+      "Artículo 10. Fines y funciones."
+    ],
+    [
+      "BOE-A-2014-458",
+      "title2",
+      "art-13",
+      "Artículo 13. Informe Anual sobre la situación de plazos"
     ]
   ],
   "encubrieren": [
@@ -92279,6 +92705,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title2",
       "art-22",
       "Artículo 22. Garantías para el mantenimiento de la red "
+    ],
+    [
+      "BOE-A-2013-13723",
+      "title2",
+      "art-18",
+      "Artículo 18. Causas de incompatibilidad."
     ]
   ],
   "ensena": [
@@ -92755,6 +93187,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title1",
       "articulo-segundo-modificacion-del-texto-refundido-de-la-ley-",
       "Artículo segundo. Modificación del texto refundido de l"
+    ],
+    [
+      "BOE-A-2014-6275",
+      "title4",
+      "art-11",
+      "Artículo 11. Umbrales indicativos de patrimonio familia"
     ]
   ],
   "entorpecer": [
@@ -93473,6 +93911,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title3",
       "art-82",
       "Artículo 82. Sanciones por las infracciones tipificadas"
+    ],
+    [
+      "BOE-A-2014-834",
+      "title4",
+      "art-12",
+      "Artículo 12. La Comisión Consultiva de Ahorro y Eficien"
     ]
   ],
   "enchufable": [
@@ -94749,6 +95193,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2013-13809",
+      "title1",
+      "art-4",
+      "Artículo 4. Proveedores de productos y servicios aeroná"
     ]
   ],
   "ensenas": [
@@ -96559,6 +97009,18 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title1",
       "art-5",
       "Artículo 5. Comercialización y registro."
+    ],
+    [
+      "BOE-A-2013-13723",
+      "title2",
+      "art-31",
+      "Artículo 31. Informe de gobierno corporativo e informe "
+    ],
+    [
+      "BOE-A-2013-13723",
+      "title3",
+      "art-48",
+      "Artículo 48. Informe anual de gobierno corporativo."
     ]
   ],
   "enganosas": [
@@ -96669,6 +97131,18 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title8",
+      "art-77",
+      "Artículo 77. Infracciones graves."
+    ],
+    [
+      "BOE-A-2014-3329",
+      "title1",
+      "articulo-unico-modificacion-del-texto-refundido-de-la-ley-ge",
+      "Artículo único. Modificación del texto refundido de la "
     ]
   ],
   "entablados": [
@@ -97451,6 +97925,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
       "Artículo único. Modificación de la Ley 22/2003, de 9 de"
+    ],
+    [
+      "BOE-A-2013-13727",
+      "title4",
+      "art-16",
+      "Artículo 16. Competencias del Consejo de Administración"
     ]
   ],
   "ensenar": [
@@ -98053,6 +98533,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title3",
       "art-72",
       "Artículo 72. Fondo Nacional de Eficiencia Energética."
+    ],
+    [
+      "BOE-A-2014-3329",
+      "title1",
+      "articulo-unico-modificacion-del-texto-refundido-de-la-ley-ge",
+      "Artículo único. Modificación del texto refundido de la "
     ]
   ],
   "enmarquen": [
@@ -99205,6 +99691,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title2",
       "art-50",
       "Artículo 50. Operación de aeronaves civiles pilotadas p"
+    ],
+    [
+      "BOE-A-2014-747",
+      "title1",
+      "articulo-undecimo-modificacion-de-la-ley-22-2013-de-23-de-di",
+      "Artículo undécimo. Modificación de la ley 22/2013, de 2"
     ]
   ],
   "enviadas": [
@@ -99539,6 +100031,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title2",
       "articulo-segundo-modificacion-de-la-ley-38-2015-de-29-de-sep",
       "Artículo segundo. Modificación de la Ley 38/2015, de 29"
+    ],
+    [
+      "BOE-A-2014-7065",
+      "title4",
+      "art-27",
+      "Artículo 27. Acceso a las células y tejidos y condicion"
     ]
   ],
   "encontraron": [
@@ -99621,6 +100119,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2014-3656",
+      "title1",
+      "articulo-unico-modificacion-de-la-cuantia-de-la-tasa-por-ins",
+      "Artículo único. Modificación de la cuantía de la tasa p"
     ]
   ],
   "enrolados": [
@@ -99701,6 +100205,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title3",
       "art-83",
       "Artículo 83. Cuaderno de Bitácora."
+    ],
+    [
+      "BOE-A-2014-1687",
+      "title4",
+      "art-15",
+      "Artículo 15. Formación a bordo."
     ]
   ],
   "enarenado": [
@@ -99831,6 +100341,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title1",
       "art-6",
       "Artículo 6. Descripción de la condecoración correspondi"
+    ],
+    [
+      "BOE-A-2013-13767",
+      "title7",
+      "art-29",
+      "Artículo 29. Pagos por derechos de enganche, verificaci"
     ]
   ],
   "entablarse": [
@@ -100487,6 +101003,24 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title3",
       "art-58",
       "Artículo 58. Listado de operadores al por mayor de GLP "
+    ],
+    [
+      "BOE-A-2014-7065",
+      "title5",
+      "art-34-bis",
+      "Artículo 34 bis. Obligaciones de los establecimientos d"
+    ],
+    [
+      "BOE-A-2014-3329",
+      "title1",
+      "articulo-unico-modificacion-del-texto-refundido-de-la-ley-ge",
+      "Artículo único. Modificación del texto refundido de la "
+    ],
+    [
+      "BOE-A-2014-3251",
+      "title1",
+      "art-10",
+      "Artículo 10. Requisitos de comercialización."
     ]
   ],
   "envuelven": [
@@ -102507,6 +103041,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title10",
       "art-124",
       "Artículo 124. Tipos de expedientes de autorización de o"
+    ],
+    [
+      "BOE-A-2013-13767",
+      "title7",
+      "art-24",
+      "Artículo 24. Retribución por acometidas."
     ]
   ],
   "envergadura": [
@@ -102873,6 +103413,18 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title2",
       "art-9",
       "Artículo 9. Contratación de capacidad de salida desde e"
+    ],
+    [
+      "BOE-A-2014-3376",
+      "title3",
+      "art-5",
+      "Artículo 5. Definición y condiciones de aplicación de l"
+    ],
+    [
+      "BOE-A-2014-508",
+      "title3",
+      "art-7",
+      "Artículo 7. Transferencia de medios."
     ]
   ],
   "envia": [
@@ -104167,6 +104719,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title1",
       "art-1",
       "Artículo 1. Reglas de explotación del trasvase Tajo-Seg"
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title3",
+      "art-47",
+      "Artículo 47. Derechos específicos de los usuarios final"
     ]
   ],
   "encaje": [
@@ -104901,6 +105459,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title3",
       "art-108",
       "Artículo 108. Concepto y régimen."
+    ],
+    [
+      "BOE-A-2014-1687",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "ensayadas": [
@@ -104981,6 +105545,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title2",
       "art-5",
       "Artículo 5. Especializaciones de los títulos de Técnico"
+    ],
+    [
+      "BOE-A-2013-13767",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "encontradas": [
@@ -105091,6 +105661,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title3",
       "art-15",
       "Artículo 15. Comunicaciones."
+    ],
+    [
+      "BOE-A-2014-1687",
+      "title7",
+      "art-29",
+      "Artículo 29. Inspección de buques pesqueros con pabelló"
     ]
   ],
   "enfrentan": [
@@ -105337,6 +105913,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title3",
       "art-13",
       "Artículo 13. Deberes."
+    ],
+    [
+      "BOE-A-2014-2599",
+      "title3",
+      "art-14",
+      "Artículo 14. Deberes de los Académicos y Académicas."
     ]
   ],
   "enclavamiento": [
@@ -106253,6 +106835,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title5",
       "art-30",
       "Artículo 30. Obligaciones de las partes."
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title3",
+      "art-28",
+      "Artículo 28. Otras obligaciones de servicio público."
     ]
   ],
   "enclavan": [
@@ -106501,6 +107089,36 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title4",
       "art-13",
       "Artículo 13. Transferencia de material radiactivo sin t"
+    ],
+    [
+      "BOE-A-2014-2489",
+      "title1",
+      "art-7",
+      "Artículo 7. Financiación de las actividades del Plan Ge"
+    ],
+    [
+      "BOE-A-2014-2489",
+      "title1",
+      "art-9",
+      "Artículo 9. Objeto y funciones de la «Empresa Nacional "
+    ],
+    [
+      "BOE-A-2014-2489",
+      "title1",
+      "art-10",
+      "Artículo 10. Control de actuaciones y planes de ENRESA."
+    ],
+    [
+      "BOE-A-2014-2489",
+      "title1",
+      "art-11",
+      "Artículo 11. Especificaciones técnico-administrativas d"
+    ],
+    [
+      "BOE-A-2014-2489",
+      "title1",
+      "art-12",
+      "Artículo 12. Control de la seguridad de la gestión del "
     ]
   ],
   "enld": [
@@ -106973,6 +107591,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title2",
       "articulo-segundo-modificacion-de-la-ley-10-2010-de-28-de-abr",
       "Artículo segundo. Modificación de la Ley 10/2010, de 28"
+    ],
+    [
+      "BOE-A-2013-13647",
+      "title5",
+      "art-31",
+      "Artículo 31. Responsables del procedimiento de mediació"
     ]
   ],
   "entera": [
@@ -107077,6 +107701,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title2",
       "articulo-segundo-modificacion-de-la-ley-10-2010-de-28-de-abr",
       "Artículo segundo. Modificación de la Ley 10/2010, de 28"
+    ],
+    [
+      "BOE-A-2013-13723",
+      "title2",
+      "art-16",
+      "Artículo 16. Elección del consejo de administración."
     ]
   ],
   "endosados": [
@@ -107205,6 +107835,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title4",
       "articulo-sexto-modificacion-de-la-ley-45-1999-de-29-de-novie",
       "Artículo sexto. Modificación de la Ley 45/1999, de 29 d"
+    ],
+    [
+      "BOE-A-2013-13767",
+      "title9",
+      "art-35",
+      "Artículo 35. Definiciones de pérdidas a efectos del inc"
     ]
   ],
   "entregarle": [
@@ -107465,6 +108101,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title6",
       "art-333",
       "Artículo 333. Fundamento de la responsabilidad del mani"
+    ],
+    [
+      "BOE-A-2014-3329",
+      "title1",
+      "articulo-unico-modificacion-del-texto-refundido-de-la-ley-ge",
+      "Artículo único. Modificación del texto refundido de la "
     ]
   ],
   "engendrar": [
@@ -108025,6 +108667,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title4",
       "art-14",
       "Artículo 14. Órgano de supervisión."
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title3",
+      "art-44",
+      "Artículo 44. Integridad y seguridad de las redes y de l"
     ]
   ],
   "endeudarse": [
@@ -108679,6 +109327,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title5",
       "art-29",
       "Artículo 29. Requisitos del sitio web o aplicación móvi"
+    ],
+    [
+      "BOE-A-2013-13767",
+      "title2",
+      "art-9",
+      "Artículo 9. Herramientas regulatorias para el cálculo d"
     ]
   ],
   "entrevistarse": [
@@ -108883,6 +109537,18 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title10",
       "art-473",
       "Artículo 473. Embargo por otros créditos."
+    ],
+    [
+      "BOE-A-2014-1687",
+      "title4",
+      "art-16",
+      "Artículo 16. Acreditación de los períodos de embarco."
+    ],
+    [
+      "BOE-A-2014-1687",
+      "title7",
+      "art-29",
+      "Artículo 29. Inspección de buques pesqueros con pabelló"
     ]
   ],
   "enmendaba": [
@@ -109461,6 +110127,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title8",
       "art-186",
       "Artículo 186. Compra de créditos con cargo a recursos d"
+    ],
+    [
+      "BOE-A-2014-834",
+      "title8",
+      "art-20",
+      "Artículo 20. Medio propio instrumental y servicio técni"
     ]
   ],
   "enclaves": [
@@ -109621,6 +110293,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title4",
       "art-26",
       "Artículo 26. Superación de las normas de calidad ambien"
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title5",
+      "art-60",
+      "Artículo 60. De la administración del dominio público r"
     ]
   ],
   "ensancha": [
@@ -109735,6 +110413,18 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title4",
       "art-179",
       "Artículo 179. Testamentos y fallecimiento durante la na"
+    ],
+    [
+      "BOE-A-2013-13808",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2013-13808",
+      "title1",
+      "art-21",
+      "Artículo 21. Reglas especiales para actividades pesquer"
     ]
   ],
   "enredo": [
@@ -110025,6 +110715,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title9",
       "art-39",
       "Artículo 39. Promotor."
+    ],
+    [
+      "BOE-A-2014-6085",
+      "title1",
+      "art-9",
+      "Artículo 9. Requisitos de certificación aplicables a la"
     ]
   ],
   "encendido": [
@@ -110191,6 +110887,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title3",
       "art-18",
       "Artículo 18. Sistemas de recuperación de costes."
+    ],
+    [
+      "BOE-A-2013-13647",
+      "title5",
+      "art-31",
+      "Artículo 31. Responsables del procedimiento de mediació"
     ]
   ],
   "envasadoras": [
@@ -111515,6 +112217,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title10",
       "art-177",
       "Artículo 177. Regulación."
+    ],
+    [
+      "BOE-A-2014-1687",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "enfocada": [
@@ -112339,6 +113047,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title1",
       "art-3",
       "Artículo 3. Régimen jurídico de los turistas y presunci"
+    ],
+    [
+      "BOE-A-2013-13808",
+      "title1",
+      "art-19",
+      "Artículo 19. Enrole en categoría superior."
     ]
   ],
   "encubrirlas": [
@@ -113483,6 +114197,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2014-1687",
+      "title7",
+      "art-29",
+      "Artículo 29. Inspección de buques pesqueros con pabelló"
     ]
   ],
   "encarnan": [
@@ -114157,6 +114877,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title9",
       "art-64",
       "Artículo 64. Régimen general."
+    ],
+    [
+      "BOE-A-2014-6277",
+      "title1",
+      "art-3",
+      "Artículo 3. Carácter de la autorización de uso."
     ]
   ],
   "encargarsele": [
@@ -115899,6 +116625,18 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title3",
       "articulo-quinto-modificacion-del-real-decreto-ley-9-2014-de-",
       "Artículo quinto. Modificación del Real Decreto-ley 9/20"
+    ],
+    [
+      "BOE-A-2014-7065",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2014-7065",
+      "title5",
+      "art-34",
+      "Artículo 34. Sistema europeo de codificación."
     ]
   ],
   "encomendantes": [
@@ -116629,6 +117367,18 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title5",
       "art-24",
       "Artículo 24. Menciones relativas al envejecimiento del "
+    ],
+    [
+      "BOE-A-2014-3251",
+      "title1",
+      "art-2",
+      "Artículo 2. Indicaciones facultativas para la categoría"
+    ],
+    [
+      "BOE-A-2014-3251",
+      "title1",
+      "art-4",
+      "Artículo 4. Indicaciones facultativas para la categoría"
     ]
   ],
   "ensacado": [
@@ -117185,6 +117935,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title2",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2014-7065",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "entidadoalapersona": [
@@ -117347,6 +118103,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title10",
       "art-481",
       "Artículo 481. Notificación de la venta forzosa."
+    ],
+    [
+      "BOE-A-2014-1687",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "endogeno": [
@@ -117623,6 +118385,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title3",
       "art-86",
       "Artículo 86. Comunicación de la Subdirección General de"
+    ],
+    [
+      "BOE-A-2014-5738",
+      "title2",
+      "art-3",
+      "Artículo 3. Funciones."
     ]
   ],
   "enrolarse": [
@@ -117631,6 +118399,18 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title2",
       "art-12",
       "Artículo 12. Certificados médicos de aptitud para el em"
+    ],
+    [
+      "BOE-A-2014-1687",
+      "title2",
+      "art-5",
+      "Artículo 5. Capitán de pesca."
+    ],
+    [
+      "BOE-A-2013-13808",
+      "title1",
+      "art-17",
+      "Artículo 17. Alumnos."
     ]
   ],
   "envejecen": [
@@ -117911,6 +118691,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title1",
       "art-2",
       "Artículo 2. Modificación del Reglamento."
+    ],
+    [
+      "BOE-A-2014-6525",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación del Reglamento."
     ]
   ],
   "enterprise": [
@@ -118155,6 +118941,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title1",
       "art-2",
       "Artículo 2. Modificación del Reglamento."
+    ],
+    [
+      "BOE-A-2014-6525",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación del Reglamento."
     ]
   ],
   "entablase": [
@@ -118273,6 +119065,86 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title11",
       "art-519",
       "Artículo 519. Traslado del requerimiento y alegaciones."
+    ]
+  ],
+  "enumerarse": [
+    [
+      "BOE-A-2014-3329",
+      "title1",
+      "articulo-unico-modificacion-del-texto-refundido-de-la-ley-ge",
+      "Artículo único. Modificación del texto refundido de la "
+    ]
+  ],
+  "entregarnos": [
+    [
+      "BOE-A-2014-3329",
+      "title1",
+      "articulo-unico-modificacion-del-texto-refundido-de-la-ley-ge",
+      "Artículo único. Modificación del texto refundido de la "
+    ]
+  ],
+  "ensamble": [
+    [
+      "BOE-A-2014-3251",
+      "title1",
+      "art-2",
+      "Artículo 2. Indicaciones facultativas para la categoría"
+    ]
+  ],
+  "envejecidos": [
+    [
+      "BOE-A-2014-3251",
+      "title1",
+      "art-3",
+      "Artículo 3. Normas complementarias para la producción, "
+    ]
+  ],
+  "entrelazadas": [
+    [
+      "BOE-A-2014-2599",
+      "title2",
+      "art-4",
+      "Artículo 4. Emblemas y distintivos."
+    ]
+  ],
+  "enrollado": [
+    [
+      "BOE-A-2014-2599",
+      "title2",
+      "art-4",
+      "Artículo 4. Emblemas y distintivos."
+    ]
+  ],
+  "entrelazado": [
+    [
+      "BOE-A-2014-2599",
+      "title2",
+      "art-4",
+      "Artículo 4. Emblemas y distintivos."
+    ]
+  ],
+  "enroles": [
+    [
+      "BOE-A-2013-13808",
+      "title1",
+      "art-19",
+      "Artículo 19. Enrole en categoría superior."
+    ]
+  ],
+  "engrasador": [
+    [
+      "BOE-A-2013-13808",
+      "title1",
+      "art-21",
+      "Artículo 21. Reglas especiales para actividades pesquer"
+    ]
+  ],
+  "enlaza": [
+    [
+      "BOE-A-2013-13767",
+      "title2",
+      "art-9",
+      "Artículo 9. Herramientas regulatorias para el cálculo d"
     ]
   ]
 };

@@ -7515,6 +7515,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title7",
       "art-198",
       "Artículo 198. Caducidad del título administrativo."
+    ],
+    [
+      "BOE-A-2013-13767",
+      "title4",
+      "art-17",
+      "Artículo 17. Control de ejecución de los planes de inve"
     ]
   ],
   "ampliara": [
@@ -15171,6 +15177,18 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title4",
       "art-52",
       "Artículo 52. Extensión y régimen de la servidumbre de t"
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title2",
+      "art-13",
+      "Artículo 13. Mercados de referencia y operadores con po"
+    ],
+    [
+      "BOE-A-2013-13808",
+      "title1",
+      "art-9",
+      "Artículo 9. Tramitación."
     ]
   ],
   "amortizacion": [
@@ -16701,6 +16719,18 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title2",
       "art-56",
       "Artículo 56. Modificación del Texto Refundido de la Ley"
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title3",
+      "art-29",
+      "Artículo 29. Derecho de ocupación de la propiedad priva"
+    ],
+    [
+      "BOE-A-2013-13767",
+      "title7",
+      "art-25",
+      "Artículo 25. Criterios para la determinación de los pag"
     ]
   ],
   "amortizar": [
@@ -18909,6 +18939,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title9",
       "art-437",
       "Artículo 437. Liquidación del siniestro y pago de la in"
+    ],
+    [
+      "BOE-A-2014-508",
+      "title4",
+      "art-15",
+      "Artículo 15. Nombramiento y cese del Director de Coordi"
     ]
   ],
   "amparandose": [
@@ -20737,6 +20773,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title5",
       "art-173",
       "Artículo 173. Plazo para la petición de la prórroga de "
+    ],
+    [
+      "BOE-A-2013-13723",
+      "title3",
+      "art-46",
+      "Artículo 46. Funciones del Banco de España."
     ]
   ],
   "amparara": [
@@ -21171,6 +21213,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-6-1985-de-1-d",
       "Artículo único. Modificación de la Ley Orgánica 6/1985,"
+    ],
+    [
+      "BOE-A-2013-13809",
+      "title3",
+      "art-10",
+      "Artículo 10. Metas de rendimiento en materia de segurid"
     ]
   ],
   "ampararan": [
@@ -22399,6 +22447,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2014-7065",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "amplian": [
@@ -22449,6 +22503,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title3",
       "art-33",
       "Artículo 33. Suspensión de plazos en el ámbito tributar"
+    ],
+    [
+      "BOE-A-2014-5591",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
     ]
   ],
   "amparen": [
@@ -23169,6 +23229,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title4",
       "art-27",
       "Artículo 27. Sanciones."
+    ],
+    [
+      "BOE-A-2013-13723",
+      "title3",
+      "art-48",
+      "Artículo 48. Informe anual de gobierno corporativo."
     ]
   ],
   "amparada": [
@@ -25225,6 +25291,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title5",
       "art-30",
       "Artículo 30. Ingresos de la Academia."
+    ],
+    [
+      "BOE-A-2014-2599",
+      "title5",
+      "art-31",
+      "Artículo 31. Fondos económicos."
     ]
   ],
   "amiotrofica": [
@@ -27807,6 +27879,18 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title2",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2014-3372",
+      "title3",
+      "art-11",
+      "Artículo 11. Remisión de la propuesta de informe."
+    ],
+    [
+      "BOE-A-2014-3372",
+      "title3",
+      "art-22",
+      "Artículo 22. Elaboración y emisión de opiniones por la "
     ]
   ],
   "ambigua": [
@@ -27827,6 +27911,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title2",
       "art-7",
       "Artículo 7. Omisiones engañosas."
+    ],
+    [
+      "BOE-A-2014-3329",
+      "title1",
+      "articulo-unico-modificacion-del-texto-refundido-de-la-ley-ge",
+      "Artículo único. Modificación del texto refundido de la "
     ]
   ],
   "amenazar": [
@@ -30003,6 +30093,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "art-5",
       "Artículo 5. Procesos básicos de elaboración."
+    ],
+    [
+      "BOE-A-2014-3251",
+      "title1",
+      "art-8",
+      "Artículo 8. Indicaciones facultativas para las bebidas "
     ]
   ],
   "amistosa": [
@@ -30331,6 +30427,22 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title7",
       "art-356",
       "Artículo 356. Libertad de pactos."
+    ]
+  ],
+  "ambar": [
+    [
+      "BOE-A-2014-3251",
+      "title1",
+      "art-7",
+      "Artículo 7. Indicaciones facultativas para la categoría"
+    ]
+  ],
+  "amargas": [
+    [
+      "BOE-A-2014-3251",
+      "title1",
+      "art-8",
+      "Artículo 8. Indicaciones facultativas para las bebidas "
     ]
   ]
 };

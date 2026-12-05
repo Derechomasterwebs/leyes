@@ -518,5 +518,13 @@ window.BOE_SEARCH_SHARDS["fc"] = {
       "art-3-2",
       "Artículo 3. Cuantía de las ayudas."
     ]
+  ],
+  "fch": [
+    [
+      "BOE-A-2014-3376",
+      "title3",
+      "art-9",
+      "Artículo 9. Determinación del coste de producción de la"
+    ]
   ]
 };

@@ -7805,6 +7805,36 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title1",
       "art-4",
       "Artículo 4. Beneficiarios."
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title2",
+      "art-10",
+      "Artículo 10. Obligaciones de suministro de información."
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title2",
+      "art-12",
+      "Artículo 12. Principios generales aplicables al acceso "
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title2",
+      "art-15",
+      "Artículo 15. Resolución de conflictos."
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title3",
+      "art-52",
+      "Artículo 52. Regulación de las condiciones básicas de a"
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title6",
+      "art-70",
+      "Artículo 70. La Comisión Nacional de los Mercados y la "
     ]
   ],
   "bebidas": [
@@ -10511,6 +10541,48 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title1",
       "art-5",
       "Artículo 5. Modificación de la Ley 38/1992, de 28 de di"
+    ],
+    [
+      "BOE-A-2014-3251",
+      "title1",
+      "art-2",
+      "Artículo 2. Indicaciones facultativas para la categoría"
+    ],
+    [
+      "BOE-A-2014-3251",
+      "title1",
+      "art-3",
+      "Artículo 3. Normas complementarias para la producción, "
+    ],
+    [
+      "BOE-A-2014-3251",
+      "title1",
+      "art-4",
+      "Artículo 4. Indicaciones facultativas para la categoría"
+    ],
+    [
+      "BOE-A-2014-3251",
+      "title1",
+      "art-5",
+      "Artículo 5. Indicaciones facultativas para la categoría"
+    ],
+    [
+      "BOE-A-2014-3251",
+      "title1",
+      "art-6",
+      "Artículo 6. Indicaciones facultativas para las categorí"
+    ],
+    [
+      "BOE-A-2014-3251",
+      "title1",
+      "art-7",
+      "Artículo 7. Indicaciones facultativas para la categoría"
+    ],
+    [
+      "BOE-A-2014-3251",
+      "title1",
+      "art-8",
+      "Artículo 8. Indicaciones facultativas para las bebidas "
     ]
   ],
   "belico": [
@@ -11467,6 +11539,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title1",
       "art-8",
       "Artículo 8. Funciones del Presidente y del Pleno del Re"
+    ],
+    [
+      "BOE-A-2014-2599",
+      "title7",
+      "art-38",
+      "Artículo 38. Biblioteca."
     ]
   ],
   "benevolos": [
@@ -12227,6 +12305,42 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title4",
       "art-11",
       "Artículo 11. Umbrales indicativos de patrimonio familia"
+    ],
+    [
+      "BOE-A-2014-6275",
+      "title2",
+      "art-3",
+      "Artículo 3. Cuantías de las becas y ayudas al estudio d"
+    ],
+    [
+      "BOE-A-2014-6275",
+      "title2",
+      "art-4",
+      "Artículo 4. Cuantías de las becas y ayudas al estudio d"
+    ],
+    [
+      "BOE-A-2014-6275",
+      "title2",
+      "art-5",
+      "Artículo 5. Cuantía variable."
+    ],
+    [
+      "BOE-A-2014-6275",
+      "title4",
+      "art-8",
+      "Artículo 8. Umbrales de renta familiar."
+    ],
+    [
+      "BOE-A-2014-6275",
+      "title4",
+      "art-9",
+      "Artículo 9. Cálculo de la renta familiar."
+    ],
+    [
+      "BOE-A-2014-6275",
+      "title4",
+      "art-11",
+      "Artículo 11. Umbrales indicativos de patrimonio familia"
     ]
   ],
   "becarios": [
@@ -12379,6 +12493,24 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title2",
       "art-6",
       "Artículo 6. Cuantías adicionales."
+    ],
+    [
+      "BOE-A-2014-6275",
+      "title2",
+      "art-5",
+      "Artículo 5. Cuantía variable."
+    ],
+    [
+      "BOE-A-2014-6275",
+      "title2",
+      "art-6",
+      "Artículo 6. Cuantías adicionales."
+    ],
+    [
+      "BOE-A-2014-3372",
+      "title5",
+      "art-38",
+      "Artículo 38. Programas de formación."
     ]
   ],
   "benefica": [
@@ -12659,6 +12791,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-42-2007-de-13-de-dicie",
       "Artículo único. Modificación de la Ley 42/2007, de 13 d"
+    ],
+    [
+      "BOE-A-2014-3329",
+      "title1",
+      "articulo-unico-modificacion-del-texto-refundido-de-la-ley-ge",
+      "Artículo único. Modificación del texto refundido de la "
     ]
   ],
   "belleza": [

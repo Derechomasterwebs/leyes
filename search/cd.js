@@ -7,6 +7,12 @@ window.BOE_SEARCH_SHARDS["cd"] = {
       "title5",
       "art-14",
       "Artículo 14. Mecanismo de compensación simplificada."
+    ],
+    [
+      "BOE-A-2014-3376",
+      "title3",
+      "art-11",
+      "Artículo 11. Determinación del coste de los servicios d"
     ]
   ],
   "cdti": [
@@ -117,6 +123,12 @@ window.BOE_SEARCH_SHARDS["cd"] = {
       "title1",
       "art-8",
       "Artículo 8. Procedimiento de inscripción."
+    ],
+    [
+      "BOE-A-2014-458",
+      "title1",
+      "art-3",
+      "Artículo 3. Composición."
     ]
   ],
   "cdgae": [

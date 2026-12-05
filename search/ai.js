@@ -2525,6 +2525,18 @@ window.BOE_SEARCH_SHARDS["ai"] = {
       "title1",
       "art-15",
       "Artículo 15. Régimen sancionador."
+    ],
+    [
+      "BOE-A-2013-13767",
+      "title5",
+      "art-19",
+      "Artículo 19. Valores unitarios de inversión y de operac"
+    ],
+    [
+      "BOE-A-2013-13723",
+      "title3",
+      "art-47",
+      "Artículo 47. Régimen sancionador."
     ]
   ],
   "aisladamente": [
@@ -3651,6 +3663,12 @@ window.BOE_SEARCH_SHARDS["ai"] = {
       "title2",
       "art-3",
       "Artículo 3. Finalidades y requisitos de las organizacio"
+    ],
+    [
+      "BOE-A-2013-13723",
+      "title2",
+      "art-18",
+      "Artículo 18. Causas de incompatibilidad."
     ]
   ],
   "aisladas": [
@@ -4775,6 +4793,12 @@ window.BOE_SEARCH_SHARDS["ai"] = {
       "title2",
       "art-3",
       "Artículo 3. Procedimiento para la determinación de la c"
+    ],
+    [
+      "BOE-A-2014-7065",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "aires": [
@@ -5309,6 +5333,12 @@ window.BOE_SEARCH_SHARDS["ai"] = {
       "title1",
       "art-3",
       "Artículo 3. Sistema unificado de información del sector"
+    ],
+    [
+      "BOE-A-2014-458",
+      "title2",
+      "art-14",
+      "Artículo 14. Composición y organización."
     ]
   ],
   "aisle": [

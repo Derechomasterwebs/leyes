@@ -6461,6 +6461,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title3",
       "art-14",
       "Artículo 14. Condiciones de referencia, límites de clas"
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title2",
+      "art-20",
+      "Artículo 20. Planes nacionales."
     ]
   ],
   "numerica": [
@@ -6913,6 +6919,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title1",
       "art-5",
       "Artículo 5. Informes de seguimiento."
+    ],
+    [
+      "BOE-A-2013-13767",
+      "title3",
+      "art-14",
+      "Artículo 14. Tasa de retribución financiera del activo "
     ]
   ],
   "nulo": [
@@ -7569,6 +7581,18 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title9",
       "art-422",
       "Artículo 422. Existencia de riesgo."
+    ],
+    [
+      "BOE-A-2013-13767",
+      "title3",
+      "art-11",
+      "Artículo 11. Cálculo de la retribución base."
+    ],
+    [
+      "BOE-A-2013-13767",
+      "title3",
+      "art-12",
+      "Artículo 12. Cálculo del término de retribución por inv"
     ]
   ],
   "nula": [
@@ -8129,6 +8153,18 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title2",
       "art-22",
       "Artículo 22. Garantías para el mantenimiento de la red "
+    ],
+    [
+      "BOE-A-2013-13809",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2013-13767",
+      "title3",
+      "art-15",
+      "Artículo 15. Extensión de la vida útil de las instalaci"
     ]
   ],
   "nulas": [
@@ -8551,6 +8587,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title10",
       "art-468",
       "Artículo 468. Cláusulas de jurisdicción y arbitraje."
+    ],
+    [
+      "BOE-A-2014-3329",
+      "title1",
+      "articulo-unico-modificacion-del-texto-refundido-de-la-ley-ge",
+      "Artículo único. Modificación del texto refundido de la "
     ]
   ],
   "nulos": [
@@ -9821,6 +9863,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title2",
       "art-4",
       "Artículo 4. Modificación de la Ley 35/2006, de 28 de no"
+    ],
+    [
+      "BOE-A-2014-6275",
+      "title4",
+      "art-10",
+      "Artículo 10. Deducciones de la renta familiar."
     ]
   ],
   "nuclear": [
@@ -12167,6 +12215,24 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title2",
       "art-4",
       "Artículo 4. Modificación de la Ley 35/2006, de 28 de no"
+    ],
+    [
+      "BOE-A-2014-6275",
+      "title3",
+      "art-7",
+      "Artículo 7. Estudios comprendidos."
+    ],
+    [
+      "BOE-A-2014-6275",
+      "title4",
+      "art-10",
+      "Artículo 10. Deducciones de la renta familiar."
+    ],
+    [
+      "BOE-A-2014-747",
+      "title1",
+      "articulo-cuarto-modificacion-de-la-ley-17-2012-de-27-de-dici",
+      "Artículo cuarto. Modificación de la Ley 17/2012, de 27 "
     ]
   ],
   "nucleo": [
@@ -12895,6 +12961,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title1",
       "art-5",
       "Artículo 5. Características físicas."
+    ],
+    [
+      "BOE-A-2014-2489",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "numerados": [
@@ -13339,6 +13411,18 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title3",
       "art-65",
       "Artículo 65. Importaciones de bienes que se vinculen al"
+    ],
+    [
+      "BOE-A-2014-3251",
+      "title1",
+      "art-3",
+      "Artículo 3. Normas complementarias para la producción, "
+    ],
+    [
+      "BOE-A-2014-3251",
+      "title1",
+      "art-7",
+      "Artículo 7. Indicaciones facultativas para la categoría"
     ]
   ],
   "nutricion": [
@@ -14617,6 +14701,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title5",
       "art-80",
       "Artículo 80. Registro de usos del dominio público marít"
+    ],
+    [
+      "BOE-A-2014-2599",
+      "title2",
+      "art-4",
+      "Artículo 4. Emblemas y distintivos."
     ]
   ],
   "numericas": [
@@ -15319,6 +15409,24 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title8",
       "art-152",
       "Artículo 152. Medidas de cumplimiento de la resolución "
+    ],
+    [
+      "BOE-A-2014-7065",
+      "title5",
+      "art-34",
+      "Artículo 34. Sistema europeo de codificación."
+    ],
+    [
+      "BOE-A-2014-3329",
+      "title1",
+      "articulo-unico-modificacion-del-texto-refundido-de-la-ley-ge",
+      "Artículo único. Modificación del texto refundido de la "
+    ],
+    [
+      "BOE-A-2014-458",
+      "title2",
+      "art-10",
+      "Artículo 10. Fines y funciones."
     ]
   ],
   "nucleares": [
@@ -18589,6 +18697,18 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title1",
       "articulo-primero-modificacion-del-reglamento-de-armas-aproba",
       "Artículo primero. Modificación del Reglamento de Armas,"
+    ],
+    [
+      "BOE-A-2014-2599",
+      "title2",
+      "art-4",
+      "Artículo 4. Emblemas y distintivos."
+    ],
+    [
+      "BOE-A-2014-2599",
+      "title3",
+      "art-13",
+      "Artículo 13. Derechos de los Académicos y Académicas."
     ]
   ],
   "nutrirse": [
@@ -18865,6 +18985,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title6",
       "art-62",
       "Artículo 62. Reducción de las rentas procedentes de det"
+    ],
+    [
+      "BOE-A-2014-3329",
+      "title1",
+      "articulo-unico-modificacion-del-texto-refundido-de-la-ley-ge",
+      "Artículo único. Modificación del texto refundido de la "
     ]
   ],
   "numerarios": [
@@ -19029,6 +19155,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title5",
       "art-26",
       "Artículo 26. Juntas ordinarias."
+    ],
+    [
+      "BOE-A-2014-2599",
+      "title4",
+      "art-27",
+      "Artículo 27. Secciones: composición y funciones."
     ]
   ],
   "numeran": [

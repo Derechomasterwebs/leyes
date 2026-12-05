@@ -34,5 +34,13 @@ window.BOE_SEARCH_SHARDS["kp"] = {
       "art-326-ter",
       "Artículo 326 ter. Valoración de daños al dominio públic"
     ]
+  ],
+  "kpf": [
+    [
+      "BOE-A-2013-13767",
+      "title9",
+      "art-35",
+      "Artículo 35. Definiciones de pérdidas a efectos del inc"
+    ]
   ]
 };

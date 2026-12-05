@@ -1359,6 +1359,36 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title10",
       "art-490",
       "Artículo 490. Contenido de la solicitud."
+    ],
+    [
+      "BOE-A-2014-1687",
+      "title1",
+      "art-3",
+      "Artículo 3. Condiciones para el ejercicio de la activid"
+    ],
+    [
+      "BOE-A-2014-1687",
+      "title2",
+      "art-4",
+      "Artículo 4. Determinación de los títulos profesionales "
+    ],
+    [
+      "BOE-A-2013-13808",
+      "title1",
+      "art-8",
+      "Artículo 8. Contenido de las solicitudes."
+    ],
+    [
+      "BOE-A-2013-13808",
+      "title1",
+      "art-16",
+      "Artículo 16. Simultáneo de funciones."
+    ],
+    [
+      "BOE-A-2013-13808",
+      "title1",
+      "art-18",
+      "Artículo 18. Cocinero y camarero."
     ]
   ],
   "transporte": [
@@ -3633,6 +3663,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title10",
       "art-193",
       "Artículo 193. Vehículos."
+    ],
+    [
+      "BOE-A-2014-1218",
+      "title1",
+      "art-2",
+      "Artículo 2. Certificados de profesionalidad que se esta"
     ]
   ],
   "trabajo": [
@@ -6491,6 +6527,54 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "art-13",
       "Artículo 13. Obligaciones de los propietarios de los bu"
+    ],
+    [
+      "BOE-A-2013-13808",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2013-13808",
+      "title1",
+      "art-5",
+      "Artículo 5. Asignación de tripulaciones mínimas de segu"
+    ],
+    [
+      "BOE-A-2013-13808",
+      "title1",
+      "art-6",
+      "Artículo 6. Órganos competentes para la asignación de l"
+    ],
+    [
+      "BOE-A-2013-13808",
+      "title1",
+      "art-7",
+      "Artículo 7. Iniciación del procedimiento."
+    ],
+    [
+      "BOE-A-2013-13808",
+      "title1",
+      "art-9",
+      "Artículo 9. Tramitación."
+    ],
+    [
+      "BOE-A-2013-13808",
+      "title1",
+      "art-14",
+      "Artículo 14. Vigencia de las resoluciones."
+    ],
+    [
+      "BOE-A-2013-13808",
+      "title1",
+      "art-15",
+      "Artículo 15. Reglas sobre buques que practican diferent"
+    ],
+    [
+      "BOE-A-2013-13808",
+      "title1",
+      "art-19",
+      "Artículo 19. Enrole en categoría superior."
     ]
   ],
   "transparente": [
@@ -7575,6 +7659,30 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title3",
       "art-64",
       "Artículo 64. Determinación de la retribución de las act"
+    ],
+    [
+      "BOE-A-2013-13810",
+      "title1",
+      "art-5",
+      "Artículo 5. Gestión, liquidación y pago del nivel mínim"
+    ],
+    [
+      "BOE-A-2013-13767",
+      "title3",
+      "art-10",
+      "Artículo 10. Retribución anual de la actividad de distr"
+    ],
+    [
+      "BOE-A-2013-13767",
+      "title9",
+      "art-36",
+      "Artículo 36. Cálculo del valor del incentivo a la reduc"
+    ],
+    [
+      "BOE-A-2013-13767",
+      "title10",
+      "art-39",
+      "Artículo 39. Cálculo del valor del incentivo a la mejor"
     ]
   ],
   "tramos": [
@@ -10865,6 +10973,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "art-6",
       "Artículo 6. Mecanismo de transferencia de fondos entre "
+    ],
+    [
+      "BOE-A-2014-5738",
+      "title2",
+      "art-5",
+      "Artículo 5. Composición del Pleno."
     ]
   ],
   "traslado": [
@@ -17397,6 +17511,24 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title7",
       "art-132",
       "Artículo 132. Relación de la orden europea de protecció"
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title3",
+      "art-43",
+      "Artículo 43. Cifrado en las redes y servicios de comuni"
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title8",
+      "art-76",
+      "Artículo 76. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2014-3329",
+      "title1",
+      "articulo-unico-modificacion-del-texto-refundido-de-la-ley-ge",
+      "Artículo único. Modificación del texto refundido de la "
     ]
   ],
   "tripulacion": [
@@ -21259,6 +21391,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto de la ley."
+    ],
+    [
+      "BOE-A-2013-13727",
+      "title7",
+      "art-39",
+      "Artículo 39. Elaboración del presupuesto."
     ]
   ],
   "transitoria": [
@@ -29567,6 +29705,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title2",
       "art-40",
       "Artículo 40. Buques que comporten riesgos especiales."
+    ],
+    [
+      "BOE-A-2014-1687",
+      "title2",
+      "art-12",
+      "Artículo 12. Marinero pescador."
     ]
   ],
   "traspasar": [
@@ -29701,6 +29845,18 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title6",
       "art-20",
       "Artículo 20. Procedimiento de acceso a los recursos fit"
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title2",
+      "art-16",
+      "Artículo 16. Separación funcional obligatoria."
+    ],
+    [
+      "BOE-A-2013-13723",
+      "title3",
+      "art-34",
+      "Artículo 34. Obligación de transformación de las cajas "
     ]
   ],
   "transcurrido": [
@@ -36041,6 +36197,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title9",
       "art-172",
       "Artículo 172. Disposición de los bienes decomisados."
+    ],
+    [
+      "BOE-A-2014-1687",
+      "title5",
+      "art-20",
+      "Artículo 20. Sobre la expedición, renovación y revalida"
     ]
   ],
   "trasladar": [
@@ -37797,6 +37959,18 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title4",
       "art-114",
       "Artículo 114. Modificación de la Ley 56/2003, de 16 de "
+    ],
+    [
+      "BOE-A-2014-2599",
+      "title4",
+      "art-29",
+      "Artículo 29. Composición y funciones de las Comisiones "
+    ],
+    [
+      "BOE-A-2014-2360",
+      "title4",
+      "art-11",
+      "Artículo 11. Competencias y contenidos de carácter tran"
     ]
   ],
   "trayectoria": [
@@ -43047,6 +43221,18 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title2",
       "art-6",
       "Artículo 6. Modificación del Real Decreto-ley 20/2012, "
+    ],
+    [
+      "BOE-A-2014-1687",
+      "title4",
+      "art-14",
+      "Artículo 14. Calidad de la formación."
+    ],
+    [
+      "BOE-A-2014-1687",
+      "title5",
+      "art-20",
+      "Artículo 20. Sobre la expedición, renovación y revalida"
     ]
   ],
   "tratamiento": [
@@ -48121,6 +48307,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-19-1994-de-6-de-julio-",
       "Artículo único. Modificación de la Ley 19/1994, de 6 de"
+    ],
+    [
+      "BOE-A-2014-747",
+      "title1",
+      "articulo-cuarto-modificacion-de-la-ley-17-2012-de-27-de-dici",
+      "Artículo cuarto. Modificación de la Ley 17/2012, de 27 "
     ]
   ],
   "trimestralmente": [
@@ -51099,6 +51291,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title2",
       "art-6",
       "Artículo 6. Fecha y frecuencia de las inspecciones técn"
+    ],
+    [
+      "BOE-A-2013-13808",
+      "title1",
+      "art-12",
+      "Artículo 12. Silencio administrativo."
     ]
   ],
   "transcurridos": [
@@ -52117,6 +52315,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "articulo-segundo-modificacion-del-codigo-civil",
       "Artículo segundo. Modificación del Código Civil."
+    ],
+    [
+      "BOE-A-2014-7065",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "transmisibles": [
@@ -54915,6 +55119,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title5",
       "art-297",
       "Artículo 297. Extinción del contrato."
+    ],
+    [
+      "BOE-A-2014-747",
+      "title1",
+      "articulo-cuarto-modificacion-de-la-ley-17-2012-de-27-de-dici",
+      "Artículo cuarto. Modificación de la Ley 17/2012, de 27 "
     ]
   ],
   "transferir": [
@@ -58467,6 +58677,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title10",
       "art-181",
       "Artículo 181. Procedimiento para el reconocimiento y ej"
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title2",
+      "art-12",
+      "Artículo 12. Principios generales aplicables al acceso "
     ]
   ],
   "transmisor": [
@@ -62207,6 +62423,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title11",
       "art-203",
       "Artículo 203. Emisión de una orden europea de investiga"
+    ],
+    [
+      "BOE-A-2014-6434",
+      "title1",
+      "art-3",
+      "Artículo 3. Competencia."
     ]
   ],
   "trimestre": [
@@ -65615,6 +65837,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "art-1",
       "Artículo 1. Concesión de la nacionalidad española por c"
+    ],
+    [
+      "BOE-A-2013-13723",
+      "title3",
+      "art-39",
+      "Artículo 39. Composición del patronato."
     ]
   ],
   "transitar": [
@@ -68181,6 +68409,18 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title4",
       "art-99",
       "Artículo 99. Lista única de demanda."
+    ],
+    [
+      "BOE-A-2014-3673",
+      "title3",
+      "art-12",
+      "Artículo 12. Presentación, tramitación y acuerdo de que"
+    ],
+    [
+      "BOE-A-2014-3372",
+      "title5",
+      "art-41",
+      "Artículo 41. Deber de confidencialidad."
     ]
   ],
   "tramitado": [
@@ -68981,6 +69221,24 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "art-13",
       "Artículo 13. Convenios específicos de colaboración."
+    ],
+    [
+      "BOE-A-2014-6008",
+      "title5",
+      "art-29",
+      "Artículo 29. Cambio de universidad y/o estudios univers"
+    ],
+    [
+      "BOE-A-2014-834",
+      "title7",
+      "art-16",
+      "Artículo 16. Régimen presupuestario."
+    ],
+    [
+      "BOE-A-2013-13647",
+      "title5",
+      "art-34",
+      "Artículo 34. Documentación y expediente."
     ]
   ],
   "tratase": [
@@ -69763,6 +70021,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title4",
       "art-43",
       "Artículo 43. Limitación del importe de la revalorizació"
+    ],
+    [
+      "BOE-A-2013-13767",
+      "title7",
+      "art-25",
+      "Artículo 25. Criterios para la determinación de los pag"
     ]
   ],
   "transgresion": [
@@ -70223,6 +70487,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "art-5",
       "Artículo 5. Contenido de las inscripciones."
+    ],
+    [
+      "BOE-A-2014-7065",
+      "title5",
+      "art-33",
+      "Artículo 33. Trazabilidad."
     ]
   ],
   "tracto": [
@@ -72481,6 +72751,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title3",
       "art-21",
       "Artículo 21. Recolocaciones de trabajadores excedentes."
+    ],
+    [
+      "BOE-A-2013-13727",
+      "title4",
+      "art-19",
+      "Artículo 19. Convocatoria y quórum del Consejo de Admin"
     ]
   ],
   "tratan": [
@@ -75099,6 +75375,18 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title4",
       "art-64",
       "Artículo 64. Autoridades judiciales competentes en Espa"
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación de la Ley."
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title3",
+      "art-41",
+      "Artículo 41. Protección de los datos de carácter person"
     ]
   ],
   "tratamientos": [
@@ -77703,6 +77991,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "art-3",
       "Artículo 3. Información que se publicará a través de la"
+    ],
+    [
+      "BOE-A-2014-3372",
+      "title2",
+      "art-1",
+      "Artículo 1. Naturaleza y régimen jurídico."
     ]
   ],
   "transforme": [
@@ -78031,6 +78325,18 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title4",
       "art-83",
       "Artículo 83. Adaptación de condena."
+    ],
+    [
+      "BOE-A-2013-13723",
+      "title3",
+      "art-34",
+      "Artículo 34. Obligación de transformación de las cajas "
+    ],
+    [
+      "BOE-A-2013-13723",
+      "title3",
+      "art-36",
+      "Artículo 36. Procedimiento de transformación de las fun"
     ]
   ],
   "transformaciones": [
@@ -78653,6 +78959,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "art-6-bis",
       "Artículo 6 bis. Declaraciones obligatorias complementar"
+    ],
+    [
+      "BOE-A-2013-13723",
+      "title3",
+      "art-35",
+      "Artículo 35. Procedimiento de transformación de las caj"
     ]
   ],
   "trienal": [
@@ -83203,6 +83515,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title2",
       "art-21",
       "Artículo 21. Marcas en la obra muerta del buque."
+    ],
+    [
+      "BOE-A-2014-3251",
+      "title1",
+      "art-3",
+      "Artículo 3. Normas complementarias para la producción, "
     ]
   ],
   "traten": [
@@ -84559,6 +84877,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title3",
       "art-61",
       "Artículo 61. Desajustes temporales entre ingresos y cos"
+    ],
+    [
+      "BOE-A-2014-2489",
+      "title1",
+      "art-8",
+      "Artículo 8. Comité de seguimiento y control del Fondo p"
     ]
   ],
   "tributo": [
@@ -85703,6 +86027,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title2",
       "art-8",
       "Artículo 8. El pleno y sus funciones."
+    ],
+    [
+      "BOE-A-2014-7065",
+      "title3",
+      "art-24",
+      "Artículo 24. Relaciones entre los establecimientos de t"
     ]
   ],
   "transversalidad": [
@@ -86529,6 +86859,24 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-6-1985-de-1-d",
       "Artículo único. Modificación de la Ley Orgánica 6/1985,"
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title3",
+      "art-29",
+      "Artículo 29. Derecho de ocupación de la propiedad priva"
+    ],
+    [
+      "BOE-A-2013-13809",
+      "title3",
+      "art-16",
+      "Artículo 16. Medidas en caso de incumplimiento."
+    ],
+    [
+      "BOE-A-2013-13647",
+      "title3",
+      "art-19",
+      "Artículo 19. Remisión a la Agencia «Boletín Oficial del"
     ]
   ],
   "trasvase": [
@@ -86789,6 +87137,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "art-3",
       "Artículo 3. Valores mensuales de los consumos de refere"
+    ],
+    [
+      "BOE-A-2014-3251",
+      "title1",
+      "art-10",
+      "Artículo 10. Requisitos de comercialización."
     ]
   ],
   "transcurran": [
@@ -87427,6 +87781,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title7",
       "art-216",
       "Artículo 216. Multas coercitivas."
+    ],
+    [
+      "BOE-A-2014-6277",
+      "title2",
+      "art-10",
+      "Artículo 10. Validez y renovación de la autorización."
     ]
   ],
   "traslada": [
@@ -89657,6 +90017,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title7",
       "art-101",
       "Artículo 101. Transferencias a Comunidades Autónomas co"
+    ],
+    [
+      "BOE-A-2014-3376",
+      "title2",
+      "art-3",
+      "Artículo 3. Requisitos de los comercializadores de refe"
     ]
   ],
   "tramitarse": [
@@ -91017,6 +91383,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title2",
       "art-66",
       "Artículo 66. Bases imponibles, tipos de gravamen y cuot"
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title2",
+      "art-17",
+      "Artículo 17. Separación funcional voluntaria."
     ]
   ],
   "traba": [
@@ -93883,6 +94255,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title2",
       "art-51",
       "Artículo 51. Modificación de la Ley 48/1960, de 21 de j"
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title1",
+      "art-4",
+      "Artículo 4. Servicios de telecomunicaciones para la def"
     ]
   ],
   "transfronterizas": [
@@ -96225,6 +96603,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "art-2",
       "Artículo 2. Declaraciones médicas de baja y de confirma"
+    ],
+    [
+      "BOE-A-2014-3329",
+      "title1",
+      "articulo-unico-modificacion-del-texto-refundido-de-la-ley-ge",
+      "Artículo único. Modificación del texto refundido de la "
     ]
   ],
   "tributen": [
@@ -96889,6 +97273,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title4",
       "art-13",
       "Artículo 13. Red de Colecciones del Programa Nacional."
+    ],
+    [
+      "BOE-A-2014-6277",
+      "title3",
+      "art-11",
+      "Artículo 11. Trazabilidad."
     ]
   ],
   "transformarlo": [
@@ -97331,6 +97721,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "art-7",
       "Artículo 7. Tramitación de los partes médicos y expedic"
+    ],
+    [
+      "BOE-A-2014-1687",
+      "title5",
+      "art-22",
+      "Artículo 22. Registro de profesionales del sector pesqu"
     ]
   ],
   "trayectorias": [
@@ -97781,6 +98177,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title6",
       "art-43",
       "Artículo 43. Pasivos susceptibles de exclusión de la re"
+    ],
+    [
+      "BOE-A-2014-6275",
+      "title3",
+      "art-7",
+      "Artículo 7. Estudios comprendidos."
     ]
   ],
   "transmitido": [
@@ -98335,6 +98737,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title5",
       "art-261",
       "Artículo 261. Cartas de garantía."
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title2",
+      "art-15",
+      "Artículo 15. Resolución de conflictos."
     ]
   ],
   "transparentes": [
@@ -99793,6 +100201,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title5",
       "art-122",
       "Artículo 122. Modificación de la Ley 35/2006, de 28 de "
+    ],
+    [
+      "BOE-A-2013-13722",
+      "title4",
+      "art-9",
+      "Artículo 9. Procedimiento para la tramitación de factur"
     ]
   ],
   "trasmitida": [
@@ -100639,6 +101053,24 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title3",
       "art-24",
       "Artículo 24. Proyecto de deslinde."
+    ],
+    [
+      "BOE-A-2014-1687",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2013-13808",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2013-13727",
+      "title3",
+      "art-13",
+      "Artículo 13. Régimen jurídico de la contratación en ADI"
     ]
   ],
   "transigir": [
@@ -104541,6 +104973,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title3",
       "art-13",
       "Artículo 13. Deberes."
+    ],
+    [
+      "BOE-A-2014-2599",
+      "title3",
+      "art-14",
+      "Artículo 14. Deberes de los Académicos y Académicas."
     ]
   ],
   "transitarios": [
@@ -106653,6 +107091,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title5",
       "art-284",
       "Artículo 284. Porteadores sucesivos."
+    ],
+    [
+      "BOE-A-2014-747",
+      "title1",
+      "articulo-cuarto-modificacion-de-la-ley-17-2012-de-27-de-dici",
+      "Artículo cuarto. Modificación de la Ley 17/2012, de 27 "
     ]
   ],
   "transmite": [
@@ -108641,6 +109085,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "art-3",
       "Artículo 3. Objetivos de la resolución."
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title2",
+      "art-15",
+      "Artículo 15. Resolución de conflictos."
     ]
   ],
   "trasbordo": [
@@ -111259,6 +111709,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title9",
       "art-29",
       "Artículo 29. Donaciones especiales."
+    ],
+    [
+      "BOE-A-2013-13723",
+      "title3",
+      "art-49",
+      "Artículo 49. Régimen fiscal."
     ]
   ],
   "tradiciones": [
@@ -111713,6 +112169,18 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "art-8",
       "Artículo 8. Procedimientos de tramitación de quejas y m"
+    ],
+    [
+      "BOE-A-2014-6275",
+      "title2",
+      "art-5",
+      "Artículo 5. Cuantía variable."
+    ],
+    [
+      "BOE-A-2014-3673",
+      "title3",
+      "art-13",
+      "Artículo 13. Informe del análisis de las quejas."
     ]
   ],
   "transitos": [
@@ -111889,6 +112357,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title2",
       "art-2",
       "Artículo 2. Competencias administrativas."
+    ],
+    [
+      "BOE-A-2014-1687",
+      "title6",
+      "art-25",
+      "Artículo 25. Normas generales para el reconocimiento de"
     ]
   ],
   "transitado": [
@@ -112975,6 +113449,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title6",
       "art-67",
       "Artículo 67. Tasa de aproximación."
+    ],
+    [
+      "BOE-A-2014-5438",
+      "title1",
+      "art-5",
+      "Artículo 5. Condiciones para la autorización específica"
     ]
   ],
   "traducida": [
@@ -113517,6 +113997,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title2",
       "art-8",
       "Artículo 8. El pleno y sus funciones."
+    ],
+    [
+      "BOE-A-2014-3673",
+      "title2",
+      "art-7",
+      "Artículo 7. Estudio de iniciativas."
     ]
   ],
   "tramitarla": [
@@ -116769,6 +117255,36 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title4",
       "art-14",
       "Artículo 14. Régimen económico de la energía excedentar"
+    ],
+    [
+      "BOE-A-2014-3376",
+      "title2",
+      "art-4",
+      "Artículo 4. Suministros de los comercializadores de ref"
+    ],
+    [
+      "BOE-A-2014-3376",
+      "title5",
+      "art-15",
+      "Artículo 15. Tarifas de último recurso."
+    ],
+    [
+      "BOE-A-2014-3376",
+      "title5",
+      "art-17",
+      "Artículo 17. Precio de la tarifa de último recurso para"
+    ],
+    [
+      "BOE-A-2014-2599",
+      "title2",
+      "art-4",
+      "Artículo 4. Emblemas y distintivos."
+    ],
+    [
+      "BOE-A-2014-747",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-39-2003-de-17-de-nov",
+      "Artículo primero. Modificación de la Ley 39/2003, de 17"
     ]
   ],
   "trebep": [
@@ -117435,6 +117951,18 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title8",
       "art-400",
       "Artículo 400. Concurrencia de acreedores."
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title3",
+      "art-46",
+      "Artículo 46. Derechos de los usuarios finales de servic"
+    ],
+    [
+      "BOE-A-2014-3329",
+      "title1",
+      "articulo-unico-modificacion-del-texto-refundido-de-la-ley-ge",
+      "Artículo único. Modificación del texto refundido de la "
     ]
   ],
   "tranquilidad": [
@@ -117827,6 +118355,18 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title5",
       "art-250",
       "Artículo 250. Ley de circulación del conocimiento de em"
+    ],
+    [
+      "BOE-A-2014-6085",
+      "title1",
+      "art-8",
+      "Artículo 8. Requisitos en materia de trazabilidad de lo"
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title3",
+      "art-39",
+      "Artículo 39. Secreto de las comunicaciones."
     ]
   ],
   "trasladarlas": [
@@ -120081,6 +120621,18 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "art-6",
       "Artículo 6. Deber de información al Ministerio de Justi"
+    ],
+    [
+      "BOE-A-2014-3376",
+      "title3",
+      "art-10-bis",
+      "Artículo 10 bis. Determinación del coste de la energía "
+    ],
+    [
+      "BOE-A-2014-747",
+      "title1",
+      "articulo-cuarto-modificacion-de-la-ley-17-2012-de-27-de-dici",
+      "Artículo cuarto. Modificación de la Ley 17/2012, de 27 "
     ]
   ],
   "traspasarle": [
@@ -122011,6 +122563,24 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title3",
       "articulo-quinto-modificacion-del-real-decreto-ley-9-2014-de-",
       "Artículo quinto. Modificación del Real Decreto-ley 9/20"
+    ],
+    [
+      "BOE-A-2014-7065",
+      "title3",
+      "art-23",
+      "Artículo 23. Importación y exportación de células y tej"
+    ],
+    [
+      "BOE-A-2014-7065",
+      "title5",
+      "art-31",
+      "Artículo 31. Registro de donantes de progenitores hemat"
+    ],
+    [
+      "BOE-A-2014-7065",
+      "title5",
+      "art-34",
+      "Artículo 34. Sistema europeo de codificación."
     ]
   ],
   "tropa": [
@@ -123629,6 +124199,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title14",
       "art-1-10",
       "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2013-13767",
+      "title2",
+      "art-4",
+      "Artículo 4. Redes de distribución."
     ]
   ],
   "trashumante": [
@@ -126701,6 +127277,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "art-2",
       "Artículo 2. Entidades beneficiaras y requisitos."
+    ],
+    [
+      "BOE-A-2013-13767",
+      "title7",
+      "art-26",
+      "Artículo 26. Reserva de uso de locales."
     ]
   ],
   "transformadora": [
@@ -126857,6 +127439,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "art-68",
       "Artículo 68. Escisión."
+    ],
+    [
+      "BOE-A-2014-876",
+      "title1",
+      "art-5",
+      "Artículo 5. Cuentas de situación de fondos destinadas a"
     ]
   ],
   "transcurrieron": [
@@ -127615,6 +128203,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title2",
       "art-56",
       "Artículo 56. Modificación del Texto Refundido de la Ley"
+    ],
+    [
+      "BOE-A-2014-747",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-39-2003-de-17-de-nov",
+      "Artículo primero. Modificación de la Ley 39/2003, de 17"
     ]
   ],
   "tranvia": [
@@ -128687,6 +129281,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title4",
       "art-79",
       "Artículo 79. Alteraciones en el entorno."
+    ],
+    [
+      "BOE-A-2013-13647",
+      "title5",
+      "art-36",
+      "Artículo 36. Duración y desarrollo del procedimiento si"
     ]
   ],
   "traumatologia": [
@@ -129235,6 +129835,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "art-11",
       "Artículo 11. Documentación a presentar."
+    ],
+    [
+      "BOE-A-2014-6084",
+      "title2",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "trasladadas": [
@@ -132001,6 +132607,24 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "art-8",
       "Artículo 8. Personal de radiocomunicaciones y servicios"
+    ],
+    [
+      "BOE-A-2014-1687",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2014-1687",
+      "title6",
+      "art-26",
+      "Artículo 26. Reconocimiento de títulos expedidos por es"
+    ],
+    [
+      "BOE-A-2013-13808",
+      "title1",
+      "art-20",
+      "Artículo 20. Reglas especiales sobre usos y aguas abrig"
     ]
   ],
   "trampa": [
@@ -132307,6 +132931,120 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title5",
       "art-20",
       "Artículo 20. Aspectos de un ensayo clínico que requiere"
+    ],
+    [
+      "BOE-A-2014-7065",
+      "title1",
+      "art-4",
+      "Artículo 4. Promoción y publicidad."
+    ],
+    [
+      "BOE-A-2014-7065",
+      "title2",
+      "art-10",
+      "Artículo 10. Selección y evaluación del donante."
+    ],
+    [
+      "BOE-A-2014-7065",
+      "title2",
+      "art-13",
+      "Artículo 13. Sistema de recogida y custodia de la infor"
+    ],
+    [
+      "BOE-A-2014-7065",
+      "title3",
+      "art-20",
+      "Artículo 20. Almacenamiento de células y tejidos."
+    ],
+    [
+      "BOE-A-2014-7065",
+      "title3",
+      "art-23",
+      "Artículo 23. Importación y exportación de células y tej"
+    ],
+    [
+      "BOE-A-2014-7065",
+      "title3",
+      "art-24",
+      "Artículo 24. Relaciones entre los establecimientos de t"
+    ],
+    [
+      "BOE-A-2014-7065",
+      "title3",
+      "art-25",
+      "Artículo 25. Sistema de recogida y custodia de la infor"
+    ],
+    [
+      "BOE-A-2014-7065",
+      "title4",
+      "art-26",
+      "Artículo 26. Autorización de la aplicación de células y"
+    ],
+    [
+      "BOE-A-2014-7065",
+      "title4",
+      "art-27",
+      "Artículo 27. Acceso a las células y tejidos y condicion"
+    ],
+    [
+      "BOE-A-2014-7065",
+      "title4",
+      "art-28",
+      "Artículo 28. Sistema de recogida y custodia de la infor"
+    ],
+    [
+      "BOE-A-2014-7065",
+      "title4",
+      "art-29",
+      "Artículo 29. Investigación clínica."
+    ],
+    [
+      "BOE-A-2014-7065",
+      "title5",
+      "art-30",
+      "Artículo 30. Registro de centros y unidades de obtenció"
+    ],
+    [
+      "BOE-A-2014-7065",
+      "title5",
+      "art-31",
+      "Artículo 31. Registro de donantes de progenitores hemat"
+    ],
+    [
+      "BOE-A-2014-7065",
+      "title5",
+      "art-32",
+      "Artículo 32. Sistema de información general."
+    ],
+    [
+      "BOE-A-2014-7065",
+      "title5",
+      "art-33",
+      "Artículo 33. Trazabilidad."
+    ],
+    [
+      "BOE-A-2014-7065",
+      "title5",
+      "art-35",
+      "Artículo 35. Sistema de biovigilancia."
+    ],
+    [
+      "BOE-A-2014-7065",
+      "title6",
+      "art-36",
+      "Artículo 36. Inspección y evaluación."
+    ],
+    [
+      "BOE-A-2014-7065",
+      "title6",
+      "art-36-bis",
+      "Artículo 36 bis. Inspección y otras medidas de control "
+    ],
+    [
+      "BOE-A-2014-7065",
+      "title6",
+      "art-37",
+      "Artículo 37. Evaluación y acreditación de excelencia de"
     ]
   ],
   "transfusional": [
@@ -133365,6 +134103,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title2",
       "art-5",
       "Artículo 5. Manipuladores de las placas."
+    ],
+    [
+      "BOE-A-2014-2599",
+      "title4",
+      "art-21",
+      "Artículo 21. Secretaría General."
     ]
   ],
   "trama": [
@@ -133725,6 +134469,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "art-6",
       "Artículo 6. Otras modificaciones en la Ley 34/1998, de "
+    ],
+    [
+      "BOE-A-2014-6008",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
     ]
   ],
   "transmisoras": [
@@ -134685,6 +135435,18 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "art-10",
       "Artículo 10. Dirección General de Salud Pública, Calida"
+    ],
+    [
+      "BOE-A-2014-7065",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2014-6277",
+      "title3",
+      "art-11",
+      "Artículo 11. Trazabilidad."
     ]
   ],
   "trazara": [
@@ -138545,6 +139307,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title3",
       "art-6",
       "Artículo 6. Tratamiento de créditos fiscales."
+    ],
+    [
+      "BOE-A-2014-458",
+      "title1",
+      "art-2",
+      "Artículo 2. Funciones."
     ]
   ],
   "trasmitira": [
@@ -138567,6 +139335,18 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title2",
       "art-6",
       "Artículo 6. Factor de Retardo Retributivo de la Inversi"
+    ],
+    [
+      "BOE-A-2013-13767",
+      "title3",
+      "art-11",
+      "Artículo 11. Cálculo de la retribución base."
+    ],
+    [
+      "BOE-A-2013-13767",
+      "title3",
+      "art-12",
+      "Artículo 12. Cálculo del término de retribución por inv"
     ]
   ],
   "transmisora": [
@@ -140999,6 +141779,24 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "articulo-unico-modificacion-del-real-decreto-216-2014-de-28-",
       "Artículo único. Modificación del Real Decreto 216/2014,"
+    ],
+    [
+      "BOE-A-2014-3376",
+      "title7",
+      "art-24",
+      "Artículo 24. Metodología para la fijación de la retribu"
+    ],
+    [
+      "BOE-A-2014-3376",
+      "title7",
+      "art-25",
+      "Artículo 25. Metodología para la fijación de la retribu"
+    ],
+    [
+      "BOE-A-2014-3376",
+      "title7",
+      "art-27",
+      "Artículo 27. Obligaciones de información de las COR."
     ]
   ],
   "trianuales": [
@@ -141483,6 +142281,84 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title5",
       "art-212",
       "Artículo 212. Navegabilidad del buque."
+    ]
+  ],
+  "trasplantar": [
+    [
+      "BOE-A-2014-7065",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ]
+  ],
+  "trasplantados": [
+    [
+      "BOE-A-2014-7065",
+      "title2",
+      "art-10",
+      "Artículo 10. Selección y evaluación del donante."
+    ]
+  ],
+  "trasparente": [
+    [
+      "BOE-A-2014-3372",
+      "title2",
+      "art-1",
+      "Artículo 1. Naturaleza y régimen jurídico."
+    ]
+  ],
+  "tripularse": [
+    [
+      "BOE-A-2013-13808",
+      "title1",
+      "art-20",
+      "Artículo 20. Reglas especiales sobre usos y aguas abrig"
+    ]
+  ],
+  "trpre": [
+    [
+      "BOE-A-2013-13767",
+      "title3",
+      "art-11",
+      "Artículo 11. Cálculo de la retribución base."
+    ]
+  ],
+  "trbase": [
+    [
+      "BOE-A-2013-13767",
+      "title3",
+      "art-11",
+      "Artículo 11. Cálculo de la retribución base."
+    ]
+  ],
+  "trfbase": [
+    [
+      "BOE-A-2013-13767",
+      "title3",
+      "art-11",
+      "Artículo 11. Cálculo de la retribución base."
+    ]
+  ],
+  "trfaps": [
+    [
+      "BOE-A-2013-13767",
+      "title3",
+      "art-11",
+      "Artículo 11. Cálculo de la retribución base."
+    ],
+    [
+      "BOE-A-2013-13767",
+      "title3",
+      "art-12",
+      "Artículo 12. Cálculo del término de retribución por inv"
+    ]
+  ],
+  "trf": [
+    [
+      "BOE-A-2013-13767",
+      "title3",
+      "art-12",
+      "Artículo 12. Cálculo del término de retribución por inv"
     ]
   ]
 };

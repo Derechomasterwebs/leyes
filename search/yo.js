@@ -107,6 +107,36 @@ window.BOE_SEARCH_SHARDS["yo"] = {
       "title2",
       "art-11",
       "Artículo 11. Requisitos para el suministro de alimentos"
+    ],
+    [
+      "BOE-A-2014-4515",
+      "title1",
+      "art-3",
+      "Artículo 3. Tipos de yogur y denominaciones."
+    ],
+    [
+      "BOE-A-2014-4515",
+      "title1",
+      "art-4",
+      "Artículo 4. Materias primas."
+    ],
+    [
+      "BOE-A-2014-4515",
+      "title1",
+      "art-5",
+      "Artículo 5. Adiciones esenciales y facultativas."
+    ],
+    [
+      "BOE-A-2014-4515",
+      "title1",
+      "art-6",
+      "Artículo 6. Factores esenciales de composición y calida"
+    ],
+    [
+      "BOE-A-2014-4515",
+      "title1",
+      "art-7",
+      "Artículo 7. Etiquetado."
     ]
   ],
   "yogur": [
@@ -133,6 +163,48 @@ window.BOE_SEARCH_SHARDS["yo"] = {
       "title1",
       "art-4",
       "Artículo 4. Productos."
+    ],
+    [
+      "BOE-A-2014-4515",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2014-4515",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2014-4515",
+      "title1",
+      "art-3",
+      "Artículo 3. Tipos de yogur y denominaciones."
+    ],
+    [
+      "BOE-A-2014-4515",
+      "title1",
+      "art-5",
+      "Artículo 5. Adiciones esenciales y facultativas."
+    ],
+    [
+      "BOE-A-2014-4515",
+      "title1",
+      "art-6",
+      "Artículo 6. Factores esenciales de composición y calida"
+    ],
+    [
+      "BOE-A-2014-4515",
+      "title1",
+      "art-7",
+      "Artículo 7. Etiquetado."
+    ],
+    [
+      "BOE-A-2014-4515",
+      "title1",
+      "art-8",
+      "Artículo 8. Prohibiciones."
     ]
   ],
   "yodo": [
@@ -179,6 +251,24 @@ window.BOE_SEARCH_SHARDS["yo"] = {
       "title1",
       "art-53",
       "Artículo 53. Derogación parcial de la Norma de Calidad "
+    ],
+    [
+      "BOE-A-2014-4515",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2014-4515",
+      "title1",
+      "art-7",
+      "Artículo 7. Etiquetado."
+    ],
+    [
+      "BOE-A-2014-4515",
+      "title1",
+      "art-8",
+      "Artículo 8. Prohibiciones."
     ]
   ],
   "your": [

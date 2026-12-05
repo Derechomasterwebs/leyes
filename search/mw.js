@@ -319,6 +319,42 @@ window.BOE_SEARCH_SHARDS["mw"] = {
       "title1",
       "art-6",
       "Artículo 6. Desagregación de la base imponible en las i"
+    ],
+    [
+      "BOE-A-2014-3376",
+      "title3",
+      "art-9",
+      "Artículo 9. Determinación del coste de producción de la"
+    ],
+    [
+      "BOE-A-2014-3376",
+      "title3",
+      "art-10-bis",
+      "Artículo 10 bis. Determinación del coste de la energía "
+    ],
+    [
+      "BOE-A-2014-3376",
+      "title3",
+      "art-11",
+      "Artículo 11. Determinación del coste de los servicios d"
+    ],
+    [
+      "BOE-A-2014-3376",
+      "title3",
+      "art-12",
+      "Artículo 12. Determinación del término de otros costes "
+    ],
+    [
+      "BOE-A-2013-13724",
+      "title1",
+      "art-1",
+      "Artículo 1. Determinación del coste de producción de en"
+    ],
+    [
+      "BOE-A-2013-13724",
+      "title1",
+      "art-2",
+      "Artículo 2. Mecanismo de cobertura de los comercializad"
     ]
   ],
   "mw2": [

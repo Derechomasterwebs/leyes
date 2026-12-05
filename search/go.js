@@ -3695,6 +3695,48 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title3",
       "art-12",
       "Artículo 12. Plazo de emisión de los informes."
+    ],
+    [
+      "BOE-A-2014-876",
+      "title1",
+      "art-2",
+      "Artículo 2. Negociación del contrato entre Gobiernos."
+    ],
+    [
+      "BOE-A-2014-876",
+      "title1",
+      "art-3",
+      "Artículo 3. Condiciones del contrato entre Gobiernos."
+    ],
+    [
+      "BOE-A-2014-876",
+      "title1",
+      "art-4",
+      "Artículo 4. Comisión de Seguimiento del contrato Gobier"
+    ],
+    [
+      "BOE-A-2014-876",
+      "title1",
+      "art-5",
+      "Artículo 5. Cuentas de situación de fondos destinadas a"
+    ],
+    [
+      "BOE-A-2014-876",
+      "title1",
+      "art-8",
+      "Artículo 8. Contratos con empresas españolas del sector"
+    ],
+    [
+      "BOE-A-2013-13726",
+      "title1",
+      "art-1",
+      "Artículo 1. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2013-13726",
+      "title1",
+      "art-3",
+      "Artículo 3. Reserva de Competencias."
     ]
   ],
   "goce": [
@@ -5647,6 +5689,24 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title3",
       "art-137",
       "Artículo 137. Derecho de preferencia."
+    ],
+    [
+      "BOE-A-2014-1687",
+      "title3",
+      "art-13",
+      "Artículo 13. Reconocimiento médico de embarque marítimo"
+    ],
+    [
+      "BOE-A-2013-13809",
+      "title3",
+      "art-15",
+      "Artículo 15. Protección de la información facilitada po"
+    ],
+    [
+      "BOE-A-2013-13727",
+      "title2",
+      "art-1",
+      "Artículo 1. Naturaleza y régimen jurídico."
     ]
   ],
   "gocen": [
@@ -7933,6 +7993,12 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-19-1994-de-6-de-julio-",
       "Artículo único. Modificación de la Ley 19/1994, de 6 de"
+    ],
+    [
+      "BOE-A-2014-6275",
+      "title2",
+      "art-6",
+      "Artículo 6. Cuantías adicionales."
     ]
   ],
   "gondola": [
@@ -9309,6 +9375,30 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title9",
       "art-36",
       "Artículo 36. Refrendo del certificado de conformidad."
+    ]
+  ],
+  "gomeron": [
+    [
+      "BOE-A-2014-3251",
+      "title1",
+      "art-8",
+      "Artículo 8. Indicaciones facultativas para las bebidas "
+    ]
+  ],
+  "gonzalez": [
+    [
+      "BOE-A-2014-2599",
+      "title7",
+      "art-41",
+      "Artículo 41. Medalla Carlos Luis de Cuenca y González O"
+    ]
+  ],
+  "gobernadas": [
+    [
+      "BOE-A-2013-13808",
+      "title1",
+      "art-3",
+      "Artículo 3. Exenciones."
     ]
   ]
 };

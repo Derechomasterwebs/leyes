@@ -8155,6 +8155,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title3",
       "art-58",
       "Artículo 58. Artefacto naval."
+    ],
+    [
+      "BOE-A-2014-1687",
+      "title7",
+      "art-29",
+      "Artículo 29. Inspección de buques pesqueros con pabelló"
     ]
   ],
   "vaya": [
@@ -12017,6 +12023,18 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title3",
       "art-6",
       "Artículo 6. Elaboración y validación de protocolos y gu"
+    ],
+    [
+      "BOE-A-2014-7065",
+      "title2",
+      "art-11",
+      "Artículo 11. Procedimiento de obtención."
+    ],
+    [
+      "BOE-A-2014-7065",
+      "title2",
+      "art-12",
+      "Artículo 12. Empaquetado, etiquetado y transporte hasta"
     ]
   ],
   "vayan": [
@@ -14099,6 +14117,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title11",
       "art-205",
       "Artículo 205. Requisitos para el reconocimiento y ejecu"
+    ],
+    [
+      "BOE-A-2014-7065",
+      "title4",
+      "art-27",
+      "Artículo 27. Acceso a las células y tejidos y condicion"
     ]
   ],
   "valorada": [
@@ -14533,6 +14557,18 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title8",
       "art-49",
       "Artículo 49. Garantías financieras a través de sistemas"
+    ],
+    [
+      "BOE-A-2014-6277",
+      "title2",
+      "art-9",
+      "Artículo 9. Procedimiento de autorización."
+    ],
+    [
+      "BOE-A-2013-13767",
+      "title4",
+      "art-16",
+      "Artículo 16. Planes de inversión y autorización del vol"
     ]
   ],
   "validaciones": [
@@ -18871,6 +18907,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "art-16",
       "Artículo 16. Régimen de contratación."
+    ],
+    [
+      "BOE-A-2014-834",
+      "title8",
+      "art-20",
+      "Artículo 20. Medio propio instrumental y servicio técni"
     ]
   ],
   "variables": [
@@ -21445,6 +21487,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title2",
       "art-9",
       "Artículo 9. Cuantificación de las ayudas."
+    ],
+    [
+      "BOE-A-2014-3329",
+      "title1",
+      "articulo-unico-modificacion-del-texto-refundido-de-la-ley-ge",
+      "Artículo único. Modificación del texto refundido de la "
     ]
   ],
   "vacantes": [
@@ -25843,6 +25891,18 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title3",
       "art-7",
       "Artículo 7. Consulta previa a la creación, modificación"
+    ],
+    [
+      "BOE-A-2013-13723",
+      "title3",
+      "art-43",
+      "Artículo 43. Protocolo de gestión de la participación f"
+    ],
+    [
+      "BOE-A-2013-13723",
+      "title3",
+      "art-46",
+      "Artículo 46. Funciones del Banco de España."
     ]
   ],
   "vagones": [
@@ -28759,6 +28819,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title10",
       "art-175",
       "Artículo 175. Destino de las cantidades cobradas."
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title3",
+      "art-34",
+      "Artículo 34. Colaboración entre administraciones públic"
     ]
   ],
   "valorativas": [
@@ -29853,6 +29919,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title5",
       "art-49",
       "Artículo 49. Medidas de carácter provisional."
+    ],
+    [
+      "BOE-A-2014-6084",
+      "title2",
+      "art-8",
+      "Artículo 8. Normas de obligado cumplimiento."
     ]
   ],
   "validas": [
@@ -30581,6 +30653,18 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2014-3329",
+      "title1",
+      "articulo-unico-modificacion-del-texto-refundido-de-la-ley-ge",
+      "Artículo único. Modificación del texto refundido de la "
+    ],
+    [
+      "BOE-A-2014-2599",
+      "title4",
+      "art-27",
+      "Artículo 27. Secciones: composición y funciones."
     ]
   ],
   "variantes": [
@@ -30871,6 +30955,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title2",
       "art-5",
       "Artículo 5. Procedimiento para la evaluación de las apt"
+    ],
+    [
+      "BOE-A-2013-13727",
+      "title3",
+      "art-13",
+      "Artículo 13. Régimen jurídico de la contratación en ADI"
     ]
   ],
   "variaran": [
@@ -31885,6 +31975,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title6",
       "art-62",
       "Artículo 62. Coeficientes de actualización de valores c"
+    ],
+    [
+      "BOE-A-2014-3372",
+      "title3",
+      "art-13",
+      "Artículo 13. Informe sobre la metodología para el cálcu"
     ]
   ],
   "valorizacion": [
@@ -34567,6 +34663,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-organica-1-1996-de-1",
       "Artículo primero. Modificación de la Ley Orgánica 1/199"
+    ],
+    [
+      "BOE-A-2014-3329",
+      "title1",
+      "articulo-unico-modificacion-del-texto-refundido-de-la-ley-ge",
+      "Artículo único. Modificación del texto refundido de la "
     ]
   ],
   "valorarlo": [
@@ -35133,6 +35235,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title3",
       "art-32",
       "Artículo 32. Méritos generales."
+    ],
+    [
+      "BOE-A-2013-13767",
+      "title10",
+      "art-39",
+      "Artículo 39. Cálculo del valor del incentivo a la mejor"
     ]
   ],
   "vacacional": [
@@ -35353,6 +35461,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title9",
       "art-6-5",
       "Artículo 6. Certificado de conformidad."
+    ],
+    [
+      "BOE-A-2014-7065",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "variabilidad": [
@@ -35911,6 +36025,18 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "art-5",
       "Artículo 5. Presentación de solicitudes."
+    ],
+    [
+      "BOE-A-2014-1054",
+      "title1",
+      "art-1",
+      "Artículo 1. Objetivos y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2014-1054",
+      "title1",
+      "art-5",
+      "Artículo 5. Vaciado sanitario."
     ]
   ],
   "varie": [
@@ -38719,6 +38845,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title3",
       "art-23",
       "Artículo 23. Instalaciones."
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title8",
+      "art-77",
+      "Artículo 77. Infracciones graves."
     ]
   ],
   "valorizar": [
@@ -38753,6 +38885,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2014-3251",
+      "title1",
+      "art-3",
+      "Artículo 3. Normas complementarias para la producción, "
     ]
   ],
   "vaciada": [
@@ -40635,6 +40773,18 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title5",
       "art-19",
       "Artículo 19. Requisitos mínimos del contrato."
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title1",
+      "art-3",
+      "Artículo 3. Objetivos y principios de la Ley."
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title6",
+      "art-68",
+      "Artículo 68. Competencias de la Administración General "
     ]
   ],
   "varietales": [
@@ -42085,6 +42235,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "art-7",
       "Artículo 7. Plan de control."
+    ],
+    [
+      "BOE-A-2014-4515",
+      "title1",
+      "art-7",
+      "Artículo 7. Etiquetado."
     ]
   ],
   "varillas": [
@@ -42739,6 +42895,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title6",
       "art-66",
       "Artículo 66. Tasa por reserva del dominio público radio"
+    ],
+    [
+      "BOE-A-2014-6434",
+      "title1",
+      "art-5",
+      "Artículo 5. Documentación exigida."
     ]
   ],
   "varilla": [
@@ -42811,6 +42973,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title4",
       "art-104",
       "Artículo 104. Carga y recarga de cartuchería por partic"
+    ],
+    [
+      "BOE-A-2014-3251",
+      "title1",
+      "art-3",
+      "Artículo 3. Normas complementarias para la producción, "
     ]
   ],
   "vandalismo": [
@@ -43855,6 +44023,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "art-7",
       "Artículo 7. Procedimiento y criterios objetivos de conc"
+    ],
+    [
+      "BOE-A-2014-6436",
+      "title1",
+      "art-4",
+      "Articulo 4. Obligaciones de los operadores."
     ]
   ],
   "valorizara": [
@@ -45317,6 +45491,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title5",
       "art-60",
       "Artículo 60. Utilización del dominio público marítimo-t"
+    ],
+    [
+      "BOE-A-2013-13808",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "vaguada": [
@@ -46725,6 +46905,34 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "art-4",
       "Artículo 4. Desembalses de referencia."
+    ]
+  ],
+  "vascularizacion": [
+    [
+      "BOE-A-2014-7065",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ]
+  ],
+  "valenci": [
+    [
+      "BOE-A-2014-7069",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2014-7069",
+      "title1",
+      "art-2",
+      "Artículo 2. Asignaturas que constituyen el currículo."
+    ],
+    [
+      "BOE-A-2014-7069",
+      "title1",
+      "art-3",
+      "Artículo 3. Enseñanzas mínimas."
     ]
   ]
 };

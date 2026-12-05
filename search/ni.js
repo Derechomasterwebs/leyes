@@ -7085,6 +7085,12 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title1",
       "art-13-ter",
       "Artículo 13 ter. Obligaciones vinculadas al Plan de Rec"
+    ],
+    [
+      "BOE-A-2014-1054",
+      "title1",
+      "art-9-bis",
+      "Artículo 9 bis. Registro de permanencia de los animales"
     ]
   ],
   "nie": [
@@ -7387,6 +7393,18 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title2",
       "art-14",
       "Artículo 14. Inscripción de la identidad de los titular"
+    ],
+    [
+      "BOE-A-2014-6277",
+      "title2",
+      "art-5",
+      "Artículo 5. Solicitudes de autorización de uso."
+    ],
+    [
+      "BOE-A-2014-1054",
+      "title1",
+      "art-3",
+      "Artículo 3. Disposiciones generales sobre la competenci"
     ]
   ],
   "nietos": [
@@ -9187,6 +9205,12 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title6",
       "art-108",
       "Artículo 108. Información sobre la calidad de servicio."
+    ],
+    [
+      "BOE-A-2013-13767",
+      "title10",
+      "art-39",
+      "Artículo 39. Cálculo del valor del incentivo a la mejor"
     ]
   ],
   "nicotinicos": [

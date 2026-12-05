@@ -543,6 +543,12 @@ window.BOE_SEARCH_SHARDS["ch"] = {
       "title4",
       "art-28",
       "Artículo 28. El Decano."
+    ],
+    [
+      "BOE-A-2014-2599",
+      "title5",
+      "art-33",
+      "Artículo 33. Contabilidad."
     ]
   ],
   "chipre": [
@@ -1195,6 +1201,12 @@ window.BOE_SEARCH_SHARDS["ch"] = {
       "title6",
       "art-72",
       "Artículo 72. Impuesto sobre Actividades Económicas."
+    ],
+    [
+      "BOE-A-2014-4515",
+      "title1",
+      "art-4",
+      "Artículo 4. Materias primas."
     ]
   ],
   "chafarinas": [
@@ -2613,6 +2625,12 @@ window.BOE_SEARCH_SHARDS["ch"] = {
       "title1",
       "art-6",
       "Artículo 6. Condiciones de seguridad y habitabilidad pa"
+    ],
+    [
+      "BOE-A-2013-13808",
+      "title1",
+      "art-20",
+      "Artículo 20. Reglas especiales sobre usos y aguas abrig"
     ]
   ],
   "charters": [
@@ -3087,6 +3105,14 @@ window.BOE_SEARCH_SHARDS["ch"] = {
       "title2",
       "art-31",
       "Artículo 31. Reconocimiento del sistema propulsivo."
+    ]
+  ],
+  "chinona": [
+    [
+      "BOE-A-2014-3251",
+      "title1",
+      "art-7",
+      "Artículo 7. Indicaciones facultativas para la categoría"
     ]
   ]
 };

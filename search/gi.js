@@ -1549,6 +1549,12 @@ window.BOE_SEARCH_SHARDS["gi"] = {
       "title10",
       "art-480",
       "Artículo 480. Regulación."
+    ],
+    [
+      "BOE-A-2014-6008",
+      "title3",
+      "art-9",
+      "Artículo 9. Formas de admisión a las enseñanzas univers"
     ]
   ],
   "ginecologicas": [

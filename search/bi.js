@@ -2513,6 +2513,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title1",
       "articulo-tercero-modificacion-de-la-ley-54-2007-de-28-de-dic",
       "Artículo tercero. Modificación de la Ley 54/2007, de 28"
+    ],
+    [
+      "BOE-A-2014-7065",
+      "title3",
+      "art-23",
+      "Artículo 23. Importación y exportación de células y tej"
     ]
   ],
   "bilateral": [
@@ -6965,6 +6971,24 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2014-7065",
+      "title2",
+      "art-12",
+      "Artículo 12. Empaquetado, etiquetado y transporte hasta"
+    ],
+    [
+      "BOE-A-2014-7065",
+      "title3",
+      "art-23",
+      "Artículo 23. Importación y exportación de células y tej"
+    ],
+    [
+      "BOE-A-2014-6277",
+      "title2",
+      "art-5",
+      "Artículo 5. Solicitudes de autorización de uso."
     ]
   ],
   "billete": [
@@ -7345,6 +7369,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title5",
       "art-295",
       "Artículo 295. Equipaje."
+    ],
+    [
+      "BOE-A-2014-747",
+      "title1",
+      "articulo-cuarto-modificacion-de-la-ley-17-2012-de-27-de-dici",
+      "Artículo cuarto. Modificación de la Ley 17/2012, de 27 "
     ]
   ],
   "billetes": [
@@ -7983,6 +8013,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title6",
       "art-59",
       "Artículo 59. Exención en operaciones interiores."
+    ],
+    [
+      "BOE-A-2014-747",
+      "title1",
+      "articulo-cuarto-modificacion-de-la-ley-17-2012-de-27-de-dici",
+      "Artículo cuarto. Modificación de la Ley 17/2012, de 27 "
     ]
   ],
   "bienal": [
@@ -9235,6 +9271,30 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title4",
       "art-26",
       "Artículo 26. Comisiones permanentes."
+    ],
+    [
+      "BOE-A-2014-2599",
+      "title3",
+      "art-14",
+      "Artículo 14. Deberes de los Académicos y Académicas."
+    ],
+    [
+      "BOE-A-2014-2599",
+      "title4",
+      "art-24",
+      "Artículo 24. Bibliotecario."
+    ],
+    [
+      "BOE-A-2014-2599",
+      "title5",
+      "art-32",
+      "Artículo 32. Aplicación de los fondos."
+    ],
+    [
+      "BOE-A-2014-2599",
+      "title7",
+      "art-38",
+      "Artículo 38. Biblioteca."
     ]
   ],
   "bibliotecas": [
@@ -11147,6 +11207,36 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title4",
       "art-23",
       "Artículo 23. Competencias del Bibliotecario."
+    ],
+    [
+      "BOE-A-2014-2599",
+      "title4",
+      "art-16",
+      "Artículo 16. Junta de Gobierno: composición y cargos."
+    ],
+    [
+      "BOE-A-2014-2599",
+      "title4",
+      "art-17",
+      "Artículo 17. Junta de Gobierno: elección de cargos y du"
+    ],
+    [
+      "BOE-A-2014-2599",
+      "title4",
+      "art-24",
+      "Artículo 24. Bibliotecario."
+    ],
+    [
+      "BOE-A-2014-2599",
+      "title4",
+      "art-29",
+      "Artículo 29. Composición y funciones de las Comisiones "
+    ],
+    [
+      "BOE-A-2014-2599",
+      "title7",
+      "art-38",
+      "Artículo 38. Biblioteca."
     ]
   ],
   "bibliografico": [
@@ -11439,6 +11529,18 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title1",
       "art-2",
       "Artículo 2. Funciones."
+    ],
+    [
+      "BOE-A-2014-2599",
+      "title4",
+      "art-24",
+      "Artículo 24. Bibliotecario."
+    ],
+    [
+      "BOE-A-2014-2599",
+      "title5",
+      "art-32",
+      "Artículo 32. Aplicación de los fondos."
     ]
   ],
   "biometricos": [
@@ -13233,6 +13335,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title1",
       "art-5",
       "Artículo 5. Comercialización y registro."
+    ],
+    [
+      "BOE-A-2014-7065",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "bibliografia": [
@@ -13403,6 +13511,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title1",
       "art-2",
       "Artículo 2. Requisitos."
+    ],
+    [
+      "BOE-A-2014-2599",
+      "title7",
+      "art-38",
+      "Artículo 38. Biblioteca."
     ]
   ],
   "bibliotecarios": [
@@ -15895,6 +16009,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title1",
       "art-5",
       "Artículo 5. Enseñanzas de Música, de Educación Física y"
+    ],
+    [
+      "BOE-A-2014-2360",
+      "title6",
+      "art-20",
+      "Artículo 20. Profesorado."
     ]
   ],
   "bilingues": [
@@ -16155,6 +16275,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title2",
       "art-3",
       "Artículo 3. Requisitos generales."
+    ],
+    [
+      "BOE-A-2014-2360",
+      "title6",
+      "art-19",
+      "Artículo 19. Convalidaciones y exenciones."
     ]
   ],
   "biopsicosocial": [
@@ -16369,6 +16495,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title3",
       "art-10",
       "Artículo 10. Módulos profesionales."
+    ],
+    [
+      "BOE-A-2014-5399",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "bianualmente": [
@@ -16421,6 +16553,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title4",
       "art-15",
       "Artículo 15. Composición de los Comités de Ética de la "
+    ],
+    [
+      "BOE-A-2014-2599",
+      "title4",
+      "art-26",
+      "Artículo 26. Secciones: número y contenido."
     ]
   ],
   "bioliquido": [
@@ -17303,6 +17441,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-19-1994-de-6-de-julio-",
       "Artículo único. Modificación de la Ley 19/1994, de 6 de"
+    ],
+    [
+      "BOE-A-2014-5399",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
     ]
   ],
   "biosfera": [
@@ -19853,6 +19997,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title1",
       "art-6",
       "Artículo 6. Optimización de las exposiciones médicas."
+    ],
+    [
+      "BOE-A-2014-7065",
+      "title3",
+      "art-17",
+      "Artículo 17. Responsable técnico y personal adscrito."
     ]
   ],
   "biofisicas": [
@@ -19997,6 +20147,14 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title2",
       "art-12",
       "Artículo 12. Coproducciones financieras."
+    ]
+  ],
+  "biovigilancia": [
+    [
+      "BOE-A-2014-7065",
+      "title5",
+      "art-35",
+      "Artículo 35. Sistema de biovigilancia."
     ]
   ]
 };

@@ -577,6 +577,12 @@ window.BOE_SEARCH_SHARDS["cn"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito del reconocimiento."
+    ],
+    [
+      "BOE-A-2014-458",
+      "title2",
+      "art-11",
+      "Artículo 11. Contenido y elaboración del listado de emp"
     ]
   ],
   "cnig": [
@@ -1697,6 +1703,12 @@ window.BOE_SEARCH_SHARDS["cn"] = {
       "title1",
       "art-9",
       "Artículo 9. Uso de los almacenamientos subterráneos bás"
+    ],
+    [
+      "BOE-A-2014-458",
+      "title2",
+      "art-14",
+      "Artículo 14. Composición y organización."
     ]
   ],
   "cnvm": [

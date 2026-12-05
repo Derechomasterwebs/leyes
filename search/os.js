@@ -4107,6 +4107,12 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title4",
       "art-153",
       "Artículo 153. Del administrador del condominio naval."
+    ],
+    [
+      "BOE-A-2014-2599",
+      "title3",
+      "art-9",
+      "Artículo 9. Académicos y Académicas correspondientes na"
     ]
   ],
   "ostentada": [
@@ -5745,6 +5751,24 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title1",
       "art-13",
       "Artículo 13. Convenios específicos de colaboración."
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title2",
+      "art-9",
+      "Artículo 9. Instalación y explotación de redes públicas"
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title3",
+      "art-31",
+      "Artículo 31. Normativa aplicable a la ocupación del dom"
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title5",
+      "art-62",
+      "Artículo 62. Títulos habilitantes para el uso del domin"
     ]
   ],
   "ostentando": [
@@ -6095,6 +6119,18 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title4",
       "art-15",
       "Artículo 15. Segregación de Colegios territoriales."
+    ],
+    [
+      "BOE-A-2014-2599",
+      "title2",
+      "art-4",
+      "Artículo 4. Emblemas y distintivos."
+    ],
+    [
+      "BOE-A-2014-2599",
+      "title3",
+      "art-13",
+      "Artículo 13. Derechos de los Académicos y Académicas."
     ]
   ],
   "ostentaria": [
@@ -6345,6 +6381,24 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title4",
       "art-43",
       "Artículo 43. Comisión Permanente."
+    ],
+    [
+      "BOE-A-2014-7065",
+      "title2",
+      "art-8",
+      "Artículo 8. Donación y obtención de tejidos y células e"
+    ],
+    [
+      "BOE-A-2014-5738",
+      "title2",
+      "art-7",
+      "Artículo 7. Elección de los miembros del Comité Científ"
+    ],
+    [
+      "BOE-A-2013-13723",
+      "title2",
+      "art-12",
+      "Artículo 12. Irrevocabilidad del nombramiento de los co"
     ]
   ],
   "oscilara": [
@@ -6515,6 +6569,12 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title2",
       "art-20",
       "Artículo 20. Matrícula."
+    ],
+    [
+      "BOE-A-2014-3251",
+      "title1",
+      "art-8",
+      "Artículo 8. Indicaciones facultativas para las bebidas "
     ]
   ],
   "ostentarse": [
@@ -6659,6 +6719,12 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title2",
       "articulo-noveno",
       "Artículo noveno."
+    ],
+    [
+      "BOE-A-2013-13723",
+      "title2",
+      "art-18",
+      "Artículo 18. Causas de incompatibilidad."
     ]
   ],
   "oscilar": [
@@ -6727,6 +6793,24 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title2",
       "art-7",
       "Artículo 7. Personal docente e investigador."
+    ],
+    [
+      "BOE-A-2014-834",
+      "title8",
+      "art-20",
+      "Artículo 20. Medio propio instrumental y servicio técni"
+    ],
+    [
+      "BOE-A-2013-13767",
+      "title9",
+      "art-34",
+      "Artículo 34. Intensidad del incentivo a la reducción de"
+    ],
+    [
+      "BOE-A-2013-13767",
+      "title10",
+      "art-38",
+      "Artículo 38. Intensidad del incentivo a la mejora de la"
     ]
   ],
   "ostentare": [
@@ -7261,6 +7345,12 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title1",
       "art-3",
       "Artículo 3. Documentos a adjuntar a la solicitud."
+    ],
+    [
+      "BOE-A-2014-7065",
+      "title2",
+      "art-7",
+      "Artículo 7. Donación y obtención de células y tejidos e"
     ]
   ],
   "oseo": [

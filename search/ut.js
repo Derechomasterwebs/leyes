@@ -5575,6 +5575,12 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title3",
       "art-6",
       "Artículo 6. Deber de confidencialidad."
+    ],
+    [
+      "BOE-A-2014-3376",
+      "title6",
+      "art-18",
+      "Artículo 18. Contratos necesarios para el suministro de"
     ]
   ],
   "utiles": [
@@ -9293,6 +9299,36 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title2",
       "art-41",
       "Artículo 41. Gravámenes a los buques extranjeros."
+    ],
+    [
+      "BOE-A-2014-6084",
+      "title2",
+      "art-6",
+      "Artículo 6. Cumplimiento de las prescripciones y excepc"
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title3",
+      "art-39",
+      "Artículo 39. Secreto de las comunicaciones."
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title3",
+      "art-44",
+      "Artículo 44. Integridad y seguridad de las redes y de l"
+    ],
+    [
+      "BOE-A-2014-3329",
+      "title1",
+      "articulo-unico-modificacion-del-texto-refundido-de-la-ley-ge",
+      "Artículo único. Modificación del texto refundido de la "
+    ],
+    [
+      "BOE-A-2013-13809",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "utilicen": [
@@ -15665,6 +15701,12 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title2",
       "art-8",
       "Artículo 8. Instalaciones."
+    ],
+    [
+      "BOE-A-2014-747",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-39-2003-de-17-de-nov",
+      "Artículo primero. Modificación de la Ley 39/2003, de 17"
     ]
   ],
   "utiliza": [
@@ -16399,6 +16441,24 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title6",
       "art-66",
       "Artículo 66. Tasa por reserva del dominio público radio"
+    ],
+    [
+      "BOE-A-2014-7065",
+      "title5",
+      "art-34-bis",
+      "Artículo 34 bis. Obligaciones de los establecimientos d"
+    ],
+    [
+      "BOE-A-2014-7065",
+      "title5",
+      "art-34-ter",
+      "Artículo 34 ter. Actuaciones de las autoridades compete"
+    ],
+    [
+      "BOE-A-2013-13809",
+      "title2",
+      "art-5",
+      "Artículo 5. Funciones de los organismos públicos superv"
     ]
   ],
   "utilizandolas": [
@@ -16821,6 +16881,18 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-43-2003-de-21-de-novie",
       "Artículo único. Modificación de la Ley 43/2003, de 21 d"
+    ],
+    [
+      "BOE-A-2014-2489",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2013-13767",
+      "title7",
+      "art-27",
+      "Artículo 27. Suministros eventuales y de temporada."
     ]
   ],
   "utilizaciones": [

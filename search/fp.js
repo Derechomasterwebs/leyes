@@ -38,5 +38,29 @@ window.BOE_SEARCH_SHARDS["fp"] = {
       "art-15",
       "Artículo 15. Competencias y obligaciones en materia de "
     ]
+  ],
+  "fpup": [
+    [
+      "BOE-A-2014-3376",
+      "title3",
+      "art-8",
+      "Artículo 8. Determinación de los componentes de la fact"
+    ]
+  ],
+  "fpuc": [
+    [
+      "BOE-A-2014-3376",
+      "title3",
+      "art-8",
+      "Artículo 8. Determinación de los componentes de la fact"
+    ]
+  ],
+  "fpu": [
+    [
+      "BOE-A-2014-3376",
+      "title3",
+      "art-8",
+      "Artículo 8. Determinación de los componentes de la fact"
+    ]
   ]
 };

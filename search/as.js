@@ -6289,6 +6289,18 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title6",
       "art-336",
       "Artículo 336. Legitimación y acciones."
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title3",
+      "art-28",
+      "Artículo 28. Otras obligaciones de servicio público."
+    ],
+    [
+      "BOE-A-2013-13647",
+      "title4",
+      "art-26",
+      "Artículo 26. Obligación de aseguramiento de la responsa"
     ]
   ],
   "asignarse": [
@@ -6705,6 +6717,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title3",
       "art-24",
       "Artículo 24. Retribuciones de los funcionarios del Esta"
+    ],
+    [
+      "BOE-A-2014-2599",
+      "title5",
+      "art-31",
+      "Artículo 31. Fondos económicos."
     ]
   ],
   "asistencia": [
@@ -8479,6 +8497,36 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title3",
       "art-51",
       "Artículo 51. Audiencia del detenido y decisión sobre la"
+    ],
+    [
+      "BOE-A-2014-3372",
+      "title4",
+      "art-24",
+      "Artículo 24. Presidente de la Autoridad Independiente d"
+    ],
+    [
+      "BOE-A-2014-1050",
+      "title1",
+      "art-2",
+      "Artículo 2. Composición."
+    ],
+    [
+      "BOE-A-2014-834",
+      "title3",
+      "art-6",
+      "Artículo 6. Consejo de Administración."
+    ],
+    [
+      "BOE-A-2013-13723",
+      "title2",
+      "art-24",
+      "Artículo 24. Vocales de la comisión de control."
+    ],
+    [
+      "BOE-A-2013-13723",
+      "title3",
+      "art-42",
+      "Artículo 42. Director general y secretario del patronat"
     ]
   ],
   "asigna": [
@@ -9171,6 +9219,18 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title3",
       "art-73",
       "Artículo 73. Organización, gestión y control del Fondo."
+    ],
+    [
+      "BOE-A-2014-7065",
+      "title5",
+      "art-34-bis",
+      "Artículo 34 bis. Obligaciones de los establecimientos d"
+    ],
+    [
+      "BOE-A-2014-3376",
+      "title3",
+      "art-11",
+      "Artículo 11. Determinación del coste de los servicios d"
     ]
   ],
   "asignados": [
@@ -13411,6 +13471,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title9",
       "art-466",
       "Artículo 466. Límite de la cobertura."
+    ],
+    [
+      "BOE-A-2013-13647",
+      "title4",
+      "art-28",
+      "Artículo 28. Suma asegurada."
     ]
   ],
   "aseguradas": [
@@ -23017,6 +23083,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title3",
       "art-10",
       "Artículo 10. Composición."
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title3",
+      "art-29",
+      "Artículo 29. Derecho de ocupación de la propiedad priva"
     ]
   ],
   "asumidos": [
@@ -27579,6 +27651,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title1",
       "art-6",
       "Artículo 6. Mecanismo de transferencia de fondos entre "
+    ],
+    [
+      "BOE-A-2014-7065",
+      "title5",
+      "art-34-ter",
+      "Artículo 34 ter. Actuaciones de las autoridades compete"
     ]
   ],
   "aspecto": [
@@ -35083,6 +35161,18 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title1",
       "art-8",
       "Artículo 8. Destinatarios de las prácticas y requisitos"
+    ],
+    [
+      "BOE-A-2014-7069",
+      "title1",
+      "art-3",
+      "Artículo 3. Enseñanzas mínimas."
+    ],
+    [
+      "BOE-A-2014-6275",
+      "title2",
+      "art-4",
+      "Artículo 4. Cuantías de las becas y ayudas al estudio d"
     ]
   ],
   "asignaturas": [
@@ -35763,6 +35853,24 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title1",
       "art-7",
       "Artículo 7. Reconocimiento de créditos o convalidacione"
+    ],
+    [
+      "BOE-A-2014-7069",
+      "title1",
+      "art-2",
+      "Artículo 2. Asignaturas que constituyen el currículo."
+    ],
+    [
+      "BOE-A-2014-7069",
+      "title1",
+      "art-3",
+      "Artículo 3. Enseñanzas mínimas."
+    ],
+    [
+      "BOE-A-2014-6008",
+      "title5",
+      "art-30",
+      "Artículo 30. Admisión de estudiantes con estudios unive"
     ]
   ],
   "asociadas": [
@@ -39459,6 +39567,24 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title4",
       "art-182",
       "Artículo 182. Obligaciones técnicas del capitán."
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title6",
+      "art-69",
+      "Artículo 69. Ministerio de Industria, Energía y Turismo"
+    ],
+    [
+      "BOE-A-2014-3372",
+      "title5",
+      "art-37",
+      "Artículo 37. Personal laboral."
+    ],
+    [
+      "BOE-A-2013-13647",
+      "title5",
+      "art-35",
+      "Artículo 35. Compromiso de acceso."
     ]
   ],
   "ascendientes": [
@@ -46317,6 +46443,24 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title11",
       "art-216",
       "Artículo 216. Ejecución de una orden europea de investi"
+    ],
+    [
+      "BOE-A-2014-3329",
+      "title1",
+      "articulo-unico-modificacion-del-texto-refundido-de-la-ley-ge",
+      "Artículo único. Modificación del texto refundido de la "
+    ],
+    [
+      "BOE-A-2014-1525",
+      "title1",
+      "art-5",
+      "Artículo 5. Convocatoria y constitución de la Comisión."
+    ],
+    [
+      "BOE-A-2013-13727",
+      "title4",
+      "art-21",
+      "Artículo 21. Dietas por asistencia a las reuniones del "
     ]
   ],
   "asamblea": [
@@ -47737,6 +47881,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title1",
       "art-3",
       "Artículo 3. Normas relativas a la determinación de la c"
+    ],
+    [
+      "BOE-A-2013-13809",
+      "title5",
+      "art-22",
+      "Artículo 22. Comité de Coordinación del Programa."
     ]
   ],
   "asunto": [
@@ -57897,6 +58047,30 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title11",
       "art-216",
       "Artículo 216. Ejecución de una orden europea de investi"
+    ],
+    [
+      "BOE-A-2014-7065",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2014-7065",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2014-7065",
+      "title2",
+      "art-8",
+      "Artículo 8. Donación y obtención de tejidos y células e"
+    ],
+    [
+      "BOE-A-2013-13647",
+      "title2",
+      "art-4",
+      "Artículo 4. Contenido de la formación del mediador."
     ]
   ],
   "asimila": [
@@ -62115,6 +62289,18 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title2",
       "art-7",
       "Artículo 7. Derecho a la prestación de cese de activida"
+    ],
+    [
+      "BOE-A-2014-3372",
+      "title4",
+      "art-33",
+      "Artículo 33. Comité Directivo."
+    ],
+    [
+      "BOE-A-2014-3329",
+      "title1",
+      "articulo-unico-modificacion-del-texto-refundido-de-la-ley-ge",
+      "Artículo único. Modificación del texto refundido de la "
     ]
   ],
   "asociativas": [
@@ -67785,6 +67971,30 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title6",
       "art-110",
       "Artículo 110. Ámbito de aplicación de la resolución sob"
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title6",
+      "art-68",
+      "Artículo 68. Competencias de la Administración General "
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title6",
+      "art-69",
+      "Artículo 69. Ministerio de Industria, Energía y Turismo"
+    ],
+    [
+      "BOE-A-2013-13723",
+      "title2",
+      "art-29",
+      "Artículo 29. Comisión de retribuciones y nombramientos."
+    ],
+    [
+      "BOE-A-2013-13726",
+      "title1",
+      "art-2",
+      "Artículo 2. Autoridades en las que se desconcentra."
     ]
   ],
   "asegurado": [
@@ -70619,6 +70829,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title1",
       "art-4",
       "Artículo 4. Criterios de valoración."
+    ],
+    [
+      "BOE-A-2014-6085",
+      "title1",
+      "art-5",
+      "Artículo 5. Autorización y registro de operadores produ"
     ]
   ],
   "aseguradores": [
@@ -71867,6 +72083,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title1",
       "articulo-tercero-modificacion-de-la-ley-54-2007-de-28-de-dic",
       "Artículo tercero. Modificación de la Ley 54/2007, de 28"
+    ],
+    [
+      "BOE-A-2014-1050",
+      "title1",
+      "art-5",
+      "Artículo 5. Designación de los miembros del Tribunal Ad"
     ]
   ],
   "asignable": [
@@ -75135,6 +75357,24 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title3",
       "art-72",
       "Artículo 72. Fondo Nacional de Eficiencia Energética."
+    ],
+    [
+      "BOE-A-2014-6008",
+      "title3",
+      "art-5",
+      "Artículo 5. Principios generales de admisión a las ense"
+    ],
+    [
+      "BOE-A-2014-6008",
+      "title4",
+      "art-21",
+      "Artículo 21. Personas que presentan algún tipo de disca"
+    ],
+    [
+      "BOE-A-2014-747",
+      "title1",
+      "articulo-undecimo-modificacion-de-la-ley-22-2013-de-23-de-di",
+      "Artículo undécimo. Modificación de la ley 22/2013, de 2"
     ]
   ],
   "asentadas": [
@@ -77689,6 +77929,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title4",
       "art-22",
       "Artículo 22. Comisión de Evaluación de Productos Fitosa"
+    ],
+    [
+      "BOE-A-2013-13723",
+      "title2",
+      "art-21",
+      "Artículo 21. Organización y funcionamiento del consejo "
     ]
   ],
   "asistieren": [
@@ -77757,6 +78003,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-6-1985-de-1-d",
       "Artículo único. Modificación de la Ley Orgánica 6/1985,"
+    ],
+    [
+      "BOE-A-2014-2599",
+      "title2",
+      "art-4",
+      "Artículo 4. Emblemas y distintivos."
     ]
   ],
   "ascendido": [
@@ -79291,6 +79543,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title1",
       "art-9",
       "Artículo 9. Formación a impartir, pruebas a realizar y "
+    ],
+    [
+      "BOE-A-2014-1687",
+      "title4",
+      "art-16",
+      "Artículo 16. Acreditación de los períodos de embarco."
     ]
   ],
   "aspiren": [
@@ -79887,6 +80145,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title2",
       "art-4",
       "Artículo 4. El Jefe de Estado Mayor de la Defensa."
+    ],
+    [
+      "BOE-A-2014-2489",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios generales."
     ]
   ],
   "asequible": [
@@ -80351,6 +80615,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title3",
       "art-21",
       "Artículo 21. La atención jurídica."
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title3",
+      "art-25",
+      "Artículo 25. Concepto y ámbito de aplicación."
     ]
   ],
   "astronomia": [
@@ -80975,6 +81245,30 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title4",
       "art-26",
       "Artículo 26. Asambleas Autonómicas o Territoriales."
+    ],
+    [
+      "BOE-A-2014-5438",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2014-5438",
+      "title1",
+      "art-3",
+      "Artículo 3. Condiciones generales para la autorización "
+    ],
+    [
+      "BOE-A-2014-5438",
+      "title1",
+      "art-4",
+      "Artículo 4. Cualificación y formación del personal asis"
+    ],
+    [
+      "BOE-A-2014-5438",
+      "title1",
+      "art-5",
+      "Artículo 5. Condiciones para la autorización específica"
     ]
   ],
   "asemejaran": [
@@ -81383,6 +81677,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title1",
       "art-11",
       "Artículo 11. Excepciones."
+    ],
+    [
+      "BOE-A-2014-1054",
+      "title1",
+      "art-3",
+      "Artículo 3. Disposiciones generales sobre la competenci"
     ]
   ],
   "aseis": [
@@ -82887,6 +83187,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title1",
       "art-4",
       "Artículo 4. Requisitos necesarios para el otorgamiento "
+    ],
+    [
+      "BOE-A-2014-3376",
+      "title6",
+      "art-19",
+      "Artículo 19. Contenido mínimo de los contratos."
     ]
   ],
   "asesoro": [
@@ -83881,6 +84187,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title5",
       "art-26",
       "Artículo 26. Creación de la Fundación España Deporte Gl"
+    ],
+    [
+      "BOE-A-2014-3329",
+      "title1",
+      "articulo-unico-modificacion-del-texto-refundido-de-la-ley-ge",
+      "Artículo único. Modificación del texto refundido de la "
     ]
   ],
   "asegurarla": [
@@ -84169,6 +84481,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title1",
       "art-11",
       "Artículo 11. Comprobación de la actuación susceptible d"
+    ],
+    [
+      "BOE-A-2013-13808",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "astrakanes": [
@@ -86827,6 +87145,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title2",
       "art-4",
       "Artículo 4. De las asociaciones de organizaciones de pr"
+    ],
+    [
+      "BOE-A-2013-13723",
+      "title2",
+      "art-11",
+      "Artículo 11. Mandato y renovación de los consejeros gen"
     ]
   ],
   "asintomatica": [
@@ -87182,6 +87506,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
     ],
     [
       "BOE-A-2015-11729",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación del Reglamento."
+    ],
+    [
+      "BOE-A-2014-6525",
       "title1",
       "art-2",
       "Artículo 2. Modificación del Reglamento."
@@ -87881,6 +88211,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title1",
       "art-8",
       "Artículo 8. Celebración de contratos."
+    ],
+    [
+      "BOE-A-2014-3656",
+      "title1",
+      "articulo-unico-modificacion-de-la-cuantia-de-la-tasa-por-ins",
+      "Artículo único. Modificación de la cuantía de la tasa p"
     ]
   ],
   "aspiran": [
@@ -88587,6 +88923,14 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title3",
       "art-6",
       "Artículo 6. Ejercicio de la profesión."
+    ]
+  ],
+  "aspid": [
+    [
+      "BOE-A-2014-2599",
+      "title2",
+      "art-4",
+      "Artículo 4. Emblemas y distintivos."
     ]
   ]
 };

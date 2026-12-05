@@ -9009,6 +9009,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "articulo-segundo-modificacion-del-texto-refundido-de-la-ley-",
       "Artículo segundo. Modificación del texto refundido de l"
+    ],
+    [
+      "BOE-A-2013-13723",
+      "title2",
+      "art-16",
+      "Artículo 16. Elección del consejo de administración."
     ]
   ],
   "agroalimentaria": [
@@ -10533,6 +10539,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title2",
       "art-10",
       "Artículo 10. Registro contable especial."
+    ],
+    [
+      "BOE-A-2013-13617",
+      "title2",
+      "art-7",
+      "Artículo 7. Modificación del texto refundido de la Ley "
     ]
   ],
   "agroalimentario": [
@@ -14807,6 +14819,18 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title3",
       "art-10",
       "Artículo 10. Formación programada por las empresas."
+    ],
+    [
+      "BOE-A-2014-5738",
+      "title3",
+      "art-13",
+      "Artículo 13. Uso de las nuevas tecnologías."
+    ],
+    [
+      "BOE-A-2014-3372",
+      "title2",
+      "art-6",
+      "Artículo 6. Facultades y deber de colaboración en la re"
     ]
   ],
   "agrupen": [
@@ -18143,6 +18167,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "art-5",
       "Artículo 5. Declaraciones médicas de alta en los proces"
+    ],
+    [
+      "BOE-A-2013-13808",
+      "title1",
+      "art-15",
+      "Artículo 15. Reglas sobre buques que practican diferent"
     ]
   ],
   "agota": [
@@ -18499,6 +18529,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title3",
       "art-12",
       "Artículo 12. Autorización de la extensión de normas."
+    ],
+    [
+      "BOE-A-2013-13767",
+      "title4",
+      "art-18",
+      "Artículo 18. Contenido y formato detallado de los plane"
     ]
   ],
   "agrupadas": [
@@ -20355,6 +20391,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title3",
       "art-75",
       "Artículo 75. Obligaciones de aportación al Fondo Nacion"
+    ],
+    [
+      "BOE-A-2013-13810",
+      "title1",
+      "art-4",
+      "Artículo 4. Asignación del nivel mínimo de protección a"
     ]
   ],
   "agravamiento": [
@@ -21121,6 +21163,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "art-3",
       "Artículo 3. Valores mensuales de los consumos de refere"
+    ],
+    [
+      "BOE-A-2013-13723",
+      "title2",
+      "art-16",
+      "Artículo 16. Elección del consejo de administración."
     ]
   ],
   "agiles": [
@@ -23317,6 +23365,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "articulo-segundo-modificacion-del-texto-refundido-de-la-ley-",
       "Artículo segundo. Modificación del texto refundido de l"
+    ],
+    [
+      "BOE-A-2014-6275",
+      "title4",
+      "art-9",
+      "Artículo 9. Cálculo de la renta familiar."
     ]
   ],
   "agropecuarios": [
@@ -24629,6 +24683,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title2",
       "art-1",
       "Artículo 1. Organizaciones Colegiales. Definición. Pers"
+    ],
+    [
+      "BOE-A-2014-2599",
+      "title2",
+      "art-3",
+      "Artículo 3. Fines."
     ]
   ],
   "agricultores": [
@@ -27253,6 +27313,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "art-4",
       "Artículo 4. Coordinación."
+    ],
+    [
+      "BOE-A-2014-5738",
+      "title3",
+      "art-13",
+      "Artículo 13. Uso de las nuevas tecnologías."
     ]
   ],
   "agregaciones": [
@@ -29399,6 +29465,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title9",
       "art-51",
       "Artículo 51. Información de las administraciones públic"
+    ],
+    [
+      "BOE-A-2014-1050",
+      "title1",
+      "art-9",
+      "Artículo 9. Naturaleza y ejecución de las resoluciones."
     ]
   ],
   "agruparan": [
@@ -30101,6 +30173,18 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title7",
       "art-92",
       "Artículo 92. Subvenciones a las Entidades locales por s"
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title3",
+      "art-53",
+      "Artículo 53. Contratos."
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title3",
+      "art-54",
+      "Artículo 54. Transparencia y publicación de información"
     ]
   ],
   "agricultora": [
@@ -32735,6 +32819,18 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title3",
       "art-20",
       "Artículo 20. Red de Contactos de Accesibilidad Digital "
+    ],
+    [
+      "BOE-A-2014-6436",
+      "title1",
+      "art-3",
+      "Articulo 3. Registro."
+    ],
+    [
+      "BOE-A-2013-13647",
+      "title5",
+      "art-34",
+      "Artículo 34. Documentación y expediente."
     ]
   ],
   "age": [
@@ -33181,6 +33277,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-43-2003-de-21-de-novie",
       "Artículo único. Modificación de la Ley 43/2003, de 21 d"
+    ],
+    [
+      "BOE-A-2014-5591",
+      "title1",
+      "art-2",
+      "Artículo 2. Títulos de Técnico Básico que se establecen"
     ]
   ],
   "agotando": [
@@ -33657,6 +33759,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "art-11",
       "Artículo 11. Arbitrio sobre Importaciones y Entregas de"
+    ],
+    [
+      "BOE-A-2014-3251",
+      "title1",
+      "art-8",
+      "Artículo 8. Indicaciones facultativas para las bebidas "
     ]
   ],
   "aguarras": [
@@ -35987,6 +36095,28 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title5",
       "art-36",
       "Artículo 36. Infracciones graves."
+    ]
+  ],
+  "agradecimiento": [
+    [
+      "BOE-A-2014-2599",
+      "title4",
+      "art-24",
+      "Artículo 24. Bibliotecario."
+    ],
+    [
+      "BOE-A-2014-2599",
+      "title7",
+      "art-42",
+      "Artículo 42. Placa de la Real Academia."
+    ]
+  ],
+  "agrojardineria": [
+    [
+      "BOE-A-2014-2360",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ]
 };

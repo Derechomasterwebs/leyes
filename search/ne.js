@@ -5159,6 +5159,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title5",
       "art-28",
       "Artículo 28. Sociedad de gestión de activos."
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title3",
+      "art-41",
+      "Artículo 41. Protección de los datos de carácter person"
     ]
   ],
   "necesario": [
@@ -10801,6 +10807,18 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title5",
       "art-37",
       "Artículo 37. Infracciones leves."
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title8",
+      "art-76",
+      "Artículo 76. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title8",
+      "art-77",
+      "Artículo 77. Infracciones graves."
     ]
   ],
   "negarse": [
@@ -12849,6 +12867,24 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title3",
       "art-63",
       "Artículo 63. Adquisición del buque."
+    ],
+    [
+      "BOE-A-2014-5738",
+      "title3",
+      "art-10",
+      "Artículo 10. Reuniones del Pleno del Consejo Médico-For"
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title2",
+      "art-12",
+      "Artículo 12. Principios generales aplicables al acceso "
+    ],
+    [
+      "BOE-A-2014-3329",
+      "title1",
+      "articulo-unico-modificacion-del-texto-refundido-de-la-ley-ge",
+      "Artículo único. Modificación del texto refundido de la "
     ]
   ],
   "negociados": [
@@ -13661,6 +13697,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title2",
       "art-71",
       "Artículo 71. Bases imponibles, tipos de gravamen y cuot"
+    ],
+    [
+      "BOE-A-2013-13727",
+      "title3",
+      "art-13",
+      "Artículo 13. Régimen jurídico de la contratación en ADI"
     ]
   ],
   "negociadora": [
@@ -16563,6 +16605,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title2",
       "art-12",
       "Artículo 12. Plazos de respuesta."
+    ],
+    [
+      "BOE-A-2014-3673",
+      "title3",
+      "art-11",
+      "Artículo 11. Presentación, tramitación y resolución ini"
     ]
   ],
   "negociar": [
@@ -17375,6 +17423,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title2",
       "art-36",
       "Artículo 36. Acuerdos sobre el nivel de servicio y serv"
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title2",
+      "art-12",
+      "Artículo 12. Principios generales aplicables al acceso "
     ]
   ],
   "neonato": [
@@ -19067,6 +19121,30 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-hipotecaria-en-su-re",
       "Artículo primero. Modificación de la Ley Hipotecaria en"
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title1",
+      "art-3",
+      "Artículo 3. Objetivos y principios de la Ley."
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title2",
+      "art-9",
+      "Artículo 9. Instalación y explotación de redes públicas"
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title5",
+      "art-60",
+      "Artículo 60. De la administración del dominio público r"
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title5",
+      "art-66",
+      "Artículo 66. Neutralidad tecnológica y de servicios en "
     ]
   ],
   "negociarse": [
@@ -20729,6 +20807,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title2",
       "art-71",
       "Artículo 71. Bases imponibles, tipos de gravamen y cuot"
+    ],
+    [
+      "BOE-A-2013-13726",
+      "title1",
+      "art-3",
+      "Artículo 3. Reserva de Competencias."
     ]
   ],
   "negociaran": [
@@ -20839,6 +20923,18 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title2",
       "art-4",
       "Artículo 4. Negociación colectiva de las medidas planif"
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title3",
+      "art-37",
+      "Artículo 37. Acceso a las infraestructuras susceptibles"
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title3",
+      "art-38",
+      "Artículo 38. Acceso o uso de las redes de comunicacione"
     ]
   ],
   "negociador": [
@@ -21619,6 +21715,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title1",
       "art-6",
       "Artículo 6. Contenido y ámbitos formativos de los módul"
+    ],
+    [
+      "BOE-A-2013-13723",
+      "title2",
+      "art-2",
+      "Artículo 2. Definición, finalidad y normativa aplicable"
     ]
   ],
   "negociara": [
@@ -22361,6 +22463,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title4",
       "art-18",
       "Artículo 18. Competencias de supervisión."
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title2",
+      "art-12",
+      "Artículo 12. Principios generales aplicables al acceso "
     ]
   ],
   "neta": [
@@ -23883,6 +23991,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title1",
       "art-8",
       "Artículo 8. Modificación de la Ley 55/2007, de 28 de di"
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title2",
+      "art-19",
+      "Artículo 19. Principios generales."
     ]
   ],
   "netos": [
@@ -25941,6 +26055,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title5",
       "art-33",
       "Artículo 33. Graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2014-3329",
+      "title1",
+      "articulo-unico-modificacion-del-texto-refundido-de-la-ley-ge",
+      "Artículo único. Modificación del texto refundido de la "
     ]
   ],
   "negase": [
@@ -27503,6 +27623,18 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2014-7065",
+      "title1",
+      "art-5",
+      "Artículo 5. Educación y formación."
+    ],
+    [
+      "BOE-A-2014-2489",
+      "title1",
+      "art-6",
+      "Artículo 6. Contenido del Plan General de Residuos Radi"
     ]
   ],
   "negar": [
@@ -28773,6 +28905,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title4",
       "art-23",
       "Artículo 23. Liquidación de la energía de subasta."
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title3",
+      "art-35",
+      "Artículo 35. Mecanismos de colaboración entre el Minist"
     ]
   ],
   "neutro": [
@@ -30039,6 +30177,24 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title36",
       "art-612",
       "Artículo 612."
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title2",
+      "art-9",
+      "Artículo 9. Instalación y explotación de redes públicas"
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title3",
+      "art-30",
+      "Artículo 30. Derecho de ocupación del dominio público."
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title3",
+      "art-38",
+      "Artículo 38. Acceso o uso de las redes de comunicacione"
     ]
   ],
   "necesitado": [

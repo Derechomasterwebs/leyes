@@ -3201,6 +3201,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title3",
       "art-59",
       "Artículo 59. Sostenibilidad económica y financiera."
+    ],
+    [
+      "BOE-A-2013-13767",
+      "title2",
+      "art-8",
+      "Artículo 8. Criterios generales de redes."
     ]
   ],
   "octubre": [
@@ -4609,6 +4615,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title7",
       "art-346",
       "Artículo 346. Daños por contaminación derivados de un a"
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title7",
+      "art-71",
+      "Artículo 71. Tasas en materia de telecomunicaciones."
     ]
   ],
   "ocasion": [
@@ -6547,6 +6559,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title6",
       "art-184",
       "Artículo 184. Criterios para la fijación del canon."
+    ],
+    [
+      "BOE-A-2014-2599",
+      "title3",
+      "art-13",
+      "Artículo 13. Derechos de los Académicos y Académicas."
     ]
   ],
   "ocasione": [
@@ -7263,6 +7281,24 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title3",
       "art-72",
       "Artículo 72. Fondo Nacional de Eficiencia Energética."
+    ],
+    [
+      "BOE-A-2014-6084",
+      "title2",
+      "art-9",
+      "Artículo 9. Accidentes."
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title7",
+      "art-71",
+      "Artículo 71. Tasas en materia de telecomunicaciones."
+    ],
+    [
+      "BOE-A-2013-13723",
+      "title3",
+      "art-40",
+      "Artículo 40. Requisitos de los patronos."
     ]
   ],
   "ocupabilidad": [
@@ -7639,6 +7675,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title4",
       "art-42",
       "Artículo 42. El trabajo penitenciario."
+    ],
+    [
+      "BOE-A-2014-1218",
+      "title1",
+      "art-5",
+      "Artículo 5. Formadores."
     ]
   ],
   "ocupaciones": [
@@ -8523,6 +8565,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title1",
       "art-8",
       "Artículo 8. Seguimiento y control de la prestación econ"
+    ],
+    [
+      "BOE-A-2014-747",
+      "title1",
+      "articulo-sexto-modificacion-de-la-ley-8-1972-de-10-de-mayo-d",
+      "Artículo sexto. Modificación de la Ley 8/1972, de 10 de"
     ]
   ],
   "ocupadas": [
@@ -10191,6 +10239,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title4",
       "art-90",
       "Artículo 90. Objetivos."
+    ],
+    [
+      "BOE-A-2014-2360",
+      "title6",
+      "art-21",
+      "Artículo 21. Espacios y equipamientos."
     ]
   ],
   "ocasional": [
@@ -11545,6 +11599,24 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title4",
       "art-26",
       "Artículo 26. Comisiones permanentes."
+    ],
+    [
+      "BOE-A-2014-2599",
+      "title4",
+      "art-20",
+      "Artículo 20. Vicepresidencia."
+    ],
+    [
+      "BOE-A-2014-2599",
+      "title4",
+      "art-24",
+      "Artículo 24. Bibliotecario."
+    ],
+    [
+      "BOE-A-2014-2599",
+      "title4",
+      "art-29",
+      "Artículo 29. Composición y funciones de las Comisiones "
     ]
   ],
   "ocupe": [
@@ -14965,6 +15037,24 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title2",
       "art-15",
       "Artículo 15. Garantías en el ejercicio de las funciones"
+    ],
+    [
+      "BOE-A-2014-6275",
+      "title3",
+      "art-7",
+      "Artículo 7. Estudios comprendidos."
+    ],
+    [
+      "BOE-A-2014-6275",
+      "title4",
+      "art-8",
+      "Artículo 8. Umbrales de renta familiar."
+    ],
+    [
+      "BOE-A-2014-747",
+      "title1",
+      "articulo-octavo-concesion-de-un-credito-extraordinario-en-el",
+      "Artículo octavo. Concesión de un crédito extraordinario"
     ]
   ],
   "ocupen": [
@@ -21809,6 +21899,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-de-enjuiciamiento-crim",
       "Artículo único. Modificación de la Ley de Enjuiciamient"
+    ],
+    [
+      "BOE-A-2014-6277",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
     ]
   ],
   "octiesdecies": [
@@ -22301,6 +22397,18 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title5",
       "art-27",
       "Artículo 27. Entidad puente."
+    ],
+    [
+      "BOE-A-2014-6008",
+      "title4",
+      "art-16",
+      "Artículo 16. Acceso mediante acreditación de experienci"
+    ],
+    [
+      "BOE-A-2014-2599",
+      "title6",
+      "art-35",
+      "Artículo 35. Presidencia de los actos corporativos públ"
     ]
   ],
   "ocasionan": [
@@ -24027,6 +24135,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title3",
       "articulo-quinto-modificacion-del-real-decreto-ley-9-2014-de-",
       "Artículo quinto. Modificación del Real Decreto-ley 9/20"
+    ],
+    [
+      "BOE-A-2014-7065",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "ocurridos": [
@@ -25135,6 +25249,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title4",
       "art-187",
       "Artículo 187. Protesta de mar."
+    ],
+    [
+      "BOE-A-2014-7065",
+      "title5",
+      "art-35",
+      "Artículo 35. Sistema de biovigilancia."
     ]
   ],
   "octanaje": [
@@ -27875,6 +27995,18 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title1",
       "articulo-unico-modificacion-del-real-decreto-216-2014-de-28-",
       "Artículo único. Modificación del Real Decreto 216/2014,"
+    ],
+    [
+      "BOE-A-2014-3376",
+      "title3",
+      "art-9",
+      "Artículo 9. Determinación del coste de producción de la"
+    ],
+    [
+      "BOE-A-2014-3376",
+      "title3",
+      "art-12",
+      "Artículo 12. Determinación del término de otros costes "
     ]
   ],
   "octavos": [
@@ -27891,6 +28023,14 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title2",
       "art-20",
       "Artículo 20. Matrícula."
+    ]
+  ],
+  "ocampo": [
+    [
+      "BOE-A-2014-2599",
+      "title7",
+      "art-41",
+      "Artículo 41. Medalla Carlos Luis de Cuenca y González O"
     ]
   ]
 };

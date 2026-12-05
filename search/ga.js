@@ -25119,6 +25119,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title5",
       "art-123",
       "Artículo 123. Modificación del texto refundido de la Le"
+    ],
+    [
+      "BOE-A-2014-3329",
+      "title1",
+      "articulo-unico-modificacion-del-texto-refundido-de-la-ley-ge",
+      "Artículo único. Modificación del texto refundido de la "
     ]
   ],
   "garantes": [
@@ -32989,6 +32995,72 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title4",
       "art-34",
       "Artículo 34. Combustible nuclear gastado y residuos rad"
+    ],
+    [
+      "BOE-A-2014-2489",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2014-2489",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2014-2489",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios generales."
+    ],
+    [
+      "BOE-A-2014-2489",
+      "title1",
+      "art-4",
+      "Artículo 4. Responsabilidad sobre el combustible nuclea"
+    ],
+    [
+      "BOE-A-2014-2489",
+      "title1",
+      "art-5",
+      "Artículo 5. Plan General de Residuos Radiactivos."
+    ],
+    [
+      "BOE-A-2014-2489",
+      "title1",
+      "art-6",
+      "Artículo 6. Contenido del Plan General de Residuos Radi"
+    ],
+    [
+      "BOE-A-2014-2489",
+      "title1",
+      "art-9",
+      "Artículo 9. Objeto y funciones de la «Empresa Nacional "
+    ],
+    [
+      "BOE-A-2014-2489",
+      "title1",
+      "art-11",
+      "Artículo 11. Especificaciones técnico-administrativas d"
+    ],
+    [
+      "BOE-A-2014-2489",
+      "title1",
+      "art-12",
+      "Artículo 12. Control de la seguridad de la gestión del "
+    ],
+    [
+      "BOE-A-2014-2489",
+      "title1",
+      "art-13",
+      "Artículo 13. Almacenamiento definitivo de residuos radi"
+    ],
+    [
+      "BOE-A-2014-2489",
+      "title1",
+      "art-15",
+      "Artículo 15. Autoevaluaciones periódicas."
     ]
   ],
   "gatos": [
@@ -33194,6 +33266,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
     ],
     [
       "BOE-A-2015-11729",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación del Reglamento."
+    ],
+    [
+      "BOE-A-2014-6525",
       "title1",
       "art-2",
       "Artículo 2. Modificación del Reglamento."

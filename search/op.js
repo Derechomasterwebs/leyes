@@ -2995,6 +2995,18 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title2",
       "art-50",
       "Artículo 50. Operación de aeronaves civiles pilotadas p"
+    ],
+    [
+      "BOE-A-2013-13809",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2013-13809",
+      "title2",
+      "art-5",
+      "Artículo 5. Funciones de los organismos públicos superv"
     ]
   ],
   "optimas": [
@@ -3117,6 +3129,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title1",
       "art-8",
       "Artículo 8. Seguimiento y control de la prestación econ"
+    ],
+    [
+      "BOE-A-2014-1054",
+      "title1",
+      "art-6",
+      "Artículo 6. Comercialización de productos de equipamien"
     ]
   ],
   "optimizacion": [
@@ -9901,6 +9919,30 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title4",
       "art-117",
       "Artículo 117. Modificación de la Ley 56/2003, de 16 de "
+    ],
+    [
+      "BOE-A-2014-3372",
+      "title3",
+      "art-22",
+      "Artículo 22. Elaboración y emisión de opiniones por la "
+    ],
+    [
+      "BOE-A-2014-747",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-39-2003-de-17-de-nov",
+      "Artículo primero. Modificación de la Ley 39/2003, de 17"
+    ],
+    [
+      "BOE-A-2013-13767",
+      "title2",
+      "art-5",
+      "Artículo 5. Distribuidores y Gestores de las redes de d"
+    ],
+    [
+      "BOE-A-2013-13767",
+      "title7",
+      "art-23",
+      "Artículo 23. Criterios generales del régimen de acometi"
     ]
   ],
   "operador": [
@@ -20483,6 +20525,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title5",
       "art-297",
       "Artículo 297. Extinción del contrato."
+    ],
+    [
+      "BOE-A-2014-3372",
+      "title4",
+      "art-29",
+      "Artículo 29. Directores de División."
     ]
   ],
   "opte": [
@@ -21373,6 +21421,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title8",
       "art-103",
       "Artículo 103. Bases y tipos de cotización a la Segurida"
+    ],
+    [
+      "BOE-A-2014-6434",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
     ]
   ],
   "opiniones": [
@@ -22101,6 +22155,72 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title4",
       "art-24",
       "Artículo 24. Competencia y procedimiento de evaluación."
+    ],
+    [
+      "BOE-A-2014-3673",
+      "title1",
+      "art-4",
+      "Artículo 4. Competencias."
+    ],
+    [
+      "BOE-A-2014-3372",
+      "title2",
+      "art-1",
+      "Artículo 1. Naturaleza y régimen jurídico."
+    ],
+    [
+      "BOE-A-2014-3372",
+      "title2",
+      "art-4",
+      "Artículo 4. Ejercicio de las funciones asignadas a la A"
+    ],
+    [
+      "BOE-A-2014-3372",
+      "title2",
+      "art-5",
+      "Artículo 5. Programación y evaluación externa."
+    ],
+    [
+      "BOE-A-2014-3372",
+      "title3",
+      "art-11",
+      "Artículo 11. Remisión de la propuesta de informe."
+    ],
+    [
+      "BOE-A-2014-3372",
+      "title3",
+      "art-22",
+      "Artículo 22. Elaboración y emisión de opiniones por la "
+    ],
+    [
+      "BOE-A-2014-3372",
+      "title3",
+      "art-23",
+      "Artículo 23. Elaboración de estudios por la Autoridad I"
+    ],
+    [
+      "BOE-A-2014-3372",
+      "title4",
+      "art-25",
+      "Artículo 25. Funciones del Presidente."
+    ],
+    [
+      "BOE-A-2014-3372",
+      "title4",
+      "art-33",
+      "Artículo 33. Comité Directivo."
+    ],
+    [
+      "BOE-A-2014-2599",
+      "title7",
+      "art-36",
+      "Artículo 36. Propiedad académica de los textos."
+    ],
+    [
+      "BOE-A-2014-2599",
+      "title7",
+      "art-37",
+      "Artículo 37. Publicaciones."
     ]
   ],
   "oportunidad": [
@@ -26187,6 +26307,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title9",
       "art-442",
       "Artículo 442. Prórroga de la cobertura en el seguro por"
+    ],
+    [
+      "BOE-A-2013-13808",
+      "title1",
+      "art-8",
+      "Artículo 8. Contenido de las solicitudes."
     ]
   ],
   "operar": [
@@ -29975,6 +30101,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title9",
       "art-467",
       "Artículo 467. Limitaciones de responsabilidad indemniza"
+    ],
+    [
+      "BOE-A-2013-13723",
+      "title3",
+      "art-36",
+      "Artículo 36. Procedimiento de transformación de las fun"
     ]
   ],
   "oportunamente": [
@@ -30591,6 +30723,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title3",
       "art-70",
       "Artículo 70. Formalización."
+    ],
+    [
+      "BOE-A-2013-13723",
+      "title3",
+      "art-44",
+      "Artículo 44. Plan financiero."
     ]
   ],
   "opticos": [
@@ -30887,6 +31025,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-19-1994-de-6-de-julio-",
       "Artículo único. Modificación de la Ley 19/1994, de 6 de"
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title8",
+      "art-73",
+      "Artículo 73. Facultades de inspección."
     ]
   ],
   "optico": [
@@ -33317,6 +33461,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title5",
       "art-59",
       "Artículo 59. Reembolsos del Estado al Instituto de Créd"
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title3",
+      "art-45",
+      "Artículo 45. Infraestructuras comunes y redes de comuni"
     ]
   ],
   "operatividad": [
@@ -33697,6 +33847,24 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title5",
       "art-242",
       "Artículo 242. Duración y cómputo del plazo de demoras."
+    ],
+    [
+      "BOE-A-2013-13808",
+      "title1",
+      "art-3",
+      "Artículo 3. Exenciones."
+    ],
+    [
+      "BOE-A-2013-13808",
+      "title1",
+      "art-8",
+      "Artículo 8. Contenido de las solicitudes."
+    ],
+    [
+      "BOE-A-2013-13727",
+      "title3",
+      "art-10",
+      "Artículo 10. Mantenimiento de la infraestructura ferrov"
     ]
   ],
   "optimicen": [
@@ -34117,6 +34285,18 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title2",
       "art-50",
       "Artículo 50. Operación de aeronaves civiles pilotadas p"
+    ],
+    [
+      "BOE-A-2013-13727",
+      "title3",
+      "art-4",
+      "Artículo 4. Convenios."
+    ],
+    [
+      "BOE-A-2013-13727",
+      "title4",
+      "art-15",
+      "Artículo 15. El Consejo de Administración."
     ]
   ],
   "optima": [
@@ -34335,6 +34515,18 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title1",
       "art-2",
       "Artículo 2. Declaraciones médicas de baja y de confirma"
+    ],
+    [
+      "BOE-A-2014-6084",
+      "title2",
+      "art-11",
+      "Artículo 11. Equipos y materiales."
+    ],
+    [
+      "BOE-A-2013-13767",
+      "title2",
+      "art-9",
+      "Artículo 9. Herramientas regulatorias para el cálculo d"
     ]
   ],
   "oponible": [
@@ -34989,6 +35181,24 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title1",
       "art-6",
       "Artículo 6. Mecanismo de transferencia de fondos entre "
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title3",
+      "art-33",
+      "Artículo 33. Otras servidumbres y limitaciones a la pro"
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title7",
+      "art-71",
+      "Artículo 71. Tasas en materia de telecomunicaciones."
+    ],
+    [
+      "BOE-A-2014-1054",
+      "title1",
+      "art-6",
+      "Artículo 6. Comercialización de productos de equipamien"
     ]
   ],
   "opusieron": [
@@ -36229,6 +36439,18 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title6",
       "art-72",
       "Artículo 72. Canon por utilización de las instalaciones"
+    ],
+    [
+      "BOE-A-2014-3329",
+      "title1",
+      "articulo-unico-modificacion-del-texto-refundido-de-la-ley-ge",
+      "Artículo único. Modificación del texto refundido de la "
+    ],
+    [
+      "BOE-A-2014-747",
+      "title1",
+      "articulo-cuarto-modificacion-de-la-ley-17-2012-de-27-de-dici",
+      "Artículo cuarto. Modificación de la Ley 17/2012, de 27 "
     ]
   ],
   "opstetri": [

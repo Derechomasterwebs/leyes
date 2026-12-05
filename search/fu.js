@@ -2549,6 +2549,18 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title1",
       "art-22",
       "Artículo 22. Intercambios y sistema de información."
+    ],
+    [
+      "BOE-A-2014-2599",
+      "title5",
+      "art-31",
+      "Artículo 31. Fondos económicos."
+    ],
+    [
+      "BOE-A-2014-508",
+      "title4",
+      "art-13",
+      "Artículo 13. Financiación."
     ]
   ],
   "fuera": [
@@ -7669,6 +7681,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title6",
       "art-66",
       "Artículo 66. Tasa por reserva del dominio público radio"
+    ],
+    [
+      "BOE-A-2014-458",
+      "title1",
+      "art-7",
+      "Artículo 7. Grupos de Trabajo."
     ]
   ],
   "funcionarios": [
@@ -22583,6 +22601,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title1",
       "articulo-segundo-modificacion-del-codigo-civil",
       "Artículo segundo. Modificación del Código Civil."
+    ],
+    [
+      "BOE-A-2013-13727",
+      "title4",
+      "art-19",
+      "Artículo 19. Convocatoria y quórum del Consejo de Admin"
     ]
   ],
   "fundamentada": [
@@ -27951,6 +27975,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-1-2000-de-7-de-enero-d",
       "Artículo único. Modificación de la Ley 1/2000, de 7 de "
+    ],
+    [
+      "BOE-A-2014-3372",
+      "title3",
+      "art-14",
+      "Artículo 14. Informe sobre la concurrencia de las circu"
     ]
   ],
   "futura": [
@@ -28841,6 +28871,18 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title1",
       "art-3",
       "Artículo 3. Fines."
+    ],
+    [
+      "BOE-A-2014-7065",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title2",
+      "art-10",
+      "Artículo 10. Obligaciones de suministro de información."
     ]
   ],
   "fusionados": [
@@ -30813,6 +30855,30 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title2",
       "art-8",
       "Artículo 8. Inscripción de Federaciones."
+    ],
+    [
+      "BOE-A-2013-13723",
+      "title2",
+      "art-4",
+      "Artículo 4. Grupos de representación en la asamblea gen"
+    ],
+    [
+      "BOE-A-2013-13723",
+      "title2",
+      "art-6",
+      "Artículo 6. Representación de las Entidades Locales."
+    ],
+    [
+      "BOE-A-2013-13723",
+      "title2",
+      "art-7",
+      "Artículo 7. Representación de las personas o entidades "
+    ],
+    [
+      "BOE-A-2013-13723",
+      "title3",
+      "art-39",
+      "Artículo 39. Composición del patronato."
     ]
   ],
   "funcionalidades": [
@@ -31217,6 +31283,18 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title4",
       "art-17",
       "Artículo 17. Registros."
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title3",
+      "art-51",
+      "Artículo 51. Acceso a números o servicios."
+    ],
+    [
+      "BOE-A-2013-13767",
+      "title2",
+      "art-9",
+      "Artículo 9. Herramientas regulatorias para el cálculo d"
     ]
   ],
   "funcionar": [
@@ -31657,6 +31735,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2014-6085",
+      "title1",
+      "art-7",
+      "Artículo 7. Laboratorios."
     ]
   ],
   "fumando": [
@@ -32773,6 +32857,30 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title1",
       "art-6",
       "Artículo 6. Funcionamiento."
+    ],
+    [
+      "BOE-A-2014-7065",
+      "title5",
+      "art-35",
+      "Artículo 35. Sistema de biovigilancia."
+    ],
+    [
+      "BOE-A-2014-5738",
+      "title2",
+      "art-4",
+      "Artículo 4. Estructura del Consejo Médico Forense."
+    ],
+    [
+      "BOE-A-2014-1525",
+      "title1",
+      "art-2",
+      "Artículo 2. Composición y funcionamiento."
+    ],
+    [
+      "BOE-A-2014-1525",
+      "title1",
+      "art-6",
+      "Artículo 6. Grupos de trabajo."
     ]
   ],
   "fuesen": [
@@ -34491,6 +34599,18 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title5",
       "art-17",
       "Artículo 17. El Centro Español de Metrología."
+    ],
+    [
+      "BOE-A-2013-13723",
+      "title2",
+      "art-2",
+      "Artículo 2. Definición, finalidad y normativa aplicable"
+    ],
+    [
+      "BOE-A-2013-13723",
+      "title3",
+      "art-35",
+      "Artículo 35. Procedimiento de transformación de las caj"
     ]
   ],
   "fundar": [
@@ -36595,6 +36715,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title2",
       "art-11",
       "Artículo 11. Modificación de La Ley 10/2012, de 20 de n"
+    ],
+    [
+      "BOE-A-2014-508",
+      "title4",
+      "art-15",
+      "Artículo 15. Nombramiento y cese del Director de Coordi"
     ]
   ],
   "fundadamente": [
@@ -37151,6 +37277,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title2",
       "art-10",
       "Artículo 10. Contenido y requisitos mínimos de las soli"
+    ],
+    [
+      "BOE-A-2014-2489",
+      "title1",
+      "art-6",
+      "Artículo 6. Contenido del Plan General de Residuos Radi"
     ]
   ],
   "fundacionales": [
@@ -37423,6 +37555,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title6",
       "art-28",
       "Artículo 28. Destino de las rentas e ingresos."
+    ],
+    [
+      "BOE-A-2013-13723",
+      "title3",
+      "art-38",
+      "Artículo 38. Patronato."
     ]
   ],
   "fusionadas": [
@@ -38297,6 +38435,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title11",
       "art-207",
       "Artículo 207. Denegación del reconocimiento y ejecución"
+    ],
+    [
+      "BOE-A-2014-1687",
+      "title7",
+      "art-29",
+      "Artículo 29. Inspección de buques pesqueros con pabelló"
     ]
   ],
   "funcionalidad": [
@@ -38929,6 +39073,36 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title5",
       "art-81",
       "Artículo 81. Publicidad."
+    ],
+    [
+      "BOE-A-2014-7065",
+      "title3",
+      "art-22",
+      "Artículo 22. Distribución de células y tejidos."
+    ],
+    [
+      "BOE-A-2014-6084",
+      "title2",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2014-3329",
+      "title1",
+      "articulo-unico-modificacion-del-texto-refundido-de-la-ley-ge",
+      "Artículo único. Modificación del texto refundido de la "
+    ],
+    [
+      "BOE-A-2014-2599",
+      "title4",
+      "art-15",
+      "Artículo 15. Junta Plenaria."
+    ],
+    [
+      "BOE-A-2014-2489",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios generales."
     ]
   ],
   "fundamentara": [
@@ -45887,6 +46061,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-19-1994-de-6-de-julio-",
       "Artículo único. Modificación de la Ley 19/1994, de 6 de"
+    ],
+    [
+      "BOE-A-2014-6275",
+      "title2",
+      "art-6",
+      "Artículo 6. Cuantías adicionales."
     ]
   ],
   "fundador": [
@@ -46057,6 +46237,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title3",
       "art-23",
       "Artículo 23. Límites de las denominaciones."
+    ],
+    [
+      "BOE-A-2013-13723",
+      "title2",
+      "art-4",
+      "Artículo 4. Grupos de representación en la asamblea gen"
     ]
   ],
   "fusione": [
@@ -46519,6 +46705,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title1",
       "art-2",
       "Artículo 2. Modificación del Reglamento."
+    ],
+    [
+      "BOE-A-2014-6525",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación del Reglamento."
     ]
   ],
   "fundadora": [
@@ -46539,6 +46731,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title1",
       "art-2",
       "Artículo 2. Misión y fines."
+    ],
+    [
+      "BOE-A-2013-13723",
+      "title2",
+      "art-7",
+      "Artículo 7. Representación de las personas o entidades "
     ]
   ],
   "futbolisticas": [
@@ -48283,6 +48481,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title5",
       "art-244-bis",
       "Artículo 244 bis. Reservas hidrológicas. Concepto y tip"
+    ],
+    [
+      "BOE-A-2014-3251",
+      "title1",
+      "art-8",
+      "Artículo 8. Indicaciones facultativas para las bebidas "
     ]
   ],
   "fumigenos": [

@@ -277,6 +277,12 @@ window.BOE_SEARCH_SHARDS["ie"] = {
       "title1",
       "art-6",
       "Artículo 6. Normas y estándares internacionales."
+    ],
+    [
+      "BOE-A-2014-6085",
+      "title1",
+      "art-7",
+      "Artículo 7. Laboratorios."
     ]
   ],
   "iet": [

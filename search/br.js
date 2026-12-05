@@ -4349,6 +4349,18 @@ window.BOE_SEARCH_SHARDS["br"] = {
       "title2",
       "art-61",
       "Artículo 61. Bases imponibles, tipos de gravamen y cuot"
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title2",
+      "art-8",
+      "Artículo 8. Condiciones para la prestación de servicios"
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title3",
+      "art-27",
+      "Artículo 27. Coste y financiación del servicio universa"
     ]
   ],
   "bruta": [
@@ -5873,6 +5885,12 @@ window.BOE_SEARCH_SHARDS["br"] = {
       "title1",
       "art-3",
       "Artículo 3. Derogación parcial del Decreto 2484/1974, d"
+    ],
+    [
+      "BOE-A-2014-3251",
+      "title1",
+      "art-3",
+      "Artículo 3. Normas complementarias para la producción, "
     ]
   ],
   "brotes": [
@@ -5959,6 +5977,42 @@ window.BOE_SEARCH_SHARDS["br"] = {
       "title1",
       "art-5",
       "Artículo 5. Precintado de la patata de siembra."
+    ],
+    [
+      "BOE-A-2014-6085",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2014-6085",
+      "title1",
+      "art-4",
+      "Artículo 4. Obligaciones de los operadores productores "
+    ],
+    [
+      "BOE-A-2014-6085",
+      "title1",
+      "art-5",
+      "Artículo 5. Autorización y registro de operadores produ"
+    ],
+    [
+      "BOE-A-2014-6085",
+      "title1",
+      "art-6",
+      "Artículo 6. Criterios microbiológicos."
+    ],
+    [
+      "BOE-A-2014-6085",
+      "title1",
+      "art-8",
+      "Artículo 8. Requisitos en materia de trazabilidad de lo"
+    ],
+    [
+      "BOE-A-2014-6085",
+      "title1",
+      "art-9",
+      "Artículo 9. Requisitos de certificación aplicables a la"
     ]
   ],
   "bromo": [
@@ -7145,6 +7199,14 @@ window.BOE_SEARCH_SHARDS["br"] = {
       "title1",
       "art-5",
       "Artículo 5. Precintado de la patata de siembra."
+    ]
+  ],
+  "brandies": [
+    [
+      "BOE-A-2014-3251",
+      "title1",
+      "art-3",
+      "Artículo 3. Normas complementarias para la producción, "
     ]
   ]
 };

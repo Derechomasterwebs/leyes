@@ -1927,6 +1927,24 @@ window.BOE_SEARCH_SHARDS["ki"] = {
       "title1",
       "articulo-unico-consideracion-como-genero-prohibido-de-determ",
       "Artículo único. Consideración como género prohibido de "
+    ],
+    [
+      "BOE-A-2014-1687",
+      "title2",
+      "art-8",
+      "Artículo 8. Patrón Costero Polivalente."
+    ],
+    [
+      "BOE-A-2014-1687",
+      "title2",
+      "art-9",
+      "Artículo 9. Patrón local de pesca."
+    ],
+    [
+      "BOE-A-2014-1687",
+      "title2",
+      "art-11",
+      "Artículo 11. Mecánico naval."
     ]
   ],
   "kilometro": [
@@ -2273,6 +2291,12 @@ window.BOE_SEARCH_SHARDS["ki"] = {
       "title1",
       "articulo-octavo-creacion-de-la-entidad-publica-empresarial-e",
       "Artículo octavo. Creación de la entidad pública empresa"
+    ],
+    [
+      "BOE-A-2014-1687",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "kilocalorias": [
@@ -2481,6 +2505,22 @@ window.BOE_SEARCH_SHARDS["ki"] = {
       "title6",
       "art-104",
       "Artículo 104. Tasas."
+    ]
+  ],
+  "kinmi": [
+    [
+      "BOE-A-2013-13767",
+      "title3",
+      "art-11",
+      "Artículo 11. Cálculo de la retribución base."
+    ]
+  ],
+  "kinm": [
+    [
+      "BOE-A-2013-13767",
+      "title3",
+      "art-11",
+      "Artículo 11. Cálculo de la retribución base."
     ]
   ]
 };

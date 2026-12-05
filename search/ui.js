@@ -139,6 +139,12 @@ window.BOE_SEARCH_SHARDS["ui"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title2",
+      "art-11",
+      "Artículo 11. Normas técnicas."
     ]
   ],
   "uimp": [

@@ -27495,6 +27495,18 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title1",
       "art-2",
       "Artículo 2. Funciones."
+    ],
+    [
+      "BOE-A-2014-3372",
+      "title3",
+      "art-9",
+      "Artículo 9. Plazos para la emisión de informes."
+    ],
+    [
+      "BOE-A-2014-2599",
+      "title3",
+      "art-8",
+      "Artículo 8. Académicos y Académicas supernumerarios."
     ]
   ],
   "publicitaria": [
@@ -28749,6 +28761,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title5",
       "art-22",
       "Artículo 22. Convenio de Gestión."
+    ],
+    [
+      "BOE-A-2014-508",
+      "title4",
+      "art-14",
+      "Artículo 14. Director de Coordinación."
     ]
   ],
   "puestas": [
@@ -29991,6 +30009,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title1",
       "art-5",
       "Artículo 5. Informes de seguimiento."
+    ],
+    [
+      "BOE-A-2014-6084",
+      "title2",
+      "art-14",
+      "Artículo 14. Especificaciones particulares de las insta"
     ]
   ],
   "publicaciones": [
@@ -32779,6 +32803,18 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title2",
       "art-10",
       "Artículo 10. Información para los centros de preparació"
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title2",
+      "art-14",
+      "Artículo 14. Obligaciones específicas aplicables a los "
+    ],
+    [
+      "BOE-A-2014-2599",
+      "title7",
+      "art-37",
+      "Artículo 37. Publicaciones."
     ]
   ],
   "punibles": [
@@ -34979,6 +35015,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title1",
       "art-3",
       "Artículo 3. Modificación del título IV de la Ley 34/199"
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title4",
+      "art-59",
+      "Artículo 59. Condiciones que deben cumplir las instalac"
     ]
   ],
   "publicarlo": [
@@ -38675,6 +38717,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title5",
       "art-110",
       "Artículo 110. Actividades y ocupaciones sujetas a autor"
+    ],
+    [
+      "BOE-A-2014-1050",
+      "title1",
+      "art-4",
+      "Artículo 4. Reuniones por medios electrónicos."
     ]
   ],
   "punible": [
@@ -40465,6 +40513,18 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title8",
       "art-38",
       "Artículo 38. La responsabilidad ampliada del productor "
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title3",
+      "art-54",
+      "Artículo 54. Transparencia y publicación de información"
+    ],
+    [
+      "BOE-A-2014-2599",
+      "title3",
+      "art-13",
+      "Artículo 13. Derechos de los Académicos y Académicas."
     ]
   ],
   "pudo": [
@@ -41809,6 +41869,30 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title1",
       "art-4",
       "Artículo 4. Medidas y accesorios de la bandera de Españ"
+    ],
+    [
+      "BOE-A-2014-6525",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación del Reglamento."
+    ],
+    [
+      "BOE-A-2014-3376",
+      "title3",
+      "art-8",
+      "Artículo 8. Determinación de los componentes de la fact"
+    ],
+    [
+      "BOE-A-2013-13724",
+      "title1",
+      "art-1",
+      "Artículo 1. Determinación del coste de producción de en"
+    ],
+    [
+      "BOE-A-2013-13724",
+      "title1",
+      "art-2",
+      "Artículo 2. Mecanismo de cobertura de los comercializad"
     ]
   ],
   "publiciten": [
@@ -43233,6 +43317,96 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title4",
       "art-182",
       "Artículo 182. Obligaciones técnicas del capitán."
+    ],
+    [
+      "BOE-A-2014-1687",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2014-1687",
+      "title2",
+      "art-4",
+      "Artículo 4. Determinación de los títulos profesionales "
+    ],
+    [
+      "BOE-A-2014-1687",
+      "title2",
+      "art-5",
+      "Artículo 5. Capitán de pesca."
+    ],
+    [
+      "BOE-A-2014-1687",
+      "title2",
+      "art-6",
+      "Artículo 6. Patrón de altura."
+    ],
+    [
+      "BOE-A-2014-1687",
+      "title2",
+      "art-7",
+      "Artículo 7. Patrón de litoral."
+    ],
+    [
+      "BOE-A-2014-1687",
+      "title2",
+      "art-8",
+      "Artículo 8. Patrón Costero Polivalente."
+    ],
+    [
+      "BOE-A-2014-1687",
+      "title2",
+      "art-9",
+      "Artículo 9. Patrón local de pesca."
+    ],
+    [
+      "BOE-A-2014-1687",
+      "title2",
+      "art-10",
+      "Artículo 10. Mecánico mayor naval."
+    ],
+    [
+      "BOE-A-2014-1687",
+      "title3",
+      "art-13",
+      "Artículo 13. Reconocimiento médico de embarque marítimo"
+    ],
+    [
+      "BOE-A-2014-1687",
+      "title4",
+      "art-15",
+      "Artículo 15. Formación a bordo."
+    ],
+    [
+      "BOE-A-2014-1687",
+      "title6",
+      "art-25",
+      "Artículo 25. Normas generales para el reconocimiento de"
+    ],
+    [
+      "BOE-A-2014-1687",
+      "title6",
+      "art-26",
+      "Artículo 26. Reconocimiento de títulos expedidos por es"
+    ],
+    [
+      "BOE-A-2014-1687",
+      "title7",
+      "art-29",
+      "Artículo 29. Inspección de buques pesqueros con pabelló"
+    ],
+    [
+      "BOE-A-2013-13808",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2013-13808",
+      "title1",
+      "art-16",
+      "Artículo 16. Simultáneo de funciones."
     ]
   ],
   "pusieren": [
@@ -43311,6 +43485,18 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2014-1687",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2013-13808",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "pugna": [
@@ -44009,6 +44195,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title2",
       "art-50",
       "Artículo 50. Inventario de pasos a nivel y otras inters"
+    ],
+    [
+      "BOE-A-2013-13727",
+      "title3",
+      "art-13",
+      "Artículo 13. Régimen jurídico de la contratación en ADI"
     ]
   ],
   "publicitara": [
@@ -44477,6 +44669,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2014-4515",
+      "title1",
+      "art-4",
+      "Artículo 4. Materias primas."
     ]
   ],
   "putrefaccion": [
@@ -44579,6 +44777,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title1",
       "art-2",
       "Artículo 2. Disposiciones específicas sobre etiquetado,"
+    ],
+    [
+      "BOE-A-2014-4515",
+      "title1",
+      "art-4",
+      "Artículo 4. Materias primas."
     ]
   ],
   "pulverizador": [
@@ -45164,6 +45368,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
     ],
     [
       "BOE-A-2015-11729",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación del Reglamento."
+    ],
+    [
+      "BOE-A-2014-6525",
       "title1",
       "art-2",
       "Artículo 2. Modificación del Reglamento."

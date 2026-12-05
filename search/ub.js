@@ -4169,6 +4169,18 @@ window.BOE_SEARCH_SHARDS["ub"] = {
       "title9",
       "art-6-5",
       "Artículo 6. Certificado de conformidad."
+    ],
+    [
+      "BOE-A-2014-7065",
+      "title5",
+      "art-34-ter",
+      "Artículo 34 ter. Actuaciones de las autoridades compete"
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title3",
+      "art-34",
+      "Artículo 34. Colaboración entre administraciones públic"
     ]
   ],
   "ubiquen": [
@@ -4909,6 +4921,18 @@ window.BOE_SEARCH_SHARDS["ub"] = {
       "title3",
       "art-27",
       "Artículo 27. Revisión del deslinde."
+    ],
+    [
+      "BOE-A-2014-7065",
+      "title5",
+      "art-35",
+      "Artículo 35. Sistema de biovigilancia."
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title8",
+      "art-73",
+      "Artículo 73. Facultades de inspección."
     ]
   ],
   "ubica": [
@@ -5343,6 +5367,12 @@ window.BOE_SEARCH_SHARDS["ub"] = {
       "title5",
       "art-132",
       "Artículo 132. Uso del objeto de la concesión."
+    ],
+    [
+      "BOE-A-2014-508",
+      "title6",
+      "art-21",
+      "Artículo 21. Composición de los Comités de Coordinación"
     ]
   ],
   "ubicada": [
@@ -6065,6 +6095,18 @@ window.BOE_SEARCH_SHARDS["ub"] = {
       "title1",
       "art-8",
       "Artículo 8. Acceso a la información ubicada en la Centr"
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title3",
+      "art-34",
+      "Artículo 34. Colaboración entre administraciones públic"
+    ],
+    [
+      "BOE-A-2013-13808",
+      "title1",
+      "art-20",
+      "Artículo 20. Reglas especiales sobre usos y aguas abrig"
     ]
   ],
   "ubicarla": [
@@ -6159,6 +6201,18 @@ window.BOE_SEARCH_SHARDS["ub"] = {
       "title1",
       "art-4",
       "Artículo 4. Servicios comunes en el área de Oficialía M"
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title8",
+      "art-74",
+      "Artículo 74. Responsabilidad por las infracciones en ma"
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title8",
+      "art-77",
+      "Artículo 77. Infracciones graves."
     ]
   ],
   "ubicado": [
@@ -6917,6 +6971,18 @@ window.BOE_SEARCH_SHARDS["ub"] = {
       "title9",
       "art-158",
       "Artículo 158. Autoridades judiciales competentes en Esp"
+    ],
+    [
+      "BOE-A-2014-7065",
+      "title3",
+      "art-25",
+      "Artículo 25. Sistema de recogida y custodia de la infor"
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title3",
+      "art-45",
+      "Artículo 45. Infraestructuras comunes y redes de comuni"
     ]
   ],
   "ubicaran": [
@@ -7137,6 +7203,18 @@ window.BOE_SEARCH_SHARDS["ub"] = {
       "title5",
       "art-69",
       "Artículo 69. Ocupaciones en los tramos urbanos de las p"
+    ],
+    [
+      "BOE-A-2014-7065",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title3",
+      "art-34",
+      "Artículo 34. Colaboración entre administraciones públic"
     ]
   ],
   "ubicara": [

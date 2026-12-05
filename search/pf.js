@@ -136,5 +136,29 @@ window.BOE_SEARCH_SHARDS["pf"] = {
       "art-83",
       "Artículo 83. Determinación de la participación total en"
     ]
+  ],
+  "pfmensualm": [
+    [
+      "BOE-A-2014-3376",
+      "title3",
+      "art-10-bis",
+      "Artículo 10 bis. Determinación del coste de la energía "
+    ]
+  ],
+  "pfanualn": [
+    [
+      "BOE-A-2014-3376",
+      "title3",
+      "art-10-bis",
+      "Artículo 10 bis. Determinación del coste de la energía "
+    ]
+  ],
+  "pftrimestralt": [
+    [
+      "BOE-A-2014-3376",
+      "title3",
+      "art-10-bis",
+      "Artículo 10 bis. Determinación del coste de la energía "
+    ]
   ]
 };

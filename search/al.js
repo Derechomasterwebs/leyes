@@ -12941,6 +12941,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title4",
       "art-114",
       "Artículo 114. Modificación de la Ley 56/2003, de 16 de "
+    ],
+    [
+      "BOE-A-2014-1218",
+      "title1",
+      "art-6",
+      "Artículo 6. Contratos para la formación y el aprendizaj"
     ]
   ],
   "alcanzar": [
@@ -14911,6 +14917,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-5",
       "Artículo 5. Pesaje, clasificación y marcado."
+    ],
+    [
+      "BOE-A-2014-6085",
+      "title1",
+      "art-8",
+      "Artículo 8. Requisitos en materia de trazabilidad de lo"
     ]
   ],
   "alimenticios": [
@@ -16905,6 +16917,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-hipotecaria-en-su-re",
       "Artículo primero. Modificación de la Ley Hipotecaria en"
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title3",
+      "art-45",
+      "Artículo 45. Infraestructuras comunes y redes de comuni"
     ]
   ],
   "alimenticias": [
@@ -17233,6 +17251,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-2-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2013-13808",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "almacen": [
@@ -18191,6 +18215,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title2",
       "art-3-3",
       "Artículo 3. Propiedades y riesgos del óxido de etileno."
+    ],
+    [
+      "BOE-A-2014-7065",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "aleatoriedad": [
@@ -19461,6 +19491,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-de-enjuiciamiento-crim",
       "Artículo único. Modificación de la Ley de Enjuiciamient"
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title3",
+      "art-43",
+      "Artículo 43. Cifrado en las redes y servicios de comuni"
     ]
   ],
   "alcanzado": [
@@ -21743,6 +21779,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title3",
       "art-8",
       "Artículo 8. Modificación de las condiciones y cancelaci"
+    ],
+    [
+      "BOE-A-2014-2360",
+      "title6",
+      "art-23",
+      "Artículo 23. Evaluación."
     ]
   ],
   "altas": [
@@ -24927,6 +24969,18 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-3",
       "Artículo 3. Carácter singular de las ayudas."
+    ],
+    [
+      "BOE-A-2014-6436",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2014-6436",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "alternativos": [
@@ -26419,6 +26473,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title6",
       "art-45",
       "Artículo 45. Las comunicaciones orales, escritas o tele"
+    ],
+    [
+      "BOE-A-2014-3372",
+      "title3",
+      "art-13",
+      "Artículo 13. Informe sobre la metodología para el cálcu"
     ]
   ],
   "alegada": [
@@ -26829,6 +26889,18 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-hipotecaria-en-su-re",
       "Artículo primero. Modificación de la Ley Hipotecaria en"
+    ],
+    [
+      "BOE-A-2014-3372",
+      "title3",
+      "art-14",
+      "Artículo 14. Informe sobre la concurrencia de las circu"
+    ],
+    [
+      "BOE-A-2013-13647",
+      "title3",
+      "art-15",
+      "Artículo 15. Alta en el Registro y comprobación de dato"
     ]
   ],
   "altere": [
@@ -27341,6 +27413,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title9",
       "art-465",
       "Artículo 465. Obligación del asegurador y acción direct"
+    ],
+    [
+      "BOE-A-2013-13808",
+      "title1",
+      "art-20",
+      "Artículo 20. Reglas especiales sobre usos y aguas abrig"
     ]
   ],
   "alegarse": [
@@ -29649,6 +29727,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title4",
       "art-110",
       "Artículo 110. Revisión de las bonificaciones."
+    ],
+    [
+      "BOE-A-2014-2599",
+      "title9",
+      "art-44",
+      "Artículo 44. Modificación de los Estatutos de la Academ"
     ]
   ],
   "alcanzarse": [
@@ -30517,6 +30601,18 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title2",
       "art-56",
       "Artículo 56. Modificación del Texto Refundido de la Ley"
+    ],
+    [
+      "BOE-A-2014-3329",
+      "title1",
+      "articulo-unico-modificacion-del-texto-refundido-de-la-ley-ge",
+      "Artículo único. Modificación del texto refundido de la "
+    ],
+    [
+      "BOE-A-2014-876",
+      "title1",
+      "art-9",
+      "Artículo 9. Condición de exportador."
     ]
   ],
   "alegar": [
@@ -31607,6 +31703,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title5",
       "art-112",
       "Artículo 112. Revocación de autorizaciones y retirada d"
+    ],
+    [
+      "BOE-A-2014-1050",
+      "title1",
+      "art-1",
+      "Artículo 1. Naturaleza y funciones."
     ]
   ],
   "alzada": [
@@ -33135,6 +33237,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title6",
       "art-34",
       "Artículo 34. Traslado de RAEE en el interior del territ"
+    ],
+    [
+      "BOE-A-2014-7065",
+      "title3",
+      "art-17",
+      "Artículo 17. Responsable técnico y personal adscrito."
     ]
   ],
   "almacenaran": [
@@ -33347,6 +33455,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title7",
       "art-37",
       "Artículo 37. Comunicación, autorización y registro de l"
+    ],
+    [
+      "BOE-A-2014-7065",
+      "title3",
+      "art-15",
+      "Artículo 15. Condiciones generales de funcionamiento de"
     ]
   ],
   "almacenados": [
@@ -44009,6 +44123,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title3",
       "art-71",
       "Artículo 71. Cumplimiento de las obligaciones y Certifi"
+    ],
+    [
+      "BOE-A-2014-2599",
+      "title4",
+      "art-29",
+      "Artículo 29. Composición y funciones de las Comisiones "
     ]
   ],
   "alojado": [
@@ -45983,6 +46103,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title2",
       "art-9",
       "Artículo 9. Cuantificación de las ayudas."
+    ],
+    [
+      "BOE-A-2013-13767",
+      "title4",
+      "art-16",
+      "Artículo 16. Planes de inversión y autorización del vol"
     ]
   ],
   "alzado": [
@@ -48827,6 +48953,30 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title3",
       "art-7",
       "Artículo 7. Información mínima relativa a obras civiles"
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title3",
+      "art-37",
+      "Artículo 37. Acceso a las infraestructuras susceptibles"
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title6",
+      "art-70",
+      "Artículo 70. La Comisión Nacional de los Mercados y la "
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title8",
+      "art-76",
+      "Artículo 76. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title8",
+      "art-77",
+      "Artículo 77. Infracciones graves."
     ]
   ],
   "alojarse": [
@@ -50031,6 +50181,18 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title9",
       "art-447",
       "Artículo 447. Reconstitución automática del capital ase"
+    ],
+    [
+      "BOE-A-2014-3251",
+      "title1",
+      "art-6",
+      "Artículo 6. Indicaciones facultativas para las categorí"
+    ],
+    [
+      "BOE-A-2013-13810",
+      "title1",
+      "art-4",
+      "Artículo 4. Asignación del nivel mínimo de protección a"
     ]
   ],
   "alojamiento": [
@@ -51395,6 +51557,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title4",
       "art-11",
       "Artículo 11. Umbrales indicativos de patrimonio familia"
+    ],
+    [
+      "BOE-A-2014-6275",
+      "title4",
+      "art-11",
+      "Artículo 11. Umbrales indicativos de patrimonio familia"
     ]
   ],
   "alcohol": [
@@ -52461,6 +52629,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-7",
       "Artículo 7. Materias primas e ingredientes facultativos"
+    ],
+    [
+      "BOE-A-2014-3251",
+      "title1",
+      "art-3",
+      "Artículo 3. Normas complementarias para la producción, "
     ]
   ],
   "alcoholica": [
@@ -52607,6 +52781,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones relativas a los productos y a "
+    ],
+    [
+      "BOE-A-2014-3251",
+      "title1",
+      "art-7",
+      "Artículo 7. Indicaciones facultativas para la categoría"
     ]
   ],
   "alcoholicas": [
@@ -53161,6 +53341,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title7",
       "art-83",
       "Artículo 83. Cesión de la recaudación líquida por Impue"
+    ],
+    [
+      "BOE-A-2014-3329",
+      "title1",
+      "articulo-unico-modificacion-del-texto-refundido-de-la-ley-ge",
+      "Artículo único. Modificación del texto refundido de la "
     ]
   ],
   "albumina": [
@@ -55101,6 +55287,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-21-2013-de-9-de-diciem",
       "Artículo único. Modificación de la Ley 21/2013, de 9 de"
+    ],
+    [
+      "BOE-A-2014-3329",
+      "title1",
+      "articulo-unico-modificacion-del-texto-refundido-de-la-ley-ge",
+      "Artículo único. Modificación del texto refundido de la "
     ]
   ],
   "alimento": [
@@ -55637,6 +55829,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-5",
       "Artículo 5. Enseñanzas de Música, de Educación Física y"
+    ],
+    [
+      "BOE-A-2014-6008",
+      "title4",
+      "art-12",
+      "Artículo 12. Prueba de acceso a la universidad para may"
     ]
   ],
   "alicante": [
@@ -57169,6 +57367,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title3",
       "art-9",
       "Artículo 9. Objetivos generales."
+    ],
+    [
+      "BOE-A-2013-13767",
+      "title2",
+      "art-9",
+      "Artículo 9. Herramientas regulatorias para el cálculo d"
     ]
   ],
   "alumno": [
@@ -58787,6 +58991,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title10",
       "art-489",
       "Artículo 489. Invocación en otros procedimientos."
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title5",
+      "art-65",
+      "Artículo 65. Protección activa del dominio público radi"
     ]
   ],
   "alegando": [
@@ -61867,6 +62077,18 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title10",
       "art-167",
       "Artículo 167. Normas generales."
+    ],
+    [
+      "BOE-A-2014-5399",
+      "title1",
+      "art-3",
+      "Artículo 3. Requisitos aplicables."
+    ],
+    [
+      "BOE-A-2013-13767",
+      "title7",
+      "art-26",
+      "Artículo 26. Reserva de uso de locales."
     ]
   ],
   "alcantarillado": [
@@ -64621,6 +64843,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-8",
       "Artículo 8. Información almacenada en la tarjeta de mov"
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title2",
+      "art-12",
+      "Artículo 12. Principios generales aplicables al acceso "
     ]
   ],
   "alianzas": [
@@ -66303,6 +66531,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-3",
       "Artículo 3. Medidas aplicables."
+    ],
+    [
+      "BOE-A-2013-13723",
+      "title3",
+      "art-45",
+      "Artículo 45. Protectorado."
     ]
   ],
   "algas": [
@@ -67341,6 +67575,30 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title3",
       "art-4",
       "Artículo 4. Requisitos de la información alimentaria ob"
+    ],
+    [
+      "BOE-A-2014-3251",
+      "title1",
+      "art-5",
+      "Artículo 5. Indicaciones facultativas para la categoría"
+    ],
+    [
+      "BOE-A-2014-3251",
+      "title1",
+      "art-6",
+      "Artículo 6. Indicaciones facultativas para las categorí"
+    ],
+    [
+      "BOE-A-2014-3251",
+      "title1",
+      "art-7",
+      "Artículo 7. Indicaciones facultativas para la categoría"
+    ],
+    [
+      "BOE-A-2014-3251",
+      "title1",
+      "art-8",
+      "Artículo 8. Indicaciones facultativas para las bebidas "
     ]
   ],
   "alquitranes": [
@@ -68495,6 +68753,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-3",
       "Artículo 3. Beneficiarios."
+    ],
+    [
+      "BOE-A-2014-3376",
+      "title3",
+      "art-5",
+      "Artículo 5. Definición y condiciones de aplicación de l"
     ]
   ],
   "alimentaciones": [
@@ -69029,6 +69293,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title3",
       "art-58",
       "Artículo 58. Artefacto naval."
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title3",
+      "art-37",
+      "Artículo 37. Acceso a las infraestructuras susceptibles"
     ]
   ],
   "alimentarias": [
@@ -69553,6 +69823,18 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-3",
       "Artículo 3. Composición."
+    ],
+    [
+      "BOE-A-2014-6085",
+      "title1",
+      "art-5",
+      "Artículo 5. Autorización y registro de operadores produ"
+    ],
+    [
+      "BOE-A-2014-5591",
+      "title1",
+      "art-2",
+      "Artículo 2. Títulos de Técnico Básico que se establecen"
     ]
   ],
   "alineacion": [
@@ -70023,6 +70305,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2014-7065",
+      "title4",
+      "art-27",
+      "Artículo 27. Acceso a las células y tejidos y condicion"
     ]
   ],
   "alteradores": [
@@ -70239,6 +70527,24 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "articulo-segundo-modificacion-del-codigo-civil",
       "Artículo segundo. Modificación del Código Civil."
+    ],
+    [
+      "BOE-A-2014-7065",
+      "title2",
+      "art-8",
+      "Artículo 8. Donación y obtención de tejidos y células e"
+    ],
+    [
+      "BOE-A-2014-2599",
+      "title4",
+      "art-24",
+      "Artículo 24. Bibliotecario."
+    ],
+    [
+      "BOE-A-2014-2599",
+      "title4",
+      "art-27",
+      "Artículo 27. Secciones: composición y funciones."
     ]
   ],
   "alzarse": [
@@ -71103,6 +71409,30 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title4",
       "art-13",
       "Artículo 13. Acceso a otros estudios."
+    ],
+    [
+      "BOE-A-2014-2360",
+      "title4",
+      "art-12",
+      "Artículo 12. Organización y metodología de estas enseña"
+    ],
+    [
+      "BOE-A-2014-2360",
+      "title5",
+      "art-15",
+      "Artículo 15. Acceso a los ciclos formativos de Formació"
+    ],
+    [
+      "BOE-A-2014-2360",
+      "title5",
+      "art-17",
+      "Artículo 17. Títulos profesionales básicos y sus efecto"
+    ],
+    [
+      "BOE-A-2014-2360",
+      "title6",
+      "art-23",
+      "Artículo 23. Evaluación."
     ]
   ],
   "alumnas": [
@@ -71735,6 +72065,84 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-5",
       "Artículo 5. Titulación."
+    ],
+    [
+      "BOE-A-2014-2360",
+      "title2",
+      "art-5",
+      "Artículo 5. El currículo de los ciclos de Formación Pro"
+    ],
+    [
+      "BOE-A-2014-2360",
+      "title2",
+      "art-6",
+      "Artículo 6. Duración de los ciclos formativos de la For"
+    ],
+    [
+      "BOE-A-2014-2360",
+      "title4",
+      "art-10",
+      "Artículo 10. Módulo profesional de formación en centros"
+    ],
+    [
+      "BOE-A-2014-2360",
+      "title4",
+      "art-11",
+      "Artículo 11. Competencias y contenidos de carácter tran"
+    ],
+    [
+      "BOE-A-2014-2360",
+      "title4",
+      "art-12",
+      "Artículo 12. Organización y metodología de estas enseña"
+    ],
+    [
+      "BOE-A-2014-2360",
+      "title4",
+      "art-13",
+      "Artículo 13. Atención a la diversidad."
+    ],
+    [
+      "BOE-A-2014-2360",
+      "title4",
+      "art-14",
+      "Artículo 14. Tutoría."
+    ],
+    [
+      "BOE-A-2014-2360",
+      "title5",
+      "art-15",
+      "Artículo 15. Acceso a los ciclos formativos de Formació"
+    ],
+    [
+      "BOE-A-2014-2360",
+      "title5",
+      "art-17",
+      "Artículo 17. Títulos profesionales básicos y sus efecto"
+    ],
+    [
+      "BOE-A-2014-2360",
+      "title6",
+      "art-19",
+      "Artículo 19. Convalidaciones y exenciones."
+    ],
+    [
+      "BOE-A-2014-2360",
+      "title6",
+      "art-21",
+      "Artículo 21. Espacios y equipamientos."
+    ],
+    [
+      "BOE-A-2014-2360",
+      "title6",
+      "art-22",
+      "Artículo 22. Centros."
+    ],
+    [
+      "BOE-A-2014-2360",
+      "title6",
+      "art-23",
+      "Artículo 23. Evaluación."
     ]
   ],
   "alterno": [
@@ -73899,6 +74307,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-3",
       "Artículo 3. Modificación del título IV de la Ley 34/199"
+    ],
+    [
+      "BOE-A-2013-13767",
+      "title2",
+      "art-4",
+      "Artículo 4. Redes de distribución."
     ]
   ],
   "alimentarse": [
@@ -74683,6 +75097,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-6",
       "Artículo 6. Requisitos de los proyectos de inversión."
+    ],
+    [
+      "BOE-A-2014-6525",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación del Reglamento."
     ]
   ],
   "alzados": [
@@ -75545,6 +75965,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title2",
       "art-9",
       "Artículo 9. Modificación de la Ley 20/2007, de 11 de ju"
+    ],
+    [
+      "BOE-A-2014-1050",
+      "title1",
+      "art-6",
+      "Artículo 6. Duración del mandato y causas de abstención"
     ]
   ],
   "alfabeticamente": [
@@ -76025,6 +76451,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2014-6084",
+      "title2",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "alternar": [
@@ -76051,6 +76483,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-3",
       "Artículo 3. Especialidades del segundo tramo de la carr"
+    ],
+    [
+      "BOE-A-2013-13808",
+      "title1",
+      "art-18",
+      "Artículo 18. Cocinero y camarero."
     ]
   ],
   "alert": [
@@ -78405,6 +78843,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title2",
       "art-7-bis",
       "Artículo 7 bis. Contenido de la información a remitir a"
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title2",
+      "art-20",
+      "Artículo 20. Planes nacionales."
     ]
   ],
   "alferez": [
@@ -79111,6 +79555,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title6",
       "art-66",
       "Artículo 66. Tasa por reserva del dominio público radio"
+    ],
+    [
+      "BOE-A-2013-13808",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "algoritmicos": [
@@ -80233,6 +80683,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title4",
       "art-10",
       "Art. 10. Prácticas prohibidas."
+    ],
+    [
+      "BOE-A-2014-4515",
+      "title1",
+      "art-5",
+      "Artículo 5. Adiciones esenciales y facultativas."
     ]
   ],
   "aloctona": [
@@ -80379,6 +80835,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title3",
       "art-35",
       "Artículo 35. Medidas de vigilancia de mercado."
+    ],
+    [
+      "BOE-A-2014-7065",
+      "title5",
+      "art-34-ter",
+      "Artículo 34 ter. Actuaciones de las autoridades compete"
     ]
   ],
   "algebraica": [
@@ -80797,6 +81259,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title2",
       "art-3-3",
       "Artículo 3. Propiedades y riesgos del óxido de etileno."
+    ],
+    [
+      "BOE-A-2014-7065",
+      "title3",
+      "art-24",
+      "Artículo 24. Relaciones entre los establecimientos de t"
     ]
   ],
   "alfalfa": [
@@ -80891,6 +81359,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title10",
       "art-95",
       "Artículo 95. Faltas graves."
+    ],
+    [
+      "BOE-A-2014-1687",
+      "title7",
+      "art-32",
+      "Artículo 32. Límite de alcohol en sangre."
     ]
   ],
   "alejen": [
@@ -80929,6 +81403,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-12",
       "Artículo 12. Autorización para navegar con más de 12 pa"
+    ],
+    [
+      "BOE-A-2013-13808",
+      "title1",
+      "art-16",
+      "Artículo 16. Simultáneo de funciones."
     ]
   ],
   "aleja": [
@@ -81645,6 +82125,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-35",
       "Artículo 35. Derogación parcial de las normas de calida"
+    ],
+    [
+      "BOE-A-2014-3251",
+      "title1",
+      "art-7",
+      "Artículo 7. Indicaciones facultativas para la categoría"
     ]
   ],
   "alcachofas": [
@@ -81927,6 +82413,18 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-4",
       "Artículo 4. Requisitos para obtener la autorización."
+    ],
+    [
+      "BOE-A-2014-7065",
+      "title1",
+      "art-3",
+      "Artículo 3. Gratuidad y carácter no lucrativo."
+    ],
+    [
+      "BOE-A-2014-7065",
+      "title1",
+      "art-4",
+      "Artículo 4. Promoción y publicidad."
     ]
   ],
   "altruistas": [
@@ -81947,6 +82445,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title6",
       "art-21",
       "Artículo 21. Mejoras útiles y voluntarias."
+    ],
+    [
+      "BOE-A-2014-7065",
+      "title3",
+      "art-23",
+      "Artículo 23. Importación y exportación de células y tej"
     ]
   ],
   "alogenicas": [
@@ -82107,6 +82611,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-3",
       "Artículo 3. Zonas de navegación y categorías de diseño."
+    ],
+    [
+      "BOE-A-2014-1687",
+      "title2",
+      "art-9",
+      "Artículo 9. Patrón local de pesca."
     ]
   ],
   "almanaque": [
@@ -83593,6 +84103,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-de-enjuiciamiento-crim",
       "Artículo único. Modificación de la Ley de Enjuiciamient"
+    ],
+    [
+      "BOE-A-2014-7065",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "alfabeticos": [
@@ -83753,6 +84269,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-4",
       "Artículo 4. Aceites vegetales comestibles."
+    ],
+    [
+      "BOE-A-2014-3251",
+      "title1",
+      "art-3",
+      "Artículo 3. Normas complementarias para la producción, "
     ]
   ],
   "alcaparrado": [
@@ -83926,6 +84448,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
     ],
     [
       "BOE-A-2015-11729",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación del Reglamento."
+    ],
+    [
+      "BOE-A-2014-6525",
       "title1",
       "art-2",
       "Artículo 2. Modificación del Reglamento."
@@ -84125,6 +84653,18 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-3",
       "Artículo 3. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2014-7065",
+      "title3",
+      "art-15",
+      "Artículo 15. Condiciones generales de funcionamiento de"
+    ],
+    [
+      "BOE-A-2014-7065",
+      "title4",
+      "art-27",
+      "Artículo 27. Acceso a las células y tejidos y condicion"
     ]
   ],
   "aliviada": [
@@ -84213,6 +84753,18 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title3",
       "articulo-quinto-modificacion-del-real-decreto-ley-9-2014-de-",
       "Artículo quinto. Modificación del Real Decreto-ley 9/20"
+    ],
+    [
+      "BOE-A-2014-7065",
+      "title2",
+      "art-7",
+      "Artículo 7. Donación y obtención de células y tejidos e"
+    ],
+    [
+      "BOE-A-2014-7065",
+      "title4",
+      "art-27",
+      "Artículo 27. Acceso a las células y tejidos y condicion"
     ]
   ],
   "alambrada": [
@@ -84349,6 +84901,42 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ]
+  ],
+  "alogenico": [
+    [
+      "BOE-A-2014-7065",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2014-7065",
+      "title2",
+      "art-7",
+      "Artículo 7. Donación y obtención de células y tejidos e"
+    ],
+    [
+      "BOE-A-2014-7065",
+      "title3",
+      "art-15",
+      "Artículo 15. Condiciones generales de funcionamiento de"
+    ]
+  ],
+  "aldehidos": [
+    [
+      "BOE-A-2014-3251",
+      "title1",
+      "art-3",
+      "Artículo 3. Normas complementarias para la producción, "
+    ]
+  ],
+  "alfareria": [
+    [
+      "BOE-A-2014-2360",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ]
 };

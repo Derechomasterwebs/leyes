@@ -2243,6 +2243,12 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title5",
       "art-192",
       "Artículo 192. Estado de navegabilidad a la entrega."
+    ],
+    [
+      "BOE-A-2014-7065",
+      "title1",
+      "art-3",
+      "Artículo 3. Gratuidad y carácter no lucrativo."
     ]
   ],
   "lugares": [
@@ -4875,6 +4881,12 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title2",
       "art-16",
       "Artículo 16. Registro."
+    ],
+    [
+      "BOE-A-2013-13723",
+      "title3",
+      "art-49",
+      "Artículo 49. Régimen fiscal."
     ]
   ],
   "luchar": [
@@ -6209,6 +6221,12 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title3",
       "art-8",
       "Artículo 8. Modificación de las condiciones y cancelaci"
+    ],
+    [
+      "BOE-A-2014-2599",
+      "title5",
+      "art-32",
+      "Artículo 32. Aplicación de los fondos."
     ]
   ],
   "lucrativas": [
@@ -6781,6 +6799,12 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title2",
       "art-53",
       "Artículo 53. Modificación de la Ley 21/2003, de 7 de ju"
+    ],
+    [
+      "BOE-A-2013-13808",
+      "title1",
+      "art-20",
+      "Artículo 20. Reglas especiales sobre usos y aguas abrig"
     ]
   ],
   "lucernarios": [
@@ -7593,6 +7617,12 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-2-2006-de-3-d",
       "Artículo único. Modificación de la Ley Orgánica 2/2006,"
+    ],
+    [
+      "BOE-A-2014-6008",
+      "title3",
+      "art-9",
+      "Artículo 9. Formas de admisión a las enseñanzas univers"
     ]
   ],
   "lubricar": [
@@ -7949,6 +7979,22 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title1",
       "art-7",
       "Artículo 7. Instalación de despachos."
+    ]
+  ],
+  "lutea": [
+    [
+      "BOE-A-2014-3251",
+      "title1",
+      "art-7",
+      "Artículo 7. Indicaciones facultativas para la categoría"
+    ]
+  ],
+  "luis": [
+    [
+      "BOE-A-2014-2599",
+      "title7",
+      "art-41",
+      "Artículo 41. Medalla Carlos Luis de Cuenca y González O"
     ]
   ]
 };

@@ -28409,6 +28409,36 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "art-3",
       "Artículo 3. Fines."
+    ],
+    [
+      "BOE-A-2014-2360",
+      "title2",
+      "art-4",
+      "Artículo 4. Los módulos profesionales de las enseñanzas"
+    ],
+    [
+      "BOE-A-2014-1687",
+      "title2",
+      "art-10",
+      "Artículo 10. Mecánico mayor naval."
+    ],
+    [
+      "BOE-A-2014-1687",
+      "title2",
+      "art-11",
+      "Artículo 11. Mecánico naval."
+    ],
+    [
+      "BOE-A-2014-1687",
+      "title2",
+      "art-12",
+      "Artículo 12. Marinero pescador."
+    ],
+    [
+      "BOE-A-2013-13647",
+      "title2",
+      "art-4",
+      "Artículo 4. Contenido de la formación del mediador."
     ]
   ],
   "testigos": [
@@ -29469,6 +29499,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title2",
       "art-2",
       "Artículo 2. Objetivos."
+    ],
+    [
+      "BOE-A-2014-2360",
+      "title4",
+      "art-12",
+      "Artículo 12. Organización y metodología de estas enseña"
     ]
   ],
   "terrorismo": [
@@ -34089,6 +34125,84 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "art-4",
       "Artículo 4. Modificación de la Ley 56/2003, de 16 de di"
+    ],
+    [
+      "BOE-A-2014-7065",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2014-7065",
+      "title2",
+      "art-7",
+      "Artículo 7. Donación y obtención de células y tejidos e"
+    ],
+    [
+      "BOE-A-2014-7065",
+      "title2",
+      "art-9",
+      "Artículo 9. Autorización de actividades en los centros "
+    ],
+    [
+      "BOE-A-2014-7065",
+      "title2",
+      "art-10",
+      "Artículo 10. Selección y evaluación del donante."
+    ],
+    [
+      "BOE-A-2014-7065",
+      "title2",
+      "art-11",
+      "Artículo 11. Procedimiento de obtención."
+    ],
+    [
+      "BOE-A-2014-7065",
+      "title3",
+      "art-14",
+      "Artículo 14. Autorización de actividades en los estable"
+    ],
+    [
+      "BOE-A-2014-7065",
+      "title3",
+      "art-15",
+      "Artículo 15. Condiciones generales de funcionamiento de"
+    ],
+    [
+      "BOE-A-2014-7065",
+      "title3",
+      "art-22",
+      "Artículo 22. Distribución de células y tejidos."
+    ],
+    [
+      "BOE-A-2014-7065",
+      "title3",
+      "art-23",
+      "Artículo 23. Importación y exportación de células y tej"
+    ],
+    [
+      "BOE-A-2014-7065",
+      "title4",
+      "art-26",
+      "Artículo 26. Autorización de la aplicación de células y"
+    ],
+    [
+      "BOE-A-2014-7065",
+      "title4",
+      "art-27",
+      "Artículo 27. Acceso a las células y tejidos y condicion"
+    ],
+    [
+      "BOE-A-2014-7065",
+      "title5",
+      "art-34-ter",
+      "Artículo 34 ter. Actuaciones de las autoridades compete"
+    ],
+    [
+      "BOE-A-2014-6525",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación del Reglamento."
     ]
   ],
   "tendones": [
@@ -37073,6 +37187,18 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "art-2",
       "Artículo 2. Estructura y contenido de la memoria del an"
+    ],
+    [
+      "BOE-A-2014-7065",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2014-7065",
+      "title2",
+      "art-10",
+      "Artículo 10. Selección y evaluación del donante."
     ]
   ],
   "terminales": [
@@ -39185,6 +39311,36 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title7",
       "art-130",
       "Artículo 130. Orden europea de protección."
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title2",
+      "art-19",
+      "Artículo 19. Principios generales."
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title2",
+      "art-21",
+      "Artículo 21. Conservación de los números telefónicos po"
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title3",
+      "art-26",
+      "Artículo 26. Designación de los operadores encargados d"
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title3",
+      "art-44",
+      "Artículo 44. Integridad y seguridad de las redes y de l"
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title8",
+      "art-77",
+      "Artículo 77. Infracciones graves."
     ]
   ],
   "telematico": [
@@ -39829,6 +39985,18 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "articulo-segundo-modificacion-de-la-ley-20-2011-de-21-de-jul",
       "Artículo segundo. Modificación de la Ley 20/2011, de 21"
+    ],
+    [
+      "BOE-A-2014-747",
+      "title1",
+      "articulo-cuarto-modificacion-de-la-ley-17-2012-de-27-de-dici",
+      "Artículo cuarto. Modificación de la Ley 17/2012, de 27 "
+    ],
+    [
+      "BOE-A-2013-13727",
+      "title3",
+      "art-12",
+      "Artículo 12. La gestión de un registro telemático por A"
     ]
   ],
   "temporalidad": [
@@ -40879,6 +41047,18 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title3",
       "art-16",
       "Artículo 16. Acreditación y registro de las entidades d"
+    ],
+    [
+      "BOE-A-2014-5438",
+      "title1",
+      "art-4",
+      "Artículo 4. Cualificación y formación del personal asis"
+    ],
+    [
+      "BOE-A-2014-1687",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "tematicamente": [
@@ -45835,6 +46015,24 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title8",
       "art-225",
       "Artículo 225. Competencias municipales."
+    ],
+    [
+      "BOE-A-2014-747",
+      "title1",
+      "articulo-tercero-modificacion-de-la-ley-21-2003-de-7-de-juli",
+      "Artículo tercero. Modificación de la Ley 21/2003, de 7 "
+    ],
+    [
+      "BOE-A-2013-13767",
+      "title7",
+      "art-27",
+      "Artículo 27. Suministros eventuales y de temporada."
+    ],
+    [
+      "BOE-A-2013-13767",
+      "title7",
+      "art-29",
+      "Artículo 29. Pagos por derechos de enganche, verificaci"
     ]
   ],
   "tenidas": [
@@ -47231,6 +47429,258 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title2",
       "art-20",
       "Artículo 20. Ausencia de control de la doble tipificaci"
+    ],
+    [
+      "BOE-A-2014-7065",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2014-7065",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2014-7065",
+      "title1",
+      "art-3",
+      "Artículo 3. Gratuidad y carácter no lucrativo."
+    ],
+    [
+      "BOE-A-2014-7065",
+      "title1",
+      "art-4",
+      "Artículo 4. Promoción y publicidad."
+    ],
+    [
+      "BOE-A-2014-7065",
+      "title1",
+      "art-5",
+      "Artículo 5. Educación y formación."
+    ],
+    [
+      "BOE-A-2014-7065",
+      "title1",
+      "art-6",
+      "Artículo 6. Confidencialidad."
+    ],
+    [
+      "BOE-A-2014-7065",
+      "title2",
+      "art-7",
+      "Artículo 7. Donación y obtención de células y tejidos e"
+    ],
+    [
+      "BOE-A-2014-7065",
+      "title2",
+      "art-8",
+      "Artículo 8. Donación y obtención de tejidos y células e"
+    ],
+    [
+      "BOE-A-2014-7065",
+      "title2",
+      "art-9",
+      "Artículo 9. Autorización de actividades en los centros "
+    ],
+    [
+      "BOE-A-2014-7065",
+      "title2",
+      "art-10",
+      "Artículo 10. Selección y evaluación del donante."
+    ],
+    [
+      "BOE-A-2014-7065",
+      "title2",
+      "art-11",
+      "Artículo 11. Procedimiento de obtención."
+    ],
+    [
+      "BOE-A-2014-7065",
+      "title2",
+      "art-12",
+      "Artículo 12. Empaquetado, etiquetado y transporte hasta"
+    ],
+    [
+      "BOE-A-2014-7065",
+      "title2",
+      "art-13",
+      "Artículo 13. Sistema de recogida y custodia de la infor"
+    ],
+    [
+      "BOE-A-2014-7065",
+      "title3",
+      "art-14",
+      "Artículo 14. Autorización de actividades en los estable"
+    ],
+    [
+      "BOE-A-2014-7065",
+      "title3",
+      "art-15",
+      "Artículo 15. Condiciones generales de funcionamiento de"
+    ],
+    [
+      "BOE-A-2014-7065",
+      "title3",
+      "art-16",
+      "Artículo 16. Gestión de calidad."
+    ],
+    [
+      "BOE-A-2014-7065",
+      "title3",
+      "art-17",
+      "Artículo 17. Responsable técnico y personal adscrito."
+    ],
+    [
+      "BOE-A-2014-7065",
+      "title3",
+      "art-18",
+      "Artículo 18. Recepción de células y tejidos."
+    ],
+    [
+      "BOE-A-2014-7065",
+      "title3",
+      "art-19",
+      "Artículo 19. Procesamiento de células y tejidos."
+    ],
+    [
+      "BOE-A-2014-7065",
+      "title3",
+      "art-20",
+      "Artículo 20. Almacenamiento de células y tejidos."
+    ],
+    [
+      "BOE-A-2014-7065",
+      "title3",
+      "art-22",
+      "Artículo 22. Distribución de células y tejidos."
+    ],
+    [
+      "BOE-A-2014-7065",
+      "title3",
+      "art-23",
+      "Artículo 23. Importación y exportación de células y tej"
+    ],
+    [
+      "BOE-A-2014-7065",
+      "title3",
+      "art-23-bis",
+      "Artículo 23 bis. Autorización de actividades de los est"
+    ],
+    [
+      "BOE-A-2014-7065",
+      "title3",
+      "art-23-ter",
+      "Artículo 23 ter. Acuerdos escritos con proveedores de t"
+    ],
+    [
+      "BOE-A-2014-7065",
+      "title3",
+      "art-24",
+      "Artículo 24. Relaciones entre los establecimientos de t"
+    ],
+    [
+      "BOE-A-2014-7065",
+      "title3",
+      "art-25",
+      "Artículo 25. Sistema de recogida y custodia de la infor"
+    ],
+    [
+      "BOE-A-2014-7065",
+      "title4",
+      "art-26",
+      "Artículo 26. Autorización de la aplicación de células y"
+    ],
+    [
+      "BOE-A-2014-7065",
+      "title4",
+      "art-27",
+      "Artículo 27. Acceso a las células y tejidos y condicion"
+    ],
+    [
+      "BOE-A-2014-7065",
+      "title4",
+      "art-28",
+      "Artículo 28. Sistema de recogida y custodia de la infor"
+    ],
+    [
+      "BOE-A-2014-7065",
+      "title4",
+      "art-29",
+      "Artículo 29. Investigación clínica."
+    ],
+    [
+      "BOE-A-2014-7065",
+      "title5",
+      "art-30",
+      "Artículo 30. Registro de centros y unidades de obtenció"
+    ],
+    [
+      "BOE-A-2014-7065",
+      "title5",
+      "art-31",
+      "Artículo 31. Registro de donantes de progenitores hemat"
+    ],
+    [
+      "BOE-A-2014-7065",
+      "title5",
+      "art-32",
+      "Artículo 32. Sistema de información general."
+    ],
+    [
+      "BOE-A-2014-7065",
+      "title5",
+      "art-33",
+      "Artículo 33. Trazabilidad."
+    ],
+    [
+      "BOE-A-2014-7065",
+      "title5",
+      "art-34",
+      "Artículo 34. Sistema europeo de codificación."
+    ],
+    [
+      "BOE-A-2014-7065",
+      "title5",
+      "art-34-bis",
+      "Artículo 34 bis. Obligaciones de los establecimientos d"
+    ],
+    [
+      "BOE-A-2014-7065",
+      "title5",
+      "art-34-ter",
+      "Artículo 34 ter. Actuaciones de las autoridades compete"
+    ],
+    [
+      "BOE-A-2014-7065",
+      "title5",
+      "art-35",
+      "Artículo 35. Sistema de biovigilancia."
+    ],
+    [
+      "BOE-A-2014-7065",
+      "title6",
+      "art-36",
+      "Artículo 36. Inspección y evaluación."
+    ],
+    [
+      "BOE-A-2014-7065",
+      "title6",
+      "art-36-bis",
+      "Artículo 36 bis. Inspección y otras medidas de control "
+    ],
+    [
+      "BOE-A-2014-7065",
+      "title6",
+      "art-37",
+      "Artículo 37. Evaluación y acreditación de excelencia de"
+    ],
+    [
+      "BOE-A-2014-6277",
+      "title3",
+      "art-11",
+      "Artículo 11. Trazabilidad."
     ]
   ],
   "terminado": [
@@ -51449,6 +51899,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title2",
       "art-8",
       "Artículo 8. Mínimo exento de cotización a la Seguridad "
+    ],
+    [
+      "BOE-A-2013-13767",
+      "title7",
+      "art-25",
+      "Artículo 25. Criterios para la determinación de los pag"
     ]
   ],
   "testigo": [
@@ -55575,6 +56031,18 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "articulo-unico-modificacion-del-reglamento-general-de-la-ley",
       "Artículo único. Modificación del Reglamento general de "
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title3",
+      "art-49",
+      "Artículo 49. Guías de abonados."
+    ],
+    [
+      "BOE-A-2014-3329",
+      "title1",
+      "articulo-unico-modificacion-del-texto-refundido-de-la-ley-ge",
+      "Artículo único. Modificación del texto refundido de la "
     ]
   ],
   "terminando": [
@@ -56335,6 +56803,30 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title4",
       "art-167",
       "Artículo 167. Obligaciones de los armadores."
+    ],
+    [
+      "BOE-A-2014-2599",
+      "title7",
+      "art-36",
+      "Artículo 36. Propiedad académica de los textos."
+    ],
+    [
+      "BOE-A-2014-2599",
+      "title7",
+      "art-37",
+      "Artículo 37. Publicaciones."
+    ],
+    [
+      "BOE-A-2014-1687",
+      "title4",
+      "art-15",
+      "Artículo 15. Formación a bordo."
+    ],
+    [
+      "BOE-A-2014-1687",
+      "title5",
+      "art-19",
+      "Artículo 19. Revalidación y renovación de títulos."
     ]
   ],
   "termales": [
@@ -60959,6 +61451,18 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title5",
       "art-171",
       "Artículo 171. Toma de posesión de las instalaciones."
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title3",
+      "art-25",
+      "Artículo 25. Concepto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title3",
+      "art-39",
+      "Artículo 39. Secreto de las comunicaciones."
     ]
   ],
   "tenerse": [
@@ -62231,6 +62735,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-hipotecaria-en-su-re",
       "Artículo primero. Modificación de la Ley Hipotecaria en"
+    ],
+    [
+      "BOE-A-2013-13647",
+      "title3",
+      "art-9",
+      "Artículo 9. Naturaleza y régimen jurídico del Registro "
     ]
   ],
   "telematicamente": [
@@ -62725,6 +63235,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title4",
       "art-58",
       "Artículo 58. Limitaciones sobre los yacimientos de árid"
+    ],
+    [
+      "BOE-A-2014-747",
+      "title1",
+      "articulo-cuarto-modificacion-de-la-ley-17-2012-de-27-de-dici",
+      "Artículo cuarto. Modificación de la Ley 17/2012, de 27 "
     ]
   ],
   "tendencia": [
@@ -68373,6 +68889,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
       "Artículo único. Modificación de la Ley 22/2003, de 9 de"
+    ],
+    [
+      "BOE-A-2013-13647",
+      "title5",
+      "art-33",
+      "Artículo 33. Formularios."
     ]
   ],
   "tenedores": [
@@ -69577,6 +70099,48 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "art-5",
       "Artículo 5. Actuaciones financiables."
+    ],
+    [
+      "BOE-A-2014-5399",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title3",
+      "art-39",
+      "Artículo 39. Secreto de las comunicaciones."
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title4",
+      "art-56",
+      "Artículo 56. Normalización técnica."
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title4",
+      "art-57",
+      "Artículo 57. Evaluación de la conformidad."
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title4",
+      "art-58",
+      "Artículo 58. Reconocimiento mutuo."
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title4",
+      "art-59",
+      "Artículo 59. Condiciones que deben cumplir las instalac"
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title6",
+      "art-69",
+      "Artículo 69. Ministerio de Industria, Energía y Turismo"
     ]
   ],
   "ted": [
@@ -70667,6 +71231,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title5",
       "art-105",
       "Artículo 105. Denegación del reconocimiento y ejecución"
+    ],
+    [
+      "BOE-A-2014-6277",
+      "title2",
+      "art-5",
+      "Artículo 5. Solicitudes de autorización de uso."
     ]
   ],
   "telex": [
@@ -70887,6 +71457,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title8",
       "art-103",
       "Artículo 103. Bases y tipos de cotización a la Segurida"
+    ],
+    [
+      "BOE-A-2014-2360",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "tema": [
@@ -71225,6 +71801,30 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title6",
       "art-38",
       "Artículo 38. Sesiones de la Academia."
+    ],
+    [
+      "BOE-A-2014-6008",
+      "title4",
+      "art-12",
+      "Artículo 12. Prueba de acceso a la universidad para may"
+    ],
+    [
+      "BOE-A-2014-6008",
+      "title4",
+      "art-17",
+      "Artículo 17. Acceso para mayores de 45 años."
+    ],
+    [
+      "BOE-A-2014-2599",
+      "title3",
+      "art-6",
+      "Artículo 6. Académicos y Académicas de número."
+    ],
+    [
+      "BOE-A-2013-13809",
+      "title6",
+      "art-28",
+      "Artículo 28. Difusión externa de información."
     ]
   ],
   "termica": [
@@ -72519,6 +73119,18 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2014-4515",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2014-4515",
+      "title1",
+      "art-3",
+      "Artículo 3. Tipos de yogur y denominaciones."
     ]
   ],
   "tesorero": [
@@ -72917,6 +73529,48 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title5",
       "art-35",
       "Artículo 35. Juntas de Gobierno Territoriales."
+    ],
+    [
+      "BOE-A-2014-2599",
+      "title4",
+      "art-16",
+      "Artículo 16. Junta de Gobierno: composición y cargos."
+    ],
+    [
+      "BOE-A-2014-2599",
+      "title4",
+      "art-17",
+      "Artículo 17. Junta de Gobierno: elección de cargos y du"
+    ],
+    [
+      "BOE-A-2014-2599",
+      "title4",
+      "art-19",
+      "Artículo 19. Presidencia."
+    ],
+    [
+      "BOE-A-2014-2599",
+      "title4",
+      "art-21",
+      "Artículo 21. Secretaría General."
+    ],
+    [
+      "BOE-A-2014-2599",
+      "title4",
+      "art-23",
+      "Artículo 23. Tesorería."
+    ],
+    [
+      "BOE-A-2014-2599",
+      "title4",
+      "art-29",
+      "Artículo 29. Composición y funciones de las Comisiones "
+    ],
+    [
+      "BOE-A-2014-2599",
+      "title5",
+      "art-33",
+      "Artículo 33. Contabilidad."
     ]
   ],
   "terdecies": [
@@ -73221,6 +73875,30 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title4",
       "art-25",
       "Artículo 25. Mensajes de texto."
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title3",
+      "art-25",
+      "Artículo 25. Concepto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title3",
+      "art-28",
+      "Artículo 28. Otras obligaciones de servicio público."
+    ],
+    [
+      "BOE-A-2014-3376",
+      "title6",
+      "art-20",
+      "Artículo 20. Obligaciones de información."
+    ],
+    [
+      "BOE-A-2014-3329",
+      "title1",
+      "articulo-unico-modificacion-del-texto-refundido-de-la-ley-ge",
+      "Artículo único. Modificación del texto refundido de la "
     ]
   ],
   "teleasistencia": [
@@ -75341,6 +76019,36 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "art-10",
       "Artículo 10. Definiciones."
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title3",
+      "art-28",
+      "Artículo 28. Otras obligaciones de servicio público."
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title3",
+      "art-39",
+      "Artículo 39. Secreto de las comunicaciones."
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title3",
+      "art-47",
+      "Artículo 47. Derechos específicos de los usuarios final"
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title3",
+      "art-53",
+      "Artículo 53. Contratos."
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title4",
+      "art-57",
+      "Artículo 57. Evaluación de la conformidad."
     ]
   ],
   "teu": [
@@ -79915,6 +80623,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title2",
       "art-15",
       "Artículo 15. Especialidades del procedimiento para el r"
+    ],
+    [
+      "BOE-A-2014-2360",
+      "title4",
+      "art-11",
+      "Artículo 11. Competencias y contenidos de carácter tran"
     ]
   ],
   "teatral": [
@@ -80571,6 +81285,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title7",
       "art-368",
       "Artículo 368. Bienes salvados de propiedad desconocida."
+    ],
+    [
+      "BOE-A-2013-13727",
+      "title3",
+      "art-11",
+      "Artículo 11. Explotación de la infraestructura ferrovia"
     ]
   ],
   "terrenales": [
@@ -81885,6 +82605,18 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title3",
       "art-16-bis",
       "Artículo 16 bis. Facultad de prohibir determinadas dist"
+    ],
+    [
+      "BOE-A-2014-6084",
+      "title2",
+      "art-3",
+      "Artículo 3. Tensiones nominales. Clasificación de las i"
+    ],
+    [
+      "BOE-A-2014-3376",
+      "title3",
+      "art-5",
+      "Artículo 5. Definición y condiciones de aplicación de l"
     ]
   ],
   "tenedora": [
@@ -82429,6 +83161,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title5",
       "articulo-treinta-y-cuatro",
       "Artículo treinta y cuatro."
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title3",
+      "art-45",
+      "Artículo 45. Infraestructuras comunes y redes de comuni"
     ]
   ],
   "tercerista": [
@@ -83443,6 +84181,24 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-3-2013-de-20-",
       "Artículo único. Modificación de la Ley Orgánica 3/2013,"
+    ],
+    [
+      "BOE-A-2014-7065",
+      "title2",
+      "art-7",
+      "Artículo 7. Donación y obtención de células y tejidos e"
+    ],
+    [
+      "BOE-A-2014-7065",
+      "title3",
+      "art-15",
+      "Artículo 15. Condiciones generales de funcionamiento de"
+    ],
+    [
+      "BOE-A-2014-7065",
+      "title4",
+      "art-27",
+      "Artículo 27. Acceso a las células y tejidos y condicion"
     ]
   ],
   "telefonico": [
@@ -83865,6 +84621,24 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title10",
       "art-157",
       "Artículo 157. Protocolo de emergencia."
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title3",
+      "art-25",
+      "Artículo 25. Concepto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title3",
+      "art-28",
+      "Artículo 28. Otras obligaciones de servicio público."
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title3",
+      "art-47",
+      "Artículo 47. Derechos específicos de los usuarios final"
     ]
   ],
   "temeraria": [
@@ -84469,6 +85243,18 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2014-7065",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2014-7065",
+      "title2",
+      "art-7",
+      "Artículo 7. Donación y obtención de células y tejidos e"
     ]
   ],
   "terrazas": [
@@ -88075,6 +88861,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "articulo-tercero-modificacion-de-la-ley-hipotecaria-aprobada",
       "Artículo tercero. Modificación de la Ley Hipotecaria, a"
+    ],
+    [
+      "BOE-A-2014-3329",
+      "title1",
+      "articulo-unico-modificacion-del-texto-refundido-de-la-ley-ge",
+      "Artículo único. Modificación del texto refundido de la "
     ]
   ],
   "terciarios": [
@@ -88831,6 +89623,54 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title3",
       "art-16",
       "Artículo 16. Identificación de personas."
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title2",
+      "art-19",
+      "Artículo 19. Principios generales."
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title2",
+      "art-21",
+      "Artículo 21. Conservación de los números telefónicos po"
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title3",
+      "art-28",
+      "Artículo 28. Otras obligaciones de servicio público."
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title3",
+      "art-47",
+      "Artículo 47. Derechos específicos de los usuarios final"
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title3",
+      "art-49",
+      "Artículo 49. Guías de abonados."
+    ],
+    [
+      "BOE-A-2014-3376",
+      "title6",
+      "art-19",
+      "Artículo 19. Contenido mínimo de los contratos."
+    ],
+    [
+      "BOE-A-2014-3329",
+      "title1",
+      "articulo-unico-modificacion-del-texto-refundido-de-la-ley-ge",
+      "Artículo único. Modificación del texto refundido de la "
+    ],
+    [
+      "BOE-A-2013-13767",
+      "title3",
+      "art-13",
+      "Artículo 13. Cálculo del término de retribución por otr"
     ]
   ],
   "telegestion": [
@@ -88899,6 +89739,18 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title4",
       "art-13",
       "Artículo 13. Requisitos particulares de medida de las i"
+    ],
+    [
+      "BOE-A-2014-3376",
+      "title3",
+      "art-6",
+      "Artículo 6. Cálculo de los precios voluntarios para el "
+    ],
+    [
+      "BOE-A-2014-3376",
+      "title3",
+      "art-8",
+      "Artículo 8. Determinación de los componentes de la fact"
     ]
   ],
   "tech": [
@@ -89105,6 +89957,18 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title6",
       "art-66",
       "Artículo 66. Tasa por reserva del dominio público radio"
+    ],
+    [
+      "BOE-A-2014-3376",
+      "title3",
+      "art-6",
+      "Artículo 6. Cálculo de los precios voluntarios para el "
+    ],
+    [
+      "BOE-A-2014-3376",
+      "title3",
+      "art-8",
+      "Artículo 8. Determinación de los componentes de la fact"
     ]
   ],
   "testadas": [
@@ -89619,6 +90483,18 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title4",
       "art-21",
       "Artículo 21. Modificación del texto refundido de la Ley"
+    ],
+    [
+      "BOE-A-2014-1218",
+      "title1",
+      "art-5",
+      "Artículo 5. Formadores."
+    ],
+    [
+      "BOE-A-2014-1218",
+      "title1",
+      "art-7",
+      "Artículo 7. Formación mediante teleformación."
     ]
   ],
   "termofilo": [
@@ -90171,6 +91047,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title5",
       "art-94",
       "Artículo 94. Ámbito de aplicación de la resolución de l"
+    ],
+    [
+      "BOE-A-2014-7065",
+      "title3",
+      "art-23",
+      "Artículo 23. Importación y exportación de células y tej"
     ]
   ],
   "teorias": [
@@ -91131,6 +92013,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-de-enjuiciamiento-crim",
       "Artículo único. Modificación de la Ley de Enjuiciamient"
+    ],
+    [
+      "BOE-A-2014-3329",
+      "title1",
+      "articulo-unico-modificacion-del-texto-refundido-de-la-ley-ge",
+      "Artículo único. Modificación del texto refundido de la "
     ]
   ],
   "temprano": [
@@ -91617,6 +92505,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "art-2",
       "Artículo 2. La titularidad de los derechos audiovisuale"
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title6",
+      "art-69",
+      "Artículo 69. Ministerio de Industria, Energía y Turismo"
     ]
   ],
   "terapias": [
@@ -91915,6 +92809,18 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title17",
       "art-26-10",
       "Artículo 26. Masas de agua para las que se prorroga el "
+    ],
+    [
+      "BOE-A-2014-3372",
+      "title3",
+      "art-8",
+      "Artículo 8. Elaboración y emisión de informes por la Au"
+    ],
+    [
+      "BOE-A-2014-3372",
+      "title3",
+      "art-13",
+      "Artículo 13. Informe sobre la metodología para el cálcu"
     ]
   ],
   "tesoreras": [
@@ -93143,6 +94049,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "art-3",
       "Artículo 3. Colegiación."
+    ],
+    [
+      "BOE-A-2014-6434",
+      "title1",
+      "art-5",
+      "Artículo 5. Documentación exigida."
     ]
   ],
   "telegrafo": [
@@ -94081,6 +94993,60 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title9",
       "art-38",
       "Artículo 38. Normas de buena práctica clínica."
+    ],
+    [
+      "BOE-A-2014-7065",
+      "title4",
+      "art-29",
+      "Artículo 29. Investigación clínica."
+    ],
+    [
+      "BOE-A-2014-7065",
+      "title5",
+      "art-33",
+      "Artículo 33. Trazabilidad."
+    ],
+    [
+      "BOE-A-2014-6277",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2014-6277",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2014-6277",
+      "title2",
+      "art-5",
+      "Artículo 5. Solicitudes de autorización de uso."
+    ],
+    [
+      "BOE-A-2014-6277",
+      "title2",
+      "art-7",
+      "Artículo 7. Identificación del medicamento, garantías d"
+    ],
+    [
+      "BOE-A-2014-6277",
+      "title2",
+      "art-9",
+      "Artículo 9. Procedimiento de autorización."
+    ],
+    [
+      "BOE-A-2014-6277",
+      "title3",
+      "art-13",
+      "Artículo 13. Informe anual."
+    ],
+    [
+      "BOE-A-2014-6277",
+      "title3",
+      "art-14",
+      "Artículo 14. Situaciones excepcionales."
     ]
   ],
   "terremoto": [
@@ -94295,6 +95261,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title2",
       "art-8",
       "Artículo 8. Prospectiva del título en el sector o secto"
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title3",
+      "art-45",
+      "Artículo 45. Infraestructuras comunes y redes de comuni"
     ]
   ],
   "televisivos": [
@@ -94435,6 +95407,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title2",
       "art-7",
       "Artículo 7. Publicidad, patrocinio y promoción de las a"
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title5",
+      "art-61",
+      "Artículo 61. Facultades del Gobierno para la administra"
     ]
   ],
   "tenadas": [
@@ -97915,6 +98893,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "art-2",
       "Artículo 2. Modificación del Reglamento."
+    ],
+    [
+      "BOE-A-2014-6525",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación del Reglamento."
     ]
   ],
   "teologicas": [
@@ -97939,6 +98923,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title2",
       "art-3",
       "Artículo 3. Misión y fines."
+    ],
+    [
+      "BOE-A-2014-2599",
+      "title6",
+      "art-34",
+      "Artículo 34. Clases de reuniones."
     ]
   ],
   "telde": [
@@ -97963,6 +98953,46 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title5",
       "art-216",
       "Artículo 216. Derecho de designación del puerto."
+    ]
+  ],
+  "tendenciosa": [
+    [
+      "BOE-A-2014-7065",
+      "title1",
+      "art-4",
+      "Artículo 4. Promoción y publicidad."
+    ]
+  ],
+  "teuppa": [
+    [
+      "BOE-A-2014-3376",
+      "title3",
+      "art-7",
+      "Artículo 7. Estructura general de los precios voluntari"
+    ]
+  ],
+  "teppa": [
+    [
+      "BOE-A-2014-3376",
+      "title3",
+      "art-7",
+      "Artículo 7. Estructura general de los precios voluntari"
+    ]
+  ],
+  "tecpa": [
+    [
+      "BOE-A-2014-3376",
+      "title3",
+      "art-7",
+      "Artículo 7. Estructura general de los precios voluntari"
+    ]
+  ],
+  "teucpa": [
+    [
+      "BOE-A-2014-3376",
+      "title3",
+      "art-7",
+      "Artículo 7. Estructura general de los precios voluntari"
     ]
   ]
 };

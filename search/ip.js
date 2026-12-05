@@ -984,5 +984,27 @@ window.BOE_SEARCH_SHARDS["ip"] = {
       "articulo-sexto-modificacion-de-la-instruccion-tecnica-comple",
       "Artículo sexto. Modificación de la instrucción técnica "
     ]
+  ],
+  "ipyme": [
+    [
+      "BOE-A-2014-458",
+      "title2",
+      "art-12",
+      "Artículo 12. Aprobación y publicación del listado de em"
+    ],
+    [
+      "BOE-A-2014-458",
+      "title2",
+      "art-15",
+      "Artículo 15. Estructura y funcionamiento."
+    ]
+  ],
+  "iperiodo": [
+    [
+      "BOE-A-2013-13767",
+      "title10",
+      "art-39",
+      "Artículo 39. Cálculo del valor del incentivo a la mejor"
+    ]
   ]
 };

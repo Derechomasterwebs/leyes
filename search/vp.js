@@ -50,5 +50,13 @@ window.BOE_SEARCH_SHARDS["vp"] = {
       "art-9-6",
       "Artículo 9. Condiciones previas a la recarga."
     ]
+  ],
+  "vpi": [
+    [
+      "BOE-A-2013-13767",
+      "title4",
+      "art-16",
+      "Artículo 16. Planes de inversión y autorización del vol"
+    ]
   ]
 };

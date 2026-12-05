@@ -2055,6 +2055,12 @@ window.BOE_SEARCH_SHARDS["zo"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2013-13767",
+      "title10",
+      "art-39",
+      "Artículo 39. Cálculo del valor del incentivo a la mejor"
     ]
   ],
   "zonificacion": [
@@ -3821,6 +3827,12 @@ window.BOE_SEARCH_SHARDS["zo"] = {
       "title1",
       "art-3",
       "Artículo 3. Limitaciones presupuestarias y control."
+    ],
+    [
+      "BOE-A-2014-2599",
+      "title4",
+      "art-26",
+      "Artículo 26. Secciones: número y contenido."
     ]
   ],
   "zoosanitaria": [

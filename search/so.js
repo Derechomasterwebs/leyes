@@ -18501,6 +18501,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title2",
       "art-50",
       "Artículo 50. Operación de aeronaves civiles pilotadas p"
+    ],
+    [
+      "BOE-A-2014-1687",
+      "title5",
+      "art-21",
+      "Artículo 21. Dispensas."
     ]
   ],
   "solidos": [
@@ -22061,6 +22067,18 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title4",
       "art-153",
       "Artículo 153. Del administrador del condominio naval."
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title8",
+      "art-74",
+      "Artículo 74. Responsabilidad por las infracciones en ma"
+    ],
+    [
+      "BOE-A-2014-3329",
+      "title1",
+      "articulo-unico-modificacion-del-texto-refundido-de-la-ley-ge",
+      "Artículo único. Modificación del texto refundido de la "
     ]
   ],
   "sociales": [
@@ -32305,6 +32323,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-de-enjuiciamiento-crim",
       "Artículo único. Modificación de la Ley de Enjuiciamient"
+    ],
+    [
+      "BOE-A-2013-13726",
+      "title1",
+      "art-3",
+      "Artículo 3. Reserva de Competencias."
     ]
   ],
   "soporta": [
@@ -37505,6 +37529,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title5",
       "art-48",
       "Artículo 48. Deuda Pública."
+    ],
+    [
+      "BOE-A-2014-3376",
+      "title3",
+      "art-8",
+      "Artículo 8. Determinación de los componentes de la fact"
     ]
   ],
   "solicitaran": [
@@ -42485,6 +42515,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title3",
       "art-20",
       "Artículo 20. Votación y escrutinio."
+    ],
+    [
+      "BOE-A-2013-13723",
+      "title2",
+      "art-5",
+      "Artículo 5. Consejeros generales elegidos en representa"
     ]
   ],
   "sobrantes": [
@@ -44183,6 +44219,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title2",
       "art-49",
       "Artículo 49. Incentivos comerciales."
+    ],
+    [
+      "BOE-A-2014-458",
+      "title1",
+      "art-2",
+      "Artículo 2. Funciones."
     ]
   ],
   "solucionado": [
@@ -45221,6 +45263,30 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "art-10",
       "Artículo 10. Comité Nacional de Seguimiento."
+    ],
+    [
+      "BOE-A-2014-6085",
+      "title1",
+      "art-5",
+      "Artículo 5. Autorización y registro de operadores produ"
+    ],
+    [
+      "BOE-A-2014-5738",
+      "title2",
+      "art-3",
+      "Artículo 3. Funciones."
+    ],
+    [
+      "BOE-A-2014-1050",
+      "title1",
+      "art-9",
+      "Artículo 9. Naturaleza y ejecución de las resoluciones."
+    ],
+    [
+      "BOE-A-2013-13723",
+      "title2",
+      "art-13",
+      "Artículo 13. Funciones de la asamblea general."
     ]
   ],
   "soportar": [
@@ -47297,6 +47363,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title2",
       "art-3",
       "Artículo 3. Finalidades y requisitos de las organizacio"
+    ],
+    [
+      "BOE-A-2014-458",
+      "title1",
+      "art-2",
+      "Artículo 2. Funciones."
     ]
   ],
   "sobrevenidos": [
@@ -50143,6 +50215,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title4",
       "art-74",
       "Artículo 74. Retirada de la resolución por la que se im"
+    ],
+    [
+      "BOE-A-2014-508",
+      "title5",
+      "art-19",
+      "Artículo 19. Deberes de información del Coordinador."
     ]
   ],
   "solicitan": [
@@ -50901,6 +50979,24 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "art-17",
       "Artículo 17. Oferta, difusión y adjudicación de las prá"
+    ],
+    [
+      "BOE-A-2014-5399",
+      "title1",
+      "art-4",
+      "Artículo 4. Responsabilidades de los agentes económicos"
+    ],
+    [
+      "BOE-A-2014-876",
+      "title1",
+      "art-3",
+      "Artículo 3. Condiciones del contrato entre Gobiernos."
+    ],
+    [
+      "BOE-A-2013-13767",
+      "title7",
+      "art-30",
+      "Artículo 30. Pagos por estudios de acceso y conexión a "
     ]
   ],
   "sostenidos": [
@@ -54361,6 +54457,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-19-1994-de-6-de-julio-",
       "Artículo único. Modificación de la Ley 19/1994, de 6 de"
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title8",
+      "art-73",
+      "Artículo 73. Facultades de inspección."
     ]
   ],
   "someterla": [
@@ -56227,6 +56329,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title5",
       "art-225",
       "Artículo 225. Seguridad del puerto."
+    ],
+    [
+      "BOE-A-2014-3329",
+      "title1",
+      "articulo-unico-modificacion-del-texto-refundido-de-la-ley-ge",
+      "Artículo único. Modificación del texto refundido de la "
     ]
   ],
   "solicitarse": [
@@ -58693,6 +58801,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title3",
       "art-61",
       "Artículo 61. Desajustes temporales entre ingresos y cos"
+    ],
+    [
+      "BOE-A-2014-3376",
+      "title3",
+      "art-8",
+      "Artículo 8. Determinación de los componentes de la fact"
     ]
   ],
   "sobrepasara": [
@@ -58803,6 +58917,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title5",
       "art-112",
       "Artículo 112. Revocación de autorizaciones y retirada d"
+    ],
+    [
+      "BOE-A-2014-1687",
+      "title6",
+      "art-25",
+      "Artículo 25. Normas generales para el reconocimiento de"
     ]
   ],
   "sobrepasar": [
@@ -59309,6 +59429,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title3",
       "art-61",
       "Artículo 61. Desajustes temporales entre ingresos y cos"
+    ],
+    [
+      "BOE-A-2014-3251",
+      "title1",
+      "art-6",
+      "Artículo 6. Indicaciones facultativas para las categorí"
     ]
   ],
   "soportado": [
@@ -59947,6 +60073,24 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title5",
       "art-272",
       "Artículo 272. Supuestos generales de extinción."
+    ],
+    [
+      "BOE-A-2014-3329",
+      "title1",
+      "articulo-unico-modificacion-del-texto-refundido-de-la-ley-ge",
+      "Artículo único. Modificación del texto refundido de la "
+    ],
+    [
+      "BOE-A-2014-2489",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios generales."
+    ],
+    [
+      "BOE-A-2014-747",
+      "title1",
+      "articulo-noveno-modificacion-de-la-ley-37-1992-de-28-de-dici",
+      "Artículo noveno. Modificación de la Ley 37/1992, de 28 "
     ]
   ],
   "solicitarlo": [
@@ -61943,6 +62087,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title8",
       "art-153",
       "Artículo 153. Duración de la medida de embargo preventi"
+    ],
+    [
+      "BOE-A-2014-3372",
+      "title3",
+      "art-11",
+      "Artículo 11. Remisión de la propuesta de informe."
     ]
   ],
   "sondeos": [
@@ -62681,6 +62831,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "art-15",
       "Artículo 15. Información al público."
+    ],
+    [
+      "BOE-A-2013-13808",
+      "title1",
+      "art-15",
+      "Artículo 15. Reglas sobre buques que practican diferent"
     ]
   ],
   "solar": [
@@ -65293,6 +65449,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title5",
       "art-163",
       "Artículo 163. Extinción del derecho a la ocupación del "
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title8",
+      "art-72",
+      "Artículo 72. Funciones inspectoras."
     ]
   ],
   "sobraron": [
@@ -65663,6 +65825,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title2",
       "art-15",
       "Artículo 15. Módulo económico de distribución de fondos"
+    ],
+    [
+      "BOE-A-2014-6525",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación del Reglamento."
     ]
   ],
   "solicitare": [
@@ -68063,6 +68231,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title4",
       "art-15",
       "Artículo 15. Junta General."
+    ],
+    [
+      "BOE-A-2014-2599",
+      "title4",
+      "art-15",
+      "Artículo 15. Junta Plenaria."
     ]
   ],
   "soberanas": [
@@ -69599,6 +69773,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title3",
       "art-11",
       "Artículo 11. Listas de establecimientos."
+    ],
+    [
+      "BOE-A-2013-13723",
+      "title2",
+      "art-2",
+      "Artículo 2. Definición, finalidad y normativa aplicable"
     ]
   ],
   "sospechosa": [
@@ -69903,6 +70083,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title4",
       "art-45",
       "Artículo 45. Responsabilidad del proveedor de servicios"
+    ],
+    [
+      "BOE-A-2014-1687",
+      "title7",
+      "art-29",
+      "Artículo 29. Inspección de buques pesqueros con pabelló"
     ]
   ],
   "sospechosas": [
@@ -72707,6 +72893,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "art-4",
       "Artículo 4. Informes complementarios y de control."
+    ],
+    [
+      "BOE-A-2013-13808",
+      "title1",
+      "art-16",
+      "Artículo 16. Simultáneo de funciones."
     ]
   ],
   "solapa": [
@@ -72809,6 +73001,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title2",
       "art-5",
       "Artículo 5. Criterios generales de retribución de redes"
+    ],
+    [
+      "BOE-A-2013-13767",
+      "title2",
+      "art-8",
+      "Artículo 8. Criterios generales de redes."
     ]
   ],
   "soldaduras": [
@@ -73055,6 +73253,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title3",
       "art-59",
       "Artículo 59. Sostenibilidad económica y financiera."
+    ],
+    [
+      "BOE-A-2013-13767",
+      "title2",
+      "art-8",
+      "Artículo 8. Criterios generales de redes."
     ]
   ],
   "sometiendose": [
@@ -73219,6 +73423,18 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title11",
       "art-55",
       "Artículo 55. Adaptación de los Estatutos."
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title2",
+      "art-6",
+      "Artículo 6. Requisitos exigibles para la explotación de"
+    ],
+    [
+      "BOE-A-2014-834",
+      "title5",
+      "art-14",
+      "Artículo 14. Régimen de personal."
     ]
   ],
   "sospechas": [
@@ -73593,6 +73809,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-de-enjuiciamiento-crim",
       "Artículo único. Modificación de la Ley de Enjuiciamient"
+    ],
+    [
+      "BOE-A-2014-6277",
+      "title3",
+      "art-12",
+      "Artículo 12. Farmacovigilancia."
     ]
   ],
   "someterlo": [
@@ -73851,6 +74073,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title6",
       "art-22",
       "Artículo 22. Sesiones públicas."
+    ],
+    [
+      "BOE-A-2014-2599",
+      "title6",
+      "art-34",
+      "Artículo 34. Clases de reuniones."
     ]
   ],
   "socioeducativo": [
@@ -75607,6 +75835,18 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title4",
       "art-13",
       "Artículo 13. Adopción de medidas de protección de la sa"
+    ],
+    [
+      "BOE-A-2014-7065",
+      "title1",
+      "art-6",
+      "Artículo 6. Confidencialidad."
+    ],
+    [
+      "BOE-A-2014-6277",
+      "title2",
+      "art-5",
+      "Artículo 5. Solicitudes de autorización de uso."
     ]
   ],
   "solicitandole": [
@@ -75675,6 +75915,18 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title6",
       "art-124",
       "Artículo 124. Denegación del reconocimiento y la ejecuc"
+    ],
+    [
+      "BOE-A-2013-13647",
+      "title3",
+      "art-15",
+      "Artículo 15. Alta en el Registro y comprobación de dato"
+    ],
+    [
+      "BOE-A-2013-13647",
+      "title3",
+      "art-22",
+      "Artículo 22. Alta y baja en el Registro de Mediadores e"
     ]
   ],
   "solapes": [
@@ -76033,6 +76285,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title2",
       "art-39",
       "Artículo 39. Prohibiciones."
+    ],
+    [
+      "BOE-A-2014-3329",
+      "title1",
+      "articulo-unico-modificacion-del-texto-refundido-de-la-ley-ge",
+      "Artículo único. Modificación del texto refundido de la "
     ]
   ],
   "soportarlos": [
@@ -78649,6 +78907,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title2",
       "art-13",
       "Artículo 13. Planificación de los controles."
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title3",
+      "art-55",
+      "Artículo 55. Resolución de controversias."
     ]
   ],
   "solucione": [
@@ -78971,6 +79235,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "art-2",
       "Artículo 2. Elaboración y publicación de las previsione"
+    ],
+    [
+      "BOE-A-2013-13723",
+      "title2",
+      "art-10",
+      "Artículo 10. Incompatibilidad de los consejeros general"
     ]
   ],
   "sobrevivir": [
@@ -80439,6 +80709,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title3",
       "art-10",
       "Artículo 10. Módulos profesionales."
+    ],
+    [
+      "BOE-A-2014-1218",
+      "title1",
+      "art-2",
+      "Artículo 2. Certificados de profesionalidad que se esta"
     ]
   ],
   "someramente": [
@@ -80817,6 +81093,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title2",
       "art-5",
       "Artículo 5. Criterios generales de retribución de redes"
+    ],
+    [
+      "BOE-A-2013-13767",
+      "title7",
+      "art-25",
+      "Artículo 25. Criterios para la determinación de los pag"
     ]
   ],
   "sobrecubiertas": [
@@ -81129,6 +81411,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title11",
       "art-149",
       "Artículo 149."
+    ],
+    [
+      "BOE-A-2014-6277",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "somaticas": [
@@ -82547,6 +82835,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "articulo-decimo-modificacion-del-reglamento-sobre-condicione",
       "Artículo décimo. Modificación del Reglamento sobre cond"
+    ],
+    [
+      "BOE-A-2014-6084",
+      "title2",
+      "art-14",
+      "Artículo 14. Especificaciones particulares de las insta"
     ]
   ],
   "sobreintensidades": [
@@ -83249,6 +83543,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title2",
       "art-11",
       "Artículo 11. Gestión de estiércoles en la explotación."
+    ],
+    [
+      "BOE-A-2014-3251",
+      "title1",
+      "art-3",
+      "Artículo 3. Normas complementarias para la producción, "
     ]
   ],
   "sobreentiende": [
@@ -83657,6 +83957,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "art-2",
       "Artículo 2. Modificación del Reglamento."
+    ],
+    [
+      "BOE-A-2014-6525",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación del Reglamento."
     ]
   ],
   "sobresaldran": [
@@ -83681,6 +83987,20 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title9",
       "art-460",
       "Artículo 460. Extensión de la cobertura durante el viaj"
+    ]
+  ],
+  "sobresaturacion": [
+    [
+      "BOE-A-2014-3251",
+      "title1",
+      "art-6",
+      "Artículo 6. Indicaciones facultativas para las categorí"
+    ],
+    [
+      "BOE-A-2014-3251",
+      "title1",
+      "art-7",
+      "Artículo 7. Indicaciones facultativas para la categoría"
     ]
   ]
 };

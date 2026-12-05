@@ -152,5 +152,19 @@ window.BOE_SEARCH_SHARDS["th"] = {
       "art-13",
       "Artículo 13. Medidas de apoyo a la prolongación del per"
     ]
+  ],
+  "thermophilus": [
+    [
+      "BOE-A-2014-4515",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2014-4515",
+      "title1",
+      "art-5",
+      "Artículo 5. Adiciones esenciales y facultativas."
+    ]
   ]
 };

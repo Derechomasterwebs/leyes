@@ -307,6 +307,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "art-10",
       "Artículo 10. Dirección del Museo."
+    ],
+    [
+      "BOE-A-2014-3329",
+      "title1",
+      "articulo-unico-modificacion-del-texto-refundido-de-la-ley-ge",
+      "Artículo único. Modificación del texto refundido de la "
     ]
   ],
   "razon": [
@@ -3507,6 +3513,42 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title2",
       "art-32",
       "Artículo 32. Reconocimiento de las instalaciones radioe"
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title4",
+      "art-57",
+      "Artículo 57. Evaluación de la conformidad."
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title5",
+      "art-60",
+      "Artículo 60. De la administración del dominio público r"
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title5",
+      "art-65",
+      "Artículo 65. Protección activa del dominio público radi"
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title6",
+      "art-69",
+      "Artículo 69. Ministerio de Industria, Energía y Turismo"
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title8",
+      "art-76",
+      "Artículo 76. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title8",
+      "art-78",
+      "Artículo 78. Infracciones leves."
     ]
   ],
   "radioelectronico": [
@@ -8741,6 +8783,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title3",
       "art-10-11",
       "Artículo 10. Prevención de derrames."
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title3",
+      "art-32",
+      "Artículo 32. Ubicación compartida y uso compartido de l"
     ]
   ],
   "ratificara": [
@@ -10205,6 +10253,42 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title3",
       "art-4",
       "Artículo 4. Miembros del Colegio."
+    ],
+    [
+      "BOE-A-2014-5738",
+      "title2",
+      "art-5",
+      "Artículo 5. Composición del Pleno."
+    ],
+    [
+      "BOE-A-2014-6008",
+      "title3",
+      "art-10",
+      "Artículo 10. Procedimientos generales de admisión."
+    ],
+    [
+      "BOE-A-2014-6008",
+      "title4",
+      "art-12",
+      "Artículo 12. Prueba de acceso a la universidad para may"
+    ],
+    [
+      "BOE-A-2014-6008",
+      "title4",
+      "art-13",
+      "Artículo 13. Convocatoria de la prueba de acceso para m"
+    ],
+    [
+      "BOE-A-2014-3251",
+      "title1",
+      "art-6",
+      "Artículo 6. Indicaciones facultativas para las categorí"
+    ],
+    [
+      "BOE-A-2014-2599",
+      "title2",
+      "art-4",
+      "Artículo 4. Emblemas y distintivos."
     ]
   ],
   "razonable": [
@@ -11603,6 +11687,36 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title10",
       "art-50",
       "Artículo 50. Disolución y cambio de denominación del Co"
+    ],
+    [
+      "BOE-A-2014-6008",
+      "title3",
+      "art-10",
+      "Artículo 10. Procedimientos generales de admisión."
+    ],
+    [
+      "BOE-A-2014-6008",
+      "title4",
+      "art-12",
+      "Artículo 12. Prueba de acceso a la universidad para may"
+    ],
+    [
+      "BOE-A-2014-6008",
+      "title4",
+      "art-17",
+      "Artículo 17. Acceso para mayores de 45 años."
+    ],
+    [
+      "BOE-A-2014-2599",
+      "title3",
+      "art-6",
+      "Artículo 6. Académicos y Académicas de número."
+    ],
+    [
+      "BOE-A-2014-2599",
+      "title3",
+      "art-8",
+      "Artículo 8. Académicos y Académicas supernumerarios."
     ]
   ],
   "racionalizacion": [
@@ -12403,6 +12517,18 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2014-834",
+      "title2",
+      "art-3",
+      "Artículo 3. Fines y funciones."
+    ],
+    [
+      "BOE-A-2014-747",
+      "title1",
+      "articulo-undecimo-modificacion-de-la-ley-22-2013-de-23-de-di",
+      "Artículo undécimo. Modificación de la ley 22/2013, de 2"
     ]
   ],
   "razonada": [
@@ -14359,6 +14485,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title5",
       "art-23",
       "Artículo 23. Habilitación del Agente Gestor."
+    ],
+    [
+      "BOE-A-2013-13727",
+      "title4",
+      "art-24",
+      "Artículo 24. Adopción excepcional de acuerdos."
     ]
   ],
   "razonablemente": [
@@ -17569,6 +17701,30 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title6",
       "art-66",
       "Artículo 66. Tasa por reserva del dominio público radio"
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title5",
+      "art-61",
+      "Artículo 61. Facultades del Gobierno para la administra"
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title5",
+      "art-66",
+      "Artículo 66. Neutralidad tecnológica y de servicios en "
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title6",
+      "art-69",
+      "Artículo 69. Ministerio de Industria, Energía y Turismo"
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title6",
+      "art-70",
+      "Artículo 70. La Comisión Nacional de los Mercados y la "
     ]
   ],
   "radio": [
@@ -21249,6 +21405,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "art-9",
       "Artículo 9. Funciones del Organismo de coordinación de "
+    ],
+    [
+      "BOE-A-2014-3329",
+      "title1",
+      "articulo-unico-modificacion-del-texto-refundido-de-la-ley-ge",
+      "Artículo único. Modificación del texto refundido de la "
     ]
   ],
   "ratificadas": [
@@ -21419,6 +21581,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title5",
       "art-47",
       "Artículo 47. Medidas provisionales anteriores al proced"
+    ],
+    [
+      "BOE-A-2014-5738",
+      "title2",
+      "art-7",
+      "Artículo 7. Elección de los miembros del Comité Científ"
     ]
   ],
   "ratificase": [
@@ -21615,6 +21783,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title6",
       "art-66",
       "Artículo 66. Tasa por reserva del dominio público radio"
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title5",
+      "art-61",
+      "Artículo 61. Facultades del Gobierno para la administra"
     ]
   ],
   "radiofonica": [
@@ -22069,6 +22243,24 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "art-10",
       "Artículo 10. Tutorías y requisitos para ejercerlas."
+    ],
+    [
+      "BOE-A-2014-5738",
+      "title2",
+      "art-3",
+      "Artículo 3. Funciones."
+    ],
+    [
+      "BOE-A-2014-5738",
+      "title2",
+      "art-7",
+      "Artículo 7. Elección de los miembros del Comité Científ"
+    ],
+    [
+      "BOE-A-2014-6008",
+      "title4",
+      "art-12",
+      "Artículo 12. Prueba de acceso a la universidad para may"
     ]
   ],
   "razonadamente": [
@@ -23223,6 +23415,18 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title5",
       "art-17",
       "Artículo 17. El Centro Español de Metrología."
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title2",
+      "art-19",
+      "Artículo 19. Principios generales."
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title3",
+      "art-51",
+      "Artículo 51. Acceso a números o servicios."
     ]
   ],
   "raiz": [
@@ -23693,6 +23897,36 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title9",
       "art-157",
       "Artículo 157. Resoluciones de decomiso."
+    ],
+    [
+      "BOE-A-2014-7065",
+      "title5",
+      "art-35",
+      "Artículo 35. Sistema de biovigilancia."
+    ],
+    [
+      "BOE-A-2014-7065",
+      "title6",
+      "art-36-bis",
+      "Artículo 36 bis. Inspección y otras medidas de control "
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title8",
+      "art-82",
+      "Artículo 82. Medidas cautelares en el procedimiento san"
+    ],
+    [
+      "BOE-A-2014-1687",
+      "title7",
+      "art-29",
+      "Artículo 29. Inspección de buques pesqueros con pabelló"
+    ],
+    [
+      "BOE-A-2013-13809",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "racionalizar": [
@@ -23851,6 +24085,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title5",
       "art-70",
       "Artículo 70. Instalaciones destinadas a actividades dep"
+    ],
+    [
+      "BOE-A-2014-458",
+      "title1",
+      "art-7",
+      "Artículo 7. Grupos de Trabajo."
     ]
   ],
   "ramos": [
@@ -24563,6 +24803,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title4",
       "art-11",
       "Artículo 11. Defensa en profundidad."
+    ],
+    [
+      "BOE-A-2014-2489",
+      "title1",
+      "art-9",
+      "Artículo 9. Objeto y funciones de la «Empresa Nacional "
     ]
   ],
   "rasante": [
@@ -24927,6 +25173,18 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-de-enjuiciamiento-crim",
       "Artículo único. Modificación de la Ley de Enjuiciamient"
+    ],
+    [
+      "BOE-A-2014-6008",
+      "title4",
+      "art-12",
+      "Artículo 12. Prueba de acceso a la universidad para may"
+    ],
+    [
+      "BOE-A-2014-6008",
+      "title4",
+      "art-17",
+      "Artículo 17. Acceso para mayores de 45 años."
     ]
   ],
   "ratifique": [
@@ -25927,6 +26185,30 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title2",
       "art-20",
       "Artículo 20. Ausencia de control de la doble tipificaci"
+    ],
+    [
+      "BOE-A-2014-2489",
+      "title1",
+      "art-4",
+      "Artículo 4. Responsabilidad sobre el combustible nuclea"
+    ],
+    [
+      "BOE-A-2014-2489",
+      "title1",
+      "art-9",
+      "Artículo 9. Objeto y funciones de la «Empresa Nacional "
+    ],
+    [
+      "BOE-A-2014-2489",
+      "title1",
+      "art-11",
+      "Artículo 11. Especificaciones técnico-administrativas d"
+    ],
+    [
+      "BOE-A-2014-2489",
+      "title1",
+      "art-12",
+      "Artículo 12. Control de la seguridad de la gestión del "
     ]
   ],
   "racistas": [
@@ -26651,6 +26933,18 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title10",
       "art-477",
       "Artículo 477. Ejecución del embargo."
+    ],
+    [
+      "BOE-A-2014-7065",
+      "title5",
+      "art-35",
+      "Artículo 35. Sistema de biovigilancia."
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title3",
+      "art-31",
+      "Artículo 31. Normativa aplicable a la ocupación del dom"
     ]
   ],
   "racionales": [
@@ -27263,6 +27557,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title2",
       "art-21",
       "Artículo 21."
+    ],
+    [
+      "BOE-A-2014-2599",
+      "title4",
+      "art-27",
+      "Artículo 27. Secciones: composición y funciones."
     ]
   ],
   "racionalidad": [
@@ -27499,6 +27799,18 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-de-enjuiciamiento-crim",
       "Artículo único. Modificación de la Ley de Enjuiciamient"
+    ],
+    [
+      "BOE-A-2014-2360",
+      "title6",
+      "art-21",
+      "Artículo 21. Espacios y equipamientos."
+    ],
+    [
+      "BOE-A-2014-458",
+      "title1",
+      "art-5",
+      "Artículo 5. Pleno."
     ]
   ],
   "radica": [
@@ -30525,6 +30837,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title4",
       "art-99",
       "Artículo 99. Medidas de seguridad contra incendios."
+    ],
+    [
+      "BOE-A-2014-6277",
+      "title3",
+      "art-12",
+      "Artículo 12. Farmacovigilancia."
     ]
   ],
   "racionalmente": [
@@ -30797,6 +31115,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "art-7",
       "Artículo 7. Deber de colaboración."
+    ],
+    [
+      "BOE-A-2014-6084",
+      "title2",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "ratificando": [
@@ -31107,6 +31431,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "art-2",
       "Artículo 2. Modificación del Real Decreto-ley 6/2012, d"
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title2",
+      "art-15",
+      "Artículo 15. Resolución de conflictos."
     ]
   ],
   "ratificarla": [
@@ -31883,6 +32213,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "art-4",
       "Artículo 4. De las medidas de prevención y respuesta fr"
+    ],
+    [
+      "BOE-A-2014-3251",
+      "title1",
+      "art-7",
+      "Artículo 7. Indicaciones facultativas para la categoría"
     ]
   ],
   "radiactivos": [
@@ -34161,6 +34497,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title7",
       "art-382",
       "Artículo 382. Buques y embarcaciones de Estado naufraga"
+    ],
+    [
+      "BOE-A-2014-7065",
+      "title5",
+      "art-33",
+      "Artículo 33. Trazabilidad."
     ]
   ],
   "ramales": [
@@ -34675,6 +35017,66 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "art-23",
       "Artículo 23. Procedimientos simplificados de autorizaci"
+    ],
+    [
+      "BOE-A-2014-6084",
+      "title1",
+      "articulo-unico-aprobacion-del-reglamento-y-sus-instrucciones",
+      "Artículo único. Aprobación del Reglamento y sus instruc"
+    ],
+    [
+      "BOE-A-2014-6084",
+      "title2",
+      "art-8",
+      "Artículo 8. Normas de obligado cumplimiento."
+    ],
+    [
+      "BOE-A-2014-6084",
+      "title2",
+      "art-11",
+      "Artículo 11. Equipos y materiales."
+    ],
+    [
+      "BOE-A-2014-6084",
+      "title2",
+      "art-12",
+      "Artículo 12. Proyecto de las instalaciones."
+    ],
+    [
+      "BOE-A-2014-6084",
+      "title2",
+      "art-15",
+      "Artículo 15. Capacidad técnica de las entidades de prod"
+    ],
+    [
+      "BOE-A-2014-6084",
+      "title2",
+      "art-16",
+      "Artículo 16. Documentación y puesta en servicio de las "
+    ],
+    [
+      "BOE-A-2014-6084",
+      "title2",
+      "art-17",
+      "Artículo 17. Mantenimiento, verificaciones periódicas e"
+    ],
+    [
+      "BOE-A-2014-6084",
+      "title2",
+      "art-18",
+      "Artículo 18. Empresas instaladoras para instalaciones d"
+    ],
+    [
+      "BOE-A-2014-6084",
+      "title2",
+      "art-20",
+      "Artículo 20. Documentación, puesta en servicio y manten"
+    ],
+    [
+      "BOE-A-2014-6084",
+      "title2",
+      "art-21",
+      "Artículo 21. Inspecciones periódicas de las instalacion"
     ]
   ],
   "radicar": [
@@ -36121,6 +36523,66 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title2",
       "art-36",
       "Artículo 36. Certificado de conformidad y certificado d"
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title2",
+      "art-10",
+      "Artículo 10. Obligaciones de suministro de información."
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title3",
+      "art-33",
+      "Artículo 33. Otras servidumbres y limitaciones a la pro"
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title3",
+      "art-34",
+      "Artículo 34. Colaboración entre administraciones públic"
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title5",
+      "art-60",
+      "Artículo 60. De la administración del dominio público r"
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title5",
+      "art-62",
+      "Artículo 62. Títulos habilitantes para el uso del domin"
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title6",
+      "art-69",
+      "Artículo 69. Ministerio de Industria, Energía y Turismo"
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title8",
+      "art-76",
+      "Artículo 76. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title8",
+      "art-77",
+      "Artículo 77. Infracciones graves."
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title8",
+      "art-78",
+      "Artículo 78. Infracciones leves."
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title8",
+      "art-82",
+      "Artículo 82. Medidas cautelares en el procedimiento san"
     ]
   ],
   "rasantes": [
@@ -36927,6 +37389,42 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title6",
       "art-66",
       "Artículo 66. Tasa por reserva del dominio público radio"
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title3",
+      "art-33",
+      "Artículo 33. Otras servidumbres y limitaciones a la pro"
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title3",
+      "art-34",
+      "Artículo 34. Colaboración entre administraciones públic"
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title5",
+      "art-61",
+      "Artículo 61. Facultades del Gobierno para la administra"
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title5",
+      "art-66",
+      "Artículo 66. Neutralidad tecnológica y de servicios en "
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title6",
+      "art-69",
+      "Artículo 69. Ministerio de Industria, Energía y Turismo"
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title8",
+      "art-78",
+      "Artículo 78. Infracciones leves."
     ]
   ],
   "radiocomunicaciones": [
@@ -37319,6 +37817,30 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title2",
       "art-32",
       "Artículo 32. Reconocimiento de las instalaciones radioe"
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title3",
+      "art-33",
+      "Artículo 33. Otras servidumbres y limitaciones a la pro"
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title5",
+      "art-66",
+      "Artículo 66. Neutralidad tecnológica y de servicios en "
+    ],
+    [
+      "BOE-A-2014-1687",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2014-1687",
+      "title7",
+      "art-29",
+      "Artículo 29. Inspección de buques pesqueros con pabelló"
     ]
   ],
   "ralentizaran": [
@@ -37365,6 +37887,18 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title4",
+      "art-57",
+      "Artículo 57. Evaluación de la conformidad."
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title5",
+      "art-62",
+      "Artículo 62. Títulos habilitantes para el uso del domin"
     ]
   ],
   "radiofrecuencias": [
@@ -37409,6 +37943,42 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title7",
       "art-87",
       "Artículo 87. Venta o cesión de derechos de uso de radio"
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title5",
+      "art-60",
+      "Artículo 60. De la administración del dominio público r"
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title5",
+      "art-61",
+      "Artículo 61. Facultades del Gobierno para la administra"
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title5",
+      "art-62",
+      "Artículo 62. Títulos habilitantes para el uso del domin"
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title5",
+      "art-66",
+      "Artículo 66. Neutralidad tecnológica y de servicios en "
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title5",
+      "art-67",
+      "Artículo 67. Mercado secundario en el dominio público r"
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title6",
+      "art-69",
+      "Artículo 69. Ministerio de Industria, Energía y Turismo"
     ]
   ],
   "radiocomunicacion": [
@@ -37471,6 +38041,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title2",
       "art-17",
       "Artículo 17. Empleo de medios radioelectrónicos a bordo"
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title6",
+      "art-69",
+      "Artículo 69. Ministerio de Industria, Energía y Turismo"
     ]
   ],
   "radioaficionado": [
@@ -37479,6 +38055,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title8",
       "art-108",
       "Artículo 108. Infracciones leves."
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title8",
+      "art-78",
+      "Artículo 78. Infracciones leves."
     ]
   ],
   "radiodeterminacion": [
@@ -38433,6 +39015,18 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title4",
       "art-30",
       "Artículo 30. Control de la emisión de material radiacti"
+    ],
+    [
+      "BOE-A-2014-2489",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2014-2489",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "radiactiva": [
@@ -39231,6 +39825,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title4",
       "art-82",
       "Artículo 82. Prevención de anomalías en las condiciones"
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title3",
+      "art-50",
+      "Artículo 50. Calidad de servicio."
     ]
   ],
   "radiografias": [
@@ -39776,6 +40376,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
     ],
     [
       "BOE-A-2015-14082",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2014-2489",
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
@@ -41091,6 +41697,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "art-2",
       "Artículo 2. Modificación del Reglamento."
+    ],
+    [
+      "BOE-A-2014-6525",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación del Reglamento."
     ]
   ],
   "ranking": [
@@ -42373,6 +42985,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "art-2",
       "Artículo 2. Modificación del Reglamento."
+    ],
+    [
+      "BOE-A-2014-6525",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación del Reglamento."
     ]
   ],
   "radiobaliza": [
@@ -42393,6 +43011,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title2",
       "art-32",
       "Artículo 32. Reconocimiento de las instalaciones radioe"
+    ],
+    [
+      "BOE-A-2013-13808",
+      "title1",
+      "art-20",
+      "Artículo 20. Reglas especiales sobre usos y aguas abrig"
     ]
   ],
   "radioterapico": [
@@ -42721,6 +43345,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title2",
       "art-7",
       "Artículo 7. Ensayos clínicos en situaciones de urgencia"
+    ],
+    [
+      "BOE-A-2013-13723",
+      "title3",
+      "art-36",
+      "Artículo 36. Procedimiento de transformación de las fun"
     ]
   ],
   "raee": [
@@ -43253,6 +43883,18 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title3",
       "articulo-quinto-modificacion-del-real-decreto-ley-9-2014-de-",
       "Artículo quinto. Modificación del Real Decreto-ley 9/20"
+    ],
+    [
+      "BOE-A-2014-7065",
+      "title3",
+      "art-23-bis",
+      "Artículo 23 bis. Autorización de actividades de los est"
+    ],
+    [
+      "BOE-A-2014-7065",
+      "title5",
+      "art-33",
+      "Artículo 33. Trazabilidad."
     ]
   ],
   "radiado": [
@@ -43341,6 +43983,14 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title2",
       "art-32",
       "Artículo 32. Reconocimiento de las instalaciones radioe"
+    ]
+  ],
+  "ratafia": [
+    [
+      "BOE-A-2014-3251",
+      "title1",
+      "art-7",
+      "Artículo 7. Indicaciones facultativas para la categoría"
     ]
   ]
 };

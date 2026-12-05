@@ -6165,6 +6165,30 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title5",
       "art-27",
       "Artículo 27. Atribuciones del Secretario."
+    ],
+    [
+      "BOE-A-2014-2599",
+      "title4",
+      "art-24",
+      "Artículo 24. Bibliotecario."
+    ],
+    [
+      "BOE-A-2014-834",
+      "title3",
+      "art-9",
+      "Artículo 9. Funcionamiento."
+    ],
+    [
+      "BOE-A-2013-13810",
+      "title1",
+      "art-6",
+      "Artículo 6. Acreditación de la aportación de las comuni"
+    ],
+    [
+      "BOE-A-2013-13727",
+      "title4",
+      "art-20",
+      "Artículo 20. Adopción de acuerdos."
     ]
   ],
   "bulto": [
@@ -9163,6 +9187,12 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title2",
       "art-19",
       "Artículo 19. Cooperación."
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title5",
+      "art-61",
+      "Artículo 61. Facultades del Gobierno para la administra"
     ]
   ],
   "burunduky": [
@@ -10969,6 +10999,28 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title3",
       "art-6-11",
       "Artículo 6. Zonas de almacenamiento."
+    ]
+  ],
+  "bulgaricus": [
+    [
+      "BOE-A-2014-4515",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2014-4515",
+      "title1",
+      "art-5",
+      "Artículo 5. Adiciones esenciales y facultativas."
+    ]
+  ],
+  "business": [
+    [
+      "BOE-A-2014-458",
+      "title1",
+      "art-2",
+      "Artículo 2. Funciones."
     ]
   ]
 };

@@ -5287,6 +5287,18 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title2",
       "art-76",
       "Artículo 76. Cuotas."
+    ],
+    [
+      "BOE-A-2014-2599",
+      "title5",
+      "art-33",
+      "Artículo 33. Contabilidad."
+    ],
+    [
+      "BOE-A-2013-13723",
+      "title2",
+      "art-2",
+      "Artículo 2. Definición, finalidad y normativa aplicable"
     ]
   ],
   "baja": [
@@ -8209,6 +8221,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title1",
       "art-10",
       "Artículo 10. Definiciones."
+    ],
+    [
+      "BOE-A-2014-6525",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación del Reglamento."
     ]
   ],
   "basico": [
@@ -9839,6 +9857,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title4",
       "art-114",
       "Artículo 114. Modificación de la Ley 56/2003, de 16 de "
+    ],
+    [
+      "BOE-A-2014-6084",
+      "title2",
+      "art-14",
+      "Artículo 14. Especificaciones particulares de las insta"
     ]
   ],
   "basara": [
@@ -15753,6 +15777,24 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title1",
       "art-8",
       "Artículo 8. Seguimiento y control de la prestación econ"
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title3",
+      "art-49",
+      "Artículo 49. Guías de abonados."
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title6",
+      "art-70",
+      "Artículo 70. La Comisión Nacional de los Mercados y la "
+    ],
+    [
+      "BOE-A-2014-508",
+      "title4",
+      "art-9",
+      "Artículo 9. Composición."
     ]
   ],
   "baremar": [
@@ -19107,6 +19149,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title2",
       "art-3",
       "Artículo 3. Fines y funciones del Colegio."
+    ],
+    [
+      "BOE-A-2014-6008",
+      "title3",
+      "art-7",
+      "Artículo 7. Establecimiento de procedimientos de admisi"
     ]
   ],
   "bay": [
@@ -20315,6 +20363,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title41",
       "art-23-6",
       "Artículo 23. Grado de equipamiento del almacenamiento."
+    ],
+    [
+      "BOE-A-2014-3251",
+      "title1",
+      "art-10",
+      "Artículo 10. Requisitos de comercialización."
     ]
   ],
   "bancaria": [
@@ -21965,6 +22019,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title1",
       "art-7",
       "Artículo 7. Diseño y personalización gráfica."
+    ],
+    [
+      "BOE-A-2014-3376",
+      "title7",
+      "art-24",
+      "Artículo 24. Metodología para la fijación de la retribu"
     ]
   ],
   "barcelona": [
@@ -22735,6 +22795,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title7",
       "art-92",
       "Artículo 92. Subvenciones a las Entidades locales por s"
+    ],
+    [
+      "BOE-A-2013-13722",
+      "title4",
+      "art-9",
+      "Artículo 9. Procedimiento para la tramitación de factur"
     ]
   ],
   "barcos": [
@@ -23663,6 +23729,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title6",
       "art-124",
       "Artículo 124. Denegación del reconocimiento y la ejecuc"
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title8",
+      "art-82",
+      "Artículo 82. Medidas cautelares en el procedimiento san"
     ]
   ],
   "bastaran": [
@@ -25561,6 +25633,84 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title3",
       "art-15",
       "Artículo 15. Funciones de la Presidencia del Consejo Ge"
+    ],
+    [
+      "BOE-A-2013-13723",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2013-13723",
+      "title3",
+      "art-32",
+      "Artículo 32. Fundación bancaria."
+    ],
+    [
+      "BOE-A-2013-13723",
+      "title3",
+      "art-33",
+      "Artículo 33. Régimen jurídico."
+    ],
+    [
+      "BOE-A-2013-13723",
+      "title3",
+      "art-36",
+      "Artículo 36. Procedimiento de transformación de las fun"
+    ],
+    [
+      "BOE-A-2013-13723",
+      "title3",
+      "art-37",
+      "Artículo 37. Órganos de gobierno."
+    ],
+    [
+      "BOE-A-2013-13723",
+      "title3",
+      "art-38",
+      "Artículo 38. Patronato."
+    ],
+    [
+      "BOE-A-2013-13723",
+      "title3",
+      "art-40",
+      "Artículo 40. Requisitos de los patronos."
+    ],
+    [
+      "BOE-A-2013-13723",
+      "title3",
+      "art-43",
+      "Artículo 43. Protocolo de gestión de la participación f"
+    ],
+    [
+      "BOE-A-2013-13723",
+      "title3",
+      "art-44",
+      "Artículo 44. Plan financiero."
+    ],
+    [
+      "BOE-A-2013-13723",
+      "title3",
+      "art-45",
+      "Artículo 45. Protectorado."
+    ],
+    [
+      "BOE-A-2013-13723",
+      "title3",
+      "art-46",
+      "Artículo 46. Funciones del Banco de España."
+    ],
+    [
+      "BOE-A-2013-13723",
+      "title3",
+      "art-48",
+      "Artículo 48. Informe anual de gobierno corporativo."
+    ],
+    [
+      "BOE-A-2013-13723",
+      "title3",
+      "art-49",
+      "Artículo 49. Régimen fiscal."
     ]
   ],
   "bancario": [
@@ -26157,6 +26307,18 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title10",
       "art-472",
       "Artículo 472. Embargo por créditos marítimos."
+    ],
+    [
+      "BOE-A-2014-3329",
+      "title1",
+      "articulo-unico-modificacion-del-texto-refundido-de-la-ley-ge",
+      "Artículo único. Modificación del texto refundido de la "
+    ],
+    [
+      "BOE-A-2013-13723",
+      "title3",
+      "art-40",
+      "Artículo 40. Requisitos de los patronos."
     ]
   ],
   "basaran": [
@@ -26645,6 +26807,24 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title4",
       "art-29",
       "Artículo 29. Objetivos de recogida separada de RAEE."
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title2",
+      "art-13",
+      "Artículo 13. Mercados de referencia y operadores con po"
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title5",
+      "art-61",
+      "Artículo 61. Facultades del Gobierno para la administra"
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title5",
+      "art-64",
+      "Artículo 64. Duración, modificación, extinción y revoca"
     ]
   ],
   "bastantes": [
@@ -28473,6 +28653,42 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title6",
       "art-66",
       "Artículo 66. Tasa por reserva del dominio público radio"
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title3",
+      "art-34",
+      "Artículo 34. Colaboración entre administraciones públic"
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title5",
+      "art-61",
+      "Artículo 61. Facultades del Gobierno para la administra"
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title5",
+      "art-62",
+      "Artículo 62. Títulos habilitantes para el uso del domin"
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title5",
+      "art-64",
+      "Artículo 64. Duración, modificación, extinción y revoca"
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title5",
+      "art-66",
+      "Artículo 66. Neutralidad tecnológica y de servicios en "
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title5",
+      "art-67",
+      "Artículo 67. Mercado secundario en el dominio público r"
     ]
   ],
   "banda": [
@@ -29201,6 +29417,30 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title6",
       "art-66",
       "Artículo 66. Tasa por reserva del dominio público radio"
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title3",
+      "art-25",
+      "Artículo 25. Concepto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title5",
+      "art-62",
+      "Artículo 62. Títulos habilitantes para el uso del domin"
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title5",
+      "art-63",
+      "Artículo 63. Títulos habilitantes otorgados mediante un"
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title5",
+      "art-66",
+      "Artículo 66. Neutralidad tecnológica y de servicios en "
     ]
   ],
   "baremo": [
@@ -29983,6 +30223,30 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title3",
       "art-82",
       "Artículo 82. Sanciones por las infracciones tipificadas"
+    ],
+    [
+      "BOE-A-2013-13810",
+      "title1",
+      "art-3",
+      "Artículo 3. Requisitos para la asignación del nivel mín"
+    ],
+    [
+      "BOE-A-2013-13767",
+      "title7",
+      "art-24",
+      "Artículo 24. Retribución por acometidas."
+    ],
+    [
+      "BOE-A-2013-13767",
+      "title7",
+      "art-29",
+      "Artículo 29. Pagos por derechos de enganche, verificaci"
+    ],
+    [
+      "BOE-A-2013-13767",
+      "title7",
+      "art-30",
+      "Artículo 30. Pagos por estudios de acceso y conexión a "
     ]
   ],
   "barnices": [
@@ -30613,6 +30877,24 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title4",
       "art-13",
       "Artículo 13. Acceso a otros estudios."
+    ],
+    [
+      "BOE-A-2014-6008",
+      "title2",
+      "art-3",
+      "Artículo 3. Acceso a los estudios universitarios oficia"
+    ],
+    [
+      "BOE-A-2014-6008",
+      "title3",
+      "art-9",
+      "Artículo 9. Formas de admisión a las enseñanzas univers"
+    ],
+    [
+      "BOE-A-2014-6008",
+      "title3",
+      "art-10",
+      "Artículo 10. Procedimientos generales de admisión."
     ]
   ],
   "bachillerato": [
@@ -32947,6 +33229,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title8",
       "art-400",
       "Artículo 400. Concurrencia de acreedores."
+    ],
+    [
+      "BOE-A-2014-3329",
+      "title1",
+      "articulo-unico-modificacion-del-texto-refundido-de-la-ley-ge",
+      "Artículo único. Modificación del texto refundido de la "
     ]
   ],
   "baste": [
@@ -33295,6 +33583,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-hipotecaria-en-su-re",
       "Artículo primero. Modificación de la Ley Hipotecaria en"
+    ],
+    [
+      "BOE-A-2014-3251",
+      "title1",
+      "art-7",
+      "Artículo 7. Indicaciones facultativas para la categoría"
     ]
   ],
   "baile": [
@@ -34333,6 +34627,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title1",
       "art-2",
       "Artículo 2. Modificación del Real Decreto-ley 6/2012, d"
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title1",
+      "art-3",
+      "Artículo 3. Objetivos y principios de la Ley."
     ]
   ],
   "bajados": [
@@ -35749,6 +36049,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title5",
       "art-24",
       "Artículo 24. Menciones relativas al envejecimiento del "
+    ],
+    [
+      "BOE-A-2014-3251",
+      "title1",
+      "art-3",
+      "Artículo 3. Normas complementarias para la producción, "
     ]
   ],
   "banado": [
@@ -36143,6 +36449,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title1",
       "art-3",
       "Artículo 3. Zonas de navegación y categorías de diseño."
+    ],
+    [
+      "BOE-A-2013-13808",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "bahia": [
@@ -36315,6 +36627,24 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title3",
       "art-3",
       "Artículo 3. Bienes de dominio público marítimo-terrestr"
+    ],
+    [
+      "BOE-A-2014-1687",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2014-1687",
+      "title2",
+      "art-8",
+      "Artículo 8. Patrón Costero Polivalente."
+    ],
+    [
+      "BOE-A-2014-1687",
+      "title2",
+      "art-9",
+      "Artículo 9. Patrón local de pesca."
     ]
   ],
   "bajura": [
@@ -36323,6 +36653,24 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title9",
       "art-240",
       "Artículo 240. Cuota íntegra."
+    ],
+    [
+      "BOE-A-2014-747",
+      "title1",
+      "articulo-quinto-modificacion-del-texto-refundido-de-la-ley-d",
+      "Artículo quinto. Modificación del texto refundido de la"
+    ],
+    [
+      "BOE-A-2013-13808",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2013-13808",
+      "title1",
+      "art-16",
+      "Artículo 16. Simultáneo de funciones."
     ]
   ],
   "basuras": [
@@ -37195,6 +37543,18 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title5",
       "art-30",
       "Artículo 30. Sujetos responsables."
+    ],
+    [
+      "BOE-A-2014-6525",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación del guión y el estandarte de Su Ma"
+    ],
+    [
+      "BOE-A-2014-6525",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación del Reglamento."
     ]
   ],
   "balancin": [
@@ -37871,6 +38231,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title2",
       "art-25",
       "Artículo 25. Separación funcional obligatoria."
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title2",
+      "art-16",
+      "Artículo 16. Separación funcional obligatoria."
     ]
   ],
   "bastanteo": [
@@ -39923,6 +40289,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2014-4515",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "batido": [
@@ -40049,6 +40421,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title2",
       "art-6",
       "Artículo 6. Recepción en las Oficinas de Atención al Ci"
+    ],
+    [
+      "BOE-A-2014-2599",
+      "title2",
+      "art-4",
+      "Artículo 4. Emblemas y distintivos."
     ]
   ],
   "balancearse": [
@@ -41059,6 +41437,14 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title1",
       "art-7",
       "Artículo 7. Ayuda económica de acompañamiento."
+    ]
+  ],
+  "baldaquin": [
+    [
+      "BOE-A-2014-2599",
+      "title2",
+      "art-4",
+      "Artículo 4. Emblemas y distintivos."
     ]
   ]
 };

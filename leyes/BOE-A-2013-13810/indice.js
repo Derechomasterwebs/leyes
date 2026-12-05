@@ -1,0 +1,101 @@
+// Índice de artículos de BOE-A-2013-13810 agrupados por Título.
+window.BOE_INDICES = window.BOE_INDICES || {};
+window.BOE_INDICES["BOE-A-2013-13810"] = {
+  "idBoe": "BOE-A-2013-13810",
+  "titulo": "Real Decreto 1050/2013, de 27 de diciembre, por el que se regula el nivel mínimo de protección establecido en la Ley 39/2006, de 14 de diciembre, de Promoción de la Autonomía Personal y Atención a las personas en situación de dependencia.",
+  "rango": "Real Decreto",
+  "ambito": "Estatal",
+  "fechaDisposicion": "20131227",
+  "fechaPublicacion": "20131231",
+  "fechaVigencia": "20140101",
+  "fechaActualizacionBoe": "20251219T174539Z",
+  "estatusDerogacion": "",
+  "fechaDerogacion": "",
+  "estatusAnulacion": "",
+  "fechaAnulacion": "",
+  "vigenciaAgotada": "N",
+  "urlEli": "https://www.boe.es/eli/es/rd/2013/12/27/1050",
+  "actualizadoLocal": "2026-12-05",
+  "proximaVigenciaBoe": "",
+  "totalBloques": 1,
+  "articulos": [
+    {
+      "id": "art-1",
+      "titulo": "Artículo 1. Objeto.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2013-13810/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-2",
+      "titulo": "Artículo 2. Nivel mínimo de protección del Sistema para la Autonomía y Atención a la Dependencia.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2013-13810/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-3",
+      "titulo": "Artículo 3. Requisitos para la asignación del nivel mínimo de protección a las comunidades autónomas.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2013-13810/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-4",
+      "titulo": "Artículo 4. Asignación del nivel mínimo de protección a las comunidades autónomas.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2013-13810/title1.md",
+      "historial": true,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-5",
+      "titulo": "Artículo 5. Gestión, liquidación y pago del nivel mínimo de protección a las comunidades autónomas.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2013-13810/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-6",
+      "titulo": "Artículo 6. Acreditación de la aportación de las comunidades autónomas para la financiación del SAAD.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2013-13810/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    }
+  ]
+};

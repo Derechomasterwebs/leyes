@@ -25,6 +25,12 @@ window.BOE_SEARCH_SHARDS["sb"] = {
       "title5",
       "art-21",
       "Artículo 21. Requisito de acceso específico al ciclo in"
+    ],
+    [
+      "BOE-A-2014-458",
+      "title1",
+      "art-2",
+      "Artículo 2. Funciones."
     ]
   ],
   "sbsa": [

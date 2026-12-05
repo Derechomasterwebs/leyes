@@ -1019,6 +1019,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title9",
       "art-444",
       "Artículo 444. Navegabilidad del buque."
+    ],
+    [
+      "BOE-A-2014-1687",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "arsenales": [
@@ -1539,6 +1545,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title8",
       "art-103",
       "Artículo 103. Bases y tipos de cotización a la Segurida"
+    ],
+    [
+      "BOE-A-2014-3372",
+      "title2",
+      "art-6",
+      "Artículo 6. Facultades y deber de colaboración en la re"
     ]
   ],
   "areas": [
@@ -6293,6 +6305,24 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title10",
       "art-490",
       "Artículo 490. Contenido de la solicitud."
+    ],
+    [
+      "BOE-A-2014-1687",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2013-13808",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2013-13808",
+      "title1",
+      "art-8",
+      "Artículo 8. Contenido de las solicitudes."
     ]
   ],
   "armador": [
@@ -7177,6 +7207,18 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title9",
       "art-452",
       "Artículo 452. Subsidiariedad."
+    ],
+    [
+      "BOE-A-2014-1687",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2013-13808",
+      "title1",
+      "art-9",
+      "Artículo 9. Tramitación."
     ]
   ],
   "armadores": [
@@ -7611,6 +7653,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title7",
       "art-385",
       "Artículo 385. Sujetos responsables."
+    ],
+    [
+      "BOE-A-2013-13808",
+      "title1",
+      "art-7",
+      "Artículo 7. Iniciación del procedimiento."
     ]
   ],
   "armas": [
@@ -9509,6 +9557,30 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title4",
       "art-114",
       "Artículo 114. Modificación de la Ley 56/2003, de 16 de "
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title3",
+      "art-35",
+      "Artículo 35. Mecanismos de colaboración entre el Minist"
+    ],
+    [
+      "BOE-A-2014-1050",
+      "title1",
+      "art-4",
+      "Artículo 4. Reuniones por medios electrónicos."
+    ],
+    [
+      "BOE-A-2014-508",
+      "title4",
+      "art-10",
+      "Artículo 10. Organización y funcionamiento."
+    ],
+    [
+      "BOE-A-2013-13647",
+      "title3",
+      "art-14",
+      "Artículo 14. Información que deben proporcionar los med"
     ]
   ],
   "articula": [
@@ -10087,6 +10159,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title4",
       "art-47",
       "Artículo 47. Actuaciones sujetas a autorización."
+    ],
+    [
+      "BOE-A-2014-3251",
+      "title1",
+      "art-7",
+      "Artículo 7. Indicaciones facultativas para la categoría"
     ]
   ],
   "arbolado": [
@@ -15029,6 +15107,18 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title2",
       "art-11",
       "Artículo 11. Modificación de La Ley 10/2012, de 20 de n"
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title3",
+      "art-55",
+      "Artículo 55. Resolución de controversias."
+    ],
+    [
+      "BOE-A-2014-3329",
+      "title1",
+      "articulo-unico-modificacion-del-texto-refundido-de-la-ley-ge",
+      "Artículo único. Modificación del texto refundido de la "
     ]
   ],
   "archivados": [
@@ -19241,6 +19331,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title3",
       "art-19",
       "Artículo 19. Oferta de Empleo Público u otro instrument"
+    ],
+    [
+      "BOE-A-2014-3372",
+      "title2",
+      "art-6",
+      "Artículo 6. Facultades y deber de colaboración en la re"
     ]
   ],
   "aras": [
@@ -19903,6 +19999,18 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title2",
       "art-15",
       "Artículo 15. Módulo económico de distribución de fondos"
+    ],
+    [
+      "BOE-A-2013-13647",
+      "title3",
+      "art-15",
+      "Artículo 15. Alta en el Registro y comprobación de dato"
+    ],
+    [
+      "BOE-A-2013-13647",
+      "title3",
+      "art-22",
+      "Artículo 22. Alta y baja en el Registro de Mediadores e"
     ]
   ],
   "arancel": [
@@ -24325,6 +24433,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-organica-1-1996-de-1",
       "Artículo primero. Modificación de la Ley Orgánica 1/199"
+    ],
+    [
+      "BOE-A-2013-13726",
+      "title1",
+      "art-1",
+      "Artículo 1. Ámbito de aplicación."
     ]
   ],
   "articulado": [
@@ -25379,6 +25493,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-5",
       "Artículo 5. Modificación de la Ley 38/1992, de 28 de di"
+    ],
+    [
+      "BOE-A-2013-13808",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "archiveros": [
@@ -28919,6 +29039,24 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title5",
       "art-19",
       "Artículo 19. Organismos designados."
+    ],
+    [
+      "BOE-A-2014-5399",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2014-5399",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2014-1054",
+      "title1",
+      "art-3",
+      "Artículo 3. Disposiciones generales sobre la competenci"
     ]
   ],
   "armadas": [
@@ -30147,6 +30285,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-1",
       "Artículo 1. Modificación del texto refundido de la Ley "
+    ],
+    [
+      "BOE-A-2014-458",
+      "title2",
+      "art-12",
+      "Artículo 12. Aprobación y publicación del listado de em"
     ]
   ],
   "armamento": [
@@ -30587,6 +30731,24 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title2",
       "art-15",
       "Artículo 15. Peculiaridades en la conducción de vehícul"
+    ],
+    [
+      "BOE-A-2014-1525",
+      "title1",
+      "art-2",
+      "Artículo 2. Composición y funcionamiento."
+    ],
+    [
+      "BOE-A-2014-876",
+      "title1",
+      "art-3",
+      "Artículo 3. Condiciones del contrato entre Gobiernos."
+    ],
+    [
+      "BOE-A-2014-876",
+      "title1",
+      "art-6",
+      "Artículo 6. Programas de armamento y material."
     ]
   ],
   "aritmetico": [
@@ -30727,6 +30889,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title4",
       "art-53",
       "Artículo 53. La Asamblea. Composición."
+    ],
+    [
+      "BOE-A-2014-3376",
+      "title3",
+      "art-9",
+      "Artículo 9. Determinación del coste de producción de la"
     ]
   ],
   "arbitraran": [
@@ -31691,6 +31859,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-19-1994-de-6-de-julio-",
       "Artículo único. Modificación de la Ley 19/1994, de 6 de"
+    ],
+    [
+      "BOE-A-2014-6008",
+      "title4",
+      "art-12",
+      "Artículo 12. Prueba de acceso a la universidad para may"
     ]
   ],
   "art": [
@@ -32859,6 +33033,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title4",
       "art-78",
       "Artículo 78. Consultas sobre la transmisión de una reso"
+    ],
+    [
+      "BOE-A-2013-13723",
+      "title3",
+      "art-39",
+      "Artículo 39. Composición del patronato."
     ]
   ],
   "arte": [
@@ -34235,6 +34415,30 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title2",
       "art-19",
       "Artículo 19. Liquidación y pago."
+    ],
+    [
+      "BOE-A-2014-6008",
+      "title4",
+      "art-14",
+      "Artículo 14. Calificación de la prueba de acceso para m"
+    ],
+    [
+      "BOE-A-2014-6008",
+      "title4",
+      "art-19",
+      "Artículo 19. Calificación de la prueba de acceso para m"
+    ],
+    [
+      "BOE-A-2014-3376",
+      "title3",
+      "art-10-bis",
+      "Artículo 10 bis. Determinación del coste de la energía "
+    ],
+    [
+      "BOE-A-2013-13617",
+      "title2",
+      "art-7",
+      "Artículo 7. Modificación del texto refundido de la Ley "
     ]
   ],
   "arriendo": [
@@ -35939,6 +36143,24 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title3",
       "art-4",
       "Artículo 4. Miembros del Colegio."
+    ],
+    [
+      "BOE-A-2014-6275",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2014-6008",
+      "title2",
+      "art-3",
+      "Artículo 3. Acceso a los estudios universitarios oficia"
+    ],
+    [
+      "BOE-A-2014-6008",
+      "title3",
+      "art-9",
+      "Artículo 9. Formas de admisión a las enseñanzas univers"
     ]
   ],
   "arrendamientos": [
@@ -38319,6 +38541,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title2",
       "art-4",
       "Artículo 4. Requisitos generales."
+    ],
+    [
+      "BOE-A-2014-3251",
+      "title1",
+      "art-8",
+      "Artículo 8. Indicaciones facultativas para las bebidas "
     ]
   ],
   "arquitectos": [
@@ -39247,6 +39475,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-19-1994-de-6-de-julio-",
       "Artículo único. Modificación de la Ley 19/1994, de 6 de"
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title3",
+      "art-45",
+      "Artículo 45. Infraestructuras comunes y redes de comuni"
     ]
   ],
   "armarios": [
@@ -39399,6 +39633,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-13",
       "Artículo 13. Otros requisitos que deben cumplirse duran"
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title3",
+      "art-37",
+      "Artículo 37. Acceso a las infraestructuras susceptibles"
     ]
   ],
   "arrienden": [
@@ -40503,6 +40743,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title5",
       "art-81",
       "Artículo 81. Publicidad."
+    ],
+    [
+      "BOE-A-2014-7069",
+      "title1",
+      "art-2",
+      "Artículo 2. Asignaturas que constituyen el currículo."
     ]
   ],
   "arco": [
@@ -41511,6 +41757,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title2",
       "art-53",
       "Artículo 53. Modificación de la Ley 21/2003, de 7 de ju"
+    ],
+    [
+      "BOE-A-2014-6525",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación del Reglamento."
     ]
   ],
   "archivado": [
@@ -42823,6 +43075,18 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title2",
       "art-3",
       "Artículo 3. Funciones."
+    ],
+    [
+      "BOE-A-2014-747",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-39-2003-de-17-de-nov",
+      "Artículo primero. Modificación de la Ley 39/2003, de 17"
+    ],
+    [
+      "BOE-A-2014-458",
+      "title1",
+      "art-2",
+      "Artículo 2. Funciones."
     ]
   ],
   "aragones": [
@@ -45063,6 +45327,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-2",
       "Artículo 2. Modificación del Real Decreto-ley 6/2012, d"
+    ],
+    [
+      "BOE-A-2013-13727",
+      "title7",
+      "art-42",
+      "Artículo 42. Aplicación de resultados."
     ]
   ],
   "arroyos": [
@@ -47733,6 +48003,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title17",
       "art-2-13",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2013-13808",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "arboladas": [
@@ -48159,6 +48435,24 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-7",
       "Artículo 7. Materias primas e ingredientes facultativos"
+    ],
+    [
+      "BOE-A-2014-4515",
+      "title1",
+      "art-3",
+      "Artículo 3. Tipos de yogur y denominaciones."
+    ],
+    [
+      "BOE-A-2014-4515",
+      "title1",
+      "art-4",
+      "Artículo 4. Materias primas."
+    ],
+    [
+      "BOE-A-2014-4515",
+      "title1",
+      "art-5",
+      "Artículo 5. Adiciones esenciales y facultativas."
     ]
   ],
   "arrendadas": [
@@ -48825,6 +49119,24 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title7",
       "art-219",
       "Artículo 219. Acción pública."
+    ],
+    [
+      "BOE-A-2014-6277",
+      "title2",
+      "art-9",
+      "Artículo 9. Procedimiento de autorización."
+    ],
+    [
+      "BOE-A-2013-13647",
+      "title3",
+      "art-15",
+      "Artículo 15. Alta en el Registro y comprobación de dato"
+    ],
+    [
+      "BOE-A-2013-13647",
+      "title3",
+      "art-22",
+      "Artículo 22. Alta y baja en el Registro de Mediadores e"
     ]
   ],
   "argumentar": [
@@ -49015,6 +49327,18 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title3",
       "art-8",
       "Artículo 8. Procedimiento de actualización del catálogo"
+    ],
+    [
+      "BOE-A-2013-13647",
+      "title5",
+      "art-30",
+      "Artículo 30. Ámbito del procedimiento simplificado de m"
+    ],
+    [
+      "BOE-A-2013-13647",
+      "title5",
+      "art-33",
+      "Artículo 33. Formularios."
     ]
   ],
   "articulo134": [
@@ -50445,6 +50769,24 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-5",
       "Artículo 5. Otros ingredientes."
+    ],
+    [
+      "BOE-A-2014-4515",
+      "title1",
+      "art-3",
+      "Artículo 3. Tipos de yogur y denominaciones."
+    ],
+    [
+      "BOE-A-2014-4515",
+      "title1",
+      "art-4",
+      "Artículo 4. Materias primas."
+    ],
+    [
+      "BOE-A-2014-4515",
+      "title1",
+      "art-5",
+      "Artículo 5. Adiciones esenciales y facultativas."
     ]
   ],
   "arbitre": [
@@ -50741,6 +51083,30 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title3",
       "art-14",
       "Artículo 14. Requisitos."
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title2",
+      "art-7",
+      "Artículo 7. Registro de operadores."
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title2",
+      "art-22",
+      "Artículo 22. Números armonizados para los servicios arm"
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title4",
+      "art-58",
+      "Artículo 58. Reconocimiento mutuo."
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title5",
+      "art-62",
+      "Artículo 62. Títulos habilitantes para el uso del domin"
     ]
   ],
   "arquitectonica": [
@@ -52867,6 +53233,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-43-2003-de-21-de-novie",
       "Artículo único. Modificación de la Ley 43/2003, de 21 d"
+    ],
+    [
+      "BOE-A-2014-3251",
+      "title1",
+      "art-7",
+      "Artículo 7. Indicaciones facultativas para la categoría"
     ]
   ],
   "armino": [
@@ -53385,6 +53757,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title11",
       "art-504",
       "Artículo 504. Acreditación de las incidencias."
+    ],
+    [
+      "BOE-A-2014-1687",
+      "title6",
+      "art-25",
+      "Artículo 25. Normas generales para el reconocimiento de"
     ]
   ],
   "argelia": [
@@ -53595,6 +53973,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title2",
       "art-6",
       "Artículo 6. Requisitos para solicitar los reconocimient"
+    ],
+    [
+      "BOE-A-2014-1687",
+      "title4",
+      "art-15",
+      "Artículo 15. Formación a bordo."
     ]
   ],
   "aritmeticamente": [
@@ -54723,6 +55107,30 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-7",
       "Artículo 7. Etiquetado de estuches y embalajes de huevo"
+    ],
+    [
+      "BOE-A-2014-4515",
+      "title1",
+      "art-4",
+      "Artículo 4. Materias primas."
+    ],
+    [
+      "BOE-A-2014-4515",
+      "title1",
+      "art-5",
+      "Artículo 5. Adiciones esenciales y facultativas."
+    ],
+    [
+      "BOE-A-2014-4515",
+      "title1",
+      "art-6",
+      "Artículo 6. Factores esenciales de composición y calida"
+    ],
+    [
+      "BOE-A-2014-4515",
+      "title1",
+      "art-7",
+      "Artículo 7. Etiquetado."
     ]
   ],
   "arrumbadores": [
@@ -56785,6 +57193,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title4",
       "art-30",
       "Artículo 30. Inicio de la inspección."
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title2",
+      "art-5",
+      "Artículo 5. Principios aplicables."
     ]
   ],
   "arquetas": [
@@ -57463,6 +57877,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2014-4515",
+      "title1",
+      "art-7",
+      "Artículo 7. Etiquetado."
     ]
   ],
   "arts": [
@@ -59891,6 +60311,18 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-11",
       "Artículo 11. Etiquetado."
+    ],
+    [
+      "BOE-A-2014-4515",
+      "title1",
+      "art-3",
+      "Artículo 3. Tipos de yogur y denominaciones."
+    ],
+    [
+      "BOE-A-2014-3251",
+      "title1",
+      "art-7",
+      "Artículo 7. Indicaciones facultativas para la categoría"
     ]
   ],
   "arrugadas": [
@@ -60305,6 +60737,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-2",
       "Artículo 2. Modificación del Reglamento."
+    ],
+    [
+      "BOE-A-2014-6525",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación del Reglamento."
     ]
   ],
   "arbolados": [
@@ -60343,6 +60781,14 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-5",
       "Artículo 5. Amortización de Notarías."
+    ]
+  ],
+  "arrak": [
+    [
+      "BOE-A-2014-3251",
+      "title1",
+      "art-8",
+      "Artículo 8. Indicaciones facultativas para las bebidas "
     ]
   ]
 };

@@ -9215,6 +9215,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title4",
       "art-85",
       "Artículo 85. Denegación del reconocimiento y la ejecuci"
+    ],
+    [
+      "BOE-A-2013-13767",
+      "title2",
+      "art-9",
+      "Artículo 9. Herramientas regulatorias para el cálculo d"
     ]
   ],
   "ejercitar": [
@@ -13227,6 +13233,18 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title4",
       "art-114",
       "Artículo 114. Modificación de la Ley 56/2003, de 16 de "
+    ],
+    [
+      "BOE-A-2014-1687",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2013-13808",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "ejecutiva": [
@@ -25135,6 +25153,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title6",
       "art-335",
       "Artículo 335. Aplicación del régimen de responsabilidad"
+    ],
+    [
+      "BOE-A-2014-3329",
+      "title1",
+      "articulo-unico-modificacion-del-texto-refundido-de-la-ley-ge",
+      "Artículo único. Modificación del texto refundido de la "
     ]
   ],
   "ejemplo": [
@@ -27241,6 +27265,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title1",
       "art-10",
       "Artículo 10. Transmisión «mortis causa» de acciones o p"
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title5",
+      "art-65",
+      "Artículo 65. Protección activa del dominio público radi"
     ]
   ],
   "ejecutoriedad": [
@@ -32453,6 +32483,18 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title6",
       "art-330",
       "Artículo 330. Obligaciones."
+    ],
+    [
+      "BOE-A-2014-6084",
+      "title2",
+      "art-18",
+      "Artículo 18. Empresas instaladoras para instalaciones d"
+    ],
+    [
+      "BOE-A-2014-1050",
+      "title1",
+      "art-9",
+      "Artículo 9. Naturaleza y ejecución de las resoluciones."
     ]
   ],
   "ejecutarlas": [
@@ -34045,6 +34087,24 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title4",
       "art-93",
       "Artículo 93. Funciones del fichero."
+    ],
+    [
+      "BOE-A-2014-1050",
+      "title1",
+      "art-9",
+      "Artículo 9. Naturaleza y ejecución de las resoluciones."
+    ],
+    [
+      "BOE-A-2013-13810",
+      "title1",
+      "art-6",
+      "Artículo 6. Acreditación de la aportación de las comuni"
+    ],
+    [
+      "BOE-A-2013-13767",
+      "title7",
+      "art-25",
+      "Artículo 25. Criterios para la determinación de los pag"
     ]
   ],
   "ejercitadas": [
@@ -36681,6 +36741,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title1",
       "articulo-tercero-modificacion-del-texto-refundido-de-la-ley-",
       "Artículo tercero. Modificación del Texto Refundido de l"
+    ],
+    [
+      "BOE-A-2014-3329",
+      "title1",
+      "articulo-unico-modificacion-del-texto-refundido-de-la-ley-ge",
+      "Artículo único. Modificación del texto refundido de la "
     ]
   ],
   "ejercitase": [
@@ -38519,6 +38585,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title1",
       "art-10",
       "Artículo 10. Tutorías y requisitos para ejercerlas."
+    ],
+    [
+      "BOE-A-2014-508",
+      "title4",
+      "art-14",
+      "Artículo 14. Director de Coordinación."
     ]
   ],
   "ejecutor": [
@@ -38563,6 +38635,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title4",
       "art-21",
       "Artículo 21. Competencias del Secretario."
+    ],
+    [
+      "BOE-A-2014-2599",
+      "title4",
+      "art-21",
+      "Artículo 21. Secretaría General."
     ]
   ],
   "ejecutores": [
@@ -38711,6 +38789,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title7",
       "art-51",
       "Artículo 51."
+    ],
+    [
+      "BOE-A-2014-3329",
+      "title1",
+      "articulo-unico-modificacion-del-texto-refundido-de-la-ley-ge",
+      "Artículo único. Modificación del texto refundido de la "
     ]
   ],
   "ejercitables": [
@@ -39649,6 +39733,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title1",
       "art-10",
       "Artículo 10. Competencias específicas en materia de mod"
+    ],
+    [
+      "BOE-A-2014-3673",
+      "title1",
+      "art-4",
+      "Artículo 4. Competencias."
     ]
   ],
   "ejercieren": [

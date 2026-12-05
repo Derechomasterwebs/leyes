@@ -304,5 +304,13 @@ window.BOE_SEARCH_SHARDS["ia"] = {
       "art-81",
       "Artículo 81. Cesión de rendimientos recaudatorios del I"
     ]
+  ],
+  "iaomn": [
+    [
+      "BOE-A-2013-13767",
+      "title3",
+      "art-11",
+      "Artículo 11. Cálculo de la retribución base."
+    ]
   ]
 };

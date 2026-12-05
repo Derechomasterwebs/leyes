@@ -481,6 +481,30 @@ window.BOE_SEARCH_SHARDS["dn"] = {
       "title4",
       "art-111",
       "Artículo 111. Creación de un fichero de datos de caráct"
+    ],
+    [
+      "BOE-A-2014-6277",
+      "title2",
+      "art-5",
+      "Artículo 5. Solicitudes de autorización de uso."
+    ],
+    [
+      "BOE-A-2014-1054",
+      "title1",
+      "art-3",
+      "Artículo 3. Disposiciones generales sobre la competenci"
+    ],
+    [
+      "BOE-A-2014-1054",
+      "title1",
+      "art-9-bis",
+      "Artículo 9 bis. Registro de permanencia de los animales"
+    ],
+    [
+      "BOE-A-2013-13722",
+      "title3",
+      "art-5",
+      "Artículo 5. Formato de las facturas electrónicas y su f"
     ]
   ],
   "dnsh": [

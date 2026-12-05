@@ -3783,6 +3783,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-37-2007-de-16-de-novie",
       "Artículo único. Modificación de la Ley 37/2007, de 16 d"
+    ],
+    [
+      "BOE-A-2014-3329",
+      "title1",
+      "articulo-unico-modificacion-del-texto-refundido-de-la-ley-ge",
+      "Artículo único. Modificación del texto refundido de la "
     ]
   ],
   "anchura": [
@@ -8085,6 +8091,18 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title3",
       "art-11",
       "Artículo 11. Derechos de los colegiados."
+    ],
+    [
+      "BOE-A-2014-6084",
+      "title2",
+      "art-12",
+      "Artículo 12. Proyecto de las instalaciones."
+    ],
+    [
+      "BOE-A-2014-747",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-39-2003-de-17-de-nov",
+      "Artículo primero. Modificación de la Ley 39/2003, de 17"
     ]
   ],
   "anuales": [
@@ -10691,6 +10709,18 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title2",
       "art-2",
       "Artículo 2. Extinción de la concesión «Castor»."
+    ],
+    [
+      "BOE-A-2014-3329",
+      "title1",
+      "articulo-unico-modificacion-del-texto-refundido-de-la-ley-ge",
+      "Artículo único. Modificación del texto refundido de la "
+    ],
+    [
+      "BOE-A-2013-13767",
+      "title2",
+      "art-8",
+      "Artículo 8. Criterios generales de redes."
     ]
   ],
   "anteproyecto": [
@@ -18197,6 +18227,24 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title2",
       "art-7",
       "Artículo 7. Seguimiento del periodo medio de pago a pro"
+    ],
+    [
+      "BOE-A-2014-3673",
+      "title3",
+      "art-13",
+      "Artículo 13. Informe del análisis de las quejas."
+    ],
+    [
+      "BOE-A-2014-3372",
+      "title2",
+      "art-5",
+      "Artículo 5. Programación y evaluación externa."
+    ],
+    [
+      "BOE-A-2014-458",
+      "title1",
+      "art-2",
+      "Artículo 2. Funciones."
     ]
   ],
   "anticipar": [
@@ -21519,6 +21567,18 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title4",
       "art-170",
       "Artículo 170. Detención de buques extranjeros."
+    ],
+    [
+      "BOE-A-2014-1687",
+      "title7",
+      "art-29",
+      "Artículo 29. Inspección de buques pesqueros con pabelló"
+    ],
+    [
+      "BOE-A-2014-508",
+      "title6",
+      "art-22",
+      "Artículo 22. Subcomités de Seguimiento del uso de franj"
     ]
   ],
   "anuncios": [
@@ -23843,6 +23903,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title2",
       "art-15",
       "Artículo 15. Solicitud de adhesión de entidades religio"
+    ],
+    [
+      "BOE-A-2013-13722",
+      "title4",
+      "art-10",
+      "Artículo 10. Actuaciones del órgano competente en mater"
     ]
   ],
   "anuncio": [
@@ -25109,6 +25175,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-3-2013-de-20-",
       "Artículo único. Modificación de la Ley Orgánica 3/2013,"
+    ],
+    [
+      "BOE-A-2014-1687",
+      "title5",
+      "art-22",
+      "Artículo 22. Registro de profesionales del sector pesqu"
     ]
   ],
   "aneca": [
@@ -32173,6 +32245,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title4",
       "art-17",
       "Artículo 17. Cuantía de la indemnización."
+    ],
+    [
+      "BOE-A-2014-3251",
+      "title1",
+      "art-7",
+      "Artículo 7. Indicaciones facultativas para la categoría"
     ]
   ],
   "anulabilidad": [
@@ -32343,6 +32421,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title5",
       "art-49",
       "Artículo 49. Nulidad y anulabilidad de los actos de las"
+    ],
+    [
+      "BOE-A-2014-3329",
+      "title1",
+      "articulo-unico-modificacion-del-texto-refundido-de-la-ley-ge",
+      "Artículo único. Modificación del texto refundido de la "
     ]
   ],
   "aneja": [
@@ -32489,6 +32573,18 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title3",
       "art-12",
       "Artículo 12. Secretario general."
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title5",
+      "art-62",
+      "Artículo 62. Títulos habilitantes para el uso del domin"
+    ],
+    [
+      "BOE-A-2013-13808",
+      "title1",
+      "art-9",
+      "Artículo 9. Tramitación."
     ]
   ],
   "analogica": [
@@ -32545,6 +32641,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title6",
       "art-77",
       "Artículo 77. Cuantificación de la tasa por reserva del "
+    ],
+    [
+      "BOE-A-2014-876",
+      "title1",
+      "art-7",
+      "Artículo 7. Control económico-financiero."
     ]
   ],
   "anormal": [
@@ -32841,6 +32943,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title1",
+      "art-4",
+      "Artículo 4. Servicios de telecomunicaciones para la def"
     ]
   ],
   "anualidades": [
@@ -33737,6 +33845,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title3",
       "art-66",
       "Artículo 66. Costes del sistema gasista reconocidos par"
+    ],
+    [
+      "BOE-A-2014-834",
+      "title8",
+      "art-20",
+      "Artículo 20. Medio propio instrumental y servicio técni"
     ]
   ],
   "antecedentes": [
@@ -34785,6 +34899,18 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title2",
       "art-8",
       "Artículo 8. Acreditación de los requisitos exigidos en "
+    ],
+    [
+      "BOE-A-2014-3376",
+      "title3",
+      "art-7",
+      "Artículo 7. Estructura general de los precios voluntari"
+    ],
+    [
+      "BOE-A-2014-3376",
+      "title7",
+      "art-24",
+      "Artículo 24. Metodología para la fijación de la retribu"
     ]
   ],
   "analogas": [
@@ -38249,6 +38375,24 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-7",
       "Artículo 7. Modificación de la Ley 1/2004, de 21 de dic"
+    ],
+    [
+      "BOE-A-2014-747",
+      "title1",
+      "articulo-tercero-modificacion-de-la-ley-21-2003-de-7-de-juli",
+      "Artículo tercero. Modificación de la Ley 21/2003, de 7 "
+    ],
+    [
+      "BOE-A-2014-747",
+      "title1",
+      "articulo-cuarto-modificacion-de-la-ley-17-2012-de-27-de-dici",
+      "Artículo cuarto. Modificación de la Ley 17/2012, de 27 "
+    ],
+    [
+      "BOE-A-2014-747",
+      "title1",
+      "articulo-noveno-modificacion-de-la-ley-37-1992-de-28-de-dici",
+      "Artículo noveno. Modificación de la Ley 37/1992, de 28 "
     ]
   ],
   "andenes": [
@@ -40707,6 +40851,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-10",
       "Artículo 10. Dirección del Museo."
+    ],
+    [
+      "BOE-A-2013-13727",
+      "title4",
+      "art-15",
+      "Artículo 15. El Consejo de Administración."
     ]
   ],
   "analoga": [
@@ -42911,6 +43061,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title3",
       "art-17",
       "Artículo 17. Operaciones sobre cédulas y bonos de inter"
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title3",
+      "art-47",
+      "Artículo 47. Derechos específicos de los usuarios final"
     ]
   ],
   "analogo": [
@@ -44875,6 +45031,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title3",
       "art-18",
       "Artículo 18. Cumplimentación de las tarjetas ITV."
+    ],
+    [
+      "BOE-A-2014-747",
+      "title1",
+      "articulo-septimo-modificacion-del-texto-refundido-de-la-ley-",
+      "Artículo séptimo. Modificación del texto refundido de l"
     ]
   ],
   "anonimas": [
@@ -47439,6 +47601,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title3",
       "art-96",
       "Artículo 96. Régimen de las garantías reales en caso de"
+    ],
+    [
+      "BOE-A-2013-13808",
+      "title1",
+      "art-21",
+      "Artículo 21. Reglas especiales para actividades pesquer"
     ]
   ],
   "anejas": [
@@ -48885,6 +49053,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title3",
       "art-11",
       "Artículo 11. Listas de establecimientos."
+    ],
+    [
+      "BOE-A-2014-6084",
+      "title2",
+      "art-9",
+      "Artículo 9. Accidentes."
     ]
   ],
   "analizadas": [
@@ -49151,6 +49325,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-3-2013-de-20-",
       "Artículo único. Modificación de la Ley Orgánica 3/2013,"
+    ],
+    [
+      "BOE-A-2014-3673",
+      "title2",
+      "art-7",
+      "Artículo 7. Estudio de iniciativas."
     ]
   ],
   "antieconomica": [
@@ -51127,6 +51307,24 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title3",
       "art-10",
       "Artículo 10. Procedimiento de cuantificación de importe"
+    ],
+    [
+      "BOE-A-2014-6084",
+      "title2",
+      "art-8",
+      "Artículo 8. Normas de obligado cumplimiento."
+    ],
+    [
+      "BOE-A-2014-876",
+      "title1",
+      "art-5",
+      "Artículo 5. Cuentas de situación de fondos destinadas a"
+    ],
+    [
+      "BOE-A-2013-13647",
+      "title3",
+      "art-19",
+      "Artículo 19. Remisión a la Agencia «Boletín Oficial del"
     ]
   ],
   "anormales": [
@@ -51387,6 +51585,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-4",
       "Artículo 4. Evaluación de peligros de accidente grave p"
+    ],
+    [
+      "BOE-A-2014-6084",
+      "title2",
+      "art-5",
+      "Artículo 5. Compatibilidad con otras instalaciones."
     ]
   ],
   "anadirse": [
@@ -52473,6 +52677,18 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-6-1985-de-1-d",
       "Artículo único. Modificación de la Ley Orgánica 6/1985,"
+    ],
+    [
+      "BOE-A-2014-6008",
+      "title4",
+      "art-15",
+      "Artículo 15. Comisión organizadora de la prueba de acce"
+    ],
+    [
+      "BOE-A-2014-6008",
+      "title4",
+      "art-20",
+      "Artículo 20. Comisión organizadora de la prueba de acce"
     ]
   ],
   "anualizado": [
@@ -52831,6 +53047,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title8",
       "art-40",
       "Artículo 40. Constitución, autorización y funcionamient"
+    ],
+    [
+      "BOE-A-2014-3673",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "antiguedades": [
@@ -53121,6 +53343,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title2",
       "art-20",
       "Artículo 20. Ausencia de control de la doble tipificaci"
+    ],
+    [
+      "BOE-A-2014-747",
+      "title1",
+      "articulo-noveno-modificacion-de-la-ley-37-1992-de-28-de-dici",
+      "Artículo noveno. Modificación de la Ley 37/1992, de 28 "
     ]
   ],
   "anuarios": [
@@ -54079,6 +54307,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title2",
       "art-14",
       "Artículo 14. Procedimiento de catalogación de artículos"
+    ],
+    [
+      "BOE-A-2014-3372",
+      "title3",
+      "art-18",
+      "Artículo 18. Informe sobre los Presupuestos iniciales d"
     ]
   ],
   "anadidos": [
@@ -54255,6 +54489,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-4",
       "Artículo 4. Productos."
+    ],
+    [
+      "BOE-A-2014-4515",
+      "title1",
+      "art-3",
+      "Artículo 3. Tipos de yogur y denominaciones."
     ]
   ],
   "anticonceptivos": [
@@ -54727,6 +54967,18 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title6",
       "art-324",
       "Artículo 324. Actuación como transitario."
+    ],
+    [
+      "BOE-A-2014-6275",
+      "title3",
+      "art-7",
+      "Artículo 7. Estudios comprendidos."
+    ],
+    [
+      "BOE-A-2014-6275",
+      "title4",
+      "art-8",
+      "Artículo 8. Umbrales de renta familiar."
     ]
   ],
   "anatomia": [
@@ -55857,6 +56109,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title2",
       "art-41",
       "Artículo 41. Acceso a la información."
+    ],
+    [
+      "BOE-A-2014-3372",
+      "title7",
+      "art-45",
+      "Artículo 45. Contabilidad de la Autoridad Independiente"
     ]
   ],
   "angulo": [
@@ -57431,6 +57689,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title5",
       "art-26",
       "Artículo 26. Venta del negocio de la entidad."
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title3",
+      "art-54",
+      "Artículo 54. Transparencia y publicación de información"
     ]
   ],
   "andalucia": [
@@ -58739,6 +59003,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2014-2599",
+      "title3",
+      "art-8",
+      "Artículo 8. Académicos y Académicas supernumerarios."
     ]
   ],
   "anuncie": [
@@ -60189,6 +60459,24 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title5",
       "art-298",
       "Artículo 298. Régimen de responsabilidad."
+    ],
+    [
+      "BOE-A-2014-6436",
+      "title1",
+      "art-6",
+      "Artículo 6. Registro de movimientos."
+    ],
+    [
+      "BOE-A-2014-1687",
+      "title7",
+      "art-30",
+      "Artículo 30. Prevención del fraude y las malas práctica"
+    ],
+    [
+      "BOE-A-2013-13726",
+      "title1",
+      "art-3",
+      "Artículo 3. Reserva de Competencias."
     ]
   ],
   "ancianidad": [
@@ -60559,6 +60847,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title6",
       "art-66",
       "Artículo 66. Tasa por reserva del dominio público radio"
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title3",
+      "art-25",
+      "Artículo 25. Concepto y ámbito de aplicación."
     ]
   ],
   "analizando": [
@@ -63257,6 +63551,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title8",
       "art-14",
       "Artículo 14. Equiparación a efectos de las contingencia"
+    ],
+    [
+      "BOE-A-2013-13808",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "anclados": [
@@ -65103,6 +65403,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title5",
       "art-88",
       "Artículo 88. Documentos a aportar con el proyecto básic"
+    ],
+    [
+      "BOE-A-2014-6525",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación del Reglamento."
     ]
   ],
   "anclajes": [
@@ -66559,6 +66865,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title2",
       "art-6",
       "Artículo 6. Comunicación de los resultados. Plazos y ef"
+    ],
+    [
+      "BOE-A-2014-7065",
+      "title2",
+      "art-7",
+      "Artículo 7. Donación y obtención de células y tejidos e"
     ]
   ],
   "anestesia": [
@@ -68303,6 +68615,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title3",
       "articulo-quinto-modificacion-del-real-decreto-ley-9-2014-de-",
       "Artículo quinto. Modificación del Real Decreto-ley 9/20"
+    ],
+    [
+      "BOE-A-2014-7065",
+      "title5",
+      "art-34-ter",
+      "Artículo 34 ter. Actuaciones de las autoridades compete"
     ]
   ],
   "anonimos": [
@@ -68377,6 +68695,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title2",
       "art-5",
       "Artículo 5. Consentimiento informado y protección de lo"
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title3",
+      "art-48",
+      "Artículo 48. Derecho a la protección de datos personale"
     ]
   ],
   "anglosajon": [
@@ -69545,6 +69869,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-7",
       "Artículo 7. Diseño y personalización gráfica."
+    ],
+    [
+      "BOE-A-2014-2599",
+      "title2",
+      "art-4",
+      "Artículo 4. Emblemas y distintivos."
     ]
   ],
   "anotandolo": [
@@ -70665,6 +70995,18 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title3",
       "art-32",
       "Artículo 32. Plan de apoyo psicológico."
+    ],
+    [
+      "BOE-A-2014-1054",
+      "title1",
+      "art-3",
+      "Artículo 3. Disposiciones generales sobre la competenci"
+    ],
+    [
+      "BOE-A-2014-1054",
+      "title1",
+      "art-9-bis",
+      "Artículo 9 bis. Registro de permanencia de los animales"
     ]
   ],
   "anfibios": [
@@ -71569,6 +71911,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-16",
       "Artículo 16. Derogación parcial de la Reglamentación Es"
+    ],
+    [
+      "BOE-A-2014-3251",
+      "title1",
+      "art-6",
+      "Artículo 6. Indicaciones facultativas para las categorí"
     ]
   ],
   "anotarla": [
@@ -71729,6 +72077,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title5",
       "art-97",
       "Artículo 97. Reglas de aplicación del perjuicio psicofí"
+    ],
+    [
+      "BOE-A-2014-5738",
+      "title2",
+      "art-7",
+      "Artículo 7. Elección de los miembros del Comité Científ"
     ]
   ],
   "antiglicoproteina": [
@@ -73041,6 +73395,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title7",
       "art-26",
       "Artículo 26. Aplicación de los fondos."
+    ],
+    [
+      "BOE-A-2014-2599",
+      "title7",
+      "art-37",
+      "Artículo 37. Publicaciones."
     ]
   ],
   "antipanico": [
@@ -73089,6 +73449,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title7",
       "art-26",
       "Artículo 26. Publicaciones."
+    ],
+    [
+      "BOE-A-2014-2599",
+      "title7",
+      "art-37",
+      "Artículo 37. Publicaciones."
     ]
   ],
   "antieconomico": [
@@ -74105,6 +74471,30 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-7",
       "Artículo 7. Instalación de despachos."
+    ]
+  ],
+  "anisette": [
+    [
+      "BOE-A-2014-3251",
+      "title1",
+      "art-5",
+      "Artículo 5. Indicaciones facultativas para la categoría"
+    ]
+  ],
+  "anisadas": [
+    [
+      "BOE-A-2014-3251",
+      "title1",
+      "art-5",
+      "Artículo 5. Indicaciones facultativas para la categoría"
+    ]
+  ],
+  "anisada": [
+    [
+      "BOE-A-2014-3251",
+      "title1",
+      "art-5",
+      "Artículo 5. Indicaciones facultativas para la categoría"
     ]
   ]
 };

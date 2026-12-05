@@ -19587,6 +19587,36 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title2",
       "art-53",
       "Artículo 53. Modificación de la Ley 21/2003, de 7 de ju"
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title5",
+      "art-65",
+      "Artículo 65. Protección activa del dominio público radi"
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title8",
+      "art-79",
+      "Artículo 79. Sanciones."
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title8",
+      "art-84",
+      "Artículo 84. Competencias sancionadoras."
+    ],
+    [
+      "BOE-A-2013-13809",
+      "title2",
+      "art-5",
+      "Artículo 5. Funciones de los organismos públicos superv"
+    ],
+    [
+      "BOE-A-2013-13809",
+      "title3",
+      "art-16",
+      "Artículo 16. Medidas en caso de incumplimiento."
     ]
   ],
   "salazones": [
@@ -19957,6 +19987,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-6",
       "Artículo 6. Cuantía de las ayudas."
+    ],
+    [
+      "BOE-A-2014-5438",
+      "title1",
+      "art-5",
+      "Artículo 5. Condiciones para la autorización específica"
     ]
   ],
   "sacrificio": [
@@ -29045,6 +29081,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title10",
       "art-473",
       "Artículo 473. Embargo por otros créditos."
+    ],
+    [
+      "BOE-A-2014-876",
+      "title1",
+      "art-6",
+      "Artículo 6. Programas de armamento y material."
     ]
   ],
   "salario": [
@@ -30911,6 +30953,18 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title3",
       "art-30",
       "Artículo 30. Retribuciones del personal estatutario y d"
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title3",
+      "art-25",
+      "Artículo 25. Concepto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2014-3372",
+      "title5",
+      "art-35",
+      "Artículo 35. Régimen general de personal."
     ]
   ],
   "satisfechas": [
@@ -32559,6 +32613,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
       "Artículo único. Modificación de la Ley 22/2003, de 9 de"
+    ],
+    [
+      "BOE-A-2013-13723",
+      "title2",
+      "art-31",
+      "Artículo 31. Informe de gobierno corporativo e informe "
     ]
   ],
   "satisfechos": [
@@ -35349,6 +35409,18 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title2",
       "art-38",
       "Artículo 38. Prórroga de la validez del certificado de "
+    ],
+    [
+      "BOE-A-2014-5438",
+      "title1",
+      "art-3",
+      "Artículo 3. Condiciones generales para la autorización "
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title3",
+      "art-23",
+      "Artículo 23. Delimitación de las obligaciones de servic"
     ]
   ],
   "sancionaran": [
@@ -36119,6 +36191,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title3",
       "art-82",
       "Artículo 82. Sanciones por las infracciones tipificadas"
+    ],
+    [
+      "BOE-A-2014-6084",
+      "title2",
+      "art-10",
+      "Artículo 10. Infracciones y sanciones."
     ]
   ],
   "sancionada": [
@@ -36895,6 +36973,18 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title7",
       "art-196",
       "Artículo 196. Sanción de las infracciones."
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title8",
+      "art-73",
+      "Artículo 73. Facultades de inspección."
+    ],
+    [
+      "BOE-A-2014-3376",
+      "title2",
+      "art-3",
+      "Artículo 3. Requisitos de los comercializadores de refe"
     ]
   ],
   "sanguesa": [
@@ -39437,6 +39527,24 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title3",
       "art-33",
       "Artículo 33. De la prueba del Derecho extranjero."
+    ],
+    [
+      "BOE-A-2013-13723",
+      "title3",
+      "art-43",
+      "Artículo 43. Protocolo de gestión de la participación f"
+    ],
+    [
+      "BOE-A-2013-13723",
+      "title3",
+      "art-44",
+      "Artículo 44. Plan financiero."
+    ],
+    [
+      "BOE-A-2013-13723",
+      "title3",
+      "art-46",
+      "Artículo 46. Funciones del Banco de España."
     ]
   ],
   "saldos": [
@@ -41173,6 +41281,18 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title3",
       "art-8",
       "Artículo 8. Requisitos para la obtención y renovación d"
+    ],
+    [
+      "BOE-A-2014-3329",
+      "title1",
+      "articulo-unico-modificacion-del-texto-refundido-de-la-ley-ge",
+      "Artículo único. Modificación del texto refundido de la "
+    ],
+    [
+      "BOE-A-2014-1687",
+      "title2",
+      "art-12",
+      "Artículo 12. Marinero pescador."
     ]
   ],
   "satisface": [
@@ -41487,6 +41607,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2014-6277",
+      "title1",
+      "art-3",
+      "Artículo 3. Carácter de la autorización de uso."
     ]
   ],
   "satisfagan": [
@@ -42323,6 +42449,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title5",
       "art-25",
       "Artículo 25. Definición de los instrumentos de resoluci"
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title3",
+      "art-25",
+      "Artículo 25. Concepto y ámbito de aplicación."
     ]
   ],
   "sanguineo": [
@@ -42621,6 +42753,24 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-3",
       "Artículo 3. Documentos a adjuntar a la solicitud."
+    ],
+    [
+      "BOE-A-2014-7065",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2014-7065",
+      "title2",
+      "art-7",
+      "Artículo 7. Donación y obtención de células y tejidos e"
+    ],
+    [
+      "BOE-A-2014-1687",
+      "title7",
+      "art-32",
+      "Artículo 32. Límite de alcohol en sangre."
     ]
   ],
   "sanatorios": [
@@ -43143,6 +43293,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2014-7065",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
     ]
   ],
   "salones": [
@@ -44035,6 +44191,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title10",
       "art-42",
       "Artículo 42. Tasa por la publicación de actos y anuncio"
+    ],
+    [
+      "BOE-A-2014-747",
+      "title1",
+      "articulo-sexto-modificacion-de-la-ley-8-1972-de-10-de-mayo-d",
+      "Artículo sexto. Modificación de la Ley 8/1972, de 10 de"
     ]
   ],
   "sano": [
@@ -45911,6 +46073,18 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title2",
       "art-35",
       "Artículo 35. Medidas especiales a adoptar en la zona co"
+    ],
+    [
+      "BOE-A-2014-3376",
+      "title2",
+      "art-3",
+      "Artículo 3. Requisitos de los comercializadores de refe"
+    ],
+    [
+      "BOE-A-2014-3329",
+      "title1",
+      "articulo-unico-modificacion-del-texto-refundido-de-la-ley-ge",
+      "Artículo único. Modificación del texto refundido de la "
     ]
   ],
   "sabados": [
@@ -46481,6 +46655,24 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title3",
       "art-17",
       "Artículo 17. Electores."
+    ],
+    [
+      "BOE-A-2014-3376",
+      "title3",
+      "art-5",
+      "Artículo 5. Definición y condiciones de aplicación de l"
+    ],
+    [
+      "BOE-A-2014-508",
+      "title3",
+      "art-7",
+      "Artículo 7. Transferencia de medios."
+    ],
+    [
+      "BOE-A-2013-13767",
+      "title9",
+      "art-35",
+      "Artículo 35. Definiciones de pérdidas a efectos del inc"
     ]
   ],
   "salientes": [
@@ -47241,6 +47433,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title7",
       "art-372",
       "Artículo 372. Deber de balizamiento y de prevención de "
+    ],
+    [
+      "BOE-A-2014-3372",
+      "title5",
+      "art-35",
+      "Artículo 35. Régimen general de personal."
     ]
   ],
   "salubridad": [
@@ -47515,6 +47713,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-6",
       "Artículo 6. Modificación de la Ley 7/1996, de 15 de ene"
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title1",
+      "art-3",
+      "Artículo 3. Objetivos y principios de la Ley."
     ]
   ],
   "sancionables": [
@@ -47955,6 +48159,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title2",
       "art-6",
       "Artículo 6. Concesión de créditos extraordinarios y de "
+    ],
+    [
+      "BOE-A-2014-747",
+      "title1",
+      "articulo-quinto-modificacion-del-texto-refundido-de-la-ley-d",
+      "Artículo quinto. Modificación del texto refundido de la"
     ]
   ],
   "saludable": [
@@ -48377,6 +48587,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-3-2013-de-20-",
       "Artículo único. Modificación de la Ley Orgánica 3/2013,"
+    ],
+    [
+      "BOE-A-2014-2360",
+      "title4",
+      "art-11",
+      "Artículo 11. Competencias y contenidos de carácter tran"
     ]
   ],
   "satelite": [
@@ -48739,6 +48955,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-8",
       "Artículo 8. Personal de radiocomunicaciones y servicios"
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title6",
+      "art-69",
+      "Artículo 69. Ministerio de Industria, Energía y Turismo"
     ]
   ],
   "saludables": [
@@ -50407,6 +50629,30 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-4",
       "Artículo 4. Productos."
+    ],
+    [
+      "BOE-A-2014-4515",
+      "title1",
+      "art-7",
+      "Artículo 7. Etiquetado."
+    ],
+    [
+      "BOE-A-2014-3251",
+      "title1",
+      "art-3",
+      "Artículo 3. Normas complementarias para la producción, "
+    ],
+    [
+      "BOE-A-2014-3251",
+      "title1",
+      "art-7",
+      "Artículo 7. Indicaciones facultativas para la categoría"
+    ],
+    [
+      "BOE-A-2014-3251",
+      "title1",
+      "art-8",
+      "Artículo 8. Indicaciones facultativas para las bebidas "
     ]
   ],
   "sanciona": [
@@ -50439,6 +50685,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title3",
       "art-19",
       "Artículo 19. Niveles de cualificación profesional."
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title8",
+      "art-80",
+      "Artículo 80. Criterios para la determinación de la cuan"
     ]
   ],
   "sabe": [
@@ -51143,6 +51395,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title6",
       "art-46",
       "Artículo 46. Reconocimiento contractual de la recapital"
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title2",
+      "art-5",
+      "Artículo 5. Principios aplicables."
     ]
   ],
   "saborizantes": [
@@ -51631,6 +51889,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-10",
       "Artículo 10. Información sobre prestación ortoprotésica"
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title8",
+      "art-79",
+      "Artículo 79. Sanciones."
     ]
   ],
   "sanitariamente": [
@@ -52043,6 +52307,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title2",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2014-6277",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
     ]
   ],
   "salvadas": [
@@ -52263,6 +52533,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-3",
       "Artículo 3. Modificación del título IV de la Ley 34/199"
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title5",
+      "art-60",
+      "Artículo 60. De la administración del dominio público r"
     ]
   ],
   "saturadas": [
@@ -52691,6 +52967,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title4",
       "art-41",
       "Artículo 41. Elecciones."
+    ],
+    [
+      "BOE-A-2014-2599",
+      "title3",
+      "art-13",
+      "Artículo 13. Derechos de los Académicos y Académicas."
     ]
   ],
   "satelitales": [
@@ -53957,6 +54239,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-2",
       "Artículo 2. Modificación del Reglamento."
+    ],
+    [
+      "BOE-A-2014-6525",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación del Reglamento."
     ]
   ],
   "sastreria": [
@@ -54573,6 +54861,18 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title2",
       "art-10",
       "Artículo 10. Intensidad del servicio de atención reside"
+    ],
+    [
+      "BOE-A-2013-13810",
+      "title1",
+      "art-4",
+      "Artículo 4. Asignación del nivel mínimo de protección a"
+    ],
+    [
+      "BOE-A-2013-13810",
+      "title1",
+      "art-6",
+      "Artículo 6. Acreditación de la aportación de las comuni"
     ]
   ],
   "sant": [
@@ -55327,6 +55627,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title2",
       "art-26",
       "Artículo 26. Reconocimiento inicial."
+    ],
+    [
+      "BOE-A-2013-13808",
+      "title1",
+      "art-20",
+      "Artículo 20. Reglas especiales sobre usos y aguas abrig"
     ]
   ],
   "salio": [
@@ -56259,6 +56565,24 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title3",
       "art-3",
       "Art. 3. Clases de horchata de chufa."
+    ],
+    [
+      "BOE-A-2014-3251",
+      "title1",
+      "art-3",
+      "Artículo 3. Normas complementarias para la producción, "
+    ],
+    [
+      "BOE-A-2014-3251",
+      "title1",
+      "art-6",
+      "Artículo 6. Indicaciones facultativas para las categorí"
+    ],
+    [
+      "BOE-A-2014-3251",
+      "title1",
+      "art-7",
+      "Artículo 7. Indicaciones facultativas para la categoría"
     ]
   ],
   "saludo": [
@@ -58239,6 +58563,30 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title2",
       "art-8",
       "Artículo 8. Prospectiva del título en el sector o secto"
+    ],
+    [
+      "BOE-A-2014-6436",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2014-6436",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2014-6436",
+      "title1",
+      "art-3",
+      "Articulo 3. Registro."
+    ],
+    [
+      "BOE-A-2014-6436",
+      "title1",
+      "art-4",
+      "Articulo 4. Obligaciones de los operadores."
     ]
   ],
   "salchicherias": [
@@ -58383,6 +58731,24 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "articulo-unico-modificacion-del-real-decreto-216-2014-de-28-",
       "Artículo único. Modificación del Real Decreto 216/2014,"
+    ],
+    [
+      "BOE-A-2014-3376",
+      "title3",
+      "art-9",
+      "Artículo 9. Determinación del coste de producción de la"
+    ],
+    [
+      "BOE-A-2014-3376",
+      "title3",
+      "art-11",
+      "Artículo 11. Determinación del coste de los servicios d"
+    ],
+    [
+      "BOE-A-2014-3376",
+      "title7",
+      "art-24",
+      "Artículo 24. Metodología para la fijación de la retribu"
     ]
   ],
   "sacudida": [
@@ -58503,6 +58869,36 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title7",
       "art-368",
       "Artículo 368. Bienes salvados de propiedad desconocida."
+    ]
+  ],
+  "saturar": [
+    [
+      "BOE-A-2014-4950",
+      "title3",
+      "art-53",
+      "Artículo 53. Contratos."
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title3",
+      "art-54",
+      "Artículo 54. Transparencia y publicación de información"
+    ]
+  ],
+  "savia": [
+    [
+      "BOE-A-2014-3251",
+      "title1",
+      "art-8",
+      "Artículo 8. Indicaciones facultativas para las bebidas "
+    ]
+  ],
+  "salus": [
+    [
+      "BOE-A-2014-2599",
+      "title2",
+      "art-4",
+      "Artículo 4. Emblemas y distintivos."
     ]
   ]
 };

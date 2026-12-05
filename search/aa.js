@@ -206,5 +206,13 @@ window.BOE_SEARCH_SHARDS["aa"] = {
       "art-47",
       "Artículo 47. Certificado de aeronavegabilidad para expe"
     ]
+  ],
+  "aai": [
+    [
+      "BOE-A-2014-3372",
+      "title2",
+      "art-1",
+      "Artículo 1. Naturaleza y régimen jurídico."
+    ]
   ]
 };

@@ -8323,6 +8323,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title2",
       "art-20",
       "Artículo 20. Excepciones al régimen general de la naveg"
+    ],
+    [
+      "BOE-A-2014-3329",
+      "title1",
+      "articulo-unico-modificacion-del-texto-refundido-de-la-ley-ge",
+      "Artículo único. Modificación del texto refundido de la "
     ]
   ],
   "citados": [
@@ -11011,6 +11017,24 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title3",
       "art-75",
       "Artículo 75. Obligaciones de aportación al Fondo Nacion"
+    ],
+    [
+      "BOE-A-2014-6008",
+      "title4",
+      "art-14",
+      "Artículo 14. Calificación de la prueba de acceso para m"
+    ],
+    [
+      "BOE-A-2014-6008",
+      "title4",
+      "art-19",
+      "Artículo 19. Calificación de la prueba de acceso para m"
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title2",
+      "art-22",
+      "Artículo 22. Números armonizados para los servicios arm"
     ]
   ],
   "cincuenta": [
@@ -16545,6 +16569,18 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "art-8",
       "Artículo 8. Seguimiento y control de la prestación econ"
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title3",
+      "art-39",
+      "Artículo 39. Secreto de las comunicaciones."
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title3",
+      "art-43",
+      "Artículo 43. Cifrado en las redes y servicios de comuni"
     ]
   ],
   "ciclos": [
@@ -23539,6 +23575,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title3",
       "art-60",
       "Artículo 60. Retribución de las actividades reguladas."
+    ],
+    [
+      "BOE-A-2013-13767",
+      "title3",
+      "art-14",
+      "Artículo 14. Tasa de retribución financiera del activo "
     ]
   ],
   "citaciones": [
@@ -24147,6 +24189,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title6",
       "art-110",
       "Artículo 110. Ámbito de aplicación de la resolución sob"
+    ],
+    [
+      "BOE-A-2013-13727",
+      "title4",
+      "art-25",
+      "Artículo 25. El Secretario."
     ]
   ],
   "ciencia": [
@@ -27973,6 +28021,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title9",
       "art-158",
       "Artículo 158. Autoridades judiciales competentes en Esp"
+    ],
+    [
+      "BOE-A-2013-13723",
+      "title2",
+      "art-5",
+      "Artículo 5. Consejeros generales elegidos en representa"
     ]
   ],
   "circunscripcion": [
@@ -29011,6 +29065,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title3",
       "art-12",
       "Artículo 12. Eficacia de la resolución."
+    ],
+    [
+      "BOE-A-2014-2360",
+      "title4",
+      "art-11",
+      "Artículo 11. Competencias y contenidos de carácter tran"
     ]
   ],
   "cinegeticos": [
@@ -29759,6 +29819,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title11",
       "art-216",
       "Artículo 216. Ejecución de una orden europea de investi"
+    ],
+    [
+      "BOE-A-2014-3673",
+      "title2",
+      "art-7",
+      "Artículo 7. Estudio de iniciativas."
     ]
   ],
   "circular": [
@@ -34333,6 +34399,24 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title3",
       "art-29",
       "Artículo 29. Modificaciones."
+    ],
+    [
+      "BOE-A-2014-6084",
+      "title2",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2014-6084",
+      "title2",
+      "art-3",
+      "Artículo 3. Tensiones nominales. Clasificación de las i"
+    ],
+    [
+      "BOE-A-2014-3329",
+      "title1",
+      "articulo-unico-modificacion-del-texto-refundido-de-la-ley-ge",
+      "Artículo único. Modificación del texto refundido de la "
     ]
   ],
   "cigarrillos": [
@@ -38169,6 +38253,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title2",
       "art-6",
       "Artículo 6. Registro de instalaciones."
+    ],
+    [
+      "BOE-A-2014-6277",
+      "title2",
+      "art-5",
+      "Artículo 5. Solicitudes de autorización de uso."
     ]
   ],
   "cios": [
@@ -39757,6 +39847,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title6",
       "art-66",
       "Artículo 66. Tasa por reserva del dominio público radio"
+    ],
+    [
+      "BOE-A-2014-6525",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación del Reglamento."
     ]
   ],
   "cinematografia": [
@@ -40637,6 +40733,18 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title3",
       "articulo-quinto-modificacion-del-real-decreto-ley-9-2014-de-",
       "Artículo quinto. Modificación del Real Decreto-ley 9/20"
+    ],
+    [
+      "BOE-A-2014-7065",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2014-747",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-39-2003-de-17-de-nov",
+      "Artículo primero. Modificación de la Ley 39/2003, de 17"
     ]
   ],
   "circunscribiran": [
@@ -44363,6 +44471,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2014-747",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-39-2003-de-17-de-nov",
+      "Artículo primero. Modificación de la Ley 39/2003, de 17"
     ]
   ],
   "circunscriba": [
@@ -50639,6 +50753,22 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title2",
       "art-31",
       "Artículo 31. Reconocimiento del sistema propulsivo."
+    ]
+  ],
+  "citandolas": [
+    [
+      "BOE-A-2014-4515",
+      "title1",
+      "art-8",
+      "Artículo 8. Prohibiciones."
+    ]
+  ],
+  "ciruela": [
+    [
+      "BOE-A-2014-3251",
+      "title1",
+      "art-3",
+      "Artículo 3. Normas complementarias para la producción, "
     ]
   ]
 };

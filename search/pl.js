@@ -9849,6 +9849,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title6",
       "art-326",
       "Artículo 326. Deberes recíprocos."
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title2",
+      "art-10",
+      "Artículo 10. Obligaciones de suministro de información."
     ]
   ],
   "planeamiento": [
@@ -12087,6 +12093,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title8",
       "art-225",
       "Artículo 225. Competencias municipales."
+    ],
+    [
+      "BOE-A-2013-13808",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "pleno": [
@@ -17339,6 +17351,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title2",
       "art-24",
       "Artículo 24. Propuesta de Aena, S.A., de Documento de R"
+    ],
+    [
+      "BOE-A-2014-5738",
+      "title2",
+      "art-3",
+      "Artículo 3. Funciones."
     ]
   ],
   "plurianuales": [
@@ -18211,6 +18229,24 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "art-15",
       "Artículo 15. Justificación."
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title2",
+      "art-13",
+      "Artículo 13. Mercados de referencia y operadores con po"
+    ],
+    [
+      "BOE-A-2013-13767",
+      "title4",
+      "art-16",
+      "Artículo 16. Planes de inversión y autorización del vol"
+    ],
+    [
+      "BOE-A-2013-13767",
+      "title4",
+      "art-18",
+      "Artículo 18. Contenido y formato detallado de los plane"
     ]
   ],
   "plantillas": [
@@ -20859,6 +20895,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title4",
       "art-28",
       "Artículo 28. Remisión del expediente."
+    ],
+    [
+      "BOE-A-2014-3673",
+      "title2",
+      "art-7",
+      "Artículo 7. Estudio de iniciativas."
     ]
   ],
   "pluralidad": [
@@ -22597,6 +22639,18 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title2",
       "art-55",
       "Artículo 55. Modificación de la Ley 3/2013, de 4 de jun"
+    ],
+    [
+      "BOE-A-2014-3673",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2014-3673",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "pluriprovinciales": [
@@ -23619,6 +23673,126 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title8",
       "art-42",
       "Artículo 42. Modificación de Estatutos."
+    ],
+    [
+      "BOE-A-2014-2599",
+      "title3",
+      "art-6",
+      "Artículo 6. Académicos y Académicas de número."
+    ],
+    [
+      "BOE-A-2014-2599",
+      "title3",
+      "art-7",
+      "Artículo 7. Académicos y Académicas de honor."
+    ],
+    [
+      "BOE-A-2014-2599",
+      "title3",
+      "art-8",
+      "Artículo 8. Académicos y Académicas supernumerarios."
+    ],
+    [
+      "BOE-A-2014-2599",
+      "title3",
+      "art-9",
+      "Artículo 9. Académicos y Académicas correspondientes na"
+    ],
+    [
+      "BOE-A-2014-2599",
+      "title3",
+      "art-11",
+      "Artículo 11. Académicos y Académicas correspondientes."
+    ],
+    [
+      "BOE-A-2014-2599",
+      "title3",
+      "art-12",
+      "Artículo 12. Académicos y Académicas correspondientes e"
+    ],
+    [
+      "BOE-A-2014-2599",
+      "title3",
+      "art-13",
+      "Artículo 13. Derechos de los Académicos y Académicas."
+    ],
+    [
+      "BOE-A-2014-2599",
+      "title3",
+      "art-14",
+      "Artículo 14. Deberes de los Académicos y Académicas."
+    ],
+    [
+      "BOE-A-2014-2599",
+      "title4",
+      "art-15",
+      "Artículo 15. Junta Plenaria."
+    ],
+    [
+      "BOE-A-2014-2599",
+      "title4",
+      "art-16",
+      "Artículo 16. Junta de Gobierno: composición y cargos."
+    ],
+    [
+      "BOE-A-2014-2599",
+      "title4",
+      "art-17",
+      "Artículo 17. Junta de Gobierno: elección de cargos y du"
+    ],
+    [
+      "BOE-A-2014-2599",
+      "title4",
+      "art-18",
+      "Artículo 18. Junta de Gobierno: funciones."
+    ],
+    [
+      "BOE-A-2014-2599",
+      "title4",
+      "art-23",
+      "Artículo 23. Tesorería."
+    ],
+    [
+      "BOE-A-2014-2599",
+      "title4",
+      "art-26",
+      "Artículo 26. Secciones: número y contenido."
+    ],
+    [
+      "BOE-A-2014-2599",
+      "title4",
+      "art-29",
+      "Artículo 29. Composición y funciones de las Comisiones "
+    ],
+    [
+      "BOE-A-2014-2599",
+      "title5",
+      "art-33",
+      "Artículo 33. Contabilidad."
+    ],
+    [
+      "BOE-A-2014-2599",
+      "title7",
+      "art-41",
+      "Artículo 41. Medalla Carlos Luis de Cuenca y González O"
+    ],
+    [
+      "BOE-A-2014-2599",
+      "title7",
+      "art-42",
+      "Artículo 42. Placa de la Real Academia."
+    ],
+    [
+      "BOE-A-2014-2599",
+      "title9",
+      "art-44",
+      "Artículo 44. Modificación de los Estatutos de la Academ"
+    ],
+    [
+      "BOE-A-2014-2599",
+      "title9",
+      "art-45",
+      "Artículo 45. Reglamento de régimen interior."
     ]
   ],
   "plenas": [
@@ -24139,6 +24313,18 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title3",
       "art-6",
       "Artículo 6. Pruebas relativas al grado de integración e"
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title5",
+      "art-66",
+      "Artículo 66. Neutralidad tecnológica y de servicios en "
+    ],
+    [
+      "BOE-A-2014-2360",
+      "title4",
+      "art-11",
+      "Artículo 11. Competencias y contenidos de carácter tran"
     ]
   ],
   "plen": [
@@ -26861,6 +27047,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "art-9",
       "Artículo 9. Cuantificación de las ayudas."
+    ],
+    [
+      "BOE-A-2014-2599",
+      "title2",
+      "art-3",
+      "Artículo 3. Fines."
     ]
   ],
   "plurales": [
@@ -27315,6 +27507,18 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-58-2003-de-17-de-dicie",
       "Artículo único. Modificación de la Ley 58/2003, de 17 d"
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title3",
+      "art-51",
+      "Artículo 51. Acceso a números o servicios."
+    ],
+    [
+      "BOE-A-2014-3673",
+      "title2",
+      "art-7",
+      "Artículo 7. Estudio de iniciativas."
     ]
   ],
   "planos": [
@@ -28351,6 +28555,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title3",
       "art-12",
       "Artículo 12. Derechos."
+    ],
+    [
+      "BOE-A-2014-6525",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación del Reglamento."
     ]
   ],
   "platino": [
@@ -33503,6 +33713,24 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "art-3",
       "Artículo 3. Impartición de enseñanzas."
+    ],
+    [
+      "BOE-A-2014-6008",
+      "title2",
+      "art-3",
+      "Artículo 3. Acceso a los estudios universitarios oficia"
+    ],
+    [
+      "BOE-A-2014-6008",
+      "title3",
+      "art-9",
+      "Artículo 9. Formas de admisión a las enseñanzas univers"
+    ],
+    [
+      "BOE-A-2014-6008",
+      "title3",
+      "art-10",
+      "Artículo 10. Procedimientos generales de admisión."
     ]
   ],
   "platicas": [
@@ -34575,6 +34803,18 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title2",
       "art-50",
       "Artículo 50. Operación de aeronaves civiles pilotadas p"
+    ],
+    [
+      "BOE-A-2014-5399",
+      "title1",
+      "art-3",
+      "Artículo 3. Requisitos aplicables."
+    ],
+    [
+      "BOE-A-2014-2599",
+      "title7",
+      "art-42",
+      "Artículo 42. Placa de la Real Academia."
     ]
   ],
   "pleito": [
@@ -36597,6 +36837,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title6",
       "art-36",
       "Artículo 36. Actividades de la Academia."
+    ],
+    [
+      "BOE-A-2014-2599",
+      "title6",
+      "art-34",
+      "Artículo 34. Clases de reuniones."
     ]
   ],
   "plenarios": [
@@ -40881,6 +41127,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title4",
       "art-15",
       "Artículo 15. Ámbitos de inversión."
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title1",
+      "art-4",
+      "Artículo 4. Servicios de telecomunicaciones para la def"
     ]
   ],
   "plasmacion": [

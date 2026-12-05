@@ -37,6 +37,12 @@ window.BOE_SEARCH_SHARDS["42"] = {
       "title1",
       "art-3",
       "Artículo 3. Incremento de la disponibilidad presupuesta"
+    ],
+    [
+      "BOE-A-2014-747",
+      "title1",
+      "articulo-octavo-concesion-de-un-credito-extraordinario-en-el",
+      "Artículo octavo. Concesión de un crédito extraordinario"
     ]
   ],
   "422b": [

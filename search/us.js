@@ -4963,6 +4963,12 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title6",
       "art-66",
       "Artículo 66. Tasa por reserva del dominio público radio"
+    ],
+    [
+      "BOE-A-2014-7065",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "usados": [
@@ -8189,6 +8195,12 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title1",
       "art-3",
       "Artículo 3. Condiciones de utilización."
+    ],
+    [
+      "BOE-A-2014-2599",
+      "title2",
+      "art-4",
+      "Artículo 4. Emblemas y distintivos."
     ]
   ],
   "usuaria": [
@@ -9717,6 +9729,12 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title6",
       "art-110",
       "Artículo 110. Personas autorizadas para la compra de ex"
+    ],
+    [
+      "BOE-A-2013-13809",
+      "title2",
+      "art-8",
+      "Artículo 8. Protección de la información facilitada en "
     ]
   ],
   "usado": [
@@ -10777,6 +10795,12 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title8",
       "articulo-decimosexto-modificacion-del-texto-refundido-de-la-",
       "Artículo decimosexto. Modificación del texto refundido "
+    ],
+    [
+      "BOE-A-2014-3329",
+      "title1",
+      "articulo-unico-modificacion-del-texto-refundido-de-la-ley-ge",
+      "Artículo único. Modificación del texto refundido de la "
     ]
   ],
   "usd": [
@@ -11441,6 +11465,12 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title3",
       "articulo-cuarto-modificacion-del-texto-refundido-de-la-ley-g",
       "Artículo cuarto. Modificación del texto refundido de la"
+    ],
+    [
+      "BOE-A-2014-3329",
+      "title1",
+      "articulo-unico-modificacion-del-texto-refundido-de-la-ley-ge",
+      "Artículo único. Modificación del texto refundido de la "
     ]
   ],
   "usera": [
@@ -11449,6 +11479,14 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title1",
       "art-7",
       "Artículo 7. Instalación de despachos."
+    ]
+  ],
+  "usaron": [
+    [
+      "BOE-A-2014-2599",
+      "title2",
+      "art-4",
+      "Artículo 4. Emblemas y distintivos."
     ]
   ]
 };

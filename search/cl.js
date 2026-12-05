@@ -12105,6 +12105,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title7",
       "art-191",
       "Artículo 191. Infracciones graves."
+    ],
+    [
+      "BOE-A-2014-6084",
+      "title2",
+      "art-3",
+      "Artículo 3. Tensiones nominales. Clasificación de las i"
     ]
   ],
   "clases": [
@@ -13801,6 +13807,54 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title5",
       "art-49",
       "Artículo 49. Medidas de carácter provisional."
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title8",
+      "art-79",
+      "Artículo 79. Sanciones."
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title8",
+      "art-82",
+      "Artículo 82. Medidas cautelares en el procedimiento san"
+    ],
+    [
+      "BOE-A-2014-2489",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios generales."
+    ],
+    [
+      "BOE-A-2014-2489",
+      "title1",
+      "art-4",
+      "Artículo 4. Responsabilidad sobre el combustible nuclea"
+    ],
+    [
+      "BOE-A-2014-2489",
+      "title1",
+      "art-5",
+      "Artículo 5. Plan General de Residuos Radiactivos."
+    ],
+    [
+      "BOE-A-2014-2489",
+      "title1",
+      "art-6",
+      "Artículo 6. Contenido del Plan General de Residuos Radi"
+    ],
+    [
+      "BOE-A-2014-2489",
+      "title1",
+      "art-9",
+      "Artículo 9. Objeto y funciones de la «Empresa Nacional "
+    ],
+    [
+      "BOE-A-2014-2489",
+      "title1",
+      "art-11",
+      "Artículo 11. Especificaciones técnico-administrativas d"
     ]
   ],
   "clandestinamente": [
@@ -14675,6 +14729,18 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title1",
       "art-8",
       "Artículo 8. Especialidades en la comercialización y rep"
+    ],
+    [
+      "BOE-A-2014-1050",
+      "title1",
+      "art-5",
+      "Artículo 5. Designación de los miembros del Tribunal Ad"
+    ],
+    [
+      "BOE-A-2014-1050",
+      "title1",
+      "art-9",
+      "Artículo 9. Naturaleza y ejecución de las resoluciones."
     ]
   ],
   "clara": [
@@ -17463,6 +17529,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title1",
       "art-4",
       "Artículo 4. Registro de primeros compradores."
+    ],
+    [
+      "BOE-A-2013-13723",
+      "title2",
+      "art-29",
+      "Artículo 29. Comisión de retribuciones y nombramientos."
     ]
   ],
   "clave": [
@@ -21521,6 +21593,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title1",
       "art-6",
       "Artículo 6. Modificación de la Ley 7/1996, de 15 de ene"
+    ],
+    [
+      "BOE-A-2014-3329",
+      "title1",
+      "articulo-unico-modificacion-del-texto-refundido-de-la-ley-ge",
+      "Artículo único. Modificación del texto refundido de la "
     ]
   ],
   "claro": [
@@ -22099,6 +22177,24 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title1",
       "art-3",
       "Artículo 3. Carácter singular de las ayudas."
+    ],
+    [
+      "BOE-A-2014-3376",
+      "title6",
+      "art-18",
+      "Artículo 18. Contratos necesarios para el suministro de"
+    ],
+    [
+      "BOE-A-2014-3329",
+      "title1",
+      "articulo-unico-modificacion-del-texto-refundido-de-la-ley-ge",
+      "Artículo único. Modificación del texto refundido de la "
+    ],
+    [
+      "BOE-A-2014-3251",
+      "title1",
+      "art-7",
+      "Artículo 7. Indicaciones facultativas para la categoría"
     ]
   ],
   "clinicos": [
@@ -23857,6 +23953,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title1",
       "art-9",
       "Artículo 9. Requerimientos a los trabajadores para reco"
+    ],
+    [
+      "BOE-A-2014-6277",
+      "title2",
+      "art-5",
+      "Artículo 5. Solicitudes de autorización de uso."
     ]
   ],
   "cliches": [
@@ -25509,6 +25611,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title1",
       "art-6",
       "Artículo 6. Funcionamiento."
+    ],
+    [
+      "BOE-A-2014-6084",
+      "title2",
+      "art-12",
+      "Artículo 12. Proyecto de las instalaciones."
     ]
   ],
   "clientela": [
@@ -30369,6 +30477,14 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title7",
       "art-81",
       "Artículo 81. Cesión de rendimientos recaudatorios del I"
+    ]
+  ],
+  "clausuras": [
+    [
+      "BOE-A-2014-2489",
+      "title1",
+      "art-6",
+      "Artículo 6. Contenido del Plan General de Residuos Radi"
     ]
   ]
 };

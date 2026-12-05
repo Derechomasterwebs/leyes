@@ -2869,6 +2869,18 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title26",
       "art-16-6",
       "Artículo 16. Cubetos de retención."
+    ],
+    [
+      "BOE-A-2014-1687",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2013-13808",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "media": [
@@ -4337,6 +4349,18 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title19",
       "art-5-15",
       "Artículo 5. Módulos para la evaluación de la conformida"
+    ],
+    [
+      "BOE-A-2014-1687",
+      "title2",
+      "art-10",
+      "Artículo 10. Mecánico mayor naval."
+    ],
+    [
+      "BOE-A-2014-1687",
+      "title2",
+      "art-11",
+      "Artículo 11. Mecánico naval."
     ]
   ],
   "medio": [
@@ -7411,6 +7435,30 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title4",
       "art-162",
       "Artículo 162. Nacionalidad de las dotaciones."
+    ],
+    [
+      "BOE-A-2014-1687",
+      "title2",
+      "art-10",
+      "Artículo 10. Mecánico mayor naval."
+    ],
+    [
+      "BOE-A-2014-1687",
+      "title2",
+      "art-11",
+      "Artículo 11. Mecánico naval."
+    ],
+    [
+      "BOE-A-2014-1687",
+      "title6",
+      "art-27",
+      "Artículo 27. Normas para el reconocimiento de títulos e"
+    ],
+    [
+      "BOE-A-2014-747",
+      "title1",
+      "articulo-quinto-modificacion-del-texto-refundido-de-la-ley-d",
+      "Artículo quinto. Modificación del texto refundido de la"
     ]
   ],
   "medidas": [
@@ -30883,6 +30931,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title2",
       "articulo-segundo-modificacion-de-la-ley-10-2010-de-28-de-abr",
       "Artículo segundo. Modificación de la Ley 10/2010, de 28"
+    ],
+    [
+      "BOE-A-2013-13726",
+      "title1",
+      "art-1",
+      "Artículo 1. Ámbito de aplicación."
     ]
   ],
   "mensualmente": [
@@ -34853,6 +34907,144 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2013-13647",
+      "title2",
+      "art-3",
+      "Artículo 3. Necesidad de formación de los mediadores."
+    ],
+    [
+      "BOE-A-2013-13647",
+      "title2",
+      "art-4",
+      "Artículo 4. Contenido de la formación del mediador."
+    ],
+    [
+      "BOE-A-2013-13647",
+      "title2",
+      "art-5",
+      "Artículo 5. Duración de la formación en materia de medi"
+    ],
+    [
+      "BOE-A-2013-13647",
+      "title2",
+      "art-6",
+      "Artículo 6. Formación continua de los mediadores."
+    ],
+    [
+      "BOE-A-2013-13647",
+      "title3",
+      "art-11",
+      "Artículo 11. Voluntariedad de la inscripción."
+    ],
+    [
+      "BOE-A-2013-13647",
+      "title3",
+      "art-12",
+      "Artículo 12. Efectos de la inscripción."
+    ],
+    [
+      "BOE-A-2013-13647",
+      "title3",
+      "art-14",
+      "Artículo 14. Información que deben proporcionar los med"
+    ],
+    [
+      "BOE-A-2013-13647",
+      "title3",
+      "art-15",
+      "Artículo 15. Alta en el Registro y comprobación de dato"
+    ],
+    [
+      "BOE-A-2013-13647",
+      "title3",
+      "art-16",
+      "Artículo 16. Actualización de datos."
+    ],
+    [
+      "BOE-A-2013-13647",
+      "title3",
+      "art-17",
+      "Artículo 17. Baja en el Registro."
+    ],
+    [
+      "BOE-A-2013-13647",
+      "title3",
+      "art-18",
+      "Artículo 18. Inscripción de los mediadores concursales."
+    ],
+    [
+      "BOE-A-2013-13647",
+      "title3",
+      "art-19",
+      "Artículo 19. Remisión a la Agencia «Boletín Oficial del"
+    ],
+    [
+      "BOE-A-2013-13647",
+      "title4",
+      "art-26",
+      "Artículo 26. Obligación de aseguramiento de la responsa"
+    ],
+    [
+      "BOE-A-2013-13647",
+      "title4",
+      "art-27",
+      "Artículo 27. Cobertura del seguro de responsabilidad ci"
+    ],
+    [
+      "BOE-A-2013-13647",
+      "title4",
+      "art-28",
+      "Artículo 28. Suma asegurada."
+    ],
+    [
+      "BOE-A-2013-13647",
+      "title4",
+      "art-29",
+      "Artículo 29. Obligación de aseguramiento de la responsa"
+    ],
+    [
+      "BOE-A-2013-13647",
+      "title5",
+      "art-31",
+      "Artículo 31. Responsables del procedimiento de mediació"
+    ],
+    [
+      "BOE-A-2013-13647",
+      "title5",
+      "art-32",
+      "Artículo 32. Acreditación de la identidad y condición d"
+    ],
+    [
+      "BOE-A-2013-13647",
+      "title5",
+      "art-33",
+      "Artículo 33. Formularios."
+    ],
+    [
+      "BOE-A-2013-13647",
+      "title5",
+      "art-34",
+      "Artículo 34. Documentación y expediente."
+    ],
+    [
+      "BOE-A-2013-13647",
+      "title5",
+      "art-36",
+      "Artículo 36. Duración y desarrollo del procedimiento si"
+    ],
+    [
+      "BOE-A-2013-13647",
+      "title5",
+      "art-37",
+      "Artículo 37. Inicio de la mediación."
+    ],
+    [
+      "BOE-A-2013-13647",
+      "title5",
+      "art-38",
+      "Artículo 38. Posiciones de las partes."
     ]
   ],
   "mejorara": [
@@ -35481,6 +35673,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title2",
       "art-7",
       "Artículo 7. Procedimientos de autorización o de modific"
+    ],
+    [
+      "BOE-A-2014-2599",
+      "title3",
+      "art-6",
+      "Artículo 6. Académicos y Académicas de número."
     ]
   ],
   "metodos": [
@@ -39825,6 +40023,24 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-organica-1-1996-de-1",
       "Artículo primero. Modificación de la Ley Orgánica 1/199"
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title3",
+      "art-39",
+      "Artículo 39. Secreto de las comunicaciones."
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title3",
+      "art-48",
+      "Artículo 48. Derecho a la protección de datos personale"
+    ],
+    [
+      "BOE-A-2014-3329",
+      "title1",
+      "articulo-unico-modificacion-del-texto-refundido-de-la-ley-ge",
+      "Artículo único. Modificación del texto refundido de la "
     ]
   ],
   "meces": [
@@ -40213,6 +40429,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title1",
       "art-6",
       "Artículo 6. Carga de trabajo."
+    ],
+    [
+      "BOE-A-2014-1687",
+      "title2",
+      "art-8",
+      "Artículo 8. Patrón Costero Polivalente."
     ]
   ],
   "metodologicas": [
@@ -40593,6 +40815,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title1",
       "art-3",
       "Artículo 3. Fines."
+    ],
+    [
+      "BOE-A-2014-2360",
+      "title4",
+      "art-13",
+      "Artículo 13. Atención a la diversidad."
     ]
   ],
   "memorias": [
@@ -41689,6 +41917,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title6",
       "art-43",
       "Artículo 43. Responsabilidad, y utilización del sello a"
+    ],
+    [
+      "BOE-A-2014-2599",
+      "title7",
+      "art-37",
+      "Artículo 37. Publicaciones."
     ]
   ],
   "mediacion": [
@@ -50301,6 +50535,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title3",
       "art-19",
       "Artículo 19. Resolución."
+    ],
+    [
+      "BOE-A-2014-7065",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "meteorologicos": [
@@ -50579,6 +50819,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title10",
       "art-46",
       "Artículo 46. Almacenamiento de líquidos de la subclase "
+    ],
+    [
+      "BOE-A-2013-13809",
+      "title1",
+      "art-4",
+      "Artículo 4. Proveedores de productos y servicios aeroná"
     ]
   ],
   "mesas": [
@@ -51289,6 +51535,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title2",
       "art-5",
       "Artículo 5. Modificación de la Ley 7/2007, de 12 de abr"
+    ],
+    [
+      "BOE-A-2014-2599",
+      "title4",
+      "art-24",
+      "Artículo 24. Bibliotecario."
     ]
   ],
   "mediara": [
@@ -55989,6 +56241,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title11",
       "art-214",
       "Artículo 214. Ejecución de una orden europea de investi"
+    ],
+    [
+      "BOE-A-2014-7065",
+      "title2",
+      "art-7",
+      "Artículo 7. Donación y obtención de células y tejidos e"
     ]
   ],
   "metropolitanas": [
@@ -58927,6 +59185,18 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title1",
       "art-11",
       "Artículo 11. Navegación limitada."
+    ],
+    [
+      "BOE-A-2014-1687",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2013-13808",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "metodologias": [
@@ -62249,6 +62519,30 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title3",
       "art-8",
       "Artículo 8. Elementos sometidos al control metrológico "
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title3",
+      "art-53",
+      "Artículo 53. Contratos."
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title3",
+      "art-54",
+      "Artículo 54. Transparencia y publicación de información"
+    ],
+    [
+      "BOE-A-2014-1687",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2013-13808",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "menoscabar": [
@@ -64183,6 +64477,42 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title1",
       "art-1",
       "Artículo 1. Modificación de la Ley 66/1997, de 30 de di"
+    ],
+    [
+      "BOE-A-2014-458",
+      "title1",
+      "art-1",
+      "Artículo 1. Naturaleza y adscripción."
+    ],
+    [
+      "BOE-A-2014-458",
+      "title1",
+      "art-2",
+      "Artículo 2. Funciones."
+    ],
+    [
+      "BOE-A-2014-458",
+      "title1",
+      "art-3",
+      "Artículo 3. Composición."
+    ],
+    [
+      "BOE-A-2014-458",
+      "title1",
+      "art-5",
+      "Artículo 5. Pleno."
+    ],
+    [
+      "BOE-A-2014-458",
+      "title1",
+      "art-8",
+      "Artículo 8. Uso de medios electrónicos."
+    ],
+    [
+      "BOE-A-2014-458",
+      "title2",
+      "art-14",
+      "Artículo 14. Composición y organización."
     ]
   ],
   "mediadores": [
@@ -64677,6 +65007,156 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title3",
       "art-15",
       "Artículo 15. Servicios de justicia restaurativa."
+    ],
+    [
+      "BOE-A-2013-13647",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2013-13647",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2013-13647",
+      "title2",
+      "art-3",
+      "Artículo 3. Necesidad de formación de los mediadores."
+    ],
+    [
+      "BOE-A-2013-13647",
+      "title2",
+      "art-4",
+      "Artículo 4. Contenido de la formación del mediador."
+    ],
+    [
+      "BOE-A-2013-13647",
+      "title2",
+      "art-6",
+      "Artículo 6. Formación continua de los mediadores."
+    ],
+    [
+      "BOE-A-2013-13647",
+      "title2",
+      "art-7",
+      "Artículo 7. Centros de formación."
+    ],
+    [
+      "BOE-A-2013-13647",
+      "title3",
+      "art-8",
+      "Artículo 8. Creación y objeto del Registro de Mediadore"
+    ],
+    [
+      "BOE-A-2013-13647",
+      "title3",
+      "art-9",
+      "Artículo 9. Naturaleza y régimen jurídico del Registro "
+    ],
+    [
+      "BOE-A-2013-13647",
+      "title3",
+      "art-10",
+      "Artículo 10. Organización del Registro de Mediadores e "
+    ],
+    [
+      "BOE-A-2013-13647",
+      "title3",
+      "art-11",
+      "Artículo 11. Voluntariedad de la inscripción."
+    ],
+    [
+      "BOE-A-2013-13647",
+      "title3",
+      "art-12",
+      "Artículo 12. Efectos de la inscripción."
+    ],
+    [
+      "BOE-A-2013-13647",
+      "title3",
+      "art-13",
+      "Artículo 13. Estructura del Registro de Mediadores e In"
+    ],
+    [
+      "BOE-A-2013-13647",
+      "title3",
+      "art-14",
+      "Artículo 14. Información que deben proporcionar los med"
+    ],
+    [
+      "BOE-A-2013-13647",
+      "title3",
+      "art-17",
+      "Artículo 17. Baja en el Registro."
+    ],
+    [
+      "BOE-A-2013-13647",
+      "title3",
+      "art-18",
+      "Artículo 18. Inscripción de los mediadores concursales."
+    ],
+    [
+      "BOE-A-2013-13647",
+      "title3",
+      "art-19",
+      "Artículo 19. Remisión a la Agencia «Boletín Oficial del"
+    ],
+    [
+      "BOE-A-2013-13647",
+      "title3",
+      "art-20",
+      "Artículo 20. Inscripción de las instituciones de mediac"
+    ],
+    [
+      "BOE-A-2013-13647",
+      "title3",
+      "art-21",
+      "Artículo 21. Información a proporcionar al Registro."
+    ],
+    [
+      "BOE-A-2013-13647",
+      "title3",
+      "art-22",
+      "Artículo 22. Alta y baja en el Registro de Mediadores e"
+    ],
+    [
+      "BOE-A-2013-13647",
+      "title3",
+      "art-23",
+      "Artículo 23. Actualización de datos en el Registro."
+    ],
+    [
+      "BOE-A-2013-13647",
+      "title3",
+      "art-24",
+      "Artículo 24. Principio de coordinación."
+    ],
+    [
+      "BOE-A-2013-13647",
+      "title3",
+      "art-25",
+      "Artículo 25. Convenios de colaboración."
+    ],
+    [
+      "BOE-A-2013-13647",
+      "title4",
+      "art-26",
+      "Artículo 26. Obligación de aseguramiento de la responsa"
+    ],
+    [
+      "BOE-A-2013-13647",
+      "title4",
+      "art-29",
+      "Artículo 29. Obligación de aseguramiento de la responsa"
+    ],
+    [
+      "BOE-A-2013-13647",
+      "title5",
+      "art-31",
+      "Artículo 31. Responsables del procedimiento de mediació"
     ]
   ],
   "metricas": [
@@ -65497,6 +65977,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title8",
       "art-220",
       "Artículo 220. Competencias de la Administración General"
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title8",
+      "art-73",
+      "Artículo 73. Facultades de inspección."
     ]
   ],
   "metro": [
@@ -66395,6 +66881,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title2",
       "art-21",
       "Artículo 21. Modificación de las normas sobre gestión p"
+    ],
+    [
+      "BOE-A-2014-2489",
+      "title1",
+      "art-8",
+      "Artículo 8. Comité de seguimiento y control del Fondo p"
     ]
   ],
   "mediando": [
@@ -66765,6 +67257,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title6",
       "art-5-2",
       "Artículo 5. Modulo B: Examen de tipo."
+    ],
+    [
+      "BOE-A-2014-7065",
+      "title5",
+      "art-34-bis",
+      "Artículo 34 bis. Obligaciones de los establecimientos d"
     ]
   ],
   "mensurables": [
@@ -66883,6 +67381,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title1",
       "articulo-unico-modificacion-del-reglamento-general-de-la-ley",
       "Artículo único. Modificación del Reglamento general de "
+    ],
+    [
+      "BOE-A-2013-13810",
+      "title1",
+      "art-4",
+      "Artículo 4. Asignación del nivel mínimo de protección a"
     ]
   ],
   "merma": [
@@ -68317,6 +68821,18 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title7",
       "art-97",
       "Artículo 97. Información a suministrar por las Corporac"
+    ],
+    [
+      "BOE-A-2014-1687",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2013-13808",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "metalico": [
@@ -69195,6 +69711,18 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-hipotecaria-en-su-re",
       "Artículo primero. Modificación de la Ley Hipotecaria en"
+    ],
+    [
+      "BOE-A-2014-6275",
+      "title4",
+      "art-11",
+      "Artículo 11. Umbrales indicativos de patrimonio familia"
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title3",
+      "art-27",
+      "Artículo 27. Coste y financiación del servicio universa"
     ]
   ],
   "menciona": [
@@ -70671,6 +71199,48 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-organica-1-1996-de-1",
       "Artículo primero. Modificación de la Ley Orgánica 1/199"
+    ],
+    [
+      "BOE-A-2014-1687",
+      "title2",
+      "art-4",
+      "Artículo 4. Determinación de los títulos profesionales "
+    ],
+    [
+      "BOE-A-2014-1687",
+      "title2",
+      "art-10",
+      "Artículo 10. Mecánico mayor naval."
+    ],
+    [
+      "BOE-A-2014-1687",
+      "title2",
+      "art-11",
+      "Artículo 11. Mecánico naval."
+    ],
+    [
+      "BOE-A-2014-1687",
+      "title5",
+      "art-18",
+      "Artículo 18. Títulos profesionales."
+    ],
+    [
+      "BOE-A-2013-13808",
+      "title1",
+      "art-16",
+      "Artículo 16. Simultáneo de funciones."
+    ],
+    [
+      "BOE-A-2013-13808",
+      "title1",
+      "art-20",
+      "Artículo 20. Reglas especiales sobre usos y aguas abrig"
+    ],
+    [
+      "BOE-A-2013-13808",
+      "title1",
+      "art-21",
+      "Artículo 21. Reglas especiales para actividades pesquer"
     ]
   ],
   "mentalmente": [
@@ -70963,6 +71533,18 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title3",
       "art-32",
       "Artículo 32. Recompensas, cruces, medallas y pensiones "
+    ],
+    [
+      "BOE-A-2014-2599",
+      "title2",
+      "art-4",
+      "Artículo 4. Emblemas y distintivos."
+    ],
+    [
+      "BOE-A-2014-2599",
+      "title4",
+      "art-21",
+      "Artículo 21. Secretaría General."
     ]
   ],
   "mecenazgo": [
@@ -71505,6 +72087,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title1",
       "art-8",
       "Artículo 8. Certificaciones."
+    ],
+    [
+      "BOE-A-2013-13723",
+      "title3",
+      "art-49",
+      "Artículo 49. Régimen fiscal."
     ]
   ],
   "mediado": [
@@ -73469,6 +74057,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title2",
       "art-7",
       "Artículo 7. Comunicaciones."
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title3",
+      "art-28",
+      "Artículo 28. Otras obligaciones de servicio público."
     ]
   ],
   "mencione": [
@@ -74141,6 +74735,24 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title3",
       "art-32",
       "Artículo 32. Recompensas, cruces, medallas y pensiones "
+    ],
+    [
+      "BOE-A-2014-2599",
+      "title2",
+      "art-4",
+      "Artículo 4. Emblemas y distintivos."
+    ],
+    [
+      "BOE-A-2014-2599",
+      "title3",
+      "art-13",
+      "Artículo 13. Derechos de los Académicos y Académicas."
+    ],
+    [
+      "BOE-A-2014-2599",
+      "title7",
+      "art-41",
+      "Artículo 41. Medalla Carlos Luis de Cuenca y González O"
     ]
   ],
   "merecer": [
@@ -75489,6 +76101,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title6",
       "art-67",
       "Artículo 67. Tasa de aproximación."
+    ],
+    [
+      "BOE-A-2014-6275",
+      "title2",
+      "art-6",
+      "Artículo 6. Cuantías adicionales."
     ]
   ],
   "menoscabe": [
@@ -76543,6 +77161,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title3",
       "art-82",
       "Artículo 82. Sanciones por las infracciones tipificadas"
+    ],
+    [
+      "BOE-A-2014-2599",
+      "title4",
+      "art-26",
+      "Artículo 26. Secciones: número y contenido."
     ]
   ],
   "medibles": [
@@ -78151,6 +78775,42 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2013-13809",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2013-13809",
+      "title2",
+      "art-5",
+      "Artículo 5. Funciones de los organismos públicos superv"
+    ],
+    [
+      "BOE-A-2013-13809",
+      "title3",
+      "art-9",
+      "Artículo 9. Sistemas de gestión de la seguridad operaci"
+    ],
+    [
+      "BOE-A-2013-13809",
+      "title3",
+      "art-10",
+      "Artículo 10. Metas de rendimiento en materia de segurid"
+    ],
+    [
+      "BOE-A-2013-13809",
+      "title3",
+      "art-16",
+      "Artículo 16. Medidas en caso de incumplimiento."
+    ],
+    [
+      "BOE-A-2013-13809",
+      "title5",
+      "art-21",
+      "Artículo 21. Coordinación."
     ]
   ],
   "mediatica": [
@@ -78417,6 +79077,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title1",
       "art-6",
       "Artículo 6. Modificación de la Ley 38/1992, de 28 de di"
+    ],
+    [
+      "BOE-A-2014-3329",
+      "title1",
+      "articulo-unico-modificacion-del-texto-refundido-de-la-ley-ge",
+      "Artículo único. Modificación del texto refundido de la "
     ]
   ],
   "mejore": [
@@ -82985,6 +83651,18 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title1",
       "art-4",
       "Artículo 4. Medidas y accesorios de la bandera de Españ"
+    ],
+    [
+      "BOE-A-2014-6525",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación del Reglamento."
+    ],
+    [
+      "BOE-A-2014-2599",
+      "title7",
+      "art-42",
+      "Artículo 42. Placa de la Real Academia."
     ]
   ],
   "megavatio": [
@@ -87737,6 +88415,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title2",
       "art-10",
       "Artículo 10. Procesos relativos a contratos de trabajo."
+    ],
+    [
+      "BOE-A-2014-5438",
+      "title1",
+      "art-3",
+      "Artículo 3. Condiciones generales para la autorización "
     ]
   ],
   "megabit": [
@@ -88495,6 +89179,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title2",
       "art-5",
       "Artículo 5. Mecanismos de flexibilidad."
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title6",
+      "art-68",
+      "Artículo 68. Competencias de la Administración General "
     ]
   ],
   "mecanizado": [
@@ -90421,6 +91111,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title2",
       "art-23",
       "Artículo 23. Alcance general de la contribución financi"
+    ],
+    [
+      "BOE-A-2013-13809",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "mentalidad": [
@@ -90429,6 +91125,24 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title6",
       "art-95",
       "Artículo 95. Adaptación a situaciones complejas."
+    ],
+    [
+      "BOE-A-2014-458",
+      "title1",
+      "art-2",
+      "Artículo 2. Funciones."
+    ],
+    [
+      "BOE-A-2014-458",
+      "title1",
+      "art-5",
+      "Artículo 5. Pleno."
+    ],
+    [
+      "BOE-A-2014-458",
+      "title2",
+      "art-10",
+      "Artículo 10. Fines y funciones."
     ]
   ],
   "mecanografia": [
@@ -91187,6 +91901,18 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title5",
       "art-64",
       "Artículo 64. Excepciones a la conciliación o mediación "
+    ],
+    [
+      "BOE-A-2013-13647",
+      "title2",
+      "art-4",
+      "Artículo 4. Contenido de la formación del mediador."
+    ],
+    [
+      "BOE-A-2013-13647",
+      "title3",
+      "art-21",
+      "Artículo 21. Información a proporcionar al Registro."
     ]
   ],
   "mezquitas": [
@@ -91759,6 +92485,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title3",
       "art-23",
       "Artículo 23."
+    ],
+    [
+      "BOE-A-2014-1687",
+      "title2",
+      "art-7",
+      "Artículo 7. Patrón de litoral."
     ]
   ],
   "mediase": [
@@ -92025,6 +92757,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title6",
       "articulo-setenta-y-ocho-impuesto-sobre-actividades-economica",
       "Artículo setenta y ocho. Impuesto sobre Actividades Eco"
+    ],
+    [
+      "BOE-A-2014-4515",
+      "title1",
+      "art-4",
+      "Artículo 4. Materias primas."
     ]
   ],
   "medular": [
@@ -92339,6 +93077,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title1",
       "art-3",
       "Artículo 3. Documentos a adjuntar a la solicitud."
+    ],
+    [
+      "BOE-A-2014-7065",
+      "title2",
+      "art-7",
+      "Artículo 7. Donación y obtención de células y tejidos e"
     ]
   ],
   "mecha": [
@@ -92383,6 +93127,18 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title10",
       "art-173",
       "Artículo 173. Regulación."
+    ],
+    [
+      "BOE-A-2014-1687",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2013-13808",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "megaelectronvoltio": [
@@ -92727,6 +93483,22 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title4",
       "art-47",
       "Artículo 47. Actuaciones sujetas a autorización."
+    ]
+  ],
+  "menta": [
+    [
+      "BOE-A-2014-3251",
+      "title1",
+      "art-7",
+      "Artículo 7. Indicaciones facultativas para la categoría"
+    ]
+  ],
+  "memoriam": [
+    [
+      "BOE-A-2014-2599",
+      "title6",
+      "art-34",
+      "Artículo 34. Clases de reuniones."
     ]
   ]
 };

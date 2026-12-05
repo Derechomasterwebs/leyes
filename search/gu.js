@@ -1431,6 +1431,18 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title3",
       "art-22",
       "Artículo 22. Uso de videocámaras."
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title8",
+      "art-73",
+      "Artículo 73. Facultades de inspección."
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title8",
+      "art-81",
+      "Artículo 81. Medidas previas al procedimiento sancionad"
     ]
   ],
   "guias": [
@@ -5117,6 +5129,18 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title1",
       "art-11",
       "Artículo 11. Criterios de valoración de los proyectos."
+    ],
+    [
+      "BOE-A-2014-2489",
+      "title1",
+      "art-12",
+      "Artículo 12. Control de la seguridad de la gestión del "
+    ],
+    [
+      "BOE-A-2013-13723",
+      "title2",
+      "art-5",
+      "Artículo 5. Consejeros generales elegidos en representa"
     ]
   ],
   "guardar": [
@@ -9417,6 +9441,18 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title3",
       "art-23",
       "Artículo 23. Límites de las denominaciones."
+    ],
+    [
+      "BOE-A-2014-6525",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación del guión y el estandarte de Su Ma"
+    ],
+    [
+      "BOE-A-2014-6525",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación del Reglamento."
     ]
   ],
   "guion": [
@@ -9665,6 +9701,18 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title6",
       "art-70",
       "Artículo 70. Límites para la aplicación del régimen sim"
+    ],
+    [
+      "BOE-A-2014-6525",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación del guión y el estandarte de Su Ma"
+    ],
+    [
+      "BOE-A-2014-6525",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación del Reglamento."
     ]
   ],
   "guarderia": [
@@ -9873,6 +9921,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title1",
       "art-13",
       "Artículo 13. Secretaría de Estado de Comunicación."
+    ],
+    [
+      "BOE-A-2014-876",
+      "title1",
+      "art-4",
+      "Artículo 4. Comisión de Seguimiento del contrato Gobier"
     ]
   ],
   "guipuzcoa": [
@@ -14664,6 +14718,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
     ],
     [
       "BOE-A-2015-11729",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación del Reglamento."
+    ],
+    [
+      "BOE-A-2014-6525",
       "title1",
       "art-2",
       "Artículo 2. Modificación del Reglamento."

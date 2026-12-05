@@ -277,6 +277,18 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title5",
       "art-72",
       "Artículo 72. Usos prohibidos de estacionamiento, circul"
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title8",
+      "art-76",
+      "Artículo 76. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title8",
+      "art-84",
+      "Artículo 84. Competencias sancionadoras."
     ]
   ],
   "vulnerar": [
@@ -1811,6 +1823,24 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title10",
       "art-182",
       "Artículo 182. Denegación del reconocimiento y ejecución"
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title8",
+      "art-77",
+      "Artículo 77. Infracciones graves."
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title8",
+      "art-78",
+      "Artículo 78. Infracciones leves."
+    ],
+    [
+      "BOE-A-2014-1525",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación, adscripción y objeto."
     ]
   ],
   "vulneraciones": [
@@ -4341,6 +4371,12 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title1",
       "articulo-tercero-modificacion-de-la-ley-54-2007-de-28-de-dic",
       "Artículo tercero. Modificación de la Ley 54/2007, de 28"
+    ],
+    [
+      "BOE-A-2013-13723",
+      "title2",
+      "art-26",
+      "Artículo 26. Funciones de la comisión de control."
     ]
   ],
   "vuelta": [
@@ -5781,6 +5817,12 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title11",
       "art-2-7",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title3",
+      "art-35",
+      "Artículo 35. Mecanismos de colaboración entre el Minist"
     ]
   ],
   "vulnerada": [
@@ -6689,6 +6731,18 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-42-2007-de-13-de-dicie",
       "Artículo único. Modificación de la Ley 42/2007, de 13 d"
+    ],
+    [
+      "BOE-A-2014-3376",
+      "title3",
+      "art-8",
+      "Artículo 8. Determinación de los componentes de la fact"
+    ],
+    [
+      "BOE-A-2014-3376",
+      "title5",
+      "art-16",
+      "Artículo 16. Precio de la tarifa de último recurso para"
     ]
   ],
   "vui": [
@@ -7039,6 +7093,24 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title1",
       "art-3",
       "Artículo 3. Funciones."
+    ],
+    [
+      "BOE-A-2014-1525",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación, adscripción y objeto."
+    ],
+    [
+      "BOE-A-2014-1525",
+      "title1",
+      "art-3",
+      "Artículo 3. Competencias de la Comisión intersectorial."
+    ],
+    [
+      "BOE-A-2014-1525",
+      "title1",
+      "art-6",
+      "Artículo 6. Grupos de trabajo."
     ]
   ],
   "vulnerando": [
@@ -7457,6 +7529,14 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title2",
       "art-32",
       "Artículo 32. Motivos generales para la denegación del r"
+    ]
+  ],
+  "vuinv": [
+    [
+      "BOE-A-2013-13767",
+      "title3",
+      "art-11",
+      "Artículo 11. Cálculo de la retribución base."
     ]
   ]
 };

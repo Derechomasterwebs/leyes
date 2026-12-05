@@ -8,5 +8,13 @@ window.BOE_SEARCH_SHARDS["fb"] = {
       "art-2",
       "Artículo 2. Definiciones."
     ]
+  ],
+  "fbs": [
+    [
+      "BOE-A-2014-3376",
+      "title3",
+      "art-8",
+      "Artículo 8. Determinación de los componentes de la fact"
+    ]
   ]
 };

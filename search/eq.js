@@ -4287,6 +4287,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title7",
       "art-359",
       "Artículo 359. Aplicación a buques de Estado."
+    ],
+    [
+      "BOE-A-2014-7065",
+      "title3",
+      "art-15",
+      "Artículo 15. Condiciones generales de funcionamiento de"
     ]
   ],
   "equivalencia": [
@@ -6597,6 +6603,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title6",
       "art-36",
       "Artículo 36. Elecciones a Junta de Gobierno."
+    ],
+    [
+      "BOE-A-2013-13810",
+      "title1",
+      "art-4",
+      "Artículo 4. Asignación del nivel mínimo de protección a"
     ]
   ],
   "eqar": [
@@ -7863,6 +7875,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title2",
       "art-15",
       "Artículo 15. Módulo económico de distribución de fondos"
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title3",
+      "art-25",
+      "Artículo 25. Concepto y ámbito de aplicación."
     ]
   ],
   "equivalentes": [
@@ -9471,6 +9489,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title2",
       "art-53",
       "Artículo 53. Modificación de la Ley 21/2003, de 7 de ju"
+    ],
+    [
+      "BOE-A-2013-13727",
+      "title7",
+      "art-34",
+      "Artículo 34. Afectación del importe de las tasas y los "
     ]
   ],
   "equipamiento": [
@@ -12627,6 +12651,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title5",
       "art-290",
       "Artículo 290. Estado de navegabilidad."
+    ],
+    [
+      "BOE-A-2014-5399",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "equivalent": [
@@ -12733,6 +12763,18 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title4",
       "art-11",
       "Artículo 11. Evaluación."
+    ],
+    [
+      "BOE-A-2014-6008",
+      "title4",
+      "art-14",
+      "Artículo 14. Calificación de la prueba de acceso para m"
+    ],
+    [
+      "BOE-A-2014-6008",
+      "title4",
+      "art-19",
+      "Artículo 19. Calificación de la prueba de acceso para m"
     ]
   ],
   "equivalencias": [
@@ -13257,6 +13299,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title1",
       "art-6",
       "Artículo 6. Equivalencias y exenciones."
+    ],
+    [
+      "BOE-A-2014-6008",
+      "title5",
+      "art-30",
+      "Artículo 30. Admisión de estudiantes con estudios unive"
     ]
   ],
   "equiparable": [
@@ -15703,6 +15751,36 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title2",
       "art-4",
       "Artículo 4. Acceso a infraestructuras físicas susceptib"
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title2",
+      "art-9",
+      "Artículo 9. Instalación y explotación de redes públicas"
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title3",
+      "art-30",
+      "Artículo 30. Derecho de ocupación del dominio público."
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title3",
+      "art-38",
+      "Artículo 38. Acceso o uso de las redes de comunicacione"
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title3",
+      "art-49",
+      "Artículo 49. Guías de abonados."
+    ],
+    [
+      "BOE-A-2014-3376",
+      "title6",
+      "art-18",
+      "Artículo 18. Contratos necesarios para el suministro de"
     ]
   ],
   "equivaldria": [
@@ -17079,6 +17157,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title4",
       "art-30",
       "Artículo 30. Funciones."
+    ],
+    [
+      "BOE-A-2014-747",
+      "title1",
+      "articulo-tercero-modificacion-de-la-ley-21-2003-de-7-de-juli",
+      "Artículo tercero. Modificación de la Ley 21/2003, de 7 "
     ]
   ],
   "equitacion": [

@@ -47,6 +47,24 @@ window.BOE_SEARCH_SHARDS["pm"] = {
       "title1",
       "articulo-unico-modificacion-del-real-decreto-216-2014-de-28-",
       "Artículo único. Modificación del Real Decreto 216/2014,"
+    ],
+    [
+      "BOE-A-2014-3376",
+      "title3",
+      "art-9",
+      "Artículo 9. Determinación del coste de producción de la"
+    ],
+    [
+      "BOE-A-2014-3376",
+      "title3",
+      "art-10",
+      "Artículo 10. Determinación del coste de la energía en e"
+    ],
+    [
+      "BOE-A-2014-3376",
+      "title7",
+      "art-24",
+      "Artículo 24. Metodología para la fijación de la retribu"
     ]
   ],
   "pmin": [
@@ -255,6 +273,38 @@ window.BOE_SEARCH_SHARDS["pm"] = {
       "title1",
       "art-6",
       "Artículo 6. Requisitos generales y contenido de los pro"
+    ]
+  ],
+  "pmah": [
+    [
+      "BOE-A-2014-3376",
+      "title3",
+      "art-9",
+      "Artículo 9. Determinación del coste de producción de la"
+    ]
+  ],
+  "pmdh": [
+    [
+      "BOE-A-2014-3376",
+      "title3",
+      "art-10",
+      "Artículo 10. Determinación del coste de la energía en e"
+    ]
+  ],
+  "pmih": [
+    [
+      "BOE-A-2014-3376",
+      "title3",
+      "art-10",
+      "Artículo 10. Determinación del coste de la energía en e"
+    ]
+  ],
+  "pmash": [
+    [
+      "BOE-A-2014-3376",
+      "title3",
+      "art-11",
+      "Artículo 11. Determinación del coste de los servicios d"
     ]
   ]
 };

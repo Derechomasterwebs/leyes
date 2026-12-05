@@ -22545,6 +22545,30 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title2",
       "art-25",
       "Artículo 25. Gastos."
+    ],
+    [
+      "BOE-A-2014-6275",
+      "title4",
+      "art-8",
+      "Artículo 8. Umbrales de renta familiar."
+    ],
+    [
+      "BOE-A-2014-3372",
+      "title6",
+      "art-43",
+      "Artículo 43. Patrimonio y régimen de financiación."
+    ],
+    [
+      "BOE-A-2014-747",
+      "title1",
+      "articulo-octavo-concesion-de-un-credito-extraordinario-en-el",
+      "Artículo octavo. Concesión de un crédito extraordinario"
+    ],
+    [
+      "BOE-A-2014-508",
+      "title4",
+      "art-13",
+      "Artículo 13. Financiación."
     ]
   ],
   "financieros": [
@@ -36033,6 +36057,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title3",
       "art-85",
       "Artículo 85. Forma de llevar los libros."
+    ],
+    [
+      "BOE-A-2014-6277",
+      "title2",
+      "art-5",
+      "Artículo 5. Solicitudes de autorización de uso."
     ]
   ],
   "fileteado": [
@@ -36615,6 +36645,18 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-organica-1-1996-de-1",
       "Artículo primero. Modificación de la Ley Orgánica 1/199"
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title3",
+      "art-47",
+      "Artículo 47. Derechos específicos de los usuarios final"
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title3",
+      "art-50",
+      "Artículo 50. Calidad de servicio."
     ]
   ],
   "fijan": [
@@ -40525,6 +40567,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title8",
       "art-103",
       "Artículo 103. Bases y tipos de cotización a la Segurida"
+    ],
+    [
+      "BOE-A-2014-2360",
+      "title5",
+      "art-17",
+      "Artículo 17. Títulos profesionales básicos y sus efecto"
     ]
   ],
   "firmeza": [
@@ -45295,6 +45343,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title2",
       "art-3",
       "Artículo 3. Requisitos generales."
+    ],
+    [
+      "BOE-A-2014-5438",
+      "title1",
+      "art-5",
+      "Artículo 5. Condiciones para la autorización específica"
     ]
   ],
   "fiel": [
@@ -45999,6 +46053,18 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title1",
       "art-5",
       "Artículo 5. Obligaciones generales y responsabilidad."
+    ],
+    [
+      "BOE-A-2014-3372",
+      "title7",
+      "art-45",
+      "Artículo 45. Contabilidad de la Autoridad Independiente"
+    ],
+    [
+      "BOE-A-2014-3329",
+      "title1",
+      "articulo-unico-modificacion-del-texto-refundido-de-la-ley-ge",
+      "Artículo único. Modificación del texto refundido de la "
     ]
   ],
   "finalizado": [
@@ -48297,6 +48363,18 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title11",
       "art-505",
       "Artículo 505. Tasación pericial."
+    ],
+    [
+      "BOE-A-2014-747",
+      "title1",
+      "articulo-cuarto-modificacion-de-la-ley-17-2012-de-27-de-dici",
+      "Artículo cuarto. Modificación de la Ley 17/2012, de 27 "
+    ],
+    [
+      "BOE-A-2013-13647",
+      "title5",
+      "art-32",
+      "Artículo 32. Acreditación de la identidad y condición d"
     ]
   ],
   "firmado": [
@@ -56067,6 +56145,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title1",
       "art-16",
       "Artículo 16. Reconocimiento académico y acreditación."
+    ],
+    [
+      "BOE-A-2014-6084",
+      "title2",
+      "art-16",
+      "Artículo 16. Documentación y puesta en servicio de las "
     ]
   ],
   "finiquito": [
@@ -57131,6 +57215,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title2",
       "art-10",
       "Artículo 10. Suspensión y disolución de las organizacio"
+    ],
+    [
+      "BOE-A-2014-2599",
+      "title4",
+      "art-23",
+      "Artículo 23. Tesorería."
     ]
   ],
   "finaliza": [
@@ -57439,6 +57529,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title9",
       "art-455",
       "Artículo 455. Momento inicial y final de la cobertura."
+    ],
+    [
+      "BOE-A-2014-3372",
+      "title4",
+      "art-27",
+      "Artículo 27. Designación y cese del Presidente."
     ]
   ],
   "fijando": [
@@ -62813,6 +62909,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title8",
       "art-39",
       "Artículo 39. Comunicación, constitución y funcionamient"
+    ],
+    [
+      "BOE-A-2014-834",
+      "title8",
+      "art-20",
+      "Artículo 20. Medio propio instrumental y servicio técni"
     ]
   ],
   "firmara": [
@@ -63289,6 +63391,18 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-hipotecaria-en-su-re",
       "Artículo primero. Modificación de la Ley Hipotecaria en"
+    ],
+    [
+      "BOE-A-2014-7065",
+      "title2",
+      "art-10",
+      "Artículo 10. Selección y evaluación del donante."
+    ],
+    [
+      "BOE-A-2014-6436",
+      "title1",
+      "art-4",
+      "Articulo 4. Obligaciones de los operadores."
     ]
   ],
   "fiscalizador": [
@@ -67073,6 +67187,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title1",
       "art-5",
       "Artículo 5. Informes de seguimiento."
+    ],
+    [
+      "BOE-A-2014-6277",
+      "title2",
+      "art-5",
+      "Artículo 5. Solicitudes de autorización de uso."
     ]
   ],
   "fichas": [
@@ -70275,6 +70395,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title11",
       "art-508",
       "Artículo 508. Nombramiento e intervención del liquidado"
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title5",
+      "art-64",
+      "Artículo 64. Duración, modificación, extinción y revoca"
     ]
   ],
   "financiado": [
@@ -70907,6 +71033,30 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title1",
       "art-13-ter",
       "Artículo 13 ter. Obligaciones vinculadas al Plan de Rec"
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title3",
+      "art-27",
+      "Artículo 27. Coste y financiación del servicio universa"
+    ],
+    [
+      "BOE-A-2014-3329",
+      "title1",
+      "articulo-unico-modificacion-del-texto-refundido-de-la-ley-ge",
+      "Artículo único. Modificación del texto refundido de la "
+    ],
+    [
+      "BOE-A-2013-13767",
+      "title3",
+      "art-12",
+      "Artículo 12. Cálculo del término de retribución por inv"
+    ],
+    [
+      "BOE-A-2013-13767",
+      "title6",
+      "art-21",
+      "Artículo 21. Extensión de las redes de distribución."
     ]
   ],
   "figurando": [
@@ -71137,6 +71287,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-19-1994-de-6-de-julio-",
       "Artículo único. Modificación de la Ley 19/1994, de 6 de"
+    ],
+    [
+      "BOE-A-2014-2599",
+      "title2",
+      "art-4",
+      "Artículo 4. Emblemas y distintivos."
     ]
   ],
   "fidelizacion": [
@@ -72801,6 +72957,24 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title2",
       "art-7",
       "Artículo 7. Procedimientos de autorización o de modific"
+    ],
+    [
+      "BOE-A-2014-7065",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title3",
+      "art-45",
+      "Artículo 45. Infraestructuras comunes y redes de comuni"
+    ],
+    [
+      "BOE-A-2014-3329",
+      "title1",
+      "articulo-unico-modificacion-del-texto-refundido-de-la-ley-ge",
+      "Artículo único. Modificación del texto refundido de la "
     ]
   ],
   "financien": [
@@ -73571,6 +73745,18 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title1",
       "art-5",
       "Artículo 5. Actuaciones financiables."
+    ],
+    [
+      "BOE-A-2014-3372",
+      "title7",
+      "art-44",
+      "Artículo 44. Régimen presupuestario."
+    ],
+    [
+      "BOE-A-2013-13726",
+      "title1",
+      "art-2",
+      "Artículo 2. Autoridades en las que se desconcentra."
     ]
   ],
   "figurase": [
@@ -73717,6 +73903,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title6",
       "art-62",
       "Artículo 62. Deducciones."
+    ],
+    [
+      "BOE-A-2013-13647",
+      "title3",
+      "art-21",
+      "Artículo 21. Información a proporcionar al Registro."
     ]
   ],
   "filial": [
@@ -76331,6 +76523,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title3",
       "art-61",
       "Artículo 61. Desajustes temporales entre ingresos y cos"
+    ],
+    [
+      "BOE-A-2013-13767",
+      "title7",
+      "art-25",
+      "Artículo 25. Criterios para la determinación de los pag"
     ]
   ],
   "finca": [
@@ -79161,6 +79359,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title5",
       "art-24",
       "Artículo 24. De la ejecución de los acuerdos y Libros d"
+    ],
+    [
+      "BOE-A-2013-13722",
+      "title3",
+      "art-5",
+      "Artículo 5. Formato de las facturas electrónicas y su f"
     ]
   ],
   "filatelico": [
@@ -83497,6 +83701,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title3",
       "art-3",
       "Art. 3. Clases de horchata de chufa."
+    ],
+    [
+      "BOE-A-2014-6277",
+      "title2",
+      "art-5",
+      "Artículo 5. Solicitudes de autorización de uso."
     ]
   ],
   "fideicomiso": [
@@ -84581,6 +84791,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title1",
       "art-11",
       "Artículo 11. Materias primas y otros ingredientes."
+    ],
+    [
+      "BOE-A-2014-3251",
+      "title1",
+      "art-3",
+      "Artículo 3. Normas complementarias para la producción, "
     ]
   ],
   "finas": [
@@ -85413,6 +85629,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title1",
       "art-2",
       "Artículo 2. Modificación del Reglamento."
+    ],
+    [
+      "BOE-A-2014-6525",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación del Reglamento."
     ]
   ],
   "fina": [
@@ -85656,6 +85878,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
     ],
     [
       "BOE-A-2015-14082",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2014-7065",
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
@@ -86303,6 +86531,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-21-2013-de-9-de-diciem",
       "Artículo único. Modificación de la Ley 21/2013, de 9 de"
+    ],
+    [
+      "BOE-A-2014-2489",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "figurarla": [

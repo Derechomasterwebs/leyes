@@ -6881,6 +6881,36 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title3",
       "art-22",
       "Artículo 22. Curso para la obtención del diploma de est"
+    ],
+    [
+      "BOE-A-2014-6008",
+      "title2",
+      "art-3",
+      "Artículo 3. Acceso a los estudios universitarios oficia"
+    ],
+    [
+      "BOE-A-2014-6008",
+      "title3",
+      "art-5",
+      "Artículo 5. Principios generales de admisión a las ense"
+    ],
+    [
+      "BOE-A-2014-6008",
+      "title3",
+      "art-9",
+      "Artículo 9. Formas de admisión a las enseñanzas univers"
+    ],
+    [
+      "BOE-A-2014-6008",
+      "title5",
+      "art-29",
+      "Artículo 29. Cambio de universidad y/o estudios univers"
+    ],
+    [
+      "BOE-A-2014-6008",
+      "title5",
+      "art-30",
+      "Artículo 30. Admisión de estudiantes con estudios unive"
     ]
   ],
   "ecologia": [
@@ -7925,6 +7955,12 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title2",
       "art-3",
       "Artículo 3. Finalidades y requisitos mínimos de las org"
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title5",
+      "art-60",
+      "Artículo 60. De la administración del dominio público r"
     ]
   ],
   "eco": [
@@ -13431,6 +13467,12 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title3",
       "art-6",
       "Artículo 6. Pruebas relativas al grado de integración e"
+    ],
+    [
+      "BOE-A-2014-6525",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación del Reglamento."
     ]
   ],
   "ecogeograficos": [

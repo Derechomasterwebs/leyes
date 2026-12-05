@@ -92,5 +92,13 @@ window.BOE_SEARCH_SHARDS["ph"] = {
       "art-48",
       "Artículo 48. Objeto, ámbito de aplicación y dotación."
     ]
+  ],
+  "phoenix": [
+    [
+      "BOE-A-2014-3251",
+      "title1",
+      "art-8",
+      "Artículo 8. Indicaciones facultativas para las bebidas "
+    ]
   ]
 };

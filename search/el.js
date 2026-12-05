@@ -10305,6 +10305,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title4",
       "art-17",
       "Artículo 17. Competencias."
+    ],
+    [
+      "BOE-A-2013-13727",
+      "title4",
+      "art-16",
+      "Artículo 16. Competencias del Consejo de Administración"
     ]
   ],
   "elaboraran": [
@@ -16771,6 +16777,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title1",
       "art-2",
       "Artículo 2. Funciones."
+    ],
+    [
+      "BOE-A-2013-13809",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "eliminar": [
@@ -19315,6 +19327,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title8",
       "art-220",
       "Artículo 220. Competencias de la Administración General"
+    ],
+    [
+      "BOE-A-2014-1525",
+      "title1",
+      "art-6",
+      "Artículo 6. Grupos de trabajo."
     ]
   ],
   "elaborada": [
@@ -20079,6 +20097,36 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title2",
       "art-34",
       "Artículo 34. Establecimiento de las tarifas aeroportuar"
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title3",
+      "art-34",
+      "Artículo 34. Colaboración entre administraciones públic"
+    ],
+    [
+      "BOE-A-2014-3372",
+      "title2",
+      "art-6",
+      "Artículo 6. Facultades y deber de colaboración en la re"
+    ],
+    [
+      "BOE-A-2014-834",
+      "title4",
+      "art-12",
+      "Artículo 12. La Comisión Consultiva de Ahorro y Eficien"
+    ],
+    [
+      "BOE-A-2014-747",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-39-2003-de-17-de-nov",
+      "Artículo primero. Modificación de la Ley 39/2003, de 17"
+    ],
+    [
+      "BOE-A-2013-13809",
+      "title4",
+      "art-18",
+      "Artículo 18. Revisión."
     ]
   ],
   "electronicas": [
@@ -25221,6 +25269,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title1",
       "art-6",
       "Artículo 6. Declaraciones obligatorias de entregas y ve"
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title3",
+      "art-34",
+      "Artículo 34. Colaboración entre administraciones públic"
     ]
   ],
   "elegir": [
@@ -26889,6 +26943,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title5",
       "art-35",
       "Artículo 35. Juntas de Gobierno Territoriales."
+    ],
+    [
+      "BOE-A-2014-2599",
+      "title4",
+      "art-27",
+      "Artículo 27. Secciones: composición y funciones."
     ]
   ],
   "electorales": [
@@ -32817,6 +32877,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title5",
       "art-31",
       "Artículo 31. La Junta de Delegaciones."
+    ],
+    [
+      "BOE-A-2014-5738",
+      "title2",
+      "art-5",
+      "Artículo 5. Composición del Pleno."
     ]
   ],
   "electronicamente": [
@@ -35297,6 +35363,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title2",
       "art-18",
       "Artículo 18. Despacho de buques."
+    ],
+    [
+      "BOE-A-2013-13723",
+      "title3",
+      "art-44",
+      "Artículo 44. Plan financiero."
     ]
   ],
   "elegira": [
@@ -35881,6 +35953,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title2",
       "art-6",
       "Artículo 6. Modificación del Real Decreto-ley 20/2012, "
+    ],
+    [
+      "BOE-A-2014-2599",
+      "title4",
+      "art-27",
+      "Artículo 27. Secciones: composición y funciones."
     ]
   ],
   "els": [
@@ -37559,6 +37637,42 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title2",
       "art-7",
       "Artículo 7. Procedimientos de autorización o de modific"
+    ],
+    [
+      "BOE-A-2014-6085",
+      "title1",
+      "art-5",
+      "Artículo 5. Autorización y registro de operadores produ"
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title2",
+      "art-11",
+      "Artículo 11. Normas técnicas."
+    ],
+    [
+      "BOE-A-2014-3372",
+      "title3",
+      "art-21",
+      "Artículo 21. Informe sobre los planes económico-financi"
+    ],
+    [
+      "BOE-A-2014-3372",
+      "title4",
+      "art-33",
+      "Artículo 33. Comité Directivo."
+    ],
+    [
+      "BOE-A-2013-13809",
+      "title2",
+      "art-6",
+      "Artículo 6. Funciones de los organismos públicos que se"
+    ],
+    [
+      "BOE-A-2013-13723",
+      "title3",
+      "art-44",
+      "Artículo 44. Plan financiero."
     ]
   ],
   "eleven": [
@@ -42595,6 +42709,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title2",
       "art-52",
       "Artículo 52. Actividades prohibidas en el mar territori"
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title5",
+      "art-66",
+      "Artículo 66. Neutralidad tecnológica y de servicios en "
     ]
   ],
   "eludan": [
@@ -42899,6 +43019,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title3",
       "art-109",
       "Artículo 109. Forma del contrato."
+    ],
+    [
+      "BOE-A-2014-6008",
+      "title4",
+      "art-17",
+      "Artículo 17. Acceso para mayores de 45 años."
     ]
   ],
   "elegidas": [
@@ -43237,6 +43363,24 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title4",
       "art-40",
       "Artículo 40. Convocatoria electoral y proceso de elecci"
+    ],
+    [
+      "BOE-A-2014-6008",
+      "title4",
+      "art-12",
+      "Artículo 12. Prueba de acceso a la universidad para may"
+    ],
+    [
+      "BOE-A-2014-2599",
+      "title3",
+      "art-5",
+      "Artículo 5. Clases de Académicos y Académicas."
+    ],
+    [
+      "BOE-A-2013-13723",
+      "title2",
+      "art-29",
+      "Artículo 29. Comisión de retribuciones y nombramientos."
     ]
   ],
   "elevados": [
@@ -43955,6 +44099,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title6",
       "art-186",
       "Artículo 186. Constitución de fianza definitiva."
+    ],
+    [
+      "BOE-A-2013-13723",
+      "title2",
+      "art-26",
+      "Artículo 26. Funciones de la comisión de control."
     ]
   ],
   "electas": [
@@ -44241,6 +44391,18 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title4",
       "art-20",
       "Artículo 20. Competencias del Presidente."
+    ],
+    [
+      "BOE-A-2014-2599",
+      "title3",
+      "art-6",
+      "Artículo 6. Académicos y Académicas de número."
+    ],
+    [
+      "BOE-A-2013-13723",
+      "title2",
+      "art-3",
+      "Artículo 3. Órganos de gobierno."
     ]
   ],
   "eliminatorias": [
@@ -44437,6 +44599,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title6",
       "art-71",
       "Artículo 71. Canon por utilización de las líneas ferrov"
+    ],
+    [
+      "BOE-A-2013-13727",
+      "title3",
+      "art-13",
+      "Artículo 13. Régimen jurídico de la contratación en ADI"
     ]
   ],
   "electrico": [
@@ -47265,6 +47433,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title3",
       "art-23",
       "Artículo 23. Cese."
+    ],
+    [
+      "BOE-A-2014-2599",
+      "title3",
+      "art-13",
+      "Artículo 13. Derechos de los Académicos y Académicas."
     ]
   ],
   "elusion": [
@@ -47749,6 +47923,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title6",
       "art-43",
       "Artículo 43. Pasivos susceptibles de exclusión de la re"
+    ],
+    [
+      "BOE-A-2014-3673",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito de aplicación."
     ]
   ],
   "eliminarse": [
@@ -48145,6 +48325,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title7",
       "art-35",
       "Artículo 35. Cargaderos."
+    ],
+    [
+      "BOE-A-2013-13767",
+      "title7",
+      "art-29",
+      "Artículo 29. Pagos por derechos de enganche, verificaci"
     ]
   ],
   "electrotecnico": [
@@ -48351,6 +48537,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title1",
       "articulo-unico-aprobacion-de-la-instruccion-tecnica-compleme",
       "Artículo único. Aprobación de la Instrucción técnica co"
+    ],
+    [
+      "BOE-A-2013-13767",
+      "title7",
+      "art-27",
+      "Artículo 27. Suministros eventuales y de temporada."
     ]
   ],
   "electrodependencia": [
@@ -49545,6 +49737,18 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title7",
       "art-34",
       "Artículo 34. Edificios."
+    ],
+    [
+      "BOE-A-2014-6085",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2014-6085",
+      "title1",
+      "art-5",
+      "Artículo 5. Autorización y registro de operadores produ"
     ]
   ],
   "electrodomesticos": [
@@ -51047,6 +51251,18 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2014-5399",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title2",
+      "art-11",
+      "Artículo 11. Normas técnicas."
     ]
   ],
   "elenco": [
@@ -51667,6 +51883,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title9",
       "art-62",
       "Artículo 62. Modificación de la Ley 35/2003, de 4 de no"
+    ],
+    [
+      "BOE-A-2013-13809",
+      "title2",
+      "art-8",
+      "Artículo 8. Protección de la información facilitada en "
     ]
   ],
   "elevadora": [
@@ -51965,6 +52187,18 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title2",
       "art-9",
       "Artículo 9. Organización del Establecimiento Penitencia"
+    ],
+    [
+      "BOE-A-2014-3329",
+      "title1",
+      "articulo-unico-modificacion-del-texto-refundido-de-la-ley-ge",
+      "Artículo único. Modificación del texto refundido de la "
+    ],
+    [
+      "BOE-A-2014-747",
+      "title1",
+      "articulo-decimo-modificacion-del-texto-refundido-de-la-ley-d",
+      "Artículo décimo. Modificación del texto refundido de la"
     ]
   ],
   "elevador": [
@@ -52347,6 +52581,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title20",
       "art-359",
       "Artículo 359."
+    ],
+    [
+      "BOE-A-2014-3673",
+      "title3",
+      "art-11",
+      "Artículo 11. Presentación, tramitación y resolución ini"
     ]
   ],
   "eligieron": [

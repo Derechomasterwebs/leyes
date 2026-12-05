@@ -5145,6 +5145,18 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title3",
       "art-90",
       "Artículo 90. Efectos del abanderamiento."
+    ],
+    [
+      "BOE-A-2013-13808",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2013-13808",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "abastecimiento": [
@@ -6731,6 +6743,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title9",
       "art-451",
       "Artículo 451. Primas y extornos."
+    ],
+    [
+      "BOE-A-2014-6008",
+      "title3",
+      "art-5",
+      "Artículo 5. Principios generales de admisión a las ense"
     ]
   ],
   "abandono": [
@@ -7833,6 +7851,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title9",
       "art-443",
       "Artículo 443. Responsabilidad por abordajes."
+    ],
+    [
+      "BOE-A-2014-1687",
+      "title7",
+      "art-29",
+      "Artículo 29. Inspección de buques pesqueros con pabelló"
     ]
   ],
   "abusiva": [
@@ -19705,6 +19729,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title2",
       "art-32",
       "Artículo 32. Régimen de las tarifas aeroportuarias."
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title5",
+      "art-60",
+      "Artículo 60. De la administración del dominio público r"
     ]
   ],
   "abstenerse": [
@@ -21819,6 +21849,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title8",
       "art-49",
       "Artículo 49. Apreciación de oficio de la inmunidad por "
+    ],
+    [
+      "BOE-A-2013-13809",
+      "title3",
+      "art-16",
+      "Artículo 16. Medidas en caso de incumplimiento."
     ]
   ],
   "abonada": [
@@ -22469,6 +22505,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title5",
       "art-96",
       "Artículo 96. Requisitos para emitir una resolución de l"
+    ],
+    [
+      "BOE-A-2013-13767",
+      "title7",
+      "art-24",
+      "Artículo 24. Retribución por acometidas."
     ]
   ],
   "abogacia": [
@@ -25443,6 +25485,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title5",
       "art-61",
       "Artículo 61. Faltas muy graves."
+    ],
+    [
+      "BOE-A-2014-3329",
+      "title1",
+      "articulo-unico-modificacion-del-texto-refundido-de-la-ley-ge",
+      "Artículo único. Modificación del texto refundido de la "
     ]
   ],
   "absolutos": [
@@ -26023,6 +26071,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title8",
       "art-225",
       "Artículo 225. Competencias municipales."
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title3",
+      "art-26",
+      "Artículo 26. Designación de los operadores encargados d"
     ]
   ],
   "abonado": [
@@ -27521,6 +27575,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title3",
       "art-122",
       "Artículo 122. Régimen jurídico de los privilegios marít"
+    ],
+    [
+      "BOE-A-2014-3372",
+      "title3",
+      "art-23",
+      "Artículo 23. Elaboración de estudios por la Autoridad I"
     ]
   ],
   "absoluto": [
@@ -28039,6 +28099,18 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title1",
       "art-2",
       "Artículo 2. Modificación del Real Decreto-ley 6/2012, d"
+    ],
+    [
+      "BOE-A-2014-6275",
+      "title4",
+      "art-10",
+      "Artículo 10. Deducciones de la renta familiar."
+    ],
+    [
+      "BOE-A-2013-13767",
+      "title3",
+      "art-14",
+      "Artículo 14. Tasa de retribución financiera del activo "
     ]
   ],
   "absorbidas": [
@@ -29745,6 +29817,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title2",
       "art-53",
       "Artículo 53. Modificación de la Ley 21/2003, de 7 de ju"
+    ],
+    [
+      "BOE-A-2014-1687",
+      "title4",
+      "art-14",
+      "Artículo 14. Calidad de la formación."
     ]
   ],
   "abran": [
@@ -30437,6 +30515,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title16",
       "art-10-6",
       "Artículo 10. Comportamiento ante un incendio en un loca"
+    ],
+    [
+      "BOE-A-2013-13727",
+      "title3",
+      "art-8",
+      "Artículo 8. Puesta en funcionamiento de la infraestruct"
     ]
   ],
   "abonarsele": [
@@ -32475,6 +32559,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title3",
       "art-10",
       "Artículo 10. Servicios."
+    ],
+    [
+      "BOE-A-2014-3329",
+      "title1",
+      "articulo-unico-modificacion-del-texto-refundido-de-la-ley-ge",
+      "Artículo único. Modificación del texto refundido de la "
     ]
   ],
   "absolucion": [
@@ -33075,6 +33165,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-organica-1-1996-de-1",
       "Artículo primero. Modificación de la Ley Orgánica 1/199"
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title3",
+      "art-47",
+      "Artículo 47. Derechos específicos de los usuarios final"
     ]
   ],
   "abstendra": [
@@ -35649,6 +35745,18 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title2",
       "art-24",
       "Artículo 24. Propuesta de Aena, S.A., de Documento de R"
+    ],
+    [
+      "BOE-A-2013-13727",
+      "title3",
+      "art-3",
+      "Artículo 3. Competencias y funciones de ADIF-Alta Veloc"
+    ],
+    [
+      "BOE-A-2013-13727",
+      "title4",
+      "art-16",
+      "Artículo 16. Competencias del Consejo de Administración"
     ]
   ],
   "abreviados": [
@@ -37459,6 +37567,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title2",
       "art-3",
       "Artículo 3. Alcance de la exigencia y criterios mínimos"
+    ],
+    [
+      "BOE-A-2013-13767",
+      "title6",
+      "art-22",
+      "Artículo 22. Procedimientos de operación de las redes d"
     ]
   ],
   "abogadas": [
@@ -38945,6 +39059,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title3",
       "art-16-bis",
       "Artículo 16 bis. Facultad de prohibir determinadas dist"
+    ],
+    [
+      "BOE-A-2013-13809",
+      "title5",
+      "art-22",
+      "Artículo 22. Comité de Coordinación del Programa."
     ]
   ],
   "absolvire": [
@@ -40021,6 +40141,18 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title3",
       "art-16",
       "Artículo 16. Informe del análisis de las quejas."
+    ],
+    [
+      "BOE-A-2014-3673",
+      "title3",
+      "art-13",
+      "Artículo 13. Informe del análisis de las quejas."
+    ],
+    [
+      "BOE-A-2013-13809",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "aborden": [
@@ -40865,6 +40997,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title1",
       "art-8",
       "Artículo 8. Especialidades en la comercialización y rep"
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title3",
+      "art-34",
+      "Artículo 34. Colaboración entre administraciones públic"
     ]
   ],
   "abriendo": [
@@ -43855,6 +43993,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title2",
       "articulo-tercero-modificacion-de-la-ley-15-2007-de-3-de-juli",
       "Artículo tercero. Modificación de la Ley 15/2007, de 3 "
+    ],
+    [
+      "BOE-A-2014-6084",
+      "title2",
+      "art-14",
+      "Artículo 14. Especificaciones particulares de las insta"
     ]
   ],
   "abstienen": [
@@ -44035,6 +44179,24 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title1",
       "art-3",
       "Artículo 3. Zonas de navegación y categorías de diseño."
+    ],
+    [
+      "BOE-A-2014-1687",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2013-13808",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2013-13808",
+      "title1",
+      "art-20",
+      "Artículo 20. Reglas especiales sobre usos y aguas abrig"
     ]
   ],
   "abonadoras": [
@@ -44249,6 +44411,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title1",
       "art-2",
       "Artículo 2. Modificación del Reglamento."
+    ],
+    [
+      "BOE-A-2014-6525",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación del Reglamento."
     ]
   ],
   "abstuviere": [
@@ -44265,6 +44433,22 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title9",
       "art-416",
       "Artículo 416. Coaseguro."
+    ]
+  ],
+  "abdicacion": [
+    [
+      "BOE-A-2014-6476",
+      "title1",
+      "articulo-unico-abdicacion-de-su-majestad-el-rey-don-juan-car",
+      "Artículo único. Abdicación de Su Majestad el Rey Don Ju"
+    ]
+  ],
+  "abdica": [
+    [
+      "BOE-A-2014-6476",
+      "title1",
+      "articulo-unico-abdicacion-de-su-majestad-el-rey-don-juan-car",
+      "Artículo único. Abdicación de Su Majestad el Rey Don Ju"
     ]
   ]
 };

@@ -5351,6 +5351,12 @@ window.BOE_SEARCH_SHARDS["ul"] = {
       "title6",
       "art-125",
       "Artículo 125. Competencias para la adopción de decision"
+    ],
+    [
+      "BOE-A-2013-13722",
+      "title3",
+      "art-6",
+      "Artículo 6. Punto general de entrada de facturas electr"
     ]
   ],
   "ultimaran": [
@@ -6023,6 +6029,12 @@ window.BOE_SEARCH_SHARDS["ul"] = {
       "title3",
       "art-49",
       "Artículo 49. Redes de telecomunicación de acceso ultrar"
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title3",
+      "art-45",
+      "Artículo 45. Infraestructuras comunes y redes de comuni"
     ]
   ],
   "ultimado": [
@@ -6933,6 +6945,18 @@ window.BOE_SEARCH_SHARDS["ul"] = {
       "title1",
       "art-7",
       "Artículo 7. Secretaría General de Telecomunicaciones, I"
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title1",
+      "art-3",
+      "Artículo 3. Objetivos y principios de la Ley."
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title3",
+      "art-32",
+      "Artículo 32. Ubicación compartida y uso compartido de l"
     ]
   ],
   "ullage": [

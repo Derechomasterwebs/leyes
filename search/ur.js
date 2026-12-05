@@ -11237,6 +11237,12 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title2",
       "art-5",
       "Artículo 5. Obligaciones generales."
+    ],
+    [
+      "BOE-A-2013-13767",
+      "title7",
+      "art-26",
+      "Artículo 26. Reserva de uso de locales."
     ]
   ],
   "url": [
@@ -12995,6 +13001,12 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title5",
       "art-67",
       "Artículo 67. Catalogación de los tramos naturales y urb"
+    ],
+    [
+      "BOE-A-2013-13767",
+      "title7",
+      "art-25",
+      "Artículo 25. Criterios para la determinación de los pag"
     ]
   ],
   "urbanizables": [

@@ -571,6 +571,18 @@ window.BOE_SEARCH_SHARDS["xi"] = {
       "title3",
       "art-75",
       "Artículo 75. Obligaciones de aportación al Fondo Nacion"
+    ],
+    [
+      "BOE-A-2014-7065",
+      "title3",
+      "art-23-bis",
+      "Artículo 23 bis. Autorización de actividades de los est"
+    ],
+    [
+      "BOE-A-2014-2360",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "xiv": [
@@ -915,6 +927,12 @@ window.BOE_SEARCH_SHARDS["xi"] = {
       "title11",
       "art-212",
       "Artículo 212. Información específica sobre el curso de "
+    ],
+    [
+      "BOE-A-2014-2360",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "xiii": [
@@ -1319,6 +1337,18 @@ window.BOE_SEARCH_SHARDS["xi"] = {
       "title11",
       "art-212",
       "Artículo 212. Información específica sobre el curso de "
+    ],
+    [
+      "BOE-A-2014-7065",
+      "title3",
+      "art-23-ter",
+      "Artículo 23 ter. Acuerdos escritos con proveedores de t"
+    ],
+    [
+      "BOE-A-2014-2360",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "xiphias": [

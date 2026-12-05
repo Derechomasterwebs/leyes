@@ -1339,6 +1339,12 @@ window.BOE_SEARCH_SHARDS["ol"] = {
       "title18",
       "art-32-10",
       "Artículo 32. Protección de riberas."
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title2",
+      "art-14",
+      "Artículo 14. Obligaciones específicas aplicables a los "
     ]
   ],
   "olivenza": [

@@ -3385,6 +3385,12 @@ window.BOE_SEARCH_SHARDS["ep"] = {
       "title4",
       "art-23",
       "Artículo 23. Competencias en materia de acceso e interc"
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title6",
+      "art-70",
+      "Artículo 70. La Comisión Nacional de los Mercados y la "
     ]
   ],
   "epe": [
@@ -4113,6 +4119,12 @@ window.BOE_SEARCH_SHARDS["ep"] = {
       "title13",
       "art-123",
       "Artículo 123. Cuantía y particularidades que afectan al"
+    ],
+    [
+      "BOE-A-2014-3376",
+      "title3",
+      "art-8",
+      "Artículo 8. Determinación de los componentes de la fact"
     ]
   ],
   "epizootiologica": [
@@ -4335,6 +4347,28 @@ window.BOE_SEARCH_SHARDS["ep"] = {
       "title9",
       "art-6-5",
       "Artículo 6. Certificado de conformidad."
+    ]
+  ],
+  "eph": [
+    [
+      "BOE-A-2014-3376",
+      "title3",
+      "art-8",
+      "Artículo 8. Determinación de los componentes de la fact"
+    ]
+  ],
+  "eperd": [
+    [
+      "BOE-A-2013-13767",
+      "title9",
+      "art-35",
+      "Artículo 35. Definiciones de pérdidas a efectos del inc"
+    ],
+    [
+      "BOE-A-2013-13767",
+      "title9",
+      "art-36",
+      "Artículo 36. Cálculo del valor del incentivo a la reduc"
     ]
   ]
 };

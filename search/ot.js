@@ -9791,6 +9791,18 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title1",
       "art-3",
       "Artículo 3. Normas relativas a la determinación de la c"
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title5",
+      "art-64",
+      "Artículo 64. Duración, modificación, extinción y revoca"
+    ],
+    [
+      "BOE-A-2014-1054",
+      "title1",
+      "art-4",
+      "Artículo 4. Requisitos para la matanza en las explotaci"
     ]
   ],
   "otorgaron": [
@@ -9841,6 +9853,12 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title2",
       "art-39",
       "Artículo 39. Refinanciación de los préstamos concedidos"
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title5",
+      "art-64",
+      "Artículo 64. Duración, modificación, extinción y revoca"
     ]
   ],
   "otorgante": [
@@ -13273,6 +13291,18 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title1",
       "art-9",
       "Artículo 9. Criterios de otorgamiento y ponderación."
+    ],
+    [
+      "BOE-A-2013-13723",
+      "title2",
+      "art-14",
+      "Artículo 14. Organización y funcionamiento de la asambl"
+    ],
+    [
+      "BOE-A-2013-13723",
+      "title2",
+      "art-21",
+      "Artículo 21. Organización y funcionamiento del consejo "
     ]
   ],
   "otc": [
@@ -13563,6 +13593,12 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title6",
       "art-44",
       "Artículo 44."
+    ],
+    [
+      "BOE-A-2014-4950",
+      "title2",
+      "art-19",
+      "Artículo 19. Principios generales."
     ]
   ],
   "otorgandoles": [
