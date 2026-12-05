@@ -1095,6 +1095,18 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title2",
       "art-5",
       "Artículo 5. Clases de operadores registrados."
+    ],
+    [
+      "BOE-A-2015-8563",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2015-8563",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "lograr": [
@@ -1943,6 +1955,60 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title1",
       "art-15",
       "Artículo 15. Notificación de operaciones sospechosas."
+    ],
+    [
+      "BOE-A-2009-2074",
+      "title3",
+      "art-29",
+      "Artículo 29. Acatamiento y transmisión de la decisión."
+    ],
+    [
+      "BOE-A-2009-2074",
+      "title7",
+      "art-124",
+      "Artículo 124. Cualidades necesarias."
+    ],
+    [
+      "BOE-A-1982-28915",
+      "title3",
+      "art-13",
+      "Art. 13."
+    ],
+    [
+      "BOE-A-2008-2595",
+      "title5",
+      "art-26",
+      "Artículo 26. Funciones de la Dirección de la Agencia."
+    ],
+    [
+      "BOE-A-2023-22764",
+      "title3",
+      "art-68",
+      "Artículo 68. Excepción de todos los requisitos de infor"
+    ],
+    [
+      "BOE-A-2015-12056",
+      "title6",
+      "art-45",
+      "Artículo 45. Contenido y ejecución del plan de reorgani"
+    ],
+    [
+      "BOE-A-2015-12056",
+      "title8",
+      "art-62",
+      "Artículo 62. Resolución de filiales que formen parte de"
+    ],
+    [
+      "BOE-A-2015-12056",
+      "title8",
+      "art-63",
+      "Artículo 63. Resolución de grupo."
+    ],
+    [
+      "BOE-A-2015-12056",
+      "title9",
+      "art-66",
+      "Artículo 66. Derecho a rehusar el reconocimiento o la e"
     ]
   ],
   "logisticos": [
@@ -2127,6 +2193,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title2",
       "art-5",
       "Artículo 5. Prevención y reducción de la exposición."
+    ],
+    [
+      "BOE-A-2015-12056",
+      "title9",
+      "art-67",
+      "Artículo 67. Resolución de sucursales de entidades de t"
     ]
   ],
   "localizacion": [
@@ -4861,6 +4933,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title4",
       "art-17",
       "Artículo 17. La Dirección de Prestación de Infraestruct"
+    ],
+    [
+      "BOE-A-2018-16673",
+      "title7",
+      "art-53",
+      "Artículo 53. Alcance de la actividad de investigación."
     ]
   ],
   "logico": [
@@ -4913,6 +4991,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title4",
       "art-17",
       "Artículo 17. La Dirección de Prestación de Infraestruct"
+    ],
+    [
+      "BOE-A-2008-2595",
+      "title5",
+      "art-29",
+      "Artículo 29. Secretaría General."
     ]
   ],
   "logicamente": [
@@ -5601,6 +5685,36 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title1",
       "art-36",
       "Artículo 36."
+    ],
+    [
+      "BOE-A-1996-750",
+      "title1",
+      "art-7",
+      "Artículo 7. Extensión temporal."
+    ],
+    [
+      "BOE-A-1996-750",
+      "title2",
+      "art-17",
+      "Artículo 17. Comprobación de datos, resolución y notifi"
+    ],
+    [
+      "BOE-A-2014-12652",
+      "title2",
+      "art-17",
+      "Artículo 17. Pérdida de destino."
+    ],
+    [
+      "BOE-A-2014-12652",
+      "title4",
+      "art-59",
+      "Artículo 59. Resolución."
+    ],
+    [
+      "BOE-A-1982-28915",
+      "title4",
+      "art-66",
+      "Art. 66."
     ]
   ],
   "logrado": [
@@ -6395,6 +6509,18 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title2",
       "art-2-7",
       "Artículo 2. Definición de los sistemas de explotación d"
+    ],
+    [
+      "BOE-A-2023-14679",
+      "title4",
+      "art-7",
+      "Artículo 7. Estructura y contenido."
+    ],
+    [
+      "BOE-A-1982-28915",
+      "title4",
+      "art-52",
+      "Art. 52."
     ]
   ],
   "localizadas": [
@@ -6655,6 +6781,18 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title1",
       "art-6",
       "Artículo 6. Contenido del Registro de producción y gest"
+    ],
+    [
+      "BOE-A-2009-2074",
+      "title3",
+      "art-24",
+      "Artículo 24. Funciones del militar."
+    ],
+    [
+      "BOE-A-2009-2074",
+      "title7",
+      "art-115",
+      "Artículo 115. Importancia y finalidad de estas funcione"
     ]
   ],
   "logren": [
@@ -6675,6 +6813,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title3",
       "articulo-ciento-setenta-y-cinco-subvencion-de-gastos-en-elec",
       "Artículo ciento setenta y cinco. Subvención de gastos e"
+    ],
+    [
+      "BOE-A-2015-11723",
+      "title4",
+      "art-24",
+      "Artículo 24. Reglas específicas de las actuaciones sobr"
     ]
   ],
   "loterias": [
@@ -6821,6 +6965,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title6",
       "art-63",
       "Artículo 63. Remisión electrónica de expedientes admini"
+    ],
+    [
+      "BOE-A-2019-4906",
+      "title1",
+      "art-4",
+      "Artículo 4. Acreditación de la vulnerabilidad o el ries"
     ]
   ],
   "localidades": [
@@ -7063,6 +7213,90 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title1",
       "art-27",
       "Artículo 27."
+    ],
+    [
+      "BOE-A-1983-20906",
+      "title3",
+      "art-17",
+      "Art. 17."
+    ],
+    [
+      "BOE-A-1982-28915",
+      "title3",
+      "art-28",
+      "Art. 28."
+    ],
+    [
+      "BOE-A-1982-28915",
+      "title3",
+      "art-29",
+      "Art. 29."
+    ],
+    [
+      "BOE-A-1982-28915",
+      "title3",
+      "art-31",
+      "Art. 31."
+    ],
+    [
+      "BOE-A-1982-28915",
+      "title3",
+      "art-36",
+      "Art. 36."
+    ],
+    [
+      "BOE-A-1982-28915",
+      "title3",
+      "art-38",
+      "Art. 38."
+    ],
+    [
+      "BOE-A-1982-28915",
+      "title4",
+      "art-52",
+      "Art. 52."
+    ],
+    [
+      "BOE-A-1982-28915",
+      "title4",
+      "art-58",
+      "Art. 58."
+    ],
+    [
+      "BOE-A-1982-28915",
+      "title4",
+      "art-59",
+      "Art. 59."
+    ],
+    [
+      "BOE-A-1982-28915",
+      "title4",
+      "art-62",
+      "Art. 62."
+    ],
+    [
+      "BOE-A-1982-28915",
+      "title4",
+      "art-65",
+      "Art. 65."
+    ],
+    [
+      "BOE-A-1982-28915",
+      "title4",
+      "art-66",
+      "Art. 66."
+    ],
+    [
+      "BOE-A-1982-28915",
+      "title4",
+      "art-67",
+      "Art. 67."
+    ],
+    [
+      "BOE-A-1982-28915",
+      "title4",
+      "art-81",
+      "Art. 81."
     ]
   ],
   "localicen": [
@@ -7189,6 +7423,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title2",
       "art-9",
       "Artículo 9. Adhesión y acreditación de puntos de venta "
+    ],
+    [
+      "BOE-A-2015-1455",
+      "title4",
+      "art-77",
+      "Artículo 77. Criterios aplicables a la revisión y evalu"
     ]
   ],
   "longitudinal": [
@@ -7281,6 +7521,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title31",
       "art-34-7",
       "Artículo 34. Ruptura de la continuidad del cauce."
+    ],
+    [
+      "BOE-A-2023-21845",
+      "title5",
+      "art-48",
+      "Artículo 48. El Pasaporte Biológico como medio de contr"
     ]
   ],
   "logros": [
@@ -7393,6 +7639,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title4",
       "art-299",
       "Artículo 299 (1)."
+    ],
+    [
+      "BOE-A-1989-14441",
+      "title1",
+      "art-1",
+      "Artículo 1. Concepto."
     ]
   ],
   "localizado": [
@@ -7455,6 +7707,18 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title22",
       "art-38-3",
       "Artículo 38. Medidas relativas a las concesiones para r"
+    ],
+    [
+      "BOE-A-2014-12652",
+      "title4",
+      "art-53",
+      "Artículo 53. Notificaciones."
+    ],
+    [
+      "BOE-A-2023-22764",
+      "title2",
+      "art-34",
+      "Artículo 34. Registro Central."
     ]
   ],
   "longitud": [
@@ -7739,6 +8003,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title1",
       "art-54",
       "Artículo 54."
+    ],
+    [
+      "BOE-A-2013-13766",
+      "title6",
+      "art-17",
+      "Artículo 17. Incorporación de instalaciones existentes "
     ]
   ],
   "logrados": [
@@ -8623,6 +8893,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title2",
       "art-7",
       "Artículo 7."
+    ],
+    [
+      "BOE-A-2023-21845",
+      "title5",
+      "art-39",
+      "Artículo 39. Trámites que comprende la notificación a l"
     ]
   ],
   "lobon": [

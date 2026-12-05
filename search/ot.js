@@ -385,6 +385,24 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title2",
       "art-10",
       "Artículo 10. Notificación de las autorizaciones de acce"
+    ],
+    [
+      "BOE-A-2023-21845",
+      "title3",
+      "art-7",
+      "Artículo 7. Solicitud, tramitación y resolución de los "
+    ],
+    [
+      "BOE-A-2015-11723",
+      "title7",
+      "art-36",
+      "Artículo 36. Valoración en el suelo rural."
+    ],
+    [
+      "BOE-A-2024-25790",
+      "title4",
+      "art-9",
+      "Artículo 9. La Presidencia."
     ]
   ],
   "otorgado": [
@@ -4617,6 +4635,24 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title4",
       "art-72",
       "Artículo 72. Uso de títulos académicos otorgados por el"
+    ],
+    [
+      "BOE-A-2015-11723",
+      "title3",
+      "art-17",
+      "Artículo 17. Contenido del derecho de propiedad del sue"
+    ],
+    [
+      "BOE-A-2023-22763",
+      "title1",
+      "art-18",
+      "Artículo 18. Comunicación y publicidad de las relacione"
+    ],
+    [
+      "BOE-A-2023-22763",
+      "title5",
+      "art-86",
+      "Artículo 86. Medidas de organización interna en materia"
     ]
   ],
   "otorgada": [
@@ -5623,6 +5659,12 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title1",
       "art-4",
       "Artículo 4. Profesión regulada."
+    ],
+    [
+      "BOE-A-2023-22763",
+      "title5",
+      "art-86",
+      "Artículo 86. Medidas de organización interna en materia"
     ]
   ],
   "otorgue": [
@@ -6219,6 +6261,42 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title4",
       "art-14",
       "Artículo 14. Ejercicio de la diligencia debida por los "
+    ],
+    [
+      "BOE-A-2023-21845",
+      "title5",
+      "art-28",
+      "Artículo 28. Disposiciones generales."
+    ],
+    [
+      "BOE-A-2015-11723",
+      "title2",
+      "art-3",
+      "Artículo 3. Principio de desarrollo territorial y urban"
+    ],
+    [
+      "BOE-A-2024-25790",
+      "title2",
+      "art-2-2",
+      "Artículo 2. Régimen jurídico y potestades administrativ"
+    ],
+    [
+      "BOE-A-2007-18305",
+      "title3",
+      "art-24",
+      "Artículo 24. Notificación de la adquisición, transmisió"
+    ],
+    [
+      "BOE-A-2015-1455",
+      "title2",
+      "art-36",
+      "Artículo 36. Obligaciones en materia de gobierno corpor"
+    ],
+    [
+      "BOE-A-2023-22763",
+      "title5",
+      "art-88",
+      "Artículo 88. Beneficios discrecionales de pensión."
     ]
   ],
   "otorgarse": [
@@ -6773,6 +6851,24 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title2",
       "art-7",
       "Artículo 7. Procedimiento para el acceso a los recursos"
+    ],
+    [
+      "BOE-A-2023-22763",
+      "title1",
+      "art-17",
+      "Artículo 17. Régimen de la representación."
+    ],
+    [
+      "BOE-A-2023-22763",
+      "title5",
+      "art-79",
+      "Artículo 79. Depósito de fondos de la clientela."
+    ],
+    [
+      "BOE-A-2018-16673",
+      "title6",
+      "art-42",
+      "Artículo 42. Supuestos sometidos a autorización previa "
     ]
   ],
   "otorgase": [
@@ -7563,6 +7659,24 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title2",
       "art-7",
       "Artículo 7. Procedimiento para el acceso a los recursos"
+    ],
+    [
+      "BOE-A-1996-750",
+      "title2",
+      "art-12",
+      "Artículo 12. Solicitud del derecho."
+    ],
+    [
+      "BOE-A-1964-2140",
+      "title4",
+      "art-63",
+      "Artículo 63."
+    ],
+    [
+      "BOE-A-1983-20906",
+      "title3",
+      "art-22",
+      "Art. 22."
     ]
   ],
   "otorgo": [
@@ -7679,6 +7793,12 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title3",
       "art-15",
       "Artículo 15. Obligaciones de los productores registrado"
+    ],
+    [
+      "BOE-A-2013-13766",
+      "title6",
+      "art-19",
+      "Artículo 19. Inversiones singulares."
     ]
   ],
   "otorgaron": [
@@ -7853,6 +7973,12 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title1",
       "art-23",
       "Artículo 23. Especialidades de los procedimientos de ev"
+    ],
+    [
+      "BOE-A-2023-21845",
+      "title5",
+      "art-53",
+      "Artículo 53. Gestión de resultados adversos en el Pasap"
     ]
   ],
   "otorgantes": [
@@ -8785,6 +8911,12 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title2",
       "art-6",
       "Artículo 6. Procedimiento para el acceso a los recursos"
+    ],
+    [
+      "BOE-A-2018-16673",
+      "title2",
+      "art-6",
+      "Artículo 6. Tratamiento basado en el consentimiento del"
     ]
   ],
   "otorgable": [
@@ -9153,6 +9285,18 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title4",
       "art-17",
       "Artículo 17. Relación de Oficinas de Transformación Com"
+    ],
+    [
+      "BOE-A-2023-22763",
+      "title7",
+      "art-151",
+      "Artículo 151. Requisitos de difusión y tratamiento de l"
+    ],
+    [
+      "BOE-A-2023-22763",
+      "title7",
+      "art-152",
+      "Artículo 152. Requisitos de difusión y tratamiento de l"
     ]
   ],
   "otorgarlo": [
@@ -9191,6 +9335,12 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title5",
       "art-99",
       "Artículo 99"
+    ],
+    [
+      "BOE-A-2023-21845",
+      "title7",
+      "art-69",
+      "Artículo 69. Efectos de las sanciones."
     ]
   ],
   "otrosi": [
@@ -9215,6 +9365,12 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title2",
       "art-15",
       "Artículo 15. Instrucción y resolución del procedimiento"
+    ],
+    [
+      "BOE-A-2015-11723",
+      "title3",
+      "art-19",
+      "Artículo 19. Los derechos de realojamiento y de retorno"
     ]
   ],
   "otorgaba": [

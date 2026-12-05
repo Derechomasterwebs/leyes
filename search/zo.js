@@ -2093,6 +2093,18 @@ window.BOE_SEARCH_SHARDS["zo"] = {
       "title34",
       "art-25-9",
       "Artículo 25. Medidas relativas a la protección de las a"
+    ],
+    [
+      "BOE-A-2023-14679",
+      "title4",
+      "art-6",
+      "Artículo 6. Concepto."
+    ],
+    [
+      "BOE-A-2023-14679",
+      "title4",
+      "art-7",
+      "Artículo 7. Estructura y contenido."
     ]
   ],
   "zonificaran": [

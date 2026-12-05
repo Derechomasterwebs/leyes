@@ -2845,6 +2845,24 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title2",
       "art-6",
       "Artículo 6. Disposiciones y actos administrativos."
+    ],
+    [
+      "BOE-A-2008-2595",
+      "title2",
+      "art-4",
+      "Artículo 4. Disposiciones y actos administrativos."
+    ],
+    [
+      "BOE-A-2024-25790",
+      "title2",
+      "art-4",
+      "Artículo 4. Impugnación de sus actos."
+    ],
+    [
+      "BOE-A-2024-25205",
+      "title2",
+      "art-10",
+      "Artículo 10. Concesión de autorizaciones por el Ministe"
     ]
   ],
   "agrupar": [
@@ -3737,6 +3755,126 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "art-3",
       "Artículo 3. Operadores y usuarios de sustancias catalog"
+    ],
+    [
+      "BOE-A-2023-21845",
+      "title5",
+      "art-29",
+      "Artículo 29. Equipo de toma de muestras."
+    ],
+    [
+      "BOE-A-2023-21845",
+      "title5",
+      "art-30",
+      "Artículo 30. Las y los escoltas."
+    ],
+    [
+      "BOE-A-2023-21845",
+      "title5",
+      "art-31",
+      "Artículo 31. Habilitación como agentes de control del d"
+    ],
+    [
+      "BOE-A-2023-21845",
+      "title5",
+      "art-32",
+      "Artículo 32. Período de validez de la habilitación como"
+    ],
+    [
+      "BOE-A-2023-21845",
+      "title5",
+      "art-33",
+      "Artículo 33. Revocación de la habilitación como agentes"
+    ],
+    [
+      "BOE-A-2023-21845",
+      "title5",
+      "art-34",
+      "Artículo 34. Renovación de la habilitación como agentes"
+    ],
+    [
+      "BOE-A-2023-21845",
+      "title5",
+      "art-38",
+      "Artículo 38. Área de control del dopaje."
+    ],
+    [
+      "BOE-A-2023-21845",
+      "title5",
+      "art-39",
+      "Artículo 39. Trámites que comprende la notificación a l"
+    ],
+    [
+      "BOE-A-2023-21845",
+      "title5",
+      "art-40",
+      "Artículo 40. Identificación de la persona deportista a "
+    ],
+    [
+      "BOE-A-2023-21845",
+      "title5",
+      "art-42",
+      "Artículo 42. Solicitud de demora en la presentación."
+    ],
+    [
+      "BOE-A-2023-21845",
+      "title5",
+      "art-43",
+      "Artículo 43. Negativa a recibir la notificación."
+    ],
+    [
+      "BOE-A-2023-21845",
+      "title5",
+      "art-44",
+      "Artículo 44. Observación de la persona deportista."
+    ],
+    [
+      "BOE-A-2023-21845",
+      "title5",
+      "art-45",
+      "Artículo 45. Retraso, negativa y falta de localización "
+    ],
+    [
+      "BOE-A-1999-21567",
+      "title3",
+      "art-10",
+      "Artículo 10. El proyectista."
+    ],
+    [
+      "BOE-A-1999-21567",
+      "title3",
+      "art-11",
+      "Artículo 11. El constructor."
+    ],
+    [
+      "BOE-A-1999-21567",
+      "title3",
+      "art-12",
+      "Artículo 12. El director de obra."
+    ],
+    [
+      "BOE-A-1999-21567",
+      "title3",
+      "art-13",
+      "Artículo 13. El director de la ejecución de la obra."
+    ],
+    [
+      "BOE-A-1999-21567",
+      "title3",
+      "art-14",
+      "Artículo 14. Las entidades y los laboratorios de contro"
+    ],
+    [
+      "BOE-A-1999-21567",
+      "title4",
+      "art-17",
+      "Artículo 17. Responsabilidad civil de los agentes que i"
+    ],
+    [
+      "BOE-A-2024-25790",
+      "title3",
+      "art-7",
+      "Artículo 7. Funciones y competencias."
     ]
   ],
   "agosto": [
@@ -8525,6 +8663,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "art-5",
       "Artículo 5. Mesa de Coordinación de Laboratorios de San"
+    ],
+    [
+      "BOE-A-2003-8717",
+      "title1",
+      "art-11",
+      "Artículo 11. Régimen sancionador."
     ]
   ],
   "agropecuaria": [
@@ -9331,6 +9475,24 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title31",
       "art-40-7",
       "Artículo 40. Medidas relativas a la protección de las a"
+    ],
+    [
+      "BOE-A-1991-25971",
+      "title1",
+      "art-3",
+      "Artículo 3."
+    ],
+    [
+      "BOE-A-1991-25971",
+      "title1",
+      "art-4",
+      "Artículo 4."
+    ],
+    [
+      "BOE-A-1997-15810",
+      "title1",
+      "art-13",
+      "Artículo 13. De las normas de desarrollo y aplicación a"
     ]
   ],
   "agrarias": [
@@ -10143,6 +10305,36 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title43",
       "art-43-9",
       "Artículo 43. Protección de las aguas contra la contamin"
+    ],
+    [
+      "BOE-A-2015-7730",
+      "title2",
+      "art-24",
+      "Artículo 24. Medidas aplicables."
+    ],
+    [
+      "BOE-A-1991-25971",
+      "title1",
+      "art-1",
+      "Artículo 1."
+    ],
+    [
+      "BOE-A-1991-25971",
+      "title1",
+      "art-2",
+      "Artículo 2."
+    ],
+    [
+      "BOE-A-1991-25971",
+      "title1",
+      "art-3",
+      "Artículo 3."
+    ],
+    [
+      "BOE-A-1991-25971",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "agroalimentarias": [
@@ -11161,6 +11353,24 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title2",
       "art-10",
       "Artículo 10. Declaraciones a presentar por el operador "
+    ],
+    [
+      "BOE-A-2023-21476",
+      "title2",
+      "art-5",
+      "Artículo 5. Excepciones temporales a determinadas dispo"
+    ],
+    [
+      "BOE-A-2023-21476",
+      "title3",
+      "art-6",
+      "Artículo 6. Excepciones temporales al Reglamento Delega"
+    ],
+    [
+      "BOE-A-2015-11723",
+      "title3",
+      "art-13",
+      "Artículo 13. Contenido del derecho de propiedad del sue"
     ]
   ],
   "agrupe": [
@@ -11357,6 +11567,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title12",
       "art-115",
       "Artículo 115. Tesorería."
+    ],
+    [
+      "BOE-A-2015-8563",
+      "title4",
+      "art-26",
+      "Artículo 26. Deber de información sobre el control ofic"
     ]
   ],
   "agrupen": [
@@ -11551,6 +11767,18 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title3",
       "art-9",
       "Artículo 9. Constitución de conjuntos."
+    ],
+    [
+      "BOE-A-1997-25336",
+      "title5",
+      "art-26",
+      "Artículo 26. Procedimiento de elaboración de normas con"
+    ],
+    [
+      "BOE-A-2023-22763",
+      "title6",
+      "art-120",
+      "Artículo 120. Incentivos."
     ]
   ],
   "agoten": [
@@ -13527,6 +13755,24 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title3",
       "art-11",
       "Artículo 11. Tipos de productores."
+    ],
+    [
+      "BOE-A-2015-11723",
+      "title3",
+      "art-17",
+      "Artículo 17. Contenido del derecho de propiedad del sue"
+    ],
+    [
+      "BOE-A-2015-11723",
+      "title4",
+      "art-24",
+      "Artículo 24. Reglas específicas de las actuaciones sobr"
+    ],
+    [
+      "BOE-A-2015-11723",
+      "title4",
+      "art-26",
+      "Artículo 26. Formación de fincas y parcelas, relación e"
     ]
   ],
   "agotado": [
@@ -13757,6 +14003,18 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title2",
       "art-51",
       "Artículo 51. Régimen Especial de la Seguridad Social de"
+    ],
+    [
+      "BOE-A-2007-19326",
+      "title8",
+      "art-35",
+      "Artículo 35. Matrícula en los ciclos de las enseñanzas "
+    ],
+    [
+      "BOE-A-2021-14318",
+      "title1",
+      "art-7",
+      "Artículo 7. Obligaciones específicas en relación con lo"
     ]
   ],
   "agota": [
@@ -14513,6 +14771,42 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title2",
       "art-2-10",
       "Artículo 2. Definición de los sistemas de explotación d"
+    ],
+    [
+      "BOE-A-2007-18305",
+      "title3",
+      "art-28-bis",
+      "Artículo 28 bis. Notificación de las posiciones agregad"
+    ],
+    [
+      "BOE-A-2021-14318",
+      "title1",
+      "art-9",
+      "Artículo 9. Control oficial, coordinación y régimen san"
+    ],
+    [
+      "BOE-A-2015-1455",
+      "title4",
+      "art-92",
+      "Artículo 92. Obligaciones de publicidad del Banco de Es"
+    ],
+    [
+      "BOE-A-2023-22763",
+      "title1",
+      "art-4",
+      "Artículo 4. Supuestos de no aplicación de los requisito"
+    ],
+    [
+      "BOE-A-2023-22763",
+      "title6",
+      "art-143",
+      "Artículo 143. Deber general de información."
+    ],
+    [
+      "BOE-A-2023-22765",
+      "title4",
+      "art-30",
+      "Artículo 30. Obligaciones de publicidad de la CNMV en m"
     ]
   ],
   "agrupando": [
@@ -14757,6 +15051,24 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "art-1-bis",
       "Artículo 1 bis. Definiciones."
+    ],
+    [
+      "BOE-A-2023-22764",
+      "title2",
+      "art-39",
+      "Artículo 39. Control de saldos del sistema."
+    ],
+    [
+      "BOE-A-2023-22764",
+      "title4",
+      "art-130",
+      "Artículo 130. Aspectos generales de los límites de posi"
+    ],
+    [
+      "BOE-A-2023-22763",
+      "title2",
+      "art-42",
+      "Artículo 42. Obligación de dar información."
     ]
   ],
   "agravamiento": [
@@ -15025,6 +15337,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title4",
       "art-14",
       "Artículo 14. Estructura de los ciclos inicial y final d"
+    ],
+    [
+      "BOE-A-2023-14679",
+      "title4",
+      "art-6",
+      "Artículo 6. Concepto."
     ]
   ],
   "agiles": [
@@ -15125,6 +15443,24 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title4",
       "art-78",
       "Artículo 78. Comunicación de las posiciones en derivado"
+    ],
+    [
+      "BOE-A-2007-18305",
+      "title3",
+      "art-28-bis",
+      "Artículo 28 bis. Notificación de las posiciones agregad"
+    ],
+    [
+      "BOE-A-2007-18305",
+      "title3",
+      "art-35",
+      "Artículo 35. Plazos para la notificación de participaci"
+    ],
+    [
+      "BOE-A-2023-22764",
+      "title4",
+      "art-138",
+      "Artículo 138. Obligaciones de información de los gestor"
     ]
   ],
   "agilizacion": [
@@ -15169,6 +15505,18 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title2",
       "art-24",
       "Artículo 24. Homologación, convalidación y reconocimien"
+    ],
+    [
+      "BOE-A-2009-2074",
+      "title3",
+      "art-35",
+      "Artículo 35. No influencia en resolución de trámites."
+    ],
+    [
+      "BOE-A-2005-12178",
+      "title1",
+      "art-2",
+      "Artículo 2. Funciones de las inspecciones generales."
     ]
   ],
   "agrupa": [
@@ -15189,6 +15537,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "art-6",
       "Artículo 6. Entidades."
+    ],
+    [
+      "BOE-A-2015-11162",
+      "title2",
+      "art-6",
+      "Artículo 6. Régimen de personal."
     ]
   ],
   "agenda": [
@@ -17207,6 +17561,18 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title3",
       "art-11",
       "Artículo 11. Tipos de productores."
+    ],
+    [
+      "BOE-A-2023-21844",
+      "title1",
+      "art-3",
+      "Artículo 3. Declaración oficial de las enfermedades de "
+    ],
+    [
+      "BOE-A-2015-11723",
+      "title3",
+      "art-16",
+      "Artículo 16. Contenido del derecho de propiedad del sue"
     ]
   ],
   "aguamarina": [
@@ -17253,6 +17619,18 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title3",
       "art-14",
       "Artículo 14. Ordenación del personal estatutario."
+    ],
+    [
+      "BOE-A-2014-12652",
+      "title3",
+      "art-38",
+      "Artículo 38. Potestad disciplinaria."
+    ],
+    [
+      "BOE-A-2014-12652",
+      "title3",
+      "art-39",
+      "Artículo 39. Competencia sancionadora."
     ]
   ],
   "agrupan": [
@@ -17297,6 +17675,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title3",
       "art-19",
       "Artículo 19. Niveles de cualificación profesional."
+    ],
+    [
+      "BOE-A-2018-16673",
+      "title7",
+      "art-49",
+      "Artículo 49. Consejo Consultivo de la Agencia Española "
     ]
   ],
   "agricultores": [
@@ -17557,6 +17941,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title3",
       "art-13",
       "Artículo 13. Condiciones para la autorización de los pr"
+    ],
+    [
+      "BOE-A-2021-14318",
+      "title1",
+      "art-3",
+      "Artículo 3. Denominaciones y definiciones de los produc"
     ]
   ],
   "agotadas": [
@@ -17811,6 +18201,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title3",
       "art-9",
       "Artículo 9. Bienes y servicios a disposición del públic"
+    ],
+    [
+      "BOE-A-2009-2074",
+      "title6",
+      "art-112",
+      "Artículo 112. Protección de población especialmente vul"
     ]
   ],
   "agrupado": [
@@ -18009,6 +18405,30 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title5",
       "art-34",
       "Artículo 34. Adecuación de los procedimientos de contro"
+    ],
+    [
+      "BOE-A-2007-18305",
+      "title3",
+      "art-26",
+      "Artículo 26. Sociedades gestoras y empresas de servicio"
+    ],
+    [
+      "BOE-A-2007-18305",
+      "title3",
+      "art-27",
+      "Artículo 27. Requisitos que deberá cumplir la entidad d"
+    ],
+    [
+      "BOE-A-2015-1455",
+      "title2",
+      "art-23",
+      "Artículo 23. Definición y cómputo de participaciones si"
+    ],
+    [
+      "BOE-A-2023-22763",
+      "title3",
+      "art-46",
+      "Artículo 46. Cómputo de las participaciones en empresas"
     ]
   ],
   "agravar": [
@@ -18299,6 +18719,18 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title5",
       "art-23",
       "Artículo 23. Colaboración público-privada o público-púb"
+    ],
+    [
+      "BOE-A-2015-7730",
+      "title2",
+      "art-9",
+      "Artículo 9. Red Nacional de Información sobre Protecció"
+    ],
+    [
+      "BOE-A-2015-7730",
+      "title2",
+      "art-18",
+      "Artículo 18. El Centro Nacional de Seguimiento y Coordi"
     ]
   ],
   "agotamiento": [
@@ -18547,6 +18979,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "art-57",
       "Artículo 57."
+    ],
+    [
+      "BOE-A-2015-11723",
+      "title4",
+      "art-26",
+      "Artículo 26. Formación de fincas y parcelas, relación e"
     ]
   ],
   "agrarios": [
@@ -19293,6 +19731,24 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title3",
       "art-14",
       "Artículo 14. Autorización de productores."
+    ],
+    [
+      "BOE-A-2023-21476",
+      "title2",
+      "art-3",
+      "Artículo 3. Excepciones temporales a las disposiciones "
+    ],
+    [
+      "BOE-A-2021-14318",
+      "title1",
+      "art-3",
+      "Artículo 3. Denominaciones y definiciones de los produc"
+    ],
+    [
+      "BOE-A-2023-22765",
+      "title3",
+      "art-5",
+      "Artículo 5. Cooperación con otras autoridades nacionale"
     ]
   ],
   "agotan": [
@@ -19447,6 +19903,18 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "art-4",
       "Artículo 4. Configuración general de las pruebas."
+    ],
+    [
+      "BOE-A-2007-19326",
+      "title3",
+      "art-10",
+      "Artículo 10. Los bloques de enseñanza deportiva."
+    ],
+    [
+      "BOE-A-1989-14441",
+      "title1",
+      "art-4",
+      "Artículo 4. Situación de los fondos."
     ]
   ],
   "agilizara": [
@@ -19469,6 +19937,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title3",
       "art-156",
       "Artículo 156. Concepto de accidente de trabajo."
+    ],
+    [
+      "BOE-A-2003-19458",
+      "title1",
+      "articulo-tercero-contingencias-protegidas-y-prestaciones",
+      "Artículo tercero. Contingencias protegidas y prestacion"
     ]
   ],
   "agravado": [
@@ -19527,6 +20001,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title2",
       "art-34",
       "Artículo 34. Modificación de la regulación de la invali"
+    ],
+    [
+      "BOE-A-2015-7730",
+      "title6",
+      "art-50",
+      "Artículo 50. Medidas provisionales."
     ]
   ],
   "agotar": [
@@ -20389,6 +20869,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title2",
       "art-22",
       "Artículo 22. Principios generales."
+    ],
+    [
+      "BOE-A-2014-12652",
+      "title3",
+      "art-36",
+      "Artículo 36. Ámbito personal de aplicación."
     ]
   ],
   "agilice": [
@@ -20747,6 +21233,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title3",
       "art-31",
       "Artículo 31. Información y publicidad del registro."
+    ],
+    [
+      "BOE-A-2007-18305",
+      "title3",
+      "art-28",
+      "Artículo 28. Instrumentos financieros que confieran der"
     ]
   ],
   "agropecuarias": [
@@ -20995,6 +21487,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title4",
       "art-235",
       "Artículo 235. De las operaciones de entrada en la zona "
+    ],
+    [
+      "BOE-A-2007-18305",
+      "title3",
+      "art-36",
+      "Artículo 36. Operaciones realizadas en un mismo día y c"
     ]
   ],
   "agronomicos": [
@@ -21055,6 +21553,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title6",
       "art-86",
       "Artículo 86. Cánones ferroviarios."
+    ],
+    [
+      "BOE-A-1982-28915",
+      "title4",
+      "art-66",
+      "Art. 66."
     ]
   ],
   "agrupandolas": [
@@ -21351,6 +21855,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title18",
       "art-38-8",
       "Artículo 38. Limitaciones a los plazos concesionales."
+    ],
+    [
+      "BOE-A-1999-21567",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "agresivas": [
@@ -21429,6 +21939,22 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title3",
       "art-7",
       "Artículo 7. Espacios públicos urbanizados, infraestruct"
+    ]
+  ],
+  "agredir": [
+    [
+      "BOE-A-2014-12652",
+      "title2",
+      "art-7",
+      "Artículo 7. Faltas graves."
+    ]
+  ],
+  "aglutinarse": [
+    [
+      "BOE-A-2013-13766",
+      "title4",
+      "art-11",
+      "Artículo 11. Planes de inversión y autorización del vol"
     ]
   ]
 };

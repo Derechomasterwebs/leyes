@@ -193,6 +193,18 @@ window.BOE_SEARCH_SHARDS["py"] = {
       "title3",
       "art-23",
       "Artículo 23. Mecanismo de financiación para las pymes a"
+    ],
+    [
+      "BOE-A-1997-25336",
+      "title5",
+      "art-26",
+      "Artículo 26. Procedimiento de elaboración de normas con"
+    ],
+    [
+      "BOE-A-2023-22764",
+      "title4",
+      "art-128",
+      "Artículo 128. Mercado de PYME en expansión."
     ]
   ],
   "pymes": [

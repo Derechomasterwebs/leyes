@@ -3065,6 +3065,36 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title3",
       "art-41",
       "Artículo 41. Generalidades."
+    ],
+    [
+      "BOE-A-2007-18305",
+      "title1",
+      "art-1",
+      "Artículo 1. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2023-22764",
+      "title1",
+      "art-3",
+      "Artículo 3. Instrumentos financieros."
+    ],
+    [
+      "BOE-A-2023-22764",
+      "title4",
+      "art-127",
+      "Artículo 127. Requisitos de organización y funcionamien"
+    ],
+    [
+      "BOE-A-2015-12056",
+      "title10",
+      "art-72",
+      "Artículo 72. Pasivos admisibles para las entidades de r"
+    ],
+    [
+      "BOE-A-2023-22763",
+      "title5",
+      "art-87",
+      "Artículo 87. Otras medidas de organización interna."
     ]
   ],
   "boletines": [
@@ -3265,6 +3295,24 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title1",
       "art-59",
       "Artículo 59."
+    ],
+    [
+      "BOE-A-1993-20613",
+      "title3",
+      "art-25",
+      "Artículo 25."
+    ],
+    [
+      "BOE-A-2023-22764",
+      "title2",
+      "art-13",
+      "Artículo 13. Emisiones de entidades públicas."
+    ],
+    [
+      "BOE-A-2023-22764",
+      "title4",
+      "art-153",
+      "Artículo 153. Reglamento interno de las entidades de co"
     ]
   ],
   "bolsa": [
@@ -3459,6 +3507,18 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title7",
       "art-78",
       "Artículo 78."
+    ],
+    [
+      "BOE-A-2007-18305",
+      "title3",
+      "art-33",
+      "Artículo 33. Excepciones a la obligación de notificar p"
+    ],
+    [
+      "BOE-A-2023-22764",
+      "title4",
+      "art-116",
+      "Artículo 116. Bolsas de valores."
     ]
   ],
   "bolsas": [
@@ -3917,6 +3977,42 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title17",
       "art-62",
       "Artículo 62. Servicios de atención al estudiantado."
+    ],
+    [
+      "BOE-A-2007-18305",
+      "title1",
+      "art-4",
+      "Artículo 4. Publicación y difusión de la información re"
+    ],
+    [
+      "BOE-A-2023-22764",
+      "title2",
+      "art-10",
+      "Artículo 10. Depósito del documento de la emisión."
+    ],
+    [
+      "BOE-A-2023-22764",
+      "title2",
+      "art-11",
+      "Artículo 11. Publicidad del documento de la emisión."
+    ],
+    [
+      "BOE-A-2023-22764",
+      "title3",
+      "art-75",
+      "Artículo 75. Requisitos de información y requisitos de "
+    ],
+    [
+      "BOE-A-2023-22764",
+      "title4",
+      "art-111",
+      "Artículo 111. Requisitos relativos a la admisión de ins"
+    ],
+    [
+      "BOE-A-2023-22764",
+      "title4",
+      "art-116",
+      "Artículo 116. Bolsas de valores."
     ]
   ],
   "bonificacion": [
@@ -4701,6 +4797,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title2",
       "art-19",
       "Artículo 19. Tipo impositivo aplicable del Impuesto sob"
+    ],
+    [
+      "BOE-A-2018-16673",
+      "title10",
+      "art-97",
+      "Artículo 97. Políticas de impulso de los derechos digit"
     ]
   ],
   "botanicos": [
@@ -5403,6 +5505,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title43",
       "art-25-12",
       "Artículo 25. Aprovechamiento de las aguas subterráneas."
+    ],
+    [
+      "BOE-A-2021-14318",
+      "title1",
+      "art-8",
+      "Artículo 8. Prácticas prohibidas."
     ]
   ],
   "bonald": [
@@ -5437,6 +5545,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title7",
       "art-132",
       "Art. 132. Recursos básicos."
+    ],
+    [
+      "BOE-A-1982-28915",
+      "title3",
+      "art-11",
+      "Art. 11."
     ]
   ],
   "bocas": [
@@ -5763,6 +5877,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title3",
       "art-38",
       "Art. 38. Identificación de mercancías peligrosas, marca"
+    ],
+    [
+      "BOE-A-1982-28915",
+      "title3",
+      "art-29",
+      "Art. 29."
     ]
   ],
   "bombas": [
@@ -6249,6 +6369,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title4",
       "art-67",
       "Art. 67. Manipulación."
+    ],
+    [
+      "BOE-A-2023-21476",
+      "title3",
+      "art-6",
+      "Artículo 6. Excepciones temporales al Reglamento Delega"
     ]
   ],
   "bolsos": [
@@ -7081,6 +7207,42 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title1",
       "art-54",
       "Artículo 54."
+    ]
+  ],
+  "bocamina": [
+    [
+      "BOE-A-1983-20906",
+      "title3",
+      "art-33",
+      "Art. 33."
+    ]
+  ],
+  "botiquin": [
+    [
+      "BOE-A-1982-28915",
+      "title3",
+      "art-11",
+      "Art. 11."
+    ],
+    [
+      "BOE-A-1982-28915",
+      "title3",
+      "art-30",
+      "Art. 30."
+    ],
+    [
+      "BOE-A-1982-28915",
+      "title4",
+      "art-81",
+      "Art. 81."
+    ]
+  ],
+  "borrado": [
+    [
+      "BOE-A-2018-16673",
+      "title10",
+      "art-93",
+      "Artículo 93. Derecho al olvido en búsquedas de Internet"
     ]
   ]
 };

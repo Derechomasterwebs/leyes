@@ -3507,6 +3507,12 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title3",
       "art-9",
       "Artículo 9. Bienes y servicios a disposición del públic"
+    ],
+    [
+      "BOE-A-1982-28915",
+      "title4",
+      "art-51",
+      "Art. 51."
     ]
   ],
   "usar": [
@@ -3815,6 +3821,30 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title3",
       "art-66",
       "Artículo 66. Derechos adquiridos específicos de los arq"
+    ],
+    [
+      "BOE-A-2023-21845",
+      "title3",
+      "art-5",
+      "Artículo 5. Concesión de Autorizaciones de Uso Terapéut"
+    ],
+    [
+      "BOE-A-2015-11723",
+      "title3",
+      "art-13",
+      "Artículo 13. Contenido del derecho de propiedad del sue"
+    ],
+    [
+      "BOE-A-2015-11723",
+      "title8",
+      "art-48",
+      "Artículo 48. Supuestos indemnizatorios."
+    ],
+    [
+      "BOE-A-1982-28915",
+      "title4",
+      "art-58",
+      "Art. 58."
     ]
   ],
   "usadas": [
@@ -4245,6 +4275,18 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title15",
       "art-14-4",
       "Artículo 14. Otras reservas."
+    ],
+    [
+      "BOE-A-2003-8717",
+      "title1",
+      "art-3",
+      "Artículo 3. Requisitos de la circulación de productos d"
+    ],
+    [
+      "BOE-A-1982-28915",
+      "title4",
+      "art-59",
+      "Art. 59."
     ]
   ],
   "usuario": [
@@ -5233,6 +5275,12 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title2",
       "art-28",
       "Artículo 28. Registro."
+    ],
+    [
+      "BOE-A-1982-28915",
+      "title4",
+      "art-81",
+      "Art. 81."
     ]
   ],
   "usando": [
@@ -5295,6 +5343,18 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title3",
       "art-14",
       "Artículo 14. Empleo."
+    ],
+    [
+      "BOE-A-2023-21845",
+      "title3",
+      "art-11-2",
+      "Artículo 11. AUT con carácter retroactivo."
+    ],
+    [
+      "BOE-A-2023-21845",
+      "title5",
+      "art-35",
+      "Artículo 35. Medios de selección de las personas deport"
     ]
   ],
   "usufructo": [
@@ -5399,6 +5459,24 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title10",
       "art-39",
       "Art. 39."
+    ],
+    [
+      "BOE-A-2007-18305",
+      "title3",
+      "art-24",
+      "Artículo 24. Notificación de la adquisición, transmisió"
+    ],
+    [
+      "BOE-A-2015-1455",
+      "title2",
+      "art-23",
+      "Artículo 23. Definición y cómputo de participaciones si"
+    ],
+    [
+      "BOE-A-2023-22763",
+      "title3",
+      "art-46",
+      "Artículo 46. Cómputo de las participaciones en empresas"
     ]
   ],
   "usualmente": [
@@ -5747,6 +5825,18 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title4",
       "art-141",
       "Artículo 141. Personas beneficiarias."
+    ],
+    [
+      "BOE-A-2023-22764",
+      "title2",
+      "art-24",
+      "Artículo 24. Inmovilización registral de los valores ne"
+    ],
+    [
+      "BOE-A-2023-22764",
+      "title2",
+      "art-56",
+      "Artículo 56. Inscripción de las transmisiones."
     ]
   ],
   "usufructos": [
@@ -6291,6 +6381,12 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title10",
       "art-192",
       "Artículo 192. Infracciones."
+    ],
+    [
+      "BOE-A-2018-16673",
+      "title5",
+      "art-28",
+      "Artículo 28. Obligaciones generales del responsable y e"
     ]
   ],
   "usurpados": [

@@ -631,6 +631,60 @@ window.BOE_SEARCH_SHARDS["ub"] = {
       "title2",
       "art-6",
       "Artículo 6. Procedimiento de registro de operadores e i"
+    ],
+    [
+      "BOE-A-2015-11162",
+      "title3",
+      "art-26",
+      "Artículo 26. Dirección de los campus del Instituto Naci"
+    ],
+    [
+      "BOE-A-2021-14318",
+      "title1",
+      "art-4",
+      "Artículo 4. Obligaciones de trazabilidad."
+    ],
+    [
+      "BOE-A-2021-14318",
+      "title1",
+      "art-5",
+      "Artículo 5. Obligaciones específicas en relación con la"
+    ],
+    [
+      "BOE-A-2015-1455",
+      "title3",
+      "art-60",
+      "Artículo 60. Cálculo de los porcentajes de colchón de c"
+    ],
+    [
+      "BOE-A-2015-1455",
+      "title3",
+      "art-61",
+      "Artículo 61. Fijación de los porcentajes de los colchon"
+    ],
+    [
+      "BOE-A-2015-1455",
+      "title3",
+      "art-67",
+      "Artículo 67. Fijación del colchón contra riesgos sistém"
+    ],
+    [
+      "BOE-A-2015-1455",
+      "title3",
+      "art-68",
+      "Artículo 68. Procedimiento de definición o redefinición"
+    ],
+    [
+      "BOE-A-2015-1455",
+      "title3",
+      "art-71",
+      "Artículo 71. Publicidad de los colchones contra riesgos"
+    ],
+    [
+      "BOE-A-2015-1455",
+      "title3",
+      "art-72",
+      "Artículo 72. Reconocimiento del porcentaje de colchón c"
     ]
   ],
   "ubique": [
@@ -999,6 +1053,54 @@ window.BOE_SEARCH_SHARDS["ub"] = {
       "title2",
       "art-6",
       "Artículo 6. Procedimiento de registro de operadores e i"
+    ],
+    [
+      "BOE-A-2015-11723",
+      "title4",
+      "art-26",
+      "Artículo 26. Formación de fincas y parcelas, relación e"
+    ],
+    [
+      "BOE-A-2024-25205",
+      "title2",
+      "art-6",
+      "Artículo 6. Presentación de solicitudes."
+    ],
+    [
+      "BOE-A-2024-25205",
+      "title3",
+      "art-37",
+      "Artículo 37. Declaración de clausura."
+    ],
+    [
+      "BOE-A-2024-25205",
+      "title3",
+      "art-38",
+      "Artículo 38. Instalaciones de almacenamiento temporal d"
+    ],
+    [
+      "BOE-A-2024-25205",
+      "title3",
+      "art-42",
+      "Artículo 42. Declaración de cierre."
+    ],
+    [
+      "BOE-A-2024-25205",
+      "title3",
+      "art-43",
+      "Artículo 43. Registro de instalaciones de almacenamient"
+    ],
+    [
+      "BOE-A-2024-25205",
+      "title4",
+      "art-48",
+      "Artículo 48. Registro de instalaciones radiactivas del "
+    ],
+    [
+      "BOE-A-2024-25205",
+      "title10",
+      "art-103",
+      "Artículo 103. Declaración y estudios adicionales."
     ]
   ],
   "ubicados": [
@@ -1511,6 +1613,24 @@ window.BOE_SEARCH_SHARDS["ub"] = {
       "title3",
       "art-14",
       "Artículo 14. Autorización de productores."
+    ],
+    [
+      "BOE-A-2015-11723",
+      "title5",
+      "art-29",
+      "Artículo 29. El Informe de Evaluación de los Edificios."
+    ],
+    [
+      "BOE-A-2015-11162",
+      "title3",
+      "art-24",
+      "Artículo 24. Departamentos tecnológicos del INTA."
+    ],
+    [
+      "BOE-A-2015-7730",
+      "title2",
+      "art-24",
+      "Artículo 24. Medidas aplicables."
     ]
   ],
   "ubicacion": [
@@ -2517,6 +2637,12 @@ window.BOE_SEARCH_SHARDS["ub"] = {
       "title1",
       "art-7",
       "Artículo 7. Transporte y eliminación de material de rie"
+    ],
+    [
+      "BOE-A-2024-25205",
+      "title3",
+      "art-20",
+      "Artículo 20. Comité local de información."
     ]
   ],
   "ubicaciones": [
@@ -2615,6 +2741,12 @@ window.BOE_SEARCH_SHARDS["ub"] = {
       "title16",
       "art-24-10",
       "Artículo 24. Protección de la calidad de aguas de los e"
+    ],
+    [
+      "BOE-A-2013-13766",
+      "title6",
+      "art-19",
+      "Artículo 19. Inversiones singulares."
     ]
   ],
   "ubiquen": [
@@ -2905,6 +3037,12 @@ window.BOE_SEARCH_SHARDS["ub"] = {
       "title4",
       "art-22",
       "Artículo 22. Requisitos y obligaciones de los operadore"
+    ],
+    [
+      "BOE-A-2023-20563",
+      "title1",
+      "art-5",
+      "Artículo 5. Condiciones de las empresas dedicadas a la "
     ]
   ],
   "ubica": [
@@ -3305,6 +3443,30 @@ window.BOE_SEARCH_SHARDS["ub"] = {
       "title2",
       "art-8",
       "Artículo 8. Número de registro."
+    ],
+    [
+      "BOE-A-2015-11723",
+      "title3",
+      "art-19",
+      "Artículo 19. Los derechos de realojamiento y de retorno"
+    ],
+    [
+      "BOE-A-2024-25205",
+      "title2",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2024-25205",
+      "title3",
+      "art-20",
+      "Artículo 20. Comité local de información."
+    ],
+    [
+      "BOE-A-2024-25205",
+      "title11",
+      "art-110",
+      "Artículo 110. Registro de Transportistas de Materiales "
     ]
   ],
   "ubicarla": [
@@ -3357,6 +3519,12 @@ window.BOE_SEARCH_SHARDS["ub"] = {
       "title16",
       "art-18-3",
       "Artículo 18. Zonas de protección especial de determinad"
+    ],
+    [
+      "BOE-A-2015-11723",
+      "title4",
+      "art-24",
+      "Artículo 24. Reglas específicas de las actuaciones sobr"
     ]
   ],
   "ubicado": [
@@ -3629,6 +3797,12 @@ window.BOE_SEARCH_SHARDS["ub"] = {
       "title28",
       "art-9-10",
       "Artículo 9. Definición, control y seguimiento del régim"
+    ],
+    [
+      "BOE-A-1982-28915",
+      "title3",
+      "art-18",
+      "Art. 18."
     ]
   ],
   "ubicaran": [
@@ -3711,6 +3885,12 @@ window.BOE_SEARCH_SHARDS["ub"] = {
       "title1",
       "art-1-bis",
       "Artículo 1 bis. Definiciones."
+    ],
+    [
+      "BOE-A-2007-19326",
+      "title10",
+      "art-45",
+      "Artículo 45. Centros públicos y privados."
     ]
   ],
   "ubicara": [
@@ -3743,6 +3923,18 @@ window.BOE_SEARCH_SHARDS["ub"] = {
       "title2",
       "art-33",
       "Artículo 33. Distribución geográfica de existencias est"
+    ],
+    [
+      "BOE-A-2015-11162",
+      "title3",
+      "art-19",
+      "Artículo 19. Subdirección General de Coordinación y Pla"
+    ],
+    [
+      "BOE-A-2015-11162",
+      "title3",
+      "art-22",
+      "Artículo 22. Subdirección General de Sistemas Terrestre"
     ]
   ],
   "ubicuidad": [

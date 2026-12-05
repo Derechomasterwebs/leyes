@@ -103,6 +103,12 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title3",
       "art-8",
       "Artículo 8. Transportes."
+    ],
+    [
+      "BOE-A-1982-28915",
+      "title3",
+      "art-13",
+      "Art. 13."
     ]
   ],
   "ilicitas": [
@@ -569,6 +575,18 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title4",
       "art-16",
       "Artículo 16. Plan estatal para el control de la legalid"
+    ],
+    [
+      "BOE-A-2015-11723",
+      "title7",
+      "art-37",
+      "Artículo 37. Valoración en el suelo urbanizado."
+    ],
+    [
+      "BOE-A-2023-22763",
+      "title5",
+      "art-101",
+      "Artículo 101. Ámbito de aplicación del presente capítul"
     ]
   ],
   "ilegibilidad": [
@@ -777,6 +795,18 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title1",
       "art-15",
       "Artículo 15. Notificación de operaciones sospechosas."
+    ],
+    [
+      "BOE-A-2014-12652",
+      "title2",
+      "art-7",
+      "Artículo 7. Faltas graves."
+    ],
+    [
+      "BOE-A-2008-2595",
+      "title5",
+      "art-28",
+      "Artículo 28. Órganos operativos."
     ]
   ],
   "ilicito": [
@@ -1055,6 +1085,24 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title6",
       "art-197-quinquies",
       "Artículo 197 quinquies. Cálculo y tramitación de la liq"
+    ],
+    [
+      "BOE-A-2018-16673",
+      "title7",
+      "art-59",
+      "Artículo 59. Tratamientos contrarios al Reglamento (UE)"
+    ],
+    [
+      "BOE-A-2018-16673",
+      "title10",
+      "art-89",
+      "Artículo 89. Derecho a la intimidad frente al uso de di"
+    ],
+    [
+      "BOE-A-2015-8563",
+      "title3",
+      "art-20",
+      "Artículo 20. Sanciones."
     ]
   ],
   "ilegalidad": [
@@ -1335,6 +1383,12 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title1",
       "art-15",
       "Artículo 15. Notificación de operaciones sospechosas."
+    ],
+    [
+      "BOE-A-2015-1455",
+      "title2",
+      "art-30",
+      "Artículo 30. Requisitos de honorabilidad comercial y pr"
     ]
   ],
   "ilustrisima": [
@@ -2167,6 +2221,12 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title2",
       "art-5",
       "Artículo 5. Ayudas directas al sector apícola."
+    ],
+    [
+      "BOE-A-1998-28994",
+      "title1",
+      "art-9",
+      "Artículo 9. Demarcaciones de los Juzgados Togados Milit"
     ]
   ],
   "ilegales": [
@@ -2421,6 +2481,24 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title18",
       "art-26-2",
       "Artículo 26. Aplicación de medidas adicionales sobre ve"
+    ],
+    [
+      "BOE-A-2014-12652",
+      "title2",
+      "art-7",
+      "Artículo 7. Faltas graves."
+    ],
+    [
+      "BOE-A-2014-12652",
+      "title2",
+      "art-8",
+      "Artículo 8. Faltas muy graves."
+    ],
+    [
+      "BOE-A-2015-11723",
+      "title10",
+      "art-62",
+      "Artículo 62. Acción pública."
     ]
   ],
   "ilegitimamente": [
@@ -2709,6 +2787,12 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title1",
       "art-3",
       "Artículo 3. Operadores y usuarios de sustancias catalog"
+    ],
+    [
+      "BOE-A-2023-22763",
+      "title5",
+      "art-81",
+      "Artículo 81. Uso inapropiado de los acuerdos de garantí"
     ]
   ],
   "iluminadores": [
@@ -2725,6 +2809,12 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title4",
       "art-16",
       "Artículo 16. Funciones."
+    ],
+    [
+      "BOE-A-2018-16673",
+      "title10",
+      "art-84",
+      "Artículo 84. Protección de los menores en Internet."
     ]
   ],
   "ilmo": [
@@ -2741,6 +2831,12 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title3",
       "art-25",
       "Artículo 25. Grupos y subgrupos en la clasificación de "
+    ],
+    [
+      "BOE-A-1982-28915",
+      "title3",
+      "art-13",
+      "Art. 13."
     ]
   ],
   "iluminados": [
@@ -2749,6 +2845,12 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title9",
       "art-45",
       "Artículo 45. Condiciones y obligaciones para el fondeo "
+    ],
+    [
+      "BOE-A-1982-28915",
+      "title3",
+      "art-12",
+      "Art. 12."
     ]
   ],
   "ilegalizacion": [
@@ -2879,6 +2981,22 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title4",
       "art-47",
       "Art. 47. Grupos de compatibilidad."
+    ]
+  ],
+  "iluminar": [
+    [
+      "BOE-A-1982-28915",
+      "title3",
+      "art-15",
+      "Art. 15."
+    ]
+  ],
+  "ilevadas": [
+    [
+      "BOE-A-1982-28915",
+      "title3",
+      "art-20",
+      "Art. 20."
     ]
   ]
 };

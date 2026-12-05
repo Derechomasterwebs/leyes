@@ -61,6 +61,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title2",
       "art-20",
       "Artículo 20. Memoria económico-financiera."
+    ],
+    [
+      "BOE-A-2009-2074",
+      "title7",
+      "art-117",
+      "Artículo 117. Valor de los trabajos técnicos."
     ]
   ],
   "iran": [
@@ -417,6 +423,36 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title28",
       "art-10-10",
       "Artículo 10. Circulación preferente por cauces naturale"
+    ],
+    [
+      "BOE-A-2023-21845",
+      "title5",
+      "art-39",
+      "Artículo 39. Trámites que comprende la notificación a l"
+    ],
+    [
+      "BOE-A-1982-28915",
+      "title3",
+      "art-31",
+      "Art. 31."
+    ],
+    [
+      "BOE-A-1993-20613",
+      "title1",
+      "art-2",
+      "Artículo 2."
+    ],
+    [
+      "BOE-A-2024-25205",
+      "title2",
+      "art-6",
+      "Artículo 6. Presentación de solicitudes."
+    ],
+    [
+      "BOE-A-2023-22763",
+      "title2",
+      "art-41",
+      "Artículo 41. Actuación transfronteriza en España de emp"
     ]
   ],
   "ira": [
@@ -1001,6 +1037,72 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title2",
       "art-13",
       "Artículo 13. Declaración previa en los casos de desplaz"
+    ],
+    [
+      "BOE-A-1990-15104",
+      "title6",
+      "art-10",
+      "Artículo 10. Etiquetado y rotulación."
+    ],
+    [
+      "BOE-A-2014-12652",
+      "title4",
+      "art-48",
+      "Artículo 48. Orden de incoación, ordenación y plazo de "
+    ],
+    [
+      "BOE-A-2013-13766",
+      "title4",
+      "art-11",
+      "Artículo 11. Planes de inversión y autorización del vol"
+    ],
+    [
+      "BOE-A-2024-25205",
+      "title3",
+      "art-31",
+      "Artículo 31. Documentación de la solicitud de autorizac"
+    ],
+    [
+      "BOE-A-2024-25205",
+      "title3",
+      "art-34",
+      "Artículo 34. Solicitud de autorización de desmantelamie"
+    ],
+    [
+      "BOE-A-2024-25205",
+      "title3",
+      "art-40",
+      "Artículo 40. Solicitud de autorización de desmantelamie"
+    ],
+    [
+      "BOE-A-2024-25205",
+      "title3",
+      "art-42",
+      "Artículo 42. Declaración de cierre."
+    ],
+    [
+      "BOE-A-2024-25205",
+      "title5",
+      "art-56",
+      "Artículo 56. Identificación y marcado."
+    ],
+    [
+      "BOE-A-2024-25205",
+      "title11",
+      "art-107",
+      "Artículo 107. Materiales radiactivos, equipos, aparatos"
+    ],
+    [
+      "BOE-A-2015-12056",
+      "title5",
+      "art-36",
+      "Artículo 36. Funcionamiento de la sociedad de gestión d"
+    ],
+    [
+      "BOE-A-2015-1455",
+      "title2",
+      "art-14",
+      "Artículo 14. Apertura de sucursales y libre prestación "
     ]
   ],
   "irregular": [
@@ -1549,6 +1651,30 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title1",
       "art-4",
       "Artículo 4. Centros portuarios de empleo."
+    ],
+    [
+      "BOE-A-2023-22764",
+      "title4",
+      "art-90",
+      "Artículo 90. Revocación de la autorización."
+    ],
+    [
+      "BOE-A-2023-22763",
+      "title1",
+      "art-31",
+      "Artículo 31. Revocación de la autorización."
+    ],
+    [
+      "BOE-A-2023-22763",
+      "title2",
+      "art-38",
+      "Artículo 38. Medidas preventivas."
+    ],
+    [
+      "BOE-A-2023-22763",
+      "title7",
+      "art-150",
+      "Artículo 150. Revocación de autorizaciones."
     ]
   ],
   "irrecurrible": [
@@ -1743,6 +1869,18 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title1",
       "art-5",
       "Artículo 5. Rentas irregulares."
+    ],
+    [
+      "BOE-A-2023-21845",
+      "title5",
+      "art-36",
+      "Artículo 36. Criterios de selección de deportistas."
+    ],
+    [
+      "BOE-A-2005-12178",
+      "title1",
+      "art-2",
+      "Artículo 2. Funciones de las inspecciones generales."
     ]
   ],
   "irregularidades": [
@@ -2201,6 +2339,36 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title2",
       "art-27",
       "Artículo 27. Revocación de la acreditación."
+    ],
+    [
+      "BOE-A-2009-2074",
+      "title3",
+      "art-37",
+      "Artículo 37. Novedades o irregularidades."
+    ],
+    [
+      "BOE-A-1983-20906",
+      "title4",
+      "art-42",
+      "Art. 42."
+    ],
+    [
+      "BOE-A-1997-11411",
+      "title2",
+      "art-15",
+      "Artículo 15. Reparos."
+    ],
+    [
+      "BOE-A-1997-11411",
+      "title2",
+      "art-28",
+      "Artículo 28. De la intervención material del pago, obje"
+    ],
+    [
+      "BOE-A-2015-8563",
+      "title3",
+      "art-21",
+      "Artículo 21. Graduación de las sanciones."
     ]
   ],
   "irrevocables": [
@@ -2459,6 +2627,18 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title9",
       "art-300",
       "Artículo 300. Infracciones relativas a los sistemas de "
+    ],
+    [
+      "BOE-A-2023-21845",
+      "title5",
+      "art-44",
+      "Artículo 44. Observación de la persona deportista."
+    ],
+    [
+      "BOE-A-2009-2074",
+      "title3",
+      "art-37",
+      "Artículo 37. Novedades o irregularidades."
     ]
   ],
   "irrevocable": [
@@ -2747,6 +2927,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title4",
       "art-84",
       "Artículo 84."
+    ],
+    [
+      "BOE-A-2014-12652",
+      "title2",
+      "art-7",
+      "Artículo 7. Faltas graves."
     ]
   ],
   "irregularmente": [
@@ -3091,6 +3277,18 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title8",
       "art-177",
       "Artículo 177. Resolución sobre admisión de pruebas."
+    ],
+    [
+      "BOE-A-2015-1455",
+      "title4",
+      "art-80",
+      "Artículo 80. Revisión permanente de la autorización de "
+    ],
+    [
+      "BOE-A-2023-22765",
+      "title4",
+      "art-15",
+      "Artículo 15. Revisión permanente de la autorización de "
     ]
   ],
   "irrepetible": [
@@ -3121,6 +3319,18 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title11",
       "art-58",
       "Artículo 58. Cuantías."
+    ],
+    [
+      "BOE-A-2024-25205",
+      "title4",
+      "art-44",
+      "Artículo 44. Definición y clasificación."
+    ],
+    [
+      "BOE-A-2015-8563",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "irrogados": [
@@ -3237,6 +3447,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title3",
       "art-23",
       "Artículo 23. Bajas definitivas en Registro de Flota."
+    ],
+    [
+      "BOE-A-2021-14318",
+      "title1",
+      "art-7",
+      "Artículo 7. Obligaciones específicas en relación con lo"
     ]
   ],
   "irr": [
@@ -3481,6 +3697,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title4",
       "art-80",
       "Art. 80. Definiciones."
+    ],
+    [
+      "BOE-A-2024-25205",
+      "title3",
+      "art-17",
+      "Artículo 17. Instalaciones nucleares."
     ]
   ],
   "irrealizable": [
@@ -3525,6 +3747,34 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title1",
       "art-6",
       "Artículo 6. Obligaciones de lectura de los equipos de c"
+    ]
+  ],
+  "irrespetuosos": [
+    [
+      "BOE-A-2014-12652",
+      "title2",
+      "art-6",
+      "Artículo 6. Faltas leves."
+    ],
+    [
+      "BOE-A-2014-12652",
+      "title2",
+      "art-7",
+      "Artículo 7. Faltas graves."
+    ],
+    [
+      "BOE-A-2014-12652",
+      "title2",
+      "art-8",
+      "Artículo 8. Faltas muy graves."
+    ]
+  ],
+  "irrevocablemente": [
+    [
+      "BOE-A-2023-22764",
+      "title3",
+      "art-68",
+      "Artículo 68. Excepción de todos los requisitos de infor"
     ]
   ]
 };

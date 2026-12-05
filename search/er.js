@@ -445,6 +445,12 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title5",
       "art-25",
       "Artículo 25. Medidas que deben cumplir los operadores p"
+    ],
+    [
+      "BOE-A-2023-21844",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "errores": [
@@ -1107,6 +1113,54 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title2",
       "art-4",
       "Artículo 4. Principios."
+    ],
+    [
+      "BOE-A-2023-21845",
+      "title5",
+      "art-33",
+      "Artículo 33. Revocación de la habilitación como agentes"
+    ],
+    [
+      "BOE-A-2015-11723",
+      "title8",
+      "art-43",
+      "Artículo 43. Justiprecio."
+    ],
+    [
+      "BOE-A-2007-18305",
+      "title1",
+      "art-4",
+      "Artículo 4. Publicación y difusión de la información re"
+    ],
+    [
+      "BOE-A-2007-18305",
+      "title2",
+      "art-16",
+      "Artículo 16. Diferencias entre el informe financiero an"
+    ],
+    [
+      "BOE-A-2024-25205",
+      "title3",
+      "art-24",
+      "Artículo 24. Solicitud."
+    ],
+    [
+      "BOE-A-2023-22764",
+      "title2",
+      "art-26",
+      "Artículo 26. Rectificación de inscripciones."
+    ],
+    [
+      "BOE-A-2015-1455",
+      "title3",
+      "art-52",
+      "Artículo 52. Riesgo operacional."
+    ],
+    [
+      "BOE-A-2023-22763",
+      "title7",
+      "art-156",
+      "Artículo 156. Requisitos de organización para asegurar "
     ]
   ],
   "error": [
@@ -1847,6 +1901,12 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title2",
       "art-4",
       "Artículo 4. Principios."
+    ],
+    [
+      "BOE-A-2007-18305",
+      "title2",
+      "art-16",
+      "Artículo 16. Diferencias entre el informe financiero an"
     ]
   ],
   "erosion": [
@@ -1957,6 +2017,12 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title18",
       "art-32-10",
       "Artículo 32. Protección de riberas."
+    ],
+    [
+      "BOE-A-2015-11723",
+      "title3",
+      "art-16",
+      "Artículo 16. Contenido del derecho de propiedad del sue"
     ]
   ],
   "erradicar": [
@@ -2279,6 +2345,12 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title6",
       "art-43",
       "Artículo 43. Grado de llenado de cisternas."
+    ],
+    [
+      "BOE-A-2023-22764",
+      "title4",
+      "art-78",
+      "Artículo 78. Requisitos de funcionamiento."
     ]
   ],
   "erronea": [
@@ -2329,6 +2401,12 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title1",
       "art-3",
       "Artículo 3."
+    ],
+    [
+      "BOE-A-1996-750",
+      "title2",
+      "art-19",
+      "Artículo 19. Revocación del derecho."
     ]
   ],
   "eruptivos": [
@@ -2411,6 +2489,24 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2023-21845",
+      "title5",
+      "art-36",
+      "Artículo 36. Criterios de selección de deportistas."
+    ],
+    [
+      "BOE-A-2023-22764",
+      "title3",
+      "art-74",
+      "Artículo 74. Exenciones de responsabilidad."
+    ],
+    [
+      "BOE-A-2018-16673",
+      "title10",
+      "art-79",
+      "Artículo 79. Los derechos en la Era digital."
     ]
   ],
   "erasmus": [
@@ -2545,6 +2641,12 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title5",
       "art-341",
       "Artículo 341."
+    ],
+    [
+      "BOE-A-2023-22763",
+      "title6",
+      "art-137",
+      "Artículo 137. Revisión de los mecanismos de vigilancia "
     ]
   ],
   "erha": [
@@ -2579,6 +2681,12 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title6",
       "art-51",
       "Artículo 51. Declaración por las entidades de crédito."
+    ],
+    [
+      "BOE-A-2023-22763",
+      "title7",
+      "art-156",
+      "Artículo 156. Requisitos de organización para asegurar "
     ]
   ],
   "erupcion": [

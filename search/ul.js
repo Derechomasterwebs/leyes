@@ -3355,6 +3355,54 @@ window.BOE_SEARCH_SHARDS["ul"] = {
       "title1",
       "art-10",
       "Artículo 10."
+    ],
+    [
+      "BOE-A-2013-13766",
+      "title8",
+      "art-25",
+      "Artículo 25. Obligaciones de información."
+    ],
+    [
+      "BOE-A-1980-8650",
+      "title1",
+      "art-3",
+      "Artículo 3."
+    ],
+    [
+      "BOE-A-2021-14318",
+      "title1",
+      "art-3",
+      "Artículo 3. Denominaciones y definiciones de los produc"
+    ],
+    [
+      "BOE-A-2024-25205",
+      "title3",
+      "art-37",
+      "Artículo 37. Declaración de clausura."
+    ],
+    [
+      "BOE-A-2024-25205",
+      "title3",
+      "art-39",
+      "Artículo 39. Autorizaciones necesarias."
+    ],
+    [
+      "BOE-A-2015-12056",
+      "title1",
+      "art-5",
+      "Artículo 5. Obligaciones, requisitos simplificados y ex"
+    ],
+    [
+      "BOE-A-2015-12056",
+      "title1",
+      "art-9",
+      "Artículo 9. Valoración definitiva a posteriori."
+    ],
+    [
+      "BOE-A-2023-22763",
+      "title1",
+      "art-17",
+      "Artículo 17. Régimen de la representación."
     ]
   ],
   "ultimar": [
@@ -4291,6 +4339,18 @@ window.BOE_SEARCH_SHARDS["ul"] = {
       "title2",
       "art-32",
       "Artículo 32. Requisitos."
+    ],
+    [
+      "BOE-A-2015-11723",
+      "title3",
+      "art-17",
+      "Artículo 17. Contenido del derecho de propiedad del sue"
+    ],
+    [
+      "BOE-A-1995-26896",
+      "title2",
+      "art-12",
+      "Artículo 12. Trámites previos."
     ]
   ],
   "ultimarse": [
@@ -4583,6 +4643,36 @@ window.BOE_SEARCH_SHARDS["ul"] = {
       "title11",
       "art-107",
       "Artículo 107. Beneficiarios."
+    ],
+    [
+      "BOE-A-1997-25336",
+      "title5",
+      "art-26",
+      "Artículo 26. Procedimiento de elaboración de normas con"
+    ],
+    [
+      "BOE-A-2023-22764",
+      "title4",
+      "art-100",
+      "Artículo 100. Régimen económico."
+    ],
+    [
+      "BOE-A-2023-22764",
+      "title4",
+      "art-156",
+      "Artículo 156. Régimen económico."
+    ],
+    [
+      "BOE-A-2023-22763",
+      "title2",
+      "art-44",
+      "Artículo 44. Obligaciones de información de la CNMV a l"
+    ],
+    [
+      "BOE-A-2023-22763",
+      "title6",
+      "art-132",
+      "Artículo 132. Revisión de los instrumentos financieros."
     ]
   ],
   "ultimaran": [
@@ -4689,6 +4779,12 @@ window.BOE_SEARCH_SHARDS["ul"] = {
       "title2",
       "art-3",
       "Artículo 3."
+    ],
+    [
+      "BOE-A-2007-18305",
+      "title1",
+      "art-2",
+      "Artículo 2. Definición de Estado miembro de origen."
     ]
   ],
   "ultimacion": [
@@ -5345,6 +5441,12 @@ window.BOE_SEARCH_SHARDS["ul"] = {
       "title1",
       "art-7",
       "Artículo 7. Obligaciones de comunicación en el ámbito d"
+    ],
+    [
+      "BOE-A-2015-10389",
+      "title1",
+      "art-10",
+      "Artículo 10. Ámbitos de especial interés de la Segurida"
     ]
   ],
   "ultraperiferia": [

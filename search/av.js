@@ -731,6 +731,66 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title1",
       "art-6",
       "Artículo 6. Secretaría de Estado de Telecomunicaciones "
+    ],
+    [
+      "BOE-A-2015-7730",
+      "title2",
+      "art-24",
+      "Artículo 24. Medidas aplicables."
+    ],
+    [
+      "BOE-A-2024-25790",
+      "title2",
+      "art-2-2",
+      "Artículo 2. Régimen jurídico y potestades administrativ"
+    ],
+    [
+      "BOE-A-2024-25790",
+      "title3",
+      "art-7",
+      "Artículo 7. Funciones y competencias."
+    ],
+    [
+      "BOE-A-2024-25790",
+      "title4",
+      "art-9",
+      "Artículo 9. La Presidencia."
+    ],
+    [
+      "BOE-A-2024-25790",
+      "title7",
+      "art-26",
+      "Artículo 26. Recursos de la entidad."
+    ],
+    [
+      "BOE-A-1997-11411",
+      "title3",
+      "art-30",
+      "Artículo 30. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-1997-11411",
+      "title3",
+      "art-31",
+      "Artículo 31. Objeto y competencias."
+    ],
+    [
+      "BOE-A-2015-1455",
+      "title2",
+      "art-8",
+      "Artículo 8. Limitaciones temporales a la actividad de l"
+    ],
+    [
+      "BOE-A-2015-1455",
+      "title2",
+      "art-21",
+      "Artículo 21. Agentes de las entidades de crédito."
+    ],
+    [
+      "BOE-A-2015-1455",
+      "title2",
+      "art-35",
+      "Artículo 35. Límites a la obtención de créditos, avales"
     ]
   ],
   "aval": [
@@ -1321,6 +1381,42 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title2",
       "art-29",
       "Artículo 29. Procedimiento de recaudación de la Segurid"
+    ],
+    [
+      "BOE-A-1995-26896",
+      "title2",
+      "art-20",
+      "Artículo 20. Constitución de garantías."
+    ],
+    [
+      "BOE-A-2015-12056",
+      "title2",
+      "art-16",
+      "Artículo 16. Condiciones para la ayuda financiera de gr"
+    ],
+    [
+      "BOE-A-2015-1455",
+      "title2",
+      "art-35",
+      "Artículo 35. Límites a la obtención de créditos, avales"
+    ],
+    [
+      "BOE-A-2023-22763",
+      "title1",
+      "art-5",
+      "Artículo 5. Régimen de las empresas de asesoramiento fi"
+    ],
+    [
+      "BOE-A-2023-22763",
+      "title5",
+      "art-104",
+      "Artículo 104. Tratamiento de los riesgos."
+    ],
+    [
+      "BOE-A-2023-22765",
+      "title4",
+      "art-14",
+      "Artículo 14. Contenido de la revisión y evaluación supe"
     ]
   ],
   "avanzada": [
@@ -1551,6 +1647,18 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title4",
       "art-18-bis",
       "Artículo 18 bis. La Dirección de Tecnologías Disruptiva"
+    ],
+    [
+      "BOE-A-2015-1455",
+      "title4",
+      "art-84",
+      "Artículo 84. Colaboración del Banco de España con otras"
+    ],
+    [
+      "BOE-A-2023-22765",
+      "title4",
+      "art-23",
+      "Artículo 23. Colaboración de la CNMV con otras autorida"
     ]
   ],
   "aviso": [
@@ -2111,6 +2219,36 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title2",
       "art-5",
       "Artículo 5. Requisitos generales sobre información y co"
+    ],
+    [
+      "BOE-A-2023-21845",
+      "title5",
+      "art-39",
+      "Artículo 39. Trámites que comprende la notificación a l"
+    ],
+    [
+      "BOE-A-2024-25205",
+      "title12",
+      "art-122",
+      "Artículo 122. Inspectores."
+    ],
+    [
+      "BOE-A-2023-22764",
+      "title4",
+      "art-134",
+      "Artículo 134. Notificación de los límites de posiciones"
+    ],
+    [
+      "BOE-A-2018-16673",
+      "title10",
+      "art-85",
+      "Artículo 85. Derecho de rectificación en Internet."
+    ],
+    [
+      "BOE-A-2018-16673",
+      "title10",
+      "art-86",
+      "Artículo 86. Derecho a la actualización de informacione"
     ]
   ],
   "avalen": [
@@ -2175,6 +2313,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title1",
       "art-11",
       "Artículo 11. Desconcentración y avocación de competenci"
+    ],
+    [
+      "BOE-A-1997-25336",
+      "title3",
+      "art-20",
+      "Artículo 20. Delegación y avocación de competencias."
     ]
   ],
   "avocado": [
@@ -2227,6 +2371,24 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title4",
       "art-13",
       "Artículo 13. La Dirección."
+    ],
+    [
+      "BOE-A-1997-25336",
+      "title3",
+      "art-20",
+      "Artículo 20. Delegación y avocación de competencias."
+    ],
+    [
+      "BOE-A-2008-2595",
+      "title5",
+      "art-26",
+      "Artículo 26. Funciones de la Dirección de la Agencia."
+    ],
+    [
+      "BOE-A-1997-11411",
+      "title2",
+      "art-8",
+      "Artículo 8. Competencias."
     ]
   ],
   "avalada": [
@@ -2701,6 +2863,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title1",
       "art-1",
       "Artículo 1. Organización general del departamento."
+    ],
+    [
+      "BOE-A-2008-2595",
+      "title2",
+      "art-3",
+      "Artículo 3. Principios de la actuación de la Agencia."
     ]
   ],
   "avalista": [
@@ -3059,6 +3227,18 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title1",
       "art-7",
       "Artículo 7. Secretaría General de Telecomunicaciones, I"
+    ],
+    [
+      "BOE-A-2024-25205",
+      "title3",
+      "art-24",
+      "Artículo 24. Solicitud."
+    ],
+    [
+      "BOE-A-2023-22765",
+      "title3",
+      "art-12",
+      "Artículo 12. Cooperación en materias de la Directiva 20"
     ]
   ],
   "averias": [
@@ -3235,6 +3415,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title5",
       "art-16",
       "Artículo 16. Requisitos de seguridad y de la protección"
+    ],
+    [
+      "BOE-A-1983-20906",
+      "title3",
+      "art-9",
+      "Art. 9."
     ]
   ],
   "aviones": [
@@ -4003,6 +4189,54 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title1",
       "art-10",
       "Artículo 10. Contabilización de existencias mínimas de "
+    ],
+    [
+      "BOE-A-2015-7730",
+      "title2",
+      "art-15",
+      "Artículo 15. Tipos de Planes."
+    ],
+    [
+      "BOE-A-2008-2595",
+      "title1",
+      "articulo-unico-creacion-de-la-agencia-estatal-de-seguridad-a",
+      "Artículo único. Creación de la Agencia Estatal de Segur"
+    ],
+    [
+      "BOE-A-2008-2595",
+      "title3",
+      "art-8",
+      "Artículo 8. Objeto de la Agencia Estatal de Seguridad A"
+    ],
+    [
+      "BOE-A-2008-2595",
+      "title3",
+      "art-9",
+      "Artículo 9. Competencias."
+    ],
+    [
+      "BOE-A-2008-2595",
+      "title5",
+      "art-16",
+      "Artículo 16. Composición del Consejo Rector."
+    ],
+    [
+      "BOE-A-2008-2595",
+      "title5",
+      "art-28",
+      "Artículo 28. Órganos operativos."
+    ],
+    [
+      "BOE-A-2008-2595",
+      "title7",
+      "art-41",
+      "Artículo 41. Bienes de la Agencia."
+    ],
+    [
+      "BOE-A-2024-25205",
+      "title10",
+      "art-106",
+      "Artículo 106. Implantación por las compañías aéreas de "
     ]
   ],
   "avanzado": [
@@ -4161,6 +4395,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title3",
       "art-10",
       "Artículo 10. Competencia general del ciclo final de Gra"
+    ],
+    [
+      "BOE-A-1997-11411",
+      "title2",
+      "art-13",
+      "Artículo 13. Momento y plazo de ejercicio de la función"
     ]
   ],
   "avanzar": [
@@ -4471,6 +4711,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title7",
       "art-58",
       "Artículo 58."
+    ],
+    [
+      "BOE-A-2023-21845",
+      "title7",
+      "art-66",
+      "Artículo 66. Prueba."
     ]
   ],
   "avenidas": [
@@ -4955,6 +5201,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title31",
       "art-39-7",
       "Artículo 39. Medidas relativas a la protección de las a"
+    ],
+    [
+      "BOE-A-2015-12056",
+      "title6",
+      "art-45",
+      "Artículo 45. Contenido y ejecución del plan de reorgani"
     ]
   ],
   "avanzados": [
@@ -5323,6 +5575,18 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title2",
       "art-17",
       "Artículo 17"
+    ],
+    [
+      "BOE-A-2014-12652",
+      "title6",
+      "art-71",
+      "Artículo 71. Resolución del recurso."
+    ],
+    [
+      "BOE-A-2003-8717",
+      "title1",
+      "art-4",
+      "Artículo 4. Obligaciones relativas a las sustancias ind"
     ]
   ],
   "averiguar": [
@@ -5719,6 +5983,24 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title3",
       "art-8",
       "Artículo 8. Transportes."
+    ],
+    [
+      "BOE-A-2023-21845",
+      "title5",
+      "art-20",
+      "Artículo 20. Datos de localización."
+    ],
+    [
+      "BOE-A-2015-7730",
+      "title2",
+      "art-12",
+      "Artículo 12. Red de Alerta Nacional de Protección Civil"
+    ],
+    [
+      "BOE-A-2023-22765",
+      "title3",
+      "art-6",
+      "Artículo 6. Cooperación con otras autoridades superviso"
     ]
   ],
   "avisado": [
@@ -5909,6 +6191,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title23",
       "art-9-4",
       "Artículo 9. Régimen de caudales ecológicos."
+    ],
+    [
+      "BOE-A-1982-28915",
+      "title3",
+      "art-14",
+      "Art. 14."
     ]
   ],
   "avanzaran": [
@@ -6403,6 +6691,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title1",
       "art-1",
       "Artículo 1. Ampliación de la plantilla orgánica del Min"
+    ],
+    [
+      "BOE-A-1998-28994",
+      "title1",
+      "art-10",
+      "Artículo 10. Demarcaciones de los Juzgados Togados Mili"
     ]
   ],
   "averiguando": [
@@ -6765,6 +7059,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title3",
       "art-36",
       "Artículo 36. Criterios generales para la inclusión de u"
+    ],
+    [
+      "BOE-A-2023-20563",
+      "title1",
+      "art-3",
+      "Artículo 3. Condiciones de uso."
     ]
   ],
   "avd": [

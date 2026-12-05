@@ -11865,6 +11865,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title1",
       "articulo-segundo-modificacion-de-la-ley-de-enjuiciamiento-cr",
       "Artículo segundo. Modificación de la Ley de Enjuiciamie"
+    ],
+    [
+      "BOE-A-2014-12652",
+      "title4",
+      "art-46",
+      "Artículo 46. Tramitación."
     ]
   ],
   "tiempos": [
@@ -12269,6 +12275,30 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title1",
       "art-7",
       "Artículo 7. Desarrollo y aplicación de las evaluaciones"
+    ],
+    [
+      "BOE-A-1983-20906",
+      "title3",
+      "art-17",
+      "Art. 17."
+    ],
+    [
+      "BOE-A-1983-20906",
+      "title3",
+      "art-28",
+      "Art. 28."
+    ],
+    [
+      "BOE-A-1983-20906",
+      "title3",
+      "art-29",
+      "Art. 29."
+    ],
+    [
+      "BOE-A-1983-20906",
+      "title3",
+      "art-30",
+      "Art. 30."
     ]
   ],
   "tipificado": [
@@ -12765,6 +12795,30 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title3",
       "art-61",
       "Artículo 61. Ejercicio de las actividades profesionales"
+    ],
+    [
+      "BOE-A-1999-21567",
+      "title3",
+      "art-10",
+      "Artículo 10. El proyectista."
+    ],
+    [
+      "BOE-A-2008-2595",
+      "title5",
+      "art-25",
+      "Artículo 25. La Dirección de la Agencia."
+    ],
+    [
+      "BOE-A-2008-2595",
+      "title6",
+      "art-37",
+      "Artículo 37. Personal directivo."
+    ],
+    [
+      "BOE-A-2024-25205",
+      "title8",
+      "art-86",
+      "Artículo 86. Personal de los Servicios y Unidades Técni"
     ]
   ],
   "tituladas": [
@@ -12935,6 +12989,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title6",
       "art-26",
       "Artículo 26. Requisitos de titulación del profesorado e"
+    ],
+    [
+      "BOE-A-2007-19326",
+      "title10",
+      "art-51",
+      "Artículo 51. Profesor especialista."
     ]
   ],
   "tipificacion": [
@@ -13075,6 +13135,18 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title7",
       "art-80",
       "Artículo 80. Tipificación y clasificación de las infrac"
+    ],
+    [
+      "BOE-A-2015-1455",
+      "title2",
+      "art-30",
+      "Artículo 30. Requisitos de honorabilidad comercial y pr"
+    ],
+    [
+      "BOE-A-2015-8563",
+      "title3",
+      "art-12",
+      "Artículo 12. Principios generales."
     ]
   ],
   "tipicidad": [
@@ -13619,6 +13691,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title3",
       "art-11",
       "Artículo 11. Tipos de productores."
+    ],
+    [
+      "BOE-A-2015-11723",
+      "title7",
+      "art-37",
+      "Artículo 37. Valoración en el suelo urbanizado."
     ]
   ],
   "tipologia": [
@@ -14041,6 +14119,36 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title3",
       "art-13",
       "Artículo 13. Condiciones para la autorización de los pr"
+    ],
+    [
+      "BOE-A-1996-750",
+      "title5",
+      "art-40",
+      "Artículo 40. Indemnización por baremo."
+    ],
+    [
+      "BOE-A-2013-13766",
+      "title3",
+      "art-7",
+      "Artículo 7. Retribución de cada una de las instalacione"
+    ],
+    [
+      "BOE-A-2015-11723",
+      "title2",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2015-11723",
+      "title5",
+      "art-29",
+      "Artículo 29. El Informe de Evaluación de los Edificios."
+    ],
+    [
+      "BOE-A-2023-22764",
+      "title4",
+      "art-158",
+      "Artículo 158. Entidades participantes."
     ]
   ],
   "tipica": [
@@ -14061,6 +14169,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title3",
       "articulo-veintiseis-normas-particulares-para-la-silicosis",
       "Artículo veintiséis. Normas particulares para la silico"
+    ],
+    [
+      "BOE-A-2014-12652",
+      "title2",
+      "art-10",
+      "Artículo 10. Reiteración."
     ]
   ],
   "titulizaciones": [
@@ -14093,6 +14207,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title4",
       "art-42",
       "Artículo 42. Centros de negociación."
+    ],
+    [
+      "BOE-A-2023-22764",
+      "title4",
+      "art-127",
+      "Artículo 127. Requisitos de organización y funcionamien"
     ]
   ],
   "tipicas": [
@@ -14149,6 +14269,24 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title3",
       "art-33",
       "Artículo 33. Contenido de la declaración anual de opera"
+    ],
+    [
+      "BOE-A-2024-25205",
+      "title10",
+      "art-106",
+      "Artículo 106. Implantación por las compañías aéreas de "
+    ],
+    [
+      "BOE-A-2023-22764",
+      "title4",
+      "art-108",
+      "Artículo 108. Desarrollo de la actividad de los miembro"
+    ],
+    [
+      "BOE-A-2015-1455",
+      "title2",
+      "art-21",
+      "Artículo 21. Agentes de las entidades de crédito."
     ]
   ],
   "tipicos": [
@@ -14181,6 +14319,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title6",
       "art-115",
       "Artículo 115. Negocios jurídicos de adquisición."
+    ],
+    [
+      "BOE-A-2015-11723",
+      "title4",
+      "art-20",
+      "Artículo 20. Criterios básicos de utilización del suelo"
     ]
   ],
   "tic": [
@@ -14297,6 +14441,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title4",
       "art-19",
       "Artículo 19. Secretaría General."
+    ],
+    [
+      "BOE-A-2018-16673",
+      "title10",
+      "art-83",
+      "Artículo 83. Derecho a la educación digital."
     ]
   ],
   "tipifique": [
@@ -14681,6 +14831,42 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title5",
       "art-99",
       "Artículo 99. Titulización de derechos de cobro."
+    ],
+    [
+      "BOE-A-2023-22764",
+      "title3",
+      "art-67",
+      "Artículo 67. Estados financieros anuales auditados."
+    ],
+    [
+      "BOE-A-2015-1455",
+      "title3",
+      "art-46",
+      "Artículo 46. Riesgo de crédito y de contraparte."
+    ],
+    [
+      "BOE-A-2015-1455",
+      "title3",
+      "art-49",
+      "Artículo 49. Riesgo de titulización."
+    ],
+    [
+      "BOE-A-2015-1455",
+      "title4",
+      "art-77",
+      "Artículo 77. Criterios aplicables a la revisión y evalu"
+    ],
+    [
+      "BOE-A-2023-22763",
+      "title6",
+      "art-112",
+      "Artículo 112. Clientes profesionales."
+    ],
+    [
+      "BOE-A-2023-22765",
+      "title2",
+      "art-2",
+      "Artículo 2. Registros oficiales."
     ]
   ],
   "timbrados": [
@@ -15063,6 +15249,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title18",
       "art-25-2",
       "Artículo 25. Vertidos procedentes de industrias y de zo"
+    ],
+    [
+      "BOE-A-2015-11723",
+      "title3",
+      "art-11",
+      "Artículo 11. Régimen urbanístico del derecho de propied"
     ]
   ],
   "tirada": [
@@ -15197,6 +15389,18 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title2",
       "art-6",
       "Artículo 6. Fiestas, permisos y vacaciones."
+    ],
+    [
+      "BOE-A-2005-12178",
+      "title3",
+      "art-5",
+      "Artículo 5. La Comisión coordinadora de las inspeccione"
+    ],
+    [
+      "BOE-A-1997-15810",
+      "title1",
+      "art-11",
+      "Artículo 11. Revalorización de las pensiones de Segurid"
     ]
   ],
   "tinta": [
@@ -15531,6 +15735,24 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title3",
       "art-29",
       "Artículo 29. Régimen sancionador."
+    ],
+    [
+      "BOE-A-2023-21845",
+      "title5",
+      "art-41",
+      "Artículo 41. Información a la persona deportista."
+    ],
+    [
+      "BOE-A-2023-21845",
+      "title5",
+      "art-52",
+      "Artículo 52. Resultados adversos en el Pasaporte Biológ"
+    ],
+    [
+      "BOE-A-2014-12652",
+      "title4",
+      "art-59",
+      "Artículo 59. Resolución."
     ]
   ],
   "tie": [
@@ -16183,6 +16405,24 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title7",
       "art-66-bis",
       "Artículo 66 bis. Estadísticas."
+    ],
+    [
+      "BOE-A-2023-22764",
+      "title2",
+      "art-25",
+      "Artículo 25. Suministro de datos a las entidades emisor"
+    ],
+    [
+      "BOE-A-2023-22764",
+      "title4",
+      "art-103",
+      "Artículo 103. Participaciones significativas en organis"
+    ],
+    [
+      "BOE-A-2019-4906",
+      "title1",
+      "art-4",
+      "Artículo 4. Acreditación de la vulnerabilidad o el ries"
     ]
   ],
   "tireostatico": [
@@ -16293,6 +16533,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title6",
       "art-132",
       "Artículo 132. Negocios jurídicos de enajenación."
+    ],
+    [
+      "BOE-A-2024-25205",
+      "title5",
+      "art-56",
+      "Artículo 56. Identificación y marcado."
     ]
   ],
   "tipifi": [
@@ -16423,6 +16669,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title7",
       "art-80",
       "Artículo 80. Tipificación y clasificación de las infrac"
+    ],
+    [
+      "BOE-A-1982-28915",
+      "title3",
+      "art-48",
+      "Art. 48."
     ]
   ],
   "titeres": [
@@ -16493,6 +16745,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title8",
       "art-209",
       "Artículo 209. Comercialización a minoristas de determin"
+    ],
+    [
+      "BOE-A-2023-22764",
+      "title1",
+      "art-3",
+      "Artículo 3. Instrumentos financieros."
     ]
   ],
   "tintes": [
@@ -16565,6 +16823,22 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title15",
       "art-25-11",
       "Artículo 25. Sistema Vinalopó-Alacantí."
+    ]
+  ],
+  "tiros": [
+    [
+      "BOE-A-1982-28915",
+      "title3",
+      "art-35",
+      "Art. 35."
+    ]
+  ],
+  "titulizado": [
+    [
+      "BOE-A-2015-1455",
+      "title4",
+      "art-77",
+      "Artículo 77. Criterios aplicables a la revisión y evalu"
     ]
   ]
 };

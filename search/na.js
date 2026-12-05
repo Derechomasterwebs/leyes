@@ -4761,6 +4761,18 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title2",
       "art-20",
       "Artículo 20. Oficial de Máquinas de Segunda Clase de la"
+    ],
+    [
+      "BOE-A-2015-11162",
+      "title3",
+      "art-17",
+      "Artículo 17. Estructura orgánica del Instituto."
+    ],
+    [
+      "BOE-A-2015-11162",
+      "title3",
+      "art-23",
+      "Artículo 23. Subdirección General de Sistemas Navales."
     ]
   ],
   "naturaleza": [
@@ -7097,6 +7109,24 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title9",
       "art-40",
       "Artículo 40. Cambio de uso y cambio de actividad en el "
+    ],
+    [
+      "BOE-A-2014-12652",
+      "title2",
+      "art-6",
+      "Artículo 6. Faltas leves."
+    ],
+    [
+      "BOE-A-2014-12652",
+      "title2",
+      "art-7",
+      "Artículo 7. Faltas graves."
+    ],
+    [
+      "BOE-A-1999-21567",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "navieros": [
@@ -9525,6 +9555,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title31",
       "art-50-3",
       "Artículo 50. Medidas relativas a los usos privativos po"
+    ],
+    [
+      "BOE-A-2015-11723",
+      "title3",
+      "art-13",
+      "Artículo 13. Contenido del derecho de propiedad del sue"
     ]
   ],
   "nacera": [
@@ -9677,6 +9713,24 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title1",
       "art-15",
       "Artículo 15. Deducciones."
+    ],
+    [
+      "BOE-A-2003-19458",
+      "title1",
+      "articulo-sexto-subsidio-por-incapacidad-temporal",
+      "Artículo sexto. Subsidio por incapacidad temporal."
+    ],
+    [
+      "BOE-A-1995-26896",
+      "title3",
+      "art-28",
+      "Artículo 28. Nacimiento del derecho."
+    ],
+    [
+      "BOE-A-2023-22764",
+      "title4",
+      "art-137",
+      "Artículo 137. Comunicación de las posiciones en derivad"
     ]
   ],
   "navidad": [
@@ -9693,6 +9747,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title2",
       "art-37",
       "Artículo 37. Descanso semanal, fiestas y permisos."
+    ],
+    [
+      "BOE-A-1983-20906",
+      "title5",
+      "art-45",
+      "Art. 45."
     ]
   ],
   "nacidas": [
@@ -9761,6 +9821,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title4",
       "art-68",
       "Artículo 68. Personas beneficiarias de la prestación ec"
+    ],
+    [
+      "BOE-A-1997-11411",
+      "title2",
+      "art-19",
+      "Artículo 19. Régimen especial de fiscalización limitada"
     ]
   ],
   "nacido": [
@@ -10443,6 +10509,42 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title3",
       "art-31",
       "Artículo 31. Departamento de Control Interno."
+    ],
+    [
+      "BOE-A-2009-2074",
+      "title3",
+      "art-30",
+      "Artículo 30. Relaciones con autoridades civiles."
+    ],
+    [
+      "BOE-A-2009-2074",
+      "title6",
+      "art-88",
+      "Artículo 88. Cumplimiento de la misión."
+    ],
+    [
+      "BOE-A-2009-2074",
+      "title6",
+      "art-93",
+      "Artículo 93. Misiones de paz, estabilidad, seguridad y "
+    ],
+    [
+      "BOE-A-2015-10389",
+      "title5",
+      "art-28",
+      "Artículo 28. Catálogo de recursos para la Seguridad Nac"
+    ],
+    [
+      "BOE-A-1997-25336",
+      "title5",
+      "art-24",
+      "Artículo 24. De la forma y jerarquía de las disposicion"
+    ],
+    [
+      "BOE-A-2007-18305",
+      "title3",
+      "art-44",
+      "Artículo 44. Obligaciones de los emisores con domicilio"
     ]
   ],
   "natos": [
@@ -10577,6 +10679,30 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title3",
       "art-12",
       "Artículo 12. Composición del Consejo Rector."
+    ],
+    [
+      "BOE-A-1964-2140",
+      "title3",
+      "art-9",
+      "Artículo 9."
+    ],
+    [
+      "BOE-A-2008-2595",
+      "title5",
+      "art-16",
+      "Artículo 16. Composición del Consejo Rector."
+    ],
+    [
+      "BOE-A-2024-25790",
+      "title4",
+      "art-10",
+      "Artículo 10. El Consejo Rector."
+    ],
+    [
+      "BOE-A-2024-25790",
+      "title4",
+      "art-15",
+      "Artículo 15. El Comité de Dirección."
     ]
   ],
   "nauticos": [
@@ -10651,6 +10777,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title3",
       "art-10",
       "Artículo 10. Competencias profesionales, personales y s"
+    ],
+    [
+      "BOE-A-1982-28915",
+      "title3",
+      "art-34",
+      "Art. 34."
     ]
   ],
   "naciones": [
@@ -10995,6 +11127,30 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2009-2074",
+      "title3",
+      "art-31",
+      "Artículo 31. En el ámbito internacional."
+    ],
+    [
+      "BOE-A-2014-12652",
+      "title2",
+      "art-6",
+      "Artículo 6. Faltas leves."
+    ],
+    [
+      "BOE-A-2014-12652",
+      "title2",
+      "art-7",
+      "Artículo 7. Faltas graves."
+    ],
+    [
+      "BOE-A-2015-7730",
+      "title5",
+      "art-39",
+      "Artículo 39. Consejo Nacional de Protección Civil."
     ]
   ],
   "navarra": [
@@ -11675,6 +11831,18 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title26",
       "art-11-12",
       "Artículo 11. Asignación y reserva de recursos."
+    ],
+    [
+      "BOE-A-1998-28994",
+      "title1",
+      "art-2",
+      "Artículo 2. División territorial."
+    ],
+    [
+      "BOE-A-1998-28994",
+      "title1",
+      "art-9",
+      "Artículo 9. Demarcaciones de los Juzgados Togados Milit"
     ]
   ],
   "navarros": [
@@ -12069,6 +12237,24 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title7",
       "art-56",
       "Artículo 56."
+    ],
+    [
+      "BOE-A-2009-2074",
+      "title3",
+      "art-18",
+      "Artículo 18. Justicia en las Fuerzas Armadas."
+    ],
+    [
+      "BOE-A-2009-2074",
+      "title4",
+      "art-51",
+      "Artículo 51. Forma de corregir."
+    ],
+    [
+      "BOE-A-1982-28915",
+      "title4",
+      "art-51",
+      "Art. 51."
     ]
   ],
   "nace": [
@@ -12395,6 +12581,18 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title1",
       "art-10",
       "Art. 10º. Manipulaciones y prácticas de seguridad."
+    ],
+    [
+      "BOE-A-1983-20906",
+      "title3",
+      "art-18",
+      "Art. 18."
+    ],
+    [
+      "BOE-A-1983-20906",
+      "title3",
+      "art-21",
+      "Art. 21."
     ]
   ],
   "nacidos": [
@@ -12735,6 +12933,18 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title7",
       "art-72",
       "Artículo 72."
+    ],
+    [
+      "BOE-A-2009-2074",
+      "title3",
+      "art-18",
+      "Artículo 18. Justicia en las Fuerzas Armadas."
+    ],
+    [
+      "BOE-A-2009-2074",
+      "title3",
+      "art-34",
+      "Artículo 34. Informes sobre asuntos del servicio."
     ]
   ],
   "narraran": [
@@ -13469,6 +13679,24 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title4",
       "art-335",
       "Artículo 335 (1)."
+    ],
+    [
+      "BOE-A-2009-2074",
+      "title6",
+      "art-106",
+      "Artículo 106. Deberes en relación con el Derecho Intern"
+    ],
+    [
+      "BOE-A-2009-2074",
+      "title6",
+      "art-107",
+      "Artículo 107. Protección de heridos, enfermos, náufrago"
+    ],
+    [
+      "BOE-A-2009-2074",
+      "title6",
+      "art-108",
+      "Artículo 108. Búsqueda de heridos, enfermos, náufragos "
     ]
   ],
   "naufrague": [
@@ -13793,6 +14021,14 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title1",
       "art-25",
       "Artículo 25. Derogación parcial de los anejos de la Ord"
+    ]
+  ],
+  "naturally": [
+    [
+      "BOE-A-2024-25205",
+      "title2",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ]
 };

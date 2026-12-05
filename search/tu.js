@@ -115,6 +115,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title31",
       "art-35-7",
       "Artículo 35. Criterios generales de diseño para obras d"
+    ],
+    [
+      "BOE-A-1982-28915",
+      "title3",
+      "art-17",
+      "Art. 17."
     ]
   ],
   "turismo": [
@@ -2167,6 +2173,18 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title3",
       "art-10",
       "Artículo 10. Competencia general del ciclo final de gra"
+    ],
+    [
+      "BOE-A-2015-11723",
+      "title10",
+      "art-63",
+      "Artículo 63. Acción ante Tribunales ordinarios."
+    ],
+    [
+      "BOE-A-1997-11411",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios de ejercicio del control interno"
     ]
   ],
   "tuviere": [
@@ -2517,6 +2535,24 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title4",
       "art-15",
       "Artículo 15. Elementos identificativos de los buques y "
+    ],
+    [
+      "BOE-A-2009-2074",
+      "title6",
+      "art-90",
+      "Artículo 90. Conservación del puesto."
+    ],
+    [
+      "BOE-A-2015-11723",
+      "title3",
+      "art-19",
+      "Artículo 19. Los derechos de realojamiento y de retorno"
+    ],
+    [
+      "BOE-A-2015-11723",
+      "title7",
+      "art-39",
+      "Artículo 39. Indemnización de la iniciativa y la promoc"
     ]
   ],
   "turisticos": [
@@ -2759,6 +2795,24 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title15",
       "art-21-11",
       "Artículo 21. Sistema Júcar."
+    ],
+    [
+      "BOE-A-2015-11723",
+      "title3",
+      "art-15",
+      "Artículo 15. Contenido del derecho de propiedad del sue"
+    ],
+    [
+      "BOE-A-2015-11723",
+      "title3",
+      "art-17",
+      "Artículo 17. Contenido del derecho de propiedad del sue"
+    ],
+    [
+      "BOE-A-2015-7730",
+      "title2",
+      "art-24",
+      "Artículo 24. Medidas aplicables."
     ]
   ],
   "tuvieran": [
@@ -3771,6 +3825,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title5",
       "art-39",
       "Artículo 39. Gestión mediante la concesión de subvencio"
+    ],
+    [
+      "BOE-A-2007-19326",
+      "title3",
+      "art-12",
+      "Artículo 12. El módulo de proyecto final."
     ]
   ],
   "tutorizado": [
@@ -4021,6 +4081,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title5",
       "art-76-bis",
       "Artículo 76 bis. Mejora de la empleabilidad e inserción"
+    ],
+    [
+      "BOE-A-2023-21845",
+      "title5",
+      "art-19",
+      "Artículo 19. Deber de facilitar los datos de localizaci"
     ]
   ],
   "tutora": [
@@ -4589,6 +4655,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title14",
       "art-52",
       "Art. 52."
+    ],
+    [
+      "BOE-A-2007-19326",
+      "title4",
+      "art-13",
+      "Artículo 13. Criterios generales de la evaluación."
     ]
   ],
   "tutores": [
@@ -4921,6 +4993,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title1",
       "art-9",
       "Artículo 9. Revisión de los resultados de las evaluacio"
+    ],
+    [
+      "BOE-A-2018-16673",
+      "title10",
+      "art-84",
+      "Artículo 84. Protección de los menores en Internet."
     ]
   ],
   "tuviera": [
@@ -6059,6 +6137,30 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title43",
       "art-22-12",
       "Artículo 22. Plantaciones de arbolado y otros cultivos "
+    ],
+    [
+      "BOE-A-1996-750",
+      "title3",
+      "art-24",
+      "Artículo 24. Distribución por turnos."
+    ],
+    [
+      "BOE-A-1983-20906",
+      "title2",
+      "art-6",
+      "Art. 6."
+    ],
+    [
+      "BOE-A-1983-20906",
+      "title3",
+      "art-21",
+      "Art. 21."
+    ],
+    [
+      "BOE-A-1983-20906",
+      "title4",
+      "art-42",
+      "Art. 42."
     ]
   ],
   "tuviese": [
@@ -6367,6 +6469,36 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title1",
       "art-17",
       "Artículo 17. Régimen especial de bienes usados, objetos"
+    ],
+    [
+      "BOE-A-1983-20906",
+      "title3",
+      "art-20",
+      "Art. 20."
+    ],
+    [
+      "BOE-A-1982-28915",
+      "title4",
+      "art-59",
+      "Art. 59."
+    ],
+    [
+      "BOE-A-1995-26896",
+      "title3",
+      "art-31",
+      "Artículo 31. Abono separado."
+    ],
+    [
+      "BOE-A-2018-16673",
+      "title4",
+      "art-22",
+      "Artículo 22. Tratamientos con fines de videovigilancia."
+    ],
+    [
+      "BOE-A-2018-16673",
+      "title8",
+      "art-64",
+      "Artículo 64. Forma de iniciación del procedimiento y du"
     ]
   ],
   "turno": [
@@ -6831,6 +6963,42 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title1",
       "art-23",
       "Artículo 23."
+    ],
+    [
+      "BOE-A-1996-750",
+      "title2",
+      "art-12",
+      "Artículo 12. Solicitud del derecho."
+    ],
+    [
+      "BOE-A-1996-750",
+      "title2",
+      "art-16",
+      "Artículo 16. Suspensión del curso del proceso."
+    ],
+    [
+      "BOE-A-1996-750",
+      "title3",
+      "art-24",
+      "Artículo 24. Distribución por turnos."
+    ],
+    [
+      "BOE-A-1983-20906",
+      "title3",
+      "art-23",
+      "Art. 23."
+    ],
+    [
+      "BOE-A-1983-20906",
+      "title3",
+      "art-25",
+      "Art. 25."
+    ],
+    [
+      "BOE-A-1998-28994",
+      "title1",
+      "art-12",
+      "Artículo 12. Sustituciones de los Jueces Togados Milita"
     ]
   ],
   "tuvieren": [
@@ -7291,6 +7459,24 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title7",
       "art-65",
       "Artículo 65."
+    ],
+    [
+      "BOE-A-2003-19458",
+      "title1",
+      "articulo-tercero-contingencias-protegidas-y-prestaciones",
+      "Artículo tercero. Contingencias protegidas y prestacion"
+    ],
+    [
+      "BOE-A-2023-22764",
+      "title3",
+      "art-74",
+      "Artículo 74. Exenciones de responsabilidad."
+    ],
+    [
+      "BOE-A-2018-16673",
+      "title8",
+      "art-65",
+      "Artículo 65. Admisión a trámite de las reclamaciones."
     ]
   ],
   "tuviesen": [
@@ -7599,6 +7785,30 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title4",
       "art-35",
       "Artículo 35. Derechos de los funcionarios y del persona"
+    ],
+    [
+      "BOE-A-2023-21845",
+      "title3",
+      "art-6",
+      "Artículo 6. Comité de Autorizaciones de Uso Terapéutico"
+    ],
+    [
+      "BOE-A-1982-28915",
+      "title4",
+      "art-60",
+      "Art. 60."
+    ],
+    [
+      "BOE-A-2015-1455",
+      "title2",
+      "art-30",
+      "Artículo 30. Requisitos de honorabilidad comercial y pr"
+    ],
+    [
+      "BOE-A-2023-22763",
+      "title4",
+      "art-55",
+      "Artículo 55. Requisitos de honorabilidad, honestidad e "
     ]
   ],
   "tutelado": [
@@ -7979,6 +8189,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title16",
       "art-18-3",
       "Artículo 18. Zonas de protección especial de determinad"
+    ],
+    [
+      "BOE-A-2015-11723",
+      "title2",
+      "art-3",
+      "Artículo 3. Principio de desarrollo territorial y urban"
     ]
   ],
   "tumultuosos": [
@@ -8623,6 +8839,18 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title1",
       "art-25",
       "Artículo 25. Tasas exigibles por los servicios y activi"
+    ],
+    [
+      "BOE-A-2015-11723",
+      "title2",
+      "art-3",
+      "Artículo 3. Principio de desarrollo territorial y urban"
+    ],
+    [
+      "BOE-A-1982-28915",
+      "title4",
+      "art-70",
+      "Art. 70."
     ]
   ],
   "tuberia": [
@@ -9519,6 +9747,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title31",
       "art-35-7",
       "Artículo 35. Criterios generales de diseño para obras d"
+    ],
+    [
+      "BOE-A-1982-28915",
+      "title3",
+      "art-14",
+      "Art. 14."
     ]
   ],
   "tur": [
@@ -9935,6 +10169,30 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title1",
       "art-18",
       "Artículo 18. Derogación parcial de la Reglamentación Té"
+    ]
+  ],
+  "turnando": [
+    [
+      "BOE-A-1983-20906",
+      "title3",
+      "art-14",
+      "Art. 14."
+    ]
+  ],
+  "tumultos": [
+    [
+      "BOE-A-1982-28915",
+      "title4",
+      "art-73",
+      "Art. 73."
+    ]
+  ],
+  "tutele": [
+    [
+      "BOE-A-1997-11411",
+      "title3",
+      "art-36",
+      "Artículo 36. Informes de actuación."
     ]
   ]
 };

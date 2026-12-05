@@ -4395,6 +4395,60 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title2",
       "art-5",
       "Artículo 5. Autoridades competentes de acceso a los rec"
+    ],
+    [
+      "BOE-A-2015-11723",
+      "title7",
+      "art-36",
+      "Artículo 36. Valoración en el suelo rural."
+    ],
+    [
+      "BOE-A-2015-11162",
+      "title4",
+      "art-27",
+      "Artículo 27. Convenios de colaboración."
+    ],
+    [
+      "BOE-A-1997-15810",
+      "title1",
+      "art-10",
+      "Artículo 10. Pensión de orfandad."
+    ],
+    [
+      "BOE-A-2023-22764",
+      "title3",
+      "art-70",
+      "Artículo 70. Responsabilidad del emisor, oferente o per"
+    ],
+    [
+      "BOE-A-2023-22764",
+      "title4",
+      "art-93",
+      "Artículo 93. Organismo rector."
+    ],
+    [
+      "BOE-A-2015-1455",
+      "title4",
+      "art-94",
+      "Artículo 94. Requerimiento sobre recursos propios adici"
+    ],
+    [
+      "BOE-A-2015-1455",
+      "title4",
+      "art-95",
+      "Artículo 95. Orientación sobre recursos propios adicion"
+    ],
+    [
+      "BOE-A-2023-22763",
+      "title5",
+      "art-108",
+      "Artículo 108. Remuneración variable."
+    ],
+    [
+      "BOE-A-2019-4906",
+      "title1",
+      "art-3",
+      "Artículo 3. Situación especial de vulnerabilidad o ries"
     ]
   ],
   "niega": [
@@ -5133,6 +5187,18 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title1",
       "art-54",
       "Artículo 54."
+    ],
+    [
+      "BOE-A-2009-2074",
+      "title6",
+      "art-112",
+      "Artículo 112. Protección de población especialmente vul"
+    ],
+    [
+      "BOE-A-2024-25205",
+      "title11",
+      "art-118",
+      "Artículo 118. Autorización."
     ]
   ],
   "nino": [
@@ -6945,6 +7011,12 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title43",
       "art-43-9",
       "Artículo 43. Protección de las aguas contra la contamin"
+    ],
+    [
+      "BOE-A-2021-14318",
+      "title1",
+      "art-8",
+      "Artículo 8. Prácticas prohibidas."
     ]
   ],
   "niif": [

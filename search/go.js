@@ -1707,6 +1707,24 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title18",
       "art-45-5",
       "Artículo 45. Normas específicas sobre concesiones y aut"
+    ],
+    [
+      "BOE-A-1996-750",
+      "title1",
+      "art-2",
+      "Artículo 2. Ambito personal de aplicación."
+    ],
+    [
+      "BOE-A-2005-12178",
+      "title5",
+      "art-12",
+      "Artículo 12. Carácter de la inspección."
+    ],
+    [
+      "BOE-A-2023-22764",
+      "title4",
+      "art-149",
+      "Artículo 149. Derecho de garantía financiera por antici"
     ]
   ],
   "gobernanza": [
@@ -2159,6 +2177,30 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title4",
       "art-18-bis",
       "Artículo 18 bis. La Dirección de Tecnologías Disruptiva"
+    ],
+    [
+      "BOE-A-2023-22764",
+      "title4",
+      "art-104",
+      "Artículo 104. Participaciones de control en organismos "
+    ],
+    [
+      "BOE-A-2023-22763",
+      "title5",
+      "art-91",
+      "Artículo 91. Requisitos de publicación en diversas mate"
+    ],
+    [
+      "BOE-A-2023-22763",
+      "title5",
+      "art-102",
+      "Artículo 102. Requisitos de organización interna."
+    ],
+    [
+      "BOE-A-2023-22765",
+      "title4",
+      "art-14",
+      "Artículo 14. Contenido de la revisión y evaluación supe"
     ]
   ],
   "gozando": [
@@ -2639,6 +2681,30 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title2",
       "art-7",
       "Artículo 7. Aportaciones de personas extranjeras."
+    ],
+    [
+      "BOE-A-1964-2140",
+      "title4",
+      "art-41",
+      "Artículo 41."
+    ],
+    [
+      "BOE-A-1982-28915",
+      "title4",
+      "art-50",
+      "Art. 50."
+    ],
+    [
+      "BOE-A-1982-28915",
+      "title4",
+      "art-78",
+      "Art. 78."
+    ],
+    [
+      "BOE-A-1980-8650",
+      "title1",
+      "art-11",
+      "Artículo 11."
     ]
   ],
   "goce": [
@@ -2803,6 +2869,12 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title9",
       "art-254",
       "Artículo 254. Cooperación e intercambio de información "
+    ],
+    [
+      "BOE-A-1982-28915",
+      "title4",
+      "art-51",
+      "Art. 51."
     ]
   ],
   "gozara": [
@@ -3153,6 +3225,12 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title3",
       "art-10",
       "Artículo 10. Naturaleza y Régimen Jurídico."
+    ],
+    [
+      "BOE-A-2024-25790",
+      "title8",
+      "art-33",
+      "Artículo 33. Beneficios tributarios."
     ]
   ],
   "gozan": [
@@ -3461,6 +3539,24 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title1",
       "art-4",
       "Artículo 4. Profesión regulada."
+    ],
+    [
+      "BOE-A-2024-25205",
+      "title12",
+      "art-124",
+      "Artículo 124. Actas de inspección."
+    ],
+    [
+      "BOE-A-2023-22763",
+      "title1",
+      "art-26",
+      "Artículo 26. Denegación de la autorización."
+    ],
+    [
+      "BOE-A-2023-22763",
+      "title7",
+      "art-154",
+      "Artículo 154. Requisitos relativos al órgano de adminis"
     ]
   ],
   "goza": [
@@ -3897,6 +3993,12 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title17",
       "art-20-3",
       "Artículo 20. Objetivos medioambientales para las masas "
+    ],
+    [
+      "BOE-A-2015-1455",
+      "title2",
+      "art-16",
+      "Artículo 16. Apertura de sucursales y libre prestación "
     ]
   ],
   "gob": [
@@ -4269,6 +4371,42 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title1",
       "art-61",
       "Artículo 61."
+    ],
+    [
+      "BOE-A-1982-28915",
+      "title3",
+      "art-45",
+      "Art. 45."
+    ],
+    [
+      "BOE-A-1982-28915",
+      "title3",
+      "art-49",
+      "Art. 49."
+    ],
+    [
+      "BOE-A-1982-28915",
+      "title4",
+      "art-62",
+      "Art. 62."
+    ],
+    [
+      "BOE-A-1982-28915",
+      "title4",
+      "art-72",
+      "Art. 72."
+    ],
+    [
+      "BOE-A-1982-28915",
+      "title4",
+      "art-73",
+      "Art. 73."
+    ],
+    [
+      "BOE-A-1982-28915",
+      "title4",
+      "art-74",
+      "Art. 74."
     ]
   ],
   "goma": [
@@ -4307,6 +4445,12 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title4",
       "art-78",
       "Art. 78. Emergencias. Clase 6.2."
+    ],
+    [
+      "BOE-A-2015-8563",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "gomera": [
@@ -4677,6 +4821,42 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title1",
       "art-9",
       "Artículo 9."
+    ],
+    [
+      "BOE-A-1982-28915",
+      "title3",
+      "art-47",
+      "Art. 47."
+    ],
+    [
+      "BOE-A-1982-28915",
+      "title4",
+      "art-65",
+      "Art. 65."
+    ],
+    [
+      "BOE-A-1982-28915",
+      "title4",
+      "art-70",
+      "Art. 70."
+    ],
+    [
+      "BOE-A-1982-28915",
+      "title4",
+      "art-74",
+      "Art. 74."
+    ],
+    [
+      "BOE-A-1982-28915",
+      "title4",
+      "art-77",
+      "Art. 77."
+    ],
+    [
+      "BOE-A-1982-28915",
+      "title4",
+      "art-82",
+      "Art. 82."
     ]
   ],
   "gorgojo": [

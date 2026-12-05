@@ -543,6 +543,12 @@ window.BOE_SEARCH_SHARDS["gl"] = {
       "title4",
       "art-15",
       "Artículo 15. Características de las estrategias de gest"
+    ],
+    [
+      "BOE-A-2023-22763",
+      "title5",
+      "art-108",
+      "Artículo 108. Remuneración variable."
     ]
   ],
   "global": [
@@ -1707,6 +1713,12 @@ window.BOE_SEARCH_SHARDS["gl"] = {
       "title4",
       "art-294",
       "Artículo 294."
+    ],
+    [
+      "BOE-A-1990-15104",
+      "title4",
+      "art-3",
+      "Artículo 3. Manipulaciones permitidas."
     ]
   ],
   "glucosas": [
@@ -1779,6 +1791,22 @@ window.BOE_SEARCH_SHARDS["gl"] = {
       "title2",
       "art-29",
       "Artículo 29. Ámbito de aplicación."
+    ]
+  ],
+  "glicerina": [
+    [
+      "BOE-A-2021-14318",
+      "title1",
+      "art-8",
+      "Artículo 8. Prácticas prohibidas."
+    ]
+  ],
+  "gliceridica": [
+    [
+      "BOE-A-2021-14318",
+      "title1",
+      "art-8",
+      "Artículo 8. Prácticas prohibidas."
     ]
   ]
 };

@@ -7739,6 +7739,60 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title4",
       "art-38",
       "Artículo 38. Provisión de puestos de trabajo de persona"
+    ],
+    [
+      "BOE-A-2023-21845",
+      "title6",
+      "art-56",
+      "Artículo 56. Resoluciones de los procedimientos sancion"
+    ],
+    [
+      "BOE-A-2024-25790",
+      "title5",
+      "art-19",
+      "Artículo 19. Gestión patrimonial."
+    ],
+    [
+      "BOE-A-2007-18305",
+      "title2",
+      "art-21",
+      "Artículo 21. Obligaciones de los emisores con domicilio"
+    ],
+    [
+      "BOE-A-1980-8650",
+      "title1",
+      "art-2",
+      "Artículo 2."
+    ],
+    [
+      "BOE-A-2024-25205",
+      "title3",
+      "art-18",
+      "Artículo 18. Autorizaciones requeridas."
+    ],
+    [
+      "BOE-A-2024-25205",
+      "title4",
+      "art-50",
+      "Artículo 50. Otorgamiento y efectos de la autorización."
+    ],
+    [
+      "BOE-A-2023-22764",
+      "title4",
+      "art-123",
+      "Artículo 123. Asesor registrado."
+    ],
+    [
+      "BOE-A-2023-22764",
+      "title4",
+      "art-153",
+      "Artículo 153. Reglamento interno de las entidades de co"
+    ],
+    [
+      "BOE-A-2018-16673",
+      "title7",
+      "art-55",
+      "Artículo 55. Potestades de regulación. Circulares de la"
     ]
   ],
   "pueda": [
@@ -15791,6 +15845,72 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title3",
       "art-25",
       "Artículo 25. Dispensa de medidas compensatorias en virt"
+    ],
+    [
+      "BOE-A-2007-9692",
+      "title1",
+      "art-2",
+      "Artículo 2. Requisitos y procedimiento para el establec"
+    ],
+    [
+      "BOE-A-2008-2595",
+      "title7",
+      "art-44",
+      "Artículo 44. Contratación."
+    ],
+    [
+      "BOE-A-1997-11411",
+      "title2",
+      "art-8",
+      "Artículo 8. Competencias."
+    ],
+    [
+      "BOE-A-1997-11411",
+      "title2",
+      "art-13",
+      "Artículo 13. Momento y plazo de ejercicio de la función"
+    ],
+    [
+      "BOE-A-1997-11411",
+      "title2",
+      "art-13-ter",
+      "Artículo 13 ter. Formalización del resultado de la func"
+    ],
+    [
+      "BOE-A-2007-18305",
+      "title1",
+      "art-7",
+      "Artículo 7. Idioma de la información regulada."
+    ],
+    [
+      "BOE-A-2007-18305",
+      "title3",
+      "art-23",
+      "Artículo 23. Notificación por el accionista al emisor d"
+    ],
+    [
+      "BOE-A-2007-18305",
+      "title3",
+      "art-28",
+      "Artículo 28. Instrumentos financieros que confieran der"
+    ],
+    [
+      "BOE-A-2007-18305",
+      "title3",
+      "art-35",
+      "Artículo 35. Plazos para la notificación de participaci"
+    ],
+    [
+      "BOE-A-2007-18305",
+      "title3",
+      "art-40",
+      "Artículo 40. Obligación de comunicar y sujeto obligado "
+    ],
+    [
+      "BOE-A-2015-1455",
+      "title2",
+      "art-40",
+      "Artículo 40. Vigilancia de las políticas remunerativas."
     ]
   ],
   "publicarse": [
@@ -16333,6 +16453,42 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title4",
       "art-33",
       "Artículo 33. Medidas extraordinarias aplicables a las p"
+    ],
+    [
+      "BOE-A-1996-750",
+      "title1",
+      "art-6",
+      "Artículo 6. Contenido material del derecho."
+    ],
+    [
+      "BOE-A-2013-13766",
+      "title8",
+      "art-25",
+      "Artículo 25. Obligaciones de información."
+    ],
+    [
+      "BOE-A-2015-11723",
+      "title4",
+      "art-25",
+      "Artículo 25. Publicidad y eficacia en la gestión públic"
+    ],
+    [
+      "BOE-A-2023-22764",
+      "title2",
+      "art-6",
+      "Artículo 6. Transformación o reversibilidad de la repre"
+    ],
+    [
+      "BOE-A-2023-22764",
+      "title2",
+      "art-9",
+      "Artículo 9. Documento de la emisión."
+    ],
+    [
+      "BOE-A-2023-22763",
+      "title6",
+      "art-134",
+      "Artículo 134. Información a obtener por los distribuido"
     ]
   ],
   "puesta": [
@@ -18577,6 +18733,30 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title43",
       "art-19-12",
       "Artículo 19. Delimitación técnica del dominio público h"
+    ],
+    [
+      "BOE-A-2023-21476",
+      "title2",
+      "art-4",
+      "Artículo 4. Excepciones temporales a determinadas dispo"
+    ],
+    [
+      "BOE-A-2023-21476",
+      "title2",
+      "art-5",
+      "Artículo 5. Excepciones temporales a determinadas dispo"
+    ],
+    [
+      "BOE-A-1983-20906",
+      "title3",
+      "art-8",
+      "Art. 8."
+    ],
+    [
+      "BOE-A-1983-20906",
+      "title3",
+      "art-25",
+      "Art. 25."
     ]
   ],
   "puesto": [
@@ -19565,6 +19745,24 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title1",
       "art-43",
       "Artículo 43. Derogación parcial de la Norma general de "
+    ],
+    [
+      "BOE-A-2023-20563",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2023-20563",
+      "title1",
+      "art-3",
+      "Artículo 3. Condiciones de uso."
+    ],
+    [
+      "BOE-A-2015-8563",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "puro": [
@@ -19681,6 +19879,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2023-21845",
+      "title5",
+      "art-35",
+      "Artículo 35. Medios de selección de las personas deport"
     ]
   ],
   "publicitarias": [
@@ -19833,6 +20037,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title3",
       "art-6",
       "Artículo 6. Telecomunicaciones y sociedad de la informa"
+    ],
+    [
+      "BOE-A-2023-22763",
+      "title1",
+      "art-8",
+      "Artículo 8. Habitualidad y profesionalidad."
     ]
   ],
   "publicara": [
@@ -22815,6 +23025,18 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title18",
       "art-27-6",
       "Artículo 27. Normas generales relativas a las concesion"
+    ],
+    [
+      "BOE-A-2015-11723",
+      "title8",
+      "art-45",
+      "Artículo 45. Adquisición libre de cargas."
+    ],
+    [
+      "BOE-A-2015-11162",
+      "title3",
+      "art-12",
+      "Artículo 12. Competencias del Consejo Rector y de la co"
     ]
   ],
   "publicado": [
@@ -24903,6 +25125,36 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title31",
       "art-37-7",
       "Artículo 37. Condicionado particular para extracción de"
+    ],
+    [
+      "BOE-A-2014-12652",
+      "title2",
+      "art-6",
+      "Artículo 6. Faltas leves."
+    ],
+    [
+      "BOE-A-2014-12652",
+      "title2",
+      "art-7",
+      "Artículo 7. Faltas graves."
+    ],
+    [
+      "BOE-A-2023-22764",
+      "title4",
+      "art-128",
+      "Artículo 128. Mercado de PYME en expansión."
+    ],
+    [
+      "BOE-A-2023-22763",
+      "title6",
+      "art-134",
+      "Artículo 134. Información a obtener por los distribuido"
+    ],
+    [
+      "BOE-A-2023-22763",
+      "title6",
+      "art-142",
+      "Artículo 142. Política de implicación de las empresas d"
     ]
   ],
   "publicitaria": [
@@ -25091,6 +25343,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title4",
       "art-47",
       "Artículo 47. Medios de comunicación."
+    ],
+    [
+      "BOE-A-2018-16673",
+      "title4",
+      "art-23",
+      "Artículo 23. Sistemas de exclusión publicitaria."
     ]
   ],
   "pura": [
@@ -25389,6 +25647,18 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title18",
       "art-31-10",
       "Artículo 31. Protección del dominio público hidráulico."
+    ],
+    [
+      "BOE-A-2009-2074",
+      "title5",
+      "art-81",
+      "Artículo 81. Responsabilidad ante el mando."
+    ],
+    [
+      "BOE-A-2023-22764",
+      "title4",
+      "art-77",
+      "Artículo 77. Requisitos de organización."
     ]
   ],
   "puestas": [
@@ -25745,6 +26015,60 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title2",
       "art-21",
       "Art. 21. Instalaciones que deben contener."
+    ],
+    [
+      "BOE-A-2013-13766",
+      "title2",
+      "art-4",
+      "Artículo 4. Devengo y cobro de la retribución."
+    ],
+    [
+      "BOE-A-2013-13766",
+      "title3",
+      "art-7",
+      "Artículo 7. Retribución de cada una de las instalacione"
+    ],
+    [
+      "BOE-A-2013-13766",
+      "title3",
+      "art-10",
+      "Artículo 10. Cálculo del valor de inversión con derecho"
+    ],
+    [
+      "BOE-A-2013-13766",
+      "title8",
+      "art-25",
+      "Artículo 25. Obligaciones de información."
+    ],
+    [
+      "BOE-A-2024-25790",
+      "title8",
+      "art-30",
+      "Artículo 30. Ejercicio económico y cuentas anuales."
+    ],
+    [
+      "BOE-A-1997-11411",
+      "title3",
+      "art-36",
+      "Artículo 36. Informes de actuación."
+    ],
+    [
+      "BOE-A-1997-11411",
+      "title3",
+      "art-36-bis",
+      "Artículo 36 bis. Medidas de corrección de anomalías det"
+    ],
+    [
+      "BOE-A-2023-22764",
+      "title2",
+      "art-9",
+      "Artículo 9. Documento de la emisión."
+    ],
+    [
+      "BOE-A-2018-16673",
+      "title4",
+      "art-22",
+      "Artículo 22. Tratamientos con fines de videovigilancia."
     ]
   ],
   "puntualidad": [
@@ -25777,6 +26101,18 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title3",
       "art-21",
       "Artículo 21. Derechos laborales y de Seguridad Social."
+    ],
+    [
+      "BOE-A-2009-2074",
+      "title3",
+      "art-20",
+      "Artículo 20. Disponibilidad para el servicio."
+    ],
+    [
+      "BOE-A-2014-12652",
+      "title2",
+      "art-6",
+      "Artículo 6. Faltas leves."
     ]
   ],
   "publicandose": [
@@ -25851,6 +26187,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title3",
       "art-13",
       "Artículo 13. Composición de las Salas del Consejo de la"
+    ],
+    [
+      "BOE-A-1983-20906",
+      "title5",
+      "art-46",
+      "Art. 46."
     ]
   ],
   "publicaciones": [
@@ -26453,6 +26795,30 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title3",
       "art-27",
       "Artículo 27. La Secretaría General de la Comisión Nacio"
+    ],
+    [
+      "BOE-A-1964-2140",
+      "title4",
+      "art-59",
+      "Artículo 59."
+    ],
+    [
+      "BOE-A-2015-11162",
+      "title2",
+      "art-5",
+      "Artículo 5. Régimen patrimonial."
+    ],
+    [
+      "BOE-A-2015-11162",
+      "title3",
+      "art-18",
+      "Artículo 18. Secretaría General."
+    ],
+    [
+      "BOE-A-2015-11162",
+      "title3",
+      "art-24",
+      "Artículo 24. Departamentos tecnológicos del INTA."
     ]
   ],
   "pusieran": [
@@ -27017,6 +27383,54 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title43",
       "art-23-12",
       "Artículo 23. Actuaciones sujetas a declaración responsa"
+    ],
+    [
+      "BOE-A-2023-21845",
+      "title5",
+      "art-15",
+      "Artículo 15. Planificación de los controles de dopaje."
+    ],
+    [
+      "BOE-A-2023-21845",
+      "title5",
+      "art-33",
+      "Artículo 33. Revocación de la habilitación como agentes"
+    ],
+    [
+      "BOE-A-2008-2595",
+      "title4",
+      "art-12",
+      "Artículo 12. El plan de acción anual, el informe de act"
+    ],
+    [
+      "BOE-A-1995-26896",
+      "title2",
+      "art-18",
+      "Artículo 18. Base para la cuantificación."
+    ],
+    [
+      "BOE-A-1995-26896",
+      "title2",
+      "art-22",
+      "Artículo 22. Comunicación a efectos de reintegros."
+    ],
+    [
+      "BOE-A-1995-26896",
+      "title2",
+      "art-24",
+      "Artículo 24. Cuantificación y pago."
+    ],
+    [
+      "BOE-A-2015-1455",
+      "title4",
+      "art-76",
+      "Artículo 76. Contenido de la revisión y evaluación supe"
+    ],
+    [
+      "BOE-A-2018-16673",
+      "title10",
+      "art-93",
+      "Artículo 93. Derecho al olvido en búsquedas de Internet"
     ]
   ],
   "publique": [
@@ -27295,6 +27709,60 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title2",
       "art-21",
       "Artículo 21. Tipo impositivo del Impuesto Especial sobr"
+    ],
+    [
+      "BOE-A-1995-26896",
+      "title1",
+      "art-5",
+      "Artículo 5. Recurso."
+    ],
+    [
+      "BOE-A-1995-26896",
+      "title2",
+      "art-18",
+      "Artículo 18. Base para la cuantificación."
+    ],
+    [
+      "BOE-A-2007-18305",
+      "title1",
+      "art-6",
+      "Artículo 6. Control por la Comisión Nacional del Mercad"
+    ],
+    [
+      "BOE-A-2007-18305",
+      "title2",
+      "art-8",
+      "Artículo 8. Contenido del informe financiero anual y pl"
+    ],
+    [
+      "BOE-A-2007-18305",
+      "title2",
+      "art-18",
+      "Artículo 18. Información a efectos estadísticos y plazo"
+    ],
+    [
+      "BOE-A-2023-22764",
+      "title4",
+      "art-128",
+      "Artículo 128. Mercado de PYME en expansión."
+    ],
+    [
+      "BOE-A-2015-1455",
+      "title3",
+      "art-45",
+      "Artículo 45. Aplicación del proceso de autoevaluación d"
+    ],
+    [
+      "BOE-A-2015-1455",
+      "title3",
+      "art-60",
+      "Artículo 60. Cálculo de los porcentajes de colchón de c"
+    ],
+    [
+      "BOE-A-2023-22763",
+      "title5",
+      "art-67",
+      "Artículo 67. Aplicación del proceso de autoevaluación d"
     ]
   ],
   "punibles": [
@@ -27467,6 +27935,18 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title15",
       "art-20-11",
       "Artículo 20. Sistema Turia."
+    ],
+    [
+      "BOE-A-2009-2074",
+      "title6",
+      "art-113",
+      "Artículo 113. Protección de bienes culturales."
+    ],
+    [
+      "BOE-A-1993-20613",
+      "title3",
+      "art-32",
+      "Artículo 32."
     ]
   ],
   "pueblo": [
@@ -27973,6 +28453,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title3",
       "art-65",
       "Artículo 65. Situación de servicios especiales. Ley 17/"
+    ],
+    [
+      "BOE-A-2018-16673",
+      "title9",
+      "art-77",
+      "Artículo 77. Régimen aplicable a determinadas categoría"
     ]
   ],
   "puntas": [
@@ -28249,6 +28735,36 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title1",
       "art-13",
       "Artículo 13. Documentación de las actuaciones inspector"
+    ],
+    [
+      "BOE-A-1999-21567",
+      "title4",
+      "art-18",
+      "Artículo 18. Plazos de prescripción de las acciones."
+    ],
+    [
+      "BOE-A-1982-28915",
+      "title3",
+      "art-47",
+      "Art. 47."
+    ],
+    [
+      "BOE-A-2015-12056",
+      "title2",
+      "art-22",
+      "Artículo 22. Decisión conjunta sobre la coordinación de"
+    ],
+    [
+      "BOE-A-2015-1455",
+      "title3",
+      "art-53",
+      "Artículo 53. Riesgo de liquidez."
+    ],
+    [
+      "BOE-A-2018-16673",
+      "title5",
+      "art-28",
+      "Artículo 28. Obligaciones generales del responsable y e"
     ]
   ],
   "publicarlas": [
@@ -28367,6 +28883,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title1",
       "art-8",
       "Artículo 8. Necesidad de la planificación."
+    ],
+    [
+      "BOE-A-2015-12056",
+      "title7",
+      "art-50",
+      "Artículo 50. Contribuciones extraordinarias."
     ]
   ],
   "publicarlo": [
@@ -28863,6 +29385,18 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title3",
       "art-22",
       "Artículo 22. Funciones de las mesas de contratación."
+    ],
+    [
+      "BOE-A-2007-19326",
+      "title8",
+      "art-31",
+      "Artículo 31. Acceso sin los títulos de Graduado en Educ"
+    ],
+    [
+      "BOE-A-2015-1455",
+      "title3",
+      "art-62",
+      "Artículo 62. Identificación de entidades de importancia"
     ]
   ],
   "pudieron": [
@@ -29013,6 +29547,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title2",
       "art-5",
       "Artículo 5. Autorización del plan de restauración."
+    ],
+    [
+      "BOE-A-2023-22764",
+      "title2",
+      "art-26",
+      "Artículo 26. Rectificación de inscripciones."
     ]
   ],
   "puentes": [
@@ -29329,6 +29869,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title2",
       "art-17",
       "Artículo 17. Publicidad."
+    ],
+    [
+      "BOE-A-2024-25790",
+      "title5",
+      "art-18",
+      "Artículo 18. Patrimonio: Régimen jurídico y normas gene"
     ]
   ],
   "publicitario": [
@@ -29763,6 +30309,36 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title36",
       "art-31-9",
       "Artículo 31. Organización y procedimiento para hacer ef"
+    ],
+    [
+      "BOE-A-1982-28915",
+      "title3",
+      "art-15",
+      "Art. 15."
+    ],
+    [
+      "BOE-A-1982-28915",
+      "title3",
+      "art-27",
+      "Art. 27."
+    ],
+    [
+      "BOE-A-1982-28915",
+      "title4",
+      "art-52",
+      "Art. 52."
+    ],
+    [
+      "BOE-A-1982-28915",
+      "title4",
+      "art-60",
+      "Art. 60."
+    ],
+    [
+      "BOE-A-1982-28915",
+      "title4",
+      "art-81",
+      "Art. 81."
     ]
   ],
   "puntuales": [
@@ -30147,6 +30723,42 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title22",
       "art-27-3",
       "Artículo 27. Vertidos procedentes de zonas industriales"
+    ],
+    [
+      "BOE-A-2023-21845",
+      "title7",
+      "art-63",
+      "Artículo 63. Incoación."
+    ],
+    [
+      "BOE-A-2023-20563",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2015-11723",
+      "title4",
+      "art-25",
+      "Artículo 25. Publicidad y eficacia en la gestión públic"
+    ],
+    [
+      "BOE-A-2008-2595",
+      "title5",
+      "art-29",
+      "Artículo 29. Secretaría General."
+    ],
+    [
+      "BOE-A-2023-22764",
+      "title3",
+      "art-63",
+      "Artículo 63. Verificación de los requisitos de admisión"
+    ],
+    [
+      "BOE-A-2018-16673",
+      "title10",
+      "art-96",
+      "Artículo 96. Derecho al testamento digital."
     ]
   ],
   "pudiere": [
@@ -30467,6 +31079,18 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title1",
       "art-7",
       "Artículo 7. Transporte y eliminación de material de rie"
+    ],
+    [
+      "BOE-A-1996-750",
+      "title2",
+      "art-20",
+      "Artículo 20. Impugnación de la resolución."
+    ],
+    [
+      "BOE-A-1999-21567",
+      "title4",
+      "art-17",
+      "Artículo 17. Responsabilidad civil de los agentes que i"
     ]
   ],
   "publiquen": [
@@ -30613,6 +31237,18 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title3",
       "art-14",
       "Artículo 14. Empleo."
+    ],
+    [
+      "BOE-A-1995-26896",
+      "title3",
+      "art-29",
+      "Artículo 29. Procedimiento de cuantificación."
+    ],
+    [
+      "BOE-A-2023-22763",
+      "title5",
+      "art-91",
+      "Artículo 91. Requisitos de publicación en diversas mate"
     ]
   ],
   "pudo": [
@@ -30725,6 +31361,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title12",
       "art-140",
       "Artículo 140. Causas de exoneración de la responsabilid"
+    ],
+    [
+      "BOE-A-2023-22764",
+      "title3",
+      "art-74",
+      "Artículo 74. Exenciones de responsabilidad."
     ]
   ],
   "publicitados": [
@@ -31375,6 +32017,36 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title4",
       "articulo-ochenta-y-dos",
       "Artículo ochenta y dos"
+    ],
+    [
+      "BOE-A-2023-21845",
+      "title3",
+      "art-10",
+      "Artículo 10. Efectos de las AUT."
+    ],
+    [
+      "BOE-A-1980-8650",
+      "title1",
+      "art-11",
+      "Artículo 11."
+    ],
+    [
+      "BOE-A-2023-22764",
+      "title2",
+      "art-28",
+      "Artículo 28. Ejercicio de derechos económicos."
+    ],
+    [
+      "BOE-A-2015-12056",
+      "title8",
+      "art-59",
+      "Artículo 59. Competencias y deberes de la autoridad de "
+    ],
+    [
+      "BOE-A-2015-8563",
+      "title2",
+      "art-11",
+      "Artículo 11. Comprobación del autocontrol del operador "
     ]
   ],
   "puntuaciones": [
@@ -31731,6 +32403,36 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title31",
       "art-53-2",
       "Artículo 53. Identificación de presas y canales constru"
+    ],
+    [
+      "BOE-A-2015-12056",
+      "title1",
+      "art-6",
+      "Artículo 6. Valoración de entidades."
+    ],
+    [
+      "BOE-A-2015-12056",
+      "title1",
+      "art-9",
+      "Artículo 9. Valoración definitiva a posteriori."
+    ],
+    [
+      "BOE-A-2015-12056",
+      "title5",
+      "art-35",
+      "Artículo 35. Funcionamiento de la entidad puente."
+    ],
+    [
+      "BOE-A-2015-12056",
+      "title7",
+      "art-48",
+      "Artículo 48. Fondo de Resolución Nacional."
+    ],
+    [
+      "BOE-A-2015-12056",
+      "title7",
+      "art-53",
+      "Artículo 53. Utilización del sistema de garantía de dep"
     ]
   ],
   "pusieren": [
@@ -32511,6 +33213,22 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title1",
       "art-35",
       "Artículo 35. Derogación parcial de las normas de calida"
+    ]
+  ],
+  "publicitarlas": [
+    [
+      "BOE-A-2014-12652",
+      "title2",
+      "art-7",
+      "Artículo 7. Faltas graves."
+    ]
+  ],
+  "pubs": [
+    [
+      "BOE-A-1982-28915",
+      "title3",
+      "art-42",
+      "Art. 42."
     ]
   ]
 };

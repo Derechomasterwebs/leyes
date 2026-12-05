@@ -247,6 +247,18 @@ window.BOE_SEARCH_SHARDS["bl"] = {
       "title6",
       "art-19",
       "Articulo 19. Manteca de coco."
+    ],
+    [
+      "BOE-A-1982-28915",
+      "title3",
+      "art-35",
+      "Art. 35."
+    ],
+    [
+      "BOE-A-1982-28915",
+      "title3",
+      "art-48",
+      "Art. 48."
     ]
   ],
   "blanqueo": [
@@ -1319,6 +1331,18 @@ window.BOE_SEARCH_SHARDS["bl"] = {
       "title1",
       "art-3",
       "Artículo 3. Objetivos de cobertura."
+    ],
+    [
+      "BOE-A-2007-19326",
+      "title3",
+      "art-10",
+      "Artículo 10. Los bloques de enseñanza deportiva."
+    ],
+    [
+      "BOE-A-2007-19326",
+      "title7",
+      "art-24",
+      "Artículo 24. Tipos de oferta."
     ]
   ],
   "bloqueada": [
@@ -1327,6 +1351,12 @@ window.BOE_SEARCH_SHARDS["bl"] = {
       "title2",
       "art-8",
       "Artículo 8. Requisitos generales y obligaciones de los "
+    ],
+    [
+      "BOE-A-2024-25205",
+      "title5",
+      "art-55",
+      "Artículo 55. Obligaciones del titular."
     ]
   ],
   "blanca": [
@@ -1425,6 +1455,12 @@ window.BOE_SEARCH_SHARDS["bl"] = {
       "title15",
       "art-13-10",
       "Artículo 13. Asignación de recursos para usos y demanda"
+    ],
+    [
+      "BOE-A-1990-15104",
+      "title3",
+      "art-2",
+      "Artículo 2."
     ]
   ],
   "bloqueo": [
@@ -1547,6 +1583,42 @@ window.BOE_SEARCH_SHARDS["bl"] = {
       "title6",
       "art-48",
       "Artículo 48. Congelación o bloqueo de fondos o recursos"
+    ],
+    [
+      "BOE-A-2023-22764",
+      "title2",
+      "art-37",
+      "Artículo 37. Reglas de inscripción, bloqueo y cancelaci"
+    ],
+    [
+      "BOE-A-2018-16673",
+      "title4",
+      "art-21",
+      "Artículo 21. Tratamientos relacionados con la realizaci"
+    ],
+    [
+      "BOE-A-2018-16673",
+      "title4",
+      "art-22",
+      "Artículo 22. Tratamientos con fines de videovigilancia."
+    ],
+    [
+      "BOE-A-2018-16673",
+      "title5",
+      "art-32",
+      "Artículo 32. Bloqueo de los datos."
+    ],
+    [
+      "BOE-A-2018-16673",
+      "title8",
+      "art-69",
+      "Artículo 69. Medidas provisionales y de garantía de los"
+    ],
+    [
+      "BOE-A-2018-16673",
+      "title9",
+      "art-72",
+      "Artículo 72. Infracciones consideradas muy graves."
     ]
   ],
   "bloque": [
@@ -2005,6 +2077,102 @@ window.BOE_SEARCH_SHARDS["bl"] = {
       "title3",
       "art-13",
       "Artículo 13. Composición de las Salas del Consejo de la"
+    ],
+    [
+      "BOE-A-2007-19326",
+      "title3",
+      "art-10",
+      "Artículo 10. Los bloques de enseñanza deportiva."
+    ],
+    [
+      "BOE-A-2007-19326",
+      "title6",
+      "art-19",
+      "Artículo 19. Contenido de los títulos."
+    ],
+    [
+      "BOE-A-2007-19326",
+      "title7",
+      "art-24",
+      "Artículo 24. Tipos de oferta."
+    ],
+    [
+      "BOE-A-2007-19326",
+      "title7",
+      "art-25",
+      "Artículo 25. Ofertas específicas."
+    ],
+    [
+      "BOE-A-2007-19326",
+      "title7",
+      "art-26",
+      "Artículo 26. Formación a distancia."
+    ],
+    [
+      "BOE-A-2007-19326",
+      "title8",
+      "art-29",
+      "Artículo 29. Requisitos generales para acceso y promoci"
+    ],
+    [
+      "BOE-A-2007-19326",
+      "title8",
+      "art-35",
+      "Artículo 35. Matrícula en los ciclos de las enseñanzas "
+    ],
+    [
+      "BOE-A-2007-19326",
+      "title9",
+      "art-41",
+      "Artículo 41. Validez de los módulos de enseñanza deport"
+    ],
+    [
+      "BOE-A-2007-19326",
+      "title9",
+      "art-42",
+      "Artículo 42. Convalidación entre módulos de enseñanza d"
+    ],
+    [
+      "BOE-A-2007-19326",
+      "title9",
+      "art-44",
+      "Artículo 44. Procedimientos para acordar correspondenci"
+    ],
+    [
+      "BOE-A-2007-19326",
+      "title10",
+      "art-45",
+      "Artículo 45. Centros públicos y privados."
+    ],
+    [
+      "BOE-A-2007-19326",
+      "title10",
+      "art-46",
+      "Artículo 46. Autorización de formaciones llevadas a cab"
+    ],
+    [
+      "BOE-A-2007-19326",
+      "title10",
+      "art-49",
+      "Artículo 49. Requisitos de titulación del profesorado."
+    ],
+    [
+      "BOE-A-2007-19326",
+      "title10",
+      "art-50",
+      "Artículo 50. Profesorado de los centros públicos de la "
+    ],
+    [
+      "BOE-A-2015-1455",
+      "title2",
+      "art-11",
+      "Artículo 11. Autorización y registro de modificaciones "
+    ],
+    [
+      "BOE-A-2023-22763",
+      "title5",
+      "art-76",
+      "Artículo 76. Medidas de organización interna en materia"
     ]
   ],
   "bloquear": [
@@ -2037,6 +2205,12 @@ window.BOE_SEARCH_SHARDS["bl"] = {
       "title4",
       "art-35",
       "Artículo 35. Concepto y objetivos."
+    ],
+    [
+      "BOE-A-2018-16673",
+      "title5",
+      "art-32",
+      "Artículo 32. Bloqueo de los datos."
     ]
   ],
   "blending": [
@@ -2197,6 +2371,24 @@ window.BOE_SEARCH_SHARDS["bl"] = {
       "title6",
       "art-49",
       "Artículo 49. Liberación de fondos o recursos económicos"
+    ],
+    [
+      "BOE-A-2018-16673",
+      "title4",
+      "art-20",
+      "Artículo 20. Sistemas de información crediticia."
+    ],
+    [
+      "BOE-A-2018-16673",
+      "title5",
+      "art-32",
+      "Artículo 32. Bloqueo de los datos."
+    ],
+    [
+      "BOE-A-2018-16673",
+      "title5",
+      "art-33",
+      "Artículo 33. Encargado del tratamiento."
     ]
   ],
   "blockchain": [
@@ -2213,6 +2405,52 @@ window.BOE_SEARCH_SHARDS["bl"] = {
       "title15",
       "art-20-11",
       "Artículo 20. Sistema Turia."
+    ]
+  ],
+  "blindada": [
+    [
+      "BOE-A-2013-13766",
+      "title2",
+      "art-5",
+      "Artículo 5. Criterios generales de retribución de redes"
+    ]
+  ],
+  "blindaje": [
+    [
+      "BOE-A-2024-25205",
+      "title2",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2024-25205",
+      "title11",
+      "art-107",
+      "Artículo 107. Materiales radiactivos, equipos, aparatos"
+    ]
+  ],
+  "blindarla": [
+    [
+      "BOE-A-2024-25205",
+      "title2",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ]
+  ],
+  "bloqueos": [
+    [
+      "BOE-A-2023-22764",
+      "title2",
+      "art-37",
+      "Artículo 37. Reglas de inscripción, bloqueo y cancelaci"
+    ]
+  ],
+  "blanquear": [
+    [
+      "BOE-A-2023-22764",
+      "title4",
+      "art-104",
+      "Artículo 104. Participaciones de control en organismos "
     ]
   ]
 };

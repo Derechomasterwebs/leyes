@@ -169,6 +169,18 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title7",
       "art-162",
       "Artículo 162. Planes de optimización."
+    ],
+    [
+      "BOE-A-1982-28915",
+      "title3",
+      "art-15",
+      "Art. 15."
+    ],
+    [
+      "BOE-A-1982-28915",
+      "title3",
+      "art-38",
+      "Art. 38."
     ]
   ],
   "evaluacion": [
@@ -2491,6 +2503,48 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title1",
       "art-52",
       "Artículo 52."
+    ],
+    [
+      "BOE-A-2009-2074",
+      "title6",
+      "art-104",
+      "Artículo 104. Evacuación de españoles en el extranjero."
+    ],
+    [
+      "BOE-A-2013-13766",
+      "title4",
+      "art-13",
+      "Artículo 13. Adecuación del contenido de los planes de "
+    ],
+    [
+      "BOE-A-2013-13766",
+      "title6",
+      "art-17",
+      "Artículo 17. Incorporación de instalaciones existentes "
+    ],
+    [
+      "BOE-A-2015-7730",
+      "title1",
+      "art-7-bis",
+      "Artículo 7 bis. Deber de colaboración."
+    ],
+    [
+      "BOE-A-1982-28915",
+      "title4",
+      "art-77",
+      "Art. 77."
+    ],
+    [
+      "BOE-A-1982-28915",
+      "title4",
+      "art-81",
+      "Art. 81."
+    ],
+    [
+      "BOE-A-2024-25205",
+      "title6",
+      "art-59",
+      "Artículo 59. Contenido del diario de operación."
     ]
   ],
   "evacuaciones": [
@@ -4645,6 +4699,48 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title6",
       "art-188",
       "Artículo 188. Tramitación de las actas de disconformida"
+    ],
+    [
+      "BOE-A-1996-750",
+      "title2",
+      "art-18",
+      "Artículo 18. Efectos de la resolución."
+    ],
+    [
+      "BOE-A-1996-750",
+      "title4",
+      "art-36",
+      "Artículo 36. Condena en costas."
+    ],
+    [
+      "BOE-A-2015-1455",
+      "title2",
+      "art-16",
+      "Artículo 16. Apertura de sucursales y libre prestación "
+    ],
+    [
+      "BOE-A-2015-1455",
+      "title2",
+      "art-17",
+      "Artículo 17. Apertura de sucursales y prestación de ser"
+    ],
+    [
+      "BOE-A-2015-1455",
+      "title2",
+      "art-24",
+      "Artículo 24. Información que debe suministrar el adquir"
+    ],
+    [
+      "BOE-A-2023-22763",
+      "title1",
+      "art-26",
+      "Artículo 26. Denegación de la autorización."
+    ],
+    [
+      "BOE-A-2023-22765",
+      "title3",
+      "art-9",
+      "Artículo 9. Consulta previa a otras autoridades compete"
     ]
   ],
   "eventos": [
@@ -5241,6 +5337,84 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title30",
       "art-29-7",
       "Artículo 29. Condiciones para admitir el deterioro temp"
+    ],
+    [
+      "BOE-A-2023-21845",
+      "title3",
+      "art-9",
+      "Artículo 9. Resolución y notificación de la concesión o"
+    ],
+    [
+      "BOE-A-2023-21845",
+      "title5",
+      "art-16",
+      "Artículo 16. Grupo Registrado de Control."
+    ],
+    [
+      "BOE-A-2023-21845",
+      "title5",
+      "art-40",
+      "Artículo 40. Identificación de la persona deportista a "
+    ],
+    [
+      "BOE-A-2023-21845",
+      "title7",
+      "art-69",
+      "Artículo 69. Efectos de las sanciones."
+    ],
+    [
+      "BOE-A-2023-21476",
+      "title2",
+      "art-2",
+      "Artículo 2. Ampliación de la vigencia de las autorizaci"
+    ],
+    [
+      "BOE-A-2015-11723",
+      "title4",
+      "art-20",
+      "Artículo 20. Criterios básicos de utilización del suelo"
+    ],
+    [
+      "BOE-A-2015-11162",
+      "title3",
+      "art-19",
+      "Artículo 19. Subdirección General de Coordinación y Pla"
+    ],
+    [
+      "BOE-A-2023-22764",
+      "title2",
+      "art-48",
+      "Artículo 48. Especialidades en el ejercicio del derecho"
+    ],
+    [
+      "BOE-A-2023-22764",
+      "title4",
+      "art-89",
+      "Artículo 89. Requisitos para obtener la autorización."
+    ],
+    [
+      "BOE-A-2023-22764",
+      "title4",
+      "art-151",
+      "Artículo 151. Gestión de eventos corporativos en caso d"
+    ],
+    [
+      "BOE-A-2015-12056",
+      "title10",
+      "art-80",
+      "Artículo 80. Aplicación del requerimiento mínimo de fon"
+    ],
+    [
+      "BOE-A-2015-1455",
+      "title3",
+      "art-52",
+      "Artículo 52. Riesgo operacional."
+    ],
+    [
+      "BOE-A-2023-22763",
+      "title6",
+      "art-132",
+      "Artículo 132. Revisión de los instrumentos financieros."
     ]
   ],
   "evitara": [
@@ -5357,6 +5531,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title9",
       "art-27",
       "Artículo 27. Determinaciones generales sobre actuacione"
+    ],
+    [
+      "BOE-A-2009-2074",
+      "title6",
+      "art-113",
+      "Artículo 113. Protección de bienes culturales."
     ]
   ],
   "evaluara": [
@@ -5989,6 +6169,84 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title1",
       "art-4",
       "Artículo 4. Configuración general de las pruebas."
+    ],
+    [
+      "BOE-A-2023-21845",
+      "title4",
+      "art-13",
+      "Artículo 13. Prevención del dopaje a través de la educa"
+    ],
+    [
+      "BOE-A-1997-25336",
+      "title5",
+      "art-26",
+      "Artículo 26. Procedimiento de elaboración de normas con"
+    ],
+    [
+      "BOE-A-2023-22764",
+      "title4",
+      "art-98",
+      "Artículo 98. Definición, evaluación y supervisión de lo"
+    ],
+    [
+      "BOE-A-2015-12056",
+      "title2",
+      "art-12",
+      "Artículo 12. Evaluación de los planes de recuperación."
+    ],
+    [
+      "BOE-A-2015-12056",
+      "title2",
+      "art-13",
+      "Artículo 13. Evaluación de los planes de recuperación d"
+    ],
+    [
+      "BOE-A-2015-12056",
+      "title6",
+      "art-45",
+      "Artículo 45. Contenido y ejecución del plan de reorgani"
+    ],
+    [
+      "BOE-A-2015-12056",
+      "title6",
+      "art-47",
+      "Artículo 47. Requisitos de notificación y consulta en l"
+    ],
+    [
+      "BOE-A-2015-12056",
+      "title8",
+      "art-62",
+      "Artículo 62. Resolución de filiales que formen parte de"
+    ],
+    [
+      "BOE-A-2015-12056",
+      "title10",
+      "art-76",
+      "Artículo 76. Determinación del requerimiento de subordi"
+    ],
+    [
+      "BOE-A-2015-1455",
+      "title2",
+      "art-25",
+      "Artículo 25. Evaluación de las adquisiciones propuestas"
+    ],
+    [
+      "BOE-A-2015-1455",
+      "title3",
+      "art-61",
+      "Artículo 61. Fijación de los porcentajes de los colchon"
+    ],
+    [
+      "BOE-A-2015-1455",
+      "title4",
+      "art-76",
+      "Artículo 76. Contenido de la revisión y evaluación supe"
+    ],
+    [
+      "BOE-A-2023-22765",
+      "title4",
+      "art-14",
+      "Artículo 14. Contenido de la revisión y evaluación supe"
     ]
   ],
   "evitando": [
@@ -6489,6 +6747,36 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title2",
       "art-4",
       "Artículo 4. Principios."
+    ],
+    [
+      "BOE-A-2009-2074",
+      "title3",
+      "art-32",
+      "Artículo 32. Relaciones con la población civil."
+    ],
+    [
+      "BOE-A-2009-2074",
+      "title5",
+      "art-61",
+      "Artículo 61. Ejercicio de la autoridad."
+    ],
+    [
+      "BOE-A-2009-2074",
+      "title6",
+      "art-110",
+      "Artículo 110. Trato a los prisioneros o detenidos."
+    ],
+    [
+      "BOE-A-2023-22764",
+      "title4",
+      "art-152",
+      "Artículo 152. Estatutos sociales de las entidades de co"
+    ],
+    [
+      "BOE-A-2015-12056",
+      "title2",
+      "art-12",
+      "Artículo 12. Evaluación de los planes de recuperación."
     ]
   ],
   "eventuales": [
@@ -7025,6 +7313,66 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title2",
       "art-37",
       "Artículo 37. Funciones de nivel superior."
+    ],
+    [
+      "BOE-A-1996-750",
+      "title2",
+      "art-17",
+      "Artículo 17. Comprobación de datos, resolución y notifi"
+    ],
+    [
+      "BOE-A-1999-21567",
+      "title3",
+      "art-12",
+      "Artículo 12. El director de obra."
+    ],
+    [
+      "BOE-A-1964-2140",
+      "title2",
+      "art-3",
+      "Artículo 3."
+    ],
+    [
+      "BOE-A-1982-28915",
+      "title3",
+      "art-48",
+      "Art. 48."
+    ],
+    [
+      "BOE-A-1982-28915",
+      "title4",
+      "art-81",
+      "Art. 81."
+    ],
+    [
+      "BOE-A-2024-25205",
+      "title2",
+      "art-11",
+      "Artículo 11. Modificación de las condiciones."
+    ],
+    [
+      "BOE-A-2023-22764",
+      "title4",
+      "art-104",
+      "Artículo 104. Participaciones de control en organismos "
+    ],
+    [
+      "BOE-A-2023-22764",
+      "title4",
+      "art-149",
+      "Artículo 149. Derecho de garantía financiera por antici"
+    ],
+    [
+      "BOE-A-2023-22764",
+      "title4",
+      "art-151",
+      "Artículo 151. Gestión de eventos corporativos en caso d"
+    ],
+    [
+      "BOE-A-2015-1455",
+      "title3",
+      "art-53",
+      "Artículo 53. Riesgo de liquidez."
     ]
   ],
   "eventualidades": [
@@ -7051,6 +7399,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title4",
       "art-55",
       "Artículo 55 (1)."
+    ],
+    [
+      "BOE-A-2023-22764",
+      "title4",
+      "art-108",
+      "Artículo 108. Desarrollo de la actividad de los miembro"
     ]
   ],
   "evento": [
@@ -7161,6 +7515,30 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title22",
       "art-46-2",
       "Artículo 46. Riesgo de inundación y planificación terri"
+    ],
+    [
+      "BOE-A-2023-21845",
+      "title5",
+      "art-40",
+      "Artículo 40. Identificación de la persona deportista a "
+    ],
+    [
+      "BOE-A-2015-7730",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2023-22763",
+      "title6",
+      "art-132",
+      "Artículo 132. Revisión de los instrumentos financieros."
+    ],
+    [
+      "BOE-A-2023-22763",
+      "title6",
+      "art-137",
+      "Artículo 137. Revisión de los mecanismos de vigilancia "
     ]
   ],
   "evaluado": [
@@ -8587,6 +8965,24 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title2",
       "art-7",
       "Artículo 7. El comité científico."
+    ],
+    [
+      "BOE-A-2023-21845",
+      "title3",
+      "art-11-2",
+      "Artículo 11. AUT con carácter retroactivo."
+    ],
+    [
+      "BOE-A-1996-750",
+      "title1",
+      "art-4",
+      "Artículo 4. Exclusión por motivos económicos."
+    ],
+    [
+      "BOE-A-2018-16673",
+      "title5",
+      "art-32",
+      "Artículo 32. Bloqueo de los datos."
     ]
   ],
   "evaluaran": [
@@ -8817,6 +9213,54 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title31",
       "art-51-3",
       "Artículo 51. Medidas relativas a las concesiones de agu"
+    ],
+    [
+      "BOE-A-2015-1455",
+      "title4",
+      "art-93",
+      "Artículo 93. Información con relevancia prudencial de l"
+    ],
+    [
+      "BOE-A-2023-22763",
+      "title4",
+      "art-59",
+      "Artículo 59. Valoración de la idoneidad."
+    ],
+    [
+      "BOE-A-2023-22763",
+      "title6",
+      "art-124",
+      "Artículo 124. Gestión de los conflictos de interés en l"
+    ],
+    [
+      "BOE-A-2023-22763",
+      "title6",
+      "art-128",
+      "Artículo 128. Mercado objetivo o destinatario de los in"
+    ],
+    [
+      "BOE-A-2023-22763",
+      "title6",
+      "art-133",
+      "Artículo 133. Obligaciones en materia de vigilancia y c"
+    ],
+    [
+      "BOE-A-2023-22763",
+      "title6",
+      "art-137",
+      "Artículo 137. Revisión de los mecanismos de vigilancia "
+    ],
+    [
+      "BOE-A-2023-22765",
+      "title4",
+      "art-15",
+      "Artículo 15. Revisión permanente de la autorización de "
+    ],
+    [
+      "BOE-A-2023-22765",
+      "title4",
+      "art-31",
+      "Artículo 31. Información sobre solvencia de las empresa"
     ]
   ],
   "evaluaciones": [
@@ -9925,6 +10369,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title1",
       "art-4",
       "Artículo 4. Requisitos específicos para la autorización"
+    ],
+    [
+      "BOE-A-2018-16673",
+      "title10",
+      "art-88",
+      "Artículo 88. Derecho a la desconexión digital en el ámb"
     ]
   ],
   "evaluada": [
@@ -10089,6 +10539,42 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title4",
       "art-21",
       "Artículo 21."
+    ],
+    [
+      "BOE-A-2023-21845",
+      "title3",
+      "art-11-2",
+      "Artículo 11. AUT con carácter retroactivo."
+    ],
+    [
+      "BOE-A-2015-1455",
+      "title2",
+      "art-30",
+      "Artículo 30. Requisitos de honorabilidad comercial y pr"
+    ],
+    [
+      "BOE-A-2015-1455",
+      "title2",
+      "art-31",
+      "Artículo 31. Requisitos de conocimientos y experiencia."
+    ],
+    [
+      "BOE-A-2015-1455",
+      "title3",
+      "art-62",
+      "Artículo 62. Identificación de entidades de importancia"
+    ],
+    [
+      "BOE-A-2023-22763",
+      "title4",
+      "art-55",
+      "Artículo 55. Requisitos de honorabilidad, honestidad e "
+    ],
+    [
+      "BOE-A-2023-22763",
+      "title4",
+      "art-56",
+      "Artículo 56. Requisitos de conocimientos, competencias "
     ]
   ],
   "evita": [
@@ -10173,6 +10659,30 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title3",
       "art-102",
       "Artículo 102. Obligación de los organismos notificados "
+    ],
+    [
+      "BOE-A-2015-1455",
+      "title4",
+      "art-93",
+      "Artículo 93. Información con relevancia prudencial de l"
+    ],
+    [
+      "BOE-A-2023-22763",
+      "title5",
+      "art-87",
+      "Artículo 87. Otras medidas de organización interna."
+    ],
+    [
+      "BOE-A-2023-22763",
+      "title6",
+      "art-128",
+      "Artículo 128. Mercado objetivo o destinatario de los in"
+    ],
+    [
+      "BOE-A-2023-22765",
+      "title4",
+      "art-31",
+      "Artículo 31. Información sobre solvencia de las empresa"
     ]
   ],
   "evaluarse": [
@@ -10247,6 +10757,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title1",
       "art-4",
       "Artículo 4. Contenido general de la evaluación."
+    ],
+    [
+      "BOE-A-2023-22764",
+      "title4",
+      "art-128",
+      "Artículo 128. Mercado de PYME en expansión."
     ]
   ],
   "evacuar": [
@@ -10521,6 +11037,18 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title18",
       "art-35-8",
       "Artículo 35. Criterios para la revisión y modificación "
+    ],
+    [
+      "BOE-A-1996-750",
+      "title1",
+      "art-5",
+      "Artículo 5. Reconocimiento excepcional del derecho."
+    ],
+    [
+      "BOE-A-1997-25336",
+      "title5",
+      "art-28",
+      "Artículo 28. Informe anual de evaluación."
     ]
   ],
   "evaluables": [
@@ -10631,6 +11159,18 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title1",
       "art-5",
       "Artículo 5. Estándares de aprendizaje evaluables y crit"
+    ],
+    [
+      "BOE-A-2007-19326",
+      "title8",
+      "art-31",
+      "Artículo 31. Acceso sin los títulos de Graduado en Educ"
+    ],
+    [
+      "BOE-A-2015-7730",
+      "title2",
+      "art-21",
+      "Artículo 21. Daños materiales."
     ]
   ],
   "evacuados": [
@@ -10779,6 +11319,18 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title4",
       "art-30",
       "Artículo 30."
+    ],
+    [
+      "BOE-A-2009-2074",
+      "title6",
+      "art-110",
+      "Artículo 110. Trato a los prisioneros o detenidos."
+    ],
+    [
+      "BOE-A-1982-28915",
+      "title3",
+      "art-27",
+      "Art. 27."
     ]
   ],
   "evidente": [
@@ -11073,6 +11625,24 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title4",
       "art-22",
       "Artículo 22. Requisitos y obligaciones de los operadore"
+    ],
+    [
+      "BOE-A-2023-21845",
+      "title5",
+      "art-50",
+      "Artículo 50. Evaluación de resultados."
+    ],
+    [
+      "BOE-A-2015-3443",
+      "title2",
+      "art-4",
+      "Artículo 4. Régimen aplicable a la revisión periódica y"
+    ],
+    [
+      "BOE-A-2015-3443",
+      "title2",
+      "art-5",
+      "Artículo 5. Régimen aplicable a la revisión periódica n"
     ]
   ],
   "evitarla": [
@@ -11309,6 +11879,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title22",
       "art-40-3",
       "Artículo 40. Medidas relativas a las concesiones para u"
+    ],
+    [
+      "BOE-A-2015-7730",
+      "title6",
+      "art-50",
+      "Artículo 50. Medidas provisionales."
     ]
   ],
   "evitarse": [
@@ -11407,6 +11983,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title1",
       "art-4",
       "Artículo 4. Contenido general de la evaluación."
+    ],
+    [
+      "BOE-A-2018-16673",
+      "title5",
+      "art-36",
+      "Artículo 36. Posición del delegado de protección de dat"
     ]
   ],
   "evaluarle": [
@@ -12025,6 +12607,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title1",
       "art-4",
       "Artículo 4. Configuración general de las pruebas."
+    ],
+    [
+      "BOE-A-2018-16673",
+      "title7",
+      "art-53-bis",
+      "Artículo 53 bis. Actuaciones de investigación a través "
     ]
   ],
   "evolucionar": [
@@ -12197,6 +12785,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title4",
       "art-57",
       "Art. 57. Manipulación."
+    ],
+    [
+      "BOE-A-2023-22763",
+      "title4",
+      "art-52",
+      "Artículo 52. Principios aplicables al sistema de gobier"
     ]
   ],
   "evacuen": [
@@ -12757,6 +13351,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title2",
       "art-5",
       "Artículo 5. Modificación de la Ley 34/1998, de 7 de oct"
+    ],
+    [
+      "BOE-A-2023-22764",
+      "title4",
+      "art-97",
+      "Artículo 97. Diversidad en la composición del órgano de"
     ]
   ],
   "evacue": [
@@ -12803,6 +13403,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title2",
       "art-38",
       "Artículo 38. Sistema de gestión de la seguridad."
+    ],
+    [
+      "BOE-A-2013-13766",
+      "title6",
+      "art-17",
+      "Artículo 17. Incorporación de instalaciones existentes "
     ]
   ],
   "evalue": [
@@ -12913,6 +13519,24 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title22",
       "art-33-3",
       "Artículo 33. Sondeos para aprovechamientos geotérmicos "
+    ],
+    [
+      "BOE-A-2015-12056",
+      "title6",
+      "art-47",
+      "Artículo 47. Requisitos de notificación y consulta en l"
+    ],
+    [
+      "BOE-A-2015-12056",
+      "title10",
+      "art-78",
+      "Artículo 78. Adopción del requerimiento de subordinació"
+    ],
+    [
+      "BOE-A-2023-22763",
+      "title7",
+      "art-147",
+      "Artículo 147. Procedimiento de autorización."
     ]
   ],
   "evaluadoras": [
@@ -13193,6 +13817,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title1",
       "art-2",
       "Artículo 2. Plan de prevención de riesgos laborales."
+    ],
+    [
+      "BOE-A-2023-22763",
+      "title6",
+      "art-115",
+      "Artículo 115. Conflictos de interés."
     ]
   ],
   "evacuada": [
@@ -13267,6 +13897,30 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title3",
       "art-10",
       "Artículo 10. Competencias profesionales, personales y s"
+    ],
+    [
+      "BOE-A-2015-1455",
+      "title2",
+      "art-41",
+      "Artículo 41. Función de gestión de riesgos."
+    ],
+    [
+      "BOE-A-2015-1455",
+      "title4",
+      "art-84",
+      "Artículo 84. Colaboración del Banco de España con otras"
+    ],
+    [
+      "BOE-A-2023-22763",
+      "title5",
+      "art-89",
+      "Artículo 89. Unidad de gestión de riesgos."
+    ],
+    [
+      "BOE-A-2023-22765",
+      "title4",
+      "art-23",
+      "Artículo 23. Colaboración de la CNMV con otras autorida"
     ]
   ],
   "evitarlas": [
@@ -13355,6 +14009,18 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title3",
       "art-35",
       "Artículo 35. Formación y evaluación con simuladores."
+    ],
+    [
+      "BOE-A-1997-25336",
+      "title5",
+      "art-28",
+      "Artículo 28. Informe anual de evaluación."
+    ],
+    [
+      "BOE-A-2023-22763",
+      "title6",
+      "art-122",
+      "Artículo 122. Incentivos en relación con el análisis."
     ]
   ],
   "evisceracion": [
@@ -13469,6 +14135,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title5",
       "art-43",
       "Artículo 43. Habilitación de organismos de control."
+    ],
+    [
+      "BOE-A-2023-22763",
+      "title6",
+      "art-122",
+      "Artículo 122. Incentivos en relación con el análisis."
     ]
   ],
   "evidenciales": [
@@ -13661,6 +14333,36 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ]
+  ],
+  "evitase": [
+    [
+      "BOE-A-2023-21845",
+      "title5",
+      "art-45",
+      "Artículo 45. Retraso, negativa y falta de localización "
+    ]
+  ],
+  "evadirse": [
+    [
+      "BOE-A-2009-2074",
+      "title6",
+      "art-109",
+      "Artículo 109. Actitud como prisionero."
+    ]
+  ],
+  "evidenciasen": [
+    [
+      "BOE-A-2018-16673",
+      "title10",
+      "art-93",
+      "Artículo 93. Derecho al olvido en búsquedas de Internet"
+    ],
+    [
+      "BOE-A-2018-16673",
+      "title10",
+      "art-94",
+      "Artículo 94. Derecho al olvido en servicios de redes so"
     ]
   ]
 };

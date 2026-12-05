@@ -457,6 +457,90 @@ window.BOE_SEARCH_SHARDS["um"] = {
       "title4",
       "art-23",
       "Artículo 23. Inspecciones fitosanitarias por parte de l"
+    ],
+    [
+      "BOE-A-1996-750",
+      "title1",
+      "art-3",
+      "Artículo 3. Requisitos básicos."
+    ],
+    [
+      "BOE-A-1996-750",
+      "title2",
+      "art-12",
+      "Artículo 12. Solicitud del derecho."
+    ],
+    [
+      "BOE-A-2007-18305",
+      "title3",
+      "art-23",
+      "Artículo 23. Notificación por el accionista al emisor d"
+    ],
+    [
+      "BOE-A-2007-18305",
+      "title3",
+      "art-28-bis",
+      "Artículo 28 bis. Notificación de las posiciones agregad"
+    ],
+    [
+      "BOE-A-2007-18305",
+      "title3",
+      "art-33",
+      "Artículo 33. Excepciones a la obligación de notificar p"
+    ],
+    [
+      "BOE-A-2007-18305",
+      "title3",
+      "art-36",
+      "Artículo 36. Operaciones realizadas en un mismo día y c"
+    ],
+    [
+      "BOE-A-2007-18305",
+      "title3",
+      "art-40",
+      "Artículo 40. Obligación de comunicar y sujeto obligado "
+    ],
+    [
+      "BOE-A-2023-22764",
+      "title4",
+      "art-78",
+      "Artículo 78. Requisitos de funcionamiento."
+    ],
+    [
+      "BOE-A-2023-22764",
+      "title4",
+      "art-130",
+      "Artículo 130. Aspectos generales de los límites de posi"
+    ],
+    [
+      "BOE-A-2023-22764",
+      "title4",
+      "art-137",
+      "Artículo 137. Comunicación de las posiciones en derivad"
+    ],
+    [
+      "BOE-A-2023-22764",
+      "title4",
+      "art-138",
+      "Artículo 138. Obligaciones de información de los gestor"
+    ],
+    [
+      "BOE-A-2023-22763",
+      "title1",
+      "art-11",
+      "Artículo 11. Actividades accesorias."
+    ],
+    [
+      "BOE-A-2019-4906",
+      "title1",
+      "art-3",
+      "Artículo 3. Situación especial de vulnerabilidad o ries"
+    ],
+    [
+      "BOE-A-2023-22765",
+      "title3",
+      "art-8",
+      "Artículo 8. Notificación de datos a la AEVM y las autor"
     ]
   ],
   "umbral": [
@@ -969,6 +1053,36 @@ window.BOE_SEARCH_SHARDS["um"] = {
       "title18",
       "art-49-5",
       "Artículo 49. Autorizaciones y concesiones de agua subte"
+    ],
+    [
+      "BOE-A-2013-13766",
+      "title4",
+      "art-11",
+      "Artículo 11. Planes de inversión y autorización del vol"
+    ],
+    [
+      "BOE-A-2007-18305",
+      "title3",
+      "art-28",
+      "Artículo 28. Instrumentos financieros que confieran der"
+    ],
+    [
+      "BOE-A-2007-18305",
+      "title3",
+      "art-44",
+      "Artículo 44. Obligaciones de los emisores con domicilio"
+    ],
+    [
+      "BOE-A-2023-22763",
+      "title5",
+      "art-108",
+      "Artículo 108. Remuneración variable."
+    ],
+    [
+      "BOE-A-2023-22763",
+      "title6",
+      "art-132",
+      "Artículo 132. Revisión de los instrumentos financieros."
     ]
   ],
   "umts": [

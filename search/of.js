@@ -7293,6 +7293,24 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title1",
       "art-6",
       "Artículo 6. Título de formación."
+    ],
+    [
+      "BOE-A-2007-18305",
+      "title2",
+      "art-8",
+      "Artículo 8. Contenido del informe financiero anual y pl"
+    ],
+    [
+      "BOE-A-2024-25205",
+      "title10",
+      "art-106",
+      "Artículo 106. Implantación por las compañías aéreas de "
+    ],
+    [
+      "BOE-A-2019-4906",
+      "title1",
+      "art-3",
+      "Artículo 3. Situación especial de vulnerabilidad o ries"
     ]
   ],
   "ofrezcan": [
@@ -8153,6 +8171,48 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title1",
       "art-6",
       "Artículo 6. Obligaciones de lectura de los equipos de c"
+    ],
+    [
+      "BOE-A-2015-11723",
+      "title4",
+      "art-20",
+      "Artículo 20. Criterios básicos de utilización del suelo"
+    ],
+    [
+      "BOE-A-1982-28915",
+      "title3",
+      "art-29",
+      "Art. 29."
+    ],
+    [
+      "BOE-A-2007-18305",
+      "title2",
+      "art-15",
+      "Artículo 15. Contenido del informe de gestión intermedi"
+    ],
+    [
+      "BOE-A-2024-25205",
+      "title7",
+      "art-70",
+      "Artículo 70. Excepciones."
+    ],
+    [
+      "BOE-A-2023-22763",
+      "title1",
+      "art-5",
+      "Artículo 5. Régimen de las empresas de asesoramiento fi"
+    ],
+    [
+      "BOE-A-2023-22763",
+      "title6",
+      "art-120",
+      "Artículo 120. Incentivos."
+    ],
+    [
+      "BOE-A-2023-22763",
+      "title6",
+      "art-133",
+      "Artículo 133. Obligaciones en materia de vigilancia y c"
     ]
   ],
   "ofrece": [
@@ -8515,6 +8575,42 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-de-enjuiciamiento-cr",
       "Artículo primero. Modificación de la Ley de Enjuiciamie"
+    ],
+    [
+      "BOE-A-2015-1455",
+      "title4",
+      "art-92",
+      "Artículo 92. Obligaciones de publicidad del Banco de Es"
+    ],
+    [
+      "BOE-A-2023-22763",
+      "title4",
+      "art-52",
+      "Artículo 52. Principios aplicables al sistema de gobier"
+    ],
+    [
+      "BOE-A-2023-22763",
+      "title6",
+      "art-132",
+      "Artículo 132. Revisión de los instrumentos financieros."
+    ],
+    [
+      "BOE-A-2023-22763",
+      "title6",
+      "art-143",
+      "Artículo 143. Deber general de información."
+    ],
+    [
+      "BOE-A-2023-22765",
+      "title4",
+      "art-30",
+      "Artículo 30. Obligaciones de publicidad de la CNMV en m"
+    ],
+    [
+      "BOE-A-2018-16673",
+      "title3",
+      "art-13",
+      "Artículo 13. Derecho de acceso."
     ]
   ],
   "ofertados": [
@@ -9907,6 +10003,30 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title3",
       "art-9",
       "Artículo 9. Bienes y servicios a disposición del públic"
+    ],
+    [
+      "BOE-A-2023-22764",
+      "title4",
+      "art-81",
+      "Artículo 81. Acuerdos y planes de creación de mercado."
+    ],
+    [
+      "BOE-A-2015-1455",
+      "title2",
+      "art-42",
+      "Artículo 42. Comité de riesgos."
+    ],
+    [
+      "BOE-A-2023-22763",
+      "title5",
+      "art-103",
+      "Artículo 103. Gestión del riesgo y comité de riesgos."
+    ],
+    [
+      "BOE-A-2023-22763",
+      "title6",
+      "art-120",
+      "Artículo 120. Incentivos."
     ]
   ],
   "ofertan": [
@@ -10225,6 +10345,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title2",
       "art-5",
       "Artículo 5. Requisitos y criterios generales de calidad"
+    ],
+    [
+      "BOE-A-2007-19326",
+      "title8",
+      "art-34",
+      "Artículo 34. Criterios de admisión."
     ]
   ],
   "ofertada": [
@@ -10457,6 +10583,24 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title31",
       "art-37-7",
       "Artículo 37. Condicionado particular para extracción de"
+    ],
+    [
+      "BOE-A-2007-19326",
+      "title7",
+      "art-25",
+      "Artículo 25. Ofertas específicas."
+    ],
+    [
+      "BOE-A-2007-19326",
+      "title7",
+      "art-26",
+      "Artículo 26. Formación a distancia."
+    ],
+    [
+      "BOE-A-2007-19326",
+      "title8",
+      "art-31",
+      "Artículo 31. Acceso sin los títulos de Graduado en Educ"
     ]
   ],
   "ofrecido": [
@@ -10825,6 +10969,18 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title3",
       "art-9",
       "Artículo 9. Bienes y servicios a disposición del públic"
+    ],
+    [
+      "BOE-A-2013-13766",
+      "title3",
+      "art-6",
+      "Artículo 6. Retribución de una empresa transportista."
+    ],
+    [
+      "BOE-A-2013-13766",
+      "title7",
+      "art-20",
+      "Artículo 20. Establecimiento de incentivo de disponibil"
     ]
   ],
   "ofensas": [
@@ -10845,6 +11001,18 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title4",
       "art-81",
       "Artículo 81. Derechos individuales."
+    ],
+    [
+      "BOE-A-1964-2140",
+      "title4",
+      "art-63",
+      "Artículo 63."
+    ],
+    [
+      "BOE-A-1982-28915",
+      "title4",
+      "art-80",
+      "Art. 80."
     ]
   ],
   "ofrezca": [
@@ -11381,6 +11549,18 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title1",
       "art-51",
       "Artículo 51."
+    ],
+    [
+      "BOE-A-2023-22763",
+      "title5",
+      "art-87",
+      "Artículo 87. Otras medidas de organización interna."
+    ],
+    [
+      "BOE-A-2018-16673",
+      "title9",
+      "art-73",
+      "Artículo 73. Infracciones consideradas graves."
     ]
   ],
   "ofrecida": [
@@ -11617,6 +11797,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title22",
       "art-45-2",
       "Artículo 45. Limitaciones a los usos en la zona de poli"
+    ],
+    [
+      "BOE-A-2023-22763",
+      "title5",
+      "art-79",
+      "Artículo 79. Depósito de fondos de la clientela."
     ]
   ],
   "ofrecen": [
@@ -11901,6 +12087,42 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-de-enjuiciamiento-cr",
       "Artículo primero. Modificación de la Ley de Enjuiciamie"
+    ],
+    [
+      "BOE-A-2007-18305",
+      "title2",
+      "art-8",
+      "Artículo 8. Contenido del informe financiero anual y pl"
+    ],
+    [
+      "BOE-A-2007-18305",
+      "title2",
+      "art-11",
+      "Artículo 11. Contenido del informe financiero semestral"
+    ],
+    [
+      "BOE-A-2023-22763",
+      "title4",
+      "art-52",
+      "Artículo 52. Principios aplicables al sistema de gobier"
+    ],
+    [
+      "BOE-A-2023-22763",
+      "title6",
+      "art-135",
+      "Artículo 135. Elección de la gama de instrumentos finan"
+    ],
+    [
+      "BOE-A-2023-22763",
+      "title6",
+      "art-137",
+      "Artículo 137. Revisión de los mecanismos de vigilancia "
+    ],
+    [
+      "BOE-A-2023-22763",
+      "title6",
+      "art-138",
+      "Artículo 138. Organización interna de los distribuidore"
     ]
   ],
   "oferentes": [
@@ -12139,6 +12361,18 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title2",
       "art-15",
       "Artículo 15. Verificación previa en profesiones que ten"
+    ],
+    [
+      "BOE-A-2007-18305",
+      "title2",
+      "art-15",
+      "Artículo 15. Contenido del informe de gestión intermedi"
+    ],
+    [
+      "BOE-A-2023-22764",
+      "title4",
+      "art-134",
+      "Artículo 134. Notificación de los límites de posiciones"
     ]
   ],
   "ofertado": [
@@ -12315,6 +12549,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title4",
       "art-32",
       "Artículo 32. Reducción del precio del billete para jóve"
+    ],
+    [
+      "BOE-A-2007-19326",
+      "title3",
+      "art-9",
+      "Artículo 9. Contenido de los módulos de enseñanza depor"
     ]
   ],
   "ofreceran": [
@@ -12449,6 +12689,30 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title3",
       "art-39",
       "Artículo 39. Aplicación de las existencias mínimas de s"
+    ],
+    [
+      "BOE-A-2015-11723",
+      "title4",
+      "art-20",
+      "Artículo 20. Criterios básicos de utilización del suelo"
+    ],
+    [
+      "BOE-A-2015-7730",
+      "title1",
+      "art-5",
+      "Artículo 5. Derecho a la protección en caso de catástro"
+    ],
+    [
+      "BOE-A-2015-1455",
+      "title2",
+      "art-37",
+      "Artículo 37. Obligaciones de publicidad en materia de g"
+    ],
+    [
+      "BOE-A-2023-22763",
+      "title5",
+      "art-92",
+      "Artículo 92. Obligaciones de publicidad en materia de g"
     ]
   ],
   "ofreciera": [
@@ -12743,6 +13007,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title3",
       "art-9",
       "Artículo 9. Derechos específicos del estudiantado de fo"
+    ],
+    [
+      "BOE-A-2024-25790",
+      "title5",
+      "art-19",
+      "Artículo 19. Gestión patrimonial."
     ]
   ],
   "oficinales": [
@@ -12961,6 +13231,18 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title3",
       "art-35",
       "Artículo 35. Obligación de publicar folleto informativo"
+    ],
+    [
+      "BOE-A-2007-19326",
+      "title6",
+      "art-19",
+      "Artículo 19. Contenido de los títulos."
+    ],
+    [
+      "BOE-A-2007-19326",
+      "title7",
+      "art-24",
+      "Artículo 24. Tipos de oferta."
     ]
   ],
   "oficios": [
@@ -13335,6 +13617,30 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title4",
       "art-117",
       "Artículo 117. Ofertas públicas de adquisición voluntari"
+    ],
+    [
+      "BOE-A-2023-22764",
+      "title3",
+      "art-61",
+      "Artículo 61. Definiciones."
+    ],
+    [
+      "BOE-A-2023-22764",
+      "title3",
+      "art-70",
+      "Artículo 70. Responsabilidad del emisor, oferente o per"
+    ],
+    [
+      "BOE-A-2023-22764",
+      "title3",
+      "art-72",
+      "Artículo 72. Responsabilidad de la entidad directora."
+    ],
+    [
+      "BOE-A-2023-22764",
+      "title3",
+      "art-76",
+      "Artículo 76. Información estadística."
     ]
   ],
   "ofreciese": [
@@ -13543,6 +13849,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title2",
       "art-7",
       "Artículo 7. Requisitos de programación para los estable"
+    ],
+    [
+      "BOE-A-1999-15848",
+      "title2",
+      "art-6",
+      "Artículo 6. Funciones de la Administración penitenciari"
     ]
   ],
   "ofrecerles": [
@@ -13729,6 +14041,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title4",
       "art-118",
       "Artículo 118."
+    ],
+    [
+      "BOE-A-2023-21845",
+      "title7",
+      "art-63",
+      "Artículo 63. Incoación."
     ]
   ],
   "ofrecimientos": [
@@ -13793,6 +14111,30 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title4",
       "art-87",
       "Art. 87. Emergencias."
+    ]
+  ],
+  "ofender": [
+    [
+      "BOE-A-2014-12652",
+      "title2",
+      "art-6",
+      "Artículo 6. Faltas leves."
+    ]
+  ],
+  "ofensivos": [
+    [
+      "BOE-A-2014-12652",
+      "title2",
+      "art-7",
+      "Artículo 7. Faltas graves."
+    ]
+  ],
+  "ofreciesen": [
+    [
+      "BOE-A-2007-18305",
+      "title2",
+      "art-13",
+      "Artículo 13. Contenido mínimo de las cuentas anuales re"
     ]
   ]
 };

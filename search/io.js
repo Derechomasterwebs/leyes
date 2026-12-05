@@ -49,6 +49,234 @@ window.BOE_SEARCH_SHARDS["io"] = {
       "title1",
       "art-22-bis",
       "Artículo 22 bis. Presencia de los recursos preventivos."
+    ],
+    [
+      "BOE-A-1980-8650",
+      "title1",
+      "art-2",
+      "Artículo 2."
+    ],
+    [
+      "BOE-A-2024-25205",
+      "title1",
+      "articulo-unico-aprobacion-del-reglamento",
+      "Artículo único. Aprobación del reglamento."
+    ],
+    [
+      "BOE-A-2024-25205",
+      "title2",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2024-25205",
+      "title2",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2024-25205",
+      "title2",
+      "art-10",
+      "Artículo 10. Concesión de autorizaciones por el Ministe"
+    ],
+    [
+      "BOE-A-2024-25205",
+      "title2",
+      "art-12",
+      "Artículo 12. Responsabilidad del titular."
+    ],
+    [
+      "BOE-A-2024-25205",
+      "title2",
+      "art-14",
+      "Artículo 14. Justificación de una práctica."
+    ],
+    [
+      "BOE-A-2024-25205",
+      "title3",
+      "art-21",
+      "Artículo 21. Solicitud."
+    ],
+    [
+      "BOE-A-2024-25205",
+      "title4",
+      "art-44",
+      "Artículo 44. Definición y clasificación."
+    ],
+    [
+      "BOE-A-2024-25205",
+      "title4",
+      "art-51",
+      "Artículo 51. Cambios y modificaciones."
+    ],
+    [
+      "BOE-A-2024-25205",
+      "title4",
+      "art-52",
+      "Artículo 52. Desmantelamiento y clausura."
+    ],
+    [
+      "BOE-A-2024-25205",
+      "title4",
+      "art-53",
+      "Artículo 53. Declaración de clausura."
+    ],
+    [
+      "BOE-A-2024-25205",
+      "title5",
+      "art-56",
+      "Artículo 56. Identificación y marcado."
+    ],
+    [
+      "BOE-A-2024-25205",
+      "title7",
+      "art-68",
+      "Artículo 68. Licencias."
+    ],
+    [
+      "BOE-A-2024-25205",
+      "title7",
+      "art-70",
+      "Artículo 70. Excepciones."
+    ],
+    [
+      "BOE-A-2024-25205",
+      "title7",
+      "art-74",
+      "Artículo 74. Renovación."
+    ],
+    [
+      "BOE-A-2024-25205",
+      "title7",
+      "art-80",
+      "Artículo 80. Obligaciones y facultades."
+    ],
+    [
+      "BOE-A-2024-25205",
+      "title7",
+      "art-81",
+      "Artículo 81. Formación e información a los trabajadores"
+    ],
+    [
+      "BOE-A-2024-25205",
+      "title8",
+      "art-82",
+      "Artículo 82. Instalaciones con obligación de disponer d"
+    ],
+    [
+      "BOE-A-2024-25205",
+      "title8",
+      "art-83",
+      "Artículo 83. Regulación."
+    ],
+    [
+      "BOE-A-2024-25205",
+      "title8",
+      "art-85",
+      "Artículo 85. Obligaciones de los Servicios y Unidades T"
+    ],
+    [
+      "BOE-A-2024-25205",
+      "title8",
+      "art-86",
+      "Artículo 86. Personal de los Servicios y Unidades Técni"
+    ],
+    [
+      "BOE-A-2024-25205",
+      "title8",
+      "art-87",
+      "Artículo 87. Solicitud y concesión de diplomas."
+    ],
+    [
+      "BOE-A-2024-25205",
+      "title8",
+      "art-91",
+      "Artículo 91. Obligaciones del Jefe de Servicio o Unidad"
+    ],
+    [
+      "BOE-A-2024-25205",
+      "title8",
+      "art-92",
+      "Artículo 92. Actividades de los Servicios de dosimetría"
+    ],
+    [
+      "BOE-A-2024-25205",
+      "title8",
+      "art-94",
+      "Artículo 94. Obligaciones de los Servicios de dosimetrí"
+    ],
+    [
+      "BOE-A-2024-25205",
+      "title9",
+      "art-97",
+      "Artículo 97. Procedimiento de declaración de las activi"
+    ],
+    [
+      "BOE-A-2024-25205",
+      "title10",
+      "art-98",
+      "Artículo 98. Declaración y evaluación del riesgo radiol"
+    ],
+    [
+      "BOE-A-2024-25205",
+      "title10",
+      "art-99",
+      "Artículo 99. Programa de protección radiológica."
+    ],
+    [
+      "BOE-A-2024-25205",
+      "title10",
+      "art-103",
+      "Artículo 103. Declaración y estudios adicionales."
+    ],
+    [
+      "BOE-A-2024-25205",
+      "title10",
+      "art-104",
+      "Artículo 104. Vigilancia de las dosis."
+    ],
+    [
+      "BOE-A-2024-25205",
+      "title10",
+      "art-106",
+      "Artículo 106. Implantación por las compañías aéreas de "
+    ],
+    [
+      "BOE-A-2024-25205",
+      "title11",
+      "art-107",
+      "Artículo 107. Materiales radiactivos, equipos, aparatos"
+    ],
+    [
+      "BOE-A-2024-25205",
+      "title11",
+      "art-108",
+      "Artículo 108. Obligaciones en relación con otras activi"
+    ],
+    [
+      "BOE-A-2024-25205",
+      "title11",
+      "art-110",
+      "Artículo 110. Registro de Transportistas de Materiales "
+    ],
+    [
+      "BOE-A-2024-25205",
+      "title11",
+      "art-118",
+      "Artículo 118. Autorización."
+    ],
+    [
+      "BOE-A-2024-25205",
+      "title11",
+      "art-119",
+      "Artículo 119. Obligaciones del titular de la práctica."
+    ],
+    [
+      "BOE-A-2024-25205",
+      "title12",
+      "art-123",
+      "Artículo 123. Obligaciones del titular."
     ]
   ],
   "ion": [
@@ -109,6 +337,12 @@ window.BOE_SEARCH_SHARDS["io"] = {
       "title4",
       "art-80",
       "Art. 80. Definiciones."
+    ],
+    [
+      "BOE-A-2024-25205",
+      "title2",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "iones": [
@@ -117,6 +351,20 @@ window.BOE_SEARCH_SHARDS["io"] = {
       "title3",
       "art-8-3",
       "Artículo 8. Valores umbral de las masas de agua subterr"
+    ],
+    [
+      "BOE-A-2024-25205",
+      "title2",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ]
+  ],
+  "iocales": [
+    [
+      "BOE-A-1982-28915",
+      "title3",
+      "art-38",
+      "Art. 38."
     ]
   ]
 };

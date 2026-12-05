@@ -27,6 +27,18 @@ window.BOE_SEARCH_SHARDS["sw"] = {
       "title8",
       "art-208",
       "Artículo 208. Instrumentos financieros no complejos."
+    ],
+    [
+      "BOE-A-2007-18305",
+      "title3",
+      "art-28",
+      "Artículo 28. Instrumentos financieros que confieran der"
+    ],
+    [
+      "BOE-A-2023-22764",
+      "title1",
+      "art-3",
+      "Artículo 3. Instrumentos financieros."
     ]
   ]
 };

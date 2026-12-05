@@ -8,5 +8,13 @@ window.BOE_SEARCH_SHARDS["wo"] = {
       "art-11",
       "Artículo 11. La Dirección General de Política Comercial"
     ]
+  ],
+  "woah": [
+    [
+      "BOE-A-2023-21844",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ]
   ]
 };

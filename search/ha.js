@@ -13483,6 +13483,72 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title1",
       "articulo-segundo-modificacion-de-la-ley-de-enjuiciamiento-cr",
       "Artículo segundo. Modificación de la Ley de Enjuiciamie"
+    ],
+    [
+      "BOE-A-1996-750",
+      "title1",
+      "art-2",
+      "Artículo 2. Ambito personal de aplicación."
+    ],
+    [
+      "BOE-A-1996-750",
+      "title2",
+      "art-12",
+      "Artículo 12. Solicitud del derecho."
+    ],
+    [
+      "BOE-A-1996-750",
+      "title4",
+      "art-27",
+      "Artículo 27. Efectos del reconocimiento del derecho."
+    ],
+    [
+      "BOE-A-1996-750",
+      "title8",
+      "art-47",
+      "Artículo 47. Litigios transfronterizos."
+    ],
+    [
+      "BOE-A-1996-750",
+      "title8",
+      "art-51",
+      "Artículo 51. Solicitud del derecho."
+    ],
+    [
+      "BOE-A-1996-750",
+      "title8",
+      "art-52",
+      "Artículo 52. Derechos en España."
+    ],
+    [
+      "BOE-A-1996-750",
+      "title8",
+      "art-53",
+      "Artículo 53. Tramitación."
+    ],
+    [
+      "BOE-A-2003-19458",
+      "title2",
+      "articulo-duodecimo-requisitos",
+      "Artículo duodécimo. Requisitos."
+    ],
+    [
+      "BOE-A-1983-20906",
+      "title3",
+      "art-21",
+      "Art. 21."
+    ],
+    [
+      "BOE-A-1997-11411",
+      "title3",
+      "art-39",
+      "Artículo 39. Del control financiero de las Mutuas de Ac"
+    ],
+    [
+      "BOE-A-2023-22764",
+      "title2",
+      "art-9",
+      "Artículo 9. Documento de la emisión."
     ]
   ],
   "hacen": [
@@ -13965,6 +14031,30 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title2",
       "art-29",
       "Artículo 29. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2015-11723",
+      "title6",
+      "art-33",
+      "Artículo 33. Convenios para la financiación de las actu"
+    ],
+    [
+      "BOE-A-2015-7730",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2023-22763",
+      "title5",
+      "art-69",
+      "Artículo 69. Requisitos específicos de liquidez."
+    ],
+    [
+      "BOE-A-2023-22765",
+      "title2",
+      "art-2",
+      "Artículo 2. Registros oficiales."
     ]
   ],
   "hallaren": [
@@ -15351,6 +15441,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title31",
       "art-42-6",
       "Artículo 42. Medidas relativas al régimen concesional y"
+    ],
+    [
+      "BOE-A-2023-22764",
+      "title4",
+      "art-158",
+      "Artículo 158. Entidades participantes."
     ]
   ],
   "halla": [
@@ -15659,6 +15755,24 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title1",
       "art-36",
       "Artículo 36."
+    ],
+    [
+      "BOE-A-1983-20906",
+      "title3",
+      "art-9",
+      "Art. 9."
+    ],
+    [
+      "BOE-A-1983-20906",
+      "title3",
+      "art-19",
+      "Art. 19."
+    ],
+    [
+      "BOE-A-1982-28915",
+      "title3",
+      "art-18",
+      "Art. 18."
     ]
   ],
   "haciendo": [
@@ -16555,6 +16669,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title2",
       "art-13",
       "Artículo 13. Declaración previa en los casos de desplaz"
+    ],
+    [
+      "BOE-A-2014-12652",
+      "title2",
+      "art-7",
+      "Artículo 7. Faltas graves."
     ]
   ],
   "habiendose": [
@@ -16887,6 +17007,18 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title3",
       "art-42",
       "Artículo 42. Derechos adquiridos específicos de los méd"
+    ],
+    [
+      "BOE-A-2015-11723",
+      "title3",
+      "art-7",
+      "Artículo 7. Actuaciones de transformación urbanística y"
+    ],
+    [
+      "BOE-A-1980-8650",
+      "title1",
+      "art-2",
+      "Artículo 2."
     ]
   ],
   "habilitante": [
@@ -17471,6 +17603,24 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title22",
       "art-44-2",
       "Artículo 44. Medidas y normas a cumplir por las actuaci"
+    ],
+    [
+      "BOE-A-1999-21567",
+      "title3",
+      "art-10",
+      "Artículo 10. El proyectista."
+    ],
+    [
+      "BOE-A-1999-21567",
+      "title3",
+      "art-12",
+      "Artículo 12. El director de obra."
+    ],
+    [
+      "BOE-A-1999-21567",
+      "title3",
+      "art-13",
+      "Artículo 13. El director de la ejecución de la obra."
     ]
   ],
   "haberse": [
@@ -19871,6 +20021,54 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title3",
       "art-64",
       "Artículo 64. Ejercicio de las actividades profesionales"
+    ],
+    [
+      "BOE-A-1996-750",
+      "title8",
+      "art-47",
+      "Artículo 47. Litigios transfronterizos."
+    ],
+    [
+      "BOE-A-1982-28915",
+      "title3",
+      "art-40",
+      "Art. 40."
+    ],
+    [
+      "BOE-A-1982-28915",
+      "title4",
+      "art-62",
+      "Art. 62."
+    ],
+    [
+      "BOE-A-2023-22764",
+      "title1",
+      "art-3",
+      "Artículo 3. Instrumentos financieros."
+    ],
+    [
+      "BOE-A-2015-1455",
+      "title2",
+      "art-21",
+      "Artículo 21. Agentes de las entidades de crédito."
+    ],
+    [
+      "BOE-A-2023-22763",
+      "title1",
+      "art-22",
+      "Artículo 22. Disposiciones aplicables a las entidades d"
+    ],
+    [
+      "BOE-A-2023-22763",
+      "title6",
+      "art-112",
+      "Artículo 112. Clientes profesionales."
+    ],
+    [
+      "BOE-A-2018-16673",
+      "title10",
+      "art-83",
+      "Artículo 83. Derecho a la educación digital."
     ]
   ],
   "hallasen": [
@@ -20247,6 +20445,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title4",
       "art-25",
       "Artículo 25. Examen especial."
+    ],
+    [
+      "BOE-A-2023-22764",
+      "title4",
+      "art-106",
+      "Artículo 106. Condición de miembro."
     ]
   ],
   "habilitadas": [
@@ -22315,6 +22519,18 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title1",
       "art-7",
       "Artículo 7. Secretaría General de Telecomunicaciones, I"
+    ],
+    [
+      "BOE-A-2015-11723",
+      "title8",
+      "art-48",
+      "Artículo 48. Supuestos indemnizatorios."
+    ],
+    [
+      "BOE-A-2008-2595",
+      "title3",
+      "art-9",
+      "Artículo 9. Competencias."
     ]
   ],
   "habilitar": [
@@ -22593,6 +22809,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-de-enjuiciamiento-cr",
       "Artículo primero. Modificación de la Ley de Enjuiciamie"
+    ],
+    [
+      "BOE-A-1995-26896",
+      "title2",
+      "art-8",
+      "Artículo 8. Obtención de datos."
     ]
   ],
   "hardware": [
@@ -23323,6 +23545,48 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title1",
       "art-28",
       "Artículo 28. Modificaciones de la Ley 39/1988, de 28 de"
+    ],
+    [
+      "BOE-A-2023-21845",
+      "title5",
+      "art-18",
+      "Artículo 18. Base de datos de control del dopaje."
+    ],
+    [
+      "BOE-A-2023-21845",
+      "title5",
+      "art-26",
+      "Artículo 26. Formularios de control."
+    ],
+    [
+      "BOE-A-2023-21845",
+      "title7",
+      "art-62",
+      "Artículo 62. Prueba."
+    ],
+    [
+      "BOE-A-2015-7730",
+      "title2",
+      "art-24",
+      "Artículo 24. Medidas aplicables."
+    ],
+    [
+      "BOE-A-2023-22763",
+      "title5",
+      "art-79",
+      "Artículo 79. Depósito de fondos de la clientela."
+    ],
+    [
+      "BOE-A-1989-14441",
+      "title1",
+      "art-3",
+      "Artículo 3. Concesión de los ancitipos de Caja fija."
+    ],
+    [
+      "BOE-A-2018-16673",
+      "title7",
+      "art-51",
+      "Artículo 51. Ámbito y personal competente."
     ]
   ],
   "hallare": [
@@ -24245,6 +24509,36 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title1",
       "art-4",
       "Artículo 4. Configuración general de las pruebas."
+    ],
+    [
+      "BOE-A-2023-21845",
+      "title5",
+      "art-28",
+      "Artículo 28. Disposiciones generales."
+    ],
+    [
+      "BOE-A-2007-19326",
+      "title1",
+      "art-2",
+      "Artículo 2. Objetivos de las enseñanzas deportivas."
+    ],
+    [
+      "BOE-A-2007-19326",
+      "title8",
+      "art-31",
+      "Artículo 31. Acceso sin los títulos de Graduado en Educ"
+    ],
+    [
+      "BOE-A-2023-22763",
+      "title4",
+      "art-57",
+      "Artículo 57. Capacidad para ejercer un buen gobierno e "
+    ],
+    [
+      "BOE-A-2018-16673",
+      "title10",
+      "art-97",
+      "Artículo 97. Políticas de impulso de los derechos digit"
     ]
   ],
   "habilitan": [
@@ -24873,6 +25167,48 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title1",
       "art-24",
       "Artículo 24."
+    ],
+    [
+      "BOE-A-1999-21567",
+      "title3",
+      "art-11",
+      "Artículo 11. El constructor."
+    ],
+    [
+      "BOE-A-2007-18305",
+      "title2",
+      "art-22",
+      "Artículo 22. Habilitación para la aprobación de modelos"
+    ],
+    [
+      "BOE-A-2007-18305",
+      "title3",
+      "art-39",
+      "Artículo 39. Habilitación para la aprobación de los mod"
+    ],
+    [
+      "BOE-A-2023-22764",
+      "title2",
+      "art-36",
+      "Artículo 36. Codificación de instrumentos financieros."
+    ],
+    [
+      "BOE-A-2023-22763",
+      "title5",
+      "art-93",
+      "Artículo 93. Informes a emitir por auditores de cuentas"
+    ],
+    [
+      "BOE-A-2023-22763",
+      "title5",
+      "art-100",
+      "Artículo 100. Contratación por vía electrónica."
+    ],
+    [
+      "BOE-A-2023-22763",
+      "title6",
+      "art-145",
+      "Artículo 145. Obligaciones en materia de costes y gasto"
     ]
   ],
   "habiendolo": [
@@ -25021,6 +25357,18 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title4",
       "art-96",
       "Articulo 96. Trámites de audiencia y de alegaciones."
+    ],
+    [
+      "BOE-A-2009-2074",
+      "title4",
+      "art-49",
+      "Artículo 49. Objeción sobre órdenes recibidas."
+    ],
+    [
+      "BOE-A-2024-25205",
+      "title5",
+      "art-55",
+      "Artículo 55. Obligaciones del titular."
     ]
   ],
   "habil": [
@@ -25635,6 +25983,78 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title2",
       "art-29",
       "Artículo 29. Procedimiento de recaudación de la Segurid"
+    ],
+    [
+      "BOE-A-2014-12652",
+      "title4",
+      "art-45",
+      "Artículo 45. Cómputo de plazos."
+    ],
+    [
+      "BOE-A-2014-12652",
+      "title4",
+      "art-47",
+      "Artículo 47. Resolución sancionadora."
+    ],
+    [
+      "BOE-A-2014-12652",
+      "title6",
+      "art-71",
+      "Artículo 71. Resolución del recurso."
+    ],
+    [
+      "BOE-A-2015-11723",
+      "title8",
+      "art-45",
+      "Artículo 45. Adquisición libre de cargas."
+    ],
+    [
+      "BOE-A-1999-8932",
+      "title1",
+      "articulo-primero-regimen-local",
+      "Artículo primero. Régimen Local."
+    ],
+    [
+      "BOE-A-2007-18305",
+      "title3",
+      "art-30",
+      "Artículo 30. Ampliaciones de capital y derechos de voto"
+    ],
+    [
+      "BOE-A-2007-18305",
+      "title3",
+      "art-35",
+      "Artículo 35. Plazos para la notificación de participaci"
+    ],
+    [
+      "BOE-A-2007-18305",
+      "title3",
+      "art-38",
+      "Artículo 38. Publicación de participaciones significati"
+    ],
+    [
+      "BOE-A-2023-22764",
+      "title2",
+      "art-22",
+      "Artículo 22. Expedición."
+    ],
+    [
+      "BOE-A-2023-22764",
+      "title2",
+      "art-39",
+      "Artículo 39. Control de saldos del sistema."
+    ],
+    [
+      "BOE-A-2023-22764",
+      "title4",
+      "art-148",
+      "Artículo 148. Liquidación de efectivos y valores negoci"
+    ],
+    [
+      "BOE-A-2015-1455",
+      "title2",
+      "art-25",
+      "Artículo 25. Evaluación de las adquisiciones propuestas"
     ]
   ],
   "habiliten": [
@@ -25931,6 +26351,42 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title4",
       "art-17",
       "Artículo 17. La Dirección de Prestación de Infraestruct"
+    ],
+    [
+      "BOE-A-1964-2140",
+      "title4",
+      "art-83",
+      "Artículo 83."
+    ],
+    [
+      "BOE-A-2015-11723",
+      "title8",
+      "art-42",
+      "Artículo 42. Régimen de las expropiaciones por razón de"
+    ],
+    [
+      "BOE-A-1982-28915",
+      "title3",
+      "art-34",
+      "Art. 34."
+    ],
+    [
+      "BOE-A-2023-22763",
+      "title1",
+      "art-22",
+      "Artículo 22. Disposiciones aplicables a las entidades d"
+    ],
+    [
+      "BOE-A-2023-22763",
+      "title2",
+      "art-33",
+      "Artículo 33. Disposiciones generales."
+    ],
+    [
+      "BOE-A-2018-16673",
+      "title10",
+      "art-83",
+      "Artículo 83. Derecho a la educación digital."
     ]
   ],
   "hacersele": [
@@ -26037,6 +26493,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title3",
       "art-69",
       "Artículo 69. Procedimiento de reconocimiento de cualifi"
+    ],
+    [
+      "BOE-A-2024-25790",
+      "title4",
+      "art-12",
+      "Artículo 12. Funcionamiento del Consejo Rector."
     ]
   ],
   "habituales": [
@@ -26303,6 +26765,18 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title1",
       "art-17",
       "Artículo 17. Etiquetado."
+    ],
+    [
+      "BOE-A-2024-25205",
+      "title11",
+      "art-107",
+      "Artículo 107. Materiales radiactivos, equipos, aparatos"
+    ],
+    [
+      "BOE-A-2024-25205",
+      "title11",
+      "art-110",
+      "Artículo 110. Registro de Transportistas de Materiales "
     ]
   ],
   "habiendo": [
@@ -27103,6 +27577,36 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title1",
       "art-5",
       "Artículo 5. Efectos del coeficiente reductor."
+    ],
+    [
+      "BOE-A-2023-21845",
+      "title7",
+      "art-61",
+      "Artículo 61. Plazos del procedimiento y garantías de su"
+    ],
+    [
+      "BOE-A-1997-25336",
+      "title5",
+      "art-27",
+      "Artículo 27. Tramitación urgente de iniciativas normati"
+    ],
+    [
+      "BOE-A-1997-11411",
+      "title3",
+      "art-36",
+      "Artículo 36. Informes de actuación."
+    ],
+    [
+      "BOE-A-2024-25205",
+      "title3",
+      "art-19",
+      "Artículo 19. Información pública, consultas y evaluació"
+    ],
+    [
+      "BOE-A-2024-25205",
+      "title7",
+      "art-67",
+      "Artículo 67. Renovación."
     ]
   ],
   "hay": [
@@ -27483,6 +27987,48 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title18",
       "art-48-4",
       "Artículo 48. Principales determinaciones de los program"
+    ],
+    [
+      "BOE-A-2023-21845",
+      "title7",
+      "art-60",
+      "Artículo 60. Actuaciones previas."
+    ],
+    [
+      "BOE-A-2015-11723",
+      "title8",
+      "art-43",
+      "Artículo 43. Justiprecio."
+    ],
+    [
+      "BOE-A-2023-22764",
+      "title3",
+      "art-66",
+      "Artículo 66. Requisitos de idoneidad relativos a los va"
+    ],
+    [
+      "BOE-A-2015-12056",
+      "title6",
+      "art-47",
+      "Artículo 47. Requisitos de notificación y consulta en l"
+    ],
+    [
+      "BOE-A-2015-1455",
+      "title2",
+      "art-29",
+      "Artículo 29. Valoración de la idoneidad."
+    ],
+    [
+      "BOE-A-2015-1455",
+      "title2",
+      "art-30",
+      "Artículo 30. Requisitos de honorabilidad comercial y pr"
+    ],
+    [
+      "BOE-A-2023-22763",
+      "title6",
+      "art-120",
+      "Artículo 120. Incentivos."
     ]
   ],
   "haciendolo": [
@@ -27611,6 +28157,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title18",
       "art-25-2",
       "Artículo 25. Vertidos procedentes de industrias y de zo"
+    ],
+    [
+      "BOE-A-2009-2074",
+      "title3",
+      "art-38",
+      "Artículo 38. Quejas y reclamaciones."
     ]
   ],
   "habidas": [
@@ -27685,6 +28237,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title6",
       "art-42",
       "Artículo 42."
+    ],
+    [
+      "BOE-A-1980-8650",
+      "title1",
+      "art-14",
+      "Artículo 14."
     ]
   ],
   "haberle": [
@@ -27723,6 +28281,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title1",
       "art-3",
       "Artículo 3. Operadores y usuarios de sustancias catalog"
+    ],
+    [
+      "BOE-A-2018-16673",
+      "title9",
+      "art-73",
+      "Artículo 73. Infracciones consideradas graves."
     ]
   ],
   "habitantes": [
@@ -29313,6 +29877,54 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title1",
       "art-10",
       "Artículo 10. Medidas de seguridad."
+    ],
+    [
+      "BOE-A-2023-21845",
+      "title5",
+      "art-27",
+      "Artículo 27. Coordinación con otras Organizaciones Anti"
+    ],
+    [
+      "BOE-A-2021-14318",
+      "title1",
+      "art-4",
+      "Artículo 4. Obligaciones de trazabilidad."
+    ],
+    [
+      "BOE-A-2024-25205",
+      "title10",
+      "art-103",
+      "Artículo 103. Declaración y estudios adicionales."
+    ],
+    [
+      "BOE-A-2024-25205",
+      "title11",
+      "art-110",
+      "Artículo 110. Registro de Transportistas de Materiales "
+    ],
+    [
+      "BOE-A-2015-12056",
+      "title7",
+      "art-52",
+      "Artículo 52. Mutualización de los mecanismos nacionales"
+    ],
+    [
+      "BOE-A-2023-22763",
+      "title5",
+      "art-77",
+      "Artículo 77. Protección de los activos de la clientela."
+    ],
+    [
+      "BOE-A-2023-22763",
+      "title5",
+      "art-79",
+      "Artículo 79. Depósito de fondos de la clientela."
+    ],
+    [
+      "BOE-A-1989-14441",
+      "title1",
+      "art-3",
+      "Artículo 3. Concesión de los ancitipos de Caja fija."
     ]
   ],
   "habiendola": [
@@ -30021,6 +30633,18 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title1",
       "art-5",
       "Artículo 5. Determinación de la viabilidad técnica y re"
+    ],
+    [
+      "BOE-A-2023-21845",
+      "title3",
+      "art-9",
+      "Artículo 9. Resolución y notificación de la concesión o"
+    ],
+    [
+      "BOE-A-2015-12056",
+      "title10",
+      "art-81",
+      "Artículo 81. Exención aplicable a un organismo central "
     ]
   ],
   "habitacion": [
@@ -30209,6 +30833,24 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title3",
       "art-15",
       "Artículo 15. Derecho de acceso a la vivienda y ordenaci"
+    ],
+    [
+      "BOE-A-1983-20906",
+      "title3",
+      "art-11",
+      "Art. 11."
+    ],
+    [
+      "BOE-A-1983-20906",
+      "title4",
+      "art-43",
+      "Art. 43."
+    ],
+    [
+      "BOE-A-1983-20906",
+      "title5",
+      "art-48",
+      "Art. 48."
     ]
   ],
   "habilitarse": [
@@ -31133,6 +31775,24 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title1",
       "art-28",
       "Artículo 28. Modificaciones de la Ley 39/1988, de 28 de"
+    ],
+    [
+      "BOE-A-2015-11723",
+      "title4",
+      "art-22",
+      "Artículo 22. Evaluación y seguimiento de la sostenibili"
+    ],
+    [
+      "BOE-A-1999-8932",
+      "title1",
+      "articulo-primero-regimen-local",
+      "Artículo primero. Régimen Local."
+    ],
+    [
+      "BOE-A-2015-7730",
+      "title2",
+      "art-24",
+      "Artículo 24. Medidas aplicables."
     ]
   ],
   "haberlo": [
@@ -31375,6 +32035,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title3",
       "art-46",
       "Artículo 46. Medidas de conservación de la Red Natura 2"
+    ],
+    [
+      "BOE-A-1996-750",
+      "title1",
+      "art-8",
+      "Artículo 8. Insuficiencia económica sobrevenida."
     ]
   ],
   "hallarse": [
@@ -32025,6 +32691,30 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title1",
       "art-3",
       "Artículo 3. Operadores y usuarios de sustancias catalog"
+    ],
+    [
+      "BOE-A-1964-2140",
+      "title4",
+      "art-30",
+      "Artículo 30."
+    ],
+    [
+      "BOE-A-1964-2140",
+      "title4",
+      "art-40",
+      "Artículo 40."
+    ],
+    [
+      "BOE-A-1982-28915",
+      "title4",
+      "art-58",
+      "Art. 58."
+    ],
+    [
+      "BOE-A-2005-12178",
+      "title5",
+      "art-15",
+      "Artículo 15. Selección de los inspectores de servicio."
     ]
   ],
   "habitabilidad": [
@@ -32261,6 +32951,30 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title9",
       "art-45",
       "Artículo 45. Limitaciones a los usos en el resto de la "
+    ],
+    [
+      "BOE-A-1999-21567",
+      "title2",
+      "art-3",
+      "Artículo 3. Requisitos básicos de la edificación."
+    ],
+    [
+      "BOE-A-1999-21567",
+      "title4",
+      "art-17",
+      "Artículo 17. Responsabilidad civil de los agentes que i"
+    ],
+    [
+      "BOE-A-1999-21567",
+      "title4",
+      "art-19",
+      "Artículo 19. Garantías por daños materiales ocasionados"
+    ],
+    [
+      "BOE-A-2015-11723",
+      "title2",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "habilitara": [
@@ -32551,6 +33265,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title2",
       "art-18",
       "Art. 18. Atraques especialmente habilitados."
+    ],
+    [
+      "BOE-A-2015-11723",
+      "title9",
+      "art-49",
+      "Artículo 49. Procedencia y alcance de la venta o sustit"
     ]
   ],
   "habido": [
@@ -32715,6 +33435,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title3",
       "art-35",
       "Artículo 35. Paralización de obras o suspensión de usos"
+    ],
+    [
+      "BOE-A-2024-25205",
+      "title2",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "hacerlas": [
@@ -32759,6 +33485,24 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title2",
       "articulo-ciento-treinta-y-nueve",
       "Artículo ciento treinta y nueve"
+    ],
+    [
+      "BOE-A-2009-2074",
+      "title2",
+      "art-9",
+      "Artículo 9. Jerarquía."
+    ],
+    [
+      "BOE-A-2015-7730",
+      "title2",
+      "art-18",
+      "Artículo 18. El Centro Nacional de Seguimiento y Coordi"
+    ],
+    [
+      "BOE-A-2023-22763",
+      "title1",
+      "art-4",
+      "Artículo 4. Supuestos de no aplicación de los requisito"
     ]
   ],
   "habersela": [
@@ -32991,6 +33735,36 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title4",
       "art-69",
       "Artículo 69. Pagos a justificar."
+    ],
+    [
+      "BOE-A-2023-21845",
+      "title5",
+      "art-18",
+      "Artículo 18. Base de datos de control del dopaje."
+    ],
+    [
+      "BOE-A-2023-21845",
+      "title5",
+      "art-28",
+      "Artículo 28. Disposiciones generales."
+    ],
+    [
+      "BOE-A-2014-12652",
+      "title5",
+      "art-67",
+      "Artículo 67. Efectos de la cancelación."
+    ],
+    [
+      "BOE-A-2008-2595",
+      "title3",
+      "art-9",
+      "Artículo 9. Competencias."
+    ],
+    [
+      "BOE-A-1989-14441",
+      "title1",
+      "art-1",
+      "Artículo 1. Concepto."
     ]
   ],
   "haberlos": [
@@ -33071,6 +33845,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title3",
       "art-30",
       "Artículo 30. Obligaciones de información."
+    ],
+    [
+      "BOE-A-2018-16673",
+      "title2",
+      "art-4",
+      "Artículo 4. Exactitud de los datos."
     ]
   ],
   "habrian": [
@@ -33193,6 +33973,48 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title10",
       "art-338",
       "Artículo 338. Exención del Impuesto sobre el Valor Añad"
+    ],
+    [
+      "BOE-A-2015-11723",
+      "title4",
+      "art-23",
+      "Artículo 23. Operaciones de distribución de beneficios "
+    ],
+    [
+      "BOE-A-2024-25790",
+      "title4",
+      "art-12",
+      "Artículo 12. Funcionamiento del Consejo Rector."
+    ],
+    [
+      "BOE-A-2015-12056",
+      "title1",
+      "art-10",
+      "Artículo 10. Valoración de la diferencia en el trato."
+    ],
+    [
+      "BOE-A-2015-12056",
+      "title3",
+      "art-29-bis",
+      "Artículo 29 bis. Cálculo del importe máximo distribuibl"
+    ],
+    [
+      "BOE-A-2015-12056",
+      "title10",
+      "art-76",
+      "Artículo 76. Determinación del requerimiento de subordi"
+    ],
+    [
+      "BOE-A-2015-1455",
+      "title3",
+      "art-73",
+      "Artículo 73. Cálculo del importe máximo distribuible."
+    ],
+    [
+      "BOE-A-2015-1455",
+      "title3",
+      "art-73-bis",
+      "Artículo 73 bis. Cálculo del importe máximo distribuibl"
     ]
   ],
   "habida": [
@@ -33411,6 +34233,54 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title2",
       "art-4",
       "Artículo 4. Condiciones generales."
+    ],
+    [
+      "BOE-A-2003-8717",
+      "title1",
+      "art-6",
+      "Artículo 6. Contenido en sustancias indeseables de los "
+    ],
+    [
+      "BOE-A-2015-12056",
+      "title8",
+      "art-63",
+      "Artículo 63. Resolución de grupo."
+    ],
+    [
+      "BOE-A-2015-1455",
+      "title4",
+      "art-81",
+      "Artículo 81. Supervisión de los grupos consolidables."
+    ],
+    [
+      "BOE-A-2015-1455",
+      "title4",
+      "art-93",
+      "Artículo 93. Información con relevancia prudencial de l"
+    ],
+    [
+      "BOE-A-2015-1455",
+      "title4",
+      "art-94",
+      "Artículo 94. Requerimiento sobre recursos propios adici"
+    ],
+    [
+      "BOE-A-2023-22763",
+      "title2",
+      "art-34",
+      "Artículo 34. Sucursales y agentes vinculados de empresa"
+    ],
+    [
+      "BOE-A-2023-22763",
+      "title5",
+      "art-64",
+      "Artículo 64. Facultad de someter a determinadas empresa"
+    ],
+    [
+      "BOE-A-2023-22765",
+      "title4",
+      "art-31",
+      "Artículo 31. Información sobre solvencia de las empresa"
     ]
   ],
   "hallan": [
@@ -33533,6 +34403,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title6",
       "art-89",
       "Artículo 89. Tripulantes con funciones de asistencia al"
+    ],
+    [
+      "BOE-A-1964-2140",
+      "title4",
+      "art-41",
+      "Artículo 41."
     ]
   ],
   "hayanse": [
@@ -33609,6 +34485,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2015-11723",
+      "title2",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "harinas": [
@@ -33751,6 +34633,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title6",
       "art-146",
       "Artículo 146."
+    ],
+    [
+      "BOE-A-2023-22763",
+      "title1",
+      "art-8",
+      "Artículo 8. Habitualidad y profesionalidad."
     ]
   ],
   "habiendolos": [
@@ -33765,6 +34653,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title6",
       "art-199",
       "Artículo 199. Voto de Magistrados impedidos después de "
+    ],
+    [
+      "BOE-A-2023-22764",
+      "title4",
+      "art-134",
+      "Artículo 134. Notificación de los límites de posiciones"
     ]
   ],
   "habidos": [
@@ -34057,6 +34951,24 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title6",
       "art-53",
       "Artículo 53. Asistencia sanitaria de viudos y huérfanos"
+    ],
+    [
+      "BOE-A-2014-12652",
+      "title2",
+      "art-9",
+      "Artículo 9. Personas responsables de las faltas discipl"
+    ],
+    [
+      "BOE-A-2015-12056",
+      "title1",
+      "art-7",
+      "Artículo 7. Contenido del expediente de valoración de e"
+    ],
+    [
+      "BOE-A-2015-12056",
+      "title8",
+      "art-58",
+      "Artículo 58. Composición de los colegios de autoridades"
     ]
   ],
   "habitante": [
@@ -34637,6 +35549,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title3",
       "art-9",
       "Artículo 9. Bienes y servicios a disposición del públic"
+    ],
+    [
+      "BOE-A-1982-28915",
+      "title4",
+      "art-66",
+      "Art. 66."
     ]
   ],
   "habilitaba": [
@@ -34859,6 +35777,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title3",
       "art-7",
       "Artículo 7. Competencias profesionales, personales y so"
+    ],
+    [
+      "BOE-A-1993-20613",
+      "title2",
+      "art-12",
+      "Artículo 12."
     ]
   ],
   "habeas": [
@@ -34873,6 +35797,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title2",
       "art-17",
       "Artículo 17"
+    ],
+    [
+      "BOE-A-2014-12652",
+      "title5",
+      "art-60",
+      "Artículo 60. Ejecutividad de las sanciones."
     ]
   ],
   "hallara": [
@@ -35293,6 +36223,24 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title3",
       "art-56",
       "Artículo 56. Modificación del régimen retributivo de lo"
+    ],
+    [
+      "BOE-A-1996-750",
+      "title2",
+      "art-12",
+      "Artículo 12. Solicitud del derecho."
+    ],
+    [
+      "BOE-A-1964-2140",
+      "title3",
+      "art-12",
+      "Artículo 12."
+    ],
+    [
+      "BOE-A-1964-2140",
+      "title4",
+      "art-39",
+      "Artículo 39."
     ]
   ],
   "hallar": [
@@ -35613,6 +36561,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title15",
       "art-14-10",
       "Artículo 14. Reservas de recursos."
+    ],
+    [
+      "BOE-A-2023-22763",
+      "title2",
+      "art-34",
+      "Artículo 34. Sucursales y agentes vinculados de empresa"
     ]
   ],
   "hablantes": [
@@ -35731,6 +36685,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title3",
       "art-51",
       "Artículo 51. Sujetos de la obligación de cotizar."
+    ],
+    [
+      "BOE-A-2015-7730",
+      "title1",
+      "art-6",
+      "Artículo 6. Derecho a la información."
     ]
   ],
   "haberlas": [
@@ -35775,6 +36735,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title7",
       "art-65",
       "Artículo 65."
+    ],
+    [
+      "BOE-A-2024-25205",
+      "title3",
+      "art-22",
+      "Artículo 22. Solicitud."
     ]
   ],
   "habilito": [
@@ -35895,6 +36861,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title2",
       "art-2",
       "Artículo 2. Medidas de apoyo a través del seguro agrari"
+    ],
+    [
+      "BOE-A-2023-22763",
+      "title5",
+      "art-92",
+      "Artículo 92. Obligaciones de publicidad en materia de g"
     ]
   ],
   "habitacional": [
@@ -36201,6 +37173,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title2",
       "art-4",
       "Artículo 4. Principios."
+    ],
+    [
+      "BOE-A-2014-12652",
+      "title4",
+      "art-54",
+      "Artículo 54. Audiencia del expedientado y acuerdo de in"
     ]
   ],
   "habito": [
@@ -36401,6 +37379,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title6",
       "art-26",
       "Art. 26."
+    ],
+    [
+      "BOE-A-2015-11723",
+      "title3",
+      "art-7",
+      "Artículo 7. Actuaciones de transformación urbanística y"
     ]
   ],
   "haciendoles": [
@@ -36513,6 +37497,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title1",
       "art-3",
       "Artículo 3. Objetivos."
+    ],
+    [
+      "BOE-A-2023-22764",
+      "title2",
+      "art-24",
+      "Artículo 24. Inmovilización registral de los valores ne"
     ]
   ],
   "habilitarla": [
@@ -36521,6 +37511,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title1",
       "art-12",
       "Artículo 12. Apertura de sucursales y libre prestación "
+    ],
+    [
+      "BOE-A-2015-1455",
+      "title2",
+      "art-16",
+      "Artículo 16. Apertura de sucursales y libre prestación "
     ]
   ],
   "hash": [
@@ -36913,6 +37909,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title6",
       "art-70",
       "Artículo 70. Cuantificación de la tasa por reserva del "
+    ],
+    [
+      "BOE-A-2024-25205",
+      "title11",
+      "art-107",
+      "Artículo 107. Materiales radiactivos, equipos, aparatos"
     ]
   ],
   "hayase": [
@@ -37015,6 +38017,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title2",
       "art-11",
       "Artículo 11. Requisitos para el suministro de alimentos"
+    ],
+    [
+      "BOE-A-1990-15104",
+      "title3",
+      "art-2",
+      "Artículo 2."
     ]
   ],
   "hambrunas": [
@@ -37159,6 +38167,30 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title1",
       "art-35",
       "Artículo 35. Derogación parcial de las normas de calida"
+    ]
+  ],
+  "haciendoselo": [
+    [
+      "BOE-A-2023-21845",
+      "title5",
+      "art-44",
+      "Artículo 44. Observación de la persona deportista."
+    ]
+  ],
+  "habitado": [
+    [
+      "BOE-A-2015-11723",
+      "title2",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ]
+  ],
+  "haces": [
+    [
+      "BOE-A-2024-25205",
+      "title4",
+      "art-44",
+      "Artículo 44. Definición y clasificación."
     ]
   ]
 };

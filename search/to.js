@@ -127,6 +127,18 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title18",
       "art-55-4",
       "Artículo 55. Medidas adicionales y acciones reforzadas "
+    ],
+    [
+      "BOE-A-2023-21845",
+      "title5",
+      "art-25",
+      "Artículo 25. Informaciones adicionales en los controles"
+    ],
+    [
+      "BOE-A-2007-18305",
+      "title2",
+      "art-8",
+      "Artículo 8. Contenido del informe financiero anual y pl"
     ]
   ],
   "totalidad": [
@@ -2113,6 +2125,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title6",
       "art-63",
       "Artículo 63. Prestación farmacéutica."
+    ],
+    [
+      "BOE-A-1997-15810",
+      "title1",
+      "art-3",
+      "Artículo 3. Tope máximo de cotización a la Seguridad So"
     ]
   ],
   "toxicas": [
@@ -2295,6 +2313,24 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title3",
       "art-60",
       "Artículo 60. Formación básica en Farmacia."
+    ],
+    [
+      "BOE-A-2014-12652",
+      "title2",
+      "art-7",
+      "Artículo 7. Faltas graves."
+    ],
+    [
+      "BOE-A-2014-12652",
+      "title2",
+      "art-8",
+      "Artículo 8. Faltas muy graves."
+    ],
+    [
+      "BOE-A-2024-25205",
+      "title2",
+      "art-12",
+      "Artículo 12. Responsabilidad del titular."
     ]
   ],
   "totalmente": [
@@ -2981,6 +3017,42 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title18",
       "art-31-6",
       "Artículo 31. Protección de masas de agua en riesgo de n"
+    ],
+    [
+      "BOE-A-1996-750",
+      "title1",
+      "art-2",
+      "Artículo 2. Ambito personal de aplicación."
+    ],
+    [
+      "BOE-A-2015-11723",
+      "title8",
+      "art-45",
+      "Artículo 45. Adquisición libre de cargas."
+    ],
+    [
+      "BOE-A-1982-28915",
+      "title3",
+      "art-14",
+      "Art. 14."
+    ],
+    [
+      "BOE-A-1982-28915",
+      "title3",
+      "art-15",
+      "Art. 15."
+    ],
+    [
+      "BOE-A-2023-22763",
+      "title1",
+      "art-20",
+      "Artículo 20. Requisitos de autorización para las empres"
+    ],
+    [
+      "BOE-A-2023-22763",
+      "title5",
+      "art-66",
+      "Artículo 66. Requisitos de capital inicial de las empre"
     ]
   ],
   "tomara": [
@@ -4059,6 +4131,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title43",
       "art-45-7",
       "Artículo 45. Medidas de protección del estado de las ma"
+    ],
+    [
+      "BOE-A-2018-16673",
+      "title5",
+      "art-31",
+      "Artículo 31. Registro de las actividades de tratamiento"
     ]
   ],
   "torax": [
@@ -4347,6 +4425,30 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title4",
       "art-16",
       "Artículo 16. Pasaporte fitosanitario."
+    ],
+    [
+      "BOE-A-2023-22763",
+      "title4",
+      "art-52",
+      "Artículo 52. Principios aplicables al sistema de gobier"
+    ],
+    [
+      "BOE-A-2023-22763",
+      "title5",
+      "art-104",
+      "Artículo 104. Tratamiento de los riesgos."
+    ],
+    [
+      "BOE-A-2023-22763",
+      "title6",
+      "art-116",
+      "Artículo 116. Test de idoneidad."
+    ],
+    [
+      "BOE-A-2023-22763",
+      "title6",
+      "art-128",
+      "Artículo 128. Mercado objetivo o destinatario de los in"
     ]
   ],
   "totalizara": [
@@ -5385,6 +5487,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title6",
       "art-17",
       "Artículo 17. Confidencialidad de ingredientes."
+    ],
+    [
+      "BOE-A-2015-11723",
+      "title10",
+      "art-68",
+      "Artículo 68. Expedientes de distribución de beneficios "
     ]
   ],
   "tomo": [
@@ -7073,6 +7181,66 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title22",
       "art-37-3",
       "Artículo 37. Medidas relativas al régimen concesional."
+    ],
+    [
+      "BOE-A-1990-15104",
+      "title3",
+      "art-2",
+      "Artículo 2."
+    ],
+    [
+      "BOE-A-2015-12056",
+      "title8",
+      "art-61",
+      "Artículo 61. Colegios de autoridades de resolución euro"
+    ],
+    [
+      "BOE-A-2015-12056",
+      "title10",
+      "art-70",
+      "Artículo 70. Determinación del requerimiento mínimo de "
+    ],
+    [
+      "BOE-A-2015-12056",
+      "title10",
+      "art-76",
+      "Artículo 76. Determinación del requerimiento de subordi"
+    ],
+    [
+      "BOE-A-2015-12056",
+      "title10",
+      "art-77",
+      "Artículo 77. Determinación del requerimiento de subordi"
+    ],
+    [
+      "BOE-A-2015-12056",
+      "title10",
+      "art-82",
+      "Artículo 82. Procedimiento para determinar el requerimi"
+    ],
+    [
+      "BOE-A-2015-1455",
+      "title2",
+      "art-36",
+      "Artículo 36. Obligaciones en materia de gobierno corpor"
+    ],
+    [
+      "BOE-A-2023-22763",
+      "title2",
+      "art-44",
+      "Artículo 44. Obligaciones de información de la CNMV a l"
+    ],
+    [
+      "BOE-A-2023-22763",
+      "title5",
+      "art-106",
+      "Artículo 106. Facultades de la CNMV relativas a las pol"
+    ],
+    [
+      "BOE-A-2023-22763",
+      "title6",
+      "art-122",
+      "Artículo 122. Incentivos en relación con el análisis."
     ]
   ],
   "tomado": [
@@ -7303,6 +7471,54 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title4",
       "art-107",
       "Art. 107. Prevención con cargas mixtas."
+    ],
+    [
+      "BOE-A-2009-2074",
+      "title3",
+      "art-29",
+      "Artículo 29. Acatamiento y transmisión de la decisión."
+    ],
+    [
+      "BOE-A-1982-28915",
+      "title4",
+      "art-56",
+      "Art. 56."
+    ],
+    [
+      "BOE-A-1980-8650",
+      "title1",
+      "art-7",
+      "Artículo 7."
+    ],
+    [
+      "BOE-A-2024-25205",
+      "title3",
+      "art-19",
+      "Artículo 19. Información pública, consultas y evaluació"
+    ],
+    [
+      "BOE-A-2024-25205",
+      "title12",
+      "art-123",
+      "Artículo 123. Obligaciones del titular."
+    ],
+    [
+      "BOE-A-2015-12056",
+      "title10",
+      "art-82",
+      "Artículo 82. Procedimiento para determinar el requerimi"
+    ],
+    [
+      "BOE-A-2015-1455",
+      "title4",
+      "art-90-bis",
+      "Artículo 90 bis. Decisiones conjuntas sobre sociedades "
+    ],
+    [
+      "BOE-A-2023-22765",
+      "title4",
+      "art-16",
+      "Artículo 16. Cooperación con autoridades de otros Estad"
     ]
   ],
   "tomaran": [
@@ -8097,6 +8313,78 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title22",
       "art-42-3",
       "Artículo 42. Medidas relativas a la navegación y las ac"
+    ],
+    [
+      "BOE-A-2023-21845",
+      "title5",
+      "art-36",
+      "Artículo 36. Criterios de selección de deportistas."
+    ],
+    [
+      "BOE-A-2008-2595",
+      "title5",
+      "art-19",
+      "Artículo 19. Adopción de acuerdos."
+    ],
+    [
+      "BOE-A-2005-12178",
+      "title3",
+      "art-6",
+      "Artículo 6. Régimen jurídico."
+    ],
+    [
+      "BOE-A-2023-22764",
+      "title4",
+      "art-103",
+      "Artículo 103. Participaciones significativas en organis"
+    ],
+    [
+      "BOE-A-2023-22764",
+      "title4",
+      "art-127",
+      "Artículo 127. Requisitos de organización y funcionamien"
+    ],
+    [
+      "BOE-A-2015-12056",
+      "title1",
+      "art-4",
+      "Artículo 4. Circunstancias determinantes del establecim"
+    ],
+    [
+      "BOE-A-2015-1455",
+      "title2",
+      "art-23",
+      "Artículo 23. Definición y cómputo de participaciones si"
+    ],
+    [
+      "BOE-A-2015-1455",
+      "title4",
+      "art-90",
+      "Artículo 90. Decisiones conjuntas sobre requerimientos "
+    ],
+    [
+      "BOE-A-2023-22763",
+      "title3",
+      "art-46",
+      "Artículo 46. Cómputo de las participaciones en empresas"
+    ],
+    [
+      "BOE-A-2023-22763",
+      "title5",
+      "art-76",
+      "Artículo 76. Medidas de organización interna en materia"
+    ],
+    [
+      "BOE-A-2023-22763",
+      "title5",
+      "art-104",
+      "Artículo 104. Tratamiento de los riesgos."
+    ],
+    [
+      "BOE-A-2015-8563",
+      "title3",
+      "art-21",
+      "Artículo 21. Graduación de las sanciones."
     ]
   ],
   "tomadas": [
@@ -8357,6 +8645,54 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title17",
       "art-37-9",
       "Artículo 37. Condiciones para admitir el deterioro temp"
+    ],
+    [
+      "BOE-A-1982-28915",
+      "title4",
+      "art-56",
+      "Art. 56."
+    ],
+    [
+      "BOE-A-2007-18305",
+      "title2",
+      "art-8",
+      "Artículo 8. Contenido del informe financiero anual y pl"
+    ],
+    [
+      "BOE-A-2007-18305",
+      "title2",
+      "art-11",
+      "Artículo 11. Contenido del informe financiero semestral"
+    ],
+    [
+      "BOE-A-1980-8650",
+      "title1",
+      "art-13",
+      "Artículo 13."
+    ],
+    [
+      "BOE-A-2024-25205",
+      "title4",
+      "art-52",
+      "Artículo 52. Desmantelamiento y clausura."
+    ],
+    [
+      "BOE-A-2015-12056",
+      "title10",
+      "art-82",
+      "Artículo 82. Procedimiento para determinar el requerimi"
+    ],
+    [
+      "BOE-A-2018-16673",
+      "title7",
+      "art-49",
+      "Artículo 49. Consejo Consultivo de la Agencia Española "
+    ],
+    [
+      "BOE-A-2015-8563",
+      "title4",
+      "art-26",
+      "Artículo 26. Deber de información sobre el control ofic"
     ]
   ],
   "toxinas": [
@@ -8411,6 +8747,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title1",
       "art-2",
       "Artículo 2. Principios generales."
+    ],
+    [
+      "BOE-A-2009-2074",
+      "title6",
+      "art-110",
+      "Artículo 110. Trato a los prisioneros o detenidos."
     ]
   ],
   "totalitarismos": [
@@ -8607,6 +8949,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title4",
       "art-12",
       "Artículo 12. Confidencialidad."
+    ],
+    [
+      "BOE-A-1996-750",
+      "title2",
+      "art-16",
+      "Artículo 16. Suspensión del curso del proceso."
     ]
   ],
   "toponimos": [
@@ -8869,6 +9217,30 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title5",
       "art-110",
       "Art. 110. Manipulación."
+    ],
+    [
+      "BOE-A-1996-750",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto de la Ley."
+    ],
+    [
+      "BOE-A-1997-15810",
+      "title1",
+      "art-5",
+      "Artículo 5. Determinación de la base reguladora de la p"
+    ],
+    [
+      "BOE-A-1995-26896",
+      "title3",
+      "art-29",
+      "Artículo 29. Procedimiento de cuantificación."
+    ],
+    [
+      "BOE-A-2015-12056",
+      "title3",
+      "art-26",
+      "Artículo 26. Planes de resolución de grupos."
     ]
   ],
   "toman": [
@@ -9163,6 +9535,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title3",
       "art-43",
       "Artículo 43. Condiciones para la formación en el empleo"
+    ],
+    [
+      "BOE-A-1999-21567",
+      "title4",
+      "art-19",
+      "Artículo 19. Garantías por daños materiales ocasionados"
     ]
   ],
   "tomadores": [
@@ -9545,6 +9923,24 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title3",
       "art-13",
       "Artículo 13. Medios para realizar los controles en fron"
+    ],
+    [
+      "BOE-A-2015-12056",
+      "title2",
+      "art-15",
+      "Artículo 15. Acuerdos de ayuda financiera dentro de un "
+    ],
+    [
+      "BOE-A-2015-12056",
+      "title10",
+      "art-70",
+      "Artículo 70. Determinación del requerimiento mínimo de "
+    ],
+    [
+      "BOE-A-2015-12056",
+      "title10",
+      "art-80",
+      "Artículo 80. Aplicación del requerimiento mínimo de fon"
     ]
   ],
   "tomen": [
@@ -9697,6 +10093,54 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title18",
       "art-30-6",
       "Artículo 30. Protección de las aguas subterráneas frent"
+    ],
+    [
+      "BOE-A-2023-21845",
+      "title3",
+      "art-6",
+      "Artículo 6. Comité de Autorizaciones de Uso Terapéutico"
+    ],
+    [
+      "BOE-A-1999-21567",
+      "title4",
+      "art-19",
+      "Artículo 19. Garantías por daños materiales ocasionados"
+    ],
+    [
+      "BOE-A-1982-28915",
+      "title3",
+      "art-34",
+      "Art. 34."
+    ],
+    [
+      "BOE-A-1980-8650",
+      "title1",
+      "art-13",
+      "Artículo 13."
+    ],
+    [
+      "BOE-A-2024-25205",
+      "title2",
+      "art-5",
+      "Artículo 5. Deber de informar."
+    ],
+    [
+      "BOE-A-2015-12056",
+      "title3",
+      "art-28",
+      "Artículo 28. Decisión conjunta sobre el plan de resoluc"
+    ],
+    [
+      "BOE-A-2023-22763",
+      "title5",
+      "art-104",
+      "Artículo 104. Tratamiento de los riesgos."
+    ],
+    [
+      "BOE-A-2023-22763",
+      "title5",
+      "art-105",
+      "Artículo 105. Políticas de remuneración."
     ]
   ],
   "toxicomanos": [
@@ -10051,6 +10495,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title1",
       "art-10",
       "Artículo 10. Contabilización de existencias mínimas de "
+    ],
+    [
+      "BOE-A-2021-14318",
+      "title1",
+      "art-9",
+      "Artículo 9. Control oficial, coordinación y régimen san"
     ]
   ],
   "torturas": [
@@ -10093,6 +10543,54 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title2",
       "articulo-veintiuno",
       "Artículo veintiuno"
+    ],
+    [
+      "BOE-A-1998-28994",
+      "title1",
+      "art-1",
+      "Artículo 1. Tribunal Militar Central y Juzgados Togados"
+    ],
+    [
+      "BOE-A-1998-28994",
+      "title1",
+      "art-6",
+      "Artículo 6. Juzgados Togados Militares Centrales."
+    ],
+    [
+      "BOE-A-1998-28994",
+      "title1",
+      "art-7",
+      "Artículo 7. Demarcaciones de los Juzgados Togados Milit"
+    ],
+    [
+      "BOE-A-1998-28994",
+      "title1",
+      "art-8",
+      "Artículo 8. Demarcaciones de los Juzgados Togados Milit"
+    ],
+    [
+      "BOE-A-1998-28994",
+      "title1",
+      "art-9",
+      "Artículo 9. Demarcaciones de los Juzgados Togados Milit"
+    ],
+    [
+      "BOE-A-1998-28994",
+      "title1",
+      "art-10",
+      "Artículo 10. Demarcaciones de los Juzgados Togados Mili"
+    ],
+    [
+      "BOE-A-1998-28994",
+      "title1",
+      "art-11",
+      "Artículo 11. Demarcaciones de los Juzgados Togados Mili"
+    ],
+    [
+      "BOE-A-1998-28994",
+      "title1",
+      "art-12",
+      "Artículo 12. Sustituciones de los Jueces Togados Milita"
     ]
   ],
   "toxicologica": [
@@ -10855,6 +11353,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title1",
       "art-22-bis",
       "Artículo 22 bis. Presencia de los recursos preventivos."
+    ],
+    [
+      "BOE-A-1983-20906",
+      "title3",
+      "art-31",
+      "Art. 31."
     ]
   ],
   "totalizacion": [
@@ -11133,6 +11637,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title34",
       "art-22-9",
       "Artículo 22. Control de las autorizaciones de vertido."
+    ],
+    [
+      "BOE-A-1983-20906",
+      "title3",
+      "art-28",
+      "Art. 28."
     ]
   ],
   "toxica": [
@@ -11491,6 +12001,24 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title3",
       "art-39",
       "Artículo 39. Privación de subvenciones."
+    ],
+    [
+      "BOE-A-2014-12652",
+      "title2",
+      "art-7",
+      "Artículo 7. Faltas graves."
+    ],
+    [
+      "BOE-A-2014-12652",
+      "title2",
+      "art-8",
+      "Artículo 8. Faltas muy graves."
+    ],
+    [
+      "BOE-A-1982-28915",
+      "title3",
+      "art-33",
+      "Art. 33."
     ]
   ],
   "torre": [
@@ -11711,6 +12239,42 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title6",
       "art-89",
       "Artículo 89. Importe."
+    ],
+    [
+      "BOE-A-2015-11162",
+      "title3",
+      "art-18",
+      "Artículo 18. Secretaría General."
+    ],
+    [
+      "BOE-A-2015-11162",
+      "title3",
+      "art-19",
+      "Artículo 19. Subdirección General de Coordinación y Pla"
+    ],
+    [
+      "BOE-A-2015-11162",
+      "title3",
+      "art-20",
+      "Artículo 20. Subdirección General de Sistemas Espaciale"
+    ],
+    [
+      "BOE-A-2015-11162",
+      "title3",
+      "art-21",
+      "Artículo 21. Subdirección General de Sistemas Aeronáuti"
+    ],
+    [
+      "BOE-A-2015-11162",
+      "title3",
+      "art-24",
+      "Artículo 24. Departamentos tecnológicos del INTA."
+    ],
+    [
+      "BOE-A-2015-11162",
+      "title3",
+      "art-26",
+      "Artículo 26. Dirección de los campus del Instituto Naci"
     ]
   ],
   "tonelaje": [
@@ -11817,6 +12381,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title1",
       "art-19",
       "Art. 19. Inspección."
+    ],
+    [
+      "BOE-A-1964-2140",
+      "title4",
+      "art-90",
+      "Artículo 90."
     ]
   ],
   "tomate": [
@@ -11925,6 +12495,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title3",
       "art-41",
       "Artículo 41. Supresión de títulos nobiliarios."
+    ],
+    [
+      "BOE-A-1998-28994",
+      "title1",
+      "art-7",
+      "Artículo 7. Demarcaciones de los Juzgados Togados Milit"
     ]
   ],
   "tortugas": [
@@ -11989,6 +12565,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title3",
       "art-33",
       "Artículo 33. Profesionales taurinos."
+    ],
+    [
+      "BOE-A-1982-28915",
+      "title3",
+      "art-35",
+      "Art. 35."
     ]
   ],
   "totalizadas": [
@@ -12501,6 +13083,60 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title2",
       "articulo-dieciocho",
       "Artículo dieciocho"
+    ],
+    [
+      "BOE-A-2014-12652",
+      "title3",
+      "art-28",
+      "Artículo 28. Potestad disciplinaria sobre los miembros "
+    ],
+    [
+      "BOE-A-2014-12652",
+      "title5",
+      "art-60",
+      "Artículo 60. Ejecutividad de las sanciones."
+    ],
+    [
+      "BOE-A-2014-12652",
+      "title5",
+      "art-63",
+      "Artículo 63. Suspensión o inejecución de sanciones."
+    ],
+    [
+      "BOE-A-1998-28994",
+      "title1",
+      "art-7",
+      "Artículo 7. Demarcaciones de los Juzgados Togados Milit"
+    ],
+    [
+      "BOE-A-1998-28994",
+      "title1",
+      "art-8",
+      "Artículo 8. Demarcaciones de los Juzgados Togados Milit"
+    ],
+    [
+      "BOE-A-1998-28994",
+      "title1",
+      "art-9",
+      "Artículo 9. Demarcaciones de los Juzgados Togados Milit"
+    ],
+    [
+      "BOE-A-1998-28994",
+      "title1",
+      "art-10",
+      "Artículo 10. Demarcaciones de los Juzgados Togados Mili"
+    ],
+    [
+      "BOE-A-1998-28994",
+      "title1",
+      "art-11",
+      "Artículo 11. Demarcaciones de los Juzgados Togados Mili"
+    ],
+    [
+      "BOE-A-1998-28994",
+      "title1",
+      "art-12",
+      "Artículo 12. Sustituciones de los Jueces Togados Milita"
     ]
   ],
   "togada": [
@@ -12529,6 +13165,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title1",
       "articulo-octavo-creacion-de-la-entidad-publica-empresarial-e",
       "Artículo octavo. Creación de la entidad pública empresa"
+    ],
+    [
+      "BOE-A-2024-25205",
+      "title11",
+      "art-111",
+      "Artículo 111. Declaración de utilización de uranio o to"
     ]
   ],
   "tolvas": [
@@ -12791,6 +13433,30 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title1",
       "art-35",
       "Artículo 35. Derogación parcial de las normas de calida"
+    ]
+  ],
+  "tolerados": [
+    [
+      "BOE-A-2003-8717",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ]
+  ],
+  "toleradas": [
+    [
+      "BOE-A-2003-8717",
+      "title1",
+      "art-4",
+      "Artículo 4. Obligaciones relativas a las sustancias ind"
+    ]
+  ],
+  "tolva": [
+    [
+      "BOE-A-2021-14318",
+      "title1",
+      "art-3",
+      "Artículo 3. Denominaciones y definiciones de los produc"
     ]
   ]
 };

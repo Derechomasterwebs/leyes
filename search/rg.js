@@ -7,6 +7,12 @@ window.BOE_SEARCH_SHARDS["rg"] = {
       "title4",
       "art-14",
       "Artículo 14. Publicidad de la información registrada."
+    ],
+    [
+      "BOE-A-2023-21845",
+      "title5",
+      "art-41",
+      "Artículo 41. Información a la persona deportista."
     ]
   ],
   "rgfp": [

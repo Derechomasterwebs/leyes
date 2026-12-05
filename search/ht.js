@@ -121,6 +121,12 @@ window.BOE_SEARCH_SHARDS["ht"] = {
       "title3",
       "art-14",
       "Artículo 14. Autorización de productores."
+    ],
+    [
+      "BOE-A-2023-21844",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "http": [

@@ -13,6 +13,36 @@ window.BOE_SEARCH_SHARDS["oe"] = {
       "title2",
       "art-46",
       "Artículo 46. Colchón de capital para entidades de impor"
+    ],
+    [
+      "BOE-A-2015-1455",
+      "title3",
+      "art-63",
+      "Artículo 63. Identificación de Otras Entidades de Impor"
+    ],
+    [
+      "BOE-A-2015-1455",
+      "title3",
+      "art-64",
+      "Artículo 64. Fijación del colchón para Otras Entidades "
+    ],
+    [
+      "BOE-A-2015-1455",
+      "title3",
+      "art-65",
+      "Artículo 65. Aplicación conjunta de los colchones para "
+    ],
+    [
+      "BOE-A-2015-1455",
+      "title3",
+      "art-66",
+      "Artículo 66. Obligaciones de notificación y publicidad "
+    ],
+    [
+      "BOE-A-2015-1455",
+      "title3",
+      "art-68",
+      "Artículo 68. Procedimiento de definición o redefinición"
     ]
   ],
   "oeste": [

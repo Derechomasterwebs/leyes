@@ -1313,6 +1313,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title22",
       "art-33-3",
       "Artículo 33. Sondeos para aprovechamientos geotérmicos "
+    ],
+    [
+      "BOE-A-2015-11162",
+      "title2",
+      "art-7",
+      "Artículo 7. Finalidad y funciones."
     ]
   ],
   "duelo": [
@@ -1617,6 +1623,30 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title3",
       "art-14",
       "Artículo 14. Autorización de productores."
+    ],
+    [
+      "BOE-A-2023-21845",
+      "title7",
+      "art-69",
+      "Artículo 69. Efectos de las sanciones."
+    ],
+    [
+      "BOE-A-2014-12652",
+      "title2",
+      "art-15",
+      "Artículo 15. Arresto por falta leve."
+    ],
+    [
+      "BOE-A-2015-7730",
+      "title2",
+      "art-24",
+      "Artículo 24. Medidas aplicables."
+    ],
+    [
+      "BOE-A-1982-28915",
+      "title4",
+      "art-59",
+      "Art. 59."
     ]
   ],
   "duplicacion": [
@@ -1831,6 +1861,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title5",
       "art-50",
       "Artículo 50. Información especializada."
+    ],
+    [
+      "BOE-A-1999-21567",
+      "title2",
+      "art-4",
+      "Artículo 4. Proyecto."
     ]
   ],
   "duplicidades": [
@@ -2437,6 +2473,30 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title5",
       "art-74",
       "Artículo 74. Coordinación de las actividades de las aut"
+    ],
+    [
+      "BOE-A-2015-11723",
+      "title8",
+      "art-44",
+      "Artículo 44. Ocupación e inscripción en el Registro de "
+    ],
+    [
+      "BOE-A-2015-1455",
+      "title2",
+      "art-30",
+      "Artículo 30. Requisitos de honorabilidad comercial y pr"
+    ],
+    [
+      "BOE-A-2023-22763",
+      "title4",
+      "art-55",
+      "Artículo 55. Requisitos de honorabilidad, honestidad e "
+    ],
+    [
+      "BOE-A-2023-22763",
+      "title5",
+      "art-76",
+      "Artículo 76. Medidas de organización interna en materia"
     ]
   ],
   "durara": [
@@ -2969,6 +3029,30 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title1",
       "art-17",
       "Artículo 17. Régimen especial de bienes usados, objetos"
+    ],
+    [
+      "BOE-A-2023-22764",
+      "title2",
+      "art-56",
+      "Artículo 56. Inscripción de las transmisiones."
+    ],
+    [
+      "BOE-A-2023-22763",
+      "title5",
+      "art-90",
+      "Artículo 90. Registros."
+    ],
+    [
+      "BOE-A-2023-22763",
+      "title5",
+      "art-96",
+      "Artículo 96. Condiciones aplicables a la provisión de i"
+    ],
+    [
+      "BOE-A-2023-22763",
+      "title6",
+      "art-115",
+      "Artículo 115. Conflictos de interés."
     ]
   ],
   "duplicados": [
@@ -3079,6 +3163,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title2",
       "art-6",
       "Artículo 6. Procedimiento para el acceso a los recursos"
+    ],
+    [
+      "BOE-A-2015-7730",
+      "title2",
+      "art-24",
+      "Artículo 24. Medidas aplicables."
     ]
   ],
   "duda": [
@@ -3279,6 +3369,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title3",
       "art-67",
       "Artículo 67. Documentación y formalidades."
+    ],
+    [
+      "BOE-A-1982-28915",
+      "title4",
+      "art-60",
+      "Art. 60."
     ]
   ],
   "duren": [
@@ -3649,6 +3745,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title2",
       "art-17",
       "Artículo 17. Inmuebles vacantes."
+    ],
+    [
+      "BOE-A-2015-11723",
+      "title3",
+      "art-19",
+      "Artículo 19. Los derechos de realojamiento y de retorno"
     ]
   ],
   "duovicies": [
@@ -4165,6 +4267,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title1",
       "articulo-duodecimo-modificacion-de-los-articulos-93-y-94-de-",
       "Artículo duodécimo. Modificación de los artículos 93 y "
+    ],
+    [
+      "BOE-A-2003-19458",
+      "title2",
+      "articulo-duodecimo-requisitos",
+      "Artículo duodécimo. Requisitos."
     ]
   ],
   "duraran": [
@@ -4313,6 +4421,18 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title19",
       "art-62-2",
       "Artículo 62. Acciones de información pública."
+    ],
+    [
+      "BOE-A-1999-8932",
+      "title1",
+      "articulo-primero-regimen-local",
+      "Artículo primero. Régimen Local."
+    ],
+    [
+      "BOE-A-2015-1455",
+      "title2",
+      "art-11",
+      "Artículo 11. Autorización y registro de modificaciones "
     ]
   ],
   "duplicadas": [
@@ -4631,6 +4751,30 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title3",
       "art-15",
       "Artículo 15. Obligaciones de los productores registrado"
+    ],
+    [
+      "BOE-A-2007-18305",
+      "title3",
+      "art-24",
+      "Artículo 24. Notificación de la adquisición, transmisió"
+    ],
+    [
+      "BOE-A-2015-1455",
+      "title2",
+      "art-23",
+      "Artículo 23. Definición y cómputo de participaciones si"
+    ],
+    [
+      "BOE-A-2015-1455",
+      "title2",
+      "art-25",
+      "Artículo 25. Evaluación de las adquisiciones propuestas"
+    ],
+    [
+      "BOE-A-2023-22763",
+      "title3",
+      "art-46",
+      "Artículo 46. Cómputo de las participaciones en empresas"
     ]
   ],
   "dudar": [
@@ -4669,6 +4813,30 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title1",
       "art-3",
       "Artículo 3. Operadores y usuarios de sustancias catalog"
+    ],
+    [
+      "BOE-A-2015-1455",
+      "title2",
+      "art-14",
+      "Artículo 14. Apertura de sucursales y libre prestación "
+    ],
+    [
+      "BOE-A-2015-1455",
+      "title2",
+      "art-15",
+      "Artículo 15. Apertura de sucursales y libre prestación "
+    ],
+    [
+      "BOE-A-2023-22763",
+      "title2",
+      "art-34",
+      "Artículo 34. Sucursales y agentes vinculados de empresa"
+    ],
+    [
+      "BOE-A-2023-22763",
+      "title2",
+      "art-40",
+      "Artículo 40. Actuación transfronteriza de las empresas "
     ]
   ],
   "dulce": [
@@ -4885,6 +5053,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title7",
       "art-48",
       "Artículo 48. Impuesto sobre actividades de juego."
+    ],
+    [
+      "BOE-A-1982-28915",
+      "title4",
+      "art-60",
+      "Art. 60."
     ]
   ],
   "duplicaran": [
@@ -5123,6 +5297,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title3",
       "articulo-treinta-y-dos",
       "Artículo treinta y dos."
+    ],
+    [
+      "BOE-A-2015-1455",
+      "title3",
+      "art-46",
+      "Artículo 46. Riesgo de crédito y de contraparte."
     ]
   ],
   "dudosa": [
@@ -5255,6 +5435,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title2",
       "art-17",
       "Artículo 17"
+    ],
+    [
+      "BOE-A-1983-20906",
+      "title3",
+      "art-21",
+      "Art. 21."
     ]
   ],
   "dura": [
@@ -5381,6 +5567,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title5",
       "art-37",
       "Artículo 37. Obligaciones del productor del producto."
+    ],
+    [
+      "BOE-A-2009-2074",
+      "title6",
+      "art-114",
+      "Artículo 114. Medios y métodos de combate."
     ]
   ],
   "duales": [
@@ -5883,6 +6075,30 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title16",
       "art-18-3",
       "Artículo 18. Zonas de protección especial de determinad"
+    ]
+  ],
+  "ducha": [
+    [
+      "BOE-A-2023-21845",
+      "title5",
+      "art-44",
+      "Artículo 44. Observación de la persona deportista."
+    ]
+  ],
+  "dudara": [
+    [
+      "BOE-A-2009-2074",
+      "title7",
+      "art-116",
+      "Artículo 116. Modo de desempeñarlas."
+    ]
+  ],
+  "duplica": [
+    [
+      "BOE-A-2015-1455",
+      "title3",
+      "art-68",
+      "Artículo 68. Procedimiento de definición o redefinición"
     ]
   ]
 };

@@ -519,6 +519,12 @@ window.BOE_SEARCH_SHARDS["ib"] = {
       "title3",
       "art-53",
       "Artículo 53. Difusión, interpretación y promoción ciuda"
+    ],
+    [
+      "BOE-A-2018-16673",
+      "title7",
+      "art-56",
+      "Artículo 56. Acción exterior."
     ]
   ],
   "iberoamerica": [

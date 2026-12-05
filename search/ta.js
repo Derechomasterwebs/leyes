@@ -5801,6 +5801,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title6",
       "art-39",
       "Artículo 39. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-1999-21567",
+      "title2",
+      "art-6",
+      "Artículo 6. Recepción de la obra."
     ]
   ],
   "tareas": [
@@ -6897,6 +6903,48 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-de-enjuiciamiento-cr",
       "Artículo primero. Modificación de la Ley de Enjuiciamie"
+    ],
+    [
+      "BOE-A-2023-21845",
+      "title5",
+      "art-19",
+      "Artículo 19. Deber de facilitar los datos de localizaci"
+    ],
+    [
+      "BOE-A-2009-2074",
+      "title3",
+      "art-20",
+      "Artículo 20. Disponibilidad para el servicio."
+    ],
+    [
+      "BOE-A-2015-11162",
+      "title3",
+      "art-13",
+      "Artículo 13. Funcionamiento del Consejo Rector, de la c"
+    ],
+    [
+      "BOE-A-2005-12178",
+      "title1",
+      "art-1",
+      "Artículo 1. Naturaleza y principios generales."
+    ],
+    [
+      "BOE-A-2023-22763",
+      "title5",
+      "art-82",
+      "Artículo 82. Mecanismos de vigilancia y control respect"
+    ],
+    [
+      "BOE-A-2023-22763",
+      "title5",
+      "art-94",
+      "Artículo 94. Obligaciones de las personas responsables "
+    ],
+    [
+      "BOE-A-2023-22763",
+      "title5",
+      "art-95",
+      "Artículo 95. Información relativa a los instrumentos fi"
     ]
   ],
   "taquillas": [
@@ -6911,6 +6959,24 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title4",
       "art-78",
       "Artículo 78. Embargo de dinero en efectivo."
+    ],
+    [
+      "BOE-A-2014-12652",
+      "title2",
+      "art-7",
+      "Artículo 7. Faltas graves."
+    ],
+    [
+      "BOE-A-1982-28915",
+      "title4",
+      "art-60",
+      "Art. 60."
+    ],
+    [
+      "BOE-A-1982-28915",
+      "title4",
+      "art-67",
+      "Art. 67."
     ]
   ],
   "tarde": [
@@ -7111,6 +7177,30 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title4",
       "art-14",
       "Artículo 14. Ejercicio de la diligencia debida por los "
+    ],
+    [
+      "BOE-A-2009-2074",
+      "title3",
+      "art-14",
+      "Artículo 14. Espíritu militar."
+    ],
+    [
+      "BOE-A-1983-20906",
+      "title5",
+      "art-44",
+      "Art. 44."
+    ],
+    [
+      "BOE-A-2023-22764",
+      "title3",
+      "art-66",
+      "Artículo 66. Requisitos de idoneidad relativos a los va"
+    ],
+    [
+      "BOE-A-2023-22764",
+      "title4",
+      "art-164",
+      "Artículo 164. Funciones de seguimiento de la eficiencia"
     ]
   ],
   "tacita": [
@@ -7293,6 +7383,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title2",
       "art-2",
       "Artículo 2. Disposiciones comunes aplicables a las ayud"
+    ],
+    [
+      "BOE-A-2015-1455",
+      "title2",
+      "art-24",
+      "Artículo 24. Información que debe suministrar el adquir"
     ]
   ],
   "tablon": [
@@ -7529,6 +7625,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title18",
       "art-27-6",
       "Artículo 27. Normas generales relativas a las concesion"
+    ],
+    [
+      "BOE-A-2014-12652",
+      "title4",
+      "art-53",
+      "Artículo 53. Notificaciones."
     ]
   ],
   "tablones": [
@@ -8319,6 +8421,48 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title12",
       "art-124",
       "Artículo 124. Enajenación de bienes inmuebles."
+    ],
+    [
+      "BOE-A-1996-750",
+      "title4",
+      "art-36",
+      "Artículo 36. Condena en costas."
+    ],
+    [
+      "BOE-A-2015-11723",
+      "title7",
+      "art-34",
+      "Artículo 34. Ámbito del régimen de valoraciones."
+    ],
+    [
+      "BOE-A-2015-11723",
+      "title7",
+      "art-37",
+      "Artículo 37. Valoración en el suelo urbanizado."
+    ],
+    [
+      "BOE-A-2015-11723",
+      "title8",
+      "art-43",
+      "Artículo 43. Justiprecio."
+    ],
+    [
+      "BOE-A-2015-7730",
+      "title2",
+      "art-21",
+      "Artículo 21. Daños materiales."
+    ],
+    [
+      "BOE-A-2024-25790",
+      "title4",
+      "art-11",
+      "Artículo 11. Funciones del Consejo Rector."
+    ],
+    [
+      "BOE-A-2023-22763",
+      "title5",
+      "art-73",
+      "Artículo 73. Operaciones por cuenta propia de determina"
     ]
   ],
   "tabaco": [
@@ -10085,6 +10229,36 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title3",
       "art-39",
       "Artículo 39. Derechos adquiridos específicos de los méd"
+    ],
+    [
+      "BOE-A-2023-21844",
+      "title1",
+      "art-3",
+      "Artículo 3. Declaración oficial de las enfermedades de "
+    ],
+    [
+      "BOE-A-2023-21476",
+      "title2",
+      "art-3",
+      "Artículo 3. Excepciones temporales a las disposiciones "
+    ],
+    [
+      "BOE-A-2023-21476",
+      "title3",
+      "art-6",
+      "Artículo 6. Excepciones temporales al Reglamento Delega"
+    ],
+    [
+      "BOE-A-2007-18305",
+      "title3",
+      "art-35",
+      "Artículo 35. Plazos para la notificación de participaci"
+    ],
+    [
+      "BOE-A-2023-22763",
+      "title4",
+      "art-60",
+      "Artículo 60. Evaluación de los requisitos de idoneidad "
     ]
   ],
   "tablas": [
@@ -10521,6 +10695,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title3",
       "art-28",
       "Artículo 28. Procedimiento para la indemnización por da"
+    ],
+    [
+      "BOE-A-2024-25790",
+      "title5",
+      "art-19",
+      "Artículo 19. Gestión patrimonial."
     ]
   ],
   "tarifa": [
@@ -12615,6 +12795,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title1",
       "art-7",
       "Artículo 7. Transporte y eliminación de material de rie"
+    ],
+    [
+      "BOE-A-1993-20613",
+      "title3",
+      "art-28",
+      "Artículo 28."
     ]
   ],
   "tabletas": [
@@ -12661,6 +12847,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title22",
       "art-41-3",
       "Artículo 41. Tala y plantación de árboles."
+    ],
+    [
+      "BOE-A-2015-11723",
+      "title3",
+      "art-11",
+      "Artículo 11. Régimen urbanístico del derecho de propied"
     ]
   ],
   "tampones": [
@@ -12719,6 +12911,18 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title8",
       "art-115",
       "Artículo 115. Bases y tipos de cotización a la Segurida"
+    ],
+    [
+      "BOE-A-1982-28915",
+      "title3",
+      "art-11",
+      "Art. 11."
+    ],
+    [
+      "BOE-A-1982-28915",
+      "title4",
+      "art-75",
+      "Art. 75."
     ]
   ],
   "tarjeta": [
@@ -13561,6 +13765,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title5",
       "art-15",
       "Artículo 15. Etiquetado."
+    ],
+    [
+      "BOE-A-1989-14441",
+      "title1",
+      "art-6",
+      "Artículo 6. Disposición de fondos."
     ]
   ],
   "tapicerias": [
@@ -13887,6 +14097,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title2",
       "art-17",
       "Artículo 17. Expropiación y afección de bienes y derech"
+    ],
+    [
+      "BOE-A-2009-2074",
+      "title6",
+      "art-108",
+      "Artículo 108. Búsqueda de heridos, enfermos, náufragos "
     ]
   ],
   "tabla": [
@@ -14357,6 +14573,24 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title40",
       "art-66-2",
       "Artículo 66. Seguimiento del Plan Hidrológico."
+    ],
+    [
+      "BOE-A-2024-25205",
+      "title4",
+      "art-44",
+      "Artículo 44. Definición y clasificación."
+    ],
+    [
+      "BOE-A-2024-25205",
+      "title11",
+      "art-109",
+      "Artículo 109. Transportes."
+    ],
+    [
+      "BOE-A-2024-25205",
+      "title11",
+      "art-115",
+      "Artículo 115. Desclasificación de materiales residuales"
     ]
   ],
   "talento": [
@@ -14633,6 +14867,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title6",
       "art-66",
       "Artículo 66. Asistencia sanitaria fuera del territorio "
+    ],
+    [
+      "BOE-A-2014-12652",
+      "title3",
+      "art-36",
+      "Artículo 36. Ámbito personal de aplicación."
     ]
   ],
   "tanteo": [
@@ -14701,6 +14941,18 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title8",
       "art-168",
       "Artículo 168. Reestructuración del sector público empre"
+    ],
+    [
+      "BOE-A-2015-11723",
+      "title8",
+      "art-42",
+      "Artículo 42. Régimen de las expropiaciones por razón de"
+    ],
+    [
+      "BOE-A-2015-11723",
+      "title9",
+      "art-54",
+      "Artículo 54. Transmisión, gravamen y extinción."
     ]
   ],
   "tangible": [
@@ -14727,6 +14979,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title7",
       "art-96",
       "Artículo 96. Factor de agotamiento: requisitos."
+    ],
+    [
+      "BOE-A-2023-22763",
+      "title6",
+      "art-120",
+      "Artículo 120. Incentivos."
     ]
   ],
   "tablados": [
@@ -14735,6 +14993,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title3",
       "art-20",
       "Artículo 20. Hecho imponible."
+    ],
+    [
+      "BOE-A-1982-28915",
+      "title3",
+      "art-48",
+      "Art. 48."
     ]
   ],
   "taxativamente": [
@@ -14827,6 +15091,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title1",
       "art-1",
       "Artículo 1. Ampliación de la plantilla orgánica del Min"
+    ],
+    [
+      "BOE-A-1998-28994",
+      "title1",
+      "art-9",
+      "Artículo 9. Demarcaciones de los Juzgados Togados Milit"
     ]
   ],
   "taximetro": [
@@ -14965,6 +15235,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title5",
       "art-100",
       "Artículo 100. Integración en el sistema educativo españ"
+    ],
+    [
+      "BOE-A-2018-16673",
+      "title9",
+      "art-74",
+      "Artículo 74. Infracciones consideradas leves."
     ]
   ],
   "tacha": [
@@ -15061,6 +15337,18 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title3",
       "art-11",
       "Artículo 11. Competencias profesionales, personales y s"
+    ],
+    [
+      "BOE-A-2014-12652",
+      "title3",
+      "art-38",
+      "Artículo 38. Potestad disciplinaria."
+    ],
+    [
+      "BOE-A-2014-12652",
+      "title3",
+      "art-39",
+      "Artículo 39. Competencia sancionadora."
     ]
   ],
   "tachas": [
@@ -15249,6 +15537,24 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title7",
       "art-421",
       "Artículo 421 (1)."
+    ],
+    [
+      "BOE-A-2015-11723",
+      "title7",
+      "art-35",
+      "Artículo 35. Criterios generales para la valoración de "
+    ],
+    [
+      "BOE-A-2015-11723",
+      "title7",
+      "art-36",
+      "Artículo 36. Valoración en el suelo rural."
+    ],
+    [
+      "BOE-A-2015-11723",
+      "title7",
+      "art-39",
+      "Artículo 39. Indemnización de la iniciativa y la promoc"
     ]
   ],
   "tarificacion": [
@@ -15479,6 +15785,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title19",
       "art-42-2",
       "Artículo 42. Directrices para el fomento de la transpar"
+    ],
+    [
+      "BOE-A-2008-2595",
+      "title5",
+      "art-28",
+      "Artículo 28. Órganos operativos."
     ]
   ],
   "tarifarios": [
@@ -16403,6 +16715,24 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title4",
       "art-334",
       "Artículo 334."
+    ],
+    [
+      "BOE-A-2015-11723",
+      "title4",
+      "art-27",
+      "Artículo 27. Transmisión de fincas y deberes urbanístic"
+    ],
+    [
+      "BOE-A-2015-11723",
+      "title7",
+      "art-37",
+      "Artículo 37. Valoración en el suelo urbanizado."
+    ],
+    [
+      "BOE-A-2015-11723",
+      "title9",
+      "art-52",
+      "Artículo 52. Destino."
     ]
   ],
   "tarado": [
@@ -16417,6 +16747,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title3",
       "art-19",
       "Artículo 19. Importación de cisternas, vehículos baterí"
+    ],
+    [
+      "BOE-A-2024-25205",
+      "title3",
+      "art-24",
+      "Artículo 24. Solicitud."
     ]
   ],
   "tardio": [
@@ -17719,6 +18055,36 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title1",
       "art-7",
       "Artículo 7. Transporte y eliminación de material de rie"
+    ]
+  ],
+  "taquigrafia": [
+    [
+      "BOE-A-1964-2140",
+      "title4",
+      "art-23",
+      "Artículo 23."
+    ]
+  ],
+  "tasara": [
+    [
+      "BOE-A-2015-11723",
+      "title7",
+      "art-35",
+      "Artículo 35. Criterios generales para la valoración de "
+    ],
+    [
+      "BOE-A-2015-11723",
+      "title7",
+      "art-40",
+      "Artículo 40. Valoración del suelo en régimen de equidis"
+    ]
+  ],
+  "tai": [
+    [
+      "BOE-A-1982-28915",
+      "title3",
+      "art-40",
+      "Art. 40."
     ]
   ]
 };

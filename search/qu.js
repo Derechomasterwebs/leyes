@@ -3547,6 +3547,66 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title2",
       "art-29",
       "Artículo 29. Procedimiento de recaudación de la Segurid"
+    ],
+    [
+      "BOE-A-2007-19326",
+      "title8",
+      "art-34",
+      "Artículo 34. Criterios de admisión."
+    ],
+    [
+      "BOE-A-2007-19326",
+      "title10",
+      "art-51",
+      "Artículo 51. Profesor especialista."
+    ],
+    [
+      "BOE-A-1999-8932",
+      "title1",
+      "articulo-primero-regimen-local",
+      "Artículo primero. Régimen Local."
+    ],
+    [
+      "BOE-A-1997-15810",
+      "title1",
+      "art-5",
+      "Artículo 5. Determinación de la base reguladora de la p"
+    ],
+    [
+      "BOE-A-1997-15810",
+      "title1",
+      "art-8",
+      "Artículo 8. Pensiones de incapacidad permanente."
+    ],
+    [
+      "BOE-A-1997-15810",
+      "title1",
+      "art-13",
+      "Artículo 13. De las normas de desarrollo y aplicación a"
+    ],
+    [
+      "BOE-A-2024-25205",
+      "title2",
+      "art-12",
+      "Artículo 12. Responsabilidad del titular."
+    ],
+    [
+      "BOE-A-2024-25205",
+      "title12",
+      "art-124",
+      "Artículo 124. Actas de inspección."
+    ],
+    [
+      "BOE-A-2023-22764",
+      "title4",
+      "art-103",
+      "Artículo 103. Participaciones significativas en organis"
+    ],
+    [
+      "BOE-A-2023-22764",
+      "title4",
+      "art-104",
+      "Artículo 104. Participaciones de control en organismos "
     ]
   ],
   "queden": [
@@ -4323,6 +4383,90 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title4",
       "art-14",
       "Artículo 14. Ejercicio de la diligencia debida por los "
+    ],
+    [
+      "BOE-A-2009-2074",
+      "title6",
+      "art-110",
+      "Artículo 110. Trato a los prisioneros o detenidos."
+    ],
+    [
+      "BOE-A-2014-12652",
+      "title4",
+      "art-53",
+      "Artículo 53. Notificaciones."
+    ],
+    [
+      "BOE-A-1999-21567",
+      "title4",
+      "art-19",
+      "Artículo 19. Garantías por daños materiales ocasionados"
+    ],
+    [
+      "BOE-A-2007-9692",
+      "title1",
+      "art-2",
+      "Artículo 2. Requisitos y procedimiento para el establec"
+    ],
+    [
+      "BOE-A-1997-25336",
+      "title1",
+      "art-4",
+      "Artículo 4. De los Ministros."
+    ],
+    [
+      "BOE-A-2015-11723",
+      "title3",
+      "art-10",
+      "Artículo 10. Asociaciones administrativas."
+    ],
+    [
+      "BOE-A-2003-19458",
+      "title1",
+      "articulo-segundo-cotizacion",
+      "Artículo segundo. Cotización."
+    ],
+    [
+      "BOE-A-2015-7730",
+      "title2",
+      "art-24",
+      "Artículo 24. Medidas aplicables."
+    ],
+    [
+      "BOE-A-2007-18305",
+      "title3",
+      "art-36",
+      "Artículo 36. Operaciones realizadas en un mismo día y c"
+    ],
+    [
+      "BOE-A-2024-25205",
+      "title3",
+      "art-37",
+      "Artículo 37. Declaración de clausura."
+    ],
+    [
+      "BOE-A-2024-25205",
+      "title11",
+      "art-116",
+      "Artículo 116. Prohibiciones."
+    ],
+    [
+      "BOE-A-2015-12056",
+      "title10",
+      "art-74",
+      "Artículo 74. Elementos para la determinación del requer"
+    ],
+    [
+      "BOE-A-2015-12056",
+      "title10",
+      "art-76",
+      "Artículo 76. Determinación del requerimiento de subordi"
+    ],
+    [
+      "BOE-A-2023-22763",
+      "title1",
+      "art-4",
+      "Artículo 4. Supuestos de no aplicación de los requisito"
     ]
   ],
   "queda": [
@@ -8119,6 +8263,18 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title1",
       "articulo-segundo-modificacion-de-la-ley-de-enjuiciamiento-cr",
       "Artículo segundo. Modificación de la Ley de Enjuiciamie"
+    ],
+    [
+      "BOE-A-1996-750",
+      "title2",
+      "art-13",
+      "Artículo 13. Requisitos de la solicitud."
+    ],
+    [
+      "BOE-A-2024-25205",
+      "title11",
+      "art-114",
+      "Artículo 114. Apreciación favorable para convalidación "
     ]
   ],
   "quality": [
@@ -8541,6 +8697,36 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title4",
       "art-17",
       "Artículo 17. Convocatoria y quórum del Consejo Rector."
+    ],
+    [
+      "BOE-A-2015-11723",
+      "title3",
+      "art-10",
+      "Artículo 10. Asociaciones administrativas."
+    ],
+    [
+      "BOE-A-1999-8932",
+      "title1",
+      "articulo-primero-regimen-local",
+      "Artículo primero. Régimen Local."
+    ],
+    [
+      "BOE-A-2008-2595",
+      "title5",
+      "art-18",
+      "Artículo 18. Convocatoria y quórum del Consejo Rector."
+    ],
+    [
+      "BOE-A-2024-25790",
+      "title4",
+      "art-12",
+      "Artículo 12. Funcionamiento del Consejo Rector."
+    ],
+    [
+      "BOE-A-2015-1455",
+      "title2",
+      "art-37",
+      "Artículo 37. Obligaciones de publicidad en materia de g"
     ]
   ],
   "quejas": [
@@ -9017,6 +9203,54 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-de-enjuiciamiento-cr",
       "Artículo primero. Modificación de la Ley de Enjuiciamie"
+    ],
+    [
+      "BOE-A-1996-750",
+      "title5",
+      "art-41",
+      "Artículo 41. Quejas y denuncias."
+    ],
+    [
+      "BOE-A-1996-750",
+      "title6",
+      "art-43",
+      "Artículo 43. Separación cautelar."
+    ],
+    [
+      "BOE-A-2009-2074",
+      "title3",
+      "art-38",
+      "Artículo 38. Quejas y reclamaciones."
+    ],
+    [
+      "BOE-A-2009-2074",
+      "title5",
+      "art-71",
+      "Artículo 71. Tramitación de peticiones."
+    ],
+    [
+      "BOE-A-2014-12652",
+      "title2",
+      "art-6",
+      "Artículo 6. Faltas leves."
+    ],
+    [
+      "BOE-A-2014-12652",
+      "title2",
+      "art-7",
+      "Artículo 7. Faltas graves."
+    ],
+    [
+      "BOE-A-2015-11723",
+      "title3",
+      "art-5",
+      "Artículo 5. Derechos del ciudadano."
+    ],
+    [
+      "BOE-A-2015-1455",
+      "title2",
+      "art-5",
+      "Artículo 5. Requisitos de la solicitud."
     ]
   ],
   "quater": [
@@ -10527,6 +10761,18 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title43",
       "art-29-12",
       "Artículo 29. Seguimiento y control."
+    ],
+    [
+      "BOE-A-2023-21845",
+      "title7",
+      "art-64",
+      "Artículo 64. Medidas provisionales derivadas de un proc"
+    ],
+    [
+      "BOE-A-2015-1455",
+      "title2",
+      "art-22-bis",
+      "Artículo 22 bis. Deberes de información."
     ]
   ],
   "quimicas": [
@@ -10895,6 +11141,24 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title1",
       "art-17",
       "Artículo 17. Etiquetado."
+    ],
+    [
+      "BOE-A-2015-7730",
+      "title2",
+      "art-15",
+      "Artículo 15. Tipos de Planes."
+    ],
+    [
+      "BOE-A-2023-14679",
+      "title4",
+      "art-12",
+      "Artículo 12. Planes de autoprotección."
+    ],
+    [
+      "BOE-A-2021-14318",
+      "title1",
+      "art-8",
+      "Artículo 8. Prácticas prohibidas."
     ]
   ],
   "quioscos": [
@@ -11207,6 +11471,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title5",
       "art-62",
       "Artículo 62."
+    ],
+    [
+      "BOE-A-2009-2074",
+      "title3",
+      "art-38",
+      "Artículo 38. Quejas y reclamaciones."
     ]
   ],
   "quinto": [
@@ -11851,6 +12121,60 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title1",
       "art-3",
       "Artículo 3. Derogación parcial del Decreto 2484/1974, d"
+    ],
+    [
+      "BOE-A-2023-21476",
+      "title2",
+      "art-2",
+      "Artículo 2. Ampliación de la vigencia de las autorizaci"
+    ],
+    [
+      "BOE-A-2023-21476",
+      "title3",
+      "art-6",
+      "Artículo 6. Excepciones temporales al Reglamento Delega"
+    ],
+    [
+      "BOE-A-2014-12652",
+      "title3",
+      "art-26",
+      "Artículo 26. Autoridades y mandos con potestad discipli"
+    ],
+    [
+      "BOE-A-2003-19458",
+      "title1",
+      "articulo-quinto-condiciones-de-acceso-a-las-prestaciones",
+      "Artículo quinto. Condiciones de acceso a las prestacion"
+    ],
+    [
+      "BOE-A-1998-28994",
+      "title1",
+      "art-2",
+      "Artículo 2. División territorial."
+    ],
+    [
+      "BOE-A-1998-28994",
+      "title1",
+      "art-3",
+      "Artículo 3. Tribunales Militares Territoriales."
+    ],
+    [
+      "BOE-A-1998-28994",
+      "title1",
+      "art-11",
+      "Artículo 11. Demarcaciones de los Juzgados Togados Mili"
+    ],
+    [
+      "BOE-A-1997-15810",
+      "title1",
+      "art-6",
+      "Artículo 6. Cuantía de la pensión de jubilación."
+    ],
+    [
+      "BOE-A-2023-22764",
+      "title4",
+      "art-91",
+      "Artículo 91. Requisitos de la solicitud."
     ]
   ],
   "quinquenalmente": [
@@ -12121,6 +12445,24 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title11",
       "art-167",
       "Artículo 167"
+    ],
+    [
+      "BOE-A-1980-8650",
+      "title1",
+      "art-5",
+      "Artículo 5."
+    ],
+    [
+      "BOE-A-1980-8650",
+      "title1",
+      "art-7",
+      "Artículo 7."
+    ],
+    [
+      "BOE-A-2018-16673",
+      "title7",
+      "art-48",
+      "Artículo 48. La Presidencia de la Agencia Española de P"
     ]
   ],
   "quieran": [
@@ -12419,6 +12761,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title1",
       "art-4",
       "Artículo 4. Régimen económico."
+    ],
+    [
+      "BOE-A-1997-11411",
+      "title2",
+      "art-15",
+      "Artículo 15. Reparos."
     ]
   ],
   "quebrados": [
@@ -12427,6 +12775,18 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title5",
       "art-78-bis",
       "Artículo 78 bis. Aptitud y honorabilidad de quienes eje"
+    ],
+    [
+      "BOE-A-2015-1455",
+      "title2",
+      "art-30",
+      "Artículo 30. Requisitos de honorabilidad comercial y pr"
+    ],
+    [
+      "BOE-A-2023-22763",
+      "title4",
+      "art-55",
+      "Artículo 55. Requisitos de honorabilidad, honestidad e "
     ]
   ],
   "quedase": [
@@ -12549,6 +12909,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title5",
       "articulo-treinta-y-nueve-cuantia-de-la-pension",
       "Artículo treinta y nueve. Cuantía de la pensión."
+    ],
+    [
+      "BOE-A-1999-21567",
+      "title4",
+      "art-17",
+      "Artículo 17. Responsabilidad civil de los agentes que i"
     ]
   ],
   "quedado": [
@@ -13115,6 +13481,30 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title18",
       "art-45-5",
       "Artículo 45. Normas específicas sobre concesiones y aut"
+    ],
+    [
+      "BOE-A-2015-11723",
+      "title7",
+      "art-35",
+      "Artículo 35. Criterios generales para la valoración de "
+    ],
+    [
+      "BOE-A-2023-22764",
+      "title2",
+      "art-6",
+      "Artículo 6. Transformación o reversibilidad de la repre"
+    ],
+    [
+      "BOE-A-2023-22764",
+      "title2",
+      "art-15",
+      "Artículo 15. Transmisión."
+    ],
+    [
+      "BOE-A-2023-22764",
+      "title2",
+      "art-24",
+      "Artículo 24. Inmovilización registral de los valores ne"
     ]
   ],
   "quincuagesima": [
@@ -13773,6 +14163,24 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title1",
       "art-6",
       "Artículo 6. Operaciones con sustancias no catalogadas"
+    ],
+    [
+      "BOE-A-1982-28915",
+      "title3",
+      "art-15",
+      "Art. 15."
+    ],
+    [
+      "BOE-A-2021-14318",
+      "title1",
+      "art-3",
+      "Artículo 3. Denominaciones y definiciones de los produc"
+    ],
+    [
+      "BOE-A-2024-25205",
+      "title11",
+      "art-111",
+      "Artículo 111. Declaración de utilización de uranio o to"
     ]
   ],
   "quesos": [
@@ -14129,6 +14537,36 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title6",
       "art-197-quinquies",
       "Artículo 197 quinquies. Cálculo y tramitación de la liq"
+    ],
+    [
+      "BOE-A-2015-11723",
+      "title3",
+      "art-18",
+      "Artículo 18. Deberes vinculados a la promoción de las a"
+    ],
+    [
+      "BOE-A-2015-11723",
+      "title8",
+      "art-45",
+      "Artículo 45. Adquisición libre de cargas."
+    ],
+    [
+      "BOE-A-2015-12056",
+      "title10",
+      "art-76",
+      "Artículo 76. Determinación del requerimiento de subordi"
+    ],
+    [
+      "BOE-A-2015-1455",
+      "title4",
+      "art-85",
+      "Artículo 85. Colaboración del Banco de España con autor"
+    ],
+    [
+      "BOE-A-2023-22765",
+      "title4",
+      "art-25",
+      "Artículo 25. Colaboración de la CNMV con autoridades de"
     ]
   ],
   "quaterdecies": [
@@ -14355,6 +14793,18 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title1",
       "art-24",
       "Artículo 24."
+    ],
+    [
+      "BOE-A-2023-21845",
+      "title7",
+      "art-69",
+      "Artículo 69. Efectos de las sanciones."
+    ],
+    [
+      "BOE-A-2007-18305",
+      "title3",
+      "art-27",
+      "Artículo 27. Requisitos que deberá cumplir la entidad d"
     ]
   ],
   "quisiera": [
@@ -14557,6 +15007,18 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title1",
       "articulo-segundo-modificacion-de-la-ley-de-enjuiciamiento-cr",
       "Artículo segundo. Modificación de la Ley de Enjuiciamie"
+    ],
+    [
+      "BOE-A-1996-750",
+      "title1",
+      "art-2",
+      "Artículo 2. Ambito personal de aplicación."
+    ],
+    [
+      "BOE-A-1996-750",
+      "title1",
+      "art-6",
+      "Artículo 6. Contenido material del derecho."
     ]
   ],
   "quebrantamiento": [
@@ -14691,6 +15153,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title5",
       "art-40",
       "Artículo 40. Quebrantamiento de condena."
+    ],
+    [
+      "BOE-A-2018-16673",
+      "title9",
+      "art-73",
+      "Artículo 73. Infracciones consideradas graves."
     ]
   ],
   "quebrantado": [
@@ -14865,6 +15333,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title4",
       "art-46",
       "Artículo 46. Funciones de la Comisión de Riesgos del Me"
+    ],
+    [
+      "BOE-A-1999-8932",
+      "title1",
+      "articulo-primero-regimen-local",
+      "Artículo primero. Régimen Local."
     ]
   ],
   "quimica": [
@@ -15421,6 +15895,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title43",
       "art-43-9",
       "Artículo 43. Protección de las aguas contra la contamin"
+    ],
+    [
+      "BOE-A-2024-25205",
+      "title2",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "quiebra": [
@@ -15573,6 +16053,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title7",
       "art-58",
       "Artículo 58."
+    ],
+    [
+      "BOE-A-2023-22763",
+      "title5",
+      "art-64",
+      "Artículo 64. Facultad de someter a determinadas empresa"
     ]
   ],
   "quieres": [
@@ -15717,6 +16203,18 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title6",
       "art-17-bis",
       "Artículo 17 bis. Sanciones."
+    ],
+    [
+      "BOE-A-1996-750",
+      "title1",
+      "art-5",
+      "Artículo 5. Reconocimiento excepcional del derecho."
+    ],
+    [
+      "BOE-A-1996-750",
+      "title2",
+      "art-12",
+      "Artículo 12. Solicitud del derecho."
     ]
   ],
   "quincena": [
@@ -16705,6 +17203,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title2",
       "articulo-cuarenta-y-dos",
       "Artículo cuarenta y dos"
+    ],
+    [
+      "BOE-A-2015-1455",
+      "title2",
+      "art-25",
+      "Artículo 25. Evaluación de las adquisiciones propuestas"
     ]
   ],
   "quincenas": [
@@ -16713,6 +17217,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title3",
       "art-9",
       "Art. 9. Control."
+    ],
+    [
+      "BOE-A-1989-14441",
+      "title1",
+      "art-9",
+      "Artículo 9. Control."
     ]
   ],
   "queipo": [
@@ -16885,6 +17395,14 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title21",
       "art-14-11",
       "Artículo 14. Restricciones ambientales al uso de caudal"
+    ]
+  ],
+  "quebrantar": [
+    [
+      "BOE-A-2014-12652",
+      "title2",
+      "art-7",
+      "Artículo 7. Faltas graves."
     ]
   ]
 };

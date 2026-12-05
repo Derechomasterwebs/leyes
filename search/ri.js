@@ -1607,6 +1607,18 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title7",
       "art-75",
       "Artículo 75. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2014-12652",
+      "title2",
+      "art-6",
+      "Artículo 6. Faltas leves."
+    ],
+    [
+      "BOE-A-2014-12652",
+      "title2",
+      "art-7",
+      "Artículo 7. Faltas graves."
     ]
   ],
   "rigiendose": [
@@ -2761,6 +2773,18 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title5",
       "art-69",
       "Artículo 69. Objetivos de la Red española de Reservas d"
+    ],
+    [
+      "BOE-A-2009-2074",
+      "title5",
+      "art-80",
+      "Artículo 80. Cualidades en el apoyo al mando."
+    ],
+    [
+      "BOE-A-2009-2074",
+      "title7",
+      "art-124",
+      "Artículo 124. Cualidades necesarias."
     ]
   ],
   "ritmo": [
@@ -3425,6 +3449,108 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title3",
       "art-14",
       "Artículo 14. Empleo."
+    ],
+    [
+      "BOE-A-2009-2074",
+      "title3",
+      "art-31",
+      "Artículo 31. En el ámbito internacional."
+    ],
+    [
+      "BOE-A-2014-12652",
+      "title2",
+      "art-6",
+      "Artículo 6. Faltas leves."
+    ],
+    [
+      "BOE-A-2015-10389",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-1997-25336",
+      "title1",
+      "art-9",
+      "Artículo 9. Del Secretariado del Gobierno."
+    ],
+    [
+      "BOE-A-1964-2140",
+      "title2",
+      "art-3",
+      "Artículo 3."
+    ],
+    [
+      "BOE-A-1964-2140",
+      "title4",
+      "art-24",
+      "Artículo 24."
+    ],
+    [
+      "BOE-A-2015-11723",
+      "title7",
+      "art-34",
+      "Artículo 34. Ámbito del régimen de valoraciones."
+    ],
+    [
+      "BOE-A-2015-11162",
+      "title2",
+      "art-6",
+      "Artículo 6. Régimen de personal."
+    ],
+    [
+      "BOE-A-2023-14679",
+      "title8",
+      "art-20",
+      "Artículo 20. Principio de dirección única."
+    ],
+    [
+      "BOE-A-2008-2595",
+      "title7",
+      "art-44",
+      "Artículo 44. Contratación."
+    ],
+    [
+      "BOE-A-2015-3443",
+      "title2",
+      "art-4",
+      "Artículo 4. Régimen aplicable a la revisión periódica y"
+    ],
+    [
+      "BOE-A-2023-22764",
+      "title3",
+      "art-59",
+      "Artículo 59. Objeto."
+    ],
+    [
+      "BOE-A-2023-22764",
+      "title4",
+      "art-100",
+      "Artículo 100. Régimen económico."
+    ],
+    [
+      "BOE-A-2015-12056",
+      "title7",
+      "art-48",
+      "Artículo 48. Fondo de Resolución Nacional."
+    ],
+    [
+      "BOE-A-2015-12056",
+      "title10",
+      "art-83",
+      "Artículo 83. Información de supervisión y publicación d"
+    ],
+    [
+      "BOE-A-2023-22763",
+      "title1",
+      "art-3",
+      "Artículo 3. Concepto de empresa de servicios de inversi"
+    ],
+    [
+      "BOE-A-2015-8563",
+      "title2",
+      "art-11",
+      "Artículo 11. Comprobación del autocontrol del operador "
     ]
   ],
   "rige": [
@@ -3883,6 +4009,54 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title2",
       "art-3",
       "Artículo 3. Régimen jurídico."
+    ],
+    [
+      "BOE-A-1997-25336",
+      "title3",
+      "art-17",
+      "Artículo 17. De las normas aplicables al funcionamiento"
+    ],
+    [
+      "BOE-A-2015-11723",
+      "title9",
+      "art-53",
+      "Artículo 53. Contenido, constitución y régimen."
+    ],
+    [
+      "BOE-A-1999-8932",
+      "title1",
+      "articulo-primero-regimen-local",
+      "Artículo primero. Régimen Local."
+    ],
+    [
+      "BOE-A-2015-11162",
+      "title2",
+      "art-2",
+      "Artículo 2. Régimen jurídico."
+    ],
+    [
+      "BOE-A-2008-2595",
+      "title2",
+      "art-2",
+      "Artículo 2. Régimen jurídico."
+    ],
+    [
+      "BOE-A-2008-2595",
+      "title6",
+      "art-31",
+      "Artículo 31. Principios generales."
+    ],
+    [
+      "BOE-A-2023-22764",
+      "title2",
+      "art-30",
+      "Artículo 30. Responsabilidad."
+    ],
+    [
+      "BOE-A-2018-16673",
+      "title7",
+      "art-45",
+      "Artículo 45. Régimen jurídico."
     ]
   ],
   "rijan": [
@@ -4101,6 +4275,36 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title4",
       "art-18-bis",
       "Artículo 18 bis. La Dirección de Tecnologías Disruptiva"
+    ],
+    [
+      "BOE-A-2014-12652",
+      "title4",
+      "art-52",
+      "Artículo 52. Comunicaciones, impulso y tramitación."
+    ],
+    [
+      "BOE-A-1964-2140",
+      "title4",
+      "art-83",
+      "Artículo 83."
+    ],
+    [
+      "BOE-A-1999-15848",
+      "title2",
+      "art-7",
+      "Artículo 7. Cumplimiento por el personal docente de las"
+    ],
+    [
+      "BOE-A-1997-11411",
+      "title3",
+      "art-39",
+      "Artículo 39. Del control financiero de las Mutuas de Ac"
+    ],
+    [
+      "BOE-A-2023-22763",
+      "title1",
+      "art-26",
+      "Artículo 26. Denegación de la autorización."
     ]
   ],
   "riego": [
@@ -4827,6 +5031,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title8",
       "art-16-12",
       "Artículo 16. Objetivos medioambientales de las masas de"
+    ],
+    [
+      "BOE-A-1999-15848",
+      "title1",
+      "art-2",
+      "Artículo 2. Régimen jurídico."
     ]
   ],
   "rite": [
@@ -6169,6 +6379,18 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title1",
       "art-23",
       "Artículo 23."
+    ],
+    [
+      "BOE-A-2009-2074",
+      "title4",
+      "art-44",
+      "Artículo 44. De la disciplina."
+    ],
+    [
+      "BOE-A-1964-2140",
+      "title4",
+      "art-80",
+      "Artículo 80."
     ]
   ],
   "ritmos": [
@@ -6453,6 +6675,18 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title4",
       "art-73",
       "Artículo 73. Declaración de obras de interés general."
+    ],
+    [
+      "BOE-A-1998-28994",
+      "title1",
+      "art-2",
+      "Artículo 2. División territorial."
+    ],
+    [
+      "BOE-A-1998-28994",
+      "title1",
+      "art-10",
+      "Artículo 10. Demarcaciones de los Juzgados Togados Mili"
     ]
   ],
   "rico": [
@@ -6779,6 +7013,28 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title31",
       "art-59-2",
       "Artículo 59. Medidas relativas al control de la expansi"
+    ]
+  ],
+  "rical": [
+    [
+      "BOE-A-2015-8563",
+      "title4",
+      "art-25",
+      "Artículo 25. Colaboración y cooperación en el ejercicio"
+    ],
+    [
+      "BOE-A-2015-8563",
+      "title4",
+      "art-26",
+      "Artículo 26. Deber de información sobre el control ofic"
+    ]
+  ],
+  "riica": [
+    [
+      "BOE-A-2015-8563",
+      "title4",
+      "art-26",
+      "Artículo 26. Deber de información sobre el control ofic"
     ]
   ]
 };

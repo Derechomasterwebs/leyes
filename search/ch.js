@@ -273,6 +273,18 @@ window.BOE_SEARCH_SHARDS["ch"] = {
       "title4",
       "art-27",
       "Artículo 27. Comunicación sistemática."
+    ],
+    [
+      "BOE-A-2015-1455",
+      "title2",
+      "art-21",
+      "Artículo 21. Agentes de las entidades de crédito."
+    ],
+    [
+      "BOE-A-1989-14441",
+      "title1",
+      "art-6",
+      "Artículo 6. Disposición de fondos."
     ]
   ],
   "chipre": [
@@ -607,6 +619,36 @@ window.BOE_SEARCH_SHARDS["ch"] = {
       "title1",
       "art-48",
       "Artículo 48. Derogación parcial de la Reglamentación Té"
+    ],
+    [
+      "BOE-A-1990-15104",
+      "title1",
+      "articulo-unico",
+      "Artículo único."
+    ],
+    [
+      "BOE-A-1990-15104",
+      "title2",
+      "art-1",
+      "Artículo 1."
+    ],
+    [
+      "BOE-A-1990-15104",
+      "title3",
+      "art-2",
+      "Artículo 2."
+    ],
+    [
+      "BOE-A-1990-15104",
+      "title4",
+      "art-3",
+      "Artículo 3. Manipulaciones permitidas."
+    ],
+    [
+      "BOE-A-1990-15104",
+      "title6",
+      "art-10",
+      "Artículo 10. Etiquetado y rotulación."
     ]
   ],
   "chafarinas": [
@@ -653,6 +695,12 @@ window.BOE_SEARCH_SHARDS["ch"] = {
       "title5",
       "art-354",
       "Artículo 354."
+    ],
+    [
+      "BOE-A-1990-15104",
+      "title3",
+      "art-2",
+      "Artículo 2."
     ]
   ],
   "charoladas": [
@@ -1365,6 +1413,30 @@ window.BOE_SEARCH_SHARDS["ch"] = {
       "title1",
       "art-45",
       "Artículo 45. Derogación parcial de la Reglamentación Té"
+    ]
+  ],
+  "choc": [
+    [
+      "BOE-A-1990-15104",
+      "title6",
+      "art-10",
+      "Artículo 10. Etiquetado y rotulación."
+    ]
+  ],
+  "choco": [
+    [
+      "BOE-A-1990-15104",
+      "title6",
+      "art-10",
+      "Artículo 10. Etiquetado y rotulación."
+    ]
+  ],
+  "chimeneas": [
+    [
+      "BOE-A-1982-28915",
+      "title3",
+      "art-17",
+      "Art. 17."
     ]
   ]
 };

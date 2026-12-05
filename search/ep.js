@@ -625,6 +625,18 @@ window.BOE_SEARCH_SHARDS["ep"] = {
       "title18",
       "art-31-4",
       "Artículo 31. Normas generales sobre las autorizaciones "
+    ],
+    [
+      "BOE-A-1997-11411",
+      "title1",
+      "art-4",
+      "Artículo 4. Deberes del personal controlador."
+    ],
+    [
+      "BOE-A-2007-18305",
+      "title2",
+      "art-13",
+      "Artículo 13. Contenido mínimo de las cuentas anuales re"
     ]
   ],
   "epigrafe": [
@@ -1107,6 +1119,12 @@ window.BOE_SEARCH_SHARDS["ep"] = {
       "title22",
       "art-38-3",
       "Artículo 38. Medidas relativas a las concesiones para r"
+    ],
+    [
+      "BOE-A-1997-11411",
+      "title1",
+      "art-4",
+      "Artículo 4. Deberes del personal controlador."
     ]
   ],
   "epocas": [
@@ -1479,6 +1497,12 @@ window.BOE_SEARCH_SHARDS["ep"] = {
       "title3",
       "art-27",
       "Artículo 27. Programa ICEX Internacionalización para em"
+    ],
+    [
+      "BOE-A-2024-25790",
+      "title4",
+      "art-10",
+      "Artículo 10. El Consejo Rector."
     ]
   ],
   "epizootica": [
@@ -1581,6 +1605,12 @@ window.BOE_SEARCH_SHARDS["ep"] = {
       "title9",
       "art-25",
       "Artículo 25. Utilización del sistema de aula virtual en"
+    ],
+    [
+      "BOE-A-1982-28915",
+      "title4",
+      "art-72",
+      "Art. 72."
     ]
   ],
   "epitome": [
@@ -1701,6 +1731,14 @@ window.BOE_SEARCH_SHARDS["ep"] = {
       "title5",
       "art-26",
       "Artículo 26. Medidas específicas que deben cumplir los "
+    ]
+  ],
+  "epifania": [
+    [
+      "BOE-A-1983-20906",
+      "title5",
+      "art-45",
+      "Art. 45."
     ]
   ]
 };

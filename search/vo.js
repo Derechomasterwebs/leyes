@@ -4179,6 +4179,24 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title3",
       "art-14",
       "Artículo 14. Composición de la Junta de Gobierno."
+    ],
+    [
+      "BOE-A-1991-25971",
+      "title1",
+      "art-4",
+      "Artículo 4."
+    ],
+    [
+      "BOE-A-2024-25790",
+      "title4",
+      "art-12",
+      "Artículo 12. Funcionamiento del Consejo Rector."
+    ],
+    [
+      "BOE-A-2024-25790",
+      "title4",
+      "art-14",
+      "Artículo 14. La Secretaría General y del Consejo."
     ]
   ],
   "vocales": [
@@ -8515,6 +8533,60 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title6",
       "art-46",
       "Artículo 46. Función arbitral"
+    ],
+    [
+      "BOE-A-2023-21845",
+      "title5",
+      "art-45",
+      "Artículo 45. Retraso, negativa y falta de localización "
+    ],
+    [
+      "BOE-A-2014-12652",
+      "title2",
+      "art-20",
+      "Artículo 20. Separación del servicio."
+    ],
+    [
+      "BOE-A-2014-12652",
+      "title2",
+      "art-21",
+      "Artículo 21. Resolución de compromiso."
+    ],
+    [
+      "BOE-A-2003-19458",
+      "title1",
+      "articulo-primero-opcion-para-la-cobertura-de-las-contingenci",
+      "Artículo primero. Opción para la cobertura de las conti"
+    ],
+    [
+      "BOE-A-2003-19458",
+      "title1",
+      "articulo-segundo-cotizacion",
+      "Artículo segundo. Cotización."
+    ],
+    [
+      "BOE-A-2003-19458",
+      "title1",
+      "articulo-tercero-contingencias-protegidas-y-prestaciones",
+      "Artículo tercero. Contingencias protegidas y prestacion"
+    ],
+    [
+      "BOE-A-2007-18305",
+      "title2",
+      "art-14",
+      "Artículo 14. Informe de auditoría."
+    ],
+    [
+      "BOE-A-2018-16673",
+      "title5",
+      "art-38",
+      "Artículo 38. Códigos de conducta."
+    ],
+    [
+      "BOE-A-2015-8563",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "voluntarias": [
@@ -8907,6 +8979,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title2",
       "art-33-bis",
       "Artículo 33 bis. Auditorías voluntarias."
+    ],
+    [
+      "BOE-A-2008-2595",
+      "title7",
+      "art-45",
+      "Artículo 45. Financiación."
     ]
   ],
   "votacion": [
@@ -10045,6 +10123,24 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title5",
       "art-99",
       "Artículo 99"
+    ],
+    [
+      "BOE-A-2023-21845",
+      "title6",
+      "art-55",
+      "Artículo 55. Funcionamiento."
+    ],
+    [
+      "BOE-A-1980-8650",
+      "title1",
+      "art-14",
+      "Artículo 14."
+    ],
+    [
+      "BOE-A-2023-22763",
+      "title6",
+      "art-142",
+      "Artículo 142. Política de implicación de las empresas d"
     ]
   ],
   "voten": [
@@ -10211,6 +10307,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title6",
       "art-43",
       "Artículo 43. Prescripción."
+    ],
+    [
+      "BOE-A-2018-16673",
+      "title9",
+      "art-78",
+      "Artículo 78. Prescripción de las sanciones."
     ]
   ],
   "votado": [
@@ -10933,6 +11035,18 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title6",
       "art-22",
       "Artículo 22. Régimen de voluntariado."
+    ],
+    [
+      "BOE-A-2015-7730",
+      "title1",
+      "art-7",
+      "Artículo 7. Derecho a la participación."
+    ],
+    [
+      "BOE-A-2015-7730",
+      "title1",
+      "art-7-quater",
+      "Artículo 7 quáter. Voluntariado en el ámbito de la prot"
     ]
   ],
   "vocalias": [
@@ -11271,6 +11385,30 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title1",
       "art-5",
       "Artículo 5. Mesa de Coordinación de Laboratorios de San"
+    ],
+    [
+      "BOE-A-2023-21845",
+      "title3",
+      "art-6",
+      "Artículo 6. Comité de Autorizaciones de Uso Terapéutico"
+    ],
+    [
+      "BOE-A-2008-2595",
+      "title5",
+      "art-16",
+      "Artículo 16. Composición del Consejo Rector."
+    ],
+    [
+      "BOE-A-2024-25205",
+      "title7",
+      "art-66",
+      "Artículo 66. Concesión."
+    ],
+    [
+      "BOE-A-2024-25205",
+      "title7",
+      "art-73",
+      "Artículo 73. Concesión."
     ]
   ],
   "vocabulario": [
@@ -11371,6 +11509,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title2",
       "art-25",
       "Artículo 25. Lenguas y culturas españolas."
+    ],
+    [
+      "BOE-A-2023-22763",
+      "title6",
+      "art-120",
+      "Artículo 120. Incentivos."
     ]
   ],
   "volcanicas": [
@@ -11693,6 +11837,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title7",
       "art-65",
       "Artículo 65."
+    ],
+    [
+      "BOE-A-2023-22764",
+      "title4",
+      "art-132",
+      "Artículo 132. Revisión de los límites por la CNMV."
     ]
   ],
   "voluntarios": [
@@ -11875,6 +12025,48 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title2",
       "art-2",
       "Artículo 2. Campo de aplicación."
+    ],
+    [
+      "BOE-A-2014-12652",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2014-12652",
+      "title2",
+      "art-21",
+      "Artículo 21. Resolución de compromiso."
+    ],
+    [
+      "BOE-A-2014-12652",
+      "title3",
+      "art-34",
+      "Artículo 34. Competencia sancionadora sobre los reservi"
+    ],
+    [
+      "BOE-A-2014-12652",
+      "title5",
+      "art-61",
+      "Artículo 61. Otros efectos del arresto."
+    ],
+    [
+      "BOE-A-2015-7730",
+      "title1",
+      "art-7-quater",
+      "Artículo 7 quáter. Voluntariado en el ámbito de la prot"
+    ],
+    [
+      "BOE-A-2015-7730",
+      "title2",
+      "art-17",
+      "Artículo 17. Los servicios de intervención y asistencia"
+    ],
+    [
+      "BOE-A-2018-16673",
+      "title5",
+      "art-35",
+      "Artículo 35. Cualificación del delegado de protección d"
     ]
   ],
   "volante": [
@@ -12241,6 +12433,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title3",
       "art-83",
       "Art. 83."
+    ],
+    [
+      "BOE-A-1982-28915",
+      "title3",
+      "art-14",
+      "Art. 14."
     ]
   ],
   "volcanologia": [
@@ -12877,6 +13075,42 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title43",
       "art-29-12",
       "Artículo 29. Seguimiento y control."
+    ],
+    [
+      "BOE-A-2013-13766",
+      "title4",
+      "art-11",
+      "Artículo 11. Planes de inversión y autorización del vol"
+    ],
+    [
+      "BOE-A-2023-22764",
+      "title4",
+      "art-78",
+      "Artículo 78. Requisitos de funcionamiento."
+    ],
+    [
+      "BOE-A-2023-22764",
+      "title4",
+      "art-130",
+      "Artículo 130. Aspectos generales de los límites de posi"
+    ],
+    [
+      "BOE-A-2023-22764",
+      "title4",
+      "art-131",
+      "Artículo 131. Límites de posición al volumen de una pos"
+    ],
+    [
+      "BOE-A-2023-22764",
+      "title4",
+      "art-140",
+      "Artículo 140. Obligaciones de información de las empres"
+    ],
+    [
+      "BOE-A-2015-1455",
+      "title3",
+      "art-53",
+      "Artículo 53. Riesgo de liquidez."
     ]
   ],
   "volatilidad": [
@@ -12927,6 +13161,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title9",
       "art-288",
       "Artículo 288. Infracciones por incumplimientos del Regl"
+    ],
+    [
+      "BOE-A-2023-22764",
+      "title4",
+      "art-86",
+      "Artículo 86. Mecanismos de gestión de volatilidad."
     ]
   ],
   "vocaciones": [
@@ -13109,6 +13349,18 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title1",
       "art-22",
       "Artículo 22. Constitución y régimen de acuerdos."
+    ],
+    [
+      "BOE-A-2023-21845",
+      "title3",
+      "art-6",
+      "Artículo 6. Comité de Autorizaciones de Uso Terapéutico"
+    ],
+    [
+      "BOE-A-2024-25205",
+      "title7",
+      "art-66",
+      "Artículo 66. Concesión."
     ]
   ],
   "voluminosos": [
@@ -13215,6 +13467,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title2",
       "art-5",
       "Artículo 5. Evaluación de la significatividad de los mó"
+    ],
+    [
+      "BOE-A-2024-25205",
+      "title2",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "votante": [
@@ -13337,6 +13595,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title4",
       "art-68",
       "Artículo 68 (1)."
+    ],
+    [
+      "BOE-A-2014-12652",
+      "title2",
+      "art-23",
+      "Artículo 23. Causas de extinción."
     ]
   ],
   "volanta": [
@@ -13561,6 +13825,36 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title6",
       "art-21",
       "Artículo 21. Manteca de palma."
+    ],
+    [
+      "BOE-A-2023-22763",
+      "title6",
+      "art-137",
+      "Artículo 137. Revisión de los mecanismos de vigilancia "
+    ]
+  ],
+  "volumetria": [
+    [
+      "BOE-A-1999-21567",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ]
+  ],
+  "voladizos": [
+    [
+      "BOE-A-2015-11723",
+      "title4",
+      "art-24",
+      "Artículo 24. Reglas específicas de las actuaciones sobr"
+    ]
+  ],
+  "volcanicos": [
+    [
+      "BOE-A-2015-7730",
+      "title2",
+      "art-15",
+      "Artículo 15. Tipos de Planes."
     ]
   ]
 };

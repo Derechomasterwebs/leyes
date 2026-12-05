@@ -775,6 +775,12 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title30",
       "art-29-7",
       "Artículo 29. Condiciones para admitir el deterioro temp"
+    ],
+    [
+      "BOE-A-2015-11162",
+      "title3",
+      "art-23",
+      "Artículo 23. Subdirección General de Sistemas Navales."
     ]
   ],
   "flote": [
@@ -1793,6 +1799,18 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title2",
       "art-4",
       "Artículo 4. Principios."
+    ],
+    [
+      "BOE-A-2015-10389",
+      "title4",
+      "art-23",
+      "Artículo 23. Situación de interés para la Seguridad Nac"
+    ],
+    [
+      "BOE-A-2023-22763",
+      "title5",
+      "art-105",
+      "Artículo 105. Políticas de remuneración."
     ]
   ],
   "flora": [
@@ -2059,6 +2077,12 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title16",
       "art-17-2",
       "Artículo 17. Registro de Zonas Protegidas y régimen de "
+    ],
+    [
+      "BOE-A-2015-11723",
+      "title2",
+      "art-3",
+      "Artículo 3. Principio de desarrollo territorial y urban"
     ]
   ],
   "flagrante": [
@@ -2193,6 +2217,12 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title4",
       "art-71",
       "Artículo 71"
+    ],
+    [
+      "BOE-A-2018-16673",
+      "title10",
+      "art-89",
+      "Artículo 89. Derecho a la intimidad frente al uso de di"
     ]
   ],
   "fluvial": [
@@ -2465,6 +2495,12 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title43",
       "art-42-9",
       "Artículo 42. Caudales preventivos."
+    ],
+    [
+      "BOE-A-1999-21567",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "flujo": [
@@ -2869,6 +2905,18 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title43",
       "art-21-12",
       "Artículo 21. Plantaciones en zona de policía de cauces."
+    ],
+    [
+      "BOE-A-2023-22764",
+      "title4",
+      "art-82",
+      "Artículo 82. Prevención de anomalías en las condiciones"
+    ],
+    [
+      "BOE-A-2015-12056",
+      "title8",
+      "art-59",
+      "Artículo 59. Competencias y deberes de la autoridad de "
     ]
   ],
   "fluviales": [
@@ -3693,6 +3741,18 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title2",
       "art-44",
       "Artículo 44. Realización de las pruebas analíticas para"
+    ],
+    [
+      "BOE-A-2008-2595",
+      "title3",
+      "art-8",
+      "Artículo 8. Objeto de la Agencia Estatal de Seguridad A"
+    ],
+    [
+      "BOE-A-2008-2595",
+      "title3",
+      "art-9",
+      "Artículo 9. Competencias."
     ]
   ],
   "flexibilizarse": [
@@ -3719,6 +3779,12 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title7",
       "art-114",
       "Artículo 114. Obligación de cuota de obra audiovisual e"
+    ],
+    [
+      "BOE-A-2007-19326",
+      "title7",
+      "art-24",
+      "Artículo 24. Tipos de oferta."
     ]
   ],
   "fluorados": [
@@ -4081,6 +4147,12 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title2",
       "art-35",
       "Artículo 35. Carácter y autorización de las ofertas."
+    ],
+    [
+      "BOE-A-2023-21476",
+      "title3",
+      "art-6",
+      "Artículo 6. Excepciones temporales al Reglamento Delega"
     ]
   ],
   "flexibilizaran": [
@@ -4545,6 +4617,30 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title5",
       "art-26",
       "Artículo 26. Medidas específicas que deben cumplir los "
+    ]
+  ],
+  "flexibilizadoras": [
+    [
+      "BOE-A-2007-19326",
+      "title5",
+      "art-18",
+      "Artículo 18. Proyectos educativos de los centros."
+    ]
+  ],
+  "fluencia": [
+    [
+      "BOE-A-2024-25205",
+      "title4",
+      "art-44",
+      "Artículo 44. Definición y clasificación."
+    ]
+  ],
+  "floti": [
+    [
+      "BOE-A-2019-4906",
+      "title1",
+      "art-4",
+      "Artículo 4. Acreditación de la vulnerabilidad o el ries"
     ]
   ]
 };

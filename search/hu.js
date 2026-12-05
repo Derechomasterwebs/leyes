@@ -8469,6 +8469,18 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title6",
       "art-26",
       "Artículo 26. Minarinas."
+    ],
+    [
+      "BOE-A-2003-8717",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-1983-20906",
+      "title3",
+      "art-34",
+      "Art. 34."
     ]
   ],
   "huida": [
@@ -8805,6 +8817,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title4",
       "art-11",
       "Artículo 11. Requisitos higiénico-sanitarios."
+    ],
+    [
+      "BOE-A-1982-28915",
+      "title3",
+      "art-17",
+      "Art. 17."
     ]
   ],
   "humanitaria": [
@@ -8981,6 +8999,24 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title6",
       "art-145",
       "Artículo 145. Concepto."
+    ],
+    [
+      "BOE-A-2009-2074",
+      "title6",
+      "art-93",
+      "Artículo 93. Misiones de paz, estabilidad, seguridad y "
+    ],
+    [
+      "BOE-A-2009-2074",
+      "title6",
+      "art-97",
+      "Artículo 97. Relaciones con organizaciones civiles."
+    ],
+    [
+      "BOE-A-2019-4906",
+      "title1",
+      "art-4",
+      "Artículo 4. Acreditación de la vulnerabilidad o el ries"
     ]
   ],
   "huelgas": [
@@ -9025,6 +9061,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title3",
       "art-103",
       "Artículo 103. Plazo para la ejecución de las actuacione"
+    ],
+    [
+      "BOE-A-2014-12652",
+      "title2",
+      "art-7",
+      "Artículo 7. Faltas graves."
     ]
   ],
   "humanitarias": [
@@ -9159,6 +9201,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title4",
       "art-38",
       "Artículo 38. Organizaciones No Gubernamentales para el "
+    ],
+    [
+      "BOE-A-2009-2074",
+      "title6",
+      "art-96",
+      "Artículo 96. Preparación y actuación en operaciones de "
     ]
   ],
   "huevos": [
@@ -9473,6 +9521,36 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title1",
       "art-2",
       "Artículo 2. Exenciones."
+    ],
+    [
+      "BOE-A-2009-2074",
+      "title5",
+      "art-56",
+      "Artículo 56. Responsabilidades penales graves en relaci"
+    ],
+    [
+      "BOE-A-2009-2074",
+      "title6",
+      "art-85",
+      "Artículo 85. Principio de humanidad."
+    ],
+    [
+      "BOE-A-2009-2074",
+      "title6",
+      "art-87",
+      "Artículo 87. Acciones distinguidas."
+    ],
+    [
+      "BOE-A-2009-2074",
+      "title6",
+      "art-106",
+      "Artículo 106. Deberes en relación con el Derecho Intern"
+    ],
+    [
+      "BOE-A-2009-2074",
+      "title6",
+      "art-114",
+      "Artículo 114. Medios y métodos de combate."
     ]
   ],
   "humanidad": [
@@ -9529,6 +9607,36 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title3",
       "art-11",
       "Artículo 11. Competencias."
+    ],
+    [
+      "BOE-A-2009-2074",
+      "title5",
+      "art-56",
+      "Artículo 56. Responsabilidades penales graves en relaci"
+    ],
+    [
+      "BOE-A-2009-2074",
+      "title6",
+      "art-85",
+      "Artículo 85. Principio de humanidad."
+    ],
+    [
+      "BOE-A-2009-2074",
+      "title6",
+      "art-95",
+      "Artículo 95. Adaptación a situaciones complejas."
+    ],
+    [
+      "BOE-A-2009-2074",
+      "title6",
+      "art-107",
+      "Artículo 107. Protección de heridos, enfermos, náufrago"
+    ],
+    [
+      "BOE-A-2009-2074",
+      "title6",
+      "art-110",
+      "Artículo 110. Trato a los prisioneros o detenidos."
     ]
   ],
   "humillen": [
@@ -9587,6 +9695,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title1",
       "art-1",
       "Artículo 1. Ampliación de la plantilla orgánica del Min"
+    ],
+    [
+      "BOE-A-1998-28994",
+      "title1",
+      "art-9",
+      "Artículo 9. Demarcaciones de los Juzgados Togados Milit"
     ]
   ],
   "humedales": [
@@ -10047,6 +10161,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title2",
       "art-4",
       "Artículo 4. Principios y fines de las enseñanzas artíst"
+    ],
+    [
+      "BOE-A-2009-2074",
+      "title3",
+      "art-25",
+      "Artículo 25. Formación."
     ]
   ],
   "humedas": [
@@ -10323,6 +10443,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title4",
       "art-21",
       "Artículo 21. Incorporación."
+    ],
+    [
+      "BOE-A-2024-25205",
+      "title8",
+      "art-83",
+      "Artículo 83. Regulación."
     ]
   ],
   "huertos": [
@@ -10559,6 +10685,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title3",
       "art-17",
       "Artículo 17. Ayuda extraordinaria para compensar la pér"
+    ],
+    [
+      "BOE-A-1998-28994",
+      "title1",
+      "art-8",
+      "Artículo 8. Demarcaciones de los Juzgados Togados Milit"
     ]
   ],
   "huella": [
@@ -10669,6 +10801,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title18",
       "art-38-2",
       "Artículo 38. Utilización con fines hidroeléctricos de i"
+    ],
+    [
+      "BOE-A-1982-28915",
+      "title3",
+      "art-15",
+      "Art. 15."
     ]
   ],
   "hurtados": [
@@ -10691,6 +10829,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title2",
       "art-7-bis",
       "Artículo 7 bis. Principios generales para la publicidad"
+    ],
+    [
+      "BOE-A-2009-2074",
+      "title6",
+      "art-112",
+      "Artículo 112. Protección de población especialmente vul"
     ]
   ],
   "hundimientos": [
@@ -10927,6 +11071,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title4",
       "art-65",
       "Art. 65. Clasificación."
+    ],
+    [
+      "BOE-A-2021-14318",
+      "title1",
+      "art-3",
+      "Artículo 3. Denominaciones y definiciones de los produc"
     ]
   ],
   "huyen": [

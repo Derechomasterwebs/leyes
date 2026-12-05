@@ -43,6 +43,12 @@ window.BOE_SEARCH_SHARDS["ou"] = {
       "title19",
       "art-51-2",
       "Artículo 51. Organización y procedimiento para hacer ef"
+    ],
+    [
+      "BOE-A-1998-28994",
+      "title1",
+      "art-10",
+      "Artículo 10. Demarcaciones de los Juzgados Togados Mili"
     ]
   ]
 };

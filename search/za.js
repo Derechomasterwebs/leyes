@@ -135,6 +135,12 @@ window.BOE_SEARCH_SHARDS["za"] = {
       "title26",
       "art-11-12",
       "Artículo 11. Asignación y reserva de recursos."
+    ],
+    [
+      "BOE-A-1998-28994",
+      "title1",
+      "art-9",
+      "Artículo 9. Demarcaciones de los Juzgados Togados Milit"
     ]
   ],
   "zanjas": [
@@ -247,6 +253,12 @@ window.BOE_SEARCH_SHARDS["za"] = {
       "title19",
       "art-38-4",
       "Artículo 38. Organización y procedimiento para hacer ef"
+    ],
+    [
+      "BOE-A-1998-28994",
+      "title1",
+      "art-10",
+      "Artículo 10. Demarcaciones de los Juzgados Togados Mili"
     ]
   ],
   "zafra": [

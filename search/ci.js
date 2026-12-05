@@ -3301,6 +3301,66 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title19",
       "art-63-4",
       "Artículo 63. Organización y procedimiento para hacer ef"
+    ],
+    [
+      "BOE-A-2009-2074",
+      "title6",
+      "art-103",
+      "Artículo 103. Apoyo a Fuerzas y Cuerpos de Seguridad."
+    ],
+    [
+      "BOE-A-2015-10389",
+      "title1",
+      "art-8",
+      "Artículo 8. Participación ciudadana en la Seguridad Nac"
+    ],
+    [
+      "BOE-A-2015-11723",
+      "title2",
+      "art-4",
+      "Artículo 4. Ordenación del territorio y ordenación urba"
+    ],
+    [
+      "BOE-A-2015-7730",
+      "title1",
+      "art-7-bis",
+      "Artículo 7 bis. Deber de colaboración."
+    ],
+    [
+      "BOE-A-2015-7730",
+      "title1",
+      "art-7-quater",
+      "Artículo 7 quáter. Voluntariado en el ámbito de la prot"
+    ],
+    [
+      "BOE-A-2015-7730",
+      "title2",
+      "art-16",
+      "Artículo 16. Definición."
+    ],
+    [
+      "BOE-A-1982-28915",
+      "title2",
+      "art-1",
+      "Art. 1."
+    ],
+    [
+      "BOE-A-1982-28915",
+      "title3",
+      "art-38",
+      "Art. 38."
+    ],
+    [
+      "BOE-A-1982-28915",
+      "title4",
+      "art-62",
+      "Art. 62."
+    ],
+    [
+      "BOE-A-1982-28915",
+      "title4",
+      "art-76",
+      "Art. 76."
     ]
   ],
   "ciudades": [
@@ -4669,6 +4729,30 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title34",
       "art-28-9",
       "Artículo 28. Excepciones a la aplicación del principio "
+    ],
+    [
+      "BOE-A-2015-11723",
+      "title3",
+      "art-5",
+      "Artículo 5. Derechos del ciudadano."
+    ],
+    [
+      "BOE-A-2015-11723",
+      "title3",
+      "art-6",
+      "Artículo 6. Deberes del ciudadano."
+    ],
+    [
+      "BOE-A-2005-12178",
+      "title1",
+      "art-2",
+      "Artículo 2. Funciones de las inspecciones generales."
+    ],
+    [
+      "BOE-A-1980-8650",
+      "title1",
+      "art-14",
+      "Artículo 14."
     ]
   ],
   "circunstancia": [
@@ -6835,6 +6919,30 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title18",
       "art-34-4",
       "Artículo 34. Condiciones específicas para el aprovecham"
+    ],
+    [
+      "BOE-A-2015-7730",
+      "title2",
+      "art-21",
+      "Artículo 21. Daños materiales."
+    ],
+    [
+      "BOE-A-2023-22764",
+      "title4",
+      "art-127",
+      "Artículo 127. Requisitos de organización y funcionamien"
+    ],
+    [
+      "BOE-A-2015-12056",
+      "title6",
+      "art-37",
+      "Artículo 37. Procedimiento para la exclusión, total o p"
+    ],
+    [
+      "BOE-A-2023-22763",
+      "title2",
+      "art-41",
+      "Artículo 41. Actuación transfronteriza en España de emp"
     ]
   ],
   "citados": [
@@ -9007,6 +9115,24 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title3",
       "art-38",
       "Art. 38. Identificación de mercancías peligrosas, marca"
+    ],
+    [
+      "BOE-A-1982-28915",
+      "title3",
+      "art-12",
+      "Art. 12."
+    ],
+    [
+      "BOE-A-2023-22763",
+      "title5",
+      "art-110",
+      "Artículo 110. Vigilancia de las políticas de remuneraci"
+    ],
+    [
+      "BOE-A-2023-22763",
+      "title5",
+      "art-111",
+      "Artículo 111. Informe anual de empresas de servicios de"
     ]
   ],
   "cincuenta": [
@@ -18975,6 +19101,18 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title3",
       "art-62",
       "Artículo 62. Formación básica en Arquitectura."
+    ],
+    [
+      "BOE-A-1996-750",
+      "title2",
+      "art-16",
+      "Artículo 16. Suspensión del curso del proceso."
+    ],
+    [
+      "BOE-A-2015-11162",
+      "title3",
+      "art-20",
+      "Artículo 20. Subdirección General de Sistemas Espaciale"
     ]
   ],
   "cierto": [
@@ -19193,6 +19331,24 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title4",
       "art-78",
       "Art. 78. Emergencias. Clase 6.2."
+    ],
+    [
+      "BOE-A-1982-28915",
+      "title4",
+      "art-72",
+      "Art. 72."
+    ],
+    [
+      "BOE-A-2023-22764",
+      "title2",
+      "art-9",
+      "Artículo 9. Documento de la emisión."
+    ],
+    [
+      "BOE-A-2023-22763",
+      "title6",
+      "art-132",
+      "Artículo 132. Revisión de los instrumentos financieros."
     ]
   ],
   "citara": [
@@ -19587,6 +19743,42 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title7",
       "art-79",
       "Artículo 79."
+    ],
+    [
+      "BOE-A-2009-2074",
+      "title6",
+      "art-106",
+      "Artículo 106. Deberes en relación con el Derecho Intern"
+    ],
+    [
+      "BOE-A-1982-28915",
+      "title4",
+      "art-59",
+      "Art. 59."
+    ],
+    [
+      "BOE-A-2024-25205",
+      "title2",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2023-22764",
+      "title3",
+      "art-70",
+      "Artículo 70. Responsabilidad del emisor, oferente o per"
+    ],
+    [
+      "BOE-A-2015-12056",
+      "title3",
+      "art-25",
+      "Artículo 25. Planes de resolución."
+    ],
+    [
+      "BOE-A-2018-16673",
+      "title4",
+      "art-20",
+      "Artículo 20. Sistemas de información crediticia."
     ]
   ],
   "circunscrita": [
@@ -19613,6 +19805,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title2",
       "art-51",
       "Artículo 51. Despido colectivo."
+    ],
+    [
+      "BOE-A-2007-19326",
+      "title10",
+      "art-47",
+      "Artículo 47. Red de centros de una misma titularidad."
     ]
   ],
   "ciclica": [
@@ -19657,6 +19855,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title2",
       "art-6",
       "Artículo 6. Modificación de la Ley 18/2014, de 15 de oc"
+    ],
+    [
+      "BOE-A-2013-13766",
+      "title3",
+      "art-8",
+      "Artículo 8. Tasa de retribución financiera del activo d"
     ]
   ],
   "citaciones": [
@@ -19863,6 +20067,18 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title6",
       "art-56",
       "Artículo 56. Especialidades en el supuesto de juicios r"
+    ],
+    [
+      "BOE-A-2024-25790",
+      "title4",
+      "art-14",
+      "Artículo 14. La Secretaría General y del Consejo."
+    ],
+    [
+      "BOE-A-1997-11411",
+      "title1",
+      "art-5",
+      "Artículo 5. Facultades del personal controlador."
     ]
   ],
   "ciencia": [
@@ -23125,6 +23341,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title6",
       "art-43",
       "Artículo 43. Organización territorial."
+    ],
+    [
+      "BOE-A-1995-26896",
+      "title3",
+      "art-29",
+      "Artículo 29. Procedimiento de cuantificación."
     ]
   ],
   "circunscripcion": [
@@ -23751,6 +23973,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "art-38",
       "Artículo 38."
+    ],
+    [
+      "BOE-A-1996-750",
+      "title8",
+      "art-51",
+      "Artículo 51. Solicitud del derecho."
     ]
   ],
   "civico": [
@@ -23801,6 +24029,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title4",
       "art-38",
       "Artículo 38. Organizaciones No Gubernamentales para el "
+    ],
+    [
+      "BOE-A-1983-20906",
+      "title5",
+      "art-45",
+      "Art. 45."
     ]
   ],
   "civica": [
@@ -24155,6 +24389,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title7",
       "art-67",
       "Artículo 67."
+    ],
+    [
+      "BOE-A-1982-28915",
+      "title4",
+      "art-76",
+      "Art. 76."
     ]
   ],
   "circular": [
@@ -25577,6 +25817,84 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title3",
       "art-18",
       "Artículo 18. De los Directores de Instrucción."
+    ],
+    [
+      "BOE-A-2013-13766",
+      "title8",
+      "art-25",
+      "Artículo 25. Obligaciones de información."
+    ],
+    [
+      "BOE-A-2005-12178",
+      "title5",
+      "art-13",
+      "Artículo 13. Información y colaboración."
+    ],
+    [
+      "BOE-A-1999-15848",
+      "title2",
+      "art-7",
+      "Artículo 7. Cumplimiento por el personal docente de las"
+    ],
+    [
+      "BOE-A-1997-11411",
+      "title1",
+      "art-4",
+      "Artículo 4. Deberes del personal controlador."
+    ],
+    [
+      "BOE-A-1997-11411",
+      "title2",
+      "art-25",
+      "Artículo 25. Comprobación material de la inversión."
+    ],
+    [
+      "BOE-A-1980-8650",
+      "title1",
+      "art-2",
+      "Artículo 2."
+    ],
+    [
+      "BOE-A-2023-22764",
+      "title4",
+      "art-153",
+      "Artículo 153. Reglamento interno de las entidades de co"
+    ],
+    [
+      "BOE-A-2023-22764",
+      "title4",
+      "art-161",
+      "Artículo 161. Funciones de dirección y administración d"
+    ],
+    [
+      "BOE-A-2023-22764",
+      "title4",
+      "art-166",
+      "Artículo 166. Procedimiento de actuación de la entidad "
+    ],
+    [
+      "BOE-A-2018-16673",
+      "title6",
+      "art-40",
+      "Artículo 40. Régimen de las transferencias internaciona"
+    ],
+    [
+      "BOE-A-2018-16673",
+      "title7",
+      "art-48",
+      "Artículo 48. La Presidencia de la Agencia Española de P"
+    ],
+    [
+      "BOE-A-2018-16673",
+      "title7",
+      "art-55",
+      "Artículo 55. Potestades de regulación. Circulares de la"
+    ],
+    [
+      "BOE-A-2018-16673",
+      "title7",
+      "art-57",
+      "Artículo 57. Autoridades autonómicas de protección de d"
     ]
   ],
   "cimentacion": [
@@ -25597,6 +25915,30 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title2",
       "art-15",
       "Artículo 15. Límite de edificación."
+    ],
+    [
+      "BOE-A-1999-21567",
+      "title2",
+      "art-3",
+      "Artículo 3. Requisitos básicos de la edificación."
+    ],
+    [
+      "BOE-A-1999-21567",
+      "title3",
+      "art-12",
+      "Artículo 12. El director de obra."
+    ],
+    [
+      "BOE-A-1999-21567",
+      "title4",
+      "art-17",
+      "Artículo 17. Responsabilidad civil de los agentes que i"
+    ],
+    [
+      "BOE-A-1999-21567",
+      "title4",
+      "art-19",
+      "Artículo 19. Garantías por daños materiales ocasionados"
     ]
   ],
   "citacion": [
@@ -26185,6 +26527,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "art-7",
       "Artículo 7. Transporte y eliminación de material de rie"
+    ],
+    [
+      "BOE-A-2024-25205",
+      "title4",
+      "art-51",
+      "Artículo 51. Cambios y modificaciones."
     ]
   ],
   "cinematograficas": [
@@ -26343,6 +26691,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "art-15",
       "Artículo 15. Ministerio de Cultura."
+    ],
+    [
+      "BOE-A-1982-28915",
+      "title4",
+      "art-62",
+      "Art. 62."
     ]
   ],
   "ciegos": [
@@ -26539,6 +26893,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title18",
       "art-48-5",
       "Artículo 48. Aprovechamientos geotérmicos para climatiz"
+    ],
+    [
+      "BOE-A-1982-28915",
+      "title3",
+      "art-14",
+      "Art. 14."
     ]
   ],
   "cigarrillos": [
@@ -27629,6 +27989,30 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title3",
       "art-60",
       "Artículo 60. Formación básica en Farmacia."
+    ],
+    [
+      "BOE-A-2007-19326",
+      "title5",
+      "art-17",
+      "Artículo 17. Orientación metodológica para el desarroll"
+    ],
+    [
+      "BOE-A-2015-11723",
+      "title3",
+      "art-13",
+      "Artículo 13. Contenido del derecho de propiedad del sue"
+    ],
+    [
+      "BOE-A-2015-11162",
+      "title2",
+      "art-7",
+      "Artículo 7. Finalidad y funciones."
+    ],
+    [
+      "BOE-A-2015-11162",
+      "title3",
+      "art-19",
+      "Artículo 19. Subdirección General de Coordinación y Pla"
     ]
   ],
   "cintas": [
@@ -28353,6 +28737,18 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "art-4",
       "Artículo 4. Configuración general de las pruebas."
+    ],
+    [
+      "BOE-A-2015-11162",
+      "title3",
+      "art-11",
+      "Artículo 11. Consejo Rector."
+    ],
+    [
+      "BOE-A-2015-11162",
+      "title3",
+      "art-12",
+      "Artículo 12. Competencias del Consejo Rector y de la co"
     ]
   ],
   "cierta": [
@@ -28529,6 +28925,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "art-12",
       "Artículo 12. Régimen de inspección."
+    ],
+    [
+      "BOE-A-2015-8563",
+      "title3",
+      "art-17",
+      "Artículo 17. Responsabilidad por las infracciones."
     ]
   ],
   "circos": [
@@ -28537,6 +28939,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title8",
       "art-91",
       "Artículo 91. Tipos impositivos reducidos."
+    ],
+    [
+      "BOE-A-1982-28915",
+      "title3",
+      "art-35",
+      "Art. 35."
     ]
   ],
   "ciclomotores": [
@@ -29043,6 +29451,24 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title22",
       "art-39-3",
       "Artículo 39. Limitaciones para aprovechamientos mineros"
+    ],
+    [
+      "BOE-A-1982-28915",
+      "title3",
+      "art-15",
+      "Art. 15."
+    ],
+    [
+      "BOE-A-1982-28915",
+      "title3",
+      "art-28",
+      "Art. 28."
+    ],
+    [
+      "BOE-A-1982-28915",
+      "title3",
+      "art-29",
+      "Art. 29."
     ]
   ],
   "circunstanciada": [
@@ -29153,6 +29579,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title2",
       "art-29",
       "Artículo 29. Procedimiento de recaudación de la Segurid"
+    ],
+    [
+      "BOE-A-1964-2140",
+      "title4",
+      "art-27",
+      "Artículo 27."
     ]
   ],
   "cincos": [
@@ -29517,6 +29949,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title3",
       "art-41",
       "Artículo 41. Ampliación de plazos para películas benefi"
+    ],
+    [
+      "BOE-A-1982-28915",
+      "title4",
+      "art-76",
+      "Art. 76."
     ]
   ],
   "circunscriban": [
@@ -30095,6 +30533,18 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "art-17",
       "Artículo 17. Etiquetado."
+    ],
+    [
+      "BOE-A-2023-20563",
+      "title1",
+      "art-4",
+      "Artículo 4. Etiquetado de los coadyuvantes tecnológicos"
+    ],
+    [
+      "BOE-A-2015-11723",
+      "title10",
+      "art-63",
+      "Artículo 63. Acción ante Tribunales ordinarios."
     ]
   ],
   "cisterna": [
@@ -30399,6 +30849,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title2",
       "art-13",
       "Art. 13. Solicitud de admisión-notificación."
+    ],
+    [
+      "BOE-A-1997-11411",
+      "title2",
+      "art-16",
+      "Artículo 16. Discrepancias."
     ]
   ],
   "cite": [
@@ -30721,6 +31177,18 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title4",
       "art-18",
       "Artículo 18. La Dirección de Ciberseguridad."
+    ],
+    [
+      "BOE-A-2015-10389",
+      "title1",
+      "art-10",
+      "Artículo 10. Ámbitos de especial interés de la Segurida"
+    ],
+    [
+      "BOE-A-2015-11162",
+      "title3",
+      "art-22",
+      "Artículo 22. Subdirección General de Sistemas Terrestre"
     ]
   ],
   "circulada": [
@@ -31011,6 +31479,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title3",
       "art-47",
       "Artículo 47. Formación en Odontología."
+    ],
+    [
+      "BOE-A-2015-11723",
+      "title3",
+      "art-13",
+      "Artículo 13. Contenido del derecho de propiedad del sue"
     ]
   ],
   "cin": [
@@ -31087,6 +31561,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title9",
       "art-25",
       "Artículo 25. Utilización del sistema de aula virtual en"
+    ],
+    [
+      "BOE-A-1983-20906",
+      "title3",
+      "art-30",
+      "Art. 30."
     ]
   ],
   "cic": [
@@ -31389,6 +31869,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title9",
       "art-42",
       "Artículo 42. Limitaciones a los usos en la zona de fluj"
+    ],
+    [
+      "BOE-A-2015-11723",
+      "title4",
+      "art-20",
+      "Artículo 20. Criterios básicos de utilización del suelo"
     ]
   ],
   "ciemat": [
@@ -31437,6 +31923,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title4",
       "art-47",
       "Art. 47. Grupos de compatibilidad."
+    ],
+    [
+      "BOE-A-1989-14441",
+      "title1",
+      "art-3",
+      "Artículo 3. Concesión de los ancitipos de Caja fija."
     ]
   ],
   "cil": [
@@ -31687,6 +32179,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title3",
       "art-34",
       "Artículo 34. Ciclistas, jugadores de baloncesto y demás"
+    ],
+    [
+      "BOE-A-1982-28915",
+      "title4",
+      "art-64",
+      "Art. 64."
     ]
   ],
   "circunstanciales": [
@@ -31769,6 +32267,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "art-7",
       "Artículo 7. Transporte y eliminación de material de rie"
+    ],
+    [
+      "BOE-A-2015-11723",
+      "title3",
+      "art-13",
+      "Artículo 13. Contenido del derecho de propiedad del sue"
     ]
   ],
   "citandoles": [
@@ -31863,6 +32367,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "art-4",
       "Artículo 4. Aportaciones para la financiación de actuac"
+    ],
+    [
+      "BOE-A-1983-20906",
+      "title3",
+      "art-14",
+      "Art. 14."
     ]
   ],
   "circunferencia": [
@@ -32229,6 +32739,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title3",
       "art-15",
       "Artículo 15. Establecimiento de los objetivos de estabi"
+    ],
+    [
+      "BOE-A-2015-1455",
+      "title3",
+      "art-61",
+      "Artículo 61. Fijación de los porcentajes de los colchon"
     ]
   ],
   "cistierna": [
@@ -32417,6 +32933,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title3",
       "art-33",
       "Artículo 33. Zona de limitación a la edificabilidad."
+    ],
+    [
+      "BOE-A-2015-11723",
+      "title4",
+      "art-21",
+      "Artículo 21. Situaciones básicas del suelo."
     ]
   ],
   "circunvalaciones": [
@@ -32631,6 +33153,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "art-7",
       "Artículo 7. Secretaría General de Telecomunicaciones, I"
+    ],
+    [
+      "BOE-A-2023-22765",
+      "title4",
+      "art-14",
+      "Artículo 14. Contenido de la revisión y evaluación supe"
     ]
   ],
   "cinturon": [
@@ -32807,6 +33335,22 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "art-35",
       "Artículo 35. Derogación parcial de las normas de calida"
+    ]
+  ],
+  "citandole": [
+    [
+      "BOE-A-2014-12652",
+      "title4",
+      "art-54",
+      "Artículo 54. Audiencia del expedientado y acuerdo de in"
+    ]
+  ],
+  "cinematografos": [
+    [
+      "BOE-A-1982-28915",
+      "title3",
+      "art-14",
+      "Art. 14."
     ]
   ]
 };

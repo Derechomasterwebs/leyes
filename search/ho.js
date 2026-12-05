@@ -85,6 +85,18 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title4",
       "art-17",
       "Artículo 17. La Dirección de Prestación de Infraestruct"
+    ],
+    [
+      "BOE-A-2021-14318",
+      "title1",
+      "art-8",
+      "Artículo 8. Prácticas prohibidas."
+    ],
+    [
+      "BOE-A-2023-22765",
+      "title3",
+      "art-3",
+      "Artículo 3. Cooperación con otras autoridades superviso"
     ]
   ],
   "horizonte": [
@@ -399,6 +411,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title43",
       "art-26-12",
       "Artículo 26. Concesiones para abastecimiento."
+    ],
+    [
+      "BOE-A-2024-25205",
+      "title6",
+      "art-61",
+      "Artículo 61. Informes."
     ]
   ],
   "homologaciones": [
@@ -1689,6 +1707,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title3",
       "art-17",
       "Artículo 17."
+    ],
+    [
+      "BOE-A-2024-25205",
+      "title7",
+      "art-73",
+      "Artículo 73. Concesión."
     ]
   ],
   "hospital": [
@@ -1769,6 +1793,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title3",
       "art-60",
       "Artículo 60. Formación básica en Farmacia."
+    ],
+    [
+      "BOE-A-2007-9692",
+      "title1",
+      "art-2",
+      "Artículo 2. Requisitos y procedimiento para el establec"
     ]
   ],
   "hora": [
@@ -3965,6 +3995,18 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title1",
       "art-28",
       "Artículo 28. Modificaciones de la Ley 39/1988, de 28 de"
+    ],
+    [
+      "BOE-A-2013-13766",
+      "title2",
+      "art-3",
+      "Artículo 3. Criterios generales de retribución de la ac"
+    ],
+    [
+      "BOE-A-1982-28915",
+      "title4",
+      "art-77",
+      "Art. 77."
     ]
   ],
   "homogeneo": [
@@ -4051,6 +4093,30 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title6",
       "art-24",
       "Artículo 24. Grasas anhidras."
+    ],
+    [
+      "BOE-A-2013-13766",
+      "title7",
+      "art-22",
+      "Artículo 22. Definiciones a efectos del incentivo a la "
+    ],
+    [
+      "BOE-A-2013-13766",
+      "title8",
+      "art-26",
+      "Artículo 26. Auditoría."
+    ],
+    [
+      "BOE-A-2015-11723",
+      "title7",
+      "art-37",
+      "Artículo 37. Valoración en el suelo urbanizado."
+    ],
+    [
+      "BOE-A-2023-14679",
+      "title6",
+      "art-17",
+      "Artículo 17. Integración de los planes."
     ]
   ],
   "homogeneidad": [
@@ -4335,6 +4401,30 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title15",
       "art-12-2",
       "Artículo 12. Asignación de recursos."
+    ],
+    [
+      "BOE-A-1996-750",
+      "title2",
+      "art-10",
+      "Artículo 10. Composición de las Comisiones de Asistenci"
+    ],
+    [
+      "BOE-A-2023-14679",
+      "title3",
+      "art-3",
+      "Artículo 3. Concepto."
+    ],
+    [
+      "BOE-A-2023-14679",
+      "title4",
+      "art-13",
+      "Artículo 13. Planes relativos a riesgos no incluidos en"
+    ],
+    [
+      "BOE-A-2015-1455",
+      "title4",
+      "art-79",
+      "Artículo 79. Establecimiento de referencias de supervis"
     ]
   ],
   "hombre": [
@@ -4493,6 +4583,18 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title1",
       "art-2",
       "Articulo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2014-12652",
+      "title2",
+      "art-6",
+      "Artículo 6. Faltas leves."
+    ],
+    [
+      "BOE-A-2008-2595",
+      "title5",
+      "art-13",
+      "Artículo 13. Órganos de gobierno."
     ]
   ],
   "homologado": [
@@ -5219,6 +5321,48 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title3",
       "art-14",
       "Artículo 14. Empleo."
+    ],
+    [
+      "BOE-A-2023-21845",
+      "title5",
+      "art-20",
+      "Artículo 20. Datos de localización."
+    ],
+    [
+      "BOE-A-1964-2140",
+      "title4",
+      "art-68",
+      "Artículo 68."
+    ],
+    [
+      "BOE-A-1982-28915",
+      "title4",
+      "art-62",
+      "Art. 62."
+    ],
+    [
+      "BOE-A-1982-28915",
+      "title4",
+      "art-70",
+      "Art. 70."
+    ],
+    [
+      "BOE-A-1982-28915",
+      "title4",
+      "art-79",
+      "Art. 79."
+    ],
+    [
+      "BOE-A-1982-28915",
+      "title4",
+      "art-81",
+      "Art. 81."
+    ],
+    [
+      "BOE-A-1999-15848",
+      "title2",
+      "art-8",
+      "Artículo 8. Compatibilidad de la actividad educativa co"
     ]
   ],
   "hoja": [
@@ -5731,6 +5875,78 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title3",
       "art-9",
       "Artículo 9. Bienes y servicios a disposición del públic"
+    ],
+    [
+      "BOE-A-2014-12652",
+      "title2",
+      "art-12",
+      "Artículo 12. Reprensión."
+    ],
+    [
+      "BOE-A-2014-12652",
+      "title4",
+      "art-59",
+      "Artículo 59. Resolución."
+    ],
+    [
+      "BOE-A-2014-12652",
+      "title5",
+      "art-64",
+      "Artículo 64. Anotación."
+    ],
+    [
+      "BOE-A-2013-13766",
+      "title3",
+      "art-6",
+      "Artículo 6. Retribución de una empresa transportista."
+    ],
+    [
+      "BOE-A-2013-13766",
+      "title8",
+      "art-25",
+      "Artículo 25. Obligaciones de información."
+    ],
+    [
+      "BOE-A-1999-21567",
+      "title4",
+      "art-20",
+      "Artículo 20. Requisitos para la escrituración e inscrip"
+    ],
+    [
+      "BOE-A-1964-2140",
+      "title4",
+      "art-28",
+      "Artículo 28."
+    ],
+    [
+      "BOE-A-1964-2140",
+      "title4",
+      "art-32",
+      "Artículo 32."
+    ],
+    [
+      "BOE-A-1964-2140",
+      "title4",
+      "art-35",
+      "Artículo 35."
+    ],
+    [
+      "BOE-A-1964-2140",
+      "title4",
+      "art-66",
+      "Artículo 66."
+    ],
+    [
+      "BOE-A-2015-11723",
+      "title8",
+      "art-48",
+      "Artículo 48. Supuestos indemnizatorios."
+    ],
+    [
+      "BOE-A-2024-25205",
+      "title5",
+      "art-54",
+      "Artículo 54. Registro."
     ]
   ],
   "horas": [
@@ -6995,6 +7211,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title2",
       "art-37",
       "Artículo 37. Prestación por maternidad en los Regímenes"
+    ],
+    [
+      "BOE-A-2023-20563",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "honor": [
@@ -7183,6 +7405,42 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title15",
       "art-21-11",
       "Artículo 21. Sistema Júcar."
+    ],
+    [
+      "BOE-A-2023-21845",
+      "title6",
+      "art-56",
+      "Artículo 56. Resoluciones de los procedimientos sancion"
+    ],
+    [
+      "BOE-A-2009-2074",
+      "title2",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2009-2074",
+      "title3",
+      "art-14",
+      "Artículo 14. Espíritu militar."
+    ],
+    [
+      "BOE-A-2009-2074",
+      "title3",
+      "art-16",
+      "Artículo 16. Cumplimiento del deber."
+    ],
+    [
+      "BOE-A-1964-2140",
+      "title4",
+      "art-94",
+      "Artículo 94."
+    ],
+    [
+      "BOE-A-2018-16673",
+      "title10",
+      "art-85",
+      "Artículo 85. Derecho de rectificación en Internet."
     ]
   ],
   "horario": [
@@ -8597,6 +8855,24 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title2",
       "art-37",
       "Artículo 37. Funciones de nivel superior."
+    ],
+    [
+      "BOE-A-2023-21845",
+      "title5",
+      "art-20",
+      "Artículo 20. Datos de localización."
+    ],
+    [
+      "BOE-A-2007-19326",
+      "title3",
+      "art-7",
+      "Artículo 7. Duración de los ciclos de enseñanza deporti"
+    ],
+    [
+      "BOE-A-1999-15848",
+      "title2",
+      "art-8",
+      "Artículo 8. Compatibilidad de la actividad educativa co"
     ]
   ],
   "hospitalizacion": [
@@ -8787,6 +9063,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title5",
       "art-17",
       "Artículo 17. La conservación de la documentación clínic"
+    ],
+    [
+      "BOE-A-2007-9692",
+      "title1",
+      "art-2",
+      "Artículo 2. Requisitos y procedimiento para el establec"
     ]
   ],
   "hospitalaria": [
@@ -8927,6 +9209,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title6",
       "art-63",
       "Artículo 63. Prestación farmacéutica."
+    ],
+    [
+      "BOE-A-2024-25205",
+      "title7",
+      "art-70",
+      "Artículo 70. Excepciones."
     ]
   ],
   "hospitalizado": [
@@ -9239,6 +9527,24 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title1",
       "art-5",
       "Artículo 5. Inclusión de nuevas instalaciones de transp"
+    ],
+    [
+      "BOE-A-2014-12652",
+      "title4",
+      "art-59",
+      "Artículo 59. Resolución."
+    ],
+    [
+      "BOE-A-1982-28915",
+      "title3",
+      "art-31",
+      "Art. 31."
+    ],
+    [
+      "BOE-A-2015-8563",
+      "title4",
+      "art-26",
+      "Artículo 26. Deber de información sobre el control ofic"
     ]
   ],
   "homogeneizar": [
@@ -9363,6 +9669,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title3",
       "art-13",
       "Artículo 13. Entorno profesional, laboral y deportivo d"
+    ],
+    [
+      "BOE-A-2015-11723",
+      "title2",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "hostales": [
@@ -9761,6 +10073,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title34",
       "art-28-9",
       "Artículo 28. Excepciones a la aplicación del principio "
+    ],
+    [
+      "BOE-A-1982-28915",
+      "title3",
+      "art-17",
+      "Art. 17."
     ]
   ],
   "honorabilidad": [
@@ -10189,6 +10507,102 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title4",
       "art-14-bis",
       "Artículo 14 bis. Responsable de la gestión económico-fi"
+    ],
+    [
+      "BOE-A-2023-22764",
+      "title4",
+      "art-89",
+      "Artículo 89. Requisitos para obtener la autorización."
+    ],
+    [
+      "BOE-A-2023-22764",
+      "title4",
+      "art-97",
+      "Artículo 97. Diversidad en la composición del órgano de"
+    ],
+    [
+      "BOE-A-2023-22764",
+      "title4",
+      "art-103",
+      "Artículo 103. Participaciones significativas en organis"
+    ],
+    [
+      "BOE-A-2023-22764",
+      "title4",
+      "art-154",
+      "Artículo 154. Consejo de Administración y alta direcció"
+    ],
+    [
+      "BOE-A-2023-22764",
+      "title4",
+      "art-155",
+      "Artículo 155. Accionistas y socios con participaciones "
+    ],
+    [
+      "BOE-A-2015-1455",
+      "title2",
+      "art-17",
+      "Artículo 17. Apertura de sucursales y prestación de ser"
+    ],
+    [
+      "BOE-A-2015-1455",
+      "title2",
+      "art-24",
+      "Artículo 24. Información que debe suministrar el adquir"
+    ],
+    [
+      "BOE-A-2015-1455",
+      "title2",
+      "art-25",
+      "Artículo 25. Evaluación de las adquisiciones propuestas"
+    ],
+    [
+      "BOE-A-2015-1455",
+      "title2",
+      "art-29",
+      "Artículo 29. Valoración de la idoneidad."
+    ],
+    [
+      "BOE-A-2015-1455",
+      "title2",
+      "art-30",
+      "Artículo 30. Requisitos de honorabilidad comercial y pr"
+    ],
+    [
+      "BOE-A-2023-22763",
+      "title1",
+      "art-15",
+      "Artículo 15. Inscripción en el registro de agentes."
+    ],
+    [
+      "BOE-A-2023-22763",
+      "title1",
+      "art-16",
+      "Artículo 16. Requisitos de los agentes."
+    ],
+    [
+      "BOE-A-2023-22763",
+      "title1",
+      "art-26",
+      "Artículo 26. Denegación de la autorización."
+    ],
+    [
+      "BOE-A-2023-22763",
+      "title1",
+      "art-28",
+      "Artículo 28. Autorización de empresas de servicios de i"
+    ],
+    [
+      "BOE-A-2023-22763",
+      "title4",
+      "art-55",
+      "Artículo 55. Requisitos de honorabilidad, honestidad e "
+    ],
+    [
+      "BOE-A-2023-22763",
+      "title7",
+      "art-154",
+      "Artículo 154. Requisitos relativos al órgano de adminis"
     ]
   ],
   "hospitalario": [
@@ -10377,6 +10791,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title3",
       "art-40",
       "Artículo 40. Formación específica en Medicina general."
+    ],
+    [
+      "BOE-A-2007-9692",
+      "title1",
+      "art-2",
+      "Artículo 2. Requisitos y procedimiento para el establec"
     ]
   ],
   "honorables": [
@@ -10801,6 +11221,36 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title43",
       "art-23-12",
       "Artículo 23. Actuaciones sujetas a declaración responsa"
+    ],
+    [
+      "BOE-A-2014-12652",
+      "title5",
+      "art-64",
+      "Artículo 64. Anotación."
+    ],
+    [
+      "BOE-A-1964-2140",
+      "title4",
+      "art-28",
+      "Artículo 28."
+    ],
+    [
+      "BOE-A-1964-2140",
+      "title4",
+      "art-93",
+      "Artículo 93."
+    ],
+    [
+      "BOE-A-2015-11723",
+      "title8",
+      "art-45",
+      "Artículo 45. Adquisición libre de cargas."
+    ],
+    [
+      "BOE-A-2024-25205",
+      "title6",
+      "art-58",
+      "Artículo 58. Condiciones del diario de operación."
     ]
   ],
   "hospitales": [
@@ -11025,6 +11475,30 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title3",
       "art-61",
       "Artículo 61. Ejercicio de las actividades profesionales"
+    ],
+    [
+      "BOE-A-2023-20563",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2007-9692",
+      "title1",
+      "art-2",
+      "Artículo 2. Requisitos y procedimiento para el establec"
+    ],
+    [
+      "BOE-A-1997-11411",
+      "title3",
+      "art-38",
+      "Artículo 38. Del control financiero de las Entidades ge"
+    ],
+    [
+      "BOE-A-2021-14318",
+      "title1",
+      "art-3",
+      "Artículo 3. Denominaciones y definiciones de los produc"
     ]
   ],
   "horizontal": [
@@ -11357,6 +11831,72 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title3",
       "art-31-bis",
       "Artículo 31 bis. El Economista Jefe/a."
+    ],
+    [
+      "BOE-A-2015-11723",
+      "title2",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2015-11723",
+      "title3",
+      "art-9",
+      "Artículo 9. Participación pública y privada en las actu"
+    ],
+    [
+      "BOE-A-2015-11723",
+      "title3",
+      "art-14",
+      "Artículo 14. Contenido del derecho de propiedad del sue"
+    ],
+    [
+      "BOE-A-2015-11723",
+      "title3",
+      "art-17",
+      "Artículo 17. Contenido del derecho de propiedad del sue"
+    ],
+    [
+      "BOE-A-2015-11723",
+      "title4",
+      "art-26",
+      "Artículo 26. Formación de fincas y parcelas, relación e"
+    ],
+    [
+      "BOE-A-2015-11723",
+      "title9",
+      "art-49",
+      "Artículo 49. Procedencia y alcance de la venta o sustit"
+    ],
+    [
+      "BOE-A-2015-11723",
+      "title9",
+      "art-54",
+      "Artículo 54. Transmisión, gravamen y extinción."
+    ],
+    [
+      "BOE-A-2015-11723",
+      "title10",
+      "art-65",
+      "Artículo 65. Actos inscribibles."
+    ],
+    [
+      "BOE-A-1982-28915",
+      "title3",
+      "art-32",
+      "Art. 32."
+    ],
+    [
+      "BOE-A-2015-8563",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2015-8563",
+      "title3",
+      "art-12",
+      "Artículo 12. Principios generales."
     ]
   ],
   "honorarios": [
@@ -11785,6 +12325,90 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title6",
       "art-46",
       "Artículo 46. Función arbitral"
+    ],
+    [
+      "BOE-A-1996-750",
+      "title1",
+      "art-6",
+      "Artículo 6. Contenido material del derecho."
+    ],
+    [
+      "BOE-A-1996-750",
+      "title2",
+      "art-18",
+      "Artículo 18. Efectos de la resolución."
+    ],
+    [
+      "BOE-A-1996-750",
+      "title2",
+      "art-19",
+      "Artículo 19. Revocación del derecho."
+    ],
+    [
+      "BOE-A-1996-750",
+      "title4",
+      "art-27",
+      "Artículo 27. Efectos del reconocimiento del derecho."
+    ],
+    [
+      "BOE-A-1996-750",
+      "title4",
+      "art-36",
+      "Artículo 36. Condena en costas."
+    ],
+    [
+      "BOE-A-1996-750",
+      "title6",
+      "art-42",
+      "Artículo 42. Correcciones disciplinarias."
+    ],
+    [
+      "BOE-A-1999-21567",
+      "title2",
+      "art-4",
+      "Artículo 4. Proyecto."
+    ],
+    [
+      "BOE-A-1999-21567",
+      "title4",
+      "art-19",
+      "Artículo 19. Garantías por daños materiales ocasionados"
+    ],
+    [
+      "BOE-A-2015-7730",
+      "title2",
+      "art-21",
+      "Artículo 21. Daños materiales."
+    ],
+    [
+      "BOE-A-2008-2595",
+      "title5",
+      "art-29",
+      "Artículo 29. Secretaría General."
+    ],
+    [
+      "BOE-A-2023-22764",
+      "title4",
+      "art-127",
+      "Artículo 127. Requisitos de organización y funcionamien"
+    ],
+    [
+      "BOE-A-2023-22763",
+      "title1",
+      "art-16",
+      "Artículo 16. Requisitos de los agentes."
+    ],
+    [
+      "BOE-A-2023-22763",
+      "title6",
+      "art-120",
+      "Artículo 120. Incentivos."
+    ],
+    [
+      "BOE-A-2023-22763",
+      "title6",
+      "art-121",
+      "Artículo 121. Incentivos respecto al asesoramiento inde"
     ]
   ],
   "homologadas": [
@@ -11903,6 +12527,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title1",
       "art-3",
       "Artículo 3. Requisitos de capacitación de los trabajado"
+    ],
+    [
+      "BOE-A-2007-19326",
+      "title8",
+      "art-33",
+      "Artículo 33. Acceso de los deportistas de alto rendimie"
     ]
   ],
   "hotelera": [
@@ -12071,6 +12701,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title7",
       "art-61",
       "Artículo 61. Defensa del honor y la dignidad de las víc"
+    ],
+    [
+      "BOE-A-2009-2074",
+      "title3",
+      "art-21",
+      "Artículo 21. Tradición militar en los Ejércitos."
     ]
   ],
   "hoteleras": [
@@ -12377,6 +13013,18 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title3",
       "art-18",
       "Artículo 18. Menús especiales y necesidades nutricional"
+    ],
+    [
+      "BOE-A-2023-21476",
+      "title2",
+      "art-4",
+      "Artículo 4. Excepciones temporales a determinadas dispo"
+    ],
+    [
+      "BOE-A-2023-21476",
+      "title2",
+      "art-5",
+      "Artículo 5. Excepciones temporales a determinadas dispo"
     ]
   ],
   "hospedaje": [
@@ -12585,6 +13233,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title6",
       "art-58",
       "Artículo 58. Competencias en el orden penal."
+    ],
+    [
+      "BOE-A-1996-750",
+      "title1",
+      "art-2",
+      "Artículo 2. Ambito personal de aplicación."
     ]
   ],
   "honores": [
@@ -12635,6 +13289,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title3",
       "art-40",
       "Artículo 40. Revisión de reconocimientos, honores y dis"
+    ],
+    [
+      "BOE-A-1964-2140",
+      "title4",
+      "art-66",
+      "Artículo 66."
     ]
   ],
   "horarias": [
@@ -12819,6 +13479,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title6",
       "art-55",
       "Artículo 55. Reconocimiento de la condición de víctima "
+    ],
+    [
+      "BOE-A-1964-2140",
+      "title4",
+      "art-66",
+      "Artículo 66."
     ]
   ],
   "honradez": [
@@ -12833,6 +13499,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title15",
       "art-60",
       "Artículo 60. Principios generales."
+    ],
+    [
+      "BOE-A-2009-2074",
+      "title2",
+      "art-5",
+      "Artículo 5. Actuación del militar como servidor público"
     ]
   ],
   "horizontales": [
@@ -12937,6 +13609,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title4",
       "art-19",
       "Artículo 19. Secretaría General."
+    ],
+    [
+      "BOE-A-1982-28915",
+      "title3",
+      "art-29",
+      "Art. 29."
     ]
   ],
   "honorario": [
@@ -12945,6 +13623,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title7",
       "art-79",
       "Artículo 79. Obligación de diligencia y transparencia."
+    ],
+    [
+      "BOE-A-2023-22763",
+      "title6",
+      "art-120",
+      "Artículo 120. Incentivos."
     ]
   ],
   "homologas": [
@@ -13051,6 +13735,24 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title9",
       "art-44",
       "Artículo 44. Municipios con riesgo de inundabilidad cuy"
+    ],
+    [
+      "BOE-A-1980-8650",
+      "title1",
+      "art-11",
+      "Artículo 11."
+    ],
+    [
+      "BOE-A-2023-22764",
+      "title4",
+      "art-126",
+      "Artículo 126. Negociación en un SMN o SOC sin consentim"
+    ],
+    [
+      "BOE-A-2023-22764",
+      "title4",
+      "art-128",
+      "Artículo 128. Mercado de PYME en expansión."
     ]
   ],
   "homologuen": [
@@ -13477,6 +14179,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title38",
       "art-30-9",
       "Artículo 30. Definición del Programa de medidas."
+    ],
+    [
+      "BOE-A-2023-22763",
+      "title5",
+      "art-104",
+      "Artículo 104. Tratamiento de los riesgos."
     ]
   ],
   "how": [
@@ -13591,6 +14299,18 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title5",
       "art-21",
       "Artículo 21. Funciones."
+    ],
+    [
+      "BOE-A-2015-11162",
+      "title2",
+      "art-7",
+      "Artículo 7. Finalidad y funciones."
+    ],
+    [
+      "BOE-A-1980-8650",
+      "title1",
+      "art-2",
+      "Artículo 2."
     ]
   ],
   "homologarse": [
@@ -13779,6 +14499,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title6",
       "art-143",
       "Artículo 143."
+    ],
+    [
+      "BOE-A-2023-22764",
+      "title4",
+      "art-85",
+      "Artículo 85. Variación mínima de cotización."
     ]
   ],
   "honorarias": [
@@ -13825,6 +14551,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title7",
       "art-67-ter",
       "Artículo 67 ter. Análisis nacional de riesgos."
+    ],
+    [
+      "BOE-A-2015-7730",
+      "title2",
+      "art-18",
+      "Artículo 18. El Centro Nacional de Seguimiento y Coordi"
     ]
   ],
   "homofobico": [
@@ -13853,6 +14585,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title1",
       "art-6",
       "Artículo 6. Principio de igualdad y no discriminación e"
+    ],
+    [
+      "BOE-A-2009-2074",
+      "title6",
+      "art-105",
+      "Artículo 105. Rescate de personal en territorio hostil."
     ]
   ],
   "hostiles": [
@@ -13921,6 +14659,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title1",
       "art-5",
       "Artículo 5. Protección del cliente de entidades de créd"
+    ],
+    [
+      "BOE-A-2023-22763",
+      "title6",
+      "art-120",
+      "Artículo 120. Incentivos."
     ]
   ],
   "homoge": [
@@ -14105,6 +14849,24 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title9",
       "art-293",
       "Artículo 293. Infracciones por incumplimiento de la obl"
+    ],
+    [
+      "BOE-A-2023-22764",
+      "title4",
+      "art-97",
+      "Artículo 97. Diversidad en la composición del órgano de"
+    ],
+    [
+      "BOE-A-2023-22763",
+      "title4",
+      "art-55",
+      "Artículo 55. Requisitos de honorabilidad, honestidad e "
+    ],
+    [
+      "BOE-A-2023-22763",
+      "title7",
+      "art-154",
+      "Artículo 154. Requisitos relativos al órgano de adminis"
     ]
   ],
   "hollin": [
@@ -14353,6 +15115,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title2",
       "art-4",
       "Artículo 4. Dignidad humana."
+    ],
+    [
+      "BOE-A-2009-2074",
+      "title6",
+      "art-113",
+      "Artículo 113. Protección de bienes culturales."
     ]
   ],
   "hormona": [
@@ -14585,6 +15353,14 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title1",
       "art-45",
       "Artículo 45. Derogación parcial de la Reglamentación Té"
+    ]
+  ],
+  "honrada": [
+    [
+      "BOE-A-2009-2074",
+      "title3",
+      "art-19",
+      "Artículo 19. Dedicación del militar."
     ]
   ]
 };

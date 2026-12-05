@@ -2009,6 +2009,12 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title3",
       "art-15",
       "Artículo 15."
+    ],
+    [
+      "BOE-A-1997-15810",
+      "title1",
+      "art-10",
+      "Artículo 10. Pensión de orfandad."
     ]
   ],
   "lugares": [
@@ -3865,6 +3871,18 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title3",
       "art-9",
       "Artículo 9. Requisitos y criterios para la programación"
+    ],
+    [
+      "BOE-A-1983-20906",
+      "title5",
+      "art-44",
+      "Art. 44."
+    ],
+    [
+      "BOE-A-1983-20906",
+      "title5",
+      "art-45",
+      "Art. 45."
     ]
   ],
   "lucrativos": [
@@ -4275,6 +4293,18 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title1",
       "art-6",
       "Artículo 6. Obligaciones de lectura de los equipos de c"
+    ],
+    [
+      "BOE-A-2023-22764",
+      "title3",
+      "art-68",
+      "Artículo 68. Excepción de todos los requisitos de infor"
+    ],
+    [
+      "BOE-A-2015-1455",
+      "title3",
+      "art-56",
+      "Artículo 56. Exposiciones frente al sector público."
     ]
   ],
   "luchar": [
@@ -4539,6 +4569,12 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title1",
       "art-24",
       "Artículo 24. Tasas por expedición de permisos de trabaj"
+    ],
+    [
+      "BOE-A-2015-11723",
+      "title3",
+      "art-18",
+      "Artículo 18. Deberes vinculados a la promoción de las a"
     ]
   ],
   "lubricantes": [
@@ -4647,6 +4683,12 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title19",
       "art-51-2",
       "Artículo 51. Organización y procedimiento para hacer ef"
+    ],
+    [
+      "BOE-A-1998-28994",
+      "title1",
+      "art-10",
+      "Artículo 10. Demarcaciones de los Juzgados Togados Mili"
     ]
   ],
   "luz": [
@@ -4835,6 +4877,30 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title1",
       "art-5",
       "Artículo 5. Procedimiento."
+    ],
+    [
+      "BOE-A-1982-28915",
+      "title3",
+      "art-14",
+      "Art. 14."
+    ],
+    [
+      "BOE-A-1982-28915",
+      "title3",
+      "art-15",
+      "Art. 15."
+    ],
+    [
+      "BOE-A-1982-28915",
+      "title3",
+      "art-30",
+      "Art. 30."
+    ],
+    [
+      "BOE-A-2021-14318",
+      "title1",
+      "art-6",
+      "Artículo 6. Obligaciones específicas en relación con lo"
     ]
   ],
   "lucrativas": [
@@ -4933,6 +4999,12 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title4",
       "art-142",
       "Artículo 142."
+    ],
+    [
+      "BOE-A-1982-28915",
+      "title2",
+      "art-1",
+      "Art. 1."
     ]
   ],
   "luminica": [
@@ -5071,6 +5143,30 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title22",
       "art-44-2",
       "Artículo 44. Medidas y normas a cumplir por las actuaci"
+    ],
+    [
+      "BOE-A-1982-28915",
+      "title3",
+      "art-12",
+      "Art. 12."
+    ],
+    [
+      "BOE-A-1982-28915",
+      "title3",
+      "art-15",
+      "Art. 15."
+    ],
+    [
+      "BOE-A-1982-28915",
+      "title3",
+      "art-20",
+      "Art. 20."
+    ],
+    [
+      "BOE-A-1982-28915",
+      "title4",
+      "art-81",
+      "Art. 81."
     ]
   ],
   "lucernarios": [
@@ -5201,6 +5297,12 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title4",
       "art-142",
       "Artículo 142."
+    ],
+    [
+      "BOE-A-1983-20906",
+      "title3",
+      "art-19",
+      "Art. 19."
     ]
   ],
   "lucros": [
@@ -5393,6 +5495,36 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title15",
       "art-13-10",
       "Artículo 13. Asignación de recursos para usos y demanda"
+    ]
+  ],
+  "lux": [
+    [
+      "BOE-A-1982-28915",
+      "title3",
+      "art-13",
+      "Art. 13."
+    ]
+  ],
+  "luminosidad": [
+    [
+      "BOE-A-1982-28915",
+      "title3",
+      "art-13",
+      "Art. 13."
+    ],
+    [
+      "BOE-A-1982-28915",
+      "title4",
+      "art-81",
+      "Art. 81."
+    ]
+  ],
+  "luto": [
+    [
+      "BOE-A-1982-28915",
+      "title4",
+      "art-72",
+      "Art. 72."
     ]
   ]
 };

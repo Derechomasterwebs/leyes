@@ -363,6 +363,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title1",
       "art-7",
       "Artículo 7. Secretaría General de Telecomunicaciones, I"
+    ],
+    [
+      "BOE-A-2024-25205",
+      "title11",
+      "art-110",
+      "Artículo 110. Registro de Transportistas de Materiales "
     ]
   ],
   "frente": [
@@ -1471,6 +1477,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title43",
       "art-22-12",
       "Artículo 22. Plantaciones de arbolado y otros cultivos "
+    ],
+    [
+      "BOE-A-2023-21845",
+      "title5",
+      "art-20",
+      "Artículo 20. Datos de localización."
     ]
   ],
   "fresco": [
@@ -2095,6 +2107,42 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title31",
       "art-50-3",
       "Artículo 50. Medidas relativas a los usos privativos po"
+    ],
+    [
+      "BOE-A-1982-28915",
+      "title3",
+      "art-12",
+      "Art. 12."
+    ],
+    [
+      "BOE-A-1982-28915",
+      "title3",
+      "art-15",
+      "Art. 15."
+    ],
+    [
+      "BOE-A-1982-28915",
+      "title3",
+      "art-26",
+      "Art. 26."
+    ],
+    [
+      "BOE-A-1982-28915",
+      "title3",
+      "art-27",
+      "Art. 27."
+    ],
+    [
+      "BOE-A-1982-28915",
+      "title3",
+      "art-28",
+      "Art. 28."
+    ],
+    [
+      "BOE-A-1997-15810",
+      "title1",
+      "art-7",
+      "Artículo 7. Cuantía de la pensión en los supuestos de j"
     ]
   ],
   "frescos": [
@@ -2181,6 +2229,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title1",
       "art-54",
       "Artículo 54. Derogación total de disposiciones."
+    ],
+    [
+      "BOE-A-2003-8717",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "frontera": [
@@ -3499,6 +3553,42 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title8",
       "art-96",
       "Artículo 96. Prevención del fraude y de otras conductas"
+    ],
+    [
+      "BOE-A-1996-750",
+      "title2",
+      "art-19",
+      "Artículo 19. Revocación del derecho."
+    ],
+    [
+      "BOE-A-2024-25790",
+      "title4",
+      "art-11",
+      "Artículo 11. Funciones del Consejo Rector."
+    ],
+    [
+      "BOE-A-2023-22763",
+      "title5",
+      "art-77",
+      "Artículo 77. Protección de los activos de la clientela."
+    ],
+    [
+      "BOE-A-2018-16673",
+      "title5",
+      "art-28",
+      "Artículo 28. Obligaciones generales del responsable y e"
+    ],
+    [
+      "BOE-A-2018-16673",
+      "title5",
+      "art-34",
+      "Artículo 34. Designación de un delegado de protección d"
+    ],
+    [
+      "BOE-A-2015-8563",
+      "title4",
+      "art-26",
+      "Artículo 26. Deber de información sobre el control ofic"
     ]
   ],
   "fracciones": [
@@ -3681,6 +3771,18 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title7",
       "art-28",
       "Artículo 28. Manipulaciones permitidas."
+    ],
+    [
+      "BOE-A-1990-15104",
+      "title3",
+      "art-2",
+      "Artículo 2."
+    ],
+    [
+      "BOE-A-1999-21567",
+      "title4",
+      "art-19",
+      "Artículo 19. Garantías por daños materiales ocasionados"
     ]
   ],
   "fraccionada": [
@@ -4633,6 +4735,18 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title2",
       "art-14",
       "Artículo 14. Efectos de la inscripción de las prohibici"
+    ],
+    [
+      "BOE-A-2023-22763",
+      "title1",
+      "art-14",
+      "Artículo 14. Contratación de agentes."
+    ],
+    [
+      "BOE-A-2015-8563",
+      "title4",
+      "art-25",
+      "Artículo 25. Colaboración y cooperación en el ejercicio"
     ]
   ],
   "frecuencia": [
@@ -5379,6 +5493,108 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title2",
       "art-12",
       "Artículo 12. Principio de libre prestación de servicios"
+    ],
+    [
+      "BOE-A-2023-21845",
+      "title3",
+      "art-9",
+      "Artículo 9. Resolución y notificación de la concesión o"
+    ],
+    [
+      "BOE-A-2023-14679",
+      "title2",
+      "art-2",
+      "Artículo 2. Catálogo de riesgos objeto de planificación"
+    ],
+    [
+      "BOE-A-2023-22764",
+      "title4",
+      "art-84",
+      "Artículo 84. Normas sobre comisiones y tarifas de los m"
+    ],
+    [
+      "BOE-A-2015-12056",
+      "title1",
+      "art-5",
+      "Artículo 5. Obligaciones, requisitos simplificados y ex"
+    ],
+    [
+      "BOE-A-2015-12056",
+      "title10",
+      "art-83",
+      "Artículo 83. Información de supervisión y publicación d"
+    ],
+    [
+      "BOE-A-2015-1455",
+      "title2",
+      "art-42",
+      "Artículo 42. Comité de riesgos."
+    ],
+    [
+      "BOE-A-2015-1455",
+      "title3",
+      "art-44",
+      "Artículo 44. Responsabilidad del consejo de administrac"
+    ],
+    [
+      "BOE-A-2015-1455",
+      "title4",
+      "art-76",
+      "Artículo 76. Contenido de la revisión y evaluación supe"
+    ],
+    [
+      "BOE-A-2015-1455",
+      "title4",
+      "art-93",
+      "Artículo 93. Información con relevancia prudencial de l"
+    ],
+    [
+      "BOE-A-2023-22763",
+      "title1",
+      "art-4",
+      "Artículo 4. Supuestos de no aplicación de los requisito"
+    ],
+    [
+      "BOE-A-2023-22763",
+      "title5",
+      "art-97",
+      "Artículo 97. Negociación algorítmica."
+    ],
+    [
+      "BOE-A-2023-22763",
+      "title5",
+      "art-98",
+      "Artículo 98. Negociación algorítmica como estrategia de"
+    ],
+    [
+      "BOE-A-2023-22763",
+      "title5",
+      "art-103",
+      "Artículo 103. Gestión del riesgo y comité de riesgos."
+    ],
+    [
+      "BOE-A-2023-22763",
+      "title6",
+      "art-113",
+      "Artículo 113. Criterios para determinar el tratamiento "
+    ],
+    [
+      "BOE-A-2023-22763",
+      "title6",
+      "art-122",
+      "Artículo 122. Incentivos en relación con el análisis."
+    ],
+    [
+      "BOE-A-2023-22765",
+      "title4",
+      "art-14",
+      "Artículo 14. Contenido de la revisión y evaluación supe"
+    ],
+    [
+      "BOE-A-2023-22765",
+      "title4",
+      "art-31",
+      "Artículo 31. Información sobre solvencia de las empresa"
     ]
   ],
   "frecuente": [
@@ -5589,6 +5805,18 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title1",
       "art-17",
       "Artículo 17. Régimen especial de bienes usados, objetos"
+    ],
+    [
+      "BOE-A-1997-11411",
+      "title2",
+      "art-17",
+      "Artículo 17. Régimen ordinario."
+    ],
+    [
+      "BOE-A-1989-14441",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación y Iímites."
     ]
   ],
   "frecuentes": [
@@ -5705,6 +5933,18 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title1",
       "art-9",
       "Artículo 9. Procedimiento simplificado de autorización "
+    ],
+    [
+      "BOE-A-2015-1455",
+      "title3",
+      "art-52",
+      "Artículo 52. Riesgo operacional."
+    ],
+    [
+      "BOE-A-2023-22763",
+      "title6",
+      "art-145",
+      "Artículo 145. Obligaciones en materia de costes y gasto"
     ]
   ],
   "francesa": [
@@ -6043,6 +6283,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title1",
       "art-17",
       "Artículo 17. Régimen especial de bienes usados, objetos"
+    ],
+    [
+      "BOE-A-1999-21567",
+      "title4",
+      "art-19",
+      "Artículo 19. Garantías por daños materiales ocasionados"
     ]
   ],
   "frio": [
@@ -6873,6 +7119,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title7",
       "art-28",
       "Artículo 28. Manipulaciones permitidas."
+    ],
+    [
+      "BOE-A-2021-14318",
+      "title1",
+      "art-3",
+      "Artículo 3. Denominaciones y definiciones de los produc"
     ]
   ],
   "fragmentacion": [
@@ -7255,6 +7507,18 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title1",
       "art-35",
       "Artículo 35. Derogación parcial de las normas de calida"
+    ],
+    [
+      "BOE-A-2023-21476",
+      "title2",
+      "art-4",
+      "Artículo 4. Excepciones temporales a determinadas dispo"
+    ],
+    [
+      "BOE-A-2023-21476",
+      "title2",
+      "art-5",
+      "Artículo 5. Excepciones temporales a determinadas dispo"
     ]
   ],
   "franqueados": [
@@ -9431,6 +9695,18 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title1",
       "art-19",
       "Artículo 19. Fraccionamiento del pago de las sanciones."
+    ],
+    [
+      "BOE-A-1999-21567",
+      "title4",
+      "art-19",
+      "Artículo 19. Garantías por daños materiales ocasionados"
+    ],
+    [
+      "BOE-A-1983-20906",
+      "title3",
+      "art-16",
+      "Art. 16."
     ]
   ],
   "francisco": [
@@ -9535,6 +9811,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title3",
       "art-48",
       "Artículo 48. Garantías en aplazamientos y fraccionamien"
+    ],
+    [
+      "BOE-A-2014-12652",
+      "title5",
+      "art-60",
+      "Artículo 60. Ejecutividad de las sanciones."
     ]
   ],
   "fraccionamientos": [
@@ -9645,6 +9927,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title5",
       "art-34",
       "Artículo 34. Adecuación de los procedimientos de contro"
+    ],
+    [
+      "BOE-A-2015-11723",
+      "title3",
+      "art-16",
+      "Artículo 16. Contenido del derecho de propiedad del sue"
     ]
   ],
   "fraudulento": [
@@ -9703,6 +9991,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title1",
       "articulo-decimoquinto-modificacion-de-la-ley-1-2000-de-7-de-",
       "Artículo decimoquinto. Modificación de la Ley 1/2000, d"
+    ],
+    [
+      "BOE-A-2009-2074",
+      "title7",
+      "art-117",
+      "Artículo 117. Valor de los trabajos técnicos."
     ]
   ],
   "framework": [
@@ -9813,6 +10107,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title4",
       "art-11",
       "Artículo 11. Requisitos higiénico-sanitarios."
+    ],
+    [
+      "BOE-A-1983-20906",
+      "title3",
+      "art-38",
+      "Art. 38."
     ]
   ],
   "frenado": [
@@ -9879,6 +10179,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title2",
       "art-3",
       "Art. 3. Definiciones."
+    ],
+    [
+      "BOE-A-2023-22763",
+      "title1",
+      "art-21",
+      "Artículo 21. Requisitos de autorización para las empres"
     ]
   ],
   "frenar": [
@@ -10041,6 +10347,18 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title3",
       "art-4",
       "Artículo 4. Grasas vegetales."
+    ],
+    [
+      "BOE-A-2009-2074",
+      "title5",
+      "art-62",
+      "Artículo 62. Toma de decisiones."
+    ],
+    [
+      "BOE-A-2021-14318",
+      "title1",
+      "art-9",
+      "Artículo 9. Control oficial, coordinación y régimen san"
     ]
   ],
   "fracturacion": [
@@ -10209,6 +10527,270 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title9",
       "art-253",
       "Artículo 253. Cooperación con las autoridades de resolu"
+    ],
+    [
+      "BOE-A-2015-12056",
+      "title1",
+      "art-6",
+      "Artículo 6. Valoración de entidades."
+    ],
+    [
+      "BOE-A-2015-12056",
+      "title1",
+      "art-8",
+      "Artículo 8. Valoración provisional."
+    ],
+    [
+      "BOE-A-2015-12056",
+      "title1",
+      "art-9",
+      "Artículo 9. Valoración definitiva a posteriori."
+    ],
+    [
+      "BOE-A-2015-12056",
+      "title1",
+      "art-10",
+      "Artículo 10. Valoración de la diferencia en el trato."
+    ],
+    [
+      "BOE-A-2015-12056",
+      "title3",
+      "art-25",
+      "Artículo 25. Planes de resolución."
+    ],
+    [
+      "BOE-A-2015-12056",
+      "title3",
+      "art-26",
+      "Artículo 26. Planes de resolución de grupos."
+    ],
+    [
+      "BOE-A-2015-12056",
+      "title3",
+      "art-27",
+      "Artículo 27. Transmisión de información entre autoridad"
+    ],
+    [
+      "BOE-A-2015-12056",
+      "title4",
+      "art-31",
+      "Artículo 31. Requisitos de notificación."
+    ],
+    [
+      "BOE-A-2015-12056",
+      "title4",
+      "art-32",
+      "Artículo 32. Obligaciones de información del FROB."
+    ],
+    [
+      "BOE-A-2015-12056",
+      "title4",
+      "art-33",
+      "Artículo 33. Sustitución del órgano de administración y"
+    ],
+    [
+      "BOE-A-2015-12056",
+      "title5",
+      "art-35",
+      "Artículo 35. Funcionamiento de la entidad puente."
+    ],
+    [
+      "BOE-A-2015-12056",
+      "title5",
+      "art-36",
+      "Artículo 36. Funcionamiento de la sociedad de gestión d"
+    ],
+    [
+      "BOE-A-2015-12056",
+      "title6",
+      "art-37",
+      "Artículo 37. Procedimiento para la exclusión, total o p"
+    ],
+    [
+      "BOE-A-2015-12056",
+      "title6",
+      "art-43",
+      "Artículo 43. Valor de los pasivos surgidos de derivados"
+    ],
+    [
+      "BOE-A-2015-12056",
+      "title6",
+      "art-44",
+      "Artículo 44. Plan de reorganización de actividades."
+    ],
+    [
+      "BOE-A-2015-12056",
+      "title6",
+      "art-45",
+      "Artículo 45. Contenido y ejecución del plan de reorgani"
+    ],
+    [
+      "BOE-A-2015-12056",
+      "title6",
+      "art-46",
+      "Artículo 46. Conversión y amortización de los instrumen"
+    ],
+    [
+      "BOE-A-2015-12056",
+      "title6",
+      "art-47",
+      "Artículo 47. Requisitos de notificación y consulta en l"
+    ],
+    [
+      "BOE-A-2015-12056",
+      "title7",
+      "art-48",
+      "Artículo 48. Fondo de Resolución Nacional."
+    ],
+    [
+      "BOE-A-2015-12056",
+      "title7",
+      "art-49",
+      "Artículo 49. Determinación de las contribuciones anuale"
+    ],
+    [
+      "BOE-A-2015-12056",
+      "title7",
+      "art-50",
+      "Artículo 50. Contribuciones extraordinarias."
+    ],
+    [
+      "BOE-A-2015-12056",
+      "title7",
+      "art-51",
+      "Artículo 51. Préstamos entre mecanismos de financiación"
+    ],
+    [
+      "BOE-A-2015-12056",
+      "title7",
+      "art-52",
+      "Artículo 52. Mutualización de los mecanismos nacionales"
+    ],
+    [
+      "BOE-A-2015-12056",
+      "title7",
+      "art-54",
+      "Artículo 54. Efectividad de las acciones de resolución "
+    ],
+    [
+      "BOE-A-2015-12056",
+      "title7",
+      "art-55",
+      "Artículo 55. Restricciones en la ejecución de las garan"
+    ],
+    [
+      "BOE-A-2015-12056",
+      "title8",
+      "art-57",
+      "Artículo 57. Colegios de autoridades de resolución."
+    ],
+    [
+      "BOE-A-2015-12056",
+      "title8",
+      "art-58",
+      "Artículo 58. Composición de los colegios de autoridades"
+    ],
+    [
+      "BOE-A-2015-12056",
+      "title8",
+      "art-59",
+      "Artículo 59. Competencias y deberes de la autoridad de "
+    ],
+    [
+      "BOE-A-2015-12056",
+      "title8",
+      "art-60",
+      "Artículo 60. Exención de la obligación de constituir un"
+    ],
+    [
+      "BOE-A-2015-12056",
+      "title8",
+      "art-61",
+      "Artículo 61. Colegios de autoridades de resolución euro"
+    ],
+    [
+      "BOE-A-2015-12056",
+      "title8",
+      "art-62",
+      "Artículo 62. Resolución de filiales que formen parte de"
+    ],
+    [
+      "BOE-A-2015-12056",
+      "title8",
+      "art-63",
+      "Artículo 63. Resolución de grupo."
+    ],
+    [
+      "BOE-A-2015-12056",
+      "title9",
+      "art-64",
+      "Artículo 64. Acuerdos con terceros países."
+    ],
+    [
+      "BOE-A-2015-12056",
+      "title9",
+      "art-65",
+      "Artículo 65. Reconocimiento y ejecución de los procedim"
+    ],
+    [
+      "BOE-A-2015-12056",
+      "title9",
+      "art-66",
+      "Artículo 66. Derecho a rehusar el reconocimiento o la e"
+    ],
+    [
+      "BOE-A-2015-12056",
+      "title9",
+      "art-67",
+      "Artículo 67. Resolución de sucursales de entidades de t"
+    ],
+    [
+      "BOE-A-2015-12056",
+      "title10",
+      "art-70",
+      "Artículo 70. Determinación del requerimiento mínimo de "
+    ],
+    [
+      "BOE-A-2015-12056",
+      "title10",
+      "art-71",
+      "Artículo 71. Determinación del requerimiento mínimo de "
+    ],
+    [
+      "BOE-A-2015-12056",
+      "title10",
+      "art-78",
+      "Artículo 78. Adopción del requerimiento de subordinació"
+    ],
+    [
+      "BOE-A-2015-12056",
+      "title10",
+      "art-79",
+      "Artículo 79. Aplicación del requerimiento mínimo de fon"
+    ],
+    [
+      "BOE-A-2015-12056",
+      "title10",
+      "art-80",
+      "Artículo 80. Aplicación del requerimiento mínimo de fon"
+    ],
+    [
+      "BOE-A-2015-12056",
+      "title10",
+      "art-81",
+      "Artículo 81. Exención aplicable a un organismo central "
+    ],
+    [
+      "BOE-A-2015-12056",
+      "title10",
+      "art-82",
+      "Artículo 82. Procedimiento para determinar el requerimi"
+    ],
+    [
+      "BOE-A-2015-12056",
+      "title10",
+      "art-83",
+      "Artículo 83. Información de supervisión y publicación d"
     ]
   ],
   "frescas": [
@@ -10345,6 +10927,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title7",
       "art-166",
       "Artículo 166. Principios básicos."
+    ],
+    [
+      "BOE-A-1999-21567",
+      "title4",
+      "art-19",
+      "Artículo 19. Garantías por daños materiales ocasionados"
     ]
   ],
   "fruncirse": [
@@ -10541,6 +11129,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title7",
       "art-130",
       "Artículo 130. Telepromoción."
+    ],
+    [
+      "BOE-A-1982-28915",
+      "title4",
+      "art-59",
+      "Art. 59."
     ]
   ],
   "fringilidas": [
@@ -11007,6 +11601,22 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title1",
       "art-35",
       "Artículo 35. Derogación parcial de las normas de calida"
+    ]
+  ],
+  "fructosa": [
+    [
+      "BOE-A-1990-15104",
+      "title4",
+      "art-3",
+      "Artículo 3. Manipulaciones permitidas."
+    ]
+  ],
+  "frri": [
+    [
+      "BOE-A-2013-13766",
+      "title4",
+      "art-11",
+      "Artículo 11. Planes de inversión y autorización del vol"
     ]
   ]
 };

@@ -4347,6 +4347,24 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title43",
       "art-22-12",
       "Artículo 22. Plantaciones de arbolado y otros cultivos "
+    ],
+    [
+      "BOE-A-2024-25205",
+      "title3",
+      "art-35",
+      "Artículo 35. Titularidad de la autorización."
+    ],
+    [
+      "BOE-A-2015-12056",
+      "title2",
+      "art-17",
+      "Artículo 17. Autorización de la propuesta de acuerdo de"
+    ],
+    [
+      "BOE-A-1989-14441",
+      "title1",
+      "art-7",
+      "Artículo 7. Reposición de fondos e imputación del gasto"
     ]
   ],
   "autonomica": [
@@ -14913,6 +14931,42 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "art-1",
       "Artículo 1."
+    ],
+    [
+      "BOE-A-1996-750",
+      "title1",
+      "art-6",
+      "Artículo 6. Contenido material del derecho."
+    ],
+    [
+      "BOE-A-1996-750",
+      "title3",
+      "art-22",
+      "Artículo 22. Gestión colegial de los servicios de asist"
+    ],
+    [
+      "BOE-A-2014-12652",
+      "title2",
+      "art-7",
+      "Artículo 7. Faltas graves."
+    ],
+    [
+      "BOE-A-2014-12652",
+      "title2",
+      "art-8",
+      "Artículo 8. Faltas muy graves."
+    ],
+    [
+      "BOE-A-2003-19458",
+      "title1",
+      "articulo-quinto-condiciones-de-acceso-a-las-prestaciones",
+      "Artículo quinto. Condiciones de acceso a las prestacion"
+    ],
+    [
+      "BOE-A-1982-28915",
+      "title4",
+      "art-59",
+      "Art. 59."
     ]
   ],
   "autorizados": [
@@ -17963,6 +18017,48 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "art-17",
       "Artículo 17. Régimen especial de bienes usados, objetos"
+    ],
+    [
+      "BOE-A-2014-12652",
+      "title2",
+      "art-6",
+      "Artículo 6. Faltas leves."
+    ],
+    [
+      "BOE-A-2014-12652",
+      "title2",
+      "art-7",
+      "Artículo 7. Faltas graves."
+    ],
+    [
+      "BOE-A-1999-21567",
+      "title3",
+      "art-10",
+      "Artículo 10. El proyectista."
+    ],
+    [
+      "BOE-A-1999-21567",
+      "title3",
+      "art-14",
+      "Artículo 14. Las entidades y los laboratorios de contro"
+    ],
+    [
+      "BOE-A-2015-7730",
+      "title6",
+      "art-44",
+      "Artículo 44. Sujetos responsables."
+    ],
+    [
+      "BOE-A-1982-28915",
+      "title4",
+      "art-55",
+      "Art. 55."
+    ],
+    [
+      "BOE-A-2024-25205",
+      "title12",
+      "art-124",
+      "Artículo 124. Actas de inspección."
     ]
   ],
   "auxilios": [
@@ -18217,6 +18313,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title2",
       "art-37",
       "Artículo 37. Funciones de nivel superior."
+    ],
+    [
+      "BOE-A-1982-28915",
+      "title3",
+      "art-11",
+      "Art. 11."
     ]
   ],
   "autonomo": [
@@ -20095,6 +20197,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title7",
       "art-65",
       "Artículo 65. Convenios con otras Comunidades Autónomas."
+    ],
+    [
+      "BOE-A-2015-7730",
+      "title2",
+      "art-26",
+      "Artículo 26. Evaluación e inspección."
     ]
   ],
   "autoempleo": [
@@ -21023,6 +21131,66 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title6",
       "art-18",
       "Artículo 18. Comité sobre acceso y utilización de los r"
+    ],
+    [
+      "BOE-A-2015-11723",
+      "title10",
+      "art-58",
+      "Artículo 58. Administración demandada en subrogación."
+    ],
+    [
+      "BOE-A-2015-7730",
+      "title2",
+      "art-15",
+      "Artículo 15. Tipos de Planes."
+    ],
+    [
+      "BOE-A-2015-7730",
+      "title2",
+      "art-30",
+      "Artículo 30. Efectos."
+    ],
+    [
+      "BOE-A-2023-14679",
+      "title4",
+      "art-11",
+      "Artículo 11. Planes especiales."
+    ],
+    [
+      "BOE-A-2023-14679",
+      "title5",
+      "art-14",
+      "Artículo 14. Aprobación de los planes de protección civ"
+    ],
+    [
+      "BOE-A-2023-14679",
+      "title5",
+      "art-15",
+      "Artículo 15. Registro de planes."
+    ],
+    [
+      "BOE-A-2023-14679",
+      "title6",
+      "art-17",
+      "Artículo 17. Integración de los planes."
+    ],
+    [
+      "BOE-A-1980-8650",
+      "title1",
+      "art-11",
+      "Artículo 11."
+    ],
+    [
+      "BOE-A-2023-22765",
+      "title3",
+      "art-5",
+      "Artículo 5. Cooperación con otras autoridades nacionale"
+    ],
+    [
+      "BOE-A-2015-8563",
+      "title4",
+      "art-26",
+      "Artículo 26. Deber de información sobre el control ofic"
     ]
   ],
   "autocontrol": [
@@ -21127,6 +21295,36 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title4",
       "art-22",
       "Artículo 22. Requisitos y obligaciones de los operadore"
+    ],
+    [
+      "BOE-A-2015-8563",
+      "title2",
+      "art-5",
+      "Artículo 5. La calidad alimentaria y su control."
+    ],
+    [
+      "BOE-A-2015-8563",
+      "title2",
+      "art-10",
+      "Artículo 10. Autocontrol y trazabilidad."
+    ],
+    [
+      "BOE-A-2015-8563",
+      "title2",
+      "art-11",
+      "Artículo 11. Comprobación del autocontrol del operador "
+    ],
+    [
+      "BOE-A-2015-8563",
+      "title4",
+      "art-25",
+      "Artículo 25. Colaboración y cooperación en el ejercicio"
+    ],
+    [
+      "BOE-A-2015-8563",
+      "title4",
+      "art-26",
+      "Artículo 26. Deber de información sobre el control ofic"
     ]
   ],
   "automatico": [
@@ -21495,6 +21693,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title3",
       "art-54",
       "Artículo 54. Modalidades de reconocimiento de los títul"
+    ],
+    [
+      "BOE-A-1997-11411",
+      "title2",
+      "art-8",
+      "Artículo 8. Competencias."
+    ],
+    [
+      "BOE-A-2023-22763",
+      "title6",
+      "art-144",
+      "Artículo 144. Información en formato electrónico."
     ]
   ],
   "auditoria": [
@@ -25117,6 +25327,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title6",
       "art-57",
       "Artículo 57. Pérdida de la competencia objetiva cuando "
+    ],
+    [
+      "BOE-A-1996-750",
+      "title1",
+      "art-7",
+      "Artículo 7. Extensión temporal."
     ]
   ],
   "auto": [
@@ -27697,6 +27913,30 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "art-27",
       "Artículo 27."
+    ],
+    [
+      "BOE-A-2015-11723",
+      "title4",
+      "art-26",
+      "Artículo 26. Formación de fincas y parcelas, relación e"
+    ],
+    [
+      "BOE-A-1980-8650",
+      "title1",
+      "art-15",
+      "Artículo 15."
+    ],
+    [
+      "BOE-A-2024-25205",
+      "title2",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2024-25205",
+      "title2",
+      "art-10",
+      "Artículo 10. Concesión de autorizaciones por el Ministe"
     ]
   ],
   "autoexclusion": [
@@ -28349,6 +28589,54 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title3",
       "art-31",
       "Artículo 31. Departamento de Control Interno."
+    ],
+    [
+      "BOE-A-1991-25971",
+      "title1",
+      "art-4",
+      "Artículo 4."
+    ],
+    [
+      "BOE-A-2005-12178",
+      "title1",
+      "art-2",
+      "Artículo 2. Funciones de las inspecciones generales."
+    ],
+    [
+      "BOE-A-2005-12178",
+      "title4",
+      "art-9",
+      "Artículo 9. Metodología y técnicas de actuación."
+    ],
+    [
+      "BOE-A-1997-11411",
+      "title2",
+      "art-28",
+      "Artículo 28. De la intervención material del pago, obje"
+    ],
+    [
+      "BOE-A-1997-11411",
+      "title3",
+      "art-32",
+      "Artículo 32. Formas de ejercicio."
+    ],
+    [
+      "BOE-A-1997-11411",
+      "title3",
+      "art-33",
+      "Artículo 33. Iniciación de actuaciones."
+    ],
+    [
+      "BOE-A-2023-22764",
+      "title4",
+      "art-157",
+      "Artículo 157. Auditorías independientes."
+    ],
+    [
+      "BOE-A-2023-22763",
+      "title1",
+      "art-17",
+      "Artículo 17. Régimen de la representación."
     ]
   ],
   "automaticos": [
@@ -28465,6 +28753,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title28",
       "art-10-6",
       "Artículo 10. Cumplimiento del régimen de caudales ecoló"
+    ],
+    [
+      "BOE-A-1982-28915",
+      "title3",
+      "art-15",
+      "Art. 15."
+    ],
+    [
+      "BOE-A-2024-25205",
+      "title4",
+      "art-49",
+      "Artículo 49. Solicitud de autorización de funcionamient"
     ]
   ],
   "audiovisual": [
@@ -29495,6 +29795,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title6",
       "art-65",
       "Artículo 65. Adhesión a las plataformas de la Administr"
+    ],
+    [
+      "BOE-A-2023-22763",
+      "title5",
+      "art-85",
+      "Artículo 85. Medidas de organización interna en materia"
+    ],
+    [
+      "BOE-A-2023-22763",
+      "title7",
+      "art-156",
+      "Artículo 156. Requisitos de organización para asegurar "
     ]
   ],
   "aulas": [
@@ -29629,6 +29941,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title8",
       "art-99",
       "Artículo 99. Inspección de los centros de formación mar"
+    ],
+    [
+      "BOE-A-1993-20613",
+      "title3",
+      "art-35",
+      "Artículo 35."
+    ],
+    [
+      "BOE-A-1993-20613",
+      "title3",
+      "art-38",
+      "Artículo 38."
     ]
   ],
   "audiovisuales": [
@@ -30635,6 +30959,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title9",
       "art-25",
       "Artículo 25. Utilización del sistema de aula virtual en"
+    ],
+    [
+      "BOE-A-1993-20613",
+      "title3",
+      "art-35",
+      "Artículo 35."
     ]
   ],
   "automaticas": [
@@ -31245,6 +31575,72 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "art-12",
       "Artículo 12. Régimen de inspección."
+    ],
+    [
+      "BOE-A-2014-12652",
+      "title2",
+      "art-6",
+      "Artículo 6. Faltas leves."
+    ],
+    [
+      "BOE-A-2014-12652",
+      "title2",
+      "art-7",
+      "Artículo 7. Faltas graves."
+    ],
+    [
+      "BOE-A-1964-2140",
+      "title4",
+      "art-23",
+      "Artículo 23."
+    ],
+    [
+      "BOE-A-1983-20906",
+      "title3",
+      "art-17",
+      "Art. 17."
+    ],
+    [
+      "BOE-A-2024-25790",
+      "title4",
+      "art-10",
+      "Artículo 10. El Consejo Rector."
+    ],
+    [
+      "BOE-A-2023-22764",
+      "title2",
+      "art-18",
+      "Artículo 18. Legitimación registral."
+    ],
+    [
+      "BOE-A-2023-22764",
+      "title2",
+      "art-52",
+      "Artículo 52. Sustitución forzosa de la entidad encargad"
+    ],
+    [
+      "BOE-A-2023-22763",
+      "title1",
+      "art-4",
+      "Artículo 4. Supuestos de no aplicación de los requisito"
+    ],
+    [
+      "BOE-A-2023-22763",
+      "title1",
+      "art-11",
+      "Artículo 11. Actividades accesorias."
+    ],
+    [
+      "BOE-A-2023-22763",
+      "title6",
+      "art-120",
+      "Artículo 120. Incentivos."
+    ],
+    [
+      "BOE-A-1989-14441",
+      "title1",
+      "art-8",
+      "Artículo 8. Contabilidad."
     ]
   ],
   "ausencias": [
@@ -31441,6 +31837,24 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title3",
       "art-26",
       "Artículo 26. Protección de la maternidad."
+    ],
+    [
+      "BOE-A-2023-21845",
+      "title5",
+      "art-36",
+      "Artículo 36. Criterios de selección de deportistas."
+    ],
+    [
+      "BOE-A-2014-12652",
+      "title2",
+      "art-6",
+      "Artículo 6. Faltas leves."
+    ],
+    [
+      "BOE-A-2014-12652",
+      "title2",
+      "art-7",
+      "Artículo 7. Faltas graves."
     ]
   ],
   "automatizados": [
@@ -31599,6 +32013,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title4",
       "art-23",
       "Artículo 23. Alertas."
+    ],
+    [
+      "BOE-A-1997-11411",
+      "title1",
+      "art-5",
+      "Artículo 5. Facultades del personal controlador."
     ]
   ],
   "automaticamente": [
@@ -33293,6 +33713,24 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title3",
       "art-67",
       "Artículo 67. Documentación y formalidades."
+    ],
+    [
+      "BOE-A-1997-11411",
+      "title2",
+      "art-13",
+      "Artículo 13. Momento y plazo de ejercicio de la función"
+    ],
+    [
+      "BOE-A-2018-16673",
+      "title5",
+      "art-32",
+      "Artículo 32. Bloqueo de los datos."
+    ],
+    [
+      "BOE-A-2018-16673",
+      "title7",
+      "art-53-bis",
+      "Artículo 53 bis. Actuaciones de investigación a través "
     ]
   ],
   "automatizada": [
@@ -33705,6 +34143,30 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title7",
       "art-30",
       "Artículo 30. Cuentas anuales."
+    ],
+    [
+      "BOE-A-2013-13766",
+      "title8",
+      "art-26",
+      "Artículo 26. Auditoría."
+    ],
+    [
+      "BOE-A-2008-2595",
+      "title8",
+      "art-51",
+      "Artículo 51. Cuentas anuales."
+    ],
+    [
+      "BOE-A-2024-25790",
+      "title8",
+      "art-30",
+      "Artículo 30. Ejercicio económico y cuentas anuales."
+    ],
+    [
+      "BOE-A-2015-1455",
+      "title2",
+      "art-11",
+      "Artículo 11. Autorización y registro de modificaciones "
     ]
   ],
   "autoricen": [
@@ -34031,6 +34493,54 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title18",
       "art-32-4",
       "Artículo 32. Medidas relativas a las captaciones de mas"
+    ],
+    [
+      "BOE-A-2023-21845",
+      "title3",
+      "art-10",
+      "Artículo 10. Efectos de las AUT."
+    ],
+    [
+      "BOE-A-2015-11723",
+      "title3",
+      "art-11",
+      "Artículo 11. Régimen urbanístico del derecho de propied"
+    ],
+    [
+      "BOE-A-2015-11723",
+      "title3",
+      "art-13",
+      "Artículo 13. Contenido del derecho de propiedad del sue"
+    ],
+    [
+      "BOE-A-1997-11411",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios de ejercicio del control interno"
+    ],
+    [
+      "BOE-A-1997-11411",
+      "title2",
+      "art-28",
+      "Artículo 28. De la intervención material del pago, obje"
+    ],
+    [
+      "BOE-A-2024-25205",
+      "title3",
+      "art-18",
+      "Artículo 18. Autorizaciones requeridas."
+    ],
+    [
+      "BOE-A-2024-25205",
+      "title12",
+      "art-121",
+      "Artículo 121. Inspección."
+    ],
+    [
+      "BOE-A-2023-22764",
+      "title3",
+      "art-70",
+      "Artículo 70. Responsabilidad del emisor, oferente o per"
     ]
   ],
   "autorice": [
@@ -35655,6 +36165,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "art-50",
       "Artículo 50."
+    ],
+    [
+      "BOE-A-1964-2140",
+      "title4",
+      "art-62",
+      "Artículo 62."
+    ],
+    [
+      "BOE-A-1982-28915",
+      "title3",
+      "art-13",
+      "Art. 13."
     ]
   ],
   "autogobierno": [
@@ -36631,6 +37153,30 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title2",
       "art-31",
       "Artículo 31. Informe de auditoría."
+    ],
+    [
+      "BOE-A-2013-13766",
+      "title3",
+      "art-8",
+      "Artículo 8. Tasa de retribución financiera del activo d"
+    ],
+    [
+      "BOE-A-2023-22764",
+      "title3",
+      "art-67",
+      "Artículo 67. Estados financieros anuales auditados."
+    ],
+    [
+      "BOE-A-2023-22763",
+      "title1",
+      "art-29",
+      "Artículo 29. Modificaciones estructurales."
+    ],
+    [
+      "BOE-A-2023-22763",
+      "title5",
+      "art-111",
+      "Artículo 111. Informe anual de empresas de servicios de"
     ]
   ],
   "aumentar": [
@@ -37113,6 +37659,78 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title28",
       "art-9-10",
       "Artículo 9. Definición, control y seguimiento del régim"
+    ],
+    [
+      "BOE-A-2009-2074",
+      "title5",
+      "art-72",
+      "Artículo 72. Espíritu de equipo."
+    ],
+    [
+      "BOE-A-2009-2074",
+      "title7",
+      "art-118",
+      "Artículo 118. Actitud ante las funciones técnicas."
+    ],
+    [
+      "BOE-A-2013-13766",
+      "title4",
+      "art-11",
+      "Artículo 11. Planes de inversión y autorización del vol"
+    ],
+    [
+      "BOE-A-2015-10389",
+      "title1",
+      "art-5",
+      "Artículo 5. Cultura de Seguridad Nacional."
+    ],
+    [
+      "BOE-A-2024-25205",
+      "title2",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2023-22764",
+      "title4",
+      "art-96",
+      "Artículo 96. Comité de nombramientos."
+    ],
+    [
+      "BOE-A-2015-12056",
+      "title10",
+      "art-74",
+      "Artículo 74. Elementos para la determinación del requer"
+    ],
+    [
+      "BOE-A-2015-1455",
+      "title2",
+      "art-10",
+      "Artículo 10. Modificación de los estatutos sociales."
+    ],
+    [
+      "BOE-A-2015-1455",
+      "title2",
+      "art-25",
+      "Artículo 25. Evaluación de las adquisiciones propuestas"
+    ],
+    [
+      "BOE-A-2015-1455",
+      "title2",
+      "art-38",
+      "Artículo 38. Comité de nombramientos."
+    ],
+    [
+      "BOE-A-2023-22763",
+      "title3",
+      "art-49",
+      "Artículo 49. Criterios de evaluación y de oposición por"
+    ],
+    [
+      "BOE-A-2023-22763",
+      "title4",
+      "art-62",
+      "Artículo 62. Comité de nombramientos."
     ]
   ],
   "auditor": [
@@ -37469,6 +38087,48 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title2",
       "art-31",
       "Artículo 31. Informe de auditoría."
+    ],
+    [
+      "BOE-A-2014-12652",
+      "title3",
+      "art-28",
+      "Artículo 28. Potestad disciplinaria sobre los miembros "
+    ],
+    [
+      "BOE-A-2014-12652",
+      "title5",
+      "art-63",
+      "Artículo 63. Suspensión o inejecución de sanciones."
+    ],
+    [
+      "BOE-A-2014-12652",
+      "title6",
+      "art-69",
+      "Artículo 69. Recurso de alzada."
+    ],
+    [
+      "BOE-A-2007-18305",
+      "title2",
+      "art-8",
+      "Artículo 8. Contenido del informe financiero anual y pl"
+    ],
+    [
+      "BOE-A-2007-18305",
+      "title2",
+      "art-14",
+      "Artículo 14. Informe de auditoría."
+    ],
+    [
+      "BOE-A-2015-1455",
+      "title4",
+      "art-89",
+      "Artículo 89. Comprobación de información relativa a ent"
+    ],
+    [
+      "BOE-A-2023-22765",
+      "title4",
+      "art-27",
+      "Artículo 27. Comprobación de información relativa a ent"
     ]
   ],
   "auditar": [
@@ -37919,6 +38579,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title22",
       "art-44-2",
       "Artículo 44. Medidas y normas a cumplir por las actuaci"
+    ],
+    [
+      "BOE-A-2013-13766",
+      "title5",
+      "art-15",
+      "Artículo 15. Valores unitarios de referencia de inversi"
+    ],
+    [
+      "BOE-A-2015-11723",
+      "title3",
+      "art-18",
+      "Artículo 18. Deberes vinculados a la promoción de las a"
     ]
   ],
   "auditores": [
@@ -38383,6 +39055,60 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title6",
       "art-51",
       "Artículo 51. Habilitación al Real Patronato sobre Disca"
+    ],
+    [
+      "BOE-A-2007-18305",
+      "title2",
+      "art-14",
+      "Artículo 14. Informe de auditoría."
+    ],
+    [
+      "BOE-A-2015-1455",
+      "title4",
+      "art-83",
+      "Artículo 83. Solicitudes de información y comprobacione"
+    ],
+    [
+      "BOE-A-2015-1455",
+      "title4",
+      "art-88",
+      "Artículo 88. Comprobaciones in situ de la actividad de "
+    ],
+    [
+      "BOE-A-2015-1455",
+      "title4",
+      "art-89",
+      "Artículo 89. Comprobación de información relativa a ent"
+    ],
+    [
+      "BOE-A-2023-22763",
+      "title5",
+      "art-93",
+      "Artículo 93. Informes a emitir por auditores de cuentas"
+    ],
+    [
+      "BOE-A-2023-22765",
+      "title3",
+      "art-12",
+      "Artículo 12. Cooperación en materias de la Directiva 20"
+    ],
+    [
+      "BOE-A-2023-22765",
+      "title4",
+      "art-21",
+      "Artículo 21. Solicitudes de información y comprobacione"
+    ],
+    [
+      "BOE-A-2023-22765",
+      "title4",
+      "art-26",
+      "Artículo 26. Comprobaciones in situ de la actividad de "
+    ],
+    [
+      "BOE-A-2023-22765",
+      "title4",
+      "art-27",
+      "Artículo 27. Comprobación de información relativa a ent"
     ]
   ],
   "autora": [
@@ -38627,6 +39353,36 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title6",
       "art-58",
       "Artículo 58. Competencias en el orden penal."
+    ],
+    [
+      "BOE-A-1999-21567",
+      "title2",
+      "art-4",
+      "Artículo 4. Proyecto."
+    ],
+    [
+      "BOE-A-1999-21567",
+      "title4",
+      "art-17",
+      "Artículo 17. Responsabilidad civil de los agentes que i"
+    ],
+    [
+      "BOE-A-1964-2140",
+      "title4",
+      "art-90",
+      "Artículo 90."
+    ],
+    [
+      "BOE-A-1982-28915",
+      "title4",
+      "art-62",
+      "Art. 62."
+    ],
+    [
+      "BOE-A-1982-28915",
+      "title4",
+      "art-81",
+      "Art. 81."
     ]
   ],
   "auxilie": [
@@ -40231,6 +40987,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title22",
       "art-40-3",
       "Artículo 40. Medidas relativas a las concesiones para u"
+    ],
+    [
+      "BOE-A-2024-25205",
+      "title4",
+      "art-51",
+      "Artículo 51. Cambios y modificaciones."
     ]
   ],
   "autorizarla": [
@@ -40371,6 +41133,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title3",
       "art-35",
       "Artículo 35."
+    ],
+    [
+      "BOE-A-2023-21845",
+      "title5",
+      "art-25",
+      "Artículo 25. Informaciones adicionales en los controles"
     ]
   ],
   "autorizaran": [
@@ -40637,6 +41405,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title43",
       "art-44-7",
       "Artículo 44. Ubicación de instalaciones ganaderas y apl"
+    ],
+    [
+      "BOE-A-1999-21567",
+      "title4",
+      "art-20",
+      "Artículo 20. Requisitos para la escrituración e inscrip"
+    ],
+    [
+      "BOE-A-1982-28915",
+      "title3",
+      "art-36",
+      "Art. 36."
     ]
   ],
   "autorizo": [
@@ -41099,6 +41879,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "articulo-segundo-modificacion-de-la-ley-de-enjuiciamiento-cr",
       "Artículo segundo. Modificación de la Ley de Enjuiciamie"
+    ],
+    [
+      "BOE-A-2018-16673",
+      "title7",
+      "art-53-bis",
+      "Artículo 53 bis. Actuaciones de investigación a través "
     ]
   ],
   "aumentandose": [
@@ -41307,6 +42093,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title7",
       "art-156",
       "Artículo 156. Principios de la gestión de los edificios"
+    ],
+    [
+      "BOE-A-2009-2074",
+      "title2",
+      "art-5",
+      "Artículo 5. Actuación del militar como servidor público"
+    ],
+    [
+      "BOE-A-2009-2074",
+      "title7",
+      "art-122",
+      "Artículo 122. Gestión de recursos."
     ]
   ],
   "autoctona": [
@@ -41491,6 +42289,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title2",
       "art-17",
       "Artículo 17. Autorización de los costes de personal de "
+    ],
+    [
+      "BOE-A-2023-21476",
+      "title3",
+      "art-6",
+      "Artículo 6. Excepciones temporales al Reglamento Delega"
+    ],
+    [
+      "BOE-A-1999-8932",
+      "title1",
+      "articulo-primero-regimen-local",
+      "Artículo primero. Régimen Local."
     ]
   ],
   "auditada": [
@@ -41577,6 +42387,36 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title2",
       "art-31",
       "Artículo 31. Informe de auditoría."
+    ],
+    [
+      "BOE-A-2013-13766",
+      "title3",
+      "art-10",
+      "Artículo 10. Cálculo del valor de inversión con derecho"
+    ],
+    [
+      "BOE-A-2013-13766",
+      "title4",
+      "art-12",
+      "Artículo 12. Control de ejecución de los planes de inve"
+    ],
+    [
+      "BOE-A-2013-13766",
+      "title8",
+      "art-25",
+      "Artículo 25. Obligaciones de información."
+    ],
+    [
+      "BOE-A-2013-13766",
+      "title8",
+      "art-26",
+      "Artículo 26. Auditoría."
+    ],
+    [
+      "BOE-A-2007-18305",
+      "title2",
+      "art-21",
+      "Artículo 21. Obligaciones de los emisores con domicilio"
     ]
   ],
   "aumentando": [
@@ -41717,6 +42557,24 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title5",
       "art-38",
       "Artículo 38. Procedimientos de determinación de la conf"
+    ],
+    [
+      "BOE-A-2015-1455",
+      "title3",
+      "art-45",
+      "Artículo 45. Aplicación del proceso de autoevaluación d"
+    ],
+    [
+      "BOE-A-2015-1455",
+      "title4",
+      "art-94",
+      "Artículo 94. Requerimiento sobre recursos propios adici"
+    ],
+    [
+      "BOE-A-2023-22763",
+      "title5",
+      "art-67",
+      "Artículo 67. Aplicación del proceso de autoevaluación d"
     ]
   ],
   "autosuficiencia": [
@@ -41895,6 +42753,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title2",
       "art-32",
       "Artículo 32. Requisitos."
+    ],
+    [
+      "BOE-A-2013-13766",
+      "title8",
+      "art-26",
+      "Artículo 26. Auditoría."
     ]
   ],
   "autorizando": [
@@ -42053,6 +42917,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title2",
       "art-33",
       "Artículo 33. Autorización."
+    ],
+    [
+      "BOE-A-1997-11411",
+      "title2",
+      "art-22",
+      "Artículo 22. Fiscalización e intervención del fondo de "
     ]
   ],
   "autocartera": [
@@ -42241,6 +43111,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title6",
       "art-172",
       "Artículo 172. Entrada y reconocimiento de fincas."
+    ],
+    [
+      "BOE-A-2023-22763",
+      "title1",
+      "art-30",
+      "Artículo 30. Suspensión de la autorización."
     ]
   ],
   "autonomamente": [
@@ -42363,6 +43239,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title9",
       "art-48",
       "Artículo 48. Drenaje en las nuevas áreas a urbanizar y "
+    ],
+    [
+      "BOE-A-1983-20906",
+      "title1",
+      "art-3",
+      "Art. 3."
     ]
   ],
   "automaticidad": [
@@ -42569,6 +43451,30 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "art-4",
       "Artículo 4. Reconocimiento de inversiones."
+    ],
+    [
+      "BOE-A-2013-13766",
+      "title3",
+      "art-10",
+      "Artículo 10. Cálculo del valor de inversión con derecho"
+    ],
+    [
+      "BOE-A-2013-13766",
+      "title8",
+      "art-25",
+      "Artículo 25. Obligaciones de información."
+    ],
+    [
+      "BOE-A-2007-18305",
+      "title2",
+      "art-14",
+      "Artículo 14. Informe de auditoría."
+    ],
+    [
+      "BOE-A-2023-22763",
+      "title1",
+      "art-27",
+      "Artículo 27. Requisitos de la solicitud."
     ]
   ],
   "autoconsumidos": [
@@ -42711,6 +43617,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title2",
       "art-3",
       "Artículo 3. Víctimas."
+    ],
+    [
+      "BOE-A-2018-16673",
+      "title7",
+      "art-53-bis",
+      "Artículo 53 bis. Actuaciones de investigación a través "
     ]
   ],
   "autoliquidada": [
@@ -43439,6 +44351,90 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title7",
       "art-128",
       "Art. 128. Dirección y coordinación."
+    ],
+    [
+      "BOE-A-2015-7730",
+      "title1",
+      "art-5",
+      "Artículo 5. Derecho a la protección en caso de catástro"
+    ],
+    [
+      "BOE-A-2015-7730",
+      "title1",
+      "art-7-ter",
+      "Artículo 7 ter. Deber de cautela y autoprotección."
+    ],
+    [
+      "BOE-A-2015-7730",
+      "title2",
+      "art-14",
+      "Artículo 14. Planes de Protección Civil."
+    ],
+    [
+      "BOE-A-2015-7730",
+      "title2",
+      "art-15",
+      "Artículo 15. Tipos de Planes."
+    ],
+    [
+      "BOE-A-2015-7730",
+      "title6",
+      "art-50",
+      "Artículo 50. Medidas provisionales."
+    ],
+    [
+      "BOE-A-2023-14679",
+      "title3",
+      "art-4",
+      "Artículo 4. Contenido."
+    ],
+    [
+      "BOE-A-2023-14679",
+      "title4",
+      "art-6",
+      "Artículo 6. Concepto."
+    ],
+    [
+      "BOE-A-2023-14679",
+      "title4",
+      "art-7",
+      "Artículo 7. Estructura y contenido."
+    ],
+    [
+      "BOE-A-2023-14679",
+      "title4",
+      "art-8",
+      "Artículo 8. Tipos de planes."
+    ],
+    [
+      "BOE-A-2023-14679",
+      "title4",
+      "art-12",
+      "Artículo 12. Planes de autoprotección."
+    ],
+    [
+      "BOE-A-2023-14679",
+      "title5",
+      "art-14",
+      "Artículo 14. Aprobación de los planes de protección civ"
+    ],
+    [
+      "BOE-A-2023-14679",
+      "title5",
+      "art-15",
+      "Artículo 15. Registro de planes."
+    ],
+    [
+      "BOE-A-2023-14679",
+      "title6",
+      "art-16",
+      "Artículo 16. Implantación y mantenimiento de los planes"
+    ],
+    [
+      "BOE-A-2023-14679",
+      "title6",
+      "art-17",
+      "Artículo 17. Integración de los planes."
     ]
   ],
   "autoestima": [
@@ -43589,6 +44585,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title2",
       "art-39",
       "Artículo 39. Información sanitaria."
+    ],
+    [
+      "BOE-A-2018-16673",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación de los Títulos I a IX "
     ]
   ],
   "autocontratacion": [
@@ -44009,6 +45011,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "art-8",
       "Artículo 8. Administración del Banco Estatal de ADN."
+    ],
+    [
+      "BOE-A-2018-16673",
+      "title3",
+      "art-11",
+      "Artículo 11. Transparencia e información al afectado."
+    ],
+    [
+      "BOE-A-2018-16673",
+      "title3",
+      "art-18",
+      "Artículo 18. Derecho de oposición."
     ]
   ],
   "autolesion": [
@@ -45033,6 +46047,24 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title22",
       "art-35-3",
       "Artículo 35. Medidas relativas a la alteración de las c"
+    ],
+    [
+      "BOE-A-2015-11723",
+      "title2",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2015-11723",
+      "title3",
+      "art-15",
+      "Artículo 15. Contenido del derecho de propiedad del sue"
+    ],
+    [
+      "BOE-A-2015-11723",
+      "title3",
+      "art-17",
+      "Artículo 17. Contenido del derecho de propiedad del sue"
     ]
   ],
   "autonomias": [
@@ -45069,6 +46101,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title2",
       "art-1-2",
       "Artículo 1. Escalas a integrar."
+    ],
+    [
+      "BOE-A-1982-28915",
+      "title4",
+      "art-64",
+      "Art. 64."
     ]
   ],
   "autoliquidados": [
@@ -45131,6 +46169,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title18",
       "art-30-4",
       "Artículo 30. Normas generales sobre las autorizaciones "
+    ],
+    [
+      "BOE-A-2015-11723",
+      "title3",
+      "art-16",
+      "Artículo 16. Contenido del derecho de propiedad del sue"
     ]
   ],
   "autentificacion": [
@@ -45203,6 +46247,86 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "art-6",
       "Artículo 6. Obligaciones de lectura de los equipos de c"
+    ]
+  ],
+  "aut": [
+    [
+      "BOE-A-2023-21845",
+      "title3",
+      "art-5",
+      "Artículo 5. Concesión de Autorizaciones de Uso Terapéut"
+    ],
+    [
+      "BOE-A-2023-21845",
+      "title3",
+      "art-7",
+      "Artículo 7. Solicitud, tramitación y resolución de los "
+    ],
+    [
+      "BOE-A-2023-21845",
+      "title3",
+      "art-8",
+      "Artículo 8. Criterios para la concesión de AUT."
+    ],
+    [
+      "BOE-A-2023-21845",
+      "title3",
+      "art-9",
+      "Artículo 9. Resolución y notificación de la concesión o"
+    ],
+    [
+      "BOE-A-2023-21845",
+      "title3",
+      "art-10",
+      "Artículo 10. Efectos de las AUT."
+    ],
+    [
+      "BOE-A-2023-21845",
+      "title3",
+      "art-11",
+      "Artículo 11. Registro de las AUT."
+    ],
+    [
+      "BOE-A-2023-21845",
+      "title3",
+      "art-11-2",
+      "Artículo 11. AUT con carácter retroactivo."
+    ],
+    [
+      "BOE-A-2023-21845",
+      "title3",
+      "art-12",
+      "Artículo 12. Revisión por la Agencia Mundial Antidopaje"
+    ]
+  ],
+  "autoverificacion": [
+    [
+      "BOE-A-2008-2595",
+      "title3",
+      "art-9",
+      "Artículo 9. Competencias."
+    ]
+  ],
+  "automantenido": [
+    [
+      "BOE-A-2024-25205",
+      "title2",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2024-25205",
+      "title3",
+      "art-17",
+      "Artículo 17. Instalaciones nucleares."
+    ]
+  ],
+  "auxiliada": [
+    [
+      "BOE-A-2018-16673",
+      "title7",
+      "art-48",
+      "Artículo 48. La Presidencia de la Agencia Española de P"
     ]
   ]
 };

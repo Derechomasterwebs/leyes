@@ -43,6 +43,12 @@ window.BOE_SEARCH_SHARDS["ki"] = {
       "title4",
       "art-298",
       "Artículo 298."
+    ],
+    [
+      "BOE-A-1982-28915",
+      "title3",
+      "art-32",
+      "Art. 32."
     ]
   ],
   "kilogramos": [

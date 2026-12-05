@@ -119,6 +119,12 @@ window.BOE_SEARCH_SHARDS["bc"] = {
       "title3",
       "art-21",
       "Artículo 21. Competencias del Consejo de Gobierno."
+    ],
+    [
+      "BOE-A-2023-22763",
+      "title1",
+      "art-4",
+      "Artículo 4. Supuestos de no aplicación de los requisito"
     ]
   ],
   "bcbc103": [

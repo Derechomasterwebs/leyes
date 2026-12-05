@@ -14,5 +14,19 @@ window.BOE_SEARCH_SHARDS["ms"] = {
       "art-12",
       "Artículo 12. Criterios de adjudicación."
     ]
+  ],
+  "msv": [
+    [
+      "BOE-A-2024-25205",
+      "title10",
+      "art-104",
+      "Artículo 104. Vigilancia de las dosis."
+    ],
+    [
+      "BOE-A-2024-25205",
+      "title10",
+      "art-106",
+      "Artículo 106. Implantación por las compañías aéreas de "
+    ]
   ]
 };

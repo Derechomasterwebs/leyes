@@ -2253,6 +2253,30 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title3",
       "art-10",
       "Artículo 10. Funciones de la Secretaría del Consejo."
+    ],
+    [
+      "BOE-A-2024-25790",
+      "title4",
+      "art-9",
+      "Artículo 9. La Presidencia."
+    ],
+    [
+      "BOE-A-2024-25205",
+      "title7",
+      "art-76",
+      "Artículo 76. Suspensión temporal de las licencias."
+    ],
+    [
+      "BOE-A-2024-25205",
+      "title8",
+      "art-89",
+      "Artículo 89. Suspensión de los diplomas."
+    ],
+    [
+      "BOE-A-2018-16673",
+      "title2",
+      "art-9",
+      "Artículo 9. Categorías especiales de datos."
     ]
   ],
   "legales": [
@@ -6721,6 +6745,48 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "articulo-segundo-modificacion-de-la-ley-de-enjuiciamiento-cr",
       "Artículo segundo. Modificación de la Ley de Enjuiciamie"
+    ],
+    [
+      "BOE-A-2009-2074",
+      "title6",
+      "art-88",
+      "Artículo 88. Cumplimiento de la misión."
+    ],
+    [
+      "BOE-A-2009-2074",
+      "title7",
+      "art-122",
+      "Artículo 122. Gestión de recursos."
+    ],
+    [
+      "BOE-A-2014-12652",
+      "title4",
+      "art-41",
+      "Artículo 41. Principios generales del procedimiento."
+    ],
+    [
+      "BOE-A-1997-25336",
+      "title5",
+      "art-26",
+      "Artículo 26. Procedimiento de elaboración de normas con"
+    ],
+    [
+      "BOE-A-2015-11723",
+      "title3",
+      "art-11",
+      "Artículo 11. Régimen urbanístico del derecho de propied"
+    ],
+    [
+      "BOE-A-2015-11723",
+      "title4",
+      "art-28",
+      "Artículo 28. Declaración de obra nueva."
+    ],
+    [
+      "BOE-A-2015-11723",
+      "title7",
+      "art-35",
+      "Artículo 35. Criterios generales para la valoración de "
     ]
   ],
   "leves": [
@@ -7895,6 +7961,24 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title2",
       "art-52",
       "Artículo 52. Régimen Especial de los Funcionarios de a "
+    ],
+    [
+      "BOE-A-2023-21845",
+      "title5",
+      "art-36",
+      "Artículo 36. Criterios de selección de deportistas."
+    ],
+    [
+      "BOE-A-2015-11723",
+      "title7",
+      "art-34",
+      "Artículo 34. Ámbito del régimen de valoraciones."
+    ],
+    [
+      "BOE-A-2003-19458",
+      "title1",
+      "articulo-tercero-contingencias-protegidas-y-prestaciones",
+      "Artículo tercero. Contingencias protegidas y prestacion"
     ]
   ],
   "legislativo": [
@@ -10465,6 +10549,54 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "art-6",
       "Artículo 6. Definiciones relativas a los documentos y a"
+    ],
+    [
+      "BOE-A-1996-750",
+      "title2",
+      "art-20",
+      "Artículo 20. Impugnación de la resolución."
+    ],
+    [
+      "BOE-A-2009-2074",
+      "title6",
+      "art-84",
+      "Artículo 84. Uso legítimo de la fuerza."
+    ],
+    [
+      "BOE-A-2014-12652",
+      "title2",
+      "art-6",
+      "Artículo 6. Faltas leves."
+    ],
+    [
+      "BOE-A-2014-12652",
+      "title2",
+      "art-7",
+      "Artículo 7. Faltas graves."
+    ],
+    [
+      "BOE-A-1980-8650",
+      "title1",
+      "art-4",
+      "Artículo 4."
+    ],
+    [
+      "BOE-A-2023-22764",
+      "title2",
+      "art-18",
+      "Artículo 18. Legitimación registral."
+    ],
+    [
+      "BOE-A-2023-22764",
+      "title2",
+      "art-21",
+      "Artículo 21. Certificados de legitimación. Contenido y "
+    ],
+    [
+      "BOE-A-2023-22764",
+      "title2",
+      "art-22",
+      "Artículo 22. Expedición."
     ]
   ],
   "levante": [
@@ -10659,6 +10791,18 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title15",
       "art-25-11",
       "Artículo 25. Sistema Vinalopó-Alacantí."
+    ],
+    [
+      "BOE-A-2023-21845",
+      "title7",
+      "art-65",
+      "Artículo 65. Medidas provisionales en el marco del proc"
+    ],
+    [
+      "BOE-A-2023-22764",
+      "title4",
+      "art-114",
+      "Artículo 114. Reglas comunes a la exclusión o suspensió"
     ]
   ],
   "lenguaje": [
@@ -10991,6 +11135,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "articulo-segundo-modificacion-de-la-ley-de-enjuiciamiento-cr",
       "Artículo segundo. Modificación de la Ley de Enjuiciamie"
+    ],
+    [
+      "BOE-A-2023-21845",
+      "title5",
+      "art-39",
+      "Artículo 39. Trámites que comprende la notificación a l"
     ]
   ],
   "lectivos": [
@@ -11127,6 +11277,24 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title3",
       "art-54",
       "Artículo 54. Profesorado previsto en la Ley Orgánica 1/"
+    ],
+    [
+      "BOE-A-2007-19326",
+      "title4",
+      "art-14",
+      "Artículo 14. Expresión de los resultados de la evaluaci"
+    ],
+    [
+      "BOE-A-2007-19326",
+      "title6",
+      "art-19",
+      "Artículo 19. Contenido de los títulos."
+    ],
+    [
+      "BOE-A-2007-19326",
+      "title8",
+      "art-30",
+      "Artículo 30. Requisitos de acceso de carácter específic"
     ]
   ],
   "legitimada": [
@@ -11375,6 +11543,18 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title7",
       "art-76",
       "Artículo 76."
+    ],
+    [
+      "BOE-A-2023-22764",
+      "title2",
+      "art-15",
+      "Artículo 15. Transmisión."
+    ],
+    [
+      "BOE-A-2023-22764",
+      "title2",
+      "art-18",
+      "Artículo 18. Legitimación registral."
     ]
   ],
   "lesiona": [
@@ -11999,6 +12179,18 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title7",
       "art-78",
       "Artículo 78."
+    ],
+    [
+      "BOE-A-1996-750",
+      "title2",
+      "art-20",
+      "Artículo 20. Impugnación de la resolución."
+    ],
+    [
+      "BOE-A-2007-18305",
+      "title2",
+      "art-17",
+      "Artículo 17. Responsabilidad por el contenido y la publ"
     ]
   ],
   "lectura": [
@@ -12769,6 +12961,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "art-6",
       "Artículo 6. Obligaciones de lectura de los equipos de c"
+    ],
+    [
+      "BOE-A-2024-25205",
+      "title8",
+      "art-93",
+      "Artículo 93. Autorización de los Servicios de dosimetrí"
     ]
   ],
   "levantara": [
@@ -13215,6 +13413,30 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "art-13",
       "Artículo 13. Documentación de las actuaciones inspector"
+    ],
+    [
+      "BOE-A-2023-21845",
+      "title6",
+      "art-55",
+      "Artículo 55. Funcionamiento."
+    ],
+    [
+      "BOE-A-1997-25336",
+      "title3",
+      "art-18",
+      "Artículo 18. Del funcionamiento del Consejo de Ministro"
+    ],
+    [
+      "BOE-A-2024-25790",
+      "title4",
+      "art-12",
+      "Artículo 12. Funcionamiento del Consejo Rector."
+    ],
+    [
+      "BOE-A-2015-8563",
+      "title2",
+      "art-7",
+      "Artículo 7. Inspección y acta de inspección en el contr"
     ]
   ],
   "legitimidad": [
@@ -13343,6 +13565,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title7",
       "art-78",
       "Artículo 78."
+    ],
+    [
+      "BOE-A-2009-2074",
+      "title6",
+      "art-88",
+      "Artículo 88. Cumplimiento de la misión."
     ]
   ],
   "legitimacion": [
@@ -14107,6 +14335,42 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title7",
       "art-73",
       "Artículo 73."
+    ],
+    [
+      "BOE-A-2023-21845",
+      "title7",
+      "art-63",
+      "Artículo 63. Incoación."
+    ],
+    [
+      "BOE-A-2023-22764",
+      "title2",
+      "art-18",
+      "Artículo 18. Legitimación registral."
+    ],
+    [
+      "BOE-A-2023-22764",
+      "title2",
+      "art-21",
+      "Artículo 21. Certificados de legitimación. Contenido y "
+    ],
+    [
+      "BOE-A-2023-22764",
+      "title2",
+      "art-23",
+      "Artículo 23. Alcance de los certificados."
+    ],
+    [
+      "BOE-A-2023-22764",
+      "title2",
+      "art-34",
+      "Artículo 34. Registro Central."
+    ],
+    [
+      "BOE-A-2023-22764",
+      "title2",
+      "art-37",
+      "Artículo 37. Reglas de inscripción, bloqueo y cancelaci"
     ]
   ],
   "legitimadas": [
@@ -14355,6 +14619,36 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title4",
       "art-45",
       "Artículo 45. Acciones de cesación y rectificación."
+    ],
+    [
+      "BOE-A-1996-750",
+      "title4",
+      "art-36",
+      "Artículo 36. Condena en costas."
+    ],
+    [
+      "BOE-A-2007-18305",
+      "title2",
+      "art-10",
+      "Artículo 10. Responsabilidad del contenido y la publica"
+    ],
+    [
+      "BOE-A-2023-22764",
+      "title2",
+      "art-9",
+      "Artículo 9. Documento de la emisión."
+    ],
+    [
+      "BOE-A-2023-22764",
+      "title3",
+      "art-73",
+      "Artículo 73. Personas legitimadas para ejercitar la acc"
+    ],
+    [
+      "BOE-A-2018-16673",
+      "title10",
+      "art-96",
+      "Artículo 96. Derecho al testamento digital."
     ]
   ],
   "legitima": [
@@ -14669,6 +14963,42 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title10",
       "art-192",
       "Artículo 192. Infracciones."
+    ],
+    [
+      "BOE-A-2015-11723",
+      "title4",
+      "art-24",
+      "Artículo 24. Reglas específicas de las actuaciones sobr"
+    ],
+    [
+      "BOE-A-1982-28915",
+      "title4",
+      "art-55",
+      "Art. 55."
+    ],
+    [
+      "BOE-A-1982-28915",
+      "title4",
+      "art-81",
+      "Art. 81."
+    ],
+    [
+      "BOE-A-2023-22764",
+      "title4",
+      "art-91",
+      "Artículo 91. Requisitos de la solicitud."
+    ],
+    [
+      "BOE-A-2023-22763",
+      "title2",
+      "art-40",
+      "Artículo 40. Actuación transfronteriza de las empresas "
+    ],
+    [
+      "BOE-A-2018-16673",
+      "title3",
+      "art-13",
+      "Artículo 13. Derecho de acceso."
     ]
   ],
   "lealtad": [
@@ -14971,6 +15301,36 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title9",
       "art-183",
       "Artículo 183. Principios de las relaciones entre las Ad"
+    ],
+    [
+      "BOE-A-2009-2074",
+      "title2",
+      "art-10",
+      "Artículo 10. Unidad de las Fuerzas Armadas."
+    ],
+    [
+      "BOE-A-2009-2074",
+      "title5",
+      "art-61",
+      "Artículo 61. Ejercicio de la autoridad."
+    ],
+    [
+      "BOE-A-2009-2074",
+      "title5",
+      "art-63",
+      "Artículo 63. Razonamiento de las órdenes."
+    ],
+    [
+      "BOE-A-2009-2074",
+      "title5",
+      "art-80",
+      "Artículo 80. Cualidades en el apoyo al mando."
+    ],
+    [
+      "BOE-A-2015-8563",
+      "title4",
+      "art-25",
+      "Artículo 25. Colaboración y cooperación en el ejercicio"
     ]
   ],
   "legislativas": [
@@ -15627,6 +15987,24 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title3",
       "art-20",
       "Artículo 20. Formaciones equiparadas."
+    ],
+    [
+      "BOE-A-1997-25336",
+      "title4",
+      "art-21",
+      "Artículo 21. Del Gobierno en funciones."
+    ],
+    [
+      "BOE-A-1997-25336",
+      "title5",
+      "art-25",
+      "Artículo 25. Plan Anual Normativo."
+    ],
+    [
+      "BOE-A-2018-16673",
+      "title9",
+      "art-77",
+      "Artículo 77. Régimen aplicable a determinadas categoría"
     ]
   ],
   "legislativos": [
@@ -15785,6 +16163,30 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2009-2074",
+      "title3",
+      "art-30",
+      "Artículo 30. Relaciones con autoridades civiles."
+    ],
+    [
+      "BOE-A-1997-25336",
+      "title1",
+      "art-5",
+      "Artículo 5. Del Consejo de Ministros."
+    ],
+    [
+      "BOE-A-1997-25336",
+      "title5",
+      "art-24",
+      "Artículo 24. De la forma y jerarquía de las disposicion"
+    ],
+    [
+      "BOE-A-1997-25336",
+      "title5",
+      "art-27",
+      "Artículo 27. Tramitación urgente de iniciativas normati"
     ]
   ],
   "legislador": [
@@ -16257,6 +16659,36 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title3",
       "art-47",
       "Artículo 47. Formación en Odontología."
+    ],
+    [
+      "BOE-A-1996-750",
+      "title1",
+      "art-2",
+      "Artículo 2. Ambito personal de aplicación."
+    ],
+    [
+      "BOE-A-2015-11723",
+      "title8",
+      "art-48",
+      "Artículo 48. Supuestos indemnizatorios."
+    ],
+    [
+      "BOE-A-2003-19458",
+      "title1",
+      "articulo-tercero-contingencias-protegidas-y-prestaciones",
+      "Artículo tercero. Contingencias protegidas y prestacion"
+    ],
+    [
+      "BOE-A-2003-19458",
+      "title1",
+      "articulo-cuarto-alcance-de-la-accion-protectora",
+      "Artículo cuarto. Alcance de la acción protectora."
+    ],
+    [
+      "BOE-A-2003-19458",
+      "title1",
+      "articulo-octavo-reconocimiento-del-derecho-y-pago",
+      "Artículo octavo. Reconocimiento del derecho y pago."
     ]
   ],
   "lesividad": [
@@ -16397,6 +16829,18 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title5",
       "art-49",
       "Artículo 49. Mínima lesividad en la participación en el"
+    ],
+    [
+      "BOE-A-1999-8932",
+      "title1",
+      "articulo-primero-regimen-local",
+      "Artículo primero. Régimen Local."
+    ],
+    [
+      "BOE-A-1997-11411",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios de ejercicio del control interno"
     ]
   ],
   "legados": [
@@ -16627,6 +17071,18 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title7",
       "art-26",
       "Artículo 26. Financiación."
+    ],
+    [
+      "BOE-A-2015-11162",
+      "title2",
+      "art-5",
+      "Artículo 5. Régimen patrimonial."
+    ],
+    [
+      "BOE-A-2008-2595",
+      "title7",
+      "art-45",
+      "Artículo 45. Financiación."
     ]
   ],
   "lesivas": [
@@ -18223,6 +18679,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title6",
       "art-16",
       "Artículo 16."
+    ],
+    [
+      "BOE-A-1997-25336",
+      "title5",
+      "art-22",
+      "Artículo 22. Del ejercicio de la iniciativa legislativa"
     ]
   ],
   "legislatura": [
@@ -18833,6 +19295,24 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title7",
       "art-66-bis",
       "Artículo 66 bis. Estadísticas."
+    ],
+    [
+      "BOE-A-1997-25336",
+      "title5",
+      "art-26",
+      "Artículo 26. Procedimiento de elaboración de normas con"
+    ],
+    [
+      "BOE-A-2023-22764",
+      "title2",
+      "art-47",
+      "Artículo 47. Gestión de los derechos y obligaciones de "
+    ],
+    [
+      "BOE-A-2018-16673",
+      "title6",
+      "art-43",
+      "Artículo 43. Supuestos sometidos a información previa a"
     ]
   ],
   "levantan": [
@@ -19493,6 +19973,84 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title4",
       "art-74",
       "Art. 74. Clasificación."
+    ],
+    [
+      "BOE-A-2014-12652",
+      "title2",
+      "art-6",
+      "Artículo 6. Faltas leves."
+    ],
+    [
+      "BOE-A-2014-12652",
+      "title2",
+      "art-7",
+      "Artículo 7. Faltas graves."
+    ],
+    [
+      "BOE-A-2014-12652",
+      "title2",
+      "art-15",
+      "Artículo 15. Arresto por falta leve."
+    ],
+    [
+      "BOE-A-2014-12652",
+      "title2",
+      "art-25",
+      "Artículo 25. Prescripción de sanciones."
+    ],
+    [
+      "BOE-A-2014-12652",
+      "title3",
+      "art-32",
+      "Artículo 32. Competencia de autoridades y mandos."
+    ],
+    [
+      "BOE-A-2014-12652",
+      "title3",
+      "art-39",
+      "Artículo 39. Competencia sancionadora."
+    ],
+    [
+      "BOE-A-2014-12652",
+      "title4",
+      "art-44",
+      "Artículo 44. Infracción de mayor gravedad."
+    ],
+    [
+      "BOE-A-2014-12652",
+      "title4",
+      "art-46",
+      "Artículo 46. Tramitación."
+    ],
+    [
+      "BOE-A-2014-12652",
+      "title5",
+      "art-65",
+      "Artículo 65. Cancelación."
+    ],
+    [
+      "BOE-A-2014-12652",
+      "title5",
+      "art-67",
+      "Artículo 67. Efectos de la cancelación."
+    ],
+    [
+      "BOE-A-2015-7730",
+      "title6",
+      "art-45",
+      "Artículo 45. Infracciones."
+    ],
+    [
+      "BOE-A-2023-14679",
+      "title4",
+      "art-7",
+      "Artículo 7. Estructura y contenido."
+    ],
+    [
+      "BOE-A-2015-8563",
+      "title3",
+      "art-12",
+      "Artículo 12. Principios generales."
     ]
   ],
   "levantamiento": [
@@ -19831,6 +20389,36 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "art-51",
       "Artículo 51."
+    ],
+    [
+      "BOE-A-2023-21845",
+      "title7",
+      "art-65",
+      "Artículo 65. Medidas provisionales en el marco del proc"
+    ],
+    [
+      "BOE-A-2015-11723",
+      "title3",
+      "art-11",
+      "Artículo 11. Régimen urbanístico del derecho de propied"
+    ],
+    [
+      "BOE-A-2015-11723",
+      "title8",
+      "art-47",
+      "Artículo 47. Supuestos de reversión y de retasación."
+    ],
+    [
+      "BOE-A-1995-26896",
+      "title2",
+      "art-25",
+      "Artículo 25. Levantamiento de garantías."
+    ],
+    [
+      "BOE-A-2024-25205",
+      "title12",
+      "art-124",
+      "Artículo 124. Actas de inspección."
     ]
   ],
   "legalizados": [
@@ -19957,6 +20545,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title4",
       "art-114",
       "Artículo 114. Revisiones periódicas."
+    ],
+    [
+      "BOE-A-2015-11723",
+      "title3",
+      "art-7",
+      "Artículo 7. Actuaciones de transformación urbanística y"
     ]
   ],
   "levantarse": [
@@ -20049,6 +20643,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title4",
       "art-121",
       "Artículo 121. Suspensión y revocación de la autorizació"
+    ],
+    [
+      "BOE-A-2015-8563",
+      "title2",
+      "art-9",
+      "Artículo 9. Medidas cautelares."
     ]
   ],
   "levantandose": [
@@ -20373,6 +20973,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title7",
       "art-78",
       "Artículo 78."
+    ],
+    [
+      "BOE-A-2023-22764",
+      "title2",
+      "art-18",
+      "Artículo 18. Legitimación registral."
     ]
   ],
   "leyendas": [
@@ -20655,6 +21261,24 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "art-43",
       "Artículo 43. Derogación parcial de la Norma general de "
+    ],
+    [
+      "BOE-A-1990-15104",
+      "title3",
+      "art-2",
+      "Artículo 2."
+    ],
+    [
+      "BOE-A-1990-15104",
+      "title4",
+      "art-3",
+      "Artículo 3. Manipulaciones permitidas."
+    ],
+    [
+      "BOE-A-1990-15104",
+      "title6",
+      "art-10",
+      "Artículo 10. Etiquetado y rotulación."
     ]
   ],
   "legibilidad": [
@@ -20787,6 +21411,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title43",
       "art-25-12",
       "Artículo 25. Aprovechamiento de las aguas subterráneas."
+    ],
+    [
+      "BOE-A-2015-11723",
+      "title7",
+      "art-35",
+      "Artículo 35. Criterios generales para la valoración de "
     ]
   ],
   "levantaran": [
@@ -20837,6 +21467,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "art-28",
       "Artículo 28. Modificaciones de la Ley 39/1988, de 28 de"
+    ],
+    [
+      "BOE-A-1982-28915",
+      "title4",
+      "art-80",
+      "Art. 80."
     ]
   ],
   "letrada": [
@@ -21631,6 +22267,30 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title3",
       "art-11",
       "Artículo 11. Administración de Justicia."
+    ],
+    [
+      "BOE-A-1996-750",
+      "title1",
+      "art-2",
+      "Artículo 2. Ambito personal de aplicación."
+    ],
+    [
+      "BOE-A-1996-750",
+      "title1",
+      "art-6",
+      "Artículo 6. Contenido material del derecho."
+    ],
+    [
+      "BOE-A-1996-750",
+      "title3",
+      "art-22",
+      "Artículo 22. Gestión colegial de los servicios de asist"
+    ],
+    [
+      "BOE-A-1996-750",
+      "title3",
+      "art-24",
+      "Artículo 24. Distribución por turnos."
     ]
   ],
   "lejania": [
@@ -21707,6 +22367,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title3",
       "art-53",
       "Artículo 53. Difusión, interpretación y promoción ciuda"
+    ],
+    [
+      "BOE-A-2009-2074",
+      "title5",
+      "art-56",
+      "Artículo 56. Responsabilidades penales graves en relaci"
     ]
   ],
   "letrado": [
@@ -23481,6 +24147,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title6",
       "art-93",
       "Artículo 93."
+    ],
+    [
+      "BOE-A-1997-11411",
+      "title1",
+      "art-5",
+      "Artículo 5. Facultades del personal controlador."
     ]
   ],
   "letradas": [
@@ -23827,6 +24499,18 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title2",
       "art-11",
       "Artículo 11."
+    ],
+    [
+      "BOE-A-2015-11723",
+      "title3",
+      "art-17",
+      "Artículo 17. Contenido del derecho de propiedad del sue"
+    ],
+    [
+      "BOE-A-2015-11723",
+      "title4",
+      "art-26",
+      "Artículo 26. Formación de fincas y parcelas, relación e"
     ]
   ],
   "legado": [
@@ -24021,6 +24705,18 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title5",
       "art-147",
       "Artículo 147. Documentación de las acciones de supervis"
+    ],
+    [
+      "BOE-A-2023-21845",
+      "title7",
+      "art-65",
+      "Artículo 65. Medidas provisionales en el marco del proc"
+    ],
+    [
+      "BOE-A-2015-8563",
+      "title2",
+      "art-9",
+      "Artículo 9. Medidas cautelares."
     ]
   ],
   "legalizada": [
@@ -24229,6 +24925,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title4",
       "art-79",
       "Artículo 79. Recepción de los bienes."
+    ],
+    [
+      "BOE-A-2015-11723",
+      "title8",
+      "art-45",
+      "Artículo 45. Adquisición libre de cargas."
     ]
   ],
   "legatarios": [
@@ -24571,6 +25273,18 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title3",
       "art-67",
       "Artículo 67. Documentación y formalidades."
+    ],
+    [
+      "BOE-A-1996-750",
+      "title7",
+      "art-45",
+      "Artículo 45. Tramitación."
+    ],
+    [
+      "BOE-A-1996-750",
+      "title8",
+      "art-50",
+      "Artículo 50. Contenido material del derecho."
     ]
   ],
   "leon": [
@@ -24765,6 +25479,18 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title22",
       "art-32-3",
       "Artículo 32. Normas específicas para el otorgamiento de"
+    ],
+    [
+      "BOE-A-1998-28994",
+      "title1",
+      "art-2",
+      "Artículo 2. División territorial."
+    ],
+    [
+      "BOE-A-1998-28994",
+      "title1",
+      "art-10",
+      "Artículo 10. Demarcaciones de los Juzgados Togados Mili"
     ]
   ],
   "lesivos": [
@@ -24899,6 +25625,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title4",
       "art-70",
       "Artículo 70."
+    ],
+    [
+      "BOE-A-2014-12652",
+      "title2",
+      "art-8",
+      "Artículo 8. Faltas muy graves."
     ]
   ],
   "legitiman": [
@@ -24925,6 +25657,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title4",
       "art-32",
       "Artículo 32."
+    ],
+    [
+      "BOE-A-2015-11723",
+      "title3",
+      "art-7",
+      "Artículo 7. Actuaciones de transformación urbanística y"
     ]
   ],
   "lesbianas": [
@@ -25121,6 +25859,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title2",
       "articulo-noventa-y-seis",
       "Artículo noventa y seis"
+    ],
+    [
+      "BOE-A-1982-28915",
+      "title4",
+      "art-60",
+      "Art. 60."
     ]
   ],
   "ler": [
@@ -25239,6 +25983,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title5",
       "art-15",
       "Artículo 15. Etiquetado."
+    ],
+    [
+      "BOE-A-2024-25205",
+      "title5",
+      "art-56",
+      "Artículo 56. Identificación y marcado."
     ]
   ],
   "lenguajes": [
@@ -25649,6 +26399,18 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title6",
       "art-181",
       "Artículo 181. Medidas cautelares."
+    ],
+    [
+      "BOE-A-2015-11723",
+      "title3",
+      "art-13",
+      "Artículo 13. Contenido del derecho de propiedad del sue"
+    ],
+    [
+      "BOE-A-2024-25205",
+      "title12",
+      "art-124",
+      "Artículo 124. Actas de inspección."
     ]
   ],
   "leyendo": [
@@ -26035,6 +26797,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title5",
       "art-77",
       "Artículo 77. Medidas cautelares."
+    ],
+    [
+      "BOE-A-2014-12652",
+      "title3",
+      "art-31",
+      "Artículo 31. Medidas cautelares."
     ]
   ],
   "letal": [
@@ -26085,6 +26853,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title3",
       "art-41",
       "Artículo 41. Infracciones."
+    ],
+    [
+      "BOE-A-1982-28915",
+      "title4",
+      "art-60",
+      "Art. 60."
     ]
   ],
   "legionella": [
@@ -26267,6 +27041,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title2",
       "art-15",
       "Artículo 15."
+    ],
+    [
+      "BOE-A-1964-2140",
+      "title4",
+      "art-76",
+      "Artículo 76."
     ]
   ],
   "legitimar": [
@@ -26275,6 +27055,24 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title2",
       "art-9",
       "Artículo 9. Actividad."
+    ],
+    [
+      "BOE-A-2015-11723",
+      "title3",
+      "art-7",
+      "Artículo 7. Actuaciones de transformación urbanística y"
+    ],
+    [
+      "BOE-A-2015-11723",
+      "title3",
+      "art-16",
+      "Artículo 16. Contenido del derecho de propiedad del sue"
+    ],
+    [
+      "BOE-A-2015-11723",
+      "title7",
+      "art-39",
+      "Artículo 39. Indemnización de la iniciativa y la promoc"
     ]
   ],
   "legitimando": [
@@ -26401,6 +27199,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title4",
       "art-90",
       "Art. 90. Manipulación."
+    ],
+    [
+      "BOE-A-2009-2074",
+      "title6",
+      "art-110",
+      "Artículo 110. Trato a los prisioneros o detenidos."
     ]
   ],
   "lera": [
@@ -26469,6 +27273,62 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "art-35",
       "Artículo 35. Derogación parcial de las normas de calida"
+    ]
+  ],
+  "levemente": [
+    [
+      "BOE-A-2014-12652",
+      "title2",
+      "art-6",
+      "Artículo 6. Faltas leves."
+    ]
+  ],
+  "levedad": [
+    [
+      "BOE-A-1964-2140",
+      "title4",
+      "art-89",
+      "Artículo 89."
+    ]
+  ],
+  "legitimarse": [
+    [
+      "BOE-A-2015-11723",
+      "title3",
+      "art-13",
+      "Artículo 13. Contenido del derecho de propiedad del sue"
+    ]
+  ],
+  "legitimante": [
+    [
+      "BOE-A-2015-11723",
+      "title7",
+      "art-35",
+      "Artículo 35. Criterios generales para la valoración de "
+    ]
+  ],
+  "legitimen": [
+    [
+      "BOE-A-2015-11723",
+      "title7",
+      "art-39",
+      "Artículo 39. Indemnización de la iniciativa y la promoc"
+    ]
+  ],
+  "legitimador": [
+    [
+      "BOE-A-2015-11723",
+      "title10",
+      "art-55",
+      "Artículo 55. Actos nulos de pleno derecho."
+    ]
+  ],
+  "leales": [
+    [
+      "BOE-A-2015-8563",
+      "title1",
+      "art-3",
+      "Artículo 3. Fines."
     ]
   ]
 };

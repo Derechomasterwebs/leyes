@@ -16,5 +16,13 @@ window.BOE_SEARCH_SHARDS["ea"] = {
       "art-6",
       "Artículo 6. Alcance de la compatibilidad entre las boni"
     ]
+  ],
+  "eafn": [
+    [
+      "BOE-A-2023-22765",
+      "title2",
+      "art-2",
+      "Artículo 2. Registros oficiales."
+    ]
   ]
 };

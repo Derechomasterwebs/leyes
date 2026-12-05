@@ -3579,6 +3579,30 @@ window.BOE_SEARCH_SHARDS["eu"] = {
       "title3",
       "art-21",
       "Artículo 21. Funciones de la Dirección de Telecomunicac"
+    ],
+    [
+      "BOE-A-2015-11162",
+      "title3",
+      "art-19",
+      "Artículo 19. Subdirección General de Coordinación y Pla"
+    ],
+    [
+      "BOE-A-2024-25790",
+      "title3",
+      "art-6",
+      "Artículo 6. Fines."
+    ],
+    [
+      "BOE-A-2023-22764",
+      "title1",
+      "art-3",
+      "Artículo 3. Instrumentos financieros."
+    ],
+    [
+      "BOE-A-2015-12056",
+      "title8",
+      "art-61",
+      "Artículo 61. Colegios de autoridades de resolución euro"
     ]
   ],
   "europeas": [
@@ -5167,6 +5191,12 @@ window.BOE_SEARCH_SHARDS["eu"] = {
       "title5",
       "art-27",
       "Artículo 27. Exención de la superación de la prueba de "
+    ],
+    [
+      "BOE-A-2007-18305",
+      "title4",
+      "art-45",
+      "Artículo 45. Requerimientos de información para los emi"
     ]
   ],
   "euromediterranea": [
@@ -5333,6 +5363,18 @@ window.BOE_SEARCH_SHARDS["eu"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2024-25205",
+      "title5",
+      "art-55",
+      "Artículo 55. Obligaciones del titular."
+    ],
+    [
+      "BOE-A-2024-25205",
+      "title6",
+      "art-61",
+      "Artículo 61. Informes."
     ]
   ],
   "eurogrupo": [
@@ -5529,6 +5571,14 @@ window.BOE_SEARCH_SHARDS["eu"] = {
       "title22",
       "art-40-3",
       "Artículo 40. Medidas relativas a las concesiones para u"
+    ]
+  ],
+  "europaea": [
+    [
+      "BOE-A-2021-14318",
+      "title1",
+      "art-3",
+      "Artículo 3. Denominaciones y definiciones de los produc"
     ]
   ]
 };

@@ -5515,6 +5515,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title2",
       "art-3",
       "Artículo 3. Objeto."
+    ],
+    [
+      "BOE-A-2015-12056",
+      "title8",
+      "art-63",
+      "Artículo 63. Resolución de grupo."
     ]
   ],
   "bellas": [
@@ -5729,6 +5735,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title3",
       "art-25",
       "Artículo 25. Cuantía."
+    ],
+    [
+      "BOE-A-1982-28915",
+      "title4",
+      "art-75",
+      "Art. 75."
     ]
   ],
   "benefico": [
@@ -5827,6 +5839,18 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title1",
       "art-28",
       "Artículo 28."
+    ],
+    [
+      "BOE-A-1982-28915",
+      "title4",
+      "art-65",
+      "Art. 65."
+    ],
+    [
+      "BOE-A-1982-28915",
+      "title4",
+      "art-67",
+      "Art. 67."
     ]
   ],
   "becas": [
@@ -6165,6 +6189,18 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title3",
       "articulo-veintiseis-normas-particulares-para-la-silicosis",
       "Artículo veintiséis. Normas particulares para la silico"
+    ],
+    [
+      "BOE-A-2015-11162",
+      "title3",
+      "art-16",
+      "Artículo 16. De la Dirección General."
+    ],
+    [
+      "BOE-A-1993-20613",
+      "title2",
+      "art-19",
+      "Artículo 19."
     ]
   ],
   "beneficien": [
@@ -6443,6 +6479,30 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title3",
       "art-61",
       "Artículo 61. Ejercicio de las actividades profesionales"
+    ],
+    [
+      "BOE-A-2023-21476",
+      "title2",
+      "art-2",
+      "Artículo 2. Ampliación de la vigencia de las autorizaci"
+    ],
+    [
+      "BOE-A-2015-1455",
+      "title4",
+      "art-92",
+      "Artículo 92. Obligaciones de publicidad del Banco de Es"
+    ],
+    [
+      "BOE-A-2023-22763",
+      "title6",
+      "art-128",
+      "Artículo 128. Mercado objetivo o destinatario de los in"
+    ],
+    [
+      "BOE-A-2023-22765",
+      "title4",
+      "art-30",
+      "Artículo 30. Obligaciones de publicidad de la CNMV en m"
     ]
   ],
   "bebidas": [
@@ -7093,6 +7153,24 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title1",
       "art-19",
       "Artículo 19. Derogación parcial de la Reglamentación Té"
+    ],
+    [
+      "BOE-A-2014-12652",
+      "title2",
+      "art-6",
+      "Artículo 6. Faltas leves."
+    ],
+    [
+      "BOE-A-2014-12652",
+      "title2",
+      "art-7",
+      "Artículo 7. Faltas graves."
+    ],
+    [
+      "BOE-A-2015-8563",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "beneficie": [
@@ -7185,6 +7263,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title1",
       "art-17",
       "Artículo 17. Régimen especial de bienes usados, objetos"
+    ],
+    [
+      "BOE-A-2023-22763",
+      "title5",
+      "art-107",
+      "Artículo 107. Empresas de servicios de inversión que se"
     ]
   ],
   "beneficiarse": [
@@ -7571,6 +7655,42 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title6",
       "art-17",
       "Artículo 17. Confidencialidad de ingredientes."
+    ],
+    [
+      "BOE-A-1996-750",
+      "title8",
+      "art-52",
+      "Artículo 52. Derechos en España."
+    ],
+    [
+      "BOE-A-1996-750",
+      "title8",
+      "art-53",
+      "Artículo 53. Tramitación."
+    ],
+    [
+      "BOE-A-2023-21476",
+      "title2",
+      "art-2",
+      "Artículo 2. Ampliación de la vigencia de las autorizaci"
+    ],
+    [
+      "BOE-A-2015-11723",
+      "title6",
+      "art-31",
+      "Artículo 31. Cooperación interadministrativa."
+    ],
+    [
+      "BOE-A-2007-18305",
+      "title3",
+      "art-33",
+      "Artículo 33. Excepciones a la obligación de notificar p"
+    ],
+    [
+      "BOE-A-2023-22764",
+      "title4",
+      "art-156",
+      "Artículo 156. Régimen económico."
     ]
   ],
   "beneficiado": [
@@ -7729,6 +7849,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title3",
       "art-42",
       "Artículo 42. Derechos adquiridos específicos de los méd"
+    ],
+    [
+      "BOE-A-2015-12056",
+      "title7",
+      "art-49",
+      "Artículo 49. Determinación de las contribuciones anuale"
     ]
   ],
   "beneficencia": [
@@ -7859,6 +7985,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title7",
       "art-10",
       "Artículo 10. Etiquetado, presentación y publicidad."
+    ],
+    [
+      "BOE-A-1982-28915",
+      "title4",
+      "art-60",
+      "Art. 60."
     ]
   ],
   "belico": [
@@ -7927,6 +8059,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title3",
       "art-13",
       "Artículo 13. Línea de ayudas ICO-MAPA-SAECA BORRASCAS d"
+    ],
+    [
+      "BOE-A-2015-7730",
+      "title2",
+      "art-15",
+      "Artículo 15. Tipos de Planes."
     ]
   ],
   "beneficia": [
@@ -7941,6 +8079,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title5",
       "art-14",
       "Artículo 14. Programas de movilidad."
+    ],
+    [
+      "BOE-A-2023-22763",
+      "title6",
+      "art-120",
+      "Artículo 120. Incentivos."
     ]
   ],
   "becada": [
@@ -8011,6 +8155,18 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title15",
       "art-13-4",
       "Artículo 13. Reserva de recursos."
+    ],
+    [
+      "BOE-A-2015-12056",
+      "title7",
+      "art-52",
+      "Artículo 52. Mutualización de los mecanismos nacionales"
+    ],
+    [
+      "BOE-A-2023-22763",
+      "title6",
+      "art-122",
+      "Artículo 122. Incentivos en relación con el análisis."
     ]
   ],
   "benefician": [
@@ -8109,6 +8265,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title28",
       "art-10-10",
       "Artículo 10. Circulación preferente por cauces naturale"
+    ],
+    [
+      "BOE-A-2023-22763",
+      "title5",
+      "art-107",
+      "Artículo 107. Empresas de servicios de inversión que se"
     ]
   ],
   "beneficiara": [
@@ -8407,6 +8569,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title11",
       "art-38",
       "Artículo 38. Participación estudiantil en el diseño de "
+    ],
+    [
+      "BOE-A-2015-11162",
+      "title2",
+      "art-7",
+      "Artículo 7. Finalidad y funciones."
     ]
   ],
   "benefica": [
@@ -8469,6 +8637,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title5",
       "art-49",
       "Artículo 49. Sanciones."
+    ],
+    [
+      "BOE-A-2024-25205",
+      "title2",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "beneficiosas": [
@@ -8653,6 +8827,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title3",
       "art-98",
       "Artículo 98."
+    ],
+    [
+      "BOE-A-2015-11723",
+      "title4",
+      "art-20",
+      "Artículo 20. Criterios básicos de utilización del suelo"
     ]
   ],
   "beneficiaren": [
@@ -9053,6 +9233,28 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title21",
       "art-14-11",
       "Artículo 14. Restricciones ambientales al uso de caudal"
+    ]
+  ],
+  "bengala": [
+    [
+      "BOE-A-1982-28915",
+      "title3",
+      "art-20",
+      "Art. 20."
+    ],
+    [
+      "BOE-A-1982-28915",
+      "title4",
+      "art-81",
+      "Art. 81."
+    ]
+  ],
+  "beneficiencia": [
+    [
+      "BOE-A-1982-28915",
+      "title4",
+      "art-67",
+      "Art. 67."
     ]
   ]
 };

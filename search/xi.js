@@ -327,6 +327,12 @@ window.BOE_SEARCH_SHARDS["xi"] = {
       "title4",
       "art-16",
       "Artículo 16. Pasaporte fitosanitario."
+    ],
+    [
+      "BOE-A-2024-25205",
+      "title2",
+      "art-16",
+      "Artículo 16. Infracciones y sanciones."
     ]
   ],
   "xiii": [

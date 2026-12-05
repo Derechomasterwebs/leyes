@@ -14,5 +14,13 @@ window.BOE_SEARCH_SHARDS["vp"] = {
       "art-9",
       "Artículo 9. Formación sobre salud sexual y reproductiva"
     ]
+  ],
+  "vpiin": [
+    [
+      "BOE-A-2013-13766",
+      "title4",
+      "art-11",
+      "Artículo 11. Planes de inversión y autorización del vol"
+    ]
   ]
 };

@@ -96,5 +96,13 @@ window.BOE_SEARCH_SHARDS["cm"] = {
       "art-17",
       "Artículo 17. Régimen especial de bienes usados, objetos"
     ]
+  ],
+  "cma": [
+    [
+      "BOE-A-2023-21845",
+      "title7",
+      "art-69",
+      "Artículo 69. Efectos de las sanciones."
+    ]
   ]
 };

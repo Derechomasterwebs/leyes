@@ -2913,6 +2913,12 @@ window.BOE_SEARCH_SHARDS["ay"] = {
       "title5",
       "art-75",
       "Artículo 75. Punto de contacto."
+    ],
+    [
+      "BOE-A-2009-2074",
+      "title6",
+      "art-109",
+      "Artículo 109. Actitud como prisionero."
     ]
   ],
   "ayuntamiento": [
@@ -3913,6 +3919,12 @@ window.BOE_SEARCH_SHARDS["ay"] = {
       "title2",
       "art-6",
       "Artículo 6. Condiciones para la integración."
+    ],
+    [
+      "BOE-A-1983-20906",
+      "title3",
+      "art-17",
+      "Art. 17."
     ]
   ],
   "ayudarse": [
@@ -3993,6 +4005,18 @@ window.BOE_SEARCH_SHARDS["ay"] = {
       "title4",
       "art-12",
       "Artículo 12. Acceso y admisión a las enseñanzas univers"
+    ],
+    [
+      "BOE-A-2023-21845",
+      "title5",
+      "art-29",
+      "Artículo 29. Equipo de toma de muestras."
+    ],
+    [
+      "BOE-A-2023-22763",
+      "title6",
+      "art-120",
+      "Artículo 120. Incentivos."
     ]
   ],
   "ayude": [
@@ -4015,6 +4039,12 @@ window.BOE_SEARCH_SHARDS["ay"] = {
       "title2",
       "art-4",
       "Artículo 4. Derecho a la información asistencial."
+    ],
+    [
+      "BOE-A-2009-2074",
+      "title5",
+      "art-80",
+      "Artículo 80. Cualidades en el apoyo al mando."
     ]
   ],
   "ayudarles": [

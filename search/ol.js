@@ -143,6 +143,12 @@ window.BOE_SEARCH_SHARDS["ol"] = {
       "title1",
       "art-13",
       "Artículo 13. Exenciones."
+    ],
+    [
+      "BOE-A-2023-21845",
+      "title4",
+      "art-13",
+      "Artículo 13. Prevención del dopaje a través de la educa"
     ]
   ],
   "oleaginosos": [
@@ -327,6 +333,60 @@ window.BOE_SEARCH_SHARDS["ol"] = {
       "title1",
       "art-39",
       "Artículo 39. Derogación parcial del Real Decreto 2551/1"
+    ],
+    [
+      "BOE-A-2021-14318",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2021-14318",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2021-14318",
+      "title1",
+      "art-3",
+      "Artículo 3. Denominaciones y definiciones de los produc"
+    ],
+    [
+      "BOE-A-2021-14318",
+      "title1",
+      "art-4",
+      "Artículo 4. Obligaciones de trazabilidad."
+    ],
+    [
+      "BOE-A-2021-14318",
+      "title1",
+      "art-6",
+      "Artículo 6. Obligaciones específicas en relación con lo"
+    ],
+    [
+      "BOE-A-2021-14318",
+      "title1",
+      "art-7",
+      "Artículo 7. Obligaciones específicas en relación con lo"
+    ],
+    [
+      "BOE-A-2021-14318",
+      "title1",
+      "art-8",
+      "Artículo 8. Prácticas prohibidas."
+    ],
+    [
+      "BOE-A-2021-14318",
+      "title1",
+      "art-9",
+      "Artículo 9. Control oficial, coordinación y régimen san"
+    ],
+    [
+      "BOE-A-2021-14318",
+      "title1",
+      "art-10",
+      "Artículo 10. Mejora de la percepción de los consumidore"
     ]
   ],
   "olimpicas": [
@@ -513,6 +573,18 @@ window.BOE_SEARCH_SHARDS["ol"] = {
       "title6",
       "art-17",
       "Articulo 17. Sebos alimenticios."
+    ],
+    [
+      "BOE-A-1990-15104",
+      "title4",
+      "art-3",
+      "Artículo 3. Manipulaciones permitidas."
+    ],
+    [
+      "BOE-A-2021-14318",
+      "title1",
+      "art-7",
+      "Artículo 7. Obligaciones específicas en relación con lo"
     ]
   ],
   "olvido": [
@@ -521,6 +593,18 @@ window.BOE_SEARCH_SHARDS["ol"] = {
       "title2",
       "art-9",
       "Artículo 9. Formación sobre salud sexual y reproductiva"
+    ],
+    [
+      "BOE-A-2018-16673",
+      "title10",
+      "art-93",
+      "Artículo 93. Derecho al olvido en búsquedas de Internet"
+    ],
+    [
+      "BOE-A-2018-16673",
+      "title10",
+      "art-94",
+      "Artículo 94. Derecho al olvido en servicios de redes so"
     ]
   ],
   "olas": [
@@ -623,6 +707,12 @@ window.BOE_SEARCH_SHARDS["ol"] = {
       "title1",
       "art-16",
       "Artículo 16. Incumplimiento de la obligación de declara"
+    ],
+    [
+      "BOE-A-2021-14318",
+      "title1",
+      "art-9",
+      "Artículo 9. Control oficial, coordinación y régimen san"
     ]
   ],
   "olvidar": [
@@ -713,6 +803,12 @@ window.BOE_SEARCH_SHARDS["ol"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2021-14318",
+      "title1",
+      "art-3",
+      "Artículo 3. Denominaciones y definiciones de los produc"
     ]
   ],
   "oliveral": [
@@ -771,6 +867,30 @@ window.BOE_SEARCH_SHARDS["ol"] = {
       "title6",
       "art-20",
       "Articulo 20. Grasa de palmiste."
+    ]
+  ],
+  "oleicola": [
+    [
+      "BOE-A-2021-14318",
+      "title1",
+      "art-3",
+      "Artículo 3. Denominaciones y definiciones de los produc"
+    ]
+  ],
+  "olivarera": [
+    [
+      "BOE-A-2021-14318",
+      "title1",
+      "art-3",
+      "Artículo 3. Denominaciones y definiciones de los produc"
+    ]
+  ],
+  "oleosa": [
+    [
+      "BOE-A-2021-14318",
+      "title1",
+      "art-8",
+      "Artículo 8. Prácticas prohibidas."
     ]
   ]
 };

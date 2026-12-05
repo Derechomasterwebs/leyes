@@ -271,6 +271,12 @@ window.BOE_SEARCH_SHARDS["ww"] = {
       "title36",
       "art-32-9",
       "Artículo 32. Autoridades competentes."
+    ],
+    [
+      "BOE-A-2023-21844",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ]
 };

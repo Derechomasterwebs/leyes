@@ -697,6 +697,12 @@ window.BOE_SEARCH_SHARDS["oi"] = {
       "title3",
       "art-31-ter",
       "Artículo 31 ter. La Subdirección de Inteligencia Económ"
+    ],
+    [
+      "BOE-A-2007-19326",
+      "title9",
+      "art-38",
+      "Artículo 38. Convalidaciones entre módulos de enseñanza"
     ]
   ],
   "oida": [
@@ -1011,6 +1017,24 @@ window.BOE_SEARCH_SHARDS["oi"] = {
       "title18",
       "art-60-4",
       "Artículo 60. La recuperación de los costes de las medid"
+    ],
+    [
+      "BOE-A-2023-21845",
+      "title5",
+      "art-53",
+      "Artículo 53. Gestión de resultados adversos en el Pasap"
+    ],
+    [
+      "BOE-A-2015-1455",
+      "title4",
+      "art-81",
+      "Artículo 81. Supervisión de los grupos consolidables."
+    ],
+    [
+      "BOE-A-2023-22765",
+      "title4",
+      "art-19",
+      "Artículo 19. Supervisión de los grupos consolidables."
     ]
   ],
   "oidos": [
@@ -1313,6 +1337,12 @@ window.BOE_SEARCH_SHARDS["oi"] = {
       "title10",
       "art-32",
       "Artículo 32. Derechos de los y las representantes estud"
+    ],
+    [
+      "BOE-A-1993-20613",
+      "title3",
+      "art-41",
+      "Artículo 41."
     ]
   ],
   "oidas": [
@@ -1705,6 +1735,12 @@ window.BOE_SEARCH_SHARDS["oi"] = {
       "title2",
       "art-37",
       "Artículo 37. Funciones de nivel superior."
+    ],
+    [
+      "BOE-A-2023-22764",
+      "title4",
+      "art-104",
+      "Artículo 104. Participaciones de control en organismos "
     ]
   ],
   "oicvm": [
@@ -1915,6 +1951,24 @@ window.BOE_SEARCH_SHARDS["oi"] = {
       "title5",
       "art-79",
       "Artículo 79."
+    ],
+    [
+      "BOE-A-2014-12652",
+      "title4",
+      "art-46",
+      "Artículo 46. Tramitación."
+    ],
+    [
+      "BOE-A-1964-2140",
+      "title4",
+      "art-91",
+      "Artículo 91."
+    ],
+    [
+      "BOE-A-1983-20906",
+      "title4",
+      "art-42",
+      "Art. 42."
     ]
   ],
   "oiran": [

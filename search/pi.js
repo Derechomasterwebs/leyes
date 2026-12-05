@@ -415,6 +415,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title1",
       "art-9",
       "Artículo 9. Funciones del veterinario oficial, autoriza"
+    ],
+    [
+      "BOE-A-2015-11723",
+      "title2",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "pieza": [
@@ -917,6 +923,36 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title3",
       "art-51",
       "Artículo 51. Formación básica en Veterinaria."
+    ],
+    [
+      "BOE-A-2003-8717",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2003-8717",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2003-8717",
+      "title1",
+      "art-6",
+      "Artículo 6. Contenido en sustancias indeseables de los "
+    ],
+    [
+      "BOE-A-2003-8717",
+      "title1",
+      "art-9",
+      "Artículo 9. Responsabilidad de los explotadores de empr"
+    ],
+    [
+      "BOE-A-2015-8563",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "pienso": [
@@ -1107,6 +1143,18 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title4",
       "art-23",
       "Artículo 23. Incorporación a instancia de parte."
+    ],
+    [
+      "BOE-A-2023-21845",
+      "title3",
+      "art-7",
+      "Artículo 7. Solicitud, tramitación y resolución de los "
+    ],
+    [
+      "BOE-A-2023-22764",
+      "title4",
+      "art-160",
+      "Artículo 160. Pérdida de la condición de entidad partic"
     ]
   ],
   "pierdan": [
@@ -1199,6 +1247,18 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title2",
       "art-8",
       "Artículo 8. Financiación mediante subvenciones. Cuestio"
+    ],
+    [
+      "BOE-A-2015-11162",
+      "title4",
+      "art-27",
+      "Artículo 27. Convenios de colaboración."
+    ],
+    [
+      "BOE-A-2023-22763",
+      "title5",
+      "art-76",
+      "Artículo 76. Medidas de organización interna en materia"
     ]
   ],
   "piden": [
@@ -1289,6 +1349,18 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title4",
       "art-83",
       "Artículo 83. Embargos de bienes inmuebles y de derechos"
+    ],
+    [
+      "BOE-A-2015-11723",
+      "title3",
+      "art-9",
+      "Artículo 9. Participación pública y privada en las actu"
+    ],
+    [
+      "BOE-A-1982-28915",
+      "title3",
+      "art-27",
+      "Art. 27."
     ]
   ],
   "pignoraticios": [
@@ -1345,6 +1417,18 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title5",
       "art-33",
       "Artículo 33. Transmisión de posibilidades de pesca."
+    ],
+    [
+      "BOE-A-2023-22764",
+      "title2",
+      "art-24",
+      "Artículo 24. Inmovilización registral de los valores ne"
+    ],
+    [
+      "BOE-A-2023-22764",
+      "title2",
+      "art-56",
+      "Artículo 56. Inscripción de las transmisiones."
     ]
   ],
   "pidiendole": [
@@ -1421,6 +1505,18 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title2",
       "art-11",
       "Artículo 11"
+    ],
+    [
+      "BOE-A-1964-2140",
+      "title4",
+      "art-37",
+      "Artículo 37."
+    ],
+    [
+      "BOE-A-2023-22764",
+      "title4",
+      "art-107",
+      "Artículo 107. Pérdida y suspensión de la condición de m"
     ]
   ],
   "pignoracion": [
@@ -1495,6 +1591,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title3",
       "art-20",
       "Artículo 20. Medidas reforzadas de diligencia debida."
+    ],
+    [
+      "BOE-A-2015-1455",
+      "title2",
+      "art-8",
+      "Artículo 8. Limitaciones temporales a la actividad de l"
     ]
   ],
   "pignorase": [
@@ -1715,6 +1817,18 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title1",
       "art-5",
       "Artículo 5. Dirección General del Dato."
+    ],
+    [
+      "BOE-A-1983-20906",
+      "title3",
+      "art-22",
+      "Art. 22."
+    ],
+    [
+      "BOE-A-1982-28915",
+      "title3",
+      "art-15",
+      "Art. 15."
     ]
   ],
   "piedras": [
@@ -2011,6 +2125,18 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title7",
       "art-56",
       "Artículo 56."
+    ],
+    [
+      "BOE-A-1996-750",
+      "title4",
+      "art-32",
+      "Artículo 32. Insostenibilidad de la pretensión."
+    ],
+    [
+      "BOE-A-1999-8932",
+      "title1",
+      "articulo-primero-regimen-local",
+      "Artículo primero. Régimen Local."
     ]
   ],
   "pidieren": [
@@ -2069,6 +2195,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title4",
       "art-89",
       "Artículo 89. Derecho de garantía financiera por anticip"
+    ],
+    [
+      "BOE-A-2023-22764",
+      "title4",
+      "art-149",
+      "Artículo 149. Derecho de garantía financiera por antici"
     ]
   ],
   "piensa": [
@@ -2397,6 +2529,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title15",
       "art-21-7",
       "Artículo 21. Dotaciones para usos recreativos."
+    ],
+    [
+      "BOE-A-2024-25205",
+      "title3",
+      "art-29",
+      "Artículo 29. Condiciones previas a la concesión de la a"
     ]
   ],
   "pivat": [
@@ -2815,6 +2953,30 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title3",
       "art-57",
       "Artículo 57. Órganos de supervisión y de evaluación."
+    ],
+    [
+      "BOE-A-1983-20906",
+      "title3",
+      "art-18",
+      "Art. 18."
+    ],
+    [
+      "BOE-A-1983-20906",
+      "title3",
+      "art-21",
+      "Art. 21."
+    ],
+    [
+      "BOE-A-2023-22764",
+      "title4",
+      "art-142",
+      "Artículo 142. Intervención de una entidad de contrapart"
+    ],
+    [
+      "BOE-A-2023-22764",
+      "title4",
+      "art-143",
+      "Artículo 143. Liquidación de operaciones sobre valores "
     ]
   ],
   "pie": [
@@ -2997,6 +3159,24 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title3",
       "art-6-4",
       "Artículo 6. Condiciones de referencia, límites de cambi"
+    ],
+    [
+      "BOE-A-1982-28915",
+      "title3",
+      "art-28",
+      "Art. 28."
+    ],
+    [
+      "BOE-A-1982-28915",
+      "title3",
+      "art-29",
+      "Art. 29."
+    ],
+    [
+      "BOE-A-1982-28915",
+      "title4",
+      "art-59",
+      "Art. 59."
     ]
   ],
   "pilas": [
@@ -3059,6 +3239,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title18",
       "art-39-6",
       "Artículo 39. Criterios generales de diseño para obras d"
+    ],
+    [
+      "BOE-A-1982-28915",
+      "title3",
+      "art-15",
+      "Art. 15."
     ]
   ],
   "pidan": [
@@ -3195,6 +3381,18 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title1",
       "art-18",
       "Artículo 18. Confidencialidad."
+    ],
+    [
+      "BOE-A-1996-750",
+      "title2",
+      "art-12",
+      "Artículo 12. Solicitud del derecho."
+    ],
+    [
+      "BOE-A-2023-22763",
+      "title6",
+      "art-114",
+      "Artículo 114. Información referente a la clasificación "
     ]
   ],
   "pidiera": [
@@ -3417,6 +3615,24 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title6",
       "art-120",
       "Art. 120. Condiciones de permanencia o almacenamiento."
+    ],
+    [
+      "BOE-A-2023-21845",
+      "title5",
+      "art-20",
+      "Artículo 20. Datos de localización."
+    ],
+    [
+      "BOE-A-1982-28915",
+      "title3",
+      "art-12",
+      "Art. 12."
+    ],
+    [
+      "BOE-A-1982-28915",
+      "title3",
+      "art-17",
+      "Art. 17."
     ]
   ],
   "pii": [
@@ -3579,6 +3795,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title2",
       "art-4",
       "Artículo 4. Solicitud de punto de acceso y conexión."
+    ],
+    [
+      "BOE-A-2024-25205",
+      "title4",
+      "art-44",
+      "Artículo 44. Definición y clasificación."
     ]
   ],
   "pilar": [
@@ -3869,6 +4091,36 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title9",
       "art-298",
       "Artículo 298. Infracciones relativas al incumplimiento "
+    ],
+    [
+      "BOE-A-2023-22763",
+      "title7",
+      "art-146",
+      "Artículo 146. Requisito de autorización."
+    ],
+    [
+      "BOE-A-2023-22763",
+      "title7",
+      "art-152",
+      "Artículo 152. Requisitos de difusión y tratamiento de l"
+    ],
+    [
+      "BOE-A-2023-22763",
+      "title7",
+      "art-154",
+      "Artículo 154. Requisitos relativos al órgano de adminis"
+    ],
+    [
+      "BOE-A-2023-22763",
+      "title7",
+      "art-155",
+      "Artículo 155. Requisitos de organización para la gestió"
+    ],
+    [
+      "BOE-A-2023-22763",
+      "title7",
+      "art-156",
+      "Artículo 156. Requisitos de organización para asegurar "
     ]
   ],
   "pila": [
@@ -3919,6 +4171,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title3",
       "art-98",
       "Artículo 98."
+    ],
+    [
+      "BOE-A-2015-11723",
+      "title4",
+      "art-20",
+      "Artículo 20. Criterios básicos de utilización del suelo"
     ]
   ],
   "pidiendo": [
@@ -4469,6 +4727,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title33",
       "art-11-9",
       "Artículo 11. Dotaciones y demanda de abastecimiento."
+    ],
+    [
+      "BOE-A-2024-25205",
+      "title3",
+      "art-29",
+      "Artículo 29. Condiciones previas a la concesión de la a"
     ]
   ],
   "pigmentos": [
@@ -4823,6 +5087,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title3",
       "art-13",
       "Artículo 13. Condiciones para la autorización de los pr"
+    ],
+    [
+      "BOE-A-1983-20906",
+      "title3",
+      "art-32",
+      "Art. 32."
     ]
   ],
   "piezometrica": [
@@ -4983,6 +5253,14 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title1",
       "art-35",
       "Artículo 35. Derogación parcial de las normas de calida"
+    ]
+  ],
+  "pirico": [
+    [
+      "BOE-A-1982-28915",
+      "title3",
+      "art-20",
+      "Art. 20."
     ]
   ]
 };

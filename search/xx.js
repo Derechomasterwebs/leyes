@@ -91,6 +91,12 @@ window.BOE_SEARCH_SHARDS["xx"] = {
       "title2",
       "art-9",
       "Artículo 9. Actividad."
+    ],
+    [
+      "BOE-A-2023-22764",
+      "title4",
+      "art-129",
+      "Artículo 129. Límites a las posiciones y controles de l"
     ]
   ],
   "xxvi": [

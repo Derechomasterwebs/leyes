@@ -109,6 +109,18 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title1",
       "art-15",
       "Artículo 15. Notificación de operaciones sospechosas."
+    ],
+    [
+      "BOE-A-2014-12652",
+      "title2",
+      "art-7",
+      "Artículo 7. Faltas graves."
+    ],
+    [
+      "BOE-A-2014-12652",
+      "title2",
+      "art-8",
+      "Artículo 8. Faltas muy graves."
     ]
   ],
   "psicologicos": [
@@ -353,6 +365,18 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title4",
       "art-31",
       "Artículo 31. Sensibilización y tratamiento especifico d"
+    ],
+    [
+      "BOE-A-2015-7730",
+      "title2",
+      "art-16",
+      "Artículo 16. Definición."
+    ],
+    [
+      "BOE-A-2024-25205",
+      "title2",
+      "art-12",
+      "Artículo 12. Responsabilidad del titular."
     ]
   ],
   "psiquiatricos": [
@@ -549,6 +573,42 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title2",
       "art-4",
       "Artículo 4. Principios."
+    ],
+    [
+      "BOE-A-1996-750",
+      "title1",
+      "art-6",
+      "Artículo 6. Contenido material del derecho."
+    ],
+    [
+      "BOE-A-2024-25205",
+      "title7",
+      "art-65",
+      "Artículo 65. Tramitación."
+    ],
+    [
+      "BOE-A-2024-25205",
+      "title7",
+      "art-72",
+      "Artículo 72. Tramitación."
+    ],
+    [
+      "BOE-A-2024-25205",
+      "title7",
+      "art-75",
+      "Artículo 75. Término de la vigencia."
+    ],
+    [
+      "BOE-A-2024-25205",
+      "title7",
+      "art-80",
+      "Artículo 80. Obligaciones y facultades."
+    ],
+    [
+      "BOE-A-2024-25205",
+      "title8",
+      "art-88",
+      "Artículo 88. Término de la vigencia."
     ]
   ],
   "psicologos": [
@@ -945,6 +1005,24 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title2",
       "art-30",
       "Art. 30. Obligaciones del operador del muelle."
+    ],
+    [
+      "BOE-A-2023-21845",
+      "title5",
+      "art-28",
+      "Artículo 28. Disposiciones generales."
+    ],
+    [
+      "BOE-A-2024-25205",
+      "title7",
+      "art-77",
+      "Artículo 77. Comunicaciones necesarias."
+    ],
+    [
+      "BOE-A-2024-25205",
+      "title8",
+      "art-90",
+      "Artículo 90. Comunicaciones necesarias."
     ]
   ],
   "psiquicos": [
@@ -1073,6 +1151,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title1",
       "art-3",
       "Artículo 3. Gastos deducibles e incrementos y disminuci"
+    ],
+    [
+      "BOE-A-1982-28915",
+      "title4",
+      "art-67",
+      "Art. 67."
     ]
   ],
   "psicotecnicas": [
@@ -1201,6 +1285,18 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title2",
       "art-52",
       "Artículo 52. Régimen Especial de los Funcionarios de a "
+    ],
+    [
+      "BOE-A-2014-12652",
+      "title2",
+      "art-8",
+      "Artículo 8. Faltas muy graves."
+    ],
+    [
+      "BOE-A-2014-12652",
+      "title5",
+      "art-63",
+      "Artículo 63. Suspensión o inejecución de sanciones."
     ]
   ],
   "psicofisicas": [
@@ -1281,6 +1377,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title2",
       "art-51",
       "Artículo 51. Régimen Especial de la Seguridad Social de"
+    ],
+    [
+      "BOE-A-2009-2074",
+      "title3",
+      "art-40",
+      "Artículo 40. Cuidado de la salud."
     ]
   ],
   "psiquiatrico": [

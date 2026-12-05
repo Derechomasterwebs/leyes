@@ -110,5 +110,13 @@ window.BOE_SEARCH_SHARDS["pn"] = {
       "art-23",
       "Artículo 23. Inspecciones fitosanitarias por parte de l"
     ]
+  ],
+  "pnj": [
+    [
+      "BOE-A-2013-13766",
+      "title7",
+      "art-22",
+      "Artículo 22. Definiciones a efectos del incentivo a la "
+    ]
   ]
 };

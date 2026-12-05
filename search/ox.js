@@ -205,6 +205,12 @@ window.BOE_SEARCH_SHARDS["ox"] = {
       "title1",
       "art-22-bis",
       "Artículo 22 bis. Presencia de los recursos preventivos."
+    ],
+    [
+      "BOE-A-2021-14318",
+      "title1",
+      "art-8",
+      "Artículo 8. Prácticas prohibidas."
     ]
   ],
   "oxidante": [
@@ -239,6 +245,12 @@ window.BOE_SEARCH_SHARDS["ox"] = {
       "title7",
       "art-29",
       "Artículo 29. Prohibiciones."
+    ],
+    [
+      "BOE-A-2021-14318",
+      "title1",
+      "art-8",
+      "Artículo 8. Prácticas prohibidas."
     ]
   ],
   "oxigenoterapia": [
@@ -261,6 +273,14 @@ window.BOE_SEARCH_SHARDS["ox"] = {
       "title7",
       "art-29",
       "Artículo 29. Prohibiciones."
+    ]
+  ],
+  "oxidativos": [
+    [
+      "BOE-A-2021-14318",
+      "title1",
+      "art-7",
+      "Artículo 7. Obligaciones específicas en relación con lo"
     ]
   ]
 };

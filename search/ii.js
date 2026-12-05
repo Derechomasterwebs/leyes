@@ -1580,5 +1580,13 @@ window.BOE_SEARCH_SHARDS["ii"] = {
       "art-11",
       "Artículo 11. Procedimiento de inclusión de una sustanci"
     ]
+  ],
+  "iimites": [
+    [
+      "BOE-A-1989-14441",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación y Iímites."
+    ]
   ]
 };

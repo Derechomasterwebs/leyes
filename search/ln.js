@@ -24,5 +24,13 @@ window.BOE_SEARCH_SHARDS["ln"] = {
       "articulo-once",
       "Artículo once"
     ]
+  ],
+  "lnsalubres": [
+    [
+      "BOE-A-1982-28915",
+      "title3",
+      "art-37",
+      "Art. 37."
+    ]
   ]
 };

@@ -4754,5 +4754,21 @@ window.BOE_SEARCH_SHARDS["ig"] = {
       "art-11",
       "Artículo 11. Requisitos higiénico-sanitarios."
     ]
+  ],
+  "ignifugados": [
+    [
+      "BOE-A-1982-28915",
+      "title3",
+      "art-14",
+      "Art. 14."
+    ]
+  ],
+  "ignifugas": [
+    [
+      "BOE-A-1982-28915",
+      "title3",
+      "art-33",
+      "Art. 33."
+    ]
   ]
 };

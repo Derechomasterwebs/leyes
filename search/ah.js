@@ -1185,6 +1185,18 @@ window.BOE_SEARCH_SHARDS["ah"] = {
       "title18",
       "art-28-4",
       "Artículo 28. Medidas relativas a la modernización de re"
+    ],
+    [
+      "BOE-A-2015-1455",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2015-1455",
+      "title2",
+      "art-20",
+      "Artículo 20. Oficinas de las entidades de crédito."
     ]
   ],
   "ahorradores": [

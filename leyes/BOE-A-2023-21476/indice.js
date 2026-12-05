@@ -1,0 +1,101 @@
+// Índice de artículos de BOE-A-2023-21476 agrupados por Título.
+window.BOE_INDICES = window.BOE_INDICES || {};
+window.BOE_INDICES["BOE-A-2023-21476"] = {
+  "idBoe": "BOE-A-2023-21476",
+  "titulo": "Real Decreto 785/2023, de 17 de octubre, por el que se desarrollan determinadas disposiciones de la Unión Europea que establecen medidas para responder a problemas específicos en los sectores de frutas y hortalizas y vitivinícola causados por fenómenos meteorológicos adversos y por las perturbaciones del mercado.",
+  "rango": "Real Decreto",
+  "ambito": "Estatal",
+  "fechaDisposicion": "20231017",
+  "fechaPublicacion": "20231018",
+  "fechaVigencia": "20231019",
+  "fechaActualizacionBoe": "20261015T064009Z",
+  "estatusDerogacion": "",
+  "fechaDerogacion": "",
+  "estatusAnulacion": "",
+  "fechaAnulacion": "",
+  "vigenciaAgotada": "N",
+  "urlEli": "https://www.boe.es/eli/es/rd/2023/10/17/785",
+  "actualizadoLocal": "2026-12-05",
+  "proximaVigenciaBoe": "",
+  "totalBloques": 3,
+  "articulos": [
+    {
+      "id": "art-1",
+      "titulo": "Artículo 1. Objeto y ámbito de aplicación.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2023-21476/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "CAPÍTULO I — Disposiciones generales",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-2",
+      "titulo": "Artículo 2. Ampliación de la vigencia de las autorizaciones de plantaciones de viñedo cuya vigencia finaliza en 2023.",
+      "bloque": "title2",
+      "archivo": "leyes/BOE-A-2023-21476/title2.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "CAPÍTULO II — Medidas aplicables a las regiones afectadas por los fenómenos meteorológicos adversos de la primavera de 2023 que determinen las comunidades autónomas en su ámbito territorial",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-3",
+      "titulo": "Artículo 3. Excepciones temporales a las disposiciones transitorias establecidas en el artículo 5, apartado 7, letra b), del Reglamento (UE) 2021/2117 para la Reestructuración y reconversión de viñedos.",
+      "bloque": "title2",
+      "archivo": "leyes/BOE-A-2023-21476/title2.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "CAPÍTULO II — Medidas aplicables a las regiones afectadas por los fenómenos meteorológicos adversos de la primavera de 2023 que determinen las comunidades autónomas en su ámbito territorial",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-4",
+      "titulo": "Artículo 4. Excepciones temporales a determinadas disposiciones del Real Decreto 1179/2018, de 21 de septiembre, por el que se regulan los fondos y programas operativos de las organizaciones de productores del sector de frutas y hortalizas.",
+      "bloque": "title2",
+      "archivo": "leyes/BOE-A-2023-21476/title2.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "CAPÍTULO II — Medidas aplicables a las regiones afectadas por los fenómenos meteorológicos adversos de la primavera de 2023 que determinen las comunidades autónomas en su ámbito territorial",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-5",
+      "titulo": "Artículo 5. Excepciones temporales a determinadas disposiciones del Real Decreto 857/2022, de 11 de octubre, por el que se regulan los fondos y programas operativos de las organizaciones de productores del sector de las frutas y hortalizas y de sus asociaciones en el marco de la intervención sectorial del Plan Estratégico de la Política Agrícola Común.",
+      "bloque": "title2",
+      "archivo": "leyes/BOE-A-2023-21476/title2.md",
+      "historial": true,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "CAPÍTULO II — Medidas aplicables a las regiones afectadas por los fenómenos meteorológicos adversos de la primavera de 2023 que determinen las comunidades autónomas en su ámbito territorial",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-6",
+      "titulo": "Artículo 6. Excepciones temporales al Reglamento Delegado (UE) 2016/1149 para las operaciones de reestructuración y reconversión de viñedos e inversiones en bodegas.",
+      "bloque": "title3",
+      "archivo": "leyes/BOE-A-2023-21476/title3.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "CAPÍTULO III — Medidas aplicables a todo el territorio nacional",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    }
+  ]
+};
