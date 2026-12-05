@@ -3589,6 +3589,24 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title1",
       "art-5",
       "Artículo 5. Comité Técnico y Grupos de Trabajo."
+    ],
+    [
+      "BOE-A-2018-16036",
+      "title2",
+      "art-26",
+      "Artículo 26. Supervisión."
+    ],
+    [
+      "BOE-A-2018-9466",
+      "title3",
+      "art-6",
+      "Artículo 6. Elaboración y aprobación del Programa nacio"
+    ],
+    [
+      "BOE-A-2018-9466",
+      "title4",
+      "art-9",
+      "Artículo 9. Seguimiento de los efectos de la contaminac"
     ]
   ],
   "creacion": [
@@ -5363,6 +5381,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2018-8503",
+      "title1",
+      "art-2",
+      "Artículo 2. Elaboración y publicación de las previsione"
     ]
   ],
   "creditos": [
@@ -9639,6 +9663,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title4",
       "art-13",
       "Artículo 13. Recompensas, cruces, medallas y pensiones "
+    ],
+    [
+      "BOE-A-2018-9462",
+      "title1",
+      "art-3",
+      "Artículo 3. Clasificación obligatoria de canales y exce"
     ]
   ],
   "cria": [
@@ -10909,6 +10939,24 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title4",
       "art-9",
       "Artículo 9. Obligaciones de notificación de incidentes "
+    ],
+    [
+      "BOE-A-2018-16674",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-21-2013-de-9-de-diciem",
+      "Artículo único. Modificación de la Ley 21/2013, de 9 de"
+    ],
+    [
+      "BOE-A-2018-12257",
+      "title2",
+      "art-6",
+      "Artículo 6. Identificación de servicios esenciales y de"
+    ],
+    [
+      "BOE-A-2018-12257",
+      "title3",
+      "art-11",
+      "Artículo 11. Equipos de respuesta a incidentes de segur"
     ]
   ],
   "criticos": [
@@ -11295,6 +11343,48 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title3",
       "art-13",
       "Artículo 13. El Mando Conjunto del Ciberespacio."
+    ],
+    [
+      "BOE-A-2018-16674",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-21-2013-de-9-de-diciem",
+      "Artículo único. Modificación de la Ley 21/2013, de 9 de"
+    ],
+    [
+      "BOE-A-2018-14804",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2018-14804",
+      "title3",
+      "art-7",
+      "Artículo 7. Requisitos de remisión de información."
+    ],
+    [
+      "BOE-A-2018-12257",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2018-12257",
+      "title3",
+      "art-9",
+      "Artículo 9. Autoridades competentes."
+    ],
+    [
+      "BOE-A-2018-12257",
+      "title3",
+      "art-11",
+      "Artículo 11. Equipos de respuesta a incidentes de segur"
+    ],
+    [
+      "BOE-A-2018-12257",
+      "title4",
+      "art-16",
+      "Artículo 16. Obligaciones de seguridad de los operadore"
     ]
   ],
   "creadas": [
@@ -12143,6 +12233,18 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title1",
       "art-3",
       "Artículo 3. Marco básico de los requisitos de elegibili"
+    ],
+    [
+      "BOE-A-2018-6998",
+      "title1",
+      "articulo-segundo-modificacion-del-real-decreto-1434-2002-de-",
+      "Artículo segundo. Modificación del Real Decreto 1434/20"
+    ],
+    [
+      "BOE-A-2018-4957",
+      "title2",
+      "art-6",
+      "Artículo 6. Consejo Superior de los Colegios de Arquite"
     ]
   ],
   "crediticia": [
@@ -12793,6 +12895,18 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title4",
       "art-15",
       "Artículo 15. Herramientas macroprudenciales."
+    ],
+    [
+      "BOE-A-2018-17294",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-35-2003-de-4-de-novi",
+      "Artículo primero. Modificación de la Ley 35/2003, de 4 "
+    ],
+    [
+      "BOE-A-2018-17294",
+      "title1",
+      "articulo-tercero-modificacion-de-la-ley-22-2014-de-12-de-nov",
+      "Artículo tercero. Modificación de la Ley 22/2014, de 12"
     ]
   ],
   "criterio": [
@@ -14033,6 +14147,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title2",
       "art-7",
       "Artículo 7. Transición energética."
+    ],
+    [
+      "BOE-A-2018-5616",
+      "title9",
+      "art-67",
+      "Artículo 67. Ventanilla única."
     ]
   ],
   "crearse": [
@@ -14665,6 +14785,18 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title3",
       "art-7",
       "Artículo 7. Las organizaciones operativas y sus comanda"
+    ],
+    [
+      "BOE-A-2018-5616",
+      "title2",
+      "art-1",
+      "Artículo 1. Objeto, composición y naturaleza organizati"
+    ],
+    [
+      "BOE-A-2018-5616",
+      "title2",
+      "art-4",
+      "Artículo 4. Ámbito territorial."
     ]
   ],
   "creen": [
@@ -15219,6 +15351,24 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title1",
       "art-5",
       "Artículo 5. Comité Técnico y Grupos de Trabajo."
+    ],
+    [
+      "BOE-A-2018-16674",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-21-2013-de-9-de-diciem",
+      "Artículo único. Modificación de la Ley 21/2013, de 9 de"
+    ],
+    [
+      "BOE-A-2018-5616",
+      "title4",
+      "art-22",
+      "Artículo 22. Clases de órganos de gobierno."
+    ],
+    [
+      "BOE-A-2018-1831",
+      "title1",
+      "art-10",
+      "Artículo 10. Composición y competencias de la Comisión "
     ]
   ],
   "cree": [
@@ -15563,6 +15713,18 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title1",
       "art-5",
       "Artículo 5. Protección especial durante el embarazo y l"
+    ],
+    [
+      "BOE-A-2018-16036",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2018-16036",
+      "title4",
+      "art-70",
+      "Artículo 70. Resolución alternativa de conflictos."
     ]
   ],
   "creados": [
@@ -16381,6 +16543,18 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title4",
       "art-11",
       "Artículo 11. Registro de planes de igualdad."
+    ],
+    [
+      "BOE-A-2018-17769",
+      "title2",
+      "articulo-segundo-modificacion-de-la-ley-38-2015-de-29-de-sep",
+      "Artículo segundo. Modificación de la Ley 38/2015, de 29"
+    ],
+    [
+      "BOE-A-2018-5616",
+      "title2",
+      "art-6",
+      "Artículo 6. Fines y funciones de los Colegios."
     ]
   ],
   "criminal": [
@@ -17481,6 +17655,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title3",
       "art-9",
       "Artículo 9. Objetivos generales."
+    ],
+    [
+      "BOE-A-2018-4748",
+      "title3",
+      "art-9",
+      "Artículo 9. Objetivos generales."
     ]
   ],
   "crueldad": [
@@ -18293,6 +18473,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title2",
       "art-6",
       "Artículo 6. Unidad de Información sobre Pasajeros."
+    ],
+    [
+      "BOE-A-2018-14747",
+      "title1",
+      "articulo-unico-consideracion-como-genero-prohibido-de-determ",
+      "Artículo único. Consideración como género prohibido de "
     ]
   ],
   "crecimiento": [
@@ -19913,6 +20099,24 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title1",
       "articulo-primero-modificacion-del-reglamento-de-armas-aproba",
       "Artículo primero. Modificación del Reglamento de Armas,"
+    ],
+    [
+      "BOE-A-2018-16674",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-21-2013-de-9-de-diciem",
+      "Artículo único. Modificación de la Ley 21/2013, de 9 de"
+    ],
+    [
+      "BOE-A-2018-16041",
+      "title3",
+      "art-10",
+      "Artículo 10. Protección física."
+    ],
+    [
+      "BOE-A-2018-12257",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "criados": [
@@ -20315,6 +20519,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title1",
       "art-16",
       "Artículo 16. Equipos."
+    ],
+    [
+      "BOE-A-2018-16041",
+      "title4",
+      "art-32",
+      "Artículo 32. Experiencia operativa."
     ]
   ],
   "crisis": [
@@ -22291,6 +22501,48 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title3",
       "art-12",
       "Artículo 12. Gestión de seguridad por los operadores 5G"
+    ],
+    [
+      "BOE-A-2018-16036",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2018-16036",
+      "title4",
+      "art-38",
+      "Artículo 38. Normas de acceso a la cuenta de pago en ca"
+    ],
+    [
+      "BOE-A-2018-16036",
+      "title4",
+      "art-39",
+      "Artículo 39. Normas de acceso a la información sobre cu"
+    ],
+    [
+      "BOE-A-2018-16036",
+      "title4",
+      "art-41",
+      "Artículo 41. Obligaciones del usuario de servicios de p"
+    ],
+    [
+      "BOE-A-2018-16036",
+      "title4",
+      "art-42",
+      "Artículo 42. Obligaciones del proveedor de servicios de"
+    ],
+    [
+      "BOE-A-2018-16036",
+      "title4",
+      "art-46",
+      "Artículo 46. Responsabilidad del ordenante en caso de o"
+    ],
+    [
+      "BOE-A-2018-16036",
+      "title4",
+      "art-68",
+      "Artículo 68. Autenticación."
     ]
   ],
   "creaciones": [
@@ -22689,6 +22941,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title4",
       "art-14",
       "Artículo 14. Procedimiento de admisión de residuos."
+    ],
+    [
+      "BOE-A-2018-4753",
+      "title5",
+      "art-30",
+      "Artículo 30. Jefes de la Inspección Provincial de Traba"
     ]
   ],
   "creciente": [
@@ -22781,6 +23039,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title4",
       "art-8",
       "Artículo 8. Dotación del Plan de Seguros Agrarios Combi"
+    ],
+    [
+      "BOE-A-2018-3171",
+      "title1",
+      "art-6",
+      "Artículo 6. Dotación al Plan de Seguros Agrarios Combin"
     ]
   ],
   "cruzadas": [
@@ -23327,6 +23591,18 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title1",
       "art-11",
       "Artículo 11. Actuaciones de restauración forestal y med"
+    ],
+    [
+      "BOE-A-2018-4957",
+      "title3",
+      "art-46",
+      "Artículo 46. Las resoluciones sancionadoras."
+    ],
+    [
+      "BOE-A-2018-4957",
+      "title3",
+      "art-48",
+      "Artículo 48. Las sanciones y su clasificación."
     ]
   ],
   "crecidas": [
@@ -24019,6 +24295,18 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title2",
       "art-22",
       "Artículo 22. Flexibilidades respecto al retraso en las "
+    ],
+    [
+      "BOE-A-2018-9030",
+      "title5",
+      "art-16",
+      "Artículo 16. Medios de pago y cuentas pagadoras."
+    ],
+    [
+      "BOE-A-2018-9030",
+      "title5",
+      "art-19",
+      "Artículo 19. Materialización del pago."
     ]
   ],
   "crucetas": [
@@ -24119,6 +24407,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title3",
       "art-9",
       "Artículo 9. Funciones y facultades."
+    ],
+    [
+      "BOE-A-2018-16041",
+      "title2",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "credit": [
@@ -24145,6 +24439,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title4",
       "art-13",
       "Artículo 13. Desajustes temporales negativos generados "
+    ],
+    [
+      "BOE-A-2019-3700",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "cristales": [
@@ -24717,6 +25017,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title1",
       "articulo-tercero-modificacion-del-texto-refundido-de-la-ley-",
       "Artículo tercero. Modificación del Texto Refundido de l"
+    ],
+    [
+      "BOE-A-2018-5616",
+      "title9",
+      "art-67",
+      "Artículo 67. Ventanilla única."
     ]
   ],
   "creativa": [
@@ -25045,6 +25351,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title1",
       "art-14",
       "Artículo 14. Obligaciones de las entidades beneficiaria"
+    ],
+    [
+      "BOE-A-2018-4748",
+      "title2",
+      "art-8",
+      "Artículo 8. Prospectiva del título en el sector o secto"
     ]
   ],
   "creativo": [
@@ -25107,6 +25419,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2018-17990",
+      "title1",
+      "articulo-tercero-modificacion-de-la-ley-27-2014-de-27-de-nov",
+      "Artículo tercero. Modificación de la Ley 27/2014, de 27"
     ]
   ],
   "cruzamientos": [
@@ -26461,6 +26779,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title6",
       "art-132",
       "Artículo 132. Revisión de los instrumentos financieros."
+    ],
+    [
+      "BOE-A-2018-12257",
+      "title5",
+      "art-21",
+      "Artículo 21. Factores para determinar la importancia de"
     ]
   ],
   "crucero": [
@@ -27775,6 +28099,24 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title4",
       "art-14",
       "Artículo 14. Órgano de supervisión."
+    ],
+    [
+      "BOE-A-2018-12257",
+      "title3",
+      "art-9",
+      "Artículo 9. Autoridades competentes."
+    ],
+    [
+      "BOE-A-2018-12257",
+      "title3",
+      "art-11",
+      "Artículo 11. Equipos de respuesta a incidentes de segur"
+    ],
+    [
+      "BOE-A-2018-12257",
+      "title4",
+      "art-16",
+      "Artículo 16. Obligaciones de seguridad de los operadore"
     ]
   ],
   "cronogramas": [
@@ -29247,6 +29589,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title2",
       "art-4",
       "Artículo 4. Integración e interoperabilidad de datos y "
+    ],
+    [
+      "BOE-A-2018-16674",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-21-2013-de-9-de-diciem",
+      "Artículo único. Modificación de la Ley 21/2013, de 9 de"
     ]
   ],
   "crt": [

@@ -15,6 +15,12 @@ window.BOE_SEARCH_SHARDS["nf"] = {
       "title1",
       "art-10",
       "Artículo 10. Mecanismos de información a la Comisión Eu"
+    ],
+    [
+      "BOE-A-2018-9466",
+      "title2",
+      "art-4",
+      "Artículo 4. Compromisos nacionales de reducción de emis"
     ]
   ]
 };

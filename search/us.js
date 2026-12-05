@@ -1985,6 +1985,12 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title5",
       "art-15",
       "Artículo 15. Autorización para el otorgamiento de avale"
+    ],
+    [
+      "BOE-A-2018-7834",
+      "title1",
+      "art-6",
+      "Artículo 6. Descripción de la condecoración correspondi"
     ]
   ],
   "uso": [
@@ -7675,6 +7681,12 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title6",
       "art-53",
       "Artículo 53. Cambio de apellidos mediante declaración d"
+    ],
+    [
+      "BOE-A-2018-3760",
+      "title2",
+      "art-4",
+      "Artículo 4. Función de control y fiscalización interna "
     ]
   ],
   "usarlos": [
@@ -9643,6 +9655,18 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title3",
       "art-23",
       "Artículo 23. Pago aplazado."
+    ],
+    [
+      "BOE-A-2018-17599",
+      "title1",
+      "art-3",
+      "Artículo 3. Modificación del Real Decreto 676/2014, de "
+    ],
+    [
+      "BOE-A-2018-17769",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-17-2001-de-7-de-dici",
+      "Artículo primero. Modificación de la Ley 17/2001, de 7 "
     ]
   ],
   "usura": [
@@ -9781,6 +9805,18 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title5",
       "art-15",
       "Artículo 15. Prohibiciones y limitaciones generales sob"
+    ],
+    [
+      "BOE-A-2018-17769",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-17-2001-de-7-de-dici",
+      "Artículo primero. Modificación de la Ley 17/2001, de 7 "
+    ],
+    [
+      "BOE-A-2018-17769",
+      "title2",
+      "articulo-segundo-modificacion-de-la-ley-38-2015-de-29-de-sep",
+      "Artículo segundo. Modificación de la Ley 38/2015, de 29"
     ]
   ],
   "usa": [
@@ -10127,6 +10163,18 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title3",
       "art-21",
       "Artículo 21. Sanciones."
+    ],
+    [
+      "BOE-A-2018-17769",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-17-2001-de-7-de-dici",
+      "Artículo primero. Modificación de la Ley 17/2001, de 7 "
+    ],
+    [
+      "BOE-A-2018-7834",
+      "title1",
+      "art-3",
+      "Artículo 3. Normas generales sobre el procedimiento par"
     ]
   ],
   "usb": [
@@ -10509,6 +10557,12 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title41",
       "art-795",
       "Artículo 795."
+    ],
+    [
+      "BOE-A-2018-4957",
+      "title3",
+      "art-47",
+      "Artículo 47. Calificación de las infracciones."
     ]
   ],
   "usurpados": [
@@ -10769,6 +10823,12 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title16",
       "art-341",
       "Art. 341."
+    ],
+    [
+      "BOE-A-2018-17769",
+      "title3",
+      "articulo-cuarto-modificacion-del-texto-refundido-de-la-ley-g",
+      "Artículo cuarto. Modificación del texto refundido de la"
     ]
   ]
 };

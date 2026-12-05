@@ -197,6 +197,12 @@ window.BOE_SEARCH_SHARDS["bc"] = {
       "title3",
       "art-44",
       "Artículo 44. Previsiones relativas a la actualización d"
+    ],
+    [
+      "BOE-A-2018-16036",
+      "title4",
+      "art-67",
+      "Artículo 67. Notificación de incidentes."
     ]
   ],
   "bcbc103": [

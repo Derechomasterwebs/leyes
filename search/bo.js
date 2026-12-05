@@ -3237,6 +3237,24 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title1",
       "art-9",
       "Artículo 9. Requisitos adicionales en comarcas o unidad"
+    ],
+    [
+      "BOE-A-2018-9463",
+      "title2",
+      "art-3",
+      "Artículo 3. Categorías de las canales."
+    ],
+    [
+      "BOE-A-2018-9463",
+      "title4",
+      "art-14",
+      "Artículo 14. Registro de precios de mercado de las cana"
+    ],
+    [
+      "BOE-A-2018-9463",
+      "title5",
+      "art-19",
+      "Artículo 19. Controles."
     ]
   ],
   "bonos": [
@@ -4531,6 +4549,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title1",
       "art-6",
       "Artículo 6. Condiciones de seguridad y habitabilidad pa"
+    ],
+    [
+      "BOE-A-2018-5616",
+      "title5",
+      "art-47",
+      "Artículo 47. Régimen de la actividad de los entes coleg"
     ]
   ],
   "bolsa": [
@@ -4905,6 +4929,18 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title1",
       "art-3",
       "Artículo 3. Exenciones."
+    ],
+    [
+      "BOE-A-2018-6651",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2018-6651",
+      "title2",
+      "art-4",
+      "Artículo 4. Medidas para reducir el consumo de bolsas d"
     ]
   ],
   "bolsas": [
@@ -5543,6 +5579,66 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title2",
       "art-10",
       "Artículo 10. Inversiones elegibles."
+    ],
+    [
+      "BOE-A-2019-3700",
+      "title3",
+      "art-12",
+      "Artículo 12. Derechos específicos en materia de investi"
+    ],
+    [
+      "BOE-A-2018-6651",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y finalidad."
+    ],
+    [
+      "BOE-A-2018-6651",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2018-6651",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2018-6651",
+      "title2",
+      "art-4",
+      "Artículo 4. Medidas para reducir el consumo de bolsas d"
+    ],
+    [
+      "BOE-A-2018-6651",
+      "title2",
+      "art-5",
+      "Artículo 5. Obligaciones de marcado de las bolsas de pl"
+    ],
+    [
+      "BOE-A-2018-6651",
+      "title2",
+      "art-6",
+      "Artículo 6. Campañas de sensibilización e información."
+    ],
+    [
+      "BOE-A-2018-6651",
+      "title3",
+      "art-7",
+      "Artículo 7. Creación del Registro de Productores de Pro"
+    ],
+    [
+      "BOE-A-2018-6651",
+      "title3",
+      "art-8",
+      "Artículo 8. Inscripción de los fabricantes de bolsas de"
+    ],
+    [
+      "BOE-A-2018-6651",
+      "title3",
+      "art-9",
+      "Artículo 9. Obligaciones de información en materia de b"
     ]
   ],
   "bonificacion": [
@@ -7381,6 +7477,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title7",
       "art-10-6",
       "Artículo 10. Recarga de recipientes de otros países."
+    ],
+    [
+      "BOE-A-2018-17769",
+      "title2",
+      "articulo-segundo-modificacion-de-la-ley-38-2015-de-29-de-sep",
+      "Artículo segundo. Modificación de la Ley 38/2015, de 29"
     ]
   ],
   "bosques": [
@@ -7641,6 +7743,24 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title2",
       "art-11",
       "Artículo 11. Resolución."
+    ],
+    [
+      "BOE-A-2018-15237",
+      "title1",
+      "art-3",
+      "Artículo 3. Composición."
+    ],
+    [
+      "BOE-A-2018-15237",
+      "title1",
+      "art-4",
+      "Artículo 4. Secretaría del Consejo."
+    ],
+    [
+      "BOE-A-2018-15237",
+      "title1",
+      "art-5",
+      "Artículo 5. Nombramiento y mandato."
     ]
   ],
   "botanica": [
@@ -8859,6 +8979,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title3",
       "art-13",
       "Artículo 13. Actuaciones subvencionables."
+    ],
+    [
+      "BOE-A-2018-3171",
+      "title1",
+      "art-10",
+      "Artículo 10. Modificación del texto refundido de la Ley"
     ]
   ],
   "bonald": [
@@ -9801,6 +9927,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title3",
       "art-12",
       "Artículo 12. Inversiones subvencionables."
+    ],
+    [
+      "BOE-A-2018-7834",
+      "title1",
+      "art-6",
+      "Artículo 6. Descripción de la condecoración correspondi"
     ]
   ],
   "bombas": [
@@ -10359,6 +10491,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title4",
       "art-97",
       "Artículo 97. Prerrogativas, tratamiento y distinciones."
+    ],
+    [
+      "BOE-A-2018-7834",
+      "title1",
+      "art-6",
+      "Artículo 6. Descripción de la condecoración correspondi"
     ]
   ],
   "bocamangas": [
@@ -10773,6 +10911,18 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title1",
       "art-10",
       "Artículo 10. Requisitos adicionales en comarcas o unida"
+    ],
+    [
+      "BOE-A-2018-9463",
+      "title4",
+      "art-15",
+      "Artículo 15. Registro de precios de mercado de bovino v"
+    ],
+    [
+      "BOE-A-2018-3171",
+      "title1",
+      "art-8",
+      "Artículo 8. Préstamos de mediación del ICO."
     ]
   ],
   "bonn": [
@@ -12083,6 +12233,30 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title1",
       "art-4",
       "Artículo 4. Comarcas o unidades veterinarias de riesgo "
+    ],
+    [
+      "BOE-A-2018-9463",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2018-9463",
+      "title2",
+      "art-3",
+      "Artículo 3. Categorías de las canales."
+    ],
+    [
+      "BOE-A-2018-9463",
+      "title4",
+      "art-14",
+      "Artículo 14. Registro de precios de mercado de las cana"
+    ],
+    [
+      "BOE-A-2018-9463",
+      "title5",
+      "art-19",
+      "Artículo 19. Controles."
     ]
   ],
   "boleto": [
@@ -12245,6 +12419,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2018-7834",
+      "title1",
+      "art-6",
+      "Artículo 6. Descripción de la condecoración correspondi"
     ]
   ],
   "bordillo": [
@@ -12347,6 +12527,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title6",
       "art-114",
       "Artículo 114."
+    ],
+    [
+      "BOE-A-2018-16674",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-21-2013-de-9-de-diciem",
+      "Artículo único. Modificación de la Ley 21/2013, de 9 de"
     ]
   ],
   "bombeadas": [
@@ -13747,6 +13933,22 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title7",
       "art-31",
       "Artículo 31. Insignias."
+    ]
+  ],
+  "bola": [
+    [
+      "BOE-A-2018-7834",
+      "title1",
+      "art-6",
+      "Artículo 6. Descripción de la condecoración correspondi"
+    ]
+  ],
+  "borgona": [
+    [
+      "BOE-A-2018-7834",
+      "title1",
+      "art-6",
+      "Artículo 6. Descripción de la condecoración correspondi"
     ]
   ]
 };

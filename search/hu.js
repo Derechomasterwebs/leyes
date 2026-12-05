@@ -3981,6 +3981,30 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title4",
       "art-14",
       "Artículo 14. Resolución."
+    ],
+    [
+      "BOE-A-2018-16041",
+      "title4",
+      "art-12",
+      "Artículo 12. Evaluación de seguridad."
+    ],
+    [
+      "BOE-A-2018-16041",
+      "title4",
+      "art-14",
+      "Artículo 14. Evaluación inicial del emplazamiento."
+    ],
+    [
+      "BOE-A-2018-16041",
+      "title4",
+      "art-15",
+      "Artículo 15. Seguimiento de las condiciones del emplaza"
+    ],
+    [
+      "BOE-A-2018-9466",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "hundimiento": [
@@ -11923,6 +11947,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title1",
       "art-13",
       "Artículo 13. Actuaciones en el dominio público marítimo"
+    ],
+    [
+      "BOE-A-2018-16674",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-21-2013-de-9-de-diciem",
+      "Artículo único. Modificación de la Ley 21/2013, de 9 de"
     ]
   ],
   "huerfanos": [
@@ -12312,6 +12342,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
     ],
     [
       "BOE-A-2020-501",
+      "title1",
+      "art-1",
+      "Artículo 1. Normas sobre determinación y revalorización"
+    ],
+    [
+      "BOE-A-2018-17992",
       "title1",
       "art-1",
       "Artículo 1. Normas sobre determinación y revalorización"
@@ -12907,6 +12943,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title4",
       "art-10",
       "Artículo 10. Deducciones de la renta familiar."
+    ],
+    [
+      "BOE-A-2018-10941",
+      "title4",
+      "art-10",
+      "Artículo 10. Deducciones de la renta familiar."
     ]
   ],
   "huerfanas": [
@@ -13135,6 +13177,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title4",
       "art-65",
       "Artículo 65."
+    ],
+    [
+      "BOE-A-2018-16674",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-21-2013-de-9-de-diciem",
+      "Artículo único. Modificación de la Ley 21/2013, de 9 de"
     ]
   ],
   "hubo": [
@@ -14693,6 +14741,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title1",
       "art-2",
       "Artículo 2. Aprobación de la ampliación del Área Marina"
+    ],
+    [
+      "BOE-A-2018-9034",
+      "title1",
+      "art-1",
+      "Artículo 1. Declaración del Corredor de migración de ce"
     ]
   ],
   "huesna": [
@@ -14747,6 +14801,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title2",
       "art-9",
       "Artículo 9. Requisitos específicos para los alimentos e"
+    ],
+    [
+      "BOE-A-2018-4748",
+      "title2",
+      "art-8",
+      "Artículo 8. Prospectiva del título en el sector o secto"
     ]
   ],
   "humanisticas": [

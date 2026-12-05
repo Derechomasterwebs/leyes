@@ -8937,6 +8937,18 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title4",
       "art-20",
       "Artículo 20. El Apoyo a la Fuerza."
+    ],
+    [
+      "BOE-A-2018-3760",
+      "title2",
+      "art-12",
+      "Artículo 12. Agrupaciones de Intervención."
+    ],
+    [
+      "BOE-A-2018-3760",
+      "title2",
+      "art-14",
+      "Artículo 14. Tesorería."
     ]
   ],
   "agroalimentaria": [
@@ -9821,6 +9833,24 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "art-17",
       "Artículo 17. Seguimiento y evaluación."
+    ],
+    [
+      "BOE-A-2018-15237",
+      "title1",
+      "art-3",
+      "Artículo 3. Composición."
+    ],
+    [
+      "BOE-A-2018-9462",
+      "title1",
+      "art-12",
+      "Artículo 12. Régimen sancionador en materia de clasific"
+    ],
+    [
+      "BOE-A-2018-9463",
+      "title5",
+      "art-21",
+      "Artículo 21. Régimen sancionador en materia de clasific"
     ]
   ],
   "agropecuaria": [
@@ -10395,6 +10425,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title5",
       "art-17",
       "Artículo 17. Deber de colaboración."
+    ],
+    [
+      "BOE-A-2018-6998",
+      "title1",
+      "articulo-primero-modificacion-del-real-decreto-949-2001-de-3",
+      "Artículo primero. Modificación del Real Decreto 949/200"
     ]
   ],
   "agroalimentario": [
@@ -14513,6 +14549,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "art-3",
       "Artículo 3. Gestión de la Organización por Procesos de "
+    ],
+    [
+      "BOE-A-2018-16674",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-21-2013-de-9-de-diciem",
+      "Artículo único. Modificación de la Ley 21/2013, de 9 de"
     ]
   ],
   "agrupen": [
@@ -14935,6 +14977,18 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title2",
       "art-3",
       "Artículo 3. Requisitos mínimos de las organizaciones de"
+    ],
+    [
+      "BOE-A-2018-4957",
+      "title2",
+      "art-5",
+      "Artículo 5. Los Consejos Autonómicos de Colegios."
+    ],
+    [
+      "BOE-A-2018-3760",
+      "title2",
+      "art-11",
+      "Artículo 11. Intervención."
     ]
   ],
   "agoten": [
@@ -17995,6 +18049,24 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "art-11",
       "Artículo 11. Ordenación, instrucción y resolución del p"
+    ],
+    [
+      "BOE-A-2018-7512",
+      "title3",
+      "art-15",
+      "Artículo 15. Revisión de la evaluación."
+    ],
+    [
+      "BOE-A-2018-7512",
+      "title3",
+      "art-16",
+      "Artículo 16. Incumplimientos y efectos."
+    ],
+    [
+      "BOE-A-2018-7512",
+      "title5",
+      "art-29",
+      "Artículo 29. Reclamación de deudas contraídas con el In"
     ]
   ],
   "agrupadas": [
@@ -18465,6 +18537,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title4",
       "art-31",
       "Artículo 31. Entrega de envíos postales en entornos esp"
+    ],
+    [
+      "BOE-A-2018-3760",
+      "title2",
+      "art-9",
+      "Artículo 9. Agrupaciones de Secretaría."
     ]
   ],
   "agregada": [
@@ -19289,6 +19367,48 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title5",
       "art-17",
       "Artículo 17. Deber de colaboración."
+    ],
+    [
+      "BOE-A-2018-17294",
+      "title1",
+      "articulo-segundo-modificacion-de-la-ley-10-2014-de-26-de-jun",
+      "Artículo segundo. Modificación de la Ley 10/2014, de 26"
+    ],
+    [
+      "BOE-A-2018-17294",
+      "title1",
+      "articulo-cuarto-modificacion-de-la-ley-20-2015-de-14-julio-d",
+      "Artículo cuarto. Modificación de la Ley 20/2015, de 14 "
+    ],
+    [
+      "BOE-A-2018-16036",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2018-16036",
+      "title4",
+      "art-67",
+      "Artículo 67. Notificación de incidentes."
+    ],
+    [
+      "BOE-A-2018-6998",
+      "title1",
+      "articulo-primero-modificacion-del-real-decreto-949-2001-de-3",
+      "Artículo primero. Modificación del Real Decreto 949/200"
+    ],
+    [
+      "BOE-A-2018-5616",
+      "title9",
+      "art-68",
+      "Artículo 68. Memoria anual."
+    ],
+    [
+      "BOE-A-2018-4957",
+      "title4",
+      "art-69",
+      "Artículo 69. Memoria anual."
     ]
   ],
   "agrupando": [
@@ -19799,6 +19919,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title3",
       "art-11",
       "Artículo 11. Plan de protección del puerto."
+    ],
+    [
+      "BOE-A-2018-14804",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "agrupados": [
@@ -20359,6 +20485,30 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title5",
       "art-42",
       "Artículo 42. Ejercicio colectivo en forma no societaria"
+    ],
+    [
+      "BOE-A-2018-9030",
+      "title5",
+      "art-16",
+      "Artículo 16. Medios de pago y cuentas pagadoras."
+    ],
+    [
+      "BOE-A-2018-9030",
+      "title5",
+      "art-19",
+      "Artículo 19. Materialización del pago."
+    ],
+    [
+      "BOE-A-2018-3760",
+      "title2",
+      "art-12",
+      "Artículo 12. Agrupaciones de Intervención."
+    ],
+    [
+      "BOE-A-2018-3760",
+      "title2",
+      "art-14",
+      "Artículo 14. Tesorería."
     ]
   ],
   "agiles": [
@@ -20713,6 +20863,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title2",
       "art-12",
       "Artículo 12. Agilización de la tramitación del acuerdo "
+    ],
+    [
+      "BOE-A-2018-4957",
+      "title4",
+      "art-68",
+      "Artículo 68. Presupuestos y cuentas."
     ]
   ],
   "agrupa": [
@@ -22444,6 +22600,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
     ],
     [
       "BOE-A-2019-10359",
+      "title4",
+      "art-9",
+      "Artículo 9. Cálculo de la renta familiar."
+    ],
+    [
+      "BOE-A-2018-10941",
       "title4",
       "art-9",
       "Artículo 9. Cálculo de la renta familiar."
@@ -24763,6 +24925,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title22",
       "art-544-ter",
       "Artículo 544 ter."
+    ],
+    [
+      "BOE-A-2018-17988",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-6-1985-de-1-d",
+      "Artículo único. Modificación de la Ley Orgánica 6/1985,"
     ]
   ],
   "agresiones": [
@@ -24909,6 +25077,18 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title2",
       "art-4",
       "Artículo 4. El Jefe de Estado Mayor de la Defensa."
+    ],
+    [
+      "BOE-A-2018-17988",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-6-1985-de-1-d",
+      "Artículo único. Modificación de la Ley Orgánica 6/1985,"
+    ],
+    [
+      "BOE-A-2018-7512",
+      "title4",
+      "art-18",
+      "Artículo 18. Infracciones de las normas de convivencia."
     ]
   ],
   "agotaren": [
@@ -25853,6 +26033,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title5",
       "art-89",
       "Artículo 89. Especialidades del recurso de apelación en"
+    ],
+    [
+      "BOE-A-2018-7512",
+      "title4",
+      "art-25",
+      "Artículo 25. Resolución."
     ]
   ],
   "agilizar": [
@@ -28157,6 +28343,18 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title2",
       "art-8",
       "Artículo 8. Clasificación de las instalaciones portuari"
+    ],
+    [
+      "BOE-A-2018-11141",
+      "title1",
+      "art-14",
+      "Artículo 14. Régimen de recursos."
+    ],
+    [
+      "BOE-A-2018-4957",
+      "title3",
+      "art-38",
+      "Artículo 38. Recursos contra los actos y acuerdos."
     ]
   ],
   "agruparan": [
@@ -28509,6 +28707,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title5",
       "art-86",
       "Artículo 86. Control judicial de las medidas."
+    ],
+    [
+      "BOE-A-2018-4957",
+      "title3",
+      "art-48",
+      "Artículo 48. Las sanciones y su clasificación."
     ]
   ],
   "agotar": [
@@ -31391,6 +31595,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title7",
       "art-115",
       "Artículo 115. Calificación provisional de las acusacion"
+    ],
+    [
+      "BOE-A-2018-12131",
+      "title2",
+      "articulo-segundo-modificacion-de-la-ley-10-2010-de-28-de-abr",
+      "Artículo segundo. Modificación de la Ley 10/2010, de 28"
     ]
   ],
   "agonistas": [
@@ -32619,6 +32829,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title4",
       "art-7",
       "Artículo 7. Publicidad de las subvenciones y ayudas púb"
+    ],
+    [
+      "BOE-A-2018-4957",
+      "title3",
+      "art-48",
+      "Artículo 48. Las sanciones y su clasificación."
     ]
   ],
   "agroseguro": [

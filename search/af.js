@@ -11817,6 +11817,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title3",
       "art-6",
       "Artículo 6. Académicos de Número."
+    ],
+    [
+      "BOE-A-2018-12131",
+      "title2",
+      "articulo-segundo-modificacion-de-la-ley-10-2010-de-28-de-abr",
+      "Artículo segundo. Modificación de la Ley 10/2010, de 28"
     ]
   ],
   "afinidad": [
@@ -14831,6 +14837,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title6",
       "art-23",
       "Artículo 23. Modificación de los Estatutos."
+    ],
+    [
+      "BOE-A-2018-8503",
+      "title1",
+      "art-8",
+      "Artículo 8. Evaluación ex post."
     ]
   ],
   "afiliado": [
@@ -15329,6 +15341,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title2",
       "art-7",
       "Artículo 7. Derecho a la prestación de cese de activida"
+    ],
+    [
+      "BOE-A-2018-11141",
+      "title1",
+      "art-4",
+      "Artículo 4. Entidades integrantes del Consejo de la Juv"
     ]
   ],
   "afirmativo": [
@@ -15607,6 +15625,30 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title4",
       "art-11",
       "Artículo 11. Funcionamiento del Consejo Rector."
+    ],
+    [
+      "BOE-A-2018-17769",
+      "title3",
+      "articulo-cuarto-modificacion-del-texto-refundido-de-la-ley-g",
+      "Artículo cuarto. Modificación del texto refundido de la"
+    ],
+    [
+      "BOE-A-2018-16674",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-21-2013-de-9-de-diciem",
+      "Artículo único. Modificación de la Ley 21/2013, de 9 de"
+    ],
+    [
+      "BOE-A-2018-16036",
+      "title3",
+      "art-29",
+      "Artículo 29. Transparencia de las condiciones y los req"
+    ],
+    [
+      "BOE-A-2018-4957",
+      "title4",
+      "art-61",
+      "Artículo 61. Procedimiento electoral para la provisión "
     ]
   ],
   "afectarse": [
@@ -16271,6 +16313,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title2",
       "art-5",
       "Artículo 5. Prestación extraordinaria de cese de activi"
+    ],
+    [
+      "BOE-A-2018-7512",
+      "title1",
+      "art-4",
+      "Artículo 4. Beneficiarios."
     ]
   ],
   "afectarles": [
@@ -16825,6 +16873,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title6",
       "art-23",
       "Artículo 23. Difusión de las servidumbres aeronáuticas."
+    ],
+    [
+      "BOE-A-2018-14747",
+      "title1",
+      "articulo-unico-consideracion-como-genero-prohibido-de-determ",
+      "Artículo único. Consideración como género prohibido de "
     ]
   ],
   "afectaran": [
@@ -17307,6 +17361,18 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title1",
       "art-19",
       "Artículo 19. Seguimiento y control."
+    ],
+    [
+      "BOE-A-2018-17769",
+      "title2",
+      "articulo-segundo-modificacion-de-la-ley-38-2015-de-29-de-sep",
+      "Artículo segundo. Modificación de la Ley 38/2015, de 29"
+    ],
+    [
+      "BOE-A-2018-6651",
+      "title2",
+      "art-4",
+      "Artículo 4. Medidas para reducir el consumo de bolsas d"
     ]
   ],
   "afectiva": [
@@ -18503,6 +18569,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title3",
       "art-17",
       "Artículo 17. Revalorización de las pensiones no contrib"
+    ],
+    [
+      "BOE-A-2018-12131",
+      "title2",
+      "articulo-segundo-modificacion-de-la-ley-10-2010-de-28-de-abr",
+      "Artículo segundo. Modificación de la Ley 10/2010, de 28"
     ]
   ],
   "afluencia": [
@@ -19171,6 +19243,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title1",
       "art-5",
       "Artículo 5. Planes y estrategias de actuación para afro"
+    ],
+    [
+      "BOE-A-2018-3171",
+      "title1",
+      "art-8",
+      "Artículo 8. Préstamos de mediación del ICO."
     ]
   ],
   "afirmativos": [
@@ -19221,6 +19299,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title4",
       "art-18",
       "Artículo 18. Funcionamiento."
+    ],
+    [
+      "BOE-A-2018-4957",
+      "title4",
+      "art-55",
+      "Artículo 55. La Asamblea General. Funcionamiento."
     ]
   ],
   "aforo": [
@@ -20829,6 +20913,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title4",
       "art-11",
       "Artículo 11. Proyecto de extracción."
+    ],
+    [
+      "BOE-A-2018-16674",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-21-2013-de-9-de-diciem",
+      "Artículo único. Modificación de la Ley 21/2013, de 9 de"
     ]
   ],
   "afectarla": [
@@ -22237,6 +22327,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title1",
       "art-6",
       "Artículo 6. Dirección General para África."
+    ],
+    [
+      "BOE-A-2018-11335",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación de la Escuela de Arte de Ceuta."
     ]
   ],
   "aflore": [

@@ -12141,6 +12141,18 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title2",
       "art-4",
       "Artículo 4. Competencia de los Fiscales europeos delega"
+    ],
+    [
+      "BOE-A-2018-7512",
+      "title4",
+      "art-18",
+      "Artículo 18. Infracciones de las normas de convivencia."
+    ],
+    [
+      "BOE-A-2018-5616",
+      "title7",
+      "art-61",
+      "Artículo 61. Procedimiento disciplinario."
     ]
   ],
   "tiempos": [
@@ -13983,6 +13995,48 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title1",
       "art-6",
       "Artículo 6. Presentación de solicitudes y documentación"
+    ],
+    [
+      "BOE-A-2018-17992",
+      "title1",
+      "art-5",
+      "Artículo 5. Cotización en el Sistema Especial para Trab"
+    ],
+    [
+      "BOE-A-2018-5616",
+      "title2",
+      "art-3",
+      "Artículo 3. Alcance."
+    ],
+    [
+      "BOE-A-2018-4957",
+      "title2",
+      "art-2",
+      "Artículo 2. Naturaleza de los Colegios."
+    ],
+    [
+      "BOE-A-2018-4957",
+      "title3",
+      "art-7",
+      "Artículo 7. Enumeración."
+    ],
+    [
+      "BOE-A-2018-4957",
+      "title3",
+      "art-21",
+      "Artículo 21. Titulados de la Unión Europea."
+    ],
+    [
+      "BOE-A-2018-4957",
+      "title4",
+      "art-51",
+      "Artículo 51. Enumeración."
+    ],
+    [
+      "BOE-A-2018-4748",
+      "title2",
+      "art-8",
+      "Artículo 8. Prospectiva del título en el sector o secto"
     ]
   ],
   "tituladas": [
@@ -14213,6 +14267,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title7",
       "art-71",
       "Artículo 71. Competencias de desarrollo normativo y de "
+    ],
+    [
+      "BOE-A-2018-9030",
+      "title4",
+      "art-12",
+      "Artículo 12. Movimientos financieros y operaciones de t"
     ]
   ],
   "tipificacion": [
@@ -15305,6 +15365,18 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title1",
       "articulo-segundo-modificacion-del-reglamento-por-el-que-se-r",
       "Artículo segundo. Modificación del Reglamento por el qu"
+    ],
+    [
+      "BOE-A-2018-4748",
+      "title2",
+      "art-7",
+      "Artículo 7. Entorno profesional."
+    ],
+    [
+      "BOE-A-2018-4748",
+      "title2",
+      "art-8",
+      "Artículo 8. Prospectiva del título en el sector o secto"
     ]
   ],
   "tiendan": [
@@ -19249,6 +19321,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title1",
       "art-4",
       "Artículo 4. Manual de identidad corporativa de la Red d"
+    ],
+    [
+      "BOE-A-2018-9463",
+      "title2",
+      "art-7",
+      "Artículo 7. Identificación y marcado de las canales."
     ]
   ],
   "tipificada": [
@@ -19809,6 +19887,18 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title1",
       "art-9",
       "Artículo 9. Aspectos relacionados con la reintroducción"
+    ],
+    [
+      "BOE-A-2018-12257",
+      "title7",
+      "art-42",
+      "Artículo 42. Concurrencia de infracciones."
+    ],
+    [
+      "BOE-A-2018-3760",
+      "title5",
+      "art-62",
+      "Artículo 62. Órganos competentes para la imposición de "
     ]
   ],
   "tie": [
@@ -20851,6 +20941,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title3",
       "art-5",
       "Artículo 5. Funciones."
+    ],
+    [
+      "BOE-A-2018-4748",
+      "title2",
+      "art-7",
+      "Artículo 7. Entorno profesional."
     ]
   ],
   "tipologicas": [
@@ -21379,6 +21475,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title2",
       "articulo-tercero-modificacion-de-la-ley-10-2010-de-28-de-abr",
       "Artículo tercero. Modificación de la Ley 10/2010, de 28"
+    ],
+    [
+      "BOE-A-2018-4753",
+      "title5",
+      "art-27",
+      "Artículo 27. Direcciones Territoriales."
     ]
   ],
   "tireostatico": [
@@ -21845,6 +21947,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title39",
       "art-1843",
       "Artículo 1843."
+    ],
+    [
+      "BOE-A-2018-4748",
+      "title2",
+      "art-8",
+      "Artículo 8. Prospectiva del título en el sector o secto"
     ]
   ],
   "tipicamente": [

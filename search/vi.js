@@ -8553,6 +8553,24 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title7",
       "art-31",
       "Artículo 31. Infracciones y sanciones."
+    ],
+    [
+      "BOE-A-2018-16036",
+      "title5",
+      "art-71",
+      "Artículo 71. Disposiciones generales."
+    ],
+    [
+      "BOE-A-2018-11141",
+      "title1",
+      "art-10",
+      "Artículo 10. La Comisión de Garantías."
+    ],
+    [
+      "BOE-A-2018-4753",
+      "title5",
+      "art-30",
+      "Artículo 30. Jefes de la Inspección Provincial de Traba"
     ]
   ],
   "vicepresidente": [
@@ -19815,6 +19833,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-3",
       "Artículo 3. Principios generales de evaluación de certi"
+    ],
+    [
+      "BOE-A-2018-4748",
+      "title2",
+      "art-8",
+      "Artículo 8. Prospectiva del título en el sector o secto"
     ]
   ],
   "vivo": [
@@ -20489,6 +20513,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2018-9463",
+      "title4",
+      "art-15",
+      "Artículo 15. Registro de precios de mercado de bovino v"
     ]
   ],
   "vii": [
@@ -23265,6 +23295,24 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-17",
       "Artículo 17. Seguimiento y evaluación."
+    ],
+    [
+      "BOE-A-2018-16036",
+      "title2",
+      "art-26",
+      "Artículo 26. Supervisión."
+    ],
+    [
+      "BOE-A-2018-6998",
+      "title1",
+      "articulo-primero-modificacion-del-real-decreto-949-2001-de-3",
+      "Artículo primero. Modificación del Real Decreto 949/200"
+    ],
+    [
+      "BOE-A-2018-6998",
+      "title1",
+      "articulo-tercero-modificacion-del-real-decreto-984-2015-de-3",
+      "Artículo tercero. Modificación del Real Decreto 984/201"
     ]
   ],
   "vincule": [
@@ -23423,6 +23471,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-20",
       "Artículo 20. Justificación de las subvenciones."
+    ],
+    [
+      "BOE-A-2018-9462",
+      "title1",
+      "art-5",
+      "Artículo 5. Pesaje, clasificación y marcado."
     ]
   ],
   "virtuales": [
@@ -26097,6 +26151,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title3",
       "art-16",
       "Artículo 16. Conversión de socio a miembro o viceversa."
+    ],
+    [
+      "BOE-A-2018-12257",
+      "title5",
+      "art-30",
+      "Artículo 30. Autorización para la cesión de datos perso"
     ]
   ],
   "vinculos": [
@@ -26951,6 +27011,18 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-3",
       "Artículo 3. Modificación del Real Decreto-ley 20/2020, "
+    ],
+    [
+      "BOE-A-2018-16036",
+      "title2",
+      "art-12",
+      "Artículo 12. Denegación de la autorización."
+    ],
+    [
+      "BOE-A-2018-9466",
+      "title3",
+      "art-7",
+      "Artículo 7. Contenido mínimo del Programa nacional de c"
     ]
   ],
   "videovigilancia": [
@@ -31307,6 +31379,18 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title2",
       "art-8",
       "Artículo 8. Prestación extraordinaria de cese de activi"
+    ],
+    [
+      "BOE-A-2018-17599",
+      "title1",
+      "art-3",
+      "Artículo 3. Modificación del Real Decreto 676/2014, de "
+    ],
+    [
+      "BOE-A-2018-3760",
+      "title3",
+      "art-54",
+      "Artículo 54. Efectos de la provisión o reincorporación."
     ]
   ],
   "vigesimoquinta": [
@@ -31971,6 +32055,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-10",
       "Artículo 10. Responsabilidades de los profesionales en "
+    ],
+    [
+      "BOE-A-2018-17769",
+      "title2",
+      "articulo-segundo-modificacion-de-la-ley-38-2015-de-29-de-sep",
+      "Artículo segundo. Modificación de la Ley 38/2015, de 29"
     ]
   ],
   "violacion": [
@@ -32669,6 +32759,18 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-2",
       "Artículo 2. Modificación del texto refundido de la Ley "
+    ],
+    [
+      "BOE-A-2018-17769",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-17-2001-de-7-de-dici",
+      "Artículo primero. Modificación de la Ley 17/2001, de 7 "
+    ],
+    [
+      "BOE-A-2018-12131",
+      "title2",
+      "articulo-segundo-modificacion-de-la-ley-10-2010-de-28-de-abr",
+      "Artículo segundo. Modificación de la Ley 10/2010, de 28"
     ]
   ],
   "viii": [
@@ -35307,6 +35409,36 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title2",
       "art-4",
       "Artículo 4. Presidencia y Vicepresidencia del Consejo."
+    ],
+    [
+      "BOE-A-2018-5616",
+      "title3",
+      "art-18",
+      "Artículo 18. Visado."
+    ],
+    [
+      "BOE-A-2018-4753",
+      "title5",
+      "art-30",
+      "Artículo 30. Jefes de la Inspección Provincial de Traba"
+    ],
+    [
+      "BOE-A-2018-4957",
+      "title3",
+      "art-7",
+      "Artículo 7. Enumeración."
+    ],
+    [
+      "BOE-A-2018-1831",
+      "title1",
+      "art-2",
+      "Artículo 2. Funciones."
+    ],
+    [
+      "BOE-A-2018-1831",
+      "title1",
+      "art-4",
+      "Artículo 4. Del Presidente del Consejo."
     ]
   ],
   "vinculo": [
@@ -37611,6 +37743,24 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-4",
       "Artículo 4. Composición."
+    ],
+    [
+      "BOE-A-2018-11141",
+      "title1",
+      "art-5",
+      "Artículo 5. Órganos de gobierno y unipersonales."
+    ],
+    [
+      "BOE-A-2018-11141",
+      "title1",
+      "art-8",
+      "Artículo 8. La Comisión Permanente."
+    ],
+    [
+      "BOE-A-2018-4753",
+      "title3",
+      "art-10",
+      "Artículo 10. Composición."
     ]
   ],
   "vigilara": [
@@ -40193,6 +40343,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title5",
       "art-25",
       "Artículo 25. Garantías para la inscripción en el Regist"
+    ],
+    [
+      "BOE-A-2018-4957",
+      "title4",
+      "art-57",
+      "Artículo 57. El Pleno de Consejeros. Funcionamiento."
     ]
   ],
   "vial": [
@@ -41837,6 +41993,18 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title3",
       "art-4",
       "Artículo 4. Retribuciones de los Altos Cargos del Gobie"
+    ],
+    [
+      "BOE-A-2018-4957",
+      "title4",
+      "art-58",
+      "Artículo 58. El Presidente del Consejo Superior."
+    ],
+    [
+      "BOE-A-2018-1831",
+      "title1",
+      "art-13",
+      "Artículo 13. De las Juntas Centrales de Educación Físic"
     ]
   ],
   "vinculan": [
@@ -42013,6 +42181,18 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title5",
       "art-28",
       "Artículo 28. Eficacia de los actos."
+    ],
+    [
+      "BOE-A-2018-17769",
+      "title3",
+      "articulo-cuarto-modificacion-del-texto-refundido-de-la-ley-g",
+      "Artículo cuarto. Modificación del texto refundido de la"
+    ],
+    [
+      "BOE-A-2018-4957",
+      "title4",
+      "art-64",
+      "Artículo 64. Eficacia de los acuerdos."
     ]
   ],
   "viviendas": [
@@ -43085,6 +43265,18 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title3",
       "art-19",
       "Artículo 19. Reglas para el establecimiento de las pres"
+    ],
+    [
+      "BOE-A-2018-12131",
+      "title1",
+      "articulo-primero-modificacion-del-texto-refundido-de-la-ley-",
+      "Artículo primero. Modificación del texto refundido de l"
+    ],
+    [
+      "BOE-A-2018-3760",
+      "title2",
+      "art-3",
+      "Artículo 3. Función pública de secretaría."
     ]
   ],
   "vicepresidencia": [
@@ -44817,6 +45009,66 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title2",
       "art-9",
       "Artículo 9. Pensiones familiares."
+    ],
+    [
+      "BOE-A-2018-17992",
+      "title1",
+      "art-1",
+      "Artículo 1. Normas sobre determinación y revalorización"
+    ],
+    [
+      "BOE-A-2018-17992",
+      "title1",
+      "art-2",
+      "Artículo 2. Mantenimiento del poder adquisitivo de las "
+    ],
+    [
+      "BOE-A-2018-16432",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2018-16432",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito subjetivo de aplicación."
+    ],
+    [
+      "BOE-A-2018-16432",
+      "title1",
+      "art-3",
+      "Artículo 3. Mejora de la pensión de viudedad ordinaria."
+    ],
+    [
+      "BOE-A-2018-16432",
+      "title1",
+      "art-4",
+      "Artículo 4. Competencia."
+    ],
+    [
+      "BOE-A-2018-16432",
+      "title1",
+      "art-5",
+      "Artículo 5. Reconocimiento y efectos."
+    ],
+    [
+      "BOE-A-2018-16432",
+      "title1",
+      "art-6",
+      "Artículo 6. Mantenimiento del derecho."
+    ],
+    [
+      "BOE-A-2018-16432",
+      "title1",
+      "art-7",
+      "Artículo 7. Concurrencia de personas beneficiarias."
+    ],
+    [
+      "BOE-A-2018-16432",
+      "title1",
+      "art-8",
+      "Artículo 8. Obligación de comunicación."
     ]
   ],
   "vinculara": [
@@ -47699,6 +47951,24 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title3",
       "art-9",
       "Artículo 9. Funciones y facultades."
+    ],
+    [
+      "BOE-A-2018-17769",
+      "title2",
+      "articulo-segundo-modificacion-de-la-ley-38-2015-de-29-de-sep",
+      "Artículo segundo. Modificación de la Ley 38/2015, de 29"
+    ],
+    [
+      "BOE-A-2018-9466",
+      "title3",
+      "art-6",
+      "Artículo 6. Elaboración y aprobación del Programa nacio"
+    ],
+    [
+      "BOE-A-2018-4753",
+      "title2",
+      "art-1",
+      "Artículo 1. Naturaleza jurídica y adscripción."
     ]
   ],
   "visados": [
@@ -48301,6 +48571,24 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title3",
       "art-12",
       "Artículo 12. Requisitos para obtener la condición de de"
+    ],
+    [
+      "BOE-A-2018-17769",
+      "title3",
+      "articulo-cuarto-modificacion-del-texto-refundido-de-la-ley-g",
+      "Artículo cuarto. Modificación del texto refundido de la"
+    ],
+    [
+      "BOE-A-2018-12131",
+      "title3",
+      "articulo-tercero-modificacion-de-la-ley-14-2013-de-27-de-sep",
+      "Artículo tercero. Modificación de la Ley 14/2013, de 27"
+    ],
+    [
+      "BOE-A-2018-5616",
+      "title3",
+      "art-18",
+      "Artículo 18. Visado."
     ]
   ],
   "viniese": [
@@ -48483,6 +48771,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-5",
       "Artículo 5. Integración de medios personales de los org"
+    ],
+    [
+      "BOE-A-2018-6998",
+      "title1",
+      "articulo-segundo-modificacion-del-real-decreto-1434-2002-de-",
+      "Artículo segundo. Modificación del Real Decreto 1434/20"
     ]
   ],
   "viables": [
@@ -48833,6 +49127,18 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title3",
       "art-17",
       "Artículo 17. Creación del Fondo de recapitalización de "
+    ],
+    [
+      "BOE-A-2018-17769",
+      "title2",
+      "articulo-tercero-modificacion-de-la-ley-3-2013-de-4-de-junio",
+      "Artículo tercero. Modificación de la Ley 3/2013, de 4 d"
+    ],
+    [
+      "BOE-A-2018-16674",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-21-2013-de-9-de-diciem",
+      "Artículo único. Modificación de la Ley 21/2013, de 9 de"
     ]
   ],
   "vincular": [
@@ -50303,6 +50609,24 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title4",
       "art-17",
       "Artículo 17. Cargos directivos."
+    ],
+    [
+      "BOE-A-2018-5616",
+      "title4",
+      "art-41",
+      "Artículo 41. Órganos del Consejo General."
+    ],
+    [
+      "BOE-A-2018-5616",
+      "title4",
+      "art-45",
+      "Artículo 45. La Junta Ejecutiva."
+    ],
+    [
+      "BOE-A-2018-5616",
+      "title4",
+      "art-46",
+      "Artículo 46. Órganos unipersonales del Consejo General."
     ]
   ],
   "visado": [
@@ -52299,6 +52623,18 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title3",
       "art-9",
       "Artículo 9. Bonificación del transporte aéreo y marítim"
+    ],
+    [
+      "BOE-A-2018-17769",
+      "title3",
+      "articulo-cuarto-modificacion-del-texto-refundido-de-la-ley-g",
+      "Artículo cuarto. Modificación del texto refundido de la"
+    ],
+    [
+      "BOE-A-2018-9466",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "viales": [
@@ -52655,6 +52991,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title2",
       "art-6",
       "Artículo 6. Registro de instalaciones."
+    ],
+    [
+      "BOE-A-2018-17769",
+      "title2",
+      "articulo-segundo-modificacion-de-la-ley-38-2015-de-29-de-sep",
+      "Artículo segundo. Modificación de la Ley 38/2015, de 29"
     ]
   ],
   "viajero": [
@@ -53017,6 +53359,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title8",
       "articulo-decimosexto-modificacion-del-texto-refundido-de-la-",
       "Artículo decimosexto. Modificación del texto refundido "
+    ],
+    [
+      "BOE-A-2018-17769",
+      "title3",
+      "articulo-cuarto-modificacion-del-texto-refundido-de-la-ley-g",
+      "Artículo cuarto. Modificación del texto refundido de la"
     ]
   ],
   "vinos": [
@@ -53373,6 +53721,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title5",
       "art-39",
       "Artículo 39. Flexibilidad presupuestaria entre medidas."
+    ],
+    [
+      "BOE-A-2018-17769",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-17-2001-de-7-de-dici",
+      "Artículo primero. Modificación de la Ley 17/2001, de 7 "
     ]
   ],
   "vino": [
@@ -54711,6 +55065,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title6",
       "art-9-5",
       "Artículo 9. Inspección visual."
+    ],
+    [
+      "BOE-A-2018-14747",
+      "title1",
+      "articulo-unico-consideracion-como-genero-prohibido-de-determ",
+      "Artículo único. Consideración como género prohibido de "
     ]
   ],
   "vistos": [
@@ -56793,6 +57153,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-10",
       "Artículo 10. Características de las cualificaciones de "
+    ],
+    [
+      "BOE-A-2018-12257",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "viajen": [
@@ -56873,6 +57239,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2018-17769",
+      "title3",
+      "articulo-cuarto-modificacion-del-texto-refundido-de-la-ley-g",
+      "Artículo cuarto. Modificación del texto refundido de la"
     ]
   ],
   "viajado": [
@@ -57715,6 +58087,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-5",
       "Artículo 5. Deberes de las personas cooperantes."
+    ],
+    [
+      "BOE-A-2019-3700",
+      "title2",
+      "art-6",
+      "Artículo 6. Duración."
     ]
   ],
   "vizcaya": [
@@ -57847,6 +58225,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title2",
       "art-19",
       "Artículo 19. Período de conservación de los datos y des"
+    ],
+    [
+      "BOE-A-2018-17769",
+      "title3",
+      "articulo-cuarto-modificacion-del-texto-refundido-de-la-ley-g",
+      "Artículo cuarto. Modificación del texto refundido de la"
     ]
   ],
   "vigila": [
@@ -59671,6 +60055,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title9",
       "art-61",
       "Artículo 61. Reglas generales."
+    ],
+    [
+      "BOE-A-2018-11135",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-1-2004-de-28-",
+      "Artículo único. Modificación de la Ley Orgánica 1/2004,"
     ]
   ],
   "virus": [
@@ -59967,6 +60357,18 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title2",
       "articulo-quinto-consideracion-excepcional-como-situacion-asi",
       "Artículo quinto. Consideración excepcional como situaci"
+    ],
+    [
+      "BOE-A-2018-17992",
+      "title1",
+      "art-1",
+      "Artículo 1. Normas sobre determinación y revalorización"
+    ],
+    [
+      "BOE-A-2018-17992",
+      "title1",
+      "art-2",
+      "Artículo 2. Mantenimiento del poder adquisitivo de las "
     ]
   ],
   "visibilidad": [
@@ -62495,6 +62897,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title4",
       "art-17",
       "Artículo 17. Información y colaboración."
+    ],
+    [
+      "BOE-A-2018-12257",
+      "title5",
+      "art-29",
+      "Artículo 29. Cooperación en lo relativo a los incidente"
     ]
   ],
   "viera": [
@@ -62851,6 +63259,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title2",
       "art-7",
       "Artículo 7. Comité Técnico de Estabilidad Financiera."
+    ],
+    [
+      "BOE-A-2018-10654",
+      "title1",
+      "art-2",
+      "Artículo 2. Composición."
     ]
   ],
   "vicerrectoras": [
@@ -64957,6 +65371,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title3",
       "art-6",
       "Artículo 6. Alojamiento a bordo de los buques pesqueros"
+    ],
+    [
+      "BOE-A-2018-16674",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-21-2013-de-9-de-diciem",
+      "Artículo único. Modificación de la Ley 21/2013, de 9 de"
     ]
   ],
   "vientos": [
@@ -65353,6 +65773,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title6",
       "articulo-duodecimo-modificacion-de-ley-45-1999-de-29-de-novi",
       "Artículo duodécimo. Modificación de Ley 45/1999, de 29 "
+    ],
+    [
+      "BOE-A-2018-17769",
+      "title3",
+      "articulo-cuarto-modificacion-del-texto-refundido-de-la-ley-g",
+      "Artículo cuarto. Modificación del texto refundido de la"
     ]
   ],
   "virgen": [
@@ -66421,6 +66847,18 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title2",
       "art-20",
       "Artículo 20. Diversidad LGTBI en el ámbito educativo."
+    ],
+    [
+      "BOE-A-2018-17992",
+      "title1",
+      "art-1",
+      "Artículo 1. Normas sobre determinación y revalorización"
+    ],
+    [
+      "BOE-A-2018-17992",
+      "title1",
+      "art-2",
+      "Artículo 2. Mantenimiento del poder adquisitivo de las "
     ]
   ],
   "visor": [
@@ -71611,6 +72049,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title3",
       "art-8",
       "Artículo 8. Envases, embalajes, grandes recipientes par"
+    ],
+    [
+      "BOE-A-2018-16674",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-21-2013-de-9-de-diciem",
+      "Artículo único. Modificación de la Ley 21/2013, de 9 de"
     ]
   ],
   "virolas": [
@@ -73717,6 +74161,24 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title6",
       "art-34",
       "Artículo 34. Atribuciones de las personas que ostentan "
+    ],
+    [
+      "BOE-A-2018-5616",
+      "title4",
+      "art-22",
+      "Artículo 22. Clases de órganos de gobierno."
+    ],
+    [
+      "BOE-A-2018-5616",
+      "title4",
+      "art-26",
+      "Artículo 26. La Junta de Gobierno."
+    ],
+    [
+      "BOE-A-2018-5616",
+      "title4",
+      "art-29",
+      "Artículo 29. El Vicedecano."
     ]
   ],
   "vigesimosexta": [
@@ -74519,6 +74981,34 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ]
+  ],
+  "violo": [
+    [
+      "BOE-A-2018-17769",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-17-2001-de-7-de-dici",
+      "Artículo primero. Modificación de la Ley 17/2001, de 7 "
+    ]
+  ],
+  "vio": [
+    [
+      "BOE-A-2018-16036",
+      "title4",
+      "art-44",
+      "Artículo 44. Prueba de la autenticación y ejecución de "
+    ],
+    [
+      "BOE-A-2018-16036",
+      "title4",
+      "art-45",
+      "Artículo 45. Responsabilidad del proveedor de servicios"
+    ],
+    [
+      "BOE-A-2018-16036",
+      "title4",
+      "art-61",
+      "Artículo 61. Responsabilidad del proveedor de servicios"
     ]
   ]
 };

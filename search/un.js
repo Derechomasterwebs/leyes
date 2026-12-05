@@ -2141,6 +2141,18 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title3",
       "art-30",
       "Artículo 30. Colchón de liquidez y estructura de fuente"
+    ],
+    [
+      "BOE-A-2018-17769",
+      "title3",
+      "articulo-cuarto-modificacion-del-texto-refundido-de-la-ley-g",
+      "Artículo cuarto. Modificación del texto refundido de la"
+    ],
+    [
+      "BOE-A-2018-16036",
+      "title3",
+      "art-32",
+      "Artículo 32. Resolución del contrato marco."
     ]
   ],
   "uniformes": [
@@ -13909,6 +13921,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title1",
       "articulo-tercero-modificacion-de-la-ley-hipotecaria-aprobada",
       "Artículo tercero. Modificación de la Ley Hipotecaria, a"
+    ],
+    [
+      "BOE-A-2018-16036",
+      "title1",
+      "art-9",
+      "Artículo 9. Acceso a cuentas abiertas en entidades de c"
     ]
   ],
   "unilaterales": [
@@ -13973,6 +13991,18 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title3",
       "art-8",
       "Artículo 8. Representación."
+    ],
+    [
+      "BOE-A-2018-4957",
+      "title2",
+      "art-6",
+      "Artículo 6. Consejo Superior de los Colegios de Arquite"
+    ],
+    [
+      "BOE-A-2018-4957",
+      "title4",
+      "art-51",
+      "Artículo 51. Enumeración."
     ]
   ],
   "unanime": [
@@ -14843,6 +14873,24 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title1",
       "art-4",
       "Artículo 4. Requisitos de los programas y actividades f"
+    ],
+    [
+      "BOE-A-2018-9030",
+      "title5",
+      "art-16",
+      "Artículo 16. Medios de pago y cuentas pagadoras."
+    ],
+    [
+      "BOE-A-2018-9030",
+      "title5",
+      "art-19",
+      "Artículo 19. Materialización del pago."
+    ],
+    [
+      "BOE-A-2018-4957",
+      "title3",
+      "art-17",
+      "Artículo 17. Agrupaciones de Arquitectos."
     ]
   ],
   "unanimemente": [
@@ -14881,6 +14929,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title2",
       "art-6",
       "Artículo 6. Convocatoria y sesiones del Consejo."
+    ],
+    [
+      "BOE-A-2018-15237",
+      "title1",
+      "art-5",
+      "Artículo 5. Nombramiento y mandato."
     ]
   ],
   "uniprovinciales": [
@@ -15441,6 +15495,30 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title1",
       "art-17",
       "Artículo 17. Consorcio de Compensación de Seguros."
+    ],
+    [
+      "BOE-A-2018-4753",
+      "title5",
+      "art-27",
+      "Artículo 27. Direcciones Territoriales."
+    ],
+    [
+      "BOE-A-2018-4753",
+      "title5",
+      "art-28",
+      "Artículo 28. Directores Territoriales."
+    ],
+    [
+      "BOE-A-2018-3760",
+      "title2",
+      "art-16",
+      "Artículo 16. Servicios de asistencia."
+    ],
+    [
+      "BOE-A-2018-3760",
+      "title4",
+      "art-58",
+      "Artículo 58. Particularidades de las situaciones admini"
     ]
   ],
   "universalmente": [
@@ -17285,6 +17363,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title1",
       "articulo-unico-modificacion-del-real-decreto-1060-2015-de-20",
       "Artículo único. Modificación del Real Decreto 1060/2015"
+    ],
+    [
+      "BOE-A-2018-16674",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-21-2013-de-9-de-diciem",
+      "Artículo único. Modificación de la Ley 21/2013, de 9 de"
     ]
   ],
   "universalidad": [
@@ -19583,6 +19667,24 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title2",
       "art-5",
       "Artículo 5. Prestación extraordinaria de cese de activi"
+    ],
+    [
+      "BOE-A-2018-16036",
+      "title4",
+      "art-59",
+      "Artículo 59. Identificadores únicos incorrectos."
+    ],
+    [
+      "BOE-A-2018-12257",
+      "title5",
+      "art-30",
+      "Artículo 30. Autorización para la cesión de datos perso"
+    ],
+    [
+      "BOE-A-2018-4957",
+      "title2",
+      "art-4",
+      "Artículo 4. Constitución y ámbito territorial."
     ]
   ],
   "unitaria": [
@@ -20101,6 +20203,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title5",
       "art-10",
       "Artículo 10. Solicitud de autorización de uso de una em"
+    ],
+    [
+      "BOE-A-2018-4957",
+      "title4",
+      "art-58",
+      "Artículo 58. El Presidente del Consejo Superior."
     ]
   ],
   "unida": [
@@ -21319,6 +21427,54 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title4",
       "art-41",
       "Artículo 41. Presentación de personas candidatas."
+    ],
+    [
+      "BOE-A-2018-11141",
+      "title1",
+      "art-5",
+      "Artículo 5. Órganos de gobierno y unipersonales."
+    ],
+    [
+      "BOE-A-2018-11141",
+      "title1",
+      "art-8",
+      "Artículo 8. La Comisión Permanente."
+    ],
+    [
+      "BOE-A-2018-5616",
+      "title4",
+      "art-22",
+      "Artículo 22. Clases de órganos de gobierno."
+    ],
+    [
+      "BOE-A-2018-5616",
+      "title4",
+      "art-41",
+      "Artículo 41. Órganos del Consejo General."
+    ],
+    [
+      "BOE-A-2018-5616",
+      "title4",
+      "art-44",
+      "Artículo 44. Funcionamiento del Pleno."
+    ],
+    [
+      "BOE-A-2018-5616",
+      "title4",
+      "art-46",
+      "Artículo 46. Órganos unipersonales del Consejo General."
+    ],
+    [
+      "BOE-A-2018-3760",
+      "title2",
+      "art-3",
+      "Artículo 3. Función pública de secretaría."
+    ],
+    [
+      "BOE-A-2018-1831",
+      "title1",
+      "art-3",
+      "Artículo 3. Órganos rectores."
     ]
   ],
   "unspsc": [
@@ -22549,6 +22705,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title7",
       "art-30",
       "Artículo 30. Pasadores."
+    ],
+    [
+      "BOE-A-2018-7834",
+      "title1",
+      "art-3",
+      "Artículo 3. Normas generales sobre el procedimiento par"
     ]
   ],
   "univoca": [
@@ -25605,6 +25767,18 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title2",
       "art-9",
       "Artículo 9. Espacio EURES de los miembros y socios de E"
+    ],
+    [
+      "BOE-A-2018-16036",
+      "title1",
+      "art-4",
+      "Artículo 4. Exclusiones a la aplicación."
+    ],
+    [
+      "BOE-A-2018-7834",
+      "title1",
+      "art-3",
+      "Artículo 3. Normas generales sobre el procedimiento par"
     ]
   ],
   "unan": [
@@ -26191,6 +26365,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title1",
       "art-4",
       "Artículo 4. Oficina Nacional de Coordinación de la Red "
+    ],
+    [
+      "BOE-A-2018-9030",
+      "title3",
+      "art-10",
+      "Artículo 10. Apertura de cuentas corrientes."
     ]
   ],
   "unificar": [
@@ -26325,6 +26505,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title2",
       "art-2",
       "Artículo 2. Funciones de la Oficina de Interpretación d"
+    ],
+    [
+      "BOE-A-2018-17769",
+      "title2",
+      "articulo-tercero-modificacion-de-la-ley-3-2013-de-4-de-junio",
+      "Artículo tercero. Modificación de la Ley 3/2013, de 4 d"
     ]
   ],
   "unira": [
@@ -26741,6 +26927,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title5",
       "art-18",
       "Artículo 18. Pliego de condiciones."
+    ],
+    [
+      "BOE-A-2018-3760",
+      "title5",
+      "art-67",
+      "Artículo 67. Trámites especiales para el ejercicio de l"
     ]
   ],
   "unidos": [
@@ -27157,6 +27349,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title7",
       "art-31",
       "Artículo 31. Insignias."
+    ],
+    [
+      "BOE-A-2018-7834",
+      "title1",
+      "art-6",
+      "Artículo 6. Descripción de la condecoración correspondi"
     ]
   ],
   "unificadas": [
@@ -27825,6 +28023,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title2",
       "art-18",
       "Art. 18."
+    ],
+    [
+      "BOE-A-2018-3760",
+      "title2",
+      "art-4",
+      "Artículo 4. Función de control y fiscalización interna "
     ]
   ],
   "unificadora": [
@@ -28843,6 +29047,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title5",
       "art-36",
       "Artículo 36. Agentes del Sistema Español de Farmacovigi"
+    ],
+    [
+      "BOE-A-2018-5616",
+      "title4",
+      "art-28",
+      "Artículo 28. El Decano."
     ]
   ],
   "unipersonalidad": [
@@ -29021,6 +29231,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title1",
       "art-3",
       "Artículo 3. Régimen jurídico aplicable."
+    ],
+    [
+      "BOE-A-2018-9466",
+      "title4",
+      "art-9",
+      "Artículo 9. Seguimiento de los efectos de la contaminac"
     ]
   ],
   "univicies": [

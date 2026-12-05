@@ -2057,6 +2057,24 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title5",
       "art-23",
       "Artículo 23. Descarga de aguas sucias."
+    ],
+    [
+      "BOE-A-2018-14804",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2018-9466",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2018-9466",
+      "title4",
+      "art-10",
+      "Artículo 10. Sistema Español de Inventario y Proyeccion"
     ]
   ],
   "soberania": [
@@ -2857,6 +2875,24 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title2",
       "art-10",
       "Artículo 10. Momentos de la transmisión de datos."
+    ],
+    [
+      "BOE-A-2018-14804",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2018-9466",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2018-9466",
+      "title4",
+      "art-10",
+      "Artículo 10. Sistema Español de Inventario y Proyeccion"
     ]
   ],
   "sometidas": [
@@ -11607,6 +11643,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title2",
       "art-9",
       "Artículo 9. Autorización de establecimientos financiero"
+    ],
+    [
+      "BOE-A-2018-7834",
+      "title1",
+      "art-6",
+      "Artículo 6. Descripción de la condecoración correspondi"
     ]
   ],
   "solicitudes": [
@@ -18213,6 +18255,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title2",
       "art-9",
       "Artículo 9. Señales de socorro."
+    ],
+    [
+      "BOE-A-2018-17769",
+      "title2",
+      "articulo-segundo-modificacion-de-la-ley-38-2015-de-29-de-sep",
+      "Artículo segundo. Modificación de la Ley 38/2015, de 29"
     ]
   ],
   "solidos": [
@@ -18995,6 +19043,30 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title3",
       "articulo-sexto-modificacion-de-la-ley-10-2014-de-26-de-junio",
       "Artículo sexto. Modificación de la Ley 10/2014, de 26 d"
+    ],
+    [
+      "BOE-A-2018-16036",
+      "title2",
+      "art-12",
+      "Artículo 12. Denegación de la autorización."
+    ],
+    [
+      "BOE-A-2018-16036",
+      "title2",
+      "art-22",
+      "Artículo 22. Solicitud de ejercicio del derecho de esta"
+    ],
+    [
+      "BOE-A-2018-2693",
+      "title6",
+      "art-18",
+      "Artículo 18. Declaración responsable de actividades de "
+    ],
+    [
+      "BOE-A-2018-2693",
+      "title6",
+      "art-27",
+      "Artículo 27. Establecimientos fraccionadores."
     ]
   ],
   "solicitado": [
@@ -20781,6 +20853,18 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title5",
       "articulo-decimo-modificacion-de-la-ley-37-1992-de-28-de-dici",
       "Artículo décimo. Modificación de la Ley 37/1992, de 28 "
+    ],
+    [
+      "BOE-A-2018-17769",
+      "title3",
+      "articulo-cuarto-modificacion-del-texto-refundido-de-la-ley-g",
+      "Artículo cuarto. Modificación del texto refundido de la"
+    ],
+    [
+      "BOE-A-2018-14804",
+      "title3",
+      "art-12",
+      "Artículo 12. Comunicación de las operaciones combinadas"
     ]
   ],
   "solidaria": [
@@ -21545,6 +21629,18 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "art-6",
       "Artículo 6. Actuaciones a realizar para dar cumplimient"
+    ],
+    [
+      "BOE-A-2018-17769",
+      "title3",
+      "articulo-cuarto-modificacion-del-texto-refundido-de-la-ley-g",
+      "Artículo cuarto. Modificación del texto refundido de la"
+    ],
+    [
+      "BOE-A-2018-14804",
+      "title2",
+      "art-3",
+      "Artículo 3. Requisitos para el otorgamiento o la transm"
     ]
   ],
   "sociales": [
@@ -24137,6 +24233,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title2",
       "art-31",
       "Artículo 31. Modificación de la resolución de concesión"
+    ],
+    [
+      "BOE-A-2019-3700",
+      "title2",
+      "art-10",
+      "Artículo 10. Incumplimiento."
     ]
   ],
   "solicitantes": [
@@ -31199,6 +31301,24 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title2",
       "art-3",
       "Artículo 3. Limitaciones a la tenencia de determinados "
+    ],
+    [
+      "BOE-A-2018-16036",
+      "title4",
+      "art-40",
+      "Artículo 40. Limitaciones a la utilización del instrume"
+    ],
+    [
+      "BOE-A-2018-16036",
+      "title5",
+      "art-71",
+      "Artículo 71. Disposiciones generales."
+    ],
+    [
+      "BOE-A-2018-12131",
+      "title2",
+      "articulo-segundo-modificacion-de-la-ley-10-2010-de-28-de-abr",
+      "Artículo segundo. Modificación de la Ley 10/2010, de 28"
     ]
   ],
   "software": [
@@ -31555,6 +31675,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "art-19",
       "Artículo 19. Seguimiento y control."
+    ],
+    [
+      "BOE-A-2018-7512",
+      "title4",
+      "art-18",
+      "Artículo 18. Infracciones de las normas de convivencia."
     ]
   ],
   "soporta": [
@@ -32901,6 +33027,36 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "art-10",
       "Artículo 10. Procedimientos financieros."
+    ],
+    [
+      "BOE-A-2018-17769",
+      "title3",
+      "articulo-cuarto-modificacion-del-texto-refundido-de-la-ley-g",
+      "Artículo cuarto. Modificación del texto refundido de la"
+    ],
+    [
+      "BOE-A-2018-16036",
+      "title3",
+      "art-30",
+      "Artículo 30. Gastos de información."
+    ],
+    [
+      "BOE-A-2018-16036",
+      "title4",
+      "art-35",
+      "Artículo 35. Gastos y comisiones aplicables."
+    ],
+    [
+      "BOE-A-2018-6998",
+      "title1",
+      "articulo-segundo-modificacion-del-real-decreto-1434-2002-de-",
+      "Artículo segundo. Modificación del Real Decreto 1434/20"
+    ],
+    [
+      "BOE-A-2018-2831",
+      "title1",
+      "art-3",
+      "Artículo 3. Aprobación de las fórmulas-tipo para la rev"
     ]
   ],
   "solvencia": [
@@ -35557,6 +35713,24 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title3",
       "art-11",
       "Artículo 11. Aspectos de un estudio observacional con m"
+    ],
+    [
+      "BOE-A-2018-16036",
+      "title2",
+      "art-19",
+      "Artículo 19. Capital y fondos propios."
+    ],
+    [
+      "BOE-A-2018-16036",
+      "title2",
+      "art-20",
+      "Artículo 20. Actividades."
+    ],
+    [
+      "BOE-A-2018-16036",
+      "title2",
+      "art-23",
+      "Artículo 23. Utilización de agentes y delegación de la "
     ]
   ],
   "solucion": [
@@ -43163,6 +43337,18 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title2",
       "art-6",
       "Artículo 6. Composición y funciones de la Comisión de C"
+    ],
+    [
+      "BOE-A-2018-12257",
+      "title6",
+      "art-32",
+      "Artículo 32. Supervisión de los operadores de servicios"
+    ],
+    [
+      "BOE-A-2018-4957",
+      "title3",
+      "art-9",
+      "Artículo 9. La Asamblea General de los Colegiados."
     ]
   ],
   "solucionado": [
@@ -43467,6 +43653,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title3",
       "art-8",
       "Artículo 8. Contenido mínimo de los planes de igualdad."
+    ],
+    [
+      "BOE-A-2018-12131",
+      "title2",
+      "articulo-segundo-modificacion-de-la-ley-10-2010-de-28-de-abr",
+      "Artículo segundo. Modificación de la Ley 10/2010, de 28"
     ]
   ],
   "sometan": [
@@ -44075,6 +44267,30 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "art-7",
       "Artículo 7. Protección radiológica de las personas cuid"
+    ],
+    [
+      "BOE-A-2018-5616",
+      "title6",
+      "art-56",
+      "Artículo 56. Sociedades profesionales."
+    ],
+    [
+      "BOE-A-2018-4753",
+      "title3",
+      "art-6",
+      "Artículo 6. Funciones del Consejo Rector."
+    ],
+    [
+      "BOE-A-2018-4957",
+      "title3",
+      "art-7",
+      "Artículo 7. Enumeración."
+    ],
+    [
+      "BOE-A-2018-4957",
+      "title4",
+      "art-51",
+      "Artículo 51. Enumeración."
     ]
   ],
   "soportar": [
@@ -44473,6 +44689,18 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title7",
       "art-8-7",
       "Artículo 8. Condiciones de emplazamiento de los Centros"
+    ],
+    [
+      "BOE-A-2018-17769",
+      "title3",
+      "articulo-cuarto-modificacion-del-texto-refundido-de-la-ley-g",
+      "Artículo cuarto. Modificación del texto refundido de la"
+    ],
+    [
+      "BOE-A-2018-16036",
+      "title4",
+      "art-46",
+      "Artículo 46. Responsabilidad del ordenante en caso de o"
     ]
   ],
   "soportes": [
@@ -48043,6 +48271,24 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title7",
       "art-126",
       "Artículo 126. Efectos del sobreseimiento."
+    ],
+    [
+      "BOE-A-2018-4957",
+      "title3",
+      "art-45",
+      "Artículo 45. Procedimiento."
+    ],
+    [
+      "BOE-A-2018-4957",
+      "title3",
+      "art-46",
+      "Artículo 46. Las resoluciones sancionadoras."
+    ],
+    [
+      "BOE-A-2018-3760",
+      "title5",
+      "art-67",
+      "Artículo 67. Trámites especiales para el ejercicio de l"
     ]
   ],
   "soivre": [
@@ -49359,6 +49605,24 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title2",
       "art-4",
       "Artículo 4. Autorizaciones para otras actuaciones."
+    ],
+    [
+      "BOE-A-2018-4957",
+      "title4",
+      "art-55",
+      "Artículo 55. La Asamblea General. Funcionamiento."
+    ],
+    [
+      "BOE-A-2018-4957",
+      "title4",
+      "art-57",
+      "Artículo 57. El Pleno de Consejeros. Funcionamiento."
+    ],
+    [
+      "BOE-A-2018-3760",
+      "title3",
+      "art-44",
+      "Artículo 44. Trámites especiales del procedimiento."
     ]
   ],
   "sostenidos": [
@@ -50363,6 +50627,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title2",
       "art-8",
       "Artículo 8. Prospectiva del título en el sector o secto"
+    ],
+    [
+      "BOE-A-2018-16674",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-21-2013-de-9-de-diciem",
+      "Artículo único. Modificación de la Ley 21/2013, de 9 de"
     ]
   ],
   "sostenimiento": [
@@ -51085,6 +51355,60 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "art-1",
       "Artículo 1. Módulo económico de distribución de fondos "
+    ],
+    [
+      "BOE-A-2018-17769",
+      "title2",
+      "articulo-segundo-modificacion-de-la-ley-38-2015-de-29-de-sep",
+      "Artículo segundo. Modificación de la Ley 38/2015, de 29"
+    ],
+    [
+      "BOE-A-2018-12131",
+      "title3",
+      "articulo-cuarto-modificacion-del-reglamento-de-la-ley-organi",
+      "Artículo cuarto. Modificación del Reglamento de la Ley "
+    ],
+    [
+      "BOE-A-2018-5616",
+      "title2",
+      "art-6",
+      "Artículo 6. Fines y funciones de los Colegios."
+    ],
+    [
+      "BOE-A-2018-5616",
+      "title3",
+      "art-14",
+      "Artículo 14. Deberes corporativos de los colegiados."
+    ],
+    [
+      "BOE-A-2018-5616",
+      "title4",
+      "art-43",
+      "Artículo 43. Competencias del Pleno."
+    ],
+    [
+      "BOE-A-2018-4957",
+      "title3",
+      "art-27",
+      "Artículo 27. Deberes."
+    ],
+    [
+      "BOE-A-2018-3760",
+      "title2",
+      "art-12",
+      "Artículo 12. Agrupaciones de Intervención."
+    ],
+    [
+      "BOE-A-2018-3760",
+      "title2",
+      "art-14",
+      "Artículo 14. Tesorería."
+    ],
+    [
+      "BOE-A-2018-3760",
+      "title2",
+      "art-16",
+      "Artículo 16. Servicios de asistencia."
     ]
   ],
   "socio": [
@@ -53045,6 +53369,18 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title5",
       "art-42",
       "Artículo 42. Ejercicio colectivo en forma no societaria"
+    ],
+    [
+      "BOE-A-2018-5616",
+      "title6",
+      "art-56",
+      "Artículo 56. Sociedades profesionales."
+    ],
+    [
+      "BOE-A-2018-4957",
+      "title3",
+      "art-33",
+      "Artículo 33. Ejercicio profesional bajo forma societari"
     ]
   ],
   "societarias": [
@@ -54185,6 +54521,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title3",
       "art-51",
       "Artículo 51. Subvención extraordinaria y temporal de la"
+    ],
+    [
+      "BOE-A-2018-16674",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-21-2013-de-9-de-diciem",
+      "Artículo único. Modificación de la Ley 21/2013, de 9 de"
     ]
   ],
   "soportara": [
@@ -54211,6 +54553,18 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title3",
       "art-20",
       "Artículo 20. Sujetos obligados a realizar la carga y de"
+    ],
+    [
+      "BOE-A-2018-16036",
+      "title4",
+      "art-42",
+      "Artículo 42. Obligaciones del proveedor de servicios de"
+    ],
+    [
+      "BOE-A-2018-16036",
+      "title4",
+      "art-46",
+      "Artículo 46. Responsabilidad del ordenante en caso de o"
     ]
   ],
   "solicitarse": [
@@ -55325,6 +55679,18 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "art-5",
       "Artículo 5. Resolución de reconocimiento."
+    ],
+    [
+      "BOE-A-2018-7512",
+      "title3",
+      "art-16",
+      "Artículo 16. Incumplimientos y efectos."
+    ],
+    [
+      "BOE-A-2018-2693",
+      "title6",
+      "art-23",
+      "Artículo 23. Incumplimiento sobrevenido de la declaraci"
     ]
   ],
   "sobrevaloracion": [
@@ -56075,6 +56441,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title6",
       "art-6-6",
       "Artículo 6. Recarga de botellas de otros países."
+    ],
+    [
+      "BOE-A-2018-4957",
+      "title4",
+      "art-51",
+      "Artículo 51. Enumeración."
     ]
   ],
   "sobrepase": [
@@ -56589,6 +56961,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "art-7",
       "Artículo 7. Duración de los planes de estudios."
+    ],
+    [
+      "BOE-A-2018-4957",
+      "title4",
+      "art-53",
+      "Artículo 53. La Asamblea. Composición."
     ]
   ],
   "sobrepasar": [
@@ -57583,6 +57961,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title5",
       "articulo-decimo-modificacion-de-la-ley-37-1992-de-28-de-dici",
       "Artículo décimo. Modificación de la Ley 37/1992, de 28 "
+    ],
+    [
+      "BOE-A-2018-17769",
+      "title2",
+      "articulo-segundo-modificacion-de-la-ley-38-2015-de-29-de-sep",
+      "Artículo segundo. Modificación de la Ley 38/2015, de 29"
     ]
   ],
   "solicitarlo": [
@@ -57993,6 +58377,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "art-6",
       "Artículo 6. Condiciones de seguridad y habitabilidad pa"
+    ],
+    [
+      "BOE-A-2018-9030",
+      "title6",
+      "art-27",
+      "Artículo 27. Colaboración en la gestión financiera."
     ]
   ],
   "societarios": [
@@ -58357,6 +58747,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title2",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2018-17769",
+      "title3",
+      "articulo-cuarto-modificacion-del-texto-refundido-de-la-ley-g",
+      "Artículo cuarto. Modificación del texto refundido de la"
     ]
   ],
   "solicitarlos": [
@@ -58697,6 +59093,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title4",
       "art-27",
       "Artículo 27. Asignación de recursos."
+    ],
+    [
+      "BOE-A-2018-4753",
+      "title4",
+      "art-21",
+      "Artículo 21. La Escuela de la Inspección de Trabajo y S"
     ]
   ],
   "solitario": [
@@ -59055,6 +59457,18 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title5",
       "art-22",
       "Artículo 22. Apertura de sobres."
+    ],
+    [
+      "BOE-A-2018-6651",
+      "title2",
+      "art-4",
+      "Artículo 4. Medidas para reducir el consumo de bolsas d"
+    ],
+    [
+      "BOE-A-2018-4957",
+      "title3",
+      "art-16",
+      "Artículo 16. Votación."
     ]
   ],
   "solicito": [
@@ -59363,6 +59777,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title3",
       "art-6",
       "Artículo 6. Funciones."
+    ],
+    [
+      "BOE-A-2018-5616",
+      "title2",
+      "art-6",
+      "Artículo 6. Fines y funciones de los Colegios."
     ]
   ],
   "sondeos": [
@@ -60035,6 +60455,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "articulo-primero-modificacion-del-reglamento-de-armas-aproba",
       "Artículo primero. Modificación del Reglamento de Armas,"
+    ],
+    [
+      "BOE-A-2018-12131",
+      "title3",
+      "articulo-tercero-modificacion-de-la-ley-14-2013-de-27-de-sep",
+      "Artículo tercero. Modificación de la Ley 14/2013, de 27"
     ]
   ],
   "solar": [
@@ -60319,6 +60745,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title3",
       "art-13",
       "Artículo 13. Actuaciones subvencionables."
+    ],
+    [
+      "BOE-A-2018-9466",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "sobrante": [
@@ -61599,6 +62031,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title2",
       "art-19",
       "Artículo 19. Régimen disciplinario."
+    ],
+    [
+      "BOE-A-2018-17769",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-17-2001-de-7-de-dici",
+      "Artículo primero. Modificación de la Ley 17/2001, de 7 "
     ]
   ],
   "solidarios": [
@@ -63479,6 +63917,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title7",
       "art-28",
       "Artículo 28. El Estandarte."
+    ],
+    [
+      "BOE-A-2018-1831",
+      "title1",
+      "art-6",
+      "Artículo 6. Del Secretario General del Consejo."
     ]
   ],
   "sometiendo": [
@@ -63595,6 +64039,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title2",
       "art-8",
       "Artículo 8. Obligaciones de los miembros y los socios d"
+    ],
+    [
+      "BOE-A-2018-16036",
+      "title2",
+      "art-19",
+      "Artículo 19. Capital y fondos propios."
     ]
   ],
   "sostuvieren": [
@@ -64073,6 +64523,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title5",
       "art-99",
       "Artículo 99. Petición de las acusaciones en la investig"
+    ],
+    [
+      "BOE-A-2018-3760",
+      "title2",
+      "art-9",
+      "Artículo 9. Agrupaciones de Secretaría."
     ]
   ],
   "sordas": [
@@ -66273,6 +66729,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title5",
       "art-106",
       "Artículo 106. Incidente para la ampliación de la prueba"
+    ],
+    [
+      "BOE-A-2018-7512",
+      "title4",
+      "art-25",
+      "Artículo 25. Resolución."
     ]
   ],
   "sobrepasarse": [
@@ -66639,6 +67101,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-1-2005-de-9-de-marzo-p",
       "Artículo único. Modificación de la Ley 1/2005, de 9 de "
+    ],
+    [
+      "BOE-A-2018-16036",
+      "title4",
+      "art-45",
+      "Artículo 45. Responsabilidad del proveedor de servicios"
     ]
   ],
   "sospechosas": [
@@ -66881,6 +67349,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "art-7",
       "Artículo 7. Requisitos y obligaciones de sanidad animal"
+    ],
+    [
+      "BOE-A-2018-12131",
+      "title2",
+      "articulo-segundo-modificacion-de-la-ley-10-2010-de-28-de-abr",
+      "Artículo segundo. Modificación de la Ley 10/2010, de 28"
     ]
   ],
   "socioeconomicos": [
@@ -69963,6 +70437,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "art-3",
       "Artículo 3. Funciones."
+    ],
+    [
+      "BOE-A-2018-2693",
+      "title3",
+      "art-8",
+      "Artículo 8. Comunicación y transmisión de información e"
     ]
   ],
   "someterlo": [
@@ -71327,6 +71807,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title3",
       "art-12",
       "Artículo 12. Evaluación de los aspectos no clínicos."
+    ],
+    [
+      "BOE-A-2018-9463",
+      "title2",
+      "art-7",
+      "Artículo 7. Identificación y marcado de las canales."
     ]
   ],
   "sostendran": [
@@ -71881,6 +72367,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title4",
       "art-17",
       "Artículo 17. Actuaciones en el caso de presencia de fue"
+    ],
+    [
+      "BOE-A-2018-2693",
+      "title4",
+      "art-13",
+      "Artículo 13. Adopción de medidas de protección de la sa"
     ]
   ],
   "solicitandole": [
@@ -72225,6 +72717,18 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title14",
       "art-154",
       "Artículo 154. Carácter vinculante de la información pre"
+    ],
+    [
+      "BOE-A-2018-17769",
+      "title3",
+      "articulo-cuarto-modificacion-del-texto-refundido-de-la-ley-g",
+      "Artículo cuarto. Modificación del texto refundido de la"
+    ],
+    [
+      "BOE-A-2018-16041",
+      "title2",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "solicitandolos": [
@@ -72997,6 +73501,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title5",
       "art-15",
       "Artículo 15. Supervisión del cumplimiento de obligacion"
+    ],
+    [
+      "BOE-A-2018-12257",
+      "title6",
+      "art-32",
+      "Artículo 32. Supervisión de los operadores de servicios"
     ]
   ],
   "sobrevuelo": [
@@ -74083,6 +74593,18 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "art-4",
       "Artículo 4. Especificaciones técnicas de fuelóleos."
+    ],
+    [
+      "BOE-A-2018-9466",
+      "title1",
+      "art-1",
+      "Artículo 1. Finalidad y objeto."
+    ],
+    [
+      "BOE-A-2018-9466",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "sox": [
@@ -74517,6 +75039,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title43",
       "art-25-12",
       "Artículo 25. Aprovechamiento de las aguas subterráneas."
+    ],
+    [
+      "BOE-A-2018-9034",
+      "title1",
+      "art-2",
+      "Artículo 2. Régimen de protección preventiva."
     ]
   ],
   "sobreentendiendose": [
@@ -74945,6 +75473,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title4",
       "art-35",
       "Artículo 35. Depósito y tratamiento de los envíos posta"
+    ],
+    [
+      "BOE-A-2018-8503",
+      "title1",
+      "art-2",
+      "Artículo 2. Elaboración y publicación de las previsione"
     ]
   ],
   "sobrevivir": [
@@ -76919,6 +77453,18 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "art-2",
       "Artículo 2. Mantenimiento del poder adquisitivo de las "
+    ],
+    [
+      "BOE-A-2018-17992",
+      "title1",
+      "art-1",
+      "Artículo 1. Normas sobre determinación y revalorización"
+    ],
+    [
+      "BOE-A-2018-17992",
+      "title1",
+      "art-2",
+      "Artículo 2. Mantenimiento del poder adquisitivo de las "
     ]
   ],
   "solidum": [
@@ -77363,6 +77909,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title2",
       "art-9",
       "Artículo 9. Etiquetado."
+    ],
+    [
+      "BOE-A-2018-9466",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "sospecharse": [
@@ -78649,6 +79201,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "art-4",
       "Artículo 4. Reconocimiento de organizaciones interprofe"
+    ],
+    [
+      "BOE-A-2018-4957",
+      "title4",
+      "art-53",
+      "Artículo 53. La Asamblea. Composición."
     ]
   ],
   "someterian": [

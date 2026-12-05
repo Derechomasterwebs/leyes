@@ -2467,6 +2467,18 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title1",
       "art-1",
       "Artículo 1. Subsidio por desempleo de mayores de 52 año"
+    ],
+    [
+      "BOE-A-2018-17992",
+      "title1",
+      "art-3",
+      "Artículo 3. Actualización del tope máximo y de las base"
+    ],
+    [
+      "BOE-A-2018-17992",
+      "title1",
+      "art-6",
+      "Artículo 6. Actualización de las bases mínimas y otros "
     ]
   ],
   "toxicas": [
@@ -5658,6 +5670,18 @@ window.BOE_SEARCH_SHARDS["to"] = {
     ],
     [
       "BOE-A-2020-2738",
+      "title3",
+      "art-9",
+      "Artículo 9. Objetivos generales."
+    ],
+    [
+      "BOE-A-2018-7512",
+      "title4",
+      "art-20",
+      "Artículo 20. Comisión de convivencia."
+    ],
+    [
+      "BOE-A-2018-4748",
       "title3",
       "art-9",
       "Artículo 9. Objetivos generales."
@@ -9583,6 +9607,18 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title1",
       "art-5",
       "Artículo 5. Elaboración de pruebas de certificación."
+    ],
+    [
+      "BOE-A-2018-14804",
+      "title6",
+      "art-18",
+      "Artículo 18. Planes anuales de supervisión."
+    ],
+    [
+      "BOE-A-2018-3760",
+      "title3",
+      "art-42",
+      "Artículo 42. Formalizaciones de cese y toma de posesión"
     ]
   ],
   "tomaran": [
@@ -11297,6 +11333,24 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title1",
       "art-5",
       "Artículo 5. Elaboración de pruebas de certificación."
+    ],
+    [
+      "BOE-A-2018-17769",
+      "title2",
+      "articulo-segundo-modificacion-de-la-ley-38-2015-de-29-de-sep",
+      "Artículo segundo. Modificación de la Ley 38/2015, de 29"
+    ],
+    [
+      "BOE-A-2018-12257",
+      "title5",
+      "art-20",
+      "Artículo 20. Protección del notificante."
+    ],
+    [
+      "BOE-A-2018-4957",
+      "title4",
+      "art-54",
+      "Artículo 54. La Asamblea General. Competencias."
     ]
   ],
   "toxinas": [
@@ -11883,6 +11937,24 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title3",
       "art-11",
       "Artículo 11. Retribuciones de los miembros de las Carre"
+    ],
+    [
+      "BOE-A-2018-2693",
+      "title1",
+      "art-5",
+      "Artículo 5. Autoridades competentes."
+    ],
+    [
+      "BOE-A-2018-2693",
+      "title4",
+      "art-14",
+      "Artículo 14. Red de alerta nacional de productos cosmét"
+    ],
+    [
+      "BOE-A-2018-2693",
+      "title5",
+      "art-16",
+      "Artículo 16. Sistema Español de Cosmetovigilancia."
     ]
   ],
   "toponimos": [
@@ -12541,6 +12613,24 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title4",
       "art-14",
       "Artículo 14. Información y formación de los trabajadore"
+    ],
+    [
+      "BOE-A-2018-16674",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-21-2013-de-9-de-diciem",
+      "Artículo único. Modificación de la Ley 21/2013, de 9 de"
+    ],
+    [
+      "BOE-A-2018-4957",
+      "title3",
+      "art-9",
+      "Artículo 9. La Asamblea General de los Colegiados."
+    ],
+    [
+      "BOE-A-2018-4957",
+      "title4",
+      "art-54",
+      "Artículo 54. La Asamblea General. Competencias."
     ]
   ],
   "toman": [
@@ -12627,6 +12717,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title4",
       "art-11",
       "Artículo 11. Junta General."
+    ],
+    [
+      "BOE-A-2018-8503",
+      "title1",
+      "art-3",
+      "Artículo 3. Obligación de uso de la información más rec"
     ]
   ],
   "tomadora": [
@@ -14103,6 +14199,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title1",
       "articulo-unico-modificacion-del-real-decreto-1060-2015-de-20",
       "Artículo único. Modificación del Real Decreto 1060/2015"
+    ],
+    [
+      "BOE-A-2018-12131",
+      "title1",
+      "articulo-primero-modificacion-del-texto-refundido-de-la-ley-",
+      "Artículo primero. Modificación del texto refundido de l"
     ]
   ],
   "tome": [
@@ -15103,6 +15205,18 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title5",
       "art-20",
       "Artículo 20. Uso y empleo de las condecoraciones."
+    ],
+    [
+      "BOE-A-2018-16036",
+      "title2",
+      "art-26",
+      "Artículo 26. Supervisión."
+    ],
+    [
+      "BOE-A-2018-3760",
+      "title3",
+      "art-42",
+      "Artículo 42. Formalizaciones de cese y toma de posesión"
     ]
   ],
   "toxicomanos": [
@@ -15901,6 +16015,18 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title4",
       "art-9",
       "Artículo 9. Obligaciones de las instalaciones que emite"
+    ],
+    [
+      "BOE-A-2018-16674",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-21-2013-de-9-de-diciem",
+      "Artículo único. Modificación de la Ley 21/2013, de 9 de"
+    ],
+    [
+      "BOE-A-2018-14747",
+      "title1",
+      "articulo-unico-consideracion-como-genero-prohibido-de-determ",
+      "Artículo único. Consideración como género prohibido de "
     ]
   ],
   "torturas": [
@@ -18269,6 +18395,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title3",
       "art-43",
       "Artículo 43. Sustancias y medios filtrantes para el tra"
+    ],
+    [
+      "BOE-A-2018-9463",
+      "title2",
+      "art-7",
+      "Artículo 7. Identificación y marcado de las canales."
     ]
   ],
   "totalizados": [
@@ -18729,6 +18861,30 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title6",
       "art-22",
       "Artículo 22. Sesiones públicas."
+    ],
+    [
+      "BOE-A-2018-17769",
+      "title2",
+      "articulo-segundo-modificacion-de-la-ley-38-2015-de-29-de-sep",
+      "Artículo segundo. Modificación de la Ley 38/2015, de 29"
+    ],
+    [
+      "BOE-A-2018-17769",
+      "title2",
+      "articulo-tercero-modificacion-de-la-ley-3-2013-de-4-de-junio",
+      "Artículo tercero. Modificación de la Ley 3/2013, de 4 d"
+    ],
+    [
+      "BOE-A-2018-14747",
+      "title1",
+      "articulo-unico-consideracion-como-genero-prohibido-de-determ",
+      "Artículo único. Consideración como género prohibido de "
+    ],
+    [
+      "BOE-A-2018-3760",
+      "title3",
+      "art-23",
+      "Artículo 23. Registro integrado."
     ]
   ],
   "tolerancias": [
@@ -19307,6 +19463,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title3",
       "articulo-sexto-modificacion-de-la-ley-10-2014-de-26-de-junio",
       "Artículo sexto. Modificación de la Ley 10/2014, de 26 d"
+    ],
+    [
+      "BOE-A-2018-17769",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-17-2001-de-7-de-dici",
+      "Artículo primero. Modificación de la Ley 17/2001, de 7 "
     ]
   ],
   "tornilleria": [
@@ -21491,6 +21653,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title9",
       "art-63",
       "Artículo 63. Solicitud de calificación de medicamento e"
+    ],
+    [
+      "BOE-A-2018-2693",
+      "title1",
+      "art-5",
+      "Artículo 5. Autoridades competentes."
     ]
   ],
   "toxicovigilancia": [
@@ -21661,6 +21829,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2018-17992",
+      "title2",
+      "art-11",
+      "Artículo 11. Reducción del número mínimo de jornadas re"
     ]
   ],
   "toxicocinetica": [
@@ -22663,6 +22837,22 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title1",
       "articulo-primero-modificacion-del-reglamento-de-armas-aproba",
       "Artículo primero. Modificación del Reglamento de Armas,"
+    ]
+  ],
+  "torbiscal": [
+    [
+      "BOE-A-2018-9462",
+      "title1",
+      "art-3",
+      "Artículo 3. Clasificación obligatoria de canales y exce"
+    ]
+  ],
+  "totalicen": [
+    [
+      "BOE-A-2018-7834",
+      "title1",
+      "art-2",
+      "Artículo 2. Requisitos para la concesión de la medalla "
     ]
   ]
 };

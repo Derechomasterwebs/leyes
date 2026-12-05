@@ -11569,6 +11569,30 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title1",
       "art-9",
       "Artículo 9. Convocatorias y sesiones."
+    ],
+    [
+      "BOE-A-2018-4957",
+      "title4",
+      "art-55",
+      "Artículo 55. La Asamblea General. Funcionamiento."
+    ],
+    [
+      "BOE-A-2018-4957",
+      "title4",
+      "art-56",
+      "Artículo 56. El Pleno de Consejeros. Competencias y com"
+    ],
+    [
+      "BOE-A-2018-4957",
+      "title4",
+      "art-57",
+      "Artículo 57. El Pleno de Consejeros. Funcionamiento."
+    ],
+    [
+      "BOE-A-2018-4957",
+      "title4",
+      "art-61",
+      "Artículo 61. Procedimiento electoral para la provisión "
     ]
   ],
   "voten": [
@@ -11661,6 +11685,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title2",
       "art-3",
       "Artículo 3. Modificación del convenio concursal."
+    ],
+    [
+      "BOE-A-2018-5616",
+      "title4",
+      "art-37",
+      "Artículo 37. De la moción de censura."
     ]
   ],
   "volviendo": [
@@ -13291,6 +13321,18 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title1",
       "art-6",
       "Artículo 6. Principios pedagógicos."
+    ],
+    [
+      "BOE-A-2018-12131",
+      "title3",
+      "articulo-tercero-modificacion-de-la-ley-14-2013-de-27-de-sep",
+      "Artículo tercero. Modificación de la Ley 14/2013, de 27"
+    ],
+    [
+      "BOE-A-2018-12131",
+      "title3",
+      "articulo-cuarto-modificacion-del-reglamento-de-la-ley-organi",
+      "Artículo cuarto. Modificación del Reglamento de la Ley "
     ]
   ],
   "vocalias": [
@@ -15191,6 +15233,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title4",
       "art-14",
       "Artículo 14. Resolución."
+    ],
+    [
+      "BOE-A-2018-14804",
+      "title2",
+      "art-3",
+      "Artículo 3. Requisitos para el otorgamiento o la transm"
     ]
   ],
   "voluntarios": [
@@ -16433,6 +16481,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title11",
       "art-100",
       "Artículo 100. Elección de sus miembros."
+    ],
+    [
+      "BOE-A-2018-4957",
+      "title3",
+      "art-16",
+      "Artículo 16. Votación."
     ]
   ],
   "votarse": [
@@ -16749,6 +16803,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title4",
       "art-30",
       "Artículo 30. Requisitos para los establecimientos de co"
+    ],
+    [
+      "BOE-A-2018-5616",
+      "title4",
+      "art-37",
+      "Artículo 37. De la moción de censura."
     ]
   ],
   "votantes": [
@@ -18911,6 +18971,24 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title1",
       "art-4",
       "Artículo 4. Composición."
+    ],
+    [
+      "BOE-A-2018-15237",
+      "title1",
+      "art-3",
+      "Artículo 3. Composición."
+    ],
+    [
+      "BOE-A-2018-15237",
+      "title1",
+      "art-5",
+      "Artículo 5. Nombramiento y mandato."
+    ],
+    [
+      "BOE-A-2018-11141",
+      "title1",
+      "art-5",
+      "Artículo 5. Órganos de gobierno y unipersonales."
     ]
   ],
   "voluminosos": [
@@ -19093,6 +19171,36 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2018-9466",
+      "title1",
+      "art-1",
+      "Artículo 1. Finalidad y objeto."
+    ],
+    [
+      "BOE-A-2018-9466",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2018-9466",
+      "title2",
+      "art-4",
+      "Artículo 4. Compromisos nacionales de reducción de emis"
+    ],
+    [
+      "BOE-A-2018-9466",
+      "title2",
+      "art-5",
+      "Artículo 5. Mecanismos de flexibilidad."
+    ],
+    [
+      "BOE-A-2018-9466",
+      "title3",
+      "art-6",
+      "Artículo 6. Elaboración y aprobación del Programa nacio"
     ]
   ],
   "voltio": [
@@ -19163,6 +19271,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title4",
       "art-44",
       "Artículo 44. Proceso electoral."
+    ],
+    [
+      "BOE-A-2018-4957",
+      "title3",
+      "art-16",
+      "Artículo 16. Votación."
     ]
   ],
   "voluntades": [

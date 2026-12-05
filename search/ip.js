@@ -591,6 +591,12 @@ window.BOE_SEARCH_SHARDS["ip"] = {
       "title1",
       "articulo-segundo-modificacion-de-la-ley-1-2013-de-14-de-mayo",
       "Artículo segundo. Modificación de la Ley 1/2013, de 14 "
+    ],
+    [
+      "BOE-A-2018-12131",
+      "title3",
+      "articulo-cuarto-modificacion-del-reglamento-de-la-ley-organi",
+      "Artículo cuarto. Modificación del Reglamento de la Ley "
     ]
   ],
   "ipeem": [

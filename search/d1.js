@@ -97,6 +97,12 @@ window.BOE_SEARCH_SHARDS["d1"] = {
       "title8",
       "art-87",
       "Artículo 87. Conceptos y definiciones."
+    ],
+    [
+      "BOE-A-2018-16674",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-21-2013-de-9-de-diciem",
+      "Artículo único. Modificación de la Ley 21/2013, de 9 de"
     ]
   ],
   "d10": [
@@ -117,6 +123,12 @@ window.BOE_SEARCH_SHARDS["d1"] = {
       "title8",
       "art-95",
       "Artículo 95. Normas generales de aplicación del impuest"
+    ],
+    [
+      "BOE-A-2018-16674",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-21-2013-de-9-de-diciem",
+      "Artículo único. Modificación de la Ley 21/2013, de 9 de"
     ]
   ]
 };

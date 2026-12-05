@@ -6623,6 +6623,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title2",
       "art-3",
       "Artículo 3. Permisos para investigación o conservación "
+    ],
+    [
+      "BOE-A-2018-17769",
+      "title2",
+      "articulo-segundo-modificacion-de-la-ley-38-2015-de-29-de-sep",
+      "Artículo segundo. Modificación de la Ley 38/2015, de 29"
     ]
   ],
   "garantizara": [
@@ -10749,6 +10755,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title3",
       "art-15",
       "Artículo 15. Transporte público terrestre."
+    ],
+    [
+      "BOE-A-2018-17599",
+      "title1",
+      "art-1",
+      "Artículo 1. Ayudas sociales por costes laborales para t"
     ]
   ],
   "garantizando": [
@@ -16925,6 +16937,24 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title1",
       "art-6",
       "Artículo 6. Presentación de solicitudes y documentación"
+    ],
+    [
+      "BOE-A-2018-16674",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-21-2013-de-9-de-diciem",
+      "Artículo único. Modificación de la Ley 21/2013, de 9 de"
+    ],
+    [
+      "BOE-A-2018-9462",
+      "title1",
+      "art-8",
+      "Artículo 8. Comunicación de los resultados de clasifica"
+    ],
+    [
+      "BOE-A-2018-9463",
+      "title2",
+      "art-9",
+      "Artículo 9. Comunicación de la clasificación."
     ]
   ],
   "garantiza": [
@@ -18675,6 +18705,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title1",
       "art-2",
       "Artículo 2. Modificación del texto refundido de la Ley "
+    ],
+    [
+      "BOE-A-2018-12131",
+      "title2",
+      "articulo-segundo-modificacion-de-la-ley-10-2010-de-28-de-abr",
+      "Artículo segundo. Modificación de la Ley 10/2010, de 28"
     ]
   ],
   "garantizado": [
@@ -24121,6 +24157,18 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title3",
       "art-15",
       "Artículo 15. Procedimiento de cancelación y devolución "
+    ],
+    [
+      "BOE-A-2018-17599",
+      "title1",
+      "art-1",
+      "Artículo 1. Ayudas sociales por costes laborales para t"
+    ],
+    [
+      "BOE-A-2018-17769",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-17-2001-de-7-de-dici",
+      "Artículo primero. Modificación de la Ley 17/2001, de 7 "
     ]
   ],
   "garante": [
@@ -24603,6 +24651,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title3",
       "art-33",
       "Artículo 33. Incautación de garantías mediante seguro d"
+    ],
+    [
+      "BOE-A-2018-17769",
+      "title3",
+      "articulo-cuarto-modificacion-del-texto-refundido-de-la-ley-g",
+      "Artículo cuarto. Modificación del texto refundido de la"
     ]
   ],
   "garantes": [
@@ -24749,6 +24803,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title2",
       "art-3",
       "Artículo 3. Cobertura de los riesgos de la internaciona"
+    ],
+    [
+      "BOE-A-2018-17769",
+      "title3",
+      "articulo-cuarto-modificacion-del-texto-refundido-de-la-ley-g",
+      "Artículo cuarto. Modificación del texto refundido de la"
     ]
   ],
   "gaciones": [
@@ -25643,6 +25703,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title3",
       "art-7",
       "Artículo 7. Modificación del Real Decreto-ley 11/2020, "
+    ],
+    [
+      "BOE-A-2018-17769",
+      "title2",
+      "articulo-segundo-modificacion-de-la-ley-38-2015-de-29-de-sep",
+      "Artículo segundo. Modificación de la Ley 38/2015, de 29"
     ]
   ],
   "galvanicos": [
@@ -28219,6 +28285,18 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title2",
       "art-8",
       "Artículo 8. Obligaciones de los miembros y los socios d"
+    ],
+    [
+      "BOE-A-2018-16036",
+      "title1",
+      "art-4",
+      "Artículo 4. Exclusiones a la aplicación."
+    ],
+    [
+      "BOE-A-2018-4748",
+      "title2",
+      "art-8",
+      "Artículo 8. Prospectiva del título en el sector o secto"
     ]
   ],
   "gananciales": [
@@ -29755,6 +29833,24 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title2",
       "art-1-2",
       "Artículo 1. Vehículos subvencionables."
+    ],
+    [
+      "BOE-A-2018-2831",
+      "title1",
+      "art-1",
+      "Artículo 1. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2018-2831",
+      "title1",
+      "art-3",
+      "Artículo 3. Aprobación de las fórmulas-tipo para la rev"
+    ],
+    [
+      "BOE-A-2018-2831",
+      "title1",
+      "art-4",
+      "Artículo 4. Fijación y aplicación del factor de eficien"
     ]
   ],
   "gaseoso": [
@@ -30071,6 +30167,18 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title5",
       "art-38",
       "Artículo 38. Actuaciones de inspección y comprobación."
+    ],
+    [
+      "BOE-A-2018-6998",
+      "title1",
+      "articulo-primero-modificacion-del-real-decreto-949-2001-de-3",
+      "Artículo primero. Modificación del Real Decreto 949/200"
+    ],
+    [
+      "BOE-A-2018-6998",
+      "title1",
+      "articulo-segundo-modificacion-del-real-decreto-1434-2002-de-",
+      "Artículo segundo. Modificación del Real Decreto 1434/20"
     ]
   ],
   "gasista": [
@@ -30691,6 +30799,18 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title4",
       "art-17",
       "Artículo 17. Exenciones."
+    ],
+    [
+      "BOE-A-2018-6998",
+      "title1",
+      "articulo-primero-modificacion-del-real-decreto-949-2001-de-3",
+      "Artículo primero. Modificación del Real Decreto 949/200"
+    ],
+    [
+      "BOE-A-2018-6998",
+      "title1",
+      "articulo-segundo-modificacion-del-real-decreto-1434-2002-de-",
+      "Artículo segundo. Modificación del Real Decreto 1434/20"
     ]
   ],
   "galvanica": [
@@ -30733,6 +30853,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title5",
       "art-1-5",
       "Artículo 1. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2018-16674",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-21-2013-de-9-de-diciem",
+      "Artículo único. Modificación de la Ley 21/2013, de 9 de"
     ]
   ],
   "gaseosa": [
@@ -30875,6 +31001,18 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title2",
       "art-4",
       "Artículo 4. Exenciones temporales relativas a los gasod"
+    ],
+    [
+      "BOE-A-2018-14804",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2018-6998",
+      "title1",
+      "articulo-segundo-modificacion-del-real-decreto-1434-2002-de-",
+      "Artículo segundo. Modificación del Real Decreto 1434/20"
     ]
   ],
   "gane": [
@@ -30895,6 +31033,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title28",
       "art-1372",
       "Artículo 1372."
+    ],
+    [
+      "BOE-A-2018-6998",
+      "title1",
+      "articulo-segundo-modificacion-del-real-decreto-1434-2002-de-",
+      "Artículo segundo. Modificación del Real Decreto 1434/20"
     ]
   ],
   "ganadora": [
@@ -31771,6 +31915,24 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2018-16041",
+      "title2",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2018-16041",
+      "title4",
+      "art-17",
+      "Artículo 17. Funciones principales de seguridad."
+    ],
+    [
+      "BOE-A-2018-16041",
+      "title4",
+      "art-34",
+      "Artículo 34. Combustible nuclear gastado y residuos rad"
     ]
   ],
   "gatos": [
@@ -32667,6 +32829,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title1",
       "art-11",
       "Artículo 11. Arbitrio sobre Importaciones y Entregas de"
+    ],
+    [
+      "BOE-A-2018-17769",
+      "title2",
+      "articulo-segundo-modificacion-de-la-ley-38-2015-de-29-de-sep",
+      "Artículo segundo. Modificación de la Ley 38/2015, de 29"
     ]
   ],
   "gananciosas": [
@@ -33369,6 +33537,14 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title1",
       "art-13",
       "Artículo 13. Actuaciones en el dominio público marítimo"
+    ]
+  ],
+  "garantizandole": [
+    [
+      "BOE-A-2018-3760",
+      "title3",
+      "art-47",
+      "Artículo 47. Cese en puestos de libre designación."
     ]
   ]
 };

@@ -3045,6 +3045,18 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title1",
       "art-4",
       "Artículo 4. Derecho de la Unión Europea vigente en el á"
+    ],
+    [
+      "BOE-A-2018-17769",
+      "title3",
+      "articulo-cuarto-modificacion-del-texto-refundido-de-la-ley-g",
+      "Artículo cuarto. Modificación del texto refundido de la"
+    ],
+    [
+      "BOE-A-2018-16674",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-21-2013-de-9-de-diciem",
+      "Artículo único. Modificación de la Ley 21/2013, de 9 de"
     ]
   ],
   "nauticas": [
@@ -3491,6 +3503,18 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title6",
       "art-24",
       "Artículo 24. Infracciones."
+    ],
+    [
+      "BOE-A-2018-14747",
+      "title1",
+      "articulo-unico-consideracion-como-genero-prohibido-de-determ",
+      "Artículo único. Consideración como género prohibido de "
+    ],
+    [
+      "BOE-A-2018-9466",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "navegaciones": [
@@ -5267,6 +5291,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2018-14747",
+      "title1",
+      "articulo-unico-consideracion-como-genero-prohibido-de-determ",
+      "Artículo único. Consideración como género prohibido de "
     ]
   ],
   "naviera": [
@@ -6757,6 +6787,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title1",
       "art-4",
       "Artículo 4. Efectos del reconocimiento oficial."
+    ],
+    [
+      "BOE-A-2018-4753",
+      "title3",
+      "art-10",
+      "Artículo 10. Composición."
     ]
   ],
   "naviero": [
@@ -9339,6 +9375,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title1",
       "articulo-septimo-tasa-por-los-servicios-de-inspeccion-y-cont",
       "Artículo séptimo. Tasa por los servicios de inspección "
+    ],
+    [
+      "BOE-A-2018-14747",
+      "title1",
+      "articulo-unico-consideracion-como-genero-prohibido-de-determ",
+      "Artículo único. Consideración como género prohibido de "
     ]
   ],
   "nacimiento": [
@@ -11571,6 +11613,18 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title1",
       "art-13",
       "Artículo 13. Actuaciones en el dominio público marítimo"
+    ],
+    [
+      "BOE-A-2018-16674",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-21-2013-de-9-de-diciem",
+      "Artículo único. Modificación de la Ley 21/2013, de 9 de"
+    ],
+    [
+      "BOE-A-2018-14804",
+      "title2",
+      "art-3",
+      "Artículo 3. Requisitos para el otorgamiento o la transm"
     ]
   ],
   "nacera": [
@@ -13745,6 +13799,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title1",
       "art-3",
       "Artículo 3. El Patronato."
+    ],
+    [
+      "BOE-A-2018-4957",
+      "title4",
+      "art-56",
+      "Artículo 56. El Pleno de Consejeros. Competencias y com"
     ]
   ],
   "nauticos": [
@@ -18765,6 +18825,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2018-12257",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "navegada": [
@@ -19779,6 +19845,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title3",
       "art-10",
       "Artículo 10. Módulos profesionales."
+    ],
+    [
+      "BOE-A-2018-7512",
+      "title2",
+      "art-10",
+      "Artículo 10. Documentación que se acompaña a las solici"
     ]
   ],
   "naturalizado": [

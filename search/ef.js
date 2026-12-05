@@ -12039,6 +12039,18 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title3",
       "art-12",
       "Artículo 12. Material náutico."
+    ],
+    [
+      "BOE-A-2018-17769",
+      "title2",
+      "articulo-segundo-modificacion-de-la-ley-38-2015-de-29-de-sep",
+      "Artículo segundo. Modificación de la Ley 38/2015, de 29"
+    ],
+    [
+      "BOE-A-2018-12131",
+      "title3",
+      "articulo-tercero-modificacion-de-la-ley-14-2013-de-27-de-sep",
+      "Artículo tercero. Modificación de la Ley 14/2013, de 27"
     ]
   ],
   "efectuara": [
@@ -22417,6 +22429,12 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title1",
       "art-4",
       "Artículo 4. Cuantía de las ayudas y criterios de distri"
+    ],
+    [
+      "BOE-A-2018-9030",
+      "title5",
+      "art-19",
+      "Artículo 19. Materialización del pago."
     ]
   ],
   "efectuarla": [
@@ -23117,6 +23135,18 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title4",
       "art-29",
       "Artículo 29. Procedimiento de inspección."
+    ],
+    [
+      "BOE-A-2018-17769",
+      "title3",
+      "articulo-cuarto-modificacion-del-texto-refundido-de-la-ley-g",
+      "Artículo cuarto. Modificación del texto refundido de la"
+    ],
+    [
+      "BOE-A-2018-4748",
+      "title2",
+      "art-5",
+      "Artículo 5. Competencias profesionales, personales y so"
     ]
   ],
   "eficientes": [
@@ -23665,6 +23695,30 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title3",
       "art-7",
       "Artículo 7. Controles oficiales."
+    ],
+    [
+      "BOE-A-2018-17769",
+      "title2",
+      "articulo-segundo-modificacion-de-la-ley-38-2015-de-29-de-sep",
+      "Artículo segundo. Modificación de la Ley 38/2015, de 29"
+    ],
+    [
+      "BOE-A-2018-16036",
+      "title4",
+      "art-38",
+      "Artículo 38. Normas de acceso a la cuenta de pago en ca"
+    ],
+    [
+      "BOE-A-2018-16036",
+      "title4",
+      "art-39",
+      "Artículo 39. Normas de acceso a la información sobre cu"
+    ],
+    [
+      "BOE-A-2018-9466",
+      "title2",
+      "art-5",
+      "Artículo 5. Mecanismos de flexibilidad."
     ]
   ],
   "efectuando": [
@@ -23925,6 +23979,12 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title2",
       "art-8",
       "Artículo 8. Requisito de estar en alta o en situación a"
+    ],
+    [
+      "BOE-A-2018-1831",
+      "title1",
+      "art-10",
+      "Artículo 10. Composición y competencias de la Comisión "
     ]
   ],
   "efectuarlas": [
@@ -24357,6 +24417,12 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title1",
       "art-8",
       "Artículo 8. Suspensión, modificación y baja en el Regis"
+    ],
+    [
+      "BOE-A-2018-3760",
+      "title3",
+      "art-42",
+      "Artículo 42. Formalizaciones de cese y toma de posesión"
     ]
   ],
   "efluente": [

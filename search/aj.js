@@ -5469,6 +5469,12 @@ window.BOE_SEARCH_SHARDS["aj"] = {
       "title2",
       "art-6",
       "Artículo 6. Trámites para la concesión de la ayuda a la"
+    ],
+    [
+      "BOE-A-2018-7512",
+      "title3",
+      "art-15",
+      "Artículo 15. Revisión de la evaluación."
     ]
   ],
   "ajustan": [
@@ -6733,6 +6739,18 @@ window.BOE_SEARCH_SHARDS["aj"] = {
       "title5",
       "art-19",
       "Artículo 19. Tramitación y resolución del procedimiento"
+    ],
+    [
+      "BOE-A-2018-16036",
+      "title1",
+      "art-6",
+      "Artículo 6. Deber de notificación."
+    ],
+    [
+      "BOE-A-2018-9463",
+      "title5",
+      "art-19",
+      "Artículo 19. Controles."
     ]
   ],
   "ajustes": [
@@ -9891,6 +9909,18 @@ window.BOE_SEARCH_SHARDS["aj"] = {
       "title1",
       "art-16",
       "Artículo 16. Equipos."
+    ],
+    [
+      "BOE-A-2018-9466",
+      "title2",
+      "art-5",
+      "Artículo 5. Mecanismos de flexibilidad."
+    ],
+    [
+      "BOE-A-2018-9466",
+      "title4",
+      "art-12",
+      "Artículo 12. Acceso a la información."
     ]
   ],
   "ajustandose": [
@@ -10427,6 +10457,18 @@ window.BOE_SEARCH_SHARDS["aj"] = {
       "title1",
       "art-14",
       "Artículo 14. Obligaciones de las entidades beneficiaria"
+    ],
+    [
+      "BOE-A-2018-16674",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-21-2013-de-9-de-diciem",
+      "Artículo único. Modificación de la Ley 21/2013, de 9 de"
+    ],
+    [
+      "BOE-A-2018-12131",
+      "title1",
+      "articulo-primero-modificacion-del-texto-refundido-de-la-ley-",
+      "Artículo primero. Modificación del texto refundido de l"
     ]
   ],
   "ajusten": [
@@ -13315,6 +13357,48 @@ window.BOE_SEARCH_SHARDS["aj"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2018-17769",
+      "title3",
+      "articulo-cuarto-modificacion-del-texto-refundido-de-la-ley-g",
+      "Artículo cuarto. Modificación del texto refundido de la"
+    ],
+    [
+      "BOE-A-2018-16791",
+      "title2",
+      "art-6",
+      "Artículo 6. Modificación de la Ley 7/1996, de 15 de ene"
+    ],
+    [
+      "BOE-A-2018-16674",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-21-2013-de-9-de-diciem",
+      "Artículo único. Modificación de la Ley 21/2013, de 9 de"
+    ],
+    [
+      "BOE-A-2018-16041",
+      "title2",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2018-14804",
+      "title3",
+      "art-13",
+      "Artículo 13. Verificación independiente."
+    ],
+    [
+      "BOE-A-2018-6895",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2018-4957",
+      "title3",
+      "art-47",
+      "Artículo 47. Calificación de las infracciones."
     ]
   ],
   "ajuar": [
@@ -13621,6 +13705,12 @@ window.BOE_SEARCH_SHARDS["aj"] = {
       "title2",
       "art-12",
       "Artículo 12. Eficiencia energética, energías renovables"
+    ],
+    [
+      "BOE-A-2018-12131",
+      "title2",
+      "articulo-segundo-modificacion-de-la-ley-10-2010-de-28-de-abr",
+      "Artículo segundo. Modificación de la Ley 10/2010, de 28"
     ]
   ],
   "ajustarla": [

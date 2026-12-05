@@ -139,6 +139,12 @@ window.BOE_SEARCH_SHARDS["sc"] = {
       "title2",
       "art-12",
       "Artículo 12. Acceso e intercambio de información con el"
+    ],
+    [
+      "BOE-A-2018-12131",
+      "title3",
+      "articulo-tercero-modificacion-de-la-ley-14-2013-de-27-de-sep",
+      "Artículo tercero. Modificación de la Ley 14/2013, de 27"
     ]
   ],
   "scheme": [

@@ -3319,6 +3319,12 @@ window.BOE_SEARCH_SHARDS["jo"] = {
       "title8",
       "art-32",
       "Artículo 32. Relaciones científicas y culturales."
+    ],
+    [
+      "BOE-A-2018-4957",
+      "title4",
+      "art-59",
+      "Artículo 59. El Secretario general."
     ]
   ],
   "joyas": [

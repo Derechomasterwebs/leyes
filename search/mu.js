@@ -8877,6 +8877,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-4",
       "Artículo 4. Ayudas a explotaciones agrícolas y ganadera"
+    ],
+    [
+      "BOE-A-2018-3171",
+      "title1",
+      "art-9",
+      "Artículo 9. Fondo Extraordinario de lucha contra la seq"
     ]
   ],
   "muladares": [
@@ -10175,6 +10181,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title3",
       "art-20",
       "Artículo 20. Publicidad."
+    ],
+    [
+      "BOE-A-2018-12131",
+      "title2",
+      "articulo-segundo-modificacion-de-la-ley-10-2010-de-28-de-abr",
+      "Artículo segundo. Modificación de la Ley 10/2010, de 28"
     ]
   ],
   "multidisciplinar": [
@@ -10549,6 +10561,18 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title3",
       "art-6",
       "Artículo 6. Académicos de Número."
+    ],
+    [
+      "BOE-A-2018-17988",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-6-1985-de-1-d",
+      "Artículo único. Modificación de la Ley Orgánica 6/1985,"
+    ],
+    [
+      "BOE-A-2018-10654",
+      "title1",
+      "art-3",
+      "Artículo 3. Fines y objetivos."
     ]
   ],
   "multilingues": [
@@ -10781,6 +10805,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title2",
       "art-12",
       "Artículo 12. Uso de leche cruda procedente de rebaños q"
+    ],
+    [
+      "BOE-A-2018-15237",
+      "title1",
+      "art-3",
+      "Artículo 3. Composición."
     ]
   ],
   "multidisciplinares": [
@@ -12221,6 +12251,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title3",
       "art-14",
       "Artículo 14. Requisitos específicos de la solicitud par"
+    ],
+    [
+      "BOE-A-2018-17990",
+      "title1",
+      "articulo-segundo-modificacion-de-la-ley-37-1992-de-28-de-dic",
+      "Artículo segundo. Modificación de la Ley 37/1992, de 28"
     ]
   ],
   "mutuo": [
@@ -15535,6 +15571,24 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-3",
       "Artículo 3. Modificación del texto refundido de la Ley "
+    ],
+    [
+      "BOE-A-2018-17991",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificaciones de la Ley 35/2006, de 28 de "
+    ],
+    [
+      "BOE-A-2018-17988",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-6-1985-de-1-d",
+      "Artículo único. Modificación de la Ley Orgánica 6/1985,"
+    ],
+    [
+      "BOE-A-2018-16036",
+      "title2",
+      "art-19",
+      "Artículo 19. Capital y fondos propios."
     ]
   ],
   "muerte": [
@@ -21251,6 +21305,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-13",
       "Artículo 13. Actuaciones en el dominio público marítimo"
+    ],
+    [
+      "BOE-A-2018-17769",
+      "title2",
+      "articulo-segundo-modificacion-de-la-ley-38-2015-de-29-de-sep",
+      "Artículo segundo. Modificación de la Ley 38/2015, de 29"
     ]
   ],
   "multilaterales": [
@@ -23495,6 +23555,18 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title3",
       "art-12",
       "Artículo 12. Tramitación y resolución."
+    ],
+    [
+      "BOE-A-2018-2693",
+      "title1",
+      "art-5",
+      "Artículo 5. Autoridades competentes."
+    ],
+    [
+      "BOE-A-2018-2693",
+      "title4",
+      "art-15",
+      "Artículo 15. Certificados de conformidad de buenas prác"
     ]
   ],
   "mutua": [
@@ -27763,6 +27835,18 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title3",
       "art-54",
       "Artículo 54. Reducciones de la ayuda en las intervencio"
+    ],
+    [
+      "BOE-A-2018-17992",
+      "title1",
+      "art-5",
+      "Artículo 5. Cotización en el Sistema Especial para Trab"
+    ],
+    [
+      "BOE-A-2018-17294",
+      "title1",
+      "articulo-segundo-modificacion-de-la-ley-10-2014-de-26-de-jun",
+      "Artículo segundo. Modificación de la Ley 10/2014, de 26"
     ]
   ],
   "multiplo": [
@@ -28497,6 +28581,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-5",
       "Artículo 5. Base imponible."
+    ],
+    [
+      "BOE-A-2018-4957",
+      "title4",
+      "art-53",
+      "Artículo 53. La Asamblea. Composición."
     ]
   ],
   "mutilacion": [
@@ -31767,6 +31857,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title8",
       "articulo-decimosexto-modificacion-del-texto-refundido-de-la-",
       "Artículo decimosexto. Modificación del texto refundido "
+    ],
+    [
+      "BOE-A-2018-17769",
+      "title3",
+      "articulo-cuarto-modificacion-del-texto-refundido-de-la-ley-g",
+      "Artículo cuarto. Modificación del texto refundido de la"
     ]
   ],
   "mutualista": [
@@ -33367,6 +33463,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title4",
       "art-11",
       "Artículo 11. Otros umbrales indicativos."
+    ],
+    [
+      "BOE-A-2018-10941",
+      "title4",
+      "art-11",
+      "Artículo 11. Otros umbrales indicativos."
     ]
   ],
   "mueran": [
@@ -33781,6 +33883,18 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title4",
       "art-11",
       "Artículo 11. Otros umbrales indicativos."
+    ],
+    [
+      "BOE-A-2018-10941",
+      "title4",
+      "art-11",
+      "Artículo 11. Otros umbrales indicativos."
+    ],
+    [
+      "BOE-A-2018-6998",
+      "title1",
+      "articulo-primero-modificacion-del-real-decreto-949-2001-de-3",
+      "Artículo primero. Modificación del Real Decreto 949/200"
     ]
   ],
   "multigrupo": [
@@ -33907,6 +34021,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2018-7834",
+      "title1",
+      "art-6",
+      "Artículo 6. Descripción de la condecoración correspondi"
     ]
   ],
   "mutualizacion": [
@@ -36255,6 +36375,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title4",
       "art-11",
       "Artículo 11. Otros umbrales indicativos."
+    ],
+    [
+      "BOE-A-2018-10941",
+      "title4",
+      "art-11",
+      "Artículo 11. Otros umbrales indicativos."
     ]
   ],
   "mutilados": [
@@ -36443,6 +36569,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title2",
       "art-13",
       "Artículo 13. Revalorización de las pensiones del exting"
+    ],
+    [
+      "BOE-A-2018-17992",
+      "title1",
+      "art-1",
+      "Artículo 1. Normas sobre determinación y revalorización"
     ]
   ],
   "mutatis": [
@@ -38163,6 +38295,24 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title2",
       "art-4",
       "Artículo 4. El Jefe de Estado Mayor de la Defensa."
+    ],
+    [
+      "BOE-A-2018-7834",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2018-7834",
+      "title1",
+      "art-2",
+      "Artículo 2. Requisitos para la concesión de la medalla "
+    ],
+    [
+      "BOE-A-2018-7834",
+      "title1",
+      "art-3",
+      "Artículo 3. Normas generales sobre el procedimiento par"
     ]
   ],
   "multiplicadas": [
@@ -38195,6 +38345,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title8",
       "art-119",
       "Artículo 119. Bases y tipos de cotización a la Segurida"
+    ],
+    [
+      "BOE-A-2018-17992",
+      "title1",
+      "art-5",
+      "Artículo 5. Cotización en el Sistema Especial para Trab"
     ]
   ],
   "muchas": [
@@ -39347,6 +39503,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title2",
       "art-22",
       "Artículo 22. Flexibilidades respecto al retraso en las "
+    ],
+    [
+      "BOE-A-2018-14804",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "muere": [
@@ -39605,6 +39767,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title4",
       "art-126-ter",
       "Artículo 126 ter. Criterios de diseño y conservación pa"
+    ],
+    [
+      "BOE-A-2018-16674",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-21-2013-de-9-de-diciem",
+      "Artículo único. Modificación de la Ley 21/2013, de 9 de"
     ]
   ],
   "multicriterio": [
@@ -39625,6 +39793,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-5",
       "Artículo 5. Solicitudes con una o varias propuestas de "
+    ],
+    [
+      "BOE-A-2018-16674",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-21-2013-de-9-de-diciem",
+      "Artículo único. Modificación de la Ley 21/2013, de 9 de"
     ]
   ],
   "murieron": [
@@ -41097,6 +41271,34 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title2",
       "art-3-2",
       "Artículo 3. Cuantía de las ayudas."
+    ]
+  ],
+  "musculo": [
+    [
+      "BOE-A-2018-9462",
+      "title1",
+      "art-4",
+      "Artículo 4. Presentación de la canal."
+    ],
+    [
+      "BOE-A-2018-9463",
+      "title2",
+      "art-4",
+      "Artículo 4. Presentación de las canales."
+    ]
+  ],
+  "mupiti": [
+    [
+      "BOE-A-2018-5616",
+      "title2",
+      "art-6",
+      "Artículo 6. Fines y funciones de los Colegios."
+    ],
+    [
+      "BOE-A-2018-5616",
+      "title4",
+      "art-39",
+      "Artículo 39. Funciones del Consejo General."
     ]
   ]
 };

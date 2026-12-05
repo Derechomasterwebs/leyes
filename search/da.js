@@ -4385,6 +4385,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title3",
       "art-8-3",
       "Artículo 8. Reparaciones."
+    ],
+    [
+      "BOE-A-2018-16036",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "datos": [
@@ -6439,6 +6445,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title4",
       "art-11",
       "Artículo 11. Reparación de ecosistemas dañados."
+    ],
+    [
+      "BOE-A-2018-3171",
+      "title1",
+      "art-9",
+      "Artículo 9. Fondo Extraordinario de lucha contra la seq"
     ]
   ],
   "dato": [
@@ -10493,6 +10505,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title1",
       "art-5",
       "Artículo 5. Solicitud de las subvenciones, documentació"
+    ],
+    [
+      "BOE-A-2018-4957",
+      "title4",
+      "art-54",
+      "Artículo 54. La Asamblea General. Competencias."
     ]
   ],
   "dada": [
@@ -13131,6 +13149,18 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title2",
       "art-27",
       "Artículo 27. El Consejo Territorial de Dirección."
+    ],
+    [
+      "BOE-A-2018-12131",
+      "title2",
+      "articulo-segundo-modificacion-de-la-ley-10-2010-de-28-de-abr",
+      "Artículo segundo. Modificación de la Ley 10/2010, de 28"
+    ],
+    [
+      "BOE-A-2018-7512",
+      "title2",
+      "art-12",
+      "Artículo 12. Criterios de selección de asistentes a los"
     ]
   ],
   "dacion": [
@@ -14437,6 +14467,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title5",
       "art-21",
       "Artículo 21. Condición de autoridad e identificación."
+    ],
+    [
+      "BOE-A-2018-5616",
+      "title4",
+      "art-24",
+      "Artículo 24. Régimen de funcionamiento de la Junta gene"
     ]
   ],
   "dandole": [
@@ -14637,6 +14673,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title3",
       "art-13",
       "Artículo 13. Obligaciones de los proveedores del SET."
+    ],
+    [
+      "BOE-A-2018-7512",
+      "title5",
+      "art-29",
+      "Artículo 29. Reclamación de deudas contraídas con el In"
     ]
   ],
   "danen": [
@@ -14969,6 +15011,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title1",
       "art-13",
       "Artículo 13. Actuaciones en el dominio público marítimo"
+    ],
+    [
+      "BOE-A-2018-16674",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-21-2013-de-9-de-diciem",
+      "Artículo único. Modificación de la Ley 21/2013, de 9 de"
     ]
   ],
   "data": [

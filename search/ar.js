@@ -5149,6 +5149,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title4",
       "art-19",
       "Artículo 19. Destino del Factor de Insularidad."
+    ],
+    [
+      "BOE-A-2018-16674",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-21-2013-de-9-de-diciem",
+      "Artículo único. Modificación de la Ley 21/2013, de 9 de"
     ]
   ],
   "artefactos": [
@@ -5819,6 +5825,24 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "articulo-primero-modificacion-del-real-decreto-877-2011-de-2",
       "Artículo primero. Modificación del Real Decreto 877/201"
+    ],
+    [
+      "BOE-A-2018-16674",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-21-2013-de-9-de-diciem",
+      "Artículo único. Modificación de la Ley 21/2013, de 9 de"
+    ],
+    [
+      "BOE-A-2018-14747",
+      "title1",
+      "articulo-unico-consideracion-como-genero-prohibido-de-determ",
+      "Artículo único. Consideración como género prohibido de "
+    ],
+    [
+      "BOE-A-2018-3760",
+      "title2",
+      "art-5",
+      "Artículo 5. Funciones de tesorería y recaudación."
     ]
   ],
   "armador": [
@@ -6633,6 +6657,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title2",
       "art-8",
       "Artículo 8. Registro de Consignatarios."
+    ],
+    [
+      "BOE-A-2018-7512",
+      "title5",
+      "art-29",
+      "Artículo 29. Reclamación de deudas contraídas con el In"
     ]
   ],
   "armas": [
@@ -8025,6 +8055,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-4",
       "Artículo 4. Composición."
+    ],
+    [
+      "BOE-A-2018-4957",
+      "title2",
+      "art-5",
+      "Artículo 5. Los Consejos Autonómicos de Colegios."
     ]
   ],
   "articulara": [
@@ -11273,6 +11309,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y actividades subvencionables."
+    ],
+    [
+      "BOE-A-2018-9462",
+      "title1",
+      "art-9",
+      "Artículo 9. Controles sobre el terreno."
     ]
   ],
   "arbitral": [
@@ -14697,6 +14739,18 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-6",
       "Artículo 6. Inactividad de artistas en espectáculos púb"
+    ],
+    [
+      "BOE-A-2018-17990",
+      "title1",
+      "articulo-segundo-modificacion-de-la-ley-37-1992-de-28-de-dic",
+      "Artículo segundo. Modificación de la Ley 37/1992, de 28"
+    ],
+    [
+      "BOE-A-2018-17990",
+      "title2",
+      "articulo-cuarto-modificacion-del-texto-refundido-de-la-ley-g",
+      "Artículo cuarto. Modificación del texto refundido de la"
     ]
   ],
   "artes": [
@@ -21039,6 +21093,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title4",
       "art-19",
       "Artículo 19. Destino del Factor de Insularidad."
+    ],
+    [
+      "BOE-A-2018-16674",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-21-2013-de-9-de-diciem",
+      "Artículo único. Modificación de la Ley 21/2013, de 9 de"
     ]
   ],
   "armonizacion": [
@@ -22891,6 +22951,18 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "articulo-primero-modificacion-del-reglamento-de-armas-aproba",
       "Artículo primero. Modificación del Reglamento de Armas,"
+    ],
+    [
+      "BOE-A-2018-11335",
+      "title1",
+      "art-2",
+      "Artículo 2. Finalidad."
+    ],
+    [
+      "BOE-A-2018-11335",
+      "title1",
+      "art-3",
+      "Artículo 3. Impartición de enseñanzas."
     ]
   ],
   "articulado": [
@@ -25225,6 +25297,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-2",
       "Artículo 2. Creación de un Fondo de apoyo a la solvenci"
+    ],
+    [
+      "BOE-A-2018-17769",
+      "title2",
+      "articulo-segundo-modificacion-de-la-ley-38-2015-de-29-de-sep",
+      "Artículo segundo. Modificación de la Ley 38/2015, de 29"
     ]
   ],
   "arbitrarse": [
@@ -25299,6 +25377,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title5",
       "art-41",
       "Artículo 41. Medidas extraordinarias aplicables al func"
+    ],
+    [
+      "BOE-A-2018-16674",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-21-2013-de-9-de-diciem",
+      "Artículo único. Modificación de la Ley 21/2013, de 9 de"
     ]
   ],
   "arbitrara": [
@@ -25421,6 +25505,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title3",
       "art-15",
       "Artículo 15. Seguridad de las comunicaciones."
+    ],
+    [
+      "BOE-A-2018-2693",
+      "title1",
+      "art-5",
+      "Artículo 5. Autoridades competentes."
     ]
   ],
   "armonizadas": [
@@ -26235,6 +26325,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2018-4957",
+      "title4",
+      "art-51",
+      "Artículo 51. Enumeración."
     ]
   ],
   "armonizada": [
@@ -28645,6 +28741,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-1",
       "Artículo 1. Tipo impositivo aplicable del Impuesto sobr"
+    ],
+    [
+      "BOE-A-2018-4957",
+      "title4",
+      "art-53",
+      "Artículo 53. La Asamblea. Composición."
     ]
   ],
   "arbitraran": [
@@ -29543,6 +29645,54 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title2",
       "art-4",
       "Artículo 4. Cuantías de las becas y ayudas al estudio d"
+    ],
+    [
+      "BOE-A-2018-14804",
+      "title3",
+      "art-11",
+      "Artículo 11. Comunicación de operaciones en pozos."
+    ],
+    [
+      "BOE-A-2018-10941",
+      "title2",
+      "art-4",
+      "Artículo 4. Cuantías de las becas y ayudas al estudio d"
+    ],
+    [
+      "BOE-A-2018-4957",
+      "title2",
+      "art-6",
+      "Artículo 6. Consejo Superior de los Colegios de Arquite"
+    ],
+    [
+      "BOE-A-2018-4957",
+      "title3",
+      "art-7",
+      "Artículo 7. Enumeración."
+    ],
+    [
+      "BOE-A-2018-4957",
+      "title3",
+      "art-25",
+      "Artículo 25. Principios generales."
+    ],
+    [
+      "BOE-A-2018-4957",
+      "title3",
+      "art-33",
+      "Artículo 33. Ejercicio profesional bajo forma societari"
+    ],
+    [
+      "BOE-A-2018-4957",
+      "title3",
+      "art-40",
+      "Artículo 40. Recursos económicos."
+    ],
+    [
+      "BOE-A-2018-4957",
+      "title4",
+      "art-51",
+      "Artículo 51. Enumeración."
     ]
   ],
   "art": [
@@ -31657,6 +31807,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title2",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2018-16674",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-21-2013-de-9-de-diciem",
+      "Artículo único. Modificación de la Ley 21/2013, de 9 de"
     ]
   ],
   "arruina": [
@@ -33521,6 +33677,132 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title4",
       "art-10",
       "Artículo 10. Exámenes y requisitos para acceder a los t"
+    ],
+    [
+      "BOE-A-2019-3700",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2019-3700",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2019-3700",
+      "title2",
+      "art-8",
+      "Artículo 8. Otras condiciones de trabajo."
+    ],
+    [
+      "BOE-A-2018-4957",
+      "title2",
+      "art-2",
+      "Artículo 2. Naturaleza de los Colegios."
+    ],
+    [
+      "BOE-A-2018-4957",
+      "title2",
+      "art-3",
+      "Artículo 3. Fines de los Colegios."
+    ],
+    [
+      "BOE-A-2018-4957",
+      "title2",
+      "art-6",
+      "Artículo 6. Consejo Superior de los Colegios de Arquite"
+    ],
+    [
+      "BOE-A-2018-4957",
+      "title3",
+      "art-7",
+      "Artículo 7. Enumeración."
+    ],
+    [
+      "BOE-A-2018-4957",
+      "title3",
+      "art-19",
+      "Artículo 19. Deber de incorporación."
+    ],
+    [
+      "BOE-A-2018-4957",
+      "title3",
+      "art-20",
+      "Artículo 20. Requisitos para la incorporación."
+    ],
+    [
+      "BOE-A-2018-4957",
+      "title3",
+      "art-23",
+      "Artículo 23. Bajas."
+    ],
+    [
+      "BOE-A-2018-4957",
+      "title3",
+      "art-25",
+      "Artículo 25. Principios generales."
+    ],
+    [
+      "BOE-A-2018-4957",
+      "title3",
+      "art-27",
+      "Artículo 27. Deberes."
+    ],
+    [
+      "BOE-A-2018-4957",
+      "title3",
+      "art-29",
+      "Artículo 29. Régimen general."
+    ],
+    [
+      "BOE-A-2018-4957",
+      "title3",
+      "art-30",
+      "Artículo 30. Visado."
+    ],
+    [
+      "BOE-A-2018-4957",
+      "title3",
+      "art-32",
+      "Artículo 32. Sustitución de arquitectos."
+    ],
+    [
+      "BOE-A-2018-4957",
+      "title3",
+      "art-45",
+      "Artículo 45. Procedimiento."
+    ],
+    [
+      "BOE-A-2018-4957",
+      "title3",
+      "art-47",
+      "Artículo 47. Calificación de las infracciones."
+    ],
+    [
+      "BOE-A-2018-4957",
+      "title3",
+      "art-49",
+      "Artículo 49. Ejecución y efectos de las sanciones."
+    ],
+    [
+      "BOE-A-2018-4957",
+      "title4",
+      "art-51",
+      "Artículo 51. Enumeración."
+    ],
+    [
+      "BOE-A-2018-4957",
+      "title4",
+      "art-53",
+      "Artículo 53. La Asamblea. Composición."
+    ],
+    [
+      "BOE-A-2018-4957",
+      "title4",
+      "art-71",
+      "Artículo 71. Ventanilla única. Funciones."
     ]
   ],
   "arrendamientos": [
@@ -36083,6 +36365,222 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-9",
       "Artículo 9. Gastos subvencionables."
+    ],
+    [
+      "BOE-A-2018-4957",
+      "title1",
+      "articulo-unico-aprobacion-de-los-estatutos",
+      "Artículo único. Aprobación de los Estatutos."
+    ],
+    [
+      "BOE-A-2018-4957",
+      "title2",
+      "art-1",
+      "Artículo 1. Definición y objeto."
+    ],
+    [
+      "BOE-A-2018-4957",
+      "title2",
+      "art-2",
+      "Artículo 2. Naturaleza de los Colegios."
+    ],
+    [
+      "BOE-A-2018-4957",
+      "title2",
+      "art-3",
+      "Artículo 3. Fines de los Colegios."
+    ],
+    [
+      "BOE-A-2018-4957",
+      "title2",
+      "art-4",
+      "Artículo 4. Constitución y ámbito territorial."
+    ],
+    [
+      "BOE-A-2018-4957",
+      "title2",
+      "art-5",
+      "Artículo 5. Los Consejos Autonómicos de Colegios."
+    ],
+    [
+      "BOE-A-2018-4957",
+      "title2",
+      "art-6",
+      "Artículo 6. Consejo Superior de los Colegios de Arquite"
+    ],
+    [
+      "BOE-A-2018-4957",
+      "title3",
+      "art-7",
+      "Artículo 7. Enumeración."
+    ],
+    [
+      "BOE-A-2018-4957",
+      "title3",
+      "art-8",
+      "Artículo 8. Organización básica."
+    ],
+    [
+      "BOE-A-2018-4957",
+      "title3",
+      "art-9",
+      "Artículo 9. La Asamblea General de los Colegiados."
+    ],
+    [
+      "BOE-A-2018-4957",
+      "title3",
+      "art-17",
+      "Artículo 17. Agrupaciones de Arquitectos."
+    ],
+    [
+      "BOE-A-2018-4957",
+      "title3",
+      "art-19",
+      "Artículo 19. Deber de incorporación."
+    ],
+    [
+      "BOE-A-2018-4957",
+      "title3",
+      "art-20",
+      "Artículo 20. Requisitos para la incorporación."
+    ],
+    [
+      "BOE-A-2018-4957",
+      "title3",
+      "art-23",
+      "Artículo 23. Bajas."
+    ],
+    [
+      "BOE-A-2018-4957",
+      "title3",
+      "art-24",
+      "Artículo 24. Registro General."
+    ],
+    [
+      "BOE-A-2018-4957",
+      "title3",
+      "art-25",
+      "Artículo 25. Principios generales."
+    ],
+    [
+      "BOE-A-2018-4957",
+      "title3",
+      "art-26",
+      "Artículo 26. Derechos."
+    ],
+    [
+      "BOE-A-2018-4957",
+      "title3",
+      "art-28",
+      "Artículo 28. Gestión colegial de cobro."
+    ],
+    [
+      "BOE-A-2018-4957",
+      "title3",
+      "art-29",
+      "Artículo 29. Régimen general."
+    ],
+    [
+      "BOE-A-2018-4957",
+      "title3",
+      "art-30",
+      "Artículo 30. Visado."
+    ],
+    [
+      "BOE-A-2018-4957",
+      "title3",
+      "art-31",
+      "Artículo 31. Control técnico de proyectos."
+    ],
+    [
+      "BOE-A-2018-4957",
+      "title3",
+      "art-32",
+      "Artículo 32. Sustitución de arquitectos."
+    ],
+    [
+      "BOE-A-2018-4957",
+      "title3",
+      "art-33",
+      "Artículo 33. Ejercicio profesional bajo forma societari"
+    ],
+    [
+      "BOE-A-2018-4957",
+      "title3",
+      "art-37",
+      "Artículo 37. Eficacia de los actos y acuerdos."
+    ],
+    [
+      "BOE-A-2018-4957",
+      "title3",
+      "art-40",
+      "Artículo 40. Recursos económicos."
+    ],
+    [
+      "BOE-A-2018-4957",
+      "title3",
+      "art-41",
+      "Artículo 41. Contribución de los arquitectos."
+    ],
+    [
+      "BOE-A-2018-4957",
+      "title3",
+      "art-45",
+      "Artículo 45. Procedimiento."
+    ],
+    [
+      "BOE-A-2018-4957",
+      "title3",
+      "art-47",
+      "Artículo 47. Calificación de las infracciones."
+    ],
+    [
+      "BOE-A-2018-4957",
+      "title3",
+      "art-49",
+      "Artículo 49. Ejecución y efectos de las sanciones."
+    ],
+    [
+      "BOE-A-2018-4957",
+      "title4",
+      "art-51",
+      "Artículo 51. Enumeración."
+    ],
+    [
+      "BOE-A-2018-4957",
+      "title4",
+      "art-54",
+      "Artículo 54. La Asamblea General. Competencias."
+    ],
+    [
+      "BOE-A-2018-4957",
+      "title4",
+      "art-61",
+      "Artículo 61. Procedimiento electoral para la provisión "
+    ],
+    [
+      "BOE-A-2018-4957",
+      "title4",
+      "art-70",
+      "Artículo 70. Ventanilla única. Organización."
+    ],
+    [
+      "BOE-A-2018-4957",
+      "title4",
+      "art-71",
+      "Artículo 71. Ventanilla única. Funciones."
+    ],
+    [
+      "BOE-A-2018-4957",
+      "title4",
+      "art-72",
+      "Artículo 72. Desarrollo reglamentario."
+    ],
+    [
+      "BOE-A-2018-4957",
+      "title5",
+      "art-74",
+      "Artículo 74. Colegios Oficiales de Arquitectos de Ceuta"
     ]
   ],
   "arrendatarios": [
@@ -36981,6 +37479,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-7",
       "Artículo 7. Extinción de la Comisión."
+    ],
+    [
+      "BOE-A-2018-17990",
+      "title2",
+      "articulo-cuarto-modificacion-del-texto-refundido-de-la-ley-g",
+      "Artículo cuarto. Modificación del texto refundido de la"
     ]
   ],
   "arancelarios": [
@@ -37659,6 +38163,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-2",
       "Artículo 2. Asignaturas que constituyen el currículo."
+    ],
+    [
+      "BOE-A-2018-5616",
+      "title2",
+      "art-6",
+      "Artículo 6. Fines y funciones de los Colegios."
     ]
   ],
   "arco": [
@@ -43951,6 +44461,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title4",
       "art-29",
       "Artículo 29. Comercialización de moluscos gasterópodos "
+    ],
+    [
+      "BOE-A-2018-17769",
+      "title2",
+      "articulo-segundo-modificacion-de-la-ley-38-2015-de-29-de-sep",
+      "Artículo segundo. Modificación de la Ley 38/2015, de 29"
     ]
   ],
   "arrastre": [
@@ -45189,6 +45705,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title2",
       "art-3",
       "Artículo 3. Modificación del convenio concursal."
+    ],
+    [
+      "BOE-A-2018-7512",
+      "title4",
+      "art-25",
+      "Artículo 25. Resolución."
     ]
   ],
   "argumentar": [
@@ -46419,6 +46941,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title7",
       "art-175",
       "Artículo 175."
+    ],
+    [
+      "BOE-A-2018-4957",
+      "title3",
+      "art-48",
+      "Artículo 48. Las sanciones y su clasificación."
     ]
   ],
   "arrojaren": [
@@ -46489,6 +47017,18 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title11",
       "art-78",
       "Artículo 78. Atribuciones de la Junta de Gobierno y del"
+    ],
+    [
+      "BOE-A-2018-5616",
+      "title4",
+      "art-27",
+      "Artículo 27. Competencias de la Junta de Gobierno."
+    ],
+    [
+      "BOE-A-2018-4957",
+      "title3",
+      "art-7",
+      "Artículo 7. Enumeración."
     ]
   ],
   "aridas": [
@@ -47415,6 +47955,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2018-16674",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-21-2013-de-9-de-diciem",
+      "Artículo único. Modificación de la Ley 21/2013, de 9 de"
     ]
   ],
   "arraigados": [
@@ -47613,6 +48159,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-5",
       "Artículo 5. Dirección General de Patrimonio Cultural y "
+    ],
+    [
+      "BOE-A-2018-16674",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-21-2013-de-9-de-diciem",
+      "Artículo único. Modificación de la Ley 21/2013, de 9 de"
     ]
   ],
   "arraigadas": [
@@ -50201,6 +50753,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "articulo-primero-modificacion-del-reglamento-de-armas-aproba",
       "Artículo primero. Modificación del Reglamento de Armas,"
+    ],
+    [
+      "BOE-A-2018-7834",
+      "title1",
+      "art-7",
+      "Artículo 7. Descripción del pasador de la medalla de ca"
     ]
   ],
   "arpon": [
@@ -53515,6 +54073,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title28",
       "art-634",
       "Artículo 634."
+    ],
+    [
+      "BOE-A-2018-3760",
+      "title5",
+      "art-67",
+      "Artículo 67. Trámites especiales para el ejercicio de l"
     ]
   ],
   "armonizaciones": [
@@ -54761,6 +55325,18 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title3",
       "art-6",
       "Artículo 6. Funciones."
+    ],
+    [
+      "BOE-A-2018-5616",
+      "title9",
+      "art-69",
+      "Artículo 69. Servicio de atención a los colegiados y a "
+    ],
+    [
+      "BOE-A-2018-4957",
+      "title3",
+      "art-7",
+      "Artículo 7. Enumeración."
     ]
   ],
   "armads": [
@@ -55495,6 +56071,22 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ]
+  ],
+  "artificioso": [
+    [
+      "BOE-A-2018-16674",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-21-2013-de-9-de-diciem",
+      "Artículo único. Modificación de la Ley 21/2013, de 9 de"
+    ]
+  ],
+  "article": [
+    [
+      "BOE-A-2018-9466",
+      "title4",
+      "art-9",
+      "Artículo 9. Seguimiento de los efectos de la contaminac"
     ]
   ]
 };

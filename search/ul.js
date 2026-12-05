@@ -5469,6 +5469,12 @@ window.BOE_SEARCH_SHARDS["ul"] = {
       "title3",
       "art-15",
       "Artículo 15. Inscripción en el Registro."
+    ],
+    [
+      "BOE-A-2018-12257",
+      "title5",
+      "art-27",
+      "Artículo 27. Información anual al punto de contacto úni"
     ]
   ],
   "ultimacion": [

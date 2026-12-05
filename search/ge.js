@@ -5917,6 +5917,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-6",
       "Artículo 6. Colaboración con terceros."
+    ],
+    [
+      "BOE-A-2018-7834",
+      "title1",
+      "art-5",
+      "Artículo 5. Efectos de la concesión de la medalla de ca"
     ]
   ],
   "gestores": [
@@ -10773,6 +10779,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title4",
       "art-16",
       "Artículo 16. Retribuciones de los cargos directivos y r"
+    ],
+    [
+      "BOE-A-2018-16791",
+      "title1",
+      "art-3",
+      "Artículo 3. Redes de distribución de energía eléctrica "
+    ],
+    [
+      "BOE-A-2018-12131",
+      "title2",
+      "articulo-segundo-modificacion-de-la-ley-10-2010-de-28-de-abr",
+      "Artículo segundo. Modificación de la Ley 10/2010, de 28"
     ]
   ],
   "generar": [
@@ -15831,6 +15849,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title5",
       "art-22",
       "Artículo 22. Prevención de la contaminación por las agu"
+    ],
+    [
+      "BOE-A-2018-9466",
+      "title3",
+      "art-7",
+      "Artículo 7. Contenido mínimo del Programa nacional de c"
     ]
   ],
   "geografico": [
@@ -17363,6 +17387,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title2",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2018-9462",
+      "title1",
+      "art-4",
+      "Artículo 4. Presentación de la canal."
     ]
   ],
   "genetico": [
@@ -21179,6 +21209,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title2",
       "art-8",
       "Artículo 8. Agentes de los establecimientos financieros"
+    ],
+    [
+      "BOE-A-2018-17769",
+      "title3",
+      "articulo-cuarto-modificacion-del-texto-refundido-de-la-ley-g",
+      "Artículo cuarto. Modificación del texto refundido de la"
     ]
   ],
   "generan": [
@@ -26613,6 +26649,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2018-16041",
+      "title3",
+      "art-9",
+      "Artículo 9. Límites y optimización de dosis."
     ]
   ],
   "generaus": [
@@ -30177,6 +30219,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-8",
       "Artículo 8. Efectos de la superación de los planes de e"
+    ],
+    [
+      "BOE-A-2018-11335",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación de la Escuela de Arte de Ceuta."
     ]
   ],
   "generalmente": [
@@ -30893,6 +30941,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title2",
       "art-15",
       "Artículo 15. Conceptos de gasto financiable."
+    ],
+    [
+      "BOE-A-2018-17769",
+      "title2",
+      "articulo-segundo-modificacion-de-la-ley-38-2015-de-29-de-sep",
+      "Artículo segundo. Modificación de la Ley 38/2015, de 29"
     ]
   ],
   "gestione": [
@@ -31567,6 +31621,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title11",
       "art-100",
       "Artículo 100. Elección de sus miembros."
+    ],
+    [
+      "BOE-A-2018-9030",
+      "title5",
+      "art-19",
+      "Artículo 19. Materialización del pago."
+    ],
+    [
+      "BOE-A-2018-7512",
+      "title3",
+      "art-17",
+      "Artículo 17. Cobertura por accidente."
     ]
   ],
   "generico": [
@@ -32043,6 +32109,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-4",
       "Artículo 4. Funciones."
+    ],
+    [
+      "BOE-A-2018-17769",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-17-2001-de-7-de-dici",
+      "Artículo primero. Modificación de la Ley 17/2001, de 7 "
+    ],
+    [
+      "BOE-A-2018-4957",
+      "title5",
+      "art-73",
+      "Artículo 73. Principio de no discriminación por razón d"
     ]
   ],
   "geotecnico": [
@@ -34871,6 +34949,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title5",
       "art-18",
       "Artículo 18. Coordinación con otras administraciones."
+    ],
+    [
+      "BOE-A-2019-3700",
+      "title2",
+      "art-6",
+      "Artículo 6. Duración."
     ]
   ],
   "gestiona": [
@@ -35483,6 +35567,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title5",
       "art-79",
       "Artículo 79. Infracciones."
+    ],
+    [
+      "BOE-A-2018-9463",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "genocidio": [
@@ -35793,6 +35883,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title2",
       "art-10",
       "Artículo 10. Reducción del precio de abonos y títulos m"
+    ],
+    [
+      "BOE-A-2018-4957",
+      "title3",
+      "art-41",
+      "Artículo 41. Contribución de los arquitectos."
     ]
   ],
   "gerencias": [
@@ -37823,6 +37919,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title3",
       "art-11",
       "Artículo 11. Condiciones de autorización."
+    ],
+    [
+      "BOE-A-2018-16674",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-21-2013-de-9-de-diciem",
+      "Artículo único. Modificación de la Ley 21/2013, de 9 de"
     ]
   ],
   "geologico": [
@@ -38301,6 +38403,24 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title5",
       "art-16",
       "Artículo 16. Puesta en servicio y ejecución de sondeos "
+    ],
+    [
+      "BOE-A-2018-12131",
+      "title2",
+      "articulo-segundo-modificacion-de-la-ley-10-2010-de-28-de-abr",
+      "Artículo segundo. Modificación de la Ley 10/2010, de 28"
+    ],
+    [
+      "BOE-A-2018-9030",
+      "title4",
+      "art-12",
+      "Artículo 12. Movimientos financieros y operaciones de t"
+    ],
+    [
+      "BOE-A-2018-9030",
+      "title5",
+      "art-24",
+      "Artículo 24. Pago de prestaciones de la Seguridad Socia"
     ]
   ],
   "generarse": [
@@ -38563,6 +38683,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title3",
       "art-14",
       "Artículo 14. Obligaciones de los distribuidores mayoris"
+    ],
+    [
+      "BOE-A-2018-12131",
+      "title3",
+      "articulo-tercero-modificacion-de-la-ley-14-2013-de-27-de-sep",
+      "Artículo tercero. Modificación de la Ley 14/2013, de 27"
     ]
   ],
   "gestionada": [
@@ -39063,6 +39189,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title2",
       "art-10",
       "Artículo 10. Planes de Sostenibilidad Turística en Dest"
+    ],
+    [
+      "BOE-A-2018-2831",
+      "title1",
+      "art-3",
+      "Artículo 3. Aprobación de las fórmulas-tipo para la rev"
     ]
   ],
   "germenes": [
@@ -40063,6 +40195,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-24",
       "Artículo 24. Programas de diversificación curricular."
+    ],
+    [
+      "BOE-A-2018-16041",
+      "title4",
+      "art-14",
+      "Artículo 14. Evaluación inicial del emplazamiento."
     ]
   ],
   "ged": [
@@ -41583,6 +41721,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title4",
       "art-26-bis",
       "Artículo 26 bis. Creación de los Centros Nacionales Ins"
+    ],
+    [
+      "BOE-A-2018-9034",
+      "title1",
+      "art-2",
+      "Artículo 2. Régimen de protección preventiva."
     ]
   ],
   "gestcuotas": [
@@ -42153,6 +42297,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2018-16674",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-21-2013-de-9-de-diciem",
+      "Artículo único. Modificación de la Ley 21/2013, de 9 de"
     ]
   ],
   "gea": [

@@ -3147,6 +3147,12 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2018-16674",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-21-2013-de-9-de-diciem",
+      "Artículo único. Modificación de la Ley 21/2013, de 9 de"
     ]
   ],
   "gobiernos": [
@@ -3635,6 +3641,12 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title1",
       "articulo-primero-modificacion-del-reglamento-de-armas-aproba",
       "Artículo primero. Modificación del Reglamento de Armas,"
+    ],
+    [
+      "BOE-A-2018-3760",
+      "title3",
+      "art-51",
+      "Artículo 51. Comisiones de servicios."
     ]
   ],
   "goce": [
@@ -4099,6 +4111,18 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title7",
       "art-123",
       "Artículo 123. Motivos de sobreseimiento."
+    ],
+    [
+      "BOE-A-2018-17769",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-17-2001-de-7-de-dici",
+      "Artículo primero. Modificación de la Ley 17/2001, de 7 "
+    ],
+    [
+      "BOE-A-2018-5616",
+      "title4",
+      "art-35",
+      "Artículo 35. Cargos electivos y derecho de sufragio act"
     ]
   ],
   "gozara": [
@@ -4701,6 +4725,24 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title1",
       "art-7",
       "Artículo 7. Integración de medios económicos y presupue"
+    ],
+    [
+      "BOE-A-2018-17769",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-17-2001-de-7-de-dici",
+      "Artículo primero. Modificación de la Ley 17/2001, de 7 "
+    ],
+    [
+      "BOE-A-2018-17769",
+      "title3",
+      "articulo-cuarto-modificacion-del-texto-refundido-de-la-ley-g",
+      "Artículo cuarto. Modificación del texto refundido de la"
+    ],
+    [
+      "BOE-A-2018-5616",
+      "title7",
+      "art-64",
+      "Artículo 64. Anotación y cancelación de las sanciones."
     ]
   ],
   "gozan": [
@@ -5201,6 +5243,18 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title1",
       "art-1",
       "Artículo 1. Aprobación del arancel."
+    ],
+    [
+      "BOE-A-2018-4957",
+      "title2",
+      "art-2",
+      "Artículo 2. Naturaleza de los Colegios."
+    ],
+    [
+      "BOE-A-2018-4957",
+      "title3",
+      "art-26",
+      "Artículo 26. Derechos."
     ]
   ],
   "goza": [
@@ -5937,6 +5991,12 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title2",
       "art-13",
       "Artículo 13. Consecuencias de la evaluación."
+    ],
+    [
+      "BOE-A-2018-12131",
+      "title2",
+      "articulo-segundo-modificacion-de-la-ley-10-2010-de-28-de-abr",
+      "Artículo segundo. Modificación de la Ley 10/2010, de 28"
     ]
   ],
   "gob": [
@@ -7447,6 +7507,12 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title2",
       "art-6",
       "Artículo 6. Cuantías adicionales."
+    ],
+    [
+      "BOE-A-2018-10941",
+      "title2",
+      "art-6",
+      "Artículo 6. Cuantías adicionales."
     ]
   ],
   "gondola": [
@@ -8743,6 +8809,22 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ]
+  ],
+  "gotemburgo": [
+    [
+      "BOE-A-2018-9466",
+      "title2",
+      "art-5",
+      "Artículo 5. Mecanismos de flexibilidad."
+    ]
+  ],
+  "gourmet": [
+    [
+      "BOE-A-2018-4748",
+      "title2",
+      "art-8",
+      "Artículo 8. Prospectiva del título en el sector o secto"
     ]
   ]
 };

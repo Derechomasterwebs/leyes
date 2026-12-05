@@ -2971,6 +2971,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title1",
       "art-2",
       "Artículo 2. Ayudas destinadas a paliar daños personales"
+    ],
+    [
+      "BOE-A-2018-7512",
+      "title4",
+      "art-18",
+      "Artículo 18. Infracciones de las normas de convivencia."
     ]
   ],
   "entendiendo": [
@@ -16135,6 +16141,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title2",
       "art-2",
       "Artículo 2. Requisitos para obtener la distinción de fu"
+    ],
+    [
+      "BOE-A-2018-12257",
+      "title7",
+      "art-39",
+      "Artículo 39. Proporcionalidad de sanciones."
     ]
   ],
   "encomiende": [
@@ -18811,6 +18823,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title1",
       "articulo-primero-modificacion-del-reglamento-de-armas-aproba",
       "Artículo primero. Modificación del Reglamento de Armas,"
+    ],
+    [
+      "BOE-A-2018-5616",
+      "title4",
+      "art-27",
+      "Artículo 27. Competencias de la Junta de Gobierno."
     ]
   ],
   "enero": [
@@ -26049,6 +26067,18 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title1",
       "articulo-tercero-modificacion-del-texto-refundido-de-la-ley-",
       "Artículo tercero. Modificación del Texto Refundido de l"
+    ],
+    [
+      "BOE-A-2018-6651",
+      "title2",
+      "art-4",
+      "Artículo 4. Medidas para reducir el consumo de bolsas d"
+    ],
+    [
+      "BOE-A-2018-3760",
+      "title2",
+      "art-5",
+      "Artículo 5. Funciones de tesorería y recaudación."
     ]
   ],
   "encomendar": [
@@ -26705,6 +26735,36 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title13",
       "art-141",
       "Artículo 141. Régimen aplicable a los profesionales de "
+    ],
+    [
+      "BOE-A-2018-17769",
+      "title2",
+      "articulo-segundo-modificacion-de-la-ley-38-2015-de-29-de-sep",
+      "Artículo segundo. Modificación de la Ley 38/2015, de 29"
+    ],
+    [
+      "BOE-A-2018-16036",
+      "title2",
+      "art-26",
+      "Artículo 26. Supervisión."
+    ],
+    [
+      "BOE-A-2018-5616",
+      "title4",
+      "art-28",
+      "Artículo 28. El Decano."
+    ],
+    [
+      "BOE-A-2018-4753",
+      "title5",
+      "art-28",
+      "Artículo 28. Directores Territoriales."
+    ],
+    [
+      "BOE-A-2018-4753",
+      "title5",
+      "art-30",
+      "Artículo 30. Jefes de la Inspección Provincial de Traba"
     ]
   ],
   "enfoque": [
@@ -32161,6 +32221,18 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-15-2007-de-3-de-juli",
       "Artículo primero. Modificación de la Ley 15/2007, de 3 "
+    ],
+    [
+      "BOE-A-2018-3760",
+      "title3",
+      "art-34",
+      "Artículo 34. Méritos específicos."
+    ],
+    [
+      "BOE-A-2018-3760",
+      "title3",
+      "art-35",
+      "Artículo 35. Concurso ordinario. Bases de la convocator"
     ]
   ],
   "envolturas": [
@@ -32423,6 +32495,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title1",
       "art-2",
       "Artículo 2. Creación de un Fondo de apoyo a la solvenci"
+    ],
+    [
+      "BOE-A-2018-4957",
+      "title4",
+      "art-53",
+      "Artículo 53. La Asamblea. Composición."
     ]
   ],
   "encuentran": [
@@ -34327,6 +34405,30 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title3",
       "art-19",
       "Artículo 19. Suministro directo de pequeñas cantidades "
+    ],
+    [
+      "BOE-A-2018-6651",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2018-6651",
+      "title2",
+      "art-4",
+      "Artículo 4. Medidas para reducir el consumo de bolsas d"
+    ],
+    [
+      "BOE-A-2018-2693",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2018-2693",
+      "title2",
+      "art-7",
+      "Artículo 7. Etiquetado de los productos cosméticos que "
     ]
   ],
   "entregados": [
@@ -35689,6 +35791,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title1",
       "art-3",
       "Artículo 3. Normas de Convivencia."
+    ],
+    [
+      "BOE-A-2018-12131",
+      "title2",
+      "articulo-segundo-modificacion-de-la-ley-10-2010-de-28-de-abr",
+      "Artículo segundo. Modificación de la Ley 10/2010, de 28"
     ]
   ],
   "enviar": [
@@ -36471,6 +36579,42 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title2",
       "art-7",
       "Artículo 7. Rechazo de los residuos."
+    ],
+    [
+      "BOE-A-2018-17769",
+      "title3",
+      "articulo-cuarto-modificacion-del-texto-refundido-de-la-ley-g",
+      "Artículo cuarto. Modificación del texto refundido de la"
+    ],
+    [
+      "BOE-A-2018-16036",
+      "title1",
+      "art-6",
+      "Artículo 6. Deber de notificación."
+    ],
+    [
+      "BOE-A-2018-16036",
+      "title4",
+      "art-42",
+      "Artículo 42. Obligaciones del proveedor de servicios de"
+    ],
+    [
+      "BOE-A-2018-16036",
+      "title4",
+      "art-69",
+      "Artículo 69. Resolución de reclamaciones por los provee"
+    ],
+    [
+      "BOE-A-2018-9466",
+      "title4",
+      "art-9",
+      "Artículo 9. Seguimiento de los efectos de la contaminac"
+    ],
+    [
+      "BOE-A-2018-4957",
+      "title3",
+      "art-16",
+      "Artículo 16. Votación."
     ]
   ],
   "entregadas": [
@@ -36899,6 +37043,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title2",
       "art-6",
       "Artículo 6. Documento de identificación."
+    ],
+    [
+      "BOE-A-2018-6651",
+      "title2",
+      "art-4",
+      "Artículo 4. Medidas para reducir el consumo de bolsas d"
     ]
   ],
   "enteros": [
@@ -39965,6 +40115,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title3",
       "art-6",
       "Artículo 6. Funciones."
+    ],
+    [
+      "BOE-A-2018-16036",
+      "title5",
+      "art-72",
+      "Artículo 72. Infracciones de las Administraciones públi"
     ]
   ],
   "energetica": [
@@ -41807,6 +41963,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title1",
       "art-4",
       "Artículo 4. Control y actuación administrativa."
+    ],
+    [
+      "BOE-A-2018-12257",
+      "title3",
+      "art-8",
+      "Artículo 8. Marco estratégico de seguridad de las redes"
     ]
   ],
   "engloba": [
@@ -41875,6 +42037,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title2",
       "art-13",
       "Artículo 13. Tipos de controles y vigilancia."
+    ],
+    [
+      "BOE-A-2018-16041",
+      "title2",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "encaminada": [
@@ -42057,6 +42225,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title1",
       "articulo-segundo-modificacion-de-la-ley-3-2013-de-4-de-junio",
       "Artículo segundo. Modificación de la Ley 3/2013, de 4 d"
+    ],
+    [
+      "BOE-A-2018-16791",
+      "title2",
+      "art-6",
+      "Artículo 6. Modificación de la Ley 7/1996, de 15 de ene"
     ]
   ],
   "enmarcadas": [
@@ -44327,6 +44501,18 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title4",
       "art-11",
       "Artículo 11. Junta General."
+    ],
+    [
+      "BOE-A-2018-17769",
+      "title3",
+      "articulo-cuarto-modificacion-del-texto-refundido-de-la-ley-g",
+      "Artículo cuarto. Modificación del texto refundido de la"
+    ],
+    [
+      "BOE-A-2018-16674",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-21-2013-de-9-de-diciem",
+      "Artículo único. Modificación de la Ley 21/2013, de 9 de"
     ]
   ],
   "entregara": [
@@ -45597,6 +45783,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title2",
       "art-8",
       "Artículo 8. Obligaciones de los miembros y los socios d"
+    ],
+    [
+      "BOE-A-2018-12257",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "entenderan": [
@@ -46843,6 +47035,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title5",
       "art-16",
       "Artículo 16. Procedimiento de clausura y mantenimiento "
+    ],
+    [
+      "BOE-A-2018-17769",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-17-2001-de-7-de-dici",
+      "Artículo primero. Modificación de la Ley 17/2001, de 7 "
     ]
   ],
   "entregando": [
@@ -49167,6 +49365,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title1",
       "art-2",
       "Artículo 2. Modificación del texto refundido de la Ley "
+    ],
+    [
+      "BOE-A-2018-17992",
+      "title1",
+      "art-4",
+      "Artículo 4. Cotización en el Sistema Especial para Empl"
     ]
   ],
   "encargarse": [
@@ -49367,6 +49571,18 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title1",
       "articulo-septimo-modificacion-de-la-ley-15-2015-de-2-de-juli",
       "Artículo séptimo. Modificación de la Ley 15/2015, de 2 "
+    ],
+    [
+      "BOE-A-2018-5616",
+      "title2",
+      "art-6",
+      "Artículo 6. Fines y funciones de los Colegios."
+    ],
+    [
+      "BOE-A-2018-4957",
+      "title3",
+      "art-7",
+      "Artículo 7. Enumeración."
     ]
   ],
   "enferma": [
@@ -51679,6 +51895,18 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2018-16674",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-21-2013-de-9-de-diciem",
+      "Artículo único. Modificación de la Ley 21/2013, de 9 de"
+    ],
+    [
+      "BOE-A-2018-12257",
+      "title5",
+      "art-25",
+      "Artículo 25. Tramitación de incidentes con impacto tran"
     ]
   ],
   "encontrado": [
@@ -51837,6 +52065,24 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title1",
       "articulo-sexto",
       "Artículo sexto."
+    ],
+    [
+      "BOE-A-2018-16036",
+      "title4",
+      "art-45",
+      "Artículo 45. Responsabilidad del proveedor de servicios"
+    ],
+    [
+      "BOE-A-2018-16036",
+      "title4",
+      "art-60",
+      "Artículo 60. Responsabilidad del proveedor de servicios"
+    ],
+    [
+      "BOE-A-2018-16036",
+      "title4",
+      "art-61",
+      "Artículo 61. Responsabilidad del proveedor de servicios"
     ]
   ],
   "entregado": [
@@ -52703,6 +52949,24 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title1",
       "art-19",
       "Artículo 19. Seguimiento y control."
+    ],
+    [
+      "BOE-A-2018-16791",
+      "title2",
+      "art-6",
+      "Artículo 6. Modificación de la Ley 7/1996, de 15 de ene"
+    ],
+    [
+      "BOE-A-2018-16036",
+      "title2",
+      "art-21",
+      "Artículo 21. Protección de los fondos de los usuarios d"
+    ],
+    [
+      "BOE-A-2018-16036",
+      "title4",
+      "art-42",
+      "Artículo 42. Obligaciones del proveedor de servicios de"
     ]
   ],
   "enemistad": [
@@ -52995,6 +53259,18 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title1",
       "art-1",
       "Artículo 1. Plantilla reglamentaria."
+    ],
+    [
+      "BOE-A-2018-16036",
+      "title4",
+      "art-38",
+      "Artículo 38. Normas de acceso a la cuenta de pago en ca"
+    ],
+    [
+      "BOE-A-2018-12131",
+      "title5",
+      "articulo-sexto-modificacion-de-la-ley-39-2015-de-1-de-octubr",
+      "Artículo sexto. Modificación de la Ley 39/2015, de 1 de"
     ]
   ],
   "encomiendas": [
@@ -53417,6 +53693,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title2",
       "art-6",
       "Artículo 6. El complemento de productividad."
+    ],
+    [
+      "BOE-A-2018-4753",
+      "title6",
+      "art-35",
+      "Artículo 35. Recursos económicos."
     ]
   ],
   "encomendante": [
@@ -56083,6 +56365,24 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title1",
       "art-14-bis",
       "Artículo 14 bis. Gastos subvencionables."
+    ],
+    [
+      "BOE-A-2018-16041",
+      "title3",
+      "art-7",
+      "Artículo 7. Organización y sistema de gestión."
+    ],
+    [
+      "BOE-A-2018-10941",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2018-7834",
+      "title1",
+      "art-6",
+      "Artículo 6. Descripción de la condecoración correspondi"
     ]
   ],
   "encargados": [
@@ -57449,6 +57749,24 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title3",
       "art-11",
       "Artículo 11. Compensaciones al transporte aéreo y marít"
+    ],
+    [
+      "BOE-A-2018-16036",
+      "title1",
+      "art-8",
+      "Artículo 8. Acceso a los sistemas de pago."
+    ],
+    [
+      "BOE-A-2018-8577",
+      "title1",
+      "articulo-unico",
+      "Artículo único."
+    ],
+    [
+      "BOE-A-2018-7512",
+      "title4",
+      "art-25",
+      "Artículo 25. Resolución."
     ]
   ],
   "enumeradas": [
@@ -58509,6 +58827,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title2",
       "art-5",
       "Artículo 5. Consentimiento informado y protección de lo"
+    ],
+    [
+      "BOE-A-2018-17769",
+      "title3",
+      "articulo-cuarto-modificacion-del-texto-refundido-de-la-ley-g",
+      "Artículo cuarto. Modificación del texto refundido de la"
     ]
   ],
   "entendido": [
@@ -58931,6 +59255,18 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title8",
       "articulo-decimosexto-modificacion-del-texto-refundido-de-la-",
       "Artículo decimosexto. Modificación del texto refundido "
+    ],
+    [
+      "BOE-A-2018-16036",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2018-12257",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "enajenados": [
@@ -62061,6 +62397,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title2",
       "art-4-2",
       "Artículo 4. Formalización y presentación de solicitudes"
+    ],
+    [
+      "BOE-A-2018-4957",
+      "title3",
+      "art-37",
+      "Artículo 37. Eficacia de los actos y acuerdos."
     ]
   ],
   "energias": [
@@ -63987,6 +64329,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title2",
       "art-3",
       "Artículo 3. Fines."
+    ],
+    [
+      "BOE-A-2018-16041",
+      "title2",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "envases": [
@@ -66219,6 +66567,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title1",
       "articulo-sexto-modificacion-del-texto-refundido-de-la-ley-de",
       "Artículo sexto. Modificación del Texto Refundido de la "
+    ],
+    [
+      "BOE-A-2018-12257",
+      "title7",
+      "art-36",
+      "Artículo 36. Infracciones."
     ]
   ],
   "encuadrarse": [
@@ -66427,6 +66781,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title5",
       "art-16",
       "Artículo 16. Procedimiento de clausura y mantenimiento "
+    ],
+    [
+      "BOE-A-2018-16036",
+      "title4",
+      "art-68",
+      "Artículo 68. Autenticación."
     ]
   ],
   "enumerados": [
@@ -67447,6 +67807,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title3",
       "art-12",
       "Artículo 12. Profesorado."
+    ],
+    [
+      "BOE-A-2018-4748",
+      "title3",
+      "art-12",
+      "Artículo 12. Profesorado."
     ]
   ],
   "entres": [
@@ -68167,6 +68533,18 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title1",
       "art-8",
       "Artículo 8. Dirección General de la Economía Social y d"
+    ],
+    [
+      "BOE-A-2018-17769",
+      "title2",
+      "articulo-segundo-modificacion-de-la-ley-38-2015-de-29-de-sep",
+      "Artículo segundo. Modificación de la Ley 38/2015, de 29"
+    ],
+    [
+      "BOE-A-2018-4753",
+      "title4",
+      "art-18",
+      "Artículo 18. Funciones."
     ]
   ],
   "encontrandose": [
@@ -68493,6 +68871,24 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2018-17992",
+      "title1",
+      "art-10",
+      "Artículo 10. Procedimiento de comprobación en caso de i"
+    ],
+    [
+      "BOE-A-2018-4957",
+      "title3",
+      "art-47",
+      "Artículo 47. Calificación de las infracciones."
+    ],
+    [
+      "BOE-A-2018-3760",
+      "title3",
+      "art-43",
+      "Artículo 43. Concurso unitario. Supuestos."
     ]
   ],
   "enumeren": [
@@ -69121,6 +69517,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title1",
       "art-14-bis",
       "Artículo 14 bis. Gastos subvencionables."
+    ],
+    [
+      "BOE-A-2018-17769",
+      "title2",
+      "articulo-segundo-modificacion-de-la-ley-38-2015-de-29-de-sep",
+      "Artículo segundo. Modificación de la Ley 38/2015, de 29"
     ]
   ],
   "enumeracion": [
@@ -69405,6 +69807,30 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title5",
       "art-18",
       "Artículo 18. Plazo de presentación y recepción de solic"
+    ],
+    [
+      "BOE-A-2018-4957",
+      "title3",
+      "art-7",
+      "Artículo 7. Enumeración."
+    ],
+    [
+      "BOE-A-2018-4957",
+      "title4",
+      "art-51",
+      "Artículo 51. Enumeración."
+    ],
+    [
+      "BOE-A-2018-3760",
+      "title3",
+      "art-39",
+      "Artículo 39. Valoración de méritos y resolución del con"
+    ],
+    [
+      "BOE-A-2018-3760",
+      "title3",
+      "art-44",
+      "Artículo 44. Trámites especiales del procedimiento."
     ]
   ],
   "ensayo": [
@@ -72037,6 +72463,18 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title7",
       "art-25",
       "Artículo 25. Propiedad académica de los textos."
+    ],
+    [
+      "BOE-A-2018-7512",
+      "title4",
+      "art-18",
+      "Artículo 18. Infracciones de las normas de convivencia."
+    ],
+    [
+      "BOE-A-2018-5616",
+      "title3",
+      "art-17",
+      "Artículo 17. Encargos profesionales."
     ]
   ],
   "encargarseles": [
@@ -72733,6 +73171,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title1",
       "art-6",
       "Artículo 6. Medidas laborales y de Seguridad Social."
+    ],
+    [
+      "BOE-A-2018-3760",
+      "title4",
+      "art-58",
+      "Artículo 58. Particularidades de las situaciones admini"
     ]
   ],
   "entredicho": [
@@ -74663,6 +75107,18 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title6",
       "art-20",
       "Artículo 20. Procedimiento de acceso a los recursos fit"
+    ],
+    [
+      "BOE-A-2018-12257",
+      "title5",
+      "art-22",
+      "Artículo 22. Notificación inicial, notificaciones inter"
+    ],
+    [
+      "BOE-A-2018-5616",
+      "title6",
+      "art-57",
+      "Artículo 57. Registro de sociedades profesionales."
     ]
   ],
   "enumeraran": [
@@ -74707,6 +75163,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title1",
       "art-5",
       "Artículo 5. Análisis de riesgo y zonificación del terri"
+    ],
+    [
+      "BOE-A-2018-17769",
+      "title2",
+      "articulo-segundo-modificacion-de-la-ley-38-2015-de-29-de-sep",
+      "Artículo segundo. Modificación de la Ley 38/2015, de 29"
     ]
   ],
   "enviarse": [
@@ -74859,6 +75321,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title4",
       "art-16",
       "Artículo 16. Servicios jurídicos en línea o a través de"
+    ],
+    [
+      "BOE-A-2018-17776",
+      "title1",
+      "art-4",
+      "Artículo 4. Contenido de la comunicación."
     ]
   ],
   "encaminados": [
@@ -75251,6 +75719,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title2",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2018-16791",
+      "title1",
+      "art-4",
+      "Artículo 4. Estatuto de Consumidores Electrointensivos."
     ]
   ],
   "enumera": [
@@ -75379,6 +75853,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title4",
       "art-7",
       "Artículo 7. Justificación de las prácticas."
+    ],
+    [
+      "BOE-A-2018-17769",
+      "title3",
+      "articulo-cuarto-modificacion-del-texto-refundido-de-la-ley-g",
+      "Artículo cuarto. Modificación del texto refundido de la"
     ]
   ],
   "enmendar": [
@@ -81117,6 +81597,18 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title5",
       "art-20",
       "Artículo 20. Intervención para rectificaciones y alusio"
+    ],
+    [
+      "BOE-A-2018-12131",
+      "title3",
+      "articulo-cuarto-modificacion-del-reglamento-de-la-ley-organi",
+      "Artículo cuarto. Modificación del Reglamento de la Ley "
+    ],
+    [
+      "BOE-A-2018-3760",
+      "title4",
+      "art-59",
+      "Artículo 59. Reingreso al servicio activo."
     ]
   ],
   "envejecimiento": [
@@ -81311,6 +81803,24 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title4",
       "art-6-4",
       "Artículo 6. Inspecciones periódicas."
+    ],
+    [
+      "BOE-A-2018-16041",
+      "title4",
+      "art-13",
+      "Artículo 13. Revisión periódica de la seguridad."
+    ],
+    [
+      "BOE-A-2018-16041",
+      "title4",
+      "art-21",
+      "Artículo 21. Requisitos de diseño de estructuras, siste"
+    ],
+    [
+      "BOE-A-2018-16041",
+      "title4",
+      "art-33",
+      "Artículo 33. Gestión de envejecimiento."
     ]
   ],
   "entregaran": [
@@ -81781,6 +82291,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title1",
       "articulo-primero-modificacion-del-reglamento-de-armas-aproba",
       "Artículo primero. Modificación del Reglamento de Armas,"
+    ],
+    [
+      "BOE-A-2018-17769",
+      "title3",
+      "articulo-cuarto-modificacion-del-texto-refundido-de-la-ley-g",
+      "Artículo cuarto. Modificación del texto refundido de la"
     ]
   ],
   "encuentro": [
@@ -81969,6 +82485,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title5",
       "art-13",
       "Artículo 13. Funciones en los países de origen de los o"
+    ],
+    [
+      "BOE-A-2018-11141",
+      "title1",
+      "art-2",
+      "Artículo 2. Fin."
     ]
   ],
   "encomendaran": [
@@ -82001,6 +82523,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title2",
       "art-42",
       "Artículo 42. Principios de actuación de los Abogados de"
+    ],
+    [
+      "BOE-A-2018-16036",
+      "title2",
+      "art-23",
+      "Artículo 23. Utilización de agentes y delegación de la "
     ]
   ],
   "encomendarle": [
@@ -82087,6 +82615,18 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title4",
       "art-9",
       "Artículo 9. Funciones."
+    ],
+    [
+      "BOE-A-2018-4753",
+      "title4",
+      "art-18",
+      "Artículo 18. Funciones."
+    ],
+    [
+      "BOE-A-2018-4957",
+      "title3",
+      "art-28",
+      "Artículo 28. Gestión colegial de cobro."
     ]
   ],
   "entradas": [
@@ -82893,6 +83433,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title2",
       "articulo-quinto-consideracion-excepcional-como-situacion-asi",
       "Artículo quinto. Consideración excepcional como situaci"
+    ],
+    [
+      "BOE-A-2018-16036",
+      "title1",
+      "art-4",
+      "Artículo 4. Exclusiones a la aplicación."
     ]
   ],
   "enfermas": [
@@ -83071,6 +83617,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title4",
       "art-30",
       "Artículo 30. Ámbito."
+    ],
+    [
+      "BOE-A-2018-5616",
+      "title2",
+      "art-6",
+      "Artículo 6. Fines y funciones de los Colegios."
     ]
   ],
   "entrane": [
@@ -83813,6 +84365,18 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title1",
       "art-6",
       "Artículo 6. Inactividad de artistas en espectáculos púb"
+    ],
+    [
+      "BOE-A-2018-4753",
+      "title5",
+      "art-33",
+      "Artículo 33. Equipos de inspección."
+    ],
+    [
+      "BOE-A-2018-3760",
+      "title5",
+      "art-64",
+      "Artículo 64. Sanciones."
     ]
   ],
   "enfermeria": [
@@ -84885,6 +85449,24 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title1",
       "art-4",
       "Artículo 4. Exenciones a la obligación de la inspección"
+    ],
+    [
+      "BOE-A-2018-17992",
+      "title1",
+      "art-1",
+      "Artículo 1. Normas sobre determinación y revalorización"
+    ],
+    [
+      "BOE-A-2018-5616",
+      "title5",
+      "art-55",
+      "Artículo 55. Recursos económicos de los Colegios y del "
+    ],
+    [
+      "BOE-A-2018-5616",
+      "title7",
+      "art-60",
+      "Artículo 60. Sanciones."
     ]
   ],
   "enroladas": [
@@ -85579,6 +86161,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title1",
       "art-6",
       "Artículo 6. Condiciones de seguridad y habitabilidad pa"
+    ],
+    [
+      "BOE-A-2018-16036",
+      "title2",
+      "art-22",
+      "Artículo 22. Solicitud de ejercicio del derecho de esta"
     ]
   ],
   "encontraren": [
@@ -85719,6 +86307,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title1",
       "articulo-segundo-modificacion-del-codigo-civil",
       "Artículo segundo. Modificación del Código Civil."
+    ],
+    [
+      "BOE-A-2018-4957",
+      "title3",
+      "art-19",
+      "Artículo 19. Deber de incorporación."
     ]
   ],
   "entablada": [
@@ -86083,6 +86677,24 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title1",
       "art-3",
       "Artículo 3. Ámbito subjetivo de la BDNS."
+    ],
+    [
+      "BOE-A-2018-17990",
+      "title1",
+      "articulo-tercero-modificacion-de-la-ley-27-2014-de-27-de-nov",
+      "Artículo tercero. Modificación de la Ley 27/2014, de 27"
+    ],
+    [
+      "BOE-A-2018-5616",
+      "title3",
+      "art-17",
+      "Artículo 17. Encargos profesionales."
+    ],
+    [
+      "BOE-A-2018-5616",
+      "title6",
+      "art-57",
+      "Artículo 57. Registro de sociedades profesionales."
     ]
   ],
   "encomendara": [
@@ -86307,6 +86919,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title1",
       "art-6",
       "Artículo 6. Organización y funcionamiento."
+    ],
+    [
+      "BOE-A-2018-17988",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-6-1985-de-1-d",
+      "Artículo único. Modificación de la Ley Orgánica 6/1985,"
     ]
   ],
   "enjuiciaran": [
@@ -87099,6 +87717,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title1",
       "art-6",
       "Artículo 6. Secciones."
+    ],
+    [
+      "BOE-A-2018-17769",
+      "title2",
+      "articulo-tercero-modificacion-de-la-ley-3-2013-de-4-de-junio",
+      "Artículo tercero. Modificación de la Ley 3/2013, de 4 d"
     ]
   ],
   "entorpezca": [
@@ -88675,6 +89299,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title4",
       "art-11",
       "Artículo 11. Otros umbrales indicativos."
+    ],
+    [
+      "BOE-A-2018-10941",
+      "title4",
+      "art-11",
+      "Artículo 11. Otros umbrales indicativos."
     ]
   ],
   "entorpecer": [
@@ -89273,6 +89903,18 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title3",
       "art-11",
       "Artículo 11. Compensaciones al transporte aéreo y marít"
+    ],
+    [
+      "BOE-A-2018-16791",
+      "title1",
+      "art-3",
+      "Artículo 3. Redes de distribución de energía eléctrica "
+    ],
+    [
+      "BOE-A-2018-16791",
+      "title1",
+      "art-4",
+      "Artículo 4. Estatuto de Consumidores Electrointensivos."
     ]
   ],
   "enchufable": [
@@ -92527,6 +93169,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title1",
       "art-8",
       "Artículo 8. Procedimiento para el intercambio de inform"
+    ],
+    [
+      "BOE-A-2018-17769",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-17-2001-de-7-de-dici",
+      "Artículo primero. Modificación de la Ley 17/2001, de 7 "
     ]
   ],
   "enfiteuticos": [
@@ -94137,6 +94785,48 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title3",
       "art-11",
       "Artículo 11. Retribuciones de los miembros de las Carre"
+    ],
+    [
+      "BOE-A-2018-6895",
+      "title2",
+      "art-4",
+      "Artículo 4. Comunicación y procedimiento para fijar la "
+    ],
+    [
+      "BOE-A-2018-6895",
+      "title2",
+      "art-5",
+      "Artículo 5. Situaciones especiales."
+    ],
+    [
+      "BOE-A-2018-6895",
+      "title2",
+      "art-6",
+      "Artículo 6. Procedimiento para la autorización de la re"
+    ],
+    [
+      "BOE-A-2018-6895",
+      "title2",
+      "art-7",
+      "Artículo 7. Efectos de la autorización de residencia te"
+    ],
+    [
+      "BOE-A-2018-6895",
+      "title3",
+      "art-8",
+      "Artículo 8. Desplazamientos de los guardias civiles."
+    ],
+    [
+      "BOE-A-2018-6895",
+      "title3",
+      "art-9",
+      "Artículo 9. Localización."
+    ],
+    [
+      "BOE-A-2018-1831",
+      "title1",
+      "art-11",
+      "Artículo 11. De la Secretaría General del Consejo."
     ]
   ],
   "entable": [
@@ -94531,6 +95221,24 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title1",
       "art-12",
       "Artículo 12. Protección social de las personas trabajad"
+    ],
+    [
+      "BOE-A-2018-17991",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificaciones de la Ley 35/2006, de 28 de "
+    ],
+    [
+      "BOE-A-2018-17992",
+      "title1",
+      "art-5",
+      "Artículo 5. Cotización en el Sistema Especial para Trab"
+    ],
+    [
+      "BOE-A-2018-6895",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "enviadas": [
@@ -94847,6 +95555,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title4",
       "art-18",
       "Artículo 18. El Cuartel General."
+    ],
+    [
+      "BOE-A-2018-17769",
+      "title2",
+      "articulo-segundo-modificacion-de-la-ley-38-2015-de-29-de-sep",
+      "Artículo segundo. Modificación de la Ley 38/2015, de 29"
     ]
   ],
   "encontraron": [
@@ -95115,6 +95829,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title1",
       "art-5",
       "Artículo 5. Condiciones generales de aplicación de las "
+    ],
+    [
+      "BOE-A-2018-7834",
+      "title1",
+      "art-6",
+      "Artículo 6. Descripción de la condecoración correspondi"
     ]
   ],
   "entablarse": [
@@ -98581,6 +99301,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title3",
       "art-13",
       "Artículo 13. Actuaciones subvencionables."
+    ],
+    [
+      "BOE-A-2018-16041",
+      "title2",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "encaminaran": [
@@ -99337,6 +100063,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title1",
       "art-5",
       "Artículo 5. Compatibilidad de la pensión de jubilación "
+    ],
+    [
+      "BOE-A-2018-2693",
+      "title3",
+      "art-10",
+      "Artículo 10. Comunicación de efectos graves no deseados"
     ]
   ],
   "encarga": [
@@ -99453,6 +100185,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title5",
       "art-49",
       "Artículo 49. Informes de investigación."
+    ],
+    [
+      "BOE-A-2018-16036",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "ensayadas": [
@@ -100161,6 +100899,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title2",
       "art-34",
       "Artículo 34. Examen sustantivo y resolución."
+    ],
+    [
+      "BOE-A-2018-2693",
+      "title6",
+      "art-22",
+      "Artículo 22. Actuaciones inspectoras de comprobación de"
     ]
   ],
   "encomendarles": [
@@ -101229,6 +101973,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title13",
       "art-124",
       "Artículo 124. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2018-5616",
+      "title7",
+      "art-59",
+      "Artículo 59. Infracciones."
     ]
   ],
   "entablan": [
@@ -101237,6 +101987,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title2",
       "art-13",
       "Artículo 13. Corresponsalía bancaria transfronteriza."
+    ],
+    [
+      "BOE-A-2018-12131",
+      "title2",
+      "articulo-segundo-modificacion-de-la-ley-10-2010-de-28-de-abr",
+      "Artículo segundo. Modificación de la Ley 10/2010, de 28"
     ]
   ],
   "entera": [
@@ -101335,6 +102091,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title2",
       "art-10",
       "Artículo 10. Aplicación de estiércoles, productos ferti"
+    ],
+    [
+      "BOE-A-2018-12131",
+      "title2",
+      "articulo-segundo-modificacion-de-la-ley-10-2010-de-28-de-abr",
+      "Artículo segundo. Modificación de la Ley 10/2010, de 28"
     ]
   ],
   "endosados": [
@@ -103155,6 +103917,18 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title2",
       "art-13-2",
       "Artículo 13. Operadores u operadoras de calderas."
+    ],
+    [
+      "BOE-A-2018-16036",
+      "title1",
+      "art-4",
+      "Artículo 4. Exclusiones a la aplicación."
+    ],
+    [
+      "BOE-A-2018-7512",
+      "title3",
+      "art-14",
+      "Artículo 14. Derechos y obligaciones de los alumnos."
     ]
   ],
   "enajenante": [
@@ -103303,6 +104077,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title3",
       "art-26",
       "Artículo 26. Decisión en relación con el conflicto de j"
+    ],
+    [
+      "BOE-A-2018-17769",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-17-2001-de-7-de-dici",
+      "Artículo primero. Modificación de la Ley 17/2001, de 7 "
     ]
   ],
   "enjuiciadores": [
@@ -104675,6 +105455,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title3",
       "art-87",
       "Artículo 87. Beneficiarios y requisitos generales."
+    ],
+    [
+      "BOE-A-2018-17992",
+      "title2",
+      "art-12",
+      "Artículo 12. Reglas de afectación de las cuantías del s"
     ]
   ],
   "ensacados": [
@@ -105611,6 +106397,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2018-16041",
+      "title4",
+      "art-28",
+      "Artículo 28. Procedimientos y guías."
     ]
   ],
   "englobadas": [
@@ -106183,6 +106975,18 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title1",
       "art-7",
       "Artículo 7. Medidas de prevención."
+    ],
+    [
+      "BOE-A-2018-2693",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2018-2693",
+      "title2",
+      "art-7",
+      "Artículo 7. Etiquetado de los productos cosméticos que "
     ]
   ],
   "envenenamiento": [
@@ -109387,6 +110191,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title2",
       "art-9",
       "Artículo 9. Entidades colaboradoras."
+    ],
+    [
+      "BOE-A-2018-7834",
+      "title1",
+      "art-7",
+      "Artículo 7. Descripción del pasador de la medalla de ca"
     ]
   ],
   "endurecidas": [
@@ -111081,6 +111891,70 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title1",
       "art-5",
       "Artículo 5. Elaboración de pruebas de certificación."
+    ]
+  ],
+  "enciclopedia": [
+    [
+      "BOE-A-2018-17769",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-17-2001-de-7-de-dici",
+      "Artículo primero. Modificación de la Ley 17/2001, de 7 "
+    ]
+  ],
+  "entrepelado": [
+    [
+      "BOE-A-2018-9462",
+      "title1",
+      "art-3",
+      "Artículo 3. Clasificación obligatoria de canales y exce"
+    ]
+  ],
+  "engrasamiento": [
+    [
+      "BOE-A-2018-9463",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2018-9463",
+      "title2",
+      "art-4",
+      "Artículo 4. Presentación de las canales."
+    ],
+    [
+      "BOE-A-2018-9463",
+      "title2",
+      "art-6",
+      "Artículo 6. Métodos de clasificación y procedimiento de"
+    ],
+    [
+      "BOE-A-2018-9463",
+      "title2",
+      "art-7",
+      "Artículo 7. Identificación y marcado de las canales."
+    ],
+    [
+      "BOE-A-2018-9463",
+      "title4",
+      "art-13",
+      "Artículo 13. Registro y comunicación de precios de merc"
+    ]
+  ],
+  "enfriarse": [
+    [
+      "BOE-A-2018-9463",
+      "title4",
+      "art-16",
+      "Artículo 16. Registro de precios de mercado de canales "
+    ]
+  ],
+  "encubrirse": [
+    [
+      "BOE-A-2018-4957",
+      "title3",
+      "art-47",
+      "Artículo 47. Calificación de las infracciones."
     ]
   ]
 };

@@ -10273,6 +10273,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-19",
       "Artículo 19. Renuncia a la autorización."
+    ],
+    [
+      "BOE-A-2018-12131",
+      "title1",
+      "articulo-primero-modificacion-del-texto-refundido-de-la-ley-",
+      "Artículo primero. Modificación del texto refundido de l"
     ]
   ],
   "certificado": [
@@ -12679,6 +12685,30 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2018-12257",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2018-9030",
+      "title3",
+      "art-9",
+      "Artículo 9. Ingreso de otros recursos de la Seguridad S"
+    ],
+    [
+      "BOE-A-2018-9030",
+      "title5",
+      "art-24",
+      "Artículo 24. Pago de prestaciones de la Seguridad Socia"
+    ],
+    [
+      "BOE-A-2018-9030",
+      "title6",
+      "art-27",
+      "Artículo 27. Colaboración en la gestión financiera."
     ]
   ],
   "cerdas": [
@@ -12711,6 +12741,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-5",
       "Artículo 5. Excepciones y adaptaciones en pequeños mata"
+    ],
+    [
+      "BOE-A-2018-9462",
+      "title1",
+      "art-4",
+      "Artículo 4. Presentación de la canal."
     ]
   ],
   "cerdo": [
@@ -12851,6 +12887,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title4",
       "art-22",
       "Artículo 22. Reglas para el uso de las designaciones de"
+    ],
+    [
+      "BOE-A-2018-9462",
+      "title1",
+      "art-7",
+      "Artículo 7. Contenido de carne magra de las canales de "
     ]
   ],
   "cerdos": [
@@ -13003,6 +13045,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-14",
       "Artículo 14. Carne pendiente del resultado de los análi"
+    ],
+    [
+      "BOE-A-2018-9462",
+      "title1",
+      "art-3",
+      "Artículo 3. Clasificación obligatoria de canales y exce"
     ]
   ],
   "certificacion": [
@@ -18305,6 +18353,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-4",
       "Artículo 4. Diseño de pruebas de certificación."
+    ],
+    [
+      "BOE-A-2018-4957",
+      "title3",
+      "art-7",
+      "Artículo 7. Enumeración."
+    ],
+    [
+      "BOE-A-2018-3760",
+      "title2",
+      "art-3",
+      "Artículo 3. Función pública de secretaría."
     ]
   ],
   "celebradas": [
@@ -23443,6 +23503,36 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title3",
       "art-20",
       "Artículo 20. Contratos."
+    ],
+    [
+      "BOE-A-2019-3700",
+      "title2",
+      "art-5",
+      "Artículo 5. Forma del contrato predoctoral."
+    ],
+    [
+      "BOE-A-2018-5616",
+      "title4",
+      "art-24",
+      "Artículo 24. Régimen de funcionamiento de la Junta gene"
+    ],
+    [
+      "BOE-A-2018-5616",
+      "title4",
+      "art-44",
+      "Artículo 44. Funcionamiento del Pleno."
+    ],
+    [
+      "BOE-A-2018-4957",
+      "title4",
+      "art-54",
+      "Artículo 54. La Asamblea General. Competencias."
+    ],
+    [
+      "BOE-A-2018-4957",
+      "title4",
+      "art-57",
+      "Artículo 57. El Pleno de Consejeros. Funcionamiento."
     ]
   ],
   "cedida": [
@@ -24215,6 +24305,30 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-5",
       "Artículo 5. Responsabilidades y obligaciones del titula"
+    ],
+    [
+      "BOE-A-2018-16036",
+      "title2",
+      "art-11",
+      "Artículo 11. Autorización."
+    ],
+    [
+      "BOE-A-2018-16036",
+      "title2",
+      "art-15",
+      "Artículo 15. Entidades prestadoras del servicio de info"
+    ],
+    [
+      "BOE-A-2018-5616",
+      "title4",
+      "art-36",
+      "Artículo 36. Procedimiento electoral."
+    ],
+    [
+      "BOE-A-2018-3760",
+      "title5",
+      "art-67",
+      "Artículo 67. Trámites especiales para el ejercicio de l"
     ]
   ],
   "cesionaria": [
@@ -28051,6 +28165,24 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title3",
       "art-7",
       "Artículo 7. Responsable de la seguridad de la informaci"
+    ],
+    [
+      "BOE-A-2018-3760",
+      "title3",
+      "art-23",
+      "Artículo 23. Registro integrado."
+    ],
+    [
+      "BOE-A-2018-2693",
+      "title6",
+      "art-24",
+      "Artículo 24. Información a las comunidades autónomas."
+    ],
+    [
+      "BOE-A-2018-2693",
+      "title6",
+      "art-25",
+      "Artículo 25. Registro de empresas fabricantes e importa"
     ]
   ],
   "cerradas": [
@@ -28305,6 +28437,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-7",
       "Artículo 7. Condiciones de bienestar de las aves de cor"
+    ],
+    [
+      "BOE-A-2018-16791",
+      "title1",
+      "art-3",
+      "Artículo 3. Redes de distribución de energía eléctrica "
+    ],
+    [
+      "BOE-A-2018-4957",
+      "title4",
+      "art-61",
+      "Artículo 61. Procedimiento electoral para la provisión "
     ]
   ],
   "cerrado": [
@@ -30387,6 +30531,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title11",
       "art-107",
       "Artículo 107. Composición y funciones."
+    ],
+    [
+      "BOE-A-2018-3760",
+      "title4",
+      "art-58",
+      "Artículo 58. Particularidades de las situaciones admini"
     ]
   ],
   "cesado": [
@@ -31477,6 +31627,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title3",
       "art-20",
       "Artículo 20."
+    ],
+    [
+      "BOE-A-2018-14747",
+      "title1",
+      "articulo-unico-consideracion-como-genero-prohibido-de-determ",
+      "Artículo único. Consideración como género prohibido de "
+    ],
+    [
+      "BOE-A-2018-12131",
+      "title2",
+      "articulo-segundo-modificacion-de-la-ley-10-2010-de-28-de-abr",
+      "Artículo segundo. Modificación de la Ley 10/2010, de 28"
     ]
   ],
   "cesionarias": [
@@ -32105,6 +32267,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title4",
       "art-24",
       "Artículo 24. Comercialización de carne de reses lidiada"
+    ],
+    [
+      "BOE-A-2018-16791",
+      "title1",
+      "art-3",
+      "Artículo 3. Redes de distribución de energía eléctrica "
     ]
   ],
   "celebra": [
@@ -32257,6 +32425,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title10",
       "art-155",
       "Artículo 155"
+    ],
+    [
+      "BOE-A-2018-17769",
+      "title3",
+      "articulo-cuarto-modificacion-del-texto-refundido-de-la-ley-g",
+      "Artículo cuarto. Modificación del texto refundido de la"
     ]
   ],
   "celebrarlo": [
@@ -32911,6 +33085,24 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title11",
       "art-106",
       "Artículo 106. Moción de censura."
+    ],
+    [
+      "BOE-A-2018-5616",
+      "title4",
+      "art-37",
+      "Artículo 37. De la moción de censura."
+    ],
+    [
+      "BOE-A-2018-4957",
+      "title3",
+      "art-9",
+      "Artículo 9. La Asamblea General de los Colegiados."
+    ],
+    [
+      "BOE-A-2018-4957",
+      "title4",
+      "art-62",
+      "Artículo 62. La moción de censura."
     ]
   ],
   "cesara": [
@@ -33741,6 +33933,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-1",
       "Artículo 1. Creación y adscripción."
+    ],
+    [
+      "BOE-A-2018-16674",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-21-2013-de-9-de-diciem",
+      "Artículo único. Modificación de la Ley 21/2013, de 9 de"
+    ],
+    [
+      "BOE-A-2018-12131",
+      "title2",
+      "articulo-segundo-modificacion-de-la-ley-10-2010-de-28-de-abr",
+      "Artículo segundo. Modificación de la Ley 10/2010, de 28"
     ]
   ],
   "cesante": [
@@ -34193,6 +34397,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title4",
       "art-46",
       "Artículo 46. Comité Sancionador Antidopaje."
+    ],
+    [
+      "BOE-A-2018-4957",
+      "title3",
+      "art-32",
+      "Artículo 32. Sustitución de arquitectos."
     ]
   ],
   "cesa": [
@@ -34525,6 +34735,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title3",
       "art-17",
       "Artículo 17. Extinción de la responsabilidad."
+    ],
+    [
+      "BOE-A-2018-6895",
+      "title2",
+      "art-6",
+      "Artículo 6. Procedimiento para la autorización de la re"
     ]
   ],
   "cedido": [
@@ -35277,6 +35493,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-2",
       "Artículo 2. Modificación del texto refundido de la Ley "
+    ],
+    [
+      "BOE-A-2018-9030",
+      "title5",
+      "art-17",
+      "Artículo 17. Expedición de las propuestas de pago."
     ]
   ],
   "cede": [
@@ -35663,6 +35885,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-2",
       "Artículo 2. Reorganización de determinados organismos p"
+    ],
+    [
+      "BOE-A-2018-16791",
+      "title2",
+      "art-6",
+      "Artículo 6. Modificación de la Ley 7/1996, de 15 de ene"
     ]
   ],
   "certificaran": [
@@ -37677,6 +37905,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title5",
       "art-89",
       "Artículo 89. Especialidades del recurso de apelación en"
+    ],
+    [
+      "BOE-A-2018-7512",
+      "title4",
+      "art-19",
+      "Artículo 19. Medidas disciplinarias."
+    ],
+    [
+      "BOE-A-2018-7512",
+      "title4",
+      "art-20",
+      "Artículo 20. Comisión de convivencia."
     ]
   ],
   "certificarse": [
@@ -37897,6 +38137,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-16",
       "Artículo 16. Competencia y registro de tratamientos méd"
+    ],
+    [
+      "BOE-A-2018-12131",
+      "title2",
+      "articulo-segundo-modificacion-de-la-ley-10-2010-de-28-de-abr",
+      "Artículo segundo. Modificación de la Ley 10/2010, de 28"
     ]
   ],
   "cederan": [
@@ -40097,6 +40343,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title4",
       "art-20",
       "Artículo 20. El Apoyo a la Fuerza."
+    ],
+    [
+      "BOE-A-2018-9030",
+      "title4",
+      "art-12",
+      "Artículo 12. Movimientos financieros y operaciones de t"
     ]
   ],
   "celebro": [
@@ -41775,6 +42027,36 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-7",
       "Artículo 7. Complementos por mínimos en función de las "
+    ],
+    [
+      "BOE-A-2018-17769",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-17-2001-de-7-de-dici",
+      "Artículo primero. Modificación de la Ley 17/2001, de 7 "
+    ],
+    [
+      "BOE-A-2018-16036",
+      "title5",
+      "art-72",
+      "Artículo 72. Infracciones de las Administraciones públi"
+    ],
+    [
+      "BOE-A-2018-12257",
+      "title7",
+      "art-40",
+      "Artículo 40. Infracciones de las Administraciones públi"
+    ],
+    [
+      "BOE-A-2018-12131",
+      "title1",
+      "articulo-primero-modificacion-del-texto-refundido-de-la-ley-",
+      "Artículo primero. Modificación del texto refundido de l"
+    ],
+    [
+      "BOE-A-2018-12131",
+      "title2",
+      "articulo-segundo-modificacion-de-la-ley-10-2010-de-28-de-abr",
+      "Artículo segundo. Modificación de la Ley 10/2010, de 28"
     ]
   ],
   "cerramientos": [
@@ -41873,6 +42155,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-10",
       "Artículo 10. Requisitos adicionales en comarcas o unida"
+    ],
+    [
+      "BOE-A-2018-4748",
+      "title3",
+      "art-11",
+      "Artículo 11. Espacios y equipamientos."
     ]
   ],
   "cerveza": [
@@ -43297,6 +43585,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title5",
       "art-36",
       "Artículo 36. Convenios de cooperación."
+    ],
+    [
+      "BOE-A-2018-14747",
+      "title1",
+      "articulo-unico-consideracion-como-genero-prohibido-de-determ",
+      "Artículo único. Consideración como género prohibido de "
     ]
   ],
   "cedan": [
@@ -44553,6 +44847,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title4",
       "art-37",
       "Artículo 37. Financiación y distribución territorial de"
+    ],
+    [
+      "BOE-A-2018-6895",
+      "title2",
+      "art-6",
+      "Artículo 6. Procedimiento para la autorización de la re"
     ]
   ],
   "certifique": [
@@ -44909,6 +45209,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-4",
       "Artículo 4. Seguimiento y control de las ayudas directa"
+    ],
+    [
+      "BOE-A-2018-16036",
+      "title1",
+      "art-6",
+      "Artículo 6. Deber de notificación."
     ]
   ],
   "centesima": [
@@ -45531,6 +45837,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title6",
       "art-22",
       "Artículo 22. Sesiones públicas."
+    ],
+    [
+      "BOE-A-2018-17769",
+      "title2",
+      "articulo-segundo-modificacion-de-la-ley-38-2015-de-29-de-sep",
+      "Artículo segundo. Modificación de la Ley 38/2015, de 29"
+    ],
+    [
+      "BOE-A-2018-4957",
+      "title3",
+      "art-9",
+      "Artículo 9. La Asamblea General de los Colegiados."
     ]
   ],
   "censal": [
@@ -46707,6 +47025,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title11",
       "art-80",
       "Artículo 80. Cese."
+    ],
+    [
+      "BOE-A-2018-5616",
+      "title4",
+      "art-45",
+      "Artículo 45. La Junta Ejecutiva."
     ]
   ],
   "cervantes": [
@@ -47739,6 +48063,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title4",
       "art-37",
       "Artículo 37. Acta de la inspección."
+    ],
+    [
+      "BOE-A-2018-12131",
+      "title2",
+      "articulo-segundo-modificacion-de-la-ley-10-2010-de-28-de-abr",
+      "Artículo segundo. Modificación de la Ley 10/2010, de 28"
     ]
   ],
   "censales": [
@@ -49081,6 +49411,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title8",
       "art-16",
       "Artículo 16. Autorizaciones especiales de uso de espaci"
+    ],
+    [
+      "BOE-A-2018-17769",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-17-2001-de-7-de-dici",
+      "Artículo primero. Modificación de la Ley 17/2001, de 7 "
     ]
   ],
   "cercanas": [
@@ -49849,6 +50185,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title7",
       "art-29",
       "Artículo 29. Condecoraciones."
+    ],
+    [
+      "BOE-A-2018-9462",
+      "title1",
+      "art-5",
+      "Artículo 5. Pesaje, clasificación y marcado."
     ]
   ],
   "cervezas": [
@@ -50595,6 +50937,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "articulo-cuarto-modificacion-de-la-ley-organica-3-1986-de-14",
       "Artículo cuarto. Modificación de la Ley Orgánica 3/1986"
+    ],
+    [
+      "BOE-A-2018-12131",
+      "title2",
+      "articulo-segundo-modificacion-de-la-ley-10-2010-de-28-de-abr",
+      "Artículo segundo. Modificación de la Ley 10/2010, de 28"
     ]
   ],
   "celestes": [
@@ -50821,6 +51169,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-5",
       "Artículo 5. Excepciones y adaptaciones en pequeños mata"
+    ],
+    [
+      "BOE-A-2018-5616",
+      "title3",
+      "art-7",
+      "Artículo 7. De la colegiación."
     ]
   ],
   "centrada": [
@@ -51269,6 +51623,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2018-17769",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-17-2001-de-7-de-dici",
+      "Artículo primero. Modificación de la Ley 17/2001, de 7 "
     ]
   ],
   "certificat": [
@@ -51483,6 +51843,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-8",
       "Artículo 8. Mataderos de bajo riesgo."
+    ],
+    [
+      "BOE-A-2018-4957",
+      "title4",
+      "art-53",
+      "Artículo 53. La Asamblea. Composición."
     ]
   ],
   "certificable": [
@@ -51529,6 +51895,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title6",
       "art-29",
       "Artículo 29. Delegación de determinadas funciones de co"
+    ],
+    [
+      "BOE-A-2018-9463",
+      "title3",
+      "art-11",
+      "Artículo 11. Autorización de clasificadores de canales "
     ]
   ],
   "cen": [
@@ -51849,6 +52221,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title4",
       "art-15",
       "Artículo 15. Convocatorias y sesiones."
+    ],
+    [
+      "BOE-A-2018-4957",
+      "title4",
+      "art-54",
+      "Artículo 54. La Asamblea General. Competencias."
     ]
   ],
   "cesadas": [
@@ -52457,6 +52835,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title5",
       "art-40",
       "Artículo 40. Obligaciones de los titulares de las autor"
+    ],
+    [
+      "BOE-A-2018-16036",
+      "title4",
+      "art-42",
+      "Artículo 42. Obligaciones del proveedor de servicios de"
     ]
   ],
   "cepas": [
@@ -52651,6 +53035,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title12",
       "art-73",
       "Artículo 73. Liquidación del impuesto en las importacio"
+    ],
+    [
+      "BOE-A-2018-9030",
+      "title5",
+      "art-15",
+      "Artículo 15. Funciones del Ordenador General de Pagos."
     ]
   ],
   "cerrajeria": [
@@ -53119,6 +53509,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title3",
       "art-32",
       "Artículo 32. Condiciones específicas."
+    ],
+    [
+      "BOE-A-2018-9034",
+      "title1",
+      "art-1",
+      "Artículo 1. Declaración del Corredor de migración de ce"
     ]
   ],
   "cerbere": [
@@ -53967,6 +54363,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title11",
       "art-106",
       "Artículo 106. Moción de censura."
+    ],
+    [
+      "BOE-A-2018-5616",
+      "title4",
+      "art-37",
+      "Artículo 37. De la moción de censura."
     ]
   ],
   "cenelec": [
@@ -54405,6 +54807,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title4",
       "art-15",
       "Artículo 15. Correspondencia de los módulos profesional"
+    ],
+    [
+      "BOE-A-2018-4748",
+      "title4",
+      "art-15",
+      "Artículo 15. Correspondencia de los módulos profesional"
     ]
   ],
   "censadas": [
@@ -54695,6 +55103,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title5",
       "art-15",
       "Artículo 15. Supervisión del cumplimiento de obligacion"
+    ],
+    [
+      "BOE-A-2018-12257",
+      "title3",
+      "art-11",
+      "Artículo 11. Equipos de respuesta a incidentes de segur"
     ]
   ],
   "celulosicas": [
@@ -57191,6 +57605,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2018-9466",
+      "title3",
+      "art-7",
+      "Artículo 7. Contenido mínimo del Programa nacional de c"
     ]
   ],
   "cenazgo": [
@@ -57979,6 +58399,30 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ]
+  ],
+  "censurarse": [
+    [
+      "BOE-A-2018-5616",
+      "title4",
+      "art-37",
+      "Artículo 37. De la moción de censura."
+    ]
+  ],
+  "celiacos": [
+    [
+      "BOE-A-2018-4748",
+      "title2",
+      "art-8",
+      "Artículo 8. Prospectiva del título en el sector o secto"
+    ]
+  ],
+  "certificandose": [
+    [
+      "BOE-A-2018-3760",
+      "title2",
+      "art-3",
+      "Artículo 3. Función pública de secretaría."
     ]
   ]
 };

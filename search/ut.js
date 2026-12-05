@@ -6417,6 +6417,12 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title7",
       "art-25",
       "Artículo 25. Propiedad académica de los textos."
+    ],
+    [
+      "BOE-A-2018-17992",
+      "title1",
+      "art-1",
+      "Artículo 1. Normas sobre determinación y revalorización"
     ]
   ],
   "utilizaran": [
@@ -9125,6 +9131,30 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2018-16674",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-21-2013-de-9-de-diciem",
+      "Artículo único. Modificación de la Ley 21/2013, de 9 de"
+    ],
+    [
+      "BOE-A-2018-12257",
+      "title4",
+      "art-16",
+      "Artículo 16. Obligaciones de seguridad de los operadore"
+    ],
+    [
+      "BOE-A-2018-4748",
+      "title2",
+      "art-8",
+      "Artículo 8. Prospectiva del título en el sector o secto"
+    ],
+    [
+      "BOE-A-2018-2693",
+      "title5",
+      "art-16",
+      "Artículo 16. Sistema Español de Cosmetovigilancia."
     ]
   ],
   "utilicen": [
@@ -14963,6 +14993,18 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title4",
       "art-50",
       "Artículo 50. Solicitudes de participación."
+    ],
+    [
+      "BOE-A-2018-17988",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-6-1985-de-1-d",
+      "Artículo único. Modificación de la Ley Orgánica 6/1985,"
+    ],
+    [
+      "BOE-A-2018-4957",
+      "title3",
+      "art-45",
+      "Artículo 45. Procedimiento."
     ]
   ],
   "utensilios": [
@@ -15157,6 +15199,12 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title3",
       "art-19",
       "Artículo 19. Suministro directo de pequeñas cantidades "
+    ],
+    [
+      "BOE-A-2018-7512",
+      "title4",
+      "art-18",
+      "Artículo 18. Infracciones de las normas de convivencia."
     ]
   ],
   "utilizo": [
@@ -15401,6 +15449,12 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title5",
       "art-34",
       "Artículo 34. Procedimiento de salvaguarda."
+    ],
+    [
+      "BOE-A-2018-17769",
+      "title2",
+      "articulo-segundo-modificacion-de-la-ley-38-2015-de-29-de-sep",
+      "Artículo segundo. Modificación de la Ley 38/2015, de 29"
     ]
   ],
   "utiliza": [
@@ -16027,6 +16081,18 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title2",
       "art-1-2",
       "Artículo 1. Vehículos subvencionables."
+    ],
+    [
+      "BOE-A-2018-17769",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-17-2001-de-7-de-dici",
+      "Artículo primero. Modificación de la Ley 17/2001, de 7 "
+    ],
+    [
+      "BOE-A-2018-16036",
+      "title4",
+      "art-34",
+      "Artículo 34. Ámbito de aplicación y excepciones."
     ]
   ],
   "utilizandolas": [
@@ -16175,6 +16241,12 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title2",
       "art-6",
       "Artículo 6. Condiciones higiénico-sanitarias y de biose"
+    ],
+    [
+      "BOE-A-2018-14747",
+      "title1",
+      "articulo-unico-consideracion-como-genero-prohibido-de-determ",
+      "Artículo único. Consideración como género prohibido de "
     ]
   ],
   "utilidades": [
@@ -16589,6 +16661,12 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title1",
       "art-65",
       "Artículo 65. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2018-16036",
+      "title4",
+      "art-34",
+      "Artículo 34. Ámbito de aplicación y excepciones."
     ]
   ],
   "uti": [
@@ -16679,6 +16757,12 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title1",
       "art-2",
       "Artículo 2. Aprobación de la ampliación del Área Marina"
+    ],
+    [
+      "BOE-A-2018-9034",
+      "title1",
+      "art-1",
+      "Artículo 1. Declaración del Corredor de migración de ce"
     ]
   ],
   "utillaje": [
@@ -17147,6 +17231,14 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title5",
       "art-15",
       "Artículo 15. Exención del canon de regulación y de la t"
+    ]
+  ],
+  "utilizandola": [
+    [
+      "BOE-A-2018-6998",
+      "title1",
+      "articulo-primero-modificacion-del-real-decreto-949-2001-de-3",
+      "Artículo primero. Modificación del Real Decreto 949/200"
     ]
   ]
 };

@@ -8009,6 +8009,18 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "art-3",
       "Artículo 3. Modificación del texto refundido de la Ley "
+    ],
+    [
+      "BOE-A-2018-17992",
+      "title1",
+      "art-4",
+      "Artículo 4. Cotización en el Sistema Especial para Empl"
+    ],
+    [
+      "BOE-A-2018-4957",
+      "title4",
+      "art-53",
+      "Artículo 53. La Asamblea. Composición."
     ]
   ],
   "ambientales": [
@@ -11631,6 +11643,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "art-6",
       "Artículo 6. Secciones."
+    ],
+    [
+      "BOE-A-2018-16674",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-21-2013-de-9-de-diciem",
+      "Artículo único. Modificación de la Ley 21/2013, de 9 de"
     ]
   ],
   "ampliando": [
@@ -11741,6 +11759,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title9",
       "art-49",
       "Artículo 49. Misión y funciones."
+    ],
+    [
+      "BOE-A-2018-16674",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-21-2013-de-9-de-diciem",
+      "Artículo único. Modificación de la Ley 21/2013, de 9 de"
     ]
   ],
   "amistad": [
@@ -14131,6 +14155,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "articulo-primero-modificacion-del-reglamento-de-armas-aproba",
       "Artículo primero. Modificación del Reglamento de Armas,"
+    ],
+    [
+      "BOE-A-2018-16674",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-21-2013-de-9-de-diciem",
+      "Artículo único. Modificación de la Ley 21/2013, de 9 de"
     ]
   ],
   "ampliarse": [
@@ -14739,6 +14769,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "art-5",
       "Artículo 5. Solicitud de las subvenciones, documentació"
+    ],
+    [
+      "BOE-A-2018-16674",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-21-2013-de-9-de-diciem",
+      "Artículo único. Modificación de la Ley 21/2013, de 9 de"
     ]
   ],
   "amortizacion": [
@@ -16197,6 +16233,24 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title2",
       "art-9",
       "Artículo 9. Financiación y costes indirectos imputables"
+    ],
+    [
+      "BOE-A-2018-12131",
+      "title2",
+      "articulo-segundo-modificacion-de-la-ley-10-2010-de-28-de-abr",
+      "Artículo segundo. Modificación de la Ley 10/2010, de 28"
+    ],
+    [
+      "BOE-A-2018-4957",
+      "title4",
+      "art-53",
+      "Artículo 53. La Asamblea. Composición."
+    ],
+    [
+      "BOE-A-2018-4957",
+      "title4",
+      "art-57",
+      "Artículo 57. El Pleno de Consejeros. Funcionamiento."
     ]
   ],
   "amortizar": [
@@ -16991,6 +17045,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "art-6",
       "Artículo 6. Características y cuantía de la subvención."
+    ],
+    [
+      "BOE-A-2018-16036",
+      "title1",
+      "art-4",
+      "Artículo 4. Exclusiones a la aplicación."
     ]
   ],
   "ampliada": [
@@ -18231,6 +18291,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "art-10",
       "Artículo 10. Requisitos adicionales en comarcas o unida"
+    ],
+    [
+      "BOE-A-2018-16036",
+      "title1",
+      "art-9",
+      "Artículo 9. Acceso a cuentas abiertas en entidades de c"
     ]
   ],
   "amparandose": [
@@ -18955,6 +19021,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title3",
       "art-12",
       "Artículo 12. Ampliación de la línea de financiación Tho"
+    ],
+    [
+      "BOE-A-2018-4748",
+      "title2",
+      "art-8",
+      "Artículo 8. Prospectiva del título en el sector o secto"
     ]
   ],
   "amplie": [
@@ -20823,6 +20895,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "art-1",
       "Artículo 1. Concesión de un crédito extraordinario en e"
+    ],
+    [
+      "BOE-A-2018-9030",
+      "title5",
+      "art-21",
+      "Artículo 21. Pagos sobre anticipos de tesorería."
     ]
   ],
   "amenazados": [
@@ -21275,6 +21353,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2018-17992",
+      "title1",
+      "art-6",
+      "Artículo 6. Actualización de las bases mínimas y otros "
     ]
   ],
   "amenazada": [
@@ -22011,6 +22095,30 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title9",
       "art-46",
       "Artículo 46. De las sanciones."
+    ],
+    [
+      "BOE-A-2018-12257",
+      "title7",
+      "art-37",
+      "Artículo 37. Sanciones."
+    ],
+    [
+      "BOE-A-2018-12131",
+      "title2",
+      "articulo-segundo-modificacion-de-la-ley-10-2010-de-28-de-abr",
+      "Artículo segundo. Modificación de la Ley 10/2010, de 28"
+    ],
+    [
+      "BOE-A-2018-7512",
+      "title4",
+      "art-19",
+      "Artículo 19. Medidas disciplinarias."
+    ],
+    [
+      "BOE-A-2018-5616",
+      "title7",
+      "art-60",
+      "Artículo 60. Sanciones."
     ]
   ],
   "amparada": [
@@ -22385,6 +22493,18 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "art-4",
       "Artículo 4. Ayudas a explotaciones agrícolas y ganadera"
+    ],
+    [
+      "BOE-A-2018-16674",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-21-2013-de-9-de-diciem",
+      "Artículo único. Modificación de la Ley 21/2013, de 9 de"
+    ],
+    [
+      "BOE-A-2018-3171",
+      "title1",
+      "art-9",
+      "Artículo 9. Fondo Extraordinario de lucha contra la seq"
     ]
   ],
   "amortizadas": [
@@ -22929,6 +23049,18 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "art-4",
       "Artículo 4. Ayudas a explotaciones agrícolas y ganadera"
+    ],
+    [
+      "BOE-A-2018-5616",
+      "title2",
+      "art-1",
+      "Artículo 1. Objeto, composición y naturaleza organizati"
+    ],
+    [
+      "BOE-A-2018-3171",
+      "title1",
+      "art-9",
+      "Artículo 9. Fondo Extraordinario de lucha contra la seq"
     ]
   ],
   "amplios": [
@@ -23941,6 +24073,36 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title2",
       "art-12",
       "Artículo 12. Reducción de emisiones en la explotación."
+    ],
+    [
+      "BOE-A-2018-9466",
+      "title1",
+      "art-1",
+      "Artículo 1. Finalidad y objeto."
+    ],
+    [
+      "BOE-A-2018-9466",
+      "title2",
+      "art-4",
+      "Artículo 4. Compromisos nacionales de reducción de emis"
+    ],
+    [
+      "BOE-A-2018-9466",
+      "title2",
+      "art-5",
+      "Artículo 5. Mecanismos de flexibilidad."
+    ],
+    [
+      "BOE-A-2018-9466",
+      "title3",
+      "art-6",
+      "Artículo 6. Elaboración y aprobación del Programa nacio"
+    ],
+    [
+      "BOE-A-2018-9466",
+      "title3",
+      "art-7",
+      "Artículo 7. Contenido mínimo del Programa nacional de c"
     ]
   ],
   "ambiciosos": [
@@ -24955,6 +25117,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title11",
       "art-158",
       "Artículo 158"
+    ],
+    [
+      "BOE-A-2019-3700",
+      "title3",
+      "art-11",
+      "Artículo 11. Principios rectores."
     ]
   ],
   "amistosas": [
@@ -26173,6 +26341,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title2",
       "art-8",
       "Artículo 8. Prácticas agresivas."
+    ],
+    [
+      "BOE-A-2018-16041",
+      "title4",
+      "art-16",
+      "Artículo 16. Aplicación del principio de defensa en pro"
     ]
   ],
   "amonestaciones": [
@@ -26637,6 +26811,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title3",
       "art-12",
       "Artículo 12. Compensaciones al transporte marítimo de r"
+    ],
+    [
+      "BOE-A-2018-16674",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-21-2013-de-9-de-diciem",
+      "Artículo único. Modificación de la Ley 21/2013, de 9 de"
     ]
   ],
   "amplificacion": [
@@ -27211,6 +27391,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title14",
       "articulo-noventa-y-uno-procedimiento-y-competencias",
       "Artículo noventa y uno. Procedimiento y competencias."
+    ],
+    [
+      "BOE-A-2018-7512",
+      "title4",
+      "art-22",
+      "Artículo 22. Órgano competente."
     ]
   ],
   "amazona": [
@@ -28303,6 +28489,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "art-8",
       "Artículo 8. Régimen de infracciones y sanciones."
+    ],
+    [
+      "BOE-A-2018-9034",
+      "title1",
+      "art-1",
+      "Artículo 1. Declaración del Corredor de migración de ce"
     ]
   ],
   "amparos": [

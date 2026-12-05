@@ -6841,6 +6841,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title2",
       "art-5",
       "Artículo 5. Convocatoria."
+    ],
+    [
+      "BOE-A-2018-7512",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "nulo": [
@@ -7473,6 +7479,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title3",
       "art-7",
       "Artículo 7. Cálculo de la cuantía de la minoración."
+    ],
+    [
+      "BOE-A-2018-17769",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-17-2001-de-7-de-dici",
+      "Artículo primero. Modificación de la Ley 17/2001, de 7 "
     ]
   ],
   "nula": [
@@ -8003,6 +8015,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title1",
       "art-2",
       "Artículo 2. Modificación del texto refundido de la Ley "
+    ],
+    [
+      "BOE-A-2018-17769",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-17-2001-de-7-de-dici",
+      "Artículo primero. Modificación de la Ley 17/2001, de 7 "
     ]
   ],
   "nulas": [
@@ -8401,6 +8419,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title5",
       "art-68",
       "Artículo 68. Alzamiento del secreto."
+    ],
+    [
+      "BOE-A-2018-12257",
+      "title5",
+      "art-20",
+      "Artículo 20. Protección del notificante."
     ]
   ],
   "nulos": [
@@ -9141,6 +9165,18 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title4",
       "art-15",
       "Artículo 15. Competencia del Ministerio de Hacienda en "
+    ],
+    [
+      "BOE-A-2018-5616",
+      "title5",
+      "art-48",
+      "Artículo 48. Silencio administrativo."
+    ],
+    [
+      "BOE-A-2018-5616",
+      "title5",
+      "art-49",
+      "Artículo 49. Nulidad y anulabilidad de los actos de las"
     ]
   ],
   "numerosa": [
@@ -9515,6 +9551,18 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title1",
       "art-2",
       "Artículo 2. Modificación del texto refundido de la Ley "
+    ],
+    [
+      "BOE-A-2018-17992",
+      "title1",
+      "art-1",
+      "Artículo 1. Normas sobre determinación y revalorización"
+    ],
+    [
+      "BOE-A-2018-10941",
+      "title4",
+      "art-10",
+      "Artículo 10. Deducciones de la renta familiar."
     ]
   ],
   "nuclear": [
@@ -11783,6 +11831,24 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title1",
       "art-2",
       "Artículo 2. Prestaciones familiares de la Seguridad Soc"
+    ],
+    [
+      "BOE-A-2018-17992",
+      "title1",
+      "art-4",
+      "Artículo 4. Cotización en el Sistema Especial para Empl"
+    ],
+    [
+      "BOE-A-2018-10941",
+      "title3",
+      "art-7",
+      "Artículo 7. Estudios comprendidos."
+    ],
+    [
+      "BOE-A-2018-10941",
+      "title4",
+      "art-10",
+      "Artículo 10. Deducciones de la renta familiar."
     ]
   ],
   "nucleo": [
@@ -13725,6 +13791,24 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title5",
       "art-32",
       "Artículo 32. Régimen sancionador."
+    ],
+    [
+      "BOE-A-2018-17776",
+      "title1",
+      "art-3",
+      "Artículo 3. Procedimiento de comunicación de puesta en "
+    ],
+    [
+      "BOE-A-2018-17776",
+      "title1",
+      "art-5",
+      "Artículo 5. Incorporación de la información en el Regis"
+    ],
+    [
+      "BOE-A-2018-2693",
+      "title3",
+      "art-8",
+      "Artículo 8. Comunicación y transmisión de información e"
     ]
   ],
   "numerador": [
@@ -17395,6 +17479,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title4",
       "art-51",
       "Artículo 51. Investigaciones transfronterizas."
+    ],
+    [
+      "BOE-A-2018-17769",
+      "title3",
+      "articulo-cuarto-modificacion-del-texto-refundido-de-la-ley-g",
+      "Artículo cuarto. Modificación del texto refundido de la"
     ]
   ],
   "nube": [
@@ -17487,6 +17577,24 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2018-12257",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2018-12257",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2018-12257",
+      "title4",
+      "art-16",
+      "Artículo 16. Obligaciones de seguridad de los operadore"
     ]
   ],
   "nutritiva": [

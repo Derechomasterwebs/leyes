@@ -5245,6 +5245,12 @@ window.BOE_SEARCH_SHARDS["ig"] = {
       "title1",
       "art-5",
       "Artículo 5. Requisitos y criterios de concesión."
+    ],
+    [
+      "BOE-A-2019-3700",
+      "title3",
+      "art-12",
+      "Artículo 12. Derechos específicos en materia de investi"
     ]
   ],
   "igualitarias": [

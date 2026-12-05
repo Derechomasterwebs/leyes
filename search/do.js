@@ -9603,6 +9603,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2018-5616",
+      "title5",
+      "art-55",
+      "Artículo 55. Recursos económicos de los Colegios y del "
     ]
   ],
   "dolo": [
@@ -14363,6 +14369,60 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "art-3",
       "Artículo 3. Composición."
+    ],
+    [
+      "BOE-A-2019-3700",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2019-3700",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2019-3700",
+      "title2",
+      "art-4",
+      "Artículo 4. Objeto del contrato predoctoral."
+    ],
+    [
+      "BOE-A-2019-3700",
+      "title2",
+      "art-5",
+      "Artículo 5. Forma del contrato predoctoral."
+    ],
+    [
+      "BOE-A-2019-3700",
+      "title2",
+      "art-6",
+      "Artículo 6. Duración."
+    ],
+    [
+      "BOE-A-2019-3700",
+      "title2",
+      "art-8",
+      "Artículo 8. Otras condiciones de trabajo."
+    ],
+    [
+      "BOE-A-2019-3700",
+      "title2",
+      "art-9",
+      "Artículo 9. Extinción."
+    ],
+    [
+      "BOE-A-2019-3700",
+      "title2",
+      "art-10",
+      "Artículo 10. Incumplimiento."
+    ],
+    [
+      "BOE-A-2018-12131",
+      "title3",
+      "articulo-tercero-modificacion-de-la-ley-14-2013-de-27-de-sep",
+      "Artículo tercero. Modificación de la Ley 14/2013, de 27"
     ]
   ],
   "dominar": [
@@ -18163,6 +18223,30 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title3",
       "art-11",
       "Artículo 11. Faltas muy graves."
+    ],
+    [
+      "BOE-A-2019-3700",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2019-3700",
+      "title2",
+      "art-6",
+      "Artículo 6. Duración."
+    ],
+    [
+      "BOE-A-2019-3700",
+      "title2",
+      "art-10",
+      "Artículo 10. Incumplimiento."
+    ],
+    [
+      "BOE-A-2019-3700",
+      "title3",
+      "art-12",
+      "Artículo 12. Derechos específicos en materia de investi"
     ]
   ],
   "dobles": [
@@ -18393,6 +18477,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "articulo-tercero-modificacion-del-texto-refundido-de-la-ley-",
       "Artículo tercero. Modificación del Texto Refundido de l"
+    ],
+    [
+      "BOE-A-2018-14747",
+      "title1",
+      "articulo-unico-consideracion-como-genero-prohibido-de-determ",
+      "Artículo único. Consideración como género prohibido de "
     ]
   ],
   "documental": [
@@ -20137,6 +20227,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "art-14",
       "Artículo 14. Justificación de los gastos y pago."
+    ],
+    [
+      "BOE-A-2018-16674",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-21-2013-de-9-de-diciem",
+      "Artículo único. Modificación de la Ley 21/2013, de 9 de"
     ]
   ],
   "documentara": [
@@ -20809,6 +20905,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "art-3",
       "Artículo 3. Colegiación."
+    ],
+    [
+      "BOE-A-2018-9463",
+      "title4",
+      "art-17",
+      "Artículo 17. Procedimiento de recogida y comunicación d"
     ]
   ],
   "domiciliario": [
@@ -21791,6 +21893,18 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title7",
       "art-29",
       "Artículo 29. Concursos."
+    ],
+    [
+      "BOE-A-2018-12257",
+      "title3",
+      "art-12",
+      "Artículo 12. Requisitos y funciones de los CSIRT de ref"
+    ],
+    [
+      "BOE-A-2018-11141",
+      "title1",
+      "art-4",
+      "Artículo 4. Entidades integrantes del Consejo de la Juv"
     ]
   ],
   "dotadas": [
@@ -22787,6 +22901,24 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title2",
       "art-1",
       "Artículo 1. Naturaleza, régimen jurídico y campo de act"
+    ],
+    [
+      "BOE-A-2018-16674",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-21-2013-de-9-de-diciem",
+      "Artículo único. Modificación de la Ley 21/2013, de 9 de"
+    ],
+    [
+      "BOE-A-2018-4753",
+      "title5",
+      "art-27",
+      "Artículo 27. Direcciones Territoriales."
+    ],
+    [
+      "BOE-A-2018-4753",
+      "title5",
+      "art-29",
+      "Artículo 29. Inspecciones Provinciales de Trabajo y Seg"
     ]
   ],
   "dolor": [
@@ -23451,6 +23583,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2018-6651",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "doctrina": [
@@ -23915,6 +24053,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title3",
       "art-7",
       "Artículo 7. Las organizaciones operativas y sus comanda"
+    ],
+    [
+      "BOE-A-2018-1831",
+      "title1",
+      "art-13",
+      "Artículo 13. De las Juntas Centrales de Educación Físic"
     ]
   ],
   "documentales": [
@@ -25597,6 +25741,18 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title2",
       "art-6",
       "Artículo 6. Acreditación."
+    ],
+    [
+      "BOE-A-2018-16041",
+      "title4",
+      "art-26",
+      "Artículo 26. Mantenimiento, inspección y pruebas."
+    ],
+    [
+      "BOE-A-2018-12131",
+      "title2",
+      "articulo-segundo-modificacion-de-la-ley-10-2010-de-28-de-abr",
+      "Artículo segundo. Modificación de la Ley 10/2010, de 28"
     ]
   ],
   "domiciliado": [
@@ -26085,6 +26241,18 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "articulo-sexto-modificacion-del-texto-refundido-de-la-ley-de",
       "Artículo sexto. Modificación del Texto Refundido de la "
+    ],
+    [
+      "BOE-A-2018-16036",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2018-16036",
+      "title4",
+      "art-52",
+      "Artículo 52. Irrevocabilidad de una orden de pago."
     ]
   ],
   "domiciliados": [
@@ -26495,6 +26663,48 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2018-16036",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2018-16036",
+      "title4",
+      "art-48",
+      "Artículo 48. Devoluciones por operaciones de pago inici"
+    ],
+    [
+      "BOE-A-2018-16036",
+      "title4",
+      "art-49",
+      "Artículo 49. Solicitudes de devolución por operaciones "
+    ],
+    [
+      "BOE-A-2018-16036",
+      "title4",
+      "art-55",
+      "Artículo 55. Operaciones de pago a una cuenta de pago."
+    ],
+    [
+      "BOE-A-2018-16036",
+      "title5",
+      "art-71",
+      "Artículo 71. Disposiciones generales."
+    ],
+    [
+      "BOE-A-2018-12257",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2018-12131",
+      "title2",
+      "articulo-segundo-modificacion-de-la-ley-10-2010-de-28-de-abr",
+      "Artículo segundo. Modificación de la Ley 10/2010, de 28"
     ]
   ],
   "dolencia": [
@@ -27137,6 +27347,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "art-19",
       "Artículo 19. Justificación de los gastos y solicitudes "
+    ],
+    [
+      "BOE-A-2018-16036",
+      "title2",
+      "art-17",
+      "Artículo 17. Régimen de control de participaciones sign"
     ]
   ],
   "documentaran": [
@@ -30131,6 +30347,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title7",
       "art-29",
       "Artículo 29. Concursos."
+    ],
+    [
+      "BOE-A-2018-12131",
+      "title2",
+      "articulo-segundo-modificacion-de-la-ley-10-2010-de-28-de-abr",
+      "Artículo segundo. Modificación de la Ley 10/2010, de 28"
     ]
   ],
   "documentado": [
@@ -30535,6 +30757,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title2",
       "art-4",
       "Artículo 4. Vigilancia y control radiológicos."
+    ],
+    [
+      "BOE-A-2018-17769",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-17-2001-de-7-de-dici",
+      "Artículo primero. Modificación de la Ley 17/2001, de 7 "
     ]
   ],
   "documentada": [
@@ -30891,6 +31119,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "art-3",
       "Artículo 3. Justificación de las exposiciones médicas."
+    ],
+    [
+      "BOE-A-2018-16041",
+      "title4",
+      "art-12",
+      "Artículo 12. Evaluación de seguridad."
     ]
   ],
   "dolosa": [
@@ -31427,6 +31661,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title4",
       "art-14",
       "Artículo 14. Información y formación de los trabajadore"
+    ],
+    [
+      "BOE-A-2018-16036",
+      "title4",
+      "art-40",
+      "Artículo 40. Limitaciones a la utilización del instrume"
     ]
   ],
   "donativos": [
@@ -31639,6 +31879,18 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title5",
       "art-18",
       "Artículo 18. Composición del patrimonio."
+    ],
+    [
+      "BOE-A-2018-4957",
+      "title3",
+      "art-40",
+      "Artículo 40. Recursos económicos."
+    ],
+    [
+      "BOE-A-2018-4957",
+      "title4",
+      "art-67",
+      "Artículo 67. Recursos económicos."
     ]
   ],
   "documenten": [
@@ -33315,6 +33567,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "articulo-segundo-modificacion-del-codigo-civil",
       "Artículo segundo. Modificación del Código Civil."
+    ],
+    [
+      "BOE-A-2018-17988",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-6-1985-de-1-d",
+      "Artículo único. Modificación de la Ley Orgánica 6/1985,"
     ]
   ],
   "domicilios": [
@@ -34451,6 +34709,18 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2018-16036",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2018-4957",
+      "title4",
+      "art-66",
+      "Artículo 66. Régimen en materia disciplinaria."
     ]
   ],
   "dora": [
@@ -37231,6 +37501,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "articulo-unico-concesion-por-las-delegaciones-de-economia-y-",
       "Artículo único. Concesión por las Delegaciones de Econo"
+    ],
+    [
+      "BOE-A-2018-4957",
+      "title3",
+      "art-24",
+      "Artículo 24. Registro General."
     ]
   ],
   "dolencias": [
@@ -38629,6 +38905,18 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "art-17",
       "Artículo 17. Estimación de las dosis a la población."
+    ],
+    [
+      "BOE-A-2018-16041",
+      "title2",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2018-16041",
+      "title3",
+      "art-9",
+      "Artículo 9. Límites y optimización de dosis."
     ]
   ],
   "dosificacion": [
@@ -39381,6 +39669,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title7",
       "art-183",
       "Artículo 183."
+    ],
+    [
+      "BOE-A-2018-5616",
+      "title4",
+      "art-26",
+      "Artículo 26. La Junta de Gobierno."
     ]
   ],
   "dor": [
@@ -39641,6 +39935,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title4",
       "art-97",
       "Artículo 97. Prerrogativas, tratamiento y distinciones."
+    ],
+    [
+      "BOE-A-2018-7834",
+      "title1",
+      "art-7",
+      "Artículo 7. Descripción del pasador de la medalla de ca"
     ]
   ],
   "doradas": [
@@ -39903,6 +40203,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title7",
       "art-97",
       "Artículo 97. Cesión de rendimientos recaudatorios del I"
+    ],
+    [
+      "BOE-A-2018-4957",
+      "title4",
+      "art-67",
+      "Artículo 67. Recursos económicos."
     ]
   ],
   "dotandolas": [
@@ -40273,6 +40579,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title8",
       "art-131",
       "Artículo 131. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2018-12257",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "documenta": [
@@ -43221,6 +43533,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title4",
       "art-39",
       "Artículo 39. Autorizaciones globales y supuestos especi"
+    ],
+    [
+      "BOE-A-2018-8503",
+      "title1",
+      "art-4",
+      "Artículo 4. Escenario macroeconómico más probable o más"
     ]
   ],
   "dogma": [
@@ -43575,6 +43893,14 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "art-2",
       "Artículo 2. Modificación del límite de altura de sobrev"
+    ]
+  ],
+  "doctorando": [
+    [
+      "BOE-A-2019-3700",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ]
 };

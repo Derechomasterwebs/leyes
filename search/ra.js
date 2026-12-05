@@ -3441,6 +3441,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "art-2-2",
       "Artículo 2. Múltiples digitales."
+    ],
+    [
+      "BOE-A-2018-14747",
+      "title1",
+      "articulo-unico-consideracion-como-genero-prohibido-de-determ",
+      "Artículo único. Consideración como género prohibido de "
     ]
   ],
   "radioelectronico": [
@@ -5377,6 +5383,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title2",
       "art-15",
       "Artículo 15. Protección de los datos de carácter person"
+    ],
+    [
+      "BOE-A-2018-16036",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación a los servicios de pag"
     ]
   ],
   "radial": [
@@ -5813,6 +5825,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title4",
       "art-13",
       "Artículo 13. Criterios objetivos de otorgamiento, ponde"
+    ],
+    [
+      "BOE-A-2018-9462",
+      "title1",
+      "art-3",
+      "Artículo 3. Clasificación obligatoria de canales y exce"
     ]
   ],
   "raza": [
@@ -6595,6 +6613,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2018-9462",
+      "title1",
+      "art-3",
+      "Artículo 3. Clasificación obligatoria de canales y exce"
     ]
   ],
   "raciales": [
@@ -6671,6 +6695,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "art-2",
       "Artículo 2. Solicitudes de autorización."
+    ],
+    [
+      "BOE-A-2018-16036",
+      "title4",
+      "art-60",
+      "Artículo 60. Responsabilidad del proveedor de servicios"
     ]
   ],
   "radiquen": [
@@ -12067,6 +12097,18 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title4",
       "art-18",
       "Artículo 18. Régimen retributivo de los miembros de las"
+    ],
+    [
+      "BOE-A-2018-17599",
+      "title1",
+      "art-1",
+      "Artículo 1. Ayudas sociales por costes laborales para t"
+    ],
+    [
+      "BOE-A-2018-16674",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-21-2013-de-9-de-diciem",
+      "Artículo único. Modificación de la Ley 21/2013, de 9 de"
     ]
   ],
   "razonada": [
@@ -13957,6 +13999,18 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "art-2",
       "Artículo 2. Modificación del texto refundido de la Ley "
+    ],
+    [
+      "BOE-A-2018-17988",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-6-1985-de-1-d",
+      "Artículo único. Modificación de la Ley Orgánica 6/1985,"
+    ],
+    [
+      "BOE-A-2018-5616",
+      "title3",
+      "art-8",
+      "Artículo 8. Requisitos de la colegiación."
     ]
   ],
   "razonablemente": [
@@ -16107,6 +16161,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title6",
       "art-56",
       "Artículo 56. Decomiso."
+    ],
+    [
+      "BOE-A-2018-11141",
+      "title1",
+      "art-6",
+      "Artículo 6. La Asamblea general."
     ]
   ],
   "rastrojeras": [
@@ -18263,6 +18323,18 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title2",
       "art-7",
       "Artículo 7. Tratamiento de datos de carácter personal."
+    ],
+    [
+      "BOE-A-2018-5616",
+      "title2",
+      "art-4",
+      "Artículo 4. Ámbito territorial."
+    ],
+    [
+      "BOE-A-2018-3171",
+      "title1",
+      "art-7",
+      "Artículo 7. Exención del Impuesto sobre Bienes Inmueble"
     ]
   ],
   "racismo": [
@@ -19655,6 +19727,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title11",
       "art-78",
       "Artículo 78. Atribuciones de la Junta de Gobierno y del"
+    ],
+    [
+      "BOE-A-2018-12131",
+      "title2",
+      "articulo-segundo-modificacion-de-la-ley-10-2010-de-28-de-abr",
+      "Artículo segundo. Modificación de la Ley 10/2010, de 28"
     ]
   ],
   "ratifican": [
@@ -21097,6 +21175,18 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title3",
       "art-20",
       "Artículo 20. Transmisión mortis causa de explotaciones "
+    ],
+    [
+      "BOE-A-2018-5616",
+      "title2",
+      "art-3",
+      "Artículo 3. Alcance."
+    ],
+    [
+      "BOE-A-2018-5616",
+      "title6",
+      "art-56",
+      "Artículo 56. Sociedades profesionales."
     ]
   ],
   "razonadamente": [
@@ -21369,6 +21459,18 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title3",
       "art-6",
       "Artículo 6. Académicos de Número."
+    ],
+    [
+      "BOE-A-2018-12131",
+      "title2",
+      "articulo-segundo-modificacion-de-la-ley-10-2010-de-28-de-abr",
+      "Artículo segundo. Modificación de la Ley 10/2010, de 28"
+    ],
+    [
+      "BOE-A-2018-4753",
+      "title5",
+      "art-28",
+      "Artículo 28. Directores Territoriales."
     ]
   ],
   "ratio": [
@@ -23333,6 +23435,18 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "art-16",
       "Artículo 16. Equipos."
+    ],
+    [
+      "BOE-A-2018-16041",
+      "title3",
+      "art-9",
+      "Artículo 9. Límites y optimización de dosis."
+    ],
+    [
+      "BOE-A-2018-16041",
+      "title4",
+      "art-11",
+      "Artículo 11. Defensa en profundidad."
     ]
   ],
   "rasante": [
@@ -24589,6 +24703,48 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title4",
       "art-20",
       "Artículo 20. Inspecciones."
+    ],
+    [
+      "BOE-A-2018-16674",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-21-2013-de-9-de-diciem",
+      "Artículo único. Modificación de la Ley 21/2013, de 9 de"
+    ],
+    [
+      "BOE-A-2018-16041",
+      "title2",
+      "art-5",
+      "Artículo 5. Responsabilidad del titular."
+    ],
+    [
+      "BOE-A-2018-16041",
+      "title3",
+      "art-6",
+      "Artículo 6. Objetivo de seguridad para las instalacione"
+    ],
+    [
+      "BOE-A-2018-16041",
+      "title3",
+      "art-10",
+      "Artículo 10. Protección física."
+    ],
+    [
+      "BOE-A-2018-16041",
+      "title4",
+      "art-15",
+      "Artículo 15. Seguimiento de las condiciones del emplaza"
+    ],
+    [
+      "BOE-A-2018-16041",
+      "title4",
+      "art-29",
+      "Artículo 29. Emergencias."
+    ],
+    [
+      "BOE-A-2018-16041",
+      "title4",
+      "art-36",
+      "Artículo 36. Previsiones durante el diseño, la construc"
     ]
   ],
   "racistas": [
@@ -25199,6 +25355,24 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "articulo-primero-modificacion-del-reglamento-de-armas-aproba",
       "Artículo primero. Modificación del Reglamento de Armas,"
+    ],
+    [
+      "BOE-A-2018-14804",
+      "title3",
+      "art-6",
+      "Artículo 6. Obligación de comunicación de situaciones d"
+    ],
+    [
+      "BOE-A-2018-4748",
+      "title2",
+      "art-8",
+      "Artículo 8. Prospectiva del título en el sector o secto"
+    ],
+    [
+      "BOE-A-2018-2693",
+      "title3",
+      "art-8",
+      "Artículo 8. Comunicación y transmisión de información e"
     ]
   ],
   "racionales": [
@@ -25663,6 +25837,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title3",
       "art-7",
       "Artículo 7. Modificación del Real Decreto-ley 11/2020, "
+    ],
+    [
+      "BOE-A-2018-14747",
+      "title1",
+      "articulo-unico-consideracion-como-genero-prohibido-de-determ",
+      "Artículo único. Consideración como género prohibido de "
     ]
   ],
   "razonar": [
@@ -25945,6 +26125,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title3",
       "art-26",
       "Artículo 26. Eficacia y eficiencia."
+    ],
+    [
+      "BOE-A-2018-7512",
+      "title2",
+      "art-12",
+      "Artículo 12. Criterios de selección de asistentes a los"
     ]
   ],
   "radica": [
@@ -26539,6 +26725,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title4",
       "art-15",
       "Artículo 15. Herramientas macroprudenciales."
+    ],
+    [
+      "BOE-A-2018-17294",
+      "title1",
+      "articulo-segundo-modificacion-de-la-ley-10-2014-de-26-de-jun",
+      "Artículo segundo. Modificación de la Ley 10/2014, de 26"
     ]
   ],
   "radicara": [
@@ -26667,6 +26859,18 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title11",
       "art-89",
       "Artículo 89. Definición, domicilio y órganos rectores."
+    ],
+    [
+      "BOE-A-2018-6998",
+      "title1",
+      "articulo-segundo-modificacion-del-real-decreto-1434-2002-de-",
+      "Artículo segundo. Modificación del Real Decreto 1434/20"
+    ],
+    [
+      "BOE-A-2018-4753",
+      "title5",
+      "art-27",
+      "Artículo 27. Direcciones Territoriales."
     ]
   ],
   "radioelectrico": [
@@ -28773,6 +28977,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title3",
       "art-6",
       "Artículo 6. Sistema de vigilancia de las especies exóti"
+    ],
+    [
+      "BOE-A-2018-17769",
+      "title3",
+      "articulo-cuarto-modificacion-del-texto-refundido-de-la-ley-g",
+      "Artículo cuarto. Modificación del texto refundido de la"
     ]
   ],
   "racionalmente": [
@@ -29551,6 +29761,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title5",
       "art-83",
       "Artículo 83."
+    ],
+    [
+      "BOE-A-2018-5616",
+      "title4",
+      "art-45",
+      "Artículo 45. La Junta Ejecutiva."
     ]
   ],
   "razone": [
@@ -30871,6 +31087,24 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title4",
       "art-13",
       "Artículo 13. Transferencia de material radiactivo sin t"
+    ],
+    [
+      "BOE-A-2018-16674",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-21-2013-de-9-de-diciem",
+      "Artículo único. Modificación de la Ley 21/2013, de 9 de"
+    ],
+    [
+      "BOE-A-2018-16041",
+      "title2",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2018-16041",
+      "title2",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "rating": [
@@ -31643,6 +31877,24 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "art-16",
       "Artículo 16. Equipos."
+    ],
+    [
+      "BOE-A-2018-16041",
+      "title2",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2018-16041",
+      "title2",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2018-16041",
+      "title4",
+      "art-30",
+      "Artículo 30. Control de la emisión de material radiacti"
     ]
   ],
   "radiacion": [
@@ -32101,6 +32353,18 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "art-16",
       "Artículo 16. Equipos."
+    ],
+    [
+      "BOE-A-2018-16674",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-21-2013-de-9-de-diciem",
+      "Artículo único. Modificación de la Ley 21/2013, de 9 de"
+    ],
+    [
+      "BOE-A-2018-16041",
+      "title2",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "rastreo": [
@@ -32207,6 +32471,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title8",
       "art-98",
       "Artículo 98. Limitación de accesos."
+    ],
+    [
+      "BOE-A-2018-17769",
+      "title2",
+      "articulo-segundo-modificacion-de-la-ley-38-2015-de-29-de-sep",
+      "Artículo segundo. Modificación de la Ley 38/2015, de 29"
     ]
   ],
   "railes": [
@@ -32735,6 +33005,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "art-3",
       "Artículo 3. Ámbito de aplicación y competencias."
+    ],
+    [
+      "BOE-A-2018-16674",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-21-2013-de-9-de-diciem",
+      "Artículo único. Modificación de la Ley 21/2013, de 9 de"
     ]
   ],
   "ramsar": [
@@ -34055,6 +34331,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title6",
       "art-24",
       "Artículo 24. Infracciones."
+    ],
+    [
+      "BOE-A-2018-14747",
+      "title1",
+      "articulo-unico-consideracion-como-genero-prohibido-de-determ",
+      "Artículo único. Consideración como género prohibido de "
     ]
   ],
   "rabera": [
@@ -35925,6 +36207,30 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title4",
       "art-13",
       "Artículo 13. Transferencia de material radiactivo sin t"
+    ],
+    [
+      "BOE-A-2018-16041",
+      "title4",
+      "art-11",
+      "Artículo 11. Defensa en profundidad."
+    ],
+    [
+      "BOE-A-2018-16041",
+      "title4",
+      "art-16",
+      "Artículo 16. Aplicación del principio de defensa en pro"
+    ],
+    [
+      "BOE-A-2018-16041",
+      "title4",
+      "art-17",
+      "Artículo 17. Funciones principales de seguridad."
+    ],
+    [
+      "BOE-A-2018-16041",
+      "title4",
+      "art-30",
+      "Artículo 30. Control de la emisión de material radiacti"
     ]
   ],
   "radiactiva": [
@@ -36137,6 +36443,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title2",
       "art-9",
       "Artículo 9. Actuaciones ante accidentes o emergencias r"
+    ],
+    [
+      "BOE-A-2018-16674",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-21-2013-de-9-de-diciem",
+      "Artículo único. Modificación de la Ley 21/2013, de 9 de"
     ]
   ],
   "radiofaros": [
@@ -36777,6 +37089,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title2",
       "art-5",
       "Artículo 5. Aprobación de las unidades de conservación "
+    ],
+    [
+      "BOE-A-2018-16674",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-21-2013-de-9-de-diciem",
+      "Artículo único. Modificación de la Ley 21/2013, de 9 de"
     ]
   ],
   "radicase": [
@@ -37671,6 +37989,18 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "art-16",
       "Artículo 16. Equipos."
+    ],
+    [
+      "BOE-A-2018-16674",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-21-2013-de-9-de-diciem",
+      "Artículo único. Modificación de la Ley 21/2013, de 9 de"
+    ],
+    [
+      "BOE-A-2018-16041",
+      "title4",
+      "art-29",
+      "Artículo 29. Emergencias."
     ]
   ],
   "radionucleido": [
@@ -39903,6 +40233,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "art-8",
       "Artículo 8. Resultado de las actuaciones de control."
+    ],
+    [
+      "BOE-A-2018-2693",
+      "title3",
+      "art-8",
+      "Artículo 8. Comunicación y transmisión de información e"
     ]
   ],
   "radioinmunoanalisis": [
@@ -40163,6 +40499,14 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "art-14",
       "Artículo 14. Exposiciones accidentales y no intencionad"
+    ]
+  ],
+  "radiactivamente": [
+    [
+      "BOE-A-2018-16674",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-21-2013-de-9-de-diciem",
+      "Artículo único. Modificación de la Ley 21/2013, de 9 de"
     ]
   ]
 };

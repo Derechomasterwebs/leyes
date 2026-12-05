@@ -3283,6 +3283,24 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title2",
       "art-9",
       "Artículo 9. Obligaciones de transmisión de datos."
+    ],
+    [
+      "BOE-A-2018-4753",
+      "title5",
+      "art-27",
+      "Artículo 27. Direcciones Territoriales."
+    ],
+    [
+      "BOE-A-2018-4753",
+      "title5",
+      "art-28",
+      "Artículo 28. Directores Territoriales."
+    ],
+    [
+      "BOE-A-2018-4753",
+      "title5",
+      "art-31",
+      "Artículo 31. Unidades especializadas de Inspección."
     ]
   ],
   "biodiversidad": [
@@ -6099,6 +6117,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title7",
       "art-32",
       "Artículo 32. Protección."
+    ],
+    [
+      "BOE-A-2018-16674",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-21-2013-de-9-de-diciem",
+      "Artículo único. Modificación de la Ley 21/2013, de 9 de"
     ]
   ],
   "biologicas": [
@@ -6973,6 +6997,24 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title1",
       "art-5",
       "Artículo 5. Datos del Registro de Nombres de Pasajeros "
+    ],
+    [
+      "BOE-A-2018-17769",
+      "title2",
+      "articulo-segundo-modificacion-de-la-ley-38-2015-de-29-de-sep",
+      "Artículo segundo. Modificación de la Ley 38/2015, de 29"
+    ],
+    [
+      "BOE-A-2018-17769",
+      "title3",
+      "articulo-cuarto-modificacion-del-texto-refundido-de-la-ley-g",
+      "Artículo cuarto. Modificación del texto refundido de la"
+    ],
+    [
+      "BOE-A-2018-7512",
+      "title5",
+      "art-28",
+      "Artículo 28. Justificación y reembolso de gastos."
     ]
   ],
   "billetes": [
@@ -7581,6 +7623,30 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title3",
       "art-9",
       "Artículo 9. Bonificación del transporte aéreo y marítim"
+    ],
+    [
+      "BOE-A-2018-17769",
+      "title2",
+      "articulo-segundo-modificacion-de-la-ley-38-2015-de-29-de-sep",
+      "Artículo segundo. Modificación de la Ley 38/2015, de 29"
+    ],
+    [
+      "BOE-A-2018-17769",
+      "title3",
+      "articulo-cuarto-modificacion-del-texto-refundido-de-la-ley-g",
+      "Artículo cuarto. Modificación del texto refundido de la"
+    ],
+    [
+      "BOE-A-2018-16036",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2018-16036",
+      "title1",
+      "art-4",
+      "Artículo 4. Exclusiones a la aplicación."
     ]
   ],
   "bienal": [
@@ -7967,6 +8033,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title1",
       "art-8",
       "Artículo 8. Comisión permanente."
+    ],
+    [
+      "BOE-A-2018-12257",
+      "title2",
+      "art-6",
+      "Artículo 6. Identificación de servicios esenciales y de"
     ]
   ],
   "biblioteca": [
@@ -12573,6 +12645,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title2",
       "art-7",
       "Artículo 7. Residuos que podrán admitirse en las distin"
+    ],
+    [
+      "BOE-A-2018-16674",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-21-2013-de-9-de-diciem",
+      "Artículo único. Modificación de la Ley 21/2013, de 9 de"
     ]
   ],
   "bibliografia": [
@@ -12725,6 +12803,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title7",
       "art-27",
       "Artículo 27. Biblioteca."
+    ],
+    [
+      "BOE-A-2018-16674",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-21-2013-de-9-de-diciem",
+      "Artículo único. Modificación de la Ley 21/2013, de 9 de"
     ]
   ],
   "bibliotecarios": [
@@ -14241,6 +14325,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title2",
       "art-13",
       "Artículo 13. Obligaciones de marcado y de información."
+    ],
+    [
+      "BOE-A-2018-6651",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "bioproteccion": [
@@ -14841,6 +14931,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title1",
       "art-5",
       "Artículo 5. Requisitos mínimos para la autorización."
+    ],
+    [
+      "BOE-A-2018-16674",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-21-2013-de-9-de-diciem",
+      "Artículo único. Modificación de la Ley 21/2013, de 9 de"
     ]
   ],
   "biomedica": [
@@ -16057,6 +16153,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title1",
       "art-2",
       "Artículo 2. Sujetos obligados."
+    ],
+    [
+      "BOE-A-2018-12131",
+      "title2",
+      "articulo-segundo-modificacion-de-la-ley-10-2010-de-28-de-abr",
+      "Artículo segundo. Modificación de la Ley 10/2010, de 28"
     ]
   ],
   "bioenergia": [
@@ -16071,6 +16173,18 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title1",
       "art-6",
       "Artículo 6. Seguimiento y notificación adicional del se"
+    ],
+    [
+      "BOE-A-2018-15237",
+      "title1",
+      "art-3",
+      "Artículo 3. Composición."
+    ],
+    [
+      "BOE-A-2018-15237",
+      "title1",
+      "art-5",
+      "Artículo 5. Nombramiento y mandato."
     ]
   ],
   "bicicletas": [
@@ -18129,6 +18243,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title5",
       "art-6-5",
       "Artículo 6. Prescripciones de seguridad de la instalaci"
+    ],
+    [
+      "BOE-A-2018-16674",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-21-2013-de-9-de-diciem",
+      "Artículo único. Modificación de la Ley 21/2013, de 9 de"
     ]
   ],
   "biscarrues": [
@@ -18653,6 +18773,14 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title1",
       "art-6",
       "Artículo 6. Optimización de las exposiciones médicas."
+    ]
+  ],
+  "biofisicas": [
+    [
+      "BOE-A-2018-16674",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-21-2013-de-9-de-diciem",
+      "Artículo único. Modificación de la Ley 21/2013, de 9 de"
     ]
   ]
 };

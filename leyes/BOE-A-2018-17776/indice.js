@@ -1,0 +1,101 @@
+// Índice de artículos de BOE-A-2018-17776 agrupados por Título.
+window.BOE_INDICES = window.BOE_INDICES || {};
+window.BOE_INDICES["BOE-A-2018-17776"] = {
+  "idBoe": "BOE-A-2018-17776",
+  "titulo": "Real Decreto 1412/2018, de 3 de diciembre, por el que se regula el procedimiento de comunicación de puesta en el mercado de los alimentos para grupos específicos de población.",
+  "rango": "Real Decreto",
+  "ambito": "Estatal",
+  "fechaDisposicion": "20181203",
+  "fechaPublicacion": "20181227",
+  "fechaVigencia": "20181228",
+  "fechaActualizacionBoe": "20251220T105322Z",
+  "estatusDerogacion": "",
+  "fechaDerogacion": "",
+  "estatusAnulacion": "",
+  "fechaAnulacion": "",
+  "vigenciaAgotada": "N",
+  "urlEli": "https://www.boe.es/eli/es/rd/2018/12/03/1412",
+  "actualizadoLocal": "2026-12-05",
+  "proximaVigenciaBoe": "",
+  "totalBloques": 1,
+  "articulos": [
+    {
+      "id": "art-1",
+      "titulo": "Artículo 1. Objeto.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2018-17776/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-2",
+      "titulo": "Artículo 2. Ámbito de aplicación.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2018-17776/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-3",
+      "titulo": "Artículo 3. Procedimiento de comunicación de puesta en el mercado de los alimentos para grupos específicos de población.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2018-17776/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-4",
+      "titulo": "Artículo 4. Contenido de la comunicación.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2018-17776/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-5",
+      "titulo": "Artículo 5. Incorporación de la información en el Registro General Sanitario de Empresas Alimentarias y Alimentos.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2018-17776/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-6",
+      "titulo": "Artículo 6. Controles oficiales por las autoridades competentes.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2018-17776/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    }
+  ]
+};

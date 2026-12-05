@@ -9789,6 +9789,24 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title3",
       "art-12",
       "Artículo 12. El Centro de Inteligencia de las Fuerzas A"
+    ],
+    [
+      "BOE-A-2018-14804",
+      "title3",
+      "art-11",
+      "Artículo 11. Comunicación de operaciones en pozos."
+    ],
+    [
+      "BOE-A-2018-4748",
+      "title2",
+      "art-5",
+      "Artículo 5. Competencias profesionales, personales y so"
+    ],
+    [
+      "BOE-A-2018-4748",
+      "title3",
+      "art-9",
+      "Artículo 9. Objetivos generales."
     ]
   ],
   "planeamiento": [
@@ -14379,6 +14397,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "art-2",
       "Artículo 2. Modificación del texto refundido de la Ley "
+    ],
+    [
+      "BOE-A-2018-5616",
+      "title3",
+      "art-7",
+      "Artículo 7. De la colegiación."
     ]
   ],
   "plenamente": [
@@ -16985,6 +17009,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title6",
       "art-15",
       "Artículo 15. Modificación de la Ley 29/1998, de 13 de j"
+    ],
+    [
+      "BOE-A-2018-16036",
+      "title4",
+      "art-69",
+      "Artículo 69. Resolución de reclamaciones por los provee"
     ]
   ],
   "plurianuales": [
@@ -18417,6 +18447,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title2",
       "art-4",
       "Artículo 4. Plan metodológico de seguimiento."
+    ],
+    [
+      "BOE-A-2018-17599",
+      "title1",
+      "art-1",
+      "Artículo 1. Ayudas sociales por costes laborales para t"
     ]
   ],
   "plantee": [
@@ -19059,6 +19095,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title5",
       "art-82",
       "Artículo 82. Resolución judicial."
+    ],
+    [
+      "BOE-A-2018-7512",
+      "title4",
+      "art-20",
+      "Artículo 20. Comisión de convivencia."
     ]
   ],
   "plantearse": [
@@ -19403,6 +19445,18 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title4",
       "art-13",
       "Artículo 13. Funciones."
+    ],
+    [
+      "BOE-A-2018-14804",
+      "title2",
+      "art-3",
+      "Artículo 3. Requisitos para el otorgamiento o la transm"
+    ],
+    [
+      "BOE-A-2018-4957",
+      "title4",
+      "art-62",
+      "Artículo 62. La moción de censura."
     ]
   ],
   "planteamiento": [
@@ -21113,6 +21167,42 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "articulo-tercero-modificacion-del-texto-refundido-de-la-ley-",
       "Artículo tercero. Modificación del Texto Refundido de l"
+    ],
+    [
+      "BOE-A-2018-17769",
+      "title2",
+      "articulo-tercero-modificacion-de-la-ley-3-2013-de-4-de-junio",
+      "Artículo tercero. Modificación de la Ley 3/2013, de 4 d"
+    ],
+    [
+      "BOE-A-2018-17294",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-35-2003-de-4-de-novi",
+      "Artículo primero. Modificación de la Ley 35/2003, de 4 "
+    ],
+    [
+      "BOE-A-2018-17294",
+      "title1",
+      "articulo-tercero-modificacion-de-la-ley-22-2014-de-12-de-nov",
+      "Artículo tercero. Modificación de la Ley 22/2014, de 12"
+    ],
+    [
+      "BOE-A-2018-9030",
+      "title5",
+      "art-16",
+      "Artículo 16. Medios de pago y cuentas pagadoras."
+    ],
+    [
+      "BOE-A-2018-9030",
+      "title5",
+      "art-19",
+      "Artículo 19. Materialización del pago."
+    ],
+    [
+      "BOE-A-2018-3760",
+      "title3",
+      "art-40",
+      "Artículo 40. Coordinación y formalización de nombramien"
     ]
   ],
   "plantear": [
@@ -21835,6 +21925,24 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "art-3",
       "Artículo 3. Funciones."
+    ],
+    [
+      "BOE-A-2018-7512",
+      "title4",
+      "art-23",
+      "Artículo 23. Inicio del procedimiento y medidas provisi"
+    ],
+    [
+      "BOE-A-2018-5616",
+      "title4",
+      "art-39",
+      "Artículo 39. Funciones del Consejo General."
+    ],
+    [
+      "BOE-A-2018-5616",
+      "title5",
+      "art-52",
+      "Artículo 52. Otras reclamaciones."
     ]
   ],
   "pluriprovinciales": [
@@ -21891,6 +21999,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title2",
       "art-7",
       "Artículo 7."
+    ],
+    [
+      "BOE-A-2018-4957",
+      "title4",
+      "art-61",
+      "Artículo 61. Procedimiento electoral para la provisión "
     ]
   ],
   "plasmaran": [
@@ -22779,6 +22893,18 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "art-2",
       "Artículo 2. Destino de los fondos."
+    ],
+    [
+      "BOE-A-2018-1831",
+      "title1",
+      "art-10",
+      "Artículo 10. Composición y competencias de la Comisión "
+    ],
+    [
+      "BOE-A-2018-1831",
+      "title1",
+      "art-13",
+      "Artículo 13. De las Juntas Centrales de Educación Físic"
     ]
   ],
   "plenas": [
@@ -23275,6 +23401,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "art-7",
       "Artículo 7. Objetivos."
+    ],
+    [
+      "BOE-A-2018-8577",
+      "title1",
+      "articulo-unico",
+      "Artículo único."
     ]
   ],
   "plen": [
@@ -25829,6 +25961,18 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title3",
       "art-7",
       "Artículo 7. Responsable de la seguridad de la informaci"
+    ],
+    [
+      "BOE-A-2018-12257",
+      "title4",
+      "art-16",
+      "Artículo 16. Obligaciones de seguridad de los operadore"
+    ],
+    [
+      "BOE-A-2018-4753",
+      "title3",
+      "art-8",
+      "Artículo 8. El Director del Organismo Estatal."
     ]
   ],
   "plurales": [
@@ -26211,6 +26355,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "art-6",
       "Artículo 6. Causas de inadmisión."
+    ],
+    [
+      "BOE-A-2018-3760",
+      "title2",
+      "art-3",
+      "Artículo 3. Función pública de secretaría."
     ]
   ],
   "planos": [
@@ -27223,6 +27373,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title7",
       "art-31",
       "Artículo 31. Insignias."
+    ],
+    [
+      "BOE-A-2018-7834",
+      "title1",
+      "art-6",
+      "Artículo 6. Descripción de la condecoración correspondi"
     ]
   ],
   "platino": [
@@ -27679,6 +27835,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2018-6651",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "plasma": [
@@ -28351,6 +28513,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title4",
       "art-9",
       "Artículo 9. Vigilancia del mercado."
+    ],
+    [
+      "BOE-A-2018-17769",
+      "title2",
+      "articulo-segundo-modificacion-de-la-ley-38-2015-de-29-de-sep",
+      "Artículo segundo. Modificación de la Ley 38/2015, de 29"
     ]
   ],
   "plastico": [
@@ -28863,6 +29031,60 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2018-6651",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y finalidad."
+    ],
+    [
+      "BOE-A-2018-6651",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2018-6651",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2018-6651",
+      "title2",
+      "art-4",
+      "Artículo 4. Medidas para reducir el consumo de bolsas d"
+    ],
+    [
+      "BOE-A-2018-6651",
+      "title2",
+      "art-5",
+      "Artículo 5. Obligaciones de marcado de las bolsas de pl"
+    ],
+    [
+      "BOE-A-2018-6651",
+      "title2",
+      "art-6",
+      "Artículo 6. Campañas de sensibilización e información."
+    ],
+    [
+      "BOE-A-2018-6651",
+      "title3",
+      "art-7",
+      "Artículo 7. Creación del Registro de Productores de Pro"
+    ],
+    [
+      "BOE-A-2018-6651",
+      "title3",
+      "art-8",
+      "Artículo 8. Inscripción de los fabricantes de bolsas de"
+    ],
+    [
+      "BOE-A-2018-6651",
+      "title3",
+      "art-9",
+      "Artículo 9. Obligaciones de información en materia de b"
     ]
   ],
   "plaguicidas": [
@@ -30369,6 +30591,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title4",
       "art-26",
       "Artículo 26. Beneficiarios."
+    ],
+    [
+      "BOE-A-2018-17769",
+      "title2",
+      "articulo-segundo-modificacion-de-la-ley-38-2015-de-29-de-sep",
+      "Artículo segundo. Modificación de la Ley 38/2015, de 29"
     ]
   ],
   "plantas": [
@@ -32093,6 +32321,24 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "art-4",
       "Artículo 4. Estructura del Marco Español de Cualificaci"
+    ],
+    [
+      "BOE-A-2018-11335",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación de la Escuela de Arte de Ceuta."
+    ],
+    [
+      "BOE-A-2018-11335",
+      "title1",
+      "art-2",
+      "Artículo 2. Finalidad."
+    ],
+    [
+      "BOE-A-2018-11335",
+      "title1",
+      "art-3",
+      "Artículo 3. Impartición de enseñanzas."
     ]
   ],
   "platicas": [
@@ -32271,6 +32517,18 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2018-14804",
+      "title3",
+      "art-7",
+      "Artículo 7. Requisitos de remisión de información."
+    ],
+    [
+      "BOE-A-2018-12131",
+      "title3",
+      "articulo-cuarto-modificacion-del-reglamento-de-la-ley-organi",
+      "Artículo cuarto. Modificación del Reglamento de la Ley "
     ]
   ],
   "pluripatologias": [
@@ -34405,6 +34663,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title2",
       "art-8",
       "Artículo 8. Obligaciones de los miembros y los socios d"
+    ],
+    [
+      "BOE-A-2018-16674",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-21-2013-de-9-de-diciem",
+      "Artículo único. Modificación de la Ley 21/2013, de 9 de"
     ]
   ],
   "planificara": [
@@ -35839,6 +36103,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title6",
       "art-40",
       "Artículo 40. Planificación de necesidades."
+    ],
+    [
+      "BOE-A-2018-12131",
+      "title2",
+      "articulo-segundo-modificacion-de-la-ley-10-2010-de-28-de-abr",
+      "Artículo segundo. Modificación de la Ley 10/2010, de 28"
     ]
   ],
   "pluviales": [
@@ -36285,6 +36555,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title2",
       "art-8",
       "Artículo 8. Modificación del acuerdo de trabajo a dista"
+    ],
+    [
+      "BOE-A-2018-17992",
+      "title1",
+      "art-6",
+      "Artículo 6. Actualización de las bases mínimas y otros "
     ]
   ],
   "platano": [
@@ -37285,6 +37561,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title3",
       "art-15",
       "Artículo 15. Deberes del personal investigador."
+    ],
+    [
+      "BOE-A-2019-3700",
+      "title3",
+      "art-13",
+      "Artículo 13. Deberes específicos en materia de investig"
     ]
   ],
   "planetarios": [
@@ -37757,6 +38039,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title12",
       "art-109",
       "Artículo 109. Prueba de aptitud."
+    ],
+    [
+      "BOE-A-2018-4753",
+      "title4",
+      "art-21",
+      "Artículo 21. La Escuela de la Inspección de Trabajo y S"
     ]
   ],
   "planificados": [
@@ -37897,6 +38185,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "art-2-2",
       "Artículo 2. Múltiples digitales."
+    ],
+    [
+      "BOE-A-2018-14804",
+      "title6",
+      "art-18",
+      "Artículo 18. Planes anuales de supervisión."
     ]
   ],
   "pleamar": [
@@ -38693,6 +38987,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2018-7834",
+      "title1",
+      "art-6",
+      "Artículo 6. Descripción de la condecoración correspondi"
     ]
   ],
   "plumas": [
@@ -40105,6 +40405,36 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title4",
       "art-18",
       "Artículo 18. Dotación inicial y evolución dinámica del "
+    ]
+  ],
+  "plaben": [
+    [
+      "BOE-A-2018-16041",
+      "title4",
+      "art-29",
+      "Artículo 29. Emergencias."
+    ]
+  ],
+  "plantearia": [
+    [
+      "BOE-A-2018-9466",
+      "title2",
+      "art-5",
+      "Artículo 5. Mecanismos de flexibilidad."
+    ]
+  ],
+  "pluriprovincial": [
+    [
+      "BOE-A-2018-4753",
+      "title5",
+      "art-27",
+      "Artículo 27. Direcciones Territoriales."
+    ],
+    [
+      "BOE-A-2018-4957",
+      "title4",
+      "art-56",
+      "Artículo 56. El Pleno de Consejeros. Competencias y com"
     ]
   ]
 };

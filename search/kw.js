@@ -289,6 +289,12 @@ window.BOE_SEARCH_SHARDS["kw"] = {
       "title18",
       "art-88",
       "Artículo 88. Definiciones."
+    ],
+    [
+      "BOE-A-2018-6998",
+      "title1",
+      "articulo-primero-modificacion-del-real-decreto-949-2001-de-3",
+      "Artículo primero. Modificación del Real Decreto 949/200"
     ]
   ]
 };

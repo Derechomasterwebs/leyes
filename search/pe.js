@@ -9339,6 +9339,48 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title3",
       "art-11",
       "Artículo 11. El Mando de Operaciones."
+    ],
+    [
+      "BOE-A-2018-16036",
+      "title2",
+      "art-23",
+      "Artículo 23. Utilización de agentes y delegación de la "
+    ],
+    [
+      "BOE-A-2018-14804",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2018-5616",
+      "title6",
+      "art-57",
+      "Artículo 57. Registro de sociedades profesionales."
+    ],
+    [
+      "BOE-A-2018-5616",
+      "title9",
+      "art-67",
+      "Artículo 67. Ventanilla única."
+    ],
+    [
+      "BOE-A-2018-4957",
+      "title4",
+      "art-71",
+      "Artículo 71. Ventanilla única. Funciones."
+    ],
+    [
+      "BOE-A-2018-2693",
+      "title6",
+      "art-25",
+      "Artículo 25. Registro de empresas fabricantes e importa"
+    ],
+    [
+      "BOE-A-2018-1831",
+      "title1",
+      "art-2",
+      "Artículo 2. Funciones."
     ]
   ],
   "persona": [
@@ -11595,6 +11637,24 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title1",
       "art-1",
       "Artículo 1. Naturaleza y finalidad de la AMCESFI."
+    ],
+    [
+      "BOE-A-2018-17769",
+      "title2",
+      "articulo-segundo-modificacion-de-la-ley-38-2015-de-29-de-sep",
+      "Artículo segundo. Modificación de la Ley 38/2015, de 29"
+    ],
+    [
+      "BOE-A-2018-12257",
+      "title5",
+      "art-21",
+      "Artículo 21. Factores para determinar la importancia de"
+    ],
+    [
+      "BOE-A-2018-7512",
+      "title4",
+      "art-18",
+      "Artículo 18. Infracciones de las normas de convivencia."
     ]
   ],
   "persistir": [
@@ -23117,6 +23177,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title2",
       "art-3-2",
       "Artículo 3. Adscripción del organismo autónomo."
+    ],
+    [
+      "BOE-A-2018-4753",
+      "title4",
+      "art-14",
+      "Artículo 14. Gestión compartida de servicios comunes."
     ]
   ],
   "periodos": [
@@ -29829,6 +29895,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title2",
       "art-7",
       "Artículo 7. Residuos que podrán admitirse en las distin"
+    ],
+    [
+      "BOE-A-2018-14804",
+      "title2",
+      "art-3",
+      "Artículo 3. Requisitos para el otorgamiento o la transm"
     ]
   ],
   "perjudicar": [
@@ -30581,6 +30653,24 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2018-16036",
+      "title2",
+      "art-19",
+      "Artículo 19. Capital y fondos propios."
+    ],
+    [
+      "BOE-A-2018-16036",
+      "title2",
+      "art-20",
+      "Artículo 20. Actividades."
+    ],
+    [
+      "BOE-A-2018-12131",
+      "title2",
+      "articulo-segundo-modificacion-de-la-ley-10-2010-de-28-de-abr",
+      "Artículo segundo. Modificación de la Ley 10/2010, de 28"
     ]
   ],
   "peligro": [
@@ -32367,6 +32457,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title1",
       "art-16",
       "Artículo 16. Régimen de contratación."
+    ],
+    [
+      "BOE-A-2018-17769",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-17-2001-de-7-de-dici",
+      "Artículo primero. Modificación de la Ley 17/2001, de 7 "
     ]
   ],
   "perturbar": [
@@ -33957,6 +34053,18 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title1",
       "art-13",
       "Artículo 13. Régimen sancionador."
+    ],
+    [
+      "BOE-A-2018-16036",
+      "title2",
+      "art-22",
+      "Artículo 22. Solicitud de ejercicio del derecho de esta"
+    ],
+    [
+      "BOE-A-2018-16041",
+      "title3",
+      "art-9",
+      "Artículo 9. Límites y optimización de dosis."
     ]
   ],
   "pendencias": [
@@ -42843,6 +42951,36 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title1",
       "art-19",
       "Artículo 19. Seguimiento y control."
+    ],
+    [
+      "BOE-A-2018-13185",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2018-13185",
+      "title1",
+      "art-2",
+      "Artículo 2. Adscripción."
+    ],
+    [
+      "BOE-A-2018-13185",
+      "title1",
+      "art-3",
+      "Artículo 3. Estructura y régimen de funcionamiento."
+    ],
+    [
+      "BOE-A-2018-13185",
+      "title1",
+      "art-4",
+      "Artículo 4. Composición y funciones del Pleno."
+    ],
+    [
+      "BOE-A-2018-6895",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "peculiaridades": [
@@ -45081,6 +45219,18 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title3",
       "art-44",
       "Artículo 44. Trato a las víctimas, testigos y colectivo"
+    ],
+    [
+      "BOE-A-2018-16036",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2018-4957",
+      "title3",
+      "art-16",
+      "Artículo 16. Votación."
     ]
   ],
   "personalizados": [
@@ -45275,6 +45425,24 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title2",
       "art-8",
       "Artículo 8. Obligaciones de los miembros y los socios d"
+    ],
+    [
+      "BOE-A-2018-17769",
+      "title2",
+      "articulo-segundo-modificacion-de-la-ley-38-2015-de-29-de-sep",
+      "Artículo segundo. Modificación de la Ley 38/2015, de 29"
+    ],
+    [
+      "BOE-A-2018-16036",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2018-16036",
+      "title4",
+      "art-42",
+      "Artículo 42. Obligaciones del proveedor de servicios de"
     ]
   ],
   "periodicidad": [
@@ -48379,6 +48547,66 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title4",
       "art-14",
       "Artículo 14. Procedimiento de admisión de residuos."
+    ],
+    [
+      "BOE-A-2018-9462",
+      "title1",
+      "art-4",
+      "Artículo 4. Presentación de la canal."
+    ],
+    [
+      "BOE-A-2018-9462",
+      "title1",
+      "art-5",
+      "Artículo 5. Pesaje, clasificación y marcado."
+    ],
+    [
+      "BOE-A-2018-9462",
+      "title1",
+      "art-6",
+      "Artículo 6. Peso de la canal."
+    ],
+    [
+      "BOE-A-2018-9462",
+      "title1",
+      "art-12",
+      "Artículo 12. Régimen sancionador en materia de clasific"
+    ],
+    [
+      "BOE-A-2018-9463",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2018-9463",
+      "title2",
+      "art-4",
+      "Artículo 4. Presentación de las canales."
+    ],
+    [
+      "BOE-A-2018-9463",
+      "title2",
+      "art-5",
+      "Artículo 5. Pesaje, clasificación y marcado."
+    ],
+    [
+      "BOE-A-2018-9463",
+      "title2",
+      "art-9",
+      "Artículo 9. Comunicación de la clasificación."
+    ],
+    [
+      "BOE-A-2018-9463",
+      "title5",
+      "art-19",
+      "Artículo 19. Controles."
+    ],
+    [
+      "BOE-A-2018-9463",
+      "title5",
+      "art-21",
+      "Artículo 21. Régimen sancionador en materia de clasific"
     ]
   ],
   "perfectamente": [
@@ -48663,6 +48891,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title3",
       "art-14",
       "Artículo 14. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2018-9463",
+      "title4",
+      "art-18",
+      "Artículo 18. Controles sobre el registro del precio com"
     ]
   ],
   "pequenas": [
@@ -53733,6 +53967,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title1",
       "art-4",
       "Artículo 4. Funciones."
+    ],
+    [
+      "BOE-A-2018-9463",
+      "title4",
+      "art-18",
+      "Artículo 18. Controles sobre el registro del precio com"
     ]
   ],
   "permanezcan": [
@@ -54527,6 +54767,24 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title1",
       "art-6",
       "Artículo 6. Condiciones de seguridad y habitabilidad pa"
+    ],
+    [
+      "BOE-A-2018-16041",
+      "title4",
+      "art-11",
+      "Artículo 11. Defensa en profundidad."
+    ],
+    [
+      "BOE-A-2018-12131",
+      "title1",
+      "articulo-primero-modificacion-del-texto-refundido-de-la-ley-",
+      "Artículo primero. Modificación del texto refundido de l"
+    ],
+    [
+      "BOE-A-2018-4957",
+      "title3",
+      "art-44",
+      "Artículo 44. Ámbito y competencia."
     ]
   ],
   "periodico": [
@@ -55533,6 +55791,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2019-3700",
+      "title3",
+      "art-12",
+      "Artículo 12. Derechos específicos en materia de investi"
     ]
   ],
   "persiguen": [
@@ -59919,6 +60183,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title3",
       "art-7",
       "Artículo 7. Disposiciones mínimas de seguridad y salud "
+    ],
+    [
+      "BOE-A-2018-7512",
+      "title5",
+      "art-29",
+      "Artículo 29. Reclamación de deudas contraídas con el In"
     ]
   ],
   "permanecera": [
@@ -60539,6 +60809,30 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title4",
       "art-7",
       "Artículo 7. Exclusión de instalaciones que emiten menos"
+    ],
+    [
+      "BOE-A-2018-16036",
+      "title2",
+      "art-18",
+      "Artículo 18. Revocación de la autorización de las entid"
+    ],
+    [
+      "BOE-A-2018-12131",
+      "title2",
+      "articulo-segundo-modificacion-de-la-ley-10-2010-de-28-de-abr",
+      "Artículo segundo. Modificación de la Ley 10/2010, de 28"
+    ],
+    [
+      "BOE-A-2018-6895",
+      "title2",
+      "art-5",
+      "Artículo 5. Situaciones especiales."
+    ],
+    [
+      "BOE-A-2018-6895",
+      "title3",
+      "art-8",
+      "Artículo 8. Desplazamientos de los guardias civiles."
     ]
   ],
   "pension": [
@@ -61995,6 +62289,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title2",
       "art-5",
       "Artículo 5. Pérdida de la distinción de honorario u hon"
+    ],
+    [
+      "BOE-A-2018-17769",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-17-2001-de-7-de-dici",
+      "Artículo primero. Modificación de la Ley 17/2001, de 7 "
     ]
   ],
   "percibido": [
@@ -64197,6 +64497,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title2",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2018-17769",
+      "title3",
+      "articulo-cuarto-modificacion-del-texto-refundido-de-la-ley-g",
+      "Artículo cuarto. Modificación del texto refundido de la"
     ]
   ],
   "perdiendose": [
@@ -66839,6 +67145,30 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title1",
       "art-2",
       "Artículo 2. Modificación del texto refundido de la Ley "
+    ],
+    [
+      "BOE-A-2018-17992",
+      "title1",
+      "art-1",
+      "Artículo 1. Normas sobre determinación y revalorización"
+    ],
+    [
+      "BOE-A-2018-16432",
+      "title1",
+      "art-6",
+      "Artículo 6. Mantenimiento del derecho."
+    ],
+    [
+      "BOE-A-2018-5616",
+      "title2",
+      "art-6",
+      "Artículo 6. Fines y funciones de los Colegios."
+    ],
+    [
+      "BOE-A-2018-4957",
+      "title3",
+      "art-40",
+      "Artículo 40. Recursos económicos."
     ]
   ],
   "percibidas": [
@@ -68985,6 +69315,18 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title2",
       "art-3",
       "Artículo 3. Subsidio por desempleo excepcional para per"
+    ],
+    [
+      "BOE-A-2018-16432",
+      "title1",
+      "art-6",
+      "Artículo 6. Mantenimiento del derecho."
+    ],
+    [
+      "BOE-A-2018-16036",
+      "title4",
+      "art-35",
+      "Artículo 35. Gastos y comisiones aplicables."
     ]
   ],
   "percibida": [
@@ -71183,6 +71525,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title1",
       "articulo-septimo-modificacion-de-la-ley-15-2015-de-2-de-juli",
       "Artículo séptimo. Modificación de la Ley 15/2015, de 2 "
+    ],
+    [
+      "BOE-A-2018-17769",
+      "title2",
+      "articulo-tercero-modificacion-de-la-ley-3-2013-de-4-de-junio",
+      "Artículo tercero. Modificación de la Ley 3/2013, de 4 d"
     ]
   ],
   "permaneceran": [
@@ -72015,6 +72363,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title6",
       "art-89",
       "Artículo 89. Reingreso desde situaciones que comportan "
+    ],
+    [
+      "BOE-A-2018-4957",
+      "title4",
+      "art-64",
+      "Artículo 64. Eficacia de los acuerdos."
     ]
   ],
   "perpetuacion": [
@@ -77389,6 +77743,18 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title1",
       "articulo-primero-modificacion-del-reglamento-de-armas-aproba",
       "Artículo primero. Modificación del Reglamento de Armas,"
+    ],
+    [
+      "BOE-A-2018-6895",
+      "title2",
+      "art-6",
+      "Artículo 6. Procedimiento para la autorización de la re"
+    ],
+    [
+      "BOE-A-2018-6895",
+      "title2",
+      "art-7",
+      "Artículo 7. Efectos de la autorización de residencia te"
     ]
   ],
   "persistente": [
@@ -79757,6 +80123,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title2",
       "art-7",
       "Artículo 7. Comprobación de la identidad y otras circun"
+    ],
+    [
+      "BOE-A-2018-11135",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-1-2004-de-28-",
+      "Artículo único. Modificación de la Ley Orgánica 1/2004,"
     ]
   ],
   "pertenecen": [
@@ -80485,6 +80857,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title3",
       "art-9",
       "Artículo 9. Derechos."
+    ],
+    [
+      "BOE-A-2018-3760",
+      "title3",
+      "art-35",
+      "Artículo 35. Concurso ordinario. Bases de la convocator"
     ]
   ],
   "peticiones": [
@@ -82079,6 +82457,48 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title1",
       "art-4",
       "Artículo 4. Ayudas a explotaciones agrícolas y ganadera"
+    ],
+    [
+      "BOE-A-2018-5616",
+      "title2",
+      "art-1",
+      "Artículo 1. Objeto, composición y naturaleza organizati"
+    ],
+    [
+      "BOE-A-2018-5616",
+      "title2",
+      "art-2",
+      "Artículo 2. Régimen jurídico."
+    ],
+    [
+      "BOE-A-2018-5616",
+      "title2",
+      "art-6",
+      "Artículo 6. Fines y funciones de los Colegios."
+    ],
+    [
+      "BOE-A-2018-5616",
+      "title3",
+      "art-7",
+      "Artículo 7. De la colegiación."
+    ],
+    [
+      "BOE-A-2018-5616",
+      "title6",
+      "art-56",
+      "Artículo 56. Sociedades profesionales."
+    ],
+    [
+      "BOE-A-2018-4957",
+      "title3",
+      "art-47",
+      "Artículo 47. Calificación de las infracciones."
+    ],
+    [
+      "BOE-A-2018-3171",
+      "title1",
+      "art-9",
+      "Artículo 9. Fondo Extraordinario de lucha contra la seq"
     ]
   ],
   "pecuniaria": [
@@ -83687,6 +84107,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title4",
       "art-35",
       "Artículo 35. Condicionalidad."
+    ],
+    [
+      "BOE-A-2018-12257",
+      "title7",
+      "art-38",
+      "Artículo 38. Graduación de la cuantía de las sanciones."
     ]
   ],
   "perfeccionan": [
@@ -84555,6 +84981,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title1",
       "articulo-segundo-modificacion-del-codigo-civil",
       "Artículo segundo. Modificación del Código Civil."
+    ],
+    [
+      "BOE-A-2018-14806",
+      "title1",
+      "art-1",
+      "Artículo 1. Subsidio de movilidad y compensación por ga"
     ]
   ],
   "pervivencia": [
@@ -84721,6 +85153,18 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title4",
       "art-35",
       "Artículo 35. Seguimiento de los programas de apoyo."
+    ],
+    [
+      "BOE-A-2018-7512",
+      "title4",
+      "art-22",
+      "Artículo 22. Órgano competente."
+    ],
+    [
+      "BOE-A-2018-7512",
+      "title4",
+      "art-23",
+      "Artículo 23. Inicio del procedimiento y medidas provisi"
     ]
   ],
   "perseguir": [
@@ -84993,6 +85437,18 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title11",
       "art-90",
       "Artículo 90. Funciones."
+    ],
+    [
+      "BOE-A-2018-16036",
+      "title2",
+      "art-27",
+      "Artículo 27. Información y secreto profesional."
+    ],
+    [
+      "BOE-A-2018-4957",
+      "title3",
+      "art-7",
+      "Artículo 7. Enumeración."
     ]
   ],
   "percibe": [
@@ -85267,6 +85723,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title4",
       "art-22",
       "Artículo 22. Garantías de protección de los titulares d"
+    ],
+    [
+      "BOE-A-2018-14804",
+      "title6",
+      "art-18",
+      "Artículo 18. Planes anuales de supervisión."
     ]
   ],
   "pertenecido": [
@@ -86100,6 +86562,48 @@ window.BOE_SEARCH_SHARDS["pe"] = {
     ],
     [
       "BOE-A-2019-10359",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2018-16036",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2018-16036",
+      "title4",
+      "art-38",
+      "Artículo 38. Normas de acceso a la cuenta de pago en ca"
+    ],
+    [
+      "BOE-A-2018-16036",
+      "title4",
+      "art-39",
+      "Artículo 39. Normas de acceso a la información sobre cu"
+    ],
+    [
+      "BOE-A-2018-16036",
+      "title4",
+      "art-41",
+      "Artículo 41. Obligaciones del usuario de servicios de p"
+    ],
+    [
+      "BOE-A-2018-16036",
+      "title4",
+      "art-42",
+      "Artículo 42. Obligaciones del proveedor de servicios de"
+    ],
+    [
+      "BOE-A-2018-16036",
+      "title4",
+      "art-68",
+      "Artículo 68. Autenticación."
+    ],
+    [
+      "BOE-A-2018-10941",
       "title1",
       "art-1",
       "Artículo 1. Objeto."
@@ -88885,6 +89389,24 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title1",
       "art-3",
       "Artículo 3. Arrastre de cuota de emisiones en el period"
+    ],
+    [
+      "BOE-A-2018-17769",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-17-2001-de-7-de-dici",
+      "Artículo primero. Modificación de la Ley 17/2001, de 7 "
+    ],
+    [
+      "BOE-A-2018-16674",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-21-2013-de-9-de-diciem",
+      "Artículo único. Modificación de la Ley 21/2013, de 9 de"
+    ],
+    [
+      "BOE-A-2018-3171",
+      "title1",
+      "art-5",
+      "Artículo 5. Actuaciones en relación con la Política Agr"
     ]
   ],
   "persecucion": [
@@ -89463,6 +89985,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title1",
       "articulo-primero-modificacion-del-reglamento-de-armas-aproba",
       "Artículo primero. Modificación del Reglamento de Armas,"
+    ],
+    [
+      "BOE-A-2018-12257",
+      "title1",
+      "art-5",
+      "Artículo 5. Salvaguarda de funciones estatales esencial"
     ]
   ],
   "pena": [
@@ -90817,6 +91345,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title2",
       "art-31",
       "Artículo 31. Modificación de la resolución de concesión"
+    ],
+    [
+      "BOE-A-2018-16674",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-21-2013-de-9-de-diciem",
+      "Artículo único. Modificación de la Ley 21/2013, de 9 de"
     ]
   ],
   "pediatrica": [
@@ -94171,6 +94705,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title5",
       "art-16",
       "Artículo 16. Expediente previo."
+    ],
+    [
+      "BOE-A-2018-11135",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-1-2004-de-28-",
+      "Artículo único. Modificación de la Ley Orgánica 1/2004,"
     ]
   ],
   "pequena": [
@@ -95547,6 +96087,18 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title1",
       "art-11",
       "Artículo 11. Medidas para la promoción del reciclado de"
+    ],
+    [
+      "BOE-A-2018-17990",
+      "title1",
+      "articulo-segundo-modificacion-de-la-ley-37-1992-de-28-de-dic",
+      "Artículo segundo. Modificación de la Ley 37/1992, de 28"
+    ],
+    [
+      "BOE-A-2018-7512",
+      "title4",
+      "art-18",
+      "Artículo 18. Infracciones de las normas de convivencia."
     ]
   ],
   "penitenciario": [
@@ -99503,6 +100055,42 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title2",
       "art-5",
       "Artículo 5. Precios de la energía eléctrica, de los gas"
+    ],
+    [
+      "BOE-A-2018-16674",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-21-2013-de-9-de-diciem",
+      "Artículo único. Modificación de la Ley 21/2013, de 9 de"
+    ],
+    [
+      "BOE-A-2018-14804",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2018-14804",
+      "title3",
+      "art-11",
+      "Artículo 11. Comunicación de operaciones en pozos."
+    ],
+    [
+      "BOE-A-2018-14804",
+      "title6",
+      "art-19",
+      "Artículo 19. Intercambio de información y transparencia"
+    ],
+    [
+      "BOE-A-2018-14804",
+      "title6",
+      "art-23",
+      "Artículo 23. Cooperación en materia de seguridad en el "
+    ],
+    [
+      "BOE-A-2018-8503",
+      "title1",
+      "art-4",
+      "Artículo 4. Escenario macroeconómico más probable o más"
     ]
   ],
   "perseguido": [
@@ -100431,6 +101019,18 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-12-2013-de-2-de-agos",
       "Artículo primero. Modificación de la Ley 12/2013, de 2 "
+    ],
+    [
+      "BOE-A-2018-16036",
+      "title2",
+      "art-19",
+      "Artículo 19. Capital y fondos propios."
+    ],
+    [
+      "BOE-A-2018-16036",
+      "title2",
+      "art-20",
+      "Artículo 20. Actividades."
     ]
   ],
   "persistieran": [
@@ -101157,6 +101757,24 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title1",
       "art-10",
       "Artículo 10. Requisitos adicionales en comarcas o unida"
+    ],
+    [
+      "BOE-A-2018-17769",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-17-2001-de-7-de-dici",
+      "Artículo primero. Modificación de la Ley 17/2001, de 7 "
+    ],
+    [
+      "BOE-A-2018-16791",
+      "title1",
+      "art-5",
+      "Artículo 5. Obligaciones de los beneficiarios de ayudas"
+    ],
+    [
+      "BOE-A-2018-16036",
+      "title4",
+      "art-64",
+      "Artículo 64. Ausencia de responsabilidad cuando concurr"
     ]
   ],
   "persiste": [
@@ -102111,6 +102729,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title1",
       "art-18",
       "Artículo 18. Incumplimientos, penalizaciones y reintegr"
+    ],
+    [
+      "BOE-A-2018-6998",
+      "title1",
+      "articulo-segundo-modificacion-del-real-decreto-1434-2002-de-",
+      "Artículo segundo. Modificación del Real Decreto 1434/20"
     ]
   ],
   "penalizacion": [
@@ -102803,6 +103427,18 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title1",
       "art-18",
       "Artículo 18. Incumplimientos, penalizaciones y reintegr"
+    ],
+    [
+      "BOE-A-2018-17769",
+      "title3",
+      "articulo-cuarto-modificacion-del-texto-refundido-de-la-ley-g",
+      "Artículo cuarto. Modificación del texto refundido de la"
+    ],
+    [
+      "BOE-A-2018-6998",
+      "title1",
+      "articulo-primero-modificacion-del-real-decreto-949-2001-de-3",
+      "Artículo primero. Modificación del Real Decreto 949/200"
     ]
   ],
   "peor": [
@@ -103545,6 +104181,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title1",
       "art-15",
       "Artículo 15. Modificación de la resolución."
+    ],
+    [
+      "BOE-A-2018-17769",
+      "title2",
+      "articulo-segundo-modificacion-de-la-ley-38-2015-de-29-de-sep",
+      "Artículo segundo. Modificación de la Ley 38/2015, de 29"
     ]
   ],
   "perseguidos": [
@@ -105291,6 +105933,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title3",
       "art-33",
       "Artículo 33. Permuta de bienes y derechos."
+    ],
+    [
+      "BOE-A-2018-3760",
+      "title3",
+      "art-27",
+      "Artículo 27. Sistemas de provisión."
     ]
   ],
   "penalidades": [
@@ -105835,6 +106483,24 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title2",
       "art-6",
       "Artículo 6. El complemento de productividad."
+    ],
+    [
+      "BOE-A-2018-7512",
+      "title4",
+      "art-18",
+      "Artículo 18. Infracciones de las normas de convivencia."
+    ],
+    [
+      "BOE-A-2018-7512",
+      "title4",
+      "art-22",
+      "Artículo 22. Órgano competente."
+    ],
+    [
+      "BOE-A-2018-7512",
+      "title4",
+      "art-23",
+      "Artículo 23. Inicio del procedimiento y medidas provisi"
     ]
   ],
   "persiga": [
@@ -106059,6 +106725,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2018-12257",
+      "title5",
+      "art-30",
+      "Artículo 30. Autorización para la cesión de datos perso"
     ]
   ],
   "perfeccion": [
@@ -106445,6 +107117,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title3",
       "art-34",
       "Artículo 34. Medidas en materia de contratación pública"
+    ],
+    [
+      "BOE-A-2018-12131",
+      "title3",
+      "articulo-tercero-modificacion-de-la-ley-14-2013-de-27-de-sep",
+      "Artículo tercero. Modificación de la Ley 14/2013, de 27"
     ]
   ],
   "perjudicando": [
@@ -109137,6 +109815,42 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title3",
       "art-5",
       "Artículo 5. Solicitud de exclusión del régimen de comer"
+    ],
+    [
+      "BOE-A-2018-4748",
+      "title2",
+      "art-6",
+      "Artículo 6. Relación de cualificaciones y unidades de c"
+    ],
+    [
+      "BOE-A-2018-4748",
+      "title2",
+      "art-8",
+      "Artículo 8. Prospectiva del título en el sector o secto"
+    ],
+    [
+      "BOE-A-2018-4748",
+      "title3",
+      "art-9",
+      "Artículo 9. Objetivos generales."
+    ],
+    [
+      "BOE-A-2018-4748",
+      "title3",
+      "art-10",
+      "Artículo 10. Módulos profesionales."
+    ],
+    [
+      "BOE-A-2018-4748",
+      "title4",
+      "art-14",
+      "Artículo 14. Convalidaciones y exenciones."
+    ],
+    [
+      "BOE-A-2018-3171",
+      "title1",
+      "art-8",
+      "Artículo 8. Préstamos de mediación del ICO."
     ]
   ],
   "perfeccione": [
@@ -109429,6 +110143,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title4",
       "art-30",
       "Artículo 30. Ámbito."
+    ],
+    [
+      "BOE-A-2018-3760",
+      "title3",
+      "art-22",
+      "Artículo 22. Primer destino."
     ]
   ],
   "pesada": [
@@ -109479,6 +110199,36 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title4",
       "art-14",
       "Artículo 14. Procedimiento de admisión de residuos."
+    ],
+    [
+      "BOE-A-2018-9462",
+      "title1",
+      "art-5",
+      "Artículo 5. Pesaje, clasificación y marcado."
+    ],
+    [
+      "BOE-A-2018-9462",
+      "title1",
+      "art-8",
+      "Artículo 8. Comunicación de los resultados de clasifica"
+    ],
+    [
+      "BOE-A-2018-9462",
+      "title1",
+      "art-9",
+      "Artículo 9. Controles sobre el terreno."
+    ],
+    [
+      "BOE-A-2018-9463",
+      "title2",
+      "art-5",
+      "Artículo 5. Pesaje, clasificación y marcado."
+    ],
+    [
+      "BOE-A-2018-9463",
+      "title5",
+      "art-19",
+      "Artículo 19. Controles."
     ]
   ],
   "perduracion": [
@@ -110653,6 +111403,18 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title3",
       "art-13",
       "Artículo 13. Actuaciones subvencionables."
+    ],
+    [
+      "BOE-A-2018-4748",
+      "title2",
+      "art-4",
+      "Artículo 4. Competencia general."
+    ],
+    [
+      "BOE-A-2018-4748",
+      "title2",
+      "art-5",
+      "Artículo 5. Competencias profesionales, personales y so"
     ]
   ],
   "personandose": [
@@ -110697,6 +111459,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title4",
       "art-37",
       "Artículo 37. Ejercicio de la acción civil."
+    ],
+    [
+      "BOE-A-2018-3760",
+      "title5",
+      "art-67",
+      "Artículo 67. Trámites especiales para el ejercicio de l"
     ]
   ],
   "periciales": [
@@ -111433,6 +112201,24 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title1",
       "art-6",
       "Artículo 6. Características y descripción del pasaporte"
+    ],
+    [
+      "BOE-A-2018-14804",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2018-14804",
+      "title3",
+      "art-11",
+      "Artículo 11. Comunicación de operaciones en pozos."
+    ],
+    [
+      "BOE-A-2018-9034",
+      "title1",
+      "art-2",
+      "Artículo 2. Régimen de protección preventiva."
     ]
   ],
   "perfumes": [
@@ -112469,6 +113255,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title1",
       "art-3",
       "Artículo 3. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2018-6998",
+      "title1",
+      "articulo-primero-modificacion-del-real-decreto-949-2001-de-3",
+      "Artículo primero. Modificación del Real Decreto 949/200"
     ]
   ],
   "permanecido": [
@@ -113197,6 +113989,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title1",
       "art-4",
       "Artículo 4. Modificación del texto refundido de la Ley "
+    ],
+    [
+      "BOE-A-2018-17988",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-6-1985-de-1-d",
+      "Artículo único. Modificación de la Ley Orgánica 6/1985,"
     ]
   ],
   "perfeccionando": [
@@ -113875,6 +114673,36 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title3",
       "art-5",
       "Artículo 5. Solicitud de exclusión del régimen de comer"
+    ],
+    [
+      "BOE-A-2018-4748",
+      "title2",
+      "art-5",
+      "Artículo 5. Competencias profesionales, personales y so"
+    ],
+    [
+      "BOE-A-2018-4748",
+      "title2",
+      "art-6",
+      "Artículo 6. Relación de cualificaciones y unidades de c"
+    ],
+    [
+      "BOE-A-2018-4748",
+      "title2",
+      "art-7",
+      "Artículo 7. Entorno profesional."
+    ],
+    [
+      "BOE-A-2018-4748",
+      "title2",
+      "art-8",
+      "Artículo 8. Prospectiva del título en el sector o secto"
+    ],
+    [
+      "BOE-A-2018-4748",
+      "title3",
+      "art-9",
+      "Artículo 9. Objetivos generales."
     ]
   ],
   "perturbaciones": [
@@ -114357,6 +115185,18 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title4",
       "art-11",
       "Artículo 11. Reparación de ecosistemas dañados."
+    ],
+    [
+      "BOE-A-2018-16674",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-21-2013-de-9-de-diciem",
+      "Artículo único. Modificación de la Ley 21/2013, de 9 de"
+    ],
+    [
+      "BOE-A-2018-8503",
+      "title1",
+      "art-7",
+      "Artículo 7. Incidencia macroeconómica y presupuestaria "
     ]
   ],
   "peligrosidad": [
@@ -115241,6 +116081,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title2",
       "art-7",
       "Artículo 7. Residuos que podrán admitirse en las distin"
+    ],
+    [
+      "BOE-A-2018-16674",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-21-2013-de-9-de-diciem",
+      "Artículo único. Modificación de la Ley 21/2013, de 9 de"
     ]
   ],
   "penosidad": [
@@ -115533,6 +116379,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title4",
       "art-62",
       "Artículo 62. Examen de las oposiciones."
+    ],
+    [
+      "BOE-A-2018-6895",
+      "title2",
+      "art-6",
+      "Artículo 6. Procedimiento para la autorización de la re"
     ]
   ],
   "perjudicada": [
@@ -115745,6 +116597,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title3",
       "art-8",
       "Artículo 8. Particularidades del procedimiento."
+    ],
+    [
+      "BOE-A-2018-17769",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-17-2001-de-7-de-dici",
+      "Artículo primero. Modificación de la Ley 17/2001, de 7 "
     ]
   ],
   "permanencias": [
@@ -116267,6 +117125,18 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title3",
       "articulo-septimo-modificacion-de-la-ley-11-2015-de-18-de-jun",
       "Artículo séptimo. Modificación de la Ley 11/2015, de 18"
+    ],
+    [
+      "BOE-A-2018-15237",
+      "title1",
+      "art-2",
+      "Artículo 2. Funciones."
+    ],
+    [
+      "BOE-A-2018-4748",
+      "title2",
+      "art-8",
+      "Artículo 8. Prospectiva del título en el sector o secto"
     ]
   ],
   "pertinencia": [
@@ -119179,6 +120049,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title5",
       "art-71",
       "Artículo 71. Cese."
+    ],
+    [
+      "BOE-A-2018-17769",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-17-2001-de-7-de-dici",
+      "Artículo primero. Modificación de la Ley 17/2001, de 7 "
     ]
   ],
   "percibo": [
@@ -119751,6 +120627,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title2",
       "art-6",
       "Artículo 6. Prestación extraordinaria de cese de activi"
+    ],
+    [
+      "BOE-A-2018-16432",
+      "title1",
+      "art-8",
+      "Artículo 8. Obligación de comunicación."
     ]
   ],
   "perseguida": [
@@ -121199,6 +122081,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title4",
       "art-15",
       "Artículo 15. Herramientas macroprudenciales."
+    ],
+    [
+      "BOE-A-2018-3760",
+      "title3",
+      "art-27",
+      "Artículo 27. Sistemas de provisión."
     ]
   ],
   "perciben": [
@@ -122709,6 +123597,18 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2018-9030",
+      "title5",
+      "art-16",
+      "Artículo 16. Medios de pago y cuentas pagadoras."
+    ],
+    [
+      "BOE-A-2018-9030",
+      "title5",
+      "art-19",
+      "Artículo 19. Materialización del pago."
     ]
   ],
   "permitieran": [
@@ -123477,6 +124377,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title4",
       "art-23",
       "Artículo 23. Liquidación de la energía de subasta."
+    ],
+    [
+      "BOE-A-2018-10651",
+      "title1",
+      "articulo-unico-incremento-de-la-cuantia-de-la-bonificacion-a",
+      "Artículo único. Incremento de la cuantía de la bonifica"
     ]
   ],
   "perjudiciales": [
@@ -124127,6 +125033,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title3",
       "art-14",
       "Artículo 14. Publicidad de opiniones, alertas y recomen"
+    ],
+    [
+      "BOE-A-2018-16674",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-21-2013-de-9-de-diciem",
+      "Artículo único. Modificación de la Ley 21/2013, de 9 de"
     ]
   ],
   "perpetue": [
@@ -124457,6 +125369,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title1",
       "art-13",
       "Artículo 13. Régimen sancionador."
+    ],
+    [
+      "BOE-A-2018-12257",
+      "title6",
+      "art-33",
+      "Artículo 33. Supervisión de los proveedores de servicio"
     ]
   ],
   "pecuniario": [
@@ -126455,6 +127373,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title4",
       "art-22",
       "Artículo 22. Complementos económicos para las pensiones"
+    ],
+    [
+      "BOE-A-2018-17992",
+      "title1",
+      "art-1",
+      "Artículo 1. Normas sobre determinación y revalorización"
     ]
   ],
   "perfecta": [
@@ -127361,6 +128285,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title3",
       "art-11",
       "Artículo 11. Compensaciones al transporte aéreo y marít"
+    ],
+    [
+      "BOE-A-2018-10941",
+      "title2",
+      "art-6",
+      "Artículo 6. Cuantías adicionales."
     ]
   ],
   "peninsular": [
@@ -127807,6 +128737,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title2",
       "art-5",
       "Artículo 5. Precios de la energía eléctrica, de los gas"
+    ],
+    [
+      "BOE-A-2018-10651",
+      "title1",
+      "articulo-unico-incremento-de-la-cuantia-de-la-bonificacion-a",
+      "Artículo único. Incremento de la cuantía de la bonifica"
     ]
   ],
   "pedagogico": [
@@ -128175,6 +129111,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2018-4753",
+      "title5",
+      "art-29",
+      "Artículo 29. Inspecciones Provinciales de Trabajo y Seg"
     ]
   ],
   "permeabilidad": [
@@ -129727,6 +130669,18 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title4",
       "art-20",
       "Artículo 20. Reglas para la revalorización de las pensi"
+    ],
+    [
+      "BOE-A-2018-17992",
+      "title1",
+      "art-2",
+      "Artículo 2. Mantenimiento del poder adquisitivo de las "
+    ],
+    [
+      "BOE-A-2018-16432",
+      "title1",
+      "art-6",
+      "Artículo 6. Mantenimiento del derecho."
     ]
   ],
   "percibiendolos": [
@@ -130447,6 +131401,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title4",
       "art-22",
       "Artículo 22. Ámbito del secreto profesional."
+    ],
+    [
+      "BOE-A-2018-16041",
+      "title4",
+      "art-13",
+      "Artículo 13. Revisión periódica de la seguridad."
     ]
   ],
   "percebeiros": [
@@ -132521,6 +133481,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title12",
       "art-63",
       "Artículo 63. Relaciones con otros colegiados y colegiad"
+    ],
+    [
+      "BOE-A-2018-11135",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-1-2004-de-28-",
+      "Artículo único. Modificación de la Ley Orgánica 1/2004,"
     ]
   ],
   "personare": [
@@ -133115,6 +134081,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title31",
       "art-1560",
       "Artículo 1560."
+    ],
+    [
+      "BOE-A-2018-12257",
+      "title7",
+      "art-36",
+      "Artículo 36. Infracciones."
     ]
   ],
   "pedirla": [
@@ -134273,6 +135245,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title3",
       "art-7",
       "Artículo 7. Estudios comprendidos."
+    ],
+    [
+      "BOE-A-2018-10941",
+      "title3",
+      "art-7",
+      "Artículo 7. Estudios comprendidos."
     ]
   ],
   "perteneceran": [
@@ -135161,6 +136139,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title1",
       "articulo-tercero-modificacion-del-texto-refundido-de-la-ley-",
       "Artículo tercero. Modificación del Texto Refundido de l"
+    ],
+    [
+      "BOE-A-2018-12131",
+      "title2",
+      "articulo-segundo-modificacion-de-la-ley-10-2010-de-28-de-abr",
+      "Artículo segundo. Modificación de la Ley 10/2010, de 28"
     ]
   ],
   "peluquerias": [
@@ -136029,6 +137013,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title2",
       "art-5",
       "Artículo 5. Derecho a la intimidad y a la vida privada."
+    ],
+    [
+      "BOE-A-2018-14747",
+      "title1",
+      "articulo-unico-consideracion-como-genero-prohibido-de-determ",
+      "Artículo único. Consideración como género prohibido de "
     ]
   ],
   "perfecto": [
@@ -137169,6 +138159,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title9",
       "art-25-5",
       "Artículo 25. Dotaciones de agua para el abastecimiento "
+    ],
+    [
+      "BOE-A-2018-17769",
+      "title3",
+      "articulo-cuarto-modificacion-del-texto-refundido-de-la-ley-g",
+      "Artículo cuarto. Modificación del texto refundido de la"
     ]
   ],
   "personase": [
@@ -137609,6 +138605,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2018-6651",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "peritajes": [
@@ -137821,6 +138823,18 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title3",
       "art-20",
       "Artículo 20. Seguimiento sobre los desechos pescados de"
+    ],
+    [
+      "BOE-A-2018-4748",
+      "title2",
+      "art-5",
+      "Artículo 5. Competencias profesionales, personales y so"
+    ],
+    [
+      "BOE-A-2018-4748",
+      "title3",
+      "art-9",
+      "Artículo 9. Objetivos generales."
     ]
   ],
   "pekan": [
@@ -140713,6 +141727,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title8",
       "art-88",
       "Artículo 88."
+    ],
+    [
+      "BOE-A-2018-17992",
+      "title1",
+      "art-5",
+      "Artículo 5. Cotización en el Sistema Especial para Trab"
     ]
   ],
   "peluqueria": [
@@ -141175,6 +142195,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title5",
       "art-348",
       "Artículo 348."
+    ],
+    [
+      "BOE-A-2018-9462",
+      "title1",
+      "art-4",
+      "Artículo 4. Presentación de la canal."
     ]
   ],
   "pesarse": [
@@ -141273,6 +142299,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title2",
       "art-42",
       "Artículo 42. Obligaciones de los sistemas de responsabi"
+    ],
+    [
+      "BOE-A-2018-9463",
+      "title2",
+      "art-5",
+      "Artículo 5. Pesaje, clasificación y marcado."
     ]
   ],
   "pesando": [
@@ -142267,6 +143299,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title4",
       "art-14",
       "Artículo 14. Derechos."
+    ],
+    [
+      "BOE-A-2018-5616",
+      "title2",
+      "art-6",
+      "Artículo 6. Fines y funciones de los Colegios."
     ]
   ],
   "penedes": [
@@ -144379,6 +145417,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title7",
       "art-29",
       "Artículo 29. Condecoraciones."
+    ],
+    [
+      "BOE-A-2018-9463",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "pelvica": [
@@ -144801,6 +145845,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title2",
       "art-5",
       "Artículo 5. Excepciones y adaptaciones en pequeños mata"
+    ],
+    [
+      "BOE-A-2018-9462",
+      "title1",
+      "art-4",
+      "Artículo 4. Presentación de la canal."
     ]
   ],
   "perineumonia": [
@@ -146365,6 +147415,30 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title4",
       "art-11",
       "Artículo 11. Reparación de ecosistemas dañados."
+    ],
+    [
+      "BOE-A-2018-12257",
+      "title2",
+      "art-6",
+      "Artículo 6. Identificación de servicios esenciales y de"
+    ],
+    [
+      "BOE-A-2018-12257",
+      "title5",
+      "art-19",
+      "Artículo 19. Obligación de notificar."
+    ],
+    [
+      "BOE-A-2018-12257",
+      "title5",
+      "art-25",
+      "Artículo 25. Tramitación de incidentes con impacto tran"
+    ],
+    [
+      "BOE-A-2018-12257",
+      "title7",
+      "art-36",
+      "Artículo 36. Infracciones."
     ]
   ],
   "pelotas": [
@@ -147457,6 +148531,20 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title1",
       "art-16",
       "Artículo 16. Equipos."
+    ]
+  ],
+  "pesajes": [
+    [
+      "BOE-A-2018-9462",
+      "title1",
+      "art-5",
+      "Artículo 5. Pesaje, clasificación y marcado."
+    ],
+    [
+      "BOE-A-2018-9463",
+      "title2",
+      "art-5",
+      "Artículo 5. Pesaje, clasificación y marcado."
     ]
   ]
 };

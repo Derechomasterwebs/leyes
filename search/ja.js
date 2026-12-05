@@ -1471,6 +1471,18 @@ window.BOE_SEARCH_SHARDS["ja"] = {
       "title2",
       "art-79",
       "Artículo 79. Contenido de la prestación."
+    ],
+    [
+      "BOE-A-2018-2693",
+      "title6",
+      "art-18",
+      "Artículo 18. Declaración responsable de actividades de "
+    ],
+    [
+      "BOE-A-2018-2693",
+      "title6",
+      "art-27",
+      "Artículo 27. Establecimientos fraccionadores."
     ]
   ],
   "jauria": [
@@ -1833,6 +1845,14 @@ window.BOE_SEARCH_SHARDS["ja"] = {
       "title1",
       "art-7",
       "Artículo 7. Justificación de las operaciones de limpiez"
+    ]
+  ],
+  "jabugo": [
+    [
+      "BOE-A-2018-9462",
+      "title1",
+      "art-3",
+      "Artículo 3. Clasificación obligatoria de canales y exce"
     ]
   ]
 };

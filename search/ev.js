@@ -5899,6 +5899,24 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title2",
       "art-12",
       "Artículo 12. Requisitos de la solicitud."
+    ],
+    [
+      "BOE-A-2018-16674",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-21-2013-de-9-de-diciem",
+      "Artículo único. Modificación de la Ley 21/2013, de 9 de"
+    ],
+    [
+      "BOE-A-2018-16036",
+      "title2",
+      "art-12",
+      "Artículo 12. Denegación de la autorización."
+    ],
+    [
+      "BOE-A-2018-4957",
+      "title3",
+      "art-23",
+      "Artículo 23. Bajas."
     ]
   ],
   "eventos": [
@@ -10847,6 +10865,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title1",
       "art-3",
       "Artículo 3. Principios generales de evaluación de certi"
+    ],
+    [
+      "BOE-A-2018-7512",
+      "title3",
+      "art-16",
+      "Artículo 16. Incumplimientos y efectos."
     ]
   ],
   "evaluativo": [
@@ -13023,6 +13047,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title1",
       "art-3",
       "Artículo 3. Principios generales de evaluación de certi"
+    ],
+    [
+      "BOE-A-2018-17769",
+      "title2",
+      "articulo-segundo-modificacion-de-la-ley-38-2015-de-29-de-sep",
+      "Artículo segundo. Modificación de la Ley 38/2015, de 29"
     ]
   ],
   "evaluaciones": [
@@ -14667,6 +14697,18 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title1",
       "art-5",
       "Artículo 5. Elaboración de pruebas de certificación."
+    ],
+    [
+      "BOE-A-2018-16674",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-21-2013-de-9-de-diciem",
+      "Artículo único. Modificación de la Ley 21/2013, de 9 de"
+    ],
+    [
+      "BOE-A-2018-12257",
+      "title2",
+      "art-6",
+      "Artículo 6. Identificación de servicios esenciales y de"
     ]
   ],
   "evita": [
@@ -15071,6 +15113,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title8",
       "art-6-8",
       "Artículo 6. Inspecciones periódicas."
+    ],
+    [
+      "BOE-A-2018-16674",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-21-2013-de-9-de-diciem",
+      "Artículo único. Modificación de la Ley 21/2013, de 9 de"
     ]
   ],
   "evacuar": [
@@ -15663,6 +15711,18 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title1",
       "art-8",
       "Artículo 8. Publicación de resultados y procedimientos "
+    ],
+    [
+      "BOE-A-2018-9463",
+      "title2",
+      "art-8",
+      "Artículo 8. Autorización de métodos de clasificación au"
+    ],
+    [
+      "BOE-A-2018-7512",
+      "title3",
+      "art-15",
+      "Artículo 15. Revisión de la evaluación."
     ]
   ],
   "evaluables": [
@@ -16463,6 +16523,18 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title1",
       "art-8",
       "Artículo 8. Medidas adicionales y acciones reforzadas."
+    ],
+    [
+      "BOE-A-2018-17769",
+      "title3",
+      "articulo-cuarto-modificacion-del-texto-refundido-de-la-ley-g",
+      "Artículo cuarto. Modificación del texto refundido de la"
+    ],
+    [
+      "BOE-A-2018-16036",
+      "title4",
+      "art-34",
+      "Artículo 34. Ámbito de aplicación y excepciones."
     ]
   ],
   "evaporada": [
@@ -17193,6 +17265,18 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title3",
       "art-7",
       "Artículo 7. Normas comunes de las evaluaciones para det"
+    ],
+    [
+      "BOE-A-2018-7512",
+      "title3",
+      "art-14",
+      "Artículo 14. Derechos y obligaciones de los alumnos."
+    ],
+    [
+      "BOE-A-2018-7512",
+      "title3",
+      "art-15",
+      "Artículo 15. Revisión de la evaluación."
     ]
   ],
   "evitarla": [
@@ -17947,6 +18031,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title2",
       "art-10",
       "Artículo 10. Existencia de líneas de defensa."
+    ],
+    [
+      "BOE-A-2018-17769",
+      "title3",
+      "articulo-cuarto-modificacion-del-texto-refundido-de-la-ley-g",
+      "Artículo cuarto. Modificación del texto refundido de la"
     ]
   ],
   "evaluarle": [
@@ -18131,6 +18221,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title1",
       "articulo-sexto-modificacion-del-texto-refundido-de-la-ley-de",
       "Artículo sexto. Modificación del Texto Refundido de la "
+    ],
+    [
+      "BOE-A-2018-16674",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-21-2013-de-9-de-diciem",
+      "Artículo único. Modificación de la Ley 21/2013, de 9 de"
     ]
   ],
   "evangelicas": [
@@ -18519,6 +18615,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title1",
       "art-3",
       "Artículo 3. Licencia de mecánico de a bordo."
+    ],
+    [
+      "BOE-A-2018-7512",
+      "title3",
+      "art-15",
+      "Artículo 15. Revisión de la evaluación."
     ]
   ],
   "evitable": [
@@ -19131,6 +19233,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title3",
       "art-5",
       "Artículo 5. Funciones."
+    ],
+    [
+      "BOE-A-2018-16041",
+      "title2",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "evidencien": [
@@ -19427,6 +19535,18 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title5",
       "art-26",
       "Artículo 26. De las funciones de la Junta Directiva."
+    ],
+    [
+      "BOE-A-2018-16791",
+      "title1",
+      "art-3",
+      "Artículo 3. Redes de distribución de energía eléctrica "
+    ],
+    [
+      "BOE-A-2018-14804",
+      "title2",
+      "art-4",
+      "Artículo 4. Garantía de responsabilidad medioambiental."
     ]
   ],
   "evacuen": [
@@ -20079,6 +20199,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title4",
       "art-30",
       "Artículo 30. Enseñanza de formación."
+    ],
+    [
+      "BOE-A-2018-17769",
+      "title2",
+      "articulo-segundo-modificacion-de-la-ley-38-2015-de-29-de-sep",
+      "Artículo segundo. Modificación de la Ley 38/2015, de 29"
     ]
   ],
   "evaluarlos": [
@@ -20431,6 +20557,18 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title6",
       "art-2-6",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2018-16041",
+      "title4",
+      "art-15",
+      "Artículo 15. Seguimiento de las condiciones del emplaza"
+    ],
+    [
+      "BOE-A-2018-12257",
+      "title2",
+      "art-6",
+      "Artículo 6. Identificación de servicios esenciales y de"
     ]
   ],
   "evacue": [
@@ -21365,6 +21503,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title1",
       "art-14",
       "Artículo 14. Exposiciones accidentales y no intencionad"
+    ],
+    [
+      "BOE-A-2018-16041",
+      "title4",
+      "art-20",
+      "Artículo 20. Sucesos internos."
     ]
   ],
   "evacuada": [
@@ -21565,6 +21709,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title3",
       "art-6",
       "Artículo 6. Tramitación de la convocatoria."
+    ],
+    [
+      "BOE-A-2018-16041",
+      "title2",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "evitarlas": [
@@ -21629,6 +21779,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2018-3171",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y finalidad."
     ]
   ],
   "evidentemente": [
@@ -21815,6 +21971,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title2",
       "art-4",
       "Artículo 4. El Jefe de Estado Mayor de la Defensa."
+    ],
+    [
+      "BOE-A-2018-16674",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-21-2013-de-9-de-diciem",
+      "Artículo único. Modificación de la Ley 21/2013, de 9 de"
     ]
   ],
   "evisceracion": [
@@ -22915,6 +23077,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title8",
       "art-51",
       "Artículo 51. Sustitución de las medidas."
+    ],
+    [
+      "BOE-A-2018-4748",
+      "title2",
+      "art-8",
+      "Artículo 8. Prospectiva del título en el sector o secto"
     ]
   ],
   "evora": [
@@ -22947,6 +23115,14 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title4",
       "art-22",
       "Artículo 22. Entrega de piezas de caza por los cazadore"
+    ]
+  ],
+  "evaluation": [
+    [
+      "BOE-A-2018-9466",
+      "title3",
+      "art-6",
+      "Artículo 6. Elaboración y aprobación del Programa nacio"
     ]
   ]
 };

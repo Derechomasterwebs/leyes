@@ -4861,6 +4861,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title5",
       "art-18",
       "Artículo 18. Composición del patrimonio."
+    ],
+    [
+      "BOE-A-2018-4957",
+      "title3",
+      "art-40",
+      "Artículo 40. Recursos económicos."
     ]
   ],
   "helipuertos": [
@@ -9285,6 +9291,18 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title4",
       "art-10",
       "Artículo 10. Deducciones de la renta familiar."
+    ],
+    [
+      "BOE-A-2018-17991",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificaciones de la Ley 35/2006, de 28 de "
+    ],
+    [
+      "BOE-A-2018-10941",
+      "title4",
+      "art-10",
+      "Artículo 10. Deducciones de la renta familiar."
     ]
   ],
   "hepatitis": [
@@ -9554,6 +9572,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
     ],
     [
       "BOE-A-2019-10359",
+      "title4",
+      "art-10",
+      "Artículo 10. Deducciones de la renta familiar."
+    ],
+    [
+      "BOE-A-2018-10941",
       "title4",
       "art-10",
       "Artículo 10. Deducciones de la renta familiar."
@@ -12487,6 +12511,18 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title2",
       "art-14",
       "Artículo 14. Acceso de animales a los establecimientos "
+    ],
+    [
+      "BOE-A-2018-14804",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2018-7834",
+      "title1",
+      "art-4",
+      "Artículo 4. Concesión extraordinaria de la medalla de c"
     ]
   ],
   "heladas": [
@@ -14641,6 +14677,14 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title2",
       "art-1-2",
       "Artículo 1. Vehículos subvencionables."
+    ]
+  ],
+  "hebilla": [
+    [
+      "BOE-A-2018-7834",
+      "title1",
+      "art-6",
+      "Artículo 6. Descripción de la condecoración correspondi"
     ]
   ]
 };

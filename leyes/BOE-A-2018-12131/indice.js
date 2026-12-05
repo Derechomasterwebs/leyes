@@ -1,0 +1,101 @@
+// Índice de artículos de BOE-A-2018-12131 agrupados por Título.
+window.BOE_INDICES = window.BOE_INDICES || {};
+window.BOE_INDICES["BOE-A-2018-12131"] = {
+  "idBoe": "BOE-A-2018-12131",
+  "titulo": "Real Decreto-ley 11/2018, de 31 de agosto, de transposición de directivas en materia de protección de los compromisos por pensiones con los trabajadores, prevención del blanqueo de capitales y requisitos de entrada y residencia de nacionales de países terceros y por el que se modifica la Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas.",
+  "rango": "Real Decreto-ley",
+  "ambito": "Estatal",
+  "fechaDisposicion": "20180831",
+  "fechaPublicacion": "20180904",
+  "fechaVigencia": "20180904",
+  "fechaActualizacionBoe": "20251220T105257Z",
+  "estatusDerogacion": "",
+  "fechaDerogacion": "",
+  "estatusAnulacion": "",
+  "fechaAnulacion": "",
+  "vigenciaAgotada": "N",
+  "urlEli": "https://www.boe.es/eli/es/rdl/2018/08/31/11",
+  "actualizadoLocal": "2026-12-05",
+  "proximaVigenciaBoe": "",
+  "totalBloques": 5,
+  "articulos": [
+    {
+      "id": "articulo-primero-modificacion-del-texto-refundido-de-la-ley-",
+      "titulo": "Artículo primero. Modificación del texto refundido de la Ley de Regulación de los Planes y Fondos de Pensiones, aprobado por el Real Decreto Legislativo 1/2002, de 29 de noviembre.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2018-12131/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "TÍTULO I — Transposición de directiva de la Unión Europea en materia de protección de los compromisos por pensiones con los trabajadores",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "articulo-segundo-modificacion-de-la-ley-10-2010-de-28-de-abr",
+      "titulo": "Artículo segundo. Modificación de la Ley 10/2010, de 28 de abril, de prevención del blanqueo de capitales y de la financiación del terrorismo.",
+      "bloque": "title2",
+      "archivo": "leyes/BOE-A-2018-12131/title2.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "TÍTULO II — Transposición de directiva de la Unión Europea en materia de prevención del blanqueo de capitales",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "articulo-tercero-modificacion-de-la-ley-14-2013-de-27-de-sep",
+      "titulo": "Artículo tercero. Modificación de la Ley 14/2013, de 27 de septiembre, de apoyo a los emprendedores y su internacionalización.",
+      "bloque": "title3",
+      "archivo": "leyes/BOE-A-2018-12131/title3.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "TÍTULO III — Transposición de directiva de la Unión Europea en materia de requisitos de entrada y residencia de nacionales de países terceros con fines de investigación, estudios, prácticas, voluntariado, programas de intercambio de alumnos o proyectos educativos y colocación au pair",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "articulo-cuarto-modificacion-del-reglamento-de-la-ley-organi",
+      "titulo": "Artículo cuarto. Modificación del Reglamento de la Ley Orgánica 4/2000, de 11 de enero, sobre derechos y libertades de los extranjeros en España y su integración social, tras su reforma por Ley Orgánica 2/2009, aprobado por el Real Decreto 557/2011, de 20 de abril.",
+      "bloque": "title3",
+      "archivo": "leyes/BOE-A-2018-12131/title3.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "TÍTULO III — Transposición de directiva de la Unión Europea en materia de requisitos de entrada y residencia de nacionales de países terceros con fines de investigación, estudios, prácticas, voluntariado, programas de intercambio de alumnos o proyectos educativos y colocación au pair",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "articulo-quinto-modificacion-de-la-ley-19-2003-de-4-de-julio",
+      "titulo": "Artículo quinto. Modificación de la Ley 19/2003, de 4 de julio, sobre régimen jurídico de los movimientos de capitales y de las transacciones económicas con el exterior.",
+      "bloque": "title4",
+      "archivo": "leyes/BOE-A-2018-12131/title4.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "TÍTULO IV — Modificación de la Ley 19/2003, de 4 de julio, sobre régimen jurídico de los movimientos de capitales y de las transacciones económicas con el exterior",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "articulo-sexto-modificacion-de-la-ley-39-2015-de-1-de-octubr",
+      "titulo": "Artículo sexto. Modificación de la Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas.",
+      "bloque": "title5",
+      "archivo": "leyes/BOE-A-2018-12131/title5.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "TÍTULO V — Modificación de la Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    }
+  ]
+};

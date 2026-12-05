@@ -401,6 +401,12 @@ window.BOE_SEARCH_SHARDS["ib"] = {
       "title3",
       "art-7",
       "Artículo 7. Cálculo de la cuantía de la minoración."
+    ],
+    [
+      "BOE-A-2018-9462",
+      "title1",
+      "art-3",
+      "Artículo 3. Clasificación obligatoria de canales y exce"
     ]
   ],
   "ibericas": [
@@ -501,6 +507,12 @@ window.BOE_SEARCH_SHARDS["ib"] = {
       "title1",
       "articulo-primero-modificacion-del-reglamento-del-impuesto-so",
       "Artículo primero. Modificación del Reglamento del Impue"
+    ],
+    [
+      "BOE-A-2018-7512",
+      "title5",
+      "art-28",
+      "Artículo 28. Justificación y reembolso de gastos."
     ]
   ],
   "ibiza": [
@@ -767,6 +779,12 @@ window.BOE_SEARCH_SHARDS["ib"] = {
       "title3",
       "art-14",
       "Artículo 14. Gestión de puertos y aeropuertos."
+    ],
+    [
+      "BOE-A-2018-10941",
+      "title2",
+      "art-6",
+      "Artículo 6. Cuantías adicionales."
     ]
   ],
   "ibc": [

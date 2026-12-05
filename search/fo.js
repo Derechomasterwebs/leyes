@@ -13805,6 +13805,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title2",
       "art-8",
       "Artículo 8. Funciones."
+    ],
+    [
+      "BOE-A-2018-12131",
+      "title2",
+      "articulo-segundo-modificacion-de-la-ley-10-2010-de-28-de-abr",
+      "Artículo segundo. Modificación de la Ley 10/2010, de 28"
     ]
   ],
   "formativas": [
@@ -16813,6 +16819,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title1",
       "art-15",
       "Artículo 15. Actuaciones en relación con la financiació"
+    ],
+    [
+      "BOE-A-2018-3171",
+      "title1",
+      "art-5",
+      "Artículo 5. Actuaciones en relación con la Política Agr"
     ]
   ],
   "fondo": [
@@ -25599,6 +25611,24 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title3",
       "art-8",
       "Artículo 8. Información a suministrar."
+    ],
+    [
+      "BOE-A-2018-7834",
+      "title1",
+      "art-2",
+      "Artículo 2. Requisitos para la concesión de la medalla "
+    ],
+    [
+      "BOE-A-2018-6998",
+      "title1",
+      "articulo-primero-modificacion-del-real-decreto-949-2001-de-3",
+      "Artículo primero. Modificación del Real Decreto 949/200"
+    ],
+    [
+      "BOE-A-2018-4957",
+      "title3",
+      "art-26",
+      "Artículo 26. Derechos."
     ]
   ],
   "folletos": [
@@ -26167,6 +26197,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title1",
       "art-12",
       "Artículo 12. Actuaciones en el dominio público hidráuli"
+    ],
+    [
+      "BOE-A-2018-4957",
+      "title4",
+      "art-51",
+      "Artículo 51. Enumeración."
     ]
   ],
   "foro": [
@@ -26823,6 +26859,18 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title1",
       "art-4",
       "Artículo 4. Composición."
+    ],
+    [
+      "BOE-A-2018-14804",
+      "title6",
+      "art-22",
+      "Artículo 22. Consultas tripartitas."
+    ],
+    [
+      "BOE-A-2018-11141",
+      "title1",
+      "art-3",
+      "Artículo 3. Funciones."
     ]
   ],
   "fomentaran": [
@@ -32953,6 +33001,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title1",
       "art-3",
       "Artículo 3. Régimen jurídico aplicable."
+    ],
+    [
+      "BOE-A-2018-9466",
+      "title2",
+      "art-4",
+      "Artículo 4. Compromisos nacionales de reducción de emis"
     ]
   ],
   "formada": [
@@ -38113,6 +38167,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title2",
       "art-5-2",
       "Artículo 5. Documentación a presentar."
+    ],
+    [
+      "BOE-A-2018-12131",
+      "title2",
+      "articulo-segundo-modificacion-de-la-ley-10-2010-de-28-de-abr",
+      "Artículo segundo. Modificación de la Ley 10/2010, de 28"
     ]
   ],
   "formalizarse": [
@@ -38955,6 +39015,18 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title2",
       "art-6",
       "Artículo 6. Obligaciones formales del acuerdo de trabaj"
+    ],
+    [
+      "BOE-A-2019-3700",
+      "title2",
+      "art-5",
+      "Artículo 5. Forma del contrato predoctoral."
+    ],
+    [
+      "BOE-A-2018-4957",
+      "title4",
+      "art-61",
+      "Artículo 61. Procedimiento electoral para la provisión "
     ]
   ],
   "formalizacion": [
@@ -42431,6 +42503,18 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title2",
       "art-20",
       "Artículo 20. Régimen de financiación."
+    ],
+    [
+      "BOE-A-2018-16674",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-21-2013-de-9-de-diciem",
+      "Artículo único. Modificación de la Ley 21/2013, de 9 de"
+    ],
+    [
+      "BOE-A-2018-7512",
+      "title3",
+      "art-16",
+      "Artículo 16. Incumplimientos y efectos."
     ]
   ],
   "formulando": [
@@ -42715,6 +42799,18 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title7",
       "art-114",
       "Artículo 114. Ejercicio de la acción penal."
+    ],
+    [
+      "BOE-A-2018-4957",
+      "title3",
+      "art-26",
+      "Artículo 26. Derechos."
+    ],
+    [
+      "BOE-A-2018-4957",
+      "title4",
+      "art-65",
+      "Artículo 65. Régimen en materia de recursos."
     ]
   ],
   "formadas": [
@@ -43035,6 +43131,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title3",
       "art-12",
       "Artículo 12. Requisitos para la organización de los cur"
+    ],
+    [
+      "BOE-A-2018-6998",
+      "title1",
+      "articulo-segundo-modificacion-del-real-decreto-1434-2002-de-",
+      "Artículo segundo. Modificación del Real Decreto 1434/20"
     ]
   ],
   "formal": [
@@ -45033,6 +45135,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title2",
       "art-5",
       "Artículo 5. Complemento específico."
+    ],
+    [
+      "BOE-A-2018-16674",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-21-2013-de-9-de-diciem",
+      "Artículo único. Modificación de la Ley 21/2013, de 9 de"
     ]
   ],
   "formulan": [
@@ -45717,6 +45825,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title1",
       "art-4",
       "Artículo 4. Funciones."
+    ],
+    [
+      "BOE-A-2018-12131",
+      "title1",
+      "articulo-primero-modificacion-del-texto-refundido-de-la-ley-",
+      "Artículo primero. Modificación del texto refundido de l"
     ]
   ],
   "foral": [
@@ -48503,6 +48617,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title8",
       "art-40",
       "Artículo 40. De las faltas."
+    ],
+    [
+      "BOE-A-2018-4957",
+      "title3",
+      "art-17",
+      "Artículo 17. Agrupaciones de Arquitectos."
     ]
   ],
   "forense": [
@@ -49791,6 +49911,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title1",
       "art-4",
       "Artículo 4. Funciones de la Comisión."
+    ],
+    [
+      "BOE-A-2018-4753",
+      "title3",
+      "art-8",
+      "Artículo 8. El Director del Organismo Estatal."
     ]
   ],
   "fomentara": [
@@ -51633,6 +51759,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title10",
       "art-212",
       "Artículo 212. Modificación del texto refundido de la Le"
+    ],
+    [
+      "BOE-A-2018-3760",
+      "title2",
+      "art-3",
+      "Artículo 3. Función pública de secretaría."
     ]
   ],
   "folleto": [
@@ -52475,6 +52607,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title1",
       "articulo-sexto-modificacion-del-texto-refundido-de-la-ley-de",
       "Artículo sexto. Modificación del Texto Refundido de la "
+    ],
+    [
+      "BOE-A-2018-16036",
+      "title3",
+      "art-29",
+      "Artículo 29. Transparencia de las condiciones y los req"
     ]
   ],
   "formalicen": [
@@ -52999,6 +53137,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title4",
       "art-16",
       "Artículo 16. Libros-registro contables de los corredore"
+    ],
+    [
+      "BOE-A-2018-9030",
+      "title2",
+      "art-4",
+      "Artículo 4. Aplicación de medios electrónicos. Validez "
     ]
   ],
   "formalizaran": [
@@ -55967,6 +56111,30 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title3",
       "art-8",
       "Artículo 8. Información a suministrar."
+    ],
+    [
+      "BOE-A-2018-17769",
+      "title3",
+      "articulo-cuarto-modificacion-del-texto-refundido-de-la-ley-g",
+      "Artículo cuarto. Modificación del texto refundido de la"
+    ],
+    [
+      "BOE-A-2018-5616",
+      "title9",
+      "art-67",
+      "Artículo 67. Ventanilla única."
+    ],
+    [
+      "BOE-A-2018-4957",
+      "title4",
+      "art-71",
+      "Artículo 71. Ventanilla única. Funciones."
+    ],
+    [
+      "BOE-A-2018-2693",
+      "title3",
+      "art-9",
+      "Artículo 9. Comunicación de efectos graves no deseados "
     ]
   ],
   "fotograficas": [
@@ -57793,6 +57961,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title4",
       "art-15",
       "Artículo 15. Correspondencia de los módulos profesional"
+    ],
+    [
+      "BOE-A-2018-4748",
+      "title4",
+      "art-15",
+      "Artículo 15. Correspondencia de los módulos profesional"
     ]
   ],
   "forzado": [
@@ -58363,6 +58537,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title4",
       "art-23",
       "Artículo 23. Procedimiento en materia de complementos e"
+    ],
+    [
+      "BOE-A-2018-14804",
+      "title3",
+      "art-8",
+      "Artículo 8. Informe sobre riesgos de accidentes graves."
     ]
   ],
   "forzadas": [
@@ -59083,6 +59263,24 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title3",
       "art-11",
       "Artículo 11. Retribuciones de los miembros de las Carre"
+    ],
+    [
+      "BOE-A-2018-2693",
+      "title1",
+      "art-5",
+      "Artículo 5. Autoridades competentes."
+    ],
+    [
+      "BOE-A-2018-2693",
+      "title4",
+      "art-14",
+      "Artículo 14. Red de alerta nacional de productos cosmét"
+    ],
+    [
+      "BOE-A-2018-2693",
+      "title5",
+      "art-16",
+      "Artículo 16. Sistema Español de Cosmetovigilancia."
     ]
   ],
   "formasen": [
@@ -59565,6 +59763,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title2",
       "art-4",
       "Artículo 4. Planificación energética."
+    ],
+    [
+      "BOE-A-2018-10941",
+      "title2",
+      "art-6",
+      "Artículo 6. Cuantías adicionales."
     ]
   ],
   "fomentando": [
@@ -60167,6 +60371,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title1",
       "art-4",
       "Artículo 4. Funciones de la Comisión."
+    ],
+    [
+      "BOE-A-2018-17769",
+      "title2",
+      "articulo-segundo-modificacion-de-la-ley-38-2015-de-29-de-sep",
+      "Artículo segundo. Modificación de la Ley 38/2015, de 29"
     ]
   ],
   "formulo": [
@@ -65179,6 +65389,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title3",
       "art-8",
       "Artículo 8. Información a suministrar."
+    ],
+    [
+      "BOE-A-2018-16674",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-21-2013-de-9-de-diciem",
+      "Artículo único. Modificación de la Ley 21/2013, de 9 de"
     ]
   ],
   "fonograficas": [
@@ -65324,6 +65540,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
     ],
     [
       "BOE-A-2020-501",
+      "title1",
+      "art-1",
+      "Artículo 1. Normas sobre determinación y revalorización"
+    ],
+    [
+      "BOE-A-2018-17992",
       "title1",
       "art-1",
       "Artículo 1. Normas sobre determinación y revalorización"
@@ -66373,6 +66595,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title3",
       "art-5",
       "Artículo 5. Funciones."
+    ],
+    [
+      "BOE-A-2018-17769",
+      "title2",
+      "articulo-segundo-modificacion-de-la-ley-38-2015-de-29-de-sep",
+      "Artículo segundo. Modificación de la Ley 38/2015, de 29"
     ]
   ],
   "fosfatasa": [
@@ -66915,6 +67143,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title4",
       "art-58",
       "Artículo 58. Efectos de las formalizaciones indebidas d"
+    ],
+    [
+      "BOE-A-2018-3760",
+      "title3",
+      "art-42",
+      "Artículo 42. Formalizaciones de cese y toma de posesión"
     ]
   ],
   "formalizo": [
@@ -67381,6 +67615,22 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title1",
       "art-4",
       "Artículo 4. Diseño de pruebas de certificación."
+    ]
+  ],
+  "fotoquimicos": [
+    [
+      "BOE-A-2018-9466",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ]
+  ],
+  "fotofragmentable": [
+    [
+      "BOE-A-2018-6651",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ]
 };

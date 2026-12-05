@@ -1407,6 +1407,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title1",
       "articulo-primero-modificacion-del-reglamento-de-armas-aproba",
       "Artículo primero. Modificación del Reglamento de Armas,"
+    ],
+    [
+      "BOE-A-2018-4748",
+      "title2",
+      "art-5",
+      "Artículo 5. Competencias profesionales, personales y so"
     ]
   ],
   "piensos": [
@@ -3781,6 +3787,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title5",
       "art-30",
       "Artículo 30. Régimen de cobranza y garantías."
+    ],
+    [
+      "BOE-A-2018-12131",
+      "title2",
+      "articulo-segundo-modificacion-de-la-ley-10-2010-de-28-de-abr",
+      "Artículo segundo. Modificación de la Ley 10/2010, de 28"
     ]
   ],
   "pignorase": [
@@ -4021,6 +4033,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title3",
       "art-20",
       "Artículo 20. Medidas de apoyo a la industria gas intens"
+    ],
+    [
+      "BOE-A-2018-14747",
+      "title1",
+      "articulo-unico-consideracion-como-genero-prohibido-de-determ",
+      "Artículo único. Consideración como género prohibido de "
     ]
   ],
   "pintados": [
@@ -7311,6 +7329,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title2",
       "art-4",
       "Artículo 4. Competencia general."
+    ],
+    [
+      "BOE-A-2018-17769",
+      "title2",
+      "articulo-segundo-modificacion-de-la-ley-38-2015-de-29-de-sep",
+      "Artículo segundo. Modificación de la Ley 38/2015, de 29"
     ]
   ],
   "pilas": [
@@ -7627,6 +7651,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title5",
       "art-19",
       "Artículo 19. Orden de los debates."
+    ],
+    [
+      "BOE-A-2018-4957",
+      "title4",
+      "art-57",
+      "Artículo 57. El Pleno de Consejeros. Funcionamiento."
     ]
   ],
   "pide": [
@@ -8937,6 +8967,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title1",
       "art-4",
       "Artículo 4. Ámbito de aplicación y actuaciones financia"
+    ],
+    [
+      "BOE-A-2018-16674",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-21-2013-de-9-de-diciem",
+      "Artículo único. Modificación de la Ley 21/2013, de 9 de"
     ]
   ],
   "pignorado": [
@@ -11003,6 +11039,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title1",
       "art-2",
       "Artículo 2. Modificación del límite de altura de sobrev"
+    ],
+    [
+      "BOE-A-2018-9466",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "piezometrica": [
@@ -11967,6 +12009,18 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title11",
       "art-108",
       "Artículo 108. Designación de los Vicepresidentes, Presi"
+    ],
+    [
+      "BOE-A-2018-5616",
+      "title4",
+      "art-45",
+      "Artículo 45. La Junta Ejecutiva."
+    ],
+    [
+      "BOE-A-2018-4957",
+      "title3",
+      "art-23",
+      "Artículo 23. Bajas."
     ]
   ],
   "piadosas": [
@@ -12933,6 +12987,14 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title2",
       "art-5-ter",
       "Artículo 5 ter. Métodos de producción tradicionales."
+    ]
+  ],
+  "pierna": [
+    [
+      "BOE-A-2018-9463",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ]
 };

@@ -4735,6 +4735,18 @@ window.BOE_SEARCH_SHARDS["eu"] = {
       "title1",
       "art-3",
       "Artículo 3. Régimen jurídico aplicable."
+    ],
+    [
+      "BOE-A-2019-3700",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2018-9466",
+      "title3",
+      "art-6",
+      "Artículo 6. Elaboración y aprobación del Programa nacio"
     ]
   ],
   "eutanasia": [
@@ -5375,6 +5387,30 @@ window.BOE_SEARCH_SHARDS["eu"] = {
       "title2",
       "art-1-2",
       "Artículo 1. Vehículos subvencionables."
+    ],
+    [
+      "BOE-A-2018-16036",
+      "title4",
+      "art-54",
+      "Artículo 54. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2018-16036",
+      "title4",
+      "art-58",
+      "Artículo 58. Fecha de valor y disponibilidad de los fon"
+    ],
+    [
+      "BOE-A-2018-8503",
+      "title1",
+      "art-4",
+      "Artículo 4. Escenario macroeconómico más probable o más"
+    ],
+    [
+      "BOE-A-2018-6998",
+      "title1",
+      "articulo-primero-modificacion-del-real-decreto-949-2001-de-3",
+      "Artículo primero. Modificación del Real Decreto 949/200"
     ]
   ],
   "europa": [
@@ -6109,6 +6145,12 @@ window.BOE_SEARCH_SHARDS["eu"] = {
       "title1",
       "art-4",
       "Artículo 4. Diseño de pruebas de certificación."
+    ],
+    [
+      "BOE-A-2018-9466",
+      "title3",
+      "art-6",
+      "Artículo 6. Elaboración y aprobación del Programa nacio"
     ]
   ],
   "euromediterranea": [
@@ -6549,6 +6591,12 @@ window.BOE_SEARCH_SHARDS["eu"] = {
       "title3",
       "articulo-sexto-modificacion-de-la-ley-10-2014-de-26-de-junio",
       "Artículo sexto. Modificación de la Ley 10/2014, de 26 d"
+    ],
+    [
+      "BOE-A-2018-16036",
+      "title2",
+      "art-19",
+      "Artículo 19. Capital y fondos propios."
     ]
   ],
   "eurosistema": [
@@ -7341,6 +7389,14 @@ window.BOE_SEARCH_SHARDS["eu"] = {
       "title4",
       "art-15",
       "Artículo 15. Comunicación de sospechas de reacciones ad"
+    ]
+  ],
+  "euoag": [
+    [
+      "BOE-A-2018-14804",
+      "title6",
+      "art-23",
+      "Artículo 23. Cooperación en materia de seguridad en el "
     ]
   ]
 };

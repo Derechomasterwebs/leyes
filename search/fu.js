@@ -2471,6 +2471,18 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title5",
       "art-18",
       "Artículo 18. Composición del patrimonio."
+    ],
+    [
+      "BOE-A-2018-16791",
+      "title1",
+      "art-3",
+      "Artículo 3. Redes de distribución de energía eléctrica "
+    ],
+    [
+      "BOE-A-2018-4748",
+      "title2",
+      "art-8",
+      "Artículo 8. Prospectiva del título en el sector o secto"
     ]
   ],
   "fuera": [
@@ -6429,6 +6441,18 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title2",
       "art-33",
       "Artículo 33. Incumplimientos, reintegros y sanciones."
+    ],
+    [
+      "BOE-A-2018-17769",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-17-2001-de-7-de-dici",
+      "Artículo primero. Modificación de la Ley 17/2001, de 7 "
+    ],
+    [
+      "BOE-A-2018-4957",
+      "title2",
+      "art-4",
+      "Artículo 4. Constitución y ámbito territorial."
     ]
   ],
   "futuro": [
@@ -19191,6 +19215,30 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title2",
       "art-23",
       "Artículo 23. Apertura de sucursales y prestación de ser"
+    ],
+    [
+      "BOE-A-2018-17769",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-17-2001-de-7-de-dici",
+      "Artículo primero. Modificación de la Ley 17/2001, de 7 "
+    ],
+    [
+      "BOE-A-2018-12131",
+      "title2",
+      "articulo-segundo-modificacion-de-la-ley-10-2010-de-28-de-abr",
+      "Artículo segundo. Modificación de la Ley 10/2010, de 28"
+    ],
+    [
+      "BOE-A-2018-6895",
+      "title2",
+      "art-3",
+      "Artículo 3. Residencia habitual."
+    ],
+    [
+      "BOE-A-2018-3760",
+      "title3",
+      "art-39",
+      "Artículo 39. Valoración de méritos y resolución del con"
     ]
   ],
   "fundadas": [
@@ -22507,6 +22555,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title5",
       "art-40",
       "Artículo 40. Reconvención del empresario y modificación"
+    ],
+    [
+      "BOE-A-2018-7512",
+      "title3",
+      "art-16",
+      "Artículo 16. Incumplimientos y efectos."
     ]
   ],
   "fundamento": [
@@ -24617,6 +24671,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title5",
       "art-91",
       "Artículo 91. Procedimiento."
+    ],
+    [
+      "BOE-A-2018-17769",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-17-2001-de-7-de-dici",
+      "Artículo primero. Modificación de la Ley 17/2001, de 7 "
     ]
   ],
   "funcionalmente": [
@@ -27591,6 +27651,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title1",
       "art-9",
       "Artículo 9. Subsecretaría de Trabajo y Economía Social."
+    ],
+    [
+      "BOE-A-2018-4957",
+      "title3",
+      "art-46",
+      "Artículo 46. Las resoluciones sancionadoras."
     ]
   ],
   "futura": [
@@ -28379,6 +28445,42 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title2",
       "art-11",
       "Artículo 11. Línea extraordinaria de financiación."
+    ],
+    [
+      "BOE-A-2018-17294",
+      "title1",
+      "articulo-cuarto-modificacion-de-la-ley-20-2015-de-14-julio-d",
+      "Artículo cuarto. Modificación de la Ley 20/2015, de 14 "
+    ],
+    [
+      "BOE-A-2018-16036",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2018-16036",
+      "title4",
+      "art-36",
+      "Artículo 36. Consentimiento y retirada del consentimien"
+    ],
+    [
+      "BOE-A-2018-16036",
+      "title4",
+      "art-48",
+      "Artículo 48. Devoluciones por operaciones de pago inici"
+    ],
+    [
+      "BOE-A-2018-16041",
+      "title4",
+      "art-35",
+      "Artículo 35. Requisitos previos al cese de explotación."
+    ],
+    [
+      "BOE-A-2018-4957",
+      "title3",
+      "art-9",
+      "Artículo 9. La Asamblea General de los Colegiados."
     ]
   ],
   "fusionados": [
@@ -30677,6 +30779,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title6",
       "art-17",
       "Artículo 17. Acreditación en el certificado fitosanitar"
+    ],
+    [
+      "BOE-A-2018-16036",
+      "title4",
+      "art-42",
+      "Artículo 42. Obligaciones del proveedor de servicios de"
     ]
   ],
   "funcionar": [
@@ -32071,6 +32179,18 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title2",
       "art-28",
       "Artículo 28. La Comisión de Evaluación."
+    ],
+    [
+      "BOE-A-2018-13185",
+      "title1",
+      "art-3",
+      "Artículo 3. Estructura y régimen de funcionamiento."
+    ],
+    [
+      "BOE-A-2018-4753",
+      "title3",
+      "art-12",
+      "Artículo 12. Régimen de funcionamiento."
     ]
   ],
   "fuesen": [
@@ -35123,6 +35243,24 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title1",
       "art-7",
       "Artículo 7. Modificación de la Ley 20/2007, de 11 de ju"
+    ],
+    [
+      "BOE-A-2018-17769",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-17-2001-de-7-de-dici",
+      "Artículo primero. Modificación de la Ley 17/2001, de 7 "
+    ],
+    [
+      "BOE-A-2018-12131",
+      "title3",
+      "articulo-cuarto-modificacion-del-reglamento-de-la-ley-organi",
+      "Artículo cuarto. Modificación del Reglamento de la Ley "
+    ],
+    [
+      "BOE-A-2018-4748",
+      "title3",
+      "art-9",
+      "Artículo 9. Objetivos generales."
     ]
   ],
   "funde": [
@@ -35677,6 +35815,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title11",
       "art-81",
       "Artículo 81. Voto de censura al Decano y demás miembros"
+    ],
+    [
+      "BOE-A-2018-17769",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-17-2001-de-7-de-dici",
+      "Artículo primero. Modificación de la Ley 17/2001, de 7 "
     ]
   ],
   "fundadamente": [
@@ -36203,6 +36347,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title5",
       "art-39",
       "Artículo 39. Acciones previas frente a empresarios y pr"
+    ],
+    [
+      "BOE-A-2018-12131",
+      "title3",
+      "articulo-cuarto-modificacion-del-reglamento-de-la-ley-organi",
+      "Artículo cuarto. Modificación del Reglamento de la Ley "
     ]
   ],
   "fundacionales": [
@@ -37241,6 +37391,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title2",
       "art-23",
       "Artículo 23. Apertura de sucursales y prestación de ser"
+    ],
+    [
+      "BOE-A-2018-17599",
+      "title1",
+      "art-1",
+      "Artículo 1. Ayudas sociales por costes laborales para t"
     ]
   ],
   "funcionalidad": [
@@ -37843,6 +37999,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title4",
       "art-16",
       "Artículo 16. Concepto de estructura orgánica."
+    ],
+    [
+      "BOE-A-2018-7512",
+      "title2",
+      "art-12",
+      "Artículo 12. Criterios de selección de asistentes a los"
     ]
   ],
   "fundamentara": [
@@ -37965,6 +38127,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title3",
       "art-21",
       "Artículo 21. Actuaciones dentro de un mismo centro de d"
+    ],
+    [
+      "BOE-A-2018-16674",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-21-2013-de-9-de-diciem",
+      "Artículo único. Modificación de la Ley 21/2013, de 9 de"
     ]
   ],
   "funerales": [
@@ -39809,6 +39977,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title2",
       "art-14",
       "Artículo 14. Autoridades competentes."
+    ],
+    [
+      "BOE-A-2018-16672",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-5-1985-de-19-",
+      "Artículo único. Modificación de la Ley Orgánica 5/1985,"
     ]
   ],
   "fundamentarlo": [
@@ -40627,6 +40801,18 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title1",
       "art-6",
       "Artículo 6. Secciones."
+    ],
+    [
+      "BOE-A-2018-5616",
+      "title3",
+      "art-7",
+      "Artículo 7. De la colegiación."
+    ],
+    [
+      "BOE-A-2018-3760",
+      "title2",
+      "art-6",
+      "Artículo 6. Puestos reservados."
     ]
   ],
   "fundarse": [
@@ -40995,6 +41181,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title6",
       "art-47",
       "Artículo 47. Independencia y libertad del profesional d"
+    ],
+    [
+      "BOE-A-2018-17769",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-17-2001-de-7-de-dici",
+      "Artículo primero. Modificación de la Ley 17/2001, de 7 "
     ]
   ],
   "funcionado": [
@@ -41549,6 +41741,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title2",
       "art-4",
       "Artículo 4. Tribunales calificadores."
+    ],
+    [
+      "BOE-A-2018-3760",
+      "title3",
+      "art-42",
+      "Artículo 42. Formalizaciones de cese y toma de posesión"
     ]
   ],
   "fundamentaron": [
@@ -42925,6 +43123,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title6",
       "art-146",
       "Artículo 146. Tratamiento de los datos personales duran"
+    ],
+    [
+      "BOE-A-2018-17769",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-17-2001-de-7-de-dici",
+      "Artículo primero. Modificación de la Ley 17/2001, de 7 "
     ]
   ],
   "fundamentarse": [
@@ -44096,6 +44300,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
     ],
     [
       "BOE-A-2019-10359",
+      "title2",
+      "art-6",
+      "Artículo 6. Cuantías adicionales."
+    ],
+    [
+      "BOE-A-2018-10941",
       "title2",
       "art-6",
       "Artículo 6. Cuantías adicionales."
@@ -45421,6 +45631,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title1",
       "articulo-segundo-aprobacion-de-las-instrucciones-tecnicas-co",
       "Artículo segundo. Aprobación de las Instrucciones técni"
+    ],
+    [
+      "BOE-A-2018-17769",
+      "title2",
+      "articulo-segundo-modificacion-de-la-ley-38-2015-de-29-de-sep",
+      "Artículo segundo. Modificación de la Ley 38/2015, de 29"
     ]
   ],
   "furgones": [
@@ -45631,6 +45847,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title4",
       "art-15",
       "Artículo 15. Extintores portátiles."
+    ],
+    [
+      "BOE-A-2018-16041",
+      "title2",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "fundan": [

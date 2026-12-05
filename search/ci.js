@@ -5593,6 +5593,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "art-11",
       "Artículo 11. Procedimiento financiero simplificado en s"
+    ],
+    [
+      "BOE-A-2018-4748",
+      "title3",
+      "art-9",
+      "Artículo 9. Objetivos generales."
     ]
   ],
   "circunstancia": [
@@ -8155,6 +8161,18 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2018-17599",
+      "title1",
+      "art-3",
+      "Artículo 3. Modificación del Real Decreto 676/2014, de "
+    ],
+    [
+      "BOE-A-2018-12131",
+      "title2",
+      "articulo-segundo-modificacion-de-la-ley-10-2010-de-28-de-abr",
+      "Artículo segundo. Modificación de la Ley 10/2010, de 28"
     ]
   ],
   "citados": [
@@ -10747,6 +10765,24 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "art-5",
       "Artículo 5. Contenidos y requisitos de las actividades "
+    ],
+    [
+      "BOE-A-2018-17769",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-17-2001-de-7-de-dici",
+      "Artículo primero. Modificación de la Ley 17/2001, de 7 "
+    ],
+    [
+      "BOE-A-2018-12131",
+      "title2",
+      "articulo-segundo-modificacion-de-la-ley-10-2010-de-28-de-abr",
+      "Artículo segundo. Modificación de la Ley 10/2010, de 28"
+    ],
+    [
+      "BOE-A-2018-9462",
+      "title1",
+      "art-5",
+      "Artículo 5. Pesaje, clasificación y marcado."
     ]
   ],
   "cincuenta": [
@@ -21803,6 +21839,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2018-16674",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-21-2013-de-9-de-diciem",
+      "Artículo único. Modificación de la Ley 21/2013, de 9 de"
     ]
   ],
   "citara": [
@@ -26387,6 +26429,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title5",
       "art-23",
       "Artículo 23. Descarga de aguas sucias."
+    ],
+    [
+      "BOE-A-2018-16041",
+      "title4",
+      "art-14",
+      "Artículo 14. Evaluación inicial del emplazamiento."
     ]
   ],
   "cine": [
@@ -26677,6 +26725,18 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title6",
       "articulo-setenta-y-ocho-impuesto-sobre-actividades-economica",
       "Artículo setenta y ocho. Impuesto sobre Actividades Eco"
+    ],
+    [
+      "BOE-A-2018-9463",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2018-4748",
+      "title2",
+      "art-2",
+      "Artículo 2. Identificación del título."
     ]
   ],
   "cigarritos": [
@@ -28301,6 +28361,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title5",
       "art-45",
       "Art. 45."
+    ],
+    [
+      "BOE-A-2018-4957",
+      "title3",
+      "art-7",
+      "Artículo 7. Enumeración."
     ]
   ],
   "civica": [
@@ -32895,6 +32961,18 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "articulo-primero-modificacion-del-reglamento-de-armas-aproba",
       "Artículo primero. Modificación del Reglamento de Armas,"
+    ],
+    [
+      "BOE-A-2018-17990",
+      "title1",
+      "articulo-segundo-modificacion-de-la-ley-37-1992-de-28-de-dic",
+      "Artículo segundo. Modificación de la Ley 37/1992, de 28"
+    ],
+    [
+      "BOE-A-2018-17990",
+      "title1",
+      "articulo-tercero-modificacion-de-la-ley-27-2014-de-27-de-nov",
+      "Artículo tercero. Modificación de la Ley 27/2014, de 27"
     ]
   ],
   "ciegos": [
@@ -37623,6 +37701,30 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title5",
       "art-24",
       "Artículo 24. Detección y notificación."
+    ],
+    [
+      "BOE-A-2018-17769",
+      "title2",
+      "articulo-segundo-modificacion-de-la-ley-38-2015-de-29-de-sep",
+      "Artículo segundo. Modificación de la Ley 38/2015, de 29"
+    ],
+    [
+      "BOE-A-2018-9030",
+      "title2",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2018-9030",
+      "title2",
+      "art-2",
+      "Artículo 2. Atribución de funciones."
+    ],
+    [
+      "BOE-A-2018-9030",
+      "title4",
+      "art-12",
+      "Artículo 12. Movimientos financieros y operaciones de t"
     ]
   ],
   "circunstanciada": [
@@ -38247,6 +38349,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title2",
       "art-10",
       "Artículo 10. Resolución del procedimiento de expedición"
+    ],
+    [
+      "BOE-A-2018-16674",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-21-2013-de-9-de-diciem",
+      "Artículo único. Modificación de la Ley 21/2013, de 9 de"
     ]
   ],
   "cifrada": [
@@ -38455,6 +38563,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title4",
       "art-19",
       "Artículo 19. Naturaleza."
+    ],
+    [
+      "BOE-A-2018-7834",
+      "title1",
+      "art-6",
+      "Artículo 6. Descripción de la condecoración correspondi"
     ]
   ],
   "cinematografia": [
@@ -39143,6 +39257,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title6",
       "art-79",
       "Artículo 79. Tasa por la prestación de servicios y real"
+    ],
+    [
+      "BOE-A-2018-17769",
+      "title2",
+      "articulo-segundo-modificacion-de-la-ley-38-2015-de-29-de-sep",
+      "Artículo segundo. Modificación de la Ley 38/2015, de 29"
     ]
   ],
   "circunscribiran": [
@@ -39217,6 +39337,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title7",
       "art-119",
       "Artículo 119. Calificación provisional de la defensa."
+    ],
+    [
+      "BOE-A-2018-12131",
+      "title1",
+      "articulo-primero-modificacion-del-texto-refundido-de-la-ley-",
+      "Artículo primero. Modificación del texto refundido de l"
     ]
   ],
   "circulen": [
@@ -40367,6 +40493,24 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2018-17769",
+      "title2",
+      "articulo-segundo-modificacion-de-la-ley-38-2015-de-29-de-sep",
+      "Artículo segundo. Modificación de la Ley 38/2015, de 29"
+    ],
+    [
+      "BOE-A-2018-6998",
+      "title1",
+      "articulo-primero-modificacion-del-real-decreto-949-2001-de-3",
+      "Artículo primero. Modificación del Real Decreto 949/200"
+    ],
+    [
+      "BOE-A-2018-6998",
+      "title1",
+      "articulo-segundo-modificacion-del-real-decreto-1434-2002-de-",
+      "Artículo segundo. Modificación del Real Decreto 1434/20"
     ]
   ],
   "cisterna": [
@@ -42019,6 +42163,30 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title4",
       "art-17",
       "Artículo 17. Información y colaboración."
+    ],
+    [
+      "BOE-A-2018-16036",
+      "title4",
+      "art-67",
+      "Artículo 67. Notificación de incidentes."
+    ],
+    [
+      "BOE-A-2018-12257",
+      "title3",
+      "art-8",
+      "Artículo 8. Marco estratégico de seguridad de las redes"
+    ],
+    [
+      "BOE-A-2018-12257",
+      "title3",
+      "art-9",
+      "Artículo 9. Autoridades competentes."
+    ],
+    [
+      "BOE-A-2018-12257",
+      "title3",
+      "art-11",
+      "Artículo 11. Equipos de respuesta a incidentes de segur"
     ]
   ],
   "circulada": [
@@ -42439,6 +42607,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title7",
       "art-41",
       "Artículo 41. Autoridades competentes."
+    ],
+    [
+      "BOE-A-2018-17769",
+      "title2",
+      "articulo-segundo-modificacion-de-la-ley-38-2015-de-29-de-sep",
+      "Artículo segundo. Modificación de la Ley 38/2015, de 29"
     ]
   ],
   "circulados": [
@@ -42753,6 +42927,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "art-4",
       "Artículo 4. Registro de especies sometidas a evaluación"
+    ],
+    [
+      "BOE-A-2018-15237",
+      "title1",
+      "art-2",
+      "Artículo 2. Funciones."
     ]
   ],
   "cin": [
@@ -42797,6 +42977,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title3",
       "art-60",
       "Artículo 60. Formación básica en Farmacia."
+    ],
+    [
+      "BOE-A-2018-5616",
+      "title2",
+      "art-3",
+      "Artículo 3. Alcance."
     ]
   ],
   "circunscribira": [
@@ -43119,6 +43305,18 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title7",
       "art-30",
       "Artículo 30. Pasadores."
+    ],
+    [
+      "BOE-A-2018-7834",
+      "title1",
+      "art-6",
+      "Artículo 6. Descripción de la condecoración correspondi"
+    ],
+    [
+      "BOE-A-2018-7834",
+      "title1",
+      "art-7",
+      "Artículo 7. Descripción del pasador de la medalla de ca"
     ]
   ],
   "circundado": [
@@ -44121,6 +44319,18 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2018-3760",
+      "title3",
+      "art-48",
+      "Artículo 48. Otras formas de cobertura de puestos reser"
+    ],
+    [
+      "BOE-A-2018-3760",
+      "title3",
+      "art-55",
+      "Artículo 55. Comisiones circunstanciales."
     ]
   ],
   "cinegetico": [
@@ -44255,6 +44465,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "art-10",
       "Artículo 10. Requisitos adicionales en comarcas o unida"
+    ],
+    [
+      "BOE-A-2018-16674",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-21-2013-de-9-de-diciem",
+      "Artículo único. Modificación de la Ley 21/2013, de 9 de"
     ]
   ],
   "citandoles": [
@@ -44387,6 +44603,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "art-1",
       "Artículo 1. Concesión directa de subvenciones a Socieda"
+    ],
+    [
+      "BOE-A-2018-17990",
+      "title1",
+      "articulo-tercero-modificacion-de-la-ley-27-2014-de-27-de-nov",
+      "Artículo tercero. Modificación de la Ley 27/2014, de 27"
     ]
   ],
   "circunscritos": [
@@ -44933,6 +45155,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title5",
       "art-90",
       "Artículo 90. Clasificación de las faltas."
+    ],
+    [
+      "BOE-A-2018-3760",
+      "title3",
+      "art-55",
+      "Artículo 55. Comisiones circunstanciales."
     ]
   ],
   "cinturones": [
@@ -45381,6 +45609,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title9",
       "art-101",
       "Artículo 101. Gestión y distribución de soportes."
+    ],
+    [
+      "BOE-A-2018-4957",
+      "title3",
+      "art-42",
+      "Artículo 42. Sistema presupuestario."
     ]
   ],
   "circuladas": [
@@ -46507,6 +46741,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title4",
       "art-54",
       "Artículo 54. Audiencia del expedientado y acuerdo de in"
+    ],
+    [
+      "BOE-A-2018-7512",
+      "title4",
+      "art-23",
+      "Artículo 23. Inicio del procedimiento y medidas provisi"
     ]
   ],
   "cinematografos": [
@@ -46897,6 +47137,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title20",
       "art-421",
       "Artículo 421."
+    ],
+    [
+      "BOE-A-2019-3700",
+      "title3",
+      "art-12",
+      "Artículo 12. Derechos específicos en materia de investi"
     ]
   ],
   "ciertamente": [
@@ -47255,6 +47501,18 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "art-4",
       "Artículo 4. Delitos de terrorismo y delitos graves."
+    ],
+    [
+      "BOE-A-2018-6895",
+      "title2",
+      "art-3",
+      "Artículo 3. Residencia habitual."
+    ],
+    [
+      "BOE-A-2018-6895",
+      "title3",
+      "art-8",
+      "Artículo 8. Desplazamientos de los guardias civiles."
     ]
   ],
   "circunstanciado": [
@@ -47647,6 +47905,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title3",
       "art-17",
       "Artículo 17. De los informes sobre accidentes e inciden"
+    ],
+    [
+      "BOE-A-2018-14804",
+      "title6",
+      "art-20",
+      "Artículo 20. Investigación de accidentes graves."
     ]
   ],
   "cider": [
@@ -47935,6 +48199,40 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "art-3",
       "Artículo 3. Obligaciones generales."
+    ]
+  ],
+  "cibernetica": [
+    [
+      "BOE-A-2018-12257",
+      "title3",
+      "art-11",
+      "Artículo 11. Equipos de respuesta a incidentes de segur"
+    ],
+    [
+      "BOE-A-2018-12257",
+      "title3",
+      "art-14",
+      "Artículo 14. Cooperación con otras autoridades con comp"
+    ]
+  ],
+  "cism": [
+    [
+      "BOE-A-2018-1831",
+      "title1",
+      "art-7",
+      "Artículo 7. Composición del Pleno del Consejo."
+    ],
+    [
+      "BOE-A-2018-1831",
+      "title1",
+      "art-12",
+      "Artículo 12. De la Delegación Española ante el Consejo "
+    ],
+    [
+      "BOE-A-2018-1831",
+      "title1",
+      "art-14",
+      "Artículo 14. Titulaciones y requisitos profesionales de"
     ]
   ]
 };

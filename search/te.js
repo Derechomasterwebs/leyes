@@ -18695,6 +18695,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "art-4",
       "Artículo 4. Delitos de terrorismo y delitos graves."
+    ],
+    [
+      "BOE-A-2018-17992",
+      "title1",
+      "art-1",
+      "Artículo 1. Normas sobre determinación y revalorización"
     ]
   ],
   "termino": [
@@ -28199,6 +28205,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2018-7512",
+      "title3",
+      "art-15",
+      "Artículo 15. Revisión de la evaluación."
     ]
   ],
   "testigos": [
@@ -33741,6 +33753,30 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "art-2",
       "Artículo 2. Creación de un Fondo de apoyo a la solvenci"
+    ],
+    [
+      "BOE-A-2018-11141",
+      "title1",
+      "art-3",
+      "Artículo 3. Funciones."
+    ],
+    [
+      "BOE-A-2018-9462",
+      "title1",
+      "art-4",
+      "Artículo 4. Presentación de la canal."
+    ],
+    [
+      "BOE-A-2018-9463",
+      "title2",
+      "art-4",
+      "Artículo 4. Presentación de las canales."
+    ],
+    [
+      "BOE-A-2018-4748",
+      "title2",
+      "art-8",
+      "Artículo 8. Prospectiva del título en el sector o secto"
     ]
   ],
   "tendones": [
@@ -37531,6 +37567,18 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title3",
       "art-13",
       "Artículo 13. Actuaciones subvencionables."
+    ],
+    [
+      "BOE-A-2018-17769",
+      "title2",
+      "articulo-segundo-modificacion-de-la-ley-38-2015-de-29-de-sep",
+      "Artículo segundo. Modificación de la Ley 38/2015, de 29"
+    ],
+    [
+      "BOE-A-2018-16036",
+      "title1",
+      "art-4",
+      "Artículo 4. Exclusiones a la aplicación."
     ]
   ],
   "telematicos": [
@@ -39295,6 +39343,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "art-14",
       "Artículo 14. Justificación de los gastos y pago."
+    ],
+    [
+      "BOE-A-2018-4957",
+      "title3",
+      "art-47",
+      "Artículo 47. Calificación de las infracciones."
     ]
   ],
   "temporalidad": [
@@ -39689,6 +39743,18 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "art-5",
       "Artículo 5. Contenidos y requisitos de las actividades "
+    ],
+    [
+      "BOE-A-2018-7512",
+      "title3",
+      "art-14",
+      "Artículo 14. Derechos y obligaciones de los alumnos."
+    ],
+    [
+      "BOE-A-2018-7512",
+      "title3",
+      "art-16",
+      "Artículo 16. Incumplimientos y efectos."
     ]
   ],
   "teorica": [
@@ -40291,6 +40357,30 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "art-3",
       "Artículo 3. Sistema de formación."
+    ],
+    [
+      "BOE-A-2018-17988",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-6-1985-de-1-d",
+      "Artículo único. Modificación de la Ley Orgánica 6/1985,"
+    ],
+    [
+      "BOE-A-2018-12131",
+      "title3",
+      "articulo-tercero-modificacion-de-la-ley-14-2013-de-27-de-sep",
+      "Artículo tercero. Modificación de la Ley 14/2013, de 27"
+    ],
+    [
+      "BOE-A-2018-9463",
+      "title3",
+      "art-11",
+      "Artículo 11. Autorización de clasificadores de canales "
+    ],
+    [
+      "BOE-A-2018-7512",
+      "title3",
+      "art-15",
+      "Artículo 15. Revisión de la evaluación."
     ]
   ],
   "tematicamente": [
@@ -42443,6 +42533,36 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title3",
       "art-11",
       "Artículo 11. Faltas muy graves."
+    ],
+    [
+      "BOE-A-2019-3700",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2019-3700",
+      "title2",
+      "art-6",
+      "Artículo 6. Duración."
+    ],
+    [
+      "BOE-A-2019-3700",
+      "title2",
+      "art-10",
+      "Artículo 10. Incumplimiento."
+    ],
+    [
+      "BOE-A-2019-3700",
+      "title3",
+      "art-12",
+      "Artículo 12. Derechos específicos en materia de investi"
+    ],
+    [
+      "BOE-A-2019-3700",
+      "title3",
+      "art-13",
+      "Artículo 13. Deberes específicos en materia de investig"
     ]
   ],
   "tematica": [
@@ -42625,6 +42745,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "art-5",
       "Artículo 5. Elaboración de pruebas de certificación."
+    ],
+    [
+      "BOE-A-2018-11141",
+      "title1",
+      "art-9",
+      "Artículo 9. Las Comisiones especializadas."
     ]
   ],
   "tenido": [
@@ -45103,6 +45229,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "articulo-unico-condiciones-especiales-de-aplicacion-del-regi",
       "Artículo único. Condiciones especiales de aplicación de"
+    ],
+    [
+      "BOE-A-2018-17769",
+      "title3",
+      "articulo-cuarto-modificacion-del-texto-refundido-de-la-ley-g",
+      "Artículo cuarto. Modificación del texto refundido de la"
     ]
   ],
   "tenidas": [
@@ -45939,6 +46071,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "art-15",
       "Artículo 15. Modificación de la resolución."
+    ],
+    [
+      "BOE-A-2018-14804",
+      "title3",
+      "art-9",
+      "Artículo 9. Plan interno de emergencia."
     ]
   ],
   "tejidos": [
@@ -48587,6 +48725,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title11",
       "art-159",
       "Artículo 159. Anotación y cancelación de las sanciones."
+    ],
+    [
+      "BOE-A-2018-3760",
+      "title3",
+      "art-18",
+      "Artículo 18. Titulación."
     ]
   ],
   "temas": [
@@ -51303,6 +51447,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "art-4",
       "Artículo 4. Clasificación de los y las deportistas a lo"
+    ],
+    [
+      "BOE-A-2018-3760",
+      "title2",
+      "art-3",
+      "Artículo 3. Función pública de secretaría."
     ]
   ],
   "tecnologicos": [
@@ -56617,6 +56767,30 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title2",
       "art-3",
       "Artículo 3. Estructura orgánica."
+    ],
+    [
+      "BOE-A-2018-16674",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-21-2013-de-9-de-diciem",
+      "Artículo único. Modificación de la Ley 21/2013, de 9 de"
+    ],
+    [
+      "BOE-A-2018-4753",
+      "title5",
+      "art-22",
+      "Artículo 22. Estructuración territorial del Organismo E"
+    ],
+    [
+      "BOE-A-2018-4957",
+      "title3",
+      "art-12",
+      "Artículo 12. Demarcaciones colegiales."
+    ],
+    [
+      "BOE-A-2018-4957",
+      "title4",
+      "art-69",
+      "Artículo 69. Memoria anual."
     ]
   ],
   "termina": [
@@ -57587,6 +57761,36 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title4",
       "art-17",
       "Artículo 17. Elección de cargos de la Junta de Gobierno"
+    ],
+    [
+      "BOE-A-2018-8577",
+      "title1",
+      "articulo-unico",
+      "Artículo único."
+    ],
+    [
+      "BOE-A-2018-5616",
+      "title4",
+      "art-37",
+      "Artículo 37. De la moción de censura."
+    ],
+    [
+      "BOE-A-2018-5616",
+      "title5",
+      "art-55",
+      "Artículo 55. Recursos económicos de los Colegios y del "
+    ],
+    [
+      "BOE-A-2018-4957",
+      "title4",
+      "art-57",
+      "Artículo 57. El Pleno de Consejeros. Funcionamiento."
+    ],
+    [
+      "BOE-A-2018-4957",
+      "title4",
+      "art-62",
+      "Artículo 62. La moción de censura."
     ]
   ],
   "terceras": [
@@ -58603,6 +58807,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title6",
       "art-78",
       "Artículo 78. Tipos impositivos."
+    ],
+    [
+      "BOE-A-2018-17990",
+      "title1",
+      "articulo-segundo-modificacion-de-la-ley-37-1992-de-28-de-dic",
+      "Artículo segundo. Modificación de la Ley 37/1992, de 28"
     ]
   ],
   "tecnificacion": [
@@ -59573,6 +59783,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "art-9",
       "Artículo 9. Subsecretaría de Trabajo y Economía Social."
+    ],
+    [
+      "BOE-A-2018-4753",
+      "title4",
+      "art-14",
+      "Artículo 14. Gestión compartida de servicios comunes."
     ]
   ],
   "tenerse": [
@@ -60785,6 +61001,18 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "art-17",
       "Artículo 17. Seguimiento y evaluación."
+    ],
+    [
+      "BOE-A-2018-17769",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-17-2001-de-7-de-dici",
+      "Artículo primero. Modificación de la Ley 17/2001, de 7 "
+    ],
+    [
+      "BOE-A-2018-14804",
+      "title6",
+      "art-19",
+      "Artículo 19. Intercambio de información y transparencia"
     ]
   ],
   "telematicamente": [
@@ -61189,6 +61417,24 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title5",
       "art-19",
       "Artículo 19. Tramitación y resolución del procedimiento"
+    ],
+    [
+      "BOE-A-2018-17769",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-17-2001-de-7-de-dici",
+      "Artículo primero. Modificación de la Ley 17/2001, de 7 "
+    ],
+    [
+      "BOE-A-2018-16036",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2018-4748",
+      "title3",
+      "art-9",
+      "Artículo 9. Objetivos generales."
     ]
   ],
   "tendencia": [
@@ -66115,6 +66361,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "art-5",
       "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2018-16674",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-21-2013-de-9-de-diciem",
+      "Artículo único. Modificación de la Ley 21/2013, de 9 de"
     ]
   ],
   "terminadas": [
@@ -66327,6 +66579,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title5",
       "art-44",
       "Artículo 44. Terminación de actuaciones y emisión del l"
+    ],
+    [
+      "BOE-A-2018-6651",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "tenedores": [
@@ -67399,6 +67657,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2018-17769",
+      "title2",
+      "articulo-segundo-modificacion-de-la-ley-38-2015-de-29-de-sep",
+      "Artículo segundo. Modificación de la Ley 38/2015, de 29"
     ]
   ],
   "ted": [
@@ -68055,6 +68319,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title3",
       "art-13",
       "Artículo 13. Actuaciones subvencionables."
+    ],
+    [
+      "BOE-A-2018-16674",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-21-2013-de-9-de-diciem",
+      "Artículo único. Modificación de la Ley 21/2013, de 9 de"
     ]
   ],
   "terapeuticas": [
@@ -68601,6 +68871,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2018-17992",
+      "title1",
+      "art-6",
+      "Artículo 6. Actualización de las bases mínimas y otros "
     ]
   ],
   "tema": [
@@ -68903,6 +69179,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "art-5",
       "Artículo 5. Elaboración de pruebas de certificación."
+    ],
+    [
+      "BOE-A-2018-12257",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "termica": [
@@ -69463,6 +69745,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title3",
       "art-5",
       "Artículo 5. Solicitud de exclusión del régimen de comer"
+    ],
+    [
+      "BOE-A-2018-16674",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-21-2013-de-9-de-diciem",
+      "Artículo único. Modificación de la Ley 21/2013, de 9 de"
     ]
   ],
   "termico": [
@@ -70169,6 +70457,72 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title4",
       "art-16",
       "Artículo 16. Tesorero."
+    ],
+    [
+      "BOE-A-2018-9030",
+      "title5",
+      "art-14",
+      "Artículo 14. Ordenadores de pagos."
+    ],
+    [
+      "BOE-A-2018-5616",
+      "title4",
+      "art-22",
+      "Artículo 22. Clases de órganos de gobierno."
+    ],
+    [
+      "BOE-A-2018-5616",
+      "title4",
+      "art-26",
+      "Artículo 26. La Junta de Gobierno."
+    ],
+    [
+      "BOE-A-2018-5616",
+      "title4",
+      "art-31",
+      "Artículo 31. El Tesorero."
+    ],
+    [
+      "BOE-A-2018-5616",
+      "title4",
+      "art-41",
+      "Artículo 41. Órganos del Consejo General."
+    ],
+    [
+      "BOE-A-2018-5616",
+      "title4",
+      "art-45",
+      "Artículo 45. La Junta Ejecutiva."
+    ],
+    [
+      "BOE-A-2018-5616",
+      "title4",
+      "art-46",
+      "Artículo 46. Órganos unipersonales del Consejo General."
+    ],
+    [
+      "BOE-A-2018-4957",
+      "title4",
+      "art-56",
+      "Artículo 56. El Pleno de Consejeros. Competencias y com"
+    ],
+    [
+      "BOE-A-2018-4957",
+      "title4",
+      "art-57",
+      "Artículo 57. El Pleno de Consejeros. Funcionamiento."
+    ],
+    [
+      "BOE-A-2018-4957",
+      "title4",
+      "art-60",
+      "Artículo 60. El Tesorero del Consejo Superior."
+    ],
+    [
+      "BOE-A-2018-4957",
+      "title4",
+      "art-61",
+      "Artículo 61. Procedimiento electoral para la provisión "
     ]
   ],
   "terdecies": [
@@ -70461,6 +70815,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-15-2007-de-3-de-juli",
       "Artículo primero. Modificación de la Ley 15/2007, de 3 "
+    ],
+    [
+      "BOE-A-2018-7512",
+      "title3",
+      "art-14",
+      "Artículo 14. Derechos y obligaciones de los alumnos."
     ]
   ],
   "teleasistencia": [
@@ -71701,6 +72061,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title4",
       "art-14",
       "Artículo 14. Procedimiento de admisión de residuos."
+    ],
+    [
+      "BOE-A-2018-6998",
+      "title1",
+      "articulo-primero-modificacion-del-real-decreto-949-2001-de-3",
+      "Artículo primero. Modificación del Real Decreto 949/200"
     ]
   ],
   "tendido": [
@@ -72393,6 +72759,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title4",
       "art-25",
       "Artículo 25. Forma de ingreso."
+    ],
+    [
+      "BOE-A-2018-17988",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-6-1985-de-1-d",
+      "Artículo único. Modificación de la Ley Orgánica 6/1985,"
     ]
   ],
   "temarios": [
@@ -72783,6 +73155,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title11",
       "art-66",
       "Artículo 66. Colegios de la Abogacía. Régimen jurídico "
+    ],
+    [
+      "BOE-A-2018-17769",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-17-2001-de-7-de-dici",
+      "Artículo primero. Modificación de la Ley 17/2001, de 7 "
     ]
   ],
   "templo": [
@@ -74509,6 +74887,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "art-3",
       "Artículo 3. Principios generales de evaluación de certi"
+    ],
+    [
+      "BOE-A-2018-16432",
+      "title1",
+      "art-7",
+      "Artículo 7. Concurrencia de personas beneficiarias."
     ]
   ],
   "testamentaria": [
@@ -75203,6 +75587,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "articulo-unico-modificaciones-de-la-ley-organica-del-poder-j",
       "Artículo único. Modificaciones de la Ley Orgánica del P"
+    ],
+    [
+      "BOE-A-2018-17988",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-6-1985-de-1-d",
+      "Artículo único. Modificación de la Ley Orgánica 6/1985,"
     ]
   ],
   "terna": [
@@ -75975,6 +76365,18 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title3",
       "art-11",
       "Artículo 11. Retribuciones de los miembros de las Carre"
+    ],
+    [
+      "BOE-A-2018-1831",
+      "title1",
+      "art-6",
+      "Artículo 6. Del Secretario General del Consejo."
+    ],
+    [
+      "BOE-A-2018-1831",
+      "title1",
+      "art-12",
+      "Artículo 12. De la Delegación Española ante el Consejo "
     ]
   ],
   "telepresencia": [
@@ -76137,6 +76539,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title3",
       "art-31",
       "Artículo 31."
+    ],
+    [
+      "BOE-A-2018-16036",
+      "title1",
+      "art-5",
+      "Artículo 5. Reserva de actividad."
     ]
   ],
   "teletrabajo": [
@@ -77749,6 +78157,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title3",
       "art-9",
       "Artículo 9. Erradicación rápida en una fase inicial de "
+    ],
+    [
+      "BOE-A-2018-14804",
+      "title3",
+      "art-7",
+      "Artículo 7. Requisitos de remisión de información."
     ]
   ],
   "teledeteccion": [
@@ -80211,6 +80625,18 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title2",
       "art-8",
       "Artículo 8. Registro de Consignatarios."
+    ],
+    [
+      "BOE-A-2018-17769",
+      "title3",
+      "articulo-cuarto-modificacion-del-texto-refundido-de-la-ley-g",
+      "Artículo cuarto. Modificación del texto refundido de la"
+    ],
+    [
+      "BOE-A-2018-6895",
+      "title3",
+      "art-9",
+      "Artículo 9. Localización."
     ]
   ],
   "temeraria": [
@@ -80921,6 +81347,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title4",
       "art-126-ter",
       "Artículo 126 ter. Criterios de diseño y conservación pa"
+    ],
+    [
+      "BOE-A-2018-17769",
+      "title2",
+      "articulo-segundo-modificacion-de-la-ley-38-2015-de-29-de-sep",
+      "Artículo segundo. Modificación de la Ley 38/2015, de 29"
     ]
   ],
   "tendidos": [
@@ -81231,6 +81663,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title3",
       "articulo-septimo-modificacion-de-la-ley-11-2015-de-18-de-jun",
       "Artículo séptimo. Modificación de la Ley 11/2015, de 18"
+    ],
+    [
+      "BOE-A-2018-16674",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-21-2013-de-9-de-diciem",
+      "Artículo único. Modificación de la Ley 21/2013, de 9 de"
     ]
   ],
   "tensionado": [
@@ -87609,6 +88047,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title4",
       "art-108",
       "Artículo 108. Cuentas del Tesoro Público y operaciones "
+    ],
+    [
+      "BOE-A-2018-9030",
+      "title4",
+      "art-12",
+      "Artículo 12. Movimientos financieros y operaciones de t"
     ]
   ],
   "tesorera": [
@@ -88905,6 +89349,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title5",
       "art-23",
       "Artículo 23. Requisitos de acceso de los deportistas de"
+    ],
+    [
+      "BOE-A-2018-3760",
+      "title2",
+      "art-8",
+      "Artículo 8. Clasificación de las Secretarías."
     ]
   ],
   "telescopicas": [
@@ -89792,6 +90242,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
     ],
     [
       "BOE-A-2020-2738",
+      "title2",
+      "art-8",
+      "Artículo 8. Prospectiva del título en el sector o secto"
+    ],
+    [
+      "BOE-A-2018-4748",
       "title2",
       "art-8",
       "Artículo 8. Prospectiva del título en el sector o secto"
@@ -92339,6 +92795,18 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title2",
       "art-7",
       "Artículo 7. La Casa de la Arquitectura."
+    ],
+    [
+      "BOE-A-2018-16041",
+      "title3",
+      "art-6",
+      "Artículo 6. Objetivo de seguridad para las instalacione"
+    ],
+    [
+      "BOE-A-2018-12257",
+      "title3",
+      "art-12",
+      "Artículo 12. Requisitos y funciones de los CSIRT de ref"
     ]
   ],
   "techa": [
@@ -93095,6 +93563,28 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title7",
       "art-29",
       "Artículo 29. Condecoraciones."
+    ]
+  ],
+  "termofragmentable": [
+    [
+      "BOE-A-2018-6651",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ]
+  ],
+  "tesoreros": [
+    [
+      "BOE-A-2018-3760",
+      "title3",
+      "art-25",
+      "Artículo 25. Desempeño del puesto de Intervención."
+    ],
+    [
+      "BOE-A-2018-3760",
+      "title3",
+      "art-26",
+      "Artículo 26. Desempeño del puesto de Tesorería."
     ]
   ]
 };

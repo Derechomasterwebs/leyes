@@ -2397,6 +2397,12 @@ window.BOE_SEARCH_SHARDS["om"] = {
       "title3",
       "art-24",
       "Artículo 24. Restricciones a los derechos de informació"
+    ],
+    [
+      "BOE-A-2018-12257",
+      "title5",
+      "art-23",
+      "Artículo 23. Flexibilidad en la observancia de los plaz"
     ]
   ],
   "omitido": [

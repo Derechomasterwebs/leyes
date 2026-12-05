@@ -2839,6 +2839,12 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title3",
       "art-10",
       "Artículo 10. Declaración de obligación de servicio públ"
+    ],
+    [
+      "BOE-A-2018-7512",
+      "title5",
+      "art-28",
+      "Artículo 28. Justificación y reembolso de gastos."
     ]
   ],
   "aeronaves": [
@@ -4517,6 +4523,12 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title1",
       "art-5",
       "Artículo 5. Datos del Registro de Nombres de Pasajeros "
+    ],
+    [
+      "BOE-A-2018-16674",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-21-2013-de-9-de-diciem",
+      "Artículo único. Modificación de la Ley 21/2013, de 9 de"
     ]
   ],
   "aeroportuarios": [
@@ -8029,6 +8041,12 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title1",
       "art-3",
       "Artículo 3. Sujetos obligados."
+    ],
+    [
+      "BOE-A-2018-17769",
+      "title3",
+      "articulo-cuarto-modificacion-del-texto-refundido-de-la-ley-g",
+      "Artículo cuarto. Modificación del texto refundido de la"
     ]
   ],
   "aeronautica": [
@@ -10029,6 +10047,12 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2018-9466",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "aerosoles": [
@@ -10587,6 +10611,126 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title1",
       "art-10",
       "Artículo 10. Farmacovigilancia."
+    ],
+    [
+      "BOE-A-2018-2693",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2018-2693",
+      "title1",
+      "art-5",
+      "Artículo 5. Autoridades competentes."
+    ],
+    [
+      "BOE-A-2018-2693",
+      "title3",
+      "art-8",
+      "Artículo 8. Comunicación y transmisión de información e"
+    ],
+    [
+      "BOE-A-2018-2693",
+      "title3",
+      "art-9",
+      "Artículo 9. Comunicación de efectos graves no deseados "
+    ],
+    [
+      "BOE-A-2018-2693",
+      "title3",
+      "art-10",
+      "Artículo 10. Comunicación de efectos graves no deseados"
+    ],
+    [
+      "BOE-A-2018-2693",
+      "title3",
+      "art-11",
+      "Artículo 11. Transmisión de información sobre efectos g"
+    ],
+    [
+      "BOE-A-2018-2693",
+      "title4",
+      "art-12",
+      "Artículo 12. Actividades de control del mercado."
+    ],
+    [
+      "BOE-A-2018-2693",
+      "title4",
+      "art-13",
+      "Artículo 13. Adopción de medidas de protección de la sa"
+    ],
+    [
+      "BOE-A-2018-2693",
+      "title4",
+      "art-14",
+      "Artículo 14. Red de alerta nacional de productos cosmét"
+    ],
+    [
+      "BOE-A-2018-2693",
+      "title4",
+      "art-15",
+      "Artículo 15. Certificados de conformidad de buenas prác"
+    ],
+    [
+      "BOE-A-2018-2693",
+      "title5",
+      "art-16",
+      "Artículo 16. Sistema Español de Cosmetovigilancia."
+    ],
+    [
+      "BOE-A-2018-2693",
+      "title6",
+      "art-18",
+      "Artículo 18. Declaración responsable de actividades de "
+    ],
+    [
+      "BOE-A-2018-2693",
+      "title6",
+      "art-19",
+      "Artículo 19. Contenido de la declaración responsable."
+    ],
+    [
+      "BOE-A-2018-2693",
+      "title6",
+      "art-20",
+      "Artículo 20. Presentación y efectos de la declaración r"
+    ],
+    [
+      "BOE-A-2018-2693",
+      "title6",
+      "art-21",
+      "Artículo 21. Comprobación documental de la declaración "
+    ],
+    [
+      "BOE-A-2018-2693",
+      "title6",
+      "art-22",
+      "Artículo 22. Actuaciones inspectoras de comprobación de"
+    ],
+    [
+      "BOE-A-2018-2693",
+      "title6",
+      "art-23",
+      "Artículo 23. Incumplimiento sobrevenido de la declaraci"
+    ],
+    [
+      "BOE-A-2018-2693",
+      "title6",
+      "art-24",
+      "Artículo 24. Información a las comunidades autónomas."
+    ],
+    [
+      "BOE-A-2018-2693",
+      "title6",
+      "art-25",
+      "Artículo 25. Registro de empresas fabricantes e importa"
+    ],
+    [
+      "BOE-A-2018-2693",
+      "title7",
+      "art-28",
+      "Artículo 28. Importación de productos cosméticos."
     ]
   ],
   "aesap": [

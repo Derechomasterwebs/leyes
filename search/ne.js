@@ -11163,6 +11163,18 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title1",
       "articulo-primero-modificacion-del-reglamento-de-armas-aproba",
       "Artículo primero. Modificación del Reglamento de Armas,"
+    ],
+    [
+      "BOE-A-2018-16036",
+      "title4",
+      "art-51",
+      "Artículo 51. Rechazo de órdenes de pago."
+    ],
+    [
+      "BOE-A-2018-7512",
+      "title4",
+      "art-18",
+      "Artículo 18. Infracciones de las normas de convivencia."
     ]
   ],
   "negra": [
@@ -11377,6 +11389,30 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title2",
       "art-14-2",
       "Artículo 14. Calderas de recuperación de lejías negras."
+    ],
+    [
+      "BOE-A-2018-9466",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2018-9466",
+      "title3",
+      "art-6",
+      "Artículo 6. Elaboración y aprobación del Programa nacio"
+    ],
+    [
+      "BOE-A-2018-9034",
+      "title1",
+      "art-1",
+      "Artículo 1. Declaración del Corredor de migración de ce"
+    ],
+    [
+      "BOE-A-2018-7834",
+      "title1",
+      "art-6",
+      "Artículo 6. Descripción de la condecoración correspondi"
     ]
   ],
   "negociaciones": [
@@ -12489,6 +12525,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title2",
       "art-8",
       "Artículo 8. Aros salvavidas."
+    ],
+    [
+      "BOE-A-2018-16674",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-21-2013-de-9-de-diciem",
+      "Artículo único. Modificación de la Ley 21/2013, de 9 de"
     ]
   ],
   "negociados": [
@@ -13253,6 +13295,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title18",
       "art-87",
       "Artículo 87. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2018-9030",
+      "title4",
+      "art-12",
+      "Artículo 12. Movimientos financieros y operaciones de t"
     ]
   ],
   "negociadora": [
@@ -16083,6 +16131,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title1",
       "art-3",
       "Artículo 3. Principios generales de evaluación de certi"
+    ],
+    [
+      "BOE-A-2018-3760",
+      "title3",
+      "art-22",
+      "Artículo 22. Primer destino."
     ]
   ],
   "negociar": [
@@ -16811,6 +16865,18 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title2",
       "art-5",
       "Artículo 5. Procedimiento de negociación de los planes "
+    ],
+    [
+      "BOE-A-2018-16036",
+      "title1",
+      "art-4",
+      "Artículo 4. Exclusiones a la aplicación."
+    ],
+    [
+      "BOE-A-2018-4748",
+      "title2",
+      "art-6",
+      "Artículo 6. Relación de cualificaciones y unidades de c"
     ]
   ],
   "neonato": [
@@ -25955,6 +26021,24 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title1",
       "articulo-unico-condiciones-especiales-de-aplicacion-del-regi",
       "Artículo único. Condiciones especiales de aplicación de"
+    ],
+    [
+      "BOE-A-2018-17769",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-17-2001-de-7-de-dici",
+      "Artículo primero. Modificación de la Ley 17/2001, de 7 "
+    ],
+    [
+      "BOE-A-2018-16674",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-21-2013-de-9-de-diciem",
+      "Artículo único. Modificación de la Ley 21/2013, de 9 de"
+    ],
+    [
+      "BOE-A-2018-6651",
+      "title2",
+      "art-6",
+      "Artículo 6. Campañas de sensibilización e información."
     ]
   ],
   "negare": [
@@ -26405,6 +26489,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title3",
       "art-12",
       "Artículo 12. Inicio de la prestación de servicios elect"
+    ],
+    [
+      "BOE-A-2018-7512",
+      "title5",
+      "art-28",
+      "Artículo 28. Justificación y reembolso de gastos."
     ]
   ],
   "negar": [
@@ -27211,6 +27301,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title3",
       "art-70",
       "Artículo 70. Obligaciones de información periódica a la"
+    ],
+    [
+      "BOE-A-2018-4748",
+      "title3",
+      "art-9",
+      "Artículo 9. Objetivos generales."
     ]
   ],
   "negacion": [
@@ -28717,6 +28813,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title3",
       "art-24",
       "Artículo 24. Restricciones a los derechos de informació"
+    ],
+    [
+      "BOE-A-2018-16036",
+      "title3",
+      "art-33",
+      "Artículo 33. Modificación de las condiciones del contra"
     ]
   ],
   "neutrales": [
@@ -29429,6 +29531,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2018-5616",
+      "title5",
+      "art-55",
+      "Artículo 55. Recursos económicos de los Colegios y del "
     ]
   ],
   "neutrones": [
@@ -29563,6 +29671,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title5",
       "art-11",
       "Artículo 11. Denegación de solicitudes de autorización "
+    ],
+    [
+      "BOE-A-2018-14747",
+      "title1",
+      "articulo-unico-consideracion-como-genero-prohibido-de-determ",
+      "Artículo único. Consideración como género prohibido de "
     ]
   ],
   "neumaticas": [
@@ -29673,6 +29787,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title3",
       "art-13",
       "Artículo 13. Material diverso."
+    ],
+    [
+      "BOE-A-2018-14747",
+      "title1",
+      "articulo-unico-consideracion-como-genero-prohibido-de-determ",
+      "Artículo único. Consideración como género prohibido de "
     ]
   ],
   "nevada": [
@@ -30021,6 +30141,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title2",
       "art-40",
       "Artículo 40. Concurrencia de procedimiento judicial y d"
+    ],
+    [
+      "BOE-A-2018-17769",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-17-2001-de-7-de-dici",
+      "Artículo primero. Modificación de la Ley 17/2001, de 7 "
     ]
   ],
   "nectar": [
@@ -30531,6 +30657,14 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title2",
       "art-1-2",
       "Artículo 1. Vehículos subvencionables."
+    ]
+  ],
+  "nervado": [
+    [
+      "BOE-A-2018-7834",
+      "title1",
+      "art-6",
+      "Artículo 6. Descripción de la condecoración correspondi"
     ]
   ]
 };

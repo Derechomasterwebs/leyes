@@ -597,6 +597,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title7",
       "art-101",
       "Artículo 101. Permiso por acogimiento, guarda con fines"
+    ],
+    [
+      "BOE-A-2018-6895",
+      "title2",
+      "art-7",
+      "Artículo 7. Efectos de la autorización de residencia te"
     ]
   ],
   "psicologica": [
@@ -1819,6 +1825,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title3",
       "art-18",
       "Artículo 18. Principios del procedimiento disciplinario"
+    ],
+    [
+      "BOE-A-2018-7512",
+      "title4",
+      "art-18",
+      "Artículo 18. Infracciones de las normas de convivencia."
     ]
   ],
   "psiquico": [
@@ -1989,6 +2001,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title2",
       "art-7",
       "Artículo 7. Pensiones por inutilidad para el servicio."
+    ],
+    [
+      "BOE-A-2018-7512",
+      "title2",
+      "art-10",
+      "Artículo 10. Documentación que se acompaña a las solici"
     ]
   ],
   "psiquicamente": [
@@ -3579,6 +3597,24 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title1",
       "art-5",
       "Artículo 5. Expediente de Clases Pasivas."
+    ],
+    [
+      "BOE-A-2018-6895",
+      "title2",
+      "art-3",
+      "Artículo 3. Residencia habitual."
+    ],
+    [
+      "BOE-A-2018-6895",
+      "title2",
+      "art-4",
+      "Artículo 4. Comunicación y procedimiento para fijar la "
+    ],
+    [
+      "BOE-A-2018-6895",
+      "title2",
+      "art-7",
+      "Artículo 7. Efectos de la autorización de residencia te"
     ]
   ],
   "psiquiatrico": [
@@ -4871,6 +4907,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title3",
       "art-23",
       "Artículo 23. Reconocimientos psicofísicos."
+    ],
+    [
+      "BOE-A-2018-6895",
+      "title2",
+      "art-7",
+      "Artículo 7. Efectos de la autorización de residencia te"
     ]
   ],
   "psicologo": [
@@ -4907,6 +4949,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title1",
       "articulo-noveno",
       "Artículo noveno."
+    ],
+    [
+      "BOE-A-2018-7512",
+      "title4",
+      "art-18",
+      "Artículo 18. Infracciones de las normas de convivencia."
     ]
   ],
   "psicotecnia": [

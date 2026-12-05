@@ -6613,6 +6613,12 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title2",
       "art-3",
       "Artículo 3. Establecimientos que producen alimentos con"
+    ],
+    [
+      "BOE-A-2018-16674",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-21-2013-de-9-de-diciem",
+      "Artículo único. Modificación de la Ley 21/2013, de 9 de"
     ]
   ],
   "otorgue": [
@@ -10029,6 +10035,12 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title1",
       "articulo-segundo-modificacion-del-codigo-civil",
       "Artículo segundo. Modificación del Código Civil."
+    ],
+    [
+      "BOE-A-2018-17769",
+      "title2",
+      "articulo-segundo-modificacion-de-la-ley-38-2015-de-29-de-sep",
+      "Artículo segundo. Modificación de la Ley 38/2015, de 29"
     ]
   ],
   "otorgandole": [
@@ -12133,6 +12145,24 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title1",
       "art-13",
       "Artículo 13. Obligaciones de las entidades beneficiaria"
+    ],
+    [
+      "BOE-A-2018-17769",
+      "title2",
+      "articulo-tercero-modificacion-de-la-ley-3-2013-de-4-de-junio",
+      "Artículo tercero. Modificación de la Ley 3/2013, de 4 d"
+    ],
+    [
+      "BOE-A-2018-16674",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-21-2013-de-9-de-diciem",
+      "Artículo único. Modificación de la Ley 21/2013, de 9 de"
+    ],
+    [
+      "BOE-A-2018-5616",
+      "title3",
+      "art-18",
+      "Artículo 18. Visado."
     ]
   ],
   "otorgable": [

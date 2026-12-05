@@ -2201,6 +2201,12 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title2",
       "art-20",
       "Artículo 20. Beneficios fiscales especiales."
+    ],
+    [
+      "BOE-A-2018-5616",
+      "title5",
+      "art-55",
+      "Artículo 55. Recursos económicos de los Colegios y del "
     ]
   ],
   "lugares": [
@@ -4135,6 +4141,12 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title1",
       "art-5",
       "Artículo 5. Contenidos y requisitos de las actividades "
+    ],
+    [
+      "BOE-A-2018-9463",
+      "title4",
+      "art-17",
+      "Artículo 17. Procedimiento de recogida y comunicación d"
     ]
   ],
   "lucrativos": [
@@ -4955,6 +4967,18 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title1",
       "art-5",
       "Artículo 5. Objetivos y temáticas de las actividades fo"
+    ],
+    [
+      "BOE-A-2018-4753",
+      "title4",
+      "art-16",
+      "Artículo 16. Funciones de la Oficina."
+    ],
+    [
+      "BOE-A-2018-4753",
+      "title4",
+      "art-18",
+      "Artículo 18. Funciones."
     ]
   ],
   "lugano": [
@@ -5327,6 +5351,12 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title6",
       "art-104",
       "Artículo 104. Tasas."
+    ],
+    [
+      "BOE-A-2018-16674",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-21-2013-de-9-de-diciem",
+      "Artículo único. Modificación de la Ley 21/2013, de 9 de"
     ]
   ],
   "lubrificantes": [
@@ -5969,6 +5999,24 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title3",
       "art-9",
       "Artículo 9. Funciones y facultades."
+    ],
+    [
+      "BOE-A-2018-16674",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-21-2013-de-9-de-diciem",
+      "Artículo único. Modificación de la Ley 21/2013, de 9 de"
+    ],
+    [
+      "BOE-A-2018-16036",
+      "title2",
+      "art-22",
+      "Artículo 22. Solicitud de ejercicio del derecho de esta"
+    ],
+    [
+      "BOE-A-2018-9466",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "lucrativas": [
@@ -6133,6 +6181,12 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title8",
       "art-24",
       "Artículo 24. Devengo."
+    ],
+    [
+      "BOE-A-2018-16036",
+      "title1",
+      "art-4",
+      "Artículo 4. Exclusiones a la aplicación."
     ]
   ],
   "luminica": [
@@ -6493,6 +6547,12 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title6",
       "art-24",
       "Artículo 24. Infracciones."
+    ],
+    [
+      "BOE-A-2018-14747",
+      "title1",
+      "articulo-unico-consideracion-como-genero-prohibido-de-determ",
+      "Artículo único. Consideración como género prohibido de "
     ]
   ],
   "lucernarios": [
@@ -6965,6 +7025,12 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title7",
       "art-43",
       "Artículo 43. Actuaciones subvencionables."
+    ],
+    [
+      "BOE-A-2018-16674",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-21-2013-de-9-de-diciem",
+      "Artículo único. Modificación de la Ley 21/2013, de 9 de"
     ]
   ],
   "luna": [

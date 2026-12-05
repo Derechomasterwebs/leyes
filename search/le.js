@@ -259,6 +259,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title12",
       "art-62",
       "Artículo 62. Relaciones con los clientes y las clientas"
+    ],
+    [
+      "BOE-A-2018-4957",
+      "title3",
+      "art-47",
+      "Artículo 47. Calificación de las infracciones."
     ]
   ],
   "lecho": [
@@ -435,6 +441,18 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title4",
       "art-11",
       "Artículo 11. Proyecto de extracción."
+    ],
+    [
+      "BOE-A-2018-14804",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2018-9034",
+      "title1",
+      "art-1",
+      "Artículo 1. Declaración del Corredor de migración de ce"
     ]
   ],
   "les": [
@@ -2769,6 +2787,36 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "art-8",
       "Artículo 8. Secretaría de la Comisión."
+    ],
+    [
+      "BOE-A-2018-11141",
+      "title1",
+      "art-8",
+      "Artículo 8. La Comisión Permanente."
+    ],
+    [
+      "BOE-A-2018-5616",
+      "title4",
+      "art-30",
+      "Artículo 30. El Secretario."
+    ],
+    [
+      "BOE-A-2018-4957",
+      "title4",
+      "art-59",
+      "Artículo 59. El Secretario general."
+    ],
+    [
+      "BOE-A-2018-3760",
+      "title2",
+      "art-3",
+      "Artículo 3. Función pública de secretaría."
+    ],
+    [
+      "BOE-A-2018-1831",
+      "title1",
+      "art-6",
+      "Artículo 6. Del Secretario General del Consejo."
     ]
   ],
   "legales": [
@@ -9071,6 +9119,18 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title2",
       "art-8",
       "Artículo 8. Indemnizaciones por lesiones permanentes."
+    ],
+    [
+      "BOE-A-2018-17769",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-17-2001-de-7-de-dici",
+      "Artículo primero. Modificación de la Ley 17/2001, de 7 "
+    ],
+    [
+      "BOE-A-2018-6895",
+      "title2",
+      "art-6",
+      "Artículo 6. Procedimiento para la autorización de la re"
     ]
   ],
   "legislativo": [
@@ -11549,6 +11609,18 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title3",
       "art-21",
       "Artículo 21. Publicidad."
+    ],
+    [
+      "BOE-A-2018-17769",
+      "title3",
+      "articulo-cuarto-modificacion-del-texto-refundido-de-la-ley-g",
+      "Artículo cuarto. Modificación del texto refundido de la"
+    ],
+    [
+      "BOE-A-2018-9463",
+      "title2",
+      "art-7",
+      "Artículo 7. Identificación y marcado de las canales."
     ]
   ],
   "legitimo": [
@@ -13553,6 +13625,30 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "art-5",
       "Artículo 5. Elaboración de pruebas de certificación."
+    ],
+    [
+      "BOE-A-2018-17769",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-17-2001-de-7-de-dici",
+      "Artículo primero. Modificación de la Ley 17/2001, de 7 "
+    ],
+    [
+      "BOE-A-2018-17769",
+      "title3",
+      "articulo-cuarto-modificacion-del-texto-refundido-de-la-ley-g",
+      "Artículo cuarto. Modificación del texto refundido de la"
+    ],
+    [
+      "BOE-A-2018-10941",
+      "title3",
+      "art-7",
+      "Artículo 7. Estudios comprendidos."
+    ],
+    [
+      "BOE-A-2018-4957",
+      "title5",
+      "art-73",
+      "Artículo 73. Principio de no discriminación por razón d"
     ]
   ],
   "lectivos": [
@@ -13795,6 +13891,18 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "art-4",
       "Artículo 4. Tiempos lectivos mínimos."
+    ],
+    [
+      "BOE-A-2018-10941",
+      "title2",
+      "art-3",
+      "Artículo 3. Cuantías de las becas y ayudas al estudio d"
+    ],
+    [
+      "BOE-A-2018-10941",
+      "title2",
+      "art-4",
+      "Artículo 4. Cuantías de las becas y ayudas al estudio d"
     ]
   ],
   "lectiva": [
@@ -14543,6 +14651,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "art-1",
       "Artículo 1. Tramitación de la impugnación de expediente"
+    ],
+    [
+      "BOE-A-2018-17769",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-17-2001-de-7-de-dici",
+      "Artículo primero. Modificación de la Ley 17/2001, de 7 "
     ]
   ],
   "lesiona": [
@@ -14763,6 +14877,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title11",
       "art-142",
       "Artículo 142. Clases de responsabilidad."
+    ],
+    [
+      "BOE-A-2018-5616",
+      "title3",
+      "art-13",
+      "Artículo 13. Derechos corporativos de los colegiados."
     ]
   ],
   "legitimados": [
@@ -17687,6 +17807,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title2",
       "art-6",
       "Artículo 6. Concesión de la licencia."
+    ],
+    [
+      "BOE-A-2018-4957",
+      "title3",
+      "art-20",
+      "Artículo 20. Requisitos para la incorporación."
     ]
   ],
   "legitimacion": [
@@ -19167,6 +19293,24 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2018-17992",
+      "title2",
+      "art-12",
+      "Artículo 12. Reglas de afectación de las cuantías del s"
+    ],
+    [
+      "BOE-A-2018-16036",
+      "title5",
+      "art-71",
+      "Artículo 71. Disposiciones generales."
+    ],
+    [
+      "BOE-A-2018-4957",
+      "title4",
+      "art-64",
+      "Artículo 64. Eficacia de los acuerdos."
     ]
   ],
   "legitima": [
@@ -20665,6 +20809,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title12",
       "art-63",
       "Artículo 63. Relaciones con otros colegiados y colegiad"
+    ],
+    [
+      "BOE-A-2018-16674",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-21-2013-de-9-de-diciem",
+      "Artículo único. Modificación de la Ley 21/2013, de 9 de"
     ]
   ],
   "legislativas": [
@@ -23881,6 +24031,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title5",
       "art-18",
       "Artículo 18. Composición del patrimonio."
+    ],
+    [
+      "BOE-A-2018-4957",
+      "title3",
+      "art-40",
+      "Artículo 40. Recursos económicos."
     ]
   ],
   "lesivas": [
@@ -30075,6 +30231,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "articulo-septimo-modificacion-de-la-ley-15-2015-de-2-de-juli",
       "Artículo séptimo. Modificación de la Ley 15/2015, de 2 "
+    ],
+    [
+      "BOE-A-2018-5616",
+      "title4",
+      "art-39",
+      "Artículo 39. Funciones del Consejo General."
     ]
   ],
   "leyendas": [
@@ -31211,6 +31373,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "art-5",
       "Artículo 5. Elaboración de pruebas de certificación."
+    ],
+    [
+      "BOE-A-2018-9462",
+      "title1",
+      "art-5",
+      "Artículo 5. Pesaje, clasificación y marcado."
     ]
   ],
   "lectora": [
@@ -36165,6 +36333,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "articulo-sexto-modificacion-del-texto-refundido-de-la-ley-de",
       "Artículo sexto. Modificación del Texto Refundido de la "
+    ],
+    [
+      "BOE-A-2018-4957",
+      "title4",
+      "art-62",
+      "Artículo 62. La moción de censura."
     ]
   ],
   "leido": [
@@ -37165,6 +37339,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "art-16",
       "Artículo 16. Justificación de los gastos, cuantía de la"
+    ],
+    [
+      "BOE-A-2018-10941",
+      "title2",
+      "art-3",
+      "Artículo 3. Cuantías de las becas y ayudas al estudio d"
     ]
   ],
   "lechos": [
@@ -38915,6 +39095,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title4",
       "art-17",
       "Artículo 17. Infracciones graves."
+    ],
+    [
+      "BOE-A-2018-4753",
+      "title6",
+      "art-35",
+      "Artículo 35. Recursos económicos."
     ]
   ],
   "legitiman": [
@@ -39689,6 +39875,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title7",
       "art-27",
       "Artículo 27. Escudo."
+    ],
+    [
+      "BOE-A-2018-7834",
+      "title1",
+      "art-6",
+      "Artículo 6. Descripción de la condecoración correspondi"
     ]
   ],
   "ler": [
@@ -40071,6 +40263,18 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title3",
       "art-25",
       "Artículo 25. Requisitos generales."
+    ],
+    [
+      "BOE-A-2018-17769",
+      "title3",
+      "articulo-cuarto-modificacion-del-texto-refundido-de-la-ley-g",
+      "Artículo cuarto. Modificación del texto refundido de la"
+    ],
+    [
+      "BOE-A-2018-9463",
+      "title2",
+      "art-7",
+      "Artículo 7. Identificación y marcado de las canales."
     ]
   ],
   "lenguajes": [
@@ -40313,6 +40517,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title9",
       "art-92",
       "Artículo 92."
+    ],
+    [
+      "BOE-A-2018-16041",
+      "title4",
+      "art-32",
+      "Artículo 32. Experiencia operativa."
     ]
   ],
   "legalizaciones": [
@@ -40735,6 +40945,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title4",
       "art-19",
       "Artículo 19. La Secretaría del Patronato, de la Comisió"
+    ],
+    [
+      "BOE-A-2018-12131",
+      "title2",
+      "articulo-segundo-modificacion-de-la-ley-10-2010-de-28-de-abr",
+      "Artículo segundo. Modificación de la Ley 10/2010, de 28"
     ]
   ],
   "leader": [
@@ -40871,6 +41087,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title3",
       "art-25",
       "Artículo 25."
+    ],
+    [
+      "BOE-A-2018-16674",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-21-2013-de-9-de-diciem",
+      "Artículo único. Modificación de la Ley 21/2013, de 9 de"
     ]
   ],
   "legislativo1": [
@@ -41661,6 +41883,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title2",
       "art-10",
       "Artículo 10. Dimensiones y caracteres de la marca sanit"
+    ],
+    [
+      "BOE-A-2018-9462",
+      "title1",
+      "art-3",
+      "Artículo 3. Clasificación obligatoria de canales y exce"
     ]
   ],
   "lee": [
@@ -42881,6 +43109,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title13",
       "art-126",
       "Artículo 126. Infracciones leves."
+    ],
+    [
+      "BOE-A-2018-4957",
+      "title3",
+      "art-47",
+      "Artículo 47. Calificación de las infracciones."
     ]
   ],
   "levedad": [
@@ -42983,6 +43217,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title4",
       "art-24",
       "Artículo 24. Información a los consumidores, usuarios, "
+    ],
+    [
+      "BOE-A-2018-17769",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-17-2001-de-7-de-dici",
+      "Artículo primero. Modificación de la Ley 17/2001, de 7 "
     ]
   ],
   "leporidos": [
@@ -44141,6 +44381,14 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "art-5",
       "Artículo 5. Elaboración de pruebas de certificación."
+    ]
+  ],
+  "legumbre": [
+    [
+      "BOE-A-2018-6651",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ]
 };

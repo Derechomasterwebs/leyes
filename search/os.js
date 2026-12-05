@@ -4059,6 +4059,18 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title5",
       "art-20",
       "Artículo 20. Uso y empleo de las condecoraciones."
+    ],
+    [
+      "BOE-A-2018-7834",
+      "title1",
+      "art-6",
+      "Artículo 6. Descripción de la condecoración correspondi"
+    ],
+    [
+      "BOE-A-2018-7834",
+      "title1",
+      "art-7",
+      "Artículo 7. Descripción del pasador de la medalla de ca"
     ]
   ],
   "ostentada": [
@@ -5619,6 +5631,12 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-1-2005-de-9-de-marzo-p",
       "Artículo único. Modificación de la Ley 1/2005, de 9 de "
+    ],
+    [
+      "BOE-A-2018-16674",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-21-2013-de-9-de-diciem",
+      "Artículo único. Modificación de la Ley 21/2013, de 9 de"
     ]
   ],
   "ostentando": [
@@ -5921,6 +5939,12 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title4",
       "art-13",
       "Artículo 13. Tiempos para ingreso o ascensos."
+    ],
+    [
+      "BOE-A-2018-5616",
+      "title4",
+      "art-35",
+      "Artículo 35. Cargos electivos y derecho de sufragio act"
     ]
   ],
   "ostentaria": [
@@ -6135,6 +6159,12 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title1",
       "art-4",
       "Artículo 4. Igualdad de trato y de oportunidades y no d"
+    ],
+    [
+      "BOE-A-2018-12131",
+      "title2",
+      "articulo-segundo-modificacion-de-la-ley-10-2010-de-28-de-abr",
+      "Artículo segundo. Modificación de la Ley 10/2010, de 28"
     ]
   ],
   "oscilara": [
@@ -6851,6 +6881,12 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title3",
       "art-90",
       "Artículo 90. Uso de armas y ejercicios de tiro."
+    ],
+    [
+      "BOE-A-2018-5616",
+      "title7",
+      "art-60",
+      "Artículo 60. Sanciones."
     ]
   ],
   "osce": [

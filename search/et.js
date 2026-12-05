@@ -889,6 +889,12 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title2",
       "art-15",
       "Artículo 15. Protección de los datos de carácter person"
+    ],
+    [
+      "BOE-A-2018-16036",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación a los servicios de pag"
     ]
   ],
   "etiquetado": [
@@ -3493,6 +3499,30 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title4",
       "art-34",
       "Artículo 34. Obtención, manipulación y análisis de mues"
+    ],
+    [
+      "BOE-A-2018-17776",
+      "title1",
+      "art-3",
+      "Artículo 3. Procedimiento de comunicación de puesta en "
+    ],
+    [
+      "BOE-A-2018-17776",
+      "title1",
+      "art-4",
+      "Artículo 4. Contenido de la comunicación."
+    ],
+    [
+      "BOE-A-2018-9463",
+      "title2",
+      "art-7",
+      "Artículo 7. Identificación y marcado de las canales."
+    ],
+    [
+      "BOE-A-2018-9463",
+      "title5",
+      "art-19",
+      "Artículo 19. Controles."
     ]
   ],
   "etapas": [
@@ -5427,6 +5457,12 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title3",
       "art-18",
       "Artículo 18. Obligaciones de las personas colegiadas en"
+    ],
+    [
+      "BOE-A-2019-3700",
+      "title3",
+      "art-13",
+      "Artículo 13. Deberes específicos en materia de investig"
     ]
   ],
   "etnologico": [
@@ -6079,6 +6115,18 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title3",
       "art-11",
       "Artículo 11. Aspectos de un estudio observacional con m"
+    ],
+    [
+      "BOE-A-2019-3700",
+      "title3",
+      "art-12",
+      "Artículo 12. Derechos específicos en materia de investi"
+    ],
+    [
+      "BOE-A-2018-12131",
+      "title2",
+      "articulo-segundo-modificacion-de-la-ley-10-2010-de-28-de-abr",
+      "Artículo segundo. Modificación de la Ley 10/2010, de 28"
     ]
   ],
   "etiquetas": [
@@ -6603,6 +6651,30 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title2",
       "art-5",
       "Artículo 5. Responsabilidades y obligaciones del titula"
+    ],
+    [
+      "BOE-A-2018-17769",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-17-2001-de-7-de-dici",
+      "Artículo primero. Modificación de la Ley 17/2001, de 7 "
+    ],
+    [
+      "BOE-A-2018-9463",
+      "title2",
+      "art-7",
+      "Artículo 7. Identificación y marcado de las canales."
+    ],
+    [
+      "BOE-A-2018-6651",
+      "title2",
+      "art-5",
+      "Artículo 5. Obligaciones de marcado de las bolsas de pl"
+    ],
+    [
+      "BOE-A-2018-2693",
+      "title2",
+      "art-7",
+      "Artículo 7. Etiquetado de los productos cosméticos que "
     ]
   ],
   "etico": [
@@ -7115,6 +7187,18 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title1",
       "art-3",
       "Artículo 3. Justificación de las exposiciones médicas."
+    ],
+    [
+      "BOE-A-2018-11141",
+      "title1",
+      "art-7",
+      "Artículo 7. La Asamblea ejecutiva."
+    ],
+    [
+      "BOE-A-2018-11141",
+      "title1",
+      "art-13",
+      "Artículo 13. Régimen económico y patrimonial."
     ]
   ],
   "etnicas": [
@@ -8049,6 +8133,24 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title1",
       "art-3",
       "Artículo 3. Justificación de las exposiciones médicas."
+    ],
+    [
+      "BOE-A-2019-3700",
+      "title3",
+      "art-13",
+      "Artículo 13. Deberes específicos en materia de investig"
+    ],
+    [
+      "BOE-A-2018-5616",
+      "title2",
+      "art-6",
+      "Artículo 6. Fines y funciones de los Colegios."
+    ],
+    [
+      "BOE-A-2018-4957",
+      "title3",
+      "art-7",
+      "Artículo 7. Enumeración."
     ]
   ],
   "etiquetados": [
@@ -8789,6 +8891,12 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title22",
       "art-32-3",
       "Artículo 32. Normas específicas para el otorgamiento de"
+    ],
+    [
+      "BOE-A-2018-9034",
+      "title1",
+      "art-1",
+      "Artículo 1. Declaración del Corredor de migración de ce"
     ]
   ],
   "etrs89": [
@@ -8839,6 +8947,12 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title1",
       "art-2",
       "Artículo 2. Aprobación de la ampliación del Área Marina"
+    ],
+    [
+      "BOE-A-2018-9034",
+      "title1",
+      "art-1",
+      "Artículo 1. Declaración del Corredor de migración de ce"
     ]
   ],
   "ett": [
@@ -9553,6 +9667,14 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title1",
       "art-7",
       "Artículo 7. Requisitos y obligaciones de sanidad animal"
+    ]
+  ],
+  "etca": [
+    [
+      "BOE-A-2018-9466",
+      "title2",
+      "art-5",
+      "Artículo 5. Mecanismos de flexibilidad."
     ]
   ]
 };

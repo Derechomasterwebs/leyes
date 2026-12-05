@@ -8839,6 +8839,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2018-9462",
+      "title1",
+      "art-3",
+      "Artículo 3. Clasificación obligatoria de canales y exce"
     ]
   ],
   "quorum": [
@@ -9327,6 +9333,42 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title5",
       "art-19",
       "Artículo 19. Funciones y régimen jurídico de la Comisió"
+    ],
+    [
+      "BOE-A-2018-5616",
+      "title4",
+      "art-24",
+      "Artículo 24. Régimen de funcionamiento de la Junta gene"
+    ],
+    [
+      "BOE-A-2018-5616",
+      "title4",
+      "art-44",
+      "Artículo 44. Funcionamiento del Pleno."
+    ],
+    [
+      "BOE-A-2018-5616",
+      "title4",
+      "art-45",
+      "Artículo 45. La Junta Ejecutiva."
+    ],
+    [
+      "BOE-A-2018-4957",
+      "title3",
+      "art-9",
+      "Artículo 9. La Asamblea General de los Colegiados."
+    ],
+    [
+      "BOE-A-2018-4957",
+      "title4",
+      "art-55",
+      "Artículo 55. La Asamblea General. Funcionamiento."
+    ],
+    [
+      "BOE-A-2018-4957",
+      "title4",
+      "art-57",
+      "Artículo 57. El Pleno de Consejeros. Funcionamiento."
     ]
   ],
   "quejas": [
@@ -12803,6 +12845,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title4",
       "art-32",
       "Artículo 32. Presentación de documentos y recuentos de "
+    ],
+    [
+      "BOE-A-2018-16674",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-21-2013-de-9-de-diciem",
+      "Artículo único. Modificación de la Ley 21/2013, de 9 de"
     ]
   ],
   "quioscos": [
@@ -13763,6 +13811,36 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title1",
       "art-3",
       "Artículo 3. Vigilancia de la cultura justa en la notifi"
+    ],
+    [
+      "BOE-A-2018-5616",
+      "title5",
+      "art-52",
+      "Artículo 52. Otras reclamaciones."
+    ],
+    [
+      "BOE-A-2018-5616",
+      "title9",
+      "art-68",
+      "Artículo 68. Memoria anual."
+    ],
+    [
+      "BOE-A-2018-5616",
+      "title9",
+      "art-69",
+      "Artículo 69. Servicio de atención a los colegiados y a "
+    ],
+    [
+      "BOE-A-2018-4957",
+      "title3",
+      "art-7",
+      "Artículo 7. Enumeración."
+    ],
+    [
+      "BOE-A-2018-4957",
+      "title4",
+      "art-69",
+      "Artículo 69. Memoria anual."
     ]
   ],
   "quinto": [
@@ -17047,6 +17125,24 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title3",
       "art-7",
       "Artículo 7. Medidas en materia de Seguridad Social rela"
+    ],
+    [
+      "BOE-A-2018-16432",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2018-16432",
+      "title1",
+      "art-3",
+      "Artículo 3. Mejora de la pensión de viudedad ordinaria."
+    ],
+    [
+      "BOE-A-2018-10757",
+      "title1",
+      "articulo-unico-aprobacion-del-acuerdo-adoptado-por-la-mesa-g",
+      "Artículo único. Aprobación del acuerdo adoptado por la "
     ]
   ],
   "quedo": [
@@ -18057,6 +18153,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title2",
       "art-1",
       "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2018-16674",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-21-2013-de-9-de-diciem",
+      "Artículo único. Modificación de la Ley 21/2013, de 9 de"
     ]
   ],
   "quesos": [
@@ -21305,6 +21407,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title3",
       "art-8",
       "Artículo 8. Información a suministrar."
+    ],
+    [
+      "BOE-A-2018-16674",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-21-2013-de-9-de-diciem",
+      "Artículo único. Modificación de la Ley 21/2013, de 9 de"
     ]
   ],
   "quimico": [
@@ -21853,6 +21961,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title1",
       "art-8",
       "Artículo 8. Medidas adicionales y acciones reforzadas."
+    ],
+    [
+      "BOE-A-2018-16674",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-21-2013-de-9-de-diciem",
+      "Artículo único. Modificación de la Ley 21/2013, de 9 de"
     ]
   ],
   "quiebra": [
@@ -22407,6 +22521,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title7",
       "art-95",
       "Artículo 95. Participación de los municipios en los tri"
+    ],
+    [
+      "BOE-A-2018-12131",
+      "title2",
+      "articulo-segundo-modificacion-de-la-ley-10-2010-de-28-de-abr",
+      "Artículo segundo. Modificación de la Ley 10/2010, de 28"
     ]
   ],
   "quincena": [

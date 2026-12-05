@@ -7479,6 +7479,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title1",
       "art-5",
       "Artículo 5. Elaboración de pruebas de certificación."
+    ],
+    [
+      "BOE-A-2018-4957",
+      "title3",
+      "art-7",
+      "Artículo 7. Enumeración."
     ]
   ],
   "taquillas": [
@@ -8071,6 +8077,24 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title3",
       "art-22",
       "Artículo 22. Jornada laboral."
+    ],
+    [
+      "BOE-A-2018-16036",
+      "title4",
+      "art-47",
+      "Artículo 47. Operaciones de pago en las cuales el impor"
+    ],
+    [
+      "BOE-A-2018-14804",
+      "title6",
+      "art-19",
+      "Artículo 19. Intercambio de información y transparencia"
+    ],
+    [
+      "BOE-A-2018-5616",
+      "title4",
+      "art-24",
+      "Artículo 24. Régimen de funcionamiento de la Junta gene"
     ]
   ],
   "tacita": [
@@ -9077,6 +9101,36 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title1",
       "art-8",
       "Artículo 8. Instrucción del procedimiento."
+    ],
+    [
+      "BOE-A-2018-16674",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-21-2013-de-9-de-diciem",
+      "Artículo único. Modificación de la Ley 21/2013, de 9 de"
+    ],
+    [
+      "BOE-A-2018-6998",
+      "title1",
+      "articulo-segundo-modificacion-del-real-decreto-1434-2002-de-",
+      "Artículo segundo. Modificación del Real Decreto 1434/20"
+    ],
+    [
+      "BOE-A-2018-5616",
+      "title4",
+      "art-36",
+      "Artículo 36. Procedimiento electoral."
+    ],
+    [
+      "BOE-A-2018-5616",
+      "title5",
+      "art-47",
+      "Artículo 47. Régimen de la actividad de los entes coleg"
+    ],
+    [
+      "BOE-A-2018-3760",
+      "title2",
+      "art-3",
+      "Artículo 3. Función pública de secretaría."
     ]
   ],
   "tablones": [
@@ -9223,6 +9277,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title4",
       "art-14",
       "Artículo 14. Listado de Traductores Jurados e Intérpret"
+    ],
+    [
+      "BOE-A-2018-7512",
+      "title2",
+      "art-13",
+      "Artículo 13. Procedimiento para la convocatoria de los "
     ]
   ],
   "tasacion": [
@@ -13609,6 +13669,18 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title1",
       "art-7",
       "Artículo 7. Evaluación y calificación de pruebas de cer"
+    ],
+    [
+      "BOE-A-2018-6895",
+      "title2",
+      "art-6",
+      "Artículo 6. Procedimiento para la autorización de la re"
+    ],
+    [
+      "BOE-A-2018-4748",
+      "title4",
+      "art-15",
+      "Artículo 15. Correspondencia de los módulos profesional"
     ]
   ],
   "taxonomia": [
@@ -13905,6 +13977,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title3",
       "art-21",
       "Artículo 21. Trámites previos."
+    ],
+    [
+      "BOE-A-2018-5616",
+      "title3",
+      "art-20",
+      "Artículo 20. Honorarios profesionales."
     ]
   ],
   "tarifa": [
@@ -15535,6 +15613,18 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title8",
       "art-1-8",
       "Artículo 1. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2018-14747",
+      "title1",
+      "articulo-unico-consideracion-como-genero-prohibido-de-determ",
+      "Artículo único. Consideración como género prohibido de "
+    ],
+    [
+      "BOE-A-2018-6998",
+      "title1",
+      "articulo-primero-modificacion-del-real-decreto-949-2001-de-3",
+      "Artículo primero. Modificación del Real Decreto 949/200"
     ]
   ],
   "tarjetas": [
@@ -16179,6 +16269,18 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title1",
       "articulo-primero-modificacion-del-reglamento-de-armas-aproba",
       "Artículo primero. Modificación del Reglamento de Armas,"
+    ],
+    [
+      "BOE-A-2018-16036",
+      "title1",
+      "art-4",
+      "Artículo 4. Exclusiones a la aplicación."
+    ],
+    [
+      "BOE-A-2018-16036",
+      "title4",
+      "art-37",
+      "Artículo 37. Confirmación de la disponibilidad de fondo"
     ]
   ],
   "talones": [
@@ -16857,6 +16959,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title2",
       "art-3",
       "Artículo 3. Fines."
+    ],
+    [
+      "BOE-A-2018-17769",
+      "title2",
+      "articulo-segundo-modificacion-de-la-ley-38-2015-de-29-de-sep",
+      "Artículo segundo. Modificación de la Ley 38/2015, de 29"
     ]
   ],
   "tabletas": [
@@ -18671,6 +18779,18 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title1",
       "articulo-primero-modificacion-del-reglamento-de-armas-aproba",
       "Artículo primero. Modificación del Reglamento de Armas,"
+    ],
+    [
+      "BOE-A-2018-17992",
+      "title1",
+      "art-5",
+      "Artículo 5. Cotización en el Sistema Especial para Trab"
+    ],
+    [
+      "BOE-A-2018-11335",
+      "title1",
+      "art-3",
+      "Artículo 3. Impartición de enseñanzas."
     ]
   ],
   "tableros": [
@@ -21019,6 +21139,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title3",
       "art-17",
       "Artículo 17. Cómputo de la energía de subasta."
+    ],
+    [
+      "BOE-A-2018-12257",
+      "title7",
+      "art-36",
+      "Artículo 36. Infracciones."
     ]
   ],
   "tacha": [
@@ -22613,6 +22739,18 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title1",
       "art-2",
       "Artículo 2. Aprobación de la revisión y actualización d"
+    ],
+    [
+      "BOE-A-2018-3171",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y finalidad."
+    ],
+    [
+      "BOE-A-2018-3171",
+      "title1",
+      "art-2",
+      "Artículo 2. Exención de las exacciones relativas a la d"
     ]
   ],
   "taibilla": [
@@ -22645,6 +22783,18 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title28",
       "art-9-10",
       "Artículo 9. Definición, control y seguimiento del régim"
+    ],
+    [
+      "BOE-A-2018-3171",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y finalidad."
+    ],
+    [
+      "BOE-A-2018-3171",
+      "title1",
+      "art-2",
+      "Artículo 2. Exención de las exacciones relativas a la d"
     ]
   ],
   "tarifaran": [
@@ -22667,6 +22817,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title4",
       "art-108",
       "Artículo 108. Cuentas del Tesoro Público y operaciones "
+    ],
+    [
+      "BOE-A-2018-9030",
+      "title2",
+      "art-3",
+      "Artículo 3. Cómputo de plazos."
     ]
   ],
   "tacto": [
@@ -22879,6 +23035,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title2",
       "art-5",
       "Artículo 5. Formalización de las operaciones de novació"
+    ],
+    [
+      "BOE-A-2018-3171",
+      "title1",
+      "art-8",
+      "Artículo 8. Préstamos de mediación del ICO."
     ]
   ],
   "tasadoras": [
@@ -23265,6 +23427,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title2",
       "art-10",
       "Artículo 10. Documentos del transporte de animales."
+    ],
+    [
+      "BOE-A-2018-6998",
+      "title1",
+      "articulo-primero-modificacion-del-real-decreto-949-2001-de-3",
+      "Artículo primero. Modificación del Real Decreto 949/200"
     ]
   ],
   "tarifacion": [
@@ -23339,6 +23507,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title3",
       "art-42",
       "Artículo 42."
+    ],
+    [
+      "BOE-A-2018-17769",
+      "title2",
+      "articulo-tercero-modificacion-de-la-ley-3-2013-de-4-de-junio",
+      "Artículo tercero. Modificación de la Ley 3/2013, de 4 d"
     ]
   ],
   "tasarse": [
@@ -24385,6 +24559,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title2",
       "art-14-2",
       "Artículo 14. Calderas de recuperación de lejías negras."
+    ],
+    [
+      "BOE-A-2018-6998",
+      "title1",
+      "articulo-primero-modificacion-del-real-decreto-949-2001-de-3",
+      "Artículo primero. Modificación del Real Decreto 949/200"
     ]
   ],
   "tachadura": [
@@ -25071,6 +25251,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title10",
       "art-124",
       "Artículo 124. Tipos de expedientes de autorización de o"
+    ],
+    [
+      "BOE-A-2018-17769",
+      "title2",
+      "articulo-segundo-modificacion-de-la-ley-38-2015-de-29-de-sep",
+      "Artículo segundo. Modificación de la Ley 38/2015, de 29"
     ]
   ],
   "tangil": [
@@ -26669,6 +26855,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title2",
       "art-5-bis",
       "Artículo 5 bis. Materiales de las superficies en contac"
+    ],
+    [
+      "BOE-A-2018-16674",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-21-2013-de-9-de-diciem",
+      "Artículo único. Modificación de la Ley 21/2013, de 9 de"
     ]
   ],
   "tambor": [
@@ -26677,6 +26869,14 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title1",
       "articulo-primero-modificacion-del-reglamento-de-armas-aproba",
       "Artículo primero. Modificación del Reglamento de Armas,"
+    ]
+  ],
+  "tajeas": [
+    [
+      "BOE-A-2018-17769",
+      "title2",
+      "articulo-segundo-modificacion-de-la-ley-38-2015-de-29-de-sep",
+      "Artículo segundo. Modificación de la Ley 38/2015, de 29"
     ]
   ]
 };

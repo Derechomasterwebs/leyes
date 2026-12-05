@@ -3319,6 +3319,12 @@ window.BOE_SEARCH_SHARDS["oi"] = {
       "title4",
       "art-11",
       "Artículo 11. Funcionamiento."
+    ],
+    [
+      "BOE-A-2018-3171",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y finalidad."
     ]
   ],
   "oicvm": [
@@ -3937,6 +3943,24 @@ window.BOE_SEARCH_SHARDS["oi"] = {
       "title1",
       "articulo-septimo-modificacion-de-la-ley-15-2015-de-2-de-juli",
       "Artículo séptimo. Modificación de la Ley 15/2015, de 2 "
+    ],
+    [
+      "BOE-A-2018-7512",
+      "title4",
+      "art-22",
+      "Artículo 22. Órgano competente."
+    ],
+    [
+      "BOE-A-2018-7512",
+      "title4",
+      "art-25",
+      "Artículo 25. Resolución."
+    ],
+    [
+      "BOE-A-2018-5616",
+      "title7",
+      "art-61",
+      "Artículo 61. Procedimiento disciplinario."
     ]
   ],
   "oiran": [

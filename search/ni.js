@@ -4825,6 +4825,12 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title8",
       "articulo-decimosexto-modificacion-del-texto-refundido-de-la-",
       "Artículo decimosexto. Modificación del texto refundido "
+    ],
+    [
+      "BOE-A-2018-16036",
+      "title4",
+      "art-44",
+      "Artículo 44. Prueba de la autenticación y ejecución de "
     ]
   ],
   "ninos": [
@@ -6947,6 +6953,12 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title1",
       "art-16",
       "Artículo 16. Justificación de los gastos, cuantía de la"
+    ],
+    [
+      "BOE-A-2018-2693",
+      "title6",
+      "art-19",
+      "Artículo 19. Contenido de la declaración responsable."
     ]
   ],
   "nie": [
@@ -7207,6 +7219,12 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title1",
       "art-5",
       "Artículo 5. Contenidos y requisitos de las actividades "
+    ],
+    [
+      "BOE-A-2018-2693",
+      "title6",
+      "art-19",
+      "Artículo 19. Contenido de la declaración responsable."
     ]
   ],
   "nietos": [
@@ -7347,6 +7365,12 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title5",
       "art-91",
       "Artículo 91. Duración de la dependencia económica de lo"
+    ],
+    [
+      "BOE-A-2018-17991",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificaciones de la Ley 35/2006, de 28 de "
     ]
   ],
   "ninas": [
@@ -8265,6 +8289,12 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title4",
       "art-35",
       "Artículo 35. Cuestión de confianza."
+    ],
+    [
+      "BOE-A-2018-17769",
+      "title3",
+      "articulo-cuarto-modificacion-del-texto-refundido-de-la-ley-g",
+      "Artículo cuarto. Modificación del texto refundido de la"
     ]
   ],
   "nitratos": [
@@ -9405,6 +9435,48 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title2",
       "art-11",
       "Artículo 11. Gestión de estiércoles en la explotación."
+    ],
+    [
+      "BOE-A-2018-16674",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-21-2013-de-9-de-diciem",
+      "Artículo único. Modificación de la Ley 21/2013, de 9 de"
+    ],
+    [
+      "BOE-A-2018-9466",
+      "title1",
+      "art-1",
+      "Artículo 1. Finalidad y objeto."
+    ],
+    [
+      "BOE-A-2018-9466",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2018-9466",
+      "title2",
+      "art-4",
+      "Artículo 4. Compromisos nacionales de reducción de emis"
+    ],
+    [
+      "BOE-A-2018-9466",
+      "title2",
+      "art-5",
+      "Artículo 5. Mecanismos de flexibilidad."
+    ],
+    [
+      "BOE-A-2018-9466",
+      "title3",
+      "art-6",
+      "Artículo 6. Elaboración y aprobación del Programa nacio"
+    ],
+    [
+      "BOE-A-2018-9466",
+      "title3",
+      "art-7",
+      "Artículo 7. Contenido mínimo del Programa nacional de c"
     ]
   ],
   "niif": [
@@ -9569,6 +9641,12 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title2",
       "art-15",
       "Art. 15. Mercancías que por su especial peligrosidad ex"
+    ],
+    [
+      "BOE-A-2018-9466",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "nitrosilo": [
@@ -10143,6 +10221,20 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title3",
       "art-17",
       "Artículo 17. Solicitudes de ayuda."
+    ]
+  ],
+  "nivelado": [
+    [
+      "BOE-A-2018-4957",
+      "title3",
+      "art-42",
+      "Artículo 42. Sistema presupuestario."
+    ],
+    [
+      "BOE-A-2018-4957",
+      "title4",
+      "art-68",
+      "Artículo 68. Presupuestos y cuentas."
     ]
   ]
 };

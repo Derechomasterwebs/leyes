@@ -9653,6 +9653,12 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title1",
       "art-5",
       "Artículo 5. Coordinación con planes urbanísticos."
+    ],
+    [
+      "BOE-A-2018-16674",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-21-2013-de-9-de-diciem",
+      "Artículo único. Modificación de la Ley 21/2013, de 9 de"
     ]
   ],
   "urbanisticos": [

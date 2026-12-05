@@ -1761,6 +1761,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title3",
       "art-9",
       "Artículo 9. Bonificación del transporte aéreo y marítim"
+    ],
+    [
+      "BOE-A-2018-10941",
+      "title2",
+      "art-6",
+      "Artículo 6. Cuantías adicionales."
     ]
   ],
   "bases": [
@@ -5149,6 +5155,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title1",
       "art-20",
       "Artículo 20. Justificación de las subvenciones."
+    ],
+    [
+      "BOE-A-2018-12131",
+      "title2",
+      "articulo-segundo-modificacion-de-la-ley-10-2010-de-28-de-abr",
+      "Artículo segundo. Modificación de la Ley 10/2010, de 28"
     ]
   ],
   "baja": [
@@ -7885,6 +7897,18 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title6",
       "art-25",
       "Artículo 25. Sanciones."
+    ],
+    [
+      "BOE-A-2018-17769",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-17-2001-de-7-de-dici",
+      "Artículo primero. Modificación de la Ley 17/2001, de 7 "
+    ],
+    [
+      "BOE-A-2018-7834",
+      "title1",
+      "art-6",
+      "Artículo 6. Descripción de la condecoración correspondi"
     ]
   ],
   "basico": [
@@ -9437,6 +9461,18 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title2",
       "art-8",
       "Artículo 8. Condiciones sobre ubicación y separación sa"
+    ],
+    [
+      "BOE-A-2018-16041",
+      "title4",
+      "art-12",
+      "Artículo 12. Evaluación de seguridad."
+    ],
+    [
+      "BOE-A-2018-16041",
+      "title4",
+      "art-16",
+      "Artículo 16. Aplicación del principio de defensa en pro"
     ]
   ],
   "basara": [
@@ -12877,6 +12913,30 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title1",
       "art-8",
       "Artículo 8. Mataderos de bajo riesgo."
+    ],
+    [
+      "BOE-A-2018-17769",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-17-2001-de-7-de-dici",
+      "Artículo primero. Modificación de la Ley 17/2001, de 7 "
+    ],
+    [
+      "BOE-A-2018-17769",
+      "title2",
+      "articulo-segundo-modificacion-de-la-ley-38-2015-de-29-de-sep",
+      "Artículo segundo. Modificación de la Ley 38/2015, de 29"
+    ],
+    [
+      "BOE-A-2018-16036",
+      "title1",
+      "art-6",
+      "Artículo 6. Deber de notificación."
+    ],
+    [
+      "BOE-A-2018-14804",
+      "title6",
+      "art-18",
+      "Artículo 18. Planes anuales de supervisión."
     ]
   ],
   "basicas": [
@@ -15231,6 +15291,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title1",
       "art-3",
       "Artículo 3. Principios generales de evaluación de certi"
+    ],
+    [
+      "BOE-A-2018-16041",
+      "title4",
+      "art-22",
+      "Artículo 22. Clasificación de seguridad."
     ]
   ],
   "baremar": [
@@ -18489,6 +18555,24 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title1",
       "art-16",
       "Artículo 16. Justificación de los gastos, cuantía de la"
+    ],
+    [
+      "BOE-A-2018-17769",
+      "title2",
+      "articulo-segundo-modificacion-de-la-ley-38-2015-de-29-de-sep",
+      "Artículo segundo. Modificación de la Ley 38/2015, de 29"
+    ],
+    [
+      "BOE-A-2018-5616",
+      "title2",
+      "art-6",
+      "Artículo 6. Fines y funciones de los Colegios."
+    ],
+    [
+      "BOE-A-2018-3171",
+      "title1",
+      "art-8",
+      "Artículo 8. Préstamos de mediación del ICO."
     ]
   ],
   "bay": [
@@ -20955,6 +21039,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title5",
       "art-22",
       "Artículo 22. Modelos de información de los agentes de s"
+    ],
+    [
+      "BOE-A-2018-12131",
+      "title2",
+      "articulo-segundo-modificacion-de-la-ley-10-2010-de-28-de-abr",
+      "Artículo segundo. Modificación de la Ley 10/2010, de 28"
     ]
   ],
   "barras": [
@@ -21257,6 +21347,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title1",
       "art-2",
       "Artículo 2. Determinación de la base imponible y del im"
+    ],
+    [
+      "BOE-A-2018-7834",
+      "title1",
+      "art-7",
+      "Artículo 7. Descripción del pasador de la medalla de ca"
     ]
   ],
   "barcelona": [
@@ -22251,6 +22347,18 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title2",
       "art-8",
       "Artículo 8. Electrificación de los puertos de la Comuni"
+    ],
+    [
+      "BOE-A-2018-16674",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-21-2013-de-9-de-diciem",
+      "Artículo único. Modificación de la Ley 21/2013, de 9 de"
+    ],
+    [
+      "BOE-A-2018-9466",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "basa": [
@@ -22739,6 +22847,18 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title1",
       "art-2",
       "Artículo 2. Compartimentos de la Línea y asignación ent"
+    ],
+    [
+      "BOE-A-2018-17769",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-17-2001-de-7-de-dici",
+      "Artículo primero. Modificación de la Ley 17/2001, de 7 "
+    ],
+    [
+      "BOE-A-2018-16674",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-21-2013-de-9-de-diciem",
+      "Artículo único. Modificación de la Ley 21/2013, de 9 de"
     ]
   ],
   "bastaran": [
@@ -24457,6 +24577,24 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title1",
       "art-14-bis",
       "Artículo 14 bis. Gastos subvencionables."
+    ],
+    [
+      "BOE-A-2018-9030",
+      "title2",
+      "art-3",
+      "Artículo 3. Cómputo de plazos."
+    ],
+    [
+      "BOE-A-2018-5616",
+      "title4",
+      "art-31",
+      "Artículo 31. El Tesorero."
+    ],
+    [
+      "BOE-A-2018-3760",
+      "title2",
+      "art-5",
+      "Artículo 5. Funciones de tesorería y recaudación."
     ]
   ],
   "bancario": [
@@ -24975,6 +25113,24 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title3",
       "art-9",
       "Artículo 9. Obligaciones de los prestadores de servicio"
+    ],
+    [
+      "BOE-A-2018-17294",
+      "title1",
+      "articulo-segundo-modificacion-de-la-ley-10-2014-de-26-de-jun",
+      "Artículo segundo. Modificación de la Ley 10/2014, de 26"
+    ],
+    [
+      "BOE-A-2018-16036",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2018-9030",
+      "title2",
+      "art-3",
+      "Artículo 3. Cómputo de plazos."
     ]
   ],
   "basaran": [
@@ -25415,6 +25571,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title4",
       "art-10",
       "Artículo 10. Medidas de gestión."
+    ],
+    [
+      "BOE-A-2018-9462",
+      "title1",
+      "art-9",
+      "Artículo 9. Controles sobre el terreno."
     ]
   ],
   "bastantes": [
@@ -26587,6 +26749,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title1",
       "articulo-unico-modificacion-del-real-decreto-1060-2015-de-20",
       "Artículo único. Modificación del Real Decreto 1060/2015"
+    ],
+    [
+      "BOE-A-2018-16036",
+      "title3",
+      "art-33",
+      "Artículo 33. Modificación de las condiciones del contra"
     ]
   ],
   "bandas": [
@@ -27141,6 +27309,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title4",
       "articulo-noveno-modificacion-de-la-ley-9-2014-de-9-de-mayo-g",
       "Artículo noveno. Modificación de la Ley 9/2014, de 9 de"
+    ],
+    [
+      "BOE-A-2018-17769",
+      "title2",
+      "articulo-segundo-modificacion-de-la-ley-38-2015-de-29-de-sep",
+      "Artículo segundo. Modificación de la Ley 38/2015, de 29"
     ]
   ],
   "banda": [
@@ -27791,6 +27965,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title1",
       "art-2-2",
       "Artículo 2. Múltiples digitales."
+    ],
+    [
+      "BOE-A-2018-7512",
+      "title4",
+      "art-18",
+      "Artículo 18. Infracciones de las normas de convivencia."
     ]
   ],
   "baremo": [
@@ -28507,6 +28687,30 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title2",
       "art-8",
       "Artículo 8. Indemnizaciones por lesiones permanentes."
+    ],
+    [
+      "BOE-A-2018-3760",
+      "title3",
+      "art-20",
+      "Artículo 20. Acceso a categoría superior dentro de la m"
+    ],
+    [
+      "BOE-A-2018-3760",
+      "title3",
+      "art-31",
+      "Artículo 31. Puntuación."
+    ],
+    [
+      "BOE-A-2018-3760",
+      "title3",
+      "art-32",
+      "Artículo 32. Méritos generales."
+    ],
+    [
+      "BOE-A-2018-3760",
+      "title3",
+      "art-35",
+      "Artículo 35. Concurso ordinario. Bases de la convocator"
     ]
   ],
   "barnices": [
@@ -29119,6 +29323,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title1",
       "art-8",
       "Artículo 8. Efectos de la superación de los planes de e"
+    ],
+    [
+      "BOE-A-2018-4748",
+      "title4",
+      "art-13",
+      "Artículo 13. Acceso a otros estudios."
     ]
   ],
   "bachillerato": [
@@ -32039,6 +32249,30 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title1",
       "art-5",
       "Artículo 5. Requisitos mínimos para la autorización."
+    ],
+    [
+      "BOE-A-2018-9462",
+      "title1",
+      "art-5",
+      "Artículo 5. Pesaje, clasificación y marcado."
+    ],
+    [
+      "BOE-A-2018-9462",
+      "title1",
+      "art-9",
+      "Artículo 9. Controles sobre el terreno."
+    ],
+    [
+      "BOE-A-2018-9463",
+      "title2",
+      "art-5",
+      "Artículo 5. Pesaje, clasificación y marcado."
+    ],
+    [
+      "BOE-A-2018-9463",
+      "title5",
+      "art-19",
+      "Artículo 19. Controles."
     ]
   ],
   "balcones": [
@@ -32415,6 +32649,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title2",
       "art-9",
       "Artículo 9. Registro especial del conjunto de cobertura"
+    ],
+    [
+      "BOE-A-2018-4957",
+      "title4",
+      "art-61",
+      "Artículo 61. Procedimiento electoral para la provisión "
     ]
   ],
   "baterias": [
@@ -33205,6 +33445,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title1",
       "articulo-unico-presentacion-de-nuevas-coberturas-para-la-exe",
       "Artículo único. Presentación de nuevas coberturas para "
+    ],
+    [
+      "BOE-A-2018-9462",
+      "title1",
+      "art-3",
+      "Artículo 3. Clasificación obligatoria de canales y exce"
     ]
   ],
   "basando": [
@@ -33451,6 +33697,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title5",
       "art-16",
       "Artículo 16. Requisitos de calidad."
+    ],
+    [
+      "BOE-A-2018-16041",
+      "title4",
+      "art-16",
+      "Artículo 16. Aplicación del principio de defensa en pro"
     ]
   ],
   "basar": [
@@ -34063,6 +34315,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title2",
       "art-6",
       "Artículo 6. Prescripción, dispensación y control de fár"
+    ],
+    [
+      "BOE-A-2018-6998",
+      "title1",
+      "articulo-primero-modificacion-del-real-decreto-949-2001-de-3",
+      "Artículo primero. Modificación del Real Decreto 949/200"
     ]
   ],
   "baremada": [
@@ -38653,6 +38911,14 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title1",
       "articulo-unico-creacion-de-la-medalla-conmemorativa-de-la-op",
       "Artículo único. Creación de la medalla conmemorativa de"
+    ]
+  ],
+  "balasto": [
+    [
+      "BOE-A-2018-17769",
+      "title2",
+      "articulo-segundo-modificacion-de-la-ley-38-2015-de-29-de-sep",
+      "Artículo segundo. Modificación de la Ley 38/2015, de 29"
     ]
   ]
 };

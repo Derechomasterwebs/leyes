@@ -67,6 +67,18 @@ window.BOE_SEARCH_SHARDS["sy"] = {
       "title2",
       "art-10",
       "Artículo 10. Seguimiento y análisis."
+    ],
+    [
+      "BOE-A-2019-3700",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2018-12257",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "symbols": [

@@ -6723,6 +6723,36 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title4",
       "art-34",
       "Artículo 34. Obtención, manipulación y análisis de mues"
+    ],
+    [
+      "BOE-A-2018-17769",
+      "title2",
+      "articulo-segundo-modificacion-de-la-ley-38-2015-de-29-de-sep",
+      "Artículo segundo. Modificación de la Ley 38/2015, de 29"
+    ],
+    [
+      "BOE-A-2018-11141",
+      "title1",
+      "art-3",
+      "Artículo 3. Funciones."
+    ],
+    [
+      "BOE-A-2018-5616",
+      "title2",
+      "art-6",
+      "Artículo 6. Fines y funciones de los Colegios."
+    ],
+    [
+      "BOE-A-2018-5616",
+      "title3",
+      "art-18",
+      "Artículo 18. Visado."
+    ],
+    [
+      "BOE-A-2018-5616",
+      "title7",
+      "art-60",
+      "Artículo 60. Sanciones."
     ]
   ],
   "gubernativas": [
@@ -8093,6 +8123,18 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title1",
       "articulo-segundo-modificacion-del-real-decreto-1460-2009-de-",
       "Artículo segundo. Modificación del Real Decreto 1460/20"
+    ],
+    [
+      "BOE-A-2018-15237",
+      "title1",
+      "art-3",
+      "Artículo 3. Composición."
+    ],
+    [
+      "BOE-A-2018-15237",
+      "title1",
+      "art-5",
+      "Artículo 5. Nombramiento y mandato."
     ]
   ],
   "guerra": [
@@ -9273,6 +9315,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
     [
       "BOE-A-2019-18611",
       "title2",
+      "art-4",
+      "Artículo 4. Modificación de la Ley 37/1992, de 28 de di"
+    ],
+    [
+      "BOE-A-2018-17991",
+      "title1",
       "art-4",
       "Artículo 4. Modificación de la Ley 37/1992, de 28 de di"
     ]
@@ -12621,6 +12669,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title2",
       "art-11",
       "Artículo 11. Validez del certificado de proveedor de se"
+    ],
+    [
+      "BOE-A-2018-14804",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "guiarse": [
@@ -14031,6 +14085,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title7",
       "art-31",
       "Artículo 31. Insignias."
+    ],
+    [
+      "BOE-A-2018-7834",
+      "title1",
+      "art-6",
+      "Artículo 6. Descripción de la condecoración correspondi"
     ]
   ],
   "guardasen": [

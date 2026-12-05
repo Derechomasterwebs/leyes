@@ -5407,6 +5407,36 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title1",
       "art-4",
       "Artículo 4. Funciones."
+    ],
+    [
+      "BOE-A-2019-3700",
+      "title2",
+      "art-4",
+      "Artículo 4. Objeto del contrato predoctoral."
+    ],
+    [
+      "BOE-A-2018-17599",
+      "title1",
+      "art-3",
+      "Artículo 3. Modificación del Real Decreto 676/2014, de "
+    ],
+    [
+      "BOE-A-2018-17769",
+      "title2",
+      "articulo-segundo-modificacion-de-la-ley-38-2015-de-29-de-sep",
+      "Artículo segundo. Modificación de la Ley 38/2015, de 29"
+    ],
+    [
+      "BOE-A-2018-16036",
+      "title2",
+      "art-25",
+      "Artículo 25. Contabilidad y auditoría."
+    ],
+    [
+      "BOE-A-2018-14804",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "lavado": [
@@ -7009,6 +7039,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title11",
       "art-68",
       "Artículo 68. Funciones."
+    ],
+    [
+      "BOE-A-2018-4957",
+      "title3",
+      "art-7",
+      "Artículo 7. Enumeración."
     ]
   ],
   "laudos": [
@@ -7251,6 +7287,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title11",
       "art-78",
       "Artículo 78. Atribuciones de la Junta de Gobierno y del"
+    ],
+    [
+      "BOE-A-2018-5616",
+      "title4",
+      "art-27",
+      "Artículo 27. Competencias de la Junta de Gobierno."
     ]
   ],
   "lactancia": [
@@ -8105,6 +8147,24 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title1",
       "art-7",
       "Artículo 7. Modificación de la Ley 20/2007, de 11 de ju"
+    ],
+    [
+      "BOE-A-2019-3700",
+      "title2",
+      "art-6",
+      "Artículo 6. Duración."
+    ],
+    [
+      "BOE-A-2018-17992",
+      "title1",
+      "art-5",
+      "Artículo 5. Cotización en el Sistema Especial para Trab"
+    ],
+    [
+      "BOE-A-2018-17990",
+      "title2",
+      "articulo-cuarto-modificacion-del-texto-refundido-de-la-ley-g",
+      "Artículo cuarto. Modificación del texto refundido de la"
     ]
   ],
   "lactante": [
@@ -9921,6 +9981,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title2",
       "art-7",
       "Artículo 7. Entorno profesional."
+    ],
+    [
+      "BOE-A-2018-14747",
+      "title1",
+      "articulo-unico-consideracion-como-genero-prohibido-de-determ",
+      "Artículo único. Consideración como género prohibido de "
     ]
   ],
   "lagunas": [
@@ -11417,6 +11483,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title2",
       "art-8",
       "Artículo 8. Requisitos para los estómagos de rumiantes "
+    ],
+    [
+      "BOE-A-2018-17776",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "laser": [
@@ -11829,6 +11901,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title2",
       "art-6",
       "Artículo 6. Cuantías adicionales."
+    ],
+    [
+      "BOE-A-2018-10941",
+      "title2",
+      "art-6",
+      "Artículo 6. Cuantías adicionales."
     ]
   ],
   "lanzamientos": [
@@ -12067,6 +12145,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2018-7834",
+      "title1",
+      "art-7",
+      "Artículo 7. Descripción del pasador de la medalla de ca"
     ]
   ],
   "laicos": [
@@ -13217,6 +13301,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title5",
       "art-6-5",
       "Artículo 6. Prescripciones de seguridad de la instalaci"
+    ],
+    [
+      "BOE-A-2018-7834",
+      "title1",
+      "art-6",
+      "Artículo 6. Descripción de la condecoración correspondi"
     ]
   ],
   "lapso": [
@@ -13401,6 +13491,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title7",
       "art-31",
       "Artículo 31. Insignias."
+    ],
+    [
+      "BOE-A-2018-7834",
+      "title1",
+      "art-6",
+      "Artículo 6. Descripción de la condecoración correspondi"
     ]
   ],
   "latitud": [
@@ -13445,6 +13541,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title1",
       "art-1",
       "Artículo 1. Localización de los dispositivos de los usu"
+    ],
+    [
+      "BOE-A-2018-9034",
+      "title1",
+      "art-1",
+      "Artículo 1. Declaración del Corredor de migración de ce"
     ]
   ],
   "lazo": [
@@ -13923,6 +14025,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title6",
       "art-15-3",
       "Artículo 15. Almacenamiento de botellas."
+    ],
+    [
+      "BOE-A-2018-17769",
+      "title3",
+      "articulo-cuarto-modificacion-del-texto-refundido-de-la-ley-g",
+      "Artículo cuarto. Modificación del texto refundido de la"
     ]
   ],
   "latentes": [
@@ -14639,6 +14747,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title3",
       "art-10",
       "Artículo 10. Estreno comercial de una película a través"
+    ],
+    [
+      "BOE-A-2018-17990",
+      "title1",
+      "articulo-tercero-modificacion-de-la-ley-27-2014-de-27-de-nov",
+      "Artículo tercero. Modificación de la Ley 27/2014, de 27"
     ]
   ],
   "lacustres": [
@@ -15451,6 +15565,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title4",
       "art-3",
       "Artículo 3. Manipulaciones permitidas."
+    ],
+    [
+      "BOE-A-2018-4748",
+      "title2",
+      "art-8",
+      "Artículo 8. Prospectiva del título en el sector o secto"
     ]
   ],
   "lavense": [
@@ -16727,6 +16847,14 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title5",
       "art-16",
       "Artículo 16. Procedimiento de clausura y mantenimiento "
+    ]
+  ],
+  "lampino": [
+    [
+      "BOE-A-2018-9462",
+      "title1",
+      "art-3",
+      "Artículo 3. Clasificación obligatoria de canales y exce"
     ]
   ]
 };

@@ -14251,6 +14251,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title3",
       "art-5",
       "Artículo 5. Solicitud de exclusión del régimen de comer"
+    ],
+    [
+      "BOE-A-2018-3760",
+      "title5",
+      "art-67",
+      "Artículo 67. Trámites especiales para el ejercicio de l"
     ]
   ],
   "acordar": [
@@ -25899,6 +25905,30 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y actividades subvencionables."
+    ],
+    [
+      "BOE-A-2018-17769",
+      "title3",
+      "articulo-cuarto-modificacion-del-texto-refundido-de-la-ley-g",
+      "Artículo cuarto. Modificación del texto refundido de la"
+    ],
+    [
+      "BOE-A-2018-16036",
+      "title5",
+      "art-71",
+      "Artículo 71. Disposiciones generales."
+    ],
+    [
+      "BOE-A-2018-12131",
+      "title2",
+      "articulo-segundo-modificacion-de-la-ley-10-2010-de-28-de-abr",
+      "Artículo segundo. Modificación de la Ley 10/2010, de 28"
+    ],
+    [
+      "BOE-A-2018-11141",
+      "title1",
+      "art-9",
+      "Artículo 9. Las Comisiones especializadas."
     ]
   ],
   "activa": [
@@ -31277,6 +31307,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2018-4748",
+      "title2",
+      "art-8",
+      "Artículo 8. Prospectiva del título en el sector o secto"
     ]
   ],
   "aceptables": [
@@ -38857,6 +38893,24 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title6",
       "art-23",
       "Artículo 23. Impedimentos."
+    ],
+    [
+      "BOE-A-2018-15237",
+      "title1",
+      "art-5",
+      "Artículo 5. Nombramiento y mandato."
+    ],
+    [
+      "BOE-A-2018-5616",
+      "title3",
+      "art-10",
+      "Artículo 10. Pérdida de la condición de colegiado."
+    ],
+    [
+      "BOE-A-2018-4957",
+      "title3",
+      "art-48",
+      "Artículo 48. Las sanciones y su clasificación."
     ]
   ],
   "accesorias": [
@@ -39639,6 +39693,18 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title2",
       "art-4",
       "Artículo 4. Plazo para llevar a cabo la negociación."
+    ],
+    [
+      "BOE-A-2018-9462",
+      "title1",
+      "art-12",
+      "Artículo 12. Régimen sancionador en materia de clasific"
+    ],
+    [
+      "BOE-A-2018-9463",
+      "title5",
+      "art-21",
+      "Artículo 21. Régimen sancionador en materia de clasific"
     ]
   ],
   "acordarlas": [
@@ -45511,6 +45577,24 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title1",
       "art-7",
       "Artículo 7. Rectificación de deficiencias, prohibición "
+    ],
+    [
+      "BOE-A-2018-16036",
+      "title4",
+      "art-36",
+      "Artículo 36. Consentimiento y retirada del consentimien"
+    ],
+    [
+      "BOE-A-2018-15237",
+      "title1",
+      "art-5",
+      "Artículo 5. Nombramiento y mandato."
+    ],
+    [
+      "BOE-A-2018-4957",
+      "title3",
+      "art-46",
+      "Artículo 46. Las resoluciones sancionadoras."
     ]
   ],
   "acordes": [
@@ -46227,6 +46311,48 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title2",
       "art-8",
       "Artículo 8. Prospectiva del título en el sector o secto"
+    ],
+    [
+      "BOE-A-2018-16036",
+      "title3",
+      "art-30",
+      "Artículo 30. Gastos de información."
+    ],
+    [
+      "BOE-A-2018-16036",
+      "title4",
+      "art-35",
+      "Artículo 35. Gastos y comisiones aplicables."
+    ],
+    [
+      "BOE-A-2018-16041",
+      "title4",
+      "art-21",
+      "Artículo 21. Requisitos de diseño de estructuras, siste"
+    ],
+    [
+      "BOE-A-2018-16041",
+      "title4",
+      "art-27",
+      "Artículo 27. Control administrativo interno."
+    ],
+    [
+      "BOE-A-2018-12131",
+      "title2",
+      "articulo-segundo-modificacion-de-la-ley-10-2010-de-28-de-abr",
+      "Artículo segundo. Modificación de la Ley 10/2010, de 28"
+    ],
+    [
+      "BOE-A-2018-9030",
+      "title5",
+      "art-18",
+      "Artículo 18. Expedición de las órdenes y documentos de "
+    ],
+    [
+      "BOE-A-2018-6651",
+      "title2",
+      "art-6",
+      "Artículo 6. Campañas de sensibilización e información."
     ]
   ],
   "activamente": [
@@ -46853,6 +46979,18 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2019-3700",
+      "title3",
+      "art-12",
+      "Artículo 12. Derechos específicos en materia de investi"
+    ],
+    [
+      "BOE-A-2018-4748",
+      "title2",
+      "art-5",
+      "Artículo 5. Competencias profesionales, personales y so"
     ]
   ],
   "actuar": [
@@ -55749,6 +55887,18 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title1",
       "art-12",
       "Artículo 12. Compatibilidad."
+    ],
+    [
+      "BOE-A-2018-16036",
+      "title1",
+      "art-4",
+      "Artículo 4. Exclusiones a la aplicación."
+    ],
+    [
+      "BOE-A-2018-12131",
+      "title2",
+      "articulo-segundo-modificacion-de-la-ley-10-2010-de-28-de-abr",
+      "Artículo segundo. Modificación de la Ley 10/2010, de 28"
     ]
   ],
   "actue": [
@@ -57001,6 +57151,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title2",
       "art-6",
       "Artículo 6. Garantías de transparencia e información."
+    ],
+    [
+      "BOE-A-2018-14804",
+      "title3",
+      "art-9",
+      "Artículo 9. Plan interno de emergencia."
     ]
   ],
   "accesible": [
@@ -60875,6 +61031,24 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title2",
       "art-16",
       "Artículo 16. Intercambio de información entre Estados m"
+    ],
+    [
+      "BOE-A-2018-16036",
+      "title4",
+      "art-68",
+      "Artículo 68. Autenticación."
+    ],
+    [
+      "BOE-A-2018-7512",
+      "title2",
+      "art-13",
+      "Artículo 13. Procedimiento para la convocatoria de los "
+    ],
+    [
+      "BOE-A-2018-3760",
+      "title3",
+      "art-32",
+      "Artículo 32. Méritos generales."
     ]
   ],
   "aceptado": [
@@ -62337,6 +62511,18 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2018-2693",
+      "title6",
+      "art-18",
+      "Artículo 18. Declaración responsable de actividades de "
+    ],
+    [
+      "BOE-A-2018-2693",
+      "title6",
+      "art-19",
+      "Artículo 19. Contenido de la declaración responsable."
     ]
   ],
   "acorde": [
@@ -64579,6 +64765,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title1",
       "art-4",
       "Artículo 4. Contenido de la memoria descriptiva del Imp"
+    ],
+    [
+      "BOE-A-2018-3760",
+      "title3",
+      "art-42",
+      "Artículo 42. Formalizaciones de cese y toma de posesión"
     ]
   ],
   "acontecimientos": [
@@ -76991,6 +77183,18 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title1",
       "art-3",
       "Artículo 3. Beneficiarios."
+    ],
+    [
+      "BOE-A-2018-11135",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-1-2004-de-28-",
+      "Artículo único. Modificación de la Ley Orgánica 1/2004,"
+    ],
+    [
+      "BOE-A-2018-4957",
+      "title3",
+      "art-20",
+      "Artículo 20. Requisitos para la incorporación."
     ]
   ],
   "aceptada": [
@@ -78639,6 +78843,36 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title1",
       "art-3",
       "Artículo 3. Exenciones."
+    ],
+    [
+      "BOE-A-2018-17769",
+      "title3",
+      "articulo-cuarto-modificacion-del-texto-refundido-de-la-ley-g",
+      "Artículo cuarto. Modificación del texto refundido de la"
+    ],
+    [
+      "BOE-A-2018-16791",
+      "title2",
+      "art-6",
+      "Artículo 6. Modificación de la Ley 7/1996, de 15 de ene"
+    ],
+    [
+      "BOE-A-2018-16041",
+      "title2",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2018-12257",
+      "title4",
+      "art-17",
+      "Artículo 17. Normas técnicas."
+    ],
+    [
+      "BOE-A-2018-12131",
+      "title3",
+      "articulo-tercero-modificacion-de-la-ley-14-2013-de-27-de-sep",
+      "Artículo tercero. Modificación de la Ley 14/2013, de 27"
     ]
   ],
   "actualizando": [
@@ -78746,6 +78980,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
     ],
     [
       "BOE-A-2020-2738",
+      "title2",
+      "art-5",
+      "Artículo 5. Competencias profesionales, personales y so"
+    ],
+    [
+      "BOE-A-2018-4748",
       "title2",
       "art-5",
       "Artículo 5. Competencias profesionales, personales y so"
@@ -84573,6 +84813,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title2",
       "art-8",
       "Artículo 8. Compatibilidad de las medidas de apoyo."
+    ],
+    [
+      "BOE-A-2019-3700",
+      "title3",
+      "art-12",
+      "Artículo 12. Derechos específicos en materia de investi"
     ]
   ],
   "acogedoras": [
@@ -84787,6 +85033,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title5",
       "art-15",
       "Artículo 15. Medios de remisión de las solicitudes de i"
+    ],
+    [
+      "BOE-A-2018-7834",
+      "title1",
+      "art-6",
+      "Artículo 6. Descripción de la condecoración correspondi"
     ]
   ],
   "acumular": [
@@ -85149,6 +85401,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title3",
       "art-30",
       "Artículo 30. Efectos de las sanciones."
+    ],
+    [
+      "BOE-A-2018-7512",
+      "title3",
+      "art-16",
+      "Artículo 16. Incumplimientos y efectos."
     ]
   ],
   "acumularlo": [
@@ -88431,6 +88689,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title2",
       "art-8",
       "Artículo 8. Subcomités."
+    ],
+    [
+      "BOE-A-2018-2693",
+      "title6",
+      "art-22",
+      "Artículo 22. Actuaciones inspectoras de comprobación de"
     ]
   ],
   "acordadas": [
@@ -90027,6 +90291,24 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title1",
       "art-2",
       "Artículo 2. Modificación del texto refundido de la Ley "
+    ],
+    [
+      "BOE-A-2019-3700",
+      "title2",
+      "art-6",
+      "Artículo 6. Duración."
+    ],
+    [
+      "BOE-A-2018-17769",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-17-2001-de-7-de-dici",
+      "Artículo primero. Modificación de la Ley 17/2001, de 7 "
+    ],
+    [
+      "BOE-A-2018-6998",
+      "title1",
+      "articulo-segundo-modificacion-del-real-decreto-1434-2002-de-",
+      "Artículo segundo. Modificación del Real Decreto 1434/20"
     ]
   ],
   "acogido": [
@@ -90845,6 +91127,30 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title1",
       "art-3",
       "Artículo 3. Modificación del texto refundido de la Ley "
+    ],
+    [
+      "BOE-A-2018-17992",
+      "title1",
+      "art-9",
+      "Artículo 9. Bases y tipos de cotización en el Sistema E"
+    ],
+    [
+      "BOE-A-2018-16036",
+      "title2",
+      "art-22",
+      "Artículo 22. Solicitud de ejercicio del derecho de esta"
+    ],
+    [
+      "BOE-A-2018-12131",
+      "title3",
+      "articulo-cuarto-modificacion-del-reglamento-de-la-ley-organi",
+      "Artículo cuarto. Modificación del Reglamento de la Ley "
+    ],
+    [
+      "BOE-A-2018-9466",
+      "title3",
+      "art-7",
+      "Artículo 7. Contenido mínimo del Programa nacional de c"
     ]
   ],
   "acreditarse": [
@@ -93905,6 +94211,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title10",
       "art-64",
       "Artículo 64. Formación continuada."
+    ],
+    [
+      "BOE-A-2018-12131",
+      "title2",
+      "articulo-segundo-modificacion-de-la-ley-10-2010-de-28-de-abr",
+      "Artículo segundo. Modificación de la Ley 10/2010, de 28"
     ]
   ],
   "acusar": [
@@ -96069,6 +96381,18 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title1",
       "art-4",
       "Artículo 4. Composición."
+    ],
+    [
+      "BOE-A-2018-16036",
+      "title4",
+      "art-46",
+      "Artículo 46. Responsabilidad del ordenante en caso de o"
+    ],
+    [
+      "BOE-A-2018-4957",
+      "title4",
+      "art-61",
+      "Artículo 61. Procedimiento electoral para la provisión "
     ]
   ],
   "accederse": [
@@ -97153,6 +97477,18 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title3",
       "art-17",
       "Artículo 17. Presentación y formalización de solicitude"
+    ],
+    [
+      "BOE-A-2018-12131",
+      "title3",
+      "articulo-cuarto-modificacion-del-reglamento-de-la-ley-organi",
+      "Artículo cuarto. Modificación del Reglamento de la Ley "
+    ],
+    [
+      "BOE-A-2018-2693",
+      "title2",
+      "art-7",
+      "Artículo 7. Etiquetado de los productos cosméticos que "
     ]
   ],
   "actualizaciones": [
@@ -98441,6 +98777,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title1",
       "articulo-sexto-modificacion-del-texto-refundido-de-la-ley-de",
       "Artículo sexto. Modificación del Texto Refundido de la "
+    ],
+    [
+      "BOE-A-2018-12131",
+      "title2",
+      "articulo-segundo-modificacion-de-la-ley-10-2010-de-28-de-abr",
+      "Artículo segundo. Modificación de la Ley 10/2010, de 28"
     ]
   ],
   "actualicen": [
@@ -99407,6 +99749,18 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title2",
       "art-5-2",
       "Artículo 5. Documentación a presentar."
+    ],
+    [
+      "BOE-A-2018-3171",
+      "title1",
+      "art-9",
+      "Artículo 9. Fondo Extraordinario de lucha contra la seq"
+    ],
+    [
+      "BOE-A-2018-2693",
+      "title6",
+      "art-26",
+      "Artículo 26. Oficinas de farmacia que elaboren producto"
     ]
   ],
   "acuicultura": [
@@ -101981,6 +102335,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2018-6651",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y finalidad."
     ]
   ],
   "academias": [
@@ -103079,6 +103439,30 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title1",
       "art-9",
       "Artículo 9. Solicitudes y documentación."
+    ],
+    [
+      "BOE-A-2018-16674",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-21-2013-de-9-de-diciem",
+      "Artículo único. Modificación de la Ley 21/2013, de 9 de"
+    ],
+    [
+      "BOE-A-2018-16036",
+      "title2",
+      "art-22",
+      "Artículo 22. Solicitud de ejercicio del derecho de esta"
+    ],
+    [
+      "BOE-A-2018-12131",
+      "title2",
+      "articulo-segundo-modificacion-de-la-ley-10-2010-de-28-de-abr",
+      "Artículo segundo. Modificación de la Ley 10/2010, de 28"
+    ],
+    [
+      "BOE-A-2018-7512",
+      "title2",
+      "art-10",
+      "Artículo 10. Documentación que se acompaña a las solici"
     ]
   ],
   "actuariales": [
@@ -105105,6 +105489,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title1",
       "articulo-unico-modificacion-del-real-decreto-1060-2015-de-20",
       "Artículo único. Modificación del Real Decreto 1060/2015"
+    ],
+    [
+      "BOE-A-2018-12131",
+      "title1",
+      "articulo-primero-modificacion-del-texto-refundido-de-la-ley-",
+      "Artículo primero. Modificación del texto refundido de l"
     ]
   ],
   "acaecer": [
@@ -105167,6 +105557,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2018-3171",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y finalidad."
     ]
   ],
   "acomodara": [
@@ -107183,6 +107579,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title1",
       "art-3",
       "Artículo 3. Principios generales de evaluación de certi"
+    ],
+    [
+      "BOE-A-2018-9463",
+      "title4",
+      "art-18",
+      "Artículo 18. Controles sobre el registro del precio com"
     ]
   ],
   "acumuladas": [
@@ -107515,6 +107917,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title2",
       "art-6",
       "Artículo 6. Límite de ingresos y otros requisitos."
+    ],
+    [
+      "BOE-A-2018-3760",
+      "title3",
+      "art-50",
+      "Artículo 50. Acumulaciones."
     ]
   ],
   "acoger": [
@@ -107751,6 +108159,30 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title4",
       "art-26",
       "Artículo 26. Beneficiarios."
+    ],
+    [
+      "BOE-A-2018-17599",
+      "title1",
+      "art-1",
+      "Artículo 1. Ayudas sociales por costes laborales para t"
+    ],
+    [
+      "BOE-A-2018-17599",
+      "title1",
+      "art-2",
+      "Artículo 2. Ayudas por costes laborales mediante bajas "
+    ],
+    [
+      "BOE-A-2018-16791",
+      "title1",
+      "art-4",
+      "Artículo 4. Estatuto de Consumidores Electrointensivos."
+    ],
+    [
+      "BOE-A-2018-12131",
+      "title3",
+      "articulo-tercero-modificacion-de-la-ley-14-2013-de-27-de-sep",
+      "Artículo tercero. Modificación de la Ley 14/2013, de 27"
     ]
   ],
   "accionistas": [
@@ -108973,6 +109405,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title2",
       "art-28",
       "Artículo 28. Modificación de la declaración ambiental e"
+    ],
+    [
+      "BOE-A-2018-12131",
+      "title1",
+      "articulo-primero-modificacion-del-texto-refundido-de-la-ley-",
+      "Artículo primero. Modificación del texto refundido de l"
     ]
   ],
   "acreditables": [
@@ -111523,6 +111961,24 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title1",
       "art-5",
       "Artículo 5. Requisitos mínimos para la autorización."
+    ],
+    [
+      "BOE-A-2018-17992",
+      "title1",
+      "art-9",
+      "Artículo 9. Bases y tipos de cotización en el Sistema E"
+    ],
+    [
+      "BOE-A-2018-16036",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2018-5616",
+      "title3",
+      "art-13",
+      "Artículo 13. Derechos corporativos de los colegiados."
     ]
   ],
   "actualizables": [
@@ -112205,6 +112661,24 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title1",
       "art-16",
       "Artículo 16. Equipos."
+    ],
+    [
+      "BOE-A-2018-16036",
+      "title4",
+      "art-35",
+      "Artículo 35. Gastos y comisiones aplicables."
+    ],
+    [
+      "BOE-A-2018-14804",
+      "title3",
+      "art-8",
+      "Artículo 8. Informe sobre riesgos de accidentes graves."
+    ],
+    [
+      "BOE-A-2018-3760",
+      "title2",
+      "art-4",
+      "Artículo 4. Función de control y fiscalización interna "
     ]
   ],
   "acumulaciones": [
@@ -112273,6 +112747,30 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title4",
       "art-13",
       "Artículo 13. Derecho a disponer de tiempo para el desar"
+    ],
+    [
+      "BOE-A-2018-3760",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2018-3760",
+      "title3",
+      "art-27",
+      "Artículo 27. Sistemas de provisión."
+    ],
+    [
+      "BOE-A-2018-3760",
+      "title3",
+      "art-48",
+      "Artículo 48. Otras formas de cobertura de puestos reser"
+    ],
+    [
+      "BOE-A-2018-3760",
+      "title3",
+      "art-50",
+      "Artículo 50. Acumulaciones."
     ]
   ],
   "acumulara": [
@@ -113943,6 +114441,24 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title3",
       "art-12",
       "Artículo 12. Material náutico."
+    ],
+    [
+      "BOE-A-2018-12131",
+      "title2",
+      "articulo-segundo-modificacion-de-la-ley-10-2010-de-28-de-abr",
+      "Artículo segundo. Modificación de la Ley 10/2010, de 28"
+    ],
+    [
+      "BOE-A-2018-9466",
+      "title2",
+      "art-5",
+      "Artículo 5. Mecanismos de flexibilidad."
+    ],
+    [
+      "BOE-A-2018-8503",
+      "title1",
+      "art-6",
+      "Artículo 6. Comparación con las previsiones de otros or"
     ]
   ],
   "acreditando": [
@@ -114575,6 +115091,18 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title1",
       "articulo-primero-modificacion-del-reglamento-de-armas-aproba",
       "Artículo primero. Modificación del Reglamento de Armas,"
+    ],
+    [
+      "BOE-A-2018-17988",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-6-1985-de-1-d",
+      "Artículo único. Modificación de la Ley Orgánica 6/1985,"
+    ],
+    [
+      "BOE-A-2018-4957",
+      "title3",
+      "art-23",
+      "Artículo 23. Bajas."
     ]
   ],
   "acogiendose": [
@@ -114945,6 +115473,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title1",
       "art-16",
       "Artículo 16. Justificación de los gastos, cuantía de la"
+    ],
+    [
+      "BOE-A-2018-17769",
+      "title3",
+      "articulo-cuarto-modificacion-del-texto-refundido-de-la-ley-g",
+      "Artículo cuarto. Modificación del texto refundido de la"
     ]
   ],
   "aclaraciones": [
@@ -115583,6 +116117,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title1",
       "art-6",
       "Artículo 6. Criterios de valoración."
+    ],
+    [
+      "BOE-A-2018-17769",
+      "title3",
+      "articulo-cuarto-modificacion-del-texto-refundido-de-la-ley-g",
+      "Artículo cuarto. Modificación del texto refundido de la"
     ]
   ],
   "acaezcan": [
@@ -117965,6 +118505,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title5",
       "art-18",
       "Artículo 18. Plazo de presentación y recepción de solic"
+    ],
+    [
+      "BOE-A-2018-17769",
+      "title3",
+      "articulo-cuarto-modificacion-del-texto-refundido-de-la-ley-g",
+      "Artículo cuarto. Modificación del texto refundido de la"
     ]
   ],
   "acuda": [
@@ -118039,6 +118585,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title3",
       "art-9",
       "Artículo 9. Gran Canciller."
+    ],
+    [
+      "BOE-A-2018-4753",
+      "title3",
+      "art-5",
+      "Artículo 5. Composición del Consejo Rector."
     ]
   ],
   "aclaracion": [
@@ -118347,6 +118899,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title3",
       "art-6",
       "Artículo 6. Reconocimiento de funcionaria o funcionario"
+    ],
+    [
+      "BOE-A-2018-12131",
+      "title2",
+      "articulo-segundo-modificacion-de-la-ley-10-2010-de-28-de-abr",
+      "Artículo segundo. Modificación de la Ley 10/2010, de 28"
     ]
   ],
   "aconsejan": [
@@ -118615,6 +119173,18 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title3",
       "art-28",
       "Artículo 28. Llamamiento y efectos de la renuncia al mi"
+    ],
+    [
+      "BOE-A-2018-3760",
+      "title3",
+      "art-39",
+      "Artículo 39. Valoración de méritos y resolución del con"
+    ],
+    [
+      "BOE-A-2018-3760",
+      "title3",
+      "art-44",
+      "Artículo 44. Trámites especiales del procedimiento."
     ]
   ],
   "accidentales": [
@@ -118965,6 +119535,42 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title1",
       "art-14",
       "Artículo 14. Exposiciones accidentales y no intencionad"
+    ],
+    [
+      "BOE-A-2018-16041",
+      "title4",
+      "art-11",
+      "Artículo 11. Defensa en profundidad."
+    ],
+    [
+      "BOE-A-2018-14804",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2018-3760",
+      "title3",
+      "art-27",
+      "Artículo 27. Sistemas de provisión."
+    ],
+    [
+      "BOE-A-2018-3760",
+      "title3",
+      "art-48",
+      "Artículo 48. Otras formas de cobertura de puestos reser"
+    ],
+    [
+      "BOE-A-2018-3760",
+      "title3",
+      "art-49",
+      "Artículo 49. Nombramientos provisionales."
+    ],
+    [
+      "BOE-A-2018-3760",
+      "title3",
+      "art-52",
+      "Artículo 52. Nombramientos accidentales."
     ]
   ],
   "acopio": [
@@ -120351,6 +120957,24 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title3",
       "art-13",
       "Artículo 13. Actuaciones subvencionables."
+    ],
+    [
+      "BOE-A-2018-16036",
+      "title1",
+      "art-5",
+      "Artículo 5. Reserva de actividad."
+    ],
+    [
+      "BOE-A-2018-16036",
+      "title1",
+      "art-6",
+      "Artículo 6. Deber de notificación."
+    ],
+    [
+      "BOE-A-2018-3171",
+      "title1",
+      "art-9",
+      "Artículo 9. Fondo Extraordinario de lucha contra la seq"
     ]
   ],
   "acepta": [
@@ -122135,6 +122759,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title1",
       "art-6",
       "Artículo 6. Identificación."
+    ],
+    [
+      "BOE-A-2018-17769",
+      "title3",
+      "articulo-cuarto-modificacion-del-texto-refundido-de-la-ley-g",
+      "Artículo cuarto. Modificación del texto refundido de la"
     ]
   ],
   "acondicionamiento": [
@@ -122911,6 +123541,18 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title1",
       "art-3",
       "Artículo 3. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2018-9463",
+      "title2",
+      "art-4",
+      "Artículo 4. Presentación de las canales."
+    ],
+    [
+      "BOE-A-2018-4748",
+      "title3",
+      "art-10",
+      "Artículo 10. Módulos profesionales."
     ]
   ],
   "acondicionados": [
@@ -123569,6 +124211,24 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title2",
       "art-3",
       "Artículo 3. Fines."
+    ],
+    [
+      "BOE-A-2018-17599",
+      "title1",
+      "art-1",
+      "Artículo 1. Ayudas sociales por costes laborales para t"
+    ],
+    [
+      "BOE-A-2018-17769",
+      "title2",
+      "articulo-segundo-modificacion-de-la-ley-38-2015-de-29-de-sep",
+      "Artículo segundo. Modificación de la Ley 38/2015, de 29"
+    ],
+    [
+      "BOE-A-2018-5616",
+      "title2",
+      "art-4",
+      "Artículo 4. Ámbito territorial."
     ]
   ],
   "aceites": [
@@ -124651,6 +125311,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title2",
       "art-25",
       "Artículo 25. Medidas extraordinarias en materia de prot"
+    ],
+    [
+      "BOE-A-2018-17599",
+      "title1",
+      "art-1",
+      "Artículo 1. Ayudas sociales por costes laborales para t"
     ]
   ],
   "acumularse": [
@@ -125037,6 +125703,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title2",
       "art-20",
       "Artículo 20. Régimen de financiación."
+    ],
+    [
+      "BOE-A-2018-4957",
+      "title4",
+      "art-68",
+      "Artículo 68. Presupuestos y cuentas."
     ]
   ],
   "aceptandose": [
@@ -125695,6 +126367,24 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title1",
       "articulo-primero-modificacion-del-reglamento-de-armas-aproba",
       "Artículo primero. Modificación del Reglamento de Armas,"
+    ],
+    [
+      "BOE-A-2018-16036",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación a los servicios de pag"
+    ],
+    [
+      "BOE-A-2018-3760",
+      "title3",
+      "art-22",
+      "Artículo 22. Primer destino."
+    ],
+    [
+      "BOE-A-2018-3760",
+      "title3",
+      "art-42",
+      "Artículo 42. Formalizaciones de cese y toma de posesión"
     ]
   ],
   "acceden": [
@@ -126157,6 +126847,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title3",
       "art-33",
       "Artículo 33. Incautación de garantías mediante seguro d"
+    ],
+    [
+      "BOE-A-2018-7512",
+      "title4",
+      "art-23",
+      "Artículo 23. Inicio del procedimiento y medidas provisi"
     ]
   ],
   "acompanen": [
@@ -126801,6 +127497,42 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title1",
       "art-6",
       "Artículo 6. Condiciones de seguridad y habitabilidad pa"
+    ],
+    [
+      "BOE-A-2018-16674",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-21-2013-de-9-de-diciem",
+      "Artículo único. Modificación de la Ley 21/2013, de 9 de"
+    ],
+    [
+      "BOE-A-2018-16036",
+      "title2",
+      "art-12",
+      "Artículo 12. Denegación de la autorización."
+    ],
+    [
+      "BOE-A-2018-12131",
+      "title3",
+      "articulo-cuarto-modificacion-del-reglamento-de-la-ley-organi",
+      "Artículo cuarto. Modificación del Reglamento de la Ley "
+    ],
+    [
+      "BOE-A-2018-6998",
+      "title1",
+      "articulo-segundo-modificacion-del-real-decreto-1434-2002-de-",
+      "Artículo segundo. Modificación del Real Decreto 1434/20"
+    ],
+    [
+      "BOE-A-2018-2693",
+      "title6",
+      "art-19",
+      "Artículo 19. Contenido de la declaración responsable."
+    ],
+    [
+      "BOE-A-2018-1831",
+      "title1",
+      "art-6",
+      "Artículo 6. Del Secretario General del Consejo."
     ]
   ],
   "accedido": [
@@ -127133,6 +127865,18 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title2",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2018-3760",
+      "title3",
+      "art-21",
+      "Artículo 21. Promoción interna a otras subescalas."
+    ],
+    [
+      "BOE-A-2018-3760",
+      "title4",
+      "art-59",
+      "Artículo 59. Reingreso al servicio activo."
     ]
   ],
   "acumulando": [
@@ -127871,6 +128615,18 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title3",
       "art-18",
       "Artículo 18. Protección de datos."
+    ],
+    [
+      "BOE-A-2018-14804",
+      "title3",
+      "art-8",
+      "Artículo 8. Informe sobre riesgos de accidentes graves."
+    ],
+    [
+      "BOE-A-2018-9466",
+      "title3",
+      "art-8",
+      "Artículo 8. Actualización del Programa nacional de cont"
     ]
   ],
   "activaran": [
@@ -128325,6 +129081,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title3",
       "art-14",
       "Artículo 14. Celebración de actos procesales mediante p"
+    ],
+    [
+      "BOE-A-2018-11135",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-1-2004-de-28-",
+      "Artículo único. Modificación de la Ley Orgánica 1/2004,"
     ]
   ],
   "accediere": [
@@ -128997,6 +129759,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title7",
       "art-127",
       "Artículo 127. Auto de apertura del juicio oral."
+    ],
+    [
+      "BOE-A-2018-11135",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-1-2004-de-28-",
+      "Artículo único. Modificación de la Ley Orgánica 1/2004,"
     ]
   ],
   "acusador": [
@@ -130345,6 +131113,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title1",
       "art-4",
       "Artículo 4. Requisitos de los proyectos de inversión y "
+    ],
+    [
+      "BOE-A-2018-2693",
+      "title2",
+      "art-6",
+      "Artículo 6. Lengua del etiquetado y del expediente de i"
     ]
   ],
   "accedieran": [
@@ -131283,6 +132057,18 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title3",
       "art-12",
       "Artículo 12. Constitución de las garantías."
+    ],
+    [
+      "BOE-A-2018-16674",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-21-2013-de-9-de-diciem",
+      "Artículo único. Modificación de la Ley 21/2013, de 9 de"
+    ],
+    [
+      "BOE-A-2018-14804",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "academia": [
@@ -132625,6 +133411,18 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2018-17769",
+      "title3",
+      "articulo-cuarto-modificacion-del-texto-refundido-de-la-ley-g",
+      "Artículo cuarto. Modificación del texto refundido de la"
+    ],
+    [
+      "BOE-A-2018-6895",
+      "title2",
+      "art-3",
+      "Artículo 3. Residencia habitual."
     ]
   ],
   "acentuarse": [
@@ -133249,6 +134047,36 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title2",
       "art-5",
       "Artículo 5. Los Jefes de Estado Mayor del Ejército de T"
+    ],
+    [
+      "BOE-A-2018-3760",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2018-3760",
+      "title3",
+      "art-37",
+      "Artículo 37. Publicación de las convocatorias."
+    ],
+    [
+      "BOE-A-2018-3760",
+      "title3",
+      "art-48",
+      "Artículo 48. Otras formas de cobertura de puestos reser"
+    ],
+    [
+      "BOE-A-2018-3760",
+      "title3",
+      "art-52",
+      "Artículo 52. Nombramientos accidentales."
+    ],
+    [
+      "BOE-A-2018-3760",
+      "title3",
+      "art-54",
+      "Artículo 54. Efectos de la provisión o reincorporación."
     ]
   ],
   "aclaratorias": [
@@ -133471,6 +134299,18 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title3",
       "articulo-septimo-modificacion-de-la-ley-11-2015-de-18-de-jun",
       "Artículo séptimo. Modificación de la Ley 11/2015, de 18"
+    ],
+    [
+      "BOE-A-2018-16036",
+      "title4",
+      "art-50",
+      "Artículo 50. Recepción de órdenes de pago."
+    ],
+    [
+      "BOE-A-2018-16036",
+      "title4",
+      "art-69",
+      "Artículo 69. Resolución de reclamaciones por los provee"
     ]
   ],
   "acaecidas": [
@@ -133665,6 +134505,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2018-17992",
+      "title2",
+      "art-11",
+      "Artículo 11. Reducción del número mínimo de jornadas re"
     ]
   ],
   "actuante": [
@@ -137303,6 +138149,18 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title5",
       "art-246-bis",
       "Artículo 246 bis. Contenido de la declaración de vertid"
+    ],
+    [
+      "BOE-A-2018-3171",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y finalidad."
+    ],
+    [
+      "BOE-A-2018-3171",
+      "title1",
+      "art-2",
+      "Artículo 2. Exención de las exacciones relativas a la d"
     ]
   ],
   "acequia": [
@@ -138221,6 +139079,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2018-4957",
+      "title3",
+      "art-23",
+      "Artículo 23. Bajas."
     ]
   ],
   "accidentados": [
@@ -138599,6 +139463,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title12",
       "art-59",
       "Artículo 59. Disposiciones generales."
+    ],
+    [
+      "BOE-A-2018-17769",
+      "title2",
+      "articulo-segundo-modificacion-de-la-ley-38-2015-de-29-de-sep",
+      "Artículo segundo. Modificación de la Ley 38/2015, de 29"
     ]
   ],
   "acertada": [
@@ -138861,6 +139731,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title3",
       "art-11",
       "Artículo 11. Iniciación del procedimiento de autorizaci"
+    ],
+    [
+      "BOE-A-2018-17769",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-17-2001-de-7-de-dici",
+      "Artículo primero. Modificación de la Ley 17/2001, de 7 "
     ]
   ],
   "acabados": [
@@ -139009,6 +139885,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2018-3760",
+      "title3",
+      "art-52",
+      "Artículo 52. Nombramientos accidentales."
     ]
   ],
   "acoplados": [
@@ -139211,6 +140093,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2018-12131",
+      "title2",
+      "articulo-segundo-modificacion-de-la-ley-10-2010-de-28-de-abr",
+      "Artículo segundo. Modificación de la Ley 10/2010, de 28"
     ]
   ],
   "acumularan": [
@@ -139941,6 +140829,18 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title5",
       "art-96",
       "Artículo 96. Objeto del incidente y supuestos en que pr"
+    ],
+    [
+      "BOE-A-2018-16036",
+      "title4",
+      "art-38",
+      "Artículo 38. Normas de acceso a la cuenta de pago en ca"
+    ],
+    [
+      "BOE-A-2018-16036",
+      "title4",
+      "art-39",
+      "Artículo 39. Normas de acceso a la información sobre cu"
     ]
   ],
   "acogiendo": [
@@ -140613,6 +141513,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title4",
       "art-20",
       "Artículo 20. Sanciones."
+    ],
+    [
+      "BOE-A-2018-4957",
+      "title3",
+      "art-49",
+      "Artículo 49. Ejecución y efectos de las sanciones."
     ]
   ],
   "acompanarlo": [
@@ -142713,6 +143619,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title4",
       "art-11",
       "Artículo 11. Actitud en el uso del uniforme."
+    ],
+    [
+      "BOE-A-2018-4957",
+      "title4",
+      "art-64",
+      "Artículo 64. Eficacia de los acuerdos."
     ]
   ],
   "acometerse": [
@@ -144033,6 +144945,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title2",
       "art-45",
       "Artículo 45. Solicitud de inicio de la evaluación de im"
+    ],
+    [
+      "BOE-A-2018-16674",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-21-2013-de-9-de-diciem",
+      "Artículo único. Modificación de la Ley 21/2013, de 9 de"
     ]
   ],
   "acuses": [
@@ -144231,6 +145149,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title7",
       "art-12-5",
       "Artículo 12. Normas UNE para la aplicación de la ITC."
+    ],
+    [
+      "BOE-A-2018-14804",
+      "title6",
+      "art-19",
+      "Artículo 19. Intercambio de información y transparencia"
     ]
   ],
   "acreditable": [
@@ -144553,6 +145477,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title2",
       "art-11",
       "Artículo 11. Funciones del Consorcio de Compensación de"
+    ],
+    [
+      "BOE-A-2018-14804",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "acometan": [
@@ -144773,6 +145703,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title1",
       "art-2",
       "Artículo 2. Criterios generales y operativos de definic"
+    ],
+    [
+      "BOE-A-2018-16674",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-21-2013-de-9-de-diciem",
+      "Artículo único. Modificación de la Ley 21/2013, de 9 de"
     ]
   ],
   "actitudes": [
@@ -145431,6 +146367,18 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title1",
       "art-16",
       "Artículo 16. Equipos."
+    ],
+    [
+      "BOE-A-2018-9463",
+      "title3",
+      "art-11",
+      "Artículo 11. Autorización de clasificadores de canales "
+    ],
+    [
+      "BOE-A-2018-9463",
+      "title5",
+      "art-19",
+      "Artículo 19. Controles."
     ]
   ],
   "acodar": [
@@ -145503,6 +146451,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title7",
       "art-86",
       "Artículo 86. Medidas contra comportamientos especulativ"
+    ],
+    [
+      "BOE-A-2018-7512",
+      "title4",
+      "art-18",
+      "Artículo 18. Infracciones de las normas de convivencia."
     ]
   ],
   "acoplar": [
@@ -145883,6 +146837,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title2",
       "art-4-2",
       "Artículo 4. Formalización y presentación de solicitudes"
+    ],
+    [
+      "BOE-A-2018-2693",
+      "title4",
+      "art-15",
+      "Artículo 15. Certificados de conformidad de buenas prác"
     ]
   ],
   "acarreara": [
@@ -146013,6 +146973,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title1",
       "art-6",
       "Artículo 6. Condiciones de seguridad y habitabilidad pa"
+    ],
+    [
+      "BOE-A-2018-17769",
+      "title3",
+      "articulo-cuarto-modificacion-del-texto-refundido-de-la-ley-g",
+      "Artículo cuarto. Modificación del texto refundido de la"
     ]
   ],
   "acunacion": [
@@ -146077,6 +147043,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title5",
       "art-99",
       "Artículo 99. Petición de las acusaciones en la investig"
+    ],
+    [
+      "BOE-A-2018-4957",
+      "title3",
+      "art-20",
+      "Artículo 20. Requisitos para la incorporación."
     ]
   ],
   "acompanaren": [
@@ -146639,6 +147611,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title6",
       "art-149",
       "Artículo 149. Infracciones graves."
+    ],
+    [
+      "BOE-A-2018-14747",
+      "title1",
+      "articulo-unico-consideracion-como-genero-prohibido-de-determ",
+      "Artículo único. Consideración como género prohibido de "
     ]
   ],
   "aclaratorio": [
@@ -147593,6 +148571,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title2",
       "art-17",
       "Artículo 17. Plazo de realización de las actuaciones."
+    ],
+    [
+      "BOE-A-2018-16674",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-21-2013-de-9-de-diciem",
+      "Artículo único. Modificación de la Ley 21/2013, de 9 de"
     ]
   ],
   "aceleradas": [
@@ -149053,6 +150037,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title1",
       "art-5",
       "Artículo 5. Beneficios fiscales."
+    ],
+    [
+      "BOE-A-2018-6895",
+      "title2",
+      "art-6",
+      "Artículo 6. Procedimiento para la autorización de la re"
     ]
   ],
   "acreditaron": [
@@ -149685,6 +150675,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title2",
       "art-3",
       "Artículo 3. Contenido de la descripción."
+    ],
+    [
+      "BOE-A-2018-9466",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "acm": [
@@ -151029,6 +152025,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title4",
       "art-27",
       "Artículo 27."
+    ],
+    [
+      "BOE-A-2018-17769",
+      "title2",
+      "articulo-segundo-modificacion-de-la-ley-38-2015-de-29-de-sep",
+      "Artículo segundo. Modificación de la Ley 38/2015, de 29"
     ]
   ],
   "acostumbrada": [
@@ -151167,6 +152169,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title1",
       "art-5",
       "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2018-16674",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-21-2013-de-9-de-diciem",
+      "Artículo único. Modificación de la Ley 21/2013, de 9 de"
     ]
   ],
   "acabarla": [
@@ -152559,6 +153567,132 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title3",
       "art-37",
       "Artículo 37. Direcciones de investigación técnica."
+    ],
+    [
+      "BOE-A-2018-14804",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2018-14804",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2018-14804",
+      "title2",
+      "art-3",
+      "Artículo 3. Requisitos para el otorgamiento o la transm"
+    ],
+    [
+      "BOE-A-2018-14804",
+      "title2",
+      "art-4",
+      "Artículo 4. Garantía de responsabilidad medioambiental."
+    ],
+    [
+      "BOE-A-2018-14804",
+      "title2",
+      "art-5",
+      "Artículo 5. Reemplazo del operador en medio marino desi"
+    ],
+    [
+      "BOE-A-2018-14804",
+      "title3",
+      "art-6",
+      "Artículo 6. Obligación de comunicación de situaciones d"
+    ],
+    [
+      "BOE-A-2018-14804",
+      "title3",
+      "art-7",
+      "Artículo 7. Requisitos de remisión de información."
+    ],
+    [
+      "BOE-A-2018-14804",
+      "title3",
+      "art-8",
+      "Artículo 8. Informe sobre riesgos de accidentes graves."
+    ],
+    [
+      "BOE-A-2018-14804",
+      "title3",
+      "art-9",
+      "Artículo 9. Plan interno de emergencia."
+    ],
+    [
+      "BOE-A-2018-14804",
+      "title3",
+      "art-10",
+      "Artículo 10. Autorización administrativa de ejecución d"
+    ],
+    [
+      "BOE-A-2018-14804",
+      "title3",
+      "art-11",
+      "Artículo 11. Comunicación de operaciones en pozos."
+    ],
+    [
+      "BOE-A-2018-14804",
+      "title3",
+      "art-12",
+      "Artículo 12. Comunicación de las operaciones combinadas"
+    ],
+    [
+      "BOE-A-2018-14804",
+      "title3",
+      "art-13",
+      "Artículo 13. Verificación independiente."
+    ],
+    [
+      "BOE-A-2018-14804",
+      "title3",
+      "art-14",
+      "Artículo 14. Prevención de accidentes graves por los op"
+    ],
+    [
+      "BOE-A-2018-14804",
+      "title4",
+      "art-15",
+      "Artículo 15. Funcionamiento de la Autoridad Competente "
+    ],
+    [
+      "BOE-A-2018-14804",
+      "title6",
+      "art-18",
+      "Artículo 18. Planes anuales de supervisión."
+    ],
+    [
+      "BOE-A-2018-14804",
+      "title6",
+      "art-19",
+      "Artículo 19. Intercambio de información y transparencia"
+    ],
+    [
+      "BOE-A-2018-14804",
+      "title6",
+      "art-20",
+      "Artículo 20. Investigación de accidentes graves."
+    ],
+    [
+      "BOE-A-2018-14804",
+      "title6",
+      "art-21",
+      "Artículo 21. Comunicación confidencial de problemas de "
+    ],
+    [
+      "BOE-A-2018-14804",
+      "title6",
+      "art-22",
+      "Artículo 22. Consultas tripartitas."
+    ],
+    [
+      "BOE-A-2018-14804",
+      "title6",
+      "art-23",
+      "Artículo 23. Cooperación en materia de seguridad en el "
     ]
   ],
   "acompanandolas": [
@@ -152993,6 +154127,46 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title8",
       "art-32",
       "Artículo 32. Relaciones científicas y culturales."
+    ]
+  ],
+  "achievable": [
+    [
+      "BOE-A-2018-16674",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-21-2013-de-9-de-diciem",
+      "Artículo único. Modificación de la Ley 21/2013, de 9 de"
+    ]
+  ],
+  "acumularla": [
+    [
+      "BOE-A-2018-16036",
+      "title3",
+      "art-33",
+      "Artículo 33. Modificación de las condiciones del contra"
+    ]
+  ],
+  "acaso": [
+    [
+      "BOE-A-2018-16036",
+      "title4",
+      "art-42",
+      "Artículo 42. Obligaciones del proveedor de servicios de"
+    ]
+  ],
+  "acarreen": [
+    [
+      "BOE-A-2018-9466",
+      "title3",
+      "art-7",
+      "Artículo 7. Contenido mínimo del Programa nacional de c"
+    ]
+  ],
+  "accobams": [
+    [
+      "BOE-A-2018-9034",
+      "title1",
+      "art-1",
+      "Artículo 1. Declaración del Corredor de migración de ce"
     ]
   ]
 };

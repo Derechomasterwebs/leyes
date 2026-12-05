@@ -135,6 +135,12 @@ window.BOE_SEARCH_SHARDS["ic"] = {
       "title1",
       "art-16",
       "Artículo 16. Modificación del Real Decreto 1164/2001, d"
+    ],
+    [
+      "BOE-A-2018-9466",
+      "title4",
+      "art-9",
+      "Artículo 9. Seguimiento de los efectos de la contaminac"
     ]
   ],
   "ico": [
@@ -551,6 +557,12 @@ window.BOE_SEARCH_SHARDS["ic"] = {
       "title1",
       "art-4",
       "Artículo 4. Características."
+    ],
+    [
+      "BOE-A-2018-3171",
+      "title1",
+      "art-8",
+      "Artículo 8. Préstamos de mediación del ICO."
     ]
   ],
   "icom": [

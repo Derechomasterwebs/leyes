@@ -1749,6 +1749,30 @@ window.BOE_SEARCH_SHARDS["ub"] = {
       "title3",
       "art-5",
       "Artículo 5. Solicitud de exclusión del régimen de comer"
+    ],
+    [
+      "BOE-A-2018-17776",
+      "title1",
+      "art-3",
+      "Artículo 3. Procedimiento de comunicación de puesta en "
+    ],
+    [
+      "BOE-A-2018-16674",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-21-2013-de-9-de-diciem",
+      "Artículo único. Modificación de la Ley 21/2013, de 9 de"
+    ],
+    [
+      "BOE-A-2018-7512",
+      "title5",
+      "art-27",
+      "Artículo 27. Gastos por desplazamiento, alojamiento y m"
+    ],
+    [
+      "BOE-A-2018-6895",
+      "title2",
+      "art-3",
+      "Artículo 3. Residencia habitual."
     ]
   ],
   "ubicados": [
@@ -3801,6 +3825,12 @@ window.BOE_SEARCH_SHARDS["ub"] = {
       "title1",
       "art-3",
       "Artículo 3. Creación de la Comisión consultiva para la "
+    ],
+    [
+      "BOE-A-2018-16674",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-21-2013-de-9-de-diciem",
+      "Artículo único. Modificación de la Ley 21/2013, de 9 de"
     ]
   ],
   "ubicaciones": [
@@ -4747,6 +4777,24 @@ window.BOE_SEARCH_SHARDS["ub"] = {
       "title2",
       "art-4",
       "Artículo 4. Autorización de destiladores."
+    ],
+    [
+      "BOE-A-2018-12257",
+      "title6",
+      "art-34",
+      "Artículo 34. Cooperación transfronteriza."
+    ],
+    [
+      "BOE-A-2018-9463",
+      "title5",
+      "art-19",
+      "Artículo 19. Controles."
+    ],
+    [
+      "BOE-A-2018-6998",
+      "title1",
+      "articulo-segundo-modificacion-del-real-decreto-1434-2002-de-",
+      "Artículo segundo. Modificación del Real Decreto 1434/20"
     ]
   ],
   "ubica": [
@@ -5145,6 +5193,12 @@ window.BOE_SEARCH_SHARDS["ub"] = {
       "title5",
       "art-16",
       "Artículo 16. Procedimiento de clausura y mantenimiento "
+    ],
+    [
+      "BOE-A-2018-7512",
+      "title5",
+      "art-27",
+      "Artículo 27. Gastos por desplazamiento, alojamiento y m"
     ]
   ],
   "ubicada": [
@@ -5789,6 +5843,18 @@ window.BOE_SEARCH_SHARDS["ub"] = {
       "title1",
       "art-5",
       "Artículo 5. Protección especial durante el embarazo y l"
+    ],
+    [
+      "BOE-A-2018-16036",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2018-6895",
+      "title2",
+      "art-3",
+      "Artículo 3. Residencia habitual."
     ]
   ],
   "ubicarla": [
@@ -6779,6 +6845,12 @@ window.BOE_SEARCH_SHARDS["ub"] = {
       "title3",
       "art-9",
       "Artículo 9. Banco Nacional de Germoplasma Forestal y de"
+    ],
+    [
+      "BOE-A-2018-14747",
+      "title1",
+      "articulo-unico-consideracion-como-genero-prohibido-de-determ",
+      "Artículo único. Consideración como género prohibido de "
     ]
   ],
   "ubicuidad": [

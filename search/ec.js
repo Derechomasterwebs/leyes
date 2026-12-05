@@ -6839,6 +6839,12 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title3",
       "art-24",
       "Artículo 24. Enseñanza virtual."
+    ],
+    [
+      "BOE-A-2019-3700",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "ecologia": [
@@ -7987,6 +7993,12 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title2",
       "art-3-2",
       "Artículo 3. Cuantía de las ayudas."
+    ],
+    [
+      "BOE-A-2018-17599",
+      "title1",
+      "art-1",
+      "Artículo 1. Ayudas sociales por costes laborales para t"
     ]
   ],
   "ecologicas": [
@@ -8175,6 +8187,12 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title3",
       "art-9",
       "Artículo 9. Banco Nacional de Germoplasma Forestal y de"
+    ],
+    [
+      "BOE-A-2018-16674",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-21-2013-de-9-de-diciem",
+      "Artículo único. Modificación de la Ley 21/2013, de 9 de"
     ]
   ],
   "ecologicos": [
@@ -9909,6 +9927,12 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto, carácter singular de las ayudas y f"
+    ],
+    [
+      "BOE-A-2018-16674",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-21-2013-de-9-de-diciem",
+      "Artículo único. Modificación de la Ley 21/2013, de 9 de"
     ]
   ],
   "economizando": [
@@ -10203,6 +10227,12 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title3",
       "art-62",
       "Artículo 62. Formación básica en Arquitectura."
+    ],
+    [
+      "BOE-A-2018-4957",
+      "title3",
+      "art-20",
+      "Artículo 20. Requisitos para la incorporación."
     ]
   ],
   "ecotipo": [
@@ -10641,6 +10671,12 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title3",
       "art-25",
       "Artículo 25. Supuestos de aprovechamiento académico exc"
+    ],
+    [
+      "BOE-A-2018-9463",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "ecofin": [
@@ -11089,6 +11125,12 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title4",
       "art-11",
       "Artículo 11. Reparación de ecosistemas dañados."
+    ],
+    [
+      "BOE-A-2018-9466",
+      "title4",
+      "art-9",
+      "Artículo 9. Seguimiento de los efectos de la contaminac"
     ]
   ],
   "ecr": [
@@ -12129,6 +12171,12 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title3",
       "art-9",
       "Artículo 9. Reconocimiento de costes."
+    ],
+    [
+      "BOE-A-2018-11335",
+      "title1",
+      "art-3",
+      "Artículo 3. Impartición de enseñanzas."
     ]
   ],
   "ecoauditoria": [
@@ -12773,6 +12821,14 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ]
+  ],
+  "ecosystem": [
+    [
+      "BOE-A-2018-9466",
+      "title4",
+      "art-9",
+      "Artículo 9. Seguimiento de los efectos de la contaminac"
     ]
   ]
 };

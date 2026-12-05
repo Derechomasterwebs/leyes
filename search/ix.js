@@ -13,6 +13,12 @@ window.BOE_SEARCH_SHARDS["ix"] = {
       "title2",
       "art-9",
       "Artículo 9. Obligaciones de suministro de información."
+    ],
+    [
+      "BOE-A-2018-12257",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ]
 };

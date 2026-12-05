@@ -7481,6 +7481,18 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito objetivo de la BDNS."
+    ],
+    [
+      "BOE-A-2018-17769",
+      "title3",
+      "articulo-cuarto-modificacion-del-texto-refundido-de-la-ley-g",
+      "Artículo cuarto. Modificación del texto refundido de la"
+    ],
+    [
+      "BOE-A-2018-3760",
+      "title3",
+      "art-19",
+      "Artículo 19. Ingreso y selección."
     ]
   ],
   "importacion": [
@@ -8661,6 +8673,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title6",
       "art-24",
       "Artículo 24. Gestión de seguridad por los suministrador"
+    ],
+    [
+      "BOE-A-2018-17769",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-17-2001-de-7-de-dici",
+      "Artículo primero. Modificación de la Ley 17/2001, de 7 "
     ]
   ],
   "importe": [
@@ -10393,6 +10411,30 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title2",
       "art-44",
       "Artículo 44. Gestión de las ayudas."
+    ],
+    [
+      "BOE-A-2018-16041",
+      "title3",
+      "art-7",
+      "Artículo 7. Organización y sistema de gestión."
+    ],
+    [
+      "BOE-A-2018-16041",
+      "title3",
+      "art-8",
+      "Artículo 8. Formación."
+    ],
+    [
+      "BOE-A-2018-16041",
+      "title4",
+      "art-26",
+      "Artículo 26. Mantenimiento, inspección y pruebas."
+    ],
+    [
+      "BOE-A-2018-16041",
+      "title4",
+      "art-32",
+      "Artículo 32. Experiencia operativa."
     ]
   ],
   "imponible": [
@@ -27079,6 +27121,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title5",
       "art-90",
       "Artículo 90. Supuestos."
+    ],
+    [
+      "BOE-A-2018-4753",
+      "title3",
+      "art-3",
+      "Artículo 3. Órganos de dirección y de gobierno y de par"
     ]
   ],
   "impiden": [
@@ -27387,6 +27435,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title1",
       "art-3",
       "Artículo 3. Tipos de incapacidad."
+    ],
+    [
+      "BOE-A-2018-4957",
+      "title3",
+      "art-38",
+      "Artículo 38. Recursos contra los actos y acuerdos."
     ]
   ],
   "impugnacion": [
@@ -30049,6 +30103,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title3",
       "art-16",
       "Artículo 16. Procedimiento de concesión de las ayudas p"
+    ],
+    [
+      "BOE-A-2018-16036",
+      "title4",
+      "art-64",
+      "Artículo 64. Ausencia de responsabilidad cuando concurr"
     ]
   ],
   "implementados": [
@@ -32673,6 +32733,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title1",
       "art-14",
       "Artículo 14. Obligaciones de las entidades beneficiaria"
+    ],
+    [
+      "BOE-A-2018-7512",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "impartidos": [
@@ -33035,6 +33101,24 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2018-10941",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2018-7512",
+      "title5",
+      "art-30",
+      "Artículo 30. Imputación de gastos."
+    ],
+    [
+      "BOE-A-2018-3760",
+      "title3",
+      "art-32",
+      "Artículo 32. Méritos generales."
     ]
   ],
   "impartirse": [
@@ -33385,6 +33469,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title9",
       "art-130",
       "Artículo 130. Forma de la solicitud."
+    ],
+    [
+      "BOE-A-2018-7512",
+      "title1",
+      "art-6",
+      "Artículo 6. Modos y medios para la realización de los c"
     ]
   ],
   "implementara": [
@@ -35631,6 +35721,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title3",
       "art-11",
       "Artículo 11. Espacios y equipamientos."
+    ],
+    [
+      "BOE-A-2018-4748",
+      "title3",
+      "art-11",
+      "Artículo 11. Espacios y equipamientos."
     ]
   ],
   "impartido": [
@@ -35999,6 +36095,30 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title2",
       "art-4",
       "Artículo 4. Cuantías de las becas y ayudas al estudio d"
+    ],
+    [
+      "BOE-A-2018-10941",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2018-10941",
+      "title2",
+      "art-4",
+      "Artículo 4. Cuantías de las becas y ayudas al estudio d"
+    ],
+    [
+      "BOE-A-2018-7512",
+      "title4",
+      "art-22",
+      "Artículo 22. Órgano competente."
+    ],
+    [
+      "BOE-A-2018-7512",
+      "title4",
+      "art-23",
+      "Artículo 23. Inicio del procedimiento y medidas provisi"
     ]
   ],
   "implican": [
@@ -36277,6 +36397,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2018-4957",
+      "title3",
+      "art-49",
+      "Artículo 49. Ejecución y efectos de las sanciones."
     ]
   ],
   "impulse": [
@@ -36351,6 +36477,18 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title2",
       "art-18",
       "Artículo 18. Competencias de la División de Regulación "
+    ],
+    [
+      "BOE-A-2018-4753",
+      "title3",
+      "art-6",
+      "Artículo 6. Funciones del Consejo Rector."
+    ],
+    [
+      "BOE-A-2018-4753",
+      "title3",
+      "art-11",
+      "Artículo 11. Funciones."
     ]
   ],
   "implementarse": [
@@ -38877,6 +39015,18 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title1",
       "art-5",
       "Artículo 5. Contenidos y requisitos de las actividades "
+    ],
+    [
+      "BOE-A-2018-7512",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2018-7512",
+      "title1",
+      "art-4",
+      "Artículo 4. Beneficiarios."
     ]
   ],
   "implementen": [
@@ -40191,6 +40341,18 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title1",
       "art-12",
       "Artículo 12. Obligaciones de los beneficiarios."
+    ],
+    [
+      "BOE-A-2018-16036",
+      "title4",
+      "art-46",
+      "Artículo 46. Responsabilidad del ordenante en caso de o"
+    ],
+    [
+      "BOE-A-2018-5616",
+      "title5",
+      "art-55",
+      "Artículo 55. Recursos económicos de los Colegios y del "
     ]
   ],
   "imprevisible": [
@@ -40229,6 +40391,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title1",
       "art-1",
       "Artículo 1. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2018-17769",
+      "title3",
+      "articulo-cuarto-modificacion-del-texto-refundido-de-la-ley-g",
+      "Artículo cuarto. Modificación del texto refundido de la"
     ]
   ],
   "impedira": [
@@ -41415,6 +41583,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title6",
       "art-23",
       "Artículo 23. Impedimentos."
+    ],
+    [
+      "BOE-A-2018-4957",
+      "title3",
+      "art-7",
+      "Artículo 7. Enumeración."
     ]
   ],
   "impagados": [
@@ -42633,6 +42807,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title1",
       "art-2",
       "Artículo 2. Expedientes de regulación temporal de emple"
+    ],
+    [
+      "BOE-A-2018-6895",
+      "title2",
+      "art-4",
+      "Artículo 4. Comunicación y procedimiento para fijar la "
     ]
   ],
   "impugnada": [
@@ -43289,6 +43469,18 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title1",
       "art-11",
       "Artículo 11. Ordenación, instrucción y resolución del p"
+    ],
+    [
+      "BOE-A-2018-17769",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-17-2001-de-7-de-dici",
+      "Artículo primero. Modificación de la Ley 17/2001, de 7 "
+    ],
+    [
+      "BOE-A-2018-5616",
+      "title7",
+      "art-64",
+      "Artículo 64. Anotación y cancelación de las sanciones."
     ]
   ],
   "improcedente": [
@@ -47557,6 +47749,18 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title1",
       "art-9",
       "Artículo 9. Tratamiento y custodia de las pruebas y de "
+    ],
+    [
+      "BOE-A-2018-17769",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-17-2001-de-7-de-dici",
+      "Artículo primero. Modificación de la Ley 17/2001, de 7 "
+    ],
+    [
+      "BOE-A-2018-9030",
+      "title2",
+      "art-4",
+      "Artículo 4. Aplicación de medios electrónicos. Validez "
     ]
   ],
   "impugnable": [
@@ -48903,6 +49107,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title2",
       "art-8",
       "Artículo 8. Impugnación del inventario y de la lista de"
+    ],
+    [
+      "BOE-A-2018-3760",
+      "title2",
+      "art-3",
+      "Artículo 3. Función pública de secretaría."
     ]
   ],
   "imponerse": [
@@ -53317,6 +53527,24 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title1",
       "art-4",
       "Artículo 4. Requisitos de los programas y actividades f"
+    ],
+    [
+      "BOE-A-2018-7512",
+      "title3",
+      "art-14",
+      "Artículo 14. Derechos y obligaciones de los alumnos."
+    ],
+    [
+      "BOE-A-2018-7512",
+      "title5",
+      "art-27",
+      "Artículo 27. Gastos por desplazamiento, alojamiento y m"
+    ],
+    [
+      "BOE-A-2018-7512",
+      "title5",
+      "art-30",
+      "Artículo 30. Imputación de gastos."
     ]
   ],
   "impulsara": [
@@ -56761,6 +56989,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title2",
       "art-4",
       "Artículo 4. Prospecciones y controles sistemáticos."
+    ],
+    [
+      "BOE-A-2018-2693",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito de aplicación."
     ]
   ],
   "impusiere": [
@@ -58075,6 +58309,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title5",
       "art-12",
       "Artículo 12. Obligaciones y responsabilidades."
+    ],
+    [
+      "BOE-A-2019-3700",
+      "title3",
+      "art-11",
+      "Artículo 11. Principios rectores."
     ]
   ],
   "implicacion": [
@@ -65039,6 +65279,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title3",
       "art-9",
       "Artículo 9. Opción por la inclusión de ganancias o pérd"
+    ],
+    [
+      "BOE-A-2018-12131",
+      "title1",
+      "articulo-primero-modificacion-del-texto-refundido-de-la-ley-",
+      "Artículo primero. Modificación del texto refundido de l"
     ]
   ],
   "imprescindibles": [
@@ -65935,6 +66181,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title1",
       "art-5",
       "Artículo 5. Elaboración de pruebas de certificación."
+    ],
+    [
+      "BOE-A-2018-7512",
+      "title3",
+      "art-16",
+      "Artículo 16. Incumplimientos y efectos."
     ]
   ],
   "implicarse": [
@@ -66391,6 +66643,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title2",
       "art-15",
       "Artículo 15. Conceptos de gasto financiable."
+    ],
+    [
+      "BOE-A-2018-17991",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificaciones de la Ley 27/2014, de 27 de "
     ]
   ],
   "imputados": [
@@ -67041,6 +67299,30 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title1",
       "art-14",
       "Artículo 14. Obligaciones de las entidades beneficiaria"
+    ],
+    [
+      "BOE-A-2018-12131",
+      "title2",
+      "articulo-segundo-modificacion-de-la-ley-10-2010-de-28-de-abr",
+      "Artículo segundo. Modificación de la Ley 10/2010, de 28"
+    ],
+    [
+      "BOE-A-2018-7512",
+      "title4",
+      "art-25",
+      "Artículo 25. Resolución."
+    ],
+    [
+      "BOE-A-2018-4957",
+      "title3",
+      "art-45",
+      "Artículo 45. Procedimiento."
+    ],
+    [
+      "BOE-A-2018-3760",
+      "title5",
+      "art-67",
+      "Artículo 67. Trámites especiales para el ejercicio de l"
     ]
   ],
   "implantada": [
@@ -67507,6 +67789,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2018-5616",
+      "title3",
+      "art-8",
+      "Artículo 8. Requisitos de la colegiación."
     ]
   ],
   "impugnadas": [
@@ -68951,6 +69239,24 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title2",
       "art-11",
       "Artículo 11. Sacrificio de reses de lidia fuera del mat"
+    ],
+    [
+      "BOE-A-2018-17769",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-17-2001-de-7-de-dici",
+      "Artículo primero. Modificación de la Ley 17/2001, de 7 "
+    ],
+    [
+      "BOE-A-2018-17769",
+      "title2",
+      "articulo-segundo-modificacion-de-la-ley-38-2015-de-29-de-sep",
+      "Artículo segundo. Modificación de la Ley 38/2015, de 29"
+    ],
+    [
+      "BOE-A-2018-6895",
+      "title2",
+      "art-6",
+      "Artículo 6. Procedimiento para la autorización de la re"
     ]
   ],
   "impracticable": [
@@ -72709,6 +73015,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title1",
       "articulo-primero-modificacion-del-reglamento-de-armas-aproba",
       "Artículo primero. Modificación del Reglamento de Armas,"
+    ],
+    [
+      "BOE-A-2018-2693",
+      "title1",
+      "art-5",
+      "Artículo 5. Autoridades competentes."
     ]
   ],
   "importado": [
@@ -75325,6 +75637,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title12",
       "art-61",
       "Artículo 61. Relaciones con el público."
+    ],
+    [
+      "BOE-A-2018-17769",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-17-2001-de-7-de-dici",
+      "Artículo primero. Modificación de la Ley 17/2001, de 7 "
     ]
   ],
   "importadores": [
@@ -78711,6 +79029,24 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title6",
       "art-20",
       "Artículo 20. Procedimiento de acceso a los recursos fit"
+    ],
+    [
+      "BOE-A-2018-16674",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-21-2013-de-9-de-diciem",
+      "Artículo único. Modificación de la Ley 21/2013, de 9 de"
+    ],
+    [
+      "BOE-A-2018-16041",
+      "title4",
+      "art-14",
+      "Artículo 14. Evaluación inicial del emplazamiento."
+    ],
+    [
+      "BOE-A-2018-6651",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y finalidad."
     ]
   ],
   "imserso": [
@@ -79110,6 +79446,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
     ],
     [
       "BOE-A-2020-2738",
+      "title3",
+      "art-12",
+      "Artículo 12. Profesorado."
+    ],
+    [
+      "BOE-A-2018-4748",
       "title3",
       "art-12",
       "Artículo 12. Profesorado."
@@ -79527,6 +79869,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title1",
       "art-4",
       "Artículo 4. Exenciones a la obligación de la inspección"
+    ],
+    [
+      "BOE-A-2018-9030",
+      "title5",
+      "art-22",
+      "Artículo 22. Pagos con cargo al fondo de maniobra."
     ]
   ],
   "imposibilitan": [
@@ -79995,6 +80343,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title1",
       "art-16",
       "Artículo 16. Graduación de incumplimientos y obligación"
+    ],
+    [
+      "BOE-A-2018-12257",
+      "title7",
+      "art-39",
+      "Artículo 39. Proporcionalidad de sanciones."
     ]
   ],
   "imposibilitare": [
@@ -80223,6 +80577,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title9",
       "art-51",
       "Artículo 51. Competencia disciplinaria en cuanto a miem"
+    ],
+    [
+      "BOE-A-2018-11141",
+      "title1",
+      "art-8",
+      "Artículo 8. La Comisión Permanente."
     ]
   ],
   "imputa": [
@@ -80663,6 +81023,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title3",
       "art-6",
       "Artículo 6. Académicos de Número."
+    ],
+    [
+      "BOE-A-2018-11335",
+      "title1",
+      "art-3",
+      "Artículo 3. Impartición de enseñanzas."
     ]
   ],
   "implicado": [
@@ -81073,6 +81439,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title1",
       "art-7",
       "Artículo 7. Evaluación y calificación de pruebas de cer"
+    ],
+    [
+      "BOE-A-2018-16041",
+      "title4",
+      "art-28",
+      "Artículo 28. Procedimientos y guías."
     ]
   ],
   "imponerla": [
@@ -81895,6 +82267,18 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title13",
       "art-133",
       "Artículo 133. Procedimiento."
+    ],
+    [
+      "BOE-A-2018-5616",
+      "title7",
+      "art-61",
+      "Artículo 61. Procedimiento disciplinario."
+    ],
+    [
+      "BOE-A-2018-3760",
+      "title5",
+      "art-61",
+      "Artículo 61. Órganos competentes para la incoación."
     ]
   ],
   "imputen": [
@@ -82367,6 +82751,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title3",
       "art-20",
       "Artículo 20. Aprobación de los procedimientos civiles d"
+    ],
+    [
+      "BOE-A-2018-16674",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-21-2013-de-9-de-diciem",
+      "Artículo único. Modificación de la Ley 21/2013, de 9 de"
     ]
   ],
   "impidiendo": [
@@ -82917,6 +83307,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-12-2013-de-2-de-agos",
       "Artículo primero. Modificación de la Ley 12/2013, de 2 "
+    ],
+    [
+      "BOE-A-2018-17769",
+      "title2",
+      "articulo-segundo-modificacion-de-la-ley-38-2015-de-29-de-sep",
+      "Artículo segundo. Modificación de la Ley 38/2015, de 29"
     ]
   ],
   "impulsadas": [
@@ -83163,6 +83559,18 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title4",
       "art-38",
       "Artículo 38. Notificación a la autoridad de protección "
+    ],
+    [
+      "BOE-A-2018-16041",
+      "title2",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2018-16041",
+      "title3",
+      "art-6",
+      "Artículo 6. Objetivo de seguridad para las instalacione"
     ]
   ],
   "implicaria": [
@@ -83207,6 +83615,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title10",
       "art-153",
       "Artículo 153. Iniciación del procedimiento."
+    ],
+    [
+      "BOE-A-2018-9466",
+      "title2",
+      "art-5",
+      "Artículo 5. Mecanismos de flexibilidad."
     ]
   ],
   "imperantes": [
@@ -83467,6 +83881,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title3",
       "art-5",
       "Artículo 5. Dependencia jerárquica."
+    ],
+    [
+      "BOE-A-2018-11335",
+      "title1",
+      "art-3",
+      "Artículo 3. Impartición de enseñanzas."
     ]
   ],
   "implementado": [
@@ -84297,6 +84717,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title1",
       "art-4",
       "Artículo 4. Imprescriptibilidad y efectos económicos de"
+    ],
+    [
+      "BOE-A-2018-17769",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-17-2001-de-7-de-dici",
+      "Artículo primero. Modificación de la Ley 17/2001, de 7 "
     ]
   ],
   "implantarse": [
@@ -84599,6 +85025,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title4",
       "art-47",
       "Artículo 47. Presentación de la documentación justifica"
+    ],
+    [
+      "BOE-A-2018-14804",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "imprevistos": [
@@ -86619,6 +87051,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title1",
       "articulo-sexto-modificacion-del-texto-refundido-de-la-ley-de",
       "Artículo sexto. Modificación del Texto Refundido de la "
+    ],
+    [
+      "BOE-A-2018-12131",
+      "title2",
+      "articulo-segundo-modificacion-de-la-ley-10-2010-de-28-de-abr",
+      "Artículo segundo. Modificación de la Ley 10/2010, de 28"
     ]
   ],
   "implementaran": [
@@ -86869,6 +87307,24 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title1",
       "articulo-unico-medidas-de-mejora-de-la-docencia",
       "Artículo único. Medidas de mejora de la docencia."
+    ],
+    [
+      "BOE-A-2018-7512",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2018-7512",
+      "title4",
+      "art-19",
+      "Artículo 19. Medidas disciplinarias."
+    ],
+    [
+      "BOE-A-2018-7512",
+      "title4",
+      "art-20",
+      "Artículo 20. Comisión de convivencia."
     ]
   ],
   "imprimiran": [
@@ -87263,6 +87719,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2018-2693",
+      "title6",
+      "art-25",
+      "Artículo 25. Registro de empresas fabricantes e importa"
     ]
   ],
   "impartirlos": [
@@ -88029,6 +88491,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title5",
       "art-86",
       "Artículo 86. Responsabilidad por infracciones."
+    ],
+    [
+      "BOE-A-2018-4957",
+      "title3",
+      "art-41",
+      "Artículo 41. Contribución de los arquitectos."
     ]
   ],
   "importo": [
@@ -88775,6 +89243,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title3",
       "art-13",
       "Artículo 13. Protección."
+    ],
+    [
+      "BOE-A-2018-17769",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-17-2001-de-7-de-dici",
+      "Artículo primero. Modificación de la Ley 17/2001, de 7 "
     ]
   ],
   "impedidas": [
@@ -89239,6 +89713,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title3",
       "art-6",
       "Artículo 6. Servicios de representación a los Directore"
+    ],
+    [
+      "BOE-A-2018-16041",
+      "title4",
+      "art-20",
+      "Artículo 20. Sucesos internos."
     ]
   ],
   "impermeabilizaciones": [
@@ -90349,6 +90829,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title2",
       "art-10",
       "Artículo 10. Importaciones de metales."
+    ],
+    [
+      "BOE-A-2018-2693",
+      "title7",
+      "art-28",
+      "Artículo 28. Importación de productos cosméticos."
     ]
   ],
   "imprescindibilidad": [
@@ -91363,6 +91849,14 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title2",
       "articulo-quinto-consideracion-excepcional-como-situacion-asi",
       "Artículo quinto. Consideración excepcional como situaci"
+    ]
+  ],
+  "imperante": [
+    [
+      "BOE-A-2018-8503",
+      "title1",
+      "art-4",
+      "Artículo 4. Escenario macroeconómico más probable o más"
     ]
   ]
 };

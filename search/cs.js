@@ -391,6 +391,102 @@ window.BOE_SEARCH_SHARDS["cs"] = {
       "title5",
       "art-15",
       "Artículo 15. Supervisión del cumplimiento de obligacion"
+    ],
+    [
+      "BOE-A-2018-12257",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2018-12257",
+      "title1",
+      "art-4",
+      "Artículo 4. Directrices y orientaciones comunitarias."
+    ],
+    [
+      "BOE-A-2018-12257",
+      "title3",
+      "art-10",
+      "Artículo 10. Funciones de las autoridades competentes."
+    ],
+    [
+      "BOE-A-2018-12257",
+      "title3",
+      "art-11",
+      "Artículo 11. Equipos de respuesta a incidentes de segur"
+    ],
+    [
+      "BOE-A-2018-12257",
+      "title3",
+      "art-12",
+      "Artículo 12. Requisitos y funciones de los CSIRT de ref"
+    ],
+    [
+      "BOE-A-2018-12257",
+      "title3",
+      "art-13",
+      "Artículo 13. Punto de contacto único."
+    ],
+    [
+      "BOE-A-2018-12257",
+      "title3",
+      "art-14",
+      "Artículo 14. Cooperación con otras autoridades con comp"
+    ],
+    [
+      "BOE-A-2018-12257",
+      "title3",
+      "art-15",
+      "Artículo 15. Confidencialidad de la información sensibl"
+    ],
+    [
+      "BOE-A-2018-12257",
+      "title5",
+      "art-19",
+      "Artículo 19. Obligación de notificar."
+    ],
+    [
+      "BOE-A-2018-12257",
+      "title5",
+      "art-25",
+      "Artículo 25. Tramitación de incidentes con impacto tran"
+    ],
+    [
+      "BOE-A-2018-12257",
+      "title5",
+      "art-27",
+      "Artículo 27. Información anual al punto de contacto úni"
+    ],
+    [
+      "BOE-A-2018-12257",
+      "title5",
+      "art-28",
+      "Artículo 28. Obligación de resolver los incidentes, de "
+    ],
+    [
+      "BOE-A-2018-12257",
+      "title5",
+      "art-29",
+      "Artículo 29. Cooperación en lo relativo a los incidente"
+    ],
+    [
+      "BOE-A-2018-12257",
+      "title5",
+      "art-30",
+      "Artículo 30. Autorización para la cesión de datos perso"
+    ],
+    [
+      "BOE-A-2018-12257",
+      "title5",
+      "art-31",
+      "Artículo 31. Notificaciones voluntarias."
+    ],
+    [
+      "BOE-A-2018-12257",
+      "title7",
+      "art-36",
+      "Artículo 36. Infracciones."
     ]
   ],
   "csv": [
@@ -447,6 +543,12 @@ window.BOE_SEARCH_SHARDS["cs"] = {
       "title1",
       "art-7",
       "Artículo 7. Mecanismos de coordinación y gestión de cri"
+    ],
+    [
+      "BOE-A-2018-16674",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-21-2013-de-9-de-diciem",
+      "Artículo único. Modificación de la Ley 21/2013, de 9 de"
     ]
   ],
   "csrd": [
@@ -463,6 +565,92 @@ window.BOE_SEARCH_SHARDS["cs"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ]
+  ],
+  "csdm": [
+    [
+      "BOE-A-2018-1831",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación."
+    ],
+    [
+      "BOE-A-2018-1831",
+      "title1",
+      "art-2",
+      "Artículo 2. Funciones."
+    ],
+    [
+      "BOE-A-2018-1831",
+      "title1",
+      "art-3",
+      "Artículo 3. Órganos rectores."
+    ],
+    [
+      "BOE-A-2018-1831",
+      "title1",
+      "art-4",
+      "Artículo 4. Del Presidente del Consejo."
+    ],
+    [
+      "BOE-A-2018-1831",
+      "title1",
+      "art-5",
+      "Artículo 5. Del Vicepresidente del Consejo."
+    ],
+    [
+      "BOE-A-2018-1831",
+      "title1",
+      "art-6",
+      "Artículo 6. Del Secretario General del Consejo."
+    ],
+    [
+      "BOE-A-2018-1831",
+      "title1",
+      "art-7",
+      "Artículo 7. Composición del Pleno del Consejo."
+    ],
+    [
+      "BOE-A-2018-1831",
+      "title1",
+      "art-8",
+      "Artículo 8. Funcionamiento del Pleno del Consejo."
+    ],
+    [
+      "BOE-A-2018-1831",
+      "title1",
+      "art-9",
+      "Artículo 9. Funciones del Pleno del Consejo."
+    ],
+    [
+      "BOE-A-2018-1831",
+      "title1",
+      "art-10",
+      "Artículo 10. Composición y competencias de la Comisión "
+    ],
+    [
+      "BOE-A-2018-1831",
+      "title1",
+      "art-11",
+      "Artículo 11. De la Secretaría General del Consejo."
+    ],
+    [
+      "BOE-A-2018-1831",
+      "title1",
+      "art-12",
+      "Artículo 12. De la Delegación Española ante el Consejo "
+    ],
+    [
+      "BOE-A-2018-1831",
+      "title1",
+      "art-13",
+      "Artículo 13. De las Juntas Centrales de Educación Físic"
+    ],
+    [
+      "BOE-A-2018-1831",
+      "title1",
+      "art-14",
+      "Artículo 14. Titulaciones y requisitos profesionales de"
     ]
   ]
 };

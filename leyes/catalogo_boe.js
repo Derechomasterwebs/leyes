@@ -1,7 +1,7 @@
 // Catálogo maestro de legislación consolidada BOE.
 window.BOE_CATALOGO = {
-  "actualizado": "2026-12-05T12:08:01.242395+00:00",
-  "totalNormas": 1630,
+  "actualizado": "2026-12-05T12:35:58.374298+00:00",
+  "totalNormas": 1680,
   "meta": {},
   "normas": {
     "BOE-A-2014-318": {
@@ -211200,6 +211200,4778 @@ window.BOE_CATALOGO = {
           "slug": "art-10",
           "titulo": "Artículo 10. Análisis del proceso evaluativo y aseguramiento de la calidad de la certificación.",
           "nota": "Ref. BOE-A-2019-317 (vigencia 2019-01-13)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false
+    },
+    "BOE-A-2019-3700": {
+      "idBoe": "BOE-A-2019-3700",
+      "titulo": "Real Decreto 103/2019, de 1 de marzo, por el que se aprueba el Estatuto del personal investigador predoctoral en formación.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20190301",
+      "fechaPublicacion": "20190315",
+      "fechaActualizacionBoe": "20251220T111959Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20190316",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2019/03/01/103",
+      "indiceScript": "leyes/BOE-A-2019-3700/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 13,
+      "totalBloques": 3,
+      "articulosConHistorial": 7,
+      "modificadosUltimaPasada": 13,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Se modifica el apartado 1 por el art. único.1 del Real Decreto 1251/2024, de 10 de diciembre. Ref. BOE-A-2024-25795",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Ámbito de aplicación.",
+          "nota": "Ref. BOE-A-2019-3700 (vigencia 2019-03-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Naturaleza jurídica.",
+          "nota": "Ref. BOE-A-2019-3700 (vigencia 2019-03-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Objeto del contrato predoctoral.",
+          "nota": "Se modifica el apartado 1 por el art. único.2 del Real Decreto 1251/2024, de 10 de diciembre. Ref. BOE-A-2024-25795",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Forma del contrato predoctoral.",
+          "nota": "Se modifica el apartado 1 por el art. único.3 del Real Decreto 1251/2024, de 10 de diciembre. Ref. BOE-A-2024-25795",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Duración.",
+          "nota": "Se modifica por el art. único.4 del Real Decreto 1251/2024, de 10 de diciembre. Ref. BOE-A-2024-25795",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Retribuciones.",
+          "nota": "Se modifica el apartado 2 por el art. único.5 del Real Decreto 1251/2024, de 10 de diciembre. Ref. BOE-A-2024-25795",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Otras condiciones de trabajo.",
+          "nota": "Ref. BOE-A-2019-3700 (vigencia 2019-03-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Extinción.",
+          "nota": "Se modifica por el art. único.6 del Real Decreto 1251/2024, de 10 de diciembre. Ref. BOE-A-2024-25795",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Incumplimiento.",
+          "nota": "Ref. BOE-A-2019-3700 (vigencia 2019-03-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Principios rectores.",
+          "nota": "Ref. BOE-A-2019-3700 (vigencia 2019-03-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Derechos específicos en materia de investigación del personal investigador predoctoral en formación.",
+          "nota": "Se añaden las letras m) y n) por el art. único.7 del Real Decreto 1251/2024, de 10 de diciembre. Ref. BOE-A-2024-25795",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Deberes específicos en materia de investigación del personal investigador en formación.",
+          "nota": "Ref. BOE-A-2019-3700 (vigencia 2019-03-16)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false
+    },
+    "BOE-A-2018-16672": {
+      "idBoe": "BOE-A-2018-16672",
+      "titulo": "Ley Orgánica 2/2018, de 5 de diciembre, para la modificación de la Ley Orgánica 5/1985, de 19 de junio, del Régimen Electoral General para garantizar el derecho de sufragio de todas las personas con discapacidad.",
+      "rango": "Ley Orgánica",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20181205",
+      "fechaPublicacion": "20181206",
+      "fechaActualizacionBoe": "20251220T105324Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20181207",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/lo/2018/12/05/2",
+      "indiceScript": "leyes/BOE-A-2018-16672/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 1,
+      "totalBloques": 1,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 1,
+      "ultimosCambios": [
+        {
+          "slug": "articulo-unico-modificacion-de-la-ley-organica-5-1985-de-19-",
+          "titulo": "Artículo único. Modificación de la Ley Orgánica 5/1985, de 19 de junio, del Régimen Electoral General.",
+          "nota": "Ref. BOE-A-2018-16672 (vigencia 2018-12-07)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false
+    },
+    "BOE-A-2018-17991": {
+      "idBoe": "BOE-A-2018-17991",
+      "titulo": "Real Decreto-ley 27/2018, de 28 de diciembre, por el que se adoptan determinadas medidas en materia tributaria y catastral.",
+      "rango": "Real Decreto-ley",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20181228",
+      "fechaPublicacion": "20181229",
+      "fechaActualizacionBoe": "20251220T105323Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20181230",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rdl/2018/12/28/27",
+      "indiceScript": "leyes/BOE-A-2018-17991/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 5,
+      "totalBloques": 1,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 5,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Modificaciones de la Ley 35/2006, de 28 de noviembre, del Impuesto sobre la Renta de las Personas Físicas y de modificación parcial de las leyes de los Impuestos sobre Sociedades, sobre la Renta de no Residentes y sobre el Patrimonio.",
+          "nota": "Ref. BOE-A-2018-17991 (vigencia 2018-12-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Modificaciones de la Ley 27/2014, de 27 de noviembre, del Impuesto sobre Sociedades.",
+          "nota": "Ref. BOE-A-2018-17991 (vigencia 2018-12-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Modificación del Real Decreto-ley 13/2011, de 16 de septiembre, por el que se restablece el Impuesto sobre el Patrimonio, con carácter temporal.",
+          "nota": "Ref. BOE-A-2018-17991 (vigencia 2018-12-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Modificación de la Ley 37/1992, de 28 de diciembre, del Impuesto sobre el Valor Añadido.",
+          "nota": "Ref. BOE-A-2018-17991 (vigencia 2018-12-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Coeficientes de actualización de valores catastrales del artículo 32.2 del texto refundido de la Ley del Catastro Inmobiliario.",
+          "nota": "Redactado el apartado 1 conforme a la corrección de errores publicada en BOE núm. 18, de 21 de enero de 2019. Ref. BOE-A-2019-646",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false
+    },
+    "BOE-A-2018-17992": {
+      "idBoe": "BOE-A-2018-17992",
+      "titulo": "Real Decreto-ley 28/2018, de 28 de diciembre, para la revalorización de las pensiones públicas y otras medidas urgentes en materia social, laboral y de empleo.",
+      "rango": "Real Decreto-ley",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20181228",
+      "fechaPublicacion": "20181229",
+      "fechaActualizacionBoe": "20251220T105323Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20190101",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rdl/2018/12/28/28",
+      "indiceScript": "leyes/BOE-A-2018-17992/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 13,
+      "totalBloques": 2,
+      "articulosConHistorial": 1,
+      "modificadosUltimaPasada": 13,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Normas sobre determinación y revalorización de pensiones y otras prestaciones públicas.",
+          "nota": "Ref. BOE-A-2018-17992 (vigencia 2019-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Mantenimiento del poder adquisitivo de las pensiones.",
+          "nota": "Ref. BOE-A-2018-17992 (vigencia 2019-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Actualización del tope máximo y de las bases máximas de cotización en el sistema de la Seguridad Social.",
+          "nota": "Ref. BOE-A-2018-17992 (vigencia 2019-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Cotización en el Sistema Especial para Empleados de Hogar establecido en el Régimen General de la Seguridad Social.",
+          "nota": "Ref. BOE-A-2018-17992 (vigencia 2019-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Cotización en el Sistema Especial para Trabajadores por Cuenta Ajena Agrarios establecido en el Régimen General de la Seguridad Social.",
+          "nota": "Se modifica por el art. 5 del Real Decreto-ley 8/2019, de 8 de marzo. Ref. BOE-A-2019-3481#ar-5",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Actualización de las bases mínimas y otros límites de cotización de los trabajadores por cuenta propia en el sistema Seguridad Social.",
+          "nota": "Ref. BOE-A-2018-17992 (vigencia 2019-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Tipos de cotización en el Régimen Especial de la Seguridad Social de los Trabajadores por Cuenta Propia o Autónomos.",
+          "nota": "Ref. BOE-A-2018-17992 (vigencia 2019-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Tipos de cotización de los trabajadores autónomos del Régimen Especial de la Seguridad Social de los Trabajadores del Mar.",
+          "nota": "Ref. BOE-A-2018-17992 (vigencia 2019-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Bases y tipos de cotización en el Sistema Especial para Trabajadores por Cuenta Propia Agrarios, establecido en el Régimen Especial de la Seguridad Social de los Trabajadores por Cuenta Propia o Autónomos.",
+          "nota": "Ref. BOE-A-2018-17992 (vigencia 2019-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Procedimiento de comprobación en caso de impago de cuotas en el Régimen Especial de la Seguridad Social de los Trabajadores por Cuenta Propia o Autónomos y en el Régimen Especial de la Seguridad Social de los Trabajadores del Mar.",
+          "nota": "Ref. BOE-A-2018-17992 (vigencia 2019-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Reducción del número mínimo de jornadas reales cotizadas para acceder al subsidio por desempleo o a la renta agraria a favor de los trabajadores eventuales agrarios afectados por las lluvias torrenciales, acaecidas en el mes de octubre de 2018, en determinadas zonas de la Comunidad Autónoma de Andalucía.",
+          "nota": "Ref. BOE-A-2018-17992 (vigencia 2019-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Reglas de afectación de las cuantías del salario mínimo interprofesional a los convenios colectivos que utilicen el salario mínimo interprofesional como referencia para determinar la cuantía o el incremento del salario base o de complementos salariales.",
+          "nota": "Redactado el apartado 1 conforme a la corrección de errores publicada en BOE núm. 18, de 21 de enero de 2019. Ref. BOE-A-2019-647",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Habilitación para establecer reglas de afectación del salario mínimo interprofesional en normas no estatales y pactos de naturaleza privada.",
+          "nota": "Ref. BOE-A-2018-17992 (vigencia 2019-01-01)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false
+    },
+    "BOE-A-2018-17776": {
+      "idBoe": "BOE-A-2018-17776",
+      "titulo": "Real Decreto 1412/2018, de 3 de diciembre, por el que se regula el procedimiento de comunicación de puesta en el mercado de los alimentos para grupos específicos de población.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20181203",
+      "fechaPublicacion": "20181227",
+      "fechaActualizacionBoe": "20251220T105322Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20181228",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2018/12/03/1412",
+      "indiceScript": "leyes/BOE-A-2018-17776/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 6,
+      "totalBloques": 1,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 6,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2018-17776 (vigencia 2018-12-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Ámbito de aplicación.",
+          "nota": "Ref. BOE-A-2018-17776 (vigencia 2018-12-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Procedimiento de comunicación de puesta en el mercado de los alimentos para grupos específicos de población.",
+          "nota": "Ref. BOE-A-2018-17776 (vigencia 2018-12-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Contenido de la comunicación.",
+          "nota": "Ref. BOE-A-2018-17776 (vigencia 2018-12-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Incorporación de la información en el Registro General Sanitario de Empresas Alimentarias y Alimentos.",
+          "nota": "Ref. BOE-A-2018-17776 (vigencia 2018-12-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Controles oficiales por las autoridades competentes.",
+          "nota": "Ref. BOE-A-2018-17776 (vigencia 2018-12-28)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false
+    },
+    "BOE-A-2018-17988": {
+      "idBoe": "BOE-A-2018-17988",
+      "titulo": "Ley Orgánica 5/2018, de 28 de diciembre, de reforma de la Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial, sobre medidas urgentes en aplicación del Pacto de Estado en materia de violencia de género.",
+      "rango": "Ley Orgánica",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20181228",
+      "fechaPublicacion": "20181229",
+      "fechaActualizacionBoe": "20251220T105322Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20190118",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/lo/2018/12/28/5",
+      "indiceScript": "leyes/BOE-A-2018-17988/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 1,
+      "totalBloques": 1,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 1,
+      "ultimosCambios": [
+        {
+          "slug": "articulo-unico-modificacion-de-la-ley-organica-6-1985-de-1-d",
+          "titulo": "Artículo único. Modificación de la Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial.",
+          "nota": "Ref. BOE-A-2018-17988 (vigencia 2019-01-18)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false
+    },
+    "BOE-A-2018-17990": {
+      "idBoe": "BOE-A-2018-17990",
+      "titulo": "Real Decreto-ley 26/2018, de 28 de diciembre, por el que se aprueban medidas de urgencia sobre la creación artística y la cinematografía.",
+      "rango": "Real Decreto-ley",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20181228",
+      "fechaPublicacion": "20181229",
+      "fechaActualizacionBoe": "20251220T105322Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20181229",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rdl/2018/12/28/26",
+      "indiceScript": "leyes/BOE-A-2018-17990/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 4,
+      "totalBloques": 2,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 4,
+      "ultimosCambios": [
+        {
+          "slug": "articulo-primero-modificacion-de-la-ley-35-2006-de-28-de-nov",
+          "titulo": "Artículo primero. Modificación de la Ley 35/2006, de 28 de noviembre, del Impuesto sobre la Renta de las Personas Físicas y de modificación parcial de las leyes de los Impuestos sobre Sociedades, sobre la Renta de no Residentes y sobre el Patrimonio.",
+          "nota": "Ref. BOE-A-2018-17990 (vigencia 2018-12-29)",
+          "derogado": false
+        },
+        {
+          "slug": "articulo-segundo-modificacion-de-la-ley-37-1992-de-28-de-dic",
+          "titulo": "Artículo segundo. Modificación de la Ley 37/1992, de 28 de diciembre, del Impuesto sobre el Valor Añadido.",
+          "nota": "Ref. BOE-A-2018-17990 (vigencia 2018-12-29)",
+          "derogado": false
+        },
+        {
+          "slug": "articulo-tercero-modificacion-de-la-ley-27-2014-de-27-de-nov",
+          "titulo": "Artículo tercero. Modificación de la Ley 27/2014, de 27 de noviembre, del Impuesto sobre Sociedades.",
+          "nota": "Ref. BOE-A-2018-17990 (vigencia 2018-12-29)",
+          "derogado": false
+        },
+        {
+          "slug": "articulo-cuarto-modificacion-del-texto-refundido-de-la-ley-g",
+          "titulo": "Artículo cuarto. Modificación del texto refundido de la Ley General de la Seguridad Social, aprobado por el Real Decreto Legislativo 8/2015, de 30 de octubre.",
+          "nota": "Ref. BOE-A-2018-17990 (vigencia 2018-12-29)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false
+    },
+    "BOE-A-2018-17599": {
+      "idBoe": "BOE-A-2018-17599",
+      "titulo": "Real Decreto-ley 25/2018, de 21 de diciembre, de medidas urgentes para una transición justa de la minería del carbón y el desarrollo sostenible de las comarcas mineras.",
+      "rango": "Real Decreto-ley",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20181221",
+      "fechaPublicacion": "20181222",
+      "fechaActualizacionBoe": "20251220T105321Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20181223",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rdl/2018/12/21/25",
+      "indiceScript": "leyes/BOE-A-2018-17599/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 4,
+      "totalBloques": 2,
+      "articulosConHistorial": 2,
+      "modificadosUltimaPasada": 4,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Ayudas sociales por costes laborales para trabajadores de edad avanzada.",
+          "nota": "Se modifica el apartado 2 por el art. 7.1 del Real Decreto-ley 27/2021, de 23 de noviembre. Ref. BOE-A-2021-19305#as-3",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Ayudas por costes laborales mediante bajas indemnizadas de carácter voluntario.",
+          "nota": "Se modifica el apartado 2 por el art. 7.2 del Real Decreto-ley 27/2021, de 23 de noviembre. Ref. BOE-A-2021-19305#as-3",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Modificación del Real Decreto 676/2014, de 1 de agosto, por el que se establece el régimen de ayudas por costes laborales destinadas a cubrir costes excepcionales vinculados a planes de cierre de unidades de producción de las empresas mineras del carbón.",
+          "nota": "Ref. BOE-A-2018-17599 (vigencia 2018-12-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Modificación del Real Decreto 675/2014, de 1 de agosto, por el que se establecen las bases reguladoras de ayudas para el impulso económico de las comarcas mineras del carbón, mediante el desarrollo de proyectos de infraestructuras y proyectos de restauración de zonas degradadas a causa de la actividad minera.",
+          "nota": "Ref. BOE-A-2018-17599 (vigencia 2018-12-23)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false
+    },
+    "BOE-A-2018-17769": {
+      "idBoe": "BOE-A-2018-17769",
+      "titulo": "Real Decreto-ley 23/2018, de 21 de diciembre, de transposición de directivas en materia de marcas, transporte ferroviario y viajes combinados y servicios de viaje vinculados.",
+      "rango": "Real Decreto-ley",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20181221",
+      "fechaPublicacion": "20181227",
+      "fechaActualizacionBoe": "20251220T105321Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20181228",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rdl/2018/12/21/23",
+      "indiceScript": "leyes/BOE-A-2018-17769/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 4,
+      "totalBloques": 3,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 4,
+      "ultimosCambios": [
+        {
+          "slug": "articulo-primero-modificacion-de-la-ley-17-2001-de-7-de-dici",
+          "titulo": "Artículo primero. Modificación de la Ley 17/2001, de 7 de diciembre, de Marcas.",
+          "nota": "Ref. BOE-A-2018-17769 (vigencia 2018-12-28)",
+          "derogado": false
+        },
+        {
+          "slug": "articulo-segundo-modificacion-de-la-ley-38-2015-de-29-de-sep",
+          "titulo": "Artículo segundo. Modificación de la Ley 38/2015, de 29 de septiembre, del sector ferroviario.",
+          "nota": "Ref. BOE-A-2018-17769 (vigencia 2018-12-28)",
+          "derogado": false
+        },
+        {
+          "slug": "articulo-tercero-modificacion-de-la-ley-3-2013-de-4-de-junio",
+          "titulo": "Artículo tercero. Modificación de la Ley 3/2013, de 4 de junio, de creación de la Comisión Nacional de los Mercados y la Competencia.",
+          "nota": "Ref. BOE-A-2018-17769 (vigencia 2018-12-28)",
+          "derogado": false
+        },
+        {
+          "slug": "articulo-cuarto-modificacion-del-texto-refundido-de-la-ley-g",
+          "titulo": "Artículo cuarto. Modificación del texto refundido de la Ley General para la Defensa de los Consumidores y Usuarios y otras leyes complementarias, aprobado por Real Decreto Legislativo 1/2007, de 16 de noviembre.",
+          "nota": "Ref. BOE-A-2018-17769 (vigencia 2018-12-28)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false
+    },
+    "BOE-A-2018-17294": {
+      "idBoe": "BOE-A-2018-17294",
+      "titulo": "Real Decreto-ley 22/2018, de 14 de diciembre, por el que se establecen herramientas macroprudenciales.",
+      "rango": "Real Decreto-ley",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20181214",
+      "fechaPublicacion": "20181218",
+      "fechaActualizacionBoe": "20251220T105320Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20181219",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rdl/2018/12/14/22",
+      "indiceScript": "leyes/BOE-A-2018-17294/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 5,
+      "totalBloques": 1,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 5,
+      "ultimosCambios": [
+        {
+          "slug": "articulo-primero-modificacion-de-la-ley-35-2003-de-4-de-novi",
+          "titulo": "Artículo primero. Modificación de la Ley 35/2003, de 4 de noviembre, de Instituciones de Inversión Colectiva.",
+          "nota": "Ref. BOE-A-2018-17294 (vigencia 2018-12-19)",
+          "derogado": false
+        },
+        {
+          "slug": "articulo-segundo-modificacion-de-la-ley-10-2014-de-26-de-jun",
+          "titulo": "Artículo segundo. Modificación de la Ley 10/2014, de 26 de junio, de ordenación, supervisión y solvencia de entidades de crédito.",
+          "nota": "Ref. BOE-A-2018-17294 (vigencia 2018-12-19)",
+          "derogado": false
+        },
+        {
+          "slug": "articulo-tercero-modificacion-de-la-ley-22-2014-de-12-de-nov",
+          "titulo": "Artículo tercero. Modificación de la Ley 22/2014, de 12 de noviembre, por la que se regulan las entidades de capital-riesgo, otras entidades de inversión colectiva de tipo cerrado y las sociedades gestoras de entidades de inversión colectiva de tipo cerrado, y por la que se modifica la Ley 35/2003, de 4 de noviembre, de Instituciones de Inversión Colectiva.",
+          "nota": "Ref. BOE-A-2018-17294 (vigencia 2018-12-19)",
+          "derogado": false
+        },
+        {
+          "slug": "articulo-cuarto-modificacion-de-la-ley-20-2015-de-14-julio-d",
+          "titulo": "Artículo cuarto. Modificación de la Ley 20/2015, de 14 julio, de ordenación, supervisión y solvencia de las entidades aseguradoras y reaseguradoras.",
+          "nota": "Ref. BOE-A-2018-17294 (vigencia 2018-12-19)",
+          "derogado": false
+        },
+        {
+          "slug": "articulo-quinto-modificacion-del-texto-refundido-de-la-ley-d",
+          "titulo": "Artículo quinto. Modificación del texto refundido de la Ley del Mercado de Valores aprobado por el Real Decreto Legislativo 4/2015, de 23 de octubre.",
+          "nota": "Ref. BOE-A-2018-17294 (vigencia 2018-12-19)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false
+    },
+    "BOE-A-2018-16791": {
+      "idBoe": "BOE-A-2018-16791",
+      "titulo": "Real Decreto-ley 20/2018, de 7 de diciembre, de medidas urgentes para el impulso de la competitividad económica en el sector de la industria y el comercio en España.",
+      "rango": "Real Decreto-ley",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20181207",
+      "fechaPublicacion": "20181208",
+      "fechaActualizacionBoe": "20251220T105319Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20181208",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rdl/2018/12/07/20",
+      "indiceScript": "leyes/BOE-A-2018-16791/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 6,
+      "totalBloques": 2,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 6,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Modificación del texto refundido de la Ley General de la Seguridad Social, aprobado por el Real Decreto Legislativo 8/2015, de 30 de octubre.",
+          "nota": "Ref. BOE-A-2018-16791 (vigencia 2018-12-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Modificación de la Ley 21/1992, de 16 de julio, de Industria.",
+          "nota": "Ref. BOE-A-2018-16791 (vigencia 2018-12-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Redes de distribución de energía eléctrica cerrada.",
+          "nota": "Ref. BOE-A-2018-16791 (vigencia 2018-12-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Estatuto de Consumidores Electrointensivos.",
+          "nota": "Ref. BOE-A-2018-16791 (vigencia 2018-12-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Obligaciones de los beneficiarios de ayudas a la industria electrointensiva.",
+          "nota": "Ref. BOE-A-2018-16791 (vigencia 2018-12-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Modificación de la Ley 7/1996, de 15 de enero, de Ordenación del Comercio Minorista.",
+          "nota": "Ref. BOE-A-2018-16791 (vigencia 2018-12-08)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false
+    },
+    "BOE-A-2018-16674": {
+      "idBoe": "BOE-A-2018-16674",
+      "titulo": "Ley 9/2018, de 5 de diciembre, por la que se modifica la Ley 21/2013, de 9 de diciembre, de evaluación ambiental, la Ley 21/2015, de 20 de julio, por la que se modifica la Ley 43/2003, de 21 de noviembre, de Montes y la Ley 1/2005, de 9 de marzo, por la que se regula el régimen del comercio de derechos de emisión de gases de efecto invernadero.",
+      "rango": "Ley",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20181205",
+      "fechaPublicacion": "20181206",
+      "fechaActualizacionBoe": "20251220T105317Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20181207",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/l/2018/12/05/9",
+      "indiceScript": "leyes/BOE-A-2018-16674/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 1,
+      "totalBloques": 1,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 1,
+      "ultimosCambios": [
+        {
+          "slug": "articulo-unico-modificacion-de-la-ley-21-2013-de-9-de-diciem",
+          "titulo": "Artículo único. Modificación de la Ley 21/2013, de 9 de diciembre, de evaluación ambiental.",
+          "nota": "Ref. BOE-A-2018-16674 (vigencia 2018-12-07)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false
+    },
+    "BOE-A-2018-16432": {
+      "idBoe": "BOE-A-2018-16432",
+      "titulo": "Real Decreto 1413/2018, de 2 de diciembre, por el que se desarrollan las previsiones de la Ley 6/2018, de 3 de julio, de Presupuestos Generales del Estado para el año 2018 en materia de pensiones de viudedad del Régimen de Clases Pasivas del Estado.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20181202",
+      "fechaPublicacion": "20181203",
+      "fechaActualizacionBoe": "20251220T105316Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20181204",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2018/12/02/1413",
+      "indiceScript": "leyes/BOE-A-2018-16432/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 8,
+      "totalBloques": 1,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 8,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2018-16432 (vigencia 2018-12-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Ámbito subjetivo de aplicación.",
+          "nota": "Ref. BOE-A-2018-16432 (vigencia 2018-12-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Mejora de la pensión de viudedad ordinaria.",
+          "nota": "Ref. BOE-A-2018-16432 (vigencia 2018-12-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Competencia.",
+          "nota": "Ref. BOE-A-2018-16432 (vigencia 2018-12-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Reconocimiento y efectos.",
+          "nota": "Ref. BOE-A-2018-16432 (vigencia 2018-12-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Mantenimiento del derecho.",
+          "nota": "Ref. BOE-A-2018-16432 (vigencia 2018-12-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Concurrencia de personas beneficiarias.",
+          "nota": "Ref. BOE-A-2018-16432 (vigencia 2018-12-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Obligación de comunicación.",
+          "nota": "Ref. BOE-A-2018-16432 (vigencia 2018-12-04)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false
+    },
+    "BOE-A-2018-16036": {
+      "idBoe": "BOE-A-2018-16036",
+      "titulo": "Real Decreto-ley 19/2018, de 23 de noviembre, de servicios de pago y otras medidas urgentes en materia financiera.",
+      "rango": "Real Decreto-ley",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20181123",
+      "fechaPublicacion": "20181124",
+      "fechaActualizacionBoe": "20251220T105315Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20181125",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rdl/2018/11/23/19",
+      "indiceScript": "leyes/BOE-A-2018-16036/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 72,
+      "totalBloques": 5,
+      "articulosConHistorial": 4,
+      "modificadosUltimaPasada": 72,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2018-16036 (vigencia 2018-11-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Ámbito de aplicación a los servicios de pago.",
+          "nota": "Ref. BOE-A-2018-16036 (vigencia 2018-11-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Definiciones.",
+          "nota": "Ref. BOE-A-2018-16036 (vigencia 2018-11-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Exclusiones a la aplicación.",
+          "nota": "Ref. BOE-A-2018-16036 (vigencia 2018-11-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Reserva de actividad.",
+          "nota": "Ref. BOE-A-2018-16036 (vigencia 2018-11-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Deber de notificación.",
+          "nota": "Se modifica el apartado 1 por la disposición final 8.1 de la Ley 11/2023, de 8 de mayo. Ref. BOE-A-2023-11022#df-8",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Servicio de información sobre cuentas.",
+          "nota": "Ref. BOE-A-2018-16036 (vigencia 2018-11-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Acceso a los sistemas de pago.",
+          "nota": "Ref. BOE-A-2018-16036 (vigencia 2018-11-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Acceso a cuentas abiertas en entidades de crédito.",
+          "nota": "Ref. BOE-A-2018-16036 (vigencia 2018-11-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Entidad de pago y actividades.",
+          "nota": "Ref. BOE-A-2018-16036 (vigencia 2018-11-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Autorización.",
+          "nota": "Ref. BOE-A-2018-16036 (vigencia 2018-11-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Denegación de la autorización.",
+          "nota": "Ref. BOE-A-2018-16036 (vigencia 2018-11-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Registro.",
+          "nota": "Ref. BOE-A-2018-16036 (vigencia 2018-11-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Régimen de exención de las entidades de pago.",
+          "nota": "Ref. BOE-A-2018-16036 (vigencia 2018-11-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Entidades prestadoras del servicio de información sobre cuentas.",
+          "nota": "Se modifica el segundo párrafo del apartado 1 por la disposición final 4 del Real Decreto-ley 7/2021, de 27 de abril. Ref. BOE-A-2021-6872#df-4",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Seguro de responsabilidad civil profesional o garantía equivalente.",
+          "nota": "Ref. BOE-A-2018-16036 (vigencia 2018-11-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Régimen de control de participaciones significativas.",
+          "nota": "Ref. BOE-A-2018-16036 (vigencia 2018-11-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Revocación de la autorización de las entidades de pago y del registro de las entidades reguladas en los artículos 14 y 15.",
+          "nota": "Ref. BOE-A-2018-16036 (vigencia 2018-11-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Capital y fondos propios.",
+          "nota": "Ref. BOE-A-2018-16036 (vigencia 2018-11-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Actividades.",
+          "nota": "Ref. BOE-A-2018-16036 (vigencia 2018-11-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Protección de los fondos de los usuarios de servicios de pago.",
+          "nota": "Ref. BOE-A-2018-16036 (vigencia 2018-11-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Solicitud de ejercicio del derecho de establecimiento y libre prestación de servicios.",
+          "nota": "Se modifica el apartado 1 por la disposición final 8.2 de la Ley 11/2023, de 8 de mayo. Ref. BOE-A-2023-11022#df-8",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Utilización de agentes y delegación de la prestación de funciones de las entidades de pago y entidades prestadoras del servicio de información sobre cuentas.",
+          "nota": "Ref. BOE-A-2018-16036 (vigencia 2018-11-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Conservación de la información.",
+          "nota": "Ref. BOE-A-2018-16036 (vigencia 2018-11-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-25",
+          "titulo": "Artículo 25. Contabilidad y auditoría.",
+          "nota": "Ref. BOE-A-2018-16036 (vigencia 2018-11-25)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false
+    },
+    "BOE-A-2018-16041": {
+      "idBoe": "BOE-A-2018-16041",
+      "titulo": "Real Decreto 1400/2018, de 23 de noviembre, por el que se aprueba el Reglamento sobre seguridad nuclear en instalaciones nucleares.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20181123",
+      "fechaPublicacion": "20181124",
+      "fechaActualizacionBoe": "20251220T105315Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20181125",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2018/11/23/1400",
+      "indiceScript": "leyes/BOE-A-2018-16041/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 37,
+      "totalBloques": 4,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 37,
+      "ultimosCambios": [
+        {
+          "slug": "articulo-unico-aprobacion-del-reglamento-sobre-seguridad-nuc",
+          "titulo": "Artículo único. Aprobación del Reglamento sobre seguridad nuclear en instalaciones nucleares.",
+          "nota": "Ref. BOE-A-2018-16041 (vigencia 2018-11-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2018-16041 (vigencia 2018-11-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Ámbito de aplicación.",
+          "nota": "Ref. BOE-A-2018-16041 (vigencia 2018-11-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Definiciones.",
+          "nota": "Ref. BOE-A-2018-16041 (vigencia 2018-11-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Autoridad competente.",
+          "nota": "Ref. BOE-A-2018-16041 (vigencia 2018-11-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Responsabilidad del titular.",
+          "nota": "Ref. BOE-A-2018-16041 (vigencia 2018-11-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Objetivo de seguridad para las instalaciones nucleares.",
+          "nota": "Ref. BOE-A-2018-16041 (vigencia 2018-11-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Organización y sistema de gestión.",
+          "nota": "Ref. BOE-A-2018-16041 (vigencia 2018-11-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Formación.",
+          "nota": "Ref. BOE-A-2018-16041 (vigencia 2018-11-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Límites y optimización de dosis.",
+          "nota": "Ref. BOE-A-2018-16041 (vigencia 2018-11-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Protección física.",
+          "nota": "Ref. BOE-A-2018-16041 (vigencia 2018-11-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Defensa en profundidad.",
+          "nota": "Ref. BOE-A-2018-16041 (vigencia 2018-11-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Evaluación de seguridad.",
+          "nota": "Ref. BOE-A-2018-16041 (vigencia 2018-11-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Revisión periódica de la seguridad.",
+          "nota": "Ref. BOE-A-2018-16041 (vigencia 2018-11-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Evaluación inicial del emplazamiento.",
+          "nota": "Ref. BOE-A-2018-16041 (vigencia 2018-11-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Seguimiento de las condiciones del emplazamiento.",
+          "nota": "Ref. BOE-A-2018-16041 (vigencia 2018-11-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Aplicación del principio de defensa en profundidad.",
+          "nota": "Ref. BOE-A-2018-16041 (vigencia 2018-11-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Funciones principales de seguridad.",
+          "nota": "Ref. BOE-A-2018-16041 (vigencia 2018-11-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Análisis de accidentes.",
+          "nota": "Ref. BOE-A-2018-16041 (vigencia 2018-11-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Sucesos externos.",
+          "nota": "Ref. BOE-A-2018-16041 (vigencia 2018-11-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Sucesos internos.",
+          "nota": "Ref. BOE-A-2018-16041 (vigencia 2018-11-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Requisitos de diseño de estructuras, sistemas y componentes importantes para la seguridad.",
+          "nota": "Ref. BOE-A-2018-16041 (vigencia 2018-11-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Clasificación de seguridad.",
+          "nota": "Ref. BOE-A-2018-16041 (vigencia 2018-11-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Calificación ambiental y sísmica de estructuras, sistemas y componentes.",
+          "nota": "Ref. BOE-A-2018-16041 (vigencia 2018-11-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Construcción y montaje.",
+          "nota": "Ref. BOE-A-2018-16041 (vigencia 2018-11-25)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false
+    },
+    "BOE-A-2018-14804": {
+      "idBoe": "BOE-A-2018-14804",
+      "titulo": "Real Decreto 1339/2018, de 29 de octubre, por el que se desarrolla el Real Decreto-ley 16/2017, de 17 de noviembre, por el que se establecen disposiciones de seguridad en la investigación y explotación de hidrocarburos en el medio marino.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20181029",
+      "fechaPublicacion": "20181030",
+      "fechaActualizacionBoe": "20251220T105313Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20181031",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2018/10/29/1339",
+      "indiceScript": "leyes/BOE-A-2018-14804/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 24,
+      "totalBloques": 7,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 24,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2018-14804 (vigencia 2018-10-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Definiciones.",
+          "nota": "Ref. BOE-A-2018-14804 (vigencia 2018-10-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Requisitos para el otorgamiento o la transmisión de permisos de investigación y concesiones de explotación en el medio marino.",
+          "nota": "Ref. BOE-A-2018-14804 (vigencia 2018-10-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Garantía de responsabilidad medioambiental.",
+          "nota": "Ref. BOE-A-2018-14804 (vigencia 2018-10-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Reemplazo del operador en medio marino designado.",
+          "nota": "Ref. BOE-A-2018-14804 (vigencia 2018-10-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Obligación de comunicación de situaciones de riesgo.",
+          "nota": "Ref. BOE-A-2018-14804 (vigencia 2018-10-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Requisitos de remisión de información.",
+          "nota": "Ref. BOE-A-2018-14804 (vigencia 2018-10-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Informe sobre riesgos de accidentes graves.",
+          "nota": "Ref. BOE-A-2018-14804 (vigencia 2018-10-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Plan interno de emergencia.",
+          "nota": "Ref. BOE-A-2018-14804 (vigencia 2018-10-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Autorización administrativa de ejecución de operaciones para trabajos asociados.",
+          "nota": "Ref. BOE-A-2018-14804 (vigencia 2018-10-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Comunicación de operaciones en pozos.",
+          "nota": "Ref. BOE-A-2018-14804 (vigencia 2018-10-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Comunicación de las operaciones combinadas.",
+          "nota": "Ref. BOE-A-2018-14804 (vigencia 2018-10-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Verificación independiente.",
+          "nota": "Ref. BOE-A-2018-14804 (vigencia 2018-10-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Prevención de accidentes graves por los operadores en medio marino y propietarios de instalaciones.",
+          "nota": "Ref. BOE-A-2018-14804 (vigencia 2018-10-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Funcionamiento de la Autoridad Competente para la Seguridad de las Operaciones Marinas en materia de hidrocarburos.",
+          "nota": "Ref. BOE-A-2018-14804 (vigencia 2018-10-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Plan externo de emergencia.",
+          "nota": "Ref. BOE-A-2018-14804 (vigencia 2018-10-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Preparación y respuesta ante situaciones de emergencia.",
+          "nota": "Ref. BOE-A-2018-14804 (vigencia 2018-10-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Planes anuales de supervisión.",
+          "nota": "Ref. BOE-A-2018-14804 (vigencia 2018-10-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Intercambio de información y transparencia.",
+          "nota": "Ref. BOE-A-2018-14804 (vigencia 2018-10-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Investigación de accidentes graves.",
+          "nota": "Ref. BOE-A-2018-14804 (vigencia 2018-10-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Comunicación confidencial de problemas de seguridad.",
+          "nota": "Ref. BOE-A-2018-14804 (vigencia 2018-10-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Consultas tripartitas.",
+          "nota": "Ref. BOE-A-2018-14804 (vigencia 2018-10-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Cooperación en materia de seguridad en el medio marino.",
+          "nota": "Ref. BOE-A-2018-14804 (vigencia 2018-10-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Régimen sancionador.",
+          "nota": "Ref. BOE-A-2018-14804 (vigencia 2018-10-31)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false
+    },
+    "BOE-A-2018-14806": {
+      "idBoe": "BOE-A-2018-14806",
+      "titulo": "Real Decreto 1341/2018, de 29 de octubre, por el que se establecen medidas transitorias para el mantenimiento, en favor de las personas con discapacidad, del subsidio de movilidad y compensación por gastos de transporte.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20181029",
+      "fechaPublicacion": "20181030",
+      "fechaActualizacionBoe": "20251220T105313Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20181031",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2018/10/29/1341",
+      "indiceScript": "leyes/BOE-A-2018-14806/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 2,
+      "totalBloques": 1,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 2,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Subsidio de movilidad y compensación por gastos de transporte.",
+          "nota": "Ref. BOE-A-2018-14806 (vigencia 2018-10-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Abono de las cantidades no percibidas del subsidio de movilidad y compensación por gastos de transporte.",
+          "nota": "Ref. BOE-A-2018-14806 (vigencia 2018-10-31)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false
+    },
+    "BOE-A-2018-15237": {
+      "idBoe": "BOE-A-2018-15237",
+      "titulo": "Real Decreto 1269/2018, de 11 de octubre, por el que se determinan la composición, las funciones y las normas de funcionamiento del Consejo Forestal Nacional.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20181011",
+      "fechaPublicacion": "20181107",
+      "fechaActualizacionBoe": "20251220T105307Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20181108",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2018/10/11/1269",
+      "indiceScript": "leyes/BOE-A-2018-15237/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 6,
+      "totalBloques": 1,
+      "articulosConHistorial": 4,
+      "modificadosUltimaPasada": 6,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto y adscripción.",
+          "nota": "Se modifica por la disposición final 2.1 del Real Decreto 159/2022, de 1 de marzo. Ref. BOE-A-2022-3717#df-2",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Funciones.",
+          "nota": "Ref. BOE-A-2018-15237 (vigencia 2018-11-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Composición.",
+          "nota": "Se modifica por la disposición final 2.2 del Real Decreto 159/2022, de 1 de marzo. Ref. BOE-A-2022-3717#df-2",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Secretaría del Consejo.",
+          "nota": "Se modifica por la disposición final 2.3 del Real Decreto 159/2022, de 1 de marzo. Ref. BOE-A-2022-3717#df-2",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Nombramiento y mandato.",
+          "nota": "Se modifica por la disposición final 2.4 del Real Decreto 159/2022, de 1 de marzo. Ref. BOE-A-2022-3717#df-2",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Régimen de funcionamiento.",
+          "nota": "Ref. BOE-A-2018-15237 (vigencia 2018-11-08)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false
+    },
+    "BOE-A-2018-14747": {
+      "idBoe": "BOE-A-2018-14747",
+      "titulo": "Real Decreto-ley 16/2018, de 26 de octubre, por el que se adoptan determinadas medidas de lucha contra el tráfico ilícito de personas y mercancías en relación con las embarcaciones utilizadas.",
+      "rango": "Real Decreto-ley",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20181026",
+      "fechaPublicacion": "20181027",
+      "fechaActualizacionBoe": "20251220T105306Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20181028",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rdl/2018/10/26/16",
+      "indiceScript": "leyes/BOE-A-2018-14747/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 1,
+      "totalBloques": 1,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 1,
+      "ultimosCambios": [
+        {
+          "slug": "articulo-unico-consideracion-como-genero-prohibido-de-determ",
+          "titulo": "Artículo único. Consideración como género prohibido de determinadas embarcaciones.",
+          "nota": "Ref. BOE-A-2018-14747 (vigencia 2018-10-28)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false
+    },
+    "BOE-A-2018-13185": {
+      "idBoe": "BOE-A-2018-13185",
+      "titulo": "Real Decreto 1162/2018, de 14 de septiembre, por el que se regula la Comisión interministerial de coordinación de la Administración periférica del Estado.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20180914",
+      "fechaPublicacion": "20180929",
+      "fechaActualizacionBoe": "20251220T105304Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20180930",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2018/09/14/1162",
+      "indiceScript": "leyes/BOE-A-2018-13185/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 5,
+      "totalBloques": 1,
+      "articulosConHistorial": 3,
+      "modificadosUltimaPasada": 5,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2018-13185 (vigencia 2018-09-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Adscripción.",
+          "nota": "Se modifica por el art. único.1 del Real Decreto 667/2022, de 1 de agosto. Ref. BOE-A-2022-14631",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Estructura y régimen de funcionamiento.",
+          "nota": "Ref. BOE-A-2018-13185 (vigencia 2018-09-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Composición y funciones del Pleno.",
+          "nota": "Se modifica el apartado 1 por el art. único.2 del Real Decreto 667/2022, de 1 de agosto. Ref. BOE-A-2022-14631",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Composición y funciones de la Comisión Permanente",
+          "nota": "Se modifica el apartado 1 y se añade el apartado 4 por el art. único.3 del Real Decreto 667/2022, de 1 de agosto. Ref. BOE-A-2022-14631",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false
+    },
+    "BOE-A-2018-12257": {
+      "idBoe": "BOE-A-2018-12257",
+      "titulo": "Real Decreto-ley 12/2018, de 7 de septiembre, de seguridad de las redes y sistemas de información.",
+      "rango": "Real Decreto-ley",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20180907",
+      "fechaPublicacion": "20180908",
+      "fechaActualizacionBoe": "20251220T105258Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20180909",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rdl/2018/09/07/12",
+      "indiceScript": "leyes/BOE-A-2018-12257/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 42,
+      "totalBloques": 7,
+      "articulosConHistorial": 3,
+      "modificadosUltimaPasada": 42,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2018-12257 (vigencia 2018-09-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Ámbito de aplicación.",
+          "nota": "Ref. BOE-A-2018-12257 (vigencia 2018-09-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Definiciones.",
+          "nota": "Ref. BOE-A-2018-12257 (vigencia 2018-09-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Directrices y orientaciones comunitarias.",
+          "nota": "Ref. BOE-A-2018-12257 (vigencia 2018-09-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Salvaguarda de funciones estatales esenciales.",
+          "nota": "Ref. BOE-A-2018-12257 (vigencia 2018-09-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Identificación de servicios esenciales y de operadores de servicios esenciales.",
+          "nota": "Ref. BOE-A-2018-12257 (vigencia 2018-09-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Comunicación de actividad por los proveedores de servicios digitales.",
+          "nota": "Ref. BOE-A-2018-12257 (vigencia 2018-09-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Marco estratégico de seguridad de las redes y sistemas de información.",
+          "nota": "Ref. BOE-A-2018-12257 (vigencia 2018-09-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Autoridades competentes.",
+          "nota": "Se modifica la letra b) del apartado 1 por la disposición final 25.1 del Real Decreto-ley 6/2022, de 29 de marzo. Ref. BOE-A-2022-4972#df-25",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Funciones de las autoridades competentes.",
+          "nota": "Ref. BOE-A-2018-12257 (vigencia 2018-09-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Equipos de respuesta a incidentes de seguridad informática de referencia.",
+          "nota": "Se añade el apartado 3 por el art. 7 del Real Decreto-ley 14/2019, de 31 de octubre. Ref. BOE-A-2019-15790#a7",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Requisitos y funciones de los CSIRT de referencia.",
+          "nota": "Ref. BOE-A-2018-12257 (vigencia 2018-09-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Punto de contacto único.",
+          "nota": "Ref. BOE-A-2018-12257 (vigencia 2018-09-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Cooperación con otras autoridades con competencias en seguridad de la información y con las autoridades sectoriales.",
+          "nota": "Ref. BOE-A-2018-12257 (vigencia 2018-09-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Confidencialidad de la información sensible.",
+          "nota": "Ref. BOE-A-2018-12257 (vigencia 2018-09-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Obligaciones de seguridad de los operadores de servicios esenciales y de los proveedores de servicios digitales.",
+          "nota": "Se añade el apartado 7 por la disposición final 25.2 del Real Decreto-ley 6/2022, de 29 de marzo. Ref. BOE-A-2022-4972#df-25",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Normas técnicas.",
+          "nota": "Ref. BOE-A-2018-12257 (vigencia 2018-09-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Sectores con normativa específica equivalente.",
+          "nota": "Ref. BOE-A-2018-12257 (vigencia 2018-09-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Obligación de notificar.",
+          "nota": "Ref. BOE-A-2018-12257 (vigencia 2018-09-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Protección del notificante.",
+          "nota": "Ref. BOE-A-2018-12257 (vigencia 2018-09-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Factores para determinar la importancia de los efectos de un incidente.",
+          "nota": "Ref. BOE-A-2018-12257 (vigencia 2018-09-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Notificación inicial, notificaciones intermedias y notificación final.",
+          "nota": "Ref. BOE-A-2018-12257 (vigencia 2018-09-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Flexibilidad en la observancia de los plazos para la notificación.",
+          "nota": "Ref. BOE-A-2018-12257 (vigencia 2018-09-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Incidentes que afecten a servicios digitales.",
+          "nota": "Ref. BOE-A-2018-12257 (vigencia 2018-09-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-25",
+          "titulo": "Artículo 25. Tramitación de incidentes con impacto transfronterizo.",
+          "nota": "Ref. BOE-A-2018-12257 (vigencia 2018-09-09)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false
+    },
+    "BOE-A-2018-12131": {
+      "idBoe": "BOE-A-2018-12131",
+      "titulo": "Real Decreto-ley 11/2018, de 31 de agosto, de transposición de directivas en materia de protección de los compromisos por pensiones con los trabajadores, prevención del blanqueo de capitales y requisitos de entrada y residencia de nacionales de países terceros y por el que se modifica la Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas.",
+      "rango": "Real Decreto-ley",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20180831",
+      "fechaPublicacion": "20180904",
+      "fechaActualizacionBoe": "20251220T105257Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20180904",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rdl/2018/08/31/11",
+      "indiceScript": "leyes/BOE-A-2018-12131/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 6,
+      "totalBloques": 5,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 6,
+      "ultimosCambios": [
+        {
+          "slug": "articulo-primero-modificacion-del-texto-refundido-de-la-ley-",
+          "titulo": "Artículo primero. Modificación del texto refundido de la Ley de Regulación de los Planes y Fondos de Pensiones, aprobado por el Real Decreto Legislativo 1/2002, de 29 de noviembre.",
+          "nota": "Ref. BOE-A-2018-12131 (vigencia 2018-09-04)",
+          "derogado": false
+        },
+        {
+          "slug": "articulo-segundo-modificacion-de-la-ley-10-2010-de-28-de-abr",
+          "titulo": "Artículo segundo. Modificación de la Ley 10/2010, de 28 de abril, de prevención del blanqueo de capitales y de la financiación del terrorismo.",
+          "nota": "Ref. BOE-A-2018-12131 (vigencia 2018-09-04)",
+          "derogado": false
+        },
+        {
+          "slug": "articulo-tercero-modificacion-de-la-ley-14-2013-de-27-de-sep",
+          "titulo": "Artículo tercero. Modificación de la Ley 14/2013, de 27 de septiembre, de apoyo a los emprendedores y su internacionalización.",
+          "nota": "Ref. BOE-A-2018-12131 (vigencia 2018-09-04)",
+          "derogado": false
+        },
+        {
+          "slug": "articulo-cuarto-modificacion-del-reglamento-de-la-ley-organi",
+          "titulo": "Artículo cuarto. Modificación del Reglamento de la Ley Orgánica 4/2000, de 11 de enero, sobre derechos y libertades de los extranjeros en España y su integración social, tras su reforma por Ley Orgánica 2/2009, aprobado por el Real Decreto 557/2011, de 20 de abril.",
+          "nota": "Ref. BOE-A-2018-12131 (vigencia 2018-09-04)",
+          "derogado": false
+        },
+        {
+          "slug": "articulo-quinto-modificacion-de-la-ley-19-2003-de-4-de-julio",
+          "titulo": "Artículo quinto. Modificación de la Ley 19/2003, de 4 de julio, sobre régimen jurídico de los movimientos de capitales y de las transacciones económicas con el exterior.",
+          "nota": "Ref. BOE-A-2018-12131 (vigencia 2018-09-04)",
+          "derogado": false
+        },
+        {
+          "slug": "articulo-sexto-modificacion-de-la-ley-39-2015-de-1-de-octubr",
+          "titulo": "Artículo sexto. Modificación de la Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas.",
+          "nota": "Ref. BOE-A-2018-12131 (vigencia 2018-09-04)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false
+    },
+    "BOE-A-2018-11335": {
+      "idBoe": "BOE-A-2018-11335",
+      "titulo": "Real Decreto 996/2018, de 3 de agosto, por el que se crea la Escuela de Arte de Ceuta y se regula su funcionamiento.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20180803",
+      "fechaPublicacion": "20180808",
+      "fechaActualizacionBoe": "20251220T105254Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20180809",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2018/08/03/996",
+      "indiceScript": "leyes/BOE-A-2018-11335/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 3,
+      "totalBloques": 1,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 3,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Creación de la Escuela de Arte de Ceuta.",
+          "nota": "Ref. BOE-A-2018-11335 (vigencia 2018-08-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Finalidad.",
+          "nota": "Ref. BOE-A-2018-11335 (vigencia 2018-08-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Impartición de enseñanzas.",
+          "nota": "Ref. BOE-A-2018-11335 (vigencia 2018-08-09)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false
+    },
+    "BOE-A-2018-11141": {
+      "idBoe": "BOE-A-2018-11141",
+      "titulo": "Real Decreto 999/2018, de 3 de agosto, por el que se regula la composición y funcionamiento del Consejo de la Juventud de España.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20180803",
+      "fechaPublicacion": "20180804",
+      "fechaActualizacionBoe": "20251220T105248Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20180805",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2018/08/03/999",
+      "indiceScript": "leyes/BOE-A-2018-11141/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 14,
+      "totalBloques": 1,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 14,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Naturaleza y régimen jurídico.",
+          "nota": "Ref. BOE-A-2018-11141 (vigencia 2018-08-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Fin.",
+          "nota": "Ref. BOE-A-2018-11141 (vigencia 2018-08-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Funciones.",
+          "nota": "Ref. BOE-A-2018-11141 (vigencia 2018-08-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Entidades integrantes del Consejo de la Juventud de España.",
+          "nota": "Ref. BOE-A-2018-11141 (vigencia 2018-08-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Órganos de gobierno y unipersonales.",
+          "nota": "Ref. BOE-A-2018-11141 (vigencia 2018-08-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. La Asamblea general.",
+          "nota": "Ref. BOE-A-2018-11141 (vigencia 2018-08-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. La Asamblea ejecutiva.",
+          "nota": "Ref. BOE-A-2018-11141 (vigencia 2018-08-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. La Comisión Permanente.",
+          "nota": "Ref. BOE-A-2018-11141 (vigencia 2018-08-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Las Comisiones especializadas.",
+          "nota": "Ref. BOE-A-2018-11141 (vigencia 2018-08-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. La Comisión de Garantías.",
+          "nota": "Ref. BOE-A-2018-11141 (vigencia 2018-08-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Funcionamiento del Consejo de la Juventud de España.",
+          "nota": "Ref. BOE-A-2018-11141 (vigencia 2018-08-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Régimen de personal del Consejo de la Juventud de España.",
+          "nota": "Ref. BOE-A-2018-11141 (vigencia 2018-08-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Régimen económico y patrimonial.",
+          "nota": "Ref. BOE-A-2018-11141 (vigencia 2018-08-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Régimen de recursos.",
+          "nota": "Ref. BOE-A-2018-11141 (vigencia 2018-08-05)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false
+    },
+    "BOE-A-2018-11135": {
+      "idBoe": "BOE-A-2018-11135",
+      "titulo": "Real Decreto-ley 9/2018, de 3 de agosto, de medidas urgentes para el desarrollo del Pacto de Estado contra la violencia de género.",
+      "rango": "Real Decreto-ley",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20180803",
+      "fechaPublicacion": "20180804",
+      "fechaActualizacionBoe": "20251220T105247Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20180805",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rdl/2018/08/03/9",
+      "indiceScript": "leyes/BOE-A-2018-11135/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 1,
+      "totalBloques": 1,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 1,
+      "ultimosCambios": [
+        {
+          "slug": "articulo-unico-modificacion-de-la-ley-organica-1-2004-de-28-",
+          "titulo": "Artículo único. Modificación de la Ley Orgánica 1/2004, de 28 de diciembre, de Medidas de Protección integral contra la Violencia de Género.",
+          "nota": "Ref. BOE-A-2018-11135 (vigencia 2018-08-05)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false
+    },
+    "BOE-A-2018-10651": {
+      "idBoe": "BOE-A-2018-10651",
+      "titulo": "Real Decreto 949/2018, de 27 de julio, por el que se modifica la cuantía de la subvención al transporte regular, aéreo y marítimo, de los residentes en los territorios no peninsulares con el resto del territorio nacional, de conformidad con lo previsto en la disposición adicional centésima cuadragésima séptima de la Ley 6/2018, de 3 de julio, de Presupuestos Generales del Estado para el año 2018.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20180727",
+      "fechaPublicacion": "20180728",
+      "fechaActualizacionBoe": "20251220T105246Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20180729",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2018/07/27/949",
+      "indiceScript": "leyes/BOE-A-2018-10651/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 1,
+      "totalBloques": 1,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 1,
+      "ultimosCambios": [
+        {
+          "slug": "articulo-unico-incremento-de-la-cuantia-de-la-bonificacion-a",
+          "titulo": "Artículo único. Incremento de la cuantía de la bonificación al transporte regular, marítimo y aéreo, de pasajeros entre los territorios no peninsulares y resto del territorio nacional.",
+          "nota": "Ref. BOE-A-2018-10651 (vigencia 2018-07-29)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false
+    },
+    "BOE-A-2018-10654": {
+      "idBoe": "BOE-A-2018-10654",
+      "titulo": "Real Decreto 958/2018, de 27 de julio, por el que se crea y regula la Comisión Interministerial para el Cambio Climático y la Transición Energética.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20180727",
+      "fechaPublicacion": "20180728",
+      "fechaActualizacionBoe": "20251220T105246Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20180729",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2018/07/27/958",
+      "indiceScript": "leyes/BOE-A-2018-10654/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 5,
+      "totalBloques": 1,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 5,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Creación de la Comisión Interministerial para el Cambio Climático y la Transición Energética.",
+          "nota": "Ref. BOE-A-2018-10654 (vigencia 2018-07-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Composición.",
+          "nota": "Ref. BOE-A-2018-10654 (vigencia 2018-07-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Fines y objetivos.",
+          "nota": "Ref. BOE-A-2018-10654 (vigencia 2018-07-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Funciones.",
+          "nota": "Ref. BOE-A-2018-10654 (vigencia 2018-07-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Régimen de funcionamiento.",
+          "nota": "Ref. BOE-A-2018-10654 (vigencia 2018-07-29)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false
+    },
+    "BOE-A-2018-10757": {
+      "idBoe": "BOE-A-2018-10757",
+      "titulo": "Real Decreto 956/2018, de 27 de julio, por el que se aprueba y publica el Acuerdo adoptado por la Mesa General de Negociación de la Administración General del Estado el 23 de julio de 2018, en relación al régimen retributivo de la situación de incapacidad temporal del personal al servicio de la Administración General del Estado y Organismos o Entidades Públicas dependientes.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20180727",
+      "fechaPublicacion": "20180730",
+      "fechaActualizacionBoe": "20251220T105246Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20180731",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2018/07/27/956",
+      "indiceScript": "leyes/BOE-A-2018-10757/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 1,
+      "totalBloques": 1,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 1,
+      "ultimosCambios": [
+        {
+          "slug": "articulo-unico-aprobacion-del-acuerdo-adoptado-por-la-mesa-g",
+          "titulo": "Artículo único. Aprobación del acuerdo adoptado por la Mesa General de Negociación de la Administración General del Estado el 23 de julio de 2018 en relación al régimen retributivo de la situación de incapacidad temporal del personal al servicio de la Administración General del Estado y Organismos o Entidades Públicas dependientes.",
+          "nota": "Ref. BOE-A-2018-10757 (vigencia 2018-07-31)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false
+    },
+    "BOE-A-2018-10941": {
+      "idBoe": "BOE-A-2018-10941",
+      "titulo": "Real Decreto 951/2018, de 27 de julio, por el que se establecen los umbrales de renta y patrimonio familiar y las cuantías de las becas y ayudas al estudio para el curso 2018-2019, y se modifica el Real Decreto 1721/2007, de 21 de diciembre, por el que se establece el régimen de las becas y ayudas al estudio personalizadas.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20180727",
+      "fechaPublicacion": "20180801",
+      "fechaActualizacionBoe": "20251220T105246Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20180802",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2018/07/27/951",
+      "indiceScript": "leyes/BOE-A-2018-10941/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 11,
+      "totalBloques": 4,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 11,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2018-10941 (vigencia 2018-08-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Ámbito de aplicación.",
+          "nota": "Ref. BOE-A-2018-10941 (vigencia 2018-08-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Cuantías de las becas y ayudas al estudio de carácter general para las enseñanzas a que se refieren las letras a) a j) del apartado 1 del artículo 2.",
+          "nota": "Ref. BOE-A-2018-10941 (vigencia 2018-08-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Cuantías de las becas y ayudas al estudio de carácter general para las enseñanzas a que se refieren las letras k), l) y m) del apartado 1 del artículo 2.",
+          "nota": "Ref. BOE-A-2018-10941 (vigencia 2018-08-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Cuantía variable.",
+          "nota": "Ref. BOE-A-2018-10941 (vigencia 2018-08-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Cuantías adicionales.",
+          "nota": "Ref. BOE-A-2018-10941 (vigencia 2018-08-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Estudios comprendidos.",
+          "nota": "Ref. BOE-A-2018-10941 (vigencia 2018-08-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Umbrales de renta familiar.",
+          "nota": "Ref. BOE-A-2018-10941 (vigencia 2018-08-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Cálculo de la renta familiar.",
+          "nota": "Ref. BOE-A-2018-10941 (vigencia 2018-08-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Deducciones de la renta familiar.",
+          "nota": "Ref. BOE-A-2018-10941 (vigencia 2018-08-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Otros umbrales indicativos.",
+          "nota": "Ref. BOE-A-2018-10941 (vigencia 2018-08-02)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false
+    },
+    "BOE-A-2018-9466": {
+      "idBoe": "BOE-A-2018-9466",
+      "titulo": "Real Decreto 818/2018, de 6 de julio, sobre medidas para la reducción de las emisiones nacionales de determinados contaminantes atmosféricos.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20180706",
+      "fechaPublicacion": "20180707",
+      "fechaActualizacionBoe": "20251220T105245Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20180708",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2018/07/06/818",
+      "indiceScript": "leyes/BOE-A-2018-9466/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 13,
+      "totalBloques": 5,
+      "articulosConHistorial": 2,
+      "modificadosUltimaPasada": 13,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Finalidad y objeto.",
+          "nota": "Ref. BOE-A-2018-9466 (vigencia 2018-07-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Ámbito de aplicación.",
+          "nota": "Ref. BOE-A-2018-9466 (vigencia 2018-07-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Definiciones.",
+          "nota": "Ref. BOE-A-2018-9466 (vigencia 2018-07-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Compromisos nacionales de reducción de emisiones.",
+          "nota": "Ref. BOE-A-2018-9466 (vigencia 2018-07-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Mecanismos de flexibilidad.",
+          "nota": "Ref. BOE-A-2018-9466 (vigencia 2018-07-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Elaboración y aprobación del Programa nacional de control de la contaminación atmosférica.",
+          "nota": "Se añade la letra e) al apartado 4 por la disposición final 2 del Real Decreto 27/2021, de 19 de enero. Ref. BOE-A-2021-796",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Contenido mínimo del Programa nacional de control de la contaminación atmosférica.",
+          "nota": "Redacción anterior:",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Actualización del Programa nacional de control de la contaminación atmosférica.",
+          "nota": "Ref. BOE-A-2018-9466 (vigencia 2018-07-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Seguimiento de los efectos de la contaminación atmosférica en los ecosistemas.",
+          "nota": "Ref. BOE-A-2018-9466 (vigencia 2018-07-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Sistema Español de Inventario y Proyecciones de Emisiones a la Atmósfera (SEI).",
+          "nota": "Ref. BOE-A-2018-9466 (vigencia 2018-07-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Inventarios y proyecciones nacionales de emisiones de contaminantes atmosféricos e informes sobre los inventarios.",
+          "nota": "Ref. BOE-A-2018-9466 (vigencia 2018-07-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Acceso a la información.",
+          "nota": "Ref. BOE-A-2018-9466 (vigencia 2018-07-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Régimen sancionador.",
+          "nota": "Ref. BOE-A-2018-9466 (vigencia 2018-07-08)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false
+    },
+    "BOE-A-2018-9462": {
+      "idBoe": "BOE-A-2018-9462",
+      "titulo": "Real Decreto 814/2018, de 6 de julio, por el que se establecen disposiciones de aplicación relativas a la clasificación de las canales de porcino.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20180706",
+      "fechaPublicacion": "20180707",
+      "fechaActualizacionBoe": "20251220T105244Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20180711",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2018/07/06/814",
+      "indiceScript": "leyes/BOE-A-2018-9462/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 12,
+      "totalBloques": 1,
+      "articulosConHistorial": 2,
+      "modificadosUltimaPasada": 12,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto y ámbito de aplicación.",
+          "nota": "Ref. BOE-A-2018-9462 (vigencia 2018-07-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Definiciones.",
+          "nota": "Ref. BOE-A-2018-9462 (vigencia 2018-07-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Clasificación obligatoria de canales y excepciones.",
+          "nota": "Ref. BOE-A-2018-9462 (vigencia 2018-07-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Presentación de la canal.",
+          "nota": "Ref. BOE-A-2018-9462 (vigencia 2018-07-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Pesaje, clasificación y marcado.",
+          "nota": "Ref. BOE-A-2018-9462 (vigencia 2018-07-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Peso de la canal.",
+          "nota": "Ref. BOE-A-2018-9462 (vigencia 2018-07-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Contenido de carne magra de las canales de porcino.",
+          "nota": "Ref. BOE-A-2018-9462 (vigencia 2018-07-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Comunicación de los resultados de clasificación.",
+          "nota": "Ref. BOE-A-2018-9462 (vigencia 2018-07-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Controles sobre el terreno.",
+          "nota": "Ref. BOE-A-2018-9462 (vigencia 2018-07-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Medidas a adoptar cuando se detecten irregularidades y corrección de deficiencias.",
+          "nota": "Ref. BOE-A-2018-9462 (vigencia 2018-07-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Mesa de Coordinación de Clasificación de Canales y Precios.",
+          "nota": "Se modifica la letra c) del apartado 2 y se añade la letra e) al apartado 6 por el art. 2.1 y 2 del Real Decreto 145/2021, de 9 de marzo. Ref. BOE-A-2021-5485",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Régimen sancionador en materia de clasificación, pesaje y marcado de canales.",
+          "nota": "Se modifica por el art. 1 del Real Decreto 88/2025, de 11 de febrero. Ref. BOE-A-2025-3417",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false
+    },
+    "BOE-A-2018-9463": {
+      "idBoe": "BOE-A-2018-9463",
+      "titulo": "Real Decreto 815/2018, de 6 de julio, por el que se establecen disposiciones de aplicación relativas a la clasificación de las canales de vacuno y ovino y al registro y comunicación de los precios de mercado de determinadas categorías de canales y animales vivos.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20180706",
+      "fechaPublicacion": "20180707",
+      "fechaActualizacionBoe": "20251220T105244Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20180711",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2018/07/06/815",
+      "indiceScript": "leyes/BOE-A-2018-9463/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 25,
+      "totalBloques": 6,
+      "articulosConHistorial": 10,
+      "modificadosUltimaPasada": 25,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto y ámbito de aplicación.",
+          "nota": "Se modifica el apartado 3 por el art. 1.1 del Real Decreto 145/2021, de 9 de marzo. Ref. BOE-A-2021-5485",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Definiciones.",
+          "nota": "Se modifica la letra d) por el art. 2.1 del Real Decreto 88/2025, de 11 de febrero. Ref. BOE-A-2025-3417",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Categorías de las canales.",
+          "nota": "Ref. BOE-A-2018-9463 (vigencia 2018-07-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Presentación de las canales.",
+          "nota": "Se modifica el apartado 3 por el art. 2.2 del Real Decreto 88/2025, de 11 de febrero. Ref. BOE-A-2025-3417",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Pesaje, clasificación y marcado.",
+          "nota": "Ref. BOE-A-2018-9463 (vigencia 2018-07-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Métodos de clasificación y procedimiento de clasificación.",
+          "nota": "Ref. BOE-A-2018-9463 (vigencia 2018-07-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Identificación y marcado de las canales.",
+          "nota": "Se modifican los apartados 2 y 7 por el art. 2.3 del Real Decreto 88/2025, de 11 de febrero. Ref. BOE-A-2025-3417",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Autorización de métodos de clasificación automatizada.",
+          "nota": "Se modifica el apartado 7 por el art. 2.4 del Real Decreto 88/2025, de 11 de febrero. Ref. BOE-A-2025-3417",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Comunicación de la clasificación.",
+          "nota": "Ref. BOE-A-2018-9463 (vigencia 2018-07-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Disposiciones específicas para la aplicación de la clasificación de canales de ovino.",
+          "nota": "Se modifica el apartado 1 por el art. 1.4 del Real Decreto 145/2021, de 9 de marzo. Ref. BOE-A-2021-5485",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Autorización de clasificadores de canales de vacuno y ovino.",
+          "nota": "Se modifica por el art. 1.5 del Real Decreto 145/2021, de 9 de marzo. Ref. BOE-A-2021-5485",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Registro nacional de clasificadores de canales de vacuno.",
+          "nota": "Ref. BOE-A-2018-9463 (vigencia 2018-07-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Registro y comunicación de precios de mercado.",
+          "nota": "Ref. BOE-A-2018-9463 (vigencia 2018-07-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Registro de precios de mercado de las canales de vacuno de ocho meses o más.",
+          "nota": "Ref. BOE-A-2018-9463 (vigencia 2018-07-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Registro de precios de mercado de bovino vivo.",
+          "nota": "Ref. BOE-A-2018-9463 (vigencia 2018-07-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Registro de precios de mercado de canales de ovino de menos de 12 meses.",
+          "nota": "Ref. BOE-A-2018-9463 (vigencia 2018-07-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Procedimiento de recogida y comunicación de precios.",
+          "nota": "Ref. BOE-A-2018-9463 (vigencia 2018-07-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Controles sobre el registro del precio comunicado.",
+          "nota": "Ref. BOE-A-2018-9463 (vigencia 2018-07-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Controles.",
+          "nota": "Se modifican los apartados 5, 8 y 11 por el art. 2.5 del Real Decreto 88/2025, de 11 de febrero. Ref. BOE-A-2025-3417",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Medidas a adoptar en caso de irregularidades y corrección de deficiencias.",
+          "nota": "Ref. BOE-A-2018-9463 (vigencia 2018-07-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Régimen sancionador en materia de clasificación, pesaje y marcado de canales.",
+          "nota": "Se modifica por el art. 2.6 del Real Decreto 88/2025, de 11 de febrero. Ref. BOE-A-2025-3417",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Régimen sancionador en materia de registro de precios.",
+          "nota": "Ref. BOE-A-2018-9463 (vigencia 2018-07-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Labor de coordinación.",
+          "nota": "Ref. BOE-A-2018-9463 (vigencia 2018-07-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Comité Nacional de Expertos en Clasificación de Canales de Vacuno y Ovino y Seguimiento de Precios.",
+          "nota": "Ref. BOE-A-2018-9463 (vigencia 2018-07-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-25",
+          "titulo": "Artículo 25. Comunicaciones.",
+          "nota": "Se modifica por el art. 1.7 del Real Decreto 145/2021, de 9 de marzo. Ref. BOE-A-2021-5485",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false
+    },
+    "BOE-A-2018-9030": {
+      "idBoe": "BOE-A-2018-9030",
+      "titulo": "Real Decreto 696/2018, de 29 de junio, por el que se aprueba el Reglamento general de la gestión financiera de la Seguridad Social.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20180629",
+      "fechaPublicacion": "20180630",
+      "fechaActualizacionBoe": "20251220T105242Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20180701",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2018/06/29/696",
+      "indiceScript": "leyes/BOE-A-2018-9030/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 31,
+      "totalBloques": 6,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 31,
+      "ultimosCambios": [
+        {
+          "slug": "articulo-unico-aprobacion-del-reglamento-general-de-la-gesti",
+          "titulo": "Artículo único. Aprobación del Reglamento general de la gestión financiera de la Seguridad Social.",
+          "nota": "Ref. BOE-A-2018-9030 (vigencia 2018-07-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto y ámbito de aplicación.",
+          "nota": "Ref. BOE-A-2018-9030 (vigencia 2018-07-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Atribución de funciones.",
+          "nota": "Ref. BOE-A-2018-9030 (vigencia 2018-07-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Cómputo de plazos.",
+          "nota": "Ref. BOE-A-2018-9030 (vigencia 2018-07-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Aplicación de medios electrónicos. Validez y eficacia de los documentos emitidos a través de ellos.",
+          "nota": "Ref. BOE-A-2018-9030 (vigencia 2018-07-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Transferencias e ingresos del Estado.",
+          "nota": "Ref. BOE-A-2018-9030 (vigencia 2018-07-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Ingreso de las cuotas de la Seguridad Social y otras de recaudación conjunta.",
+          "nota": "Ref. BOE-A-2018-9030 (vigencia 2018-07-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Actuación de las entidades financieras en relación con los ingresos por cuotas.",
+          "nota": "Ref. BOE-A-2018-9030 (vigencia 2018-07-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Modificaciones en los abonos en cuenta.",
+          "nota": "Ref. BOE-A-2018-9030 (vigencia 2018-07-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Ingreso de otros recursos de la Seguridad Social y apertura de cuentas restringidas de ingresos.",
+          "nota": "Ref. BOE-A-2018-9030 (vigencia 2018-07-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Apertura de cuentas corrientes.",
+          "nota": "Ref. BOE-A-2018-9030 (vigencia 2018-07-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Periodicidad del presupuesto monetario.",
+          "nota": "Ref. BOE-A-2018-9030 (vigencia 2018-07-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Movimientos financieros y operaciones de tesorería.",
+          "nota": "Ref. BOE-A-2018-9030 (vigencia 2018-07-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Obligaciones objeto de pago.",
+          "nota": "Ref. BOE-A-2018-9030 (vigencia 2018-07-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Ordenadores de pagos.",
+          "nota": "Ref. BOE-A-2018-9030 (vigencia 2018-07-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Funciones del Ordenador General de Pagos.",
+          "nota": "Ref. BOE-A-2018-9030 (vigencia 2018-07-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Medios de pago y cuentas pagadoras.",
+          "nota": "Ref. BOE-A-2018-9030 (vigencia 2018-07-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Expedición de las propuestas de pago.",
+          "nota": "Ref. BOE-A-2018-9030 (vigencia 2018-07-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Expedición de las órdenes y documentos de pago.",
+          "nota": "Ref. BOE-A-2018-9030 (vigencia 2018-07-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Materialización del pago.",
+          "nota": "Ref. BOE-A-2018-9030 (vigencia 2018-07-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Descuentos y pagos en formalización.",
+          "nota": "Ref. BOE-A-2018-9030 (vigencia 2018-07-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Pagos sobre anticipos de tesorería.",
+          "nota": "Ref. BOE-A-2018-9030 (vigencia 2018-07-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Pagos con cargo al fondo de maniobra.",
+          "nota": "Ref. BOE-A-2018-9030 (vigencia 2018-07-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Pagos a justificar.",
+          "nota": "Ref. BOE-A-2018-9030 (vigencia 2018-07-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Pago de prestaciones de la Seguridad Social.",
+          "nota": "Ref. BOE-A-2018-9030 (vigencia 2018-07-01)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false
+    },
+    "BOE-A-2018-9034": {
+      "idBoe": "BOE-A-2018-9034",
+      "titulo": "Real Decreto 699/2018, de 29 de junio, por el que se declara Área Marina Protegida el Corredor de migración de cetáceos del Mediterráneo, se aprueba un régimen de protección preventiva y se propone su inclusión en la Lista de Zonas Especialmente Protegidas de Importancia para el Mediterráneo (Lista ZEPIM) en el marco del Convenio de Barcelona.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20180629",
+      "fechaPublicacion": "20180630",
+      "fechaActualizacionBoe": "20251220T105242Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20180701",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2018/06/29/699",
+      "indiceScript": "leyes/BOE-A-2018-9034/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 2,
+      "totalBloques": 1,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 2,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Declaración del Corredor de migración de cetáceos del Mediterráneo como Área Marina Protegida.",
+          "nota": "Ref. BOE-A-2018-9034 (vigencia 2018-07-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Régimen de protección preventiva.",
+          "nota": "Ref. BOE-A-2018-9034 (vigencia 2018-07-01)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false
+    },
+    "BOE-A-2018-8577": {
+      "idBoe": "BOE-A-2018-8577",
+      "titulo": "Real Decreto-ley 4/2018, de 22 de junio, por el que se concreta, con carácter urgente, el régimen jurídico aplicable a la designación del Consejo de Administración de la Corporación RTVE y de su Presidente.",
+      "rango": "Real Decreto-ley",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20180622",
+      "fechaPublicacion": "20180623",
+      "fechaActualizacionBoe": "20251220T105240Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20180623",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rdl/2018/06/22/4",
+      "indiceScript": "leyes/BOE-A-2018-8577/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 1,
+      "totalBloques": 1,
+      "articulosConHistorial": 1,
+      "modificadosUltimaPasada": 1,
+      "ultimosCambios": [
+        {
+          "slug": "articulo-unico",
+          "titulo": "Artículo único.",
+          "nota": "Téngase en cuenta que se declara la inconstitucionalidad y nulidad del apartado 3, con los efectos previstos en el fundamento jurídico 4.c), por Sentencia del TC 134/2021, de 24 de junio. Ref. BOE-A-2021-13018",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false
+    },
+    "BOE-A-2018-8503": {
+      "idBoe": "BOE-A-2018-8503",
+      "titulo": "Real Decreto 337/2018, de 25 de mayo, sobre los requisitos aplicables a las previsiones macroeconómicas y presupuestarias.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20180525",
+      "fechaPublicacion": "20180622",
+      "fechaActualizacionBoe": "20251220T105238Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20180623",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2018/05/25/337",
+      "indiceScript": "leyes/BOE-A-2018-8503/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 8,
+      "totalBloques": 1,
+      "articulosConHistorial": 6,
+      "modificadosUltimaPasada": 8,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Ámbito de aplicación.",
+          "nota": "Se modifica por el art. único.1 del Real Decreto 1062/2025, de 26 de noviembre. Ref. BOE-A-2025-24449",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Elaboración y publicación de las previsiones macroeconómicas y presupuestarias.",
+          "nota": "Se modifican las referencias hechas al «Ministerio de Hacienda y Función Pública» y «Ministerio de Economía, Industria y Competitividad» según establece la disposición final 2 del Real Decreto 1062/2025, de 26 de noviembre. Ref. BOE-A-2025-24449",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Obligación de uso de la información más reciente.",
+          "nota": "Ref. BOE-A-2018-8503 (vigencia 2018-06-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Escenario macroeconómico más probable o más prudente.",
+          "nota": "Se suprime el apartado 3 y se renumera el 4 como 3 por el art. único.2 Real Decreto 1062/2025, de 26 de noviembre. Ref. BOE-A-2025-24449",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Principio de prudencia.",
+          "nota": "Ref. BOE-A-2018-8503 (vigencia 2018-06-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Comparación con las previsiones de otros organismos.",
+          "nota": "Se modifica el apartado 2 por el art. único.3 Real Decreto 1062/2025, de 26 de noviembre. Ref. BOE-A-2025-24449",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Incidencia macroeconómica y presupuestaria del cambio climático.",
+          "nota": "Se modifica por el art. único.4 Real Decreto 1062/2025, de 26 de noviembre. Ref. BOE-A-2025-24449",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Evaluación ex post.",
+          "nota": "Se añade un párrafo por el art. único.5 Real Decreto 1062/2025, de 26 de noviembre. Ref. BOE-A-2025-24449",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false
+    },
+    "BOE-A-2018-7834": {
+      "idBoe": "BOE-A-2018-7834",
+      "titulo": "Real Decreto 336/2018, de 25 de mayo, por el que se crea la medalla de campaña para reconocer la participación en determinadas operaciones militares y campañas en el exterior y se establecen los criterios generales para su concesión.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20180525",
+      "fechaPublicacion": "20180612",
+      "fechaActualizacionBoe": "20251220T105236Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20180702",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2018/05/25/336",
+      "indiceScript": "leyes/BOE-A-2018-7834/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 7,
+      "totalBloques": 1,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 7,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto y ámbito de aplicación.",
+          "nota": "Ref. BOE-A-2018-7834 (vigencia 2018-07-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Requisitos para la concesión de la medalla de campaña.",
+          "nota": "Ref. BOE-A-2018-7834 (vigencia 2018-07-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Normas generales sobre el procedimiento para la concesión y uso de la medalla de campaña.",
+          "nota": "Ref. BOE-A-2018-7834 (vigencia 2018-07-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Concesión extraordinaria de la medalla de campaña.",
+          "nota": "Ref. BOE-A-2018-7834 (vigencia 2018-07-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Efectos de la concesión de la medalla de campaña.",
+          "nota": "Ref. BOE-A-2018-7834 (vigencia 2018-07-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Descripción de la condecoración correspondiente a la medalla de campaña y de los rectángulos de operación.",
+          "nota": "Ref. BOE-A-2018-7834 (vigencia 2018-07-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Descripción del pasador de la medalla de campaña.",
+          "nota": "Ref. BOE-A-2018-7834 (vigencia 2018-07-02)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false
+    },
+    "BOE-A-2018-7512": {
+      "idBoe": "BOE-A-2018-7512",
+      "titulo": "Real Decreto 292/2018, de 18 de mayo, por el que se regula el procedimiento de acceso y el régimen de prestación de la formación profesional marítima y sanitaria del Instituto Social de la Marina.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20180518",
+      "fechaPublicacion": "20180606",
+      "fechaActualizacionBoe": "20251220T105233Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20180701",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2018/05/18/292",
+      "indiceScript": "leyes/BOE-A-2018-7512/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 30,
+      "totalBloques": 5,
+      "articulosConHistorial": 10,
+      "modificadosUltimaPasada": 30,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2018-7512 (vigencia 2018-07-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Ámbito de aplicación.",
+          "nota": "Se modifica por el art. único.1 del Real Decreto 666/2024, de 9 de julio. Ref. BOE-A-2024-14087",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Definiciones.",
+          "nota": "Se modifican las letras i) y j) por el art. único.2 del Real Decreto 666/2024, de 9 de julio. Ref. BOE-A-2024-14087",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Beneficiarios.",
+          "nota": "Ref. BOE-A-2018-7512 (vigencia 2018-07-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Requisitos de acceso a la oferta formativa del Instituto Social de la Marina.",
+          "nota": "Se modifica por el art. único.3 del Real Decreto 666/2024, de 9 de julio. Ref. BOE-A-2024-14087",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Modos y medios para la realización de los cursos.",
+          "nota": "Se modifica por el art. único.4 del Real Decreto 666/2024, de 9 de julio. Ref. BOE-A-2024-14087",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Sistema de gestión de calidad.",
+          "nota": "Ref. BOE-A-2018-7512 (vigencia 2018-07-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Diplomas.",
+          "nota": "Ref. BOE-A-2018-7512 (vigencia 2018-07-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Solicitudes.",
+          "nota": "Se modifica por el art. único.5 del Real Decreto 666/2024, de 9 de julio. Ref. BOE-A-2024-14087",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Documentación que se acompaña a las solicitudes.",
+          "nota": "Se modifica por el art. único.6 del Real Decreto 666/2024, de 9 de julio. Ref. BOE-A-2024-14087",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Instrucción y resolución de solicitudes.",
+          "nota": "Se modifica por el art. único.7 del Real Decreto 666/2024, de 9 de julio. Ref. BOE-A-2024-14087",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Criterios de selección de asistentes a los cursos.",
+          "nota": "Se modifican las letras a) y b) por el art. único.8 del Real Decreto 666/2024, de 9 de julio. Ref. BOE-A-2024-14087",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Procedimiento para la convocatoria de los alumnos seleccionados.",
+          "nota": "Se modifica el apartado 1 por el art. único.9 del Real Decreto 666/2024, de 9 de julio. Ref. BOE-A-2024-14087",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Derechos y obligaciones de los alumnos.",
+          "nota": "Ref. BOE-A-2018-7512 (vigencia 2018-07-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Revisión de la evaluación.",
+          "nota": "Ref. BOE-A-2018-7512 (vigencia 2018-07-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Incumplimientos y efectos.",
+          "nota": "Ref. BOE-A-2018-7512 (vigencia 2018-07-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Cobertura por accidente.",
+          "nota": "Ref. BOE-A-2018-7512 (vigencia 2018-07-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Infracciones de las normas de convivencia.",
+          "nota": "Ref. BOE-A-2018-7512 (vigencia 2018-07-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Medidas disciplinarias.",
+          "nota": "Ref. BOE-A-2018-7512 (vigencia 2018-07-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Comisión de convivencia.",
+          "nota": "Ref. BOE-A-2018-7512 (vigencia 2018-07-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Prescripción de las infracciones.",
+          "nota": "Ref. BOE-A-2018-7512 (vigencia 2018-07-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Órgano competente.",
+          "nota": "Ref. BOE-A-2018-7512 (vigencia 2018-07-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Inicio del procedimiento y medidas provisionales.",
+          "nota": "Ref. BOE-A-2018-7512 (vigencia 2018-07-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Audiencia.",
+          "nota": "Ref. BOE-A-2018-7512 (vigencia 2018-07-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-25",
+          "titulo": "Artículo 25. Resolución.",
+          "nota": "Ref. BOE-A-2018-7512 (vigencia 2018-07-01)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false
+    },
+    "BOE-A-2018-6651": {
+      "idBoe": "BOE-A-2018-6651",
+      "titulo": "Real Decreto 293/2018, de 18 de mayo, sobre reducción del consumo de bolsas de plástico y por el que se crea el Registro de Productores.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20180518",
+      "fechaPublicacion": "20180519",
+      "fechaActualizacionBoe": "20251220T105232Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20180520",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2018/05/18/293",
+      "indiceScript": "leyes/BOE-A-2018-6651/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 10,
+      "totalBloques": 4,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 10,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto y finalidad.",
+          "nota": "Ref. BOE-A-2018-6651 (vigencia 2018-05-20)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Ámbito de aplicación.",
+          "nota": "Ref. BOE-A-2018-6651 (vigencia 2018-05-20)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Definiciones.",
+          "nota": "Ref. BOE-A-2018-6651 (vigencia 2018-05-20)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Medidas para reducir el consumo de bolsas de plástico.",
+          "nota": "Ref. BOE-A-2018-6651 (vigencia 2018-05-20)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Obligaciones de marcado de las bolsas de plástico.",
+          "nota": "Ref. BOE-A-2018-6651 (vigencia 2018-05-20)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Campañas de sensibilización e información.",
+          "nota": "Ref. BOE-A-2018-6651 (vigencia 2018-05-20)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Creación del Registro de Productores de Productos.",
+          "nota": "Ref. BOE-A-2018-6651 (vigencia 2018-05-20)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Inscripción de los fabricantes de bolsas de plástico en el Registro de Productores de Productos.",
+          "nota": "Ref. BOE-A-2018-6651 (vigencia 2018-05-20)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Obligaciones de información en materia de bolsas de plástico.",
+          "nota": "Ref. BOE-A-2018-6651 (vigencia 2018-05-20)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Régimen sancionador.",
+          "nota": "Ref. BOE-A-2018-6651 (vigencia 2018-05-20)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false
+    },
+    "BOE-A-2018-6895": {
+      "idBoe": "BOE-A-2018-6895",
+      "titulo": "Real Decreto 274/2018, de 11 de mayo, por el que se regula la residencia, desplazamientos y localización del personal de la Guardia Civil.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20180511",
+      "fechaPublicacion": "20180524",
+      "fechaActualizacionBoe": "20251220T105232Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20180613",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2018/05/11/274",
+      "indiceScript": "leyes/BOE-A-2018-6895/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 11,
+      "totalBloques": 4,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 11,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2018-6895 (vigencia 2018-06-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Ámbito de aplicación.",
+          "nota": "Ref. BOE-A-2018-6895 (vigencia 2018-06-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Residencia habitual.",
+          "nota": "Ref. BOE-A-2018-6895 (vigencia 2018-06-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Comunicación y procedimiento para fijar la residencia habitual.",
+          "nota": "Ref. BOE-A-2018-6895 (vigencia 2018-06-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Situaciones especiales.",
+          "nota": "Ref. BOE-A-2018-6895 (vigencia 2018-06-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Procedimiento para la autorización de la residencia temporal por baja.",
+          "nota": "Ref. BOE-A-2018-6895 (vigencia 2018-06-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Efectos de la autorización de residencia temporal por baja.",
+          "nota": "Ref. BOE-A-2018-6895 (vigencia 2018-06-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Desplazamientos de los guardias civiles.",
+          "nota": "Ref. BOE-A-2018-6895 (vigencia 2018-06-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Localización.",
+          "nota": "Ref. BOE-A-2018-6895 (vigencia 2018-06-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Comunicaciones.",
+          "nota": "Ref. BOE-A-2018-6895 (vigencia 2018-06-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Recursos.",
+          "nota": "Ref. BOE-A-2018-6895 (vigencia 2018-06-13)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false
+    },
+    "BOE-A-2018-6998": {
+      "idBoe": "BOE-A-2018-6998",
+      "titulo": "Real Decreto 335/2018, de 25 de mayo, por el que se modifican diversos reales decretos que regulan el sector del gas natural.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20180525",
+      "fechaPublicacion": "20180526",
+      "fechaActualizacionBoe": "20251220T105232Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20180527",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2018/05/25/335",
+      "indiceScript": "leyes/BOE-A-2018-6998/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 3,
+      "totalBloques": 1,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 3,
+      "ultimosCambios": [
+        {
+          "slug": "articulo-primero-modificacion-del-real-decreto-949-2001-de-3",
+          "titulo": "Artículo primero. Modificación del Real Decreto 949/2001, de 3 de agosto, por el que se regula el acceso de terceros a las instalaciones gasistas y se establece un sistema económico integrado del sector de gas natural.",
+          "nota": "Ref. BOE-A-2018-6998 (vigencia 2018-05-27)",
+          "derogado": false
+        },
+        {
+          "slug": "articulo-segundo-modificacion-del-real-decreto-1434-2002-de-",
+          "titulo": "Artículo segundo. Modificación del Real Decreto 1434/2002, de 27 de diciembre, por el que se regulan las actividades de transporte, distribución, comercialización, suministro y procedimientos de autorización de instalaciones de gas natural.",
+          "nota": "Ref. BOE-A-2018-6998 (vigencia 2018-05-27)",
+          "derogado": false
+        },
+        {
+          "slug": "articulo-tercero-modificacion-del-real-decreto-984-2015-de-3",
+          "titulo": "Artículo tercero. Modificación del Real Decreto 984/2015, de 30 de octubre, por el que se regula el mercado organizado de gas y el acceso de terceros a las instalaciones del sistema de gas natural.",
+          "nota": "Ref. BOE-A-2018-6998 (vigencia 2018-05-27)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false
+    },
+    "BOE-A-2018-5616": {
+      "idBoe": "BOE-A-2018-5616",
+      "titulo": "Real Decreto 132/2018, de 16 de marzo, por el que se aprueban los Estatutos Generales de los Colegios Oficiales de Ingenieros Técnicos Industriales y Peritos Industriales de España y de su Consejo General.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20180316",
+      "fechaPublicacion": "20180425",
+      "fechaActualizacionBoe": "20251220T105225Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20180426",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2018/03/16/132",
+      "indiceScript": "leyes/BOE-A-2018-5616/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 70,
+      "totalBloques": 9,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 70,
+      "ultimosCambios": [
+        {
+          "slug": "articulo-unico-aprobacion-de-los-estatutos",
+          "titulo": "Artículo único. Aprobación de los Estatutos.",
+          "nota": "Ref. BOE-A-2018-5616 (vigencia 2018-04-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto, composición y naturaleza organizativa.",
+          "nota": "Ref. BOE-A-2018-5616 (vigencia 2018-04-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Régimen jurídico.",
+          "nota": "Ref. BOE-A-2018-5616 (vigencia 2018-04-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Alcance.",
+          "nota": "Téngase en cuenta que se declara la nulidad de este artículo, en lo que se refiere al título de «Graduado en Ingeniería de la rama industrial», de acuerdo al fundamento de derecho tercero de la Sentencia del TS de 10 de marzo de 2020. Ref. BOE-A-2020-7795",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Ámbito territorial.",
+          "nota": "Ref. BOE-A-2018-5616 (vigencia 2018-04-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Relaciones con la Administración.",
+          "nota": "Ref. BOE-A-2018-5616 (vigencia 2018-04-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Fines y funciones de los Colegios.",
+          "nota": "Ref. BOE-A-2018-5616 (vigencia 2018-04-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. De la colegiación.",
+          "nota": "Ref. BOE-A-2018-5616 (vigencia 2018-04-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Requisitos de la colegiación.",
+          "nota": "Ref. BOE-A-2018-5616 (vigencia 2018-04-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Régimen de las incorporaciones colegiales.",
+          "nota": "Ref. BOE-A-2018-5616 (vigencia 2018-04-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Pérdida de la condición de colegiado.",
+          "nota": "Ref. BOE-A-2018-5616 (vigencia 2018-04-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Derechos de los colegiados en relación a su actividad profesional.",
+          "nota": "Ref. BOE-A-2018-5616 (vigencia 2018-04-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Deberes de los colegiados en el ejercicio de su actividad profesional.",
+          "nota": "Ref. BOE-A-2018-5616 (vigencia 2018-04-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Derechos corporativos de los colegiados.",
+          "nota": "Ref. BOE-A-2018-5616 (vigencia 2018-04-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Deberes corporativos de los colegiados.",
+          "nota": "Ref. BOE-A-2018-5616 (vigencia 2018-04-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Del ejercicio de la profesión.",
+          "nota": "Ref. BOE-A-2018-5616 (vigencia 2018-04-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Incompatibilidades.",
+          "nota": "Ref. BOE-A-2018-5616 (vigencia 2018-04-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Encargos profesionales.",
+          "nota": "Ref. BOE-A-2018-5616 (vigencia 2018-04-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Visado.",
+          "nota": "Ref. BOE-A-2018-5616 (vigencia 2018-04-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Responsabilidad profesional.",
+          "nota": "Ref. BOE-A-2018-5616 (vigencia 2018-04-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Honorarios profesionales.",
+          "nota": "Ref. BOE-A-2018-5616 (vigencia 2018-04-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Cobro de honorarios.",
+          "nota": "Ref. BOE-A-2018-5616 (vigencia 2018-04-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Clases de órganos de gobierno.",
+          "nota": "Ref. BOE-A-2018-5616 (vigencia 2018-04-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. La Junta general.",
+          "nota": "Ref. BOE-A-2018-5616 (vigencia 2018-04-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Régimen de funcionamiento de la Junta general.",
+          "nota": "Ref. BOE-A-2018-5616 (vigencia 2018-04-26)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false
+    },
+    "BOE-A-2018-4753": {
+      "idBoe": "BOE-A-2018-4753",
+      "titulo": "Real Decreto 192/2018, de 6 de abril, por el que se aprueban los estatutos del Organismo Autónomo Organismo Estatal Inspección de Trabajo y Seguridad Social.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20180406",
+      "fechaPublicacion": "20180407",
+      "fechaActualizacionBoe": "20251220T105218Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20180408",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2018/04/06/192",
+      "indiceScript": "leyes/BOE-A-2018-4753/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 40,
+      "totalBloques": 6,
+      "articulosConHistorial": 2,
+      "modificadosUltimaPasada": 40,
+      "ultimosCambios": [
+        {
+          "slug": "articulo-unico-aprobacion-de-los-estatutos-del-organismo-aut",
+          "titulo": "Artículo único. Aprobación de los Estatutos del organismo autónomo Organismo Estatal Inspección de Trabajo y Seguridad Social.",
+          "nota": "Ref. BOE-A-2018-4753 (vigencia 2018-04-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Naturaleza jurídica y adscripción.",
+          "nota": "Se modifica el apartado 1 por la disposición final 4 del Real Decreto 139/2020, de 28 de enero. Ref. BOE-A-2020-1246#df-4",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Funciones del Organismo.",
+          "nota": "Ref. BOE-A-2018-4753 (vigencia 2018-04-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Órganos de dirección y de gobierno y de participación institucional.",
+          "nota": "Ref. BOE-A-2018-4753 (vigencia 2018-04-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. El Consejo Rector.",
+          "nota": "Ref. BOE-A-2018-4753 (vigencia 2018-04-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Composición del Consejo Rector.",
+          "nota": "Se modifica el apartado 1.c) por el art. 4.2 del Real Decreto 787/2020, de 1 de septiembre. Ref. BOE-A-2020-10129#ac",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Funciones del Consejo Rector.",
+          "nota": "Ref. BOE-A-2018-4753 (vigencia 2018-04-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Régimen de funcionamiento del Consejo Rector.",
+          "nota": "Ref. BOE-A-2018-4753 (vigencia 2018-04-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. El Director del Organismo Estatal.",
+          "nota": "Ref. BOE-A-2018-4753 (vigencia 2018-04-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. El Consejo General.",
+          "nota": "Ref. BOE-A-2018-4753 (vigencia 2018-04-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Composición.",
+          "nota": "Ref. BOE-A-2018-4753 (vigencia 2018-04-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Funciones.",
+          "nota": "Ref. BOE-A-2018-4753 (vigencia 2018-04-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Régimen de funcionamiento.",
+          "nota": "Ref. BOE-A-2018-4753 (vigencia 2018-04-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Estructura central del Organismo Estatal.",
+          "nota": "Ref. BOE-A-2018-4753 (vigencia 2018-04-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Gestión compartida de servicios comunes.",
+          "nota": "Ref. BOE-A-2018-4753 (vigencia 2018-04-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Oficina Nacional de Lucha contra el Fraude.",
+          "nota": "Ref. BOE-A-2018-4753 (vigencia 2018-04-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Funciones de la Oficina.",
+          "nota": "Ref. BOE-A-2018-4753 (vigencia 2018-04-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Coordinación administrativa.",
+          "nota": "Ref. BOE-A-2018-4753 (vigencia 2018-04-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Funciones.",
+          "nota": "Ref. BOE-A-2018-4753 (vigencia 2018-04-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Funciones.",
+          "nota": "Ref. BOE-A-2018-4753 (vigencia 2018-04-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Funciones.",
+          "nota": "Ref. BOE-A-2018-4753 (vigencia 2018-04-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. La Escuela de la Inspección de Trabajo y Seguridad Social.",
+          "nota": "Ref. BOE-A-2018-4753 (vigencia 2018-04-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Estructuración territorial del Organismo Estatal.",
+          "nota": "Ref. BOE-A-2018-4753 (vigencia 2018-04-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Carácter de servicios no integrados.",
+          "nota": "Ref. BOE-A-2018-4753 (vigencia 2018-04-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Competencia y funciones.",
+          "nota": "Ref. BOE-A-2018-4753 (vigencia 2018-04-08)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false
+    },
+    "BOE-A-2018-4957": {
+      "idBoe": "BOE-A-2018-4957",
+      "titulo": "Real Decreto 129/2018, de 16 de marzo, por el que se aprueban los Estatutos Generales de los Colegios de Arquitectos y de su Consejo Superior.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20180316",
+      "fechaPublicacion": "20180412",
+      "fechaActualizacionBoe": "20251220T105218Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20180413",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2018/03/16/129",
+      "indiceScript": "leyes/BOE-A-2018-4957/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 75,
+      "totalBloques": 5,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 75,
+      "ultimosCambios": [
+        {
+          "slug": "articulo-unico-aprobacion-de-los-estatutos",
+          "titulo": "Artículo único. Aprobación de los Estatutos.",
+          "nota": "Ref. BOE-A-2018-4957 (vigencia 2018-04-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Definición y objeto.",
+          "nota": "Ref. BOE-A-2018-4957 (vigencia 2018-04-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Naturaleza de los Colegios.",
+          "nota": "Ref. BOE-A-2018-4957 (vigencia 2018-04-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Fines de los Colegios.",
+          "nota": "Ref. BOE-A-2018-4957 (vigencia 2018-04-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Constitución y ámbito territorial.",
+          "nota": "Ref. BOE-A-2018-4957 (vigencia 2018-04-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Los Consejos Autonómicos de Colegios.",
+          "nota": "Ref. BOE-A-2018-4957 (vigencia 2018-04-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Consejo Superior de los Colegios de Arquitectos. Naturaleza y fines.",
+          "nota": "Ref. BOE-A-2018-4957 (vigencia 2018-04-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Enumeración.",
+          "nota": "Ref. BOE-A-2018-4957 (vigencia 2018-04-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Organización básica.",
+          "nota": "Ref. BOE-A-2018-4957 (vigencia 2018-04-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. La Asamblea General de los Colegiados.",
+          "nota": "Ref. BOE-A-2018-4957 (vigencia 2018-04-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. La Junta de Gobierno del Colegio.",
+          "nota": "Ref. BOE-A-2018-4957 (vigencia 2018-04-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. El Decano.",
+          "nota": "Ref. BOE-A-2018-4957 (vigencia 2018-04-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Demarcaciones colegiales.",
+          "nota": "Ref. BOE-A-2018-4957 (vigencia 2018-04-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Desconcentración de servicios.",
+          "nota": "Ref. BOE-A-2018-4957 (vigencia 2018-04-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Regulación.",
+          "nota": "Ref. BOE-A-2018-4957 (vigencia 2018-04-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Derechos electorales.",
+          "nota": "Ref. BOE-A-2018-4957 (vigencia 2018-04-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Votación.",
+          "nota": "Ref. BOE-A-2018-4957 (vigencia 2018-04-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Agrupaciones de Arquitectos.",
+          "nota": "Ref. BOE-A-2018-4957 (vigencia 2018-04-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Otras entidades de interés profesional.",
+          "nota": "Ref. BOE-A-2018-4957 (vigencia 2018-04-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Deber de incorporación.",
+          "nota": "Ref. BOE-A-2018-4957 (vigencia 2018-04-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Requisitos para la incorporación.",
+          "nota": "Ref. BOE-A-2018-4957 (vigencia 2018-04-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Titulados de la Unión Europea.",
+          "nota": "Ref. BOE-A-2018-4957 (vigencia 2018-04-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Suspensión de la incorporación.",
+          "nota": "Ref. BOE-A-2018-4957 (vigencia 2018-04-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Bajas.",
+          "nota": "Ref. BOE-A-2018-4957 (vigencia 2018-04-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Registro General.",
+          "nota": "Ref. BOE-A-2018-4957 (vigencia 2018-04-13)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false
+    },
+    "BOE-A-2018-4748": {
+      "idBoe": "BOE-A-2018-4748",
+      "titulo": "Real Decreto 189/2018, de 6 de abril, por el que se establece el título de Técnico en comercialización de productos alimentarios y se fijan los aspectos básicos del currículo.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20180406",
+      "fechaPublicacion": "20180407",
+      "fechaActualizacionBoe": "20251220T105217Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20180408",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2018/04/06/189",
+      "indiceScript": "leyes/BOE-A-2018-4748/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 15,
+      "totalBloques": 4,
+      "articulosConHistorial": 4,
+      "modificadosUltimaPasada": 15,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2018-4748 (vigencia 2018-04-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Identificación del título.",
+          "nota": "Se añade un párrafo por el art. 2 del Real Decreto 499/2024, de 21 de mayo. Ref. BOE-A-2024-10684",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Perfil profesional del título.",
+          "nota": "Ref. BOE-A-2018-4748 (vigencia 2018-04-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Competencia general.",
+          "nota": "Ref. BOE-A-2018-4748 (vigencia 2018-04-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Competencias profesionales, personales y sociales.",
+          "nota": "Ref. BOE-A-2018-4748 (vigencia 2018-04-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Relación de cualificaciones y unidades de competencia del Catálogo Nacional de Cualificaciones Profesionales incluidas en el título.",
+          "nota": "Ref. BOE-A-2018-4748 (vigencia 2018-04-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Entorno profesional.",
+          "nota": "Ref. BOE-A-2018-4748 (vigencia 2018-04-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Prospectiva del título en el sector o sectores.",
+          "nota": "Ref. BOE-A-2018-4748 (vigencia 2018-04-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Objetivos generales.",
+          "nota": "Ref. BOE-A-2018-4748 (vigencia 2018-04-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Módulos profesionales.",
+          "nota": "Se modifica por el art. 4.4 del Real Decreto 499/2024, de 21 de mayo. Ref. BOE-A-2024-10684",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Espacios y equipamientos.",
+          "nota": "Ref. BOE-A-2018-4748 (vigencia 2018-04-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Profesorado.",
+          "nota": "Se modifica por el art. 5 del Real Decreto 499/2024, de 21 de mayo. Ref. BOE-A-2024-10684",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Acceso a otros estudios.",
+          "nota": "Ref. BOE-A-2018-4748 (vigencia 2018-04-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Convalidaciones y exenciones.",
+          "nota": "Ref. BOE-A-2018-4748 (vigencia 2018-04-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Correspondencia de los módulos profesionales con las unidades de competencia para su acreditación, convalidación o exención.",
+          "nota": "Se modifica por el art. 6 del Real Decreto 499/2024, de 21 de mayo. Ref. BOE-A-2024-10684",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false
+    },
+    "BOE-A-2018-3760": {
+      "idBoe": "BOE-A-2018-3760",
+      "titulo": "Real Decreto 128/2018, de 16 de marzo, por el que se regula el régimen jurídico de los funcionarios de Administración Local con habilitación de carácter nacional.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20180316",
+      "fechaPublicacion": "20180317",
+      "fechaActualizacionBoe": "20251220T105216Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20180318",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2018/03/16/128",
+      "indiceScript": "leyes/BOE-A-2018-3760/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 68,
+      "totalBloques": 5,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 68,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2018-3760 (vigencia 2018-03-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Funciones públicas necesarias en todas las Corporaciones Locales.",
+          "nota": "Ref. BOE-A-2018-3760 (vigencia 2018-03-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Función pública de secretaría.",
+          "nota": "Ref. BOE-A-2018-3760 (vigencia 2018-03-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Función de control y fiscalización interna de la gestión económica-financiera y presupuestaria y función de contabilidad.",
+          "nota": "Ref. BOE-A-2018-3760 (vigencia 2018-03-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Funciones de tesorería y recaudación.",
+          "nota": "Ref. BOE-A-2018-3760 (vigencia 2018-03-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Puestos reservados.",
+          "nota": "Ref. BOE-A-2018-3760 (vigencia 2018-03-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Secretaría.",
+          "nota": "Ref. BOE-A-2018-3760 (vigencia 2018-03-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Clasificación de las Secretarías.",
+          "nota": "Ref. BOE-A-2018-3760 (vigencia 2018-03-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Agrupaciones de Secretaría.",
+          "nota": "Ref. BOE-A-2018-3760 (vigencia 2018-03-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Exenciones.",
+          "nota": "Ref. BOE-A-2018-3760 (vigencia 2018-03-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Intervención.",
+          "nota": "Ref. BOE-A-2018-3760 (vigencia 2018-03-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Agrupaciones de Intervención.",
+          "nota": "Ref. BOE-A-2018-3760 (vigencia 2018-03-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Clasificación de Intervenciones.",
+          "nota": "Ref. BOE-A-2018-3760 (vigencia 2018-03-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Tesorería.",
+          "nota": "Ref. BOE-A-2018-3760 (vigencia 2018-03-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Puestos de colaboración.",
+          "nota": "Ref. BOE-A-2018-3760 (vigencia 2018-03-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Servicios de asistencia.",
+          "nota": "Ref. BOE-A-2018-3760 (vigencia 2018-03-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Subescalas y categorías.",
+          "nota": "Ref. BOE-A-2018-3760 (vigencia 2018-03-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Titulación.",
+          "nota": "Ref. BOE-A-2018-3760 (vigencia 2018-03-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Ingreso y selección.",
+          "nota": "Ref. BOE-A-2018-3760 (vigencia 2018-03-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Acceso a categoría superior dentro de la misma subescala.",
+          "nota": "Ref. BOE-A-2018-3760 (vigencia 2018-03-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Promoción interna a otras subescalas.",
+          "nota": "Ref. BOE-A-2018-3760 (vigencia 2018-03-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Primer destino.",
+          "nota": "Ref. BOE-A-2018-3760 (vigencia 2018-03-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Registro integrado.",
+          "nota": "Ref. BOE-A-2018-3760 (vigencia 2018-03-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Desempeño del puesto de Secretaría.",
+          "nota": "Ref. BOE-A-2018-3760 (vigencia 2018-03-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-25",
+          "titulo": "Artículo 25. Desempeño del puesto de Intervención.",
+          "nota": "Ref. BOE-A-2018-3760 (vigencia 2018-03-18)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false
+    },
+    "BOE-A-2018-3171": {
+      "idBoe": "BOE-A-2018-3171",
+      "titulo": "Ley 1/2018, de 6 de marzo, por la que se adoptan medidas urgentes para paliar los efectos producidos por la sequía en determinadas cuencas hidrográficas y se modifica el texto refundido de la Ley de Aguas, aprobado por Real Decreto Legislativo 1/2001, de 20 de julio.",
+      "rango": "Ley",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20180306",
+      "fechaPublicacion": "20180307",
+      "fechaActualizacionBoe": "20251220T105214Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20180307",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/l/2018/03/06/1",
+      "indiceScript": "leyes/BOE-A-2018-3171/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 11,
+      "totalBloques": 1,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 11,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto y finalidad.",
+          "nota": "Ref. BOE-A-2018-3171 (vigencia 2018-03-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Exención de las exacciones relativas a la disponibilidad de agua.",
+          "nota": "Ref. BOE-A-2018-3171 (vigencia 2018-03-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Medidas laborales y de Seguridad Social.",
+          "nota": "Ref. BOE-A-2018-3171 (vigencia 2018-03-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Reducciones fiscales especiales para las actividades agrarias.",
+          "nota": "Ref. BOE-A-2018-3171 (vigencia 2018-03-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Actuaciones en relación con la Política Agrícola Común (PAC) y la financiación de avales.",
+          "nota": "Ref. BOE-A-2018-3171 (vigencia 2018-03-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Dotación al Plan de Seguros Agrarios Combinados.",
+          "nota": "Ref. BOE-A-2018-3171 (vigencia 2018-03-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Exención del Impuesto sobre Bienes Inmuebles de naturaleza rústica.",
+          "nota": "Ref. BOE-A-2018-3171 (vigencia 2018-03-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Préstamos de mediación del ICO.",
+          "nota": "Ref. BOE-A-2018-3171 (vigencia 2018-03-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Fondo Extraordinario de lucha contra la sequía.",
+          "nota": "Ref. BOE-A-2018-3171 (vigencia 2018-03-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Modificación del texto refundido de la Ley de Aguas, aprobado por Real Decreto Legislativo 1/2001, de 20 de julio.",
+          "nota": "Ref. BOE-A-2018-3171 (vigencia 2018-03-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Régimen de contratación.",
+          "nota": "Ref. BOE-A-2018-3171 (vigencia 2018-03-07)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false
+    },
+    "BOE-A-2018-2831": {
+      "idBoe": "BOE-A-2018-2831",
+      "titulo": "Real Decreto 75/2018, de 19 de febrero, por el que se establece la relación de componentes básicos de costes y las fórmulas tipo generales de revisión de precios de los contratos de transporte regular de viajeros por carretera.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20180219",
+      "fechaPublicacion": "20180301",
+      "fechaActualizacionBoe": "20251220T105212Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20180302",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2018/02/19/75",
+      "indiceScript": "leyes/BOE-A-2018-2831/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 4,
+      "totalBloques": 1,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 4,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Ámbito de aplicación.",
+          "nota": "Ref. BOE-A-2018-2831 (vigencia 2018-03-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Relación de componentes básicos de costes a incluir en las fórmulas de revisión de precios de los contratos de transporte regular de viajeros por carretera.",
+          "nota": "Ref. BOE-A-2018-2831 (vigencia 2018-03-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Aprobación de las fórmulas-tipo para la revisión de precios en los contratos de transporte regular de viajeros por carretera.",
+          "nota": "Ref. BOE-A-2018-2831 (vigencia 2018-03-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Fijación y aplicación del factor de eficiencia.",
+          "nota": "Ref. BOE-A-2018-2831 (vigencia 2018-03-02)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false
+    },
+    "BOE-A-2018-2693": {
+      "idBoe": "BOE-A-2018-2693",
+      "titulo": "Real Decreto 85/2018, de 23 de febrero, por el que se regulan los productos cosméticos.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20180223",
+      "fechaPublicacion": "20180227",
+      "fechaActualizacionBoe": "20251220T105207Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20180228",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2018/02/23/85",
+      "indiceScript": "leyes/BOE-A-2018-2693/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 28,
+      "totalBloques": 7,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 28,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2018-2693 (vigencia 2018-02-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Definiciones.",
+          "nota": "Ref. BOE-A-2018-2693 (vigencia 2018-02-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Ámbito de aplicación.",
+          "nota": "Ref. BOE-A-2018-2693 (vigencia 2018-02-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Condiciones generales.",
+          "nota": "Ref. BOE-A-2018-2693 (vigencia 2018-02-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Autoridades competentes.",
+          "nota": "Ref. BOE-A-2018-2693 (vigencia 2018-02-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Lengua del etiquetado y del expediente de información.",
+          "nota": "Ref. BOE-A-2018-2693 (vigencia 2018-02-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Etiquetado de los productos cosméticos que se presenten sin envase previo o se envasen en el lugar de venta.",
+          "nota": "Ref. BOE-A-2018-2693 (vigencia 2018-02-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Comunicación y transmisión de información en caso de riesgos para la salud humana.",
+          "nota": "Ref. BOE-A-2018-2693 (vigencia 2018-02-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Comunicación de efectos graves no deseados por las personas responsables y los distribuidores.",
+          "nota": "Ref. BOE-A-2018-2693 (vigencia 2018-02-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Comunicación de efectos graves no deseados por los profesionales sanitarios.",
+          "nota": "Ref. BOE-A-2018-2693 (vigencia 2018-02-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Transmisión de información sobre efectos graves no deseados.",
+          "nota": "Ref. BOE-A-2018-2693 (vigencia 2018-02-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Actividades de control del mercado.",
+          "nota": "Ref. BOE-A-2018-2693 (vigencia 2018-02-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Adopción de medidas de protección de la salud.",
+          "nota": "Ref. BOE-A-2018-2693 (vigencia 2018-02-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Red de alerta nacional de productos cosméticos.",
+          "nota": "Ref. BOE-A-2018-2693 (vigencia 2018-02-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Certificados de conformidad de buenas prácticas de fabricación.",
+          "nota": "Ref. BOE-A-2018-2693 (vigencia 2018-02-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Sistema Español de Cosmetovigilancia.",
+          "nota": "Ref. BOE-A-2018-2693 (vigencia 2018-02-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Requisitos para realizar actividades de fabricación e importación.",
+          "nota": "Ref. BOE-A-2018-2693 (vigencia 2018-02-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Declaración responsable de actividades de fabricación e importación de productos cosméticos.",
+          "nota": "Ref. BOE-A-2018-2693 (vigencia 2018-02-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Contenido de la declaración responsable.",
+          "nota": "Ref. BOE-A-2018-2693 (vigencia 2018-02-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Presentación y efectos de la declaración responsable.",
+          "nota": "Ref. BOE-A-2018-2693 (vigencia 2018-02-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Comprobación documental de la declaración responsable.",
+          "nota": "Ref. BOE-A-2018-2693 (vigencia 2018-02-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Actuaciones inspectoras de comprobación de la declaración responsable.",
+          "nota": "Ref. BOE-A-2018-2693 (vigencia 2018-02-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Incumplimiento sobrevenido de la declaración responsable.",
+          "nota": "Ref. BOE-A-2018-2693 (vigencia 2018-02-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Información a las comunidades autónomas.",
+          "nota": "Ref. BOE-A-2018-2693 (vigencia 2018-02-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-25",
+          "titulo": "Artículo 25. Registro de empresas fabricantes e importadoras de productos cosméticos.",
+          "nota": "Ref. BOE-A-2018-2693 (vigencia 2018-02-28)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false
+    },
+    "BOE-A-2018-1831": {
+      "idBoe": "BOE-A-2018-1831",
+      "titulo": "Real Decreto 61/2018, de 9 de febrero, por el que se crea y regula el Consejo Superior del Deporte Militar.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20180209",
+      "fechaPublicacion": "20180210",
+      "fechaActualizacionBoe": "20251220T105205Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20180302",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2018/02/09/61",
+      "indiceScript": "leyes/BOE-A-2018-1831/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 14,
+      "totalBloques": 1,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 14,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Creación.",
+          "nota": "Ref. BOE-A-2018-1831 (vigencia 2018-03-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Funciones.",
+          "nota": "Ref. BOE-A-2018-1831 (vigencia 2018-03-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Órganos rectores.",
+          "nota": "Ref. BOE-A-2018-1831 (vigencia 2018-03-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Del Presidente del Consejo.",
+          "nota": "Ref. BOE-A-2018-1831 (vigencia 2018-03-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Del Vicepresidente del Consejo.",
+          "nota": "Ref. BOE-A-2018-1831 (vigencia 2018-03-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Del Secretario General del Consejo.",
+          "nota": "Ref. BOE-A-2018-1831 (vigencia 2018-03-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Composición del Pleno del Consejo.",
+          "nota": "Ref. BOE-A-2018-1831 (vigencia 2018-03-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Funcionamiento del Pleno del Consejo.",
+          "nota": "Ref. BOE-A-2018-1831 (vigencia 2018-03-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Funciones del Pleno del Consejo.",
+          "nota": "Ref. BOE-A-2018-1831 (vigencia 2018-03-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Composición y competencias de la Comisión Permanente.",
+          "nota": "Ref. BOE-A-2018-1831 (vigencia 2018-03-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. De la Secretaría General del Consejo.",
+          "nota": "Ref. BOE-A-2018-1831 (vigencia 2018-03-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. De la Delegación Española ante el Consejo Internacional del Deporte Militar (CISM).",
+          "nota": "Ref. BOE-A-2018-1831 (vigencia 2018-03-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. De las Juntas Centrales de Educación Física y Deportes.",
+          "nota": "Ref. BOE-A-2018-1831 (vigencia 2018-03-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Titulaciones y requisitos profesionales de determinados miembros del CSDM.",
+          "nota": "Ref. BOE-A-2018-1831 (vigencia 2018-03-02)",
           "derogado": false
         }
       ],

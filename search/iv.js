@@ -691,6 +691,24 @@ window.BOE_SEARCH_SHARDS["iv"] = {
       "title1",
       "art-14-bis",
       "Artículo 14 bis. Gastos subvencionables."
+    ],
+    [
+      "BOE-A-2018-9463",
+      "title4",
+      "art-14",
+      "Artículo 14. Registro de precios de mercado de las cana"
+    ],
+    [
+      "BOE-A-2018-9463",
+      "title4",
+      "art-15",
+      "Artículo 15. Registro de precios de mercado de bovino v"
+    ],
+    [
+      "BOE-A-2018-9463",
+      "title4",
+      "art-16",
+      "Artículo 16. Registro de precios de mercado de canales "
     ]
   ],
   "ive": [

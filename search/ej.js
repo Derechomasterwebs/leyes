@@ -3559,6 +3559,30 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title2",
       "art-7",
       "Artículo 7. Comité Técnico de Estabilidad Financiera."
+    ],
+    [
+      "BOE-A-2018-14804",
+      "title3",
+      "art-11",
+      "Artículo 11. Comunicación de operaciones en pozos."
+    ],
+    [
+      "BOE-A-2018-12131",
+      "title2",
+      "articulo-segundo-modificacion-de-la-ley-10-2010-de-28-de-abr",
+      "Artículo segundo. Modificación de la Ley 10/2010, de 28"
+    ],
+    [
+      "BOE-A-2018-3760",
+      "title2",
+      "art-10",
+      "Artículo 10. Exenciones."
+    ],
+    [
+      "BOE-A-2018-3760",
+      "title2",
+      "art-16",
+      "Artículo 16. Servicios de asistencia."
     ]
   ],
   "ejercera": [
@@ -11353,6 +11377,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title3",
       "art-13",
       "Artículo 13. El Mando Conjunto del Ciberespacio."
+    ],
+    [
+      "BOE-A-2018-17769",
+      "title3",
+      "articulo-cuarto-modificacion-del-texto-refundido-de-la-ley-g",
+      "Artículo cuarto. Modificación del texto refundido de la"
     ]
   ],
   "ejecutar": [
@@ -20439,6 +20469,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title5",
       "articulo-decimo-modificacion-de-la-ley-37-1992-de-28-de-dici",
       "Artículo décimo. Modificación de la Ley 37/1992, de 28 "
+    ],
+    [
+      "BOE-A-2018-17992",
+      "title1",
+      "art-6",
+      "Artículo 6. Actualización de las bases mínimas y otros "
     ]
   ],
   "ejercitarse": [
@@ -21451,6 +21487,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title5",
       "art-27",
       "Artículo 27. Información sobre el ejercicio de opciones"
+    ],
+    [
+      "BOE-A-2018-4957",
+      "title3",
+      "art-16",
+      "Artículo 16. Votación."
     ]
   ],
   "ejercerlos": [
@@ -21629,6 +21671,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title13",
       "art-141",
       "Artículo 141. Régimen aplicable a los profesionales de "
+    ],
+    [
+      "BOE-A-2018-4957",
+      "title2",
+      "art-2",
+      "Artículo 2. Naturaleza de los Colegios."
     ]
   ],
   "ejecutarse": [
@@ -22207,6 +22255,18 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title2",
       "art-31",
       "Artículo 31. Modificación de la resolución de concesión"
+    ],
+    [
+      "BOE-A-2018-17769",
+      "title3",
+      "articulo-cuarto-modificacion-del-texto-refundido-de-la-ley-g",
+      "Artículo cuarto. Modificación del texto refundido de la"
+    ],
+    [
+      "BOE-A-2018-9030",
+      "title5",
+      "art-15",
+      "Artículo 15. Funciones del Ordenador General de Pagos."
     ]
   ],
   "ejecutivos": [
@@ -25407,6 +25467,30 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title1",
       "art-7",
       "Artículo 7. Evaluación y calificación de pruebas de cer"
+    ],
+    [
+      "BOE-A-2018-17769",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-17-2001-de-7-de-dici",
+      "Artículo primero. Modificación de la Ley 17/2001, de 7 "
+    ],
+    [
+      "BOE-A-2018-17769",
+      "title2",
+      "articulo-segundo-modificacion-de-la-ley-38-2015-de-29-de-sep",
+      "Artículo segundo. Modificación de la Ley 38/2015, de 29"
+    ],
+    [
+      "BOE-A-2018-17769",
+      "title3",
+      "articulo-cuarto-modificacion-del-texto-refundido-de-la-ley-g",
+      "Artículo cuarto. Modificación del texto refundido de la"
+    ],
+    [
+      "BOE-A-2018-16674",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-21-2013-de-9-de-diciem",
+      "Artículo único. Modificación de la Ley 21/2013, de 9 de"
     ]
   ],
   "ejemplares": [
@@ -27553,6 +27637,24 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title4",
       "art-10",
       "Artículo 10. Medidas de gestión."
+    ],
+    [
+      "BOE-A-2018-12131",
+      "title1",
+      "articulo-primero-modificacion-del-texto-refundido-de-la-ley-",
+      "Artículo primero. Modificación del texto refundido de l"
+    ],
+    [
+      "BOE-A-2018-9030",
+      "title6",
+      "art-27",
+      "Artículo 27. Colaboración en la gestión financiera."
+    ],
+    [
+      "BOE-A-2018-3760",
+      "title3",
+      "art-50",
+      "Artículo 50. Acumulaciones."
     ]
   ],
   "ejecuten": [
@@ -30163,6 +30265,48 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title4",
       "art-33",
       "Artículo 33. Pago de la ayuda a los beneficiarios."
+    ],
+    [
+      "BOE-A-2018-16036",
+      "title4",
+      "art-43",
+      "Artículo 43. Notificación y rectificación de operacione"
+    ],
+    [
+      "BOE-A-2018-16036",
+      "title4",
+      "art-44",
+      "Artículo 44. Prueba de la autenticación y ejecución de "
+    ],
+    [
+      "BOE-A-2018-16036",
+      "title4",
+      "art-59",
+      "Artículo 59. Identificadores únicos incorrectos."
+    ],
+    [
+      "BOE-A-2018-16036",
+      "title4",
+      "art-60",
+      "Artículo 60. Responsabilidad del proveedor de servicios"
+    ],
+    [
+      "BOE-A-2018-16036",
+      "title4",
+      "art-61",
+      "Artículo 61. Responsabilidad del proveedor de servicios"
+    ],
+    [
+      "BOE-A-2018-12131",
+      "title2",
+      "articulo-segundo-modificacion-de-la-ley-10-2010-de-28-de-abr",
+      "Artículo segundo. Modificación de la Ley 10/2010, de 28"
+    ],
+    [
+      "BOE-A-2018-5616",
+      "title7",
+      "art-64",
+      "Artículo 64. Anotación y cancelación de las sanciones."
     ]
   ],
   "ejecutara": [
@@ -30663,6 +30807,18 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title4",
       "art-17",
       "Artículo 17. Factor de Insularidad."
+    ],
+    [
+      "BOE-A-2018-11141",
+      "title1",
+      "art-8",
+      "Artículo 8. La Comisión Permanente."
+    ],
+    [
+      "BOE-A-2018-3760",
+      "title5",
+      "art-64",
+      "Artículo 64. Sanciones."
     ]
   ],
   "ejecutarla": [
@@ -30901,6 +31057,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title1",
       "art-3",
       "Artículo 3. Exenciones."
+    ],
+    [
+      "BOE-A-2018-17769",
+      "title2",
+      "articulo-segundo-modificacion-de-la-ley-38-2015-de-29-de-sep",
+      "Artículo segundo. Modificación de la Ley 38/2015, de 29"
     ]
   ],
   "ejecutase": [
@@ -31373,6 +31535,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title4",
       "art-11",
       "Artículo 11. Reparación de ecosistemas dañados."
+    ],
+    [
+      "BOE-A-2018-4957",
+      "title3",
+      "art-49",
+      "Artículo 49. Ejecución y efectos de las sanciones."
     ]
   ],
   "ejecutarlas": [
@@ -32121,6 +32289,48 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title4",
       "art-34",
       "Artículo 34. Sanciones."
+    ],
+    [
+      "BOE-A-2018-17769",
+      "title3",
+      "articulo-cuarto-modificacion-del-texto-refundido-de-la-ley-g",
+      "Artículo cuarto. Modificación del texto refundido de la"
+    ],
+    [
+      "BOE-A-2018-16036",
+      "title4",
+      "art-45",
+      "Artículo 45. Responsabilidad del proveedor de servicios"
+    ],
+    [
+      "BOE-A-2018-16036",
+      "title4",
+      "art-48",
+      "Artículo 48. Devoluciones por operaciones de pago inici"
+    ],
+    [
+      "BOE-A-2018-16036",
+      "title4",
+      "art-52",
+      "Artículo 52. Irrevocabilidad de una orden de pago."
+    ],
+    [
+      "BOE-A-2018-16036",
+      "title4",
+      "art-59",
+      "Artículo 59. Identificadores únicos incorrectos."
+    ],
+    [
+      "BOE-A-2018-16036",
+      "title4",
+      "art-60",
+      "Artículo 60. Responsabilidad del proveedor de servicios"
+    ],
+    [
+      "BOE-A-2018-14804",
+      "title2",
+      "art-4",
+      "Artículo 4. Garantía de responsabilidad medioambiental."
     ]
   ],
   "ejerciendolos": [
@@ -32707,6 +32917,24 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title4",
       "art-15",
       "Artículo 15. Solicitud de aplazamiento extraordinario d"
+    ],
+    [
+      "BOE-A-2018-17769",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-17-2001-de-7-de-dici",
+      "Artículo primero. Modificación de la Ley 17/2001, de 7 "
+    ],
+    [
+      "BOE-A-2018-17769",
+      "title3",
+      "articulo-cuarto-modificacion-del-texto-refundido-de-la-ley-g",
+      "Artículo cuarto. Modificación del texto refundido de la"
+    ],
+    [
+      "BOE-A-2018-16674",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-21-2013-de-9-de-diciem",
+      "Artículo único. Modificación de la Ley 21/2013, de 9 de"
     ]
   ],
   "ejercitadas": [
@@ -33741,6 +33969,18 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title1",
       "articulo-tercero-modificacion-del-texto-refundido-de-la-ley-",
       "Artículo tercero. Modificación del Texto Refundido de l"
+    ],
+    [
+      "BOE-A-2018-17992",
+      "title1",
+      "art-6",
+      "Artículo 6. Actualización de las bases mínimas y otros "
+    ],
+    [
+      "BOE-A-2018-17769",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-17-2001-de-7-de-dici",
+      "Artículo primero. Modificación de la Ley 17/2001, de 7 "
     ]
   ],
   "ejercerlo": [
@@ -33835,6 +34075,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title1",
       "art-5",
       "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2018-16674",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-21-2013-de-9-de-diciem",
+      "Artículo único. Modificación de la Ley 21/2013, de 9 de"
     ]
   ],
   "ejecutoria": [
@@ -34573,6 +34819,36 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title13",
       "art-140",
       "Artículo 140. Régimen aplicable a los colegiados no eje"
+    ],
+    [
+      "BOE-A-2018-5616",
+      "title3",
+      "art-10",
+      "Artículo 10. Pérdida de la condición de colegiado."
+    ],
+    [
+      "BOE-A-2018-5616",
+      "title4",
+      "art-35",
+      "Artículo 35. Cargos electivos y derecho de sufragio act"
+    ],
+    [
+      "BOE-A-2018-4957",
+      "title3",
+      "art-7",
+      "Artículo 7. Enumeración."
+    ],
+    [
+      "BOE-A-2018-4957",
+      "title3",
+      "art-26",
+      "Artículo 26. Derechos."
+    ],
+    [
+      "BOE-A-2018-4957",
+      "title3",
+      "art-41",
+      "Artículo 41. Contribución de los arquitectos."
     ]
   ],
   "ejerciente": [
@@ -36739,6 +37015,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title4",
       "art-13",
       "Artículo 13. Iniciativas para la promoción de la educac"
+    ],
+    [
+      "BOE-A-2018-6651",
+      "title2",
+      "art-4",
+      "Artículo 4. Medidas para reducir el consumo de bolsas d"
     ]
   ],
   "ejercerian": [
@@ -36999,6 +37281,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title8",
       "articulo-decimosexto-modificacion-del-texto-refundido-de-la-",
       "Artículo decimosexto. Modificación del texto refundido "
+    ],
+    [
+      "BOE-A-2018-16036",
+      "title4",
+      "art-44",
+      "Artículo 44. Prueba de la autenticación y ejecución de "
     ]
   ],
   "ejercitarla": [
@@ -37759,6 +38047,30 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title4",
       "art-20",
       "Artículo 20. El Apoyo a la Fuerza."
+    ],
+    [
+      "BOE-A-2018-1831",
+      "title1",
+      "art-2",
+      "Artículo 2. Funciones."
+    ],
+    [
+      "BOE-A-2018-1831",
+      "title1",
+      "art-7",
+      "Artículo 7. Composición del Pleno del Consejo."
+    ],
+    [
+      "BOE-A-2018-1831",
+      "title1",
+      "art-11",
+      "Artículo 11. De la Secretaría General del Consejo."
+    ],
+    [
+      "BOE-A-2018-1831",
+      "title1",
+      "art-14",
+      "Artículo 14. Titulaciones y requisitos profesionales de"
     ]
   ],
   "ejercieren": [
@@ -38855,6 +39167,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title4",
       "art-20",
       "Artículo 20. El Apoyo a la Fuerza."
+    ],
+    [
+      "BOE-A-2018-1831",
+      "title1",
+      "art-6",
+      "Artículo 6. Del Secretario General del Consejo."
     ]
   ],
   "ejido": [
@@ -39025,6 +39343,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title1",
       "articulo-primero",
       "Artículo primero."
+    ],
+    [
+      "BOE-A-2018-4957",
+      "title3",
+      "art-49",
+      "Artículo 49. Ejecución y efectos de las sanciones."
     ]
   ],
   "ejecutarlos": [

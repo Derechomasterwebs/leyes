@@ -299,6 +299,12 @@ window.BOE_SEARCH_SHARDS["hf"] = {
       "title1",
       "art-3",
       "Artículo 3. Régimen Jurídico aplicable."
+    ],
+    [
+      "BOE-A-2018-3171",
+      "title1",
+      "art-4",
+      "Artículo 4. Reducciones fiscales especiales para las ac"
     ]
   ]
 };

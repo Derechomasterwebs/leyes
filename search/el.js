@@ -6575,6 +6575,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title10",
       "art-141",
       "Artículo 141. Jubilación voluntaria y anticipada."
+    ],
+    [
+      "BOE-A-2018-1831",
+      "title1",
+      "art-2",
+      "Artículo 2. Funciones."
     ]
   ],
   "elaboracion": [
@@ -19129,6 +19135,18 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title1",
       "art-8",
       "Artículo 8. Protección radiológica de las personas en c"
+    ],
+    [
+      "BOE-A-2018-12257",
+      "title4",
+      "art-17",
+      "Artículo 17. Normas técnicas."
+    ],
+    [
+      "BOE-A-2018-8503",
+      "title1",
+      "art-1",
+      "Artículo 1. Ámbito de aplicación."
     ]
   ],
   "elaborada": [
@@ -19815,6 +19833,18 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title2",
       "art-1-2",
       "Artículo 1. Vehículos subvencionables."
+    ],
+    [
+      "BOE-A-2018-9466",
+      "title4",
+      "art-9",
+      "Artículo 9. Seguimiento de los efectos de la contaminac"
+    ],
+    [
+      "BOE-A-2018-7512",
+      "title2",
+      "art-10",
+      "Artículo 10. Documentación que se acompaña a las solici"
     ]
   ],
   "electronicas": [
@@ -24891,6 +24921,18 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title2",
       "art-28",
       "Artículo 28. Régimen en materia de gobierno corporativo"
+    ],
+    [
+      "BOE-A-2018-2693",
+      "title6",
+      "art-18",
+      "Artículo 18. Declaración responsable de actividades de "
+    ],
+    [
+      "BOE-A-2018-2693",
+      "title6",
+      "art-26",
+      "Artículo 26. Oficinas de farmacia que elaboren producto"
     ]
   ],
   "elegir": [
@@ -26535,6 +26577,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title3",
       "art-10",
       "Artículo 10. Académicos Extranjeros."
+    ],
+    [
+      "BOE-A-2018-8577",
+      "title1",
+      "articulo-unico",
+      "Artículo único."
     ]
   ],
   "electorales": [
@@ -31733,6 +31781,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title3",
       "art-5",
       "Artículo 5. Pérdida de la condición de vocal."
+    ],
+    [
+      "BOE-A-2018-4957",
+      "title3",
+      "art-16",
+      "Artículo 16. Votación."
     ]
   ],
   "elige": [
@@ -32337,6 +32391,24 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title11",
       "art-79",
       "Artículo 79. Elección del Decano y los demás miembros d"
+    ],
+    [
+      "BOE-A-2018-5616",
+      "title5",
+      "art-53",
+      "Artículo 53. Comunicaciones entre los Colegios y el Con"
+    ],
+    [
+      "BOE-A-2018-4957",
+      "title3",
+      "art-14",
+      "Artículo 14. Regulación."
+    ],
+    [
+      "BOE-A-2018-4957",
+      "title4",
+      "art-69",
+      "Artículo 69. Memoria anual."
     ]
   ],
   "electronicamente": [
@@ -33873,6 +33945,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title3",
       "art-11",
       "Artículo 11. El Mando de Operaciones."
+    ],
+    [
+      "BOE-A-2018-16674",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-21-2013-de-9-de-diciem",
+      "Artículo único. Modificación de la Ley 21/2013, de 9 de"
     ]
   ],
   "elevada": [
@@ -35321,6 +35399,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title1",
       "art-6",
       "Artículo 6. Programas de actuación."
+    ],
+    [
+      "BOE-A-2018-16036",
+      "title2",
+      "art-19",
+      "Artículo 19. Capital y fondos propios."
     ]
   ],
   "eligen": [
@@ -36821,6 +36905,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title4",
       "art-7",
       "Artículo 7. Publicidad de las subvenciones y ayudas púb"
+    ],
+    [
+      "BOE-A-2018-16674",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-21-2013-de-9-de-diciem",
+      "Artículo único. Modificación de la Ley 21/2013, de 9 de"
     ]
   ],
   "eleven": [
@@ -37937,6 +38027,18 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title8",
       "art-31",
       "Artículo 31. Comité Científico Asesor."
+    ],
+    [
+      "BOE-A-2018-16036",
+      "title4",
+      "art-34",
+      "Artículo 34. Ámbito de aplicación y excepciones."
+    ],
+    [
+      "BOE-A-2018-14804",
+      "title6",
+      "art-22",
+      "Artículo 22. Consultas tripartitas."
     ]
   ],
   "elevado": [
@@ -39161,6 +39263,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title3",
       "art-22",
       "Artículo 22. Derecho de acceso del interesado a sus dat"
+    ],
+    [
+      "BOE-A-2018-4748",
+      "title4",
+      "art-13",
+      "Artículo 13. Acceso a otros estudios."
     ]
   ],
   "electivos": [
@@ -39499,6 +39607,42 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title11",
       "art-100",
       "Artículo 100. Elección de sus miembros."
+    ],
+    [
+      "BOE-A-2018-5616",
+      "title3",
+      "art-13",
+      "Artículo 13. Derechos corporativos de los colegiados."
+    ],
+    [
+      "BOE-A-2018-5616",
+      "title4",
+      "art-35",
+      "Artículo 35. Cargos electivos y derecho de sufragio act"
+    ],
+    [
+      "BOE-A-2018-4957",
+      "title3",
+      "art-14",
+      "Artículo 14. Regulación."
+    ],
+    [
+      "BOE-A-2018-4957",
+      "title4",
+      "art-54",
+      "Artículo 54. La Asamblea General. Competencias."
+    ],
+    [
+      "BOE-A-2018-4957",
+      "title4",
+      "art-56",
+      "Artículo 56. El Pleno de Consejeros. Competencias y com"
+    ],
+    [
+      "BOE-A-2018-4957",
+      "title4",
+      "art-61",
+      "Artículo 61. Procedimiento electoral para la provisión "
     ]
   ],
   "elaborarlo": [
@@ -41903,6 +42047,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2018-5616",
+      "title5",
+      "art-53",
+      "Artículo 53. Comunicaciones entre los Colegios y el Con"
     ]
   ],
   "elegidas": [
@@ -42223,6 +42373,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2018-9466",
+      "title3",
+      "art-7",
+      "Artículo 7. Contenido mínimo del Programa nacional de c"
     ]
   ],
   "elevados": [
@@ -42857,6 +43013,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title5",
       "art-84",
       "Artículo 84. Reglas especiales en caso de detención."
+    ],
+    [
+      "BOE-A-2018-5616",
+      "title2",
+      "art-6",
+      "Artículo 6. Fines y funciones de los Colegios."
     ]
   ],
   "electas": [
@@ -47905,6 +48067,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title4",
       "art-16",
       "Artículo 16. Tecnologías admisibles en el SET."
+    ],
+    [
+      "BOE-A-2018-16674",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-21-2013-de-9-de-diciem",
+      "Artículo único. Modificación de la Ley 21/2013, de 9 de"
     ]
   ],
   "elevarle": [
@@ -48579,6 +48747,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title1",
       "art-7",
       "Artículo 7. Prórroga del mecanismo de apoyo para garant"
+    ],
+    [
+      "BOE-A-2018-16791",
+      "title1",
+      "art-5",
+      "Artículo 5. Obligaciones de los beneficiarios de ayudas"
     ]
   ],
   "elaboraciones": [
@@ -48703,6 +48877,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title3",
       "art-27",
       "Artículo 27. Acciones indebidamente acumuladas."
+    ],
+    [
+      "BOE-A-2018-7512",
+      "title2",
+      "art-12",
+      "Artículo 12. Criterios de selección de asistentes a los"
     ]
   ],
   "eludiendo": [
@@ -49111,6 +49291,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title1",
       "art-7",
       "Artículo 7. Prórroga del mecanismo de apoyo para garant"
+    ],
+    [
+      "BOE-A-2018-16791",
+      "title1",
+      "art-4",
+      "Artículo 4. Estatuto de Consumidores Electrointensivos."
     ]
   ],
   "electroquimico": [
@@ -49921,6 +50107,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title1",
       "articulo-tercero-modificacion-del-texto-refundido-de-la-ley-",
       "Artículo tercero. Modificación del Texto Refundido de l"
+    ],
+    [
+      "BOE-A-2018-16674",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-21-2013-de-9-de-diciem",
+      "Artículo único. Modificación de la Ley 21/2013, de 9 de"
     ]
   ],
   "eligio": [
@@ -50441,6 +50633,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title1",
       "art-3",
       "Artículo 3. Listado de especies alóctonas potencialment"
+    ],
+    [
+      "BOE-A-2018-9030",
+      "title4",
+      "art-12",
+      "Artículo 12. Movimientos financieros y operaciones de t"
     ]
   ],
   "ela": [
@@ -50895,6 +51093,14 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ]
+  ],
+  "elastico": [
+    [
+      "BOE-A-2018-12257",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ]
 };

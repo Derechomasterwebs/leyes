@@ -1761,6 +1761,36 @@ window.BOE_SEARCH_SHARDS["je"] = {
       "title1",
       "art-4",
       "Artículo 4. Régimen de suplencias."
+    ],
+    [
+      "BOE-A-2018-13185",
+      "title1",
+      "art-4",
+      "Artículo 4. Composición y funciones del Pleno."
+    ],
+    [
+      "BOE-A-2018-13185",
+      "title1",
+      "art-5",
+      "Artículo 5. Composición y funciones de la Comisión Perm"
+    ],
+    [
+      "BOE-A-2018-12131",
+      "title2",
+      "articulo-segundo-modificacion-de-la-ley-10-2010-de-28-de-abr",
+      "Artículo segundo. Modificación de la Ley 10/2010, de 28"
+    ],
+    [
+      "BOE-A-2018-10654",
+      "title1",
+      "art-2",
+      "Artículo 2. Composición."
+    ],
+    [
+      "BOE-A-2018-6651",
+      "title2",
+      "art-6",
+      "Artículo 6. Campañas de sensibilización e información."
     ]
   ],
   "jerarquica": [
@@ -2213,6 +2243,12 @@ window.BOE_SEARCH_SHARDS["je"] = {
       "title2",
       "art-8",
       "Artículo 8. Dependencia."
+    ],
+    [
+      "BOE-A-2018-3760",
+      "title2",
+      "art-15",
+      "Artículo 15. Puestos de colaboración."
     ]
   ],
   "jerarquicamente": [
@@ -2569,6 +2605,30 @@ window.BOE_SEARCH_SHARDS["je"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2018-16674",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-21-2013-de-9-de-diciem",
+      "Artículo único. Modificación de la Ley 21/2013, de 9 de"
+    ],
+    [
+      "BOE-A-2018-16036",
+      "title5",
+      "art-72",
+      "Artículo 72. Infracciones de las Administraciones públi"
+    ],
+    [
+      "BOE-A-2018-12257",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2018-1831",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación."
     ]
   ],
   "jerarquico": [
@@ -6149,6 +6209,14 @@ window.BOE_SEARCH_SHARDS["je"] = {
       "title5",
       "art-18",
       "Artículo 18. Análisis de riesgos por los operadores 5G."
+    ]
+  ],
+  "jerarquizaran": [
+    [
+      "BOE-A-2018-16674",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-21-2013-de-9-de-diciem",
+      "Artículo único. Modificación de la Ley 21/2013, de 9 de"
     ]
   ]
 };

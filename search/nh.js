@@ -19,6 +19,12 @@ window.BOE_SEARCH_SHARDS["nh"] = {
       "title1",
       "art-7",
       "Artículo 7. Sistema informatizado ECOGAN."
+    ],
+    [
+      "BOE-A-2018-9466",
+      "title1",
+      "art-1",
+      "Artículo 1. Finalidad y objeto."
     ]
   ],
   "nhj": [

@@ -1685,6 +1685,12 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title1",
       "art-8",
       "Artículo 8. Mataderos de bajo riesgo."
+    ],
+    [
+      "BOE-A-2018-17769",
+      "title2",
+      "articulo-segundo-modificacion-de-la-ley-38-2015-de-29-de-sep",
+      "Artículo segundo. Modificación de la Ley 38/2015, de 29"
     ]
   ],
   "ruct": [
@@ -2031,6 +2037,18 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title2",
       "art-3",
       "Artículo 3. Composición y funcionamiento del Consejo."
+    ],
+    [
+      "BOE-A-2018-4957",
+      "title3",
+      "art-9",
+      "Artículo 9. La Asamblea General de los Colegiados."
+    ],
+    [
+      "BOE-A-2018-4957",
+      "title4",
+      "art-54",
+      "Artículo 54. La Asamblea General. Competencias."
     ]
   ],
   "rubrica": [
@@ -4049,6 +4067,12 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title3",
       "art-5",
       "Artículo 5. Exención del Impuesto sobre Bienes Inmueble"
+    ],
+    [
+      "BOE-A-2018-3171",
+      "title1",
+      "art-7",
+      "Artículo 7. Exención del Impuesto sobre Bienes Inmueble"
     ]
   ],
   "rusticos": [
@@ -5375,6 +5399,12 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title4",
       "art-24",
       "Artículo 24. Coordinación con otros instrumentos de car"
+    ],
+    [
+      "BOE-A-2018-16674",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-21-2013-de-9-de-diciem",
+      "Artículo único. Modificación de la Ley 21/2013, de 9 de"
     ]
   ],
   "rumores": [
@@ -5616,6 +5646,12 @@ window.BOE_SEARCH_SHARDS["ru"] = {
     ],
     [
       "BOE-A-2019-10359",
+      "title4",
+      "art-11",
+      "Artículo 11. Otros umbrales indicativos."
+    ],
+    [
+      "BOE-A-2018-10941",
       "title4",
       "art-11",
       "Artículo 11. Otros umbrales indicativos."
@@ -5865,6 +5901,12 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title3",
       "art-6",
       "Artículo 6. Alojamiento a bordo de los buques pesqueros"
+    ],
+    [
+      "BOE-A-2018-16674",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-21-2013-de-9-de-diciem",
+      "Artículo único. Modificación de la Ley 21/2013, de 9 de"
     ]
   ],
   "rumania": [
@@ -6317,6 +6359,12 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title2",
       "art-8",
       "Artículo 8. Resultado de los reconocimientos médicos de"
+    ],
+    [
+      "BOE-A-2018-14804",
+      "title3",
+      "art-11",
+      "Artículo 11. Comunicación de operaciones en pozos."
     ]
   ],
   "rutinarios": [
@@ -7015,6 +7063,14 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title1",
       "art-12",
       "Artículo 12. Criterios de valoración."
+    ]
+  ],
+  "rumbos": [
+    [
+      "BOE-A-2018-14747",
+      "title1",
+      "articulo-unico-consideracion-como-genero-prohibido-de-determ",
+      "Artículo único. Consideración como género prohibido de "
     ]
   ]
 };

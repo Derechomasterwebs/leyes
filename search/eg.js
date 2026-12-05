@@ -41,6 +41,12 @@ window.BOE_SEARCH_SHARDS["eg"] = {
       "title7",
       "art-48-bis",
       "Artículo 48 bis. Cooperación internacional."
+    ],
+    [
+      "BOE-A-2018-12131",
+      "title2",
+      "articulo-segundo-modificacion-de-la-ley-10-2010-de-28-de-abr",
+      "Artículo segundo. Modificación de la Ley 10/2010, de 28"
     ]
   ],
   "egresadas": [

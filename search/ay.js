@@ -3207,6 +3207,12 @@ window.BOE_SEARCH_SHARDS["ay"] = {
       "title4",
       "art-11",
       "Artículo 11. Reparación de ecosistemas dañados."
+    ],
+    [
+      "BOE-A-2018-16041",
+      "title4",
+      "art-14",
+      "Artículo 14. Evaluación inicial del emplazamiento."
     ]
   ],
   "ayuntamiento": [
@@ -4375,6 +4381,12 @@ window.BOE_SEARCH_SHARDS["ay"] = {
       "title4",
       "art-25",
       "Artículo 25. Equipo de inspección nacional."
+    ],
+    [
+      "BOE-A-2018-17992",
+      "title1",
+      "art-5",
+      "Artículo 5. Cotización en el Sistema Especial para Trab"
     ]
   ],
   "ayudarse": [

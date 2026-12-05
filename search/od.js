@@ -103,6 +103,12 @@ window.BOE_SEARCH_SHARDS["od"] = {
       "title7",
       "articulo-veintiocho",
       "Artículo veintiocho."
+    ],
+    [
+      "BOE-A-2018-2693",
+      "title3",
+      "art-10",
+      "Artículo 10. Comunicación de efectos graves no deseados"
     ]
   ],
   "odio": [
@@ -539,6 +545,12 @@ window.BOE_SEARCH_SHARDS["od"] = {
       "title1",
       "art-2",
       "Artículo 2. Instalaciones de transporte incluidas en el"
+    ],
+    [
+      "BOE-A-2018-6998",
+      "title1",
+      "articulo-segundo-modificacion-del-real-decreto-1434-2002-de-",
+      "Artículo segundo. Modificación del Real Decreto 1434/20"
     ]
   ],
   "odorizantes": [

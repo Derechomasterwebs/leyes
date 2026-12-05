@@ -1117,6 +1117,24 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title1",
       "art-4",
       "Artículo 4. Unidades docentes."
+    ],
+    [
+      "BOE-A-2018-4753",
+      "title3",
+      "art-7",
+      "Artículo 7. Régimen de funcionamiento del Consejo Recto"
+    ],
+    [
+      "BOE-A-2018-4753",
+      "title3",
+      "art-10",
+      "Artículo 10. Composición."
+    ],
+    [
+      "BOE-A-2018-4753",
+      "title3",
+      "art-12",
+      "Artículo 12. Régimen de funcionamiento."
     ]
   ],
   "roles": [
@@ -2783,6 +2801,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title5",
       "art-25",
       "Artículo 25. Separación mínima entre vehículos y aerona"
+    ],
+    [
+      "BOE-A-2018-9466",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "rogado": [
@@ -3413,6 +3437,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title6",
       "art-78",
       "Artículo 78. Tasa por homologación de centros, certific"
+    ],
+    [
+      "BOE-A-2018-17769",
+      "title2",
+      "articulo-segundo-modificacion-de-la-ley-38-2015-de-29-de-sep",
+      "Artículo segundo. Modificación de la Ley 38/2015, de 29"
     ]
   ],
   "rodado": [
@@ -4751,6 +4781,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
     [
       "BOE-A-1998-6697",
       "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2018-16041",
+      "title2",
       "art-3",
       "Artículo 3. Definiciones."
     ]

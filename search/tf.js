@@ -31,6 +31,12 @@ window.BOE_SEARCH_SHARDS["tf"] = {
       "title4",
       "art-33",
       "Artículo 33. Canon de almacenamiento de GNL."
+    ],
+    [
+      "BOE-A-2018-6998",
+      "title1",
+      "articulo-primero-modificacion-del-real-decreto-949-2001-de-3",
+      "Artículo primero. Modificación del Real Decreto 949/200"
     ]
   ],
   "tfue": [
@@ -121,6 +127,12 @@ window.BOE_SEARCH_SHARDS["tf"] = {
       "title4",
       "art-31-bis",
       "Artículo 31 bis. Peaje de almacenamiento en el Punto Vi"
+    ],
+    [
+      "BOE-A-2018-6998",
+      "title1",
+      "articulo-primero-modificacion-del-real-decreto-949-2001-de-3",
+      "Artículo primero. Modificación del Real Decreto 949/200"
     ]
   ],
   "tfr": [
@@ -135,6 +147,12 @@ window.BOE_SEARCH_SHARDS["tf"] = {
       "title4",
       "art-31",
       "Artículo 31. Determinación del peaje de transporte y di"
+    ],
+    [
+      "BOE-A-2018-6998",
+      "title1",
+      "articulo-primero-modificacion-del-real-decreto-949-2001-de-3",
+      "Artículo primero. Modificación del Real Decreto 949/200"
     ]
   ],
   "tfd": [
@@ -149,6 +167,12 @@ window.BOE_SEARCH_SHARDS["tf"] = {
       "title4",
       "art-31",
       "Artículo 31. Determinación del peaje de transporte y di"
+    ],
+    [
+      "BOE-A-2018-6998",
+      "title1",
+      "articulo-primero-modificacion-del-real-decreto-949-2001-de-3",
+      "Artículo primero. Modificación del Real Decreto 949/200"
     ]
   ],
   "tfc": [
@@ -157,6 +181,12 @@ window.BOE_SEARCH_SHARDS["tf"] = {
       "title4",
       "art-30-quater",
       "Artículo 30 quater. Peaje de carga de cisternas."
+    ],
+    [
+      "BOE-A-2018-6998",
+      "title1",
+      "articulo-primero-modificacion-del-real-decreto-949-2001-de-3",
+      "Artículo primero. Modificación del Real Decreto 949/200"
     ]
   ],
   "tfi": [
@@ -171,6 +201,12 @@ window.BOE_SEARCH_SHARDS["tf"] = {
       "title4",
       "art-32",
       "Artículo 32. Canon de almacenamiento subterráneo."
+    ],
+    [
+      "BOE-A-2018-6998",
+      "title1",
+      "articulo-primero-modificacion-del-real-decreto-949-2001-de-3",
+      "Artículo primero. Modificación del Real Decreto 949/200"
     ]
   ],
   "tfij": [
@@ -187,6 +223,12 @@ window.BOE_SEARCH_SHARDS["tf"] = {
       "title4",
       "art-32",
       "Artículo 32. Canon de almacenamiento subterráneo."
+    ],
+    [
+      "BOE-A-2018-6998",
+      "title1",
+      "articulo-primero-modificacion-del-real-decreto-949-2001-de-3",
+      "Artículo primero. Modificación del Real Decreto 949/200"
     ]
   ],
   "tfs": [
@@ -195,6 +237,12 @@ window.BOE_SEARCH_SHARDS["tf"] = {
       "title4",
       "art-32",
       "Artículo 32. Canon de almacenamiento subterráneo."
+    ],
+    [
+      "BOE-A-2018-6998",
+      "title1",
+      "articulo-primero-modificacion-del-real-decreto-949-2001-de-3",
+      "Artículo primero. Modificación del Real Decreto 949/200"
     ]
   ],
   "tfl": [
@@ -203,6 +251,12 @@ window.BOE_SEARCH_SHARDS["tf"] = {
       "title4",
       "art-33-bis",
       "Artículo 33 bis. Peaje de salida del Punto Virtual de B"
+    ],
+    [
+      "BOE-A-2018-6998",
+      "title1",
+      "articulo-primero-modificacion-del-real-decreto-949-2001-de-3",
+      "Artículo primero. Modificación del Real Decreto 949/200"
     ]
   ]
 };

@@ -11931,6 +11931,18 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title1",
       "art-4",
       "Artículo 4. Comarcas o unidades veterinarias de riesgo "
+    ],
+    [
+      "BOE-A-2018-9463",
+      "title2",
+      "art-3",
+      "Artículo 3. Categorías de las canales."
+    ],
+    [
+      "BOE-A-2018-3760",
+      "title2",
+      "art-8",
+      "Artículo 8. Clasificación de las Secretarías."
     ]
   ],
   "clases": [
@@ -13585,6 +13597,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title5",
       "art-16",
       "Artículo 16. Procedimiento de clausura y mantenimiento "
+    ],
+    [
+      "BOE-A-2018-17599",
+      "title1",
+      "art-2",
+      "Artículo 2. Ayudas por costes laborales mediante bajas "
     ]
   ],
   "clandestinamente": [
@@ -14357,6 +14375,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title1",
       "articulo-primero-modificacion-del-reglamento-de-armas-aproba",
       "Artículo primero. Modificación del Reglamento de Armas,"
+    ],
+    [
+      "BOE-A-2018-1831",
+      "title1",
+      "art-10",
+      "Artículo 10. Composición y competencias de la Comisión "
     ]
   ],
   "clara": [
@@ -17013,6 +17037,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title1",
       "art-5",
       "Artículo 5. Elaboración de pruebas de certificación."
+    ],
+    [
+      "BOE-A-2018-16674",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-21-2013-de-9-de-diciem",
+      "Artículo único. Modificación de la Ley 21/2013, de 9 de"
     ]
   ],
   "clave": [
@@ -18629,6 +18659,18 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title1",
       "art-6",
       "Artículo 6. Requisitos y obligaciones de sanidad animal"
+    ],
+    [
+      "BOE-A-2018-9462",
+      "title1",
+      "art-10",
+      "Artículo 10. Medidas a adoptar cuando se detecten irreg"
+    ],
+    [
+      "BOE-A-2018-9463",
+      "title5",
+      "art-20",
+      "Artículo 20. Medidas a adoptar en caso de irregularidad"
     ]
   ],
   "clemencia": [
@@ -19275,6 +19317,36 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title3",
       "art-18",
       "Artículo 18. Protección de datos."
+    ],
+    [
+      "BOE-A-2018-12257",
+      "title1",
+      "art-5",
+      "Artículo 5. Salvaguarda de funciones estatales esencial"
+    ],
+    [
+      "BOE-A-2018-3760",
+      "title2",
+      "art-11",
+      "Artículo 11. Intervención."
+    ],
+    [
+      "BOE-A-2018-3760",
+      "title2",
+      "art-13",
+      "Artículo 13. Clasificación de Intervenciones."
+    ],
+    [
+      "BOE-A-2018-3760",
+      "title2",
+      "art-14",
+      "Artículo 14. Tesorería."
+    ],
+    [
+      "BOE-A-2018-3760",
+      "title3",
+      "art-26",
+      "Artículo 26. Desempeño del puesto de Tesorería."
     ]
   ],
   "clasificado": [
@@ -20015,6 +20087,30 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title3",
       "art-9",
       "Artículo 9. Retribuciones del personal del Cuerpo de la"
+    ],
+    [
+      "BOE-A-2018-9463",
+      "title3",
+      "art-12",
+      "Artículo 12. Registro nacional de clasificadores de can"
+    ],
+    [
+      "BOE-A-2018-3760",
+      "title2",
+      "art-15",
+      "Artículo 15. Puestos de colaboración."
+    ],
+    [
+      "BOE-A-2018-3760",
+      "title2",
+      "art-16",
+      "Artículo 16. Servicios de asistencia."
+    ],
+    [
+      "BOE-A-2018-3760",
+      "title3",
+      "art-46",
+      "Artículo 46. Trámites especiales del procedimiento."
     ]
   ],
   "clasificadoras": [
@@ -20211,6 +20307,18 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title5",
       "art-3-5",
       "Artículo 3. Clasificación de los depósitos criogénicos."
+    ],
+    [
+      "BOE-A-2018-3760",
+      "title2",
+      "art-9",
+      "Artículo 9. Agrupaciones de Secretaría."
+    ],
+    [
+      "BOE-A-2018-3760",
+      "title2",
+      "art-12",
+      "Artículo 12. Agrupaciones de Intervención."
     ]
   ],
   "claros": [
@@ -21139,6 +21247,18 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title1",
       "art-5",
       "Artículo 5. Elaboración de pruebas de certificación."
+    ],
+    [
+      "BOE-A-2018-17769",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-17-2001-de-7-de-dici",
+      "Artículo primero. Modificación de la Ley 17/2001, de 7 "
+    ],
+    [
+      "BOE-A-2018-17769",
+      "title3",
+      "articulo-cuarto-modificacion-del-texto-refundido-de-la-ley-g",
+      "Artículo cuarto. Modificación del texto refundido de la"
     ]
   ],
   "clinicos": [
@@ -24291,6 +24411,24 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title1",
       "art-5",
       "Artículo 5. Objetivos y temáticas de las actividades fo"
+    ],
+    [
+      "BOE-A-2018-16674",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-21-2013-de-9-de-diciem",
+      "Artículo único. Modificación de la Ley 21/2013, de 9 de"
+    ],
+    [
+      "BOE-A-2018-10654",
+      "title1",
+      "art-4",
+      "Artículo 4. Funciones."
+    ],
+    [
+      "BOE-A-2018-8503",
+      "title1",
+      "art-7",
+      "Artículo 7. Incidencia macroeconómica y presupuestaria "
     ]
   ],
   "clientela": [
@@ -25499,6 +25637,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title1",
       "art-3",
       "Artículo 3. Obligaciones generales."
+    ],
+    [
+      "BOE-A-2018-8503",
+      "title1",
+      "art-7",
+      "Artículo 7. Incidencia macroeconómica y presupuestaria "
     ]
   ],
   "climaticamente": [
@@ -26265,6 +26409,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title1",
       "art-3",
       "Artículo 3. Listado de especies alóctonas potencialment"
+    ],
+    [
+      "BOE-A-2018-9463",
+      "title5",
+      "art-19",
+      "Artículo 19. Controles."
     ]
   ],
   "clasifique": [
@@ -26629,6 +26779,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title1",
       "art-6",
       "Artículo 6. Proyectos financiables."
+    ],
+    [
+      "BOE-A-2018-16674",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-21-2013-de-9-de-diciem",
+      "Artículo único. Modificación de la Ley 21/2013, de 9 de"
     ]
   ],
   "cloro": [
@@ -27925,6 +28081,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title2",
       "art-1",
       "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2018-16674",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-21-2013-de-9-de-diciem",
+      "Artículo único. Modificación de la Ley 21/2013, de 9 de"
     ]
   ],
   "clinicamente": [
@@ -28483,6 +28645,82 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title12",
       "art-62",
       "Artículo 62. Relaciones con los clientes y las clientas"
+    ]
+  ],
+  "clasificadores": [
+    [
+      "BOE-A-2018-9462",
+      "title1",
+      "art-9",
+      "Artículo 9. Controles sobre el terreno."
+    ],
+    [
+      "BOE-A-2018-9463",
+      "title2",
+      "art-6",
+      "Artículo 6. Métodos de clasificación y procedimiento de"
+    ],
+    [
+      "BOE-A-2018-9463",
+      "title2",
+      "art-10",
+      "Artículo 10. Disposiciones específicas para la aplicaci"
+    ],
+    [
+      "BOE-A-2018-9463",
+      "title3",
+      "art-11",
+      "Artículo 11. Autorización de clasificadores de canales "
+    ],
+    [
+      "BOE-A-2018-9463",
+      "title3",
+      "art-12",
+      "Artículo 12. Registro nacional de clasificadores de can"
+    ],
+    [
+      "BOE-A-2018-9463",
+      "title5",
+      "art-19",
+      "Artículo 19. Controles."
+    ],
+    [
+      "BOE-A-2018-9463",
+      "title6",
+      "art-25",
+      "Artículo 25. Comunicaciones."
+    ]
+  ],
+  "clasificador": [
+    [
+      "BOE-A-2018-9463",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2018-9463",
+      "title3",
+      "art-12",
+      "Artículo 12. Registro nacional de clasificadores de can"
+    ],
+    [
+      "BOE-A-2018-9463",
+      "title5",
+      "art-19",
+      "Artículo 19. Controles."
+    ],
+    [
+      "BOE-A-2018-9463",
+      "title5",
+      "art-20",
+      "Artículo 20. Medidas a adoptar en caso de irregularidad"
+    ],
+    [
+      "BOE-A-2018-9463",
+      "title6",
+      "art-25",
+      "Artículo 25. Comunicaciones."
     ]
   ]
 };

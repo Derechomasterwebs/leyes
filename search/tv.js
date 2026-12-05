@@ -21,6 +21,12 @@ window.BOE_SEARCH_SHARDS["tv"] = {
       "title4",
       "art-30",
       "Artículo 30. Peaje de regasificación."
+    ],
+    [
+      "BOE-A-2018-6998",
+      "title1",
+      "articulo-primero-modificacion-del-real-decreto-949-2001-de-3",
+      "Artículo primero. Modificación del Real Decreto 949/200"
     ]
   ],
   "tvd": [
@@ -29,6 +35,12 @@ window.BOE_SEARCH_SHARDS["tv"] = {
       "title4",
       "art-30-bis",
       "Artículo 30 bis. Peaje de descarga de buques."
+    ],
+    [
+      "BOE-A-2018-6998",
+      "title1",
+      "articulo-primero-modificacion-del-real-decreto-949-2001-de-3",
+      "Artículo primero. Modificación del Real Decreto 949/200"
     ]
   ],
   "tvg": [
@@ -37,6 +49,12 @@ window.BOE_SEARCH_SHARDS["tv"] = {
       "title4",
       "art-30-ter",
       "Artículo 30 ter. Peaje de carga de GNL a buque."
+    ],
+    [
+      "BOE-A-2018-6998",
+      "title1",
+      "articulo-primero-modificacion-del-real-decreto-949-2001-de-3",
+      "Artículo primero. Modificación del Real Decreto 949/200"
     ]
   ],
   "tvc": [
@@ -45,6 +63,12 @@ window.BOE_SEARCH_SHARDS["tv"] = {
       "title4",
       "art-30-quater",
       "Artículo 30 quater. Peaje de carga de cisternas."
+    ],
+    [
+      "BOE-A-2018-6998",
+      "title1",
+      "articulo-primero-modificacion-del-real-decreto-949-2001-de-3",
+      "Artículo primero. Modificación del Real Decreto 949/200"
     ]
   ],
   "tvi": [
@@ -69,6 +93,12 @@ window.BOE_SEARCH_SHARDS["tv"] = {
       "title4",
       "art-33-bis",
       "Artículo 33 bis. Peaje de salida del Punto Virtual de B"
+    ],
+    [
+      "BOE-A-2018-6998",
+      "title1",
+      "articulo-primero-modificacion-del-real-decreto-949-2001-de-3",
+      "Artículo primero. Modificación del Real Decreto 949/200"
     ]
   ]
 };

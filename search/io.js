@@ -667,6 +667,24 @@ window.BOE_SEARCH_SHARDS["io"] = {
       "title1",
       "art-16",
       "Artículo 16. Equipos."
+    ],
+    [
+      "BOE-A-2018-16041",
+      "title2",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2018-16041",
+      "title2",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2018-16041",
+      "title4",
+      "art-30",
+      "Artículo 30. Control de la emisión de material radiacti"
     ]
   ],
   "ion": [

@@ -1,0 +1,101 @@
+// Índice de artículos de BOE-A-2018-16791 agrupados por Título.
+window.BOE_INDICES = window.BOE_INDICES || {};
+window.BOE_INDICES["BOE-A-2018-16791"] = {
+  "idBoe": "BOE-A-2018-16791",
+  "titulo": "Real Decreto-ley 20/2018, de 7 de diciembre, de medidas urgentes para el impulso de la competitividad económica en el sector de la industria y el comercio en España.",
+  "rango": "Real Decreto-ley",
+  "ambito": "Estatal",
+  "fechaDisposicion": "20181207",
+  "fechaPublicacion": "20181208",
+  "fechaVigencia": "20181208",
+  "fechaActualizacionBoe": "20251220T105319Z",
+  "estatusDerogacion": "",
+  "fechaDerogacion": "",
+  "estatusAnulacion": "",
+  "fechaAnulacion": "",
+  "vigenciaAgotada": "N",
+  "urlEli": "https://www.boe.es/eli/es/rdl/2018/12/07/20",
+  "actualizadoLocal": "2026-12-05",
+  "proximaVigenciaBoe": "",
+  "totalBloques": 2,
+  "articulos": [
+    {
+      "id": "art-1",
+      "titulo": "Artículo 1. Modificación del texto refundido de la Ley General de la Seguridad Social, aprobado por el Real Decreto Legislativo 8/2015, de 30 de octubre.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2018-16791/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "TÍTULO I — Medidas en materia de industria",
+      "capitulo": "CAPÍTULO I — Medidas de fomento de la competitividad industrial",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-2",
+      "titulo": "Artículo 2. Modificación de la Ley 21/1992, de 16 de julio, de Industria.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2018-16791/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "TÍTULO I — Medidas en materia de industria",
+      "capitulo": "CAPÍTULO I — Medidas de fomento de la competitividad industrial",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-3",
+      "titulo": "Artículo 3. Redes de distribución de energía eléctrica cerrada.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2018-16791/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "TÍTULO I — Medidas en materia de industria",
+      "capitulo": "CAPÍTULO II — Medidas de apoyo para la transición justa de la industria electrointensiva",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-4",
+      "titulo": "Artículo 4. Estatuto de Consumidores Electrointensivos.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2018-16791/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "TÍTULO I — Medidas en materia de industria",
+      "capitulo": "CAPÍTULO II — Medidas de apoyo para la transición justa de la industria electrointensiva",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-5",
+      "titulo": "Artículo 5. Obligaciones de los beneficiarios de ayudas a la industria electrointensiva.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2018-16791/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "TÍTULO I — Medidas en materia de industria",
+      "capitulo": "CAPÍTULO II — Medidas de apoyo para la transición justa de la industria electrointensiva",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-6",
+      "titulo": "Artículo 6. Modificación de la Ley 7/1996, de 15 de enero, de Ordenación del Comercio Minorista.",
+      "bloque": "title2",
+      "archivo": "leyes/BOE-A-2018-16791/title2.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "TÍTULO II — Medidas en materia de comercio sobre precios en la distribución comercial minorista y registros específicos",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    }
+  ]
+};

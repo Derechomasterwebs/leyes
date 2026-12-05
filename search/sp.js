@@ -270,5 +270,13 @@ window.BOE_SEARCH_SHARDS["sp"] = {
       "articulo-primero-modificacion-del-reglamento-de-armas-aproba",
       "Artículo primero. Modificación del Reglamento de Armas,"
     ]
+  ],
+  "spi": [
+    [
+      "BOE-A-2018-2693",
+      "title7",
+      "art-28",
+      "Artículo 28. Importación de productos cosméticos."
+    ]
   ]
 };

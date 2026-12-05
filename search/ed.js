@@ -2195,6 +2195,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title1",
       "articulo-cuarto-modificacion-de-la-ley-1-2000-de-7-de-enero-",
       "Artículo cuarto. Modificación de la Ley 1/2000, de 7 de"
+    ],
+    [
+      "BOE-A-2018-16674",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-21-2013-de-9-de-diciem",
+      "Artículo único. Modificación de la Ley 21/2013, de 9 de"
     ]
   ],
   "edicto": [
@@ -11049,6 +11055,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title8",
       "articulo-decimosexto-modificacion-del-texto-refundido-de-la-",
       "Artículo decimosexto. Modificación del texto refundido "
+    ],
+    [
+      "BOE-A-2018-4753",
+      "title4",
+      "art-19",
+      "Artículo 19. Funciones."
     ]
   ],
   "editor": [
@@ -11183,6 +11195,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title6",
       "art-78",
       "Artículo 78. Tipos impositivos."
+    ],
+    [
+      "BOE-A-2018-17769",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-17-2001-de-7-de-dici",
+      "Artículo primero. Modificación de la Ley 17/2001, de 7 "
     ]
   ],
   "edulcorantes": [
@@ -11871,6 +11889,18 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title1",
       "art-9",
       "Artículo 9. Tratamiento y custodia de las pruebas y de "
+    ],
+    [
+      "BOE-A-2018-17769",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-17-2001-de-7-de-dici",
+      "Artículo primero. Modificación de la Ley 17/2001, de 7 "
+    ],
+    [
+      "BOE-A-2018-7512",
+      "title2",
+      "art-11",
+      "Artículo 11. Instrucción y resolución de solicitudes."
     ]
   ],
   "ediciones": [
@@ -12005,6 +12035,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title7",
       "art-12-5",
       "Artículo 12. Normas UNE para la aplicación de la ITC."
+    ],
+    [
+      "BOE-A-2018-7512",
+      "title2",
+      "art-12",
+      "Artículo 12. Criterios de selección de asistentes a los"
     ]
   ],
   "edictal": [
@@ -13867,6 +13903,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title2",
       "art-2",
       "Artículo 2. Exención temporal del requisito de formació"
+    ],
+    [
+      "BOE-A-2018-4957",
+      "title3",
+      "art-20",
+      "Artículo 20. Requisitos para la incorporación."
     ]
   ],
   "edificatorias": [

@@ -86,5 +86,13 @@ window.BOE_SEARCH_SHARDS["yu"] = {
       "art-1491",
       "Artículo 1491."
     ]
+  ],
+  "yuxtapuestas": [
+    [
+      "BOE-A-2018-16674",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-21-2013-de-9-de-diciem",
+      "Artículo único. Modificación de la Ley 21/2013, de 9 de"
+    ]
   ]
 };

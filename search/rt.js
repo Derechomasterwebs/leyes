@@ -303,6 +303,12 @@ window.BOE_SEARCH_SHARDS["rt"] = {
       "title1",
       "art-4",
       "Artículo 4. Composición."
+    ],
+    [
+      "BOE-A-2018-8577",
+      "title1",
+      "articulo-unico",
+      "Artículo único."
     ]
   ],
   "rtc": [

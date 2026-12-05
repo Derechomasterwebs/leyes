@@ -523,6 +523,12 @@ window.BOE_SEARCH_SHARDS["cn"] = {
       "title4",
       "art-9",
       "Artículo 9. Contenido del Inventario."
+    ],
+    [
+      "BOE-A-2018-17992",
+      "title1",
+      "art-6",
+      "Artículo 6. Actualización de las bases mínimas y otros "
     ]
   ],
   "cnig": [
@@ -2669,6 +2675,18 @@ window.BOE_SEARCH_SHARDS["cn"] = {
       "title5",
       "art-34",
       "Artículo 34. El Responsable de Seguridad y Enlace."
+    ],
+    [
+      "BOE-A-2018-12257",
+      "title3",
+      "art-9",
+      "Artículo 9. Autoridades competentes."
+    ],
+    [
+      "BOE-A-2018-12257",
+      "title3",
+      "art-11",
+      "Artículo 11. Equipos de respuesta a incidentes de segur"
     ]
   ],
   "cnlse": [

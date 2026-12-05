@@ -2201,6 +2201,12 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title3",
       "art-14",
       "Artículo 14. Gestión de puertos y aeropuertos."
+    ],
+    [
+      "BOE-A-2018-16674",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-21-2013-de-9-de-diciem",
+      "Artículo único. Modificación de la Ley 21/2013, de 9 de"
     ]
   ],
   "flexibilizar": [
@@ -2359,6 +2365,12 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2018-3171",
+      "title1",
+      "art-5",
+      "Artículo 5. Actuaciones en relación con la Política Agr"
     ]
   ],
   "flexibilidad": [
@@ -2961,6 +2973,30 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title3",
       "art-10",
       "Artículo 10. Registro de jornada."
+    ],
+    [
+      "BOE-A-2018-12257",
+      "title5",
+      "art-23",
+      "Artículo 23. Flexibilidad en la observancia de los plaz"
+    ],
+    [
+      "BOE-A-2018-9466",
+      "title2",
+      "art-5",
+      "Artículo 5. Mecanismos de flexibilidad."
+    ],
+    [
+      "BOE-A-2018-9466",
+      "title3",
+      "art-7",
+      "Artículo 7. Contenido mínimo del Programa nacional de c"
+    ],
+    [
+      "BOE-A-2018-9466",
+      "title4",
+      "art-11",
+      "Artículo 11. Inventarios y proyecciones nacionales de e"
     ]
   ],
   "flexible": [
@@ -4003,6 +4039,12 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title3",
       "art-7",
       "Artículo 7. Controles oficiales."
+    ],
+    [
+      "BOE-A-2018-16674",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-21-2013-de-9-de-diciem",
+      "Artículo único. Modificación de la Ley 21/2013, de 9 de"
     ]
   ],
   "flagrante": [
@@ -7755,6 +7797,12 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title1",
       "art-15",
       "Artículo 15. Actuaciones en relación con la financiació"
+    ],
+    [
+      "BOE-A-2018-3171",
+      "title1",
+      "art-5",
+      "Artículo 5. Actuaciones en relación con la Política Agr"
     ]
   ],
   "fluctuacion": [
@@ -8153,6 +8201,12 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title6",
       "art-17",
       "Artículo 17. De las Administraciones públicas."
+    ],
+    [
+      "BOE-A-2018-16036",
+      "title2",
+      "art-23",
+      "Artículo 23. Utilización de agentes y delegación de la "
     ]
   ],
   "flexibilizada": [
@@ -8367,6 +8421,12 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title31",
       "art-59-2",
       "Artículo 59. Medidas relativas al control de la expansi"
+    ],
+    [
+      "BOE-A-2018-14747",
+      "title1",
+      "articulo-unico-consideracion-como-genero-prohibido-de-determ",
+      "Artículo único. Consideración como género prohibido de "
     ]
   ],
   "flotabilidad": [
