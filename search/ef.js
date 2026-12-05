@@ -5399,6 +5399,18 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title6",
       "art-67",
       "Artículo 67. Tasa por reserva del dominio público radio"
+    ],
+    [
+      "BOE-A-1984-6194",
+      "title16",
+      "art-352",
+      "Art. 352."
+    ],
+    [
+      "BOE-A-2020-17339",
+      "title6",
+      "art-75",
+      "Artículo 75. Tasa por reserva del dominio público radio"
     ]
   ],
   "eficiente": [
@@ -18627,6 +18639,12 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title8",
       "art-106",
       "Artículo 106. Bases y tipos de cotización a la Segurida"
+    ],
+    [
+      "BOE-A-2020-17339",
+      "title8",
+      "art-119",
+      "Artículo 119. Bases y tipos de cotización a la Segurida"
     ]
   ],
   "efectuadas": [
@@ -22973,6 +22991,12 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title6",
       "art-155",
       "Artículo 155. Infracciones."
+    ],
+    [
+      "BOE-A-1975-9248",
+      "title1",
+      "articulo-segundo",
+      "Artículo segundo."
     ]
   ],
   "eficientes": [
@@ -23413,6 +23437,18 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title5",
       "art-30",
       "Artículo 30. Actuaciones por parte de las administracio"
+    ],
+    [
+      "BOE-A-2025-15653",
+      "title1",
+      "art-10",
+      "Artículo 10. Secretaría General de Política Nacional."
+    ],
+    [
+      "BOE-A-2007-15820",
+      "title2",
+      "art-12",
+      "Artículo 12. Eficiencia energética, energías renovables"
     ]
   ],
   "efectuando": [
@@ -23667,6 +23703,12 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title3",
       "art-12",
       "Artículo 12. El Grupo de Trabajo Interdepartamental par"
+    ],
+    [
+      "BOE-A-2024-391",
+      "title2",
+      "art-8",
+      "Artículo 8. Requisito de estar en alta o en situación a"
     ]
   ],
   "efectuarlas": [
@@ -24033,6 +24075,18 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title7",
       "art-101",
       "Artículo 101. Retenciones a practicar a las Entidades l"
+    ],
+    [
+      "BOE-A-2020-17339",
+      "title7",
+      "art-113",
+      "Artículo 113. Retenciones a practicar a las Entidades l"
+    ],
+    [
+      "BOE-A-2007-21917",
+      "title3",
+      "art-11",
+      "Artículo 11. Plan de protección del puerto."
     ]
   ],
   "efluente": [
@@ -24553,6 +24607,12 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title7",
       "art-83",
       "Artículo 83. Participación de los municipios en los tri"
+    ],
+    [
+      "BOE-A-2020-17339",
+      "title7",
+      "art-95",
+      "Artículo 95. Participación de los municipios en los tri"
     ]
   ],
   "efp": [
@@ -24701,6 +24761,20 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title5",
       "art-85",
       "Artículo 85."
+    ]
+  ],
+  "efemerides": [
+    [
+      "BOE-A-1984-6194",
+      "title22",
+      "art-453",
+      "Art. 453."
+    ],
+    [
+      "BOE-A-1984-6194",
+      "title22",
+      "art-455",
+      "Art. 455."
     ]
   ]
 };

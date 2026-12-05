@@ -363,6 +363,12 @@ window.BOE_SEARCH_SHARDS["iz"] = {
       "title7",
       "art-73",
       "Artículo 73."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title11",
+      "art-238",
+      "Artículo 238."
     ]
   ],
   "izado": [
@@ -371,6 +377,24 @@ window.BOE_SEARCH_SHARDS["iz"] = {
       "title8",
       "art-130",
       "Artículo 130. Definición y ámbito del servicio portuari"
+    ],
+    [
+      "BOE-A-2020-6745",
+      "title2",
+      "art-15",
+      "Artículo 15. Embarcación de apoyo a buceadores."
+    ],
+    [
+      "BOE-A-2020-6745",
+      "title2",
+      "art-16",
+      "Artículo 16. Patrones de embarcaciones de apoyo."
+    ],
+    [
+      "BOE-A-2020-6745",
+      "title3",
+      "art-38",
+      "Artículo 38. Personal mínimo."
     ]
   ],
   "izada": [

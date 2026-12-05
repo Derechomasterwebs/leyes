@@ -175,6 +175,12 @@ window.BOE_SEARCH_SHARDS["cc"] = {
       "title7",
       "art-103",
       "Artículo 103. Liquidación definitiva de los recursos de"
+    ],
+    [
+      "BOE-A-2020-17339",
+      "title7",
+      "art-115",
+      "Artículo 115. Liquidación definitiva de los recursos de"
     ]
   ],
   "cceguci": [

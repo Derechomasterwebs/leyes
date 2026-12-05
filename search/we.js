@@ -921,6 +921,18 @@ window.BOE_SEARCH_SHARDS["we"] = {
       "title5",
       "art-18",
       "Artículo 18. Patrimonio: Régimen jurídico y normas gene"
+    ],
+    [
+      "BOE-A-2018-12699",
+      "title1",
+      "art-8",
+      "Artículo 8. Promoción, concienciación y formación."
+    ],
+    [
+      "BOE-A-2018-12699",
+      "title3",
+      "art-15",
+      "Artículo 15. Declaración de accesibilidad."
     ]
   ],
   "western": [

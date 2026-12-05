@@ -14867,6 +14867,18 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title1",
       "articulo-sexto",
       "Artículo sexto."
+    ],
+    [
+      "BOE-A-1987-28141",
+      "title11",
+      "art-35",
+      "Artículo 35. Liquidaciones parciales a cuenta."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title12",
+      "art-269",
+      "Artículo 269."
     ]
   ],
   "hacerlo": [
@@ -16889,6 +16901,18 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title6",
       "art-74-bis",
       "Artículo 74 bis. Definición."
+    ],
+    [
+      "BOE-A-1984-6194",
+      "title16",
+      "art-318",
+      "Art. 318."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title3",
+      "art-8",
+      "Artículo 8."
     ]
   ],
   "haciendo": [
@@ -18393,6 +18417,66 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title4",
       "art-46",
       "Artículo 46. Limitación del señalamiento inicial de pen"
+    ],
+    [
+      "BOE-A-2013-12913",
+      "title2",
+      "art-19",
+      "Artículo 19. Consultas a las Administraciones públicas "
+    ],
+    [
+      "BOE-A-2013-12913",
+      "title2",
+      "art-28",
+      "Artículo 28. Modificación de la declaración ambiental e"
+    ],
+    [
+      "BOE-A-2013-12913",
+      "title2",
+      "art-30",
+      "Artículo 30. Consultas a las Administraciones públicas "
+    ],
+    [
+      "BOE-A-2013-12913",
+      "title2",
+      "art-34",
+      "Artículo 34. Actuaciones previas: consultas a las Admin"
+    ],
+    [
+      "BOE-A-2013-12913",
+      "title2",
+      "art-44",
+      "Artículo 44. Modificación de las condiciones de la decl"
+    ],
+    [
+      "BOE-A-2013-12913",
+      "title2",
+      "art-46",
+      "Artículo 46. Consultas a las Administraciones públicas "
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title16",
+      "art-327",
+      "Artículo 327."
+    ],
+    [
+      "BOE-A-2003-22715",
+      "title1",
+      "art-15",
+      "Artículo 15. De la entrega a la Corte."
+    ],
+    [
+      "BOE-A-2013-12887",
+      "title2",
+      "art-22",
+      "Artículo 22. Formalización del acceso."
+    ],
+    [
+      "BOE-A-1991-628",
+      "title3",
+      "art-27",
+      "Artículo 27. Otras prácticas engañosas."
     ]
   ],
   "habilitante": [
@@ -22611,6 +22695,24 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title5",
       "art-33",
       "Artículo 33. Operador del mercado."
+    ],
+    [
+      "BOE-A-1987-16791",
+      "title6",
+      "art-103",
+      "Artículo 103"
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title3",
+      "art-20",
+      "Artículo 20."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title7",
+      "art-154",
+      "Artículo 154."
     ]
   ],
   "habilitadas": [
@@ -23435,6 +23537,48 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title3",
       "art-24",
       "Artículo 24. Apertura de despachos de detectives privad"
+    ],
+    [
+      "BOE-A-2020-17339",
+      "title7",
+      "art-111",
+      "Artículo 111. Normas de gestión presupuestaria de deter"
+    ],
+    [
+      "BOE-A-2007-15820",
+      "title2",
+      "art-19",
+      "Artículo 19. Generalidades."
+    ],
+    [
+      "BOE-A-2007-15820",
+      "title2",
+      "art-25",
+      "Artículo 25. Titulares y usuarios."
+    ],
+    [
+      "BOE-A-2007-15820",
+      "title2",
+      "art-26",
+      "Artículo 26. Mantenimiento de las instalaciones."
+    ],
+    [
+      "BOE-A-2007-15820",
+      "title2",
+      "art-39",
+      "Artículo 39. Registro."
+    ],
+    [
+      "BOE-A-1991-628",
+      "title4",
+      "art-33",
+      "Artículo 33. Legitimación activa."
+    ],
+    [
+      "BOE-A-2011-13239",
+      "title2",
+      "art-10",
+      "Artículo 10. Requisitos de capacidad de las empresas."
     ]
   ],
   "habiles": [
@@ -24741,6 +24885,36 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title1",
       "art-9",
       "Artículo 9. Colaboración entre administraciones pública"
+    ],
+    [
+      "BOE-A-2013-12913",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2013-12913",
+      "title1",
+      "art-8",
+      "Artículo 8. Supuestos excluidos de evaluación ambiental"
+    ],
+    [
+      "BOE-A-2022-23052",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación y criterios de identif"
+    ],
+    [
+      "BOE-A-2022-23052",
+      "title2",
+      "art-4",
+      "Artículo 4. Requisitos generales."
+    ],
+    [
+      "BOE-A-2024-23271",
+      "title1",
+      "art-4",
+      "Artículo 4. Funciones."
     ]
   ],
   "habitadas": [
@@ -26091,6 +26265,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title1",
       "art-1",
       "Artículo 1. Autorización de un crédito extraordinario p"
+    ],
+    [
+      "BOE-A-2007-21917",
+      "title3",
+      "art-11",
+      "Artículo 11. Plan de protección del puerto."
     ]
   ],
   "hardware": [
@@ -26129,6 +26309,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title1",
       "art-7",
       "Artículo 7. Inversiones y gastos subvencionables."
+    ],
+    [
+      "BOE-A-2025-25393",
+      "title1",
+      "art-6",
+      "Artículo 6. Actuaciones objeto de subvención y gastos s"
     ]
   ],
   "habilitados": [
@@ -27405,6 +27591,18 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title1",
       "articulo-sexto",
       "Artículo sexto."
+    ],
+    [
+      "BOE-A-1987-16791",
+      "title2",
+      "art-20",
+      "Artículo 20"
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title7",
+      "art-183",
+      "Artículo 183."
     ]
   ],
   "habilidades": [
@@ -29483,6 +29681,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title14",
       "articulo-noventa-y-uno-procedimiento-y-competencias",
       "Artículo noventa y uno. Procedimiento y competencias."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title7",
+      "art-178",
+      "Artículo 178."
     ]
   ],
   "haberla": [
@@ -31961,6 +32165,24 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title3",
       "art-79",
       "Artículo 79. Actuación en el exterior de inmuebles."
+    ],
+    [
+      "BOE-A-2013-12887",
+      "title3",
+      "art-26",
+      "Artículo 26. Principios de buen gobierno."
+    ],
+    [
+      "BOE-A-1979-23945",
+      "title5",
+      "art-24",
+      "Artículo 24. Conservación del salvamento."
+    ],
+    [
+      "BOE-A-1991-628",
+      "title2",
+      "art-16",
+      "Artículo 16. Discriminación y dependencia económica."
     ]
   ],
   "habiendo": [
@@ -33687,6 +33909,42 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title6",
       "art-35",
       "Artículo 35. La red de transporte de energía eléctrica."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title4",
+      "art-67",
+      "Artículo 67."
+    ],
+    [
+      "BOE-A-2020-6745",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2002-4919",
+      "title1",
+      "art-7",
+      "Artículo 7. Empresas de alquiler de motos náuticas por "
+    ],
+    [
+      "BOE-A-2002-4919",
+      "title1",
+      "art-11",
+      "Artículo 11. Placa de Normas Básicas de Seguridad."
+    ],
+    [
+      "BOE-A-2017-3550",
+      "title2",
+      "art-29",
+      "Artículo 29. Falta de unidad de invención."
+    ],
+    [
+      "BOE-A-1995-16257",
+      "title2",
+      "art-9",
+      "Artículo 9. Transmisión de la explotación."
     ]
   ],
   "haciendolo": [
@@ -33989,6 +34247,18 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title1",
       "articulo-sexto",
       "Artículo sexto."
+    ],
+    [
+      "BOE-A-1984-6194",
+      "title16",
+      "art-350",
+      "Art. 350."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title3",
+      "art-20",
+      "Artículo 20."
     ]
   ],
   "habidas": [
@@ -34189,6 +34459,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title7",
       "art-86",
       "Artículo 86."
+    ],
+    [
+      "BOE-A-1987-14115",
+      "title2",
+      "art-27",
+      "Artículo 27."
     ]
   ],
   "haberle": [
@@ -34269,6 +34545,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title50",
       "art-845",
       "Artículo 845."
+    ],
+    [
+      "BOE-A-1987-14115",
+      "title2",
+      "art-28",
+      "Artículo 28."
     ]
   ],
   "habitantes": [
@@ -36179,6 +36461,24 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title22",
       "art-251",
       "Artículo 251."
+    ],
+    [
+      "BOE-A-1987-16791",
+      "title10",
+      "art-132",
+      "Artículo 132"
+    ],
+    [
+      "BOE-A-2013-12887",
+      "title3",
+      "art-28",
+      "Artículo 28. Infracciones en materia de gestión económi"
+    ],
+    [
+      "BOE-A-2025-21210",
+      "title4",
+      "art-11",
+      "Artículo 11. Personal no integrado."
     ]
   ],
   "hallados": [
@@ -37667,6 +37967,24 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title7",
       "art-57",
       "Artículo 57. Contención o separación preventiva de inte"
+    ],
+    [
+      "BOE-A-1987-28141",
+      "title9",
+      "art-26",
+      "Artículo 26. Usufructo y otras instituciones."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title2",
+      "art-2",
+      "Artículo 2."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title7",
+      "art-108",
+      "Artículo 108."
     ]
   ],
   "habilitarse": [
@@ -37771,6 +38089,18 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title4",
       "art-28",
       "Artículo 28. Requisitos generales."
+    ],
+    [
+      "BOE-A-1987-16791",
+      "title11",
+      "art-160",
+      "Artículo 160"
+    ],
+    [
+      "BOE-A-1987-16791",
+      "title11",
+      "art-166",
+      "Artículo 166"
     ]
   ],
   "habitaciones": [
@@ -39235,6 +39565,24 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title4",
       "art-26",
       "Artículo 26. Profesiones de seguridad privada."
+    ],
+    [
+      "BOE-A-1987-16791",
+      "title6",
+      "art-103",
+      "Artículo 103"
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title7",
+      "art-127",
+      "Artículo 127."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title7",
+      "art-132",
+      "Artículo 132."
     ]
   ],
   "hallarse": [
@@ -41131,6 +41479,36 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title6",
       "art-72",
       "Artículo 72. Formación, Investigación, desarrollo e inn"
+    ],
+    [
+      "BOE-A-2018-12699",
+      "title2",
+      "art-11",
+      "Artículo 11. Comunicaciones sobre requisitos de accesib"
+    ],
+    [
+      "BOE-A-1987-14115",
+      "title5",
+      "art-42",
+      "Artículo 42."
+    ],
+    [
+      "BOE-A-2007-15820",
+      "title2",
+      "art-40",
+      "Artículo 40. Ejercicio de la actividad."
+    ],
+    [
+      "BOE-A-2003-22715",
+      "title1",
+      "art-9",
+      "Artículo 9. De la impugnación de la competencia de la C"
+    ],
+    [
+      "BOE-A-2022-23052",
+      "title4",
+      "art-22",
+      "Artículo 22. Seguimiento del asesoramiento en fertiliza"
     ]
   ],
   "habido": [
@@ -41583,6 +41961,24 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title1",
       "articulo-sexto",
       "Artículo sexto."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title7",
+      "art-156",
+      "Artículo 156."
+    ],
+    [
+      "BOE-A-2013-12887",
+      "title2",
+      "art-20",
+      "Artículo 20. Resolución."
+    ],
+    [
+      "BOE-A-2011-13239",
+      "title4",
+      "art-44",
+      "Artículo 44. Casos en que no es necesario publicar conv"
     ]
   ],
   "hacerlas": [
@@ -42303,6 +42699,18 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title7",
       "art-70",
       "Artículo 70. Ejecutoriedad."
+    ],
+    [
+      "BOE-A-2011-13239",
+      "title2",
+      "art-15",
+      "Artículo 15. Solvencia técnica y profesional."
+    ],
+    [
+      "BOE-A-2011-13239",
+      "title3",
+      "art-21",
+      "Artículo 21. Seguridad de la información."
     ]
   ],
   "haberlos": [
@@ -42727,6 +43135,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title6",
       "art-80",
       "Artículo 80. Corrección monetaria de variaciones patrim"
+    ],
+    [
+      "BOE-A-2022-23052",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación y criterios de identif"
     ]
   ],
   "habida": [
@@ -43245,6 +43659,18 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title8",
       "art-106",
       "Artículo 106. Bases y tipos de cotización a la Segurida"
+    ],
+    [
+      "BOE-A-2020-17339",
+      "title6",
+      "art-65",
+      "Artículo 65. Limitación de la exención sobre dividendos"
+    ],
+    [
+      "BOE-A-2020-17339",
+      "title8",
+      "art-119",
+      "Artículo 119. Bases y tipos de cotización a la Segurida"
     ]
   ],
   "hallan": [
@@ -43451,6 +43877,24 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title3",
       "art-16",
       "Artículo 16. Derechos de los internos."
+    ],
+    [
+      "BOE-A-1987-28141",
+      "title4",
+      "art-11",
+      "Artículo 11. Adición de bienes."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title3",
+      "art-16",
+      "Artículo 16."
+    ],
+    [
+      "BOE-A-2017-3550",
+      "title12",
+      "art-110",
+      "Artículo 110. Ejercicio de la actividad profesional y R"
     ]
   ],
   "hayanse": [
@@ -44671,6 +45115,24 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title7",
       "art-108",
       "Artículo 108. Participación de los Municipios en los Tr"
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title7",
+      "art-107",
+      "Artículo 107."
+    ],
+    [
+      "BOE-A-2024-391",
+      "title3",
+      "art-9",
+      "Artículo 9. Cálculo de la pensión."
+    ],
+    [
+      "BOE-A-2024-391",
+      "title3",
+      "art-13",
+      "Artículo 13. Complementos por mínimos."
     ]
   ],
   "habitante": [
@@ -44907,6 +45369,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title7",
       "art-108",
       "Artículo 108. Participación de los Municipios en los Tr"
+    ],
+    [
+      "BOE-A-2020-17339",
+      "title7",
+      "art-95",
+      "Artículo 95. Participación de los municipios en los tri"
     ]
   ],
   "hallada": [
@@ -45249,6 +45717,18 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title3",
       "art-16",
       "Artículo 16. Derechos de los internos."
+    ],
+    [
+      "BOE-A-2023-7417",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2023-7417",
+      "title3",
+      "art-27",
+      "Artículo 27. Administraciones públicas."
     ]
   ],
   "hallaran": [
@@ -45645,6 +46125,18 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title1",
       "art-10",
       "Artículo 10. Otras modificaciones presupuestarias."
+    ],
+    [
+      "BOE-A-2018-12699",
+      "title2",
+      "art-11",
+      "Artículo 11. Comunicaciones sobre requisitos de accesib"
+    ],
+    [
+      "BOE-A-2023-7417",
+      "title3",
+      "art-21",
+      "Artículo 21. Bienes y servicios de carácter educativo."
     ]
   ],
   "habilitaran": [
@@ -45953,6 +46445,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title7",
       "art-113",
       "Artículo 113. Participación de las Comunidades Autónoma"
+    ],
+    [
+      "BOE-A-2023-7417",
+      "title3",
+      "art-19",
+      "Artículo 19. Bienes y servicios de carácter sanitario y"
     ]
   ],
   "habilitaba": [
@@ -46279,6 +46777,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title1",
       "articulo-segundo",
       "Artículo segundo."
+    ],
+    [
+      "BOE-A-1987-16791",
+      "title3",
+      "art-61",
+      "Artículo 61"
     ]
   ],
   "hallara": [
@@ -47185,6 +47689,84 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title6",
       "art-79",
       "Artículo 79. Tipos de gravamen para personas físicas no"
+    ],
+    [
+      "BOE-A-1989-23964",
+      "title1",
+      "art-1",
+      "Artículo 1.º"
+    ],
+    [
+      "BOE-A-1987-28141",
+      "title11",
+      "art-35",
+      "Artículo 35. Liquidaciones parciales a cuenta."
+    ],
+    [
+      "BOE-A-1987-16791",
+      "title10",
+      "art-134",
+      "Artículo 134"
+    ],
+    [
+      "BOE-A-1987-16791",
+      "title10",
+      "art-135",
+      "Artículo 135"
+    ],
+    [
+      "BOE-A-1987-16791",
+      "title10",
+      "art-138",
+      "Artículo 138"
+    ],
+    [
+      "BOE-A-1987-16791",
+      "title10",
+      "art-143",
+      "Artículo 143"
+    ],
+    [
+      "BOE-A-2020-17339",
+      "title4",
+      "art-36",
+      "Artículo 36. Determinación inicial de las pensiones del"
+    ],
+    [
+      "BOE-A-2020-17339",
+      "title6",
+      "art-60",
+      "Artículo 60. Escala de retenciones e ingresos a cuenta "
+    ],
+    [
+      "BOE-A-2020-17339",
+      "title8",
+      "art-120",
+      "Artículo 120. Cotización a derechos pasivos y a las Mut"
+    ],
+    [
+      "BOE-A-2020-501",
+      "title1",
+      "art-1",
+      "Artículo 1. Normas sobre determinación y revalorización"
+    ],
+    [
+      "BOE-A-2020-501",
+      "title1",
+      "art-2",
+      "Artículo 2. Mantenimiento del poder adquisitivo de las "
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title12",
+      "art-264",
+      "Artículo 264."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title12",
+      "art-265",
+      "Artículo 265."
     ]
   ],
   "hallar": [
@@ -48091,6 +48673,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title6",
       "art-50",
       "Artículo 50. Derecho al nombre."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title3",
+      "art-16",
+      "Artículo 16."
     ]
   ],
   "habia": [
@@ -49545,6 +50133,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title6",
       "art-153",
       "Artículo 153. Infracciones leves."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title15",
+      "art-319",
+      "Artículo 319."
     ]
   ],
   "habilitarla": [
@@ -50043,6 +50637,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2020-6745",
+      "title3",
+      "art-40",
+      "Artículo 40. Requisitos y modo de utilización de la cam"
     ]
   ],
   "halar": [
@@ -50227,6 +50827,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title6",
       "art-67",
       "Artículo 67. Tasa por reserva del dominio público radio"
+    ],
+    [
+      "BOE-A-2020-17339",
+      "title6",
+      "art-75",
+      "Artículo 75. Tasa por reserva del dominio público radio"
     ]
   ],
   "hayase": [
@@ -50977,6 +51583,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title1",
       "art-6",
       "Artículo 6. Beneficiarios directos y destinatarios últi"
+    ],
+    [
+      "BOE-A-2025-26026",
+      "title2",
+      "art-4",
+      "Artículo 4. Actuaciones financiables con cargo al FES-C"
     ]
   ],
   "habituar": [
@@ -51115,6 +51727,22 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title2",
       "art-1",
       "Artículo 1. Naturaleza jurídica."
+    ]
+  ],
+  "habeis": [
+    [
+      "BOE-A-1984-6194",
+      "title22",
+      "art-466",
+      "Art. 466."
+    ]
+  ],
+  "haceis": [
+    [
+      "BOE-A-1984-6194",
+      "title22",
+      "art-466",
+      "Art. 466."
     ]
   ]
 };

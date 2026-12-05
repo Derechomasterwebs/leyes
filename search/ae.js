@@ -4935,6 +4935,12 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title2",
       "art-9",
       "Artículo 9. Medidas en el ámbito del transporte aéreo e"
+    ],
+    [
+      "BOE-A-2020-17339",
+      "title3",
+      "art-19",
+      "Artículo 19. Oferta de Empleo Público, contratos y nomb"
     ]
   ],
   "aespj": [
@@ -7615,6 +7621,12 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title2",
       "art-10",
       "Artículo 10. Obligatoriedad de las directrices operativ"
+    ],
+    [
+      "BOE-A-1984-6194",
+      "title22",
+      "art-469",
+      "Art. 469."
     ]
   ],
   "aeronautica": [
@@ -8431,6 +8443,18 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title4",
       "art-29",
       "Artículo 29. Compatibilidad con otros planes existentes"
+    ],
+    [
+      "BOE-A-1984-6194",
+      "title12",
+      "art-292",
+      "Art. 292."
+    ],
+    [
+      "BOE-A-1984-6194",
+      "title12",
+      "art-297",
+      "Art. 297."
     ]
   ],
   "aesa": [
@@ -8933,6 +8957,12 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title6",
       "art-70",
       "Artículo 70. Tasa por la prestación de servicios y real"
+    ],
+    [
+      "BOE-A-2020-17339",
+      "title6",
+      "art-79",
+      "Artículo 79. Tasa por la prestación de servicios y real"
     ]
   ],
   "aerobio": [
@@ -8941,6 +8971,12 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2022-23052",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "aerogenerador": [
@@ -9173,6 +9209,12 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title3",
       "art-8",
       "Artículo 8. Competencias y funciones."
+    ],
+    [
+      "BOE-A-2022-23052",
+      "title2",
+      "art-4",
+      "Artículo 4. Requisitos generales."
     ]
   ],
   "aerotransportados": [
@@ -10847,6 +10889,18 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title6",
       "art-104",
       "Artículo 104. Tasas."
+    ],
+    [
+      "BOE-A-1984-6194",
+      "title16",
+      "art-342",
+      "Art. 342."
+    ],
+    [
+      "BOE-A-2020-17339",
+      "title6",
+      "art-75",
+      "Artículo 75. Tasa por reserva del dominio público radio"
     ]
   ],
   "aeronavegabilidad": [

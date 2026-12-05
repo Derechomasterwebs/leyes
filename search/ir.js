@@ -885,6 +885,24 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title4",
       "art-28",
       "Artículo 28. Examen y depósito de efectos y enseres per"
+    ],
+    [
+      "BOE-A-2002-4919",
+      "title1",
+      "art-2",
+      "Artículo 2. Modalidades de utilización."
+    ],
+    [
+      "BOE-A-2018-12836",
+      "title4",
+      "art-17",
+      "Artículo 17. Decisión sobre las modificaciones de los p"
+    ],
+    [
+      "BOE-A-2024-23271",
+      "title1",
+      "art-8",
+      "Artículo 8. Uniformidad, acreditación y vehículos."
     ]
   ],
   "ira": [
@@ -2593,6 +2611,24 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title2",
       "art-7",
       "Artículo 7. Instalaciones y medios básicos."
+    ],
+    [
+      "BOE-A-2013-12887",
+      "title3",
+      "art-26",
+      "Artículo 26. Principios de buen gobierno."
+    ],
+    [
+      "BOE-A-1979-23945",
+      "title5",
+      "art-27",
+      "Artículo 27. Condiciones de los Peritos."
+    ],
+    [
+      "BOE-A-1979-23945",
+      "title7",
+      "art-43",
+      "Artículo 43. Insuficiencia de cobertura de riesgos por "
     ]
   ],
   "irrecurrible": [
@@ -2931,6 +2967,18 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title6",
       "art-84",
       "Artículo 84. Gravamen de rentas irregulares."
+    ],
+    [
+      "BOE-A-2011-13239",
+      "title4",
+      "art-44",
+      "Artículo 44. Casos en que no es necesario publicar conv"
+    ],
+    [
+      "BOE-A-1985-8124",
+      "title2",
+      "art-7",
+      "Art. 7. Requisitos de acceso al subsidio."
     ]
   ],
   "irregularidades": [
@@ -3749,6 +3797,48 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title7",
       "art-59",
       "Artículo 59. Infracciones de los usuarios y centros de "
+    ],
+    [
+      "BOE-A-2017-3550",
+      "title2",
+      "art-36",
+      "Artículo 36. Oposición a la concesión."
+    ],
+    [
+      "BOE-A-2017-3550",
+      "title3",
+      "art-56",
+      "Artículo 56. Examen de la solicitud."
+    ],
+    [
+      "BOE-A-2017-3550",
+      "title4",
+      "art-61",
+      "Artículo 61. Oposiciones."
+    ],
+    [
+      "BOE-A-2017-3550",
+      "title5",
+      "art-67",
+      "Artículo 67. Retirada de la solicitud."
+    ],
+    [
+      "BOE-A-2017-3550",
+      "title5",
+      "art-71",
+      "Artículo 71. Examen y resolución de la solicitud."
+    ],
+    [
+      "BOE-A-2017-3550",
+      "title8",
+      "art-92",
+      "Artículo 92. Renuncia total o parcial de la patente."
+    ],
+    [
+      "BOE-A-2018-12836",
+      "title4",
+      "art-11",
+      "Artículo 11. Financiación de retiradas y de operaciones"
     ]
   ],
   "irrevocables": [
@@ -3799,6 +3889,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title25",
       "art-997",
       "Artículo 997."
+    ],
+    [
+      "BOE-A-2020-5315",
+      "title1",
+      "art-4",
+      "Artículo 4. Autorización para el otorgamiento de avales"
     ]
   ],
   "irrevocabilidad": [
@@ -4121,6 +4217,78 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title2",
       "art-60",
       "Artículo 60. Adopción de medidas cautelares."
+    ],
+    [
+      "BOE-A-2017-3550",
+      "title2",
+      "art-42",
+      "Artículo 42. Procedimiento de revocación o limitación."
+    ],
+    [
+      "BOE-A-2017-3550",
+      "title5",
+      "art-71",
+      "Artículo 71. Examen y resolución de la solicitud."
+    ],
+    [
+      "BOE-A-2017-3550",
+      "title6",
+      "art-82",
+      "Artículo 82. Procedimiento de inscripción de cesiones, "
+    ],
+    [
+      "BOE-A-2017-3550",
+      "title6",
+      "art-83",
+      "Artículo 83. Solicitud de inscripción de ofrecimiento d"
+    ],
+    [
+      "BOE-A-2017-3550",
+      "title6",
+      "art-84",
+      "Artículo 84. Retirada del ofrecimiento de licencia de p"
+    ],
+    [
+      "BOE-A-2017-3550",
+      "title6",
+      "art-85",
+      "Artículo 85. Solicitud para la obtención de una licenci"
+    ],
+    [
+      "BOE-A-2017-3550",
+      "title7",
+      "art-86",
+      "Artículo 86. Solicitud de licencia obligatoria."
+    ],
+    [
+      "BOE-A-2017-3550",
+      "title9",
+      "art-94",
+      "Artículo 94. Procedimiento para la protección provision"
+    ],
+    [
+      "BOE-A-2017-3550",
+      "title9",
+      "art-95",
+      "Artículo 95. Procedimiento para la protección definitiv"
+    ],
+    [
+      "BOE-A-2017-3550",
+      "title9",
+      "art-100",
+      "Artículo 100. Procedimiento para la protección provisio"
+    ],
+    [
+      "BOE-A-2017-3550",
+      "title9",
+      "art-101",
+      "Artículo 101. Tramitación de la solicitud internacional"
+    ],
+    [
+      "BOE-A-2017-3550",
+      "title11",
+      "art-105",
+      "Artículo 105. Reducción de tasas del apartado 1 del art"
     ]
   ],
   "irrevocable": [
@@ -4339,6 +4507,24 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-1987-28141",
+      "title5",
+      "art-20",
+      "Artículo 20. Base liquidable."
+    ],
+    [
+      "BOE-A-2003-22715",
+      "title1",
+      "art-13",
+      "Artículo 13. De la entrega simplificada."
+    ],
+    [
+      "BOE-A-2017-3550",
+      "title2",
+      "art-4",
+      "Artículo 4. Requisitos de la descripción en las invenci"
     ]
   ],
   "irse": [
@@ -5117,6 +5303,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title3",
       "art-22",
       "Artículo 22. Fundamento, ejercicio y garantía de la inv"
+    ],
+    [
+      "BOE-A-1989-18727",
+      "title2",
+      "art-12",
+      "Artículo 12."
     ]
   ],
   "irrelevantes": [
@@ -6173,6 +6365,14 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title1",
       "art-7",
       "Artículo 7. Centro Nacional de Referencia de bienestar "
+    ]
+  ],
+  "irradiation": [
+    [
+      "BOE-A-2020-5315",
+      "title1",
+      "art-2",
+      "Artículo 2. Autorización para la creación del Consorcio"
     ]
   ]
 };

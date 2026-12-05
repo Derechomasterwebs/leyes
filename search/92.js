@@ -67,6 +67,24 @@ window.BOE_SEARCH_SHARDS["92"] = {
       "title1",
       "art-10",
       "Artículo 10. De las limitaciones presupuestarias."
+    ],
+    [
+      "BOE-A-2020-5315",
+      "title1",
+      "art-4",
+      "Artículo 4. Autorización para el otorgamiento de avales"
+    ],
+    [
+      "BOE-A-2020-5315",
+      "title1",
+      "art-5",
+      "Artículo 5. Cobertura presupuestaria de las ejecuciones"
+    ],
+    [
+      "BOE-A-2020-17339",
+      "title1",
+      "art-10",
+      "Artículo 10. De las limitaciones presupuestarias."
     ]
   ],
   "923m": [
@@ -149,6 +167,12 @@ window.BOE_SEARCH_SHARDS["92"] = {
       "title5",
       "art-58",
       "Artículo 58. Adquisición de acciones y participaciones "
+    ],
+    [
+      "BOE-A-2020-17339",
+      "title5",
+      "art-57",
+      "Artículo 57. Adquisición de acciones y participaciones "
     ]
   ],
   "921p": [
@@ -181,6 +205,12 @@ window.BOE_SEARCH_SHARDS["92"] = {
       "title8",
       "art-19",
       "Artículo 19. Condiciones para las nuevas modificaciones"
+    ],
+    [
+      "BOE-A-2017-3550",
+      "title9",
+      "art-101",
+      "Artículo 101. Tramitación de la solicitud internacional"
     ]
   ],
   "929d": [

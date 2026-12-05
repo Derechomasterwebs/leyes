@@ -2385,6 +2385,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title7",
       "art-59",
       "Artículo 59. Infracciones de los usuarios y centros de "
+    ],
+    [
+      "BOE-A-2017-3550",
+      "title5",
+      "art-72",
+      "Artículo 72. Datos inscribibles."
     ]
   ],
   "hospital": [
@@ -2549,6 +2555,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title2",
       "art-74",
       "Artículo 74. Contenido de la asistencia sanitaria por e"
+    ],
+    [
+      "BOE-A-2025-21210",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito subjetivo."
     ]
   ],
   "hora": [
@@ -5021,6 +5033,36 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title3",
       "art-27",
       "Artículo 27. Incentivos fiscales para inversiones en em"
+    ],
+    [
+      "BOE-A-2007-20635",
+      "title8",
+      "art-89",
+      "Artículo 89. Presupuestos."
+    ],
+    [
+      "BOE-A-2020-17339",
+      "title3",
+      "art-20",
+      "Artículo 20. Retribuciones de los Altos Cargos del Gobi"
+    ],
+    [
+      "BOE-A-2020-17339",
+      "title3",
+      "art-24",
+      "Artículo 24. Retribuciones del personal de las Fuerzas "
+    ],
+    [
+      "BOE-A-2020-17339",
+      "title3",
+      "art-25",
+      "Artículo 25. Retribuciones del personal del Cuerpo de l"
+    ],
+    [
+      "BOE-A-2020-17339",
+      "title3",
+      "art-26",
+      "Artículo 26. Retribuciones del personal del Cuerpo Naci"
     ]
   ],
   "homogeneo": [
@@ -5209,6 +5251,18 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title3",
       "art-65",
       "Artículo 65. Libros y registros contables de las entida"
+    ],
+    [
+      "BOE-A-2013-12913",
+      "title1",
+      "art-4",
+      "Artículo 4. Cooperación en el marco de la Conferencia S"
+    ],
+    [
+      "BOE-A-2025-21210",
+      "title2",
+      "art-6",
+      "Artículo 6. Procedimiento de integración voluntaria par"
     ]
   ],
   "homogeneidad": [
@@ -5841,6 +5895,18 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title3",
       "art-25",
       "Artículo 25. Incremento de retribuciones del personal a"
+    ],
+    [
+      "BOE-A-2020-17339",
+      "title3",
+      "art-18",
+      "Artículo 18. Bases y coordinación de la planificación g"
+    ],
+    [
+      "BOE-A-2020-17339",
+      "title3",
+      "art-23",
+      "Artículo 23. Personal laboral del sector público estata"
     ]
   ],
   "hombre": [
@@ -6739,6 +6805,24 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title7",
       "art-69",
       "Artículo 69. Régimen Jurídico."
+    ],
+    [
+      "BOE-A-2020-17339",
+      "title3",
+      "art-28",
+      "Artículo 28. Retribuciones del personal estatutario y d"
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title5",
+      "art-82",
+      "Artículo 82."
+    ],
+    [
+      "BOE-A-2002-4919",
+      "title1",
+      "art-9",
+      "Artículo 9. Elementos de seguridad."
     ]
   ],
   "homologara": [
@@ -7559,6 +7643,54 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title6",
       "art-71",
       "Artículo 71. Cánones ferroviarios."
+    ],
+    [
+      "BOE-A-2007-20635",
+      "title7",
+      "art-70",
+      "Artículo 70. Competencias exclusivas."
+    ],
+    [
+      "BOE-A-1984-6194",
+      "title12",
+      "art-293",
+      "Art. 293."
+    ],
+    [
+      "BOE-A-2020-17339",
+      "title3",
+      "art-23",
+      "Artículo 23. Personal laboral del sector público estata"
+    ],
+    [
+      "BOE-A-2020-17339",
+      "title6",
+      "art-80",
+      "Artículo 80. Cánones ferroviarios."
+    ],
+    [
+      "BOE-A-2021-4239",
+      "title1",
+      "art-3",
+      "Artículo 3. Definición de la estructura de cargos."
+    ],
+    [
+      "BOE-A-2021-4239",
+      "title1",
+      "art-4",
+      "Artículo 4. Definición de los periodos horarios."
+    ],
+    [
+      "BOE-A-2021-4239",
+      "title1",
+      "art-5",
+      "Artículo 5. Facturación de los cargos."
+    ],
+    [
+      "BOE-A-2021-4239",
+      "title1",
+      "art-7",
+      "Artículo 7. Aprobación y publicación de los precios de "
     ]
   ],
   "hoja": [
@@ -10181,6 +10313,18 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title4",
       "art-47",
       "Artículo 47. Revalorización y modificación de los valor"
+    ],
+    [
+      "BOE-A-2020-17339",
+      "title6",
+      "art-67",
+      "Artículo 67. Impuesto sobre Actividades Económicas."
+    ],
+    [
+      "BOE-A-2020-17339",
+      "title8",
+      "art-119",
+      "Artículo 119. Bases y tipos de cotización a la Segurida"
     ]
   ],
   "honor": [
@@ -10771,6 +10915,24 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title7",
       "art-58",
       "Artículo 58. Infracciones del personal que desempeñe fu"
+    ],
+    [
+      "BOE-A-1984-6194",
+      "title22",
+      "art-466",
+      "Art. 466."
+    ],
+    [
+      "BOE-A-1984-6194",
+      "title22",
+      "art-467",
+      "Art. 467."
+    ],
+    [
+      "BOE-A-2024-23271",
+      "title1",
+      "art-5",
+      "Artículo 5. Facultades."
     ]
   ],
   "horario": [
@@ -12431,6 +12593,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title1",
       "art-5",
       "Artículo 5. Condiciones generales de aplicación de las "
+    ],
+    [
+      "BOE-A-2020-17339",
+      "title6",
+      "art-72",
+      "Artículo 72. Impuesto Especial sobre la Electricidad."
     ]
   ],
   "hospitalizacion": [
@@ -14005,6 +14173,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title1",
       "art-9",
       "Artículo 9."
+    ],
+    [
+      "BOE-A-2024-814",
+      "title3",
+      "art-7",
+      "Artículo 7. Departamentos Docentes."
     ]
   ],
   "hoteles": [
@@ -14455,6 +14629,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title6",
       "art-75",
       "Artículo 75. Impuesto sobre el Valor Añadido."
+    ],
+    [
+      "BOE-A-2023-7417",
+      "title3",
+      "art-25",
+      "Artículo 25. Bienes y servicios de naturaleza turística"
     ]
   ],
   "homofobia": [
@@ -15535,6 +15715,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title3",
       "art-19",
       "Artículo 19. Requisitos generales."
+    ],
+    [
+      "BOE-A-2020-10194",
+      "title7",
+      "art-35",
+      "Artículo 35. Capacidad sancionadora."
     ]
   ],
   "hospitalario": [
@@ -16645,6 +16831,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title6",
       "art-148",
       "Artículo 148. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2018-12699",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "hospitales": [
@@ -17891,6 +18083,48 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title3",
       "art-17",
       "Artículo 17. Cuantía de las ayudas."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title3",
+      "art-8",
+      "Artículo 8."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title3",
+      "art-9",
+      "Artículo 9."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title7",
+      "art-107",
+      "Artículo 107."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title8",
+      "art-199",
+      "Artículo 199."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title8",
+      "art-201",
+      "Artículo 201."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title8",
+      "art-202",
+      "Artículo 202."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title8",
+      "art-206",
+      "Artículo 206."
     ]
   ],
   "honorarios": [
@@ -18861,6 +19095,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title1",
       "art-10",
       "Artículo 10. Prohibiciones."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title3",
+      "art-9",
+      "Artículo 9."
     ]
   ],
   "homologada": [
@@ -18995,6 +19235,18 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title2",
       "art-7",
       "Artículo 7. Estructuras de seguridad en caso de vuelco."
+    ],
+    [
+      "BOE-A-2020-10194",
+      "title6",
+      "art-30",
+      "Artículo 30. Adquisición de la condición de colegiado."
+    ],
+    [
+      "BOE-A-2002-4919",
+      "title1",
+      "art-9",
+      "Artículo 9. Elementos de seguridad."
     ]
   ],
   "hotelera": [
@@ -19113,6 +19365,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title1",
       "articulo-primero-modificacion-del-reglamento-electrotecnico-",
       "Artículo primero. Modificación del Reglamento electroté"
+    ],
+    [
+      "BOE-A-2022-23052",
+      "title2",
+      "art-15",
+      "Artículo 15. Aplicación de los residuos valorizables a "
     ]
   ],
   "homenaje": [
@@ -19181,6 +19439,18 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title3",
       "art-21",
       "Artículo 21. Tradición militar en los Ejércitos."
+    ],
+    [
+      "BOE-A-1984-6194",
+      "title22",
+      "art-454",
+      "Art. 454."
+    ],
+    [
+      "BOE-A-2024-814",
+      "title3",
+      "art-10",
+      "Artículo 10. Claustro."
     ]
   ],
   "hoteleras": [
@@ -19727,6 +19997,18 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title6",
       "art-78",
       "Artículo 78. Tipos impositivos."
+    ],
+    [
+      "BOE-A-2018-12836",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2018-12836",
+      "title4",
+      "art-12",
+      "Artículo 12. Condiciones de aplicación de la ayuda para"
     ]
   ],
   "hospedaje": [
@@ -19833,6 +20115,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title4",
       "articulo-sesenta-y-seis",
       "Artículo sesenta y seis"
+    ],
+    [
+      "BOE-A-2024-23271",
+      "title1",
+      "art-8",
+      "Artículo 8. Uniformidad, acreditación y vehículos."
     ]
   ],
   "horquilla": [
@@ -20225,6 +20513,18 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title1",
       "art-6",
       "Artículo 6."
+    ],
+    [
+      "BOE-A-1984-6194",
+      "title22",
+      "art-453",
+      "Art. 453."
+    ],
+    [
+      "BOE-A-1984-6194",
+      "title22",
+      "art-454",
+      "Art. 454."
     ]
   ],
   "horarias": [
@@ -20509,6 +20809,18 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title2",
       "art-13",
       "Artículo 13. Módulo económico de distribución de fondos"
+    ],
+    [
+      "BOE-A-2020-17339",
+      "title2",
+      "art-13",
+      "Artículo 13. Módulo económico de distribución de fondos"
+    ],
+    [
+      "BOE-A-2020-17339",
+      "title6",
+      "art-80",
+      "Artículo 80. Cánones ferroviarios."
     ]
   ],
   "honorifica": [
@@ -20609,6 +20921,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title1",
       "art-12",
       "Artículo 12."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title14",
+      "art-313",
+      "Artículo 313."
     ]
   ],
   "horizontales": [
@@ -20887,6 +21205,18 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title1",
       "art-9",
       "Artículo 9. Competencias específicas en materia de modi"
+    ],
+    [
+      "BOE-A-2020-17339",
+      "title1",
+      "art-9",
+      "Artículo 9. Competencias específicas en materia de modi"
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title7",
+      "art-134",
+      "Artículo 134."
     ]
   ],
   "honorario": [
@@ -21611,6 +21941,24 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title1",
       "art-8",
       "Artículo 8. Competencias especificas en materia de modi"
+    ],
+    [
+      "BOE-A-2020-17339",
+      "title1",
+      "art-9",
+      "Artículo 9. Competencias específicas en materia de modi"
+    ],
+    [
+      "BOE-A-2020-17339",
+      "title7",
+      "art-103",
+      "Artículo 103. Determinación de las entregas a cuenta."
+    ],
+    [
+      "BOE-A-2020-17339",
+      "title7",
+      "art-104",
+      "Artículo 104. Liquidación definitiva."
     ]
   ],
   "hospederia": [
@@ -21865,6 +22213,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title1",
       "art-5",
       "Artículo 5. Funcionamiento."
+    ],
+    [
+      "BOE-A-2020-10194",
+      "title4",
+      "art-22",
+      "Artículo 22. Carácter de los cargos."
     ]
   ],
   "homologo": [
@@ -22423,6 +22777,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title4",
       "art-130",
       "Artículo 130. Enumeración de medidas de seguridad."
+    ],
+    [
+      "BOE-A-2020-17339",
+      "title6",
+      "art-80",
+      "Artículo 80. Cánones ferroviarios."
     ]
   ],
   "homopolar": [
@@ -22901,6 +23261,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title2",
       "art-20",
       "Artículo 20. Información necesaria en la oferta comerci"
+    ],
+    [
+      "BOE-A-1991-628",
+      "title2",
+      "art-4",
+      "Artículo 4. Cláusula general."
     ]
   ],
   "holistico": [
@@ -23637,6 +24003,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title32",
       "art-1608",
       "Artículo 1608."
+    ],
+    [
+      "BOE-A-2020-7432",
+      "title6",
+      "art-32",
+      "Artículo 32. Disposición de remanentes de fondos transf"
     ]
   ],
   "homenajes": [
@@ -24043,6 +24415,18 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title1",
       "art-9",
       "Artículo 9."
+    ],
+    [
+      "BOE-A-1984-6194",
+      "title12",
+      "art-295",
+      "Art. 295."
+    ],
+    [
+      "BOE-A-1984-6194",
+      "title22",
+      "art-454",
+      "Art. 454."
     ]
   ],
   "hortaliza": [
@@ -24575,6 +24959,14 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title2",
       "art-17",
       "Artículo 17. Contenido del escrito de oposición."
+    ]
+  ],
+  "hombro": [
+    [
+      "BOE-A-1984-6194",
+      "title22",
+      "art-468",
+      "Art. 468."
     ]
   ]
 };

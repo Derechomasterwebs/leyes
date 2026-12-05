@@ -6787,6 +6787,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-2-2006-de-3-d",
       "Artículo único. Modificación de la Ley Orgánica 2/2006,"
+    ],
+    [
+      "BOE-A-1987-16791",
+      "title3",
+      "art-60",
+      "Artículo 60"
     ]
   ],
   "nulo": [
@@ -7389,6 +7395,18 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title4",
       "art-11",
       "Artículo 11. Modificación de la Ley 36/2011, de 10 de o"
+    ],
+    [
+      "BOE-A-2011-13239",
+      "title5",
+      "art-57",
+      "Artículo 57. Consecuencias jurídicas de la declaración "
+    ],
+    [
+      "BOE-A-1985-8124",
+      "title1",
+      "art-3",
+      "Art. 3. Duración de la prestación."
     ]
   ],
   "nula": [
@@ -7883,6 +7901,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title4",
       "art-11",
       "Artículo 11. Modificación de la Ley 36/2011, de 10 de o"
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title4",
+      "art-75",
+      "Artículo 75."
     ]
   ],
   "nulas": [
@@ -8251,6 +8275,18 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title5",
       "art-45",
       "Artículo 45. Prohibición de discriminación a favor de c"
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title3",
+      "art-30",
+      "Artículo 30."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title11",
+      "art-258",
+      "Artículo 258."
     ]
   ],
   "nulos": [
@@ -8925,6 +8961,48 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title1",
       "articulo-primero",
       "Artículo primero."
+    ],
+    [
+      "BOE-A-2020-17339",
+      "title3",
+      "art-32",
+      "Artículo 32. Determinación o modificación de retribucio"
+    ],
+    [
+      "BOE-A-2020-17339",
+      "title3",
+      "art-34",
+      "Artículo 34. Competencia del Ministerio de Hacienda en "
+    ],
+    [
+      "BOE-A-2020-10194",
+      "title8",
+      "art-43",
+      "Artículo 43. Nulidad y anulabilidad."
+    ],
+    [
+      "BOE-A-1987-14115",
+      "title2",
+      "art-27",
+      "Artículo 27."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title3",
+      "art-33",
+      "Artículo 33."
+    ],
+    [
+      "BOE-A-1995-16257",
+      "title3",
+      "art-24",
+      "Artículo 24. Indivisión."
+    ],
+    [
+      "BOE-A-2011-13239",
+      "title5",
+      "art-56",
+      "Artículo 56. Supuestos especiales de nulidad contractua"
     ]
   ],
   "numerosa": [
@@ -9245,6 +9323,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-2-2006-de-3-d",
       "Artículo único. Modificación de la Ley Orgánica 2/2006,"
+    ],
+    [
+      "BOE-A-2020-501",
+      "title1",
+      "art-1",
+      "Artículo 1. Normas sobre determinación y revalorización"
     ]
   ],
   "nuclear": [
@@ -11423,6 +11507,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title8",
       "art-106",
       "Artículo 106. Bases y tipos de cotización a la Segurida"
+    ],
+    [
+      "BOE-A-2020-17339",
+      "title8",
+      "art-119",
+      "Artículo 119. Bases y tipos de cotización a la Segurida"
     ]
   ],
   "nucleo": [
@@ -12013,6 +12103,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title6",
       "art-71",
       "Artículo 71. Cánones ferroviarios."
+    ],
+    [
+      "BOE-A-2020-17339",
+      "title6",
+      "art-80",
+      "Artículo 80. Cánones ferroviarios."
     ]
   ],
   "numerados": [
@@ -12339,6 +12435,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title3",
       "art-19",
       "Artículo 19. Peticiones, quejas y recursos."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title11",
+      "art-257",
+      "Artículo 257."
     ]
   ],
   "numismatico": [
@@ -13077,6 +13179,24 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title6",
       "art-57",
       "Artículo 57. Modificación de la Ley 11/2010, de 28 de j"
+    ],
+    [
+      "BOE-A-2020-17339",
+      "title6",
+      "art-69",
+      "Artículo 69. Tipos impositivos reducidos."
+    ],
+    [
+      "BOE-A-2022-23052",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y finalidad."
+    ],
+    [
+      "BOE-A-2022-23052",
+      "title2",
+      "art-7",
+      "Artículo 7. Guías de buenas prácticas en fertilización "
     ]
   ],
   "numerador": [
@@ -13975,6 +14095,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title3",
       "art-108",
       "Artículo 108. Libro-registro."
+    ],
+    [
+      "BOE-A-1975-9248",
+      "title1",
+      "articulo-segundo",
+      "Artículo segundo."
     ]
   ],
   "nucleares": [
@@ -15487,6 +15613,18 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title4",
       "art-20",
       "Artículo 20. Derechos reales."
+    ],
+    [
+      "BOE-A-1987-28141",
+      "title4",
+      "art-11",
+      "Artículo 11. Adición de bienes."
+    ],
+    [
+      "BOE-A-1987-28141",
+      "title9",
+      "art-26",
+      "Artículo 26. Usufructo y otras instituciones."
     ]
   ],
   "nudo": [
@@ -16185,6 +16323,24 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title4",
       "art-21",
       "Artículo 21. Actividades de producción de energía eléct"
+    ],
+    [
+      "BOE-A-2024-2850",
+      "title1",
+      "art-6",
+      "Artículo 6. Limitación de las velocidades de navegación"
+    ],
+    [
+      "BOE-A-2002-4919",
+      "title1",
+      "art-10",
+      "Artículo 10. Zonas y períodos permitidos de navegación."
+    ],
+    [
+      "BOE-A-2002-4919",
+      "title1",
+      "art-11",
+      "Artículo 11. Placa de Normas Básicas de Seguridad."
     ]
   ],
   "numericamente": [
@@ -16549,6 +16705,60 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title1",
       "art-5",
       "Artículo 5. Solicitudes con una o varias propuestas de "
+    ],
+    [
+      "BOE-A-2022-23052",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y finalidad."
+    ],
+    [
+      "BOE-A-2022-23052",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación y criterios de identif"
+    ],
+    [
+      "BOE-A-2022-23052",
+      "title2",
+      "art-4",
+      "Artículo 4. Requisitos generales."
+    ],
+    [
+      "BOE-A-2022-23052",
+      "title2",
+      "art-5",
+      "Artículo 5. Obligación de registrar las operaciones de "
+    ],
+    [
+      "BOE-A-2022-23052",
+      "title2",
+      "art-6",
+      "Artículo 6. Plan de abonado."
+    ],
+    [
+      "BOE-A-2022-23052",
+      "title2",
+      "art-13",
+      "Artículo 13. Estiércoles: valor agronómico y aplicación"
+    ],
+    [
+      "BOE-A-2022-23052",
+      "title2",
+      "art-15",
+      "Artículo 15. Aplicación de los residuos valorizables a "
+    ],
+    [
+      "BOE-A-2022-23052",
+      "title2",
+      "art-17",
+      "Artículo 17. Agua de riego."
+    ],
+    [
+      "BOE-A-2022-23052",
+      "title5",
+      "art-23",
+      "Artículo 23. Competencias."
     ]
   ],
   "numera": [
@@ -16575,6 +16785,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2020-17339",
+      "title6",
+      "art-64",
+      "Artículo 64. Rentas exentas."
     ]
   ],
   "nutria": [
@@ -16789,6 +17005,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title3",
       "art-26",
       "Artículo 26. Incentivos fiscales a las actividades de i"
+    ],
+    [
+      "BOE-A-2020-17339",
+      "title6",
+      "art-64",
+      "Artículo 64. Rentas exentas."
     ]
   ],
   "numerarios": [
@@ -16949,6 +17171,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title2",
       "art-110",
       "Artículo 110. Avituallamiento de gasóleo a embarcacione"
+    ],
+    [
+      "BOE-A-2017-3550",
+      "title6",
+      "art-82",
+      "Artículo 82. Procedimiento de inscripción de cesiones, "
     ]
   ],
   "numerandolos": [
@@ -17543,6 +17771,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title4",
       "art-47",
       "Artículo 47. Medicamentos de terapia avanzada."
+    ],
+    [
+      "BOE-A-2017-3550",
+      "title2",
+      "art-3",
+      "Artículo 3. Contenido de la descripción."
     ]
   ],
   "nucal": [
@@ -17567,6 +17801,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2022-23052",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "nutricionistas": [
@@ -17607,6 +17847,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title5",
       "art-27",
       "Artículo 27. Reserva para inversiones en Canarias."
+    ],
+    [
+      "BOE-A-1975-9248",
+      "title1",
+      "articulo-undecimo",
+      "Artículo undécimo."
     ]
   ],
   "nules": [
@@ -17741,6 +17987,14 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title3",
       "art-2",
       "Art. 2. Horchatas de chufa."
+    ]
+  ],
+  "nucleicos": [
+    [
+      "BOE-A-2017-3550",
+      "title2",
+      "art-2",
+      "Artículo 2. Requisitos de la instancia de la solicitud "
     ]
   ]
 };

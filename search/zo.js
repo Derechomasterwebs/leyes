@@ -1995,6 +1995,12 @@ window.BOE_SEARCH_SHARDS["zo"] = {
       "title9",
       "art-100",
       "Artículo 100. Interferencias perjudiciales sobre el ser"
+    ],
+    [
+      "BOE-A-1979-23945",
+      "title4",
+      "art-21",
+      "Artículo 21. Proposición, pólizas y tarifas."
     ]
   ],
   "zonificacion": [
@@ -2165,6 +2171,12 @@ window.BOE_SEARCH_SHARDS["zo"] = {
       "title5",
       "art-243-quinquies",
       "Artículo 243 quinquies. Zonificación de los perímetros "
+    ],
+    [
+      "BOE-A-2007-15820",
+      "title2",
+      "art-15",
+      "Artículo 15. Documentación técnica de diseño y dimensio"
     ]
   ],
   "zonificaran": [
@@ -2627,6 +2639,12 @@ window.BOE_SEARCH_SHARDS["zo"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2025-25393",
+      "title1",
+      "art-6",
+      "Artículo 6. Actuaciones objeto de subvención y gastos s"
     ]
   ],
   "zootecnicas": [
@@ -2743,6 +2761,12 @@ window.BOE_SEARCH_SHARDS["zo"] = {
       "title6",
       "art-55",
       "Artículo 55."
+    ],
+    [
+      "BOE-A-2025-25393",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto, finalidad y régimen jurídico aplica"
     ]
   ],
   "zorro": [

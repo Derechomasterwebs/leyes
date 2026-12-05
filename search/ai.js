@@ -2377,6 +2377,18 @@ window.BOE_SEARCH_SHARDS["ai"] = {
       "title7",
       "art-87",
       "Artículo 87. Subvenciones a las Entidades Locales por s"
+    ],
+    [
+      "BOE-A-1984-6194",
+      "title16",
+      "art-353",
+      "Art. 353."
+    ],
+    [
+      "BOE-A-2025-25393",
+      "title1",
+      "art-11",
+      "Artículo 11. Compatibilidad de las subvenciones."
     ]
   ],
   "aislada": [
@@ -3069,6 +3081,18 @@ window.BOE_SEARCH_SHARDS["ai"] = {
       "title10",
       "art-60",
       "Artículo 60. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-1979-23945",
+      "title3",
+      "art-6",
+      "Artículo 6. Riesgos agrícolas."
+    ],
+    [
+      "BOE-A-1979-23945",
+      "title6",
+      "art-35",
+      "Artículo 35. Contenido."
     ]
   ],
   "aisladas": [
@@ -3503,6 +3527,18 @@ window.BOE_SEARCH_SHARDS["ai"] = {
       "title3",
       "art-81",
       "Artículo 81. Prestación de servicios con armas."
+    ],
+    [
+      "BOE-A-1987-16791",
+      "title8",
+      "art-115",
+      "Artículo 115"
+    ],
+    [
+      "BOE-A-1987-16791",
+      "title11",
+      "art-165",
+      "Artículo 165"
     ]
   ],
   "aislando": [
@@ -4001,6 +4037,18 @@ window.BOE_SEARCH_SHARDS["ai"] = {
       "title3",
       "art-7",
       "Artículo 7. Bienes inmuebles urbanos y rústicos."
+    ],
+    [
+      "BOE-A-2007-15820",
+      "title2",
+      "art-12",
+      "Artículo 12. Eficiencia energética, energías renovables"
+    ],
+    [
+      "BOE-A-1979-23945",
+      "title4",
+      "art-11",
+      "Artículo 11. Voluntariedad del Seguro."
     ]
   ],
   "aires": [
@@ -4035,6 +4083,12 @@ window.BOE_SEARCH_SHARDS["ai"] = {
       "title4",
       "art-60",
       "Artículo 60. Transporte de animales de compañía."
+    ],
+    [
+      "BOE-A-1988-11074",
+      "title1",
+      "art-1",
+      "Artículo 1. Definiciones."
     ]
   ],
   "ain": [

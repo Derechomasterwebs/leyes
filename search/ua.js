@@ -19,6 +19,12 @@ window.BOE_SEARCH_SHARDS["ua"] = {
       "title5",
       "art-52",
       "Artículo 52. Responsables de las infracciones."
+    ],
+    [
+      "BOE-A-2024-23271",
+      "title1",
+      "art-5",
+      "Artículo 5. Facultades."
     ]
   ],
   "uab": [

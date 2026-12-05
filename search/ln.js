@@ -39,6 +39,12 @@ window.BOE_SEARCH_SHARDS["ln"] = {
       "title7",
       "art-105",
       "Artículo 105. Fondos de Compensación Interterritorial."
+    ],
+    [
+      "BOE-A-2020-17339",
+      "title7",
+      "art-118",
+      "Artículo 118. Fondos de Compensación Interterritorial."
     ]
   ],
   "lnstituciones": [
@@ -71,6 +77,14 @@ window.BOE_SEARCH_SHARDS["ln"] = {
       "title2",
       "art-10",
       "Artículo 10. Estación de Mecánica Agrícola (EMA)."
+    ]
+  ],
+  "lndustrial": [
+    [
+      "BOE-A-1975-9248",
+      "title1",
+      "articulo-septimo",
+      "Artículo séptimo."
     ]
   ]
 };

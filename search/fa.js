@@ -5985,6 +5985,18 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title6",
       "art-67",
       "Artículo 67. Tasa por reserva del dominio público radio"
+    ],
+    [
+      "BOE-A-2007-20635",
+      "title3",
+      "art-16",
+      "Artículo 16. Principios rectores de las políticas públi"
+    ],
+    [
+      "BOE-A-2020-17339",
+      "title6",
+      "art-75",
+      "Artículo 75. Tasa por reserva del dominio público radio"
     ]
   ],
   "favorables": [
@@ -6815,6 +6827,24 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title2",
       "art-27",
       "Artículo 27. Concepto."
+    ],
+    [
+      "BOE-A-1987-14115",
+      "title2",
+      "art-8",
+      "Artículo 8."
+    ],
+    [
+      "BOE-A-1991-628",
+      "title3",
+      "art-27",
+      "Artículo 27. Otras prácticas engañosas."
+    ],
+    [
+      "BOE-A-2023-7417",
+      "title3",
+      "art-20",
+      "Artículo 20. Bienes y servicios de carácter social, asi"
     ]
   ],
   "favorecer": [
@@ -8399,6 +8429,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title2",
       "art-2",
       "Artículo 2. De la obligación de asegurarse."
+    ],
+    [
+      "BOE-A-2007-20635",
+      "title8",
+      "art-79",
+      "Artículo 79. Sector público."
     ]
   ],
   "facturar": [
@@ -12509,6 +12545,24 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title6",
       "art-49",
       "Artículo 49. Reintegro."
+    ],
+    [
+      "BOE-A-2025-26026",
+      "title2",
+      "art-5",
+      "Artículo 5. Compatibilidad de ayudas."
+    ],
+    [
+      "BOE-A-2013-12913",
+      "title3",
+      "art-55",
+      "Artículo 55. Infracciones en materia de evaluación de i"
+    ],
+    [
+      "BOE-A-2007-20272",
+      "title1",
+      "art-4",
+      "Artículo 4. Remisión de información."
     ]
   ],
   "facultado": [
@@ -13075,6 +13129,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title2",
       "art-16",
       "Artículo 16. Transmisión de las pensiones."
+    ],
+    [
+      "BOE-A-2020-10194",
+      "title4",
+      "art-17",
+      "Artículo 17. Decano."
     ]
   ],
   "faciliten": [
@@ -14795,6 +14855,24 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title6",
       "art-36",
       "Artículo 36. Ámbito, duración y finalidad de la asociac"
+    ],
+    [
+      "BOE-A-2007-20635",
+      "title3",
+      "art-16",
+      "Artículo 16. Principios rectores de las políticas públi"
+    ],
+    [
+      "BOE-A-2024-2850",
+      "title1",
+      "art-4",
+      "Artículo 4. Limitaciones específicas a las emisiones de"
+    ],
+    [
+      "BOE-A-2024-814",
+      "title3",
+      "art-10",
+      "Artículo 10. Claustro."
     ]
   ],
   "familiar": [
@@ -22825,6 +22903,36 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2013-12913",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2013-12913",
+      "title2",
+      "art-35",
+      "Artículo 35. Estudio de impacto ambiental."
+    ],
+    [
+      "BOE-A-2013-12913",
+      "title2",
+      "art-45",
+      "Artículo 45. Solicitud de inicio de la evaluación de im"
+    ],
+    [
+      "BOE-A-2007-15820",
+      "title2",
+      "art-13",
+      "Artículo 13. Seguridad."
+    ],
+    [
+      "BOE-A-2024-23271",
+      "title1",
+      "art-4",
+      "Artículo 4. Funciones."
     ]
   ],
   "facilitara": [
@@ -26255,6 +26363,18 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title2",
       "art-14",
       "Artículo 14. Colaboración profesional."
+    ],
+    [
+      "BOE-A-1987-16791",
+      "title9",
+      "art-118",
+      "Artículo 118"
+    ],
+    [
+      "BOE-A-2011-13239",
+      "title4",
+      "art-47",
+      "Artículo 47. Tramitación del procedimiento."
     ]
   ],
   "facilitado": [
@@ -26965,6 +27085,30 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "art-17",
       "Artículo 17. Acreditación de las condiciones subjetivas"
+    ],
+    [
+      "BOE-A-2007-15820",
+      "title2",
+      "art-24",
+      "Artículo 24. Puesta en servicio de la instalación."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title11",
+      "art-241",
+      "Artículo 241."
+    ],
+    [
+      "BOE-A-2024-1771",
+      "title1",
+      "art-5",
+      "Artículo 5. Obtención de información."
+    ],
+    [
+      "BOE-A-2024-1771",
+      "title1",
+      "art-8",
+      "Artículo 8. Determinación del Estado de residencia del "
     ]
   ],
   "familia": [
@@ -28927,6 +29071,18 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title8",
       "articulo-treinta-permisos",
       "Artículo treinta. Permisos."
+    ],
+    [
+      "BOE-A-1987-16791",
+      "title10",
+      "art-155",
+      "Artículo 155"
+    ],
+    [
+      "BOE-A-1987-14115",
+      "title2",
+      "art-13",
+      "Artículo 13."
     ]
   ],
   "facultativa": [
@@ -31433,6 +31589,30 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title2",
       "art-50",
       "Artículo 50. Desconexión por falsas alarmas."
+    ],
+    [
+      "BOE-A-1991-628",
+      "title2",
+      "art-5",
+      "Artículo 5. Actos de engaño."
+    ],
+    [
+      "BOE-A-1991-628",
+      "title3",
+      "art-22",
+      "Artículo 22. Prácticas señuelo y prácticas promocionale"
+    ],
+    [
+      "BOE-A-1991-628",
+      "title3",
+      "art-23",
+      "Artículo 23. Practicas engañosas sobre la naturaleza y "
+    ],
+    [
+      "BOE-A-1991-628",
+      "title3",
+      "art-27",
+      "Artículo 27. Otras prácticas engañosas."
     ]
   ],
   "falseados": [
@@ -36601,6 +36781,42 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title4",
       "art-120",
       "Artículo 120. Medidas de seguridad concretas."
+    ],
+    [
+      "BOE-A-1984-6194",
+      "title12",
+      "art-298",
+      "Art. 298."
+    ],
+    [
+      "BOE-A-1987-28141",
+      "title11",
+      "art-38",
+      "Artículo 38. Aplazamiento y fraccionamiento por las ofi"
+    ],
+    [
+      "BOE-A-2013-12887",
+      "title2",
+      "art-5",
+      "Artículo 5. Principios generales."
+    ],
+    [
+      "BOE-A-2017-3550",
+      "title2",
+      "art-9",
+      "Artículo 9. Resumen de la invención."
+    ],
+    [
+      "BOE-A-1999-4527",
+      "title3",
+      "art-9",
+      "Artículo 9. Local de cuidados médico-sanitarios."
+    ],
+    [
+      "BOE-A-2023-7417",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "faculta": [
@@ -38967,6 +39183,24 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title8",
       "art-45",
       "Artículo 45. Obligaciones y derechos de las empresas co"
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title10",
+      "art-222",
+      "Artículo 222."
+    ],
+    [
+      "BOE-A-2018-12836",
+      "title4",
+      "art-16",
+      "Artículo 16. Modificaciones de los programas operativos"
+    ],
+    [
+      "BOE-A-1991-628",
+      "title3",
+      "art-29",
+      "Artículo 29. Prácticas agresivas por acoso."
     ]
   ],
   "favoritismo": [
@@ -39103,6 +39337,18 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title4",
       "art-65",
       "Artículo 65. Infracciones graves."
+    ],
+    [
+      "BOE-A-2011-13239",
+      "title4",
+      "art-52",
+      "Artículo 52. Presentación de ofertas y adjudicación del"
+    ],
+    [
+      "BOE-A-2024-814",
+      "title5",
+      "art-27",
+      "Artículo 27. Deberes académicos del alumnado."
     ]
   ],
   "falsee": [
@@ -39141,6 +39387,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title35",
       "art-584",
       "Artículo 584."
+    ],
+    [
+      "BOE-A-2011-13239",
+      "title4",
+      "art-52",
+      "Artículo 52. Presentación de ofertas y adjudicación del"
     ]
   ],
   "factura": [
@@ -42483,6 +42735,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title3",
       "art-8",
       "Artículo 8. Protección y promoción de la lengua de sign"
+    ],
+    [
+      "BOE-A-2022-23052",
+      "title2",
+      "art-12",
+      "Artículo 12. Productos fertilizantes nitrogenados."
     ]
   ],
   "fabriquen": [
@@ -43901,6 +44159,18 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "art-4",
       "Artículo 4. Libre circulación de bienes."
+    ],
+    [
+      "BOE-A-2011-13239",
+      "title4",
+      "art-53",
+      "Artículo 53. Definición."
+    ],
+    [
+      "BOE-A-2011-13239",
+      "title6",
+      "art-63",
+      "Artículo 63. Normas para la adjudicación de los subcont"
     ]
   ],
   "factoring": [
@@ -45487,6 +45757,18 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "articulo-segundo",
       "Artículo segundo."
+    ],
+    [
+      "BOE-A-1987-14115",
+      "title2",
+      "art-13",
+      "Artículo 13."
+    ],
+    [
+      "BOE-A-2017-3550",
+      "title11",
+      "art-105",
+      "Artículo 105. Reducción de tasas del apartado 1 del art"
     ]
   ],
   "facture": [
@@ -46175,6 +46457,24 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title3",
       "art-25",
       "Artículo 25. Incremento de retribuciones del personal a"
+    ],
+    [
+      "BOE-A-2020-17339",
+      "title3",
+      "art-23",
+      "Artículo 23. Personal laboral del sector público estata"
+    ],
+    [
+      "BOE-A-2020-17339",
+      "title7",
+      "art-113",
+      "Artículo 113. Retenciones a practicar a las Entidades l"
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title8",
+      "art-203",
+      "Artículo 203."
     ]
   ],
   "farmacia": [
@@ -47435,6 +47735,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-2-2006-de-3-d",
       "Artículo único. Modificación de la Ley Orgánica 2/2006,"
+    ],
+    [
+      "BOE-A-2007-20635",
+      "title3",
+      "art-13",
+      "Artículo 13. Derechos sociales."
     ]
   ],
   "falsificacion": [
@@ -47661,6 +47967,24 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title15",
       "art-254",
       "Artículo 254. Infracciones y sanciones en el orden soci"
+    ],
+    [
+      "BOE-A-1991-628",
+      "title2",
+      "art-5",
+      "Artículo 5. Actos de engaño."
+    ],
+    [
+      "BOE-A-1991-628",
+      "title2",
+      "art-7",
+      "Artículo 7. Omisiones engañosas."
+    ],
+    [
+      "BOE-A-1991-628",
+      "title3",
+      "art-20",
+      "Artículo 20. Practicas engañosas por confusión para los"
     ]
   ],
   "fallo": [
@@ -49115,6 +49439,30 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title7",
       "art-57",
       "Artículo 57. Infracciones de las empresas que desarroll"
+    ],
+    [
+      "BOE-A-1979-23945",
+      "title4",
+      "art-15",
+      "Artículo 15. Caducidad."
+    ],
+    [
+      "BOE-A-1991-628",
+      "title2",
+      "art-12",
+      "Artículo 12. Explotación de la reputación ajena."
+    ],
+    [
+      "BOE-A-1991-628",
+      "title3",
+      "art-27",
+      "Artículo 27. Otras prácticas engañosas."
+    ],
+    [
+      "BOE-A-1991-628",
+      "title4",
+      "art-32",
+      "Artículo 32. Acciones."
     ]
   ],
   "farmaceuticas": [
@@ -50011,6 +50359,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title2",
       "art-12",
       "Artículo 12. Responsabilidad."
+    ],
+    [
+      "BOE-A-1987-28141",
+      "title10",
+      "art-32",
+      "Artículo 32. Deberes de las autoridades, funcionarios y"
     ]
   ],
   "facilitados": [
@@ -50721,6 +51075,18 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title2",
       "art-12",
       "Artículo 12. Obligaciones del personal."
+    ],
+    [
+      "BOE-A-2024-814",
+      "title5",
+      "art-25",
+      "Artículo 25. Régimen de internado o externado."
+    ],
+    [
+      "BOE-A-1995-5917",
+      "title2",
+      "art-12",
+      "Artículo 12. Prueba del ejercicio de la actividad."
     ]
   ],
   "fallado": [
@@ -50887,6 +51253,18 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title8",
       "art-59",
       "Artículo 59. Visitas a los centros de las organizacione"
+    ],
+    [
+      "BOE-A-1987-16791",
+      "title10",
+      "art-131",
+      "Artículo 131"
+    ],
+    [
+      "BOE-A-2017-3550",
+      "title2",
+      "art-20",
+      "Artículo 20. Partes omitidas de la descripción o dibujo"
     ]
   ],
   "facultativos": [
@@ -51675,6 +52053,54 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title4",
       "art-43",
       "Artículo 43. Determinación inicial de pensiones de Clas"
+    ],
+    [
+      "BOE-A-1984-6194",
+      "title13",
+      "art-302",
+      "Art. 302."
+    ],
+    [
+      "BOE-A-1984-6194",
+      "title13",
+      "art-305",
+      "Art. 305."
+    ],
+    [
+      "BOE-A-2020-17339",
+      "title3",
+      "art-27",
+      "Artículo 27. Retribuciones de los miembros de las Carre"
+    ],
+    [
+      "BOE-A-2020-17339",
+      "title4",
+      "art-36",
+      "Artículo 36. Determinación inicial de las pensiones del"
+    ],
+    [
+      "BOE-A-2020-10194",
+      "title3",
+      "art-5",
+      "Artículo 5. Funciones."
+    ],
+    [
+      "BOE-A-1989-18727",
+      "title2",
+      "art-7",
+      "Artículo 7."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title12",
+      "art-265",
+      "Artículo 265."
+    ],
+    [
+      "BOE-A-1999-4527",
+      "title2",
+      "art-6",
+      "Artículo 6. Prescripción, dispensación y control de fár"
     ]
   ],
   "faltaren": [
@@ -51749,6 +52175,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title5",
       "art-125",
       "Artículo 125."
+    ],
+    [
+      "BOE-A-1987-16791",
+      "title10",
+      "art-149",
+      "Artículo 149"
     ]
   ],
   "fallecidos": [
@@ -51985,6 +52417,30 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title4",
       "art-56",
       "Artículo 56. Compatibilidad de pensiones en favor de fa"
+    ],
+    [
+      "BOE-A-1989-23964",
+      "title1",
+      "art-3",
+      "Art. 3.º"
+    ],
+    [
+      "BOE-A-1987-28141",
+      "title10",
+      "art-32",
+      "Artículo 32. Deberes de las autoridades, funcionarios y"
+    ],
+    [
+      "BOE-A-2020-17339",
+      "title4",
+      "art-37",
+      "Artículo 37. Determinación inicial de las pensiones esp"
+    ],
+    [
+      "BOE-A-2020-501",
+      "title1",
+      "art-1",
+      "Artículo 1. Normas sobre determinación y revalorización"
     ]
   ],
   "falsedades": [
@@ -52337,6 +52793,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title4",
       "art-32",
       "Artículo 32. Vigilantes de seguridad y su especialidad."
+    ],
+    [
+      "BOE-A-2017-3550",
+      "title2",
+      "art-43",
+      "Artículo 43. Petición de limitación estando pendiente u"
     ]
   ],
   "facilitan": [
@@ -52877,6 +53339,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title3",
       "art-49",
       "Artículo 49. Tributos locales."
+    ],
+    [
+      "BOE-A-2017-3550",
+      "title12",
+      "art-108",
+      "Artículo 108. Acreditación de la representación en inve"
     ]
   ],
   "farmacologicos": [
@@ -53675,6 +54143,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title5",
       "art-83",
       "Artículo 83. Multiplicando en caso de víctimas con ingr"
+    ],
+    [
+      "BOE-A-1987-28141",
+      "title5",
+      "art-20",
+      "Artículo 20. Base liquidable."
     ]
   ],
   "fallecido": [
@@ -54535,6 +55009,18 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "articulo-segundo",
       "Artículo segundo."
+    ],
+    [
+      "BOE-A-1987-28141",
+      "title5",
+      "art-20",
+      "Artículo 20. Base liquidable."
+    ],
+    [
+      "BOE-A-2020-17339",
+      "title4",
+      "art-36",
+      "Artículo 36. Determinación inicial de las pensiones del"
     ]
   ],
   "fabriles": [
@@ -54823,6 +55309,18 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "art-12",
       "Artículo 12. Establecimientos fabricantes y/o comercial"
+    ],
+    [
+      "BOE-A-2022-23052",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2022-23052",
+      "title3",
+      "art-18",
+      "Artículo 18. Registro general de fabricantes y otros ag"
     ]
   ],
   "fabricarse": [
@@ -54885,6 +55383,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "art-12",
       "Artículo 12. Garantía y servicio postventa."
+    ],
+    [
+      "BOE-A-2023-7417",
+      "title3",
+      "art-16",
+      "Artículo 16. En el ámbito del consumo."
     ]
   ],
   "fabricados": [
@@ -55427,6 +55931,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title5",
       "art-58",
       "Artículo 58. Ayudas técnicas y productos de apoyo para "
+    ],
+    [
+      "BOE-A-2011-13239",
+      "title4",
+      "art-44",
+      "Artículo 44. Casos en que no es necesario publicar conv"
     ]
   ],
   "fabricadas": [
@@ -55581,6 +56091,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title4",
       "art-25",
       "Artículo 25. Valoración de las deudas."
+    ],
+    [
+      "BOE-A-1995-5917",
+      "title2",
+      "art-17",
+      "Artículo 17. Baja de oficio como consecuencia de la dec"
     ]
   ],
   "fallidos": [
@@ -55661,6 +56177,18 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title5",
       "art-57",
       "Artículo 57. Avales para garantizar valores de renta fi"
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title13",
+      "art-280",
+      "Artículo 280."
+    ],
+    [
+      "BOE-A-1995-5917",
+      "title2",
+      "art-17",
+      "Artículo 17. Baja de oficio como consecuencia de la dec"
     ]
   ],
   "falso": [
@@ -56609,6 +57137,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "art-3",
       "Artículo 3. Modificación del Real Decreto 897/2017, de "
+    ],
+    [
+      "BOE-A-2018-12836",
+      "title2",
+      "art-3",
+      "Artículo 3. Cálculo."
     ]
   ],
   "facturadas": [
@@ -58129,6 +58663,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title6",
       "articulo-setenta-y-ocho-impuesto-sobre-actividades-economica",
       "Artículo setenta y ocho. Impuesto sobre Actividades Eco"
+    ],
+    [
+      "BOE-A-2017-3550",
+      "title2",
+      "art-2",
+      "Artículo 2. Requisitos de la instancia de la solicitud "
     ]
   ],
   "facturarse": [
@@ -58647,6 +59187,18 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title3",
       "art-11",
       "Artículo 11. Administración de Justicia."
+    ],
+    [
+      "BOE-A-2023-7417",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2023-7417",
+      "title3",
+      "art-27",
+      "Artículo 27. Administraciones públicas."
     ]
   ],
   "facilitadoras": [
@@ -58829,6 +59381,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title6",
       "art-67",
       "Artículo 67. Tasa por reserva del dominio público radio"
+    ],
+    [
+      "BOE-A-2020-17339",
+      "title6",
+      "art-75",
+      "Artículo 75. Tasa por reserva del dominio público radio"
     ]
   ],
   "facilitadores": [
@@ -58995,6 +59553,18 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title17",
       "art-181",
       "Artículo 181."
+    ],
+    [
+      "BOE-A-1999-4527",
+      "title2",
+      "art-3",
+      "Artículo 3. Tipos de botiquines y su contenido."
+    ],
+    [
+      "BOE-A-1999-4527",
+      "title2",
+      "art-6",
+      "Artículo 6. Prescripción, dispensación y control de fár"
     ]
   ],
   "favorecedora": [
@@ -59145,6 +59715,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-1991-628",
+      "title3",
+      "art-23",
+      "Artículo 23. Practicas engañosas sobre la naturaleza y "
     ]
   ],
   "facilitarla": [
@@ -60025,6 +60601,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-1979-23945",
+      "title5",
+      "art-29",
+      "Artículo 29. Cometido de los Peritos."
     ]
   ],
   "facto": [
@@ -60203,6 +60785,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "art-11",
       "Artículo 11. Investigación y restauración."
+    ],
+    [
+      "BOE-A-2024-2850",
+      "title1",
+      "art-7",
+      "Artículo 7. Limitaciones y prohibiciones de fondeo."
     ]
   ],
   "falda": [
@@ -60361,6 +60949,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title4",
       "art-35",
       "Artículo 35."
+    ],
+    [
+      "BOE-A-2013-12913",
+      "title2",
+      "art-41",
+      "Artículo 41. Declaración de impacto ambiental."
     ]
   ],
   "fardos": [
@@ -60985,6 +61579,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title2",
       "art-16",
       "Artículo 16. Transmisión de las pensiones."
+    ],
+    [
+      "BOE-A-1987-28141",
+      "title5",
+      "art-20",
+      "Artículo 20. Base liquidable."
     ]
   ],
   "fallezcan": [
@@ -61087,6 +61687,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title3",
       "art-10",
       "Artículo 10. Prestaciones de muerte y supervivencia cau"
+    ],
+    [
+      "BOE-A-2017-3550",
+      "title2",
+      "art-37",
+      "Artículo 37. Presentación y tramitación de las oposicio"
     ]
   ],
   "fallecio": [
@@ -61181,6 +61787,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "art-6",
       "Artículo 6. Secretaría de Estado de Telecomunicaciones "
+    ],
+    [
+      "BOE-A-2020-5315",
+      "title1",
+      "art-2",
+      "Artículo 2. Autorización para la creación del Consorcio"
     ]
   ],
   "fatiga": [
@@ -61221,6 +61833,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title2",
       "art-10",
       "Artículo 10. Información y asistencia sobre juego segur"
+    ],
+    [
+      "BOE-A-2017-3550",
+      "title12",
+      "art-109",
+      "Artículo 109. Prueba de aptitud."
     ]
   ],
   "familiarizarse": [
@@ -61665,6 +62283,18 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title3",
       "art-31",
       "Artículo 31. Exacción del impuesto."
+    ],
+    [
+      "BOE-A-1987-28141",
+      "title3",
+      "art-5",
+      "Artículo 5. Sujetos pasivos."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title14",
+      "art-302",
+      "Artículo 302."
     ]
   ],
   "fabrico": [
@@ -61761,6 +62391,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title17",
       "art-184",
       "Artículo 184."
+    ],
+    [
+      "BOE-A-2013-12887",
+      "title3",
+      "art-26",
+      "Artículo 26. Principios de buen gobierno."
     ]
   ],
   "favoritismos": [
@@ -62347,6 +62983,28 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title5",
       "art-45",
       "Artículo 45. Indemnización por secuelas en caso de fall"
+    ]
+  ],
+  "farmaco": [
+    [
+      "BOE-A-1999-4527",
+      "title2",
+      "art-3",
+      "Artículo 3. Tipos de botiquines y su contenido."
+    ],
+    [
+      "BOE-A-1999-4527",
+      "title2",
+      "art-6",
+      "Artículo 6. Prescripción, dispensación y control de fár"
+    ]
+  ],
+  "fas": [
+    [
+      "BOE-A-1979-23945",
+      "title10",
+      "art-57",
+      "Artículo 57. Normas para la distribución."
     ]
   ]
 };

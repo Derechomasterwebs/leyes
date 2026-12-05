@@ -10017,6 +10017,48 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title2",
       "art-5",
       "Artículo 5. Requisitos para el acceso al espacio contro"
+    ],
+    [
+      "BOE-A-1987-28141",
+      "title4",
+      "art-15",
+      "Artículo 15. Ajuar doméstico."
+    ],
+    [
+      "BOE-A-1987-28141",
+      "title4",
+      "art-17",
+      "Artículo 17. Deudas deducibles."
+    ],
+    [
+      "BOE-A-1987-28141",
+      "title5",
+      "art-20",
+      "Artículo 20. Base liquidable."
+    ],
+    [
+      "BOE-A-2020-17339",
+      "title4",
+      "art-44",
+      "Artículo 44. Revalorización de las pensiones no contrib"
+    ],
+    [
+      "BOE-A-2017-3550",
+      "title5",
+      "art-75",
+      "Artículo 75. Certificaciones."
+    ],
+    [
+      "BOE-A-2023-7417",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-1995-16257",
+      "title3",
+      "art-27",
+      "Artículo 27. Retracto."
     ]
   ],
   "ferias": [
@@ -10817,6 +10859,18 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title5",
       "art-48",
       "Artículo 48. Servicios de investigación privada."
+    ],
+    [
+      "BOE-A-2007-20635",
+      "title7",
+      "art-70",
+      "Artículo 70. Competencias exclusivas."
+    ],
+    [
+      "BOE-A-2007-20635",
+      "title7",
+      "art-76",
+      "Artículo 76. Competencias de ejecución."
     ]
   ],
   "ferrocarriles": [
@@ -11311,6 +11365,30 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title1",
       "art-2",
       "Artículo 2. Modificación de la Ley 39/2003, de 17 de no"
+    ],
+    [
+      "BOE-A-2007-20635",
+      "title7",
+      "art-70",
+      "Artículo 70. Competencias exclusivas."
+    ],
+    [
+      "BOE-A-2020-17339",
+      "title6",
+      "art-75",
+      "Artículo 75. Tasa por reserva del dominio público radio"
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title7",
+      "art-107",
+      "Artículo 107."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title7",
+      "art-155",
+      "Artículo 155."
     ]
   ],
   "fedatarios": [
@@ -11629,6 +11707,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title3",
       "art-14",
       "Artículo 14. Infracciones."
+    ],
+    [
+      "BOE-A-2023-7417",
+      "title3",
+      "art-24",
+      "Artículo 24. Bienes y servicios deportivos, recreativos"
     ]
   ],
   "ferroviarios": [
@@ -12447,6 +12531,18 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title1",
       "art-2",
       "Artículo 2. Modificación de la Ley 39/2003, de 17 de no"
+    ],
+    [
+      "BOE-A-2020-17339",
+      "title6",
+      "art-78",
+      "Artículo 78. Tasa por homologación de centros, certific"
+    ],
+    [
+      "BOE-A-2020-17339",
+      "title6",
+      "art-80",
+      "Artículo 80. Cánones ferroviarios."
     ]
   ],
   "ferrocarril": [
@@ -13775,6 +13871,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title1",
       "art-2",
       "Artículo 2. Justificación de determinadas operaciones f"
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title11",
+      "art-254",
+      "Artículo 254."
     ]
   ],
   "federal": [
@@ -14155,6 +14257,90 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title6",
       "art-78",
       "Artículo 78. Tipos impositivos."
+    ],
+    [
+      "BOE-A-2022-23052",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y finalidad."
+    ],
+    [
+      "BOE-A-2022-23052",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación y criterios de identif"
+    ],
+    [
+      "BOE-A-2022-23052",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2022-23052",
+      "title2",
+      "art-4",
+      "Artículo 4. Requisitos generales."
+    ],
+    [
+      "BOE-A-2022-23052",
+      "title2",
+      "art-9",
+      "Artículo 9. Apilamiento temporal de estiércoles, produc"
+    ],
+    [
+      "BOE-A-2022-23052",
+      "title2",
+      "art-10",
+      "Artículo 10. Aplicación de estiércoles, productos ferti"
+    ],
+    [
+      "BOE-A-2022-23052",
+      "title2",
+      "art-11",
+      "Artículo 11. Productos fertilizantes."
+    ],
+    [
+      "BOE-A-2022-23052",
+      "title2",
+      "art-12",
+      "Artículo 12. Productos fertilizantes nitrogenados."
+    ],
+    [
+      "BOE-A-2022-23052",
+      "title2",
+      "art-15",
+      "Artículo 15. Aplicación de los residuos valorizables a "
+    ],
+    [
+      "BOE-A-2022-23052",
+      "title3",
+      "art-18",
+      "Artículo 18. Registro general de fabricantes y otros ag"
+    ],
+    [
+      "BOE-A-2022-23052",
+      "title3",
+      "art-19",
+      "Artículo 19. Usuarios profesionales de productos fertil"
+    ],
+    [
+      "BOE-A-2022-23052",
+      "title4",
+      "art-21",
+      "Artículo 21. Acreditación de la condición de asesor en "
+    ],
+    [
+      "BOE-A-2022-23052",
+      "title4",
+      "art-22",
+      "Artículo 22. Seguimiento del asesoramiento en fertiliza"
+    ],
+    [
+      "BOE-A-2022-23052",
+      "title5",
+      "art-23",
+      "Artículo 23. Competencias."
     ]
   ],
   "fermentada": [
@@ -14703,6 +14889,18 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title7",
       "art-87",
       "Artículo 87. Cesión de la recaudación líquida por Impue"
+    ],
+    [
+      "BOE-A-2020-17339",
+      "title7",
+      "art-91",
+      "Artículo 91. Cesión de la recaudación líquida por Impue"
+    ],
+    [
+      "BOE-A-2020-17339",
+      "title7",
+      "art-99",
+      "Artículo 99. Cesión de la recaudación líquida por Impue"
     ]
   ],
   "feto": [
@@ -14941,6 +15139,18 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title6",
       "art-54",
       "Artículo 54. Hoja de servicios."
+    ],
+    [
+      "BOE-A-1987-16791",
+      "title10",
+      "art-132",
+      "Artículo 132"
+    ],
+    [
+      "BOE-A-2024-814",
+      "title5",
+      "art-29",
+      "Artículo 29. Recompensas."
     ]
   ],
   "federativas": [
@@ -15023,6 +15233,132 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title1",
       "art-5",
       "Artículo 5. Secretaría de Estado de Medio Ambiente."
+    ],
+    [
+      "BOE-A-2025-26026",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2025-26026",
+      "title1",
+      "art-2",
+      "Artículo 2. Naturaleza jurídica y adscripción."
+    ],
+    [
+      "BOE-A-2025-26026",
+      "title1",
+      "art-3",
+      "Artículo 3. Objetivos del FES-CO2."
+    ],
+    [
+      "BOE-A-2025-26026",
+      "title2",
+      "art-4",
+      "Artículo 4. Actuaciones financiables con cargo al FES-C"
+    ],
+    [
+      "BOE-A-2025-26026",
+      "title2",
+      "art-5",
+      "Artículo 5. Compatibilidad de ayudas."
+    ],
+    [
+      "BOE-A-2025-26026",
+      "title2",
+      "art-6",
+      "Artículo 6. Instrumentos jurídicos para la financiación"
+    ],
+    [
+      "BOE-A-2025-26026",
+      "title2",
+      "art-7",
+      "Artículo 7. Actuaciones de adaptación."
+    ],
+    [
+      "BOE-A-2025-26026",
+      "title2",
+      "art-8",
+      "Artículo 8. Actuaciones de reducción de emisiones."
+    ],
+    [
+      "BOE-A-2025-26026",
+      "title2",
+      "art-9",
+      "Artículo 9. Actuaciones de aumento de sumideros de carb"
+    ],
+    [
+      "BOE-A-2025-26026",
+      "title2",
+      "art-10",
+      "Artículo 10. Apoyo a proyectos emblemáticos para la des"
+    ],
+    [
+      "BOE-A-2025-26026",
+      "title2",
+      "art-11",
+      "Artículo 11. Adquisición de créditos de carbono derivad"
+    ],
+    [
+      "BOE-A-2025-26026",
+      "title2",
+      "art-12",
+      "Artículo 12. Adquisición de créditos de carbono interna"
+    ],
+    [
+      "BOE-A-2025-26026",
+      "title2",
+      "art-13",
+      "Artículo 13. Régimen jurídico aplicable a las operacion"
+    ],
+    [
+      "BOE-A-2025-26026",
+      "title2",
+      "art-14",
+      "Artículo 14. Ofertas de adquisición de créditos de carb"
+    ],
+    [
+      "BOE-A-2025-26026",
+      "title3",
+      "art-15",
+      "Artículo 15. Recursos del FES-CO2."
+    ],
+    [
+      "BOE-A-2025-26026",
+      "title3",
+      "art-16",
+      "Artículo 16. Cuentas del FES-CO2."
+    ],
+    [
+      "BOE-A-2025-26026",
+      "title3",
+      "art-17",
+      "Artículo 17. Régimen presupuestario, económico financie"
+    ],
+    [
+      "BOE-A-2025-26026",
+      "title4",
+      "art-18",
+      "Artículo 18. Órganos de Gobierno."
+    ],
+    [
+      "BOE-A-2025-26026",
+      "title4",
+      "art-19",
+      "Artículo 19. Consejo Rector."
+    ],
+    [
+      "BOE-A-2025-26026",
+      "title4",
+      "art-20",
+      "Artículo 20. Comisión Ejecutiva."
+    ],
+    [
+      "BOE-A-2025-26026",
+      "title4",
+      "art-21",
+      "Artículo 21. Apoyo técnico y gestión del FES-CO2."
     ]
   ],
   "femeninos": [
@@ -16157,6 +16493,42 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2022-23052",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2022-23052",
+      "title2",
+      "art-4",
+      "Artículo 4. Requisitos generales."
+    ],
+    [
+      "BOE-A-2022-23052",
+      "title2",
+      "art-5",
+      "Artículo 5. Obligación de registrar las operaciones de "
+    ],
+    [
+      "BOE-A-2022-23052",
+      "title2",
+      "art-11",
+      "Artículo 11. Productos fertilizantes."
+    ],
+    [
+      "BOE-A-2022-23052",
+      "title3",
+      "art-18",
+      "Artículo 18. Registro general de fabricantes y otros ag"
+    ],
+    [
+      "BOE-A-2022-23052",
+      "title5",
+      "art-25",
+      "Artículo 25. Medidas provisionales."
     ]
   ],
   "fechado": [
@@ -16385,6 +16757,30 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title3",
       "art-33",
       "Artículo 33. Recompensas, cruces y medallas."
+    ],
+    [
+      "BOE-A-1984-6194",
+      "title16",
+      "art-342",
+      "Art. 342."
+    ],
+    [
+      "BOE-A-1984-6194",
+      "title22",
+      "art-471",
+      "Art. 471."
+    ],
+    [
+      "BOE-A-1987-16791",
+      "title3",
+      "art-34",
+      "Artículo 34"
+    ],
+    [
+      "BOE-A-2020-17339",
+      "title3",
+      "art-30",
+      "Artículo 30. Recompensas, cruces, medallas y pensiones "
     ]
   ],
   "feminista": [
@@ -17861,6 +18257,24 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title1",
       "art-12",
       "Artículo 12."
+    ],
+    [
+      "BOE-A-1984-6194",
+      "title22",
+      "art-454",
+      "Art. 454."
+    ],
+    [
+      "BOE-A-1984-6194",
+      "title22",
+      "art-455",
+      "Art. 455."
+    ],
+    [
+      "BOE-A-1984-6194",
+      "title22",
+      "art-472",
+      "Art. 472."
     ]
   ],
   "fein": [
@@ -17943,6 +18357,60 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title2",
       "art-9",
       "Artículo 9. Gestión de estiércoles en la explotación."
+    ],
+    [
+      "BOE-A-2022-23052",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2022-23052",
+      "title2",
+      "art-4",
+      "Artículo 4. Requisitos generales."
+    ],
+    [
+      "BOE-A-2022-23052",
+      "title2",
+      "art-6",
+      "Artículo 6. Plan de abonado."
+    ],
+    [
+      "BOE-A-2022-23052",
+      "title2",
+      "art-7",
+      "Artículo 7. Guías de buenas prácticas en fertilización "
+    ],
+    [
+      "BOE-A-2022-23052",
+      "title3",
+      "art-18",
+      "Artículo 18. Registro general de fabricantes y otros ag"
+    ],
+    [
+      "BOE-A-2022-23052",
+      "title3",
+      "art-19",
+      "Artículo 19. Usuarios profesionales de productos fertil"
+    ],
+    [
+      "BOE-A-2022-23052",
+      "title4",
+      "art-20",
+      "Artículo 20. Asesoramiento en fertilización."
+    ],
+    [
+      "BOE-A-2022-23052",
+      "title4",
+      "art-21",
+      "Artículo 21. Acreditación de la condición de asesor en "
+    ],
+    [
+      "BOE-A-2022-23052",
+      "title4",
+      "art-22",
+      "Artículo 22. Seguimiento del asesoramiento en fertiliza"
     ]
   ],
   "ferreteria": [
@@ -18163,6 +18631,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title4",
       "art-89",
       "Artículo 89."
+    ],
+    [
+      "BOE-A-2017-3550",
+      "title6",
+      "art-82",
+      "Artículo 82. Procedimiento de inscripción de cesiones, "
     ]
   ],
   "femp": [
@@ -18407,6 +18881,18 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title1",
       "art-6",
       "Artículo 6. De los presupuestos de los Entes referidos "
+    ],
+    [
+      "BOE-A-2020-17339",
+      "title6",
+      "art-82",
+      "Artículo 82. Coeficientes correctores de aplicación a l"
+    ],
+    [
+      "BOE-A-2020-17339",
+      "title6",
+      "art-83",
+      "Artículo 83. Coeficientes correctores de aplicación a l"
     ]
   ],
   "fecharla": [
@@ -18647,6 +19133,18 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title2",
       "art-7-bis",
       "Artículo 7 bis. Ferias, exposiciones y concursos, romer"
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title11",
+      "art-249",
+      "Artículo 249."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title13",
+      "art-288",
+      "Artículo 288."
     ]
   ],
   "festivas": [
@@ -19203,6 +19701,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title5",
       "art-24",
       "Artículo 24. Requisitos de la solicitud."
+    ],
+    [
+      "BOE-A-2022-23052",
+      "title2",
+      "art-5",
+      "Artículo 5. Obligación de registrar las operaciones de "
     ]
   ],
   "fetos": [
@@ -19621,6 +20125,22 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title2",
       "art-61",
       "Artículo 61. Determinación de los ingresos procedentes "
+    ]
+  ],
+  "fertilicen": [
+    [
+      "BOE-A-2022-23052",
+      "title2",
+      "art-4",
+      "Artículo 4. Requisitos generales."
+    ]
+  ],
+  "felicitacion": [
+    [
+      "BOE-A-2024-814",
+      "title5",
+      "art-29",
+      "Artículo 29. Recompensas."
     ]
   ]
 };

@@ -111,6 +111,12 @@ window.BOE_SEARCH_SHARDS["ox"] = {
       "title4",
       "art-70",
       "Art. 70. Clasificación. Sustancias oxidantes y peróxido"
+    ],
+    [
+      "BOE-A-2024-2850",
+      "title1",
+      "art-3",
+      "Artículo 3. Limitación general de emisiones para buques"
     ]
   ],
   "oxido": [
@@ -313,6 +319,48 @@ window.BOE_SEARCH_SHARDS["ox"] = {
       "title1",
       "art-4",
       "Artículo 4. Prácticas permitidas."
+    ],
+    [
+      "BOE-A-2020-6745",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2020-6745",
+      "title2",
+      "art-15",
+      "Artículo 15. Embarcación de apoyo a buceadores."
+    ],
+    [
+      "BOE-A-2020-6745",
+      "title3",
+      "art-25",
+      "Artículo 25. Suministro simultáneo de oxígeno normobári"
+    ],
+    [
+      "BOE-A-2020-6745",
+      "title3",
+      "art-35",
+      "Artículo 35. Campana húmeda."
+    ],
+    [
+      "BOE-A-2020-6745",
+      "title3",
+      "art-40",
+      "Artículo 40. Requisitos y modo de utilización de la cam"
+    ],
+    [
+      "BOE-A-2020-6745",
+      "title3",
+      "art-56",
+      "Artículo 56. Suministro simultáneo de oxígeno normobári"
+    ],
+    [
+      "BOE-A-2022-23052",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "oxidante": [

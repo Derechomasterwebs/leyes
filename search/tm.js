@@ -33,6 +33,12 @@ window.BOE_SEARCH_SHARDS["tm"] = {
       "title6",
       "art-77",
       "Artículo 77. Cuantificación de la tasa por reserva del "
+    ],
+    [
+      "BOE-A-2023-7417",
+      "title2",
+      "art-5",
+      "Artículo 5. Obligaciones generales."
     ]
   ],
   "tmn": [

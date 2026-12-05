@@ -5771,6 +5771,18 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title6",
       "art-103",
       "Artículo 103. Tipos impositivos de los Impuestos Especi"
+    ],
+    [
+      "BOE-A-2020-10194",
+      "title7",
+      "art-37",
+      "Artículo 37. Faltas y sanciones."
+    ],
+    [
+      "BOE-A-2013-12913",
+      "title3",
+      "art-55",
+      "Artículo 55. Infracciones en materia de evaluación de i"
     ]
   ],
   "clandestino": [
@@ -11685,6 +11697,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title5",
       "art-43",
       "Artículo 43. Elevación de umbrales para la exigencia de"
+    ],
+    [
+      "BOE-A-2007-15820",
+      "title2",
+      "art-33",
+      "Artículo 33. Clasificación de defectos en las instalaci"
     ]
   ],
   "clases": [
@@ -13925,6 +13943,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title6",
       "art-72",
       "Artículo 72. Impuesto sobre Actividades Económicas."
+    ],
+    [
+      "BOE-A-2020-6745",
+      "title2",
+      "art-10",
+      "Artículo 10. Obligaciones de las empresas de buceo prof"
     ]
   ],
   "clara": [
@@ -17195,6 +17219,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title2",
       "art-4",
       "Artículo 4. Funciones."
+    ],
+    [
+      "BOE-A-2017-3550",
+      "title2",
+      "art-4",
+      "Artículo 4. Requisitos de la descripción en las invenci"
     ]
   ],
   "clausulado": [
@@ -17819,6 +17849,18 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title6",
       "art-67",
       "Artículo 67. Tasa por reserva del dominio público radio"
+    ],
+    [
+      "BOE-A-1987-16791",
+      "title10",
+      "art-137",
+      "Artículo 137"
+    ],
+    [
+      "BOE-A-2020-17339",
+      "title6",
+      "art-75",
+      "Artículo 75. Tasa por reserva del dominio público radio"
     ]
   ],
   "clemencia": [
@@ -18333,6 +18375,54 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title6",
       "art-76",
       "Artículo 76. Impuesto sobre Actividades Económicas."
+    ],
+    [
+      "BOE-A-2020-17339",
+      "title3",
+      "art-26",
+      "Artículo 26. Retribuciones del personal del Cuerpo Naci"
+    ],
+    [
+      "BOE-A-2017-3550",
+      "title2",
+      "art-51",
+      "Artículo 51. Tramitación de las solicitudes de patentes"
+    ],
+    [
+      "BOE-A-2018-12836",
+      "title6",
+      "art-25",
+      "Artículo 25. Cuenta justificativa."
+    ],
+    [
+      "BOE-A-2011-13239",
+      "title2",
+      "art-15",
+      "Artículo 15. Solvencia técnica y profesional."
+    ],
+    [
+      "BOE-A-2011-13239",
+      "title3",
+      "art-21",
+      "Artículo 21. Seguridad de la información."
+    ],
+    [
+      "BOE-A-2011-13239",
+      "title4",
+      "art-23",
+      "Artículo 23. Principios."
+    ],
+    [
+      "BOE-A-2011-13239",
+      "title5",
+      "art-59",
+      "Artículo 59. Recurso especial en materia de contratació"
+    ],
+    [
+      "BOE-A-2011-13239",
+      "title5",
+      "art-60",
+      "Artículo 60. Confidencialidad."
     ]
   ],
   "clasificado": [
@@ -18971,6 +19061,42 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title5",
       "art-43",
       "Artículo 43. Elevación de umbrales para la exigencia de"
+    ],
+    [
+      "BOE-A-2020-17339",
+      "title3",
+      "art-22",
+      "Artículo 22. Retribuciones de los funcionarios del Esta"
+    ],
+    [
+      "BOE-A-2020-17339",
+      "title3",
+      "art-24",
+      "Artículo 24. Retribuciones del personal de las Fuerzas "
+    ],
+    [
+      "BOE-A-2020-17339",
+      "title3",
+      "art-25",
+      "Artículo 25. Retribuciones del personal del Cuerpo de l"
+    ],
+    [
+      "BOE-A-2020-17339",
+      "title4",
+      "art-37",
+      "Artículo 37. Determinación inicial de las pensiones esp"
+    ],
+    [
+      "BOE-A-2007-15820",
+      "title2",
+      "art-37",
+      "Artículo 37. Requisitos para el ejercicio de la activid"
+    ],
+    [
+      "BOE-A-1999-4527",
+      "title2",
+      "art-3",
+      "Artículo 3. Tipos de botiquines y su contenido."
     ]
   ],
   "clasificadoras": [
@@ -19137,6 +19263,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title2",
       "art-9",
       "Artículo 9. Codificación de las máquinas agrícolas."
+    ],
+    [
+      "BOE-A-2011-13239",
+      "title4",
+      "art-33",
+      "Artículo 33. Selección de contratista y adjudicación de"
     ]
   ],
   "claros": [
@@ -20583,6 +20715,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title5",
       "art-17",
       "Artículo 17. Inspección y control."
+    ],
+    [
+      "BOE-A-2023-7417",
+      "title3",
+      "art-19",
+      "Artículo 19. Bienes y servicios de carácter sanitario y"
     ]
   ],
   "climatizacion": [
@@ -20783,6 +20921,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title5",
       "art-30",
       "Artículo 30. Actuaciones por parte de las administracio"
+    ],
+    [
+      "BOE-A-2007-15820",
+      "title2",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "clinicas": [
@@ -22239,6 +22383,42 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title5",
       "art-36",
       "Artículo 36. Revisión del clima de negocios a través de"
+    ],
+    [
+      "BOE-A-1984-6194",
+      "title13",
+      "art-301",
+      "Art. 301."
+    ],
+    [
+      "BOE-A-2025-26026",
+      "title1",
+      "art-3",
+      "Artículo 3. Objetivos del FES-CO2."
+    ],
+    [
+      "BOE-A-2013-12913",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2013-12913",
+      "title2",
+      "art-35",
+      "Artículo 35. Estudio de impacto ambiental."
+    ],
+    [
+      "BOE-A-2013-12913",
+      "title2",
+      "art-45",
+      "Artículo 45. Solicitud de inicio de la evaluación de im"
+    ],
+    [
+      "BOE-A-2022-23052",
+      "title2",
+      "art-12",
+      "Artículo 12. Productos fertilizantes nitrogenados."
     ]
   ],
   "clientela": [
@@ -23387,6 +23567,18 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title2",
       "art-7",
       "Artículo 7. Instalaciones y medios básicos."
+    ],
+    [
+      "BOE-A-1984-6194",
+      "title13",
+      "art-305",
+      "Art. 305."
+    ],
+    [
+      "BOE-A-2020-6745",
+      "title3",
+      "art-59",
+      "Artículo 59. Personal mínimo."
     ]
   ],
   "climaticamente": [
@@ -23841,6 +24033,24 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-2-2006-de-3-d",
       "Artículo único. Modificación de la Ley Orgánica 2/2006,"
+    ],
+    [
+      "BOE-A-2024-814",
+      "title3",
+      "art-3",
+      "Artículo 3. Dirección."
+    ],
+    [
+      "BOE-A-2024-814",
+      "title3",
+      "art-4",
+      "Artículo 4. Jefatura de Régimen Docente."
+    ],
+    [
+      "BOE-A-2024-814",
+      "title3",
+      "art-10",
+      "Artículo 10. Claustro."
     ]
   ],
   "clasico": [
@@ -23983,6 +24193,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title5",
       "art-17",
       "Artículo 17. Estructura."
+    ],
+    [
+      "BOE-A-2020-6745",
+      "title1",
+      "art-4",
+      "Artículo 4. Tipos de buceo."
     ]
   ],
   "clasifiquen": [
@@ -24391,6 +24607,18 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title5",
       "art-12",
       "Artículo 12. Bases para la utilización de cementos."
+    ],
+    [
+      "BOE-A-2025-26026",
+      "title2",
+      "art-7",
+      "Artículo 7. Actuaciones de adaptación."
+    ],
+    [
+      "BOE-A-2013-12913",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
     ]
   ],
   "cloro": [
@@ -24649,6 +24877,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title3",
       "art-27",
       "Artículo 27. Contenido de la solicitud de modificación "
+    ],
+    [
+      "BOE-A-2022-23052",
+      "title2",
+      "art-6",
+      "Artículo 6. Plan de abonado."
     ]
   ],
   "clarificar": [
@@ -24857,6 +25091,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title3",
       "art-27",
       "Artículo 27."
+    ],
+    [
+      "BOE-A-2007-20635",
+      "title4",
+      "art-23",
+      "Artículo 23. Organización y funcionamiento."
     ]
   ],
   "clarificacion": [
@@ -25181,6 +25421,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title6",
       "art-67",
       "Artículo 67. Tasa por reserva del dominio público radio"
+    ],
+    [
+      "BOE-A-2020-17339",
+      "title6",
+      "art-75",
+      "Artículo 75. Tasa por reserva del dominio público radio"
     ]
   ],
   "cl2020m": [
@@ -25971,6 +26217,38 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title7",
       "art-85",
       "Artículo 85. Cesión de rendimientos recaudatorios del I"
+    ]
+  ],
+  "clarado": [
+    [
+      "BOE-A-2007-20635",
+      "title2",
+      "art-6",
+      "Artículo 6. Símbolos de la Comunidad y fiesta oficial."
+    ]
+  ],
+  "cl2018m": [
+    [
+      "BOE-A-2020-17339",
+      "title7",
+      "art-89",
+      "Artículo 89. Cesión de rendimientos recaudatorios del I"
+    ]
+  ],
+  "cl2018p": [
+    [
+      "BOE-A-2020-17339",
+      "title7",
+      "art-97",
+      "Artículo 97. Cesión de rendimientos recaudatorios del I"
+    ]
+  ],
+  "climatizados": [
+    [
+      "BOE-A-2007-15820",
+      "title2",
+      "art-12",
+      "Artículo 12. Eficiencia energética, energías renovables"
     ]
   ]
 };

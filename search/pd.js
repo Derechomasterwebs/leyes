@@ -22,5 +22,13 @@ window.BOE_SEARCH_SHARDS["pd"] = {
       "art-5",
       "Artículo 5. Doble financiación."
     ]
+  ],
+  "pdf": [
+    [
+      "BOE-A-2018-12699",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ]
   ]
 };

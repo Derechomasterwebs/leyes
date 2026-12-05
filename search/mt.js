@@ -55,6 +55,12 @@ window.BOE_SEARCH_SHARDS["mt"] = {
       "title2",
       "art-17",
       "Artículo 17. Eficiencia energética en instalaciones de "
+    ],
+    [
+      "BOE-A-2022-23052",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación y criterios de identif"
     ]
   ],
   "mtds": [

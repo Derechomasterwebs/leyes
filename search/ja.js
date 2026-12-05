@@ -867,6 +867,12 @@ window.BOE_SEARCH_SHARDS["ja"] = {
       "title6",
       "art-72",
       "Artículo 72. Impuesto sobre Actividades Económicas."
+    ],
+    [
+      "BOE-A-2022-23052",
+      "title2",
+      "art-14",
+      "Artículo 14. Residuos valorizables: valor agronómico y "
     ]
   ],
   "jaen": [

@@ -217,6 +217,12 @@ window.BOE_SEARCH_SHARDS["ip"] = {
       "title7",
       "art-91",
       "Artículo 91. Participación de las Provincias, Comunidad"
+    ],
+    [
+      "BOE-A-2020-501",
+      "title1",
+      "art-2",
+      "Artículo 2. Mantenimiento del poder adquisitivo de las "
     ]
   ],
   "iprem": [
@@ -613,6 +619,12 @@ window.BOE_SEARCH_SHARDS["ip"] = {
       "title1",
       "art-2",
       "Artículo 2. Principios rectores."
+    ],
+    [
+      "BOE-A-2025-26026",
+      "title2",
+      "art-7",
+      "Artículo 7. Actuaciones de adaptación."
     ]
   ],
   "ipso": [
@@ -691,6 +703,12 @@ window.BOE_SEARCH_SHARDS["ip"] = {
       "title7",
       "art-80",
       "Artículo 80. Cesión de la recaudación líquida por Impue"
+    ],
+    [
+      "BOE-A-2020-17339",
+      "title7",
+      "art-92",
+      "Artículo 92. Cesión de la recaudación líquida por Impue"
     ]
   ],
   "ipp": [
@@ -735,6 +753,12 @@ window.BOE_SEARCH_SHARDS["ip"] = {
       "title7",
       "art-88",
       "Artículo 88. Cesión de la recaudación líquida por Impue"
+    ],
+    [
+      "BOE-A-2020-17339",
+      "title7",
+      "art-100",
+      "Artículo 100. Cesión de la recaudación líquida por Impu"
     ]
   ],
   "ipsi": [
@@ -761,6 +785,12 @@ window.BOE_SEARCH_SHARDS["ip"] = {
       "title7",
       "art-97",
       "Artículo 97. Otras compensaciones y subvenciones a las "
+    ],
+    [
+      "BOE-A-2020-17339",
+      "title7",
+      "art-109",
+      "Artículo 109. Otras compensaciones y subvenciones a las"
     ]
   ],
   "ipcmedio": [

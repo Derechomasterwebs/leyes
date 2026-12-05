@@ -27,6 +27,12 @@ window.BOE_SEARCH_SHARDS["pf"] = {
       "title1",
       "art-8",
       "Artículo 8. Revisión cuatrienal del ámbito subjetivo de"
+    ],
+    [
+      "BOE-A-2020-17339",
+      "title7",
+      "art-86",
+      "Artículo 86. Determinación del Fondo Complementario de "
     ]
   ],
   "pfanuali": [
@@ -91,6 +97,22 @@ window.BOE_SEARCH_SHARDS["pf"] = {
       "title1",
       "art-8",
       "Artículo 8. Revisión cuatrienal del ámbito subjetivo de"
+    ]
+  ],
+  "pfc2020m": [
+    [
+      "BOE-A-2020-17339",
+      "title7",
+      "art-86",
+      "Artículo 86. Determinación del Fondo Complementario de "
+    ]
+  ],
+  "pfc2019m": [
+    [
+      "BOE-A-2020-17339",
+      "title7",
+      "art-87",
+      "Artículo 87. Determinación de la participación total en"
     ]
   ]
 };

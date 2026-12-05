@@ -134,5 +134,13 @@ window.BOE_SEARCH_SHARDS["if"] = {
       "art-6",
       "Artículo 6. Régimen de protección preventiva."
     ]
+  ],
+  "ifmif": [
+    [
+      "BOE-A-2020-5315",
+      "title1",
+      "art-2",
+      "Artículo 2. Autorización para la creación del Consorcio"
+    ]
   ]
 };

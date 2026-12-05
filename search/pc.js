@@ -39,6 +39,12 @@ window.BOE_SEARCH_SHARDS["pc"] = {
       "title6",
       "art-63",
       "Artículo 63. Costes de arranque de despacho."
+    ],
+    [
+      "BOE-A-2023-7417",
+      "title4",
+      "art-34",
+      "Artículo 34. Contratación pública socialmente responsab"
     ]
   ],
   "pco2l": [
@@ -121,6 +127,18 @@ window.BOE_SEARCH_SHARDS["pc"] = {
       "title7",
       "art-86",
       "Artículo 86. Cesión de la recaudación líquida del Impue"
+    ],
+    [
+      "BOE-A-2020-17339",
+      "title7",
+      "art-90",
+      "Artículo 90. Cesión de la recaudación líquida del Impue"
+    ],
+    [
+      "BOE-A-2020-17339",
+      "title7",
+      "art-98",
+      "Artículo 98. Cesión de la recaudación líquida del Impue"
     ]
   ],
   "pciiee": [
@@ -219,6 +237,30 @@ window.BOE_SEARCH_SHARDS["pc"] = {
       "title7",
       "art-88",
       "Artículo 88. Cesión de la recaudación líquida por Impue"
+    ],
+    [
+      "BOE-A-2020-17339",
+      "title7",
+      "art-91",
+      "Artículo 91. Cesión de la recaudación líquida por Impue"
+    ],
+    [
+      "BOE-A-2020-17339",
+      "title7",
+      "art-92",
+      "Artículo 92. Cesión de la recaudación líquida por Impue"
+    ],
+    [
+      "BOE-A-2020-17339",
+      "title7",
+      "art-99",
+      "Artículo 99. Cesión de la recaudación líquida por Impue"
+    ],
+    [
+      "BOE-A-2020-17339",
+      "title7",
+      "art-100",
+      "Artículo 100. Cesión de la recaudación líquida por Impu"
     ]
   ],
   "pcr": [
@@ -313,6 +355,58 @@ window.BOE_SEARCH_SHARDS["pc"] = {
       "title6",
       "art-83",
       "Artículo 83. Tasas."
+    ],
+    [
+      "BOE-A-2017-3550",
+      "title2",
+      "art-2",
+      "Artículo 2. Requisitos de la instancia de la solicitud "
+    ],
+    [
+      "BOE-A-2017-3550",
+      "title2",
+      "art-14",
+      "Artículo 14. Corrección o adición de una reivindicación"
+    ],
+    [
+      "BOE-A-2017-3550",
+      "title2",
+      "art-23",
+      "Artículo 23. Examen de oficio."
+    ],
+    [
+      "BOE-A-2017-3550",
+      "title5",
+      "art-72",
+      "Artículo 72. Datos inscribibles."
+    ],
+    [
+      "BOE-A-2017-3550",
+      "title9",
+      "art-99",
+      "Artículo 99. La Oficina Española de Patentes y Marcas c"
+    ],
+    [
+      "BOE-A-2017-3550",
+      "title9",
+      "art-101",
+      "Artículo 101. Tramitación de la solicitud internacional"
+    ]
+  ],
+  "pcpp": [
+    [
+      "BOE-A-2007-21917",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ]
+  ],
+  "pcp": [
+    [
+      "BOE-A-2021-4239",
+      "title1",
+      "art-5",
+      "Artículo 5. Facturación de los cargos."
     ]
   ]
 };

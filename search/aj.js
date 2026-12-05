@@ -5403,6 +5403,12 @@ window.BOE_SEARCH_SHARDS["aj"] = {
       "title4",
       "art-11",
       "Artículo 11. Modificación de la Ley 36/2011, de 10 de o"
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title13",
+      "art-277",
+      "Artículo 277."
     ]
   ],
   "ajustan": [
@@ -5951,6 +5957,30 @@ window.BOE_SEARCH_SHARDS["aj"] = {
       "title2",
       "art-29",
       "Artículo 29. De la intervención formal del pago, objeto"
+    ],
+    [
+      "BOE-A-2017-3550",
+      "title2",
+      "art-28",
+      "Artículo 28. Solicitudes que comprendan una pluralidad "
+    ],
+    [
+      "BOE-A-2018-12836",
+      "title6",
+      "art-25",
+      "Artículo 25. Cuenta justificativa."
+    ],
+    [
+      "BOE-A-2022-23052",
+      "title2",
+      "art-11",
+      "Artículo 11. Productos fertilizantes."
+    ],
+    [
+      "BOE-A-2025-25393",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto, finalidad y régimen jurídico aplica"
     ]
   ],
   "ajusta": [
@@ -6469,6 +6499,36 @@ window.BOE_SEARCH_SHARDS["aj"] = {
       "title1",
       "art-6",
       "Artículo 6. Apertura, traslado o ampliación de establec"
+    ],
+    [
+      "BOE-A-2007-15820",
+      "title2",
+      "art-16",
+      "Artículo 16. Proyecto."
+    ],
+    [
+      "BOE-A-2017-3550",
+      "title2",
+      "art-23",
+      "Artículo 23. Examen de oficio."
+    ],
+    [
+      "BOE-A-2017-3550",
+      "title4",
+      "art-61",
+      "Artículo 61. Oposiciones."
+    ],
+    [
+      "BOE-A-2017-3550",
+      "title11",
+      "art-105",
+      "Artículo 105. Reducción de tasas del apartado 1 del art"
+    ],
+    [
+      "BOE-A-1979-23945",
+      "title8",
+      "art-44",
+      "Artículo 44. Dirección General de Seguros."
     ]
   ],
   "ajustes": [
@@ -9043,6 +9103,12 @@ window.BOE_SEARCH_SHARDS["aj"] = {
       "title4",
       "art-29",
       "Artículo 29. Información sobre los derechos y obligacio"
+    ],
+    [
+      "BOE-A-2025-25393",
+      "title1",
+      "art-7",
+      "Artículo 7. Criterios objetivos de otorgamiento."
     ]
   ],
   "ajustados": [
@@ -9411,6 +9477,18 @@ window.BOE_SEARCH_SHARDS["aj"] = {
       "title7",
       "art-58",
       "Artículo 58. Infracciones del personal que desempeñe fu"
+    ],
+    [
+      "BOE-A-2018-12836",
+      "title5",
+      "art-19",
+      "Artículo 19. Presentación."
+    ],
+    [
+      "BOE-A-2018-12836",
+      "title6",
+      "art-26",
+      "Artículo 26. Controles."
     ]
   ],
   "ajustandose": [
@@ -9869,6 +9947,18 @@ window.BOE_SEARCH_SHARDS["aj"] = {
       "title1",
       "articulo-decimotercero",
       "Artículo decimotercero."
+    ],
+    [
+      "BOE-A-1989-18727",
+      "title2",
+      "art-16",
+      "Artículo 16."
+    ],
+    [
+      "BOE-A-2013-12913",
+      "title2",
+      "art-35",
+      "Artículo 35. Estudio de impacto ambiental."
     ]
   ],
   "ajusten": [
@@ -12161,6 +12251,24 @@ window.BOE_SEARCH_SHARDS["aj"] = {
       "title1",
       "articulo-segundo",
       "Artículo segundo."
+    ],
+    [
+      "BOE-A-1987-28141",
+      "title4",
+      "art-18",
+      "Artículo 18. Normas generales."
+    ],
+    [
+      "BOE-A-2018-12836",
+      "title4",
+      "art-9",
+      "Artículo 9. Formato y contenido."
+    ],
+    [
+      "BOE-A-2018-12836",
+      "title5",
+      "art-20",
+      "Artículo 20. Financiación."
     ]
   ],
   "ajeno": [
@@ -12589,6 +12697,42 @@ window.BOE_SEARCH_SHARDS["aj"] = {
       "title2",
       "art-6",
       "Artículo 6. Vigilancia de la salud."
+    ],
+    [
+      "BOE-A-1989-18727",
+      "title3",
+      "art-23",
+      "Artículo 23."
+    ],
+    [
+      "BOE-A-2013-12913",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title7",
+      "art-107",
+      "Artículo 107."
+    ],
+    [
+      "BOE-A-2013-12887",
+      "title3",
+      "art-26",
+      "Artículo 26. Principios de buen gobierno."
+    ],
+    [
+      "BOE-A-1991-628",
+      "title2",
+      "art-11",
+      "Artículo 11. Actos de imitación."
+    ],
+    [
+      "BOE-A-1991-628",
+      "title2",
+      "art-12",
+      "Artículo 12. Explotación de la reputación ajena."
     ]
   ],
   "ajuar": [
@@ -12669,6 +12813,12 @@ window.BOE_SEARCH_SHARDS["aj"] = {
       "title2",
       "art-4",
       "Artículo 4. Bienes y derechos exentos."
+    ],
+    [
+      "BOE-A-1987-28141",
+      "title4",
+      "art-15",
+      "Artículo 15. Ajuar doméstico."
     ]
   ],
   "ajustaren": [
@@ -12877,6 +13027,12 @@ window.BOE_SEARCH_SHARDS["aj"] = {
       "title4",
       "art-47",
       "Artículo 47. Comisiones Asesoras Técnicas."
+    ],
+    [
+      "BOE-A-2007-15820",
+      "title2",
+      "art-12",
+      "Artículo 12. Eficiencia energética, energías renovables"
     ]
   ],
   "ajustarla": [

@@ -25,6 +25,12 @@ window.BOE_SEARCH_SHARDS["vc"] = {
       "title6",
       "art-71",
       "Artículo 71. Cánones ferroviarios."
+    ],
+    [
+      "BOE-A-2020-17339",
+      "title6",
+      "art-80",
+      "Artículo 80. Cánones ferroviarios."
     ]
   ],
   "vcc": [

@@ -1,0 +1,305 @@
+<!-- ART:art-1 -->
+# Artículo 1. Ámbito de los Presupuestos Generales del Estado.
+
+En los Presupuestos Generales del Estado para el ejercicio del año 2021 se integran:
+
+a) Los presupuestos con carácter limitativo de las siguientes entidades:
+
+1. Del Estado.
+
+2. De los organismos autónomos.
+
+3. De las integrantes del Sistema de la Seguridad Social.
+
+4. Del resto de entidades del sector público estatal a las que resulte de aplicación el régimen de especificaciones y de modificaciones regulado en la Ley 47/2003, de 26 de noviembre, General Presupuestaria o cuya normativa específica confiera a su presupuesto carácter limitativo.
+
+b) Los presupuestos con carácter estimativo de las siguientes entidades:
+
+1. De las entidades públicas empresariales, de las sociedades mercantiles estatales, de las fundaciones del sector público estatal y del resto de entidades del sector público estatal que aplican los principios y normas de contabilidad recogidos en el Código de Comercio y el Plan General de Contabilidad de la empresa española, así como en sus adaptaciones y disposiciones que lo desarrollan.
+
+2. De los consorcios, las universidades públicas no transferidas, los fondos sin personalidad jurídica y de las restantes entidades de derecho público del sector público administrativo estatal con presupuesto estimativo.
+
+<!-- ART:art-2 -->
+# Artículo 2.1 De la aprobación de los estados de gastos e ingresos de las entidades referidas en la letra a) del artículo 1 de la presente Ley con presupuesto limitativo.
+
+Uno. Para la ejecución de los programas integrados en los estados de gastos de los presupuestos de las entidades mencionadas en la letra a) artículo anterior se aprueban créditos en los Capítulos económicos I a VIII por importe de 456.073.237,41 miles de euros, según la distribución por programas detallada en el Anexo I de esta Ley. La agrupación por políticas de los créditos de estos programas es la siguiente:
+
+|  | Miles de euros |
+| --- | --- |
+| Justicia. | 2.048.130,86 |
+| Defensa. | 9.072.014,33 |
+| Seguridad ciudadana e instituciones penitenciarias. | 9.694.414,96 |
+| Política exterior. | 1.882.007,70 |
+| Pensiones. | 163.296.580,73 |
+| Otras prestaciones económicas. | 20.622.903,69 |
+| Servicios sociales y promoción social. | 5.201.178,94 |
+| Fomento del empleo. | 7.404.808,73 |
+| Desempleo. | 25.011.796,59 |
+| Acceso a la vivienda y fomento de la edificación. | 2.253.095,38 |
+| Gestión y administración de trabajo y economía social. | 104.150,44 |
+| Gestión y administración de la inclusión de la Seguridad Social y de la migración. | 2.499.120,21 |
+| Sanidad. | 7.329.683,78 |
+| Educación. | 4.893.456,13 |
+| Cultura. | 1.148.063,83 |
+| Agricultura, pesca y alimentación. | 8.405.077,71 |
+| Industria y energía. | 11.176.462,19 |
+| Comercio, turismo y PYMES. | 2.220.008,18 |
+| Subvenciones al transporte. | 2.618.291,54 |
+| Infraestructuras y ecosistemas resilientes. | 11.473.421,40 |
+| Investigación, desarrollo, innovación y digitalización. | 12.344.566,74 |
+| Otras actuaciones de carácter económico. | 1.107.885,94 |
+| Órganos constitucionales, Gobierno y otros. | 752.090,48 |
+| Servicios de carácter general. | 39.932.671,45 |
+| Administración financiera y tributaria. | 1.564.087,68 |
+| Transferencias a otras Administraciones Públicas. | 70.342.163,71 |
+| Deuda Pública. | 31.675.104,09 |
+
+1. En las cifras contenidas en este Anexo I no se han repercutido las enmiendas números: 2423, 3257, 3258, 3261, 3266, 3268, 3054, 3056, 3068, por no poder instrumentarse contablemente
+
+Dos. En los estados de ingresos de las entidades a que se refiere el apartado anterior, se recogen las estimaciones de los derechos económicos que se prevé liquidar durante el ejercicio presupuestario. La distribución de su importe consolidado, expresado en miles de euros, se recoge a continuación:
+
+| Entes | Capítulos económicos |  |  |
+| --- | --- | --- | --- |
+| Capítulos I a VII Ingresos no financieros | Capítulo VIII Activos financieros | Total ingresos |  |
+| Estado. | 154.795.626,76 | 1.820.707,79 | 156.616.334,55 |
+| Organismos autónomos. | 38.364.588,58 | 753.291,40 | 39.117.879,98 |
+| Seguridad Social. | 126.384.880,79 | 1.036.421,01 | 127.421.301,80 |
+| Resto de entidades del sector público administrativo con presupuesto limitativo. | 684.956,62 | 156.235,28 | 841.191,90 |
+| Total. | 320.230.052,75 | 3.766.655,48 | 323.996.708,23 |
+
+Tres. Para las transferencias y libramientos internos entre las entidades a que se refiere el apartado Uno de este artículo, se aprueban créditos por importe de 65.101.990,46 miles de euros con el siguiente desglose por entidades:
+
+Miles de euros
+
+| Transferencias y libramientos según origen | Transferencias y libramientos según destino |  |  |  |  |
+| --- | --- | --- | --- | --- | --- |
+| Estado | Organismos Autónomos | Seguridad Social | Resto de entidades del sector público administrativo con presupuesto limitativo | Total |  |
+| Estado. | – | 8.702.307,91 | 45.007.559,40 | 6.929.131,85 | 60.638.999,16 |
+| Organismos autónomos. | 288.991,01 | 83.145,04 | – | 2.790,92 | 374.926,97 |
+| Resto de entidades del sector público administrativo con presupuesto limitativo. | 25.212,63 | 15.908,13 | – | 88.514,64 | 129.635,40 |
+| Seguridad Social. | 183.992,69 | 17.875,00 | 3.756.561,24 | – | 3.958.428,93 |
+| Total. | 498.196,33 | 8.819.236,08 | 48.764.120,64 | 7.020.437,41 | 65.101.990,46 |
+
+Cuatro. Los créditos incluidos en los programas y transferencias entre subsectores de los estados de gastos aprobados en este artículo, se distribuyen orgánica y económicamente, expresados en miles de euros, según se indica a continuación:
+
+| Entes | Capítulos económicos |  |  |
+| --- | --- | --- | --- |
+| Capítulos I a VII Gastos no financieros | Capítulo VIII Activos financieros | Total gastos |  |
+| Estado. | 236.330.915,88 | 52.830.723,55 | 289.161.639,43 |
+| Organismos autónomos. | 47.930.936,55 | 7.144,54 | 47.938.081,09 |
+| Seguridad Social. | 175.612.154,07 | 573.248,37 | 176.185.402,44 |
+| Resto de entidades del sector público administrativo con presupuesto limitativo. | 7.888.097,90 | 2.007,01 | 7.890.104,91 |
+| TOTAL. | 467.762.104,40 | 53.413.123,47 | 521.175.227,87 |
+
+Cinco. Para la amortización de pasivos financieros, se aprueban créditos en el Capítulo IX de los estados de gastos de las entidades a que se refiere el apartado Uno, por importe de 94.410.637,36 miles de euros cuya distribución por programas se detalla en el Anexo I de esta Ley.
+
+<!-- ART:art-3 -->
+# Artículo 3. De los beneficios fiscales.
+
+Los beneficios fiscales que afectan a los tributos del Estado se estiman en 39.049.080,00 miles de euros. Su ordenación sistemática se incorpora como Anexo al Estado de ingresos del Estado.
+
+<!-- ART:art-4 -->
+# Artículo 4. De la financiación de los créditos aprobados en el artículo 2 de la presente Ley.
+
+Los créditos aprobados en el apartado Uno del artículo 2 de esta Ley, que ascienden a 456.073.237,41 miles de euros se financiarán:
+
+a) Con los derechos económicos a liquidar durante el ejercicio, que se detallan en los estados de ingresos correspondientes y que se estiman en 323.996.708,23 miles de euros; y
+
+b) Con el endeudamiento neto resultante de las operaciones que se regulan en el Capítulo I del Título V de esta Ley.
+
+<!-- ART:art-5 -->
+# Artículo 5. De los presupuestos de las entidades referidas en la letra b) del artículo 1 de esta Ley, con presupuesto estimativo.
+
+Uno. Se aprueban los presupuestos de las entidades de derecho público que aplican los principios y normas de contabilidad recogidos en el Código de Comercio y el Plan General de Contabilidad de la empresa española, así como en sus adaptaciones y disposiciones que lo desarrollan, que se especifican en el Anexo IX, en los que se incluyen las estimaciones de gastos y previsiones de ingresos referidos a los mismos y a sus estados financieros, sin perjuicio de los mecanismos de control que, en su caso, pudieran contener las disposiciones que les resulten de aplicación.
+
+Dos. Se aprueban los presupuestos de las sociedades mercantiles estatales, que recogen sus estimaciones de gastos y previsiones de ingresos, presentado de forma individualizada o consolidados con el grupo de empresas al que pertenecen, relacionándose en este último caso las sociedades objeto de presentación consolidada. Sin perjuicio de lo anterior, se incluyen, en cualquier caso, de forma separada los de las sociedades mercantiles estatales que reciben subvenciones con cargo a los Presupuestos Generales del Estado.
+
+Tres. Se aprueban los presupuestos de las fundaciones del sector público estatal que recogen sus estimaciones de gastos y previsiones de ingresos que se relacionan en el Anexo X.
+
+Cuatro. Se aprueban los presupuestos de los fondos sin personalidad jurídica, que se relacionan en el Anexo XI, en los que se incluyen las estimaciones de gastos y previsiones de ingresos referidos a los mismos y a sus estados financieros, sin perjuicio de los mecanismos de control que, en su caso, pudieran contener las disposiciones que les resulten de aplicación.
+
+Cinco. Se aprueban los presupuestos de los Consorcios y de las restantes entidades del sector público administrativo estatal con presupuesto estimativo, que se relacionan en el Anexo VIII, en los que se incluyen las estimaciones de gastos y previsiones de ingresos referidos a las mismas y a sus estados financieros, sin perjuicio de los mecanismos de control que, en su caso, pudieran contener las disposiciones que les resulten de aplicación.
+
+<!-- ART:art-6 -->
+# Artículo 6. Presupuesto del Banco de España.
+
+De acuerdo con lo previsto en el artículo 4.2 de la Ley 13/1994, de 1 de junio, de Autonomía del Banco de España, se aprueba el presupuesto de gastos de funcionamiento e inversiones de Banco de España, que se une a esta Ley.
+
+<!-- ART:art-7 -->
+# Artículo 7. Principios generales.
+
+Durante la vigencia de estos presupuestos, tanto las modificaciones como la gestión de los créditos presupuestarios autorizados en esta Ley, se sujetarán a las siguientes reglas:
+
+Primera. Las modificaciones de créditos presupuestarios se ajustarán a lo dispuesto en esta Ley, y a lo que al efecto se dispone en la Ley 47/2003, de 26 de noviembre, General Presupuestaria, en los extremos que no resulten modificados por aquella.
+
+Segunda. Con independencia de los niveles de vinculación establecidos en los artículos 43 y 44 de la Ley General Presupuestaria, todo acuerdo de modificación presupuestaria deberá indicar expresamente la Sección, Servicio u órgano público a que se refiera, así como el programa, artículo, concepto y subconcepto, en su caso, afectados por la misma.
+
+Tercera. Las transferencias de crédito y los libramientos que se realicen entre o con cargo a los artículos 40 a 43, 70 a 73, subconcepto 820.00 «Préstamos a corto plazo a entidades del sector público estatal con presupuesto limitativo», subconcepto 821.00 «Préstamos a largo plazo a entidades del sector público estatal con presupuesto limitativo», subconcepto 910.00 «Amortización de préstamos a corto plazo de entidades del sector público estatal con presupuesto limitativo» y subconcepto 911.00 «Amortización de préstamos a largo plazo de entidades del sector público estatal con presupuesto limitativo» de la clasificación económica del gasto deberán de efectuarse a través el programa presupuestario 000X «Transferencias y libramientos internos».
+
+Cuarta. Los gastos que proceda efectuar en el marco de las convocatorias públicas realizadas en el ámbito de la política 46 «Investigación, desarrollo, innovación y digitalización», cuando los destinatarios sean organismos autónomos u otras entidades del sector público administrativo estatal con presupuesto limitativo, habrán de imputarse desde el momento de la resolución de concesión de las correspondientes convocatorias, en todas sus fases de ejecución, tanto las relativas al presupuesto en vigor como las que afecten a presupuestos de ejercicios posteriores, al programa presupuestario 000X «Transferencias y libramientos internos».
+
+A estos efectos, en los presupuestos de la Agencia Estatal de Investigación y del Instituto de Salud Carlos III, los límites autorizados por el Consejo de Ministros para adquirir compromisos de gasto de carácter plurianual en aplicación del artículo 47 de la Ley 47/2003, de 26 de noviembre, General Presupuestaria, se distribuirán entre los programas 463B y 000X o 465A y 000X si ello fuera necesario para imputar los gastos que se deriven de las resoluciones de concesión de convocatorias de ayudas.
+
+Quinta. Los créditos dotados en el servicio 50 «Mecanismo de Recuperación y Resiliencia» de cada sección, así como el resto de los créditos vinculados al Mecanismo de Recuperación y Resiliencia consignados en los presupuestos de gastos de las entidades referidas en los apartados 2.º, 3.º y 4.º de la letra a) del artículo 1 de la presente Ley y los dotados en el Ministerio de Sanidad en su servicio 51 «Ayuda a la recuperación para la cohesión y los territorios de Europa (React-EU)» sólo podrán ejecutarse con la finalidad de financiar actuaciones que resulten elegibles conforme a su marco regulatorio.
+
+A los efectos anteriores, el Gobierno fijara los criterios aplicables a la gestión de los créditos vinculados a dicho Plan a fin de garantizar la consecución de los objetivos previstos en el mismo.
+
+Las propuestas de gasto a financiar con estos créditos deberán incorporar una memoria específica que cuantifique y justifique las estimaciones de gasto para cada actividad y en qué medida contribuyen al cumplimiento de los objetivos recogidos en el plan estratégico aprobado. Todo ello deberá realizarse siguiendo lo establecido en la normativa reguladora del Mecanismo de Recuperación y Resiliencia.
+
+El Gobierno podrá acordar las transferencias de los citados créditos entre secciones en orden a garantizar una correcta absorción del Mecanismo de Recuperación y Resiliencia de conformidad con el artículo 9. Uno.2 de esta ley.
+
+Sexta. En las entidades referidas en los apartados 2.º, 3.º y 4.º de la letra a) del artículo 1 de la presente Ley, los ingresos por transferencias recibidas de la Administración del Estado, procedentes del Mecanismo para la Recuperación y Resiliencia y del REACT-EU, están legalmente afectados a financiar los créditos presupuestarios destinados a cubrir los proyectos o líneas de acción que se integren dentro del Plan de Recuperación, Transformación y Resiliencia. En caso de no realizarse el gasto, las citadas entidades deberán reintegrar al Tesoro Público los fondos recibidos que no vayan a destinarse a la finalidad asignada.
+
+Con la finalidad de permitir su seguimiento, en la formulación de las cuentas anuales, en el remanente de tesorería afectado, se distinguirá la parte afectada destinada a cubrir estas actuaciones.
+
+A los efectos de acompasar los libramientos recibidos en las referidas entidades a sus necesidades financieras y evitar que surjan excesivas desviaciones acumuladas positivas, los créditos para transferencias dotados en el servicio 50 «Mecanismo de Recuperación y Resiliencia» de cada sección y través del programa presupuestario 000X «Transferencias y libramientos internos» se librarán en función de los compromisos que las citadas entidades vayan asumiendo con terceros como consecuencia de la realización de gastos que resulten elegibles.
+
+Séptima. En los organismos públicos y resto de entidades del sector público estatal con presupuesto estimativo, las Comunidades Autónomas y Corporaciones Locales y sus entidades dependientes, los ingresos por transferencias recibidas de la Administración General del Estado, procedentes del Mecanismo para la Recuperación y Resiliencia y del REACT-EU, están legalmente afectados a financiar los proyectos o líneas de acción que se integren dentro del Plan de Recuperación, Transformación y Resiliencia, con el grado de detalle especificado en el mismo. En caso de no realizarse el gasto o en caso de incumplimiento total o parcial de los objetivos previstos, las citadas entidades deberán reintegrar los fondos recibidos al Tesoro Público. El procedimiento de reintegro a estos efectos se regulará por Orden de la persona titular del Ministerio de Hacienda.
+
+En el caso de la financiación de proyectos gestionados por entidades privadas, a través de los dos citados instrumentos, la articulación de dicha financiación deberá ir vinculada al cumplimiento de los objetivos previsto en el plan, así como a la estimación de costes vinculada a los mismos. En caso de no realizarse el gasto o en caso de incumplimiento total o parcial de los objetivos previstos, las citadas entidades deberán reintegrar los fondos recibidos. El procedimiento de reintegro a estos efectos se regulará por Orden de la persona titular del Ministerio de Hacienda.
+
+<!-- ART:art-8 -->
+# Artículo 8. Créditos vinculantes.
+
+Uno. Durante la vigencia de estos presupuestos se considerarán vinculantes los siguientes créditos de los presupuestos del Estado, Organismos Autónomos y resto de entidades del sector público administrativo estatal con presupuesto limitativo:
+
+1. Los créditos consignados para atender obligaciones de ejercicios anteriores, con el nivel de desagregación económica con que aparezcan en los estados de gastos.
+
+2. Los créditos 150 «Productividad», 151 «Gratificaciones», 153 «Complemento de dedicación especial» y demás conceptos incluidos en el artículo 15 «Incentivos al rendimiento».
+
+3. Los créditos 162.00 «Formación y perfeccionamiento del personal», 162.01 «Economatos y comedores» y 162.04 «Acción Social».
+
+4. Los créditos 221.09 «Labores Fábrica Nacional Moneda y Timbre» y 227.06 «Estudios y trabajos técnicos».
+
+5. Los créditos dotados en el servicio 50 «Mecanismo de Recuperación y Resiliencia» de cada sección, así como el resto de los créditos vinculados al Mecanismo de Recuperación y Resiliencia consignados en los presupuestos de gastos de las entidades referidas en los apartados 2.º y 4.º de la letra a) del artículo 1 de la presente Ley y los dotados en el Ministerio de Sanidad en su servicio 51 «Ayuda a la recuperación para la cohesión y los territorios de Europa (React-EU)» se especificarán económicamente por su importe global, con la excepción de los gastos de personal, cuya especificación vendrá determinada por los artículos 43 y 44 de la Ley 47/2003, de 26 de noviembre, General Presupuestaria, y los créditos que establezcan asignaciones identificando perceptor o beneficiario, que tendrán carácter limitativo y vinculante. Su especificación orgánica y funcional vendrá determinada, respectivamente por el servicio y el programa.
+
+Dos. Durante la vigencia de estos presupuestos se considerarán vinculantes los siguientes créditos:
+
+1. En el presupuesto de la Sección 13 «Ministerio de Justicia», vinculará a nivel de subconcepto el crédito 13.02.112A.227.11 «Para programas de atención a víctimas del delito y de lucha contra la criminalidad y demás fines previstos en la disposición adicional sexta de la Ley de Enjuiciamiento Criminal» y el crédito 13.02.112A.227.12 «Para toda clase de gastos derivados del funcionamiento y gestión de la Oficina de Recuperación y Gestión de Activos (ORGA)».
+
+2. En el presupuesto de la Sección 16 «Ministerio del Interior», vinculará a nivel de subconcepto el crédito 16.03.132A.221.10 «A la Fábrica Nacional de Moneda y Timbre por afectación de las tasas del DNI y pasaportes».
+
+3. En el presupuesto de la Sección 19 «Ministerio de Trabajo y Economía Social», vincularán a nivel de concepto, el crédito 19.01.281M.207 «Arrendamientos de edificios PSA» y los créditos 19.01.281M.628 y 19.01.281M.638 «Patrimonio Sindical Acumulado».
+
+4. En el presupuesto de la Sección 23 «Ministerio para la Transición Ecológica y el Reto Demográfico», vincularán a nivel de concepto el crédito 23.05.452A.615 «Inversiones en actuaciones medioambientales y PIMA ADAPTA. Actuaciones financiadas con ingresos procedentes de subastas de derechos de emisión» y el crédito 23.06.456D.614 «PIMA ADAPTA Costas. Actuaciones financiadas con ingresos procedentes de subastas de derechos de emisión».
+
+5. En el presupuesto de la Sección 26 «Ministerio de Sanidad», vinculará a nivel de subconcepto el crédito 26.18.231A.227.11 «Para actividades de prevención, investigación, persecución y represión de los delitos relacionados con el tráfico de drogas y demás fines a que se refiere la Ley 17/2003, de 29 de mayo».
+
+6. En el presupuesto del organismo 23.101 «Parques Nacionales», vinculará a nivel de concepto el crédito 23.101.456C.603 «Plan PIMA ADAPTA. Actuaciones financiadas con ingresos procedentes de subastas de derechos de emisión».
+
+7. En el presupuesto del organismo 28.107 «Instituto de Salud Carlos III», vincularán a nivel de capítulo, con excepción de las dotaciones que identifiquen perceptor o beneficiario y sin perjuicio de su especificación a nivel de concepto en los estados de gasto, los créditos presupuestarios consignados en el capítulo 7 «Transferencias de capital» para el programa 465A «Investigación Sanitaria».
+
+8. En el Presupuesto del organismo 28.303 «Agencia Estatal de Investigación», con excepción de las dotaciones que identifiquen perceptor o beneficiario y sin perjuicio de su especificación a nivel de concepto en los estados de gasto, vincularán a nivel de capítulo los créditos consignados en el Capítulo 7 «Transferencias de Capital» para el programa 463B «Fomento y coordinación de la investigación científica y técnica».
+
+Tres. Durante la vigencia de estos presupuestos se considerarán vinculantes, al nivel que corresponda a su concreta clasificación económica, los créditos de los presupuestos de las Mutuas Colaboradoras con la Seguridad Social 130.0 «Altos Cargos» y 130.1.0 «Directivos sujetos a contratos de alta dirección».
+
+<!-- ART:art-9 -->
+# Artículo 9. Competencias específicas en materia de modificaciones presupuestarias.
+
+Uno. Durante la vigencia de estos presupuestos, corresponde al Gobierno, a propuesta del titular del Ministerio de Hacienda, las siguientes competencias específicas en materia de modificaciones presupuestarias:
+
+1. Transferencias de crédito entre secciones para atender necesidades ineludibles, en casos distintos de los previstos en el artículo 52.2 de la Ley 47/2003, de 26 de noviembre, General Presupuestaria.
+
+2. Transferencias de crédito entre distintas secciones que afecten a los servicios 50 «Mecanismo de Recuperación y Resiliencia» y 51 «Ayuda a la recuperación para la cohesión y los territorios de Europa (React-EU)».
+
+A estas transferencias de crédito no les resultaran de aplicación las restricciones recogidas en el artículo 52.1 de la Ley 47/2003, de 26 de noviembre, General Presupuestaria.
+
+Dos. Durante la vigencia de estos presupuestos, corresponden al titular del Ministerio de Hacienda las siguientes competencias específicas en materia de modificaciones presupuestarias:
+
+1. Autorizar las transferencias que afecten a los créditos contemplados en el artículo 8 apartados Uno.1, Uno.2, Uno.3, Uno.4, Dos.2, Dos.4 y Dos.6 de la presente Ley.
+
+2. Autorizar las transferencias que se realicen con cargo al crédito 13.02.112A.227.11 «Para programas de atención a víctimas del delito y de lucha contra la criminalidad y demás fines previstos en la disposición adicional sexta de la Ley de Enjuiciamiento Criminal», cuando se destinen a otros Departamentos ministeriales.
+
+3. Autorizar las transferencias que se realicen con cargo al crédito 26.18.231A.227.11 «Para actividades de prevención, investigación, persecución y represión de los delitos relacionados con el tráfico de drogas y demás fines a que se refiere la Ley 17/2003, de 29 de mayo», cuando se destinen a otros Departamentos ministeriales.
+
+4. Autorizar las transferencias de crédito entre servicios u Organismos autónomos de distintos Departamentos ministeriales, cuando ello fuere necesario para la distribución de los créditos del Fondo para la Investigación Científica y el Desarrollo Tecnológico.
+
+5. Autorizar transferencias de crédito entre servicios u Organismos Autónomos de distintos Departamento ministeriales, cuando ello fuere necesario para hacer efectiva la redistribución, reasignación o movilidad de los efectivos de personal o de los puestos de trabajo, en los casos previstos en el Capítulo IV del Título III del Reglamento General de Ingresos del Personal al Servicio de la Administración General del Estado y de Provisión de Puestos de Trabajo y Promoción Profesional de los Funcionarios Civiles de la Administración General del Estado, aprobado por Real Decreto 364/1995, de 10 de marzo, así como para hacer efectiva la movilidad forzosa del personal laboral de la Administración General del Estado de acuerdo con la normativa que les sea de aplicación.
+
+6. Autorizar las transferencias o variaciones que se realicen en el presupuesto de las entidades referidas en los apartados 1.º, 2.º y 4.º de la letra a) del artículo 1 de la presente Ley, desde créditos para operaciones de capital a créditos para operaciones corrientes.
+
+7. Autorizar las variaciones o modificaciones presupuestarias que se realicen con cargo a remanentes de tesorería de las entidades referidas en el apartado 4.º de la letra a) del artículo 1 de la presente Ley cuando las mismas superen la cuantía de 500.000 euros, excepto que la normativa presupuestaria atribuya su competencia al Consejo de Ministros o requiera la remisión de un proyecto de ley a las Cortes Generales.
+
+Dicho límite se referirá al conjunto de variaciones o modificaciones efectuadas en el ejercicio presupuestario.
+
+8. Autorizar las variaciones o modificaciones presupuestarias que se realicen en el presupuesto de las entidades referidas en los apartados 1.º, 2.º y 4.º de la letra a) del artículo 1 de la presente Ley, cuando las mismas afecten a créditos del Capítulo 4 «Transferencias corrientes», del Capítulo 7 «Transferencias de capital» o del Capítulo 8 «Activos financieros», excepto que la normativa presupuestaria atribuya su competencia al Consejo de Ministros o requiera la remisión de un proyecto de ley a las Cortes Generales, a excepción de lo previsto en el apartado Cinco del presente artículo.
+
+9. Autorizar las modificaciones presupuestarias que afecten al crédito 14.03.122B.6 «Inversiones reales».
+
+Tres. Durante la vigencia de estos presupuestos, corresponde al titular del Ministerio de Defensa autorizar las generaciones de crédito contempladas en el artículo 53.2.b) de la Ley 47/2003, de 26 de noviembre, General Presupuestaria, motivadas por ingresos procedentes de ventas de productos farmacéuticos o de prestación de servicios hospitalarios, así como por ingresos procedentes de suministros de víveres, combustibles o prestaciones alimentarias debidamente autorizadas, y prestaciones de servicios a ejércitos de países integrados en la OTAN y los procedentes de las prestaciones de servicios y ventas efectuadas por el Área de Cría Caballar de las Fuerzas Armadas.
+
+Cuatro. Durante la vigencia de estos presupuestos, corresponden al titular del Ministerio de Sanidad autorizar las generaciones de crédito contempladas en el artículo 53.2.b) de la Ley 47/2003, de 26 de noviembre, General Presupuestaria, como consecuencia de los ingresos a que se refiere la disposición adicional décima del Texto Refundido de la Ley General de la Seguridad Social, aprobado por el Real Decreto Legislativo 8/2015, de 30 de octubre.
+
+Al objeto de reflejar las repercusiones que en el Presupuesto de gastos del Instituto Nacional de Gestión Sanitaria hubieran de tener las transferencias del Estado a la Seguridad Social, por la generación de crédito que se hubiera producido como consecuencia de la recaudación efectiva de ingresos a que se refiere la disposición adicional décima del Texto Refundido de la Ley General de la Seguridad Social, el Ministro de Sanidad podrá autorizar las ampliaciones de crédito que fueran necesarias en el Presupuesto de gastos de dicha Entidad.
+
+En todo caso, una vez autorizadas las modificaciones presupuestarias a que se refiere el párrafo anterior, se remitirán al Ministerio de Hacienda, Dirección General de Presupuestos, para su conocimiento.
+
+Cinco. Durante la vigencia de estos presupuestos corresponde a los Titulares de los Departamentos Ministeriales o a los Presidentes o Directores de los Organismos Autónomos y resto de entidades del sector público administrativo estatal con presupuesto limitativo, autorizar en sus respectivos presupuestos las transferencias de crédito o las variaciones presupuestarias que afecten a las transferencias corrientes y de capital cuando la naturaleza jurídica de los agentes perceptores, recogidos como beneficiarios en la propuesta de resolución de concesión, no sea coincidente con la previsión inicial recogida en la correspondiente convocatoria de subvenciones o ayudas públicas.
+
+Seis. Durante la vigencia de estos presupuestos, en el caso de modificaciones de crédito en el presupuesto de las entidades del apartado 4.º de la letra a) del artículo 1 de la presente Ley cuya financiación se realice con cargo al presupuesto de gastos del Estado, ambas modificaciones se acordarán mediante el procedimiento que le sea de aplicación a la del Estado.
+
+Siete. Durante la vigencia de estos presupuestos corresponde a los Titulares de los Departamentos Ministeriales o a los Presidentes o Directores de los Organismos Autónomos y resto de entidades del sector público administrativo estatal con presupuesto limitativo autorizar en sus respectivos presupuestos las ampliaciones de crédito de capítulo 1 «Gastos de personal» que se financien con cargo a créditos del mismo capítulo, así como las transferencias de crédito que se efectúen entre créditos del capítulo 1 «Gastos de personal», con independencia que afecten a distintos servicios o programas, excluidos los créditos destinados a incentivos al rendimiento o a gastos sociales del personal.
+
+Ocho. Durante la vigencia de estos presupuestos corresponde a los Titulares de los Departamentos Ministeriales o a los Presidentes o Directores de los Organismos Autónomos y resto de entidades del sector público administrativo estatal con presupuesto limitativo autorizar en sus respectivos presupuestos las transferencias de crédito y las generaciones de crédito que tengan por objeto financiar gastos comunes de edificios compartidos y servicios horizontales prestados por la Intervención General de la Administración del Estado, la Agencia Estatal de Administración Tributaria o la Secretaría General de Administración Digital y siempre que se financien con créditos de la misma naturaleza que la actuación a realizar. En las transferencias, la competencia corresponderá al órgano que aporta la financiación.
+
+Nueve. Durante la vigencia de estos presupuestos corresponde a los Titulares de los Departamentos Ministeriales autorizar en sus respectivos presupuestos las transferencias entre los créditos dotados dentro del servicio 50 «Mecanismo de Recuperación y Resiliencia y los dotados en el Ministerio de Sanidad dentro de su servicio 51 «Ayuda a la recuperación para la cohesión y los territorios de Europa (React-EU). Asimismo, corresponde a los Presidentes o Directores de los Organismos Autónomos y resto de entidades del sector público administrativo estatal con presupuesto limitativo excluidas las entidades integrantes de la Seguridad Social, autorizar las transferencias entre créditos vinculados al Mecanismo de Recuperación y Resiliencia consignados en sus presupuestos de gastos.
+
+Diez. El Gobierno remitirá a las Cortes Generales, a través de su Oficina Presupuestaria, información trimestral de todas las transferencias a que se refiere este artículo, identificando las partidas afectadas, su importe y finalidad de las mismas. La Oficina pondrá dicha documentación a disposición de los Diputados, Senadores y las Comisiones Parlamentarias.
+
+<!-- ART:art-10 -->
+# Artículo 10. De las limitaciones presupuestarias.
+
+Uno. La limitación para realizar transferencias de crédito desde operaciones de capital a corrientes a que se refiere el artículo 52.1.a) de la Ley 47/2003, de 26 de noviembre, General Presupuestaria, no será de aplicación cuando las transferencias se efectúen en uso de la autorización contenida en el apartado 6 del artículo 9.Dos de la presente Ley y, en el ámbito del Instituto Nacional de Gestión Sanitaria y del Instituto de Mayores y Servicios Sociales, cuando se efectúen en uso de la autorización contenida en el apartado 1 del artículo 15.
+
+Dos. Las limitaciones contenidas en el artículo 52.1.b) de la Ley 47/2003, de 26 de noviembre, General Presupuestaria, no serán de aplicación cuando las transferencias se efectúen en uso de la autorización contenida en los apartados 2, 3, 4 y 5 del artículo 9.Dos de la presente Ley.
+
+Tres. Durante la vigencia de estos presupuestos, no serán de aplicación las limitaciones contenidas en el artículo 50 de la Ley 47/2003, de 26 de noviembre, General Presupuestaria, resultando de aplicación lo preceptuado en el artículo 59 de la misma Ley, respecto de la financiación de las ampliaciones de crédito que se realicen en la aplicación presupuestaria 27.04.923O.351 «Cobertura de riesgos en avales prestados por el Tesoro, incluidos los riesgos de ejercicios anteriores» y en la aplicación presupuestaria 27.04.923O.355 «Compensaciones derivadas de la ejecución de avales frente al Tesoro Público», cuando sean consecuencia de las medidas financieras contenidas en la Disposición Adicional Vigésima Primera de la Ley 54/1997, de 27 de noviembre, del Sector Eléctrico; en la Disposición Adicional Segunda del Real Decreto-ley 9/2009, de 26 de junio, sobre reestructuración bancaria y reforzamiento de los recursos propios de las entidades de crédito; en el artículo único del Real Decreto-ley 9/2010, de 28 de mayo, por el que se autoriza a la Administración General del Estado al otorgamiento de avales a determinadas operaciones de financiación en el marco del mecanismo europeo de estabilización financiera; en el apartado Dos.e) del artículo 52 de la Ley 2/2012, de 29 de junio, de Presupuestos Generales del Estado para el año 2012, y en el apartado Dos.b) del artículo 54 de la Ley 17/2012, de 27 de diciembre, de Presupuestos Generales del Estado para el año 2013, en los artículos 4 y 5 del Real Decreto-ley 19/2020, de 26 de mayo, por el que se adoptan medidas complementarias en materia agraria, científica, económica, de empleo y Seguridad Social y tributarias para paliar los efectos del COVID-19; en la Disposición adicional tercera del Real Decreto-ley 21/2020, de 9 de junio, de medidas urgentes de prevención, contención y coordinación para hacer frente a la crisis sanitaria ocasionada por el COVID-19; y en el artículo 1 del Real Decreto-ley 25/2020, de 3 de julio, de medidas urgentes para apoyar la reactivación económica y el empleo. y respecto de la financiación de las ampliaciones de crédito que se realicen en la sección 34, «Relaciones Financieras con la Unión Europea», y en la aplicación presupuestaria recogida en el Anexo II.Segundo.Seis.d) de la presente Ley, que serán financiadas con endeudamiento, quedando autorizada la Administración General del Estado a realizar las operaciones requeridas.
+
+Cuatro. Durante la vigencia de estos presupuestos los gastos de carácter plurianual derivados de los arrendamientos de inmuebles, incluidos los contratos mixtos de arrendamiento y adquisición no podrán superar las diez anualidades y el gasto que se impute a cada uno de los ejercicios posteriores no podrá exceder de la cantidad que resulte de aplicar al crédito inicial a que corresponda la operación el 100 por ciento.
+
+El Gobierno podrá acordar la modificación del porcentaje anterior, incrementar el número de anualidades o autorizar la adquisición de compromisos de gastos que hayan de atenderse en ejercicios posteriores en el caso de que no exista crédito inicial, de acuerdo con el procedimiento previsto en el apartado 3 del artículo 47 de la Ley 47/2003, de 26 de noviembre, General Presupuestaria.
+
+Cinco. Durante la vigencia de estos presupuestos no se podrán incorporar los remanentes de créditos derivados de generaciones aprobadas en el ejercicio anterior, quedando por tanto sin efecto lo previsto en la letra b) del artículo 58 de la Ley 47/2003, de 26 de noviembre, General Presupuestaria.
+
+Seis. El Gobierno comunicará trimestralmente a las Cortes Generales, a través de su Oficina Presupuestaria, las modificaciones de crédito realizadas en dicho período de tiempo, a los efectos de informar del cumplimiento de lo previsto en este artículo. La Oficina pondrá dicha documentación a disposición de los Diputados, Senadores y las Comisiones parlamentarias.
+
+<!-- ART:art-11 -->
+# Artículo 11. De las ampliaciones e incorporaciones de crédito.
+
+Uno. A efectos de lo dispuesto en el artículo 54 de la Ley 47/2003, de 26 de noviembre, General Presupuestaria, tendrán la condición de ampliables los créditos que se relacionan en el Anexo II de esta Ley.
+
+Dos. A efectos de lo dispuesto en el artículo 58.a) de la Ley 47/2003, de 26 de noviembre, General Presupuestaria, podrán incorporarse a los créditos del ejercicio los remanentes que se recogen en el Anexo VII de esta Ley
+
+<!-- ART:art-12 -->
+# Artículo 12. De la Seguridad Social.
+
+Uno. La financiación de la asistencia sanitaria, a través del Presupuesto del Instituto Nacional de Gestión Sanitaria, se efectuará con dos aportaciones finalistas del Estado, una para operaciones corrientes, por un importe de 281.942,48 miles de euros, y otra para operaciones de capital, por un importe de 40.000,18 miles de euros, y con cualquier otro ingreso afectado a aquella Entidad, por importe estimado de 1.097,46 miles de euros.
+
+Dos. El presupuesto del Instituto de Mayores y Servicios Sociales se financiará en el ejercicio del año 2021 con aportaciones del Estado para operaciones corrientes por un importe de 5.271.854,05 miles de euros y para operaciones de capital por un importe de 9.125,00 miles de euros, así como por cualquier otro ingreso afectado a los servicios prestados por la Entidad, por un importe estimado de 36.730,68 miles de euros.
+
+Tres. La asistencia sanitaria no contributiva del Instituto Social de la Marina se financiará con dos aportaciones del Estado, una para operaciones corrientes por un importe de 2.855,00 miles de euros, y otra para operaciones de capital por un importe de 20,00 miles de euros. Asimismo, se financiarán por aportación del Estado los servicios sociales de dicho Instituto, a través de una transferencia corriente por un importe de 14.262,00 miles de euros y de una transferencia para operaciones de capital por importe de 1.240,20 miles de euros.
+
+Cuatro. A los efectos de lo previsto en la disposición adicional trigésima segunda del texto refundido de la Ley General de la Seguridad Social, se realizarán las siguientes transferencias del Estado a los presupuestos de la Seguridad Social en cumplimiento de la recomendación primera del Pacto de Toledo 2020:
+
+| Concepto | Miles de euros |
+| --- | --- |
+| Para la financiación de la prestación contributiva de nacimiento y cuidado de menor. | 2.784.724,51 |
+| Para financiar reducciones en la cotización a la Seguridad Social. | 1.779.447,58 |
+| Para financiar otros conceptos en cumplimiento de la recomendación primera del Pacto de Toledo 2020. | 9.364.827,91 |
+
+Cinco. Para la financiación del resto de entidades gestoras y servicios comunes de la Seguridad Social, el Estado realizará aportaciones por los siguientes conceptos e importes:
+
+| Concepto | Miles de euros |
+| --- | --- |
+| Para dar cumplimiento a lo dispuesto en la disposición adicional tercera del Real Decreto Legislativo 8/2015, de 30 de octubre (Pensiones extraordinarias del personal de las Fuerzas Armadas y Fuerzas y Cuerpos de Seguridad del Estado). | 249,75 |
+| Para financiar las prestaciones no contributivas establecidas por las Leyes 26/1990, de 20 de diciembre y 35/2007, de 15 de noviembre. Protección familiar, incluso para atender obligaciones de ejercicios anteriores. | 1.414.001,30 |
+| Para financiar las prestaciones económicas no contributivas por nacimiento y cuidado de menor. | 550,00 |
+| Para financiar prestaciones de orfandad no contributivas en favor de víctimas de violencia de género. | 4.900,00 |
+| Para financiar los complementos de pensiones mínimas del Sistema de la Seguridad Social. | 7.075.019,95 |
+| Para financiar el Ingreso Mínimo Vital. | 3.016.910,00 |
+| Para cuotas de Seguridad Social y otras obligaciones derivadas de la Ley de Amnistía de 15 de octubre de 1977, incluso para atender obligaciones de ejercicios anteriores. | 12,02 |
+| Para financiar las bonificaciones de cuotas empresariales por tripulantes de buques especificados en la Ley 19/1994, de 6 de julio, de Régimen Económico y Fiscal de Canarias, incluso para atender obligaciones de ejercicios anteriores. | 60.000,00 |
+| Para financiar las prestaciones del Síndrome Tóxico, incluso para atender obligaciones de ejercicios anteriores. | 27.527,47 |
+| Para financiar ayudas previas a la jubilación ordinaria a trabajadores mayores de 60 años en el sistema de la Seguridad Social. | 6.500,00 |
+| Para financiar ayudas para facilitar la adaptación del sector de la estiba a los cambios de sus relaciones laborales como consecuencia de la sentencia TJUE de 11 de diciembre de 2014. | 13.000,00 |
+| Aportación del Estado al presupuesto de la Seguridad Social procedente del Mecanismo de Recuperación y Resiliencia. | 8.500,00 |

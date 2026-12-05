@@ -5497,6 +5497,12 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title2",
       "art-7",
       "Artículo 7. Emisión del informe de compatibilidad."
+    ],
+    [
+      "BOE-A-1987-14115",
+      "title2",
+      "art-27",
+      "Artículo 27."
     ]
   ],
   "urbano": [
@@ -11129,6 +11135,12 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title6",
       "articulo-setenta-y-ocho-impuesto-sobre-actividades-economica",
       "Artículo setenta y ocho. Impuesto sobre Actividades Eco"
+    ],
+    [
+      "BOE-A-2023-7417",
+      "title2",
+      "art-5",
+      "Artículo 5. Obligaciones generales."
     ]
   ],
   "url": [
@@ -12439,6 +12451,12 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title3",
       "art-99",
       "Artículo 99."
+    ],
+    [
+      "BOE-A-2020-10194",
+      "title4",
+      "art-11",
+      "Artículo 11. Elección de los cargos."
     ]
   ],
   "urgencias": [
@@ -12579,6 +12597,12 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title1",
       "art-6",
       "Artículo 6. Formación para una nueva especialización."
+    ],
+    [
+      "BOE-A-2023-7417",
+      "title3",
+      "art-19",
+      "Artículo 19. Bienes y servicios de carácter sanitario y"
     ]
   ],
   "urbanizado": [
@@ -13163,6 +13187,24 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title3",
       "art-15",
       "Artículo 15. Inspección y control."
+    ],
+    [
+      "BOE-A-2003-22715",
+      "title1",
+      "art-8",
+      "Artículo 8. Del requerimiento de inhibición al Fiscal d"
+    ],
+    [
+      "BOE-A-2003-22715",
+      "title1",
+      "art-13",
+      "Artículo 13. De la entrega simplificada."
+    ],
+    [
+      "BOE-A-2003-22715",
+      "title1",
+      "art-15",
+      "Artículo 15. De la entrega a la Corte."
     ]
   ],
   "urda": [
@@ -13309,6 +13351,12 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title6",
       "art-67",
       "Artículo 67. Tasa por reserva del dominio público radio"
+    ],
+    [
+      "BOE-A-2020-17339",
+      "title6",
+      "art-75",
+      "Artículo 75. Tasa por reserva del dominio público radio"
     ]
   ],
   "urgell": [
@@ -13447,6 +13495,12 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2022-23052",
+      "title2",
+      "art-12",
+      "Artículo 12. Productos fertilizantes nitrogenados."
     ]
   ],
   "urbes": [
@@ -13463,6 +13517,22 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title3",
       "art-39",
       "Artículo 39. Creaciones, reclasificación e integracione"
+    ]
+  ],
+  "uros": [
+    [
+      "BOE-A-2020-17339",
+      "title6",
+      "art-80",
+      "Artículo 80. Cánones ferroviarios."
+    ]
+  ],
+  "ureicas": [
+    [
+      "BOE-A-2022-23052",
+      "title2",
+      "art-12",
+      "Artículo 12. Productos fertilizantes nitrogenados."
     ]
   ]
 };

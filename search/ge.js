@@ -3529,6 +3529,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title4",
       "art-25",
       "Artículo 25. Finalidad, elaboración y contenido."
+    ],
+    [
+      "BOE-A-2007-21917",
+      "title2",
+      "art-7",
+      "Artículo 7. Autoridad de protección portuaria."
+    ],
+    [
+      "BOE-A-2018-12836",
+      "title3",
+      "art-5",
+      "Artículo 5. Gestión."
     ]
   ],
   "gestionados": [
@@ -5695,6 +5707,24 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title2",
       "art-16",
       "Artículo 16. Interrupción de las pruebas."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title11",
+      "art-241",
+      "Artículo 241."
+    ],
+    [
+      "BOE-A-2024-814",
+      "title5",
+      "art-22",
+      "Artículo 22. Dependencia académica del alumnado en los "
+    ],
+    [
+      "BOE-A-2024-814",
+      "title5",
+      "art-23",
+      "Artículo 23. Dependencia académica del alumnado en los "
     ]
   ],
   "gestores": [
@@ -8961,6 +8991,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title4",
       "art-31",
       "Artículo 31. Aprobación, registro y clasificación."
+    ],
+    [
+      "BOE-A-2025-15653",
+      "title1",
+      "art-5",
+      "Artículo 5. Departamento de Seguridad Nacional."
+    ],
+    [
+      "BOE-A-1995-5917",
+      "title2",
+      "art-2",
+      "Artículo 2. Formación de la matrícula."
     ]
   ],
   "genere": [
@@ -9725,6 +9767,30 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title3",
       "art-34",
       "Artículo 34. Medidas en materia de contratación pública"
+    ],
+    [
+      "BOE-A-2025-26026",
+      "title2",
+      "art-5",
+      "Artículo 5. Compatibilidad de ayudas."
+    ],
+    [
+      "BOE-A-2024-814",
+      "title5",
+      "art-23",
+      "Artículo 23. Dependencia académica del alumnado en los "
+    ],
+    [
+      "BOE-A-1985-8124",
+      "title1",
+      "art-6-bis",
+      "Art. 6 bis. Consideración del trabajo a efectos de la s"
+    ],
+    [
+      "BOE-A-2025-25393",
+      "title1",
+      "art-6",
+      "Artículo 6. Actuaciones objeto de subvención y gastos s"
     ]
   ],
   "gerentes": [
@@ -10239,6 +10305,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "articulo-segundo",
       "Artículo segundo."
+    ],
+    [
+      "BOE-A-2020-7432",
+      "title6",
+      "art-31",
+      "Artículo 31. Especialidades del derecho de superficie o"
     ]
   ],
   "generar": [
@@ -15225,6 +15297,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title3",
       "art-26",
       "Artículo 26. Incentivos fiscales a las actividades de i"
+    ],
+    [
+      "BOE-A-2024-2850",
+      "title1",
+      "art-5",
+      "Artículo 5. Prohibición de descargas procedente de emba"
+    ],
+    [
+      "BOE-A-2011-13239",
+      "title3",
+      "art-22",
+      "Artículo 22. Seguridad del suministro."
     ]
   ],
   "geografico": [
@@ -16243,6 +16327,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title2",
       "art-16",
       "Artículo 16. Gestión de subvenciones a favor de las Com"
+    ],
+    [
+      "BOE-A-2018-12836",
+      "title5",
+      "art-20",
+      "Artículo 20. Financiación."
     ]
   ],
   "gestionan": [
@@ -16605,6 +16695,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title2",
       "art-18",
       "Artículo 18. Reducción del precio de los abonos y títul"
+    ],
+    [
+      "BOE-A-2007-21917",
+      "title2",
+      "art-7",
+      "Artículo 7. Autoridad de protección portuaria."
+    ],
+    [
+      "BOE-A-2025-25393",
+      "title1",
+      "art-9",
+      "Artículo 9. Instrucción, resolución, justificación, con"
     ]
   ],
   "genitales": [
@@ -16915,6 +17017,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title6",
       "art-67",
       "Artículo 67. Supuestos especiales de inscripción de la "
+    ],
+    [
+      "BOE-A-2017-3550",
+      "title2",
+      "art-2",
+      "Artículo 2. Requisitos de la instancia de la solicitud "
     ]
   ],
   "genetica": [
@@ -17391,6 +17499,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-6",
       "Artículo 6. Dirección General de Sanidad de la Producci"
+    ],
+    [
+      "BOE-A-2025-25393",
+      "title1",
+      "art-6",
+      "Artículo 6. Actuaciones objeto de subvención y gastos s"
     ]
   ],
   "genealogico": [
@@ -17537,6 +17651,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title8",
       "art-91",
       "Artículo 91."
+    ],
+    [
+      "BOE-A-2025-25393",
+      "title1",
+      "art-6",
+      "Artículo 6. Actuaciones objeto de subvención y gastos s"
     ]
   ],
   "gestor": [
@@ -19013,6 +19133,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2007-15820",
+      "title2",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2007-15820",
+      "title2",
+      "art-24",
+      "Artículo 24. Puesta en servicio de la instalación."
     ]
   ],
   "generalista": [
@@ -20039,6 +20171,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title9",
       "art-105",
       "Artículo 105. Cotización a las Mutualidades Generales d"
+    ],
+    [
+      "BOE-A-2020-17339",
+      "title8",
+      "art-120",
+      "Artículo 120. Cotización a derechos pasivos y a las Mut"
+    ],
+    [
+      "BOE-A-2025-23372",
+      "title3",
+      "art-6",
+      "Artículo 6. Funciones."
     ]
   ],
   "generan": [
@@ -22423,6 +22567,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title2",
       "art-3",
       "Artículo 3. Cobertura de los riesgos de la internaciona"
+    ],
+    [
+      "BOE-A-1987-14115",
+      "title2",
+      "art-13",
+      "Artículo 13."
+    ],
+    [
+      "BOE-A-2023-7417",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "generalizado": [
@@ -22635,6 +22791,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title3",
       "art-53",
       "Artículo 53. Límites de diversificación y dispersión."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title14",
+      "art-313",
+      "Artículo 313."
+    ],
+    [
+      "BOE-A-2023-7417",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito de aplicación."
     ]
   ],
   "generada": [
@@ -23501,6 +23669,24 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title2",
       "art-22",
       "Artículo 22. Venta multinivel."
+    ],
+    [
+      "BOE-A-2020-17339",
+      "title6",
+      "art-72",
+      "Artículo 72. Impuesto Especial sobre la Electricidad."
+    ],
+    [
+      "BOE-A-2013-12887",
+      "title2",
+      "art-19",
+      "Artículo 19. Tramitación."
+    ],
+    [
+      "BOE-A-2024-814",
+      "title6",
+      "art-34",
+      "Artículo 34. Evaluación académica del alumnado."
     ]
   ],
   "generos": [
@@ -25233,6 +25419,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-8",
       "Artículo 8. Competencias especificas en materia de modi"
+    ],
+    [
+      "BOE-A-2020-17339",
+      "title1",
+      "art-9",
+      "Artículo 9. Competencias específicas en materia de modi"
+    ],
+    [
+      "BOE-A-2020-17339",
+      "title1",
+      "art-10",
+      "Artículo 10. De las limitaciones presupuestarias."
     ]
   ],
   "generaus": [
@@ -27301,6 +27499,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title3",
       "art-25",
       "Artículo 25. Incentivos fiscales por inversión de benef"
+    ],
+    [
+      "BOE-A-2022-23052",
+      "title2",
+      "art-13",
+      "Artículo 13. Estiércoles: valor agronómico y aplicación"
+    ],
+    [
+      "BOE-A-1995-16257",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "generadoras": [
@@ -27435,6 +27645,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "articulo-primero-modificacion-del-reglamento-electrotecnico-",
       "Artículo primero. Modificación del Reglamento electroté"
+    ],
+    [
+      "BOE-A-2007-20635",
+      "title8",
+      "art-85",
+      "Artículo 85. Otros recursos."
     ]
   ],
   "generadora": [
@@ -27901,6 +28117,24 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title5",
       "art-22",
       "Artículo 22. Cuantía de la tasa."
+    ],
+    [
+      "BOE-A-1974-1520",
+      "title1",
+      "articulo-sexto",
+      "Artículo sexto."
+    ],
+    [
+      "BOE-A-2020-10194",
+      "title6",
+      "art-32",
+      "Artículo 32. Trámites."
+    ],
+    [
+      "BOE-A-2023-7417",
+      "title3",
+      "art-18",
+      "Artículo 18. Bienes y servicios de carácter financiero,"
     ]
   ],
   "generica": [
@@ -28443,6 +28677,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title5",
       "art-135",
       "Artículo 135. Indemnización por traumatismos menores de"
+    ],
+    [
+      "BOE-A-2024-23271",
+      "title1",
+      "art-4",
+      "Artículo 4. Funciones."
     ]
   ],
   "generalmente": [
@@ -29087,6 +29327,24 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "articulo-segundo",
       "Artículo segundo."
+    ],
+    [
+      "BOE-A-2020-17339",
+      "title6",
+      "art-75",
+      "Artículo 75. Tasa por reserva del dominio público radio"
+    ],
+    [
+      "BOE-A-2020-10194",
+      "title4",
+      "art-26",
+      "Artículo 26. Votaciones."
+    ],
+    [
+      "BOE-A-2020-6745",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "gestione": [
@@ -29689,6 +29947,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "articulo-segundo",
       "Artículo segundo."
+    ],
+    [
+      "BOE-A-2025-26026",
+      "title3",
+      "art-16",
+      "Artículo 16. Cuentas del FES-CO2."
+    ],
+    [
+      "BOE-A-2007-21917",
+      "title3",
+      "art-11",
+      "Artículo 11. Plan de protección del puerto."
     ]
   ],
   "generico": [
@@ -30111,6 +30381,30 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title5",
       "art-51",
       "Artículo 51. Modificaciones del texto refundido de la L"
+    ],
+    [
+      "BOE-A-2023-7417",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2023-7417",
+      "title4",
+      "art-31",
+      "Artículo 31. Promoción de códigos de conducta y buenas "
+    ],
+    [
+      "BOE-A-2024-23271",
+      "title1",
+      "art-3",
+      "Artículo 3. Naturaleza jurídica."
+    ],
+    [
+      "BOE-A-2024-23271",
+      "title1",
+      "art-4",
+      "Artículo 4. Funciones."
     ]
   ],
   "geotecnico": [
@@ -30675,6 +30969,30 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title6",
       "art-35",
       "Artículo 35. La red de transporte de energía eléctrica."
+    ],
+    [
+      "BOE-A-2007-15820",
+      "title2",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2007-15820",
+      "title2",
+      "art-15",
+      "Artículo 15. Documentación técnica de diseño y dimensio"
+    ],
+    [
+      "BOE-A-2007-15820",
+      "title2",
+      "art-17",
+      "Artículo 17. Memoria técnica."
+    ],
+    [
+      "BOE-A-2007-15820",
+      "title2",
+      "art-24",
+      "Artículo 24. Puesta en servicio de la instalación."
     ]
   ],
   "gerencia": [
@@ -31529,6 +31847,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title8",
       "art-102",
       "Artículo 102. Prórroga del período de vigencia de la Ge"
+    ],
+    [
+      "BOE-A-2020-17339",
+      "title3",
+      "art-33",
+      "Artículo 33. Contratación de personal laboral con cargo"
+    ],
+    [
+      "BOE-A-1995-16257",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "gerente": [
@@ -32209,6 +32539,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title4",
       "art-43",
       "Artículo 43. Determinación inicial de pensiones de Clas"
+    ],
+    [
+      "BOE-A-2020-17339",
+      "title4",
+      "art-36",
+      "Artículo 36. Determinación inicial de las pensiones del"
     ]
   ],
   "genericos": [
@@ -33055,6 +33391,24 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title6",
       "art-70",
       "Artículo 70. Tasa por la prestación de servicios y real"
+    ],
+    [
+      "BOE-A-2020-17339",
+      "title6",
+      "art-79",
+      "Artículo 79. Tasa por la prestación de servicios y real"
+    ],
+    [
+      "BOE-A-2007-21917",
+      "title2",
+      "art-8",
+      "Artículo 8. Comité consultivo de protección del puerto."
+    ],
+    [
+      "BOE-A-2007-21917",
+      "title3",
+      "art-10",
+      "Artículo 10. Evaluación de la protección del puerto."
     ]
   ],
   "geograficamente": [
@@ -33105,6 +33459,24 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title9",
       "articulo-cincuenta-y-cuatro-ter-exenciones-y-excepciones",
       "Artículo cincuenta y cuatro ter. Exenciones y excepcion"
+    ],
+    [
+      "BOE-A-1987-16791",
+      "title4",
+      "art-79",
+      "Artículo 79"
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title11",
+      "art-239",
+      "Artículo 239."
+    ],
+    [
+      "BOE-A-2022-23052",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "genital": [
@@ -33877,6 +34249,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title2",
       "art-30",
       "Artículo 30. Recursos financieros."
+    ],
+    [
+      "BOE-A-2013-12887",
+      "title3",
+      "art-26",
+      "Artículo 26. Principios de buen gobierno."
     ]
   ],
   "gestoria": [
@@ -34013,6 +34391,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title11",
+      "art-242",
+      "Artículo 242."
     ]
   ],
   "generaria": [
@@ -34849,6 +35233,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title2",
       "art-5",
       "Artículo 5. Programas de promoción industrial."
+    ],
+    [
+      "BOE-A-1995-16257",
+      "title2",
+      "art-18",
+      "Artículo 18. Acceso a la cotitularidad."
     ]
   ],
   "geologicas": [
@@ -35431,6 +35821,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-4",
       "Artículo 4. Protección general."
+    ],
+    [
+      "BOE-A-2024-23271",
+      "title1",
+      "art-4",
+      "Artículo 4. Funciones."
     ]
   ],
   "generaran": [
@@ -35607,6 +36003,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title3",
       "art-20",
       "Artículo 20. Oferta de Empleo Público, contratos y nomb"
+    ],
+    [
+      "BOE-A-2020-17339",
+      "title3",
+      "art-19",
+      "Artículo 19. Oferta de Empleo Público, contratos y nomb"
     ]
   ],
   "generarse": [
@@ -35839,6 +36241,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title6",
       "art-76",
       "Artículo 76. Procedimiento de autorización."
+    ],
+    [
+      "BOE-A-1985-8124",
+      "title1",
+      "art-3",
+      "Art. 3. Duración de la prestación."
     ]
   ],
   "gestionada": [
@@ -36753,6 +37161,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title5",
       "art-54",
       "Artículo 54. Tasa por la realización del ensayo de iden"
+    ],
+    [
+      "BOE-A-2025-25393",
+      "title1",
+      "art-6",
+      "Artículo 6. Actuaciones objeto de subvención y gastos s"
     ]
   ],
   "gestionables": [
@@ -37267,6 +37681,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title2",
       "art-19",
       "Artículo 19. Centros cualificados de genética animal."
+    ],
+    [
+      "BOE-A-2025-25393",
+      "title1",
+      "art-6",
+      "Artículo 6. Actuaciones objeto de subvención y gastos s"
     ]
   ],
   "gerontologica": [
@@ -37719,6 +38139,42 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title4",
       "art-51",
       "Artículo 51. Derechos de los agricultores."
+    ],
+    [
+      "BOE-A-2013-12887",
+      "title2",
+      "art-15",
+      "Artículo 15. Protección de datos personales."
+    ],
+    [
+      "BOE-A-2017-3550",
+      "title2",
+      "art-2",
+      "Artículo 2. Requisitos de la instancia de la solicitud "
+    ],
+    [
+      "BOE-A-2017-3550",
+      "title2",
+      "art-5",
+      "Artículo 5. Condiciones para el acceso público a la mat"
+    ],
+    [
+      "BOE-A-2025-25393",
+      "title1",
+      "art-4",
+      "Artículo 4. Obligaciones de los beneficiarios."
+    ],
+    [
+      "BOE-A-2025-25393",
+      "title1",
+      "art-6",
+      "Artículo 6. Actuaciones objeto de subvención y gastos s"
+    ],
+    [
+      "BOE-A-2025-25393",
+      "title1",
+      "art-7",
+      "Artículo 7. Criterios objetivos de otorgamiento."
     ]
   ],
   "geoespaciales": [
@@ -37899,6 +38355,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title11",
       "art-75",
       "Artículo 75. Medidas de apoyo del Instituto Geográfico "
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title3",
+      "art-9",
+      "Artículo 9."
     ]
   ],
   "georreferenciada": [
@@ -37937,6 +38399,48 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title7",
       "art-106",
       "Artículo 106. Solicitud y tramitación."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title3",
+      "art-9",
+      "Artículo 9."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title3",
+      "art-10",
+      "Artículo 10."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title8",
+      "art-198",
+      "Artículo 198."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title8",
+      "art-199",
+      "Artículo 199."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title8",
+      "art-200",
+      "Artículo 200."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title8",
+      "art-201",
+      "Artículo 201."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title8",
+      "art-206",
+      "Artículo 206."
     ]
   ],
   "gespro": [
@@ -38459,6 +38963,30 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "articulo-noveno-modificacion-de-la-instruccion-tecnica-compl",
       "Artículo noveno. Modificación de la Instrucción Técnica"
+    ],
+    [
+      "BOE-A-2007-15820",
+      "title2",
+      "art-19",
+      "Artículo 19. Generalidades."
+    ],
+    [
+      "BOE-A-2007-15820",
+      "title2",
+      "art-20",
+      "Artículo 20. Recepción en obra de equipos y materiales."
+    ],
+    [
+      "BOE-A-2007-15820",
+      "title2",
+      "art-29",
+      "Artículo 29. Generalidades."
+    ],
+    [
+      "BOE-A-2007-15820",
+      "title2",
+      "art-34",
+      "Artículo 34. Generalidades."
     ]
   ],
   "gerona": [
@@ -38683,6 +39211,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title2",
       "art-5",
       "Artículo 5. Excepciones a la patentabilidad."
+    ],
+    [
+      "BOE-A-2017-3550",
+      "title2",
+      "art-3",
+      "Artículo 3. Contenido de la descripción."
     ]
   ],
   "gesiton": [
@@ -38841,6 +39375,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title6",
       "art-77",
       "Artículo 77. Incentivos a las externalidades positivas "
+    ],
+    [
+      "BOE-A-2013-12913",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2013-12913",
+      "title2",
+      "art-35",
+      "Artículo 35. Estudio de impacto ambiental."
     ]
   ],
   "gea": [
@@ -39451,6 +39997,30 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title5",
       "art-16",
       "Artículo 16. Registro Nacional de Bancos de Germoplasma"
+    ],
+    [
+      "BOE-A-2025-25393",
+      "title1",
+      "art-6",
+      "Artículo 6. Actuaciones objeto de subvención y gastos s"
+    ],
+    [
+      "BOE-A-2025-25393",
+      "title1",
+      "art-7",
+      "Artículo 7. Criterios objetivos de otorgamiento."
+    ],
+    [
+      "BOE-A-2025-25393",
+      "title1",
+      "art-12",
+      "Artículo 12. Criterios aplicables a la territorializaci"
+    ],
+    [
+      "BOE-A-2025-25393",
+      "title1",
+      "art-13",
+      "Artículo 13. Deber de información."
     ]
   ],
   "generacional": [
@@ -39957,6 +40527,14 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-12",
       "Artículo 12. De la Seguridad Social."
+    ]
+  ],
+  "geo": [
+    [
+      "BOE-A-1989-18727",
+      "title2",
+      "art-15",
+      "Artículo 15."
     ]
   ]
 };

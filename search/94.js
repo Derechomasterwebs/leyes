@@ -229,6 +229,42 @@ window.BOE_SEARCH_SHARDS["94"] = {
       "title7",
       "art-92",
       "Artículo 92. Liquidación definitiva."
+    ],
+    [
+      "BOE-A-2020-17339",
+      "title7",
+      "art-94",
+      "Artículo 94. Liquidación definitiva."
+    ],
+    [
+      "BOE-A-2020-17339",
+      "title7",
+      "art-95",
+      "Artículo 95. Participación de los municipios en los tri"
+    ],
+    [
+      "BOE-A-2020-17339",
+      "title7",
+      "art-101",
+      "Artículo 101. Determinación de las entregas a cuenta."
+    ],
+    [
+      "BOE-A-2020-17339",
+      "title7",
+      "art-102",
+      "Artículo 102. Liquidación definitiva."
+    ],
+    [
+      "BOE-A-2020-17339",
+      "title7",
+      "art-103",
+      "Artículo 103. Determinación de las entregas a cuenta."
+    ],
+    [
+      "BOE-A-2020-17339",
+      "title7",
+      "art-104",
+      "Artículo 104. Liquidación definitiva."
     ]
   ],
   "942n": [
@@ -333,6 +369,18 @@ window.BOE_SEARCH_SHARDS["94"] = {
       "title7",
       "art-97",
       "Artículo 97. Otras compensaciones y subvenciones a las "
+    ],
+    [
+      "BOE-A-2020-17339",
+      "title7",
+      "art-108",
+      "Artículo 108. Compensación a los Ayuntamientos de los b"
+    ],
+    [
+      "BOE-A-2020-17339",
+      "title7",
+      "art-109",
+      "Artículo 109. Otras compensaciones y subvenciones a las"
     ]
   ],
   "941m": [
@@ -455,6 +503,18 @@ window.BOE_SEARCH_SHARDS["94"] = {
       "title7",
       "art-103",
       "Artículo 103. Liquidación definitiva de los recursos de"
+    ],
+    [
+      "BOE-A-2020-17339",
+      "title7",
+      "art-114",
+      "Artículo 114. Entregas a cuenta del Fondo de Suficienci"
+    ],
+    [
+      "BOE-A-2020-17339",
+      "title7",
+      "art-115",
+      "Artículo 115. Liquidación definitiva de los recursos de"
     ]
   ],
   "941o": [
@@ -511,6 +571,12 @@ window.BOE_SEARCH_SHARDS["94"] = {
       "title7",
       "art-119",
       "Artículo 119. Dotación de Compensación de Insularidad."
+    ],
+    [
+      "BOE-A-2020-17339",
+      "title7",
+      "art-117",
+      "Artículo 117. Dotación adicional de recursos para las C"
     ]
   ],
   "942a": [

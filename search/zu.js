@@ -97,6 +97,12 @@ window.BOE_SEARCH_SHARDS["zu"] = {
       "title1",
       "art-7",
       "Artículo 7. Materias primas e ingredientes facultativos"
+    ],
+    [
+      "BOE-A-2020-17339",
+      "title6",
+      "art-69",
+      "Artículo 69. Tipos impositivos reducidos."
     ]
   ],
   "zumo": [

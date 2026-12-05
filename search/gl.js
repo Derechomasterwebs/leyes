@@ -127,6 +127,18 @@ window.BOE_SEARCH_SHARDS["gl"] = {
       "title7",
       "articulo-ochenta-y-nueve-participacion-de-las-provincias-com",
       "Artículo ochenta y nueve. Participación de las Provinci"
+    ],
+    [
+      "BOE-A-2007-15820",
+      "title2",
+      "art-12",
+      "Artículo 12. Eficiencia energética, energías renovables"
+    ],
+    [
+      "BOE-A-1979-23945",
+      "title4",
+      "art-16",
+      "Artículo 16. Capital asegurado."
     ]
   ],
   "globales": [
@@ -951,6 +963,24 @@ window.BOE_SEARCH_SHARDS["gl"] = {
       "title3",
       "art-32",
       "Artículo 32. Retribuciones del personal del Cuerpo Naci"
+    ],
+    [
+      "BOE-A-2025-15653",
+      "title1",
+      "art-3",
+      "Artículo 3. Dirección y estructura del Gabinete del Pre"
+    ],
+    [
+      "BOE-A-2020-17339",
+      "title3",
+      "art-18",
+      "Artículo 18. Bases y coordinación de la planificación g"
+    ],
+    [
+      "BOE-A-2020-17339",
+      "title3",
+      "art-22",
+      "Artículo 22. Retribuciones de los funcionarios del Esta"
     ]
   ],
   "global": [
@@ -2199,6 +2229,12 @@ window.BOE_SEARCH_SHARDS["gl"] = {
       "title6",
       "art-82",
       "Artículo 82. Impuesto sobre Hidrocarburos."
+    ],
+    [
+      "BOE-A-2024-2850",
+      "title1",
+      "art-4",
+      "Artículo 4. Limitaciones específicas a las emisiones de"
     ]
   ],
   "globos": [

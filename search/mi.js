@@ -11971,6 +11971,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title3",
       "art-26",
       "Artículo 26. Incentivos fiscales a las actividades de i"
+    ],
+    [
+      "BOE-A-2020-17339",
+      "title6",
+      "art-65",
+      "Artículo 65. Limitación de la exención sobre dividendos"
     ]
   ],
   "mientras": [
@@ -16739,6 +16745,30 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title4",
       "art-46",
       "Artículo 46. Limitación del señalamiento inicial de pen"
+    ],
+    [
+      "BOE-A-1987-28141",
+      "title4",
+      "art-9",
+      "Artículo 9. Base imponible."
+    ],
+    [
+      "BOE-A-1987-28141",
+      "title5",
+      "art-20",
+      "Artículo 20. Base liquidable."
+    ],
+    [
+      "BOE-A-2020-17339",
+      "title4",
+      "art-38",
+      "Artículo 38. Limitación del señalamiento inicial de las"
+    ],
+    [
+      "BOE-A-2020-17339",
+      "title7",
+      "art-95",
+      "Artículo 95. Participación de los municipios en los tri"
     ]
   ],
   "migraciones": [
@@ -18285,6 +18315,66 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title6",
       "art-104",
       "Artículo 104. Tasas."
+    ],
+    [
+      "BOE-A-2020-17339",
+      "title6",
+      "art-80",
+      "Artículo 80. Cánones ferroviarios."
+    ],
+    [
+      "BOE-A-2020-6745",
+      "title3",
+      "art-18",
+      "Artículo 18. Modalidad de buceo recreativo en técnica d"
+    ],
+    [
+      "BOE-A-2020-6745",
+      "title3",
+      "art-20",
+      "Artículo 20. Guías e instructores de buceo recreativo."
+    ],
+    [
+      "BOE-A-2020-6745",
+      "title3",
+      "art-22",
+      "Artículo 22. Cámara hiperbárica."
+    ],
+    [
+      "BOE-A-2020-6745",
+      "title3",
+      "art-27",
+      "Artículo 27. Tiempos máximos de exposición."
+    ],
+    [
+      "BOE-A-2020-6745",
+      "title3",
+      "art-32",
+      "Artículo 32. Tiempos máximos de exposición."
+    ],
+    [
+      "BOE-A-2020-6745",
+      "title3",
+      "art-37",
+      "Artículo 37. Tiempos máximos de exposición."
+    ],
+    [
+      "BOE-A-2020-6745",
+      "title3",
+      "art-42",
+      "Artículo 42. Tiempos máximos de exposición."
+    ],
+    [
+      "BOE-A-2020-6745",
+      "title3",
+      "art-50",
+      "Artículo 50. Normas de seguridad aplicables al buceo ci"
+    ],
+    [
+      "BOE-A-2020-6745",
+      "title3",
+      "art-55",
+      "Artículo 55. Tiempos máximos de exposición."
     ]
   ],
   "ministerial": [
@@ -21229,6 +21319,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title2",
       "articulo-octavo",
       "Artículo octavo."
+    ],
+    [
+      "BOE-A-2007-20635",
+      "title7",
+      "art-71",
+      "Artículo 71. Competencias de desarrollo normativo y de "
     ]
   ],
   "minerales": [
@@ -21921,6 +22017,18 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title8",
       "art-126",
       "Artículo 126. Minas de Almadén y Arrayanes."
+    ],
+    [
+      "BOE-A-2007-20635",
+      "title7",
+      "art-75",
+      "Artículo 75. Competencias sobre la Cuenca del Duero y l"
+    ],
+    [
+      "BOE-A-2022-23052",
+      "title2",
+      "art-10",
+      "Artículo 10. Aplicación de estiércoles, productos ferti"
     ]
   ],
   "minas": [
@@ -23059,6 +23167,18 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title4",
       "art-42",
       "Artículo 42. Concepto de pensiones públicas."
+    ],
+    [
+      "BOE-A-1987-28141",
+      "title5",
+      "art-20",
+      "Artículo 20. Base liquidable."
+    ],
+    [
+      "BOE-A-2006-6248",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "mineros": [
@@ -23843,6 +23963,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title6",
       "art-75",
       "Artículo 75. Impuesto sobre el Valor Añadido."
+    ],
+    [
+      "BOE-A-2020-17339",
+      "title1",
+      "art-10",
+      "Artículo 10. De las limitaciones presupuestarias."
     ]
   ],
   "mixta": [
@@ -25029,6 +25155,24 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title6",
       "art-85",
       "Artículo 85. Deducciones de la cuota."
+    ],
+    [
+      "BOE-A-2007-20635",
+      "title5",
+      "art-51",
+      "Artículo 51. Consejo de Cooperación Local de Castilla y"
+    ],
+    [
+      "BOE-A-2020-17339",
+      "title6",
+      "art-67",
+      "Artículo 67. Impuesto sobre Actividades Económicas."
+    ],
+    [
+      "BOE-A-2007-20272",
+      "title1",
+      "art-9",
+      "Artículo 9. Garantía."
     ]
   ],
   "minoraran": [
@@ -25821,6 +25965,36 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title6",
       "art-57",
       "Artículo 57. Modificación de la Ley 11/2010, de 28 de j"
+    ],
+    [
+      "BOE-A-2025-26026",
+      "title2",
+      "art-11",
+      "Artículo 11. Adquisición de créditos de carbono derivad"
+    ],
+    [
+      "BOE-A-2025-26026",
+      "title3",
+      "art-15",
+      "Artículo 15. Recursos del FES-CO2."
+    ],
+    [
+      "BOE-A-2025-26026",
+      "title4",
+      "art-20",
+      "Artículo 20. Comisión Ejecutiva."
+    ],
+    [
+      "BOE-A-2022-23052",
+      "title2",
+      "art-10",
+      "Artículo 10. Aplicación de estiércoles, productos ferti"
+    ],
+    [
+      "BOE-A-2022-23052",
+      "title2",
+      "art-12",
+      "Artículo 12. Productos fertilizantes nitrogenados."
     ]
   ],
   "minorara": [
@@ -26519,6 +26693,30 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title4",
       "art-49",
       "Artículo 49. Limitación del importe de la revalorizació"
+    ],
+    [
+      "BOE-A-2020-17339",
+      "title4",
+      "art-38",
+      "Artículo 38. Limitación del señalamiento inicial de las"
+    ],
+    [
+      "BOE-A-2020-17339",
+      "title4",
+      "art-41",
+      "Artículo 41. Limitación del importe de la revalorizació"
+    ],
+    [
+      "BOE-A-2020-17339",
+      "title6",
+      "art-58",
+      "Artículo 58. Escala general del Impuesto sobre la Renta"
+    ],
+    [
+      "BOE-A-2020-17339",
+      "title6",
+      "art-59",
+      "Artículo 59. Tipos de gravamen del ahorro en el Impuest"
     ]
   ],
   "mineras": [
@@ -26839,6 +27037,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title8",
       "art-105",
       "Artículo 105. Bases y tipos de cotización a la Segurida"
+    ],
+    [
+      "BOE-A-2020-17339",
+      "title8",
+      "art-119",
+      "Artículo 119. Bases y tipos de cotización a la Segurida"
     ]
   ],
   "minusvalia": [
@@ -27207,6 +27411,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title6",
       "art-93",
       "Artículo 93. Base liquidable."
+    ],
+    [
+      "BOE-A-1987-28141",
+      "title5",
+      "art-20",
+      "Artículo 20. Base liquidable."
     ]
   ],
   "minorias": [
@@ -27983,6 +28193,18 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "art-3",
       "Artículo 3. Cómputo de ingresos procedentes de rentas d"
+    ],
+    [
+      "BOE-A-1987-28141",
+      "title4",
+      "art-9",
+      "Artículo 9. Base imponible."
+    ],
+    [
+      "BOE-A-1987-28141",
+      "title9",
+      "art-26",
+      "Artículo 26. Usufructo y otras instituciones."
     ]
   ],
   "mineralogia": [
@@ -29243,6 +29465,30 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-1991-628",
+      "title3",
+      "art-22",
+      "Artículo 22. Prácticas señuelo y prácticas promocionale"
+    ],
+    [
+      "BOE-A-2023-7417",
+      "title3",
+      "art-17",
+      "Artículo 17. Comercio minorista."
+    ],
+    [
+      "BOE-A-2023-7417",
+      "title4",
+      "art-29",
+      "Artículo 29. Ayudas públicas."
+    ],
+    [
+      "BOE-A-2025-23372",
+      "title7",
+      "art-29",
+      "Artículo 29. Régimen de contratación."
     ]
   ],
   "milesima": [
@@ -30665,6 +30911,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "art-2",
       "Artículo 2(1). De la aprobación de los estados de gasto"
+    ],
+    [
+      "BOE-A-2020-17339",
+      "title1",
+      "art-2",
+      "Artículo 2.1 De la aprobación de los estados de gastos "
     ]
   ],
   "minoria": [
@@ -30925,6 +31177,18 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "articulo-duodecimo",
       "Artículo duodécimo."
+    ],
+    [
+      "BOE-A-2020-17339",
+      "title4",
+      "art-45",
+      "Artículo 45. Pensiones del extinguido Seguro Obligatori"
+    ],
+    [
+      "BOE-A-2020-501",
+      "title1",
+      "art-1",
+      "Artículo 1. Normas sobre determinación y revalorización"
     ]
   ],
   "miras": [
@@ -31621,6 +31885,48 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "art-4",
       "Artículo 4. Composición."
+    ],
+    [
+      "BOE-A-2018-12699",
+      "title3",
+      "art-15",
+      "Artículo 15. Declaración de accesibilidad."
+    ],
+    [
+      "BOE-A-2018-12699",
+      "title3",
+      "art-17",
+      "Artículo 17. Revisión de la accesibilidad."
+    ],
+    [
+      "BOE-A-2020-5315",
+      "title1",
+      "art-4",
+      "Artículo 4. Autorización para el otorgamiento de avales"
+    ],
+    [
+      "BOE-A-2020-17339",
+      "title2",
+      "art-17",
+      "Artículo 17. Agencia Estatal de Administración Tributar"
+    ],
+    [
+      "BOE-A-2020-17339",
+      "title6",
+      "art-64",
+      "Artículo 64. Rentas exentas."
+    ],
+    [
+      "BOE-A-2020-17339",
+      "title8",
+      "art-119",
+      "Artículo 119. Bases y tipos de cotización a la Segurida"
+    ],
+    [
+      "BOE-A-2021-4239",
+      "title1",
+      "art-7",
+      "Artículo 7. Aprobación y publicación de los precios de "
     ]
   ],
   "microempresas": [
@@ -31893,6 +32199,18 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title2",
       "art-11",
       "Artículo 11. Documento único."
+    ],
+    [
+      "BOE-A-2013-12887",
+      "title2",
+      "art-8",
+      "Artículo 8. Información económica, presupuestaria y est"
+    ],
+    [
+      "BOE-A-2017-3550",
+      "title11",
+      "art-105",
+      "Artículo 105. Reducción de tasas del apartado 1 del art"
     ]
   ],
   "miento": [
@@ -32259,6 +32577,18 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title5",
       "art-58",
       "Artículo 58. Ayudas técnicas y productos de apoyo para "
+    ],
+    [
+      "BOE-A-2020-5315",
+      "title1",
+      "art-4",
+      "Artículo 4. Autorización para el otorgamiento de avales"
+    ],
+    [
+      "BOE-A-2007-20635",
+      "title7",
+      "art-70",
+      "Artículo 70. Competencias exclusivas."
     ]
   ],
   "minimamente": [
@@ -32875,6 +33205,18 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "art-2",
       "Artículo 2. De la aprobación de los Estados de Gastos e"
+    ],
+    [
+      "BOE-A-2020-17339",
+      "title8",
+      "art-119",
+      "Artículo 119. Bases y tipos de cotización a la Segurida"
+    ],
+    [
+      "BOE-A-2013-12913",
+      "title1",
+      "art-6",
+      "Artículo 6. Ámbito de aplicación de la evaluación ambie"
     ]
   ],
   "minoritarios": [
@@ -33005,6 +33347,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "art-10",
       "Artículo 10. Extinción del Organismo «Obra Asistencial "
+    ],
+    [
+      "BOE-A-1987-28141",
+      "title9",
+      "art-26",
+      "Artículo 26. Usufructo y otras instituciones."
     ]
   ],
   "milla": [
@@ -33073,6 +33421,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title3",
       "art-10",
       "Artículo 10. Relación de cualificaciones y unidades de "
+    ],
+    [
+      "BOE-A-2002-4919",
+      "title1",
+      "art-7",
+      "Artículo 7. Empresas de alquiler de motos náuticas por "
     ]
   ],
   "minore": [
@@ -33261,6 +33615,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title20",
       "art-585",
       "Artículo 585."
+    ],
+    [
+      "BOE-A-2023-7417",
+      "title3",
+      "art-26",
+      "Artículo 26. Bienes y servicios de carácter medioambien"
     ]
   ],
   "minorados": [
@@ -33311,6 +33671,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title3",
       "art-25",
       "Artículo 25. Incentivos fiscales por inversión de benef"
+    ],
+    [
+      "BOE-A-1989-18727",
+      "title2",
+      "art-19",
+      "Artículo 19."
     ]
   ],
   "microbuses": [
@@ -34581,6 +34947,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title4",
       "art-21",
       "Artículo 21. Reglas para la denominación de venta de lo"
+    ],
+    [
+      "BOE-A-2022-23052",
+      "title2",
+      "art-9",
+      "Artículo 9. Apilamiento temporal de estiércoles, produc"
     ]
   ],
   "mililitro": [
@@ -35129,6 +35501,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title3",
       "art-27",
       "Artículo 27. Incentivos fiscales para inversiones en em"
+    ],
+    [
+      "BOE-A-2020-17339",
+      "title2",
+      "art-13",
+      "Artículo 13. Módulo económico de distribución de fondos"
     ]
   ],
   "miercoles": [
@@ -35217,6 +35595,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title8",
       "art-193",
       "Artículo 193."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title11",
+      "art-258",
+      "Artículo 258."
     ]
   ],
   "minutas": [
@@ -35555,6 +35939,18 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title4",
       "art-123",
       "Artículo 123."
+    ],
+    [
+      "BOE-A-1988-11074",
+      "title1",
+      "art-4",
+      "Articulo 4. Registro."
+    ],
+    [
+      "BOE-A-2017-3550",
+      "title2",
+      "art-16",
+      "Artículo 16. Recepción de la solicitud y remisión a la "
     ]
   ],
   "minimicen": [
@@ -35671,6 +36067,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title2",
       "art-7",
       "Artículo 7. Condiciones sobre ubicación y separación sa"
+    ],
+    [
+      "BOE-A-2022-23052",
+      "title2",
+      "art-4",
+      "Artículo 4. Requisitos generales."
     ]
   ],
   "minimizados": [
@@ -35857,6 +36259,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title7",
       "art-49",
       "Artículo 49. Tasa por la gestión administrativa del jue"
+    ],
+    [
+      "BOE-A-2023-7417",
+      "title3",
+      "art-20",
+      "Artículo 20. Bienes y servicios de carácter social, asi"
     ]
   ],
   "micro": [
@@ -36973,6 +37381,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title8",
       "art-108",
       "Artículo 108. Cotización a derechos pasivos."
+    ],
+    [
+      "BOE-A-2020-17339",
+      "title8",
+      "art-120",
+      "Artículo 120. Cotización a derechos pasivos y a las Mut"
     ]
   ],
   "midad": [
@@ -37235,6 +37649,18 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "art-6",
       "Artículo 6. Línea de ayudas directas a empresas ferrovi"
+    ],
+    [
+      "BOE-A-2025-26026",
+      "title2",
+      "art-5",
+      "Artículo 5. Compatibilidad de ayudas."
+    ],
+    [
+      "BOE-A-2025-25393",
+      "title1",
+      "art-11",
+      "Artículo 11. Compatibilidad de las subvenciones."
     ]
   ],
   "mibgas": [
@@ -37299,6 +37725,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title7",
       "art-35",
       "Artículo 35. Autorización de vuelos a niveles inferiore"
+    ],
+    [
+      "BOE-A-2013-12913",
+      "title2",
+      "art-41",
+      "Artículo 41. Declaración de impacto ambiental."
     ]
   ],
   "minuciosamente": [
@@ -37643,6 +38075,18 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title3",
       "art-3",
       "Art. 3. Clases de horchata de chufa."
+    ],
+    [
+      "BOE-A-2017-3550",
+      "title2",
+      "art-4",
+      "Artículo 4. Requisitos de la descripción en las invenci"
+    ],
+    [
+      "BOE-A-2017-3550",
+      "title2",
+      "art-5",
+      "Artículo 5. Condiciones para el acceso público a la mat"
     ]
   ],
   "migas": [
@@ -37815,6 +38259,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title6",
       "art-71",
       "Artículo 71. Cánones ferroviarios."
+    ],
+    [
+      "BOE-A-2020-17339",
+      "title6",
+      "art-80",
+      "Artículo 80. Cánones ferroviarios."
     ]
   ],
   "minuciosidad": [
@@ -38881,6 +39331,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "art-6",
       "Artículo 6. Reglas de comportamiento del militar."
+    ],
+    [
+      "BOE-A-1984-6194",
+      "title16",
+      "art-321",
+      "Art. 321."
     ]
   ],
   "mix": [

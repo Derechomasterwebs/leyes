@@ -13,6 +13,12 @@ window.BOE_SEARCH_SHARDS["k2"] = {
       "title5",
       "art-13",
       "Artículo 13. Uso de los cementos."
+    ],
+    [
+      "BOE-A-2022-23052",
+      "title2",
+      "art-5",
+      "Artículo 5. Obligación de registrar las operaciones de "
     ]
   ]
 };

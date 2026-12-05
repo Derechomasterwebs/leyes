@@ -4289,6 +4289,42 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title1",
       "articulo-segundo",
       "Artículo segundo."
+    ],
+    [
+      "BOE-A-1987-16791",
+      "title10",
+      "art-132",
+      "Artículo 132"
+    ],
+    [
+      "BOE-A-2020-17339",
+      "title6",
+      "art-75",
+      "Artículo 75. Tasa por reserva del dominio público radio"
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title3",
+      "art-8",
+      "Artículo 8."
+    ],
+    [
+      "BOE-A-2013-12887",
+      "title3",
+      "art-28",
+      "Artículo 28. Infracciones en materia de gestión económi"
+    ],
+    [
+      "BOE-A-2017-3550",
+      "title6",
+      "art-85",
+      "Artículo 85. Solicitud para la obtención de una licenci"
+    ],
+    [
+      "BOE-A-2017-3550",
+      "title7",
+      "art-87",
+      "Artículo 87. Procedimiento de tramitación."
     ]
   ],
   "datos": [
@@ -10319,6 +10355,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title1",
       "articulo-sexto",
       "Artículo sexto."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title7",
+      "art-107",
+      "Artículo 107."
     ]
   ],
   "dada": [
@@ -11905,6 +11947,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-2-2006-de-3-d",
       "Artículo único. Modificación de la Ley Orgánica 2/2006,"
+    ],
+    [
+      "BOE-A-2007-20635",
+      "title7",
+      "art-70",
+      "Artículo 70. Competencias exclusivas."
     ]
   ],
   "darsele": [
@@ -11969,6 +12017,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title2",
       "art-45",
       "Artículo 45. Control."
+    ],
+    [
+      "BOE-A-2011-13239",
+      "title4",
+      "art-29",
+      "Artículo 29. Variantes."
     ]
   ],
   "dandoles": [
@@ -12149,6 +12203,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title6",
       "art-78",
       "Artículo 78. Tipos impositivos."
+    ],
+    [
+      "BOE-A-2024-23271",
+      "title1",
+      "art-4",
+      "Artículo 4. Funciones."
     ]
   ],
   "dados": [
@@ -12667,6 +12727,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title2",
       "art-2",
       "Artículo 2. De la obligación de asegurarse."
+    ],
+    [
+      "BOE-A-2007-15820",
+      "title2",
+      "art-37",
+      "Artículo 37. Requisitos para el ejercicio de la activid"
     ]
   ],
   "darles": [
@@ -13153,6 +13219,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title1",
       "art-8",
       "Artículo 8. Gestión de las ZEC y ZEPA."
+    ],
+    [
+      "BOE-A-2023-7417",
+      "title3",
+      "art-26",
+      "Artículo 26. Bienes y servicios de carácter medioambien"
     ]
   ],
   "danando": [
@@ -14145,6 +14217,24 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title3",
       "art-34",
       "Artículo 34. Medidas en materia de contratación pública"
+    ],
+    [
+      "BOE-A-1984-6194",
+      "title16",
+      "art-321",
+      "Art. 321."
+    ],
+    [
+      "BOE-A-1987-16791",
+      "title10",
+      "art-142",
+      "Artículo 142"
+    ],
+    [
+      "BOE-A-2017-3550",
+      "title2",
+      "art-34",
+      "Artículo 34. Examen sustantivo y resolución."
     ]
   ],
   "danen": [
@@ -14165,6 +14255,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title34",
       "art-560",
       "Artículo 560."
+    ],
+    [
+      "BOE-A-2022-23052",
+      "title2",
+      "art-16",
+      "Artículo 16. Materiales no considerados residuos."
     ]
   ],
   "danada": [
@@ -14191,6 +14287,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title5",
       "art-112",
       "Artículo 112."
+    ],
+    [
+      "BOE-A-1979-23945",
+      "title5",
+      "art-22",
+      "Artículo 22. Siniestro y su notificación."
     ]
   ],
   "danado": [
@@ -14429,6 +14531,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title1",
       "art-11",
       "Artículo 11. Investigación y restauración."
+    ],
+    [
+      "BOE-A-2013-12913",
+      "title1",
+      "art-8",
+      "Artículo 8. Supuestos excluidos de evaluación ambiental"
     ]
   ],
   "data": [
@@ -14901,6 +15009,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title2",
       "art-9",
       "Artículo 9. Instrucción."
+    ],
+    [
+      "BOE-A-1979-23945",
+      "title4",
+      "art-20",
+      "Artículo 20. Catástrofe o calamidad nacional."
     ]
   ],
   "dactilologico": [
@@ -15029,6 +15143,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title4",
       "art-178",
       "Artículo 178."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title9",
+      "art-217",
+      "Artículo 217."
     ]
   ],
   "datado": [
@@ -15509,6 +15629,14 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title2",
       "art-4",
       "Artículo 4. Definiciones."
+    ]
+  ],
+  "daban": [
+    [
+      "BOE-A-1984-6194",
+      "title16",
+      "art-358",
+      "Art. 358."
     ]
   ]
 };

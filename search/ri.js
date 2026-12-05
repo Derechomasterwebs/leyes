@@ -267,6 +267,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title1",
       "art-99",
       "Artículo 99. Objeto y ámbito."
+    ],
+    [
+      "BOE-A-2002-4919",
+      "title1",
+      "art-9",
+      "Artículo 9. Elementos de seguridad."
     ]
   ],
   "ria": [
@@ -383,6 +389,18 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title1",
       "art-6",
       "Artículo 6. De los presupuestos de los Entes referidos "
+    ],
+    [
+      "BOE-A-2020-17339",
+      "title6",
+      "art-82",
+      "Artículo 82. Coeficientes correctores de aplicación a l"
+    ],
+    [
+      "BOE-A-2020-17339",
+      "title6",
+      "art-83",
+      "Artículo 83. Coeficientes correctores de aplicación a l"
     ]
   ],
   "rios": [
@@ -1051,6 +1069,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title5",
       "art-34",
       "Artículo 34. Contenido de la cartografía catastral."
+    ],
+    [
+      "BOE-A-2022-23052",
+      "title2",
+      "art-13",
+      "Artículo 13. Estiércoles: valor agronómico y aplicación"
     ]
   ],
   "riesgo": [
@@ -2275,6 +2299,30 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title8",
       "art-119",
       "Artículo 119. Escuela de Hacienda Pública."
+    ],
+    [
+      "BOE-A-1989-23964",
+      "title1",
+      "art-4",
+      "Art. 4.º"
+    ],
+    [
+      "BOE-A-1987-16791",
+      "title11",
+      "art-161",
+      "Artículo 161"
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title7",
+      "art-155",
+      "Artículo 155."
+    ],
+    [
+      "BOE-A-2011-13239",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito objetivo de aplicación."
     ]
   ],
   "rinones": [
@@ -5895,6 +5943,24 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title2",
       "art-28",
       "Artículo 28. Comprobación material de la inversión."
+    ],
+    [
+      "BOE-A-2020-5315",
+      "title1",
+      "art-12",
+      "Artículo 12. Presentación de la declaración del Impuest"
+    ],
+    [
+      "BOE-A-2020-7432",
+      "title6",
+      "art-31",
+      "Artículo 31. Especialidades del derecho de superficie o"
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title14",
+      "art-313",
+      "Artículo 313."
     ]
   ],
   "riego": [
@@ -6779,6 +6845,24 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title6",
       "art-78",
       "Artículo 78. Tipos impositivos."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title7",
+      "art-110",
+      "Artículo 110."
+    ],
+    [
+      "BOE-A-2022-23052",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2022-23052",
+      "title2",
+      "art-4",
+      "Artículo 4. Requisitos generales."
     ]
   ],
   "rinde": [
@@ -7077,6 +7161,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title1",
       "articulo-segundo",
       "Artículo segundo."
+    ],
+    [
+      "BOE-A-2017-3550",
+      "title2",
+      "art-2",
+      "Artículo 2. Requisitos de la instancia de la solicitud "
     ]
   ],
   "rite": [
@@ -7193,6 +7283,168 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title5",
       "art-29",
       "Artículo 29. Plan de choque de ahorro y gestión energét"
+    ],
+    [
+      "BOE-A-2007-15820",
+      "title1",
+      "articulo-unico-aprobacion-del-reglamento-de-instalaciones-te",
+      "Artículo único. Aprobación del Reglamento de instalacio"
+    ],
+    [
+      "BOE-A-2007-15820",
+      "title2",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2007-15820",
+      "title2",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2007-15820",
+      "title2",
+      "art-3",
+      "Artículo 3. Responsabilidad de su aplicación."
+    ],
+    [
+      "BOE-A-2007-15820",
+      "title2",
+      "art-4",
+      "Artículo 4. Contenido del RITE."
+    ],
+    [
+      "BOE-A-2007-15820",
+      "title2",
+      "art-5",
+      "Artículo 5. Remisión a normas."
+    ],
+    [
+      "BOE-A-2007-15820",
+      "title2",
+      "art-6",
+      "Artículo 6. Documentos reconocidos."
+    ],
+    [
+      "BOE-A-2007-15820",
+      "title2",
+      "art-7",
+      "Artículo 7. Registro general de documentos reconocidos "
+    ],
+    [
+      "BOE-A-2007-15820",
+      "title2",
+      "art-8",
+      "Artículo 8. Otra reglamentación aplicable."
+    ],
+    [
+      "BOE-A-2007-15820",
+      "title2",
+      "art-9",
+      "Artículo 9. Términos y definiciones."
+    ],
+    [
+      "BOE-A-2007-15820",
+      "title2",
+      "art-14",
+      "Artículo 14. Condiciones generales para el cumplimiento"
+    ],
+    [
+      "BOE-A-2007-15820",
+      "title2",
+      "art-15",
+      "Artículo 15. Documentación técnica de diseño y dimensio"
+    ],
+    [
+      "BOE-A-2007-15820",
+      "title2",
+      "art-16",
+      "Artículo 16. Proyecto."
+    ],
+    [
+      "BOE-A-2007-15820",
+      "title2",
+      "art-17",
+      "Artículo 17. Memoria técnica."
+    ],
+    [
+      "BOE-A-2007-15820",
+      "title2",
+      "art-19",
+      "Artículo 19. Generalidades."
+    ],
+    [
+      "BOE-A-2007-15820",
+      "title2",
+      "art-20",
+      "Artículo 20. Recepción en obra de equipos y materiales."
+    ],
+    [
+      "BOE-A-2007-15820",
+      "title2",
+      "art-23",
+      "Artículo 23. Certificado de la instalación."
+    ],
+    [
+      "BOE-A-2007-15820",
+      "title2",
+      "art-24",
+      "Artículo 24. Puesta en servicio de la instalación."
+    ],
+    [
+      "BOE-A-2007-15820",
+      "title2",
+      "art-25",
+      "Artículo 25. Titulares y usuarios."
+    ],
+    [
+      "BOE-A-2007-15820",
+      "title2",
+      "art-26",
+      "Artículo 26. Mantenimiento de las instalaciones."
+    ],
+    [
+      "BOE-A-2007-15820",
+      "title2",
+      "art-29",
+      "Artículo 29. Generalidades."
+    ],
+    [
+      "BOE-A-2007-15820",
+      "title2",
+      "art-30",
+      "Artículo 30. Inspecciones iniciales."
+    ],
+    [
+      "BOE-A-2007-15820",
+      "title2",
+      "art-31",
+      "Artículo 31. Inspecciones periódicas de eficiencia ener"
+    ],
+    [
+      "BOE-A-2007-15820",
+      "title2",
+      "art-35",
+      "Artículo 35. Empresas instaladoras y empresas mantenedo"
+    ],
+    [
+      "BOE-A-2007-15820",
+      "title2",
+      "art-41",
+      "Artículo 41. Carné profesional en instalaciones térmica"
+    ],
+    [
+      "BOE-A-2007-15820",
+      "title2",
+      "art-42",
+      "Artículo 42. Requisitos para la obtención del carné pro"
+    ],
+    [
+      "BOE-A-2007-15820",
+      "title2",
+      "art-43",
+      "Artículo 43. Infracciones y sanciones."
     ]
   ],
   "riegos": [
@@ -7453,6 +7705,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title3",
       "art-27",
       "Artículo 27. Actividades susceptibles de subvención."
+    ],
+    [
+      "BOE-A-2022-23052",
+      "title2",
+      "art-5",
+      "Artículo 5. Obligación de registrar las operaciones de "
     ]
   ],
   "rigiendo": [
@@ -7619,6 +7877,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title1",
       "art-4",
       "Artículo 4."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title13",
+      "art-284",
+      "Artículo 284."
     ]
   ],
   "riqueza": [
@@ -7933,6 +8197,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-2-2006-de-3-d",
       "Artículo único. Modificación de la Ley Orgánica 2/2006,"
+    ],
+    [
+      "BOE-A-2007-20635",
+      "title3",
+      "art-16",
+      "Artículo 16. Principios rectores de las políticas públi"
     ]
   ],
   "riadas": [
@@ -9087,6 +9357,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title6",
       "art-90",
       "Artículo 90. Tipo de gravamen a la Tasa de actividad."
+    ],
+    [
+      "BOE-A-2002-4919",
+      "title1",
+      "art-7",
+      "Artículo 7. Empresas de alquiler de motos náuticas por "
     ]
   ],
   "rin": [
@@ -9343,6 +9619,24 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title3",
       "art-103",
       "Artículo 103. Carácter reservado de las investigaciones"
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title11",
+      "art-251",
+      "Artículo 251."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title11",
+      "art-252",
+      "Artículo 252."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title12",
+      "art-262",
+      "Artículo 262."
     ]
   ],
   "ritmos": [
@@ -9533,6 +9827,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title5",
       "art-45",
       "Artículo 45. Práctica religiosa."
+    ],
+    [
+      "BOE-A-1984-6194",
+      "title12",
+      "art-295",
+      "Art. 295."
     ]
   ],
   "riia": [
@@ -9749,6 +10049,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title3",
       "art-9",
       "Artículo 9. La Presidencia."
+    ],
+    [
+      "BOE-A-1975-9248",
+      "title1",
+      "articulo-cuarto",
+      "Artículo cuarto."
     ]
   ],
   "ribadeo": [
@@ -10407,6 +10713,30 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title7",
       "art-96",
       "Artículo 96. Participación de las Comunidades Autónomas"
+    ],
+    [
+      "BOE-A-1987-28141",
+      "title11",
+      "art-34",
+      "Artículo 34. Normas generales."
+    ],
+    [
+      "BOE-A-2020-17339",
+      "title6",
+      "art-75",
+      "Artículo 75. Tasa por reserva del dominio público radio"
+    ],
+    [
+      "BOE-A-2020-17339",
+      "title7",
+      "art-88",
+      "Artículo 88. Régimen jurídico y saldos deudores."
+    ],
+    [
+      "BOE-A-2020-17339",
+      "title7",
+      "art-102",
+      "Artículo 102. Liquidación definitiva."
     ]
   ],
   "rico": [
@@ -10917,6 +11247,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title9",
       "art-28-5",
       "Artículo 28. Dotaciones de agua para uso industrial."
+    ],
+    [
+      "BOE-A-2022-23052",
+      "title2",
+      "art-17",
+      "Artículo 17. Agua de riego."
     ]
   ],
   "riofrio": [

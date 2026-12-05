@@ -775,6 +775,12 @@ window.BOE_SEARCH_SHARDS["ya"] = {
       "title1",
       "art-22",
       "Artículo 22. Tasa por derechos de examen para las titul"
+    ],
+    [
+      "BOE-A-2002-4919",
+      "title1",
+      "art-5",
+      "Artículo 5. Titulación exigida para el gobierno de las "
     ]
   ],
   "yan": [
@@ -783,6 +789,14 @@ window.BOE_SEARCH_SHARDS["ya"] = {
       "title2",
       "art-4",
       "Artículo 4. Pago y recaudación."
+    ]
+  ],
+  "yaiza": [
+    [
+      "BOE-A-1974-1520",
+      "title1",
+      "articulo-quinto",
+      "Artículo quinto."
     ]
   ]
 };

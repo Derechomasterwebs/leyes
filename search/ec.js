@@ -7653,6 +7653,24 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title1",
       "art-2",
       "Artículo 2(1). De la aprobación de los estados de gasto"
+    ],
+    [
+      "BOE-A-2007-20635",
+      "title7",
+      "art-70",
+      "Artículo 70. Competencias exclusivas."
+    ],
+    [
+      "BOE-A-2007-20635",
+      "title7",
+      "art-71",
+      "Artículo 71. Competencias de desarrollo normativo y de "
+    ],
+    [
+      "BOE-A-2020-17339",
+      "title1",
+      "art-2",
+      "Artículo 2.1 De la aprobación de los estados de gastos "
     ]
   ],
   "economias": [
@@ -8759,6 +8777,12 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title1",
       "art-9",
       "Artículo 9. Difusión y sensibilización."
+    ],
+    [
+      "BOE-A-2024-2850",
+      "title1",
+      "art-7",
+      "Artículo 7. Limitaciones y prohibiciones de fondeo."
     ]
   ],
   "economatos": [
@@ -8791,6 +8815,12 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title1",
       "art-8",
       "Artículo 8. Créditos vinculantes."
+    ],
+    [
+      "BOE-A-2020-17339",
+      "title1",
+      "art-8",
+      "Artículo 8. Créditos vinculantes."
     ]
   ],
   "ecologicamente": [
@@ -8811,6 +8841,12 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title2",
       "art-4",
       "Artículo 4. Objetivos y tipos de intervención."
+    ],
+    [
+      "BOE-A-2007-20635",
+      "title3",
+      "art-16",
+      "Artículo 16. Principios rectores de las políticas públi"
     ]
   ],
   "eclesiasticas": [
@@ -8867,6 +8903,12 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title1",
       "art-11",
       "Artículo 11."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title2",
+      "art-2",
+      "Artículo 2."
     ]
   ],
   "eclesiastica": [
@@ -9507,6 +9549,18 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title27",
       "art-339",
       "Artículo 339."
+    ],
+    [
+      "BOE-A-2007-15820",
+      "title2",
+      "art-12",
+      "Artículo 12. Eficiencia energética, energías renovables"
+    ],
+    [
+      "BOE-A-2007-15820",
+      "title2",
+      "art-18",
+      "Artículo 18. Condiciones de los equipos y materiales."
     ]
   ],
   "economizando": [
@@ -9545,6 +9599,12 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title5",
       "art-249",
       "Artículo 249. Recurso contencioso-administrativo."
+    ],
+    [
+      "BOE-A-1995-5917",
+      "title3",
+      "art-23",
+      "Artículo 23. Alcance de la delegación."
     ]
   ],
   "eclesiasticos": [
@@ -11141,6 +11201,12 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title7",
       "art-77",
       "Artículo 77. Cesión de rendimientos recaudatorios del I"
+    ],
+    [
+      "BOE-A-2020-17339",
+      "title7",
+      "art-89",
+      "Artículo 89. Cesión de rendimientos recaudatorios del I"
     ]
   ],
   "ecivam": [
@@ -11185,6 +11251,12 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title7",
       "art-78",
       "Artículo 78. Cesión de la recaudación líquida del Impue"
+    ],
+    [
+      "BOE-A-2020-17339",
+      "title7",
+      "art-90",
+      "Artículo 90. Cesión de la recaudación líquida del Impue"
     ]
   ],
   "eciiee": [
@@ -11361,6 +11433,30 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title7",
       "art-88",
       "Artículo 88. Cesión de la recaudación líquida por Impue"
+    ],
+    [
+      "BOE-A-2020-17339",
+      "title7",
+      "art-91",
+      "Artículo 91. Cesión de la recaudación líquida por Impue"
+    ],
+    [
+      "BOE-A-2020-17339",
+      "title7",
+      "art-92",
+      "Artículo 92. Cesión de la recaudación líquida por Impue"
+    ],
+    [
+      "BOE-A-2020-17339",
+      "title7",
+      "art-99",
+      "Artículo 99. Cesión de la recaudación líquida por Impue"
+    ],
+    [
+      "BOE-A-2020-17339",
+      "title7",
+      "art-100",
+      "Artículo 100. Cesión de la recaudación líquida por Impu"
     ]
   ],
   "ecirpfp": [
@@ -11405,6 +11501,12 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title7",
       "art-85",
       "Artículo 85. Cesión de rendimientos recaudatorios del I"
+    ],
+    [
+      "BOE-A-2020-17339",
+      "title7",
+      "art-97",
+      "Artículo 97. Cesión de rendimientos recaudatorios del I"
     ]
   ],
   "ecivap": [
@@ -11449,6 +11551,12 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title7",
       "art-86",
       "Artículo 86. Cesión de la recaudación líquida del Impue"
+    ],
+    [
+      "BOE-A-2020-17339",
+      "title7",
+      "art-98",
+      "Artículo 98. Cesión de la recaudación líquida del Impue"
     ]
   ],
   "ecd": [
@@ -11955,6 +12063,12 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title9",
       "art-91",
       "Artículo 91. Rectificación de los asientos por procedim"
+    ],
+    [
+      "BOE-A-1984-6194",
+      "title12",
+      "art-296",
+      "Art. 296."
     ]
   ],
   "ectima": [
@@ -11993,6 +12107,14 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title2",
       "art-4",
       "Artículo 4. Unidades de medida en las distintas modalid"
+    ]
+  ],
+  "ecdc": [
+    [
+      "BOE-A-2020-7432",
+      "title7",
+      "art-34",
+      "Artículo 34. Régimen de infracciones y sanciones."
     ]
   ]
 };

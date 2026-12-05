@@ -565,6 +565,18 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-10",
       "Artículo 10. Documentación que acompaña a la solicitud."
+    ],
+    [
+      "BOE-A-2020-6745",
+      "title1",
+      "art-3",
+      "Artículo 3. Modalidades de buceo."
+    ],
+    [
+      "BOE-A-2024-23271",
+      "title1",
+      "art-4",
+      "Artículo 4. Funciones."
     ]
   ],
   "carga": [
@@ -6501,6 +6513,54 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title6",
       "art-102",
       "Artículo 102. Impuestos Especiales."
+    ],
+    [
+      "BOE-A-2007-20272",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2007-20272",
+      "title1",
+      "art-2",
+      "Artículo 2. Navegación de cabotaje."
+    ],
+    [
+      "BOE-A-2007-20272",
+      "title1",
+      "art-3",
+      "Artículo 3. Requisitos generales de prestación de línea"
+    ],
+    [
+      "BOE-A-2007-20272",
+      "title1",
+      "art-4",
+      "Artículo 4. Remisión de información."
+    ],
+    [
+      "BOE-A-2007-20272",
+      "title1",
+      "art-5",
+      "Artículo 5. Modificación de los tráficos."
+    ],
+    [
+      "BOE-A-2007-20272",
+      "title1",
+      "art-6",
+      "Artículo 6. Cabotaje insular."
+    ],
+    [
+      "BOE-A-2007-20272",
+      "title1",
+      "art-7",
+      "Artículo 7. Navegaciones de interés público."
+    ],
+    [
+      "BOE-A-2007-20272",
+      "title1",
+      "art-11",
+      "Artículo 11. Supervisión, control y régimen sancionador"
     ]
   ],
   "canarias": [
@@ -9011,6 +9071,42 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title4",
       "art-67",
       "Artículo 67. Reincidencia."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title7",
+      "art-163",
+      "Artículo 163."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title7",
+      "art-176",
+      "Artículo 176."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title7",
+      "art-178",
+      "Artículo 178."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title10",
+      "art-222",
+      "Artículo 222."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title11",
+      "art-258",
+      "Artículo 258."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title13",
+      "art-275-bis",
+      "Artículo 275 bis."
     ]
   ],
   "casos": [
@@ -14479,6 +14575,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title4",
       "art-117",
       "Artículo 117. Organización del departamento de segurida"
+    ],
+    [
+      "BOE-A-2017-3550",
+      "title2",
+      "art-9",
+      "Artículo 9. Resumen de la invención."
     ]
   ],
   "cabildo": [
@@ -14631,6 +14733,30 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title7",
       "art-109",
       "Artículo 109. Participación de las provincias, Comunida"
+    ],
+    [
+      "BOE-A-1974-1520",
+      "title1",
+      "articulo-cuarto",
+      "Artículo cuarto."
+    ],
+    [
+      "BOE-A-1974-1520",
+      "title1",
+      "articulo-quinto",
+      "Artículo quinto."
+    ],
+    [
+      "BOE-A-1974-1520",
+      "title1",
+      "articulo-octavo",
+      "Artículo octavo."
+    ],
+    [
+      "BOE-A-1995-5917",
+      "title3",
+      "art-22",
+      "Artículo 22. Entidades que pueden solicitar la delegaci"
     ]
   ],
   "capitan": [
@@ -17699,6 +17825,42 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-24",
       "Artículo 24. Informes de los prácticos y de las autorid"
+    ],
+    [
+      "BOE-A-2024-2850",
+      "title1",
+      "art-7",
+      "Artículo 7. Limitaciones y prohibiciones de fondeo."
+    ],
+    [
+      "BOE-A-2007-21917",
+      "title2",
+      "art-8",
+      "Artículo 8. Comité consultivo de protección del puerto."
+    ],
+    [
+      "BOE-A-2007-21917",
+      "title3",
+      "art-19",
+      "Artículo 19. Suministro de información sobre la protecc"
+    ],
+    [
+      "BOE-A-2002-4919",
+      "title1",
+      "art-7",
+      "Artículo 7. Empresas de alquiler de motos náuticas por "
+    ],
+    [
+      "BOE-A-2002-4919",
+      "title1",
+      "art-8",
+      "Artículo 8. Registro de actividades."
+    ],
+    [
+      "BOE-A-2002-4919",
+      "title1",
+      "art-13",
+      "Artículo 13. Condiciones de seguridad de los nuevos uso"
     ]
   ],
   "cargadores": [
@@ -22111,6 +22273,18 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title5",
       "art-42",
       "Artículo 42. Servicios de videovigilancia."
+    ],
+    [
+      "BOE-A-2007-15820",
+      "title2",
+      "art-13",
+      "Artículo 13. Seguridad."
+    ],
+    [
+      "BOE-A-2011-13239",
+      "title4",
+      "art-54",
+      "Artículo 54. Adjudicación de los contratos basados en u"
     ]
   ],
   "canales": [
@@ -24349,6 +24523,42 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title3",
       "art-39",
       "Artículo 39. Creaciones, reclasificación e integracione"
+    ],
+    [
+      "BOE-A-1984-6194",
+      "title16",
+      "art-341",
+      "Art. 341."
+    ],
+    [
+      "BOE-A-1987-16791",
+      "title3",
+      "art-23",
+      "Artículo 23"
+    ],
+    [
+      "BOE-A-1987-16791",
+      "title3",
+      "art-46",
+      "Artículo 46"
+    ],
+    [
+      "BOE-A-1987-16791",
+      "title3",
+      "art-49",
+      "Artículo 49"
+    ],
+    [
+      "BOE-A-1987-16791",
+      "title3",
+      "art-62",
+      "Artículo 62"
+    ],
+    [
+      "BOE-A-1999-4527",
+      "title4",
+      "art-14",
+      "Artículo 14. Personas obligadas a recibir la formación "
     ]
   ],
   "cautelar": [
@@ -26471,6 +26681,24 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-22",
       "Artículo 22. Seguimiento de las inspecciones e inmovili"
+    ],
+    [
+      "BOE-A-2024-2850",
+      "title1",
+      "art-3",
+      "Artículo 3. Limitación general de emisiones para buques"
+    ],
+    [
+      "BOE-A-2020-6745",
+      "title4",
+      "art-62",
+      "Artículo 62. Actuaciones de inspección."
+    ],
+    [
+      "BOE-A-1999-4527",
+      "title2",
+      "art-7",
+      "Artículo 7. Revisión periódica de botiquines."
     ]
   ],
   "canal": [
@@ -27271,6 +27499,18 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title6",
       "art-67",
       "Artículo 67. Tasa por reserva del dominio público radio"
+    ],
+    [
+      "BOE-A-2020-17339",
+      "title6",
+      "art-75",
+      "Artículo 75. Tasa por reserva del dominio público radio"
+    ],
+    [
+      "BOE-A-2023-7417",
+      "title2",
+      "art-14",
+      "Artículo 14. Información y comunicación."
     ]
   ],
   "categorias": [
@@ -29971,6 +30211,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title7",
       "art-59",
       "Artículo 59. Infracciones de los usuarios y centros de "
+    ],
+    [
+      "BOE-A-2020-5315",
+      "title1",
+      "art-9",
+      "Artículo 9. Consideración como contingencia profesional"
     ]
   ],
   "carenas": [
@@ -31561,6 +31807,48 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title7",
       "art-57",
       "Artículo 57. Infracciones de las empresas que desarroll"
+    ],
+    [
+      "BOE-A-1979-23945",
+      "title4",
+      "art-13",
+      "Artículo 13. Declaración del Seguro y convenio para eje"
+    ],
+    [
+      "BOE-A-1979-23945",
+      "title4",
+      "art-14",
+      "Artículo 14. Pago de primas y entrada en vigor del Segu"
+    ],
+    [
+      "BOE-A-2024-391",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito objetivo."
+    ],
+    [
+      "BOE-A-2024-391",
+      "title2",
+      "art-7",
+      "Artículo 7. Carencia específica."
+    ],
+    [
+      "BOE-A-1985-8124",
+      "title1",
+      "art-4",
+      "Art. 4. Cuantía de la prestación."
+    ],
+    [
+      "BOE-A-1985-8124",
+      "title2",
+      "art-7",
+      "Art. 7. Requisitos de acceso al subsidio."
+    ],
+    [
+      "BOE-A-1985-8124",
+      "title7",
+      "art-34-bis",
+      "Art. 34 bis. Compensaciones parciales de las prestacion"
     ]
   ],
   "captar": [
@@ -33359,6 +33647,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-3",
       "Artículo 3. Normas de emisión."
+    ],
+    [
+      "BOE-A-2017-3550",
+      "title2",
+      "art-9",
+      "Artículo 9. Resumen de la invención."
     ]
   ],
   "cargadas": [
@@ -34155,6 +34449,36 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title4",
       "art-28",
       "Artículo 28. Requisitos generales."
+    ],
+    [
+      "BOE-A-1987-16791",
+      "title10",
+      "art-142",
+      "Artículo 142"
+    ],
+    [
+      "BOE-A-2020-17339",
+      "title4",
+      "art-44",
+      "Artículo 44. Revalorización de las pensiones no contrib"
+    ],
+    [
+      "BOE-A-2013-12887",
+      "title2",
+      "art-2",
+      "Artículo 2. Ámbito subjetivo de aplicación."
+    ],
+    [
+      "BOE-A-1985-8124",
+      "title5",
+      "art-23",
+      "Art. 23. Normas de tramitación del subsidio por desempl"
+    ],
+    [
+      "BOE-A-2025-25393",
+      "title1",
+      "art-3",
+      "Artículo 3. Beneficiarios y requisitos."
     ]
   ],
   "causado": [
@@ -37373,6 +37697,18 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title4",
       "art-120",
       "Artículo 120. Medidas de seguridad concretas."
+    ],
+    [
+      "BOE-A-2020-6745",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2011-13239",
+      "title3",
+      "art-22",
+      "Artículo 22. Seguridad del suministro."
     ]
   ],
   "cartera": [
@@ -41365,6 +41701,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title4",
       "art-25",
       "Artículo 25. Medidas de recuperación del potencial prod"
+    ],
+    [
+      "BOE-A-1988-11074",
+      "title1",
+      "art-1",
+      "Artículo 1. Definiciones."
     ]
   ],
   "campo": [
@@ -42715,6 +43057,36 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2007-15820",
+      "title2",
+      "art-23",
+      "Artículo 23. Certificado de la instalación."
+    ],
+    [
+      "BOE-A-2007-15820",
+      "title2",
+      "art-34",
+      "Artículo 34. Generalidades."
+    ],
+    [
+      "BOE-A-2007-15820",
+      "title2",
+      "art-37",
+      "Artículo 37. Requisitos para el ejercicio de la activid"
+    ],
+    [
+      "BOE-A-2007-15820",
+      "title2",
+      "art-41",
+      "Artículo 41. Carné profesional en instalaciones térmica"
+    ],
+    [
+      "BOE-A-2007-15820",
+      "title2",
+      "art-42",
+      "Artículo 42. Requisitos para la obtención del carné pro"
     ]
   ],
   "carnicos": [
@@ -43049,6 +43421,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2025-25393",
+      "title1",
+      "art-6",
+      "Artículo 6. Actuaciones objeto de subvención y gastos s"
     ]
   ],
   "cabeza": [
@@ -43369,6 +43747,30 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title2",
       "art-7",
       "Artículo 7. Obligaciones del asegurador y del perjudica"
+    ],
+    [
+      "BOE-A-1984-6194",
+      "title22",
+      "art-464",
+      "Art. 464."
+    ],
+    [
+      "BOE-A-1984-6194",
+      "title22",
+      "art-465",
+      "Art. 465."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title7",
+      "art-154",
+      "Artículo 154."
+    ],
+    [
+      "BOE-A-2020-6745",
+      "title3",
+      "art-31",
+      "Artículo 31. Profundidad máxima."
     ]
   ],
   "canas": [
@@ -43589,6 +43991,78 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-11",
       "Artículo 11. Registro Nacional de Seguridad Privada y r"
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title5",
+      "art-82",
+      "Artículo 82."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title5",
+      "art-99",
+      "Artículo 99."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title5",
+      "art-100",
+      "Artículo 100."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title7",
+      "art-132",
+      "Artículo 132."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title7",
+      "art-136",
+      "Artículo 136."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title8",
+      "art-210",
+      "Artículo 210."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title9",
+      "art-214",
+      "Artículo 214."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title9",
+      "art-217",
+      "Artículo 217."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title11",
+      "art-238",
+      "Artículo 238."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title11",
+      "art-242",
+      "Artículo 242."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title11",
+      "art-243",
+      "Artículo 243."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title14",
+      "art-296",
+      "Artículo 296."
     ]
   ],
   "campanas": [
@@ -45683,6 +46157,24 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title6",
       "art-58",
       "Artículo 58. Convenio de Ajuste Recíproco de Intereses "
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title5",
+      "art-98",
+      "Artículo 98."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title8",
+      "art-210",
+      "Artículo 210."
+    ],
+    [
+      "BOE-A-1979-23945",
+      "title11",
+      "art-60",
+      "Artículo 60. Cancelación de créditos."
     ]
   ],
   "cancelaran": [
@@ -45889,6 +46381,30 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title2",
       "art-18",
       "Artículo 18. Operaciones de Tesorería en relación con l"
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title5",
+      "art-82",
+      "Artículo 82."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title5",
+      "art-83",
+      "Artículo 83."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title7",
+      "art-156",
+      "Artículo 156."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title7",
+      "art-164",
+      "Artículo 164."
     ]
   ],
   "categoria": [
@@ -47249,6 +47765,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title20",
       "art-354",
       "Artículo 354."
+    ],
+    [
+      "BOE-A-1987-16791",
+      "title8",
+      "art-116",
+      "Artículo 116"
     ]
   ],
   "cautelarmente": [
@@ -47557,6 +48079,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title2",
       "art-3",
       "Artículo 3. Incumplimiento de la obligación de asegurar"
+    ],
+    [
+      "BOE-A-1987-16791",
+      "title10",
+      "art-141",
+      "Artículo 141"
     ]
   ],
   "cargan": [
@@ -48409,6 +48937,54 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title3",
       "art-81",
       "Artículo 81. Prestación de servicios con armas."
+    ],
+    [
+      "BOE-A-1987-16791",
+      "title2",
+      "art-12",
+      "Artículo 12"
+    ],
+    [
+      "BOE-A-1987-14115",
+      "title2",
+      "art-16",
+      "Artículo 16."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title8",
+      "art-203",
+      "Artículo 203."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title16",
+      "art-323",
+      "Artículo 323."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title16",
+      "art-327",
+      "Artículo 327."
+    ],
+    [
+      "BOE-A-2006-6248",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-1979-23945",
+      "title4",
+      "art-20",
+      "Artículo 20. Catástrofe o calamidad nacional."
+    ],
+    [
+      "BOE-A-2024-814",
+      "title6",
+      "art-35",
+      "Artículo 35. Evaluación de las actitudes y valores del "
     ]
   ],
   "caidas": [
@@ -49727,6 +50303,30 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title2",
       "art-40",
       "Artículo 40. Devolución de gastos y concesión de ayudas"
+    ],
+    [
+      "BOE-A-1987-16791",
+      "title10",
+      "art-131",
+      "Artículo 131"
+    ],
+    [
+      "BOE-A-1987-16791",
+      "title10",
+      "art-132",
+      "Artículo 132"
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title5",
+      "art-82",
+      "Artículo 82."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title7",
+      "art-131",
+      "Artículo 131."
     ]
   ],
   "campos": [
@@ -50467,6 +51067,18 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title2",
       "art-15",
       "Artículo 15. Constitución de sociedades de responsabili"
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title10",
+      "art-222-bis",
+      "Artículo 222 bis."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title11",
+      "art-242",
+      "Artículo 242."
     ]
   ],
   "cancelara": [
@@ -50907,6 +51519,30 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title2",
       "art-12",
       "Artículo 12. Causas de cancelación."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title5",
+      "art-85",
+      "Artículo 85."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title7",
+      "art-192",
+      "Artículo 192."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title8",
+      "art-200",
+      "Artículo 200."
+    ],
+    [
+      "BOE-A-2017-3550",
+      "title6",
+      "art-81",
+      "Artículo 81. Contenido de la solicitud de cancelación o"
     ]
   ],
   "cariz": [
@@ -56549,6 +57185,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title5",
       "art-33",
       "Artículo 33. Otras decisiones del Juez de Menores."
+    ],
+    [
+      "BOE-A-2020-10194",
+      "title6",
+      "art-30",
+      "Artículo 30. Adquisición de la condición de colegiado."
     ]
   ],
   "calcularan": [
@@ -57319,6 +57961,18 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title6",
       "art-80",
       "Artículo 80. Corrección monetaria de variaciones patrim"
+    ],
+    [
+      "BOE-A-2020-17339",
+      "title3",
+      "art-23",
+      "Artículo 23. Personal laboral del sector público estata"
+    ],
+    [
+      "BOE-A-2025-26026",
+      "title2",
+      "art-11",
+      "Artículo 11. Adquisición de créditos de carbono derivad"
     ]
   ],
   "calculada": [
@@ -60513,6 +61167,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title3",
       "art-31",
       "Artículo 31. Funciones del Consejo."
+    ],
+    [
+      "BOE-A-2024-814",
+      "title4",
+      "art-13",
+      "Artículo 13. Funciones del profesorado titular."
     ]
   ],
   "cancer": [
@@ -61995,6 +62655,18 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title4",
       "art-35",
       "Artículo 35. Jefes de seguridad."
+    ],
+    [
+      "BOE-A-2013-12913",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-1979-23945",
+      "title4",
+      "art-20",
+      "Artículo 20. Catástrofe o calamidad nacional."
     ]
   ],
   "causante": [
@@ -64565,6 +65237,24 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title6",
       "art-154",
       "Artículo 154. Infracciones."
+    ],
+    [
+      "BOE-A-1988-11074",
+      "title1",
+      "art-5",
+      "Artículo 5. Contenido de los derechos exclusivos."
+    ],
+    [
+      "BOE-A-2013-12887",
+      "title2",
+      "art-16",
+      "Artículo 16. Acceso parcial."
+    ],
+    [
+      "BOE-A-2024-1771",
+      "title1",
+      "art-7",
+      "Artículo 7. Plazo y validez de los procedimientos de di"
     ]
   ],
   "califique": [
@@ -65993,6 +66683,24 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title3",
       "art-22",
       "Artículo 22. Representantes legales."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title16",
+      "art-323",
+      "Artículo 323."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title16",
+      "art-327",
+      "Artículo 327."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title16",
+      "art-328",
+      "Artículo 328."
     ]
   ],
   "caducara": [
@@ -66415,6 +67123,60 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title7",
       "art-69",
       "Artículo 69. Régimen Jurídico."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title5",
+      "art-86",
+      "Artículo 86."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title5",
+      "art-87",
+      "Artículo 87."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title5",
+      "art-92",
+      "Artículo 92."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title5",
+      "art-96",
+      "Artículo 96."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title11",
+      "art-247",
+      "Artículo 247."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title11",
+      "art-252",
+      "Artículo 252."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title11",
+      "art-255",
+      "Artículo 255."
+    ],
+    [
+      "BOE-A-2007-20272",
+      "title1",
+      "art-2",
+      "Artículo 2. Navegación de cabotaje."
+    ],
+    [
+      "BOE-A-1985-8124",
+      "title5",
+      "art-26",
+      "Art. 26. Pago de las prestaciones."
     ]
   ],
   "catastrofes": [
@@ -66795,6 +67557,48 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title2",
       "art-20",
       "Artículo 20. Contratos de servicio."
+    ],
+    [
+      "BOE-A-2007-20635",
+      "title3",
+      "art-15",
+      "Artículo 15. Deberes."
+    ],
+    [
+      "BOE-A-2013-12913",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2013-12913",
+      "title1",
+      "art-8",
+      "Artículo 8. Supuestos excluidos de evaluación ambiental"
+    ],
+    [
+      "BOE-A-2013-12913",
+      "title2",
+      "art-34",
+      "Artículo 34. Actuaciones previas: consultas a las Admin"
+    ],
+    [
+      "BOE-A-2013-12913",
+      "title2",
+      "art-35",
+      "Artículo 35. Estudio de impacto ambiental."
+    ],
+    [
+      "BOE-A-2013-12913",
+      "title2",
+      "art-37",
+      "Artículo 37. Consulta a las Administraciones públicas a"
+    ],
+    [
+      "BOE-A-2013-12913",
+      "title2",
+      "art-45",
+      "Artículo 45. Solicitud de inicio de la evaluación de im"
     ]
   ],
   "candidatura": [
@@ -67457,6 +68261,54 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title7",
       "art-57",
       "Artículo 57. Derechos de los miembros del Consejo de la"
+    ],
+    [
+      "BOE-A-2020-5315",
+      "title1",
+      "art-2",
+      "Artículo 2. Autorización para la creación del Consorcio"
+    ],
+    [
+      "BOE-A-1987-14115",
+      "title2",
+      "art-11",
+      "Artículo 11."
+    ],
+    [
+      "BOE-A-1987-14115",
+      "title2",
+      "art-18",
+      "Artículo 18."
+    ],
+    [
+      "BOE-A-1987-14115",
+      "title2",
+      "art-26",
+      "Artículo 26."
+    ],
+    [
+      "BOE-A-2011-13239",
+      "title4",
+      "art-33",
+      "Artículo 33. Selección de contratista y adjudicación de"
+    ],
+    [
+      "BOE-A-2011-13239",
+      "title4",
+      "art-44",
+      "Artículo 44. Casos en que no es necesario publicar conv"
+    ],
+    [
+      "BOE-A-2011-13239",
+      "title5",
+      "art-56",
+      "Artículo 56. Supuestos especiales de nulidad contractua"
+    ],
+    [
+      "BOE-A-2011-13239",
+      "title5",
+      "art-58",
+      "Artículo 58. Interposición de la cuestión de nulidad."
     ]
   ],
   "candidatos": [
@@ -70993,6 +71845,60 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title7",
       "art-110",
       "Artículo 110. Asunción por los Ayuntamientos de la reca"
+    ],
+    [
+      "BOE-A-1974-1520",
+      "title1",
+      "articulo-quinto",
+      "Artículo quinto."
+    ],
+    [
+      "BOE-A-2020-17339",
+      "title7",
+      "art-101",
+      "Artículo 101. Determinación de las entregas a cuenta."
+    ],
+    [
+      "BOE-A-2020-17339",
+      "title7",
+      "art-103",
+      "Artículo 103. Determinación de las entregas a cuenta."
+    ],
+    [
+      "BOE-A-2020-17339",
+      "title7",
+      "art-106",
+      "Artículo 106. Participación de las entidades locales de"
+    ],
+    [
+      "BOE-A-2020-17339",
+      "title7",
+      "art-110",
+      "Artículo 110. Anticipos a favor de los Ayuntamientos po"
+    ],
+    [
+      "BOE-A-1987-14115",
+      "title2",
+      "art-7",
+      "Artículo 7."
+    ],
+    [
+      "BOE-A-1995-5917",
+      "title2",
+      "art-18",
+      "Artículo 18. Comprobación e investigación."
+    ],
+    [
+      "BOE-A-1995-5917",
+      "title3",
+      "art-20",
+      "Artículo 20. Solicitud de delegación."
+    ],
+    [
+      "BOE-A-1995-5917",
+      "title3",
+      "art-22",
+      "Artículo 22. Entidades que pueden solicitar la delegaci"
     ]
   ],
   "caracterizado": [
@@ -71037,6 +71943,48 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-1984-6194",
+      "title16",
+      "art-352",
+      "Art. 352."
+    ],
+    [
+      "BOE-A-1984-6194",
+      "title16",
+      "art-356",
+      "Art. 356."
+    ],
+    [
+      "BOE-A-1987-16791",
+      "title3",
+      "art-34",
+      "Artículo 34"
+    ],
+    [
+      "BOE-A-1987-16791",
+      "title3",
+      "art-39",
+      "Artículo 39"
+    ],
+    [
+      "BOE-A-1987-16791",
+      "title3",
+      "art-49",
+      "Artículo 49"
+    ],
+    [
+      "BOE-A-1987-16791",
+      "title3",
+      "art-60",
+      "Artículo 60"
+    ],
+    [
+      "BOE-A-2017-3550",
+      "title2",
+      "art-7",
+      "Artículo 7. Contenido y forma de las reivindicaciones."
     ]
   ],
   "causalidad": [
@@ -71171,6 +72119,18 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title5",
       "art-135",
       "Artículo 135. Indemnización por traumatismos menores de"
+    ],
+    [
+      "BOE-A-2024-23271",
+      "title1",
+      "art-4",
+      "Artículo 4. Funciones."
+    ],
+    [
+      "BOE-A-2024-23271",
+      "title1",
+      "art-5",
+      "Artículo 5. Facultades."
     ]
   ],
   "capitulos": [
@@ -72213,6 +73173,18 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title2",
       "art-7",
       "Artículo 7. Evaluación previa."
+    ],
+    [
+      "BOE-A-2025-26026",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2025-26026",
+      "title1",
+      "art-2",
+      "Artículo 2. Naturaleza jurídica y adscripción."
     ]
   ],
   "carentes": [
@@ -72509,6 +73481,18 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title7",
       "art-59",
       "Artículo 59. Infracciones de los usuarios y centros de "
+    ],
+    [
+      "BOE-A-2025-26026",
+      "title3",
+      "art-17",
+      "Artículo 17. Régimen presupuestario, económico financie"
+    ],
+    [
+      "BOE-A-2013-12913",
+      "title3",
+      "art-56",
+      "Artículo 56. Sanciones correspondientes a las infraccio"
     ]
   ],
   "causara": [
@@ -72853,6 +73837,24 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title4",
       "art-56",
       "Artículo 56. Compatibilidad de pensiones en favor de fa"
+    ],
+    [
+      "BOE-A-2013-12913",
+      "title1",
+      "art-8",
+      "Artículo 8. Supuestos excluidos de evaluación ambiental"
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title14",
+      "art-314",
+      "Artículo 314."
+    ],
+    [
+      "BOE-A-2024-814",
+      "title5",
+      "art-31",
+      "Artículo 31. Incorporación y permanencia."
     ]
   ],
   "carpetas": [
@@ -77089,6 +78091,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title5",
       "art-41",
       "Artículo 41. Servicios de vigilancia y protección."
+    ],
+    [
+      "BOE-A-2023-7417",
+      "title3",
+      "art-18",
+      "Artículo 18. Bienes y servicios de carácter financiero,"
     ]
   ],
   "canje": [
@@ -80701,6 +81709,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title3",
       "art-32",
       "Artículo 32. Nombramiento y mandato de la persona que o"
+    ],
+    [
+      "BOE-A-2024-814",
+      "title5",
+      "art-32",
+      "Artículo 32. Delegados y delegadas de clase."
     ]
   ],
   "casinos": [
@@ -80901,6 +81915,18 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title4",
       "art-133",
       "Artículo 133. Locales de juegos de azar."
+    ],
+    [
+      "BOE-A-2007-20635",
+      "title7",
+      "art-70",
+      "Artículo 70. Competencias exclusivas."
+    ],
+    [
+      "BOE-A-2020-17339",
+      "title6",
+      "art-74",
+      "Artículo 74. Tasas."
     ]
   ],
   "cable": [
@@ -81233,6 +82259,18 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title6",
       "art-76",
       "Artículo 76. Impuesto sobre Actividades Económicas."
+    ],
+    [
+      "BOE-A-2007-20635",
+      "title7",
+      "art-70",
+      "Artículo 70. Competencias exclusivas."
+    ],
+    [
+      "BOE-A-2020-6745",
+      "title3",
+      "art-35",
+      "Artículo 35. Campana húmeda."
     ]
   ],
   "carreteras": [
@@ -82731,6 +83769,18 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-2-2006-de-3-d",
       "Artículo único. Modificación de la Ley Orgánica 2/2006,"
+    ],
+    [
+      "BOE-A-2007-20635",
+      "title7",
+      "art-70",
+      "Artículo 70. Competencias exclusivas."
+    ],
+    [
+      "BOE-A-2024-23271",
+      "title1",
+      "art-4",
+      "Artículo 4. Funciones."
     ]
   ],
   "caza": [
@@ -83225,6 +84275,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title5",
       "art-38",
       "Artículo 38. Prestación de los servicios de seguridad p"
+    ],
+    [
+      "BOE-A-2007-20635",
+      "title7",
+      "art-70",
+      "Artículo 70. Competencias exclusivas."
     ]
   ],
   "cajas": [
@@ -84431,6 +85487,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-4",
       "Artículo 4."
+    ],
+    [
+      "BOE-A-2007-20635",
+      "title2",
+      "art-6",
+      "Artículo 6. Símbolos de la Comunidad y fiesta oficial."
     ]
   ],
   "castellanas": [
@@ -85647,6 +86709,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title2",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title3",
+      "art-15",
+      "Artículo 15."
     ]
   ],
   "catalanes": [
@@ -86179,6 +87247,36 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2018-12699",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito objetivo de aplicación."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title3",
+      "art-9",
+      "Artículo 9."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title3",
+      "art-10",
+      "Artículo 10."
+    ],
+    [
+      "BOE-A-2022-23052",
+      "title2",
+      "art-4",
+      "Artículo 4. Requisitos generales."
+    ],
+    [
+      "BOE-A-2024-23271",
+      "title1",
+      "art-4",
+      "Artículo 4. Funciones."
     ]
   ],
   "calificarse": [
@@ -86529,6 +87627,18 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title5",
       "art-23",
       "Artículo 23. Cuantías."
+    ],
+    [
+      "BOE-A-2007-20635",
+      "title6",
+      "art-60",
+      "Artículo 60. Convenios y acuerdos de cooperación con ot"
+    ],
+    [
+      "BOE-A-1979-23945",
+      "title5",
+      "art-22",
+      "Artículo 22. Siniestro y su notificación."
     ]
   ],
   "capita": [
@@ -87121,6 +88231,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title6",
       "art-67",
       "Artículo 67. Tasa por reserva del dominio público radio"
+    ],
+    [
+      "BOE-A-2020-17339",
+      "title6",
+      "art-75",
+      "Artículo 75. Tasa por reserva del dominio público radio"
     ]
   ],
   "catastral": [
@@ -92093,6 +93209,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title4",
       "art-102-bis",
       "Artículo 102 bis."
+    ],
+    [
+      "BOE-A-2013-12913",
+      "title1",
+      "art-9",
+      "Artículo 9. Obligaciones generales."
     ]
   ],
   "cancelado": [
@@ -92269,6 +93391,30 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title3",
       "art-19",
       "Artículo 19. Requisitos generales."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title5",
+      "art-97",
+      "Artículo 97."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title5",
+      "art-103",
+      "Artículo 103."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title7",
+      "art-131",
+      "Artículo 131."
+    ],
+    [
+      "BOE-A-2017-3550",
+      "title8",
+      "art-89",
+      "Artículo 89. Caducidad por falta o insuficiencia de exp"
     ]
   ],
   "calculen": [
@@ -92641,6 +93787,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-2-2006-de-3-d",
       "Artículo único. Modificación de la Ley Orgánica 2/2006,"
+    ],
+    [
+      "BOE-A-2007-15820",
+      "title2",
+      "art-24",
+      "Artículo 24. Puesta en servicio de la instalación."
     ]
   ],
   "canalice": [
@@ -93209,6 +94361,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title7",
       "art-97",
       "Artículo 97. Otras compensaciones y subvenciones a las "
+    ],
+    [
+      "BOE-A-2020-17339",
+      "title7",
+      "art-109",
+      "Artículo 109. Otras compensaciones y subvenciones a las"
     ]
   ],
   "carteras": [
@@ -94197,6 +95355,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-1",
       "Artículo 1."
+    ],
+    [
+      "BOE-A-1995-5917",
+      "title2",
+      "art-17",
+      "Artículo 17. Baja de oficio como consecuencia de la dec"
     ]
   ],
   "campana": [
@@ -96391,6 +97555,30 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title6",
       "art-72",
       "Artículo 72. Formación, Investigación, desarrollo e inn"
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title11",
+      "art-256",
+      "Artículo 256."
+    ],
+    [
+      "BOE-A-2024-2850",
+      "title1",
+      "art-7",
+      "Artículo 7. Limitaciones y prohibiciones de fondeo."
+    ],
+    [
+      "BOE-A-1975-9248",
+      "title1",
+      "articulo-undecimo",
+      "Artículo undécimo."
+    ],
+    [
+      "BOE-A-2023-7417",
+      "title3",
+      "art-16",
+      "Artículo 16. En el ámbito del consumo."
     ]
   ],
   "calculado": [
@@ -97583,6 +98771,24 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title5",
       "art-13",
       "Artículo 13. Uso de los cementos."
+    ],
+    [
+      "BOE-A-2013-12913",
+      "title2",
+      "art-45",
+      "Artículo 45. Solicitud de inicio de la evaluación de im"
+    ],
+    [
+      "BOE-A-2022-23052",
+      "title2",
+      "art-4",
+      "Artículo 4. Requisitos generales."
+    ],
+    [
+      "BOE-A-1991-628",
+      "title3",
+      "art-27",
+      "Artículo 27. Otras prácticas engañosas."
     ]
   ],
   "calificaran": [
@@ -97861,6 +99067,24 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "articulo-primero",
       "Artículo primero."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title3",
+      "art-18",
+      "Artículo 18."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title5",
+      "art-99",
+      "Artículo 99."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title5",
+      "art-100",
+      "Artículo 100."
     ]
   ],
   "cautelares": [
@@ -100505,6 +101729,24 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title3",
       "art-3",
       "Artículo 3."
+    ],
+    [
+      "BOE-A-1987-16791",
+      "title10",
+      "art-137",
+      "Artículo 137"
+    ],
+    [
+      "BOE-A-2017-3550",
+      "title8",
+      "art-89",
+      "Artículo 89. Caducidad por falta o insuficiencia de exp"
+    ],
+    [
+      "BOE-A-2017-3550",
+      "title8",
+      "art-91",
+      "Artículo 91. Resolución."
     ]
   ],
   "catastroficos": [
@@ -100633,6 +101875,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title7",
       "art-88",
       "Artículo 88. Compensación de los beneficios fiscales co"
+    ],
+    [
+      "BOE-A-2013-12913",
+      "title1",
+      "art-8",
+      "Artículo 8. Supuestos excluidos de evaluación ambiental"
     ]
   ],
   "calidades": [
@@ -100933,6 +102181,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "articulo-decimo-modificacion-de-la-instruccion-tecnica-compl",
       "Artículo décimo. Modificación de la instrucción técnica"
+    ],
+    [
+      "BOE-A-2007-21917",
+      "title3",
+      "art-17",
+      "Artículo 17. Control de archivos, informes y registros."
     ]
   ],
   "calificara": [
@@ -101271,6 +102525,18 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title9",
       "articulo-cincuenta-y-uno-bis-integracion-en-el-planeamiento-",
       "Artículo cincuenta y uno bis. Integración en el planeam"
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title3",
+      "art-19-bis",
+      "Artículo 19 bis."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title3",
+      "art-36",
+      "Artículo 36."
     ]
   ],
   "caracterizacion": [
@@ -101687,6 +102953,24 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2013-12913",
+      "title2",
+      "art-29",
+      "Artículo 29. Solicitud de inicio de la evaluación ambie"
+    ],
+    [
+      "BOE-A-2007-15820",
+      "title2",
+      "art-4",
+      "Artículo 4. Contenido del RITE."
+    ],
+    [
+      "BOE-A-2025-25393",
+      "title1",
+      "art-6",
+      "Artículo 6. Actuaciones objeto de subvención y gastos s"
     ]
   ],
   "capacitados": [
@@ -102331,6 +103615,54 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title5",
       "art-62",
       "Artículo 62. Préstamo a Rumasa."
+    ],
+    [
+      "BOE-A-2020-17339",
+      "title7",
+      "art-110",
+      "Artículo 110. Anticipos a favor de los Ayuntamientos po"
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title3",
+      "art-15",
+      "Artículo 15."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title7",
+      "art-156",
+      "Artículo 156."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title8",
+      "art-209",
+      "Artículo 209."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title14",
+      "art-296",
+      "Artículo 296."
+    ],
+    [
+      "BOE-A-2017-3550",
+      "title6",
+      "art-81",
+      "Artículo 81. Contenido de la solicitud de cancelación o"
+    ],
+    [
+      "BOE-A-1985-8124",
+      "title7",
+      "art-33",
+      "Art. 33. Procedimiento para el reintegro de prestacione"
+    ],
+    [
+      "BOE-A-1985-8124",
+      "title7",
+      "art-34-bis",
+      "Art. 34 bis. Compensaciones parciales de las prestacion"
     ]
   ],
   "canalizaciones": [
@@ -103635,6 +104967,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-2",
       "Artículo 2. Medidas de contratación excepcional de pers"
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title16",
+      "art-328",
+      "Artículo 328."
     ]
   ],
   "cancelen": [
@@ -103769,6 +105107,18 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title5",
       "art-48",
       "Artículo 48. Operaciones de crédito autorizadas a organ"
+    ],
+    [
+      "BOE-A-2020-17339",
+      "title5",
+      "art-47",
+      "Artículo 47. Operaciones de crédito autorizadas a organ"
+    ],
+    [
+      "BOE-A-2020-7432",
+      "title4",
+      "art-15",
+      "Artículo 15. Endeudamiento de la entidad pública empres"
     ]
   ],
   "campione": [
@@ -104211,6 +105561,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-1984-6194",
+      "title13",
+      "art-305",
+      "Art. 305."
     ]
   ],
   "calor": [
@@ -104783,6 +106139,48 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title5",
       "art-29",
       "Artículo 29. Plan de choque de ahorro y gestión energét"
+    ],
+    [
+      "BOE-A-2007-15820",
+      "title2",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2007-15820",
+      "title2",
+      "art-12",
+      "Artículo 12. Eficiencia energética, energías renovables"
+    ],
+    [
+      "BOE-A-2007-15820",
+      "title2",
+      "art-15",
+      "Artículo 15. Documentación técnica de diseño y dimensio"
+    ],
+    [
+      "BOE-A-2007-15820",
+      "title2",
+      "art-17",
+      "Artículo 17. Memoria técnica."
+    ],
+    [
+      "BOE-A-2007-15820",
+      "title2",
+      "art-23",
+      "Artículo 23. Certificado de la instalación."
+    ],
+    [
+      "BOE-A-2007-15820",
+      "title2",
+      "art-24",
+      "Artículo 24. Puesta en servicio de la instalación."
+    ],
+    [
+      "BOE-A-2007-15820",
+      "title2",
+      "art-26",
+      "Artículo 26. Mantenimiento de las instalaciones."
     ]
   ],
   "calefaccion": [
@@ -105289,6 +106687,42 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title2",
       "art-14",
       "Artículo 14. Servicio de asistencia sanitaria."
+    ],
+    [
+      "BOE-A-2007-15820",
+      "title2",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2007-15820",
+      "title2",
+      "art-15",
+      "Artículo 15. Documentación técnica de diseño y dimensio"
+    ],
+    [
+      "BOE-A-2007-15820",
+      "title2",
+      "art-23",
+      "Artículo 23. Certificado de la instalación."
+    ],
+    [
+      "BOE-A-2007-15820",
+      "title2",
+      "art-26",
+      "Artículo 26. Mantenimiento de las instalaciones."
+    ],
+    [
+      "BOE-A-2020-6745",
+      "title3",
+      "art-38",
+      "Artículo 38. Personal mínimo."
+    ],
+    [
+      "BOE-A-2020-6745",
+      "title3",
+      "art-40",
+      "Artículo 40. Requisitos y modo de utilización de la cam"
     ]
   ],
   "cambie": [
@@ -106151,6 +107585,18 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title6",
       "art-65",
       "Artículo 65. Deducciones."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title7",
+      "art-174",
+      "Artículo 174."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title12",
+      "art-271",
+      "Artículo 271."
     ]
   ],
   "carbon": [
@@ -106567,6 +108013,18 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title8",
       "art-105",
       "Artículo 105. Bases y tipos de cotización a la Segurida"
+    ],
+    [
+      "BOE-A-2020-17339",
+      "title8",
+      "art-119",
+      "Artículo 119. Bases y tipos de cotización a la Segurida"
+    ],
+    [
+      "BOE-A-2020-7432",
+      "title5",
+      "art-18",
+      "Artículo 18. Moratoria temporal en el pago del principa"
     ]
   ],
   "carburante": [
@@ -106995,6 +108453,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title6",
       "art-82",
       "Artículo 82. Impuesto sobre Hidrocarburos."
+    ],
+    [
+      "BOE-A-2020-17339",
+      "title6",
+      "art-80",
+      "Artículo 80. Cánones ferroviarios."
     ]
   ],
   "campamentos": [
@@ -107145,6 +108609,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title2",
       "art-10",
       "Artículo 10. Normas específicas relativas al tipo de in"
+    ],
+    [
+      "BOE-A-2018-12836",
+      "title4",
+      "art-11",
+      "Artículo 11. Financiación de retiradas y de operaciones"
     ]
   ],
   "cargamento": [
@@ -108299,6 +109769,24 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title6",
       "art-87",
       "Artículo 87. Tipos de gravamen en el Impuesto sobre Soc"
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title3",
+      "art-8",
+      "Artículo 8."
+    ],
+    [
+      "BOE-A-2013-12887",
+      "title2",
+      "art-2",
+      "Artículo 2. Ámbito subjetivo de aplicación."
+    ],
+    [
+      "BOE-A-1991-628",
+      "title3",
+      "art-29",
+      "Artículo 29. Prácticas agresivas por acoso."
     ]
   ],
   "cafe": [
@@ -108707,6 +110195,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title4",
       "art-32",
       "Artículo 32. Entrega de elementos de aseo y abrigo."
+    ],
+    [
+      "BOE-A-2022-23052",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "caritativo": [
@@ -109327,6 +110821,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title4",
       "art-130",
       "Artículo 130. Enumeración de medidas de seguridad."
+    ],
+    [
+      "BOE-A-2020-17339",
+      "title7",
+      "art-109",
+      "Artículo 109. Otras compensaciones y subvenciones a las"
     ]
   ],
   "catalogos": [
@@ -109833,6 +111333,30 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-5",
       "Artículo 5. Importes máximos de financiación en la pres"
+    ],
+    [
+      "BOE-A-2025-15653",
+      "title1",
+      "art-5",
+      "Artículo 5. Departamento de Seguridad Nacional."
+    ],
+    [
+      "BOE-A-2006-20369",
+      "title1",
+      "art-5",
+      "Artículo 5. Estructura."
+    ],
+    [
+      "BOE-A-2006-20369",
+      "title2",
+      "art-11",
+      "Artículo 11. Los asesores técnicos y el personal de apo"
+    ],
+    [
+      "BOE-A-1995-16257",
+      "title2",
+      "art-21",
+      "Artículo 21. Infracciones y sanciones."
     ]
   ],
   "calendarios": [
@@ -110141,6 +111665,24 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-13",
       "Artículo 13."
+    ],
+    [
+      "BOE-A-2007-20635",
+      "title7",
+      "art-70",
+      "Artículo 70. Competencias exclusivas."
+    ],
+    [
+      "BOE-A-2024-814",
+      "title3",
+      "art-4",
+      "Artículo 4. Jefatura de Régimen Docente."
+    ],
+    [
+      "BOE-A-2024-814",
+      "title3",
+      "art-10",
+      "Artículo 10. Claustro."
     ]
   ],
   "carton": [
@@ -111073,6 +112615,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title3",
       "art-24",
       "Artículo 24. Régimen especial de devengo del Impuesto G"
+    ],
+    [
+      "BOE-A-2017-3550",
+      "title2",
+      "art-37",
+      "Artículo 37. Presentación y tramitación de las oposicio"
     ]
   ],
   "cargados": [
@@ -111517,6 +113065,42 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title6",
       "art-70",
       "Artículo 70. Tasa por la prestación de servicios y real"
+    ],
+    [
+      "BOE-A-2020-17339",
+      "title6",
+      "art-75",
+      "Artículo 75. Tasa por reserva del dominio público radio"
+    ],
+    [
+      "BOE-A-2020-17339",
+      "title6",
+      "art-79",
+      "Artículo 79. Tasa por la prestación de servicios y real"
+    ],
+    [
+      "BOE-A-2007-15820",
+      "title2",
+      "art-10",
+      "Artículo 10. Exigencias técnicas de las instalaciones t"
+    ],
+    [
+      "BOE-A-2007-15820",
+      "title2",
+      "art-11",
+      "Artículo 11. Bienestar e higiene."
+    ],
+    [
+      "BOE-A-2007-15820",
+      "title2",
+      "art-12",
+      "Artículo 12. Eficiencia energética, energías renovables"
+    ],
+    [
+      "BOE-A-2007-15820",
+      "title2",
+      "art-13",
+      "Artículo 13. Seguridad."
     ]
   ],
   "cargada": [
@@ -111767,6 +113351,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title5",
       "art-29",
       "Artículo 29. Plan de choque de ahorro y gestión energét"
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title8",
+      "art-201",
+      "Artículo 201."
     ]
   ],
   "caldera": [
@@ -112299,6 +113889,30 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-6",
       "Artículo 6. De los presupuestos de los Entes referidos "
+    ],
+    [
+      "BOE-A-2020-17339",
+      "title6",
+      "art-80",
+      "Artículo 80. Cánones ferroviarios."
+    ],
+    [
+      "BOE-A-2020-17339",
+      "title6",
+      "art-82",
+      "Artículo 82. Coeficientes correctores de aplicación a l"
+    ],
+    [
+      "BOE-A-2020-17339",
+      "title6",
+      "art-83",
+      "Artículo 83. Coeficientes correctores de aplicación a l"
+    ],
+    [
+      "BOE-A-2007-20272",
+      "title1",
+      "art-8",
+      "Artículo 8. Obligaciones de servicio público."
     ]
   ],
   "cartulinas": [
@@ -113897,6 +115511,24 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title4",
       "art-28",
       "Artículo 28. Requisitos generales."
+    ],
+    [
+      "BOE-A-2007-20635",
+      "title2",
+      "art-4",
+      "Artículo 4. Valores esenciales."
+    ],
+    [
+      "BOE-A-2007-20635",
+      "title2",
+      "art-5",
+      "Artículo 5. La lengua castellana y el resto del patrimo"
+    ],
+    [
+      "BOE-A-2007-20635",
+      "title7",
+      "art-73",
+      "Artículo 73. Competencias sobre educación."
     ]
   ],
   "calificador": [
@@ -113971,6 +115603,18 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title7",
       "art-35",
       "Artículo 35. Fases de oposición y de pruebas de aptitud"
+    ],
+    [
+      "BOE-A-2017-3550",
+      "title12",
+      "art-109",
+      "Artículo 109. Prueba de aptitud."
+    ],
+    [
+      "BOE-A-2024-814",
+      "title6",
+      "art-35",
+      "Artículo 35. Evaluación de las actitudes y valores del "
     ]
   ],
   "catedraticos": [
@@ -114591,6 +116235,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title3",
       "art-20",
       "Artículo 20. Oferta de Empleo Público, contratos y nomb"
+    ],
+    [
+      "BOE-A-2020-17339",
+      "title3",
+      "art-19",
+      "Artículo 19. Oferta de Empleo Público, contratos y nomb"
     ]
   ],
   "calificadores": [
@@ -114903,6 +116553,18 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title9",
       "art-104",
       "Artículo 104. Bases y tipos de cotización a la Segurida"
+    ],
+    [
+      "BOE-A-2020-17339",
+      "title6",
+      "art-82",
+      "Artículo 82. Coeficientes correctores de aplicación a l"
+    ],
+    [
+      "BOE-A-2020-17339",
+      "title6",
+      "art-83",
+      "Artículo 83. Coeficientes correctores de aplicación a l"
     ]
   ],
   "caben": [
@@ -114943,6 +116605,18 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title5",
       "art-378",
       "Artículo 378. Cierre del Registro por falta de depósito"
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title5",
+      "art-86",
+      "Artículo 86."
+    ],
+    [
+      "BOE-A-2017-3550",
+      "title2",
+      "art-6",
+      "Artículo 6. Figura del experto independiente."
     ]
   ],
   "casuistica": [
@@ -115455,6 +117129,24 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title6",
       "art-44",
       "Artículo 44. Inscripción de nacimiento y filiación."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title7",
+      "art-169",
+      "Artículo 169."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title7",
+      "art-178",
+      "Artículo 178."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title7",
+      "art-179",
+      "Artículo 179."
     ]
   ],
   "candidatas": [
@@ -115931,6 +117623,18 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title8",
       "art-33",
       "Artículo 33. Personal directivo de la Agencia."
+    ],
+    [
+      "BOE-A-2024-814",
+      "title5",
+      "art-32",
+      "Artículo 32. Delegados y delegadas de clase."
+    ],
+    [
+      "BOE-A-2025-23372",
+      "title5",
+      "art-23",
+      "Artículo 23. Personal directivo."
     ]
   ],
   "capitalizable": [
@@ -115965,6 +117669,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title43",
       "art-1946",
       "Artículo 1946."
+    ],
+    [
+      "BOE-A-2017-3550",
+      "title8",
+      "art-92",
+      "Artículo 92. Renuncia total o parcial de la patente."
     ]
   ],
   "careciese": [
@@ -116045,6 +117755,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title3",
       "art-16",
       "Artículo 16. Derechos de los internos."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title8",
+      "art-206",
+      "Artículo 206."
     ]
   ],
   "califiquen": [
@@ -117203,6 +118919,30 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title2",
       "art-17",
       "Artículo 17."
+    ],
+    [
+      "BOE-A-1984-6194",
+      "title16",
+      "art-319",
+      "Art. 319."
+    ],
+    [
+      "BOE-A-1984-6194",
+      "title22",
+      "art-454",
+      "Art. 454."
+    ],
+    [
+      "BOE-A-1987-16791",
+      "title1",
+      "art-4",
+      "Artículo 4"
+    ],
+    [
+      "BOE-A-1987-16791",
+      "title5",
+      "art-91",
+      "Artículo 91"
     ]
   ],
   "cabe": [
@@ -117577,6 +119317,30 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title2",
       "art-28",
       "Artículo 28. Concepto."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title7",
+      "art-111",
+      "Artículo 111."
+    ],
+    [
+      "BOE-A-2003-22715",
+      "title1",
+      "art-17",
+      "Artículo 17. De los recursos."
+    ],
+    [
+      "BOE-A-1991-628",
+      "title2",
+      "art-4",
+      "Artículo 4. Cláusula general."
+    ],
+    [
+      "BOE-A-1995-5917",
+      "title2",
+      "art-4",
+      "Artículo 4. Recursos contra la matrícula."
     ]
   ],
   "cardinal": [
@@ -117585,6 +119349,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title3",
       "art-27",
       "Artículo 27."
+    ],
+    [
+      "BOE-A-1987-16791",
+      "title3",
+      "art-70",
+      "Artículo 70"
     ]
   ],
   "careciere": [
@@ -117629,6 +119399,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title2",
       "art-3",
       "Artículo 3. Circunscripción consular."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title7",
+      "art-180",
+      "Artículo 180."
     ]
   ],
   "careos": [
@@ -119027,6 +120803,18 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title3",
       "art-29",
       "Artículo 29. Retribuciones de los miembros de las Carre"
+    ],
+    [
+      "BOE-A-2020-17339",
+      "title3",
+      "art-27",
+      "Artículo 27. Retribuciones de los miembros de las Carre"
+    ],
+    [
+      "BOE-A-2020-17339",
+      "title8",
+      "art-120",
+      "Artículo 120. Cotización a derechos pasivos y a las Mut"
     ]
   ],
   "catedratico": [
@@ -119441,6 +121229,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title3",
       "art-8",
       "Artículo 8. Sistemas de selección."
+    ],
+    [
+      "BOE-A-1987-16791",
+      "title10",
+      "art-133",
+      "Artículo 133"
     ]
   ],
   "cancelarse": [
@@ -119503,6 +121297,54 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title4",
       "art-60",
       "Artículo 60. Vigencia de las inscripciones."
+    ],
+    [
+      "BOE-A-1987-16791",
+      "title10",
+      "art-137",
+      "Artículo 137"
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title3",
+      "art-15",
+      "Artículo 15."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title7",
+      "art-107",
+      "Artículo 107."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title7",
+      "art-141",
+      "Artículo 141."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title7",
+      "art-156",
+      "Artículo 156."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title7",
+      "art-172",
+      "Artículo 172."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title7",
+      "art-192",
+      "Artículo 192."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title8",
+      "art-210",
+      "Artículo 210."
     ]
   ],
   "cabecera": [
@@ -119753,6 +121595,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title6",
       "art-54",
       "Artículo 54. Actuaciones de inspección."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title11",
+      "art-251",
+      "Artículo 251."
     ]
   ],
   "carecera": [
@@ -119863,6 +121711,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title3",
       "art-61",
       "Artículo 61. Licencias de armas."
+    ],
+    [
+      "BOE-A-2013-12913",
+      "title1",
+      "art-9",
+      "Artículo 9. Obligaciones generales."
     ]
   ],
   "caserios": [
@@ -120181,6 +122035,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title6",
       "art-68",
       "Artículo 68. Tipos de gravamen en el Impuesto sobre Soc"
+    ],
+    [
+      "BOE-A-2002-4919",
+      "title1",
+      "art-7",
+      "Artículo 7. Empresas de alquiler de motos náuticas por "
     ]
   ],
   "cartografico": [
@@ -120761,6 +122621,60 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title6",
       "art-96",
       "Artículo 96. Contribución Territorial Urbana."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title3",
+      "art-9",
+      "Artículo 9."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title3",
+      "art-10",
+      "Artículo 10."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title8",
+      "art-199",
+      "Artículo 199."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title8",
+      "art-200",
+      "Artículo 200."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title8",
+      "art-201",
+      "Artículo 201."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title8",
+      "art-203",
+      "Artículo 203."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title8",
+      "art-204",
+      "Artículo 204."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title8",
+      "art-205",
+      "Artículo 205."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title8",
+      "art-206",
+      "Artículo 206."
     ]
   ],
   "carpeta": [
@@ -120923,6 +122837,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title3",
       "art-41",
       "Artículo 41. Supresión de títulos nobiliarios."
+    ],
+    [
+      "BOE-A-2007-20635",
+      "title2",
+      "art-6",
+      "Artículo 6. Símbolos de la Comunidad y fiesta oficial."
     ]
   ],
   "canalicen": [
@@ -121553,6 +123473,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title2",
       "art-50",
       "Artículo 50. Desconexión por falsas alarmas."
+    ],
+    [
+      "BOE-A-2022-23052",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y finalidad."
     ]
   ],
   "caudal": [
@@ -122547,6 +124473,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title3",
       "art-29",
       "Artículo 29. Retribuciones del personal estatutario y d"
+    ],
+    [
+      "BOE-A-2020-17339",
+      "title3",
+      "art-28",
+      "Artículo 28. Retribuciones del personal estatutario y d"
     ]
   ],
   "careciera": [
@@ -122699,6 +124631,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title4",
       "art-78",
       "Artículo 78."
+    ],
+    [
+      "BOE-A-2013-12913",
+      "title2",
+      "art-34",
+      "Artículo 34. Actuaciones previas: consultas a las Admin"
     ]
   ],
   "causahabientes": [
@@ -123001,6 +124939,84 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title6",
       "art-95",
       "Artículo 95. Cuota tributaria."
+    ],
+    [
+      "BOE-A-1988-11074",
+      "title1",
+      "art-3",
+      "Artículo 3. Derecho a la protección."
+    ],
+    [
+      "BOE-A-1988-11074",
+      "title1",
+      "art-5",
+      "Artículo 5. Contenido de los derechos exclusivos."
+    ],
+    [
+      "BOE-A-1989-23964",
+      "title1",
+      "art-3",
+      "Art. 3.º"
+    ],
+    [
+      "BOE-A-1987-28141",
+      "title3",
+      "art-5",
+      "Artículo 5. Sujetos pasivos."
+    ],
+    [
+      "BOE-A-1987-28141",
+      "title5",
+      "art-20",
+      "Artículo 20. Base liquidable."
+    ],
+    [
+      "BOE-A-1987-28141",
+      "title7",
+      "art-22",
+      "Artículo 22. Cuota tributaria."
+    ],
+    [
+      "BOE-A-1987-28141",
+      "title7",
+      "art-23-bis",
+      "Artículo 23 bis. Bonificación de la cuota en Ceuta y Me"
+    ],
+    [
+      "BOE-A-1987-28141",
+      "title11",
+      "art-38",
+      "Artículo 38. Aplazamiento y fraccionamiento por las ofi"
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title5",
+      "art-82",
+      "Artículo 82."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title8",
+      "art-203",
+      "Artículo 203."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title8",
+      "art-209",
+      "Artículo 209."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title8",
+      "art-210",
+      "Artículo 210."
+    ],
+    [
+      "BOE-A-1995-5917",
+      "title2",
+      "art-7",
+      "Artículo 7. Declaraciones de baja."
     ]
   ],
   "cambian": [
@@ -124225,6 +126241,108 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title3",
       "art-41",
       "Artículo 41. Procedimiento de concesión."
+    ],
+    [
+      "BOE-A-2025-26026",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2025-26026",
+      "title1",
+      "art-3",
+      "Artículo 3. Objetivos del FES-CO2."
+    ],
+    [
+      "BOE-A-2025-26026",
+      "title2",
+      "art-4",
+      "Artículo 4. Actuaciones financiables con cargo al FES-C"
+    ],
+    [
+      "BOE-A-2025-26026",
+      "title2",
+      "art-6",
+      "Artículo 6. Instrumentos jurídicos para la financiación"
+    ],
+    [
+      "BOE-A-2025-26026",
+      "title2",
+      "art-8",
+      "Artículo 8. Actuaciones de reducción de emisiones."
+    ],
+    [
+      "BOE-A-2025-26026",
+      "title2",
+      "art-9",
+      "Artículo 9. Actuaciones de aumento de sumideros de carb"
+    ],
+    [
+      "BOE-A-2025-26026",
+      "title2",
+      "art-10",
+      "Artículo 10. Apoyo a proyectos emblemáticos para la des"
+    ],
+    [
+      "BOE-A-2025-26026",
+      "title2",
+      "art-11",
+      "Artículo 11. Adquisición de créditos de carbono derivad"
+    ],
+    [
+      "BOE-A-2025-26026",
+      "title2",
+      "art-12",
+      "Artículo 12. Adquisición de créditos de carbono interna"
+    ],
+    [
+      "BOE-A-2025-26026",
+      "title2",
+      "art-13",
+      "Artículo 13. Régimen jurídico aplicable a las operacion"
+    ],
+    [
+      "BOE-A-2025-26026",
+      "title2",
+      "art-14",
+      "Artículo 14. Ofertas de adquisición de créditos de carb"
+    ],
+    [
+      "BOE-A-2025-26026",
+      "title3",
+      "art-15",
+      "Artículo 15. Recursos del FES-CO2."
+    ],
+    [
+      "BOE-A-2025-26026",
+      "title3",
+      "art-16",
+      "Artículo 16. Cuentas del FES-CO2."
+    ],
+    [
+      "BOE-A-2025-26026",
+      "title4",
+      "art-19",
+      "Artículo 19. Consejo Rector."
+    ],
+    [
+      "BOE-A-2025-26026",
+      "title4",
+      "art-20",
+      "Artículo 20. Comisión Ejecutiva."
+    ],
+    [
+      "BOE-A-2022-23052",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y finalidad."
+    ],
+    [
+      "BOE-A-2022-23052",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "calzada": [
@@ -125495,6 +127613,18 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-2",
       "Artículo 2. Modificación de la Ley 39/2003, de 17 de no"
+    ],
+    [
+      "BOE-A-2020-17339",
+      "title6",
+      "art-79",
+      "Artículo 79. Tasa por la prestación de servicios y real"
+    ],
+    [
+      "BOE-A-2020-17339",
+      "title6",
+      "art-80",
+      "Artículo 80. Cánones ferroviarios."
     ]
   ],
   "cartograficos": [
@@ -125725,6 +127855,24 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title3",
       "art-19",
       "Artículo 19. Modificación de la Ley 24/2013, de 26 de d"
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title3",
+      "art-15",
+      "Artículo 15."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title5",
+      "art-86",
+      "Artículo 86."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title8",
+      "art-209",
+      "Artículo 209."
     ]
   ],
   "campeonato": [
@@ -126101,6 +128249,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title4",
       "art-35",
       "Artículo 35. Jefes de seguridad."
+    ],
+    [
+      "BOE-A-1979-23945",
+      "title4",
+      "art-20",
+      "Artículo 20. Catástrofe o calamidad nacional."
     ]
   ],
   "caducada": [
@@ -126525,6 +128679,30 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-7",
       "Artículo 7. Firma electrónica."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title8",
+      "art-203",
+      "Artículo 203."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title14",
+      "art-318",
+      "Artículo 318."
+    ],
+    [
+      "BOE-A-2017-3550",
+      "title2",
+      "art-5",
+      "Artículo 5. Condiciones para el acceso público a la mat"
+    ],
+    [
+      "BOE-A-2017-3550",
+      "title2",
+      "art-37",
+      "Artículo 37. Presentación y tramitación de las oposicio"
     ]
   ],
   "capitalizandolas": [
@@ -126905,6 +129083,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title6",
       "art-58",
       "Artículo 58."
+    ],
+    [
+      "BOE-A-1988-11074",
+      "title1",
+      "art-1",
+      "Artículo 1. Definiciones."
     ]
   ],
   "captaciones": [
@@ -127393,6 +129577,24 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2022-23052",
+      "title2",
+      "art-9",
+      "Artículo 9. Apilamiento temporal de estiércoles, produc"
+    ],
+    [
+      "BOE-A-2022-23052",
+      "title2",
+      "art-13",
+      "Artículo 13. Estiércoles: valor agronómico y aplicación"
+    ],
+    [
+      "BOE-A-2022-23052",
+      "title2",
+      "art-15",
+      "Artículo 15. Aplicación de los residuos valorizables a "
     ]
   ],
   "capten": [
@@ -128335,6 +130537,18 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title4",
       "art-53",
       "Artículo 53. Plazo de solicitud de los expedientes de l"
+    ],
+    [
+      "BOE-A-2020-17339",
+      "title4",
+      "art-37",
+      "Artículo 37. Determinación inicial de las pensiones esp"
+    ],
+    [
+      "BOE-A-2020-501",
+      "title1",
+      "art-1",
+      "Artículo 1. Normas sobre determinación y revalorización"
     ]
   ],
   "calculando": [
@@ -128727,6 +130941,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title4",
       "art-52",
       "Artículo 52. Modificaciones del Texto Refundido de Clas"
+    ],
+    [
+      "BOE-A-2020-17339",
+      "title4",
+      "art-36",
+      "Artículo 36. Determinación inicial de las pensiones del"
     ]
   ],
   "causan": [
@@ -129325,6 +131545,42 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title4",
       "art-48",
       "Artículo 48. Pensiones no revalorizables para 1989."
+    ],
+    [
+      "BOE-A-2020-17339",
+      "title2",
+      "art-13",
+      "Artículo 13. Módulo económico de distribución de fondos"
+    ],
+    [
+      "BOE-A-2020-17339",
+      "title7",
+      "art-94",
+      "Artículo 94. Liquidación definitiva."
+    ],
+    [
+      "BOE-A-2020-17339",
+      "title7",
+      "art-102",
+      "Artículo 102. Liquidación definitiva."
+    ],
+    [
+      "BOE-A-2020-501",
+      "title1",
+      "art-1",
+      "Artículo 1. Normas sobre determinación y revalorización"
+    ],
+    [
+      "BOE-A-2018-12836",
+      "title4",
+      "art-11",
+      "Artículo 11. Financiación de retiradas y de operaciones"
+    ],
+    [
+      "BOE-A-2024-391",
+      "title3",
+      "art-10",
+      "Artículo 10. Base reguladora."
     ]
   ],
   "caracteres": [
@@ -130379,6 +132635,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-9",
       "Artículo 9. Definición de la situación de vulnerabilida"
+    ],
+    [
+      "BOE-A-2018-12836",
+      "title4",
+      "art-12",
+      "Artículo 12. Condiciones de aplicación de la ayuda para"
     ]
   ],
   "capitalistas": [
@@ -130925,6 +133187,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-6",
       "Artículo 6. Actividades compatibles."
+    ],
+    [
+      "BOE-A-2007-15820",
+      "title2",
+      "art-41",
+      "Artículo 41. Carné profesional en instalaciones térmica"
     ]
   ],
   "callejeras": [
@@ -131177,6 +133445,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title3",
       "art-36",
       "Artículo 36. Retribuciones de los funcionarios de Cuerp"
+    ],
+    [
+      "BOE-A-2006-6248",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "calas": [
@@ -131789,6 +134063,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title6",
       "art-73",
       "Artículo 73. Impuesto sobre vehículos de tracción mecán"
+    ],
+    [
+      "BOE-A-2007-20272",
+      "title1",
+      "art-9",
+      "Artículo 9. Garantía."
     ]
   ],
   "calamidades": [
@@ -131961,6 +134241,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title2",
       "art-5",
       "Artículo 5. Aplicaciones particulares."
+    ],
+    [
+      "BOE-A-2002-4919",
+      "title1",
+      "art-11",
+      "Artículo 11. Placa de Normas Básicas de Seguridad."
     ]
   ],
   "calcula": [
@@ -132101,6 +134387,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title6",
       "art-71",
       "Artículo 71. Cánones ferroviarios."
+    ],
+    [
+      "BOE-A-2020-17339",
+      "title6",
+      "art-80",
+      "Artículo 80. Cánones ferroviarios."
     ]
   ],
   "calentamiento": [
@@ -132821,6 +135113,18 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title5",
       "art-76",
       "Artículo 76. Cancelación de deudas recíprocas entre el "
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title5",
+      "art-103",
+      "Artículo 103."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title7",
+      "art-122",
+      "Artículo 122."
     ]
   ],
   "cancelando": [
@@ -133149,6 +135453,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "articulo-primero",
       "Artículo primero."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title3",
+      "art-26",
+      "Artículo 26."
     ]
   ],
   "cambiaria": [
@@ -133199,6 +135509,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title4",
       "art-65",
       "Artículo 65. Infracciones graves."
+    ],
+    [
+      "BOE-A-2011-13239",
+      "title6",
+      "art-66",
+      "Artículo 66. Pagos a subcontratistas y suministradores."
     ]
   ],
   "categoricamente": [
@@ -133553,6 +135869,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title4",
       "art-37",
       "Artículo 37. Publicidad de incidentes y situaciones de "
+    ],
+    [
+      "BOE-A-2022-23052",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación y criterios de identif"
     ]
   ],
   "calentadas": [
@@ -134109,6 +136431,42 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title5",
       "art-30",
       "Artículo 30. Actuaciones por parte de las administracio"
+    ],
+    [
+      "BOE-A-2020-17339",
+      "title6",
+      "art-67",
+      "Artículo 67. Impuesto sobre Actividades Económicas."
+    ],
+    [
+      "BOE-A-2007-15820",
+      "title2",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2007-15820",
+      "title2",
+      "art-11",
+      "Artículo 11. Bienestar e higiene."
+    ],
+    [
+      "BOE-A-2007-15820",
+      "title2",
+      "art-15",
+      "Artículo 15. Documentación técnica de diseño y dimensio"
+    ],
+    [
+      "BOE-A-2007-15820",
+      "title2",
+      "art-28",
+      "Artículo 28. Certificado de mantenimiento."
+    ],
+    [
+      "BOE-A-2020-6745",
+      "title3",
+      "art-40",
+      "Artículo 40. Requisitos y modo de utilización de la cam"
     ]
   ],
   "cannabidiol": [
@@ -134553,6 +136911,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title6",
       "art-71",
       "Artículo 71. Cánones ferroviarios."
+    ],
+    [
+      "BOE-A-2020-17339",
+      "title6",
+      "art-80",
+      "Artículo 80. Cánones ferroviarios."
     ]
   ],
   "calado": [
@@ -134659,6 +137023,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title6",
       "art-71",
       "Artículo 71. Cánones ferroviarios."
+    ],
+    [
+      "BOE-A-2020-17339",
+      "title6",
+      "art-80",
+      "Artículo 80. Cánones ferroviarios."
     ]
   ],
   "cabina": [
@@ -134781,6 +137151,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title4",
       "art-122",
       "Artículo 122. Cajas fuertes, dispensadores de efectivo "
+    ],
+    [
+      "BOE-A-2020-17339",
+      "title6",
+      "art-80",
+      "Artículo 80. Cánones ferroviarios."
     ]
   ],
   "cargadoras": [
@@ -134979,6 +137355,24 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-1984-6194",
+      "title16",
+      "art-351",
+      "Art. 351."
+    ],
+    [
+      "BOE-A-1984-6194",
+      "title16",
+      "art-352",
+      "Art. 352."
+    ],
+    [
+      "BOE-A-2017-3550",
+      "title2",
+      "art-3",
+      "Artículo 3. Contenido de la descripción."
     ]
   ],
   "capacitar": [
@@ -135189,6 +137583,36 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title6",
       "art-93",
       "Artículo 93. Base liquidable."
+    ],
+    [
+      "BOE-A-1987-28141",
+      "title4",
+      "art-9",
+      "Artículo 9. Base imponible."
+    ],
+    [
+      "BOE-A-1987-28141",
+      "title4",
+      "art-11",
+      "Artículo 11. Adición de bienes."
+    ],
+    [
+      "BOE-A-1987-28141",
+      "title5",
+      "art-20",
+      "Artículo 20. Base liquidable."
+    ],
+    [
+      "BOE-A-1987-28141",
+      "title11",
+      "art-39",
+      "Artículo 39. Supuestos especiales de aplazamiento y fra"
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title7",
+      "art-107",
+      "Artículo 107."
     ]
   ],
   "causahabiencia": [
@@ -135725,6 +138149,18 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title8",
       "art-120",
       "Artículo 120. Instituto de Salud Carlos III."
+    ],
+    [
+      "BOE-A-2020-17339",
+      "title1",
+      "art-7",
+      "Artículo 7. Principios generales."
+    ],
+    [
+      "BOE-A-2020-17339",
+      "title1",
+      "art-8",
+      "Artículo 8. Créditos vinculantes."
     ]
   ],
   "categorizadas": [
@@ -136349,6 +138785,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title3",
       "art-20",
       "Artículo 20. Liberación de animales acuáticos silvestre"
+    ],
+    [
+      "BOE-A-2024-23271",
+      "title1",
+      "art-4",
+      "Artículo 4. Funciones."
     ]
   ],
   "canalizados": [
@@ -136855,6 +139297,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title5",
       "art-27",
       "Artículo 27. Funciones del operador del mercado."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title7",
+      "art-168",
+      "Artículo 168."
     ]
   ],
   "cardiovasculares": [
@@ -137837,6 +140285,18 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title4",
       "art-48",
       "Artículo 48. Pensiones no revalorizables para 1989."
+    ],
+    [
+      "BOE-A-2020-17339",
+      "title4",
+      "art-40",
+      "Artículo 40. Pensiones no revalorizables."
+    ],
+    [
+      "BOE-A-2020-501",
+      "title1",
+      "art-1",
+      "Artículo 1. Normas sobre determinación y revalorización"
     ]
   ],
   "camineros": [
@@ -137947,6 +140407,18 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title4",
       "art-48",
       "Artículo 48. Pensiones no revalorizables para 1989."
+    ],
+    [
+      "BOE-A-2020-17339",
+      "title4",
+      "art-40",
+      "Artículo 40. Pensiones no revalorizables."
+    ],
+    [
+      "BOE-A-2020-501",
+      "title1",
+      "art-1",
+      "Artículo 1. Normas sobre determinación y revalorización"
     ]
   ],
   "cajero": [
@@ -138109,6 +140581,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title36",
       "art-612",
       "Artículo 612."
+    ],
+    [
+      "BOE-A-1989-23964",
+      "title1",
+      "art-1",
+      "Artículo 1.º"
     ]
   ],
   "cabida": [
@@ -138219,6 +140697,24 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title5",
       "art-91",
       "Artículo 91."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title3",
+      "art-9",
+      "Artículo 9."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title8",
+      "art-201",
+      "Artículo 201."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title8",
+      "art-203",
+      "Artículo 203."
     ]
   ],
   "castigo": [
@@ -138305,6 +140801,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title8",
       "art-88",
       "Artículo 88."
+    ],
+    [
+      "BOE-A-1984-6194",
+      "title22",
+      "art-466",
+      "Art. 466."
     ]
   ],
   "cautividad": [
@@ -138789,6 +141291,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title7",
       "art-176",
       "Artículo 176."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title14",
+      "art-313",
+      "Artículo 313."
     ]
   ],
   "casillas": [
@@ -139207,6 +141715,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title6",
       "art-58",
       "Artículo 58. Convenio de Ajuste Recíproco de Intereses "
+    ],
+    [
+      "BOE-A-2020-17339",
+      "title5",
+      "art-56",
+      "Artículo 56. Reembolsos del Estado al Instituto de Créd"
     ]
   ],
   "caribe": [
@@ -139369,6 +141883,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-1",
       "Artículo 1. Modificación de la Ley 21/2003, de 7 de jul"
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title7",
+      "art-114",
+      "Artículo 114."
     ]
   ],
   "capitalizables": [
@@ -139537,6 +142057,18 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title6",
       "art-67",
       "Artículo 67. Tasa por reserva del dominio público radio"
+    ],
+    [
+      "BOE-A-2020-17339",
+      "title6",
+      "art-75",
+      "Artículo 75. Tasa por reserva del dominio público radio"
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title3",
+      "art-19-bis",
+      "Artículo 19 bis."
     ]
   ],
   "canada": [
@@ -139819,6 +142351,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title2",
       "art-5",
       "Artículo 5. Instrucción."
+    ],
+    [
+      "BOE-A-2023-7417",
+      "title3",
+      "art-17",
+      "Artículo 17. Comercio minorista."
     ]
   ],
   "canjearse": [
@@ -141495,6 +144033,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title2",
       "art-6",
       "Artículo 6. Subvenciones de la E.P.E. Instituto para la"
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title7",
+      "art-181",
+      "Artículo 181."
     ]
   ],
   "cargara": [
@@ -141713,6 +144257,18 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title6",
       "art-76",
       "Artículo 76. Impuesto sobre Actividades Económicas."
+    ],
+    [
+      "BOE-A-2020-17339",
+      "title8",
+      "art-119",
+      "Artículo 119. Bases y tipos de cotización a la Segurida"
+    ],
+    [
+      "BOE-A-2023-7417",
+      "title3",
+      "art-17",
+      "Artículo 17. Comercio minorista."
     ]
   ],
   "canjeados": [
@@ -142385,6 +144941,36 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title7",
       "art-99",
       "Artículo 99. Fondo de Compensación Interterritorial."
+    ],
+    [
+      "BOE-A-1987-28141",
+      "title11",
+      "art-34",
+      "Artículo 34. Normas generales."
+    ],
+    [
+      "BOE-A-2020-17339",
+      "title6",
+      "art-80",
+      "Artículo 80. Cánones ferroviarios."
+    ],
+    [
+      "BOE-A-2020-17339",
+      "title7",
+      "art-88",
+      "Artículo 88. Régimen jurídico y saldos deudores."
+    ],
+    [
+      "BOE-A-2020-17339",
+      "title7",
+      "art-102",
+      "Artículo 102. Liquidación definitiva."
+    ],
+    [
+      "BOE-A-2020-17339",
+      "title7",
+      "art-118",
+      "Artículo 118. Fondos de Compensación Interterritorial."
     ]
   ],
   "cantabros": [
@@ -142693,6 +145279,18 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title3",
       "art-30",
       "Artículo 30. Retribuciones del personal del Cuerpo de l"
+    ],
+    [
+      "BOE-A-1989-23964",
+      "title1",
+      "art-1",
+      "Artículo 1.º"
+    ],
+    [
+      "BOE-A-1989-23964",
+      "title1",
+      "art-3",
+      "Art. 3.º"
     ]
   ],
   "carro": [
@@ -143611,6 +146209,306 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-4",
       "Artículo 4. Composición."
+    ],
+    [
+      "BOE-A-2007-20635",
+      "title1",
+      "articulo-unico",
+      "Artículo único."
+    ],
+    [
+      "BOE-A-2007-20635",
+      "title2",
+      "art-1",
+      "Artículo 1. Disposiciones generales."
+    ],
+    [
+      "BOE-A-2007-20635",
+      "title2",
+      "art-2",
+      "Artículo 2. Ámbito territorial."
+    ],
+    [
+      "BOE-A-2007-20635",
+      "title2",
+      "art-3",
+      "Artículo 3. Sede."
+    ],
+    [
+      "BOE-A-2007-20635",
+      "title2",
+      "art-4",
+      "Artículo 4. Valores esenciales."
+    ],
+    [
+      "BOE-A-2007-20635",
+      "title2",
+      "art-5",
+      "Artículo 5. La lengua castellana y el resto del patrimo"
+    ],
+    [
+      "BOE-A-2007-20635",
+      "title2",
+      "art-6",
+      "Artículo 6. Símbolos de la Comunidad y fiesta oficial."
+    ],
+    [
+      "BOE-A-2007-20635",
+      "title3",
+      "art-7",
+      "Artículo 7. Ámbito personal."
+    ],
+    [
+      "BOE-A-2007-20635",
+      "title3",
+      "art-8",
+      "Artículo 8. Derechos y deberes de los ciudadanos de Cas"
+    ],
+    [
+      "BOE-A-2007-20635",
+      "title3",
+      "art-9",
+      "Artículo 9. Castellanos y leoneses en el exterior."
+    ],
+    [
+      "BOE-A-2007-20635",
+      "title3",
+      "art-10",
+      "Artículo 10. Derechos de los extranjeros."
+    ],
+    [
+      "BOE-A-2007-20635",
+      "title3",
+      "art-11",
+      "Artículo 11. Derechos de participación en los asuntos p"
+    ],
+    [
+      "BOE-A-2007-20635",
+      "title3",
+      "art-12",
+      "Artículo 12. Derecho a una buena Administración."
+    ],
+    [
+      "BOE-A-2007-20635",
+      "title3",
+      "art-13",
+      "Artículo 13. Derechos sociales."
+    ],
+    [
+      "BOE-A-2007-20635",
+      "title3",
+      "art-14",
+      "Artículo 14. Derecho a la no discriminación por razón d"
+    ],
+    [
+      "BOE-A-2007-20635",
+      "title3",
+      "art-15",
+      "Artículo 15. Deberes."
+    ],
+    [
+      "BOE-A-2007-20635",
+      "title3",
+      "art-16",
+      "Artículo 16. Principios rectores de las políticas públi"
+    ],
+    [
+      "BOE-A-2007-20635",
+      "title3",
+      "art-17",
+      "Artículo 17. Garantías normativas y judiciales."
+    ],
+    [
+      "BOE-A-2007-20635",
+      "title3",
+      "art-18",
+      "Artículo 18. El Procurador del Común."
+    ],
+    [
+      "BOE-A-2007-20635",
+      "title4",
+      "art-19",
+      "Artículo 19. Instituciones autonómicas."
+    ],
+    [
+      "BOE-A-2007-20635",
+      "title4",
+      "art-20",
+      "Artículo 20. Carácter."
+    ],
+    [
+      "BOE-A-2007-20635",
+      "title4",
+      "art-21",
+      "Artículo 21. Composición, elección y mandato."
+    ],
+    [
+      "BOE-A-2007-20635",
+      "title4",
+      "art-22",
+      "Artículo 22. Estatuto de los Procuradores."
+    ],
+    [
+      "BOE-A-2007-20635",
+      "title4",
+      "art-23",
+      "Artículo 23. Organización y funcionamiento."
+    ],
+    [
+      "BOE-A-2007-20635",
+      "title4",
+      "art-24",
+      "Artículo 24. Atribuciones."
+    ],
+    [
+      "BOE-A-2007-20635",
+      "title4",
+      "art-25",
+      "Artículo 25. Potestad legislativa."
+    ],
+    [
+      "BOE-A-2007-20635",
+      "title4",
+      "art-26",
+      "Artículo 26. Elección y carácter."
+    ],
+    [
+      "BOE-A-2007-20635",
+      "title4",
+      "art-27",
+      "Artículo 27. Atribuciones."
+    ],
+    [
+      "BOE-A-2007-20635",
+      "title4",
+      "art-28",
+      "Artículo 28. Carácter y composición."
+    ],
+    [
+      "BOE-A-2007-20635",
+      "title4",
+      "art-29",
+      "Artículo 29. Prerrogativas."
+    ],
+    [
+      "BOE-A-2007-20635",
+      "title4",
+      "art-30",
+      "Artículo 30. Atribuciones."
+    ],
+    [
+      "BOE-A-2007-20635",
+      "title4",
+      "art-31",
+      "Artículo 31. Cese."
+    ],
+    [
+      "BOE-A-2007-20635",
+      "title4",
+      "art-32",
+      "Artículo 32. Administración Autonómica."
+    ],
+    [
+      "BOE-A-2007-20635",
+      "title4",
+      "art-33",
+      "Artículo 33. Consejo Consultivo."
+    ],
+    [
+      "BOE-A-2007-20635",
+      "title4",
+      "art-34",
+      "Artículo 34. Responsabilidad política."
+    ],
+    [
+      "BOE-A-2007-20635",
+      "title4",
+      "art-35",
+      "Artículo 35. Cuestión de confianza."
+    ],
+    [
+      "BOE-A-2007-20635",
+      "title4",
+      "art-36",
+      "Artículo 36. Moción de censura."
+    ],
+    [
+      "BOE-A-2007-20635",
+      "title4",
+      "art-37",
+      "Artículo 37. Disolución anticipada de las Cortes."
+    ],
+    [
+      "BOE-A-2007-20635",
+      "title4",
+      "art-38",
+      "Artículo 38. Competencias en materia de Administración "
+    ],
+    [
+      "BOE-A-2007-20635",
+      "title4",
+      "art-39",
+      "Artículo 39. Ejercicio de la potestad jurisdiccional en"
+    ],
+    [
+      "BOE-A-2007-20635",
+      "title4",
+      "art-40",
+      "Artículo 40. El Tribunal Superior de Justicia de Castil"
+    ],
+    [
+      "BOE-A-2007-20635",
+      "title4",
+      "art-41",
+      "Artículo 41. Presidente del Tribunal Superior de Justic"
+    ],
+    [
+      "BOE-A-2007-20635",
+      "title4",
+      "art-42",
+      "Artículo 42. El Consejo de Justicia de Castilla y León."
+    ],
+    [
+      "BOE-A-2007-20635",
+      "title5",
+      "art-43",
+      "Artículo 43. Organización territorial."
+    ],
+    [
+      "BOE-A-2007-20635",
+      "title5",
+      "art-46",
+      "Artículo 46. La comarca."
+    ],
+    [
+      "BOE-A-2007-20635",
+      "title5",
+      "art-48",
+      "Artículo 48. Principios."
+    ],
+    [
+      "BOE-A-2007-20635",
+      "title5",
+      "art-49",
+      "Artículo 49. Regulación del gobierno y la administració"
+    ],
+    [
+      "BOE-A-2007-20635",
+      "title5",
+      "art-51",
+      "Artículo 51. Consejo de Cooperación Local de Castilla y"
+    ],
+    [
+      "BOE-A-2007-20635",
+      "title5",
+      "art-52",
+      "Artículo 52. Asociación de entidades locales."
+    ],
+    [
+      "BOE-A-2007-20635",
+      "title5",
+      "art-53",
+      "Artículo 53. Principios."
     ]
   ],
   "catadromas": [
@@ -143731,6 +146629,18 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title4",
       "art-53",
       "Artículo 53. Plazo de solicitud de los expedientes de l"
+    ],
+    [
+      "BOE-A-2020-17339",
+      "title4",
+      "art-37",
+      "Artículo 37. Determinación inicial de las pensiones esp"
+    ],
+    [
+      "BOE-A-2020-501",
+      "title1",
+      "art-1",
+      "Artículo 1. Normas sobre determinación y revalorización"
     ]
   ],
   "caballeros": [
@@ -143811,6 +146721,18 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title4",
       "art-38",
       "Artículo 38. Determinación inicial de las pensiones esp"
+    ],
+    [
+      "BOE-A-1984-6194",
+      "title16",
+      "art-342",
+      "Art. 342."
+    ],
+    [
+      "BOE-A-2020-17339",
+      "title4",
+      "art-37",
+      "Artículo 37. Determinación inicial de las pensiones esp"
     ]
   ],
   "capitalizaciones": [
@@ -143853,6 +146775,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title3",
       "art-15",
       "Artículo 15. Registro con pluralidad de titulares."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title3",
+      "art-18",
+      "Artículo 18."
     ]
   ],
   "cambiarse": [
@@ -144029,6 +146957,18 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-4",
       "Artículo 4. Modificación de la Orden ETU/943/2017, de 6"
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title10",
+      "art-222-bis",
+      "Artículo 222 bis."
+    ],
+    [
+      "BOE-A-2025-25393",
+      "title1",
+      "art-8",
+      "Artículo 8. Convocatoria y presentación de solicitudes."
     ]
   ],
   "cacion": [
@@ -144189,6 +147129,30 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-6",
       "Artículo 6. De los presupuestos de los Entes referidos "
+    ],
+    [
+      "BOE-A-2020-17339",
+      "title6",
+      "art-82",
+      "Artículo 82. Coeficientes correctores de aplicación a l"
+    ],
+    [
+      "BOE-A-2020-17339",
+      "title6",
+      "art-83",
+      "Artículo 83. Coeficientes correctores de aplicación a l"
+    ],
+    [
+      "BOE-A-2024-2850",
+      "title1",
+      "art-2",
+      "Artículo 2. Competencias."
+    ],
+    [
+      "BOE-A-2024-2850",
+      "title1",
+      "art-7",
+      "Artículo 7. Limitaciones y prohibiciones de fondeo."
     ]
   ],
   "caudillo": [
@@ -144383,6 +147347,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title3",
       "art-38",
       "Art. 38. Identificación de mercancías peligrosas, marca"
+    ],
+    [
+      "BOE-A-2007-20272",
+      "title1",
+      "art-2",
+      "Artículo 2. Navegación de cabotaje."
     ]
   ],
   "capacitadas": [
@@ -144825,6 +147795,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title4",
       "art-118",
       "Artículo 118."
+    ],
+    [
+      "BOE-A-2025-25393",
+      "title1",
+      "art-4",
+      "Artículo 4. Obligaciones de los beneficiarios."
     ]
   ],
   "cacen": [
@@ -145899,6 +148875,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-9",
       "Artículo 9. Competencias específicas en materia de modi"
+    ],
+    [
+      "BOE-A-2020-17339",
+      "title1",
+      "art-9",
+      "Artículo 9. Competencias específicas en materia de modi"
     ]
   ],
   "campmojo": [
@@ -146115,6 +149097,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title3",
       "art-20",
       "Artículo 20. Oferta de Empleo Público, contratos y nomb"
+    ],
+    [
+      "BOE-A-2020-17339",
+      "title3",
+      "art-19",
+      "Artículo 19. Oferta de Empleo Público, contratos y nomb"
     ]
   ],
   "cadete": [
@@ -146183,6 +149171,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title4",
       "art-52",
       "Artículo 52. Modificaciones del Texto Refundido de Clas"
+    ],
+    [
+      "BOE-A-2020-17339",
+      "title4",
+      "art-36",
+      "Artículo 36. Determinación inicial de las pensiones del"
     ]
   ],
   "calamina": [
@@ -146233,6 +149227,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title6",
       "art-71",
       "Artículo 71. Cánones ferroviarios."
+    ],
+    [
+      "BOE-A-2020-17339",
+      "title6",
+      "art-80",
+      "Artículo 80. Cánones ferroviarios."
     ]
   ],
   "calcularlos": [
@@ -146507,6 +149507,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title5",
       "art-102",
       "Artículo 102. Modificación del texto refundido de la Le"
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title16",
+      "art-327",
+      "Artículo 327."
     ]
   ],
   "castillos": [
@@ -146541,6 +149547,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-46",
       "Artículo 46. Aportaciones obligatorias."
+    ],
+    [
+      "BOE-A-2024-814",
+      "title6",
+      "art-35",
+      "Artículo 35. Evaluación de las actitudes y valores del "
     ]
   ],
   "capitalizada": [
@@ -147191,6 +150203,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title4",
       "art-86",
       "Artículo 86. Mecanismos de gestión de volatilidad."
+    ],
+    [
+      "BOE-A-2022-23052",
+      "title2",
+      "art-4",
+      "Artículo 4. Requisitos generales."
     ]
   ],
   "cannabis": [
@@ -147393,6 +150411,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title6",
       "art-388",
       "Artículo 388."
+    ],
+    [
+      "BOE-A-1999-4527",
+      "title3",
+      "art-9",
+      "Artículo 9. Local de cuidados médico-sanitarios."
     ]
   ],
   "carestia": [
@@ -148077,6 +151101,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-3",
       "Artículo 3. Empleos."
+    ],
+    [
+      "BOE-A-1989-18727",
+      "title2",
+      "art-7",
+      "Artículo 7."
     ]
   ],
   "cancelarlos": [
@@ -148497,6 +151527,18 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-2",
       "Artículo 2. Perfil profesional de la persona especialis"
+    ],
+    [
+      "BOE-A-2020-6745",
+      "title3",
+      "art-33",
+      "Artículo 33. Personal mínimo."
+    ],
+    [
+      "BOE-A-2020-6745",
+      "title3",
+      "art-38",
+      "Artículo 38. Personal mínimo."
     ]
   ],
   "caballo": [
@@ -148649,6 +151691,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-6",
       "Artículo 6."
+    ],
+    [
+      "BOE-A-1984-6194",
+      "title22",
+      "art-463",
+      "Art. 463."
     ]
   ],
   "cavidades": [
@@ -149013,6 +152061,18 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title4",
       "art-49-bis",
       "Artículo 49 bis. Orden de preferencia de usos privativo"
+    ],
+    [
+      "BOE-A-1989-18727",
+      "title2",
+      "art-7",
+      "Artículo 7."
+    ],
+    [
+      "BOE-A-2024-23271",
+      "title1",
+      "art-5",
+      "Artículo 5. Facultades."
     ]
   ],
   "cancho": [
@@ -149493,6 +152553,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-41",
       "Artículo 41."
+    ],
+    [
+      "BOE-A-1999-4527",
+      "title2",
+      "art-4",
+      "Artículo 4. Modelo de contenedores y armarios."
     ]
   ],
   "casuisticas": [
@@ -149823,6 +152889,18 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title4",
       "art-24",
       "Artículo 24. Reglas específicas de las actuaciones sobr"
+    ],
+    [
+      "BOE-A-2007-15820",
+      "title2",
+      "art-15",
+      "Artículo 15. Documentación técnica de diseño y dimensio"
+    ],
+    [
+      "BOE-A-2007-15820",
+      "title2",
+      "art-26",
+      "Artículo 26. Mantenimiento de las instalaciones."
     ]
   ],
   "cabales": [
@@ -149965,6 +153043,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2007-15820",
+      "title2",
+      "art-41",
+      "Artículo 41. Carné profesional en instalaciones térmica"
     ]
   ],
   "case": [
@@ -150191,6 +153275,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2022-23052",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "calcica": [
@@ -150207,6 +153297,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2022-23052",
+      "title2",
+      "art-12",
+      "Artículo 12. Productos fertilizantes nitrogenados."
     ]
   ],
   "calizas": [
@@ -150695,6 +153791,18 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title25",
       "art-716",
       "Artículo 716."
+    ],
+    [
+      "BOE-A-1984-6194",
+      "title12",
+      "art-296",
+      "Art. 296."
+    ],
+    [
+      "BOE-A-1984-6194",
+      "title22",
+      "art-466",
+      "Art. 466."
     ]
   ],
   "cambiarlo": [
@@ -151051,6 +154159,18 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title7",
       "art-80",
       "Artículo 80."
+    ],
+    [
+      "BOE-A-2020-6745",
+      "title3",
+      "art-31",
+      "Artículo 31. Profundidad máxima."
+    ],
+    [
+      "BOE-A-2020-6745",
+      "title3",
+      "art-40",
+      "Artículo 40. Requisitos y modo de utilización de la cam"
     ]
   ],
   "caed": [
@@ -151117,6 +154237,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title2",
       "art-5",
       "Artículo 5."
+    ],
+    [
+      "BOE-A-1984-6194",
+      "title12",
+      "art-299",
+      "Art. 299."
     ]
   ],
   "caupi": [
@@ -151201,6 +154327,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title2",
       "art-3",
       "Artículo 3."
+    ],
+    [
+      "BOE-A-1979-23945",
+      "title3",
+      "art-6",
+      "Artículo 6. Riesgos agrícolas."
     ]
   ],
   "camarasa": [
@@ -151421,6 +154553,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "articulo-tercero",
       "Artículo tercero."
+    ],
+    [
+      "BOE-A-1984-6194",
+      "title12",
+      "art-296",
+      "Art. 296."
     ]
   ],
   "camaraderia": [
@@ -152171,6 +155309,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title3",
       "art-14",
       "Artículo 14. Informe de morbilidad y mortalidad."
+    ],
+    [
+      "BOE-A-2013-12913",
+      "title3",
+      "art-55",
+      "Artículo 55. Infracciones en materia de evaluación de i"
     ]
   ],
   "caballista": [
@@ -152263,6 +155407,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title7",
       "art-70",
       "Artículo 70."
+    ],
+    [
+      "BOE-A-1984-6194",
+      "title16",
+      "art-338",
+      "Art. 338."
     ]
   ],
   "capote": [
@@ -152559,6 +155709,88 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title3",
       "art-75",
       "Artículo 75. Equipos caninos."
+    ]
+  ],
+  "castellanos": [
+    [
+      "BOE-A-2007-20635",
+      "title3",
+      "art-8",
+      "Artículo 8. Derechos y deberes de los ciudadanos de Cas"
+    ],
+    [
+      "BOE-A-2007-20635",
+      "title3",
+      "art-9",
+      "Artículo 9. Castellanos y leoneses en el exterior."
+    ],
+    [
+      "BOE-A-2007-20635",
+      "title3",
+      "art-13",
+      "Artículo 13. Derechos sociales."
+    ],
+    [
+      "BOE-A-2007-20635",
+      "title3",
+      "art-16",
+      "Artículo 16. Principios rectores de las políticas públi"
+    ],
+    [
+      "BOE-A-2007-20635",
+      "title7",
+      "art-75",
+      "Artículo 75. Competencias sobre la Cuenca del Duero y l"
+    ]
+  ],
+  "capellanes": [
+    [
+      "BOE-A-1984-6194",
+      "title12",
+      "art-291",
+      "Art. 291."
+    ],
+    [
+      "BOE-A-1984-6194",
+      "title12",
+      "art-293",
+      "Art. 293."
+    ],
+    [
+      "BOE-A-1984-6194",
+      "title12",
+      "art-298",
+      "Art. 298."
+    ],
+    [
+      "BOE-A-1984-6194",
+      "title12",
+      "art-299",
+      "Art. 299."
+    ]
+  ],
+  "calentadores": [
+    [
+      "BOE-A-2007-15820",
+      "title2",
+      "art-15",
+      "Artículo 15. Documentación técnica de diseño y dimensio"
+    ]
+  ],
+  "cancelarla": [
+    [
+      "BOE-A-1946-2453",
+      "title5",
+      "art-85",
+      "Artículo 85."
+    ]
+  ],
+  "caracterizadora": [
+    [
+      "BOE-A-2017-3550",
+      "title2",
+      "art-7",
+      "Artículo 7. Contenido y forma de las reivindicaciones."
     ]
   ]
 };

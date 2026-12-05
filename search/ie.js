@@ -460,5 +460,21 @@ window.BOE_SEARCH_SHARDS["ie"] = {
       "art-19",
       "Artículo 19."
     ]
+  ],
+  "ie2020": [
+    [
+      "BOE-A-2020-17339",
+      "title7",
+      "art-86",
+      "Artículo 86. Determinación del Fondo Complementario de "
+    ]
+  ],
+  "ie2019": [
+    [
+      "BOE-A-2020-17339",
+      "title7",
+      "art-87",
+      "Artículo 87. Determinación de la participación total en"
+    ]
   ]
 };

@@ -2021,6 +2021,18 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title2",
       "art-11",
       "Artículo 11. Contratos en nombre y representación de un"
+    ],
+    [
+      "BOE-A-1979-23945",
+      "title8",
+      "art-45",
+      "Artículo 45. Funciones del Consorcio de Compensación de"
+    ],
+    [
+      "BOE-A-1979-23945",
+      "title8",
+      "art-46",
+      "Artículo 46. Recursos económicos ordinarios del Consorc"
     ]
   ],
   "razones": [
@@ -3309,6 +3321,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title6",
       "art-67",
       "Artículo 67. Tasa por reserva del dominio público radio"
+    ],
+    [
+      "BOE-A-2020-17339",
+      "title6",
+      "art-75",
+      "Artículo 75. Tasa por reserva del dominio público radio"
     ]
   ],
   "radioelectronico": [
@@ -3489,6 +3507,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title14",
       "art-339",
       "Artículo 339."
+    ],
+    [
+      "BOE-A-2002-4919",
+      "title1",
+      "art-9",
+      "Artículo 9. Elementos de seguridad."
     ]
   ],
   "rango": [
@@ -5143,6 +5167,24 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title3",
       "art-18",
       "Artículo 18. Neutralidad e imparcialidad."
+    ],
+    [
+      "BOE-A-2020-10194",
+      "title2",
+      "art-1",
+      "Artículo 1. Naturaleza, ámbito y régimen jurídico."
+    ],
+    [
+      "BOE-A-2013-12887",
+      "title2",
+      "art-15",
+      "Artículo 15. Protección de datos personales."
+    ],
+    [
+      "BOE-A-2013-12887",
+      "title3",
+      "art-29",
+      "Artículo 29. Infracciones disciplinarias."
     ]
   ],
   "radial": [
@@ -5501,6 +5543,36 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title6",
       "art-60",
       "Artículo 60."
+    ],
+    [
+      "BOE-A-2025-25393",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto, finalidad y régimen jurídico aplica"
+    ],
+    [
+      "BOE-A-2025-25393",
+      "title1",
+      "art-3",
+      "Artículo 3. Beneficiarios y requisitos."
+    ],
+    [
+      "BOE-A-2025-25393",
+      "title1",
+      "art-4",
+      "Artículo 4. Obligaciones de los beneficiarios."
+    ],
+    [
+      "BOE-A-2025-25393",
+      "title1",
+      "art-6",
+      "Artículo 6. Actuaciones objeto de subvención y gastos s"
+    ],
+    [
+      "BOE-A-2025-25393",
+      "title1",
+      "art-13",
+      "Artículo 13. Deber de información."
     ]
   ],
   "raza": [
@@ -6163,6 +6235,54 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title2",
       "art-3",
       "Artículo 3. Igualdad."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title14",
+      "art-313",
+      "Artículo 313."
+    ],
+    [
+      "BOE-A-2025-25393",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto, finalidad y régimen jurídico aplica"
+    ],
+    [
+      "BOE-A-2025-25393",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2025-25393",
+      "title1",
+      "art-4",
+      "Artículo 4. Obligaciones de los beneficiarios."
+    ],
+    [
+      "BOE-A-2025-25393",
+      "title1",
+      "art-6",
+      "Artículo 6. Actuaciones objeto de subvención y gastos s"
+    ],
+    [
+      "BOE-A-2025-25393",
+      "title1",
+      "art-7",
+      "Artículo 7. Criterios objetivos de otorgamiento."
+    ],
+    [
+      "BOE-A-2025-25393",
+      "title1",
+      "art-12",
+      "Artículo 12. Criterios aplicables a la territorializaci"
+    ],
+    [
+      "BOE-A-2025-25393",
+      "title1",
+      "art-13",
+      "Artículo 13. Deber de información."
     ]
   ],
   "raciales": [
@@ -10407,6 +10527,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title5",
       "art-48",
       "Artículo 48. Servicios de investigación privada."
+    ],
+    [
+      "BOE-A-1987-14115",
+      "title2",
+      "art-26",
+      "Artículo 26."
     ]
   ],
   "razonado": [
@@ -10793,6 +10919,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "art-2",
       "Artículo 2. Modificación de la Ley 39/2003, de 17 de no"
+    ],
+    [
+      "BOE-A-1987-14115",
+      "title2",
+      "art-29",
+      "Artículo 29."
     ]
   ],
   "racionalizacion": [
@@ -11461,6 +11593,24 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title6",
       "art-60",
       "Artículo 60. Gestión de los Instrumentos de Ayuda Exter"
+    ],
+    [
+      "BOE-A-2013-12913",
+      "title1",
+      "art-2",
+      "Artículo 2. Principios de la evaluación ambiental."
+    ],
+    [
+      "BOE-A-2013-12913",
+      "title1",
+      "art-3",
+      "Artículo 3. Actuación y relaciones entre Administracion"
+    ],
+    [
+      "BOE-A-2025-23372",
+      "title4",
+      "art-19",
+      "Artículo 19. El Departamento de Recursos Humanos y Rela"
     ]
   ],
   "razonada": [
@@ -13273,6 +13423,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title2",
       "art-5",
       "Artículo 5. Régimen de actuación del Agente Gestor."
+    ],
+    [
+      "BOE-A-2007-20635",
+      "title3",
+      "art-8",
+      "Artículo 8. Derechos y deberes de los ciudadanos de Cas"
     ]
   ],
   "razonablemente": [
@@ -14831,6 +14987,24 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title3",
       "art-25",
       "Artículo 25. Obligaciones generales."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title8",
+      "art-199",
+      "Artículo 199."
+    ],
+    [
+      "BOE-A-2003-22715",
+      "title1",
+      "art-22",
+      "Artículo 22. De la ejecución de las penas en España."
+    ],
+    [
+      "BOE-A-2024-23271",
+      "title1",
+      "art-5",
+      "Artículo 5. Facultades."
     ]
   ],
   "ratificado": [
@@ -15049,6 +15223,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title7",
       "art-113",
       "Artículo 113. Participación de las Comunidades Autónoma"
+    ],
+    [
+      "BOE-A-1987-28141",
+      "title4",
+      "art-9",
+      "Artículo 9. Base imponible."
     ]
   ],
   "ratificar": [
@@ -15297,6 +15477,18 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title6",
       "art-55",
       "Artículo 55. Medidas provisionales anteriores al proced"
+    ],
+    [
+      "BOE-A-2007-20635",
+      "title4",
+      "art-24",
+      "Artículo 24. Atribuciones."
+    ],
+    [
+      "BOE-A-1979-23945",
+      "title5",
+      "art-32",
+      "Artículo 32. Subrogación."
     ]
   ],
   "rastrojeras": [
@@ -15365,6 +15557,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "art-6",
       "Artículo 6. Arrendamientos exceptuados de esta ley."
+    ],
+    [
+      "BOE-A-2022-23052",
+      "title2",
+      "art-13",
+      "Artículo 13. Estiércoles: valor agronómico y aplicación"
     ]
   ],
   "radiodifusion": [
@@ -16057,6 +16255,24 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title6",
       "art-104",
       "Artículo 104. Tasas."
+    ],
+    [
+      "BOE-A-2018-12699",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito objetivo de aplicación."
+    ],
+    [
+      "BOE-A-2020-17339",
+      "title6",
+      "art-68",
+      "Artículo 68. Lugar de realización de determinadas prest"
+    ],
+    [
+      "BOE-A-2020-17339",
+      "title6",
+      "art-75",
+      "Artículo 75. Tasa por reserva del dominio público radio"
     ]
   ],
   "radio": [
@@ -17339,6 +17555,18 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title3",
       "art-37",
       "Artículo 37. Impuesto sobre las Primas de Seguros."
+    ],
+    [
+      "BOE-A-2007-20635",
+      "title4",
+      "art-39",
+      "Artículo 39. Ejercicio de la potestad jurisdiccional en"
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title16",
+      "art-324",
+      "Artículo 324."
     ]
   ],
   "racismo": [
@@ -19311,6 +19539,24 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title4",
       "art-54",
       "Artículo 54. Asistencia Sanitaria a pensionistas de Cla"
+    ],
+    [
+      "BOE-A-1984-6194",
+      "title12",
+      "art-298",
+      "Art. 298."
+    ],
+    [
+      "BOE-A-2020-6745",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-1999-4527",
+      "title3",
+      "art-9",
+      "Artículo 9. Local de cuidados médico-sanitarios."
     ]
   ],
   "ratificadas": [
@@ -19439,6 +19685,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title6",
       "art-55",
       "Artículo 55. Medidas provisionales anteriores al proced"
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title11",
+      "art-250",
+      "Artículo 250."
     ]
   ],
   "ratificase": [
@@ -19605,6 +19857,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title6",
       "art-67",
       "Artículo 67. Tasa por reserva del dominio público radio"
+    ],
+    [
+      "BOE-A-2020-17339",
+      "title6",
+      "art-75",
+      "Artículo 75. Tasa por reserva del dominio público radio"
     ]
   ],
   "radiofonica": [
@@ -20597,6 +20855,18 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title2",
       "art-13",
       "Artículo 13. Módulo económico de distribución de fondos"
+    ],
+    [
+      "BOE-A-2020-17339",
+      "title2",
+      "art-13",
+      "Artículo 13. Módulo económico de distribución de fondos"
+    ],
+    [
+      "BOE-A-2020-6745",
+      "title3",
+      "art-19",
+      "Artículo 19. Modalidad de buceo recreativo en técnica d"
     ]
   ],
   "ratios": [
@@ -21143,6 +21413,30 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title2",
       "art-9",
       "Artículo 9. Instancia de la solicitud."
+    ],
+    [
+      "BOE-A-2018-12699",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2020-5315",
+      "title1",
+      "art-4",
+      "Artículo 4. Autorización para el otorgamiento de avales"
+    ],
+    [
+      "BOE-A-2011-13239",
+      "title2",
+      "art-15",
+      "Artículo 15. Solvencia técnica y profesional."
+    ],
+    [
+      "BOE-A-2011-13239",
+      "title3",
+      "art-22",
+      "Artículo 22. Seguridad del suministro."
     ]
   ],
   "racionalizar": [
@@ -21795,6 +22089,18 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title2",
       "art-4",
       "Artículo 4. Cobertura de riesgos por cuenta del Estado "
+    ],
+    [
+      "BOE-A-1979-23945",
+      "title7",
+      "art-38",
+      "Artículo 38. Entidades aseguradoras."
+    ],
+    [
+      "BOE-A-1979-23945",
+      "title8",
+      "art-45",
+      "Artículo 45. Funciones del Consorcio de Compensación de"
     ]
   ],
   "radiologicas": [
@@ -22301,6 +22607,18 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title4",
       "art-74",
       "Artículo 74."
+    ],
+    [
+      "BOE-A-1987-28141",
+      "title4",
+      "art-9",
+      "Artículo 9. Base imponible."
+    ],
+    [
+      "BOE-A-1987-28141",
+      "title4",
+      "art-13",
+      "Artículo 13. Deudas deducibles."
     ]
   ],
   "radiactivas": [
@@ -22891,6 +23209,18 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title4",
       "art-29",
       "Artículo 29. Compatibilidad con otros planes existentes"
+    ],
+    [
+      "BOE-A-2020-17339",
+      "title3",
+      "art-19",
+      "Artículo 19. Oferta de Empleo Público, contratos y nomb"
+    ],
+    [
+      "BOE-A-2013-12913",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
     ]
   ],
   "racistas": [
@@ -23447,6 +23777,30 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title4",
       "art-123",
       "Artículo 123. Planos de planta."
+    ],
+    [
+      "BOE-A-1987-16791",
+      "title8",
+      "art-115",
+      "Artículo 115"
+    ],
+    [
+      "BOE-A-1987-16791",
+      "title9",
+      "art-117",
+      "Artículo 117"
+    ],
+    [
+      "BOE-A-2022-23052",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación y criterios de identif"
+    ],
+    [
+      "BOE-A-2022-23052",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "racionales": [
@@ -23809,6 +24163,24 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title3",
       "art-76",
       "Artículo 76. Prevenciones y actuaciones en casos de del"
+    ],
+    [
+      "BOE-A-1987-16791",
+      "title10",
+      "art-141",
+      "Artículo 141"
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title3",
+      "art-20",
+      "Artículo 20."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title3",
+      "art-36",
+      "Artículo 36."
     ]
   ],
   "razonar": [
@@ -24207,6 +24579,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title3",
       "art-25",
       "Artículo 25. Peculiaridades del programa de actividades"
+    ],
+    [
+      "BOE-A-1989-18727",
+      "title2",
+      "art-11",
+      "Artículo 11."
     ]
   ],
   "radiotelevision": [
@@ -24687,6 +25065,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "articulo-primero",
       "Artículo primero."
+    ],
+    [
+      "BOE-A-2020-10194",
+      "title2",
+      "art-1",
+      "Artículo 1. Naturaleza, ámbito y régimen jurídico."
     ]
   ],
   "radioelectrico": [
@@ -26281,6 +26665,18 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title3",
       "art-20",
       "Artículo 20. Oferta de Empleo Público, contratos y nomb"
+    ],
+    [
+      "BOE-A-2020-17339",
+      "title3",
+      "art-19",
+      "Artículo 19. Oferta de Empleo Público, contratos y nomb"
+    ],
+    [
+      "BOE-A-2020-6745",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "radioastronomia": [
@@ -26535,6 +26931,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title3",
       "art-14",
       "Artículo 14. Cooperación."
+    ],
+    [
+      "BOE-A-1999-4527",
+      "title3",
+      "art-11",
+      "Artículo 11. Gestión del botiquín y de la asistencia sa"
     ]
   ],
   "racionalmente": [
@@ -26779,6 +27181,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title2",
       "art-31",
       "Artículo 31. Productos comercializados, márgenes y comi"
+    ],
+    [
+      "BOE-A-1987-28141",
+      "title4",
+      "art-9",
+      "Artículo 9. Base imponible."
     ]
   ],
   "radicada": [
@@ -27009,6 +27417,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title3",
       "art-27-bis",
       "Artículo 27 bis. Impuesto Complementario."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title8",
+      "art-203",
+      "Artículo 203."
     ]
   ],
   "ratificarla": [
@@ -27081,6 +27495,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title3",
       "art-20",
       "Artículo 20. Oferta de Empleo Público, contratos y nomb"
+    ],
+    [
+      "BOE-A-2020-17339",
+      "title3",
+      "art-19",
+      "Artículo 19. Oferta de Empleo Público, contratos y nomb"
     ]
   ],
   "race": [
@@ -27229,6 +27649,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title4",
       "art-57",
       "Artículo 57."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title5",
+      "art-83",
+      "Artículo 83."
     ]
   ],
   "razone": [
@@ -27535,6 +27961,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title3",
       "art-69",
       "Artículo 69. Defensor judicial en caso de desaparición."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title3",
+      "art-20",
+      "Artículo 20."
     ]
   ],
   "rato": [
@@ -28453,6 +28885,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title4",
       "art-9",
       "Artículo 9. En relación con el seguro de riesgos nuclea"
+    ],
+    [
+      "BOE-A-2021-4239",
+      "title1",
+      "art-2",
+      "Artículo 2. Conceptos incluidos en la determinación de "
     ]
   ],
   "rating": [
@@ -29185,6 +29623,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title6",
       "art-67",
       "Artículo 67. Tasa por reserva del dominio público radio"
+    ],
+    [
+      "BOE-A-2020-17339",
+      "title6",
+      "art-75",
+      "Artículo 75. Tasa por reserva del dominio público radio"
     ]
   ],
   "rastreo": [
@@ -29523,6 +29967,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title6",
       "art-71",
       "Artículo 71. Cánones ferroviarios."
+    ],
+    [
+      "BOE-A-2020-17339",
+      "title6",
+      "art-80",
+      "Artículo 80. Cánones ferroviarios."
     ]
   ],
   "radiofarmaceuticas": [
@@ -29595,6 +30045,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title5",
       "art-355",
       "Artículo 355. Sistema de nombramiento."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title11",
+      "art-239",
+      "Artículo 239."
     ]
   ],
   "rafagas": [
@@ -29947,6 +30403,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "articulo-segundo",
       "Artículo segundo."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title9",
+      "art-215",
+      "Artículo 215."
     ]
   ],
   "radiofonico": [
@@ -30643,6 +31105,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title6",
       "art-67",
       "Artículo 67. Tasa por reserva del dominio público radio"
+    ],
+    [
+      "BOE-A-2020-17339",
+      "title6",
+      "art-75",
+      "Artículo 75. Tasa por reserva del dominio público radio"
     ]
   ],
   "rasantes": [
@@ -31359,6 +31827,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title6",
       "art-104",
       "Artículo 104. Tasas."
+    ],
+    [
+      "BOE-A-2020-17339",
+      "title6",
+      "art-75",
+      "Artículo 75. Tasa por reserva del dominio público radio"
     ]
   ],
   "radiocomunicaciones": [
@@ -31697,6 +32171,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title6",
       "art-67",
       "Artículo 67. Tasa por reserva del dominio público radio"
+    ],
+    [
+      "BOE-A-2020-17339",
+      "title6",
+      "art-75",
+      "Artículo 75. Tasa por reserva del dominio público radio"
     ]
   ],
   "ralentizaran": [
@@ -31913,6 +32393,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title6",
       "art-104",
       "Artículo 104. Tasas."
+    ],
+    [
+      "BOE-A-2020-17339",
+      "title6",
+      "art-75",
+      "Artículo 75. Tasa por reserva del dominio público radio"
     ]
   ],
   "radiolocalizacion": [
@@ -31969,6 +32455,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title6",
       "art-104",
       "Artículo 104. Tasas."
+    ],
+    [
+      "BOE-A-2020-17339",
+      "title6",
+      "art-75",
+      "Artículo 75. Tasa por reserva del dominio público radio"
     ]
   ],
   "radioenlace": [
@@ -32019,6 +32511,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title6",
       "art-67",
       "Artículo 67. Tasa por reserva del dominio público radio"
+    ],
+    [
+      "BOE-A-2020-17339",
+      "title6",
+      "art-75",
+      "Artículo 75. Tasa por reserva del dominio público radio"
     ]
   ],
   "radioelectricamente": [
@@ -32057,6 +32555,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title6",
       "art-67",
       "Artículo 67. Tasa por reserva del dominio público radio"
+    ],
+    [
+      "BOE-A-2020-17339",
+      "title6",
+      "art-75",
+      "Artículo 75. Tasa por reserva del dominio público radio"
     ]
   ],
   "radionavegacion": [
@@ -32131,6 +32635,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title6",
       "art-104",
       "Artículo 104. Tasas."
+    ],
+    [
+      "BOE-A-2020-17339",
+      "title6",
+      "art-75",
+      "Artículo 75. Tasa por reserva del dominio público radio"
     ]
   ],
   "radioenlaces": [
@@ -32181,6 +32691,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title6",
       "art-67",
       "Artículo 67. Tasa por reserva del dominio público radio"
+    ],
+    [
+      "BOE-A-2020-17339",
+      "title6",
+      "art-75",
+      "Artículo 75. Tasa por reserva del dominio público radio"
     ]
   ],
   "radiobusqueda": [
@@ -32243,6 +32759,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title6",
       "art-67",
       "Artículo 67. Tasa por reserva del dominio público radio"
+    ],
+    [
+      "BOE-A-2020-17339",
+      "title6",
+      "art-75",
+      "Artículo 75. Tasa por reserva del dominio público radio"
     ]
   ],
   "ram": [
@@ -32263,6 +32785,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title6",
       "art-71",
       "Artículo 71. Cánones ferroviarios."
+    ],
+    [
+      "BOE-A-2020-17339",
+      "title6",
+      "art-80",
+      "Artículo 80. Cánones ferroviarios."
     ]
   ],
   "rastrearan": [
@@ -32627,6 +33155,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title29",
       "art-342",
       "Artículo 342."
+    ],
+    [
+      "BOE-A-2020-6745",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "radiofaros": [
@@ -33017,6 +33551,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-1984-6194",
+      "title13",
+      "art-305",
+      "Art. 305."
     ]
   ],
   "radioinmunoensayo": [
@@ -33657,6 +34197,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "articulo-segundo-definiciones",
       "Artículo segundo. Definiciones."
+    ],
+    [
+      "BOE-A-2013-12913",
+      "title2",
+      "art-37",
+      "Artículo 37. Consulta a las Administraciones públicas a"
     ]
   ],
   "radionucleido": [
@@ -34263,6 +34809,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title9",
       "art-230",
       "Artículo 230."
+    ],
+    [
+      "BOE-A-2017-3550",
+      "title2",
+      "art-32",
+      "Artículo 32. Observaciones de terceros a la solicitud."
     ]
   ],
   "raro": [
@@ -34851,6 +35403,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title5",
       "art-122-quater",
       "Artículo 122 quater. Autorización o ratificación judici"
+    ],
+    [
+      "BOE-A-2007-20635",
+      "title4",
+      "art-25",
+      "Artículo 25. Potestad legislativa."
     ]
   ],
   "rabo": [
@@ -34895,6 +35453,14 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title3",
       "art-39",
       "Artículo 39. Elusión fiscal mediante sociedades."
+    ]
+  ],
+  "rampante": [
+    [
+      "BOE-A-2007-20635",
+      "title2",
+      "art-6",
+      "Artículo 6. Símbolos de la Comunidad y fiesta oficial."
     ]
   ]
 };

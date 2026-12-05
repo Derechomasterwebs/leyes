@@ -3469,6 +3469,114 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title3",
       "art-6",
       "Artículo 6. Modificación del texto refundido de la Ley "
+    ],
+    [
+      "BOE-A-2013-12887",
+      "title2",
+      "art-11",
+      "Artículo 11. Principios técnicos."
+    ],
+    [
+      "BOE-A-2017-3550",
+      "title2",
+      "art-23",
+      "Artículo 23. Examen de oficio."
+    ],
+    [
+      "BOE-A-2017-3550",
+      "title2",
+      "art-26",
+      "Artículo 26. Contenido del informe sobre el estado de l"
+    ],
+    [
+      "BOE-A-2017-3550",
+      "title2",
+      "art-27",
+      "Artículo 27. Falta de claridad o de coherencia."
+    ],
+    [
+      "BOE-A-2017-3550",
+      "title2",
+      "art-28",
+      "Artículo 28. Solicitudes que comprendan una pluralidad "
+    ],
+    [
+      "BOE-A-2017-3550",
+      "title2",
+      "art-29",
+      "Artículo 29. Falta de unidad de invención."
+    ],
+    [
+      "BOE-A-2017-3550",
+      "title2",
+      "art-31",
+      "Artículo 31. Publicación de la solicitud y del informe "
+    ],
+    [
+      "BOE-A-2017-3550",
+      "title2",
+      "art-34",
+      "Artículo 34. Examen sustantivo y resolución."
+    ],
+    [
+      "BOE-A-2017-3550",
+      "title2",
+      "art-35",
+      "Artículo 35. Concesión de la patente."
+    ],
+    [
+      "BOE-A-2017-3550",
+      "title2",
+      "art-39",
+      "Artículo 39. Examen de las oposiciones y resolución."
+    ],
+    [
+      "BOE-A-2017-3550",
+      "title2",
+      "art-45",
+      "Artículo 45. Formalización y tramitación de la solicitu"
+    ],
+    [
+      "BOE-A-2017-3550",
+      "title5",
+      "art-64",
+      "Artículo 64. Modificaciones de la solicitud de patente "
+    ],
+    [
+      "BOE-A-2017-3550",
+      "title5",
+      "art-72",
+      "Artículo 72. Datos inscribibles."
+    ],
+    [
+      "BOE-A-2017-3550",
+      "title9",
+      "art-101",
+      "Artículo 101. Tramitación de la solicitud internacional"
+    ],
+    [
+      "BOE-A-1991-628",
+      "title3",
+      "art-26",
+      "Artículo 26. Prácticas comerciales encubiertas."
+    ],
+    [
+      "BOE-A-2024-23271",
+      "title1",
+      "art-4",
+      "Artículo 4. Funciones."
+    ],
+    [
+      "BOE-A-2024-1771",
+      "title1",
+      "art-6",
+      "Artículo 6. Verificación de la información."
+    ],
+    [
+      "BOE-A-1985-8124",
+      "title1",
+      "art-6",
+      "Art. 6. Suspensión y extinción del derecho."
     ]
   ],
   "buscan": [
@@ -5751,6 +5859,12 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title2",
       "art-8",
       "Artículo 8. Protocolo de pruebas."
+    ],
+    [
+      "BOE-A-2020-10194",
+      "title4",
+      "art-19",
+      "Artículo 19. Secretario."
     ]
   ],
   "bulto": [
@@ -6199,6 +6313,348 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title1",
       "art-9",
       "Artículo 9. Difusión y sensibilización."
+    ],
+    [
+      "BOE-A-2020-6745",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2020-6745",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2020-6745",
+      "title1",
+      "art-3",
+      "Artículo 3. Modalidades de buceo."
+    ],
+    [
+      "BOE-A-2020-6745",
+      "title1",
+      "art-4",
+      "Artículo 4. Tipos de buceo."
+    ],
+    [
+      "BOE-A-2020-6745",
+      "title1",
+      "art-5",
+      "Artículo 5. Buceo libre o en apnea."
+    ],
+    [
+      "BOE-A-2020-6745",
+      "title1",
+      "art-6",
+      "Artículo 6. Limitaciones y condicionantes a las activid"
+    ],
+    [
+      "BOE-A-2020-6745",
+      "title2",
+      "art-7",
+      "Artículo 7. Edad mínima para la actividad de buceo."
+    ],
+    [
+      "BOE-A-2020-6745",
+      "title2",
+      "art-8",
+      "Artículo 8. Estado de salud de los buceadores."
+    ],
+    [
+      "BOE-A-2020-6745",
+      "title2",
+      "art-9",
+      "Artículo 9. Necesidad de formación. Acompañamiento en l"
+    ],
+    [
+      "BOE-A-2020-6745",
+      "title2",
+      "art-10",
+      "Artículo 10. Obligaciones de las empresas de buceo prof"
+    ],
+    [
+      "BOE-A-2020-6745",
+      "title2",
+      "art-11",
+      "Artículo 11. Exposición al medio hiperbárico y gestión "
+    ],
+    [
+      "BOE-A-2020-6745",
+      "title2",
+      "art-12",
+      "Artículo 12. Gases respirados."
+    ],
+    [
+      "BOE-A-2020-6745",
+      "title2",
+      "art-13",
+      "Artículo 13. Condiciones atmosféricas y estado del mar."
+    ],
+    [
+      "BOE-A-2020-6745",
+      "title2",
+      "art-14",
+      "Artículo 14. Señalización y distancia de seguridad."
+    ],
+    [
+      "BOE-A-2020-6745",
+      "title2",
+      "art-15",
+      "Artículo 15. Embarcación de apoyo a buceadores."
+    ],
+    [
+      "BOE-A-2020-6745",
+      "title2",
+      "art-16",
+      "Artículo 16. Patrones de embarcaciones de apoyo."
+    ],
+    [
+      "BOE-A-2020-6745",
+      "title3",
+      "art-17",
+      "Artículo 17. Técnicas de buceo recreativo."
+    ],
+    [
+      "BOE-A-2020-6745",
+      "title3",
+      "art-18",
+      "Artículo 18. Modalidad de buceo recreativo en técnica d"
+    ],
+    [
+      "BOE-A-2020-6745",
+      "title3",
+      "art-19",
+      "Artículo 19. Modalidad de buceo recreativo en técnica d"
+    ],
+    [
+      "BOE-A-2020-6745",
+      "title3",
+      "art-20",
+      "Artículo 20. Guías e instructores de buceo recreativo."
+    ],
+    [
+      "BOE-A-2020-6745",
+      "title3",
+      "art-21",
+      "Artículo 21. Especialidades del buceo deportivo."
+    ],
+    [
+      "BOE-A-2020-6745",
+      "title3",
+      "art-22",
+      "Artículo 22. Cámara hiperbárica."
+    ],
+    [
+      "BOE-A-2020-6745",
+      "title3",
+      "art-23",
+      "Artículo 23. Jefe de equipo de buceo profesional."
+    ],
+    [
+      "BOE-A-2020-6745",
+      "title3",
+      "art-24",
+      "Artículo 24. Técnicas de buceo profesional."
+    ],
+    [
+      "BOE-A-2020-6745",
+      "title3",
+      "art-25",
+      "Artículo 25. Suministro simultáneo de oxígeno normobári"
+    ],
+    [
+      "BOE-A-2020-6745",
+      "title3",
+      "art-26",
+      "Artículo 26. Profundidad máxima."
+    ],
+    [
+      "BOE-A-2020-6745",
+      "title3",
+      "art-28",
+      "Artículo 28. Personal mínimo."
+    ],
+    [
+      "BOE-A-2020-6745",
+      "title3",
+      "art-29",
+      "Artículo 29. Limitaciones del buceo profesional en técn"
+    ],
+    [
+      "BOE-A-2020-6745",
+      "title3",
+      "art-30",
+      "Artículo 30. Equipamiento mínimo."
+    ],
+    [
+      "BOE-A-2020-6745",
+      "title3",
+      "art-31",
+      "Artículo 31. Profundidad máxima."
+    ],
+    [
+      "BOE-A-2020-6745",
+      "title3",
+      "art-33",
+      "Artículo 33. Personal mínimo."
+    ],
+    [
+      "BOE-A-2020-6745",
+      "title3",
+      "art-34",
+      "Artículo 34. Equipamiento mínimo para el buceo profesio"
+    ],
+    [
+      "BOE-A-2020-6745",
+      "title3",
+      "art-36",
+      "Artículo 36. Profundidad máxima."
+    ],
+    [
+      "BOE-A-2020-6745",
+      "title3",
+      "art-37",
+      "Artículo 37. Tiempos máximos de exposición."
+    ],
+    [
+      "BOE-A-2020-6745",
+      "title3",
+      "art-38",
+      "Artículo 38. Personal mínimo."
+    ],
+    [
+      "BOE-A-2020-6745",
+      "title3",
+      "art-39",
+      "Artículo 39. Equipamiento mínimo."
+    ],
+    [
+      "BOE-A-2020-6745",
+      "title3",
+      "art-41",
+      "Artículo 41. Profundidad máxima."
+    ],
+    [
+      "BOE-A-2020-6745",
+      "title3",
+      "art-42",
+      "Artículo 42. Tiempos máximos de exposición."
+    ],
+    [
+      "BOE-A-2020-6745",
+      "title3",
+      "art-43",
+      "Artículo 43. Personal mínimo."
+    ],
+    [
+      "BOE-A-2020-6745",
+      "title3",
+      "art-44",
+      "Artículo 44. Equipamiento mínimo."
+    ],
+    [
+      "BOE-A-2020-6745",
+      "title3",
+      "art-45",
+      "Artículo 45. Buceo profesional en saturación."
+    ],
+    [
+      "BOE-A-2020-6745",
+      "title3",
+      "art-46",
+      "Artículo 46. Profundidad máxima."
+    ],
+    [
+      "BOE-A-2020-6745",
+      "title3",
+      "art-48",
+      "Artículo 48. Personal mínimo."
+    ],
+    [
+      "BOE-A-2020-6745",
+      "title3",
+      "art-49",
+      "Artículo 49. Equipamiento mínimo."
+    ],
+    [
+      "BOE-A-2020-6745",
+      "title3",
+      "art-50",
+      "Artículo 50. Normas de seguridad aplicables al buceo ci"
+    ],
+    [
+      "BOE-A-2020-6745",
+      "title3",
+      "art-51",
+      "Artículo 51. Normas de seguridad del buceo de extracció"
+    ],
+    [
+      "BOE-A-2020-6745",
+      "title3",
+      "art-52",
+      "Artículo 52. Técnicas de buceo extractivo."
+    ],
+    [
+      "BOE-A-2020-6745",
+      "title3",
+      "art-53",
+      "Artículo 53. Jefe de equipo de buceo extractivo."
+    ],
+    [
+      "BOE-A-2020-6745",
+      "title3",
+      "art-54",
+      "Artículo 54. Limitaciones del buceo extractivo."
+    ],
+    [
+      "BOE-A-2020-6745",
+      "title3",
+      "art-55",
+      "Artículo 55. Tiempos máximos de exposición."
+    ],
+    [
+      "BOE-A-2020-6745",
+      "title3",
+      "art-57",
+      "Artículo 57. Personal mínimo."
+    ],
+    [
+      "BOE-A-2020-6745",
+      "title3",
+      "art-58",
+      "Artículo 58. Equipamiento mínimo."
+    ],
+    [
+      "BOE-A-2020-6745",
+      "title3",
+      "art-59",
+      "Artículo 59. Personal mínimo."
+    ],
+    [
+      "BOE-A-2020-6745",
+      "title3",
+      "art-60",
+      "Artículo 60. Equipamiento mínimo."
+    ],
+    [
+      "BOE-A-2020-6745",
+      "title4",
+      "art-61",
+      "Artículo 61. Notificación de actividad."
+    ],
+    [
+      "BOE-A-2020-6745",
+      "title4",
+      "art-62",
+      "Artículo 62. Actuaciones de inspección."
+    ],
+    [
+      "BOE-A-2020-6745",
+      "title4",
+      "art-65",
+      "Artículo 65. Excepciones a las normas de seguridad."
     ]
   ],
   "bursatil": [
@@ -7593,6 +8049,12 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title3",
       "art-14",
       "Artículo 14. Departamento de Patentes, Diseños e Inform"
+    ],
+    [
+      "BOE-A-1991-628",
+      "title3",
+      "art-26",
+      "Artículo 26. Prácticas comerciales encubiertas."
     ]
   ],
   "bursatiles": [
@@ -7705,6 +8167,120 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title3",
       "art-10",
       "Artículo 10. Entorno profesional, laboral y deportivo d"
+    ],
+    [
+      "BOE-A-2020-6745",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2020-6745",
+      "title2",
+      "art-8",
+      "Artículo 8. Estado de salud de los buceadores."
+    ],
+    [
+      "BOE-A-2020-6745",
+      "title2",
+      "art-11",
+      "Artículo 11. Exposición al medio hiperbárico y gestión "
+    ],
+    [
+      "BOE-A-2020-6745",
+      "title2",
+      "art-13",
+      "Artículo 13. Condiciones atmosféricas y estado del mar."
+    ],
+    [
+      "BOE-A-2020-6745",
+      "title2",
+      "art-15",
+      "Artículo 15. Embarcación de apoyo a buceadores."
+    ],
+    [
+      "BOE-A-2020-6745",
+      "title2",
+      "art-16",
+      "Artículo 16. Patrones de embarcaciones de apoyo."
+    ],
+    [
+      "BOE-A-2020-6745",
+      "title3",
+      "art-19",
+      "Artículo 19. Modalidad de buceo recreativo en técnica d"
+    ],
+    [
+      "BOE-A-2020-6745",
+      "title3",
+      "art-25",
+      "Artículo 25. Suministro simultáneo de oxígeno normobári"
+    ],
+    [
+      "BOE-A-2020-6745",
+      "title3",
+      "art-28",
+      "Artículo 28. Personal mínimo."
+    ],
+    [
+      "BOE-A-2020-6745",
+      "title3",
+      "art-31",
+      "Artículo 31. Profundidad máxima."
+    ],
+    [
+      "BOE-A-2020-6745",
+      "title3",
+      "art-33",
+      "Artículo 33. Personal mínimo."
+    ],
+    [
+      "BOE-A-2020-6745",
+      "title3",
+      "art-35",
+      "Artículo 35. Campana húmeda."
+    ],
+    [
+      "BOE-A-2020-6745",
+      "title3",
+      "art-38",
+      "Artículo 38. Personal mínimo."
+    ],
+    [
+      "BOE-A-2020-6745",
+      "title3",
+      "art-40",
+      "Artículo 40. Requisitos y modo de utilización de la cam"
+    ],
+    [
+      "BOE-A-2020-6745",
+      "title3",
+      "art-43",
+      "Artículo 43. Personal mínimo."
+    ],
+    [
+      "BOE-A-2020-6745",
+      "title3",
+      "art-48",
+      "Artículo 48. Personal mínimo."
+    ],
+    [
+      "BOE-A-2020-6745",
+      "title3",
+      "art-54",
+      "Artículo 54. Limitaciones del buceo extractivo."
+    ],
+    [
+      "BOE-A-2020-6745",
+      "title3",
+      "art-57",
+      "Artículo 57. Personal mínimo."
+    ],
+    [
+      "BOE-A-2020-6745",
+      "title3",
+      "art-59",
+      "Artículo 59. Personal mínimo."
     ]
   ],
   "buscada": [
@@ -7719,6 +8295,12 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title2",
       "art-4",
       "Artículo 4."
+    ],
+    [
+      "BOE-A-2003-22715",
+      "title1",
+      "art-14",
+      "Artículo 14. De la orden de comparecencia de un imputad"
     ]
   ],
   "buscarla": [
@@ -8299,6 +8881,12 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title1",
       "art-5",
       "Artículo 5. Creación y constitución de juzgados."
+    ],
+    [
+      "BOE-A-2007-20635",
+      "title2",
+      "art-2",
+      "Artículo 2. Ámbito territorial."
     ]
   ],
   "burlon": [
@@ -8397,6 +8985,132 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title5",
       "art-23",
       "Artículo 23. Exención de la superación de la prueba de "
+    ],
+    [
+      "BOE-A-2020-6745",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2020-6745",
+      "title1",
+      "art-4",
+      "Artículo 4. Tipos de buceo."
+    ],
+    [
+      "BOE-A-2020-6745",
+      "title2",
+      "art-8",
+      "Artículo 8. Estado de salud de los buceadores."
+    ],
+    [
+      "BOE-A-2020-6745",
+      "title2",
+      "art-9",
+      "Artículo 9. Necesidad de formación. Acompañamiento en l"
+    ],
+    [
+      "BOE-A-2020-6745",
+      "title2",
+      "art-11",
+      "Artículo 11. Exposición al medio hiperbárico y gestión "
+    ],
+    [
+      "BOE-A-2020-6745",
+      "title2",
+      "art-14",
+      "Artículo 14. Señalización y distancia de seguridad."
+    ],
+    [
+      "BOE-A-2020-6745",
+      "title2",
+      "art-15",
+      "Artículo 15. Embarcación de apoyo a buceadores."
+    ],
+    [
+      "BOE-A-2020-6745",
+      "title3",
+      "art-23",
+      "Artículo 23. Jefe de equipo de buceo profesional."
+    ],
+    [
+      "BOE-A-2020-6745",
+      "title3",
+      "art-28",
+      "Artículo 28. Personal mínimo."
+    ],
+    [
+      "BOE-A-2020-6745",
+      "title3",
+      "art-29",
+      "Artículo 29. Limitaciones del buceo profesional en técn"
+    ],
+    [
+      "BOE-A-2020-6745",
+      "title3",
+      "art-31",
+      "Artículo 31. Profundidad máxima."
+    ],
+    [
+      "BOE-A-2020-6745",
+      "title3",
+      "art-33",
+      "Artículo 33. Personal mínimo."
+    ],
+    [
+      "BOE-A-2020-6745",
+      "title3",
+      "art-35",
+      "Artículo 35. Campana húmeda."
+    ],
+    [
+      "BOE-A-2020-6745",
+      "title3",
+      "art-38",
+      "Artículo 38. Personal mínimo."
+    ],
+    [
+      "BOE-A-2020-6745",
+      "title3",
+      "art-40",
+      "Artículo 40. Requisitos y modo de utilización de la cam"
+    ],
+    [
+      "BOE-A-2020-6745",
+      "title3",
+      "art-43",
+      "Artículo 43. Personal mínimo."
+    ],
+    [
+      "BOE-A-2020-6745",
+      "title3",
+      "art-45",
+      "Artículo 45. Buceo profesional en saturación."
+    ],
+    [
+      "BOE-A-2020-6745",
+      "title3",
+      "art-48",
+      "Artículo 48. Personal mínimo."
+    ],
+    [
+      "BOE-A-2020-6745",
+      "title3",
+      "art-50",
+      "Artículo 50. Normas de seguridad aplicables al buceo ci"
+    ],
+    [
+      "BOE-A-2020-6745",
+      "title3",
+      "art-53",
+      "Artículo 53. Jefe de equipo de buceo extractivo."
+    ],
+    [
+      "BOE-A-2020-6745",
+      "title3",
+      "art-59",
+      "Artículo 59. Personal mínimo."
     ]
   ],
   "bucle": [
@@ -8639,6 +9353,12 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title2",
       "art-10-bis",
       "Artículo 10 bis. Carta de porte en los contratos celebr"
+    ],
+    [
+      "BOE-A-1979-23945",
+      "title10",
+      "art-57",
+      "Artículo 57. Normas para la distribución."
     ]
   ],
   "buzon": [
@@ -9021,6 +9741,18 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title5",
       "art-27",
       "Artículo 27. Descripción de la Invención."
+    ],
+    [
+      "BOE-A-2017-3550",
+      "title2",
+      "art-4",
+      "Artículo 4. Requisitos de la descripción en las invenci"
+    ],
+    [
+      "BOE-A-2017-3550",
+      "title2",
+      "art-5",
+      "Artículo 5. Condiciones para el acceso público a la mat"
     ]
   ],
   "buitrago": [
@@ -9251,6 +9983,50 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title2",
       "art-15",
       "Artículo 15. Derivados cárnicos no sometidos a tratamie"
+    ]
+  ],
+  "bucee": [
+    [
+      "BOE-A-2020-6745",
+      "title2",
+      "art-15",
+      "Artículo 15. Embarcación de apoyo a buceadores."
+    ]
+  ],
+  "burbuja": [
+    [
+      "BOE-A-2020-6745",
+      "title3",
+      "art-35",
+      "Artículo 35. Campana húmeda."
+    ]
+  ],
+  "buzos": [
+    [
+      "BOE-A-2020-6745",
+      "title3",
+      "art-40",
+      "Artículo 40. Requisitos y modo de utilización de la cam"
+    ],
+    [
+      "BOE-A-2020-6745",
+      "title3",
+      "art-56",
+      "Artículo 56. Suministro simultáneo de oxígeno normobári"
+    ]
+  ],
+  "buscadas": [
+    [
+      "BOE-A-2017-3550",
+      "title2",
+      "art-29",
+      "Artículo 29. Falta de unidad de invención."
+    ],
+    [
+      "BOE-A-2017-3550",
+      "title9",
+      "art-101",
+      "Artículo 101. Tramitación de la solicitud internacional"
     ]
   ]
 };

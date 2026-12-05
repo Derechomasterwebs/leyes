@@ -1353,6 +1353,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title1",
       "articulo-sexto",
       "Artículo sexto."
+    ],
+    [
+      "BOE-A-1991-628",
+      "title2",
+      "art-5",
+      "Artículo 5. Actos de engaño."
     ]
   ],
   "piensos": [
@@ -2349,6 +2355,60 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title3",
       "art-65",
       "Artículo 65. Devolución de la tarjeta de identidad."
+    ],
+    [
+      "BOE-A-2020-7432",
+      "title6",
+      "art-33",
+      "Artículo 33. Mantenimiento de la condición de convenido"
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title7",
+      "art-174",
+      "Artículo 174."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title14",
+      "art-300",
+      "Artículo 300."
+    ],
+    [
+      "BOE-A-2020-6745",
+      "title3",
+      "art-18",
+      "Artículo 18. Modalidad de buceo recreativo en técnica d"
+    ],
+    [
+      "BOE-A-2025-21210",
+      "title2",
+      "art-7",
+      "Artículo 7. Procedimiento de integración obligatoria pa"
+    ],
+    [
+      "BOE-A-1995-16257",
+      "title2",
+      "art-7",
+      "Artículo 7. Situaciones de preferencia."
+    ],
+    [
+      "BOE-A-1995-16257",
+      "title2",
+      "art-11",
+      "Artículo 11. Transmisión parcial de explotaciones y de "
+    ],
+    [
+      "BOE-A-1985-8124",
+      "title4",
+      "art-15",
+      "Art. 15. Compatibilidades e incompatibilidades."
+    ],
+    [
+      "BOE-A-1985-8124",
+      "title4",
+      "art-16",
+      "Art. 16. Invalidez y desempleo."
     ]
   ],
   "pierdan": [
@@ -2619,6 +2679,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title3",
       "art-7",
       "Artículo 7. Bienes inmuebles urbanos y rústicos."
+    ],
+    [
+      "BOE-A-2024-23271",
+      "title1",
+      "art-4",
+      "Artículo 4. Funciones."
     ]
   ],
   "pisos": [
@@ -2735,6 +2801,24 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title3",
       "art-50",
       "Artículo 50. Bienes y derechos aptos para la inversión "
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title3",
+      "art-8",
+      "Artículo 8."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title7",
+      "art-107",
+      "Artículo 107."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title8",
+      "art-199",
+      "Artículo 199."
     ]
   ],
   "pignoraticios": [
@@ -2837,6 +2921,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title3",
       "art-34",
       "Artículo 34. Medidas en materia de contratación pública"
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title4",
+      "art-53",
+      "Artículo 53."
     ]
   ],
   "pignoraticio": [
@@ -2907,6 +2997,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title6",
       "art-221",
       "Artículo 221. Adjudicación de contratos basados en un a"
+    ],
+    [
+      "BOE-A-2011-13239",
+      "title4",
+      "art-54",
+      "Artículo 54. Adjudicación de los contratos basados en u"
     ]
   ],
   "pierde": [
@@ -3125,6 +3221,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title5",
       "art-138",
       "Artículo 138. Grados del perjuicio personal por pérdida"
+    ],
+    [
+      "BOE-A-1985-8124",
+      "title4",
+      "art-15",
+      "Art. 15. Compatibilidades e incompatibilidades."
     ]
   ],
   "pignoracion": [
@@ -3641,6 +3743,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title10",
       "articulo-cincuenta-y-seis",
       "Artículo cincuenta y seis."
+    ],
+    [
+      "BOE-A-1989-18727",
+      "title2",
+      "art-7",
+      "Artículo 7."
     ]
   ],
   "piedras": [
@@ -4213,6 +4321,36 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title4",
       "art-9",
       "Artículo 9. Comité Consultivo y Comisiones Asesoras."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title4",
+      "art-60",
+      "Artículo 60."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title4",
+      "art-74",
+      "Artículo 74."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title8",
+      "art-203",
+      "Artículo 203."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title10",
+      "art-235",
+      "Artículo 235."
+    ],
+    [
+      "BOE-A-2017-3550",
+      "title2",
+      "art-46",
+      "Artículo 46. Cambio de modalidad."
     ]
   ],
   "pidieren": [
@@ -4257,6 +4395,18 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title53",
       "art-959",
       "Artículo 959."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title7",
+      "art-179",
+      "Artículo 179."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title10",
+      "art-232",
+      "Artículo 232."
     ]
   ],
   "pignoraticia": [
@@ -4495,6 +4645,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title4",
       "art-126-ter",
       "Artículo 126 ter. Criterios de diseño y conservación pa"
+    ],
+    [
+      "BOE-A-2024-23271",
+      "title1",
+      "art-4",
+      "Artículo 4. Funciones."
     ]
   ],
   "piedra": [
@@ -4891,6 +5047,18 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title1",
       "art-8",
       "Artículo 8. Revisión cuatrienal del ámbito subjetivo de"
+    ],
+    [
+      "BOE-A-2020-17339",
+      "title7",
+      "art-86",
+      "Artículo 86. Determinación del Fondo Complementario de "
+    ],
+    [
+      "BOE-A-2020-17339",
+      "title7",
+      "art-87",
+      "Artículo 87. Determinación de la participación total en"
     ]
   ],
   "piva2004m": [
@@ -4921,6 +5089,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title1",
       "art-8",
       "Artículo 8. Revisión cuatrienal del ámbito subjetivo de"
+    ],
+    [
+      "BOE-A-2020-17339",
+      "title7",
+      "art-87",
+      "Artículo 87. Determinación de la participación total en"
     ]
   ],
   "pirpf2004m": [
@@ -6165,6 +6339,24 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title7",
       "art-97",
       "Artículo 97. Liquidación definitiva de la participación"
+    ],
+    [
+      "BOE-A-1984-6194",
+      "title22",
+      "art-463",
+      "Art. 463."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title3",
+      "art-18",
+      "Artículo 18."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title11",
+      "art-258",
+      "Artículo 258."
     ]
   ],
   "pilas": [
@@ -6275,6 +6467,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title4",
       "art-14",
       "Artículo 14. Gestión, valorización, reciclaje y descont"
+    ],
+    [
+      "BOE-A-2022-23052",
+      "title2",
+      "art-9",
+      "Artículo 9. Apilamiento temporal de estiércoles, produc"
     ]
   ],
   "pidan": [
@@ -6409,6 +6607,24 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title1",
       "articulo-sexto",
       "Artículo sexto."
+    ],
+    [
+      "BOE-A-1987-28141",
+      "title10",
+      "art-32",
+      "Artículo 32. Deberes de las autoridades, funcionarios y"
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title10",
+      "art-231",
+      "Artículo 231."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title10",
+      "art-236",
+      "Artículo 236."
     ]
   ],
   "pide": [
@@ -6573,6 +6789,18 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title4",
       "art-78",
       "Artículo 78."
+    ],
+    [
+      "BOE-A-2017-3550",
+      "title2",
+      "art-46",
+      "Artículo 46. Cambio de modalidad."
+    ],
+    [
+      "BOE-A-2017-3550",
+      "title10",
+      "art-103",
+      "Artículo 103. Firmeza de la sentencia estimatoria y opc"
     ]
   ],
   "pidiera": [
@@ -6939,6 +7167,18 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title52",
       "art-877",
       "Artículo 877."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title10",
+      "art-234",
+      "Artículo 234."
+    ],
+    [
+      "BOE-A-2003-22715",
+      "title1",
+      "art-19",
+      "Artículo 19. De las actuaciones posteriores a la entreg"
     ]
   ],
   "pidiendose": [
@@ -7239,6 +7479,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title6",
       "art-71",
       "Artículo 71. Cánones ferroviarios."
+    ],
+    [
+      "BOE-A-2020-17339",
+      "title6",
+      "art-80",
+      "Artículo 80. Cánones ferroviarios."
     ]
   ],
   "pictogramas": [
@@ -7855,6 +8101,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title3",
       "art-171",
       "Artículo 171."
+    ],
+    [
+      "BOE-A-2022-23052",
+      "title2",
+      "art-9",
+      "Artículo 9. Apilamiento temporal de estiércoles, produc"
     ]
   ],
   "pino": [
@@ -7989,6 +8241,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title2",
       "art-7",
       "Artículo 7. Obligaciones del asegurador y del perjudica"
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title7",
+      "art-165",
+      "Artículo 165."
     ]
   ],
   "pidiesen": [
@@ -9595,6 +9853,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title1",
       "art-8",
       "Artículo 8. Créditos vinculantes."
+    ],
+    [
+      "BOE-A-2020-17339",
+      "title1",
+      "art-8",
+      "Artículo 8. Créditos vinculantes."
     ]
   ],
   "pignorante": [
@@ -9657,6 +9921,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title6",
       "art-147",
       "Artículo 147. Marcas viales. Objeto y clases."
+    ],
+    [
+      "BOE-A-2002-4919",
+      "title1",
+      "art-2",
+      "Artículo 2. Modalidades de utilización."
     ]
   ],
   "pistolas": [
@@ -10543,6 +10813,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title2",
       "art-1-bis",
       "Artículo 1 bis. Definiciones."
+    ],
+    [
+      "BOE-A-2022-23052",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "pizarra": [
@@ -11049,6 +11325,82 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title2",
       "art-23",
       "Artículo 23. Prohibición de ventas en pirámide."
+    ],
+    [
+      "BOE-A-1991-628",
+      "title3",
+      "art-24",
+      "Artículo 24. Prácticas de venta piramidal."
+    ]
+  ],
+  "pisar": [
+    [
+      "BOE-A-1984-6194",
+      "title16",
+      "art-321",
+      "Art. 321."
+    ]
+  ],
+  "piva2020m": [
+    [
+      "BOE-A-2020-17339",
+      "title7",
+      "art-86",
+      "Artículo 86. Determinación del Fondo Complementario de "
+    ]
+  ],
+  "pie2019m": [
+    [
+      "BOE-A-2020-17339",
+      "title7",
+      "art-86",
+      "Artículo 86. Determinación del Fondo Complementario de "
+    ],
+    [
+      "BOE-A-2020-17339",
+      "title7",
+      "art-87",
+      "Artículo 87. Determinación de la participación total en"
+    ]
+  ],
+  "pirpf2020m": [
+    [
+      "BOE-A-2020-17339",
+      "title7",
+      "art-86",
+      "Artículo 86. Determinación del Fondo Complementario de "
+    ]
+  ],
+  "pie2020m": [
+    [
+      "BOE-A-2020-17339",
+      "title7",
+      "art-86",
+      "Artículo 86. Determinación del Fondo Complementario de "
+    ]
+  ],
+  "pirpf2019m": [
+    [
+      "BOE-A-2020-17339",
+      "title7",
+      "art-87",
+      "Artículo 87. Determinación de la participación total en"
+    ]
+  ],
+  "piva2019m": [
+    [
+      "BOE-A-2020-17339",
+      "title7",
+      "art-87",
+      "Artículo 87. Determinación de la participación total en"
+    ]
+  ],
+  "pinna": [
+    [
+      "BOE-A-2024-2850",
+      "title1",
+      "art-7",
+      "Artículo 7. Limitaciones y prohibiciones de fondeo."
     ]
   ]
 };

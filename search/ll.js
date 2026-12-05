@@ -5045,6 +5045,24 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title1",
       "articulo-segundo",
       "Artículo segundo."
+    ],
+    [
+      "BOE-A-2018-12699",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2020-5315",
+      "title1",
+      "art-12",
+      "Artículo 12. Presentación de la declaración del Impuest"
+    ],
+    [
+      "BOE-A-1999-4527",
+      "title2",
+      "art-7",
+      "Artículo 7. Revisión periódica de botiquines."
     ]
   ],
   "llevarse": [
@@ -7361,6 +7379,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title5",
       "art-43",
       "Artículo 43. Comunicaciones telefónicas."
+    ],
+    [
+      "BOE-A-1991-628",
+      "title3",
+      "art-29",
+      "Artículo 29. Prácticas agresivas por acoso."
     ]
   ],
   "llevando": [
@@ -7723,6 +7747,36 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title4",
       "art-32",
       "Artículo 32. Vigilantes de seguridad y su especialidad."
+    ],
+    [
+      "BOE-A-2025-15653",
+      "title1",
+      "art-3",
+      "Artículo 3. Dirección y estructura del Gabinete del Pre"
+    ],
+    [
+      "BOE-A-2020-6745",
+      "title3",
+      "art-29",
+      "Artículo 29. Limitaciones del buceo profesional en técn"
+    ],
+    [
+      "BOE-A-2020-6745",
+      "title3",
+      "art-33",
+      "Artículo 33. Personal mínimo."
+    ],
+    [
+      "BOE-A-2017-3550",
+      "title12",
+      "art-114",
+      "Artículo 114. Delegación de la representación."
+    ],
+    [
+      "BOE-A-2024-814",
+      "title5",
+      "art-27",
+      "Artículo 27. Deberes académicos del alumnado."
     ]
   ],
   "llevan": [
@@ -8181,6 +8235,18 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2022-23052",
+      "title2",
+      "art-14",
+      "Artículo 14. Residuos valorizables: valor agronómico y "
+    ],
+    [
+      "BOE-A-2023-7417",
+      "title2",
+      "art-14",
+      "Artículo 14. Información y comunicación."
     ]
   ],
   "llamamiento": [
@@ -8621,6 +8687,18 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title3",
       "art-25",
       "Artículo 25. Obligaciones generales."
+    ],
+    [
+      "BOE-A-1984-6194",
+      "title22",
+      "art-472",
+      "Art. 472."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title7",
+      "art-156",
+      "Artículo 156."
     ]
   ],
   "llegue": [
@@ -9139,6 +9217,36 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title1",
       "articulo-sexto",
       "Artículo sexto."
+    ],
+    [
+      "BOE-A-2020-7432",
+      "title5",
+      "art-25",
+      "Artículo 25. Condiciones de reequilibrio económico de l"
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title14",
+      "art-302",
+      "Artículo 302."
+    ],
+    [
+      "BOE-A-2007-20272",
+      "title1",
+      "art-3",
+      "Artículo 3. Requisitos generales de prestación de línea"
+    ],
+    [
+      "BOE-A-1991-628",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito objetivo."
+    ],
+    [
+      "BOE-A-2011-13239",
+      "title3",
+      "art-21",
+      "Artículo 21. Seguridad de la información."
     ]
   ],
   "llevadas": [
@@ -12301,6 +12409,18 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title3",
       "art-110",
       "Artículo 110. Control interno de las entidades asegurad"
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title3",
+      "art-23",
+      "Artículo 23."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title7",
+      "art-142",
+      "Artículo 142."
     ]
   ],
   "llegado": [
@@ -12813,6 +12933,30 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title1",
       "art-18",
       "Artículo 18. Denuncias."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title7",
+      "art-152",
+      "Artículo 152."
+    ],
+    [
+      "BOE-A-2017-3550",
+      "title10",
+      "art-103",
+      "Artículo 103. Firmeza de la sentencia estimatoria y opc"
+    ],
+    [
+      "BOE-A-1979-23945",
+      "title5",
+      "art-25",
+      "Artículo 25. Plazo y forma para la valoración de los da"
+    ],
+    [
+      "BOE-A-2024-814",
+      "title5",
+      "art-23",
+      "Artículo 23. Dependencia académica del alumnado en los "
     ]
   ],
   "llevaron": [
@@ -13273,6 +13417,18 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title1",
       "art-6",
       "Artículo 6. Plan MECUIDA."
+    ],
+    [
+      "BOE-A-2007-15820",
+      "title2",
+      "art-12",
+      "Artículo 12. Eficiencia energética, energías renovables"
+    ],
+    [
+      "BOE-A-2007-21917",
+      "title2",
+      "art-7",
+      "Artículo 7. Autoridad de protección portuaria."
     ]
   ],
   "llegaren": [
@@ -13293,6 +13449,18 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title10",
       "art-95",
       "Artículo 95. Traducción y legalización."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title7",
+      "art-163",
+      "Artículo 163."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title7",
+      "art-181",
+      "Artículo 181."
     ]
   ],
   "llegara": [
@@ -13469,6 +13637,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title4",
       "art-37",
       "Artículo 37. Detectives privados."
+    ],
+    [
+      "BOE-A-2020-10194",
+      "title4",
+      "art-11",
+      "Artículo 11. Elección de los cargos."
     ]
   ],
   "llengua": [
@@ -13587,6 +13761,18 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title6",
       "art-153",
       "Artículo 153. Infracciones leves."
+    ],
+    [
+      "BOE-A-1984-6194",
+      "title16",
+      "art-336",
+      "Art. 336."
+    ],
+    [
+      "BOE-A-1984-6194",
+      "title16",
+      "art-338",
+      "Art. 338."
     ]
   ],
   "llamada": [
@@ -14125,6 +14311,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title1",
       "art-3",
       "Artículo 3. Contenido de las comunicaciones."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title7",
+      "art-156",
+      "Artículo 156."
     ]
   ],
   "llevados": [
@@ -14517,6 +14709,24 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title4",
       "art-25",
       "Artículo 25. Informe anual sobre transformación digital"
+    ],
+    [
+      "BOE-A-2013-12913",
+      "title3",
+      "art-55",
+      "Artículo 55. Infracciones en materia de evaluación de i"
+    ],
+    [
+      "BOE-A-1979-23945",
+      "title5",
+      "art-29",
+      "Artículo 29. Cometido de los Peritos."
+    ],
+    [
+      "BOE-A-1995-5917",
+      "title2",
+      "art-12",
+      "Artículo 12. Prueba del ejercicio de la actividad."
     ]
   ],
   "llamados": [
@@ -14783,6 +14993,24 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title5",
       "art-134",
       "Artículo 134. Valoración de la indemnización por lesion"
+    ],
+    [
+      "BOE-A-1987-16791",
+      "title10",
+      "art-149",
+      "Artículo 149"
+    ],
+    [
+      "BOE-A-1985-8124",
+      "title1",
+      "art-2",
+      "Art. 2. Situaciones asimiladas al alta."
+    ],
+    [
+      "BOE-A-1985-8124",
+      "title1",
+      "art-6",
+      "Art. 6. Suspensión y extinción del derecho."
     ]
   ],
   "llamando": [
@@ -15233,6 +15461,18 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title5",
       "art-94",
       "Artículo 94. Competencia, legitimación y postulación."
+    ],
+    [
+      "BOE-A-1984-6194",
+      "title16",
+      "art-324",
+      "Art. 324."
+    ],
+    [
+      "BOE-A-1985-8124",
+      "title1",
+      "art-6",
+      "Art. 6. Suspensión y extinción del derecho."
     ]
   ],
   "llamaran": [
@@ -15555,6 +15795,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title2",
       "art-4",
       "Artículo 4. Ámbito territorial y límites cuantitativos."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title11",
+      "art-239",
+      "Artículo 239."
     ]
   ],
   "llevarlos": [
@@ -15793,6 +16039,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title2",
       "art-5",
       "Artículo 5. Condiciones sobre bioseguridad, infraestruc"
+    ],
+    [
+      "BOE-A-2007-15820",
+      "title2",
+      "art-28",
+      "Artículo 28. Certificado de mantenimiento."
     ]
   ],
   "llull": [
@@ -16903,6 +17155,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title7",
       "art-88",
       "Artículo 88. Compensación de los beneficios fiscales co"
+    ],
+    [
+      "BOE-A-2022-23052",
+      "title2",
+      "art-9",
+      "Artículo 9. Apilamiento temporal de estiércoles, produc"
     ]
   ],
   "llego": [
@@ -17821,6 +18079,14 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ]
+  ],
+  "llevarselas": [
+    [
+      "BOE-A-1946-2453",
+      "title7",
+      "art-113",
+      "Artículo 113."
     ]
   ]
 };

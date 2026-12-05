@@ -359,6 +359,12 @@ window.BOE_SEARCH_SHARDS["za"] = {
       "title6",
       "art-71",
       "Artículo 71. Cánones ferroviarios."
+    ],
+    [
+      "BOE-A-2020-17339",
+      "title6",
+      "art-80",
+      "Artículo 80. Cánones ferroviarios."
     ]
   ],
   "zamora": [
@@ -403,6 +409,12 @@ window.BOE_SEARCH_SHARDS["za"] = {
       "title2",
       "art-106",
       "Artículo 106."
+    ],
+    [
+      "BOE-A-2007-20635",
+      "title2",
+      "art-2",
+      "Artículo 2. Ámbito territorial."
     ]
   ],
   "zafra": [
@@ -507,6 +519,14 @@ window.BOE_SEARCH_SHARDS["za"] = {
       "title1",
       "art-19",
       "Artículo 19. Rectificación de deficiencias e inmoviliza"
+    ]
+  ],
+  "zarpen": [
+    [
+      "BOE-A-2007-21917",
+      "title2",
+      "art-7",
+      "Artículo 7. Autoridad de protección portuaria."
     ]
   ]
 };

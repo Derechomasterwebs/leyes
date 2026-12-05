@@ -211,6 +211,24 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title1",
       "articulo-segundo",
       "Artículo segundo."
+    ],
+    [
+      "BOE-A-2020-10194",
+      "title4",
+      "art-16",
+      "Artículo 16. Sistema de votación y actas."
+    ],
+    [
+      "BOE-A-2020-10194",
+      "title4",
+      "art-28",
+      "Artículo 28. Vinculación de los acuerdos."
+    ],
+    [
+      "BOE-A-2017-3550",
+      "title2",
+      "art-26",
+      "Artículo 26. Contenido del informe sobre el estado de l"
     ]
   ],
   "totalidad": [
@@ -2323,6 +2341,24 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title9",
       "art-104",
       "Artículo 104. Bases y tipos de cotización a la Segurida"
+    ],
+    [
+      "BOE-A-2020-17339",
+      "title8",
+      "art-119",
+      "Artículo 119. Bases y tipos de cotización a la Segurida"
+    ],
+    [
+      "BOE-A-1987-14115",
+      "title2",
+      "art-26",
+      "Artículo 26."
+    ],
+    [
+      "BOE-A-1985-8124",
+      "title4",
+      "art-19",
+      "Art. 19. Cotización."
     ]
   ],
   "toxicas": [
@@ -4833,6 +4869,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title1",
       "art-2",
       "Artículo 2. Modificación de la Ley 39/2003, de 17 de no"
+    ],
+    [
+      "BOE-A-2025-26026",
+      "title3",
+      "art-17",
+      "Artículo 17. Régimen presupuestario, económico financie"
     ]
   ],
   "torax": [
@@ -5385,6 +5427,24 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title7",
       "art-58",
       "Artículo 58. Infracciones del personal que desempeñe fu"
+    ],
+    [
+      "BOE-A-2007-20635",
+      "title3",
+      "art-16",
+      "Artículo 16. Principios rectores de las políticas públi"
+    ],
+    [
+      "BOE-A-2007-20635",
+      "title6",
+      "art-67",
+      "Artículo 67. Medios de la acción exterior de la Comunid"
+    ],
+    [
+      "BOE-A-1995-16257",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "totalizara": [
@@ -6495,6 +6555,24 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title5",
       "art-33",
       "Artículo 33. Operador del mercado."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title8",
+      "art-202",
+      "Artículo 202."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title15",
+      "art-319",
+      "Artículo 319."
+    ],
+    [
+      "BOE-A-2018-12836",
+      "title5",
+      "art-22",
+      "Artículo 22. Decisión por parte del órgano competente s"
     ]
   ],
   "tomo": [
@@ -6647,6 +6725,18 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title8",
       "art-199",
       "Artículo 199."
+    ],
+    [
+      "BOE-A-1984-6194",
+      "title22",
+      "art-466",
+      "Art. 466."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title10",
+      "art-222-bis",
+      "Artículo 222 bis."
     ]
   ],
   "toxicomania": [
@@ -9079,6 +9169,60 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title2",
       "art-7",
       "Artículo 7. Evaluación previa."
+    ],
+    [
+      "BOE-A-1987-28141",
+      "title4",
+      "art-11",
+      "Artículo 11. Adición de bienes."
+    ],
+    [
+      "BOE-A-1987-16791",
+      "title4",
+      "art-76",
+      "Artículo 76"
+    ],
+    [
+      "BOE-A-1987-14115",
+      "title2",
+      "art-26",
+      "Artículo 26."
+    ],
+    [
+      "BOE-A-2013-12913",
+      "title2",
+      "art-24",
+      "Artículo 24. Análisis técnico del expediente."
+    ],
+    [
+      "BOE-A-2013-12913",
+      "title2",
+      "art-26",
+      "Artículo 26. Publicidad de la adopción o aprobación del"
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title8",
+      "art-203",
+      "Artículo 203."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title15",
+      "art-319",
+      "Artículo 319."
+    ],
+    [
+      "BOE-A-2007-21917",
+      "title3",
+      "art-19",
+      "Artículo 19. Suministro de información sobre la protecc"
+    ],
+    [
+      "BOE-A-1991-628",
+      "title2",
+      "art-4",
+      "Artículo 4. Cláusula general."
     ]
   ],
   "tomaran": [
@@ -10679,6 +10823,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title1",
       "articulo-sexto",
       "Artículo sexto."
+    ],
+    [
+      "BOE-A-2006-20369",
+      "title2",
+      "art-8",
+      "Artículo 8. Permanencia en el exterior y convocatorias."
     ]
   ],
   "toxinas": [
@@ -11199,6 +11349,24 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title3",
       "art-28",
       "Artículo 28. Retribuciones de los miembros de las Carre"
+    ],
+    [
+      "BOE-A-2007-20635",
+      "title4",
+      "art-38",
+      "Artículo 38. Competencias en materia de Administración "
+    ],
+    [
+      "BOE-A-2020-17339",
+      "title3",
+      "art-27",
+      "Artículo 27. Retribuciones de los miembros de las Carre"
+    ],
+    [
+      "BOE-A-2025-21210",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito subjetivo."
     ]
   ],
   "toponimos": [
@@ -11707,6 +11875,36 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title6",
       "art-56",
       "Artículo 56. Modificación de la Ley 66/1997, de 30 de d"
+    ],
+    [
+      "BOE-A-2013-12913",
+      "title2",
+      "art-49",
+      "Artículo 49. Consultas a otros Estados en los procedimi"
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title3",
+      "art-20",
+      "Artículo 20."
+    ],
+    [
+      "BOE-A-1999-4527",
+      "title4",
+      "art-13",
+      "Artículo 13. Actualización de la formación sanitaria en"
+    ],
+    [
+      "BOE-A-1999-4527",
+      "title4",
+      "art-14",
+      "Artículo 14. Personas obligadas a recibir la formación "
+    ],
+    [
+      "BOE-A-2023-7417",
+      "title2",
+      "art-7",
+      "Artículo 7. Gestión de la accesibilidad universal."
     ]
   ],
   "toman": [
@@ -12661,6 +12859,42 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title6",
       "art-59",
       "Artículo 59. Límites de reducción en la base imponible "
+    ],
+    [
+      "BOE-A-2020-17339",
+      "title6",
+      "art-62",
+      "Artículo 62. Límites de reducción en la base imponible "
+    ],
+    [
+      "BOE-A-1979-23945",
+      "title4",
+      "art-12",
+      "Artículo 12. Suscripción del Seguro."
+    ],
+    [
+      "BOE-A-1979-23945",
+      "title4",
+      "art-14",
+      "Artículo 14. Pago de primas y entrada en vigor del Segu"
+    ],
+    [
+      "BOE-A-1979-23945",
+      "title5",
+      "art-28",
+      "Artículo 28. Designación de los Peritos."
+    ],
+    [
+      "BOE-A-1979-23945",
+      "title5",
+      "art-30",
+      "Artículo 30. Pago de las indemnizaciones."
+    ],
+    [
+      "BOE-A-1991-628",
+      "title3",
+      "art-31",
+      "Artículo 31. Otras prácticas agresivas."
     ]
   ],
   "tomadores": [
@@ -13649,6 +13883,42 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title3",
       "art-8",
       "Artículo 8. Funciones de la Comisión de Riesgos por Cue"
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title8",
+      "art-203",
+      "Artículo 203."
+    ],
+    [
+      "BOE-A-1991-628",
+      "title2",
+      "art-4",
+      "Artículo 4. Cláusula general."
+    ],
+    [
+      "BOE-A-2023-7417",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2023-7417",
+      "title3",
+      "art-17",
+      "Artículo 17. Comercio minorista."
+    ],
+    [
+      "BOE-A-2011-13239",
+      "title1",
+      "art-4",
+      "Artículo 4. Régimen jurídico aplicable."
+    ],
+    [
+      "BOE-A-2024-391",
+      "title2",
+      "art-8",
+      "Artículo 8. Requisito de estar en alta o en situación a"
     ]
   ],
   "tomen": [
@@ -14035,6 +14305,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title9",
       "art-104",
       "Artículo 104. Bases y tipos de cotización a la Segurida"
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title13",
+      "art-292",
+      "Artículo 292."
     ]
   ],
   "toxicomanos": [
@@ -14641,6 +14917,30 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title6",
       "art-104",
       "Artículo 104. Tasas."
+    ],
+    [
+      "BOE-A-2020-7432",
+      "title5",
+      "art-18",
+      "Artículo 18. Moratoria temporal en el pago del principa"
+    ],
+    [
+      "BOE-A-2007-20272",
+      "title1",
+      "art-4",
+      "Artículo 4. Remisión de información."
+    ],
+    [
+      "BOE-A-2022-23052",
+      "title2",
+      "art-9",
+      "Artículo 9. Apilamiento temporal de estiércoles, produc"
+    ],
+    [
+      "BOE-A-1999-4527",
+      "title3",
+      "art-9",
+      "Artículo 9. Local de cuidados médico-sanitarios."
     ]
   ],
   "torturas": [
@@ -14785,6 +15085,264 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title1",
       "art-12",
       "Artículo 12. Sustituciones de los Jueces Togados Milita"
+    ],
+    [
+      "BOE-A-1987-16791",
+      "title2",
+      "art-20",
+      "Artículo 20"
+    ],
+    [
+      "BOE-A-1987-16791",
+      "title3",
+      "art-27",
+      "Artículo 27"
+    ],
+    [
+      "BOE-A-1987-16791",
+      "title3",
+      "art-34",
+      "Artículo 34"
+    ],
+    [
+      "BOE-A-1987-16791",
+      "title3",
+      "art-35",
+      "Artículo 35"
+    ],
+    [
+      "BOE-A-1987-16791",
+      "title3",
+      "art-36",
+      "Artículo 36"
+    ],
+    [
+      "BOE-A-1987-16791",
+      "title3",
+      "art-37",
+      "Artículo 37"
+    ],
+    [
+      "BOE-A-1987-16791",
+      "title3",
+      "art-41",
+      "Artículo 41"
+    ],
+    [
+      "BOE-A-1987-16791",
+      "title3",
+      "art-42",
+      "Artículo 42"
+    ],
+    [
+      "BOE-A-1987-16791",
+      "title3",
+      "art-45",
+      "Artículo 45"
+    ],
+    [
+      "BOE-A-1987-16791",
+      "title3",
+      "art-46",
+      "Artículo 46"
+    ],
+    [
+      "BOE-A-1987-16791",
+      "title3",
+      "art-47",
+      "Artículo 47"
+    ],
+    [
+      "BOE-A-1987-16791",
+      "title3",
+      "art-48",
+      "Artículo 48"
+    ],
+    [
+      "BOE-A-1987-16791",
+      "title3",
+      "art-51",
+      "Artículo 51"
+    ],
+    [
+      "BOE-A-1987-16791",
+      "title3",
+      "art-53",
+      "Artículo 53"
+    ],
+    [
+      "BOE-A-1987-16791",
+      "title3",
+      "art-54",
+      "Artículo 54"
+    ],
+    [
+      "BOE-A-1987-16791",
+      "title3",
+      "art-56",
+      "Artículo 56"
+    ],
+    [
+      "BOE-A-1987-16791",
+      "title3",
+      "art-57",
+      "Artículo 57"
+    ],
+    [
+      "BOE-A-1987-16791",
+      "title3",
+      "art-58",
+      "Artículo 58"
+    ],
+    [
+      "BOE-A-1987-16791",
+      "title3",
+      "art-59",
+      "Artículo 59"
+    ],
+    [
+      "BOE-A-1987-16791",
+      "title3",
+      "art-60",
+      "Artículo 60"
+    ],
+    [
+      "BOE-A-1987-16791",
+      "title3",
+      "art-61",
+      "Artículo 61"
+    ],
+    [
+      "BOE-A-1987-16791",
+      "title3",
+      "art-62",
+      "Artículo 62"
+    ],
+    [
+      "BOE-A-1987-16791",
+      "title3",
+      "art-65",
+      "Artículo 65"
+    ],
+    [
+      "BOE-A-1987-16791",
+      "title3",
+      "art-66",
+      "Artículo 66"
+    ],
+    [
+      "BOE-A-1987-16791",
+      "title3",
+      "art-67",
+      "Artículo 67"
+    ],
+    [
+      "BOE-A-1987-16791",
+      "title3",
+      "art-68",
+      "Artículo 68"
+    ],
+    [
+      "BOE-A-1987-16791",
+      "title3",
+      "art-69",
+      "Artículo 69"
+    ],
+    [
+      "BOE-A-1987-16791",
+      "title3",
+      "art-70",
+      "Artículo 70"
+    ],
+    [
+      "BOE-A-1987-16791",
+      "title3",
+      "art-71",
+      "Artículo 71"
+    ],
+    [
+      "BOE-A-1987-16791",
+      "title4",
+      "art-74",
+      "Artículo 74"
+    ],
+    [
+      "BOE-A-1987-16791",
+      "title4",
+      "art-75",
+      "Artículo 75"
+    ],
+    [
+      "BOE-A-1987-16791",
+      "title4",
+      "art-76",
+      "Artículo 76"
+    ],
+    [
+      "BOE-A-1987-16791",
+      "title4",
+      "art-83",
+      "Artículo 83"
+    ],
+    [
+      "BOE-A-1987-16791",
+      "title4",
+      "art-84",
+      "Artículo 84"
+    ],
+    [
+      "BOE-A-1987-16791",
+      "title5",
+      "art-98",
+      "Artículo 98"
+    ],
+    [
+      "BOE-A-1987-16791",
+      "title5",
+      "art-99",
+      "Artículo 99"
+    ],
+    [
+      "BOE-A-1987-16791",
+      "title9",
+      "art-122",
+      "Artículo 122"
+    ],
+    [
+      "BOE-A-1987-16791",
+      "title10",
+      "art-125",
+      "Artículo 125"
+    ],
+    [
+      "BOE-A-1987-16791",
+      "title10",
+      "art-126",
+      "Artículo 126"
+    ],
+    [
+      "BOE-A-1987-16791",
+      "title10",
+      "art-148",
+      "Artículo 148"
+    ],
+    [
+      "BOE-A-1987-16791",
+      "title10",
+      "art-156",
+      "Artículo 156"
+    ],
+    [
+      "BOE-A-1987-16791",
+      "title11",
+      "art-160",
+      "Artículo 160"
+    ],
+    [
+      "BOE-A-1987-16791",
+      "title11",
+      "art-163",
+      "Artículo 163"
     ]
   ],
   "toxicologica": [
@@ -15084,6 +15642,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
     ],
     [
       "BOE-A-2021-21653",
+      "title1",
+      "art-12",
+      "Artículo 12. De la Seguridad Social."
+    ],
+    [
+      "BOE-A-2020-17339",
       "title1",
       "art-12",
       "Artículo 12. De la Seguridad Social."
@@ -15403,6 +15967,24 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title6",
       "art-104",
       "Artículo 104. Tasas."
+    ],
+    [
+      "BOE-A-2025-26026",
+      "title2",
+      "art-4",
+      "Artículo 4. Actuaciones financiables con cargo al FES-C"
+    ],
+    [
+      "BOE-A-2025-26026",
+      "title2",
+      "art-8",
+      "Artículo 8. Actuaciones de reducción de emisiones."
+    ],
+    [
+      "BOE-A-2025-26026",
+      "title2",
+      "art-9",
+      "Artículo 9. Actuaciones de aumento de sumideros de carb"
     ]
   ],
   "toponimia": [
@@ -15529,6 +16111,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title5",
       "art-35",
       "Artículo 35. Carácter temático de la cartografía catast"
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title3",
+      "art-9",
+      "Artículo 9."
     ]
   ],
   "torneo": [
@@ -15755,6 +16343,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title6",
       "art-67",
       "Artículo 67. Tasa por reserva del dominio público radio"
+    ],
+    [
+      "BOE-A-2020-17339",
+      "title6",
+      "art-75",
+      "Artículo 75. Tasa por reserva del dominio público radio"
     ]
   ],
   "toxicos": [
@@ -16029,6 +16623,30 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title4",
       "art-46",
       "Artículo 46. Pensiones del extinguido Seguro Obligatori"
+    ],
+    [
+      "BOE-A-2020-17339",
+      "title4",
+      "art-45",
+      "Artículo 45. Pensiones del extinguido Seguro Obligatori"
+    ],
+    [
+      "BOE-A-2007-15820",
+      "title2",
+      "art-28",
+      "Artículo 28. Certificado de mantenimiento."
+    ],
+    [
+      "BOE-A-2024-391",
+      "title2",
+      "art-5",
+      "Artículo 5. Cómputo de los periodos trabajados en una o"
+    ],
+    [
+      "BOE-A-2024-391",
+      "title2",
+      "art-8",
+      "Artículo 8. Requisito de estar en alta o en situación a"
     ]
   ],
   "totalizar": [
@@ -16249,6 +16867,18 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title9",
       "art-104",
       "Artículo 104. Bases y tipos de cotización a la Segurida"
+    ],
+    [
+      "BOE-A-2020-17339",
+      "title8",
+      "art-119",
+      "Artículo 119. Bases y tipos de cotización a la Segurida"
+    ],
+    [
+      "BOE-A-1989-18727",
+      "title2",
+      "art-19",
+      "Artículo 19."
     ]
   ],
   "toxicidad": [
@@ -16579,6 +17209,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title8",
       "art-106",
       "Artículo 106. Bases y tipos de cotización a la Segurida"
+    ],
+    [
+      "BOE-A-2020-17339",
+      "title8",
+      "art-119",
+      "Artículo 119. Bases y tipos de cotización a la Segurida"
     ]
   ],
   "toldos": [
@@ -16953,6 +17589,18 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title6",
       "art-71",
       "Artículo 71. Cánones ferroviarios."
+    ],
+    [
+      "BOE-A-1984-6194",
+      "title22",
+      "art-454",
+      "Art. 454."
+    ],
+    [
+      "BOE-A-2020-17339",
+      "title6",
+      "art-80",
+      "Artículo 80. Cánones ferroviarios."
     ]
   ],
   "tolerancias": [
@@ -17123,6 +17771,60 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title3",
       "art-8",
       "Artículo 8. Modificación de la Ley 12/2012, de 26 de di"
+    ],
+    [
+      "BOE-A-1988-11074",
+      "title1",
+      "art-1",
+      "Artículo 1. Definiciones."
+    ],
+    [
+      "BOE-A-1988-11074",
+      "title1",
+      "art-2",
+      "Artículo 2. Requisitos de protección."
+    ],
+    [
+      "BOE-A-1988-11074",
+      "title1",
+      "art-3",
+      "Artículo 3. Derecho a la protección."
+    ],
+    [
+      "BOE-A-1988-11074",
+      "title1",
+      "art-4",
+      "Articulo 4. Registro."
+    ],
+    [
+      "BOE-A-1988-11074",
+      "title1",
+      "art-5",
+      "Artículo 5. Contenido de los derechos exclusivos."
+    ],
+    [
+      "BOE-A-1988-11074",
+      "title1",
+      "art-7",
+      "Artículo 7. Duración de la protección."
+    ],
+    [
+      "BOE-A-1988-11074",
+      "title1",
+      "art-8",
+      "Artículo 8. Acciones por violación de los derechos excl"
+    ],
+    [
+      "BOE-A-1988-11074",
+      "title1",
+      "art-9",
+      "Artículo 9. Extensión de la protección."
+    ],
+    [
+      "BOE-A-2022-23052",
+      "title2",
+      "art-4",
+      "Artículo 4. Requisitos generales."
     ]
   ],
   "tocante": [
@@ -17525,6 +18227,18 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title8",
       "art-105",
       "Artículo 105. Bases y tipos de cotización a la Segurida"
+    ],
+    [
+      "BOE-A-2020-17339",
+      "title8",
+      "art-119",
+      "Artículo 119. Bases y tipos de cotización a la Segurida"
+    ],
+    [
+      "BOE-A-2024-391",
+      "title2",
+      "art-6",
+      "Artículo 6. Superposición de periodos."
     ]
   ],
   "tomare": [
@@ -17863,6 +18577,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title1",
       "art-5",
       "Artículo 5. La Delegación del Gobierno para el Plan Nac"
+    ],
+    [
+      "BOE-A-1984-6194",
+      "title13",
+      "art-302",
+      "Art. 302."
     ]
   ],
   "toledo": [
@@ -18015,6 +18735,18 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title6",
       "art-71",
       "Artículo 71. Cánones ferroviarios."
+    ],
+    [
+      "BOE-A-2020-17339",
+      "title1",
+      "art-12",
+      "Artículo 12. De la Seguridad Social."
+    ],
+    [
+      "BOE-A-2020-17339",
+      "title6",
+      "art-80",
+      "Artículo 80. Cánones ferroviarios."
     ]
   ],
   "tortugas": [
@@ -18409,6 +19141,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title6",
       "art-25",
       "Artículo 25. Cuota tributaria."
+    ],
+    [
+      "BOE-A-2007-21917",
+      "title2",
+      "art-6",
+      "Artículo 6. Dirección General de la Marina Mercante."
     ]
   ],
   "tocado": [
@@ -18505,6 +19243,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title8",
       "art-105",
       "Artículo 105. Bases y tipos de cotización a la Segurida"
+    ],
+    [
+      "BOE-A-2020-17339",
+      "title4",
+      "art-45",
+      "Artículo 45. Pensiones del extinguido Seguro Obligatori"
     ]
   ],
   "tocar": [
@@ -18875,6 +19619,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title2",
       "art-87",
       "Artículo 87. Contabilidad en fábricas de bebidas deriva"
+    ],
+    [
+      "BOE-A-2024-391",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito objetivo."
     ]
   ],
   "tolerasen": [
@@ -18919,6 +19669,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title6",
       "art-71",
       "Artículo 71. Cánones ferroviarios."
+    ],
+    [
+      "BOE-A-2020-17339",
+      "title6",
+      "art-80",
+      "Artículo 80. Cánones ferroviarios."
     ]
   ],
   "totalizan": [
@@ -19113,6 +19869,222 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title4",
       "art-37",
       "Artículo 37. Cuerpo Jurídico Militar."
+    ],
+    [
+      "BOE-A-1987-16791",
+      "title3",
+      "art-23",
+      "Artículo 23"
+    ],
+    [
+      "BOE-A-1987-16791",
+      "title3",
+      "art-36",
+      "Artículo 36"
+    ],
+    [
+      "BOE-A-1987-16791",
+      "title3",
+      "art-38",
+      "Artículo 38"
+    ],
+    [
+      "BOE-A-1987-16791",
+      "title3",
+      "art-40",
+      "Artículo 40"
+    ],
+    [
+      "BOE-A-1987-16791",
+      "title3",
+      "art-41",
+      "Artículo 41"
+    ],
+    [
+      "BOE-A-1987-16791",
+      "title3",
+      "art-50",
+      "Artículo 50"
+    ],
+    [
+      "BOE-A-1987-16791",
+      "title3",
+      "art-51",
+      "Artículo 51"
+    ],
+    [
+      "BOE-A-1987-16791",
+      "title3",
+      "art-55",
+      "Artículo 55"
+    ],
+    [
+      "BOE-A-1987-16791",
+      "title3",
+      "art-56",
+      "Artículo 56"
+    ],
+    [
+      "BOE-A-1987-16791",
+      "title3",
+      "art-60",
+      "Artículo 60"
+    ],
+    [
+      "BOE-A-1987-16791",
+      "title4",
+      "art-75",
+      "Artículo 75"
+    ],
+    [
+      "BOE-A-1987-16791",
+      "title4",
+      "art-76",
+      "Artículo 76"
+    ],
+    [
+      "BOE-A-1987-16791",
+      "title4",
+      "art-79",
+      "Artículo 79"
+    ],
+    [
+      "BOE-A-1987-16791",
+      "title5",
+      "art-92",
+      "Artículo 92"
+    ],
+    [
+      "BOE-A-1987-16791",
+      "title5",
+      "art-94",
+      "Artículo 94"
+    ],
+    [
+      "BOE-A-1987-16791",
+      "title5",
+      "art-95",
+      "Artículo 95"
+    ],
+    [
+      "BOE-A-1987-16791",
+      "title5",
+      "art-96",
+      "Artículo 96"
+    ],
+    [
+      "BOE-A-1987-16791",
+      "title5",
+      "art-97",
+      "Artículo 97"
+    ],
+    [
+      "BOE-A-1987-16791",
+      "title8",
+      "art-115",
+      "Artículo 115"
+    ],
+    [
+      "BOE-A-1987-16791",
+      "title8",
+      "art-116",
+      "Artículo 116"
+    ],
+    [
+      "BOE-A-1987-16791",
+      "title9",
+      "art-117",
+      "Artículo 117"
+    ],
+    [
+      "BOE-A-1987-16791",
+      "title9",
+      "art-120",
+      "Artículo 120"
+    ],
+    [
+      "BOE-A-1987-16791",
+      "title9",
+      "art-123",
+      "Artículo 123"
+    ],
+    [
+      "BOE-A-1987-16791",
+      "title10",
+      "art-126",
+      "Artículo 126"
+    ],
+    [
+      "BOE-A-1987-16791",
+      "title10",
+      "art-132",
+      "Artículo 132"
+    ],
+    [
+      "BOE-A-1987-16791",
+      "title10",
+      "art-133",
+      "Artículo 133"
+    ],
+    [
+      "BOE-A-1987-16791",
+      "title10",
+      "art-137",
+      "Artículo 137"
+    ],
+    [
+      "BOE-A-1987-16791",
+      "title10",
+      "art-140",
+      "Artículo 140"
+    ],
+    [
+      "BOE-A-1987-16791",
+      "title10",
+      "art-143",
+      "Artículo 143"
+    ],
+    [
+      "BOE-A-1987-16791",
+      "title10",
+      "art-145",
+      "Artículo 145"
+    ],
+    [
+      "BOE-A-1987-16791",
+      "title10",
+      "art-146",
+      "Artículo 146"
+    ],
+    [
+      "BOE-A-1987-16791",
+      "title10",
+      "art-151",
+      "Artículo 151"
+    ],
+    [
+      "BOE-A-1987-16791",
+      "title10",
+      "art-152",
+      "Artículo 152"
+    ],
+    [
+      "BOE-A-1987-16791",
+      "title11",
+      "art-162",
+      "Artículo 162"
+    ],
+    [
+      "BOE-A-1987-16791",
+      "title11",
+      "art-165",
+      "Artículo 165"
+    ],
+    [
+      "BOE-A-1987-16791",
+      "title11",
+      "art-166",
+      "Artículo 166"
     ]
   ],
   "togada": [
@@ -19139,6 +20111,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title1",
       "art-12",
       "Artículo 12. Asesoría Jurídica General de la Defensa."
+    ],
+    [
+      "BOE-A-1987-16791",
+      "title5",
+      "art-93",
+      "Artículo 93"
     ]
   ],
   "torio": [
@@ -19633,6 +20611,42 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title3",
       "art-14",
       "Artículo 14. Departamento de Patentes, Diseños e Inform"
+    ],
+    [
+      "BOE-A-1988-11074",
+      "title1",
+      "art-2",
+      "Artículo 2. Requisitos de protección."
+    ],
+    [
+      "BOE-A-1988-11074",
+      "title1",
+      "art-3",
+      "Artículo 3. Derecho a la protección."
+    ],
+    [
+      "BOE-A-1988-11074",
+      "title1",
+      "art-4",
+      "Articulo 4. Registro."
+    ],
+    [
+      "BOE-A-1988-11074",
+      "title1",
+      "art-5",
+      "Artículo 5. Contenido de los derechos exclusivos."
+    ],
+    [
+      "BOE-A-1988-11074",
+      "title1",
+      "art-9",
+      "Artículo 9. Extensión de la protección."
+    ],
+    [
+      "BOE-A-1988-11074",
+      "title1",
+      "art-10",
+      "Artículo 10. Signo indicativo de protección."
     ]
   ],
   "toxina": [
@@ -19823,6 +20837,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title4",
       "art-19",
       "Artículo 19. Composición"
+    ],
+    [
+      "BOE-A-2007-15820",
+      "title2",
+      "art-46",
+      "Artículo 46. Composición de la Comisión Asesora."
     ]
   ],
   "torcer": [
@@ -20113,6 +21133,14 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title2",
       "art-17",
       "Artículo 17. Extensión y límites del carácter reservado"
+    ]
+  ],
+  "torna": [
+    [
+      "BOE-A-1989-18727",
+      "title2",
+      "art-17",
+      "Artículo 17."
     ]
   ]
 };

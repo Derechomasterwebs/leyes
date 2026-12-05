@@ -895,6 +895,12 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title1",
       "art-3",
       "Artículo 3. Dirección General de Derechos de la Infanci"
+    ],
+    [
+      "BOE-A-2024-23271",
+      "title1",
+      "art-4",
+      "Artículo 4. Funciones."
     ]
   ],
   "errores": [
@@ -3761,6 +3767,12 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title3",
       "art-26",
       "Artículo 26. Incentivos fiscales a las actividades de i"
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title3",
+      "art-14",
+      "Artículo 14."
     ]
   ],
   "erasmus": [
@@ -3985,6 +3997,12 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title2",
       "art-9",
       "Artículo 9. Declaración y facturación complementaria o "
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title3",
+      "art-40",
+      "Artículo 40."
     ]
   ],
   "erha": [
@@ -4425,6 +4443,12 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title8",
       "art-106",
       "Artículo 106. Bases y tipos de cotización a la Segurida"
+    ],
+    [
+      "BOE-A-2020-17339",
+      "title8",
+      "art-119",
+      "Artículo 119. Bases y tipos de cotización a la Segurida"
     ]
   ],
   "eresma": [

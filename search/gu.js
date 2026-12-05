@@ -1395,6 +1395,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title4",
       "art-36",
       "Artículo 36. Directores de seguridad."
+    ],
+    [
+      "BOE-A-2020-10194",
+      "title6",
+      "art-34",
+      "Artículo 34. Derechos."
     ]
   ],
   "guias": [
@@ -6489,6 +6495,18 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title5",
       "art-49",
       "Artículo 49. Informes de investigación."
+    ],
+    [
+      "BOE-A-2017-3550",
+      "title2",
+      "art-29",
+      "Artículo 29. Falta de unidad de invención."
+    ],
+    [
+      "BOE-A-2011-13239",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito objetivo de aplicación."
     ]
   ],
   "gubernativas": [
@@ -7051,6 +7069,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title4",
       "art-49",
       "Artículo 49. Limitación del importe de la revalorizació"
+    ],
+    [
+      "BOE-A-2020-17339",
+      "title4",
+      "art-41",
+      "Artículo 41. Limitación del importe de la revalorizació"
     ]
   ],
   "guie": [
@@ -8843,6 +8867,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title6",
       "art-64",
       "Artículo 64. Límites para la aplicación del régimen sim"
+    ],
+    [
+      "BOE-A-2020-17339",
+      "title6",
+      "art-70",
+      "Artículo 70. Límites para la aplicación del régimen sim"
     ]
   ],
   "guarderia": [
@@ -9027,6 +9057,18 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title3",
       "art-3",
       "Artículo 3. Funciones de la entidad pública empresarial"
+    ],
+    [
+      "BOE-A-2025-15653",
+      "title1",
+      "art-10",
+      "Artículo 10. Secretaría General de Política Nacional."
+    ],
+    [
+      "BOE-A-2025-15653",
+      "title1",
+      "art-13",
+      "Artículo 13. Secretaría de Estado de Comunicación."
     ]
   ],
   "guipuzcoa": [
@@ -9409,6 +9451,18 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title8",
       "art-90",
       "Artículo 90."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title16",
+      "art-323",
+      "Artículo 323."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title16",
+      "art-327",
+      "Artículo 327."
     ]
   ],
   "gubernativos": [
@@ -9459,6 +9513,24 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title5",
       "art-141",
       "Artículo 141. Memoria anual de los detectives privados."
+    ],
+    [
+      "BOE-A-2020-10194",
+      "title6",
+      "art-33",
+      "Artículo 33. Deberes."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title12",
+      "art-260",
+      "Artículo 260."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title12",
+      "art-266",
+      "Artículo 266."
     ]
   ],
   "guardias": [
@@ -10537,6 +10609,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title4",
       "art-20",
       "Artículo 20. Funcionamiento del Consejo."
+    ],
+    [
+      "BOE-A-2013-12887",
+      "title3",
+      "art-26",
+      "Artículo 26. Principios de buen gobierno."
     ]
   ],
   "guiara": [
@@ -11287,6 +11365,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title1",
       "articulo-primero",
       "Artículo primero."
+    ],
+    [
+      "BOE-A-1999-4527",
+      "title2",
+      "art-4",
+      "Artículo 4. Modelo de contenedores y armarios."
     ]
   ],
   "guardadas": [
@@ -11853,6 +11937,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title1",
       "art-12",
       "Artículo 12. Identificación de los agentes económicos q"
+    ],
+    [
+      "BOE-A-2017-3550",
+      "title2",
+      "art-23",
+      "Artículo 23. Examen de oficio."
     ]
   ],
   "guiarse": [
@@ -12043,6 +12133,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title4",
       "art-22",
       "Artículo 22."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title13",
+      "art-285",
+      "Artículo 285."
     ]
   ],
   "gula": [
@@ -12281,6 +12377,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title3",
       "art-31",
       "Artículo 31. Límite y cuantía de las ayudas."
+    ],
+    [
+      "BOE-A-2020-6745",
+      "title4",
+      "art-61",
+      "Artículo 61. Notificación de actividad."
     ]
   ],
   "guardiamarina": [
@@ -12349,6 +12451,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title4",
       "art-52",
       "Artículo 52. Modificaciones del Texto Refundido de Clas"
+    ],
+    [
+      "BOE-A-2020-17339",
+      "title4",
+      "art-36",
+      "Artículo 36. Determinación inicial de las pensiones del"
     ]
   ],
   "guardase": [
@@ -12549,6 +12657,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title5",
       "art-44",
       "Artículo 44."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title12",
+      "art-265",
+      "Artículo 265."
     ]
   ],
   "guide": [
@@ -13105,6 +13219,22 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title4",
       "art-29",
       "Artículo 29. Formación."
+    ]
+  ],
+  "gules": [
+    [
+      "BOE-A-2007-20635",
+      "title2",
+      "art-6",
+      "Artículo 6. Símbolos de la Comunidad y fiesta oficial."
+    ]
+  ],
+  "guardasen": [
+    [
+      "BOE-A-1946-2453",
+      "title8",
+      "art-209",
+      "Artículo 209."
     ]
   ]
 };

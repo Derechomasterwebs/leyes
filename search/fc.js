@@ -99,6 +99,12 @@ window.BOE_SEARCH_SHARDS["fc"] = {
       "title3",
       "art-12",
       "Artículo 12. Constitución y objeto del Fondo para el Im"
+    ],
+    [
+      "BOE-A-2025-26026",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "fcr": [
@@ -325,6 +331,12 @@ window.BOE_SEARCH_SHARDS["fc"] = {
       "title2",
       "art-13",
       "Artículo 13. Módulo económico de distribución de fondos"
+    ],
+    [
+      "BOE-A-2020-17339",
+      "title2",
+      "art-13",
+      "Artículo 13. Módulo económico de distribución de fondos"
     ]
   ],
   "fcas": [
@@ -369,6 +381,12 @@ window.BOE_SEARCH_SHARDS["fc"] = {
       "title5",
       "art-55",
       "Artículo 55. Fondo de Cooperación para Agua y Saneamien"
+    ],
+    [
+      "BOE-A-2020-17339",
+      "title5",
+      "art-54",
+      "Artículo 54. Fondo de Cooperación para Agua y Saneamien"
     ]
   ],
   "fcv": [

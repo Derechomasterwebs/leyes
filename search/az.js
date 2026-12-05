@@ -569,6 +569,24 @@ window.BOE_SEARCH_SHARDS["az"] = {
       "title4",
       "art-133",
       "Artículo 133. Locales de juegos de azar."
+    ],
+    [
+      "BOE-A-2020-17339",
+      "title6",
+      "art-74",
+      "Artículo 74. Tasas."
+    ],
+    [
+      "BOE-A-2007-15820",
+      "title2",
+      "art-31",
+      "Artículo 31. Inspecciones periódicas de eficiencia ener"
+    ],
+    [
+      "BOE-A-1991-628",
+      "title3",
+      "art-23",
+      "Artículo 23. Practicas engañosas sobre la naturaleza y "
     ]
   ],
   "azucares": [
@@ -805,6 +823,12 @@ window.BOE_SEARCH_SHARDS["az"] = {
       "title1",
       "art-7",
       "Artículo 7. Ingredientes."
+    ],
+    [
+      "BOE-A-2020-17339",
+      "title6",
+      "art-69",
+      "Artículo 69. Tipos impositivos reducidos."
     ]
   ],
   "azul": [
@@ -1305,6 +1329,12 @@ window.BOE_SEARCH_SHARDS["az"] = {
       "title1",
       "art-7",
       "Artículo 7. Símbolos."
+    ],
+    [
+      "BOE-A-2007-20635",
+      "title2",
+      "art-6",
+      "Artículo 6. Símbolos de la Comunidad y fiesta oficial."
     ]
   ],
   "azoteas": [

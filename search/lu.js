@@ -2159,6 +2159,48 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title6",
       "art-49",
       "Artículo 49. Estatutos."
+    ],
+    [
+      "BOE-A-1987-28141",
+      "title1",
+      "art-1",
+      "Artículo 1. Naturaleza y objeto."
+    ],
+    [
+      "BOE-A-1987-28141",
+      "title4",
+      "art-17",
+      "Artículo 17. Deudas deducibles."
+    ],
+    [
+      "BOE-A-2020-10194",
+      "title5",
+      "art-29",
+      "Artículo 29. Recursos económicos."
+    ],
+    [
+      "BOE-A-1995-16257",
+      "title2",
+      "art-9",
+      "Artículo 9. Transmisión de la explotación."
+    ],
+    [
+      "BOE-A-1995-16257",
+      "title2",
+      "art-10",
+      "Artículo 10. Explotación bajo una sola linde."
+    ],
+    [
+      "BOE-A-1995-16257",
+      "title2",
+      "art-11",
+      "Artículo 11. Transmisión parcial de explotaciones y de "
+    ],
+    [
+      "BOE-A-1995-16257",
+      "title2",
+      "art-20",
+      "Artículo 20. Beneficios fiscales especiales."
     ]
   ],
   "lugares": [
@@ -4823,6 +4865,12 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title1",
       "art-7",
       "Artículo 7. Dirección General de Consumo."
+    ],
+    [
+      "BOE-A-2022-23052",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y finalidad."
     ]
   ],
   "lugano": [
@@ -5085,6 +5133,12 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title6",
       "art-104",
       "Artículo 104. Tasas."
+    ],
+    [
+      "BOE-A-1987-28141",
+      "title2",
+      "art-4",
+      "Artículo 4. Presunciones de hechos imponibles."
     ]
   ],
   "lubricantes": [
@@ -5687,6 +5741,24 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title3",
       "art-14",
       "Artículo 14. Devolución de derechos de emisión."
+    ],
+    [
+      "BOE-A-2020-7432",
+      "title5",
+      "art-20",
+      "Artículo 20. Solicitud de la moratoria."
+    ],
+    [
+      "BOE-A-2020-6745",
+      "title3",
+      "art-18",
+      "Artículo 18. Modalidad de buceo recreativo en técnica d"
+    ],
+    [
+      "BOE-A-2002-4919",
+      "title1",
+      "art-10",
+      "Artículo 10. Zonas y períodos permitidos de navegación."
     ]
   ],
   "lucrativas": [
@@ -5827,6 +5899,30 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title2",
       "art-15",
       "Artículo 15. Tasa por estudios, informes o inspecciones"
+    ],
+    [
+      "BOE-A-1987-28141",
+      "title3",
+      "art-5",
+      "Artículo 5. Sujetos pasivos."
+    ],
+    [
+      "BOE-A-1987-28141",
+      "title4",
+      "art-9",
+      "Artículo 9. Base imponible."
+    ],
+    [
+      "BOE-A-1987-28141",
+      "title4",
+      "art-16",
+      "Artículo 16. Cargas deducibles."
+    ],
+    [
+      "BOE-A-1987-28141",
+      "title8",
+      "art-24",
+      "Artículo 24. Devengo."
     ]
   ],
   "luminica": [
@@ -6151,6 +6247,12 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title5",
       "art-26",
       "Artículo 26. Obligación de las aeronaves en el agua de "
+    ],
+    [
+      "BOE-A-2020-6745",
+      "title2",
+      "art-15",
+      "Artículo 15. Embarcación de apoyo a buceadores."
     ]
   ],
   "lucernarios": [
@@ -6449,6 +6551,12 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title1",
       "articulo-primero-modificacion-del-reglamento-electrotecnico-",
       "Artículo primero. Modificación del Reglamento electroté"
+    ],
+    [
+      "BOE-A-2024-23271",
+      "title1",
+      "art-8",
+      "Artículo 8. Uniformidad, acreditación y vehículos."
     ]
   ],
   "ludicos": [

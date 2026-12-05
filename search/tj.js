@@ -25,6 +25,12 @@ window.BOE_SEARCH_SHARDS["tj"] = {
       "title1",
       "art-12",
       "Artículo 12. De la Seguridad Social."
+    ],
+    [
+      "BOE-A-2020-17339",
+      "title1",
+      "art-12",
+      "Artículo 12. De la Seguridad Social."
     ]
   ]
 };

@@ -3575,6 +3575,24 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title1",
       "art-2",
       "Artículo 2. Modificación de la Ley 39/2003, de 17 de no"
+    ],
+    [
+      "BOE-A-2006-20369",
+      "title2",
+      "art-6",
+      "Artículo 6. El Consejero de Interior."
+    ],
+    [
+      "BOE-A-2020-10194",
+      "title4",
+      "art-17",
+      "Artículo 17. Decano."
+    ],
+    [
+      "BOE-A-1975-9248",
+      "title1",
+      "articulo-quinto",
+      "Artículo quinto."
     ]
   ],
   "oscilaciones": [
@@ -3909,6 +3927,12 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title6",
       "art-150",
       "Artículo 150. Disposiciones comunes a los sistemas comu"
+    ],
+    [
+      "BOE-A-2024-23271",
+      "title1",
+      "art-5",
+      "Artículo 5. Facultades."
     ]
   ],
   "ostentada": [
@@ -3977,6 +4001,12 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title1",
       "art-13",
       "Artículo 13. La Comisión Delegada para la Investigación"
+    ],
+    [
+      "BOE-A-1987-14115",
+      "title2",
+      "art-27",
+      "Artículo 27."
     ]
   ],
   "ostenta": [
@@ -5301,6 +5331,24 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2013-12913",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-1991-628",
+      "title4",
+      "art-33",
+      "Artículo 33. Legitimación activa."
+    ],
+    [
+      "BOE-A-2024-814",
+      "title5",
+      "art-32",
+      "Artículo 32. Delegados y delegadas de clase."
     ]
   ],
   "ostentando": [
@@ -5555,6 +5603,18 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title5",
       "art-39",
       "Artículo 39. Forma de prestación."
+    ],
+    [
+      "BOE-A-1984-6194",
+      "title16",
+      "art-331",
+      "Art. 331."
+    ],
+    [
+      "BOE-A-2020-10194",
+      "title4",
+      "art-11",
+      "Artículo 11. Elección de los cargos."
     ]
   ],
   "ostentaria": [
@@ -5923,6 +5983,12 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title2",
       "art-4",
       "Artículo 4. Tribunales calificadores."
+    ],
+    [
+      "BOE-A-2025-21210",
+      "title1",
+      "art-3",
+      "Artículo 3. Requisitos de integración."
     ]
   ],
   "ostentaban": [

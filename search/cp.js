@@ -103,6 +103,12 @@ window.BOE_SEARCH_SHARDS["cp"] = {
       "title4",
       "art-65",
       "Artículo 65. Contratos reservados."
+    ],
+    [
+      "BOE-A-2011-13239",
+      "title7",
+      "art-68",
+      "Artículo 68. Obligaciones estadísticas respecto de los "
     ]
   ],
   "cpc": [
@@ -269,6 +275,14 @@ window.BOE_SEARCH_SHARDS["cp"] = {
       "title2",
       "art-4",
       "Artículo 4. Operación de ultraligeros."
+    ]
+  ],
+  "cpsi": [
+    [
+      "BOE-A-2021-4239",
+      "title1",
+      "art-6",
+      "Artículo 6. Cálculo de los precios de los términos de p"
     ]
   ]
 };

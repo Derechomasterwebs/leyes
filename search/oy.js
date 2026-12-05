@@ -199,6 +199,30 @@ window.BOE_SEARCH_SHARDS["oy"] = {
       "title7",
       "art-70",
       "Artículo 70. Ejecutoriedad."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title4",
+      "art-57",
+      "Artículo 57."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title5",
+      "art-102",
+      "Artículo 102."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title11",
+      "art-258",
+      "Artículo 258."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title13",
+      "art-275",
+      "Artículo 275."
     ]
   ],
   "oyente": [

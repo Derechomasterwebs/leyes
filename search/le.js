@@ -181,6 +181,18 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title2",
       "art-12",
       "Artículo 12. Obligaciones del personal."
+    ],
+    [
+      "BOE-A-2011-13239",
+      "title4",
+      "art-26",
+      "Artículo 26. Publicidad de las licitaciones."
+    ],
+    [
+      "BOE-A-2011-13239",
+      "title4",
+      "art-35",
+      "Artículo 35. Publicidad de la adjudicación y de la form"
     ]
   ],
   "lecho": [
@@ -321,6 +333,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2022-23052",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "les": [
@@ -2547,6 +2565,30 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title2",
       "art-3",
       "Artículo 3. Incumplimiento de la obligación de asegurar"
+    ],
+    [
+      "BOE-A-2007-20635",
+      "title4",
+      "art-27",
+      "Artículo 27. Atribuciones."
+    ],
+    [
+      "BOE-A-1987-14115",
+      "title2",
+      "art-25",
+      "Artículo 25."
+    ],
+    [
+      "BOE-A-1979-23945",
+      "title5",
+      "art-28",
+      "Artículo 28. Designación de los Peritos."
+    ],
+    [
+      "BOE-A-2024-23271",
+      "title1",
+      "art-5",
+      "Artículo 5. Facultades."
     ]
   ],
   "legales": [
@@ -11165,6 +11207,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "art-20",
       "Artículo 20. Reglas y condiciones para la colocación de"
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title11",
+      "art-252",
+      "Artículo 252."
     ]
   ],
   "legitimo": [
@@ -12959,6 +13007,24 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title2",
       "art-10",
       "Artículo 10. Consentimiento informado y protección de d"
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title11",
+      "art-252",
+      "Artículo 252."
+    ],
+    [
+      "BOE-A-1991-628",
+      "title2",
+      "art-8",
+      "Artículo 8. Prácticas agresivas."
+    ],
+    [
+      "BOE-A-2023-7417",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "lectivos": [
@@ -13081,6 +13147,18 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-2-2006-de-3-d",
       "Artículo único. Modificación de la Ley Orgánica 2/2006,"
+    ],
+    [
+      "BOE-A-2024-814",
+      "title4",
+      "art-19",
+      "Artículo 19. Jornada, horario, vacaciones, permiso por "
+    ],
+    [
+      "BOE-A-2024-814",
+      "title5",
+      "art-30",
+      "Artículo 30. Jornada, horario, vacaciones, permisos, li"
     ]
   ],
   "lectiva": [
@@ -13269,6 +13347,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title6",
       "art-47",
       "Artículo 47. Requisitos para la obtención de la beca y "
+    ],
+    [
+      "BOE-A-1995-16257",
+      "title2",
+      "art-4",
+      "Artículo 4. Explotaciones familiares y otras cuyos titu"
     ]
   ],
   "legitimada": [
@@ -13709,6 +13793,24 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title4",
       "art-69",
       "Artículo 69."
+    ],
+    [
+      "BOE-A-2017-3550",
+      "title6",
+      "art-77",
+      "Artículo 77. Contenido de la solicitud de inscripción d"
+    ],
+    [
+      "BOE-A-2018-12836",
+      "title7",
+      "art-28",
+      "Artículo 28. Coordinación en la aprobación y control de"
+    ],
+    [
+      "BOE-A-1991-628",
+      "title4",
+      "art-33",
+      "Artículo 33. Legitimación activa."
     ]
   ],
   "lesiona": [
@@ -13905,6 +14007,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title6",
       "art-147",
       "Artículo 147. Tratamiento de datos de salud en caso de "
+    ],
+    [
+      "BOE-A-2020-10194",
+      "title6",
+      "art-34",
+      "Artículo 34. Derechos."
     ]
   ],
   "legitimados": [
@@ -16805,6 +16913,18 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title2",
       "articulo-cuarenta-y-siete",
       "Artículo cuarenta y siete."
+    ],
+    [
+      "BOE-A-2007-20635",
+      "title4",
+      "art-32",
+      "Artículo 32. Administración Autonómica."
+    ],
+    [
+      "BOE-A-1987-14115",
+      "title2",
+      "art-28",
+      "Artículo 28."
     ]
   ],
   "legitimacion": [
@@ -18207,6 +18327,24 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title3",
       "art-12",
       "Artículo 12. Inicio del procedimiento."
+    ],
+    [
+      "BOE-A-1987-14115",
+      "title2",
+      "art-7",
+      "Artículo 7."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title5",
+      "art-103",
+      "Artículo 103."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title11",
+      "art-250",
+      "Artículo 250."
     ]
   ],
   "legitima": [
@@ -19013,6 +19151,60 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "articulo-sexto",
       "Artículo sexto."
+    ],
+    [
+      "BOE-A-2018-12699",
+      "title2",
+      "art-12",
+      "Artículo 12. Solicitudes de información accesible y que"
+    ],
+    [
+      "BOE-A-1987-28141",
+      "title4",
+      "art-14",
+      "Artículo 14. Gastos deducibles."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title3",
+      "art-14",
+      "Artículo 14."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title3",
+      "art-15",
+      "Artículo 15."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title4",
+      "art-43",
+      "Artículo 43."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title7",
+      "art-172",
+      "Artículo 172."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title11",
+      "art-255",
+      "Artículo 255."
+    ],
+    [
+      "BOE-A-1991-628",
+      "title2",
+      "art-4",
+      "Artículo 4. Cláusula general."
+    ],
+    [
+      "BOE-A-2025-25393",
+      "title1",
+      "art-5",
+      "Artículo 5. Subcontratación."
     ]
   ],
   "lealtad": [
@@ -19483,6 +19675,36 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "art-3",
       "Artículo 3. Principios rectores del CAPECC."
+    ],
+    [
+      "BOE-A-2007-20635",
+      "title5",
+      "art-43",
+      "Artículo 43. Organización territorial."
+    ],
+    [
+      "BOE-A-2007-20635",
+      "title5",
+      "art-48",
+      "Artículo 48. Principios."
+    ],
+    [
+      "BOE-A-2007-20635",
+      "title6",
+      "art-57",
+      "Artículo 57. Disposiciones generales."
+    ],
+    [
+      "BOE-A-2007-20635",
+      "title8",
+      "art-83",
+      "Artículo 83. Relaciones de la Hacienda de la Comunidad "
+    ],
+    [
+      "BOE-A-2013-12913",
+      "title1",
+      "art-3",
+      "Artículo 3. Actuación y relaciones entre Administracion"
     ]
   ],
   "legislativas": [
@@ -20675,6 +20897,24 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "art-1",
       "Artículo 1."
+    ],
+    [
+      "BOE-A-2007-20635",
+      "title6",
+      "art-59",
+      "Artículo 59. Comisión de Cooperación entre la Comunidad"
+    ],
+    [
+      "BOE-A-2013-12887",
+      "title2",
+      "art-7",
+      "Artículo 7. Información de relevancia jurídica."
+    ],
+    [
+      "BOE-A-2025-23372",
+      "title3",
+      "art-6",
+      "Artículo 6. Funciones."
     ]
   ],
   "legislador": [
@@ -22543,6 +22783,54 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title2",
       "art-15",
       "Artículo 15. Normas de gestión de créditos de gastos de"
+    ],
+    [
+      "BOE-A-1987-28141",
+      "title9",
+      "art-30",
+      "Artículo 30. Acumulación de donaciones y contratos y pa"
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title4",
+      "art-48",
+      "Artículo 48."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title4",
+      "art-49",
+      "Artículo 49."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title4",
+      "art-55",
+      "Artículo 55."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title4",
+      "art-56",
+      "Artículo 56."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title4",
+      "art-57",
+      "Artículo 57."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title5",
+      "art-98",
+      "Artículo 98."
+    ],
+    [
+      "BOE-A-2025-23372",
+      "title9",
+      "art-32",
+      "Artículo 32. Recursos económicos y su gestión."
     ]
   ],
   "lesivas": [
@@ -24675,6 +24963,24 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title2",
       "articulo-treinta-y-dos",
       "Artículo treinta y dos."
+    ],
+    [
+      "BOE-A-2007-20635",
+      "title4",
+      "art-26",
+      "Artículo 26. Elección y carácter."
+    ],
+    [
+      "BOE-A-2007-20635",
+      "title4",
+      "art-36",
+      "Artículo 36. Moción de censura."
+    ],
+    [
+      "BOE-A-2007-20635",
+      "title4",
+      "art-37",
+      "Artículo 37. Disolución anticipada de las Cortes."
     ]
   ],
   "legitimos": [
@@ -25797,6 +26103,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title3",
       "art-18",
       "Artículo 18. De las recomendaciones sobre seguridad."
+    ],
+    [
+      "BOE-A-2007-20635",
+      "title6",
+      "art-61",
+      "Artículo 61. Disposición general."
     ]
   ],
   "leve": [
@@ -27499,6 +27811,24 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "articulo-sexto",
       "Artículo sexto."
+    ],
+    [
+      "BOE-A-1987-16791",
+      "title8",
+      "art-116",
+      "Artículo 116"
+    ],
+    [
+      "BOE-A-2017-3550",
+      "title2",
+      "art-51",
+      "Artículo 51. Tramitación de las solicitudes de patentes"
+    ],
+    [
+      "BOE-A-2017-3550",
+      "title2",
+      "art-52",
+      "Artículo 52. Levantamiento de secreto."
     ]
   ],
   "legalizados": [
@@ -27763,6 +28093,24 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title6",
       "art-105",
       "Artículo 105. Recaudación en vía de apremio de las deud"
+    ],
+    [
+      "BOE-A-2017-3550",
+      "title2",
+      "art-51",
+      "Artículo 51. Tramitación de las solicitudes de patentes"
+    ],
+    [
+      "BOE-A-2017-3550",
+      "title2",
+      "art-53",
+      "Artículo 53. Régimen de las solicitudes de patentes o d"
+    ],
+    [
+      "BOE-A-2011-13239",
+      "title4",
+      "art-37",
+      "Artículo 37. Formalización del contrato."
     ]
   ],
   "levantarse": [
@@ -28015,6 +28363,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title7",
       "art-141",
       "Artículo 141."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title7",
+      "art-107",
+      "Artículo 107."
     ]
   ],
   "legitimado": [
@@ -28467,6 +28821,18 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title9",
       "art-134",
       "Artículo 134. Denuncia del hecho en el caso de valores "
+    ],
+    [
+      "BOE-A-2017-3550",
+      "title10",
+      "art-103",
+      "Artículo 103. Firmeza de la sentencia estimatoria y opc"
+    ],
+    [
+      "BOE-A-1991-628",
+      "title4",
+      "art-35",
+      "Artículo 35. Prescripción."
     ]
   ],
   "leyendas": [
@@ -33201,6 +33567,24 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "art-4",
       "Artículo 4. Fines."
+    ],
+    [
+      "BOE-A-1987-16791",
+      "title10",
+      "art-132",
+      "Artículo 132"
+    ],
+    [
+      "BOE-A-1987-16791",
+      "title10",
+      "art-133",
+      "Artículo 133"
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title3",
+      "art-15",
+      "Artículo 15."
     ]
   ],
   "lesionen": [
@@ -33753,6 +34137,60 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title3",
       "art-31",
       "Artículo 31. Exacción del impuesto."
+    ],
+    [
+      "BOE-A-1987-28141",
+      "title2",
+      "art-3",
+      "Artículo 3. Hecho imponible."
+    ],
+    [
+      "BOE-A-1987-28141",
+      "title9",
+      "art-28",
+      "Artículo 28. Repudiación y renuncia a la herencia."
+    ],
+    [
+      "BOE-A-1987-28141",
+      "title11",
+      "art-39",
+      "Artículo 39. Supuestos especiales de aplazamiento y fra"
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title4",
+      "art-47",
+      "Artículo 47."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title4",
+      "art-49",
+      "Artículo 49."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title4",
+      "art-53",
+      "Artículo 53."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title4",
+      "art-54",
+      "Artículo 54."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title5",
+      "art-87",
+      "Artículo 87."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title5",
+      "art-91",
+      "Artículo 91."
     ]
   ],
   "lectivo": [
@@ -33863,6 +34301,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-2-2006-de-3-d",
       "Artículo único. Modificación de la Ley Orgánica 2/2006,"
+    ],
+    [
+      "BOE-A-2024-814",
+      "title4",
+      "art-18",
+      "Artículo 18. Valoración del personal docente."
     ]
   ],
   "lesionan": [
@@ -34545,6 +34989,54 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title5",
       "art-92",
       "Artículo 92. Ámbito de aplicación, competencia, postula"
+    ],
+    [
+      "BOE-A-1987-28141",
+      "title2",
+      "art-4",
+      "Artículo 4. Presunciones de hechos imponibles."
+    ],
+    [
+      "BOE-A-1987-28141",
+      "title4",
+      "art-11",
+      "Artículo 11. Adición de bienes."
+    ],
+    [
+      "BOE-A-1987-28141",
+      "title4",
+      "art-13",
+      "Artículo 13. Deudas deducibles."
+    ],
+    [
+      "BOE-A-1987-28141",
+      "title9",
+      "art-27",
+      "Artículo 27. Partición y excesos de adjudicación."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title4",
+      "art-49",
+      "Artículo 49."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title4",
+      "art-51",
+      "Artículo 51."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title4",
+      "art-53",
+      "Artículo 53."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title5",
+      "art-88",
+      "Artículo 88."
     ]
   ],
   "leasing": [
@@ -34607,6 +35099,24 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title2",
       "art-27",
       "Artículo 27. Arrendamientos financieros."
+    ],
+    [
+      "BOE-A-2020-7432",
+      "title5",
+      "art-18",
+      "Artículo 18. Moratoria temporal en el pago del principa"
+    ],
+    [
+      "BOE-A-2020-7432",
+      "title5",
+      "art-19",
+      "Artículo 19. Definición de dificultades financieras."
+    ],
+    [
+      "BOE-A-2025-25393",
+      "title1",
+      "art-6",
+      "Artículo 6. Actuaciones objeto de subvención y gastos s"
     ]
   ],
   "lectivas": [
@@ -34837,6 +35347,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title3",
       "art-57",
       "Artículo 57. Formación permanente."
+    ],
+    [
+      "BOE-A-2020-17339",
+      "title2",
+      "art-13",
+      "Artículo 13. Módulo económico de distribución de fondos"
     ]
   ],
   "lechos": [
@@ -35727,6 +36243,468 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title7",
       "art-99",
       "Artículo 99. Fondo de Compensación Interterritorial."
+    ],
+    [
+      "BOE-A-2007-20635",
+      "title1",
+      "articulo-unico",
+      "Artículo único."
+    ],
+    [
+      "BOE-A-2007-20635",
+      "title2",
+      "art-1",
+      "Artículo 1. Disposiciones generales."
+    ],
+    [
+      "BOE-A-2007-20635",
+      "title2",
+      "art-2",
+      "Artículo 2. Ámbito territorial."
+    ],
+    [
+      "BOE-A-2007-20635",
+      "title2",
+      "art-3",
+      "Artículo 3. Sede."
+    ],
+    [
+      "BOE-A-2007-20635",
+      "title2",
+      "art-4",
+      "Artículo 4. Valores esenciales."
+    ],
+    [
+      "BOE-A-2007-20635",
+      "title2",
+      "art-5",
+      "Artículo 5. La lengua castellana y el resto del patrimo"
+    ],
+    [
+      "BOE-A-2007-20635",
+      "title2",
+      "art-6",
+      "Artículo 6. Símbolos de la Comunidad y fiesta oficial."
+    ],
+    [
+      "BOE-A-2007-20635",
+      "title3",
+      "art-7",
+      "Artículo 7. Ámbito personal."
+    ],
+    [
+      "BOE-A-2007-20635",
+      "title3",
+      "art-8",
+      "Artículo 8. Derechos y deberes de los ciudadanos de Cas"
+    ],
+    [
+      "BOE-A-2007-20635",
+      "title3",
+      "art-9",
+      "Artículo 9. Castellanos y leoneses en el exterior."
+    ],
+    [
+      "BOE-A-2007-20635",
+      "title3",
+      "art-10",
+      "Artículo 10. Derechos de los extranjeros."
+    ],
+    [
+      "BOE-A-2007-20635",
+      "title3",
+      "art-11",
+      "Artículo 11. Derechos de participación en los asuntos p"
+    ],
+    [
+      "BOE-A-2007-20635",
+      "title3",
+      "art-12",
+      "Artículo 12. Derecho a una buena Administración."
+    ],
+    [
+      "BOE-A-2007-20635",
+      "title3",
+      "art-13",
+      "Artículo 13. Derechos sociales."
+    ],
+    [
+      "BOE-A-2007-20635",
+      "title3",
+      "art-14",
+      "Artículo 14. Derecho a la no discriminación por razón d"
+    ],
+    [
+      "BOE-A-2007-20635",
+      "title3",
+      "art-15",
+      "Artículo 15. Deberes."
+    ],
+    [
+      "BOE-A-2007-20635",
+      "title3",
+      "art-16",
+      "Artículo 16. Principios rectores de las políticas públi"
+    ],
+    [
+      "BOE-A-2007-20635",
+      "title3",
+      "art-17",
+      "Artículo 17. Garantías normativas y judiciales."
+    ],
+    [
+      "BOE-A-2007-20635",
+      "title3",
+      "art-18",
+      "Artículo 18. El Procurador del Común."
+    ],
+    [
+      "BOE-A-2007-20635",
+      "title4",
+      "art-19",
+      "Artículo 19. Instituciones autonómicas."
+    ],
+    [
+      "BOE-A-2007-20635",
+      "title4",
+      "art-20",
+      "Artículo 20. Carácter."
+    ],
+    [
+      "BOE-A-2007-20635",
+      "title4",
+      "art-21",
+      "Artículo 21. Composición, elección y mandato."
+    ],
+    [
+      "BOE-A-2007-20635",
+      "title4",
+      "art-22",
+      "Artículo 22. Estatuto de los Procuradores."
+    ],
+    [
+      "BOE-A-2007-20635",
+      "title4",
+      "art-23",
+      "Artículo 23. Organización y funcionamiento."
+    ],
+    [
+      "BOE-A-2007-20635",
+      "title4",
+      "art-24",
+      "Artículo 24. Atribuciones."
+    ],
+    [
+      "BOE-A-2007-20635",
+      "title4",
+      "art-25",
+      "Artículo 25. Potestad legislativa."
+    ],
+    [
+      "BOE-A-2007-20635",
+      "title4",
+      "art-26",
+      "Artículo 26. Elección y carácter."
+    ],
+    [
+      "BOE-A-2007-20635",
+      "title4",
+      "art-27",
+      "Artículo 27. Atribuciones."
+    ],
+    [
+      "BOE-A-2007-20635",
+      "title4",
+      "art-28",
+      "Artículo 28. Carácter y composición."
+    ],
+    [
+      "BOE-A-2007-20635",
+      "title4",
+      "art-29",
+      "Artículo 29. Prerrogativas."
+    ],
+    [
+      "BOE-A-2007-20635",
+      "title4",
+      "art-30",
+      "Artículo 30. Atribuciones."
+    ],
+    [
+      "BOE-A-2007-20635",
+      "title4",
+      "art-31",
+      "Artículo 31. Cese."
+    ],
+    [
+      "BOE-A-2007-20635",
+      "title4",
+      "art-32",
+      "Artículo 32. Administración Autonómica."
+    ],
+    [
+      "BOE-A-2007-20635",
+      "title4",
+      "art-33",
+      "Artículo 33. Consejo Consultivo."
+    ],
+    [
+      "BOE-A-2007-20635",
+      "title4",
+      "art-34",
+      "Artículo 34. Responsabilidad política."
+    ],
+    [
+      "BOE-A-2007-20635",
+      "title4",
+      "art-35",
+      "Artículo 35. Cuestión de confianza."
+    ],
+    [
+      "BOE-A-2007-20635",
+      "title4",
+      "art-36",
+      "Artículo 36. Moción de censura."
+    ],
+    [
+      "BOE-A-2007-20635",
+      "title4",
+      "art-37",
+      "Artículo 37. Disolución anticipada de las Cortes."
+    ],
+    [
+      "BOE-A-2007-20635",
+      "title4",
+      "art-38",
+      "Artículo 38. Competencias en materia de Administración "
+    ],
+    [
+      "BOE-A-2007-20635",
+      "title4",
+      "art-39",
+      "Artículo 39. Ejercicio de la potestad jurisdiccional en"
+    ],
+    [
+      "BOE-A-2007-20635",
+      "title4",
+      "art-40",
+      "Artículo 40. El Tribunal Superior de Justicia de Castil"
+    ],
+    [
+      "BOE-A-2007-20635",
+      "title4",
+      "art-41",
+      "Artículo 41. Presidente del Tribunal Superior de Justic"
+    ],
+    [
+      "BOE-A-2007-20635",
+      "title4",
+      "art-42",
+      "Artículo 42. El Consejo de Justicia de Castilla y León."
+    ],
+    [
+      "BOE-A-2007-20635",
+      "title5",
+      "art-43",
+      "Artículo 43. Organización territorial."
+    ],
+    [
+      "BOE-A-2007-20635",
+      "title5",
+      "art-46",
+      "Artículo 46. La comarca."
+    ],
+    [
+      "BOE-A-2007-20635",
+      "title5",
+      "art-48",
+      "Artículo 48. Principios."
+    ],
+    [
+      "BOE-A-2007-20635",
+      "title5",
+      "art-49",
+      "Artículo 49. Regulación del gobierno y la administració"
+    ],
+    [
+      "BOE-A-2007-20635",
+      "title5",
+      "art-51",
+      "Artículo 51. Consejo de Cooperación Local de Castilla y"
+    ],
+    [
+      "BOE-A-2007-20635",
+      "title5",
+      "art-52",
+      "Artículo 52. Asociación de entidades locales."
+    ],
+    [
+      "BOE-A-2007-20635",
+      "title5",
+      "art-53",
+      "Artículo 53. Principios."
+    ],
+    [
+      "BOE-A-2007-20635",
+      "title5",
+      "art-54",
+      "Artículo 54. Tutela financiera de los entes locales."
+    ],
+    [
+      "BOE-A-2007-20635",
+      "title5",
+      "art-55",
+      "Artículo 55. Financiación de las entidades locales."
+    ],
+    [
+      "BOE-A-2007-20635",
+      "title6",
+      "art-57",
+      "Artículo 57. Disposiciones generales."
+    ],
+    [
+      "BOE-A-2007-20635",
+      "title6",
+      "art-58",
+      "Artículo 58. Relaciones de la Comunidad Autónoma con el"
+    ],
+    [
+      "BOE-A-2007-20635",
+      "title6",
+      "art-59",
+      "Artículo 59. Comisión de Cooperación entre la Comunidad"
+    ],
+    [
+      "BOE-A-2007-20635",
+      "title6",
+      "art-60",
+      "Artículo 60. Convenios y acuerdos de cooperación con ot"
+    ],
+    [
+      "BOE-A-2007-20635",
+      "title6",
+      "art-61",
+      "Artículo 61. Disposición general."
+    ],
+    [
+      "BOE-A-2007-20635",
+      "title6",
+      "art-62",
+      "Artículo 62. Participación en la formación y aplicación"
+    ],
+    [
+      "BOE-A-2007-20635",
+      "title6",
+      "art-63",
+      "Artículo 63. Participación en instituciones y órganos d"
+    ],
+    [
+      "BOE-A-2007-20635",
+      "title6",
+      "art-64",
+      "Artículo 64. Delegación Permanente de la Comunidad de C"
+    ],
+    [
+      "BOE-A-2007-20635",
+      "title6",
+      "art-65",
+      "Artículo 65. Acciones ante el Tribunal de Justicia de l"
+    ],
+    [
+      "BOE-A-2007-20635",
+      "title6",
+      "art-66",
+      "Artículo 66. Relaciones con las regiones europeas."
+    ],
+    [
+      "BOE-A-2007-20635",
+      "title6",
+      "art-67",
+      "Artículo 67. Medios de la acción exterior de la Comunid"
+    ],
+    [
+      "BOE-A-2007-20635",
+      "title6",
+      "art-68",
+      "Artículo 68. Tratados y convenios internacionales."
+    ],
+    [
+      "BOE-A-2007-20635",
+      "title7",
+      "art-69",
+      "Artículo 69. Disposición general."
+    ],
+    [
+      "BOE-A-2007-20635",
+      "title7",
+      "art-70",
+      "Artículo 70. Competencias exclusivas."
+    ],
+    [
+      "BOE-A-2007-20635",
+      "title7",
+      "art-71",
+      "Artículo 71. Competencias de desarrollo normativo y de "
+    ],
+    [
+      "BOE-A-2007-20635",
+      "title7",
+      "art-72",
+      "Artículo 72. Competencias sobre seguridad pública. Cuer"
+    ],
+    [
+      "BOE-A-2007-20635",
+      "title7",
+      "art-73",
+      "Artículo 73. Competencias sobre educación."
+    ],
+    [
+      "BOE-A-2007-20635",
+      "title7",
+      "art-74",
+      "Artículo 74. Competencias sobre sanidad."
+    ],
+    [
+      "BOE-A-2007-20635",
+      "title7",
+      "art-75",
+      "Artículo 75. Competencias sobre la Cuenca del Duero y l"
+    ],
+    [
+      "BOE-A-2007-20635",
+      "title7",
+      "art-76",
+      "Artículo 76. Competencias de ejecución."
+    ],
+    [
+      "BOE-A-2007-20635",
+      "title7",
+      "art-77",
+      "Artículo 77. Asunción de nuevas competencias."
+    ],
+    [
+      "BOE-A-2007-20635",
+      "title8",
+      "art-78",
+      "Artículo 78. Principios de política económica."
+    ],
+    [
+      "BOE-A-2007-20635",
+      "title8",
+      "art-79",
+      "Artículo 79. Sector público."
+    ],
+    [
+      "BOE-A-2007-20635",
+      "title8",
+      "art-80",
+      "Artículo 80. Instituciones de crédito y ahorro."
+    ],
+    [
+      "BOE-A-2007-20635",
+      "title8",
+      "art-81",
+      "Artículo 81. Consejo Económico y Social."
     ]
   ],
   "lesivos": [
@@ -36419,6 +37397,96 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title2",
       "art-15",
       "Artículo 15. Sucesores mortis causa."
+    ],
+    [
+      "BOE-A-1987-28141",
+      "title4",
+      "art-11",
+      "Artículo 11. Adición de bienes."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title4",
+      "art-42",
+      "Artículo 42."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title4",
+      "art-47",
+      "Artículo 47."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title4",
+      "art-48",
+      "Artículo 48."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title4",
+      "art-50",
+      "Artículo 50."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title4",
+      "art-51",
+      "Artículo 51."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title4",
+      "art-52",
+      "Artículo 52."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title4",
+      "art-53",
+      "Artículo 53."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title4",
+      "art-54",
+      "Artículo 54."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title4",
+      "art-56",
+      "Artículo 56."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title4",
+      "art-58",
+      "Artículo 58."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title5",
+      "art-87",
+      "Artículo 87."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title5",
+      "art-88",
+      "Artículo 88."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title5",
+      "art-89",
+      "Artículo 89."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title5",
+      "art-90",
+      "Artículo 90."
     ]
   ],
   "leidas": [
@@ -36653,6 +37721,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title2",
       "art-43",
       "Artículo 43. Información, comunicación y visibilidad. P"
+    ],
+    [
+      "BOE-A-2024-23271",
+      "title1",
+      "art-8",
+      "Artículo 8. Uniformidad, acreditación y vehículos."
     ]
   ],
   "ler": [
@@ -36821,6 +37895,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title9",
       "art-31",
       "Artículo 31. Duración."
+    ],
+    [
+      "BOE-A-2022-23052",
+      "title2",
+      "art-10",
+      "Artículo 10. Aplicación de estiércoles, productos ferti"
     ]
   ],
   "lenosas": [
@@ -36859,6 +37939,18 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "articulo-decimo-modificacion-de-la-ley-43-2002-de-20-de-novi",
       "Artículo décimo. Modificación de la Ley 43/2002, de 20 "
+    ],
+    [
+      "BOE-A-2022-23052",
+      "title2",
+      "art-13",
+      "Artículo 13. Estiércoles: valor agronómico y aplicación"
+    ],
+    [
+      "BOE-A-2022-23052",
+      "title2",
+      "art-15",
+      "Artículo 15. Aplicación de los residuos valorizables a "
     ]
   ],
   "legibles": [
@@ -37413,6 +38505,18 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title6",
       "art-55",
       "Artículo 55. Plazo máximo de resolución."
+    ],
+    [
+      "BOE-A-2020-5315",
+      "title1",
+      "art-3",
+      "Artículo 3. Fraccionamiento y aplazamiento de deudas en"
+    ],
+    [
+      "BOE-A-2017-3550",
+      "title5",
+      "art-68",
+      "Artículo 68. Régimen de plazos."
     ]
   ],
   "lejano": [
@@ -38285,6 +39389,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title2",
       "art-20",
       "Artículo 20."
+    ],
+    [
+      "BOE-A-1991-628",
+      "title4",
+      "art-32",
+      "Artículo 32. Acciones."
     ]
   ],
   "letristas": [
@@ -38483,6 +39593,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title8",
       "art-90",
       "Artículo 90."
+    ],
+    [
+      "BOE-A-2023-7417",
+      "title3",
+      "art-24",
+      "Artículo 24. Bienes y servicios deportivos, recreativos"
     ]
   ],
   "lema": [
@@ -39173,6 +40289,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "articulo-sexto",
       "Artículo sexto."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title3",
+      "art-40",
+      "Artículo 40."
     ]
   ],
   "legitimaban": [
@@ -39343,6 +40465,18 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title10",
       "art-124",
       "Artículo 124. Tipos de expedientes de autorización de o"
+    ],
+    [
+      "BOE-A-2022-23052",
+      "title2",
+      "art-9",
+      "Artículo 9. Apilamiento temporal de estiércoles, produc"
+    ],
+    [
+      "BOE-A-2022-23052",
+      "title2",
+      "art-13",
+      "Artículo 13. Estiércoles: valor agronómico y aplicación"
     ]
   ],
   "lera": [
@@ -39889,6 +41023,24 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title25",
       "art-841",
       "Artículo 841."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title3",
+      "art-15",
+      "Artículo 15."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title4",
+      "art-46",
+      "Artículo 46."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title5",
+      "art-98",
+      "Artículo 98."
     ]
   ],
   "legarse": [
@@ -39911,6 +41063,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title25",
       "art-1056",
       "Artículo 1056."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title3",
+      "art-15",
+      "Artículo 15."
     ]
   ],
   "legarla": [
@@ -40215,6 +41373,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title3",
       "art-47",
       "Artículo 47. Operaciones del Registro de origen."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title11",
+      "art-245",
+      "Artículo 245."
     ]
   ],
   "legalizaran": [
@@ -40489,6 +41653,70 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title4",
       "articulo-quince-relaciones-de-puestos-de-trabajo-de-la-admin",
       "Artículo quince. Relaciones de puestos de trabajo de la"
+    ]
+  ],
+  "leones": [
+    [
+      "BOE-A-2007-20635",
+      "title2",
+      "art-5",
+      "Artículo 5. La lengua castellana y el resto del patrimo"
+    ]
+  ],
+  "leoneses": [
+    [
+      "BOE-A-2007-20635",
+      "title3",
+      "art-8",
+      "Artículo 8. Derechos y deberes de los ciudadanos de Cas"
+    ],
+    [
+      "BOE-A-2007-20635",
+      "title3",
+      "art-9",
+      "Artículo 9. Castellanos y leoneses en el exterior."
+    ],
+    [
+      "BOE-A-2007-20635",
+      "title3",
+      "art-13",
+      "Artículo 13. Derechos sociales."
+    ],
+    [
+      "BOE-A-2007-20635",
+      "title3",
+      "art-16",
+      "Artículo 16. Principios rectores de las políticas públi"
+    ],
+    [
+      "BOE-A-2007-20635",
+      "title7",
+      "art-75",
+      "Artículo 75. Competencias sobre la Cuenca del Duero y l"
+    ]
+  ],
+  "leonesa": [
+    [
+      "BOE-A-2007-20635",
+      "title7",
+      "art-73",
+      "Artículo 73. Competencias sobre educación."
+    ]
+  ],
+  "lesionare": [
+    [
+      "BOE-A-1987-16791",
+      "title6",
+      "art-108",
+      "Artículo 108"
+    ]
+  ],
+  "legislati": [
+    [
+      "BOE-A-1985-8124",
+      "title2",
+      "art-7",
+      "Art. 7. Requisitos de acceso al subsidio."
     ]
   ]
 };

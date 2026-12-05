@@ -6063,6 +6063,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title1",
       "articulo-undecimo-modificacion-del-reglamento-de-instalacion",
       "Artículo undécimo. Modificación del Reglamento de insta"
+    ],
+    [
+      "BOE-A-2007-15820",
+      "title2",
+      "art-30",
+      "Artículo 30. Inspecciones iniciales."
     ]
   ],
   "garantizan": [
@@ -6467,6 +6473,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title1",
       "art-7",
       "Artículo 7. Compromiso con la calidad de las estadístic"
+    ],
+    [
+      "BOE-A-2007-15820",
+      "title2",
+      "art-18",
+      "Artículo 18. Condiciones de los equipos y materiales."
     ]
   ],
   "garantizara": [
@@ -10503,6 +10515,18 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title2",
       "art-14",
       "Artículo 14. Colaboración profesional."
+    ],
+    [
+      "BOE-A-2007-20635",
+      "title3",
+      "art-12",
+      "Artículo 12. Derecho a una buena Administración."
+    ],
+    [
+      "BOE-A-2007-20635",
+      "title3",
+      "art-16",
+      "Artículo 16. Principios rectores de las políticas públi"
     ]
   ],
   "garantizando": [
@@ -12891,6 +12915,36 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title8",
       "art-126",
       "Artículo 126. Minas de Almadén y Arrayanes."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title7",
+      "art-111",
+      "Artículo 111."
+    ],
+    [
+      "BOE-A-2022-23052",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación y criterios de identif"
+    ],
+    [
+      "BOE-A-1979-23945",
+      "title4",
+      "art-12",
+      "Artículo 12. Suscripción del Seguro."
+    ],
+    [
+      "BOE-A-2025-25393",
+      "title1",
+      "art-12",
+      "Artículo 12. Criterios aplicables a la territorializaci"
+    ],
+    [
+      "BOE-A-2025-25393",
+      "title1",
+      "art-13",
+      "Artículo 13. Deber de información."
     ]
   ],
   "ganado": [
@@ -14641,6 +14695,60 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title4",
       "art-30",
       "Artículo 30. Obligaciones y derechos de los productores"
+    ],
+    [
+      "BOE-A-1979-23945",
+      "title2",
+      "art-5",
+      "Artículo 5. Participación de los agricultores."
+    ],
+    [
+      "BOE-A-1979-23945",
+      "title4",
+      "art-11",
+      "Artículo 11. Voluntariedad del Seguro."
+    ],
+    [
+      "BOE-A-1979-23945",
+      "title4",
+      "art-12",
+      "Artículo 12. Suscripción del Seguro."
+    ],
+    [
+      "BOE-A-1979-23945",
+      "title7",
+      "art-39",
+      "Artículo 39. Creación de Mutualidades."
+    ],
+    [
+      "BOE-A-1979-23945",
+      "title9",
+      "art-49",
+      "Artículo 49. Misión y funciones."
+    ],
+    [
+      "BOE-A-1979-23945",
+      "title9",
+      "art-52",
+      "Artículo 52. Gobierno de la Entidad."
+    ],
+    [
+      "BOE-A-1979-23945",
+      "title10",
+      "art-56",
+      "Artículo 56. Distribución de la subvención."
+    ],
+    [
+      "BOE-A-1979-23945",
+      "title10",
+      "art-57",
+      "Artículo 57. Normas para la distribución."
+    ],
+    [
+      "BOE-A-1995-16257",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "garanticen": [
@@ -16193,6 +16301,18 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title6",
       "art-78",
       "Artículo 78. Tipos impositivos."
+    ],
+    [
+      "BOE-A-2007-20635",
+      "title3",
+      "art-16",
+      "Artículo 16. Principios rectores de las políticas públi"
+    ],
+    [
+      "BOE-A-1979-23945",
+      "title4",
+      "art-11",
+      "Artículo 11. Voluntariedad del Seguro."
     ]
   ],
   "garantiza": [
@@ -21639,6 +21759,18 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title4",
       "art-33",
       "Artículo 33. Modificación de la Ley 44/2002, de 22 de n"
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title7",
+      "art-115",
+      "Artículo 115."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title11",
+      "art-238",
+      "Artículo 238."
     ]
   ],
   "gas": [
@@ -23131,6 +23263,36 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title1",
       "articulo-sexto",
       "Artículo sexto."
+    ],
+    [
+      "BOE-A-1987-28141",
+      "title4",
+      "art-17",
+      "Artículo 17. Deudas deducibles."
+    ],
+    [
+      "BOE-A-2020-17339",
+      "title5",
+      "art-50",
+      "Artículo 50. Importe de los Avales del Estado."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title3",
+      "art-12",
+      "Artículo 12."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title7",
+      "art-153-bis",
+      "Artículo 153 bis."
+    ],
+    [
+      "BOE-A-2007-20272",
+      "title2",
+      "art-12",
+      "Artículo 12. Navegaciones de interés público garantizad"
     ]
   ],
   "garante": [
@@ -24025,6 +24187,18 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title6",
       "art-82",
       "Artículo 82. Impuesto sobre Hidrocarburos."
+    ],
+    [
+      "BOE-A-2020-17339",
+      "title7",
+      "art-92",
+      "Artículo 92. Cesión de la recaudación líquida por Impue"
+    ],
+    [
+      "BOE-A-2020-17339",
+      "title7",
+      "art-100",
+      "Artículo 100. Cesión de la recaudación líquida por Impu"
     ]
   ],
   "gasoleos": [
@@ -24327,6 +24501,18 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title6",
       "art-102",
       "Artículo 102. Impuestos Especiales."
+    ],
+    [
+      "BOE-A-2020-17339",
+      "title7",
+      "art-92",
+      "Artículo 92. Cesión de la recaudación líquida por Impue"
+    ],
+    [
+      "BOE-A-2020-17339",
+      "title7",
+      "art-100",
+      "Artículo 100. Cesión de la recaudación líquida por Impu"
     ]
   ],
   "garajes": [
@@ -25581,6 +25767,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title8",
       "art-91",
       "Artículo 91. Tipos impositivos reducidos."
+    ],
+    [
+      "BOE-A-2020-17339",
+      "title6",
+      "art-69",
+      "Artículo 69. Tipos impositivos reducidos."
     ]
   ],
   "galenicas": [
@@ -26131,6 +26323,24 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title7",
       "art-99",
       "Artículo 99. Fondo de Compensación Interterritorial."
+    ],
+    [
+      "BOE-A-1987-28141",
+      "title11",
+      "art-34",
+      "Artículo 34. Normas generales."
+    ],
+    [
+      "BOE-A-2020-17339",
+      "title7",
+      "art-118",
+      "Artículo 118. Fondos de Compensación Interterritorial."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title3",
+      "art-8",
+      "Artículo 8."
     ]
   ],
   "gallego": [
@@ -26387,6 +26597,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title2",
       "art-4",
       "Artículo 4. Reconocimiento general."
+    ],
+    [
+      "BOE-A-2007-20635",
+      "title2",
+      "art-5",
+      "Artículo 5. La lengua castellana y el resto del patrimo"
     ]
   ],
   "gallegos": [
@@ -26527,6 +26743,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title8",
       "articulo-veintinueve-situaciones-de-los-funcionarios",
       "Artículo veintinueve. Situaciones de los funcionarios."
+    ],
+    [
+      "BOE-A-2025-15653",
+      "title1",
+      "art-13",
+      "Artículo 13. Secretaría de Estado de Comunicación."
     ]
   ],
   "garantista": [
@@ -27345,6 +27567,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title7",
       "art-34",
       "Artículo 34. Responsabilidad patrimonial."
+    ],
+    [
+      "BOE-A-1985-8124",
+      "title2",
+      "art-7",
+      "Art. 7. Requisitos de acceso al subsidio."
     ]
   ],
   "gastronomia": [
@@ -27733,6 +27961,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title6",
       "art-321",
       "Artículo 321."
+    ],
+    [
+      "BOE-A-1995-16257",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "garantizarlo": [
@@ -29337,6 +29571,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title4",
       "art-108",
       "Art. 108. Emergencias."
+    ],
+    [
+      "BOE-A-2020-6745",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "gasoducto": [
@@ -29489,6 +29729,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title6",
       "art-31",
       "Artículo 31. Pagos parciales de la ayuda anual de la Un"
+    ],
+    [
+      "BOE-A-2018-12836",
+      "title6",
+      "art-24",
+      "Artículo 24. Solicitudes de ayuda."
     ]
   ],
   "gal": [
@@ -31093,6 +31339,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title5",
       "art-101",
       "Artículo 101. Modificación del texto refundido de la Le"
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title14",
+      "art-317",
+      "Artículo 317."
     ]
   ],
   "galleteria": [
@@ -31413,6 +31665,30 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto."
+    ]
+  ],
+  "ganen": [
+    [
+      "BOE-A-1989-18727",
+      "title2",
+      "art-12",
+      "Artículo 12."
+    ]
+  ],
+  "gajias": [
+    [
+      "BOE-A-2025-21210",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito subjetivo."
+    ]
+  ],
+  "ganara": [
+    [
+      "BOE-A-1991-628",
+      "title3",
+      "art-22",
+      "Artículo 22. Prácticas señuelo y prácticas promocionale"
     ]
   ]
 };

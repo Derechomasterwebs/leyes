@@ -499,6 +499,24 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title9",
       "art-57",
       "Artículo 57. Limitaciones a la constitución de servidum"
+    ],
+    [
+      "BOE-A-2018-12836",
+      "title4",
+      "art-11",
+      "Artículo 11. Financiación de retiradas y de operaciones"
+    ],
+    [
+      "BOE-A-2022-23052",
+      "title2",
+      "art-4",
+      "Artículo 4. Requisitos generales."
+    ],
+    [
+      "BOE-A-2022-23052",
+      "title2",
+      "art-10",
+      "Artículo 10. Aplicación de estiércoles, productos ferti"
     ]
   ],
   "hecha": [
@@ -4723,6 +4741,18 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title9",
       "art-35",
       "Artículo 35. Financiación."
+    ],
+    [
+      "BOE-A-1987-28141",
+      "title9",
+      "art-30",
+      "Artículo 30. Acumulación de donaciones y contratos y pa"
+    ],
+    [
+      "BOE-A-2025-23372",
+      "title9",
+      "art-32",
+      "Artículo 32. Recursos económicos y su gestión."
     ]
   ],
   "helipuertos": [
@@ -4923,6 +4953,18 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title2",
       "articulo-septimo",
       "Artículo séptimo."
+    ],
+    [
+      "BOE-A-2007-20635",
+      "title7",
+      "art-70",
+      "Artículo 70. Competencias exclusivas."
+    ],
+    [
+      "BOE-A-2007-20635",
+      "title7",
+      "art-76",
+      "Artículo 76. Competencias de ejecución."
     ]
   ],
   "hemerotecas": [
@@ -4997,6 +5039,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title4",
       "art-37-bis",
       "Artículo 37 bis. Obras huérfanas."
+    ],
+    [
+      "BOE-A-2007-20635",
+      "title7",
+      "art-70",
+      "Artículo 70. Competencias exclusivas."
     ]
   ],
   "herederos": [
@@ -7225,6 +7273,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title2",
       "art-9",
       "Artículo 9. Gestión de estiércoles en la explotación."
+    ],
+    [
+      "BOE-A-2020-6745",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "herencia": [
@@ -8901,6 +8955,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title6",
       "art-83",
       "Artículo 83. Reducción de las deducciones de la cuota e"
+    ],
+    [
+      "BOE-A-1987-28141",
+      "title4",
+      "art-13",
+      "Artículo 13. Deudas deducibles."
     ]
   ],
   "hepatitis": [
@@ -10093,6 +10153,72 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title5",
       "art-94",
       "Artículo 94. Competencia, legitimación y postulación."
+    ],
+    [
+      "BOE-A-1987-28141",
+      "title4",
+      "art-11",
+      "Artículo 11. Adición de bienes."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title3",
+      "art-14",
+      "Artículo 14."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title3",
+      "art-15",
+      "Artículo 15."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title3",
+      "art-20",
+      "Artículo 20."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title4",
+      "art-49",
+      "Artículo 49."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title4",
+      "art-50",
+      "Artículo 50."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title4",
+      "art-52",
+      "Artículo 52."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title4",
+      "art-53",
+      "Artículo 53."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title4",
+      "art-54",
+      "Artículo 54."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title5",
+      "art-89",
+      "Artículo 89."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title5",
+      "art-90",
+      "Artículo 90."
     ]
   ],
   "hereditarias": [
@@ -10137,6 +10263,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title29",
       "art-1459",
       "Artículo 1459."
+    ],
+    [
+      "BOE-A-1987-28141",
+      "title11",
+      "art-35",
+      "Artículo 35. Liquidaciones parciales a cuenta."
     ]
   ],
   "hereditaria": [
@@ -10253,6 +10385,48 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title2",
       "art-36",
       "Artículo 36."
+    ],
+    [
+      "BOE-A-1987-28141",
+      "title4",
+      "art-9",
+      "Artículo 9. Base imponible."
+    ],
+    [
+      "BOE-A-1987-28141",
+      "title4",
+      "art-15",
+      "Artículo 15. Ajuar doméstico."
+    ],
+    [
+      "BOE-A-1987-28141",
+      "title7",
+      "art-23-bis",
+      "Artículo 23 bis. Bonificación de la cuota en Ceuta y Me"
+    ],
+    [
+      "BOE-A-1987-28141",
+      "title11",
+      "art-35",
+      "Artículo 35. Liquidaciones parciales a cuenta."
+    ],
+    [
+      "BOE-A-1987-28141",
+      "title11",
+      "art-39",
+      "Artículo 39. Supuestos especiales de aplazamiento y fra"
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title3",
+      "art-14",
+      "Artículo 14."
+    ],
+    [
+      "BOE-A-1995-16257",
+      "title2",
+      "art-4",
+      "Artículo 4. Explotaciones familiares y otras cuyos titu"
     ]
   ],
   "hereditario": [
@@ -10417,6 +10591,54 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title5",
       "art-94",
       "Artículo 94. Competencia, legitimación y postulación."
+    ],
+    [
+      "BOE-A-1987-28141",
+      "title4",
+      "art-11",
+      "Artículo 11. Adición de bienes."
+    ],
+    [
+      "BOE-A-1987-28141",
+      "title4",
+      "art-13",
+      "Artículo 13. Deudas deducibles."
+    ],
+    [
+      "BOE-A-1987-28141",
+      "title4",
+      "art-14",
+      "Artículo 14. Gastos deducibles."
+    ],
+    [
+      "BOE-A-1987-28141",
+      "title9",
+      "art-27",
+      "Artículo 27. Partición y excesos de adjudicación."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title4",
+      "art-42",
+      "Artículo 42."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title4",
+      "art-46",
+      "Artículo 46."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title4",
+      "art-49",
+      "Artículo 49."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title4",
+      "art-57",
+      "Artículo 57."
     ]
   ],
   "heredera": [
@@ -10461,6 +10683,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title3",
       "art-17",
       "Artículo 17. Inscripción de las máquinas."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title3",
+      "art-38",
+      "Artículo 38."
     ]
   ],
   "helvetica": [
@@ -10595,6 +10823,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title6",
       "art-72",
       "Artículo 72. Impuesto sobre Actividades Económicas."
+    ],
+    [
+      "BOE-A-2022-23052",
+      "title2",
+      "art-4",
+      "Artículo 4. Requisitos generales."
     ]
   ],
   "hereditarios": [
@@ -10711,6 +10945,24 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title27",
       "art-1280",
       "Artículo 1280."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title3",
+      "art-15",
+      "Artículo 15."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title4",
+      "art-52",
+      "Artículo 52."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title4",
+      "art-53",
+      "Artículo 53."
     ]
   ],
   "hermanas": [
@@ -11329,6 +11581,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title1",
       "art-5",
       "Artículo 5. Propuesta de modificación de los límites."
+    ],
+    [
+      "BOE-A-2022-23052",
+      "title2",
+      "art-4",
+      "Artículo 4. Requisitos generales."
     ]
   ],
   "hermosura": [
@@ -11469,6 +11727,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title1",
       "art-2",
       "Artículo 2. Exclusiones."
+    ],
+    [
+      "BOE-A-1989-18727",
+      "title2",
+      "art-7",
+      "Artículo 7."
     ]
   ],
   "hemoterapia": [
@@ -11583,6 +11847,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title1",
       "art-3",
       "Artículo 3. Requisitos de las setas comercializadas."
+    ],
+    [
+      "BOE-A-1979-23945",
+      "title3",
+      "art-6",
+      "Artículo 6. Riesgos agrícolas."
     ]
   ],
   "hectogrado": [
@@ -11687,6 +11957,18 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title3",
       "art-29",
       "Artículo 29. Recompensas, cruces, medallas y pensiones "
+    ],
+    [
+      "BOE-A-1984-6194",
+      "title16",
+      "art-342",
+      "Art. 342."
+    ],
+    [
+      "BOE-A-2020-17339",
+      "title3",
+      "art-30",
+      "Artículo 30. Recompensas, cruces, medallas y pensiones "
     ]
   ],
   "henares": [
@@ -12135,6 +12417,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title2",
       "art-1-bis",
       "Artículo 1 bis. Definiciones."
+    ],
+    [
+      "BOE-A-2022-23052",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "herida": [
@@ -12237,6 +12525,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title3",
       "art-13",
       "Artículo 13. Aplicación del régimen de servidumbres aer"
+    ],
+    [
+      "BOE-A-2020-6745",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "herbaceos": [
@@ -12275,6 +12569,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title1",
       "art-5",
       "Artículo 5. Dirección General de Producciones y Mercado"
+    ],
+    [
+      "BOE-A-2022-23052",
+      "title2",
+      "art-15",
+      "Artículo 15. Aplicación de los residuos valorizables a "
     ]
   ],
   "hemicelulosa": [
@@ -12855,6 +13155,18 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title1",
       "art-3",
       "Artículo 3. Modificación de la Ley 29/1987, de 18 de di"
+    ],
+    [
+      "BOE-A-1987-28141",
+      "title7",
+      "art-22",
+      "Artículo 22. Cuota tributaria."
+    ],
+    [
+      "BOE-A-1987-28141",
+      "title9",
+      "art-26",
+      "Artículo 26. Usufructo y otras instituciones."
     ]
   ],
   "hermanamiento": [
@@ -13245,6 +13557,50 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title6",
       "art-104",
       "Artículo 104. Tasas."
+    ]
+  ],
+  "heliox": [
+    [
+      "BOE-A-2020-6745",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2020-6745",
+      "title3",
+      "art-31",
+      "Artículo 31. Profundidad máxima."
+    ],
+    [
+      "BOE-A-2020-6745",
+      "title3",
+      "art-36",
+      "Artículo 36. Profundidad máxima."
+    ],
+    [
+      "BOE-A-2020-6745",
+      "title3",
+      "art-37",
+      "Artículo 37. Tiempos máximos de exposición."
+    ],
+    [
+      "BOE-A-2020-6745",
+      "title3",
+      "art-40",
+      "Artículo 40. Requisitos y modo de utilización de la cam"
+    ],
+    [
+      "BOE-A-2020-6745",
+      "title3",
+      "art-41",
+      "Artículo 41. Profundidad máxima."
+    ],
+    [
+      "BOE-A-2020-6745",
+      "title3",
+      "art-42",
+      "Artículo 42. Tiempos máximos de exposición."
     ]
   ]
 };

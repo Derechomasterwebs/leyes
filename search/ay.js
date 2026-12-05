@@ -2809,6 +2809,24 @@ window.BOE_SEARCH_SHARDS["ay"] = {
       "title2",
       "art-14",
       "Artículo 14. Servicio de asistencia sanitaria."
+    ],
+    [
+      "BOE-A-2020-6745",
+      "title3",
+      "art-33",
+      "Artículo 33. Personal mínimo."
+    ],
+    [
+      "BOE-A-2020-6745",
+      "title3",
+      "art-43",
+      "Artículo 43. Personal mínimo."
+    ],
+    [
+      "BOE-A-2020-6745",
+      "title3",
+      "art-48",
+      "Artículo 48. Personal mínimo."
     ]
   ],
   "ayudar": [
@@ -3117,6 +3135,12 @@ window.BOE_SEARCH_SHARDS["ay"] = {
       "title4",
       "art-20",
       "Artículo 20. Objeto."
+    ],
+    [
+      "BOE-A-2025-15653",
+      "title1",
+      "art-4",
+      "Artículo 4. Dirección Adjunta del Gabinete del Presiden"
     ]
   ],
   "ayuntamiento": [
@@ -4261,6 +4285,12 @@ window.BOE_SEARCH_SHARDS["ay"] = {
       "title6",
       "art-72",
       "Artículo 72. Impuesto sobre Actividades Económicas."
+    ],
+    [
+      "BOE-A-2020-17339",
+      "title3",
+      "art-27",
+      "Artículo 27. Retribuciones de los miembros de las Carre"
     ]
   ],
   "ayudarse": [
@@ -4407,6 +4437,12 @@ window.BOE_SEARCH_SHARDS["ay"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title8",
+      "art-203",
+      "Artículo 203."
     ]
   ],
   "ayude": [
@@ -4493,6 +4529,12 @@ window.BOE_SEARCH_SHARDS["ay"] = {
       "title2",
       "art-4",
       "Artículo 4. Funciones."
+    ],
+    [
+      "BOE-A-1984-6194",
+      "title22",
+      "art-466",
+      "Art. 466."
     ]
   ],
   "ayudara": [
@@ -4529,6 +4571,12 @@ window.BOE_SEARCH_SHARDS["ay"] = {
       "title32",
       "art-451",
       "Artículo 451."
+    ],
+    [
+      "BOE-A-2018-12699",
+      "title3",
+      "art-16",
+      "Artículo 16. Unidad responsable de accesibilidad."
     ]
   ],
   "ayamonte": [

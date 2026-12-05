@@ -49,6 +49,12 @@ window.BOE_SEARCH_SHARDS["14"] = {
       "title5",
       "art-54",
       "Artículo 54. Fondo para la Promoción del Desarrollo (FO"
+    ],
+    [
+      "BOE-A-2020-17339",
+      "title5",
+      "art-53",
+      "Artículo 53. Fondo para la Promoción del Desarrollo (FO"
     ]
   ],
   "142a": [

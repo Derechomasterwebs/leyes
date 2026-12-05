@@ -1343,6 +1343,12 @@ window.BOE_SEARCH_SHARDS["is"] = {
       "title3",
       "art-8",
       "Artículo 8. Información a facilitar por los proveedores"
+    ],
+    [
+      "BOE-A-2007-15820",
+      "title2",
+      "art-5",
+      "Artículo 5. Remisión a normas."
     ]
   ],
   "isla": [
@@ -2785,6 +2791,12 @@ window.BOE_SEARCH_SHARDS["is"] = {
       "title4",
       "art-55",
       "Artículo 55. Ámbito de cobertura en MUFACE, MUGEJU e IS"
+    ],
+    [
+      "BOE-A-2020-17339",
+      "title8",
+      "art-120",
+      "Artículo 120. Cotización a derechos pasivos y a las Mut"
     ]
   ],
   "isciii": [
@@ -3471,6 +3483,14 @@ window.BOE_SEARCH_SHARDS["is"] = {
       "title2",
       "art-3",
       "Artículo 3. Ámbito de aplicación."
+    ]
+  ],
+  "isps": [
+    [
+      "BOE-A-2007-21917",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ]
 };

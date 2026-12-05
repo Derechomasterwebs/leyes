@@ -2117,6 +2117,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title1",
       "art-1",
       "Artículo 1. Extensión de los plazos de vencimiento y de"
+    ],
+    [
+      "BOE-A-2020-5315",
+      "title1",
+      "art-8",
+      "Artículo 8. Régimen excepcional de formalización de las"
     ]
   ],
   "uniformes": [
@@ -6781,6 +6787,42 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title1",
       "art-6",
       "Artículo 6. Del Presupuesto resumen de la Mutualidad Na"
+    ],
+    [
+      "BOE-A-2007-20635",
+      "title6",
+      "art-66",
+      "Artículo 66. Relaciones con las regiones europeas."
+    ],
+    [
+      "BOE-A-2020-17339",
+      "title1",
+      "art-6",
+      "Artículo 6. Presupuesto del Banco de España."
+    ],
+    [
+      "BOE-A-2020-17339",
+      "title6",
+      "art-75",
+      "Artículo 75. Tasa por reserva del dominio público radio"
+    ],
+    [
+      "BOE-A-2007-15820",
+      "title2",
+      "art-5",
+      "Artículo 5. Remisión a normas."
+    ],
+    [
+      "BOE-A-2007-15820",
+      "title2",
+      "art-9",
+      "Artículo 9. Términos y definiciones."
+    ],
+    [
+      "BOE-A-2023-7417",
+      "title2",
+      "art-14",
+      "Artículo 14. Información y comunicación."
     ]
   ],
   "unidades": [
@@ -13133,6 +13175,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title1",
       "articulo-quinto-modificacion-de-la-ley-58-2003-de-17-de-dici",
       "Artículo quinto. Modificación de la Ley 58/2003, de 17 "
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title14",
+      "art-313",
+      "Artículo 313."
     ]
   ],
   "unilateral": [
@@ -13531,6 +13579,24 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title3",
       "art-40",
       "Artículo 40. Requisitos para la modificación de retribu"
+    ],
+    [
+      "BOE-A-2020-17339",
+      "title3",
+      "art-32",
+      "Artículo 32. Determinación o modificación de retribucio"
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title7",
+      "art-141",
+      "Artículo 141."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title7",
+      "art-192",
+      "Artículo 192."
     ]
   ],
   "unilaterales": [
@@ -13723,6 +13789,24 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title2",
       "art-45",
       "Artículo 45."
+    ],
+    [
+      "BOE-A-1987-14115",
+      "title2",
+      "art-28",
+      "Artículo 28."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title4",
+      "art-61",
+      "Artículo 61."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title9",
+      "art-217",
+      "Artículo 217."
     ]
   ],
   "uniendose": [
@@ -14327,6 +14411,24 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title5",
       "art-42",
       "Artículo 42. Uniones de empresarios."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title3",
+      "art-9",
+      "Artículo 9."
+    ],
+    [
+      "BOE-A-2011-13239",
+      "title2",
+      "art-10",
+      "Artículo 10. Requisitos de capacidad de las empresas."
+    ],
+    [
+      "BOE-A-1995-5917",
+      "title2",
+      "art-5",
+      "Artículo 5. Declaraciones de alta."
     ]
   ],
   "unanimemente": [
@@ -14347,6 +14449,18 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title4",
       "art-11",
       "Artículo 11. Nombramiento de los miembros del Comité Co"
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title8",
+      "art-208",
+      "Artículo 208."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title8",
+      "art-209",
+      "Artículo 209."
     ]
   ],
   "uniprovinciales": [
@@ -14853,6 +14967,42 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title7",
       "art-113",
       "Artículo 113. Participación de las Comunidades Autónoma"
+    ],
+    [
+      "BOE-A-2020-17339",
+      "title7",
+      "art-88",
+      "Artículo 88. Régimen jurídico y saldos deudores."
+    ],
+    [
+      "BOE-A-2020-17339",
+      "title7",
+      "art-102",
+      "Artículo 102. Liquidación definitiva."
+    ],
+    [
+      "BOE-A-2020-17339",
+      "title7",
+      "art-103",
+      "Artículo 103. Determinación de las entregas a cuenta."
+    ],
+    [
+      "BOE-A-2020-17339",
+      "title7",
+      "art-104",
+      "Artículo 104. Liquidación definitiva."
+    ],
+    [
+      "BOE-A-2020-17339",
+      "title7",
+      "art-110",
+      "Artículo 110. Anticipos a favor de los Ayuntamientos po"
+    ],
+    [
+      "BOE-A-1987-14115",
+      "title2",
+      "art-7",
+      "Artículo 7."
     ]
   ],
   "universalmente": [
@@ -14987,6 +15137,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title1",
       "art-13",
       "Artículo 13. Obligaciones de los prestadores de servici"
+    ],
+    [
+      "BOE-A-2023-7417",
+      "title4",
+      "art-31",
+      "Artículo 31. Promoción de códigos de conducta y buenas "
     ]
   ],
   "unanimidad": [
@@ -15963,6 +16119,54 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title1",
       "art-3",
       "Artículo 3. Dirección General de Derechos de la Infanci"
+    ],
+    [
+      "BOE-A-2025-26026",
+      "title2",
+      "art-4",
+      "Artículo 4. Actuaciones financiables con cargo al FES-C"
+    ],
+    [
+      "BOE-A-2025-26026",
+      "title2",
+      "art-8",
+      "Artículo 8. Actuaciones de reducción de emisiones."
+    ],
+    [
+      "BOE-A-2025-26026",
+      "title2",
+      "art-9",
+      "Artículo 9. Actuaciones de aumento de sumideros de carb"
+    ],
+    [
+      "BOE-A-2025-26026",
+      "title2",
+      "art-10",
+      "Artículo 10. Apoyo a proyectos emblemáticos para la des"
+    ],
+    [
+      "BOE-A-2025-26026",
+      "title2",
+      "art-11",
+      "Artículo 11. Adquisición de créditos de carbono derivad"
+    ],
+    [
+      "BOE-A-2025-26026",
+      "title2",
+      "art-12",
+      "Artículo 12. Adquisición de créditos de carbono interna"
+    ],
+    [
+      "BOE-A-2025-26026",
+      "title2",
+      "art-13",
+      "Artículo 13. Régimen jurídico aplicable a las operacion"
+    ],
+    [
+      "BOE-A-2022-23052",
+      "title2",
+      "art-12",
+      "Artículo 12. Productos fertilizantes nitrogenados."
     ]
   ],
   "undecima": [
@@ -16391,6 +16595,30 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title1",
       "art-2",
       "Artículo 2. Modificación de la Ley 39/2003, de 17 de no"
+    ],
+    [
+      "BOE-A-1974-1520",
+      "title1",
+      "articulo-octavo",
+      "Artículo octavo."
+    ],
+    [
+      "BOE-A-2020-17339",
+      "title6",
+      "art-62",
+      "Artículo 62. Límites de reducción en la base imponible "
+    ],
+    [
+      "BOE-A-1975-9248",
+      "title1",
+      "articulo-undecimo",
+      "Artículo undécimo."
+    ],
+    [
+      "BOE-A-1995-5917",
+      "title3",
+      "art-22",
+      "Artículo 22. Entidades que pueden solicitar la delegaci"
     ]
   ],
   "universalidad": [
@@ -16483,6 +16711,18 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title1",
       "art-4",
       "Artículo 4. Principios generales de la asistencia sanit"
+    ],
+    [
+      "BOE-A-2018-12699",
+      "title1",
+      "art-8",
+      "Artículo 8. Promoción, concienciación y formación."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title4",
+      "art-45",
+      "Artículo 45."
     ]
   ],
   "unificacion": [
@@ -17785,6 +18025,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title3",
       "art-31",
       "Artículo 31. Estrategia de internacionalización."
+    ],
+    [
+      "BOE-A-2007-20635",
+      "title6",
+      "art-67",
+      "Artículo 67. Medios de la acción exterior de la Comunid"
     ]
   ],
   "univocamente": [
@@ -18551,6 +18797,18 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title8",
       "art-44",
       "Artículo 44. Suministro."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title13",
+      "art-285",
+      "Artículo 285."
+    ],
+    [
+      "BOE-A-2022-23052",
+      "title2",
+      "art-14",
+      "Artículo 14. Residuos valorizables: valor agronómico y "
     ]
   ],
   "unitaria": [
@@ -18979,6 +19237,48 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title6",
       "art-71",
       "Artículo 71. Cánones ferroviarios."
+    ],
+    [
+      "BOE-A-2020-17339",
+      "title6",
+      "art-80",
+      "Artículo 80. Cánones ferroviarios."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title11",
+      "art-258",
+      "Artículo 258."
+    ],
+    [
+      "BOE-A-1995-16257",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-1995-16257",
+      "title2",
+      "art-4",
+      "Artículo 4. Explotaciones familiares y otras cuyos titu"
+    ],
+    [
+      "BOE-A-1995-16257",
+      "title2",
+      "art-5",
+      "Artículo 5. Explotaciones asociativas."
+    ],
+    [
+      "BOE-A-1995-16257",
+      "title2",
+      "art-10",
+      "Artículo 10. Explotación bajo una sola linde."
+    ],
+    [
+      "BOE-A-1995-16257",
+      "title2",
+      "art-17",
+      "Artículo 17. Primera instalación."
     ]
   ],
   "unida": [
@@ -19667,6 +19967,18 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title1",
       "articulo-sexto",
       "Artículo sexto."
+    ],
+    [
+      "BOE-A-2020-17339",
+      "title4",
+      "art-43",
+      "Artículo 43. Reconocimiento de los complementos por mín"
+    ],
+    [
+      "BOE-A-2020-6745",
+      "title3",
+      "art-35",
+      "Artículo 35. Campana húmeda."
     ]
   ],
   "unipersonales": [
@@ -20095,6 +20407,18 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title2",
       "art-11",
       "Artículo 11. Cuentas anuales del emprendedor individual"
+    ],
+    [
+      "BOE-A-2011-13239",
+      "title2",
+      "art-9",
+      "Artículo 9. Competencia para contratar."
+    ],
+    [
+      "BOE-A-2025-23372",
+      "title2",
+      "art-4",
+      "Artículo 4. Potestades administrativas y principios bás"
     ]
   ],
   "unspsc": [
@@ -21005,6 +21329,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title4",
       "art-37",
       "Artículo 37. Determinación inicial de las pensiones del"
+    ],
+    [
+      "BOE-A-1979-23945",
+      "title4",
+      "art-16",
+      "Artículo 16. Capital asegurado."
     ]
   ],
   "uniformidad": [
@@ -21223,6 +21553,36 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title7",
       "art-58",
       "Artículo 58. Infracciones del personal que desempeñe fu"
+    ],
+    [
+      "BOE-A-1984-6194",
+      "title16",
+      "art-319",
+      "Art. 319."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title3",
+      "art-18",
+      "Artículo 18."
+    ],
+    [
+      "BOE-A-2024-23271",
+      "title1",
+      "art-8",
+      "Artículo 8. Uniformidad, acreditación y vehículos."
+    ],
+    [
+      "BOE-A-2024-23271",
+      "title1",
+      "art-14",
+      "Artículo 14. De la igualdad de género."
+    ],
+    [
+      "BOE-A-2024-814",
+      "title5",
+      "art-27",
+      "Artículo 27. Deberes académicos del alumnado."
     ]
   ],
   "univoca": [
@@ -21464,6 +21824,18 @@ window.BOE_SEARCH_SHARDS["un"] = {
     ],
     [
       "BOE-A-1989-17832",
+      "title1",
+      "articulo-undecimo",
+      "Artículo undécimo."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title7",
+      "art-107",
+      "Artículo 107."
+    ],
+    [
+      "BOE-A-1975-9248",
       "title1",
       "articulo-undecimo",
       "Artículo undécimo."
@@ -21807,6 +22179,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title6",
       "art-72",
       "Artículo 72. Impuesto sobre Actividades Económicas."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title8",
+      "art-203",
+      "Artículo 203."
     ]
   ],
   "undecies": [
@@ -22205,6 +22583,18 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title2",
       "art-13",
       "Artículo 13. Módulo económico de distribución de fondos"
+    ],
+    [
+      "BOE-A-1999-4527",
+      "title2",
+      "art-6",
+      "Artículo 6. Prescripción, dispensación y control de fár"
+    ],
+    [
+      "BOE-A-1999-4527",
+      "title2",
+      "art-8",
+      "Articulo 8. Procedimiento de revisión de los botiquines"
     ]
   ],
   "unit": [
@@ -23001,6 +23391,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title2",
       "art-14",
       "Artículo 14. Autorización de los costes de personal doc"
+    ],
+    [
+      "BOE-A-2020-17339",
+      "title2",
+      "art-14",
+      "Artículo 14. Autorización de los costes de personal de "
     ]
   ],
   "universales": [
@@ -23835,6 +24231,66 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title5",
       "art-39",
       "Artículo 39. Forma de prestación."
+    ],
+    [
+      "BOE-A-1984-6194",
+      "title16",
+      "art-329",
+      "Art. 329."
+    ],
+    [
+      "BOE-A-1984-6194",
+      "title16",
+      "art-331",
+      "Art. 331."
+    ],
+    [
+      "BOE-A-1984-6194",
+      "title16",
+      "art-332",
+      "Art. 332."
+    ],
+    [
+      "BOE-A-1984-6194",
+      "title16",
+      "art-335",
+      "Art. 335."
+    ],
+    [
+      "BOE-A-1984-6194",
+      "title16",
+      "art-336",
+      "Art. 336."
+    ],
+    [
+      "BOE-A-1984-6194",
+      "title16",
+      "art-337",
+      "Art. 337."
+    ],
+    [
+      "BOE-A-1984-6194",
+      "title16",
+      "art-338",
+      "Art. 338."
+    ],
+    [
+      "BOE-A-1984-6194",
+      "title16",
+      "art-339",
+      "Art. 339."
+    ],
+    [
+      "BOE-A-2013-12887",
+      "title4",
+      "art-38",
+      "Artículo 38. Funciones."
+    ],
+    [
+      "BOE-A-2017-3550",
+      "title2",
+      "art-23",
+      "Artículo 23. Examen de oficio."
     ]
   ],
   "unan": [
@@ -24391,6 +24847,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title1",
       "articulo-sexto",
       "Artículo sexto."
+    ],
+    [
+      "BOE-A-2020-17339",
+      "title8",
+      "art-119",
+      "Artículo 119. Bases y tipos de cotización a la Segurida"
     ]
   ],
   "unificar": [
@@ -24893,6 +25355,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title1",
       "articulo-sexto",
       "Artículo sexto."
+    ],
+    [
+      "BOE-A-1989-18727",
+      "title2",
+      "art-13",
+      "Artículo 13."
     ]
   ],
   "unidos": [
@@ -25255,6 +25723,18 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title5",
       "art-78",
       "Artículo 78. Anticipos de Tesorería."
+    ],
+    [
+      "BOE-A-2020-17339",
+      "title7",
+      "art-109",
+      "Artículo 109. Otras compensaciones y subvenciones a las"
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title3",
+      "art-8",
+      "Artículo 8."
     ]
   ],
   "unificadas": [
@@ -25287,6 +25767,24 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-2-2006-de-3-d",
       "Artículo único. Modificación de la Ley Orgánica 2/2006,"
+    ],
+    [
+      "BOE-A-1975-9248",
+      "title1",
+      "articulo-octavo",
+      "Artículo octavo."
+    ],
+    [
+      "BOE-A-1975-9248",
+      "title1",
+      "articulo-decimo",
+      "Artículo décimo."
+    ],
+    [
+      "BOE-A-1975-9248",
+      "title1",
+      "articulo-undecimo",
+      "Artículo undécimo."
     ]
   ],
   "uniprovincial": [
@@ -25391,6 +25889,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title7",
       "art-109",
       "Artículo 109. Participación de las provincias, Comunida"
+    ],
+    [
+      "BOE-A-1995-5917",
+      "title2",
+      "art-3",
+      "Artículo 3. Exposición de la matrícula."
     ]
   ],
   "unicameral": [
@@ -25697,6 +26201,18 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title4",
       "art-44",
       "Artículo 44. Reconocimiento de los complementos por mín"
+    ],
+    [
+      "BOE-A-2020-17339",
+      "title4",
+      "art-42",
+      "Artículo 42. Reconocimiento de complementos por mínimos"
+    ],
+    [
+      "BOE-A-2020-17339",
+      "title4",
+      "art-43",
+      "Artículo 43. Reconocimiento de los complementos por mín"
     ]
   ],
   "unifican": [
@@ -26105,6 +26621,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title6",
       "art-71",
       "Artículo 71. Cánones ferroviarios."
+    ],
+    [
+      "BOE-A-2020-17339",
+      "title6",
+      "art-80",
+      "Artículo 80. Cánones ferroviarios."
     ]
   ],
   "unifilar": [
@@ -26237,6 +26759,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title1",
       "art-8",
       "Artículo 8. Presupuesto de los Consorcios de la Disposi"
+    ],
+    [
+      "BOE-A-2007-20635",
+      "title6",
+      "art-60",
+      "Artículo 60. Convenios y acuerdos de cooperación con ot"
     ]
   ],
   "unicliente": [
@@ -26335,6 +26863,18 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title6",
       "art-61",
       "Artículo 61. Funciones del Coordinador de Seguridad en "
+    ],
+    [
+      "BOE-A-2007-21917",
+      "title3",
+      "art-20-bis",
+      "Artículo 20 bis. Vigilancia a bordo de buques."
+    ],
+    [
+      "BOE-A-2024-23271",
+      "title1",
+      "art-8",
+      "Artículo 8. Uniformidad, acreditación y vehículos."
     ]
   ],
   "unirlos": [
@@ -26401,6 +26941,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title6",
       "art-67",
       "Artículo 67. Tasa por reserva del dominio público radio"
+    ],
+    [
+      "BOE-A-2020-17339",
+      "title6",
+      "art-75",
+      "Artículo 75. Tasa por reserva del dominio público radio"
     ]
   ],
   "unaime": [
@@ -26611,6 +27157,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title5",
       "art-118",
       "Artículo 118. Cascos y otros elementos de protección."
+    ],
+    [
+      "BOE-A-2022-23052",
+      "title2",
+      "art-12",
+      "Artículo 12. Productos fertilizantes nitrogenados."
     ]
   ],
   "uni": [
@@ -26757,6 +27309,22 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title5",
       "art-39",
       "Artículo 39. Forma de prestación."
+    ]
+  ],
+  "unado": [
+    [
+      "BOE-A-2007-20635",
+      "title2",
+      "art-6",
+      "Artículo 6. Símbolos de la Comunidad y fiesta oficial."
+    ]
+  ],
+  "uncion": [
+    [
+      "BOE-A-1984-6194",
+      "title22",
+      "art-466",
+      "Art. 466."
     ]
   ]
 };

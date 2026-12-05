@@ -1845,6 +1845,12 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title1",
       "art-8",
       "Artículo 8. Facultades de los miembros del CAPECC."
+    ],
+    [
+      "BOE-A-2020-10194",
+      "title4",
+      "art-25",
+      "Artículo 25. Convocatorias."
     ]
   ],
   "rubrica": [
@@ -3001,6 +3007,30 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title7",
       "art-66",
       "Artículo 66. Competencia sancionadora."
+    ],
+    [
+      "BOE-A-2007-20635",
+      "title3",
+      "art-16",
+      "Artículo 16. Principios rectores de las políticas públi"
+    ],
+    [
+      "BOE-A-2020-17339",
+      "title6",
+      "art-75",
+      "Artículo 75. Tasa por reserva del dominio público radio"
+    ],
+    [
+      "BOE-A-2024-23271",
+      "title1",
+      "art-4",
+      "Artículo 4. Funciones."
+    ],
+    [
+      "BOE-A-2025-25393",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto, finalidad y régimen jurídico aplica"
     ]
   ],
   "rustico": [
@@ -3367,6 +3397,12 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title3",
       "art-15",
       "Artículo 15."
+    ],
+    [
+      "BOE-A-1991-628",
+      "title2",
+      "art-16",
+      "Artículo 16. Discriminación y dependencia económica."
     ]
   ],
   "ruinosas": [
@@ -3671,6 +3707,48 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title1",
       "art-8",
       "Artículo 8. Competencias especificas en materia de modi"
+    ],
+    [
+      "BOE-A-1995-16257",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-1995-16257",
+      "title2",
+      "art-11",
+      "Artículo 11. Transmisión parcial de explotaciones y de "
+    ],
+    [
+      "BOE-A-1995-16257",
+      "title2",
+      "art-20",
+      "Artículo 20. Beneficios fiscales especiales."
+    ],
+    [
+      "BOE-A-1995-16257",
+      "title3",
+      "art-23",
+      "Artículo 23. Determinación."
+    ],
+    [
+      "BOE-A-1995-16257",
+      "title3",
+      "art-24",
+      "Artículo 24. Indivisión."
+    ],
+    [
+      "BOE-A-1995-16257",
+      "title3",
+      "art-26",
+      "Artículo 26. Inscripción de fincas rústicas."
+    ],
+    [
+      "BOE-A-1995-16257",
+      "title3",
+      "art-27",
+      "Artículo 27. Retracto."
     ]
   ],
   "rusticos": [
@@ -4039,6 +4117,24 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title7",
       "art-83",
       "Artículo 83. Participación de los municipios en los tri"
+    ],
+    [
+      "BOE-A-2020-17339",
+      "title7",
+      "art-95",
+      "Artículo 95. Participación de los municipios en los tri"
+    ],
+    [
+      "BOE-A-1995-16257",
+      "title3",
+      "art-25",
+      "Artículo 25. Excepciones."
+    ],
+    [
+      "BOE-A-1995-16257",
+      "title4",
+      "art-29",
+      "Artículo 29. Incentivos a los arrendamientos de mayor d"
     ]
   ],
   "ruedas": [
@@ -4431,6 +4527,12 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title6",
       "art-81",
       "Artículo 81. Impuestos especiales sobre determinados me"
+    ],
+    [
+      "BOE-A-2023-7417",
+      "title3",
+      "art-17",
+      "Artículo 17. Comercio minorista."
     ]
   ],
   "rubi": [
@@ -4561,6 +4663,18 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title17",
       "art-277",
       "Artículo 277."
+    ],
+    [
+      "BOE-A-1984-6194",
+      "title22",
+      "art-466",
+      "Art. 466."
+    ],
+    [
+      "BOE-A-1979-23945",
+      "title5",
+      "art-28",
+      "Artículo 28. Designación de los Peritos."
     ]
   ],
   "rubricado": [
@@ -4871,6 +4985,18 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2013-12913",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2007-15820",
+      "title2",
+      "art-11",
+      "Artículo 11. Bienestar e higiene."
     ]
   ],
   "rumores": [
@@ -5043,6 +5169,30 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title5",
       "art-40",
       "Artículo 40. Servicios con armas de fuego."
+    ],
+    [
+      "BOE-A-1995-16257",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-1995-16257",
+      "title2",
+      "art-11",
+      "Artículo 11. Transmisión parcial de explotaciones y de "
+    ],
+    [
+      "BOE-A-1995-16257",
+      "title2",
+      "art-12",
+      "Artículo 12. Permutas de fincas rústicas."
+    ],
+    [
+      "BOE-A-1995-16257",
+      "title3",
+      "art-26",
+      "Artículo 26. Inscripción de fincas rústicas."
     ]
   ],
   "ruinas": [
@@ -5595,6 +5745,12 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title8",
       "art-199",
       "Artículo 199."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title11",
+      "art-257",
+      "Artículo 257."
     ]
   ],
   "rutinarias": [

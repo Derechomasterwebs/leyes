@@ -62,5 +62,21 @@ window.BOE_SEARCH_SHARDS["20"] = {
       "articulo-tercero-modificacion-de-las-normas-para-la-formulac",
       "Artículo tercero. Modificación de las Normas para la Fo"
     ]
+  ],
+  "2020m": [
+    [
+      "BOE-A-2020-17339",
+      "title7",
+      "art-86",
+      "Artículo 86. Determinación del Fondo Complementario de "
+    ]
+  ],
+  "2019m": [
+    [
+      "BOE-A-2020-17339",
+      "title7",
+      "art-87",
+      "Artículo 87. Determinación de la participación total en"
+    ]
   ]
 };

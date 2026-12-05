@@ -1743,6 +1743,48 @@ window.BOE_SEARCH_SHARDS["oi"] = {
       "title1",
       "articulo-sexto",
       "Artículo sexto."
+    ],
+    [
+      "BOE-A-2006-20369",
+      "title2",
+      "art-8",
+      "Artículo 8. Permanencia en el exterior y convocatorias."
+    ],
+    [
+      "BOE-A-2007-20635",
+      "title6",
+      "art-61",
+      "Artículo 61. Disposición general."
+    ],
+    [
+      "BOE-A-1987-16791",
+      "title3",
+      "art-37",
+      "Artículo 37"
+    ],
+    [
+      "BOE-A-1987-16791",
+      "title3",
+      "art-66",
+      "Artículo 66"
+    ],
+    [
+      "BOE-A-1987-16791",
+      "title9",
+      "art-123",
+      "Artículo 123"
+    ],
+    [
+      "BOE-A-1987-14115",
+      "title2",
+      "art-11",
+      "Artículo 11."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title12",
+      "art-266",
+      "Artículo 266."
     ]
   ],
   "oidos": [
@@ -2423,6 +2465,12 @@ window.BOE_SEARCH_SHARDS["oi"] = {
       "title1",
       "articulo-sexto",
       "Artículo sexto."
+    ],
+    [
+      "BOE-A-1987-14115",
+      "title2",
+      "art-9",
+      "Artículo 9."
     ]
   ],
   "oidas": [
@@ -3127,6 +3175,18 @@ window.BOE_SEARCH_SHARDS["oi"] = {
       "title1",
       "articulo-sexto",
       "Artículo sexto."
+    ],
+    [
+      "BOE-A-2020-17339",
+      "title8",
+      "art-119",
+      "Artículo 119. Bases y tipos de cotización a la Segurida"
+    ],
+    [
+      "BOE-A-1979-23945",
+      "title5",
+      "art-26",
+      "Artículo 26. Sistemas de peritación."
     ]
   ],
   "oicvm": [
@@ -3667,6 +3727,24 @@ window.BOE_SEARCH_SHARDS["oi"] = {
       "title6",
       "art-58",
       "Artículo 58. Procedimiento de autorización matrimonial."
+    ],
+    [
+      "BOE-A-2003-22715",
+      "title1",
+      "art-5",
+      "Artículo 5. De la representación y defensa procesal."
+    ],
+    [
+      "BOE-A-2003-22715",
+      "title1",
+      "art-11",
+      "Artículo 11. De la detención."
+    ],
+    [
+      "BOE-A-2017-3550",
+      "title6",
+      "art-85",
+      "Artículo 85. Solicitud para la obtención de una licenci"
     ]
   ],
   "oiran": [
@@ -3819,6 +3897,12 @@ window.BOE_SEARCH_SHARDS["oi"] = {
       "title8",
       "art-88",
       "Artículo 88. Participación y lealtad institucional."
+    ],
+    [
+      "BOE-A-1987-16791",
+      "title9",
+      "art-123",
+      "Artículo 123"
     ]
   ],
   "oirle": [
@@ -3957,6 +4041,22 @@ window.BOE_SEARCH_SHARDS["oi"] = {
       "title5",
       "art-80",
       "Artículo 80. Modificación de la Ley 16/1987, de 30 de j"
+    ]
+  ],
+  "oipc": [
+    [
+      "BOE-A-2006-20369",
+      "title1",
+      "art-4",
+      "Artículo 4. Funciones."
+    ]
+  ],
+  "oirlas": [
+    [
+      "BOE-A-1946-2453",
+      "title7",
+      "art-153",
+      "Artículo 153."
     ]
   ]
 };

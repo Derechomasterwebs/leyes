@@ -373,6 +373,12 @@ window.BOE_SEARCH_SHARDS["py"] = {
       "title5",
       "art-46",
       "Artículo 46. Reducción del plazo para la devolución o c"
+    ],
+    [
+      "BOE-A-2025-25393",
+      "title1",
+      "art-3",
+      "Artículo 3. Beneficiarios y requisitos."
     ]
   ],
   "pymes": [
@@ -663,6 +669,18 @@ window.BOE_SEARCH_SHARDS["py"] = {
       "title5",
       "art-39",
       "Artículo 39. Prevención de riesgos laborales en las PYM"
+    ],
+    [
+      "BOE-A-2020-17339",
+      "title1",
+      "art-2",
+      "Artículo 2.1 De la aprobación de los estados de gastos "
+    ],
+    [
+      "BOE-A-2013-12887",
+      "title2",
+      "art-8",
+      "Artículo 8. Información económica, presupuestaria y est"
     ]
   ],
   "pygmaeus": [

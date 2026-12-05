@@ -9837,6 +9837,54 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title4",
       "art-9",
       "Artículo 9. Modificación del texto refundido de la Ley "
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title7",
+      "art-137",
+      "Artículo 137."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title7",
+      "art-138",
+      "Artículo 138."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title7",
+      "art-139",
+      "Artículo 139."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title7",
+      "art-141",
+      "Artículo 141."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title7",
+      "art-145",
+      "Artículo 145."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title7",
+      "art-164",
+      "Artículo 164."
+    ],
+    [
+      "BOE-A-1995-16257",
+      "title2",
+      "art-12",
+      "Artículo 12. Permutas de fincas rústicas."
+    ],
+    [
+      "BOE-A-2025-23372",
+      "title9",
+      "art-32",
+      "Artículo 32. Recursos económicos y su gestión."
     ]
   ],
   "votacion": [
@@ -11329,6 +11377,36 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title1",
       "articulo-segundo",
       "Artículo segundo."
+    ],
+    [
+      "BOE-A-2020-10194",
+      "title4",
+      "art-26",
+      "Artículo 26. Votaciones."
+    ],
+    [
+      "BOE-A-2020-10194",
+      "title6",
+      "art-34",
+      "Artículo 34. Derechos."
+    ],
+    [
+      "BOE-A-2020-10194",
+      "title7",
+      "art-38",
+      "Artículo 38. Imposición de sanciones y tramitación del "
+    ],
+    [
+      "BOE-A-2024-814",
+      "title5",
+      "art-32",
+      "Artículo 32. Delegados y delegadas de clase."
+    ],
+    [
+      "BOE-A-2024-814",
+      "title5",
+      "art-33",
+      "Artículo 33. Junta de alumnos y alumnas."
     ]
   ],
   "voten": [
@@ -11585,6 +11663,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title7",
       "art-56",
       "Artículo 56. Clasificación y prescripción."
+    ],
+    [
+      "BOE-A-1987-16791",
+      "title10",
+      "art-130",
+      "Artículo 130"
     ]
   ],
   "votado": [
@@ -12147,6 +12231,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title2",
       "articulo-treinta-y-dos",
       "Artículo treinta y dos."
+    ],
+    [
+      "BOE-A-2007-20635",
+      "title4",
+      "art-35",
+      "Artículo 35. Cuestión de confianza."
     ]
   ],
   "votada": [
@@ -12943,6 +13033,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title6",
       "art-72",
       "Artículo 72. Formación, Investigación, desarrollo e inn"
+    ],
+    [
+      "BOE-A-2007-20635",
+      "title3",
+      "art-16",
+      "Artículo 16. Principios rectores de las políticas públi"
     ]
   ],
   "vocalias": [
@@ -13907,6 +14003,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title1",
       "art-2",
       "Artículo 2. Objetivos generales de las enseñanzas profe"
+    ],
+    [
+      "BOE-A-2011-13239",
+      "title4",
+      "art-25",
+      "Artículo 25. Anuncio de información previa."
     ]
   ],
   "vocacion": [
@@ -14315,6 +14417,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title6",
       "art-50",
       "Artículo 50. Tipología de derechos preferentes."
+    ],
+    [
+      "BOE-A-1979-23945",
+      "title4",
+      "art-11",
+      "Artículo 11. Voluntariedad del Seguro."
     ]
   ],
   "volado": [
@@ -14675,6 +14783,18 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title10",
       "art-143",
       "Artículo 143. Efectos de la admisión."
+    ],
+    [
+      "BOE-A-1984-6194",
+      "title16",
+      "art-326",
+      "Art. 326."
+    ],
+    [
+      "BOE-A-2020-6745",
+      "title2",
+      "art-15",
+      "Artículo 15. Embarcación de apoyo a buceadores."
     ]
   ],
   "voluntarios": [
@@ -15469,6 +15589,30 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title6",
       "art-56",
       "Artículo 56. Apellidos con elemento extranjero."
+    ],
+    [
+      "BOE-A-2007-15820",
+      "title2",
+      "art-18",
+      "Artículo 18. Condiciones de los equipos y materiales."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title12",
+      "art-264",
+      "Artículo 264."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title13",
+      "art-286",
+      "Artículo 286."
+    ],
+    [
+      "BOE-A-1985-8124",
+      "title4",
+      "art-15",
+      "Art. 15. Compatibilidades e incompatibilidades."
     ]
   ],
   "volante": [
@@ -16193,6 +16337,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title7",
       "art-164",
       "Artículo 164."
+    ],
+    [
+      "BOE-A-1987-14115",
+      "title2",
+      "art-27",
+      "Artículo 27."
     ]
   ],
   "volantes": [
@@ -17921,6 +18071,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title1",
       "art-3",
       "Artículo 3. Composición."
+    ],
+    [
+      "BOE-A-2025-23372",
+      "title4",
+      "art-9",
+      "Artículo 9. El Consejo Rector."
     ]
   ],
   "voluminosos": [
@@ -18485,6 +18641,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title6",
       "art-71",
       "Artículo 71. Cánones ferroviarios."
+    ],
+    [
+      "BOE-A-2020-17339",
+      "title6",
+      "art-80",
+      "Artículo 80. Cánones ferroviarios."
     ]
   ],
   "volverla": [
@@ -18941,6 +19103,14 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title1",
       "articulo-sexto",
       "Artículo sexto."
+    ]
+  ],
+  "volverlos": [
+    [
+      "BOE-A-1946-2453",
+      "title7",
+      "art-107",
+      "Artículo 107."
     ]
   ]
 };

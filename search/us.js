@@ -1961,6 +1961,24 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title2",
       "art-29",
       "Artículo 29. Disposición de bienes."
+    ],
+    [
+      "BOE-A-2020-5315",
+      "title1",
+      "art-4",
+      "Artículo 4. Autorización para el otorgamiento de avales"
+    ],
+    [
+      "BOE-A-1984-6194",
+      "title16",
+      "art-330",
+      "Art. 330."
+    ],
+    [
+      "BOE-A-1979-23945",
+      "title4",
+      "art-18",
+      "Artículo 18. Medidas preventivas y técnicas de cultivo "
     ]
   ],
   "uso": [
@@ -4565,6 +4583,24 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title1",
       "art-6",
       "Artículo 6. Actividades compatibles."
+    ],
+    [
+      "BOE-A-1984-6194",
+      "title16",
+      "art-337",
+      "Art. 337."
+    ],
+    [
+      "BOE-A-2017-3550",
+      "title12",
+      "art-114",
+      "Artículo 114. Delegación de la representación."
+    ],
+    [
+      "BOE-A-1991-628",
+      "title2",
+      "art-8",
+      "Artículo 8. Prácticas agresivas."
     ]
   ],
   "usadas": [
@@ -4735,6 +4771,18 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title6",
       "art-67",
       "Artículo 67. Tasa por reserva del dominio público radio"
+    ],
+    [
+      "BOE-A-2018-12699",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2020-17339",
+      "title6",
+      "art-75",
+      "Artículo 75. Tasa por reserva del dominio público radio"
     ]
   ],
   "usados": [
@@ -5361,6 +5409,12 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title3",
       "art-23",
       "Artículo 23. Régimen especial del criterio de caja."
+    ],
+    [
+      "BOE-A-2023-7417",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "usuario": [
@@ -6421,6 +6475,18 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title2",
       "art-23",
       "Artículo 23. Información a las personas que participen "
+    ],
+    [
+      "BOE-A-1984-6194",
+      "title16",
+      "art-332",
+      "Art. 332."
+    ],
+    [
+      "BOE-A-2002-4919",
+      "title1",
+      "art-2",
+      "Artículo 2. Modalidades de utilización."
     ]
   ],
   "usando": [
@@ -7223,6 +7289,60 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title1",
       "articulo-undecimo",
       "Artículo undécimo."
+    ],
+    [
+      "BOE-A-1987-28141",
+      "title4",
+      "art-11",
+      "Artículo 11. Adición de bienes."
+    ],
+    [
+      "BOE-A-1987-28141",
+      "title5",
+      "art-20",
+      "Artículo 20. Base liquidable."
+    ],
+    [
+      "BOE-A-1987-28141",
+      "title9",
+      "art-26",
+      "Artículo 26. Usufructo y otras instituciones."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title2",
+      "art-2",
+      "Artículo 2."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title7",
+      "art-107",
+      "Artículo 107."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title7",
+      "art-127",
+      "Artículo 127."
+    ],
+    [
+      "BOE-A-1995-16257",
+      "title2",
+      "art-9",
+      "Artículo 9. Transmisión de la explotación."
+    ],
+    [
+      "BOE-A-1995-16257",
+      "title2",
+      "art-11",
+      "Artículo 11. Transmisión parcial de explotaciones y de "
+    ],
+    [
+      "BOE-A-1995-16257",
+      "title2",
+      "art-20",
+      "Artículo 20. Beneficios fiscales especiales."
     ]
   ],
   "usualmente": [
@@ -7633,6 +7753,24 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title1",
       "art-1",
       "Artículo 1. Concesión de un suplemento de crédito en el"
+    ],
+    [
+      "BOE-A-2018-12699",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2023-7417",
+      "title2",
+      "art-14",
+      "Artículo 14. Información y comunicación."
+    ],
+    [
+      "BOE-A-2023-7417",
+      "title3",
+      "art-17",
+      "Artículo 17. Comercio minorista."
     ]
   ],
   "usen": [
@@ -7785,6 +7923,12 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title2",
       "art-2",
       "Artículo 2. De la obligación de asegurarse."
+    ],
+    [
+      "BOE-A-1991-628",
+      "title3",
+      "art-30",
+      "Artículo 30. Prácticas agresivas en relación con los me"
     ]
   ],
   "usufructuario": [
@@ -8261,6 +8405,24 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title3",
       "art-15",
       "Artículo 15. Daños en viviendas y enseres."
+    ],
+    [
+      "BOE-A-1987-28141",
+      "title9",
+      "art-26",
+      "Artículo 26. Usufructo y otras instituciones."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title3",
+      "art-15",
+      "Artículo 15."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title7",
+      "art-107",
+      "Artículo 107."
     ]
   ],
   "usufructos": [
@@ -8281,6 +8443,18 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title1",
       "art-3",
       "Artículo 3. Modificación de la Ley 29/1987, de 18 de di"
+    ],
+    [
+      "BOE-A-1987-28141",
+      "title9",
+      "art-26",
+      "Artículo 26. Usufructo y otras instituciones."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title7",
+      "art-108",
+      "Artículo 108."
     ]
   ],
   "usan": [
@@ -8779,6 +8953,12 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title3",
       "art-24",
       "Artículo 24. Solicitante."
+    ],
+    [
+      "BOE-A-2018-12699",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito objetivo de aplicación."
     ]
   ],
   "usa": [
@@ -9475,6 +9655,12 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title4",
       "art-66",
       "Artículo 66. Forma de la afectación."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title3",
+      "art-36",
+      "Artículo 36."
     ]
   ],
   "usuj": [
@@ -9509,6 +9695,12 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title19",
       "art-510",
       "Artículo 510."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title7",
+      "art-168",
+      "Artículo 168."
     ]
   ],
   "usufructuada": [
@@ -9693,6 +9885,20 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title1",
       "art-4",
       "Artículo 4. Aceites vegetales comestibles."
+    ]
+  ],
+  "usted": [
+    [
+      "BOE-A-1984-6194",
+      "title16",
+      "art-326",
+      "Art. 326."
+    ],
+    [
+      "BOE-A-1984-6194",
+      "title16",
+      "art-341",
+      "Art. 341."
     ]
   ]
 };

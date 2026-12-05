@@ -449,6 +449,12 @@ window.BOE_SEARCH_SHARDS["xx"] = {
       "title1",
       "articulo-cuarto-modificacion-del-real-decreto-1363-2018-de-2",
       "Artículo cuarto. Modificación del Real Decreto 1363/201"
+    ],
+    [
+      "BOE-A-2025-15653",
+      "title1",
+      "art-6",
+      "Artículo 6. Secretaría General de la Presidencia del Go"
     ]
   ]
 };

@@ -3153,6 +3153,18 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-2-2006-de-3-d",
       "Artículo único. Modificación de la Ley Orgánica 2/2006,"
+    ],
+    [
+      "BOE-A-2017-3550",
+      "title6",
+      "art-78",
+      "Artículo 78. Contenido de la solicitud de inscripción d"
+    ],
+    [
+      "BOE-A-2022-23052",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "agente": [
@@ -8847,6 +8859,18 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title6",
       "art-39",
       "Artículo 39. Composición."
+    ],
+    [
+      "BOE-A-2017-3550",
+      "title2",
+      "art-7",
+      "Artículo 7. Contenido y forma de las reivindicaciones."
+    ],
+    [
+      "BOE-A-1979-23945",
+      "title7",
+      "art-41",
+      "Artículo 41. Agrupación de Entidades aseguradoras."
     ]
   ],
   "agroalimentaria": [
@@ -9503,6 +9527,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "art-7",
       "Artículo 7. Centro Nacional de Referencia de bienestar "
+    ],
+    [
+      "BOE-A-2022-23052",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y finalidad."
     ]
   ],
   "agropecuaria": [
@@ -9987,6 +10017,24 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title2",
       "art-21",
       "Artículo 21. Modificación de las normas sobre gestión p"
+    ],
+    [
+      "BOE-A-2006-20369",
+      "title1",
+      "art-3",
+      "Artículo 3. Creación y supresión."
+    ],
+    [
+      "BOE-A-2006-20369",
+      "title2",
+      "art-7",
+      "Artículo 7. Los Agregados."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title7",
+      "art-107",
+      "Artículo 107."
     ]
   ],
   "agroalimentario": [
@@ -10229,6 +10277,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "art-11",
       "Artículo 11. Subsecretaría de Agricultura, Pesca y Alim"
+    ],
+    [
+      "BOE-A-2007-20635",
+      "title3",
+      "art-16",
+      "Artículo 16. Principios rectores de las políticas públi"
     ]
   ],
   "agrario": [
@@ -11005,6 +11059,132 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title9",
       "art-104",
       "Artículo 104. Bases y tipos de cotización a la Segurida"
+    ],
+    [
+      "BOE-A-2020-5315",
+      "title1",
+      "art-1",
+      "Artículo 1. Prórroga de vigencia de las medidas de flex"
+    ],
+    [
+      "BOE-A-2006-6248",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2022-23052",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y finalidad."
+    ],
+    [
+      "BOE-A-2022-23052",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación y criterios de identif"
+    ],
+    [
+      "BOE-A-2022-23052",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2022-23052",
+      "title2",
+      "art-4",
+      "Artículo 4. Requisitos generales."
+    ],
+    [
+      "BOE-A-2022-23052",
+      "title2",
+      "art-5",
+      "Artículo 5. Obligación de registrar las operaciones de "
+    ],
+    [
+      "BOE-A-2022-23052",
+      "title2",
+      "art-8",
+      "Artículo 8. Contenido máximo en metales pesados y otros"
+    ],
+    [
+      "BOE-A-2022-23052",
+      "title5",
+      "art-23",
+      "Artículo 23. Competencias."
+    ],
+    [
+      "BOE-A-1979-23945",
+      "title2",
+      "art-1-2",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-1979-23945",
+      "title2",
+      "art-2-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-1979-23945",
+      "title9",
+      "art-49",
+      "Artículo 49. Misión y funciones."
+    ],
+    [
+      "BOE-A-1995-16257",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-1995-16257",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-1995-16257",
+      "title2",
+      "art-4",
+      "Artículo 4. Explotaciones familiares y otras cuyos titu"
+    ],
+    [
+      "BOE-A-1995-16257",
+      "title2",
+      "art-5",
+      "Artículo 5. Explotaciones asociativas."
+    ],
+    [
+      "BOE-A-1995-16257",
+      "title2",
+      "art-12",
+      "Artículo 12. Permutas de fincas rústicas."
+    ],
+    [
+      "BOE-A-1995-16257",
+      "title2",
+      "art-17",
+      "Artículo 17. Primera instalación."
+    ],
+    [
+      "BOE-A-1995-16257",
+      "title2",
+      "art-19",
+      "Artículo 19. Concesión de las ayudas."
+    ],
+    [
+      "BOE-A-1995-16257",
+      "title2",
+      "art-20",
+      "Artículo 20. Beneficios fiscales especiales."
+    ],
+    [
+      "BOE-A-1995-16257",
+      "title3",
+      "art-25",
+      "Artículo 25. Excepciones."
     ]
   ],
   "agrarias": [
@@ -12425,6 +12605,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "art-7",
       "Artículo 7. Centro Nacional de Referencia de bienestar "
+    ],
+    [
+      "BOE-A-2007-20635",
+      "title7",
+      "art-70",
+      "Artículo 70. Competencias exclusivas."
     ]
   ],
   "agricola": [
@@ -13721,6 +13907,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title4",
       "art-52",
       "Artículo 52. Modificaciones del Texto Refundido de Clas"
+    ],
+    [
+      "BOE-A-2013-12913",
+      "title1",
+      "art-3",
+      "Artículo 3. Actuación y relaciones entre Administracion"
     ]
   ],
   "agrupen": [
@@ -14101,6 +14293,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "art-19",
       "Artículo 19. Rectificación de deficiencias e inmoviliza"
+    ],
+    [
+      "BOE-A-2018-12699",
+      "title3",
+      "art-20",
+      "Artículo 20. Red de Contactos de Accesibilidad Digital "
     ]
   ],
   "agoten": [
@@ -15325,6 +15523,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title4",
       "art-139",
       "Artículo 139. Procedimiento de autorización."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title14",
+      "art-317",
+      "Artículo 317."
     ]
   ],
   "agrupacion": [
@@ -16661,6 +16865,30 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title2",
       "art-25",
       "Artículo 25. Medidas extraordinarias en materia de prot"
+    ],
+    [
+      "BOE-A-2007-20635",
+      "title4",
+      "art-23",
+      "Artículo 23. Organización y funcionamiento."
+    ],
+    [
+      "BOE-A-2023-7417",
+      "title3",
+      "art-23",
+      "Artículo 23. Bienes y servicios de carácter cultural e "
+    ],
+    [
+      "BOE-A-1985-8124",
+      "title2",
+      "art-8",
+      "Art. 8. Duración y cuantía del subsidio."
+    ],
+    [
+      "BOE-A-1985-8124",
+      "title5",
+      "art-23",
+      "Art. 23. Normas de tramitación del subsidio por desempl"
     ]
   ],
   "agota": [
@@ -17385,6 +17613,36 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "art-6",
       "Artículo 6."
+    ],
+    [
+      "BOE-A-1989-18727",
+      "title2",
+      "art-20",
+      "Artículo 20."
+    ],
+    [
+      "BOE-A-1989-18727",
+      "title2",
+      "art-21",
+      "Artículo 21."
+    ],
+    [
+      "BOE-A-1979-23945",
+      "title7",
+      "art-38",
+      "Artículo 38. Entidades aseguradoras."
+    ],
+    [
+      "BOE-A-1979-23945",
+      "title7",
+      "art-41",
+      "Artículo 41. Agrupación de Entidades aseguradoras."
+    ],
+    [
+      "BOE-A-1979-23945",
+      "title8",
+      "art-44",
+      "Artículo 44. Dirección General de Seguros."
     ]
   ],
   "agregada": [
@@ -18041,6 +18299,18 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "art-10",
       "Artículo 10. Información sobre prestación ortoprotésica"
+    ],
+    [
+      "BOE-A-2020-10194",
+      "title4",
+      "art-13",
+      "Artículo 13. Cometidos de la Junta de Gobierno."
+    ],
+    [
+      "BOE-A-2021-4239",
+      "title1",
+      "art-7",
+      "Artículo 7. Aprobación y publicación de los precios de "
     ]
   ],
   "agrupando": [
@@ -18085,6 +18355,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title9",
       "art-88",
       "Artículo 88. El documento de seguridad."
+    ],
+    [
+      "BOE-A-1995-16257",
+      "title2",
+      "art-5",
+      "Artículo 5. Explotaciones asociativas."
     ]
   ],
   "agregado": [
@@ -18399,6 +18675,24 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title2",
       "art-8",
       "Artículo 8. Eficacia de la limitación de responsabilida"
+    ],
+    [
+      "BOE-A-2006-20369",
+      "title2",
+      "art-11",
+      "Artículo 11. Los asesores técnicos y el personal de apo"
+    ],
+    [
+      "BOE-A-1984-6194",
+      "title16",
+      "art-353",
+      "Art. 353."
+    ],
+    [
+      "BOE-A-1984-6194",
+      "title16",
+      "art-354",
+      "Art. 354."
     ]
   ],
   "agravamiento": [
@@ -18491,6 +18785,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title2",
       "art-105",
       "Artículo 105. Declaración y revisión de la gran invalid"
+    ],
+    [
+      "BOE-A-2007-21917",
+      "title3",
+      "art-11",
+      "Artículo 11. Plan de protección del puerto."
     ]
   ],
   "agrupados": [
@@ -18979,6 +19279,18 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "articulo-primero",
       "Artículo primero."
+    ],
+    [
+      "BOE-A-1995-5917",
+      "title2",
+      "art-2",
+      "Artículo 2. Formación de la matrícula."
+    ],
+    [
+      "BOE-A-2025-25393",
+      "title1",
+      "art-9",
+      "Artículo 9. Instrucción, resolución, justificación, con"
     ]
   ],
   "agiles": [
@@ -20905,6 +21217,36 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title3",
       "art-34",
       "Artículo 34. Gestión e inspección del impuesto."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title3",
+      "art-9",
+      "Artículo 9."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title3",
+      "art-10",
+      "Artículo 10."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title7",
+      "art-110",
+      "Artículo 110."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title8",
+      "art-201",
+      "Artículo 201."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title8",
+      "art-206",
+      "Artículo 206."
     ]
   ],
   "agropecuarios": [
@@ -22903,6 +23245,114 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title4",
       "art-10",
       "Artículo 10. Composición del Comité Consultivo del Comi"
+    ],
+    [
+      "BOE-A-2018-12836",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones y empleo de términos."
+    ],
+    [
+      "BOE-A-2022-23052",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y finalidad."
+    ],
+    [
+      "BOE-A-2022-23052",
+      "title3",
+      "art-18",
+      "Artículo 18. Registro general de fabricantes y otros ag"
+    ],
+    [
+      "BOE-A-2022-23052",
+      "title3",
+      "art-19",
+      "Artículo 19. Usuarios profesionales de productos fertil"
+    ],
+    [
+      "BOE-A-1979-23945",
+      "title2",
+      "art-2-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-1979-23945",
+      "title2",
+      "art-5",
+      "Artículo 5. Participación de los agricultores."
+    ],
+    [
+      "BOE-A-1979-23945",
+      "title4",
+      "art-11",
+      "Artículo 11. Voluntariedad del Seguro."
+    ],
+    [
+      "BOE-A-1979-23945",
+      "title4",
+      "art-12",
+      "Artículo 12. Suscripción del Seguro."
+    ],
+    [
+      "BOE-A-1979-23945",
+      "title4",
+      "art-14",
+      "Artículo 14. Pago de primas y entrada en vigor del Segu"
+    ],
+    [
+      "BOE-A-1979-23945",
+      "title5",
+      "art-26",
+      "Artículo 26. Sistemas de peritación."
+    ],
+    [
+      "BOE-A-1979-23945",
+      "title5",
+      "art-30",
+      "Artículo 30. Pago de las indemnizaciones."
+    ],
+    [
+      "BOE-A-1979-23945",
+      "title6",
+      "art-34",
+      "Artículo 34. Elaboración del Plan."
+    ],
+    [
+      "BOE-A-1979-23945",
+      "title7",
+      "art-39",
+      "Artículo 39. Creación de Mutualidades."
+    ],
+    [
+      "BOE-A-1979-23945",
+      "title8",
+      "art-44",
+      "Artículo 44. Dirección General de Seguros."
+    ],
+    [
+      "BOE-A-1979-23945",
+      "title9",
+      "art-49",
+      "Artículo 49. Misión y funciones."
+    ],
+    [
+      "BOE-A-1979-23945",
+      "title9",
+      "art-52",
+      "Artículo 52. Gobierno de la Entidad."
+    ],
+    [
+      "BOE-A-1979-23945",
+      "title10",
+      "art-56",
+      "Artículo 56. Distribución de la subvención."
+    ],
+    [
+      "BOE-A-1979-23945",
+      "title10",
+      "art-57",
+      "Artículo 57. Normas para la distribución."
     ]
   ],
   "agotadas": [
@@ -23163,6 +23613,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title4",
       "art-33",
       "Artículo 33. Escoltas privados."
+    ],
+    [
+      "BOE-A-2024-23271",
+      "title1",
+      "art-3",
+      "Artículo 3. Naturaleza jurídica."
     ]
   ],
   "agotaren": [
@@ -23517,6 +23973,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title4",
       "art-33",
       "Artículo 33. Escoltas privados."
+    ],
+    [
+      "BOE-A-2024-23271",
+      "title1",
+      "art-5",
+      "Artículo 5. Facultades."
     ]
   ],
   "agrupado": [
@@ -23573,6 +24035,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title4",
       "art-37",
       "Artículo 37. Determinación inicial de las pensiones del"
+    ],
+    [
+      "BOE-A-2020-17339",
+      "title4",
+      "art-36",
+      "Artículo 36. Determinación inicial de las pensiones del"
     ]
   ],
   "agotados": [
@@ -24925,6 +25393,24 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title3",
       "art-38",
       "Artículo 38. Cuantía de las ayudas."
+    ],
+    [
+      "BOE-A-1985-8124",
+      "title2",
+      "art-9",
+      "Art. 9. Nacimiento del derecho."
+    ],
+    [
+      "BOE-A-1985-8124",
+      "title4",
+      "art-16",
+      "Art. 16. Invalidez y desempleo."
+    ],
+    [
+      "BOE-A-1985-8124",
+      "title7",
+      "art-34-bis",
+      "Art. 34 bis. Compensaciones parciales de las prestacion"
     ]
   ],
   "agrarios": [
@@ -26519,6 +27005,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title5",
       "art-40",
       "Artículo 40. Becas convocadas sin número predeterminado"
+    ],
+    [
+      "BOE-A-1985-8124",
+      "title2",
+      "art-7",
+      "Art. 7. Requisitos de acceso al subsidio."
     ]
   ],
   "agricultora": [
@@ -27009,6 +27501,66 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title3",
       "art-38",
       "Artículo 38. Cuantía de las ayudas."
+    ],
+    [
+      "BOE-A-2022-23052",
+      "title2",
+      "art-14",
+      "Artículo 14. Residuos valorizables: valor agronómico y "
+    ],
+    [
+      "BOE-A-2022-23052",
+      "title2",
+      "art-17",
+      "Artículo 17. Agua de riego."
+    ],
+    [
+      "BOE-A-1979-23945",
+      "title4",
+      "art-11",
+      "Artículo 11. Voluntariedad del Seguro."
+    ],
+    [
+      "BOE-A-1995-16257",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-1995-16257",
+      "title2",
+      "art-4",
+      "Artículo 4. Explotaciones familiares y otras cuyos titu"
+    ],
+    [
+      "BOE-A-1995-16257",
+      "title2",
+      "art-5",
+      "Artículo 5. Explotaciones asociativas."
+    ],
+    [
+      "BOE-A-1995-16257",
+      "title2",
+      "art-17",
+      "Artículo 17. Primera instalación."
+    ],
+    [
+      "BOE-A-1995-16257",
+      "title2",
+      "art-18",
+      "Artículo 18. Acceso a la cotitularidad."
+    ],
+    [
+      "BOE-A-1995-16257",
+      "title2",
+      "art-19",
+      "Artículo 19. Concesión de las ayudas."
+    ],
+    [
+      "BOE-A-1995-16257",
+      "title2",
+      "art-20",
+      "Artículo 20. Beneficios fiscales especiales."
     ]
   ],
   "agroturismo": [
@@ -27020,6 +27572,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
     ],
     [
       "BOE-A-2013-10580",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-1995-16257",
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
@@ -27139,6 +27697,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title3",
       "art-10",
       "Artículo 10. Requisitos de forma e información resaltad"
+    ],
+    [
+      "BOE-A-1985-8124",
+      "title4",
+      "art-13",
+      "Art. 13. Reanudación del derecho."
     ]
   ],
   "agraviada": [
@@ -27887,6 +28451,18 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title5",
       "art-55",
       "Artículo 55. Tasa por la realización del ensayo de valo"
+    ],
+    [
+      "BOE-A-2022-23052",
+      "title2",
+      "art-13",
+      "Artículo 13. Estiércoles: valor agronómico y aplicación"
+    ],
+    [
+      "BOE-A-2022-23052",
+      "title2",
+      "art-14",
+      "Artículo 14. Residuos valorizables: valor agronómico y "
     ]
   ],
   "agronomicas": [
@@ -27999,6 +28575,24 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title2",
       "art-11",
       "Artículo 11. Las marcas de calidad."
+    ],
+    [
+      "BOE-A-2022-23052",
+      "title2",
+      "art-4",
+      "Artículo 4. Requisitos generales."
+    ],
+    [
+      "BOE-A-2022-23052",
+      "title2",
+      "art-13",
+      "Artículo 13. Estiércoles: valor agronómico y aplicación"
+    ],
+    [
+      "BOE-A-2022-23052",
+      "title6",
+      "art-27",
+      "Artículo 27. Modificación de los anexos."
     ]
   ],
   "agrupadoras": [
@@ -28421,6 +29015,24 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "art-13",
       "Artículo 13. Puntos de entrada nacionales."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title14",
+      "art-317",
+      "Artículo 317."
+    ],
+    [
+      "BOE-A-2007-20272",
+      "title1",
+      "art-3",
+      "Artículo 3. Requisitos generales de prestación de línea"
+    ],
+    [
+      "BOE-A-1985-8124",
+      "title7",
+      "art-32",
+      "Art. 32. Procedimiento para la exigencia de responsabil"
     ]
   ],
   "agotasen": [
@@ -28565,6 +29177,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title3",
       "art-17",
       "Artículo 17. Registro Estatal."
+    ],
+    [
+      "BOE-A-2018-12699",
+      "title3",
+      "art-20",
+      "Artículo 20. Red de Contactos de Accesibilidad Digital "
     ]
   ],
   "age": [
@@ -28755,6 +29373,18 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title6",
       "art-124",
       "Artículo 124. Mecanismo para el establecimiento de los "
+    ],
+    [
+      "BOE-A-1995-16257",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-1995-16257",
+      "title2",
+      "art-4",
+      "Artículo 4. Explotaciones familiares y otras cuyos titu"
     ]
   ],
   "agregara": [
@@ -28825,6 +29455,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title4",
       "art-7",
       "Artículo 7. Ramos de seguro con recargo obligatorio a f"
+    ],
+    [
+      "BOE-A-2022-23052",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "agotando": [
@@ -29293,6 +29929,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title3",
       "art-70",
       "Artículo 70. Cálculo del capital de solvencia obligator"
+    ],
+    [
+      "BOE-A-1987-14115",
+      "title2",
+      "art-6",
+      "Artículo 6."
     ]
   ],
   "agronomicos": [
@@ -29325,6 +29967,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title2",
       "art-10",
       "Artículo 10. Valor agronómico o de utilización."
+    ],
+    [
+      "BOE-A-2022-23052",
+      "title2",
+      "art-14",
+      "Artículo 14. Residuos valorizables: valor agronómico y "
     ]
   ],
   "aguantarse": [
@@ -29389,6 +30037,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title6",
       "art-71",
       "Artículo 71. Cánones ferroviarios."
+    ],
+    [
+      "BOE-A-2020-17339",
+      "title6",
+      "art-80",
+      "Artículo 80. Cánones ferroviarios."
     ]
   ],
   "agrupandolas": [
@@ -29445,6 +30099,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title8",
       "art-105",
       "Artículo 105. Bases y tipos de cotización a la Segurida"
+    ],
+    [
+      "BOE-A-2020-17339",
+      "title8",
+      "art-119",
+      "Artículo 119. Bases y tipos de cotización a la Segurida"
     ]
   ],
   "aglutina": [
@@ -29873,6 +30533,42 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title9",
       "art-47",
       "Artículo 47. Normas específicas para el diseño de puent"
+    ],
+    [
+      "BOE-A-1991-628",
+      "title2",
+      "art-8",
+      "Artículo 8. Prácticas agresivas."
+    ],
+    [
+      "BOE-A-1991-628",
+      "title3",
+      "art-22",
+      "Artículo 22. Prácticas señuelo y prácticas promocionale"
+    ],
+    [
+      "BOE-A-1991-628",
+      "title3",
+      "art-28",
+      "Artículo 28. Prácticas agresivas por coacción."
+    ],
+    [
+      "BOE-A-1991-628",
+      "title3",
+      "art-29",
+      "Artículo 29. Prácticas agresivas por acoso."
+    ],
+    [
+      "BOE-A-1991-628",
+      "title3",
+      "art-30",
+      "Artículo 30. Prácticas agresivas en relación con los me"
+    ],
+    [
+      "BOE-A-1991-628",
+      "title3",
+      "art-31",
+      "Artículo 31. Otras prácticas agresivas."
     ]
   ],
   "aglutine": [
@@ -30081,6 +30777,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "art-4",
       "Artículo 4. Juramento o promesa ante la Bandera de Espa"
+    ],
+    [
+      "BOE-A-1984-6194",
+      "title22",
+      "art-466",
+      "Art. 466."
     ]
   ],
   "agroindustria": [
@@ -30177,6 +30879,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "art-3",
       "Artículo 3. Dirección General de Desarrollo Rural, Inno"
+    ],
+    [
+      "BOE-A-2022-23052",
+      "title2",
+      "art-10",
+      "Artículo 10. Aplicación de estiércoles, productos ferti"
     ]
   ],
   "agravio": [
@@ -30253,6 +30961,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title2",
       "art-7",
       "Artículo 7. Número mínimo de miembros productores y de "
+    ],
+    [
+      "BOE-A-2018-12699",
+      "title3",
+      "art-20",
+      "Artículo 20. Red de Contactos de Accesibilidad Digital "
     ]
   ],
   "agrave": [
@@ -30725,6 +31439,26 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title5",
       "art-100",
       "Artículo 100. Secuelas agravatorias de estado previo."
+    ]
+  ],
+  "agresivo": [
+    [
+      "BOE-A-1991-628",
+      "title3",
+      "art-29",
+      "Artículo 29. Prácticas agresivas por acoso."
+    ],
+    [
+      "BOE-A-1991-628",
+      "title3",
+      "art-30",
+      "Artículo 30. Prácticas agresivas en relación con los me"
+    ],
+    [
+      "BOE-A-1991-628",
+      "title3",
+      "art-31",
+      "Artículo 31. Otras prácticas agresivas."
     ]
   ]
 };

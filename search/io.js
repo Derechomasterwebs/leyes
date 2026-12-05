@@ -515,6 +515,18 @@ window.BOE_SEARCH_SHARDS["io"] = {
       "title5",
       "articulo-veintiuno-promocion-profesional",
       "Artículo veintiuno. Promoción profesional."
+    ],
+    [
+      "BOE-A-1979-23945",
+      "title5",
+      "art-24",
+      "Artículo 24. Conservación del salvamento."
+    ],
+    [
+      "BOE-A-1979-23945",
+      "title5",
+      "art-29",
+      "Artículo 29. Cometido de los Peritos."
     ]
   ],
   "ionizante": [

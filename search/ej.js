@@ -3505,6 +3505,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title2",
       "art-3",
       "Artículo 3. Competencias."
+    ],
+    [
+      "BOE-A-2007-20635",
+      "title8",
+      "art-86",
+      "Artículo 86. Organización y competencias de la Hacienda"
     ]
   ],
   "ejercera": [
@@ -16025,6 +16031,18 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title6",
       "art-78",
       "Artículo 78. Tipos impositivos."
+    ],
+    [
+      "BOE-A-2020-5315",
+      "title1",
+      "art-4",
+      "Artículo 4. Autorización para el otorgamiento de avales"
+    ],
+    [
+      "BOE-A-2020-5315",
+      "title1",
+      "art-5",
+      "Artículo 5. Cobertura presupuestaria de las ejecuciones"
     ]
   ],
   "ejercido": [
@@ -20175,6 +20193,24 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title3",
       "art-24",
       "Artículo 24. Régimen especial de devengo del Impuesto G"
+    ],
+    [
+      "BOE-A-2020-17339",
+      "title8",
+      "art-119",
+      "Artículo 119. Bases y tipos de cotización a la Segurida"
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title8",
+      "art-210",
+      "Artículo 210."
+    ],
+    [
+      "BOE-A-2017-3550",
+      "title2",
+      "art-40",
+      "Artículo 40. Concurrencia de procedimiento judicial y d"
     ]
   ],
   "ejercitarse": [
@@ -21175,6 +21211,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title3",
       "art-29",
       "Artículo 29. Derecho de disposición."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title7",
+      "art-107",
+      "Artículo 107."
     ]
   ],
   "ejercerlos": [
@@ -21341,6 +21383,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title3",
       "art-81",
       "Artículo 81. Causas de la revocación."
+    ],
+    [
+      "BOE-A-2020-10194",
+      "title2",
+      "art-2",
+      "Artículo 2. Colegiación y ejercicio de la profesión."
     ]
   ],
   "ejecutarse": [
@@ -21823,6 +21871,48 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title1",
       "art-7",
       "Artículo 7. Principios generales."
+    ],
+    [
+      "BOE-A-2020-17339",
+      "title1",
+      "art-7",
+      "Artículo 7. Principios generales."
+    ],
+    [
+      "BOE-A-2007-15820",
+      "title2",
+      "art-10",
+      "Artículo 10. Exigencias técnicas de las instalaciones t"
+    ],
+    [
+      "BOE-A-2007-15820",
+      "title2",
+      "art-11",
+      "Artículo 11. Bienestar e higiene."
+    ],
+    [
+      "BOE-A-2007-15820",
+      "title2",
+      "art-12",
+      "Artículo 12. Eficiencia energética, energías renovables"
+    ],
+    [
+      "BOE-A-2007-15820",
+      "title2",
+      "art-13",
+      "Artículo 13. Seguridad."
+    ],
+    [
+      "BOE-A-2007-15820",
+      "title2",
+      "art-15",
+      "Artículo 15. Documentación técnica de diseño y dimensio"
+    ],
+    [
+      "BOE-A-2007-20272",
+      "title1",
+      "art-11",
+      "Artículo 11. Supervisión, control y régimen sancionador"
     ]
   ],
   "ejecutivos": [
@@ -22695,6 +22785,18 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title4",
       "art-11",
       "Artículo 11. Modificación de la Ley 36/2011, de 10 de o"
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title6",
+      "art-103-bis",
+      "Artículo 103 bis."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title7",
+      "art-153",
+      "Artículo 153."
     ]
   ],
   "ejercicios": [
@@ -24103,6 +24205,36 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title1",
       "articulo-sexto",
       "Artículo sexto."
+    ],
+    [
+      "BOE-A-1987-28141",
+      "title11",
+      "art-39",
+      "Artículo 39. Supuestos especiales de aplazamiento y fra"
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title3",
+      "art-19-bis",
+      "Artículo 19 bis."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title7",
+      "art-153",
+      "Artículo 153."
+    ],
+    [
+      "BOE-A-2020-6745",
+      "title2",
+      "art-10",
+      "Artículo 10. Obligaciones de las empresas de buceo prof"
+    ],
+    [
+      "BOE-A-1995-16257",
+      "title3",
+      "art-27",
+      "Artículo 27. Retracto."
     ]
   ],
   "ejemplo": [
@@ -24795,6 +24927,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title6",
       "art-67",
       "Artículo 67. Tasa por reserva del dominio público radio"
+    ],
+    [
+      "BOE-A-2020-17339",
+      "title6",
+      "art-75",
+      "Artículo 75. Tasa por reserva del dominio público radio"
     ]
   ],
   "ejemplares": [
@@ -26037,6 +26175,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title7",
       "art-70",
       "Artículo 70. Ejecutoriedad."
+    ],
+    [
+      "BOE-A-2007-20635",
+      "title4",
+      "art-32",
+      "Artículo 32. Administración Autonómica."
     ]
   ],
   "ejecutan": [
@@ -26809,6 +26953,18 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title7",
       "art-110",
       "Artículo 110. Asunción por los Ayuntamientos de la reca"
+    ],
+    [
+      "BOE-A-1991-628",
+      "title2",
+      "art-8",
+      "Artículo 8. Prácticas agresivas."
+    ],
+    [
+      "BOE-A-1991-628",
+      "title4",
+      "art-32",
+      "Artículo 32. Acciones."
     ]
   ],
   "ejecuten": [
@@ -27501,6 +27657,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title1",
       "art-7",
       "Artículo 7. Actividades excluidas."
+    ],
+    [
+      "BOE-A-2011-13239",
+      "title2",
+      "art-9",
+      "Artículo 9. Competencia para contratar."
     ]
   ],
   "ejecutado": [
@@ -29083,6 +29245,48 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title5",
       "art-43",
       "Artículo 43. Elevación de umbrales para la exigencia de"
+    ],
+    [
+      "BOE-A-2007-15820",
+      "title2",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2007-15820",
+      "title2",
+      "art-23",
+      "Artículo 23. Certificado de la instalación."
+    ],
+    [
+      "BOE-A-2007-15820",
+      "title2",
+      "art-24",
+      "Artículo 24. Puesta en servicio de la instalación."
+    ],
+    [
+      "BOE-A-2007-15820",
+      "title2",
+      "art-30",
+      "Artículo 30. Inspecciones iniciales."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title5",
+      "art-82",
+      "Artículo 82."
+    ],
+    [
+      "BOE-A-2011-13239",
+      "title6",
+      "art-61",
+      "Artículo 61. Principio general."
+    ],
+    [
+      "BOE-A-2025-25393",
+      "title1",
+      "art-10",
+      "Artículo 10. Reintegro, infracciones y sanciones."
     ]
   ],
   "ejecutara": [
@@ -29469,6 +29673,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title3",
       "art-48",
       "Artículo 48. Retribución del cargo."
+    ],
+    [
+      "BOE-A-2007-15820",
+      "title2",
+      "art-47",
+      "Artículo 47. Organización de la Comisión Asesora."
     ]
   ],
   "ejecutarla": [
@@ -30101,6 +30311,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title5",
       "art-48",
       "Artículo 48. Servicios de investigación privada."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title14",
+      "art-317",
+      "Artículo 317."
     ]
   ],
   "ejecutarlas": [
@@ -30741,6 +30957,18 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title3",
       "art-29",
       "Artículo 29."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title4",
+      "art-57",
+      "Artículo 57."
+    ],
+    [
+      "BOE-A-2018-12836",
+      "title6",
+      "art-27",
+      "Artículo 27. Programas operativos de organizaciones tra"
     ]
   ],
   "ejerciendolos": [
@@ -31255,6 +31483,24 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title3",
       "art-35",
       "Artículo 35. Contratación de personal laboral con cargo"
+    ],
+    [
+      "BOE-A-2020-17339",
+      "title3",
+      "art-33",
+      "Artículo 33. Contratación de personal laboral con cargo"
+    ],
+    [
+      "BOE-A-2013-12913",
+      "title1",
+      "art-7",
+      "Artículo 7. Ámbito de aplicación de la evaluación de im"
+    ],
+    [
+      "BOE-A-2013-12913",
+      "title1",
+      "art-9",
+      "Artículo 9. Obligaciones generales."
     ]
   ],
   "ejercitadas": [
@@ -31431,6 +31677,24 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title2",
       "art-14",
       "Artículo 14. Separación de actividades."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title8",
+      "art-203",
+      "Artículo 203."
+    ],
+    [
+      "BOE-A-1979-23945",
+      "title8",
+      "art-44",
+      "Artículo 44. Dirección General de Seguros."
+    ],
+    [
+      "BOE-A-1979-23945",
+      "title9",
+      "art-48",
+      "Artículo 48. Competencia de la Entidad Estatal de Segur"
     ]
   ],
   "ejercio": [
@@ -31741,6 +32005,36 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title10",
       "art-148",
       "Artículo 148. Acción de nulidad."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title3",
+      "art-40",
+      "Artículo 40."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title7",
+      "art-128",
+      "Artículo 128."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title7",
+      "art-153-bis",
+      "Artículo 153 bis."
+    ],
+    [
+      "BOE-A-1991-628",
+      "title4",
+      "art-33",
+      "Artículo 33. Legitimación activa."
+    ],
+    [
+      "BOE-A-1985-8124",
+      "title5",
+      "art-25",
+      "Art. 25. Normas de tramitación comunes a las distintas "
     ]
   ],
   "ejerciten": [
@@ -32145,6 +32439,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title8",
       "art-106",
       "Artículo 106. Bases y tipos de cotización a la Segurida"
+    ],
+    [
+      "BOE-A-2020-17339",
+      "title8",
+      "art-119",
+      "Artículo 119. Bases y tipos de cotización a la Segurida"
     ]
   ],
   "ejercerlo": [
@@ -32233,6 +32533,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title5",
       "art-16",
       "Artículo 16. Terminación del procedimiento."
+    ],
+    [
+      "BOE-A-2013-12913",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
     ]
   ],
   "ejecutoria": [
@@ -32343,6 +32649,48 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title4",
       "art-105",
       "Artículo 105."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title2",
+      "art-3",
+      "Artículo 3."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title4",
+      "art-42",
+      "Artículo 42."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title5",
+      "art-83",
+      "Artículo 83."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title14",
+      "art-304",
+      "Artículo 304."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title14",
+      "art-305",
+      "Artículo 305."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title14",
+      "art-307",
+      "Artículo 307."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title16",
+      "art-325",
+      "Artículo 325."
     ]
   ],
   "ejecutorias": [
@@ -32363,6 +32711,18 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title7",
       "art-143",
       "Artículo 143."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title2",
+      "art-4",
+      "Artículo 4."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title11",
+      "art-257",
+      "Artículo 257."
     ]
   ],
   "ejerciesen": [
@@ -32549,6 +32909,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title1",
       "art-12",
       "Artículo 12."
+    ],
+    [
+      "BOE-A-1987-16791",
+      "title3",
+      "art-64",
+      "Artículo 64"
     ]
   ],
   "ejercientes": [
@@ -32895,6 +33261,30 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title4",
       "art-48",
       "Artículo 48. Cuenta justificativa con informe de audito"
+    ],
+    [
+      "BOE-A-2017-3550",
+      "title12",
+      "art-111",
+      "Artículo 111. Inscripción de Sociedades Profesionales e"
+    ],
+    [
+      "BOE-A-2018-12836",
+      "title3",
+      "art-5",
+      "Artículo 5. Gestión."
+    ],
+    [
+      "BOE-A-2018-12836",
+      "title6",
+      "art-25",
+      "Artículo 25. Cuenta justificativa."
+    ],
+    [
+      "BOE-A-2025-25393",
+      "title1",
+      "art-9",
+      "Artículo 9. Instrucción, resolución, justificación, con"
     ]
   ],
   "ejercitando": [
@@ -32993,6 +33383,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title10",
       "art-148",
       "Artículo 148. Acción de nulidad."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title4",
+      "art-58",
+      "Artículo 58."
     ]
   ],
   "ejercitasen": [
@@ -33321,6 +33717,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title1",
       "art-3",
       "Artículo 3. Modificación de la Ley 29/1987, de 18 de di"
+    ],
+    [
+      "BOE-A-1987-28141",
+      "title10",
+      "art-32",
+      "Artículo 32. Deberes de las autoridades, funcionarios y"
     ]
   ],
   "ejecutoriamente": [
@@ -34181,6 +34583,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title55",
       "art-999",
       "Artículo 999."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title3",
+      "art-38",
+      "Artículo 38."
     ]
   ],
   "ejerciera": [
@@ -34263,6 +34671,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title7",
       "art-22",
       "Artículo 22. Enajenación de la finca arrendada. Derecho"
+    ],
+    [
+      "BOE-A-1987-28141",
+      "title7",
+      "art-23",
+      "Artículo 23. Deducción por doble imposición internacion"
     ]
   ],
   "ejercitandose": [
@@ -34675,6 +35089,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title2",
       "art-8",
       "Artículo 8. Protocolo de pruebas."
+    ],
+    [
+      "BOE-A-2017-3550",
+      "title2",
+      "art-3",
+      "Artículo 3. Contenido de la descripción."
     ]
   ],
   "ejercerian": [
@@ -34711,6 +35131,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title2",
       "art-12",
       "Artículo 12. Alcance y efectos de las recomendaciones d"
+    ],
+    [
+      "BOE-A-1975-9248",
+      "title1",
+      "articulo-quinto",
+      "Artículo quinto."
     ]
   ],
   "ejecutores": [
@@ -35521,6 +35947,60 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title6",
       "art-57",
       "Artículo 57. Modificación de la Ley 11/2010, de 28 de j"
+    ],
+    [
+      "BOE-A-1984-6194",
+      "title16",
+      "art-328",
+      "Art. 328."
+    ],
+    [
+      "BOE-A-1984-6194",
+      "title16",
+      "art-352",
+      "Art. 352."
+    ],
+    [
+      "BOE-A-1984-6194",
+      "title16",
+      "art-356",
+      "Art. 356."
+    ],
+    [
+      "BOE-A-1984-6194",
+      "title16",
+      "art-357",
+      "Art. 357."
+    ],
+    [
+      "BOE-A-1984-6194",
+      "title16",
+      "art-358",
+      "Art. 358."
+    ],
+    [
+      "BOE-A-1984-6194",
+      "title22",
+      "art-467",
+      "Art. 467."
+    ],
+    [
+      "BOE-A-1987-16791",
+      "title3",
+      "art-39",
+      "Artículo 39"
+    ],
+    [
+      "BOE-A-1987-16791",
+      "title3",
+      "art-49",
+      "Artículo 49"
+    ],
+    [
+      "BOE-A-2020-17339",
+      "title1",
+      "art-9",
+      "Artículo 9. Competencias específicas en materia de modi"
     ]
   ],
   "ejercieren": [
@@ -36371,6 +36851,126 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title1",
       "art-10",
       "Artículo 10."
+    ],
+    [
+      "BOE-A-1984-6194",
+      "title1",
+      "art-1",
+      "Art. 1."
+    ],
+    [
+      "BOE-A-1984-6194",
+      "title12",
+      "art-289",
+      "Art. 289."
+    ],
+    [
+      "BOE-A-1984-6194",
+      "title12",
+      "art-293",
+      "Art. 293."
+    ],
+    [
+      "BOE-A-1984-6194",
+      "title12",
+      "art-295",
+      "Art. 295."
+    ],
+    [
+      "BOE-A-1984-6194",
+      "title16",
+      "art-318",
+      "Art. 318."
+    ],
+    [
+      "BOE-A-1984-6194",
+      "title16",
+      "art-351",
+      "Art. 351."
+    ],
+    [
+      "BOE-A-1984-6194",
+      "title16",
+      "art-352",
+      "Art. 352."
+    ],
+    [
+      "BOE-A-1984-6194",
+      "title16",
+      "art-356",
+      "Art. 356."
+    ],
+    [
+      "BOE-A-1984-6194",
+      "title16",
+      "art-358",
+      "Art. 358."
+    ],
+    [
+      "BOE-A-1984-6194",
+      "title22",
+      "art-456",
+      "Art. 456."
+    ],
+    [
+      "BOE-A-1984-6194",
+      "title22",
+      "art-462",
+      "Art. 462."
+    ],
+    [
+      "BOE-A-1984-6194",
+      "title22",
+      "art-464",
+      "Art. 464."
+    ],
+    [
+      "BOE-A-1984-6194",
+      "title22",
+      "art-471",
+      "Art. 471."
+    ],
+    [
+      "BOE-A-1987-16791",
+      "title2",
+      "art-12",
+      "Artículo 12"
+    ],
+    [
+      "BOE-A-1987-16791",
+      "title3",
+      "art-23",
+      "Artículo 23"
+    ],
+    [
+      "BOE-A-1987-16791",
+      "title3",
+      "art-34",
+      "Artículo 34"
+    ],
+    [
+      "BOE-A-1987-16791",
+      "title3",
+      "art-36",
+      "Artículo 36"
+    ],
+    [
+      "BOE-A-1987-16791",
+      "title3",
+      "art-39",
+      "Artículo 39"
+    ],
+    [
+      "BOE-A-1987-16791",
+      "title3",
+      "art-46",
+      "Artículo 46"
+    ],
+    [
+      "BOE-A-1987-16791",
+      "title3",
+      "art-49",
+      "Artículo 49"
     ]
   ],
   "ejido": [
@@ -36405,6 +37005,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title1",
       "articulo-primero-modificacion-del-plan-general-de-contabilid",
       "Artículo primero. Modificación del Plan General de Cont"
+    ],
+    [
+      "BOE-A-1979-23945",
+      "title5",
+      "art-32",
+      "Artículo 32. Subrogación."
     ]
   ],
   "ejercitante": [
@@ -36461,6 +37067,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title2",
       "art-20",
       "Artículo 20. Remanentes no invertidos."
+    ],
+    [
+      "BOE-A-2018-12836",
+      "title4",
+      "art-14",
+      "Artículo 14. Programas operativos presentados por organ"
     ]
   ],
   "ejercian": [
@@ -36647,6 +37259,14 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title6",
       "art-31",
       "Artículo 31. Información sobre protección de datos pers"
+    ]
+  ],
+  "ejecutivamente": [
+    [
+      "BOE-A-1946-2453",
+      "title7",
+      "art-153",
+      "Artículo 153."
     ]
   ]
 };

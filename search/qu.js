@@ -6459,6 +6459,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title4",
       "art-105",
       "Artículo 105."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title7",
+      "art-111",
+      "Artículo 111."
     ]
   ],
   "quedara": [
@@ -8767,6 +8773,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title4",
       "art-112",
       "Artículo 112."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title7",
+      "art-155",
+      "Artículo 155."
     ]
   ],
   "quorum": [
@@ -12467,6 +12479,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title4",
       "art-21",
       "Artículo 21. Reglas para la denominación de venta de lo"
+    ],
+    [
+      "BOE-A-2022-23052",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación y criterios de identif"
     ]
   ],
   "quioscos": [
@@ -12675,6 +12693,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title1",
       "art-8",
       "Artículo 8. Ejercicios teóricos."
+    ],
+    [
+      "BOE-A-2020-10194",
+      "title9",
+      "art-44",
+      "Artículo 44. Procedimiento."
     ]
   ],
   "queja": [
@@ -13247,6 +13271,24 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title1",
       "articulo-sexto",
       "Artículo sexto."
+    ],
+    [
+      "BOE-A-2018-12699",
+      "title2",
+      "art-12",
+      "Artículo 12. Solicitudes de información accesible y que"
+    ],
+    [
+      "BOE-A-2018-12699",
+      "title2",
+      "art-13",
+      "Artículo 13. Procedimiento de reclamación."
+    ],
+    [
+      "BOE-A-2020-10194",
+      "title4",
+      "art-13",
+      "Artículo 13. Cometidos de la Junta de Gobierno."
     ]
   ],
   "quinto": [
@@ -14291,6 +14333,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title1",
       "art-2",
       "Artículo 2."
+    ],
+    [
+      "BOE-A-2018-12836",
+      "title4",
+      "art-12",
+      "Artículo 12. Condiciones de aplicación de la ayuda para"
     ]
   ],
   "quintos": [
@@ -17897,6 +17945,30 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title7",
       "art-101",
       "Artículo 101. Retenciones a practicar a las Entidades l"
+    ],
+    [
+      "BOE-A-1987-16791",
+      "title3",
+      "art-42",
+      "Artículo 42"
+    ],
+    [
+      "BOE-A-2020-17339",
+      "title7",
+      "art-113",
+      "Artículo 113. Retenciones a practicar a las Entidades l"
+    ],
+    [
+      "BOE-A-2013-12887",
+      "title3",
+      "art-29",
+      "Artículo 29. Infracciones disciplinarias."
+    ],
+    [
+      "BOE-A-2024-814",
+      "title5",
+      "art-32",
+      "Artículo 32. Delegados y delegadas de clase."
     ]
   ],
   "quaterdecies": [
@@ -18943,6 +19015,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title1",
       "articulo-sexto",
       "Artículo sexto."
+    ],
+    [
+      "BOE-A-2003-22715",
+      "title1",
+      "art-7",
+      "Artículo 7. De la solicitud para iniciar una investigac"
     ]
   ],
   "quebrantamiento": [
@@ -19263,6 +19341,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title7",
       "art-57",
       "Artículo 57. Infracciones de las empresas que desarroll"
+    ],
+    [
+      "BOE-A-2003-22715",
+      "title1",
+      "art-17",
+      "Artículo 17. De los recursos."
     ]
   ],
   "quebrantado": [
@@ -19439,6 +19523,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title3",
       "art-83",
       "Artículo 83. Funcionarios de la Biblioteca."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title13",
+      "art-277",
+      "Artículo 277."
     ]
   ],
   "quorums": [
@@ -20027,6 +20117,24 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title1",
       "art-1",
       "Artículo 1. Adaptación de la clasificación anatómica de"
+    ],
+    [
+      "BOE-A-2020-6745",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2017-3550",
+      "title2",
+      "art-9",
+      "Artículo 9. Resumen de la invención."
+    ],
+    [
+      "BOE-A-2022-23052",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "quimico": [
@@ -20497,6 +20605,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title1",
       "art-7",
       "Artículo 7. Prácticas prohibidas."
+    ],
+    [
+      "BOE-A-2022-23052",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "quiebra": [
@@ -20781,6 +20895,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title1",
       "articulo-decimocuarto",
       "Artículo decimocuarto."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title4",
+      "art-45",
+      "Artículo 45."
     ]
   ],
   "quieres": [
@@ -21009,6 +21129,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title7",
       "art-83",
       "Artículo 83. Participación de los municipios en los tri"
+    ],
+    [
+      "BOE-A-2020-17339",
+      "title7",
+      "art-95",
+      "Artículo 95. Participación de los municipios en los tri"
     ]
   ],
   "quincena": [
@@ -21113,6 +21239,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title8",
       "art-43",
       "Artículo 43. Comienzo y final de la actividad académica"
+    ],
+    [
+      "BOE-A-1987-28141",
+      "title10",
+      "art-32",
+      "Artículo 32. Deberes de las autoridades, funcionarios y"
     ]
   ],
   "quirurgicos": [
@@ -21663,6 +21795,18 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title23",
       "art-585",
       "Artículo 585."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title4",
+      "art-49",
+      "Artículo 49."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title7",
+      "art-127",
+      "Artículo 127."
     ]
   ],
   "querido": [
@@ -22083,6 +22227,18 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title1",
       "art-4",
       "Artículo 4. La protección subsidiaria."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title3",
+      "art-19",
+      "Artículo 19."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title4",
+      "art-66",
+      "Artículo 66."
     ]
   ],
   "quemador": [
@@ -22545,6 +22701,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title54",
       "art-969",
       "Artículo 969."
+    ],
+    [
+      "BOE-A-2003-22715",
+      "title1",
+      "art-7",
+      "Artículo 7. De la solicitud para iniciar una investigac"
     ]
   ],
   "quinquenales": [
@@ -22849,6 +23011,18 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title7",
       "art-113",
       "Artículo 113. Participación de las Comunidades Autónoma"
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title13",
+      "art-286",
+      "Artículo 286."
+    ],
+    [
+      "BOE-A-1975-9248",
+      "title1",
+      "articulo-undecimo",
+      "Artículo undécimo."
     ]
   ],
   "quedasen": [
@@ -22929,6 +23103,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title3",
       "art-87",
       "Artículo 87. Documentación a remitir a la Dirección Gen"
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title13",
+      "art-287",
+      "Artículo 287."
     ]
   ],
   "queso": [
@@ -23069,6 +23249,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title6",
       "art-413",
       "Artículo 413."
+    ],
+    [
+      "BOE-A-2022-23052",
+      "title2",
+      "art-5",
+      "Artículo 5. Obligación de registrar las operaciones de "
     ]
   ],
   "quincenal": [
@@ -23785,6 +23971,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title6",
       "art-89",
       "Artículo 89. Tasas de la Propiedad Industrial: Diseño I"
+    ],
+    [
+      "BOE-A-1975-9248",
+      "title1",
+      "articulo-undecimo",
+      "Artículo undécimo."
     ]
   ],
   "quemandose": [
@@ -24077,6 +24269,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title7",
       "art-68",
       "Artículo 68. Prescripción de las sanciones."
+    ],
+    [
+      "BOE-A-2020-10194",
+      "title7",
+      "art-39",
+      "Artículo 39. Prescripción de faltas y sanciones."
     ]
   ]
 };

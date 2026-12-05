@@ -51,6 +51,12 @@ window.BOE_SEARCH_SHARDS["rc"] = {
       "title1",
       "art-5",
       "Artículo 5. Obligaciones de los beneficiarios."
+    ],
+    [
+      "BOE-A-2025-26026",
+      "title3",
+      "art-15",
+      "Artículo 15. Recursos del FES-CO2."
     ]
   ],
   "rco": [
@@ -95,6 +101,12 @@ window.BOE_SEARCH_SHARDS["rc"] = {
       "title7",
       "art-83",
       "Artículo 83. Participación de los municipios en los tri"
+    ],
+    [
+      "BOE-A-2020-17339",
+      "title7",
+      "art-95",
+      "Artículo 95. Participación de los municipios en los tri"
     ]
   ],
   "rcer": [

@@ -235,6 +235,138 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title3",
       "art-38",
       "Artículo 38. Exacción por la Comunidad Foral de Navarra"
+    ],
+    [
+      "BOE-A-1987-28141",
+      "title4",
+      "art-12",
+      "Artículo 12. Cargas deducibles."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title3",
+      "art-15",
+      "Artículo 15."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title5",
+      "art-82",
+      "Artículo 82."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title7",
+      "art-129",
+      "Artículo 129."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title7",
+      "art-136",
+      "Artículo 136."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title7",
+      "art-137",
+      "Artículo 137."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title7",
+      "art-138",
+      "Artículo 138."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title7",
+      "art-139",
+      "Artículo 139."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title7",
+      "art-141",
+      "Artículo 141."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title7",
+      "art-145",
+      "Artículo 145."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title7",
+      "art-154",
+      "Artículo 154."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title7",
+      "art-155",
+      "Artículo 155."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title7",
+      "art-156",
+      "Artículo 156."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title7",
+      "art-157",
+      "Artículo 157."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title7",
+      "art-158",
+      "Artículo 158."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title7",
+      "art-159",
+      "Artículo 159."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title7",
+      "art-163",
+      "Artículo 163."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title7",
+      "art-164",
+      "Artículo 164."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title7",
+      "art-167",
+      "Artículo 167."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title7",
+      "art-193",
+      "Artículo 193."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title8",
+      "art-210",
+      "Artículo 210."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title13",
+      "art-293",
+      "Artículo 293."
     ]
   ],
   "historico": [
@@ -2065,6 +2197,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title3",
       "art-31",
       "Artículo 31. Beneficiarios y descripción de la práctica"
+    ],
+    [
+      "BOE-A-2022-23052",
+      "title2",
+      "art-13",
+      "Artículo 13. Estiércoles: valor agronómico y aplicación"
     ]
   ],
   "hibrido": [
@@ -3123,6 +3261,84 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title4",
       "art-30",
       "Artículo 30. Reconocimiento médico y entrevista con el "
+    ],
+    [
+      "BOE-A-2013-12913",
+      "title2",
+      "art-34",
+      "Artículo 34. Actuaciones previas: consultas a las Admin"
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title3",
+      "art-21",
+      "Artículo 21."
+    ],
+    [
+      "BOE-A-2007-20272",
+      "title1",
+      "art-2",
+      "Artículo 2. Navegación de cabotaje."
+    ],
+    [
+      "BOE-A-2017-3550",
+      "title2",
+      "art-18",
+      "Artículo 18. Otorgamiento de la fecha de presentación y"
+    ],
+    [
+      "BOE-A-2017-3550",
+      "title2",
+      "art-19",
+      "Artículo 19. Incorporación por referencia a una solicit"
+    ],
+    [
+      "BOE-A-2017-3550",
+      "title2",
+      "art-21",
+      "Artículo 21. Notificación conjunta de defectos y plazo "
+    ],
+    [
+      "BOE-A-2017-3550",
+      "title2",
+      "art-36",
+      "Artículo 36. Oposición a la concesión."
+    ],
+    [
+      "BOE-A-2017-3550",
+      "title2",
+      "art-45",
+      "Artículo 45. Formalización y tramitación de la solicitu"
+    ],
+    [
+      "BOE-A-2017-3550",
+      "title3",
+      "art-55",
+      "Artículo 55. Examen de formalidades y publicación de la"
+    ],
+    [
+      "BOE-A-2017-3550",
+      "title4",
+      "art-61",
+      "Artículo 61. Oposiciones."
+    ],
+    [
+      "BOE-A-2017-3550",
+      "title9",
+      "art-101",
+      "Artículo 101. Tramitación de la solicitud internacional"
+    ],
+    [
+      "BOE-A-2017-3550",
+      "title11",
+      "art-105",
+      "Artículo 105. Reducción de tasas del apartado 1 del art"
+    ],
+    [
+      "BOE-A-2017-3550",
+      "title12",
+      "art-110",
+      "Artículo 110. Ejercicio de la actividad profesional y R"
     ]
   ],
   "hipoteca": [
@@ -6825,6 +7041,18 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title7",
       "art-80",
       "Artículo 80. Medios de publicidad del Registro Civil."
+    ],
+    [
+      "BOE-A-2007-20635",
+      "title2",
+      "art-1",
+      "Artículo 1. Disposiciones generales."
+    ],
+    [
+      "BOE-A-2007-20635",
+      "title6",
+      "art-66",
+      "Artículo 66. Relaciones con las regiones europeas."
     ]
   ],
   "historicos": [
@@ -7951,6 +8179,18 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title2",
       "art-50",
       "Artículo 50. Administración."
+    ],
+    [
+      "BOE-A-2007-20635",
+      "title5",
+      "art-46",
+      "Artículo 46. La comarca."
+    ],
+    [
+      "BOE-A-2024-2850",
+      "title1",
+      "art-3",
+      "Artículo 3. Limitación general de emisiones para buques"
     ]
   ],
   "hidraulicos": [
@@ -8361,6 +8601,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title10",
       "art-61",
       "Artículo 61. Infracciones graves."
+    ],
+    [
+      "BOE-A-2007-20635",
+      "title7",
+      "art-75",
+      "Artículo 75. Competencias sobre la Cuenca del Duero y l"
     ]
   ],
   "hierbas": [
@@ -9519,6 +9765,18 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title1",
       "articulo-cuarto",
       "Artículo cuarto."
+    ],
+    [
+      "BOE-A-2007-20635",
+      "title2",
+      "art-6",
+      "Artículo 6. Símbolos de la Comunidad y fiesta oficial."
+    ],
+    [
+      "BOE-A-1984-6194",
+      "title16",
+      "art-321",
+      "Art. 321."
     ]
   ],
   "historia": [
@@ -10157,6 +10415,18 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-2-2006-de-3-d",
       "Artículo único. Modificación de la Ley Orgánica 2/2006,"
+    ],
+    [
+      "BOE-A-2007-20635",
+      "title3",
+      "art-13",
+      "Artículo 13. Derechos sociales."
+    ],
+    [
+      "BOE-A-1984-6194",
+      "title22",
+      "art-456",
+      "Art. 456."
     ]
   ],
   "hidraulica": [
@@ -11745,6 +12015,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title4",
       "art-30",
       "Artículo 30. Obligaciones y derechos de los productores"
+    ],
+    [
+      "BOE-A-2022-23052",
+      "title2",
+      "art-4",
+      "Artículo 4. Requisitos generales."
     ]
   ],
   "hidricos": [
@@ -12119,6 +12395,18 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title1",
       "art-5",
       "Artículo 5. Requisitos de los proyectos de inversión."
+    ],
+    [
+      "BOE-A-2013-12913",
+      "title1",
+      "art-6",
+      "Artículo 6. Ámbito de aplicación de la evaluación ambie"
+    ],
+    [
+      "BOE-A-2022-23052",
+      "title2",
+      "art-6",
+      "Artículo 6. Plan de abonado."
     ]
   ],
   "hidraulico": [
@@ -14965,6 +15253,18 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title1",
       "art-24",
       "Artículo 24. Concesión de la suspensión."
+    ],
+    [
+      "BOE-A-1995-16257",
+      "title2",
+      "art-8",
+      "Artículo 8. Préstamos."
+    ],
+    [
+      "BOE-A-1995-16257",
+      "title2",
+      "art-20",
+      "Artículo 20. Beneficios fiscales especiales."
     ]
   ],
   "hidrologicos": [
@@ -15623,6 +15923,18 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title7",
       "art-109",
       "Artículo 109. Participación de las provincias, Comunida"
+    ],
+    [
+      "BOE-A-1984-6194",
+      "title16",
+      "art-355",
+      "Art. 355."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title4",
+      "art-54",
+      "Artículo 54."
     ]
   ],
   "hipotecaria": [
@@ -17109,6 +17421,114 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title1",
       "art-16-ter",
       "Artículo 16 ter. Formalización en escritura pública de "
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title3",
+      "art-21",
+      "Artículo 21."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title4",
+      "art-64",
+      "Artículo 64."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title7",
+      "art-113",
+      "Artículo 113."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title7",
+      "art-116",
+      "Artículo 116."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title7",
+      "art-117",
+      "Artículo 117."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title7",
+      "art-123",
+      "Artículo 123."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title7",
+      "art-129",
+      "Artículo 129."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title7",
+      "art-140",
+      "Artículo 140."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title7",
+      "art-146",
+      "Artículo 146."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title7",
+      "art-148",
+      "Artículo 148."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title7",
+      "art-150",
+      "Artículo 150."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title7",
+      "art-151",
+      "Artículo 151."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title7",
+      "art-153-bis",
+      "Artículo 153 bis."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title7",
+      "art-186",
+      "Artículo 186."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title8",
+      "art-203",
+      "Artículo 203."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title8",
+      "art-209",
+      "Artículo 209."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title11",
+      "art-239",
+      "Artículo 239."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title14",
+      "art-318",
+      "Artículo 318."
     ]
   ],
   "hipotesis": [
@@ -17965,6 +18385,114 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title3",
       "art-38",
       "Artículo 38. Exacción por la Comunidad Foral de Navarra"
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title3",
+      "art-38",
+      "Artículo 38."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title7",
+      "art-106",
+      "Artículo 106."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title7",
+      "art-107",
+      "Artículo 107."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title7",
+      "art-109",
+      "Artículo 109."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title7",
+      "art-110",
+      "Artículo 110."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title7",
+      "art-115",
+      "Artículo 115."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title7",
+      "art-120",
+      "Artículo 120."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title7",
+      "art-122",
+      "Artículo 122."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title7",
+      "art-125",
+      "Artículo 125."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title7",
+      "art-126",
+      "Artículo 126."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title7",
+      "art-127",
+      "Artículo 127."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title7",
+      "art-129",
+      "Artículo 129."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title7",
+      "art-130",
+      "Artículo 130."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title7",
+      "art-132",
+      "Artículo 132."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title7",
+      "art-135",
+      "Artículo 135."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title7",
+      "art-140",
+      "Artículo 140."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title7",
+      "art-146",
+      "Artículo 146."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title7",
+      "art-192",
+      "Artículo 192."
     ]
   ],
   "historial": [
@@ -18471,6 +18999,24 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title2",
       "art-2",
       "Artículo 2. De la obligación de asegurarse."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title8",
+      "art-200",
+      "Artículo 200."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title8",
+      "art-201",
+      "Artículo 201."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title8",
+      "art-209",
+      "Artículo 209."
     ]
   ],
   "hipotecar": [
@@ -18497,6 +19043,30 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title34",
       "art-1713",
       "Artículo 1713."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title7",
+      "art-107",
+      "Artículo 107."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title7",
+      "art-108",
+      "Artículo 108."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title7",
+      "art-165",
+      "Artículo 165."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title7",
+      "art-189",
+      "Artículo 189."
     ]
   ],
   "hipotecables": [
@@ -18523,6 +19093,18 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-de-contratos-de-las-ad",
       "Artículo único. Modificación de la Ley de Contratos de "
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title7",
+      "art-165",
+      "Artículo 165."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title7",
+      "art-190",
+      "Artículo 190."
     ]
   ],
   "hipotecada": [
@@ -18597,6 +19179,66 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title40",
       "art-1857",
       "Artículo 1857."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title7",
+      "art-108",
+      "Artículo 108."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title7",
+      "art-111",
+      "Artículo 111."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title7",
+      "art-112",
+      "Artículo 112."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title7",
+      "art-115",
+      "Artículo 115."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title7",
+      "art-117",
+      "Artículo 117."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title7",
+      "art-118",
+      "Artículo 118."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title7",
+      "art-123",
+      "Artículo 123."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title7",
+      "art-125",
+      "Artículo 125."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title7",
+      "art-127",
+      "Artículo 127."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title7",
+      "art-141",
+      "Artículo 141."
     ]
   ],
   "hiciere": [
@@ -19187,6 +19829,18 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title4",
       "art-89",
       "Artículo 89."
+    ],
+    [
+      "BOE-A-1984-6194",
+      "title22",
+      "art-466",
+      "Art. 466."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title7",
+      "art-156",
+      "Artículo 156."
     ]
   ],
   "hipotecarias": [
@@ -19435,6 +20089,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title1",
       "art-16",
       "Artículo 16. Definición de vulnerabilidad económica a l"
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title8",
+      "art-201",
+      "Artículo 201."
     ]
   ],
   "hipotecado": [
@@ -19545,6 +20205,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title4",
       "articulo-setenta-y-cuatro",
       "Artículo setenta y cuatro."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title7",
+      "art-129",
+      "Artículo 129."
     ]
   ],
   "hipotecante": [
@@ -19655,6 +20321,24 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title3",
       "articulo-tercero-modificacion-de-la-ley-1-2000-de-7-de-enero",
       "Artículo tercero. Modificación de la Ley 1/2000, de 7 d"
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title7",
+      "art-107",
+      "Artículo 107."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title7",
+      "art-129",
+      "Artículo 129."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title7",
+      "art-132",
+      "Artículo 132."
     ]
   ],
   "hilo": [
@@ -19973,6 +20657,24 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title5",
       "art-51",
       "Artículo 51. Adopción de medidas."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title4",
+      "art-51",
+      "Artículo 51."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title12",
+      "art-263",
+      "Artículo 263."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title14",
+      "art-304",
+      "Artículo 304."
     ]
   ],
   "hicieran": [
@@ -20215,6 +20917,24 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title4",
       "art-119",
       "Artículo 119. Departamento de seguridad y central de al"
+    ],
+    [
+      "BOE-A-2002-4919",
+      "title1",
+      "art-6",
+      "Artículo 6. Uso particular de las motos náuticas."
+    ],
+    [
+      "BOE-A-2017-3550",
+      "title6",
+      "art-85",
+      "Artículo 85. Solicitud para la obtención de una licenci"
+    ],
+    [
+      "BOE-A-2024-814",
+      "title5",
+      "art-32",
+      "Artículo 32. Delegados y delegadas de clase."
     ]
   ],
   "hitos": [
@@ -20613,6 +21333,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title1",
       "art-6",
       "Artículo 6. Procedimiento de gestión de las aportacione"
+    ],
+    [
+      "BOE-A-2013-12913",
+      "title2",
+      "art-25",
+      "Artículo 25. Declaración ambiental estratégica."
     ]
   ],
   "hidroelectricos": [
@@ -21121,6 +21847,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title13",
       "articulo-ciento-veintidos",
       "Artículo ciento veintidós."
+    ],
+    [
+      "BOE-A-1985-8124",
+      "title5",
+      "art-25",
+      "Art. 25. Normas de tramitación comunes a las distintas "
     ]
   ],
   "hipocarbonicos": [
@@ -21469,6 +22201,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title3",
       "art-59",
       "Artículo 59. Relaciones entre la empresa subastadora y "
+    ],
+    [
+      "BOE-A-2020-10194",
+      "title7",
+      "art-39",
+      "Artículo 39. Prescripción de faltas y sanciones."
     ]
   ],
   "higienicas": [
@@ -21609,6 +22347,36 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title5",
       "art-28",
       "Artículo 28."
+    ],
+    [
+      "BOE-A-1984-6194",
+      "title13",
+      "art-300",
+      "Art. 300."
+    ],
+    [
+      "BOE-A-1984-6194",
+      "title13",
+      "art-301",
+      "Art. 301."
+    ],
+    [
+      "BOE-A-1984-6194",
+      "title13",
+      "art-305",
+      "Art. 305."
+    ],
+    [
+      "BOE-A-1999-4527",
+      "title3",
+      "art-9",
+      "Artículo 9. Local de cuidados médico-sanitarios."
+    ],
+    [
+      "BOE-A-2023-7417",
+      "title3",
+      "art-26",
+      "Artículo 26. Bienes y servicios de carácter medioambien"
     ]
   ],
   "hidrologico": [
@@ -24647,6 +25415,30 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title1",
       "articulo-quinto-modificacion-de-la-ley-58-2003-de-17-de-dici",
       "Artículo quinto. Modificación de la Ley 58/2003, de 17 "
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title7",
+      "art-113",
+      "Artículo 113."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title7",
+      "art-121",
+      "Artículo 121."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title7",
+      "art-140",
+      "Artículo 140."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title7",
+      "art-156",
+      "Artículo 156."
     ]
   ],
   "hiciesen": [
@@ -25467,6 +26259,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title3",
       "art-14",
       "Artículo 14. Infracciones."
+    ],
+    [
+      "BOE-A-2025-25393",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto, finalidad y régimen jurídico aplica"
     ]
   ],
   "hibridaciones": [
@@ -26089,6 +26887,18 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title1",
       "articulo-octavo-modificacion-del-reglamento-tecnico-de-distr",
       "Artículo octavo. Modificación del Reglamento técnico de"
+    ],
+    [
+      "BOE-A-2024-2850",
+      "title1",
+      "art-4",
+      "Artículo 4. Limitaciones específicas a las emisiones de"
+    ],
+    [
+      "BOE-A-2022-23052",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "historias": [
@@ -27127,6 +27937,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title1",
       "art-1",
       "Artículo 1. Régimen general."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title8",
+      "art-209",
+      "Artículo 209."
     ]
   ],
   "hipodermicas": [
@@ -27707,6 +28523,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title1",
       "art-8",
       "Artículo 8. Definición de masa madre de cultivo."
+    ],
+    [
+      "BOE-A-2020-6745",
+      "title2",
+      "art-15",
+      "Artículo 15. Embarcación de apoyo a buceadores."
     ]
   ],
   "hipoclorito": [
@@ -28249,6 +29071,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title4",
       "art-49-ter",
       "Artículo 49 ter. Régimen de caudales ecológicos."
+    ],
+    [
+      "BOE-A-2022-23052",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "hidronivel": [
@@ -28497,6 +29325,24 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title4",
       "art-73",
       "Artículo 73. Plantaciones y corta de especies leñosas."
+    ],
+    [
+      "BOE-A-2013-12913",
+      "title2",
+      "art-35",
+      "Artículo 35. Estudio de impacto ambiental."
+    ],
+    [
+      "BOE-A-2013-12913",
+      "title2",
+      "art-41",
+      "Artículo 41. Declaración de impacto ambiental."
+    ],
+    [
+      "BOE-A-2013-12913",
+      "title2",
+      "art-45",
+      "Artículo 45. Solicitud de inicio de la evaluación de im"
     ]
   ],
   "hidrogenadas": [
@@ -28553,6 +29399,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title2",
       "articulo-treinta-y-ocho",
       "Artículo treinta y ocho."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title7",
+      "art-107",
+      "Artículo 107."
     ]
   ],
   "hipotequen": [
@@ -28573,6 +29425,30 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title4",
       "articulo-setenta-y-cinco",
       "Artículo setenta y cinco."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title5",
+      "art-91",
+      "Artículo 91."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title7",
+      "art-108",
+      "Artículo 108."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title7",
+      "art-119",
+      "Artículo 119."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title7",
+      "art-154",
+      "Artículo 154."
     ]
   ],
   "hipoteque": [
@@ -28581,6 +29457,24 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title4",
       "articulo-setenta-y-cinco",
       "Artículo setenta y cinco."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title3",
+      "art-21",
+      "Artículo 21."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title7",
+      "art-129",
+      "Artículo 129."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title7",
+      "art-169",
+      "Artículo 169."
     ]
   ],
   "histocompatibilidad": [
@@ -28857,6 +29751,18 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title3",
       "art-9",
       "Artículo 9. Relación de cualificaciones y unidades de c"
+    ],
+    [
+      "BOE-A-2020-6745",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2020-6745",
+      "title2",
+      "art-10",
+      "Artículo 10. Obligaciones de las empresas de buceo prof"
     ]
   ],
   "hiperbarica": [
@@ -28865,6 +29771,30 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title3",
       "art-9",
       "Artículo 9. Relación de cualificaciones y unidades de c"
+    ],
+    [
+      "BOE-A-2020-6745",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2020-6745",
+      "title2",
+      "art-9",
+      "Artículo 9. Necesidad de formación. Acompañamiento en l"
+    ],
+    [
+      "BOE-A-2020-6745",
+      "title3",
+      "art-22",
+      "Artículo 22. Cámara hiperbárica."
+    ],
+    [
+      "BOE-A-2020-6745",
+      "title3",
+      "art-47",
+      "Artículo 47. Tiempos máximos de exposición."
     ]
   ],
   "hihi305": [
@@ -29233,6 +30163,98 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title5",
       "art-34",
       "Artículo 34. Operador del sistema."
+    ]
+  ],
+  "hipermercado": [
+    [
+      "BOE-A-2020-17339",
+      "title6",
+      "art-67",
+      "Artículo 67. Impuesto sobre Actividades Económicas."
+    ]
+  ],
+  "hiperbarico": [
+    [
+      "BOE-A-2020-6745",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2020-6745",
+      "title2",
+      "art-10",
+      "Artículo 10. Obligaciones de las empresas de buceo prof"
+    ],
+    [
+      "BOE-A-2020-6745",
+      "title2",
+      "art-11",
+      "Artículo 11. Exposición al medio hiperbárico y gestión "
+    ],
+    [
+      "BOE-A-2020-6745",
+      "title2",
+      "art-12",
+      "Artículo 12. Gases respirados."
+    ],
+    [
+      "BOE-A-2020-6745",
+      "title3",
+      "art-20",
+      "Artículo 20. Guías e instructores de buceo recreativo."
+    ],
+    [
+      "BOE-A-2020-6745",
+      "title3",
+      "art-27",
+      "Artículo 27. Tiempos máximos de exposición."
+    ],
+    [
+      "BOE-A-2020-6745",
+      "title3",
+      "art-32",
+      "Artículo 32. Tiempos máximos de exposición."
+    ],
+    [
+      "BOE-A-2020-6745",
+      "title3",
+      "art-37",
+      "Artículo 37. Tiempos máximos de exposición."
+    ],
+    [
+      "BOE-A-2020-6745",
+      "title3",
+      "art-45",
+      "Artículo 45. Buceo profesional en saturación."
+    ],
+    [
+      "BOE-A-2020-6745",
+      "title3",
+      "art-50",
+      "Artículo 50. Normas de seguridad aplicables al buceo ci"
+    ],
+    [
+      "BOE-A-2020-6745",
+      "title3",
+      "art-55",
+      "Artículo 55. Tiempos máximos de exposición."
+    ]
+  ],
+  "hidroponia": [
+    [
+      "BOE-A-2022-23052",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ]
+  ],
+  "hidromorfos": [
+    [
+      "BOE-A-2022-23052",
+      "title2",
+      "art-4",
+      "Artículo 4. Requisitos generales."
     ]
   ]
 };

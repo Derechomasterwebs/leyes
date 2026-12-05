@@ -9383,6 +9383,24 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title2",
       "art-6",
       "Artículo 6. Modificaciones del plan metodológico de seg"
+    ],
+    [
+      "BOE-A-2013-12913",
+      "title2",
+      "art-23",
+      "Artículo 23. Propuesta final de plan o programa."
+    ],
+    [
+      "BOE-A-2007-21917",
+      "title3",
+      "art-14",
+      "Artículo 14. Niveles de protección marítima."
+    ],
+    [
+      "BOE-A-2017-3550",
+      "title6",
+      "art-81",
+      "Artículo 81. Contenido de la solicitud de cancelación o"
     ]
   ],
   "motor": [
@@ -10581,6 +10599,24 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "articulo-sexto",
       "Artículo sexto."
+    ],
+    [
+      "BOE-A-1987-16791",
+      "title10",
+      "art-151",
+      "Artículo 151"
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title12",
+      "art-265",
+      "Artículo 265."
+    ],
+    [
+      "BOE-A-2011-13239",
+      "title5",
+      "art-57",
+      "Artículo 57. Consecuencias jurídicas de la declaración "
     ]
   ],
   "motivo": [
@@ -12319,6 +12355,30 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title6",
       "art-104",
       "Artículo 104. Tasas."
+    ],
+    [
+      "BOE-A-2018-12699",
+      "title3",
+      "art-17",
+      "Artículo 17. Revisión de la accesibilidad."
+    ],
+    [
+      "BOE-A-2020-17339",
+      "title1",
+      "art-7",
+      "Artículo 7. Principios generales."
+    ],
+    [
+      "BOE-A-2017-3550",
+      "title2",
+      "art-9",
+      "Artículo 9. Resumen de la invención."
+    ],
+    [
+      "BOE-A-2017-3550",
+      "title2",
+      "art-39",
+      "Artículo 39. Examen de las oposiciones y resolución."
     ]
   ],
   "motivado": [
@@ -14863,6 +14923,36 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title6",
       "art-57",
       "Artículo 57. Modificación de la Ley 11/2010, de 28 de j"
+    ],
+    [
+      "BOE-A-2025-15653",
+      "title1",
+      "art-7",
+      "Artículo 7. Departamento de Coordinación Técnica y Jurí"
+    ],
+    [
+      "BOE-A-2025-15653",
+      "title1",
+      "art-10",
+      "Artículo 10. Secretaría General de Política Nacional."
+    ],
+    [
+      "BOE-A-2007-20635",
+      "title3",
+      "art-16",
+      "Artículo 16. Principios rectores de las políticas públi"
+    ],
+    [
+      "BOE-A-2011-13239",
+      "title2",
+      "art-15",
+      "Artículo 15. Solvencia técnica y profesional."
+    ],
+    [
+      "BOE-A-2011-13239",
+      "title3",
+      "art-22",
+      "Artículo 22. Seguridad del suministro."
     ]
   ],
   "motivacion": [
@@ -15687,6 +15777,60 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title5",
       "art-34-ter",
       "Artículo 34 ter. Certificación en relación con países n"
+    ],
+    [
+      "BOE-A-1987-16791",
+      "title3",
+      "art-27",
+      "Artículo 27"
+    ],
+    [
+      "BOE-A-1987-16791",
+      "title3",
+      "art-37",
+      "Artículo 37"
+    ],
+    [
+      "BOE-A-2013-12913",
+      "title2",
+      "art-29",
+      "Artículo 29. Solicitud de inicio de la evaluación ambie"
+    ],
+    [
+      "BOE-A-2013-12913",
+      "title2",
+      "art-41",
+      "Artículo 41. Declaración de impacto ambiental."
+    ],
+    [
+      "BOE-A-2013-12913",
+      "title2",
+      "art-45",
+      "Artículo 45. Solicitud de inicio de la evaluación de im"
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title3",
+      "art-19-bis",
+      "Artículo 19 bis."
+    ],
+    [
+      "BOE-A-2013-12887",
+      "title2",
+      "art-17",
+      "Artículo 17. Solicitud de acceso a la información."
+    ],
+    [
+      "BOE-A-2024-23271",
+      "title1",
+      "art-3",
+      "Artículo 3. Naturaleza jurídica."
+    ],
+    [
+      "BOE-A-2011-13239",
+      "title4",
+      "art-33",
+      "Artículo 33. Selección de contratista y adjudicación de"
     ]
   ],
   "modalidades": [
@@ -18939,6 +19083,18 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title6",
       "art-102",
       "Artículo 102. Impuestos Especiales."
+    ],
+    [
+      "BOE-A-2024-2850",
+      "title1",
+      "art-3",
+      "Artículo 3. Limitación general de emisiones para buques"
+    ],
+    [
+      "BOE-A-2024-2850",
+      "title1",
+      "art-4",
+      "Artículo 4. Limitaciones específicas a las emisiones de"
     ]
   ],
   "mortalidad": [
@@ -22937,6 +23093,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title6",
       "art-104",
       "Artículo 104. Tasas."
+    ],
+    [
+      "BOE-A-2020-17339",
+      "title6",
+      "art-74",
+      "Artículo 74. Tasas."
     ]
   ],
   "modificar": [
@@ -29663,6 +29825,18 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title2",
       "art-9",
       "Artículo 9. Mora del asegurador."
+    ],
+    [
+      "BOE-A-2020-7432",
+      "title5",
+      "art-19",
+      "Artículo 19. Definición de dificultades financieras."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title7",
+      "art-129-bis",
+      "Artículo 129 bis."
     ]
   ],
   "motivaran": [
@@ -30805,6 +30979,18 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title2",
       "art-13",
       "Artículo 13. Puntos de Atención al Emprendedor."
+    ],
+    [
+      "BOE-A-2018-12699",
+      "title3",
+      "art-17",
+      "Artículo 17. Revisión de la accesibilidad."
+    ],
+    [
+      "BOE-A-2020-17339",
+      "title6",
+      "art-75",
+      "Artículo 75. Tasa por reserva del dominio público radio"
     ]
   ],
   "motivan": [
@@ -31125,6 +31311,18 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title2",
       "art-9",
       "Artículo 9. Revocación del reconocimiento."
+    ],
+    [
+      "BOE-A-2013-12913",
+      "title1",
+      "art-12",
+      "Artículo 12. Resolución de discrepancias."
+    ],
+    [
+      "BOE-A-2013-12913",
+      "title3",
+      "art-58",
+      "Artículo 58. Iniciación."
     ]
   ],
   "moderar": [
@@ -31759,6 +31957,36 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title2",
       "art-13",
       "Artículo 13. Seguimiento del estado de cumplimiento y c"
+    ],
+    [
+      "BOE-A-2013-12913",
+      "title3",
+      "art-58",
+      "Artículo 58. Iniciación."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title11",
+      "art-252",
+      "Artículo 252."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title14",
+      "art-313",
+      "Artículo 313."
+    ],
+    [
+      "BOE-A-2013-12887",
+      "title2",
+      "art-17",
+      "Artículo 17. Solicitud de acceso a la información."
+    ],
+    [
+      "BOE-A-2013-12887",
+      "title4",
+      "art-38",
+      "Artículo 38. Funciones."
     ]
   ],
   "modifican": [
@@ -33301,6 +33529,18 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title3",
       "art-28",
       "Artículo 28. Graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2018-12836",
+      "title5",
+      "art-20",
+      "Artículo 20. Financiación."
+    ],
+    [
+      "BOE-A-2025-23372",
+      "title6",
+      "art-26",
+      "Artículo 26. Contenido del contrato de gestión."
     ]
   ],
   "modificarse": [
@@ -34161,6 +34401,30 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title2",
       "art-8",
       "Artículo 8. Protocolo de pruebas."
+    ],
+    [
+      "BOE-A-2013-12913",
+      "title2",
+      "art-28",
+      "Artículo 28. Modificación de la declaración ambiental e"
+    ],
+    [
+      "BOE-A-2013-12913",
+      "title2",
+      "art-44",
+      "Artículo 44. Modificación de las condiciones de la decl"
+    ],
+    [
+      "BOE-A-2022-23052",
+      "title6",
+      "art-27",
+      "Artículo 27. Modificación de los anexos."
+    ],
+    [
+      "BOE-A-2011-13239",
+      "title4",
+      "art-44",
+      "Artículo 44. Casos en que no es necesario publicar conv"
     ]
   ],
   "motiva": [
@@ -34445,6 +34709,24 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title4",
       "art-38",
       "Artículo 38. Reingreso del interno en el centro por imp"
+    ],
+    [
+      "BOE-A-1987-16791",
+      "title6",
+      "art-105",
+      "Artículo 105"
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title13",
+      "art-288",
+      "Artículo 288."
+    ],
+    [
+      "BOE-A-2025-21210",
+      "title2",
+      "art-6",
+      "Artículo 6. Procedimiento de integración voluntaria par"
     ]
   ],
   "motivarlo": [
@@ -35427,6 +35709,30 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title2",
       "art-45",
       "Artículo 45. Manuales del sistema."
+    ],
+    [
+      "BOE-A-2007-20635",
+      "title5",
+      "art-55",
+      "Artículo 55. Financiación de las entidades locales."
+    ],
+    [
+      "BOE-A-1989-18727",
+      "title2",
+      "art-14",
+      "Artículo 14."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title11",
+      "art-241",
+      "Artículo 241."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title11",
+      "art-246",
+      "Artículo 246."
     ]
   ],
   "mocion": [
@@ -35921,6 +36227,24 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title2",
       "articulo-treinta-y-cuatro",
       "Artículo treinta y cuatro."
+    ],
+    [
+      "BOE-A-2007-20635",
+      "title4",
+      "art-26",
+      "Artículo 26. Elección y carácter."
+    ],
+    [
+      "BOE-A-2007-20635",
+      "title4",
+      "art-36",
+      "Artículo 36. Moción de censura."
+    ],
+    [
+      "BOE-A-2007-20635",
+      "title4",
+      "art-37",
+      "Artículo 37. Disolución anticipada de las Cortes."
     ]
   ],
   "mociones": [
@@ -36441,6 +36765,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title2",
       "articulo-septimo",
       "Artículo séptimo."
+    ],
+    [
+      "BOE-A-2007-20635",
+      "title7",
+      "art-70",
+      "Artículo 70. Competencias exclusivas."
     ]
   ],
   "montana": [
@@ -36983,6 +37313,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title2",
       "articulo-septimo",
       "Artículo séptimo."
+    ],
+    [
+      "BOE-A-2007-20635",
+      "title7",
+      "art-70",
+      "Artículo 70. Competencias exclusivas."
     ]
   ],
   "montes": [
@@ -37681,6 +38017,48 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "art-3",
       "Artículo 3. Funciones del Comité de Lucha contra Incend"
+    ],
+    [
+      "BOE-A-1974-1520",
+      "title1",
+      "articulo-primero",
+      "Artículo primero."
+    ],
+    [
+      "BOE-A-2007-20635",
+      "title7",
+      "art-71",
+      "Artículo 71. Competencias de desarrollo normativo y de "
+    ],
+    [
+      "BOE-A-1979-23945",
+      "title4",
+      "art-11",
+      "Artículo 11. Voluntariedad del Seguro."
+    ],
+    [
+      "BOE-A-1979-23945",
+      "title7",
+      "art-39",
+      "Artículo 39. Creación de Mutualidades."
+    ],
+    [
+      "BOE-A-1979-23945",
+      "title9",
+      "art-49",
+      "Artículo 49. Misión y funciones."
+    ],
+    [
+      "BOE-A-1979-23945",
+      "title10",
+      "art-56",
+      "Artículo 56. Distribución de la subvención."
+    ],
+    [
+      "BOE-A-1979-23945",
+      "title10",
+      "art-57",
+      "Artículo 57. Normas para la distribución."
     ]
   ],
   "monetaria": [
@@ -38055,6 +38433,18 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title6",
       "art-80",
       "Artículo 80. Corrección monetaria de variaciones patrim"
+    ],
+    [
+      "BOE-A-2020-7432",
+      "title5",
+      "art-25",
+      "Artículo 25. Condiciones de reequilibrio económico de l"
+    ],
+    [
+      "BOE-A-2013-12887",
+      "title2",
+      "art-14",
+      "Artículo 14. Límites al derecho de acceso."
     ]
   ],
   "moral": [
@@ -38699,6 +39089,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title7",
       "art-58",
       "Artículo 58. Infracciones del personal que desempeñe fu"
+    ],
+    [
+      "BOE-A-2013-12887",
+      "title3",
+      "art-29",
+      "Artículo 29. Infracciones disciplinarias."
     ]
   ],
   "movimiento": [
@@ -41483,6 +41879,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title6",
       "art-86",
       "Artículo 86. Enajenación de valores mobiliarios."
+    ],
+    [
+      "BOE-A-1985-8124",
+      "title2",
+      "art-7",
+      "Art. 7. Requisitos de acceso al subsidio."
     ]
   ],
   "motivados": [
@@ -41827,6 +42229,18 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title2",
       "art-15",
       "Artículo 15. Reparos."
+    ],
+    [
+      "BOE-A-2013-12913",
+      "title2",
+      "art-37",
+      "Artículo 37. Consulta a las Administraciones públicas a"
+    ],
+    [
+      "BOE-A-2013-12913",
+      "title2",
+      "art-40",
+      "Artículo 40. Análisis técnico del expediente."
     ]
   ],
   "motivara": [
@@ -43593,6 +44007,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title2",
       "art-30",
       "Artículo 30. Ejecución directa de prestaciones por la A"
+    ],
+    [
+      "BOE-A-2007-15820",
+      "title2",
+      "art-19",
+      "Artículo 19. Generalidades."
     ]
   ],
   "morosidad": [
@@ -44063,6 +44483,24 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "art-17",
       "Artículo 17. Pagos a los proveedores."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title7",
+      "art-126",
+      "Artículo 126."
+    ],
+    [
+      "BOE-A-1991-628",
+      "title2",
+      "art-15",
+      "Artículo 15. Violación de normas."
+    ],
+    [
+      "BOE-A-2011-13239",
+      "title6",
+      "art-66",
+      "Artículo 66. Pagos a subcontratistas y suministradores."
     ]
   ],
   "motiven": [
@@ -44317,6 +44755,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title2",
       "art-17",
       "Artículo 17. Contenido del escrito de oposición."
+    ],
+    [
+      "BOE-A-2013-12887",
+      "title2",
+      "art-15",
+      "Artículo 15. Protección de datos personales."
     ]
   ],
   "motivando": [
@@ -44439,6 +44883,30 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title3",
       "art-5",
       "Artículo 5. Modificación de la Ley 9/2017, de 8 de novi"
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title3",
+      "art-10",
+      "Artículo 10."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title8",
+      "art-200",
+      "Artículo 200."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title8",
+      "art-201",
+      "Artículo 201."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title8",
+      "art-203",
+      "Artículo 203."
     ]
   ],
   "monte": [
@@ -44645,6 +45113,18 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title6",
       "art-361",
       "Artículo 361."
+    ],
+    [
+      "BOE-A-1979-23945",
+      "title7",
+      "art-38",
+      "Artículo 38. Entidades aseguradoras."
+    ],
+    [
+      "BOE-A-1979-23945",
+      "title8",
+      "art-45",
+      "Artículo 45. Funciones del Consorcio de Compensación de"
     ]
   ],
   "monaco": [
@@ -45183,6 +45663,30 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title6",
       "art-87",
       "Artículo 87. Tipos de gravamen en el Impuesto sobre Soc"
+    ],
+    [
+      "BOE-A-2013-12913",
+      "title2",
+      "art-43",
+      "Artículo 43. Vigencia de la declaración de impacto ambi"
+    ],
+    [
+      "BOE-A-2007-15820",
+      "title2",
+      "art-6",
+      "Artículo 6. Documentos reconocidos."
+    ],
+    [
+      "BOE-A-2007-15820",
+      "title2",
+      "art-35",
+      "Artículo 35. Empresas instaladoras y empresas mantenedo"
+    ],
+    [
+      "BOE-A-2007-15820",
+      "title2",
+      "art-37",
+      "Artículo 37. Requisitos para el ejercicio de la activid"
     ]
   ],
   "montada": [
@@ -46101,6 +46605,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title3",
       "art-27",
       "Artículo 27. Incentivos fiscales para inversiones en em"
+    ],
+    [
+      "BOE-A-2020-17339",
+      "title6",
+      "art-67",
+      "Artículo 67. Impuesto sobre Actividades Económicas."
     ]
   ],
   "mortis": [
@@ -46511,6 +47021,78 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title6",
       "art-93",
       "Artículo 93. Base liquidable."
+    ],
+    [
+      "BOE-A-1987-28141",
+      "title3",
+      "art-5",
+      "Artículo 5. Sujetos pasivos."
+    ],
+    [
+      "BOE-A-1987-28141",
+      "title3",
+      "art-8",
+      "Artículo 8. Responsables subsidiarios."
+    ],
+    [
+      "BOE-A-1987-28141",
+      "title4",
+      "art-9",
+      "Artículo 9. Base imponible."
+    ],
+    [
+      "BOE-A-1987-28141",
+      "title4",
+      "art-11",
+      "Artículo 11. Adición de bienes."
+    ],
+    [
+      "BOE-A-1987-28141",
+      "title5",
+      "art-20",
+      "Artículo 20. Base liquidable."
+    ],
+    [
+      "BOE-A-1987-28141",
+      "title7",
+      "art-22",
+      "Artículo 22. Cuota tributaria."
+    ],
+    [
+      "BOE-A-1987-28141",
+      "title7",
+      "art-23-bis",
+      "Artículo 23 bis. Bonificación de la cuota en Ceuta y Me"
+    ],
+    [
+      "BOE-A-1987-28141",
+      "title9",
+      "art-30",
+      "Artículo 30. Acumulación de donaciones y contratos y pa"
+    ],
+    [
+      "BOE-A-1995-16257",
+      "title2",
+      "art-9",
+      "Artículo 9. Transmisión de la explotación."
+    ],
+    [
+      "BOE-A-1995-16257",
+      "title2",
+      "art-10",
+      "Artículo 10. Explotación bajo una sola linde."
+    ],
+    [
+      "BOE-A-1995-16257",
+      "title2",
+      "art-11",
+      "Artículo 11. Transmisión parcial de explotaciones y de "
+    ],
+    [
+      "BOE-A-1995-16257",
+      "title2",
+      "art-20",
+      "Artículo 20. Beneficios fiscales especiales."
     ]
   ],
   "motorizados": [
@@ -46643,6 +47225,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title3",
       "art-53",
       "Artículo 53. Importaciones de material audiovisual prod"
+    ],
+    [
+      "BOE-A-2025-25393",
+      "title1",
+      "art-7",
+      "Artículo 7. Criterios objetivos de otorgamiento."
     ]
   ],
   "modificarla": [
@@ -47021,6 +47609,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title4",
       "art-39",
       "Artículo 39. Limitación del señalamiento inicial de las"
+    ],
+    [
+      "BOE-A-2020-17339",
+      "title4",
+      "art-38",
+      "Artículo 38. Limitación del señalamiento inicial de las"
     ]
   ],
   "monopolisticas": [
@@ -47741,6 +48335,18 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title2",
       "art-15",
       "Artículo 15. Seguimiento de las pruebas."
+    ],
+    [
+      "BOE-A-2002-4919",
+      "title1",
+      "art-7",
+      "Artículo 7. Empresas de alquiler de motos náuticas por "
+    ],
+    [
+      "BOE-A-2002-4919",
+      "title1",
+      "art-8",
+      "Artículo 8. Registro de actividades."
     ]
   ],
   "monitor": [
@@ -47839,6 +48445,18 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title4",
       "art-121",
       "Artículo 121. Requisitos de las cámaras acorazadas y de"
+    ],
+    [
+      "BOE-A-2002-4919",
+      "title1",
+      "art-2",
+      "Artículo 2. Modalidades de utilización."
+    ],
+    [
+      "BOE-A-2002-4919",
+      "title1",
+      "art-7",
+      "Artículo 7. Empresas de alquiler de motos náuticas por "
     ]
   ],
   "monitoras": [
@@ -47979,6 +48597,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title3",
       "art-8",
       "Artículo 8. Órganos de evaluación y funciones."
+    ],
+    [
+      "BOE-A-2020-10194",
+      "title4",
+      "art-11",
+      "Artículo 11. Elección de los cargos."
     ]
   ],
   "modernos": [
@@ -48227,6 +48851,18 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title5",
       "articulo-veinte-provision-de-puestos-de-trabajo",
       "Artículo veinte. Provisión de puestos de trabajo."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title11",
+      "art-242",
+      "Artículo 242."
+    ],
+    [
+      "BOE-A-2017-3550",
+      "title2",
+      "art-27",
+      "Artículo 27. Falta de claridad o de coherencia."
     ]
   ],
   "motivaciones": [
@@ -48589,6 +49225,24 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title7",
       "art-95",
       "Artículo 95. Participación de las Comunidades Autónomas"
+    ],
+    [
+      "BOE-A-2020-17339",
+      "title6",
+      "art-75",
+      "Artículo 75. Tasa por reserva del dominio público radio"
+    ],
+    [
+      "BOE-A-1995-16257",
+      "title2",
+      "art-7",
+      "Artículo 7. Situaciones de preferencia."
+    ],
+    [
+      "BOE-A-2025-25393",
+      "title1",
+      "art-12",
+      "Artículo 12. Criterios aplicables a la territorializaci"
     ]
   ],
   "motivaba": [
@@ -48881,6 +49535,54 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "art-16-ter",
       "Artículo 16 ter. Formalización en escritura pública de "
+    ],
+    [
+      "BOE-A-2020-5315",
+      "title1",
+      "art-7",
+      "Artículo 7. Disposiciones generales sobre las moratoria"
+    ],
+    [
+      "BOE-A-2020-5315",
+      "title1",
+      "art-8",
+      "Artículo 8. Régimen excepcional de formalización de las"
+    ],
+    [
+      "BOE-A-2020-7432",
+      "title5",
+      "art-18",
+      "Artículo 18. Moratoria temporal en el pago del principa"
+    ],
+    [
+      "BOE-A-2020-7432",
+      "title5",
+      "art-19",
+      "Artículo 19. Definición de dificultades financieras."
+    ],
+    [
+      "BOE-A-2020-7432",
+      "title5",
+      "art-20",
+      "Artículo 20. Solicitud de la moratoria."
+    ],
+    [
+      "BOE-A-2020-7432",
+      "title5",
+      "art-21",
+      "Artículo 21. Concesión y efectos de la moratoria."
+    ],
+    [
+      "BOE-A-2020-7432",
+      "title5",
+      "art-22",
+      "Artículo 22. Consecuencias de la aplicación indebida po"
+    ],
+    [
+      "BOE-A-2020-7432",
+      "title5",
+      "art-23",
+      "Artículo 23. Régimen de supervisión y sanción."
     ]
   ],
   "modulo": [
@@ -50189,6 +50891,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2022-23052",
+      "title2",
+      "art-6",
+      "Artículo 6. Plan de abonado."
     ]
   ],
   "modernizar": [
@@ -50227,6 +50935,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "art-10",
       "Artículo 10. Documentación que acompaña a la solicitud."
+    ],
+    [
+      "BOE-A-1995-16257",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "moratorias": [
@@ -50355,6 +51069,48 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title6",
       "art-57",
       "Artículo 57. Modificación de la Ley 11/2010, de 28 de j"
+    ],
+    [
+      "BOE-A-2020-5315",
+      "title1",
+      "art-6",
+      "Artículo 6. Acuerdos marco sectoriales promovidos por l"
+    ],
+    [
+      "BOE-A-2020-5315",
+      "title1",
+      "art-7",
+      "Artículo 7. Disposiciones generales sobre las moratoria"
+    ],
+    [
+      "BOE-A-2020-5315",
+      "title1",
+      "art-8",
+      "Artículo 8. Régimen excepcional de formalización de las"
+    ],
+    [
+      "BOE-A-2020-7432",
+      "title5",
+      "art-20",
+      "Artículo 20. Solicitud de la moratoria."
+    ],
+    [
+      "BOE-A-2020-7432",
+      "title5",
+      "art-23",
+      "Artículo 23. Régimen de supervisión y sanción."
+    ],
+    [
+      "BOE-A-2020-7432",
+      "title5",
+      "art-25",
+      "Artículo 25. Condiciones de reequilibrio económico de l"
+    ],
+    [
+      "BOE-A-2020-7432",
+      "title6",
+      "art-33",
+      "Artículo 33. Mantenimiento de la condición de convenido"
     ]
   ],
   "mobiliarias": [
@@ -50577,6 +51333,18 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title6",
       "art-85",
       "Artículo 85. Deducciones de la cuota."
+    ],
+    [
+      "BOE-A-2020-17339",
+      "title4",
+      "art-40",
+      "Artículo 40. Pensiones no revalorizables."
+    ],
+    [
+      "BOE-A-2020-501",
+      "title1",
+      "art-1",
+      "Artículo 1. Normas sobre determinación y revalorización"
     ]
   ],
   "modificandola": [
@@ -51523,6 +52291,84 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "art-22",
       "Artículo 22. Tasa por derechos de examen para las titul"
+    ],
+    [
+      "BOE-A-2024-2850",
+      "title1",
+      "art-4",
+      "Artículo 4. Limitaciones específicas a las emisiones de"
+    ],
+    [
+      "BOE-A-2002-4919",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2002-4919",
+      "title1",
+      "art-2",
+      "Artículo 2. Modalidades de utilización."
+    ],
+    [
+      "BOE-A-2002-4919",
+      "title1",
+      "art-3",
+      "Artículo 3. Matriculación y seguro de responsabilidad c"
+    ],
+    [
+      "BOE-A-2002-4919",
+      "title1",
+      "art-4",
+      "Artículo 4. Edad mínima."
+    ],
+    [
+      "BOE-A-2002-4919",
+      "title1",
+      "art-5",
+      "Artículo 5. Titulación exigida para el gobierno de las "
+    ],
+    [
+      "BOE-A-2002-4919",
+      "title1",
+      "art-6",
+      "Artículo 6. Uso particular de las motos náuticas."
+    ],
+    [
+      "BOE-A-2002-4919",
+      "title1",
+      "art-7",
+      "Artículo 7. Empresas de alquiler de motos náuticas por "
+    ],
+    [
+      "BOE-A-2002-4919",
+      "title1",
+      "art-8",
+      "Artículo 8. Registro de actividades."
+    ],
+    [
+      "BOE-A-2002-4919",
+      "title1",
+      "art-10",
+      "Artículo 10. Zonas y períodos permitidos de navegación."
+    ],
+    [
+      "BOE-A-2002-4919",
+      "title1",
+      "art-11",
+      "Artículo 11. Placa de Normas Básicas de Seguridad."
+    ],
+    [
+      "BOE-A-2002-4919",
+      "title1",
+      "art-12",
+      "Artículo 12. Régimen sancionador."
+    ],
+    [
+      "BOE-A-2002-4919",
+      "title1",
+      "art-13",
+      "Artículo 13. Condiciones de seguridad de los nuevos uso"
     ]
   ],
   "moto": [
@@ -51549,6 +52395,60 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "art-22",
       "Artículo 22. Tasa por derechos de examen para las titul"
+    ],
+    [
+      "BOE-A-2002-4919",
+      "title1",
+      "art-2",
+      "Artículo 2. Modalidades de utilización."
+    ],
+    [
+      "BOE-A-2002-4919",
+      "title1",
+      "art-4",
+      "Artículo 4. Edad mínima."
+    ],
+    [
+      "BOE-A-2002-4919",
+      "title1",
+      "art-5",
+      "Artículo 5. Titulación exigida para el gobierno de las "
+    ],
+    [
+      "BOE-A-2002-4919",
+      "title1",
+      "art-6",
+      "Artículo 6. Uso particular de las motos náuticas."
+    ],
+    [
+      "BOE-A-2002-4919",
+      "title1",
+      "art-7",
+      "Artículo 7. Empresas de alquiler de motos náuticas por "
+    ],
+    [
+      "BOE-A-2002-4919",
+      "title1",
+      "art-8",
+      "Artículo 8. Registro de actividades."
+    ],
+    [
+      "BOE-A-2002-4919",
+      "title1",
+      "art-9",
+      "Artículo 9. Elementos de seguridad."
+    ],
+    [
+      "BOE-A-2002-4919",
+      "title1",
+      "art-10",
+      "Artículo 10. Zonas y períodos permitidos de navegación."
+    ],
+    [
+      "BOE-A-2002-4919",
+      "title1",
+      "art-11",
+      "Artículo 11. Placa de Normas Básicas de Seguridad."
     ]
   ],
   "moroso": [
@@ -51915,6 +52815,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title6",
       "art-53",
       "Artículo 53. Comunicación a la OEPM de procedimientos a"
+    ],
+    [
+      "BOE-A-1987-16791",
+      "title3",
+      "art-39",
+      "Artículo 39"
     ]
   ],
   "mostrasen": [
@@ -52313,6 +53219,30 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title6",
       "art-68",
       "Artículo 68. Tipos de gravamen en el Impuesto sobre Soc"
+    ],
+    [
+      "BOE-A-2017-3550",
+      "title5",
+      "art-72",
+      "Artículo 72. Datos inscribibles."
+    ],
+    [
+      "BOE-A-2017-3550",
+      "title6",
+      "art-80",
+      "Artículo 80. Contenido de la solicitud de inscripción d"
+    ],
+    [
+      "BOE-A-2017-3550",
+      "title6",
+      "art-82",
+      "Artículo 82. Procedimiento de inscripción de cesiones, "
+    ],
+    [
+      "BOE-A-1985-8124",
+      "title2",
+      "art-7",
+      "Art. 7. Requisitos de acceso al subsidio."
     ]
   ],
   "molestia": [
@@ -52515,6 +53445,18 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title7",
       "art-59",
       "Artículo 59. Infracciones de los usuarios y centros de "
+    ],
+    [
+      "BOE-A-2007-15820",
+      "title2",
+      "art-11",
+      "Artículo 11. Bienestar e higiene."
+    ],
+    [
+      "BOE-A-2007-15820",
+      "title2",
+      "art-13",
+      "Artículo 13. Seguridad."
     ]
   ],
   "mostrar": [
@@ -52793,6 +53735,18 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title6",
       "art-153",
       "Artículo 153. Infracciones leves."
+    ],
+    [
+      "BOE-A-1991-628",
+      "title3",
+      "art-22",
+      "Artículo 22. Prácticas señuelo y prácticas promocionale"
+    ],
+    [
+      "BOE-A-2025-23372",
+      "title9",
+      "art-34",
+      "Artículo 34. Contabilidad."
     ]
   ],
   "monodosis": [
@@ -53757,6 +54711,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title6",
       "art-95",
       "Artículo 95. Cuota tributaria."
+    ],
+    [
+      "BOE-A-1987-28141",
+      "title7",
+      "art-22",
+      "Artículo 22. Cuota tributaria."
     ]
   ],
   "modulaciones": [
@@ -54295,6 +55255,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "articulo-sexto",
       "Artículo sexto."
+    ],
+    [
+      "BOE-A-1987-16791",
+      "title6",
+      "art-108",
+      "Artículo 108"
     ]
   ],
   "morales": [
@@ -54423,6 +55389,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title5",
       "art-106",
       "Artículo 106. Daños morales complementarios por perjuic"
+    ],
+    [
+      "BOE-A-1984-6194",
+      "title22",
+      "art-460",
+      "Art. 460."
     ]
   ],
   "modifico": [
@@ -54819,6 +55791,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title20",
       "art-355",
       "Artículo 355."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title7",
+      "art-110",
+      "Artículo 110."
     ]
   ],
   "moradores": [
@@ -55885,6 +56863,18 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title4",
       "art-47",
       "Artículo 47. Revalorización y modificación de los valor"
+    ],
+    [
+      "BOE-A-2020-17339",
+      "title4",
+      "art-39",
+      "Artículo 39. Revalorización y modificación de los valor"
+    ],
+    [
+      "BOE-A-2020-501",
+      "title1",
+      "art-1",
+      "Artículo 1. Normas sobre determinación y revalorización"
     ]
   ],
   "monofonicos": [
@@ -55935,6 +56925,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title6",
       "art-67",
       "Artículo 67. Tasa por reserva del dominio público radio"
+    ],
+    [
+      "BOE-A-2020-17339",
+      "title6",
+      "art-75",
+      "Artículo 75. Tasa por reserva del dominio público radio"
     ]
   ],
   "monocanales": [
@@ -55985,6 +56981,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title6",
       "art-67",
       "Artículo 67. Tasa por reserva del dominio público radio"
+    ],
+    [
+      "BOE-A-2020-17339",
+      "title6",
+      "art-75",
+      "Artículo 75. Tasa por reserva del dominio público radio"
     ]
   ],
   "motril": [
@@ -56077,6 +57079,18 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "art-6",
       "Artículo 6. De los presupuestos de los Entes referidos "
+    ],
+    [
+      "BOE-A-2020-17339",
+      "title6",
+      "art-82",
+      "Artículo 82. Coeficientes correctores de aplicación a l"
+    ],
+    [
+      "BOE-A-2020-17339",
+      "title6",
+      "art-83",
+      "Artículo 83. Coeficientes correctores de aplicación a l"
     ]
   ],
   "mortales": [
@@ -57217,6 +58231,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title5",
       "art-27",
       "Artículo 27. Finalidad de la verificación de la sosteni"
+    ],
+    [
+      "BOE-A-2020-7432",
+      "title6",
+      "art-31",
+      "Artículo 31. Especialidades del derecho de superficie o"
     ]
   ],
   "modelizando": [
@@ -58093,6 +59113,18 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title4",
       "art-12",
       "Artículo 12. Sistema de ayudas extraordinarias al secto"
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title8",
+      "art-209",
+      "Artículo 209."
+    ],
+    [
+      "BOE-A-1995-16257",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "monografia": [
@@ -58227,6 +59259,18 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title8",
       "art-37",
       "Artículo 37. Actuaciones de inspección."
+    ],
+    [
+      "BOE-A-2002-4919",
+      "title1",
+      "art-2",
+      "Artículo 2. Modalidades de utilización."
+    ],
+    [
+      "BOE-A-2002-4919",
+      "title1",
+      "art-7",
+      "Artículo 7. Empresas de alquiler de motos náuticas por "
     ]
   ],
   "motocultores": [
@@ -58883,6 +59927,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title3",
       "art-16",
       "Artículo 16. Cuantía de la tasa."
+    ],
+    [
+      "BOE-A-2018-12836",
+      "title4",
+      "art-18",
+      "Artículo 18. Recuperación de las inversiones, o su valo"
     ]
   ],
   "mondas": [
@@ -58981,6 +60031,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title4",
       "art-11",
       "Artículo 11."
+    ],
+    [
+      "BOE-A-1979-23945",
+      "title10",
+      "art-57",
+      "Artículo 57. Normas para la distribución."
     ]
   ],
   "monetiformes": [
@@ -59623,6 +60679,14 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title3",
       "art-68",
       "Artículo 68. Identificación."
+    ]
+  ],
+  "moncloa": [
+    [
+      "BOE-A-2025-15653",
+      "title1",
+      "art-9",
+      "Artículo 9. Departamento de Seguridad."
     ]
   ]
 };

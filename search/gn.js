@@ -139,6 +139,12 @@ window.BOE_SEARCH_SHARDS["gn"] = {
       "title5",
       "art-34",
       "Artículo 34. Actividades sujetas a liquidación."
+    ],
+    [
+      "BOE-A-2024-2850",
+      "title1",
+      "art-4",
+      "Artículo 4. Limitaciones específicas a las emisiones de"
     ]
   ],
   "gnc": [

@@ -3067,6 +3067,30 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title5",
       "art-34",
       "Artículo 34. Operador del sistema."
+    ],
+    [
+      "BOE-A-2025-15653",
+      "title1",
+      "art-8",
+      "Artículo 8. Departamento de Protocolo."
+    ],
+    [
+      "BOE-A-2020-5315",
+      "title1",
+      "art-8",
+      "Artículo 8. Régimen excepcional de formalización de las"
+    ],
+    [
+      "BOE-A-2006-20369",
+      "title1",
+      "art-4",
+      "Artículo 4. Funciones."
+    ],
+    [
+      "BOE-A-2007-20635",
+      "title6",
+      "art-59",
+      "Artículo 59. Comisión de Cooperación entre la Comunidad"
     ]
   ],
   "biodiversidad": [
@@ -4711,6 +4735,48 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title1",
       "art-14",
       "Artículo 14. Información alimentaria voluntaria."
+    ],
+    [
+      "BOE-A-2020-6745",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2017-3550",
+      "title2",
+      "art-2",
+      "Artículo 2. Requisitos de la instancia de la solicitud "
+    ],
+    [
+      "BOE-A-2017-3550",
+      "title2",
+      "art-4",
+      "Artículo 4. Requisitos de la descripción en las invenci"
+    ],
+    [
+      "BOE-A-2017-3550",
+      "title2",
+      "art-5",
+      "Artículo 5. Condiciones para el acceso público a la mat"
+    ],
+    [
+      "BOE-A-2017-3550",
+      "title2",
+      "art-6",
+      "Artículo 6. Figura del experto independiente."
+    ],
+    [
+      "BOE-A-2017-3550",
+      "title5",
+      "art-76",
+      "Artículo 76. Consulta pública de expedientes."
+    ],
+    [
+      "BOE-A-2022-23052",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "bilaterales": [
@@ -5367,6 +5433,48 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title6",
       "art-50",
       "Artículo 50. Fomento de la internacionalización de la e"
+    ],
+    [
+      "BOE-A-2025-15653",
+      "title1",
+      "art-3",
+      "Artículo 3. Dirección y estructura del Gabinete del Pre"
+    ],
+    [
+      "BOE-A-2007-20635",
+      "title6",
+      "art-57",
+      "Artículo 57. Disposiciones generales."
+    ],
+    [
+      "BOE-A-2020-17339",
+      "title5",
+      "art-53",
+      "Artículo 53. Fondo para la Promoción del Desarrollo (FO"
+    ],
+    [
+      "BOE-A-2020-17339",
+      "title5",
+      "art-54",
+      "Artículo 54. Fondo de Cooperación para Agua y Saneamien"
+    ],
+    [
+      "BOE-A-2020-17339",
+      "title5",
+      "art-55",
+      "Artículo 55. Fondo para la Internacionalización de la E"
+    ],
+    [
+      "BOE-A-2013-12913",
+      "title2",
+      "art-49",
+      "Artículo 49. Consultas a otros Estados en los procedimi"
+    ],
+    [
+      "BOE-A-2013-12913",
+      "title2",
+      "art-50",
+      "Artículo 50. Consultas de otros Estados en sus procedim"
     ]
   ],
   "biologicas": [
@@ -5747,6 +5855,78 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title6",
       "art-58",
       "Artículo 58."
+    ],
+    [
+      "BOE-A-2017-3550",
+      "title2",
+      "art-24",
+      "Artículo 24. Notificación de defectos."
+    ],
+    [
+      "BOE-A-2017-3550",
+      "title2",
+      "art-26",
+      "Artículo 26. Contenido del informe sobre el estado de l"
+    ],
+    [
+      "BOE-A-2017-3550",
+      "title2",
+      "art-31",
+      "Artículo 31. Publicación de la solicitud y del informe "
+    ],
+    [
+      "BOE-A-2017-3550",
+      "title2",
+      "art-34",
+      "Artículo 34. Examen sustantivo y resolución."
+    ],
+    [
+      "BOE-A-2017-3550",
+      "title2",
+      "art-35",
+      "Artículo 35. Concesión de la patente."
+    ],
+    [
+      "BOE-A-2017-3550",
+      "title2",
+      "art-38",
+      "Artículo 38. Traslado de las oposiciones al titular de "
+    ],
+    [
+      "BOE-A-2017-3550",
+      "title2",
+      "art-39",
+      "Artículo 39. Examen de las oposiciones y resolución."
+    ],
+    [
+      "BOE-A-2017-3550",
+      "title2",
+      "art-41",
+      "Artículo 41. Solicitud de revocación o limitación."
+    ],
+    [
+      "BOE-A-2017-3550",
+      "title5",
+      "art-64",
+      "Artículo 64. Modificaciones de la solicitud de patente "
+    ],
+    [
+      "BOE-A-2017-3550",
+      "title5",
+      "art-65",
+      "Artículo 65. Rectificación de errores en documentos rem"
+    ],
+    [
+      "BOE-A-2017-3550",
+      "title9",
+      "art-95",
+      "Artículo 95. Procedimiento para la protección definitiv"
+    ],
+    [
+      "BOE-A-2022-23052",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación y criterios de identif"
     ]
   ],
   "billete": [
@@ -6537,6 +6717,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title1",
       "art-5",
       "Artículo 5. Actividades de seguridad privada."
+    ],
+    [
+      "BOE-A-2020-7432",
+      "title5",
+      "art-24",
+      "Artículo 24. Reequilibrio económico de los contratos de"
     ]
   ],
   "bienal": [
@@ -7483,6 +7669,24 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title3",
       "art-14",
       "Artículo 14. Funciones."
+    ],
+    [
+      "BOE-A-2017-3550",
+      "title2",
+      "art-13",
+      "Artículo 13. Prioridad de la solicitud de patente."
+    ],
+    [
+      "BOE-A-2017-3550",
+      "title2",
+      "art-17",
+      "Artículo 17. Requisitos para obtener fecha de presentac"
+    ],
+    [
+      "BOE-A-2025-23372",
+      "title4",
+      "art-17",
+      "Artículo 17. El Departamento de Documentación y Difusió"
     ]
   ],
   "bibliotecas": [
@@ -8259,6 +8463,30 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title6",
       "art-78",
       "Artículo 78. Tipos impositivos."
+    ],
+    [
+      "BOE-A-2018-12699",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2007-20635",
+      "title7",
+      "art-70",
+      "Artículo 70. Competencias exclusivas."
+    ],
+    [
+      "BOE-A-2007-20635",
+      "title7",
+      "art-76",
+      "Artículo 76. Competencias de ejecución."
+    ],
+    [
+      "BOE-A-2023-7417",
+      "title3",
+      "art-23",
+      "Artículo 23. Bienes y servicios de carácter cultural e "
     ]
   ],
   "biotica": [
@@ -9563,6 +9791,18 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title3",
       "art-34",
       "Artículo 34. Tablas de mortalidad, de supervivencia, de"
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title11",
+      "art-250",
+      "Artículo 250."
+    ],
+    [
+      "BOE-A-2013-12887",
+      "title2",
+      "art-15",
+      "Artículo 15. Protección de datos personales."
     ]
   ],
   "biometricas": [
@@ -10303,6 +10543,18 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title32",
       "art-731-bis",
       "Artículo 731 bis."
+    ],
+    [
+      "BOE-A-2018-12699",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito objetivo de aplicación."
+    ],
+    [
+      "BOE-A-2018-12699",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "biotecnologia": [
@@ -10971,6 +11223,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title4",
       "art-30",
       "Artículo 30. Obligaciones y derechos de los productores"
+    ],
+    [
+      "BOE-A-2022-23052",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "bibliografia": [
@@ -11233,6 +11491,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title4",
       "art-43",
       "Artículo 43. Determinación inicial de pensiones de Clas"
+    ],
+    [
+      "BOE-A-2020-17339",
+      "title4",
+      "art-36",
+      "Artículo 36. Determinación inicial de las pensiones del"
     ]
   ],
   "bicentenario": [
@@ -12161,6 +12425,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title1",
       "art-5",
       "Artículo 5. Condiciones generales de aplicación de las "
+    ],
+    [
+      "BOE-A-2018-12836",
+      "title4",
+      "art-16",
+      "Artículo 16. Modificaciones de los programas operativos"
     ]
   ],
   "bimestre": [
@@ -12331,6 +12601,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title1",
       "art-2",
       "Artículo 2. Modificación de la Ley 43/1995, de 27 de di"
+    ],
+    [
+      "BOE-A-2022-23052",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "biorresiduos": [
@@ -13019,6 +13295,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title5",
       "art-125",
       "Artículo 125. Modificaciones de la Ley 25/1990, de 20 d"
+    ],
+    [
+      "BOE-A-2007-20635",
+      "title7",
+      "art-74",
+      "Artículo 74. Competencias sobre sanidad."
     ]
   ],
   "bilingue": [
@@ -13323,6 +13605,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title8",
       "art-199",
       "Artículo 199. Desarrollo tecnológico y biotecnológico."
+    ],
+    [
+      "BOE-A-2007-20635",
+      "title3",
+      "art-16",
+      "Artículo 16. Principios rectores de las políticas públi"
     ]
   ],
   "bioeconomia": [
@@ -14433,6 +14721,24 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title1",
       "art-5",
       "Artículo 5. De los presupuestos de los Entes referidos "
+    ],
+    [
+      "BOE-A-2020-17339",
+      "title6",
+      "art-80",
+      "Artículo 80. Cánones ferroviarios."
+    ],
+    [
+      "BOE-A-2020-17339",
+      "title6",
+      "art-82",
+      "Artículo 82. Coeficientes correctores de aplicación a l"
+    ],
+    [
+      "BOE-A-2020-17339",
+      "title6",
+      "art-83",
+      "Artículo 83. Coeficientes correctores de aplicación a l"
     ]
   ],
   "bibliometricos": [
@@ -14561,6 +14867,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title1",
       "art-8",
       "Artículo 8. Dirección General de Cartera Básica de Serv"
+    ],
+    [
+      "BOE-A-2007-20635",
+      "title7",
+      "art-74",
+      "Artículo 74. Competencias sobre sanidad."
     ]
   ],
   "biparentales": [
@@ -15235,6 +15547,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title5",
       "art-116",
       "Artículo 116. Declaración de interés general de determi"
+    ],
+    [
+      "BOE-A-2007-20635",
+      "title5",
+      "art-46",
+      "Artículo 46. La comarca."
     ]
   ],
   "bioingenieria": [
@@ -15839,6 +16157,42 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title1",
       "art-4",
       "Artículo 4. Garantía de suministro de agua y energía a "
+    ]
+  ],
+  "binaria": [
+    [
+      "BOE-A-2020-6745",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ]
+  ],
+  "binarias": [
+    [
+      "BOE-A-2020-6745",
+      "title3",
+      "art-31",
+      "Artículo 31. Profundidad máxima."
+    ],
+    [
+      "BOE-A-2020-6745",
+      "title3",
+      "art-36",
+      "Artículo 36. Profundidad máxima."
+    ],
+    [
+      "BOE-A-2020-6745",
+      "title3",
+      "art-41",
+      "Artículo 41. Profundidad máxima."
+    ]
+  ],
+  "binominal": [
+    [
+      "BOE-A-2021-4239",
+      "title1",
+      "art-3",
+      "Artículo 3. Definición de la estructura de cargos."
     ]
   ]
 };

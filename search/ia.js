@@ -214,5 +214,27 @@ window.BOE_SEARCH_SHARDS["ia"] = {
       "art-85",
       "Artículo 85. Cesión de rendimientos recaudatorios del I"
     ]
+  ],
+  "ia2021": [
+    [
+      "BOE-A-2020-17339",
+      "title7",
+      "art-89",
+      "Artículo 89. Cesión de rendimientos recaudatorios del I"
+    ],
+    [
+      "BOE-A-2020-17339",
+      "title7",
+      "art-97",
+      "Artículo 97. Cesión de rendimientos recaudatorios del I"
+    ]
+  ],
+  "iatm": [
+    [
+      "BOE-A-2007-20272",
+      "title1",
+      "art-9",
+      "Artículo 9. Garantía."
+    ]
   ]
 };

@@ -3971,6 +3971,36 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title1",
       "art-5",
       "Artículo 5. Condiciones generales de aplicación de las "
+    ],
+    [
+      "BOE-A-2007-20272",
+      "title2",
+      "art-13",
+      "Artículo 13. Contratos de navegación de interés público"
+    ],
+    [
+      "BOE-A-2021-4239",
+      "title1",
+      "art-3",
+      "Artículo 3. Definición de la estructura de cargos."
+    ],
+    [
+      "BOE-A-2021-4239",
+      "title1",
+      "art-4",
+      "Artículo 4. Definición de los periodos horarios."
+    ],
+    [
+      "BOE-A-2021-4239",
+      "title1",
+      "art-5",
+      "Artículo 5. Facturación de los cargos."
+    ],
+    [
+      "BOE-A-2021-4239",
+      "title1",
+      "art-6",
+      "Artículo 6. Cálculo de los precios de los términos de p"
     ]
   ],
   "tasa": [
@@ -6059,6 +6089,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title2",
       "art-6",
       "Artículo 6. Inoponibilidad por el asegurador."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title3",
+      "art-36",
+      "Artículo 36."
     ]
   ],
   "tareas": [
@@ -7323,6 +7359,24 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title8",
       "articulo-ciento-siete-instituto-nacional-de-industria",
       "Artículo ciento siete. Instituto Nacional de Industria."
+    ],
+    [
+      "BOE-A-2007-21917",
+      "title2",
+      "art-7",
+      "Artículo 7. Autoridad de protección portuaria."
+    ],
+    [
+      "BOE-A-2002-4919",
+      "title1",
+      "art-7",
+      "Artículo 7. Empresas de alquiler de motos náuticas por "
+    ],
+    [
+      "BOE-A-2023-7417",
+      "title2",
+      "art-13",
+      "Artículo 13. Perros de asistencia."
     ]
   ],
   "taquillas": [
@@ -7843,6 +7897,54 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title1",
       "articulo-decimoseptimo",
       "Artículo decimoséptimo."
+    ],
+    [
+      "BOE-A-2017-3550",
+      "title2",
+      "art-13",
+      "Artículo 13. Prioridad de la solicitud de patente."
+    ],
+    [
+      "BOE-A-2017-3550",
+      "title2",
+      "art-14",
+      "Artículo 14. Corrección o adición de una reivindicación"
+    ],
+    [
+      "BOE-A-2017-3550",
+      "title2",
+      "art-15",
+      "Artículo 15. Exhibición en exposiciones oficiales u ofi"
+    ],
+    [
+      "BOE-A-2017-3550",
+      "title2",
+      "art-17",
+      "Artículo 17. Requisitos para obtener fecha de presentac"
+    ],
+    [
+      "BOE-A-2017-3550",
+      "title4",
+      "art-58",
+      "Artículo 58. Solicitud de modelo de utilidad."
+    ],
+    [
+      "BOE-A-2017-3550",
+      "title12",
+      "art-108",
+      "Artículo 108. Acreditación de la representación en inve"
+    ],
+    [
+      "BOE-A-2011-13239",
+      "title4",
+      "art-37",
+      "Artículo 37. Formalización del contrato."
+    ],
+    [
+      "BOE-A-2025-25393",
+      "title1",
+      "art-13",
+      "Artículo 13. Deber de información."
     ]
   ],
   "tacita": [
@@ -8663,6 +8765,54 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title1",
       "art-11",
       "Artículo 11. Publicidad de las tarifas de las tasas con"
+    ],
+    [
+      "BOE-A-1987-14115",
+      "title2",
+      "art-13",
+      "Artículo 13."
+    ],
+    [
+      "BOE-A-1987-14115",
+      "title2",
+      "art-20",
+      "Artículo 20."
+    ],
+    [
+      "BOE-A-1987-14115",
+      "title2",
+      "art-26",
+      "Artículo 26."
+    ],
+    [
+      "BOE-A-1987-14115",
+      "title2",
+      "art-27",
+      "Artículo 27."
+    ],
+    [
+      "BOE-A-1987-14115",
+      "title5",
+      "art-42",
+      "Artículo 42."
+    ],
+    [
+      "BOE-A-2013-12913",
+      "title1",
+      "art-9",
+      "Artículo 9. Obligaciones generales."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title8",
+      "art-203",
+      "Artículo 203."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title11",
+      "art-240",
+      "Artículo 240."
     ]
   ],
   "tablones": [
@@ -8773,6 +8923,30 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title4",
       "art-20",
       "Artículo 20. Anverso y reverso de las entradas."
+    ],
+    [
+      "BOE-A-1987-14115",
+      "title2",
+      "art-26",
+      "Artículo 26."
+    ],
+    [
+      "BOE-A-1987-14115",
+      "title2",
+      "art-27",
+      "Artículo 27."
+    ],
+    [
+      "BOE-A-1987-14115",
+      "title5",
+      "art-42",
+      "Artículo 42."
+    ],
+    [
+      "BOE-A-1989-18727",
+      "title2",
+      "art-2",
+      "Artículo 2."
     ]
   ],
   "tasacion": [
@@ -13003,6 +13177,48 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title1",
       "articulo-primero-modificacion-del-texto-refundido-de-la-ley-",
       "Artículo primero. Modificación del texto refundido de l"
+    ],
+    [
+      "BOE-A-2020-17339",
+      "title3",
+      "art-23",
+      "Artículo 23. Personal laboral del sector público estata"
+    ],
+    [
+      "BOE-A-2020-6745",
+      "title2",
+      "art-11",
+      "Artículo 11. Exposición al medio hiperbárico y gestión "
+    ],
+    [
+      "BOE-A-2020-6745",
+      "title3",
+      "art-18",
+      "Artículo 18. Modalidad de buceo recreativo en técnica d"
+    ],
+    [
+      "BOE-A-2020-6745",
+      "title3",
+      "art-31",
+      "Artículo 31. Profundidad máxima."
+    ],
+    [
+      "BOE-A-2020-6745",
+      "title3",
+      "art-36",
+      "Artículo 36. Profundidad máxima."
+    ],
+    [
+      "BOE-A-2020-6745",
+      "title3",
+      "art-41",
+      "Artículo 41. Profundidad máxima."
+    ],
+    [
+      "BOE-A-2020-6745",
+      "title3",
+      "art-46",
+      "Artículo 46. Profundidad máxima."
     ]
   ],
   "taxonomia": [
@@ -13269,6 +13485,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title4",
       "art-12",
       "Artículo 12. Obligaciones y responsabilidades."
+    ],
+    [
+      "BOE-A-1979-23945",
+      "title4",
+      "art-20",
+      "Artículo 20. Catástrofe o calamidad nacional."
     ]
   ],
   "tarifa": [
@@ -14317,6 +14539,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title17",
       "art-184",
       "Artículo 184."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title7",
+      "art-118",
+      "Artículo 118."
     ]
   ],
   "tasador": [
@@ -14579,6 +14807,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title6",
       "art-104",
       "Artículo 104. Tasas."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title7",
+      "art-154",
+      "Artículo 154."
     ]
   ],
   "tanques": [
@@ -15429,6 +15663,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title3",
       "art-104",
       "Artículo 104. Registro especial."
+    ],
+    [
+      "BOE-A-2020-7432",
+      "title5",
+      "art-29",
+      "Artículo 29. Prórroga de la validez del certificado de "
     ]
   ],
   "talones": [
@@ -16067,6 +16307,18 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title7",
       "art-84",
       "Artículo 84. Sujetos pasivos."
+    ],
+    [
+      "BOE-A-2018-12699",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title11",
+      "art-250",
+      "Artículo 250."
     ]
   ],
   "tala": [
@@ -16589,6 +16841,18 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title9",
       "art-104",
       "Artículo 104. Bases y tipos de cotización a la Segurida"
+    ],
+    [
+      "BOE-A-2020-17339",
+      "title8",
+      "art-119",
+      "Artículo 119. Bases y tipos de cotización a la Segurida"
+    ],
+    [
+      "BOE-A-2023-7417",
+      "title3",
+      "art-24",
+      "Artículo 24. Bienes y servicios deportivos, recreativos"
     ]
   ],
   "tarjeta": [
@@ -17795,6 +18059,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-2-2006-de-3-d",
       "Artículo único. Modificación de la Ley Orgánica 2/2006,"
+    ],
+    [
+      "BOE-A-2006-6248",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "tableros": [
@@ -19069,6 +19339,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title3",
       "art-35",
       "Artículo 35. Atracción de talento."
+    ],
+    [
+      "BOE-A-2025-15653",
+      "title1",
+      "art-4",
+      "Artículo 4. Dirección Adjunta del Gabinete del Presiden"
     ]
   ],
   "tamanos": [
@@ -19591,6 +19867,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title5",
       "art-28",
       "Artículo 28."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title3",
+      "art-38",
+      "Artículo 38."
     ]
   ],
   "taxativo": [
@@ -19783,6 +20065,18 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title1",
       "art-6",
       "Artículo 6. De los presupuestos de los Entes referidos "
+    ],
+    [
+      "BOE-A-2020-17339",
+      "title6",
+      "art-82",
+      "Artículo 82. Coeficientes correctores de aplicación a l"
+    ],
+    [
+      "BOE-A-2020-17339",
+      "title6",
+      "art-83",
+      "Artículo 83. Coeficientes correctores de aplicación a l"
     ]
   ],
   "taximetro": [
@@ -20217,6 +20511,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title10",
       "art-379",
       "Artículo 379. Prueba y oposición sobre las tachas."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title9",
+      "art-215",
+      "Artículo 215."
     ]
   ],
   "tachar": [
@@ -20929,6 +21229,24 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title6",
       "art-71",
       "Artículo 71. Cánones ferroviarios."
+    ],
+    [
+      "BOE-A-2020-17339",
+      "title6",
+      "art-80",
+      "Artículo 80. Cánones ferroviarios."
+    ],
+    [
+      "BOE-A-2021-4239",
+      "title1",
+      "art-3",
+      "Artículo 3. Definición de la estructura de cargos."
+    ],
+    [
+      "BOE-A-2021-4239",
+      "title1",
+      "art-7",
+      "Artículo 7. Aprobación y publicación de los precios de "
     ]
   ],
   "taurina": [
@@ -21211,6 +21529,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title1",
       "articulo-segundo",
       "Artículo segundo."
+    ],
+    [
+      "BOE-A-2006-6248",
+      "title1",
+      "art-3",
+      "Artículo 3. Régimen jurídico."
     ]
   ],
   "tallo": [
@@ -21703,6 +22027,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title1",
       "art-5",
       "Artículo 5. Protección del cliente de entidades de créd"
+    ],
+    [
+      "BOE-A-2020-5315",
+      "title1",
+      "art-7",
+      "Artículo 7. Disposiciones generales sobre las moratoria"
     ]
   ],
   "tasadoras": [
@@ -22301,6 +22631,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title4",
       "art-13",
       "Artículo 13. Incompatibilidades de los profesionales."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title7",
+      "art-184",
+      "Artículo 184."
     ]
   ],
   "tarado": [
@@ -23171,6 +23507,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title4",
       "art-43",
       "Artículo 43. Determinación inicial de pensiones de Clas"
+    ],
+    [
+      "BOE-A-2020-17339",
+      "title4",
+      "art-36",
+      "Artículo 36. Determinación inicial de las pensiones del"
     ]
   ],
   "tabulado": [
@@ -23221,6 +23563,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title6",
       "art-67",
       "Artículo 67. Tasa por reserva del dominio público radio"
+    ],
+    [
+      "BOE-A-2020-17339",
+      "title6",
+      "art-75",
+      "Artículo 75. Tasa por reserva del dominio público radio"
     ]
   ],
   "tabulados": [
@@ -23277,6 +23625,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title6",
       "art-67",
       "Artículo 67. Tasa por reserva del dominio público radio"
+    ],
+    [
+      "BOE-A-2020-17339",
+      "title6",
+      "art-75",
+      "Artículo 75. Tasa por reserva del dominio público radio"
     ]
   ],
   "tabulacion": [
@@ -23327,6 +23681,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title6",
       "art-67",
       "Artículo 67. Tasa por reserva del dominio público radio"
+    ],
+    [
+      "BOE-A-2020-17339",
+      "title6",
+      "art-75",
+      "Artículo 75. Tasa por reserva del dominio público radio"
     ]
   ],
   "talavera": [
@@ -23491,6 +23851,18 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title4",
       "art-77-bis",
       "Artículo 77 bis. Retirada de especies exóticas invasora"
+    ],
+    [
+      "BOE-A-2017-3550",
+      "title2",
+      "art-2",
+      "Artículo 2. Requisitos de la instancia de la solicitud "
+    ],
+    [
+      "BOE-A-2017-3550",
+      "title2",
+      "art-5",
+      "Artículo 5. Condiciones para el acceso público a la mat"
     ]
   ],
   "tariamente": [
@@ -24945,6 +25317,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title1",
       "art-10",
       "Artículo 10. Dirección General de Ordenación Pesquera y"
+    ],
+    [
+      "BOE-A-2021-4239",
+      "title1",
+      "art-6",
+      "Artículo 6. Cálculo de los precios de los términos de p"
     ]
   ],
   "tapado": [
@@ -25009,6 +25387,22 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title2",
       "art-13",
       "Artículo 13. Puntos de Atención al Emprendedor."
+    ]
+  ],
+  "tasen": [
+    [
+      "BOE-A-1946-2453",
+      "title7",
+      "art-129",
+      "Artículo 129."
+    ]
+  ],
+  "tau": [
+    [
+      "BOE-A-2021-4239",
+      "title1",
+      "art-6",
+      "Artículo 6. Cálculo de los precios de los términos de p"
     ]
   ]
 };

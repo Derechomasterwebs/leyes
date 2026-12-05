@@ -2009,6 +2009,18 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title3",
       "art-32",
       "Artículo 32. Nombramiento y mandato de la persona que o"
+    ],
+    [
+      "BOE-A-2020-7432",
+      "title3",
+      "art-9",
+      "Artículo 9. Medidas respecto de la tasa de ocupación."
+    ],
+    [
+      "BOE-A-1999-4527",
+      "title4",
+      "art-15",
+      "Artículo 15. Expedición y homologación del Certificado "
     ]
   ],
   "nacional": [
@@ -3323,6 +3335,96 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title2",
       "art-7",
       "Artículo 7. Emisión del informe de compatibilidad."
+    ],
+    [
+      "BOE-A-2024-2850",
+      "title1",
+      "art-4",
+      "Artículo 4. Limitaciones específicas a las emisiones de"
+    ],
+    [
+      "BOE-A-2024-2850",
+      "title1",
+      "art-7",
+      "Artículo 7. Limitaciones y prohibiciones de fondeo."
+    ],
+    [
+      "BOE-A-2007-21917",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2002-4919",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2002-4919",
+      "title1",
+      "art-2",
+      "Artículo 2. Modalidades de utilización."
+    ],
+    [
+      "BOE-A-2002-4919",
+      "title1",
+      "art-3",
+      "Artículo 3. Matriculación y seguro de responsabilidad c"
+    ],
+    [
+      "BOE-A-2002-4919",
+      "title1",
+      "art-4",
+      "Artículo 4. Edad mínima."
+    ],
+    [
+      "BOE-A-2002-4919",
+      "title1",
+      "art-5",
+      "Artículo 5. Titulación exigida para el gobierno de las "
+    ],
+    [
+      "BOE-A-2002-4919",
+      "title1",
+      "art-6",
+      "Artículo 6. Uso particular de las motos náuticas."
+    ],
+    [
+      "BOE-A-2002-4919",
+      "title1",
+      "art-7",
+      "Artículo 7. Empresas de alquiler de motos náuticas por "
+    ],
+    [
+      "BOE-A-2002-4919",
+      "title1",
+      "art-8",
+      "Artículo 8. Registro de actividades."
+    ],
+    [
+      "BOE-A-2002-4919",
+      "title1",
+      "art-10",
+      "Artículo 10. Zonas y períodos permitidos de navegación."
+    ],
+    [
+      "BOE-A-2002-4919",
+      "title1",
+      "art-11",
+      "Artículo 11. Placa de Normas Básicas de Seguridad."
+    ],
+    [
+      "BOE-A-2002-4919",
+      "title1",
+      "art-12",
+      "Artículo 12. Régimen sancionador."
+    ],
+    [
+      "BOE-A-2002-4919",
+      "title1",
+      "art-13",
+      "Artículo 13. Condiciones de seguridad de los nuevos uso"
     ]
   ],
   "navegaciones": [
@@ -3541,6 +3643,42 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title3",
       "art-12",
       "Artículo 12. Competencias profesionales, personales y s"
+    ],
+    [
+      "BOE-A-2007-20272",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2007-20272",
+      "title1",
+      "art-4",
+      "Artículo 4. Remisión de información."
+    ],
+    [
+      "BOE-A-2007-20272",
+      "title1",
+      "art-7",
+      "Artículo 7. Navegaciones de interés público."
+    ],
+    [
+      "BOE-A-2007-20272",
+      "title1",
+      "art-10",
+      "Artículo 10. Obligaciones de servicio público adicional"
+    ],
+    [
+      "BOE-A-2007-20272",
+      "title2",
+      "art-12",
+      "Artículo 12. Navegaciones de interés público garantizad"
+    ],
+    [
+      "BOE-A-2002-4919",
+      "title1",
+      "art-9",
+      "Artículo 9. Elementos de seguridad."
     ]
   ],
   "nacionales": [
@@ -4985,6 +5123,24 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title1",
       "art-19",
       "Artículo 19. Rectificación de deficiencias e inmoviliza"
+    ],
+    [
+      "BOE-A-2007-21917",
+      "title3",
+      "art-20-bis",
+      "Artículo 20 bis. Vigilancia a bordo de buques."
+    ],
+    [
+      "BOE-A-2007-20272",
+      "title1",
+      "art-5",
+      "Artículo 5. Modificación de los tráficos."
+    ],
+    [
+      "BOE-A-2007-20272",
+      "title1",
+      "art-9",
+      "Artículo 9. Garantía."
     ]
   ],
   "naviera": [
@@ -5185,6 +5341,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title1",
       "art-16",
       "Artículo 16. Medidas de denegación de acceso a determin"
+    ],
+    [
+      "BOE-A-2007-20272",
+      "title1",
+      "art-3",
+      "Artículo 3. Requisitos generales de prestación de línea"
     ]
   ],
   "navales": [
@@ -5349,6 +5511,66 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title3",
       "art-39",
       "Artículo 39. Creaciones, reclasificación e integracione"
+    ],
+    [
+      "BOE-A-2020-10194",
+      "title1",
+      "articulo-unico-aprobacion-de-los-estatutos",
+      "Artículo único. Aprobación de los estatutos."
+    ],
+    [
+      "BOE-A-2020-10194",
+      "title2",
+      "art-1",
+      "Artículo 1. Naturaleza, ámbito y régimen jurídico."
+    ],
+    [
+      "BOE-A-2020-10194",
+      "title3",
+      "art-4",
+      "Artículo 4. Fines."
+    ],
+    [
+      "BOE-A-2020-10194",
+      "title3",
+      "art-5",
+      "Artículo 5. Funciones."
+    ],
+    [
+      "BOE-A-2020-10194",
+      "title3",
+      "art-6",
+      "Artículo 6. Ventanilla única y Servicio de atención a l"
+    ],
+    [
+      "BOE-A-2020-10194",
+      "title4",
+      "art-11",
+      "Artículo 11. Elección de los cargos."
+    ],
+    [
+      "BOE-A-2020-10194",
+      "title4",
+      "art-13",
+      "Artículo 13. Cometidos de la Junta de Gobierno."
+    ],
+    [
+      "BOE-A-2020-10194",
+      "title6",
+      "art-30",
+      "Artículo 30. Adquisición de la condición de colegiado."
+    ],
+    [
+      "BOE-A-2020-10194",
+      "title7",
+      "art-36",
+      "Artículo 36. Normas de conducta profesional."
+    ],
+    [
+      "BOE-A-2007-21917",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito de aplicación."
     ]
   ],
   "naturaleza": [
@@ -6361,6 +6583,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title1",
       "art-5",
       "Artículo 5. El Pleno."
+    ],
+    [
+      "BOE-A-2020-10194",
+      "title4",
+      "art-19",
+      "Artículo 19. Secretario."
     ]
   ],
   "naviero": [
@@ -6609,6 +6837,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title1",
       "articulo-primero",
       "Artículo primero."
+    ],
+    [
+      "BOE-A-2007-21917",
+      "title3",
+      "art-20-bis",
+      "Artículo 20 bis. Vigilancia a bordo de buques."
     ]
   ],
   "nacionalidad": [
@@ -7561,6 +7795,24 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title5",
       "art-40",
       "Artículo 40. Servicios con armas de fuego."
+    ],
+    [
+      "BOE-A-2024-2850",
+      "title1",
+      "art-3",
+      "Artículo 3. Limitación general de emisiones para buques"
+    ],
+    [
+      "BOE-A-2002-4919",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-1999-4527",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "nautica": [
@@ -7719,6 +7971,54 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title2",
       "art-13",
       "Artículo 13. Exenciones."
+    ],
+    [
+      "BOE-A-2002-4919",
+      "title1",
+      "art-2",
+      "Artículo 2. Modalidades de utilización."
+    ],
+    [
+      "BOE-A-2002-4919",
+      "title1",
+      "art-4",
+      "Artículo 4. Edad mínima."
+    ],
+    [
+      "BOE-A-2002-4919",
+      "title1",
+      "art-6",
+      "Artículo 6. Uso particular de las motos náuticas."
+    ],
+    [
+      "BOE-A-2002-4919",
+      "title1",
+      "art-7",
+      "Artículo 7. Empresas de alquiler de motos náuticas por "
+    ],
+    [
+      "BOE-A-2002-4919",
+      "title1",
+      "art-8",
+      "Artículo 8. Registro de actividades."
+    ],
+    [
+      "BOE-A-2002-4919",
+      "title1",
+      "art-9",
+      "Artículo 9. Elementos de seguridad."
+    ],
+    [
+      "BOE-A-2002-4919",
+      "title1",
+      "art-10",
+      "Artículo 10. Zonas y períodos permitidos de navegación."
+    ],
+    [
+      "BOE-A-2002-4919",
+      "title1",
+      "art-11",
+      "Artículo 11. Placa de Normas Básicas de Seguridad."
     ]
   ],
   "naval": [
@@ -8015,6 +8315,30 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title4",
       "art-52",
       "Artículo 52. Modificaciones del Texto Refundido de Clas"
+    ],
+    [
+      "BOE-A-1984-6194",
+      "title16",
+      "art-342",
+      "Art. 342."
+    ],
+    [
+      "BOE-A-1984-6194",
+      "title22",
+      "art-471",
+      "Art. 471."
+    ],
+    [
+      "BOE-A-2020-17339",
+      "title8",
+      "art-120",
+      "Artículo 120. Cotización a derechos pasivos y a las Mut"
+    ],
+    [
+      "BOE-A-2007-21917",
+      "title2",
+      "art-8",
+      "Artículo 8. Comité consultivo de protección del puerto."
     ]
   ],
   "navieros": [
@@ -8187,6 +8511,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title7",
+      "art-155",
+      "Artículo 155."
     ]
   ],
   "naufragados": [
@@ -8515,6 +8845,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title1",
       "art-22",
       "Artículo 22. Seguimiento de las inspecciones e inmovili"
+    ],
+    [
+      "BOE-A-2024-2850",
+      "title1",
+      "art-3",
+      "Artículo 3. Limitación general de emisiones para buques"
     ]
   ],
   "navegabilidad": [
@@ -10725,6 +11061,60 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title1",
       "art-10",
       "Artículo 10. Régimen de infracciones y sanciones."
+    ],
+    [
+      "BOE-A-2025-26026",
+      "title2",
+      "art-4",
+      "Artículo 4. Actuaciones financiables con cargo al FES-C"
+    ],
+    [
+      "BOE-A-2013-12913",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2013-12913",
+      "title1",
+      "art-6",
+      "Artículo 6. Ámbito de aplicación de la evaluación ambie"
+    ],
+    [
+      "BOE-A-2013-12913",
+      "title1",
+      "art-7",
+      "Artículo 7. Ámbito de aplicación de la evaluación de im"
+    ],
+    [
+      "BOE-A-2013-12913",
+      "title1",
+      "art-8",
+      "Artículo 8. Supuestos excluidos de evaluación ambiental"
+    ],
+    [
+      "BOE-A-2013-12913",
+      "title2",
+      "art-35",
+      "Artículo 35. Estudio de impacto ambiental."
+    ],
+    [
+      "BOE-A-2013-12913",
+      "title2",
+      "art-41",
+      "Artículo 41. Declaración de impacto ambiental."
+    ],
+    [
+      "BOE-A-2013-12913",
+      "title2",
+      "art-45",
+      "Artículo 45. Solicitud de inicio de la evaluación de im"
+    ],
+    [
+      "BOE-A-2022-23052",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación y criterios de identif"
     ]
   ],
   "nacera": [
@@ -10979,6 +11369,18 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title3",
       "art-6",
       "Artículo 6. Modificación del texto refundido de la Ley "
+    ],
+    [
+      "BOE-A-1975-9248",
+      "title1",
+      "articulo-undecimo",
+      "Artículo undécimo."
+    ],
+    [
+      "BOE-A-1985-8124",
+      "title1",
+      "art-5",
+      "Art. 5. Nacimiento del derecho."
     ]
   ],
   "navidad": [
@@ -11005,6 +11407,18 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title1",
       "articulo-decimo-modificacion-de-la-ley-43-2002-de-20-de-novi",
       "Artículo décimo. Modificación de la Ley 43/2002, de 20 "
+    ],
+    [
+      "BOE-A-2024-814",
+      "title4",
+      "art-19",
+      "Artículo 19. Jornada, horario, vacaciones, permiso por "
+    ],
+    [
+      "BOE-A-2024-814",
+      "title5",
+      "art-30",
+      "Artículo 30. Jornada, horario, vacaciones, permisos, li"
     ]
   ],
   "natividad": [
@@ -11551,6 +11965,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title3",
       "art-24",
       "Artículo 24. Régimen especial de devengo del Impuesto G"
+    ],
+    [
+      "BOE-A-2022-23052",
+      "title2",
+      "art-10",
+      "Artículo 10. Aplicación de estiércoles, productos ferti"
     ]
   ],
   "nacion": [
@@ -12901,6 +13321,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title4",
       "art-18",
       "Artículo 18. Joyas, pieles de carácter suntuario y vehí"
+    ],
+    [
+      "BOE-A-2002-4919",
+      "title1",
+      "art-6",
+      "Artículo 6. Uso particular de las motos náuticas."
     ]
   ],
   "naciones": [
@@ -13563,6 +13989,54 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title1",
       "art-3",
       "Artículo 3. Dirección General de Derechos de la Infanci"
+    ],
+    [
+      "BOE-A-2025-26026",
+      "title2",
+      "art-4",
+      "Artículo 4. Actuaciones financiables con cargo al FES-C"
+    ],
+    [
+      "BOE-A-2025-26026",
+      "title2",
+      "art-8",
+      "Artículo 8. Actuaciones de reducción de emisiones."
+    ],
+    [
+      "BOE-A-2025-26026",
+      "title2",
+      "art-9",
+      "Artículo 9. Actuaciones de aumento de sumideros de carb"
+    ],
+    [
+      "BOE-A-2025-26026",
+      "title2",
+      "art-10",
+      "Artículo 10. Apoyo a proyectos emblemáticos para la des"
+    ],
+    [
+      "BOE-A-2025-26026",
+      "title2",
+      "art-11",
+      "Artículo 11. Adquisición de créditos de carbono derivad"
+    ],
+    [
+      "BOE-A-2025-26026",
+      "title2",
+      "art-12",
+      "Artículo 12. Adquisición de créditos de carbono interna"
+    ],
+    [
+      "BOE-A-2025-26026",
+      "title2",
+      "art-13",
+      "Artículo 13. Régimen jurídico aplicable a las operacion"
+    ],
+    [
+      "BOE-A-2022-23052",
+      "title2",
+      "art-12",
+      "Artículo 12. Productos fertilizantes nitrogenados."
     ]
   ],
   "navarra": [
@@ -15327,6 +15801,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title2",
       "art-2",
       "Artículo 2. Autorización y control judicial."
+    ],
+    [
+      "BOE-A-2017-3550",
+      "title12",
+      "art-107",
+      "Artículo 107. Representación en el ámbito de las invenc"
     ]
   ],
   "nace": [
@@ -15801,6 +16281,18 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title7",
       "art-92",
       "Artículo 92. Retenciones a practicar a los municipios e"
+    ],
+    [
+      "BOE-A-2020-17339",
+      "title7",
+      "art-113",
+      "Artículo 113. Retenciones a practicar a las Entidades l"
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title7",
+      "art-187",
+      "Artículo 187."
     ]
   ],
   "nave": [
@@ -16581,6 +17073,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title1",
       "art-4",
       "Artículo 4. Prácticas permitidas."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title7",
+      "art-107",
+      "Artículo 107."
     ]
   ],
   "nazcan": [
@@ -16661,6 +17159,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title3",
       "art-86",
       "Artículo 86. Formalización."
+    ],
+    [
+      "BOE-A-1985-8124",
+      "title4",
+      "art-18",
+      "Art. 18. Responsabilidades familiares."
     ]
   ],
   "nacionalizacion": [
@@ -17109,6 +17613,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title5",
       "art-23",
       "Artículo 23. Requisitos de la solicitud."
+    ],
+    [
+      "BOE-A-2017-3550",
+      "title2",
+      "art-2",
+      "Artículo 2. Requisitos de la instancia de la solicitud "
     ]
   ],
   "nacen": [
@@ -17209,6 +17719,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title5",
       "art-65",
       "Artículo 65. Nacimiento de la obligación de retener y d"
+    ],
+    [
+      "BOE-A-1988-11074",
+      "title1",
+      "art-7",
+      "Artículo 7. Duración de la protección."
     ]
   ],
   "name": [
@@ -17569,6 +18085,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title1",
       "art-6",
       "Artículo 6. Formas de presentación."
+    ],
+    [
+      "BOE-A-2002-4919",
+      "title1",
+      "art-2",
+      "Artículo 2. Modalidades de utilización."
     ]
   ],
   "narrajera": [
@@ -17733,6 +18255,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title1",
       "art-14-bis",
       "Artículo 14 bis. Inspección de buques de pasaje de tran"
+    ],
+    [
+      "BOE-A-2007-21917",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito de aplicación."
     ]
   ],
   "nazantini": [
@@ -18439,6 +18967,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-1987-16791",
+      "title6",
+      "art-107",
+      "Artículo 107"
     ]
   ],
   "navio": [
@@ -18507,6 +19041,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title3",
       "art-26",
       "Artículo 26. Retribuciones del personal de las Fuerzas "
+    ],
+    [
+      "BOE-A-1984-6194",
+      "title16",
+      "art-341",
+      "Art. 341."
     ]
   ],
   "navios": [
@@ -18845,6 +19385,38 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title4",
       "art-24",
       "Artículo 24. Mención “natural” en el etiquetado de los "
+    ]
+  ],
+  "navegador": [
+    [
+      "BOE-A-2018-12699",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ]
+  ],
+  "nacras": [
+    [
+      "BOE-A-2024-2850",
+      "title1",
+      "art-7",
+      "Artículo 7. Limitaciones y prohibiciones de fondeo."
+    ]
+  ],
+  "navegaran": [
+    [
+      "BOE-A-2002-4919",
+      "title1",
+      "art-10",
+      "Artículo 10. Zonas y períodos permitidos de navegación."
+    ]
+  ],
+  "nascencia": [
+    [
+      "BOE-A-2022-23052",
+      "title2",
+      "art-4",
+      "Artículo 4. Requisitos generales."
     ]
   ]
 };

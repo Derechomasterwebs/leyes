@@ -217,6 +217,12 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title5",
       "art-122-bis",
       "Artículo 122 bis."
+    ],
+    [
+      "BOE-A-1987-16791",
+      "title1",
+      "art-5",
+      "Artículo 5"
     ]
   ],
   "vulnerar": [
@@ -363,6 +369,12 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title9",
       "art-63",
       "Artículo 63. Infracciones."
+    ],
+    [
+      "BOE-A-2020-10194",
+      "title7",
+      "art-37",
+      "Artículo 37. Faltas y sanciones."
     ]
   ],
   "vulnerado": [
@@ -667,6 +679,18 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title3",
       "art-43",
       "Artículo 43. Discrepancias y cambio de domicilio fiscal"
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title16",
+      "art-323",
+      "Artículo 323."
+    ],
+    [
+      "BOE-A-1991-628",
+      "title3",
+      "art-29",
+      "Artículo 29. Prácticas agresivas por acoso."
     ]
   ],
   "vulnera": [
@@ -723,6 +747,12 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title2",
       "art-10",
       "Artículo 10."
+    ],
+    [
+      "BOE-A-1987-28141",
+      "title5",
+      "art-20",
+      "Artículo 20. Base liquidable."
     ]
   ],
   "vulneracion": [
@@ -1397,6 +1427,30 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title4",
       "art-28",
       "Artículo 28. Requisitos generales."
+    ],
+    [
+      "BOE-A-2013-12887",
+      "title2",
+      "art-20",
+      "Artículo 20. Resolución."
+    ],
+    [
+      "BOE-A-2023-7417",
+      "title2",
+      "art-15",
+      "Artículo 15. Régimen sancionador."
+    ],
+    [
+      "BOE-A-2011-13239",
+      "title2",
+      "art-12",
+      "Artículo 12. Prohibiciones de contratar."
+    ],
+    [
+      "BOE-A-2011-13239",
+      "title3",
+      "art-22",
+      "Artículo 22. Seguridad del suministro."
     ]
   ],
   "vulneraciones": [
@@ -4995,6 +5049,12 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title2",
       "art-17-ter",
       "Artículo 17 ter. Período impositivo y devengo."
+    ],
+    [
+      "BOE-A-1985-8124",
+      "title4",
+      "art-14",
+      "Art. 14. Reconocimiento de un nuevo derecho."
     ]
   ],
   "vulnerada": [
@@ -5015,6 +5075,12 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title8",
       "art-215",
       "Artículo 215."
+    ],
+    [
+      "BOE-A-1995-16257",
+      "title3",
+      "art-25",
+      "Artículo 25. Excepciones."
     ]
   ],
   "vulneradas": [
@@ -5913,6 +5979,12 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title6",
       "art-142",
       "Artículo 142. Señalización circunstancial, elementos de"
+    ],
+    [
+      "BOE-A-2018-12699",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "vulneraren": [
@@ -6073,6 +6145,12 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title1",
       "art-4",
       "Artículo 4. Juramento o promesa ante la Bandera de Espa"
+    ],
+    [
+      "BOE-A-1984-6194",
+      "title22",
+      "art-466",
+      "Art. 466."
     ]
   ],
   "vuestros": [
@@ -6087,6 +6165,12 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title1",
       "art-4",
       "Artículo 4. Juramento o promesa ante la Bandera de Espa"
+    ],
+    [
+      "BOE-A-1984-6194",
+      "title22",
+      "art-466",
+      "Art. 466."
     ]
   ],
   "vuestro": [
@@ -6101,6 +6185,12 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title1",
       "art-4",
       "Artículo 4. Juramento o promesa ante la Bandera de Espa"
+    ],
+    [
+      "BOE-A-1984-6194",
+      "title22",
+      "art-466",
+      "Art. 466."
     ]
   ],
   "vuestras": [
@@ -6173,6 +6263,12 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title3",
       "art-136",
       "Artículo 136."
+    ],
+    [
+      "BOE-A-1987-28141",
+      "title9",
+      "art-26",
+      "Artículo 26. Usufructo y otras instituciones."
     ]
   ],
   "vuela": [

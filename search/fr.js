@@ -151,6 +151,18 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title1",
       "art-7",
       "Artículo 7. Materias primas e ingredientes facultativos"
+    ],
+    [
+      "BOE-A-2022-23052",
+      "title2",
+      "art-5",
+      "Artículo 5. Obligación de registrar las operaciones de "
+    ],
+    [
+      "BOE-A-2022-23052",
+      "title2",
+      "art-10",
+      "Artículo 10. Aplicación de estiércoles, productos ferti"
     ]
   ],
   "frecuencias": [
@@ -819,6 +831,18 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title6",
       "art-104",
       "Artículo 104. Tasas."
+    ],
+    [
+      "BOE-A-2020-17339",
+      "title6",
+      "art-75",
+      "Artículo 75. Tasa por reserva del dominio público radio"
+    ],
+    [
+      "BOE-A-2007-20272",
+      "title1",
+      "art-8",
+      "Artículo 8. Obligaciones de servicio público."
     ]
   ],
   "frente": [
@@ -1993,6 +2017,18 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title6",
       "art-71",
       "Artículo 71. Cánones ferroviarios."
+    ],
+    [
+      "BOE-A-2020-17339",
+      "title6",
+      "art-80",
+      "Artículo 80. Cánones ferroviarios."
+    ],
+    [
+      "BOE-A-2002-4919",
+      "title1",
+      "art-10",
+      "Artículo 10. Zonas y períodos permitidos de navegación."
     ]
   ],
   "fresco": [
@@ -2109,6 +2145,18 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title8",
       "art-106",
       "Artículo 106. Bases y tipos de cotización a la Segurida"
+    ],
+    [
+      "BOE-A-2022-23052",
+      "title2",
+      "art-10",
+      "Artículo 10. Aplicación de estiércoles, productos ferti"
+    ],
+    [
+      "BOE-A-2022-23052",
+      "title2",
+      "art-15",
+      "Artículo 15. Aplicación de los residuos valorizables a "
     ]
   ],
   "frondosas": [
@@ -4001,6 +4049,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title6",
       "art-71",
       "Artículo 71. Cánones ferroviarios."
+    ],
+    [
+      "BOE-A-2020-17339",
+      "title6",
+      "art-80",
+      "Artículo 80. Cánones ferroviarios."
     ]
   ],
   "fraude": [
@@ -5303,6 +5357,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title5",
       "art-59-bis",
       "Artículo 59 bis. Autoliquidaciones rectificativas."
+    ],
+    [
+      "BOE-A-1985-8124",
+      "title7",
+      "art-33-bis",
+      "Art. 33 bis. Fraccionamiento del pago de las deudas der"
     ]
   ],
   "fraccionaria": [
@@ -7547,6 +7607,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title3",
       "art-80",
       "Artículo 80. Servicio en polígonos industriales o urban"
+    ],
+    [
+      "BOE-A-1984-6194",
+      "title16",
+      "art-324",
+      "Art. 324."
     ]
   ],
   "fraccionadas": [
@@ -7791,6 +7857,18 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title2",
       "art-17",
       "Artículo 17. Régimen ordinario."
+    ],
+    [
+      "BOE-A-1987-28141",
+      "title11",
+      "art-39",
+      "Artículo 39. Supuestos especiales de aplazamiento y fra"
+    ],
+    [
+      "BOE-A-2025-25393",
+      "title1",
+      "art-5",
+      "Artículo 5. Subcontratación."
     ]
   ],
   "frecuentes": [
@@ -8443,6 +8521,24 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title3",
       "art-62",
       "Artículo 62. Regulación del régimen de franquicia."
+    ],
+    [
+      "BOE-A-1979-23945",
+      "title5",
+      "art-23",
+      "Artículo 23. Regla proporcional y franquicia."
+    ],
+    [
+      "BOE-A-1979-23945",
+      "title5",
+      "art-25",
+      "Artículo 25. Plazo y forma para la valoración de los da"
+    ],
+    [
+      "BOE-A-1979-23945",
+      "title5",
+      "art-29",
+      "Artículo 29. Cometido de los Peritos."
     ]
   ],
   "frio": [
@@ -8655,6 +8751,48 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title5",
       "art-29",
       "Artículo 29. Plan de choque de ahorro y gestión energét"
+    ],
+    [
+      "BOE-A-2007-15820",
+      "title2",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2007-15820",
+      "title2",
+      "art-12",
+      "Artículo 12. Eficiencia energética, energías renovables"
+    ],
+    [
+      "BOE-A-2007-15820",
+      "title2",
+      "art-15",
+      "Artículo 15. Documentación técnica de diseño y dimensio"
+    ],
+    [
+      "BOE-A-2007-15820",
+      "title2",
+      "art-17",
+      "Artículo 17. Memoria técnica."
+    ],
+    [
+      "BOE-A-2007-15820",
+      "title2",
+      "art-23",
+      "Artículo 23. Certificado de la instalación."
+    ],
+    [
+      "BOE-A-2007-15820",
+      "title2",
+      "art-24",
+      "Artículo 24. Puesta en servicio de la instalación."
+    ],
+    [
+      "BOE-A-2007-15820",
+      "title2",
+      "art-26",
+      "Artículo 26. Mantenimiento de las instalaciones."
     ]
   ],
   "fronteriza": [
@@ -8873,6 +9011,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title7",
       "art-97",
       "Artículo 97. Otras compensaciones y subvenciones a las "
+    ],
+    [
+      "BOE-A-2007-20635",
+      "title6",
+      "art-68",
+      "Artículo 68. Tratados y convenios internacionales."
     ]
   ],
   "franca": [
@@ -10729,6 +10873,18 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title6",
       "art-78",
       "Artículo 78. Tipos impositivos."
+    ],
+    [
+      "BOE-A-2018-12836",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2018-12836",
+      "title4",
+      "art-12",
+      "Artículo 12. Condiciones de aplicación de la ayuda para"
     ]
   ],
   "franqueados": [
@@ -10845,6 +11001,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title2",
       "art-20",
       "Artículo 20. Diseño y ejecución de las Instalaciones fr"
+    ],
+    [
+      "BOE-A-2007-15820",
+      "title2",
+      "art-37",
+      "Artículo 37. Requisitos para el ejercicio de la activid"
     ]
   ],
   "franco": [
@@ -12175,6 +12337,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title6",
       "art-73",
       "Artículo 73. Autorización de residencia por traslado in"
+    ],
+    [
+      "BOE-A-1988-11074",
+      "title1",
+      "art-8",
+      "Artículo 8. Acciones por violación de los derechos excl"
     ]
   ],
   "fronterizas": [
@@ -12647,6 +12815,18 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title6",
       "art-72",
       "Artículo 72. Formación, Investigación, desarrollo e inn"
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title3",
+      "art-37",
+      "Artículo 37."
+    ],
+    [
+      "BOE-A-1991-628",
+      "title3",
+      "art-27",
+      "Artículo 27. Otras prácticas engañosas."
     ]
   ],
   "fraccionados": [
@@ -13105,6 +13285,36 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title7",
       "art-85",
       "Artículo 85. Cesión de rendimientos recaudatorios del I"
+    ],
+    [
+      "BOE-A-2020-5315",
+      "title1",
+      "art-3",
+      "Artículo 3. Fraccionamiento y aplazamiento de deudas en"
+    ],
+    [
+      "BOE-A-1987-28141",
+      "title11",
+      "art-39",
+      "Artículo 39. Supuestos especiales de aplazamiento y fra"
+    ],
+    [
+      "BOE-A-2020-17339",
+      "title7",
+      "art-89",
+      "Artículo 89. Cesión de rendimientos recaudatorios del I"
+    ],
+    [
+      "BOE-A-2020-17339",
+      "title7",
+      "art-97",
+      "Artículo 97. Cesión de rendimientos recaudatorios del I"
+    ],
+    [
+      "BOE-A-2013-12913",
+      "title1",
+      "art-7",
+      "Artículo 7. Ámbito de aplicación de la evaluación de im"
     ]
   ],
   "frustrado": [
@@ -13699,6 +13909,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title6",
       "art-71",
       "Artículo 71. Cánones ferroviarios."
+    ],
+    [
+      "BOE-A-2020-17339",
+      "title6",
+      "art-80",
+      "Artículo 80. Cánones ferroviarios."
     ]
   ],
   "frustrar": [
@@ -14441,6 +14657,60 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title7",
       "art-70",
       "Artículo 70. Ejecutoriedad."
+    ],
+    [
+      "BOE-A-2020-5315",
+      "title1",
+      "art-3",
+      "Artículo 3. Fraccionamiento y aplazamiento de deudas en"
+    ],
+    [
+      "BOE-A-1987-28141",
+      "title11",
+      "art-37",
+      "Artículo 37. Norma general."
+    ],
+    [
+      "BOE-A-1987-28141",
+      "title11",
+      "art-38",
+      "Artículo 38. Aplazamiento y fraccionamiento por las ofi"
+    ],
+    [
+      "BOE-A-1987-28141",
+      "title11",
+      "art-39",
+      "Artículo 39. Supuestos especiales de aplazamiento y fra"
+    ],
+    [
+      "BOE-A-2007-15820",
+      "title2",
+      "art-15",
+      "Artículo 15. Documentación técnica de diseño y dimensio"
+    ],
+    [
+      "BOE-A-1995-16257",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-1985-8124",
+      "title7",
+      "art-33-bis",
+      "Art. 33 bis. Fraccionamiento del pago de las deudas der"
+    ],
+    [
+      "BOE-A-1985-8124",
+      "title7",
+      "art-34",
+      "Art. 34. Compensación de prestaciones por desempleo."
+    ],
+    [
+      "BOE-A-1985-8124",
+      "title7",
+      "art-34-bis",
+      "Art. 34 bis. Compensaciones parciales de las prestacion"
     ]
   ],
   "francisco": [
@@ -14475,6 +14745,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title3",
       "art-14",
       "Art. 14. Cálculo de las cuantías."
+    ],
+    [
+      "BOE-A-1987-28141",
+      "title11",
+      "art-39",
+      "Artículo 39. Supuestos especiales de aplazamiento y fra"
     ]
   ],
   "fraccionables": [
@@ -15147,6 +15423,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title1",
       "articulo-duodecimo-modificacion-del-reglamento-de-seguridad-",
       "Artículo duodécimo. Modificación del Reglamento de segu"
+    ],
+    [
+      "BOE-A-2007-15820",
+      "title2",
+      "art-37",
+      "Artículo 37. Requisitos para el ejercicio de la activid"
     ]
   ],
   "frenado": [
@@ -15309,6 +15591,18 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title5",
       "art-32",
       "Artículo 32. Modificación del Real Decreto 1955/2000, d"
+    ],
+    [
+      "BOE-A-1984-6194",
+      "title22",
+      "art-468",
+      "Art. 468."
+    ],
+    [
+      "BOE-A-2022-23052",
+      "title4",
+      "art-22",
+      "Artículo 22. Seguimiento del asesoramiento en fertiliza"
     ]
   ],
   "frenar": [
@@ -15415,6 +15709,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title1",
       "articulo-segundo-modificacion-del-real-decreto-1179-2018-de-",
       "Artículo segundo. Modificación del Real Decreto 1179/20"
+    ],
+    [
+      "BOE-A-2022-23052",
+      "title2",
+      "art-15",
+      "Artículo 15. Aplicación de los residuos valorizables a "
     ]
   ],
   "fructificaciones": [
@@ -15639,6 +15939,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title1",
       "art-9",
       "Artículo 9. Defectos."
+    ],
+    [
+      "BOE-A-2022-23052",
+      "title2",
+      "art-13",
+      "Artículo 13. Estiércoles: valor agronómico y aplicación"
     ]
   ],
   "fracturacion": [
@@ -16131,6 +16437,18 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title5",
       "art-50",
       "Artículo 50. Recursos ajenos del Fondo de Reestructurac"
+    ],
+    [
+      "BOE-A-2020-17339",
+      "title3",
+      "art-18",
+      "Artículo 18. Bases y coordinación de la planificación g"
+    ],
+    [
+      "BOE-A-2020-17339",
+      "title5",
+      "art-49",
+      "Artículo 49. Recursos ajenos del Fondo de Reestructurac"
     ]
   ],
   "frescas": [
@@ -16417,6 +16735,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title3",
       "art-62",
       "Artículo 62. Regulación del régimen de franquicia."
+    ],
+    [
+      "BOE-A-1979-23945",
+      "title4",
+      "art-21",
+      "Artículo 21. Proposición, pólizas y tarifas."
     ]
   ],
   "fruncirse": [
@@ -16707,6 +17031,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title6",
       "art-71",
       "Artículo 71. Cánones ferroviarios."
+    ],
+    [
+      "BOE-A-2020-17339",
+      "title6",
+      "art-80",
+      "Artículo 80. Cánones ferroviarios."
     ]
   ],
   "fregenal": [
@@ -17397,6 +17727,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title1",
       "art-25",
       "Artículo 25. Tasas por los Servicios de Inspección y Co"
+    ],
+    [
+      "BOE-A-2007-15820",
+      "title2",
+      "art-37",
+      "Artículo 37. Requisitos para el ejercicio de la activid"
     ]
   ],
   "fritas": [
@@ -18065,6 +18401,14 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title3",
       "art-62",
       "Artículo 62. Regulación del régimen de franquicia."
+    ]
+  ],
+  "fruticolas": [
+    [
+      "BOE-A-2022-23052",
+      "title2",
+      "art-15",
+      "Artículo 15. Aplicación de los residuos valorizables a "
     ]
   ]
 };

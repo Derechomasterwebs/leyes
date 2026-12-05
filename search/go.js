@@ -2651,6 +2651,12 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title3",
       "art-16",
       "Artículo 16. Departamento de Coordinación Jurídica y Re"
+    ],
+    [
+      "BOE-A-2025-15653",
+      "title1",
+      "art-10",
+      "Artículo 10. Secretaría General de Política Nacional."
     ]
   ],
   "gozando": [
@@ -3063,6 +3069,12 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title2",
       "art-8",
       "Artículo 8. Equipo investigador."
+    ],
+    [
+      "BOE-A-2013-12913",
+      "title1",
+      "art-15",
+      "Artículo 15. Confidencialidad."
     ]
   ],
   "gobiernos": [
@@ -3503,6 +3515,12 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title6",
       "art-158",
       "Artículo 158. Organos instructores."
+    ],
+    [
+      "BOE-A-2025-15653",
+      "title1",
+      "art-2",
+      "Artículo 2. Funciones del Gabinete del Presidente del G"
     ]
   ],
   "goce": [
@@ -4491,6 +4509,30 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title6",
       "art-104",
       "Artículo 104. Tasas."
+    ],
+    [
+      "BOE-A-2007-20635",
+      "title2",
+      "art-5",
+      "Artículo 5. La lengua castellana y el resto del patrimo"
+    ],
+    [
+      "BOE-A-2007-20635",
+      "title4",
+      "art-32",
+      "Artículo 32. Administración Autonómica."
+    ],
+    [
+      "BOE-A-2007-20272",
+      "title2",
+      "art-13",
+      "Artículo 13. Contratos de navegación de interés público"
+    ],
+    [
+      "BOE-A-1995-16257",
+      "title2",
+      "art-9",
+      "Artículo 9. Transmisión de la explotación."
     ]
   ],
   "gozan": [
@@ -4979,6 +5021,12 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title1",
       "articulo-tercero",
       "Artículo tercero."
+    ],
+    [
+      "BOE-A-2007-20635",
+      "title8",
+      "art-82",
+      "Artículo 82. Principios de la Hacienda de la Comunidad."
     ]
   ],
   "goza": [
@@ -5655,6 +5703,18 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title6",
       "art-78",
       "Artículo 78. Tipos impositivos."
+    ],
+    [
+      "BOE-A-2020-10194",
+      "title4",
+      "art-11",
+      "Artículo 11. Elección de los cargos."
+    ],
+    [
+      "BOE-A-2007-21917",
+      "title3",
+      "art-19",
+      "Artículo 19. Suministro de información sobre la protecc"
     ]
   ],
   "gob": [
@@ -6549,6 +6609,12 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title4",
       "art-132",
       "Artículo 132. Administraciones de Lotería y Despachos d"
+    ],
+    [
+      "BOE-A-1974-1520",
+      "title1",
+      "articulo-quinto",
+      "Artículo quinto."
     ]
   ],
   "goma": [
@@ -6829,6 +6895,12 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title7",
       "art-310",
       "Artículo 310. Sustituciones del acreedor inicial en la "
+    ],
+    [
+      "BOE-A-1987-16791",
+      "title3",
+      "art-34",
+      "Artículo 34"
     ]
   ],
   "gozare": [
@@ -7781,6 +7853,24 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title3",
       "art-12",
       "Artículo 12. Competencias profesionales, personales y s"
+    ],
+    [
+      "BOE-A-2002-4919",
+      "title1",
+      "art-4",
+      "Artículo 4. Edad mínima."
+    ],
+    [
+      "BOE-A-2002-4919",
+      "title1",
+      "art-5",
+      "Artículo 5. Titulación exigida para el gobierno de las "
+    ],
+    [
+      "BOE-A-2002-4919",
+      "title1",
+      "art-10",
+      "Artículo 10. Zonas y períodos permitidos de navegación."
     ]
   ],
   "gotas": [
@@ -7941,6 +8031,60 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title1",
       "art-4",
       "Artículo 4. Aceites vegetales comestibles."
+    ]
+  ],
+  "gota": [
+    [
+      "BOE-A-1984-6194",
+      "title22",
+      "art-466",
+      "Art. 466."
+    ]
+  ],
+  "gobierne": [
+    [
+      "BOE-A-2002-4919",
+      "title1",
+      "art-2",
+      "Artículo 2. Modalidades de utilización."
+    ],
+    [
+      "BOE-A-2002-4919",
+      "title1",
+      "art-4",
+      "Artículo 4. Edad mínima."
+    ]
+  ],
+  "gobiernen": [
+    [
+      "BOE-A-2002-4919",
+      "title1",
+      "art-2",
+      "Artículo 2. Modalidades de utilización."
+    ]
+  ],
+  "gobernando": [
+    [
+      "BOE-A-2002-4919",
+      "title1",
+      "art-7",
+      "Artículo 7. Empresas de alquiler de motos náuticas por "
+    ]
+  ],
+  "gobernara": [
+    [
+      "BOE-A-2002-4919",
+      "title1",
+      "art-10",
+      "Artículo 10. Zonas y períodos permitidos de navegación."
+    ]
+  ],
+  "gomez": [
+    [
+      "BOE-A-2025-21210",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito subjetivo."
     ]
   ]
 };

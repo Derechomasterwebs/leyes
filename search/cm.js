@@ -115,6 +115,12 @@ window.BOE_SEARCH_SHARDS["cm"] = {
       "title7",
       "art-69",
       "Artículo 69. Efectos de las sanciones."
+    ],
+    [
+      "BOE-A-2007-20272",
+      "title1",
+      "art-9",
+      "Artículo 9. Garantía."
     ]
   ],
   "cmc": [
@@ -153,6 +159,30 @@ window.BOE_SEARCH_SHARDS["cm"] = {
       "title1",
       "art-9",
       "Artículo 9. Modalidades de las becas en las enseñanzas "
+    ]
+  ],
+  "cmc3": [
+    [
+      "BOE-A-2022-23052",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ]
+  ],
+  "cmc5": [
+    [
+      "BOE-A-2022-23052",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ]
+  ],
+  "cmc4": [
+    [
+      "BOE-A-2022-23052",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ]
 };

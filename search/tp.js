@@ -154,5 +154,21 @@ window.BOE_SEARCH_SHARDS["tp"] = {
       "art-32",
       "Artículo 32. Vehículos."
     ]
+  ],
+  "tpp": [
+    [
+      "BOE-A-2021-4239",
+      "title1",
+      "art-5",
+      "Artículo 5. Facturación de los cargos."
+    ]
+  ],
+  "tpsi": [
+    [
+      "BOE-A-2021-4239",
+      "title1",
+      "art-6",
+      "Artículo 6. Cálculo de los precios de los términos de p"
+    ]
   ]
 };

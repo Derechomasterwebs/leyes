@@ -2181,6 +2181,24 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title7",
       "art-69",
       "Artículo 69. Régimen Jurídico."
+    ],
+    [
+      "BOE-A-2020-5315",
+      "title1",
+      "art-2",
+      "Artículo 2. Autorización para la creación del Consorcio"
+    ],
+    [
+      "BOE-A-2020-7432",
+      "title3",
+      "art-11",
+      "Artículo 11. Medidas respecto de la tasa del buque."
+    ],
+    [
+      "BOE-A-2023-7417",
+      "title3",
+      "art-16",
+      "Artículo 16. En el ámbito del consumo."
     ]
   ],
   "duplicacion": [
@@ -2503,6 +2521,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title1",
       "art-12",
       "Artículo 12."
+    ],
+    [
+      "BOE-A-2013-12913",
+      "title2",
+      "art-35",
+      "Artículo 35. Estudio de impacto ambiental."
     ]
   ],
   "duplicidades": [
@@ -2679,6 +2703,18 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-7-1985-de-2-de-abril",
       "Artículo primero. Modificación de la Ley 7/1985, de 2 d"
+    ],
+    [
+      "BOE-A-2013-12913",
+      "title3",
+      "art-51",
+      "Artículo 51. Seguimiento de las declaraciones ambiental"
+    ],
+    [
+      "BOE-A-2013-12913",
+      "title3",
+      "art-52",
+      "Artículo 52. Seguimiento de las declaraciones de impact"
     ]
   ],
   "duplo": [
@@ -3565,6 +3601,60 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title2",
       "art-20",
       "Artículo 20. Sectorización universal de la actividad de"
+    ],
+    [
+      "BOE-A-1988-11074",
+      "title1",
+      "art-4",
+      "Articulo 4. Registro."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title3",
+      "art-9",
+      "Artículo 9."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title8",
+      "art-200",
+      "Artículo 200."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title8",
+      "art-201",
+      "Artículo 201."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title8",
+      "art-203",
+      "Artículo 203."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title8",
+      "art-205",
+      "Artículo 205."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title12",
+      "art-260",
+      "Artículo 260."
+    ],
+    [
+      "BOE-A-1979-23945",
+      "title6",
+      "art-37",
+      "Artículo 37. Facultades interpretativas."
+    ],
+    [
+      "BOE-A-2011-13239",
+      "title1",
+      "art-7",
+      "Artículo 7. Negocios jurídicos excluidos."
     ]
   ],
   "durara": [
@@ -3699,6 +3789,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title1",
       "art-13",
       "Artículo 13. Puntos de entrada nacionales."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title14",
+      "art-311",
+      "Artículo 311."
     ]
   ],
   "duradero": [
@@ -4385,6 +4481,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title1",
       "art-12",
       "Artículo 12. Garantía y servicio postventa."
+    ],
+    [
+      "BOE-A-2020-5315",
+      "title1",
+      "art-7",
+      "Artículo 7. Disposiciones generales sobre las moratoria"
     ]
   ],
   "duplicados": [
@@ -4603,6 +4705,18 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title6",
       "art-104",
       "Artículo 104. Tasas."
+    ],
+    [
+      "BOE-A-2020-17339",
+      "title6",
+      "art-78",
+      "Artículo 78. Tasa por homologación de centros, certific"
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title7",
+      "art-153",
+      "Artículo 153."
     ]
   ],
   "duda": [
@@ -5055,6 +5169,24 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title1",
       "articulo-sexto",
       "Artículo sexto."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title12",
+      "art-273",
+      "Artículo 273."
+    ],
+    [
+      "BOE-A-2017-3550",
+      "title6",
+      "art-82",
+      "Artículo 82. Procedimiento de inscripción de cesiones, "
+    ],
+    [
+      "BOE-A-2017-3550",
+      "title12",
+      "art-108",
+      "Artículo 108. Acreditación de la representación en inve"
     ]
   ],
   "duren": [
@@ -5147,6 +5279,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title8",
       "art-52",
       "Artículo 52. Cuantía de las ayudas."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title4",
+      "art-42",
+      "Artículo 42."
     ]
   ],
   "dueno": [
@@ -6827,6 +6965,18 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title6",
       "art-72",
       "Artículo 72. Impuesto sobre Actividades Económicas."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title11",
+      "art-257",
+      "Artículo 257."
+    ],
+    [
+      "BOE-A-1975-9248",
+      "title1",
+      "articulo-undecimo",
+      "Artículo undécimo."
     ]
   ],
   "duodecimo": [
@@ -6934,6 +7084,18 @@ window.BOE_SEARCH_SHARDS["du"] = {
     ],
     [
       "BOE-A-1989-17832",
+      "title1",
+      "articulo-duodecimo",
+      "Artículo duodécimo."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title7",
+      "art-107",
+      "Artículo 107."
+    ],
+    [
+      "BOE-A-1975-9248",
       "title1",
       "articulo-duodecimo",
       "Artículo duodécimo."
@@ -7629,6 +7791,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title7",
       "art-428",
       "Artículo 428."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title12",
+      "art-270",
+      "Artículo 270."
     ]
   ],
   "duradera": [
@@ -7781,6 +7949,18 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title1",
       "articulo-segundo",
       "Artículo segundo."
+    ],
+    [
+      "BOE-A-1987-16791",
+      "title3",
+      "art-63",
+      "Artículo 63"
+    ],
+    [
+      "BOE-A-2023-7417",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito de aplicación."
     ]
   ],
   "dudar": [
@@ -7861,6 +8041,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title4",
       "art-8",
       "Artículo 8. Fases del control en la recepción del cemen"
+    ],
+    [
+      "BOE-A-2017-3550",
+      "title6",
+      "art-82",
+      "Artículo 82. Procedimiento de inscripción de cesiones, "
     ]
   ],
   "dulce": [
@@ -8401,6 +8587,18 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title7",
       "art-106",
       "Artículo 106. Solicitud y tramitación."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title3",
+      "art-8",
+      "Artículo 8."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title3",
+      "art-16",
+      "Artículo 16."
     ]
   ],
   "duplicaran": [
@@ -8707,6 +8905,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title2",
       "art-90",
       "Artículo 90."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title12",
+      "art-266",
+      "Artículo 266."
     ]
   ],
   "dudoso": [
@@ -9283,6 +9487,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title5",
       "art-119",
       "Artículo 119. Declaración de urgente ocupación de deter"
+    ],
+    [
+      "BOE-A-2007-20635",
+      "title7",
+      "art-75",
+      "Artículo 75. Competencias sobre la Cuenca del Duero y l"
     ]
   ],
   "dunares": [
@@ -9665,6 +9875,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title3",
       "art-16",
       "Artículo 16. Iniciación y desarrollo de las actuaciones"
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title4",
+      "art-66",
+      "Artículo 66."
     ]
   ],
   "due": [
@@ -9915,6 +10131,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title1",
       "articulo-duodecimo",
       "Artículo duodécimo."
+    ],
+    [
+      "BOE-A-1985-8124",
+      "title6",
+      "art-29",
+      "Art. 29. Sanciones a los empresarios."
     ]
   ],
   "duraste": [
@@ -10003,6 +10225,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title10",
       "art-95",
       "Artículo 95. Traducción y legalización."
+    ],
+    [
+      "BOE-A-2017-3550",
+      "title6",
+      "art-78",
+      "Artículo 78. Contenido de la solicitud de inscripción d"
     ]
   ],
   "dunar": [
@@ -10027,6 +10255,14 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title1",
       "art-4",
       "Artículo 4. Aceites vegetales comestibles."
+    ]
+  ],
+  "dudaren": [
+    [
+      "BOE-A-1946-2453",
+      "title5",
+      "art-100",
+      "Artículo 100."
     ]
   ]
 };

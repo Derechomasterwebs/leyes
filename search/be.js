@@ -5519,6 +5519,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title6",
       "art-72",
       "Artículo 72. Formación, Investigación, desarrollo e inn"
+    ],
+    [
+      "BOE-A-1988-11074",
+      "title1",
+      "art-3",
+      "Artículo 3. Derecho a la protección."
     ]
   ],
   "beneficioso": [
@@ -5805,6 +5811,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title1",
       "art-3",
       "Artículo 3."
+    ],
+    [
+      "BOE-A-2007-20635",
+      "title7",
+      "art-70",
+      "Artículo 70. Competencias exclusivas."
     ]
   ],
   "beneficas": [
@@ -7559,6 +7571,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title1",
       "art-1",
       "Artículo 1. Extensión de los plazos de vencimiento y de"
+    ],
+    [
+      "BOE-A-2018-12836",
+      "title5",
+      "art-20",
+      "Artículo 20. Financiación."
     ]
   ],
   "bebidas": [
@@ -8595,6 +8613,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title23",
       "art-588-ter-c",
       "Artículo 588 ter c. Afectación a tercero."
+    ],
+    [
+      "BOE-A-1988-11074",
+      "title1",
+      "art-4",
+      "Articulo 4. Registro."
     ]
   ],
   "beneficiarse": [
@@ -9341,6 +9365,30 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title2",
       "art-8",
       "Artículo 8. Eficacia de la limitación de responsabilida"
+    ],
+    [
+      "BOE-A-2020-7432",
+      "title5",
+      "art-21",
+      "Artículo 21. Concesión y efectos de la moratoria."
+    ],
+    [
+      "BOE-A-2017-3550",
+      "title11",
+      "art-106",
+      "Artículo 106. Bonificación de tasas a Universidades Púb"
+    ],
+    [
+      "BOE-A-2018-12836",
+      "title4",
+      "art-14",
+      "Artículo 14. Programas operativos presentados por organ"
+    ],
+    [
+      "BOE-A-2018-12836",
+      "title5",
+      "art-20",
+      "Artículo 20. Financiación."
     ]
   ],
   "beneficiado": [
@@ -9649,6 +9697,18 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title1",
       "art-16",
       "Artículo 16. Consecuencias de la aplicación indebida po"
+    ],
+    [
+      "BOE-A-2020-7432",
+      "title5",
+      "art-22",
+      "Artículo 22. Consecuencias de la aplicación indebida po"
+    ],
+    [
+      "BOE-A-2020-7432",
+      "title5",
+      "art-23",
+      "Artículo 23. Régimen de supervisión y sanción."
     ]
   ],
   "beneficencia": [
@@ -9723,6 +9783,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title1",
       "articulo-tercero",
       "Artículo tercero."
+    ],
+    [
+      "BOE-A-2020-10194",
+      "title3",
+      "art-5",
+      "Artículo 5. Funciones."
     ]
   ],
   "bebida": [
@@ -9893,6 +9959,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title6",
       "art-81",
       "Artículo 81. Impuesto sobre el Alcohol y Bebidas Deriva"
+    ],
+    [
+      "BOE-A-2020-17339",
+      "title6",
+      "art-69",
+      "Artículo 69. Tipos impositivos reducidos."
     ]
   ],
   "belico": [
@@ -10695,6 +10767,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title6",
       "art-85",
       "Artículo 85. Deducciones de la cuota."
+    ],
+    [
+      "BOE-A-2020-10194",
+      "title9",
+      "art-44",
+      "Artículo 44. Procedimiento."
     ]
   ],
   "beca": [
@@ -11131,6 +11209,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title3",
       "art-40",
       "Artículo 40. Grupo de emergencia consular."
+    ],
+    [
+      "BOE-A-1987-16791",
+      "title11",
+      "art-157",
+      "Artículo 157"
     ]
   ],
   "beneficiosa": [
@@ -11279,6 +11363,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title1",
       "art-3",
       "Artículo 3. Naturaleza dispositiva de la normativa."
+    ],
+    [
+      "BOE-A-1974-1520",
+      "title1",
+      "articulo-sexto",
+      "Artículo sexto."
     ]
   ],
   "belleza": [
@@ -11515,6 +11605,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title4",
       "art-20",
       "Artículo 20. Criterios básicos de utilización del suelo"
+    ],
+    [
+      "BOE-A-1974-1520",
+      "title1",
+      "articulo-sexto",
+      "Artículo sexto."
     ]
   ],
   "beneficiaren": [
@@ -12095,6 +12191,18 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title1",
       "art-16-bis",
       "Artículo 16 bis. Régimen de supervisión y sanción."
+    ],
+    [
+      "BOE-A-2020-5315",
+      "title1",
+      "art-6",
+      "Artículo 6. Acuerdos marco sectoriales promovidos por l"
+    ],
+    [
+      "BOE-A-2020-7432",
+      "title5",
+      "art-23",
+      "Artículo 23. Régimen de supervisión y sanción."
     ]
   ],
   "besaran": [
@@ -12419,6 +12527,14 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title1",
       "art-6",
       "Artículo 6. Régimen de protección preventiva."
+    ]
+  ],
+  "besando": [
+    [
+      "BOE-A-1984-6194",
+      "title22",
+      "art-466",
+      "Art. 466."
     ]
   ]
 };

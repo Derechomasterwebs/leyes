@@ -145,6 +145,18 @@ window.BOE_SEARCH_SHARDS["00"] = {
       "title1",
       "art-7",
       "Artículo 7. Principios generales."
+    ],
+    [
+      "BOE-A-2020-5315",
+      "title1",
+      "art-10",
+      "Artículo 10. Aprobación de modificaciones presupuestari"
+    ],
+    [
+      "BOE-A-2020-17339",
+      "title1",
+      "art-7",
+      "Artículo 7. Principios generales."
     ]
   ]
 };

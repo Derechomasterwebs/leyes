@@ -2405,6 +2405,24 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title6",
       "art-78",
       "Artículo 78. Tipos impositivos."
+    ],
+    [
+      "BOE-A-2007-21917",
+      "title2",
+      "art-7",
+      "Artículo 7. Autoridad de protección portuaria."
+    ],
+    [
+      "BOE-A-2022-23052",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-1991-628",
+      "title3",
+      "art-24",
+      "Artículo 24. Prácticas de venta piramidal."
     ]
   ],
   "fuera": [
@@ -6303,6 +6321,18 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title1",
       "art-20",
       "Artículo 20. Procedimiento especial sumario de retenció"
+    ],
+    [
+      "BOE-A-2020-6745",
+      "title1",
+      "art-4",
+      "Artículo 4. Tipos de buceo."
+    ],
+    [
+      "BOE-A-1979-23945",
+      "title2",
+      "art-2-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "futuro": [
@@ -7333,6 +7363,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title6",
       "art-67",
       "Artículo 67. Tasa por reserva del dominio público radio"
+    ],
+    [
+      "BOE-A-2020-17339",
+      "title6",
+      "art-75",
+      "Artículo 75. Tasa por reserva del dominio público radio"
     ]
   ],
   "funcionarios": [
@@ -18921,6 +18957,24 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title6",
       "art-160",
       "Artículo 160. Fraccionamiento del pago."
+    ],
+    [
+      "BOE-A-1987-16791",
+      "title10",
+      "art-142",
+      "Artículo 142"
+    ],
+    [
+      "BOE-A-2013-12913",
+      "title2",
+      "art-47",
+      "Artículo 47. Informe de impacto ambiental."
+    ],
+    [
+      "BOE-A-2003-22715",
+      "title1",
+      "art-20",
+      "Artículo 20. De otras formas de cooperación con la Cort"
     ]
   ],
   "fundadas": [
@@ -22049,6 +22103,36 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title5",
       "art-127",
       "Artículo 127."
+    ],
+    [
+      "BOE-A-2013-12913",
+      "title1",
+      "art-12",
+      "Artículo 12. Resolución de discrepancias."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title7",
+      "art-117",
+      "Artículo 117."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title14",
+      "art-296",
+      "Artículo 296."
+    ],
+    [
+      "BOE-A-2017-3550",
+      "title4",
+      "art-62",
+      "Artículo 62. Examen de las oposiciones."
+    ],
+    [
+      "BOE-A-2011-13239",
+      "title4",
+      "art-33",
+      "Artículo 33. Selección de contratista y adjudicación de"
     ]
   ],
   "fundamentada": [
@@ -24063,6 +24147,18 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title52",
       "art-852",
       "Artículo 852."
+    ],
+    [
+      "BOE-A-1987-14115",
+      "title2",
+      "art-28",
+      "Artículo 28."
+    ],
+    [
+      "BOE-A-2003-22715",
+      "title1",
+      "art-9",
+      "Artículo 9. De la impugnación de la competencia de la C"
     ]
   ],
   "funda": [
@@ -24263,6 +24359,18 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title2",
       "art-21",
       "Artículo 21. Resolución de la solicitud."
+    ],
+    [
+      "BOE-A-2017-3550",
+      "title2",
+      "art-36",
+      "Artículo 36. Oposición a la concesión."
+    ],
+    [
+      "BOE-A-2017-3550",
+      "title4",
+      "art-61",
+      "Artículo 61. Oposiciones."
     ]
   ],
   "funcionalmente": [
@@ -24991,6 +25099,18 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title1",
       "art-4",
       "Artículo 4. Fines."
+    ],
+    [
+      "BOE-A-2025-15653",
+      "title1",
+      "art-13",
+      "Artículo 13. Secretaría de Estado de Comunicación."
+    ],
+    [
+      "BOE-A-2006-20369",
+      "title2",
+      "art-7",
+      "Artículo 7. Los Agregados."
     ]
   ],
   "funcionario": [
@@ -27761,6 +27881,30 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title2",
       "art-5",
       "Artículo 5. Requisitos para el acceso al espacio contro"
+    ],
+    [
+      "BOE-A-2013-12913",
+      "title1",
+      "art-6",
+      "Artículo 6. Ámbito de aplicación de la evaluación ambie"
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title7",
+      "art-142",
+      "Artículo 142."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title7",
+      "art-143",
+      "Artículo 143."
+    ],
+    [
+      "BOE-A-1991-628",
+      "title4",
+      "art-32",
+      "Artículo 32. Acciones."
     ]
   ],
   "fusionados": [
@@ -27793,6 +27937,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-7-1985-de-2-de-abril",
       "Artículo primero. Modificación de la Ley 7/1985, de 2 d"
+    ],
+    [
+      "BOE-A-2018-12836",
+      "title4",
+      "art-14",
+      "Artículo 14. Programas operativos presentados por organ"
     ]
   ],
   "fusionarse": [
@@ -29957,6 +30107,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title2",
       "art-13",
       "Artículo 13. Puntos de Atención al Emprendedor."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title3",
+      "art-10",
+      "Artículo 10."
     ]
   ],
   "funcionar": [
@@ -30767,6 +30923,24 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title3",
       "art-51",
       "Artículo 51. Junta Arbitral."
+    ],
+    [
+      "BOE-A-1987-16791",
+      "title3",
+      "art-34",
+      "Artículo 34"
+    ],
+    [
+      "BOE-A-1987-16791",
+      "title3",
+      "art-57",
+      "Artículo 57"
+    ],
+    [
+      "BOE-A-1987-16791",
+      "title3",
+      "art-61",
+      "Artículo 61"
     ]
   ],
   "funcionara": [
@@ -31177,6 +31351,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title1",
       "art-1",
       "Artículo 1. Constitución."
+    ],
+    [
+      "BOE-A-2007-15820",
+      "title2",
+      "art-47",
+      "Artículo 47. Organización de la Comisión Asesora."
     ]
   ],
   "fuesen": [
@@ -32225,6 +32405,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title4",
       "art-65",
       "Artículo 65."
+    ],
+    [
+      "BOE-A-2025-25393",
+      "title1",
+      "art-3",
+      "Artículo 3. Beneficiarios y requisitos."
     ]
   ],
   "funciona": [
@@ -32951,6 +33137,24 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title3",
       "art-18",
       "Artículo 18. Neutralidad e imparcialidad."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title3",
+      "art-19-bis",
+      "Artículo 19 bis."
+    ],
+    [
+      "BOE-A-2017-3550",
+      "title9",
+      "art-98",
+      "Artículo 98. Transformación de la solicitud de patente "
+    ],
+    [
+      "BOE-A-2017-3550",
+      "title9",
+      "art-101",
+      "Artículo 101. Tramitación de la solicitud internacional"
     ]
   ],
   "funcionaria": [
@@ -33553,6 +33757,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title1",
       "art-4",
       "Artículo 4. Composición de la Mesa de coordinación sobr"
+    ],
+    [
+      "BOE-A-2024-814",
+      "title6",
+      "art-36",
+      "Artículo 36. Régimen disciplinario."
     ]
   ],
   "funerario": [
@@ -33911,6 +34121,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title4",
       "art-30",
       "Artículo 30. Finalidad, elaboración y contenido."
+    ],
+    [
+      "BOE-A-1991-628",
+      "title2",
+      "art-6",
+      "Artículo 6. Actos de confusión."
     ]
   ],
   "funde": [
@@ -34381,6 +34597,42 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title6",
       "art-56",
       "Artículo 56. Suspensión de la tramitación en fase nacio"
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title4",
+      "art-56",
+      "Artículo 56."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title4",
+      "art-57",
+      "Artículo 57."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title8",
+      "art-200",
+      "Artículo 200."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title8",
+      "art-201",
+      "Artículo 201."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title8",
+      "art-203",
+      "Artículo 203."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title8",
+      "art-208",
+      "Artículo 208."
     ]
   ],
   "fundadamente": [
@@ -34599,6 +34851,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title3",
       "art-68",
       "Artículo 68. Competencia, legitimación y postulación."
+    ],
+    [
+      "BOE-A-1987-16791",
+      "title1",
+      "art-5",
+      "Artículo 5"
     ]
   ],
   "fundamente": [
@@ -34883,6 +35141,18 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title4",
       "art-85",
       "Artículo 85."
+    ],
+    [
+      "BOE-A-2013-12887",
+      "title2",
+      "art-24",
+      "Artículo 24. Reclamación ante el Consejo de Transparenc"
+    ],
+    [
+      "BOE-A-1991-628",
+      "title5",
+      "art-39",
+      "Artículo 39. Acciones previas frente a empresarios y pr"
     ]
   ],
   "fundacionales": [
@@ -35837,6 +36107,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title1",
       "articulo-quinto",
       "Artículo quinto."
+    ],
+    [
+      "BOE-A-1988-11074",
+      "title1",
+      "art-5",
+      "Artículo 5. Contenido de los derechos exclusivos."
     ]
   ],
   "funcionalidad": [
@@ -36865,6 +37141,18 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title1",
       "articulo-decimoquinto-modificacion-de-la-ley-1-2000-de-7-de-",
       "Artículo decimoquinto. Modificación de la Ley 1/2000, d"
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title7",
+      "art-168",
+      "Artículo 168."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title7",
+      "art-177",
+      "Artículo 177."
     ]
   ],
   "fundamentos": [
@@ -37683,6 +37971,30 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title1",
       "art-7",
       "Artículo 7. Compromiso con la calidad de las estadístic"
+    ],
+    [
+      "BOE-A-2013-12913",
+      "title3",
+      "art-64",
+      "Artículo 64. Resolución."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title3",
+      "art-19-bis",
+      "Artículo 19 bis."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title16",
+      "art-326",
+      "Artículo 326."
+    ],
+    [
+      "BOE-A-2020-6745",
+      "title4",
+      "art-65",
+      "Artículo 65. Excepciones a las normas de seguridad."
     ]
   ],
   "funcionaran": [
@@ -37775,6 +38087,18 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title7",
       "art-68",
       "Artículo 68. Enlaces de radio y telecomunicaciones."
+    ],
+    [
+      "BOE-A-2007-20635",
+      "title4",
+      "art-23",
+      "Artículo 23. Organización y funcionamiento."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title13",
+      "art-275",
+      "Artículo 275."
     ]
   ],
   "fundamentaran": [
@@ -38579,6 +38903,24 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title8",
       "articulo-treinta-permisos",
       "Artículo treinta. Permisos."
+    ],
+    [
+      "BOE-A-2024-23271",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2024-814",
+      "title5",
+      "art-20",
+      "Artículo 20. Condición de alumno y alumna."
+    ],
+    [
+      "BOE-A-2024-814",
+      "title6",
+      "art-34",
+      "Artículo 34. Evaluación académica del alumnado."
     ]
   ],
   "funcionarial": [
@@ -38761,6 +39103,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title1",
       "art-5",
       "Artículo 5. Funcionamiento de la Mesa de coordinación s"
+    ],
+    [
+      "BOE-A-2025-21210",
+      "title3",
+      "art-10",
+      "Artículo 10. Efectos específicos de la integración del "
     ]
   ],
   "fundarse": [
@@ -39087,6 +39435,24 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title2",
       "art-2",
       "Artículo 2. Reequilibrio económico de los contratos de "
+    ],
+    [
+      "BOE-A-2020-7432",
+      "title5",
+      "art-24",
+      "Artículo 24. Reequilibrio económico de los contratos de"
+    ],
+    [
+      "BOE-A-2020-7432",
+      "title5",
+      "art-25",
+      "Artículo 25. Condiciones de reequilibrio económico de l"
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title3",
+      "art-38",
+      "Artículo 38."
     ]
   ],
   "funcionado": [
@@ -39475,6 +39841,24 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title6",
       "art-155",
       "Artículo 155. Infracciones."
+    ],
+    [
+      "BOE-A-1987-16791",
+      "title3",
+      "art-67",
+      "Artículo 67"
+    ],
+    [
+      "BOE-A-1987-16791",
+      "title11",
+      "art-167",
+      "Artículo 167"
+    ],
+    [
+      "BOE-A-2020-17339",
+      "title6",
+      "art-75",
+      "Artículo 75. Tasa por reserva del dominio público radio"
     ]
   ],
   "funerarias": [
@@ -40195,6 +40579,18 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title3",
       "art-13",
       "Artículo 13. Fusiones y escisiones."
+    ],
+    [
+      "BOE-A-2018-12836",
+      "title4",
+      "art-15",
+      "Artículo 15. Modificaciones de los programas operativos"
+    ],
+    [
+      "BOE-A-2018-12836",
+      "title4",
+      "art-16",
+      "Artículo 16. Modificaciones de los programas operativos"
     ]
   ],
   "funcionariado": [
@@ -40329,6 +40725,18 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title4",
       "art-139",
       "Artículo 139."
+    ],
+    [
+      "BOE-A-1984-6194",
+      "title12",
+      "art-295",
+      "Art. 295."
+    ],
+    [
+      "BOE-A-1984-6194",
+      "title22",
+      "art-454",
+      "Art. 454."
     ]
   ],
   "fueloleos": [
@@ -40577,6 +40985,18 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title6",
       "art-79",
       "Artículo 79. Impuesto sobre hidrocarburos."
+    ],
+    [
+      "BOE-A-2020-17339",
+      "title7",
+      "art-92",
+      "Artículo 92. Cesión de la recaudación líquida por Impue"
+    ],
+    [
+      "BOE-A-2020-17339",
+      "title7",
+      "art-100",
+      "Artículo 100. Cesión de la recaudación líquida por Impu"
     ]
   ],
   "fueloleo": [
@@ -41403,6 +41823,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title1",
       "articulo-primero-modificacion-del-reglamento-electrotecnico-",
       "Artículo primero. Modificación del Reglamento electroté"
+    ],
+    [
+      "BOE-A-2025-26026",
+      "title2",
+      "art-8",
+      "Artículo 8. Actuaciones de reducción de emisiones."
     ]
   ],
   "fungible": [
@@ -41579,6 +42005,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title7",
       "art-30",
       "Artículo 30. Inventario."
+    ],
+    [
+      "BOE-A-2025-23372",
+      "title7",
+      "art-28",
+      "Artículo 28. Régimen patrimonial."
     ]
   ],
   "fumadoras": [
@@ -43389,6 +43821,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title5",
       "art-79",
       "Artículo 79. Gastos específicos."
+    ],
+    [
+      "BOE-A-1987-28141",
+      "title4",
+      "art-14",
+      "Artículo 14. Gastos deducibles."
     ]
   ],
   "fumador": [
@@ -43669,6 +44107,22 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title4",
       "art-21",
       "Artículo 21. Reglas para la denominación de venta de lo"
+    ]
+  ],
+  "funcionamos": [
+    [
+      "BOE-A-1989-18727",
+      "title2",
+      "art-2",
+      "Artículo 2."
+    ]
+  ],
+  "fusionar": [
+    [
+      "BOE-A-2018-12836",
+      "title4",
+      "art-14",
+      "Artículo 14. Programas operativos presentados por organ"
     ]
   ]
 };

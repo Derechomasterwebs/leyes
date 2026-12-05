@@ -5177,6 +5177,24 @@ window.BOE_SEARCH_SHARDS["ul"] = {
       "title2",
       "art-24",
       "Artículo 24. Intercambio de información."
+    ],
+    [
+      "BOE-A-1987-28141",
+      "title5",
+      "art-20",
+      "Artículo 20. Base liquidable."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title5",
+      "art-86",
+      "Artículo 86."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title7",
+      "art-135",
+      "Artículo 135."
     ]
   ],
   "ultimaran": [
@@ -5367,6 +5385,12 @@ window.BOE_SEARCH_SHARDS["ul"] = {
       "title2",
       "art-11",
       "Artículo 11. Funciones del Consorcio de Compensación de"
+    ],
+    [
+      "BOE-A-2011-13239",
+      "title6",
+      "art-63",
+      "Artículo 63. Normas para la adjudicación de los subcont"
     ]
   ],
   "ultimacion": [
@@ -6147,6 +6171,12 @@ window.BOE_SEARCH_SHARDS["ul"] = {
       "title7",
       "art-105",
       "Artículo 105. Fondos de Compensación Interterritorial."
+    ],
+    [
+      "BOE-A-2020-17339",
+      "title7",
+      "art-118",
+      "Artículo 118. Fondos de Compensación Interterritorial."
     ]
   ],
   "ultrarrapida": [
@@ -7001,6 +7031,14 @@ window.BOE_SEARCH_SHARDS["ul"] = {
       "title3",
       "art-9",
       "Artículo 9. Habilitaciones."
+    ]
+  ],
+  "ulla": [
+    [
+      "BOE-A-2025-21210",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito subjetivo."
     ]
   ]
 };

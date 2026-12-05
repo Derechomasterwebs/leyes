@@ -193,6 +193,12 @@ window.BOE_SEARCH_SHARDS["mw"] = {
       "title5",
       "art-15",
       "Artículo 15. Método de cálculo de las cuantías de repar"
+    ],
+    [
+      "BOE-A-2020-17339",
+      "title6",
+      "art-72",
+      "Artículo 72. Impuesto Especial sobre la Electricidad."
     ]
   ],
   "mw2": [

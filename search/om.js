@@ -2021,6 +2021,18 @@ window.BOE_SEARCH_SHARDS["om"] = {
       "title1",
       "art-24",
       "Artículo 24. Informes de los prácticos y de las autorid"
+    ],
+    [
+      "BOE-A-2007-21917",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-1999-4527",
+      "title2",
+      "art-5",
+      "Artículo 5. Información sobre el uso del contenido de l"
     ]
   ],
   "omitidos": [
@@ -2113,6 +2125,12 @@ window.BOE_SEARCH_SHARDS["om"] = {
       "title4",
       "art-93",
       "Artículo 93."
+    ],
+    [
+      "BOE-A-2017-3550",
+      "title2",
+      "art-20",
+      "Artículo 20. Partes omitidas de la descripción o dibujo"
     ]
   ],
   "omitir": [
@@ -2307,6 +2325,18 @@ window.BOE_SEARCH_SHARDS["om"] = {
       "title6",
       "art-151",
       "Artículo 151. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title10",
+      "art-233",
+      "Artículo 233."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title14",
+      "art-296",
+      "Artículo 296."
     ]
   ],
   "omitido": [
@@ -2615,6 +2645,24 @@ window.BOE_SEARCH_SHARDS["om"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-58-2003-de-17-de-dicie",
       "Artículo único. Modificación de la Ley 58/2003, de 17 d"
+    ],
+    [
+      "BOE-A-2017-3550",
+      "title2",
+      "art-20",
+      "Artículo 20. Partes omitidas de la descripción o dibujo"
+    ],
+    [
+      "BOE-A-2017-3550",
+      "title5",
+      "art-70",
+      "Artículo 70. Solicitud de restablecimiento de derechos."
+    ],
+    [
+      "BOE-A-2017-3550",
+      "title5",
+      "art-71",
+      "Artículo 71. Examen y resolución de la solicitud."
     ]
   ],
   "omitida": [
@@ -2671,6 +2719,24 @@ window.BOE_SEARCH_SHARDS["om"] = {
       "title2",
       "art-17",
       "Artículo 17. Eficacia probatoria de la inscripción."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title8",
+      "art-203",
+      "Artículo 203."
+    ],
+    [
+      "BOE-A-2013-12887",
+      "title2",
+      "art-16",
+      "Artículo 16. Acceso parcial."
+    ],
+    [
+      "BOE-A-2017-3550",
+      "title2",
+      "art-20",
+      "Artículo 20. Partes omitidas de la descripción o dibujo"
     ]
   ],
   "omite": [
@@ -2697,6 +2763,18 @@ window.BOE_SEARCH_SHARDS["om"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title3",
+      "art-30",
+      "Artículo 30."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title7",
+      "art-151",
+      "Artículo 151."
     ]
   ],
   "omitiendo": [
@@ -2839,6 +2917,12 @@ window.BOE_SEARCH_SHARDS["om"] = {
       "title36",
       "art-612",
       "Artículo 612."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title9",
+      "art-212",
+      "Artículo 212."
     ]
   ],
   "omitan": [
@@ -2889,6 +2973,12 @@ window.BOE_SEARCH_SHARDS["om"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title4",
+      "art-53",
+      "Artículo 53."
     ]
   ],
   "omitirse": [
@@ -3117,6 +3207,18 @@ window.BOE_SEARCH_SHARDS["om"] = {
       "title6",
       "art-29",
       "Artículo 29. Sistema Coordinado de Intercambio Rápido d"
+    ],
+    [
+      "BOE-A-1984-6194",
+      "title16",
+      "art-344",
+      "Art. 344."
+    ],
+    [
+      "BOE-A-2013-12887",
+      "title2",
+      "art-8",
+      "Artículo 8. Información económica, presupuestaria y est"
     ]
   ],
   "omc": [
@@ -3247,6 +3349,12 @@ window.BOE_SEARCH_SHARDS["om"] = {
       "title10",
       "art-105",
       "Artículo 105. Procedimiento."
+    ],
+    [
+      "BOE-A-2017-3550",
+      "title2",
+      "art-20",
+      "Artículo 20. Partes omitidas de la descripción o dibujo"
     ]
   ],
   "omnivoros": [
@@ -3369,6 +3477,12 @@ window.BOE_SEARCH_SHARDS["om"] = {
       "title18",
       "art-195",
       "Artículo 195."
+    ],
+    [
+      "BOE-A-2017-3550",
+      "title5",
+      "art-70",
+      "Artículo 70. Solicitud de restablecimiento de derechos."
     ]
   ],
   "omel": [

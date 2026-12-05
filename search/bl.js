@@ -469,6 +469,18 @@ window.BOE_SEARCH_SHARDS["bl"] = {
       "title1",
       "articulo-segundo",
       "Artículo segundo."
+    ],
+    [
+      "BOE-A-1984-6194",
+      "title16",
+      "art-342",
+      "Art. 342."
+    ],
+    [
+      "BOE-A-2007-21917",
+      "title3",
+      "art-14",
+      "Artículo 14. Niveles de protección marítima."
     ]
   ],
   "blanqueo": [
@@ -3631,6 +3643,12 @@ window.BOE_SEARCH_SHARDS["bl"] = {
       "title8",
       "art-187",
       "Artículo 187."
+    ],
+    [
+      "BOE-A-2007-20635",
+      "title2",
+      "art-6",
+      "Artículo 6. Símbolos de la Comunidad y fiesta oficial."
     ]
   ],
   "blasones": [

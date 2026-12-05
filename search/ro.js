@@ -979,6 +979,18 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title1",
       "art-17",
       "Artículo 17. Pagos a los proveedores."
+    ],
+    [
+      "BOE-A-2007-20272",
+      "title1",
+      "art-2",
+      "Artículo 2. Navegación de cabotaje."
+    ],
+    [
+      "BOE-A-2022-23052",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "roles": [
@@ -1879,6 +1891,18 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title5",
       "art-41",
       "Artículo 41. Servicios de vigilancia y protección."
+    ],
+    [
+      "BOE-A-2024-814",
+      "title5",
+      "art-32",
+      "Artículo 32. Delegados y delegadas de clase."
+    ],
+    [
+      "BOE-A-2024-814",
+      "title5",
+      "art-33",
+      "Artículo 33. Junta de alumnos y alumnas."
     ]
   ],
   "rompa": [
@@ -2099,6 +2123,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title7",
       "art-18",
       "Art. 18. Etiquetado y rotulación."
+    ],
+    [
+      "BOE-A-2024-23271",
+      "title1",
+      "art-8",
+      "Artículo 8. Uniformidad, acreditación y vehículos."
     ]
   ],
   "roca": [
@@ -2431,6 +2461,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title5",
       "art-137",
       "Artículo 137. Efectos del reconocimiento de beneficios "
+    ],
+    [
+      "BOE-A-1995-5917",
+      "title2",
+      "art-9",
+      "Artículo 9. Exenciones y beneficios fiscales."
     ]
   ],
   "rollos": [
@@ -2707,6 +2743,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title1",
       "articulo-primero-modificacion-del-reglamento-electrotecnico-",
       "Artículo primero. Modificación del Reglamento electroté"
+    ],
+    [
+      "BOE-A-1995-5917",
+      "title2",
+      "art-12",
+      "Artículo 12. Prueba del ejercicio de la actividad."
     ]
   ],
   "rodadura": [
@@ -2987,6 +3029,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title1",
       "art-2",
       "Artículo 2. Modificación de la Ley 39/2003, de 17 de no"
+    ],
+    [
+      "BOE-A-2020-17339",
+      "title6",
+      "art-78",
+      "Artículo 78. Tasa por homologación de centros, certific"
     ]
   ],
   "rodado": [
@@ -3193,6 +3241,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title1",
       "art-14-bis",
       "Artículo 14 bis. Inspección de buques de pasaje de tran"
+    ],
+    [
+      "BOE-A-2007-21917",
+      "title3",
+      "art-11",
+      "Artículo 11. Plan de protección del puerto."
     ]
   ],
   "rotulo": [
@@ -3321,6 +3375,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title1",
       "articulo-primero",
       "Artículo primero."
+    ],
+    [
+      "BOE-A-1975-9248",
+      "title1",
+      "articulo-undecimo",
+      "Artículo undécimo."
     ]
   ],
   "rotaciones": [
@@ -3691,6 +3751,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title3",
       "art-19",
       "Artículo 19. Publicidad de la información recogida en l"
+    ],
+    [
+      "BOE-A-2003-22715",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y fuentes jurídicas."
     ]
   ],
   "robustos": [
@@ -3699,6 +3765,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title3",
       "art-67",
       "Artículo 67. Políticas de remuneración."
+    ],
+    [
+      "BOE-A-2018-12699",
+      "title1",
+      "art-5",
+      "Artículo 5. Requisitos para la accesibilidad de los sit"
     ]
   ],
   "rom": [
@@ -3787,6 +3859,18 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title1",
       "art-15",
       "Artículo 15. Directrices y procedimientos en materia de"
+    ],
+    [
+      "BOE-A-2020-7432",
+      "title3",
+      "art-11",
+      "Artículo 11. Medidas respecto de la tasa del buque."
+    ],
+    [
+      "BOE-A-2007-20272",
+      "title1",
+      "art-7",
+      "Artículo 7. Navegaciones de interés público."
     ]
   ],
   "rodantes": [
@@ -3913,6 +3997,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title2",
       "art-22",
       "Artículo 22. Estudio geológico-geotécnico del emplazami"
+    ],
+    [
+      "BOE-A-2024-2850",
+      "title1",
+      "art-7",
+      "Artículo 7. Limitaciones y prohibiciones de fondeo."
     ]
   ],
   "rotlo": [
@@ -4461,6 +4551,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title3",
       "art-35",
       "Artículo 35."
+    ],
+    [
+      "BOE-A-2006-20369",
+      "title1",
+      "art-4",
+      "Artículo 4. Funciones."
     ]
   ],
   "rodaduras": [
@@ -5005,6 +5101,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2022-23052",
+      "title2",
+      "art-4",
+      "Artículo 4. Requisitos generales."
     ]
   ],
   "roth": [
@@ -5187,6 +5289,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title32",
       "art-458",
       "Artículo 458."
+    ],
+    [
+      "BOE-A-2003-22715",
+      "title1",
+      "art-21",
+      "Artículo 21. De las personas sujetas a la jurisdicción "
     ]
   ],
   "robe": [
@@ -5287,6 +5395,22 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title2",
       "art-11",
       "Artículo 11. Funciones del Consorcio de Compensación de"
+    ]
+  ],
+  "robustez": [
+    [
+      "BOE-A-2018-12699",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ]
+  ],
+  "rotular": [
+    [
+      "BOE-A-2024-23271",
+      "title1",
+      "art-8",
+      "Artículo 8. Uniformidad, acreditación y vehículos."
     ]
   ]
 };

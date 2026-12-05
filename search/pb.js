@@ -27,6 +27,18 @@ window.BOE_SEARCH_SHARDS["pb"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones relativas a las personas y a l"
+    ],
+    [
+      "BOE-A-2007-21917",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2007-21917",
+      "title3",
+      "art-19",
+      "Artículo 19. Suministro de información sobre la protecc"
     ]
   ]
 };

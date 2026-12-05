@@ -23387,6 +23387,30 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title1",
       "art-4",
       "Artículo 4. Garantía de suministro de agua y energía a "
+    ],
+    [
+      "BOE-A-2021-4239",
+      "title1",
+      "art-7",
+      "Artículo 7. Aprobación y publicación de los precios de "
+    ],
+    [
+      "BOE-A-2025-23372",
+      "title3",
+      "art-6",
+      "Artículo 6. Funciones."
+    ],
+    [
+      "BOE-A-2025-23372",
+      "title4",
+      "art-15",
+      "Artículo 15. La Secretaría General."
+    ],
+    [
+      "BOE-A-2025-23372",
+      "title10",
+      "art-37",
+      "Artículo 37. Anuncios."
     ]
   ],
   "publicacion": [
@@ -24675,6 +24699,18 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title4",
       "art-58",
       "Artículo 58."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title7",
+      "art-181",
+      "Artículo 181."
+    ],
+    [
+      "BOE-A-2003-22715",
+      "title1",
+      "art-13",
+      "Artículo 13. De la entrega simplificada."
     ]
   ],
   "publicado": [
@@ -27069,6 +27105,24 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title4",
       "art-128",
       "Artículo 128. Exhibiciones o subastas ocasionales."
+    ],
+    [
+      "BOE-A-1987-14115",
+      "title2",
+      "art-27",
+      "Artículo 27."
+    ],
+    [
+      "BOE-A-1991-628",
+      "title5",
+      "art-39",
+      "Artículo 39. Acciones previas frente a empresarios y pr"
+    ],
+    [
+      "BOE-A-2024-1771",
+      "title1",
+      "art-4",
+      "Artículo 4. Determinación de los vendedores no sujetos "
     ]
   ],
   "publicitaria": [
@@ -27419,6 +27473,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title2",
       "art-12-bis",
       "Artículo 12 bis. Pactos sobre actividades promocionales"
+    ],
+    [
+      "BOE-A-1991-628",
+      "title2",
+      "art-4",
+      "Artículo 4. Cláusula general."
     ]
   ],
   "pura": [
@@ -27685,6 +27745,24 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title3",
       "art-77",
       "Artículo 77. Normas generales sobre bases técnicas."
+    ],
+    [
+      "BOE-A-1987-28141",
+      "title5",
+      "art-20",
+      "Artículo 20. Base liquidable."
+    ],
+    [
+      "BOE-A-1987-28141",
+      "title9",
+      "art-28",
+      "Artículo 28. Repudiación y renuncia a la herencia."
+    ],
+    [
+      "BOE-A-2025-25393",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto, finalidad y régimen jurídico aplica"
     ]
   ],
   "puntual": [
@@ -28907,6 +28985,36 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title5",
       "art-47",
       "Artículo 47. Servicios de gestión de alarmas."
+    ],
+    [
+      "BOE-A-2018-12699",
+      "title1",
+      "art-8",
+      "Artículo 8. Promoción, concienciación y formación."
+    ],
+    [
+      "BOE-A-2018-12699",
+      "title3",
+      "art-19",
+      "Artículo 19. Coordinación para el seguimiento y present"
+    ],
+    [
+      "BOE-A-1989-18727",
+      "title2",
+      "art-8",
+      "Artículo 8."
+    ],
+    [
+      "BOE-A-2017-3550",
+      "title2",
+      "art-49",
+      "Artículo 49. Solicitudes de patente en el extranjero qu"
+    ],
+    [
+      "BOE-A-2025-23372",
+      "title4",
+      "art-13",
+      "Artículo 13. Funciones de la Comisión de Control."
     ]
   ],
   "puntualidad": [
@@ -28993,6 +29101,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title1",
       "art-2",
       "Artículo 2. Modificación de la Ley 39/2003, de 17 de no"
+    ],
+    [
+      "BOE-A-2024-814",
+      "title5",
+      "art-26",
+      "Artículo 26. Derechos académicos del alumnado."
     ]
   ],
   "publicandose": [
@@ -29151,6 +29265,24 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title1",
       "articulo-decimo-modificacion-del-reglamento-sobre-condicione",
       "Artículo décimo. Modificación del Reglamento sobre cond"
+    ],
+    [
+      "BOE-A-1987-14115",
+      "title2",
+      "art-20",
+      "Artículo 20."
+    ],
+    [
+      "BOE-A-1987-14115",
+      "title2",
+      "art-26",
+      "Artículo 26."
+    ],
+    [
+      "BOE-A-2017-3550",
+      "title2",
+      "art-25",
+      "Artículo 25. Denegación de la solicitud."
     ]
   ],
   "publicaciones": [
@@ -30127,6 +30259,24 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title7",
       "art-77",
       "Artículo 77."
+    ],
+    [
+      "BOE-A-1987-14115",
+      "title2",
+      "art-28",
+      "Artículo 28."
+    ],
+    [
+      "BOE-A-1987-14115",
+      "title2",
+      "art-29",
+      "Artículo 29."
+    ],
+    [
+      "BOE-A-2011-13239",
+      "title5",
+      "art-57",
+      "Artículo 57. Consecuencias jurídicas de la declaración "
     ]
   ],
   "publicarlos": [
@@ -31633,6 +31783,36 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title2",
       "art-8",
       "Artículo 8. Eficacia de la limitación de responsabilida"
+    ],
+    [
+      "BOE-A-2020-17339",
+      "title3",
+      "art-19",
+      "Artículo 19. Oferta de Empleo Público, contratos y nomb"
+    ],
+    [
+      "BOE-A-2025-26026",
+      "title2",
+      "art-4",
+      "Artículo 4. Actuaciones financiables con cargo al FES-C"
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title1",
+      "articulo-unico",
+      "Artículo único."
+    ],
+    [
+      "BOE-A-2011-13239",
+      "title4",
+      "art-26",
+      "Artículo 26. Publicidad de las licitaciones."
+    ],
+    [
+      "BOE-A-2011-13239",
+      "title5",
+      "art-56",
+      "Artículo 56. Supuestos especiales de nulidad contractua"
     ]
   ],
   "punibles": [
@@ -31985,6 +32165,30 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title1",
       "articulo-quinto",
       "Artículo quinto."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title7",
+      "art-167",
+      "Artículo 167."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title7",
+      "art-168",
+      "Artículo 168."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title7",
+      "art-193",
+      "Artículo 193."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title7",
+      "art-194",
+      "Artículo 194."
     ]
   ],
   "pueblo": [
@@ -33673,6 +33877,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title6",
       "art-67",
       "Artículo 67. Funciones del operador del sistema."
+    ],
+    [
+      "BOE-A-1995-5917",
+      "title2",
+      "art-3",
+      "Artículo 3. Exposición de la matrícula."
     ]
   ],
   "publicitado": [
@@ -33705,6 +33915,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title4",
       "art-74",
       "Artículo 74. Perfil de contratante."
+    ],
+    [
+      "BOE-A-2013-12887",
+      "title2",
+      "art-8",
+      "Artículo 8. Información económica, presupuestaria y est"
     ]
   ],
   "puja": [
@@ -34937,6 +35153,24 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title1",
       "articulo-primero",
       "Artículo primero."
+    ],
+    [
+      "BOE-A-2013-12913",
+      "title2",
+      "art-28",
+      "Artículo 28. Modificación de la declaración ambiental e"
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title8",
+      "art-210",
+      "Artículo 210."
+    ],
+    [
+      "BOE-A-1991-628",
+      "title4",
+      "art-35",
+      "Artículo 35. Prescripción."
     ]
   ],
   "publicandolos": [
@@ -35103,6 +35337,18 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title1",
       "articulo-tercero",
       "Artículo tercero."
+    ],
+    [
+      "BOE-A-2020-10194",
+      "title4",
+      "art-22",
+      "Artículo 22. Carácter de los cargos."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title10",
+      "art-222",
+      "Artículo 222."
     ]
   ],
   "puentes": [
@@ -35339,6 +35585,18 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2025-15653",
+      "title1",
+      "art-4",
+      "Artículo 4. Dirección Adjunta del Gabinete del Presiden"
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title7",
+      "art-107",
+      "Artículo 107."
     ]
   ],
   "publicitarios": [
@@ -35659,6 +35917,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title1",
       "art-7",
       "Artículo 7. Entidades adheridas."
+    ],
+    [
+      "BOE-A-1991-628",
+      "title5",
+      "art-37",
+      "Artículo 37. Fomento de los códigos de conducta."
     ]
   ],
   "publicitario": [
@@ -35907,6 +36171,18 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title6",
       "art-59",
       "Artículo 59. Protección nacional temporal de las indica"
+    ],
+    [
+      "BOE-A-1991-628",
+      "title3",
+      "art-26",
+      "Artículo 26. Prácticas comerciales encubiertas."
+    ],
+    [
+      "BOE-A-1995-5917",
+      "title2",
+      "art-12",
+      "Artículo 12. Prueba del ejercicio de la actividad."
     ]
   ],
   "puros": [
@@ -36719,6 +36995,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title6",
       "art-67",
       "Artículo 67. Tasa por reserva del dominio público radio"
+    ],
+    [
+      "BOE-A-2020-17339",
+      "title6",
+      "art-75",
+      "Artículo 75. Tasa por reserva del dominio público radio"
     ]
   ],
   "punible": [
@@ -37305,6 +37587,18 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title6",
       "art-67",
       "Artículo 67. Tasa por reserva del dominio público radio"
+    ],
+    [
+      "BOE-A-2020-17339",
+      "title6",
+      "art-75",
+      "Artículo 75. Tasa por reserva del dominio público radio"
+    ],
+    [
+      "BOE-A-2025-25393",
+      "title1",
+      "art-10",
+      "Artículo 10. Reintegro, infracciones y sanciones."
     ]
   ],
   "pudiere": [
@@ -37865,6 +38159,36 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title10",
       "art-145",
       "Artículo 145. Celebración del acto de conciliación."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title5",
+      "art-83",
+      "Artículo 83."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title7",
+      "art-113",
+      "Artículo 113."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title7",
+      "art-124",
+      "Artículo 124."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title12",
+      "art-271",
+      "Artículo 271."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title13",
+      "art-291",
+      "Artículo 291."
     ]
   ],
   "publiquen": [
@@ -38137,6 +38461,30 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title1",
       "art-2",
       "Artículo 2. Publicaciones asimiladas a libro."
+    ],
+    [
+      "BOE-A-2025-26026",
+      "title2",
+      "art-5",
+      "Artículo 5. Compatibilidad de ayudas."
+    ],
+    [
+      "BOE-A-2025-26026",
+      "title2",
+      "art-9",
+      "Artículo 9. Actuaciones de aumento de sumideros de carb"
+    ],
+    [
+      "BOE-A-2023-7417",
+      "title3",
+      "art-25",
+      "Artículo 25. Bienes y servicios de naturaleza turística"
+    ],
+    [
+      "BOE-A-2011-13239",
+      "title4",
+      "art-26",
+      "Artículo 26. Publicidad de las licitaciones."
     ]
   ],
   "pudo": [
@@ -38295,6 +38643,18 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title1",
       "articulo-sexto",
       "Artículo sexto."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title3",
+      "art-36",
+      "Artículo 36."
+    ],
+    [
+      "BOE-A-2018-12836",
+      "title6",
+      "art-25",
+      "Artículo 25. Cuenta justificativa."
     ]
   ],
   "puso": [
@@ -38351,6 +38711,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title1",
       "art-92",
       "Artículo 92. Transmisión de derechos."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title7",
+      "art-107",
+      "Artículo 107."
     ]
   ],
   "publicitados": [
@@ -39571,6 +39937,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title3",
       "art-21",
       "Artículo 21. Residencia y domicilio."
+    ],
+    [
+      "BOE-A-2024-814",
+      "title5",
+      "art-27",
+      "Artículo 27. Deberes académicos del alumnado."
     ]
   ],
   "puntuaciones": [
@@ -40805,6 +41177,30 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title4",
       "art-18",
       "Artículo 18. Mesa de ordenación de los sectores ganader"
+    ],
+    [
+      "BOE-A-2022-23052",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2022-23052",
+      "title2",
+      "art-9",
+      "Artículo 9. Apilamiento temporal de estiércoles, produc"
+    ],
+    [
+      "BOE-A-2022-23052",
+      "title2",
+      "art-10",
+      "Artículo 10. Aplicación de estiércoles, productos ferti"
+    ],
+    [
+      "BOE-A-2022-23052",
+      "title2",
+      "art-13",
+      "Artículo 13. Estiércoles: valor agronómico y aplicación"
     ]
   ],
   "publicitarlos": [
@@ -41437,6 +41833,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title1",
       "art-3",
       "Artículo 3. Modificación de la Ley 29/1987, de 18 de di"
+    ],
+    [
+      "BOE-A-1987-28141",
+      "title9",
+      "art-26",
+      "Artículo 26. Usufructo y otras instituciones."
     ]
   ],
   "puigmoreno": [
@@ -41513,6 +41915,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title6",
       "art-64",
       "Artículo 64. Medidas relativas a los procesos de selecc"
+    ],
+    [
+      "BOE-A-2023-7417",
+      "title2",
+      "art-7",
+      "Artículo 7. Gestión de la accesibilidad universal."
     ]
   ],
   "pudiendola": [
@@ -41685,6 +42093,14 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title5",
       "art-20",
       "Artículo 20. La Dirección de Ciencia, Tecnología e Inno"
+    ]
+  ],
+  "purpura": [
+    [
+      "BOE-A-2007-20635",
+      "title2",
+      "art-6",
+      "Artículo 6. Símbolos de la Comunidad y fiesta oficial."
     ]
   ]
 };

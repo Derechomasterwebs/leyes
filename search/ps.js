@@ -1353,6 +1353,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title3",
       "art-53",
       "Artículo 53. Requisitos generales."
+    ],
+    [
+      "BOE-A-1987-16791",
+      "title3",
+      "art-66",
+      "Artículo 66"
     ]
   ],
   "psicologos": [
@@ -1897,6 +1903,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title20",
       "art-449-ter",
       "Artículo 449 ter."
+    ],
+    [
+      "BOE-A-2024-23271",
+      "title1",
+      "art-14",
+      "Artículo 14. De la igualdad de género."
     ]
   ],
   "psiquicas": [
@@ -3365,6 +3377,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title7",
       "art-109",
       "Artículo 109. Participación de las provincias, Comunida"
+    ],
+    [
+      "BOE-A-2020-17339",
+      "title7",
+      "art-103",
+      "Artículo 103. Determinación de las entregas a cuenta."
     ]
   ],
   "psicosocial": [
@@ -3797,6 +3815,42 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title1",
       "art-6",
       "Artículo 6. Puestos de Pedagogía Terapéutica y de Audic"
+    ],
+    [
+      "BOE-A-2024-814",
+      "title3",
+      "art-2",
+      "Artículo 2. Estructura de los centros docentes."
+    ],
+    [
+      "BOE-A-2024-814",
+      "title3",
+      "art-4",
+      "Artículo 4. Jefatura de Régimen Docente."
+    ],
+    [
+      "BOE-A-2024-814",
+      "title3",
+      "art-8",
+      "Artículo 8. Departamento de Psicopedagogía."
+    ],
+    [
+      "BOE-A-2024-814",
+      "title3",
+      "art-10",
+      "Artículo 10. Claustro."
+    ],
+    [
+      "BOE-A-2024-814",
+      "title3",
+      "art-11",
+      "Artículo 11. Junta de evaluación."
+    ],
+    [
+      "BOE-A-2024-814",
+      "title6",
+      "art-35",
+      "Artículo 35. Evaluación de las actitudes y valores del "
     ]
   ],
   "psicomotriz": [
@@ -3973,6 +4027,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title1",
       "art-8",
       "Artículo 8. Créditos vinculantes."
+    ],
+    [
+      "BOE-A-2020-17339",
+      "title1",
+      "art-8",
+      "Artículo 8. Créditos vinculantes."
     ]
   ],
   "psiquiatrica": [
@@ -4087,6 +4147,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title3",
       "art-45",
       "Artículo 45. Acceso de los funcionarios del Cuerpo de M"
+    ],
+    [
+      "BOE-A-2024-814",
+      "title6",
+      "art-35",
+      "Artículo 35. Evaluación de las actitudes y valores del "
     ]
   ],
   "psicoterapia": [
@@ -4273,6 +4339,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title4",
       "art-39",
       "Artículo 39. Cuerpo Militar de Sanidad."
+    ],
+    [
+      "BOE-A-2024-814",
+      "title6",
+      "art-35",
+      "Artículo 35. Evaluación de las actitudes y valores del "
     ]
   ],
   "psicometricas": [
@@ -4423,6 +4495,22 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title1",
       "art-3",
       "Artículo 3. Requisitos de accesibilidad universal."
+    ]
+  ],
+  "psi": [
+    [
+      "BOE-A-2021-4239",
+      "title1",
+      "art-6",
+      "Artículo 6. Cálculo de los precios de los términos de p"
+    ]
+  ],
+  "psicologa": [
+    [
+      "BOE-A-2024-814",
+      "title6",
+      "art-35",
+      "Artículo 35. Evaluación de las actitudes y valores del "
     ]
   ]
 };

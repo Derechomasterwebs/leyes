@@ -4199,6 +4199,60 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-9",
       "Artículo 9. Dirección General de Pesca Sostenible."
+    ],
+    [
+      "BOE-A-1987-28141",
+      "title4",
+      "art-12",
+      "Artículo 12. Cargas deducibles."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title2",
+      "art-2",
+      "Artículo 2."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title3",
+      "art-15",
+      "Artículo 15."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title8",
+      "art-210",
+      "Artículo 210."
+    ],
+    [
+      "BOE-A-1995-5917",
+      "title2",
+      "art-2",
+      "Artículo 2. Formación de la matrícula."
+    ],
+    [
+      "BOE-A-1995-5917",
+      "title2",
+      "art-11",
+      "Artículo 11. Inclusión, variación o exclusión de oficio"
+    ],
+    [
+      "BOE-A-1995-5917",
+      "title2",
+      "art-18",
+      "Artículo 18. Comprobación e investigación."
+    ],
+    [
+      "BOE-A-1995-5917",
+      "title3",
+      "art-23",
+      "Artículo 23. Alcance de la delegación."
+    ],
+    [
+      "BOE-A-1995-5917",
+      "title3",
+      "art-25",
+      "Artículo 25. Intercambio de información censal."
     ]
   ],
   "cesion": [
@@ -10153,6 +10207,30 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-5",
       "Artículo 5. Carácter preferente del trabajo a distancia"
+    ],
+    [
+      "BOE-A-1991-628",
+      "title4",
+      "art-32",
+      "Artículo 32. Acciones."
+    ],
+    [
+      "BOE-A-1991-628",
+      "title4",
+      "art-33",
+      "Artículo 33. Legitimación activa."
+    ],
+    [
+      "BOE-A-1991-628",
+      "title5",
+      "art-38",
+      "Artículo 38. Acciones frente a códigos de conducta."
+    ],
+    [
+      "BOE-A-1991-628",
+      "title5",
+      "art-39",
+      "Artículo 39. Acciones previas frente a empresarios y pr"
     ]
   ],
   "certificado": [
@@ -12799,6 +12877,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2022-23052",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación y criterios de identif"
     ]
   ],
   "certificacion": [
@@ -17011,6 +17095,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-6",
       "Artículo 6. Formas de presentación."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title11",
+      "art-249",
+      "Artículo 249."
     ]
   ],
   "certificara": [
@@ -17295,6 +17385,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-18",
       "Artículo 18. Legalización de libros."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title6",
+      "art-103-bis",
+      "Artículo 103 bis."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title10",
+      "art-230",
+      "Artículo 230."
     ]
   ],
   "certificar": [
@@ -17819,6 +17921,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-45",
       "Artículo 45. Manuales del sistema."
+    ],
+    [
+      "BOE-A-2018-12699",
+      "title3",
+      "art-17",
+      "Artículo 17. Revisión de la accesibilidad."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title10",
+      "art-229",
+      "Artículo 229."
     ]
   ],
   "celebradas": [
@@ -18387,6 +18501,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title7",
       "art-41",
       "Artículo 41. Obligaciones y derechos de las empresas di"
+    ],
+    [
+      "BOE-A-1995-16257",
+      "title2",
+      "art-9",
+      "Artículo 9. Transmisión de la explotación."
     ]
   ],
   "celebrar": [
@@ -22675,6 +22795,36 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "articulo-sexto",
       "Artículo sexto."
+    ],
+    [
+      "BOE-A-1984-6194",
+      "title22",
+      "art-466",
+      "Art. 466."
+    ],
+    [
+      "BOE-A-1984-6194",
+      "title22",
+      "art-467",
+      "Art. 467."
+    ],
+    [
+      "BOE-A-2020-10194",
+      "title4",
+      "art-25",
+      "Artículo 25. Convocatorias."
+    ],
+    [
+      "BOE-A-2003-22715",
+      "title1",
+      "art-18",
+      "Artículo 18. De la entrega temporal a la Corte."
+    ],
+    [
+      "BOE-A-2003-22715",
+      "title1",
+      "art-20",
+      "Artículo 20. De otras formas de cooperación con la Cort"
     ]
   ],
   "cedida": [
@@ -22917,6 +23067,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-17",
       "Artículo 17. Extensión y límites del carácter reservado"
+    ],
+    [
+      "BOE-A-1987-28141",
+      "title11",
+      "art-34",
+      "Artículo 34. Normas generales."
+    ],
+    [
+      "BOE-A-1979-23945",
+      "title5",
+      "art-31",
+      "Artículo 31. Beneficiario y cesión de la indemnización."
     ]
   ],
   "celeridad": [
@@ -25489,6 +25651,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title3",
       "art-26",
       "Artículo 26. Incentivos fiscales a las actividades de i"
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title7",
+      "art-149",
+      "Artículo 149."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title7",
+      "art-151",
+      "Artículo 151."
     ]
   ],
   "celebrada": [
@@ -25863,6 +26037,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title4",
       "art-9",
       "Artículo 9. Modificación del texto refundido de la Ley "
+    ],
+    [
+      "BOE-A-1987-14115",
+      "title2",
+      "art-27",
+      "Artículo 27."
     ]
   ],
   "cesar": [
@@ -27037,6 +27217,24 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title3",
       "art-20",
       "Artículo 20. Oferta de Empleo Público, contratos y nomb"
+    ],
+    [
+      "BOE-A-2006-20369",
+      "title2",
+      "art-9",
+      "Artículo 9. Comisión de Destinos en el Exterior."
+    ],
+    [
+      "BOE-A-2020-17339",
+      "title3",
+      "art-19",
+      "Artículo 19. Oferta de Empleo Público, contratos y nomb"
+    ],
+    [
+      "BOE-A-1985-8124",
+      "title4",
+      "art-13",
+      "Art. 13. Reanudación del derecho."
     ]
   ],
   "cerradas": [
@@ -27261,6 +27459,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title3",
       "art-34",
       "Artículo 34. Medidas en materia de contratación pública"
+    ],
+    [
+      "BOE-A-1987-14115",
+      "title2",
+      "art-27",
+      "Artículo 27."
     ]
   ],
   "cerrado": [
@@ -28969,6 +29173,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title6",
       "art-80",
       "Artículo 80. Corrección monetaria de variaciones patrim"
+    ],
+    [
+      "BOE-A-2020-7432",
+      "title5",
+      "art-24",
+      "Artículo 24. Reequilibrio económico de los contratos de"
     ]
   ],
   "cesados": [
@@ -29211,6 +29421,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title3",
       "art-13",
       "Artículo 13. Nombramiento."
+    ],
+    [
+      "BOE-A-1987-16791",
+      "title5",
+      "art-99",
+      "Artículo 99"
     ]
   ],
   "cesado": [
@@ -30295,6 +30511,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title3",
       "art-70",
       "Artículo 70. Cesión de cartera."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title3",
+      "art-20",
+      "Artículo 20."
     ]
   ],
   "cesionarias": [
@@ -31027,6 +31249,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title6",
       "art-58",
       "Artículo 58. Procedimiento de autorización matrimonial."
+    ],
+    [
+      "BOE-A-1987-16791",
+      "title10",
+      "art-155",
+      "Artículo 155"
     ]
   ],
   "celebrarlo": [
@@ -31591,6 +31819,24 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "articulo-treinta-y-cuatro",
       "Artículo treinta y cuatro."
+    ],
+    [
+      "BOE-A-2007-20635",
+      "title4",
+      "art-26",
+      "Artículo 26. Elección y carácter."
+    ],
+    [
+      "BOE-A-2007-20635",
+      "title4",
+      "art-36",
+      "Artículo 36. Moción de censura."
+    ],
+    [
+      "BOE-A-2007-20635",
+      "title4",
+      "art-37",
+      "Artículo 37. Disolución anticipada de las Cortes."
     ]
   ],
   "cesara": [
@@ -32283,6 +32529,66 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "articulo-sexto",
       "Artículo sexto."
+    ],
+    [
+      "BOE-A-2007-20635",
+      "title4",
+      "art-26",
+      "Artículo 26. Elección y carácter."
+    ],
+    [
+      "BOE-A-2007-20635",
+      "title4",
+      "art-36",
+      "Artículo 36. Moción de censura."
+    ],
+    [
+      "BOE-A-1987-16791",
+      "title6",
+      "art-105",
+      "Artículo 105"
+    ],
+    [
+      "BOE-A-1987-14115",
+      "title2",
+      "art-26",
+      "Artículo 26."
+    ],
+    [
+      "BOE-A-2013-12913",
+      "title2",
+      "art-27",
+      "Artículo 27. Vigencia de la declaración ambiental estra"
+    ],
+    [
+      "BOE-A-2013-12913",
+      "title2",
+      "art-31",
+      "Artículo 31. Informe ambiental estratégico."
+    ],
+    [
+      "BOE-A-2013-12913",
+      "title2",
+      "art-43",
+      "Artículo 43. Vigencia de la declaración de impacto ambi"
+    ],
+    [
+      "BOE-A-2013-12913",
+      "title2",
+      "art-47",
+      "Artículo 47. Informe de impacto ambiental."
+    ],
+    [
+      "BOE-A-2013-12887",
+      "title4",
+      "art-37",
+      "Artículo 37. Presidente del Consejo de Transparencia y "
+    ],
+    [
+      "BOE-A-2024-814",
+      "title5",
+      "art-23",
+      "Artículo 23. Dependencia académica del alumnado en los "
     ]
   ],
   "cesante": [
@@ -32711,6 +33017,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title3",
       "art-54",
       "Artículo 54. Autorización."
+    ],
+    [
+      "BOE-A-2007-20635",
+      "title4",
+      "art-31",
+      "Artículo 31. Cese."
+    ],
+    [
+      "BOE-A-2011-13239",
+      "title5",
+      "art-57",
+      "Artículo 57. Consecuencias jurídicas de la declaración "
     ]
   ],
   "cesa": [
@@ -33013,6 +33331,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title3",
       "art-20",
       "Artículo 20. Oferta de Empleo Público, contratos y nomb"
+    ],
+    [
+      "BOE-A-2007-20635",
+      "title4",
+      "art-31",
+      "Artículo 31. Cese."
+    ],
+    [
+      "BOE-A-2020-17339",
+      "title3",
+      "art-19",
+      "Artículo 19. Oferta de Empleo Público, contratos y nomb"
     ]
   ],
   "cedido": [
@@ -33717,6 +34047,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title3",
       "art-26",
       "Artículo 26. Incentivos fiscales a las actividades de i"
+    ],
+    [
+      "BOE-A-2007-20635",
+      "title8",
+      "art-86",
+      "Artículo 86. Organización y competencias de la Hacienda"
     ]
   ],
   "cede": [
@@ -34085,6 +34421,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title3",
       "art-20",
       "Artículo 20. Oferta de Empleo Público, contratos y nomb"
+    ],
+    [
+      "BOE-A-2020-17339",
+      "title3",
+      "art-19",
+      "Artículo 19. Oferta de Empleo Público, contratos y nomb"
     ]
   ],
   "certificaran": [
@@ -34153,6 +34495,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title4",
       "art-12",
       "Artículo 12. Partes médicos de incapacidad temporal."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title10",
+      "art-231",
+      "Artículo 231."
     ]
   ],
   "centrales": [
@@ -35767,6 +36115,30 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title7",
       "art-111",
       "Artículo 111. Entregas a cuenta y liquidaciones definit"
+    ],
+    [
+      "BOE-A-2017-3550",
+      "title2",
+      "art-13",
+      "Artículo 13. Prioridad de la solicitud de patente."
+    ],
+    [
+      "BOE-A-2017-3550",
+      "title2",
+      "art-17",
+      "Artículo 17. Requisitos para obtener fecha de presentac"
+    ],
+    [
+      "BOE-A-2017-3550",
+      "title2",
+      "art-19",
+      "Artículo 19. Incorporación por referencia a una solicit"
+    ],
+    [
+      "BOE-A-2017-3550",
+      "title2",
+      "art-20",
+      "Artículo 20. Partes omitidas de la descripción o dibujo"
     ]
   ],
   "celebrando": [
@@ -35963,6 +36335,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-12",
       "Artículo 12. Procedimiento."
+    ],
+    [
+      "BOE-A-1987-16791",
+      "title10",
+      "art-137",
+      "Artículo 137"
     ]
   ],
   "centralizados": [
@@ -36959,6 +37337,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title3",
       "art-20",
       "Artículo 20. Oferta de Empleo Público, contratos y nomb"
+    ],
+    [
+      "BOE-A-2020-17339",
+      "title3",
+      "art-19",
+      "Artículo 19. Oferta de Empleo Público, contratos y nomb"
     ]
   ],
   "cesiones": [
@@ -37735,6 +38119,36 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-15",
       "Artículo 15. Acceso a la información por las Fuerzas y "
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title2",
+      "art-2",
+      "Artículo 2."
+    ],
+    [
+      "BOE-A-2017-3550",
+      "title6",
+      "art-77",
+      "Artículo 77. Contenido de la solicitud de inscripción d"
+    ],
+    [
+      "BOE-A-2017-3550",
+      "title6",
+      "art-81",
+      "Artículo 81. Contenido de la solicitud de cancelación o"
+    ],
+    [
+      "BOE-A-2017-3550",
+      "title6",
+      "art-82",
+      "Artículo 82. Procedimiento de inscripción de cesiones, "
+    ],
+    [
+      "BOE-A-1975-9248",
+      "title1",
+      "articulo-undecimo",
+      "Artículo undécimo."
     ]
   ],
   "centralizar": [
@@ -38307,6 +38721,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title3",
       "art-20",
       "Artículo 20. Oferta de Empleo Público, contratos y nomb"
+    ],
+    [
+      "BOE-A-2020-17339",
+      "title3",
+      "art-19",
+      "Artículo 19. Oferta de Empleo Público, contratos y nomb"
     ]
   ],
   "cedulas": [
@@ -39549,6 +39969,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title8",
       "articulo-treinta-y-tres-jubilacion-forzosa",
       "Artículo treinta y tres. Jubilación forzosa."
+    ],
+    [
+      "BOE-A-1984-6194",
+      "title16",
+      "art-357",
+      "Art. 357."
+    ],
+    [
+      "BOE-A-1995-5917",
+      "title2",
+      "art-7",
+      "Artículo 7. Declaraciones de baja."
     ]
   ],
   "cerramientos": [
@@ -40075,6 +40507,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title6",
       "art-103",
       "Artículo 103. Tipos impositivos de los Impuestos Especi"
+    ],
+    [
+      "BOE-A-2020-17339",
+      "title7",
+      "art-91",
+      "Artículo 91. Cesión de la recaudación líquida por Impue"
+    ],
+    [
+      "BOE-A-2020-17339",
+      "title7",
+      "art-99",
+      "Artículo 99. Cesión de la recaudación líquida por Impue"
     ]
   ],
   "ceremonias": [
@@ -40137,6 +40581,42 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title33",
       "art-525",
       "Artículo 525."
+    ],
+    [
+      "BOE-A-1984-6194",
+      "title22",
+      "art-453",
+      "Art. 453."
+    ],
+    [
+      "BOE-A-1984-6194",
+      "title22",
+      "art-454",
+      "Art. 454."
+    ],
+    [
+      "BOE-A-1984-6194",
+      "title22",
+      "art-455",
+      "Art. 455."
+    ],
+    [
+      "BOE-A-1984-6194",
+      "title22",
+      "art-458",
+      "Art. 458."
+    ],
+    [
+      "BOE-A-1984-6194",
+      "title22",
+      "art-461",
+      "Art. 461."
+    ],
+    [
+      "BOE-A-1984-6194",
+      "title22",
+      "art-462",
+      "Art. 462."
     ]
   ],
   "cementerios": [
@@ -42099,6 +42579,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-17",
       "Artículo 17. Aplicación de remanentes de Tesorería en e"
+    ],
+    [
+      "BOE-A-2020-17339",
+      "title2",
+      "art-16",
+      "Artículo 16. Aplicación de remanentes de Tesorería en e"
     ]
   ],
   "certifique": [
@@ -42565,6 +43051,24 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title3",
       "art-10",
       "Artículo 10. Aplicación a las Administraciones Territor"
+    ],
+    [
+      "BOE-A-2020-17339",
+      "title7",
+      "art-93",
+      "Artículo 93. Determinación de las entregas a cuenta."
+    ],
+    [
+      "BOE-A-2020-17339",
+      "title7",
+      "art-95",
+      "Artículo 95. Participación de los municipios en los tri"
+    ],
+    [
+      "BOE-A-2020-17339",
+      "title7",
+      "art-101",
+      "Artículo 101. Determinación de las entregas a cuenta."
     ]
   ],
   "celebraran": [
@@ -42873,6 +43377,36 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title4",
       "art-23",
       "Artículo 23. Comisión de coordinación."
+    ],
+    [
+      "BOE-A-2007-20635",
+      "title4",
+      "art-23",
+      "Artículo 23. Organización y funcionamiento."
+    ],
+    [
+      "BOE-A-1984-6194",
+      "title22",
+      "art-453",
+      "Art. 453."
+    ],
+    [
+      "BOE-A-1984-6194",
+      "title22",
+      "art-472",
+      "Art. 472."
+    ],
+    [
+      "BOE-A-2020-10194",
+      "title4",
+      "art-11",
+      "Artículo 11. Elección de los cargos."
+    ],
+    [
+      "BOE-A-1987-14115",
+      "title3",
+      "art-35",
+      "Artículo 35."
     ]
   ],
   "censal": [
@@ -43223,6 +43757,108 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-17",
       "Artículo 17. Realización de los trámites asociados al i"
+    ],
+    [
+      "BOE-A-2022-23052",
+      "title3",
+      "art-18",
+      "Artículo 18. Registro general de fabricantes y otros ag"
+    ],
+    [
+      "BOE-A-1995-5917",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto del Real Decreto."
+    ],
+    [
+      "BOE-A-1995-5917",
+      "title2",
+      "art-2",
+      "Artículo 2. Formación de la matrícula."
+    ],
+    [
+      "BOE-A-1995-5917",
+      "title2",
+      "art-3",
+      "Artículo 3. Exposición de la matrícula."
+    ],
+    [
+      "BOE-A-1995-5917",
+      "title2",
+      "art-8",
+      "Artículo 8. Lugar de presentación de las declaraciones."
+    ],
+    [
+      "BOE-A-1995-5917",
+      "title2",
+      "art-9",
+      "Artículo 9. Exenciones y beneficios fiscales."
+    ],
+    [
+      "BOE-A-1995-5917",
+      "title2",
+      "art-11",
+      "Artículo 11. Inclusión, variación o exclusión de oficio"
+    ],
+    [
+      "BOE-A-1995-5917",
+      "title2",
+      "art-13",
+      "Artículo 13. Liquidación de las altas e inclusiones de "
+    ],
+    [
+      "BOE-A-1995-5917",
+      "title2",
+      "art-15",
+      "Artículo 15. Recursos contra actos censales y liquidato"
+    ],
+    [
+      "BOE-A-1995-5917",
+      "title2",
+      "art-17",
+      "Artículo 17. Baja de oficio como consecuencia de la dec"
+    ],
+    [
+      "BOE-A-1995-5917",
+      "title3",
+      "art-20",
+      "Artículo 20. Solicitud de delegación."
+    ],
+    [
+      "BOE-A-1995-5917",
+      "title3",
+      "art-22",
+      "Artículo 22. Entidades que pueden solicitar la delegaci"
+    ],
+    [
+      "BOE-A-1995-5917",
+      "title3",
+      "art-23",
+      "Artículo 23. Alcance de la delegación."
+    ],
+    [
+      "BOE-A-1995-5917",
+      "title3",
+      "art-24",
+      "Artículo 24. Vigencia de la delegación."
+    ],
+    [
+      "BOE-A-1995-5917",
+      "title3",
+      "art-25",
+      "Artículo 25. Intercambio de información censal."
+    ],
+    [
+      "BOE-A-2025-25393",
+      "title1",
+      "art-12",
+      "Artículo 12. Criterios aplicables a la territorializaci"
+    ],
+    [
+      "BOE-A-2025-25393",
+      "title1",
+      "art-13",
+      "Artículo 13. Deber de información."
     ]
   ],
   "centrara": [
@@ -43297,6 +43933,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-9",
       "Artículo 9. Formación."
+    ],
+    [
+      "BOE-A-2025-15653",
+      "title1",
+      "art-10",
+      "Artículo 10. Secretaría General de Política Nacional."
     ]
   ],
   "cesaran": [
@@ -43767,6 +44409,30 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title5",
       "art-140",
       "Artículo 140. Comunicación de modificaciones estatutari"
+    ],
+    [
+      "BOE-A-2006-20369",
+      "title2",
+      "art-7",
+      "Artículo 7. Los Agregados."
+    ],
+    [
+      "BOE-A-2007-20635",
+      "title4",
+      "art-35",
+      "Artículo 35. Cuestión de confianza."
+    ],
+    [
+      "BOE-A-1987-16791",
+      "title3",
+      "art-66",
+      "Artículo 66"
+    ],
+    [
+      "BOE-A-1987-16791",
+      "title8",
+      "art-116",
+      "Artículo 116"
     ]
   ],
   "cervantes": [
@@ -44075,6 +44741,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title3",
       "art-4",
       "Artículo 4."
+    ],
+    [
+      "BOE-A-1984-6194",
+      "title22",
+      "art-464",
+      "Art. 464."
     ]
   ],
   "cesaren": [
@@ -44193,6 +44865,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-17",
       "Artículo 17. Prestación extraordinaria por cese de acti"
+    ],
+    [
+      "BOE-A-2020-10194",
+      "title4",
+      "art-12",
+      "Artículo 12. Toma de posesión."
     ]
   ],
   "cesaron": [
@@ -44257,6 +44935,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "articulo-unico-modificaciones-de-la-ley-organica-del-poder-j",
       "Artículo único. Modificaciones de la Ley Orgánica del P"
+    ],
+    [
+      "BOE-A-1987-16791",
+      "title10",
+      "art-132",
+      "Artículo 132"
     ]
   ],
   "certeza": [
@@ -44655,6 +45339,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title5",
       "art-17",
       "Artículo 17. Causas de denegación de la autorización pr"
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title11",
+      "art-255",
+      "Artículo 255."
+    ],
+    [
+      "BOE-A-2024-23271",
+      "title1",
+      "art-5",
+      "Artículo 5. Facultades."
     ]
   ],
   "censales": [
@@ -44885,6 +45581,30 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-4",
       "Artículo 4. Inscripción en el Censo Nacional de Entidad"
+    ],
+    [
+      "BOE-A-1995-5917",
+      "title2",
+      "art-4",
+      "Artículo 4. Recursos contra la matrícula."
+    ],
+    [
+      "BOE-A-1995-5917",
+      "title2",
+      "art-14",
+      "Artículo 14. Notificación de los actos censales y liqui"
+    ],
+    [
+      "BOE-A-1995-5917",
+      "title2",
+      "art-15",
+      "Artículo 15. Recursos contra actos censales y liquidato"
+    ],
+    [
+      "BOE-A-1995-5917",
+      "title2",
+      "art-17",
+      "Artículo 17. Baja de oficio como consecuencia de la dec"
     ]
   ],
   "centrarse": [
@@ -45289,6 +46009,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title3",
       "art-44",
       "Artículo 44. Previsiones relativas a la actualización d"
+    ],
+    [
+      "BOE-A-2020-6745",
+      "title3",
+      "art-40",
+      "Artículo 40. Requisitos y modo de utilización de la cam"
     ]
   ],
   "cedex": [
@@ -45431,6 +46157,24 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title6",
       "art-71",
       "Artículo 71. Cánones ferroviarios."
+    ],
+    [
+      "BOE-A-2020-17339",
+      "title6",
+      "art-80",
+      "Artículo 80. Cánones ferroviarios."
+    ],
+    [
+      "BOE-A-2022-23052",
+      "title2",
+      "art-13",
+      "Artículo 13. Estiércoles: valor agronómico y aplicación"
+    ],
+    [
+      "BOE-A-2022-23052",
+      "title2",
+      "art-15",
+      "Artículo 15. Aplicación de los residuos valorizables a "
     ]
   ],
   "cef": [
@@ -45595,6 +46339,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-3",
       "Artículo 3. Clasificación de las explotaciones de ganad"
+    ],
+    [
+      "BOE-A-2025-23372",
+      "title2",
+      "art-2",
+      "Artículo 2. Objeto y fines."
     ]
   ],
   "cerebrales": [
@@ -45823,6 +46573,24 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title3",
       "art-20",
       "Artículo 20. Oferta de Empleo Público, contratos y nomb"
+    ],
+    [
+      "BOE-A-2020-17339",
+      "title3",
+      "art-19",
+      "Artículo 19. Oferta de Empleo Público, contratos y nomb"
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title7",
+      "art-149",
+      "Artículo 149."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title7",
+      "art-152",
+      "Artículo 152."
     ]
   ],
   "cercanas": [
@@ -45933,6 +46701,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title5",
       "art-67",
       "Artículo 67. Los allegados."
+    ],
+    [
+      "BOE-A-2020-6745",
+      "title3",
+      "art-29",
+      "Artículo 29. Limitaciones del buceo profesional en técn"
     ]
   ],
   "centenario": [
@@ -46215,6 +46989,24 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title9",
       "art-104",
       "Artículo 104. Bases y tipos de cotización a la Segurida"
+    ],
+    [
+      "BOE-A-2020-17339",
+      "title8",
+      "art-119",
+      "Artículo 119. Bases y tipos de cotización a la Segurida"
+    ],
+    [
+      "BOE-A-1985-8124",
+      "title1",
+      "art-3",
+      "Art. 3. Duración de la prestación."
+    ],
+    [
+      "BOE-A-1985-8124",
+      "title1",
+      "art-4",
+      "Art. 4. Cuantía de la prestación."
     ]
   ],
   "cercas": [
@@ -46917,6 +47709,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-28",
       "Artículo 28. Colaboración con otras Autoridades de Inve"
+    ],
+    [
+      "BOE-A-1984-6194",
+      "title16",
+      "art-352",
+      "Art. 352."
     ]
   ],
   "cercarlo": [
@@ -46987,6 +47785,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title4",
       "art-37",
       "Artículo 37."
+    ],
+    [
+      "BOE-A-2017-3550",
+      "title6",
+      "art-79",
+      "Artículo 79. Contenido de la solicitud de inscripción d"
     ]
   ],
   "centralizado": [
@@ -48183,6 +48987,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title6",
       "art-62",
       "Artículo 62. Inscripción de la defunción."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title11",
+      "art-249",
+      "Artículo 249."
+    ],
+    [
+      "BOE-A-1995-5917",
+      "title2",
+      "art-2",
+      "Artículo 2. Formación de la matrícula."
     ]
   ],
   "cesadas": [
@@ -48701,6 +49517,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title3",
       "art-23",
       "Artículo 23. Solicitudes."
+    ],
+    [
+      "BOE-A-2003-22715",
+      "title1",
+      "art-21",
+      "Artículo 21. De las personas sujetas a la jurisdicción "
     ]
   ],
   "cepas": [
@@ -49649,6 +50471,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title20",
       "art-347",
       "Artículo 347."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title7",
+      "art-179",
+      "Artículo 179."
     ]
   ],
   "cerraran": [
@@ -51785,6 +52613,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title5",
       "art-123",
       "Artículo 123."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title3",
+      "art-19-bis",
+      "Artículo 19 bis."
     ]
   ],
   "cerrarlas": [
@@ -51853,6 +52687,30 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title3",
       "art-4",
       "Artículo 4."
+    ],
+    [
+      "BOE-A-1984-6194",
+      "title16",
+      "art-337",
+      "Art. 337."
+    ],
+    [
+      "BOE-A-1984-6194",
+      "title22",
+      "art-467",
+      "Art. 467."
+    ],
+    [
+      "BOE-A-1984-6194",
+      "title22",
+      "art-468",
+      "Art. 468."
+    ],
+    [
+      "BOE-A-1984-6194",
+      "title22",
+      "art-471",
+      "Art. 471."
     ]
   ],
   "ceseden": [
@@ -52145,6 +53003,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title32",
       "art-1664",
       "Artículo 1664."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title7",
+      "art-116",
+      "Artículo 116."
     ]
   ],
   "censatario": [
@@ -52719,6 +53583,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title22",
       "art-278",
       "Artículo 278."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title3",
+      "art-20",
+      "Artículo 20."
     ]
   ],
   "cesiona": [
@@ -52771,6 +53641,24 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title11",
       "articulo-ochenta",
       "Artículo ochenta."
+    ],
+    [
+      "BOE-A-2025-15653",
+      "title1",
+      "art-8",
+      "Artículo 8. Departamento de Protocolo."
+    ],
+    [
+      "BOE-A-1984-6194",
+      "title22",
+      "art-453",
+      "Art. 453."
+    ],
+    [
+      "BOE-A-1984-6194",
+      "title22",
+      "art-457",
+      "Art. 457."
     ]
   ],
   "censuales": [
@@ -53219,6 +54107,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title6",
       "art-66",
       "Artículo 66. Tasas."
+    ],
+    [
+      "BOE-A-2020-17339",
+      "title6",
+      "art-74",
+      "Artículo 74. Tasas."
     ]
   ],
   "centralizan": [
@@ -53235,6 +54129,22 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title4",
       "art-127",
       "Artículo 127. Medidas de seguridad aplicables."
+    ]
+  ],
+  "censor": [
+    [
+      "BOE-A-1946-2453",
+      "title13",
+      "art-284",
+      "Artículo 284."
+    ]
+  ],
+  "cesi": [
+    [
+      "BOE-A-2021-4239",
+      "title1",
+      "art-6",
+      "Artículo 6. Cálculo de los precios de los términos de p"
     ]
   ]
 };

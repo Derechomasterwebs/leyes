@@ -16,5 +16,13 @@ window.BOE_SEARCH_SHARDS["ud"] = {
       "art-123",
       "Artículo 123. Cuantía y particularidades que afectan al"
     ]
+  ],
+  "udes": [
+    [
+      "BOE-A-1995-16257",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ]
   ]
 };

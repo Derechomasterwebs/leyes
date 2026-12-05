@@ -199,6 +199,18 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title6",
       "art-71",
       "Artículo 71. Cánones ferroviarios."
+    ],
+    [
+      "BOE-A-2020-17339",
+      "title6",
+      "art-80",
+      "Artículo 80. Cánones ferroviarios."
+    ],
+    [
+      "BOE-A-2020-6745",
+      "title3",
+      "art-29",
+      "Artículo 29. Limitaciones del buceo profesional en técn"
     ]
   ],
   "ilicitas": [
@@ -381,6 +393,12 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title1",
       "art-1",
       "Artículo 1. Modificación del Real Decreto-ley 11/2020, "
+    ],
+    [
+      "BOE-A-1991-628",
+      "title5",
+      "art-38",
+      "Artículo 38. Acciones frente a códigos de conducta."
     ]
   ],
   "ilegal": [
@@ -1055,6 +1073,12 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title3",
       "art-78",
       "Artículo 78. Represión del tráfico de estupefacientes."
+    ],
+    [
+      "BOE-A-2025-25393",
+      "title1",
+      "art-3",
+      "Artículo 3. Beneficiarios y requisitos."
     ]
   ],
   "ilegibilidad": [
@@ -1075,6 +1099,12 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title2",
       "art-15",
       "Artículo 15. Régimen de los medios de identificación."
+    ],
+    [
+      "BOE-A-1987-14115",
+      "title2",
+      "art-27",
+      "Artículo 27."
     ]
   ],
   "ilicita": [
@@ -1503,6 +1533,30 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title3",
       "art-5",
       "Artículo 5. Competencias."
+    ],
+    [
+      "BOE-A-1991-628",
+      "title1",
+      "art-1",
+      "Artículo 1. Finalidad."
+    ],
+    [
+      "BOE-A-1991-628",
+      "title2",
+      "art-18",
+      "Artículo 18. Publicidad ilícita."
+    ],
+    [
+      "BOE-A-1991-628",
+      "title4",
+      "art-32",
+      "Artículo 32. Acciones."
+    ],
+    [
+      "BOE-A-1991-628",
+      "title4",
+      "art-33",
+      "Artículo 33. Legitimación activa."
     ]
   ],
   "ilicito": [
@@ -2247,6 +2301,12 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title1",
       "articulo-decimocuarto",
       "Artículo decimocuarto."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title7",
+      "art-105",
+      "Artículo 105."
     ]
   ],
   "ilegalidades": [
@@ -2655,6 +2715,24 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title2",
       "art-14",
       "Artículo 14. Gestión de marcas."
+    ],
+    [
+      "BOE-A-2007-21917",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2007-21917",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2013-12887",
+      "title2",
+      "art-14",
+      "Artículo 14. Límites al derecho de acceso."
     ]
   ],
   "ilustrisima": [
@@ -2699,6 +2777,18 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title5",
       "art-25",
       "Artículo 25. Derechos de las personas Académicas Corres"
+    ],
+    [
+      "BOE-A-1987-16791",
+      "title3",
+      "art-68",
+      "Artículo 68"
+    ],
+    [
+      "BOE-A-1987-16791",
+      "title5",
+      "art-90",
+      "Artículo 90"
     ]
   ],
   "illes": [
@@ -3987,6 +4077,12 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title8",
       "articulo-treinta-y-uno-regimen-disciplinario",
       "Artículo treinta y uno. Régimen disciplinario."
+    ],
+    [
+      "BOE-A-2013-12887",
+      "title3",
+      "art-29",
+      "Artículo 29. Infracciones disciplinarias."
     ]
   ],
   "ilegitimamente": [
@@ -5041,6 +5137,22 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title2",
       "art-36",
       "Artículo 36. Objeto de las ayudas."
+    ]
+  ],
+  "ilustrarse": [
+    [
+      "BOE-A-2017-3550",
+      "title2",
+      "art-3",
+      "Artículo 3. Contenido de la descripción."
+    ]
+  ],
+  "ilustra": [
+    [
+      "BOE-A-2017-3550",
+      "title2",
+      "art-7",
+      "Artículo 7. Contenido y forma de las reivindicaciones."
     ]
   ]
 };

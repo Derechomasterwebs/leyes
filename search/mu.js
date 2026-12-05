@@ -319,6 +319,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title3",
       "art-7",
       "Artículo 7. Bienes inmuebles urbanos y rústicos."
+    ],
+    [
+      "BOE-A-2007-20635",
+      "title7",
+      "art-70",
+      "Artículo 70. Competencias exclusivas."
     ]
   ],
   "municipal": [
@@ -10165,6 +10171,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title5",
       "art-23",
       "Artículo 23. Curso teórico-práctico."
+    ],
+    [
+      "BOE-A-2025-15653",
+      "title1",
+      "art-4",
+      "Artículo 4. Dirección Adjunta del Gabinete del Presiden"
     ]
   ],
   "multilingues": [
@@ -11241,6 +11253,18 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title3",
       "art-27",
       "Artículo 27. Incentivos fiscales para inversiones en em"
+    ],
+    [
+      "BOE-A-2017-3550",
+      "title9",
+      "art-101",
+      "Artículo 101. Tramitación de la solicitud internacional"
+    ],
+    [
+      "BOE-A-2011-13239",
+      "title2",
+      "art-10",
+      "Artículo 10. Requisitos de capacidad de las empresas."
     ]
   ],
   "musicales": [
@@ -14273,6 +14297,30 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title6",
       "art-75",
       "Artículo 75. Visados de estancia y residencia."
+    ],
+    [
+      "BOE-A-2007-15820",
+      "title2",
+      "art-12",
+      "Artículo 12. Eficiencia energética, energías renovables"
+    ],
+    [
+      "BOE-A-2007-15820",
+      "title2",
+      "art-15",
+      "Artículo 15. Documentación técnica de diseño y dimensio"
+    ],
+    [
+      "BOE-A-1995-16257",
+      "title2",
+      "art-12",
+      "Artículo 12. Permutas de fincas rústicas."
+    ],
+    [
+      "BOE-A-2011-13239",
+      "title4",
+      "art-49",
+      "Artículo 49. Supuestos de aplicación."
     ]
   ],
   "multiple": [
@@ -14785,6 +14833,18 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title3",
       "art-70",
       "Artículo 70. Incompatibilidades."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title8",
+      "art-198",
+      "Artículo 198."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title8",
+      "art-209",
+      "Artículo 209."
     ]
   ],
   "muerte": [
@@ -19199,6 +19259,36 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title4",
       "art-18",
       "Artículo 18. Exenciones y bonificaciones."
+    ],
+    [
+      "BOE-A-2025-15653",
+      "title1",
+      "art-8",
+      "Artículo 8. Departamento de Protocolo."
+    ],
+    [
+      "BOE-A-2007-20635",
+      "title6",
+      "art-59",
+      "Artículo 59. Comisión de Cooperación entre la Comunidad"
+    ],
+    [
+      "BOE-A-2024-1771",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2024-1771",
+      "title1",
+      "art-5",
+      "Artículo 5. Obtención de información."
+    ],
+    [
+      "BOE-A-2024-1771",
+      "title1",
+      "art-8",
+      "Artículo 8. Determinación del Estado de residencia del "
     ]
   ],
   "multimodal": [
@@ -22535,6 +22625,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title2",
       "art-19",
       "Artículo 19. Traslado de la oposición y celebración de "
+    ],
+    [
+      "BOE-A-2007-20635",
+      "title8",
+      "art-83",
+      "Artículo 83. Relaciones de la Hacienda de la Comunidad "
     ]
   ],
   "mutua": [
@@ -24195,6 +24291,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title6",
       "art-76",
       "Artículo 76. Impuesto sobre Actividades Económicas."
+    ],
+    [
+      "BOE-A-2007-20635",
+      "title7",
+      "art-70",
+      "Artículo 70. Competencias exclusivas."
     ]
   ],
   "multilateralidad": [
@@ -24697,6 +24799,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title2",
       "art-5",
       "Artículo 5. El emprendimiento en las enseñanzas univers"
+    ],
+    [
+      "BOE-A-1988-11074",
+      "title1",
+      "art-7",
+      "Artículo 7. Duración de la protección."
     ]
   ],
   "multiplex": [
@@ -25031,6 +25139,18 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title6",
       "art-95",
       "Artículo 95. Cuota tributaria."
+    ],
+    [
+      "BOE-A-1987-28141",
+      "title7",
+      "art-22",
+      "Artículo 22. Cuota tributaria."
+    ],
+    [
+      "BOE-A-2020-17339",
+      "title4",
+      "art-36",
+      "Artículo 36. Determinación inicial de las pensiones del"
     ]
   ],
   "mutual": [
@@ -25261,6 +25381,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title4",
       "art-136",
       "Artículo 136. Establecimiento de sucursales."
+    ],
+    [
+      "BOE-A-2018-12836",
+      "title4",
+      "art-12",
+      "Artículo 12. Condiciones de aplicación de la ayuda para"
     ]
   ],
   "mutualidad": [
@@ -26485,6 +26611,24 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title8",
       "art-106",
       "Artículo 106. Bases y tipos de cotización a la Segurida"
+    ],
+    [
+      "BOE-A-2020-17339",
+      "title7",
+      "art-93",
+      "Artículo 93. Determinación de las entregas a cuenta."
+    ],
+    [
+      "BOE-A-2020-17339",
+      "title7",
+      "art-95",
+      "Artículo 95. Participación de los municipios en los tri"
+    ],
+    [
+      "BOE-A-2020-17339",
+      "title8",
+      "art-119",
+      "Artículo 119. Bases y tipos de cotización a la Segurida"
     ]
   ],
   "multiplo": [
@@ -26645,6 +26789,18 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2018-12699",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito objetivo de aplicación."
+    ],
+    [
+      "BOE-A-2018-12699",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "murales": [
@@ -27135,6 +27291,30 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title4",
       "art-43",
       "Artículo 43. Determinación inicial de pensiones de Clas"
+    ],
+    [
+      "BOE-A-2020-17339",
+      "title6",
+      "art-80",
+      "Artículo 80. Cánones ferroviarios."
+    ],
+    [
+      "BOE-A-2020-17339",
+      "title7",
+      "art-95",
+      "Artículo 95. Participación de los municipios en los tri"
+    ],
+    [
+      "BOE-A-2007-15820",
+      "title2",
+      "art-15",
+      "Artículo 15. Documentación técnica de diseño y dimensio"
+    ],
+    [
+      "BOE-A-2007-15820",
+      "title2",
+      "art-26",
+      "Artículo 26. Mantenimiento de las instalaciones."
     ]
   ],
   "mutilacion": [
@@ -27455,6 +27635,18 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title4",
       "art-44",
       "Artículo 44. Determinación inicial de pensiones especia"
+    ],
+    [
+      "BOE-A-2020-17339",
+      "title3",
+      "art-30",
+      "Artículo 30. Recompensas, cruces, medallas y pensiones "
+    ],
+    [
+      "BOE-A-2020-17339",
+      "title4",
+      "art-37",
+      "Artículo 37. Determinación inicial de las pensiones esp"
     ]
   ],
   "mutualismo": [
@@ -28655,6 +28847,24 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-8",
       "Artículo 8. Competencias especificas en materia de modi"
+    ],
+    [
+      "BOE-A-1987-28141",
+      "title11",
+      "art-34",
+      "Artículo 34. Normas generales."
+    ],
+    [
+      "BOE-A-2020-17339",
+      "title6",
+      "art-80",
+      "Artículo 80. Cánones ferroviarios."
+    ],
+    [
+      "BOE-A-2020-17339",
+      "title7",
+      "art-118",
+      "Artículo 118. Fondos de Compensación Interterritorial."
     ]
   ],
   "musical": [
@@ -30833,6 +31043,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title6",
       "art-59",
       "Artículo 59. Límites de reducción en la base imponible "
+    ],
+    [
+      "BOE-A-2020-17339",
+      "title6",
+      "art-62",
+      "Artículo 62. Límites de reducción en la base imponible "
     ]
   ],
   "mugeju": [
@@ -31003,6 +31219,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title4",
       "art-55",
       "Artículo 55. Ámbito de cobertura en MUFACE, MUGEJU e IS"
+    ],
+    [
+      "BOE-A-2020-17339",
+      "title8",
+      "art-120",
+      "Artículo 120. Cotización a derechos pasivos y a las Mut"
     ]
   ],
   "mutilaciones": [
@@ -31511,6 +31733,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title4",
       "art-55",
       "Artículo 55. Ámbito de cobertura en MUFACE, MUGEJU e IS"
+    ],
+    [
+      "BOE-A-2020-17339",
+      "title8",
+      "art-120",
+      "Artículo 120. Cotización a derechos pasivos y a las Mut"
     ]
   ],
   "multiplicara": [
@@ -31747,6 +31975,18 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title7",
       "art-83",
       "Artículo 83. Participación de los municipios en los tri"
+    ],
+    [
+      "BOE-A-2020-17339",
+      "title6",
+      "art-75",
+      "Artículo 75. Tasa por reserva del dominio público radio"
+    ],
+    [
+      "BOE-A-2020-17339",
+      "title7",
+      "art-95",
+      "Artículo 95. Participación de los municipios en los tri"
     ]
   ],
   "mueran": [
@@ -31865,6 +32105,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title2",
       "art-9",
       "Artículo 9. Consideraciones sobre la subvencionabilidad"
+    ],
+    [
+      "BOE-A-2007-20272",
+      "title1",
+      "art-9",
+      "Artículo 9. Garantía."
     ]
   ],
   "multiplicadores": [
@@ -32089,6 +32335,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title7",
       "art-108",
       "Artículo 108. Participación de los Municipios en los Tr"
+    ],
+    [
+      "BOE-A-2020-17339",
+      "title4",
+      "art-36",
+      "Artículo 36. Determinación inicial de las pensiones del"
     ]
   ],
   "multigrupo": [
@@ -32807,6 +33059,18 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title6",
       "art-71",
       "Artículo 71. Cánones ferroviarios."
+    ],
+    [
+      "BOE-A-2020-17339",
+      "title6",
+      "art-80",
+      "Artículo 80. Cánones ferroviarios."
+    ],
+    [
+      "BOE-A-2007-20272",
+      "title1",
+      "art-9",
+      "Artículo 9. Garantía."
     ]
   ],
   "multiplicacion": [
@@ -34013,6 +34277,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title5",
       "art-243-quinquies",
       "Artículo 243 quinquies. Zonificación de los perímetros "
+    ],
+    [
+      "BOE-A-2007-20635",
+      "title2",
+      "art-5",
+      "Artículo 5. La lengua castellana y el resto del patrimo"
     ]
   ],
   "multiculturales": [
@@ -34167,6 +34437,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title3",
       "art-27",
       "Artículo 27. Nota media."
+    ],
+    [
+      "BOE-A-1985-8124",
+      "title5",
+      "art-22",
+      "Art. 22. Normas específicas de tramitación de la presta"
     ]
   ],
   "mutilados": [
@@ -34319,6 +34595,24 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title6",
       "art-85",
       "Artículo 85. Deducciones de la cuota."
+    ],
+    [
+      "BOE-A-2020-17339",
+      "title4",
+      "art-37",
+      "Artículo 37. Determinación inicial de las pensiones esp"
+    ],
+    [
+      "BOE-A-2020-17339",
+      "title4",
+      "art-45",
+      "Artículo 45. Pensiones del extinguido Seguro Obligatori"
+    ],
+    [
+      "BOE-A-2020-501",
+      "title1",
+      "art-1",
+      "Artículo 1. Normas sobre determinación y revalorización"
     ]
   ],
   "mutatis": [
@@ -34645,6 +34939,30 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title6",
       "art-57",
       "Artículo 57. Solicitud de suspensión de la tramitación "
+    ],
+    [
+      "BOE-A-2017-3550",
+      "title10",
+      "art-104",
+      "Artículo 104. Reconocimiento parcial del derecho a obte"
+    ],
+    [
+      "BOE-A-2018-12836",
+      "title5",
+      "art-19",
+      "Artículo 19. Presentación."
+    ],
+    [
+      "BOE-A-2018-12836",
+      "title5",
+      "art-21",
+      "Artículo 21. Modificaciones de los programas operativos"
+    ],
+    [
+      "BOE-A-2018-12836",
+      "title7",
+      "art-28",
+      "Artículo 28. Coordinación en la aprobación y control de"
     ]
   ],
   "mutandis": [
@@ -34959,6 +35277,24 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title6",
       "art-57",
       "Artículo 57. Solicitud de suspensión de la tramitación "
+    ],
+    [
+      "BOE-A-2018-12836",
+      "title5",
+      "art-19",
+      "Artículo 19. Presentación."
+    ],
+    [
+      "BOE-A-2018-12836",
+      "title5",
+      "art-21",
+      "Artículo 21. Modificaciones de los programas operativos"
+    ],
+    [
+      "BOE-A-2018-12836",
+      "title7",
+      "art-28",
+      "Artículo 28. Coordinación en la aprobación y control de"
     ]
   ],
   "muestrear": [
@@ -35693,6 +36029,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title8",
       "art-106",
       "Artículo 106. Bases y tipos de cotización a la Segurida"
+    ],
+    [
+      "BOE-A-2020-17339",
+      "title8",
+      "art-119",
+      "Artículo 119. Bases y tipos de cotización a la Segurida"
     ]
   ],
   "muchas": [
@@ -35837,6 +36179,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-2",
       "Artículo 2."
+    ],
+    [
+      "BOE-A-2018-12836",
+      "title4",
+      "art-12",
+      "Artículo 12. Condiciones de aplicación de la ayuda para"
     ]
   ],
   "mucho": [
@@ -36213,6 +36561,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2011-13239",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito objetivo de aplicación."
     ]
   ],
   "mutacion": [
@@ -36313,6 +36667,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title4",
       "art-38",
       "Artículo 38. Determinación inicial de las pensiones esp"
+    ],
+    [
+      "BOE-A-2020-17339",
+      "title4",
+      "art-37",
+      "Artículo 37. Determinación inicial de las pensiones esp"
     ]
   ],
   "municion": [
@@ -36345,6 +36705,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2020-6745",
+      "title1",
+      "art-6",
+      "Artículo 6. Limitaciones y condicionantes a las activid"
     ]
   ],
   "multipunto": [
@@ -36407,6 +36773,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title6",
       "art-104",
       "Artículo 104. Tasas."
+    ],
+    [
+      "BOE-A-2020-17339",
+      "title6",
+      "art-75",
+      "Artículo 75. Tasa por reserva del dominio público radio"
     ]
   ],
   "multiprovincial": [
@@ -36451,6 +36823,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title6",
       "art-67",
       "Artículo 67. Tasa por reserva del dominio público radio"
+    ],
+    [
+      "BOE-A-2020-17339",
+      "title6",
+      "art-75",
+      "Artículo 75. Tasa por reserva del dominio público radio"
     ]
   ],
   "multiprofesionales": [
@@ -37319,6 +37697,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title4",
       "art-106",
       "Artículo 106. Declaración gráfica de superficies."
+    ],
+    [
+      "BOE-A-2017-3550",
+      "title10",
+      "art-104",
+      "Artículo 104. Reconocimiento parcial del derecho a obte"
     ]
   ],
   "multiplicarse": [
@@ -37357,6 +37741,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title3",
       "art-42",
       "Artículo 42. Provisión de gastos internos de liquidació"
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title14",
+      "art-314",
+      "Artículo 314."
     ]
   ],
   "multinivel": [
@@ -37647,6 +38037,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title6",
       "art-90",
       "Artículo 90. Tasas de la Propiedad Industrial: Patentes"
+    ],
+    [
+      "BOE-A-2017-3550",
+      "title9",
+      "art-93",
+      "Artículo 93. Presentación de solicitudes de patente eur"
     ]
   ],
   "multiterritoriales": [
@@ -38259,6 +38655,14 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-6",
       "Artículo 6. Financiación colegial."
+    ]
+  ],
+  "multiformato": [
+    [
+      "BOE-A-2025-23372",
+      "title4",
+      "art-20",
+      "Artículo 20. El Departamento Editorial BOE."
     ]
   ]
 };

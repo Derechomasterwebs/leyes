@@ -15,6 +15,12 @@ window.BOE_SEARCH_SHARDS["29"] = {
       "title1",
       "art-8",
       "Artículo 8. Créditos vinculantes."
+    ],
+    [
+      "BOE-A-2020-5315",
+      "title1",
+      "art-11",
+      "Artículo 11. Préstamo a la Tesorería General de la Segu"
     ]
   ]
 };

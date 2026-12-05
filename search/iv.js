@@ -523,6 +523,12 @@ window.BOE_SEARCH_SHARDS["iv"] = {
       "title7",
       "art-78",
       "Artículo 78. Cesión de la recaudación líquida del Impue"
+    ],
+    [
+      "BOE-A-2020-17339",
+      "title7",
+      "art-90",
+      "Artículo 90. Cesión de la recaudación líquida del Impue"
     ]
   ],
   "ive": [

@@ -421,6 +421,18 @@ window.BOE_SEARCH_SHARDS["xi"] = {
       "title6",
       "art-106",
       "Artículo 106. Transacciones, arbitraje y convenios de l"
+    ],
+    [
+      "BOE-A-2020-17339",
+      "title6",
+      "art-81",
+      "Artículo 81. Bonificaciones aplicables en los puertos d"
+    ],
+    [
+      "BOE-A-2022-23052",
+      "title6",
+      "art-27",
+      "Artículo 27. Modificación de los anexos."
     ]
   ],
   "xiv": [

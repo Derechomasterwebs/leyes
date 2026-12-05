@@ -1491,6 +1491,30 @@ window.BOE_SEARCH_SHARDS["je"] = {
       "title3",
       "art-16",
       "Artículo 16. Jerarquía, disciplina y subordinación."
+    ],
+    [
+      "BOE-A-1984-6194",
+      "title16",
+      "art-322",
+      "Art. 322."
+    ],
+    [
+      "BOE-A-1987-16791",
+      "title1",
+      "art-5",
+      "Artículo 5"
+    ],
+    [
+      "BOE-A-2025-26026",
+      "title4",
+      "art-20",
+      "Artículo 20. Comisión Ejecutiva."
+    ],
+    [
+      "BOE-A-2025-23372",
+      "title4",
+      "art-9",
+      "Artículo 9. El Consejo Rector."
     ]
   ],
   "jerarquica": [
@@ -1883,6 +1907,12 @@ window.BOE_SEARCH_SHARDS["je"] = {
       "title5",
       "art-17",
       "Artículo 17. Estructura básica."
+    ],
+    [
+      "BOE-A-1987-16791",
+      "title5",
+      "art-89",
+      "Artículo 89"
     ]
   ],
   "jerarquicamente": [
@@ -2149,6 +2179,54 @@ window.BOE_SEARCH_SHARDS["je"] = {
       "title6",
       "art-32",
       "Artículo 32. Deberes."
+    ],
+    [
+      "BOE-A-2013-12913",
+      "title2",
+      "art-19",
+      "Artículo 19. Consultas a las Administraciones públicas "
+    ],
+    [
+      "BOE-A-2013-12913",
+      "title2",
+      "art-24",
+      "Artículo 24. Análisis técnico del expediente."
+    ],
+    [
+      "BOE-A-2013-12913",
+      "title2",
+      "art-28",
+      "Artículo 28. Modificación de la declaración ambiental e"
+    ],
+    [
+      "BOE-A-2013-12913",
+      "title2",
+      "art-30",
+      "Artículo 30. Consultas a las Administraciones públicas "
+    ],
+    [
+      "BOE-A-2013-12913",
+      "title2",
+      "art-34",
+      "Artículo 34. Actuaciones previas: consultas a las Admin"
+    ],
+    [
+      "BOE-A-2013-12913",
+      "title2",
+      "art-40",
+      "Artículo 40. Análisis técnico del expediente."
+    ],
+    [
+      "BOE-A-2013-12913",
+      "title2",
+      "art-44",
+      "Artículo 44. Modificación de las condiciones de la decl"
+    ],
+    [
+      "BOE-A-2013-12913",
+      "title2",
+      "art-46",
+      "Artículo 46. Consultas a las Administraciones públicas "
     ]
   ],
   "jerarquico": [
@@ -2637,6 +2715,36 @@ window.BOE_SEARCH_SHARDS["je"] = {
       "title1",
       "articulo-sexto",
       "Artículo sexto."
+    ],
+    [
+      "BOE-A-2018-12699",
+      "title2",
+      "art-13",
+      "Artículo 13. Procedimiento de reclamación."
+    ],
+    [
+      "BOE-A-1984-6194",
+      "title16",
+      "art-318",
+      "Art. 318."
+    ],
+    [
+      "BOE-A-1987-16791",
+      "title9",
+      "art-117",
+      "Artículo 117"
+    ],
+    [
+      "BOE-A-1987-16791",
+      "title10",
+      "art-132",
+      "Artículo 132"
+    ],
+    [
+      "BOE-A-1987-16791",
+      "title10",
+      "art-133",
+      "Artículo 133"
     ]
   ],
   "jefatura": [
@@ -4751,6 +4859,18 @@ window.BOE_SEARCH_SHARDS["je"] = {
       "title4",
       "art-18",
       "Artículo 18. Concurso-oposición."
+    ],
+    [
+      "BOE-A-2024-814",
+      "title3",
+      "art-5",
+      "Artículo 5. Jefatura de Régimen Interior."
+    ],
+    [
+      "BOE-A-2024-814",
+      "title6",
+      "art-35",
+      "Artículo 35. Evaluación de las actitudes y valores del "
     ]
   ],
   "jergas": [
@@ -5131,6 +5251,18 @@ window.BOE_SEARCH_SHARDS["je"] = {
       "title6",
       "art-157",
       "Artículo 157. Iniciación."
+    ],
+    [
+      "BOE-A-2025-21210",
+      "title3",
+      "art-8",
+      "Artículo 8. Efectos comunes de la integración."
+    ],
+    [
+      "BOE-A-2025-23372",
+      "title5",
+      "art-23",
+      "Artículo 23. Personal directivo."
     ]
   ],
   "jerez": [
@@ -5389,6 +5521,14 @@ window.BOE_SEARCH_SHARDS["je"] = {
       "title3",
       "art-31",
       "Artículo 31. Estrategia de internacionalización."
+    ]
+  ],
+  "jefas": [
+    [
+      "BOE-A-2025-15653",
+      "title1",
+      "art-6",
+      "Artículo 6. Secretaría General de la Presidencia del Go"
     ]
   ]
 };

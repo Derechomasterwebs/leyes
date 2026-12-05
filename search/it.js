@@ -2563,6 +2563,12 @@ window.BOE_SEARCH_SHARDS["it"] = {
       "title3",
       "art-18",
       "Artículo 18. Requisitos mínimos para la inscripción en "
+    ],
+    [
+      "BOE-A-2020-7432",
+      "title5",
+      "art-29",
+      "Artículo 29. Prórroga de la validez del certificado de "
     ]
   ],
   "items": [

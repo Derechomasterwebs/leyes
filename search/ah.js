@@ -1353,6 +1353,18 @@ window.BOE_SEARCH_SHARDS["ah"] = {
       "title3",
       "art-12",
       "Artículo 12. Retenciones e ingresos a cuenta por rendim"
+    ],
+    [
+      "BOE-A-2007-20635",
+      "title7",
+      "art-70",
+      "Artículo 70. Competencias exclusivas."
+    ],
+    [
+      "BOE-A-1987-14115",
+      "title3",
+      "art-31",
+      "Artículo 31."
     ]
   ],
   "ahorradores": [

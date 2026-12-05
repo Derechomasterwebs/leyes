@@ -3893,6 +3893,24 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title6",
       "art-70",
       "Artículo 70. Deducciones por inversiones y creación de "
+    ],
+    [
+      "BOE-A-2020-17339",
+      "title7",
+      "art-85",
+      "Artículo 85. Regla general."
+    ],
+    [
+      "BOE-A-2020-17339",
+      "title7",
+      "art-95",
+      "Artículo 95. Participación de los municipios en los tri"
+    ],
+    [
+      "BOE-A-2023-7417",
+      "title3",
+      "art-25",
+      "Artículo 25. Bienes y servicios de naturaleza turística"
     ]
   ],
   "tuvieran": [
@@ -4973,6 +4991,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title3",
       "art-26",
       "Artículo 26. Derecho y deber a la formación."
+    ],
+    [
+      "BOE-A-2024-814",
+      "title4",
+      "art-13",
+      "Artículo 13. Funciones del profesorado titular."
     ]
   ],
   "tutoria": [
@@ -5317,6 +5341,18 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-2-2006-de-3-d",
       "Artículo único. Modificación de la Ley Orgánica 2/2006,"
+    ],
+    [
+      "BOE-A-2024-814",
+      "title5",
+      "art-27",
+      "Artículo 27. Deberes académicos del alumnado."
+    ],
+    [
+      "BOE-A-2024-814",
+      "title5",
+      "art-32",
+      "Artículo 32. Delegados y delegadas de clase."
     ]
   ],
   "tutora": [
@@ -5583,6 +5619,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-2-2006-de-3-d",
       "Artículo único. Modificación de la Ley Orgánica 2/2006,"
+    ],
+    [
+      "BOE-A-2024-814",
+      "title6",
+      "art-35",
+      "Artículo 35. Evaluación de las actitudes y valores del "
     ]
   ],
   "tutor": [
@@ -7375,6 +7417,18 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title6",
       "art-31",
       "Artículo 31. Funcionarios en prácticas."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title7",
+      "art-165",
+      "Artículo 165."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title7",
+      "art-167",
+      "Artículo 167."
     ]
   ],
   "tuviera": [
@@ -8753,6 +8807,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title4",
       "art-9",
       "Artículo 9. Modificación del texto refundido de la Ley "
+    ],
+    [
+      "BOE-A-2023-7417",
+      "title3",
+      "art-20",
+      "Artículo 20. Bienes y servicios de carácter social, asi"
     ]
   ],
   "tuviese": [
@@ -9517,6 +9577,24 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title3",
       "art-93",
       "Artículo 93. Arma reglamentaria."
+    ],
+    [
+      "BOE-A-1987-28141",
+      "title5",
+      "art-20",
+      "Artículo 20. Base liquidable."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title4",
+      "art-42",
+      "Artículo 42."
+    ],
+    [
+      "BOE-A-2025-21210",
+      "title3",
+      "art-8",
+      "Artículo 8. Efectos comunes de la integración."
     ]
   ],
   "turno": [
@@ -11075,6 +11153,30 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title7",
       "art-57",
       "Artículo 57. Infracciones de las empresas que desarroll"
+    ],
+    [
+      "BOE-A-1987-16791",
+      "title3",
+      "art-27",
+      "Artículo 27"
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title4",
+      "art-62",
+      "Artículo 62."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title7",
+      "art-190",
+      "Artículo 190."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title13",
+      "art-288",
+      "Artículo 288."
     ]
   ],
   "tuvo": [
@@ -11539,6 +11641,30 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title1",
       "articulo-sexto",
       "Artículo sexto."
+    ],
+    [
+      "BOE-A-2020-17339",
+      "title4",
+      "art-42",
+      "Artículo 42. Reconocimiento de complementos por mínimos"
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title3",
+      "art-36",
+      "Artículo 36."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title16",
+      "art-327",
+      "Artículo 327."
+    ],
+    [
+      "BOE-A-1991-628",
+      "title4",
+      "art-35",
+      "Artículo 35. Prescripción."
     ]
   ],
   "tuviesen": [
@@ -12117,6 +12243,24 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title2",
       "art-14",
       "Artículo 14. Colaboración profesional."
+    ],
+    [
+      "BOE-A-2020-17339",
+      "title6",
+      "art-59",
+      "Artículo 59. Tipos de gravamen del ahorro en el Impuest"
+    ],
+    [
+      "BOE-A-2020-17339",
+      "title6",
+      "art-62",
+      "Artículo 62. Límites de reducción en la base imponible "
+    ],
+    [
+      "BOE-A-1995-5917",
+      "title2",
+      "art-15",
+      "Artículo 15. Recursos contra actos censales y liquidato"
     ]
   ],
   "tutelado": [
@@ -12483,6 +12627,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title33",
       "art-524",
       "Artículo 524."
+    ],
+    [
+      "BOE-A-1987-16791",
+      "title5",
+      "art-88",
+      "Artículo 88"
     ]
   ],
   "turistico": [
@@ -12809,6 +12959,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title7",
       "art-84",
       "Artículo 84. Entregas a cuenta."
+    ],
+    [
+      "BOE-A-2020-17339",
+      "title7",
+      "art-96",
+      "Artículo 96. Entregas a cuenta."
     ]
   ],
   "tumultuosos": [
@@ -13253,6 +13409,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title1",
       "art-1",
       "Artículo 1. Constitución."
+    ],
+    [
+      "BOE-A-2023-7417",
+      "title3",
+      "art-25",
+      "Artículo 25. Bienes y servicios de naturaleza turística"
     ]
   ],
   "tumbas": [
@@ -13647,6 +13809,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title7",
       "art-146",
       "Artículo 146."
+    ],
+    [
+      "BOE-A-1987-16791",
+      "title4",
+      "art-79",
+      "Artículo 79"
     ]
   ],
   "turnadas": [
@@ -14197,6 +14365,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title6",
       "art-104",
       "Artículo 104. Tasas."
+    ],
+    [
+      "BOE-A-2023-7417",
+      "title3",
+      "art-25",
+      "Artículo 25. Bienes y servicios de naturaleza turística"
     ]
   ],
   "tuberia": [
@@ -14397,6 +14571,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title2",
       "articulo-septimo",
       "Artículo séptimo."
+    ],
+    [
+      "BOE-A-2007-20635",
+      "title7",
+      "art-70",
+      "Artículo 70. Competencias exclusivas."
     ]
   ],
   "tutorias": [
@@ -15361,6 +15541,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-2-2006-de-3-d",
       "Artículo único. Modificación de la Ley Orgánica 2/2006,"
+    ],
+    [
+      "BOE-A-2024-814",
+      "title4",
+      "art-13",
+      "Artículo 13. Funciones del profesorado titular."
     ]
   ],
   "tutoras": [
@@ -15453,6 +15639,18 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title4",
       "art-11",
       "Artículo 11. Estructura para la docencia en el área de "
+    ],
+    [
+      "BOE-A-2024-814",
+      "title3",
+      "art-8",
+      "Artículo 8. Departamento de Psicopedagogía."
+    ],
+    [
+      "BOE-A-2024-814",
+      "title5",
+      "art-27",
+      "Artículo 27. Deberes académicos del alumnado."
     ]
   ],
   "turbinacion": [
@@ -16497,6 +16695,24 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title6",
       "art-209",
       "Artículo 209. Nombramientos y concesión de venia docend"
+    ],
+    [
+      "BOE-A-2024-814",
+      "title3",
+      "art-8",
+      "Artículo 8. Departamento de Psicopedagogía."
+    ],
+    [
+      "BOE-A-2024-814",
+      "title4",
+      "art-13",
+      "Artículo 13. Funciones del profesorado titular."
+    ],
+    [
+      "BOE-A-2024-814",
+      "title4",
+      "art-17",
+      "Artículo 17. Derechos y deberes del personal docente."
     ]
   ],
   "tutorizados": [
@@ -16591,6 +16807,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title8",
       "art-64",
       "Artículo 64. Retribuciones complementarias."
+    ],
+    [
+      "BOE-A-2025-21210",
+      "title3",
+      "art-8",
+      "Artículo 8. Efectos comunes de la integración."
     ]
   ],
   "turnandolos": [
@@ -16645,6 +16867,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title2",
       "art-3",
       "Artículo 3. Exigencias administrativas."
+    ],
+    [
+      "BOE-A-2007-15820",
+      "title2",
+      "art-18",
+      "Artículo 18. Condiciones de los equipos y materiales."
     ]
   ],
   "tunelillos": [
@@ -16751,6 +16979,22 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ]
+  ],
+  "tutoriza": [
+    [
+      "BOE-A-2024-814",
+      "title4",
+      "art-13",
+      "Artículo 13. Funciones del profesorado titular."
+    ]
+  ],
+  "tutorice": [
+    [
+      "BOE-A-2024-814",
+      "title4",
+      "art-13",
+      "Artículo 13. Funciones del profesorado titular."
     ]
   ]
 };

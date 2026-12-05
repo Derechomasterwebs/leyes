@@ -229,6 +229,12 @@ window.BOE_SEARCH_SHARDS["ch"] = {
       "title6",
       "articulo-ochenta-y-cuatro-numero-de-identificacion-fiscal",
       "Artículo ochenta y cuatro. Número de Identificación Fis"
+    ],
+    [
+      "BOE-A-1987-28141",
+      "title3",
+      "art-8",
+      "Artículo 8. Responsables subsidiarios."
     ]
   ],
   "cheques": [
@@ -453,6 +459,12 @@ window.BOE_SEARCH_SHARDS["ch"] = {
       "title1",
       "art-10",
       "Artículo 10."
+    ],
+    [
+      "BOE-A-1987-28141",
+      "title3",
+      "art-8",
+      "Artículo 8. Responsables subsidiarios."
     ]
   ],
   "chipre": [
@@ -2097,6 +2109,24 @@ window.BOE_SEARCH_SHARDS["ch"] = {
       "title5",
       "art-118",
       "Artículo 118. Cascos y otros elementos de protección."
+    ],
+    [
+      "BOE-A-2002-4919",
+      "title1",
+      "art-6",
+      "Artículo 6. Uso particular de las motos náuticas."
+    ],
+    [
+      "BOE-A-2002-4919",
+      "title1",
+      "art-9",
+      "Artículo 9. Elementos de seguridad."
+    ],
+    [
+      "BOE-A-2002-4919",
+      "title1",
+      "art-11",
+      "Artículo 11. Placa de Normas Básicas de Seguridad."
     ]
   ],
   "charters": [
@@ -2363,6 +2393,14 @@ window.BOE_SEARCH_SHARDS["ch"] = {
       "title4",
       "art-10",
       "Art. 10. Prácticas prohibidas."
+    ]
+  ],
+  "chisel": [
+    [
+      "BOE-A-2022-23052",
+      "title2",
+      "art-10",
+      "Artículo 10. Aplicación de estiércoles, productos ferti"
     ]
   ]
 };

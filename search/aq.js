@@ -41,6 +41,12 @@ window.BOE_SEARCH_SHARDS["aq"] = {
       "title2",
       "articulo-septimo-modificacion-de-la-ley-hipotecaria-de-8-de-",
       "Artículo séptimo. Modificación de la Ley Hipotecaria, d"
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title11",
+      "art-254",
+      "Artículo 254."
     ]
   ],
   "aquino": [

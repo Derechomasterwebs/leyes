@@ -3867,6 +3867,18 @@ window.BOE_SEARCH_SHARDS["ig"] = {
       "title6",
       "art-58-bis",
       "Artículo 58 bis. Matrimonio celebrado en forma religios"
+    ],
+    [
+      "BOE-A-1984-6194",
+      "title12",
+      "art-289",
+      "Art. 289."
+    ],
+    [
+      "BOE-A-1984-6194",
+      "title12",
+      "art-292",
+      "Art. 292."
     ]
   ],
   "iguale": [
@@ -3947,6 +3959,12 @@ window.BOE_SEARCH_SHARDS["ig"] = {
       "title6",
       "art-24",
       "Artículo 24. Propuesta de actuación."
+    ],
+    [
+      "BOE-A-1995-16257",
+      "title3",
+      "art-27",
+      "Artículo 27. Retracto."
     ]
   ],
   "igualitario": [
@@ -4027,6 +4045,12 @@ window.BOE_SEARCH_SHARDS["ig"] = {
       "title1",
       "art-26",
       "Artículo 26. Derecho de voto."
+    ],
+    [
+      "BOE-A-2011-13239",
+      "title4",
+      "art-23",
+      "Artículo 23. Principios."
     ]
   ],
   "iglesia": [
@@ -4323,6 +4347,12 @@ window.BOE_SEARCH_SHARDS["ig"] = {
       "title6",
       "art-59",
       "Artículo 59. Inscripción del matrimonio."
+    ],
+    [
+      "BOE-A-1984-6194",
+      "title12",
+      "art-299",
+      "Art. 299."
     ]
   ],
   "ignorancia": [
@@ -4465,6 +4495,12 @@ window.BOE_SEARCH_SHARDS["ig"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-2-2006-de-3-d",
       "Artículo único. Modificación de la Ley Orgánica 2/2006,"
+    ],
+    [
+      "BOE-A-2023-7417",
+      "title3",
+      "art-20",
+      "Artículo 20. Bienes y servicios de carácter social, asi"
     ]
   ],
   "igc": [
@@ -4843,6 +4879,12 @@ window.BOE_SEARCH_SHARDS["ig"] = {
       "title50",
       "art-835",
       "Artículo 835."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title8",
+      "art-203",
+      "Artículo 203."
     ]
   ],
   "ignore": [
@@ -4959,6 +5001,12 @@ window.BOE_SEARCH_SHARDS["ig"] = {
       "title3",
       "art-25",
       "Artículo 25. Modificación de la Ley 30/1992, de 26 de n"
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title8",
+      "art-199",
+      "Artículo 199."
     ]
   ],
   "ignorarse": [
@@ -5163,6 +5211,12 @@ window.BOE_SEARCH_SHARDS["ig"] = {
       "title39",
       "art-1842",
       "Artículo 1842."
+    ],
+    [
+      "BOE-A-1991-628",
+      "title3",
+      "art-29",
+      "Artículo 29. Prácticas agresivas por acoso."
     ]
   ],
   "ignorare": [
@@ -5197,6 +5251,12 @@ window.BOE_SEARCH_SHARDS["ig"] = {
       "title8",
       "art-175",
       "Artículo 175."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title8",
+      "art-203",
+      "Artículo 203."
     ]
   ],
   "igp": [
@@ -5563,6 +5623,12 @@ window.BOE_SEARCH_SHARDS["ig"] = {
       "title3",
       "art-27",
       "Artículo 27. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title4",
+      "art-62",
+      "Artículo 62."
     ]
   ],
   "igae": [

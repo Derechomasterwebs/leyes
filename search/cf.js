@@ -35,6 +35,12 @@ window.BOE_SEARCH_SHARDS["cf"] = {
       "title1",
       "art-6-bis",
       "Artículo 6 bis. Abonos a base de nitrato amónico con al"
+    ],
+    [
+      "BOE-A-2022-23052",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "cfp1": [

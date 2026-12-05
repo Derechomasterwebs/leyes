@@ -393,6 +393,18 @@ window.BOE_SEARCH_SHARDS["ep"] = {
       "title1",
       "articulo-duodecimo",
       "Artículo duodécimo."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title7",
+      "art-146",
+      "Artículo 146."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title10",
+      "art-235",
+      "Artículo 235."
     ]
   ],
   "epidemiologica": [
@@ -1249,6 +1261,30 @@ window.BOE_SEARCH_SHARDS["ep"] = {
       "title6",
       "art-103",
       "Artículo 103. Tipos impositivos de los Impuestos Especi"
+    ],
+    [
+      "BOE-A-2020-17339",
+      "title6",
+      "art-75",
+      "Artículo 75. Tasa por reserva del dominio público radio"
+    ],
+    [
+      "BOE-A-1995-5917",
+      "title2",
+      "art-2",
+      "Artículo 2. Formación de la matrícula."
+    ],
+    [
+      "BOE-A-1995-5917",
+      "title2",
+      "art-5",
+      "Artículo 5. Declaraciones de alta."
+    ],
+    [
+      "BOE-A-1995-5917",
+      "title2",
+      "art-15",
+      "Artículo 15. Recursos contra actos censales y liquidato"
     ]
   ],
   "epigrafe": [
@@ -2693,6 +2729,12 @@ window.BOE_SEARCH_SHARDS["ep"] = {
       "title4",
       "art-26-bis",
       "Artículo 26 bis. Creación de los Centros Nacionales Ins"
+    ],
+    [
+      "BOE-A-2024-23271",
+      "title1",
+      "art-4",
+      "Artículo 4. Funciones."
     ]
   ],
   "episiotomia": [
@@ -3247,6 +3289,12 @@ window.BOE_SEARCH_SHARDS["ep"] = {
       "title6",
       "art-355",
       "Artículo 355."
+    ],
+    [
+      "BOE-A-1979-23945",
+      "title3",
+      "art-7",
+      "Artículo 7. Riesgos pecuarios."
     ]
   ],
   "epizootico": [
@@ -3421,6 +3469,12 @@ window.BOE_SEARCH_SHARDS["ep"] = {
       "title5",
       "articulo-ochenta-y-siete",
       "Artículo ochenta y siete."
+    ],
+    [
+      "BOE-A-2020-5315",
+      "title1",
+      "art-9",
+      "Artículo 9. Consideración como contingencia profesional"
     ]
   ],
   "epep102": [

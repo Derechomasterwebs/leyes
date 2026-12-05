@@ -62,5 +62,13 @@ window.BOE_SEARCH_SHARDS["ea"] = {
       "art-11",
       "Artículo 11. Instrucción del procedimiento y comisión d"
     ]
+  ],
+  "easa": [
+    [
+      "BOE-A-2020-7432",
+      "title7",
+      "art-34",
+      "Artículo 34. Régimen de infracciones y sanciones."
+    ]
   ]
 };

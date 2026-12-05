@@ -1069,6 +1069,12 @@ window.BOE_SEARCH_SHARDS["ki"] = {
       "title7",
       "art-87",
       "Artículo 87. Subvenciones a las Entidades Locales por s"
+    ],
+    [
+      "BOE-A-2020-17339",
+      "title6",
+      "art-75",
+      "Artículo 75. Tasa por reserva del dominio público radio"
     ]
   ],
   "kilogramo": [
@@ -1497,6 +1503,18 @@ window.BOE_SEARCH_SHARDS["ki"] = {
       "title7",
       "art-112",
       "Artículo 112. Crédito a favor de Entidades Locales por "
+    ],
+    [
+      "BOE-A-2020-17339",
+      "title6",
+      "art-75",
+      "Artículo 75. Tasa por reserva del dominio público radio"
+    ],
+    [
+      "BOE-A-2020-17339",
+      "title6",
+      "art-80",
+      "Artículo 80. Cánones ferroviarios."
     ]
   ],
   "kilotoneladas": [

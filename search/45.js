@@ -19,6 +19,12 @@ window.BOE_SEARCH_SHARDS["45"] = {
       "title2",
       "art-23",
       "Artículo 23. Bonificación a la tasa del buque (T-1) y t"
+    ],
+    [
+      "BOE-A-2020-7432",
+      "title4",
+      "art-16",
+      "Artículo 16. Concesión de crédito extraordinario en el "
     ]
   ],
   "452a": [
@@ -33,6 +39,12 @@ window.BOE_SEARCH_SHARDS["45"] = {
       "title1",
       "art-8",
       "Artículo 8. Créditos vinculantes."
+    ],
+    [
+      "BOE-A-2020-17339",
+      "title1",
+      "art-8",
+      "Artículo 8. Créditos vinculantes."
     ]
   ],
   "456d": [
@@ -44,6 +56,12 @@ window.BOE_SEARCH_SHARDS["45"] = {
     ],
     [
       "BOE-A-2018-9268",
+      "title1",
+      "art-8",
+      "Artículo 8. Créditos vinculantes."
+    ],
+    [
+      "BOE-A-2020-17339",
       "title1",
       "art-8",
       "Artículo 8. Créditos vinculantes."
@@ -79,6 +97,12 @@ window.BOE_SEARCH_SHARDS["45"] = {
       "title8",
       "art-46",
       "Artículo 46. Ayudas a la Comunidad Autónoma de Canarias"
+    ],
+    [
+      "BOE-A-2020-17339",
+      "title1",
+      "art-8",
+      "Artículo 8. Créditos vinculantes."
     ]
   ],
   "453c": [

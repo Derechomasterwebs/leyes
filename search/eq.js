@@ -4125,6 +4125,18 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title3",
       "art-54",
       "Artículo 54. Autorización."
+    ],
+    [
+      "BOE-A-2013-12913",
+      "title2",
+      "art-49",
+      "Artículo 49. Consultas a otros Estados en los procedimi"
+    ],
+    [
+      "BOE-A-2017-3550",
+      "title2",
+      "art-2",
+      "Artículo 2. Requisitos de la instancia de la solicitud "
     ]
   ],
   "equivalencia": [
@@ -5281,6 +5293,30 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title7",
       "art-39",
       "Artículo 39. Regulación de la distribución."
+    ],
+    [
+      "BOE-A-1987-28141",
+      "title3",
+      "art-5",
+      "Artículo 5. Sujetos pasivos."
+    ],
+    [
+      "BOE-A-1987-28141",
+      "title4",
+      "art-9",
+      "Artículo 9. Base imponible."
+    ],
+    [
+      "BOE-A-1987-28141",
+      "title4",
+      "art-16",
+      "Artículo 16. Cargas deducibles."
+    ],
+    [
+      "BOE-A-1987-28141",
+      "title9",
+      "art-30",
+      "Artículo 30. Acumulación de donaciones y contratos y pa"
     ]
   ],
   "equidad": [
@@ -6235,6 +6271,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title2",
       "art-24",
       "Artículo 24. Vencimiento anticipado."
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title7",
+      "art-129-bis",
+      "Artículo 129 bis."
     ]
   ],
   "equivale": [
@@ -6345,6 +6387,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title5",
       "art-129",
       "Artículo 129. Multiplicando de ingresos por trabajo per"
+    ],
+    [
+      "BOE-A-2013-12913",
+      "title1",
+      "art-10",
+      "Artículo 10. Falta de emisión de las declaraciones e in"
     ]
   ],
   "eqar": [
@@ -7545,6 +7593,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title4",
       "art-54",
       "Artículo 54. Asistencia Sanitaria a pensionistas de Cla"
+    ],
+    [
+      "BOE-A-2020-17339",
+      "title2",
+      "art-13",
+      "Artículo 13. Módulo económico de distribución de fondos"
     ]
   ],
   "equivalentes": [
@@ -8641,6 +8695,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title3",
       "art-117",
       "Artículo 117. Formalización del acta de inspección."
+    ],
+    [
+      "BOE-A-2007-20272",
+      "title1",
+      "art-9",
+      "Artículo 9. Garantía."
     ]
   ],
   "equipajes": [
@@ -9021,6 +9081,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title6",
       "art-75",
       "Artículo 75. Impuesto sobre el Valor Añadido."
+    ],
+    [
+      "BOE-A-2007-21917",
+      "title3",
+      "art-11",
+      "Artículo 11. Plan de protección del puerto."
     ]
   ],
   "equipamiento": [
@@ -10237,6 +10303,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title6",
       "art-72",
       "Artículo 72. Impuesto sobre Actividades Económicas."
+    ],
+    [
+      "BOE-A-2007-20635",
+      "title3",
+      "art-16",
+      "Artículo 16. Principios rectores de las políticas públi"
     ]
   ],
   "equilibrio": [
@@ -11401,6 +11473,18 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title4",
       "art-51",
       "Artículo 51. Limitaciones para el reconocimiento de com"
+    ],
+    [
+      "BOE-A-2020-17339",
+      "title4",
+      "art-42",
+      "Artículo 42. Reconocimiento de complementos por mínimos"
+    ],
+    [
+      "BOE-A-2020-17339",
+      "title4",
+      "art-43",
+      "Artículo 43. Reconocimiento de los complementos por mín"
     ]
   ],
   "equitativo": [
@@ -12447,6 +12531,24 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title6",
       "art-104",
       "Artículo 104. Tasas."
+    ],
+    [
+      "BOE-A-2020-17339",
+      "title3",
+      "art-18",
+      "Artículo 18. Bases y coordinación de la planificación g"
+    ],
+    [
+      "BOE-A-2025-21210",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito subjetivo."
+    ],
+    [
+      "BOE-A-2025-21210",
+      "title2",
+      "art-6",
+      "Artículo 6. Procedimiento de integración voluntaria par"
     ]
   ],
   "equiparable": [
@@ -12611,6 +12713,24 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title6",
       "art-73",
       "Artículo 73. Autorización de residencia por traslado in"
+    ],
+    [
+      "BOE-A-1987-28141",
+      "title4",
+      "art-17",
+      "Artículo 17. Deudas deducibles."
+    ],
+    [
+      "BOE-A-1987-28141",
+      "title5",
+      "art-20",
+      "Artículo 20. Base liquidable."
+    ],
+    [
+      "BOE-A-2025-21210",
+      "title3",
+      "art-8",
+      "Artículo 8. Efectos comunes de la integración."
     ]
   ],
   "equiparado": [
@@ -13125,6 +13245,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title3",
       "art-8",
       "Artículo 8. Concesión de un suplemento de crédito desti"
+    ],
+    [
+      "BOE-A-2020-5315",
+      "title1",
+      "art-10",
+      "Artículo 10. Aprobación de modificaciones presupuestari"
     ]
   ],
   "equitativos": [
@@ -13961,6 +14087,18 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title13",
       "articulo-ciento-veinticuatro",
       "Artículo ciento veinticuatro."
+    ],
+    [
+      "BOE-A-2020-7432",
+      "title3",
+      "art-9",
+      "Artículo 9. Medidas respecto de la tasa de ocupación."
+    ],
+    [
+      "BOE-A-2007-20272",
+      "title1",
+      "art-9",
+      "Artículo 9. Garantía."
     ]
   ],
   "equipan": [
@@ -14809,6 +14947,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title3",
       "art-26",
       "Artículo 26. Planes de resolución de grupos."
+    ],
+    [
+      "BOE-A-2007-20635",
+      "title8",
+      "art-89",
+      "Artículo 89. Presupuestos."
     ]
   ],
   "equivalen": [
@@ -14941,6 +15085,18 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title5",
       "art-44",
       "Artículo 44. Actividades recreativas."
+    ],
+    [
+      "BOE-A-2020-6745",
+      "title3",
+      "art-31",
+      "Artículo 31. Profundidad máxima."
+    ],
+    [
+      "BOE-A-2020-6745",
+      "title3",
+      "art-40",
+      "Artículo 40. Requisitos y modo de utilización de la cam"
     ]
   ],
   "equiparando": [
@@ -15095,6 +15251,18 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title2",
       "art-7",
       "Artículo 7. Instalaciones y medios básicos."
+    ],
+    [
+      "BOE-A-2007-15820",
+      "title2",
+      "art-12",
+      "Artículo 12. Eficiencia energética, energías renovables"
+    ],
+    [
+      "BOE-A-1999-4527",
+      "title3",
+      "art-9",
+      "Artículo 9. Local de cuidados médico-sanitarios."
     ]
   ],
   "equiparse": [
@@ -15329,6 +15497,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title2",
       "art-90",
       "Artículo 90."
+    ],
+    [
+      "BOE-A-2025-25393",
+      "title1",
+      "art-6",
+      "Artículo 6. Actuaciones objeto de subvención y gastos s"
     ]
   ],
   "equidistribucion": [
@@ -15373,6 +15547,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title5",
       "art-104",
       "Artículo 104. Modificación de la Ley 6/1998, de 13 de a"
+    ],
+    [
+      "BOE-A-1946-2453",
+      "title8",
+      "art-204",
+      "Artículo 204."
     ]
   ],
   "equitativamente": [
@@ -15441,6 +15621,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title6",
       "art-118",
       "Artículo 118."
+    ],
+    [
+      "BOE-A-2020-10194",
+      "title4",
+      "art-13",
+      "Artículo 13. Cometidos de la Junta de Gobierno."
     ]
   ],
   "equitacion": [
@@ -15841,6 +16027,22 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title4",
       "art-18",
       "Artículo 18."
+    ]
+  ],
+  "equivoquen": [
+    [
+      "BOE-A-1946-2453",
+      "title9",
+      "art-212",
+      "Artículo 212."
+    ]
+  ],
+  "equivocado": [
+    [
+      "BOE-A-1946-2453",
+      "title9",
+      "art-218",
+      "Artículo 218."
     ]
   ]
 };

@@ -1,0 +1,636 @@
+<!-- ART:articulo-primero -->
+# Artículo primero.
+
+I. El Registro de la Propiedad Industrial se constituye como Organismo autónomo adscrito al Ministerio de Industria, teniendo a su cargo, en régimen de descentralización, el cumplimiento de las funciones y ejercicio de las actividades que por esta Ley se le encomiendan.
+
+II. El Registro de la Propiedad Industrial es una Entidad de Derecho Público, con personalidad jurídica y autonomía económica y administrativa para la realización de sus fines, así como para la gestión de su patrimonio y de los fondos que se le asignen.
+
+III. La organización, la actividad y el funcionamiento del Organismo se ajustarán a las disposiciones del título I de la Ley de Régimen Jurídico de las Entidades Estatales Autónomas, de veintiséis de diciembre de mil novecientos cincuenta y ocho y a las especiales establecidas por la presente Ley.
+
+<!-- ART:articulo-segundo -->
+# Artículo segundo.
+
+El Registro de la Propiedad Industria tendrá a su cargo la realización de la actividad administrativa que al Estado corresponde en materia de propiedad industrial conforme a la legislación y convenios internacionales en vigor, y será el instrumento de la política tecnológica en este campo atribuyéndosele de manera especial:
+
+Uno. Las actuaciones administrativas encaminadas al reconocimiento y mantenimiento de la protección registral a las diversas manifestaciones de la propiedad industrial -invenciones, creaciones de forma y signos distintivos-, comprendiendo la tramitación y resolución de expedientes, las anotaciones para constancia y la conservación y publicidad de la documentación.
+
+Dos. Difundir eficazmente de forma periódica la información tecnológica objeto de registro, sin perjuicio de otro tipo de publicaciones especiales que parezcan aconsejables.
+
+Tres. Aplicar, dentro de su competencia, los convenios internacionales vigentes en materia de propiedad industrial, proponiendo, en su caso, la adhesión de nuestro país a aquellos que no hayan sido aún suscritos, y, en general, facilitar el desarrollo de las relaciones internacionales en este campo.
+
+Cuatro. Promover iniciativas y desarrollar actividades conducentes al mejor conocimiento y a la más adecuada protección de la propiedad industrial, tanto en el orden nacional como en el internacional y mantener relaciones directas con cuantos Organismos y Entidades españolas o extranjeras se ocupen de estas materias.
+
+Cinco. Informar sobre los proyectos de Ley y demás disposiciones de carácter general que hayan de dictarse en materia de propiedad industrial y emitir dictámenes sobre cuestiones referentes a la misma cuando para ello sea requerida por las autoridades, tribunales o Entidades oficiales.
+
+Seis. Desempeñar como institución mediadora y arbitral, y de acuerdo con lo previsto en la Ley 5/2012, de 6 de julio, de mediación en asuntos civiles y mercantiles y Ley 60/2003, de 23 de diciembre, de Arbitraje, las funciones que por real decreto se le atribuyan para la solución de conflictos relativos a la adquisición, utilización, contratación y defensa de los derechos de Propiedad Industrial en aquellas materias no excluidas de la libre disposición de las partes conforme a derecho.
+
+Siete. Cualquier otra función que la legislación vigente atribuya actualmente a la Oficina Española de Patentes y Marcas o las que en lo sucesivo le sean expresamente encomendadas en las materias propias de su competencia.
+
+<!-- HISTORIAL_BOE -->
+
+## 📜 Historial de redacciones anteriores
+
+### Anterior (vigente hasta el 2017-04-01 — en vigor desde 1975-05-06 | redacción BOE-A-1975-9248)
+
+# Artículo segundo.
+
+El Registro de la Propiedad Industria tendrá a su cargo la realización de la actividad administrativa que al Estado corresponde en materia de propiedad industrial conforme a la legislación y convenios internacionales en vigor, y será el instrumento de la política tecnológica en este campo atribuyéndosele de manera especial:
+
+Uno. Las actuaciones administrativas encaminadas al reconocimiento y mantenimiento de la protección registral a las diversas manifestaciones de la propiedad industrial -invenciones, creaciones de forma y signos distintivos-, comprendiendo la tramitación y resolución de expedientes, las anotaciones para constancia y la conservación y publicidad de la documentación.
+
+Dos. Difundir eficazmente de forma periódica la información tecnológica objeto de registro, sin perjuicio de otro tipo de publicaciones especiales que parezcan aconsejables.
+
+Tres. Aplicar, dentro de su competencia, los convenios internacionales vigentes en materia de propiedad industrial, proponiendo, en su caso, la adhesión de nuestro país a aquellos que no hayan sido aún suscritos, y, en general, facilitar el desarrollo de las relaciones internacionales en este campo.
+
+Cuatro. Promover iniciativas y desarrollar actividades conducentes al mejor conocimiento y a la más adecuada protección de la propiedad industrial, tanto en el orden nacional como en el internacional y mantener relaciones directas con cuantos Organismos y Entidades españolas o extranjeras se ocupen de estas materias.
+
+Cinco. Informar sobre los proyectos de Ley y demás disposiciones de carácter general que hayan de dictarse en materia de propiedad industrial y emitir dictámenes sobre cuestiones referentes a la misma cuando para ello sea requerida por las autoridades, tribunales o Entidades oficiales.
+
+Seis. Cualquier otra función que la legislación vigente atribuya actualmente al Registro de la Propiedad Industrial o las que, en lo sucesivo, le sean expresamente encomendadas en las materias propias de su competencia.
+
+<!-- ART:articulo-tercero -->
+# Artículo tercero.
+
+La estructura general básica del Registro de la Propiedad Industrial estará constituida por los siguientes órganos:
+
+1. El Presidente del Organismo.
+
+2. El Director del Organismo.
+
+3. La Secretaría General.
+
+4. Los Departamentos.
+
+<!-- HISTORIAL_BOE -->
+
+## 📜 Historial de redacciones anteriores
+
+### Anterior (vigente hasta el 2001-12-09 — en vigor desde 1975-05-06 | redacción BOE-A-1975-9248)
+
+# Artículo tercero.
+
+La estructura general básica del Registro de la Propiedad Industrial estará constituida por los siguientes órganos:
+
+Uno. El Consejo de Dirección.
+
+Dos. El Director del Organismo.
+
+Tres. La Secretaría General.
+
+Cuatro. Los Departamentos.
+
+<!-- ART:articulo-cuarto -->
+# Artículo cuarto.
+
+1. El Presidente del Organismo será el titular del órgano superior o directivo del Ministerio de adscripción de la Oficina Española de Patentes y Marcas, de acuerdo con lo que establezca su Estatuto.
+
+2. Son facultades del Presidente del Organismo:
+
+a) Definir la política del Organismo y establecer las directrices de su actuación.
+
+b) Aprobar la gestión del Director del Organismo.
+
+c) Conocer el funcionamiento de la Oficina Española de Patentes y Marcas, por medio de los informes que periódicamente rinda el Director.
+
+d) Aprobar el anteproyecto del presupuesto de ingresos y gastos, así como la liquidación anual del mismo.
+
+e) Aprobar la memoria anual de actividades del Organismo.
+
+f) Adoptar, en su caso, acuerdos sobre los asuntos que por su naturaleza e importancia sean sometidos a su conocimiento.
+
+<!-- HISTORIAL_BOE -->
+
+## 📜 Historial de redacciones anteriores
+
+### Anterior (vigente hasta el 2003-01-01 — en vigor desde 2001-12-09 | redacción BOE-A-2001-23093 | Se modifica por la disposición adicional 13.2 de la Ley 17/2001, de 7 de diciembre. Ref. BOE-A-2001-23093.)
+
+# Artículo cuarto.
+
+1. El Presidente del Organismo será el Subsecretario del Ministerio de adscripción de la Oficina Española de Patentes y Marcas.
+
+2. Son facultades del Presidente del Organismo:
+
+a) Definir la política del Organismo y establecer las directrices de su actuación.
+
+b) Aprobar la gestión del Director del Organismo.
+
+c) Conocer el funcionamiento de la Oficina Española de Patentes y Marcas, por medio de los informes que periódicamente rinda el Director.
+
+d) Aprobar el anteproyecto del presupuesto de ingresos y gastos, así como la liquidación anual del mismo.
+
+e) Aprobar la memoria anual de actividades del Organismo.
+
+f) Adoptar, en su caso, acuerdos sobre los asuntos que por su naturaleza e importancia sean sometidos a su conocimiento.
+
+---
+
+### Anterior (vigente hasta el 2001-12-09 — en vigor desde 1992-08-12 | redacción BOE-A-1992-17363 | Se modifica por la disposición adicional 1.2 de la Ley 21/1992, de 16 de julio. Ref. BOE-A-1992-17363.)
+
+# Artículo cuarto.
+
+1. El Consejo de Dirección es el órgano supremo de gobierno de la Oficina, al que corresponderán las más amplias funciones de dirección y control de gestión del mismo.
+
+2. El Ministro de Industria, Comercio y Turismo designará al Presidente del Consejo de Dirección de la Oficina Española de Patentes y Marcas, así como a los miembros del mismo.
+
+3. Las funciones, composición y número de Vocales del Consejo se establecerán atendiendo a la adecuada representación de todas las entidades y organismos interesados.
+
+---
+
+### Anterior (vigente hasta el 1992-08-12 — en vigor desde 1975-05-06 | redacción BOE-A-1975-9248)
+
+# Artículo cuarto.
+
+I. El Consejo de Dirección es el órgano supremo de gobierno del Registro, al que corresponderán las más a amplias funciones de dirección y control de gestión del mismo.
+
+II. Será Presidente del Consejo de Dirección el Subsecretario del Ministerio de Industria, que podrá delegar en el Director general del Ministerio que tenga a su cargo el desarrollo de la política tecnológica.
+
+Las funciones, composición y número de Vocales del Consejo se establecerán en el correspondiente Reglamento orgánico, atendiendo a la adecuada representación de todas las Entidades y sectores interesados.
+
+III. El Ministro de Industria designará a los miembros del Consejo. Los que lo sean en representación de Departamentos ministeriales serán designados a propuesta de los respectivos titulares. Los que lo sean en representación de la Organización Sindical, de Entidades estatales autónomas o de otro tipo serán nombrados a propuesta de los mismos.
+
+IV. Las deliberaciones y régimen de acuerdos del Consejo se ajustarán a lo prevenido en el capítulo II del título I de la Ley de Procedimiento Administrativo de diecisiete de julio de mil novecientos cincuenta y ocho.
+
+<!-- ART:articulo-quinto -->
+# Artículo quinto.
+
+1. El Director de la Oficina Española de Patentes y Marcas será el ejecutor de las directrices marcadas por el Presidente del Organismo y ostentará la representación legal del Organismo y las facultades efectivas de dirección y gestión de los servicios ; tendrá a su cargo la vigilancia y fiscalización de todas las dependencias del Organismo ; resolverá los asuntos propios de la competencia del mismo, y sus resoluciones en las materias de propiedad industrial de las que sea competente pondrán fin a la vía administrativa.
+
+2. El nombramiento del Director de la Oficina Española de Patentes y Marcas se efectuará por Real Decreto a propuesta del Ministro del Departamento de adscripción del Organismo.
+
+<!-- HISTORIAL_BOE -->
+
+## 📜 Historial de redacciones anteriores
+
+### Anterior (vigente hasta el 2001-12-09 — en vigor desde 1975-05-06 | redacción BOE-A-1975-9248)
+
+# Artículo quinto.
+
+I. El Director del Registro de la Propiedad Industrial será el ejecutor de las directrices marcadas por el Consejo de Dirección y ostentará las facultades efectivas de dirección y gestión de los servicios; tendrá a su cargo la vigilancia y fiscalización de todas las dependencias del Organismo; resolverá los asuntos propios de la competencia del mismo, y sus resoluciones en las materias que regula el Estatuto de la Propiedad Industrial pondrán fin a la vía administrativa, salvo los casos en que procedan los recursos extraordinarios de revisión previstos en el mismo texto legal. A tal fin, las atribuciones conferidas a diversos órganos del Ministerio de Industria en el citado Estatuto se atribuyen como propias el Director del Registro, sin perjuicio de las supuestos de desconcentración o delegación de funciones que puedan acordarse.
+
+II. El nombramiento del Director del Registro de la Propiedad Industrial se efectuará por Decreto, a propuesta del Ministro de Industria. El Director tendrá la condición de Vocal nato del Consejo de Dirección.
+
+El Reglamento determinará los requisitos de idoneidad que deba reunir el designado.
+
+<!-- ART:articulo-sexto -->
+# Artículo sexto.
+
+La Secretaría General y los Departamentos son los órganos de trabajo de nivel superior del Organismo. Su número, denominación y competencias y las de las restantes unidades orgánicas de inferior nivel se establecerán en el Reglamento correspondiente.
+
+<!-- ART:articulo-septimo -->
+# Artículo séptimo.
+
+El personal al servicio del Registro de la Propiedad lndustrial se regirá por las normas contenidas en el capítulo X del título I de la Ley de Entidades Estatales Autónomas de veintiséis de diciembre de mil novecientos cincuenta y ocho y disposiciones dictadas para su aplicación.
+
+<!-- ART:articulo-octavo -->
+# Artículo octavo.
+
+La Hacienda del Registro de la Propiedad Industrial estará formada por:
+
+a) La subvención que figure en los Presupuestos Generales del Estado.
+
+b) El producto de la recaudación por las Tasas y Exacciones Parafiscales unificadas que se establecen por la presente Ley.
+
+c) Los ingresos que con carácter de precios públicos se obtengan por las suscripciones, inserciones y venta del «Boletín Oficial de la Propiedad Industrial» y demás publicaciones del Registro, fotocopias y servicios de información documental.
+
+d) Los bienes y valores que constituyen su patrimonio.
+
+e) Cualquier otro recurso de los enumerados en el artículo quince de la Ley de Régimen Jurídico de las Entidades Estatales Autónomas de veintiséis de diciembre de mil novecientos cincuenta y ocho.
+
+<!-- ART:articulo-noveno -->
+# Artículo noveno.
+
+Los bienes integrantes del patrimonio del Estado que actualmente utiliza el Organismo para el desenvolvimiento de sus servicios, se regularán de acuerdo con lo prevenido en la Ley de Patrimonio del Estado.
+
+<!-- ART:articulo-decimo -->
+# Artículo décimo.
+
+Se establecen las Tasas y Exacciones Parafiscales unificadas por servicios, prestaciones y actividades administrativas del Registro de la Propiedad Industrial, que se sujetarán a lo dispuesto por la presente Ley, a lo establecido en la Ley de Tasas y Exacciones Parafiscales de veintiséis de diciembre de mil novecientos cincuenta y ocho y a la Ley General Tributaria y disposiciones complementarias de las mismas.
+
+<!-- ART:articulo-undecimo -->
+# Artículo undécimo.
+
+Las Tasas y Exacciones Parafiscales unificadas a que se refiere el artículo anterior tendrán las características que a continuación se indican:
+
+Uno. Organismo gestor.-Sin perjuicio de la superior gestión del Ministerio de Hacienda, la administración, liquidación y notificación de las Tasas corresponderá al Registro de la Propiedad Industrial.
+
+Dos. Hecho imponible.-Constituirá el hecho imponible de las tasas la realización de los servicios, prestaciones y actividades administrativas en materia de propiedad industrial que se indican en las tarifas de la presente Ley.
+
+Tres. Sujeto pasivo.-Será sujeto pasivo del pago de las tasas la persona física o jurídica, nacional o extranjera que solicite alguno de los servicios, prestaciones o actividades indicadas en el apartado anterior.
+
+Cuatro. Bases y tipos de gravamen.-Las bases y tipos de gravamen de las Tasas y Exacciones Parafiscales unificadas por servicios, prestaciones y actividades administrativas del Registro de la Propiedad Industrial serán las siguientes:
+
+|  | Pesetas |
+| --- | --- |
+| Tarifa 1.ª Adquisición y defensa de derechos |  |
+| 1.1. Solicitudes.-Por tramitación de expedientes de solicitud, inclusive su inserción en el «Boletín Oficial de la Propiedad Industrial», referidas al registro, renovación, rehabilitación o ampliación de productos, actividades o servicios, en cualquier modalidad de propiedad industrial y, en general, por la tramitación de expedientes de todas clases, siempre que no tenga señalada una tasa especial, todo ello dentro de los supuestos previstos por la Ley | 44,50 € |
+| 1.2. Prioridad extranjera.-Por cada prioridad extranjera reivindicada y en cualquier modalidad de propiedad industrial | 7,06 € |
+| 1.3. Modificaciones.-Por cualquier modificación del expediente presentado, ya sean modificaciones en las Memorias, descripciones o reivindicaciones, ya sean aportaciones posteriores de documentos, tales como autorizaciones o certificados de origen y, en general, en todos aquellos supuestos de modificación de expedientes autorizados por la Ley | 6,70 € |
+| 1.4. Defectos formales.-Por contestación a suspensiones provocadas por defectos formales en el expediente de solicitud, transferencia, etc. | 16,53 € |
+| 1.5. Oposiciones.-Por formulación de oposición, tanto en materia de invenciones como en materia de signos distintivos y creaciones de forma | 14,27 € |
+| 1.6. Títulos.-Por expedición de título de concesión o su duplicado en cualquier modalidad de propiedad industrial | 16,53 € |
+| 1.7 Registro de una marca, nombre comercial o rótulo de establecimiento: | 17.325 |
+| 1.8 Renovación de una marca, nombre comercial o rótulo de establecimiento: | 25.890 |
+| 1.9 Demoras: por demoras en los pagos de las tasas de registro o de las tasas de renovación, los recargos serán del 25 por 100, dentro de los tres primeros meses, y del 50 por 100, dentro de los tres siguientes, hasta el máximo de seis meses de demora. |  |
+| Tarifa 2.ª Mantenimiento y transmisión de derechos |  |
+| 2.1. Anualidades: |  |
+| - Patentes de invención y modelos de utilidad: Primera anualidad | 100 |
+| Cada anualidad sucesiva, hasta la quinta, inclusive, se incrementará en | 100 |
+| A partir de la quinta y hasta la décima, cada anualidad se incrementará en | 200 |
+| A partir de la undécima y hasta la decimoquinta anualidad se incrementará en | 500 |
+| A partir de la decimosexta, cada anualidad se incrementará en | 1.000 |
+| - Patentes de introducción: |  |
+| Las diez anualidades de una patente de introducción serán equivalentes, respectivamente, a las diez últimas de la patente de invención. |  |
+| 2.2. Quinquenios.-Por quinquenios de cualquier modalidad de signos distintivos o de creaciones de forma: |  |
+| Primer quinquenio | 18,06 € |
+| Quinquenios sucesivos | 69,54 € |
+| 2.3. Demoras.-Por demoras en los pagos de anualidades o de quinquenios, recargos del 25 por 100, dentro de los tres primeros meses, y del 50 por 100, dentro de los tres siguientes, hasta el máximo de seis meses de demora. |  |
+| 2.4. Explotación y licencias.-Por tramitación de expedientes de puesta en explotación de patentes y modelos de utilidad, de prórrogas de la misma o de existencia de medios, así como por la tramitación del primero o sucesivos ofrecimientos de licencia de explotación o de solicitud de obtención de dicha licencia, en los casos previstos por la Ley | 200 |
+| 2.5. Transferencias.-Por tramitación de expedientes de inscripción de transmisiones o de cesiones o modificaciones de derechos. Por cada registro afectado | 300 |
+| Tarifa 3.ª Otros servicios |  |
+| 3.1. Certificaciones, autorizaciones e inscripciones.-Por cada certificación de una inscripción registral, por cada diligencia de autorización de copias de Memorias, planos, etc., por la inscripción de Agentes, de Pasantes-Apoderados o de Apoderados y por sellado y visado de cartas de autorización de empleados de Agentes | 14,27 € |
+| 3.2. Informes previos.-Sobre posibilidades de registro de signos distintivos | 10,46 € |
+
+Cinco. Devengo.-La obligación de contribuir nacerá en el momento de solicitarse el servicio, prestación o actividad que constituya el hecho imponible, y en los casos de las tarifas por anualidades o quinquenios el día primero que corresponda a la nueva anualidad o quinquenio a satisfacer.
+
+El pago de las tasas o exacciones podrá ser exigido en el momento de ser solicitado el servicio, prestación o actividad, si bien en el caso de que no fuese prestado surgirá la obligación de devolver lo percibido. En el supuesto de las tasas de mantenimiento de derechos, la fecha de vencimiento será:
+
+a) En el caso de anualidades de patentes y modelos de utilidad, concedidos conforme al Estatuto de la Propiedad Industrial, el último día del mes del aniversario de la fecha de concesión del registro.
+
+b) (Derogada)
+
+c) En el caso de quinquenios de modelos y dibujos industriales o artísticos, el último día del mes en que se cumpla el quinto aniversario de la fecha de concesión del registro.
+
+El pago de estas tasas de mantenimiento deberá efectuarse dentro de los tres meses anteriores a la fecha de vencimiento o en el mes posterior a dicha fecha. De no satisfacerse su importe en este plazo, podrá abonarse el mismo con un recargo del 25 por 100 dentro de los tres primeros meses y de un 50 por 100 dentro de los tres siguientes, hasta un máximo de seis meses de demora.
+
+Seis. Forma de pago y recaudación.-Las tasas y exacciones unificadas se satisfacen en la forma y condiciones que por el Ministerio de Hacienda se establezcan, conforme a las normas contenidas en la Ley de Tasas y Exacciones Parafiscales de veintiséis de diciembre de mil novecientos cincuenta y ocho y disposiciones complementarias.
+
+Siete. Destino.-El importe de lo recaudado se destinará a nutrir el presupuesto de ingresos del Registro de la Propiedad Industrial.
+
+Ocho. La fiscalización e intervención de la actividad económica y financiera del Organismo se ajustará a lo dispuesto en los capítulos VI, VII y VIII del título I de la Ley de Entidades Estatales Autónomas de veintiséis de diciembre de mil novecientos cincuenta y ocho.
+
+<!-- HISTORIAL_BOE -->
+
+## 📜 Historial de redacciones anteriores
+
+### Anterior (vigente hasta el 2003-07-09 — en vigor desde 2002-07-31 | redacción BOE-A-2001-23093 | Se derogan el apartado 4, en cuanto afecta a las marcas, nombres comerciales y rótulos de establecimiento, y el apartado 5.b) por la disposición derogatoria única.2.c) de la Ley 17/2001, de 7 de diciembre. Ref. BOE-A-2001-23093.)
+
+# Artículo undécimo.
+
+Las Tasas y Exacciones Parafiscales unificadas a que se refiere el artículo anterior tendrán las características que a continuación se indican:
+
+Uno. Organismo gestor.-Sin perjuicio de la superior gestión del Ministerio de Hacienda, la administración, liquidación y notificación de las Tasas corresponderá al Registro de la Propiedad Industrial.
+
+Dos. Hecho imponible.-Constituirá el hecho imponible de las tasas la realización de los servicios, prestaciones y actividades administrativas en materia de propiedad industrial que se indican en las tarifas de la presente Ley.
+
+Tres. Sujeto pasivo.-Será sujeto pasivo del pego de las tasas la persona física o jurídica, nacional o extranjera. que solicite alguno de los servicios, prestaciones o actividades. indicadas en el apartado anterior.
+
+Cuatro. Bases y tipos de gravamen.-Las bases y tipos de gravamen de las Tasas y Exacciones Parafiscales unificadas por servicios, prestaciones y actividades administrativas del Registro de la Propiedad Industrial serán las siguientes:
+
+|  | Pesetas |
+| --- | --- |
+| Tarifa 1.ª Adquisición y defensa de derechos |  |
+| 1.1. Solicitudes.-Por tramitación de expedientes de solicitud, inclusive su inserción en el «Boletín Oficial de la Propiedad Industrial», referidas al registro, renovación, rehabilitación o ampliación de productos, actividades o servicios, en cualquier modalidad de propiedad industrial y, en general, por la tramitación de expedientes de todas clases, siempre que no tenga señalada una tasa especial, todo ello dentro de los supuestos previstos por la Ley | 7.405 |
+| 1.2. Prioridad extranjera.-Por cada prioridad extranjera reivindicada y en cualquier modalidad de propiedad industrial | 200 |
+| 1.3. Modificaciones.-Por cualquier modificación del expediente presentado, ya sean modificaciones en las Memorias, descripciones o reivindicaciones, ya sean aportaciones posteriores de documentos, tales como autorizaciones o certificados de origen y, en general, en todos aquellos supuestos de modificación de expedientes autorizados por la Ley | 200 |
+| 1.4. Defectos formales.-Por contestación a suspensiones provocadas por defectos formales en el expediente de solicitud, transferencia, etc. | 500 |
+| 1.5. Oposiciones.-Por formulación de oposición, tanto en materia de invenciones como en materia de signos distintivos y creaciones de forma | 400 |
+| 1.6. Títulos.-Por expedición de título de concesión o su duplicado en cualquier modalidad de propiedad industrial | 500 |
+| 1.7 Registro de una marca, nombre comercial o rótulo de establecimiento: | 17.325 |
+| 1.8 Renovación de una marca, nombre comercial o rótulo de establecimiento: | 25.890 |
+| 1.9 Demoras: por demoras en los pagos de las tasas de registro o de las tasas de renovación, los recargos serán del 25 por 100, dentro de los tres primeros meses, y del 50 por 100, dentro de los tres siguientes, hasta el máximo de seis meses de demora. |  |
+| Tarifa 2.ª Mantenimiento y transmisión de derechos |  |
+| 2.1. Anualidades: |  |
+| - Patentes de invención y modelos de utilidad: Primera anualidad | 100 |
+| Cada anualidad sucesiva, hasta la quinta, inclusive, se incrementará en | 100 |
+| A partir de la quinta y hasta la décima, cada anualidad se incrementará en | 200 |
+| A partir de la undécima y hasta la decimoquinta anualidad se incrementará en | 500 |
+| A partir de la decimosexta, cada anualidad se incrementará en | 1.000 |
+| - Patentes de introducción: |  |
+| Las diez anualidades de una patente de introducción serán equivalentes, respectivamente, a las diez últimas de la patente de invención. |  |
+| 2.2. Quinquenios.-Por quinquenios de cualquier modalidad de signos distintivos o de creaciones de forma: |  |
+| Primer quiquenio | 500 |
+| Quinquenios sucesivos | 2.000 |
+| 2.3. Demoras.-Por demoras en los pagos de anualidades o de quinquenios, recargos del 25 por 100, dentro de los tres primeros meses, y del 50 por 100, dentro de los tres siguientes, hasta el máximo de seis meses de demora. |  |
+| 2.4. Explotación y licencias.-Por tramitación de expedientes de puesta en explotación de patentes y modelos de utilidad, de prórrogas de la misma o de existencia de medios, así como por la tramitación del primero o sucesivos ofrecimientos de licencia de explotación o de solicitud de obtención de dicha licencia, en Ios casos previstos por la Ley | 200 |
+| 2.5. Transferencias.-Por tramitación de expedientes de inscripción de transmisiones o de cesiones o modificaciones de derechos. Por cada registro afectado | 300 |
+| Tarifa 3.ª Otros servicios |  |
+| 3.1. Certificaciones, autorizaciones e inscripciones.-Por cada certificación de una inscripción registral, por cada diligencia de autorización de copias de Memorias, planos, etc., por la inscripción de Agentes, de Pasantes-Apoderados o de Apoderados y por sellado y visado de cartas de autorización de empleados de Agentes | 400 |
+| 3.2. Informes previos.-Sobre posibilidades de registro de signos distintivos | 250 |
+
+Cinco. Devengo.-La obligación de contribuir nacerá en el momento de solicitarse el servicio, prestación o actividad que constituya el hecho imponible, y en los casos de las tarifas por anualidades o quinquenios el día primero que corresponda a la nueva anualidad o quinquenio a satisfacer.
+
+El pago de las tasas o exacciones podrá ser exigido en el momento de ser solicitado el servicio, prestación o actividad, si bien en el caso de que no fuese prestado surgirá la obligación de devolver lo percibido. En el supuesto de las tasas de mantenimiento de derechos, la fecha de vencimiento será:
+
+a) En el caso de anualidades de patentes y modelos de utilidad, concedidos conforme al Estatuto de la Propiedad Industrial, el último día del mes del aniversario de la fecha de concesión del registro.
+
+b) (Derogada)
+
+c) En el caso de quinquenios de modelos y dibujos industriales o artísticos, el último día del mes en que se cumpla el quinto aniversario de la fecha de concesión del registro.
+
+El pago de estas tasas de mantenimiento deberá efectuarse dentro de los tres meses anteriores a la fecha de vencimiento o en el mes posterior a dicha fecha. De no satisfacerse su importe en este plazo, podrá abonarse el mismo con un recargo del 25 por 100 dentro de los tres primeros meses y de un 50 por 100 dentro de los tres siguientes, hasta un máximo de seis meses de demora.
+
+Seis. Forma de pago y recaudación.-Las tasas y exacciones unificadas se satisfacen en la forma y condiciones que por el Ministerio de Hacienda se establezcan, conforme a las normas contenidas en la Ley de Tasas y Exacciones Parafiscales de veintiséis de diciembre de mil novecientos cincuenta y ocho y disposiciones complementarias.
+
+Siete. Destino.-El importe de lo recaudado se destinará a nutrir el presupuesto de ingresos del Registro de la Propiedad Industrial.
+
+Ocho. La fiscalización e intervención de la actividad económica y financiera del Organismo se ajustará a lo dispuesto en los capítulos VI, VII y VIII del título I de la Ley de Entidades Estatales Autónomas de veintiséis de diciembre de mil novecientos cincuenta y ocho.
+
+---
+
+### Anterior (vigente hasta el 2002-07-31 — en vigor desde 2002-01-09 | redacción BOE-A-2001-24241 | Se derogan el apartado 4, en cuanto afecta a las marcas, nombres comerciales y rótulos de establecimiento, y el apartado 5.b) por la disposición derogatoria única.2.c) de la Ley 17/2001, de 7 de diciembre. Ref. BOE-A-2001-23093.)
+
+# Artículo undécimo.
+
+Las Tasas y Exacciones Parafiscales unificadas a que se refiere el artículo anterior tendrán las características que a continuación se indican:
+
+Uno. Organismo gestor.-Sin perjuicio de la superior gestión del Ministerio de Hacienda, la administración, liquidación y notificación de las Tasas corresponderá al Registro de la Propiedad Industrial.
+
+Dos. Hecho imponible.-Constituirá el hecho imponible de las tasas la realización de los servicios, prestaciones y actividades administrativas en materia de propiedad industrial que se indican en las tarifas de la presente Ley.
+
+Tres. Sujeto pasivo.-Será sujeto pasivo del pego de las tasas la persona física o jurídica, nacional o extranjera. que solicite alguno de los servicios, prestaciones o actividades. indicadas en el apartado anterior.
+
+Cuatro. Bases y tipos de gravamen.-Las bases y tipos de gravamen de las Tasas y Exacciones Parafiscales unificadas por servicios, prestaciones y actividades administrativas del Registro de la Propiedad Industrial serán las siguientes:
+
+|  | Pesetas |
+| --- | --- |
+| Tarifa 1.ª Adquisición y defensa de derechos |  |
+| 1.1. Solicitudes.-Por tramitación de expedientes de solicitud, inclusive su inserción en el «Boletín Oficial de la Propiedad Industrial», referidas al registro, renovación, rehabilitación o ampliación de productos, actividades o servicios, en cualquier modalidad de propiedad industrial y, en general, por la tramitación de expedientes de todas clases, siempre que no tenga señalada una tasa especial, todo ello dentro de los supuestos previstos por la Ley | 44,50 € |
+| 1.2. Prioridad extranjera.-Por cada prioridad extranjera reivindicada y en cualquier modalidad de propiedad industrial | 7,06 € |
+| 1.3. Modificaciones.-Por cualquier modificación del expediente presentado, ya sean modificaciones en las Memorias, descripciones o reivindicaciones, ya sean aportaciones posteriores de documentos, tales como autorizaciones o certificados de origen y, en general, en todos aquellos supuestos de modificación de expedientes autorizados por la Ley | 6,70 € |
+| 1.4. Defectos formales.-Por contestación a suspensiones provocadas por defectos formales en el expediente de solicitud, transferencia, etc. | 16,53 € |
+| 1.5. Oposiciones.-Por formulación de oposición, tanto en materia de invenciones como en materia de signos distintivos y creaciones de forma | 14,27 € |
+| 1.6. Títulos.-Por expedición de título de concesión o su duplicado en cualquier modalidad de propiedad industrial | 16,53 € |
+| 1.7 Registro de una marca, nombre comercial o rótulo de establecimiento: | 17.325 |
+| 1.8 Renovación de una marca, nombre comercial o rótulo de establecimiento: | 25.890 |
+| 1.9 Demoras: por demoras en los pagos de las tasas de registro o de las tasas de renovación, los recargos serán del 25 por 100, dentro de los tres primeros meses, y del 50 por 100, dentro de los tres siguientes, hasta el máximo de seis meses de demora. |  |
+| Tarifa 2.ª Mantenimiento y transmisión de derechos |  |
+| 2.1. Anualidades: |  |
+| - Patentes de invención y modelos de utilidad: Primera anualidad | 100 |
+| Cada anualidad sucesiva, hasta la quinta, inclusive, se incrementará en | 100 |
+| A partir de la quinta y hasta la décima, cada anualidad se incrementará en | 200 |
+| A partir de la undécima y hasta la decimoquinta anualidad se incrementará en | 500 |
+| A partir de la decimosexta, cada anualidad se incrementará en | 1.000 |
+| - Patentes de introducción: |  |
+| Las diez anualidades de una patente de introducción serán equivalentes, respectivamente, a las diez últimas de la patente de invención. |  |
+| 2.2. Quinquenios.-Por quinquenios de cualquier modalidad de signos distintivos o de creaciones de forma: |  |
+| Primer quiquenio | 18,06 € |
+| Quinquenios sucesivos | 69,54 € |
+| 2.3. Demoras.-Por demoras en los pagos de anualidades o de quinquenios, recargos del 25 por 100, dentro de los tres primeros meses, y del 50 por 100, dentro de los tres siguientes, hasta el máximo de seis meses de demora. |  |
+| 2.4. Explotación y licencias.-Por tramitación de expedientes de puesta en explotación de patentes y modelos de utilidad, de prórrogas de la misma o de existencia de medios, así como por la tramitación del primero o sucesivos ofrecimientos de licencia de explotación o de solicitud de obtención de dicha licencia, en Ios casos previstos por la Ley | 200 |
+| 2.5. Transferencias.-Por tramitación de expedientes de inscripción de transmisiones o de cesiones o modificaciones de derechos. Por cada registro afectado | 300 |
+| Tarifa 3.ª Otros servicios |  |
+| 3.1. Certificaciones, autorizaciones e inscripciones.-Por cada certificación de una inscripción registral, por cada diligencia de autorización de copias de Memorias, planos, etc., por la inscripción de Agentes, de Pasantes-Apoderados o de Apoderados y por sellado y visado de cartas de autorización de empleados de Agentes | 14,27 € |
+| 3.2. Informes previos.-Sobre posibilidades de registro de signos distintivos | 10,46 € |
+
+Cinco. Devengo.-La obligación de contribuir nacerá en el momento de solicitarse el servicio, prestación o actividad que constituya el hecho imponible, y en los casos de las tarifas por anualidades o quinquenios el día primero que corresponda a la nueva anualidad o quinquenio a satisfacer.
+
+El pago de las tasas o exacciones podrá ser exigido en el momento de ser solicitado el servicio, prestación o actividad, si bien en el caso de que no fuese prestado surgirá la obligación de devolver lo percibido. En el supuesto de las tasas de mantenimiento de derechos, la fecha de vencimiento será:
+
+a) En el caso de anualidades de patentes y modelos de utilidad, concedidos conforme al Estatuto de la Propiedad Industrial, el último día del mes del aniversario de la fecha de concesión del registro.
+
+b) (Derogada)
+
+c) En el caso de quinquenios de modelos y dibujos industriales o artísticos, el último día del mes en que se cumpla el quinto aniversario de la fecha de concesión del registro.
+
+El pago de estas tasas de mantenimiento deberá efectuarse dentro de los tres meses anteriores a la fecha de vencimiento o en el mes posterior a dicha fecha. De no satisfacerse su importe en este plazo, podrá abonarse el mismo con un recargo del 25 por 100 dentro de los tres primeros meses y de un 50 por 100 dentro de los tres siguientes, hasta un máximo de seis meses de demora.
+
+Seis. Forma de pago y recaudación.-Las tasas y exacciones unificadas se satisfacen en la forma y condiciones que por el Ministerio de Hacienda se establezcan, conforme a las normas contenidas en la Ley de Tasas y Exacciones Parafiscales de veintiséis de diciembre de mil novecientos cincuenta y ocho y disposiciones complementarias.
+
+Siete. Destino.-El importe de lo recaudado se destinará a nutrir el presupuesto de ingresos del Registro de la Propiedad Industrial.
+
+Ocho. La fiscalización e intervención de la actividad económica y financiera del Organismo se ajustará a lo dispuesto en los capítulos VI, VII y VIII del título I de la Ley de Entidades Estatales Autónomas de veintiséis de diciembre de mil novecientos cincuenta y ocho.
+
+---
+
+### Anterior (vigente hasta el 2002-01-09 — en vigor desde 2000-01-01 | redacción BOE-A-1999-24786 | Se modifica el párrafo segundo del apartado 5 por el art. 12 de la Ley 55/1999, de 29 de diciembre. Ref. BOE-A-1999-24786.)
+
+# Artículo undécimo.
+
+Las Tasas y Exacciones Parafiscales unificadas a que se refiere el artículo anterior tendrán las características que a continuación se indican:
+
+Uno. Organismo gestor.-Sin perjuicio de la superior gestión del Ministerio de Hacienda, la administración, liquidación y notificación de las Tasas corresponderá al Registro de la Propiedad Industrial.
+
+Dos. Hecho imponible.-Constituirá el hecho imponible de las tasas la realización de los servicios, prestaciones y actividades administrativas en materia de propiedad industrial que se indican en las tarifas de la presente Ley.
+
+Tres. Sujeto pasivo.-Será sujeto pasivo del pego de las tasas la persona física o jurídica, nacional o extranjera. que solicite alguno de los servicios, prestaciones o actividades. indicadas en el apartado anterior.
+
+Cuatro. Bases y tipos de gravamen.-Las bases y tipos de gravamen de las Tasas y Exacciones Parafiscales unificadas por servicios, prestaciones y actividades administrativas del Registro de la Propiedad Industrial serán las siguientes:
+
+|  | Pesetas |
+| --- | --- |
+| Tarifa 1.ª Adquisición y defensa de derechos |  |
+| 1.1. Solicitudes.-Por tramitación de expedientes de solicitud, inclusive su inserción en el «Boletín Oficial de la Propiedad Industrial», referidas al registro, renovación, rehabilitación o ampliación de productos, actividades o servicios, en cualquier modalidad de propiedad industrial y, en general, por la tramitación de expedientes de todas clases, siempre que no tenga señalada una tasa especial, todo ello dentro de los supuestos previstos por la Ley | 7.405 |
+| 1.2. Prioridad extranjera.-Por cada prioridad extranjera reivindicada y en cualquier modalidad de propiedad industrial | 200 |
+| 1.3. Modificaciones.-Por cualquier modificación del expediente presentado, ya sean modificaciones en las Memorias, descripciones o reivindicaciones, ya sean aportaciones posteriores de documentos, tales como autorizaciones o certificados de origen y, en general, en todos aquellos supuestos de modificación de expedientes autorizados por la Ley | 200 |
+| 1.4. Defectos formales.-Por contestación a suspensiones provocadas por defectos formales en el expediente de solicitud, transferencia, etc. | 500 |
+| 1.5. Oposiciones.-Por formulación de oposición, tanto en materia de invenciones como en materia de signos distintivos y creaciones de forma | 400 |
+| 1.6. Títulos.-Por expedición de título de concesión o su duplicado en cualquier modalidad de propiedad industrial | 500 |
+| 1.7 Registro de una marca, nombre comercial o rótulo de establecimiento: | 17.325 |
+| 1.8 Renovación de una marca, nombre comercial o rótulo de establecimiento: | 25.890 |
+| 1.9 Demoras: por demoras en los pagos de las tasas de registro o de las tasas de renovación, los recargos serán del 25 por 100, dentro de los tres primeros meses, y del 50 por 100, dentro de los tres siguientes, hasta el máximo de seis meses de demora. |  |
+| Tarifa 2.ª Mantenimiento y transmisión de derechos |  |
+| 2.1. Anualidades: |  |
+| - Patentes de invención y modelos de utilidad: Primera anualidad | 100 |
+| Cada anualidad sucesiva, hasta la quinta, inclusive, se incrementará en | 100 |
+| A partir de la quinta y hasta la décima, cada anualidad se incrementará en | 200 |
+| A partir de la undécima y hasta la decimoquinta anualidad se incrementará en | 500 |
+| A partir de la decimosexta, cada anualidad se incrementará en | 1.000 |
+| - Patentes de introducción: |  |
+| Las diez anualidades de una patente de introducción serán equivalentes, respectivamente, a las diez últimas de la patente de invención. |  |
+| 2.2. Quinquenios.-Por quinquenios de cualquier modalidad de signos distintivos o de creaciones de forma: |  |
+| Primer quiquenio | 500 |
+| Quinquenios sucesivos | 2.000 |
+| 2.3. Demoras.-Por demoras en los pagos de anualidades o de quinquenios, recargos del 25 por 100, dentro de los tres primeros meses, y del 50 por 100, dentro de los tres siguientes, hasta el máximo de seis meses de demora. |  |
+| 2.4. Explotación y licencias.-Por tramitación de expedientes de puesta en explotación de patentes y modelos de utilidad, de prórrogas de la misma o de existencia de medios, así como por la tramitación del primero o sucesivos ofrecimientos de licencia de explotación o de solicitud de obtención de dicha licencia, en Ios casos previstos por la Ley | 200 |
+| 2.5. Transferencias.-Por tramitación de expedientes de inscripción de transmisiones o de cesiones o modificaciones de derechos. Por cada registro afectado | 300 |
+| Tarifa 3.ª Otros servicios |  |
+| 3.1. Certificaciones, autorizaciones e inscripciones.-Por cada certificación de una inscripción registral, por cada diligencia de autorización de copias de Memorias, planos, etc., por la inscripción de Agentes, de Pasantes-Apoderados o de Apoderados y por sellado y visado de cartas de autorización de empleados de Agentes | 400 |
+| 3.2. Informes previos.-Sobre posibilidades de registro de signos distintivos | 250 |
+
+Cinco. Devengo.-La obligación de contribuir nacerá en el momento de solicitarse el servicio, prestación o actividad que constituya el hecho imponible, y en los casos de las tarifas por anualidades o quinquenios el día primero que corresponda a la nueva anualidad o quinquenio a satisfacer.
+
+El pago de las tasas o exacciones podrá ser exigido en el momento de ser solicitado el servicio, prestación o actividad, si bien en el caso de que no fuese prestado surgirá la obligación de devolver lo percibido. En el supuesto de las tasas de mantenimiento de derechos, la fecha de vencimiento será:
+
+a) En el caso de anualidades de patentes y modelos de utilidad, concedidos conforme al Estatuto de la Propiedad Industrial, el último día del mes del aniversario de la fecha de concesión del registro.
+
+b) En el caso de quinquenios de marcas, nombres comerciales y rótulos de establecimientos, concedidos conforme al Estatuto de la Propiedad Industrial y mientras no hubieran sido renovados bajo la vigencia de la Ley 32/1988, de 10 de noviembre, de marcas, el último día del mes en que se cumpla el quinto, décimo y decimoquinto aniversario de la fecha de concesión del registro.
+
+c) En el caso de quinquenios de modelos y dibujos industriales o artísticos, el último día del mes en que se cumpla el quinto aniversario de la fecha de concesión del registro.
+
+El pago de estas tasas de mantenimiento deberá efectuarse dentro de los tres meses anteriores a la fecha de vencimiento o en el mes posterior a dicha fecha. De no satisfacerse su importe en este plazo, podrá abonarse el mismo con un recargo del 25 por 100 dentro de los tres primeros meses y de un 50 por 100 dentro de los tres siguientes, hasta un máximo de seis meses de demora.
+
+Seis. Forma de pago y recaudación.-Las tasas y exacciones unificadas se satisfacen en la forma y condiciones que por el Ministerio de Hacienda se establezcan, conforme a las normas contenidas en la Ley de Tasas y Exacciones Parafiscales de veintiséis de diciembre de mil novecientos cincuenta y ocho y disposiciones complementarias.
+
+Siete. Destino.-El importe de lo recaudado se destinará a nutrir el presupuesto de ingresos del Registro de la Propiedad Industrial.
+
+Ocho. La fiscalización e intervención de la actividad económica y financiera del Organismo se ajustará a lo dispuesto en los capítulos VI, VII y VIII del título I de la Ley de Entidades Estatales Autónomas de veintiséis de diciembre de mil novecientos cincuenta y ocho.
+
+---
+
+### Anterior (vigente hasta el 2000-01-01 — en vigor desde 1999-05-06 | redacción BOE-A-1999-10035 | Se añaden los epígrafes 1.7, 1.8 y 1.9 del apartado 4 por la disposición adicional 6 de la Ley 14/1999 de 4 de mayo. Ref. BOE-A-1999-10035.)
+
+# Artículo undécimo.
+
+Las Tasas y Exacciones Parafiscales unificadas a que se refiere el artículo anterior tendrán las características que a continuación se indican:
+
+Uno. Organismo gestor.-Sin perjuicio de la superior gestión del Ministerio de Hacienda, la administración, liquidación y notificación de las Tasas corresponderá al Registro de la Propiedad Industrial.
+
+Dos. Hecho imponible.-Constituirá el hecho imponible de las tasas la realización de los servicios, prestaciones y actividades administrativas en materia de propiedad industrial que se indican en las tarifas de la presente Ley.
+
+Tres. Sujeto pasivo.-Será sujeto pasivo del pego de las tasas la persona física o jurídica, nacional o extranjera. que solicite alguno de los servicios, prestaciones o actividades. indicadas en el apartado anterior.
+
+Cuatro. Bases y tipos de gravamen.-Las bases y tipos de gravamen de las Tasas y Exacciones Parafiscales unificadas por servicios, prestaciones y actividades administrativas del Registro de la Propiedad Industrial serán las siguientes:
+
+|  | Pesetas |
+| --- | --- |
+| Tarifa 1.ª Adquisición y defensa de derechos |  |
+| 1.1. Solicitudes.-Por tramitación de expedientes de solicitud, inclusive su inserción en el «Boletín Oficial de la Propiedad Industrial», referidas al registro, renovación, rehabilitación o ampliación de productos, actividades o servicios, en cualquier modalidad de propiedad industrial y, en general, por la tramitación de expedientes de todas clases, siempre que no tenga señalada una tasa especial, todo ello dentro de los supuestos previstos por la Ley | 7.405 |
+| 1.2. Prioridad extranjera.-Por cada prioridad extranjera reivindicada y en cualquier modalidad de propiedad industrial | 200 |
+| 1.3. Modificaciones.-Por cualquier modificación del expediente presentado, ya sean modificaciones en las Memorias, descripciones o reivindicaciones, ya sean aportaciones posteriores de documentos, tales como autorizaciones o certificados de origen y, en general, en todos aquellos supuestos de modificación de expedientes autorizados por la Ley | 200 |
+| 1.4. Defectos formales.-Por contestación a suspensiones provocadas por defectos formales en el expediente de solicitud, transferencia, etc. | 500 |
+| 1.5. Oposiciones.-Por formulación de oposición, tanto en materia de invenciones como en materia de signos distintivos y creaciones de forma | 400 |
+| 1.6. Títulos.-Por expedición de título de concesión o su duplicado en cualquier modalidad de propiedad industrial | 500 |
+| 1.7 Registro de una marca, nombre comercial o rótulo de establecimiento: | 17.325 |
+| 1.8 Renovación de una marca, nombre comercial o rótulo de establecimiento: | 25.890 |
+| 1.9 Demoras: por demoras en los pagos de las tasas de registro o de las tasas de renovación, los recargos serán del 25 por 100, dentro de los tres primeros meses, y del 50 por 100, dentro de los tres siguientes, hasta el máximo de seis meses de demora. |  |
+| Tarifa 2.ª Mantenimiento y transmisión de derechos |  |
+| 2.1. Anualidades: |  |
+| - Patentes de invención y modelos de utilidad: Primera anualidad | 100 |
+| Cada anualidad sucesiva, hasta la quinta, inclusive, se incrementará en | 100 |
+| A partir de la quinta y hasta la décima, cada anualidad se incrementará en | 200 |
+| A partir de la undécima y hasta la decimoquinta anualidad se incrementará en | 500 |
+| A partir de la decimosexta, cada anualidad se incrementará en | 1.000 |
+| - Patentes de introducción: |  |
+| Las diez anualidades de una patente de introducción serán equivalentes, respectivamente, a las diez últimas de la patente de invención. |  |
+| 2.2. Quinquenios.-Por quinquenios de cualquier modalidad de signos distintivos o de creaciones de forma: |  |
+| Primer quiquenio | 500 |
+| Quinquenios sucesivos | 2.000 |
+| 2.3. Demoras.-Por demoras en los pagos de anualidades o de quinquenios, recargos del 25 por 100, dentro de los tres primeros meses, y del 50 por 100, dentro de los tres siguientes, hasta el máximo de seis meses de demora. |  |
+| 2.4. Explotación y licencias.-Por tramitación de expedientes de puesta en explotación de patentes y modelos de utilidad, de prórrogas de la misma o de existencia de medios, así como por la tramitación del primero o sucesivos ofrecimientos de licencia de explotación o de solicitud de obtención de dicha licencia, en Ios casos previstos por la Ley | 200 |
+| 2.5. Transferencias.-Por tramitación de expedientes de inscripción de transmisiones o de cesiones o modificaciones de derechos. Por cada registro afectado | 300 |
+| Tarifa 3.ª Otros servicios |  |
+| 3.1. Certificaciones, autorizaciones e inscripciones.-Por cada certificación de una inscripción registral, por cada diligencia de autorización de copias de Memorias, planos, etc., por la inscripción de Agentes, de Pasantes-Apoderados o de Apoderados y por sellado y visado de cartas de autorización de empleados de Agentes | 400 |
+| 3.2. Informes previos.-Sobre posibilidades de registro de signos distintivos | 250 |
+
+Cinco. Devengo.-La obligación de contribuir nacerá en el momento de solicitarse el servicio, prestación o actividad que constituya el hecho imponible, y en los casos de las tarifas por anualidades o quinquenios el día primero que corresponda a la nueva anualidad o quinquenio a satisfacer.
+
+El pago de las tasas o exacciones podrá ser exigido en el momento de ser solicitado el servicio, prestación o actividad, si bien en el caso de que no fuese prestado surgirá la obligación de devolver lo percibido. En el supuesto de las anualidades o quinquenios el pago será exigido dentro de los quince días primeros de la anualidad o quinquenio y en el caso de no ser satisfecho en tal plazo, se aplicarán las demoras consignadas en el número dos, punto tres, de la tarifa segunda.
+
+Seis. Forma de pago y recaudación.-Las tasas y exacciones unificadas se satisfacen en la forma y condiciones que por el Ministerio de Hacienda se establezcan, conforme a las normas contenidas en la Ley de Tasas y Exacciones Parafiscales de veintiséis de diciembre de mil novecientos cincuenta y ocho y disposiciones complementarias.
+
+Siete. Destino.-El importe de lo recaudado se destinará a nutrir el presupuesto de ingresos del Registro de la Propiedad Industrial.
+
+Ocho. La fiscalización e intervención de la actividad económica y financiera del Organismo se ajustará a lo dispuesto en los capítulos VI, VII y VIII del título I de la Ley de Entidades Estatales Autónomas de veintiséis de diciembre de mil novecientos cincuenta y ocho.
+
+---
+
+### Anterior (vigente hasta el 1999-05-06 — en vigor desde 1997-01-01 | redacción BOE-A-1996-29117 | Se modifica el epígrafe 1.1 del apartado 4 por el art. 25.1 de la Ley 13/1996, de 30 de diciembre. Ref. BOE-A-1996-29117.)
+
+# Artículo undécimo.
+
+Las Tasas y Exacciones Parafiscales unificadas a que se refiere el artículo anterior tendrán las características que a continuación se indican:
+
+Uno. Organismo gestor.-Sin perjuicio de la superior gestión del Ministerio de Hacienda, la administración, liquidación y notificación de las Tasas corresponderá al Registro de la Propiedad Industrial.
+
+Dos. Hecho imponible.-Constituirá el hecho imponible de las tasas la realización de los servicios, prestaciones y actividades administrativas en materia de propiedad industrial que se indican en las tarifas de la presente Ley.
+
+Tres. Sujeto pasivo.-Será sujeto pasivo del pego de las tasas la persona física o jurídica, nacional o extranjera. que solicite alguno de los servicios, prestaciones o actividades. indicadas en el apartado anterior.
+
+Cuatro. Bases y tipos de gravamen.-Las bases y tipos de gravamen de las Tasas y Exacciones Parafiscales unificadas por servicios, prestaciones y actividades administrativas del Registro de la Propiedad Industrial serán las siguientes:
+
+|  | Pesetas |
+| --- | --- |
+| Tarifa 1.ª Adquisición y defensa de derechos |  |
+| 1.1. Solicitudes.-Por tramitación de expedientes de solicitud, inclusive su inserción en el «Boletín Oficial de la Propiedad Industrial», referidas al registro, renovación, rehabilitación o ampliación de productos, actividades o servicios, en cualquier modalidad de propiedad industrial y, en general, por la tramitación de expedientes de todas clases, siempre que no tenga señalada una tasa especial, todo ello dentro de los supuestos previstos por la Ley | 7.405 |
+| 1.2. Prioridad extranjera.-Por cada prioridad extranjera reivindicada y en cualquier modalidad de propiedad industrial | 200 |
+| 1.3. Modificaciones.-Por cualquier modificación del expediente presentado, ya sean modificaciones en las Memorias, descripciones o reivindicaciones, ya sean aportaciones posteriores de documentos, tales como autorizaciones o certificados de origen y, en general, en todos aquellos supuestos de modificación de expedientes autorizados por la Ley | 200 |
+| 1.4. Defectos formales.-Por contestación a suspensiones provocadas por defectos formales en el expediente de solicitud, transferencia, etc. | 500 |
+| 1.5. Oposiciones.-Por formulación de oposición, tanto en materia de invenciones como en materia de signos distintivos y creaciones de forma | 400 |
+| 1.6. Títulos.-Por expedición de título de concesión o su duplicado en cualquier modalidad de propiedad industrial | 500 |
+| Tarifa 2.ª Mantenimiento y transmisión de derechos |  |
+| 2.1. Anualidades: |  |
+| - Patentes de invención y modelos de utilidad: Primera anualidad | 100 |
+| Cada anualidad sucesiva, hasta la quinta, inclusive, se incrementará en | 100 |
+| A partir de la quinta y hasta la décima, cada anualidad se incrementará en | 200 |
+| A partir de la undécima y hasta la decimoquinta anualidad se incrementará en | 500 |
+| A partir de la decimosexta, cada anualidad se incrementará en | 1.000 |
+| - Patentes de introducción: |  |
+| Las diez anualidades de una patente de introducción serán equivalentes, respectivamente, a las diez últimas de la patente de invención. |  |
+| 2.2. Quinquenios.-Por quinquenios de cualquier modalidad de signos distintivos o de creaciones de forma: |  |
+| Primer quiquenio | 500 |
+| Quinquenios sucesivos | 2.000 |
+| 2.3. Demoras.-Por demoras en los pagos de anualidades o de quinquenios, recargos del 25 por 100, dentro de los tres primeros meses, y del 50 por 100, dentro de los tres siguientes, hasta el máximo de seis meses de demora. |  |
+| 2.4. Explotación y licencias.-Por tramitación de expedientes de puesta en explotación de patentes y modelos de utilidad, de prórrogas de la misma o de existencia de medios, así como por la tramitación del primero o sucesivos ofrecimientos de licencia de explotación o de solicitud de obtención de dicha licencia, en Ios casos previstos por la Ley | 200 |
+| 2.5. Transferencias.-Por tramitación de expedientes de inscripción de transmisiones o de cesiones o modificaciones de derechos. Por cada registro afectado | 300 |
+| Tarifa 3.ª Otros servicios |  |
+| 3.1. Certificaciones, autorizaciones e inscripciones.-Por cada certificación de una inscripción registral, por cada diligencia de autorización de copias de Memorias, planos, etc., por la inscripción de Agentes, de Pasantes-Apoderados o de Apoderados y por sellado y visado de cartas de autorización de empleados de Agentes | 400 |
+| 3.2. Informes previos.-Sobre posibilidades de registro de signos distintivos | 250 |
+
+Cinco. Devengo.-La obligación de contribuir nacerá en el momento de solicitarse el servicio, prestación o actividad que constituya el hecho imponible, y en los casos de las tarifas por anualidades o quinquenios el día primero que corresponda a la nueva anualidad o quinquenio a satisfacer.
+
+El pago de las tasas o exacciones podrá ser exigido en el momento de ser solicitado el servicio, prestación o actividad, si bien en el caso de que no fuese prestado surgirá la obligación de devolver lo percibido. En el supuesto de las anualidades o quinquenios el pago será exigido dentro de los quince días primeros de la anualidad o quinquenio y en el caso de no ser satisfecho en tal plazo, se aplicarán las demoras consignadas en el número dos, punto tres, de la tarifa segunda.
+
+Seis. Forma de pago y recaudación.-Las tasas y exacciones unificadas se satisfacen en la forma y condiciones que por el Ministerio de Hacienda se establezcan, conforme a las normas contenidas en la Ley de Tasas y Exacciones Parafiscales de veintiséis de diciembre de mil novecientos cincuenta y ocho y disposiciones complementarias.
+
+Siete. Destino.-El importe de lo recaudado se destinará a nutrir el presupuesto de ingresos del Registro de la Propiedad Industrial.
+
+Ocho. La fiscalización e intervención de la actividad económica y financiera del Organismo se ajustará a lo dispuesto en los capítulos VI, VII y VIII del título I de la Ley de Entidades Estatales Autónomas de veintiséis de diciembre de mil novecientos cincuenta y ocho.
+
+---
+
+### Anterior (vigente hasta el 1997-01-01 — en vigor desde 1975-05-06 | redacción BOE-A-1975-9248)
+
+# Artículo undécimo.
+
+Las Tasas y Exacciones Parafiscales unificadas a que se refiere el artículo anterior tendrán las características que a continuación se indican:
+
+Uno. Organismo gestor.—Sin perjuicio de la superior gestión del Ministerio de Hacienda, la administración, liquidación y notificación de las Tasas corresponderá al Registro de la Propiedad Industrial.
+
+Dos. Hecho imponible.—Constituirá el hecho imponible de las tasas la realización de los servicios, prestaciones y actividades administrativas en materia de propiedad industrial que se indican en las tarifas de la presente Ley.
+
+Tres. Sujeto pasivo.—Será sujeto pasivo del pego de las tasas la persona física o jurídica, nacional o extranjera. que solicite alguno de los servicios, prestaciones o actividades. indicadas en el apartado anterior.
+
+Cuatro. Bases y tipos de gravamen.—Las bases y tipos de gravamen de las Tasas y Exacciones Parafiscales unificadas por servicios, prestaciones y actividades administrativas del Registro de la Propiedad Industrial serán las siguientes:
+
+|  | Pesetas |
+| --- | --- |
+| Tarifa 1.ª Adquisición y defensa de derechos |  |
+| 1.1. Solicitudes.—Por tramitación de expedientes de solicitud de registro, renovación, rehabilitación o ampliación de productos, actividades o servicios, en cualquier modalidad de propiedad industrial y en general, por la tramitación de expedientes de todas clases, siempre que no tenga señalada una tasa especial, todo ello dentro de los supuestos previstos por la Ley | 1.000 |
+| 1.2. Prioridad extranjera.—Por cada prioridad extranjera reivindicada y en cualquier modalidad de propiedad industrial | 200 |
+| 1.3. Modificaciones.—Por cualquier modificación del expediente presentado, ya sean modificaciones en las Memorias, descripciones o reivindicaciones, ya sean aportaciones posteriores de documentos, tales como autorizaciones o certificados de origen y, en general, en todos aquellos supuestos de modificación de expedientes autorizados por la Ley | 200 |
+| 1.4. Defectos formales.—Por contestación a suspensiones provocadas por defectos formales en el expediente de solicitud, transferencia, etc. | 500 |
+| 1.5. Oposiciones.—Por formulación de oposición, tanto en materia de invenciones como en materia de signos distintivos y creaciones de forma | 400 |
+| 1.6. Títulos.—Por expedición de título de concesión o su duplicado en cualquier modalidad de propiedad industrial | 500 |
+| Tarifa 2.ª Mantenimiento y transmisión de derechos |  |
+| 2.1. Anualidades: |  |
+| — Patentes de invención y modelos de utilidad: Primera anualidad | 100 |
+| Cada anualidad sucesiva, hasta la quinta, inclusive, se incrementará en | 100 |
+| A partir de la quinta y hasta la décima, cada anualidad se incrementará en | 200 |
+| A partir de la undécima y hasta la decimoquinta anualidad se incrementará en | 500 |
+| A partir de la decimosexta, cada anualidad se incrementará en | 1.000 |
+| — Patentes de introducción: |  |
+| Las diez anualidades de una patente de introducción serán equivalentes, respectivamente, a las diez últimas de la patente de invención. |  |
+| 2.2. Quinquenios.—Por quinquenios de cualquier modalidad de signos distintivos o de creaciones de forma: |  |
+| Primer quiquenio | 500 |
+| Quinquenios sucesivos | 2.000 |
+| 2.3. Demoras.—Por demoras en los pagos de anualidades o de quinquenios, recargos del 25 por 100, dentro de los tres primeros meses, y del 50 por 100, dentro de los tres siguientes, hasta el máximo de seis meses de demora. |  |
+| 2.4. Explotación y licencias.—Por tramitación de expedientes de puesta en explotación de patentes y modelos de utilidad, de prórrogas de la misma o de existencia de medios, así como por la tramitación del primero o sucesivos ofrecimientos de licencia de explotación o de solicitud de obtención de dicha licencia, en Ios casos previstos por la Ley | 200 |
+| 2.5. Transferencias.—Por tramitación de expedientes de inscripción de transmisiones o de cesiones o modificaciones de derechos. Por cada registro afectado | 300 |
+| Tarifa 3.ª Otros servicios |  |
+| 3.1. Certificaciones, autorizaciones e inscripciones.—Por cada certificación de una inscripción registral, por cada diligencia de autorización de copias de Memorias, planos, etc., por la inscripción de Agentes, de Pasantes-Apoderados o de Apoderados y por sellado y visado de cartas de autorización de empleados de Agentes | 400 |
+| 3.2. Informes previos.—Sobre posibilidades de registro de signos distintivos | 250 |
+
+Cinco. Devengo.—La obligación de contribuir nacerá en el momento de solicitarse el servicio, prestación o actividad que constituya el hecho imponible, y en los casos de las tarifas por anualidades o quinquenios el día primero que corresponda a la nueva anualidad o quinquenio a satisfacer.
+
+El pago de las tasas o exacciones podrá ser exigido en el momento de ser solicitado el servicio, prestación o actividad, si bien en el caso de que no fuese prestado surgirá la obligación de devolver lo percibido. En el supuesto de las anualidades o quinquenios el pago será exigido dentro de los quince días primeros de la anualidad o quinquenio y en el caso de no ser satisfecho en tal plazo, se aplicarán las demoras consignadas en el número dos, punto tres, de la tarifa segunda.
+
+Seis. Forma de pago y recaudación.—Las tasas y exacciones unificadas se satisfacen en la forma y condiciones que por el Ministerio de Hacienda se establezcan, conforme a las normas contenidas en la Ley de Tasas y Exacciones Parafiscales de veintiséis de diciembre de mil novecientos cincuenta y ocho y disposiciones complementarias.
+
+Siete. Destino.—El importe de lo recaudado se destinará a nutrir el presupuesto de ingresos del Registro de la Propiedad Industrial.
+
+Ocho. La fiscalización e intervención de la actividad económica y financiera del Organismo se ajustará a lo dispuesto en los capítulos VI, VII y VIII del título I de la Ley de Entidades Estatales Autónomas de veintiséis de diciembre de mil novecientos cincuenta y ocho.
+
+<!-- ART:articulo-duodecimo -->
+# Artículo duodécimo.
+
+Las tarifas de las cantidades a percibir en concepto de precios por la suscripción, inserción y venta del «Boletín Oficial de la Propiedad Industrial», fotocopias, servicios de información documental y publicaciones en general a cargo del Organismo, se establecerán con arreglo a lo dispuesto en el artículo once de la Ley de Régimen Jurídico de Entidades Estatales Autónomas de veintiséis de diciembre de mil novecientos cincuenta y ocho.
