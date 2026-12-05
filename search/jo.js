@@ -2537,6 +2537,18 @@ window.BOE_SEARCH_SHARDS["jo"] = {
       "title8",
       "art-120",
       "Artículo 120. Bases y tipos de cotización a la Segurida"
+    ],
+    [
+      "BOE-A-2015-14283",
+      "title3",
+      "art-17",
+      "Artículo 17. Criterios de evaluación."
+    ],
+    [
+      "BOE-A-2019-11398",
+      "title5",
+      "art-42",
+      "Artículo 42. Comisiones de servicio que no llevan consi"
     ]
   ],
   "joven": [
@@ -2935,6 +2947,42 @@ window.BOE_SEARCH_SHARDS["jo"] = {
       "title4",
       "art-11",
       "Artículo 11. Otros umbrales indicativos."
+    ],
+    [
+      "BOE-A-2003-21616",
+      "title7",
+      "art-22",
+      "Artículo 22. Enajenación de la finca arrendada. Derecho"
+    ],
+    [
+      "BOE-A-2003-21616",
+      "title8",
+      "art-24",
+      "Artículo 24. Terminación del arrendamiento."
+    ],
+    [
+      "BOE-A-2025-1560",
+      "title2",
+      "art-7",
+      "Artículo 7. Cuantía de las ayudas y descuentos aplicabl"
+    ],
+    [
+      "BOE-A-2025-1560",
+      "title2",
+      "art-25",
+      "Artículo 25. Criterios objetivos para la concesión de l"
+    ],
+    [
+      "BOE-A-2019-6607",
+      "title3",
+      "art-31",
+      "Artículo 31. Límite y cuantía de las ayudas."
+    ],
+    [
+      "BOE-A-2019-6607",
+      "title3",
+      "art-38",
+      "Artículo 38. Cuantía de las ayudas."
     ]
   ],
   "joyas": [
@@ -2979,6 +3027,12 @@ window.BOE_SEARCH_SHARDS["jo"] = {
       "title1",
       "art-1",
       "Artículo 1. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-1991-14392",
+      "title4",
+      "art-18",
+      "Artículo 18. Joyas, pieles de carácter suntuario y vehí"
     ]
   ],
   "joyeria": [

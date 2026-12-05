@@ -187,6 +187,18 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title2",
       "art-8",
       "Artículo 8. Denegación de las solicitudes de autorizaci"
+    ],
+    [
+      "BOE-A-1960-10905",
+      "title9",
+      "articulo-cincuenta-y-uno-bis-integracion-en-el-planeamiento-",
+      "Artículo cincuenta y uno bis. Integración en el planeam"
+    ],
+    [
+      "BOE-A-1960-10905",
+      "title9",
+      "articulo-cincuenta-y-cuatro-bis-control-de-actuaciones-en-zo",
+      "Artículo cincuenta y cuatro bis. Control de actuaciones"
     ]
   ],
   "vulnerar": [
@@ -321,6 +333,18 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title19",
       "art-197",
       "Artículo 197."
+    ],
+    [
+      "BOE-A-2015-3439",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2023-4513",
+      "title9",
+      "art-63",
+      "Artículo 63. Infracciones."
     ]
   ],
   "vulnerado": [
@@ -601,6 +625,18 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title5",
       "art-107",
       "Artículo 107."
+    ],
+    [
+      "BOE-A-2019-11398",
+      "title8",
+      "art-61",
+      "Artículo 61. Circunstancias que provocan el cese en el "
+    ],
+    [
+      "BOE-A-2019-16636",
+      "title1",
+      "art-13",
+      "Artículo 13. Puntos de entrada nacionales."
     ]
   ],
   "vulnera": [
@@ -1223,6 +1259,36 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title2",
       "art-7",
       "Artículo 7. Modificaciones de la Ley 32/2003, de 3 de n"
+    ],
+    [
+      "BOE-A-2020-6838",
+      "title3",
+      "art-15",
+      "Artículo 15. Agente gestor de la cobertura de riesgos p"
+    ],
+    [
+      "BOE-A-2013-8554",
+      "title5",
+      "art-22",
+      "Artículo 22. Principios generales."
+    ],
+    [
+      "BOE-A-2023-4513",
+      "title7",
+      "art-38",
+      "Artículo 38. Medidas de protección frente a represalias"
+    ],
+    [
+      "BOE-A-1960-10905",
+      "title9",
+      "articulo-cincuenta-y-tres-bis-vigilancia-y-medidas-de-ejecuc",
+      "Artículo cincuenta y tres bis. Vigilancia y medidas de "
+    ],
+    [
+      "BOE-A-1995-26716",
+      "title2",
+      "art-50",
+      "Artículo 50. Administración."
     ]
   ],
   "vulneraciones": [
@@ -2519,6 +2585,66 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title10",
       "art-42",
       "Artículo 42. Idioma de las comunicaciones tierra-aire."
+    ],
+    [
+      "BOE-A-2015-2670",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2015-2670",
+      "title3",
+      "art-9",
+      "Artículo 9. Habilitaciones."
+    ],
+    [
+      "BOE-A-2022-16402",
+      "title2",
+      "art-4",
+      "Artículo 4. Operación de ultraligeros."
+    ],
+    [
+      "BOE-A-2022-16402",
+      "title3",
+      "art-7",
+      "Artículo 7. Funciones del jefe de instrucción."
+    ],
+    [
+      "BOE-A-2022-16402",
+      "title3",
+      "art-8",
+      "Artículo 8. Otras obligaciones de las escuelas de vuelo"
+    ],
+    [
+      "BOE-A-2022-16402",
+      "title3",
+      "art-9",
+      "Artículo 9. Vuelos de introducción."
+    ],
+    [
+      "BOE-A-1960-10905",
+      "title11",
+      "articulo-sesenta-y-siete",
+      "Artículo sesenta y siete."
+    ],
+    [
+      "BOE-A-1960-10905",
+      "title11",
+      "articulo-sesenta-y-nueve",
+      "Artículo sesenta y nueve."
+    ],
+    [
+      "BOE-A-1960-10905",
+      "title11",
+      "articulo-setenta",
+      "Artículo setenta."
+    ],
+    [
+      "BOE-A-1960-10905",
+      "title17",
+      "articulo-ciento-cuarenta-y-cinco",
+      "Artículo ciento cuarenta y cinco."
     ]
   ],
   "vuelo": [
@@ -3175,6 +3301,252 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title3",
       "art-6",
       "Artículo 6. Contenido de la factura."
+    ],
+    [
+      "BOE-A-2020-15394",
+      "title3",
+      "art-13",
+      "Artículo 13. Militares de complemento."
+    ],
+    [
+      "BOE-A-2015-2670",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2015-2670",
+      "title1",
+      "art-3",
+      "Artículo 3. Competencias."
+    ],
+    [
+      "BOE-A-2015-2670",
+      "title2",
+      "art-4",
+      "Artículo 4. Alumno piloto."
+    ],
+    [
+      "BOE-A-2015-2670",
+      "title2",
+      "art-5",
+      "Artículo 5. Instrucción."
+    ],
+    [
+      "BOE-A-2015-2670",
+      "title2",
+      "art-6",
+      "Artículo 6. Exámenes."
+    ],
+    [
+      "BOE-A-2015-2670",
+      "title2",
+      "art-7",
+      "Artículo 7. Examinador."
+    ],
+    [
+      "BOE-A-2015-2670",
+      "title3",
+      "art-8",
+      "Artículo 8. Licencia de piloto de ultraligero."
+    ],
+    [
+      "BOE-A-2015-2670",
+      "title3",
+      "art-9",
+      "Artículo 9. Habilitaciones."
+    ],
+    [
+      "BOE-A-2015-2670",
+      "title3",
+      "art-10",
+      "Artículo 10. Habilitación Multiejes de ala fija (MAF), "
+    ],
+    [
+      "BOE-A-2015-2670",
+      "title3",
+      "art-11",
+      "Artículo 11. Habilitación de instructor de ultraligero "
+    ],
+    [
+      "BOE-A-2015-2670",
+      "title3",
+      "art-12",
+      "Artículo 12. Habilitación de radiofonista (RTC)."
+    ],
+    [
+      "BOE-A-2015-2670",
+      "title3",
+      "art-13",
+      "Artículo 13. Convalidaciones."
+    ],
+    [
+      "BOE-A-2015-2670",
+      "title4",
+      "art-14",
+      "Artículo 14. Procedimiento."
+    ],
+    [
+      "BOE-A-2022-16402",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2022-16402",
+      "title2",
+      "art-4",
+      "Artículo 4. Operación de ultraligeros."
+    ],
+    [
+      "BOE-A-2022-16402",
+      "title3",
+      "art-5",
+      "Artículo 5. Autorización de las escuelas de vuelo."
+    ],
+    [
+      "BOE-A-2022-16402",
+      "title3",
+      "art-7",
+      "Artículo 7. Funciones del jefe de instrucción."
+    ],
+    [
+      "BOE-A-2022-16402",
+      "title3",
+      "art-8",
+      "Artículo 8. Otras obligaciones de las escuelas de vuelo"
+    ],
+    [
+      "BOE-A-2022-16402",
+      "title3",
+      "art-9",
+      "Artículo 9. Vuelos de introducción."
+    ],
+    [
+      "BOE-A-1960-10905",
+      "title4",
+      "articulo-veinte",
+      "Artículo veinte."
+    ],
+    [
+      "BOE-A-1960-10905",
+      "title4",
+      "articulo-veintiseis",
+      "Artículo veintiséis."
+    ],
+    [
+      "BOE-A-1960-10905",
+      "title6",
+      "articulo-treinta-y-cuatro",
+      "Artículo treinta y cuatro."
+    ],
+    [
+      "BOE-A-1960-10905",
+      "title6",
+      "articulo-treinta-y-seis",
+      "Artículo treinta y seis."
+    ],
+    [
+      "BOE-A-1960-10905",
+      "title8",
+      "articulo-cincuenta",
+      "Artículo cincuenta."
+    ],
+    [
+      "BOE-A-1960-10905",
+      "title10",
+      "articulo-cincuenta-y-cinco",
+      "Artículo cincuenta y cinco."
+    ],
+    [
+      "BOE-A-1960-10905",
+      "title10",
+      "articulo-cincuenta-y-seis",
+      "Artículo cincuenta y seis."
+    ],
+    [
+      "BOE-A-1960-10905",
+      "title10",
+      "articulo-cincuenta-y-ocho",
+      "Artículo cincuenta y ocho."
+    ],
+    [
+      "BOE-A-1960-10905",
+      "title10",
+      "articulo-cincuenta-y-nueve",
+      "Artículo cincuenta y nueve."
+    ],
+    [
+      "BOE-A-1960-10905",
+      "title10",
+      "articulo-sesenta",
+      "Artículo sesenta."
+    ],
+    [
+      "BOE-A-1960-10905",
+      "title10",
+      "articulo-sesenta-y-seis",
+      "Artículo sesenta y seis."
+    ],
+    [
+      "BOE-A-1960-10905",
+      "title11",
+      "articulo-sesenta-y-siete",
+      "Artículo sesenta y siete."
+    ],
+    [
+      "BOE-A-1960-10905",
+      "title12",
+      "articulo-ciento-seis",
+      "Artículo ciento seis."
+    ],
+    [
+      "BOE-A-1960-10905",
+      "title13",
+      "articulo-ciento-diecinueve",
+      "Artículo ciento diecinueve."
+    ],
+    [
+      "BOE-A-1960-10905",
+      "title14",
+      "articulo-ciento-veintiseis",
+      "Artículo ciento veintiséis."
+    ],
+    [
+      "BOE-A-1960-10905",
+      "title17",
+      "articulo-ciento-cuarenta-y-dos",
+      "Artículo ciento cuarenta y dos."
+    ],
+    [
+      "BOE-A-1960-10905",
+      "title17",
+      "articulo-ciento-cuarenta-y-cuatro",
+      "Artículo ciento cuarenta y cuatro."
+    ],
+    [
+      "BOE-A-1960-10905",
+      "title17",
+      "articulo-ciento-cuarenta-y-cinco",
+      "Artículo ciento cuarenta y cinco."
+    ],
+    [
+      "BOE-A-1960-10905",
+      "title17",
+      "articulo-ciento-cuarenta-y-seis",
+      "Artículo ciento cuarenta y seis."
+    ],
+    [
+      "BOE-A-1960-10905",
+      "title17",
+      "articulo-ciento-cuarenta-y-siete",
+      "Artículo ciento cuarenta y siete."
+    ],
+    [
+      "BOE-A-1960-10905",
+      "title18",
+      "articulo-ciento-cincuenta-y-uno",
+      "Artículo ciento cincuenta y uno."
     ]
   ],
   "vulneran": [
@@ -3207,6 +3579,12 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title2",
       "art-4",
       "Artículo 4. Modificaciones de la Ley 34/2002, de 11 de "
+    ],
+    [
+      "BOE-A-2019-2557",
+      "title2",
+      "art-7",
+      "Artículo 7. Emisión del informe de compatibilidad."
     ]
   ],
   "vuelta": [
@@ -3473,6 +3851,36 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title7",
       "art-104",
       "Artículo 104. Subvenciones a las Entidades locales por "
+    ],
+    [
+      "BOE-A-2025-1560",
+      "title2",
+      "art-5",
+      "Artículo 5. Beneficiarios."
+    ],
+    [
+      "BOE-A-2025-1560",
+      "title2",
+      "art-6",
+      "Artículo 6. Objeto de las ayudas."
+    ],
+    [
+      "BOE-A-2025-1560",
+      "title2",
+      "art-7",
+      "Artículo 7. Cuantía de las ayudas y descuentos aplicabl"
+    ],
+    [
+      "BOE-A-2025-1560",
+      "title2",
+      "art-20",
+      "Artículo 20. Reducción del precio de abonos y títulos m"
+    ],
+    [
+      "BOE-A-2025-1560",
+      "title2",
+      "art-62",
+      "Artículo 62. Cuantía del anticipo de las ayudas a perci"
     ]
   ],
   "vulnerabilidad": [
@@ -4565,6 +4973,12 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title26",
       "art-318-bis",
       "Artículo 318 bis."
+    ],
+    [
+      "BOE-A-2015-3439",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "vuelvan": [
@@ -4701,6 +5115,12 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title3",
       "art-40",
       "Artículo 40."
+    ],
+    [
+      "BOE-A-1960-10905",
+      "title1",
+      "articulo-sexto",
+      "Artículo sexto."
     ]
   ],
   "vulnerable": [
@@ -5105,6 +5525,36 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title28",
       "art-340-bis",
       "Artículo 340 bis."
+    ],
+    [
+      "BOE-A-2018-13593",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación de la Ley 24/2013, de 26 de di"
+    ],
+    [
+      "BOE-A-2018-13593",
+      "title1",
+      "art-3",
+      "Artículo 3. Modificación del Real Decreto 897/2017, de "
+    ],
+    [
+      "BOE-A-2018-13593",
+      "title1",
+      "art-4",
+      "Artículo 4. Modificación de la Orden ETU/943/2017, de 6"
+    ],
+    [
+      "BOE-A-2025-1560",
+      "title4",
+      "art-82",
+      "Artículo 82. Descuentos en el año 2025 a consumidores d"
+    ],
+    [
+      "BOE-A-2015-3439",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "vui": [
@@ -5331,6 +5781,12 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title2",
       "art-13",
       "Artículo 13. Causas de pérdida de la condición de coope"
+    ],
+    [
+      "BOE-A-2015-3439",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "vuelto": [
@@ -5357,6 +5813,12 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title8",
       "art-136",
       "Artículo 136."
+    ],
+    [
+      "BOE-A-2015-3439",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "vuelquen": [
@@ -5387,6 +5849,12 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title4",
       "art-64",
       "Art. 64."
+    ],
+    [
+      "BOE-A-2022-16402",
+      "title2",
+      "art-4",
+      "Artículo 4. Operación de ultraligeros."
     ]
   ],
   "vuestra": [

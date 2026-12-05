@@ -479,6 +479,12 @@ window.BOE_SEARCH_SHARDS["az"] = {
       "title6",
       "art-74",
       "Artículo 74. Tasas."
+    ],
+    [
+      "BOE-A-2015-3439",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "azucares": [

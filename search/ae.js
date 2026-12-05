@@ -2033,6 +2033,60 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title6",
       "art-82",
       "Artículo 82. Tasa por prestación de servicios y utiliza"
+    ],
+    [
+      "BOE-A-1960-10905",
+      "title1",
+      "articulo-cuarto",
+      "Artículo cuarto."
+    ],
+    [
+      "BOE-A-1960-10905",
+      "title7",
+      "articulo-cuarenta-y-tres",
+      "Artículo cuarenta y tres."
+    ],
+    [
+      "BOE-A-1960-10905",
+      "title9",
+      "articulo-cincuenta-y-uno-planes-directores",
+      "Artículo cincuenta y uno. Planes directores."
+    ],
+    [
+      "BOE-A-1960-10905",
+      "title9",
+      "articulo-cincuenta-y-uno-bis-integracion-en-el-planeamiento-",
+      "Artículo cincuenta y uno bis. Integración en el planeam"
+    ],
+    [
+      "BOE-A-1960-10905",
+      "title9",
+      "articulo-cincuenta-y-uno-ter-obras",
+      "Artículo cincuenta y uno ter. Obras."
+    ],
+    [
+      "BOE-A-1960-10905",
+      "title9",
+      "articulo-cincuenta-y-dos-servidumbres-aeronauticas-afectacio",
+      "Artículo cincuenta y dos. Servidumbres aeronáuticas, af"
+    ],
+    [
+      "BOE-A-1960-10905",
+      "title9",
+      "articulo-cincuenta-y-tres-bis-vigilancia-y-medidas-de-ejecuc",
+      "Artículo cincuenta y tres bis. Vigilancia y medidas de "
+    ],
+    [
+      "BOE-A-1960-10905",
+      "title9",
+      "articulo-cincuenta-y-cuatro-afecciones-al-territorio-e-infor",
+      "Artículo cincuenta y cuatro. Afecciones al territorio e"
+    ],
+    [
+      "BOE-A-1960-10905",
+      "title9",
+      "articulo-cincuenta-y-cuatro-ter-exenciones-y-excepciones",
+      "Artículo cincuenta y cuatro ter. Exenciones y excepcion"
     ]
   ],
   "aereas": [
@@ -2503,6 +2557,72 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title6",
       "art-81",
       "Artículo 81. Tasa de aterrizaje."
+    ],
+    [
+      "BOE-A-2004-4163",
+      "title5",
+      "art-35",
+      "Artículo 35. Carácter temático de la cartografía catast"
+    ],
+    [
+      "BOE-A-2022-16402",
+      "title2",
+      "art-4",
+      "Artículo 4. Operación de ultraligeros."
+    ],
+    [
+      "BOE-A-1960-10905",
+      "title1",
+      "articulo-tercero",
+      "Artículo tercero."
+    ],
+    [
+      "BOE-A-1960-10905",
+      "title2",
+      "articulo-noveno",
+      "Artículo noveno."
+    ],
+    [
+      "BOE-A-1960-10905",
+      "title9",
+      "articulo-cincuenta-y-dos-servidumbres-aeronauticas-afectacio",
+      "Artículo cincuenta y dos. Servidumbres aeronáuticas, af"
+    ],
+    [
+      "BOE-A-1960-10905",
+      "title9",
+      "articulo-cincuenta-y-dos-ter-regimen-especifico-aplicable-a-",
+      "Artículo cincuenta y dos ter. Régimen específico aplica"
+    ],
+    [
+      "BOE-A-1960-10905",
+      "title9",
+      "articulo-cincuenta-y-cuatro-ter-exenciones-y-excepciones",
+      "Artículo cincuenta y cuatro ter. Exenciones y excepcion"
+    ],
+    [
+      "BOE-A-1960-10905",
+      "title11",
+      "articulo-sesenta-y-ocho",
+      "Artículo sesenta y ocho."
+    ],
+    [
+      "BOE-A-1960-10905",
+      "title11",
+      "articulo-setenta",
+      "Artículo setenta."
+    ],
+    [
+      "BOE-A-1960-10905",
+      "title14",
+      "articulo-ciento-veintisiete",
+      "Artículo ciento veintisiete."
+    ],
+    [
+      "BOE-A-1960-10905",
+      "title18",
+      "articulo-ciento-cincuenta-y-uno",
+      "Artículo ciento cincuenta y uno."
     ]
   ],
   "aeronaves": [
@@ -4001,6 +4121,90 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title11",
       "articulo-setenta-y-cuatro",
       "Artículo setenta y cuatro."
+    ],
+    [
+      "BOE-A-2019-16636",
+      "title1",
+      "art-13",
+      "Artículo 13. Puntos de entrada nacionales."
+    ],
+    [
+      "BOE-A-1960-10905",
+      "title1",
+      "articulo-cuarto",
+      "Artículo cuarto."
+    ],
+    [
+      "BOE-A-1960-10905",
+      "title2",
+      "articulo-decimo",
+      "Artículo décimo."
+    ],
+    [
+      "BOE-A-1960-10905",
+      "title4",
+      "articulo-veintiseis",
+      "Artículo veintiséis."
+    ],
+    [
+      "BOE-A-1960-10905",
+      "title7",
+      "articulo-treinta-y-nueve",
+      "Artículo treinta y nueve."
+    ],
+    [
+      "BOE-A-1960-10905",
+      "title9",
+      "articulo-cincuenta-y-uno-planes-directores",
+      "Artículo cincuenta y uno. Planes directores."
+    ],
+    [
+      "BOE-A-1960-10905",
+      "title10",
+      "articulo-cincuenta-y-siete",
+      "Artículo cincuenta y siete."
+    ],
+    [
+      "BOE-A-1960-10905",
+      "title10",
+      "articulo-sesenta-y-dos",
+      "Artículo sesenta y dos."
+    ],
+    [
+      "BOE-A-1960-10905",
+      "title11",
+      "articulo-sesenta-y-nueve",
+      "Artículo sesenta y nueve."
+    ],
+    [
+      "BOE-A-1960-10905",
+      "title12",
+      "articulo-ciento-doce",
+      "Artículo ciento doce."
+    ],
+    [
+      "BOE-A-1960-10905",
+      "title13",
+      "articulo-ciento-quince",
+      "Artículo ciento quince."
+    ],
+    [
+      "BOE-A-1960-10905",
+      "title17",
+      "articulo-ciento-cuarenta-y-tres",
+      "Artículo ciento cuarenta y tres."
+    ],
+    [
+      "BOE-A-1960-10905",
+      "title17",
+      "articulo-ciento-cuarenta-y-siete",
+      "Artículo ciento cuarenta y siete."
+    ],
+    [
+      "BOE-A-1960-10905",
+      "title17",
+      "articulo-ciento-cuarenta-y-nueve",
+      "Artículo ciento cuarenta y nueve."
     ]
   ],
   "aeroportuarios": [
@@ -4261,6 +4465,24 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title6",
       "art-83",
       "Artículo 83. Tasa de seguridad aeroportuaria."
+    ],
+    [
+      "BOE-A-1960-10905",
+      "title9",
+      "articulo-cincuenta-y-uno-planes-directores",
+      "Artículo cincuenta y uno. Planes directores."
+    ],
+    [
+      "BOE-A-1960-10905",
+      "title9",
+      "articulo-cincuenta-y-dos-ter-regimen-especifico-aplicable-a-",
+      "Artículo cincuenta y dos ter. Régimen específico aplica"
+    ],
+    [
+      "BOE-A-1960-10905",
+      "title9",
+      "articulo-cincuenta-y-tres-bis-vigilancia-y-medidas-de-ejecuc",
+      "Artículo cincuenta y tres bis. Vigilancia y medidas de "
     ]
   ],
   "aeroportuarias": [
@@ -4587,6 +4809,24 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title6",
       "art-83",
       "Artículo 83. Tasa de seguridad aeroportuaria."
+    ],
+    [
+      "BOE-A-1960-10905",
+      "title9",
+      "articulo-cincuenta-y-uno-planes-directores",
+      "Artículo cincuenta y uno. Planes directores."
+    ],
+    [
+      "BOE-A-1960-10905",
+      "title9",
+      "articulo-cincuenta-y-dos-servidumbres-aeronauticas-afectacio",
+      "Artículo cincuenta y dos. Servidumbres aeronáuticas, af"
+    ],
+    [
+      "BOE-A-1960-10905",
+      "title18",
+      "articulo-ciento-cincuenta",
+      "Artículo ciento cincuenta."
     ]
   ],
   "aespj": [
@@ -5835,6 +6075,30 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title6",
       "art-83",
       "Artículo 83. Tasa de seguridad aeroportuaria."
+    ],
+    [
+      "BOE-A-1960-10905",
+      "title1",
+      "articulo-cuarto",
+      "Artículo cuarto."
+    ],
+    [
+      "BOE-A-1960-10905",
+      "title9",
+      "articulo-cincuenta-y-uno-bis-integracion-en-el-planeamiento-",
+      "Artículo cincuenta y uno bis. Integración en el planeam"
+    ],
+    [
+      "BOE-A-1960-10905",
+      "title9",
+      "articulo-cincuenta-y-uno-ter-obras",
+      "Artículo cincuenta y uno ter. Obras."
+    ],
+    [
+      "BOE-A-1960-10905",
+      "title9",
+      "articulo-cincuenta-y-dos-servidumbres-aeronauticas-afectacio",
+      "Artículo cincuenta y dos. Servidumbres aeronáuticas, af"
     ]
   ],
   "aeronave": [
@@ -6581,6 +6845,162 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title6",
       "art-81",
       "Artículo 81. Tasa de aterrizaje."
+    ],
+    [
+      "BOE-A-2015-2670",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2015-2670",
+      "title2",
+      "art-5",
+      "Artículo 5. Instrucción."
+    ],
+    [
+      "BOE-A-2015-2670",
+      "title2",
+      "art-7",
+      "Artículo 7. Examinador."
+    ],
+    [
+      "BOE-A-2015-2670",
+      "title3",
+      "art-9",
+      "Artículo 9. Habilitaciones."
+    ],
+    [
+      "BOE-A-2015-2670",
+      "title3",
+      "art-10",
+      "Artículo 10. Habilitación Multiejes de ala fija (MAF), "
+    ],
+    [
+      "BOE-A-2022-16402",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2022-16402",
+      "title1",
+      "art-2",
+      "Artículo 2. Exclusiones."
+    ],
+    [
+      "BOE-A-2022-16402",
+      "title2",
+      "art-4",
+      "Artículo 4. Operación de ultraligeros."
+    ],
+    [
+      "BOE-A-2022-16402",
+      "title3",
+      "art-9",
+      "Artículo 9. Vuelos de introducción."
+    ],
+    [
+      "BOE-A-1960-10905",
+      "title1",
+      "articulo-sexto",
+      "Artículo sexto."
+    ],
+    [
+      "BOE-A-1960-10905",
+      "title3",
+      "articulo-once",
+      "Artículo once."
+    ],
+    [
+      "BOE-A-1960-10905",
+      "title3",
+      "articulo-doce",
+      "Artículo doce."
+    ],
+    [
+      "BOE-A-1960-10905",
+      "title3",
+      "articulo-dieciseis",
+      "Artículo dieciséis."
+    ],
+    [
+      "BOE-A-1960-10905",
+      "title3",
+      "articulo-diecinueve",
+      "Artículo diecinueve."
+    ],
+    [
+      "BOE-A-1960-10905",
+      "title4",
+      "articulo-veinte",
+      "Artículo veinte."
+    ],
+    [
+      "BOE-A-1960-10905",
+      "title4",
+      "articulo-veintiuno",
+      "Artículo veintiuno."
+    ],
+    [
+      "BOE-A-1960-10905",
+      "title4",
+      "articulo-veintidos",
+      "Artículo veintidós."
+    ],
+    [
+      "BOE-A-1960-10905",
+      "title4",
+      "articulo-veinticuatro",
+      "Artículo veinticuatro."
+    ],
+    [
+      "BOE-A-1960-10905",
+      "title4",
+      "articulo-veintiseis",
+      "Artículo veintiséis."
+    ],
+    [
+      "BOE-A-1960-10905",
+      "title5",
+      "articulo-treinta-y-tres",
+      "Artículo treinta y tres."
+    ],
+    [
+      "BOE-A-1960-10905",
+      "title6",
+      "articulo-treinta-y-cuatro",
+      "Artículo treinta y cuatro."
+    ],
+    [
+      "BOE-A-1960-10905",
+      "title6",
+      "articulo-treinta-y-seis",
+      "Artículo treinta y seis."
+    ],
+    [
+      "BOE-A-1960-10905",
+      "title10",
+      "articulo-cincuenta-y-seis",
+      "Artículo cincuenta y seis."
+    ],
+    [
+      "BOE-A-1960-10905",
+      "title10",
+      "articulo-cincuenta-y-nueve",
+      "Artículo cincuenta y nueve."
+    ],
+    [
+      "BOE-A-1960-10905",
+      "title10",
+      "articulo-sesenta",
+      "Artículo sesenta."
+    ],
+    [
+      "BOE-A-1960-10905",
+      "title11",
+      "articulo-sesenta-y-nueve",
+      "Artículo sesenta y nueve."
     ]
   ],
   "aereos": [
@@ -6979,6 +7399,54 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title1",
       "art-2",
       "Artículo 2. Medidas urgentes de coordinación instrument"
+    ],
+    [
+      "BOE-A-2022-16402",
+      "title2",
+      "art-4",
+      "Artículo 4. Operación de ultraligeros."
+    ],
+    [
+      "BOE-A-2022-16402",
+      "title3",
+      "art-9",
+      "Artículo 9. Vuelos de introducción."
+    ],
+    [
+      "BOE-A-1960-10905",
+      "title8",
+      "articulo-cuarenta-y-nueve",
+      "Artículo cuarenta y nueve."
+    ],
+    [
+      "BOE-A-1960-10905",
+      "title10",
+      "articulo-cincuenta-y-ocho",
+      "Artículo cincuenta y ocho."
+    ],
+    [
+      "BOE-A-1960-10905",
+      "title11",
+      "articulo-sesenta-y-siete",
+      "Artículo sesenta y siete."
+    ],
+    [
+      "BOE-A-1960-10905",
+      "title11",
+      "articulo-sesenta-y-ocho",
+      "Artículo sesenta y ocho."
+    ],
+    [
+      "BOE-A-1960-10905",
+      "title11",
+      "articulo-setenta",
+      "Artículo setenta."
+    ],
+    [
+      "BOE-A-1960-10905",
+      "title14",
+      "articulo-ciento-veintiseis",
+      "Artículo ciento veintiséis."
     ]
   ],
   "aeronautica": [
@@ -7329,6 +7797,24 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title12",
       "art-53",
       "Artículo 53. Fin del procedimiento."
+    ],
+    [
+      "BOE-A-2015-2670",
+      "title1",
+      "art-3",
+      "Artículo 3. Competencias."
+    ],
+    [
+      "BOE-A-2015-2670",
+      "title2",
+      "art-7",
+      "Artículo 7. Examinador."
+    ],
+    [
+      "BOE-A-1960-10905",
+      "title1",
+      "articulo-cuarto",
+      "Artículo cuarto."
     ]
   ],
   "aerodromo": [
@@ -7469,6 +7955,48 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title6",
       "art-86",
       "Artículo 86. Prestaciones Patrimoniales de carácter púb"
+    ],
+    [
+      "BOE-A-2022-16402",
+      "title3",
+      "art-6",
+      "Artículo 6. Medios personales y materiales y responsabi"
+    ],
+    [
+      "BOE-A-2022-16402",
+      "title3",
+      "art-9",
+      "Artículo 9. Vuelos de introducción."
+    ],
+    [
+      "BOE-A-1960-10905",
+      "title1",
+      "articulo-cuarto",
+      "Artículo cuarto."
+    ],
+    [
+      "BOE-A-1960-10905",
+      "title4",
+      "articulo-veintiuno",
+      "Artículo veintiuno."
+    ],
+    [
+      "BOE-A-1960-10905",
+      "title7",
+      "articulo-treinta-y-nueve",
+      "Artículo treinta y nueve."
+    ],
+    [
+      "BOE-A-1960-10905",
+      "title9",
+      "articulo-cincuenta-y-uno-planes-directores",
+      "Artículo cincuenta y uno. Planes directores."
+    ],
+    [
+      "BOE-A-1960-10905",
+      "title10",
+      "articulo-cincuenta-y-siete",
+      "Artículo cincuenta y siete."
     ]
   ],
   "aerodromos": [
@@ -7633,6 +8161,102 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title11",
       "articulo-setenta-y-siete",
       "Artículo setenta y siete."
+    ],
+    [
+      "BOE-A-1960-10905",
+      "title1",
+      "articulo-cuarto",
+      "Artículo cuarto."
+    ],
+    [
+      "BOE-A-1960-10905",
+      "title4",
+      "articulo-veinticinco",
+      "Artículo veinticinco."
+    ],
+    [
+      "BOE-A-1960-10905",
+      "title7",
+      "articulo-treinta-y-nueve",
+      "Artículo treinta y nueve."
+    ],
+    [
+      "BOE-A-1960-10905",
+      "title7",
+      "articulo-cuarenta",
+      "Artículo cuarenta."
+    ],
+    [
+      "BOE-A-1960-10905",
+      "title7",
+      "articulo-cuarenta-y-uno",
+      "Artículo cuarenta y uno."
+    ],
+    [
+      "BOE-A-1960-10905",
+      "title7",
+      "articulo-cuarenta-y-dos",
+      "Artículo cuarenta y dos."
+    ],
+    [
+      "BOE-A-1960-10905",
+      "title7",
+      "articulo-cuarenta-y-cuatro",
+      "Artículo cuarenta y cuatro."
+    ],
+    [
+      "BOE-A-1960-10905",
+      "title7",
+      "articulo-cuarenta-y-cinco",
+      "Artículo cuarenta y cinco."
+    ],
+    [
+      "BOE-A-1960-10905",
+      "title7",
+      "articulo-cuarenta-y-seis",
+      "Artículo cuarenta y seis."
+    ],
+    [
+      "BOE-A-1960-10905",
+      "title7",
+      "articulo-cuarenta-y-siete",
+      "Artículo cuarenta y siete."
+    ],
+    [
+      "BOE-A-1960-10905",
+      "title9",
+      "articulo-cincuenta-y-uno-planes-directores",
+      "Artículo cincuenta y uno. Planes directores."
+    ],
+    [
+      "BOE-A-1960-10905",
+      "title9",
+      "articulo-cincuenta-y-dos-servidumbres-aeronauticas-afectacio",
+      "Artículo cincuenta y dos. Servidumbres aeronáuticas, af"
+    ],
+    [
+      "BOE-A-1960-10905",
+      "title9",
+      "articulo-cincuenta-y-dos-bis-competencia-y-procedimiento-par",
+      "Artículo cincuenta y dos bis. Competencia y procedimien"
+    ],
+    [
+      "BOE-A-1960-10905",
+      "title9",
+      "articulo-cincuenta-y-dos-ter-regimen-especifico-aplicable-a-",
+      "Artículo cincuenta y dos ter. Régimen específico aplica"
+    ],
+    [
+      "BOE-A-1960-10905",
+      "title17",
+      "articulo-ciento-cuarenta-y-ocho",
+      "Artículo ciento cuarenta y ocho."
+    ],
+    [
+      "BOE-A-1960-10905",
+      "title18",
+      "articulo-ciento-cincuenta",
+      "Artículo ciento cincuenta."
     ]
   ],
   "aesa": [
@@ -7865,6 +8489,102 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title7",
       "art-35",
       "Artículo 35. Autorización de vuelos a niveles inferiore"
+    ],
+    [
+      "BOE-A-2015-2670",
+      "title3",
+      "art-12",
+      "Artículo 12. Habilitación de radiofonista (RTC)."
+    ],
+    [
+      "BOE-A-2022-16402",
+      "title2",
+      "art-4",
+      "Artículo 4. Operación de ultraligeros."
+    ],
+    [
+      "BOE-A-1960-10905",
+      "title1",
+      "articulo-cuarto",
+      "Artículo cuarto."
+    ],
+    [
+      "BOE-A-1960-10905",
+      "title7",
+      "articulo-cuarenta-y-siete",
+      "Artículo cuarenta y siete."
+    ],
+    [
+      "BOE-A-1960-10905",
+      "title9",
+      "articulo-cincuenta-y-uno-planes-directores",
+      "Artículo cincuenta y uno. Planes directores."
+    ],
+    [
+      "BOE-A-1960-10905",
+      "title9",
+      "articulo-cincuenta-y-dos-servidumbres-aeronauticas-afectacio",
+      "Artículo cincuenta y dos. Servidumbres aeronáuticas, af"
+    ],
+    [
+      "BOE-A-1960-10905",
+      "title9",
+      "articulo-cincuenta-y-dos-bis-competencia-y-procedimiento-par",
+      "Artículo cincuenta y dos bis. Competencia y procedimien"
+    ],
+    [
+      "BOE-A-1960-10905",
+      "title9",
+      "articulo-cincuenta-y-dos-ter-regimen-especifico-aplicable-a-",
+      "Artículo cincuenta y dos ter. Régimen específico aplica"
+    ],
+    [
+      "BOE-A-1960-10905",
+      "title9",
+      "articulo-cincuenta-y-tres-derechos-de-entrada-y-paso",
+      "Artículo cincuenta y tres. Derechos de entrada y paso."
+    ],
+    [
+      "BOE-A-1960-10905",
+      "title9",
+      "articulo-cincuenta-y-tres-bis-vigilancia-y-medidas-de-ejecuc",
+      "Artículo cincuenta y tres bis. Vigilancia y medidas de "
+    ],
+    [
+      "BOE-A-1960-10905",
+      "title9",
+      "articulo-cincuenta-y-cuatro-afecciones-al-territorio-e-infor",
+      "Artículo cincuenta y cuatro. Afecciones al territorio e"
+    ],
+    [
+      "BOE-A-1960-10905",
+      "title9",
+      "articulo-cincuenta-y-cuatro-bis-control-de-actuaciones-en-zo",
+      "Artículo cincuenta y cuatro bis. Control de actuaciones"
+    ],
+    [
+      "BOE-A-1960-10905",
+      "title9",
+      "articulo-cincuenta-y-cuatro-ter-exenciones-y-excepciones",
+      "Artículo cincuenta y cuatro ter. Exenciones y excepcion"
+    ],
+    [
+      "BOE-A-1960-10905",
+      "title16",
+      "articulo-ciento-treinta-y-cuatro",
+      "Artículo ciento treinta y cuatro."
+    ],
+    [
+      "BOE-A-1960-10905",
+      "title17",
+      "articulo-ciento-cuarenta-y-nueve",
+      "Artículo ciento cuarenta y nueve."
+    ],
+    [
+      "BOE-A-1960-10905",
+      "title18",
+      "articulo-ciento-cincuenta-y-uno",
+      "Artículo ciento cincuenta y uno."
     ]
   ],
   "aeroespaciales": [
@@ -7893,6 +8613,12 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2015-2670",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "aerosoles": [
@@ -8051,6 +8777,12 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title2",
       "art-9",
       "Artículo 9. Consideraciones sobre la subvencionabilidad"
+    ],
+    [
+      "BOE-A-1960-10905",
+      "title9",
+      "articulo-cincuenta-y-cuatro-ter-exenciones-y-excepciones",
+      "Artículo cincuenta y cuatro ter. Exenciones y excepcion"
     ]
   ],
   "aeroespacial": [
@@ -9785,6 +10517,30 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title6",
       "art-77",
       "Artículo 77. Cuantificación de la tasa por reserva del "
+    ],
+    [
+      "BOE-A-1960-10905",
+      "title9",
+      "articulo-cincuenta-y-tres-bis-vigilancia-y-medidas-de-ejecuc",
+      "Artículo cincuenta y tres bis. Vigilancia y medidas de "
+    ],
+    [
+      "BOE-A-1960-10905",
+      "title10",
+      "articulo-sesenta-y-uno",
+      "Artículo sesenta y uno."
+    ],
+    [
+      "BOE-A-1960-10905",
+      "title10",
+      "articulo-sesenta-y-cinco",
+      "Artículo sesenta y cinco."
+    ],
+    [
+      "BOE-A-1960-10905",
+      "title16",
+      "articulo-ciento-treinta-y-nueve",
+      "Artículo ciento treinta y nueve."
     ]
   ],
   "aeronavegabilidad": [
@@ -9847,6 +10603,42 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title6",
       "art-83",
       "Artículo 83. Tasa de aproximación."
+    ],
+    [
+      "BOE-A-2022-16402",
+      "title1",
+      "art-3",
+      "Artículo 3. Régimen jurídico aplicable a los ultraliger"
+    ],
+    [
+      "BOE-A-1960-10905",
+      "title4",
+      "articulo-veinte",
+      "Artículo veinte."
+    ],
+    [
+      "BOE-A-1960-10905",
+      "title6",
+      "articulo-treinta-y-seis",
+      "Artículo treinta y seis."
+    ],
+    [
+      "BOE-A-1960-10905",
+      "title6",
+      "articulo-treinta-y-siete",
+      "Artículo treinta y siete."
+    ],
+    [
+      "BOE-A-1960-10905",
+      "title13",
+      "articulo-ciento-diecinueve",
+      "Artículo ciento diecinueve."
+    ],
+    [
+      "BOE-A-1960-10905",
+      "title18",
+      "articulo-ciento-cincuenta-y-uno",
+      "Artículo ciento cincuenta y uno."
     ]
   ],
   "aeroclubes": [
@@ -10897,6 +11689,44 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title10",
       "art-42",
       "Artículo 42. Idioma de las comunicaciones tierra-aire."
+    ]
+  ],
+  "aerodino": [
+    [
+      "BOE-A-2015-2670",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ]
+  ],
+  "aerodinos": [
+    [
+      "BOE-A-2022-16402",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2022-16402",
+      "title1",
+      "art-2",
+      "Artículo 2. Exclusiones."
+    ]
+  ],
+  "aerostatos": [
+    [
+      "BOE-A-2022-16402",
+      "title1",
+      "art-2",
+      "Artículo 2. Exclusiones."
+    ]
+  ],
+  "aerolineas": [
+    [
+      "BOE-A-1960-10905",
+      "title11",
+      "articulo-setenta",
+      "Artículo setenta."
     ]
   ]
 };

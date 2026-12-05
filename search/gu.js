@@ -1347,6 +1347,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title55",
       "art-990",
       "Artículo 990."
+    ],
+    [
+      "BOE-A-2015-3439",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "guias": [
@@ -4513,6 +4519,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title17",
       "art-189",
       "Artículo 189."
+    ],
+    [
+      "BOE-A-2015-3439",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "guardadora": [
@@ -4751,6 +4763,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title1",
       "art-5",
       "Artículo 5. Competencias: titularidad y ejercicio."
+    ],
+    [
+      "BOE-A-2023-4513",
+      "title6",
+      "art-32",
+      "Artículo 32. Tratamiento de datos personales en el Sist"
     ]
   ],
   "guardar": [
@@ -6309,6 +6327,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title3",
       "art-24",
       "Artículo 24. Personal del sector público estatal someti"
+    ],
+    [
+      "BOE-A-2015-3439",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "gubernativas": [
@@ -6485,6 +6509,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title4",
       "art-34",
       "Artículo 34."
+    ],
+    [
+      "BOE-A-1960-10905",
+      "title2",
+      "articulo-noveno",
+      "Artículo noveno."
     ]
   ],
   "guarde": [
@@ -6775,6 +6805,30 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title4",
       "art-46",
       "Artículo 46. Limitación del importe de la revalorizació"
+    ],
+    [
+      "BOE-A-2003-21616",
+      "title5",
+      "art-16",
+      "Artículo 16. Contrato de seguro."
+    ],
+    [
+      "BOE-A-2003-7527",
+      "title2",
+      "art-74",
+      "Artículo 74. Contenido de la asistencia sanitaria por e"
+    ],
+    [
+      "BOE-A-2003-7527",
+      "title2",
+      "art-76",
+      "Artículo 76. Contenido de la asistencia sanitaria por a"
+    ],
+    [
+      "BOE-A-2015-1161",
+      "title3",
+      "art-11",
+      "Artículo 11. Planificación de las actuaciones."
     ]
   ],
   "guie": [
@@ -8355,6 +8409,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-1998-27047",
+      "title3",
+      "art-67",
+      "Artículo 67. Grupo consolidable de entidades asegurador"
     ]
   ],
   "guion": [
@@ -8495,6 +8555,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title1",
       "articulo-primero-modificacion-del-real-decreto-1457-1986-de-",
       "Artículo primero. Modificación del Real Decreto 1457/19"
+    ],
+    [
+      "BOE-A-1998-27047",
+      "title3",
+      "art-67",
+      "Artículo 67. Grupo consolidable de entidades asegurador"
     ]
   ],
   "guarderia": [
@@ -8959,6 +9025,18 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title7",
       "articulo-veintinueve",
       "Artículo veintinueve."
+    ],
+    [
+      "BOE-A-1997-20259",
+      "title4",
+      "art-28",
+      "Artículo 28. Ascenso a Cabo."
+    ],
+    [
+      "BOE-A-1997-20259",
+      "title4",
+      "art-30",
+      "Artículo 30. Adjudicación de las vacantes y concesión d"
     ]
   ],
   "gubernativos": [
@@ -9599,6 +9677,156 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title6",
       "art-20",
       "Artículo 20. Acceso a las Administraciones públicas."
+    ],
+    [
+      "BOE-A-2019-11398",
+      "title2",
+      "art-2",
+      "Artículo 2. Ámbito personal de aplicación."
+    ],
+    [
+      "BOE-A-2019-11398",
+      "title2",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2019-11398",
+      "title2",
+      "art-4",
+      "Artículo 4. Principios generales para la provisión de d"
+    ],
+    [
+      "BOE-A-2019-11398",
+      "title3",
+      "art-9",
+      "Artículo 9. Destinos de concurso de méritos."
+    ],
+    [
+      "BOE-A-2019-11398",
+      "title4",
+      "art-14",
+      "Artículo 14. Excepciones."
+    ],
+    [
+      "BOE-A-2019-11398",
+      "title4",
+      "art-17",
+      "Artículo 17. Condiciones para solicitar destino."
+    ],
+    [
+      "BOE-A-2019-11398",
+      "title4",
+      "art-19",
+      "Artículo 19. Solicitud de vacantes para atender a la co"
+    ],
+    [
+      "BOE-A-2019-11398",
+      "title4",
+      "art-31",
+      "Artículo 31. Asignación de destinos con carácter forzos"
+    ],
+    [
+      "BOE-A-2019-11398",
+      "title4",
+      "art-32",
+      "Artículo 32. Asignación de destinos con carácter forzos"
+    ],
+    [
+      "BOE-A-2019-11398",
+      "title5",
+      "art-38",
+      "Artículo 38. Asignación de destinos a las guardias civi"
+    ],
+    [
+      "BOE-A-2019-11398",
+      "title5",
+      "art-39",
+      "Artículo 39. Asignación de destinos a los guardias civi"
+    ],
+    [
+      "BOE-A-2019-11398",
+      "title5",
+      "art-43",
+      "Artículo 43. Condiciones y efectos de las comisiones de"
+    ],
+    [
+      "BOE-A-2019-11398",
+      "title5",
+      "art-44",
+      "Artículo 44. Competencia para realizar el nombramiento "
+    ],
+    [
+      "BOE-A-2019-11398",
+      "title6",
+      "art-48",
+      "Artículo 48. Concepto y alcance del derecho preferente."
+    ],
+    [
+      "BOE-A-2019-11398",
+      "title6",
+      "art-50",
+      "Artículo 50. Tipología de derechos preferentes."
+    ],
+    [
+      "BOE-A-2019-11398",
+      "title7",
+      "art-57",
+      "Artículo 57. Efectividad de los destinos."
+    ],
+    [
+      "BOE-A-2019-11398",
+      "title7",
+      "art-60",
+      "Artículo 60. Sucesiones de mando."
+    ],
+    [
+      "BOE-A-2019-11398",
+      "title8",
+      "art-61",
+      "Artículo 61. Circunstancias que provocan el cese en el "
+    ],
+    [
+      "BOE-A-2019-11398",
+      "title8",
+      "art-64",
+      "Artículo 64. Cese en el destino por pase a la situación"
+    ],
+    [
+      "BOE-A-2019-11398",
+      "title8",
+      "art-65",
+      "Artículo 65. Cese en el destino por pase a la situación"
+    ],
+    [
+      "BOE-A-2019-11398",
+      "title9",
+      "art-67",
+      "Artículo 67. Destinos del personal en situación de rese"
+    ],
+    [
+      "BOE-A-2019-11398",
+      "title10",
+      "art-68",
+      "Artículo 68. Recursos."
+    ],
+    [
+      "BOE-A-1997-20259",
+      "title4",
+      "art-22",
+      "Artículo 22. Condiciones particulares."
+    ],
+    [
+      "BOE-A-1997-20259",
+      "title4",
+      "art-23",
+      "Artículo 23. Tiempos mínimos de servicios efectivos."
+    ],
+    [
+      "BOE-A-1997-20259",
+      "title4",
+      "art-28",
+      "Artículo 28. Ascenso a Cabo."
     ]
   ],
   "guardaran": [
@@ -10911,6 +11139,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title2",
       "art-43",
       "Artículo 43. Garantías."
+    ],
+    [
+      "BOE-A-2014-1331",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "guiarse": [
@@ -11327,6 +11561,18 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title2",
       "art-113",
       "Artículo 113. Actuaciones subvencionables."
+    ],
+    [
+      "BOE-A-2019-6607",
+      "title3",
+      "art-27",
+      "Artículo 27. Actividades susceptibles de subvención."
+    ],
+    [
+      "BOE-A-2019-6607",
+      "title3",
+      "art-31",
+      "Artículo 31. Límite y cuantía de las ayudas."
     ]
   ],
   "guardiamarina": [
@@ -11527,6 +11773,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title4",
       "art-3",
       "Artículo 3. Manipulaciones permitidas."
+    ],
+    [
+      "BOE-A-2019-2979",
+      "title5",
+      "art-27",
+      "Artículo 27. Funciones de la Organización Interprofesio"
     ]
   ],
   "guerrilla": [
@@ -11985,6 +12237,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title2",
       "art-10",
       "Artículo 10. Deber de secreto."
+    ],
+    [
+      "BOE-A-2015-1161",
+      "title2",
+      "art-8",
+      "Artículo 8. Uso de bases informáticas por la Agencia de"
     ]
   ],
   "guadaiajara": [

@@ -2615,6 +2615,18 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title1",
       "art-13",
       "Artículo 13. La Comisión Delegada para la Investigación"
+    ],
+    [
+      "BOE-A-2024-25207",
+      "title1",
+      "art-12",
+      "Artículo 12. Resolución."
+    ],
+    [
+      "BOE-A-2023-4513",
+      "title2",
+      "art-11",
+      "Artículo 11. Grupos de sociedades."
     ]
   ],
   "gozando": [
@@ -2997,6 +3009,24 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title31",
       "art-436",
       "Artículo 436."
+    ],
+    [
+      "BOE-A-2015-3439",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-1998-27047",
+      "title3",
+      "art-50",
+      "Artículo 50. Bienes y derechos aptos para la inversión "
+    ],
+    [
+      "BOE-A-1996-754",
+      "title3",
+      "art-12",
+      "Artículo 12. Régimen jurídico y patrimonio."
     ]
   ],
   "gobiernos": [
@@ -3823,6 +3853,12 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title2",
       "art-20",
       "Artículo 20. Gastos no deducibles."
+    ],
+    [
+      "BOE-A-2003-21616",
+      "title2",
+      "art-10",
+      "Artículo 10. Resolución del derecho del concedente."
     ]
   ],
   "gozara": [
@@ -4811,6 +4847,12 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title11",
       "art-53",
       "Artículo 53. Servicio activo."
+    ],
+    [
+      "BOE-A-1998-27047",
+      "title3",
+      "art-50",
+      "Artículo 50. Bienes y derechos aptos para la inversión "
     ]
   ],
   "goza": [
@@ -4993,6 +5035,30 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2003-21616",
+      "title1",
+      "art-8",
+      "Artículo 8. Desenvolvimiento del contrato."
+    ],
+    [
+      "BOE-A-1991-7271",
+      "title1",
+      "art-1",
+      "Artículo 1. Naturaleza."
+    ],
+    [
+      "BOE-A-1998-27047",
+      "title3",
+      "art-61",
+      "Artículo 61. Cuantía mínima del margen de solvencia en "
+    ],
+    [
+      "BOE-A-1998-27047",
+      "title3",
+      "art-62",
+      "Artículo 62. Cuantía mínima del margen de solvencia en "
     ]
   ],
   "gocen": [
@@ -5705,6 +5771,24 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title1",
       "art-22",
       "Artículo 22. Lucha contra el fraude."
+    ],
+    [
+      "BOE-A-2024-25207",
+      "title1",
+      "art-9",
+      "Artículo 9. Presentación de solicitudes de ayuda."
+    ],
+    [
+      "BOE-A-2024-25207",
+      "title1",
+      "art-13",
+      "Artículo 13. Modificación de los proyectos de inversión"
+    ],
+    [
+      "BOE-A-2024-25207",
+      "title1",
+      "art-15",
+      "Artículo 15. Solicitudes de pago y documentación a pres"
     ]
   ],
   "goya": [
@@ -6227,6 +6311,12 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2013-8554",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
     ]
   ],
   "gomera": [
@@ -7055,6 +7145,12 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title11",
       "art-153",
       "Artículo 153."
+    ],
+    [
+      "BOE-A-2015-3439",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "godelleta": [
@@ -7183,6 +7279,24 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title5",
       "art-116",
       "Artículo 116. Declaración de interés general de determi"
+    ],
+    [
+      "BOE-A-2019-6607",
+      "title3",
+      "art-27",
+      "Artículo 27. Actividades susceptibles de subvención."
+    ],
+    [
+      "BOE-A-2019-6607",
+      "title3",
+      "art-31",
+      "Artículo 31. Límite y cuantía de las ayudas."
+    ],
+    [
+      "BOE-A-2019-6607",
+      "title3",
+      "art-33",
+      "Artículo 33. Inversiones susceptibles de subvención."
     ]
   ],
   "golpearse": [

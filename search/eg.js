@@ -115,6 +115,12 @@ window.BOE_SEARCH_SHARDS["eg"] = {
       "title5",
       "art-62",
       "Artículo 62. Curso de capacitación para el ascenso a ge"
+    ],
+    [
+      "BOE-A-2020-15394",
+      "title3",
+      "art-16",
+      "Artículo 16. Aprobación de los currículos."
     ]
   ]
 };

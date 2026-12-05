@@ -5987,6 +5987,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title54",
       "art-964",
       "Artículo 964."
+    ],
+    [
+      "BOE-A-2015-3439",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "oficiales": [
@@ -9235,6 +9241,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title1",
       "art-3",
       "Artículo 3. Ofertas públicas de contratación electrónic"
+    ],
+    [
+      "BOE-A-2014-1331",
+      "title6",
+      "art-22",
+      "Artículo 22. Información sobre las Enfermedades Raras."
     ]
   ],
   "ofertados": [
@@ -9495,6 +9507,24 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title1",
       "art-9",
       "Artículo 9. Información ofrecida en el sitio web sobre "
+    ],
+    [
+      "BOE-A-2019-11398",
+      "title4",
+      "art-17",
+      "Artículo 17. Condiciones para solicitar destino."
+    ],
+    [
+      "BOE-A-2013-8554",
+      "title2",
+      "art-12-ter",
+      "Artículo 12 ter. Destrucción de valor en la cadena."
+    ],
+    [
+      "BOE-A-2012-13647",
+      "title1",
+      "art-4",
+      "Artículo 4. Oferta de productos ortoprotésicos del Sist"
     ]
   ],
   "oficina": [
@@ -10969,6 +10999,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title32",
       "art-746",
       "Artículo 746."
+    ],
+    [
+      "BOE-A-2015-3439",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "ofertan": [
@@ -11703,6 +11739,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title2",
       "art-10",
       "Artículo 10. Casación de ofertas en el mercado diario d"
+    ],
+    [
+      "BOE-A-2014-1331",
+      "title2",
+      "art-6",
+      "Artículo 6. Asistencia sanitaria prestada en España a p"
     ]
   ],
   "ofertar": [
@@ -11933,6 +11975,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title2",
       "art-16",
       "Artículo 16. Modalidades de impartición."
+    ],
+    [
+      "BOE-A-2013-8554",
+      "title2",
+      "art-12-ter",
+      "Artículo 12 ter. Destrucción de valor en la cadena."
     ]
   ],
   "ofrecido": [
@@ -12433,6 +12481,18 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title32",
       "art-701",
       "Artículo 701."
+    ],
+    [
+      "BOE-A-2015-3439",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-1960-10905",
+      "title16",
+      "articulo-ciento-treinta-y-nueve",
+      "Artículo ciento treinta y nueve."
     ]
   ],
   "ofensas": [
@@ -13759,6 +13819,18 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title4",
       "art-23",
       "Artículo 23. Participación política."
+    ],
+    [
+      "BOE-A-2025-1560",
+      "title2",
+      "art-14",
+      "Artículo 14. Información, comunicación y visibilidad. P"
+    ],
+    [
+      "BOE-A-2025-1560",
+      "title2",
+      "art-43",
+      "Artículo 43. Información, comunicación y visibilidad. P"
     ]
   ],
   "ofrecen": [
@@ -14217,6 +14289,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title6",
       "art-124",
       "Artículo 124."
+    ],
+    [
+      "BOE-A-1998-27047",
+      "title3",
+      "art-105-bis",
+      "Artículo 105 bis. Deber particular de información en el"
     ]
   ],
   "oferentes": [
@@ -14267,6 +14345,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title2",
       "art-11",
       "Artículo 11. Comunicación del resultado de la casación "
+    ],
+    [
+      "BOE-A-2020-6838",
+      "title3",
+      "art-11",
+      "Artículo 11. Cobertura por cuenta del Estado de los rie"
     ]
   ],
   "ofrecera": [
@@ -14599,6 +14683,24 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title4",
       "art-26-bis",
       "Artículo 26 bis. Creación de los Centros Nacionales Ins"
+    ],
+    [
+      "BOE-A-2014-1331",
+      "title6",
+      "art-22",
+      "Artículo 22. Información sobre las Enfermedades Raras."
+    ],
+    [
+      "BOE-A-2023-4513",
+      "title2",
+      "art-7",
+      "Artículo 7. Canal interno de información."
+    ],
+    [
+      "BOE-A-2023-4513",
+      "title3",
+      "art-17",
+      "Artículo 17. Recepción de informaciones."
     ]
   ],
   "ofertado": [
@@ -14835,6 +14937,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title1",
       "art-4",
       "Artículo 4. Principios generales."
+    ],
+    [
+      "BOE-A-2012-13647",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "ofreceran": [
@@ -15623,6 +15731,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title1",
       "art-2-bis",
       "Artículo 2 bis. Factura electrónica en el sector privad"
+    ],
+    [
+      "BOE-A-1998-27047",
+      "title3",
+      "art-105",
+      "Artículo 105. Deber particular de información en el cas"
     ]
   ],
   "oficinales": [
@@ -15869,6 +15983,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title50",
       "art-843",
       "Artículo 843."
+    ],
+    [
+      "BOE-A-2015-3439",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "ofertaran": [
@@ -16185,6 +16305,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title54",
       "art-969",
       "Artículo 969."
+    ],
+    [
+      "BOE-A-2015-3439",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "ofensivas": [
@@ -16883,6 +17009,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title20",
       "art-376",
       "Artículo 376."
+    ],
+    [
+      "BOE-A-1960-10905",
+      "title12",
+      "articulo-ciento-tres",
+      "Artículo ciento tres."
     ]
   ],
   "ofrecio": [
@@ -17103,6 +17235,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title2",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2015-3439",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "ofrecerla": [
@@ -17221,6 +17359,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title5",
       "art-25",
       "Artículo 25. Toma de posesión."
+    ],
+    [
+      "BOE-A-2024-25207",
+      "title1",
+      "art-8",
+      "Artículo 8. Intensidad e importe de la ayuda."
     ]
   ],
   "ofrecerles": [
@@ -17247,6 +17391,18 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title3",
       "art-11",
       "Artículo 11. Oferta formativa para trabajadores desempl"
+    ],
+    [
+      "BOE-A-2018-13593",
+      "title1",
+      "art-12",
+      "Artículo 12. Modificación de la Ley 24/2013, de 26 de d"
+    ],
+    [
+      "BOE-A-2018-13593",
+      "title1",
+      "art-13",
+      "Artículo 13. Modificación de la Ley 34/1998, de 7 de oc"
     ]
   ],
   "ofenda": [
@@ -17379,6 +17535,18 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title1",
       "art-8",
       "Artículo 8. Gastos subvencionables."
+    ],
+    [
+      "BOE-A-2026-3215",
+      "title4",
+      "art-13",
+      "Artículo 13. Procedimiento de exclusión iniciado a soli"
+    ],
+    [
+      "BOE-A-2026-3215",
+      "title4",
+      "art-14",
+      "Artículo 14. Efectos de la resolución."
     ]
   ],
   "ofrecieran": [
@@ -17413,6 +17581,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title5",
       "art-218",
       "Artículo 218. Contenido de las ofertas."
+    ],
+    [
+      "BOE-A-2023-4513",
+      "title7",
+      "art-36",
+      "Artículo 36. Prohibición de represalias."
     ]
   ],
   "ofva": [
@@ -17815,6 +17989,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title3",
       "art-125",
       "Artículo 125. Deber particular de información en los se"
+    ],
+    [
+      "BOE-A-1998-27047",
+      "title3",
+      "art-105-bis",
+      "Artículo 105 bis. Deber particular de información en el"
     ]
   ],
   "ofensor": [
@@ -17849,6 +18029,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title31",
       "art-430",
       "Artículo 430."
+    ],
+    [
+      "BOE-A-2015-3439",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "oficioso": [
@@ -17941,6 +18127,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title34",
       "art-762",
       "Artículo 762."
+    ],
+    [
+      "BOE-A-2015-3439",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "ofendidas": [
@@ -17957,6 +18149,68 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title19",
       "art-304",
       "Artículo 304."
+    ]
+  ],
+  "ofertante": [
+    [
+      "BOE-A-2026-3215",
+      "title3",
+      "art-5",
+      "Artículo 5. Iniciación."
+    ],
+    [
+      "BOE-A-2026-3215",
+      "title3",
+      "art-6",
+      "Artículo 6. Documentación a aportar junto con la solici"
+    ],
+    [
+      "BOE-A-2026-3215",
+      "title3",
+      "art-9",
+      "Artículo 9. Efectos de la resolución."
+    ],
+    [
+      "BOE-A-2026-3215",
+      "title4",
+      "art-11",
+      "Artículo 11. Exclusiones de productos sanitarios de la "
+    ],
+    [
+      "BOE-A-2026-3215",
+      "title4",
+      "art-12",
+      "Artículo 12. Procedimiento de exclusión iniciado de ofi"
+    ],
+    [
+      "BOE-A-2026-3215",
+      "title4",
+      "art-13",
+      "Artículo 13. Procedimiento de exclusión iniciado a soli"
+    ],
+    [
+      "BOE-A-2026-3215",
+      "title5",
+      "art-15",
+      "Artículo 15. Fijación del precio industrial máximo."
+    ],
+    [
+      "BOE-A-2026-3215",
+      "title8",
+      "art-20",
+      "Artículo 20. Procedimiento de alteración de la oferta d"
+    ],
+    [
+      "BOE-A-2026-3215",
+      "title8",
+      "art-21",
+      "Artículo 21. Revisión del precio industrial máximo de p"
+    ],
+    [
+      "BOE-A-1995-26716",
+      "title2",
+      "art-28",
+      "Artículo 28. Inversiones reales."
     ]
   ]
 };

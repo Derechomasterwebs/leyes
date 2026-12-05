@@ -181,6 +181,24 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title10",
       "art-88",
       "Artículo 88. Modalidades y reglas de concesión."
+    ],
+    [
+      "BOE-A-1998-27047",
+      "title3",
+      "art-49",
+      "Artículo 49. Provisiones técnicas a cubrir."
+    ],
+    [
+      "BOE-A-1996-754",
+      "title3",
+      "art-14",
+      "Artículo 14. Régimen contable, presupuestario y fiscal."
+    ],
+    [
+      "BOE-A-1995-26716",
+      "title2",
+      "art-36",
+      "Artículo 36. Reuniones y acuerdos."
     ]
   ],
   "totalidad": [
@@ -2245,6 +2263,18 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title1",
       "art-3",
       "Artículo 3. Actualización del tope máximo y mínimo de l"
+    ],
+    [
+      "BOE-A-2025-1560",
+      "title3",
+      "art-66",
+      "Artículo 66. Actualización del tope máximo y mínimo de "
+    ],
+    [
+      "BOE-A-2003-7527",
+      "title2",
+      "art-82",
+      "Artículo 82. Tipo de aportación económica."
     ]
   ],
   "toxicas": [
@@ -2637,6 +2667,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title42",
       "art-796",
       "Artículo 796."
+    ],
+    [
+      "BOE-A-2015-3439",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "totalmente": [
@@ -5211,6 +5247,42 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title3",
       "art-27",
       "Artículo 27. Requisitos de los procesos de producción y"
+    ],
+    [
+      "BOE-A-2020-15394",
+      "title3",
+      "art-6",
+      "Artículo 6. Principios de la enseñanza de formación."
+    ],
+    [
+      "BOE-A-2004-4163",
+      "title4",
+      "art-18",
+      "Artículo 18. Procedimientos de subsanación de discrepan"
+    ],
+    [
+      "BOE-A-2019-2979",
+      "title2",
+      "art-5",
+      "Artículo 5. Requisitos del contrato."
+    ],
+    [
+      "BOE-A-2019-2979",
+      "title2",
+      "art-7",
+      "Artículo 7. Modificaciones de los contratos suscritos."
+    ],
+    [
+      "BOE-A-1998-27047",
+      "title3",
+      "art-110-bis",
+      "Artículo 110 bis. Control de la política de inversiones"
+    ],
+    [
+      "BOE-A-1997-20259",
+      "title4",
+      "art-24",
+      "Artículo 24. Tiempos de mando o función."
     ]
   ],
   "totalizara": [
@@ -8839,6 +8911,30 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title2",
       "art-23",
       "Artículo 23."
+    ],
+    [
+      "BOE-A-2015-3439",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2023-4513",
+      "title5",
+      "art-28",
+      "Artículo 28. Condiciones de protección."
+    ],
+    [
+      "BOE-A-2023-4513",
+      "title7",
+      "art-38",
+      "Artículo 38. Medidas de protección frente a represalias"
+    ],
+    [
+      "BOE-A-1960-10905",
+      "title12",
+      "articulo-ciento-diez",
+      "Artículo ciento diez."
     ]
   ],
   "tomaran": [
@@ -10373,6 +10469,24 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title3",
       "art-43",
       "Artículo 43. Verificación de la calidad."
+    ],
+    [
+      "BOE-A-2003-7527",
+      "title2",
+      "art-111",
+      "Artículo 111. Compatibilidades."
+    ],
+    [
+      "BOE-A-2023-4513",
+      "title8",
+      "art-54",
+      "Artículo 54. De la Comisión Consultiva de Protección de"
+    ],
+    [
+      "BOE-A-1990-2613",
+      "title3",
+      "art-17",
+      "Artículo 17."
     ]
   ],
   "toxinas": [
@@ -11367,6 +11481,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title10",
       "art-212",
       "Artículo 212. Modificación del texto refundido de la Le"
+    ],
+    [
+      "BOE-A-2019-2979",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "tomadora": [
@@ -12061,6 +12181,108 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title1",
       "art-4",
       "Artículo 4. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-1991-14392",
+      "title2",
+      "art-4",
+      "Artículo 4. Bienes y derechos exentos."
+    ],
+    [
+      "BOE-A-1991-14392",
+      "title4",
+      "art-17",
+      "Artículo 17. Seguros de vida y rentas temporales o vita"
+    ],
+    [
+      "BOE-A-1998-27047",
+      "title2",
+      "art-1",
+      "Artículo 1. Objeto del presente Reglamento."
+    ],
+    [
+      "BOE-A-1998-27047",
+      "title3",
+      "art-11",
+      "Artículo 11. Normas aplicables."
+    ],
+    [
+      "BOE-A-1998-27047",
+      "title3",
+      "art-32",
+      "Artículo 32. Provisión de seguros de vida."
+    ],
+    [
+      "BOE-A-1998-27047",
+      "title3",
+      "art-37",
+      "Artículo 37. Provisión de seguros de vida cuando el tom"
+    ],
+    [
+      "BOE-A-1998-27047",
+      "title3",
+      "art-47",
+      "Artículo 47. Provisión del seguro de enfermedad."
+    ],
+    [
+      "BOE-A-1998-27047",
+      "title3",
+      "art-49",
+      "Artículo 49. Provisiones técnicas a cubrir."
+    ],
+    [
+      "BOE-A-1998-27047",
+      "title3",
+      "art-54",
+      "Artículo 54. Inversiones cuyo riesgo de inversión sea a"
+    ],
+    [
+      "BOE-A-1998-27047",
+      "title3",
+      "art-59",
+      "Artículo 59. Patrimonio propio no comprometido."
+    ],
+    [
+      "BOE-A-1998-27047",
+      "title3",
+      "art-76",
+      "Artículo 76. Pólizas y tarifas de primas."
+    ],
+    [
+      "BOE-A-1998-27047",
+      "title3",
+      "art-104",
+      "Artículo 104. Deber general de información al tomador."
+    ],
+    [
+      "BOE-A-1998-27047",
+      "title3",
+      "art-105",
+      "Artículo 105. Deber particular de información en el cas"
+    ],
+    [
+      "BOE-A-1998-27047",
+      "title3",
+      "art-105-bis",
+      "Artículo 105 bis. Deber particular de información en el"
+    ],
+    [
+      "BOE-A-1998-27047",
+      "title3",
+      "art-106",
+      "Artículo 106. Seguros colectivos."
+    ],
+    [
+      "BOE-A-1998-27047",
+      "title3",
+      "art-107",
+      "Artículo 107. Constancia de la recepción de la informac"
+    ],
+    [
+      "BOE-A-1998-27047",
+      "title4",
+      "art-130",
+      "Artículo 130. Deber de información al tomador del segur"
     ]
   ],
   "tomadores": [
@@ -12489,6 +12711,120 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title9",
       "art-192",
       "Artículo 192. Infracciones."
+    ],
+    [
+      "BOE-A-1998-27047",
+      "title3",
+      "art-12",
+      "Artículo 12. Estatutos."
+    ],
+    [
+      "BOE-A-1998-27047",
+      "title3",
+      "art-26",
+      "Artículo 26. Ejecución del programa de actividades."
+    ],
+    [
+      "BOE-A-1998-27047",
+      "title3",
+      "art-34",
+      "Artículo 34. Tablas de mortalidad, de supervivencia, de"
+    ],
+    [
+      "BOE-A-1998-27047",
+      "title3",
+      "art-38",
+      "Artículo 38. Provisión de participación en beneficios y"
+    ],
+    [
+      "BOE-A-1998-27047",
+      "title3",
+      "art-40",
+      "Artículo 40. Provisión de prestaciones pendientes de li"
+    ],
+    [
+      "BOE-A-1998-27047",
+      "title3",
+      "art-52-ter",
+      "Artículo 52 ter. Instrumentos derivados contratados com"
+    ],
+    [
+      "BOE-A-1998-27047",
+      "title3",
+      "art-57",
+      "Artículo 57. Obligaciones de las entidades aseguradoras"
+    ],
+    [
+      "BOE-A-1998-27047",
+      "title3",
+      "art-59",
+      "Artículo 59. Patrimonio propio no comprometido."
+    ],
+    [
+      "BOE-A-1998-27047",
+      "title3",
+      "art-70",
+      "Artículo 70. Cesión de cartera."
+    ],
+    [
+      "BOE-A-1998-27047",
+      "title3",
+      "art-71",
+      "Artículo 71. Transformación de entidades aseguradoras."
+    ],
+    [
+      "BOE-A-1998-27047",
+      "title3",
+      "art-72",
+      "Artículo 72. Fusión de entidades aseguradoras."
+    ],
+    [
+      "BOE-A-1998-27047",
+      "title3",
+      "art-73",
+      "Artículo 73. Escisión de entidades aseguradoras."
+    ],
+    [
+      "BOE-A-1998-27047",
+      "title3",
+      "art-84",
+      "Artículo 84. Vencimiento anticipado de los contratos de"
+    ],
+    [
+      "BOE-A-1998-27047",
+      "title3",
+      "art-85",
+      "Artículo 85. Cesión de oficio de la cartera de seguros "
+    ],
+    [
+      "BOE-A-1998-27047",
+      "title3",
+      "art-90",
+      "Artículo 90. Intervención administrativa de las entidad"
+    ],
+    [
+      "BOE-A-1998-27047",
+      "title3",
+      "art-91",
+      "Artículo 91. Intervención en la liquidación."
+    ],
+    [
+      "BOE-A-1998-27047",
+      "title3",
+      "art-92",
+      "Artículo 92. Intervención para garantizar el correcto c"
+    ],
+    [
+      "BOE-A-1998-27047",
+      "title3",
+      "art-97",
+      "Artículo 97. Cesión de cartera."
+    ],
+    [
+      "BOE-A-1998-27047",
+      "title4",
+      "art-129",
+      "Artículo 129. Cesión de cartera."
     ]
   ],
   "tome": [
@@ -12917,6 +13253,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title7",
       "art-156",
       "Artículo 156."
+    ],
+    [
+      "BOE-A-2020-15394",
+      "title3",
+      "art-23",
+      "Artículo 23. Estudios en centros docentes de otros país"
     ]
   ],
   "tomen": [
@@ -13249,6 +13591,24 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title32",
       "art-682",
       "Artículo 682."
+    ],
+    [
+      "BOE-A-2003-7527",
+      "title2",
+      "art-90",
+      "Artículo 90. Concesión de las licencias."
+    ],
+    [
+      "BOE-A-1994-28964",
+      "title1",
+      "art-1",
+      "Artículo 1. Ámbito de la Ley."
+    ],
+    [
+      "BOE-A-2015-1161",
+      "title3",
+      "art-26",
+      "Artículo 26. Deber de secreto."
     ]
   ],
   "toxicomanos": [
@@ -13825,6 +14185,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title6",
       "art-83",
       "Artículo 83. Tasa de aproximación."
+    ],
+    [
+      "BOE-A-2015-14283",
+      "title3",
+      "art-17",
+      "Artículo 17. Criterios de evaluación."
     ]
   ],
   "torturas": [
@@ -13881,6 +14247,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title3",
       "art-14",
       "Artículo 14."
+    ],
+    [
+      "BOE-A-2015-3439",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "toga": [
@@ -14591,6 +14963,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title4",
       "art-126",
       "Artículo 126. Obras dentro y sobre el dominio público h"
+    ],
+    [
+      "BOE-A-2004-4163",
+      "title5",
+      "art-35",
+      "Artículo 35. Carácter temático de la cartografía catast"
     ]
   ],
   "topograficas": [
@@ -14647,6 +15025,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title3",
       "art-8",
       "Artículo 8."
+    ],
+    [
+      "BOE-A-2004-4163",
+      "title5",
+      "art-35",
+      "Artículo 35. Carácter temático de la cartografía catast"
     ]
   ],
   "torneo": [
@@ -15149,6 +15533,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title6",
       "art-62",
       "Artículo 62. Participación de las Comunidades Autónomas"
+    ],
+    [
+      "BOE-A-2003-7527",
+      "title2",
+      "art-58",
+      "Artículo 58. Períodos de cotización condicionantes del "
     ]
   ],
   "topes": [
@@ -15313,6 +15703,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title8",
       "art-120",
       "Artículo 120. Bases y tipos de cotización a la Segurida"
+    ],
+    [
+      "BOE-A-2026-3215",
+      "title9",
+      "art-25",
+      "Artículo 25. Aportación de las personas usuarias y sus "
     ]
   ],
   "toxicidad": [
@@ -16501,6 +16897,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title22",
       "art-234",
       "Artículo 234."
+    ],
+    [
+      "BOE-A-2015-3439",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "tomaron": [
@@ -18109,6 +18511,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title17",
       "art-29-10",
       "Artículo 29. Condiciones para admitir el deterioro temp"
+    ],
+    [
+      "BOE-A-1998-27047",
+      "title3",
+      "art-61",
+      "Artículo 61. Cuantía mínima del margen de solvencia en "
     ]
   ],
   "tobarra": [
@@ -18307,6 +18715,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title3",
       "art-150",
       "Artículo 150. Módulo de riesgo de suscripción del segur"
+    ],
+    [
+      "BOE-A-1998-27047",
+      "title3",
+      "art-62",
+      "Artículo 62. Cuantía mínima del margen de solvencia en "
     ]
   ],
   "tordesillas": [
@@ -18471,6 +18885,18 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title5",
       "art-116",
       "Artículo 116. Declaración de interés general de determi"
+    ],
+    [
+      "BOE-A-2025-1560",
+      "title2",
+      "art-20",
+      "Artículo 20. Reducción del precio de abonos y títulos m"
+    ],
+    [
+      "BOE-A-2025-1560",
+      "title2",
+      "art-63",
+      "Artículo 63. Régimen transitorio."
     ]
   ],
   "torremocha": [

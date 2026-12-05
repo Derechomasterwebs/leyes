@@ -2475,6 +2475,18 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title3",
       "art-10",
       "Artículo 10. Autenticidad e integridad de la factura el"
+    ],
+    [
+      "BOE-A-2015-3439",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2019-15790",
+      "title2",
+      "art-3",
+      "Artículo 3. Modificación de la Ley 39/2015, de 1 de oct"
     ]
   ],
   "aviso": [
@@ -3341,6 +3353,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title4",
       "art-13",
       "Artículo 13. Condiciones de trabajo."
+    ],
+    [
+      "BOE-A-2015-1161",
+      "title3",
+      "art-12",
+      "Artículo 12. Lugar y tiempo de las actuaciones."
     ]
   ],
   "avalen": [
@@ -3761,6 +3779,18 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title3",
       "art-14",
       "Artículo 14. Elección de los representantes de los alum"
+    ],
+    [
+      "BOE-A-1998-27047",
+      "title3",
+      "art-50",
+      "Artículo 50. Bienes y derechos aptos para la inversión "
+    ],
+    [
+      "BOE-A-1998-27047",
+      "title3",
+      "art-53",
+      "Artículo 53. Límites de diversificación y dispersión."
     ]
   ],
   "avanza": [
@@ -3897,6 +3927,24 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-1991-14392",
+      "title4",
+      "art-25",
+      "Artículo 25. Valoración de las deudas."
+    ],
+    [
+      "BOE-A-2025-1560",
+      "title4",
+      "art-76",
+      "Artículo 76. Aprobación de una Línea de avales por cuen"
+    ],
+    [
+      "BOE-A-1998-27047",
+      "title3",
+      "art-51",
+      "Artículo 51. Titularidad y situación de las inversiones"
     ]
   ],
   "avalar": [
@@ -4251,6 +4299,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title8",
       "art-163",
       "Artículo 163."
+    ],
+    [
+      "BOE-A-1991-14392",
+      "title4",
+      "art-25",
+      "Artículo 25. Valoración de las deudas."
     ]
   ],
   "avances": [
@@ -4787,6 +4841,18 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title4",
       "art-19",
       "Artículo 19. Funciones del Consejo."
+    ],
+    [
+      "BOE-A-2013-8554",
+      "title4",
+      "art-20",
+      "Artículo 20. Funciones."
+    ],
+    [
+      "BOE-A-2013-8554",
+      "title7",
+      "art-28",
+      "Artículo 28. Designación de la Autoridad de Ejecución e"
     ]
   ],
   "averias": [
@@ -5125,6 +5191,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title8",
       "art-77",
       "Artículo 77. Reservas."
+    ],
+    [
+      "BOE-A-1998-27047",
+      "title3",
+      "art-120",
+      "Artículo 120. Junta Consultiva de Seguros."
     ]
   ],
   "aviones": [
@@ -5247,6 +5319,24 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title6",
       "art-81",
       "Artículo 81. Tasa de aterrizaje."
+    ],
+    [
+      "BOE-A-1991-14392",
+      "title4",
+      "art-18",
+      "Artículo 18. Joyas, pieles de carácter suntuario y vehí"
+    ],
+    [
+      "BOE-A-2022-16402",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2022-16402",
+      "title1",
+      "art-2",
+      "Artículo 2. Exclusiones."
     ]
   ],
   "avion": [
@@ -5339,6 +5429,30 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title2",
       "art-56",
       "Artículo 56."
+    ],
+    [
+      "BOE-A-2015-2670",
+      "title3",
+      "art-13",
+      "Artículo 13. Convalidaciones."
+    ],
+    [
+      "BOE-A-2015-2670",
+      "title4",
+      "art-14",
+      "Artículo 14. Procedimiento."
+    ],
+    [
+      "BOE-A-1960-10905",
+      "title12",
+      "articulo-noventa-y-tres",
+      "Artículo noventa y tres."
+    ],
+    [
+      "BOE-A-1990-2613",
+      "title3",
+      "art-15",
+      "Artículo 15."
     ]
   ],
   "aviacion": [
@@ -6549,6 +6663,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title3",
       "art-10",
       "Artículo 10. Autenticidad e integridad de la factura el"
+    ],
+    [
+      "BOE-A-2019-15790",
+      "title2",
+      "art-3",
+      "Artículo 3. Modificación de la Ley 39/2015, de 1 de oct"
     ]
   ],
   "avanzar": [
@@ -7081,6 +7201,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title34",
       "art-759",
       "Artículo 759."
+    ],
+    [
+      "BOE-A-2015-3439",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "avenidas": [
@@ -7817,6 +7943,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title1",
       "art-6",
       "Artículo 6. Comisión Delegada del Gobierno para la Agen"
+    ],
+    [
+      "BOE-A-1990-9664",
+      "title2",
+      "art-18",
+      "Art. 18."
     ]
   ],
   "avanzados": [
@@ -8127,6 +8259,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title5",
       "art-129",
       "Artículo 129. Obligación de auxilio."
+    ],
+    [
+      "BOE-A-1990-2613",
+      "title3",
+      "art-16",
+      "Artículo 16."
     ]
   ],
   "avenencia": [
@@ -8243,6 +8381,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title10",
       "art-59",
       "Artículo 59. Requisitos de aplicación."
+    ],
+    [
+      "BOE-A-1991-14392",
+      "title4",
+      "art-18",
+      "Artículo 18. Joyas, pieles de carácter suntuario y vehí"
     ]
   ],
   "averiguaciones": [
@@ -8553,6 +8697,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title48",
       "art-817",
       "Artículo 817."
+    ],
+    [
+      "BOE-A-2003-7527",
+      "title2",
+      "art-61",
+      "Artículo 61. Reconocimiento de los derechos derivados d"
     ]
   ],
   "avalistas": [
@@ -9539,6 +9689,30 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title11",
       "articulo-setenta-y-nueve",
       "Artículo setenta y nueve."
+    ],
+    [
+      "BOE-A-1960-10905",
+      "title12",
+      "articulo-ciento-ocho",
+      "Artículo ciento ocho."
+    ],
+    [
+      "BOE-A-1960-10905",
+      "title13",
+      "articulo-ciento-dieciseis",
+      "Artículo ciento dieciséis."
+    ],
+    [
+      "BOE-A-1960-10905",
+      "title13",
+      "articulo-ciento-dieciocho",
+      "Artículo ciento dieciocho."
+    ],
+    [
+      "BOE-A-1960-10905",
+      "title13",
+      "articulo-ciento-veinticuatro",
+      "Artículo ciento veinticuatro."
     ]
   ],
   "avanzaran": [
@@ -10259,6 +10433,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title5",
       "art-54",
       "Artículo 54. Importe de los avales del Estado."
+    ],
+    [
+      "BOE-A-2008-821",
+      "title6",
+      "art-47",
+      "Artículo 47. Requisitos para la obtención de la beca y "
     ]
   ],
   "avise": [
@@ -11119,6 +11299,18 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title1",
       "art-2",
       "Artículo 2. Reducción del precio del billete para jóven"
+    ],
+    [
+      "BOE-A-2025-1560",
+      "title2",
+      "art-20",
+      "Artículo 20. Reducción del precio de abonos y títulos m"
+    ],
+    [
+      "BOE-A-2025-1560",
+      "title2",
+      "art-63",
+      "Artículo 63. Régimen transitorio."
     ]
   ],
   "avalanchas": [

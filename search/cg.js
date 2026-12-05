@@ -82,5 +82,13 @@ window.BOE_SEARCH_SHARDS["cg"] = {
       "articulo-primero-modificacion-del-reglamento-electrotecnico-",
       "Artículo primero. Modificación del Reglamento electroté"
     ]
+  ],
+  "cga": [
+    [
+      "BOE-A-2015-2670",
+      "title2",
+      "art-5",
+      "Artículo 5. Instrucción."
+    ]
   ]
 };

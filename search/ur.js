@@ -5491,6 +5491,12 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title33",
       "art-526",
       "Artículo 526."
+    ],
+    [
+      "BOE-A-2019-2557",
+      "title2",
+      "art-7",
+      "Artículo 7. Emisión del informe de compatibilidad."
     ]
   ],
   "urbano": [
@@ -8119,6 +8125,30 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title4",
       "art-42",
       "Artículo 42. Enajenación de viviendas ocupadas."
+    ],
+    [
+      "BOE-A-2004-4163",
+      "title4",
+      "art-23",
+      "Artículo 23. Criterios y límites del valor catastral."
+    ],
+    [
+      "BOE-A-1978-14187",
+      "title1",
+      "articulo-primero",
+      "Artículo primero."
+    ],
+    [
+      "BOE-A-1978-14187",
+      "title1",
+      "articulo-tercero",
+      "Artículo tercero."
+    ],
+    [
+      "BOE-A-1960-10905",
+      "title9",
+      "articulo-cincuenta-y-uno-bis-integracion-en-el-planeamiento-",
+      "Artículo cincuenta y uno bis. Integración en el planeam"
     ]
   ],
   "urbanos": [
@@ -9545,6 +9575,18 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title27",
       "art-319",
       "Artículo 319."
+    ],
+    [
+      "BOE-A-2003-21616",
+      "title1",
+      "art-7",
+      "Artículo 7. Inaplicación de la ley."
+    ],
+    [
+      "BOE-A-1998-27047",
+      "title3",
+      "art-50",
+      "Artículo 50. Bienes y derechos aptos para la inversión "
     ]
   ],
   "urbanisticos": [
@@ -10009,6 +10051,36 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title6",
       "art-79",
       "Artículo 79."
+    ],
+    [
+      "BOE-A-2004-4163",
+      "title4",
+      "art-14",
+      "Artículo 14. Procedimiento de incorporación mediante co"
+    ],
+    [
+      "BOE-A-2004-4163",
+      "title4",
+      "art-25",
+      "Artículo 25. Contenido de las ponencias de valores."
+    ],
+    [
+      "BOE-A-2004-4163",
+      "title4",
+      "art-30",
+      "Artículo 30. Procedimiento simplificado de valoración c"
+    ],
+    [
+      "BOE-A-1978-14187",
+      "title1",
+      "articulo-tercero",
+      "Artículo tercero."
+    ],
+    [
+      "BOE-A-1960-10905",
+      "title9",
+      "articulo-cincuenta-y-uno-bis-integracion-en-el-planeamiento-",
+      "Artículo cincuenta y uno bis. Integración en el planeam"
     ]
   ],
   "urbana": [
@@ -12641,6 +12713,18 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2004-4163",
+      "title3",
+      "art-7",
+      "Artículo 7. Bienes inmuebles urbanos y rústicos."
+    ],
+    [
+      "BOE-A-2004-4163",
+      "title4",
+      "art-30",
+      "Artículo 30. Procedimiento simplificado de valoración c"
     ]
   ],
   "urbanizables": [
@@ -12673,6 +12757,18 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title2",
       "articulo-decimo-modificacion-del-texto-refundido-de-la-ley-d",
       "Artículo décimo. Modificación del Texto Refundido de la"
+    ],
+    [
+      "BOE-A-2004-4163",
+      "title3",
+      "art-7",
+      "Artículo 7. Bienes inmuebles urbanos y rústicos."
+    ],
+    [
+      "BOE-A-2004-4163",
+      "title4",
+      "art-30",
+      "Artículo 30. Procedimiento simplificado de valoración c"
     ]
   ],
   "urbanisticamente": [
@@ -13033,6 +13129,12 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title4",
       "art-124",
       "Artículo 124."
+    ],
+    [
+      "BOE-A-1978-14187",
+      "title1",
+      "articulo-tercero",
+      "Artículo tercero."
     ]
   ],
   "urgel": [

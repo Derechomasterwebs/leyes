@@ -679,6 +679,36 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title9",
       "art-61",
       "Artículo 61. Incremento de cuantía de la ayuda para jóv"
+    ],
+    [
+      "BOE-A-1991-14392",
+      "title2",
+      "art-4",
+      "Artículo 4. Bienes y derechos exentos."
+    ],
+    [
+      "BOE-A-2025-1560",
+      "title2",
+      "art-13",
+      "Artículo 13. Compatibilidad de las medidas de apoyo."
+    ],
+    [
+      "BOE-A-2004-4163",
+      "title7",
+      "art-40",
+      "Artículo 40. Sujetos obligados."
+    ],
+    [
+      "BOE-A-1998-27047",
+      "title3",
+      "art-6",
+      "Artículo 6. Efectos de la autorización. Entidades no au"
+    ],
+    [
+      "BOE-A-1998-27047",
+      "title3",
+      "art-25",
+      "Artículo 25. Peculiaridades del programa de actividades"
     ]
   ],
   "otorgado": [
@@ -6331,6 +6361,12 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title4",
       "art-30",
       "Artículo 30."
+    ],
+    [
+      "BOE-A-2019-15790",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley Orgánica 4/2015, de "
     ]
   ],
   "otorgue": [
@@ -9603,6 +9639,12 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title11",
       "art-156",
       "Artículo 156."
+    ],
+    [
+      "BOE-A-2015-3439",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "otorgandole": [
@@ -9913,6 +9955,42 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title1",
       "art-66",
       "Artículo 66. Derecho de oposición de los acreedores."
+    ],
+    [
+      "BOE-A-2004-4163",
+      "title4",
+      "art-18",
+      "Artículo 18. Procedimientos de subsanación de discrepan"
+    ],
+    [
+      "BOE-A-2004-4163",
+      "title7",
+      "art-40",
+      "Artículo 40. Sujetos obligados."
+    ],
+    [
+      "BOE-A-2004-4163",
+      "title7",
+      "art-41",
+      "Artículo 41. Documentos acreditativos de la referencia "
+    ],
+    [
+      "BOE-A-2004-4163",
+      "title7",
+      "art-47",
+      "Artículo 47. Constancia de la referencia catastral en d"
+    ],
+    [
+      "BOE-A-2004-4163",
+      "title7",
+      "art-48",
+      "Artículo 48. Constancia registral de la referencia cata"
+    ],
+    [
+      "BOE-A-2004-4163",
+      "title7",
+      "art-49",
+      "Artículo 49. Constatación de la referencia catastral."
     ]
   ],
   "otorgaran": [
@@ -10617,6 +10695,18 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title6",
       "art-77",
       "Artículo 77. Cuantificación de la tasa por reserva del "
+    ],
+    [
+      "BOE-A-2025-1560",
+      "title2",
+      "art-9",
+      "Artículo 9. Procedimiento de concesión."
+    ],
+    [
+      "BOE-A-2025-1560",
+      "title2",
+      "art-38",
+      "Artículo 38. Procedimiento de concesión."
     ]
   ],
   "otorgarlos": [
@@ -11329,6 +11419,12 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title54",
       "art-973",
       "Artículo 973."
+    ],
+    [
+      "BOE-A-1997-11825",
+      "title2",
+      "art-8",
+      "Artículo 8. Resolución."
     ]
   ],
   "otorgable": [
@@ -11707,6 +11803,12 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title6",
       "art-25",
       "Artículo 25. La evaluación final del periodo de residen"
+    ],
+    [
+      "BOE-A-2020-6838",
+      "title3",
+      "art-11",
+      "Artículo 11. Cobertura por cuenta del Estado de los rie"
     ]
   ],
   "otorgaren": [

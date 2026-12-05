@@ -1317,6 +1317,18 @@ window.BOE_SEARCH_SHARDS["ah"] = {
       "title5",
       "art-54",
       "Artículo 54. Importe de los avales del Estado."
+    ],
+    [
+      "BOE-A-1978-14187",
+      "title1",
+      "articulo-quinto",
+      "Artículo quinto."
+    ],
+    [
+      "BOE-A-1995-26716",
+      "title3",
+      "art-73",
+      "Artículo 73. Contabilidad, resultados y reservas."
     ]
   ],
   "ahorradores": [

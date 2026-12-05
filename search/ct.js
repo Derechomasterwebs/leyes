@@ -86,5 +86,13 @@ window.BOE_SEARCH_SHARDS["ct"] = {
       "art-12",
       "Artículo 12. Coordinación operativa del proveedor de se"
     ]
+  ],
+  "ctotal": [
+    [
+      "BOE-A-2008-821",
+      "title1",
+      "art-9",
+      "Artículo 9. Modalidades de las becas en las enseñanzas "
+    ]
   ]
 };

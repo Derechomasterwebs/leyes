@@ -313,6 +313,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title5",
       "art-185",
       "Artículo 185."
+    ],
+    [
+      "BOE-A-2004-4163",
+      "title3",
+      "art-7",
+      "Artículo 7. Bienes inmuebles urbanos y rústicos."
     ]
   ],
   "municipal": [
@@ -8811,6 +8817,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title33",
       "art-526",
       "Artículo 526."
+    ],
+    [
+      "BOE-A-2003-21616",
+      "title6",
+      "art-20",
+      "Artículo 20. Obras y mejoras a cargo del arrendatario."
     ]
   ],
   "muladares": [
@@ -9519,6 +9531,18 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-3",
       "Artículo 3. Introducción en el mercado o puesta en serv"
+    ],
+    [
+      "BOE-A-2019-6607",
+      "title2",
+      "art-6",
+      "Artículo 6. Muestreo."
+    ],
+    [
+      "BOE-A-2019-6607",
+      "title2",
+      "art-21",
+      "Artículo 21. Autorización y controles de centros de cer"
     ]
   ],
   "muestre": [
@@ -9773,6 +9797,18 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title6",
       "art-52",
       "Artículo 52. Contabilidad."
+    ],
+    [
+      "BOE-A-2015-3439",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2019-11398",
+      "title6",
+      "art-50",
+      "Artículo 50. Tipología de derechos preferentes."
     ]
   ],
   "multidisciplinar": [
@@ -10075,6 +10111,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title2",
       "art-4",
       "Artículo 4. Objeto."
+    ],
+    [
+      "BOE-A-2019-16636",
+      "title1",
+      "art-14",
+      "Artículo 14. Comisión Nacional de Coordinación en mater"
     ]
   ],
   "multilingues": [
@@ -14075,6 +14117,18 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title8",
       "art-76",
       "Artículo 76. Límites de indemnización."
+    ],
+    [
+      "BOE-A-2003-21616",
+      "title2",
+      "art-9",
+      "Artículo 9. Capacidad y limitaciones a la extensión del"
+    ],
+    [
+      "BOE-A-2003-7527",
+      "title2",
+      "art-121",
+      "Artículo 121. Beneficiarios del subsidio."
     ]
   ],
   "multiple": [
@@ -14491,6 +14545,54 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title2",
       "art-3",
       "Artículo 3. Circunscripción consular."
+    ],
+    [
+      "BOE-A-2003-7527",
+      "title2",
+      "art-47",
+      "Artículo 47. Prestaciones."
+    ],
+    [
+      "BOE-A-2003-7527",
+      "title2",
+      "art-118",
+      "Artículo 118. Modalidades de las prestaciones."
+    ],
+    [
+      "BOE-A-2003-7527",
+      "title2",
+      "art-120",
+      "Artículo 120. Características."
+    ],
+    [
+      "BOE-A-2003-7527",
+      "title2",
+      "art-123",
+      "Artículo 123. Características."
+    ],
+    [
+      "BOE-A-2003-7527",
+      "title2",
+      "art-125",
+      "Artículo 125. Cuantía de la prestación."
+    ],
+    [
+      "BOE-A-2003-7527",
+      "title2",
+      "art-126",
+      "Artículo 126. Pago de las ayudas económicas en los caso"
+    ],
+    [
+      "BOE-A-2003-7527",
+      "title2",
+      "art-127",
+      "Artículo 127. Compatibilidades."
+    ],
+    [
+      "BOE-A-2003-7527",
+      "title2",
+      "art-128",
+      "Artículo 128. Incompatibilidades."
     ]
   ],
   "muerte": [
@@ -15983,6 +16085,318 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title4",
       "art-21",
       "Artículo 21. Recursos económicos."
+    ],
+    [
+      "BOE-A-2003-7527",
+      "title2",
+      "art-6",
+      "Artículo 6. Mutualistas."
+    ],
+    [
+      "BOE-A-2003-7527",
+      "title2",
+      "art-10",
+      "Artículo 10. Baja, mantenimiento facultativo y suspensi"
+    ],
+    [
+      "BOE-A-2003-7527",
+      "title2",
+      "art-11",
+      "Artículo 11. Pensionistas de jubilación del sistema de "
+    ],
+    [
+      "BOE-A-2003-7527",
+      "title2",
+      "art-12",
+      "Artículo 12. Cambio de cuerpo y afiliación a más de un "
+    ],
+    [
+      "BOE-A-2003-7527",
+      "title2",
+      "art-13",
+      "Artículo 13. Funcionarios en prácticas."
+    ],
+    [
+      "BOE-A-2003-7527",
+      "title2",
+      "art-14",
+      "Artículo 14. Tramitación de la afiliación, altas y baja"
+    ],
+    [
+      "BOE-A-2003-7527",
+      "title2",
+      "art-15",
+      "Artículo 15. Beneficiarios de los mutualistas."
+    ],
+    [
+      "BOE-A-2003-7527",
+      "title2",
+      "art-16",
+      "Artículo 16. Beneficiarios en caso de fallecimiento, se"
+    ],
+    [
+      "BOE-A-2003-7527",
+      "title2",
+      "art-17",
+      "Artículo 17. Reconocimiento y mantenimiento del derecho"
+    ],
+    [
+      "BOE-A-2003-7527",
+      "title2",
+      "art-20",
+      "Artículo 20. Suministro de información."
+    ],
+    [
+      "BOE-A-2003-7527",
+      "title2",
+      "art-21",
+      "Artículo 21. Obligaciones y derechos referentes a la in"
+    ],
+    [
+      "BOE-A-2003-7527",
+      "title2",
+      "art-23",
+      "Artículo 23. Sujetos obligados al cumplimiento de la ob"
+    ],
+    [
+      "BOE-A-2003-7527",
+      "title2",
+      "art-24",
+      "Artículo 24. Nacimiento, duración y extinción de la obl"
+    ],
+    [
+      "BOE-A-2003-7527",
+      "title2",
+      "art-25",
+      "Artículo 25. Contenido de la obligación de cotizar."
+    ],
+    [
+      "BOE-A-2003-7527",
+      "title2",
+      "art-27",
+      "Artículo 27. Régimen general de cotización."
+    ],
+    [
+      "BOE-A-2003-7527",
+      "title2",
+      "art-28",
+      "Artículo 28. Régimen singular de cotización."
+    ],
+    [
+      "BOE-A-2003-7527",
+      "title2",
+      "art-29",
+      "Artículo 29. Pago de las cuotas durante el mantenimient"
+    ],
+    [
+      "BOE-A-2003-7527",
+      "title2",
+      "art-31",
+      "Artículo 31. Sujetos responsables del ingreso de las cu"
+    ],
+    [
+      "BOE-A-2003-7527",
+      "title2",
+      "art-35",
+      "Artículo 35. Documentación de los ingresos."
+    ],
+    [
+      "BOE-A-2003-7527",
+      "title2",
+      "art-36",
+      "Artículo 36. Justificantes de pago."
+    ],
+    [
+      "BOE-A-2003-7527",
+      "title2",
+      "art-40",
+      "Artículo 40. Devolución de cuotas."
+    ],
+    [
+      "BOE-A-2003-7527",
+      "title2",
+      "art-46",
+      "Artículo 46. Contingencias protegidas."
+    ],
+    [
+      "BOE-A-2003-7527",
+      "title2",
+      "art-47",
+      "Artículo 47. Prestaciones."
+    ],
+    [
+      "BOE-A-2003-7527",
+      "title2",
+      "art-49",
+      "Artículo 49. Condiciones del derecho a las prestaciones"
+    ],
+    [
+      "BOE-A-2003-7527",
+      "title2",
+      "art-55",
+      "Artículo 55. Reintegro de prestaciones indebidas."
+    ],
+    [
+      "BOE-A-2003-7527",
+      "title2",
+      "art-67",
+      "Artículo 67. Beneficiarios de asistencia sanitaria por "
+    ],
+    [
+      "BOE-A-2003-7527",
+      "title2",
+      "art-68",
+      "Artículo 68. Beneficiarios de la asistencia sanitaria p"
+    ],
+    [
+      "BOE-A-2003-7527",
+      "title2",
+      "art-69",
+      "Artículo 69. Beneficiarias de la asistencia sanitaria p"
+    ],
+    [
+      "BOE-A-2003-7527",
+      "title2",
+      "art-77",
+      "Artículo 77. Asistencia sanitaria prestada por medios p"
+    ],
+    [
+      "BOE-A-2003-7527",
+      "title2",
+      "art-86",
+      "Artículo 86. Asistencia sanitaria a los mutualistas des"
+    ],
+    [
+      "BOE-A-2003-7527",
+      "title2",
+      "art-87",
+      "Artículo 87. Asistencia sanitaria a los mutualistas y b"
+    ],
+    [
+      "BOE-A-2003-7527",
+      "title2",
+      "art-92",
+      "Artículo 92. Duración y extinción de la situación de in"
+    ],
+    [
+      "BOE-A-2003-7527",
+      "title2",
+      "art-95",
+      "Artículo 95. Beneficiarios, nacimiento, duración y exti"
+    ],
+    [
+      "BOE-A-2003-7527",
+      "title2",
+      "art-99",
+      "Artículo 99. Situaciones protegidas."
+    ],
+    [
+      "BOE-A-2003-7527",
+      "title2",
+      "art-114",
+      "Artículo 114. Beneficiarios de las prestaciones por inc"
+    ],
+    [
+      "BOE-A-2003-7527",
+      "title2",
+      "art-120",
+      "Artículo 120. Características."
+    ],
+    [
+      "BOE-A-2003-7527",
+      "title2",
+      "art-121",
+      "Artículo 121. Beneficiarios del subsidio."
+    ],
+    [
+      "BOE-A-2003-7527",
+      "title2",
+      "art-130",
+      "Artículo 130. Acción formativa."
+    ],
+    [
+      "BOE-A-2003-7527",
+      "title2",
+      "art-131",
+      "Artículo 131. Asistencia al pensionista."
+    ],
+    [
+      "BOE-A-2003-7527",
+      "title2",
+      "art-138",
+      "Artículo 138. Causantes y beneficiarios de la asistenci"
+    ],
+    [
+      "BOE-A-2003-7527",
+      "title2",
+      "art-142",
+      "Artículo 142. Recursos económicos."
+    ],
+    [
+      "BOE-A-2003-7527",
+      "title2",
+      "art-158",
+      "Artículo 158. Disposiciones generales."
+    ],
+    [
+      "BOE-A-2003-7527",
+      "title2",
+      "art-159",
+      "Artículo 159. Infracciones de los mutualistas y benefic"
+    ],
+    [
+      "BOE-A-2003-7527",
+      "title2",
+      "art-160",
+      "Artículo 160. Sanciones a los mutualistas y beneficiari"
+    ],
+    [
+      "BOE-A-2003-7527",
+      "title2",
+      "art-162",
+      "Artículo 162. Procedimiento."
+    ],
+    [
+      "BOE-A-2003-7527",
+      "title2",
+      "art-163",
+      "Artículo 163. Recursos y prescripción."
+    ],
+    [
+      "BOE-A-1998-27047",
+      "title3",
+      "art-11",
+      "Artículo 11. Normas aplicables."
+    ],
+    [
+      "BOE-A-1998-27047",
+      "title3",
+      "art-12",
+      "Artículo 12. Estatutos."
+    ],
+    [
+      "BOE-A-1998-27047",
+      "title3",
+      "art-13",
+      "Artículo 13. Derechos de los mutualistas."
+    ],
+    [
+      "BOE-A-1998-27047",
+      "title3",
+      "art-14",
+      "Artículo 14. Obligaciones de los mutualistas."
+    ],
+    [
+      "BOE-A-1998-27047",
+      "title3",
+      "art-16",
+      "Artículo 16. Composición y competencias de la Asamblea "
+    ],
+    [
+      "BOE-A-1998-27047",
+      "title3",
+      "art-18",
+      "Artículo 18. Composición del Consejo de Administración."
     ]
   ],
   "mujer": [
@@ -18575,6 +18989,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title4",
       "art-45",
       "Artículo 45. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-1995-26716",
+      "title2",
+      "art-30",
+      "Artículo 30. Recursos financieros."
     ]
   ],
   "multimodal": [
@@ -21875,6 +22295,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title30",
       "art-655",
       "Artículo 655."
+    ],
+    [
+      "BOE-A-2004-4163",
+      "title3",
+      "art-6",
+      "Artículo 6. Concepto y clases de bienes inmuebles."
     ]
   ],
   "mutua": [
@@ -23475,6 +23901,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title3",
       "art-12",
       "Artículo 12. Medidas para las enseñanzas artísticas sup"
+    ],
+    [
+      "BOE-A-2008-821",
+      "title3",
+      "art-18",
+      "Artículo 18. Enseñanzas de bachillerato, enseñanzas pro"
     ]
   ],
   "multilateralidad": [
@@ -24203,6 +24635,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title4",
       "art-40",
       "Artículo 40. Determinación inicial de las pensiones del"
+    ],
+    [
+      "BOE-A-2003-7527",
+      "title2",
+      "art-133",
+      "Artículo 133. Subsidio por defunción."
     ]
   ],
   "mutual": [
@@ -24343,6 +24781,96 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title6",
       "art-387",
       "Artículo 387. Datos relativos a la primera inscripción "
+    ],
+    [
+      "BOE-A-1998-27047",
+      "title3",
+      "art-4",
+      "Artículo 4. Solicitud y autorización administrativa."
+    ],
+    [
+      "BOE-A-1998-27047",
+      "title3",
+      "art-11",
+      "Artículo 11. Normas aplicables."
+    ],
+    [
+      "BOE-A-1998-27047",
+      "title3",
+      "art-12",
+      "Artículo 12. Estatutos."
+    ],
+    [
+      "BOE-A-1998-27047",
+      "title3",
+      "art-13",
+      "Artículo 13. Derechos de los mutualistas."
+    ],
+    [
+      "BOE-A-1998-27047",
+      "title3",
+      "art-16",
+      "Artículo 16. Composición y competencias de la Asamblea "
+    ],
+    [
+      "BOE-A-1998-27047",
+      "title3",
+      "art-17",
+      "Artículo 17. Adopción de acuerdos por la Asamblea Gener"
+    ],
+    [
+      "BOE-A-1998-27047",
+      "title3",
+      "art-23",
+      "Artículo 23. Normas aplicables a las cooperativas a pri"
+    ],
+    [
+      "BOE-A-1998-27047",
+      "title3",
+      "art-27",
+      "Artículo 27. Capital social y fondo mutual."
+    ],
+    [
+      "BOE-A-1998-27047",
+      "title3",
+      "art-58",
+      "Artículo 58. Obligación de disponer del margen de solve"
+    ],
+    [
+      "BOE-A-1998-27047",
+      "title3",
+      "art-59",
+      "Artículo 59. Patrimonio propio no comprometido."
+    ],
+    [
+      "BOE-A-1998-27047",
+      "title3",
+      "art-60",
+      "Artículo 60. Patrimonio propio no comprometido de los g"
+    ],
+    [
+      "BOE-A-1998-27047",
+      "title3",
+      "art-71",
+      "Artículo 71. Transformación de entidades aseguradoras."
+    ],
+    [
+      "BOE-A-1998-27047",
+      "title3",
+      "art-82",
+      "Artículo 82. Causas de disolución."
+    ],
+    [
+      "BOE-A-1998-27047",
+      "title3",
+      "art-122",
+      "Artículo 122. Registro administrativo de entidades aseg"
+    ],
+    [
+      "BOE-A-1998-27047",
+      "title4",
+      "art-136",
+      "Artículo 136. Establecimiento de sucursales."
     ]
   ],
   "mutualidad": [
@@ -26025,6 +26553,30 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title7",
       "art-115",
       "Artículo 115. Garantía de financiación de los servicios"
+    ],
+    [
+      "BOE-A-2015-14283",
+      "title2",
+      "art-8",
+      "Artículo 8. Importe de las ayudas por paralización defi"
+    ],
+    [
+      "BOE-A-2015-14283",
+      "title3",
+      "art-16",
+      "Artículo 16. Importe de la ayuda."
+    ],
+    [
+      "BOE-A-1998-27047",
+      "title3",
+      "art-41",
+      "Artículo 41. Provisión de siniestros pendientes de decl"
+    ],
+    [
+      "BOE-A-1998-27047",
+      "title3",
+      "art-61",
+      "Artículo 61. Cuantía mínima del margen de solvencia en "
     ]
   ],
   "mutilacion": [
@@ -26665,6 +27217,180 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title12",
       "art-79",
       "Artículo 79. Lesiones, patologías y daños materiales en"
+    ],
+    [
+      "BOE-A-2003-7527",
+      "title1",
+      "articulo-unico-aprobacion-del-reglamento-general-del-mutuali",
+      "Artículo único. Aprobación del Reglamento General del M"
+    ],
+    [
+      "BOE-A-2003-7527",
+      "title2",
+      "art-2",
+      "Artículo 2. Régimen jurídico del Mutualismo administrat"
+    ],
+    [
+      "BOE-A-2003-7527",
+      "title2",
+      "art-3",
+      "Artículo 3. Campo de aplicación del mutualismo administ"
+    ],
+    [
+      "BOE-A-2003-7527",
+      "title2",
+      "art-4",
+      "Artículo 4. Naturaleza de la Mutualidad General de Func"
+    ],
+    [
+      "BOE-A-2003-7527",
+      "title2",
+      "art-13",
+      "Artículo 13. Funcionarios en prácticas."
+    ],
+    [
+      "BOE-A-2003-7527",
+      "title2",
+      "art-14",
+      "Artículo 14. Tramitación de la afiliación, altas y baja"
+    ],
+    [
+      "BOE-A-2003-7527",
+      "title2",
+      "art-15",
+      "Artículo 15. Beneficiarios de los mutualistas."
+    ],
+    [
+      "BOE-A-2003-7527",
+      "title2",
+      "art-16",
+      "Artículo 16. Beneficiarios en caso de fallecimiento, se"
+    ],
+    [
+      "BOE-A-2003-7527",
+      "title2",
+      "art-18",
+      "Artículo 18. Acreditación de los beneficiarios."
+    ],
+    [
+      "BOE-A-2003-7527",
+      "title2",
+      "art-19",
+      "Artículo 19. Incompatibilidades."
+    ],
+    [
+      "BOE-A-2003-7527",
+      "title2",
+      "art-20",
+      "Artículo 20. Suministro de información."
+    ],
+    [
+      "BOE-A-2003-7527",
+      "title2",
+      "art-23",
+      "Artículo 23. Sujetos obligados al cumplimiento de la ob"
+    ],
+    [
+      "BOE-A-2003-7527",
+      "title2",
+      "art-42",
+      "Artículo 42. Prelación de créditos."
+    ],
+    [
+      "BOE-A-2003-7527",
+      "title2",
+      "art-45",
+      "Artículo 45. Normas reguladoras."
+    ],
+    [
+      "BOE-A-2003-7527",
+      "title2",
+      "art-48",
+      "Artículo 48. Caracteres de las prestaciones."
+    ],
+    [
+      "BOE-A-2003-7527",
+      "title2",
+      "art-51",
+      "Artículo 51. Adopción de medidas cautelares en el mante"
+    ],
+    [
+      "BOE-A-2003-7527",
+      "title2",
+      "art-52",
+      "Artículo 52. Sucesión en el ejercicio de los derechos."
+    ],
+    [
+      "BOE-A-2003-7527",
+      "title2",
+      "art-57",
+      "Artículo 57. Aplazamiento y fraccionamiento de la deuda"
+    ],
+    [
+      "BOE-A-2003-7527",
+      "title2",
+      "art-61",
+      "Artículo 61. Reconocimiento de los derechos derivados d"
+    ],
+    [
+      "BOE-A-2003-7527",
+      "title2",
+      "art-99",
+      "Artículo 99. Situaciones protegidas."
+    ],
+    [
+      "BOE-A-2003-7527",
+      "title2",
+      "art-110",
+      "Artículo 110. Prestación."
+    ],
+    [
+      "BOE-A-2003-7527",
+      "title2",
+      "art-111",
+      "Artículo 111. Compatibilidades."
+    ],
+    [
+      "BOE-A-2003-7527",
+      "title2",
+      "art-143",
+      "Artículo 143. Sistema financiero."
+    ],
+    [
+      "BOE-A-2003-7527",
+      "title2",
+      "art-147",
+      "Artículo 147. Créditos ampliables."
+    ],
+    [
+      "BOE-A-2003-7527",
+      "title2",
+      "art-157",
+      "Artículo 157. Plazos para resolver y notificar."
+    ],
+    [
+      "BOE-A-2003-7527",
+      "title2",
+      "art-158",
+      "Artículo 158. Disposiciones generales."
+    ],
+    [
+      "BOE-A-2003-7527",
+      "title2",
+      "art-161",
+      "Artículo 161. Infracciones del personal al servicio de "
+    ],
+    [
+      "BOE-A-2003-7527",
+      "title2",
+      "art-162",
+      "Artículo 162. Procedimiento."
+    ],
+    [
+      "BOE-A-2003-7527",
+      "title2",
+      "art-163",
+      "Artículo 163. Recursos y prescripción."
     ]
   ],
   "multisectoriales": [
@@ -27227,6 +27953,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title7",
       "art-117",
       "Artículo 117. Fondos de Compensación Interterritorial."
+    ],
+    [
+      "BOE-A-2025-1560",
+      "title2",
+      "art-20",
+      "Artículo 20. Reducción del precio de abonos y títulos m"
     ]
   ],
   "musical": [
@@ -27435,6 +28167,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title4",
       "art-50",
       "Artículo 50."
+    ],
+    [
+      "BOE-A-1978-14187",
+      "title1",
+      "articulo-segundo",
+      "Artículo segundo."
     ]
   ],
   "muestra": [
@@ -28773,6 +29511,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title22",
       "art-254",
       "Artículo 254."
+    ],
+    [
+      "BOE-A-2015-3439",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "mutualista": [
@@ -29147,6 +29891,228 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title3",
       "art-14",
       "Artículo 14. El Delegado o la Delegada Provincial."
+    ],
+    [
+      "BOE-A-2003-7527",
+      "title2",
+      "art-8",
+      "Artículo 8. Documento de afiliación."
+    ],
+    [
+      "BOE-A-2003-7527",
+      "title2",
+      "art-9",
+      "Artículo 9. Altas."
+    ],
+    [
+      "BOE-A-2003-7527",
+      "title2",
+      "art-10",
+      "Artículo 10. Baja, mantenimiento facultativo y suspensi"
+    ],
+    [
+      "BOE-A-2003-7527",
+      "title2",
+      "art-12",
+      "Artículo 12. Cambio de cuerpo y afiliación a más de un "
+    ],
+    [
+      "BOE-A-2003-7527",
+      "title2",
+      "art-15",
+      "Artículo 15. Beneficiarios de los mutualistas."
+    ],
+    [
+      "BOE-A-2003-7527",
+      "title2",
+      "art-16",
+      "Artículo 16. Beneficiarios en caso de fallecimiento, se"
+    ],
+    [
+      "BOE-A-2003-7527",
+      "title2",
+      "art-17",
+      "Artículo 17. Reconocimiento y mantenimiento del derecho"
+    ],
+    [
+      "BOE-A-2003-7527",
+      "title2",
+      "art-18",
+      "Artículo 18. Acreditación de los beneficiarios."
+    ],
+    [
+      "BOE-A-2003-7527",
+      "title2",
+      "art-19",
+      "Artículo 19. Incompatibilidades."
+    ],
+    [
+      "BOE-A-2003-7527",
+      "title2",
+      "art-20",
+      "Artículo 20. Suministro de información."
+    ],
+    [
+      "BOE-A-2003-7527",
+      "title2",
+      "art-22",
+      "Artículo 22. La obligación de cotizar: objeto."
+    ],
+    [
+      "BOE-A-2003-7527",
+      "title2",
+      "art-25",
+      "Artículo 25. Contenido de la obligación de cotizar."
+    ],
+    [
+      "BOE-A-2003-7527",
+      "title2",
+      "art-26",
+      "Artículo 26. Cumplimiento de la obligación de cotizar."
+    ],
+    [
+      "BOE-A-2003-7527",
+      "title2",
+      "art-28",
+      "Artículo 28. Régimen singular de cotización."
+    ],
+    [
+      "BOE-A-2003-7527",
+      "title2",
+      "art-29",
+      "Artículo 29. Pago de las cuotas durante el mantenimient"
+    ],
+    [
+      "BOE-A-2003-7527",
+      "title2",
+      "art-33",
+      "Artículo 33. Recargo."
+    ],
+    [
+      "BOE-A-2003-7527",
+      "title2",
+      "art-60",
+      "Artículo 60. Concepto de enfermedad profesional."
+    ],
+    [
+      "BOE-A-2003-7527",
+      "title2",
+      "art-61",
+      "Artículo 61. Reconocimiento de los derechos derivados d"
+    ],
+    [
+      "BOE-A-2003-7527",
+      "title2",
+      "art-71",
+      "Artículo 71. Nacimiento y efectividad del derecho a la "
+    ],
+    [
+      "BOE-A-2003-7527",
+      "title2",
+      "art-83",
+      "Artículo 83. Obligación de conservación, custodia y uti"
+    ],
+    [
+      "BOE-A-2003-7527",
+      "title2",
+      "art-87",
+      "Artículo 87. Asistencia sanitaria a los mutualistas y b"
+    ],
+    [
+      "BOE-A-2003-7527",
+      "title2",
+      "art-89",
+      "Artículo 89. Acreditación del proceso patológico."
+    ],
+    [
+      "BOE-A-2003-7527",
+      "title2",
+      "art-90",
+      "Artículo 90. Concesión de las licencias."
+    ],
+    [
+      "BOE-A-2003-7527",
+      "title2",
+      "art-91",
+      "Artículo 91. Seguimiento de la situación de incapacidad"
+    ],
+    [
+      "BOE-A-2003-7527",
+      "title2",
+      "art-99",
+      "Artículo 99. Situaciones protegidas."
+    ],
+    [
+      "BOE-A-2003-7527",
+      "title2",
+      "art-103",
+      "Artículo 103. Declaración, efectos y prestaciones de la"
+    ],
+    [
+      "BOE-A-2003-7527",
+      "title2",
+      "art-104",
+      "Artículo 104. Situaciones determinantes de la gran inva"
+    ],
+    [
+      "BOE-A-2003-7527",
+      "title2",
+      "art-105",
+      "Artículo 105. Declaración y revisión de la gran invalid"
+    ],
+    [
+      "BOE-A-2003-7527",
+      "title2",
+      "art-106",
+      "Artículo 106. Prestación por gran invalidez."
+    ],
+    [
+      "BOE-A-2003-7527",
+      "title2",
+      "art-109",
+      "Artículo 109. Concepto."
+    ],
+    [
+      "BOE-A-2003-7527",
+      "title2",
+      "art-121",
+      "Artículo 121. Beneficiarios del subsidio."
+    ],
+    [
+      "BOE-A-2003-7527",
+      "title2",
+      "art-124",
+      "Artículo 124. Beneficiarios de la prestación."
+    ],
+    [
+      "BOE-A-2003-7527",
+      "title2",
+      "art-133",
+      "Artículo 133. Subsidio por defunción."
+    ],
+    [
+      "BOE-A-2003-7527",
+      "title2",
+      "art-134",
+      "Artículo 134. Ayuda de sepelio."
+    ],
+    [
+      "BOE-A-1998-27047",
+      "title3",
+      "art-11",
+      "Artículo 11. Normas aplicables."
+    ],
+    [
+      "BOE-A-1998-27047",
+      "title3",
+      "art-13",
+      "Artículo 13. Derechos de los mutualistas."
+    ],
+    [
+      "BOE-A-1995-26716",
+      "title3",
+      "art-76",
+      "Artículo 76. Régimen de la prestación."
     ]
   ],
   "mugeju": [
@@ -29287,6 +30253,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title8",
       "art-121",
       "Artículo 121. Cotización a las Mutualidades Generales d"
+    ],
+    [
+      "BOE-A-2012-13647",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "mutilaciones": [
@@ -29391,6 +30363,24 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title3",
       "art-14",
       "Artículo 14. Infracciones."
+    ],
+    [
+      "BOE-A-2003-7527",
+      "title2",
+      "art-47",
+      "Artículo 47. Prestaciones."
+    ],
+    [
+      "BOE-A-2003-7527",
+      "title2",
+      "art-109",
+      "Artículo 109. Concepto."
+    ],
+    [
+      "BOE-A-2003-7527",
+      "title2",
+      "art-112",
+      "Artículo 112. Prescripción."
     ]
   ],
   "muface": [
@@ -29645,6 +30635,102 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title8",
       "art-121",
       "Artículo 121. Cotización a las Mutualidades Generales d"
+    ],
+    [
+      "BOE-A-2003-7527",
+      "title2",
+      "art-4",
+      "Artículo 4. Naturaleza de la Mutualidad General de Func"
+    ],
+    [
+      "BOE-A-2003-7527",
+      "title2",
+      "art-8",
+      "Artículo 8. Documento de afiliación."
+    ],
+    [
+      "BOE-A-2003-7527",
+      "title2",
+      "art-13",
+      "Artículo 13. Funcionarios en prácticas."
+    ],
+    [
+      "BOE-A-2003-7527",
+      "title2",
+      "art-14",
+      "Artículo 14. Tramitación de la afiliación, altas y baja"
+    ],
+    [
+      "BOE-A-2003-7527",
+      "title2",
+      "art-18",
+      "Artículo 18. Acreditación de los beneficiarios."
+    ],
+    [
+      "BOE-A-2003-7527",
+      "title2",
+      "art-20",
+      "Artículo 20. Suministro de información."
+    ],
+    [
+      "BOE-A-2003-7527",
+      "title2",
+      "art-38",
+      "Artículo 38. Procedimiento."
+    ],
+    [
+      "BOE-A-2003-7527",
+      "title2",
+      "art-39",
+      "Artículo 39. Requerimientos."
+    ],
+    [
+      "BOE-A-2003-7527",
+      "title2",
+      "art-50",
+      "Artículo 50. Reconocimiento del derecho a las prestacio"
+    ],
+    [
+      "BOE-A-2003-7527",
+      "title2",
+      "art-51",
+      "Artículo 51. Adopción de medidas cautelares en el mante"
+    ],
+    [
+      "BOE-A-2003-7527",
+      "title2",
+      "art-121",
+      "Artículo 121. Beneficiarios del subsidio."
+    ],
+    [
+      "BOE-A-2003-7527",
+      "title2",
+      "art-130",
+      "Artículo 130. Acción formativa."
+    ],
+    [
+      "BOE-A-2003-7527",
+      "title2",
+      "art-135",
+      "Artículo 135. Programas sociosanitarios."
+    ],
+    [
+      "BOE-A-2003-7527",
+      "title2",
+      "art-151",
+      "Artículo 151. Contratación."
+    ],
+    [
+      "BOE-A-2003-7527",
+      "title2",
+      "art-155",
+      "Artículo 155. Enajenación de bienes inmuebles."
+    ],
+    [
+      "BOE-A-2012-13647",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "multiplicara": [
@@ -29851,6 +30937,24 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title7",
       "art-91",
       "Artículo 91. Participación de los municipios en los tri"
+    ],
+    [
+      "BOE-A-2003-21616",
+      "title2",
+      "art-9",
+      "Artículo 9. Capacidad y limitaciones a la extensión del"
+    ],
+    [
+      "BOE-A-1998-27047",
+      "title3",
+      "art-61",
+      "Artículo 61. Cuantía mínima del margen de solvencia en "
+    ],
+    [
+      "BOE-A-1998-27047",
+      "title3",
+      "art-62",
+      "Artículo 62. Cuantía mínima del margen de solvencia en "
     ]
   ],
   "mueran": [
@@ -30133,6 +31237,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title4",
       "art-40",
       "Artículo 40. Determinación inicial de las pensiones del"
+    ],
+    [
+      "BOE-A-2018-13593",
+      "title1",
+      "art-4",
+      "Artículo 4. Modificación de la Orden ETU/943/2017, de 6"
     ]
   ],
   "multigrupo": [
@@ -30165,6 +31275,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "articulo-primero-modificacion-del-plan-general-de-contabilid",
       "Artículo primero. Modificación del Plan General de Cont"
+    ],
+    [
+      "BOE-A-1998-27047",
+      "title3",
+      "art-67",
+      "Artículo 67. Grupo consolidable de entidades asegurador"
     ]
   ],
   "multado": [
@@ -30365,6 +31481,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title4",
       "art-184",
       "Artículo 184. Participaciones."
+    ],
+    [
+      "BOE-A-2018-13593",
+      "title1",
+      "art-16",
+      "Artículo 16. Modificación del Real Decreto 1164/2001, d"
     ]
   ],
   "mutagenicas": [
@@ -30961,6 +32083,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title6",
       "art-64",
       "Artículo 64. Decomiso de material vegetal."
+    ],
+    [
+      "BOE-A-2015-3439",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "multiplicados": [
@@ -32127,6 +33255,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title4",
       "art-11",
       "Artículo 11. Otros umbrales indicativos."
+    ],
+    [
+      "BOE-A-2008-821",
+      "title3",
+      "art-27",
+      "Artículo 27. Nota media."
     ]
   ],
   "mutilados": [
@@ -33197,6 +34331,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title5",
       "art-73",
       "Artículo 73. Reducción del precio de abonos y títulos m"
+    ],
+    [
+      "BOE-A-2025-1560",
+      "title2",
+      "art-63",
+      "Artículo 63. Régimen transitorio."
     ]
   ],
   "multiviaje": [
@@ -33253,6 +34393,102 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title5",
       "art-74",
       "Artículo 74. Establecimiento de un descuento del 100 % "
+    ],
+    [
+      "BOE-A-2025-1560",
+      "title2",
+      "art-5",
+      "Artículo 5. Beneficiarios."
+    ],
+    [
+      "BOE-A-2025-1560",
+      "title2",
+      "art-6",
+      "Artículo 6. Objeto de las ayudas."
+    ],
+    [
+      "BOE-A-2025-1560",
+      "title2",
+      "art-7",
+      "Artículo 7. Cuantía de las ayudas y descuentos aplicabl"
+    ],
+    [
+      "BOE-A-2025-1560",
+      "title2",
+      "art-8",
+      "Artículo 8. Gestión de las ayudas."
+    ],
+    [
+      "BOE-A-2025-1560",
+      "title2",
+      "art-13",
+      "Artículo 13. Compatibilidad de las medidas de apoyo."
+    ],
+    [
+      "BOE-A-2025-1560",
+      "title2",
+      "art-18",
+      "Artículo 18. Reducción del precio de los abonos y títul"
+    ],
+    [
+      "BOE-A-2025-1560",
+      "title2",
+      "art-19",
+      "Artículo 19. Liquidación a los concesionarios de servic"
+    ],
+    [
+      "BOE-A-2025-1560",
+      "title2",
+      "art-20",
+      "Artículo 20. Reducción del precio de abonos y títulos m"
+    ],
+    [
+      "BOE-A-2025-1560",
+      "title2",
+      "art-21",
+      "Artículo 21. Aspectos financieros."
+    ],
+    [
+      "BOE-A-2025-1560",
+      "title2",
+      "art-25",
+      "Artículo 25. Criterios objetivos para la concesión de l"
+    ],
+    [
+      "BOE-A-2025-1560",
+      "title2",
+      "art-57",
+      "Artículo 57. Reducción del precio de abonos y títulos m"
+    ],
+    [
+      "BOE-A-2025-1560",
+      "title2",
+      "art-59",
+      "Artículo 59. Establecimiento de un descuento del 100 % "
+    ],
+    [
+      "BOE-A-2025-1560",
+      "title2",
+      "art-60",
+      "Artículo 60. Criterios objetivos para la determinación "
+    ],
+    [
+      "BOE-A-2025-1560",
+      "title2",
+      "art-61",
+      "Artículo 61. Determinación de los ingresos procedentes "
+    ],
+    [
+      "BOE-A-2025-1560",
+      "title2",
+      "art-62",
+      "Artículo 62. Cuantía del anticipo de las ayudas a perci"
+    ],
+    [
+      "BOE-A-2025-1560",
+      "title2",
+      "art-63",
+      "Artículo 63. Régimen transitorio."
     ]
   ],
   "multinacional": [
@@ -33957,6 +35193,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title18",
       "art-282-bis",
       "Artículo 282 bis."
+    ],
+    [
+      "BOE-A-2015-3439",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "mutacion": [
@@ -34071,6 +35313,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title34",
       "art-567",
       "Artículo 567."
+    ],
+    [
+      "BOE-A-2015-3439",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "multipunto": [
@@ -34843,6 +36091,24 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title3",
       "art-17",
       "Artículo 17. Requisitos específicos de edad."
+    ],
+    [
+      "BOE-A-2020-15394",
+      "title3",
+      "art-11",
+      "Artículo 11. Escalas de Suboficiales."
+    ],
+    [
+      "BOE-A-2020-15394",
+      "title3",
+      "art-15",
+      "Artículo 15. Distribución de la carga de trabajo."
+    ],
+    [
+      "BOE-A-2020-15394",
+      "title3",
+      "art-18",
+      "Artículo 18. Consecuencias de la superación de los plan"
     ]
   ],
   "multipropiedad": [
@@ -34851,6 +36117,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title3",
       "art-54-bis",
       "Artículo 54 bis. Obligación de informar sobre bienes in"
+    ],
+    [
+      "BOE-A-1991-14392",
+      "title4",
+      "art-10",
+      "Artículo 10. Bienes Inmuebles."
     ]
   ],
   "mutageno": [
@@ -35035,6 +36307,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title5",
       "art-101",
       "Artículo 101. Modificación del texto refundido de la Le"
+    ],
+    [
+      "BOE-A-1998-27047",
+      "title3",
+      "art-42",
+      "Artículo 42. Provisión de gastos internos de liquidació"
     ]
   ],
   "multinivel": [
@@ -35737,6 +37015,80 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title3",
       "art-8",
       "Artículo 8. Modificación de la Ley 12/2012, de 26 de di"
+    ]
+  ],
+  "munidades": [
+    [
+      "BOE-A-1980-21166",
+      "title2",
+      "art-5",
+      "Artículo 5."
+    ]
+  ],
+  "multiviajes": [
+    [
+      "BOE-A-2025-1560",
+      "title2",
+      "art-5",
+      "Artículo 5. Beneficiarios."
+    ],
+    [
+      "BOE-A-2025-1560",
+      "title2",
+      "art-8",
+      "Artículo 8. Gestión de las ayudas."
+    ]
+  ],
+  "muto": [
+    [
+      "BOE-A-2023-4513",
+      "title8",
+      "art-42",
+      "Artículo 42. Naturaleza."
+    ]
+  ],
+  "multadas": [
+    [
+      "BOE-A-2023-4513",
+      "title9",
+      "art-65",
+      "Artículo 65. Sanciones."
+    ]
+  ],
+  "multiplicadora": [
+    [
+      "BOE-A-2019-6607",
+      "title3",
+      "art-30",
+      "Artículo 30. Requisitos de las nuevas plantaciones."
+    ]
+  ],
+  "multirriesgos": [
+    [
+      "BOE-A-1998-27047",
+      "title3",
+      "art-45",
+      "Artículo 45. Reserva de estabilización."
+    ]
+  ],
+  "multiejes": [
+    [
+      "BOE-A-2015-2670",
+      "title3",
+      "art-8",
+      "Artículo 8. Licencia de piloto de ultraligero."
+    ],
+    [
+      "BOE-A-2015-2670",
+      "title3",
+      "art-9",
+      "Artículo 9. Habilitaciones."
+    ],
+    [
+      "BOE-A-2015-2670",
+      "title3",
+      "art-10",
+      "Artículo 10. Habilitación Multiejes de ala fija (MAF), "
     ]
   ]
 };

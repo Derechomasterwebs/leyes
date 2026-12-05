@@ -831,6 +831,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title6",
       "articulo-cuarenta-y-uno",
       "Artículo cuarenta y uno."
+    ],
+    [
+      "BOE-A-2019-18425",
+      "title3",
+      "art-15",
+      "Artículo 15. Externalización de funciones."
     ]
   ],
   "ira": [
@@ -2485,6 +2491,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title5",
       "art-16",
       "Artículo 16. Procedimiento sancionador."
+    ],
+    [
+      "BOE-A-1998-27047",
+      "title4",
+      "art-128",
+      "Artículo 128. Ordenación y supervisión de entidades ase"
     ]
   ],
   "irrecurrible": [
@@ -2805,6 +2817,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title14",
       "articulo-ochenta-y-seis-infracciones",
       "Artículo ochenta y seis. Infracciones."
+    ],
+    [
+      "BOE-A-2018-16903",
+      "title1",
+      "art-2",
+      "Artículo 2. Publicaciones asimiladas a libro."
     ]
   ],
   "irregularidades": [
@@ -3497,6 +3515,30 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title1",
       "art-6",
       "Artículo 6. Resultado de las actuaciones de control."
+    ],
+    [
+      "BOE-A-2015-3439",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2015-1161",
+      "title4",
+      "art-27",
+      "Artículo 27. Reglas generales de actuación."
+    ],
+    [
+      "BOE-A-1998-27047",
+      "title3",
+      "art-68",
+      "Artículo 68. Auditoría de las cuentas anuales de entida"
+    ],
+    [
+      "BOE-A-1995-26716",
+      "title2",
+      "art-59",
+      "Artículo 59. Supuestos de irregularidades de gestión."
     ]
   ],
   "irrevocables": [
@@ -3857,6 +3899,18 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title3",
       "art-23",
       "Artículo 23. Documentación de la mercancía."
+    ],
+    [
+      "BOE-A-2023-4513",
+      "title2",
+      "art-5",
+      "Artículo 5. Sistema interno de información."
+    ],
+    [
+      "BOE-A-1995-26716",
+      "title2",
+      "art-60",
+      "Artículo 60. Adopción de medidas cautelares."
     ]
   ],
   "irrevocable": [
@@ -4611,6 +4665,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title27",
       "art-327",
       "Artículo 327."
+    ],
+    [
+      "BOE-A-2015-3439",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "irrogarian": [
@@ -5049,6 +5109,24 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title7",
       "art-93",
       "Artículo 93. Cesión de rendimientos recaudatorios del I"
+    ],
+    [
+      "BOE-A-2020-6838",
+      "title2",
+      "art-9",
+      "Artículo 9. Prestación de cese de actividad y trabajo p"
+    ],
+    [
+      "BOE-A-2020-6838",
+      "title2",
+      "art-10",
+      "Artículo 10. Prestación extraordinaria de cese de activ"
+    ],
+    [
+      "BOE-A-2025-1560",
+      "title4",
+      "art-79",
+      "Artículo 79. Medidas extraordinarias de Seguridad Socia"
     ]
   ],
   "irrogase": [
@@ -5095,6 +5173,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title1",
       "articulo-primero-modificacion-del-codigo-de-comercio",
       "Artículo primero. Modificación del Código de Comercio."
+    ],
+    [
+      "BOE-A-2023-4513",
+      "title5",
+      "art-28",
+      "Artículo 28. Condiciones de protección."
     ]
   ],
   "irrecuperable": [
@@ -5173,6 +5257,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title3",
       "art-51",
       "Artículo 51."
+    ],
+    [
+      "BOE-A-1998-27047",
+      "title3",
+      "art-76",
+      "Artículo 76. Pólizas y tarifas de primas."
     ]
   ],
   "irun": [

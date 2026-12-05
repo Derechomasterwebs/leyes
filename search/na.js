@@ -3287,6 +3287,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title1",
       "art-3",
       "Artículo 3. Delimitación cartográfica."
+    ],
+    [
+      "BOE-A-2019-2557",
+      "title2",
+      "art-7",
+      "Artículo 7. Emisión del informe de compatibilidad."
     ]
   ],
   "navegaciones": [
@@ -4913,6 +4919,24 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title5",
       "art-54",
       "Artículo 54. Importe de los avales del Estado."
+    ],
+    [
+      "BOE-A-2015-14283",
+      "title2",
+      "art-6",
+      "Artículo 6. Condiciones generales."
+    ],
+    [
+      "BOE-A-2015-14283",
+      "title2",
+      "art-7",
+      "Artículo 7. Requisitos exigibles a los solicitantes de "
+    ],
+    [
+      "BOE-A-2015-14283",
+      "title3",
+      "art-15",
+      "Artículo 15. Requisitos exigibles a los solicitantes de"
     ]
   ],
   "naviera": [
@@ -7817,6 +7841,18 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title5",
       "art-54",
       "Artículo 54. Importe de los avales del Estado."
+    ],
+    [
+      "BOE-A-1998-27047",
+      "title3",
+      "art-50",
+      "Artículo 50. Bienes y derechos aptos para la inversión "
+    ],
+    [
+      "BOE-A-1998-27047",
+      "title3",
+      "art-53",
+      "Artículo 53. Límites de diversificación y dispersión."
     ]
   ],
   "navieros": [
@@ -10425,6 +10461,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title1",
       "art-6",
       "Artículo 6. Autorización para la instalación de sistema"
+    ],
+    [
+      "BOE-A-2019-6607",
+      "title3",
+      "art-41",
+      "Artículo 41. Procedimiento de concesión."
     ]
   ],
   "nacera": [
@@ -10667,6 +10709,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title1",
       "articulo-segundo-modificacion-de-la-ley-13-1996-de-30-de-dic",
       "Artículo segundo. Modificación de la Ley 13/1996, de 30"
+    ],
+    [
+      "BOE-A-2015-9735",
+      "title1",
+      "articulo-segundo-modificacion-del-texto-refundido-de-la-ley-",
+      "Artículo segundo. Modificación del texto refundido de l"
     ]
   ],
   "navidad": [
@@ -11161,6 +11209,24 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title20",
       "art-375",
       "Artículo 375."
+    ],
+    [
+      "BOE-A-1980-21166",
+      "title2",
+      "art-9",
+      "Artículo 9."
+    ],
+    [
+      "BOE-A-2003-7527",
+      "title2",
+      "art-71",
+      "Artículo 71. Nacimiento y efectividad del derecho a la "
+    ],
+    [
+      "BOE-A-2018-16903",
+      "title2",
+      "art-6",
+      "Artículo 6. Comunicación de la relación de equipos, apa"
     ]
   ],
   "nacion": [
@@ -12051,6 +12117,18 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title3",
       "art-26",
       "Artículo 26. Retribuciones de los Altos Cargos del Gobi"
+    ],
+    [
+      "BOE-A-1991-7271",
+      "title1",
+      "art-4",
+      "Artículo 4. Del Consejo General."
+    ],
+    [
+      "BOE-A-1991-7271",
+      "title1",
+      "art-7",
+      "Artículo 7. Régimen de autorizaciones a la ONCE en mate"
     ]
   ],
   "natos": [
@@ -12493,6 +12571,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title2",
       "articulo-decimosexto-modificacion-de-la-ley-62-2003-de-30-de",
       "Artículo decimosexto. Modificación de la Ley 62/2003, d"
+    ],
+    [
+      "BOE-A-1991-14392",
+      "title4",
+      "art-18",
+      "Artículo 18. Joyas, pieles de carácter suntuario y vehí"
     ]
   ],
   "naciones": [
@@ -14177,6 +14261,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title21",
       "art-520",
       "Artículo 520."
+    ],
+    [
+      "BOE-A-1980-21166",
+      "title1",
+      "art-2",
+      "Artículo 2."
     ]
   ],
   "nacientes": [
@@ -14909,6 +14999,24 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title5",
       "art-112",
       "Artículo 112."
+    ],
+    [
+      "BOE-A-2003-7527",
+      "title2",
+      "art-24",
+      "Artículo 24. Nacimiento, duración y extinción de la obl"
+    ],
+    [
+      "BOE-A-2003-7527",
+      "title2",
+      "art-71",
+      "Artículo 71. Nacimiento y efectividad del derecho a la "
+    ],
+    [
+      "BOE-A-2003-7527",
+      "title2",
+      "art-95",
+      "Artículo 95. Beneficiarios, nacimiento, duración y exti"
     ]
   ],
   "navegado": [
@@ -15281,6 +15389,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title29",
       "art-346",
       "Artículo 346."
+    ],
+    [
+      "BOE-A-2015-3439",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "nacidos": [
@@ -15565,6 +15679,30 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title1",
       "art-3",
       "Artículo 3. Clasificación de las explotaciones de ganad"
+    ],
+    [
+      "BOE-A-1991-14392",
+      "title2",
+      "art-4",
+      "Artículo 4. Bienes y derechos exentos."
+    ],
+    [
+      "BOE-A-2025-1560",
+      "title2",
+      "art-18",
+      "Artículo 18. Reducción del precio de los abonos y títul"
+    ],
+    [
+      "BOE-A-2025-1560",
+      "title2",
+      "art-20",
+      "Artículo 20. Reducción del precio de abonos y títulos m"
+    ],
+    [
+      "BOE-A-2003-7527",
+      "title2",
+      "art-120",
+      "Artículo 120. Características."
     ]
   ],
   "nacionalizado": [
@@ -15777,6 +15915,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title1",
       "art-3",
       "Artículo 3. Concepto de semillas, plantas de vivero y v"
+    ],
+    [
+      "BOE-A-2019-2979",
+      "title2",
+      "art-5",
+      "Artículo 5. Requisitos del contrato."
     ]
   ],
   "nazcan": [
@@ -15845,6 +15989,18 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title2",
       "art-34",
       "Artículo 34. Modificación del Texto Refundido de la Ley"
+    ],
+    [
+      "BOE-A-1995-26716",
+      "title3",
+      "art-75",
+      "Artículo 75. Formalización."
+    ],
+    [
+      "BOE-A-1995-26716",
+      "title3",
+      "art-86",
+      "Artículo 86. Formalización."
     ]
   ],
   "nacionalizacion": [
@@ -16047,6 +16203,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title3",
       "art-37",
       "Artículo 37. Pago del precio del transporte."
+    ],
+    [
+      "BOE-A-1990-2613",
+      "title3",
+      "art-13",
+      "Artículo 13."
     ]
   ],
   "narraran": [
@@ -16441,6 +16603,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title5",
       "art-37",
       "Artículo 37. Prórroga de las exenciones en la cotizació"
+    ],
+    [
+      "BOE-A-2025-1560",
+      "title4",
+      "art-80",
+      "Artículo 80. Exenciones en la cotización aplicables en "
     ]
   ],
   "navarras": [
@@ -16809,6 +16977,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title2",
       "art-5",
       "Artículo 5. Condiciones sobre bioseguridad, infraestruc"
+    ],
+    [
+      "BOE-A-2026-2726",
+      "title3",
+      "art-10",
+      "Artículo 10. Obligaciones."
     ]
   ],
   "nazantini": [
@@ -17821,6 +17995,14 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title3",
       "art-11",
       "Artículo 11. Objeto."
+    ]
+  ],
+  "natalidad": [
+    [
+      "BOE-A-1998-27047",
+      "title3",
+      "art-62",
+      "Artículo 62. Cuantía mínima del margen de solvencia en "
     ]
   ]
 };

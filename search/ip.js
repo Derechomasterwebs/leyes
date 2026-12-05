@@ -513,6 +513,18 @@ window.BOE_SEARCH_SHARDS["ip"] = {
       "title10",
       "art-73",
       "Artículo 73. Arrendatarios y cesionarios."
+    ],
+    [
+      "BOE-A-2003-21616",
+      "title2",
+      "art-9",
+      "Artículo 9. Capacidad y limitaciones a la extensión del"
+    ],
+    [
+      "BOE-A-2018-13593",
+      "title1",
+      "art-4",
+      "Artículo 4. Modificación de la Orden ETU/943/2017, de 6"
     ]
   ],
   "ipeem": [

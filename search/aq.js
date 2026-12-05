@@ -27,6 +27,12 @@ window.BOE_SEARCH_SHARDS["aq"] = {
       "title36",
       "art-607-bis",
       "Artículo 607 bis."
+    ],
+    [
+      "BOE-A-2015-3439",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "aquejadas": [
@@ -67,6 +73,12 @@ window.BOE_SEARCH_SHARDS["aq"] = {
       "title4",
       "art-80",
       "Artículo 80."
+    ],
+    [
+      "BOE-A-2015-3439",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ]
 };

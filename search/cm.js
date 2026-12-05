@@ -146,5 +146,13 @@ window.BOE_SEARCH_SHARDS["cm"] = {
       "art-1",
       "Artículo 1. Objeto."
     ]
+  ],
+  "cmin": [
+    [
+      "BOE-A-2008-821",
+      "title1",
+      "art-9",
+      "Artículo 9. Modalidades de las becas en las enseñanzas "
+    ]
   ]
 };

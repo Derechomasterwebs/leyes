@@ -145,6 +145,12 @@ window.BOE_SEARCH_SHARDS["ov"] = {
       "title6",
       "art-395",
       "Artículo 395."
+    ],
+    [
+      "BOE-A-1990-2613",
+      "title2",
+      "art-3",
+      "Artículo 3."
     ]
   ],
   "ovino": [
@@ -399,6 +405,18 @@ window.BOE_SEARCH_SHARDS["ov"] = {
       "title2",
       "art-6",
       "Artículo 6."
+    ],
+    [
+      "BOE-A-2019-2979",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2019-2979",
+      "title2",
+      "art-5",
+      "Artículo 5. Requisitos del contrato."
     ]
   ],
   "ovoide": [

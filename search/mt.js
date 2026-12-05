@@ -150,5 +150,13 @@ window.BOE_SEARCH_SHARDS["mt"] = {
       "art-12",
       "Artículo 12. Competencias profesionales, personales y s"
     ]
+  ],
+  "mtom": [
+    [
+      "BOE-A-2022-16402",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ]
   ]
 };

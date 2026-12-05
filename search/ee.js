@@ -277,6 +277,24 @@ window.BOE_SEARCH_SHARDS["ee"] = {
       "title2",
       "art-3",
       "Artículo 3. Exigencias administrativas."
+    ],
+    [
+      "BOE-A-1960-10905",
+      "title11",
+      "articulo-sesenta-y-ocho",
+      "Artículo sesenta y ocho."
+    ],
+    [
+      "BOE-A-1960-10905",
+      "title11",
+      "articulo-setenta",
+      "Artículo setenta."
+    ],
+    [
+      "BOE-A-1960-10905",
+      "title11",
+      "articulo-setenta-y-uno",
+      "Artículo setenta y uno."
     ]
   ],
   "eets": [
@@ -343,6 +361,20 @@ window.BOE_SEARCH_SHARDS["ee"] = {
       "title7",
       "art-117",
       "Artículo 117. Retenciones a practicar a las Entidades l"
+    ]
+  ],
+  "eell": [
+    [
+      "BOE-A-2025-1560",
+      "title2",
+      "art-28",
+      "Artículo 28. Aspectos financieros."
+    ],
+    [
+      "BOE-A-2025-1560",
+      "title2",
+      "art-46",
+      "Artículo 46. Aspectos financieros."
     ]
   ]
 };

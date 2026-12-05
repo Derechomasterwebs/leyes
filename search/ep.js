@@ -375,6 +375,12 @@ window.BOE_SEARCH_SHARDS["ep"] = {
       "title6",
       "art-389",
       "Artículo 389."
+    ],
+    [
+      "BOE-A-2003-21616",
+      "title6",
+      "art-17",
+      "Artículo 17. Principio general."
     ]
   ],
   "epidemiologica": [

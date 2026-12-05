@@ -307,6 +307,24 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title3",
       "art-37",
       "Artículo 37. Requisitos para la determinación o modific"
+    ],
+    [
+      "BOE-A-1960-10905",
+      "title9",
+      "articulo-cincuenta-y-uno-ter-obras",
+      "Artículo cincuenta y uno ter. Obras."
+    ],
+    [
+      "BOE-A-1960-10905",
+      "title9",
+      "articulo-cincuenta-y-cuatro-afecciones-al-territorio-e-infor",
+      "Artículo cincuenta y cuatro. Afecciones al territorio e"
+    ],
+    [
+      "BOE-A-1992-7937",
+      "title2",
+      "art-7",
+      "Artículo 7."
     ]
   ],
   "evaluacion": [
@@ -2947,6 +2965,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title4",
       "art-20",
       "Artículo 20. Acceso a los bienes y servicios a disposic"
+    ],
+    [
+      "BOE-A-2004-4163",
+      "title3",
+      "art-7",
+      "Artículo 7. Bienes inmuebles urbanos y rústicos."
     ]
   ],
   "evacuaciones": [
@@ -5413,6 +5437,36 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title2",
       "art-33",
       "Artículo 33."
+    ],
+    [
+      "BOE-A-1980-21166",
+      "title1",
+      "art-2",
+      "Artículo 2."
+    ],
+    [
+      "BOE-A-2023-4513",
+      "title6",
+      "art-32",
+      "Artículo 32. Tratamiento de datos personales en el Sist"
+    ],
+    [
+      "BOE-A-1998-27047",
+      "title3",
+      "art-28",
+      "Artículo 28. Socios."
+    ],
+    [
+      "BOE-A-1998-27047",
+      "title3",
+      "art-48",
+      "Artículo 48. Provisión de desviaciones en las operacion"
+    ],
+    [
+      "BOE-A-1998-27047",
+      "title3",
+      "art-72",
+      "Artículo 72. Fusión de entidades aseguradoras."
     ]
   ],
   "eventos": [
@@ -8295,6 +8349,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title5",
       "art-42",
       "Artículo 42. Código de Conducta Ética."
+    ],
+    [
+      "BOE-A-2013-8554",
+      "title2",
+      "art-14",
+      "Artículo 14. Gestión de marcas."
     ]
   ],
   "eventuales": [
@@ -9525,6 +9585,18 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title2",
       "art-7-bis",
       "Artículo 7 bis. Ferias, exposiciones y concursos, romer"
+    ],
+    [
+      "BOE-A-1991-7271",
+      "title1",
+      "art-7",
+      "Artículo 7. Régimen de autorizaciones a la ONCE en mate"
+    ],
+    [
+      "BOE-A-2015-14283",
+      "title3",
+      "art-14",
+      "Artículo 14. Requisitos sobre la paralización de la act"
     ]
   ],
   "evaluado": [
@@ -9983,6 +10055,30 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title3",
       "art-8",
       "Artículo 8. Renovaciones de compromiso."
+    ],
+    [
+      "BOE-A-2019-11398",
+      "title4",
+      "art-17",
+      "Artículo 17. Condiciones para solicitar destino."
+    ],
+    [
+      "BOE-A-2019-11398",
+      "title8",
+      "art-61",
+      "Artículo 61. Circunstancias que provocan el cese en el "
+    ],
+    [
+      "BOE-A-1997-20259",
+      "title3",
+      "art-13",
+      "Artículo 13. Número de evaluaciones."
+    ],
+    [
+      "BOE-A-1997-20259",
+      "title4",
+      "art-21",
+      "Artículo 21. Condiciones generales."
     ]
   ],
   "evaluativo": [
@@ -11521,6 +11617,36 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title1",
       "art-4",
       "Artículo 4. Asistencia sanitaria a pacientes residentes"
+    ],
+    [
+      "BOE-A-2014-1331",
+      "title5",
+      "art-17",
+      "Artículo 17. Causas de denegación de la autorización pr"
+    ],
+    [
+      "BOE-A-2024-25207",
+      "title1",
+      "art-5",
+      "Artículo 5. Requisitos de los proyectos de inversión."
+    ],
+    [
+      "BOE-A-2023-4513",
+      "title6",
+      "art-32",
+      "Artículo 32. Tratamiento de datos personales en el Sist"
+    ],
+    [
+      "BOE-A-2026-2726",
+      "title5",
+      "art-19",
+      "Artículo 19. Informe de control."
+    ],
+    [
+      "BOE-A-1960-10905",
+      "title11",
+      "articulo-setenta",
+      "Artículo setenta."
     ]
   ],
   "evaluaran": [
@@ -11901,6 +12027,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title7",
       "art-72",
       "Artículo 72. Evaluación interna de los institutos."
+    ],
+    [
+      "BOE-A-1998-27047",
+      "title3",
+      "art-52",
+      "Artículo 52. Valoración de las inversiones de las provi"
     ]
   ],
   "evaluaciones": [
@@ -13111,6 +13243,18 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title2",
       "art-16",
       "Artículo 16."
+    ],
+    [
+      "BOE-A-2015-3439",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2019-6607",
+      "title3",
+      "art-36",
+      "Artículo 36. Requisitos."
     ]
   ],
   "evaluada": [
@@ -13383,6 +13527,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title11",
       "art-68",
       "Artículo 68. Pase a segunda actividad por insuficiencia"
+    ],
+    [
+      "BOE-A-1997-20259",
+      "title3",
+      "art-16",
+      "Artículo 16. Determinación de zonas del escalafón."
     ]
   ],
   "evita": [
@@ -13915,6 +14065,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title30",
       "art-655",
       "Artículo 655."
+    ],
+    [
+      "BOE-A-2019-15790",
+      "title4",
+      "art-6",
+      "Artículo 6. Modificación de la Ley 9/2014, de 9 de mayo"
     ]
   ],
   "evaluadas": [
@@ -14169,6 +14325,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title1",
       "articulo-cuarto-modificacion-del-real-decreto-1363-2018-de-2",
       "Artículo cuarto. Modificación del Real Decreto 1363/201"
+    ],
+    [
+      "BOE-A-2026-2726",
+      "title3",
+      "art-10",
+      "Artículo 10. Obligaciones."
     ]
   ],
   "evaluables": [
@@ -14357,6 +14519,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title3",
       "art-4",
       "Artículo 4. Adaptación del currículo y de las programac"
+    ],
+    [
+      "BOE-A-2020-15394",
+      "title2",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "evacuados": [
@@ -14589,6 +14757,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title26",
       "art-617",
       "Artículo 617."
+    ],
+    [
+      "BOE-A-1992-7937",
+      "title2",
+      "art-6",
+      "Artículo 6."
     ]
   ],
   "evidente": [
@@ -14813,6 +14987,24 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title23",
       "art-588-bis-j",
       "Artículo 588 bis j. Cese de la medida."
+    ],
+    [
+      "BOE-A-1960-10905",
+      "title11",
+      "articulo-sesenta-y-siete",
+      "Artículo sesenta y siete."
+    ],
+    [
+      "BOE-A-1960-10905",
+      "title11",
+      "articulo-setenta",
+      "Artículo setenta."
+    ],
+    [
+      "BOE-A-1960-10905",
+      "title12",
+      "articulo-ciento-trece",
+      "Artículo ciento trece."
     ]
   ],
   "evaporada": [
@@ -15351,6 +15543,72 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title2",
       "art-7",
       "Artículo 7. Centros o establecimientos destinados a la "
+    ],
+    [
+      "BOE-A-2022-15764",
+      "title1",
+      "art-6",
+      "Artículo 6. Evaluación."
+    ],
+    [
+      "BOE-A-1997-20259",
+      "title2",
+      "art-1",
+      "Artículo 1. Definiciones."
+    ],
+    [
+      "BOE-A-1997-20259",
+      "title3",
+      "art-2",
+      "Artículo 2. Finalidad de las evaluaciones."
+    ],
+    [
+      "BOE-A-1997-20259",
+      "title3",
+      "art-3",
+      "Artículo 3. Evaluaciones para el ascenso al empleo supe"
+    ],
+    [
+      "BOE-A-1997-20259",
+      "title3",
+      "art-8",
+      "Artículo 8. Órganos de evaluación y funciones."
+    ],
+    [
+      "BOE-A-1997-20259",
+      "title3",
+      "art-14",
+      "Artículo 14. Evaluaciones extraordinarias."
+    ],
+    [
+      "BOE-A-1997-20259",
+      "title3",
+      "art-16",
+      "Artículo 16. Determinación de zonas del escalafón."
+    ],
+    [
+      "BOE-A-1997-20259",
+      "title3",
+      "art-17",
+      "Artículo 17. Evaluaciones para el ascenso."
+    ],
+    [
+      "BOE-A-1997-20259",
+      "title3",
+      "art-18",
+      "Artículo 18. Evaluaciones para cursos de capacitación."
+    ],
+    [
+      "BOE-A-1997-20259",
+      "title4",
+      "art-25",
+      "Artículo 25. Determinación de la aptitud para el ascens"
+    ],
+    [
+      "BOE-A-1997-20259",
+      "title4",
+      "art-26",
+      "Artículo 26. Declaración definitiva de no aptitud para "
     ]
   ],
   "evitarla": [
@@ -15833,6 +16091,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title2",
       "art-5",
       "Artículo 5. Transporte de animales."
+    ],
+    [
+      "BOE-A-2019-2979",
+      "title3",
+      "art-13",
+      "Artículo 13. Estatutos de las organizaciones."
     ]
   ],
   "evitarse": [
@@ -17189,6 +17453,18 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title2",
       "art-11",
       "Artículo 11."
+    ],
+    [
+      "BOE-A-2020-6838",
+      "title3",
+      "art-15",
+      "Artículo 15. Agente gestor de la cobertura de riesgos p"
+    ],
+    [
+      "BOE-A-2015-3439",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "evacuen": [
@@ -17847,6 +18123,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title22",
       "art-270",
       "Artículo 270."
+    ],
+    [
+      "BOE-A-2015-3439",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "evitan": [
@@ -18055,6 +18337,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title23",
       "art-579-bis",
       "Artículo 579 bis. Utilización de la información obtenid"
+    ],
+    [
+      "BOE-A-2019-11398",
+      "title3",
+      "art-9",
+      "Artículo 9. Destinos de concurso de méritos."
     ]
   ],
   "evacue": [
@@ -18505,6 +18793,30 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title1",
       "art-6",
       "Artículo 6. Resultado de las actuaciones de control."
+    ],
+    [
+      "BOE-A-2025-1560",
+      "title2",
+      "art-16",
+      "Artículo 16. Control."
+    ],
+    [
+      "BOE-A-2025-1560",
+      "title2",
+      "art-45",
+      "Artículo 45. Control."
+    ],
+    [
+      "BOE-A-2024-25207",
+      "title1",
+      "art-5",
+      "Artículo 5. Requisitos de los proyectos de inversión."
+    ],
+    [
+      "BOE-A-1998-27047",
+      "title3",
+      "art-34",
+      "Artículo 34. Tablas de mortalidad, de supervivencia, de"
     ]
   ],
   "evitaran": [
@@ -18663,6 +18975,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title2",
       "art-6",
       "Artículo 6. Sacrificio o matanza de animales."
+    ],
+    [
+      "BOE-A-2013-8554",
+      "title2",
+      "art-14",
+      "Artículo 14. Gestión de marcas."
     ]
   ],
   "eventualidad": [
@@ -18811,6 +19129,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title2",
       "art-6",
       "Artículo 6. Procedimiento general para el lavado interi"
+    ],
+    [
+      "BOE-A-1998-27047",
+      "title4",
+      "art-129",
+      "Artículo 129. Cesión de cartera."
     ]
   ],
   "evidenciar": [
@@ -18869,6 +19193,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title3",
       "art-10",
       "Artículo 10. Renovación del bono social."
+    ],
+    [
+      "BOE-A-1995-26716",
+      "title2",
+      "art-46",
+      "Artículo 46. Distribución de excedentes."
     ]
   ],
   "evoluciones": [
@@ -18937,6 +19267,18 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title2",
       "art-13",
       "Artículo 13. Configuración previa de la sesión de juego"
+    ],
+    [
+      "BOE-A-1998-27047",
+      "title3",
+      "art-31",
+      "Artículo 31. Provisión de riesgos en curso."
+    ],
+    [
+      "BOE-A-1998-27047",
+      "title3",
+      "art-79",
+      "Artículo 79. Peculiaridades de las bases técnicas de lo"
     ]
   ],
   "evitarlas": [
@@ -19343,6 +19685,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title5",
       "art-24",
       "Artículo 24. Requisitos relativos a los organismos noti"
+    ],
+    [
+      "BOE-A-2024-25207",
+      "title1",
+      "art-11",
+      "Artículo 11. Instrucción del procedimiento y comisión d"
     ]
   ],
   "evidenciales": [
@@ -19365,6 +19713,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title3",
       "art-125",
       "Artículo 125. Deber particular de información en los se"
+    ],
+    [
+      "BOE-A-1998-27047",
+      "title3",
+      "art-105-bis",
+      "Artículo 105 bis. Deber particular de información en el"
     ]
   ],
   "evolucionen": [
@@ -19437,6 +19791,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title5",
       "art-103",
       "Artículo 103. Consultas vinculantes."
+    ],
+    [
+      "BOE-A-1998-27047",
+      "title2",
+      "art-2",
+      "Artículo 2. Seguro privado."
     ]
   ],
   "evaluarlas": [
@@ -19957,6 +20317,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title4",
       "art-80",
       "Artículo 80."
+    ],
+    [
+      "BOE-A-2015-3439",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "evaluandose": [
@@ -19995,6 +20361,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title5",
       "art-97",
       "Artículo 97."
+    ],
+    [
+      "BOE-A-1980-21166",
+      "title2",
+      "art-13",
+      "Artículo 13."
     ]
   ],
   "evadido": [

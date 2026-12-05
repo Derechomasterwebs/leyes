@@ -157,6 +157,42 @@ window.BOE_SEARCH_SHARDS["sm"] = {
       "title1",
       "art-7",
       "Artículo 7. Secretaría General de Instituciones Peniten"
+    ],
+    [
+      "BOE-A-2020-6838",
+      "title3",
+      "art-15",
+      "Artículo 15. Agente gestor de la cobertura de riesgos p"
+    ],
+    [
+      "BOE-A-2025-1560",
+      "title2",
+      "art-20",
+      "Artículo 20. Reducción del precio de abonos y títulos m"
+    ],
+    [
+      "BOE-A-2025-1560",
+      "title2",
+      "art-21",
+      "Artículo 21. Aspectos financieros."
+    ],
+    [
+      "BOE-A-2025-1560",
+      "title2",
+      "art-57",
+      "Artículo 57. Reducción del precio de abonos y títulos m"
+    ],
+    [
+      "BOE-A-2025-1560",
+      "title2",
+      "art-60",
+      "Artículo 60. Criterios objetivos para la determinación "
+    ],
+    [
+      "BOE-A-2025-1560",
+      "title2",
+      "art-63",
+      "Artículo 63. Régimen transitorio."
     ]
   ],
   "smn": [

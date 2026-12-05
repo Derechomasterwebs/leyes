@@ -3521,6 +3521,18 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title1",
       "art-6",
       "Artículo 6. Comisión Delegada del Gobierno para la Agen"
+    ],
+    [
+      "BOE-A-1991-7271",
+      "title1",
+      "art-4",
+      "Artículo 4. Del Consejo General."
+    ],
+    [
+      "BOE-A-2003-7527",
+      "title2",
+      "art-18",
+      "Artículo 18. Acreditación de los beneficiarios."
     ]
   ],
   "oscilaciones": [
@@ -3565,6 +3577,12 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title4",
       "art-23",
       "Artículo 23. Vehículos de tracción animal."
+    ],
+    [
+      "BOE-A-1998-27047",
+      "title3",
+      "art-29",
+      "Artículo 29. Concepto y enumeración de la provisiones t"
     ]
   ],
   "ostentaran": [
@@ -3825,6 +3843,12 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title13",
       "art-87",
       "Artículo 87. Funcionarios jubilados."
+    ],
+    [
+      "BOE-A-1998-27047",
+      "title3",
+      "art-90",
+      "Artículo 90. Intervención administrativa de las entidad"
     ]
   ],
   "ostentada": [
@@ -5205,6 +5229,18 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title2",
       "art-9",
       "Artículo 9. Régimen de sesiones."
+    ],
+    [
+      "BOE-A-2004-4163",
+      "title3",
+      "art-10",
+      "Artículo 10. Derechos y deberes."
+    ],
+    [
+      "BOE-A-2015-3439",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "ostentando": [
@@ -6047,6 +6083,12 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title4",
       "art-120",
       "Artículo 120."
+    ],
+    [
+      "BOE-A-2019-2979",
+      "title3",
+      "art-22",
+      "Artículo 22. Retirada del reconocimiento."
     ]
   ],
   "oscuridad": [
@@ -6173,6 +6215,12 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title7",
       "art-225",
       "Artículo 225. Deber de colaboración de los antiguos adm"
+    ],
+    [
+      "BOE-A-1998-27047",
+      "title3",
+      "art-88",
+      "Artículo 88. Deber de colaboración de los antiguos admi"
     ]
   ],
   "ostento": [
@@ -6181,6 +6229,12 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title4",
       "art-26",
       "Artículo 26. Retirada del reconocimiento."
+    ],
+    [
+      "BOE-A-2019-6607",
+      "title2",
+      "art-24",
+      "Artículo 24. Retirada del reconocimiento."
     ]
   ],
   "oscilaran": [
@@ -6237,6 +6291,14 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title20",
       "art-436",
       "Artículo 436."
+    ]
+  ],
+  "ostracismo": [
+    [
+      "BOE-A-2023-4513",
+      "title7",
+      "art-36",
+      "Artículo 36. Prohibición de represalias."
     ]
   ]
 };

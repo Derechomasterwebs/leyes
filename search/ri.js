@@ -1021,6 +1021,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title2",
       "art-6",
       "Artículo 6. Ámbitos de actuación del voluntariado."
+    ],
+    [
+      "BOE-A-2004-4163",
+      "title5",
+      "art-34",
+      "Artículo 34. Contenido de la cartografía catastral."
     ]
   ],
   "riesgo": [
@@ -2203,6 +2209,18 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title6",
       "art-72",
       "Artículo 72. Impuesto sobre Bienes Inmuebles."
+    ],
+    [
+      "BOE-A-2018-13593",
+      "title1",
+      "art-3",
+      "Artículo 3. Modificación del Real Decreto 897/2017, de "
+    ],
+    [
+      "BOE-A-1960-10905",
+      "title7",
+      "articulo-cuarenta-y-cinco",
+      "Artículo cuarenta y cinco."
     ]
   ],
   "rinones": [
@@ -3561,6 +3579,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title1",
       "art-13",
       "Artículo 13. De la Seguridad Social."
+    ],
+    [
+      "BOE-A-2008-821",
+      "title4",
+      "art-34",
+      "Artículo 34. Pagos anticipados y abonos a cuenta."
     ]
   ],
   "rigen": [
@@ -5763,6 +5787,18 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title4",
       "art-36",
       "Artículo 36. El Presidente."
+    ],
+    [
+      "BOE-A-2019-2979",
+      "title3",
+      "art-11",
+      "Artículo 11. Requisitos mínimos de las organizaciones p"
+    ],
+    [
+      "BOE-A-1995-26716",
+      "title2",
+      "art-56",
+      "Artículo 56. Control interno de la gestión económico-fi"
     ]
   ],
   "riego": [
@@ -6587,6 +6623,54 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title1",
       "articulo-segundo-modificacion-del-real-decreto-1179-2018-de-",
       "Artículo segundo. Modificación del Real Decreto 1179/20"
+    ],
+    [
+      "BOE-A-2003-21616",
+      "title6",
+      "art-19",
+      "Artículo 19. Otros gastos a cargo del arrendador."
+    ],
+    [
+      "BOE-A-2004-4163",
+      "title3",
+      "art-8",
+      "Artículo 8. Bienes inmuebles de características especia"
+    ],
+    [
+      "BOE-A-2013-8554",
+      "title2",
+      "art-9",
+      "Artículo 9. Condiciones contractuales."
+    ],
+    [
+      "BOE-A-2019-6607",
+      "title3",
+      "art-27",
+      "Artículo 27. Actividades susceptibles de subvención."
+    ],
+    [
+      "BOE-A-2019-6607",
+      "title3",
+      "art-31",
+      "Artículo 31. Límite y cuantía de las ayudas."
+    ],
+    [
+      "BOE-A-2019-6607",
+      "title3",
+      "art-33",
+      "Artículo 33. Inversiones susceptibles de subvención."
+    ],
+    [
+      "BOE-A-2019-6607",
+      "title3",
+      "art-38",
+      "Artículo 38. Cuantía de las ayudas."
+    ],
+    [
+      "BOE-A-2019-6607",
+      "title3",
+      "art-41",
+      "Artículo 41. Procedimiento de concesión."
     ]
   ],
   "rinde": [
@@ -6867,6 +6951,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title5",
       "art-39",
       "Artículo 39."
+    ],
+    [
+      "BOE-A-2015-1161",
+      "title3",
+      "art-12",
+      "Artículo 12. Lugar y tiempo de las actuaciones."
     ]
   ],
   "rite": [
@@ -7231,6 +7321,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title3",
       "art-119",
       "Artículo 119."
+    ],
+    [
+      "BOE-A-2019-6607",
+      "title3",
+      "art-27",
+      "Artículo 27. Actividades susceptibles de subvención."
     ]
   ],
   "rigiendo": [
@@ -7681,6 +7777,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title4",
       "art-17",
       "Artículo 17. La División Cultural."
+    ],
+    [
+      "BOE-A-1980-21166",
+      "title2",
+      "art-16",
+      "Artículo 16."
     ]
   ],
   "riadas": [
@@ -10669,6 +10771,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title1",
       "art-5",
       "Artículo 5. Regulación del fondeo de buques y embarcaci"
+    ],
+    [
+      "BOE-A-2019-6607",
+      "title3",
+      "art-31",
+      "Artículo 31. Límite y cuantía de las ayudas."
     ]
   ],
   "rito": [

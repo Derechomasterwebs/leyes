@@ -1529,6 +1529,12 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title3",
       "art-28",
       "Artículo 28. Custodia y transporte."
+    ],
+    [
+      "BOE-A-1960-10905",
+      "title17",
+      "articulo-ciento-cuarenta-y-siete",
+      "Artículo ciento cuarenta y siete."
     ]
   ],
   "ruct": [
@@ -1803,6 +1809,12 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title2",
       "art-7",
       "Artículo 7. Atribuciones y deberes de las personas que "
+    ],
+    [
+      "BOE-A-1997-11825",
+      "title7",
+      "art-27",
+      "Artículo 27. De los miembros del Consejo."
     ]
   ],
   "rubrica": [
@@ -2069,6 +2081,18 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title2",
       "art-4",
       "Artículo 4. Modificaciones de la Ley 34/2002, de 11 de "
+    ],
+    [
+      "BOE-A-2015-3439",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2015-9735",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-20-2007-de-11-de-jul",
+      "Artículo primero. Modificación de la Ley 20/2007, de 11"
     ]
   ],
   "rurales": [
@@ -2791,6 +2815,18 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title6",
       "art-77",
       "Artículo 77. Cuantificación de la tasa por reserva del "
+    ],
+    [
+      "BOE-A-2024-25207",
+      "title1",
+      "art-10",
+      "Artículo 10. Documentación que acompaña a la solicitud."
+    ],
+    [
+      "BOE-A-2019-6607",
+      "title3",
+      "art-28",
+      "Artículo 28. Personas beneficiarias."
     ]
   ],
   "rustico": [
@@ -2859,6 +2895,30 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title6",
       "art-79",
       "Artículo 79."
+    ],
+    [
+      "BOE-A-2003-21616",
+      "title1",
+      "art-1",
+      "Artículo 1. Arrendamiento rústico."
+    ],
+    [
+      "BOE-A-2003-21616",
+      "title1",
+      "art-7",
+      "Artículo 7. Inaplicación de la ley."
+    ],
+    [
+      "BOE-A-2004-4163",
+      "title3",
+      "art-7",
+      "Artículo 7. Bienes inmuebles urbanos y rústicos."
+    ],
+    [
+      "BOE-A-1998-27047",
+      "title3",
+      "art-50",
+      "Artículo 50. Bienes y derechos aptos para la inversión "
     ]
   ],
   "ruina": [
@@ -3127,6 +3187,12 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title1",
       "art-6",
       "Artículo 6. Derechos y deberes de las partes."
+    ],
+    [
+      "BOE-A-1990-2613",
+      "title3",
+      "art-15",
+      "Artículo 15."
     ]
   ],
   "ruinosas": [
@@ -3353,6 +3419,30 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title4",
       "art-33",
       "Artículo 33. Beneficios fiscales reconocidos a las coop"
+    ],
+    [
+      "BOE-A-2003-21616",
+      "title3",
+      "art-11",
+      "Artículo 11. Criterios y requisitos formales."
+    ],
+    [
+      "BOE-A-2003-21616",
+      "title6",
+      "art-21",
+      "Artículo 21. Mejoras útiles y voluntarias."
+    ],
+    [
+      "BOE-A-1991-14392",
+      "title4",
+      "art-10",
+      "Artículo 10. Bienes Inmuebles."
+    ],
+    [
+      "BOE-A-2004-4163",
+      "title3",
+      "art-7",
+      "Artículo 7. Bienes inmuebles urbanos y rústicos."
     ]
   ],
   "rusticos": [
@@ -3631,6 +3721,90 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title7",
       "art-91",
       "Artículo 91. Participación de los municipios en los tri"
+    ],
+    [
+      "BOE-A-2003-21616",
+      "title1",
+      "art-1",
+      "Artículo 1. Arrendamiento rústico."
+    ],
+    [
+      "BOE-A-2003-21616",
+      "title1",
+      "art-5",
+      "Artículo 5. Contratos no considerados como arrendamient"
+    ],
+    [
+      "BOE-A-2003-21616",
+      "title2",
+      "art-9",
+      "Artículo 9. Capacidad y limitaciones a la extensión del"
+    ],
+    [
+      "BOE-A-2003-21616",
+      "title9",
+      "art-29",
+      "Artículo 29. Régimen jurídico de la aparcería."
+    ],
+    [
+      "BOE-A-2004-4163",
+      "title2",
+      "art-1",
+      "Artículo 1. Definición, naturaleza y ámbito de aplicaci"
+    ],
+    [
+      "BOE-A-2004-4163",
+      "title2",
+      "art-5",
+      "Artículo 5. Órganos colegiados."
+    ],
+    [
+      "BOE-A-2004-4163",
+      "title3",
+      "art-6",
+      "Artículo 6. Concepto y clases de bienes inmuebles."
+    ],
+    [
+      "BOE-A-2004-4163",
+      "title3",
+      "art-7",
+      "Artículo 7. Bienes inmuebles urbanos y rústicos."
+    ],
+    [
+      "BOE-A-2004-4163",
+      "title4",
+      "art-14",
+      "Artículo 14. Procedimiento de incorporación mediante co"
+    ],
+    [
+      "BOE-A-2004-4163",
+      "title4",
+      "art-28",
+      "Artículo 28. Valoración catastral de bienes inmuebles u"
+    ],
+    [
+      "BOE-A-2004-4163",
+      "title4",
+      "art-29",
+      "Artículo 29. Procedimientos de valoración colectiva de "
+    ],
+    [
+      "BOE-A-2004-4163",
+      "title4",
+      "art-30",
+      "Artículo 30. Procedimiento simplificado de valoración c"
+    ],
+    [
+      "BOE-A-2004-4163",
+      "title6",
+      "art-36",
+      "Artículo 36. Deber de colaboración."
+    ],
+    [
+      "BOE-A-2004-4163",
+      "title9",
+      "art-66",
+      "Artículo 66. Productos y tarifas."
     ]
   ],
   "ruedas": [
@@ -3975,6 +4149,24 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title2",
       "art-5",
       "Artículo 5. Condiciones sobre bioseguridad, infraestruc"
+    ],
+    [
+      "BOE-A-1991-14392",
+      "title4",
+      "art-18",
+      "Artículo 18. Joyas, pieles de carácter suntuario y vehí"
+    ],
+    [
+      "BOE-A-2025-1560",
+      "title2",
+      "art-30",
+      "Artículo 30. Actuaciones subvencionables."
+    ],
+    [
+      "BOE-A-2012-13647",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "rubi": [
@@ -4385,6 +4577,24 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title6",
       "art-81",
       "Artículo 81. Tasa de aterrizaje."
+    ],
+    [
+      "BOE-A-1960-10905",
+      "title4",
+      "articulo-veinte",
+      "Artículo veinte."
+    ],
+    [
+      "BOE-A-1960-10905",
+      "title9",
+      "articulo-cincuenta-y-dos-servidumbres-aeronauticas-afectacio",
+      "Artículo cincuenta y dos. Servidumbres aeronáuticas, af"
+    ],
+    [
+      "BOE-A-1960-10905",
+      "title9",
+      "articulo-cincuenta-y-dos-ter-regimen-especifico-aplicable-a-",
+      "Artículo cincuenta y dos ter. Régimen específico aplica"
     ]
   ],
   "rumores": [
@@ -4411,6 +4621,12 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title35",
       "art-594",
       "Artículo 594."
+    ],
+    [
+      "BOE-A-2023-4513",
+      "title7",
+      "art-35",
+      "Artículo 35. Condiciones de protección."
     ]
   ],
   "rusticas": [
@@ -4509,6 +4725,30 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title4",
       "art-11",
       "Artículo 11. Otros umbrales indicativos."
+    ],
+    [
+      "BOE-A-2003-21616",
+      "title1",
+      "art-8",
+      "Artículo 8. Desenvolvimiento del contrato."
+    ],
+    [
+      "BOE-A-2003-21616",
+      "title2",
+      "art-9",
+      "Artículo 9. Capacidad y limitaciones a la extensión del"
+    ],
+    [
+      "BOE-A-2003-21616",
+      "title7",
+      "art-22",
+      "Artículo 22. Enajenación de la finca arrendada. Derecho"
+    ],
+    [
+      "BOE-A-2008-821",
+      "title2",
+      "art-17",
+      "Artículo 17. Patrimonio familiar."
     ]
   ],
   "ruinas": [
@@ -4609,6 +4849,18 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title2",
       "art-6",
       "Artículo 6. Requisitos específicos y gastos elegibles p"
+    ],
+    [
+      "BOE-A-1998-27047",
+      "title3",
+      "art-59",
+      "Artículo 59. Patrimonio propio no comprometido."
+    ],
+    [
+      "BOE-A-1995-26716",
+      "title2",
+      "art-12",
+      "Artículo 12. Servicios sanitarios y recuperadores."
     ]
   ],
   "ruidos": [
@@ -4671,6 +4923,12 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title27",
       "art-325",
       "Artículo 325."
+    ],
+    [
+      "BOE-A-2015-3439",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "rumania": [
@@ -4955,6 +5213,12 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title23",
       "art-574",
       "Artículo 574."
+    ],
+    [
+      "BOE-A-2019-2979",
+      "title2",
+      "art-4",
+      "Artículo 4. Requisitos mínimos de la oferta de contrato"
     ]
   ],
   "rubricaran": [
@@ -5015,6 +5279,12 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title1",
       "art-1",
       "Artículo 1. Modificación de la Ley 43/1995, de 27 de di"
+    ],
+    [
+      "BOE-A-2014-1331",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "rutinarios": [
@@ -5367,6 +5637,12 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title3",
       "art-66",
       "Artículo 66. Funciones de los Mayores."
+    ],
+    [
+      "BOE-A-1998-27047",
+      "title3",
+      "art-117",
+      "Artículo 117. Formalización del acta de inspección."
     ]
   ],
   "rugosas": [
@@ -5445,6 +5721,14 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title7",
       "art-162",
       "Artículo 162."
+    ]
+  ],
+  "rules": [
+    [
+      "BOE-A-2022-16402",
+      "title2",
+      "art-4",
+      "Artículo 4. Operación de ultraligeros."
     ]
   ]
 };

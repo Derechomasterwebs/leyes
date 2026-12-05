@@ -16,5 +16,13 @@ window.BOE_SEARCH_SHARDS["cv"] = {
       "art-181",
       "Artículo 181."
     ]
+  ],
+  "cvcdef": [
+    [
+      "BOE-A-2020-15394",
+      "title3",
+      "art-24",
+      "Artículo 24. Enseñanza virtual."
+    ]
   ]
 };

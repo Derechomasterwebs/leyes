@@ -277,6 +277,12 @@ window.BOE_SEARCH_SHARDS["cs"] = {
       "title1",
       "art-6",
       "Artículo 6. Dirección General de Coordinación y Estudio"
+    ],
+    [
+      "BOE-A-2019-15790",
+      "title5",
+      "art-7",
+      "Artículo 7. Modificación del Real Decreto-ley 12/2018, "
     ]
   ],
   "csv": [

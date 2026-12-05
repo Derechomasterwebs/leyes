@@ -3645,6 +3645,12 @@ window.BOE_SEARCH_SHARDS["ul"] = {
       "title9",
       "art-72",
       "Artículo 72."
+    ],
+    [
+      "BOE-A-1995-26716",
+      "title2",
+      "art-44",
+      "Artículo 44. Aprobación de la liquidación."
     ]
   ],
   "ultimada": [
@@ -5153,6 +5159,12 @@ window.BOE_SEARCH_SHARDS["ul"] = {
       "title4",
       "art-47",
       "Artículo 47. Obligaciones de los receptores."
+    ],
+    [
+      "BOE-A-2003-7527",
+      "title2",
+      "art-15",
+      "Artículo 15. Beneficiarios de los mutualistas."
     ]
   ],
   "ultimaran": [
@@ -5875,6 +5887,12 @@ window.BOE_SEARCH_SHARDS["ul"] = {
       "title2",
       "art-30",
       "Artículo 30. Tasa por inspección, control y elaboración"
+    ],
+    [
+      "BOE-A-2023-4513",
+      "title2",
+      "art-13",
+      "Artículo 13. Entidades obligadas en el sector público."
     ]
   ],
   "ultraperiferica": [
@@ -6075,6 +6093,12 @@ window.BOE_SEARCH_SHARDS["ul"] = {
       "title7",
       "art-127",
       "Artículo 127. Fondos de Compensación Interterritorial."
+    ],
+    [
+      "BOE-A-1980-21166",
+      "title2",
+      "art-16",
+      "Artículo 16."
     ]
   ],
   "ultrarrapida": [
@@ -6217,6 +6241,12 @@ window.BOE_SEARCH_SHARDS["ul"] = {
       "title9",
       "art-72",
       "Artículo 72."
+    ],
+    [
+      "BOE-A-1998-27047",
+      "title3",
+      "art-11",
+      "Artículo 11. Normas aplicables."
     ]
   ],
   "ultramar": [
@@ -6287,6 +6317,12 @@ window.BOE_SEARCH_SHARDS["ul"] = {
       "title4",
       "art-51",
       "Artículo 51. Sucesión en el ejercicio de los derechos."
+    ],
+    [
+      "BOE-A-2003-7527",
+      "title2",
+      "art-52",
+      "Artículo 52. Sucesión en el ejercicio de los derechos."
     ]
   ],
   "ultimamente": [
@@ -6629,6 +6665,108 @@ window.BOE_SEARCH_SHARDS["ul"] = {
       "title7",
       "art-33",
       "Artículo 33. Alturas mínimas en vuelos con reglas de vu"
+    ],
+    [
+      "BOE-A-2015-2670",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2015-2670",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2015-2670",
+      "title1",
+      "art-3",
+      "Artículo 3. Competencias."
+    ],
+    [
+      "BOE-A-2015-2670",
+      "title2",
+      "art-4",
+      "Artículo 4. Alumno piloto."
+    ],
+    [
+      "BOE-A-2015-2670",
+      "title2",
+      "art-5",
+      "Artículo 5. Instrucción."
+    ],
+    [
+      "BOE-A-2015-2670",
+      "title2",
+      "art-7",
+      "Artículo 7. Examinador."
+    ],
+    [
+      "BOE-A-2015-2670",
+      "title3",
+      "art-10",
+      "Artículo 10. Habilitación Multiejes de ala fija (MAF), "
+    ],
+    [
+      "BOE-A-2015-2670",
+      "title3",
+      "art-11",
+      "Artículo 11. Habilitación de instructor de ultraligero "
+    ],
+    [
+      "BOE-A-2015-2670",
+      "title3",
+      "art-13",
+      "Artículo 13. Convalidaciones."
+    ],
+    [
+      "BOE-A-2022-16402",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2022-16402",
+      "title1",
+      "art-2",
+      "Artículo 2. Exclusiones."
+    ],
+    [
+      "BOE-A-2022-16402",
+      "title1",
+      "art-3",
+      "Artículo 3. Régimen jurídico aplicable a los ultraliger"
+    ],
+    [
+      "BOE-A-2022-16402",
+      "title2",
+      "art-4",
+      "Artículo 4. Operación de ultraligeros."
+    ],
+    [
+      "BOE-A-2022-16402",
+      "title3",
+      "art-5",
+      "Artículo 5. Autorización de las escuelas de vuelo."
+    ],
+    [
+      "BOE-A-2022-16402",
+      "title3",
+      "art-6",
+      "Artículo 6. Medios personales y materiales y responsabi"
+    ],
+    [
+      "BOE-A-2022-16402",
+      "title3",
+      "art-7",
+      "Artículo 7. Funciones del jefe de instrucción."
+    ],
+    [
+      "BOE-A-2022-16402",
+      "title3",
+      "art-8",
+      "Artículo 8. Otras obligaciones de las escuelas de vuelo"
     ]
   ],
   "ultraje": [
@@ -6651,6 +6789,158 @@ window.BOE_SEARCH_SHARDS["ul"] = {
       "title33",
       "art-543",
       "Artículo 543."
+    ]
+  ],
+  "ultraligeras": [
+    [
+      "BOE-A-2015-2670",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ]
+  ],
+  "ulm": [
+    [
+      "BOE-A-2015-2670",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2015-2670",
+      "title1",
+      "art-3",
+      "Artículo 3. Competencias."
+    ],
+    [
+      "BOE-A-2015-2670",
+      "title2",
+      "art-5",
+      "Artículo 5. Instrucción."
+    ],
+    [
+      "BOE-A-2015-2670",
+      "title3",
+      "art-9",
+      "Artículo 9. Habilitaciones."
+    ],
+    [
+      "BOE-A-2022-16402",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2022-16402",
+      "title1",
+      "art-2",
+      "Artículo 2. Exclusiones."
+    ],
+    [
+      "BOE-A-2022-16402",
+      "title1",
+      "art-3",
+      "Artículo 3. Régimen jurídico aplicable a los ultraliger"
+    ],
+    [
+      "BOE-A-2022-16402",
+      "title2",
+      "art-4",
+      "Artículo 4. Operación de ultraligeros."
+    ]
+  ],
+  "ultraligero": [
+    [
+      "BOE-A-2015-2670",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2015-2670",
+      "title1",
+      "art-3",
+      "Artículo 3. Competencias."
+    ],
+    [
+      "BOE-A-2015-2670",
+      "title2",
+      "art-5",
+      "Artículo 5. Instrucción."
+    ],
+    [
+      "BOE-A-2015-2670",
+      "title2",
+      "art-6",
+      "Artículo 6. Exámenes."
+    ],
+    [
+      "BOE-A-2015-2670",
+      "title2",
+      "art-7",
+      "Artículo 7. Examinador."
+    ],
+    [
+      "BOE-A-2015-2670",
+      "title3",
+      "art-8",
+      "Artículo 8. Licencia de piloto de ultraligero."
+    ],
+    [
+      "BOE-A-2015-2670",
+      "title3",
+      "art-10",
+      "Artículo 10. Habilitación Multiejes de ala fija (MAF), "
+    ],
+    [
+      "BOE-A-2015-2670",
+      "title3",
+      "art-11",
+      "Artículo 11. Habilitación de instructor de ultraligero "
+    ],
+    [
+      "BOE-A-2015-2670",
+      "title3",
+      "art-12",
+      "Artículo 12. Habilitación de radiofonista (RTC)."
+    ],
+    [
+      "BOE-A-2015-2670",
+      "title3",
+      "art-13",
+      "Artículo 13. Convalidaciones."
+    ],
+    [
+      "BOE-A-2022-16402",
+      "title2",
+      "art-4",
+      "Artículo 4. Operación de ultraligeros."
+    ],
+    [
+      "BOE-A-2022-16402",
+      "title3",
+      "art-5",
+      "Artículo 5. Autorización de las escuelas de vuelo."
+    ],
+    [
+      "BOE-A-2022-16402",
+      "title3",
+      "art-6",
+      "Artículo 6. Medios personales y materiales y responsabi"
+    ],
+    [
+      "BOE-A-2022-16402",
+      "title3",
+      "art-7",
+      "Artículo 7. Funciones del jefe de instrucción."
+    ]
+  ],
+  "ultraligera": [
+    [
+      "BOE-A-2015-2670",
+      "title3",
+      "art-9",
+      "Artículo 9. Habilitaciones."
     ]
   ]
 };

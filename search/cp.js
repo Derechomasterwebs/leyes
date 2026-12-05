@@ -238,5 +238,31 @@ window.BOE_SEARCH_SHARDS["cp"] = {
       "art-41",
       "Artículo 41. Indicación por parte de la aeronave de la "
     ]
+  ],
+  "cpl": [
+    [
+      "BOE-A-2015-2670",
+      "title2",
+      "art-5",
+      "Artículo 5. Instrucción."
+    ],
+    [
+      "BOE-A-2015-2670",
+      "title2",
+      "art-7",
+      "Artículo 7. Examinador."
+    ],
+    [
+      "BOE-A-2015-2670",
+      "title3",
+      "art-13",
+      "Artículo 13. Convalidaciones."
+    ],
+    [
+      "BOE-A-2022-16402",
+      "title2",
+      "art-4",
+      "Artículo 4. Operación de ultraligeros."
+    ]
   ]
 };

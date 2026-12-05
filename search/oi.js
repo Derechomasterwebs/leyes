@@ -1701,6 +1701,24 @@ window.BOE_SEARCH_SHARDS["oi"] = {
       "title8",
       "art-183",
       "Artículo 183."
+    ],
+    [
+      "BOE-A-2015-3439",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2023-4513",
+      "title2",
+      "art-9",
+      "Artículo 9. Procedimiento de gestión de informaciones."
+    ],
+    [
+      "BOE-A-2023-4513",
+      "title3",
+      "art-19",
+      "Artículo 19. Instrucción."
     ]
   ],
   "oidos": [
@@ -2255,6 +2273,12 @@ window.BOE_SEARCH_SHARDS["oi"] = {
       "title3",
       "art-56-quater-5",
       "Artículo 56 quater 5."
+    ],
+    [
+      "BOE-A-2015-3439",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "oidas": [
@@ -2913,6 +2937,18 @@ window.BOE_SEARCH_SHARDS["oi"] = {
       "title3",
       "art-147",
       "Artículo 147. Valoración de activos."
+    ],
+    [
+      "BOE-A-1998-27047",
+      "title3",
+      "art-50",
+      "Artículo 50. Bienes y derechos aptos para la inversión "
+    ],
+    [
+      "BOE-A-1998-27047",
+      "title3",
+      "art-53",
+      "Artículo 53. Límites de diversificación y dispersión."
     ]
   ],
   "oirescon": [
@@ -3357,6 +3393,12 @@ window.BOE_SEARCH_SHARDS["oi"] = {
       "title24",
       "art-308-bis",
       "Artículo 308 bis."
+    ],
+    [
+      "BOE-A-2015-3439",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "oiga": [

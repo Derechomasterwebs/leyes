@@ -453,6 +453,18 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title1",
       "art-9",
       "Artículo 9. Iniciación del procedimiento."
+    ],
+    [
+      "BOE-A-2015-14283",
+      "title3",
+      "art-14",
+      "Artículo 14. Requisitos sobre la paralización de la act"
+    ],
+    [
+      "BOE-A-2015-14283",
+      "title3",
+      "art-17",
+      "Artículo 17. Criterios de evaluación."
     ]
   ],
   "rojo": [
@@ -907,6 +919,18 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title4",
       "art-35",
       "Artículo 35."
+    ],
+    [
+      "BOE-A-2003-21616",
+      "title9",
+      "art-31",
+      "Artículo 31. Duración."
+    ],
+    [
+      "BOE-A-2025-1560",
+      "title2",
+      "art-50",
+      "Artículo 50. Criterios objetivos para la concesión de l"
     ]
   ],
   "roles": [
@@ -1403,6 +1427,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title41",
       "art-795",
       "Artículo 795."
+    ],
+    [
+      "BOE-A-2015-3439",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "rodio": [
@@ -2899,6 +2929,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title3",
       "art-10",
       "Artículo 10. Determinación de la altura significativa d"
+    ],
+    [
+      "BOE-A-2004-4163",
+      "title3",
+      "art-7",
+      "Artículo 7. Bienes inmuebles urbanos y rústicos."
     ]
   ],
   "rotulo": [
@@ -3015,6 +3051,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title23",
       "art-586",
       "Artículo 586."
+    ],
+    [
+      "BOE-A-1998-27047",
+      "title3",
+      "art-10",
+      "Artículo 10. Domicilio social."
     ]
   ],
   "rotaciones": [
@@ -3537,6 +3579,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title4",
       "art-92",
       "Artículo 92."
+    ],
+    [
+      "BOE-A-2015-3439",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "rombica": [
@@ -4289,6 +4337,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title5",
       "art-73",
       "Artículo 73. Reducción del precio de abonos y títulos m"
+    ],
+    [
+      "BOE-A-2025-1560",
+      "title2",
+      "art-20",
+      "Artículo 20. Reducción del precio de abonos y títulos m"
     ]
   ],
   "robots": [
@@ -4779,6 +4833,36 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title2",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2015-3439",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ]
+  ],
+  "roturadas": [
+    [
+      "BOE-A-2003-21616",
+      "title1",
+      "art-6",
+      "Artículo 6. Arrendamientos exceptuados de esta ley."
+    ]
+  ],
+  "robustas": [
+    [
+      "BOE-A-2019-6607",
+      "title3",
+      "art-27",
+      "Artículo 27. Actividades susceptibles de subvención."
+    ]
+  ],
+  "rodados": [
+    [
+      "BOE-A-1960-10905",
+      "title9",
+      "articulo-cincuenta-y-uno-planes-directores",
+      "Artículo cincuenta y uno. Planes directores."
     ]
   ]
 };

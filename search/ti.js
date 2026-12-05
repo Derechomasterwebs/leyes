@@ -12039,6 +12039,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title6",
       "art-77",
       "Artículo 77. Cuantificación de la tasa por reserva del "
+    ],
+    [
+      "BOE-A-2015-3439",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "tiempos": [
@@ -12851,6 +12857,96 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title3",
       "art-9",
       "Artículo 9. Del aprendizaje en la formación reglada."
+    ],
+    [
+      "BOE-A-2003-7527",
+      "title2",
+      "art-90",
+      "Artículo 90. Concesión de las licencias."
+    ],
+    [
+      "BOE-A-2019-11398",
+      "title5",
+      "art-43",
+      "Artículo 43. Condiciones y efectos de las comisiones de"
+    ],
+    [
+      "BOE-A-2019-11398",
+      "title5",
+      "art-45",
+      "Artículo 45. Comisiones de servicio del personal en sit"
+    ],
+    [
+      "BOE-A-2019-11398",
+      "title5",
+      "art-47",
+      "Artículo 47. Adscripción temporal a un puesto de trabaj"
+    ],
+    [
+      "BOE-A-2019-11398",
+      "title6",
+      "art-50",
+      "Artículo 50. Tipología de derechos preferentes."
+    ],
+    [
+      "BOE-A-2019-11398",
+      "title6",
+      "art-51",
+      "Artículo 51. Tiempos de permanencia en los destinos."
+    ],
+    [
+      "BOE-A-2019-11398",
+      "title6",
+      "art-55",
+      "Artículo 55. Limitaciones para ocupar o solicitar deter"
+    ],
+    [
+      "BOE-A-2019-11398",
+      "title9",
+      "art-67",
+      "Artículo 67. Destinos del personal en situación de rese"
+    ],
+    [
+      "BOE-A-2014-1331",
+      "title5",
+      "art-17",
+      "Artículo 17. Causas de denegación de la autorización pr"
+    ],
+    [
+      "BOE-A-2026-2726",
+      "title5",
+      "art-17",
+      "Artículo 17. Inspección y control."
+    ],
+    [
+      "BOE-A-1998-27047",
+      "title3",
+      "art-111",
+      "Artículo 111. Publicidad."
+    ],
+    [
+      "BOE-A-1997-20259",
+      "title4",
+      "art-21",
+      "Artículo 21. Condiciones generales."
+    ],
+    [
+      "BOE-A-1997-20259",
+      "title4",
+      "art-23",
+      "Artículo 23. Tiempos mínimos de servicios efectivos."
+    ],
+    [
+      "BOE-A-1997-20259",
+      "title4",
+      "art-24",
+      "Artículo 24. Tiempos de mando o función."
+    ],
+    [
+      "BOE-A-2015-2670",
+      "title2",
+      "art-5",
+      "Artículo 5. Instrucción."
     ]
   ],
   "tipificado": [
@@ -13081,6 +13177,24 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title30",
       "art-661",
       "Artículo 661."
+    ],
+    [
+      "BOE-A-2018-13593",
+      "title2",
+      "art-18",
+      "Artículo 18. Modificación de la Ley 24/2013, de 26 de d"
+    ],
+    [
+      "BOE-A-2023-4513",
+      "title9",
+      "art-63",
+      "Artículo 63. Infracciones."
+    ],
+    [
+      "BOE-A-1995-26716",
+      "title2",
+      "art-34",
+      "Artículo 34. Junta directiva."
     ]
   ],
   "titulados": [
@@ -14149,6 +14263,30 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title38",
       "art-788",
       "Artículo 788."
+    ],
+    [
+      "BOE-A-2020-15394",
+      "title3",
+      "art-19",
+      "Artículo 19. Sistemas de integración en una única clasi"
+    ],
+    [
+      "BOE-A-1994-28964",
+      "title1",
+      "art-12",
+      "Artículo 12. Tipificación de infracciones."
+    ],
+    [
+      "BOE-A-2023-4513",
+      "title2",
+      "art-9",
+      "Artículo 9. Procedimiento de gestión de informaciones."
+    ],
+    [
+      "BOE-A-1998-27047",
+      "title3",
+      "art-105-bis",
+      "Artículo 105 bis. Deber particular de información en el"
     ]
   ],
   "tipicidad": [
@@ -14257,6 +14395,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title2",
       "art-19",
       "Artículo 19. Régimen general de la circulación."
+    ],
+    [
+      "BOE-A-2024-25207",
+      "title1",
+      "art-10",
+      "Artículo 10. Documentación que acompaña a la solicitud."
     ]
   ],
   "timbre": [
@@ -14789,6 +14933,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title3",
       "art-2-2",
       "Artículo 2. Obligación de expedir factura."
+    ],
+    [
+      "BOE-A-1960-10905",
+      "title12",
+      "articulo-noventa-y-siete",
+      "Artículo noventa y siete."
     ]
   ],
   "tiendan": [
@@ -14983,6 +15133,18 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title2",
       "art-22",
       "Artículo 22."
+    ],
+    [
+      "BOE-A-1998-27047",
+      "title3",
+      "art-115",
+      "Artículo 115. Excusa, negativa o resistencia a la actua"
+    ],
+    [
+      "BOE-A-1960-10905",
+      "title17",
+      "articulo-ciento-cuarenta-y-dos",
+      "Artículo ciento cuarenta y dos."
     ]
   ],
   "ticu": [
@@ -15269,6 +15431,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title3",
       "art-7",
       "Artículo 7. Estudios comprendidos y cuantías."
+    ],
+    [
+      "BOE-A-2004-4163",
+      "title4",
+      "art-25",
+      "Artículo 25. Contenido de las ponencias de valores."
     ]
   ],
   "tipologia": [
@@ -16051,6 +16219,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title1",
       "art-7",
       "Artículo 7. Gestión de restos de Posidonia oceanica y C"
+    ],
+    [
+      "BOE-A-2019-11398",
+      "title6",
+      "art-50",
+      "Artículo 50. Tipología de derechos preferentes."
     ]
   ],
   "tipica": [
@@ -16083,6 +16257,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title4",
       "art-38",
       "Artículo 38. Sistema de integración en una única clasif"
+    ],
+    [
+      "BOE-A-1998-27047",
+      "title3",
+      "art-45",
+      "Artículo 45. Reserva de estabilización."
     ]
   ],
   "titulizaciones": [
@@ -16133,6 +16313,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title1",
       "articulo-primero-modificacion-del-plan-general-de-contabilid",
       "Artículo primero. Modificación del Plan General de Cont"
+    ],
+    [
+      "BOE-A-1998-27047",
+      "title3",
+      "art-50",
+      "Artículo 50. Bienes y derechos aptos para la inversión "
     ]
   ],
   "tipicas": [
@@ -16237,6 +16423,18 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title17",
       "art-181",
       "Artículo 181."
+    ],
+    [
+      "BOE-A-2019-6607",
+      "title2",
+      "art-5",
+      "Artículo 5. Requisitos de comercialización."
+    ],
+    [
+      "BOE-A-1998-27047",
+      "title3",
+      "art-67",
+      "Artículo 67. Grupo consolidable de entidades asegurador"
     ]
   ],
   "tipicos": [
@@ -17039,6 +17237,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title3",
       "art-3-2",
       "Artículo 3. Excepciones a la obligación de expedir fact"
+    ],
+    [
+      "BOE-A-2020-6838",
+      "title3",
+      "art-15",
+      "Artículo 15. Agente gestor de la cobertura de riesgos p"
     ]
   ],
   "timbrados": [
@@ -17317,6 +17521,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title30",
       "art-389",
       "Artículo 389."
+    ],
+    [
+      "BOE-A-2015-3439",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "tierras": [
@@ -17769,6 +17979,30 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title2",
       "art-15",
       "Artículo 15. Valoración de las operaciones cooperativiz"
+    ],
+    [
+      "BOE-A-2003-21616",
+      "title1",
+      "art-6",
+      "Artículo 6. Arrendamientos exceptuados de esta ley."
+    ],
+    [
+      "BOE-A-2019-6607",
+      "title2",
+      "art-3",
+      "Artículo 3. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2019-6607",
+      "title2",
+      "art-19",
+      "Artículo 19. Condiciones específicas."
+    ],
+    [
+      "BOE-A-2019-6607",
+      "title2",
+      "art-25",
+      "Artículo 25. Declaración de fábricas de cerveza y perso"
     ]
   ],
   "tirada": [
@@ -18543,6 +18777,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title14",
       "articulo-ochenta-y-seis-infracciones",
       "Artículo ochenta y seis. Infracciones."
+    ],
+    [
+      "BOE-A-2015-1161",
+      "title1",
+      "art-3",
+      "Artículo 3. Relaciones con otras Administraciones Públi"
     ]
   ],
   "tie": [
@@ -18881,6 +19121,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title2",
       "art-12",
       "Artículo 12. Requisitos de las empresas frigoristas."
+    ],
+    [
+      "BOE-A-2014-1331",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "tintas": [
@@ -19129,6 +19375,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title13",
       "art-255",
       "Artículo 255."
+    ],
+    [
+      "BOE-A-2024-25207",
+      "title1",
+      "art-10",
+      "Artículo 10. Documentación que acompaña a la solicitud."
     ]
   ],
   "ticket": [
@@ -19261,6 +19513,18 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title36",
       "art-607",
       "Artículo 607."
+    ],
+    [
+      "BOE-A-2015-3439",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-1998-27047",
+      "title3",
+      "art-115",
+      "Artículo 115. Excusa, negativa o resistencia a la actua"
     ]
   ],
   "tipologicas": [
@@ -19349,6 +19613,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title5",
       "art-95",
       "Artículo 95. Infracciones."
+    ],
+    [
+      "BOE-A-2013-8554",
+      "title5",
+      "art-22",
+      "Artículo 22. Principios generales."
     ]
   ],
   "titularidades": [
@@ -19823,6 +20093,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title4",
       "art-48",
       "Art. 48. Manipulación."
+    ],
+    [
+      "BOE-A-2004-4163",
+      "title3",
+      "art-7",
+      "Artículo 7. Bienes inmuebles urbanos y rústicos."
     ]
   ],
   "tiro": [
@@ -20579,6 +20855,30 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title3",
       "art-4",
       "Artículo 4. Facturas simplificadas."
+    ]
+  ],
+  "tiflotecnologia": [
+    [
+      "BOE-A-1991-7271",
+      "title1",
+      "art-2",
+      "Artículo 2. Misión y fines."
+    ]
+  ],
+  "tiques": [
+    [
+      "BOE-A-2013-8554",
+      "title2",
+      "art-12-bis",
+      "Artículo 12 bis. Pactos sobre actividades promocionales"
+    ]
+  ],
+  "tiem": [
+    [
+      "BOE-A-1995-26716",
+      "title3",
+      "art-81",
+      "Artículo 81. Actos de determinación inicial del subsidi"
     ]
   ]
 };

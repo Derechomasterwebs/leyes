@@ -21,6 +21,24 @@ window.BOE_SEARCH_SHARDS["bb"] = {
       "title3",
       "art-153",
       "Artículo 153. Módulo de riesgo de incumplimiento de la "
+    ],
+    [
+      "BOE-A-1998-27047",
+      "title3",
+      "art-50",
+      "Artículo 50. Bienes y derechos aptos para la inversión "
+    ],
+    [
+      "BOE-A-1998-27047",
+      "title3",
+      "art-61",
+      "Artículo 61. Cuantía mínima del margen de solvencia en "
+    ],
+    [
+      "BOE-A-1998-27047",
+      "title3",
+      "art-62",
+      "Artículo 62. Cuantía mínima del margen de solvencia en "
     ]
   ]
 };

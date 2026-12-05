@@ -63,6 +63,12 @@ window.BOE_SEARCH_SHARDS["oj"] = {
       "title2",
       "art-43",
       "Artículo 43."
+    ],
+    [
+      "BOE-A-2003-7527",
+      "title2",
+      "art-104",
+      "Artículo 104. Situaciones determinantes de la gran inva"
     ]
   ],
   "oja": [

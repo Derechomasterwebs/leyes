@@ -39,6 +39,18 @@ window.BOE_SEARCH_SHARDS["oa"] = {
       "title8",
       "art-37",
       "Artículo 37. Procedimientos operativos del proveedor de"
+    ],
+    [
+      "BOE-A-2015-2670",
+      "title3",
+      "art-13",
+      "Artículo 13. Convalidaciones."
+    ],
+    [
+      "BOE-A-1960-10905",
+      "title9",
+      "articulo-cincuenta-y-dos-servidumbres-aeronauticas-afectacio",
+      "Artículo cincuenta y dos. Servidumbres aeronáuticas, af"
     ]
   ],
   "oamr": [

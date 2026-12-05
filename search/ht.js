@@ -241,6 +241,24 @@ window.BOE_SEARCH_SHARDS["ht"] = {
       "title1",
       "art-22",
       "Artículo 22. Lucha contra el fraude."
+    ],
+    [
+      "BOE-A-2024-25207",
+      "title1",
+      "art-9",
+      "Artículo 9. Presentación de solicitudes de ayuda."
+    ],
+    [
+      "BOE-A-2024-25207",
+      "title1",
+      "art-13",
+      "Artículo 13. Modificación de los proyectos de inversión"
+    ],
+    [
+      "BOE-A-2024-25207",
+      "title1",
+      "art-15",
+      "Artículo 15. Solicitudes de pago y documentación a pres"
     ]
   ],
   "http": [

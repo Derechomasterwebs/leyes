@@ -1107,6 +1107,12 @@ window.BOE_SEARCH_SHARDS["ja"] = {
       "title1",
       "art-29",
       "Artículo 29. Derogación parcial de la Reglamentación Té"
+    ],
+    [
+      "BOE-A-2019-6607",
+      "title2",
+      "art-12",
+      "Artículo 12. Procedimiento."
     ]
   ],
   "jabon": [
@@ -1195,6 +1201,12 @@ window.BOE_SEARCH_SHARDS["ja"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2003-7527",
+      "title2",
+      "art-79",
+      "Artículo 79. Contenido de la prestación."
     ]
   ],
   "jauria": [

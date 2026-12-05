@@ -24,5 +24,13 @@ window.BOE_SEARCH_SHARDS["nm"] = {
       "art-4",
       "Artículo 4. Especificaciones técnicas de fuelóleos."
     ]
+  ],
+  "nmax": [
+    [
+      "BOE-A-2008-821",
+      "title1",
+      "art-9",
+      "Artículo 9. Modalidades de las becas en las enseñanzas "
+    ]
   ]
 };

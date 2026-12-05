@@ -3075,6 +3075,12 @@ window.BOE_SEARCH_SHARDS["ay"] = {
       "title22",
       "art-301",
       "Artículo 301."
+    ],
+    [
+      "BOE-A-2014-1331",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "ayuntamiento": [
@@ -4385,6 +4391,12 @@ window.BOE_SEARCH_SHARDS["ay"] = {
       "title35",
       "art-770",
       "Artículo 770."
+    ],
+    [
+      "BOE-A-2015-3439",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "ayudara": [

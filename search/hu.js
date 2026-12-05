@@ -3873,6 +3873,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title2",
       "art-5",
       "Artículo 5. Principios."
+    ],
+    [
+      "BOE-A-2015-2670",
+      "title2",
+      "art-5",
+      "Artículo 5. Instrucción."
     ]
   ],
   "hundimiento": [
@@ -8715,6 +8721,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title2",
       "art-9",
       "Artículo 9. Gestión de estiércoles en la explotación."
+    ],
+    [
+      "BOE-A-2019-6607",
+      "title2",
+      "art-5",
+      "Artículo 5. Requisitos de comercialización."
     ]
   ],
   "huida": [
@@ -8747,6 +8759,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title22",
       "art-242",
       "Artículo 242."
+    ],
+    [
+      "BOE-A-2015-3439",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "humanistico": [
@@ -9111,6 +9129,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title25",
       "art-315",
       "Artículo 315."
+    ],
+    [
+      "BOE-A-2015-3439",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "huespedes": [
@@ -9713,6 +9737,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title36",
       "art-612",
       "Artículo 612."
+    ],
+    [
+      "BOE-A-2015-3439",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "huelgas": [
@@ -10303,6 +10333,24 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title1",
       "art-13",
       "Artículo 13. Materias específicas de la modalidad de Hu"
+    ],
+    [
+      "BOE-A-2008-821",
+      "title3",
+      "art-23",
+      "Artículo 23. Carga lectiva superada."
+    ],
+    [
+      "BOE-A-2008-821",
+      "title3",
+      "art-25",
+      "Artículo 25. Supuestos de aprovechamiento académico exc"
+    ],
+    [
+      "BOE-A-2008-821",
+      "title3",
+      "art-30",
+      "Artículo 30. Matriculación."
     ]
   ],
   "humanitarios": [
@@ -10371,6 +10419,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title22",
       "art-286-quater",
       "Artículo 286 quater."
+    ],
+    [
+      "BOE-A-2015-3439",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "humanitario": [
@@ -10717,6 +10771,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title36",
       "art-607-bis",
       "Artículo 607 bis."
+    ],
+    [
+      "BOE-A-2015-3439",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "humillen": [
@@ -11301,6 +11361,24 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title4",
       "art-47",
       "Artículo 47. Reconocimiento de complementos para mínimo"
+    ],
+    [
+      "BOE-A-2003-7527",
+      "title2",
+      "art-16",
+      "Artículo 16. Beneficiarios en caso de fallecimiento, se"
+    ],
+    [
+      "BOE-A-2003-7527",
+      "title2",
+      "art-124",
+      "Artículo 124. Beneficiarios de la prestación."
+    ],
+    [
+      "BOE-A-2003-7527",
+      "title2",
+      "art-130",
+      "Artículo 130. Acción formativa."
     ]
   ],
   "humanizacion": [
@@ -11815,6 +11893,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title4",
       "art-48",
       "Artículo 48. Reconocimiento de los complementos para la"
+    ],
+    [
+      "BOE-A-2003-7527",
+      "title2",
+      "art-16",
+      "Artículo 16. Beneficiarios en caso de fallecimiento, se"
     ]
   ],
   "huerfanas": [
@@ -12207,6 +12291,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title54",
       "art-962",
       "Artículo 962."
+    ],
+    [
+      "BOE-A-2015-3439",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "huelva": [
@@ -12481,6 +12571,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title1",
       "art-4",
       "Artículo 4. Principio de calidad en la arquitectura."
+    ],
+    [
+      "BOE-A-2019-6607",
+      "title3",
+      "art-41",
+      "Artículo 41. Procedimiento de concesión."
     ]
   ],
   "hurtados": [
@@ -12943,6 +13039,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title34",
       "art-578",
       "Artículo 578."
+    ],
+    [
+      "BOE-A-2015-3439",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "huerfana": [

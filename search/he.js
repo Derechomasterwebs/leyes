@@ -469,6 +469,30 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2003-21616",
+      "title7",
+      "art-22",
+      "Artículo 22. Enajenación de la finca arrendada. Derecho"
+    ],
+    [
+      "BOE-A-2004-4163",
+      "title9",
+      "art-66",
+      "Artículo 66. Productos y tarifas."
+    ],
+    [
+      "BOE-A-2019-6607",
+      "title3",
+      "art-30",
+      "Artículo 30. Requisitos de las nuevas plantaciones."
+    ],
+    [
+      "BOE-A-2019-6607",
+      "title3",
+      "art-31",
+      "Artículo 31. Límite y cuantía de las ayudas."
     ]
   ],
   "hecha": [
@@ -4639,6 +4663,18 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title6",
       "art-58",
       "Artículo 58. Responsabilidad por infracciones."
+    ],
+    [
+      "BOE-A-1991-7271",
+      "title1",
+      "art-3",
+      "Artículo 3. Medios económicos."
+    ],
+    [
+      "BOE-A-1991-7271",
+      "title1",
+      "art-8",
+      "Artículo 8. Protectorado del Estado."
     ]
   ],
   "helipuertos": [
@@ -6761,6 +6797,24 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title2",
       "art-4",
       "Artículo 4. Modificaciones de la Ley 34/2002, de 11 de "
+    ],
+    [
+      "BOE-A-2003-21616",
+      "title6",
+      "art-20",
+      "Artículo 20. Obras y mejoras a cargo del arrendatario."
+    ],
+    [
+      "BOE-A-1990-9664",
+      "title2",
+      "art-21",
+      "Art. 21."
+    ],
+    [
+      "BOE-A-2023-4513",
+      "title3",
+      "art-16",
+      "Artículo 16. Comunicación a través del canal externo de"
     ]
   ],
   "herramienta": [
@@ -8673,6 +8727,24 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title4",
       "art-10",
       "Artículo 10. Deducciones de la renta familiar."
+    ],
+    [
+      "BOE-A-2003-7527",
+      "title2",
+      "art-15",
+      "Artículo 15. Beneficiarios de los mutualistas."
+    ],
+    [
+      "BOE-A-2015-3439",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2008-821",
+      "title2",
+      "art-14",
+      "Artículo 14. Miembros computables."
     ]
   ],
   "hepatitis": [
@@ -8897,6 +8969,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title4",
       "art-10",
       "Artículo 10. Deducciones de la renta familiar."
+    ],
+    [
+      "BOE-A-2015-3439",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "heligoland": [
@@ -9787,6 +9865,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title20",
       "art-411",
       "Artículo 411."
+    ],
+    [
+      "BOE-A-2015-3439",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "hereditarias": [
@@ -10927,6 +11011,42 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title1",
       "articulo-tercero-modificacion-del-real-decreto-1338-2018-de-",
       "Artículo tercero. Modificación del Real Decreto 1338/20"
+    ],
+    [
+      "BOE-A-2003-21616",
+      "title2",
+      "art-9",
+      "Artículo 9. Capacidad y limitaciones a la extensión del"
+    ],
+    [
+      "BOE-A-2003-21616",
+      "title7",
+      "art-22",
+      "Artículo 22. Enajenación de la finca arrendada. Derecho"
+    ],
+    [
+      "BOE-A-2004-4163",
+      "title9",
+      "art-66",
+      "Artículo 66. Productos y tarifas."
+    ],
+    [
+      "BOE-A-2019-6607",
+      "title2",
+      "art-22",
+      "Artículo 22. Finalidades y requisitos."
+    ],
+    [
+      "BOE-A-2019-6607",
+      "title3",
+      "art-30",
+      "Artículo 30. Requisitos de las nuevas plantaciones."
+    ],
+    [
+      "BOE-A-2019-6607",
+      "title3",
+      "art-31",
+      "Artículo 31. Límite y cuantía de las ayudas."
     ]
   ],
   "hermosura": [
@@ -10961,6 +11081,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title1",
       "art-20",
       "Artículo 20. Tasa por prestación de servicios y realiza"
+    ],
+    [
+      "BOE-A-2015-2670",
+      "title4",
+      "art-14",
+      "Artículo 14. Procedimiento."
     ]
   ],
   "helipuerto": [
@@ -11031,6 +11157,36 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title7",
       "art-68",
       "Artículo 68. Enlaces de radio y telecomunicaciones."
+    ],
+    [
+      "BOE-A-2015-2670",
+      "title3",
+      "art-8",
+      "Artículo 8. Licencia de piloto de ultraligero."
+    ],
+    [
+      "BOE-A-2015-2670",
+      "title3",
+      "art-9",
+      "Artículo 9. Habilitaciones."
+    ],
+    [
+      "BOE-A-2015-2670",
+      "title3",
+      "art-10",
+      "Artículo 10. Habilitación Multiejes de ala fija (MAF), "
+    ],
+    [
+      "BOE-A-2022-16402",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2022-16402",
+      "title1",
+      "art-2",
+      "Artículo 2. Exclusiones."
     ]
   ],
   "hemoterapia": [
@@ -11633,6 +11789,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title2",
       "art-9",
       "Artículo 9. Requisitos de los establecimientos de fabri"
+    ],
+    [
+      "BOE-A-2019-16636",
+      "title1",
+      "art-13",
+      "Artículo 13. Puntos de entrada nacionales."
     ]
   ],
   "hervido": [
@@ -11863,6 +12025,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title9",
       "art-26-5",
       "Artículo 26. Dotaciones de agua para regadío."
+    ],
+    [
+      "BOE-A-1998-27047",
+      "title3",
+      "art-61",
+      "Artículo 61. Cuantía mínima del margen de solvencia en "
     ]
   ],
   "herbosas": [
@@ -11975,6 +12143,18 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2022-16402",
+      "title1",
+      "art-3",
+      "Artículo 3. Régimen jurídico aplicable a los ultraliger"
+    ],
+    [
+      "BOE-A-1960-10905",
+      "title4",
+      "articulo-veintidos",
+      "Artículo veintidós."
     ]
   ],
   "hemoderivados": [
@@ -12153,6 +12333,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title22",
       "art-246",
       "Artículo 246."
+    ],
+    [
+      "BOE-A-2015-3439",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "heredaran": [

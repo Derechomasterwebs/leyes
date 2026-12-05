@@ -1739,6 +1739,30 @@ window.BOE_SEARCH_SHARDS["on"] = {
       "title3",
       "art-24",
       "Artículo 24. Producción y comercialización."
+    ],
+    [
+      "BOE-A-2018-13593",
+      "title3",
+      "art-21",
+      "Artículo 21. Modificación de la Ley 24/2013, de 26 de d"
+    ],
+    [
+      "BOE-A-2003-7527",
+      "title2",
+      "art-153",
+      "Artículo 153. Adquisición a título oneroso de bienes in"
+    ],
+    [
+      "BOE-A-1978-14187",
+      "title1",
+      "articulo-sexto",
+      "Artículo sexto."
+    ],
+    [
+      "BOE-A-1998-27047",
+      "title3",
+      "art-28-bis",
+      "Artículo 28 bis. Cómputo de las participaciones signifi"
     ]
   ],
   "onerosas": [
@@ -1957,6 +1981,12 @@ window.BOE_SEARCH_SHARDS["on"] = {
       "title2",
       "art-15",
       "Artículo 15. Tasa por estudios, informes o inspecciones"
+    ],
+    [
+      "BOE-A-1980-21166",
+      "title3",
+      "art-19",
+      "Artículo 19."
     ]
   ],
   "onzas": [
@@ -2435,6 +2465,18 @@ window.BOE_SEARCH_SHARDS["on"] = {
       "title1",
       "art-15",
       "Artículo 15. Obligaciones de las beneficiarias y subcon"
+    ],
+    [
+      "BOE-A-2025-1560",
+      "title2",
+      "art-14",
+      "Artículo 14. Información, comunicación y visibilidad. P"
+    ],
+    [
+      "BOE-A-2025-1560",
+      "title2",
+      "art-43",
+      "Artículo 43. Información, comunicación y visibilidad. P"
     ]
   ],
   "ondas": [

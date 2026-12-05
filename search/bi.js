@@ -3007,6 +3007,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title3",
       "art-56-quater-2",
       "Artículo 56 quater 2."
+    ],
+    [
+      "BOE-A-2018-13593",
+      "title3",
+      "art-19",
+      "Artículo 19. Modificación de la Ley 24/2013, de 26 de d"
     ]
   ],
   "biodiversidad": [
@@ -4609,6 +4615,18 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title1",
       "art-3",
       "Artículo 3. Concepto de semillas, plantas de vivero y v"
+    ],
+    [
+      "BOE-A-2015-3439",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2026-2726",
+      "title3",
+      "art-8",
+      "Artículo 8. Consideraciones generales de la incapacidad"
     ]
   ],
   "bilaterales": [
@@ -5193,6 +5211,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title4",
       "art-46",
       "Artículo 46. Limitación del acceso a los recursos fitog"
+    ],
+    [
+      "BOE-A-2018-10752",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-16-2003-de-28-de-may",
+      "Artículo primero. Modificación de la Ley 16/2003, de 28"
     ]
   ],
   "biologicas": [
@@ -5561,6 +5585,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title20",
       "art-363",
       "Artículo 363."
+    ],
+    [
+      "BOE-A-2015-3439",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "billete": [
@@ -5743,6 +5773,78 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title4",
       "art-17",
       "Artículo 17. Obligaciones de los espectadores respecto "
+    ],
+    [
+      "BOE-A-2025-1560",
+      "title2",
+      "art-5",
+      "Artículo 5. Beneficiarios."
+    ],
+    [
+      "BOE-A-2025-1560",
+      "title2",
+      "art-6",
+      "Artículo 6. Objeto de las ayudas."
+    ],
+    [
+      "BOE-A-2025-1560",
+      "title2",
+      "art-7",
+      "Artículo 7. Cuantía de las ayudas y descuentos aplicabl"
+    ],
+    [
+      "BOE-A-2025-1560",
+      "title2",
+      "art-18",
+      "Artículo 18. Reducción del precio de los abonos y títul"
+    ],
+    [
+      "BOE-A-2025-1560",
+      "title2",
+      "art-20",
+      "Artículo 20. Reducción del precio de abonos y títulos m"
+    ],
+    [
+      "BOE-A-2025-1560",
+      "title2",
+      "art-62",
+      "Artículo 62. Cuantía del anticipo de las ayudas a perci"
+    ],
+    [
+      "BOE-A-1960-10905",
+      "title12",
+      "articulo-noventa-y-dos",
+      "Artículo noventa y dos."
+    ],
+    [
+      "BOE-A-1960-10905",
+      "title12",
+      "articulo-noventa-y-tres",
+      "Artículo noventa y tres."
+    ],
+    [
+      "BOE-A-1960-10905",
+      "title12",
+      "articulo-noventa-y-cuatro",
+      "Artículo noventa y cuatro."
+    ],
+    [
+      "BOE-A-1960-10905",
+      "title12",
+      "articulo-noventa-y-siete",
+      "Artículo noventa y siete."
+    ],
+    [
+      "BOE-A-1960-10905",
+      "title12",
+      "articulo-noventa-y-nueve",
+      "Artículo noventa y nueve."
+    ],
+    [
+      "BOE-A-1960-10905",
+      "title12",
+      "articulo-ciento",
+      "Artículo ciento."
     ]
   ],
   "billetes": [
@@ -6153,6 +6255,30 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title6",
       "art-61",
       "Artículo 61. Funciones del Coordinador de Seguridad en "
+    ],
+    [
+      "BOE-A-2025-1560",
+      "title2",
+      "art-13",
+      "Artículo 13. Compatibilidad de las medidas de apoyo."
+    ],
+    [
+      "BOE-A-2025-1560",
+      "title2",
+      "art-19",
+      "Artículo 19. Liquidación a los concesionarios de servic"
+    ],
+    [
+      "BOE-A-2025-1560",
+      "title2",
+      "art-60",
+      "Artículo 60. Criterios objetivos para la determinación "
+    ],
+    [
+      "BOE-A-1998-27047",
+      "title3",
+      "art-50",
+      "Artículo 50. Bienes y derechos aptos para la inversión "
     ]
   ],
   "bienal": [
@@ -6407,6 +6533,18 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title3",
       "art-22",
       "Artículo 22. Auditoría relativa al sistema de evaluació"
+    ],
+    [
+      "BOE-A-2022-15764",
+      "title1",
+      "art-6",
+      "Artículo 6. Evaluación."
+    ],
+    [
+      "BOE-A-2015-9735",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-20-2007-de-11-de-jul",
+      "Artículo primero. Modificación de la Ley 20/2007, de 11"
     ]
   ],
   "biblioteca": [
@@ -9021,6 +9159,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title4",
       "art-12",
       "Artículo 12. Sistema de ayudas extraordinarias al secto"
+    ],
+    [
+      "BOE-A-1991-7271",
+      "title1",
+      "art-2",
+      "Artículo 2. Misión y fines."
     ]
   ],
   "biometricos": [
@@ -9059,6 +9203,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title10",
       "art-212",
       "Artículo 212. Modificación del texto refundido de la Le"
+    ],
+    [
+      "BOE-A-1998-27047",
+      "title3",
+      "art-34",
+      "Artículo 34. Tablas de mortalidad, de supervivencia, de"
     ]
   ],
   "biometricas": [
@@ -9103,6 +9253,18 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title3",
       "art-133",
       "Artículo 133. Tablas de mortalidad, de supervivencia, d"
+    ],
+    [
+      "BOE-A-1998-27047",
+      "title3",
+      "art-34",
+      "Artículo 34. Tablas de mortalidad, de supervivencia, de"
+    ],
+    [
+      "BOE-A-1998-27047",
+      "title3",
+      "art-105",
+      "Artículo 105. Deber particular de información en el cas"
     ]
   ],
   "biocarburantes": [
@@ -10371,6 +10533,18 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title20",
       "art-326",
       "Artículo 326."
+    ],
+    [
+      "BOE-A-2015-14283",
+      "title3",
+      "art-12",
+      "Artículo 12. Ayuda a la paralización temporal de la act"
+    ],
+    [
+      "BOE-A-2015-14283",
+      "title3",
+      "art-14",
+      "Artículo 14. Requisitos sobre la paralización de la act"
     ]
   ],
   "bibliografia": [
@@ -11803,6 +11977,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title4",
       "art-22",
       "Artículo 22. Retribución por costes fijos."
+    ],
+    [
+      "BOE-A-2015-14283",
+      "title2",
+      "art-10",
+      "Artículo 10. Verificación y justificación de las condic"
     ]
   ],
   "biocidas": [
@@ -12665,6 +12845,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title1",
       "art-5",
       "Artículo 5. Solicitudes con una o varias propuestas de "
+    ],
+    [
+      "BOE-A-2024-25207",
+      "title1",
+      "art-10",
+      "Artículo 10. Documentación que acompaña a la solicitud."
     ]
   ],
   "bicicleta": [
@@ -12751,6 +12937,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title1",
       "articulo-segundo-modificacion-del-reglamento-general-de-vehi",
       "Artículo segundo. Modificación del Reglamento General d"
+    ],
+    [
+      "BOE-A-2025-1560",
+      "title2",
+      "art-35",
+      "Artículo 35. Beneficiarios."
     ]
   ],
   "bianualmente": [
@@ -13373,6 +13565,84 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title6",
       "art-36",
       "Artículo 36. Actuaciones subvencionables."
+    ],
+    [
+      "BOE-A-2025-1560",
+      "title2",
+      "art-30",
+      "Artículo 30. Actuaciones subvencionables."
+    ],
+    [
+      "BOE-A-2025-1560",
+      "title2",
+      "art-34",
+      "Artículo 34. Ayudas directas para el fomento del uso de"
+    ],
+    [
+      "BOE-A-2025-1560",
+      "title2",
+      "art-35",
+      "Artículo 35. Beneficiarios."
+    ],
+    [
+      "BOE-A-2025-1560",
+      "title2",
+      "art-41",
+      "Artículo 41. Afectación de los recursos."
+    ],
+    [
+      "BOE-A-2025-1560",
+      "title2",
+      "art-42",
+      "Artículo 42. Compatibilidad de las medidas de apoyo."
+    ],
+    [
+      "BOE-A-2025-1560",
+      "title2",
+      "art-43",
+      "Artículo 43. Información, comunicación y visibilidad. P"
+    ],
+    [
+      "BOE-A-2025-1560",
+      "title2",
+      "art-44",
+      "Artículo 44. Obligaciones de información sobre la utili"
+    ],
+    [
+      "BOE-A-2025-1560",
+      "title2",
+      "art-46",
+      "Artículo 46. Aspectos financieros."
+    ],
+    [
+      "BOE-A-2025-1560",
+      "title2",
+      "art-47",
+      "Artículo 47. Objeto y finalidad de las ayudas."
+    ],
+    [
+      "BOE-A-2025-1560",
+      "title2",
+      "art-48",
+      "Artículo 48. Beneficiarios."
+    ],
+    [
+      "BOE-A-2025-1560",
+      "title2",
+      "art-50",
+      "Artículo 50. Criterios objetivos para la concesión de l"
+    ],
+    [
+      "BOE-A-2025-1560",
+      "title2",
+      "art-51",
+      "Artículo 51. Actuaciones subvencionables."
+    ],
+    [
+      "BOE-A-2025-1560",
+      "title2",
+      "art-54",
+      "Artículo 54. Aspectos financieros."
     ]
   ],
   "biosfera": [
@@ -14655,6 +14925,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title3",
       "art-124",
       "Artículo 124. Deber particular de información en los se"
+    ],
+    [
+      "BOE-A-1998-27047",
+      "title3",
+      "art-105",
+      "Artículo 105. Deber particular de información en el cas"
     ]
   ],
   "bidireccionales": [
@@ -14901,6 +15177,14 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title2",
       "art-4",
       "Artículo 4. Definiciones."
+    ]
+  ],
+  "biplaza": [
+    [
+      "BOE-A-2022-16402",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
     ]
   ]
 };

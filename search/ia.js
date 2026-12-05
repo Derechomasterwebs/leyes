@@ -115,6 +115,12 @@ window.BOE_SEARCH_SHARDS["ia"] = {
       "title5",
       "articulo-cincuenta-y-nueve-participacion-de-las-comunidades-",
       "Artículo cincuenta y nueve. Participación de las Comuni"
+    ],
+    [
+      "BOE-A-1998-27047",
+      "title3",
+      "art-66",
+      "Artículo 66. Obligaciones contables de las entidades as"
     ]
   ],
   "iain": [

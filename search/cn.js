@@ -259,6 +259,12 @@ window.BOE_SEARCH_SHARDS["cn"] = {
       "title8",
       "art-120",
       "Artículo 120. Bases y tipos de cotización a la Segurida"
+    ],
+    [
+      "BOE-A-2025-1560",
+      "title4",
+      "art-79",
+      "Artículo 79. Medidas extraordinarias de Seguridad Socia"
     ]
   ],
   "cnig": [

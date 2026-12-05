@@ -4247,6 +4247,24 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title6",
       "art-77",
       "Artículo 77. Cuantificación de la tasa por reserva del "
+    ],
+    [
+      "BOE-A-2004-4163",
+      "title3",
+      "art-9",
+      "Artículo 9. Titulares catastrales y representación."
+    ],
+    [
+      "BOE-A-1960-10905",
+      "title12",
+      "articulo-ciento-cinco",
+      "Artículo ciento cinco."
+    ],
+    [
+      "BOE-A-1995-26716",
+      "title4",
+      "art-93",
+      "Artículo 93. Régimen jurídico."
     ]
   ],
   "datos": [
@@ -5181,6 +5199,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title31",
       "art-430",
       "Artículo 430."
+    ],
+    [
+      "BOE-A-2015-3439",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "dano": [
@@ -8003,6 +8027,36 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title3",
       "art-15",
       "Artículo 15. Facturas rectificativas."
+    ],
+    [
+      "BOE-A-2003-7527",
+      "title2",
+      "art-160",
+      "Artículo 160. Sanciones a los mutualistas y beneficiari"
+    ],
+    [
+      "BOE-A-2015-3439",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2019-2557",
+      "title2",
+      "art-7",
+      "Artículo 7. Emisión del informe de compatibilidad."
+    ],
+    [
+      "BOE-A-2008-821",
+      "title3",
+      "art-27",
+      "Artículo 27. Nota media."
+    ],
+    [
+      "BOE-A-1992-7937",
+      "title4",
+      "art-13",
+      "Artículo 13."
     ]
   ],
   "darse": [
@@ -10157,6 +10211,18 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title55",
       "art-993",
       "Artículo 993."
+    ],
+    [
+      "BOE-A-1991-14392",
+      "title8",
+      "art-37",
+      "Artículo 37. Personas obligadas a presentar declaración"
+    ],
+    [
+      "BOE-A-1960-10905",
+      "title10",
+      "articulo-sesenta-y-uno",
+      "Artículo sesenta y uno."
     ]
   ],
   "dada": [
@@ -11259,6 +11325,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title21",
       "art-523",
       "Artículo 523."
+    ],
+    [
+      "BOE-A-2026-2726",
+      "title5",
+      "art-21",
+      "Artículo 21. Incomparecencia a reconocimiento médico."
     ]
   ],
   "danoso": [
@@ -11683,6 +11755,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title3",
       "art-12",
       "Artículo 12. Medidas para las enseñanzas artísticas sup"
+    ],
+    [
+      "BOE-A-2008-821",
+      "title3",
+      "art-18",
+      "Artículo 18. Enseñanzas de bachillerato, enseñanzas pro"
     ]
   ],
   "darsele": [
@@ -11735,6 +11813,18 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title4",
       "art-68",
       "Artículo 68. Admisión de variantes."
+    ],
+    [
+      "BOE-A-2025-1560",
+      "title2",
+      "art-16",
+      "Artículo 16. Control."
+    ],
+    [
+      "BOE-A-2025-1560",
+      "title2",
+      "art-45",
+      "Artículo 45. Control."
     ]
   ],
   "dandoles": [
@@ -12391,6 +12481,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title52",
       "art-849",
       "Artículo 849."
+    ],
+    [
+      "BOE-A-2015-9735",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-20-2007-de-11-de-jul",
+      "Artículo primero. Modificación de la Ley 20/2007, de 11"
     ]
   ],
   "darles": [
@@ -12891,6 +12987,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title22",
       "art-264-bis",
       "Artículo 264 bis."
+    ],
+    [
+      "BOE-A-2015-3439",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "dana": [
@@ -13631,6 +13733,18 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title4",
       "art-11",
       "Artículo 11. Otros umbrales indicativos."
+    ],
+    [
+      "BOE-A-2025-1560",
+      "title1",
+      "art-2",
+      "Artículo 2. Suspensión de la causa de disolución por pé"
+    ],
+    [
+      "BOE-A-2025-1560",
+      "title1",
+      "art-3",
+      "Artículo 3. Régimen excepcional en materia de endeudami"
     ]
   ],
   "dandoseles": [
@@ -13917,6 +14031,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title5",
       "art-112",
       "Artículo 112."
+    ],
+    [
+      "BOE-A-2015-3439",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "damasquinados": [
@@ -14695,6 +14815,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title12",
       "art-83",
       "Artículo 83. Medidas en materia de subvenciones y ayuda"
+    ],
+    [
+      "BOE-A-2025-1560",
+      "title1",
+      "art-2",
+      "Artículo 2. Suspensión de la causa de disolución por pé"
     ]
   ],
   "datados": [
@@ -14849,6 +14975,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title32",
       "art-471-bis",
       "Artículo 471 bis."
+    ],
+    [
+      "BOE-A-2015-3439",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "daci": [
@@ -15039,6 +15171,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title22",
       "art-264",
       "Artículo 264."
+    ],
+    [
+      "BOE-A-2015-3439",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "danare": [
@@ -15059,6 +15197,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title33",
       "art-526",
       "Artículo 526."
+    ],
+    [
+      "BOE-A-2015-3439",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "danara": [

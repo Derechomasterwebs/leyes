@@ -257,6 +257,12 @@ window.BOE_SEARCH_SHARDS["za"] = {
       "title3",
       "art-25",
       "Artículo 25."
+    ],
+    [
+      "BOE-A-2003-21616",
+      "title6",
+      "art-20",
+      "Artículo 20. Obras y mejoras a cargo del arrendatario."
     ]
   ],
   "zanja": [

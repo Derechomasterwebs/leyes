@@ -591,6 +591,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title4",
       "art-25",
       "Artículo 25. Procedimiento y plazos de liquidación de l"
+    ],
+    [
+      "BOE-A-2018-13593",
+      "title1",
+      "art-1",
+      "Artículo 1. Estrategia Nacional contra la Pobreza Energ"
     ]
   ],
   "homologaciones": [
@@ -2247,6 +2253,18 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title42",
       "art-796",
       "Artículo 796."
+    ],
+    [
+      "BOE-A-2012-13647",
+      "title1",
+      "art-4",
+      "Artículo 4. Oferta de productos ortoprotésicos del Sist"
+    ],
+    [
+      "BOE-A-2012-13647",
+      "title1",
+      "art-7",
+      "Artículo 7. Criterios de inclusión de productos ortopro"
     ]
   ],
   "hospital": [
@@ -2405,6 +2423,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title20",
       "art-352",
       "Artículo 352."
+    ],
+    [
+      "BOE-A-2003-7527",
+      "title2",
+      "art-74",
+      "Artículo 74. Contenido de la asistencia sanitaria por e"
     ]
   ],
   "hora": [
@@ -4799,6 +4823,18 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title3",
       "art-31",
       "Artículo 31. Retribuciones del personal del Cuerpo Naci"
+    ],
+    [
+      "BOE-A-1980-21166",
+      "title3",
+      "art-21",
+      "Artículo 21."
+    ],
+    [
+      "BOE-A-1998-27047",
+      "title3",
+      "art-43",
+      "Artículo 43. Métodos estadísticos de cálculo de la prov"
     ]
   ],
   "homogeneo": [
@@ -4963,6 +4999,30 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title4",
       "art-131",
       "Artículo 131."
+    ],
+    [
+      "BOE-A-2004-4163",
+      "title4",
+      "art-32",
+      "Artículo 32. Actualización de valores catastrales."
+    ],
+    [
+      "BOE-A-2019-5569",
+      "title1",
+      "art-6",
+      "Artículo 6. Coordinación de las Unidades de Igualdad."
+    ],
+    [
+      "BOE-A-1998-27047",
+      "title3",
+      "art-33",
+      "Artículo 33. Tipo de interés aplicable para el cálculo "
+    ],
+    [
+      "BOE-A-1998-27047",
+      "title3",
+      "art-65",
+      "Artículo 65. Libros y registros contables de las entida"
     ]
   ],
   "homogeneidad": [
@@ -5511,6 +5571,18 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title3",
       "art-10",
       "Artículo 10. Sistema de investigación técnica de accide"
+    ],
+    [
+      "BOE-A-1998-27047",
+      "title3",
+      "art-22",
+      "Artículo 22. Normas aplicables a las mutuas de seguros "
+    ],
+    [
+      "BOE-A-1998-27047",
+      "title3",
+      "art-34",
+      "Artículo 34. Tablas de mortalidad, de supervivencia, de"
     ]
   ],
   "hombre": [
@@ -6307,6 +6379,24 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title3",
       "art-33",
       "Artículo 33. Retribuciones del personal de la Seguridad"
+    ],
+    [
+      "BOE-A-2015-3439",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2012-13647",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2012-13647",
+      "title1",
+      "art-8",
+      "Artículo 8. Procedimiento de inclusión, alteración y ex"
     ]
   ],
   "homologara": [
@@ -9575,6 +9665,18 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title1",
       "art-2",
       "Artículo 2. Revalorización de las pensiones y de otras "
+    ],
+    [
+      "BOE-A-1991-14392",
+      "title2",
+      "art-4",
+      "Artículo 4. Bienes y derechos exentos."
+    ],
+    [
+      "BOE-A-2025-1560",
+      "title3",
+      "art-65",
+      "Artículo 65. Revalorización de pensiones y otras presta"
     ]
   ],
   "honor": [
@@ -10057,6 +10159,24 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title1",
       "art-5",
       "Artículo 5. El Consejo Rector."
+    ],
+    [
+      "BOE-A-2015-3439",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2023-4513",
+      "title2",
+      "art-9",
+      "Artículo 9. Procedimiento de gestión de informaciones."
+    ],
+    [
+      "BOE-A-2008-821",
+      "title3",
+      "art-27",
+      "Artículo 27. Nota media."
     ]
   ],
   "horario": [
@@ -11687,6 +11807,30 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title5",
       "art-37",
       "Artículo 37. Jornada y horarios."
+    ],
+    [
+      "BOE-A-2018-13593",
+      "title1",
+      "art-15",
+      "Artículo 15. Modificación del Real Decreto 216/2014, de"
+    ],
+    [
+      "BOE-A-2018-13593",
+      "title1",
+      "art-16",
+      "Artículo 16. Modificación del Real Decreto 1164/2001, d"
+    ],
+    [
+      "BOE-A-2008-821",
+      "title3",
+      "art-18",
+      "Artículo 18. Enseñanzas de bachillerato, enseñanzas pro"
+    ],
+    [
+      "BOE-A-2008-821",
+      "title3",
+      "art-19",
+      "Artículo 19. Enseñanzas de grado superior de formación "
     ]
   ],
   "hospitalizacion": [
@@ -11923,6 +12067,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title36",
       "art-778",
       "Artículo 778."
+    ],
+    [
+      "BOE-A-2003-7527",
+      "title2",
+      "art-74",
+      "Artículo 74. Contenido de la asistencia sanitaria por e"
     ]
   ],
   "hospitalizados": [
@@ -11973,6 +12123,132 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title8",
       "art-69",
       "Artículo 69. Permisos y licencias."
+    ],
+    [
+      "BOE-A-2026-3215",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2026-3215",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2026-3215",
+      "title2",
+      "art-3",
+      "Artículo 3. Requisitos para la financiación e inclusión"
+    ],
+    [
+      "BOE-A-2026-3215",
+      "title3",
+      "art-4",
+      "Artículo 4. Procedimiento para la inclusión de producto"
+    ],
+    [
+      "BOE-A-2026-3215",
+      "title3",
+      "art-5",
+      "Artículo 5. Iniciación."
+    ],
+    [
+      "BOE-A-2026-3215",
+      "title3",
+      "art-6",
+      "Artículo 6. Documentación a aportar junto con la solici"
+    ],
+    [
+      "BOE-A-2026-3215",
+      "title3",
+      "art-7",
+      "Artículo 7. Proceso de evaluación e informe técnico."
+    ],
+    [
+      "BOE-A-2026-3215",
+      "title3",
+      "art-9",
+      "Artículo 9. Efectos de la resolución."
+    ],
+    [
+      "BOE-A-2026-3215",
+      "title3",
+      "art-10",
+      "Artículo 10. Cupón precinto."
+    ],
+    [
+      "BOE-A-2026-3215",
+      "title4",
+      "art-11",
+      "Artículo 11. Exclusiones de productos sanitarios de la "
+    ],
+    [
+      "BOE-A-2026-3215",
+      "title4",
+      "art-12",
+      "Artículo 12. Procedimiento de exclusión iniciado de ofi"
+    ],
+    [
+      "BOE-A-2026-3215",
+      "title4",
+      "art-13",
+      "Artículo 13. Procedimiento de exclusión iniciado a soli"
+    ],
+    [
+      "BOE-A-2026-3215",
+      "title5",
+      "art-15",
+      "Artículo 15. Fijación del precio industrial máximo."
+    ],
+    [
+      "BOE-A-2026-3215",
+      "title6",
+      "art-16",
+      "Artículo 16. Márgenes correspondientes a la distribució"
+    ],
+    [
+      "BOE-A-2026-3215",
+      "title6",
+      "art-17",
+      "Artículo 17. Márgenes correspondientes a la dispensació"
+    ],
+    [
+      "BOE-A-2026-3215",
+      "title7",
+      "art-18",
+      "Artículo 18. Precios menores y agrupaciones homogéneas "
+    ],
+    [
+      "BOE-A-2026-3215",
+      "title8",
+      "art-20",
+      "Artículo 20. Procedimiento de alteración de la oferta d"
+    ],
+    [
+      "BOE-A-2026-3215",
+      "title8",
+      "art-21",
+      "Artículo 21. Revisión del precio industrial máximo de p"
+    ],
+    [
+      "BOE-A-2026-3215",
+      "title8",
+      "art-22",
+      "Artículo 22. Procedimiento iniciado de oficio para la r"
+    ],
+    [
+      "BOE-A-2026-3215",
+      "title9",
+      "art-25",
+      "Artículo 25. Aportación de las personas usuarias y sus "
+    ],
+    [
+      "BOE-A-2026-3215",
+      "title10",
+      "art-26",
+      "Artículo 26. Establecimiento de reservas singulares."
     ]
   ],
   "hospitalaria": [
@@ -12221,6 +12497,18 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title6",
       "art-20",
       "Artículo 20. Acceso a las Administraciones públicas."
+    ],
+    [
+      "BOE-A-2003-7527",
+      "title2",
+      "art-74",
+      "Artículo 74. Contenido de la asistencia sanitaria por e"
+    ],
+    [
+      "BOE-A-2003-7527",
+      "title2",
+      "art-82",
+      "Artículo 82. Tipo de aportación económica."
     ]
   ],
   "hospitalizado": [
@@ -12519,6 +12807,24 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title2",
       "art-10",
       "Artículo 10. Derechos y obligaciones de los titulares d"
+    ],
+    [
+      "BOE-A-2026-3215",
+      "title7",
+      "art-18",
+      "Artículo 18. Precios menores y agrupaciones homogéneas "
+    ],
+    [
+      "BOE-A-2026-3215",
+      "title7",
+      "art-19",
+      "Artículo 19. Bajadas voluntarias de precios de las pres"
+    ],
+    [
+      "BOE-A-2026-3215",
+      "title8",
+      "art-21",
+      "Artículo 21. Revisión del precio industrial máximo de p"
     ]
   ],
   "homogenea": [
@@ -12863,6 +13169,18 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title2",
       "art-23",
       "Artículo 23. Cancelación."
+    ],
+    [
+      "BOE-A-2026-3215",
+      "title7",
+      "art-18",
+      "Artículo 18. Precios menores y agrupaciones homogéneas "
+    ],
+    [
+      "BOE-A-2026-3215",
+      "title9",
+      "art-24",
+      "Artículo 24. Dispensación por oficinas de farmacia."
     ]
   ],
   "homogeneizar": [
@@ -13351,6 +13669,24 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title3",
       "art-4",
       "Artículo 4. Facturas simplificadas."
+    ],
+    [
+      "BOE-A-2015-9735",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-20-2007-de-11-de-jul",
+      "Artículo primero. Modificación de la Ley 20/2007, de 11"
+    ],
+    [
+      "BOE-A-2015-9735",
+      "title1",
+      "articulo-segundo-modificacion-del-texto-refundido-de-la-ley-",
+      "Artículo segundo. Modificación del texto refundido de l"
+    ],
+    [
+      "BOE-A-2013-8554",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
     ]
   ],
   "homofobia": [
@@ -14365,6 +14701,36 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title3",
       "art-11",
       "Artículo 11. Condiciones requeridas."
+    ],
+    [
+      "BOE-A-2019-18425",
+      "title1",
+      "art-2",
+      "Artículo 2. Solicitudes de autorización."
+    ],
+    [
+      "BOE-A-2019-18425",
+      "title1",
+      "art-5",
+      "Artículo 5. Registros del Banco de España."
+    ],
+    [
+      "BOE-A-1998-27047",
+      "title3",
+      "art-13",
+      "Artículo 13. Derechos de los mutualistas."
+    ],
+    [
+      "BOE-A-1998-27047",
+      "title3",
+      "art-28",
+      "Artículo 28. Socios."
+    ],
+    [
+      "BOE-A-1998-27047",
+      "title3",
+      "art-86",
+      "Artículo 86. Requisitos de los liquidadores."
     ]
   ],
   "hospitalario": [
@@ -14637,6 +15003,24 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title1",
       "art-4",
       "Artículo 4. Asistencia sanitaria a pacientes residentes"
+    ],
+    [
+      "BOE-A-2003-7527",
+      "title2",
+      "art-74",
+      "Artículo 74. Contenido de la asistencia sanitaria por e"
+    ],
+    [
+      "BOE-A-2003-7527",
+      "title2",
+      "art-75",
+      "Artículo 75. Contenido de la asistencia sanitaria por m"
+    ],
+    [
+      "BOE-A-1995-26716",
+      "title3",
+      "art-67-bis",
+      "Artículo 67 bis. Ayudas de asistencia social autorizada"
     ]
   ],
   "honorables": [
@@ -15373,6 +15757,24 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title23",
       "art-586",
       "Artículo 586."
+    ],
+    [
+      "BOE-A-1998-27047",
+      "title3",
+      "art-117",
+      "Artículo 117. Formalización del acta de inspección."
+    ],
+    [
+      "BOE-A-2022-16402",
+      "title3",
+      "art-8",
+      "Artículo 8. Otras obligaciones de las escuelas de vuelo"
+    ],
+    [
+      "BOE-A-1995-26716",
+      "title2",
+      "art-16",
+      "Artículo 16. Documentación y libros de reclamaciones."
     ]
   ],
   "hospitales": [
@@ -15819,6 +16221,18 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title3",
       "art-23",
       "Artículo 23. Oferta de Empleo Público u otro instrument"
+    ],
+    [
+      "BOE-A-2014-1331",
+      "title3",
+      "art-7",
+      "Artículo 7. Punto nacional de contacto."
+    ],
+    [
+      "BOE-A-2012-13647",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "horizontal": [
@@ -16523,6 +16937,24 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title1",
       "articulo-undecimo-modificacion-del-reglamento-de-instalacion",
       "Artículo undécimo. Modificación del Reglamento de insta"
+    ],
+    [
+      "BOE-A-1991-14392",
+      "title4",
+      "art-10",
+      "Artículo 10. Bienes Inmuebles."
+    ],
+    [
+      "BOE-A-2004-4163",
+      "title3",
+      "art-6",
+      "Artículo 6. Concepto y clases de bienes inmuebles."
+    ],
+    [
+      "BOE-A-2004-4163",
+      "title7",
+      "art-47",
+      "Artículo 47. Constancia de la referencia catastral en d"
     ]
   ],
   "honorarios": [
@@ -18403,6 +18835,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title3",
       "art-9",
       "Artículo 9. Reducción en 2020 del rendimiento neto calc"
+    ],
+    [
+      "BOE-A-1960-10905",
+      "title12",
+      "articulo-noventa-y-cuatro",
+      "Artículo noventa y cuatro."
     ]
   ],
   "homologables": [
@@ -18633,6 +19071,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title20",
       "art-449-ter",
       "Artículo 449 ter."
+    ],
+    [
+      "BOE-A-2015-3439",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "honores": [
@@ -19327,6 +19771,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title5",
       "art-19",
       "Artículo 19. Secretaría General."
+    ],
+    [
+      "BOE-A-2022-15764",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "honorario": [
@@ -21019,6 +21469,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title1",
       "art-8-bis",
       "Artículo 8 bis. Secretaría General de Protección Civil "
+    ],
+    [
+      "BOE-A-2020-15394",
+      "title3",
+      "art-22",
+      "Artículo 22. Reconocimiento de créditos y convalidación"
     ]
   ],
   "homofobico": [
@@ -21781,6 +22237,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title36",
       "art-613",
       "Artículo 613."
+    ],
+    [
+      "BOE-A-2015-3439",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "hormona": [

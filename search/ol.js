@@ -97,6 +97,12 @@ window.BOE_SEARCH_SHARDS["ol"] = {
       "title29",
       "art-346",
       "Artículo 346."
+    ],
+    [
+      "BOE-A-2015-3439",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "olite": [
@@ -525,6 +531,18 @@ window.BOE_SEARCH_SHARDS["ol"] = {
       "title1",
       "art-1",
       "Artículo 1. Tipo impositivo aplicable temporalmente del"
+    ],
+    [
+      "BOE-A-2015-1161",
+      "title3",
+      "art-10",
+      "Artículo 10. Actuaciones Inspectoras."
+    ],
+    [
+      "BOE-A-2015-1161",
+      "title4",
+      "art-29",
+      "Artículo 29. Actuaciones en los casos de incumplimiento"
     ]
   ],
   "olimpicas": [
@@ -889,6 +907,18 @@ window.BOE_SEARCH_SHARDS["ol"] = {
       "title5",
       "art-55",
       "Artículo 55. Tasa por la realización del ensayo de valo"
+    ],
+    [
+      "BOE-A-2024-25207",
+      "title1",
+      "art-10",
+      "Artículo 10. Documentación que acompaña a la solicitud."
+    ],
+    [
+      "BOE-A-2024-25207",
+      "title1",
+      "art-14",
+      "Artículo 14. Obligaciones de la entidad beneficiaria."
     ]
   ],
   "olografa": [
@@ -965,6 +995,24 @@ window.BOE_SEARCH_SHARDS["ol"] = {
       "title1",
       "art-3",
       "Artículo 3. Funciones."
+    ],
+    [
+      "BOE-A-1997-11825",
+      "title5",
+      "art-18",
+      "Artículo 18. Órganos competentes."
+    ],
+    [
+      "BOE-A-2015-1161",
+      "title3",
+      "art-10",
+      "Artículo 10. Actuaciones Inspectoras."
+    ],
+    [
+      "BOE-A-2015-1161",
+      "title4",
+      "art-29",
+      "Artículo 29. Actuaciones en los casos de incumplimiento"
     ]
   ],
   "olvidar": [

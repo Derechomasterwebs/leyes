@@ -1717,6 +1717,120 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title43",
       "art-797",
       "Artículo 797."
+    ],
+    [
+      "BOE-A-2019-11398",
+      "title3",
+      "art-5",
+      "Artículo 5. Catálogo de puestos de trabajo."
+    ],
+    [
+      "BOE-A-2019-11398",
+      "title3",
+      "art-11",
+      "Artículo 11. Ocupación de puestos orgánicos."
+    ],
+    [
+      "BOE-A-2019-11398",
+      "title3",
+      "art-12",
+      "Artículo 12. Puestos de trabajo específicos para determ"
+    ],
+    [
+      "BOE-A-2019-11398",
+      "title4",
+      "art-14",
+      "Artículo 14. Excepciones."
+    ],
+    [
+      "BOE-A-2019-11398",
+      "title4",
+      "art-17",
+      "Artículo 17. Condiciones para solicitar destino."
+    ],
+    [
+      "BOE-A-2019-11398",
+      "title4",
+      "art-33",
+      "Artículo 33. Asignación de destinos a personal declarad"
+    ],
+    [
+      "BOE-A-2019-11398",
+      "title5",
+      "art-34",
+      "Artículo 34. Asignación de puestos de trabajo del subca"
+    ],
+    [
+      "BOE-A-2019-11398",
+      "title5",
+      "art-35",
+      "Artículo 35. Asignación de destinos para el personal de"
+    ],
+    [
+      "BOE-A-2019-11398",
+      "title5",
+      "art-41",
+      "Artículo 41. Comisiones de servicio con ocupación tempo"
+    ],
+    [
+      "BOE-A-2019-11398",
+      "title5",
+      "art-43",
+      "Artículo 43. Condiciones y efectos de las comisiones de"
+    ],
+    [
+      "BOE-A-2019-11398",
+      "title5",
+      "art-45",
+      "Artículo 45. Comisiones de servicio del personal en sit"
+    ],
+    [
+      "BOE-A-2019-11398",
+      "title6",
+      "art-52",
+      "Artículo 52. Exención del cumplimiento del tiempo mínim"
+    ],
+    [
+      "BOE-A-2019-11398",
+      "title6",
+      "art-53",
+      "Artículo 53. Servidumbre en determinados destinos."
+    ],
+    [
+      "BOE-A-2019-11398",
+      "title6",
+      "art-56",
+      "Artículo 56. Restricciones para personal declarado apto"
+    ],
+    [
+      "BOE-A-2019-11398",
+      "title8",
+      "art-61",
+      "Artículo 61. Circunstancias que provocan el cese en el "
+    ],
+    [
+      "BOE-A-2008-821",
+      "title3",
+      "art-27",
+      "Artículo 27. Nota media."
+    ],
+    [
+      "BOE-A-1998-27047",
+      "title3",
+      "art-50",
+      "Artículo 50. Bienes y derechos aptos para la inversión "
+    ],
+    [
+      "BOE-A-1998-27047",
+      "title3",
+      "art-52",
+      "Artículo 52. Valoración de las inversiones de las provi"
+    ],
+    [
+      "BOE-A-1997-20259",
+      "title4",
+      "art-21",
+      "Artículo 21. Condiciones generales."
     ]
   ],
   "aprobacion": [
@@ -4941,6 +5055,42 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title2",
       "art-13",
       "Artículo 13. Actas."
+    ],
+    [
+      "BOE-A-1990-9664",
+      "title2",
+      "art-16",
+      "Art. 16."
+    ],
+    [
+      "BOE-A-1990-9664",
+      "title2",
+      "art-18",
+      "Art. 18."
+    ],
+    [
+      "BOE-A-2020-6838",
+      "title3",
+      "art-12",
+      "Artículo 12. Constitución y objeto del Fondo para el Im"
+    ],
+    [
+      "BOE-A-2020-6838",
+      "title3",
+      "art-13",
+      "Artículo 13. Dotación y recursos del FIDI."
+    ],
+    [
+      "BOE-A-1960-10905",
+      "title9",
+      "articulo-cincuenta-y-dos-servidumbres-aeronauticas-afectacio",
+      "Artículo cincuenta y dos. Servidumbres aeronáuticas, af"
+    ],
+    [
+      "BOE-A-1992-7937",
+      "title5",
+      "art-18",
+      "Artículo 18."
     ]
   ],
   "aprobar": [
@@ -14245,6 +14395,18 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title2",
       "art-5",
       "Artículo 5. Modificaciones de la Ley 59/2003, de 19 de "
+    ],
+    [
+      "BOE-A-2019-18425",
+      "title3",
+      "art-14",
+      "Artículo 14. Responsabilidad de las entidades de pago r"
+    ],
+    [
+      "BOE-A-1998-27047",
+      "title4",
+      "art-136",
+      "Artículo 136. Establecimiento de sucursales."
     ]
   ],
   "aprecie": [
@@ -17697,6 +17859,78 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title3",
       "art-14",
       "Artículo 14. Infracciones."
+    ],
+    [
+      "BOE-A-2019-11398",
+      "title3",
+      "art-9",
+      "Artículo 9. Destinos de concurso de méritos."
+    ],
+    [
+      "BOE-A-2013-8554",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-1998-27047",
+      "title3",
+      "art-50",
+      "Artículo 50. Bienes y derechos aptos para la inversión "
+    ],
+    [
+      "BOE-A-1998-27047",
+      "title3",
+      "art-52",
+      "Artículo 52. Valoración de las inversiones de las provi"
+    ],
+    [
+      "BOE-A-1998-27047",
+      "title3",
+      "art-52-ter",
+      "Artículo 52 ter. Instrumentos derivados contratados com"
+    ],
+    [
+      "BOE-A-1998-27047",
+      "title3",
+      "art-53",
+      "Artículo 53. Límites de diversificación y dispersión."
+    ],
+    [
+      "BOE-A-1998-27047",
+      "title3",
+      "art-59",
+      "Artículo 59. Patrimonio propio no comprometido."
+    ],
+    [
+      "BOE-A-1998-27047",
+      "title4",
+      "art-137",
+      "Artículo 137. Condiciones para el ejercicio de la activ"
+    ],
+    [
+      "BOE-A-1997-20259",
+      "title3",
+      "art-3",
+      "Artículo 3. Evaluaciones para el ascenso al empleo supe"
+    ],
+    [
+      "BOE-A-1997-20259",
+      "title4",
+      "art-25",
+      "Artículo 25. Determinación de la aptitud para el ascens"
+    ],
+    [
+      "BOE-A-1997-20259",
+      "title4",
+      "art-26",
+      "Artículo 26. Declaración definitiva de no aptitud para "
+    ],
+    [
+      "BOE-A-1997-20259",
+      "title4",
+      "art-29",
+      "Artículo 29. Ordenación para el ascenso."
     ]
   ],
   "aparatos": [
@@ -18781,6 +19015,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title5",
       "art-61",
       "Artículo 61. Fondo de Ayuda al Desarrollo."
+    ],
+    [
+      "BOE-A-2015-2670",
+      "title4",
+      "art-14",
+      "Artículo 14. Procedimiento."
     ]
   ],
   "aprobara": [
@@ -24815,6 +25055,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title4",
       "art-35",
       "Artículo 35. Actas de las reuniones."
+    ],
+    [
+      "BOE-A-1960-10905",
+      "title10",
+      "articulo-cincuenta-y-siete",
+      "Artículo cincuenta y siete."
     ]
   ],
   "aprendizaje": [
@@ -26439,6 +26685,42 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title4",
       "art-19",
       "Artículo 19. Funciones del Consejo."
+    ],
+    [
+      "BOE-A-2015-3439",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2019-18425",
+      "title1",
+      "art-2",
+      "Artículo 2. Solicitudes de autorización."
+    ],
+    [
+      "BOE-A-2019-16636",
+      "title1",
+      "art-13",
+      "Artículo 13. Puntos de entrada nacionales."
+    ],
+    [
+      "BOE-A-2019-6607",
+      "title3",
+      "art-46",
+      "Artículo 46. Informes anuales."
+    ],
+    [
+      "BOE-A-1998-27047",
+      "title3",
+      "art-110-bis",
+      "Artículo 110 bis. Control de la política de inversiones"
+    ],
+    [
+      "BOE-A-2015-2670",
+      "title2",
+      "art-5",
+      "Artículo 5. Instrucción."
     ]
   ],
   "aplican": [
@@ -27047,6 +27329,36 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title5",
       "art-17",
       "Artículo 17. Dirección de Gestión Científica y Tecnológ"
+    ],
+    [
+      "BOE-A-2018-13593",
+      "title1",
+      "art-16",
+      "Artículo 16. Modificación del Real Decreto 1164/2001, d"
+    ],
+    [
+      "BOE-A-2025-1560",
+      "title2",
+      "art-61",
+      "Artículo 61. Determinación de los ingresos procedentes "
+    ],
+    [
+      "BOE-A-2014-1331",
+      "title4",
+      "art-11",
+      "Artículo 11. Tarifas de reembolso aplicables a los paci"
+    ],
+    [
+      "BOE-A-2014-1331",
+      "title4",
+      "art-12",
+      "Artículo 12. Tarifas aplicables a pacientes cuyo Estado"
+    ],
+    [
+      "BOE-A-2015-1161",
+      "title3",
+      "art-17",
+      "Artículo 17. Facultades del personal inspector."
     ]
   ],
   "apoyar": [
@@ -31419,6 +31731,18 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title34",
       "art-760",
       "Artículo 760."
+    ],
+    [
+      "BOE-A-2015-3439",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2018-16903",
+      "title2",
+      "art-5",
+      "Artículo 5. Obligaciones de facturación e información."
     ]
   ],
   "aparecera": [
@@ -34053,6 +34377,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title3",
       "art-36",
       "Artículo 36. Otras normas comunes."
+    ],
+    [
+      "BOE-A-2015-3439",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "apuesta": [
@@ -34645,6 +34975,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title3",
       "art-18",
       "Artículo 18. Graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2003-7527",
+      "title2",
+      "art-15",
+      "Artículo 15. Beneficiarios de los mutualistas."
     ]
   ],
   "aprueban": [
@@ -36613,6 +36949,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title2",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2019-2557",
+      "title2",
+      "art-6",
+      "Artículo 6. Incardinación del informe de compatibilidad"
     ]
   ],
   "aparejada": [
@@ -37359,6 +37701,24 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title1",
       "art-2-ter",
       "Artículo 2 ter. Eficacia ejecutiva de la factura electr"
+    ],
+    [
+      "BOE-A-2019-11398",
+      "title5",
+      "art-40",
+      "Artículo 40. Concepto y tipos de comisiones de servicio"
+    ],
+    [
+      "BOE-A-2023-4513",
+      "title9",
+      "art-65",
+      "Artículo 65. Sanciones."
+    ],
+    [
+      "BOE-A-2026-2726",
+      "title5",
+      "art-21",
+      "Artículo 21. Incomparecencia a reconocimiento médico."
     ]
   ],
   "aplicados": [
@@ -40307,6 +40667,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title38",
       "art-787",
       "Artículo 787."
+    ],
+    [
+      "BOE-A-2023-4513",
+      "title7",
+      "art-40",
+      "Artículo 40. Supuestos de exención y atenuación de la s"
     ]
   ],
   "aprendizajes": [
@@ -40603,6 +40969,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title3",
       "art-5",
       "Artículo 5. Criterios de evaluación y promoción en Educ"
+    ],
+    [
+      "BOE-A-2020-15394",
+      "title3",
+      "art-6",
+      "Artículo 6. Principios de la enseñanza de formación."
     ]
   ],
   "aplicando": [
@@ -42759,6 +43131,18 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title6",
       "articulo-treinta-y-ocho",
       "Artículo treinta y ocho."
+    ],
+    [
+      "BOE-A-2023-4513",
+      "title5",
+      "art-28",
+      "Artículo 28. Condiciones de protección."
+    ],
+    [
+      "BOE-A-2026-2726",
+      "title3",
+      "art-11",
+      "Artículo 11. Requisitos del sistema de gestión de la in"
     ]
   ],
   "aptitudes": [
@@ -43529,6 +43913,24 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title6",
       "art-76",
       "Artículo 76. Tasas de la Jefatura Central de Tráfico."
+    ],
+    [
+      "BOE-A-1997-20259",
+      "title2",
+      "art-1",
+      "Artículo 1. Definiciones."
+    ],
+    [
+      "BOE-A-1997-20259",
+      "title3",
+      "art-3",
+      "Artículo 3. Evaluaciones para el ascenso al empleo supe"
+    ],
+    [
+      "BOE-A-1997-20259",
+      "title3",
+      "art-4",
+      "Artículo 4. Evaluaciones para la selección de asistente"
     ]
   ],
   "apremios": [
@@ -44313,6 +44715,24 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title1",
       "art-9",
       "Artículo 9. Créditos vinculantes."
+    ],
+    [
+      "BOE-A-2003-7527",
+      "title2",
+      "art-110",
+      "Artículo 110. Prestación."
+    ],
+    [
+      "BOE-A-2015-3439",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2023-4513",
+      "title2",
+      "art-14",
+      "Artículo 14. Medios compartidos en el sector público."
     ]
   ],
   "aportando": [
@@ -45113,6 +45533,60 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title1",
       "art-2",
       "Artículo 2. Documentación a aportar para obtener el rec"
+    ],
+    [
+      "BOE-A-2025-1560",
+      "title2",
+      "art-16",
+      "Artículo 16. Control."
+    ],
+    [
+      "BOE-A-2025-1560",
+      "title2",
+      "art-26",
+      "Artículo 26. Control."
+    ],
+    [
+      "BOE-A-2025-1560",
+      "title2",
+      "art-45",
+      "Artículo 45. Control."
+    ],
+    [
+      "BOE-A-2025-1560",
+      "title2",
+      "art-52",
+      "Artículo 52. Control."
+    ],
+    [
+      "BOE-A-2015-3439",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2024-25207",
+      "title1",
+      "art-13",
+      "Artículo 13. Modificación de los proyectos de inversión"
+    ],
+    [
+      "BOE-A-2008-821",
+      "title4",
+      "art-35",
+      "Artículo 35. Obligaciones de los beneficiarios."
+    ],
+    [
+      "BOE-A-1998-27047",
+      "title3",
+      "art-8",
+      "Artículo 8. Organizaciones y agrupaciones de entidades "
+    ],
+    [
+      "BOE-A-1995-26716",
+      "title3",
+      "art-62",
+      "Artículo 62. Convenio de asociación."
     ]
   ],
   "aportada": [
@@ -46149,6 +46623,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title6",
       "art-163",
       "Artículo 163."
+    ],
+    [
+      "BOE-A-1997-20259",
+      "title4",
+      "art-27",
+      "Artículo 27. Cursos de capacitación."
     ]
   ],
   "aportacion": [
@@ -47431,6 +47911,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title52",
       "art-858",
       "Artículo 858."
+    ],
+    [
+      "BOE-A-1995-26716",
+      "title2",
+      "art-27",
+      "Artículo 27. Arrendamientos financieros."
     ]
   ],
   "aplicativa": [
@@ -49427,6 +49913,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title22",
       "art-235",
       "Artículo 235."
+    ],
+    [
+      "BOE-A-2015-3439",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "aprobatorio": [
@@ -50665,6 +51157,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title24",
       "art-588-septies-a",
       "Artículo 588 septies a. Presupuestos."
+    ],
+    [
+      "BOE-A-2015-3439",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "aplicada": [
@@ -52027,6 +52525,42 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title1",
       "art-3",
       "Artículo 3. Principios generales."
+    ],
+    [
+      "BOE-A-1991-14392",
+      "title3",
+      "art-7",
+      "Artículo 7. Titularidad de los elementos patrimoniales."
+    ],
+    [
+      "BOE-A-2018-13593",
+      "title1",
+      "art-3",
+      "Artículo 3. Modificación del Real Decreto 897/2017, de "
+    ],
+    [
+      "BOE-A-2026-3215",
+      "title3",
+      "art-6",
+      "Artículo 6. Documentación a aportar junto con la solici"
+    ],
+    [
+      "BOE-A-2024-25207",
+      "title1",
+      "art-7",
+      "Artículo 7. Inversiones y gastos subvencionables."
+    ],
+    [
+      "BOE-A-1998-27047",
+      "title3",
+      "art-50",
+      "Artículo 50. Bienes y derechos aptos para la inversión "
+    ],
+    [
+      "BOE-A-1996-754",
+      "title3",
+      "art-14",
+      "Artículo 14. Régimen contable, presupuestario y fiscal."
     ]
   ],
   "apoderado": [
@@ -52365,6 +52899,30 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title25",
       "art-598",
       "Artículo 598."
+    ],
+    [
+      "BOE-A-1998-27047",
+      "title3",
+      "art-71",
+      "Artículo 71. Transformación de entidades aseguradoras."
+    ],
+    [
+      "BOE-A-1998-27047",
+      "title4",
+      "art-136",
+      "Artículo 136. Establecimiento de sucursales."
+    ],
+    [
+      "BOE-A-1998-27047",
+      "title4",
+      "art-138",
+      "Artículo 138. Establecimiento de sucursales."
+    ],
+    [
+      "BOE-A-1998-27047",
+      "title4",
+      "art-139",
+      "Artículo 139. Procedimiento de autorización."
     ]
   ],
   "aplicandolos": [
@@ -52579,6 +53137,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title8",
       "art-76",
       "Artículo 76. Delegados de grupo."
+    ],
+    [
+      "BOE-A-2013-8554",
+      "title6",
+      "art-27",
+      "Artículo 27. Fomento de la integración y potenciación d"
     ]
   ],
   "apreciacion": [
@@ -53445,6 +54009,42 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title52",
       "art-855",
       "Artículo 855."
+    ],
+    [
+      "BOE-A-1980-21166",
+      "title1",
+      "art-3",
+      "Artículo 3."
+    ],
+    [
+      "BOE-A-2003-7527",
+      "title2",
+      "art-78",
+      "Artículo 78. Asistencia sanitaria prestada por medios a"
+    ],
+    [
+      "BOE-A-2003-7527",
+      "title2",
+      "art-87",
+      "Artículo 87. Asistencia sanitaria a los mutualistas y b"
+    ],
+    [
+      "BOE-A-2003-7527",
+      "title2",
+      "art-103",
+      "Artículo 103. Declaración, efectos y prestaciones de la"
+    ],
+    [
+      "BOE-A-1997-20259",
+      "title3",
+      "art-7",
+      "Artículo 7. Evaluaciones para determinar la insuficienc"
+    ],
+    [
+      "BOE-A-1997-20259",
+      "title3",
+      "art-10",
+      "Artículo 10. Abstención y recusación."
     ]
   ],
   "aportantes": [
@@ -54313,6 +54913,48 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title2",
       "articulo-cuarenta-y-cuatro",
       "Artículo cuarenta y cuatro."
+    ],
+    [
+      "BOE-A-2025-1560",
+      "title2",
+      "art-61",
+      "Artículo 61. Determinación de los ingresos procedentes "
+    ],
+    [
+      "BOE-A-2004-4163",
+      "title4",
+      "art-14",
+      "Artículo 14. Procedimiento de incorporación mediante co"
+    ],
+    [
+      "BOE-A-2004-4163",
+      "title7",
+      "art-46",
+      "Artículo 46. Constancia de la referencia catastral en d"
+    ],
+    [
+      "BOE-A-2004-4163",
+      "title7",
+      "art-47",
+      "Artículo 47. Constancia de la referencia catastral en d"
+    ],
+    [
+      "BOE-A-2004-4163",
+      "title7",
+      "art-49",
+      "Artículo 49. Constatación de la referencia catastral."
+    ],
+    [
+      "BOE-A-2004-4163",
+      "title10",
+      "art-71",
+      "Artículo 71. Régimen sancionador."
+    ],
+    [
+      "BOE-A-2026-2726",
+      "title5",
+      "art-21",
+      "Artículo 21. Incomparecencia a reconocimiento médico."
     ]
   ],
   "aplicado": [
@@ -57475,6 +58117,24 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title4",
       "art-81",
       "Artículo 81."
+    ],
+    [
+      "BOE-A-2015-1161",
+      "title2",
+      "art-7",
+      "Artículo 7. Principios de actuación."
+    ],
+    [
+      "BOE-A-2015-1161",
+      "title3",
+      "art-15",
+      "Artículo 15. Asistencia de representantes y asesores a "
+    ],
+    [
+      "BOE-A-1998-27047",
+      "title3",
+      "art-123",
+      "Artículo 123. Registro administrativo de los altos carg"
     ]
   ],
   "apoderadas": [
@@ -58021,6 +58681,18 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title3",
       "art-4",
       "Artículo 4. Facturas simplificadas."
+    ],
+    [
+      "BOE-A-1998-27047",
+      "title3",
+      "art-50",
+      "Artículo 50. Bienes y derechos aptos para la inversión "
+    ],
+    [
+      "BOE-A-1960-10905",
+      "title7",
+      "articulo-treinta-y-nueve",
+      "Artículo treinta y nueve."
     ]
   ],
   "aplicandose": [
@@ -58857,6 +59529,36 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title3",
       "art-23",
       "Artículo 23. Oferta de Empleo Público u otro instrument"
+    ],
+    [
+      "BOE-A-1991-14392",
+      "title2",
+      "art-4",
+      "Artículo 4. Bienes y derechos exentos."
+    ],
+    [
+      "BOE-A-1991-14392",
+      "title7",
+      "art-32",
+      "Artículo 32. Impuestos satisfechos en el extranjero."
+    ],
+    [
+      "BOE-A-1991-14392",
+      "title7",
+      "art-33",
+      "Artículo 33. Bonificación de la cuota en Ceuta y Melill"
+    ],
+    [
+      "BOE-A-2025-1560",
+      "title4",
+      "art-79",
+      "Artículo 79. Medidas extraordinarias de Seguridad Socia"
+    ],
+    [
+      "BOE-A-2015-3439",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "aplazada": [
@@ -59009,6 +59711,18 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title7",
       "art-129",
       "Artículo 129."
+    ],
+    [
+      "BOE-A-1991-14392",
+      "title3",
+      "art-8",
+      "Artículo 8. Bienes o derechos adquiridos con precio apl"
+    ],
+    [
+      "BOE-A-1998-27047",
+      "title3",
+      "art-52",
+      "Artículo 52. Valoración de las inversiones de las provi"
     ]
   ],
   "aplazado": [
@@ -59359,6 +60073,30 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title6",
       "art-69",
       "Artículo 69. Régimen de las rentas derivadas de la tran"
+    ],
+    [
+      "BOE-A-1991-14392",
+      "title3",
+      "art-8",
+      "Artículo 8. Bienes o derechos adquiridos con precio apl"
+    ],
+    [
+      "BOE-A-1991-14392",
+      "title4",
+      "art-25",
+      "Artículo 25. Valoración de las deudas."
+    ],
+    [
+      "BOE-A-2003-7527",
+      "title2",
+      "art-155",
+      "Artículo 155. Enajenación de bienes inmuebles."
+    ],
+    [
+      "BOE-A-1998-27047",
+      "title3",
+      "art-52",
+      "Artículo 52. Valoración de las inversiones de las provi"
     ]
   ],
   "apreciar": [
@@ -59979,6 +60717,36 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title7",
       "art-174",
       "Artículo 174."
+    ],
+    [
+      "BOE-A-2004-4163",
+      "title4",
+      "art-32",
+      "Artículo 32. Actualización de valores catastrales."
+    ],
+    [
+      "BOE-A-2023-4513",
+      "title3",
+      "art-20",
+      "Artículo 20. Terminación de las actuaciones."
+    ],
+    [
+      "BOE-A-2019-18425",
+      "title5",
+      "art-24",
+      "Artículo 24. Deber de constitución de una entidad de pa"
+    ],
+    [
+      "BOE-A-1998-27047",
+      "title3",
+      "art-28",
+      "Artículo 28. Socios."
+    ],
+    [
+      "BOE-A-1998-27047",
+      "title3",
+      "art-67",
+      "Artículo 67. Grupo consolidable de entidades asegurador"
     ]
   ],
   "apropiado": [
@@ -60359,6 +61127,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title31",
       "art-432",
       "Artículo 432."
+    ],
+    [
+      "BOE-A-2015-3439",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "apta": [
@@ -60523,6 +61297,30 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title1",
       "art-8",
       "Artículo 8. Naturaleza y alcance de la actividad de con"
+    ],
+    [
+      "BOE-A-1998-27047",
+      "title3",
+      "art-55",
+      "Artículo 55. Reglas de congruencia a efectos de cobertu"
+    ],
+    [
+      "BOE-A-2015-2670",
+      "title2",
+      "art-5",
+      "Artículo 5. Instrucción."
+    ],
+    [
+      "BOE-A-1960-10905",
+      "title3",
+      "articulo-once",
+      "Artículo once."
+    ],
+    [
+      "BOE-A-1960-10905",
+      "title7",
+      "articulo-treinta-y-nueve",
+      "Artículo treinta y nueve."
     ]
   ],
   "apreciada": [
@@ -61219,6 +62017,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title29",
       "art-382",
       "Artículo 382."
+    ],
+    [
+      "BOE-A-2025-1560",
+      "title1",
+      "art-2",
+      "Artículo 2. Suspensión de la causa de disolución por pé"
     ]
   ],
   "aportara": [
@@ -61749,6 +62553,54 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title23",
       "art-588-quater-b",
       "Artículo 588 quater b. Presupuestos."
+    ],
+    [
+      "BOE-A-2004-4163",
+      "title7",
+      "art-47",
+      "Artículo 47. Constancia de la referencia catastral en d"
+    ],
+    [
+      "BOE-A-2026-3215",
+      "title3",
+      "art-6",
+      "Artículo 6. Documentación a aportar junto con la solici"
+    ],
+    [
+      "BOE-A-2026-3215",
+      "title8",
+      "art-21",
+      "Artículo 21. Revisión del precio industrial máximo de p"
+    ],
+    [
+      "BOE-A-1998-27047",
+      "title3",
+      "art-7",
+      "Artículo 7. Ampliación de actividad."
+    ],
+    [
+      "BOE-A-1998-27047",
+      "title3",
+      "art-77",
+      "Artículo 77. Normas generales sobre bases técnicas."
+    ],
+    [
+      "BOE-A-1997-20259",
+      "title3",
+      "art-11",
+      "Artículo 11. Secretaría Permanente para la Evaluación y"
+    ],
+    [
+      "BOE-A-2015-2670",
+      "title3",
+      "art-13",
+      "Artículo 13. Convalidaciones."
+    ],
+    [
+      "BOE-A-1992-7937",
+      "title2",
+      "art-5",
+      "Artículo 5."
     ]
   ],
   "apreciarse": [
@@ -62401,6 +63253,18 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title2",
       "art-23",
       "Artículo 23. Cancelación."
+    ],
+    [
+      "BOE-A-2003-21616",
+      "title8",
+      "art-25",
+      "Artículo 25. Resolución del arrendamiento a instancia d"
+    ],
+    [
+      "BOE-A-1990-2613",
+      "title2",
+      "art-3",
+      "Artículo 3."
     ]
   ],
   "aprobando": [
@@ -62583,6 +63447,36 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title2",
       "art-12",
       "Artículo 12. Ejecución y modificación de la resolución "
+    ],
+    [
+      "BOE-A-1998-27047",
+      "title3",
+      "art-70",
+      "Artículo 70. Cesión de cartera."
+    ],
+    [
+      "BOE-A-1998-27047",
+      "title3",
+      "art-71",
+      "Artículo 71. Transformación de entidades aseguradoras."
+    ],
+    [
+      "BOE-A-1998-27047",
+      "title3",
+      "art-72",
+      "Artículo 72. Fusión de entidades aseguradoras."
+    ],
+    [
+      "BOE-A-1998-27047",
+      "title3",
+      "art-73",
+      "Artículo 73. Escisión de entidades aseguradoras."
+    ],
+    [
+      "BOE-A-1995-26716",
+      "title2",
+      "art-40",
+      "Artículo 40. Nombramiento de liquidadores."
     ]
   ],
   "aproximado": [
@@ -63095,6 +63989,24 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title6",
       "art-32",
       "Artículo 32. Desarrollo de la subasta."
+    ],
+    [
+      "BOE-A-1991-7271",
+      "title1",
+      "art-4",
+      "Artículo 4. Del Consejo General."
+    ],
+    [
+      "BOE-A-1991-7271",
+      "title1",
+      "art-6",
+      "Artículo 6. Del Director general."
+    ],
+    [
+      "BOE-A-2024-25207",
+      "title1",
+      "art-10",
+      "Artículo 10. Documentación que acompaña a la solicitud."
     ]
   ],
   "aparejador": [
@@ -63729,6 +64641,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title22",
       "art-265",
       "Artículo 265."
+    ],
+    [
+      "BOE-A-2015-3439",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "aperitivos": [
@@ -65021,6 +65939,36 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title3",
       "art-9",
       "Artículo 9. Reducción en 2020 del rendimiento neto calc"
+    ],
+    [
+      "BOE-A-2003-21616",
+      "title9",
+      "art-28",
+      "Artículo 28. Contrato de aparcería."
+    ],
+    [
+      "BOE-A-2003-21616",
+      "title9",
+      "art-29",
+      "Artículo 29. Régimen jurídico de la aparcería."
+    ],
+    [
+      "BOE-A-2003-21616",
+      "title9",
+      "art-31",
+      "Artículo 31. Duración."
+    ],
+    [
+      "BOE-A-2003-21616",
+      "title9",
+      "art-32",
+      "Artículo 32. Aparcería asociativa."
+    ],
+    [
+      "BOE-A-2004-4163",
+      "title8",
+      "art-53",
+      "Artículo 53. Acceso a la información catastral protegid"
     ]
   ],
   "aportarse": [
@@ -65731,6 +66679,66 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title1",
       "art-2",
       "Artículo 2. Documentación a aportar para obtener el rec"
+    ],
+    [
+      "BOE-A-2004-4163",
+      "title7",
+      "art-42",
+      "Artículo 42. Plazo de aportación."
+    ],
+    [
+      "BOE-A-2026-3215",
+      "title2",
+      "art-3",
+      "Artículo 3. Requisitos para la financiación e inclusión"
+    ],
+    [
+      "BOE-A-2018-16903",
+      "title2",
+      "art-6",
+      "Artículo 6. Comunicación de la relación de equipos, apa"
+    ],
+    [
+      "BOE-A-2024-25207",
+      "title1",
+      "art-7",
+      "Artículo 7. Inversiones y gastos subvencionables."
+    ],
+    [
+      "BOE-A-2024-25207",
+      "title1",
+      "art-10",
+      "Artículo 10. Documentación que acompaña a la solicitud."
+    ],
+    [
+      "BOE-A-1998-27047",
+      "title3",
+      "art-27",
+      "Artículo 27. Capital social y fondo mutual."
+    ],
+    [
+      "BOE-A-1998-27047",
+      "title3",
+      "art-70",
+      "Artículo 70. Cesión de cartera."
+    ],
+    [
+      "BOE-A-1998-27047",
+      "title3",
+      "art-71",
+      "Artículo 71. Transformación de entidades aseguradoras."
+    ],
+    [
+      "BOE-A-1998-27047",
+      "title3",
+      "art-72",
+      "Artículo 72. Fusión de entidades aseguradoras."
+    ],
+    [
+      "BOE-A-1998-27047",
+      "title3",
+      "art-73",
+      "Artículo 73. Escisión de entidades aseguradoras."
     ]
   ],
   "apreciables": [
@@ -65999,6 +67007,18 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title1",
       "art-16",
       "Artículo 16. De la Seguridad Social."
+    ],
+    [
+      "BOE-A-2018-13593",
+      "title1",
+      "art-4",
+      "Artículo 4. Modificación de la Orden ETU/943/2017, de 6"
+    ],
+    [
+      "BOE-A-1990-2613",
+      "title3",
+      "art-15",
+      "Artículo 15."
     ]
   ],
   "apreciados": [
@@ -67457,6 +68477,60 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title2",
       "art-17",
       "Artículo 17. Examen de fondo."
+    ],
+    [
+      "BOE-A-2003-21616",
+      "title9",
+      "art-32",
+      "Artículo 32. Aparcería asociativa."
+    ],
+    [
+      "BOE-A-2020-6838",
+      "title2",
+      "art-9",
+      "Artículo 9. Prestación de cese de actividad y trabajo p"
+    ],
+    [
+      "BOE-A-2025-1560",
+      "title4",
+      "art-79",
+      "Artículo 79. Medidas extraordinarias de Seguridad Socia"
+    ],
+    [
+      "BOE-A-2004-4163",
+      "title7",
+      "art-46",
+      "Artículo 46. Constancia de la referencia catastral en d"
+    ],
+    [
+      "BOE-A-2004-4163",
+      "title7",
+      "art-47",
+      "Artículo 47. Constancia de la referencia catastral en d"
+    ],
+    [
+      "BOE-A-2026-3215",
+      "title8",
+      "art-20",
+      "Artículo 20. Procedimiento de alteración de la oferta d"
+    ],
+    [
+      "BOE-A-2023-4513",
+      "title7",
+      "art-35",
+      "Artículo 35. Condiciones de protección."
+    ],
+    [
+      "BOE-A-1998-27047",
+      "title3",
+      "art-76",
+      "Artículo 76. Pólizas y tarifas de primas."
+    ],
+    [
+      "BOE-A-1997-20259",
+      "title3",
+      "art-11",
+      "Artículo 11. Secretaría Permanente para la Evaluación y"
     ]
   ],
   "apatridas": [
@@ -67543,6 +68617,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title3",
       "articulo-veinticuatro",
       "Artículo veinticuatro."
+    ],
+    [
+      "BOE-A-2014-1331",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "apud": [
@@ -69969,6 +71049,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title1",
       "art-2-bis",
       "Artículo 2 bis. Factura electrónica en el sector privad"
+    ],
+    [
+      "BOE-A-1994-28964",
+      "title1",
+      "art-13",
+      "Artículo 13. Sanciones."
     ]
   ],
   "aportan": [
@@ -70429,6 +71515,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title7",
       "art-109",
       "Artículo 109. Información a suministrar por las Corpora"
+    ],
+    [
+      "BOE-A-2012-13647",
+      "title1",
+      "art-9",
+      "Artículo 9. Aportación de las personas usuarias."
     ]
   ],
   "apoyaran": [
@@ -70623,6 +71715,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title20",
       "art-449-ter",
       "Artículo 449 ter."
+    ],
+    [
+      "BOE-A-2019-5569",
+      "title1",
+      "art-3",
+      "Artículo 3. Funciones."
     ]
   ],
   "aportarlo": [
@@ -71011,6 +72109,24 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title6",
       "art-69",
       "Artículo 69. Tipos de gravamen del ahorro."
+    ],
+    [
+      "BOE-A-2019-6607",
+      "title2",
+      "art-11",
+      "Artículo 11. Prueba de certificación."
+    ],
+    [
+      "BOE-A-2019-6607",
+      "title2",
+      "art-18",
+      "Artículo 18. Prueba de Certificación."
+    ],
+    [
+      "BOE-A-2012-13647",
+      "title1",
+      "art-9",
+      "Artículo 9. Aportación de las personas usuarias."
     ]
   ],
   "aportarlos": [
@@ -71231,6 +72347,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title6",
       "art-77",
       "Artículo 77. Cuantificación de la tasa por reserva del "
+    ],
+    [
+      "BOE-A-2019-11398",
+      "title5",
+      "art-34",
+      "Artículo 34. Asignación de puestos de trabajo del subca"
     ]
   ],
   "aproxime": [
@@ -71421,6 +72543,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title5",
       "art-61",
       "Artículo 61. Competencias del jefe de residencia."
+    ],
+    [
+      "BOE-A-2020-15394",
+      "title3",
+      "art-6",
+      "Artículo 6. Principios de la enseñanza de formación."
     ]
   ],
   "aporofobia": [
@@ -71717,6 +72845,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title11",
       "art-68",
       "Artículo 68. Pase a segunda actividad por insuficiencia"
+    ],
+    [
+      "BOE-A-2013-8554",
+      "title5",
+      "art-25",
+      "Artículo 25. Graduación de las sanciones."
     ]
   ],
   "aplazarse": [
@@ -72137,6 +73271,30 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title38",
       "art-787-ter",
       "Artículo 787 ter."
+    ],
+    [
+      "BOE-A-2025-1560",
+      "title4",
+      "art-78",
+      "Artículo 78. Aplazamiento del pago de cuotas de la Segu"
+    ],
+    [
+      "BOE-A-2004-4163",
+      "title7",
+      "art-39",
+      "Artículo 39. Excepciones."
+    ],
+    [
+      "BOE-A-2013-8554",
+      "title2",
+      "art-14-bis",
+      "Artículo 14 bis. Otras prácticas comerciales desleales."
+    ],
+    [
+      "BOE-A-1995-26716",
+      "title3",
+      "art-71",
+      "Artículo 71. Régimen de la prestación."
     ]
   ],
   "aplicabilidad": [
@@ -72271,6 +73429,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title1",
       "articulo-octavo-modificacion-del-reglamento-tecnico-de-distr",
       "Artículo octavo. Modificación del Reglamento técnico de"
+    ],
+    [
+      "BOE-A-2013-8554",
+      "title1",
+      "art-7",
+      "Artículo 7. Defensa de la competencia."
     ]
   ],
   "aprender": [
@@ -72869,6 +74033,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title4",
       "art-248",
       "Artículo 248. Activo sobrevenido."
+    ],
+    [
+      "BOE-A-2004-4163",
+      "title4",
+      "art-18",
+      "Artículo 18. Procedimientos de subsanación de discrepan"
     ]
   ],
   "aplicandolo": [
@@ -72987,6 +74157,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title27",
       "art-326",
       "Artículo 326."
+    ],
+    [
+      "BOE-A-2015-3439",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "aprobandola": [
@@ -73673,6 +74849,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title1",
       "art-19",
       "Artículo 19."
+    ],
+    [
+      "BOE-A-1992-7937",
+      "title2",
+      "art-7",
+      "Artículo 7."
     ]
   ],
   "apremiado": [
@@ -74023,6 +75205,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title52",
       "art-875",
       "Artículo 875."
+    ],
+    [
+      "BOE-A-1998-27047",
+      "title3",
+      "art-76",
+      "Artículo 76. Pólizas y tarifas de primas."
     ]
   ],
   "aproximada": [
@@ -74103,6 +75291,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title1",
       "art-6",
       "Artículo 6. Animales subvencionables y requisitos."
+    ],
+    [
+      "BOE-A-1990-9664",
+      "title4",
+      "art-54",
+      "Art. 54."
     ]
   ],
   "apelante": [
@@ -74375,6 +75569,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title20",
       "art-390",
       "Artículo 390."
+    ],
+    [
+      "BOE-A-2024-25207",
+      "title1",
+      "art-15",
+      "Artículo 15. Solicitudes de pago y documentación a pres"
     ]
   ],
   "apostilla": [
@@ -75047,6 +76247,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title43",
       "art-797",
       "Artículo 797."
+    ],
+    [
+      "BOE-A-2015-3439",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "aparecieren": [
@@ -75091,6 +76297,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title5",
       "art-214",
       "Artículo 214."
+    ],
+    [
+      "BOE-A-1960-10905",
+      "title14",
+      "articulo-ciento-veintinueve",
+      "Artículo ciento veintinueve."
     ]
   ],
   "apercibir": [
@@ -75509,6 +76721,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title32",
       "art-710",
       "Artículo 710."
+    ],
+    [
+      "BOE-A-2019-6607",
+      "title2",
+      "art-4",
+      "Artículo 4. Documentación para certificación."
     ]
   ],
   "aparente": [
@@ -75637,6 +76855,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title20",
       "art-392",
       "Artículo 392."
+    ],
+    [
+      "BOE-A-2015-3439",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "apareceran": [
@@ -76299,6 +77523,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title3",
       "articulo-trece",
       "Artículo trece."
+    ],
+    [
+      "BOE-A-1995-26716",
+      "title2",
+      "art-20",
+      "Artículo 20. Estatutos."
     ]
   ],
   "apropiacion": [
@@ -76409,6 +77639,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title33",
       "art-534",
       "Artículo 534."
+    ],
+    [
+      "BOE-A-2015-3439",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "aprovecharan": [
@@ -77133,6 +78369,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title4",
       "art-34",
       "Artículo 34. Debates y votaciones."
+    ],
+    [
+      "BOE-A-1992-7937",
+      "title2",
+      "art-8",
+      "Artículo 8."
     ]
   ],
   "aprobatoria": [
@@ -77369,6 +78611,18 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title6",
       "art-61",
       "Artículo 61. Límites generales y agotamiento del derech"
+    ],
+    [
+      "BOE-A-2015-14283",
+      "title2",
+      "art-8",
+      "Artículo 8. Importe de las ayudas por paralización defi"
+    ],
+    [
+      "BOE-A-2015-14283",
+      "title2",
+      "art-10",
+      "Artículo 10. Verificación y justificación de las condic"
     ]
   ],
   "aproximar": [
@@ -77667,6 +78921,18 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title1",
       "art-3-bis",
       "Artículo 3 bis. Reserva de posibilidades de pesca."
+    ],
+    [
+      "BOE-A-2015-14283",
+      "title3",
+      "art-12",
+      "Artículo 12. Ayuda a la paralización temporal de la act"
+    ],
+    [
+      "BOE-A-2015-14283",
+      "title3",
+      "art-14",
+      "Artículo 14. Requisitos sobre la paralización de la act"
     ]
   ],
   "apagar": [
@@ -77823,6 +79089,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title35",
       "art-596",
       "Artículo 596."
+    ],
+    [
+      "BOE-A-2015-3439",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "apilado": [
@@ -78645,6 +79917,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title1",
       "articulo-sexto-modificacion-de-la-instruccion-tecnica-comple",
       "Artículo sexto. Modificación de la instrucción técnica "
+    ],
+    [
+      "BOE-A-2002-1097",
+      "title1",
+      "articulo-unico-aprobacion-del-reglamento-de-circulacion-aere",
+      "Artículo único. Aprobación del Reglamento de Circulació"
     ]
   ],
   "aplanados": [
@@ -79555,6 +80833,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title1",
       "articulo-sexto-modificacion-de-la-instruccion-tecnica-comple",
       "Artículo sexto. Modificación de la instrucción técnica "
+    ],
+    [
+      "BOE-A-2018-13593",
+      "title1",
+      "art-4",
+      "Artículo 4. Modificación de la Orden ETU/943/2017, de 6"
     ]
   ],
   "apagan": [
@@ -79589,6 +80873,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title2",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-1998-27047",
+      "title3",
+      "art-13",
+      "Artículo 13. Derechos de los mutualistas."
     ]
   ],
   "apeos": [
@@ -80375,6 +81665,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title31",
       "art-439",
       "Artículo 439."
+    ],
+    [
+      "BOE-A-2015-3439",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "aporto": [
@@ -80407,6 +81703,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title2",
       "art-19",
       "Artículo 19. Examen técnico."
+    ],
+    [
+      "BOE-A-2024-25207",
+      "title1",
+      "art-10",
+      "Artículo 10. Documentación que acompaña a la solicitud."
     ]
   ],
   "app": [
@@ -80595,6 +81897,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title52",
       "art-903",
       "Artículo 903."
+    ],
+    [
+      "BOE-A-2004-4163",
+      "title3",
+      "art-10",
+      "Artículo 10. Derechos y deberes."
     ]
   ],
   "aprehender": [
@@ -80857,6 +82165,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title22",
       "art-544-bis",
       "Artículo 544 bis."
+    ],
+    [
+      "BOE-A-2015-3439",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "aproximen": [
@@ -80985,6 +82299,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title7",
       "art-138",
       "Artículo 138."
+    ],
+    [
+      "BOE-A-2015-14283",
+      "title3",
+      "art-14",
+      "Artículo 14. Requisitos sobre la paralización de la act"
     ]
   ],
   "aproximandose": [
@@ -81107,6 +82427,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title8",
       "art-107",
       "Artículo 107. Afección de la publicidad y carteles info"
+    ],
+    [
+      "BOE-A-2015-14283",
+      "title3",
+      "art-14",
+      "Artículo 14. Requisitos sobre la paralización de la act"
     ]
   ],
   "aportare": [
@@ -81357,6 +82683,24 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title2",
       "art-11",
       "Artículo 11. Parcelas agrícolas a disposición del agric"
+    ],
+    [
+      "BOE-A-2003-21616",
+      "title9",
+      "art-28",
+      "Artículo 28. Contrato de aparcería."
+    ],
+    [
+      "BOE-A-2003-21616",
+      "title9",
+      "art-30",
+      "Artículo 30. Aplicación de la normativa laboral y de Se"
+    ],
+    [
+      "BOE-A-2003-21616",
+      "title9",
+      "art-31",
+      "Artículo 31. Duración."
     ]
   ],
   "aplazable": [
@@ -81681,6 +83025,18 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title36",
       "art-616-ter",
       "Artículo 616 ter"
+    ],
+    [
+      "BOE-A-2015-3439",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2019-18425",
+      "title3",
+      "art-14",
+      "Artículo 14. Responsabilidad de las entidades de pago r"
     ]
   ],
   "apoderen": [
@@ -81751,6 +83107,18 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title4",
       "art-69",
       "Artículo 69."
+    ],
+    [
+      "BOE-A-2003-7527",
+      "title2",
+      "art-103",
+      "Artículo 103. Declaración, efectos y prestaciones de la"
+    ],
+    [
+      "BOE-A-2019-2979",
+      "title2",
+      "art-5",
+      "Artículo 5. Requisitos del contrato."
     ]
   ],
   "aprehendiere": [
@@ -81767,6 +83135,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title22",
       "art-237",
       "Artículo 237."
+    ],
+    [
+      "BOE-A-2015-3439",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "apropiare": [
@@ -81787,6 +83161,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title31",
       "art-432",
       "Artículo 432."
+    ],
+    [
+      "BOE-A-2015-3439",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "apropiarselo": [
@@ -81801,6 +83181,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title31",
       "art-432-bis",
       "Artículo 432 bis."
+    ],
+    [
+      "BOE-A-2015-3439",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "apropiaren": [
@@ -81815,6 +83201,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title22",
       "art-253",
       "Artículo 253."
+    ],
+    [
+      "BOE-A-2015-3439",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "apoderare": [
@@ -81839,6 +83231,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title31",
       "art-418",
       "Artículo 418."
+    ],
+    [
+      "BOE-A-2015-3439",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "apropie": [
@@ -81923,6 +83321,22 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title52",
       "art-896",
       "Artículo 896."
+    ]
+  ],
+  "apareceria": [
+    [
+      "BOE-A-2003-21616",
+      "title9",
+      "art-31",
+      "Artículo 31. Duración."
+    ]
+  ],
+  "aprias": [
+    [
+      "BOE-A-2019-6607",
+      "title3",
+      "art-34",
+      "Artículo 34. Personas beneficiarias."
     ]
   ]
 };

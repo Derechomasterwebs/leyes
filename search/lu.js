@@ -2135,6 +2135,12 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2015-3439",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "lugares": [
@@ -4629,6 +4635,12 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title1",
       "art-6",
       "Artículo 6. Medios y régimen económico, presupuestario "
+    ],
+    [
+      "BOE-A-2015-3439",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "luchar": [
@@ -5031,6 +5043,12 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title19",
       "art-197",
       "Artículo 197."
+    ],
+    [
+      "BOE-A-2015-3439",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "lubricantes": [
@@ -6287,6 +6305,12 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title3",
       "art-19",
       "Art. 19."
+    ],
+    [
+      "BOE-A-2022-16402",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
     ]
   ],
   "lucros": [
@@ -6751,6 +6775,174 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title1",
       "articulo-primero",
       "Artículo primero."
+    ],
+    [
+      "BOE-A-2019-6607",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2019-6607",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2019-6607",
+      "title2",
+      "art-3",
+      "Artículo 3. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2019-6607",
+      "title2",
+      "art-4",
+      "Artículo 4. Documentación para certificación."
+    ],
+    [
+      "BOE-A-2019-6607",
+      "title2",
+      "art-5",
+      "Artículo 5. Requisitos de comercialización."
+    ],
+    [
+      "BOE-A-2019-6607",
+      "title2",
+      "art-7",
+      "Artículo 7. Procedimiento."
+    ],
+    [
+      "BOE-A-2019-6607",
+      "title2",
+      "art-8",
+      "Artículo 8. Mezcla y reventa."
+    ],
+    [
+      "BOE-A-2019-6607",
+      "title2",
+      "art-9",
+      "Artículo 9. Certificado y marcado."
+    ],
+    [
+      "BOE-A-2019-6607",
+      "title2",
+      "art-10",
+      "Artículo 10. Lúpulo procedente de especies experimental"
+    ],
+    [
+      "BOE-A-2019-6607",
+      "title2",
+      "art-12",
+      "Artículo 12. Procedimiento."
+    ],
+    [
+      "BOE-A-2019-6607",
+      "title2",
+      "art-14",
+      "Artículo 14. Control oficial durante la producción de p"
+    ],
+    [
+      "BOE-A-2019-6607",
+      "title2",
+      "art-15",
+      "Artículo 15. Información y mantenimiento de los registr"
+    ],
+    [
+      "BOE-A-2019-6607",
+      "title2",
+      "art-16",
+      "Artículo 16. Mezcla y fraccionamiento."
+    ],
+    [
+      "BOE-A-2019-6607",
+      "title2",
+      "art-17",
+      "Artículo 17. Certificado y marcado."
+    ],
+    [
+      "BOE-A-2019-6607",
+      "title2",
+      "art-19",
+      "Artículo 19. Condiciones específicas."
+    ],
+    [
+      "BOE-A-2019-6607",
+      "title2",
+      "art-20",
+      "Artículo 20. Autoridad de certificación competente."
+    ],
+    [
+      "BOE-A-2019-6607",
+      "title2",
+      "art-21",
+      "Artículo 21. Autorización y controles de centros de cer"
+    ],
+    [
+      "BOE-A-2019-6607",
+      "title2",
+      "art-22",
+      "Artículo 22. Finalidades y requisitos."
+    ],
+    [
+      "BOE-A-2019-6607",
+      "title2",
+      "art-25",
+      "Artículo 25. Declaración de fábricas de cerveza y perso"
+    ],
+    [
+      "BOE-A-2019-6607",
+      "title2",
+      "art-26",
+      "Artículo 26. Comunicaciones de los centros de certifica"
+    ],
+    [
+      "BOE-A-2019-6607",
+      "title3",
+      "art-27",
+      "Artículo 27. Actividades susceptibles de subvención."
+    ],
+    [
+      "BOE-A-2019-6607",
+      "title3",
+      "art-30",
+      "Artículo 30. Requisitos de las nuevas plantaciones."
+    ],
+    [
+      "BOE-A-2019-6607",
+      "title3",
+      "art-33",
+      "Artículo 33. Inversiones susceptibles de subvención."
+    ],
+    [
+      "BOE-A-2019-6607",
+      "title3",
+      "art-34",
+      "Artículo 34. Personas beneficiarias."
+    ],
+    [
+      "BOE-A-2019-6607",
+      "title3",
+      "art-35",
+      "Artículo 35. Obligaciones de las personas beneficiarias"
+    ],
+    [
+      "BOE-A-2019-6607",
+      "title3",
+      "art-38",
+      "Artículo 38. Cuantía de las ayudas."
+    ],
+    [
+      "BOE-A-2019-6607",
+      "title3",
+      "art-41",
+      "Artículo 41. Procedimiento de concesión."
+    ],
+    [
+      "BOE-A-2019-6607",
+      "title3",
+      "art-42",
+      "Artículo 42. Compatibilidad y límites de las ayudas."
     ]
   ],
   "lustracio": [
@@ -6797,6 +6989,12 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title17",
       "art-188",
       "Artículo 188."
+    ],
+    [
+      "BOE-A-2015-3439",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "lucrare": [
@@ -6805,6 +7003,26 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title17",
       "art-189",
       "Artículo 189."
+    ],
+    [
+      "BOE-A-2015-3439",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ]
+  ],
+  "lupulos": [
+    [
+      "BOE-A-2019-6607",
+      "title2",
+      "art-8",
+      "Artículo 8. Mezcla y reventa."
+    ],
+    [
+      "BOE-A-2019-6607",
+      "title2",
+      "art-16",
+      "Artículo 16. Mezcla y fraccionamiento."
     ]
   ]
 };

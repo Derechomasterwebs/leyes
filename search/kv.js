@@ -44,5 +44,13 @@ window.BOE_SEARCH_SHARDS["kv"] = {
       "art-42",
       "Artículo 42."
     ]
+  ],
+  "kvarh": [
+    [
+      "BOE-A-2018-13593",
+      "title1",
+      "art-16",
+      "Artículo 16. Modificación del Real Decreto 1164/2001, d"
+    ]
   ]
 };

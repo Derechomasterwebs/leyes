@@ -3821,6 +3821,48 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title7",
       "art-91",
       "Artículo 91. Participación de los municipios en los tri"
+    ],
+    [
+      "BOE-A-2025-1560",
+      "title2",
+      "art-5",
+      "Artículo 5. Beneficiarios."
+    ],
+    [
+      "BOE-A-2025-1560",
+      "title2",
+      "art-6",
+      "Artículo 6. Objeto de las ayudas."
+    ],
+    [
+      "BOE-A-2025-1560",
+      "title2",
+      "art-7",
+      "Artículo 7. Cuantía de las ayudas y descuentos aplicabl"
+    ],
+    [
+      "BOE-A-2025-1560",
+      "title2",
+      "art-20",
+      "Artículo 20. Reducción del precio de abonos y títulos m"
+    ],
+    [
+      "BOE-A-2025-1560",
+      "title2",
+      "art-36",
+      "Artículo 36. Objeto de las ayudas."
+    ],
+    [
+      "BOE-A-2025-1560",
+      "title2",
+      "art-62",
+      "Artículo 62. Cuantía del anticipo de las ayudas a perci"
+    ],
+    [
+      "BOE-A-2025-1560",
+      "title2",
+      "art-63",
+      "Artículo 63. Régimen transitorio."
     ]
   ],
   "tuvieran": [
@@ -5227,6 +5269,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title2",
       "art-4",
       "Artículo 4. Concepto de “empresa de inserción”."
+    ],
+    [
+      "BOE-A-2020-15394",
+      "title3",
+      "art-6",
+      "Artículo 6. Principios de la enseñanza de formación."
     ]
   ],
   "tutora": [
@@ -7183,6 +7231,18 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title31",
       "art-440",
       "Artículo 440."
+    ],
+    [
+      "BOE-A-2015-3439",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2019-6607",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "tuviera": [
@@ -9235,6 +9295,30 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title55",
       "art-993",
       "Artículo 993."
+    ],
+    [
+      "BOE-A-2025-1560",
+      "title2",
+      "art-7",
+      "Artículo 7. Cuantía de las ayudas y descuentos aplicabl"
+    ],
+    [
+      "BOE-A-2025-1560",
+      "title2",
+      "art-37",
+      "Artículo 37. Cuantía de las ayudas y descuentos aplicab"
+    ],
+    [
+      "BOE-A-2015-3439",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2026-2726",
+      "title4",
+      "art-14",
+      "Artículo 14. Emisión del parte médico de baja temporal."
     ]
   ],
   "turno": [
@@ -11119,6 +11203,18 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title4",
       "art-47",
       "Artículo 47. Reconocimiento de complementos para mínimo"
+    ],
+    [
+      "BOE-A-2022-15764",
+      "title1",
+      "art-2",
+      "Artículo 2. Personas beneficiarias."
+    ],
+    [
+      "BOE-A-1960-10905",
+      "title14",
+      "articulo-ciento-veintinueve",
+      "Artículo ciento veintinueve."
     ]
   ],
   "tuviesen": [
@@ -11643,6 +11739,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title36",
       "art-778",
       "Artículo 778."
+    ],
+    [
+      "BOE-A-2015-14283",
+      "title2",
+      "art-10",
+      "Artículo 10. Verificación y justificación de las condic"
     ]
   ],
   "tutelado": [
@@ -12537,6 +12639,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title1",
       "articulo-segundo-modificacion-del-real-decreto-1179-2018-de-",
       "Artículo segundo. Modificación del Real Decreto 1179/20"
+    ],
+    [
+      "BOE-A-2004-4163",
+      "title3",
+      "art-8",
+      "Artículo 8. Bienes inmuebles de características especia"
     ]
   ],
   "turisticas": [
@@ -12731,6 +12839,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title5",
       "art-27",
       "Artículo 27. Reserva para inversiones en Canarias."
+    ],
+    [
+      "BOE-A-2003-21616",
+      "title2",
+      "art-9",
+      "Artículo 9. Capacidad y limitaciones a la extensión del"
     ]
   ],
   "tumbas": [
@@ -13591,6 +13705,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title1",
       "art-7",
       "Artículo 7. Gestión de restos de Posidonia oceanica y C"
+    ],
+    [
+      "BOE-A-2019-2557",
+      "title2",
+      "art-7",
+      "Artículo 7. Emisión del informe de compatibilidad."
     ]
   ],
   "tuberia": [
@@ -13901,6 +14021,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title4",
       "art-20",
       "Artículo 20. Acceso a los bienes y servicios a disposic"
+    ],
+    [
+      "BOE-A-2020-15394",
+      "title2",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "turbinado": [
@@ -14285,6 +14411,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title3",
       "art-89",
       "Artículo 89."
+    ],
+    [
+      "BOE-A-1995-26716",
+      "title3",
+      "art-73",
+      "Artículo 73. Contabilidad, resultados y reservas."
     ]
   ],
   "tutelante": [
@@ -15011,6 +15143,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title6",
       "art-20",
       "Artículo 20. No suspensión del suministro de electricid"
+    ],
+    [
+      "BOE-A-2018-13593",
+      "title1",
+      "art-3",
+      "Artículo 3. Modificación del Real Decreto 897/2017, de "
     ]
   ],
   "tue": [

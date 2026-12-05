@@ -1725,6 +1725,36 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title6",
       "art-89",
       "Artículo 89. Tipo de gravamen a la tasa de ocupación."
+    ],
+    [
+      "BOE-A-1991-14392",
+      "title1",
+      "art-1",
+      "Artículo 1. Naturaleza y objeto del Impuesto."
+    ],
+    [
+      "BOE-A-1991-14392",
+      "title3",
+      "art-7",
+      "Artículo 7. Titularidad de los elementos patrimoniales."
+    ],
+    [
+      "BOE-A-1991-14392",
+      "title4",
+      "art-9",
+      "Artículo 9. Concepto."
+    ],
+    [
+      "BOE-A-2015-14283",
+      "title2",
+      "art-10",
+      "Artículo 10. Verificación y justificación de las condic"
+    ],
+    [
+      "BOE-A-1998-27047",
+      "title3",
+      "art-52",
+      "Artículo 52. Valoración de las inversiones de las provi"
     ]
   ],
   "grave": [
@@ -5629,6 +5659,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title39",
       "art-791",
       "Artículo 791."
+    ],
+    [
+      "BOE-A-2015-3439",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "gravemente": [
@@ -7211,6 +7247,48 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title3",
       "art-18",
       "Artículo 18. Graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2004-4163",
+      "title10",
+      "art-70",
+      "Artículo 70. Infracciones."
+    ],
+    [
+      "BOE-A-1994-28964",
+      "title1",
+      "art-13",
+      "Artículo 13. Sanciones."
+    ],
+    [
+      "BOE-A-2024-25207",
+      "title1",
+      "art-23",
+      "Artículo 23. Criterios de graduación de posibles incump"
+    ],
+    [
+      "BOE-A-2013-8554",
+      "title5",
+      "art-24",
+      "Artículo 24. Sanciones."
+    ],
+    [
+      "BOE-A-2013-8554",
+      "title5",
+      "art-25",
+      "Artículo 25. Graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2023-4513",
+      "title9",
+      "art-66",
+      "Artículo 66. Graduación."
+    ],
+    [
+      "BOE-A-2008-821",
+      "title4",
+      "art-36",
+      "Artículo 36. Reintegro."
     ]
   ],
   "gratuito": [
@@ -8415,6 +8493,30 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title6",
       "art-71",
       "Artículo 71. Gratuidad de las enseñanzas en los institu"
+    ],
+    [
+      "BOE-A-2025-1560",
+      "title2",
+      "art-7",
+      "Artículo 7. Cuantía de las ayudas y descuentos aplicabl"
+    ],
+    [
+      "BOE-A-2025-1560",
+      "title2",
+      "art-25",
+      "Artículo 25. Criterios objetivos para la concesión de l"
+    ],
+    [
+      "BOE-A-2025-1560",
+      "title2",
+      "art-57",
+      "Artículo 57. Reducción del precio de abonos y títulos m"
+    ],
+    [
+      "BOE-A-2008-821",
+      "title1",
+      "art-7",
+      "Artículo 7. Componente de las ayudas en educación infan"
     ]
   ],
   "gratuita": [
@@ -9475,6 +9577,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title1",
       "art-10",
       "Artículo 10. Modificación de las Leyes 20/1991, de 7 de"
+    ],
+    [
+      "BOE-A-2019-16636",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "gradual": [
@@ -10265,6 +10373,66 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title3",
       "art-6",
       "Artículo 6. Contenido de la factura."
+    ],
+    [
+      "BOE-A-2004-4163",
+      "title2",
+      "art-3",
+      "Artículo 3. Contenido."
+    ],
+    [
+      "BOE-A-2004-4163",
+      "title4",
+      "art-11",
+      "Artículo 11. Obligatoriedad de la incorporación y tipos"
+    ],
+    [
+      "BOE-A-2004-4163",
+      "title4",
+      "art-18",
+      "Artículo 18. Procedimientos de subsanación de discrepan"
+    ],
+    [
+      "BOE-A-2004-4163",
+      "title5",
+      "art-33",
+      "Artículo 33. Concepto."
+    ],
+    [
+      "BOE-A-2004-4163",
+      "title5",
+      "art-35",
+      "Artículo 35. Carácter temático de la cartografía catast"
+    ],
+    [
+      "BOE-A-2004-4163",
+      "title8",
+      "art-50",
+      "Artículo 50. Normativa aplicable."
+    ],
+    [
+      "BOE-A-2004-4163",
+      "title9",
+      "art-62",
+      "Artículo 62. Hecho imponible."
+    ],
+    [
+      "BOE-A-2004-4163",
+      "title9",
+      "art-66",
+      "Artículo 66. Productos y tarifas."
+    ],
+    [
+      "BOE-A-2015-14283",
+      "title2",
+      "art-10",
+      "Artículo 10. Verificación y justificación de las condic"
+    ],
+    [
+      "BOE-A-1998-27047",
+      "title3",
+      "art-111",
+      "Artículo 111. Publicidad."
     ]
   ],
   "grosor": [
@@ -10371,6 +10539,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title24",
       "art-588-quinquies-a",
       "Artículo 588 quinquies a. Captación de imágenes en luga"
+    ],
+    [
+      "BOE-A-2019-2979",
+      "title2",
+      "art-10",
+      "Artículo 10. Deber de información sobre contratación en"
     ]
   ],
   "grabacion": [
@@ -10871,6 +11045,30 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title10",
       "art-190",
       "Artículo 190."
+    ],
+    [
+      "BOE-A-2015-3439",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2019-11398",
+      "title4",
+      "art-21",
+      "Artículo 21. Tramitación de las solicitudes."
+    ],
+    [
+      "BOE-A-2023-4513",
+      "title2",
+      "art-7",
+      "Artículo 7. Canal interno de información."
+    ],
+    [
+      "BOE-A-2023-4513",
+      "title3",
+      "art-17",
+      "Artículo 17. Recepción de informaciones."
     ]
   ],
   "graduado": [
@@ -11725,6 +11923,24 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title32",
       "art-461",
       "Artículo 461."
+    ],
+    [
+      "BOE-A-2020-15394",
+      "title3",
+      "art-8",
+      "Artículo 8. Cuerpos Generales y de Infantería de Marina"
+    ],
+    [
+      "BOE-A-2020-15394",
+      "title3",
+      "art-10",
+      "Artículo 10. Cuerpos Comunes de las Fuerzas Armadas."
+    ],
+    [
+      "BOE-A-2020-15394",
+      "title3",
+      "art-18",
+      "Artículo 18. Consecuencias de la superación de los plan"
     ]
   ],
   "graduada": [
@@ -13287,6 +13503,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title3",
       "art-31",
       "Artículo 31. Retribuciones del personal del Cuerpo Naci"
+    ],
+    [
+      "BOE-A-2003-7527",
+      "title2",
+      "art-96",
+      "Artículo 96. Cuantía del subsidio."
     ]
   ],
   "gran": [
@@ -15563,6 +15785,24 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title3",
       "art-18",
       "Artículo 18. Graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2004-4163",
+      "title10",
+      "art-71",
+      "Artículo 71. Régimen sancionador."
+    ],
+    [
+      "BOE-A-2013-8554",
+      "title5",
+      "art-25",
+      "Artículo 25. Graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2023-4513",
+      "title9",
+      "art-66",
+      "Artículo 66. Graduación."
     ]
   ],
   "grandes": [
@@ -18459,6 +18699,18 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title5",
       "art-43",
       "Artículo 43."
+    ],
+    [
+      "BOE-A-1991-14392",
+      "title1",
+      "art-1",
+      "Artículo 1. Naturaleza y objeto del Impuesto."
+    ],
+    [
+      "BOE-A-2004-4163",
+      "title9",
+      "art-61",
+      "Artículo 61. Objeto y naturaleza."
     ]
   ],
   "gratuitas": [
@@ -18919,6 +19171,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title3",
       "art-84",
       "Artículo 84."
+    ],
+    [
+      "BOE-A-2012-13647",
+      "title1",
+      "art-7",
+      "Artículo 7. Criterios de inclusión de productos ortopro"
     ]
   ],
   "gratuitos": [
@@ -19233,6 +19491,24 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title1",
       "art-2-bis",
       "Artículo 2 bis. Factura electrónica en el sector privad"
+    ],
+    [
+      "BOE-A-2018-13593",
+      "title1",
+      "art-15",
+      "Artículo 15. Modificación del Real Decreto 216/2014, de"
+    ],
+    [
+      "BOE-A-2025-1560",
+      "title2",
+      "art-63",
+      "Artículo 63. Régimen transitorio."
+    ],
+    [
+      "BOE-A-2023-4513",
+      "title7",
+      "art-37",
+      "Artículo 37. Medidas de apoyo."
     ]
   ],
   "gramos": [
@@ -20251,6 +20527,30 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title2",
       "art-7",
       "Artículo 7. Modificaciones de la Ley 32/2003, de 3 de n"
+    ],
+    [
+      "BOE-A-2003-7527",
+      "title2",
+      "art-17",
+      "Artículo 17. Reconocimiento y mantenimiento del derecho"
+    ],
+    [
+      "BOE-A-2004-4163",
+      "title4",
+      "art-17",
+      "Artículo 17. Notificación y eficacia de los actos dicta"
+    ],
+    [
+      "BOE-A-2004-4163",
+      "title4",
+      "art-29",
+      "Artículo 29. Procedimientos de valoración colectiva de "
+    ],
+    [
+      "BOE-A-1998-27047",
+      "title3",
+      "art-87",
+      "Artículo 87. Documentación a remitir a la Dirección Gen"
     ]
   ],
   "grabados": [
@@ -20331,6 +20631,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title1",
       "articulo-undecimo-modificacion-del-reglamento-de-instalacion",
       "Artículo undécimo. Modificación del Reglamento de insta"
+    ],
+    [
+      "BOE-A-1991-14392",
+      "title4",
+      "art-19",
+      "Artículo 19. Objetos de arte y antigüedades."
     ]
   ],
   "gravados": [
@@ -20747,6 +21053,18 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title6",
       "art-77",
       "Artículo 77. Cuantificación de la tasa por reserva del "
+    ],
+    [
+      "BOE-A-1980-21166",
+      "title2",
+      "art-6",
+      "Artículo 6."
+    ],
+    [
+      "BOE-A-1991-14392",
+      "title7",
+      "art-31",
+      "Artículo 31. Límite de la cuota íntegra."
     ]
   ],
   "grasas": [
@@ -21067,6 +21385,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title6",
       "art-352",
       "Artículo 352."
+    ],
+    [
+      "BOE-A-2019-16636",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "grano": [
@@ -21503,6 +21827,24 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title2",
       "art-19",
       "Artículo 19. Tasa por pruebas, estudios, informes y eva"
+    ],
+    [
+      "BOE-A-1980-21166",
+      "title2",
+      "art-7",
+      "Artículo 7."
+    ],
+    [
+      "BOE-A-2025-1560",
+      "title2",
+      "art-21",
+      "Artículo 21. Aspectos financieros."
+    ],
+    [
+      "BOE-A-2025-1560",
+      "title2",
+      "art-46",
+      "Artículo 46. Aspectos financieros."
     ]
   ],
   "gravado": [
@@ -21957,6 +22299,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title6",
       "art-79",
       "Artículo 79. Impuesto sobre el Valor Añadido."
+    ],
+    [
+      "BOE-A-1980-21166",
+      "title2",
+      "art-10",
+      "Artículo 10."
     ]
   ],
   "granalla": [
@@ -22267,6 +22615,18 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title6",
       "art-67",
       "Artículo 67. Escalas general y complementaria del Impue"
+    ],
+    [
+      "BOE-A-1991-14392",
+      "title7",
+      "art-30",
+      "Artículo 30. Cuota íntegra."
+    ],
+    [
+      "BOE-A-1991-14392",
+      "title7",
+      "art-32",
+      "Artículo 32. Impuestos satisfechos en el extranjero."
     ]
   ],
   "grandeza": [
@@ -22393,6 +22753,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title5",
       "art-77",
       "Artículo 77. Procedimiento."
+    ],
+    [
+      "BOE-A-2026-2726",
+      "title4",
+      "art-12",
+      "Artículo 12. Partes médicos de incapacidad temporal."
     ]
   ],
   "grabada": [
@@ -22485,6 +22851,24 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title39",
       "art-791",
       "Artículo 791."
+    ],
+    [
+      "BOE-A-2019-2979",
+      "title3",
+      "art-20",
+      "Artículo 20. Registro nacional de organizaciones y asoc"
+    ],
+    [
+      "BOE-A-2023-4513",
+      "title2",
+      "art-7",
+      "Artículo 7. Canal interno de información."
+    ],
+    [
+      "BOE-A-2023-4513",
+      "title3",
+      "art-17",
+      "Artículo 17. Recepción de informaciones."
     ]
   ],
   "graduara": [
@@ -22673,6 +23057,18 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title1",
       "art-2-bis",
       "Artículo 2 bis. Factura electrónica en el sector privad"
+    ],
+    [
+      "BOE-A-1991-14392",
+      "title3",
+      "art-6",
+      "Artículo 6. Representantes de los sujetos pasivos no re"
+    ],
+    [
+      "BOE-A-2003-7527",
+      "title2",
+      "art-160",
+      "Artículo 160. Sanciones a los mutualistas y beneficiari"
     ]
   ],
   "grabado": [
@@ -23057,6 +23453,18 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title2",
       "art-3",
       "Artículo 3."
+    ],
+    [
+      "BOE-A-1995-26716",
+      "title2",
+      "art-2",
+      "Artículo 2. Concepto y caracteres."
+    ],
+    [
+      "BOE-A-1995-26716",
+      "title4",
+      "art-93",
+      "Artículo 93. Régimen jurídico."
     ]
   ],
   "gravimetrica": [
@@ -23373,6 +23781,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title6",
       "art-308",
       "Artículo 308."
+    ],
+    [
+      "BOE-A-2025-1560",
+      "title2",
+      "art-5",
+      "Artículo 5. Beneficiarios."
     ]
   ],
   "granjas": [
@@ -23521,6 +23935,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title5",
       "art-47",
       "Artículo 47."
+    ],
+    [
+      "BOE-A-2004-4163",
+      "title4",
+      "art-23",
+      "Artículo 23. Criterios y límites del valor catastral."
     ]
   ],
   "grad": [
@@ -23757,6 +24177,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title23",
       "art-588-bis-a",
       "Artículo 588 bis a. Principios rectores."
+    ],
+    [
+      "BOE-A-2015-3439",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "graficas": [
@@ -23897,6 +24323,24 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title4",
       "art-35",
       "Artículo 35."
+    ],
+    [
+      "BOE-A-2004-4163",
+      "title9",
+      "art-66",
+      "Artículo 66. Productos y tarifas."
+    ],
+    [
+      "BOE-A-2024-25207",
+      "title1",
+      "art-12",
+      "Artículo 12. Resolución."
+    ],
+    [
+      "BOE-A-2019-6607",
+      "title3",
+      "art-39",
+      "Artículo 39. Solicitudes, tramitación, resolución y pag"
     ]
   ],
   "grande": [
@@ -24161,6 +24605,18 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title18",
       "art-284",
       "Artículo 284."
+    ],
+    [
+      "BOE-A-2004-4163",
+      "title5",
+      "art-34",
+      "Artículo 34. Contenido de la cartografía catastral."
+    ],
+    [
+      "BOE-A-2015-14283",
+      "title2",
+      "art-10",
+      "Artículo 10. Verificación y justificación de las condic"
     ]
   ],
   "granada": [
@@ -25825,6 +26281,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title1",
       "art-11",
       "Artículo 11. Arbitrio sobre Importaciones y Entregas de"
+    ],
+    [
+      "BOE-A-2019-6607",
+      "title2",
+      "art-3",
+      "Artículo 3. Ámbito de aplicación."
     ]
   ],
   "grageas": [
@@ -26129,6 +26591,30 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title3",
       "art-24",
       "Artículo 24. Condiciones que permiten proponer el cese."
+    ]
+  ],
+  "gravarse": [
+    [
+      "BOE-A-1980-21166",
+      "title2",
+      "art-9",
+      "Artículo 9."
+    ]
+  ],
+  "graban": [
+    [
+      "BOE-A-2023-4513",
+      "title4",
+      "art-25",
+      "Artículo 25. Información sobre los canales interno y ex"
+    ]
+  ],
+  "graneleros": [
+    [
+      "BOE-A-2019-16636",
+      "title1",
+      "art-13",
+      "Artículo 13. Puntos de entrada nacionales."
     ]
   ]
 };

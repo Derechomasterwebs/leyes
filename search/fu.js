@@ -2369,6 +2369,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title36",
       "art-610",
       "Artículo 610."
+    ],
+    [
+      "BOE-A-2020-15394",
+      "title2",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "fuera": [
@@ -6225,6 +6231,24 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title4",
       "art-128",
       "Artículo 128."
+    ],
+    [
+      "BOE-A-2025-1560",
+      "title2",
+      "art-16",
+      "Artículo 16. Control."
+    ],
+    [
+      "BOE-A-2025-1560",
+      "title2",
+      "art-45",
+      "Artículo 45. Control."
+    ],
+    [
+      "BOE-A-1997-11825",
+      "title3",
+      "art-11",
+      "Artículo 11. Actos de instrucción."
     ]
   ],
   "futuro": [
@@ -22015,6 +22039,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title4",
       "art-151",
       "Artículo 151."
+    ],
+    [
+      "BOE-A-2020-15394",
+      "title3",
+      "art-6",
+      "Artículo 6. Principios de la enseñanza de formación."
     ]
   ],
   "fundamento": [
@@ -24739,6 +24769,24 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title1",
       "art-5",
       "Artículo 5. Organización."
+    ],
+    [
+      "BOE-A-2003-7527",
+      "title2",
+      "art-145",
+      "Artículo 145. Presupuestos."
+    ],
+    [
+      "BOE-A-2004-4163",
+      "title3",
+      "art-8",
+      "Artículo 8. Bienes inmuebles de características especia"
+    ],
+    [
+      "BOE-A-2019-18425",
+      "title6",
+      "art-25",
+      "Artículo 25. Redes limitadas."
     ]
   ],
   "funcionario": [
@@ -27425,6 +27473,36 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title4",
       "art-83",
       "Artículo 83."
+    ],
+    [
+      "BOE-A-2015-3439",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2019-2979",
+      "title5",
+      "art-27",
+      "Artículo 27. Funciones de la Organización Interprofesio"
+    ],
+    [
+      "BOE-A-2008-821",
+      "title6",
+      "art-43",
+      "Artículo 43. Objeto."
+    ],
+    [
+      "BOE-A-1998-27047",
+      "title3",
+      "art-61",
+      "Artículo 61. Cuantía mínima del margen de solvencia en "
+    ],
+    [
+      "BOE-A-1998-27047",
+      "title3",
+      "art-62",
+      "Artículo 62. Cuantía mínima del margen de solvencia en "
     ]
   ],
   "fusionados": [
@@ -29609,6 +29687,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title2",
       "art-3",
       "Artículo 3. Requisitos esenciales."
+    ],
+    [
+      "BOE-A-2012-13647",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "funcionar": [
@@ -32283,6 +32367,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title14",
       "art-88",
       "Artículo 88. Constitución de organizaciones sindicales."
+    ],
+    [
+      "BOE-A-1978-14187",
+      "title1",
+      "articulo-quinto",
+      "Artículo quinto."
     ]
   ],
   "fundar": [
@@ -32483,6 +32573,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title52",
       "art-855",
       "Artículo 855."
+    ],
+    [
+      "BOE-A-2015-3439",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "funcionaria": [
@@ -33013,6 +33109,24 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title1",
       "art-5",
       "Artículo 5. El Pleno."
+    ],
+    [
+      "BOE-A-2003-7527",
+      "title2",
+      "art-99",
+      "Artículo 99. Situaciones protegidas."
+    ],
+    [
+      "BOE-A-2003-7527",
+      "title2",
+      "art-100",
+      "Articulo 100. Extinción, denegación, anulación y suspen"
+    ],
+    [
+      "BOE-A-2024-25207",
+      "title1",
+      "art-11",
+      "Artículo 11. Instrucción del procedimiento y comisión d"
     ]
   ],
   "funerario": [
@@ -33329,6 +33443,24 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title2",
       "art-16-quater",
       "Artículo 16 quater. Procedimiento para formalizar las c"
+    ],
+    [
+      "BOE-A-2015-9735",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-20-2007-de-11-de-jul",
+      "Artículo primero. Modificación de la Ley 20/2007, de 11"
+    ],
+    [
+      "BOE-A-2015-1161",
+      "title3",
+      "art-17",
+      "Artículo 17. Facultades del personal inspector."
+    ],
+    [
+      "BOE-A-2026-2726",
+      "title5",
+      "art-22",
+      "Artículo 22. Contenido y efectos de los reconocimientos"
     ]
   ],
   "funde": [
@@ -33963,6 +34095,30 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title20",
       "art-384",
       "Artículo 384."
+    ],
+    [
+      "BOE-A-2015-3439",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-1998-27047",
+      "title3",
+      "art-59",
+      "Artículo 59. Patrimonio propio no comprometido."
+    ],
+    [
+      "BOE-A-1998-27047",
+      "title3",
+      "art-60",
+      "Artículo 60. Patrimonio propio no comprometido de los g"
+    ],
+    [
+      "BOE-A-1998-27047",
+      "title3",
+      "art-81",
+      "Artículo 81. Causas de la revocación."
     ]
   ],
   "fundamente": [
@@ -34217,6 +34373,30 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title5",
       "art-30",
       "Artículo 30. Cuestionamiento de la competencia de organ"
+    ],
+    [
+      "BOE-A-2003-21616",
+      "title7",
+      "art-22",
+      "Artículo 22. Enajenación de la finca arrendada. Derecho"
+    ],
+    [
+      "BOE-A-2003-7527",
+      "title2",
+      "art-50",
+      "Artículo 50. Reconocimiento del derecho a las prestacio"
+    ],
+    [
+      "BOE-A-1997-11825",
+      "title3",
+      "art-10",
+      "Artículo 10. Iniciación del procedimiento."
+    ],
+    [
+      "BOE-A-1995-26716",
+      "title2",
+      "art-16",
+      "Artículo 16. Documentación y libros de reclamaciones."
     ]
   ],
   "fundacionales": [
@@ -34515,6 +34695,24 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title2",
       "art-13",
       "Artículo 13. Programas operativos resultantes de una fu"
+    ],
+    [
+      "BOE-A-2019-18425",
+      "title1",
+      "art-7",
+      "Artículo 7. Modificaciones estructurales en las que int"
+    ],
+    [
+      "BOE-A-2019-15790",
+      "title3",
+      "art-5",
+      "Artículo 5. Modificación de la Ley 9/2017, de 8 de novi"
+    ],
+    [
+      "BOE-A-1998-27047",
+      "title3",
+      "art-72",
+      "Artículo 72. Fusión de entidades aseguradoras."
     ]
   ],
   "fundados": [
@@ -35093,6 +35291,18 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title2",
       "art-16",
       "Artículo 16. Partidas que componen la base imponible."
+    ],
+    [
+      "BOE-A-2015-3439",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2019-18425",
+      "title1",
+      "art-5",
+      "Artículo 5. Registros del Banco de España."
     ]
   ],
   "funcionalidad": [
@@ -35569,6 +35779,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title2",
       "art-4",
       "Artículo 4. Modificaciones de la Ley 34/2002, de 11 de "
+    ],
+    [
+      "BOE-A-2012-13647",
+      "title1",
+      "art-5",
+      "Artículo 5. Importes máximos de financiación en la pres"
     ]
   ],
   "fundamentara": [
@@ -35899,6 +36115,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title2",
       "art-3",
       "Artículo 3. Obligaciones de información por parte de qu"
+    ],
+    [
+      "BOE-A-2015-3439",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "fundicion": [
@@ -36789,6 +37011,18 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title52",
       "art-900",
       "Artículo 900."
+    ],
+    [
+      "BOE-A-2004-4163",
+      "title4",
+      "art-12",
+      "Artículo 12. Régimen jurídico."
+    ],
+    [
+      "BOE-A-2024-25207",
+      "title1",
+      "art-12",
+      "Artículo 12. Resolución."
     ]
   ],
   "funcionaran": [
@@ -37589,6 +37823,24 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title8",
       "art-47",
       "Artículo 47. Curso de actualización para el reingreso a"
+    ],
+    [
+      "BOE-A-2003-7527",
+      "title2",
+      "art-88",
+      "Artículo 88. Requisitos de la situación de incapacidad "
+    ],
+    [
+      "BOE-A-2003-7527",
+      "title2",
+      "art-95",
+      "Artículo 95. Beneficiarios, nacimiento, duración y exti"
+    ],
+    [
+      "BOE-A-2024-25207",
+      "title1",
+      "art-11",
+      "Artículo 11. Instrucción del procedimiento y comisión d"
     ]
   ],
   "funcionarial": [
@@ -38055,6 +38307,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title52",
       "art-888",
       "Artículo 888."
+    ],
+    [
+      "BOE-A-2019-18425",
+      "title2",
+      "art-10",
+      "Artículo 10. Solicitud de ejercicio del derecho de esta"
     ]
   ],
   "funcionado": [
@@ -38413,6 +38671,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title4",
       "art-9",
       "Artículo 9. Tasas en materia de telecomunicaciones."
+    ],
+    [
+      "BOE-A-2019-6607",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "funerarias": [
@@ -38469,6 +38733,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title33",
       "art-526",
       "Artículo 526."
+    ],
+    [
+      "BOE-A-2019-2557",
+      "title2",
+      "art-7",
+      "Artículo 7. Emisión del informe de compatibilidad."
     ]
   ],
   "funcionariales": [
@@ -39789,6 +40059,18 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title2",
       "art-18",
       "Artículo 18. Oposición."
+    ],
+    [
+      "BOE-A-2013-8554",
+      "title3",
+      "art-15",
+      "Artículo 15. Finalidad, alcance y elaboración."
+    ],
+    [
+      "BOE-A-1998-27047",
+      "title3",
+      "art-76",
+      "Artículo 76. Pólizas y tarifas de primas."
     ]
   ],
   "funerarios": [
@@ -39881,6 +40163,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title12",
       "art-89",
       "Artículo 89. Garantía de acceso a bienes o servicios es"
+    ],
+    [
+      "BOE-A-1998-27047",
+      "title3",
+      "art-105-bis",
+      "Artículo 105 bis. Deber particular de información en el"
     ]
   ],
   "fuertes": [
@@ -40987,6 +41275,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title10",
       "art-124",
       "Artículo 124. Tipos de expedientes de autorización de o"
+    ],
+    [
+      "BOE-A-1991-7271",
+      "title1",
+      "art-4",
+      "Artículo 4. Del Consejo General."
     ]
   ],
   "fundadora": [
@@ -41001,6 +41295,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title6",
       "articulo-cuarenta-y-seis",
       "Artículo cuarenta y seis."
+    ],
+    [
+      "BOE-A-1991-7271",
+      "title1",
+      "art-2",
+      "Artículo 2. Misión y fines."
     ]
   ],
   "futbolisticas": [
@@ -41139,6 +41439,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title27",
       "art-327",
       "Artículo 327."
+    ],
+    [
+      "BOE-A-2015-3439",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "fusiona": [
@@ -41647,6 +41953,18 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title3",
       "art-102",
       "Artículo 102."
+    ],
+    [
+      "BOE-A-2015-3439",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2026-2726",
+      "title3",
+      "art-10",
+      "Artículo 10. Obligaciones."
     ]
   ],
   "furgones": [
@@ -42085,6 +42403,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title4",
       "art-92",
       "Artículo 92."
+    ],
+    [
+      "BOE-A-2015-3439",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "fundamentarian": [

@@ -487,6 +487,18 @@ window.BOE_SEARCH_SHARDS["iv"] = {
       "title3",
       "art-7",
       "Artículo 7. Contenido de las facturas simplificadas."
+    ],
+    [
+      "BOE-A-2020-6838",
+      "title2",
+      "art-9",
+      "Artículo 9. Prestación de cese de actividad y trabajo p"
+    ],
+    [
+      "BOE-A-2020-6838",
+      "title2",
+      "art-10",
+      "Artículo 10. Prestación extraordinaria de cese de activ"
     ]
   ],
   "ive": [

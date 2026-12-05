@@ -129,6 +129,12 @@ window.BOE_SEARCH_SHARDS["cc"] = {
       "title8",
       "art-96",
       "Artículo 96. Centro de Operaciones de Ciberseguridad de"
+    ],
+    [
+      "BOE-A-2019-15790",
+      "title5",
+      "art-7",
+      "Artículo 7. Modificación del Real Decreto-ley 12/2018, "
     ]
   ],
   "ccsc": [
@@ -157,6 +163,12 @@ window.BOE_SEARCH_SHARDS["cc"] = {
       "title7",
       "art-125",
       "Artículo 125. Liquidación definitiva de los recursos de"
+    ],
+    [
+      "BOE-A-2025-1560",
+      "title2",
+      "art-28",
+      "Artículo 28. Aspectos financieros."
     ]
   ],
   "cceguci": [
@@ -179,6 +191,14 @@ window.BOE_SEARCH_SHARDS["cc"] = {
       "title6",
       "art-88",
       "Artículo 88. Tasas de la Propiedad Industrial: Patentes"
+    ]
+  ],
+  "ccc": [
+    [
+      "BOE-A-2024-25207",
+      "title1",
+      "art-4",
+      "Artículo 4. Requisitos de las entidades beneficiarias."
     ]
   ]
 };

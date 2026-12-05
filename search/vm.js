@@ -13,6 +13,12 @@ window.BOE_SEARCH_SHARDS["vm"] = {
       "title1",
       "art-10",
       "Artículo 10. Ordenación e instrucción y actividades de "
+    ],
+    [
+      "BOE-A-2015-14283",
+      "title2",
+      "art-10",
+      "Artículo 10. Verificación y justificación de las condic"
     ]
   ],
   "vmx": [
@@ -29,6 +35,12 @@ window.BOE_SEARCH_SHARDS["vm"] = {
       "title7",
       "art-35",
       "Artículo 35. Autorización de vuelos a niveles inferiore"
+    ],
+    [
+      "BOE-A-2022-16402",
+      "title2",
+      "art-4",
+      "Artículo 4. Operación de ultraligeros."
     ]
   ]
 };

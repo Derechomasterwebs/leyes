@@ -115,6 +115,12 @@ window.BOE_SEARCH_SHARDS["nc"] = {
       "title18",
       "art-25-2",
       "Artículo 25. Vertidos procedentes de industrias y de zo"
+    ],
+    [
+      "BOE-A-2008-821",
+      "title3",
+      "art-27",
+      "Artículo 27. Nota media."
     ]
   ],
   "nc22": [
@@ -145,6 +151,14 @@ window.BOE_SEARCH_SHARDS["nc"] = {
       "title3",
       "art-8",
       "Artículo 8. Modificación de la Ley 12/2012, de 26 de di"
+    ]
+  ],
+  "nct": [
+    [
+      "BOE-A-2008-821",
+      "title3",
+      "art-27",
+      "Artículo 27. Nota media."
     ]
   ]
 };

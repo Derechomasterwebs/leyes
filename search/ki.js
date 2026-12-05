@@ -513,6 +513,18 @@ window.BOE_SEARCH_SHARDS["ki"] = {
       "title1",
       "articulo-segundo-modificacion-del-reglamento-general-de-vehi",
       "Artículo segundo. Modificación del Reglamento General d"
+    ],
+    [
+      "BOE-A-2022-16402",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-1960-10905",
+      "title13",
+      "articulo-ciento-diecinueve",
+      "Artículo ciento diecinueve."
     ]
   ],
   "kilovatio": [
@@ -967,6 +979,12 @@ window.BOE_SEARCH_SHARDS["ki"] = {
       "title7",
       "art-104",
       "Artículo 104. Subvenciones a las Entidades locales por "
+    ],
+    [
+      "BOE-A-1990-2613",
+      "title2",
+      "art-3",
+      "Artículo 3."
     ]
   ],
   "kilogramo": [
@@ -1101,6 +1119,18 @@ window.BOE_SEARCH_SHARDS["ki"] = {
       "title5",
       "art-57",
       "Artículo 57. Límites de la indemnización."
+    ],
+    [
+      "BOE-A-1960-10905",
+      "title13",
+      "articulo-ciento-dieciocho",
+      "Artículo ciento dieciocho."
+    ],
+    [
+      "BOE-A-1960-10905",
+      "title13",
+      "articulo-ciento-diecinueve",
+      "Artículo ciento diecinueve."
     ]
   ],
   "kioto": [
@@ -1465,6 +1495,12 @@ window.BOE_SEARCH_SHARDS["ki"] = {
       "title1",
       "art-3",
       "Artículo 3. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2019-6607",
+      "title2",
+      "art-15",
+      "Artículo 15. Información y mantenimiento de los registr"
     ]
   ],
   "kilocaloria": [

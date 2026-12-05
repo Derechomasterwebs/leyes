@@ -4943,6 +4943,36 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title32",
       "art-694",
       "Artículo 694."
+    ],
+    [
+      "BOE-A-2003-7527",
+      "title2",
+      "art-99",
+      "Artículo 99. Situaciones protegidas."
+    ],
+    [
+      "BOE-A-2026-3215",
+      "title8",
+      "art-20",
+      "Artículo 20. Procedimiento de alteración de la oferta d"
+    ],
+    [
+      "BOE-A-2026-2726",
+      "title3",
+      "art-8",
+      "Artículo 8. Consideraciones generales de la incapacidad"
+    ],
+    [
+      "BOE-A-2026-2726",
+      "title3",
+      "art-10",
+      "Artículo 10. Obligaciones."
+    ],
+    [
+      "BOE-A-2019-18425",
+      "title2",
+      "art-11",
+      "Artículo 11. Creación o adquisición de participaciones "
     ]
   ],
   "necesario": [
@@ -10881,6 +10911,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title20",
       "art-462",
       "Artículo 462."
+    ],
+    [
+      "BOE-A-2013-8554",
+      "title5",
+      "art-23",
+      "Artículo 23. Infracciones en materia de contratación al"
     ]
   ],
   "negra": [
@@ -11589,6 +11625,36 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title3",
       "art-25",
       "Artículo 25. Personal laboral del sector público estata"
+    ],
+    [
+      "BOE-A-2019-2979",
+      "title4",
+      "art-23",
+      "Artículo 23. Negociaciones contractuales por parte de l"
+    ],
+    [
+      "BOE-A-2019-2979",
+      "title4",
+      "art-25",
+      "Artículo 25. Limitaciones a las negociaciones contractu"
+    ],
+    [
+      "BOE-A-2019-2979",
+      "title7",
+      "art-36",
+      "Artículo 36. Obligación de conservación de documentos."
+    ],
+    [
+      "BOE-A-2013-8554",
+      "title2",
+      "art-9-bis",
+      "Artículo 9 bis. Negociación comercial."
+    ],
+    [
+      "BOE-A-1995-26716",
+      "title4",
+      "art-96",
+      "Artículo 96. Efectos en las relaciones laborales de las"
     ]
   ],
   "necrofaga": [
@@ -11925,6 +11991,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title23",
       "art-548",
       "Artículo 548."
+    ],
+    [
+      "BOE-A-2025-1560",
+      "title2",
+      "art-8",
+      "Artículo 8. Gestión de las ayudas."
     ]
   ],
   "negociados": [
@@ -12575,6 +12647,54 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title22",
       "art-282-bis",
       "Artículo 282 bis."
+    ],
+    [
+      "BOE-A-1991-14392",
+      "title3",
+      "art-5",
+      "Artículo 5. Sujeto pasivo."
+    ],
+    [
+      "BOE-A-1991-14392",
+      "title4",
+      "art-13",
+      "Artículo 13. Valores representativos de la cesión a ter"
+    ],
+    [
+      "BOE-A-1991-14392",
+      "title4",
+      "art-15",
+      "Artículo 15. Valores representativos de la participació"
+    ],
+    [
+      "BOE-A-2019-2979",
+      "title2",
+      "art-4",
+      "Artículo 4. Requisitos mínimos de la oferta de contrato"
+    ],
+    [
+      "BOE-A-2019-2979",
+      "title2",
+      "art-5",
+      "Artículo 5. Requisitos del contrato."
+    ],
+    [
+      "BOE-A-1998-27047",
+      "title3",
+      "art-50",
+      "Artículo 50. Bienes y derechos aptos para la inversión "
+    ],
+    [
+      "BOE-A-1998-27047",
+      "title3",
+      "art-52",
+      "Artículo 52. Valoración de las inversiones de las provi"
+    ],
+    [
+      "BOE-A-1998-27047",
+      "title3",
+      "art-53",
+      "Artículo 53. Límites de diversificación y dispersión."
     ]
   ],
   "negociadora": [
@@ -15087,6 +15207,18 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title1",
       "art-2",
       "Artículo 2. Revalorización de las pensiones y de otras "
+    ],
+    [
+      "BOE-A-1997-11825",
+      "title7",
+      "art-29",
+      "Artículo 29. Funciones del Pleno y convocatoria."
+    ],
+    [
+      "BOE-A-1998-27047",
+      "title3",
+      "art-51",
+      "Artículo 51. Titularidad y situación de las inversiones"
     ]
   ],
   "negociar": [
@@ -15677,6 +15809,18 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title1",
       "articulo-primero-modificacion-del-plan-general-de-contabilid",
       "Artículo primero. Modificación del Plan General de Cont"
+    ],
+    [
+      "BOE-A-2019-2979",
+      "title4",
+      "art-23",
+      "Artículo 23. Negociaciones contractuales por parte de l"
+    ],
+    [
+      "BOE-A-2019-2979",
+      "title4",
+      "art-24",
+      "Artículo 24. El mandato de negociación."
     ]
   ],
   "neonato": [
@@ -18683,6 +18827,24 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title8",
       "art-161",
       "Artículo 161."
+    ],
+    [
+      "BOE-A-2003-7527",
+      "title2",
+      "art-146",
+      "Artículo 146. Tesorería"
+    ],
+    [
+      "BOE-A-2019-2979",
+      "title4",
+      "art-23",
+      "Artículo 23. Negociaciones contractuales por parte de l"
+    ],
+    [
+      "BOE-A-2019-2979",
+      "title4",
+      "art-24",
+      "Artículo 24. El mandato de negociación."
     ]
   ],
   "negociaran": [
@@ -18775,6 +18937,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title6",
       "art-206",
       "Artículo 206. Órganos de negociación."
+    ],
+    [
+      "BOE-A-2013-8554",
+      "title2",
+      "art-9-bis",
+      "Artículo 9 bis. Negociación comercial."
     ]
   ],
   "negociador": [
@@ -18983,6 +19151,18 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title6",
       "art-89",
       "Artículo 89."
+    ],
+    [
+      "BOE-A-2019-16636",
+      "title1",
+      "art-5",
+      "Artículo 5. Establecimientos de piensos sometidos a aut"
+    ],
+    [
+      "BOE-A-2019-16636",
+      "title1",
+      "art-6",
+      "Artículo 6. Establecimientos de piensos sometidos a com"
     ]
   ],
   "negociadores": [
@@ -19567,6 +19747,18 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title36",
       "art-613",
       "Artículo 613."
+    ],
+    [
+      "BOE-A-2015-3439",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2013-8554",
+      "title3",
+      "art-16",
+      "Artículo 16. Contenido."
     ]
   ],
   "negocian": [
@@ -19997,6 +20189,36 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title5",
       "art-61",
       "Artículo 61. Excepciones a la obligación de retener y d"
+    ],
+    [
+      "BOE-A-1991-14392",
+      "title4",
+      "art-13",
+      "Artículo 13. Valores representativos de la cesión a ter"
+    ],
+    [
+      "BOE-A-1991-14392",
+      "title4",
+      "art-15",
+      "Artículo 15. Valores representativos de la participació"
+    ],
+    [
+      "BOE-A-1998-27047",
+      "title3",
+      "art-50",
+      "Artículo 50. Bienes y derechos aptos para la inversión "
+    ],
+    [
+      "BOE-A-1998-27047",
+      "title3",
+      "art-53",
+      "Artículo 53. Límites de diversificación y dispersión."
+    ],
+    [
+      "BOE-A-1996-754",
+      "title3",
+      "art-12",
+      "Artículo 12. Régimen jurídico y patrimonio."
     ]
   ],
   "neta": [
@@ -20563,6 +20785,30 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title5",
       "art-50",
       "Artículo 50. Deuda Pública."
+    ],
+    [
+      "BOE-A-2020-6838",
+      "title3",
+      "art-15",
+      "Artículo 15. Agente gestor de la cobertura de riesgos p"
+    ],
+    [
+      "BOE-A-1998-27047",
+      "title3",
+      "art-53",
+      "Artículo 53. Límites de diversificación y dispersión."
+    ],
+    [
+      "BOE-A-1998-27047",
+      "title3",
+      "art-59",
+      "Artículo 59. Patrimonio propio no comprometido."
+    ],
+    [
+      "BOE-A-1998-27047",
+      "title3",
+      "art-61",
+      "Artículo 61. Cuantía mínima del margen de solvencia en "
     ]
   ],
   "necesiten": [
@@ -21015,6 +21261,18 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title4",
       "art-20",
       "Artículo 20. Acceso a los bienes y servicios a disposic"
+    ],
+    [
+      "BOE-A-1991-7271",
+      "title1",
+      "art-4",
+      "Artículo 4. Del Consejo General."
+    ],
+    [
+      "BOE-A-2004-4163",
+      "title9",
+      "art-64",
+      "Artículo 64. Exención."
     ]
   ],
   "netos": [
@@ -21665,6 +21923,78 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title1",
       "art-3",
       "Artículo 3. Actualización del tope máximo y mínimo de l"
+    ],
+    [
+      "BOE-A-1990-9664",
+      "title4",
+      "art-93",
+      "Art. 93."
+    ],
+    [
+      "BOE-A-1990-9664",
+      "title4",
+      "art-96",
+      "Art. 96."
+    ],
+    [
+      "BOE-A-1991-14392",
+      "title3",
+      "art-5",
+      "Artículo 5. Sujeto pasivo."
+    ],
+    [
+      "BOE-A-2022-15764",
+      "title1",
+      "art-2",
+      "Artículo 2. Personas beneficiarias."
+    ],
+    [
+      "BOE-A-2020-6838",
+      "title2",
+      "art-9",
+      "Artículo 9. Prestación de cese de actividad y trabajo p"
+    ],
+    [
+      "BOE-A-2025-1560",
+      "title4",
+      "art-79",
+      "Artículo 79. Medidas extraordinarias de Seguridad Socia"
+    ],
+    [
+      "BOE-A-2019-18425",
+      "title4",
+      "art-20",
+      "Artículo 20. Aplicación de resultados en caso de incump"
+    ],
+    [
+      "BOE-A-2008-821",
+      "title2",
+      "art-17",
+      "Artículo 17. Patrimonio familiar."
+    ],
+    [
+      "BOE-A-1998-27047",
+      "title3",
+      "art-39",
+      "Artículo 39. Provisión de prestaciones."
+    ],
+    [
+      "BOE-A-1998-27047",
+      "title3",
+      "art-50",
+      "Artículo 50. Bienes y derechos aptos para la inversión "
+    ],
+    [
+      "BOE-A-1998-27047",
+      "title3",
+      "art-52",
+      "Artículo 52. Valoración de las inversiones de las provi"
+    ],
+    [
+      "BOE-A-1998-27047",
+      "title3",
+      "art-62",
+      "Artículo 62. Cuantía mínima del margen de solvencia en "
     ]
   ],
   "negativos": [
@@ -22429,6 +22759,42 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title4",
       "art-9",
       "Artículo 9. Cálculo de la renta familiar."
+    ],
+    [
+      "BOE-A-1990-9664",
+      "title3",
+      "art-51",
+      "Art. 51."
+    ],
+    [
+      "BOE-A-2008-821",
+      "title2",
+      "art-15",
+      "Artículo 15. Renta familiar."
+    ],
+    [
+      "BOE-A-1998-27047",
+      "title3",
+      "art-11",
+      "Artículo 11. Normas aplicables."
+    ],
+    [
+      "BOE-A-1998-27047",
+      "title3",
+      "art-59",
+      "Artículo 59. Patrimonio propio no comprometido."
+    ],
+    [
+      "BOE-A-1998-27047",
+      "title3",
+      "art-60",
+      "Artículo 60. Patrimonio propio no comprometido de los g"
+    ],
+    [
+      "BOE-A-1995-26716",
+      "title3",
+      "art-73",
+      "Artículo 73. Contabilidad, resultados y reservas."
     ]
   ],
   "necesitadas": [
@@ -22605,6 +22971,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title32",
       "art-681",
       "Artículo 681."
+    ],
+    [
+      "BOE-A-2015-3439",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "negase": [
@@ -23429,6 +23801,24 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title4",
       "art-25",
       "Artículo 25. Nombramiento y cese de las personas titula"
+    ],
+    [
+      "BOE-A-2023-4513",
+      "title7",
+      "art-36",
+      "Artículo 36. Prohibición de represalias."
+    ],
+    [
+      "BOE-A-1998-27047",
+      "title3",
+      "art-60",
+      "Artículo 60. Patrimonio propio no comprometido de los g"
+    ],
+    [
+      "BOE-A-1996-754",
+      "title3",
+      "art-14",
+      "Artículo 14. Régimen contable, presupuestario y fiscal."
     ]
   ],
   "negare": [
@@ -23575,6 +23965,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title3",
       "art-101",
       "Artículo 101."
+    ],
+    [
+      "BOE-A-1998-27047",
+      "title3",
+      "art-116",
+      "Artículo 116. Diligencias."
     ]
   ],
   "negocial": [
@@ -23801,6 +24197,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title4",
       "art-24",
       "Artículo 24. Arrendamientos."
+    ],
+    [
+      "BOE-A-1960-10905",
+      "title6",
+      "articulo-treinta-y-cinco",
+      "Artículo treinta y cinco."
     ]
   ],
   "negar": [
@@ -23947,6 +24349,18 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title3",
       "art-14",
       "Artículo 14. Infracciones."
+    ],
+    [
+      "BOE-A-2013-8554",
+      "title5",
+      "art-23",
+      "Artículo 23. Infracciones en materia de contratación al"
+    ],
+    [
+      "BOE-A-1998-27047",
+      "title3",
+      "art-115",
+      "Artículo 115. Excusa, negativa o resistencia a la actua"
     ]
   ],
   "negociable": [
@@ -24125,6 +24539,18 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title20",
       "art-174",
       "Artículo 174. Tarifas."
+    ],
+    [
+      "BOE-A-1991-14392",
+      "title4",
+      "art-15",
+      "Artículo 15. Valores representativos de la participació"
+    ],
+    [
+      "BOE-A-1998-27047",
+      "title3",
+      "art-53",
+      "Artículo 53. Límites de diversificación y dispersión."
     ]
   ],
   "neutralizacion": [
@@ -24181,6 +24607,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title22",
       "art-270",
       "Artículo 270."
+    ],
+    [
+      "BOE-A-2015-3439",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "nes": [
@@ -24415,6 +24847,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title4",
       "art-137",
       "Artículo 137."
+    ],
+    [
+      "BOE-A-2015-14283",
+      "title3",
+      "art-12",
+      "Artículo 12. Ayuda a la paralización temporal de la act"
     ]
   ],
   "negros": [
@@ -25391,6 +25829,42 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title5",
       "art-50",
       "Artículo 50. Deuda Pública."
+    ],
+    [
+      "BOE-A-1998-27047",
+      "title3",
+      "art-31",
+      "Artículo 31. Provisión de riesgos en curso."
+    ],
+    [
+      "BOE-A-1998-27047",
+      "title3",
+      "art-45",
+      "Artículo 45. Reserva de estabilización."
+    ],
+    [
+      "BOE-A-1998-27047",
+      "title3",
+      "art-49",
+      "Artículo 49. Provisiones técnicas a cubrir."
+    ],
+    [
+      "BOE-A-1998-27047",
+      "title3",
+      "art-58",
+      "Artículo 58. Obligación de disponer del margen de solve"
+    ],
+    [
+      "BOE-A-1998-27047",
+      "title3",
+      "art-59",
+      "Artículo 59. Patrimonio propio no comprometido."
+    ],
+    [
+      "BOE-A-1998-27047",
+      "title3",
+      "art-61",
+      "Artículo 61. Cuantía mínima del margen de solvencia en "
     ]
   ],
   "necesitase": [
@@ -26483,6 +26957,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title36",
       "art-777",
       "Artículo 777."
+    ],
+    [
+      "BOE-A-2015-3439",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "nerja": [
@@ -26595,6 +27075,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title20",
       "art-346",
       "Artículo 346."
+    ],
+    [
+      "BOE-A-2015-3439",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "nerales": [
@@ -26705,6 +27191,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title22",
       "art-234",
       "Artículo 234."
+    ],
+    [
+      "BOE-A-2015-3439",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "necesitasen": [
@@ -26721,6 +27213,22 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title20",
       "art-482",
       "Artículo 482."
+    ]
+  ],
+  "neteo": [
+    [
+      "BOE-A-2018-16903",
+      "title2",
+      "art-6",
+      "Artículo 6. Comunicación de la relación de equipos, apa"
+    ]
+  ],
+  "negras": [
+    [
+      "BOE-A-2023-4513",
+      "title7",
+      "art-36",
+      "Artículo 36. Prohibición de represalias."
     ]
   ]
 };

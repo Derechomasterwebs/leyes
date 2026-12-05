@@ -3749,6 +3749,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title2",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2018-13593",
+      "title1",
+      "art-1",
+      "Artículo 1. Estrategia Nacional contra la Pobreza Energ"
     ]
   ],
   "fermentacion": [
@@ -9771,6 +9777,42 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title1",
       "art-2-ter",
       "Artículo 2 ter. Eficacia ejecutiva de la factura electr"
+    ],
+    [
+      "BOE-A-2003-21616",
+      "title4",
+      "art-12",
+      "Artículo 12. Tiempo de duración."
+    ],
+    [
+      "BOE-A-2003-21616",
+      "title7",
+      "art-23",
+      "Artículo 23. Cesión y subarriendo."
+    ],
+    [
+      "BOE-A-2025-1560",
+      "title4",
+      "art-80",
+      "Artículo 80. Exenciones en la cotización aplicables en "
+    ],
+    [
+      "BOE-A-2015-14283",
+      "title2",
+      "art-10",
+      "Artículo 10. Verificación y justificación de las condic"
+    ],
+    [
+      "BOE-A-1998-27047",
+      "title3",
+      "art-11",
+      "Artículo 11. Normas aplicables."
+    ],
+    [
+      "BOE-A-1995-26716",
+      "title3",
+      "art-62",
+      "Artículo 62. Convenio de asociación."
     ]
   ],
   "ferias": [
@@ -10915,6 +10957,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title6",
       "art-77",
       "Artículo 77. Cuantificación de la tasa por reserva del "
+    ],
+    [
+      "BOE-A-2018-13593",
+      "title3",
+      "art-21",
+      "Artículo 21. Modificación de la Ley 24/2013, de 26 de d"
     ]
   ],
   "fedatarios": [
@@ -11073,6 +11121,18 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title3",
       "art-21",
       "Artículo 21. Titulación."
+    ],
+    [
+      "BOE-A-2004-4163",
+      "title6",
+      "art-36",
+      "Artículo 36. Deber de colaboración."
+    ],
+    [
+      "BOE-A-1996-754",
+      "title3",
+      "art-14",
+      "Artículo 14. Régimen contable, presupuestario y fiscal."
     ]
   ],
   "ferial": [
@@ -11877,6 +11937,24 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title4",
       "art-19",
       "Artículo 19. Funciones del Consejo."
+    ],
+    [
+      "BOE-A-2025-1560",
+      "title2",
+      "art-20",
+      "Artículo 20. Reducción del precio de abonos y títulos m"
+    ],
+    [
+      "BOE-A-2025-1560",
+      "title2",
+      "art-60",
+      "Artículo 60. Criterios objetivos para la determinación "
+    ],
+    [
+      "BOE-A-2025-1560",
+      "title2",
+      "art-61",
+      "Artículo 61. Determinación de los ingresos procedentes "
     ]
   ],
   "ferrocarril": [
@@ -13555,6 +13633,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title3",
       "art-45",
       "Artículo 45. Agroecología: Ecorrégimen de espacios de b"
+    ],
+    [
+      "BOE-A-2013-8554",
+      "title2",
+      "art-9",
+      "Artículo 9. Condiciones contractuales."
     ]
   ],
   "fermentada": [
@@ -14105,6 +14189,24 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title3",
       "art-14",
       "Artículo 14."
+    ],
+    [
+      "BOE-A-2003-7527",
+      "title2",
+      "art-99",
+      "Artículo 99. Situaciones protegidas."
+    ],
+    [
+      "BOE-A-2003-7527",
+      "title2",
+      "art-134",
+      "Artículo 134. Ayuda de sepelio."
+    ],
+    [
+      "BOE-A-2026-2726",
+      "title3",
+      "art-8",
+      "Artículo 8. Consideraciones generales de la incapacidad"
     ]
   ],
   "felicitaciones": [
@@ -14557,6 +14659,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title29",
       "art-362-quinquies",
       "Artículo 362 quinquies."
+    ],
+    [
+      "BOE-A-2015-3439",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "federatario": [
@@ -15015,6 +15123,18 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title7",
       "art-177",
       "Artículo 177."
+    ],
+    [
+      "BOE-A-2015-14283",
+      "title3",
+      "art-14",
+      "Artículo 14. Requisitos sobre la paralización de la act"
+    ],
+    [
+      "BOE-A-1995-26716",
+      "title3",
+      "art-80",
+      "Artículo 80. Contenido de la gestión."
     ]
   ],
   "ferreas": [
@@ -15247,6 +15367,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title35",
       "art-770",
       "Artículo 770."
+    ],
+    [
+      "BOE-A-2015-3439",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "fecales": [
@@ -16243,6 +16369,48 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title1",
       "articulo-cuarto-modificacion-del-real-decreto-1363-2018-de-2",
       "Artículo cuarto. Modificación del Real Decreto 1363/201"
+    ],
+    [
+      "BOE-A-2024-25207",
+      "title1",
+      "art-9",
+      "Artículo 9. Presentación de solicitudes de ayuda."
+    ],
+    [
+      "BOE-A-2024-25207",
+      "title1",
+      "art-11",
+      "Artículo 11. Instrucción del procedimiento y comisión d"
+    ],
+    [
+      "BOE-A-2024-25207",
+      "title1",
+      "art-12",
+      "Artículo 12. Resolución."
+    ],
+    [
+      "BOE-A-2024-25207",
+      "title1",
+      "art-13",
+      "Artículo 13. Modificación de los proyectos de inversión"
+    ],
+    [
+      "BOE-A-2024-25207",
+      "title1",
+      "art-15",
+      "Artículo 15. Solicitudes de pago y documentación a pres"
+    ],
+    [
+      "BOE-A-2024-25207",
+      "title1",
+      "art-16",
+      "Artículo 16. Financiación."
+    ],
+    [
+      "BOE-A-2024-25207",
+      "title1",
+      "art-17",
+      "Artículo 17. Pagos."
     ]
   ],
   "fempa": [
@@ -16649,6 +16817,42 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title3",
       "art-15",
       "Artículo 15. Autorización de nuevas explotaciones, ampl"
+    ],
+    [
+      "BOE-A-2024-25207",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2024-25207",
+      "title1",
+      "art-10",
+      "Artículo 10. Documentación que acompaña a la solicitud."
+    ],
+    [
+      "BOE-A-2024-25207",
+      "title1",
+      "art-12",
+      "Artículo 12. Resolución."
+    ],
+    [
+      "BOE-A-2024-25207",
+      "title1",
+      "art-14",
+      "Artículo 14. Obligaciones de la entidad beneficiaria."
+    ],
+    [
+      "BOE-A-2024-25207",
+      "title1",
+      "art-16",
+      "Artículo 16. Financiación."
+    ],
+    [
+      "BOE-A-2024-25207",
+      "title1",
+      "art-22",
+      "Artículo 22. Publicidad."
     ]
   ],
   "feaga": [
@@ -16873,6 +17077,18 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title1",
       "articulo-cuarto-modificacion-del-real-decreto-1363-2018-de-2",
       "Artículo cuarto. Modificación del Real Decreto 1363/201"
+    ],
+    [
+      "BOE-A-2024-25207",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2024-25207",
+      "title1",
+      "art-12",
+      "Artículo 12. Resolución."
     ]
   ],
   "fep": [
@@ -17029,6 +17245,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title2",
       "art-22",
       "Artículo 22. Cheque."
+    ],
+    [
+      "BOE-A-2018-16903",
+      "title1",
+      "art-2",
+      "Artículo 2. Publicaciones asimiladas a libro."
     ]
   ],
   "fechar": [
@@ -17235,6 +17457,18 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title1",
       "art-6",
       "Artículo 6. El Pleno."
+    ],
+    [
+      "BOE-A-2015-14283",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2015-14283",
+      "title1",
+      "art-2",
+      "Artículo 2. Causas de inadmisibilidad de solicitudes."
     ]
   ],
   "fecyt": [
@@ -17713,6 +17947,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title4",
       "art-35",
       "Artículo 35. Procedimiento de concesión de las ayudas."
+    ],
+    [
+      "BOE-A-1998-27047",
+      "title3",
+      "art-107",
+      "Artículo 107. Constancia de la recepción de la informac"
     ]
   ],
   "fermentados": [
@@ -18389,6 +18629,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2015-14283",
+      "title3",
+      "art-14",
+      "Artículo 14. Requisitos sobre la paralización de la act"
     ]
   ],
   "festejo": [
@@ -18419,6 +18665,14 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title13",
       "art-160",
       "Artículo 160."
+    ]
+  ],
+  "ferrocarrils": [
+    [
+      "BOE-A-2025-1560",
+      "title2",
+      "art-61",
+      "Artículo 61. Determinación de los ingresos procedentes "
     ]
   ]
 };

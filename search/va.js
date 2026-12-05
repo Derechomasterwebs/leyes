@@ -11625,6 +11625,78 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title7",
       "art-127-bis",
       "Artículo 127 bis."
+    ],
+    [
+      "BOE-A-1991-14392",
+      "title4",
+      "art-10",
+      "Artículo 10. Bienes Inmuebles."
+    ],
+    [
+      "BOE-A-1991-14392",
+      "title4",
+      "art-11",
+      "Artículo 11. Actividades Empresariales y Profesionales."
+    ],
+    [
+      "BOE-A-1991-14392",
+      "title4",
+      "art-14",
+      "Artículo 14. Demás valores representativos de la cesión"
+    ],
+    [
+      "BOE-A-1991-14392",
+      "title4",
+      "art-20",
+      "Artículo 20. Derechos reales."
+    ],
+    [
+      "BOE-A-1991-14392",
+      "title4",
+      "art-21",
+      "Artículo 21. Concesiones administrativas."
+    ],
+    [
+      "BOE-A-1991-14392",
+      "title4",
+      "art-23",
+      "Artículo 23. Opciones contractuales."
+    ],
+    [
+      "BOE-A-1991-14392",
+      "title4",
+      "art-24",
+      "Artículo 24. Demás bienes y derechos de contenido econó"
+    ],
+    [
+      "BOE-A-1991-14392",
+      "title4",
+      "art-25",
+      "Artículo 25. Valoración de las deudas."
+    ],
+    [
+      "BOE-A-2004-4163",
+      "title4",
+      "art-30",
+      "Artículo 30. Procedimiento simplificado de valoración c"
+    ],
+    [
+      "BOE-A-2015-3439",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-1998-27047",
+      "title3",
+      "art-52",
+      "Artículo 52. Valoración de las inversiones de las provi"
+    ],
+    [
+      "BOE-A-2012-13647",
+      "title1",
+      "art-5",
+      "Artículo 5. Importes máximos de financiación en la pres"
     ]
   ],
   "validados": [
@@ -11795,6 +11867,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title3",
       "art-10",
       "Artículo 10. Autenticidad e integridad de la factura el"
+    ],
+    [
+      "BOE-A-2025-1560",
+      "title2",
+      "art-19",
+      "Artículo 19. Liquidación a los concesionarios de servic"
     ]
   ],
   "vayan": [
@@ -13293,6 +13371,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "art-6",
       "Artículo 6. Resultado de las actuaciones de control."
+    ],
+    [
+      "BOE-A-2020-15394",
+      "title3",
+      "art-6",
+      "Artículo 6. Principios de la enseñanza de formación."
     ]
   ],
   "validada": [
@@ -13463,6 +13547,18 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title4",
       "art-12",
       "Artículo 12. Procedimiento de remisión de documentación"
+    ],
+    [
+      "BOE-A-2004-4163",
+      "title4",
+      "art-18",
+      "Artículo 18. Procedimientos de subsanación de discrepan"
+    ],
+    [
+      "BOE-A-2026-3215",
+      "title3",
+      "art-7",
+      "Artículo 7. Proceso de evaluación e informe técnico."
     ]
   ],
   "valorada": [
@@ -13777,6 +13873,18 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "art-3",
       "Artículo 3. Ofertas públicas de contratación electrónic"
+    ],
+    [
+      "BOE-A-2015-3439",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2019-6607",
+      "title3",
+      "art-28",
+      "Artículo 28. Personas beneficiarias."
     ]
   ],
   "validaciones": [
@@ -13907,6 +14015,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title4",
       "art-31",
       "Artículo 31. Uso de dispositivos pirotécnicos en aconte"
+    ],
+    [
+      "BOE-A-2003-21616",
+      "title6",
+      "art-20",
+      "Artículo 20. Obras y mejoras a cargo del arrendatario."
     ]
   ],
   "valores": [
@@ -16567,6 +16681,42 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title2",
       "art-19",
       "Artículo 19. Examen técnico."
+    ],
+    [
+      "BOE-A-2025-1560",
+      "title2",
+      "art-20",
+      "Artículo 20. Reducción del precio de abonos y títulos m"
+    ],
+    [
+      "BOE-A-2025-1560",
+      "title2",
+      "art-63",
+      "Artículo 63. Régimen transitorio."
+    ],
+    [
+      "BOE-A-2019-2979",
+      "title2",
+      "art-7",
+      "Artículo 7. Modificaciones de los contratos suscritos."
+    ],
+    [
+      "BOE-A-2024-25207",
+      "title1",
+      "art-10",
+      "Artículo 10. Documentación que acompaña a la solicitud."
+    ],
+    [
+      "BOE-A-2019-15790",
+      "title2",
+      "art-3",
+      "Artículo 3. Modificación de la Ley 39/2015, de 1 de oct"
+    ],
+    [
+      "BOE-A-1998-27047",
+      "title3",
+      "art-90",
+      "Artículo 90. Intervención administrativa de las entidad"
     ]
   ],
   "valorizarlas": [
@@ -17797,6 +17947,24 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title32",
       "art-681",
       "Artículo 681."
+    ],
+    [
+      "BOE-A-2015-3439",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2019-11398",
+      "title5",
+      "art-43",
+      "Artículo 43. Condiciones y efectos de las comisiones de"
+    ],
+    [
+      "BOE-A-2014-1331",
+      "title2",
+      "art-6",
+      "Artículo 6. Asistencia sanitaria prestada en España a p"
     ]
   ],
   "variables": [
@@ -20191,6 +20359,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "art-8",
       "Artículo 8. Requisitos aplicables a los sitios web de l"
+    ],
+    [
+      "BOE-A-2015-9735",
+      "title1",
+      "articulo-segundo-modificacion-del-texto-refundido-de-la-ley-",
+      "Artículo segundo. Modificación del texto refundido de l"
     ]
   ],
   "vacantes": [
@@ -22309,6 +22483,54 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title3",
       "art-29",
       "Artículo 29. Retribuciones del personal de las Fuerzas "
+    ],
+    [
+      "BOE-A-1980-21166",
+      "title2",
+      "art-13",
+      "Artículo 13."
+    ],
+    [
+      "BOE-A-2003-21616",
+      "title1",
+      "art-7",
+      "Artículo 7. Inaplicación de la ley."
+    ],
+    [
+      "BOE-A-1991-14392",
+      "title4",
+      "art-16",
+      "Artículo 16. Demás valores representativos de la partic"
+    ],
+    [
+      "BOE-A-2014-1331",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2024-25207",
+      "title1",
+      "art-11",
+      "Artículo 11. Instrucción del procedimiento y comisión d"
+    ],
+    [
+      "BOE-A-2026-2726",
+      "title5",
+      "art-17",
+      "Artículo 17. Inspección y control."
+    ],
+    [
+      "BOE-A-2026-2726",
+      "title5",
+      "art-22",
+      "Artículo 22. Contenido y efectos de los reconocimientos"
+    ],
+    [
+      "BOE-A-1998-27047",
+      "title3",
+      "art-52",
+      "Artículo 52. Valoración de las inversiones de las provi"
     ]
   ],
   "variable": [
@@ -23971,6 +24193,24 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "art-1",
       "Artículo 1. Naturaleza y constitución."
+    ],
+    [
+      "BOE-A-1991-14392",
+      "title4",
+      "art-16",
+      "Artículo 16. Demás valores representativos de la partic"
+    ],
+    [
+      "BOE-A-2015-3439",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2026-2726",
+      "title3",
+      "art-7",
+      "Artículo 7. Situaciones de incapacidad temporal."
     ]
   ],
   "vagones": [
@@ -25791,6 +26031,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title53",
       "art-954",
       "Artículo 954."
+    ],
+    [
+      "BOE-A-2019-11398",
+      "title6",
+      "art-48",
+      "Artículo 48. Concepto y alcance del derecho preferente."
     ]
   ],
   "valoren": [
@@ -25949,6 +26195,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title6",
       "art-72",
       "Artículo 72. Impuesto sobre Bienes Inmuebles."
+    ],
+    [
+      "BOE-A-1990-9664",
+      "title2",
+      "art-18",
+      "Art. 18."
     ]
   ],
   "variar": [
@@ -26341,6 +26593,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title7",
       "art-161",
       "Artículo 161."
+    ],
+    [
+      "BOE-A-1960-10905",
+      "title17",
+      "articulo-ciento-cuarenta-y-siete",
+      "Artículo ciento cuarenta y siete."
     ]
   ],
   "valorativas": [
@@ -26549,6 +26807,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title22",
       "art-255",
       "Artículo 255."
+    ],
+    [
+      "BOE-A-2015-3439",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "valer": [
@@ -26983,6 +27247,18 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title2",
       "art-20-bis",
       "Artículo 20 bis."
+    ],
+    [
+      "BOE-A-2018-16903",
+      "title2",
+      "art-10",
+      "Artículo 10. Procedimiento de obtención y utilización d"
+    ],
+    [
+      "BOE-A-2018-16903",
+      "title2",
+      "art-12",
+      "Artículo 12. Obligación de confidencialidad."
     ]
   ],
   "varien": [
@@ -28079,6 +28355,30 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title7",
       "art-129-bis",
       "Artículo 129 bis."
+    ],
+    [
+      "BOE-A-2015-3439",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2019-11398",
+      "title6",
+      "art-55",
+      "Artículo 55. Limitaciones para ocupar o solicitar deter"
+    ],
+    [
+      "BOE-A-2024-25207",
+      "title1",
+      "art-10",
+      "Artículo 10. Documentación que acompaña a la solicitud."
+    ],
+    [
+      "BOE-A-2008-821",
+      "title4",
+      "art-33",
+      "Artículo 33. Principios y criterios de prioridad."
     ]
   ],
   "valorados": [
@@ -28471,6 +28771,24 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title6",
       "art-72",
       "Artículo 72. Impuesto sobre Bienes Inmuebles."
+    ],
+    [
+      "BOE-A-2003-7527",
+      "title2",
+      "art-106",
+      "Artículo 106. Prestación por gran invalidez."
+    ],
+    [
+      "BOE-A-2004-4163",
+      "title4",
+      "art-30",
+      "Artículo 30. Procedimiento simplificado de valoración c"
+    ],
+    [
+      "BOE-A-1998-27047",
+      "title3",
+      "art-43",
+      "Artículo 43. Métodos estadísticos de cálculo de la prov"
     ]
   ],
   "valorizacion": [
@@ -28875,6 +29193,18 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title2",
       "art-9",
       "Artículo 9. Gestión de estiércoles en la explotación."
+    ],
+    [
+      "BOE-A-2024-25207",
+      "title1",
+      "art-3",
+      "Artículo 3. Objeto de las inversiones."
+    ],
+    [
+      "BOE-A-2024-25207",
+      "title1",
+      "art-5",
+      "Artículo 5. Requisitos de los proyectos de inversión."
     ]
   ],
   "vaciados": [
@@ -29041,6 +29371,18 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title6",
       "art-90",
       "Artículo 90. Tipo de gravamen a la Tasa de actividad."
+    ],
+    [
+      "BOE-A-2019-6607",
+      "title2",
+      "art-14",
+      "Artículo 14. Control oficial durante la producción de p"
+    ],
+    [
+      "BOE-A-2022-16402",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
     ]
   ],
   "valencia": [
@@ -29945,6 +30287,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title7",
       "art-117",
       "Artículo 117. Fondos de Compensación Interterritorial."
+    ],
+    [
+      "BOE-A-2025-1560",
+      "title1",
+      "art-3",
+      "Artículo 3. Régimen excepcional en materia de endeudami"
     ]
   ],
   "valenciano": [
@@ -30567,6 +30915,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "articulo-tercero-modificacion-de-las-normas-para-la-formulac",
       "Artículo tercero. Modificación de las Normas para la Fo"
+    ],
+    [
+      "BOE-A-1998-27047",
+      "title3",
+      "art-49",
+      "Artículo 49. Provisiones técnicas a cubrir."
     ]
   ],
   "vacacional": [
@@ -31167,6 +31521,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title2",
       "art-26",
       "Artículo 26. Gastos subvencionables."
+    ],
+    [
+      "BOE-A-2004-4163",
+      "title4",
+      "art-30",
+      "Artículo 30. Procedimiento simplificado de valoración c"
     ]
   ],
   "variara": [
@@ -32465,6 +32825,42 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title6",
       "art-62",
       "Artículo 62. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2019-6607",
+      "title2",
+      "art-8",
+      "Artículo 8. Mezcla y reventa."
+    ],
+    [
+      "BOE-A-2019-6607",
+      "title2",
+      "art-9",
+      "Artículo 9. Certificado y marcado."
+    ],
+    [
+      "BOE-A-2019-6607",
+      "title2",
+      "art-15",
+      "Artículo 15. Información y mantenimiento de los registr"
+    ],
+    [
+      "BOE-A-2019-6607",
+      "title2",
+      "art-16",
+      "Artículo 16. Mezcla y fraccionamiento."
+    ],
+    [
+      "BOE-A-2019-6607",
+      "title2",
+      "art-17",
+      "Artículo 17. Certificado y marcado."
+    ],
+    [
+      "BOE-A-2019-6607",
+      "title2",
+      "art-19",
+      "Artículo 19. Condiciones específicas."
     ]
   ],
   "vapor": [
@@ -33029,6 +33425,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title6",
       "art-93",
       "Artículo 93. Cuantía de los cánones ferroviarios."
+    ],
+    [
+      "BOE-A-2018-13593",
+      "title1",
+      "art-16",
+      "Artículo 16. Modificación del Real Decreto 1164/2001, d"
     ]
   ],
   "vallado": [
@@ -33547,6 +33949,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title27",
       "art-326",
       "Artículo 326."
+    ],
+    [
+      "BOE-A-2015-3439",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "variedad": [
@@ -34197,6 +34605,66 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title6",
       "art-62",
       "Artículo 62. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2015-3439",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2019-6607",
+      "title2",
+      "art-4",
+      "Artículo 4. Documentación para certificación."
+    ],
+    [
+      "BOE-A-2019-6607",
+      "title2",
+      "art-8",
+      "Artículo 8. Mezcla y reventa."
+    ],
+    [
+      "BOE-A-2019-6607",
+      "title2",
+      "art-9",
+      "Artículo 9. Certificado y marcado."
+    ],
+    [
+      "BOE-A-2019-6607",
+      "title2",
+      "art-10",
+      "Artículo 10. Lúpulo procedente de especies experimental"
+    ],
+    [
+      "BOE-A-2019-6607",
+      "title2",
+      "art-15",
+      "Artículo 15. Información y mantenimiento de los registr"
+    ],
+    [
+      "BOE-A-2019-6607",
+      "title2",
+      "art-16",
+      "Artículo 16. Mezcla y fraccionamiento."
+    ],
+    [
+      "BOE-A-2019-6607",
+      "title2",
+      "art-17",
+      "Artículo 17. Certificado y marcado."
+    ],
+    [
+      "BOE-A-2019-6607",
+      "title3",
+      "art-29",
+      "Artículo 29. Obligaciones de las personas beneficiarias"
+    ],
+    [
+      "BOE-A-2019-6607",
+      "title3",
+      "art-30",
+      "Artículo 30. Requisitos de las nuevas plantaciones."
     ]
   ],
   "varietales": [
@@ -34297,6 +34765,24 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title6",
       "art-62",
       "Artículo 62. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2019-6607",
+      "title3",
+      "art-27",
+      "Artículo 27. Actividades susceptibles de subvención."
+    ],
+    [
+      "BOE-A-2019-6607",
+      "title3",
+      "art-28",
+      "Artículo 28. Personas beneficiarias."
+    ],
+    [
+      "BOE-A-2019-6607",
+      "title3",
+      "art-29",
+      "Artículo 29. Obligaciones de las personas beneficiarias"
     ]
   ],
   "vacacion": [
@@ -34847,6 +35333,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "articulo-decimonoveno",
       "Artículo decimonoveno."
+    ],
+    [
+      "BOE-A-2019-18425",
+      "title6",
+      "art-25",
+      "Artículo 25. Redes limitadas."
     ]
   ],
   "vacunacion": [
@@ -35107,6 +35599,18 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title6",
       "art-350",
       "Artículo 350."
+    ],
+    [
+      "BOE-A-2014-1331",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-1990-2613",
+      "title3",
+      "art-10",
+      "Artículo 10."
     ]
   ],
   "varsovia": [
@@ -35233,6 +35737,18 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title3",
       "art-87",
       "Artículo 87. Beneficiarios y requisitos generales."
+    ],
+    [
+      "BOE-A-2019-2979",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2019-2979",
+      "title2",
+      "art-5",
+      "Artículo 5. Requisitos del contrato."
     ]
   ],
   "varillas": [
@@ -36335,6 +36851,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title3",
       "art-9",
       "Artículo 9. Solicitud de reconocimiento."
+    ],
+    [
+      "BOE-A-2015-14283",
+      "title3",
+      "art-14",
+      "Artículo 14. Requisitos sobre la paralización de la act"
     ]
   ],
   "vanos": [
@@ -36521,6 +37043,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title3",
       "art-8",
       "Artículo 8. Méritos y reserva de plazas."
+    ],
+    [
+      "BOE-A-1978-14187",
+      "title1",
+      "articulo-sexto",
+      "Artículo sexto."
     ]
   ],
   "validara": [
@@ -36725,6 +37253,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title4",
       "art-87",
       "Art. 87. Emergencias."
+    ],
+    [
+      "BOE-A-2004-4163",
+      "title3",
+      "art-8",
+      "Artículo 8. Bienes inmuebles de características especia"
     ]
   ],
   "variada": [
@@ -37341,6 +37875,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title34",
       "art-21-9",
       "Artículo 21. Medidas relativas a los aprovechamientos d"
+    ],
+    [
+      "BOE-A-2024-25207",
+      "title1",
+      "art-10",
+      "Artículo 10. Documentación que acompaña a la solicitud."
     ]
   ],
   "valdecanas": [
@@ -37645,6 +38185,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title6",
       "art-326",
       "Artículo 326."
+    ],
+    [
+      "BOE-A-1990-2613",
+      "title3",
+      "art-10",
+      "Artículo 10."
     ]
   ],
   "vacunadas": [
@@ -38079,6 +38625,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title17",
       "art-181",
       "Artículo 181."
+    ],
+    [
+      "BOE-A-2015-3439",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "varamiento": [
@@ -38087,6 +38639,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title29",
       "art-346",
       "Artículo 346."
+    ],
+    [
+      "BOE-A-2015-3439",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "vacar": [
@@ -38095,6 +38653,14 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title33",
       "art-492",
       "Artículo 492."
+    ]
+  ],
+  "vaciamiento": [
+    [
+      "BOE-A-2019-18425",
+      "title3",
+      "art-15",
+      "Artículo 15. Externalización de funciones."
     ]
   ]
 };

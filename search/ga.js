@@ -6425,6 +6425,18 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title27",
       "art-621-ter",
       "Artículo 621 ter."
+    ],
+    [
+      "BOE-A-2019-18425",
+      "title1",
+      "art-2",
+      "Artículo 2. Solicitudes de autorización."
+    ],
+    [
+      "BOE-A-1998-27047",
+      "title3",
+      "art-110-bis",
+      "Artículo 110 bis. Control de la política de inversiones"
     ]
   ],
   "garantizara": [
@@ -10431,6 +10443,18 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title4",
       "art-19",
       "Artículo 19. Funciones del Consejo."
+    ],
+    [
+      "BOE-A-2013-8554",
+      "title3",
+      "art-16",
+      "Artículo 16. Contenido."
+    ],
+    [
+      "BOE-A-2023-4513",
+      "title7",
+      "art-39",
+      "Artículo 39. Medidas para la protección de las personas"
     ]
   ],
   "garantizando": [
@@ -12753,6 +12777,60 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title3",
       "art-16",
       "Artículo 16. Particularidades de la obligación de docum"
+    ],
+    [
+      "BOE-A-2003-21616",
+      "title1",
+      "art-6",
+      "Artículo 6. Arrendamientos exceptuados de esta ley."
+    ],
+    [
+      "BOE-A-2003-21616",
+      "title9",
+      "art-32",
+      "Artículo 32. Aparcería asociativa."
+    ],
+    [
+      "BOE-A-2022-15764",
+      "title1",
+      "art-3",
+      "Artículo 3. Cómputo de ingresos procedentes de rentas d"
+    ],
+    [
+      "BOE-A-2019-2979",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2019-2979",
+      "title3",
+      "art-22",
+      "Artículo 22. Retirada del reconocimiento."
+    ],
+    [
+      "BOE-A-2015-1161",
+      "title3",
+      "art-12",
+      "Artículo 12. Lugar y tiempo de las actuaciones."
+    ],
+    [
+      "BOE-A-2013-8554",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2019-16636",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2019-16636",
+      "title1",
+      "art-14",
+      "Artículo 14. Comisión Nacional de Coordinación en mater"
     ]
   ],
   "ganado": [
@@ -14413,6 +14491,42 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title2",
       "art-9",
       "Artículo 9. Cooperativas Agroalimentarias."
+    ],
+    [
+      "BOE-A-2015-3439",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2019-2979",
+      "title2",
+      "art-8",
+      "Artículo 8. Excepción para las cooperativas."
+    ],
+    [
+      "BOE-A-2019-2979",
+      "title4",
+      "art-23",
+      "Artículo 23. Negociaciones contractuales por parte de l"
+    ],
+    [
+      "BOE-A-2019-16636",
+      "title1",
+      "art-12",
+      "Artículo 12. Establecimientos fabricantes y/o comercial"
+    ],
+    [
+      "BOE-A-2019-16636",
+      "title1",
+      "art-14",
+      "Artículo 14. Comisión Nacional de Coordinación en mater"
+    ],
+    [
+      "BOE-A-1990-2613",
+      "title2",
+      "art-3",
+      "Artículo 3."
     ]
   ],
   "garanticen": [
@@ -15851,6 +15965,36 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title1",
       "art-2",
       "Artículo 2. Requisitos de las entidades solicitantes."
+    ],
+    [
+      "BOE-A-2003-21616",
+      "title1",
+      "art-1",
+      "Artículo 1. Arrendamiento rústico."
+    ],
+    [
+      "BOE-A-2003-21616",
+      "title1",
+      "art-4",
+      "Artículo 4. Compatibilidad de arrendamientos."
+    ],
+    [
+      "BOE-A-2003-21616",
+      "title2",
+      "art-9",
+      "Artículo 9. Capacidad y limitaciones a la extensión del"
+    ],
+    [
+      "BOE-A-1994-28964",
+      "title1",
+      "art-1",
+      "Artículo 1. Ámbito de la Ley."
+    ],
+    [
+      "BOE-A-2013-8554",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
     ]
   ],
   "garantiza": [
@@ -17463,6 +17607,30 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title3",
       "art-10",
       "Artículo 10. Autenticidad e integridad de la factura el"
+    ],
+    [
+      "BOE-A-2015-14283",
+      "title2",
+      "art-10",
+      "Artículo 10. Verificación y justificación de las condic"
+    ],
+    [
+      "BOE-A-2013-8554",
+      "title7",
+      "art-29",
+      "Artículo 29. Denuncias y confidencialidad."
+    ],
+    [
+      "BOE-A-2023-4513",
+      "title2",
+      "art-14",
+      "Artículo 14. Medios compartidos en el sector público."
+    ],
+    [
+      "BOE-A-1998-27047",
+      "title3",
+      "art-50",
+      "Artículo 50. Bienes y derechos aptos para la inversión "
     ]
   ],
   "garantizado": [
@@ -18347,6 +18515,24 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title51",
       "art-846-bis-3",
       "Artículo 846 bis c)"
+    ],
+    [
+      "BOE-A-2003-21616",
+      "title9",
+      "art-30",
+      "Artículo 30. Aplicación de la normativa laboral y de Se"
+    ],
+    [
+      "BOE-A-2003-7527",
+      "title2",
+      "art-133",
+      "Artículo 133. Subsidio por defunción."
+    ],
+    [
+      "BOE-A-2004-4163",
+      "title4",
+      "art-17",
+      "Artículo 17. Notificación y eficacia de los actos dicta"
     ]
   ],
   "galerias": [
@@ -21153,6 +21339,24 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title6",
       "art-15",
       "Artículo 15."
+    ],
+    [
+      "BOE-A-1998-27047",
+      "title3",
+      "art-50",
+      "Artículo 50. Bienes y derechos aptos para la inversión "
+    ],
+    [
+      "BOE-A-1998-27047",
+      "title3",
+      "art-53",
+      "Artículo 53. Límites de diversificación y dispersión."
+    ],
+    [
+      "BOE-A-1998-27047",
+      "title3",
+      "art-78",
+      "Artículo 78. Peculiaridades de las bases técnicas en lo"
     ]
   ],
   "gas": [
@@ -22567,6 +22771,30 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title3",
       "art-10",
       "Artículo 10. Autenticidad e integridad de la factura el"
+    ],
+    [
+      "BOE-A-2026-2725",
+      "title1",
+      "art-3",
+      "Artículo 3. Cobertura financiera."
+    ],
+    [
+      "BOE-A-1998-27047",
+      "title3",
+      "art-51",
+      "Artículo 51. Titularidad y situación de las inversiones"
+    ],
+    [
+      "BOE-A-1960-10905",
+      "title11",
+      "articulo-setenta-y-uno",
+      "Artículo setenta y uno."
+    ],
+    [
+      "BOE-A-1995-26716",
+      "title2",
+      "art-46",
+      "Artículo 46. Distribución de excedentes."
     ]
   ],
   "garante": [
@@ -22929,6 +23157,30 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title2",
       "art-4",
       "Artículo 4. Modificaciones de la Ley 34/2002, de 11 de "
+    ],
+    [
+      "BOE-A-2020-6838",
+      "title3",
+      "art-15",
+      "Artículo 15. Agente gestor de la cobertura de riesgos p"
+    ],
+    [
+      "BOE-A-2019-18425",
+      "title4",
+      "art-16",
+      "Artículo 16. Requisitos de garantía."
+    ],
+    [
+      "BOE-A-1998-27047",
+      "title3",
+      "art-51",
+      "Artículo 51. Titularidad y situación de las inversiones"
+    ],
+    [
+      "BOE-A-1998-27047",
+      "title3",
+      "art-53",
+      "Artículo 53. Límites de diversificación y dispersión."
     ]
   ],
   "garantes": [
@@ -23063,6 +23315,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title4",
       "art-12",
       "Artículo 12. Procedimiento de remisión de documentación"
+    ],
+    [
+      "BOE-A-1998-27047",
+      "title3",
+      "art-53",
+      "Artículo 53. Límites de diversificación y dispersión."
     ]
   ],
   "gaciones": [
@@ -23837,6 +24095,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title22",
       "art-241",
       "Artículo 241."
+    ],
+    [
+      "BOE-A-2015-3439",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "galvanicos": [
@@ -26209,6 +26473,24 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title5",
       "art-39",
       "Artículo 39."
+    ],
+    [
+      "BOE-A-2014-1331",
+      "title2",
+      "art-6",
+      "Artículo 6. Asistencia sanitaria prestada en España a p"
+    ],
+    [
+      "BOE-A-2014-1331",
+      "title4",
+      "art-10",
+      "Artículo 10. Principios generales para el reembolso de "
+    ],
+    [
+      "BOE-A-2019-18425",
+      "title6",
+      "art-25",
+      "Artículo 25. Redes limitadas."
     ]
   ],
   "gananciales": [
@@ -26559,6 +26841,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title1",
       "articulo-primero",
       "Artículo primero."
+    ],
+    [
+      "BOE-A-1991-14392",
+      "title7",
+      "art-34",
+      "Artículo 34. Responsabilidad patrimonial."
     ]
   ],
   "gastronomia": [
@@ -29831,6 +30119,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title22",
       "art-264-bis",
       "Artículo 264 bis."
+    ],
+    [
+      "BOE-A-2015-3439",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "gangas": [

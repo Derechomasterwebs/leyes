@@ -12421,6 +12421,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title6",
       "art-49",
       "Artículo 49. Contratación."
+    ],
+    [
+      "BOE-A-1998-27047",
+      "title2",
+      "art-1",
+      "Artículo 1. Objeto del presente Reglamento."
     ]
   ],
   "cerdas": [
@@ -12539,6 +12545,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-8",
       "Artículo 8. Tramitación, resolución, pago y control de "
+    ],
+    [
+      "BOE-A-1990-2613",
+      "title2",
+      "art-3",
+      "Artículo 3."
+    ],
+    [
+      "BOE-A-1990-2613",
+      "title3",
+      "art-10",
+      "Artículo 10."
     ]
   ],
   "cerdos": [
@@ -17073,6 +17091,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title3",
       "art-40",
       "Artículo 40. Certificación de semillas y plantas de viv"
+    ],
+    [
+      "BOE-A-2015-14283",
+      "title3",
+      "art-14",
+      "Artículo 14. Requisitos sobre la paralización de la act"
     ]
   ],
   "certificar": [
@@ -17561,6 +17585,30 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-3",
       "Artículo 3. Actuaciones de las Administraciones pública"
+    ],
+    [
+      "BOE-A-1990-9664",
+      "title4",
+      "art-86",
+      "Art. 86."
+    ],
+    [
+      "BOE-A-2025-1560",
+      "title2",
+      "art-63",
+      "Artículo 63. Régimen transitorio."
+    ],
+    [
+      "BOE-A-2015-14283",
+      "title3",
+      "art-14",
+      "Artículo 14. Requisitos sobre la paralización de la act"
+    ],
+    [
+      "BOE-A-1998-27047",
+      "title4",
+      "art-129",
+      "Artículo 129. Cesión de cartera."
     ]
   ],
   "celebradas": [
@@ -22303,6 +22351,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title3",
       "art-76",
       "Artículo 76."
+    ],
+    [
+      "BOE-A-2015-9735",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-20-2007-de-11-de-jul",
+      "Artículo primero. Modificación de la Ley 20/2007, de 11"
+    ],
+    [
+      "BOE-A-1997-11825",
+      "title7",
+      "art-29",
+      "Artículo 29. Funciones del Pleno y convocatoria."
     ]
   ],
   "cedida": [
@@ -22527,6 +22587,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title5",
       "art-24",
       "Artículo 24. Objeto del programa."
+    ],
+    [
+      "BOE-A-2003-21616",
+      "title7",
+      "art-22",
+      "Artículo 22. Enajenación de la finca arrendada. Derecho"
+    ],
+    [
+      "BOE-A-1998-27047",
+      "title3",
+      "art-70",
+      "Artículo 70. Cesión de cartera."
     ]
   ],
   "celeridad": [
@@ -22937,6 +23009,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title21",
       "art-504",
       "Artículo 504."
+    ],
+    [
+      "BOE-A-1980-21166",
+      "title3",
+      "art-23",
+      "Artículo 23."
     ]
   ],
   "cesionaria": [
@@ -23209,6 +23287,30 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-87",
       "Artículo 87. Concesión directa de la ayuda. Pago de la "
+    ],
+    [
+      "BOE-A-2019-15790",
+      "title2",
+      "art-4",
+      "Artículo 4. Modificación de la Ley 40/2015, de 1 de oct"
+    ],
+    [
+      "BOE-A-1998-27047",
+      "title3",
+      "art-70",
+      "Artículo 70. Cesión de cartera."
+    ],
+    [
+      "BOE-A-1998-27047",
+      "title3",
+      "art-85",
+      "Artículo 85. Cesión de oficio de la cartera de seguros "
+    ],
+    [
+      "BOE-A-1998-27047",
+      "title4",
+      "art-129",
+      "Artículo 129. Cesión de cartera."
     ]
   ],
   "cedente": [
@@ -24021,6 +24123,60 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title10",
       "art-70",
       "Artículo 70. Limitación del precio del alquiler o de la"
+    ],
+    [
+      "BOE-A-2003-21616",
+      "title9",
+      "art-28",
+      "Artículo 28. Contrato de aparcería."
+    ],
+    [
+      "BOE-A-2003-21616",
+      "title9",
+      "art-29",
+      "Artículo 29. Régimen jurídico de la aparcería."
+    ],
+    [
+      "BOE-A-2019-15790",
+      "title2",
+      "art-4",
+      "Artículo 4. Modificación de la Ley 40/2015, de 1 de oct"
+    ],
+    [
+      "BOE-A-1998-27047",
+      "title3",
+      "art-29",
+      "Artículo 29. Concepto y enumeración de la provisiones t"
+    ],
+    [
+      "BOE-A-1998-27047",
+      "title3",
+      "art-31",
+      "Artículo 31. Provisión de riesgos en curso."
+    ],
+    [
+      "BOE-A-1998-27047",
+      "title3",
+      "art-70",
+      "Artículo 70. Cesión de cartera."
+    ],
+    [
+      "BOE-A-1998-27047",
+      "title3",
+      "art-82",
+      "Artículo 82. Causas de disolución."
+    ],
+    [
+      "BOE-A-1998-27047",
+      "title3",
+      "art-85",
+      "Artículo 85. Cesión de oficio de la cartera de seguros "
+    ],
+    [
+      "BOE-A-1998-27047",
+      "title4",
+      "art-129",
+      "Artículo 129. Cesión de cartera."
     ]
   ],
   "cederlos": [
@@ -24907,6 +25063,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title10",
       "art-70",
       "Artículo 70. Limitación del precio del alquiler o de la"
+    ],
+    [
+      "BOE-A-2003-21616",
+      "title9",
+      "art-28",
+      "Artículo 28. Contrato de aparcería."
+    ],
+    [
+      "BOE-A-2003-21616",
+      "title9",
+      "art-29",
+      "Artículo 29. Régimen jurídico de la aparcería."
     ]
   ],
   "celebrada": [
@@ -26353,6 +26521,24 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title3",
       "art-21",
       "Artículo 21. Oferta de empleo público u otro instrument"
+    ],
+    [
+      "BOE-A-2019-11398",
+      "title2",
+      "art-2",
+      "Artículo 2. Ámbito personal de aplicación."
+    ],
+    [
+      "BOE-A-2019-11398",
+      "title5",
+      "art-43",
+      "Artículo 43. Condiciones y efectos de las comisiones de"
+    ],
+    [
+      "BOE-A-2019-11398",
+      "title8",
+      "art-66",
+      "Artículo 66. Publicación de los ceses."
     ]
   ],
   "cerradas": [
@@ -28171,6 +28357,72 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title28",
       "art-626",
       "Artículo 626."
+    ],
+    [
+      "BOE-A-1990-9664",
+      "title3",
+      "art-41",
+      "Art. 41."
+    ],
+    [
+      "BOE-A-1990-9664",
+      "title4",
+      "art-77",
+      "Art. 77."
+    ],
+    [
+      "BOE-A-1990-9664",
+      "title4",
+      "art-78",
+      "Art. 78."
+    ],
+    [
+      "BOE-A-1990-9664",
+      "title4",
+      "art-94",
+      "Art. 94."
+    ],
+    [
+      "BOE-A-1990-9664",
+      "title4",
+      "art-95",
+      "Art. 95."
+    ],
+    [
+      "BOE-A-1991-14392",
+      "title4",
+      "art-16",
+      "Artículo 16. Demás valores representativos de la partic"
+    ],
+    [
+      "BOE-A-1998-27047",
+      "title3",
+      "art-70",
+      "Artículo 70. Cesión de cartera."
+    ],
+    [
+      "BOE-A-1998-27047",
+      "title3",
+      "art-71",
+      "Artículo 71. Transformación de entidades aseguradoras."
+    ],
+    [
+      "BOE-A-1998-27047",
+      "title3",
+      "art-72",
+      "Artículo 72. Fusión de entidades aseguradoras."
+    ],
+    [
+      "BOE-A-1998-27047",
+      "title4",
+      "art-138",
+      "Artículo 138. Establecimiento de sucursales."
+    ],
+    [
+      "BOE-A-1995-26716",
+      "title2",
+      "art-48",
+      "Artículo 48. Solicitud."
     ]
   ],
   "cesados": [
@@ -28395,6 +28647,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title5",
       "art-50",
       "Artículo 50. Subdirectores."
+    ],
+    [
+      "BOE-A-2019-11398",
+      "title2",
+      "art-2",
+      "Artículo 2. Ámbito personal de aplicación."
     ]
   ],
   "cesado": [
@@ -29455,6 +29713,30 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-10",
       "Artículo 10. Cooperativas de Explotación Comunitaria de"
+    ],
+    [
+      "BOE-A-2004-4163",
+      "title7",
+      "art-40",
+      "Artículo 40. Sujetos obligados."
+    ],
+    [
+      "BOE-A-1998-27047",
+      "title3",
+      "art-50",
+      "Artículo 50. Bienes y derechos aptos para la inversión "
+    ],
+    [
+      "BOE-A-1998-27047",
+      "title3",
+      "art-53",
+      "Artículo 53. Límites de diversificación y dispersión."
+    ],
+    [
+      "BOE-A-1998-27047",
+      "title3",
+      "art-70",
+      "Artículo 70. Cesión de cartera."
     ]
   ],
   "cesionarias": [
@@ -30011,6 +30293,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title10",
       "art-190",
       "Artículo 190."
+    ],
+    [
+      "BOE-A-2004-4163",
+      "title3",
+      "art-6",
+      "Artículo 6. Concepto y clases de bienes inmuebles."
     ]
   ],
   "celebra": [
@@ -31329,6 +31617,54 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title35",
       "art-773",
       "Artículo 773."
+    ],
+    [
+      "BOE-A-2019-11398",
+      "title6",
+      "art-50",
+      "Artículo 50. Tipología de derechos preferentes."
+    ],
+    [
+      "BOE-A-2019-11398",
+      "title8",
+      "art-61",
+      "Artículo 61. Circunstancias que provocan el cese en el "
+    ],
+    [
+      "BOE-A-2023-4513",
+      "title8",
+      "art-58",
+      "Artículo 58. Causas de cese de la Presidencia."
+    ],
+    [
+      "BOE-A-2026-2726",
+      "title4",
+      "art-16",
+      "Artículo 16. Expedición del parte de alta médica para e"
+    ],
+    [
+      "BOE-A-1998-27047",
+      "title3",
+      "art-50",
+      "Artículo 50. Bienes y derechos aptos para la inversión "
+    ],
+    [
+      "BOE-A-1998-27047",
+      "title3",
+      "art-66",
+      "Artículo 66. Obligaciones contables de las entidades as"
+    ],
+    [
+      "BOE-A-1998-27047",
+      "title3",
+      "art-91",
+      "Artículo 91. Intervención en la liquidación."
+    ],
+    [
+      "BOE-A-1960-10905",
+      "title10",
+      "articulo-sesenta",
+      "Artículo sesenta."
     ]
   ],
   "cesante": [
@@ -31909,6 +32245,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title6",
       "art-67",
       "Artículo 67. Reglas de valoración: cambios de residenci"
+    ],
+    [
+      "BOE-A-2019-11398",
+      "title6",
+      "art-50",
+      "Artículo 50. Tipología de derechos preferentes."
+    ],
+    [
+      "BOE-A-2019-11398",
+      "title7",
+      "art-59",
+      "Artículo 59. Relevos en el destino."
     ]
   ],
   "cedido": [
@@ -32505,6 +32853,84 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title5",
       "art-57",
       "Artículo 57. Avales para garantizar valores de renta fi"
+    ],
+    [
+      "BOE-A-1980-21166",
+      "title2",
+      "art-10",
+      "Artículo 10."
+    ],
+    [
+      "BOE-A-2015-3439",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2018-16903",
+      "title2",
+      "art-6",
+      "Artículo 6. Comunicación de la relación de equipos, apa"
+    ],
+    [
+      "BOE-A-2019-2979",
+      "title4",
+      "art-24",
+      "Artículo 24. El mandato de negociación."
+    ],
+    [
+      "BOE-A-1998-27047",
+      "title3",
+      "art-29",
+      "Artículo 29. Concepto y enumeración de la provisiones t"
+    ],
+    [
+      "BOE-A-1998-27047",
+      "title3",
+      "art-31",
+      "Artículo 31. Provisión de riesgos en curso."
+    ],
+    [
+      "BOE-A-1998-27047",
+      "title3",
+      "art-39",
+      "Artículo 39. Provisión de prestaciones."
+    ],
+    [
+      "BOE-A-1998-27047",
+      "title3",
+      "art-45",
+      "Artículo 45. Reserva de estabilización."
+    ],
+    [
+      "BOE-A-1998-27047",
+      "title3",
+      "art-49",
+      "Artículo 49. Provisiones técnicas a cubrir."
+    ],
+    [
+      "BOE-A-1998-27047",
+      "title3",
+      "art-56",
+      "Artículo 56. Cobertura consolidada de provisiones técni"
+    ],
+    [
+      "BOE-A-1998-27047",
+      "title3",
+      "art-61",
+      "Artículo 61. Cuantía mínima del margen de solvencia en "
+    ],
+    [
+      "BOE-A-1998-27047",
+      "title3",
+      "art-62",
+      "Artículo 62. Cuantía mínima del margen de solvencia en "
+    ],
+    [
+      "BOE-A-1998-27047",
+      "title3",
+      "art-65",
+      "Artículo 65. Libros y registros contables de las entida"
     ]
   ],
   "cede": [
@@ -32849,6 +33275,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title5",
       "art-57",
       "Artículo 57. Avales para garantizar valores de renta fi"
+    ],
+    [
+      "BOE-A-2003-21616",
+      "title9",
+      "art-28",
+      "Artículo 28. Contrato de aparcería."
+    ],
+    [
+      "BOE-A-1998-27047",
+      "title3",
+      "art-39",
+      "Artículo 39. Provisión de prestaciones."
     ]
   ],
   "certificaran": [
@@ -32911,6 +33349,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title7",
       "art-26",
       "Artículo 26. Reducciones de pagos y correcciones financ"
+    ],
+    [
+      "BOE-A-2026-2726",
+      "title4",
+      "art-12",
+      "Artículo 12. Partes médicos de incapacidad temporal."
     ]
   ],
   "centrales": [
@@ -34013,6 +34457,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-20",
       "Artículo 20."
+    ],
+    [
+      "BOE-A-1960-10905",
+      "title12",
+      "articulo-noventa-y-nueve",
+      "Artículo noventa y nueve."
     ]
   ],
   "certificada": [
@@ -34471,6 +34921,24 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title52",
       "art-868",
       "Artículo 868."
+    ],
+    [
+      "BOE-A-2015-14283",
+      "title3",
+      "art-15",
+      "Artículo 15. Requisitos exigibles a los solicitantes de"
+    ],
+    [
+      "BOE-A-1998-27047",
+      "title3",
+      "art-102",
+      "Artículo 102. Actividades en régimen de libre prestació"
+    ],
+    [
+      "BOE-A-1995-26716",
+      "title2",
+      "art-36",
+      "Artículo 36. Reuniones y acuerdos."
     ]
   ],
   "celebrando": [
@@ -34637,6 +35105,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title6",
       "art-54",
       "Artículo 54. Hoja de servicios."
+    ],
+    [
+      "BOE-A-2019-6607",
+      "title2",
+      "art-8",
+      "Artículo 8. Mezcla y reventa."
+    ],
+    [
+      "BOE-A-2019-6607",
+      "title2",
+      "art-12",
+      "Artículo 12. Procedimiento."
     ]
   ],
   "centralizados": [
@@ -34717,6 +35197,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title5",
       "art-13",
       "Artículo 13. Competencias de la Agencia Estatal de Admi"
+    ],
+    [
+      "BOE-A-1990-9664",
+      "title2",
+      "art-6",
+      "Art. 6."
     ]
   ],
   "cederan": [
@@ -34797,6 +35283,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title4",
       "art-33",
       "Artículo 33."
+    ],
+    [
+      "BOE-A-2019-15790",
+      "title3",
+      "art-5",
+      "Artículo 5. Modificación de la Ley 9/2017, de 8 de novi"
     ]
   ],
   "ceder": [
@@ -35567,6 +36059,42 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-10",
       "Artículo 10. Cooperativas de Explotación Comunitaria de"
+    ],
+    [
+      "BOE-A-2003-21616",
+      "title7",
+      "art-23",
+      "Artículo 23. Cesión y subarriendo."
+    ],
+    [
+      "BOE-A-2003-21616",
+      "title8",
+      "art-25",
+      "Artículo 25. Resolución del arrendamiento a instancia d"
+    ],
+    [
+      "BOE-A-1990-9664",
+      "title3",
+      "art-32",
+      "Art. 32."
+    ],
+    [
+      "BOE-A-2020-6838",
+      "title3",
+      "art-15",
+      "Artículo 15. Agente gestor de la cobertura de riesgos p"
+    ],
+    [
+      "BOE-A-2025-1560",
+      "title2",
+      "art-8",
+      "Artículo 8. Gestión de las ayudas."
+    ],
+    [
+      "BOE-A-1998-27047",
+      "title3",
+      "art-85",
+      "Artículo 85. Cesión de oficio de la cartera de seguros "
     ]
   ],
   "cesiones": [
@@ -36283,6 +36811,42 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title3",
       "art-13",
       "Artículo 13. Sistema de protección de la información."
+    ],
+    [
+      "BOE-A-1990-9664",
+      "title5",
+      "art-117",
+      "Art. 117."
+    ],
+    [
+      "BOE-A-1998-27047",
+      "title3",
+      "art-49",
+      "Artículo 49. Provisiones técnicas a cubrir."
+    ],
+    [
+      "BOE-A-1998-27047",
+      "title3",
+      "art-65",
+      "Artículo 65. Libros y registros contables de las entida"
+    ],
+    [
+      "BOE-A-1998-27047",
+      "title3",
+      "art-70",
+      "Artículo 70. Cesión de cartera."
+    ],
+    [
+      "BOE-A-1998-27047",
+      "title3",
+      "art-77",
+      "Artículo 77. Normas generales sobre bases técnicas."
+    ],
+    [
+      "BOE-A-1995-26716",
+      "title2",
+      "art-25",
+      "Artículo 25. Operaciones patrimoniales."
     ]
   ],
   "centralizar": [
@@ -36351,6 +36915,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-6",
       "Artículo 6. Dirección General de Coordinación y Estudio"
+    ],
+    [
+      "BOE-A-2019-6607",
+      "title2",
+      "art-26",
+      "Artículo 26. Comunicaciones de los centros de certifica"
     ]
   ],
   "centralizacion": [
@@ -36801,6 +37371,24 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-10",
       "Artículo 10. Cooperativas de Explotación Comunitaria de"
+    ],
+    [
+      "BOE-A-2015-3439",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2019-11398",
+      "title4",
+      "art-19",
+      "Artículo 19. Solicitud de vacantes para atender a la co"
+    ],
+    [
+      "BOE-A-1998-27047",
+      "title3",
+      "art-39",
+      "Artículo 39. Provisión de prestaciones."
     ]
   ],
   "cedulas": [
@@ -36995,6 +37583,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title5",
       "art-61",
       "Artículo 61. Excepciones a la obligación de retener y d"
+    ],
+    [
+      "BOE-A-1998-27047",
+      "title3",
+      "art-50",
+      "Artículo 50. Bienes y derechos aptos para la inversión "
     ]
   ],
   "cedula": [
@@ -37965,6 +38559,36 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-4",
       "Artículo 4º."
+    ],
+    [
+      "BOE-A-2018-13593",
+      "title3",
+      "art-19",
+      "Artículo 19. Modificación de la Ley 24/2013, de 26 de d"
+    ],
+    [
+      "BOE-A-2019-11398",
+      "title5",
+      "art-47",
+      "Artículo 47. Adscripción temporal a un puesto de trabaj"
+    ],
+    [
+      "BOE-A-2019-11398",
+      "title6",
+      "art-55",
+      "Artículo 55. Limitaciones para ocupar o solicitar deter"
+    ],
+    [
+      "BOE-A-2019-11398",
+      "title7",
+      "art-58",
+      "Artículo 58. Incorporación al destino."
+    ],
+    [
+      "BOE-A-1997-20259",
+      "title4",
+      "art-30",
+      "Artículo 30. Adjudicación de las vacantes y concesión d"
     ]
   ],
   "cerramientos": [
@@ -38437,6 +39061,24 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title7",
       "art-115",
       "Artículo 115. Garantía de financiación de los servicios"
+    ],
+    [
+      "BOE-A-2019-6607",
+      "title2",
+      "art-3",
+      "Artículo 3. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2019-6607",
+      "title2",
+      "art-19",
+      "Artículo 19. Condiciones específicas."
+    ],
+    [
+      "BOE-A-2019-6607",
+      "title2",
+      "art-25",
+      "Artículo 25. Declaración de fábricas de cerveza y perso"
     ]
   ],
   "ceremonias": [
@@ -38727,6 +39369,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title33",
       "art-526",
       "Artículo 526."
+    ],
+    [
+      "BOE-A-2019-2557",
+      "title2",
+      "art-7",
+      "Artículo 7. Emisión del informe de compatibilidad."
     ]
   ],
   "certificadas": [
@@ -38945,6 +39593,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title52",
       "art-864",
       "Artículo 864."
+    ],
+    [
+      "BOE-A-1998-27047",
+      "title3",
+      "art-29",
+      "Artículo 29. Concepto y enumeración de la provisiones t"
     ]
   ],
   "cesionarios": [
@@ -39187,6 +39841,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title22",
       "art-270",
       "Artículo 270."
+    ],
+    [
+      "BOE-A-2015-3439",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "cedan": [
@@ -39321,6 +39981,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-10",
       "Artículo 10. Cooperativas de Explotación Comunitaria de"
+    ],
+    [
+      "BOE-A-1998-27047",
+      "title3",
+      "art-28-bis",
+      "Artículo 28 bis. Cómputo de las participaciones signifi"
     ]
   ],
   "cero": [
@@ -40685,6 +41351,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title4",
       "art-14",
       "Artículo 14. Suspensión y extinción del contrato de tra"
+    ],
+    [
+      "BOE-A-1990-9664",
+      "title3",
+      "art-31",
+      "Art. 31."
+    ],
+    [
+      "BOE-A-2015-3439",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "centesima": [
@@ -41109,6 +41787,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title6",
       "art-32",
       "Artículo 32. Reuniones de las Secciones."
+    ],
+    [
+      "BOE-A-2023-4513",
+      "title8",
+      "art-42",
+      "Artículo 42. Naturaleza."
     ]
   ],
   "censal": [
@@ -41423,6 +42107,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title3",
       "art-5",
       "Artículo 5. Cumplimiento de la obligación de expedir fa"
+    ],
+    [
+      "BOE-A-2015-14283",
+      "title2",
+      "art-8",
+      "Artículo 8. Importe de las ayudas por paralización defi"
+    ],
+    [
+      "BOE-A-2015-14283",
+      "title3",
+      "art-15",
+      "Artículo 15. Requisitos exigibles a los solicitantes de"
     ]
   ],
   "centrara": [
@@ -41913,6 +42609,24 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title18",
       "art-286",
       "Artículo 286."
+    ],
+    [
+      "BOE-A-2019-11398",
+      "title8",
+      "art-64",
+      "Artículo 64. Cese en el destino por pase a la situación"
+    ],
+    [
+      "BOE-A-1995-26716",
+      "title2",
+      "art-38",
+      "Artículo 38. Causas de disolución."
+    ],
+    [
+      "BOE-A-1995-26716",
+      "title2",
+      "art-60",
+      "Artículo 60. Adopción de medidas cautelares."
     ]
   ],
   "cervantes": [
@@ -42329,6 +43043,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "articulo-unico-modificaciones-de-la-ley-organica-del-poder-j",
       "Artículo único. Modificaciones de la Ley Orgánica del P"
+    ],
+    [
+      "BOE-A-2019-11398",
+      "title6",
+      "art-50",
+      "Artículo 50. Tipología de derechos preferentes."
     ]
   ],
   "censuras": [
@@ -42747,6 +43467,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title47",
       "art-810",
       "Artículo 810."
+    ],
+    [
+      "BOE-A-2004-4163",
+      "title4",
+      "art-16",
+      "Artículo 16. Reglas comunes a las declaraciones y comun"
+    ],
+    [
+      "BOE-A-2014-1331",
+      "title5",
+      "art-17",
+      "Artículo 17. Causas de denegación de la autorización pr"
     ]
   ],
   "censales": [
@@ -43325,6 +44057,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title6",
       "art-24",
       "Artículo 24. Composición del Comité del FIEM."
+    ],
+    [
+      "BOE-A-2020-6838",
+      "title3",
+      "art-15",
+      "Artículo 15. Agente gestor de la cobertura de riesgos p"
     ]
   ],
   "cesta": [
@@ -43469,6 +44207,24 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-2",
       "Artículo 2. Reducción del precio del billete para jóven"
+    ],
+    [
+      "BOE-A-2025-1560",
+      "title2",
+      "art-20",
+      "Artículo 20. Reducción del precio de abonos y títulos m"
+    ],
+    [
+      "BOE-A-2025-1560",
+      "title2",
+      "art-57",
+      "Artículo 57. Reducción del precio de abonos y títulos m"
+    ],
+    [
+      "BOE-A-2025-1560",
+      "title2",
+      "art-63",
+      "Artículo 63. Régimen transitorio."
     ]
   ],
   "cef": [
@@ -43697,6 +44453,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title14",
       "art-172-ter",
       "Artículo 172 ter."
+    ],
+    [
+      "BOE-A-2020-6838",
+      "title3",
+      "art-13",
+      "Artículo 13. Dotación y recursos del FIDI."
+    ],
+    [
+      "BOE-A-2015-3439",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "cederse": [
@@ -44127,6 +44895,48 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title8",
       "art-120",
       "Artículo 120. Bases y tipos de cotización a la Segurida"
+    ],
+    [
+      "BOE-A-2015-14283",
+      "title3",
+      "art-14",
+      "Artículo 14. Requisitos sobre la paralización de la act"
+    ],
+    [
+      "BOE-A-2015-3439",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2019-11398",
+      "title5",
+      "art-35",
+      "Artículo 35. Asignación de destinos para el personal de"
+    ],
+    [
+      "BOE-A-2019-11398",
+      "title6",
+      "art-50",
+      "Artículo 50. Tipología de derechos preferentes."
+    ],
+    [
+      "BOE-A-2019-11398",
+      "title6",
+      "art-55",
+      "Artículo 55. Limitaciones para ocupar o solicitar deter"
+    ],
+    [
+      "BOE-A-2019-11398",
+      "title8",
+      "art-64",
+      "Artículo 64. Cese en el destino por pase a la situación"
+    ],
+    [
+      "BOE-A-2019-11398",
+      "title8",
+      "art-65",
+      "Artículo 65. Cese en el destino por pase a la situación"
     ]
   ],
   "cercas": [
@@ -44365,6 +45175,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title6",
       "art-372",
       "Artículo 372."
+    ],
+    [
+      "BOE-A-1991-14392",
+      "title4",
+      "art-18",
+      "Artículo 18. Joyas, pieles de carácter suntuario y vehí"
     ]
   ],
   "cervezas": [
@@ -45457,6 +46273,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title6",
       "art-36",
       "Artículo 36. Actuaciones subvencionables."
+    ],
+    [
+      "BOE-A-2003-21616",
+      "title6",
+      "art-20",
+      "Artículo 20. Obras y mejoras a cargo del arrendatario."
     ]
   ],
   "certificadoras": [
@@ -45765,6 +46587,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "articulo-undecimo-modificacion-del-reglamento-de-instalacion",
       "Artículo undécimo. Modificación del Reglamento de insta"
+    ],
+    [
+      "BOE-A-2014-1331",
+      "title3",
+      "art-8",
+      "Artículo 8. Información a facilitar por los proveedores"
     ]
   ],
   "centralidad": [
@@ -46119,6 +46947,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "articulo-tercero-modificacion-de-las-normas-para-la-formulac",
       "Artículo tercero. Modificación de las Normas para la Fo"
+    ],
+    [
+      "BOE-A-2020-6838",
+      "title3",
+      "art-11",
+      "Artículo 11. Cobertura por cuenta del Estado de los rie"
+    ],
+    [
+      "BOE-A-2020-6838",
+      "title3",
+      "art-13",
+      "Artículo 13. Dotación y recursos del FIDI."
     ]
   ],
   "cercana": [
@@ -46415,6 +47255,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title6",
       "art-82",
       "Artículo 82. Tasas."
+    ],
+    [
+      "BOE-A-2018-13593",
+      "title1",
+      "art-16",
+      "Artículo 16. Modificación del Real Decreto 1164/2001, d"
     ]
   ],
   "centralizando": [
@@ -46561,6 +47407,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title6",
       "art-236",
       "Artículo 236."
+    ],
+    [
+      "BOE-A-2019-6607",
+      "title2",
+      "art-9",
+      "Artículo 9. Certificado y marcado."
+    ],
+    [
+      "BOE-A-2019-6607",
+      "title2",
+      "art-10",
+      "Artículo 10. Lúpulo procedente de especies experimental"
     ]
   ],
   "centra": [
@@ -47151,6 +48009,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title4",
       "art-33",
       "Artículo 33. Otras medidas para facilitar la accesibili"
+    ],
+    [
+      "BOE-A-1991-7271",
+      "title1",
+      "art-1",
+      "Artículo 1. Naturaleza."
+    ],
+    [
+      "BOE-A-1991-7271",
+      "title1",
+      "art-2",
+      "Artículo 2. Misión y fines."
     ]
   ],
   "celular": [
@@ -47383,6 +48253,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title6",
       "art-322",
       "Artículo 322."
+    ],
+    [
+      "BOE-A-2013-8554",
+      "title2",
+      "art-9-bis",
+      "Artículo 9 bis. Negociación comercial."
     ]
   ],
   "cestas": [
@@ -48359,6 +49235,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title22",
       "art-241",
       "Artículo 241."
+    ],
+    [
+      "BOE-A-2015-3439",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "cenira": [
@@ -48481,6 +49363,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title3",
       "art-159",
       "Artículo 159."
+    ],
+    [
+      "BOE-A-2003-21616",
+      "title6",
+      "art-20",
+      "Artículo 20. Obras y mejoras a cargo del arrendatario."
     ]
   ],
   "centigramos": [
@@ -49115,6 +50003,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-3-ter",
       "Artículo 3 ter. Protección de la salud y atención sanit"
+    ],
+    [
+      "BOE-A-2018-10752",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-16-2003-de-28-de-may",
+      "Artículo primero. Modificación de la Ley 16/2003, de 28"
     ]
   ],
   "certificativo": [
@@ -49123,6 +50017,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-3-ter",
       "Artículo 3 ter. Protección de la salud y atención sanit"
+    ],
+    [
+      "BOE-A-2018-10752",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-16-2003-de-28-de-may",
+      "Artículo primero. Modificación de la Ley 16/2003, de 28"
     ]
   ],
   "cefact": [
@@ -49319,6 +50219,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title4",
       "art-58",
       "Artículo 58. Etiquetado de los medicamentos homeopático"
+    ],
+    [
+      "BOE-A-2019-6607",
+      "title2",
+      "art-9",
+      "Artículo 9. Certificado y marcado."
+    ],
+    [
+      "BOE-A-2019-6607",
+      "title2",
+      "art-10",
+      "Artículo 10. Lúpulo procedente de especies experimental"
     ]
   ],
   "cercioraran": [
@@ -49333,6 +50245,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-5",
       "Artículo 5. Obligaciones de los explotadores de la empr"
+    ],
+    [
+      "BOE-A-2019-6607",
+      "title2",
+      "art-14",
+      "Artículo 14. Control oficial durante la producción de p"
     ]
   ],
   "cerciore": [
@@ -49509,6 +50427,24 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title19",
       "art-197",
       "Artículo 197."
+    ],
+    [
+      "BOE-A-2003-21616",
+      "title1",
+      "art-1",
+      "Artículo 1. Arrendamiento rústico."
+    ],
+    [
+      "BOE-A-2015-3439",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-1998-27047",
+      "title3",
+      "art-70",
+      "Artículo 70. Cesión de cartera."
     ]
   ],
   "centrar": [
@@ -50399,6 +51335,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-8",
       "Artículo 8. Medidas extraordinarias en materia de prote"
+    ],
+    [
+      "BOE-A-2020-6838",
+      "title1",
+      "art-3",
+      "Artículo 3. Medidas extraordinarias en materia de prote"
     ]
   ],
   "cepc": [
@@ -50571,6 +51513,14 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title3",
       "art-14",
       "Artículo 14. Infracciones."
+    ]
+  ],
+  "cesario": [
+    [
+      "BOE-A-1995-26716",
+      "title3",
+      "art-80",
+      "Artículo 80. Contenido de la gestión."
     ]
   ]
 };

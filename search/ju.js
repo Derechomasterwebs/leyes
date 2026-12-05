@@ -15893,6 +15893,36 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title34",
       "art-766",
       "Artículo 766."
+    ],
+    [
+      "BOE-A-1990-9664",
+      "title4",
+      "art-69",
+      "Art. 69."
+    ],
+    [
+      "BOE-A-2003-7527",
+      "title2",
+      "art-161",
+      "Artículo 161. Infracciones del personal al servicio de "
+    ],
+    [
+      "BOE-A-2019-2979",
+      "title4",
+      "art-23",
+      "Artículo 23. Negociaciones contractuales por parte de l"
+    ],
+    [
+      "BOE-A-2019-18425",
+      "title1",
+      "art-2",
+      "Artículo 2. Solicitudes de autorización."
+    ],
+    [
+      "BOE-A-2019-18425",
+      "title1",
+      "art-3",
+      "Artículo 3. Entidades prestadoras del servicio de infor"
     ]
   ],
   "jurisdiccional": [
@@ -23995,6 +24025,24 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title54",
       "art-968",
       "Artículo 968."
+    ],
+    [
+      "BOE-A-2003-21616",
+      "title7",
+      "art-22",
+      "Artículo 22. Enajenación de la finca arrendada. Derecho"
+    ],
+    [
+      "BOE-A-1960-10905",
+      "title1",
+      "articulo-cuarto",
+      "Artículo cuarto."
+    ],
+    [
+      "BOE-A-1960-10905",
+      "title11",
+      "articulo-setenta",
+      "Artículo setenta."
     ]
   ],
   "justifican": [
@@ -24717,6 +24765,18 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title2",
       "art-7",
       "Artículo 7. Atribuciones y deberes de las personas que "
+    ],
+    [
+      "BOE-A-2026-3215",
+      "title4",
+      "art-13",
+      "Artículo 13. Procedimiento de exclusión iniciado a soli"
+    ],
+    [
+      "BOE-A-2026-3215",
+      "title10",
+      "art-26",
+      "Artículo 26. Establecimiento de reservas singulares."
     ]
   ],
   "jubilacion": [
@@ -25819,6 +25879,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title7",
       "art-155",
       "Artículo 155."
+    ],
+    [
+      "BOE-A-2003-7527",
+      "title2",
+      "art-104",
+      "Artículo 104. Situaciones determinantes de la gran inva"
     ]
   ],
   "justifique": [
@@ -27335,6 +27401,18 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title5",
       "art-49",
       "Artículo 49. Operaciones de crédito autorizadas a organ"
+    ],
+    [
+      "BOE-A-2019-2557",
+      "title2",
+      "art-5",
+      "Artículo 5. Solicitud."
+    ],
+    [
+      "BOE-A-2019-18425",
+      "title1",
+      "art-6",
+      "Artículo 6. Modificación de los estatutos sociales y am"
     ]
   ],
   "justificaron": [
@@ -30309,6 +30387,30 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title1",
       "art-2",
       "Artículo 2. Justificación de determinadas operaciones f"
+    ],
+    [
+      "BOE-A-2003-21616",
+      "title7",
+      "art-22",
+      "Artículo 22. Enajenación de la finca arrendada. Derecho"
+    ],
+    [
+      "BOE-A-1990-9664",
+      "title4",
+      "art-99",
+      "Art. 99."
+    ],
+    [
+      "BOE-A-2004-4163",
+      "title9",
+      "art-69",
+      "Artículo 69. Pago."
+    ],
+    [
+      "BOE-A-2024-25207",
+      "title1",
+      "art-7",
+      "Artículo 7. Inversiones y gastos subvencionables."
     ]
   ],
   "justificandolo": [
@@ -30395,6 +30497,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title4",
       "art-52",
       "Artículo 52. Objeto del contrato."
+    ],
+    [
+      "BOE-A-2018-13593",
+      "title1",
+      "art-3",
+      "Artículo 3. Modificación del Real Decreto 897/2017, de "
     ]
   ],
   "jueza": [
@@ -31865,6 +31973,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title20",
       "art-465",
       "Artículo 465."
+    ],
+    [
+      "BOE-A-2013-8554",
+      "title3",
+      "art-15",
+      "Artículo 15. Finalidad, alcance y elaboración."
     ]
   ],
   "justificando": [
@@ -32263,6 +32377,24 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title46",
       "art-803-ter-l",
       "Artículo 803 ter l. Demanda de solicitud de decomiso au"
+    ],
+    [
+      "BOE-A-2019-2557",
+      "title3",
+      "art-9",
+      "Artículo 9. Actuaciones periódicas y actuaciones que af"
+    ],
+    [
+      "BOE-A-1998-27047",
+      "title3",
+      "art-85",
+      "Artículo 85. Cesión de oficio de la cartera de seguros "
+    ],
+    [
+      "BOE-A-1998-27047",
+      "title3",
+      "art-122",
+      "Artículo 122. Registro administrativo de entidades aseg"
     ]
   ],
   "justificados": [
@@ -33407,6 +33539,18 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title1",
       "art-13",
       "Artículo 13. La Comisión Delegada para la Investigación"
+    ],
+    [
+      "BOE-A-2015-3439",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2019-18425",
+      "title4",
+      "art-16",
+      "Artículo 16. Requisitos de garantía."
     ]
   ],
   "jueces": [
@@ -35675,6 +35819,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title10",
       "articulo-sesenta-y-ocho",
       "Artículo sesenta y ocho."
+    ],
+    [
+      "BOE-A-1960-10905",
+      "title2",
+      "articulo-decimo",
+      "Artículo décimo."
     ]
   ],
   "juvenil": [
@@ -35995,6 +36145,18 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title4",
       "art-17",
       "Artículo 17. La Subdirección General de Información, Pr"
+    ],
+    [
+      "BOE-A-2025-1560",
+      "title2",
+      "art-5",
+      "Artículo 5. Beneficiarios."
+    ],
+    [
+      "BOE-A-2025-1560",
+      "title2",
+      "art-6",
+      "Artículo 6. Objeto de las ayudas."
     ]
   ],
   "junta": [
@@ -38157,6 +38319,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title3",
       "art-14",
       "Artículo 14. Designación, sustitución y tratamiento."
+    ],
+    [
+      "BOE-A-2023-4513",
+      "title8",
+      "art-54",
+      "Artículo 54. De la Comisión Consultiva de Protección de"
     ]
   ],
   "jurisdiccionalmente": [
@@ -39761,6 +39929,18 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title7",
       "art-108",
       "Artículo 108. Normas de gestión presupuestaria de deter"
+    ],
+    [
+      "BOE-A-1990-9664",
+      "title4",
+      "art-59",
+      "Art. 59."
+    ],
+    [
+      "BOE-A-1998-27047",
+      "title3",
+      "art-76",
+      "Artículo 76. Pólizas y tarifas de primas."
     ]
   ],
   "justificandose": [
@@ -39805,6 +39985,18 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title4",
       "art-106",
       "Artículo 106. Documentación necesaria."
+    ],
+    [
+      "BOE-A-2015-1161",
+      "title3",
+      "art-11",
+      "Artículo 11. Planificación de las actuaciones."
+    ],
+    [
+      "BOE-A-2019-6607",
+      "title3",
+      "art-30",
+      "Artículo 30. Requisitos de las nuevas plantaciones."
     ]
   ],
   "justificarlo": [
@@ -40007,6 +40199,36 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title3",
       "art-23",
       "Artículo 23."
+    ],
+    [
+      "BOE-A-2025-1560",
+      "title4",
+      "art-79",
+      "Artículo 79. Medidas extraordinarias de Seguridad Socia"
+    ],
+    [
+      "BOE-A-1998-27047",
+      "title3",
+      "art-100",
+      "Artículo 100. Establecimiento de sucursales."
+    ],
+    [
+      "BOE-A-1998-27047",
+      "title3",
+      "art-102",
+      "Artículo 102. Actividades en régimen de libre prestació"
+    ],
+    [
+      "BOE-A-1998-27047",
+      "title4",
+      "art-132",
+      "Artículo 132. Determinación de las condiciones de ejerc"
+    ],
+    [
+      "BOE-A-1998-27047",
+      "title4",
+      "art-136",
+      "Artículo 136. Establecimiento de sucursales."
     ]
   ],
   "justificante": [
@@ -40867,6 +41089,30 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title3",
       "art-2-2",
       "Artículo 2. Obligación de expedir factura."
+    ],
+    [
+      "BOE-A-2003-7527",
+      "title2",
+      "art-83",
+      "Artículo 83. Obligación de conservación, custodia y uti"
+    ],
+    [
+      "BOE-A-2004-4163",
+      "title7",
+      "art-41",
+      "Artículo 41. Documentos acreditativos de la referencia "
+    ],
+    [
+      "BOE-A-2004-4163",
+      "title7",
+      "art-46",
+      "Artículo 46. Constancia de la referencia catastral en d"
+    ],
+    [
+      "BOE-A-2004-4163",
+      "title7",
+      "art-49",
+      "Artículo 49. Constatación de la referencia catastral."
     ]
   ],
   "justificandolas": [
@@ -41405,6 +41651,24 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title1",
       "art-2",
       "Artículo 2. Justificación de determinadas operaciones f"
+    ],
+    [
+      "BOE-A-2024-25207",
+      "title1",
+      "art-10",
+      "Artículo 10. Documentación que acompaña a la solicitud."
+    ],
+    [
+      "BOE-A-2026-2726",
+      "title5",
+      "art-20",
+      "Artículo 20. Solicitud y comunicación del reconocimient"
+    ],
+    [
+      "BOE-A-1998-27047",
+      "title3",
+      "art-77",
+      "Artículo 77. Normas generales sobre bases técnicas."
     ]
   ],
   "justificables": [
@@ -42313,6 +42577,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title5",
       "art-108",
       "Artículo 108."
+    ],
+    [
+      "BOE-A-2003-7527",
+      "title2",
+      "art-89",
+      "Artículo 89. Acreditación del proceso patológico."
     ]
   ],
   "justificaciones": [
@@ -42675,6 +42945,90 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title2",
       "art-7",
       "Artículo 7. Condiciones sobre ubicación y separación sa"
+    ],
+    [
+      "BOE-A-1990-9664",
+      "title4",
+      "art-72",
+      "Art. 72."
+    ],
+    [
+      "BOE-A-2026-3215",
+      "title3",
+      "art-8",
+      "Artículo 8. Resolución."
+    ],
+    [
+      "BOE-A-2026-3215",
+      "title4",
+      "art-12",
+      "Artículo 12. Procedimiento de exclusión iniciado de ofi"
+    ],
+    [
+      "BOE-A-2026-3215",
+      "title4",
+      "art-13",
+      "Artículo 13. Procedimiento de exclusión iniciado a soli"
+    ],
+    [
+      "BOE-A-2026-3215",
+      "title8",
+      "art-20",
+      "Artículo 20. Procedimiento de alteración de la oferta d"
+    ],
+    [
+      "BOE-A-2026-3215",
+      "title8",
+      "art-21",
+      "Artículo 21. Revisión del precio industrial máximo de p"
+    ],
+    [
+      "BOE-A-2026-3215",
+      "title8",
+      "art-22",
+      "Artículo 22. Procedimiento iniciado de oficio para la r"
+    ],
+    [
+      "BOE-A-2014-1331",
+      "title4",
+      "art-10",
+      "Artículo 10. Principios generales para el reembolso de "
+    ],
+    [
+      "BOE-A-1997-11825",
+      "title2",
+      "art-6",
+      "Artículo 6. Información pública y trámite de audiencia."
+    ],
+    [
+      "BOE-A-1998-27047",
+      "title3",
+      "art-4",
+      "Artículo 4. Solicitud y autorización administrativa."
+    ],
+    [
+      "BOE-A-1998-27047",
+      "title3",
+      "art-6",
+      "Artículo 6. Efectos de la autorización. Entidades no au"
+    ],
+    [
+      "BOE-A-1998-27047",
+      "title3",
+      "art-25",
+      "Artículo 25. Peculiaridades del programa de actividades"
+    ],
+    [
+      "BOE-A-1998-27047",
+      "title3",
+      "art-27",
+      "Artículo 27. Capital social y fondo mutual."
+    ],
+    [
+      "BOE-A-1998-27047",
+      "title3",
+      "art-100",
+      "Artículo 100. Establecimiento de sucursales."
     ]
   ],
   "justificase": [
@@ -44485,6 +44839,42 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title13",
       "art-87",
       "Artículo 87. Funcionarios jubilados."
+    ],
+    [
+      "BOE-A-2003-7527",
+      "title2",
+      "art-6",
+      "Artículo 6. Mutualistas."
+    ],
+    [
+      "BOE-A-2003-7527",
+      "title2",
+      "art-9",
+      "Artículo 9. Altas."
+    ],
+    [
+      "BOE-A-2003-7527",
+      "title2",
+      "art-16",
+      "Artículo 16. Beneficiarios en caso de fallecimiento, se"
+    ],
+    [
+      "BOE-A-2003-7527",
+      "title2",
+      "art-23",
+      "Artículo 23. Sujetos obligados al cumplimiento de la ob"
+    ],
+    [
+      "BOE-A-2003-7527",
+      "title2",
+      "art-24",
+      "Artículo 24. Nacimiento, duración y extinción de la obl"
+    ],
+    [
+      "BOE-A-2003-7527",
+      "title2",
+      "art-67",
+      "Artículo 67. Beneficiarios de asistencia sanitaria por "
     ]
   ],
   "jurista": [
@@ -44529,6 +44919,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title3",
       "art-20",
       "Artículo 20. Comité de selección."
+    ],
+    [
+      "BOE-A-1980-21166",
+      "title3",
+      "art-24",
+      "Artículo 24."
     ]
   ],
   "juro": [
@@ -44601,6 +44997,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title1",
       "articulo-unico-modificaciones-de-la-ley-organica-del-poder-j",
       "Artículo único. Modificaciones de la Ley Orgánica del P"
+    ],
+    [
+      "BOE-A-2026-2726",
+      "title5",
+      "art-21",
+      "Artículo 21. Incomparecencia a reconocimiento médico."
     ]
   ],
   "jubilarse": [
@@ -44683,6 +45085,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title32",
       "art-724",
       "Artículo 724."
+    ],
+    [
+      "BOE-A-2015-3439",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "juzgar": [
@@ -45079,6 +45487,30 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title5",
       "art-108",
       "Artículo 108."
+    ],
+    [
+      "BOE-A-1990-9664",
+      "title3",
+      "art-43",
+      "Art. 43."
+    ],
+    [
+      "BOE-A-1990-9664",
+      "title4",
+      "art-66",
+      "Art. 66."
+    ],
+    [
+      "BOE-A-2025-1560",
+      "title2",
+      "art-24",
+      "Artículo 24. Procedimiento de concesión."
+    ],
+    [
+      "BOE-A-1960-10905",
+      "title12",
+      "articulo-noventa-y-siete",
+      "Artículo noventa y siete."
     ]
   ],
   "juzguen": [
@@ -45443,6 +45875,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title51",
       "art-846-bis-3",
       "Artículo 846 bis c)"
+    ],
+    [
+      "BOE-A-2015-3439",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "juan": [
@@ -45821,6 +46259,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title46",
       "art-803-ter-p",
       "Artículo 803 ter p. Efectos de la sentencia de decomiso"
+    ],
+    [
+      "BOE-A-2015-3439",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "juzgador": [
@@ -45861,6 +46305,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title4",
       "art-83",
       "Artículo 83."
+    ],
+    [
+      "BOE-A-2015-3439",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "juzga": [
@@ -46497,6 +46947,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title17",
       "art-20-2",
       "Artículo 20. Condiciones para las nuevas modificaciones"
+    ],
+    [
+      "BOE-A-2014-1331",
+      "title5",
+      "art-17",
+      "Artículo 17. Causas de denegación de la autorización pr"
     ]
   ],
   "justificaren": [
@@ -47779,6 +48235,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title5",
       "art-103",
       "Artículo 103. Asistencia al jubilado."
+    ],
+    [
+      "BOE-A-2003-7527",
+      "title2",
+      "art-131",
+      "Artículo 131. Asistencia al pensionista."
     ]
   ],
   "jure": [

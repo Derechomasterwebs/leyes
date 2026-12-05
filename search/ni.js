@@ -4783,6 +4783,18 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title52",
       "art-850",
       "Artículo 850."
+    ],
+    [
+      "BOE-A-2013-8554",
+      "title2",
+      "art-14-bis",
+      "Artículo 14 bis. Otras prácticas comerciales desleales."
+    ],
+    [
+      "BOE-A-1960-10905",
+      "title12",
+      "articulo-ciento-nueve",
+      "Artículo ciento nueve."
     ]
   ],
   "ninos": [
@@ -6067,6 +6079,18 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title2",
       "art-113",
       "Artículo 113. Actuaciones subvencionables."
+    ],
+    [
+      "BOE-A-1990-9664",
+      "title2",
+      "art-18",
+      "Art. 18."
+    ],
+    [
+      "BOE-A-1990-9664",
+      "title2",
+      "art-23",
+      "Art. 23."
     ]
   ],
   "niquel": [
@@ -6473,6 +6497,24 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title1",
       "art-4",
       "Artículo 4. Notificación de la importación."
+    ],
+    [
+      "BOE-A-2019-2979",
+      "title3",
+      "art-21",
+      "Artículo 21. Deber de información sobre las organizacio"
+    ],
+    [
+      "BOE-A-2019-16636",
+      "title1",
+      "art-11",
+      "Artículo 11. Establecimientos importadores de piensos."
+    ],
+    [
+      "BOE-A-2019-6607",
+      "title2",
+      "art-23",
+      "Artículo 23. Reconocimiento de las organizaciones de pr"
     ]
   ],
   "nie": [
@@ -6637,6 +6679,12 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title3",
       "art-7",
       "Artículo 7. Certificación de los niveles Intermedio y A"
+    ],
+    [
+      "BOE-A-2015-2670",
+      "title2",
+      "art-4",
+      "Artículo 4. Alumno piloto."
     ]
   ],
   "nietos": [
@@ -6759,6 +6807,12 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title2",
       "art-10",
       "Artículo 10. Documentación acreditativa."
+    ],
+    [
+      "BOE-A-1995-26716",
+      "title3",
+      "art-67-bis",
+      "Artículo 67 bis. Ayudas de asistencia social autorizada"
     ]
   ],
   "ninas": [
@@ -8051,6 +8105,12 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title33",
       "art-510",
       "Artículo 510."
+    ],
+    [
+      "BOE-A-2015-3439",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "niepi": [
@@ -8723,6 +8783,12 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title3",
       "art-125",
       "Artículo 125. Deber particular de información en los se"
+    ],
+    [
+      "BOE-A-1998-27047",
+      "title3",
+      "art-105-bis",
+      "Artículo 105 bis. Deber particular de información en el"
     ]
   ],
   "nitrox": [
@@ -8801,6 +8867,12 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title2",
       "art-1",
       "Artículo 1. Concepto."
+    ],
+    [
+      "BOE-A-1980-21166",
+      "title3",
+      "art-23",
+      "Artículo 23."
     ]
   ],
   "nio": [

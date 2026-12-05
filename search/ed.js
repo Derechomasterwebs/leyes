@@ -2129,6 +2129,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title28",
       "art-643",
       "Artículo 643."
+    ],
+    [
+      "BOE-A-1960-10905",
+      "title14",
+      "articulo-ciento-veintinueve",
+      "Artículo ciento veintinueve."
     ]
   ],
   "edicto": [
@@ -2263,6 +2269,18 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title46",
       "art-803-ter-j",
       "Artículo 803 ter j. Legitimación pasiva y citación a ju"
+    ],
+    [
+      "BOE-A-2004-4163",
+      "title4",
+      "art-27",
+      "Artículo 27. Elaboración, aprobación e impugnación de l"
+    ],
+    [
+      "BOE-A-2004-4163",
+      "title4",
+      "art-30",
+      "Artículo 30. Procedimiento simplificado de valoración c"
     ]
   ],
   "editar": [
@@ -2301,6 +2319,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title1",
       "art-17",
       "Artículo 17. Departamento de Publicaciones y Fomento de"
+    ],
+    [
+      "BOE-A-2026-2726",
+      "title3",
+      "art-11",
+      "Artículo 11. Requisitos del sistema de gestión de la in"
     ]
   ],
   "educacion": [
@@ -7969,6 +7993,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title2",
       "art-7",
       "Artículo 7. La Casa de la Arquitectura."
+    ],
+    [
+      "BOE-A-1998-27047",
+      "title3",
+      "art-78",
+      "Artículo 78. Peculiaridades de las bases técnicas en lo"
     ]
   ],
   "edificio": [
@@ -10297,6 +10327,18 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title1",
       "art-3",
       "Artículo 3. Composición del Observatorio de la Lectura "
+    ],
+    [
+      "BOE-A-2018-16903",
+      "title1",
+      "art-3",
+      "Artículo 3. Otras definiciones."
+    ],
+    [
+      "BOE-A-2018-16903",
+      "title1",
+      "art-4",
+      "Artículo 4. Distribución de la compensación en cada mod"
     ]
   ],
   "editorial": [
@@ -10659,6 +10701,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title3",
       "art-18",
       "Artículo 18. Vicepresidencias."
+    ],
+    [
+      "BOE-A-2018-16903",
+      "title1",
+      "art-2",
+      "Artículo 2. Publicaciones asimiladas a libro."
     ]
   ],
   "editor": [
@@ -11785,6 +11833,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title6",
       "art-120",
       "Artículo 120."
+    ],
+    [
+      "BOE-A-2015-3439",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "editara": [
@@ -12217,6 +12271,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title9",
       "art-79",
       "Artículo 79. La receta médica y la prescripción hospita"
+    ],
+    [
+      "BOE-A-2018-16903",
+      "title1",
+      "art-2",
+      "Artículo 2. Publicaciones asimiladas a libro."
     ]
   ],
   "educador": [
@@ -12267,6 +12327,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title29",
       "art-372",
       "Artículo 372."
+    ],
+    [
+      "BOE-A-2015-3439",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "educadores": [
@@ -12501,6 +12567,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title6",
       "art-33",
       "Artículo 33. Objeto del programa."
+    ],
+    [
+      "BOE-A-2004-4163",
+      "title4",
+      "art-23",
+      "Artículo 23. Criterios y límites del valor catastral."
     ]
   ],
   "editen": [
@@ -12823,6 +12895,18 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title2",
       "art-9",
       "Artículo 9. Consideraciones sobre la subvencionabilidad"
+    ],
+    [
+      "BOE-A-2019-6607",
+      "title3",
+      "art-29",
+      "Artículo 29. Obligaciones de las personas beneficiarias"
+    ],
+    [
+      "BOE-A-2019-6607",
+      "title3",
+      "art-30",
+      "Artículo 30. Requisitos de las nuevas plantaciones."
     ]
   ],
   "edafoclimaticamente": [

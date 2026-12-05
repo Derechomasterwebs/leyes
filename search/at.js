@@ -6841,6 +6841,18 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title49",
       "art-826",
       "Artículo 826."
+    ],
+    [
+      "BOE-A-2020-15394",
+      "title3",
+      "art-14",
+      "Artículo 14. Protección a la maternidad, igualdad, viol"
+    ],
+    [
+      "BOE-A-2015-3439",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "ateniendose": [
@@ -10291,6 +10303,30 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title4",
       "art-22",
       "Artículo 22. Funciones de los Consejeros y Consejeras."
+    ],
+    [
+      "BOE-A-1990-9664",
+      "title4",
+      "art-74",
+      "Art. 74."
+    ],
+    [
+      "BOE-A-2018-13593",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación de la Ley 24/2013, de 26 de di"
+    ],
+    [
+      "BOE-A-2015-3439",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2014-1331",
+      "title3",
+      "art-8",
+      "Artículo 8. Información a facilitar por los proveedores"
     ]
   ],
   "atienden": [
@@ -10455,6 +10491,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title3",
       "art-7",
       "Artículo 7. Estudios comprendidos y cuantías."
+    ],
+    [
+      "BOE-A-2003-7527",
+      "title2",
+      "art-129",
+      "Artículo 129. Concepto."
     ]
   ],
   "atiendan": [
@@ -12123,6 +12165,18 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title52",
       "art-894",
       "Artículo 894."
+    ],
+    [
+      "BOE-A-2015-3439",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2019-11398",
+      "title5",
+      "art-41",
+      "Artículo 41. Comisiones de servicio con ocupación tempo"
     ]
   ],
   "atenuar": [
@@ -12257,6 +12311,30 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title4",
       "art-92",
       "Artículo 92."
+    ],
+    [
+      "BOE-A-2015-3439",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2023-4513",
+      "title7",
+      "art-40",
+      "Artículo 40. Supuestos de exención y atenuación de la s"
+    ],
+    [
+      "BOE-A-1998-27047",
+      "title2",
+      "art-3",
+      "Artículo 3. Ámbito objetivo."
+    ],
+    [
+      "BOE-A-1998-27047",
+      "title3",
+      "art-83",
+      "Artículo 83. Publicidad del acuerdo de disolución."
     ]
   ],
   "atribuir": [
@@ -12911,6 +12989,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title14",
       "art-95",
       "Artículo 95. Elecciones y mandato."
+    ],
+    [
+      "BOE-A-1991-14392",
+      "title3",
+      "art-7",
+      "Artículo 7. Titularidad de los elementos patrimoniales."
     ]
   ],
   "atribuira": [
@@ -13249,6 +13333,36 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title45",
       "art-803-bis-i",
       "Artículo 803 bis i. Conversión del decreto en sentencia"
+    ],
+    [
+      "BOE-A-1991-14392",
+      "title3",
+      "art-7",
+      "Artículo 7. Titularidad de los elementos patrimoniales."
+    ],
+    [
+      "BOE-A-2020-6838",
+      "title3",
+      "art-14",
+      "Artículo 14. Gestión del FIDI."
+    ],
+    [
+      "BOE-A-2020-6838",
+      "title3",
+      "art-15",
+      "Artículo 15. Agente gestor de la cobertura de riesgos p"
+    ],
+    [
+      "BOE-A-2020-6838",
+      "title3",
+      "art-15-2",
+      "Artículo 15. bis. Agente gestor de las operaciones con "
+    ],
+    [
+      "BOE-A-2004-4163",
+      "title3",
+      "art-9",
+      "Artículo 9. Titulares catastrales y representación."
     ]
   ],
   "atribuyen": [
@@ -16577,6 +16691,18 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title1",
       "art-3",
       "Artículo 3. Procedimiento para solicitar el reconocimie"
+    ],
+    [
+      "BOE-A-1990-9664",
+      "title4",
+      "art-73",
+      "Art. 73."
+    ],
+    [
+      "BOE-A-1990-9664",
+      "title4",
+      "art-74",
+      "Art. 74."
     ]
   ],
   "atribuirle": [
@@ -17675,6 +17801,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title2",
       "art-4",
       "Artículo 4. Modificaciones de la Ley 34/2002, de 11 de "
+    ],
+    [
+      "BOE-A-2015-3439",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "atmosferico": [
@@ -18259,6 +18391,18 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title27",
       "art-325",
       "Artículo 325."
+    ],
+    [
+      "BOE-A-2015-3439",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-1960-10905",
+      "title3",
+      "articulo-once",
+      "Artículo once."
     ]
   ],
   "atendido": [
@@ -18915,6 +19059,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title7",
       "art-110",
       "Artículo 110. Retenciones a practicar a las Entidades l"
+    ],
+    [
+      "BOE-A-2018-13593",
+      "title1",
+      "art-3",
+      "Artículo 3. Modificación del Real Decreto 897/2017, de "
     ]
   ],
   "atengan": [
@@ -19341,6 +19491,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto, finalidad y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-1991-14392",
+      "title4",
+      "art-24",
+      "Artículo 24. Demás bienes y derechos de contenido econó"
     ]
   ],
   "atenuantes": [
@@ -19457,6 +19613,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title32",
       "art-733",
       "Artículo 733."
+    ],
+    [
+      "BOE-A-2015-3439",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "atribuible": [
@@ -19789,6 +19951,18 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title7",
       "art-91",
       "Artículo 91. Participación de los municipios en los tri"
+    ],
+    [
+      "BOE-A-1998-27047",
+      "title3",
+      "art-60",
+      "Artículo 60. Patrimonio propio no comprometido de los g"
+    ],
+    [
+      "BOE-A-1998-27047",
+      "title3",
+      "art-93",
+      "Artículo 93. Infracciones muy graves."
     ]
   ],
   "atribuyera": [
@@ -20117,6 +20291,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title35",
       "art-770",
       "Artículo 770."
+    ],
+    [
+      "BOE-A-2019-18425",
+      "title1",
+      "art-2",
+      "Artículo 2. Solicitudes de autorización."
     ]
   ],
   "atraido": [
@@ -20907,6 +21087,18 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title11",
       "articulo-setenta-y-siete",
       "Artículo setenta y siete."
+    ],
+    [
+      "BOE-A-2022-16402",
+      "title2",
+      "art-4",
+      "Artículo 4. Operación de ultraligeros."
+    ],
+    [
+      "BOE-A-1960-10905",
+      "title17",
+      "articulo-ciento-cuarenta-y-siete",
+      "Artículo ciento cuarenta y siete."
     ]
   ],
   "ataudes": [
@@ -21237,6 +21429,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title3",
       "art-56-quater-2",
       "Artículo 56 quater 2."
+    ],
+    [
+      "BOE-A-1991-7271",
+      "title1",
+      "art-7",
+      "Artículo 7. Régimen de autorizaciones a la ONCE en mate"
     ]
   ],
   "atribuyese": [
@@ -21257,6 +21455,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title30",
       "art-403",
       "Artículo 403."
+    ],
+    [
+      "BOE-A-2015-3439",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "atinentes": [
@@ -21773,6 +21977,30 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title3",
       "art-7",
       "Artículo 7. Estudios comprendidos y cuantías."
+    ],
+    [
+      "BOE-A-1980-21166",
+      "title3",
+      "art-21",
+      "Artículo 21."
+    ],
+    [
+      "BOE-A-2020-6838",
+      "title3",
+      "art-14",
+      "Artículo 14. Gestión del FIDI."
+    ],
+    [
+      "BOE-A-2019-11398",
+      "title4",
+      "art-30",
+      "Artículo 30. Criterios generales para la asignación de "
+    ],
+    [
+      "BOE-A-2008-821",
+      "title1",
+      "art-5",
+      "Artículo 5. Modalidades de becas y ayudas al estudio."
     ]
   ],
   "atribuyendoles": [
@@ -21935,6 +22163,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title6",
       "art-160",
       "Artículo 160."
+    ],
+    [
+      "BOE-A-2015-3439",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "atendran": [
@@ -22935,6 +23169,30 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title5",
       "art-16",
       "Artículo 16. Contestación al discurso de ingreso."
+    ],
+    [
+      "BOE-A-2015-9735",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-20-2007-de-11-de-jul",
+      "Artículo primero. Modificación de la Ley 20/2007, de 11"
+    ],
+    [
+      "BOE-A-2015-9735",
+      "title1",
+      "articulo-tercero-modificacion-de-la-ley-5-2011-de-29-de-marz",
+      "Artículo tercero. Modificación de la Ley 5/2011, de 29 "
+    ],
+    [
+      "BOE-A-2012-13647",
+      "title1",
+      "art-4",
+      "Artículo 4. Oferta de productos ortoprotésicos del Sist"
+    ],
+    [
+      "BOE-A-1995-26716",
+      "title2",
+      "art-1",
+      "Artículo 1. Normas reguladoras."
     ]
   ],
   "atentar": [
@@ -23075,6 +23333,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title2",
       "art-4",
       "Artículo 4. Modificaciones de la Ley 34/2002, de 11 de "
+    ],
+    [
+      "BOE-A-2015-3439",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "atane": [
@@ -23263,6 +23527,18 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title1",
       "articulo-cuarto-modificacion-del-real-decreto-1363-2018-de-2",
       "Artículo cuarto. Modificación del Real Decreto 1363/201"
+    ],
+    [
+      "BOE-A-2019-18425",
+      "title5",
+      "art-23",
+      "Artículo 23. Entidades de pago de carácter híbrido."
+    ],
+    [
+      "BOE-A-2019-6607",
+      "title2",
+      "art-15",
+      "Artículo 15. Información y mantenimiento de los registr"
     ]
   ],
   "atraviesen": [
@@ -23637,6 +23913,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title6",
       "art-64",
       "Artículo 64. Importe de los pagos a cuenta en Ceuta y M"
+    ],
+    [
+      "BOE-A-1990-9664",
+      "title3",
+      "art-26",
+      "Art. 26."
     ]
   ],
   "atipicas": [
@@ -23849,6 +24131,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title6",
       "art-105",
       "Artículo 105. Condiciones de ejecución del contrato de "
+    ],
+    [
+      "BOE-A-1998-27047",
+      "title3",
+      "art-65",
+      "Artículo 65. Libros y registros contables de las entida"
     ]
   ],
   "atendiere": [
@@ -24357,6 +24645,24 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title4",
       "art-66",
       "Artículo 66."
+    ],
+    [
+      "BOE-A-2015-3439",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2023-4513",
+      "title4",
+      "art-25",
+      "Artículo 25. Información sobre los canales interno y ex"
+    ],
+    [
+      "BOE-A-2023-4513",
+      "title7",
+      "art-40",
+      "Artículo 40. Supuestos de exención y atenuación de la s"
     ]
   ],
   "atenderlas": [
@@ -24577,6 +24883,18 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title20",
       "art-148",
       "Artículo 148. Condiciones de la autorización."
+    ],
+    [
+      "BOE-A-2019-16636",
+      "title1",
+      "art-14",
+      "Artículo 14. Comisión Nacional de Coordinación en mater"
+    ],
+    [
+      "BOE-A-1998-27047",
+      "title3",
+      "art-61",
+      "Artículo 61. Cuantía mínima del margen de solvencia en "
     ]
   ],
   "atributo": [
@@ -24821,6 +25139,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title36",
       "art-613",
       "Artículo 613."
+    ],
+    [
+      "BOE-A-2015-3439",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "aterrizaje": [
@@ -24997,6 +25321,30 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title6",
       "art-81",
       "Artículo 81. Tasa de aterrizaje."
+    ],
+    [
+      "BOE-A-2022-16402",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2022-16402",
+      "title1",
+      "art-2",
+      "Artículo 2. Exclusiones."
+    ],
+    [
+      "BOE-A-1960-10905",
+      "title4",
+      "articulo-veintiuno",
+      "Artículo veintiuno."
+    ],
+    [
+      "BOE-A-1960-10905",
+      "title7",
+      "articulo-cuarenta-y-siete",
+      "Artículo cuarenta y siete."
     ]
   ],
   "atacar": [
@@ -25601,6 +25949,18 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title7",
       "art-33",
       "Artículo 33. Alturas mínimas en vuelos con reglas de vu"
+    ],
+    [
+      "BOE-A-2015-2670",
+      "title2",
+      "art-5",
+      "Artículo 5. Instrucción."
+    ],
+    [
+      "BOE-A-2015-2670",
+      "title3",
+      "art-9",
+      "Artículo 9. Habilitaciones."
     ]
   ],
   "aterrice": [
@@ -26395,6 +26755,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title4",
       "art-46",
       "Artículo 46. Limitación del importe de la revalorizació"
+    ],
+    [
+      "BOE-A-2015-3439",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "atractivos": [
@@ -26403,6 +26769,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title1",
       "art-16",
       "Artículo 16. Plan extraordinario de promoción internaci"
+    ],
+    [
+      "BOE-A-2019-2979",
+      "title5",
+      "art-27",
+      "Artículo 27. Funciones de la Organización Interprofesio"
     ]
   ],
   "atestados": [
@@ -27337,6 +27709,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title27",
       "art-325",
       "Artículo 325."
+    ],
+    [
+      "BOE-A-2015-3439",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "atestiguara": [
@@ -27517,6 +27895,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title3",
       "art-26",
       "Artículo 26. Régimen general de cotización."
+    ],
+    [
+      "BOE-A-2003-7527",
+      "title2",
+      "art-27",
+      "Artículo 27. Régimen general de cotización."
     ]
   ],
   "atropellados": [
@@ -27897,6 +28281,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title34",
       "art-550",
       "Artículo 550."
+    ],
+    [
+      "BOE-A-2015-3439",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "atenidas": [
@@ -27935,6 +28325,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title22",
       "art-286-ter",
       "Artículo 286 ter."
+    ],
+    [
+      "BOE-A-2015-3439",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "atentatorio": [
@@ -27987,6 +28383,56 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title3",
       "art-14",
       "Artículo 14. Infracciones."
+    ]
+  ],
+  "atmb": [
+    [
+      "BOE-A-2025-1560",
+      "title2",
+      "art-60",
+      "Artículo 60. Criterios objetivos para la determinación "
+    ]
+  ],
+  "atm": [
+    [
+      "BOE-A-2025-1560",
+      "title2",
+      "art-61",
+      "Artículo 61. Determinación de los ingresos procedentes "
+    ]
+  ],
+  "atana": [
+    [
+      "BOE-A-2019-18425",
+      "title1",
+      "art-4",
+      "Artículo 4. Régimen de registro y condiciones de las en"
+    ]
+  ],
+  "atpl": [
+    [
+      "BOE-A-2015-2670",
+      "title2",
+      "art-5",
+      "Artículo 5. Instrucción."
+    ],
+    [
+      "BOE-A-2015-2670",
+      "title2",
+      "art-7",
+      "Artículo 7. Examinador."
+    ],
+    [
+      "BOE-A-2015-2670",
+      "title3",
+      "art-13",
+      "Artículo 13. Convalidaciones."
+    ],
+    [
+      "BOE-A-2022-16402",
+      "title2",
+      "art-4",
+      "Artículo 4. Operación de ultraligeros."
     ]
   ]
 };

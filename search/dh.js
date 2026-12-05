@@ -16,5 +16,21 @@ window.BOE_SEARCH_SHARDS["dh"] = {
       "art-31",
       "Artículo 31. Examen técnico."
     ]
+  ],
+  "dhs": [
+    [
+      "BOE-A-2018-13593",
+      "title1",
+      "art-16",
+      "Artículo 16. Modificación del Real Decreto 1164/2001, d"
+    ]
+  ],
+  "dha": [
+    [
+      "BOE-A-2018-13593",
+      "title1",
+      "art-16",
+      "Artículo 16. Modificación del Real Decreto 1164/2001, d"
+    ]
   ]
 };

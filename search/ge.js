@@ -3457,6 +3457,48 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title5",
       "art-18",
       "Artículo 18. Dirección de Programación y Seguimiento Ec"
+    ],
+    [
+      "BOE-A-2020-6838",
+      "title3",
+      "art-15",
+      "Artículo 15. Agente gestor de la cobertura de riesgos p"
+    ],
+    [
+      "BOE-A-2015-14283",
+      "title2",
+      "art-11",
+      "Artículo 11. Tramitación de las ayudas."
+    ],
+    [
+      "BOE-A-2015-14283",
+      "title3",
+      "art-18",
+      "Artículo 18. Gestión de las ayudas."
+    ],
+    [
+      "BOE-A-2015-14283",
+      "title3",
+      "art-19",
+      "Artículo 19. Financiación de las ayudas."
+    ],
+    [
+      "BOE-A-1998-27047",
+      "title3",
+      "art-28-bis",
+      "Artículo 28 bis. Cómputo de las participaciones signifi"
+    ],
+    [
+      "BOE-A-1998-27047",
+      "title3",
+      "art-67",
+      "Artículo 67. Grupo consolidable de entidades asegurador"
+    ],
+    [
+      "BOE-A-1995-26716",
+      "title3",
+      "art-84",
+      "Artículo 84. Reintegro de cantidades indebidamente perc"
     ]
   ],
   "gestionados": [
@@ -5599,6 +5641,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title8",
       "art-43",
       "Artículo 43. Altos estudios profesionales."
+    ],
+    [
+      "BOE-A-2024-25207",
+      "title1",
+      "art-5",
+      "Artículo 5. Requisitos de los proyectos de inversión."
+    ],
+    [
+      "BOE-A-2024-25207",
+      "title1",
+      "art-7",
+      "Artículo 7. Inversiones y gastos subvencionables."
     ]
   ],
   "gestores": [
@@ -8299,6 +8353,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-2-bis",
       "Artículo 2 bis. Factura electrónica en el sector privad"
+    ],
+    [
+      "BOE-A-2023-4513",
+      "title2",
+      "art-10",
+      "Artículo 10. Entidades obligadas del sector privado."
     ]
   ],
   "gestionara": [
@@ -8793,6 +8853,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title7",
       "art-41",
       "Artículo 41. Cargos de la Junta Directiva: Responsabili"
+    ],
+    [
+      "BOE-A-2020-6838",
+      "title3",
+      "art-15",
+      "Artículo 15. Agente gestor de la cobertura de riesgos p"
+    ],
+    [
+      "BOE-A-2012-13647",
+      "title1",
+      "art-10",
+      "Artículo 10. Información sobre prestación ortoprotésica"
     ]
   ],
   "genere": [
@@ -9491,6 +9563,24 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title6",
       "art-66",
       "Artículo 66. Mínimo personal y familiar."
+    ],
+    [
+      "BOE-A-2015-3439",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2023-4513",
+      "title2",
+      "art-14",
+      "Artículo 14. Medios compartidos en el sector público."
+    ],
+    [
+      "BOE-A-1998-27047",
+      "title3",
+      "art-20",
+      "Artículo 20. Limitaciones en la gestión."
     ]
   ],
   "gerentes": [
@@ -9595,6 +9685,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title22",
       "art-288-bis",
       "Artículo 288 bis."
+    ],
+    [
+      "BOE-A-1995-26716",
+      "title2",
+      "art-13",
+      "Artículo 13. Actividades preventivas."
+    ],
+    [
+      "BOE-A-1995-26716",
+      "title2",
+      "art-42",
+      "Artículo 42. Colaboración de los directivos."
     ]
   ],
   "geograficos": [
@@ -14889,6 +14991,30 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title5",
       "art-69",
       "Artículo 69. Procedimiento de compensación y abono de c"
+    ],
+    [
+      "BOE-A-1990-9664",
+      "title2",
+      "art-21",
+      "Art. 21."
+    ],
+    [
+      "BOE-A-2019-11398",
+      "title6",
+      "art-50",
+      "Artículo 50. Tipología de derechos preferentes."
+    ],
+    [
+      "BOE-A-1998-27047",
+      "title3",
+      "art-60",
+      "Artículo 60. Patrimonio propio no comprometido de los g"
+    ],
+    [
+      "BOE-A-1996-754",
+      "title3",
+      "art-14",
+      "Artículo 14. Régimen contable, presupuestario y fiscal."
     ]
   ],
   "geografico": [
@@ -16251,6 +16377,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title6",
       "art-54",
       "Artículo 54. Procedimiento de concesión de las ayudas."
+    ],
+    [
+      "BOE-A-2025-1560",
+      "title2",
+      "art-18",
+      "Artículo 18. Reducción del precio de los abonos y títul"
     ]
   ],
   "genitales": [
@@ -17013,6 +17145,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title4",
       "art-48",
       "Artículo 48. Programa nacional de conservación y utiliz"
+    ],
+    [
+      "BOE-A-2015-3439",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "genealogico": [
@@ -18309,6 +18447,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title2",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2018-10752",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-16-2003-de-28-de-may",
+      "Artículo primero. Modificación de la Ley 16/2003, de 28"
     ]
   ],
   "generador": [
@@ -18581,6 +18725,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title22",
       "art-260",
       "Artículo 260."
+    ],
+    [
+      "BOE-A-2015-3439",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "generalista": [
@@ -19541,6 +19691,30 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title2",
       "art-4",
       "Artículo 4. Inscripción en el Registro de variedades co"
+    ],
+    [
+      "BOE-A-2018-13593",
+      "title3",
+      "art-21",
+      "Artículo 21. Modificación de la Ley 24/2013, de 26 de d"
+    ],
+    [
+      "BOE-A-1991-7271",
+      "title1",
+      "art-3",
+      "Artículo 3. Medios económicos."
+    ],
+    [
+      "BOE-A-2004-4163",
+      "title5",
+      "art-33",
+      "Artículo 33. Concepto."
+    ],
+    [
+      "BOE-A-2023-4513",
+      "title2",
+      "art-5",
+      "Artículo 5. Sistema interno de información."
     ]
   ],
   "generan": [
@@ -19825,6 +19999,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title23",
       "art-588-ter-b",
       "Artículo 588 ter b. Ámbito."
+    ],
+    [
+      "BOE-A-2019-11398",
+      "title6",
+      "art-50",
+      "Artículo 50. Tipología de derechos preferentes."
     ]
   ],
   "geolocalizacion": [
@@ -21675,6 +21855,36 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title6",
       "art-66",
       "Artículo 66. Mínimo personal y familiar."
+    ],
+    [
+      "BOE-A-2015-3439",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2019-11398",
+      "title6",
+      "art-50",
+      "Artículo 50. Tipología de derechos preferentes."
+    ],
+    [
+      "BOE-A-1998-27047",
+      "title3",
+      "art-52",
+      "Artículo 52. Valoración de las inversiones de las provi"
+    ],
+    [
+      "BOE-A-1960-10905",
+      "title9",
+      "articulo-cincuenta-y-tres-bis-vigilancia-y-medidas-de-ejecuc",
+      "Artículo cincuenta y tres bis. Vigilancia y medidas de "
+    ],
+    [
+      "BOE-A-1995-26716",
+      "title3",
+      "art-73",
+      "Artículo 73. Contabilidad, resultados y reservas."
     ]
   ],
   "gestantes": [
@@ -22017,6 +22227,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title36",
       "art-607-bis",
       "Artículo 607 bis."
+    ],
+    [
+      "BOE-A-1998-27047",
+      "title3",
+      "art-50",
+      "Artículo 50. Bienes y derechos aptos para la inversión "
+    ],
+    [
+      "BOE-A-1998-27047",
+      "title3",
+      "art-53",
+      "Artículo 53. Límites de diversificación y dispersión."
     ]
   ],
   "generada": [
@@ -22823,6 +23045,24 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-8",
       "Artículo 8. Seguimiento."
+    ],
+    [
+      "BOE-A-2018-13593",
+      "title3",
+      "art-20",
+      "Artículo 20. Modificación del Real Decreto 413/2014, de"
+    ],
+    [
+      "BOE-A-1996-754",
+      "title3",
+      "art-10",
+      "Artículo 10. Creación y objetivos."
+    ],
+    [
+      "BOE-A-1996-754",
+      "title3",
+      "art-14",
+      "Artículo 14. Régimen contable, presupuestario y fiscal."
     ]
   ],
   "generos": [
@@ -24155,6 +24395,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title2",
       "art-1",
       "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2025-1560",
+      "title2",
+      "art-61",
+      "Artículo 61. Determinación de los ingresos procedentes "
     ]
   ],
   "generau": [
@@ -26437,6 +26683,36 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title2",
       "art-5",
       "Artículo 5. Modificaciones de la Ley 59/2003, de 19 de "
+    ],
+    [
+      "BOE-A-2018-13593",
+      "title1",
+      "art-10",
+      "Artículo 10. Procedimiento para la determinación y pago"
+    ],
+    [
+      "BOE-A-2004-4163",
+      "title6",
+      "art-36",
+      "Artículo 36. Deber de colaboración."
+    ],
+    [
+      "BOE-A-1960-10905",
+      "title9",
+      "articulo-cincuenta-y-dos-servidumbres-aeronauticas-afectacio",
+      "Artículo cincuenta y dos. Servidumbres aeronáuticas, af"
+    ],
+    [
+      "BOE-A-1960-10905",
+      "title9",
+      "articulo-cincuenta-y-dos-ter-regimen-especifico-aplicable-a-",
+      "Artículo cincuenta y dos ter. Régimen específico aplica"
+    ],
+    [
+      "BOE-A-1995-26716",
+      "title3",
+      "art-69",
+      "Artículo 69. Ejercicio de la opción."
     ]
   ],
   "generadoras": [
@@ -26705,6 +26981,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title2",
       "art-5",
       "Artículo 5. Valores, principios y dimensiones de la acc"
+    ],
+    [
+      "BOE-A-2018-13593",
+      "title2",
+      "art-18",
+      "Artículo 18. Modificación de la Ley 24/2013, de 26 de d"
     ]
   ],
   "gestiones": [
@@ -26995,6 +27277,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title3",
       "art-14",
       "Artículo 14. Atribuciones."
+    ],
+    [
+      "BOE-A-1995-26716",
+      "title2",
+      "art-5",
+      "Artículo 5. Ausencia de lucro."
     ]
   ],
   "generica": [
@@ -27495,6 +27783,36 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title2",
       "art-11",
       "Artículo 11. Denominación de la variedad."
+    ],
+    [
+      "BOE-A-1998-27047",
+      "title3",
+      "art-77",
+      "Artículo 77. Normas generales sobre bases técnicas."
+    ],
+    [
+      "BOE-A-2012-13647",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2012-13647",
+      "title1",
+      "art-7",
+      "Artículo 7. Criterios de inclusión de productos ortopro"
+    ],
+    [
+      "BOE-A-1995-26716",
+      "title2",
+      "art-37",
+      "Artículo 37. Comisión de control y seguimiento."
+    ],
+    [
+      "BOE-A-1992-7937",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "generalmente": [
@@ -28073,6 +28391,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title2",
       "art-4",
       "Artículo 4. Modificaciones de la Ley 34/2002, de 11 de "
+    ],
+    [
+      "BOE-A-1998-27047",
+      "title3",
+      "art-34",
+      "Artículo 34. Tablas de mortalidad, de supervivencia, de"
+    ],
+    [
+      "BOE-A-1998-27047",
+      "title3",
+      "art-52-quater",
+      "Artículo 52 quáter. Instrumentos derivados contratados "
     ]
   ],
   "gestione": [
@@ -28603,6 +28933,48 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title4",
       "art-14",
       "Artículo 14. Costes de gestión y gastos."
+    ],
+    [
+      "BOE-A-2020-6838",
+      "title3",
+      "art-15",
+      "Artículo 15. Agente gestor de la cobertura de riesgos p"
+    ],
+    [
+      "BOE-A-2025-1560",
+      "title2",
+      "art-8",
+      "Artículo 8. Gestión de las ayudas."
+    ],
+    [
+      "BOE-A-2015-1161",
+      "title3",
+      "art-10",
+      "Artículo 10. Actuaciones Inspectoras."
+    ],
+    [
+      "BOE-A-2023-4513",
+      "title2",
+      "art-6",
+      "Artículo 6. Gestión del Sistema interno de información "
+    ],
+    [
+      "BOE-A-2023-4513",
+      "title2",
+      "art-7",
+      "Artículo 7. Canal interno de información."
+    ],
+    [
+      "BOE-A-2023-4513",
+      "title6",
+      "art-32",
+      "Artículo 32. Tratamiento de datos personales en el Sist"
+    ],
+    [
+      "BOE-A-1998-27047",
+      "title3",
+      "art-28-bis",
+      "Artículo 28 bis. Cómputo de las participaciones signifi"
     ]
   ],
   "generico": [
@@ -28995,6 +29367,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title3",
       "art-56-quater-2",
       "Artículo 56 quater 2."
+    ],
+    [
+      "BOE-A-2023-4513",
+      "title2",
+      "art-13",
+      "Artículo 13. Entidades obligadas en el sector público."
+    ],
+    [
+      "BOE-A-2012-13647",
+      "title1",
+      "art-5",
+      "Artículo 5. Importes máximos de financiación en la pres"
     ]
   ],
   "geotecnico": [
@@ -29083,6 +29467,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title4",
       "art-193",
       "Artículo 193. Características del aprovechamiento y det"
+    ],
+    [
+      "BOE-A-2004-4163",
+      "title5",
+      "art-33",
+      "Artículo 33. Concepto."
     ]
   ],
   "generalizar": [
@@ -30347,6 +30737,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-11",
       "Artículo 11. De las limitaciones presupuestarias."
+    ],
+    [
+      "BOE-A-2004-4163",
+      "title4",
+      "art-17",
+      "Artículo 17. Notificación y eficacia de los actos dicta"
+    ],
+    [
+      "BOE-A-2004-4163",
+      "title4",
+      "art-29",
+      "Artículo 29. Procedimientos de valoración colectiva de "
     ]
   ],
   "gerente": [
@@ -30955,6 +31357,48 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title4",
       "art-40",
       "Artículo 40. Determinación inicial de las pensiones del"
+    ],
+    [
+      "BOE-A-2004-4163",
+      "title7",
+      "art-41",
+      "Artículo 41. Documentos acreditativos de la referencia "
+    ],
+    [
+      "BOE-A-1998-27047",
+      "title3",
+      "art-22",
+      "Artículo 22. Normas aplicables a las mutuas de seguros "
+    ],
+    [
+      "BOE-A-1995-26716",
+      "title2",
+      "art-20",
+      "Artículo 20. Estatutos."
+    ],
+    [
+      "BOE-A-1995-26716",
+      "title2",
+      "art-32",
+      "Artículo 32. Enumeración."
+    ],
+    [
+      "BOE-A-1995-26716",
+      "title2",
+      "art-34",
+      "Artículo 34. Junta directiva."
+    ],
+    [
+      "BOE-A-1995-26716",
+      "title2",
+      "art-35",
+      "Artículo 35. Director Gerente."
+    ],
+    [
+      "BOE-A-1995-26716",
+      "title2",
+      "art-37",
+      "Artículo 37. Comisión de control y seguimiento."
     ]
   ],
   "genericos": [
@@ -31215,6 +31659,36 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title5",
       "art-32",
       "Artículo 32. Condiciones generales de los proyectos."
+    ],
+    [
+      "BOE-A-1980-21166",
+      "title2",
+      "art-7",
+      "Artículo 7."
+    ],
+    [
+      "BOE-A-1990-9664",
+      "title3",
+      "art-48",
+      "Art. 48."
+    ],
+    [
+      "BOE-A-1991-7271",
+      "title1",
+      "art-6",
+      "Artículo 6. Del Director general."
+    ],
+    [
+      "BOE-A-2014-1331",
+      "title6",
+      "art-20",
+      "Artículo 20. Reconocimiento de recetas extendidas en ot"
+    ],
+    [
+      "BOE-A-2012-13647",
+      "title1",
+      "art-4",
+      "Artículo 4. Oferta de productos ortoprotésicos del Sist"
     ]
   ],
   "gestacion": [
@@ -31379,6 +31853,24 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title10",
       "art-145-bis",
       "Artículo 145 bis."
+    ],
+    [
+      "BOE-A-2019-11398",
+      "title5",
+      "art-41",
+      "Artículo 41. Comisiones de servicio con ocupación tempo"
+    ],
+    [
+      "BOE-A-2019-11398",
+      "title5",
+      "art-46",
+      "Artículo 46. Asignación de un puesto de trabajo durante"
+    ],
+    [
+      "BOE-A-2026-2726",
+      "title4",
+      "art-14",
+      "Artículo 14. Emisión del parte médico de baja temporal."
     ]
   ],
   "gestiona": [
@@ -31717,6 +32209,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "articulo-tercero-modificacion-de-las-normas-para-la-formulac",
       "Artículo tercero. Modificación de las Normas para la Fo"
+    ],
+    [
+      "BOE-A-1991-14392",
+      "title2",
+      "art-4",
+      "Artículo 4. Bienes y derechos exentos."
     ]
   ],
   "geograficamente": [
@@ -31761,6 +32259,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title18",
       "art-33-4",
       "Artículo 33. Medidas para la protección del estado de l"
+    ],
+    [
+      "BOE-A-1960-10905",
+      "title9",
+      "articulo-cincuenta-y-cuatro-ter-exenciones-y-excepciones",
+      "Artículo cincuenta y cuatro ter. Exenciones y excepcion"
     ]
   ],
   "genital": [
@@ -31885,6 +32389,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title33",
       "art-510",
       "Artículo 510."
+    ],
+    [
+      "BOE-A-2015-3439",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "generalidad": [
@@ -32097,6 +32607,30 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title30",
       "art-399-bis",
       "Artículo 399 bis."
+    ],
+    [
+      "BOE-A-2025-1560",
+      "title2",
+      "art-20",
+      "Artículo 20. Reducción del precio de abonos y títulos m"
+    ],
+    [
+      "BOE-A-2025-1560",
+      "title2",
+      "art-63",
+      "Artículo 63. Régimen transitorio."
+    ],
+    [
+      "BOE-A-2004-4163",
+      "title2",
+      "art-2",
+      "Artículo 2. Principios informadores del Catastro Inmobi"
+    ],
+    [
+      "BOE-A-2015-3439",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "gerencias": [
@@ -32225,6 +32759,36 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title4",
       "art-26",
       "Artículo 26. Organización de la actividad investigadora"
+    ],
+    [
+      "BOE-A-2004-4163",
+      "title4",
+      "art-17",
+      "Artículo 17. Notificación y eficacia de los actos dicta"
+    ],
+    [
+      "BOE-A-2004-4163",
+      "title4",
+      "art-29",
+      "Artículo 29. Procedimientos de valoración colectiva de "
+    ],
+    [
+      "BOE-A-2004-4163",
+      "title9",
+      "art-62",
+      "Artículo 62. Hecho imponible."
+    ],
+    [
+      "BOE-A-2004-4163",
+      "title9",
+      "art-67",
+      "Artículo 67. Liquidación."
+    ],
+    [
+      "BOE-A-2004-4163",
+      "title9",
+      "art-68",
+      "Artículo 68. Gestión."
     ]
   ],
   "gestionaran": [
@@ -32455,6 +33019,24 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title8",
       "art-52",
       "Artículo 52. Cuantía de las ayudas."
+    ],
+    [
+      "BOE-A-2025-1560",
+      "title4",
+      "art-76",
+      "Artículo 76. Aprobación de una Línea de avales por cuen"
+    ],
+    [
+      "BOE-A-2013-8554",
+      "title2",
+      "art-14",
+      "Artículo 14. Gestión de marcas."
+    ],
+    [
+      "BOE-A-1995-26716",
+      "title2",
+      "art-30",
+      "Artículo 30. Recursos financieros."
     ]
   ],
   "gestoria": [
@@ -32585,6 +33167,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title2",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2015-3439",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "generaria": [
@@ -34131,6 +34719,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title4",
       "art-13",
       "Artículo 13. Régimen económico."
+    ],
+    [
+      "BOE-A-2019-11398",
+      "title6",
+      "art-50",
+      "Artículo 50. Tipología de derechos preferentes."
+    ],
+    [
+      "BOE-A-2019-11398",
+      "title7",
+      "art-58",
+      "Artículo 58. Incorporación al destino."
     ]
   ],
   "generarse": [
@@ -34259,6 +34859,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title6",
       "art-42",
       "Artículo 42. Ausencias justificadas y Plan Mecuida extr"
+    ],
+    [
+      "BOE-A-1996-754",
+      "title3",
+      "art-12",
+      "Artículo 12. Régimen jurídico y patrimonio."
     ]
   ],
   "generaron": [
@@ -34309,6 +34915,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title5",
       "art-33",
       "Artículo 33. Compatibilización de la prestación por des"
+    ],
+    [
+      "BOE-A-2015-9735",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-20-2007-de-11-de-jul",
+      "Artículo primero. Modificación de la Ley 20/2007, de 11"
+    ],
+    [
+      "BOE-A-2015-9735",
+      "title1",
+      "articulo-segundo-modificacion-del-texto-refundido-de-la-ley-",
+      "Artículo segundo. Modificación del texto refundido de l"
     ]
   ],
   "gestionada": [
@@ -34713,6 +35331,24 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2020-6838",
+      "title3",
+      "art-15",
+      "Artículo 15. Agente gestor de la cobertura de riesgos p"
+    ],
+    [
+      "BOE-A-1998-27047",
+      "title3",
+      "art-28-bis",
+      "Artículo 28 bis. Cómputo de las participaciones signifi"
+    ],
+    [
+      "BOE-A-2012-13647",
+      "title1",
+      "art-4",
+      "Artículo 4. Oferta de productos ortoprotésicos del Sist"
     ]
   ],
   "germenes": [
@@ -35341,6 +35977,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title9",
       "art-88",
       "Artículo 88. Movilidad por razones de salud o de rehabi"
+    ],
+    [
+      "BOE-A-2026-2726",
+      "title3",
+      "art-8",
+      "Artículo 8. Consideraciones generales de la incapacidad"
     ]
   ],
   "generalistas": [
@@ -35465,6 +36107,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-1",
       "Artículo 1. Medidas de impulso de la factura electrónic"
+    ],
+    [
+      "BOE-A-2013-8554",
+      "title1",
+      "art-3",
+      "Artículo 3. Fines."
     ]
   ],
   "generalizaran": [
@@ -36553,6 +37201,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title7",
       "art-41",
       "Artículo 41. Sistema de garantías de origen para gases "
+    ],
+    [
+      "BOE-A-2024-25207",
+      "title1",
+      "art-5",
+      "Artículo 5. Requisitos de los proyectos de inversión."
     ]
   ],
   "genuina": [
@@ -36567,6 +37221,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title29",
       "art-362",
       "Artículo 362."
+    ],
+    [
+      "BOE-A-2015-3439",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "geodesica": [
@@ -36575,6 +37235,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title3",
       "art-68",
       "Artículo 68. Modificación de la Ley 22/1973, de 21 de j"
+    ],
+    [
+      "BOE-A-2004-4163",
+      "title5",
+      "art-35",
+      "Artículo 35. Carácter temático de la cartografía catast"
     ]
   ],
   "georreferenciado": [
@@ -37135,6 +37801,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title8",
       "art-87",
       "Artículo 87. Uso especial del dominio público viario."
+    ],
+    [
+      "BOE-A-2004-4163",
+      "title5",
+      "art-33",
+      "Artículo 33. Concepto."
     ]
   ],
   "geodiversidad": [
@@ -38233,6 +38905,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title16",
       "art-177-bis",
       "Artículo 177 bis."
+    ],
+    [
+      "BOE-A-2015-3439",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "gentes": [

@@ -6429,6 +6429,30 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title6",
       "art-62",
       "Artículo 62. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2015-3439",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2013-8554",
+      "title7",
+      "art-29",
+      "Artículo 29. Denuncias y confidencialidad."
+    ],
+    [
+      "BOE-A-2023-4513",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito material de aplicación."
+    ],
+    [
+      "BOE-A-2023-4513",
+      "title2",
+      "art-9",
+      "Artículo 9. Procedimiento de gestión de informaciones."
     ]
   ],
   "quedara": [
@@ -8425,6 +8449,18 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title21",
       "art-520",
       "Artículo 520."
+    ],
+    [
+      "BOE-A-2019-2557",
+      "title2",
+      "art-5",
+      "Artículo 5. Solicitud."
+    ],
+    [
+      "BOE-A-2015-2670",
+      "title2",
+      "art-5",
+      "Artículo 5. Instrucción."
     ]
   ],
   "quality": [
@@ -8531,6 +8567,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title32",
       "art-746",
       "Artículo 746."
+    ],
+    [
+      "BOE-A-2012-13647",
+      "title1",
+      "art-5",
+      "Artículo 5. Importes máximos de financiación en la pres"
     ]
   ],
   "quinientos": [
@@ -9099,6 +9141,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title1",
       "art-13",
       "Artículo 13. La Comisión Delegada para la Investigación"
+    ],
+    [
+      "BOE-A-1990-9664",
+      "title3",
+      "art-36",
+      "Art. 36."
     ]
   ],
   "quejas": [
@@ -12359,6 +12407,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title20",
       "art-356",
       "Artículo 356."
+    ],
+    [
+      "BOE-A-2015-3439",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "quioscos": [
@@ -14093,6 +14147,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title1",
       "articulo-noveno-tasas-del-ministerio-de-sanidad-y-consumo-y-",
       "Artículo noveno. Tasas del Ministerio de Sanidad y Cons"
+    ],
+    [
+      "BOE-A-1980-21166",
+      "title1",
+      "art-2",
+      "Artículo 2."
     ]
   ],
   "quintos": [
@@ -14763,6 +14823,18 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title32",
       "art-698",
       "Artículo 698."
+    ],
+    [
+      "BOE-A-2025-1560",
+      "title2",
+      "art-60",
+      "Artículo 60. Criterios objetivos para la determinación "
+    ],
+    [
+      "BOE-A-2019-16636",
+      "title1",
+      "art-12",
+      "Artículo 12. Establecimientos fabricantes y/o comercial"
     ]
   ],
   "quebrantos": [
@@ -15045,6 +15117,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title8",
       "art-165",
       "Artículo 165"
+    ],
+    [
+      "BOE-A-2024-25207",
+      "title1",
+      "art-8",
+      "Artículo 8. Intensidad e importe de la ayuda."
     ]
   ],
   "quedado": [
@@ -16135,6 +16213,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title1",
       "art-2",
       "Artículo 2. Revalorización de las pensiones y de otras "
+    ],
+    [
+      "BOE-A-2025-1560",
+      "title3",
+      "art-65",
+      "Artículo 65. Revalorización de pensiones y otras presta"
     ]
   ],
   "quedo": [
@@ -16209,6 +16293,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title4",
       "art-38",
       "Artículo 38. Límite y clase de la autorización."
+    ],
+    [
+      "BOE-A-2025-1560",
+      "title2",
+      "art-19",
+      "Artículo 19. Liquidación a los concesionarios de servic"
     ]
   ],
   "quirofano": [
@@ -17121,6 +17211,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title1",
       "art-24",
       "Artículo 24. Forma y contenido de la convocatoria."
+    ],
+    [
+      "BOE-A-2008-821",
+      "title3",
+      "art-18",
+      "Artículo 18. Enseñanzas de bachillerato, enseñanzas pro"
     ]
   ],
   "quepa": [
@@ -17573,6 +17669,18 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title7",
       "art-110",
       "Artículo 110. Retenciones a practicar a las Entidades l"
+    ],
+    [
+      "BOE-A-2003-7527",
+      "title2",
+      "art-90",
+      "Artículo 90. Concesión de las licencias."
+    ],
+    [
+      "BOE-A-2015-3439",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "quaterdecies": [
@@ -18039,6 +18147,24 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title48",
       "art-816",
       "Artículo 816."
+    ],
+    [
+      "BOE-A-2019-2979",
+      "title3",
+      "art-11",
+      "Artículo 11. Requisitos mínimos de las organizaciones p"
+    ],
+    [
+      "BOE-A-2024-25207",
+      "title1",
+      "art-10",
+      "Artículo 10. Documentación que acompaña a la solicitud."
+    ],
+    [
+      "BOE-A-1960-10905",
+      "title12",
+      "articulo-ciento-nueve",
+      "Artículo ciento nueve."
     ]
   ],
   "quisiera": [
@@ -18119,6 +18245,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title1",
       "art-92",
       "Artículo 92. Transmisión de derechos."
+    ],
+    [
+      "BOE-A-2003-21616",
+      "title7",
+      "art-22",
+      "Artículo 22. Enajenación de la finca arrendada. Derecho"
     ]
   ],
   "querella": [
@@ -18535,6 +18667,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title54",
       "art-969",
       "Artículo 969."
+    ],
+    [
+      "BOE-A-2015-3439",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "quebrantamiento": [
@@ -18807,6 +18945,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title52",
       "art-901-bis-2",
       "Artículo 901 bis b)"
+    ],
+    [
+      "BOE-A-2015-3439",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "quebrantado": [
@@ -18939,6 +19083,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title47",
       "art-814",
       "Artículo 814."
+    ],
+    [
+      "BOE-A-2015-3439",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "quedaren": [
@@ -19529,6 +19679,24 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title20",
       "art-356",
       "Artículo 356."
+    ],
+    [
+      "BOE-A-2015-3439",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2019-2979",
+      "title2",
+      "art-5",
+      "Artículo 5. Requisitos del contrato."
+    ],
+    [
+      "BOE-A-2024-25207",
+      "title1",
+      "art-10",
+      "Artículo 10. Documentación que acompaña a la solicitud."
     ]
   ],
   "quimico": [
@@ -20253,6 +20421,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title4",
       "art-302",
       "Artículo 302. Actos posteriores."
+    ],
+    [
+      "BOE-A-1998-27047",
+      "title3",
+      "art-91",
+      "Artículo 91. Intervención en la liquidación."
     ]
   ],
   "quieres": [
@@ -20469,6 +20643,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title7",
       "art-91",
       "Artículo 91. Participación de los municipios en los tri"
+    ],
+    [
+      "BOE-A-2015-3439",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "quincena": [
@@ -20647,6 +20827,48 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2003-7527",
+      "title2",
+      "art-65",
+      "Artículo 65. Objeto y prestación."
+    ],
+    [
+      "BOE-A-2014-1331",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2012-13647",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2012-13647",
+      "title1",
+      "art-4",
+      "Artículo 4. Oferta de productos ortoprotésicos del Sist"
+    ],
+    [
+      "BOE-A-2012-13647",
+      "title1",
+      "art-5",
+      "Artículo 5. Importes máximos de financiación en la pres"
+    ],
+    [
+      "BOE-A-2012-13647",
+      "title1",
+      "art-7",
+      "Artículo 7. Criterios de inclusión de productos ortopro"
+    ],
+    [
+      "BOE-A-1995-26716",
+      "title3",
+      "art-82",
+      "Artículo 82. Actuaciones sanitarias de urgencia de las "
     ]
   ],
   "quirurgicas": [
@@ -20703,6 +20925,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title2",
       "art-43",
       "Artículo 43. Modificación de la Ley 13/1996, de 30 de d"
+    ],
+    [
+      "BOE-A-1995-26716",
+      "title3",
+      "art-83",
+      "Artículo 83. Cooperación y coordinación."
     ]
   ],
   "queriendo": [
@@ -21255,6 +21483,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title1",
       "art-2",
       "Artículo 2. Modificación de la Ley 43/1995, de 27 de di"
+    ],
+    [
+      "BOE-A-1990-9664",
+      "title4",
+      "art-60",
+      "Art. 60."
     ]
   ],
   "quebrantare": [
@@ -21545,6 +21779,18 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title11",
       "art-147",
       "Artículo 147."
+    ],
+    [
+      "BOE-A-2015-3439",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2012-13647",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "quedaria": [
@@ -21589,6 +21835,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title6",
       "art-37",
       "Artículo 37. Subasta simplificada."
+    ],
+    [
+      "BOE-A-2015-3439",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "quemar": [
@@ -22033,6 +22285,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title6",
       "art-89",
       "Artículo 89. Tasas de la Propiedad Industrial: Diseño I"
+    ],
+    [
+      "BOE-A-1980-21166",
+      "title1",
+      "art-2",
+      "Artículo 2."
     ]
   ],
   "quedasen": [
@@ -22107,6 +22365,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title5",
       "art-99",
       "Artículo 99."
+    ],
+    [
+      "BOE-A-1998-27047",
+      "title3",
+      "art-87",
+      "Artículo 87. Documentación a remitir a la Dirección Gen"
     ]
   ],
   "queso": [
@@ -22459,6 +22723,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title15",
       "art-173",
       "Artículo 173."
+    ],
+    [
+      "BOE-A-2015-3439",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "quebrantaren": [
@@ -22843,6 +23113,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title3",
       "art-10",
       "Artículo 10. Bases y tipos."
+    ],
+    [
+      "BOE-A-1980-21166",
+      "title2",
+      "art-5",
+      "Artículo 5."
     ]
   ],
   "quemada": [
@@ -23001,6 +23277,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title8",
       "art-132",
       "Artículo 132."
+    ],
+    [
+      "BOE-A-2015-3439",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "quintuple": [
@@ -23057,6 +23339,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title31",
       "art-435",
       "Artículo 435."
+    ],
+    [
+      "BOE-A-2015-3439",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "quebraren": [

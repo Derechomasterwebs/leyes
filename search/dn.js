@@ -193,6 +193,18 @@ window.BOE_SEARCH_SHARDS["dn"] = {
       "title1",
       "art-9",
       "Artículo 9. Créditos vinculantes."
+    ],
+    [
+      "BOE-A-2019-2979",
+      "title3",
+      "art-21",
+      "Artículo 21. Deber de información sobre las organizacio"
+    ],
+    [
+      "BOE-A-2015-2670",
+      "title2",
+      "art-4",
+      "Artículo 4. Alumno piloto."
     ]
   ],
   "dnsh": [

@@ -1337,6 +1337,12 @@ window.BOE_SEARCH_SHARDS["is"] = {
       "title1",
       "art-10",
       "Artículo 10. Presunción de conformidad y normas armoniz"
+    ],
+    [
+      "BOE-A-2014-1331",
+      "title3",
+      "art-8",
+      "Artículo 8. Información a facilitar por los proveedores"
     ]
   ],
   "isla": [
@@ -2011,6 +2017,30 @@ window.BOE_SEARCH_SHARDS["is"] = {
       "title4",
       "art-11",
       "Artículo 11. Otros umbrales indicativos."
+    ],
+    [
+      "BOE-A-2025-1560",
+      "title4",
+      "art-77",
+      "Artículo 77. Expedientes de regulación temporal de empl"
+    ],
+    [
+      "BOE-A-2025-1560",
+      "title4",
+      "art-78",
+      "Artículo 78. Aplazamiento del pago de cuotas de la Segu"
+    ],
+    [
+      "BOE-A-2025-1560",
+      "title4",
+      "art-80",
+      "Artículo 80. Exenciones en la cotización aplicables en "
+    ],
+    [
+      "BOE-A-2025-1560",
+      "title4",
+      "art-81",
+      "Artículo 81. Modificación del Real Decreto-ley 20/2021,"
     ]
   ],
   "islenos": [
@@ -2707,6 +2737,12 @@ window.BOE_SEARCH_SHARDS["is"] = {
       "title8",
       "art-121",
       "Artículo 121. Cotización a las Mutualidades Generales d"
+    ],
+    [
+      "BOE-A-2012-13647",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "isciii": [
@@ -3379,6 +3415,14 @@ window.BOE_SEARCH_SHARDS["is"] = {
       "title3",
       "art-27",
       "Artículo 27. Requisitos de los procesos de producción y"
+    ]
+  ],
+  "isomerizados": [
+    [
+      "BOE-A-2019-6607",
+      "title2",
+      "art-3",
+      "Artículo 3. Ámbito de aplicación."
     ]
   ]
 };

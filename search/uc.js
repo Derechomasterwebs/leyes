@@ -409,6 +409,24 @@ window.BOE_SEARCH_SHARDS["uc"] = {
       "title4",
       "art-27",
       "Artículo 27. Línea de ayudas DANA/ICO-MAPA-SAECA destin"
+    ],
+    [
+      "BOE-A-2025-1560",
+      "title2",
+      "art-57",
+      "Artículo 57. Reducción del precio de abonos y títulos m"
+    ],
+    [
+      "BOE-A-2025-1560",
+      "title3",
+      "art-71",
+      "Artículo 71. Medidas laborales vinculadas con el disfru"
+    ],
+    [
+      "BOE-A-2025-1560",
+      "title4",
+      "art-79",
+      "Artículo 79. Medidas extraordinarias de Seguridad Socia"
     ]
   ],
   "ucranianas": [

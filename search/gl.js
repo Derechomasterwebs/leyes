@@ -115,6 +115,12 @@ window.BOE_SEARCH_SHARDS["gl"] = {
       "title3",
       "art-5",
       "Artículo 5. Criterios de evaluación y promoción en Educ"
+    ],
+    [
+      "BOE-A-2013-8554",
+      "title1",
+      "art-3",
+      "Artículo 3. Fines."
     ]
   ],
   "globales": [
@@ -2187,6 +2193,12 @@ window.BOE_SEARCH_SHARDS["gl"] = {
       "title4",
       "art-3",
       "Artículo 3. Manipulaciones permitidas."
+    ],
+    [
+      "BOE-A-2019-6607",
+      "title2",
+      "art-12",
+      "Artículo 12. Procedimiento."
     ]
   ],
   "glucosas": [

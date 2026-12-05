@@ -1329,6 +1329,30 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title6",
       "art-72",
       "Artículo 72. Impuesto sobre Bienes Inmuebles."
+    ],
+    [
+      "BOE-A-2004-4163",
+      "title3",
+      "art-7",
+      "Artículo 7. Bienes inmuebles urbanos y rústicos."
+    ],
+    [
+      "BOE-A-2019-11398",
+      "title3",
+      "art-5",
+      "Artículo 5. Catálogo de puestos de trabajo."
+    ],
+    [
+      "BOE-A-2019-11398",
+      "title5",
+      "art-43",
+      "Artículo 43. Condiciones y efectos de las comisiones de"
+    ],
+    [
+      "BOE-A-2019-11398",
+      "title6",
+      "art-55",
+      "Artículo 55. Limitaciones para ocupar o solicitar deter"
     ]
   ],
   "oceanografia": [
@@ -2823,6 +2847,24 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title52",
       "art-861-bis-3",
       "Artículo 861 bis c)"
+    ],
+    [
+      "BOE-A-2015-3439",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-1960-10905",
+      "title1",
+      "articulo-cuarto",
+      "Artículo cuarto."
+    ],
+    [
+      "BOE-A-1995-26716",
+      "title3",
+      "art-67",
+      "Artículo 67. Comisión de prestaciones especiales."
     ]
   ],
   "octubre": [
@@ -4081,6 +4123,30 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title3",
       "art-17",
       "Artículo 17."
+    ],
+    [
+      "BOE-A-2003-7527",
+      "title2",
+      "art-161",
+      "Artículo 161. Infracciones del personal al servicio de "
+    ],
+    [
+      "BOE-A-2008-821",
+      "title1",
+      "art-7",
+      "Artículo 7. Componente de las ayudas en educación infan"
+    ],
+    [
+      "BOE-A-2008-821",
+      "title1",
+      "art-10",
+      "Artículo 10. Componentes de las ayudas para el alumnado"
+    ],
+    [
+      "BOE-A-1960-10905",
+      "title1",
+      "articulo-cuarto",
+      "Artículo cuarto."
     ]
   ],
   "ocasion": [
@@ -5423,6 +5489,36 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title6",
       "art-62",
       "Artículo 62. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2015-3439",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2023-4513",
+      "title3",
+      "art-19",
+      "Artículo 19. Instrucción."
+    ],
+    [
+      "BOE-A-2023-4513",
+      "title5",
+      "art-28",
+      "Artículo 28. Condiciones de protección."
+    ],
+    [
+      "BOE-A-2023-4513",
+      "title7",
+      "art-40",
+      "Artículo 40. Supuestos de exención y atenuación de la s"
+    ],
+    [
+      "BOE-A-2008-821",
+      "title6",
+      "art-49",
+      "Artículo 49. Reintegro."
     ]
   ],
   "ocupada": [
@@ -6327,6 +6423,36 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title3",
       "art-14",
       "Artículo 14. Infracciones."
+    ],
+    [
+      "BOE-A-2015-3439",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2015-9735",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-20-2007-de-11-de-jul",
+      "Artículo primero. Modificación de la Ley 20/2007, de 11"
+    ],
+    [
+      "BOE-A-2008-821",
+      "title1",
+      "art-10",
+      "Artículo 10. Componentes de las ayudas para el alumnado"
+    ],
+    [
+      "BOE-A-1998-27047",
+      "title3",
+      "art-59",
+      "Artículo 59. Patrimonio propio no comprometido."
+    ],
+    [
+      "BOE-A-1960-10905",
+      "title12",
+      "articulo-ciento-doce",
+      "Artículo ciento doce."
     ]
   ],
   "ocupabilidad": [
@@ -7673,6 +7799,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title6",
       "art-90",
       "Artículo 90. Tipo de gravamen a la Tasa de actividad."
+    ],
+    [
+      "BOE-A-2019-11398",
+      "title5",
+      "art-40",
+      "Artículo 40. Concepto y tipos de comisiones de servicio"
     ]
   ],
   "octies": [
@@ -7897,6 +8029,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title24",
       "art-588-octies",
       "Artículo 588 octies. Orden de conservación de datos."
+    ],
+    [
+      "BOE-A-2015-3439",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "ocupados": [
@@ -8517,6 +8655,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title3",
       "art-15",
       "Artículo 15."
+    ],
+    [
+      "BOE-A-2019-11398",
+      "title3",
+      "art-11",
+      "Artículo 11. Ocupación de puestos orgánicos."
     ]
   ],
   "ocasional": [
@@ -9691,6 +9835,24 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title3",
       "art-62",
       "Artículo 62."
+    ],
+    [
+      "BOE-A-2019-11398",
+      "title6",
+      "art-50",
+      "Artículo 50. Tipología de derechos preferentes."
+    ],
+    [
+      "BOE-A-2013-8554",
+      "title3",
+      "art-16",
+      "Artículo 16. Contenido."
+    ],
+    [
+      "BOE-A-1997-20259",
+      "title4",
+      "art-24",
+      "Artículo 24. Tiempos de mando o función."
     ]
   ],
   "ocupe": [
@@ -10883,6 +11045,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title1",
       "art-8",
       "Artículo 8. Dirección General de Ordenación del Juego."
+    ],
+    [
+      "BOE-A-2025-1560",
+      "title2",
+      "art-36",
+      "Artículo 36. Objeto de las ayudas."
     ]
   ],
   "ochenta": [
@@ -12613,6 +12781,18 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title18",
       "art-283",
       "Artículo 283."
+    ],
+    [
+      "BOE-A-2021-11473",
+      "title1",
+      "articulo-octavo-modificacion-de-la-ley-37-1992-de-28-de-dici",
+      "Artículo octavo. Modificación de la Ley 37/1992, de 28 "
+    ],
+    [
+      "BOE-A-1978-14187",
+      "title1",
+      "articulo-octavo",
+      "Artículo octavo."
     ]
   ],
   "ocupen": [
@@ -14979,6 +15159,18 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title27",
       "art-621-bis",
       "Artículo 621 bis."
+    ],
+    [
+      "BOE-A-2003-7527",
+      "title2",
+      "art-159",
+      "Artículo 159. Infracciones de los mutualistas y benefic"
+    ],
+    [
+      "BOE-A-2015-1161",
+      "title3",
+      "art-12",
+      "Artículo 12. Lugar y tiempo de las actuaciones."
     ]
   ],
   "ocurridas": [
@@ -15109,6 +15301,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title6",
       "art-72",
       "Artículo 72. Vacantes para el ascenso."
+    ],
+    [
+      "BOE-A-1997-20259",
+      "title4",
+      "art-31",
+      "Artículo 31. Fecha de antigüedad en el empleo."
     ]
   ],
   "ocasionaron": [
@@ -15129,6 +15327,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title1",
       "articulo-octavo-modificacion-del-reglamento-tecnico-de-distr",
       "Artículo octavo. Modificación del Reglamento técnico de"
+    ],
+    [
+      "BOE-A-2019-18425",
+      "title1",
+      "art-5",
+      "Artículo 5. Registros del Banco de España."
     ]
   ],
   "ocupa": [
@@ -15335,6 +15539,42 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title4",
       "art-66-bis",
       "Artículo 66 bis."
+    ],
+    [
+      "BOE-A-2019-11398",
+      "title5",
+      "art-38",
+      "Artículo 38. Asignación de destinos a las guardias civi"
+    ],
+    [
+      "BOE-A-2019-11398",
+      "title5",
+      "art-39",
+      "Artículo 39. Asignación de destinos a los guardias civi"
+    ],
+    [
+      "BOE-A-2019-11398",
+      "title6",
+      "art-50",
+      "Artículo 50. Tipología de derechos preferentes."
+    ],
+    [
+      "BOE-A-2019-11398",
+      "title6",
+      "art-52",
+      "Artículo 52. Exención del cumplimiento del tiempo mínim"
+    ],
+    [
+      "BOE-A-2019-11398",
+      "title6",
+      "art-53",
+      "Artículo 53. Servidumbre en determinados destinos."
+    ],
+    [
+      "BOE-A-2019-11398",
+      "title8",
+      "art-61",
+      "Artículo 61. Circunstancias que provocan el cese en el "
     ]
   ],
   "ocupando": [
@@ -15583,6 +15823,54 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title6",
       "art-81",
       "Artículo 81. Atención a la familia."
+    ],
+    [
+      "BOE-A-2019-11398",
+      "title2",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2019-11398",
+      "title5",
+      "art-44",
+      "Artículo 44. Competencia para realizar el nombramiento "
+    ],
+    [
+      "BOE-A-2019-11398",
+      "title5",
+      "art-45",
+      "Artículo 45. Comisiones de servicio del personal en sit"
+    ],
+    [
+      "BOE-A-2019-11398",
+      "title6",
+      "art-50",
+      "Artículo 50. Tipología de derechos preferentes."
+    ],
+    [
+      "BOE-A-2019-11398",
+      "title6",
+      "art-56",
+      "Artículo 56. Restricciones para personal declarado apto"
+    ],
+    [
+      "BOE-A-2019-11398",
+      "title8",
+      "art-61",
+      "Artículo 61. Circunstancias que provocan el cese en el "
+    ],
+    [
+      "BOE-A-2026-2726",
+      "title2",
+      "art-4",
+      "Artículo 4. Estructura y composición."
+    ],
+    [
+      "BOE-A-2026-2726",
+      "title6",
+      "art-25",
+      "Artículo 25. Otras retribuciones y complementos por raz"
     ]
   ],
   "oculten": [
@@ -15633,6 +15921,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title24",
       "art-310",
       "Artículo 310."
+    ],
+    [
+      "BOE-A-2015-3439",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "ocultarlos": [
@@ -17049,6 +17343,42 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title2",
       "art-2",
       "Artículo 2. Modificación del texto refundido de la Ley "
+    ],
+    [
+      "BOE-A-2018-13593",
+      "title3",
+      "art-19",
+      "Artículo 19. Modificación de la Ley 24/2013, de 26 de d"
+    ],
+    [
+      "BOE-A-2025-1560",
+      "title3",
+      "art-66",
+      "Artículo 66. Actualización del tope máximo y mínimo de "
+    ],
+    [
+      "BOE-A-2003-7527",
+      "title2",
+      "art-20",
+      "Artículo 20. Suministro de información."
+    ],
+    [
+      "BOE-A-2021-11473",
+      "title1",
+      "articulo-decimoseptimo-modificacion-de-la-ley-13-2011-de-27-",
+      "Artículo decimoséptimo. Modificación de la Ley 13/2011,"
+    ],
+    [
+      "BOE-A-2015-3439",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2019-16636",
+      "title1",
+      "art-11",
+      "Artículo 11. Establecimientos importadores de piensos."
     ]
   ],
   "ochocientos": [
@@ -17199,6 +17529,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title4",
       "art-90",
       "Artículo 90."
+    ],
+    [
+      "BOE-A-2015-3439",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "occitano": [
@@ -17347,6 +17683,24 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title36",
       "art-611",
       "Artículo 611."
+    ],
+    [
+      "BOE-A-2015-2670",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2022-16402",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2022-16402",
+      "title1",
+      "art-2",
+      "Artículo 2. Exclusiones."
     ]
   ],
   "ocde": [
@@ -17589,6 +17943,36 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title2",
       "art-13",
       "Artículo 13. Realización de las pruebas para la obtenci"
+    ],
+    [
+      "BOE-A-1998-27047",
+      "title3",
+      "art-50",
+      "Artículo 50. Bienes y derechos aptos para la inversión "
+    ],
+    [
+      "BOE-A-1998-27047",
+      "title3",
+      "art-51",
+      "Artículo 51. Titularidad y situación de las inversiones"
+    ],
+    [
+      "BOE-A-1998-27047",
+      "title3",
+      "art-53",
+      "Artículo 53. Límites de diversificación y dispersión."
+    ],
+    [
+      "BOE-A-1998-27047",
+      "title3",
+      "art-61",
+      "Artículo 61. Cuantía mínima del margen de solvencia en "
+    ],
+    [
+      "BOE-A-1998-27047",
+      "title3",
+      "art-62",
+      "Artículo 62. Cuantía mínima del margen de solvencia en "
     ]
   ],
   "ocurrencia": [
@@ -17669,6 +18053,42 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title3",
       "art-138",
       "Artículo 138. Provisión de siniestros pendientes."
+    ],
+    [
+      "BOE-A-2003-7527",
+      "title2",
+      "art-121",
+      "Artículo 121. Beneficiarios del subsidio."
+    ],
+    [
+      "BOE-A-1998-27047",
+      "title3",
+      "art-31",
+      "Artículo 31. Provisión de riesgos en curso."
+    ],
+    [
+      "BOE-A-1998-27047",
+      "title3",
+      "art-39",
+      "Artículo 39. Provisión de prestaciones."
+    ],
+    [
+      "BOE-A-1998-27047",
+      "title3",
+      "art-45",
+      "Artículo 45. Reserva de estabilización."
+    ],
+    [
+      "BOE-A-1998-27047",
+      "title3",
+      "art-65",
+      "Artículo 65. Libros y registros contables de las entida"
+    ],
+    [
+      "BOE-A-1998-27047",
+      "title3",
+      "art-110",
+      "Artículo 110. Control interno de las entidades asegurad"
     ]
   ],
   "ocultas": [
@@ -18905,6 +19325,36 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title8",
       "art-51",
       "Artículo 51. Actuaciones subvencionables."
+    ],
+    [
+      "BOE-A-2015-2670",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2022-16402",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2022-16402",
+      "title1",
+      "art-2",
+      "Artículo 2. Exclusiones."
+    ],
+    [
+      "BOE-A-2022-16402",
+      "title2",
+      "art-4",
+      "Artículo 4. Operación de ultraligeros."
+    ],
+    [
+      "BOE-A-1960-10905",
+      "title1",
+      "articulo-cuarto",
+      "Artículo cuarto."
     ]
   ],
   "ocasionadas": [
@@ -19009,6 +19459,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title8",
       "art-58",
       "Artículo 58. Exención del canon de regulación y de la t"
+    ],
+    [
+      "BOE-A-2003-7527",
+      "title2",
+      "art-66",
+      "Artículo 66. Contingencias protegidas."
     ]
   ],
   "ocasionada": [
@@ -19199,6 +19655,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title32",
       "art-451",
       "Artículo 451."
+    ],
+    [
+      "BOE-A-2015-3439",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "ocultado": [
@@ -19291,6 +19753,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title50",
       "art-845",
       "Artículo 845."
+    ],
+    [
+      "BOE-A-2015-3439",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "ocurrira": [
@@ -19553,6 +20021,66 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title23",
       "art-572",
       "Artículo 572."
+    ],
+    [
+      "BOE-A-2013-8554",
+      "title2",
+      "art-14-bis",
+      "Artículo 14 bis. Otras prácticas comerciales desleales."
+    ],
+    [
+      "BOE-A-2013-8554",
+      "title5",
+      "art-23",
+      "Artículo 23. Infracciones en materia de contratación al"
+    ],
+    [
+      "BOE-A-1998-27047",
+      "title3",
+      "art-4",
+      "Artículo 4. Solicitud y autorización administrativa."
+    ],
+    [
+      "BOE-A-1998-27047",
+      "title3",
+      "art-31",
+      "Artículo 31. Provisión de riesgos en curso."
+    ],
+    [
+      "BOE-A-1998-27047",
+      "title3",
+      "art-39",
+      "Artículo 39. Provisión de prestaciones."
+    ],
+    [
+      "BOE-A-1998-27047",
+      "title3",
+      "art-40",
+      "Artículo 40. Provisión de prestaciones pendientes de li"
+    ],
+    [
+      "BOE-A-1998-27047",
+      "title3",
+      "art-41",
+      "Artículo 41. Provisión de siniestros pendientes de decl"
+    ],
+    [
+      "BOE-A-1998-27047",
+      "title3",
+      "art-88",
+      "Artículo 88. Deber de colaboración de los antiguos admi"
+    ],
+    [
+      "BOE-A-1998-27047",
+      "title4",
+      "art-136",
+      "Artículo 136. Establecimiento de sucursales."
+    ],
+    [
+      "BOE-A-1995-26716",
+      "title2",
+      "art-42",
+      "Artículo 42. Colaboración de los directivos."
     ]
   ],
   "ocean": [
@@ -19659,6 +20187,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title6",
       "art-202",
       "Artículo 202."
+    ],
+    [
+      "BOE-A-2003-7527",
+      "title2",
+      "art-78",
+      "Artículo 78. Asistencia sanitaria prestada por medios a"
     ]
   ],
   "ocupaba": [
@@ -19715,6 +20249,24 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title35",
       "art-770",
       "Artículo 770."
+    ],
+    [
+      "BOE-A-2019-11398",
+      "title5",
+      "art-35",
+      "Artículo 35. Asignación de destinos para el personal de"
+    ],
+    [
+      "BOE-A-2019-11398",
+      "title5",
+      "art-41",
+      "Artículo 41. Comisiones de servicio con ocupación tempo"
+    ],
+    [
+      "BOE-A-2019-11398",
+      "title8",
+      "art-61",
+      "Artículo 61. Circunstancias que provocan el cese en el "
     ]
   ],
   "ocurrido": [
@@ -20367,6 +20919,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title14",
       "art-167",
       "Artículo 167."
+    ],
+    [
+      "BOE-A-2015-3439",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "ocurriese": [
@@ -20411,6 +20969,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title8",
       "art-136",
       "Artículo 136."
+    ],
+    [
+      "BOE-A-2015-3439",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "ocas": [
@@ -21113,6 +21677,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title2",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-1960-10905",
+      "title13",
+      "articulo-ciento-veintitres",
+      "Artículo ciento veintitrés."
     ]
   ],
   "ocana": [
@@ -21279,6 +21849,18 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title5",
       "art-27-bis",
       "Artículo 27 bis. Deducción por inversiones en territori"
+    ],
+    [
+      "BOE-A-2015-14283",
+      "title2",
+      "art-4",
+      "Artículo 4. Ayuda a la paralización definitiva de la ac"
+    ],
+    [
+      "BOE-A-2015-14283",
+      "title3",
+      "art-12",
+      "Artículo 12. Ayuda a la paralización temporal de la act"
     ]
   ],
   "ocupo": [
@@ -21507,6 +22089,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title5",
       "art-65",
       "Artículo 65. Nacimiento y efectividad del derecho de as"
+    ],
+    [
+      "BOE-A-2003-7527",
+      "title2",
+      "art-71",
+      "Artículo 71. Nacimiento y efectividad del derecho a la "
     ]
   ],
   "ocasionarle": [
@@ -21589,6 +22177,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title4",
       "art-44",
       "Artículo 44. Depósito de las mercancías en los supuesto"
+    ],
+    [
+      "BOE-A-2019-11398",
+      "title5",
+      "art-36",
+      "Artículo 36. Asignación de destinos con carácter extrao"
     ]
   ],
   "ocuparla": [
@@ -21679,6 +22273,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title23",
       "art-553",
       "Artículo 553."
+    ],
+    [
+      "BOE-A-2015-3439",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "ocasionare": [
@@ -21899,6 +22499,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title4",
       "art-191",
       "Artículo 191."
+    ],
+    [
+      "BOE-A-1960-10905",
+      "title4",
+      "articulo-veintiseis",
+      "Artículo veintiséis."
     ]
   ],
   "ocurren": [
@@ -21961,6 +22567,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title36",
       "art-607-bis",
       "Artículo 607 bis."
+    ],
+    [
+      "BOE-A-2015-3439",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "ocasionase": [
@@ -21969,6 +22581,20 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title20",
       "art-376",
       "Artículo 376."
+    ]
+  ],
+  "ocuparlos": [
+    [
+      "BOE-A-2019-11398",
+      "title2",
+      "art-4",
+      "Artículo 4. Principios generales para la provisión de d"
+    ],
+    [
+      "BOE-A-2019-11398",
+      "title6",
+      "art-55",
+      "Artículo 55. Limitaciones para ocupar o solicitar deter"
     ]
   ]
 };

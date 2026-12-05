@@ -1601,6 +1601,12 @@ window.BOE_SEARCH_SHARDS["bl"] = {
       "title5",
       "art-43",
       "Artículo 43."
+    ],
+    [
+      "BOE-A-2025-1560",
+      "title2",
+      "art-22",
+      "Artículo 22. Objeto y finalidad de las ayudas."
     ]
   ],
   "bloqueada": [
@@ -2069,6 +2075,18 @@ window.BOE_SEARCH_SHARDS["bl"] = {
       "title3",
       "art-13",
       "Artículo 13."
+    ],
+    [
+      "BOE-A-2015-3439",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2023-4513",
+      "title6",
+      "art-32",
+      "Artículo 32. Tratamiento de datos personales en el Sist"
     ]
   ],
   "bloque": [
@@ -3051,6 +3069,12 @@ window.BOE_SEARCH_SHARDS["bl"] = {
       "title17",
       "art-189",
       "Artículo 189."
+    ],
+    [
+      "BOE-A-2015-3439",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "blending": [

@@ -109,6 +109,12 @@ window.BOE_SEARCH_SHARDS["bd"] = {
       "title2",
       "art-31",
       "Artículo 31. Publicidad y difusión de las subvenciones "
+    ],
+    [
+      "BOE-A-2024-25207",
+      "title1",
+      "art-9",
+      "Artículo 9. Presentación de solicitudes de ayuda."
     ]
   ],
   "bda": [
@@ -125,6 +131,12 @@ window.BOE_SEARCH_SHARDS["bd"] = {
       "title1",
       "art-13",
       "Artículo 13. Presentación de solicitudes de ayuda."
+    ],
+    [
+      "BOE-A-2024-25207",
+      "title1",
+      "art-9",
+      "Artículo 9. Presentación de solicitudes de ayuda."
     ]
   ],
   "bdgp": [

@@ -3421,6 +3421,48 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title1",
       "art-4",
       "Artículo 4. Las Vicepresidencias."
+    ],
+    [
+      "BOE-A-1980-21166",
+      "title3",
+      "art-19",
+      "Artículo 19."
+    ],
+    [
+      "BOE-A-1991-7271",
+      "title1",
+      "art-8",
+      "Artículo 8. Protectorado del Estado."
+    ],
+    [
+      "BOE-A-2015-3439",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2023-4513",
+      "title8",
+      "art-42",
+      "Artículo 42. Naturaleza."
+    ],
+    [
+      "BOE-A-1998-27047",
+      "title3",
+      "art-100",
+      "Artículo 100. Establecimiento de sucursales."
+    ],
+    [
+      "BOE-A-1998-27047",
+      "title4",
+      "art-132",
+      "Artículo 132. Determinación de las condiciones de ejerc"
+    ],
+    [
+      "BOE-A-1960-10905",
+      "title17",
+      "articulo-ciento-cuarenta-y-tres",
+      "Artículo ciento cuarenta y tres."
     ]
   ],
   "ejercera": [
@@ -8999,6 +9041,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title3",
       "art-43",
       "Artículo 43. Forma de constitución de las garantías."
+    ],
+    [
+      "BOE-A-2023-4513",
+      "title9",
+      "art-68",
+      "Artículo 68. Prescripción de las sanciones."
     ]
   ],
   "ejercitar": [
@@ -10865,6 +10913,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title21",
       "art-511",
       "Artículo 511."
+    ],
+    [
+      "BOE-A-2015-3439",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "ejecuta": [
@@ -11113,6 +11167,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title23",
       "art-551",
       "Artículo 551."
+    ],
+    [
+      "BOE-A-2015-3439",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "ejecutar": [
@@ -12215,6 +12275,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title2",
       "art-4",
       "Artículo 4."
+    ],
+    [
+      "BOE-A-1991-7271",
+      "title1",
+      "art-8",
+      "Artículo 8. Protectorado del Estado."
     ]
   ],
   "ejes": [
@@ -12409,6 +12475,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title3",
       "art-5",
       "Artículo 5."
+    ],
+    [
+      "BOE-A-2018-13593",
+      "title1",
+      "art-1",
+      "Artículo 1. Estrategia Nacional contra la Pobreza Energ"
     ]
   ],
   "eje": [
@@ -15863,6 +15935,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title22",
       "art-270",
       "Artículo 270."
+    ],
+    [
+      "BOE-A-2015-3439",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "ejercido": [
@@ -18539,6 +18617,36 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title50",
       "art-838",
       "Artículo 838."
+    ],
+    [
+      "BOE-A-2015-3439",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2018-16903",
+      "title1",
+      "art-2",
+      "Artículo 2. Publicaciones asimiladas a libro."
+    ],
+    [
+      "BOE-A-1997-11825",
+      "title2",
+      "art-2-2",
+      "Artículo 2. Iniciación del procedimiento."
+    ],
+    [
+      "BOE-A-2015-1161",
+      "title3",
+      "art-20",
+      "Artículo 20. Firma de las actas de inspección."
+    ],
+    [
+      "BOE-A-1998-27047",
+      "title3",
+      "art-116",
+      "Artículo 116. Diligencias."
     ]
   ],
   "ejerciendo": [
@@ -19911,6 +20019,36 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title7",
       "art-115",
       "Artículo 115. Garantía de financiación de los servicios"
+    ],
+    [
+      "BOE-A-1991-14392",
+      "title4",
+      "art-25",
+      "Artículo 25. Valoración de las deudas."
+    ],
+    [
+      "BOE-A-2003-7527",
+      "title2",
+      "art-10",
+      "Artículo 10. Baja, mantenimiento facultativo y suspensi"
+    ],
+    [
+      "BOE-A-1998-27047",
+      "title3",
+      "art-70",
+      "Artículo 70. Cesión de cartera."
+    ],
+    [
+      "BOE-A-1995-26716",
+      "title3",
+      "art-71",
+      "Artículo 71. Régimen de la prestación."
+    ],
+    [
+      "BOE-A-1995-26716",
+      "title3",
+      "art-80",
+      "Artículo 80. Contenido de la gestión."
     ]
   ],
   "ejercitarse": [
@@ -20759,6 +20897,42 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title6",
       "art-57",
       "Artículo 57. Delimitación de las infracciones."
+    ],
+    [
+      "BOE-A-1991-14392",
+      "title3",
+      "art-5",
+      "Artículo 5. Sujeto pasivo."
+    ],
+    [
+      "BOE-A-1991-14392",
+      "title4",
+      "art-9",
+      "Artículo 9. Concepto."
+    ],
+    [
+      "BOE-A-1991-14392",
+      "title7",
+      "art-32",
+      "Artículo 32. Impuestos satisfechos en el extranjero."
+    ],
+    [
+      "BOE-A-1991-14392",
+      "title7",
+      "art-33",
+      "Artículo 33. Bonificación de la cuota en Ceuta y Melill"
+    ],
+    [
+      "BOE-A-2026-2726",
+      "title3",
+      "art-11",
+      "Artículo 11. Requisitos del sistema de gestión de la in"
+    ],
+    [
+      "BOE-A-1998-27047",
+      "title4",
+      "art-129",
+      "Artículo 129. Cesión de cartera."
     ]
   ],
   "ejercita": [
@@ -20913,6 +21087,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title4",
       "art-45",
       "Artículo 45."
+    ],
+    [
+      "BOE-A-1998-27047",
+      "title3",
+      "art-28-bis",
+      "Artículo 28 bis. Cómputo de las participaciones signifi"
     ]
   ],
   "ejercerla": [
@@ -21011,6 +21191,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title2",
       "art-7",
       "Artículo 7. Limitaciones temporales y territoriales."
+    ],
+    [
+      "BOE-A-1998-27047",
+      "title3",
+      "art-81",
+      "Artículo 81. Causas de la revocación."
     ]
   ],
   "ejecutarse": [
@@ -21451,6 +21637,18 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title32",
       "art-446",
       "Artículo 446."
+    ],
+    [
+      "BOE-A-2015-3439",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-1998-27047",
+      "title3",
+      "art-51",
+      "Artículo 51. Titularidad y situación de las inversiones"
     ]
   ],
   "ejecutivos": [
@@ -22257,6 +22455,30 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title1",
       "art-4",
       "Artículo 4. Estructura organizativa del Real Patronato "
+    ],
+    [
+      "BOE-A-1990-9664",
+      "title3",
+      "art-38",
+      "Art. 38."
+    ],
+    [
+      "BOE-A-1991-7271",
+      "title1",
+      "art-4",
+      "Artículo 4. Del Consejo General."
+    ],
+    [
+      "BOE-A-2003-7527",
+      "title2",
+      "art-38",
+      "Artículo 38. Procedimiento."
+    ],
+    [
+      "BOE-A-2023-4513",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito personal de aplicación."
     ]
   ],
   "ejercicios": [
@@ -23635,6 +23857,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title34",
       "art-761",
       "Artículo 761."
+    ],
+    [
+      "BOE-A-1991-14392",
+      "title4",
+      "art-25",
+      "Artículo 25. Valoración de las deudas."
     ]
   ],
   "ejemplo": [
@@ -24309,6 +24537,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title6",
       "art-77",
       "Artículo 77. Cuantificación de la tasa por reserva del "
+    ],
+    [
+      "BOE-A-2020-15394",
+      "title3",
+      "art-6",
+      "Artículo 6. Principios de la enseñanza de formación."
     ]
   ],
   "ejemplares": [
@@ -25175,6 +25409,36 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title3",
       "art-14",
       "Artículo 14. Duplicados de las facturas."
+    ],
+    [
+      "BOE-A-2015-3439",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2018-16903",
+      "title1",
+      "art-2",
+      "Artículo 2. Publicaciones asimiladas a libro."
+    ],
+    [
+      "BOE-A-2019-2979",
+      "title2",
+      "art-4",
+      "Artículo 4. Requisitos mínimos de la oferta de contrato"
+    ],
+    [
+      "BOE-A-2019-2979",
+      "title2",
+      "art-6",
+      "Artículo 6. Formalización, subrogación, renegociación y"
+    ],
+    [
+      "BOE-A-1998-27047",
+      "title3",
+      "art-117",
+      "Artículo 117. Formalización del acta de inspección."
     ]
   ],
   "ejercitara": [
@@ -25399,6 +25663,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title35",
       "art-771",
       "Artículo 771."
+    ],
+    [
+      "BOE-A-2003-7527",
+      "title2",
+      "art-10",
+      "Artículo 10. Baja, mantenimiento facultativo y suspensi"
     ]
   ],
   "ejecutoriedad": [
@@ -25467,6 +25737,24 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title3",
       "art-16",
       "Artículo 16."
+    ],
+    [
+      "BOE-A-2004-4163",
+      "title4",
+      "art-12",
+      "Artículo 12. Régimen jurídico."
+    ],
+    [
+      "BOE-A-2004-4163",
+      "title4",
+      "art-27",
+      "Artículo 27. Elaboración, aprobación e impugnación de l"
+    ],
+    [
+      "BOE-A-2004-4163",
+      "title4",
+      "art-29",
+      "Artículo 29. Procedimientos de valoración colectiva de "
     ]
   ],
   "ejecutan": [
@@ -25655,6 +25943,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title2",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-1998-27047",
+      "title3",
+      "art-110-bis",
+      "Artículo 110 bis. Control de la política de inversiones"
     ]
   ],
   "ejercerse": [
@@ -26185,6 +26479,24 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title2",
       "art-10",
       "Artículo 10. Derechos y obligaciones de los titulares d"
+    ],
+    [
+      "BOE-A-2019-18425",
+      "title1",
+      "art-1",
+      "Artículo 1. Régimen de autorización de las entidades de"
+    ],
+    [
+      "BOE-A-1998-27047",
+      "title3",
+      "art-28-bis",
+      "Artículo 28 bis. Cómputo de las participaciones signifi"
+    ],
+    [
+      "BOE-A-1995-26716",
+      "title2",
+      "art-56",
+      "Artículo 56. Control interno de la gestión económico-fi"
     ]
   ],
   "ejecuten": [
@@ -26835,6 +27147,18 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title34",
       "art-557",
       "Artículo 557."
+    ],
+    [
+      "BOE-A-2015-3439",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-1996-754",
+      "title3",
+      "art-14",
+      "Artículo 14. Régimen contable, presupuestario y fiscal."
     ]
   ],
   "ejecutado": [
@@ -28369,6 +28693,30 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title9",
       "art-184",
       "Artículo 184."
+    ],
+    [
+      "BOE-A-2015-3439",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2019-11398",
+      "title8",
+      "art-64",
+      "Artículo 64. Cese en el destino por pase a la situación"
+    ],
+    [
+      "BOE-A-2019-2557",
+      "title3",
+      "art-10",
+      "Artículo 10. Periodo de vigencia del informe de compati"
+    ],
+    [
+      "BOE-A-2019-6607",
+      "title3",
+      "art-46",
+      "Artículo 46. Informes anuales."
     ]
   ],
   "ejecutara": [
@@ -28731,6 +29079,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title55",
       "art-986",
       "Artículo 986."
+    ],
+    [
+      "BOE-A-2015-3439",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "ejecutarla": [
@@ -28927,6 +29281,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title1",
       "art-2",
       "Artículo 2. Integración en el Instituto Nacional de Téc"
+    ],
+    [
+      "BOE-A-2015-3439",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "ejecutase": [
@@ -29309,6 +29669,18 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title55",
       "art-990",
       "Artículo 990."
+    ],
+    [
+      "BOE-A-2018-13593",
+      "title2",
+      "art-18",
+      "Artículo 18. Modificación de la Ley 24/2013, de 26 de d"
+    ],
+    [
+      "BOE-A-1995-26716",
+      "title4",
+      "art-94",
+      "Artículo 94. Régimen económico y contable."
     ]
   ],
   "ejecutarlas": [
@@ -29371,6 +29743,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title5",
       "art-95",
       "Artículo 95. Lugar y horario de las actuaciones de cont"
+    ],
+    [
+      "BOE-A-1978-14187",
+      "title1",
+      "articulo-tercero",
+      "Artículo tercero."
     ]
   ],
   "ejecute": [
@@ -29913,6 +30291,24 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title4",
       "art-23",
       "Artículo 23. Direcciones de investigación técnica."
+    ],
+    [
+      "BOE-A-1991-7271",
+      "title1",
+      "art-2",
+      "Artículo 2. Misión y fines."
+    ],
+    [
+      "BOE-A-1995-26716",
+      "title2",
+      "art-34",
+      "Artículo 34. Junta directiva."
+    ],
+    [
+      "BOE-A-1995-26716",
+      "title2",
+      "art-35",
+      "Artículo 35. Director Gerente."
     ]
   ],
   "ejerciendolos": [
@@ -30379,6 +30775,24 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title3",
       "art-38",
       "Artículo 38. Contratación de personal laboral con cargo"
+    ],
+    [
+      "BOE-A-2025-1560",
+      "title1",
+      "art-3",
+      "Artículo 3. Régimen excepcional en materia de endeudami"
+    ],
+    [
+      "BOE-A-2015-3439",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2019-18425",
+      "title4",
+      "art-16",
+      "Artículo 16. Requisitos de garantía."
     ]
   ],
   "ejercitadas": [
@@ -31191,6 +31605,18 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title32",
       "art-734",
       "Artículo 734."
+    ],
+    [
+      "BOE-A-2003-7527",
+      "title2",
+      "art-10",
+      "Artículo 10. Baja, mantenimiento facultativo y suspensi"
+    ],
+    [
+      "BOE-A-1998-27047",
+      "title3",
+      "art-71",
+      "Artículo 71. Transformación de entidades aseguradoras."
     ]
   ],
   "ejercerlo": [
@@ -32091,6 +32517,18 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title5",
       "art-22",
       "Artículo 22. Obligaciones de información de los prestad"
+    ],
+    [
+      "BOE-A-2003-21616",
+      "title7",
+      "art-22",
+      "Artículo 22. Enajenación de la finca arrendada. Derecho"
+    ],
+    [
+      "BOE-A-2003-7527",
+      "title2",
+      "art-10",
+      "Artículo 10. Baja, mantenimiento facultativo y suspensi"
     ]
   ],
   "ejercitase": [
@@ -32363,6 +32801,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title22",
       "art-250",
       "Artículo 250."
+    ],
+    [
+      "BOE-A-2015-3439",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "ejecutaba": [
@@ -33243,6 +33687,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title8",
       "art-83",
       "Artículo 83. Licencias contractuales."
+    ],
+    [
+      "BOE-A-2003-21616",
+      "title7",
+      "art-22",
+      "Artículo 22. Enajenación de la finca arrendada. Derecho"
     ]
   ],
   "ejercitandose": [
@@ -33555,6 +34005,24 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title23",
       "art-200",
       "Artículo 200. Artistas intérpretes o ejecutantes."
+    ],
+    [
+      "BOE-A-2018-16903",
+      "title1",
+      "art-3",
+      "Artículo 3. Otras definiciones."
+    ],
+    [
+      "BOE-A-2018-16903",
+      "title1",
+      "art-4",
+      "Artículo 4. Distribución de la compensación en cada mod"
+    ],
+    [
+      "BOE-A-2018-16903",
+      "title4",
+      "art-15",
+      "Artículo 15. Realización de actividades de asistencia y"
     ]
   ],
   "ejecutorio": [
@@ -33761,6 +34229,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title30",
       "art-403",
       "Artículo 403."
+    ],
+    [
+      "BOE-A-2015-3439",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "ejercitables": [
@@ -33929,6 +34403,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title50",
       "art-843",
       "Artículo 843."
+    ],
+    [
+      "BOE-A-1991-14392",
+      "title3",
+      "art-5",
+      "Artículo 5. Sujeto pasivo."
     ]
   ],
   "ejecutoras": [
@@ -35213,6 +35693,30 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title3",
       "art-17",
       "Artículo 17. Requisitos específicos de edad."
+    ],
+    [
+      "BOE-A-2020-15394",
+      "title3",
+      "art-9",
+      "Artículo 9. Cuerpos de Intendencia e Ingenieros."
+    ],
+    [
+      "BOE-A-2020-15394",
+      "title3",
+      "art-15",
+      "Artículo 15. Distribución de la carga de trabajo."
+    ],
+    [
+      "BOE-A-2020-15394",
+      "title3",
+      "art-16",
+      "Artículo 16. Aprobación de los currículos."
+    ],
+    [
+      "BOE-A-2020-15394",
+      "title3",
+      "art-18",
+      "Artículo 18. Consecuencias de la superación de los plan"
     ]
   ],
   "ejido": [
@@ -35469,6 +35973,14 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title11",
       "art-156-bis",
       "Artículo 156 bis."
+    ]
+  ],
+  "ejerciese": [
+    [
+      "BOE-A-2023-4513",
+      "title6",
+      "art-31",
+      "Artículo 31. Información sobre protección de datos pers"
     ]
   ]
 };

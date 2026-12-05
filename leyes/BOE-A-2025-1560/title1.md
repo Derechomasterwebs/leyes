@@ -1,0 +1,20 @@
+<!-- ART:art-1 -->
+# Artículo 1. Modificación del Real Decreto-ley 34/2020, de 17 de noviembre, de medidas urgentes de apoyo a la solvencia empresarial y al sector energético, y en materia tributaria.
+
+La disposición transitoria única del Real Decreto-ley 34/2020, de 17 de noviembre, de medidas urgentes de apoyo a la solvencia empresarial y al sector energético, y en materia tributaria, queda redactada en los siguientes términos:
+
+<!-- ART:art-2 -->
+# Artículo 2. Suspensión de la causa de disolución por pérdidas provocada por diversos acontecimientos naturales.
+
+Aquellas sociedades mercantiles que se hayan visto afectadas por pérdidas derivadas de los efectos causados por la DANA a la que se refiere el Acuerdo del Consejo de Ministros de 5 de noviembre de 2024, por el que se declara «Zona afectada gravemente por una emergencia de protección civil» el territorio damnificado como consecuencia de la Depresión Aislada en Niveles Altos (DANA) que ha afectado a amplias zonas de la Península y Baleares entre el 28 de octubre y el 4 de noviembre de 2024, no incluirán el importe de las mismas a efectos del cálculo de la causa de disolución por pérdidas prevista en el artículo 363.1.e) del texto refundido de la Ley de Sociedades de Capital, aprobado por el Real Decreto Legislativo 1/2010, de 2 de julio, hasta el cierre del ejercicio que se inicie en el año 2026. En la memoria que acompañe a las cuentas anuales correspondientes a los ejercicios 2024 y sucesivos se incorporará la información precisa para la correcta identificación de las pérdidas excluidas de su cómputo a efectos de la causa de disolución.
+
+Si, excluidas las pérdidas de los años 2024 y 2025 en los términos señalados en el apartado anterior, en el resultado del ejercicio 2024, 2025 y 2026 se apreciaran otras pérdidas que dejen reducido el patrimonio neto a una cantidad inferior a la mitad del capital social, deberá convocarse por los administradores o podrá solicitarse por cualquier socio en el plazo de dos meses a contar desde el cierre del ejercicio conforme al artículo 365 de la citada Ley, la celebración de Junta para proceder a la disolución de la sociedad, a no ser que se aumente o reduzca el capital en la medida suficiente.
+
+<!-- ART:art-3 -->
+# Artículo 3. Régimen excepcional en materia de endeudamiento autonómico en 2025.
+
+Las autorizaciones de endeudamiento del Estado y las asignaciones que se establezcan con cargo a los mecanismos adicionales de financiación para cubrir las necesidades de financiación del objetivo de déficit público fijado por el Ministerio de Hacienda serán coherentes con éste, teniendo en cuenta, en su caso, las desviaciones pendientes de ajustar de años anteriores.
+
+Excepcionalmente en 2025, el Estado podrá autorizar a la Comunitat Valenciana a formalizar nuevas operaciones de endeudamiento a largo plazo o asignar recursos con cargo a los mecanismos adicionales de financiación, suplementarios a los previstos en el párrafo anterior, para cubrir las necesidades de financiación correspondientes a los gastos extraordinarios ejecutados por dicha comunidad autónoma en respuesta a la situación de emergencia derivada de la depresión aislada en niveles altos (DANA) entre el 28 de octubre y el 4 de noviembre de 2024.
+
+A estos efectos, la financiación asignada con cargo a los mecanismos extraordinarios de financiación para cubrir esos gastos extraordinarios se considerará incluida dentro del ámbito objetivo del Fondo de Financiación a Comunidades Autónomas, adicional a las previstas en el artículo 21 del Real Decreto-ley 17/2014, de 26 de diciembre, de medidas de sostenibilidad financiera de las comunidades autónomas y entidades locales y otras de carácter económico, pudiendo, en su caso, incrementar esa financiación el importe de las operaciones de crédito a las que se refiere el artículo 23.1 del referido Real Decreto-ley. El endeudamiento autorizado o asignado conforme al párrafo anterior se tendrá en cuenta a efectos del objetivo de deuda del ejercicio 2025.

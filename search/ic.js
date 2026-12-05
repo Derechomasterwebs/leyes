@@ -93,6 +93,12 @@ window.BOE_SEARCH_SHARDS["ic"] = {
       "title6",
       "art-96",
       "Artículo 96. Comprobación de los equipos de medida y co"
+    ],
+    [
+      "BOE-A-2018-13593",
+      "title1",
+      "art-16",
+      "Artículo 16. Modificación del Real Decreto 1164/2001, d"
     ]
   ],
   "ico": [

@@ -3603,6 +3603,18 @@ window.BOE_SEARCH_SHARDS["ub"] = {
       "title2",
       "art-5",
       "Artículo 5. Condiciones sobre bioseguridad, infraestruc"
+    ],
+    [
+      "BOE-A-2019-15790",
+      "title2",
+      "art-4",
+      "Artículo 4. Modificación de la Ley 40/2015, de 1 de oct"
+    ],
+    [
+      "BOE-A-1960-10905",
+      "title9",
+      "articulo-cincuenta-y-uno-planes-directores",
+      "Artículo cincuenta y uno. Planes directores."
     ]
   ],
   "ubicaciones": [
@@ -3785,6 +3797,12 @@ window.BOE_SEARCH_SHARDS["ub"] = {
       "title1",
       "art-4",
       "Artículo 4. Protección general."
+    ],
+    [
+      "BOE-A-2018-13593",
+      "title3",
+      "art-21",
+      "Artículo 21. Modificación de la Ley 24/2013, de 26 de d"
     ]
   ],
   "ubiquen": [
@@ -4303,6 +4321,36 @@ window.BOE_SEARCH_SHARDS["ub"] = {
       "title3",
       "art-14",
       "Artículo 14. Registro de explotaciones de ganado porcin"
+    ],
+    [
+      "BOE-A-2004-4163",
+      "title4",
+      "art-17",
+      "Artículo 17. Notificación y eficacia de los actos dicta"
+    ],
+    [
+      "BOE-A-2004-4163",
+      "title4",
+      "art-18",
+      "Artículo 18. Procedimientos de subsanación de discrepan"
+    ],
+    [
+      "BOE-A-2004-4163",
+      "title4",
+      "art-29",
+      "Artículo 29. Procedimientos de valoración colectiva de "
+    ],
+    [
+      "BOE-A-2023-4513",
+      "title2",
+      "art-14",
+      "Artículo 14. Medios compartidos en el sector público."
+    ],
+    [
+      "BOE-A-1995-26716",
+      "title2",
+      "art-12",
+      "Artículo 12. Servicios sanitarios y recuperadores."
     ]
   ],
   "ubica": [
@@ -5117,6 +5165,12 @@ window.BOE_SEARCH_SHARDS["ub"] = {
       "title4",
       "art-9",
       "Artículo 9. Tasas en materia de telecomunicaciones."
+    ],
+    [
+      "BOE-A-1960-10905",
+      "title9",
+      "articulo-cincuenta-y-cuatro-bis-control-de-actuaciones-en-zo",
+      "Artículo cincuenta y cuatro bis. Control de actuaciones"
     ]
   ],
   "ubicarla": [
@@ -5199,6 +5253,12 @@ window.BOE_SEARCH_SHARDS["ub"] = {
       "title5",
       "art-16",
       "Artículo 16. Oferta de plazas."
+    ],
+    [
+      "BOE-A-1995-26716",
+      "title2",
+      "art-12",
+      "Artículo 12. Servicios sanitarios y recuperadores."
     ]
   ],
   "ubicado": [
@@ -5663,6 +5723,12 @@ window.BOE_SEARCH_SHARDS["ub"] = {
       "title1",
       "art-8",
       "Artículo 8. Tramitación, resolución, pago y control de "
+    ],
+    [
+      "BOE-A-2019-2979",
+      "title3",
+      "art-20",
+      "Artículo 20. Registro nacional de organizaciones y asoc"
     ]
   ],
   "ubicaran": [
@@ -5805,6 +5871,12 @@ window.BOE_SEARCH_SHARDS["ub"] = {
       "title1",
       "articulo-undecimo-modificacion-de-la-instruccion-tecnica-com",
       "Artículo undécimo. Modificación de la instrucción técni"
+    ],
+    [
+      "BOE-A-1995-26716",
+      "title2",
+      "art-4",
+      "Artículo 4. Utilización de bienes inmuebles integrantes"
     ]
   ],
   "ubicara": [
@@ -5861,6 +5933,12 @@ window.BOE_SEARCH_SHARDS["ub"] = {
       "title3",
       "art-15",
       "Artículo 15. Autorización de nuevas explotaciones, ampl"
+    ],
+    [
+      "BOE-A-1992-7937",
+      "title3",
+      "art-12",
+      "Artículo 12."
     ]
   ],
   "ubicuidad": [

@@ -55,6 +55,12 @@ window.BOE_SEARCH_SHARDS["rg"] = {
       "title3",
       "art-28",
       "Artículo 28. Requisitos para optar a la ayuda."
+    ],
+    [
+      "BOE-A-2019-16636",
+      "title1",
+      "art-4",
+      "Artículo 4. Registro general de establecimientos en el "
     ]
   ],
   "rge1": [

@@ -6797,6 +6797,48 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title3",
       "art-12",
       "Artículo 12. Medidas para las enseñanzas artísticas sup"
+    ],
+    [
+      "BOE-A-2020-15394",
+      "title2",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2020-15394",
+      "title3",
+      "art-7",
+      "Artículo 7. Unidad de medida de la carga de trabajo."
+    ],
+    [
+      "BOE-A-2020-15394",
+      "title3",
+      "art-8",
+      "Artículo 8. Cuerpos Generales y de Infantería de Marina"
+    ],
+    [
+      "BOE-A-2020-15394",
+      "title3",
+      "art-9",
+      "Artículo 9. Cuerpos de Intendencia e Ingenieros."
+    ],
+    [
+      "BOE-A-2020-15394",
+      "title3",
+      "art-10",
+      "Artículo 10. Cuerpos Comunes de las Fuerzas Armadas."
+    ],
+    [
+      "BOE-A-2020-15394",
+      "title3",
+      "art-15",
+      "Artículo 15. Distribución de la carga de trabajo."
+    ],
+    [
+      "BOE-A-2020-15394",
+      "title3",
+      "art-24",
+      "Artículo 24. Enseñanza virtual."
     ]
   ],
   "ecologia": [
@@ -7747,6 +7789,12 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title4",
       "art-42",
       "Artículo 42. Enajenación de viviendas ocupadas."
+    ],
+    [
+      "BOE-A-2019-18425",
+      "title1",
+      "art-2",
+      "Artículo 2. Solicitudes de autorización."
     ]
   ],
   "ecologicas": [
@@ -10059,6 +10107,12 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2008-821",
+      "title3",
+      "art-25",
+      "Artículo 25. Supuestos de aprovechamiento académico exc"
     ]
   ],
   "ecofin": [
@@ -10915,6 +10969,12 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title4",
       "art-312",
       "Artículo 312 (1)."
+    ],
+    [
+      "BOE-A-1960-10905",
+      "title12",
+      "articulo-ciento-ocho",
+      "Artículo ciento ocho."
     ]
   ],
   "echalar": [
@@ -11745,6 +11805,12 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title1",
       "art-6",
       "Artículo 6. Sustitución de los umbrales fijados en ecus"
+    ],
+    [
+      "BOE-A-1998-27047",
+      "title3",
+      "art-55",
+      "Artículo 55. Reglas de congruencia a efectos de cobertu"
     ]
   ],
   "ecah": [

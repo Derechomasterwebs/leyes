@@ -3415,6 +3415,12 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title3",
       "art-21",
       "Artículo 21. Conservación de las facturas y otros docum"
+    ],
+    [
+      "BOE-A-2019-2979",
+      "title5",
+      "art-27",
+      "Artículo 27. Funciones de la Organización Interprofesio"
     ]
   ],
   "buscan": [
@@ -5655,6 +5661,24 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title2",
       "art-13",
       "Artículo 13. Actas."
+    ],
+    [
+      "BOE-A-2019-5569",
+      "title1",
+      "art-6",
+      "Artículo 6. Coordinación de las Unidades de Igualdad."
+    ],
+    [
+      "BOE-A-2019-2979",
+      "title2",
+      "art-4",
+      "Artículo 4. Requisitos mínimos de la oferta de contrato"
+    ],
+    [
+      "BOE-A-1997-20259",
+      "title3",
+      "art-9",
+      "Artículo 9. Normas de funcionamiento de los órganos de "
     ]
   ],
   "bulto": [
@@ -6261,6 +6285,18 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title1",
       "articulo-primero-modificacion-del-plan-general-de-contabilid",
       "Artículo primero. Modificación del Plan General de Cont"
+    ],
+    [
+      "BOE-A-1998-27047",
+      "title3",
+      "art-50",
+      "Artículo 50. Bienes y derechos aptos para la inversión "
+    ],
+    [
+      "BOE-A-1998-27047",
+      "title3",
+      "art-53",
+      "Artículo 53. Límites de diversificación y dispersión."
     ]
   ],
   "busquen": [
@@ -7299,6 +7335,18 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title1",
       "art-4",
       "Artículo 4. Notificación de la importación."
+    ],
+    [
+      "BOE-A-1960-10905",
+      "title12",
+      "articulo-noventa-y-siete",
+      "Artículo noventa y siete."
+    ],
+    [
+      "BOE-A-1960-10905",
+      "title12",
+      "articulo-ciento-cinco",
+      "Artículo ciento cinco."
     ]
   ],
   "buenos": [
@@ -7505,6 +7553,12 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title2",
       "art-17",
       "Artículo 17. Cómputo de las participaciones significati"
+    ],
+    [
+      "BOE-A-1998-27047",
+      "title3",
+      "art-28-bis",
+      "Artículo 28 bis. Cómputo de las participaciones signifi"
     ]
   ],
   "buceadores": [
@@ -7639,6 +7693,12 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title14",
       "art-172-ter",
       "Artículo 172 ter."
+    ],
+    [
+      "BOE-A-2015-3439",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "bucodental": [
@@ -8505,6 +8565,12 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title1",
       "art-8",
       "Artículo 8. Requisitos aplicables a los sitios web de l"
+    ],
+    [
+      "BOE-A-2019-16636",
+      "title1",
+      "art-10",
+      "Artículo 10. Listados de establecimientos de piensos."
     ]
   ],
   "bullying": [
@@ -8599,6 +8665,12 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title5",
       "art-76",
       "Artículo 76. Contenido de la prestación farmacéutica."
+    ],
+    [
+      "BOE-A-2003-7527",
+      "title2",
+      "art-79",
+      "Artículo 79. Contenido de la prestación."
     ]
   ],
   "butroe": [
@@ -8867,6 +8939,12 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title21",
       "art-520",
       "Artículo 520."
+    ],
+    [
+      "BOE-A-2015-3439",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "buscaren": [

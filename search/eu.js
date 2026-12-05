@@ -5165,6 +5165,18 @@ window.BOE_SEARCH_SHARDS["eu"] = {
       "title6",
       "art-77",
       "Artículo 77. Cuantificación de la tasa por reserva del "
+    ],
+    [
+      "BOE-A-2018-13593",
+      "title1",
+      "art-16",
+      "Artículo 16. Modificación del Real Decreto 1164/2001, d"
+    ],
+    [
+      "BOE-A-1998-27047",
+      "title3",
+      "art-33",
+      "Artículo 33. Tipo de interés aplicable para el cálculo "
     ]
   ],
   "europa": [
@@ -5653,6 +5665,12 @@ window.BOE_SEARCH_SHARDS["eu"] = {
       "title4",
       "art-10",
       "Artículo 10. Código de conducta."
+    ],
+    [
+      "BOE-A-2026-2725",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "euromediterranea": [
@@ -5921,6 +5939,12 @@ window.BOE_SEARCH_SHARDS["eu"] = {
       "title4",
       "art-117",
       "Artículo 117. Publicación y cesión de datos."
+    ],
+    [
+      "BOE-A-2024-25207",
+      "title1",
+      "art-21",
+      "Artículo 21. Sanciones y penalizaciones."
     ]
   ],
   "eurogrupo": [
@@ -6087,6 +6111,12 @@ window.BOE_SEARCH_SHARDS["eu"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-1998-27047",
+      "title3",
+      "art-61",
+      "Artículo 61. Cuantía mínima del margen de solvencia en "
     ]
   ],
   "eurocopa": [
@@ -6331,6 +6361,14 @@ window.BOE_SEARCH_SHARDS["eu"] = {
       "title3",
       "art-18",
       "Artículo 18. Vicepresidencias."
+    ]
+  ],
+  "euroswap": [
+    [
+      "BOE-A-1998-27047",
+      "title3",
+      "art-33",
+      "Artículo 33. Tipo de interés aplicable para el cálculo "
     ]
   ]
 };

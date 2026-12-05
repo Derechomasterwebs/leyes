@@ -36,5 +36,13 @@ window.BOE_SEARCH_SHARDS["pt"] = {
       "art-53",
       "Artículo 53. Importe de los Avales del Estado."
     ]
+  ],
+  "ptp": [
+    [
+      "BOE-A-2015-14283",
+      "title2",
+      "art-6",
+      "Artículo 6. Condiciones generales."
+    ]
   ]
 };

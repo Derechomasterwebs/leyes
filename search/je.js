@@ -1461,6 +1461,18 @@ window.BOE_SEARCH_SHARDS["je"] = {
       "title1",
       "art-13",
       "Artículo 13. La Comisión Delegada para la Investigación"
+    ],
+    [
+      "BOE-A-1991-7271",
+      "title1",
+      "art-8",
+      "Artículo 8. Protectorado del Estado."
+    ],
+    [
+      "BOE-A-2024-25207",
+      "title1",
+      "art-3",
+      "Artículo 3. Objeto de las inversiones."
     ]
   ],
   "jerarquica": [
@@ -1835,6 +1847,12 @@ window.BOE_SEARCH_SHARDS["je"] = {
       "title31",
       "art-428",
       "Artículo 428."
+    ],
+    [
+      "BOE-A-2015-3439",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "jerarquicamente": [
@@ -2077,6 +2095,12 @@ window.BOE_SEARCH_SHARDS["je"] = {
       "title5",
       "art-18",
       "Artículo 18. Funciones."
+    ],
+    [
+      "BOE-A-1991-7271",
+      "title1",
+      "art-6",
+      "Artículo 6. Del Director general."
     ]
   ],
   "jerarquico": [
@@ -2541,6 +2565,18 @@ window.BOE_SEARCH_SHARDS["je"] = {
       "title37",
       "art-800",
       "Artículo 800."
+    ],
+    [
+      "BOE-A-2019-11398",
+      "title7",
+      "art-60",
+      "Artículo 60. Sucesiones de mando."
+    ],
+    [
+      "BOE-A-2015-1161",
+      "title2",
+      "art-7",
+      "Artículo 7. Principios de actuación."
     ]
   ],
   "jefatura": [
@@ -4999,6 +5035,12 @@ window.BOE_SEARCH_SHARDS["je"] = {
       "title5",
       "art-62",
       "Artículo 62. Jefaturas de residencia adjuntas."
+    ],
+    [
+      "BOE-A-1960-10905",
+      "title7",
+      "articulo-cuarenta-y-siete",
+      "Artículo cuarenta y siete."
     ]
   ],
   "jerez": [

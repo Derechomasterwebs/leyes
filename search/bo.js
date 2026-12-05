@@ -3081,6 +3081,18 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title3",
       "art-12",
       "Artículo 12. Régimen especial de movimiento y pruebas s"
+    ],
+    [
+      "BOE-A-1990-2613",
+      "title2",
+      "art-3",
+      "Artículo 3."
+    ],
+    [
+      "BOE-A-1990-2613",
+      "title3",
+      "art-10",
+      "Artículo 10."
     ]
   ],
   "bonos": [
@@ -3593,6 +3605,24 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title5",
       "art-54",
       "Artículo 54. Avales para garantizar valores de renta fi"
+    ],
+    [
+      "BOE-A-1998-27047",
+      "title3",
+      "art-33",
+      "Artículo 33. Tipo de interés aplicable para el cálculo "
+    ],
+    [
+      "BOE-A-1998-27047",
+      "title3",
+      "art-50",
+      "Artículo 50. Bienes y derechos aptos para la inversión "
+    ],
+    [
+      "BOE-A-1996-754",
+      "title3",
+      "art-11",
+      "Artículo 11. Funciones de la Sociedad Estatal."
     ]
   ],
   "boletines": [
@@ -4239,6 +4269,24 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title5",
       "art-101",
       "Artículo 101."
+    ],
+    [
+      "BOE-A-1991-14392",
+      "title4",
+      "art-13",
+      "Artículo 13. Valores representativos de la cesión a ter"
+    ],
+    [
+      "BOE-A-1996-754",
+      "title3",
+      "art-12",
+      "Artículo 12. Régimen jurídico y patrimonio."
+    ],
+    [
+      "BOE-A-1996-754",
+      "title3",
+      "art-16",
+      "Artículo 16. Información parlamentaria."
     ]
   ],
   "bolsas": [
@@ -4793,6 +4841,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title3",
       "art-13",
       "Artículo 13. Creación de la sección de productores de p"
+    ],
+    [
+      "BOE-A-1996-754",
+      "title3",
+      "art-13",
+      "Artículo 13. Capacidad de endeudamiento."
     ]
   ],
   "bonificacion": [
@@ -6243,6 +6297,72 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title5",
       "art-54",
       "Artículo 54. Importe de los avales del Estado."
+    ],
+    [
+      "BOE-A-2018-13593",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación de la Ley 24/2013, de 26 de di"
+    ],
+    [
+      "BOE-A-2018-13593",
+      "title1",
+      "art-3",
+      "Artículo 3. Modificación del Real Decreto 897/2017, de "
+    ],
+    [
+      "BOE-A-2018-13593",
+      "title1",
+      "art-4",
+      "Artículo 4. Modificación de la Orden ETU/943/2017, de 6"
+    ],
+    [
+      "BOE-A-2018-13593",
+      "title1",
+      "art-5",
+      "Artículo 5. Bono Social Térmico."
+    ],
+    [
+      "BOE-A-2018-13593",
+      "title1",
+      "art-6",
+      "Artículo 6. Compatibilidad con otras modalidades de ayu"
+    ],
+    [
+      "BOE-A-2018-13593",
+      "title1",
+      "art-7",
+      "Artículo 7. Financiación del Bono Social Térmico."
+    ],
+    [
+      "BOE-A-2018-13593",
+      "title1",
+      "art-8",
+      "Artículo 8. Beneficiarios."
+    ],
+    [
+      "BOE-A-2018-13593",
+      "title1",
+      "art-9",
+      "Artículo 9. Criterios de distribución de la ayuda del B"
+    ],
+    [
+      "BOE-A-2018-13593",
+      "title1",
+      "art-10",
+      "Artículo 10. Procedimiento para la determinación y pago"
+    ],
+    [
+      "BOE-A-2018-13593",
+      "title1",
+      "art-15",
+      "Artículo 15. Modificación del Real Decreto 216/2014, de"
+    ],
+    [
+      "BOE-A-2025-1560",
+      "title4",
+      "art-82",
+      "Artículo 82. Descuentos en el año 2025 a consumidores d"
     ]
   ],
   "botanicos": [
@@ -7025,6 +7145,18 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title2",
       "art-16-quater",
       "Artículo 16 quater. Procedimiento para formalizar las c"
+    ],
+    [
+      "BOE-A-1997-11825",
+      "title7",
+      "art-30",
+      "Artículo 30. Funciones de la Comisión Permanente y conv"
+    ],
+    [
+      "BOE-A-1995-26716",
+      "title2",
+      "art-27",
+      "Artículo 27. Arrendamientos financieros."
     ]
   ],
   "bonificara": [
@@ -7057,6 +7189,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title5",
       "art-45",
       "Artículo 45."
+    ],
+    [
+      "BOE-A-1991-14392",
+      "title7",
+      "art-33",
+      "Artículo 33. Bonificación de la cuota en Ceuta y Melill"
     ]
   ],
   "bombeo": [
@@ -7679,6 +7817,30 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title2",
       "art-47",
       "Artículo 47. Programa de fomento del empleo para el año"
+    ],
+    [
+      "BOE-A-2025-1560",
+      "title2",
+      "art-25",
+      "Artículo 25. Criterios objetivos para la concesión de l"
+    ],
+    [
+      "BOE-A-2015-9735",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-20-2007-de-11-de-jul",
+      "Artículo primero. Modificación de la Ley 20/2007, de 11"
+    ],
+    [
+      "BOE-A-2015-9735",
+      "title1",
+      "articulo-tercero-modificacion-de-la-ley-5-2011-de-29-de-marz",
+      "Artículo tercero. Modificación de la Ley 5/2011, de 29 "
+    ],
+    [
+      "BOE-A-2015-9735",
+      "title1",
+      "articulo-quinto-modificacion-de-la-ley-12-2001-de-9-de-julio",
+      "Artículo quinto. Modificación de la Ley 12/2001, de 9 d"
     ]
   ],
   "bomberos": [
@@ -7831,6 +7993,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title8",
       "art-120",
       "Artículo 120. Bases y tipos de cotización a la Segurida"
+    ],
+    [
+      "BOE-A-2015-3439",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "borde": [
@@ -8965,6 +9133,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title5",
       "art-37",
       "Artículo 37. Prórroga de las exenciones en la cotizació"
+    ],
+    [
+      "BOE-A-2025-1560",
+      "title4",
+      "art-80",
+      "Artículo 80. Exenciones en la cotización aplicables en "
     ]
   ],
   "bodega": [
@@ -9113,6 +9287,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title1",
       "art-6",
       "Artículo 6. Autorización para la instalación de sistema"
+    ],
+    [
+      "BOE-A-2019-2557",
+      "title2",
+      "art-7",
+      "Artículo 7. Emisión del informe de compatibilidad."
     ]
   ],
   "boya": [
@@ -10445,6 +10625,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title3",
       "art-9",
       "Artículo 9. La Subdirección General de Acción Social Ma"
+    ],
+    [
+      "BOE-A-2022-16402",
+      "title3",
+      "art-6",
+      "Artículo 6. Medios personales y materiales y responsabi"
     ]
   ],
   "borrado": [
@@ -10483,6 +10669,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title23",
       "art-588-bis-k",
       "Artículo 588 bis k. Destrucción de registros."
+    ],
+    [
+      "BOE-A-2015-3439",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "bovinas": [
@@ -10681,6 +10873,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title3",
       "art-10",
       "Artículo 10. Obras y títulos originales."
+    ],
+    [
+      "BOE-A-1998-27047",
+      "title3",
+      "art-111",
+      "Artículo 111. Publicidad."
     ]
   ],
   "bondad": [
@@ -10689,6 +10887,24 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title3",
       "art-133",
       "Artículo 133. Tablas de mortalidad, de supervivencia, d"
+    ],
+    [
+      "BOE-A-1998-27047",
+      "title3",
+      "art-33",
+      "Artículo 33. Tipo de interés aplicable para el cálculo "
+    ],
+    [
+      "BOE-A-1998-27047",
+      "title3",
+      "art-34",
+      "Artículo 34. Tablas de mortalidad, de supervivencia, de"
+    ],
+    [
+      "BOE-A-1998-27047",
+      "title3",
+      "art-43",
+      "Artículo 43. Métodos estadísticos de cálculo de la prov"
     ]
   ],
   "boat": [
@@ -11023,6 +11239,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title22",
       "art-264",
       "Artículo 264."
+    ],
+    [
+      "BOE-A-2015-3439",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "borrados": [
@@ -11031,6 +11253,14 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title34",
       "art-564",
       "Artículo 564."
+    ]
+  ],
+  "bonificar": [
+    [
+      "BOE-A-2015-9735",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-20-2007-de-11-de-jul",
+      "Artículo primero. Modificación de la Ley 20/2007, de 11"
     ]
   ]
 };

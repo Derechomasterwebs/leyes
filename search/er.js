@@ -877,6 +877,12 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title3",
       "art-12",
       "Artículo 12. Régimen especial de movimiento y pruebas s"
+    ],
+    [
+      "BOE-A-2019-16636",
+      "title1",
+      "art-10",
+      "Artículo 10. Listados de establecimientos de piensos."
     ]
   ],
   "errores": [
@@ -3003,6 +3009,12 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title10",
       "art-84",
       "Artículo 84. Funciones."
+    ],
+    [
+      "BOE-A-1991-7271",
+      "title1",
+      "art-7",
+      "Artículo 7. Régimen de autorizaciones a la ONCE en mate"
     ]
   ],
   "eran": [
@@ -3101,6 +3113,12 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title7",
       "art-127-quater",
       "Artículo 127 quater."
+    ],
+    [
+      "BOE-A-2015-3439",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "erupciones": [
@@ -3247,6 +3265,24 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title4",
       "art-11",
       "Artículo 11. Otros umbrales indicativos."
+    ],
+    [
+      "BOE-A-2025-1560",
+      "title4",
+      "art-78",
+      "Artículo 78. Aplazamiento del pago de cuotas de la Segu"
+    ],
+    [
+      "BOE-A-2025-1560",
+      "title4",
+      "art-79",
+      "Artículo 79. Medidas extraordinarias de Seguridad Socia"
+    ],
+    [
+      "BOE-A-2025-1560",
+      "title4",
+      "art-81",
+      "Artículo 81. Modificación del Real Decreto-ley 20/2021,"
     ]
   ],
   "erario": [
@@ -3659,6 +3695,12 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title1",
       "articulo-primero-modificacion-del-plan-general-de-contabilid",
       "Artículo primero. Modificación del Plan General de Cont"
+    ],
+    [
+      "BOE-A-2023-4513",
+      "title7",
+      "art-38",
+      "Artículo 38. Medidas de protección frente a represalias"
     ]
   ],
   "erasmus": [
@@ -3709,6 +3751,12 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title4",
       "art-16",
       "Artículo 16. La Subdirección General de Programas Europ"
+    ],
+    [
+      "BOE-A-2020-15394",
+      "title3",
+      "art-23",
+      "Artículo 23. Estudios en centros docentes de otros país"
     ]
   ],
   "erroneo": [
@@ -3865,6 +3913,12 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title8",
       "art-103",
       "Artículo 103. Presentación de la demanda por despido."
+    ],
+    [
+      "BOE-A-2018-16903",
+      "title2",
+      "art-9",
+      "Artículo 9. Declaración y facturación complementaria o "
     ]
   ],
   "erha": [
@@ -4111,6 +4165,24 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title4",
       "art-35",
       "Artículo 35."
+    ],
+    [
+      "BOE-A-2025-1560",
+      "title4",
+      "art-77",
+      "Artículo 77. Expedientes de regulación temporal de empl"
+    ],
+    [
+      "BOE-A-2025-1560",
+      "title4",
+      "art-79",
+      "Artículo 79. Medidas extraordinarias de Seguridad Socia"
+    ],
+    [
+      "BOE-A-2025-1560",
+      "title4",
+      "art-80",
+      "Artículo 80. Exenciones en la cotización aplicables en "
     ]
   ],
   "erigidos": [
@@ -4337,6 +4409,12 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title29",
       "art-353",
       "Artículo 353."
+    ],
+    [
+      "BOE-A-2015-3439",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "erosiva": [

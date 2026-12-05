@@ -1,0 +1,101 @@
+// Índice de artículos de BOE-A-2015-9735 agrupados por Título.
+window.BOE_INDICES = window.BOE_INDICES || {};
+window.BOE_INDICES["BOE-A-2015-9735"] = {
+  "idBoe": "BOE-A-2015-9735",
+  "titulo": "Ley 31/2015, de 9 de septiembre, por la que se modifica y actualiza la normativa en materia de autoempleo y se adoptan medidas de fomento y promoción del trabajo autónomo y de la Economía Social.",
+  "rango": "Ley",
+  "ambito": "Estatal",
+  "fechaDisposicion": "20150909",
+  "fechaPublicacion": "20150910",
+  "fechaVigencia": "20151010",
+  "fechaActualizacionBoe": "20260317T111001Z",
+  "estatusDerogacion": "",
+  "fechaDerogacion": "",
+  "estatusAnulacion": "",
+  "fechaAnulacion": "",
+  "vigenciaAgotada": "N",
+  "urlEli": "https://www.boe.es/eli/es/l/2015/09/09/31",
+  "actualizadoLocal": "2026-12-05",
+  "proximaVigenciaBoe": "",
+  "totalBloques": 1,
+  "articulos": [
+    {
+      "id": "articulo-primero-modificacion-de-la-ley-20-2007-de-11-de-jul",
+      "titulo": "Artículo primero. Modificación de la Ley 20/2007, de 11 de julio, del Estatuto del Trabajo Autónomo.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2015-9735/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "articulo-segundo-modificacion-del-texto-refundido-de-la-ley-",
+      "titulo": "Artículo segundo. Modificación del texto refundido de la Ley General de la Seguridad Social, aprobado por el Real Decreto Legislativo 1/1994, de 20 de junio.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2015-9735/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "articulo-tercero-modificacion-de-la-ley-5-2011-de-29-de-marz",
+      "titulo": "Artículo tercero. Modificación de la Ley 5/2011, de 29 de marzo, de Economía Social.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2015-9735/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "articulo-cuarto-modificacion-de-la-disposicion-adicional-qui",
+      "titulo": "Artículo cuarto. Modificación de la disposición adicional quinta del texto refundido de la Ley de Contratos del Sector Público, aprobado por el Real Decreto Legislativo 3/2011, de 14 de noviembre.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2015-9735/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "articulo-quinto-modificacion-de-la-ley-12-2001-de-9-de-julio",
+      "titulo": "Artículo quinto. Modificación de la Ley 12/2001, de 9 de julio, de medidas urgentes de reforma del mercado de trabajo para el incremento del empleo y la mejora de su calidad.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2015-9735/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "articulo-sexto-modificacion-de-la-ley-43-2006-de-29-de-dicie",
+      "titulo": "Artículo sexto. Modificación de la Ley 43/2006, de 29 de diciembre, para la mejora del crecimiento y del empleo.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2015-9735/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    }
+  ]
+};

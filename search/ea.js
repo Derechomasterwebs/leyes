@@ -48,5 +48,19 @@ window.BOE_SEARCH_SHARDS["ea"] = {
       "art-29",
       "Artículo 29. Exenciones ATFM"
     ]
+  ],
+  "eap": [
+    [
+      "BOE-A-2024-25207",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2024-25207",
+      "title1",
+      "art-11",
+      "Artículo 11. Instrucción del procedimiento y comisión d"
+    ]
   ]
 };

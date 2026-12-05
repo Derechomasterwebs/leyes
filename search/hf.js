@@ -161,6 +161,12 @@ window.BOE_SEARCH_SHARDS["hf"] = {
       "title1",
       "art-4",
       "Artículo 4. Gestión de las ayudas del Plan."
+    ],
+    [
+      "BOE-A-2022-15764",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ]
 };

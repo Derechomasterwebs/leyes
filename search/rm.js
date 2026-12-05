@@ -24,5 +24,13 @@ window.BOE_SEARCH_SHARDS["rm"] = {
       "art-36",
       "Artículo 36. Determinación de las clases de espacio aér"
     ]
+  ],
+  "rmax": [
+    [
+      "BOE-A-2008-821",
+      "title1",
+      "art-9",
+      "Artículo 9. Modalidades de las becas en las enseñanzas "
+    ]
   ]
 };

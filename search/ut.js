@@ -6201,6 +6201,24 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title4",
       "art-49",
       "Artículo 49. Pensiones del extinguido Seguro Obligatori"
+    ],
+    [
+      "BOE-A-2003-21616",
+      "title6",
+      "art-21",
+      "Artículo 21. Mejoras útiles y voluntarias."
+    ],
+    [
+      "BOE-A-1991-14392",
+      "title4",
+      "art-19",
+      "Artículo 19. Objetos de arte y antigüedades."
+    ],
+    [
+      "BOE-A-2015-3439",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "utilizaran": [
@@ -8693,6 +8711,18 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title2",
       "art-7",
       "Artículo 7. Centros o establecimientos destinados a la "
+    ],
+    [
+      "BOE-A-2015-3439",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2019-16636",
+      "title1",
+      "art-5",
+      "Artículo 5. Establecimientos de piensos sometidos a aut"
     ]
   ],
   "utilicen": [
@@ -14483,6 +14513,18 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title2",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-1998-27047",
+      "title3",
+      "art-52-bis",
+      "Artículo 52 bis. Instrumentos derivados utilizables por"
+    ],
+    [
+      "BOE-A-1998-27047",
+      "title3",
+      "art-104",
+      "Artículo 104. Deber general de información al tomador."
     ]
   ],
   "utensilios": [
@@ -14635,6 +14677,18 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title6",
       "art-258",
       "Artículo 258."
+    ],
+    [
+      "BOE-A-1991-14392",
+      "title2",
+      "art-4",
+      "Artículo 4. Bienes y derechos exentos."
+    ],
+    [
+      "BOE-A-2026-3215",
+      "title2",
+      "art-3",
+      "Artículo 3. Requisitos para la financiación e inclusión"
     ]
   ],
   "utilizo": [
@@ -14837,6 +14891,12 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title3",
       "art-18",
       "Artículo 18. Adquisición: Atribuciones."
+    ],
+    [
+      "BOE-A-1960-10905",
+      "title7",
+      "articulo-cuarenta",
+      "Artículo cuarenta."
     ]
   ],
   "utiliza": [
@@ -15325,6 +15385,12 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title4",
       "art-9",
       "Artículo 9. Tasas en materia de telecomunicaciones."
+    ],
+    [
+      "BOE-A-1960-10905",
+      "title13",
+      "articulo-ciento-veintidos",
+      "Artículo ciento veintidós."
     ]
   ],
   "utilizandolas": [
@@ -15657,6 +15723,12 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title1",
       "articulo-unico",
       "Artículo único."
+    ],
+    [
+      "BOE-A-2022-16402",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
     ]
   ],
   "utilizaciones": [
@@ -15925,6 +15997,12 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title2",
       "art-5",
       "Artículo 5. Condiciones sobre bioseguridad, infraestruc"
+    ],
+    [
+      "BOE-A-2004-4163",
+      "title3",
+      "art-7",
+      "Artículo 7. Bienes inmuebles urbanos y rústicos."
     ]
   ],
   "uterinos": [
@@ -16015,6 +16093,12 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title3",
       "art-32",
       "Artículo 32. Trabajos forzados."
+    ],
+    [
+      "BOE-A-2019-6607",
+      "title2",
+      "art-16",
+      "Artículo 16. Mezcla y fraccionamiento."
     ]
   ],
   "utcuts": [
@@ -16167,6 +16251,12 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title4",
       "art-79",
       "Artículo 79."
+    ],
+    [
+      "BOE-A-2015-3439",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "utilizaba": [

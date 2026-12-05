@@ -1614,5 +1614,13 @@ window.BOE_SEARCH_SHARDS["ii"] = {
       "art-14",
       "Artículo 14. Planes de inversión de transporte y autori"
     ]
+  ],
+  "iiquidacion": [
+    [
+      "BOE-A-1998-27047",
+      "title3",
+      "art-40",
+      "Artículo 40. Provisión de prestaciones pendientes de li"
+    ]
   ]
 };

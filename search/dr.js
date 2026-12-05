@@ -91,6 +91,12 @@ window.BOE_SEARCH_SHARDS["dr"] = {
       "title1",
       "art-4",
       "Artículo 4. Protección general."
+    ],
+    [
+      "BOE-A-2019-2557",
+      "title2",
+      "art-6",
+      "Artículo 6. Incardinación del informe de compatibilidad"
     ]
   ],
   "drogas": [
@@ -615,6 +621,12 @@ window.BOE_SEARCH_SHARDS["dr"] = {
       "title1",
       "art-10",
       "Artículo 10. Competencias específicas en materia de mod"
+    ],
+    [
+      "BOE-A-2015-3439",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "dramaticos": [
@@ -913,6 +925,12 @@ window.BOE_SEARCH_SHARDS["dr"] = {
       "title1",
       "articulo-undecimo-modificacion-del-reglamento-de-instalacion",
       "Artículo undécimo. Modificación del Reglamento de insta"
+    ],
+    [
+      "BOE-A-2019-16636",
+      "title1",
+      "art-13",
+      "Artículo 13. Puntos de entrada nacionales."
     ]
   ],
   "dragados": [
@@ -1243,6 +1261,12 @@ window.BOE_SEARCH_SHARDS["dr"] = {
       "title5",
       "art-105",
       "Artículo 105. Programas sociosanitarios."
+    ],
+    [
+      "BOE-A-2003-7527",
+      "title2",
+      "art-135",
+      "Artículo 135. Programas sociosanitarios."
     ]
   ],
   "droga": [
@@ -1481,6 +1505,12 @@ window.BOE_SEARCH_SHARDS["dr"] = {
       "title29",
       "art-376",
       "Artículo 376."
+    ],
+    [
+      "BOE-A-2015-3439",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ]
 };
