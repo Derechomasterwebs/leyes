@@ -49,6 +49,9 @@ def main() -> int:
     # 6. Actualizar grafo bidireccional de remisiones y concordancias entre artículos/leyes
     lanzar_script("05_remisiones.py")
 
+    # 6b. Enriquecedor diario de alias vía Groq (se autocontrola a 1 vez cada 24h)
+    lanzar_script("08_alias_groq.py")
+
     # 7. Actualizar relevancia/alias, API estática, robots.txt, sitemap.xml, prerender SEO y shards
     lanzar_script("06_seo_y_buscador.py")
 
