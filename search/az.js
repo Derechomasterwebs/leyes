@@ -455,6 +455,30 @@ window.BOE_SEARCH_SHARDS["az"] = {
       "title1",
       "art-6",
       "Artículo 6. Secretaría General de Consumo y Juego."
+    ],
+    [
+      "BOE-A-2013-13616",
+      "title6",
+      "art-82",
+      "Artículo 82. Tasas."
+    ],
+    [
+      "BOE-A-2009-20765",
+      "title6",
+      "art-81",
+      "Artículo 81. Tasas."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title22",
+      "art-286-quater",
+      "Artículo 286 quater."
+    ],
+    [
+      "BOE-A-2008-20744",
+      "title6",
+      "art-74",
+      "Artículo 74. Tasas."
     ]
   ],
   "azucares": [
@@ -1151,6 +1175,12 @@ window.BOE_SEARCH_SHARDS["az"] = {
       "title3",
       "art-56",
       "Artículo 56. Beneficiarios y requisitos."
+    ],
+    [
+      "BOE-A-2006-13555",
+      "title5",
+      "art-55",
+      "Artículo 55. Tasa por la realización del ensayo de valo"
     ]
   ],
   "azarbe": [

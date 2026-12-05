@@ -5179,6 +5179,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title11",
       "art-74",
       "Artículo 74. Órganos competentes para el seguimiento de"
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title19",
+      "art-306",
+      "Artículo 306."
     ]
   ],
   "lavado": [
@@ -5427,6 +5433,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title1",
       "art-3",
       "Artículo 3. Requisitos de las setas comercializadas."
+    ],
+    [
+      "BOE-A-2020-2110",
+      "title2",
+      "art-5",
+      "Artículo 5. Condiciones sobre bioseguridad, infraestruc"
     ]
   ],
   "laboratorios": [
@@ -6541,6 +6553,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title3",
       "art-21",
       "Artículo 21. Convenios de las administraciones públicas"
+    ],
+    [
+      "BOE-A-2009-18004",
+      "title9",
+      "art-79",
+      "Artículo 79. Plazos generales."
     ]
   ],
   "laudos": [
@@ -7355,6 +7373,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title7",
       "art-37",
       "Artículo 37. Fase del módulo de formación práctica en p"
+    ],
+    [
+      "BOE-A-2013-13616",
+      "title8",
+      "art-128",
+      "Artículo 128. Bases y tipos de cotización a la Segurida"
     ]
   ],
   "lactante": [
@@ -9209,6 +9233,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title1",
       "art-99",
       "Artículo 99. Objeto y ámbito."
+    ],
+    [
+      "BOE-A-1994-10830",
+      "title3",
+      "art-37",
+      "Artículo 37."
     ]
   ],
   "laboratorio": [
@@ -10373,6 +10403,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title6",
       "art-271",
       "Artículo 271."
+    ],
+    [
+      "BOE-A-2013-13616",
+      "title6",
+      "art-74",
+      "Artículo 74. Exenciones en operaciones interiores."
     ]
   ],
   "laser": [
@@ -10653,6 +10689,24 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title1",
       "articulo-octavo-tasas-de-aeropuertos-espanoles-y-navegacion-",
       "Artículo octavo. Tasas de Aeropuertos Españoles y Naveg"
+    ],
+    [
+      "BOE-A-2013-13616",
+      "title6",
+      "art-86",
+      "Artículo 86. Prestaciones Patrimoniales de carácter púb"
+    ],
+    [
+      "BOE-A-2009-20765",
+      "title6",
+      "art-83",
+      "Artículo 83. Tasa de aproximación."
+    ],
+    [
+      "BOE-A-2026-5713",
+      "title2",
+      "art-6",
+      "Artículo 6. Cuantías adicionales."
     ]
   ],
   "lanzamientos": [
@@ -11175,6 +11229,36 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title3",
       "art-26",
       "Artículo 26. Libros de inscripciones."
+    ],
+    [
+      "BOE-A-2013-13616",
+      "title6",
+      "art-83",
+      "Artículo 83. Tasas en materia de telecomunicaciones."
+    ],
+    [
+      "BOE-A-2011-20638",
+      "title4",
+      "art-9",
+      "Artículo 9. Tasas en materia de telecomunicaciones."
+    ],
+    [
+      "BOE-A-2009-20765",
+      "title6",
+      "art-86",
+      "Artículo 86. Cuantificación de la tasa por reserva del "
+    ],
+    [
+      "BOE-A-2026-5877",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2008-20744",
+      "title6",
+      "art-77",
+      "Artículo 77. Cuantificación de la tasa por reserva del "
     ]
   ],
   "laminados": [
@@ -11521,6 +11605,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title1",
       "art-7",
       "Artículo 7. Beneficiarios."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title34",
+      "art-551",
+      "Artículo 551."
     ]
   ],
   "largas": [
@@ -11547,6 +11637,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title1",
       "art-8",
       "Artículo 8. Impuesto General Indirecto Canario."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title34",
+      "art-564",
+      "Artículo 564."
     ]
   ],
   "lados": [
@@ -11829,6 +11925,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title4",
       "art-97",
       "Artículo 97. Prerrogativas, tratamiento y distinciones."
+    ],
+    [
+      "BOE-A-2026-7442",
+      "title2",
+      "art-5",
+      "Artículo 5. Emblemas y distintivos."
     ]
   ],
   "latitud": [
@@ -11869,6 +11971,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title4",
       "art-26",
       "Artículo 26. Prevención en el ámbito familiar."
+    ],
+    [
+      "BOE-A-2023-16650",
+      "title2",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "labrar": [
@@ -13047,6 +13155,36 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title2",
       "art-86",
       "Artículo 86."
+    ],
+    [
+      "BOE-A-2011-4817",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2011-4817",
+      "title2",
+      "art-3",
+      "Artículo 3. Requisitos de las explotaciones de reses de"
+    ],
+    [
+      "BOE-A-2011-4817",
+      "title3",
+      "art-8",
+      "Artículo 8. Movimiento en relación con las explotacione"
+    ],
+    [
+      "BOE-A-2011-4817",
+      "title3",
+      "art-9",
+      "Artículo 9. Movimientos desde los centros de concentrac"
+    ],
+    [
+      "BOE-A-2011-4817",
+      "title3",
+      "art-11",
+      "Artículo 11. Disposiciones comunes."
     ]
   ],
   "lapiz": [
@@ -13277,6 +13415,24 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title3",
       "art-37",
       "Artículo 37. Retribuciones del personal de las Fuerzas "
+    ],
+    [
+      "BOE-A-2013-13616",
+      "title3",
+      "art-32",
+      "Artículo 32. Recompensas, cruces, medallas y pensiones "
+    ],
+    [
+      "BOE-A-2009-20765",
+      "title3",
+      "art-35",
+      "Artículo 35. Recompensas, cruces, medallas y pensiones "
+    ],
+    [
+      "BOE-A-2008-20744",
+      "title3",
+      "art-35",
+      "Artículo 35. Recompensas, cruces, medallas y pensiones "
     ]
   ],
   "lactacion": [
@@ -13357,6 +13513,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title6",
       "art-263",
       "Artículo 263."
+    ],
+    [
+      "BOE-A-2020-2110",
+      "title2",
+      "art-5",
+      "Artículo 5. Condiciones sobre bioseguridad, infraestruc"
     ]
   ],
   "laboratorial": [
@@ -13643,6 +13805,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2023-16650",
+      "title2",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "lan": [
@@ -14091,6 +14259,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title2",
       "art-8",
       "Artículo 8. Configuración de los puestos de atención."
+    ],
+    [
+      "BOE-A-2023-16650",
+      "title2",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "largometraje": [
@@ -14333,6 +14507,46 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title3",
       "art-17",
       "Artículo 17."
+    ]
+  ],
+  "laudatio": [
+    [
+      "BOE-A-2026-7442",
+      "title8",
+      "art-44",
+      "Artículo 44. Sesiones académicas Públicas."
+    ]
+  ],
+  "lavabo": [
+    [
+      "BOE-A-2020-2110",
+      "title2",
+      "art-5",
+      "Artículo 5. Condiciones sobre bioseguridad, infraestruc"
+    ]
+  ],
+  "lapidas": [
+    [
+      "BOE-A-1995-25444",
+      "title33",
+      "art-526",
+      "Artículo 526."
+    ]
+  ],
+  "labiolectura": [
+    [
+      "BOE-A-2023-16650",
+      "title2",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ]
+  ],
+  "lavanderia": [
+    [
+      "BOE-A-2012-14696",
+      "title3",
+      "art-4",
+      "Artículo 4. Facturas simplificadas."
     ]
   ]
 };

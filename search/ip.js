@@ -187,6 +187,24 @@ window.BOE_SEARCH_SHARDS["ip"] = {
       "title2",
       "art-105",
       "Artículo 105. Limitación del precio del alquiler."
+    ],
+    [
+      "BOE-A-2013-13616",
+      "title6",
+      "art-90",
+      "Artículo 90. Tipo de gravamen a la Tasa de actividad."
+    ],
+    [
+      "BOE-A-2011-20638",
+      "title3",
+      "art-5",
+      "Artículo 5. Normas sobre determinación y revalorización"
+    ],
+    [
+      "BOE-A-2011-20638",
+      "title3",
+      "art-6",
+      "Artículo 6. Mantenimiento del poder adquisitivo de las "
     ]
   ],
   "iprem": [
@@ -589,6 +607,24 @@ window.BOE_SEARCH_SHARDS["ip"] = {
       "title7",
       "art-103",
       "Artículo 103. Cesión de la recaudación líquida por Impu"
+    ],
+    [
+      "BOE-A-2013-13616",
+      "title7",
+      "art-101",
+      "Artículo 101. Cesión de la recaudación líquida por Impu"
+    ],
+    [
+      "BOE-A-2009-20765",
+      "title7",
+      "art-95",
+      "Artículo 95. Cesión de la recaudación líquida por Impue"
+    ],
+    [
+      "BOE-A-2008-20744",
+      "title7",
+      "art-88",
+      "Artículo 88. Cesión de la recaudación líquida por Impue"
     ]
   ],
   "ipp": [
@@ -609,6 +645,24 @@ window.BOE_SEARCH_SHARDS["ip"] = {
       "title7",
       "art-111",
       "Artículo 111. Cesión de la recaudación líquida por Impu"
+    ],
+    [
+      "BOE-A-2013-13616",
+      "title7",
+      "art-109",
+      "Artículo 109. Cesión de la recaudación líquida por Impu"
+    ],
+    [
+      "BOE-A-2009-20765",
+      "title7",
+      "art-103",
+      "Artículo 103. Cesión de la recaudación líquida por Impu"
+    ],
+    [
+      "BOE-A-2008-20744",
+      "title7",
+      "art-96",
+      "Artículo 96. Cesión de la recaudación líquida por Impue"
     ]
   ],
   "ipsi": [
@@ -623,6 +677,12 @@ window.BOE_SEARCH_SHARDS["ip"] = {
       "title7",
       "art-121",
       "Artículo 121. Otras compensaciones y subvenciones a las"
+    ],
+    [
+      "BOE-A-2013-13616",
+      "title7",
+      "art-119",
+      "Artículo 119. Otras compensaciones y subvenciones a las"
     ]
   ],
   "ipcmedio": [

@@ -2117,6 +2117,24 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title6",
       "art-24",
       "Artículo 24. Base imponible."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title6",
+      "art-122",
+      "Artículo 122."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title26",
+      "art-615",
+      "Artículo 615."
+    ],
+    [
+      "BOE-A-2007-19321",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "lugares": [
@@ -4009,6 +4027,36 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title3",
       "art-26",
       "Artículo 26. Modificación de la Ley 58/2003, de 17 de d"
+    ],
+    [
+      "BOE-A-1994-10830",
+      "title3",
+      "art-61",
+      "Artículo 61."
+    ],
+    [
+      "BOE-A-1994-10830",
+      "title6",
+      "art-163",
+      "Artículo 163."
+    ],
+    [
+      "BOE-A-1994-10830",
+      "title7",
+      "art-176",
+      "Artículo 176."
+    ],
+    [
+      "BOE-A-1994-10830",
+      "title7",
+      "art-177",
+      "Artículo 177."
+    ],
+    [
+      "BOE-A-2008-20744",
+      "title6",
+      "art-79",
+      "Artículo 79. Tasas Agencia Estatal Boletín Oficial del "
     ]
   ],
   "lucrativos": [
@@ -4551,6 +4599,36 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title1",
       "art-1",
       "Artículo 1. Naturaleza y adscripción."
+    ],
+    [
+      "BOE-A-2011-4817",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-1999-10035",
+      "title2",
+      "art-10",
+      "Artículo 10. Tasa por inspección y control de funcionam"
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title19",
+      "art-197",
+      "Artículo 197."
+    ],
+    [
+      "BOE-A-2007-21492",
+      "title2",
+      "art-6",
+      "Artículo 6. Entidades promotoras de las empresas de ins"
+    ],
+    [
+      "BOE-A-2010-14304",
+      "title1",
+      "art-6",
+      "Artículo 6. Medios y régimen económico, presupuestario "
     ]
   ],
   "luchar": [
@@ -4947,6 +5025,12 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title5",
       "art-63",
       "Artículo 63. Calificación de los activos financieros y "
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title19",
+      "art-197",
+      "Artículo 197."
     ]
   ],
   "lubricantes": [
@@ -5109,6 +5193,12 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title3",
       "articulo-doce",
       "Artículo doce."
+    ],
+    [
+      "BOE-A-2020-15393",
+      "title1",
+      "art-5",
+      "Artículo 5. Creación y constitución de juzgados."
     ]
   ],
   "luz": [
@@ -5507,6 +5597,12 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title7",
       "art-37",
       "Artículo 37. Fase del módulo de formación práctica en p"
+    ],
+    [
+      "BOE-A-2026-5714",
+      "title1",
+      "art-2",
+      "Artículo 2. Documentación a aportar para obtener el rec"
     ]
   ],
   "lucrativas": [
@@ -5641,6 +5737,12 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title1",
       "art-41",
       "Artículo 41. Incompatibilidades, incapacidades y prohib"
+    ],
+    [
+      "BOE-A-1999-10035",
+      "title2",
+      "art-15",
+      "Artículo 15. Tasa por estudios, informes o inspecciones"
     ]
   ],
   "luminica": [
@@ -6079,6 +6181,12 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title3",
       "art-7",
       "Artículo 7. Competencias profesionales, personales y so"
+    ],
+    [
+      "BOE-A-2011-4817",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "ludicas": [
@@ -6385,6 +6493,12 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title5",
       "art-22",
       "Artículo 22. Dirección de Acción Humanitaria."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title36",
+      "art-612",
+      "Artículo 612."
     ]
   ],
   "luminarias": [
@@ -6669,6 +6783,28 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title1",
       "articulo-undecimo-modificacion-del-reglamento-de-instalacion",
       "Artículo undécimo. Modificación del Reglamento de insta"
+    ]
+  ],
+  "lucre": [
+    [
+      "BOE-A-1995-25444",
+      "title17",
+      "art-187",
+      "Artículo 187."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title17",
+      "art-188",
+      "Artículo 188."
+    ]
+  ],
+  "lucrare": [
+    [
+      "BOE-A-1995-25444",
+      "title17",
+      "art-189",
+      "Artículo 189."
     ]
   ]
 };

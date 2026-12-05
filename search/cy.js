@@ -14,5 +14,55 @@ window.BOE_SEARCH_SHARDS["cy"] = {
       "art-14",
       "Artículo 14. Planes de inversión de transporte y autori"
     ]
+  ],
+  "cymodocea": [
+    [
+      "BOE-A-2026-5877",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto, finalidad y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2026-5877",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2026-5877",
+      "title1",
+      "art-3",
+      "Artículo 3. Delimitación cartográfica."
+    ],
+    [
+      "BOE-A-2026-5877",
+      "title1",
+      "art-4",
+      "Artículo 4. Protección general."
+    ],
+    [
+      "BOE-A-2026-5877",
+      "title1",
+      "art-5",
+      "Artículo 5. Regulación del fondeo de buques y embarcaci"
+    ],
+    [
+      "BOE-A-2026-5877",
+      "title1",
+      "art-6",
+      "Artículo 6. Autorización para la instalación de sistema"
+    ],
+    [
+      "BOE-A-2026-5877",
+      "title1",
+      "art-7",
+      "Artículo 7. Gestión de restos de Posidonia oceanica y C"
+    ],
+    [
+      "BOE-A-2026-5877",
+      "title1",
+      "art-11",
+      "Artículo 11. Investigación y restauración."
+    ]
   ]
 };

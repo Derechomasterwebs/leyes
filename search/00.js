@@ -109,6 +109,12 @@ window.BOE_SEARCH_SHARDS["00"] = {
       "title3",
       "art-11",
       "Artículo 11. Concesión directa de subvenciones para tit"
+    ],
+    [
+      "BOE-A-2013-13616",
+      "title1",
+      "art-9",
+      "Artículo 9. Créditos vinculantes."
     ]
   ]
 };

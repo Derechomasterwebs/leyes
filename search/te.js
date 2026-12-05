@@ -16199,6 +16199,42 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title2",
       "art-4",
       "Artículo 4. Colaboración administrativa."
+    ],
+    [
+      "BOE-A-2013-13616",
+      "title1",
+      "art-9",
+      "Artículo 9. Créditos vinculantes."
+    ],
+    [
+      "BOE-A-2013-13616",
+      "title1",
+      "art-10",
+      "Artículo 10. Competencias específicas en materia de mod"
+    ],
+    [
+      "BOE-A-2009-20765",
+      "title1",
+      "art-10",
+      "Artículo 10. Créditos vinculantes."
+    ],
+    [
+      "BOE-A-2009-20765",
+      "title1",
+      "art-11",
+      "Artículo 11. Competencias específicas en materia de mod"
+    ],
+    [
+      "BOE-A-2008-591",
+      "title2",
+      "art-1",
+      "Artículo 1. Denominación y naturaleza."
+    ],
+    [
+      "BOE-A-2008-591",
+      "title3",
+      "art-12",
+      "Artículo 12. Composición del Consejo Rector."
     ]
   ],
   "tecnologica": [
@@ -18371,6 +18407,162 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "articulo-segundo",
       "Artículo segundo."
+    ],
+    [
+      "BOE-A-2013-13616",
+      "title4",
+      "art-40",
+      "Artículo 40. Limitación del señalamiento inicial de las"
+    ],
+    [
+      "BOE-A-2013-13616",
+      "title4",
+      "art-42",
+      "Artículo 42. Pensiones no revalorizables."
+    ],
+    [
+      "BOE-A-2011-20638",
+      "title3",
+      "art-5",
+      "Artículo 5. Normas sobre determinación y revalorización"
+    ],
+    [
+      "BOE-A-2009-20765",
+      "title4",
+      "art-43",
+      "Artículo 43. Limitación del señalamiento inicial de las"
+    ],
+    [
+      "BOE-A-2009-20765",
+      "title4",
+      "art-45",
+      "Artículo 45. Pensiones no revalorizables durante el año"
+    ],
+    [
+      "BOE-A-2009-20765",
+      "title4",
+      "art-46",
+      "Artículo 46. Limitación del importe de la revalorizació"
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title4",
+      "art-36",
+      "Artículo 36."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title4",
+      "art-76",
+      "Artículo 76."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title4",
+      "art-78",
+      "Artículo 78."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title4",
+      "art-78-bis",
+      "Artículo 78 bis."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title4",
+      "art-90",
+      "Artículo 90."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title4",
+      "art-92",
+      "Artículo 92."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title14",
+      "art-170",
+      "Artículo 170."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title33",
+      "art-505",
+      "Artículo 505."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title34",
+      "art-571",
+      "Artículo 571."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title34",
+      "art-576",
+      "Artículo 576."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title34",
+      "art-577",
+      "Artículo 577."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title34",
+      "art-578",
+      "Artículo 578."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title34",
+      "art-579-bis",
+      "Artículo 579 bis."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title20",
+      "art-384-bis",
+      "Artículo 384 bis."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title20",
+      "art-449-ter",
+      "Artículo 449 ter."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title23",
+      "art-579",
+      "Artículo 579. De la correspondencia escrita o telegráfi"
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title23",
+      "art-588-ter-d",
+      "Artículo 588 ter d. Solicitud de autorización judicial."
+    ],
+    [
+      "BOE-A-2008-20744",
+      "title4",
+      "art-43",
+      "Artículo 43. Limitación del señalamiento inicial de las"
+    ],
+    [
+      "BOE-A-2008-20744",
+      "title4",
+      "art-45",
+      "Artículo 45. Pensiones no revalorizables durante el año"
+    ],
+    [
+      "BOE-A-2008-20744",
+      "title4",
+      "art-46",
+      "Artículo 46. Limitación del importe de la revalorizació"
     ]
   ],
   "termino": [
@@ -26125,6 +26317,54 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title2",
       "articulo-cuarenta-y-dos",
       "Artículo cuarenta y dos."
+    ],
+    [
+      "BOE-A-2026-5877",
+      "title1",
+      "art-7",
+      "Artículo 7. Gestión de restos de Posidonia oceanica y C"
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title3",
+      "art-26",
+      "Artículo 26."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title6",
+      "art-121",
+      "Artículo 121."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title20",
+      "art-335",
+      "Artículo 335."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title20",
+      "art-446",
+      "Artículo 446."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title21",
+      "art-520",
+      "Artículo 520."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title38",
+      "art-788",
+      "Artículo 788."
+    ],
+    [
+      "BOE-A-1994-10830",
+      "title3",
+      "art-99",
+      "Artículo 99."
     ]
   ],
   "terminacion": [
@@ -27401,6 +27641,24 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "articulo-septimo-modificacion-de-la-instruccion-tecnica-comp",
       "Artículo séptimo. Modificación de la instrucción técnic"
+    ],
+    [
+      "BOE-A-2013-13616",
+      "title4",
+      "art-43",
+      "Artículo 43. Limitación del importe de la revalorizació"
+    ],
+    [
+      "BOE-A-2009-20765",
+      "title4",
+      "art-46",
+      "Artículo 46. Limitación del importe de la revalorizació"
+    ],
+    [
+      "BOE-A-2008-20744",
+      "title4",
+      "art-46",
+      "Artículo 46. Limitación del importe de la revalorizació"
     ]
   ],
   "testigos": [
@@ -28147,6 +28405,162 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "articulo-primero",
       "Artículo primero."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title22",
+      "art-263",
+      "Artículo 263."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title32",
+      "art-461",
+      "Artículo 461."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title6",
+      "art-121",
+      "Artículo 121."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title7",
+      "art-147",
+      "Artículo 147."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title8",
+      "art-171",
+      "Artículo 171."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title12",
+      "art-241",
+      "Artículo 241."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title12",
+      "art-242",
+      "Artículo 242."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title15",
+      "art-258-bis",
+      "Artículo 258 bis. Celebración de actos procesales media"
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title16",
+      "art-266",
+      "Artículo 266."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title18",
+      "art-293",
+      "Artículo 293."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title20",
+      "art-331",
+      "Artículo 331."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title20",
+      "art-340",
+      "Artículo 340."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title20",
+      "art-341",
+      "Artículo 341."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title20",
+      "art-364",
+      "Artículo 364."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title20",
+      "art-406",
+      "Artículo 406."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title20",
+      "art-416",
+      "Artículo 416."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title20",
+      "art-417",
+      "Artículo 417."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title20",
+      "art-421",
+      "Artículo 421."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title20",
+      "art-426",
+      "Artículo 426."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title20",
+      "art-429",
+      "Artículo 429."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title20",
+      "art-430",
+      "Artículo 430."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title20",
+      "art-433",
+      "Artículo 433."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title20",
+      "art-434",
+      "Artículo 434."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title20",
+      "art-435",
+      "Artículo 435."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title20",
+      "art-437",
+      "Artículo 437."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title20",
+      "art-445",
+      "Artículo 445."
     ]
   ],
   "tendera": [
@@ -29491,6 +29905,36 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "art-2",
       "Artículo 2. Funciones."
+    ],
+    [
+      "BOE-A-2013-13616",
+      "title6",
+      "art-83",
+      "Artículo 83. Tasas en materia de telecomunicaciones."
+    ],
+    [
+      "BOE-A-2011-20638",
+      "title4",
+      "art-9",
+      "Artículo 9. Tasas en materia de telecomunicaciones."
+    ],
+    [
+      "BOE-A-2009-20765",
+      "title6",
+      "art-86",
+      "Artículo 86. Cuantificación de la tasa por reserva del "
+    ],
+    [
+      "BOE-A-2008-20744",
+      "title6",
+      "art-77",
+      "Artículo 77. Cuantificación de la tasa por reserva del "
+    ],
+    [
+      "BOE-A-2026-4518",
+      "title2",
+      "art-2",
+      "Artículo 2. Funciones de la Autoridad."
     ]
   ],
   "ter": [
@@ -32589,6 +33033,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "art-4",
       "Artículo 4. Principio de calidad en la arquitectura."
+    ],
+    [
+      "BOE-A-2001-16975",
+      "title1",
+      "art-2",
+      "Artículo 2. Fines."
     ]
   ],
   "tendones": [
@@ -35391,6 +35841,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title3",
       "art-14",
       "Artículo 14. Principios generales aplicables a la selec"
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title24",
+      "art-588-quinquies-c",
+      "Artículo 588 quinquies c. Duración de la medida."
     ]
   ],
   "test": [
@@ -35501,6 +35957,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title3",
       "art-5",
       "Artículo 5. Tramitación y emisión de informes."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title42",
+      "art-796",
+      "Artículo 796."
     ]
   ],
   "terminales": [
@@ -36145,6 +36607,48 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title7",
       "art-68",
       "Artículo 68. Enlaces de radio y telecomunicaciones."
+    ],
+    [
+      "BOE-A-2020-17274",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios generales."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title23",
+      "art-588-ter-b",
+      "Artículo 588 ter b. Ámbito."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title23",
+      "art-588-ter-c",
+      "Artículo 588 ter c. Afectación a tercero."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title23",
+      "art-588-ter-l",
+      "Artículo 588 ter l. Identificación de los terminales me"
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title23",
+      "art-588-ter-m",
+      "Artículo 588 ter m. Identificación de titulares o termi"
+    ],
+    [
+      "BOE-A-2008-20744",
+      "title6",
+      "art-77",
+      "Artículo 77. Cuantificación de la tasa por reserva del "
+    ],
+    [
+      "BOE-A-2007-22440",
+      "title2",
+      "art-7",
+      "Artículo 7. Modificaciones de la Ley 32/2003, de 3 de n"
     ]
   ],
   "telematicos": [
@@ -37307,6 +37811,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2012-14696",
+      "title3",
+      "art-4",
+      "Artículo 4. Facturas simplificadas."
     ]
   ],
   "telematico": [
@@ -37669,6 +38179,36 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title4",
       "art-12",
       "Artículo 12. Procedimiento de remisión de documentación"
+    ],
+    [
+      "BOE-A-2020-17274",
+      "title2",
+      "art-7",
+      "Artículo 7. Registro de solicitudes de convalidación."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title4",
+      "art-48",
+      "Artículo 48."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title22",
+      "art-264-bis",
+      "Artículo 264 bis."
+    ],
+    [
+      "BOE-A-2008-4730",
+      "title1",
+      "art-4",
+      "Artículo 4. Notificación de la importación."
+    ],
+    [
+      "BOE-A-2008-4730",
+      "title1",
+      "art-6",
+      "Artículo 6. Resultado de las actuaciones de control."
     ]
   ],
   "temporalidad": [
@@ -37797,6 +38337,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title5",
       "art-118",
       "Artículo 118."
+    ],
+    [
+      "BOE-A-2009-20765",
+      "title3",
+      "art-23",
+      "Artículo 23. Oferta de Empleo Público u otro instrument"
     ]
   ],
   "teoricas": [
@@ -40155,6 +40701,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title3",
       "art-20",
       "Artículo 20. Disposiciones adicionales relativas a la o"
+    ],
+    [
+      "BOE-A-2009-20765",
+      "title3",
+      "art-23",
+      "Artículo 23. Oferta de Empleo Público u otro instrument"
     ]
   ],
   "tesis": [
@@ -40271,6 +40823,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title5",
       "art-105",
       "Artículo 105. Definición y competencias."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title52",
+      "art-897",
+      "Artículo 897."
     ]
   ],
   "tematica": [
@@ -40345,6 +40903,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "articulo-primero-modificacion-del-reglamento-electrotecnico-",
       "Artículo primero. Modificación del Reglamento electroté"
+    ],
+    [
+      "BOE-A-2008-591",
+      "title4",
+      "art-26-bis",
+      "Artículo 26 bis. Creación de los Centros Nacionales Ins"
     ]
   ],
   "tenido": [
@@ -42703,6 +43267,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title10",
       "art-89",
       "Artículo 89. Uso del distintivo"
+    ],
+    [
+      "BOE-A-2026-5877",
+      "title1",
+      "art-7",
+      "Artículo 7. Gestión de restos de Posidonia oceanica y C"
     ]
   ],
   "tenidas": [
@@ -43251,6 +43821,42 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title2",
       "art-12",
       "Artículo 12. Restricciones por garantía de suministro y"
+    ],
+    [
+      "BOE-A-2013-13616",
+      "title5",
+      "art-53",
+      "Artículo 53. Importe de los Avales del Estado."
+    ],
+    [
+      "BOE-A-2013-13616",
+      "title7",
+      "art-124",
+      "Artículo 124. Entregas a cuenta del Fondo de Suficienci"
+    ],
+    [
+      "BOE-A-2009-20765",
+      "title5",
+      "art-54",
+      "Artículo 54. Importe de los Avales del Estado."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title20",
+      "art-208",
+      "Artículo 208."
+    ],
+    [
+      "BOE-A-2026-5713",
+      "title4",
+      "art-11",
+      "Artículo 11. Otros umbrales indicativos."
+    ],
+    [
+      "BOE-A-2008-20744",
+      "title5",
+      "art-54",
+      "Artículo 54. Importe de los avales del Estado."
     ]
   ],
   "tejidos": [
@@ -44365,6 +44971,126 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title2",
       "articulo-cuarenta-y-tres",
       "Artículo cuarenta y tres."
+    ],
+    [
+      "BOE-A-2009-18004",
+      "title4",
+      "art-44",
+      "Artículo 44. Depósito de las mercancías en los supuesto"
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title3",
+      "art-24",
+      "Artículo 24."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title5",
+      "art-112",
+      "Artículo 112."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title10",
+      "art-203",
+      "Artículo 203."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title11",
+      "art-225",
+      "Artículo 225."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title11",
+      "art-232",
+      "Artículo 232."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title18",
+      "art-284",
+      "Artículo 284."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title19",
+      "art-305",
+      "Artículo 305."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title23",
+      "art-570",
+      "Artículo 570."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title28",
+      "art-622",
+      "Artículo 622."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title28",
+      "art-627",
+      "Artículo 627."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title28",
+      "art-632",
+      "Artículo 632."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title32",
+      "art-695",
+      "Artículo 695."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title38",
+      "art-788",
+      "Artículo 788."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title47",
+      "art-807",
+      "Artículo 807."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title47",
+      "art-810",
+      "Artículo 810."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title47",
+      "art-812",
+      "Artículo 812."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title48",
+      "art-823",
+      "Artículo 823."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title50",
+      "art-840",
+      "Artículo 840."
+    ],
+    [
+      "BOE-A-1994-10830",
+      "title4",
+      "art-116",
+      "Artículo 116."
     ]
   ],
   "temporalmente": [
@@ -45587,6 +46313,24 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title6",
       "art-28",
       "Artículo 28. Requisitos."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title8",
+      "art-132",
+      "Artículo 132."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title52",
+      "art-901-bis",
+      "Artículo 901 bis a)"
+    ],
+    [
+      "BOE-A-1994-10830",
+      "title4",
+      "art-111",
+      "Artículo 111."
     ]
   ],
   "temas": [
@@ -46291,6 +47035,90 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title9",
       "art-78",
       "Artículo 78."
+    ],
+    [
+      "BOE-A-2026-7442",
+      "title7",
+      "art-35",
+      "Artículo 35. Reuniones del Pleno."
+    ],
+    [
+      "BOE-A-2026-7442",
+      "title7",
+      "art-36",
+      "Artículo 36. Votaciones y deliberaciones en el Pleno."
+    ],
+    [
+      "BOE-A-2026-7442",
+      "title8",
+      "art-44",
+      "Artículo 44. Sesiones académicas Públicas."
+    ],
+    [
+      "BOE-A-2010-17861",
+      "title3",
+      "art-19",
+      "Artículo 19. Relaciones con Organismos extranjeros y Or"
+    ],
+    [
+      "BOE-A-2010-17861",
+      "title4",
+      "art-39",
+      "Artículo 39. Funciones y estructura de las Direcciones "
+    ],
+    [
+      "BOE-A-2010-17861",
+      "title4",
+      "art-45",
+      "Artículo 45. Sesiones, convocatoria y orden del día."
+    ],
+    [
+      "BOE-A-1997-5789",
+      "title3",
+      "art-8",
+      "Artículo 8. Comités técnicos."
+    ],
+    [
+      "BOE-A-1997-5789",
+      "title3",
+      "art-9",
+      "Artículo 9. Ponencias."
+    ],
+    [
+      "BOE-A-1994-10830",
+      "title3",
+      "art-75",
+      "Artículo 75."
+    ],
+    [
+      "BOE-A-1994-10830",
+      "title6",
+      "art-165",
+      "Artículo 165."
+    ],
+    [
+      "BOE-A-2025-7097",
+      "title2",
+      "art-7",
+      "Artículo 7. Atribuciones y deberes de las personas que "
+    ],
+    [
+      "BOE-A-2023-17169",
+      "title1",
+      "art-5",
+      "Artículo 5. El Pleno."
+    ],
+    [
+      "BOE-A-2024-519",
+      "title1",
+      "art-2",
+      "Artículo 2. Comisión Delegada del Gobierno para Asuntos"
+    ],
+    [
+      "BOE-A-2024-519",
+      "title1",
+      "art-3",
+      "Artículo 3. Consejo de Seguridad Nacional."
     ]
   ],
   "tecnologicas": [
@@ -47001,6 +47829,78 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title2",
       "art-9",
       "Artículo 9. Medios materiales y humanos."
+    ],
+    [
+      "BOE-A-2013-13616",
+      "title1",
+      "art-10",
+      "Artículo 10. Competencias específicas en materia de mod"
+    ],
+    [
+      "BOE-A-2013-13616",
+      "title1",
+      "art-11",
+      "Artículo 11. De las limitaciones presupuestarias."
+    ],
+    [
+      "BOE-A-2013-13616",
+      "title5",
+      "art-49",
+      "Artículo 49. Operaciones de crédito autorizadas a organ"
+    ],
+    [
+      "BOE-A-2009-20765",
+      "title1",
+      "art-11",
+      "Artículo 11. Competencias específicas en materia de mod"
+    ],
+    [
+      "BOE-A-2009-20765",
+      "title1",
+      "art-12",
+      "Artículo 12. De las limitaciones presupuestarias."
+    ],
+    [
+      "BOE-A-2009-20765",
+      "title5",
+      "art-51",
+      "Artículo 51. Operaciones de crédito autorizadas a Organ"
+    ],
+    [
+      "BOE-A-2008-591",
+      "title2",
+      "art-5",
+      "Artículo 5. Funciones."
+    ],
+    [
+      "BOE-A-2008-591",
+      "title5",
+      "art-31",
+      "Artículo 31. Acceso y selección de personal."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title22",
+      "art-270",
+      "Artículo 270."
+    ],
+    [
+      "BOE-A-2008-20744",
+      "title1",
+      "art-10",
+      "Artículo 10. Competencias específicas en materia de mod"
+    ],
+    [
+      "BOE-A-2008-20744",
+      "title1",
+      "art-11",
+      "Artículo 11. De las limitaciones presupuestarias."
+    ],
+    [
+      "BOE-A-2007-22440",
+      "title1",
+      "art-2-bis",
+      "Artículo 2 bis. Factura electrónica en el sector privad"
     ]
   ],
   "teniendose": [
@@ -47389,6 +48289,312 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title8",
       "art-153",
       "Artículo 153."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title32",
+      "art-458",
+      "Artículo 458."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title32",
+      "art-460",
+      "Artículo 460."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title32",
+      "art-464",
+      "Artículo 464."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title32",
+      "art-471-bis",
+      "Artículo 471 bis."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title15",
+      "art-258-bis",
+      "Artículo 258 bis. Celebración de actos procesales media"
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title19",
+      "art-325",
+      "Artículo 325."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title20",
+      "art-416",
+      "Artículo 416."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title20",
+      "art-418",
+      "Artículo 418."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title20",
+      "art-419",
+      "Artículo 419."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title20",
+      "art-422",
+      "Artículo 422."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title20",
+      "art-423",
+      "Artículo 423."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title20",
+      "art-424",
+      "Artículo 424."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title20",
+      "art-427",
+      "Artículo 427."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title20",
+      "art-429",
+      "Artículo 429."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title20",
+      "art-430",
+      "Artículo 430."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title20",
+      "art-432",
+      "Artículo 432."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title20",
+      "art-436",
+      "Artículo 436."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title20",
+      "art-437",
+      "Artículo 437."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title20",
+      "art-438",
+      "Artículo 438."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title20",
+      "art-439",
+      "Artículo 439."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title20",
+      "art-440",
+      "Artículo 440."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title20",
+      "art-441",
+      "Artículo 441."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title20",
+      "art-442",
+      "Artículo 442."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title20",
+      "art-443",
+      "Artículo 443."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title20",
+      "art-445",
+      "Artículo 445."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title20",
+      "art-446",
+      "Artículo 446."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title20",
+      "art-448",
+      "Artículo 448."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title20",
+      "art-449",
+      "Artículo 449."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title20",
+      "art-449-bis",
+      "Artículo 449 bis."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title20",
+      "art-449-ter",
+      "Artículo 449 ter."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title32",
+      "art-703-bis",
+      "Artículo 703 bis."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title32",
+      "art-706",
+      "Artículo 706."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title32",
+      "art-708",
+      "Artículo 708."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title32",
+      "art-709",
+      "Artículo 709."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title32",
+      "art-712",
+      "Artículo 712."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title32",
+      "art-713",
+      "Artículo 713."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title32",
+      "art-714",
+      "Artículo 714."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title32",
+      "art-716",
+      "Artículo 716."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title32",
+      "art-718",
+      "Artículo 718."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title32",
+      "art-719",
+      "Artículo 719."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title32",
+      "art-720",
+      "Artículo 720."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title32",
+      "art-722",
+      "Artículo 722."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title32",
+      "art-729",
+      "Artículo 729."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title32",
+      "art-730",
+      "Artículo 730."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title32",
+      "art-731-bis",
+      "Artículo 731 bis."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title32",
+      "art-746",
+      "Artículo 746."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title36",
+      "art-777",
+      "Artículo 777."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title38",
+      "art-787-bis",
+      "Artículo 787 bis."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title38",
+      "art-788",
+      "Artículo 788."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title43",
+      "art-797",
+      "Artículo 797."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title52",
+      "art-850",
+      "Artículo 850."
     ]
   ],
   "tenerla": [
@@ -50279,6 +51485,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title2",
       "art-3",
       "Artículo 3. Sistema de ayudas extraordinarias a las art"
+    ],
+    [
+      "BOE-A-2001-16975",
+      "title1",
+      "art-9",
+      "Artículo 9. Los centros asesores."
     ]
   ],
   "telefericos": [
@@ -50571,6 +51783,30 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "articulo-segundo",
       "Artículo segundo."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title33",
+      "art-473",
+      "Artículo 473."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title23",
+      "art-588-ter-a",
+      "Artículo 588 ter a. Presupuestos."
+    ],
+    [
+      "BOE-A-2007-22440",
+      "title2",
+      "art-7",
+      "Artículo 7. Modificaciones de la Ley 32/2003, de 3 de n"
+    ],
+    [
+      "BOE-A-2012-14696",
+      "title3",
+      "art-4",
+      "Artículo 4. Facturas simplificadas."
     ]
   ],
   "terminando": [
@@ -51007,6 +52243,60 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "art-8",
       "Artículo 8. Gastos subvencionables."
+    ],
+    [
+      "BOE-A-2011-4038",
+      "title1",
+      "art-6",
+      "Artículo 6. Marcado y Declaración de Conformidad CE."
+    ],
+    [
+      "BOE-A-2011-4038",
+      "title1",
+      "art-14",
+      "Artículo 14. Información al consumidor."
+    ],
+    [
+      "BOE-A-2011-20638",
+      "title3",
+      "art-5",
+      "Artículo 5. Normas sobre determinación y revalorización"
+    ],
+    [
+      "BOE-A-1997-5789",
+      "title4",
+      "art-12",
+      "Artículo 12. Tramitación de Reglamentos."
+    ],
+    [
+      "BOE-A-1994-10830",
+      "title3",
+      "art-65-bis",
+      "Artículo 65 bis."
+    ],
+    [
+      "BOE-A-1994-10830",
+      "title4",
+      "art-119",
+      "Artículo 119."
+    ],
+    [
+      "BOE-A-1994-10830",
+      "title4",
+      "art-125",
+      "Artículo 125."
+    ],
+    [
+      "BOE-A-1994-10830",
+      "title10",
+      "art-191",
+      "Artículo 191."
+    ],
+    [
+      "BOE-A-2023-16650",
+      "title2",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "termales": [
@@ -52345,6 +53635,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title8",
       "art-48",
       "Artículo 48. Requisitos de las áreas de regeneración y "
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title20",
+      "art-412",
+      "Artículo 412."
     ]
   ],
   "termina": [
@@ -52449,6 +53745,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title5",
       "art-63",
       "Artículo 63."
+    ],
+    [
+      "BOE-A-1994-10830",
+      "title3",
+      "art-69",
+      "Artículo 69."
     ]
   ],
   "tercios": [
@@ -53069,6 +54371,60 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title5",
       "art-14",
       "Artículo 14. El Consejo Científico Técnico."
+    ],
+    [
+      "BOE-A-2009-20765",
+      "title7",
+      "art-113",
+      "Artículo 113. Otras subvenciones a las Entidades locale"
+    ],
+    [
+      "BOE-A-2010-17861",
+      "title4",
+      "art-46",
+      "Artículo 46. Quórum de constitución y de adopción de ac"
+    ],
+    [
+      "BOE-A-1964-7544",
+      "title14",
+      "articulo-ochenta-y-nueve-sanciones",
+      "Artículo ochenta y nueve. Sanciones."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title4",
+      "art-84",
+      "Artículo 84."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title4",
+      "art-89",
+      "Artículo 89."
+    ],
+    [
+      "BOE-A-1994-10830",
+      "title5",
+      "art-158",
+      "Artículo 158."
+    ],
+    [
+      "BOE-A-1994-10830",
+      "title5",
+      "art-159",
+      "Artículo 159."
+    ],
+    [
+      "BOE-A-2001-16975",
+      "title1",
+      "art-13",
+      "Artículo 13. La Comisión Delegada para la Investigación"
+    ],
+    [
+      "BOE-A-2008-20744",
+      "title7",
+      "art-106",
+      "Artículo 106. Otras subvenciones a las Entidades locale"
     ]
   ],
   "terceras": [
@@ -55001,6 +56357,36 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title5",
       "art-103",
       "Artículo 103. Modificación del Real Decreto-ley 15/1999"
+    ],
+    [
+      "BOE-A-2013-13616",
+      "title6",
+      "art-83",
+      "Artículo 83. Tasas en materia de telecomunicaciones."
+    ],
+    [
+      "BOE-A-2011-20638",
+      "title4",
+      "art-9",
+      "Artículo 9. Tasas en materia de telecomunicaciones."
+    ],
+    [
+      "BOE-A-2009-20765",
+      "title6",
+      "art-86",
+      "Artículo 86. Cuantificación de la tasa por reserva del "
+    ],
+    [
+      "BOE-A-2026-5714",
+      "title1",
+      "art-2",
+      "Artículo 2. Documentación a aportar para obtener el rec"
+    ],
+    [
+      "BOE-A-2008-20744",
+      "title6",
+      "art-77",
+      "Artículo 77. Cuantificación de la tasa por reserva del "
     ]
   ],
   "tenerse": [
@@ -56141,6 +57527,18 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "art-4",
       "Artículo 4. Obligaciones de los Servicios Públicos de E"
+    ],
+    [
+      "BOE-A-2026-7442",
+      "title7",
+      "art-35",
+      "Artículo 35. Reuniones del Pleno."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title23",
+      "art-588-ter-a",
+      "Artículo 588 ter a. Presupuestos."
     ]
   ],
   "telematicamente": [
@@ -56377,6 +57775,30 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title6",
       "art-36",
       "Artículo 36. Subasta presencial."
+    ],
+    [
+      "BOE-A-2020-17274",
+      "title2",
+      "art-7",
+      "Artículo 7. Registro de solicitudes de convalidación."
+    ],
+    [
+      "BOE-A-1994-10830",
+      "title3",
+      "art-36",
+      "Artículo 36."
+    ],
+    [
+      "BOE-A-1994-10830",
+      "title3",
+      "art-43",
+      "Artículo 43."
+    ],
+    [
+      "BOE-A-1994-10830",
+      "title3",
+      "art-61",
+      "Artículo 61."
     ]
   ],
   "tendencia": [
@@ -56469,6 +57891,30 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title4",
       "art-16",
       "Artículo 16. Subdirecciones generales."
+    ],
+    [
+      "BOE-A-2013-13616",
+      "title6",
+      "art-83",
+      "Artículo 83. Tasas en materia de telecomunicaciones."
+    ],
+    [
+      "BOE-A-2011-20638",
+      "title4",
+      "art-9",
+      "Artículo 9. Tasas en materia de telecomunicaciones."
+    ],
+    [
+      "BOE-A-2009-20765",
+      "title6",
+      "art-86",
+      "Artículo 86. Cuantificación de la tasa por reserva del "
+    ],
+    [
+      "BOE-A-2008-20744",
+      "title6",
+      "art-77",
+      "Artículo 77. Cuantificación de la tasa por reserva del "
     ]
   ],
   "tendranla": [
@@ -56869,6 +58315,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "articulo-primero-modificacion-del-plan-general-de-contabilid",
       "Artículo primero. Modificación del Plan General de Cont"
+    ],
+    [
+      "BOE-A-2006-13555",
+      "title6",
+      "art-58",
+      "Artículo 58. Responsabilidad por infracciones."
     ]
   ],
   "terminados": [
@@ -58221,6 +59673,30 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title8",
       "art-153",
       "Artículo 153."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title29",
+      "art-380",
+      "Artículo 380."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title3",
+      "art-44",
+      "Artículo 44."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title4",
+      "art-70",
+      "Artículo 70."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title12",
+      "art-240",
+      "Artículo 240."
     ]
   ],
   "telefono": [
@@ -58943,6 +60419,90 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title2",
       "art-16",
       "Artículo 16. Prestación diferenciada de la actividad de"
+    ],
+    [
+      "BOE-A-2013-11728",
+      "title1",
+      "art-10",
+      "Artículo 10. Requisitos de la dispensación y el uso rac"
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title9",
+      "art-143-bis",
+      "Artículo 143 bis."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title11",
+      "art-156-ter",
+      "Artículo 156 ter."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title14",
+      "art-169",
+      "Artículo 169."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title17",
+      "art-183",
+      "Artículo 183."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title17",
+      "art-189-bis",
+      "Artículo 189 bis."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title29",
+      "art-361-bis",
+      "Artículo 361 bis."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title3",
+      "art-13",
+      "Artículo 13."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title23",
+      "art-588-ter-e",
+      "Artículo 588 ter e. Deber de colaboración."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title23",
+      "art-588-ter-m",
+      "Artículo 588 ter m. Identificación de titulares o termi"
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title35",
+      "art-770",
+      "Artículo 770."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title54",
+      "art-962",
+      "Artículo 962."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title54",
+      "art-964",
+      "Artículo 964."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title54",
+      "art-966",
+      "Artículo 966."
     ]
   ],
   "testimonio": [
@@ -59901,6 +61461,18 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title5",
       "art-97",
       "Artículo 97."
+    ],
+    [
+      "BOE-A-2020-4666",
+      "title2",
+      "art-9",
+      "Artículo 9. Codificación de las máquinas agrícolas."
+    ],
+    [
+      "BOE-A-1964-7544",
+      "title12",
+      "articulo-ochenta-y-dos",
+      "Artículo ochenta y dos."
     ]
   ],
   "tecnicamente": [
@@ -60593,6 +62165,36 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title3",
       "art-28",
       "Artículo 28."
+    ],
+    [
+      "BOE-A-2013-13616",
+      "title6",
+      "art-83",
+      "Artículo 83. Tasas en materia de telecomunicaciones."
+    ],
+    [
+      "BOE-A-2011-20638",
+      "title4",
+      "art-9",
+      "Artículo 9. Tasas en materia de telecomunicaciones."
+    ],
+    [
+      "BOE-A-2009-20765",
+      "title6",
+      "art-86",
+      "Artículo 86. Cuantificación de la tasa por reserva del "
+    ],
+    [
+      "BOE-A-1964-7544",
+      "title6",
+      "articulo-treinta-y-siete",
+      "Artículo treinta y siete."
+    ],
+    [
+      "BOE-A-2008-20744",
+      "title6",
+      "art-77",
+      "Artículo 77. Cuantificación de la tasa por reserva del "
     ]
   ],
   "terremotos": [
@@ -60807,6 +62409,18 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title6",
       "art-96",
       "Artículo 96."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title13",
+      "art-249",
+      "Artículo 249."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title32",
+      "art-739",
+      "Artículo 739."
     ]
   ],
   "tenedores": [
@@ -61591,6 +63205,48 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title7",
       "art-65",
       "Artículo 65. Dotación."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title22",
+      "art-256",
+      "Artículo 256."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title22",
+      "art-286",
+      "Artículo 286."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title30",
+      "art-394",
+      "Artículo 394."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title6",
+      "art-123",
+      "Artículo 123."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title23",
+      "art-588-ter-d",
+      "Artículo 588 ter d. Solicitud de autorización judicial."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title23",
+      "art-588-ter-l",
+      "Artículo 588 ter l. Identificación de los terminales me"
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title24",
+      "art-588-septies-a",
+      "Artículo 588 septies a. Presupuestos."
     ]
   ],
   "ted": [
@@ -62397,6 +64053,30 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title3",
       "art-9",
       "Artículo 9. Reducción en 2020 del rendimiento neto calc"
+    ],
+    [
+      "BOE-A-2013-13616",
+      "title8",
+      "art-128",
+      "Artículo 128. Bases y tipos de cotización a la Segurida"
+    ],
+    [
+      "BOE-A-2009-20765",
+      "title8",
+      "art-129",
+      "Artículo 129. Bases y tipos de cotización a la Segurida"
+    ],
+    [
+      "BOE-A-2008-20744",
+      "title8",
+      "art-120",
+      "Artículo 120. Bases y tipos de cotización a la Segurida"
+    ],
+    [
+      "BOE-A-2006-13555",
+      "title5",
+      "art-55",
+      "Artículo 55. Tasa por la realización del ensayo de valo"
     ]
   ],
   "tema": [
@@ -62627,6 +64307,42 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "art-8",
       "Artículo 8. Grupos de trabajo."
+    ],
+    [
+      "BOE-A-2026-7442",
+      "title5",
+      "art-22",
+      "Artículo 22. Requisitos y elección de personas Académic"
+    ],
+    [
+      "BOE-A-2026-7442",
+      "title7",
+      "art-37",
+      "Artículo 37. Junta Directiva."
+    ],
+    [
+      "BOE-A-2026-5877",
+      "title1",
+      "art-8",
+      "Artículo 8. Seguimiento."
+    ],
+    [
+      "BOE-A-1994-10830",
+      "title1",
+      "art-4",
+      "Artículo 4."
+    ],
+    [
+      "BOE-A-1994-10830",
+      "title3",
+      "art-91",
+      "Artículo 91."
+    ],
+    [
+      "BOE-A-1994-10830",
+      "title7",
+      "art-174",
+      "Artículo 174."
     ]
   ],
   "termica": [
@@ -63037,6 +64753,18 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "articulo-undecimo-modificacion-del-reglamento-de-instalacion",
       "Artículo undécimo. Modificación del Reglamento de insta"
+    ],
+    [
+      "BOE-A-1964-7544",
+      "title14",
+      "articulo-ochenta-y-seis-infracciones",
+      "Artículo ochenta y seis. Infracciones."
+    ],
+    [
+      "BOE-A-1964-7544",
+      "title14",
+      "articulo-ochenta-y-nueve-sanciones",
+      "Artículo ochenta y nueve. Sanciones."
     ]
   ],
   "termico": [
@@ -63549,6 +65277,30 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title12",
       "art-55",
       "Artículo 55. Iniciación del procedimiento."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title22",
+      "art-235",
+      "Artículo 235."
+    ],
+    [
+      "BOE-A-2023-16650",
+      "title3",
+      "art-12",
+      "Artículo 12. Acceso a los bienes y servicios a disposic"
+    ],
+    [
+      "BOE-A-2023-16650",
+      "title4",
+      "art-20",
+      "Artículo 20. Acceso a los bienes y servicios a disposic"
+    ],
+    [
+      "BOE-A-2007-22440",
+      "title2",
+      "art-7",
+      "Artículo 7. Modificaciones de la Ley 32/2003, de 3 de n"
     ]
   ],
   "teleasistencia": [
@@ -63605,6 +65357,18 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title12",
       "art-77",
       "Artículo 77. Medidas excepcionales para otorgar protecc"
+    ],
+    [
+      "BOE-A-2023-16650",
+      "title3",
+      "art-12",
+      "Artículo 12. Acceso a los bienes y servicios a disposic"
+    ],
+    [
+      "BOE-A-2023-16650",
+      "title4",
+      "art-20",
+      "Artículo 20. Acceso a los bienes y servicios a disposic"
     ]
   ],
   "teatros": [
@@ -63679,6 +65443,18 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "art-3",
       "Artículo 3. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2023-16650",
+      "title3",
+      "art-12",
+      "Artículo 12. Acceso a los bienes y servicios a disposic"
+    ],
+    [
+      "BOE-A-2023-16650",
+      "title4",
+      "art-20",
+      "Artículo 20. Acceso a los bienes y servicios a disposic"
     ]
   ],
   "tervicies": [
@@ -64279,6 +66055,18 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "articulo-undecimo-modificacion-del-reglamento-de-instalacion",
       "Artículo undécimo. Modificación del Reglamento de insta"
+    ],
+    [
+      "BOE-A-2009-18004",
+      "title5",
+      "art-51",
+      "Artículo 51. Transporte con vehículos especialmente aco"
+    ],
+    [
+      "BOE-A-2007-19321",
+      "title2",
+      "art-7-bis",
+      "Artículo 7 bis. Ferias, exposiciones y concursos, romer"
     ]
   ],
   "tendido": [
@@ -64733,6 +66521,24 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title8",
       "art-39",
       "Artículo 39. Servicio automático de información termina"
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title22",
+      "art-256",
+      "Artículo 256."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title23",
+      "art-588-ter-d",
+      "Artículo 588 ter d. Solicitud de autorización judicial."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title23",
+      "art-588-ter-k",
+      "Artículo 588 ter k. Identificación mediante número IP."
     ]
   ],
   "teu": [
@@ -64875,6 +66681,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "art-5",
       "Artículo 5. Solicitudes con una o varias propuestas de "
+    ],
+    [
+      "BOE-A-2023-16650",
+      "title4",
+      "art-18",
+      "Artículo 18. Del aprendizaje en la formación no reglada"
     ]
   ],
   "temarios": [
@@ -65163,6 +66975,24 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title5",
       "art-18",
       "Artículo 18. Activación e incorporación."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title22",
+      "art-260",
+      "Artículo 260."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title24",
+      "art-307-ter",
+      "Artículo 307 ter."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title52",
+      "art-901-bis",
+      "Artículo 901 bis a)"
     ]
   ],
   "templo": [
@@ -65171,6 +67001,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title4",
       "art-57",
       "Artículo 57. El Real Monasterio de Santa María de la Va"
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title33",
+      "art-524",
+      "Artículo 524."
     ]
   ],
   "testador": [
@@ -66315,6 +68151,42 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title2",
       "art-7",
       "Artículo 7. La Casa de la Arquitectura."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title7",
+      "art-157",
+      "Artículo 157."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title19",
+      "art-306",
+      "Artículo 306."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title29",
+      "art-646",
+      "Artículo 646."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title29",
+      "art-647",
+      "Artículo 647."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title29",
+      "art-648",
+      "Artículo 648."
+    ],
+    [
+      "BOE-A-2025-7097",
+      "title2",
+      "art-8",
+      "Artículo 8. Comisión sobre violaciones de los derechos "
     ]
   ],
   "temporero": [
@@ -66613,6 +68485,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title2",
       "art-19",
       "Artículo 19. Comprobación de las operaciones vinculadas"
+    ],
+    [
+      "BOE-A-2020-5899",
+      "title1",
+      "articulo-cuarto-modificacion-del-real-decreto-1363-2018-de-2",
+      "Artículo cuarto. Modificación del Real Decreto 1363/201"
     ]
   ],
   "testamentaria": [
@@ -67013,6 +68891,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title2",
       "articulo-cincuenta",
       "Artículo cincuenta."
+    ],
+    [
+      "BOE-A-2025-7097",
+      "title2",
+      "art-8",
+      "Artículo 8. Comisión sobre violaciones de los derechos "
     ]
   ],
   "tenerlos": [
@@ -67111,6 +68995,18 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "articulo-primero",
       "Artículo primero."
+    ],
+    [
+      "BOE-A-2013-13616",
+      "title7",
+      "art-117",
+      "Artículo 117. Subvenciones a las Entidades locales por "
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title20",
+      "art-335",
+      "Artículo 335."
     ]
   ],
   "ternas": [
@@ -67635,6 +69531,30 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title2",
       "articulo-treinta-y-tres",
       "Artículo treinta y tres."
+    ],
+    [
+      "BOE-A-2013-13616",
+      "title3",
+      "art-29",
+      "Artículo 29. Retribuciones de los miembros de las Carre"
+    ],
+    [
+      "BOE-A-2009-20765",
+      "title3",
+      "art-32",
+      "Artículo 32. Retribuciones de los miembros de las Carre"
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title4",
+      "art-97",
+      "Artículo 97."
+    ],
+    [
+      "BOE-A-2008-20744",
+      "title3",
+      "art-32",
+      "Artículo 32. Retribuciones de los miembros de las Carre"
     ]
   ],
   "telepresencia": [
@@ -67743,6 +69663,42 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title3",
       "art-65",
       "Artículo 65. Modificación de la Ley 9/1987, de 12 de ju"
+    ],
+    [
+      "BOE-A-2009-20765",
+      "title3",
+      "art-24",
+      "Artículo 24. Personal del sector público estatal someti"
+    ],
+    [
+      "BOE-A-2009-20765",
+      "title3",
+      "art-36",
+      "Artículo 36. Otras normas comunes."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title23",
+      "art-580",
+      "Artículo 580."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title23",
+      "art-582",
+      "Artículo 582."
+    ],
+    [
+      "BOE-A-2008-20744",
+      "title3",
+      "art-24",
+      "Artículo 24. Personal del sector público estatal someti"
+    ],
+    [
+      "BOE-A-2008-20744",
+      "title3",
+      "art-36",
+      "Artículo 36. Otras normas comunes."
     ]
   ],
   "teletrabajo": [
@@ -68053,6 +70009,42 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title4",
       "art-15",
       "Artículo 15. Requisitos de participación."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title4",
+      "art-90",
+      "Artículo 90."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title4",
+      "art-92",
+      "Artículo 92."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title34",
+      "art-572",
+      "Artículo 572."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title34",
+      "art-573-bis",
+      "Artículo 573 bis."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title34",
+      "art-575",
+      "Artículo 575."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title34",
+      "art-577",
+      "Artículo 577."
     ]
   ],
   "teatral": [
@@ -68207,6 +70199,42 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title7",
       "art-140",
       "Artículo 140."
+    ],
+    [
+      "BOE-A-2013-13616",
+      "title3",
+      "art-29",
+      "Artículo 29. Retribuciones de los miembros de las Carre"
+    ],
+    [
+      "BOE-A-2009-20765",
+      "title3",
+      "art-32",
+      "Artículo 32. Retribuciones de los miembros de las Carre"
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title4",
+      "art-97",
+      "Artículo 97."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title4",
+      "art-98",
+      "Artículo 98."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title18",
+      "art-283",
+      "Artículo 283."
+    ],
+    [
+      "BOE-A-2008-20744",
+      "title3",
+      "art-32",
+      "Artículo 32. Retribuciones de los miembros de las Carre"
     ]
   ],
   "teruel": [
@@ -68513,6 +70541,18 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title6",
       "art-87",
       "Artículo 87. Tasa por reserva del dominio público radio"
+    ],
+    [
+      "BOE-A-2013-13616",
+      "title6",
+      "art-83",
+      "Artículo 83. Tasas en materia de telecomunicaciones."
+    ],
+    [
+      "BOE-A-2011-20638",
+      "title4",
+      "art-9",
+      "Artículo 9. Tasas en materia de telecomunicaciones."
     ]
   ],
   "tendencial": [
@@ -68911,6 +70951,24 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title4",
       "art-49",
       "Artículo 49. Competencias de los departamentos didáctic"
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title7",
+      "art-127-sexies",
+      "Artículo 127 sexies."
+    ],
+    [
+      "BOE-A-2026-5713",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2001-16975",
+      "title1",
+      "art-3",
+      "Artículo 3. Funciones."
     ]
   ],
   "teledeteccion": [
@@ -68987,6 +71045,18 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title7",
       "art-23",
       "Artículo 23. Instrucción del procedimiento."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title18",
+      "art-297",
+      "Artículo 297."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title32",
+      "art-717",
+      "Artículo 717."
     ]
   ],
   "tematicos": [
@@ -69517,6 +71587,18 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "art-7",
       "Artículo 7. Selección y designación de las vocalías en "
+    ],
+    [
+      "BOE-A-2008-591",
+      "title2",
+      "art-5",
+      "Artículo 5. Funciones."
+    ],
+    [
+      "BOE-A-2008-591",
+      "title4",
+      "art-26-bis",
+      "Artículo 26 bis. Creación de los Centros Nacionales Ins"
     ]
   ],
   "tenian": [
@@ -69663,6 +71745,18 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "art-69",
       "Artículo 69. Transformación."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title7",
+      "art-127",
+      "Artículo 127."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title7",
+      "art-127-septies",
+      "Artículo 127 septies."
     ]
   ],
   "tenderse": [
@@ -70159,6 +72253,18 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title4",
       "art-132",
       "Artículo 132. Competencia y clases."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title20",
+      "art-367",
+      "Artículo 367."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title55",
+      "art-996",
+      "Artículo 996."
     ]
   ],
   "temporis": [
@@ -70235,6 +72341,24 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "articulo-segundo",
       "Artículo segundo."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title33",
+      "art-535",
+      "Artículo 535."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title23",
+      "art-579",
+      "Artículo 579. De la correspondencia escrita o telegráfi"
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title23",
+      "art-579-bis",
+      "Artículo 579 bis. Utilización de la información obtenid"
     ]
   ],
   "terapeuticos": [
@@ -70447,6 +72571,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "art-7",
       "Artículo 7. Criterios de distribución a las comunidades"
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title29",
+      "art-364",
+      "Artículo 364."
     ]
   ],
   "telefonico": [
@@ -70809,6 +72939,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title2",
       "art-16",
       "Artículo 16. Prestación diferenciada de la actividad de"
+    ],
+    [
+      "BOE-A-2007-22440",
+      "title2",
+      "art-7",
+      "Artículo 7. Modificaciones de la Ley 32/2003, de 3 de n"
     ]
   ],
   "temeraria": [
@@ -70907,6 +73043,18 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title7",
       "art-96",
       "Artículo 96. Carga de la prueba en casos de discriminac"
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title29",
+      "art-380",
+      "Artículo 380."
+    ],
+    [
+      "BOE-A-2007-22440",
+      "title2",
+      "art-5",
+      "Artículo 5. Modificaciones de la Ley 59/2003, de 19 de "
     ]
   ],
   "terapeutica": [
@@ -71251,6 +73399,18 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "art-6",
       "Artículo 6. Puestos de Pedagogía Terapéutica y de Audic"
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title29",
+      "art-362-quinquies",
+      "Artículo 362 quinquies."
+    ],
+    [
+      "BOE-A-2023-16650",
+      "title3",
+      "art-12",
+      "Artículo 12. Acceso a los bienes y servicios a disposic"
     ]
   ],
   "terrazas": [
@@ -71583,6 +73743,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title3",
       "art-27",
       "Artículo 27. Beneficiarios."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title22",
+      "art-264",
+      "Artículo 264."
     ]
   ],
   "tensionado": [
@@ -71871,6 +74037,24 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title4",
       "art-35",
       "Artículo 35."
+    ],
+    [
+      "BOE-A-2020-5899",
+      "title1",
+      "articulo-segundo-modificacion-del-real-decreto-1179-2018-de-",
+      "Artículo segundo. Modificación del Real Decreto 1179/20"
+    ],
+    [
+      "BOE-A-2020-5899",
+      "title1",
+      "articulo-cuarto-modificacion-del-real-decreto-1363-2018-de-2",
+      "Artículo cuarto. Modificación del Real Decreto 1363/201"
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title22",
+      "art-238",
+      "Artículo 238."
     ]
   ],
   "termotratamientos": [
@@ -73029,6 +75213,18 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title7",
       "art-79",
       "Artículo 79. Régimen aplicable para la adopción de medi"
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title20",
+      "art-469",
+      "Artículo 469."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title31",
+      "art-672",
+      "Artículo 672."
     ]
   ],
   "temporaneamente": [
@@ -73099,6 +75295,24 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title5",
       "art-42",
       "Artículo 42. Cese del estatuto de refugiado."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title33",
+      "art-510",
+      "Artículo 510."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title34",
+      "art-578",
+      "Artículo 578."
+    ],
+    [
+      "BOE-A-2007-19321",
+      "title2",
+      "art-5",
+      "Artículo 5. Transporte de animales."
     ]
   ],
   "temer": [
@@ -73155,6 +75369,42 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title29",
       "art-1503",
       "Artículo 1503."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title17",
+      "art-273",
+      "Artículo 273."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title20",
+      "art-448",
+      "Artículo 448."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title24",
+      "art-588-quinquies-b",
+      "Artículo 588 quinquies b. Utilización de dispositivos o"
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title30",
+      "art-657",
+      "Artículo 657."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title36",
+      "art-777",
+      "Artículo 777."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title43",
+      "art-797",
+      "Artículo 797."
     ]
   ],
   "testimoniarlos": [
@@ -74141,6 +76391,18 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "articulo-decimoquinto-modificacion-de-la-ley-1-2000-de-7-de-",
       "Artículo decimoquinto. Modificación de la Ley 1/2000, d"
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title23",
+      "art-582",
+      "Artículo 582."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title23",
+      "art-583",
+      "Artículo 583."
     ]
   ],
   "telefax": [
@@ -74779,6 +77041,30 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title2",
       "art-13",
       "Artículo 13. Resolución y notificación."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title21",
+      "art-520",
+      "Artículo 520."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title24",
+      "art-588-sexies-a",
+      "Artículo 588 sexies a. Necesidad de motivación individu"
+    ],
+    [
+      "BOE-A-2023-16650",
+      "title4",
+      "art-22",
+      "Artículo 22. Relaciones con las administraciones públic"
+    ],
+    [
+      "BOE-A-2007-22440",
+      "title2",
+      "art-7",
+      "Artículo 7. Modificaciones de la Ley 32/2003, de 3 de n"
     ]
   ],
   "telegestion": [
@@ -74927,6 +77213,30 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title4",
       "art-31",
       "Artículo 31. Determinación del peaje de transporte y di"
+    ],
+    [
+      "BOE-A-2013-13616",
+      "title6",
+      "art-83",
+      "Artículo 83. Tasas en materia de telecomunicaciones."
+    ],
+    [
+      "BOE-A-2011-20638",
+      "title4",
+      "art-9",
+      "Artículo 9. Tasas en materia de telecomunicaciones."
+    ],
+    [
+      "BOE-A-2009-20765",
+      "title6",
+      "art-86",
+      "Artículo 86. Cuantificación de la tasa por reserva del "
+    ],
+    [
+      "BOE-A-2008-20744",
+      "title6",
+      "art-77",
+      "Artículo 77. Cuantificación de la tasa por reserva del "
     ]
   ],
   "testadas": [
@@ -75643,6 +77953,42 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title5",
       "art-95",
       "Artículo 95. Infracciones."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title2",
+      "art-15",
+      "Artículo 15."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title2",
+      "art-16",
+      "Artículo 16."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title4",
+      "art-62",
+      "Artículo 62."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title4",
+      "art-64",
+      "Artículo 64."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title8",
+      "art-132",
+      "Artículo 132."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title33",
+      "art-485",
+      "Artículo 485."
     ]
   ],
   "termicos": [
@@ -76055,6 +78401,36 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title10",
       "art-42",
       "Artículo 42. Idioma de las comunicaciones tierra-aire."
+    ],
+    [
+      "BOE-A-2013-13616",
+      "title6",
+      "art-86",
+      "Artículo 86. Prestaciones Patrimoniales de carácter púb"
+    ],
+    [
+      "BOE-A-2013-13616",
+      "title6",
+      "art-88",
+      "Artículo 88. Coeficientes correctores de aplicación a l"
+    ],
+    [
+      "BOE-A-2020-15393",
+      "title1",
+      "art-5",
+      "Artículo 5. Creación y constitución de juzgados."
+    ],
+    [
+      "BOE-A-2009-20765",
+      "title6",
+      "art-83",
+      "Artículo 83. Tasa de aproximación."
+    ],
+    [
+      "BOE-A-2008-20744",
+      "title6",
+      "art-81",
+      "Artículo 81. Tasa de aterrizaje."
     ]
   ],
   "termia": [
@@ -76185,6 +78561,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title2",
       "art-11",
       "Artículo 11."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title21",
+      "art-520",
+      "Artículo 520."
     ]
   ],
   "temprano": [
@@ -76551,6 +78933,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title3",
       "art-10",
       "Artículo 10. Estreno comercial de una película a través"
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title22",
+      "art-286",
+      "Artículo 286."
     ]
   ],
   "terapias": [
@@ -76639,6 +79027,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title4",
       "art-6",
       "Artículo 6. Principios básicos de actuación."
+    ],
+    [
+      "BOE-A-2008-591",
+      "title3",
+      "art-15",
+      "Artículo 15. Comité Científico Asesor."
     ]
   ],
   "telemedidas": [
@@ -76689,6 +79083,30 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title7",
       "art-31",
       "Artículo 31. Vuelo nocturno con reglas de vuelo visual."
+    ],
+    [
+      "BOE-A-2013-13616",
+      "title6",
+      "art-83",
+      "Artículo 83. Tasas en materia de telecomunicaciones."
+    ],
+    [
+      "BOE-A-2011-20638",
+      "title4",
+      "art-9",
+      "Artículo 9. Tasas en materia de telecomunicaciones."
+    ],
+    [
+      "BOE-A-2009-20765",
+      "title6",
+      "art-86",
+      "Artículo 86. Cuantificación de la tasa por reserva del "
+    ],
+    [
+      "BOE-A-2008-20744",
+      "title6",
+      "art-77",
+      "Artículo 77. Cuantificación de la tasa por reserva del "
     ]
   ],
   "teleproceso": [
@@ -77477,6 +79895,18 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "articulo-segundo",
       "Artículo segundo."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title33",
+      "art-473",
+      "Artículo 473."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title23",
+      "art-579",
+      "Artículo 579. De la correspondencia escrita o telegráfi"
     ]
   ],
   "tejados": [
@@ -77533,6 +79963,24 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title25",
       "art-785",
       "Artículo 785."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title31",
+      "art-410",
+      "Artículo 410."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title5",
+      "art-110",
+      "Artículo 110."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title7",
+      "art-142",
+      "Artículo 142."
     ]
   ],
   "templos": [
@@ -77583,6 +80031,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title6",
       "articulo-cuarenta-y-ocho",
       "Artículo cuarenta y ocho."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title23",
+      "art-549",
+      "Artículo 549."
     ]
   ],
   "tendiera": [
@@ -77639,6 +80093,18 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title3",
       "art-69",
       "Artículo 69. Plazo y forma de interposición."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title21",
+      "art-516",
+      "Artículo 516."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title34",
+      "art-766",
+      "Artículo 766."
     ]
   ],
   "testimoniarse": [
@@ -77653,6 +80119,18 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title6",
       "art-408",
       "Artículo 408. Concepto de identidad."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title11",
+      "art-226",
+      "Artículo 226."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title34",
+      "art-766",
+      "Artículo 766."
     ]
   ],
   "testimoniara": [
@@ -77767,6 +80245,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title2",
       "art-85",
       "Artículo 85."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title23",
+      "art-560",
+      "Artículo 560."
     ]
   ],
   "temporadas": [
@@ -78251,6 +80735,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title4",
       "art-188",
       "Artículo 188."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title30",
+      "art-394",
+      "Artículo 394."
     ]
   ],
   "terapia": [
@@ -78419,6 +80909,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title3",
       "art-168",
       "Artículo 168."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title52",
+      "art-851",
+      "Artículo 851."
     ]
   ],
   "tenirlos": [
@@ -78683,6 +81179,30 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title5",
       "art-109",
       "Artículo 109. Modificación de la Ley 41/1995, de 22 de "
+    ],
+    [
+      "BOE-A-2013-13616",
+      "title6",
+      "art-83",
+      "Artículo 83. Tasas en materia de telecomunicaciones."
+    ],
+    [
+      "BOE-A-2011-20638",
+      "title4",
+      "art-9",
+      "Artículo 9. Tasas en materia de telecomunicaciones."
+    ],
+    [
+      "BOE-A-2009-20765",
+      "title6",
+      "art-86",
+      "Artículo 86. Cuantificación de la tasa por reserva del "
+    ],
+    [
+      "BOE-A-2008-20744",
+      "title6",
+      "art-77",
+      "Artículo 77. Cuantificación de la tasa por reserva del "
     ]
   ],
   "telemandos": [
@@ -78703,6 +81223,30 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title6",
       "art-87",
       "Artículo 87. Tasa por reserva del dominio público radio"
+    ],
+    [
+      "BOE-A-2013-13616",
+      "title6",
+      "art-83",
+      "Artículo 83. Tasas en materia de telecomunicaciones."
+    ],
+    [
+      "BOE-A-2011-20638",
+      "title4",
+      "art-9",
+      "Artículo 9. Tasas en materia de telecomunicaciones."
+    ],
+    [
+      "BOE-A-2009-20765",
+      "title6",
+      "art-86",
+      "Artículo 86. Cuantificación de la tasa por reserva del "
+    ],
+    [
+      "BOE-A-2008-20744",
+      "title6",
+      "art-77",
+      "Artículo 77. Cuantificación de la tasa por reserva del "
     ]
   ],
   "temporanea": [
@@ -78961,6 +81505,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title3",
       "art-27",
       "Artículo 27. Registro, listas de asociaciones e informa"
+    ],
+    [
+      "BOE-A-2020-2110",
+      "title1",
+      "art-3",
+      "Artículo 3. Clasificación de las explotaciones de ganad"
     ]
   ],
   "terrarios": [
@@ -79001,6 +81551,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title4",
       "art-21",
       "Artículo 21. Obligación general. Libro de registro de a"
+    ],
+    [
+      "BOE-A-2007-19321",
+      "title3",
+      "art-14",
+      "Artículo 14. Infracciones."
     ]
   ],
   "tecleando": [
@@ -79129,6 +81685,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title2",
       "art-9",
       "Artículo 9. Actividad."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title34",
+      "art-573",
+      "Artículo 573."
     ]
   ],
   "televisiones": [
@@ -79483,6 +82045,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title25",
       "art-851",
       "Artículo 851."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title31",
+      "art-440",
+      "Artículo 440."
     ]
   ],
   "terrenas": [
@@ -79819,6 +82387,18 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "art-2",
       "Artículo 2. Integración en el Instituto Nacional de Téc"
+    ],
+    [
+      "BOE-A-2013-13616",
+      "title5",
+      "art-49",
+      "Artículo 49. Operaciones de crédito autorizadas a organ"
+    ],
+    [
+      "BOE-A-2009-20765",
+      "title5",
+      "art-51",
+      "Artículo 51. Operaciones de crédito autorizadas a Organ"
     ]
   ],
   "termobatido": [
@@ -80021,6 +82601,24 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title3",
       "art-3",
       "Artículo 3. Conductores."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title20",
+      "art-205",
+      "Artículo 205."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title20",
+      "art-208",
+      "Artículo 208."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title32",
+      "art-456",
+      "Artículo 456."
     ]
   ],
   "telepeajes": [
@@ -80517,6 +83115,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title3",
       "art-7",
       "Artículo 7. Estudios comprendidos y cuantías."
+    ],
+    [
+      "BOE-A-2026-5713",
+      "title3",
+      "art-7",
+      "Artículo 7. Estudios comprendidos y cuantías."
     ]
   ],
   "teniasis": [
@@ -80657,6 +83261,96 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title7",
       "art-68",
       "Artículo 68. Enlaces de radio y telecomunicaciones."
+    ]
+  ],
+  "termolabiles": [
+    [
+      "BOE-A-2013-11728",
+      "title1",
+      "art-11",
+      "Artículo 11. Transporte del medicamento y entrega al us"
+    ]
+  ],
+  "testan": [
+    [
+      "BOE-A-2020-2110",
+      "title1",
+      "art-3",
+      "Artículo 3. Clasificación de las explotaciones de ganad"
+    ]
+  ],
+  "termohidraulicos": [
+    [
+      "BOE-A-2010-17861",
+      "title4",
+      "art-39",
+      "Artículo 39. Funciones y estructura de las Direcciones "
+    ]
+  ],
+  "tergiversacion": [
+    [
+      "BOE-A-1995-25444",
+      "title24",
+      "art-307-ter",
+      "Artículo 307 ter."
+    ]
+  ],
+  "testifiquen": [
+    [
+      "BOE-A-1882-6036",
+      "title18",
+      "art-282-bis",
+      "Artículo 282 bis."
+    ]
+  ],
+  "telegrafistas": [
+    [
+      "BOE-A-1882-6036",
+      "title20",
+      "art-422",
+      "Artículo 422."
+    ]
+  ],
+  "testificar": [
+    [
+      "BOE-A-1882-6036",
+      "title32",
+      "art-701",
+      "Artículo 701."
+    ]
+  ],
+  "terminologicos": [
+    [
+      "BOE-A-1994-10830",
+      "title4",
+      "art-110",
+      "Artículo 110."
+    ],
+    [
+      "BOE-A-1994-10830",
+      "title4",
+      "art-115",
+      "Artículo 115."
+    ],
+    [
+      "BOE-A-1994-10830",
+      "title4",
+      "art-125",
+      "Artículo 125."
+    ]
+  ],
+  "telemedicina": [
+    [
+      "BOE-A-2023-16650",
+      "title3",
+      "art-12",
+      "Artículo 12. Acceso a los bienes y servicios a disposic"
+    ],
+    [
+      "BOE-A-2023-16650",
+      "title4",
+      "art-20",
+      "Artículo 20. Acceso a los bienes y servicios a disposic"
     ]
   ]
 };

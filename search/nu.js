@@ -6249,6 +6249,42 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title9",
       "art-61",
       "Artículo 61. Incremento de cuantía de la ayuda para jóv"
+    ],
+    [
+      "BOE-A-2014-13362",
+      "title1",
+      "art-5",
+      "Artículo 5. Plazas de aparcamiento reservadas para pers"
+    ],
+    [
+      "BOE-A-2020-2110",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2020-2110",
+      "title2",
+      "art-8",
+      "Artículo 8. Movimiento de los animales de las explotaci"
+    ],
+    [
+      "BOE-A-2020-2110",
+      "title3",
+      "art-15",
+      "Artículo 15. Autorización de nuevas explotaciones, ampl"
+    ],
+    [
+      "BOE-A-1964-7544",
+      "title11",
+      "articulo-setenta-y-siete",
+      "Artículo setenta y siete."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title29",
+      "art-353",
+      "Artículo 353."
     ]
   ],
   "numericos": [
@@ -6631,6 +6667,66 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title9",
       "art-63",
       "Artículo 63. Estancia formativa en empresa y módulo de "
+    ],
+    [
+      "BOE-A-2020-11417",
+      "title3",
+      "art-9",
+      "Artículo 9. Medidas en el ámbito de la formación profes"
+    ],
+    [
+      "BOE-A-1994-10830",
+      "title2",
+      "art-27",
+      "Artículo 27."
+    ],
+    [
+      "BOE-A-1994-10830",
+      "title2",
+      "art-31",
+      "Artículo 31."
+    ],
+    [
+      "BOE-A-1994-10830",
+      "title3",
+      "art-65",
+      "Artículo 65."
+    ],
+    [
+      "BOE-A-1994-10830",
+      "title4",
+      "art-114",
+      "Artículo 114."
+    ],
+    [
+      "BOE-A-1994-10830",
+      "title4",
+      "art-116",
+      "Artículo 116."
+    ],
+    [
+      "BOE-A-1994-10830",
+      "title4",
+      "art-121",
+      "Artículo 121."
+    ],
+    [
+      "BOE-A-1994-10830",
+      "title4",
+      "art-123",
+      "Artículo 123."
+    ],
+    [
+      "BOE-A-1994-10830",
+      "title4",
+      "art-138",
+      "Artículo 138."
+    ],
+    [
+      "BOE-A-2012-14696",
+      "title3",
+      "art-20",
+      "Artículo 20. Formas de conservación de las facturas y o"
     ]
   ],
   "nulo": [
@@ -7203,6 +7299,24 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title1",
       "art-2",
       "Artículo 2. Fines de la ley."
+    ],
+    [
+      "BOE-A-2009-18004",
+      "title3",
+      "art-38",
+      "Artículo 38. Revisión del precio del transporte por car"
+    ],
+    [
+      "BOE-A-2009-18004",
+      "title3",
+      "art-41",
+      "Artículo 41. Demora en el pago del precio."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title31",
+      "art-677",
+      "Artículo 677."
     ]
   ],
   "nula": [
@@ -7619,6 +7733,36 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title1",
       "art-41",
       "Artículo 41. Incompatibilidades, incapacidades y prohib"
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title7",
+      "art-127-bis",
+      "Artículo 127 bis."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title7",
+      "art-127-quinquies",
+      "Artículo 127 quinquies."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title24",
+      "art-305-bis",
+      "Artículo 305 bis."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title24",
+      "art-307-bis",
+      "Artículo 307 bis."
+    ],
+    [
+      "BOE-A-1994-10830",
+      "title1",
+      "art-10",
+      "Artículo 10."
     ]
   ],
   "nulas": [
@@ -7945,6 +8089,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title3",
       "art-21",
       "Artículo 21. Elección de la Presidencia: votación, escr"
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title8",
+      "art-180",
+      "Artículo 180."
     ]
   ],
   "nulos": [
@@ -8505,6 +8655,54 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title5",
       "art-83",
       "Artículo 83."
+    ],
+    [
+      "BOE-A-2013-13616",
+      "title3",
+      "art-34",
+      "Artículo 34. Requisitos para la determinación o modific"
+    ],
+    [
+      "BOE-A-2013-13616",
+      "title3",
+      "art-36",
+      "Artículo 36. Competencia del Ministerio de Hacienda y A"
+    ],
+    [
+      "BOE-A-2009-20765",
+      "title3",
+      "art-37",
+      "Artículo 37. Requisitos para la determinación o modific"
+    ],
+    [
+      "BOE-A-2009-20765",
+      "title3",
+      "art-39",
+      "Artículo 39. Competencia del Ministerio de Economía y H"
+    ],
+    [
+      "BOE-A-1994-10830",
+      "title1",
+      "art-6",
+      "Artículo 6."
+    ],
+    [
+      "BOE-A-1994-10830",
+      "title9",
+      "art-186",
+      "Artículo 186."
+    ],
+    [
+      "BOE-A-2008-20744",
+      "title3",
+      "art-37",
+      "Artículo 37. Requisitos para la determinación o modific"
+    ],
+    [
+      "BOE-A-2008-20744",
+      "title3",
+      "art-39",
+      "Artículo 39. Competencia del Ministerio de Economía y H"
     ]
   ],
   "numerosa": [
@@ -8795,6 +8993,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title9",
       "art-57",
       "Artículo 57. Beneficiarios."
+    ],
+    [
+      "BOE-A-2026-5713",
+      "title4",
+      "art-10",
+      "Artículo 10. Deducciones de la renta familiar."
     ]
   ],
   "nuclear": [
@@ -10437,6 +10641,78 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title1",
       "art-5",
       "Artículo 5. Información sobre el servicio de atención a"
+    ],
+    [
+      "BOE-A-2009-18004",
+      "title9",
+      "art-79",
+      "Artículo 79. Plazos generales."
+    ],
+    [
+      "BOE-A-2020-4666",
+      "title3",
+      "art-18",
+      "Artículo 18. Requisitos mínimos para la inscripción en "
+    ],
+    [
+      "BOE-A-1964-7544",
+      "title12",
+      "articulo-ochenta-y-dos",
+      "Artículo ochenta y dos."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title4",
+      "art-90",
+      "Artículo 90."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title5",
+      "art-97",
+      "Artículo 97."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title22",
+      "art-251",
+      "Artículo 251."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title5",
+      "art-107",
+      "Artículo 107."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title20",
+      "art-484",
+      "Artículo 484."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title31",
+      "art-679",
+      "Artículo 679."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title50",
+      "art-846",
+      "Artículo 846."
+    ],
+    [
+      "BOE-A-1994-10830",
+      "title3",
+      "art-103",
+      "Artículo 103."
+    ],
+    [
+      "BOE-A-2026-4518",
+      "title4",
+      "art-20",
+      "Artículo 20. Funcionamiento del Consejo."
     ]
   ],
   "numerosas": [
@@ -10757,6 +11033,30 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title9",
       "art-57",
       "Artículo 57. Beneficiarios."
+    ],
+    [
+      "BOE-A-2013-13616",
+      "title8",
+      "art-128",
+      "Artículo 128. Bases y tipos de cotización a la Segurida"
+    ],
+    [
+      "BOE-A-2026-5713",
+      "title3",
+      "art-7",
+      "Artículo 7. Estudios comprendidos y cuantías."
+    ],
+    [
+      "BOE-A-2026-5713",
+      "title4",
+      "art-10",
+      "Artículo 10. Deducciones de la renta familiar."
+    ],
+    [
+      "BOE-A-2026-2548",
+      "title1",
+      "art-2",
+      "Artículo 2. Revalorización de las pensiones y de otras "
     ]
   ],
   "nucleo": [
@@ -11269,6 +11569,48 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title9",
       "art-59",
       "Artículo 59. Compatibilidad de la ayuda."
+    ],
+    [
+      "BOE-A-2014-13362",
+      "title1",
+      "art-5",
+      "Artículo 5. Plazas de aparcamiento reservadas para pers"
+    ],
+    [
+      "BOE-A-2011-4817",
+      "title2",
+      "art-4",
+      "Artículo 4. Manejo de machos de lidia."
+    ],
+    [
+      "BOE-A-2011-4817",
+      "title3",
+      "art-7",
+      "Artículo 7. Movimiento en relación con las explotacione"
+    ],
+    [
+      "BOE-A-2011-4817",
+      "title3",
+      "art-8",
+      "Artículo 8. Movimiento en relación con las explotacione"
+    ],
+    [
+      "BOE-A-2011-4817",
+      "title3",
+      "art-9",
+      "Artículo 9. Movimientos desde los centros de concentrac"
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title4",
+      "art-57",
+      "Artículo 57."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title15",
+      "art-173",
+      "Artículo 173."
     ]
   ],
   "numerados": [
@@ -11541,6 +11883,36 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title4",
       "art-18",
       "Artículo 18. Numeración y control de los billetes de en"
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title7",
+      "art-141",
+      "Artículo 141."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title7",
+      "art-142",
+      "Artículo 142."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title7",
+      "art-144-bis",
+      "Artículo 144 bis."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title46",
+      "art-803-ter-l",
+      "Artículo 803 ter l. Demanda de solicitud de decomiso au"
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title52",
+      "art-874",
+      "Artículo 874."
     ]
   ],
   "numismatico": [
@@ -12499,6 +12871,42 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title4",
       "art-22",
       "Artículo 22. Características del Libro de Registro de S"
+    ],
+    [
+      "BOE-A-2020-5899",
+      "title1",
+      "articulo-cuarto-modificacion-del-real-decreto-1363-2018-de-2",
+      "Artículo cuarto. Modificación del Real Decreto 1363/201"
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title7",
+      "art-162",
+      "Artículo 162."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title13",
+      "art-254",
+      "Artículo 254."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title30",
+      "art-650",
+      "Artículo 650."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title30",
+      "art-651",
+      "Artículo 651."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title30",
+      "art-652",
+      "Artículo 652."
     ]
   ],
   "numericas": [
@@ -12991,6 +13399,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title2",
       "art-7",
       "Artículo 7. La Casa de la Arquitectura."
+    ],
+    [
+      "BOE-A-2024-519",
+      "title1",
+      "art-6",
+      "Artículo 6. Comisión Delegada del Gobierno para la Agen"
     ]
   ],
   "nucleares": [
@@ -13461,6 +13875,390 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2013-13616",
+      "title3",
+      "art-21",
+      "Artículo 21. Oferta de empleo público u otro instrument"
+    ],
+    [
+      "BOE-A-1999-10035",
+      "title2",
+      "art-9",
+      "Artículo 9. Tasa por estudios, informes e inspecciones "
+    ],
+    [
+      "BOE-A-1999-10035",
+      "title2",
+      "art-10",
+      "Artículo 10. Tasa por inspección y control de funcionam"
+    ],
+    [
+      "BOE-A-1999-10035",
+      "title2",
+      "art-11",
+      "Artículo 11. Tasa por estudios, informes o inspecciones"
+    ],
+    [
+      "BOE-A-1999-10035",
+      "title2",
+      "art-19",
+      "Artículo 19. Tasa por pruebas, estudios, informes y eva"
+    ],
+    [
+      "BOE-A-1999-10035",
+      "title2",
+      "art-30",
+      "Artículo 30. Tasa por inspección, control y elaboración"
+    ],
+    [
+      "BOE-A-2010-17861",
+      "title2",
+      "art-3",
+      "Artículo 3. Objeto del Consejo de Seguridad Nuclear."
+    ],
+    [
+      "BOE-A-2010-17861",
+      "title3",
+      "art-6",
+      "Artículo 6. Autorizaciones, licencias y apreciaciones f"
+    ],
+    [
+      "BOE-A-2010-17861",
+      "title3",
+      "art-7",
+      "Artículo 7. Inspección, control y suspensión de instala"
+    ],
+    [
+      "BOE-A-2010-17861",
+      "title3",
+      "art-9",
+      "Artículo 9. Actuaciones ante emergencias."
+    ],
+    [
+      "BOE-A-2010-17861",
+      "title3",
+      "art-10",
+      "Artículo 10. Propuesta de reglamentación básica."
+    ],
+    [
+      "BOE-A-2010-17861",
+      "title3",
+      "art-14",
+      "Artículo 14. Información al Gobierno, a las Cortes Gene"
+    ],
+    [
+      "BOE-A-2010-17861",
+      "title3",
+      "art-15",
+      "Artículo 15. Publicidad de actuaciones, información a l"
+    ],
+    [
+      "BOE-A-2010-17861",
+      "title3",
+      "art-17",
+      "Artículo 17. Afecciones en la salud."
+    ],
+    [
+      "BOE-A-2010-17861",
+      "title3",
+      "art-20",
+      "Artículo 20. Comunicación de hechos relacionados con la"
+    ],
+    [
+      "BOE-A-2010-17861",
+      "title4",
+      "art-24",
+      "Artículo 24. Competencias del Pleno."
+    ],
+    [
+      "BOE-A-2010-17861",
+      "title4",
+      "art-37",
+      "Artículo 37. La Secretaría General del Consejo de Segur"
+    ],
+    [
+      "BOE-A-2010-17861",
+      "title4",
+      "art-39",
+      "Artículo 39. Funciones y estructura de las Direcciones "
+    ],
+    [
+      "BOE-A-1964-7544",
+      "title1",
+      "articulo-segundo-definiciones",
+      "Artículo segundo. Definiciones."
+    ],
+    [
+      "BOE-A-1964-7544",
+      "title2",
+      "articulo-quinto",
+      "Artículo quinto."
+    ],
+    [
+      "BOE-A-1964-7544",
+      "title2",
+      "articulo-sexto",
+      "Artículo sexto."
+    ],
+    [
+      "BOE-A-1964-7544",
+      "title2",
+      "articulo-quince",
+      "Artículo quince."
+    ],
+    [
+      "BOE-A-1964-7544",
+      "title3",
+      "articulo-dieciseis",
+      "Artículo dieciséis."
+    ],
+    [
+      "BOE-A-1964-7544",
+      "title5",
+      "articulo-veintiocho",
+      "Artículo veintiocho."
+    ],
+    [
+      "BOE-A-1964-7544",
+      "title5",
+      "articulo-veintinueve",
+      "Artículo veintinueve."
+    ],
+    [
+      "BOE-A-1964-7544",
+      "title5",
+      "articulo-treinta",
+      "Artículo treinta."
+    ],
+    [
+      "BOE-A-1964-7544",
+      "title5",
+      "articulo-treinta-y-uno",
+      "Artículo treinta y uno."
+    ],
+    [
+      "BOE-A-1964-7544",
+      "title5",
+      "articulo-treinta-y-cinco",
+      "Artículo treinta y cinco."
+    ],
+    [
+      "BOE-A-1964-7544",
+      "title6",
+      "articulo-treinta-seis",
+      "Artículo treinta seis."
+    ],
+    [
+      "BOE-A-1964-7544",
+      "title6",
+      "articulo-treinta-y-siete",
+      "Artículo treinta y siete."
+    ],
+    [
+      "BOE-A-1964-7544",
+      "title6",
+      "articulo-treinta-y-ocho",
+      "Artículo treinta y ocho."
+    ],
+    [
+      "BOE-A-1964-7544",
+      "title6",
+      "articulo-treinta-y-ocho-bis-gestion-de-los-residuos-radioact",
+      "Artículo treinta y ocho bis. Gestión de los Residuos Ra"
+    ],
+    [
+      "BOE-A-1964-7544",
+      "title6",
+      "articulo-treinta-y-nueve",
+      "Artículo treinta y nueve."
+    ],
+    [
+      "BOE-A-1964-7544",
+      "title6",
+      "articulo-cuarenta-y-tres",
+      "Artículo cuarenta y tres."
+    ],
+    [
+      "BOE-A-1964-7544",
+      "title6",
+      "articulo-cuarenta-y-cuatro-bis",
+      "Artículo cuarenta y cuatro bis."
+    ],
+    [
+      "BOE-A-1964-7544",
+      "title7",
+      "articulo-cuarenta-y-cinco",
+      "Artículo cuarenta y cinco."
+    ],
+    [
+      "BOE-A-1964-7544",
+      "title7",
+      "articulo-cuarenta-y-siete",
+      "Artículo cuarenta y siete."
+    ],
+    [
+      "BOE-A-1964-7544",
+      "title7",
+      "articulo-cuarenta-y-ocho",
+      "Artículo cuarenta y ocho."
+    ],
+    [
+      "BOE-A-1964-7544",
+      "title7",
+      "articulo-cincuenta",
+      "Artículo cincuenta."
+    ],
+    [
+      "BOE-A-1964-7544",
+      "title7",
+      "articulo-cincuenta-y-tres",
+      "Artículo cincuenta y tres."
+    ],
+    [
+      "BOE-A-1964-7544",
+      "title7",
+      "articulo-cincuenta-y-cuatro",
+      "Artículo cincuenta y cuatro."
+    ],
+    [
+      "BOE-A-1964-7544",
+      "title8",
+      "articulo-cincuenta-y-cinco",
+      "Artículo cincuenta y cinco."
+    ],
+    [
+      "BOE-A-1964-7544",
+      "title8",
+      "articulo-cincuenta-y-siete",
+      "Artículo cincuenta y siete."
+    ],
+    [
+      "BOE-A-1964-7544",
+      "title8",
+      "articulo-sesenta-y-cuatro",
+      "Artículo sesenta y cuatro."
+    ],
+    [
+      "BOE-A-1964-7544",
+      "title10",
+      "articulo-sesenta-y-ocho",
+      "Artículo sesenta y ocho."
+    ],
+    [
+      "BOE-A-1964-7544",
+      "title11",
+      "articulo-sesenta-y-nueve",
+      "Artículo sesenta y nueve."
+    ],
+    [
+      "BOE-A-1964-7544",
+      "title11",
+      "articulo-setenta",
+      "Artículo setenta."
+    ],
+    [
+      "BOE-A-1964-7544",
+      "title11",
+      "articulo-setenta-y-uno",
+      "Artículo setenta y uno."
+    ],
+    [
+      "BOE-A-1964-7544",
+      "title11",
+      "articulo-setenta-y-dos",
+      "Artículo setenta y dos."
+    ],
+    [
+      "BOE-A-1964-7544",
+      "title11",
+      "articulo-setenta-y-cuatro",
+      "Artículo setenta y cuatro."
+    ],
+    [
+      "BOE-A-1964-7544",
+      "title11",
+      "articulo-setenta-y-seis",
+      "Artículo setenta y seis."
+    ],
+    [
+      "BOE-A-1964-7544",
+      "title11",
+      "articulo-setenta-y-siete",
+      "Artículo setenta y siete."
+    ],
+    [
+      "BOE-A-1964-7544",
+      "title11",
+      "articulo-setenta-y-ocho",
+      "Artículo setenta y ocho."
+    ],
+    [
+      "BOE-A-1964-7544",
+      "title11",
+      "articulo-setenta-y-nueve",
+      "Artículo setenta y nueve."
+    ],
+    [
+      "BOE-A-1964-7544",
+      "title11",
+      "articulo-ochenta",
+      "Artículo ochenta."
+    ],
+    [
+      "BOE-A-1964-7544",
+      "title13",
+      "articulo-ochenta-y-cuatro-obligaciones-en-materia-nuclear-y-",
+      "Artículo ochenta y cuatro. Obligaciones en materia nucl"
+    ],
+    [
+      "BOE-A-1964-7544",
+      "title14",
+      "articulo-ochenta-y-seis-infracciones",
+      "Artículo ochenta y seis. Infracciones."
+    ],
+    [
+      "BOE-A-1964-7544",
+      "title14",
+      "articulo-ochenta-y-nueve-sanciones",
+      "Artículo ochenta y nueve. Sanciones."
+    ],
+    [
+      "BOE-A-1964-7544",
+      "title14",
+      "articulo-noventa-y-uno-procedimiento-y-competencias",
+      "Artículo noventa y uno. Procedimiento y competencias."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title29",
+      "art-345",
+      "Artículo 345."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title34",
+      "art-566",
+      "Artículo 566."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title34",
+      "art-567",
+      "Artículo 567."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title34",
+      "art-574",
+      "Artículo 574."
+    ],
+    [
+      "BOE-A-2026-4520",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "numerico": [
@@ -13547,6 +14345,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title2",
       "art-16",
       "Artículo 16. Prestación diferenciada de la actividad de"
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title4",
+      "art-68",
+      "Artículo 68."
     ]
   ],
   "num": [
@@ -13663,6 +14467,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title4",
       "art-131-bis",
       "Artículo 131 bis. Inscripción de la constitución de una"
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title52",
+      "art-877",
+      "Artículo 877."
     ]
   ],
   "nutren": [
@@ -14333,6 +15143,36 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title1",
       "articulo-unico-modificacion-del-texto-refundido-de-la-ley-co",
       "Artículo único. Modificación del texto refundido de la "
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title4",
+      "art-80",
+      "Artículo 80."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title22",
+      "art-235",
+      "Artículo 235."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title22",
+      "art-250",
+      "Artículo 250."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title54",
+      "art-964",
+      "Artículo 964."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title54",
+      "art-965",
+      "Artículo 965."
     ]
   ],
   "numerales": [
@@ -14377,6 +15217,30 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title1",
       "articulo-segundo-modificacion-de-la-ley-organica-10-1995-de-",
       "Artículo segundo. Modificación de la Ley Orgánica 10/19"
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title4",
+      "art-80",
+      "Artículo 80."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title22",
+      "art-250",
+      "Artículo 250."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title22",
+      "art-257",
+      "Artículo 257."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title36",
+      "art-607",
+      "Artículo 607."
     ]
   ],
   "nudos": [
@@ -15571,6 +16435,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title5",
       "art-39",
       "Artículo 39. Documentación del Registro."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title52",
+      "art-877",
+      "Artículo 877."
     ]
   ],
   "nuestros": [
@@ -15993,6 +16863,24 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title8",
       "articulo-sesenta-y-seis",
       "Artículo sesenta y seis."
+    ],
+    [
+      "BOE-A-2026-7442",
+      "title4",
+      "art-11",
+      "Artículo 11. Personas Académicas Correspondientes Españ"
+    ],
+    [
+      "BOE-A-2026-7442",
+      "title4",
+      "art-12",
+      "Artículo 12. Personas Académicas Correspondientes Extra"
+    ],
+    [
+      "BOE-A-2026-7442",
+      "title5",
+      "art-23",
+      "Artículo 23. Personas Académicas Numerarias de las Real"
     ]
   ],
   "numeraciontelefonica": [
@@ -16009,6 +16897,14 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y ámbito de aplicación."
+    ]
+  ],
+  "nuliparas": [
+    [
+      "BOE-A-2020-2110",
+      "title1",
+      "art-3",
+      "Artículo 3. Clasificación de las explotaciones de ganad"
     ]
   ]
 };

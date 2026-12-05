@@ -11955,6 +11955,90 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title6",
       "art-61",
       "Artículo 61. Funciones del Coordinador de Seguridad en "
+    ],
+    [
+      "BOE-A-2013-13616",
+      "title6",
+      "art-83",
+      "Artículo 83. Tasas en materia de telecomunicaciones."
+    ],
+    [
+      "BOE-A-2011-20638",
+      "title4",
+      "art-9",
+      "Artículo 9. Tasas en materia de telecomunicaciones."
+    ],
+    [
+      "BOE-A-2009-20765",
+      "title6",
+      "art-86",
+      "Artículo 86. Cuantificación de la tasa por reserva del "
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title15",
+      "art-173",
+      "Artículo 173."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title17",
+      "art-194",
+      "Artículo 194."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title22",
+      "art-272",
+      "Artículo 272."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title22",
+      "art-273",
+      "Artículo 273."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title27",
+      "art-340",
+      "Artículo 340."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title31",
+      "art-434",
+      "Artículo 434."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title34",
+      "art-571",
+      "Artículo 571."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title34",
+      "art-573",
+      "Artículo 573."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title34",
+      "art-575",
+      "Artículo 575."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title21",
+      "art-520",
+      "Artículo 520."
+    ],
+    [
+      "BOE-A-2008-20744",
+      "title6",
+      "art-77",
+      "Artículo 77. Cuantificación de la tasa por reserva del "
     ]
   ],
   "tiempos": [
@@ -12719,6 +12803,54 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title3",
       "art-15",
       "Artículo 15. Requisitos generales de las personas aspir"
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title3",
+      "art-17",
+      "Artículo 17."
+    ],
+    [
+      "BOE-A-1994-10830",
+      "title3",
+      "art-66",
+      "Artículo 66."
+    ],
+    [
+      "BOE-A-1994-10830",
+      "title3",
+      "art-67",
+      "Artículo 67."
+    ],
+    [
+      "BOE-A-1994-10830",
+      "title4",
+      "art-114",
+      "Artículo 114."
+    ],
+    [
+      "BOE-A-1994-10830",
+      "title4",
+      "art-123",
+      "Artículo 123."
+    ],
+    [
+      "BOE-A-1994-10830",
+      "title6",
+      "art-164",
+      "Artículo 164."
+    ],
+    [
+      "BOE-A-1994-10830",
+      "title7",
+      "art-178",
+      "Artículo 178."
+    ],
+    [
+      "BOE-A-2023-16650",
+      "title3",
+      "art-9",
+      "Artículo 9. Del aprendizaje en la formación reglada."
     ]
   ],
   "tipificado": [
@@ -12931,6 +13063,24 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-20-2011-de-21-de-julio",
       "Artículo único. Modificación de la Ley 20/2011, de 21 d"
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title8",
+      "art-175",
+      "Artículo 175."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title20",
+      "art-420",
+      "Artículo 420."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title30",
+      "art-661",
+      "Artículo 661."
     ]
   ],
   "titulados": [
@@ -13515,6 +13665,18 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title1",
       "articulo-duodecimo-modificacion-del-reglamento-de-seguridad-",
       "Artículo duodécimo. Modificación del Reglamento de segu"
+    ],
+    [
+      "BOE-A-2008-591",
+      "title3",
+      "art-21",
+      "Articulo 21. Nombramiento y régimen del personal direct"
+    ],
+    [
+      "BOE-A-2008-591",
+      "title5",
+      "art-30",
+      "Artículo 30. Régimen de personal."
     ]
   ],
   "tituladas": [
@@ -13969,6 +14131,24 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title1",
       "art-11",
       "Artículo 11. Contenido de los Estatutos."
+    ],
+    [
+      "BOE-A-1964-7544",
+      "title14",
+      "articulo-ochenta-y-ocho-graduacion-de-las-sanciones",
+      "Artículo ochenta y ocho. Graduación de las sanciones."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title37",
+      "art-780",
+      "Artículo 780."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title38",
+      "art-788",
+      "Artículo 788."
     ]
   ],
   "tipicidad": [
@@ -14415,6 +14595,24 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title8",
       "art-199",
       "Artículo 199."
+    ],
+    [
+      "BOE-A-2013-13616",
+      "title1",
+      "art-9",
+      "Artículo 9. Créditos vinculantes."
+    ],
+    [
+      "BOE-A-2009-20765",
+      "title1",
+      "art-10",
+      "Artículo 10. Créditos vinculantes."
+    ],
+    [
+      "BOE-A-2009-20765",
+      "title1",
+      "art-11",
+      "Artículo 11. Competencias específicas en materia de mod"
     ]
   ],
   "tiendas": [
@@ -14585,6 +14783,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title4",
       "art-13",
       "Artículo 13. Rentas obtenidas en territorio español."
+    ],
+    [
+      "BOE-A-2012-14696",
+      "title3",
+      "art-2-2",
+      "Artículo 2. Obligación de expedir factura."
     ]
   ],
   "tiendan": [
@@ -14773,6 +14977,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title2",
       "art-66",
       "Artículo 66."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title2",
+      "art-22",
+      "Artículo 22."
     ]
   ],
   "ticu": [
@@ -15047,6 +15257,18 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title1",
       "articulo-undecimo-modificacion-del-reglamento-de-instalacion",
       "Artículo undécimo. Modificación del Reglamento de insta"
+    ],
+    [
+      "BOE-A-2026-5877",
+      "title1",
+      "art-4",
+      "Artículo 4. Protección general."
+    ],
+    [
+      "BOE-A-2026-5713",
+      "title3",
+      "art-7",
+      "Artículo 7. Estudios comprendidos y cuantías."
     ]
   ],
   "tipologia": [
@@ -15805,6 +16027,30 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title1",
       "articulo-undecimo-modificacion-del-reglamento-de-instalacion",
       "Artículo undécimo. Modificación del Reglamento de insta"
+    ],
+    [
+      "BOE-A-2013-13616",
+      "title3",
+      "art-25",
+      "Artículo 25. Personal laboral del sector público estata"
+    ],
+    [
+      "BOE-A-2020-4666",
+      "title2",
+      "art-7",
+      "Artículo 7. Estructuras de seguridad en caso de vuelco."
+    ],
+    [
+      "BOE-A-2020-4666",
+      "title3",
+      "art-15",
+      "Artículo 15. Estructura de los Registros Oficiales de M"
+    ],
+    [
+      "BOE-A-2026-5877",
+      "title1",
+      "art-7",
+      "Artículo 7. Gestión de restos de Posidonia oceanica y C"
     ]
   ],
   "tipica": [
@@ -15979,6 +16225,18 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title2",
       "art-5",
       "Artículo 5. Superficies exentas del régimen de autoriza"
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title17",
+      "art-180",
+      "Artículo 180."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title17",
+      "art-181",
+      "Artículo 181."
     ]
   ],
   "tipicos": [
@@ -16265,6 +16523,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title1",
       "art-16",
       "Artículo 16. Criterios objetivos de otorgamiento de la "
+    ],
+    [
+      "BOE-A-2026-4518",
+      "title4",
+      "art-24",
+      "Artículo 24. Secretaría General."
     ]
   ],
   "tipifique": [
@@ -16733,6 +16997,48 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title5",
       "art-61",
       "Artículo 61. Excepciones a la obligación de retener y d"
+    ],
+    [
+      "BOE-A-2013-13616",
+      "title5",
+      "art-53",
+      "Artículo 53. Importe de los Avales del Estado."
+    ],
+    [
+      "BOE-A-2013-13616",
+      "title5",
+      "art-54",
+      "Artículo 54. Avales para garantizar valores de renta fi"
+    ],
+    [
+      "BOE-A-2009-20765",
+      "title5",
+      "art-54",
+      "Artículo 54. Importe de los Avales del Estado."
+    ],
+    [
+      "BOE-A-2009-20765",
+      "title5",
+      "art-57",
+      "Artículo 57. Avales para garantizar valores de renta fi"
+    ],
+    [
+      "BOE-A-2008-20744",
+      "title5",
+      "art-54",
+      "Artículo 54. Importe de los avales del Estado."
+    ],
+    [
+      "BOE-A-2008-20744",
+      "title5",
+      "art-57",
+      "Artículo 57. Avales para garantizar valores de renta fi"
+    ],
+    [
+      "BOE-A-2012-14696",
+      "title3",
+      "art-3-2",
+      "Artículo 3. Excepciones a la obligación de expedir fact"
     ]
   ],
   "timbrados": [
@@ -17005,6 +17311,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title3",
       "art-41",
       "Artículo 41. Pago."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title30",
+      "art-389",
+      "Artículo 389."
     ]
   ],
   "tierras": [
@@ -17439,6 +17751,24 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title10",
       "art-81",
       "Artículo 81."
+    ],
+    [
+      "BOE-A-2026-5877",
+      "title1",
+      "art-4",
+      "Artículo 4. Protección general."
+    ],
+    [
+      "BOE-A-1990-30735",
+      "title2",
+      "art-10",
+      "Artículo 10. Cooperativas de Explotación Comunitaria de"
+    ],
+    [
+      "BOE-A-1990-30735",
+      "title2",
+      "art-15",
+      "Artículo 15. Valoración de las operaciones cooperativiz"
     ]
   ],
   "tirada": [
@@ -17663,6 +17993,30 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title1",
       "art-8",
       "Artículo 8."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title4",
+      "art-96",
+      "Artículo 96."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title4",
+      "art-97",
+      "Artículo 97."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title20",
+      "art-375",
+      "Artículo 375."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title52",
+      "art-897",
+      "Artículo 897."
     ]
   ],
   "tinta": [
@@ -18183,6 +18537,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title3",
       "art-6",
       "Artículo 6. Requisitos de las personas aspirantes."
+    ],
+    [
+      "BOE-A-1964-7544",
+      "title14",
+      "articulo-ochenta-y-seis-infracciones",
+      "Artículo ochenta y seis. Infracciones."
     ]
   ],
   "tie": [
@@ -18203,6 +18563,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title2",
       "art-11",
       "Artículo 11. Contenido preceptivo de la solicitud."
+    ],
+    [
+      "BOE-A-2008-20744",
+      "title6",
+      "art-75",
+      "Artículo 75. Tasas por la expedición del Documento Naci"
     ]
   ],
   "tipificarse": [
@@ -18567,6 +18933,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title4",
       "art-30",
       "Artículo 30. Guías telefónicas."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title48",
+      "art-817",
+      "Artículo 817."
     ]
   ],
   "tipograficos": [
@@ -18751,6 +19123,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title1",
       "articulo-duodecimo-modificacion-del-reglamento-de-seguridad-",
       "Artículo duodécimo. Modificación del Reglamento de segu"
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title13",
+      "art-255",
+      "Artículo 255."
     ]
   ],
   "ticket": [
@@ -18877,6 +19255,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title1",
       "art-4",
       "Artículo 4. Infracciones en materia de defensa de la ca"
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title36",
+      "art-607",
+      "Artículo 607."
     ]
   ],
   "tipologicas": [
@@ -19207,6 +19591,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title3",
       "art-28",
       "Artículo 28."
+    ],
+    [
+      "BOE-A-2020-4666",
+      "title3",
+      "art-17",
+      "Artículo 17. Inscripción de las máquinas."
     ]
   ],
   "tireostatico": [
@@ -19585,6 +19975,30 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title6",
       "art-87",
       "Artículo 87. Tasa por reserva del dominio público radio"
+    ],
+    [
+      "BOE-A-2013-13616",
+      "title6",
+      "art-83",
+      "Artículo 83. Tasas en materia de telecomunicaciones."
+    ],
+    [
+      "BOE-A-2011-20638",
+      "title4",
+      "art-9",
+      "Artículo 9. Tasas en materia de telecomunicaciones."
+    ],
+    [
+      "BOE-A-2009-20765",
+      "title6",
+      "art-86",
+      "Artículo 86. Cuantificación de la tasa por reserva del "
+    ],
+    [
+      "BOE-A-2008-20744",
+      "title6",
+      "art-77",
+      "Artículo 77. Cuantificación de la tasa por reserva del "
     ]
   ],
   "tirajana": [
@@ -19631,6 +20045,24 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title5",
       "art-51",
       "Artículo 51. Avales para garantizar valores de renta fi"
+    ],
+    [
+      "BOE-A-2013-13616",
+      "title5",
+      "art-54",
+      "Artículo 54. Avales para garantizar valores de renta fi"
+    ],
+    [
+      "BOE-A-2009-20765",
+      "title5",
+      "art-57",
+      "Artículo 57. Avales para garantizar valores de renta fi"
+    ],
+    [
+      "BOE-A-2008-20744",
+      "title5",
+      "art-57",
+      "Artículo 57. Avales para garantizar valores de renta fi"
     ]
   ],
   "tintes": [
@@ -19697,6 +20129,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title1",
       "art-20",
       "Artículo 20. Impuesto especial sobre Determinados Medio"
+    ],
+    [
+      "BOE-A-2026-7442",
+      "title5",
+      "art-26",
+      "Artículo 26. Empleo del título de persona Académica."
     ]
   ],
   "tietar": [
@@ -19885,6 +20323,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title3",
       "art-21",
       "Artículo 21. Titulación."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title13",
+      "art-254",
+      "Artículo 254."
     ]
   ],
   "titarros": [
@@ -20055,6 +20499,86 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title2",
       "art-3",
       "Artículo 3. Obligación de etiquetar."
+    ]
+  ],
+  "tienta": [
+    [
+      "BOE-A-2011-4817",
+      "title3",
+      "art-7",
+      "Artículo 7. Movimiento en relación con las explotacione"
+    ],
+    [
+      "BOE-A-2011-4817",
+      "title3",
+      "art-8",
+      "Artículo 8. Movimiento en relación con las explotacione"
+    ]
+  ],
+  "ticuatro": [
+    [
+      "BOE-A-1995-25444",
+      "title29",
+      "art-348",
+      "Artículo 348."
+    ]
+  ],
+  "ticulos": [
+    [
+      "BOE-A-1882-6036",
+      "title4",
+      "art-93",
+      "Artículo 93."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title32",
+      "art-702",
+      "Artículo 702."
+    ]
+  ],
+  "tinentes": [
+    [
+      "BOE-A-1882-6036",
+      "title32",
+      "art-719",
+      "Artículo 719."
+    ]
+  ],
+  "tipifiquen": [
+    [
+      "BOE-A-1990-30735",
+      "title2",
+      "art-9",
+      "Artículo 9. Cooperativas Agroalimentarias."
+    ],
+    [
+      "BOE-A-1990-30735",
+      "title2",
+      "art-10",
+      "Artículo 10. Cooperativas de Explotación Comunitaria de"
+    ],
+    [
+      "BOE-A-1990-30735",
+      "title2",
+      "art-11",
+      "Artículo 11. Cooperativas del Mar."
+    ]
+  ],
+  "tiflotecnico": [
+    [
+      "BOE-A-2023-16650",
+      "title2",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ]
+  ],
+  "tintoreria": [
+    [
+      "BOE-A-2012-14696",
+      "title3",
+      "art-4",
+      "Artículo 4. Facturas simplificadas."
     ]
   ]
 };

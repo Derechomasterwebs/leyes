@@ -4925,6 +4925,24 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title5",
       "art-9",
       "Artículo 9. Transporte del cemento."
+    ],
+    [
+      "BOE-A-2011-4038",
+      "title1",
+      "art-15",
+      "Artículo 15. Medidas de ejecución."
+    ],
+    [
+      "BOE-A-1997-5789",
+      "title4",
+      "art-12",
+      "Artículo 12. Tramitación de Reglamentos."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title32",
+      "art-694",
+      "Artículo 694."
     ]
   ],
   "necesario": [
@@ -10495,6 +10513,18 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title9",
       "art-195",
       "Artículo 195. Responsabilidad de quienes ejercen cargos"
+    ],
+    [
+      "BOE-A-2009-18004",
+      "title5",
+      "art-48",
+      "Artículo 48. Causas de exoneración."
+    ],
+    [
+      "BOE-A-2006-13555",
+      "title6",
+      "art-58",
+      "Artículo 58. Responsabilidad por infracciones."
     ]
   ],
   "negarse": [
@@ -10821,6 +10851,36 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title5",
       "art-72",
       "Artículo 72."
+    ],
+    [
+      "BOE-A-2009-18004",
+      "title3",
+      "art-36",
+      "Artículo 36. Impedimentos a la entrega."
+    ],
+    [
+      "BOE-A-2009-18004",
+      "title3",
+      "art-40",
+      "Artículo 40. Enajenación de las mercancías por impago d"
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title8",
+      "art-171",
+      "Artículo 171."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title20",
+      "art-357",
+      "Artículo 357."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title20",
+      "art-462",
+      "Artículo 462."
     ]
   ],
   "negra": [
@@ -10951,6 +11011,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title9",
       "art-176",
       "Artículo 176. Deber general de información previa sobre"
+    ],
+    [
+      "BOE-A-2011-4817",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "negociaciones": [
@@ -11505,6 +11571,24 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title2",
       "articulo-treinta-y-tres",
       "Artículo treinta y tres"
+    ],
+    [
+      "BOE-A-2013-13616",
+      "title3",
+      "art-25",
+      "Artículo 25. Personal laboral del sector público estata"
+    ],
+    [
+      "BOE-A-2009-20765",
+      "title3",
+      "art-25",
+      "Artículo 25. Personal laboral del sector público estata"
+    ],
+    [
+      "BOE-A-2008-20744",
+      "title3",
+      "art-25",
+      "Artículo 25. Personal laboral del sector público estata"
     ]
   ],
   "necrofaga": [
@@ -11835,6 +11919,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title4",
       "art-26",
       "Artículo 26. Adquisición, conservación y disposición de"
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title23",
+      "art-548",
+      "Artículo 548."
     ]
   ],
   "negociados": [
@@ -12479,6 +12569,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title1",
       "articulo-segundo-modificacion-del-plan-general-de-contabilid",
       "Artículo segundo. Modificación del Plan General de Cont"
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title22",
+      "art-282-bis",
+      "Artículo 282 bis."
     ]
   ],
   "negociadora": [
@@ -12849,6 +12945,24 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title6",
       "art-86-bis",
       "Artículo 86 bis. Régimen de cobranza."
+    ],
+    [
+      "BOE-A-2013-13616",
+      "title2",
+      "art-15",
+      "Artículo 15. Módulo económico de distribución de fondos"
+    ],
+    [
+      "BOE-A-2009-20765",
+      "title2",
+      "art-17",
+      "Artículo 17. Módulo económico de distribución de fondos"
+    ],
+    [
+      "BOE-A-2008-20744",
+      "title2",
+      "art-17",
+      "Artículo 17. Módulo económico de distribución de fondos"
     ]
   ],
   "negociacion": [
@@ -14943,6 +15057,36 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title6",
       "art-30",
       "Artículo 30. Funciones del operador del sistema."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title6",
+      "art-118",
+      "Artículo 118."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title36",
+      "art-778",
+      "Artículo 778."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title54",
+      "art-969",
+      "Artículo 969."
+    ],
+    [
+      "BOE-A-1990-30735",
+      "title2",
+      "art-14",
+      "Artículo 14. Circunstancias excepcionales."
+    ],
+    [
+      "BOE-A-2026-2548",
+      "title1",
+      "art-2",
+      "Artículo 2. Revalorización de las pensiones y de otras "
     ]
   ],
   "negociar": [
@@ -17015,6 +17159,18 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title1",
       "art-2",
       "Artículo 2. Fines de la ley."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title35",
+      "art-591",
+      "Artículo 591."
+    ],
+    [
+      "BOE-A-2026-4518",
+      "title5",
+      "art-42",
+      "Artículo 42. Código de Conducta Ética."
     ]
   ],
   "negociarse": [
@@ -19091,6 +19247,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title2",
       "art-13",
       "Artículo 13. Información y documentación sobre entidade"
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title31",
+      "art-438-bis",
+      "Artículo 438 bis."
     ]
   ],
   "necesitados": [
@@ -19207,6 +19369,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title2",
       "art-3",
       "Artículo 3."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title21",
+      "art-226",
+      "Artículo 226."
     ]
   ],
   "negociara": [
@@ -19375,6 +19543,30 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title21",
       "art-195",
       "Artículo 195. Función de salvaguarda de los derechos en"
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title22",
+      "art-270",
+      "Artículo 270."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title35",
+      "art-596",
+      "Artículo 596."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title36",
+      "art-611",
+      "Artículo 611."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title36",
+      "art-613",
+      "Artículo 613."
     ]
   ],
   "negocian": [
@@ -20347,6 +20539,30 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title1",
       "articulo-tercero-modificacion-de-las-normas-para-la-formulac",
       "Artículo tercero. Modificación de las Normas para la Fo"
+    ],
+    [
+      "BOE-A-2013-13616",
+      "title5",
+      "art-48",
+      "Artículo 48. Deuda Pública."
+    ],
+    [
+      "BOE-A-2020-4666",
+      "title2",
+      "art-3",
+      "Artículo 3. Potencia."
+    ],
+    [
+      "BOE-A-2009-20765",
+      "title5",
+      "art-50",
+      "Artículo 50. Deuda Pública."
+    ],
+    [
+      "BOE-A-2008-20744",
+      "title5",
+      "art-50",
+      "Artículo 50. Deuda Pública."
     ]
   ],
   "necesiten": [
@@ -20769,6 +20985,36 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title2",
       "art-113",
       "Artículo 113. Actuaciones subvencionables."
+    ],
+    [
+      "BOE-A-2026-5877",
+      "title1",
+      "art-6",
+      "Artículo 6. Autorización para la instalación de sistema"
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title23",
+      "art-588-ter-m",
+      "Artículo 588 ter m. Identificación de titulares o termi"
+    ],
+    [
+      "BOE-A-1994-10830",
+      "title3",
+      "art-67",
+      "Artículo 67."
+    ],
+    [
+      "BOE-A-2023-16650",
+      "title3",
+      "art-12",
+      "Artículo 12. Acceso a los bienes y servicios a disposic"
+    ],
+    [
+      "BOE-A-2023-16650",
+      "title4",
+      "art-20",
+      "Artículo 20. Acceso a los bienes y servicios a disposic"
     ]
   ],
   "netos": [
@@ -21383,6 +21629,42 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title2",
       "art-44",
       "Artículo 44. Personas beneficiarias."
+    ],
+    [
+      "BOE-A-2009-20765",
+      "title6",
+      "art-66",
+      "Artículo 66. Reducción por obtención de rendimientos de"
+    ],
+    [
+      "BOE-A-1990-30735",
+      "title2",
+      "art-19",
+      "Artículo 19. Requisitos del Fondo de Educación y Promoc"
+    ],
+    [
+      "BOE-A-2026-5713",
+      "title4",
+      "art-9",
+      "Artículo 9. Cálculo de la renta familiar."
+    ],
+    [
+      "BOE-A-2026-5713",
+      "title4",
+      "art-11",
+      "Artículo 11. Otros umbrales indicativos."
+    ],
+    [
+      "BOE-A-2008-20744",
+      "title6",
+      "art-65",
+      "Artículo 65. Reducción por obtención de rendimientos de"
+    ],
+    [
+      "BOE-A-2026-2548",
+      "title1",
+      "art-3",
+      "Artículo 3. Actualización del tope máximo y mínimo de l"
     ]
   ],
   "negativos": [
@@ -22135,6 +22417,18 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title1",
       "articulo-undecimo-modificacion-del-reglamento-de-instalacion",
       "Artículo undécimo. Modificación del Reglamento de insta"
+    ],
+    [
+      "BOE-A-2013-13616",
+      "title7",
+      "art-125",
+      "Artículo 125. Liquidación definitiva de los recursos de"
+    ],
+    [
+      "BOE-A-2026-5713",
+      "title4",
+      "art-9",
+      "Artículo 9. Cálculo de la renta familiar."
     ]
   ],
   "necesitadas": [
@@ -22203,6 +22497,114 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title1",
       "art-2",
       "Artículo 2. Fines."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title4",
+      "art-46",
+      "Artículo 46."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title4",
+      "art-57",
+      "Artículo 57."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title4",
+      "art-84",
+      "Artículo 84."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title8",
+      "art-130",
+      "Artículo 130."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title9",
+      "art-143-bis",
+      "Artículo 143 bis."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title11",
+      "art-156-ter",
+      "Artículo 156 ter."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title15",
+      "art-173",
+      "Artículo 173."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title17",
+      "art-185",
+      "Artículo 185."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title17",
+      "art-186",
+      "Artículo 186."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title17",
+      "art-188",
+      "Artículo 188."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title17",
+      "art-189",
+      "Artículo 189."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title21",
+      "art-232",
+      "Artículo 232."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title29",
+      "art-361-bis",
+      "Artículo 361 bis."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title29",
+      "art-362-quater",
+      "Artículo 362 quater."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title34",
+      "art-577",
+      "Artículo 577."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title36",
+      "art-607-bis",
+      "Artículo 607 bis."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title22",
+      "art-544-ter",
+      "Artículo 544 ter."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title32",
+      "art-681",
+      "Artículo 681."
     ]
   ],
   "negase": [
@@ -22277,6 +22679,54 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title1",
       "articulo-unico-modificaciones-de-la-ley-organica-del-poder-j",
       "Artículo único. Modificaciones de la Ley Orgánica del P"
+    ],
+    [
+      "BOE-A-2009-18004",
+      "title2",
+      "art-10",
+      "Artículo 10. Contenido de la carta de porte."
+    ],
+    [
+      "BOE-A-2009-18004",
+      "title2",
+      "art-10-bis",
+      "Artículo 10 bis. Carta de porte en los contratos celebr"
+    ],
+    [
+      "BOE-A-2009-18004",
+      "title2",
+      "art-16",
+      "Artículo 16. Formalización de los contratos de transpor"
+    ],
+    [
+      "BOE-A-2009-18004",
+      "title8",
+      "art-73",
+      "Artículo 73. Documentación del contrato de mudanza."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title4",
+      "art-49",
+      "Artículo 49."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title32",
+      "art-448",
+      "Artículo 448."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title7",
+      "art-161",
+      "Artículo 161."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title32",
+      "art-700",
+      "Artículo 700."
     ]
   ],
   "negada": [
@@ -22961,6 +23411,24 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title1",
       "articulo-primero-modificacion-del-plan-general-de-contabilid",
       "Artículo primero. Modificación del Plan General de Cont"
+    ],
+    [
+      "BOE-A-1990-30735",
+      "title2",
+      "art-23",
+      "Artículo 23. Cuota tributaria."
+    ],
+    [
+      "BOE-A-1990-30735",
+      "title2",
+      "art-24",
+      "Artículo 24. Compensación de cuotas negativas."
+    ],
+    [
+      "BOE-A-2026-4518",
+      "title4",
+      "art-25",
+      "Artículo 25. Nombramiento y cese de las personas titula"
     ]
   ],
   "negare": [
@@ -23077,6 +23545,36 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title3",
       "art-56",
       "Artículo 56. Recurso de queja."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title29",
+      "art-383",
+      "Artículo 383."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title20",
+      "art-429",
+      "Artículo 429."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title23",
+      "art-575",
+      "Artículo 575."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title32",
+      "art-700",
+      "Artículo 700."
+    ],
+    [
+      "BOE-A-1994-10830",
+      "title3",
+      "art-101",
+      "Artículo 101."
     ]
   ],
   "negocial": [
@@ -23443,6 +23941,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title3",
       "art-18",
       "Artículo 18. Atribuciones en la presidencia de las sesi"
+    ],
+    [
+      "BOE-A-2007-19321",
+      "title3",
+      "art-14",
+      "Artículo 14. Infracciones."
     ]
   ],
   "negociable": [
@@ -23671,6 +24175,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title17",
       "art-139",
       "Artículo 139. Cese de la actividad ilícita."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title22",
+      "art-270",
+      "Artículo 270."
     ]
   ],
   "nes": [
@@ -23893,6 +24403,18 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2026-7442",
+      "title5",
+      "art-22",
+      "Artículo 22. Requisitos y elección de personas Académic"
+    ],
+    [
+      "BOE-A-1994-10830",
+      "title4",
+      "art-137",
+      "Artículo 137."
     ]
   ],
   "negros": [
@@ -24009,6 +24531,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title7",
       "art-89",
       "Artículo 89. Documentación del acto de juicio."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title22",
+      "art-292",
+      "Artículo 292."
     ]
   ],
   "negado": [
@@ -24297,6 +24825,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title4",
       "art-70",
       "Artículo 70."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title33",
+      "art-754",
+      "Artículo 754."
     ]
   ],
   "neutros": [
@@ -24839,6 +25373,24 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title1",
       "articulo-tercero-modificacion-de-las-normas-para-la-formulac",
       "Artículo tercero. Modificación de las Normas para la Fo"
+    ],
+    [
+      "BOE-A-2013-13616",
+      "title5",
+      "art-48",
+      "Artículo 48. Deuda Pública."
+    ],
+    [
+      "BOE-A-2009-20765",
+      "title5",
+      "art-50",
+      "Artículo 50. Deuda Pública."
+    ],
+    [
+      "BOE-A-2008-20744",
+      "title5",
+      "art-50",
+      "Artículo 50. Deuda Pública."
     ]
   ],
   "necesitase": [
@@ -24939,6 +25491,18 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title2",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2009-18004",
+      "title3",
+      "art-24",
+      "Artículo 24. Transporte de mercancías peligrosas."
+    ],
+    [
+      "BOE-A-2023-16650",
+      "title2",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "negandoles": [
@@ -25149,6 +25713,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title7",
       "art-137",
       "Artículo 137. Límite cuantitativo a la emisión de comun"
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title36",
+      "art-612",
+      "Artículo 612."
     ]
   ],
   "necesitado": [
@@ -25181,6 +25751,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title1",
       "articulo-primero",
       "Artículo primero."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title2",
+      "art-20",
+      "Artículo 20."
     ]
   ],
   "necesitare": [
@@ -25483,6 +26059,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title5",
       "art-42",
       "Artículo 42. Cese del estatuto de refugiado."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title33",
+      "art-502",
+      "Artículo 502."
     ]
   ],
   "neutralizadas": [
@@ -25503,6 +26085,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title5",
       "art-48",
       "Artículo 48. Áreas neutralizadas."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title36",
+      "art-612",
+      "Artículo 612."
     ]
   ],
   "necesitando": [
@@ -25537,6 +26125,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title4",
       "art-44",
       "Artículo 44. Definición y clasificación."
+    ],
+    [
+      "BOE-A-1964-7544",
+      "title1",
+      "articulo-segundo-definiciones",
+      "Artículo segundo. Definiciones."
     ]
   ],
   "neurologicos": [
@@ -25685,6 +26279,210 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title12",
       "art-252",
       "Artículo 252."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title2",
+      "art-25",
+      "Artículo 25."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title4",
+      "art-36",
+      "Artículo 36."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title11",
+      "art-148",
+      "Artículo 148."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title11",
+      "art-149",
+      "Artículo 149."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title11",
+      "art-153",
+      "Artículo 153."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title11",
+      "art-155",
+      "Artículo 155."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title13",
+      "art-161",
+      "Artículo 161."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title14",
+      "art-165",
+      "Artículo 165."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title14",
+      "art-166",
+      "Artículo 166."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title14",
+      "art-171",
+      "Artículo 171."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title14",
+      "art-172",
+      "Artículo 172."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title15",
+      "art-173",
+      "Artículo 173."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title17",
+      "art-188",
+      "Artículo 188."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title17",
+      "art-189",
+      "Artículo 189."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title17",
+      "art-191",
+      "Artículo 191."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title17",
+      "art-192",
+      "Artículo 192."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title19",
+      "art-197",
+      "Artículo 197."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title19",
+      "art-201",
+      "Artículo 201."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title21",
+      "art-223",
+      "Artículo 223."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title21",
+      "art-224",
+      "Artículo 224."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title21",
+      "art-225",
+      "Artículo 225."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title21",
+      "art-228",
+      "Artículo 228."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title21",
+      "art-229",
+      "Artículo 229."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title21",
+      "art-230",
+      "Artículo 230."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title21",
+      "art-231",
+      "Artículo 231."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title22",
+      "art-267",
+      "Artículo 267."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title22",
+      "art-287",
+      "Artículo 287."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title22",
+      "art-296",
+      "Artículo 296."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title5",
+      "art-105",
+      "Artículo 105."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title16",
+      "art-261",
+      "Artículo 261."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title20",
+      "art-416",
+      "Artículo 416."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title20",
+      "art-449-ter",
+      "Artículo 449 ter."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title32",
+      "art-707",
+      "Artículo 707."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title36",
+      "art-777",
+      "Artículo 777."
     ]
   ],
   "nerja": [
@@ -25737,6 +26535,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title4",
       "art-8",
       "Artículo 8. Umbrales de renta familiar."
+    ],
+    [
+      "BOE-A-2026-5713",
+      "title4",
+      "art-8",
+      "Artículo 8. Umbrales de renta familiar."
     ]
   ],
   "nectares": [
@@ -25761,6 +26565,36 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title1",
       "art-80",
       "Artículo 80. Objeto y normas generales."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title22",
+      "art-253",
+      "Artículo 253."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title22",
+      "art-293",
+      "Artículo 293."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title22",
+      "art-294",
+      "Artículo 294."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title31",
+      "art-410",
+      "Artículo 410."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title20",
+      "art-346",
+      "Artículo 346."
     ]
   ],
   "nerales": [
@@ -25823,6 +26657,70 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title2",
       "art-5",
       "Artículo 5. Contenido del registro."
+    ]
+  ],
+  "necrologicas": [
+    [
+      "BOE-A-2026-7442",
+      "title8",
+      "art-44",
+      "Artículo 44. Sesiones académicas Públicas."
+    ]
+  ],
+  "necrologico": [
+    [
+      "BOE-A-2026-7442",
+      "title8",
+      "art-44",
+      "Artículo 44. Sesiones académicas Públicas."
+    ]
+  ],
+  "necropsia": [
+    [
+      "BOE-A-2011-4817",
+      "title2",
+      "art-6",
+      "Artículo 6. Sospecha y confirmación de la enfermedad."
+    ]
+  ],
+  "nectarina": [
+    [
+      "BOE-A-2020-5899",
+      "title1",
+      "articulo-segundo-modificacion-del-real-decreto-1179-2018-de-",
+      "Artículo segundo. Modificación del Real Decreto 1179/20"
+    ]
+  ],
+  "neutronicos": [
+    [
+      "BOE-A-2010-17861",
+      "title4",
+      "art-39",
+      "Artículo 39. Funciones y estructura de las Direcciones "
+    ]
+  ],
+  "neutralizado": [
+    [
+      "BOE-A-1995-25444",
+      "title22",
+      "art-234",
+      "Artículo 234."
+    ]
+  ],
+  "necesitasen": [
+    [
+      "BOE-A-1882-6036",
+      "title18",
+      "art-288",
+      "Artículo 288."
+    ]
+  ],
+  "necesitaren": [
+    [
+      "BOE-A-1882-6036",
+      "title20",
+      "art-482",
+      "Artículo 482."
     ]
   ]
 };

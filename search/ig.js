@@ -3855,6 +3855,12 @@ window.BOE_SEARCH_SHARDS["ig"] = {
       "title5",
       "art-49",
       "Artículo 49."
+    ],
+    [
+      "BOE-A-2007-19321",
+      "title2",
+      "art-6",
+      "Artículo 6. Sacrificio o matanza de animales."
     ]
   ],
   "iguale": [
@@ -4361,6 +4367,12 @@ window.BOE_SEARCH_SHARDS["ig"] = {
       "title3",
       "art-19",
       "Artículo 19."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title32",
+      "art-447",
+      "Artículo 447."
     ]
   ],
   "igualitaria": [
@@ -4613,6 +4625,12 @@ window.BOE_SEARCH_SHARDS["ig"] = {
       "title15",
       "art-352",
       "Artículo 352."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title37",
+      "art-784",
+      "Artículo 784."
     ]
   ],
   "iguala": [
@@ -4765,6 +4783,18 @@ window.BOE_SEARCH_SHARDS["ig"] = {
       "title29",
       "art-1485",
       "Artículo 1485."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title21",
+      "art-512",
+      "Artículo 512."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title50",
+      "art-835",
+      "Artículo 835."
     ]
   ],
   "ignore": [
@@ -4901,6 +4931,12 @@ window.BOE_SEARCH_SHARDS["ig"] = {
       "title1",
       "articulo-decimoquinto-modificacion-de-la-ley-1-2000-de-7-de-",
       "Artículo decimoquinto. Modificación de la Ley 1/2000, d"
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title17",
+      "art-277",
+      "Artículo 277."
     ]
   ],
   "igualar": [
@@ -5075,6 +5111,12 @@ window.BOE_SEARCH_SHARDS["ig"] = {
       "title1",
       "articulo-segundo-modificacion-de-la-ley-de-enjuiciamiento-cr",
       "Artículo segundo. Modificación de la Ley de Enjuiciamie"
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title20",
+      "art-432",
+      "Artículo 432."
     ]
   ],
   "ignoradas": [
@@ -5089,6 +5131,12 @@ window.BOE_SEARCH_SHARDS["ig"] = {
       "title1",
       "articulo-tercero-modificacion-de-la-ley-hipotecaria-de-8-de-",
       "Artículo tercero. Modificación de la Ley Hipotecaria de"
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title8",
+      "art-175",
+      "Artículo 175."
     ]
   ],
   "igp": [
@@ -5479,6 +5527,12 @@ window.BOE_SEARCH_SHARDS["ig"] = {
       "title25",
       "art-1048",
       "Artículo 1048."
+    ],
+    [
+      "BOE-A-1994-10830",
+      "title1",
+      "art-8",
+      "Artículo 8."
     ]
   ],
   "ignorandolo": [
@@ -5571,6 +5625,18 @@ window.BOE_SEARCH_SHARDS["ig"] = {
       "title1",
       "art-5",
       "Artículo 5. Vocalías de carácter nato."
+    ],
+    [
+      "BOE-A-2008-591",
+      "title3",
+      "art-20",
+      "Artículo 20. Otros órganos directivos."
+    ],
+    [
+      "BOE-A-2008-591",
+      "title4",
+      "art-26-bis",
+      "Artículo 26 bis. Creación de los Centros Nacionales Ins"
     ]
   ],
   "igualarlo": [

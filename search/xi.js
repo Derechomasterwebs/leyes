@@ -355,6 +355,48 @@ window.BOE_SEARCH_SHARDS["xi"] = {
       "title1",
       "articulo-unico-modificacion-del-texto-refundido-de-la-ley-co",
       "Artículo único. Modificación del texto refundido de la "
+    ],
+    [
+      "BOE-A-2013-13616",
+      "title1",
+      "art-5",
+      "Artículo 5. De los presupuestos de los Entes referidos "
+    ],
+    [
+      "BOE-A-2020-15393",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2020-15393",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación de la planta judicial."
+    ],
+    [
+      "BOE-A-2020-4666",
+      "title2",
+      "art-3",
+      "Artículo 3. Potencia."
+    ],
+    [
+      "BOE-A-2009-20765",
+      "title1",
+      "art-6",
+      "Artículo 6. De los presupuestos de los Entes referidos "
+    ],
+    [
+      "BOE-A-2008-20744",
+      "title3",
+      "art-32",
+      "Artículo 32. Retribuciones de los miembros de las Carre"
+    ],
+    [
+      "BOE-A-2022-15818",
+      "title2",
+      "art-2",
+      "Artículo 2. Modificación del texto refundido de la Ley "
     ]
   ],
   "xiv": [
@@ -603,6 +645,18 @@ window.BOE_SEARCH_SHARDS["xi"] = {
       "title4",
       "art-20",
       "Artículo 20. Indicación del contenido en azúcar en los "
+    ],
+    [
+      "BOE-A-2013-13616",
+      "title1",
+      "art-5",
+      "Artículo 5. De los presupuestos de los Entes referidos "
+    ],
+    [
+      "BOE-A-2008-20744",
+      "title1",
+      "art-6",
+      "Artículo 6. De los presupuestos de los Entes referidos "
     ]
   ],
   "xiii": [
@@ -845,6 +899,42 @@ window.BOE_SEARCH_SHARDS["xi"] = {
       "title4",
       "art-19",
       "Artículo 19. Condiciones de utilización de términos que"
+    ],
+    [
+      "BOE-A-2013-13616",
+      "title1",
+      "art-5",
+      "Artículo 5. De los presupuestos de los Entes referidos "
+    ],
+    [
+      "BOE-A-2009-20765",
+      "title1",
+      "art-6",
+      "Artículo 6. De los presupuestos de los Entes referidos "
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title22",
+      "art-301",
+      "Artículo 301."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title5",
+      "art-105",
+      "Artículo 105."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title14",
+      "art-258",
+      "Artículo 258."
+    ],
+    [
+      "BOE-A-2008-20744",
+      "title1",
+      "art-6",
+      "Artículo 6. De los presupuestos de los Entes referidos "
     ]
   ],
   "xiphias": [
@@ -951,6 +1041,18 @@ window.BOE_SEARCH_SHARDS["xi"] = {
       "title1",
       "articulo-segundo-modificacion-de-la-ley-organica-10-1995-de-",
       "Artículo segundo. Modificación de la Ley Orgánica 10/19"
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title4",
+      "art-90",
+      "Artículo 90."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title22",
+      "art-301",
+      "Artículo 301."
     ]
   ],
   "xinzo": [

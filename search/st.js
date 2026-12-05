@@ -173,6 +173,12 @@ window.BOE_SEARCH_SHARDS["st"] = {
       "title4",
       "art-30",
       "Artículo 30. Ayudas a los servicios de transporte marít"
+    ],
+    [
+      "BOE-A-2013-13616",
+      "title6",
+      "art-88",
+      "Artículo 88. Coeficientes correctores de aplicación a l"
     ]
   ],
   "stock": [

@@ -2279,6 +2279,24 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title6",
       "art-250",
       "Artículo 250."
+    ],
+    [
+      "BOE-A-2008-591",
+      "title4",
+      "art-26-bis",
+      "Artículo 26 bis. Creación de los Centros Nacionales Ins"
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title34",
+      "art-574",
+      "Artículo 574."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title36",
+      "art-609",
+      "Artículo 609."
     ]
   ],
   "bilateral": [
@@ -2977,6 +2995,18 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title2",
       "art-2",
       "Artículo 2. Creación y supresión de institutos."
+    ],
+    [
+      "BOE-A-1994-10830",
+      "title3",
+      "art-56",
+      "Artículo 56."
+    ],
+    [
+      "BOE-A-1994-10830",
+      "title3",
+      "art-56-quater-2",
+      "Artículo 56 quater 2."
     ]
   ],
   "biodiversidad": [
@@ -4567,6 +4597,18 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title7",
       "art-36",
       "Artículo 36. Fase del curso académico."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title34",
+      "art-567",
+      "Artículo 567."
+    ],
+    [
+      "BOE-A-2006-13555",
+      "title1",
+      "art-3",
+      "Artículo 3. Concepto de semillas, plantas de vivero y v"
     ]
   ],
   "bilaterales": [
@@ -5115,6 +5157,42 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title3",
       "art-20",
       "Artículo 20. Características de los contratos bilateral"
+    ],
+    [
+      "BOE-A-2013-13616",
+      "title5",
+      "art-57",
+      "Artículo 57. Fondo de Cooperación para la Promoción del"
+    ],
+    [
+      "BOE-A-2013-13616",
+      "title5",
+      "art-59",
+      "Artículo 59. Fondo para la Internacionalización de la E"
+    ],
+    [
+      "BOE-A-2009-20765",
+      "title5",
+      "art-60",
+      "Artículo 60. Fondo de Ayuda al Desarrollo."
+    ],
+    [
+      "BOE-A-2007-19488",
+      "title3",
+      "art-7",
+      "Artículo 7. Ejercicio de las funciones consulares por l"
+    ],
+    [
+      "BOE-A-2008-20744",
+      "title5",
+      "art-61",
+      "Artículo 61. Fondo de Ayuda al Desarrollo."
+    ],
+    [
+      "BOE-A-2006-13555",
+      "title4",
+      "art-46",
+      "Artículo 46. Limitación del acceso a los recursos fitog"
     ]
   ],
   "biologicas": [
@@ -5435,6 +5513,54 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title4",
       "art-52",
       "Artículo 52. Procedimiento de registro simplificado par"
+    ],
+    [
+      "BOE-A-2026-5877",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto, finalidad y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title7",
+      "art-129-bis",
+      "Artículo 129 bis."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title13",
+      "art-160",
+      "Artículo 160."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title34",
+      "art-566",
+      "Artículo 566."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title34",
+      "art-567",
+      "Artículo 567."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title34",
+      "art-574",
+      "Artículo 574."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title34",
+      "art-575",
+      "Artículo 575."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title20",
+      "art-363",
+      "Artículo 363."
     ]
   ],
   "billete": [
@@ -6895,6 +7021,42 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title4",
       "art-47",
       "Artículo 47. Funciones del jefe del departamento de act"
+    ],
+    [
+      "BOE-A-2026-7442",
+      "title5",
+      "art-27",
+      "Artículo 27. Publicaciones de las personas Académicas."
+    ],
+    [
+      "BOE-A-2026-7442",
+      "title7",
+      "art-37",
+      "Artículo 37. Junta Directiva."
+    ],
+    [
+      "BOE-A-2026-7442",
+      "title7",
+      "art-41",
+      "Artículo 41. Cargos de la Junta Directiva: Responsabili"
+    ],
+    [
+      "BOE-A-2026-7442",
+      "title11",
+      "art-52",
+      "Artículo 52. Aplicación de los fondos."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title27",
+      "art-324",
+      "Artículo 324."
+    ],
+    [
+      "BOE-A-2007-19488",
+      "title3",
+      "art-19",
+      "Artículo 19. Deber de custodia de la correspondencia."
     ]
   ],
   "bibliotecas": [
@@ -7611,6 +7773,18 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title1",
       "art-8",
       "Artículo 8. Grupos de trabajo."
+    ],
+    [
+      "BOE-A-2023-16650",
+      "title3",
+      "art-12",
+      "Artículo 12. Acceso a los bienes y servicios a disposic"
+    ],
+    [
+      "BOE-A-2023-16650",
+      "title4",
+      "art-20",
+      "Artículo 20. Acceso a los bienes y servicios a disposic"
     ]
   ],
   "biotica": [
@@ -9541,6 +9715,24 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title2",
       "art-113",
       "Artículo 113. Actuaciones subvencionables."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title19",
+      "art-306",
+      "Artículo 306."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title19",
+      "art-325",
+      "Artículo 325."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title32",
+      "art-731-bis",
+      "Artículo 731 bis."
     ]
   ],
   "biotecnologia": [
@@ -10167,6 +10359,18 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title1",
       "art-7",
       "Artículo 7. Organización de la actividad preventiva."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title27",
+      "art-333",
+      "Artículo 333."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title20",
+      "art-326",
+      "Artículo 326."
     ]
   ],
   "bibliografia": [
@@ -10381,6 +10585,24 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title3",
       "art-10",
       "Artículo 10. Dirección de la Biblioteca Nacional de Esp"
+    ],
+    [
+      "BOE-A-2013-13616",
+      "title4",
+      "art-38",
+      "Artículo 38. Determinación inicial de las pensiones del"
+    ],
+    [
+      "BOE-A-2009-20765",
+      "title4",
+      "art-40",
+      "Artículo 40. Determinación inicial de las pensiones del"
+    ],
+    [
+      "BOE-A-2008-20744",
+      "title4",
+      "art-40",
+      "Artículo 40. Determinación inicial de las pensiones del"
     ]
   ],
   "bicentenario": [
@@ -10661,6 +10883,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title2",
       "art-108-bis",
       "Artículo 108 bis. Productos a los que se refieren los a"
+    ],
+    [
+      "BOE-A-2013-13616",
+      "title7",
+      "art-117",
+      "Artículo 117. Subvenciones a las Entidades locales por "
     ]
   ],
   "bioetanol": [
@@ -11267,6 +11495,18 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title5",
       "art-12",
       "Artículo 12. La Comisión Permanente."
+    ],
+    [
+      "BOE-A-2020-5899",
+      "title1",
+      "articulo-segundo-modificacion-del-real-decreto-1179-2018-de-",
+      "Artículo segundo. Modificación del Real Decreto 1179/20"
+    ],
+    [
+      "BOE-A-2024-519",
+      "title1",
+      "art-3",
+      "Artículo 3. Consejo de Seguridad Nacional."
     ]
   ],
   "bimestre": [
@@ -12027,6 +12267,18 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title1",
       "art-5",
       "Artículo 5. Solicitudes con una o varias propuestas de "
+    ],
+    [
+      "BOE-A-2020-2110",
+      "title2",
+      "art-4",
+      "Artículo 4. Responsabilidades en materia de formación, "
+    ],
+    [
+      "BOE-A-2020-2110",
+      "title2",
+      "art-5",
+      "Artículo 5. Condiciones sobre bioseguridad, infraestruc"
     ]
   ],
   "biomedica": [
@@ -12189,6 +12441,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title2",
       "art-7",
       "Artículo 7. Del aprendizaje en la Formación Reglada."
+    ],
+    [
+      "BOE-A-2023-16650",
+      "title3",
+      "art-9",
+      "Artículo 9. Del aprendizaje en la formación reglada."
     ]
   ],
   "bienales": [
@@ -12257,6 +12515,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title1",
       "art-2-ter",
       "Artículo 2 ter. Integración de los inmigrantes."
+    ],
+    [
+      "BOE-A-2020-5899",
+      "title1",
+      "articulo-cuarto-modificacion-del-real-decreto-1363-2018-de-2",
+      "Artículo cuarto. Modificación del Real Decreto 1363/201"
     ]
   ],
   "biografia": [
@@ -12807,6 +13071,42 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title1",
       "art-7",
       "Artículo 7. Otras obligaciones."
+    ],
+    [
+      "BOE-A-2020-2110",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2020-2110",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2020-2110",
+      "title1",
+      "art-3",
+      "Artículo 3. Clasificación de las explotaciones de ganad"
+    ],
+    [
+      "BOE-A-2020-2110",
+      "title2",
+      "art-4",
+      "Artículo 4. Responsabilidades en materia de formación, "
+    ],
+    [
+      "BOE-A-2020-2110",
+      "title2",
+      "art-5",
+      "Artículo 5. Condiciones sobre bioseguridad, infraestruc"
+    ],
+    [
+      "BOE-A-2020-2110",
+      "title2",
+      "art-7",
+      "Artículo 7. Condiciones sobre ubicación y separación sa"
     ]
   ],
   "bifobico": [
@@ -13281,6 +13581,30 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title1",
       "articulo-octavo-tasas-de-aeropuertos-espanoles-y-navegacion-",
       "Artículo octavo. Tasas de Aeropuertos Españoles y Naveg"
+    ],
+    [
+      "BOE-A-2013-13616",
+      "title6",
+      "art-86",
+      "Artículo 86. Prestaciones Patrimoniales de carácter púb"
+    ],
+    [
+      "BOE-A-2013-13616",
+      "title6",
+      "art-88",
+      "Artículo 88. Coeficientes correctores de aplicación a l"
+    ],
+    [
+      "BOE-A-2020-15393",
+      "title1",
+      "art-5",
+      "Artículo 5. Creación y constitución de juzgados."
+    ],
+    [
+      "BOE-A-2009-20765",
+      "title6",
+      "art-83",
+      "Artículo 83. Tasa de aproximación."
     ]
   ],
   "bibliometricos": [
@@ -14135,6 +14459,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title4",
       "art-25",
       "Artículo 25. Conductores, peatones y animales."
+    ],
+    [
+      "BOE-A-2013-13616",
+      "title7",
+      "art-117",
+      "Artículo 117. Subvenciones a las Entidades locales por "
     ]
   ],
   "biosimilar": [
@@ -14311,6 +14641,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title2",
       "art-6",
       "Artículo 6. Licenciados sanitarios."
+    ],
+    [
+      "BOE-A-2006-13555",
+      "title1",
+      "art-3",
+      "Artículo 3. Concepto de semillas, plantas de vivero y v"
     ]
   ],
   "biometrico": [
@@ -14533,6 +14869,38 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title1",
       "articulo-undecimo-modificacion-del-reglamento-de-instalacion",
       "Artículo undécimo. Modificación del Reglamento de insta"
+    ]
+  ],
+  "bienvenida": [
+    [
+      "BOE-A-2026-7442",
+      "title8",
+      "art-44",
+      "Artículo 44. Sesiones académicas Públicas."
+    ]
+  ],
+  "biocenosis": [
+    [
+      "BOE-A-2026-5877",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ]
+  ],
+  "bigamia": [
+    [
+      "BOE-A-1882-6036",
+      "title5",
+      "art-103",
+      "Artículo 103."
+    ]
+  ],
+  "bimodal": [
+    [
+      "BOE-A-2023-16650",
+      "title2",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ]
 };

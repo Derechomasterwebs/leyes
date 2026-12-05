@@ -6381,6 +6381,18 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title1",
       "art-4",
       "Artículo 4."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title4",
+      "art-42",
+      "Artículo 42."
+    ],
+    [
+      "BOE-A-2023-17169",
+      "title1",
+      "art-5",
+      "Artículo 5. El Pleno."
     ]
   ],
   "elaborando": [
@@ -6521,6 +6533,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title1",
       "art-3",
       "Artículo 3. Fines y funciones."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title29",
+      "art-363",
+      "Artículo 363."
     ]
   ],
   "elaboracion": [
@@ -18871,6 +18889,36 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title5",
       "art-61",
       "Artículo 61. Competencias del jefe de residencia."
+    ],
+    [
+      "BOE-A-2013-13616",
+      "title7",
+      "art-117",
+      "Artículo 117. Subvenciones a las Entidades locales por "
+    ],
+    [
+      "BOE-A-2009-20765",
+      "title7",
+      "art-111",
+      "Artículo 111. Subvenciones a las Entidades locales por "
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title6",
+      "art-124",
+      "Artículo 124."
+    ],
+    [
+      "BOE-A-2024-13418",
+      "title1",
+      "art-4",
+      "Artículo 4. Programas formativos y unidades docentes."
+    ],
+    [
+      "BOE-A-2008-20744",
+      "title7",
+      "art-104",
+      "Artículo 104. Subvenciones a las Entidades locales por "
     ]
   ],
   "elaborada": [
@@ -21993,6 +22041,72 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title10",
       "art-79",
       "Artículo 79. Régimen de enseñanzas."
+    ],
+    [
+      "BOE-A-2026-7442",
+      "title5",
+      "art-14",
+      "Artículo 14. Provisión de vacantes de persona Académica"
+    ],
+    [
+      "BOE-A-2026-7442",
+      "title5",
+      "art-22",
+      "Artículo 22. Requisitos y elección de personas Académic"
+    ],
+    [
+      "BOE-A-2026-7442",
+      "title7",
+      "art-38",
+      "Artículo 38. Elección de las personas integrantes de la"
+    ],
+    [
+      "BOE-A-2026-7442",
+      "title8",
+      "art-43",
+      "Artículo 43. Comienzo y final de la actividad académica"
+    ],
+    [
+      "BOE-A-2026-7442",
+      "title9",
+      "art-49",
+      "Artículo 49. Medallas de Honor."
+    ],
+    [
+      "BOE-A-2013-13616",
+      "title8",
+      "art-128",
+      "Artículo 128. Bases y tipos de cotización a la Segurida"
+    ],
+    [
+      "BOE-A-2011-20638",
+      "title6",
+      "art-13",
+      "Artículo 13. Actualización de las bases y tipos de coti"
+    ],
+    [
+      "BOE-A-2009-20765",
+      "title8",
+      "art-129",
+      "Artículo 129. Bases y tipos de cotización a la Segurida"
+    ],
+    [
+      "BOE-A-1994-10830",
+      "title5",
+      "art-159",
+      "Artículo 159."
+    ],
+    [
+      "BOE-A-2010-14304",
+      "title1",
+      "art-5",
+      "Artículo 5. Organización."
+    ],
+    [
+      "BOE-A-2008-20744",
+      "title8",
+      "art-120",
+      "Artículo 120. Bases y tipos de cotización a la Segurida"
     ]
   ],
   "elegido": [
@@ -24183,6 +24297,30 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title2",
       "art-15",
       "Artículo 15. Documentación específica del grupo al que "
+    ],
+    [
+      "BOE-A-2008-591",
+      "title3",
+      "art-14",
+      "Artículo 14. Comisión de Control."
+    ],
+    [
+      "BOE-A-1997-5789",
+      "title3",
+      "art-9",
+      "Artículo 9. Ponencias."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title33",
+      "art-510",
+      "Artículo 510."
+    ],
+    [
+      "BOE-A-2024-519",
+      "title1",
+      "art-6",
+      "Artículo 6. Comisión Delegada del Gobierno para la Agen"
     ]
   ],
   "elegir": [
@@ -25363,6 +25501,36 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title1",
       "art-10",
       "Artículo 10. Subcontratación de las actividades para la"
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title3",
+      "art-31-quinquies",
+      "Artículo 31 quinquies."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title22",
+      "art-257",
+      "Artículo 257."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title22",
+      "art-301",
+      "Artículo 301."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title32",
+      "art-451",
+      "Artículo 451."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title35",
+      "art-596",
+      "Artículo 596."
     ]
   ],
   "elegiran": [
@@ -25641,6 +25809,18 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title3",
       "art-8",
       "Artículo 8. Elección y renovación del consejo escolar."
+    ],
+    [
+      "BOE-A-2008-591",
+      "title3",
+      "art-14",
+      "Artículo 14. Comisión de Control."
+    ],
+    [
+      "BOE-A-1994-10830",
+      "title1",
+      "art-8",
+      "Artículo 8."
     ]
   ],
   "electorales": [
@@ -28511,6 +28691,18 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title3",
       "art-15",
       "Artículo 15. Elección del representante del personal de"
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title23",
+      "art-304-bis",
+      "Artículo 304 bis"
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title23",
+      "art-304-ter",
+      "Artículo 304 ter"
     ]
   ],
   "elecciones": [
@@ -30267,6 +30459,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title3",
       "art-13",
       "Artículo 13. Elección de los representantes de los padr"
+    ],
+    [
+      "BOE-A-2020-5899",
+      "title1",
+      "articulo-segundo-modificacion-del-real-decreto-1179-2018-de-",
+      "Artículo segundo. Modificación del Real Decreto 1179/20"
     ]
   ],
   "elector": [
@@ -31119,6 +31317,18 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title3",
       "art-18",
       "Artículo 18. Constitución del consejo escolar."
+    ],
+    [
+      "BOE-A-1994-10830",
+      "title1",
+      "art-1",
+      "Artículo 1."
+    ],
+    [
+      "BOE-A-1994-10830",
+      "title1",
+      "art-12",
+      "Artículo 12."
     ]
   ],
   "electronicamente": [
@@ -31919,6 +32129,36 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-20-2011-de-21-de-julio",
       "Artículo único. Modificación de la Ley 20/2011, de 21 d"
+    ],
+    [
+      "BOE-A-2013-11728",
+      "title1",
+      "art-8",
+      "Artículo 8. Requisitos aplicables a los sitios web de l"
+    ],
+    [
+      "BOE-A-2009-18004",
+      "title2",
+      "art-15",
+      "Artículo 15. Carta de porte emitida electrónicamente."
+    ],
+    [
+      "BOE-A-2007-22440",
+      "title2",
+      "art-4",
+      "Artículo 4. Modificaciones de la Ley 34/2002, de 11 de "
+    ],
+    [
+      "BOE-A-2007-22440",
+      "title2",
+      "art-5",
+      "Artículo 5. Modificaciones de la Ley 59/2003, de 19 de "
+    ],
+    [
+      "BOE-A-2026-4518",
+      "title4",
+      "art-20",
+      "Artículo 20. Funcionamiento del Consejo."
     ]
   ],
   "eleve": [
@@ -32125,6 +32365,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title8",
       "art-162",
       "Artículo 162."
+    ],
+    [
+      "BOE-A-1994-10830",
+      "title9",
+      "art-184",
+      "Artículo 184."
     ]
   ],
   "eluda": [
@@ -32133,6 +32379,18 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-organica-12-1995-de-",
       "Artículo primero. Modificación de la Ley Orgánica 12/19"
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title22",
+      "art-270",
+      "Artículo 270."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title24",
+      "art-305",
+      "Artículo 305."
     ]
   ],
   "eliminada": [
@@ -32987,6 +33245,102 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title6",
       "art-37",
       "Artículo 37. Subasta simplificada."
+    ],
+    [
+      "BOE-A-2011-4817",
+      "title2",
+      "art-5",
+      "Artículo 5. Calificación o estatuto sanitario."
+    ],
+    [
+      "BOE-A-2013-13616",
+      "title6",
+      "art-83",
+      "Artículo 83. Tasas en materia de telecomunicaciones."
+    ],
+    [
+      "BOE-A-2011-20638",
+      "title4",
+      "art-9",
+      "Artículo 9. Tasas en materia de telecomunicaciones."
+    ],
+    [
+      "BOE-A-2009-20765",
+      "title6",
+      "art-86",
+      "Artículo 86. Cuantificación de la tasa por reserva del "
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title22",
+      "art-284",
+      "Artículo 284."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title22",
+      "art-285",
+      "Artículo 285."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title22",
+      "art-288",
+      "Artículo 288."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title26",
+      "art-318-bis",
+      "Artículo 318 bis."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title27",
+      "art-328",
+      "Artículo 328."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title29",
+      "art-366",
+      "Artículo 366."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title29",
+      "art-369-bis",
+      "Artículo 369 bis."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title31",
+      "art-427-bis",
+      "Artículo 427 bis."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title31",
+      "art-435",
+      "Artículo 435."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title34",
+      "art-580-bis",
+      "Artículo 580 bis."
+    ],
+    [
+      "BOE-A-2008-20744",
+      "title6",
+      "art-77",
+      "Artículo 77. Cuantificación de la tasa por reserva del "
+    ],
+    [
+      "BOE-A-2026-4518",
+      "title4",
+      "art-20",
+      "Artículo 20. Funcionamiento del Consejo."
     ]
   ],
   "elegira": [
@@ -33439,6 +33793,24 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title5",
       "art-14",
       "Artículo 14. El Consejo Científico Técnico."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title4",
+      "art-98",
+      "Artículo 98."
+    ],
+    [
+      "BOE-A-1994-10830",
+      "title3",
+      "art-47",
+      "Artículo 47."
+    ],
+    [
+      "BOE-A-1994-10830",
+      "title5",
+      "art-156",
+      "Artículo 156."
     ]
   ],
   "els": [
@@ -33539,6 +33911,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title2",
       "art-4",
       "Artículo 4. Funciones."
+    ],
+    [
+      "BOE-A-2026-7442",
+      "title7",
+      "art-36",
+      "Artículo 36. Votaciones y deliberaciones en el Pleno."
     ]
   ],
   "eligen": [
@@ -34829,6 +35207,36 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title3",
       "art-132",
       "Artículo 132. Doctrina legal."
+    ],
+    [
+      "BOE-A-2010-17861",
+      "title3",
+      "art-11",
+      "Artículo 11. Instrucciones."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title29",
+      "art-359",
+      "Artículo 359."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title29",
+      "art-362",
+      "Artículo 362."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title29",
+      "art-362-ter",
+      "Artículo 362 ter."
+    ],
+    [
+      "BOE-A-2026-4518",
+      "title4",
+      "art-20",
+      "Artículo 20. Funcionamiento del Consejo."
     ]
   ],
   "eleven": [
@@ -35621,6 +36029,24 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title3",
       "art-21",
       "Artículo 21."
+    ],
+    [
+      "BOE-A-1997-5789",
+      "title3",
+      "art-9",
+      "Artículo 9. Ponencias."
+    ],
+    [
+      "BOE-A-1994-10830",
+      "title1",
+      "art-16",
+      "Artículo 16."
+    ],
+    [
+      "BOE-A-1994-10830",
+      "title4",
+      "art-116",
+      "Artículo 116."
     ]
   ],
   "elevado": [
@@ -36445,6 +36871,84 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title5",
       "art-62",
       "Artículo 62. Jefaturas de residencia adjuntas."
+    ],
+    [
+      "BOE-A-2011-4817",
+      "title2",
+      "art-5",
+      "Artículo 5. Calificación o estatuto sanitario."
+    ],
+    [
+      "BOE-A-2013-13616",
+      "title6",
+      "art-83",
+      "Artículo 83. Tasas en materia de telecomunicaciones."
+    ],
+    [
+      "BOE-A-2011-20638",
+      "title4",
+      "art-9",
+      "Artículo 9. Tasas en materia de telecomunicaciones."
+    ],
+    [
+      "BOE-A-2009-20765",
+      "title6",
+      "art-83",
+      "Artículo 83. Tasa de aproximación."
+    ],
+    [
+      "BOE-A-2009-20765",
+      "title6",
+      "art-86",
+      "Artículo 86. Cuantificación de la tasa por reserva del "
+    ],
+    [
+      "BOE-A-1964-7544",
+      "title6",
+      "articulo-treinta-y-ocho-bis-gestion-de-los-residuos-radioact",
+      "Artículo treinta y ocho bis. Gestión de los Residuos Ra"
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title9",
+      "art-142-bis",
+      "Artículo 142 bis."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title11",
+      "art-152-bis",
+      "Artículo 152 bis."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title22",
+      "art-250",
+      "Artículo 250."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title22",
+      "art-264",
+      "Artículo 264."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title22",
+      "art-286-quater",
+      "Artículo 286 quater."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title33",
+      "art-510",
+      "Artículo 510."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title34",
+      "art-570-bis",
+      "Artículo 570 bis"
     ]
   ],
   "elegirse": [
@@ -37033,6 +37537,18 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title11",
       "art-55",
       "Artículo 55. Servicios especiales."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title4",
+      "art-41",
+      "Artículo 41."
+    ],
+    [
+      "BOE-A-2023-17169",
+      "title1",
+      "art-5",
+      "Artículo 5. El Pleno."
     ]
   ],
   "elaborarlo": [
@@ -37047,6 +37563,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title3",
       "art-18",
       "Artículo 18. Información a partícipes y accionistas, al"
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title29",
+      "art-362",
+      "Artículo 362."
     ]
   ],
   "eliminadas": [
@@ -38941,6 +39463,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title2",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2012-14696",
+      "title3",
+      "art-20",
+      "Artículo 20. Formas de conservación de las facturas y o"
     ]
   ],
   "eludan": [
@@ -39155,6 +39683,42 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title10",
       "art-80",
       "Artículo 80."
+    ],
+    [
+      "BOE-A-1964-7544",
+      "title2",
+      "articulo-diez",
+      "Artículo diez."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title11",
+      "art-156-bis",
+      "Artículo 156 bis."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title16",
+      "art-177-bis",
+      "Artículo 177 bis."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title26",
+      "art-318-bis",
+      "Artículo 318 bis."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title33",
+      "art-510",
+      "Artículo 510."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title34",
+      "art-578",
+      "Artículo 578."
     ]
   ],
   "elegidas": [
@@ -39385,6 +39949,30 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title3",
       "art-12",
       "Artículo 12. Formalidades en la solicitud de inscripcio"
+    ],
+    [
+      "BOE-A-2026-7442",
+      "title4",
+      "art-9",
+      "Artículo 9. Personas Académicas Supernumerarias."
+    ],
+    [
+      "BOE-A-2026-7442",
+      "title5",
+      "art-19",
+      "Artículo 19. Derechos de las personas Académicas de Núm"
+    ],
+    [
+      "BOE-A-2026-7442",
+      "title5",
+      "art-20",
+      "Artículo 20. Elección de personas Académicas de Honor."
+    ],
+    [
+      "BOE-A-2026-7442",
+      "title5",
+      "art-22",
+      "Artículo 22. Requisitos y elección de personas Académic"
     ]
   ],
   "elevados": [
@@ -39827,6 +40415,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title6",
       "art-83",
       "Artículo 83. Cese en los destinos."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title21",
+      "art-501",
+      "Artículo 501."
     ]
   ],
   "electas": [
@@ -39883,6 +40477,24 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title1",
       "art-9",
       "Artículo 9. Convocatoria para la selección de las vocal"
+    ],
+    [
+      "BOE-A-2026-7442",
+      "title4",
+      "art-9",
+      "Artículo 9. Personas Académicas Supernumerarias."
+    ],
+    [
+      "BOE-A-2026-7442",
+      "title5",
+      "art-14",
+      "Artículo 14. Provisión de vacantes de persona Académica"
+    ],
+    [
+      "BOE-A-2026-7442",
+      "title5",
+      "art-18",
+      "Artículo 18. Baja de personas Académicas de Número o El"
     ]
   ],
   "electo": [
@@ -40017,6 +40629,18 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title3",
       "art-12",
       "Artículo 12. Elección de los representantes de los prof"
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title33",
+      "art-752",
+      "Artículo 752."
+    ],
+    [
+      "BOE-A-1994-10830",
+      "title1",
+      "art-12",
+      "Artículo 12."
     ]
   ],
   "eliminatorias": [
@@ -42191,6 +42815,18 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title2",
       "art-8",
       "Artículo 8. Condicionantes para la utilización de códig"
+    ],
+    [
+      "BOE-A-2020-2110",
+      "title2",
+      "art-9",
+      "Artículo 9. Gestión de estiércoles en la explotación."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title27",
+      "art-326",
+      "Artículo 326."
     ]
   ],
   "eliminando": [
@@ -42301,6 +42937,18 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title5",
       "art-26",
       "Artículo 26. Garantías de transparencia y conflicto de "
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title22",
+      "art-264-bis",
+      "Artículo 264 bis."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title22",
+      "art-270",
+      "Artículo 270."
     ]
   ],
   "elegibilidad": [
@@ -42597,6 +43245,18 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title2",
       "art-27",
       "Artículo 27. Pago de impuestos en intervenciones de coo"
+    ],
+    [
+      "BOE-A-2020-5899",
+      "title1",
+      "articulo-cuarto-modificacion-del-real-decreto-1363-2018-de-2",
+      "Artículo cuarto. Modificación del Real Decreto 1363/201"
+    ],
+    [
+      "BOE-A-1994-10830",
+      "title1",
+      "art-18",
+      "Artículo 18."
     ]
   ],
   "elusion": [
@@ -42695,6 +43355,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title1",
       "articulo-quinto-modificacion-de-la-ley-58-2003-de-17-de-dici",
       "Artículo quinto. Modificación de la Ley 58/2003, de 17 "
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title22",
+      "art-270",
+      "Artículo 270."
     ]
   ],
   "elevadas": [
@@ -43049,6 +43715,24 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title5",
       "art-354",
       "Artículo 354. Oposición de la sociedad al nombramiento "
+    ],
+    [
+      "BOE-A-2013-13616",
+      "title7",
+      "art-127",
+      "Artículo 127. Fondos de Compensación Interterritorial."
+    ],
+    [
+      "BOE-A-2009-20765",
+      "title7",
+      "art-125",
+      "Artículo 125. Fondos de Compensación Interterritorial."
+    ],
+    [
+      "BOE-A-2008-20744",
+      "title7",
+      "art-117",
+      "Artículo 117. Fondos de Compensación Interterritorial."
     ]
   ],
   "elcano": [
@@ -43705,6 +44389,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title4",
       "art-35",
       "Artículo 35."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title22",
+      "art-234",
+      "Artículo 234."
     ]
   ],
   "elor": [
@@ -43759,6 +44449,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title2",
       "art-65",
       "Artículo 65. Instalación de fábricas."
+    ],
+    [
+      "BOE-A-2008-20744",
+      "title6",
+      "art-78",
+      "Artículo 78. Modificación de la Tasa por autorización y"
     ]
   ],
   "elemental": [
@@ -44061,6 +44757,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title1",
       "art-3",
       "Artículo 3. Requisitos de las setas comercializadas."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title29",
+      "art-345",
+      "Artículo 345."
     ]
   ],
   "electrodomesticos": [
@@ -44209,6 +44911,60 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title4",
       "art-35",
       "Artículo 35. Procedimiento de concesión de las ayudas."
+    ],
+    [
+      "BOE-A-2013-13616",
+      "title6",
+      "art-64",
+      "Artículo 64. Gravamen complementario a la cuota íntegra"
+    ],
+    [
+      "BOE-A-2013-13616",
+      "title6",
+      "art-71",
+      "Artículo 71. Tipo de gravamen del Impuesto."
+    ],
+    [
+      "BOE-A-2013-13616",
+      "title6",
+      "art-82",
+      "Artículo 82. Tasas."
+    ],
+    [
+      "BOE-A-2009-20765",
+      "title6",
+      "art-81",
+      "Artículo 81. Tasas."
+    ],
+    [
+      "BOE-A-2008-20744",
+      "title6",
+      "art-74",
+      "Artículo 74. Tasas."
+    ],
+    [
+      "BOE-A-2008-20744",
+      "title6",
+      "art-80",
+      "Artículo 80. Tasa de aproximación."
+    ],
+    [
+      "BOE-A-2008-20744",
+      "title6",
+      "art-81",
+      "Artículo 81. Tasa de aterrizaje."
+    ],
+    [
+      "BOE-A-2008-20744",
+      "title6",
+      "art-82",
+      "Artículo 82. Tasa por prestación de servicios y utiliza"
+    ],
+    [
+      "BOE-A-2008-20744",
+      "title6",
+      "art-83",
+      "Artículo 83. Tasa de seguridad aeroportuaria."
     ]
   ],
   "electromagneticas": [
@@ -44307,6 +45063,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title2",
       "art-8",
       "Artículo 8. Libre circulación de equipos radioeléctrico"
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title19",
+      "art-197-bis",
+      "Artículo 197 bis."
     ]
   ],
   "elaboradores": [
@@ -44363,6 +45125,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title4",
       "art-30-bis",
       "Artículo 30 bis. Modalidades de clasificación de varied"
+    ],
+    [
+      "BOE-A-2012-14696",
+      "title3",
+      "art-4",
+      "Artículo 4. Facturas simplificadas."
     ]
   ],
   "elprimer": [
@@ -44529,6 +45297,36 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title17",
       "art-139",
       "Artículo 139. Cese de la actividad ilícita."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title3",
+      "art-31-bis",
+      "Artículo 31 bis."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title21",
+      "art-221",
+      "Artículo 221."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title24",
+      "art-305",
+      "Artículo 305."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title24",
+      "art-306",
+      "Artículo 306."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title24",
+      "art-307",
+      "Artículo 307."
     ]
   ],
   "elite": [
@@ -45171,6 +45969,24 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title3",
       "art-21",
       "Artículo 21. Elección de la Presidencia: votación, escr"
+    ],
+    [
+      "BOE-A-2026-7442",
+      "title5",
+      "art-15",
+      "Artículo 15. Toma de posesión y discurso de ingreso."
+    ],
+    [
+      "BOE-A-2026-7442",
+      "title5",
+      "art-16",
+      "Artículo 16. Contestación al discurso de ingreso."
+    ],
+    [
+      "BOE-A-2026-7442",
+      "title5",
+      "art-18",
+      "Artículo 18. Baja de personas Académicas de Número o El"
     ]
   ],
   "elche": [
@@ -45371,6 +46187,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title3",
       "art-17",
       "Artículo 17. Electorado."
+    ],
+    [
+      "BOE-A-1994-10830",
+      "title2",
+      "art-32",
+      "Artículo 32."
     ]
   ],
   "elimina": [
@@ -45713,6 +46535,18 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title1",
       "art-6",
       "Artículo 6. Requisitos que han de reunir las personas b"
+    ],
+    [
+      "BOE-A-2013-13616",
+      "title6",
+      "art-64",
+      "Artículo 64. Gravamen complementario a la cuota íntegra"
+    ],
+    [
+      "BOE-A-2013-13616",
+      "title6",
+      "art-71",
+      "Artículo 71. Tipo de gravamen del Impuesto."
     ]
   ],
   "elevador": [
@@ -45973,6 +46807,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title8",
       "art-111",
       "Artículo 111. Efectos del recurso contra la sentencia d"
+    ],
+    [
+      "BOE-A-1994-10830",
+      "title4",
+      "art-121",
+      "Artículo 121."
     ]
   ],
   "eludida": [
@@ -46005,6 +46845,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title3",
       "art-43",
       "Artículo 43."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title20",
+      "art-359",
+      "Artículo 359."
     ]
   ],
   "eligieron": [
@@ -46109,6 +46955,46 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title1",
       "articulo-primero-modificacion-del-reglamento-electrotecnico-",
       "Artículo primero. Modificación del Reglamento electroté"
+    ]
+  ],
+  "elaboro": [
+    [
+      "BOE-A-1997-5789",
+      "title4",
+      "art-12",
+      "Artículo 12. Tramitación de Reglamentos."
+    ]
+  ],
+  "eludido": [
+    [
+      "BOE-A-1995-25444",
+      "title4",
+      "art-90",
+      "Artículo 90."
+    ]
+  ],
+  "elimino": [
+    [
+      "BOE-A-1995-25444",
+      "title8",
+      "art-132",
+      "Artículo 132."
+    ]
+  ],
+  "eligiese": [
+    [
+      "BOE-A-1882-6036",
+      "title20",
+      "art-333",
+      "Artículo 333."
+    ]
+  ],
+  "eludieren": [
+    [
+      "BOE-A-1882-6036",
+      "title20",
+      "art-346",
+      "Artículo 346."
     ]
   ]
 };

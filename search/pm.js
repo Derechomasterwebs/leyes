@@ -91,6 +91,18 @@ window.BOE_SEARCH_SHARDS["pm"] = {
       "title7",
       "art-119",
       "Artículo 119. Subvenciones a las Entidades locales por "
+    ],
+    [
+      "BOE-A-2013-13616",
+      "title6",
+      "art-86",
+      "Artículo 86. Prestaciones Patrimoniales de carácter púb"
+    ],
+    [
+      "BOE-A-2013-13616",
+      "title7",
+      "art-117",
+      "Artículo 117. Subvenciones a las Entidades locales por "
     ]
   ],
   "pmt": [

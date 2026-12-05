@@ -6785,6 +6785,18 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title5",
       "art-42",
       "Artículo 42. Planes de estudios y programas formativos."
+    ],
+    [
+      "BOE-A-2020-17274",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios generales."
+    ],
+    [
+      "BOE-A-2020-11417",
+      "title3",
+      "art-12",
+      "Artículo 12. Medidas para las enseñanzas artísticas sup"
     ]
   ],
   "ecologia": [
@@ -6817,6 +6829,12 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title2",
       "art-4-bis",
       "Artículo 4 bis. Requisitos para el ejercicio de la acti"
+    ],
+    [
+      "BOE-A-2026-5877",
+      "title1",
+      "art-11",
+      "Artículo 11. Investigación y restauración."
     ]
   ],
   "ecosistemas": [
@@ -7557,6 +7575,24 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title2",
       "art-6",
       "Artículo 6. Ámbitos de actuación del voluntariado."
+    ],
+    [
+      "BOE-A-2026-5877",
+      "title1",
+      "art-4",
+      "Artículo 4. Protección general."
+    ],
+    [
+      "BOE-A-2026-5877",
+      "title1",
+      "art-6",
+      "Artículo 6. Autorización para la instalación de sistema"
+    ],
+    [
+      "BOE-A-2006-13555",
+      "title4",
+      "art-44",
+      "Artículo 44. Definiciones."
     ]
   ],
   "economias": [
@@ -7863,6 +7899,24 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title3",
       "art-46",
       "Artículo 46. Etiquetas."
+    ],
+    [
+      "BOE-A-2011-4038",
+      "title1",
+      "art-10",
+      "Artículo 10. Presunción de conformidad y normas armoniz"
+    ],
+    [
+      "BOE-A-2006-13555",
+      "title6",
+      "art-61",
+      "Artículo 61. Infracciones graves."
+    ],
+    [
+      "BOE-A-2006-13555",
+      "title6",
+      "art-62",
+      "Artículo 62. Infracciones muy graves."
     ]
   ],
   "ecologicos": [
@@ -8633,6 +8687,12 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title4",
       "art-66",
       "Artículo 66. Criterios de adjudicación del contrato."
+    ],
+    [
+      "BOE-A-2026-5877",
+      "title1",
+      "art-9",
+      "Artículo 9. Difusión y sensibilización."
     ]
   ],
   "economatos": [
@@ -9315,6 +9375,60 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title1",
       "art-99",
       "Artículo 99. Objeto y ámbito."
+    ],
+    [
+      "BOE-A-2011-4038",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2011-4038",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2011-4038",
+      "title1",
+      "art-7",
+      "Artículo 7. Libre circulación."
+    ],
+    [
+      "BOE-A-2011-4038",
+      "title1",
+      "art-9",
+      "Artículo 9. Evaluación de la conformidad."
+    ],
+    [
+      "BOE-A-2011-4038",
+      "title1",
+      "art-10",
+      "Artículo 10. Presunción de conformidad y normas armoniz"
+    ],
+    [
+      "BOE-A-2011-4038",
+      "title1",
+      "art-14",
+      "Artículo 14. Información al consumidor."
+    ],
+    [
+      "BOE-A-2011-4038",
+      "title1",
+      "art-15",
+      "Artículo 15. Medidas de ejecución."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title27",
+      "art-319",
+      "Artículo 319."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title27",
+      "art-339",
+      "Artículo 339."
     ]
   ],
   "economizando": [
@@ -9391,6 +9505,18 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title1",
       "articulo-primero",
       "Artículo primero."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title16",
+      "art-263",
+      "Artículo 263."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title20",
+      "art-417",
+      "Artículo 417."
     ]
   ],
   "economato": [
@@ -9475,6 +9601,12 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title3",
       "art-23",
       "Artículo 23. Alcance de la contribución financiera de l"
+    ],
+    [
+      "BOE-A-2011-4038",
+      "title1",
+      "art-9",
+      "Artículo 9. Evaluación de la conformidad."
     ]
   ],
   "eci": [
@@ -9527,6 +9659,12 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title2",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2006-13555",
+      "title2",
+      "art-19",
+      "Artículo 19. Examen técnico."
     ]
   ],
   "ecotipos": [
@@ -9541,6 +9679,12 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title5",
       "art-36",
       "Artículo 36. Ensayos de variedades de conservación."
+    ],
+    [
+      "BOE-A-2006-13555",
+      "title1",
+      "art-3",
+      "Artículo 3. Concepto de semillas, plantas de vivero y v"
     ]
   ],
   "economistas": [
@@ -9617,6 +9761,18 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title4",
       "art-20",
       "Artículo 20. Criterios básicos de utilización del suelo"
+    ],
+    [
+      "BOE-A-2026-5877",
+      "title1",
+      "art-4",
+      "Artículo 4. Protección general."
+    ],
+    [
+      "BOE-A-2026-5877",
+      "title1",
+      "art-9",
+      "Artículo 9. Difusión y sensibilización."
     ]
   ],
   "ecoinnovacion": [
@@ -10225,6 +10381,12 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title1",
       "art-16",
       "Artículo 16. Grupos de trabajo."
+    ],
+    [
+      "BOE-A-2026-5877",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto, finalidad y ámbito de aplicación."
     ]
   ],
   "ecr": [
@@ -10835,6 +10997,24 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title7",
       "art-100",
       "Artículo 100. Cesión de rendimientos recaudatorios del "
+    ],
+    [
+      "BOE-A-2013-13616",
+      "title7",
+      "art-98",
+      "Artículo 98. Cesión de rendimientos recaudatorios del I"
+    ],
+    [
+      "BOE-A-2009-20765",
+      "title7",
+      "art-92",
+      "Artículo 92. Cesión de rendimientos recaudatorios del I"
+    ],
+    [
+      "BOE-A-2008-20744",
+      "title7",
+      "art-85",
+      "Artículo 85. Cesión de rendimientos recaudatorios del I"
     ]
   ],
   "ecivam": [
@@ -10855,6 +11035,24 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title7",
       "art-101",
       "Artículo 101. Cesión de la recaudación líquida del Impu"
+    ],
+    [
+      "BOE-A-2013-13616",
+      "title7",
+      "art-99",
+      "Artículo 99. Cesión de la recaudación líquida del Impue"
+    ],
+    [
+      "BOE-A-2009-20765",
+      "title7",
+      "art-93",
+      "Artículo 93. Cesión de la recaudación líquida del Impue"
+    ],
+    [
+      "BOE-A-2008-20744",
+      "title7",
+      "art-86",
+      "Artículo 86. Cesión de la recaudación líquida por IVA: "
     ]
   ],
   "eciiee": [
@@ -10935,6 +11133,78 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title2",
       "art-25",
       "Artículo 25. Revisión cuatrienal del ámbito subjetivo d"
+    ],
+    [
+      "BOE-A-2013-13616",
+      "title7",
+      "art-100",
+      "Artículo 100. Cesión de la recaudación líquida por Impu"
+    ],
+    [
+      "BOE-A-2013-13616",
+      "title7",
+      "art-101",
+      "Artículo 101. Cesión de la recaudación líquida por Impu"
+    ],
+    [
+      "BOE-A-2013-13616",
+      "title7",
+      "art-108",
+      "Artículo 108. Cesión de la recaudación líquida por Impu"
+    ],
+    [
+      "BOE-A-2013-13616",
+      "title7",
+      "art-109",
+      "Artículo 109. Cesión de la recaudación líquida por Impu"
+    ],
+    [
+      "BOE-A-2009-20765",
+      "title7",
+      "art-94",
+      "Artículo 94. Cesión de la recaudación líquida por Impue"
+    ],
+    [
+      "BOE-A-2009-20765",
+      "title7",
+      "art-95",
+      "Artículo 95. Cesión de la recaudación líquida por Impue"
+    ],
+    [
+      "BOE-A-2009-20765",
+      "title7",
+      "art-102",
+      "Artículo 102. Cesión de la recaudación líquida por Impu"
+    ],
+    [
+      "BOE-A-2009-20765",
+      "title7",
+      "art-103",
+      "Artículo 103. Cesión de la recaudación líquida por Impu"
+    ],
+    [
+      "BOE-A-2008-20744",
+      "title7",
+      "art-87",
+      "Artículo 87. Cesión de la recaudación líquida por Impue"
+    ],
+    [
+      "BOE-A-2008-20744",
+      "title7",
+      "art-88",
+      "Artículo 88. Cesión de la recaudación líquida por Impue"
+    ],
+    [
+      "BOE-A-2008-20744",
+      "title7",
+      "art-95",
+      "Artículo 95. Cesión de la recaudación líquida por Impue"
+    ],
+    [
+      "BOE-A-2008-20744",
+      "title7",
+      "art-96",
+      "Artículo 96. Cesión de la recaudación líquida por Impue"
     ]
   ],
   "ecirpfp": [
@@ -10955,6 +11225,24 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title7",
       "art-108",
       "Artículo 108. Cesión de rendimientos recaudatorios del "
+    ],
+    [
+      "BOE-A-2013-13616",
+      "title7",
+      "art-106",
+      "Artículo 106. Cesión de rendimientos recaudatorios del "
+    ],
+    [
+      "BOE-A-2009-20765",
+      "title7",
+      "art-100",
+      "Artículo 100. Cesión de rendimientos recaudatorios del "
+    ],
+    [
+      "BOE-A-2008-20744",
+      "title7",
+      "art-93",
+      "Artículo 93. Cesión de rendimientos recaudatorios del I"
     ]
   ],
   "ecivap": [
@@ -10975,6 +11263,24 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title7",
       "art-109",
       "Artículo 109. Cesión de la recaudación líquida del Impu"
+    ],
+    [
+      "BOE-A-2013-13616",
+      "title7",
+      "art-107",
+      "Artículo 107. Cesión de la recaudación líquida del Impu"
+    ],
+    [
+      "BOE-A-2009-20765",
+      "title7",
+      "art-101",
+      "Artículo 101. Cesión de la recaudación líquida del Impu"
+    ],
+    [
+      "BOE-A-2008-20744",
+      "title7",
+      "art-94",
+      "Artículo 94. Cesión de la recaudación líquida por IVA: "
     ]
   ],
   "ecd": [
@@ -11063,6 +11369,12 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title6",
       "art-131",
       "Artículo 131. Caza, pesca, actividades marítimas y orde"
+    ],
+    [
+      "BOE-A-2026-5877",
+      "title1",
+      "art-4",
+      "Artículo 4. Protección general."
     ]
   ],
   "ecosocial": [

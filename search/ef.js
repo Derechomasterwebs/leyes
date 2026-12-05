@@ -5345,6 +5345,24 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title1",
       "articulo-duodecimo-modificacion-del-reglamento-de-seguridad-",
       "Artículo duodécimo. Modificación del Reglamento de segu"
+    ],
+    [
+      "BOE-A-2013-13616",
+      "title6",
+      "art-83",
+      "Artículo 83. Tasas en materia de telecomunicaciones."
+    ],
+    [
+      "BOE-A-2011-20638",
+      "title4",
+      "art-9",
+      "Artículo 9. Tasas en materia de telecomunicaciones."
+    ],
+    [
+      "BOE-A-2012-14696",
+      "title3",
+      "art-2-2",
+      "Artículo 2. Obligación de expedir factura."
     ]
   ],
   "eficiente": [
@@ -11901,6 +11919,18 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title1",
       "articulo-noveno-modificacion-de-la-instruccion-tecnica-compl",
       "Artículo noveno. Modificación de la Instrucción Técnica"
+    ],
+    [
+      "BOE-A-2009-20765",
+      "title7",
+      "art-124",
+      "Artículo 124. Transferencias a Comunidades Autónomas co"
+    ],
+    [
+      "BOE-A-2008-20744",
+      "title7",
+      "art-116",
+      "Artículo 116. Transferencias a Comunidades Autónomas co"
     ]
   ],
   "efectuara": [
@@ -15467,6 +15497,36 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title2",
       "art-6",
       "Artículo 6. Consejo sobre la Calidad de la Arquitectura"
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title3",
+      "art-31-quater",
+      "Artículo 31 quater."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title22",
+      "art-270",
+      "Artículo 270."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title35",
+      "art-582",
+      "Artículo 582."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title35",
+      "art-583",
+      "Artículo 583."
+    ],
+    [
+      "BOE-A-2006-13555",
+      "title5",
+      "art-56",
+      "Artículo 56. Gestión y recaudación."
     ]
   ],
   "efectuada": [
@@ -17405,6 +17465,12 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title10",
       "art-80",
       "Artículo 80."
+    ],
+    [
+      "BOE-A-1999-10035",
+      "title2",
+      "art-11",
+      "Artículo 11. Tasa por estudios, informes o inspecciones"
     ]
   ],
   "efectue": [
@@ -18453,6 +18519,18 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title8",
       "art-163",
       "Artículo 163."
+    ],
+    [
+      "BOE-A-2009-18004",
+      "title1",
+      "art-4",
+      "Artículo 4. Sujetos."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title20",
+      "art-357",
+      "Artículo 357."
     ]
   ],
   "efectuadas": [
@@ -22703,6 +22781,30 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title4",
       "art-35",
       "Artículo 35."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title3",
+      "art-31-bis",
+      "Artículo 31 bis."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title31",
+      "art-434",
+      "Artículo 434."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title34",
+      "art-579-bis",
+      "Artículo 579 bis."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title36",
+      "art-613",
+      "Artículo 613."
     ]
   ],
   "eficientes": [
@@ -23673,6 +23775,36 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title2",
       "art-3",
       "Artículo 3. Obligación de etiquetar."
+    ],
+    [
+      "BOE-A-2009-18004",
+      "title9",
+      "art-79",
+      "Artículo 79. Plazos generales."
+    ],
+    [
+      "BOE-A-2013-13616",
+      "title7",
+      "art-123",
+      "Artículo 123. Retenciones a practicar a las Entidades l"
+    ],
+    [
+      "BOE-A-2009-20765",
+      "title7",
+      "art-117",
+      "Artículo 117. Retenciones a practicar a las Entidades l"
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title20",
+      "art-367-ter",
+      "Artículo 367 ter."
+    ],
+    [
+      "BOE-A-2008-20744",
+      "title7",
+      "art-110",
+      "Artículo 110. Retenciones a practicar a las Entidades l"
     ]
   ],
   "efluente": [
@@ -23875,6 +24007,12 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title5",
       "art-260",
       "Artículo 260. Limitaciones a las actuaciones industrial"
+    ],
+    [
+      "BOE-A-1964-7544",
+      "title14",
+      "articulo-ochenta-y-seis-infracciones",
+      "Artículo ochenta y seis. Infracciones."
     ]
   ],
   "efectuarle": [
@@ -24127,6 +24265,24 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title7",
       "art-106",
       "Artículo 106. Participación de los municipios en los tr"
+    ],
+    [
+      "BOE-A-2013-13616",
+      "title7",
+      "art-104",
+      "Artículo 104. Participación de los municipios en los tr"
+    ],
+    [
+      "BOE-A-2009-20765",
+      "title7",
+      "art-98",
+      "Artículo 98. Participación de los municipios en los tri"
+    ],
+    [
+      "BOE-A-2008-20744",
+      "title7",
+      "art-91",
+      "Artículo 91. Participación de los municipios en los tri"
     ]
   ],
   "efp": [

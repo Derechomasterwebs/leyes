@@ -295,6 +295,24 @@ window.BOE_SEARCH_SHARDS["fc"] = {
       "title2",
       "art-13",
       "Artículo 13. Módulo económico de distribución de fondos"
+    ],
+    [
+      "BOE-A-2013-13616",
+      "title2",
+      "art-15",
+      "Artículo 15. Módulo económico de distribución de fondos"
+    ],
+    [
+      "BOE-A-2009-20765",
+      "title2",
+      "art-17",
+      "Artículo 17. Módulo económico de distribución de fondos"
+    ],
+    [
+      "BOE-A-2008-20744",
+      "title2",
+      "art-17",
+      "Artículo 17. Módulo económico de distribución de fondos"
     ]
   ],
   "fcas": [
@@ -327,6 +345,12 @@ window.BOE_SEARCH_SHARDS["fc"] = {
       "title8",
       "art-50",
       "Artículo 50. Contratación."
+    ],
+    [
+      "BOE-A-2013-13616",
+      "title5",
+      "art-58",
+      "Artículo 58. Fondo de Cooperación para Agua y Saneamien"
     ]
   ],
   "fcv": [

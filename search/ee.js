@@ -336,5 +336,13 @@ window.BOE_SEARCH_SHARDS["ee"] = {
       "art-11",
       "Artículo 11. Toma de muestras y métodos de diagnóstico."
     ]
+  ],
+  "eeste": [
+    [
+      "BOE-A-2009-20765",
+      "title7",
+      "art-117",
+      "Artículo 117. Retenciones a practicar a las Entidades l"
+    ]
   ]
 };

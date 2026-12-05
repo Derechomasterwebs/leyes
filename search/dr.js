@@ -85,6 +85,12 @@ window.BOE_SEARCH_SHARDS["dr"] = {
       "title8",
       "art-73-bis",
       "Artículo 73 bis. Requisitos y límites."
+    ],
+    [
+      "BOE-A-2026-5877",
+      "title1",
+      "art-4",
+      "Artículo 4. Protección general."
     ]
   ],
   "drogas": [
@@ -471,6 +477,144 @@ window.BOE_SEARCH_SHARDS["dr"] = {
       "title6",
       "art-30",
       "Artículo 30. Cumplimiento de los requisitos y méritos d"
+    ],
+    [
+      "BOE-A-2013-13616",
+      "title1",
+      "art-9",
+      "Artículo 9. Créditos vinculantes."
+    ],
+    [
+      "BOE-A-2013-13616",
+      "title1",
+      "art-10",
+      "Artículo 10. Competencias específicas en materia de mod"
+    ],
+    [
+      "BOE-A-2009-20765",
+      "title1",
+      "art-10",
+      "Artículo 10. Créditos vinculantes."
+    ],
+    [
+      "BOE-A-2009-20765",
+      "title1",
+      "art-11",
+      "Artículo 11. Competencias específicas en materia de mod"
+    ],
+    [
+      "BOE-A-2009-20765",
+      "title3",
+      "art-32",
+      "Artículo 32. Retribuciones de los miembros de las Carre"
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title2",
+      "art-20",
+      "Artículo 20."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title4",
+      "art-83",
+      "Artículo 83."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title17",
+      "art-180",
+      "Artículo 180."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title17",
+      "art-181",
+      "Artículo 181."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title22",
+      "art-301",
+      "Artículo 301."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title29",
+      "art-368",
+      "Artículo 368."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title29",
+      "art-371",
+      "Artículo 371."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title29",
+      "art-374",
+      "Artículo 374."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title29",
+      "art-376",
+      "Artículo 376."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title29",
+      "art-379",
+      "Artículo 379."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title29",
+      "art-383",
+      "Artículo 383."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title16",
+      "art-263-bis",
+      "Artículo 263 bis."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title20",
+      "art-367-ter",
+      "Artículo 367 ter."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title20",
+      "art-367-quinquies",
+      "Artículo 367 quinquies."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title42",
+      "art-796",
+      "Artículo 796."
+    ],
+    [
+      "BOE-A-2007-21492",
+      "title1",
+      "art-2",
+      "Artículo 2. Personas trabajadoras en inserción."
+    ],
+    [
+      "BOE-A-2008-20744",
+      "title1",
+      "art-9",
+      "Artículo 9. Créditos vinculantes."
+    ],
+    [
+      "BOE-A-2008-20744",
+      "title1",
+      "art-10",
+      "Artículo 10. Competencias específicas en materia de mod"
     ]
   ],
   "dramaticos": [
@@ -843,6 +987,12 @@ window.BOE_SEARCH_SHARDS["dr"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2026-5877",
+      "title1",
+      "art-4",
+      "Artículo 4. Protección general."
     ]
   ],
   "dramaticas": [
@@ -979,6 +1129,12 @@ window.BOE_SEARCH_SHARDS["dr"] = {
       "title9",
       "art-67",
       "Artículo 67. Medidas en materia de enseñanzas artística"
+    ],
+    [
+      "BOE-A-2020-11417",
+      "title3",
+      "art-12",
+      "Artículo 12. Medidas para las enseñanzas artísticas sup"
     ]
   ],
   "drenajes": [
@@ -1101,6 +1257,36 @@ window.BOE_SEARCH_SHARDS["dr"] = {
       "title7",
       "art-80",
       "Artículo 80. Obligaciones y facultades."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title29",
+      "art-368",
+      "Artículo 368."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title29",
+      "art-369-bis",
+      "Artículo 369 bis."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title29",
+      "art-370",
+      "Artículo 370."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title29",
+      "art-377",
+      "Artículo 377."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title16",
+      "art-263-bis",
+      "Artículo 263 bis."
     ]
   ],
   "drv": [
@@ -1287,6 +1473,14 @@ window.BOE_SEARCH_SHARDS["dr"] = {
       "title3",
       "art-9",
       "Artículo 9. Reducción en 2020 del rendimiento neto calc"
+    ]
+  ],
+  "drogodependiente": [
+    [
+      "BOE-A-1995-25444",
+      "title29",
+      "art-376",
+      "Artículo 376."
     ]
   ]
 };

@@ -1443,6 +1443,24 @@ window.BOE_SEARCH_SHARDS["je"] = {
       "title7",
       "art-60",
       "Artículo 60. Requisitos de los edificios objeto de las "
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title4",
+      "art-52",
+      "Artículo 52."
+    ],
+    [
+      "BOE-A-2001-16975",
+      "title1",
+      "art-5",
+      "Artículo 5. El Consejo Rector."
+    ],
+    [
+      "BOE-A-2001-16975",
+      "title1",
+      "art-13",
+      "Artículo 13. La Comisión Delegada para la Investigación"
     ]
   ],
   "jerarquica": [
@@ -1805,6 +1823,18 @@ window.BOE_SEARCH_SHARDS["je"] = {
       "title5",
       "art-16",
       "Artículo 16. Estructura básica."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title17",
+      "art-184",
+      "Artículo 184."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title31",
+      "art-428",
+      "Artículo 428."
     ]
   ],
   "jerarquicamente": [
@@ -2469,6 +2499,48 @@ window.BOE_SEARCH_SHARDS["je"] = {
       "title6",
       "art-55",
       "Artículo 55. Informes personales."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title3",
+      "art-20",
+      "Artículo 20."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title18",
+      "art-290",
+      "Artículo 290."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title20",
+      "art-417",
+      "Artículo 417."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title34",
+      "art-759",
+      "Artículo 759."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title37",
+      "art-781",
+      "Artículo 781."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title37",
+      "art-782",
+      "Artículo 782."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title37",
+      "art-800",
+      "Artículo 800."
     ]
   ],
   "jefatura": [
@@ -4521,6 +4593,12 @@ window.BOE_SEARCH_SHARDS["je"] = {
       "title10",
       "art-95",
       "Artículo 95. Faltas graves."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title3",
+      "art-20",
+      "Artículo 20."
     ]
   ],
   "jefa": [
@@ -5025,6 +5103,18 @@ window.BOE_SEARCH_SHARDS["je"] = {
       "title1",
       "articulo-octavo-tasas-de-aeropuertos-espanoles-y-navegacion-",
       "Artículo octavo. Tasas de Aeropuertos Españoles y Naveg"
+    ],
+    [
+      "BOE-A-2013-13616",
+      "title6",
+      "art-86",
+      "Artículo 86. Prestaciones Patrimoniales de carácter púb"
+    ],
+    [
+      "BOE-A-2009-20765",
+      "title6",
+      "art-83",
+      "Artículo 83. Tasa de aproximación."
     ]
   ],
   "jerarquizados": [

@@ -1919,6 +1919,18 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title2",
       "art-5",
       "Artículo 5. Director General."
+    ],
+    [
+      "BOE-A-2020-4666",
+      "title2",
+      "art-9",
+      "Artículo 9. Codificación de las máquinas agrícolas."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title22",
+      "art-270",
+      "Artículo 270."
     ]
   ],
   "clasificarse": [
@@ -2017,6 +2029,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title1",
       "articulo-primero-modificacion-del-plan-general-de-contabilid",
       "Artículo primero. Modificación del Plan General de Cont"
+    ],
+    [
+      "BOE-A-2011-4817",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "clausulas": [
@@ -5543,6 +5561,42 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title1",
       "articulo-primero-modificacion-del-reglamento-electrotecnico-",
       "Artículo primero. Modificación del Reglamento electroté"
+    ],
+    [
+      "BOE-A-2020-2110",
+      "title1",
+      "art-3",
+      "Artículo 3. Clasificación de las explotaciones de ganad"
+    ],
+    [
+      "BOE-A-1964-7544",
+      "title14",
+      "articulo-ochenta-y-seis-infracciones",
+      "Artículo ochenta y seis. Infracciones."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title4",
+      "art-33",
+      "Artículo 33."
+    ],
+    [
+      "BOE-A-2024-13418",
+      "title1",
+      "art-4",
+      "Artículo 4. Programas formativos y unidades docentes."
+    ],
+    [
+      "BOE-A-2006-13555",
+      "title3",
+      "art-35",
+      "Artículo 35. Concepto y clasificación de los proveedore"
+    ],
+    [
+      "BOE-A-2006-13555",
+      "title5",
+      "art-54",
+      "Artículo 54. Tasa por la realización del ensayo de iden"
     ]
   ],
   "clandestino": [
@@ -9093,6 +9147,18 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title2",
       "art-6",
       "Artículo 6. Subdirecciones Generales."
+    ],
+    [
+      "BOE-A-2011-4038",
+      "title1",
+      "art-8",
+      "Artículo 8. Cláusula de salvaguardia."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title4",
+      "art-70",
+      "Artículo 70."
     ]
   ],
   "claridad": [
@@ -9905,6 +9971,54 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title3",
       "art-7",
       "Artículo 7. Información periódica."
+    ],
+    [
+      "BOE-A-1964-7544",
+      "title12",
+      "articulo-ochenta-y-dos",
+      "Artículo ochenta y dos."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title20",
+      "art-327",
+      "Artículo 327."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title32",
+      "art-693",
+      "Artículo 693."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title47",
+      "art-810",
+      "Artículo 810."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title52",
+      "art-855",
+      "Artículo 855."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title52",
+      "art-867",
+      "Artículo 867."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title52",
+      "art-874",
+      "Artículo 874."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title55",
+      "art-999",
+      "Artículo 999."
     ]
   ],
   "clinica": [
@@ -11217,6 +11331,18 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title4",
       "art-19",
       "Artículo 19. Clases y tipos de billetes de entrada."
+    ],
+    [
+      "BOE-A-2020-2110",
+      "title1",
+      "art-3",
+      "Artículo 3. Clasificación de las explotaciones de ganad"
+    ],
+    [
+      "BOE-A-1990-30735",
+      "title1",
+      "art-2",
+      "Artículo 2. Clasificación de las cooperativas."
     ]
   ],
   "clases": [
@@ -12703,6 +12829,84 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title4",
       "art-31",
       "Artículo 31. Uso de dispositivos pirotécnicos en aconte"
+    ],
+    [
+      "BOE-A-1999-10035",
+      "title2",
+      "art-14",
+      "Artículo 14. Tasa por los estudios, informes o inspecci"
+    ],
+    [
+      "BOE-A-2010-17861",
+      "title4",
+      "art-39",
+      "Artículo 39. Funciones y estructura de las Direcciones "
+    ],
+    [
+      "BOE-A-1964-7544",
+      "title5",
+      "articulo-veintiocho",
+      "Artículo veintiocho."
+    ],
+    [
+      "BOE-A-1964-7544",
+      "title6",
+      "articulo-treinta-y-ocho-bis-gestion-de-los-residuos-radioact",
+      "Artículo treinta y ocho bis. Gestión de los Residuos Ra"
+    ],
+    [
+      "BOE-A-1964-7544",
+      "title14",
+      "articulo-ochenta-y-seis-infracciones",
+      "Artículo ochenta y seis. Infracciones."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title4",
+      "art-33",
+      "Artículo 33."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title7",
+      "art-129",
+      "Artículo 129."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title17",
+      "art-194",
+      "Artículo 194."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title21",
+      "art-221",
+      "Artículo 221."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title22",
+      "art-298",
+      "Artículo 298."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title22",
+      "art-301",
+      "Artículo 301."
+    ],
+    [
+      "BOE-A-2007-19321",
+      "title3",
+      "art-17",
+      "Artículo 17. Sanciones accesorias."
+    ],
+    [
+      "BOE-A-2007-19321",
+      "title3",
+      "art-21",
+      "Artículo 21. Medidas no sancionadoras."
     ]
   ],
   "clandestinamente": [
@@ -12735,6 +12939,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title3",
       "art-64",
       "Artículo 64."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title27",
+      "art-327",
+      "Artículo 327."
     ]
   ],
   "clubes": [
@@ -14523,6 +14733,18 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title10",
       "art-88",
       "Artículo 88. Modalidades y reglas de concesión."
+    ],
+    [
+      "BOE-A-2009-20765",
+      "title5",
+      "art-60",
+      "Artículo 60. Fondo de Ayuda al Desarrollo."
+    ],
+    [
+      "BOE-A-2008-20744",
+      "title5",
+      "art-61",
+      "Artículo 61. Fondo de Ayuda al Desarrollo."
     ]
   ],
   "climatica": [
@@ -15819,6 +16041,18 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title2",
       "art-3",
       "Artículo 3. Requisitos para la homologación."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title22",
+      "art-238",
+      "Artículo 238."
+    ],
+    [
+      "BOE-A-2022-15818",
+      "title3",
+      "art-8",
+      "Artículo 8. Modificación de la Ley 12/2012, de 26 de di"
     ]
   ],
   "clave": [
@@ -16743,6 +16977,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title2",
       "art-6",
       "Artículo 6. Obligaciones de los fabricantes."
+    ],
+    [
+      "BOE-A-2020-2110",
+      "title2",
+      "art-5",
+      "Artículo 5. Condiciones sobre bioseguridad, infraestruc"
     ]
   ],
   "clasificaciones": [
@@ -17057,6 +17297,36 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title8",
       "art-106",
       "Artículo 106. Recursos."
+    ],
+    [
+      "BOE-A-2020-8296",
+      "title1",
+      "art-4",
+      "Artículo 4. Beneficiarios."
+    ],
+    [
+      "BOE-A-2013-13616",
+      "title6",
+      "art-83",
+      "Artículo 83. Tasas en materia de telecomunicaciones."
+    ],
+    [
+      "BOE-A-2011-20638",
+      "title4",
+      "art-9",
+      "Artículo 9. Tasas en materia de telecomunicaciones."
+    ],
+    [
+      "BOE-A-2009-20765",
+      "title6",
+      "art-86",
+      "Artículo 86. Cuantificación de la tasa por reserva del "
+    ],
+    [
+      "BOE-A-2008-20744",
+      "title6",
+      "art-77",
+      "Artículo 77. Cuantificación de la tasa por reserva del "
     ]
   ],
   "clemencia": [
@@ -17523,6 +17793,30 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title4",
       "art-49",
       "Artículo 49. Justificación de proyectos con varias admi"
+    ],
+    [
+      "BOE-A-2013-13616",
+      "title3",
+      "art-28",
+      "Artículo 28. Retribuciones del personal del Cuerpo Naci"
+    ],
+    [
+      "BOE-A-2009-20765",
+      "title3",
+      "art-31",
+      "Artículo 31. Retribuciones del personal del Cuerpo Naci"
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title35",
+      "art-584",
+      "Artículo 584."
+    ],
+    [
+      "BOE-A-2008-20744",
+      "title3",
+      "art-31",
+      "Artículo 31. Retribuciones del personal del Cuerpo Naci"
     ]
   ],
   "clasificado": [
@@ -17981,6 +18275,90 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title1",
       "articulo-primero-modificacion-del-plan-general-de-contabilid",
       "Artículo primero. Modificación del Plan General de Cont"
+    ],
+    [
+      "BOE-A-2013-13616",
+      "title3",
+      "art-24",
+      "Artículo 24. Retribuciones de los funcionarios del Esta"
+    ],
+    [
+      "BOE-A-2013-13616",
+      "title3",
+      "art-26",
+      "Artículo 26. Retribuciones del personal de las Fuerzas "
+    ],
+    [
+      "BOE-A-2013-13616",
+      "title3",
+      "art-27",
+      "Artículo 27. Retribuciones del personal del Cuerpo de l"
+    ],
+    [
+      "BOE-A-2013-13616",
+      "title4",
+      "art-39",
+      "Artículo 39. Determinación inicial de las pensiones esp"
+    ],
+    [
+      "BOE-A-2009-20765",
+      "title3",
+      "art-22",
+      "Artículo 22. Bases y coordinación de la planificación g"
+    ],
+    [
+      "BOE-A-2009-20765",
+      "title3",
+      "art-28",
+      "Artículo 28. Retribuciones de los funcionarios del Esta"
+    ],
+    [
+      "BOE-A-2009-20765",
+      "title3",
+      "art-29",
+      "Artículo 29. Retribuciones del personal de las Fuerzas "
+    ],
+    [
+      "BOE-A-2009-20765",
+      "title3",
+      "art-30",
+      "Artículo 30. Retribuciones del personal del Cuerpo de l"
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title4",
+      "art-90",
+      "Artículo 90."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title4",
+      "art-92",
+      "Artículo 92."
+    ],
+    [
+      "BOE-A-2008-20744",
+      "title3",
+      "art-22",
+      "Artículo 22. Bases y coordinación de la planificación g"
+    ],
+    [
+      "BOE-A-2008-20744",
+      "title3",
+      "art-28",
+      "Artículo 28. Retribuciones de los funcionarios del Esta"
+    ],
+    [
+      "BOE-A-2008-20744",
+      "title3",
+      "art-29",
+      "Artículo 29. Retribuciones del personal de las Fuerzas "
+    ],
+    [
+      "BOE-A-2008-20744",
+      "title3",
+      "art-30",
+      "Artículo 30. Retribuciones del personal del Cuerpo de l"
     ]
   ],
   "clasificadoras": [
@@ -18141,6 +18519,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title1",
       "articulo-primero-modificacion-del-plan-general-de-contabilid",
       "Artículo primero. Modificación del Plan General de Cont"
+    ],
+    [
+      "BOE-A-2020-4666",
+      "title2",
+      "art-9",
+      "Artículo 9. Codificación de las máquinas agrícolas."
     ]
   ],
   "claros": [
@@ -18497,6 +18881,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title7",
       "art-42",
       "Artículo 42. Excepción a los procedimientos de evaluaci"
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title36",
+      "art-616-quater",
+      "Artículo 616 quáter."
     ]
   ],
   "claro": [
@@ -18871,6 +19261,24 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title6",
       "art-98",
       "Artículo 98."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title5",
+      "art-109",
+      "Artículo 109."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title20",
+      "art-433",
+      "Artículo 433."
+    ],
+    [
+      "BOE-A-2023-16650",
+      "title2",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "clinicos": [
@@ -20065,6 +20473,36 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title1",
       "articulo-noveno-tasas-del-ministerio-de-sanidad-y-consumo-y-",
       "Artículo noveno. Tasas del Ministerio de Sanidad y Cons"
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title10",
+      "art-144",
+      "Artículo 144."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title10",
+      "art-145",
+      "Artículo 145."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title10",
+      "art-145-bis",
+      "Artículo 145 bis."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title11",
+      "art-156-bis",
+      "Artículo 156 bis."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title12",
+      "art-157",
+      "Artículo 157."
     ]
   ],
   "cliches": [
@@ -20561,6 +20999,18 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title6",
       "art-271",
       "Artículo 271."
+    ],
+    [
+      "BOE-A-2011-4817",
+      "title3",
+      "art-8",
+      "Artículo 8. Movimiento en relación con las explotacione"
+    ],
+    [
+      "BOE-A-2011-4817",
+      "title3",
+      "art-9",
+      "Artículo 9. Movimientos desde los centros de concentrac"
     ]
   ],
   "clientelares": [
@@ -21009,6 +21459,18 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title4",
       "art-58",
       "Artículo 58. Funciones de la junta de profesores."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title33",
+      "art-510",
+      "Artículo 510."
+    ],
+    [
+      "BOE-A-2022-15818",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto de la Ley."
     ]
   ],
   "clientela": [
@@ -22877,6 +23339,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title2",
       "art-7",
       "Artículo 7. Medidas extraordinarias en materia de cotiz"
+    ],
+    [
+      "BOE-A-2008-20744",
+      "title3",
+      "art-28",
+      "Artículo 28. Retribuciones de los funcionarios del Esta"
     ]
   ],
   "climaticos": [
@@ -23165,6 +23633,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title3",
       "art-13",
       "Artículo 13. Condiciones para la autorización de los pr"
+    ],
+    [
+      "BOE-A-2006-13555",
+      "title1",
+      "art-3",
+      "Artículo 3. Concepto de semillas, plantas de vivero y v"
     ]
   ],
   "climatologicas": [
@@ -23335,6 +23809,18 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title10",
       "art-72",
       "Artículo 72. Plazo de ejecución de las actuaciones."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title29",
+      "art-353",
+      "Artículo 353."
+    ],
+    [
+      "BOE-A-2007-19321",
+      "title2",
+      "art-7-bis",
+      "Artículo 7 bis. Ferias, exposiciones y concursos, romer"
     ]
   ],
   "clarificar": [
@@ -23545,6 +24031,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title1",
       "art-3",
       "Artículo 3. Denominaciones y definiciones de los produc"
+    ],
+    [
+      "BOE-A-2010-17861",
+      "title3",
+      "art-20",
+      "Artículo 20. Comunicación de hechos relacionados con la"
     ]
   ],
   "clerigos": [
@@ -23795,6 +24287,30 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title5",
       "art-181",
       "Artículo 181."
+    ],
+    [
+      "BOE-A-2013-13616",
+      "title6",
+      "art-83",
+      "Artículo 83. Tasas en materia de telecomunicaciones."
+    ],
+    [
+      "BOE-A-2011-20638",
+      "title4",
+      "art-9",
+      "Artículo 9. Tasas en materia de telecomunicaciones."
+    ],
+    [
+      "BOE-A-2009-20765",
+      "title6",
+      "art-86",
+      "Artículo 86. Cuantificación de la tasa por reserva del "
+    ],
+    [
+      "BOE-A-2008-20744",
+      "title6",
+      "art-77",
+      "Artículo 77. Cuantificación de la tasa por reserva del "
     ]
   ],
   "cl2020m": [
@@ -24279,6 +24795,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title2",
       "art-5",
       "Artículo 5. Excepciones a la patentabilidad."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title13",
+      "art-160",
+      "Artículo 160."
     ]
   ],
   "clavijo": [
@@ -24407,6 +24929,70 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title3",
       "art-17",
       "Artículo 17. Acceso a la ayuda."
+    ]
+  ],
+  "cl2011m": [
+    [
+      "BOE-A-2013-13616",
+      "title7",
+      "art-98",
+      "Artículo 98. Cesión de rendimientos recaudatorios del I"
+    ]
+  ],
+  "cl2011p": [
+    [
+      "BOE-A-2013-13616",
+      "title7",
+      "art-106",
+      "Artículo 106. Cesión de rendimientos recaudatorios del "
+    ]
+  ],
+  "clementina": [
+    [
+      "BOE-A-2020-5899",
+      "title1",
+      "articulo-segundo-modificacion-del-real-decreto-1179-2018-de-",
+      "Artículo segundo. Modificación del Real Decreto 1179/20"
+    ]
+  ],
+  "cl2007m": [
+    [
+      "BOE-A-2009-20765",
+      "title7",
+      "art-92",
+      "Artículo 92. Cesión de rendimientos recaudatorios del I"
+    ]
+  ],
+  "cl2007p": [
+    [
+      "BOE-A-2009-20765",
+      "title7",
+      "art-100",
+      "Artículo 100. Cesión de rendimientos recaudatorios del "
+    ]
+  ],
+  "clandestinos": [
+    [
+      "BOE-A-1995-25444",
+      "title22",
+      "art-255",
+      "Artículo 255."
+    ]
+  ],
+  "cl2006m": [
+    [
+      "BOE-A-2008-20744",
+      "title7",
+      "art-85",
+      "Artículo 85. Cesión de rendimientos recaudatorios del I"
+    ]
+  ],
+  "cl2006p": [
+    [
+      "BOE-A-2008-20744",
+      "title7",
+      "art-93",
+      "Artículo 93. Cesión de rendimientos recaudatorios del I"
     ]
   ]
 };

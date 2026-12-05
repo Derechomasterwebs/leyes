@@ -4765,6 +4765,24 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title1",
       "art-10",
       "Artículo 10."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title20",
+      "art-463",
+      "Artículo 463."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title32",
+      "art-716",
+      "Artículo 716."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title52",
+      "art-850",
+      "Artículo 850."
     ]
   ],
   "ninos": [
@@ -5643,6 +5661,30 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title12",
       "art-78",
       "Artículo 78. Línea integral de subvenciones para financ"
+    ],
+    [
+      "BOE-A-2013-13616",
+      "title6",
+      "art-74",
+      "Artículo 74. Exenciones en operaciones interiores."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title21",
+      "art-221",
+      "Artículo 221."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title36",
+      "art-612",
+      "Artículo 612."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title3",
+      "art-14",
+      "Artículo 14."
     ]
   ],
   "nino": [
@@ -5831,6 +5873,18 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title21",
+      "art-220",
+      "Artículo 220."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title3",
+      "art-14",
+      "Artículo 14."
     ]
   ],
   "nivelacion": [
@@ -6389,6 +6443,36 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title6",
       "art-54",
       "Artículo 54. Procedimiento de concesión de las ayudas."
+    ],
+    [
+      "BOE-A-2020-8296",
+      "title1",
+      "art-7",
+      "Artículo 7. Convocatoria y solicitudes."
+    ],
+    [
+      "BOE-A-2009-18004",
+      "title2",
+      "art-10-bis",
+      "Artículo 10 bis. Carta de porte en los contratos celebr"
+    ],
+    [
+      "BOE-A-2020-5899",
+      "title1",
+      "articulo-cuarto-modificacion-del-real-decreto-1363-2018-de-2",
+      "Artículo cuarto. Modificación del Real Decreto 1363/201"
+    ],
+    [
+      "BOE-A-2020-2110",
+      "title3",
+      "art-16",
+      "Artículo 16. Obligaciones de los titulares de las explo"
+    ],
+    [
+      "BOE-A-2008-4730",
+      "title1",
+      "art-4",
+      "Artículo 4. Notificación de la importación."
     ]
   ],
   "nie": [
@@ -7343,6 +7427,36 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title12",
       "art-78",
       "Artículo 78. Línea integral de subvenciones para financ"
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title3",
+      "art-14",
+      "Artículo 14."
+    ],
+    [
+      "BOE-A-2001-16975",
+      "title1",
+      "art-3",
+      "Artículo 3. Funciones."
+    ],
+    [
+      "BOE-A-2023-16650",
+      "title2",
+      "art-5",
+      "Artículo 5. Principios."
+    ],
+    [
+      "BOE-A-2023-16650",
+      "title3",
+      "art-12",
+      "Artículo 12. Acceso a los bienes y servicios a disposic"
+    ],
+    [
+      "BOE-A-2023-16650",
+      "title4",
+      "art-20",
+      "Artículo 20. Acceso a los bienes y servicios a disposic"
     ]
   ],
   "nina": [
@@ -7423,6 +7537,12 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title2",
       "art-5",
       "Artículo 5. Derechos a la información y al asesoramient"
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title3",
+      "art-14",
+      "Artículo 14."
     ]
   ],
   "niegan": [
@@ -7589,6 +7709,12 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title1",
       "art-5",
       "Artículo 5. Solicitudes con una o varias propuestas de "
+    ],
+    [
+      "BOE-A-2020-2110",
+      "title2",
+      "art-7",
+      "Artículo 7. Condiciones sobre ubicación y separación sa"
     ]
   ],
   "nieve": [
@@ -7919,6 +8045,12 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title6",
       "art-198",
       "Artículo 198."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title33",
+      "art-510",
+      "Artículo 510."
     ]
   ],
   "niepi": [
@@ -8241,6 +8373,12 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2020-2110",
+      "title2",
+      "art-9",
+      "Artículo 9. Gestión de estiércoles en la explotación."
     ]
   ],
   "niif": [
@@ -8539,6 +8677,12 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title1",
       "art-54",
       "Artículo 54."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title33",
+      "art-526",
+      "Artículo 526."
     ]
   ],
   "nicho": [

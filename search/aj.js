@@ -5771,6 +5771,18 @@ window.BOE_SEARCH_SHARDS["aj"] = {
       "title4",
       "art-26",
       "Artículo 26. Régimen de tesorería y créditos."
+    ],
+    [
+      "BOE-A-2011-4038",
+      "title1",
+      "art-10",
+      "Artículo 10. Presunción de conformidad y normas armoniz"
+    ],
+    [
+      "BOE-A-2020-8296",
+      "title1",
+      "art-2",
+      "Artículo 2. Régimen jurídico aplicable."
     ]
   ],
   "ajusta": [
@@ -6235,6 +6247,18 @@ window.BOE_SEARCH_SHARDS["aj"] = {
       "title3",
       "art-5",
       "Artículo 5. Procedimiento para la tramitación de la lic"
+    ],
+    [
+      "BOE-A-2020-5899",
+      "title1",
+      "articulo-cuarto-modificacion-del-real-decreto-1363-2018-de-2",
+      "Artículo cuarto. Modificación del Real Decreto 1363/201"
+    ],
+    [
+      "BOE-A-1994-10830",
+      "title6",
+      "art-162",
+      "Artículo 162."
     ]
   ],
   "ajustes": [
@@ -8707,6 +8731,30 @@ window.BOE_SEARCH_SHARDS["aj"] = {
       "title4",
       "art-30",
       "Artículo 30."
+    ],
+    [
+      "BOE-A-2013-13616",
+      "title6",
+      "art-82",
+      "Artículo 82. Tasas."
+    ],
+    [
+      "BOE-A-2010-17861",
+      "title4",
+      "art-24",
+      "Artículo 24. Competencias del Pleno."
+    ],
+    [
+      "BOE-A-2023-16650",
+      "title2",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2008-20744",
+      "title1",
+      "art-10",
+      "Artículo 10. Competencias específicas en materia de mod"
     ]
   ],
   "ajustados": [
@@ -9425,6 +9473,30 @@ window.BOE_SEARCH_SHARDS["aj"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title37",
+      "art-800",
+      "Artículo 800."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title38",
+      "art-788",
+      "Artículo 788."
+    ],
+    [
+      "BOE-A-1994-10830",
+      "title4",
+      "art-143",
+      "Artículo 143."
+    ],
+    [
+      "BOE-A-1994-10830",
+      "title6",
+      "art-163",
+      "Artículo 163."
     ]
   ],
   "ajusten": [
@@ -11645,6 +11717,24 @@ window.BOE_SEARCH_SHARDS["aj"] = {
       "title1",
       "art-4",
       "Artículo 4. Evaluación de la discapacidad."
+    ],
+    [
+      "BOE-A-2007-21492",
+      "title1",
+      "art-3",
+      "Artículo 3. Actuaciones de las Administraciones pública"
+    ],
+    [
+      "BOE-A-1990-30735",
+      "title1",
+      "art-4",
+      "Artículo 4. Inscripción en el Censo Nacional de Entidad"
+    ],
+    [
+      "BOE-A-2008-20744",
+      "title6",
+      "art-81",
+      "Artículo 81. Tasa de aterrizaje."
     ]
   ],
   "ajeno": [
@@ -11971,6 +12061,66 @@ window.BOE_SEARCH_SHARDS["aj"] = {
       "title1",
       "art-7",
       "Artículo 7. Organización de la actividad preventiva."
+    ],
+    [
+      "BOE-A-2009-18004",
+      "title1",
+      "art-5",
+      "Artículo 5. Contratación del transporte en nombre propi"
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title2",
+      "art-20",
+      "Artículo 20."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title11",
+      "art-156-bis",
+      "Artículo 156 bis."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title18",
+      "art-195",
+      "Artículo 195."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title22",
+      "art-248",
+      "Artículo 248."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title22",
+      "art-252",
+      "Artículo 252."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title22",
+      "art-264-bis",
+      "Artículo 264 bis."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title22",
+      "art-291",
+      "Artículo 291."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title29",
+      "art-357",
+      "Artículo 357."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title32",
+      "art-450",
+      "Artículo 450."
     ]
   ],
   "ajuar": [
@@ -12039,6 +12189,12 @@ window.BOE_SEARCH_SHARDS["aj"] = {
       "title1",
       "articulo-primero",
       "Artículo primero."
+    ],
+    [
+      "BOE-A-2009-18004",
+      "title8",
+      "art-71",
+      "Artículo 71. Objeto del contrato."
     ]
   ],
   "ajustaren": [
@@ -12241,6 +12397,12 @@ window.BOE_SEARCH_SHARDS["aj"] = {
       "title3",
       "art-8",
       "Artículo 8. Renovaciones de compromiso."
+    ],
+    [
+      "BOE-A-2010-17861",
+      "title4",
+      "art-47",
+      "Artículo 47. Comisiones Asesoras Técnicas."
     ]
   ],
   "ajustarla": [

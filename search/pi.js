@@ -673,6 +673,126 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title2",
       "art-118",
       "Artículo 118. Objeto del programa."
+    ],
+    [
+      "BOE-A-2020-4666",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y fines."
+    ],
+    [
+      "BOE-A-2020-4666",
+      "title2",
+      "art-4",
+      "Artículo 4. Acreditación de la potencia."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title34",
+      "art-567",
+      "Artículo 567."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title3",
+      "art-25",
+      "Artículo 25."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title20",
+      "art-367-quater",
+      "Artículo 367 quáter."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title27",
+      "art-621-ter",
+      "Artículo 621 ter."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title28",
+      "art-622",
+      "Artículo 622."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title28",
+      "art-626",
+      "Artículo 626."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title28",
+      "art-629",
+      "Artículo 629."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title28",
+      "art-631",
+      "Artículo 631."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title28",
+      "art-634",
+      "Artículo 634."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title28",
+      "art-635",
+      "Artículo 635."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title30",
+      "art-654",
+      "Artículo 654."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title32",
+      "art-688",
+      "Artículo 688."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title32",
+      "art-726",
+      "Artículo 726."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title32",
+      "art-742",
+      "Artículo 742."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title34",
+      "art-762",
+      "Artículo 762."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title50",
+      "art-840",
+      "Artículo 840."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title50",
+      "art-844",
+      "Artículo 844."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title52",
+      "art-861-bis",
+      "Artículo 861 bis a)"
     ]
   ],
   "pieza": [
@@ -909,6 +1029,114 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title1",
       "articulo-unico-modificaciones-de-la-ley-organica-del-poder-j",
       "Artículo único. Modificaciones de la Ley Orgánica del P"
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title4",
+      "art-60",
+      "Artículo 60."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title4",
+      "art-61",
+      "Artículo 61."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title4",
+      "art-64",
+      "Artículo 64."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title4",
+      "art-75",
+      "Artículo 75."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title4",
+      "art-76",
+      "Artículo 76."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title4",
+      "art-86",
+      "Artículo 86."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title4",
+      "art-87",
+      "Artículo 87."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title4",
+      "art-88",
+      "Artículo 88."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title21",
+      "art-519",
+      "Artículo 519."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title22",
+      "art-544",
+      "Artículo 544."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title23",
+      "art-579",
+      "Artículo 579. De la correspondencia escrita o telegráfi"
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title23",
+      "art-588-bis-d",
+      "Artículo 588 bis d. Secreto."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title25",
+      "art-590",
+      "Artículo 590."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title26",
+      "art-619",
+      "Artículo 619."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title32",
+      "art-712",
+      "Artículo 712."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title34",
+      "art-763",
+      "Artículo 763."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title34",
+      "art-764",
+      "Artículo 764."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title34",
+      "art-765",
+      "Artículo 765."
     ]
   ],
   "piensos": [
@@ -1421,6 +1649,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title1",
       "art-5",
       "Artículo 5. Solicitudes con una o varias propuestas de "
+    ],
+    [
+      "BOE-A-2020-2110",
+      "title2",
+      "art-5",
+      "Artículo 5. Condiciones sobre bioseguridad, infraestruc"
     ]
   ],
   "pienso": [
@@ -1489,6 +1723,18 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title4",
       "art-17",
       "Artículo 17. Positividad."
+    ],
+    [
+      "BOE-A-2020-2110",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2020-2110",
+      "title2",
+      "art-5",
+      "Artículo 5. Condiciones sobre bioseguridad, infraestruc"
     ]
   ],
   "pierda": [
@@ -3017,6 +3263,18 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title2",
       "art-23",
       "Artículo 23."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title32",
+      "art-451",
+      "Artículo 451."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title36",
+      "art-616-ter",
+      "Artículo 616 ter"
     ]
   ],
   "pida": [
@@ -3307,6 +3565,72 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title3",
       "art-42",
       "Artículo 42."
+    ],
+    [
+      "BOE-A-2020-17274",
+      "title2",
+      "art-6",
+      "Artículo 6. Documentación para solicitar la convalidaci"
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title17",
+      "art-275",
+      "Artículo 275."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title20",
+      "art-417",
+      "Artículo 417."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title28",
+      "art-642",
+      "Artículo 642."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title30",
+      "art-655",
+      "Artículo 655."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title30",
+      "art-660",
+      "Artículo 660."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title49",
+      "art-827",
+      "Artículo 827."
+    ],
+    [
+      "BOE-A-1994-10830",
+      "title3",
+      "art-48",
+      "Artículo 48."
+    ],
+    [
+      "BOE-A-1994-10830",
+      "title4",
+      "art-116",
+      "Artículo 116."
+    ],
+    [
+      "BOE-A-1994-10830",
+      "title4",
+      "art-126-bis",
+      "Artículo 126 bis."
+    ],
+    [
+      "BOE-A-2023-16650",
+      "title2",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "pidieren": [
@@ -3345,6 +3669,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title25",
       "art-1066",
       "Artículo 1066."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title53",
+      "art-959",
+      "Artículo 959."
     ]
   ],
   "pignoraticia": [
@@ -3389,6 +3719,18 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title1",
       "articulo-once",
       "Artículo once."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title25",
+      "art-591",
+      "Artículo 591."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title25",
+      "art-594",
+      "Artículo 594."
     ]
   ],
   "piensa": [
@@ -3497,6 +3839,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title3",
       "art-5-12",
       "Artículo 5. Identificación de las masas de agua superfi"
+    ],
+    [
+      "BOE-A-2013-13616",
+      "title6",
+      "art-86",
+      "Artículo 86. Prestaciones Patrimoniales de carácter púb"
     ]
   ],
   "piscicola": [
@@ -4899,6 +5247,36 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title2",
       "art-63",
       "Artículo 63."
+    ],
+    [
+      "BOE-A-2020-5899",
+      "title1",
+      "articulo-segundo-modificacion-del-real-decreto-1179-2018-de-",
+      "Artículo segundo. Modificación del Real Decreto 1179/20"
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title7",
+      "art-156",
+      "Artículo 156."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title8",
+      "art-170",
+      "Artículo 170."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title10",
+      "art-206",
+      "Artículo 206."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title32",
+      "art-685",
+      "Artículo 685."
     ]
   ],
   "pilas": [
@@ -5113,6 +5491,18 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title5",
       "art-109",
       "Artículo 109."
+    ],
+    [
+      "BOE-A-2026-7442",
+      "title7",
+      "art-41",
+      "Artículo 41. Cargos de la Junta Directiva: Responsabili"
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title40",
+      "art-794",
+      "Artículo 794."
     ]
   ],
   "pide": [
@@ -5253,6 +5643,18 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title1",
       "articulo-primero",
       "Artículo primero."
+    ],
+    [
+      "BOE-A-1999-10035",
+      "title2",
+      "art-11",
+      "Artículo 11. Tasa por estudios, informes o inspecciones"
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title37",
+      "art-800",
+      "Artículo 800."
     ]
   ],
   "pidiera": [
@@ -5279,6 +5681,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-de-contratos-de-las-ad",
       "Artículo único. Modificación de la Ley de Contratos de "
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title39",
+      "art-790",
+      "Artículo 790."
     ]
   ],
   "pignorados": [
@@ -5571,6 +5979,42 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title28",
       "art-1393",
       "Artículo 1393."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title8",
+      "art-166",
+      "Artículo 166."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title10",
+      "art-206",
+      "Artículo 206."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title20",
+      "art-353",
+      "Artículo 353."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title20",
+      "art-396",
+      "Artículo 396."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title22",
+      "art-541",
+      "Artículo 541."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title52",
+      "art-877",
+      "Artículo 877."
     ]
   ],
   "pidiendose": [
@@ -5593,6 +6037,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title1",
       "articulo-decimoquinto-modificacion-de-la-ley-1-2000-de-7-de-",
       "Artículo decimoquinto. Modificación de la Ley 1/2000, d"
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title20",
+      "art-481",
+      "Artículo 481."
     ]
   ],
   "piso": [
@@ -5807,6 +6257,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title1",
       "art-4",
       "Artículo 4. Compromisos y obligaciones de las personas "
+    ],
+    [
+      "BOE-A-2012-14696",
+      "title3",
+      "art-8",
+      "Artículo 8. Medios de expedición de las facturas."
     ]
   ],
   "pipa": [
@@ -6543,6 +6999,36 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title4",
       "art-11",
       "Art. 11."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title4",
+      "art-94",
+      "Artículo 94."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title20",
+      "art-379",
+      "Artículo 379."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title28",
+      "art-627",
+      "Artículo 627."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title31",
+      "art-668",
+      "Artículo 668."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title31",
+      "art-669",
+      "Artículo 669."
     ]
   ],
   "pidiesen": [
@@ -6563,6 +7049,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title5",
       "art-129",
       "Artículo 129. Obligación de auxilio."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title31",
+      "art-673",
+      "Artículo 673."
     ]
   ],
   "pilotadas": [
@@ -9035,6 +9527,36 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title2",
       "art-1",
       "Artículo 1."
+    ]
+  ],
+  "pignoraticias": [
+    [
+      "BOE-A-1964-7544",
+      "title2",
+      "articulo-doce",
+      "Artículo doce."
+    ]
+  ],
+  "pignorables": [
+    [
+      "BOE-A-1964-7544",
+      "title8",
+      "articulo-cincuenta-y-seis",
+      "Artículo cincuenta y seis."
+    ]
+  ],
+  "pillaje": [
+    [
+      "BOE-A-1995-25444",
+      "title34",
+      "art-557",
+      "Artículo 557."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title36",
+      "art-613",
+      "Artículo 613."
     ]
   ]
 };

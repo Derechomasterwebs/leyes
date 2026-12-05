@@ -13,6 +13,12 @@ window.BOE_SEARCH_SHARDS["vc"] = {
       "title6",
       "art-97",
       "Artículo 97. Cánones ferroviarios."
+    ],
+    [
+      "BOE-A-2013-13616",
+      "title6",
+      "art-93",
+      "Artículo 93. Cuantía de los cánones ferroviarios."
     ]
   ],
   "vcc": [

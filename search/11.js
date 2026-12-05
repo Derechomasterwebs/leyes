@@ -56,5 +56,19 @@ window.BOE_SEARCH_SHARDS["11"] = {
       "art-3",
       "Artículo 3. Objetivos de cobertura."
     ]
+  ],
+  "11m": [
+    [
+      "BOE-A-2009-20765",
+      "title1",
+      "art-10",
+      "Artículo 10. Créditos vinculantes."
+    ],
+    [
+      "BOE-A-2008-20744",
+      "title1",
+      "art-9",
+      "Artículo 9. Créditos vinculantes."
+    ]
   ]
 };

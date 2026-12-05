@@ -3813,6 +3813,18 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title3",
       "art-7",
       "Artículo 7. Enseñanzas y plazas en los centros universi"
+    ],
+    [
+      "BOE-A-2013-11728",
+      "title1",
+      "art-8",
+      "Artículo 8. Requisitos aplicables a los sitios web de l"
+    ],
+    [
+      "BOE-A-2024-13418",
+      "title1",
+      "art-6",
+      "Artículo 6. Formación para una nueva especialización."
     ]
   ],
   "ofrecer": [
@@ -5927,6 +5939,54 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title8",
       "art-48",
       "Artículo 48. Derechos."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title11",
+      "art-156-bis",
+      "Artículo 156 bis."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title22",
+      "art-286-bis",
+      "Artículo 286 bis."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title22",
+      "art-286-ter",
+      "Artículo 286 ter."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title31",
+      "art-419",
+      "Artículo 419."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title31",
+      "art-420",
+      "Artículo 420."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title31",
+      "art-430",
+      "Artículo 430."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title36",
+      "art-776",
+      "Artículo 776."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title54",
+      "art-964",
+      "Artículo 964."
     ]
   ],
   "oficiales": [
@@ -9163,6 +9223,18 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title6",
       "art-67",
       "Artículo 67. Proyecto curricular de etapa."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title6",
+      "art-124",
+      "Artículo 124."
+    ],
+    [
+      "BOE-A-2007-22440",
+      "title1",
+      "art-3",
+      "Artículo 3. Ofertas públicas de contratación electrónic"
     ]
   ],
   "ofertados": [
@@ -9417,6 +9489,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title6",
       "art-36",
       "Artículo 36. Subasta presencial."
+    ],
+    [
+      "BOE-A-2013-11728",
+      "title1",
+      "art-9",
+      "Artículo 9. Información ofrecida en el sitio web sobre "
     ]
   ],
   "oficina": [
@@ -10873,6 +10951,24 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title1",
       "art-4",
       "Artículo 4. Principios generales."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title22",
+      "art-276",
+      "Artículo 276."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title31",
+      "art-422",
+      "Artículo 422."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title32",
+      "art-746",
+      "Artículo 746."
     ]
   ],
   "ofertan": [
@@ -11485,6 +11581,24 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title6",
       "art-36",
       "Artículo 36. Subasta presencial."
+    ],
+    [
+      "BOE-A-2013-13616",
+      "title7",
+      "art-117",
+      "Artículo 117. Subvenciones a las Entidades locales por "
+    ],
+    [
+      "BOE-A-2009-20765",
+      "title7",
+      "art-111",
+      "Artículo 111. Subvenciones a las Entidades locales por "
+    ],
+    [
+      "BOE-A-2008-20744",
+      "title7",
+      "art-104",
+      "Artículo 104. Subvenciones a las Entidades locales por "
     ]
   ],
   "ofertada": [
@@ -12307,6 +12421,18 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title5",
       "art-22",
       "Artículo 22. Obligaciones de información de los prestad"
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title29",
+      "art-362-quater",
+      "Artículo 362 quater."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title32",
+      "art-701",
+      "Artículo 701."
     ]
   ],
   "ofensas": [
@@ -12345,6 +12471,18 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title1",
       "articulo-unico-modificaciones-de-la-ley-organica-del-poder-j",
       "Artículo único. Modificaciones de la Ley Orgánica del P"
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title4",
+      "art-74",
+      "Artículo 74."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title33",
+      "art-543",
+      "Artículo 543."
     ]
   ],
   "ofrezca": [
@@ -13175,6 +13313,78 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title1",
       "articulo-quinto-modificacion-de-la-instruccion-tecnica-compl",
       "Artículo quinto. Modificación de la Instrucción técnica"
+    ],
+    [
+      "BOE-A-2013-11728",
+      "title1",
+      "art-8",
+      "Artículo 8. Requisitos aplicables a los sitios web de l"
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title22",
+      "art-273",
+      "Artículo 273."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title22",
+      "art-274",
+      "Artículo 274."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title22",
+      "art-286-bis",
+      "Artículo 286 bis."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title29",
+      "art-361",
+      "Artículo 361."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title29",
+      "art-362-bis",
+      "Artículo 362 bis."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title36",
+      "art-613",
+      "Artículo 613."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title20",
+      "art-368",
+      "Artículo 368."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title20",
+      "art-469",
+      "Artículo 469."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title32",
+      "art-743",
+      "Artículo 743."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title52",
+      "art-897",
+      "Artículo 897."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title54",
+      "art-969",
+      "Artículo 969."
     ]
   ],
   "ofrecida": [
@@ -13531,6 +13741,24 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title6",
       "art-36",
       "Artículo 36. Subasta presencial."
+    ],
+    [
+      "BOE-A-2013-11728",
+      "title1",
+      "art-9",
+      "Artículo 9. Información ofrecida en el sitio web sobre "
+    ],
+    [
+      "BOE-A-2023-16650",
+      "title3",
+      "art-15",
+      "Artículo 15. Participación política."
+    ],
+    [
+      "BOE-A-2023-16650",
+      "title4",
+      "art-23",
+      "Artículo 23. Participación política."
     ]
   ],
   "ofrecen": [
@@ -13971,6 +14199,24 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title2",
       "art-3",
       "Artículo 3. Servicios de asesoramiento."
+    ],
+    [
+      "BOE-A-2013-11728",
+      "title1",
+      "art-6",
+      "Artículo 6. Sitio web de la Agencia Española de Medicam"
+    ],
+    [
+      "BOE-A-2013-11728",
+      "title1",
+      "art-7",
+      "Artículo 7. Sitio web de las autoridades competentes de"
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title6",
+      "art-124",
+      "Artículo 124."
     ]
   ],
   "oferentes": [
@@ -14341,6 +14587,18 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title5",
       "art-23",
       "Artículo 23. Requisitos relativos a la autoridad notifi"
+    ],
+    [
+      "BOE-A-2009-18004",
+      "title3",
+      "art-19",
+      "Artículo 19. Entrega de las mercancías al porteador."
+    ],
+    [
+      "BOE-A-2008-591",
+      "title4",
+      "art-26-bis",
+      "Artículo 26 bis. Creación de los Centros Nacionales Ins"
     ]
   ],
   "ofertado": [
@@ -14843,6 +15101,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title4",
       "art-8",
       "Artículo 8. Controles sobre los agentes y comerciantes."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title20",
+      "art-472",
+      "Artículo 472."
     ]
   ],
   "ofreciera": [
@@ -14889,6 +15153,18 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-de-contratos-de-las-ad",
       "Artículo único. Modificación de la Ley de Contratos de "
+    ],
+    [
+      "BOE-A-2009-18004",
+      "title3",
+      "art-19",
+      "Artículo 19. Entrega de las mercancías al porteador."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title5",
+      "art-106",
+      "Artículo 106."
     ]
   ],
   "ofrecidas": [
@@ -15323,6 +15599,30 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title3",
       "art-25",
       "Artículo 25."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title25",
+      "art-594",
+      "Artículo 594."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title27",
+      "art-621-ter",
+      "Artículo 621 ter."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title32",
+      "art-745",
+      "Artículo 745."
+    ],
+    [
+      "BOE-A-2007-22440",
+      "title1",
+      "art-2-bis",
+      "Artículo 2 bis. Factura electrónica en el sector privad"
     ]
   ],
   "oficinales": [
@@ -15427,6 +15727,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title5",
       "art-94",
       "Artículo 94. Modificación de la Ley 25/1990, de 20 de d"
+    ],
+    [
+      "BOE-A-2013-11728",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
     ]
   ],
   "oferte": [
@@ -15497,6 +15803,72 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title5",
       "art-37",
       "Artículo 37. Protección contra los malos tratos."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title8",
+      "art-130",
+      "Artículo 130."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title11",
+      "art-153",
+      "Artículo 153."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title20",
+      "art-215",
+      "Artículo 215."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title22",
+      "art-267",
+      "Artículo 267."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title36",
+      "art-606",
+      "Artículo 606."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title3",
+      "art-14",
+      "Artículo 14."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title5",
+      "art-106",
+      "Artículo 106."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title5",
+      "art-109",
+      "Artículo 109."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title20",
+      "art-464",
+      "Artículo 464."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title35",
+      "art-771",
+      "Artículo 771."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title50",
+      "art-843",
+      "Artículo 843."
     ]
   ],
   "ofertaran": [
@@ -15601,6 +15973,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title6",
       "art-71",
       "Artículo 71. Ascenso al empleo de Cabo."
+    ],
+    [
+      "BOE-A-2023-16650",
+      "title3",
+      "art-9",
+      "Artículo 9. Del aprendizaje en la formación reglada."
     ]
   ],
   "ofendido": [
@@ -15645,6 +16023,168 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title25",
       "art-856",
       "Artículo 856."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title2",
+      "art-22",
+      "Artículo 22."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title4",
+      "art-80",
+      "Artículo 80."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title9",
+      "art-139",
+      "Artículo 139."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title11",
+      "art-155",
+      "Artículo 155."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title14",
+      "art-171",
+      "Artículo 171."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title14",
+      "art-172",
+      "Artículo 172."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title14",
+      "art-172-ter",
+      "Artículo 172 ter."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title15",
+      "art-173",
+      "Artículo 173."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title17",
+      "art-191",
+      "Artículo 191."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title19",
+      "art-201",
+      "Artículo 201."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title20",
+      "art-214",
+      "Artículo 214."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title22",
+      "art-235",
+      "Artículo 235."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title32",
+      "art-456",
+      "Artículo 456."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title32",
+      "art-468",
+      "Artículo 468."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title5",
+      "art-108",
+      "Artículo 108."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title5",
+      "art-109",
+      "Artículo 109."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title17",
+      "art-281",
+      "Artículo 281."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title34",
+      "art-761",
+      "Artículo 761."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title35",
+      "art-770",
+      "Artículo 770."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title35",
+      "art-771",
+      "Artículo 771."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title35",
+      "art-773",
+      "Artículo 773."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title36",
+      "art-776",
+      "Artículo 776."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title42",
+      "art-796",
+      "Artículo 796."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title54",
+      "art-962",
+      "Artículo 962."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title54",
+      "art-964",
+      "Artículo 964."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title54",
+      "art-967",
+      "Artículo 967."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title54",
+      "art-969",
+      "Artículo 969."
     ]
   ],
   "ofensivas": [
@@ -15677,6 +16217,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title1",
       "articulo-unico-modificaciones-de-la-ley-organica-del-poder-j",
       "Artículo único. Modificaciones de la Ley Orgánica del P"
+    ],
+    [
+      "BOE-A-1994-10830",
+      "title3",
+      "art-101",
+      "Artículo 101."
     ]
   ],
   "ofertarse": [
@@ -15751,6 +16297,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title1",
       "art-3",
       "Artículo 3. Acciones formativas y áreas prioritarias."
+    ],
+    [
+      "BOE-A-2013-13616",
+      "title3",
+      "art-21",
+      "Artículo 21. Oferta de empleo público u otro instrument"
     ]
   ],
   "oficios": [
@@ -15975,6 +16527,24 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title2",
       "art-5",
       "Artículo 5. Medidas para que los poderes públicos prese"
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title9",
+      "art-187",
+      "Artículo 187."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title9",
+      "art-195",
+      "Artículo 195."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title16",
+      "art-262",
+      "Artículo 262."
     ]
   ],
   "ofimaticos": [
@@ -16307,6 +16877,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title1",
       "art-11",
       "Artículo 11. Actividades promocionales."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title20",
+      "art-376",
+      "Artículo 376."
     ]
   ],
   "ofrecio": [
@@ -16497,6 +17073,36 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title2",
       "art-3",
       "Artículo 3. Servicios de asesoramiento."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title22",
+      "art-270",
+      "Artículo 270."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title22",
+      "art-284",
+      "Artículo 284."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title25",
+      "art-312",
+      "Artículo 312."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title29",
+      "art-363",
+      "Artículo 363."
+    ],
+    [
+      "BOE-A-2023-16650",
+      "title2",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "ofrecerla": [
@@ -16673,6 +17279,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title3",
       "art-51",
       "Artículo 51."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title5",
+      "art-104",
+      "Artículo 104."
     ]
   ],
   "oficialyasu": [
@@ -16817,6 +17429,126 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title1",
       "articulo-segundo-modificacion-de-la-ley-de-enjuiciamiento-cr",
       "Artículo segundo. Modificación de la Ley de Enjuiciamie"
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title3",
+      "art-13",
+      "Artículo 13."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title3",
+      "art-25",
+      "Artículo 25."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title5",
+      "art-104",
+      "Artículo 104."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title17",
+      "art-270",
+      "Artículo 270."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title19",
+      "art-304",
+      "Artículo 304."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title21",
+      "art-506",
+      "Artículo 506."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title32",
+      "art-742",
+      "Artículo 742."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title34",
+      "art-759",
+      "Artículo 759."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title34",
+      "art-761",
+      "Artículo 761."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title37",
+      "art-782",
+      "Artículo 782."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title37",
+      "art-800",
+      "Artículo 800."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title38",
+      "art-789",
+      "Artículo 789."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title39",
+      "art-792",
+      "Artículo 792."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title54",
+      "art-962",
+      "Artículo 962."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title54",
+      "art-963",
+      "Artículo 963."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title54",
+      "art-964",
+      "Artículo 964."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title54",
+      "art-973",
+      "Artículo 973."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title54",
+      "art-974",
+      "Artículo 974."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title54",
+      "art-976",
+      "Artículo 976."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title55",
+      "art-990",
+      "Artículo 990."
     ]
   ],
   "offices": [
@@ -16885,6 +17617,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title4",
       "art-305",
       "Artículo 305. Publicidad formal de los datos de la soci"
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title23",
+      "art-564",
+      "Artículo 564."
     ]
   ],
   "ofrecimientos": [
@@ -16905,6 +17643,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title8",
       "art-88",
       "Artículo 88. Ofrecimiento de licencias de pleno derecho"
+    ],
+    [
+      "BOE-A-2009-20765",
+      "title6",
+      "art-88",
+      "Artículo 88. Tasas de la Propiedad Industrial: Patentes"
     ]
   ],
   "ofrecerlos": [
@@ -16965,6 +17709,18 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title9",
       "art-61",
       "Artículo 61. Tipificación de las infracciones."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title20",
+      "art-215",
+      "Artículo 215."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title33",
+      "art-524",
+      "Artículo 524."
     ]
   ],
   "oftalmologo": [
@@ -16981,6 +17737,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title2",
       "art-6",
       "Artículo 6. Faltas leves."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title33",
+      "art-525",
+      "Artículo 525."
     ]
   ],
   "ofensivos": [
@@ -17001,6 +17763,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title5",
       "art-95",
       "Artículo 95."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title14",
+      "art-172-quater",
+      "Artículo 172 quater."
     ]
   ],
   "ofreciesen": [
@@ -17055,6 +17823,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title25",
       "art-856",
       "Artículo 856."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title2",
+      "art-23",
+      "Artículo 23."
     ]
   ],
   "ofreciendose": [
@@ -17069,6 +17843,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title1",
       "art-16",
       "Artículo 16. Análisis."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title31",
+      "art-430",
+      "Artículo 430."
     ]
   ],
   "oficioso": [
@@ -17085,6 +17865,18 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title4",
       "art-123",
       "Artículo 123. Restricciones a la libre transmisibilidad"
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title11",
+      "art-156-bis",
+      "Artículo 156 bis."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title20",
+      "art-364",
+      "Artículo 364."
     ]
   ],
   "ofrecerlas": [
@@ -17109,6 +17901,62 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title3",
       "art-21",
       "Artículo 21. Sistemas de evaluación."
+    ]
+  ],
+  "ofendan": [
+    [
+      "BOE-A-1995-25444",
+      "title4",
+      "art-74",
+      "Artículo 74."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title32",
+      "art-739",
+      "Artículo 739."
+    ]
+  ],
+  "ofreciere": [
+    [
+      "BOE-A-1995-25444",
+      "title17",
+      "art-189",
+      "Artículo 189."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title31",
+      "art-424",
+      "Artículo 424."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title20",
+      "art-376",
+      "Artículo 376."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title34",
+      "art-762",
+      "Artículo 762."
+    ]
+  ],
+  "ofendidas": [
+    [
+      "BOE-A-1995-25444",
+      "title36",
+      "art-606",
+      "Artículo 606."
+    ]
+  ],
+  "ofensores": [
+    [
+      "BOE-A-1882-6036",
+      "title19",
+      "art-304",
+      "Artículo 304."
     ]
   ]
 };

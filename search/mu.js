@@ -8775,6 +8775,42 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-4",
       "Artículo 4. Asignación de cuotas."
+    ],
+    [
+      "BOE-A-2011-4817",
+      "title2",
+      "art-6",
+      "Artículo 6. Sospecha y confirmación de la enfermedad."
+    ],
+    [
+      "BOE-A-2011-4817",
+      "title3",
+      "art-8",
+      "Artículo 8. Movimiento en relación con las explotacione"
+    ],
+    [
+      "BOE-A-2011-4817",
+      "title3",
+      "art-9",
+      "Artículo 9. Movimientos desde los centros de concentrac"
+    ],
+    [
+      "BOE-A-2011-4817",
+      "title3",
+      "art-10",
+      "Artículo 10. Especialidades en el movimiento de animale"
+    ],
+    [
+      "BOE-A-2026-5877",
+      "title1",
+      "art-5",
+      "Artículo 5. Regulación del fondeo de buques y embarcaci"
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title33",
+      "art-526",
+      "Artículo 526."
     ]
   ],
   "muladares": [
@@ -9477,6 +9513,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title3",
       "art-14",
       "Articulo 14. Procedimiento de control de la veracidad d"
+    ],
+    [
+      "BOE-A-2011-4038",
+      "title1",
+      "art-3",
+      "Artículo 3. Introducción en el mercado o puesta en serv"
     ]
   ],
   "muestre": [
@@ -9707,6 +9749,30 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "articulo-primero-modificacion-del-codigo-de-comercio",
       "Artículo primero. Modificación del Código de Comercio."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title4",
+      "art-90",
+      "Artículo 90."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title4",
+      "art-92",
+      "Artículo 92."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title17",
+      "art-183",
+      "Artículo 183."
+    ],
+    [
+      "BOE-A-2026-4518",
+      "title6",
+      "art-52",
+      "Artículo 52. Contabilidad."
     ]
   ],
   "multidisciplinar": [
@@ -10003,6 +10069,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title2",
       "art-6",
       "Artículo 6. Consejo sobre la Calidad de la Arquitectura"
+    ],
+    [
+      "BOE-A-2008-591",
+      "title2",
+      "art-4",
+      "Artículo 4. Objeto."
     ]
   ],
   "multilingues": [
@@ -10163,6 +10235,30 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title5",
       "art-96",
       "Artículo 96. Adjudicación de los contratos específicos "
+    ],
+    [
+      "BOE-A-2014-13362",
+      "title1",
+      "art-3",
+      "Artículo 3. Titulares del derecho a obtener la tarjeta "
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title5",
+      "art-110",
+      "Artículo 110."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title52",
+      "art-855",
+      "Artículo 855."
+    ],
+    [
+      "BOE-A-2006-13555",
+      "title3",
+      "art-31",
+      "Artículo 31. Precintado de semillas y plantas de vivero"
     ]
   ],
   "multidisciplinares": [
@@ -10285,6 +10381,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title2",
       "art-5",
       "Artículo 5. Medidas para que los poderes públicos prese"
+    ],
+    [
+      "BOE-A-2008-591",
+      "title2",
+      "art-5",
+      "Artículo 5. Funciones."
     ]
   ],
   "mundial": [
@@ -13955,6 +14057,24 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title4",
       "art-18",
       "Artículo 18. Numeración y control de los billetes de en"
+    ],
+    [
+      "BOE-A-2009-18004",
+      "title3",
+      "art-22",
+      "Artículo 22. Paralizaciones."
+    ],
+    [
+      "BOE-A-2009-18004",
+      "title5",
+      "art-57",
+      "Artículo 57. Límites de la indemnización."
+    ],
+    [
+      "BOE-A-2009-18004",
+      "title8",
+      "art-76",
+      "Artículo 76. Límites de indemnización."
     ]
   ],
   "multiple": [
@@ -14365,6 +14485,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title4",
       "art-17",
       "Artículo 17. Obligaciones de los espectadores respecto "
+    ],
+    [
+      "BOE-A-2007-19488",
+      "title2",
+      "art-3",
+      "Artículo 3. Circunscripción consular."
     ]
   ],
   "muerte": [
@@ -18431,6 +18557,24 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title11",
       "art-74",
       "Artículo 74. Órganos competentes para el seguimiento de"
+    ],
+    [
+      "BOE-A-1994-10830",
+      "title3",
+      "art-56",
+      "Artículo 56."
+    ],
+    [
+      "BOE-A-1994-10830",
+      "title3",
+      "art-56-quater-2",
+      "Artículo 56 quater 2."
+    ],
+    [
+      "BOE-A-2006-13555",
+      "title4",
+      "art-45",
+      "Artículo 45. Ámbito de aplicación."
     ]
   ],
   "multimodal": [
@@ -18511,6 +18655,18 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-6",
       "Artículo 6. Disponibilidad de datos e implantación de l"
+    ],
+    [
+      "BOE-A-2009-18004",
+      "title7",
+      "art-67",
+      "Artículo 67. Definición."
+    ],
+    [
+      "BOE-A-2009-18004",
+      "title7",
+      "art-68",
+      "Artículo 68. Regulación."
     ]
   ],
   "museos": [
@@ -21357,6 +21513,36 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title3",
       "art-8",
       "Artículo 8. Incorporación y acceso a los datos del regi"
+    ],
+    [
+      "BOE-A-2013-13616",
+      "title4",
+      "art-40",
+      "Artículo 40. Limitación del señalamiento inicial de las"
+    ],
+    [
+      "BOE-A-2013-13616",
+      "title4",
+      "art-41",
+      "Artículo 41. Revalorización y modificación de los valor"
+    ],
+    [
+      "BOE-A-2013-13616",
+      "title4",
+      "art-42",
+      "Artículo 42. Pensiones no revalorizables."
+    ],
+    [
+      "BOE-A-2013-13616",
+      "title4",
+      "art-43",
+      "Artículo 43. Limitación del importe de la revalorizació"
+    ],
+    [
+      "BOE-A-2013-13616",
+      "title8",
+      "art-129",
+      "Artículo 129. Cotización a derechos pasivos y a las Mut"
     ]
   ],
   "mutuamente": [
@@ -21665,6 +21851,30 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "articulo-primero",
       "Artículo primero."
+    ],
+    [
+      "BOE-A-2009-18004",
+      "title8",
+      "art-73",
+      "Artículo 73. Documentación del contrato de mudanza."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title9",
+      "art-183",
+      "Artículo 183."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title20",
+      "art-453",
+      "Artículo 453."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title30",
+      "art-655",
+      "Artículo 655."
     ]
   ],
   "mutua": [
@@ -23259,6 +23469,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title3",
       "art-16",
       "Artículo 16. Requisitos específicos de titulación."
+    ],
+    [
+      "BOE-A-2020-11417",
+      "title3",
+      "art-12",
+      "Artículo 12. Medidas para las enseñanzas artísticas sup"
     ]
   ],
   "multilateralidad": [
@@ -23731,6 +23947,18 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title6",
       "art-21",
       "Artículo 21. Medidas de incorporación laboral."
+    ],
+    [
+      "BOE-A-2025-7097",
+      "title2",
+      "art-8",
+      "Artículo 8. Comisión sobre violaciones de los derechos "
+    ],
+    [
+      "BOE-A-2023-17169",
+      "title1",
+      "art-5",
+      "Artículo 5. El Pleno."
     ]
   ],
   "multiplex": [
@@ -23957,6 +24185,24 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title3",
       "art-12",
       "Artículo 12. Bases específicas."
+    ],
+    [
+      "BOE-A-2013-13616",
+      "title4",
+      "art-38",
+      "Artículo 38. Determinación inicial de las pensiones del"
+    ],
+    [
+      "BOE-A-2009-20765",
+      "title4",
+      "art-40",
+      "Artículo 40. Determinación inicial de las pensiones del"
+    ],
+    [
+      "BOE-A-2008-20744",
+      "title4",
+      "art-40",
+      "Artículo 40. Determinación inicial de las pensiones del"
     ]
   ],
   "mutual": [
@@ -25243,6 +25489,48 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-4",
       "Artículo 4. Asignación de cuotas."
+    ],
+    [
+      "BOE-A-2009-18004",
+      "title3",
+      "art-22",
+      "Artículo 22. Paralizaciones."
+    ],
+    [
+      "BOE-A-2013-13616",
+      "title7",
+      "art-102",
+      "Artículo 102. Determinación de las entregas a cuenta."
+    ],
+    [
+      "BOE-A-2013-13616",
+      "title7",
+      "art-104",
+      "Artículo 104. Participación de los municipios en los tr"
+    ],
+    [
+      "BOE-A-2009-20765",
+      "title7",
+      "art-96",
+      "Artículo 96. Determinación de las entregas a cuenta."
+    ],
+    [
+      "BOE-A-2009-20765",
+      "title7",
+      "art-98",
+      "Artículo 98. Participación de los municipios en los tri"
+    ],
+    [
+      "BOE-A-2008-20744",
+      "title7",
+      "art-89",
+      "Artículo 89. Determinación de las entregas a cuenta."
+    ],
+    [
+      "BOE-A-2008-20744",
+      "title7",
+      "art-91",
+      "Artículo 91. Participación de los municipios en los tri"
     ]
   ],
   "multiplo": [
@@ -25323,6 +25611,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title3",
       "art-23",
       "Artículo 23."
+    ],
+    [
+      "BOE-A-2013-13616",
+      "title6",
+      "art-82",
+      "Artículo 82. Tasas."
     ]
   ],
   "multimedia": [
@@ -25385,6 +25679,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-8",
       "Artículo 8. Gastos y actividades subvencionables."
+    ],
+    [
+      "BOE-A-2023-16650",
+      "title2",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "murales": [
@@ -25677,6 +25977,54 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title8",
       "art-52",
       "Artículo 52. Cuantía de las ayudas."
+    ],
+    [
+      "BOE-A-2013-13616",
+      "title7",
+      "art-104",
+      "Artículo 104. Participación de los municipios en los tr"
+    ],
+    [
+      "BOE-A-2013-13616",
+      "title7",
+      "art-117",
+      "Artículo 117. Subvenciones a las Entidades locales por "
+    ],
+    [
+      "BOE-A-2009-20765",
+      "title7",
+      "art-98",
+      "Artículo 98. Participación de los municipios en los tri"
+    ],
+    [
+      "BOE-A-2009-20765",
+      "title7",
+      "art-111",
+      "Artículo 111. Subvenciones a las Entidades locales por "
+    ],
+    [
+      "BOE-A-2009-20765",
+      "title7",
+      "art-123",
+      "Artículo 123. Garantía de financiación de los servicios"
+    ],
+    [
+      "BOE-A-2008-20744",
+      "title7",
+      "art-91",
+      "Artículo 91. Participación de los municipios en los tri"
+    ],
+    [
+      "BOE-A-2008-20744",
+      "title7",
+      "art-104",
+      "Artículo 104. Subvenciones a las Entidades locales por "
+    ],
+    [
+      "BOE-A-2008-20744",
+      "title7",
+      "art-115",
+      "Artículo 115. Garantía de financiación de los servicios"
     ]
   ],
   "mutilacion": [
@@ -25889,6 +26237,60 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title11",
       "art-73",
       "Artículo 73. Retribuciones en la situación de segunda a"
+    ],
+    [
+      "BOE-A-2013-13616",
+      "title3",
+      "art-32",
+      "Artículo 32. Recompensas, cruces, medallas y pensiones "
+    ],
+    [
+      "BOE-A-2013-13616",
+      "title4",
+      "art-39",
+      "Artículo 39. Determinación inicial de las pensiones esp"
+    ],
+    [
+      "BOE-A-2009-20765",
+      "title3",
+      "art-35",
+      "Artículo 35. Recompensas, cruces, medallas y pensiones "
+    ],
+    [
+      "BOE-A-2009-20765",
+      "title4",
+      "art-41",
+      "Artículo 41. Determinación inicial y cuantía de las pen"
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title4",
+      "art-83",
+      "Artículo 83."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title11",
+      "art-149",
+      "Artículo 149."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title3",
+      "art-14",
+      "Artículo 14."
+    ],
+    [
+      "BOE-A-2008-20744",
+      "title3",
+      "art-35",
+      "Artículo 35. Recompensas, cruces, medallas y pensiones "
+    ],
+    [
+      "BOE-A-2008-20744",
+      "title4",
+      "art-41",
+      "Artículo 41. Determinación inicial y cuantía de las pen"
     ]
   ],
   "mutualismo": [
@@ -26789,6 +27191,42 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-5",
       "Artículo 5. Financiación del Plan."
+    ],
+    [
+      "BOE-A-2013-13616",
+      "title6",
+      "art-86",
+      "Artículo 86. Prestaciones Patrimoniales de carácter púb"
+    ],
+    [
+      "BOE-A-2013-13616",
+      "title7",
+      "art-127",
+      "Artículo 127. Fondos de Compensación Interterritorial."
+    ],
+    [
+      "BOE-A-2020-15393",
+      "title1",
+      "art-5",
+      "Artículo 5. Creación y constitución de juzgados."
+    ],
+    [
+      "BOE-A-2009-20765",
+      "title6",
+      "art-83",
+      "Artículo 83. Tasa de aproximación."
+    ],
+    [
+      "BOE-A-2009-20765",
+      "title7",
+      "art-125",
+      "Artículo 125. Fondos de Compensación Interterritorial."
+    ],
+    [
+      "BOE-A-2008-20744",
+      "title7",
+      "art-117",
+      "Artículo 117. Fondos de Compensación Interterritorial."
     ]
   ],
   "musical": [
@@ -28311,6 +28749,30 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title22",
+      "art-236",
+      "Artículo 236."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title22",
+      "art-251",
+      "Artículo 251."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title22",
+      "art-253",
+      "Artículo 253."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title22",
+      "art-254",
+      "Artículo 254."
     ]
   ],
   "mutualista": [
@@ -28801,6 +29263,30 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title3",
       "art-8",
       "Artículo 8. Incorporación y acceso a los datos del regi"
+    ],
+    [
+      "BOE-A-2013-13616",
+      "title8",
+      "art-129",
+      "Artículo 129. Cotización a derechos pasivos y a las Mut"
+    ],
+    [
+      "BOE-A-2011-20638",
+      "title6",
+      "art-14",
+      "Artículo 14. Cotizaciones a derechos pasivos y a las mu"
+    ],
+    [
+      "BOE-A-2009-20765",
+      "title8",
+      "art-130",
+      "Artículo 130. Cotización a las Mutualidades Generales d"
+    ],
+    [
+      "BOE-A-2008-20744",
+      "title8",
+      "art-121",
+      "Artículo 121. Cotización a las Mutualidades Generales d"
     ]
   ],
   "mutilaciones": [
@@ -28899,6 +29385,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-4",
       "Artículo 4. Iniciación del procedimiento."
+    ],
+    [
+      "BOE-A-2007-19321",
+      "title3",
+      "art-14",
+      "Artículo 14. Infracciones."
     ]
   ],
   "muface": [
@@ -29129,6 +29621,30 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title3",
       "art-8",
       "Artículo 8. Incorporación y acceso a los datos del regi"
+    ],
+    [
+      "BOE-A-2013-13616",
+      "title8",
+      "art-129",
+      "Artículo 129. Cotización a derechos pasivos y a las Mut"
+    ],
+    [
+      "BOE-A-2011-20638",
+      "title6",
+      "art-14",
+      "Artículo 14. Cotizaciones a derechos pasivos y a las mu"
+    ],
+    [
+      "BOE-A-2009-20765",
+      "title8",
+      "art-130",
+      "Artículo 130. Cotización a las Mutualidades Generales d"
+    ],
+    [
+      "BOE-A-2008-20744",
+      "title8",
+      "art-121",
+      "Artículo 121. Cotización a las Mutualidades Generales d"
     ]
   ],
   "multiplicara": [
@@ -29311,6 +29827,30 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title3",
       "art-17",
       "Artículo 17. Acceso a la ayuda."
+    ],
+    [
+      "BOE-A-2013-13616",
+      "title7",
+      "art-104",
+      "Artículo 104. Participación de los municipios en los tr"
+    ],
+    [
+      "BOE-A-2009-20765",
+      "title7",
+      "art-98",
+      "Artículo 98. Participación de los municipios en los tri"
+    ],
+    [
+      "BOE-A-2026-5713",
+      "title4",
+      "art-11",
+      "Artículo 11. Otros umbrales indicativos."
+    ],
+    [
+      "BOE-A-2008-20744",
+      "title7",
+      "art-91",
+      "Artículo 91. Participación de los municipios en los tri"
     ]
   ],
   "mueran": [
@@ -29569,6 +30109,30 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title4",
       "art-29",
       "Artículo 29. Definición de los peajes y cánones de los "
+    ],
+    [
+      "BOE-A-2013-13616",
+      "title4",
+      "art-38",
+      "Artículo 38. Determinación inicial de las pensiones del"
+    ],
+    [
+      "BOE-A-2009-20765",
+      "title4",
+      "art-40",
+      "Artículo 40. Determinación inicial de las pensiones del"
+    ],
+    [
+      "BOE-A-2026-5713",
+      "title4",
+      "art-11",
+      "Artículo 11. Otros umbrales indicativos."
+    ],
+    [
+      "BOE-A-2008-20744",
+      "title4",
+      "art-40",
+      "Artículo 40. Determinación inicial de las pensiones del"
     ]
   ],
   "multigrupo": [
@@ -29615,6 +30179,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "articulo-decimoquinto-modificacion-de-la-ley-1-2000-de-7-de-",
       "Artículo decimoquinto. Modificación de la Ley 1/2000, d"
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title4",
+      "art-71",
+      "Artículo 71."
     ]
   ],
   "muestran": [
@@ -30355,6 +30925,42 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-4",
       "Artículo 4. Infracciones en materia de defensa de la ca"
+    ],
+    [
+      "BOE-A-2020-2110",
+      "title1",
+      "art-3",
+      "Artículo 3. Clasificación de las explotaciones de ganad"
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title22",
+      "art-274",
+      "Artículo 274."
+    ],
+    [
+      "BOE-A-2006-13555",
+      "title1",
+      "art-3",
+      "Artículo 3. Concepto de semillas, plantas de vivero y v"
+    ],
+    [
+      "BOE-A-2006-13555",
+      "title3",
+      "art-32",
+      "Artículo 32. Almacenamiento."
+    ],
+    [
+      "BOE-A-2006-13555",
+      "title6",
+      "art-61",
+      "Artículo 61. Infracciones graves."
+    ],
+    [
+      "BOE-A-2006-13555",
+      "title6",
+      "art-64",
+      "Artículo 64. Decomiso de material vegetal."
     ]
   ],
   "multiplicados": [
@@ -31003,6 +31609,30 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title2",
       "art-7",
       "Artículo 7. La Casa de la Arquitectura."
+    ],
+    [
+      "BOE-A-2026-7442",
+      "title3",
+      "art-6",
+      "Artículo 6. Fines."
+    ],
+    [
+      "BOE-A-2026-7442",
+      "title11",
+      "art-52",
+      "Artículo 52. Aplicación de los fondos."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title27",
+      "art-324",
+      "Artículo 324."
+    ],
+    [
+      "BOE-A-2023-17169",
+      "title1",
+      "art-5",
+      "Artículo 5. El Pleno."
     ]
   ],
   "museografia": [
@@ -31491,6 +32121,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title7",
       "art-127",
       "Artículo 127."
+    ],
+    [
+      "BOE-A-2026-5713",
+      "title4",
+      "art-11",
+      "Artículo 11. Otros umbrales indicativos."
     ]
   ],
   "mutilados": [
@@ -31571,6 +32207,48 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title5",
       "art-44",
       "Artículo 44. Deducciones de la cuota."
+    ],
+    [
+      "BOE-A-2013-13616",
+      "title4",
+      "art-39",
+      "Artículo 39. Determinación inicial de las pensiones esp"
+    ],
+    [
+      "BOE-A-2013-13616",
+      "title4",
+      "art-47",
+      "Artículo 47. Pensiones del extinguido Seguro Obligatori"
+    ],
+    [
+      "BOE-A-2011-20638",
+      "title3",
+      "art-5",
+      "Artículo 5. Normas sobre determinación y revalorización"
+    ],
+    [
+      "BOE-A-2009-20765",
+      "title4",
+      "art-41",
+      "Artículo 41. Determinación inicial y cuantía de las pen"
+    ],
+    [
+      "BOE-A-2009-20765",
+      "title4",
+      "art-49",
+      "Artículo 49. Pensiones del extinguido Seguro Obligatori"
+    ],
+    [
+      "BOE-A-2008-20744",
+      "title4",
+      "art-41",
+      "Artículo 41. Determinación inicial y cuantía de las pen"
+    ],
+    [
+      "BOE-A-2008-20744",
+      "title4",
+      "art-49",
+      "Artículo 49. Pensiones del extinguido Seguro Obligatori"
     ]
   ],
   "mutatis": [
@@ -32439,6 +33117,48 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title4",
       "art-25",
       "Artículo 25. Ayuda extraordinaria y temporal para sufra"
+    ],
+    [
+      "BOE-A-2009-18004",
+      "title8",
+      "art-71",
+      "Artículo 71. Objeto del contrato."
+    ],
+    [
+      "BOE-A-2009-18004",
+      "title8",
+      "art-72",
+      "Artículo 72. Regulación."
+    ],
+    [
+      "BOE-A-2009-18004",
+      "title8",
+      "art-73",
+      "Artículo 73. Documentación del contrato de mudanza."
+    ],
+    [
+      "BOE-A-2009-18004",
+      "title8",
+      "art-74",
+      "Artículo 74. Obligaciones del porteador."
+    ],
+    [
+      "BOE-A-2009-18004",
+      "title8",
+      "art-75",
+      "Artículo 75. Presunciones de exoneración."
+    ],
+    [
+      "BOE-A-2009-18004",
+      "title8",
+      "art-76",
+      "Artículo 76. Límites de indemnización."
+    ],
+    [
+      "BOE-A-2009-18004",
+      "title8",
+      "art-77",
+      "Artículo 77. Reservas."
     ]
   ],
   "multimodales": [
@@ -32923,6 +33643,18 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title2",
       "art-46",
       "Artículo 46."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title20",
+      "art-375",
+      "Artículo 375."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title20",
+      "art-393",
+      "Artículo 393."
     ]
   ],
   "multicultural": [
@@ -33177,6 +33909,54 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title3",
       "art-35",
       "Artículo 35."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title34",
+      "art-566",
+      "Artículo 566."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title34",
+      "art-567",
+      "Artículo 567."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title34",
+      "art-569",
+      "Artículo 569."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title34",
+      "art-570",
+      "Artículo 570."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title34",
+      "art-573",
+      "Artículo 573."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title34",
+      "art-574",
+      "Artículo 574."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title35",
+      "art-583",
+      "Artículo 583."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title18",
+      "art-282-bis",
+      "Artículo 282 bis."
     ]
   ],
   "mutacion": [
@@ -33239,6 +34019,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title7",
       "art-31",
       "Artículo 31. Bienes adscritos."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title38",
+      "art-789",
+      "Artículo 789."
     ]
   ],
   "mutilado": [
@@ -33253,6 +34039,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title4",
       "art-37",
       "Artículo 37. Determinación inicial de las pensiones esp"
+    ],
+    [
+      "BOE-A-2013-13616",
+      "title4",
+      "art-39",
+      "Artículo 39. Determinación inicial de las pensiones esp"
     ]
   ],
   "municion": [
@@ -33273,6 +34065,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title7",
       "art-80",
       "Artículo 80. Tipificación y clasificación de las infrac"
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title34",
+      "art-567",
+      "Artículo 567."
     ]
   ],
   "multipunto": [
@@ -33299,6 +34097,30 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title4",
       "art-53",
       "Artículo 53. Estudio previo de niveles de exposición ra"
+    ],
+    [
+      "BOE-A-2013-13616",
+      "title6",
+      "art-83",
+      "Artículo 83. Tasas en materia de telecomunicaciones."
+    ],
+    [
+      "BOE-A-2011-20638",
+      "title4",
+      "art-9",
+      "Artículo 9. Tasas en materia de telecomunicaciones."
+    ],
+    [
+      "BOE-A-2009-20765",
+      "title6",
+      "art-86",
+      "Artículo 86. Cuantificación de la tasa por reserva del "
+    ],
+    [
+      "BOE-A-2008-20744",
+      "title6",
+      "art-77",
+      "Artículo 77. Cuantificación de la tasa por reserva del "
     ]
   ],
   "multiprovincial": [
@@ -33313,6 +34135,30 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title6",
       "art-87",
       "Artículo 87. Tasa por reserva del dominio público radio"
+    ],
+    [
+      "BOE-A-2013-13616",
+      "title6",
+      "art-83",
+      "Artículo 83. Tasas en materia de telecomunicaciones."
+    ],
+    [
+      "BOE-A-2011-20638",
+      "title4",
+      "art-9",
+      "Artículo 9. Tasas en materia de telecomunicaciones."
+    ],
+    [
+      "BOE-A-2009-20765",
+      "title6",
+      "art-86",
+      "Artículo 86. Cuantificación de la tasa por reserva del "
+    ],
+    [
+      "BOE-A-2008-20744",
+      "title6",
+      "art-77",
+      "Artículo 77. Cuantificación de la tasa por reserva del "
     ]
   ],
   "multiprofesionales": [
@@ -33363,6 +34209,18 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-8",
       "Artículo 8. Evaluación y calificación del grado de disc"
+    ],
+    [
+      "BOE-A-2014-13362",
+      "title1",
+      "art-3",
+      "Artículo 3. Titulares del derecho a obtener la tarjeta "
+    ],
+    [
+      "BOE-A-2014-13362",
+      "title1",
+      "art-9",
+      "Artículo 9. Garantía procedimental."
     ]
   ],
   "mutagenos": [
@@ -33839,6 +34697,18 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title2",
       "art-42",
       "Artículo 42."
+    ],
+    [
+      "BOE-A-2026-5877",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2026-5877",
+      "title1",
+      "art-3",
+      "Artículo 3. Delimitación cartográfica."
     ]
   ],
   "muda": [
@@ -34443,6 +35313,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title14",
       "art-151",
       "Artículo 151. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2009-20765",
+      "title6",
+      "art-90",
+      "Artículo 90. Tasas de la Propiedad Industrial: Patentes"
     ]
   ],
   "multiterritoriales": [
@@ -34777,6 +35653,90 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "articulo-noveno-modificacion-de-la-instruccion-tecnica-compl",
       "Artículo noveno. Modificación de la Instrucción Técnica"
+    ]
+  ],
+  "multi": [
+    [
+      "BOE-A-2020-2110",
+      "title2",
+      "art-10",
+      "Artículo 10. Reducción de emisiones en la explotación."
+    ]
+  ],
+  "multidireccional": [
+    [
+      "BOE-A-2010-17861",
+      "title4",
+      "art-32",
+      "Artículo 32. Constitución."
+    ]
+  ],
+  "multirreincidencia": [
+    [
+      "BOE-A-1995-25444",
+      "title2",
+      "art-22",
+      "Artículo 22."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title4",
+      "art-66",
+      "Artículo 66."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title4",
+      "art-80",
+      "Artículo 80."
+    ]
+  ],
+  "mutando": [
+    [
+      "BOE-A-1995-25444",
+      "title29",
+      "art-385",
+      "Artículo 385."
+    ]
+  ],
+  "mudar": [
+    [
+      "BOE-A-1995-25444",
+      "title33",
+      "art-522",
+      "Artículo 522."
+    ]
+  ],
+  "multitud": [
+    [
+      "BOE-A-1995-25444",
+      "title34",
+      "art-557",
+      "Artículo 557."
+    ]
+  ],
+  "mudo": [
+    [
+      "BOE-A-1882-6036",
+      "title20",
+      "art-392",
+      "Artículo 392."
+    ]
+  ],
+  "multiplique": [
+    [
+      "BOE-A-2006-13555",
+      "title5",
+      "art-54",
+      "Artículo 54. Tasa por la realización del ensayo de iden"
+    ]
+  ],
+  "multiservicios": [
+    [
+      "BOE-A-2022-15818",
+      "title3",
+      "art-8",
+      "Artículo 8. Modificación de la Ley 12/2012, de 26 de di"
     ]
   ]
 };

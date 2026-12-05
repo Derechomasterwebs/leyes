@@ -3663,6 +3663,30 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title5",
       "art-61",
       "Artículo 61. Competencias del jefe de residencia."
+    ],
+    [
+      "BOE-A-2023-16650",
+      "title3",
+      "art-8",
+      "Artículo 8. Protección y promoción de la lengua de sign"
+    ],
+    [
+      "BOE-A-2023-16650",
+      "title3",
+      "art-9",
+      "Artículo 9. Del aprendizaje en la formación reglada."
+    ],
+    [
+      "BOE-A-2023-16650",
+      "title3",
+      "art-11",
+      "Artículo 11. Objeto."
+    ],
+    [
+      "BOE-A-2023-16650",
+      "title3",
+      "art-12",
+      "Artículo 12. Acceso a los bienes y servicios a disposic"
     ]
   ],
   "facultad": [
@@ -5889,6 +5913,36 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "art-3",
       "Artículo 3. Fines y funciones."
+    ],
+    [
+      "BOE-A-2013-13616",
+      "title6",
+      "art-83",
+      "Artículo 83. Tasas en materia de telecomunicaciones."
+    ],
+    [
+      "BOE-A-2011-20638",
+      "title4",
+      "art-9",
+      "Artículo 9. Tasas en materia de telecomunicaciones."
+    ],
+    [
+      "BOE-A-2009-20765",
+      "title6",
+      "art-86",
+      "Artículo 86. Cuantificación de la tasa por reserva del "
+    ],
+    [
+      "BOE-A-1994-10830",
+      "title3",
+      "art-56",
+      "Artículo 56."
+    ],
+    [
+      "BOE-A-2008-20744",
+      "title6",
+      "art-77",
+      "Artículo 77. Cuantificación de la tasa por reserva del "
     ]
   ],
   "favorables": [
@@ -6623,6 +6677,54 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title3",
       "art-14",
       "Artículo 14."
+    ],
+    [
+      "BOE-A-2026-7442",
+      "title5",
+      "art-14",
+      "Artículo 14. Provisión de vacantes de persona Académica"
+    ],
+    [
+      "BOE-A-2014-13362",
+      "title1",
+      "art-6",
+      "Artículo 6. Condiciones de uso."
+    ],
+    [
+      "BOE-A-2011-4817",
+      "title2",
+      "art-6",
+      "Artículo 6. Sospecha y confirmación de la enfermedad."
+    ],
+    [
+      "BOE-A-2010-17861",
+      "title3",
+      "art-6",
+      "Artículo 6. Autorizaciones, licencias y apreciaciones f"
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title2",
+      "art-2-2",
+      "Artículo 2."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title7",
+      "art-164",
+      "Artículo 164."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title22",
+      "art-539",
+      "Artículo 539."
+    ],
+    [
+      "BOE-A-2006-13555",
+      "title2",
+      "art-10",
+      "Artículo 10. Valor agronómico o de utilización."
     ]
   ],
   "favorecer": [
@@ -7827,6 +7929,24 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title5",
       "art-15",
       "Artículo 15. Supervisión de los servicios y sociedades "
+    ],
+    [
+      "BOE-A-2013-13616",
+      "title6",
+      "art-79",
+      "Artículo 79. Procedimientos administrativos y judiciale"
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title24",
+      "art-588-sexies-a",
+      "Artículo 588 sexies a. Necesidad de motivación individu"
+    ],
+    [
+      "BOE-A-2007-19488",
+      "title3",
+      "art-14",
+      "Artículo 14. Atribuciones."
     ]
   ],
   "facultada": [
@@ -8099,6 +8219,18 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title5",
       "art-19",
       "Artículo 19. Revisiones de conservación e inspecciones "
+    ],
+    [
+      "BOE-A-1964-7544",
+      "title2",
+      "articulo-doce",
+      "Artículo doce."
+    ],
+    [
+      "BOE-A-1964-7544",
+      "title3",
+      "articulo-diecisiete",
+      "Artículo diecisiete."
     ]
   ],
   "facturar": [
@@ -8281,6 +8413,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title4",
       "art-31",
       "Artículo 31. Determinación del peaje de transporte y di"
+    ],
+    [
+      "BOE-A-2008-20744",
+      "title6",
+      "art-79",
+      "Artículo 79. Tasas Agencia Estatal Boletín Oficial del "
     ]
   ],
   "facultativo": [
@@ -12673,6 +12811,18 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title4",
       "art-37",
       "Artículo 37."
+    ],
+    [
+      "BOE-A-2010-17861",
+      "title3",
+      "art-5",
+      "Artículo 5. Informes del Consejo de Seguridad Nuclear a"
+    ],
+    [
+      "BOE-A-1964-7544",
+      "title3",
+      "articulo-dieciocho",
+      "Artículo dieciocho."
     ]
   ],
   "faciliten": [
@@ -14333,6 +14483,30 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title2",
       "art-5",
       "Artículo 5. Medidas para que los poderes públicos prese"
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title1",
+      "art-2",
+      "Artículo 2."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title22",
+      "art-270",
+      "Artículo 270."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title29",
+      "art-368",
+      "Artículo 368."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title33",
+      "art-518",
+      "Artículo 518."
     ]
   ],
   "familiar": [
@@ -16943,6 +17117,102 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "articulo-decimo-modificacion-de-la-instruccion-tecnica-compl",
       "Artículo décimo. Modificación de la instrucción técnica"
+    ],
+    [
+      "BOE-A-2009-18004",
+      "title3",
+      "art-26",
+      "Artículo 26. Examen de las mercancías."
+    ],
+    [
+      "BOE-A-2009-18004",
+      "title8",
+      "art-75",
+      "Artículo 75. Presunciones de exoneración."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title20",
+      "art-205",
+      "Artículo 205."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title20",
+      "art-208",
+      "Artículo 208."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title20",
+      "art-214",
+      "Artículo 214."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title30",
+      "art-386",
+      "Artículo 386."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title30",
+      "art-389",
+      "Artículo 389."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title30",
+      "art-390",
+      "Artículo 390."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title30",
+      "art-393",
+      "Artículo 393."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title30",
+      "art-394",
+      "Artículo 394."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title30",
+      "art-396",
+      "Artículo 396."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title30",
+      "art-399-bis",
+      "Artículo 399 bis."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title32",
+      "art-456",
+      "Artículo 456."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title34",
+      "art-573",
+      "Artículo 573."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title34",
+      "art-576",
+      "Artículo 576."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title52",
+      "art-870",
+      "Artículo 870."
     ]
   ],
   "fases": [
@@ -18705,6 +18975,48 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "art-1",
       "Artículo 1."
+    ],
+    [
+      "BOE-A-2013-13616",
+      "title6",
+      "art-83",
+      "Artículo 83. Tasas en materia de telecomunicaciones."
+    ],
+    [
+      "BOE-A-2013-13616",
+      "title7",
+      "art-104",
+      "Artículo 104. Participación de los municipios en los tr"
+    ],
+    [
+      "BOE-A-2011-20638",
+      "title4",
+      "art-9",
+      "Artículo 9. Tasas en materia de telecomunicaciones."
+    ],
+    [
+      "BOE-A-2009-20765",
+      "title6",
+      "art-83",
+      "Artículo 83. Tasa de aproximación."
+    ],
+    [
+      "BOE-A-2009-20765",
+      "title6",
+      "art-86",
+      "Artículo 86. Cuantificación de la tasa por reserva del "
+    ],
+    [
+      "BOE-A-2009-20765",
+      "title7",
+      "art-98",
+      "Artículo 98. Participación de los municipios en los tri"
+    ],
+    [
+      "BOE-A-2007-21492",
+      "title1",
+      "art-2",
+      "Artículo 2. Personas trabajadoras en inserción."
     ]
   ],
   "facturas": [
@@ -22141,6 +22453,48 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title2",
       "art-6",
       "Artículo 6. Ámbitos de actuación del voluntariado."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title27",
+      "art-333",
+      "Artículo 333."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title27",
+      "art-334",
+      "Artículo 334."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title27",
+      "art-336",
+      "Artículo 336."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title18",
+      "art-282-bis",
+      "Artículo 282 bis."
+    ],
+    [
+      "BOE-A-2007-19321",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2007-19321",
+      "title3",
+      "art-14",
+      "Artículo 14. Infracciones."
+    ],
+    [
+      "BOE-A-2021-20371",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "facilitara": [
@@ -25481,6 +25835,36 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title2",
       "art-9",
       "Artículo 9. Obligaciones de los distribuidores."
+    ],
+    [
+      "BOE-A-2011-4038",
+      "title1",
+      "art-6",
+      "Artículo 6. Marcado y Declaración de Conformidad CE."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title22",
+      "art-264",
+      "Artículo 264."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title22",
+      "art-264-bis",
+      "Artículo 264 bis."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title31",
+      "art-439",
+      "Artículo 439."
+    ],
+    [
+      "BOE-A-2023-16650",
+      "title2",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "facilitado": [
@@ -26071,6 +26455,72 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title2",
       "art-12",
       "Artículo 12. Constancia de la consulta, queja, reclamac"
+    ],
+    [
+      "BOE-A-2013-11728",
+      "title1",
+      "art-10",
+      "Artículo 10. Requisitos de la dispensación y el uso rac"
+    ],
+    [
+      "BOE-A-2020-5899",
+      "title1",
+      "articulo-cuarto-modificacion-del-real-decreto-1363-2018-de-2",
+      "Artículo cuarto. Modificación del Real Decreto 1363/201"
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title4",
+      "art-49",
+      "Artículo 49."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title4",
+      "art-52",
+      "Artículo 52."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title22",
+      "art-235",
+      "Artículo 235."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title24",
+      "art-308-bis",
+      "Artículo 308 bis."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title29",
+      "art-348",
+      "Artículo 348."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title29",
+      "art-362-quater",
+      "Artículo 362 quater."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title31",
+      "art-418",
+      "Artículo 418."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title31",
+      "art-442",
+      "Artículo 442."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title21",
+      "art-520",
+      "Artículo 520."
     ]
   ],
   "familia": [
@@ -28015,6 +28465,18 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title6",
       "art-44",
       "Artículo 44."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title4",
+      "art-68",
+      "Artículo 68."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title32",
+      "art-739",
+      "Artículo 739."
     ]
   ],
   "facultativa": [
@@ -28395,6 +28857,30 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title4",
       "art-15",
       "Artículo 15. Requisitos de participación."
+    ],
+    [
+      "BOE-A-1999-10035",
+      "title2",
+      "art-30",
+      "Artículo 30. Tasa por inspección, control y elaboración"
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title11",
+      "art-147",
+      "Artículo 147."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title20",
+      "art-350",
+      "Artículo 350."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title36",
+      "art-778",
+      "Artículo 778."
     ]
   ],
   "facultadas": [
@@ -29949,6 +30435,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "art-4",
       "Artículo 4. Principio de calidad en la arquitectura."
+    ],
+    [
+      "BOE-A-2009-20765",
+      "title5",
+      "art-54",
+      "Artículo 54. Importe de los Avales del Estado."
     ]
   ],
   "falsa": [
@@ -30323,6 +30815,54 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title6",
       "art-37",
       "Artículo 37. Incumplimiento formal."
+    ],
+    [
+      "BOE-A-1964-7544",
+      "title14",
+      "articulo-ochenta-y-seis-infracciones",
+      "Artículo ochenta y seis. Infracciones."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title24",
+      "art-310",
+      "Artículo 310."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title30",
+      "art-386",
+      "Artículo 386."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title30",
+      "art-387",
+      "Artículo 387."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title30",
+      "art-398",
+      "Artículo 398."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title16",
+      "art-269",
+      "Artículo 269."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title18",
+      "art-282-bis",
+      "Artículo 282 bis."
+    ],
+    [
+      "BOE-A-2007-19321",
+      "title3",
+      "art-14",
+      "Artículo 14. Infracciones."
     ]
   ],
   "falseados": [
@@ -30385,6 +30925,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "articulo-quinto-modificacion-de-la-ley-58-2003-de-17-de-dici",
       "Artículo quinto. Modificación de la Ley 58/2003, de 17 "
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title24",
+      "art-310",
+      "Artículo 310."
     ]
   ],
   "falsos": [
@@ -30885,6 +31431,66 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title5",
       "art-44",
       "Artículo 44. Revocación."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title14",
+      "art-172-ter",
+      "Artículo 172 ter."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title22",
+      "art-261",
+      "Artículo 261."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title22",
+      "art-284",
+      "Artículo 284."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title30",
+      "art-400-bis",
+      "Artículo 400 bis."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title32",
+      "art-461",
+      "Artículo 461."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title35",
+      "art-594",
+      "Artículo 594."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title5",
+      "art-104",
+      "Artículo 104."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title52",
+      "art-870",
+      "Artículo 870."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title53",
+      "art-954",
+      "Artículo 954."
+    ],
+    [
+      "BOE-A-2007-19321",
+      "title3",
+      "art-14",
+      "Artículo 14. Infracciones."
     ]
   ],
   "favorecida": [
@@ -31777,6 +32383,48 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "articulo-noveno-tasas-del-ministerio-de-sanidad-y-consumo-y-",
       "Artículo noveno. Tasas del Ministerio de Sanidad y Cons"
+    ],
+    [
+      "BOE-A-2013-11728",
+      "title1",
+      "art-4",
+      "Artículo 4. Comunicación previa de la actividad."
+    ],
+    [
+      "BOE-A-2013-11728",
+      "title1",
+      "art-13",
+      "Artículo 13. Códigos de conducta."
+    ],
+    [
+      "BOE-A-2013-13616",
+      "title1",
+      "art-10",
+      "Artículo 10. Competencias específicas en materia de mod"
+    ],
+    [
+      "BOE-A-2009-20765",
+      "title1",
+      "art-11",
+      "Artículo 11. Competencias específicas en materia de mod"
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title22",
+      "art-303",
+      "Artículo 303."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title29",
+      "art-372",
+      "Artículo 372."
+    ],
+    [
+      "BOE-A-2008-20744",
+      "title1",
+      "art-10",
+      "Artículo 10. Competencias específicas en materia de mod"
     ]
   ],
   "farmaceutica": [
@@ -33583,6 +34231,18 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title3",
       "art-10",
       "Artículo 10. Requisitos de forma e información resaltad"
+    ],
+    [
+      "BOE-A-2009-18004",
+      "title3",
+      "art-20",
+      "Artículo 20. Sujetos obligados a realizar la carga y de"
+    ],
+    [
+      "BOE-A-2007-22440",
+      "title2",
+      "art-4",
+      "Artículo 4. Modificaciones de la Ley 34/2002, de 11 de "
     ]
   ],
   "facilite": [
@@ -35215,6 +35875,30 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "art-5",
       "Artículo 5. Información sobre el servicio de atención a"
+    ],
+    [
+      "BOE-A-2013-11728",
+      "title1",
+      "art-8",
+      "Artículo 8. Requisitos aplicables a los sitios web de l"
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title5",
+      "art-109",
+      "Artículo 109."
+    ],
+    [
+      "BOE-A-2007-22440",
+      "title2",
+      "art-4",
+      "Artículo 4. Modificaciones de la Ley 34/2002, de 11 de "
+    ],
+    [
+      "BOE-A-2026-4518",
+      "title4",
+      "art-19",
+      "Artículo 19. Funciones del Consejo."
     ]
   ],
   "faculta": [
@@ -35931,6 +36615,66 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title5",
       "art-32",
       "Artículo 32. Modalidades de acceso a la enseñanza de fo"
+    ],
+    [
+      "BOE-A-2013-13616",
+      "title5",
+      "art-54",
+      "Artículo 54. Avales para garantizar valores de renta fi"
+    ],
+    [
+      "BOE-A-2013-13616",
+      "title8",
+      "art-128",
+      "Artículo 128. Bases y tipos de cotización a la Segurida"
+    ],
+    [
+      "BOE-A-2020-5899",
+      "title1",
+      "articulo-tercero-modificacion-del-real-decreto-1338-2018-de-",
+      "Artículo tercero. Modificación del Real Decreto 1338/20"
+    ],
+    [
+      "BOE-A-2011-20638",
+      "title6",
+      "art-13",
+      "Artículo 13. Actualización de las bases y tipos de coti"
+    ],
+    [
+      "BOE-A-2009-20765",
+      "title5",
+      "art-57",
+      "Artículo 57. Avales para garantizar valores de renta fi"
+    ],
+    [
+      "BOE-A-2009-20765",
+      "title8",
+      "art-129",
+      "Artículo 129. Bases y tipos de cotización a la Segurida"
+    ],
+    [
+      "BOE-A-1964-7544",
+      "title6",
+      "articulo-cuarenta-y-uno",
+      "Artículo cuarenta y uno."
+    ],
+    [
+      "BOE-A-2008-20744",
+      "title5",
+      "art-57",
+      "Artículo 57. Avales para garantizar valores de renta fi"
+    ],
+    [
+      "BOE-A-2008-20744",
+      "title8",
+      "art-120",
+      "Artículo 120. Bases y tipos de cotización a la Segurida"
+    ],
+    [
+      "BOE-A-2007-22440",
+      "title1",
+      "art-2-ter",
+      "Artículo 2 ter. Eficacia ejecutiva de la factura electr"
     ]
   ],
   "facultativamente": [
@@ -36121,6 +36865,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2007-22440",
+      "title2",
+      "art-4",
+      "Artículo 4. Modificaciones de la Ley 34/2002, de 11 de "
     ]
   ],
   "favoreceran": [
@@ -36405,6 +37155,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title2",
       "art-5",
       "Artículo 5. Medidas para que los poderes públicos prese"
+    ],
+    [
+      "BOE-A-2023-16650",
+      "title3",
+      "art-8",
+      "Artículo 8. Protección y promoción de la lengua de sign"
     ]
   ],
   "fabricas": [
@@ -36965,6 +37721,48 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title5",
       "art-12",
       "Artículo 12. Bases para la utilización de cementos."
+    ],
+    [
+      "BOE-A-1999-10035",
+      "title2",
+      "art-10",
+      "Artículo 10. Tasa por inspección y control de funcionam"
+    ],
+    [
+      "BOE-A-2010-17861",
+      "title4",
+      "art-39",
+      "Artículo 39. Funciones y estructura de las Direcciones "
+    ],
+    [
+      "BOE-A-1964-7544",
+      "title1",
+      "articulo-segundo-definiciones",
+      "Artículo segundo. Definiciones."
+    ],
+    [
+      "BOE-A-1964-7544",
+      "title4",
+      "articulo-veintitres",
+      "Artículo veintitrés."
+    ],
+    [
+      "BOE-A-1964-7544",
+      "title4",
+      "articulo-veinticinco",
+      "Artículo veinticinco."
+    ],
+    [
+      "BOE-A-1964-7544",
+      "title4",
+      "articulo-veintisiete",
+      "Artículo veintisiete."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title29",
+      "art-348",
+      "Artículo 348."
     ]
   ],
   "fabricaciones": [
@@ -37263,6 +38061,24 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2020-5899",
+      "title1",
+      "articulo-segundo-modificacion-del-real-decreto-1179-2018-de-",
+      "Artículo segundo. Modificación del Real Decreto 1179/20"
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title35",
+      "art-770",
+      "Artículo 770."
+    ],
+    [
+      "BOE-A-2007-22440",
+      "title2",
+      "art-7",
+      "Artículo 7. Modificaciones de la Ley 32/2003, de 3 de n"
     ]
   ],
   "favoritismo": [
@@ -37381,6 +38197,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title4",
       "art-59",
       "Artículo 59. Exclusión de actuaciones y prácticas restr"
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title29",
+      "art-348",
+      "Artículo 348."
     ]
   ],
   "falsee": [
@@ -37413,6 +38235,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title5",
       "art-97",
       "Artículo 97. Subastas electrónicas."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title35",
+      "art-584",
+      "Artículo 584."
     ]
   ],
   "factura": [
@@ -40307,6 +41135,30 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title4",
       "art-8",
       "Artículo 8. Fases del control en la recepción del cemen"
+    ],
+    [
+      "BOE-A-2011-4038",
+      "title1",
+      "art-14",
+      "Artículo 14. Información al consumidor."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title6",
+      "art-118",
+      "Artículo 118."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title21",
+      "art-520",
+      "Artículo 520."
+    ],
+    [
+      "BOE-A-2023-16650",
+      "title2",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "facilitadas": [
@@ -40519,6 +41371,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title4",
       "art-14",
       "Artículo 14. Personal encargado del aparato."
+    ],
+    [
+      "BOE-A-2025-7097",
+      "title2",
+      "art-7",
+      "Artículo 7. Atribuciones y deberes de las personas que "
     ]
   ],
   "favorecera": [
@@ -40683,6 +41541,18 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title5",
       "art-25",
       "Artículo 25. Garantías de participación de pacientes, c"
+    ],
+    [
+      "BOE-A-2001-16975",
+      "title1",
+      "art-2",
+      "Artículo 2. Fines."
+    ],
+    [
+      "BOE-A-2023-16650",
+      "title3",
+      "art-8",
+      "Artículo 8. Protección y promoción de la lengua de sign"
     ]
   ],
   "fabriquen": [
@@ -40865,6 +41735,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title3",
       "art-9",
       "Artículo 9. Obligaciones de los fabricantes."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title34",
+      "art-566",
+      "Artículo 566."
     ]
   ],
   "fabricado": [
@@ -43343,6 +44219,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "articulo-quinto-modificacion-de-la-ley-58-2003-de-17-de-dici",
       "Artículo quinto. Modificación de la Ley 58/2003, de 17 "
+    ],
+    [
+      "BOE-A-2023-16650",
+      "title2",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "falte": [
@@ -43561,6 +44443,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "art-7",
       "Artículo 7. Procedimiento."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title28",
+      "art-626",
+      "Artículo 626."
     ]
   ],
   "facture": [
@@ -44105,6 +44993,54 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title11",
       "art-75",
       "Artículo 75. Control del Plan."
+    ],
+    [
+      "BOE-A-2026-7442",
+      "title5",
+      "art-15",
+      "Artículo 15. Toma de posesión y discurso de ingreso."
+    ],
+    [
+      "BOE-A-2013-13616",
+      "title3",
+      "art-25",
+      "Artículo 25. Personal laboral del sector público estata"
+    ],
+    [
+      "BOE-A-2009-20765",
+      "title3",
+      "art-25",
+      "Artículo 25. Personal laboral del sector público estata"
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title27",
+      "art-320",
+      "Artículo 320."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title27",
+      "art-322",
+      "Artículo 322."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title27",
+      "art-329",
+      "Artículo 329."
+    ],
+    [
+      "BOE-A-1994-10830",
+      "title5",
+      "art-156",
+      "Artículo 156."
+    ],
+    [
+      "BOE-A-2008-20744",
+      "title3",
+      "art-25",
+      "Artículo 25. Personal laboral del sector público estata"
     ]
   ],
   "farmacia": [
@@ -45087,6 +46023,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title6",
       "art-197",
       "Artículo 197."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title30",
+      "art-399-bis",
+      "Artículo 399 bis."
     ]
   ],
   "favorezca": [
@@ -45281,6 +46223,48 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "articulo-segundo-modificacion-del-texto-refundido-de-la-ley-",
       "Artículo segundo. Modificación del Texto Refundido de l"
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title17",
+      "art-188",
+      "Artículo 188."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title22",
+      "art-260",
+      "Artículo 260."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title22",
+      "art-286-bis",
+      "Artículo 286 bis."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title33",
+      "art-510",
+      "Artículo 510."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title33",
+      "art-537",
+      "Artículo 537."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title35",
+      "art-583",
+      "Artículo 583."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title28",
+      "art-634",
+      "Artículo 634."
     ]
   ],
   "falsificacion": [
@@ -45439,6 +46423,54 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title4",
       "art-16",
       "Artículo 16. Formato y características."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title7",
+      "art-127-bis",
+      "Artículo 127 bis."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title29",
+      "art-362-bis",
+      "Artículo 362 bis."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title30",
+      "art-392",
+      "Artículo 392."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title30",
+      "art-399",
+      "Artículo 399."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title30",
+      "art-399-bis",
+      "Artículo 399 bis."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title18",
+      "art-282-bis",
+      "Artículo 282 bis."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title20",
+      "art-335",
+      "Artículo 335."
+    ],
+    [
+      "BOE-A-2006-13555",
+      "title6",
+      "art-58",
+      "Artículo 58. Responsabilidad por infracciones."
     ]
   ],
   "factico": [
@@ -46067,6 +47099,156 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "articulo-noveno-modificacion-del-reglamento-sobre-condicione",
       "Artículo noveno. Modificación del Reglamento sobre cond"
+    ],
+    [
+      "BOE-A-2009-18004",
+      "title9",
+      "art-79",
+      "Artículo 79. Plazos generales."
+    ],
+    [
+      "BOE-A-2009-20765",
+      "title6",
+      "art-87",
+      "Artículo 87. Tasas de la Propiedad Industrial: Marcas."
+    ],
+    [
+      "BOE-A-2009-20765",
+      "title6",
+      "art-89",
+      "Artículo 89. Tasas de la Propiedad Industrial: Diseño I"
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title32",
+      "art-471-bis",
+      "Artículo 471 bis."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title3",
+      "art-14",
+      "Artículo 14."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title3",
+      "art-14-bis",
+      "Artículo 14 bis."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title7",
+      "art-142",
+      "Artículo 142."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title20",
+      "art-367-quater",
+      "Artículo 367 quáter."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title30",
+      "art-655",
+      "Artículo 655."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title31",
+      "art-670",
+      "Artículo 670."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title32",
+      "art-733",
+      "Artículo 733."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title37",
+      "art-783",
+      "Artículo 783."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title38",
+      "art-785",
+      "Artículo 785."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title38",
+      "art-787-ter",
+      "Artículo 787 ter."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title38",
+      "art-789",
+      "Artículo 789."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title39",
+      "art-792",
+      "Artículo 792."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title40",
+      "art-794",
+      "Artículo 794."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title52",
+      "art-851",
+      "Artículo 851."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title52",
+      "art-887",
+      "Artículo 887."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title52",
+      "art-893",
+      "Artículo 893."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title52",
+      "art-893-bis",
+      "Artículo 893 bis a)"
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title52",
+      "art-900",
+      "Artículo 900."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title53",
+      "art-954",
+      "Artículo 954."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title54",
+      "art-975",
+      "Artículo 975."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title55",
+      "art-994",
+      "Artículo 994."
     ]
   ],
   "fallecieren": [
@@ -46075,6 +47257,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "art-9",
       "Artículo 9."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title29",
+      "art-382-bis",
+      "Artículo 382 bis."
     ]
   ],
   "falsificado": [
@@ -46137,6 +47325,18 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title6",
       "art-197",
       "Artículo 197."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title30",
+      "art-392",
+      "Artículo 392."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title30",
+      "art-399",
+      "Artículo 399."
     ]
   ],
   "falsas": [
@@ -46517,6 +47717,54 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title10",
       "art-95",
       "Artículo 95. Faltas graves."
+    ],
+    [
+      "BOE-A-2013-11728",
+      "title1",
+      "art-8",
+      "Artículo 8. Requisitos aplicables a los sitios web de l"
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title22",
+      "art-238",
+      "Artículo 238."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title22",
+      "art-239",
+      "Artículo 239."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title22",
+      "art-282",
+      "Artículo 282."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title22",
+      "art-284",
+      "Artículo 284."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title25",
+      "art-312",
+      "Artículo 312."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title32",
+      "art-471-bis",
+      "Artículo 471 bis."
+    ],
+    [
+      "BOE-A-2006-13555",
+      "title2",
+      "art-23",
+      "Artículo 23. Cancelación."
     ]
   ],
   "farmaceuticas": [
@@ -46903,6 +48151,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "articulo-noveno-tasas-del-ministerio-de-sanidad-y-consumo-y-",
       "Artículo noveno. Tasas del Ministerio de Sanidad y Cons"
+    ],
+    [
+      "BOE-A-2013-11728",
+      "title1",
+      "art-13",
+      "Artículo 13. Códigos de conducta."
     ]
   ],
   "faltando": [
@@ -46959,6 +48213,42 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "articulo-unico-modificaciones-de-la-ley-organica-del-poder-j",
       "Artículo único. Modificaciones de la Ley Orgánica del P"
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title15",
+      "art-176",
+      "Artículo 176."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title30",
+      "art-390",
+      "Artículo 390."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title31",
+      "art-408",
+      "Artículo 408."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title33",
+      "art-526",
+      "Artículo 526."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title36",
+      "art-615-bis",
+      "Artículo 615 bis."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title19",
+      "art-321",
+      "Artículo 321."
     ]
   ],
   "faltaran": [
@@ -47895,6 +49185,30 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title2",
       "art-12",
       "Artículo 12. Constancia de la consulta, queja, reclamac"
+    ],
+    [
+      "BOE-A-2011-4038",
+      "title1",
+      "art-4",
+      "Artículo 4. Control y actuación administrativa."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title22",
+      "art-270",
+      "Artículo 270."
+    ],
+    [
+      "BOE-A-2023-16650",
+      "title3",
+      "art-14",
+      "Artículo 14. Relaciones con las administraciones públic"
+    ],
+    [
+      "BOE-A-2007-22440",
+      "title2",
+      "art-5",
+      "Artículo 5. Modificaciones de la Ley 59/2003, de 19 de "
     ]
   ],
   "fallado": [
@@ -47915,6 +49229,18 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "articulo-segundo-modificacion-de-la-ley-de-enjuiciamiento-cr",
       "Artículo segundo. Modificación de la Ley de Enjuiciamie"
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title7",
+      "art-155",
+      "Artículo 155."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title52",
+      "art-906",
+      "Artículo 906."
     ]
   ],
   "faltar": [
@@ -48037,6 +49363,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title10",
       "art-95",
       "Artículo 95. Faltas graves."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title32",
+      "art-460",
+      "Artículo 460."
     ]
   ],
   "facultativos": [
@@ -48567,6 +49899,96 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title7",
       "art-34",
       "Artículo 34. Procesos selectivos de ingreso, promoción "
+    ],
+    [
+      "BOE-A-2013-13616",
+      "title3",
+      "art-29",
+      "Artículo 29. Retribuciones de los miembros de las Carre"
+    ],
+    [
+      "BOE-A-2013-13616",
+      "title4",
+      "art-38",
+      "Artículo 38. Determinación inicial de las pensiones del"
+    ],
+    [
+      "BOE-A-2009-20765",
+      "title3",
+      "art-32",
+      "Artículo 32. Retribuciones de los miembros de las Carre"
+    ],
+    [
+      "BOE-A-2009-20765",
+      "title4",
+      "art-40",
+      "Artículo 40. Determinación inicial de las pensiones del"
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title5",
+      "art-98",
+      "Artículo 98."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title5",
+      "art-105",
+      "Artículo 105."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title22",
+      "art-303",
+      "Artículo 303."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title29",
+      "art-372",
+      "Artículo 372."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title20",
+      "art-348",
+      "Artículo 348."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title20",
+      "art-351",
+      "Artículo 351."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title20",
+      "art-352",
+      "Artículo 352."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title32",
+      "art-746",
+      "Artículo 746."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title55",
+      "art-991",
+      "Artículo 991."
+    ],
+    [
+      "BOE-A-2008-20744",
+      "title3",
+      "art-32",
+      "Artículo 32. Retribuciones de los miembros de las Carre"
+    ],
+    [
+      "BOE-A-2008-20744",
+      "title4",
+      "art-40",
+      "Artículo 40. Determinación inicial de las pensiones del"
     ]
   ],
   "faltaren": [
@@ -48611,6 +50033,24 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title2",
       "articulo-treinta-y-siete",
       "Artículo treinta y siete"
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title32",
+      "art-459",
+      "Artículo 459."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title34",
+      "art-556",
+      "Artículo 556."
+    ],
+    [
+      "BOE-A-1994-10830",
+      "title3",
+      "art-101",
+      "Artículo 101."
     ]
   ],
   "fallecidos": [
@@ -48793,6 +50233,36 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title2",
       "art-44",
       "Artículo 44. Personas beneficiarias."
+    ],
+    [
+      "BOE-A-2013-13616",
+      "title4",
+      "art-39",
+      "Artículo 39. Determinación inicial de las pensiones esp"
+    ],
+    [
+      "BOE-A-2011-20638",
+      "title3",
+      "art-5",
+      "Artículo 5. Normas sobre determinación y revalorización"
+    ],
+    [
+      "BOE-A-2009-20765",
+      "title4",
+      "art-41",
+      "Artículo 41. Determinación inicial y cuantía de las pen"
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title9",
+      "art-142-bis",
+      "Artículo 142 bis."
+    ],
+    [
+      "BOE-A-2008-20744",
+      "title4",
+      "art-41",
+      "Artículo 41. Determinación inicial y cuantía de las pen"
     ]
   ],
   "falsedades": [
@@ -48903,6 +50373,48 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title2",
       "articulo-veintiocho-incremento-de-pensiones-de-clases-pasiva",
       "Artículo veintiocho. Incremento de pensiones de Clases "
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title24",
+      "art-305",
+      "Artículo 305."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title24",
+      "art-307",
+      "Artículo 307."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title24",
+      "art-307-ter",
+      "Artículo 307 ter."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title24",
+      "art-308",
+      "Artículo 308."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title30",
+      "art-391",
+      "Artículo 391."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title30",
+      "art-392",
+      "Artículo 392."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title30",
+      "art-395",
+      "Artículo 395."
     ]
   ],
   "facultara": [
@@ -49165,6 +50677,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2023-16650",
+      "title2",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "favorecen": [
@@ -49253,6 +50771,18 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title10",
       "art-95",
       "Artículo 95. Faltas graves."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title24",
+      "art-306",
+      "Artículo 306."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title24",
+      "art-308",
+      "Artículo 308."
     ]
   ],
   "facilitador": [
@@ -49297,6 +50827,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title4",
       "art-127",
       "Artículo 127. Requisitos de organización y funcionamien"
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title5",
+      "art-109",
+      "Artículo 109."
     ]
   ],
   "facticos": [
@@ -49615,6 +51151,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title4",
       "art-53",
       "Artículo 53. Causas de denegación."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title29",
+      "art-362-quinquies",
+      "Artículo 362 quinquies."
     ]
   ],
   "falseen": [
@@ -50059,6 +51601,24 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title8",
       "articulo-treinta-y-cuatro",
       "Artículo treinta y cuatro."
+    ],
+    [
+      "BOE-A-2013-11728",
+      "title1",
+      "art-5",
+      "Artículo 5. Comunicación e intercambio de información e"
+    ],
+    [
+      "BOE-A-2013-11728",
+      "title1",
+      "art-7",
+      "Artículo 7. Sitio web de las autoridades competentes de"
+    ],
+    [
+      "BOE-A-2013-11728",
+      "title1",
+      "art-10",
+      "Artículo 10. Requisitos de la dispensación y el uso rac"
     ]
   ],
   "fallecimientos": [
@@ -50249,6 +51809,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "art-7",
       "Artículo 7. Emisión de certificado por el Registro e in"
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title11",
+      "art-156-bis",
+      "Artículo 156 bis."
     ]
   ],
   "fallecido": [
@@ -50875,6 +52441,54 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "art-6",
       "Artículo 6. Derecho de acceso."
+    ],
+    [
+      "BOE-A-2013-13616",
+      "title4",
+      "art-38",
+      "Artículo 38. Determinación inicial de las pensiones del"
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title3",
+      "art-31-ter",
+      "Artículo 31 ter."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title7",
+      "art-127-ter",
+      "Artículo 127 ter."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title11",
+      "art-156-bis",
+      "Artículo 156 bis."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title46",
+      "art-803-ter-e",
+      "Artículo 803 ter e. Objeto."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title53",
+      "art-955",
+      "Artículo 955."
+    ],
+    [
+      "BOE-A-1994-10830",
+      "title3",
+      "art-88",
+      "Artículo 88."
+    ],
+    [
+      "BOE-A-2026-4518",
+      "title4",
+      "art-23",
+      "Artículo 23. Direcciones de investigación técnica."
     ]
   ],
   "fabriles": [
@@ -51139,6 +52753,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title2",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title34",
+      "art-570",
+      "Artículo 570."
     ]
   ],
   "fabricarse": [
@@ -51671,6 +53291,24 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title3",
       "art-9",
       "Artículo 9. Obligaciones de los fabricantes."
+    ],
+    [
+      "BOE-A-1990-30735",
+      "title2",
+      "art-9",
+      "Artículo 9. Cooperativas Agroalimentarias."
+    ],
+    [
+      "BOE-A-1990-30735",
+      "title2",
+      "art-11",
+      "Artículo 11. Cooperativas del Mar."
+    ],
+    [
+      "BOE-A-2023-16650",
+      "title2",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "fabricadas": [
@@ -51881,6 +53519,24 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title8",
       "art-32",
       "Artículo 32. Funciones del organismo que ejecute el IFG"
+    ],
+    [
+      "BOE-A-2013-13616",
+      "title5",
+      "art-54",
+      "Artículo 54. Avales para garantizar valores de renta fi"
+    ],
+    [
+      "BOE-A-2009-20765",
+      "title5",
+      "art-57",
+      "Artículo 57. Avales para garantizar valores de renta fi"
+    ],
+    [
+      "BOE-A-2008-20744",
+      "title5",
+      "art-57",
+      "Artículo 57. Avales para garantizar valores de renta fi"
     ]
   ],
   "falso": [
@@ -51955,6 +53611,78 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title5",
       "art-27",
       "Artículo 27. Reserva para inversiones en Canarias."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title29",
+      "art-362-ter",
+      "Artículo 362 ter."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title30",
+      "art-392",
+      "Artículo 392."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title30",
+      "art-393",
+      "Artículo 393."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title30",
+      "art-394",
+      "Artículo 394."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title30",
+      "art-396",
+      "Artículo 396."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title30",
+      "art-397",
+      "Artículo 397."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title32",
+      "art-458",
+      "Artículo 458."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title32",
+      "art-462",
+      "Artículo 462."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title32",
+      "art-471-bis",
+      "Artículo 471 bis."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title20",
+      "art-433",
+      "Artículo 433."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title20",
+      "art-452",
+      "Artículo 452."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title32",
+      "art-715",
+      "Artículo 715."
     ]
   ],
   "fallezca": [
@@ -52049,6 +53777,18 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "articulo-decimoquinto-modificacion-de-la-ley-1-2000-de-7-de-",
       "Artículo decimoquinto. Modificación de la Ley 1/2000, d"
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title7",
+      "art-148",
+      "Artículo 148."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title20",
+      "art-351",
+      "Artículo 351."
     ]
   ],
   "fallar": [
@@ -52155,6 +53895,36 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "articulo-segundo-modificacion-del-texto-refundido-de-la-ley-",
       "Artículo segundo. Modificación del Texto Refundido de l"
+    ],
+    [
+      "BOE-A-2010-17861",
+      "title4",
+      "art-29",
+      "Artículo 29. Cese."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title32",
+      "art-458",
+      "Artículo 458."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title32",
+      "art-471-bis",
+      "Artículo 471 bis."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title33",
+      "art-502",
+      "Artículo 502."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title8",
+      "art-181",
+      "Artículo 181."
     ]
   ],
   "favorecidos": [
@@ -52501,6 +54271,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title3",
       "art-20",
       "Artículo 20. Retribución de la actividad de distribució"
+    ],
+    [
+      "BOE-A-2013-13616",
+      "title6",
+      "art-96",
+      "Artículo 96. Tasa del Instituto de Contabilidad y Audit"
     ]
   ],
   "facturando": [
@@ -52809,6 +54585,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title4",
       "art-33-bis",
       "Artículo 33 bis. Peaje de salida del Punto Virtual de B"
+    ],
+    [
+      "BOE-A-1999-10035",
+      "title2",
+      "art-30",
+      "Artículo 30. Tasa por inspección, control y elaboración"
     ]
   ],
   "faltan": [
@@ -52927,6 +54709,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title4",
       "art-33-bis",
       "Artículo 33 bis. Peaje de salida del Punto Virtual de B"
+    ],
+    [
+      "BOE-A-2026-5714",
+      "title1",
+      "art-3",
+      "Artículo 3. Procedimiento para solicitar el reconocimie"
     ]
   ],
   "farmacologico": [
@@ -53251,6 +55039,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title2",
       "art-4",
       "Artículo 4. Prescripciones específicas de estabilidad a"
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title36",
+      "art-613",
+      "Artículo 613."
     ]
   ],
   "fabrique": [
@@ -53349,6 +55143,48 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2011-4038",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title22",
+      "art-270",
+      "Artículo 270."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title22",
+      "art-273",
+      "Artículo 273."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title22",
+      "art-274",
+      "Artículo 274."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title29",
+      "art-361",
+      "Artículo 361."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title29",
+      "art-371",
+      "Artículo 371."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title30",
+      "art-386",
+      "Artículo 386."
     ]
   ],
   "farmaceutico": [
@@ -53825,6 +55661,36 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "articulo-noveno-tasas-del-ministerio-de-sanidad-y-consumo-y-",
       "Artículo noveno. Tasas del Ministerio de Sanidad y Cons"
+    ],
+    [
+      "BOE-A-2013-11728",
+      "title1",
+      "art-3",
+      "Artículo 3. Condiciones de la venta a distancia al públ"
+    ],
+    [
+      "BOE-A-2013-11728",
+      "title1",
+      "art-4",
+      "Artículo 4. Comunicación previa de la actividad."
+    ],
+    [
+      "BOE-A-2013-11728",
+      "title1",
+      "art-8",
+      "Artículo 8. Requisitos aplicables a los sitios web de l"
+    ],
+    [
+      "BOE-A-2013-11728",
+      "title1",
+      "art-10",
+      "Artículo 10. Requisitos de la dispensación y el uso rac"
+    ],
+    [
+      "BOE-A-2013-11728",
+      "title1",
+      "art-11",
+      "Artículo 11. Transporte del medicamento y entrega al us"
     ]
   ],
   "farmacologia": [
@@ -53923,6 +55789,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title4",
       "art-58",
       "Artículo 58. Etiquetado de los medicamentos homeopático"
+    ],
+    [
+      "BOE-A-2006-13555",
+      "title2",
+      "art-11",
+      "Artículo 11. Denominación de la variedad."
     ]
   ],
   "facturarse": [
@@ -54519,6 +56391,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title2",
       "art-20-bis",
       "Artículo 20 bis. Atención a las diferencias individuale"
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title32",
+      "art-451",
+      "Artículo 451."
     ]
   ],
   "favorece": [
@@ -54569,6 +56447,30 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title2",
       "art-6",
       "Artículo 6. Ámbitos de actuación del voluntariado."
+    ],
+    [
+      "BOE-A-2013-13616",
+      "title6",
+      "art-83",
+      "Artículo 83. Tasas en materia de telecomunicaciones."
+    ],
+    [
+      "BOE-A-2011-20638",
+      "title4",
+      "art-9",
+      "Artículo 9. Tasas en materia de telecomunicaciones."
+    ],
+    [
+      "BOE-A-2009-20765",
+      "title6",
+      "art-86",
+      "Artículo 86. Cuantificación de la tasa por reserva del "
+    ],
+    [
+      "BOE-A-2008-20744",
+      "title6",
+      "art-77",
+      "Artículo 77. Cuantificación de la tasa por reserva del "
     ]
   ],
   "facilitadores": [
@@ -54711,6 +56613,18 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title10",
       "art-92",
       "Artículo 92. Procedimiento para la financiación pública"
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title17",
+      "art-180",
+      "Artículo 180."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title17",
+      "art-181",
+      "Artículo 181."
     ]
   ],
   "favorecedora": [
@@ -54825,6 +56739,18 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title2",
       "articulo-ochenta-y-cinco",
       "Artículo ochenta y cinco"
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title22",
+      "art-251",
+      "Artículo 251."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title34",
+      "art-561",
+      "Artículo 561."
     ]
   ],
   "facilitarla": [
@@ -54955,6 +56881,30 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "art-7",
       "Artículo 7. Emisión de certificado por el Registro e in"
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title4",
+      "art-83",
+      "Artículo 83."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title5",
+      "art-106",
+      "Artículo 106."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title22",
+      "art-260",
+      "Artículo 260."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title19",
+      "art-311",
+      "Artículo 311."
     ]
   ],
   "facilitarlos": [
@@ -55037,6 +56987,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title8",
       "art-156",
       "Artículo 156."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title4",
+      "art-49",
+      "Artículo 49."
     ]
   ],
   "factu": [
@@ -55051,6 +57007,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title5",
       "art-17",
       "Artículo 17. Posibilidad de remisión de información por"
+    ],
+    [
+      "BOE-A-2012-14696",
+      "title3",
+      "art-6",
+      "Artículo 6. Contenido de la factura."
     ]
   ],
   "favorecidas": [
@@ -55165,6 +57127,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title6",
       "art-197",
       "Artículo 197."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title22",
+      "art-283",
+      "Artículo 283."
     ]
   ],
   "falle": [
@@ -55179,6 +57147,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title3",
       "art-70",
       "Artículo 70. Cambio de operador y conservación de los n"
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title19",
+      "art-305",
+      "Artículo 305."
     ]
   ],
   "faenen": [
@@ -55637,6 +57611,60 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title2",
       "art-15",
       "Artículo 15. Fondos mínimos."
+    ],
+    [
+      "BOE-A-2026-5877",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto, finalidad y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2026-5877",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2026-5877",
+      "title1",
+      "art-3",
+      "Artículo 3. Delimitación cartográfica."
+    ],
+    [
+      "BOE-A-2026-5877",
+      "title1",
+      "art-4",
+      "Artículo 4. Protección general."
+    ],
+    [
+      "BOE-A-2026-5877",
+      "title1",
+      "art-5",
+      "Artículo 5. Regulación del fondeo de buques y embarcaci"
+    ],
+    [
+      "BOE-A-2026-5877",
+      "title1",
+      "art-6",
+      "Artículo 6. Autorización para la instalación de sistema"
+    ],
+    [
+      "BOE-A-2026-5877",
+      "title1",
+      "art-8",
+      "Artículo 8. Seguimiento."
+    ],
+    [
+      "BOE-A-2026-5877",
+      "title1",
+      "art-9",
+      "Artículo 9. Difusión y sensibilización."
+    ],
+    [
+      "BOE-A-2026-5877",
+      "title1",
+      "art-11",
+      "Artículo 11. Investigación y restauración."
     ]
   ],
   "falda": [
@@ -55689,6 +57717,18 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title3",
       "art-17",
       "Artículo 17. Responsabilidad por las infracciones."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title30",
+      "art-386",
+      "Artículo 386."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title30",
+      "art-389",
+      "Artículo 389."
     ]
   ],
   "faiip": [
@@ -55881,6 +57921,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title3",
       "art-53",
       "Artículo 53. Personas demandantes de servicios de emple"
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title3",
+      "art-17",
+      "Artículo 17."
     ]
   ],
   "facultando": [
@@ -56161,6 +58207,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title6",
       "art-78",
       "Artículo 78. Modificación de la Ley 20/1987, sobre tasa"
+    ],
+    [
+      "BOE-A-2009-20765",
+      "title6",
+      "art-90",
+      "Artículo 90. Tasas de la Propiedad Industrial: Patentes"
     ]
   ],
   "fal": [
@@ -56259,6 +58311,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title6",
       "art-198",
       "Artículo 198."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title27",
+      "art-327",
+      "Artículo 327."
     ]
   ],
   "fallecieron": [
@@ -56475,6 +58533,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title6",
       "art-18",
       "Artículo 18. Procedimiento sancionador."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title39",
+      "art-790",
+      "Artículo 790."
     ]
   ],
   "facility": [
@@ -56649,6 +58713,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title3",
       "art-3",
       "Artículo 3. Garantías de abastecimiento y dispensación."
+    ],
+    [
+      "BOE-A-2013-11728",
+      "title1",
+      "art-10",
+      "Artículo 10. Requisitos de la dispensación y el uso rac"
     ]
   ],
   "farmacodinamicos": [
@@ -56855,6 +58925,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title4",
       "art-42",
       "Artículo 42. Enajenación de viviendas ocupadas."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title8",
+      "art-132",
+      "Artículo 132."
     ]
   ],
   "familiarmente": [
@@ -56889,6 +58965,36 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title2",
       "art-16-sexies",
       "Artículo 16 sexies. Cesión de inmuebles para el uso de "
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title3",
+      "art-30",
+      "Artículo 30."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title4",
+      "art-33",
+      "Artículo 33."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title22",
+      "art-284",
+      "Artículo 284."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title22",
+      "art-285",
+      "Artículo 285."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title22",
+      "art-288",
+      "Artículo 288."
     ]
   ],
   "fabrico": [
@@ -56909,6 +59015,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "art-10",
       "Artículo 10."
+    ],
+    [
+      "BOE-A-2011-4038",
+      "title1",
+      "art-9",
+      "Artículo 9. Evaluación de la conformidad."
     ]
   ],
   "fasciculos": [
@@ -56973,6 +59085,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title4",
       "art-46",
       "Artículo 46. Obsequios o favores."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title17",
+      "art-184",
+      "Artículo 184."
     ]
   ],
   "favoritismos": [
@@ -57117,6 +59235,18 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title5",
       "art-217",
       "Artículo 217."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title11",
+      "art-156-bis",
+      "Artículo 156 bis."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title22",
+      "art-249",
+      "Artículo 249."
     ]
   ],
   "fagot": [
@@ -57247,6 +59377,212 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title2",
       "art-5",
       "Artículo 5. Medidas para que los poderes públicos prese"
+    ]
+  ],
+  "faenado": [
+    [
+      "BOE-A-2020-8296",
+      "title1",
+      "art-6",
+      "Artículo 6. Animales subvencionables y requisitos."
+    ]
+  ],
+  "favorecieren": [
+    [
+      "BOE-A-1995-25444",
+      "title11",
+      "art-156-bis",
+      "Artículo 156 bis."
+    ]
+  ],
+  "fama": [
+    [
+      "BOE-A-1995-25444",
+      "title14",
+      "art-171",
+      "Artículo 171."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title20",
+      "art-208",
+      "Artículo 208."
+    ]
+  ],
+  "facilitare": [
+    [
+      "BOE-A-1995-25444",
+      "title17",
+      "art-189",
+      "Artículo 189."
+    ]
+  ],
+  "fabricaren": [
+    [
+      "BOE-A-1995-25444",
+      "title22",
+      "art-249",
+      "Artículo 249."
+    ]
+  ],
+  "falsearan": [
+    [
+      "BOE-A-1995-25444",
+      "title22",
+      "art-282-bis",
+      "Artículo 282 bis."
+    ]
+  ],
+  "falsearen": [
+    [
+      "BOE-A-1995-25444",
+      "title22",
+      "art-290",
+      "Artículo 290."
+    ]
+  ],
+  "favoreciere": [
+    [
+      "BOE-A-1995-25444",
+      "title25",
+      "art-313",
+      "Artículo 313."
+    ]
+  ],
+  "fabricarlo": [
+    [
+      "BOE-A-1995-25444",
+      "title29",
+      "art-362",
+      "Artículo 362."
+    ]
+  ],
+  "fabricando": [
+    [
+      "BOE-A-1995-25444",
+      "title29",
+      "art-363",
+      "Artículo 363."
+    ]
+  ],
+  "falsificare": [
+    [
+      "BOE-A-1995-25444",
+      "title30",
+      "art-389",
+      "Artículo 389."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title30",
+      "art-394",
+      "Artículo 394."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title30",
+      "art-399",
+      "Artículo 399."
+    ]
+  ],
+  "falsificadores": [
+    [
+      "BOE-A-1995-25444",
+      "title30",
+      "art-393",
+      "Artículo 393."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title30",
+      "art-394",
+      "Artículo 394."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title30",
+      "art-396",
+      "Artículo 396."
+    ]
+  ],
+  "falsifique": [
+    [
+      "BOE-A-1995-25444",
+      "title30",
+      "art-399-bis",
+      "Artículo 399 bis."
+    ]
+  ],
+  "falseare": [
+    [
+      "BOE-A-1995-25444",
+      "title31",
+      "art-433-bis",
+      "Artículo 433 bis."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title35",
+      "art-598",
+      "Artículo 598."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title35",
+      "art-603",
+      "Artículo 603."
+    ]
+  ],
+  "falsificadas": [
+    [
+      "BOE-A-1995-25444",
+      "title32",
+      "art-471-bis",
+      "Artículo 471 bis."
+    ]
+  ],
+  "fallara": [
+    [
+      "BOE-A-1882-6036",
+      "title4",
+      "art-86",
+      "Artículo 86."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title4",
+      "art-88",
+      "Artículo 88."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title32",
+      "art-700",
+      "Artículo 700."
+    ]
+  ],
+  "fallaren": [
+    [
+      "BOE-A-1882-6036",
+      "title13",
+      "art-251",
+      "Artículo 251."
+    ]
+  ],
+  "fallados": [
+    [
+      "BOE-A-1882-6036",
+      "title13",
+      "art-251",
+      "Artículo 251."
+    ]
+  ],
+  "faxes": [
+    [
+      "BOE-A-1882-6036",
+      "title23",
+      "art-579",
+      "Artículo 579. De la correspondencia escrita o telegráfi"
     ]
   ]
 };

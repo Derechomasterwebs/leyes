@@ -2465,6 +2465,78 @@ window.BOE_SEARCH_SHARDS["jo"] = {
       "title10",
       "art-82",
       "Artículo 82. De las convocatorias de ayudas dirigidas a"
+    ],
+    [
+      "BOE-A-2013-13616",
+      "title2",
+      "art-15",
+      "Artículo 15. Módulo económico de distribución de fondos"
+    ],
+    [
+      "BOE-A-2013-13616",
+      "title8",
+      "art-128",
+      "Artículo 128. Bases y tipos de cotización a la Segurida"
+    ],
+    [
+      "BOE-A-2011-20638",
+      "title2",
+      "art-4",
+      "Artículo 4. Reordenación del tiempo de trabajo de los e"
+    ],
+    [
+      "BOE-A-2009-20765",
+      "title2",
+      "art-17",
+      "Artículo 17. Módulo económico de distribución de fondos"
+    ],
+    [
+      "BOE-A-2009-20765",
+      "title8",
+      "art-129",
+      "Artículo 129. Bases y tipos de cotización a la Segurida"
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title4",
+      "art-49",
+      "Artículo 49."
+    ],
+    [
+      "BOE-A-1990-30735",
+      "title2",
+      "art-8",
+      "Artículo 8. Cooperativas de Trabajo Asociado."
+    ],
+    [
+      "BOE-A-1990-30735",
+      "title2",
+      "art-10",
+      "Artículo 10. Cooperativas de Explotación Comunitaria de"
+    ],
+    [
+      "BOE-A-2023-16650",
+      "title3",
+      "art-15",
+      "Artículo 15. Participación política."
+    ],
+    [
+      "BOE-A-2023-16650",
+      "title4",
+      "art-23",
+      "Artículo 23. Participación política."
+    ],
+    [
+      "BOE-A-2008-20744",
+      "title2",
+      "art-17",
+      "Artículo 17. Módulo económico de distribución de fondos"
+    ],
+    [
+      "BOE-A-2008-20744",
+      "title8",
+      "art-120",
+      "Artículo 120. Bases y tipos de cotización a la Segurida"
     ]
   ],
   "joven": [
@@ -2857,6 +2929,12 @@ window.BOE_SEARCH_SHARDS["jo"] = {
       "title3",
       "art-135",
       "Artículo 135. Evaluación del Bono Alquiler Joven y del "
+    ],
+    [
+      "BOE-A-2026-5713",
+      "title4",
+      "art-11",
+      "Artículo 11. Otros umbrales indicativos."
     ]
   ],
   "joyas": [
@@ -3035,6 +3113,12 @@ window.BOE_SEARCH_SHARDS["jo"] = {
       "title31",
       "art-1593",
       "Artículo 1593."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title32",
+      "art-722",
+      "Artículo 722."
     ]
   ],
   "jornal": [

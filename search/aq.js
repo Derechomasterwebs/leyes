@@ -15,6 +15,18 @@ window.BOE_SEARCH_SHARDS["aq"] = {
       "title31",
       "art-1566",
       "Artículo 1566."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title14",
+      "art-167",
+      "Artículo 167."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title36",
+      "art-607-bis",
+      "Artículo 607 bis."
     ]
   ],
   "aquejadas": [
@@ -47,6 +59,14 @@ window.BOE_SEARCH_SHARDS["aq"] = {
       "title1",
       "art-3",
       "Artículo 3. Requisito previo para la venta de los produ"
+    ]
+  ],
+  "aquejado": [
+    [
+      "BOE-A-1995-25444",
+      "title4",
+      "art-80",
+      "Artículo 80."
     ]
   ]
 };

@@ -115,6 +115,18 @@ window.BOE_SEARCH_SHARDS["xx"] = {
       "title6",
       "art-123",
       "Artículo 123. Límites a respetar para el movimiento de "
+    ],
+    [
+      "BOE-A-2020-5899",
+      "title1",
+      "articulo-cuarto-modificacion-del-real-decreto-1363-2018-de-2",
+      "Artículo cuarto. Modificación del Real Decreto 1363/201"
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title31",
+      "art-407",
+      "Artículo 407."
     ]
   ],
   "xxii": [
@@ -177,6 +189,54 @@ window.BOE_SEARCH_SHARDS["xx"] = {
       "title3",
       "art-103",
       "Artículo 103. Importe de la ayuda."
+    ],
+    [
+      "BOE-A-2020-5899",
+      "title1",
+      "articulo-cuarto-modificacion-del-real-decreto-1363-2018-de-2",
+      "Artículo cuarto. Modificación del Real Decreto 1363/201"
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title4",
+      "art-36",
+      "Artículo 36."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title4",
+      "art-76",
+      "Artículo 76."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title4",
+      "art-78",
+      "Artículo 78."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title4",
+      "art-78-bis",
+      "Artículo 78 bis."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title4",
+      "art-90",
+      "Artículo 90."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title4",
+      "art-92",
+      "Artículo 92."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title31",
+      "art-407",
+      "Artículo 407."
     ]
   ],
   "xxiii": [
@@ -209,6 +269,18 @@ window.BOE_SEARCH_SHARDS["xx"] = {
       "title3",
       "art-93",
       "Artículo 93. Beneficiarios y requisitos generales."
+    ],
+    [
+      "BOE-A-2020-5899",
+      "title1",
+      "articulo-cuarto-modificacion-del-real-decreto-1363-2018-de-2",
+      "Artículo cuarto. Modificación del Real Decreto 1363/201"
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title31",
+      "art-407",
+      "Artículo 407."
     ]
   ],
   "xxiv": [
@@ -259,6 +331,12 @@ window.BOE_SEARCH_SHARDS["xx"] = {
       "title4",
       "art-106",
       "Artículo 106. Declaración gráfica de superficies."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title31",
+      "art-407",
+      "Artículo 407."
     ]
   ],
   "xxvi": [
@@ -351,6 +429,14 @@ window.BOE_SEARCH_SHARDS["xx"] = {
       "title2",
       "articulo-decimosexto-modificacion-de-la-ley-62-2003-de-30-de",
       "Artículo decimosexto. Modificación de la Ley 62/2003, d"
+    ]
+  ],
+  "xxx": [
+    [
+      "BOE-A-2020-5899",
+      "title1",
+      "articulo-cuarto-modificacion-del-real-decreto-1363-2018-de-2",
+      "Artículo cuarto. Modificación del Real Decreto 1363/201"
     ]
   ]
 };

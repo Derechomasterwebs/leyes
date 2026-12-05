@@ -25,6 +25,216 @@ window.BOE_SEARCH_SHARDS["cs"] = {
       "title1",
       "art-1",
       "Artículo 1. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2008-591",
+      "title1",
+      "articulo-unico-creacion-de-la-agencia-estatal-consejo-superi",
+      "Artículo único. Creación de la Agencia Estatal Consejo "
+    ],
+    [
+      "BOE-A-2008-591",
+      "title2",
+      "art-1",
+      "Artículo 1. Denominación y naturaleza."
+    ],
+    [
+      "BOE-A-2008-591",
+      "title2",
+      "art-2",
+      "Artículo 2. Adscripción y sede."
+    ],
+    [
+      "BOE-A-2008-591",
+      "title2",
+      "art-3",
+      "Artículo 3. Régimen jurídico."
+    ],
+    [
+      "BOE-A-2008-591",
+      "title2",
+      "art-4",
+      "Artículo 4. Objeto."
+    ],
+    [
+      "BOE-A-2008-591",
+      "title2",
+      "art-5",
+      "Artículo 5. Funciones."
+    ],
+    [
+      "BOE-A-2008-591",
+      "title2",
+      "art-6",
+      "Artículo 6. Creación y participación en otras entidades"
+    ],
+    [
+      "BOE-A-2008-591",
+      "title3",
+      "art-7",
+      "Artículo 7. Órganos de gobierno, ejecutivos y de apoyo."
+    ],
+    [
+      "BOE-A-2008-591",
+      "title3",
+      "art-11",
+      "Artículo 11. Presidente del CSIC."
+    ],
+    [
+      "BOE-A-2008-591",
+      "title3",
+      "art-12",
+      "Artículo 12. Composición del Consejo Rector."
+    ],
+    [
+      "BOE-A-2008-591",
+      "title3",
+      "art-13",
+      "Artículo 13. Funciones del Consejo Rector."
+    ],
+    [
+      "BOE-A-2008-591",
+      "title3",
+      "art-15",
+      "Artículo 15. Comité Científico Asesor."
+    ],
+    [
+      "BOE-A-2008-591",
+      "title3",
+      "art-18",
+      "Artículo 18. Vicepresidencias."
+    ],
+    [
+      "BOE-A-2008-591",
+      "title3",
+      "art-19",
+      "Artículo 19. Secretaría General."
+    ],
+    [
+      "BOE-A-2008-591",
+      "title3",
+      "art-20",
+      "Artículo 20. Otros órganos directivos."
+    ],
+    [
+      "BOE-A-2008-591",
+      "title4",
+      "art-22",
+      "Artículo 22. Principios de actuación."
+    ],
+    [
+      "BOE-A-2008-591",
+      "title4",
+      "art-23",
+      "Artículo 23. Contrato de Gestión."
+    ],
+    [
+      "BOE-A-2008-591",
+      "title4",
+      "art-25",
+      "Artículo 25. El Plan de acción anual, la Memoria anual "
+    ],
+    [
+      "BOE-A-2008-591",
+      "title4",
+      "art-26",
+      "Artículo 26. Organización de la actividad investigadora"
+    ],
+    [
+      "BOE-A-2008-591",
+      "title4",
+      "art-26-bis",
+      "Artículo 26 bis. Creación de los Centros Nacionales Ins"
+    ],
+    [
+      "BOE-A-2008-591",
+      "title4",
+      "art-27",
+      "Artículo 27. Evaluación de la actividad investigadora."
+    ],
+    [
+      "BOE-A-2008-591",
+      "title5",
+      "art-28",
+      "Artículo 28. Contratación."
+    ],
+    [
+      "BOE-A-2008-591",
+      "title5",
+      "art-29",
+      "Artículo 29. Patrimonio."
+    ],
+    [
+      "BOE-A-2008-591",
+      "title5",
+      "art-30",
+      "Artículo 30. Régimen de personal."
+    ],
+    [
+      "BOE-A-2008-591",
+      "title5",
+      "art-31",
+      "Artículo 31. Acceso y selección de personal."
+    ],
+    [
+      "BOE-A-2008-591",
+      "title5",
+      "art-32",
+      "Artículo 32. Autorización para la realización de labore"
+    ],
+    [
+      "BOE-A-2008-591",
+      "title5",
+      "art-33",
+      "Artículo 33. Régimen retributivo."
+    ],
+    [
+      "BOE-A-2008-591",
+      "title5",
+      "art-34",
+      "Artículo 34. Carrera profesional."
+    ],
+    [
+      "BOE-A-2008-591",
+      "title5",
+      "art-35",
+      "Artículo 35. Prestación a tiempo parcial."
+    ],
+    [
+      "BOE-A-2008-591",
+      "title6",
+      "art-37",
+      "Artículo 37. Financiación."
+    ],
+    [
+      "BOE-A-2008-591",
+      "title6",
+      "art-39",
+      "Artículo 39. Contabilidad."
+    ],
+    [
+      "BOE-A-2008-591",
+      "title6",
+      "art-40",
+      "Artículo 40. Control de la gestión económico-financiera"
+    ],
+    [
+      "BOE-A-2008-591",
+      "title7",
+      "art-42",
+      "Artículo 42. Asesoramiento jurídico y representación y "
+    ],
+    [
+      "BOE-A-2001-16975",
+      "title1",
+      "art-13",
+      "Artículo 13. La Comisión Delegada para la Investigación"
+    ],
+    [
+      "BOE-A-2021-20371",
+      "title1",
+      "art-3",
+      "Artículo 3. Autoridad científica."
     ]
   ],
   "csp": [

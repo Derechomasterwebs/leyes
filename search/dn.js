@@ -187,6 +187,12 @@ window.BOE_SEARCH_SHARDS["dn"] = {
       "title1",
       "art-15",
       "Artículo 15. Resolución."
+    ],
+    [
+      "BOE-A-2013-13616",
+      "title1",
+      "art-9",
+      "Artículo 9. Créditos vinculantes."
     ]
   ],
   "dnsh": [

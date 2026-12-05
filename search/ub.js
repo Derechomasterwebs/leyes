@@ -1575,6 +1575,18 @@ window.BOE_SEARCH_SHARDS["ub"] = {
       "title8",
       "art-49",
       "Artículo 49. Acuerdo para la gestión de las áreas de re"
+    ],
+    [
+      "BOE-A-2011-4817",
+      "title2",
+      "art-5",
+      "Artículo 5. Calificación o estatuto sanitario."
+    ],
+    [
+      "BOE-A-1964-7544",
+      "title5",
+      "articulo-veintiocho",
+      "Artículo veintiocho."
     ]
   ],
   "ubicados": [
@@ -3585,6 +3597,12 @@ window.BOE_SEARCH_SHARDS["ub"] = {
       "title3",
       "art-84",
       "Artículo 84."
+    ],
+    [
+      "BOE-A-2020-2110",
+      "title2",
+      "art-5",
+      "Artículo 5. Condiciones sobre bioseguridad, infraestruc"
     ]
   ],
   "ubicaciones": [
@@ -3755,6 +3773,18 @@ window.BOE_SEARCH_SHARDS["ub"] = {
       "title5",
       "art-10",
       "Artículo 10. Almacenamiento."
+    ],
+    [
+      "BOE-A-2020-2110",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2026-5877",
+      "title1",
+      "art-4",
+      "Artículo 4. Protección general."
     ]
   ],
   "ubiquen": [
@@ -4255,6 +4285,24 @@ window.BOE_SEARCH_SHARDS["ub"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-20-2011-de-21-de-julio",
       "Artículo único. Modificación de la Ley 20/2011, de 21 d"
+    ],
+    [
+      "BOE-A-2020-2110",
+      "title1",
+      "art-3",
+      "Artículo 3. Clasificación de las explotaciones de ganad"
+    ],
+    [
+      "BOE-A-2020-2110",
+      "title2",
+      "art-7",
+      "Artículo 7. Condiciones sobre ubicación y separación sa"
+    ],
+    [
+      "BOE-A-2020-2110",
+      "title3",
+      "art-14",
+      "Artículo 14. Registro de explotaciones de ganado porcin"
     ]
   ],
   "ubica": [
@@ -5039,6 +5087,36 @@ window.BOE_SEARCH_SHARDS["ub"] = {
       "title1",
       "art-5",
       "Artículo 5. Información sobre el servicio de atención a"
+    ],
+    [
+      "BOE-A-2013-11728",
+      "title1",
+      "art-4",
+      "Artículo 4. Comunicación previa de la actividad."
+    ],
+    [
+      "BOE-A-2013-11728",
+      "title1",
+      "art-14",
+      "Artículo 14. Inspección."
+    ],
+    [
+      "BOE-A-2013-13616",
+      "title6",
+      "art-83",
+      "Artículo 83. Tasas en materia de telecomunicaciones."
+    ],
+    [
+      "BOE-A-2020-5899",
+      "title1",
+      "articulo-tercero-modificacion-del-real-decreto-1338-2018-de-",
+      "Artículo tercero. Modificación del Real Decreto 1338/20"
+    ],
+    [
+      "BOE-A-2011-20638",
+      "title4",
+      "art-9",
+      "Artículo 9. Tasas en materia de telecomunicaciones."
     ]
   ],
   "ubicarla": [
@@ -5579,6 +5657,12 @@ window.BOE_SEARCH_SHARDS["ub"] = {
       "title3",
       "art-29",
       "Artículo 29. Designación del director por la Administra"
+    ],
+    [
+      "BOE-A-2020-8296",
+      "title1",
+      "art-8",
+      "Artículo 8. Tramitación, resolución, pago y control de "
     ]
   ],
   "ubicaran": [
@@ -5771,6 +5855,12 @@ window.BOE_SEARCH_SHARDS["ub"] = {
       "title2",
       "art-4",
       "Artículo 4. Ubicación de las Oficinas de Atención al Ci"
+    ],
+    [
+      "BOE-A-2020-2110",
+      "title3",
+      "art-15",
+      "Artículo 15. Autorización de nuevas explotaciones, ampl"
     ]
   ],
   "ubicuidad": [

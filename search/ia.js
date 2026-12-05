@@ -51,6 +51,12 @@ window.BOE_SEARCH_SHARDS["ia"] = {
       "title3",
       "art-9",
       "Artículo 9. Reducción en 2020 del rendimiento neto calc"
+    ],
+    [
+      "BOE-A-2020-4666",
+      "title3",
+      "art-17",
+      "Artículo 17. Inscripción de las máquinas."
     ]
   ],
   "ia2023": [
@@ -139,6 +145,48 @@ window.BOE_SEARCH_SHARDS["ia"] = {
       "title12",
       "art-53",
       "Artículo 53. Fin del procedimiento."
+    ]
+  ],
+  "ia2014": [
+    [
+      "BOE-A-2013-13616",
+      "title7",
+      "art-98",
+      "Artículo 98. Cesión de rendimientos recaudatorios del I"
+    ],
+    [
+      "BOE-A-2013-13616",
+      "title7",
+      "art-106",
+      "Artículo 106. Cesión de rendimientos recaudatorios del "
+    ]
+  ],
+  "ia2010": [
+    [
+      "BOE-A-2009-20765",
+      "title7",
+      "art-92",
+      "Artículo 92. Cesión de rendimientos recaudatorios del I"
+    ],
+    [
+      "BOE-A-2009-20765",
+      "title7",
+      "art-100",
+      "Artículo 100. Cesión de rendimientos recaudatorios del "
+    ]
+  ],
+  "ia2009": [
+    [
+      "BOE-A-2008-20744",
+      "title7",
+      "art-85",
+      "Artículo 85. Cesión de rendimientos recaudatorios del I"
+    ],
+    [
+      "BOE-A-2008-20744",
+      "title7",
+      "art-93",
+      "Artículo 93. Cesión de rendimientos recaudatorios del I"
     ]
   ]
 };

@@ -2309,6 +2309,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title1",
       "art-14",
       "Artículo 14. Comisión Permanente."
+    ],
+    [
+      "BOE-A-2006-13555",
+      "title5",
+      "art-54",
+      "Artículo 54. Tasa por la realización del ensayo de iden"
     ]
   ],
   "higher": [
@@ -2991,6 +2997,48 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title1",
       "art-7",
       "Artículo 7. Procedimiento."
+    ],
+    [
+      "BOE-A-2026-7442",
+      "title7",
+      "art-37",
+      "Artículo 37. Junta Directiva."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title32",
+      "art-455",
+      "Artículo 455."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title32",
+      "art-456",
+      "Artículo 456."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title32",
+      "art-463",
+      "Artículo 463."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title33",
+      "art-510",
+      "Artículo 510."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title27",
+      "art-621-ter",
+      "Artículo 621 ter."
+    ],
+    [
+      "BOE-A-2025-7097",
+      "title3",
+      "art-19",
+      "Artículo 19. Solicitud y documentación necesaria para l"
     ]
   ],
   "hipoteca": [
@@ -4363,6 +4411,36 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title2",
       "art-53",
       "Artículo 53. Personas beneficiarias."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title9",
+      "art-140-bis",
+      "Artículo 140 bis."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title22",
+      "art-544-ter",
+      "Artículo 544 ter."
+    ],
+    [
+      "BOE-A-2026-5713",
+      "title4",
+      "art-10",
+      "Artículo 10. Deducciones de la renta familiar."
+    ],
+    [
+      "BOE-A-2026-5714",
+      "title1",
+      "art-4",
+      "Artículo 4. Colectivos de especial protección."
+    ],
+    [
+      "BOE-A-2026-2548",
+      "title1",
+      "art-2",
+      "Artículo 2. Revalorización de las pensiones y de otras "
     ]
   ],
   "hijos": [
@@ -6319,6 +6397,30 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title7",
       "art-38",
       "Artículo 38. Cursos de actualización, especialización y"
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title4",
+      "art-46",
+      "Artículo 46."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title9",
+      "art-140-bis",
+      "Artículo 140 bis."
+    ],
+    [
+      "BOE-A-2026-5713",
+      "title4",
+      "art-10",
+      "Artículo 10. Deducciones de la renta familiar."
+    ],
+    [
+      "BOE-A-2026-2548",
+      "title1",
+      "art-2",
+      "Artículo 2. Revalorización de las pensiones y de otras "
     ]
   ],
   "historica": [
@@ -9821,6 +9923,24 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title2",
       "art-5",
       "Artículo 5. Contenido del registro."
+    ],
+    [
+      "BOE-A-2023-17169",
+      "title1",
+      "art-5",
+      "Artículo 5. El Pleno."
+    ],
+    [
+      "BOE-A-2023-16650",
+      "title3",
+      "art-8",
+      "Artículo 8. Protección y promoción de la lengua de sign"
+    ],
+    [
+      "BOE-A-2010-14304",
+      "title1",
+      "art-1",
+      "Artículo 1. Naturaleza y constitución."
     ]
   ],
   "hidraulica": [
@@ -15099,6 +15219,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title1",
       "art-10",
       "Artículo 10. Materias sometidas a informe preceptivo de"
+    ],
+    [
+      "BOE-A-2020-2110",
+      "title2",
+      "art-9",
+      "Artículo 9. Gestión de estiércoles en la explotación."
     ]
   ],
   "hicieron": [
@@ -17847,6 +17973,18 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title3",
       "art-5",
       "Artículo 5. Sistemas de selección."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title29",
+      "art-362",
+      "Artículo 362."
+    ],
+    [
+      "BOE-A-2007-22440",
+      "title1",
+      "art-2",
+      "Artículo 2. Obligación de disponer de un medio de inter"
     ]
   ],
   "hipotecar": [
@@ -18335,6 +18473,192 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title2",
       "art-4",
       "Artículo 4. Procedimiento para la homologación."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title17",
+      "art-185",
+      "Artículo 185."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title21",
+      "art-225-bis",
+      "Artículo 225 bis."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title22",
+      "art-242",
+      "Artículo 242."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title22",
+      "art-256",
+      "Artículo 256."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title30",
+      "art-392",
+      "Artículo 392."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title30",
+      "art-393",
+      "Artículo 393."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title30",
+      "art-394",
+      "Artículo 394."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title30",
+      "art-396",
+      "Artículo 396."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title30",
+      "art-399",
+      "Artículo 399."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title35",
+      "art-594",
+      "Artículo 594."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title3",
+      "art-44",
+      "Artículo 44."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title8",
+      "art-171",
+      "Artículo 171."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title8",
+      "art-175",
+      "Artículo 175."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title11",
+      "art-232",
+      "Artículo 232."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title19",
+      "art-309-bis",
+      "Artículo 309 bis."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title20",
+      "art-379",
+      "Artículo 379."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title20",
+      "art-396",
+      "Artículo 396."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title20",
+      "art-397",
+      "Artículo 397."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title20",
+      "art-429",
+      "Artículo 429."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title20",
+      "art-446",
+      "Artículo 446."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title20",
+      "art-453",
+      "Artículo 453."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title21",
+      "art-498",
+      "Artículo 498."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title21",
+      "art-501",
+      "Artículo 501."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title23",
+      "art-550",
+      "Artículo 550."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title25",
+      "art-593",
+      "Artículo 593."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title31",
+      "art-670",
+      "Artículo 670."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title32",
+      "art-698",
+      "Artículo 698."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title32",
+      "art-709",
+      "Artículo 709."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title47",
+      "art-809",
+      "Artículo 809."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title47",
+      "art-810",
+      "Artículo 810."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title52",
+      "art-893-bis-2",
+      "Artículo 893 bis b)"
     ]
   ],
   "hipotecarias": [
@@ -18565,6 +18889,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title5",
       "art-43",
       "Artículo 43."
+    ],
+    [
+      "BOE-A-1964-7544",
+      "title2",
+      "articulo-doce",
+      "Artículo doce."
     ]
   ],
   "hipotecado": [
@@ -19019,6 +19349,60 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title29",
       "art-1515",
       "Artículo 1515."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title14",
+      "art-169",
+      "Artículo 169."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title4",
+      "art-71",
+      "Artículo 71."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title10",
+      "art-199",
+      "Artículo 199."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title18",
+      "art-293",
+      "Artículo 293."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title18",
+      "art-297",
+      "Artículo 297."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title20",
+      "art-453",
+      "Artículo 453."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title20",
+      "art-472",
+      "Artículo 472."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title21",
+      "art-492",
+      "Artículo 492."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title37",
+      "art-782",
+      "Artículo 782."
     ]
   ],
   "hicieran": [
@@ -19207,6 +19591,24 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title1",
       "articulo-primero",
       "Artículo primero."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title5",
+      "art-110",
+      "Artículo 110."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title21",
+      "art-504",
+      "Artículo 504."
+    ],
+    [
+      "BOE-A-1994-10830",
+      "title3",
+      "art-88",
+      "Artículo 88."
     ]
   ],
   "hitos": [
@@ -19587,6 +19989,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title7",
       "art-63",
       "Artículo 63. Compatibilidad de las ayudas."
+    ],
+    [
+      "BOE-A-2020-2110",
+      "title4",
+      "art-18",
+      "Artículo 18. Mesa de ordenación de los sectores ganader"
     ]
   ],
   "hidroelectricos": [
@@ -20053,6 +20461,36 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title1",
       "art-86",
       "Artículo 86. Sucesión de empresas, contratas y concesio"
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title22",
+      "art-264",
+      "Artículo 264."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title29",
+      "art-369",
+      "Artículo 369."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title6",
+      "art-118",
+      "Artículo 118."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title16",
+      "art-269",
+      "Artículo 269."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title21",
+      "art-497",
+      "Artículo 497."
     ]
   ],
   "hipocarbonicos": [
@@ -20377,6 +20815,18 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title1",
       "articulo-septimo",
       "Artículo séptimo."
+    ],
+    [
+      "BOE-A-2009-18004",
+      "title5",
+      "art-54",
+      "Artículo 54. Supuestos de equiparación a pérdida total."
+    ],
+    [
+      "BOE-A-2009-18004",
+      "title9",
+      "art-79",
+      "Artículo 79. Plazos generales."
     ]
   ],
   "higienicas": [
@@ -23881,6 +24331,24 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title1",
       "art-11",
       "Artículo 11. Arbitrio sobre Importaciones y Entregas de"
+    ],
+    [
+      "BOE-A-2020-2110",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2020-2110",
+      "title2",
+      "art-5",
+      "Artículo 5. Condiciones sobre bioseguridad, infraestruc"
+    ],
+    [
+      "BOE-A-2020-2110",
+      "title2",
+      "art-7",
+      "Artículo 7. Condiciones sobre ubicación y separación sa"
     ]
   ],
   "hibridada": [
@@ -24243,6 +24711,36 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title1",
       "articulo-primero-modificacion-del-plan-general-de-contabilid",
       "Artículo primero. Modificación del Plan General de Cont"
+    ],
+    [
+      "BOE-A-2013-13616",
+      "title7",
+      "art-117",
+      "Artículo 117. Subvenciones a las Entidades locales por "
+    ],
+    [
+      "BOE-A-2020-2110",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2020-2110",
+      "title1",
+      "art-3",
+      "Artículo 3. Clasificación de las explotaciones de ganad"
+    ],
+    [
+      "BOE-A-2006-13555",
+      "title2",
+      "art-4",
+      "Artículo 4. Inscripción en el Registro de variedades co"
+    ],
+    [
+      "BOE-A-2007-19321",
+      "title3",
+      "art-14",
+      "Artículo 14. Infracciones."
     ]
   ],
   "hibridaciones": [
@@ -24603,6 +25101,24 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title1",
       "articulo-octavo-tasas-de-aeropuertos-espanoles-y-navegacion-",
       "Artículo octavo. Tasas de Aeropuertos Españoles y Naveg"
+    ],
+    [
+      "BOE-A-2013-13616",
+      "title6",
+      "art-86",
+      "Artículo 86. Prestaciones Patrimoniales de carácter púb"
+    ],
+    [
+      "BOE-A-2009-20765",
+      "title6",
+      "art-83",
+      "Artículo 83. Tasa de aproximación."
+    ],
+    [
+      "BOE-A-2026-5713",
+      "title2",
+      "art-6",
+      "Artículo 6. Cuantías adicionales."
     ]
   ],
   "higienica": [
@@ -25527,6 +26043,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title4",
       "art-30",
       "Artículo 30. Ayudas a los servicios de transporte marít"
+    ],
+    [
+      "BOE-A-2026-5877",
+      "title1",
+      "art-3",
+      "Artículo 3. Delimitación cartográfica."
     ]
   ],
   "historicidad": [
@@ -27773,6 +28295,14 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y ámbito de aplicación."
+    ]
+  ],
+  "hipertexto": [
+    [
+      "BOE-A-2013-11728",
+      "title1",
+      "art-6",
+      "Artículo 6. Sitio web de la Agencia Española de Medicam"
     ]
   ]
 };

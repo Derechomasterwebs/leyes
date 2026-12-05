@@ -331,6 +331,72 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title6",
       "art-30",
       "Artículo 30. Cumplimiento de los requisitos y méritos d"
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title2",
+      "art-20",
+      "Artículo 20."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title22",
+      "art-301",
+      "Artículo 301."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title29",
+      "art-368",
+      "Artículo 368."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title29",
+      "art-371",
+      "Artículo 371."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title29",
+      "art-374",
+      "Artículo 374."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title29",
+      "art-376",
+      "Artículo 376."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title29",
+      "art-379",
+      "Artículo 379."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title29",
+      "art-383",
+      "Artículo 383."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title16",
+      "art-263-bis",
+      "Artículo 263 bis."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title20",
+      "art-367-ter",
+      "Artículo 367 ter."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title42",
+      "art-796",
+      "Artículo 796."
     ]
   ],
   "psicologicos": [
@@ -725,6 +791,24 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title4",
       "art-42",
       "Artículo 42. Funciones del departamento de orientación."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title17",
+      "art-183-bis",
+      "Artículo 183 bis."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title22",
+      "art-544-ter",
+      "Artículo 544 ter."
+    ],
+    [
+      "BOE-A-2023-16650",
+      "title3",
+      "art-12",
+      "Artículo 12. Acceso a los bienes y servicios a disposic"
     ]
   ],
   "psiquiatricos": [
@@ -1053,6 +1137,66 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title3",
       "art-6",
       "Artículo 6. Requisitos de las personas aspirantes."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title2",
+      "art-20",
+      "Artículo 20."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title5",
+      "art-101",
+      "Artículo 101."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title11",
+      "art-148",
+      "Artículo 148."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title11",
+      "art-149",
+      "Artículo 149."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title11",
+      "art-156-bis",
+      "Artículo 156 bis."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title12",
+      "art-157",
+      "Artículo 157."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title15",
+      "art-173",
+      "Artículo 173."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title16",
+      "art-177-bis",
+      "Artículo 177 bis."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title17",
+      "art-194-bis",
+      "Artículo 194 bis."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title41",
+      "art-795",
+      "Artículo 795."
     ]
   ],
   "psicologos": [
@@ -1079,6 +1223,18 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title2",
       "art-6",
       "Artículo 6. Licenciados sanitarios."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title22",
+      "art-303",
+      "Artículo 303."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title29",
+      "art-372",
+      "Artículo 372."
     ]
   ],
   "psicologico": [
@@ -1413,6 +1569,18 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title5",
       "art-31",
       "Artículo 31. Incapacidad permanente para el servicio."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title11",
+      "art-153",
+      "Artículo 153."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title28",
+      "art-340-bis",
+      "Artículo 340 bis."
     ]
   ],
   "psiquicamente": [
@@ -1531,6 +1699,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title4",
       "art-9",
       "Artículo 9. Estructura de ciclo de grado superior de ba"
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title20",
+      "art-449-ter",
+      "Artículo 449 ter."
     ]
   ],
   "psiquicas": [
@@ -1817,6 +1991,30 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title6",
       "art-90",
       "Artículo 90. Situación de excedencia."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title9",
+      "art-143",
+      "Artículo 143."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title29",
+      "art-369",
+      "Artículo 369."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title29",
+      "art-370",
+      "Artículo 370."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title36",
+      "art-607-bis",
+      "Artículo 607 bis."
     ]
   ],
   "psicotecnicas": [
@@ -2577,6 +2775,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title6",
       "art-30",
       "Artículo 30. Cumplimiento de los requisitos y méritos d"
+    ],
+    [
+      "BOE-A-2008-20744",
+      "title6",
+      "art-76",
+      "Artículo 76. Tasas de la Jefatura Central de Tráfico."
     ]
   ],
   "psiquiatrico": [
@@ -2627,6 +2831,30 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title7",
       "art-81",
       "Artículo 81. Participación de las provincias, Comunidad"
+    ],
+    [
+      "BOE-A-2013-13616",
+      "title7",
+      "art-112",
+      "Artículo 112. Determinación de las entregas a cuenta."
+    ],
+    [
+      "BOE-A-2009-20765",
+      "title7",
+      "art-106",
+      "Artículo 106. Determinación de las entregas a cuenta."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title5",
+      "art-96",
+      "Artículo 96."
+    ],
+    [
+      "BOE-A-2008-20744",
+      "title7",
+      "art-99",
+      "Artículo 99. Determinación de las entregas a cuenta."
     ]
   ],
   "psicosocial": [

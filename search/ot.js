@@ -8185,6 +8185,12 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title1",
       "articulo-tercero-modificacion-de-las-normas-para-la-formulac",
       "Artículo tercero. Modificación de las Normas para la Fo"
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title11",
+      "art-225",
+      "Artículo 225."
     ]
   ],
   "otorgara": [
@@ -9385,6 +9391,12 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title8",
       "art-94",
       "Artículo 94. Extinción de los títulos habilitantes para"
+    ],
+    [
+      "BOE-A-2020-5899",
+      "title1",
+      "articulo-cuarto-modificacion-del-real-decreto-1363-2018-de-2",
+      "Artículo cuarto. Modificación del Real Decreto 1363/201"
     ]
   ],
   "otorgante": [
@@ -9585,6 +9597,12 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title3",
       "art-20",
       "Artículo 20. Disposiciones adicionales relativas a la o"
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title11",
+      "art-156",
+      "Artículo 156."
     ]
   ],
   "otorgandole": [
@@ -10575,6 +10593,30 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title1",
       "articulo-tercero",
       "Artículo tercero."
+    ],
+    [
+      "BOE-A-2013-13616",
+      "title6",
+      "art-83",
+      "Artículo 83. Tasas en materia de telecomunicaciones."
+    ],
+    [
+      "BOE-A-2011-20638",
+      "title4",
+      "art-9",
+      "Artículo 9. Tasas en materia de telecomunicaciones."
+    ],
+    [
+      "BOE-A-2009-20765",
+      "title6",
+      "art-86",
+      "Artículo 86. Cuantificación de la tasa por reserva del "
+    ],
+    [
+      "BOE-A-2008-20744",
+      "title6",
+      "art-77",
+      "Artículo 77. Cuantificación de la tasa por reserva del "
     ]
   ],
   "otorgarlos": [
@@ -11269,6 +11311,24 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title6",
       "art-35",
       "Artículo 35. Procedimiento de vigilancia de mercado en "
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title32",
+      "art-741",
+      "Artículo 741."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title52",
+      "art-893-bis-2",
+      "Artículo 893 bis b)"
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title54",
+      "art-973",
+      "Artículo 973."
     ]
   ],
   "otorgable": [
@@ -11363,6 +11423,24 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title1",
       "art-6",
       "Artículo 6. Dirección General de Coordinación y Estudio"
+    ],
+    [
+      "BOE-A-2013-13616",
+      "title1",
+      "art-10",
+      "Artículo 10. Competencias específicas en materia de mod"
+    ],
+    [
+      "BOE-A-2009-20765",
+      "title1",
+      "art-11",
+      "Artículo 11. Competencias específicas en materia de mod"
+    ],
+    [
+      "BOE-A-2008-20744",
+      "title1",
+      "art-10",
+      "Artículo 10. Competencias específicas en materia de mod"
     ]
   ],
   "otpce": [
@@ -11891,6 +11969,12 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title7",
       "art-69",
       "Artículo 69. Efectos de las sanciones."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title22",
+      "art-251",
+      "Artículo 251."
     ]
   ],
   "otrosi": [

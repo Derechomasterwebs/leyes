@@ -5135,6 +5135,24 @@ window.BOE_SEARCH_SHARDS["ul"] = {
       "title2",
       "art-16-quater",
       "Artículo 16 quater. Procedimiento para formalizar las c"
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title20",
+      "art-367-ter",
+      "Artículo 367 ter."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title21",
+      "art-520",
+      "Artículo 520."
+    ],
+    [
+      "BOE-A-2006-13555",
+      "title4",
+      "art-47",
+      "Artículo 47. Obligaciones de los receptores."
     ]
   ],
   "ultimaran": [
@@ -5307,6 +5325,12 @@ window.BOE_SEARCH_SHARDS["ul"] = {
       "title3",
       "art-12",
       "Artículo 12."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title24",
+      "art-588-sexies-a",
+      "Artículo 588 sexies a. Necesidad de motivación individu"
     ]
   ],
   "ultimacion": [
@@ -5617,6 +5641,12 @@ window.BOE_SEARCH_SHARDS["ul"] = {
       "title5",
       "art-22-bis",
       "Artículo 22 bis. Universidades."
+    ],
+    [
+      "BOE-A-2020-5899",
+      "title1",
+      "articulo-cuarto-modificacion-del-real-decreto-1363-2018-de-2",
+      "Artículo cuarto. Modificación del Real Decreto 1363/201"
     ]
   ],
   "ultimados": [
@@ -5839,6 +5869,12 @@ window.BOE_SEARCH_SHARDS["ul"] = {
       "title9",
       "art-210",
       "Artículo 210. Medidas de intervención."
+    ],
+    [
+      "BOE-A-1999-10035",
+      "title2",
+      "art-30",
+      "Artículo 30. Tasa por inspección, control y elaboración"
     ]
   ],
   "ultraperiferica": [
@@ -6033,6 +6069,12 @@ window.BOE_SEARCH_SHARDS["ul"] = {
       "title5",
       "art-25-bis",
       "Artículo 25 bis. Fomento de la cultura."
+    ],
+    [
+      "BOE-A-2013-13616",
+      "title7",
+      "art-127",
+      "Artículo 127. Fondos de Compensación Interterritorial."
     ]
   ],
   "ultrarrapida": [
@@ -6201,6 +6243,12 @@ window.BOE_SEARCH_SHARDS["ul"] = {
       "title12",
       "art-215",
       "Artículo 215. Modificación de la Ley 38/1992, de 28 de "
+    ],
+    [
+      "BOE-A-2013-13616",
+      "title5",
+      "art-53",
+      "Artículo 53. Importe de los Avales del Estado."
     ]
   ],
   "ultimara": [
@@ -6265,6 +6313,12 @@ window.BOE_SEARCH_SHARDS["ul"] = {
       "title26",
       "art-1135",
       "Artículo 1135."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title20",
+      "art-484",
+      "Artículo 484."
     ]
   ],
   "ultraactividad": [
@@ -6575,6 +6629,28 @@ window.BOE_SEARCH_SHARDS["ul"] = {
       "title7",
       "art-33",
       "Artículo 33. Alturas mínimas en vuelos con reglas de vu"
+    ]
+  ],
+  "ultraje": [
+    [
+      "BOE-A-1995-25444",
+      "title33",
+      "art-526",
+      "Artículo 526."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title36",
+      "art-611",
+      "Artículo 611."
+    ]
+  ],
+  "ultrajes": [
+    [
+      "BOE-A-1995-25444",
+      "title33",
+      "art-543",
+      "Artículo 543."
     ]
   ]
 };

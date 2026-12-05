@@ -109,6 +109,12 @@ window.BOE_SEARCH_SHARDS["gl"] = {
       "title4",
       "art-21",
       "Artículo 21. Pruebas de la fase de oposición."
+    ],
+    [
+      "BOE-A-2020-11417",
+      "title3",
+      "art-5",
+      "Artículo 5. Criterios de evaluación y promoción en Educ"
     ]
   ],
   "globales": [
@@ -777,6 +783,66 @@ window.BOE_SEARCH_SHARDS["gl"] = {
       "title9",
       "art-78",
       "Artículo 78."
+    ],
+    [
+      "BOE-A-2013-13616",
+      "title3",
+      "art-24",
+      "Artículo 24. Retribuciones de los funcionarios del Esta"
+    ],
+    [
+      "BOE-A-2013-13616",
+      "title7",
+      "art-117",
+      "Artículo 117. Subvenciones a las Entidades locales por "
+    ],
+    [
+      "BOE-A-2011-20638",
+      "title2",
+      "art-2",
+      "Artículo 2. Retribuciones del personal y altos cargos d"
+    ],
+    [
+      "BOE-A-2009-20765",
+      "title3",
+      "art-28",
+      "Artículo 28. Retribuciones de los funcionarios del Esta"
+    ],
+    [
+      "BOE-A-2009-20765",
+      "title7",
+      "art-111",
+      "Artículo 111. Subvenciones a las Entidades locales por "
+    ],
+    [
+      "BOE-A-2008-20744",
+      "title3",
+      "art-28",
+      "Artículo 28. Retribuciones de los funcionarios del Esta"
+    ],
+    [
+      "BOE-A-2008-20744",
+      "title7",
+      "art-104",
+      "Artículo 104. Subvenciones a las Entidades locales por "
+    ],
+    [
+      "BOE-A-2024-519",
+      "title1",
+      "art-3",
+      "Artículo 3. Consejo de Seguridad Nacional."
+    ],
+    [
+      "BOE-A-2024-519",
+      "title1",
+      "art-6",
+      "Artículo 6. Comisión Delegada del Gobierno para la Agen"
+    ],
+    [
+      "BOE-A-2007-22440",
+      "title1",
+      "art-1",
+      "Artículo 1. Medidas de impulso de la factura electrónic"
     ]
   ],
   "global": [
@@ -1759,6 +1825,18 @@ window.BOE_SEARCH_SHARDS["gl"] = {
       "title5",
       "art-57",
       "Artículo 57. Sistema de formación continua."
+    ],
+    [
+      "BOE-A-2023-16650",
+      "title3",
+      "art-12",
+      "Artículo 12. Acceso a los bienes y servicios a disposic"
+    ],
+    [
+      "BOE-A-2023-16650",
+      "title4",
+      "art-20",
+      "Artículo 20. Acceso a los bienes y servicios a disposic"
     ]
   ],
   "glp": [
@@ -1995,6 +2073,12 @@ window.BOE_SEARCH_SHARDS["gl"] = {
       "title1",
       "articulo-octavo-modificacion-del-reglamento-tecnico-de-distr",
       "Artículo octavo. Modificación del Reglamento técnico de"
+    ],
+    [
+      "BOE-A-2013-13616",
+      "title7",
+      "art-117",
+      "Artículo 117. Subvenciones a las Entidades locales por "
     ]
   ],
   "globos": [

@@ -33,6 +33,12 @@ window.BOE_SEARCH_SHARDS["fg"] = {
       "title6",
       "art-87",
       "Artículo 87. Importe."
+    ],
+    [
+      "BOE-A-2013-13616",
+      "title6",
+      "art-86",
+      "Artículo 86. Prestaciones Patrimoniales de carácter púb"
     ]
   ],
   "fgee": [

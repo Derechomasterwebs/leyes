@@ -241,6 +241,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title6",
       "art-61",
       "Artículo 61. Funciones del Coordinador de Seguridad en "
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title36",
+      "art-612",
+      "Artículo 612."
     ]
   ],
   "rol": [
@@ -647,6 +653,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title1",
       "art-8",
       "Artículo 8. Medidas de control."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title36",
+      "art-612",
+      "Artículo 612."
     ]
   ],
   "rotacion": [
@@ -995,6 +1007,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-28-2005-de-26-de-dicie",
       "Artículo único. Modificación de la Ley 28/2005, de 26 d"
+    ],
+    [
+      "BOE-A-2026-7442",
+      "title2",
+      "art-5",
+      "Artículo 5. Emblemas y distintivos."
     ]
   ],
   "rojas": [
@@ -1125,6 +1143,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title1",
       "articulo-septimo-la-comision-general",
       "Artículo séptimo. La Comisión General."
+    ],
+    [
+      "BOE-A-2023-17169",
+      "title1",
+      "art-4",
+      "Artículo 4. Las Vicepresidencias."
     ]
   ],
   "robos": [
@@ -1319,6 +1343,66 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title3",
       "art-59",
       "Artículo 59."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title22",
+      "art-237",
+      "Artículo 237."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title22",
+      "art-238",
+      "Artículo 238."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title22",
+      "art-240",
+      "Artículo 240."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title22",
+      "art-241",
+      "Artículo 241."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title22",
+      "art-242",
+      "Artículo 242."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title22",
+      "art-244",
+      "Artículo 244."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title22",
+      "art-269",
+      "Artículo 269."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title20",
+      "art-328",
+      "Artículo 328."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title20",
+      "art-364",
+      "Artículo 364."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title41",
+      "art-795",
+      "Artículo 795."
     ]
   ],
   "rodio": [
@@ -1455,6 +1539,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title2",
       "art-43",
       "Artículo 43."
+    ],
+    [
+      "BOE-A-2020-2110",
+      "title2",
+      "art-5",
+      "Artículo 5. Condiciones sobre bioseguridad, infraestruc"
     ]
   ],
   "ropas": [
@@ -1743,6 +1833,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title1",
       "art-5",
       "Artículo 5. El Pleno."
+    ],
+    [
+      "BOE-A-2010-14304",
+      "title1",
+      "art-5",
+      "Artículo 5. Organización."
     ]
   ],
   "rotulacion": [
@@ -1843,6 +1939,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title5",
       "art-32",
       "Artículo 32. Requisitos de acceso específicos a los cic"
+    ],
+    [
+      "BOE-A-2026-5877",
+      "title1",
+      "art-6",
+      "Artículo 6. Autorización para la instalación de sistema"
     ]
   ],
   "rotura": [
@@ -1989,6 +2091,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title4",
       "art-35",
       "Artículo 35."
+    ],
+    [
+      "BOE-A-2009-18004",
+      "title5",
+      "art-49",
+      "Artículo 49. Presunciones de exoneración."
     ]
   ],
   "rodaje": [
@@ -2183,6 +2291,18 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title2",
       "art-5",
       "Artículo 5. Restricciones al otorgamiento de apoyo fina"
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title52",
+      "art-867",
+      "Artículo 867."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title52",
+      "art-883",
+      "Artículo 883."
     ]
   ],
   "rodillas": [
@@ -2883,6 +3003,18 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title1",
       "art-3",
       "Artículo 3. Libre circulación."
+    ],
+    [
+      "BOE-A-1964-7544",
+      "title12",
+      "articulo-ochenta-y-dos",
+      "Artículo ochenta y dos."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title23",
+      "art-586",
+      "Artículo 586."
     ]
   ],
   "rotaciones": [
@@ -3131,6 +3263,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title2",
       "articulo-cuarenta-y-nueve",
       "Artículo cuarenta y nueve."
+    ],
+    [
+      "BOE-A-1964-7544",
+      "title14",
+      "articulo-ochenta-y-seis-infracciones",
+      "Artículo ochenta y seis. Infracciones."
     ]
   ],
   "roma": [
@@ -3181,6 +3319,48 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title4",
       "art-26",
       "Artículo 26. Ayuda extraordinaria para renovación de la"
+    ],
+    [
+      "BOE-A-2020-4666",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y fines."
+    ],
+    [
+      "BOE-A-2020-4666",
+      "title2",
+      "art-7",
+      "Artículo 7. Estructuras de seguridad en caso de vuelco."
+    ],
+    [
+      "BOE-A-2020-4666",
+      "title2",
+      "art-11",
+      "Artículo 11. Las marcas de calidad."
+    ],
+    [
+      "BOE-A-2020-4666",
+      "title3",
+      "art-15",
+      "Artículo 15. Estructura de los Registros Oficiales de M"
+    ],
+    [
+      "BOE-A-2020-4666",
+      "title3",
+      "art-17",
+      "Artículo 17. Inscripción de las máquinas."
+    ],
+    [
+      "BOE-A-2020-4666",
+      "title3",
+      "art-18",
+      "Artículo 18. Requisitos mínimos para la inscripción en "
+    ],
+    [
+      "BOE-A-2020-4666",
+      "title3",
+      "art-19",
+      "Artículo 19. Publicidad de la información recogida en l"
     ]
   ],
   "robustos": [
@@ -3345,6 +3525,18 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title4",
+      "art-90",
+      "Artículo 90."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title4",
+      "art-92",
+      "Artículo 92."
     ]
   ],
   "rombica": [
@@ -3655,6 +3847,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title5",
       "art-65",
       "Artículo 65. Romerías, eventos feriados, belenes, cabal"
+    ],
+    [
+      "BOE-A-2007-19321",
+      "title2",
+      "art-7-bis",
+      "Artículo 7 bis. Ferias, exposiciones y concursos, romer"
     ]
   ],
   "roque": [
@@ -3765,6 +3963,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title2",
       "art-3",
       "Artículo 3."
+    ],
+    [
+      "BOE-A-2009-18004",
+      "title5",
+      "art-49",
+      "Artículo 49. Presunciones de exoneración."
     ]
   ],
   "rodenticida": [
@@ -3843,6 +4047,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title5",
       "art-21",
       "Artículo 21. Clasificación de infracciones."
+    ],
+    [
+      "BOE-A-2026-5877",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "romfea": [
@@ -4239,6 +4449,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title3",
       "art-40",
       "Artículo 40. Obligaciones relativas a la producción y c"
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title33",
+      "art-479",
+      "Artículo 479."
     ]
   ],
   "rocodromos": [
@@ -4299,6 +4515,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title43",
       "art-1956",
       "Artículo 1956."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title20",
+      "art-364",
+      "Artículo 364."
     ]
   ],
   "rotandolo": [
@@ -4495,6 +4717,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title5",
       "art-24",
       "Artículo 24. Menciones relativas al envejecimiento del "
+    ],
+    [
+      "BOE-A-2026-7442",
+      "title2",
+      "art-5",
+      "Artículo 5. Emblemas y distintivos."
     ]
   ],
   "rodeen": [
@@ -4511,6 +4739,46 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title1",
       "articulo-undecimo-modificacion-del-reglamento-de-instalacion",
       "Artículo undécimo. Modificación del Reglamento de insta"
+    ]
+  ],
+  "rompimiento": [
+    [
+      "BOE-A-1995-25444",
+      "title22",
+      "art-238",
+      "Artículo 238."
+    ]
+  ],
+  "rogatoria": [
+    [
+      "BOE-A-1995-25444",
+      "title32",
+      "art-458",
+      "Artículo 458."
+    ]
+  ],
+  "robe": [
+    [
+      "BOE-A-1995-25444",
+      "title36",
+      "art-613",
+      "Artículo 613."
+    ]
+  ],
+  "rogara": [
+    [
+      "BOE-A-1882-6036",
+      "title23",
+      "art-559",
+      "Artículo 559."
+    ]
+  ],
+  "rostro": [
+    [
+      "BOE-A-2023-16650",
+      "title2",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ]
 };

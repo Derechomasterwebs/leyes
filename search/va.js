@@ -11613,6 +11613,18 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title6",
       "art-29",
       "Artículo 29. Fases del proceso selectivo."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title4",
+      "art-66",
+      "Artículo 66."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title7",
+      "art-127-bis",
+      "Artículo 127 bis."
     ]
   ],
   "validados": [
@@ -11777,6 +11789,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "art-8",
       "Artículo 8. Gastos subvencionables."
+    ],
+    [
+      "BOE-A-2012-14696",
+      "title3",
+      "art-10",
+      "Artículo 10. Autenticidad e integridad de la factura el"
     ]
   ],
   "vayan": [
@@ -13269,6 +13287,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title4",
       "art-12",
       "Artículo 12. Procedimiento de remisión de documentación"
+    ],
+    [
+      "BOE-A-2008-4730",
+      "title1",
+      "art-6",
+      "Artículo 6. Resultado de las actuaciones de control."
     ]
   ],
   "validada": [
@@ -13735,6 +13759,24 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title6",
       "art-50",
       "Artículo 50. Objeto del programa."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title3",
+      "art-31-bis",
+      "Artículo 31 bis."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title4",
+      "art-91",
+      "Artículo 91."
+    ],
+    [
+      "BOE-A-2007-22440",
+      "title1",
+      "art-3",
+      "Artículo 3. Ofertas públicas de contratación electrónic"
     ]
   ],
   "validaciones": [
@@ -16519,6 +16561,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title4",
       "art-19",
       "Artículo 19. Fases en la modalidad de concurso-oposició"
+    ],
+    [
+      "BOE-A-2006-13555",
+      "title2",
+      "art-19",
+      "Artículo 19. Examen técnico."
     ]
   ],
   "valorizarlas": [
@@ -17713,6 +17761,42 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "articulo-primero-modificacion-del-plan-general-de-contabilid",
       "Artículo primero. Modificación del Plan General de Cont"
+    ],
+    [
+      "BOE-A-2026-7442",
+      "title5",
+      "art-19",
+      "Artículo 19. Derechos de las personas Académicas de Núm"
+    ],
+    [
+      "BOE-A-2026-7442",
+      "title5",
+      "art-25",
+      "Artículo 25. Derechos de las personas Académicas Corres"
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title4",
+      "art-85",
+      "Artículo 85."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title4",
+      "art-90",
+      "Artículo 90."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title4",
+      "art-92",
+      "Artículo 92."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title32",
+      "art-681",
+      "Artículo 681."
     ]
   ],
   "variables": [
@@ -20101,6 +20185,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title14",
       "art-94",
       "Artículo 94. Organización y competencias."
+    ],
+    [
+      "BOE-A-2013-11728",
+      "title1",
+      "art-8",
+      "Artículo 8. Requisitos aplicables a los sitios web de l"
     ]
   ],
   "vacantes": [
@@ -21341,6 +21431,66 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title11",
       "art-60",
       "Artículo 60. Excedencia por cuidado de familiares."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title6",
+      "art-121",
+      "Artículo 121."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title20",
+      "art-346",
+      "Artículo 346."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title20",
+      "art-384",
+      "Artículo 384."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title20",
+      "art-469",
+      "Artículo 469."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title23",
+      "art-588-ter-l",
+      "Artículo 588 ter l. Identificación de los terminales me"
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title30",
+      "art-656",
+      "Artículo 656."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title30",
+      "art-662",
+      "Artículo 662."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title54",
+      "art-962",
+      "Artículo 962."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title54",
+      "art-964",
+      "Artículo 964."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title54",
+      "art-967",
+      "Artículo 967."
     ]
   ],
   "valoraciones": [
@@ -22123,6 +22273,42 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "art-2",
       "Artículo 2. Calificación y grado de discapacidad."
+    ],
+    [
+      "BOE-A-2013-13616",
+      "title3",
+      "art-24",
+      "Artículo 24. Retribuciones de los funcionarios del Esta"
+    ],
+    [
+      "BOE-A-2013-13616",
+      "title3",
+      "art-26",
+      "Artículo 26. Retribuciones del personal de las Fuerzas "
+    ],
+    [
+      "BOE-A-2009-20765",
+      "title3",
+      "art-28",
+      "Artículo 28. Retribuciones de los funcionarios del Esta"
+    ],
+    [
+      "BOE-A-2009-20765",
+      "title3",
+      "art-29",
+      "Artículo 29. Retribuciones del personal de las Fuerzas "
+    ],
+    [
+      "BOE-A-2008-20744",
+      "title3",
+      "art-28",
+      "Artículo 28. Retribuciones de los funcionarios del Esta"
+    ],
+    [
+      "BOE-A-2008-20744",
+      "title3",
+      "art-29",
+      "Artículo 29. Retribuciones del personal de las Fuerzas "
     ]
   ],
   "variable": [
@@ -23333,6 +23519,30 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title6",
       "art-24",
       "Artículo 24. Propuesta de actuación."
+    ],
+    [
+      "BOE-A-2013-13616",
+      "title6",
+      "art-82",
+      "Artículo 82. Tasas."
+    ],
+    [
+      "BOE-A-2009-20765",
+      "title6",
+      "art-81",
+      "Artículo 81. Tasas."
+    ],
+    [
+      "BOE-A-2008-20744",
+      "title6",
+      "art-74",
+      "Artículo 74. Tasas."
+    ],
+    [
+      "BOE-A-2026-4518",
+      "title5",
+      "art-36",
+      "Artículo 36. Régimen retributivo."
     ]
   ],
   "valorando": [
@@ -23707,6 +23917,60 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title5",
       "art-10",
       "Artículo 10. Funciones del Consejo Rector."
+    ],
+    [
+      "BOE-A-2008-591",
+      "title3",
+      "art-13",
+      "Artículo 13. Funciones del Consejo Rector."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title4",
+      "art-36",
+      "Artículo 36."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title4",
+      "art-78",
+      "Artículo 78."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title4",
+      "art-92",
+      "Artículo 92."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title17",
+      "art-181",
+      "Artículo 181."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title22",
+      "art-242",
+      "Artículo 242."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title27",
+      "art-319",
+      "Artículo 319."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title22",
+      "art-544-quinquies",
+      "Artículo 544 quinquies."
+    ],
+    [
+      "BOE-A-2010-14304",
+      "title1",
+      "art-1",
+      "Artículo 1. Naturaleza y constitución."
     ]
   ],
   "vagones": [
@@ -24021,6 +24285,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2009-18004",
+      "title3",
+      "art-33",
+      "Artículo 33. Lugar y plazo de entrega de la mercancía a"
     ]
   ],
   "vascuence": [
@@ -25013,6 +25283,42 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "art-5",
       "Artículo 5. Financiación del Plan."
+    ],
+    [
+      "BOE-A-2020-8296",
+      "title1",
+      "art-12",
+      "Artículo 12. Financiación y distribución territorial de"
+    ],
+    [
+      "BOE-A-2013-13616",
+      "title7",
+      "art-114",
+      "Artículo 114. Participación de los Territorios Históric"
+    ],
+    [
+      "BOE-A-2013-13616",
+      "title7",
+      "art-117",
+      "Artículo 117. Subvenciones a las Entidades locales por "
+    ],
+    [
+      "BOE-A-2009-20765",
+      "title7",
+      "art-108",
+      "Artículo 108. Participación de los Territorios Históric"
+    ],
+    [
+      "BOE-A-2009-20765",
+      "title7",
+      "art-111",
+      "Artículo 111. Subvenciones a las Entidades locales por "
+    ],
+    [
+      "BOE-A-1990-30735",
+      "title1",
+      "art-1",
+      "Artículo 1. Ámbito de aplicación."
     ]
   ],
   "validar": [
@@ -25467,6 +25773,24 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title3",
       "art-5",
       "Artículo 5. Protocolos de Seguridad, Prevención y Contr"
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title4",
+      "art-49",
+      "Artículo 49."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title44",
+      "art-802",
+      "Artículo 802."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title53",
+      "art-954",
+      "Artículo 954."
     ]
   ],
   "valoren": [
@@ -25613,6 +25937,18 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "articulo-tercero-modificacion-de-las-normas-para-la-formulac",
       "Artículo tercero. Modificación de las Normas para la Fo"
+    ],
+    [
+      "BOE-A-2009-20765",
+      "title6",
+      "art-78",
+      "Artículo 78. Impuesto sobre Bienes Inmuebles."
+    ],
+    [
+      "BOE-A-2008-20744",
+      "title6",
+      "art-72",
+      "Artículo 72. Impuesto sobre Bienes Inmuebles."
     ]
   ],
   "variar": [
@@ -25999,6 +26335,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title2",
       "art-12",
       "Artículo 12. Derechos y obligaciones del gestor técnico"
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title7",
+      "art-161",
+      "Artículo 161."
     ]
   ],
   "valorativas": [
@@ -26195,6 +26537,18 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title10",
       "art-95",
       "Artículo 95. Faltas graves."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title22",
+      "art-249",
+      "Artículo 249."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title22",
+      "art-255",
+      "Artículo 255."
     ]
   ],
   "valer": [
@@ -26605,6 +26959,30 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "art-5",
       "Artículo 5. Inventario general de bienes y derechos de "
+    ],
+    [
+      "BOE-A-2009-18004",
+      "title5",
+      "art-63",
+      "Artículo 63. Aplicación del régimen de responsabilidad "
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title22",
+      "art-544-ter",
+      "Artículo 544 ter."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title52",
+      "art-861",
+      "Artículo 861."
+    ],
+    [
+      "BOE-A-1994-10830",
+      "title2",
+      "art-20-bis",
+      "Artículo 20 bis."
     ]
   ],
   "varien": [
@@ -27179,6 +27557,30 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "articulo-decimo-modificacion-de-la-instruccion-tecnica-compl",
       "Artículo décimo. Modificación de la instrucción técnica"
+    ],
+    [
+      "BOE-A-2011-4817",
+      "title2",
+      "art-5",
+      "Artículo 5. Calificación o estatuto sanitario."
+    ],
+    [
+      "BOE-A-2020-5899",
+      "title1",
+      "articulo-segundo-modificacion-del-real-decreto-1179-2018-de-",
+      "Artículo segundo. Modificación del Real Decreto 1179/20"
+    ],
+    [
+      "BOE-A-2026-5877",
+      "title1",
+      "art-4",
+      "Artículo 4. Protección general."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title19",
+      "art-324",
+      "Artículo 324."
     ]
   ],
   "variantes": [
@@ -27671,6 +28073,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "articulo-segundo-modificacion-del-plan-general-de-contabilid",
       "Artículo segundo. Modificación del Plan General de Cont"
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title7",
+      "art-129-bis",
+      "Artículo 129 bis."
     ]
   ],
   "valorados": [
@@ -28039,6 +28447,30 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title10",
       "art-47",
       "Artículo 47. Procedimientos de provisión de puestos de "
+    ],
+    [
+      "BOE-A-2020-8296",
+      "title1",
+      "art-11",
+      "Artículo 11. Modificación de la resolución, incumplimie"
+    ],
+    [
+      "BOE-A-2013-13616",
+      "title6",
+      "art-73",
+      "Artículo 73. Coeficientes de actualización de valores c"
+    ],
+    [
+      "BOE-A-2009-20765",
+      "title6",
+      "art-78",
+      "Artículo 78. Impuesto sobre Bienes Inmuebles."
+    ],
+    [
+      "BOE-A-2008-20744",
+      "title6",
+      "art-72",
+      "Artículo 72. Impuesto sobre Bienes Inmuebles."
     ]
   ],
   "valorizacion": [
@@ -28431,6 +28863,18 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title4",
       "art-6",
       "Artículo 6. Principios básicos de actuación."
+    ],
+    [
+      "BOE-A-2011-4038",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2020-2110",
+      "title2",
+      "art-9",
+      "Artículo 9. Gestión de estiércoles en la explotación."
     ]
   ],
   "vaciados": [
@@ -28591,6 +29035,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2013-13616",
+      "title6",
+      "art-90",
+      "Artículo 90. Tipo de gravamen a la Tasa de actividad."
     ]
   ],
   "valencia": [
@@ -28989,6 +29439,36 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "art-2",
       "Artículo 2."
+    ],
+    [
+      "BOE-A-2013-13616",
+      "title6",
+      "art-86",
+      "Artículo 86. Prestaciones Patrimoniales de carácter púb"
+    ],
+    [
+      "BOE-A-2013-13616",
+      "title6",
+      "art-88",
+      "Artículo 88. Coeficientes correctores de aplicación a l"
+    ],
+    [
+      "BOE-A-2020-15393",
+      "title1",
+      "art-5",
+      "Artículo 5. Creación y constitución de juzgados."
+    ],
+    [
+      "BOE-A-2009-20765",
+      "title6",
+      "art-83",
+      "Artículo 83. Tasa de aproximación."
+    ],
+    [
+      "BOE-A-2008-20744",
+      "title6",
+      "art-81",
+      "Artículo 81. Tasa de aterrizaje."
     ]
   ],
   "valenciana": [
@@ -29447,6 +29927,24 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "art-5",
       "Artículo 5. Financiación del Plan."
+    ],
+    [
+      "BOE-A-2013-13616",
+      "title7",
+      "art-127",
+      "Artículo 127. Fondos de Compensación Interterritorial."
+    ],
+    [
+      "BOE-A-2009-20765",
+      "title7",
+      "art-125",
+      "Artículo 125. Fondos de Compensación Interterritorial."
+    ],
+    [
+      "BOE-A-2008-20744",
+      "title7",
+      "art-117",
+      "Artículo 117. Fondos de Compensación Interterritorial."
     ]
   ],
   "valenciano": [
@@ -29995,6 +30493,18 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title4",
       "art-9",
       "Artículo 9. Composición del Consejo Rector."
+    ],
+    [
+      "BOE-A-2023-17169",
+      "title1",
+      "art-4",
+      "Artículo 4. Las Vicepresidencias."
+    ],
+    [
+      "BOE-A-2023-17169",
+      "title1",
+      "art-5",
+      "Artículo 5. El Pleno."
     ]
   ],
   "valora": [
@@ -30089,6 +30599,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title5",
       "art-27",
       "Artículo 27. Reserva para inversiones en Canarias."
+    ],
+    [
+      "BOE-A-2026-7442",
+      "title8",
+      "art-42",
+      "Artículo 42. Períodos de actividad académica."
     ]
   ],
   "validado": [
@@ -30547,6 +31063,24 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title5",
       "art-9",
       "Artículo 9. Transporte del cemento."
+    ],
+    [
+      "BOE-A-2020-2110",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2020-2110",
+      "title2",
+      "art-5",
+      "Artículo 5. Condiciones sobre bioseguridad, infraestruc"
+    ],
+    [
+      "BOE-A-2020-2110",
+      "title2",
+      "art-10",
+      "Artículo 10. Reducción de emisiones en la explotación."
     ]
   ],
   "varie": [
@@ -31059,6 +31593,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title3",
       "art-35",
       "Artículo 35. Procedimiento de concesión."
+    ],
+    [
+      "BOE-A-2009-18004",
+      "title3",
+      "art-38",
+      "Artículo 38. Revisión del precio del transporte por car"
     ]
   ],
   "variedades": [
@@ -31715,6 +32255,216 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "articulo-unico-objeto-y-ambito-de-aplicacion",
       "Artículo único. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2020-5899",
+      "title1",
+      "articulo-segundo-modificacion-del-real-decreto-1179-2018-de-",
+      "Artículo segundo. Modificación del Real Decreto 1179/20"
+    ],
+    [
+      "BOE-A-2020-4666",
+      "title2",
+      "art-6",
+      "Artículo 6. Condiciones de seguridad."
+    ],
+    [
+      "BOE-A-2020-4666",
+      "title2",
+      "art-7",
+      "Artículo 7. Estructuras de seguridad en caso de vuelco."
+    ],
+    [
+      "BOE-A-2006-13555",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2006-13555",
+      "title1",
+      "art-3",
+      "Artículo 3. Concepto de semillas, plantas de vivero y v"
+    ],
+    [
+      "BOE-A-2006-13555",
+      "title2",
+      "art-4",
+      "Artículo 4. Inscripción en el Registro de variedades co"
+    ],
+    [
+      "BOE-A-2006-13555",
+      "title2",
+      "art-5",
+      "Artículo 5. Naturaleza de la inscripción."
+    ],
+    [
+      "BOE-A-2006-13555",
+      "title2",
+      "art-6",
+      "Artículo 6. Limitaciones a la comercialización de varie"
+    ],
+    [
+      "BOE-A-2006-13555",
+      "title2",
+      "art-7",
+      "Artículo 7. Limitaciones a la comercialización de varie"
+    ],
+    [
+      "BOE-A-2006-13555",
+      "title2",
+      "art-8",
+      "Artículo 8. Excepción científica de experimentación y e"
+    ],
+    [
+      "BOE-A-2006-13555",
+      "title2",
+      "art-9",
+      "Artículo 9. Requisitos que debe cumplir la variedad par"
+    ],
+    [
+      "BOE-A-2006-13555",
+      "title2",
+      "art-10",
+      "Artículo 10. Valor agronómico o de utilización."
+    ],
+    [
+      "BOE-A-2006-13555",
+      "title2",
+      "art-12",
+      "Artículo 12. Iniciación."
+    ],
+    [
+      "BOE-A-2006-13555",
+      "title2",
+      "art-14",
+      "Artículo 14. Publicidad de las solicitudes."
+    ],
+    [
+      "BOE-A-2006-13555",
+      "title2",
+      "art-16",
+      "Artículo 16. Remisión de la solicitud."
+    ],
+    [
+      "BOE-A-2006-13555",
+      "title2",
+      "art-17",
+      "Artículo 17. Examen de fondo."
+    ],
+    [
+      "BOE-A-2006-13555",
+      "title2",
+      "art-19",
+      "Artículo 19. Examen técnico."
+    ],
+    [
+      "BOE-A-2006-13555",
+      "title2",
+      "art-20",
+      "Artículo 20. Resolución del procedimiento."
+    ],
+    [
+      "BOE-A-2006-13555",
+      "title2",
+      "art-22",
+      "Artículo 22. Duración de la inscripción."
+    ],
+    [
+      "BOE-A-2006-13555",
+      "title3",
+      "art-24",
+      "Artículo 24. Producción y comercialización."
+    ],
+    [
+      "BOE-A-2006-13555",
+      "title3",
+      "art-25",
+      "Artículo 25. Variedades objeto de producción y comercia"
+    ],
+    [
+      "BOE-A-2006-13555",
+      "title3",
+      "art-27",
+      "Artículo 27. Requisitos de los procesos de producción y"
+    ],
+    [
+      "BOE-A-2006-13555",
+      "title3",
+      "art-28",
+      "Artículo 28. Zonas especiales de cultivo y producción."
+    ],
+    [
+      "BOE-A-2006-13555",
+      "title3",
+      "art-29",
+      "Artículo 29. Excepciones generales."
+    ],
+    [
+      "BOE-A-2006-13555",
+      "title3",
+      "art-30",
+      "Artículo 30. Uso obligado de la denominación varietal."
+    ],
+    [
+      "BOE-A-2006-13555",
+      "title3",
+      "art-43",
+      "Artículo 43. Verificación de la calidad."
+    ],
+    [
+      "BOE-A-2006-13555",
+      "title4",
+      "art-45",
+      "Artículo 45. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2006-13555",
+      "title4",
+      "art-48",
+      "Artículo 48. Programa nacional de conservación y utiliz"
+    ],
+    [
+      "BOE-A-2006-13555",
+      "title4",
+      "art-51",
+      "Artículo 51. Derechos de los agricultores."
+    ],
+    [
+      "BOE-A-2006-13555",
+      "title5",
+      "art-52",
+      "Artículo 52. Sujetos pasivos y exenciones."
+    ],
+    [
+      "BOE-A-2006-13555",
+      "title5",
+      "art-54",
+      "Artículo 54. Tasa por la realización del ensayo de iden"
+    ],
+    [
+      "BOE-A-2006-13555",
+      "title6",
+      "art-57",
+      "Artículo 57. Delimitación de las infracciones."
+    ],
+    [
+      "BOE-A-2006-13555",
+      "title6",
+      "art-59",
+      "Artículo 59. Competencias sancionadoras."
+    ],
+    [
+      "BOE-A-2006-13555",
+      "title6",
+      "art-61",
+      "Artículo 61. Infracciones graves."
+    ],
+    [
+      "BOE-A-2006-13555",
+      "title6",
+      "art-62",
+      "Artículo 62. Infracciones muy graves."
     ]
   ],
   "vapor": [
@@ -31965,6 +32715,18 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title3",
       "art-7",
       "Artículo 7. Actas de ensayo."
+    ],
+    [
+      "BOE-A-2020-4666",
+      "title2",
+      "art-6",
+      "Artículo 6. Condiciones de seguridad."
+    ],
+    [
+      "BOE-A-2020-4666",
+      "title2",
+      "art-11",
+      "Artículo 11. Las marcas de calidad."
     ]
   ],
   "vaselina": [
@@ -32031,6 +32793,24 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title9",
       "art-111",
       "Artículo 111. Representante de colectivo."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title7",
+      "art-154",
+      "Artículo 154."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title9",
+      "art-192",
+      "Artículo 192."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title20",
+      "art-458",
+      "Artículo 458."
     ]
   ],
   "valorarlos": [
@@ -32243,6 +33023,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title5",
       "art-118",
       "Artículo 118. Declaración de interés general de obras h"
+    ],
+    [
+      "BOE-A-2013-13616",
+      "title6",
+      "art-93",
+      "Artículo 93. Cuantía de los cánones ferroviarios."
     ]
   ],
   "vallado": [
@@ -32299,6 +33085,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title4",
       "art-25",
       "Artículo 25. Medidas de recuperación del potencial prod"
+    ],
+    [
+      "BOE-A-2020-2110",
+      "title2",
+      "art-5",
+      "Artículo 5. Condiciones sobre bioseguridad, infraestruc"
     ]
   ],
   "valorizar": [
@@ -32749,6 +33541,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title4",
       "art-34",
       "Artículo 34. Exenciones de los requisitos de autorizaci"
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title27",
+      "art-326",
+      "Artículo 326."
     ]
   ],
   "variedad": [
@@ -33285,6 +34083,120 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "articulo-unico-objeto-y-ambito-de-aplicacion",
       "Artículo único. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title22",
+      "art-274",
+      "Artículo 274."
+    ],
+    [
+      "BOE-A-2006-13555",
+      "title1",
+      "art-3",
+      "Artículo 3. Concepto de semillas, plantas de vivero y v"
+    ],
+    [
+      "BOE-A-2006-13555",
+      "title2",
+      "art-7",
+      "Artículo 7. Limitaciones a la comercialización de varie"
+    ],
+    [
+      "BOE-A-2006-13555",
+      "title2",
+      "art-9",
+      "Artículo 9. Requisitos que debe cumplir la variedad par"
+    ],
+    [
+      "BOE-A-2006-13555",
+      "title2",
+      "art-10",
+      "Artículo 10. Valor agronómico o de utilización."
+    ],
+    [
+      "BOE-A-2006-13555",
+      "title2",
+      "art-11",
+      "Artículo 11. Denominación de la variedad."
+    ],
+    [
+      "BOE-A-2006-13555",
+      "title2",
+      "art-12",
+      "Artículo 12. Iniciación."
+    ],
+    [
+      "BOE-A-2006-13555",
+      "title2",
+      "art-18",
+      "Artículo 18. Oposición."
+    ],
+    [
+      "BOE-A-2006-13555",
+      "title2",
+      "art-19",
+      "Artículo 19. Examen técnico."
+    ],
+    [
+      "BOE-A-2006-13555",
+      "title2",
+      "art-20",
+      "Artículo 20. Resolución del procedimiento."
+    ],
+    [
+      "BOE-A-2006-13555",
+      "title2",
+      "art-22",
+      "Artículo 22. Duración de la inscripción."
+    ],
+    [
+      "BOE-A-2006-13555",
+      "title2",
+      "art-23",
+      "Artículo 23. Cancelación."
+    ],
+    [
+      "BOE-A-2006-13555",
+      "title3",
+      "art-30",
+      "Artículo 30. Uso obligado de la denominación varietal."
+    ],
+    [
+      "BOE-A-2006-13555",
+      "title3",
+      "art-31",
+      "Artículo 31. Precintado de semillas y plantas de vivero"
+    ],
+    [
+      "BOE-A-2006-13555",
+      "title5",
+      "art-52",
+      "Artículo 52. Sujetos pasivos y exenciones."
+    ],
+    [
+      "BOE-A-2006-13555",
+      "title5",
+      "art-54",
+      "Artículo 54. Tasa por la realización del ensayo de iden"
+    ],
+    [
+      "BOE-A-2006-13555",
+      "title6",
+      "art-60",
+      "Artículo 60. Infracciones leves."
+    ],
+    [
+      "BOE-A-2006-13555",
+      "title6",
+      "art-61",
+      "Artículo 61. Infracciones graves."
+    ],
+    [
+      "BOE-A-2006-13555",
+      "title6",
+      "art-62",
+      "Artículo 62. Infracciones muy graves."
     ]
   ],
   "varietales": [
@@ -33317,6 +34229,24 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title3",
       "art-14",
       "Articulo 14. Procedimiento de control de la veracidad d"
+    ],
+    [
+      "BOE-A-2006-13555",
+      "title2",
+      "art-4",
+      "Artículo 4. Inscripción en el Registro de variedades co"
+    ],
+    [
+      "BOE-A-2006-13555",
+      "title2",
+      "art-11",
+      "Artículo 11. Denominación de la variedad."
+    ],
+    [
+      "BOE-A-2006-13555",
+      "title2",
+      "art-18",
+      "Artículo 18. Oposición."
     ]
   ],
   "varietal": [
@@ -33343,6 +34273,30 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title3",
       "art-13",
       "Artículo 13. Definición de vinos varietales."
+    ],
+    [
+      "BOE-A-2006-13555",
+      "title2",
+      "art-11",
+      "Artículo 11. Denominación de la variedad."
+    ],
+    [
+      "BOE-A-2006-13555",
+      "title3",
+      "art-30",
+      "Artículo 30. Uso obligado de la denominación varietal."
+    ],
+    [
+      "BOE-A-2006-13555",
+      "title3",
+      "art-43",
+      "Artículo 43. Verificación de la calidad."
+    ],
+    [
+      "BOE-A-2006-13555",
+      "title6",
+      "art-62",
+      "Artículo 62. Infracciones muy graves."
     ]
   ],
   "vacacion": [
@@ -33691,6 +34645,18 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title5",
       "art-111-bis",
       "Artículo 111 bis. Tecnologías de la Información y la Co"
+    ],
+    [
+      "BOE-A-2001-16975",
+      "title1",
+      "art-2",
+      "Artículo 2. Fines."
+    ],
+    [
+      "BOE-A-2001-16975",
+      "title1",
+      "art-3",
+      "Artículo 3. Funciones."
     ]
   ],
   "valorable": [
@@ -34637,6 +35603,30 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "art-2",
       "Artículo 2."
+    ],
+    [
+      "BOE-A-2013-13616",
+      "title6",
+      "art-86",
+      "Artículo 86. Prestaciones Patrimoniales de carácter púb"
+    ],
+    [
+      "BOE-A-2020-15393",
+      "title1",
+      "art-4",
+      "Artículo 4. Dotación de plazas de Magistrado/a en Audie"
+    ],
+    [
+      "BOE-A-2020-15393",
+      "title1",
+      "art-5",
+      "Artículo 5. Creación y constitución de juzgados."
+    ],
+    [
+      "BOE-A-2009-20765",
+      "title6",
+      "art-83",
+      "Artículo 83. Tasa de aproximación."
     ]
   ],
   "valoran": [
@@ -34663,6 +35653,30 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title6",
       "art-87",
       "Artículo 87. Tasa por reserva del dominio público radio"
+    ],
+    [
+      "BOE-A-2013-13616",
+      "title6",
+      "art-83",
+      "Artículo 83. Tasas en materia de telecomunicaciones."
+    ],
+    [
+      "BOE-A-2011-20638",
+      "title4",
+      "art-9",
+      "Artículo 9. Tasas en materia de telecomunicaciones."
+    ],
+    [
+      "BOE-A-2009-20765",
+      "title6",
+      "art-86",
+      "Artículo 86. Cuantificación de la tasa por reserva del "
+    ],
+    [
+      "BOE-A-2008-20744",
+      "title6",
+      "art-77",
+      "Artículo 77. Cuantificación de la tasa por reserva del "
     ]
   ],
   "varilla": [
@@ -34707,6 +35721,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title4",
       "art-32",
       "Artículo 32. Teléfonos públicos de pago u otros puntos "
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title36",
+      "art-613",
+      "Artículo 613."
     ]
   ],
   "vale": [
@@ -34791,6 +35811,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title6",
       "art-19",
       "Articulo 19. Manteca de coco."
+    ],
+    [
+      "BOE-A-2008-20744",
+      "title6",
+      "art-76",
+      "Artículo 76. Tasas de la Jefatura Central de Tráfico."
     ]
   ],
   "valiera": [
@@ -35341,6 +36367,30 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title6",
       "art-87",
       "Artículo 87. Tasa por reserva del dominio público radio"
+    ],
+    [
+      "BOE-A-2013-13616",
+      "title6",
+      "art-83",
+      "Artículo 83. Tasas en materia de telecomunicaciones."
+    ],
+    [
+      "BOE-A-2011-20638",
+      "title4",
+      "art-9",
+      "Artículo 9. Tasas en materia de telecomunicaciones."
+    ],
+    [
+      "BOE-A-2009-20765",
+      "title6",
+      "art-86",
+      "Artículo 86. Cuantificación de la tasa por reserva del "
+    ],
+    [
+      "BOE-A-2008-20744",
+      "title6",
+      "art-77",
+      "Artículo 77. Cuantificación de la tasa por reserva del "
     ]
   ],
   "vano": [
@@ -35373,6 +36423,30 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title6",
       "art-87",
       "Artículo 87. Tasa por reserva del dominio público radio"
+    ],
+    [
+      "BOE-A-2013-13616",
+      "title6",
+      "art-83",
+      "Artículo 83. Tasas en materia de telecomunicaciones."
+    ],
+    [
+      "BOE-A-2011-20638",
+      "title4",
+      "art-9",
+      "Artículo 9. Tasas en materia de telecomunicaciones."
+    ],
+    [
+      "BOE-A-2009-20765",
+      "title6",
+      "art-86",
+      "Artículo 86. Cuantificación de la tasa por reserva del "
+    ],
+    [
+      "BOE-A-2008-20744",
+      "title6",
+      "art-77",
+      "Artículo 77. Cuantificación de la tasa por reserva del "
     ]
   ],
   "varones": [
@@ -36235,6 +37309,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title4",
       "art-40",
       "Artículo 40. Prohibiciones."
+    ],
+    [
+      "BOE-A-2014-13362",
+      "title1",
+      "art-7",
+      "Artículo 7. Derechos de los titulares y limitaciones de"
     ]
   ],
   "valla": [
@@ -36283,6 +37363,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title4",
       "art-91",
       "Artículo 91. Modo y forma de ejecución."
+    ],
+    [
+      "BOE-A-2020-2110",
+      "title2",
+      "art-5",
+      "Artículo 5. Condiciones sobre bioseguridad, infraestruc"
     ]
   ],
   "variarlas": [
@@ -36839,6 +37925,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title4",
       "art-23",
       "Artículo 23. Animales asilvestrados y animales vagabund"
+    ],
+    [
+      "BOE-A-2007-19321",
+      "title3",
+      "art-14",
+      "Artículo 14. Infracciones."
     ]
   ],
   "vaciando": [
@@ -36957,6 +38049,52 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "articulo-primero-modificacion-del-reglamento-electrotecnico-",
       "Artículo primero. Modificación del Reglamento electroté"
+    ]
+  ],
+  "vater": [
+    [
+      "BOE-A-2020-2110",
+      "title2",
+      "art-5",
+      "Artículo 5. Condiciones sobre bioseguridad, infraestruc"
+    ]
+  ],
+  "variase": [
+    [
+      "BOE-A-1995-25444",
+      "title4",
+      "art-51",
+      "Artículo 51."
+    ]
+  ],
+  "vaginal": [
+    [
+      "BOE-A-1995-25444",
+      "title17",
+      "art-179",
+      "Artículo 179."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title17",
+      "art-181",
+      "Artículo 181."
+    ]
+  ],
+  "varamiento": [
+    [
+      "BOE-A-1995-25444",
+      "title29",
+      "art-346",
+      "Artículo 346."
+    ]
+  ],
+  "vacar": [
+    [
+      "BOE-A-1995-25444",
+      "title33",
+      "art-492",
+      "Artículo 492."
     ]
   ]
 };

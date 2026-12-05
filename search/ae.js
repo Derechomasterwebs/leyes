@@ -2021,6 +2021,18 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title3",
       "art-11",
       "Artículo 11. Lanzamiento en el entorno de las infraestr"
+    ],
+    [
+      "BOE-A-2009-20765",
+      "title6",
+      "art-84",
+      "Artículo 84. Tasa por prestación de servicios y utiliza"
+    ],
+    [
+      "BOE-A-2008-20744",
+      "title6",
+      "art-82",
+      "Artículo 82. Tasa por prestación de servicios y utiliza"
     ]
   ],
   "aereas": [
@@ -2467,6 +2479,30 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title1",
       "articulo-primero-modificacion-del-reglamento-electrotecnico-",
       "Artículo primero. Modificación del Reglamento electroté"
+    ],
+    [
+      "BOE-A-1964-7544",
+      "title11",
+      "articulo-setenta-y-tres",
+      "Artículo setenta y tres."
+    ],
+    [
+      "BOE-A-1964-7544",
+      "title11",
+      "articulo-setenta-y-cuatro",
+      "Artículo setenta y cuatro."
+    ],
+    [
+      "BOE-A-1964-7544",
+      "title11",
+      "articulo-setenta-y-cinco",
+      "Artículo setenta y cinco."
+    ],
+    [
+      "BOE-A-2008-20744",
+      "title6",
+      "art-81",
+      "Artículo 81. Tasa de aterrizaje."
     ]
   ],
   "aeronaves": [
@@ -3941,6 +3977,30 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title7",
       "art-31",
       "Artículo 31. Vuelo nocturno con reglas de vuelo visual."
+    ],
+    [
+      "BOE-A-2013-13616",
+      "title6",
+      "art-86",
+      "Artículo 86. Prestaciones Patrimoniales de carácter púb"
+    ],
+    [
+      "BOE-A-2009-20765",
+      "title6",
+      "art-83",
+      "Artículo 83. Tasa de aproximación."
+    ],
+    [
+      "BOE-A-1964-7544",
+      "title11",
+      "articulo-setenta-y-tres",
+      "Artículo setenta y tres."
+    ],
+    [
+      "BOE-A-1964-7544",
+      "title11",
+      "articulo-setenta-y-cuatro",
+      "Artículo setenta y cuatro."
     ]
   ],
   "aeroportuarios": [
@@ -4195,6 +4255,12 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2008-20744",
+      "title6",
+      "art-83",
+      "Artículo 83. Tasa de seguridad aeroportuaria."
     ]
   ],
   "aeroportuarias": [
@@ -4515,6 +4581,12 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title2",
       "art-4",
       "Artículo 4. Principios de continuidad territorial y lib"
+    ],
+    [
+      "BOE-A-2008-20744",
+      "title6",
+      "art-83",
+      "Artículo 83. Tasa de seguridad aeroportuaria."
     ]
   ],
   "aespj": [
@@ -5751,6 +5823,18 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title6",
       "art-107",
       "Artículo 107. Tasas y Tributos Parafiscales."
+    ],
+    [
+      "BOE-A-2009-20765",
+      "title6",
+      "art-85",
+      "Artículo 85. Tasa de seguridad aeroportuaria."
+    ],
+    [
+      "BOE-A-2008-20744",
+      "title6",
+      "art-83",
+      "Artículo 83. Tasa de seguridad aeroportuaria."
     ]
   ],
   "aeronave": [
@@ -6407,6 +6491,96 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title1",
       "articulo-primero",
       "Artículo primero."
+    ],
+    [
+      "BOE-A-2009-20765",
+      "title6",
+      "art-83",
+      "Artículo 83. Tasa de aproximación."
+    ],
+    [
+      "BOE-A-1964-7544",
+      "title1",
+      "articulo-segundo-definiciones",
+      "Artículo segundo. Definiciones."
+    ],
+    [
+      "BOE-A-1964-7544",
+      "title11",
+      "articulo-setenta-y-uno",
+      "Artículo setenta y uno."
+    ],
+    [
+      "BOE-A-1964-7544",
+      "title11",
+      "articulo-setenta-y-dos",
+      "Artículo setenta y dos."
+    ],
+    [
+      "BOE-A-1964-7544",
+      "title11",
+      "articulo-setenta-y-tres",
+      "Artículo setenta y tres."
+    ],
+    [
+      "BOE-A-1964-7544",
+      "title11",
+      "articulo-setenta-y-cuatro",
+      "Artículo setenta y cuatro."
+    ],
+    [
+      "BOE-A-1964-7544",
+      "title11",
+      "articulo-setenta-y-siete",
+      "Artículo setenta y siete."
+    ],
+    [
+      "BOE-A-1964-7544",
+      "title11",
+      "articulo-setenta-y-nueve",
+      "Artículo setenta y nueve."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title35",
+      "art-582",
+      "Artículo 582."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title36",
+      "art-611",
+      "Artículo 611."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title36",
+      "art-613",
+      "Artículo 613."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title36",
+      "art-616-ter",
+      "Artículo 616 ter"
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title36",
+      "art-616-quater",
+      "Artículo 616 quáter."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title21",
+      "art-520-ter",
+      "Artículo 520 ter."
+    ],
+    [
+      "BOE-A-2008-20744",
+      "title6",
+      "art-81",
+      "Artículo 81. Tasa de aterrizaje."
     ]
   ],
   "aereos": [
@@ -7289,6 +7463,12 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title12",
       "art-48",
       "Artículo 48. Informes."
+    ],
+    [
+      "BOE-A-2013-13616",
+      "title6",
+      "art-86",
+      "Artículo 86. Prestaciones Patrimoniales de carácter púb"
     ]
   ],
   "aerodromos": [
@@ -7447,6 +7627,12 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title8",
       "art-36",
       "Artículo 36. Determinación de las clases de espacio aér"
+    ],
+    [
+      "BOE-A-1964-7544",
+      "title11",
+      "articulo-setenta-y-siete",
+      "Artículo setenta y siete."
     ]
   ],
   "aesa": [
@@ -7957,6 +8143,18 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title1",
       "art-2",
       "Artículo 2. Integración en el Instituto Nacional de Téc"
+    ],
+    [
+      "BOE-A-2013-13616",
+      "title5",
+      "art-49",
+      "Artículo 49. Operaciones de crédito autorizadas a organ"
+    ],
+    [
+      "BOE-A-2009-20765",
+      "title5",
+      "art-51",
+      "Artículo 51. Operaciones de crédito autorizadas a Organ"
     ]
   ],
   "aerotermica": [
@@ -8647,6 +8845,18 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title5",
       "art-101",
       "Artículo 101. Modificación de la Ley 13/1996, de 30 de "
+    ],
+    [
+      "BOE-A-2013-13616",
+      "title6",
+      "art-86",
+      "Artículo 86. Prestaciones Patrimoniales de carácter púb"
+    ],
+    [
+      "BOE-A-2009-20765",
+      "title6",
+      "art-83",
+      "Artículo 83. Tasa de aproximación."
     ]
   ],
   "aede": [
@@ -9109,6 +9319,12 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title2",
       "art-23",
       "Artículo 23. Personas beneficiarias."
+    ],
+    [
+      "BOE-A-2012-14696",
+      "title3",
+      "art-6",
+      "Artículo 6. Contenido de la factura."
     ]
   ],
   "aeronauticos": [
@@ -9545,6 +9761,30 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title7",
       "art-32",
       "Artículo 32. Acceso de vuelos VFR por encima del nivel "
+    ],
+    [
+      "BOE-A-2013-13616",
+      "title6",
+      "art-83",
+      "Artículo 83. Tasas en materia de telecomunicaciones."
+    ],
+    [
+      "BOE-A-2011-20638",
+      "title4",
+      "art-9",
+      "Artículo 9. Tasas en materia de telecomunicaciones."
+    ],
+    [
+      "BOE-A-2009-20765",
+      "title6",
+      "art-86",
+      "Artículo 86. Cuantificación de la tasa por reserva del "
+    ],
+    [
+      "BOE-A-2008-20744",
+      "title6",
+      "art-77",
+      "Artículo 77. Cuantificación de la tasa por reserva del "
     ]
   ],
   "aeronavegabilidad": [
@@ -9601,6 +9841,12 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title4",
       "art-67",
       "Artículo 67. Régimen Jurídico de la Sociedad Estatal pa"
+    ],
+    [
+      "BOE-A-2009-20765",
+      "title6",
+      "art-83",
+      "Artículo 83. Tasa de aproximación."
     ]
   ],
   "aeroclubes": [

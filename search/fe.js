@@ -5929,6 +5929,24 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title1",
       "art-5",
       "Artículo 5. Actuaciones subvencionables. Requisitos y p"
+    ],
+    [
+      "BOE-A-2009-18004",
+      "title3",
+      "art-33",
+      "Artículo 33. Lugar y plazo de entrega de la mercancía a"
+    ],
+    [
+      "BOE-A-2009-18004",
+      "title8",
+      "art-77",
+      "Artículo 77. Reservas."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title4",
+      "art-37",
+      "Artículo 37."
     ]
   ],
   "fenomenos": [
@@ -9717,6 +9735,42 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title4",
       "art-11",
       "Artículo 11. Principios y requisitos técnicos."
+    ],
+    [
+      "BOE-A-2013-13616",
+      "title4",
+      "art-46",
+      "Artículo 46. Determinación inicial y revalorización de "
+    ],
+    [
+      "BOE-A-2009-20765",
+      "title4",
+      "art-42",
+      "Artículo 42. Determinación inicial de las pensiones no "
+    ],
+    [
+      "BOE-A-2009-20765",
+      "title4",
+      "art-46",
+      "Artículo 46. Limitación del importe de la revalorizació"
+    ],
+    [
+      "BOE-A-2008-20744",
+      "title4",
+      "art-42",
+      "Artículo 42. Determinación inicial de las pensiones no "
+    ],
+    [
+      "BOE-A-2008-20744",
+      "title4",
+      "art-46",
+      "Artículo 46. Limitación del importe de la revalorizació"
+    ],
+    [
+      "BOE-A-2007-22440",
+      "title1",
+      "art-2-ter",
+      "Artículo 2 ter. Eficacia ejecutiva de la factura electr"
     ]
   ],
   "ferias": [
@@ -10421,6 +10475,36 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title1",
       "articulo-primero-modificacion-del-reglamento-electrotecnico-",
       "Artículo primero. Modificación del Reglamento electroté"
+    ],
+    [
+      "BOE-A-2011-4817",
+      "title3",
+      "art-7",
+      "Artículo 7. Movimiento en relación con las explotacione"
+    ],
+    [
+      "BOE-A-2011-4817",
+      "title3",
+      "art-8",
+      "Artículo 8. Movimiento en relación con las explotacione"
+    ],
+    [
+      "BOE-A-2011-4817",
+      "title3",
+      "art-12",
+      "Artículo 12. Régimen especial de movimiento y pruebas s"
+    ],
+    [
+      "BOE-A-2011-4038",
+      "title1",
+      "art-7",
+      "Artículo 7. Libre circulación."
+    ],
+    [
+      "BOE-A-2007-19321",
+      "title2",
+      "art-7-bis",
+      "Artículo 7 bis. Ferias, exposiciones y concursos, romer"
     ]
   ],
   "ferrocarriles": [
@@ -10807,6 +10891,30 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title2",
       "art-41",
       "Artículo 41."
+    ],
+    [
+      "BOE-A-2013-13616",
+      "title6",
+      "art-83",
+      "Artículo 83. Tasas en materia de telecomunicaciones."
+    ],
+    [
+      "BOE-A-2011-20638",
+      "title4",
+      "art-9",
+      "Artículo 9. Tasas en materia de telecomunicaciones."
+    ],
+    [
+      "BOE-A-2009-20765",
+      "title6",
+      "art-86",
+      "Artículo 86. Cuantificación de la tasa por reserva del "
+    ],
+    [
+      "BOE-A-2008-20744",
+      "title6",
+      "art-77",
+      "Artículo 77. Cuantificación de la tasa por reserva del "
     ]
   ],
   "fedatarios": [
@@ -10991,6 +11099,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title2",
       "art-67",
       "Artículo 67."
+    ],
+    [
+      "BOE-A-2011-4817",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "feria": [
@@ -11095,6 +11209,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title5",
       "art-214",
       "Artículo 214."
+    ],
+    [
+      "BOE-A-2007-19321",
+      "title3",
+      "art-14",
+      "Artículo 14. Infracciones."
     ]
   ],
   "ferroviarios": [
@@ -11715,6 +11835,48 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title6",
       "art-29",
       "Artículo 29. Régimen de control."
+    ],
+    [
+      "BOE-A-2013-13616",
+      "title6",
+      "art-93",
+      "Artículo 93. Cuantía de los cánones ferroviarios."
+    ],
+    [
+      "BOE-A-2026-4518",
+      "title1",
+      "articulo-unico-aprobacion-del-estatuto-organico-de-la-autori",
+      "Artículo único. Aprobación del Estatuto orgánico de la "
+    ],
+    [
+      "BOE-A-2026-4518",
+      "title2",
+      "art-1",
+      "Artículo 1. Naturaleza jurídica."
+    ],
+    [
+      "BOE-A-2026-4518",
+      "title2",
+      "art-2",
+      "Artículo 2. Funciones de la Autoridad."
+    ],
+    [
+      "BOE-A-2026-4518",
+      "title4",
+      "art-17",
+      "Artículo 17. Estructura organizativa de la Autoridad."
+    ],
+    [
+      "BOE-A-2026-4518",
+      "title4",
+      "art-18",
+      "Artículo 18. Consejo."
+    ],
+    [
+      "BOE-A-2026-4518",
+      "title4",
+      "art-19",
+      "Artículo 19. Funciones del Consejo."
     ]
   ],
   "ferrocarril": [
@@ -12783,6 +12945,18 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title1",
       "art-83-bis",
       "Artículo 83 bis. Planes de igualdad cooperativos."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title4",
+      "art-83",
+      "Artículo 83."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title3",
+      "art-14",
+      "Artículo 14."
     ]
   ],
   "fedatario": [
@@ -13019,6 +13193,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title7",
       "art-142",
       "Artículo 142."
+    ],
+    [
+      "BOE-A-2012-14696",
+      "title1",
+      "art-2",
+      "Artículo 2. Justificación de determinadas operaciones f"
     ]
   ],
   "federal": [
@@ -13403,6 +13583,48 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title6",
       "art-78",
       "Artículo 78. Tipos impositivos reducidos."
+    ],
+    [
+      "BOE-A-2011-4817",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2011-4817",
+      "title2",
+      "art-6",
+      "Artículo 6. Sospecha y confirmación de la enfermedad."
+    ],
+    [
+      "BOE-A-2011-4817",
+      "title3",
+      "art-7",
+      "Artículo 7. Movimiento en relación con las explotacione"
+    ],
+    [
+      "BOE-A-2011-4817",
+      "title3",
+      "art-8",
+      "Artículo 8. Movimiento en relación con las explotacione"
+    ],
+    [
+      "BOE-A-2011-4817",
+      "title3",
+      "art-10",
+      "Artículo 10. Especialidades en el movimiento de animale"
+    ],
+    [
+      "BOE-A-2011-4817",
+      "title3",
+      "art-11",
+      "Artículo 11. Disposiciones comunes."
+    ],
+    [
+      "BOE-A-2011-4817",
+      "title3",
+      "art-12",
+      "Artículo 12. Régimen especial de movimiento y pruebas s"
     ]
   ],
   "feder": [
@@ -13731,6 +13953,42 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title4",
       "art-28",
       "Artículo 28. Efectividad de las obligaciones legales."
+    ],
+    [
+      "BOE-A-2013-13616",
+      "title7",
+      "art-100",
+      "Artículo 100. Cesión de la recaudación líquida por Impu"
+    ],
+    [
+      "BOE-A-2013-13616",
+      "title7",
+      "art-108",
+      "Artículo 108. Cesión de la recaudación líquida por Impu"
+    ],
+    [
+      "BOE-A-2009-20765",
+      "title7",
+      "art-94",
+      "Artículo 94. Cesión de la recaudación líquida por Impue"
+    ],
+    [
+      "BOE-A-2009-20765",
+      "title7",
+      "art-102",
+      "Artículo 102. Cesión de la recaudación líquida por Impu"
+    ],
+    [
+      "BOE-A-2008-20744",
+      "title7",
+      "art-87",
+      "Artículo 87. Cesión de la recaudación líquida por Impue"
+    ],
+    [
+      "BOE-A-2008-20744",
+      "title7",
+      "art-95",
+      "Artículo 95. Cesión de la recaudación líquida por Impue"
     ]
   ],
   "feto": [
@@ -13835,6 +14093,18 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title7",
       "art-36",
       "Artículo 36. Fase del curso académico."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title12",
+      "art-157",
+      "Artículo 157."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title3",
+      "art-14",
+      "Artículo 14."
     ]
   ],
   "felicitaciones": [
@@ -14281,6 +14551,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title1",
       "art-5",
       "Artículo 5. Dirección General del Dato."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title29",
+      "art-362-quinquies",
+      "Artículo 362 quinquies."
     ]
   ],
   "federatario": [
@@ -14727,6 +15003,18 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title5",
       "art-111",
       "Artículo 111."
+    ],
+    [
+      "BOE-A-1994-10830",
+      "title7",
+      "art-176",
+      "Artículo 176."
+    ],
+    [
+      "BOE-A-1994-10830",
+      "title7",
+      "art-177",
+      "Artículo 177."
     ]
   ],
   "ferreas": [
@@ -14867,6 +15155,18 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title1",
       "articulo-primero",
       "Artículo primero."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title34",
+      "art-560",
+      "Artículo 560."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title20",
+      "art-354",
+      "Artículo 354."
     ]
   ],
   "ferrea": [
@@ -14935,6 +15235,18 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title4",
       "art-41",
       "Artículo 41. Normas generales."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title29",
+      "art-346",
+      "Artículo 346."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title35",
+      "art-770",
+      "Artículo 770."
     ]
   ],
   "fecales": [
@@ -15097,6 +15409,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title4",
       "art-8",
       "Artículo 8. Fases del control en la recepción del cemen"
+    ],
+    [
+      "BOE-A-2009-18004",
+      "title6",
+      "art-64",
+      "Artículo 64. Contrato con porteadores sucesivos."
     ]
   ],
   "feminizadas": [
@@ -15203,6 +15521,36 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title3",
       "art-37",
       "Artículo 37. Retribuciones del personal de las Fuerzas "
+    ],
+    [
+      "BOE-A-2013-13616",
+      "title3",
+      "art-32",
+      "Artículo 32. Recompensas, cruces, medallas y pensiones "
+    ],
+    [
+      "BOE-A-2009-20765",
+      "title3",
+      "art-35",
+      "Artículo 35. Recompensas, cruces, medallas y pensiones "
+    ],
+    [
+      "BOE-A-2023-17169",
+      "title1",
+      "art-5",
+      "Artículo 5. El Pleno."
+    ],
+    [
+      "BOE-A-2010-14304",
+      "title1",
+      "art-1",
+      "Artículo 1. Naturaleza y constitución."
+    ],
+    [
+      "BOE-A-2008-20744",
+      "title3",
+      "art-35",
+      "Artículo 35. Recompensas, cruces, medallas y pensiones "
     ]
   ],
   "feminista": [
@@ -15883,6 +16231,18 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title1",
       "art-30",
       "Artículo 30. Mecanismos para reducir el riesgo de fraud"
+    ],
+    [
+      "BOE-A-2020-5899",
+      "title1",
+      "articulo-segundo-modificacion-del-real-decreto-1179-2018-de-",
+      "Artículo segundo. Modificación del Real Decreto 1179/20"
+    ],
+    [
+      "BOE-A-2020-5899",
+      "title1",
+      "articulo-cuarto-modificacion-del-real-decreto-1363-2018-de-2",
+      "Artículo cuarto. Modificación del Real Decreto 1363/201"
     ]
   ],
   "fempa": [
@@ -16283,6 +16643,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title1",
       "art-24",
       "Artículo 24. Reintegro."
+    ],
+    [
+      "BOE-A-2020-2110",
+      "title3",
+      "art-15",
+      "Artículo 15. Autorización de nuevas explotaciones, ampl"
     ]
   ],
   "feaga": [
@@ -16501,6 +16867,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title1",
       "art-20",
       "Artículo 20. Obligaciones de las entidades o agrupacion"
+    ],
+    [
+      "BOE-A-2020-5899",
+      "title1",
+      "articulo-cuarto-modificacion-del-real-decreto-1363-2018-de-2",
+      "Artículo cuarto. Modificación del Real Decreto 1363/201"
     ]
   ],
   "fep": [
@@ -16611,6 +16983,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title1",
       "art-5",
       "Artículo 5. Actuaciones subvencionables. Requisitos y p"
+    ],
+    [
+      "BOE-A-2020-2110",
+      "title2",
+      "art-9",
+      "Artículo 9. Gestión de estiércoles en la explotación."
     ]
   ],
   "ferreteria": [
@@ -17015,6 +17393,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title5",
       "art-119",
       "Artículo 119. Declaración de urgente ocupación de deter"
+    ],
+    [
+      "BOE-A-2013-13616",
+      "title6",
+      "art-88",
+      "Artículo 88. Coeficientes correctores de aplicación a l"
     ]
   ],
   "fecharla": [
@@ -17201,6 +17585,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title5",
       "art-65",
       "Artículo 65. Romerías, eventos feriados, belenes, cabal"
+    ],
+    [
+      "BOE-A-2007-19321",
+      "title2",
+      "art-7-bis",
+      "Artículo 7 bis. Ferias, exposiciones y concursos, romer"
     ]
   ],
   "festivas": [
@@ -17209,6 +17599,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title7",
       "art-75",
       "Artículo 75. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2007-19321",
+      "title3",
+      "art-14",
+      "Artículo 14. Infracciones."
     ]
   ],
   "festividad": [
@@ -17423,6 +17819,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title2",
       "art-18",
       "Artículo 18. Normas de gestión de créditos de inversion"
+    ],
+    [
+      "BOE-A-2013-13616",
+      "title1",
+      "art-10",
+      "Artículo 10. Competencias específicas en materia de mod"
     ]
   ],
   "fepyme": [
@@ -17979,6 +18381,44 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title1",
       "art-3",
       "Artículo 3. Composición del Observatorio de la Lectura "
+    ]
+  ],
+  "festiva": [
+    [
+      "BOE-A-2011-4817",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ]
+  ],
+  "festejo": [
+    [
+      "BOE-A-2011-4817",
+      "title3",
+      "art-10",
+      "Artículo 10. Especialidades en el movimiento de animale"
+    ],
+    [
+      "BOE-A-2011-4817",
+      "title3",
+      "art-11",
+      "Artículo 11. Disposiciones comunes."
+    ]
+  ],
+  "fertilizadas": [
+    [
+      "BOE-A-2020-2110",
+      "title1",
+      "art-3",
+      "Artículo 3. Clasificación de las explotaciones de ganad"
+    ]
+  ],
+  "fecunden": [
+    [
+      "BOE-A-1995-25444",
+      "title13",
+      "art-160",
+      "Artículo 160."
     ]
   ]
 };

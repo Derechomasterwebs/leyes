@@ -8379,6 +8379,36 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title3",
       "art-21",
       "Artículo 21. Competencias del consejo escolar. El conse"
+    ],
+    [
+      "BOE-A-2026-7442",
+      "title3",
+      "art-6",
+      "Artículo 6. Fines."
+    ],
+    [
+      "BOE-A-2008-591",
+      "title3",
+      "art-14",
+      "Artículo 14. Comisión de Control."
+    ],
+    [
+      "BOE-A-2010-17861",
+      "title4",
+      "art-39",
+      "Artículo 39. Funciones y estructura de las Direcciones "
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title3",
+      "art-31-bis",
+      "Artículo 31 bis."
+    ],
+    [
+      "BOE-A-2007-19321",
+      "title2",
+      "art-7-bis",
+      "Artículo 7 bis. Ferias, exposiciones y concursos, romer"
     ]
   ],
   "vicepresidente": [
@@ -11195,6 +11225,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title4",
       "art-35",
       "Artículo 35."
+    ],
+    [
+      "BOE-A-1964-7544",
+      "title1",
+      "articulo-segundo-definiciones",
+      "Artículo segundo. Definiciones."
     ]
   ],
   "vinculado": [
@@ -14127,6 +14163,30 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title4",
       "art-28",
       "Artículo 28. Ejercicio del derecho de acceso."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title24",
+      "art-588-septies-b",
+      "Artículo 588 septies b. Deber de colaboración."
+    ],
+    [
+      "BOE-A-2023-16650",
+      "title2",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2007-22440",
+      "title1",
+      "art-1",
+      "Artículo 1. Medidas de impulso de la factura electrónic"
+    ],
+    [
+      "BOE-A-2012-14696",
+      "title3",
+      "art-21",
+      "Artículo 21. Conservación de las facturas y otros docum"
     ]
   ],
   "violencia": [
@@ -18577,6 +18637,36 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title2",
       "art-3",
       "Artículo 3. Denominación de los institutos."
+    ],
+    [
+      "BOE-A-2014-13362",
+      "title1",
+      "art-7",
+      "Artículo 7. Derechos de los titulares y limitaciones de"
+    ],
+    [
+      "BOE-A-2013-11728",
+      "title1",
+      "art-8",
+      "Artículo 8. Requisitos aplicables a los sitios web de l"
+    ],
+    [
+      "BOE-A-2011-4817",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2011-4038",
+      "title1",
+      "art-7",
+      "Artículo 7. Libre circulación."
+    ],
+    [
+      "BOE-A-2007-22440",
+      "title1",
+      "art-3",
+      "Artículo 3. Ofertas públicas de contratación electrónic"
     ]
   ],
   "visual": [
@@ -19119,6 +19209,72 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "articulo-quinto-modificacion-de-la-instruccion-tecnica-compl",
       "Artículo quinto. Modificación de la Instrucción técnica"
+    ],
+    [
+      "BOE-A-2014-13362",
+      "title1",
+      "art-3",
+      "Artículo 3. Titulares del derecho a obtener la tarjeta "
+    ],
+    [
+      "BOE-A-2026-5877",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title4",
+      "art-48",
+      "Artículo 48."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title6",
+      "art-120",
+      "Artículo 120."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title17",
+      "art-189",
+      "Artículo 189."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title20",
+      "art-449-ter",
+      "Artículo 449 ter."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title32",
+      "art-707",
+      "Artículo 707."
+    ],
+    [
+      "BOE-A-2001-16975",
+      "title1",
+      "art-9",
+      "Artículo 9. Los centros asesores."
+    ],
+    [
+      "BOE-A-2023-16650",
+      "title2",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2023-16650",
+      "title3",
+      "art-12",
+      "Artículo 12. Acceso a los bienes y servicios a disposic"
+    ],
+    [
+      "BOE-A-2023-16650",
+      "title4",
+      "art-20",
+      "Artículo 20. Acceso a los bienes y servicios a disposic"
     ]
   ],
   "vivo": [
@@ -19517,6 +19673,66 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title9",
       "art-33",
       "Artículo 33. Endeudamiento."
+    ],
+    [
+      "BOE-A-2020-8296",
+      "title1",
+      "art-6",
+      "Artículo 6. Animales subvencionables y requisitos."
+    ],
+    [
+      "BOE-A-2013-13616",
+      "title5",
+      "art-48",
+      "Artículo 48. Deuda Pública."
+    ],
+    [
+      "BOE-A-2013-13616",
+      "title5",
+      "art-54",
+      "Artículo 54. Avales para garantizar valores de renta fi"
+    ],
+    [
+      "BOE-A-2009-20765",
+      "title5",
+      "art-50",
+      "Artículo 50. Deuda Pública."
+    ],
+    [
+      "BOE-A-2009-20765",
+      "title5",
+      "art-57",
+      "Artículo 57. Avales para garantizar valores de renta fi"
+    ],
+    [
+      "BOE-A-2008-591",
+      "title6",
+      "art-37",
+      "Artículo 37. Financiación."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title11",
+      "art-156-bis",
+      "Artículo 156 bis."
+    ],
+    [
+      "BOE-A-2008-20744",
+      "title5",
+      "art-50",
+      "Artículo 50. Deuda Pública."
+    ],
+    [
+      "BOE-A-2008-20744",
+      "title5",
+      "art-57",
+      "Artículo 57. Avales para garantizar valores de renta fi"
+    ],
+    [
+      "BOE-A-2006-13555",
+      "title1",
+      "art-3",
+      "Artículo 3. Concepto de semillas, plantas de vivero y v"
     ]
   ],
   "vii": [
@@ -22041,6 +22257,30 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title2",
       "art-7",
       "Artículo 7. La Casa de la Arquitectura."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title23",
+      "art-588-ter-e",
+      "Artículo 588 ter e. Deber de colaboración."
+    ],
+    [
+      "BOE-A-2025-7097",
+      "title2",
+      "art-9",
+      "Artículo 9. Régimen de sesiones."
+    ],
+    [
+      "BOE-A-2023-16650",
+      "title3",
+      "art-12",
+      "Artículo 12. Acceso a los bienes y servicios a disposic"
+    ],
+    [
+      "BOE-A-2023-16650",
+      "title4",
+      "art-20",
+      "Artículo 20. Acceso a los bienes y servicios a disposic"
     ]
   ],
   "vincule": [
@@ -24017,6 +24257,30 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title2",
       "art-5",
       "Artículo 5. Contenido del registro."
+    ],
+    [
+      "BOE-A-2020-5899",
+      "title1",
+      "articulo-cuarto-modificacion-del-real-decreto-1363-2018-de-2",
+      "Artículo cuarto. Modificación del Real Decreto 1363/201"
+    ],
+    [
+      "BOE-A-2020-2110",
+      "title2",
+      "art-4",
+      "Artículo 4. Responsabilidades en materia de formación, "
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title21",
+      "art-526",
+      "Artículo 526."
+    ],
+    [
+      "BOE-A-2023-16650",
+      "title2",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "vivan": [
@@ -24501,6 +24765,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2023-16650",
+      "title2",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "vinculos": [
@@ -25303,6 +25573,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title3",
       "art-5",
       "Artículo 5. Protocolos de Seguridad, Prevención y Contr"
+    ],
+    [
+      "BOE-A-2007-19321",
+      "title3",
+      "art-14",
+      "Artículo 14. Infracciones."
     ]
   ],
   "victima": [
@@ -28719,6 +28995,30 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title8",
       "art-153",
       "Artículo 153."
+    ],
+    [
+      "BOE-A-2009-18004",
+      "title5",
+      "art-49",
+      "Artículo 49. Presunciones de exoneración."
+    ],
+    [
+      "BOE-A-2009-18004",
+      "title5",
+      "art-50",
+      "Artículo 50. Transporte de animales vivos."
+    ],
+    [
+      "BOE-A-2009-18004",
+      "title8",
+      "art-75",
+      "Artículo 75. Presunciones de exoneración."
+    ],
+    [
+      "BOE-A-2007-19321",
+      "title2",
+      "art-9",
+      "Artículo 9. Importaciones de animales vivos."
     ]
   ],
   "viniera": [
@@ -30125,6 +30425,60 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "articulo-primero",
       "Artículo primero."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title17",
+      "art-179",
+      "Artículo 179."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title33",
+      "art-530",
+      "Artículo 530."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title33",
+      "art-531",
+      "Artículo 531."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title33",
+      "art-535",
+      "Artículo 535."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title33",
+      "art-536",
+      "Artículo 536."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title36",
+      "art-607-bis",
+      "Artículo 607 bis."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title36",
+      "art-611",
+      "Artículo 611."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title17",
+      "art-278",
+      "Artículo 278."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title53",
+      "art-954",
+      "Artículo 954."
     ]
   ],
   "viii": [
@@ -32553,6 +32907,18 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title3",
       "art-30",
       "Artículo 30. Competencias del director."
+    ],
+    [
+      "BOE-A-2025-7097",
+      "title2",
+      "art-5",
+      "Artículo 5. Presidencia del Consejo."
+    ],
+    [
+      "BOE-A-2007-19488",
+      "title3",
+      "art-14",
+      "Artículo 14. Atribuciones."
     ]
   ],
   "vinculo": [
@@ -33251,6 +33617,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "articulo-primero",
       "Artículo primero."
+    ],
+    [
+      "BOE-A-2008-591",
+      "title5",
+      "art-32",
+      "Artículo 32. Autorización para la realización de labore"
     ]
   ],
   "vinculacion": [
@@ -34455,6 +34827,48 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-8",
       "Artículo 8. Comisión Permanente."
+    ],
+    [
+      "BOE-A-2008-591",
+      "title3",
+      "art-12",
+      "Artículo 12. Composición del Consejo Rector."
+    ],
+    [
+      "BOE-A-2008-591",
+      "title3",
+      "art-18",
+      "Artículo 18. Vicepresidencias."
+    ],
+    [
+      "BOE-A-2008-591",
+      "title3",
+      "art-20",
+      "Artículo 20. Otros órganos directivos."
+    ],
+    [
+      "BOE-A-1994-10830",
+      "title1",
+      "art-8",
+      "Artículo 8."
+    ],
+    [
+      "BOE-A-2023-17169",
+      "title1",
+      "art-2",
+      "Artículo 2. Composición."
+    ],
+    [
+      "BOE-A-2023-17169",
+      "title1",
+      "art-4",
+      "Artículo 4. Las Vicepresidencias."
+    ],
+    [
+      "BOE-A-2023-17169",
+      "title1",
+      "art-5",
+      "Artículo 5. El Pleno."
     ]
   ],
   "vigilara": [
@@ -34619,6 +35033,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title8",
       "art-70",
       "Artículo 70."
+    ],
+    [
+      "BOE-A-2026-4518",
+      "title6",
+      "art-55",
+      "Artículo 55. Control de eficacia y de supervisión conti"
     ]
   ],
   "vinieran": [
@@ -34879,6 +35299,24 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title11",
       "art-73",
       "Artículo 73. Retribuciones en la situación de segunda a"
+    ],
+    [
+      "BOE-A-2009-20765",
+      "title4",
+      "art-44",
+      "Artículo 44. Revalorización y modificación de los valor"
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title29",
+      "art-355",
+      "Artículo 355."
+    ],
+    [
+      "BOE-A-2008-20744",
+      "title4",
+      "art-44",
+      "Artículo 44. Revalorización y modificación de los valor"
     ]
   ],
   "videoconferencia": [
@@ -35127,6 +35565,36 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-16",
       "Artículo 16. Grupos de trabajo."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title6",
+      "art-123",
+      "Artículo 123."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title19",
+      "art-306",
+      "Artículo 306."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title19",
+      "art-325",
+      "Artículo 325."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title21",
+      "art-520",
+      "Artículo 520."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title32",
+      "art-731-bis",
+      "Artículo 731 bis."
     ]
   ],
   "viajeros": [
@@ -36079,6 +36547,54 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title5",
       "art-50",
       "Artículo 50. Placas de matrícula, distintivos y documen"
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title29",
+      "art-371",
+      "Artículo 371."
+    ],
+    [
+      "BOE-A-2007-19488",
+      "title2",
+      "art-1",
+      "Artículo 1. Definición."
+    ],
+    [
+      "BOE-A-2007-19488",
+      "title2",
+      "art-2",
+      "Artículo 2. Establecimiento de Oficinas consulares hono"
+    ],
+    [
+      "BOE-A-2007-19488",
+      "title3",
+      "art-7",
+      "Artículo 7. Ejercicio de las funciones consulares por l"
+    ],
+    [
+      "BOE-A-2007-19488",
+      "title3",
+      "art-12",
+      "Artículo 12. Carta patente."
+    ],
+    [
+      "BOE-A-2007-19488",
+      "title3",
+      "art-16",
+      "Artículo 16. Uso de bandera y escudo nacionales."
+    ],
+    [
+      "BOE-A-2007-19488",
+      "title3",
+      "art-20",
+      "Artículo 20. Encargado interino de la Oficina consular "
+    ],
+    [
+      "BOE-A-2007-19488",
+      "title3",
+      "art-24",
+      "Artículo 24. Condiciones que permiten proponer el cese."
     ]
   ],
   "visiblemente": [
@@ -36437,6 +36953,36 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-107",
       "Artículo 107. Objeto y normas aplicables."
+    ],
+    [
+      "BOE-A-2009-20765",
+      "title6",
+      "art-86",
+      "Artículo 86. Cuantificación de la tasa por reserva del "
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title5",
+      "art-105",
+      "Artículo 105."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title21",
+      "art-503",
+      "Artículo 503."
+    ],
+    [
+      "BOE-A-2008-20744",
+      "title6",
+      "art-77",
+      "Artículo 77. Cuantificación de la tasa por reserva del "
+    ],
+    [
+      "BOE-A-2006-13555",
+      "title2",
+      "art-15",
+      "Artículo 15. Examen de forma."
     ]
   ],
   "vial": [
@@ -37437,6 +37983,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title7",
       "art-141",
       "Artículo 141."
+    ],
+    [
+      "BOE-A-2023-17169",
+      "title1",
+      "art-5",
+      "Artículo 5. El Pleno."
     ]
   ],
   "vicepresidentes": [
@@ -37889,6 +38441,90 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title4",
       "art-67",
       "Artículo 67."
+    ],
+    [
+      "BOE-A-2013-13616",
+      "title3",
+      "art-22",
+      "Artículo 22. Retribuciones de los Altos Cargos del Gobi"
+    ],
+    [
+      "BOE-A-2009-20765",
+      "title3",
+      "art-26",
+      "Artículo 26. Retribuciones de los Altos Cargos del Gobi"
+    ],
+    [
+      "BOE-A-2008-591",
+      "title3",
+      "art-11",
+      "Artículo 11. Presidente del CSIC."
+    ],
+    [
+      "BOE-A-2008-591",
+      "title3",
+      "art-15",
+      "Artículo 15. Comité Científico Asesor."
+    ],
+    [
+      "BOE-A-1994-10830",
+      "title1",
+      "art-5",
+      "Artículo 5."
+    ],
+    [
+      "BOE-A-1994-10830",
+      "title1",
+      "art-8",
+      "Artículo 8."
+    ],
+    [
+      "BOE-A-1994-10830",
+      "title3",
+      "art-37",
+      "Artículo 37."
+    ],
+    [
+      "BOE-A-1994-10830",
+      "title3",
+      "art-40",
+      "Artículo 40."
+    ],
+    [
+      "BOE-A-1994-10830",
+      "title3",
+      "art-43",
+      "Artículo 43."
+    ],
+    [
+      "BOE-A-1994-10830",
+      "title3",
+      "art-47",
+      "Artículo 47."
+    ],
+    [
+      "BOE-A-1994-10830",
+      "title3",
+      "art-53",
+      "Artículo 53."
+    ],
+    [
+      "BOE-A-1994-10830",
+      "title3",
+      "art-55",
+      "Artículo 55."
+    ],
+    [
+      "BOE-A-1994-10830",
+      "title3",
+      "art-56-quater-1",
+      "Artículo 56 quater 1."
+    ],
+    [
+      "BOE-A-2008-20744",
+      "title3",
+      "art-26",
+      "Artículo 26. Retribuciones de los Altos Cargos del Gobi"
     ]
   ],
   "vinculan": [
@@ -38011,6 +38647,24 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title3",
       "art-9",
       "Artículo 9. Generalidades."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title30",
+      "art-655",
+      "Artículo 655."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title38",
+      "art-785",
+      "Artículo 785."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title38",
+      "art-787-ter",
+      "Artículo 787 ter."
     ]
   ],
   "viviendas": [
@@ -40431,6 +41085,120 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-7",
       "Artículo 7. Incompatibilidad."
+    ],
+    [
+      "BOE-A-2013-13616",
+      "title4",
+      "art-39",
+      "Artículo 39. Determinación inicial de las pensiones esp"
+    ],
+    [
+      "BOE-A-2013-13616",
+      "title4",
+      "art-41",
+      "Artículo 41. Revalorización y modificación de los valor"
+    ],
+    [
+      "BOE-A-2013-13616",
+      "title4",
+      "art-44",
+      "Artículo 44. Reconocimiento de complementos para mínimo"
+    ],
+    [
+      "BOE-A-2013-13616",
+      "title4",
+      "art-45",
+      "Artículo 45. Reconocimiento de los complementos para mí"
+    ],
+    [
+      "BOE-A-2013-13616",
+      "title4",
+      "art-47",
+      "Artículo 47. Pensiones del extinguido Seguro Obligatori"
+    ],
+    [
+      "BOE-A-2011-20638",
+      "title3",
+      "art-5",
+      "Artículo 5. Normas sobre determinación y revalorización"
+    ],
+    [
+      "BOE-A-2009-20765",
+      "title4",
+      "art-41",
+      "Artículo 41. Determinación inicial y cuantía de las pen"
+    ],
+    [
+      "BOE-A-2009-20765",
+      "title4",
+      "art-43",
+      "Artículo 43. Limitación del señalamiento inicial de las"
+    ],
+    [
+      "BOE-A-2009-20765",
+      "title4",
+      "art-46",
+      "Artículo 46. Limitación del importe de la revalorizació"
+    ],
+    [
+      "BOE-A-2009-20765",
+      "title4",
+      "art-47",
+      "Artículo 47. Reconocimiento de complementos para mínimo"
+    ],
+    [
+      "BOE-A-2009-20765",
+      "title4",
+      "art-48",
+      "Artículo 48. Reconocimiento de los complementos para la"
+    ],
+    [
+      "BOE-A-2009-20765",
+      "title4",
+      "art-49",
+      "Artículo 49. Pensiones del extinguido Seguro Obligatori"
+    ],
+    [
+      "BOE-A-2008-20744",
+      "title4",
+      "art-41",
+      "Artículo 41. Determinación inicial y cuantía de las pen"
+    ],
+    [
+      "BOE-A-2008-20744",
+      "title4",
+      "art-43",
+      "Artículo 43. Limitación del señalamiento inicial de las"
+    ],
+    [
+      "BOE-A-2008-20744",
+      "title4",
+      "art-46",
+      "Artículo 46. Limitación del importe de la revalorizació"
+    ],
+    [
+      "BOE-A-2008-20744",
+      "title4",
+      "art-47",
+      "Artículo 47. Reconocimiento de complementos para mínimo"
+    ],
+    [
+      "BOE-A-2008-20744",
+      "title4",
+      "art-48",
+      "Artículo 48. Reconocimiento de los complementos para la"
+    ],
+    [
+      "BOE-A-2008-20744",
+      "title4",
+      "art-49",
+      "Artículo 49. Pensiones del extinguido Seguro Obligatori"
+    ],
+    [
+      "BOE-A-2026-2548",
+      "title1",
+      "art-2",
+      "Artículo 2. Revalorización de las pensiones y de otras "
     ]
   ],
   "vinculara": [
@@ -40703,6 +41471,36 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title4",
       "articulo-setenta-y-cinco-bis",
       "Artículo setenta y cinco bis"
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title22",
+      "art-259",
+      "Artículo 259."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title30",
+      "art-655",
+      "Artículo 655."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title38",
+      "art-785",
+      "Artículo 785."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title38",
+      "art-787-ter",
+      "Artículo 787 ter."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title46",
+      "art-803-ter-p",
+      "Artículo 803 ter p. Efectos de la sentencia de decomiso"
     ]
   ],
   "viniendo": [
@@ -42027,6 +42825,18 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title2",
       "art-29",
       "Artículo 29. Compatibilidad de la ayuda."
+    ],
+    [
+      "BOE-A-2007-21492",
+      "title1",
+      "art-2",
+      "Artículo 2. Personas trabajadoras en inserción."
+    ],
+    [
+      "BOE-A-2026-2548",
+      "title1",
+      "art-2",
+      "Artículo 2. Revalorización de las pensiones y de otras "
     ]
   ],
   "vinculantes": [
@@ -42653,6 +43463,42 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title2",
       "art-6",
       "Artículo 6. Consejo sobre la Calidad de la Arquitectura"
+    ],
+    [
+      "BOE-A-2013-13616",
+      "title1",
+      "art-9",
+      "Artículo 9. Créditos vinculantes."
+    ],
+    [
+      "BOE-A-2009-20765",
+      "title1",
+      "art-10",
+      "Artículo 10. Créditos vinculantes."
+    ],
+    [
+      "BOE-A-2010-17861",
+      "title3",
+      "art-5",
+      "Artículo 5. Informes del Consejo de Seguridad Nuclear a"
+    ],
+    [
+      "BOE-A-2010-17861",
+      "title3",
+      "art-11",
+      "Artículo 11. Instrucciones."
+    ],
+    [
+      "BOE-A-1994-10830",
+      "title3",
+      "art-60",
+      "Artículo 60."
+    ],
+    [
+      "BOE-A-2008-20744",
+      "title1",
+      "art-9",
+      "Artículo 9. Créditos vinculantes."
     ]
   ],
   "visados": [
@@ -43129,6 +43975,18 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title2",
       "art-11",
       "Artículo 11."
+    ],
+    [
+      "BOE-A-2007-19488",
+      "title3",
+      "art-14",
+      "Artículo 14. Atribuciones."
+    ],
+    [
+      "BOE-A-2008-20744",
+      "title6",
+      "art-75",
+      "Artículo 75. Tasas por la expedición del Documento Naci"
     ]
   ],
   "viniese": [
@@ -43269,6 +44127,18 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-20-2011-de-21-de-julio",
       "Artículo único. Modificación de la Ley 20/2011, de 21 d"
+    ],
+    [
+      "BOE-A-2013-13616",
+      "title6",
+      "art-63",
+      "Artículo 63. Reducción del rendimiento neto de activida"
+    ],
+    [
+      "BOE-A-2009-20765",
+      "title6",
+      "art-72",
+      "Artículo 72. Reducción del rendimiento neto de las acti"
     ]
   ],
   "viables": [
@@ -43523,6 +44393,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title3",
       "art-8",
       "Artículo 8. Aspectos generales de la evaluación clínica"
+    ],
+    [
+      "BOE-A-2006-13555",
+      "title4",
+      "art-44",
+      "Artículo 44. Definiciones."
     ]
   ],
   "vincular": [
@@ -43671,6 +44547,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title18",
       "art-441",
       "Artículo 441."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title33",
+      "art-503",
+      "Artículo 503."
     ]
   ],
   "vigas": [
@@ -44637,6 +45519,54 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2020-2110",
+      "title2",
+      "art-5",
+      "Artículo 5. Condiciones sobre bioseguridad, infraestruc"
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title4",
+      "art-48",
+      "Artículo 48."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title22",
+      "art-544-ter",
+      "Artículo 544 ter."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title22",
+      "art-544-quinquies",
+      "Artículo 544 quinquies."
+    ],
+    [
+      "BOE-A-1994-10830",
+      "title3",
+      "art-92",
+      "Artículo 92."
+    ],
+    [
+      "BOE-A-2026-5714",
+      "title1",
+      "art-2",
+      "Artículo 2. Documentación a aportar para obtener el rec"
+    ],
+    [
+      "BOE-A-2023-16650",
+      "title3",
+      "art-15",
+      "Artículo 15. Participación política."
+    ],
+    [
+      "BOE-A-2023-16650",
+      "title4",
+      "art-23",
+      "Artículo 23. Participación política."
     ]
   ],
   "vicesecretario": [
@@ -46509,6 +47439,42 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title4",
       "art-47",
       "Artículo 47. Funciones del jefe del departamento de act"
+    ],
+    [
+      "BOE-A-2013-13616",
+      "title6",
+      "art-74",
+      "Artículo 74. Exenciones en operaciones interiores."
+    ],
+    [
+      "BOE-A-2013-13616",
+      "title7",
+      "art-117",
+      "Artículo 117. Subvenciones a las Entidades locales por "
+    ],
+    [
+      "BOE-A-1994-10830",
+      "title3",
+      "art-92",
+      "Artículo 92."
+    ],
+    [
+      "BOE-A-2007-22440",
+      "title1",
+      "art-2",
+      "Artículo 2. Obligación de disponer de un medio de inter"
+    ],
+    [
+      "BOE-A-2012-14696",
+      "title3",
+      "art-6",
+      "Artículo 6. Contenido de la factura."
+    ],
+    [
+      "BOE-A-2012-14696",
+      "title3",
+      "art-16",
+      "Artículo 16. Particularidades de la obligación de docum"
     ]
   ],
   "viales": [
@@ -46853,6 +47819,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title7",
       "art-120",
       "Artículo 120."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title27",
+      "art-319",
+      "Artículo 319."
     ]
   ],
   "viajero": [
@@ -47167,6 +48139,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title4",
       "art-128",
       "Artículo 128."
+    ],
+    [
+      "BOE-A-2013-13616",
+      "title6",
+      "art-93",
+      "Artículo 93. Cuantía de los cánones ferroviarios."
     ]
   ],
   "vinos": [
@@ -47963,6 +48941,54 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title5",
       "art-24",
       "Artículo 24. Menciones relativas al envejecimiento del "
+    ],
+    [
+      "BOE-A-2013-13616",
+      "title7",
+      "art-100",
+      "Artículo 100. Cesión de la recaudación líquida por Impu"
+    ],
+    [
+      "BOE-A-2013-13616",
+      "title7",
+      "art-108",
+      "Artículo 108. Cesión de la recaudación líquida por Impu"
+    ],
+    [
+      "BOE-A-2020-5899",
+      "title1",
+      "articulo-tercero-modificacion-del-real-decreto-1338-2018-de-",
+      "Artículo tercero. Modificación del Real Decreto 1338/20"
+    ],
+    [
+      "BOE-A-2020-5899",
+      "title1",
+      "articulo-cuarto-modificacion-del-real-decreto-1363-2018-de-2",
+      "Artículo cuarto. Modificación del Real Decreto 1363/201"
+    ],
+    [
+      "BOE-A-2009-20765",
+      "title7",
+      "art-94",
+      "Artículo 94. Cesión de la recaudación líquida por Impue"
+    ],
+    [
+      "BOE-A-2009-20765",
+      "title7",
+      "art-102",
+      "Artículo 102. Cesión de la recaudación líquida por Impu"
+    ],
+    [
+      "BOE-A-2008-20744",
+      "title7",
+      "art-87",
+      "Artículo 87. Cesión de la recaudación líquida por Impue"
+    ],
+    [
+      "BOE-A-2008-20744",
+      "title7",
+      "art-95",
+      "Artículo 95. Cesión de la recaudación líquida por Impue"
     ]
   ],
   "visitantes": [
@@ -48157,6 +49183,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title4",
       "art-15",
       "Artículo 15. Venta de los billetes de entrada."
+    ],
+    [
+      "BOE-A-2007-19321",
+      "title2",
+      "art-7-bis",
+      "Artículo 7 bis. Ferias, exposiciones y concursos, romer"
     ]
   ],
   "visuales": [
@@ -48363,6 +49395,24 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title2",
       "art-113",
       "Artículo 113. Actuaciones subvencionables."
+    ],
+    [
+      "BOE-A-2023-16650",
+      "title2",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2023-16650",
+      "title3",
+      "art-14",
+      "Artículo 14. Relaciones con las administraciones públic"
+    ],
+    [
+      "BOE-A-2023-16650",
+      "title4",
+      "art-22",
+      "Artículo 22. Relaciones con las administraciones públic"
     ]
   ],
   "vistos": [
@@ -48715,6 +49765,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "articulo-undecimo-modificacion-del-reglamento-de-instalacion",
       "Artículo undécimo. Modificación del Reglamento de insta"
+    ],
+    [
+      "BOE-A-2023-16650",
+      "title2",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "videocasetes": [
@@ -49475,6 +50531,114 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title2",
       "articulo-decimoctavo-beneficios-fiscales-aplicables-al-iv-ce",
       "Artículo decimoctavo. Beneficios fiscales aplica­bles a"
+    ],
+    [
+      "BOE-A-2013-13616",
+      "title1",
+      "art-10",
+      "Artículo 10. Competencias específicas en materia de mod"
+    ],
+    [
+      "BOE-A-2013-13616",
+      "title1",
+      "art-11",
+      "Artículo 11. De las limitaciones presupuestarias."
+    ],
+    [
+      "BOE-A-2013-13616",
+      "title3",
+      "art-21",
+      "Artículo 21. Oferta de empleo público u otro instrument"
+    ],
+    [
+      "BOE-A-2013-13616",
+      "title6",
+      "art-63",
+      "Artículo 63. Reducción del rendimiento neto de activida"
+    ],
+    [
+      "BOE-A-2013-13616",
+      "title6",
+      "art-64",
+      "Artículo 64. Gravamen complementario a la cuota íntegra"
+    ],
+    [
+      "BOE-A-2013-13616",
+      "title6",
+      "art-65",
+      "Artículo 65. Gastos e inversiones para habituar a los e"
+    ],
+    [
+      "BOE-A-2009-20765",
+      "title1",
+      "art-11",
+      "Artículo 11. Competencias específicas en materia de mod"
+    ],
+    [
+      "BOE-A-2009-20765",
+      "title5",
+      "art-54",
+      "Artículo 54. Importe de los Avales del Estado."
+    ],
+    [
+      "BOE-A-2009-20765",
+      "title5",
+      "art-59",
+      "Artículo 59. Información a las Cortes Generales."
+    ],
+    [
+      "BOE-A-2009-20765",
+      "title5",
+      "art-60",
+      "Artículo 60. Fondo de Ayuda al Desarrollo."
+    ],
+    [
+      "BOE-A-2009-20765",
+      "title6",
+      "art-69",
+      "Artículo 69. Tipos de gravamen del ahorro."
+    ],
+    [
+      "BOE-A-2009-20765",
+      "title6",
+      "art-72",
+      "Artículo 72. Reducción del rendimiento neto de las acti"
+    ],
+    [
+      "BOE-A-2009-20765",
+      "title6",
+      "art-88",
+      "Artículo 88. Tasas de la Propiedad Industrial: Patentes"
+    ],
+    [
+      "BOE-A-2008-20744",
+      "title1",
+      "art-10",
+      "Artículo 10. Competencias específicas en materia de mod"
+    ],
+    [
+      "BOE-A-2008-20744",
+      "title2",
+      "art-17",
+      "Artículo 17. Módulo económico de distribución de fondos"
+    ],
+    [
+      "BOE-A-2008-20744",
+      "title5",
+      "art-59",
+      "Artículo 59. Información a las Cortes Generales en mate"
+    ],
+    [
+      "BOE-A-2008-20744",
+      "title5",
+      "art-61",
+      "Artículo 61. Fondo de Ayuda al Desarrollo."
+    ],
+    [
+      "BOE-A-2026-2548",
+      "title1",
+      "art-2",
+      "Artículo 2. Revalorización de las pensiones y de otras "
     ]
   ],
   "visadas": [
@@ -49881,6 +51045,18 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title8",
       "art-39",
       "Artículo 39. Sistema educativo policial."
+    ],
+    [
+      "BOE-A-1964-7544",
+      "title4",
+      "articulo-veintitres",
+      "Artículo veintitrés."
+    ],
+    [
+      "BOE-A-2008-20744",
+      "title6",
+      "art-76",
+      "Artículo 76. Tasas de la Jefatura Central de Tráfico."
     ]
   ],
   "viajen": [
@@ -50061,6 +51237,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title6",
       "art-61",
       "Artículo 61. Funciones del Coordinador de Seguridad en "
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title14",
+      "art-170",
+      "Artículo 170."
     ]
   ],
   "viven": [
@@ -50695,6 +51877,30 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-6",
       "Artículo 6. Programas formativos."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title22",
+      "art-245",
+      "Artículo 245."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title32",
+      "art-470",
+      "Artículo 470."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title33",
+      "art-473",
+      "Artículo 473."
+    ],
+    [
+      "BOE-A-2026-5714",
+      "title1",
+      "art-4",
+      "Artículo 4. Colectivos de especial protección."
     ]
   ],
   "vizcaya": [
@@ -50945,6 +52151,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "articulo-primero",
       "Artículo primero."
+    ],
+    [
+      "BOE-A-2009-18004",
+      "title5",
+      "art-48",
+      "Artículo 48. Causas de exoneración."
     ]
   ],
   "viva": [
@@ -51169,6 +52381,30 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title6",
       "art-36",
       "Artículo 36. Subasta presencial."
+    ],
+    [
+      "BOE-A-2026-5877",
+      "title1",
+      "art-4",
+      "Artículo 4. Protección general."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title11",
+      "art-156-bis",
+      "Artículo 156 bis."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title28",
+      "art-340-bis",
+      "Artículo 340 bis."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title20",
+      "art-437",
+      "Artículo 437."
     ]
   ],
   "vinieren": [
@@ -51497,6 +52733,30 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title4",
       "art-37",
       "Artículo 37."
+    ],
+    [
+      "BOE-A-2009-20765",
+      "title1",
+      "art-11",
+      "Artículo 11. Competencias específicas en materia de mod"
+    ],
+    [
+      "BOE-A-2009-20765",
+      "title5",
+      "art-60",
+      "Artículo 60. Fondo de Ayuda al Desarrollo."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title10",
+      "art-145",
+      "Artículo 145."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title10",
+      "art-145-bis",
+      "Artículo 145 bis."
     ]
   ],
   "vinculaciones": [
@@ -51845,6 +53105,24 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title3",
       "art-8",
       "Artículo 8. Toma de acuerdos."
+    ],
+    [
+      "BOE-A-2013-13616",
+      "title1",
+      "art-9",
+      "Artículo 9. Créditos vinculantes."
+    ],
+    [
+      "BOE-A-2009-20765",
+      "title1",
+      "art-10",
+      "Artículo 10. Créditos vinculantes."
+    ],
+    [
+      "BOE-A-2008-20744",
+      "title1",
+      "art-9",
+      "Artículo 9. Créditos vinculantes."
     ]
   ],
   "viese": [
@@ -52225,6 +53503,24 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-2",
       "Artículo 2. Fines."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title15",
+      "art-173",
+      "Artículo 173."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title33",
+      "art-515",
+      "Artículo 515."
+    ],
+    [
+      "BOE-A-2007-19321",
+      "title3",
+      "art-14",
+      "Artículo 14. Infracciones."
     ]
   ],
   "virus": [
@@ -52401,6 +53697,30 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "articulo-noveno-tasas-del-ministerio-de-sanidad-y-consumo-y-",
       "Artículo noveno. Tasas del Ministerio de Sanidad y Cons"
+    ],
+    [
+      "BOE-A-2020-5899",
+      "title1",
+      "articulo-cuarto-modificacion-del-real-decreto-1363-2018-de-2",
+      "Artículo cuarto. Modificación del Real Decreto 1363/201"
+    ],
+    [
+      "BOE-A-2011-20638",
+      "title3",
+      "art-5",
+      "Artículo 5. Normas sobre determinación y revalorización"
+    ],
+    [
+      "BOE-A-2007-22440",
+      "title2",
+      "art-4",
+      "Artículo 4. Modificaciones de la Ley 34/2002, de 11 de "
+    ],
+    [
+      "BOE-A-2026-2548",
+      "title1",
+      "art-2",
+      "Artículo 2. Revalorización de las pensiones y de otras "
     ]
   ],
   "visibilidad": [
@@ -53609,6 +54929,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title7",
       "art-66",
       "Artículo 66. Circuito cerrado de televisión."
+    ],
+    [
+      "BOE-A-2023-16650",
+      "title2",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "vicesecretaria": [
@@ -53829,6 +55155,24 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title2",
       "art-6",
       "Artículo 6. Ámbitos de actuación del voluntariado."
+    ],
+    [
+      "BOE-A-1964-7544",
+      "title14",
+      "articulo-ochenta-y-seis-infracciones",
+      "Artículo ochenta y seis. Infracciones."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title22",
+      "art-264",
+      "Artículo 264."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title35",
+      "art-592",
+      "Artículo 592."
     ]
   ],
   "videos": [
@@ -54383,6 +55727,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title2",
       "art-2",
       "Artículo 2. Funciones del Comité."
+    ],
+    [
+      "BOE-A-2025-7097",
+      "title2",
+      "art-8",
+      "Artículo 8. Comisión sobre violaciones de los derechos "
     ]
   ],
   "viera": [
@@ -54595,6 +55945,36 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-13",
       "Artículo 13. Autorización para firmar los acuerdos con "
+    ],
+    [
+      "BOE-A-2024-519",
+      "title1",
+      "art-2",
+      "Artículo 2. Comisión Delegada del Gobierno para Asuntos"
+    ],
+    [
+      "BOE-A-2024-519",
+      "title1",
+      "art-3",
+      "Artículo 3. Consejo de Seguridad Nacional."
+    ],
+    [
+      "BOE-A-2024-519",
+      "title1",
+      "art-4",
+      "Artículo 4. Comisión Delegada del Gobierno para Asuntos"
+    ],
+    [
+      "BOE-A-2024-519",
+      "title1",
+      "art-5",
+      "Artículo 5. Comisión Delegada del Gobierno para el Reto"
+    ],
+    [
+      "BOE-A-2024-519",
+      "title1",
+      "art-6",
+      "Artículo 6. Comisión Delegada del Gobierno para la Agen"
     ]
   ],
   "vicerrectoras": [
@@ -55031,6 +56411,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title3",
       "art-35",
       "Artículo 35. Consejeros natos."
+    ],
+    [
+      "BOE-A-1994-10830",
+      "title2",
+      "art-23",
+      "Artículo 23."
     ]
   ],
   "videollamada": [
@@ -55359,6 +56745,18 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title3",
       "art-13",
       "Artículo 13. Forma de la iniciativa de inscripción medi"
+    ],
+    [
+      "BOE-A-2026-7442",
+      "title7",
+      "art-41",
+      "Artículo 41. Cargos de la Junta Directiva: Responsabili"
+    ],
+    [
+      "BOE-A-2026-4518",
+      "title4",
+      "art-20",
+      "Artículo 20. Funcionamiento del Consejo."
     ]
   ],
   "viernes": [
@@ -55427,6 +56825,18 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title3",
       "art-26",
       "Artículo 26. Modificación de la Ley 58/2003, de 17 de d"
+    ],
+    [
+      "BOE-A-1994-10830",
+      "title3",
+      "art-61",
+      "Artículo 61."
+    ],
+    [
+      "BOE-A-2008-20744",
+      "title6",
+      "art-79",
+      "Artículo 79. Tasas Agencia Estatal Boletín Oficial del "
     ]
   ],
   "viere": [
@@ -55539,6 +56949,30 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title3",
       "art-30",
       "Artículo 30. Adjudicación."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title31",
+      "art-437",
+      "Artículo 437."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title3",
+      "art-21",
+      "Artículo 21."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title34",
+      "art-759",
+      "Artículo 759."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title52",
+      "art-875",
+      "Artículo 875."
     ]
   ],
   "viudo": [
@@ -55703,6 +57137,24 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title3",
       "art-61",
       "Artículo 61. Modificación del texto refundido de la Ley"
+    ],
+    [
+      "BOE-A-2013-13616",
+      "title4",
+      "art-45",
+      "Artículo 45. Reconocimiento de los complementos para mí"
+    ],
+    [
+      "BOE-A-2009-20765",
+      "title4",
+      "art-48",
+      "Artículo 48. Reconocimiento de los complementos para la"
+    ],
+    [
+      "BOE-A-2008-20744",
+      "title4",
+      "art-48",
+      "Artículo 48. Reconocimiento de los complementos para la"
     ]
   ],
   "viuda": [
@@ -56109,6 +57561,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-5",
       "Artículo 5. Información sobre el servicio de atención a"
+    ],
+    [
+      "BOE-A-2020-2110",
+      "title2",
+      "art-5",
+      "Artículo 5. Condiciones sobre bioseguridad, infraestruc"
     ]
   ],
   "vispera": [
@@ -56185,6 +57643,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title2",
       "art-28",
       "Artículo 28. Estudios sismológicos y sismorresistentes."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title27",
+      "art-325",
+      "Artículo 325."
     ]
   ],
   "vientos": [
@@ -56277,6 +57741,24 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "articulo-octavo-tasas-de-aeropuertos-espanoles-y-navegacion-",
       "Artículo octavo. Tasas de Aeropuertos Españoles y Naveg"
+    ],
+    [
+      "BOE-A-2013-13616",
+      "title6",
+      "art-86",
+      "Artículo 86. Prestaciones Patrimoniales de carácter púb"
+    ],
+    [
+      "BOE-A-2020-2110",
+      "title2",
+      "art-7",
+      "Artículo 7. Condiciones sobre ubicación y separación sa"
+    ],
+    [
+      "BOE-A-2009-20765",
+      "title6",
+      "art-83",
+      "Artículo 83. Tasa de aproximación."
     ]
   ],
   "vigesimoprimera": [
@@ -56533,6 +58015,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title6",
       "art-199",
       "Artículo 199."
+    ],
+    [
+      "BOE-A-2007-19321",
+      "title2",
+      "art-5",
+      "Artículo 5. Transporte de animales."
     ]
   ],
   "virgen": [
@@ -56747,6 +58235,180 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "articulo-decimo-modificacion-de-la-ley-43-2002-de-20-de-novi",
       "Artículo décimo. Modificación de la Ley 43/2002, de 20 "
+    ],
+    [
+      "BOE-A-2006-13555",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2006-13555",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2006-13555",
+      "title1",
+      "art-3",
+      "Artículo 3. Concepto de semillas, plantas de vivero y v"
+    ],
+    [
+      "BOE-A-2006-13555",
+      "title2",
+      "art-5",
+      "Artículo 5. Naturaleza de la inscripción."
+    ],
+    [
+      "BOE-A-2006-13555",
+      "title2",
+      "art-8",
+      "Artículo 8. Excepción científica de experimentación y e"
+    ],
+    [
+      "BOE-A-2006-13555",
+      "title2",
+      "art-23",
+      "Artículo 23. Cancelación."
+    ],
+    [
+      "BOE-A-2006-13555",
+      "title3",
+      "art-24",
+      "Artículo 24. Producción y comercialización."
+    ],
+    [
+      "BOE-A-2006-13555",
+      "title3",
+      "art-25",
+      "Artículo 25. Variedades objeto de producción y comercia"
+    ],
+    [
+      "BOE-A-2006-13555",
+      "title3",
+      "art-26",
+      "Artículo 26. Requisitos generales."
+    ],
+    [
+      "BOE-A-2006-13555",
+      "title3",
+      "art-27",
+      "Artículo 27. Requisitos de los procesos de producción y"
+    ],
+    [
+      "BOE-A-2006-13555",
+      "title3",
+      "art-29",
+      "Artículo 29. Excepciones generales."
+    ],
+    [
+      "BOE-A-2006-13555",
+      "title3",
+      "art-30",
+      "Artículo 30. Uso obligado de la denominación varietal."
+    ],
+    [
+      "BOE-A-2006-13555",
+      "title3",
+      "art-31",
+      "Artículo 31. Precintado de semillas y plantas de vivero"
+    ],
+    [
+      "BOE-A-2006-13555",
+      "title3",
+      "art-33",
+      "Artículo 33. Comercialización de semillas y plantas de "
+    ],
+    [
+      "BOE-A-2006-13555",
+      "title3",
+      "art-34",
+      "Artículo 34. Condiciones para la importación de semilla"
+    ],
+    [
+      "BOE-A-2006-13555",
+      "title3",
+      "art-35",
+      "Artículo 35. Concepto y clasificación de los proveedore"
+    ],
+    [
+      "BOE-A-2006-13555",
+      "title3",
+      "art-36",
+      "Artículo 36. Autorización y registro."
+    ],
+    [
+      "BOE-A-2006-13555",
+      "title3",
+      "art-39",
+      "Artículo 39. Operaciones de control oficial."
+    ],
+    [
+      "BOE-A-2006-13555",
+      "title3",
+      "art-40",
+      "Artículo 40. Certificación de semillas y plantas de viv"
+    ],
+    [
+      "BOE-A-2006-13555",
+      "title3",
+      "art-41",
+      "Artículo 41. Obligación de colaboración."
+    ],
+    [
+      "BOE-A-2006-13555",
+      "title3",
+      "art-42",
+      "Artículo 42. Controles por los proveedores."
+    ],
+    [
+      "BOE-A-2006-13555",
+      "title3",
+      "art-43",
+      "Artículo 43. Verificación de la calidad."
+    ],
+    [
+      "BOE-A-2006-13555",
+      "title4",
+      "art-51",
+      "Artículo 51. Derechos de los agricultores."
+    ],
+    [
+      "BOE-A-2006-13555",
+      "title6",
+      "art-57",
+      "Artículo 57. Delimitación de las infracciones."
+    ],
+    [
+      "BOE-A-2006-13555",
+      "title6",
+      "art-59",
+      "Artículo 59. Competencias sancionadoras."
+    ],
+    [
+      "BOE-A-2006-13555",
+      "title6",
+      "art-60",
+      "Artículo 60. Infracciones leves."
+    ],
+    [
+      "BOE-A-2006-13555",
+      "title6",
+      "art-61",
+      "Artículo 61. Infracciones graves."
+    ],
+    [
+      "BOE-A-2006-13555",
+      "title6",
+      "art-62",
+      "Artículo 62. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2006-13555",
+      "title6",
+      "art-63",
+      "Artículo 63. Sanciones pecuniarias."
     ]
   ],
   "vid": [
@@ -56977,6 +58639,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-99",
       "Artículo 99. Objeto y ámbito."
+    ],
+    [
+      "BOE-A-1990-30735",
+      "title2",
+      "art-11",
+      "Artículo 11. Cooperativas del Mar."
     ]
   ],
   "visitan": [
@@ -56985,6 +58653,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title3",
       "art-45",
       "Artículo 45. Utilización de espacios."
+    ],
+    [
+      "BOE-A-2020-2110",
+      "title2",
+      "art-5",
+      "Artículo 5. Condiciones sobre bioseguridad, infraestruc"
     ]
   ],
   "videojuego": [
@@ -57085,6 +58759,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title6",
       "art-78",
       "Artículo 78. Normas sobre determinación y revalorizació"
+    ],
+    [
+      "BOE-A-2026-2548",
+      "title1",
+      "art-2",
+      "Artículo 2. Revalorización de las pensiones y de otras "
     ]
   ],
   "visor": [
@@ -57207,6 +58887,30 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title10",
       "art-130",
       "Artículo 130. Modificación, suspensión o revocación de "
+    ],
+    [
+      "BOE-A-2013-13616",
+      "title6",
+      "art-83",
+      "Artículo 83. Tasas en materia de telecomunicaciones."
+    ],
+    [
+      "BOE-A-2011-20638",
+      "title4",
+      "art-9",
+      "Artículo 9. Tasas en materia de telecomunicaciones."
+    ],
+    [
+      "BOE-A-2009-20765",
+      "title6",
+      "art-86",
+      "Artículo 86. Cuantificación de la tasa por reserva del "
+    ],
+    [
+      "BOE-A-2008-20744",
+      "title6",
+      "art-77",
+      "Artículo 77. Cuantificación de la tasa por reserva del "
     ]
   ],
   "vigesimocuarta": [
@@ -57271,6 +58975,18 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title3",
       "art-18",
       "Artículo 18. Presentación de candidaturas para la elecc"
+    ],
+    [
+      "BOE-A-2026-7442",
+      "title5",
+      "art-14",
+      "Artículo 14. Provisión de vacantes de persona Académica"
+    ],
+    [
+      "BOE-A-2026-7442",
+      "title5",
+      "art-24",
+      "Artículo 24. Requisitos y elección de personas Académic"
     ]
   ],
   "visibilizacion": [
@@ -57421,6 +59137,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title3",
       "art-40",
       "Artículo 40."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title21",
+      "art-526",
+      "Artículo 526."
     ]
   ],
   "victimizaciones": [
@@ -57437,6 +59159,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title5",
       "art-34",
       "Artículo 34. Obligación de declarar."
+    ],
+    [
+      "BOE-A-2009-18004",
+      "title2",
+      "art-11",
+      "Artículo 11. Emisión y número de ejemplares de la carta"
     ]
   ],
   "vinedo": [
@@ -57903,6 +59631,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title2",
       "art-11",
       "Artículo 11. Identificación del contenido de los recipi"
+    ],
+    [
+      "BOE-A-2020-5899",
+      "title1",
+      "articulo-cuarto-modificacion-del-real-decreto-1363-2018-de-2",
+      "Artículo cuarto. Modificación del Real Decreto 1363/201"
     ]
   ],
   "vinedos": [
@@ -58049,6 +59783,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title2",
       "art-25",
       "Artículo 25. Penalizaciones y recuperación de costes."
+    ],
+    [
+      "BOE-A-2020-5899",
+      "title1",
+      "articulo-cuarto-modificacion-del-real-decreto-1363-2018-de-2",
+      "Artículo cuarto. Modificación del Real Decreto 1363/201"
     ]
   ],
   "viticola": [
@@ -58207,6 +59947,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title4",
       "art-19",
       "Artículo 19. Condiciones de utilización de términos que"
+    ],
+    [
+      "BOE-A-2020-5899",
+      "title1",
+      "articulo-tercero-modificacion-del-real-decreto-1338-2018-de-",
+      "Artículo tercero. Modificación del Real Decreto 1338/20"
     ]
   ],
   "viticolas": [
@@ -58319,6 +60065,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title2",
       "art-17",
       "Artículo 17. Restricciones a la replantación."
+    ],
+    [
+      "BOE-A-2020-5899",
+      "title1",
+      "articulo-tercero-modificacion-del-real-decreto-1338-2018-de-",
+      "Artículo tercero. Modificación del Real Decreto 1338/20"
     ]
   ],
   "vitivinicolas": [
@@ -58689,6 +60441,18 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-2",
       "Artículo 2."
+    ],
+    [
+      "BOE-A-2013-13616",
+      "title6",
+      "art-86",
+      "Artículo 86. Prestaciones Patrimoniales de carácter púb"
+    ],
+    [
+      "BOE-A-2009-20765",
+      "title6",
+      "art-83",
+      "Artículo 83. Tasa de aproximación."
     ]
   ],
   "vigo": [
@@ -58829,6 +60593,30 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "articulo-octavo-tasas-de-aeropuertos-espanoles-y-navegacion-",
       "Artículo octavo. Tasas de Aeropuertos Españoles y Naveg"
+    ],
+    [
+      "BOE-A-2013-13616",
+      "title6",
+      "art-86",
+      "Artículo 86. Prestaciones Patrimoniales de carácter púb"
+    ],
+    [
+      "BOE-A-2013-13616",
+      "title6",
+      "art-88",
+      "Artículo 88. Coeficientes correctores de aplicación a l"
+    ],
+    [
+      "BOE-A-2020-15393",
+      "title1",
+      "art-5",
+      "Artículo 5. Creación y constitución de juzgados."
+    ],
+    [
+      "BOE-A-2009-20765",
+      "title6",
+      "art-83",
+      "Artículo 83. Tasa de aproximación."
     ]
   ],
   "visitante": [
@@ -59289,6 +61077,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title2",
       "art-16",
       "Artículo 16. Autorizaciones para replantación anticipad"
+    ],
+    [
+      "BOE-A-2020-5899",
+      "title1",
+      "articulo-tercero-modificacion-del-real-decreto-1338-2018-de-",
+      "Artículo tercero. Modificación del Real Decreto 1338/20"
     ]
   ],
   "vinicola": [
@@ -59535,6 +61329,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title4",
       "art-30-bis",
       "Artículo 30 bis. Modalidades de clasificación de varied"
+    ],
+    [
+      "BOE-A-2020-5899",
+      "title1",
+      "articulo-tercero-modificacion-del-real-decreto-1338-2018-de-",
+      "Artículo tercero. Modificación del Real Decreto 1338/20"
     ]
   ],
   "vitivinicultura": [
@@ -60109,6 +61909,24 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-9",
       "Artículo 9. Competencias específicas en materia de modi"
+    ],
+    [
+      "BOE-A-2013-13616",
+      "title1",
+      "art-10",
+      "Artículo 10. Competencias específicas en materia de mod"
+    ],
+    [
+      "BOE-A-2009-20765",
+      "title1",
+      "art-11",
+      "Artículo 11. Competencias específicas en materia de mod"
+    ],
+    [
+      "BOE-A-2008-20744",
+      "title1",
+      "art-10",
+      "Artículo 10. Competencias específicas en materia de mod"
     ]
   ],
   "viejo": [
@@ -60155,6 +61973,78 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title4",
       "art-20",
       "Artículo 20. Anverso y reverso de las entradas."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title5",
+      "art-96",
+      "Artículo 96."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title5",
+      "art-98",
+      "Artículo 98."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title5",
+      "art-105",
+      "Artículo 105."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title5",
+      "art-106",
+      "Artículo 106."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title9",
+      "art-140-bis",
+      "Artículo 140 bis."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title11",
+      "art-156-quater",
+      "Artículo 156 quater."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title15",
+      "art-173",
+      "Artículo 173."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title17",
+      "art-192",
+      "Artículo 192."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title32",
+      "art-468",
+      "Artículo 468."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title34",
+      "art-579-bis",
+      "Artículo 579 bis."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title16",
+      "art-263-bis",
+      "Artículo 263 bis."
+    ],
+    [
+      "BOE-A-2007-21492",
+      "title1",
+      "art-2",
+      "Artículo 2. Personas trabajadoras en inserción."
     ]
   ],
   "viejos": [
@@ -60283,6 +62173,18 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title6",
       "articulo-setenta-y-seis",
       "Artículo setenta y seis"
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title21",
+      "art-520",
+      "Artículo 520."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title21",
+      "art-523",
+      "Artículo 523."
     ]
   ],
   "vigile": [
@@ -60303,6 +62205,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title2",
       "art-53",
       "Artículo 53."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title14",
+      "art-172-ter",
+      "Artículo 172 ter."
     ]
   ],
   "visualizada": [
@@ -60381,6 +62289,18 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "articulo-primero-modificacion-del-texto-refundido-de-la-ley-",
       "Artículo primero. Modificación del texto refundido de l"
+    ],
+    [
+      "BOE-A-2013-13616",
+      "title2",
+      "art-15",
+      "Artículo 15. Módulo económico de distribución de fondos"
+    ],
+    [
+      "BOE-A-2009-20765",
+      "title2",
+      "art-17",
+      "Artículo 17. Módulo económico de distribución de fondos"
     ]
   ],
   "vilagarcia": [
@@ -60413,6 +62333,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title5",
       "art-79",
       "Artículo 79. Modificación de la Ley 27/1992, de 24 de n"
+    ],
+    [
+      "BOE-A-2013-13616",
+      "title6",
+      "art-88",
+      "Artículo 88. Coeficientes correctores de aplicación a l"
     ]
   ],
   "vic": [
@@ -60661,6 +62587,30 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title2",
       "art-22",
       "Artículo 22. Servicio de teleasistencia."
+    ],
+    [
+      "BOE-A-2023-16650",
+      "title2",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2023-16650",
+      "title3",
+      "art-11",
+      "Artículo 11. Objeto."
+    ],
+    [
+      "BOE-A-2023-16650",
+      "title3",
+      "art-12",
+      "Artículo 12. Acceso a los bienes y servicios a disposic"
+    ],
+    [
+      "BOE-A-2023-16650",
+      "title3",
+      "art-14",
+      "Artículo 14. Relaciones con las administraciones públic"
     ]
   ],
   "vigencias": [
@@ -60903,6 +62853,24 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title5",
       "articulo-ochenta-y-seis",
       "Artículo ochenta y seis."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title33",
+      "art-472",
+      "Artículo 472."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title16",
+      "art-266",
+      "Artículo 266."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title20",
+      "art-340",
+      "Artículo 340."
     ]
   ],
   "violando": [
@@ -60911,6 +62879,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title2",
       "articulo-sesenta-y-nueve",
       "Artículo sesenta y nueve"
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title36",
+      "art-611",
+      "Artículo 611."
     ]
   ],
   "vinculase": [
@@ -61039,6 +63013,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title2",
       "art-14",
       "Artículo 14."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title20",
+      "art-417",
+      "Artículo 417."
     ]
   ],
   "visualizando": [
@@ -61451,6 +63431,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-8",
       "Artículo 8. Impuesto General Indirecto Canario."
+    ],
+    [
+      "BOE-A-2020-5899",
+      "title1",
+      "articulo-tercero-modificacion-del-real-decreto-1338-2018-de-",
+      "Artículo tercero. Modificación del Real Decreto 1338/20"
     ]
   ],
   "victorias": [
@@ -61637,6 +63623,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title3",
       "art-20",
       "Artículo 20. Otros requisitos generales de los aspirant"
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title34",
+      "art-554",
+      "Artículo 554."
     ]
   ],
   "vij": [
@@ -62057,6 +64049,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title8",
       "art-83",
       "Artículo 83. Licencias contractuales."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title36",
+      "art-612",
+      "Artículo 612."
     ]
   ],
   "videogramas": [
@@ -62605,6 +64603,104 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "articulo-septimo-modificacion-de-la-instruccion-tecnica-comp",
       "Artículo séptimo. Modificación de la instrucción técnic"
+    ]
+  ],
+  "viribus": [
+    [
+      "BOE-A-2026-7442",
+      "title2",
+      "art-5",
+      "Artículo 5. Emblemas y distintivos."
+    ]
+  ],
+  "viciadamente": [
+    [
+      "BOE-A-1995-25444",
+      "title11",
+      "art-156",
+      "Artículo 156."
+    ]
+  ],
+  "violentada": [
+    [
+      "BOE-A-1995-25444",
+      "title22",
+      "art-239",
+      "Artículo 239."
+    ]
+  ],
+  "viviesen": [
+    [
+      "BOE-A-1995-25444",
+      "title22",
+      "art-268",
+      "Artículo 268."
+    ]
+  ],
+  "vigilen": [
+    [
+      "BOE-A-1995-25444",
+      "title27",
+      "art-326",
+      "Artículo 326."
+    ]
+  ],
+  "violare": [
+    [
+      "BOE-A-1995-25444",
+      "title33",
+      "art-526",
+      "Artículo 526."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title35",
+      "art-593",
+      "Artículo 593."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title35",
+      "art-602",
+      "Artículo 602."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title36",
+      "art-606",
+      "Artículo 606."
+    ]
+  ],
+  "violenten": [
+    [
+      "BOE-A-1882-6036",
+      "title23",
+      "art-570",
+      "Artículo 570."
+    ]
+  ],
+  "viendose": [
+    [
+      "BOE-A-2007-21492",
+      "title1",
+      "art-2",
+      "Artículo 2. Personas trabajadoras en inserción."
+    ]
+  ],
+  "virtualmente": [
+    [
+      "BOE-A-2025-7097",
+      "title2",
+      "art-9",
+      "Artículo 9. Régimen de sesiones."
+    ]
+  ],
+  "viceconsulado": [
+    [
+      "BOE-A-2007-19488",
+      "title2",
+      "art-1",
+      "Artículo 1. Definición."
     ]
   ]
 };

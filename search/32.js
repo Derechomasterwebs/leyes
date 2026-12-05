@@ -32,5 +32,13 @@ window.BOE_SEARCH_SHARDS["32"] = {
       "art-3-2",
       "Artículo 3. Especificaciones técnicas de los transmisor"
     ]
+  ],
+  "323m": [
+    [
+      "BOE-A-2008-20744",
+      "title1",
+      "art-10",
+      "Artículo 10. Competencias específicas en materia de mod"
+    ]
   ]
 };

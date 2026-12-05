@@ -3027,6 +3027,60 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title6",
       "art-395",
       "Artículo 395."
+    ],
+    [
+      "BOE-A-2011-4817",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2011-4817",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2011-4817",
+      "title2",
+      "art-5",
+      "Artículo 5. Calificación o estatuto sanitario."
+    ],
+    [
+      "BOE-A-2011-4817",
+      "title2",
+      "art-6",
+      "Artículo 6. Sospecha y confirmación de la enfermedad."
+    ],
+    [
+      "BOE-A-2011-4817",
+      "title3",
+      "art-8",
+      "Artículo 8. Movimiento en relación con las explotacione"
+    ],
+    [
+      "BOE-A-2011-4817",
+      "title3",
+      "art-9",
+      "Artículo 9. Movimientos desde los centros de concentrac"
+    ],
+    [
+      "BOE-A-2011-4817",
+      "title3",
+      "art-10",
+      "Artículo 10. Especialidades en el movimiento de animale"
+    ],
+    [
+      "BOE-A-2011-4817",
+      "title3",
+      "art-11",
+      "Artículo 11. Disposiciones comunes."
+    ],
+    [
+      "BOE-A-2011-4817",
+      "title3",
+      "art-12",
+      "Artículo 12. Régimen especial de movimiento y pruebas s"
     ]
   ],
   "bonos": [
@@ -3533,6 +3587,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title2",
       "art-39",
       "Artículo 39. Cuantía de la ayuda."
+    ],
+    [
+      "BOE-A-2013-13616",
+      "title5",
+      "art-54",
+      "Artículo 54. Avales para garantizar valores de renta fi"
     ]
   ],
   "boletines": [
@@ -6159,6 +6219,30 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title3",
       "art-135",
       "Artículo 135. Evaluación del Bono Alquiler Joven y del "
+    ],
+    [
+      "BOE-A-2009-20765",
+      "title1",
+      "art-12",
+      "Artículo 12. De las limitaciones presupuestarias."
+    ],
+    [
+      "BOE-A-2009-20765",
+      "title5",
+      "art-54",
+      "Artículo 54. Importe de los Avales del Estado."
+    ],
+    [
+      "BOE-A-2026-5713",
+      "title4",
+      "art-11",
+      "Artículo 11. Otros umbrales indicativos."
+    ],
+    [
+      "BOE-A-2008-20744",
+      "title5",
+      "art-54",
+      "Artículo 54. Importe de los avales del Estado."
     ]
   ],
   "botanicos": [
@@ -6387,6 +6471,30 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title1",
       "art-15",
       "Artículo 15. Instrucción del procedimiento y comisión d"
+    ],
+    [
+      "BOE-A-2026-5877",
+      "title1",
+      "art-3",
+      "Artículo 3. Delimitación cartográfica."
+    ],
+    [
+      "BOE-A-2026-5877",
+      "title1",
+      "art-8",
+      "Artículo 8. Seguimiento."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title29",
+      "art-357",
+      "Artículo 357."
+    ],
+    [
+      "BOE-A-2021-20371",
+      "title1",
+      "art-2",
+      "Artículo 2. Autoridad administrativa y órgano de gestió"
     ]
   ],
   "botanica": [
@@ -6419,6 +6527,18 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2006-13555",
+      "title1",
+      "art-3",
+      "Artículo 3. Concepto de semillas, plantas de vivero y v"
+    ],
+    [
+      "BOE-A-2006-13555",
+      "title2",
+      "art-4",
+      "Artículo 4. Inscripción en el Registro de variedades co"
     ]
   ],
   "botellas": [
@@ -7681,6 +7801,36 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title6",
       "art-61",
       "Artículo 61. Funciones del Coordinador de Seguridad en "
+    ],
+    [
+      "BOE-A-2013-13616",
+      "title8",
+      "art-128",
+      "Artículo 128. Bases y tipos de cotización a la Segurida"
+    ],
+    [
+      "BOE-A-2011-20638",
+      "title6",
+      "art-13",
+      "Artículo 13. Actualización de las bases y tipos de coti"
+    ],
+    [
+      "BOE-A-2009-20765",
+      "title8",
+      "art-129",
+      "Artículo 129. Bases y tipos de cotización a la Segurida"
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title34",
+      "art-554",
+      "Artículo 554."
+    ],
+    [
+      "BOE-A-2008-20744",
+      "title8",
+      "art-120",
+      "Artículo 120. Bases y tipos de cotización a la Segurida"
     ]
   ],
   "borde": [
@@ -8497,6 +8647,24 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title1",
       "art-6",
       "Artículo 6. Incremento retributivo del personal al serv"
+    ],
+    [
+      "BOE-A-2009-20765",
+      "title3",
+      "art-32",
+      "Artículo 32. Retribuciones de los miembros de las Carre"
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title33",
+      "art-517",
+      "Artículo 517."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title33",
+      "art-518",
+      "Artículo 518."
     ]
   ],
   "bovino": [
@@ -8921,6 +9089,30 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2026-5877",
+      "title1",
+      "art-3",
+      "Artículo 3. Delimitación cartográfica."
+    ],
+    [
+      "BOE-A-2026-5877",
+      "title1",
+      "art-4",
+      "Artículo 4. Protección general."
+    ],
+    [
+      "BOE-A-2026-5877",
+      "title1",
+      "art-5",
+      "Artículo 5. Regulación del fondeo de buques y embarcaci"
+    ],
+    [
+      "BOE-A-2026-5877",
+      "title1",
+      "art-6",
+      "Artículo 6. Autorización para la instalación de sistema"
     ]
   ],
   "boya": [
@@ -8947,6 +9139,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title5",
       "art-15",
       "Artículo 15. Balizamiento."
+    ],
+    [
+      "BOE-A-2026-5877",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "botanico": [
@@ -8967,6 +9165,18 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2006-13555",
+      "title1",
+      "art-3",
+      "Artículo 3. Concepto de semillas, plantas de vivero y v"
+    ],
+    [
+      "BOE-A-2006-13555",
+      "title2",
+      "art-19",
+      "Artículo 19. Examen técnico."
     ]
   ],
   "botanicas": [
@@ -9025,6 +9235,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title1",
       "art-19",
       "Artículo 19. Tasa de aterrizaje."
+    ],
+    [
+      "BOE-A-2013-13616",
+      "title6",
+      "art-86",
+      "Artículo 86. Prestaciones Patrimoniales de carácter púb"
     ]
   ],
   "bonificaran": [
@@ -9057,6 +9273,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title5",
       "art-44",
       "Artículo 44."
+    ],
+    [
+      "BOE-A-2008-20744",
+      "title6",
+      "art-81",
+      "Artículo 81. Tasa de aterrizaje."
     ]
   ],
   "bomba": [
@@ -9695,6 +9917,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title4",
       "art-11",
       "Artículo 11. Registro de distribuidores."
+    ],
+    [
+      "BOE-A-2011-4817",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "boleto": [
@@ -10237,6 +10465,24 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title9",
       "art-92",
       "Artículo 92. Gestión de soportes y documentos."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title33",
+      "art-510",
+      "Artículo 510."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title34",
+      "art-578",
+      "Artículo 578."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title23",
+      "art-588-bis-k",
+      "Artículo 588 bis k. Destrucción de registros."
     ]
   ],
   "bovinas": [
@@ -10305,6 +10551,36 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title6",
       "art-373",
       "Artículo 373."
+    ],
+    [
+      "BOE-A-2011-4817",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2011-4817",
+      "title2",
+      "art-5",
+      "Artículo 5. Calificación o estatuto sanitario."
+    ],
+    [
+      "BOE-A-2011-4817",
+      "title3",
+      "art-7",
+      "Artículo 7. Movimiento en relación con las explotacione"
+    ],
+    [
+      "BOE-A-2011-4817",
+      "title3",
+      "art-10",
+      "Artículo 10. Especialidades en el movimiento de animale"
+    ],
+    [
+      "BOE-A-2011-4817",
+      "title3",
+      "art-11",
+      "Artículo 11. Disposiciones comunes."
     ]
   ],
   "bote": [
@@ -10723,6 +10999,38 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title2",
       "art-8",
       "Artículo 8. Atención personalizada."
+    ]
+  ],
+  "borneo": [
+    [
+      "BOE-A-2026-5877",
+      "title1",
+      "art-5",
+      "Artículo 5. Regulación del fondeo de buques y embarcaci"
+    ]
+  ],
+  "borrando": [
+    [
+      "BOE-A-1995-25444",
+      "title22",
+      "art-249",
+      "Artículo 249."
+    ]
+  ],
+  "borrase": [
+    [
+      "BOE-A-1995-25444",
+      "title22",
+      "art-264",
+      "Artículo 264."
+    ]
+  ],
+  "borrados": [
+    [
+      "BOE-A-1995-25444",
+      "title34",
+      "art-564",
+      "Artículo 564."
     ]
   ]
 };

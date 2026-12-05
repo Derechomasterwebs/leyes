@@ -1037,6 +1037,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title3",
       "art-7",
       "Artículo 7."
+    ],
+    [
+      "BOE-A-2026-5877",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "ambiente": [
@@ -7111,6 +7117,60 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title3",
       "art-30",
       "Artículo 30."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title4",
+      "art-89",
+      "Artículo 89."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title10",
+      "art-144",
+      "Artículo 144."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title14",
+      "art-169",
+      "Artículo 169."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title14",
+      "art-171",
+      "Artículo 171."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title22",
+      "art-284",
+      "Artículo 284."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title33",
+      "art-490",
+      "Artículo 490."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title33",
+      "art-498",
+      "Artículo 498."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title33",
+      "art-523",
+      "Artículo 523."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title20",
+      "art-389",
+      "Artículo 389."
     ]
   ],
   "ampararse": [
@@ -7559,6 +7619,24 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title3",
       "art-11",
       "Artículo 11. Ampliaciones de compromiso."
+    ],
+    [
+      "BOE-A-2013-13616",
+      "title8",
+      "art-128",
+      "Artículo 128. Bases y tipos de cotización a la Segurida"
+    ],
+    [
+      "BOE-A-2020-5899",
+      "title1",
+      "articulo-tercero-modificacion-del-real-decreto-1338-2018-de-",
+      "Artículo tercero. Modificación del Real Decreto 1338/20"
+    ],
+    [
+      "BOE-A-1994-10830",
+      "title3",
+      "art-85",
+      "Artículo 85."
     ]
   ],
   "ambientales": [
@@ -9833,6 +9911,30 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "articulo-unico-objeto-y-ambito-de-aplicacion",
       "Artículo único. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title22",
+      "art-273",
+      "Artículo 273."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title22",
+      "art-275",
+      "Artículo 275."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title34",
+      "art-573-bis",
+      "Artículo 573 bis."
+    ],
+    [
+      "BOE-A-2007-22440",
+      "title2",
+      "art-4",
+      "Artículo 4. Modificaciones de la Ley 34/2002, de 11 de "
     ]
   ],
   "ampliar": [
@@ -11119,6 +11221,18 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title2",
       "art-3",
       "Artículo 3. Concepto de voluntariado."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title20",
+      "art-436",
+      "Artículo 436."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title20",
+      "art-468",
+      "Artículo 468."
     ]
   ],
   "ampliables": [
@@ -11421,6 +11535,24 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "art-6",
       "Artículo 6. Inembargabilidad del patrimonio y cumplimie"
+    ],
+    [
+      "BOE-A-2013-13616",
+      "title1",
+      "art-12",
+      "Artículo 12. De las ampliaciones e incorporaciones de c"
+    ],
+    [
+      "BOE-A-2009-20765",
+      "title1",
+      "art-13",
+      "Artículo 13. De las ampliaciones e incorporaciones de c"
+    ],
+    [
+      "BOE-A-2008-20744",
+      "title1",
+      "art-12",
+      "Artículo 12. De las ampliaciones e incorporaciones de c"
     ]
   ],
   "ampare": [
@@ -12729,6 +12861,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title3",
       "art-33",
       "Artículo 33. Funciones en el Pleno, en la Comisión Perm"
+    ],
+    [
+      "BOE-A-2010-17861",
+      "title4",
+      "art-26",
+      "Artículo 26. Los Consejeros."
     ]
   ],
   "amarillo": [
@@ -12863,6 +13001,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title3",
       "art-48",
       "Artículo 48. Objeto, ámbito de aplicación y dotación."
+    ],
+    [
+      "BOE-A-2026-7442",
+      "title2",
+      "art-5",
+      "Artículo 5. Emblemas y distintivos."
     ]
   ],
   "ampara": [
@@ -13039,6 +13183,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title4",
       "art-29",
       "Artículo 29. Designación de auditor de cuentas."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title22",
+      "art-258",
+      "Artículo 258."
     ]
   ],
   "ampliarse": [
@@ -13431,6 +13581,24 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title2",
       "art-15",
       "Artículo 15. Enajenación. Requisitos y formas."
+    ],
+    [
+      "BOE-A-2011-4817",
+      "title2",
+      "art-3",
+      "Artículo 3. Requisitos de las explotaciones de reses de"
+    ],
+    [
+      "BOE-A-2010-17861",
+      "title4",
+      "art-45",
+      "Artículo 45. Sesiones, convocatoria y orden del día."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title47",
+      "art-809",
+      "Artículo 809."
     ]
   ],
   "amortizacion": [
@@ -14763,6 +14931,24 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title6",
       "art-19",
       "Artículo 19. Ámbito de la gestión de activos."
+    ],
+    [
+      "BOE-A-1994-10830",
+      "title4",
+      "art-107",
+      "Artículo 107."
+    ],
+    [
+      "BOE-A-1994-10830",
+      "title4",
+      "art-113",
+      "Artículo 113."
+    ],
+    [
+      "BOE-A-1994-10830",
+      "title4",
+      "art-143",
+      "Artículo 143."
     ]
   ],
   "amortizar": [
@@ -14959,6 +15145,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "art-20",
       "Artículo 20. Exclusiones específicas relativas a los co"
+    ],
+    [
+      "BOE-A-2012-14696",
+      "title3",
+      "art-4",
+      "Artículo 4. Facturas simplificadas."
     ]
   ],
   "ampliados": [
@@ -15347,6 +15539,66 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title7",
       "art-129",
       "Artículo 129."
+    ],
+    [
+      "BOE-A-2013-13616",
+      "title5",
+      "art-51",
+      "Artículo 51. Información de la evolución de la Deuda de"
+    ],
+    [
+      "BOE-A-2013-13616",
+      "title6",
+      "art-62",
+      "Artículo 62. Coeficientes de actualización del valor de"
+    ],
+    [
+      "BOE-A-2013-13616",
+      "title6",
+      "art-66",
+      "Artículo 66. Coeficientes de corrección monetaria."
+    ],
+    [
+      "BOE-A-2013-13616",
+      "title6",
+      "art-69",
+      "Artículo 69. Régimen de las rentas derivadas de la tran"
+    ],
+    [
+      "BOE-A-2009-20765",
+      "title5",
+      "art-53",
+      "Artículo 53. Información de la evolución de la Deuda de"
+    ],
+    [
+      "BOE-A-2009-20765",
+      "title6",
+      "art-64",
+      "Artículo 64. Coeficientes de actualización del valor de"
+    ],
+    [
+      "BOE-A-2009-20765",
+      "title6",
+      "art-74",
+      "Artículo 74. Coeficientes de corrección monetaria."
+    ],
+    [
+      "BOE-A-2008-20744",
+      "title5",
+      "art-53",
+      "Artículo 53. Información de la evolución de la Deuda de"
+    ],
+    [
+      "BOE-A-2008-20744",
+      "title6",
+      "art-64",
+      "Artículo 64. Coeficientes de actualización del valor de"
+    ],
+    [
+      "BOE-A-2008-20744",
+      "title6",
+      "art-70",
+      "Artículo 70. Coeficientes de corrección monetaria."
     ]
   ],
   "ampliada": [
@@ -16029,6 +16281,18 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title4",
       "art-43",
       "Artículo 43. Procedimiento de concesión."
+    ],
+    [
+      "BOE-A-2009-18004",
+      "title1",
+      "art-9",
+      "Artículo 9. Transporte contratado en el marco de una op"
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title1",
+      "art-8",
+      "Artículo 8."
     ]
   ],
   "amparandose": [
@@ -16073,6 +16337,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title10",
       "art-95",
       "Artículo 95. Faltas graves."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title33",
+      "art-505",
+      "Artículo 505."
     ]
   ],
   "amplia": [
@@ -16549,6 +16819,66 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "art-4",
       "Artículo 4. Principio de calidad en la arquitectura."
+    ],
+    [
+      "BOE-A-2011-4038",
+      "title1",
+      "art-15",
+      "Artículo 15. Medidas de ejecución."
+    ],
+    [
+      "BOE-A-2020-5899",
+      "title1",
+      "articulo-cuarto-modificacion-del-real-decreto-1363-2018-de-2",
+      "Artículo cuarto. Modificación del Real Decreto 1363/201"
+    ],
+    [
+      "BOE-A-2020-15393",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación de la planta judicial."
+    ],
+    [
+      "BOE-A-2009-20765",
+      "title7",
+      "art-118",
+      "Artículo 118. Financiación de instituciones del municip"
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title22",
+      "art-540",
+      "Artículo 540."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title55",
+      "art-993",
+      "Artículo 993."
+    ],
+    [
+      "BOE-A-2001-16975",
+      "title1",
+      "art-2",
+      "Artículo 2. Fines."
+    ],
+    [
+      "BOE-A-2007-19488",
+      "title2",
+      "art-1",
+      "Artículo 1. Definición."
+    ],
+    [
+      "BOE-A-2008-20744",
+      "title7",
+      "art-111",
+      "Artículo 111. Financiación de instituciones del Municip"
+    ],
+    [
+      "BOE-A-2007-22440",
+      "title1",
+      "art-1",
+      "Artículo 1. Medidas de impulso de la factura electrónic"
     ]
   ],
   "amplie": [
@@ -16647,6 +16977,18 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title7",
       "art-42",
       "Artículo 42. Excepción a los procedimientos de evaluaci"
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title20",
+      "art-424",
+      "Artículo 424."
+    ],
+    [
+      "BOE-A-1994-10830",
+      "title3",
+      "art-102",
+      "Artículo 102."
     ]
   ],
   "amortizada": [
@@ -17919,6 +18261,18 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title7",
       "art-122",
       "Artículo 122. Proyectos de inversión del Fondo de Compe"
+    ],
+    [
+      "BOE-A-1990-30735",
+      "title4",
+      "art-33",
+      "Artículo 33. Beneficios fiscales reconocidos a las coop"
+    ],
+    [
+      "BOE-A-2008-20744",
+      "title7",
+      "art-115",
+      "Artículo 115. Garantía de financiación de los servicios"
     ]
   ],
   "amenazados": [
@@ -18251,6 +18605,36 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-7-1985-de-2-de-abril",
       "Artículo primero. Modificación de la Ley 7/1985, de 2 d"
+    ],
+    [
+      "BOE-A-2013-13616",
+      "title8",
+      "art-128",
+      "Artículo 128. Bases y tipos de cotización a la Segurida"
+    ],
+    [
+      "BOE-A-2009-20765",
+      "title8",
+      "art-129",
+      "Artículo 129. Bases y tipos de cotización a la Segurida"
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title22",
+      "art-270",
+      "Artículo 270."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title22",
+      "art-274",
+      "Artículo 274."
+    ],
+    [
+      "BOE-A-2008-20744",
+      "title8",
+      "art-120",
+      "Artículo 120. Bases y tipos de cotización a la Segurida"
     ]
   ],
   "amenazada": [
@@ -18301,6 +18685,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title4",
       "art-20",
       "Artículo 20. Anverso y reverso de las entradas."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title18",
+      "art-282-bis",
+      "Artículo 282 bis."
     ]
   ],
   "amplian": [
@@ -19079,6 +19469,24 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title3",
       "art-68",
       "Artículo 68. Beneficiarios y requisitos."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title4",
+      "art-57",
+      "Artículo 57."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title15",
+      "art-173",
+      "Artículo 173."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title30",
+      "art-403",
+      "Artículo 403."
     ]
   ],
   "amortizadas": [
@@ -19747,6 +20155,18 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title5",
       "art-212",
       "Artículo 212."
+    ],
+    [
+      "BOE-A-2009-20765",
+      "title8",
+      "art-129",
+      "Artículo 129. Bases y tipos de cotización a la Segurida"
+    ],
+    [
+      "BOE-A-2008-20744",
+      "title8",
+      "art-120",
+      "Artículo 120. Bases y tipos de cotización a la Segurida"
     ]
   ],
   "amparar": [
@@ -19965,6 +20385,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title4",
       "art-13",
       "Artículo 13. Otras figuras docentes."
+    ],
+    [
+      "BOE-A-2013-13616",
+      "title3",
+      "art-24",
+      "Artículo 24. Retribuciones de los funcionarios del Esta"
     ]
   ],
   "amenace": [
@@ -20009,6 +20435,24 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title3",
       "art-46",
       "Artículo 46."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title14",
+      "art-171",
+      "Artículo 171."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title36",
+      "art-612",
+      "Artículo 612."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title36",
+      "art-613",
+      "Artículo 613."
     ]
   ],
   "amigo": [
@@ -20023,6 +20467,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title10",
       "art-377",
       "Artículo 377. Tachas de los testigos."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title35",
+      "art-596",
+      "Artículo 596."
     ]
   ],
   "amortizables": [
@@ -20189,6 +20639,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title3",
       "art-25",
       "Artículo 25."
+    ],
+    [
+      "BOE-A-2009-18004",
+      "title5",
+      "art-46",
+      "Artículo 46. Carácter imperativo."
     ]
   ],
   "amoniaco": [
@@ -20209,6 +20665,24 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "art-7",
       "Artículo 7. Sistema informatizado ECOGAN."
+    ],
+    [
+      "BOE-A-2020-2110",
+      "title2",
+      "art-9",
+      "Artículo 9. Gestión de estiércoles en la explotación."
+    ],
+    [
+      "BOE-A-2020-2110",
+      "title2",
+      "art-10",
+      "Artículo 10. Reducción de emisiones en la explotación."
+    ],
+    [
+      "BOE-A-2020-2110",
+      "title4",
+      "art-18",
+      "Artículo 18. Mesa de ordenación de los sectores ganader"
     ]
   ],
   "ambiciosos": [
@@ -20667,6 +21141,36 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title4",
       "art-20",
       "Artículo 20. Animales de especies amenazadas."
+    ],
+    [
+      "BOE-A-2026-5877",
+      "title1",
+      "art-3",
+      "Artículo 3. Delimitación cartográfica."
+    ],
+    [
+      "BOE-A-2026-5877",
+      "title1",
+      "art-8",
+      "Artículo 8. Seguimiento."
+    ],
+    [
+      "BOE-A-2006-13555",
+      "title1",
+      "art-3",
+      "Artículo 3. Concepto de semillas, plantas de vivero y v"
+    ],
+    [
+      "BOE-A-2007-19321",
+      "title3",
+      "art-14",
+      "Artículo 14. Infracciones."
+    ],
+    [
+      "BOE-A-2021-20371",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "america": [
@@ -20933,6 +21437,18 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title3",
       "art-36",
       "Artículo 36. Situaciones asimiladas a la de alta."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title8",
+      "art-130",
+      "Artículo 130."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title31",
+      "art-666",
+      "Artículo 666."
     ]
   ],
   "amplias": [
@@ -21549,6 +22065,72 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title4",
       "art-23",
       "Artículo 23. Animales asilvestrados y animales vagabund"
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title14",
+      "art-169",
+      "Artículo 169."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title14",
+      "art-170",
+      "Artículo 170."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title14",
+      "art-171",
+      "Artículo 171."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title22",
+      "art-262",
+      "Artículo 262."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title32",
+      "art-470",
+      "Artículo 470."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title34",
+      "art-557",
+      "Artículo 557."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title36",
+      "art-611",
+      "Artículo 611."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title32",
+      "art-713",
+      "Artículo 713."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title41",
+      "art-795",
+      "Artículo 795."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title54",
+      "art-962",
+      "Artículo 962."
+    ],
+    [
+      "BOE-A-2007-19321",
+      "title3",
+      "art-14",
+      "Artículo 14. Infracciones."
     ]
   ],
   "amparan": [
@@ -21651,6 +22233,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title2",
       "art-5",
       "Artículo 5. Informe de auditoría de cuentas anuales."
+    ],
+    [
+      "BOE-A-2023-16650",
+      "title2",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "ambigua": [
@@ -21693,6 +22281,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title2",
       "art-22",
       "Artículo 22. Criterios de graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2010-17861",
+      "title3",
+      "art-8",
+      "Artículo 8. Sanciones, apercibimientos y amonestaciones"
     ]
   ],
   "ampliarlas": [
@@ -22071,6 +22665,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title2",
       "art-3",
       "Artículo 3. Amortización de elementos patrimoniales del"
+    ],
+    [
+      "BOE-A-1990-30735",
+      "title4",
+      "art-33",
+      "Artículo 33. Beneficios fiscales reconocidos a las coop"
     ]
   ],
   "amiga": [
@@ -22105,6 +22705,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title3",
       "art-12",
       "Artículo 12. Disponibilidad de documentos e impresos."
+    ],
+    [
+      "BOE-A-2007-19488",
+      "title3",
+      "art-14",
+      "Artículo 14. Atribuciones."
     ]
   ],
   "amarillas": [
@@ -22211,6 +22817,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title4",
       "art-25",
       "Artículo 25. Plantilla de efectivos."
+    ],
+    [
+      "BOE-A-2020-11417",
+      "title2",
+      "art-2",
+      "Artículo 2. Exención temporal del requisito de formació"
     ]
   ],
   "amosita": [
@@ -22359,6 +22971,24 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title3",
       "art-6",
       "Artículo 6."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title33",
+      "art-504",
+      "Artículo 504."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title33",
+      "art-505",
+      "Artículo 505."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title20",
+      "art-454",
+      "Artículo 454."
     ]
   ],
   "amarilla": [
@@ -22441,6 +23071,18 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title5",
       "art-43",
       "Artículo 43."
+    ],
+    [
+      "BOE-A-2010-17861",
+      "title3",
+      "art-8",
+      "Artículo 8. Sanciones, apercibimientos y amonestaciones"
+    ],
+    [
+      "BOE-A-1964-7544",
+      "title14",
+      "articulo-noventa-y-uno-procedimiento-y-competencias",
+      "Artículo noventa y uno. Procedimiento y competencias."
     ]
   ],
   "amazona": [
@@ -22755,6 +23397,18 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title15",
       "art-390",
       "Artículo 390."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title14",
+      "art-169",
+      "Artículo 169."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title33",
+      "art-490",
+      "Artículo 490."
     ]
   ],
   "amigables": [
@@ -23051,6 +23705,44 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "art-7",
       "Artículo 7. Beneficiarios."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title14",
+      "art-171",
+      "Artículo 171."
+    ]
+  ],
+  "amenazan": [
+    [
+      "BOE-A-2026-5877",
+      "title1",
+      "art-8",
+      "Artículo 8. Seguimiento."
+    ]
+  ],
+  "amansado": [
+    [
+      "BOE-A-1995-25444",
+      "title28",
+      "art-340-bis",
+      "Artículo 340 bis."
+    ]
+  ],
+  "amenazaren": [
+    [
+      "BOE-A-1995-25444",
+      "title33",
+      "art-504",
+      "Artículo 504."
+    ]
+  ],
+  "amenazara": [
+    [
+      "BOE-A-1995-25444",
+      "title34",
+      "art-573-bis",
+      "Artículo 573 bis."
     ]
   ]
 };

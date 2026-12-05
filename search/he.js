@@ -463,6 +463,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title6",
       "art-44",
       "Artículo 44."
+    ],
+    [
+      "BOE-A-2020-2110",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "hecha": [
@@ -3333,6 +3339,18 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title6",
       "art-373",
       "Artículo 373."
+    ],
+    [
+      "BOE-A-2011-4817",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2020-2110",
+      "title1",
+      "art-3",
+      "Artículo 3. Clasificación de las explotaciones de ganad"
     ]
   ],
   "herramientas": [
@@ -4597,6 +4615,30 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title9",
       "art-32",
       "Artículo 32. Financiación."
+    ],
+    [
+      "BOE-A-2020-4666",
+      "title2",
+      "art-7",
+      "Artículo 7. Estructuras de seguridad en caso de vuelco."
+    ],
+    [
+      "BOE-A-2020-4666",
+      "title3",
+      "art-17",
+      "Artículo 17. Inscripción de las máquinas."
+    ],
+    [
+      "BOE-A-2008-591",
+      "title6",
+      "art-37",
+      "Artículo 37. Financiación."
+    ],
+    [
+      "BOE-A-2006-13555",
+      "title6",
+      "art-58",
+      "Artículo 58. Responsabilidad por infracciones."
     ]
   ],
   "helipuertos": [
@@ -5829,6 +5871,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title4",
       "art-8",
       "Artículo 8. Fases del control en la recepción del cemen"
+    ],
+    [
+      "BOE-A-2023-16650",
+      "title5",
+      "art-26",
+      "Artículo 26. Atención a la sordoceguera."
     ]
   ],
   "hechas": [
@@ -6641,6 +6689,78 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title1",
       "art-1",
       "Artículo 1. Regulación general."
+    ],
+    [
+      "BOE-A-2013-13616",
+      "title3",
+      "art-20",
+      "Artículo 20. Bases y coordinación de la planificación g"
+    ],
+    [
+      "BOE-A-2013-13616",
+      "title4",
+      "art-46",
+      "Artículo 46. Determinación inicial y revalorización de "
+    ],
+    [
+      "BOE-A-2009-20765",
+      "title3",
+      "art-36",
+      "Artículo 36. Otras normas comunes."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title4",
+      "art-49",
+      "Artículo 49."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title20",
+      "art-209",
+      "Artículo 209."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title20",
+      "art-211",
+      "Artículo 211."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title12",
+      "art-242",
+      "Artículo 242."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title12",
+      "art-243",
+      "Artículo 243."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title51",
+      "art-846-bis-3",
+      "Artículo 846 bis c)"
+    ],
+    [
+      "BOE-A-1994-10830",
+      "title2",
+      "art-28",
+      "Artículo 28."
+    ],
+    [
+      "BOE-A-2008-20744",
+      "title3",
+      "art-36",
+      "Artículo 36. Otras normas comunes."
+    ],
+    [
+      "BOE-A-2007-22440",
+      "title2",
+      "art-4",
+      "Artículo 4. Modificaciones de la Ley 34/2002, de 11 de "
     ]
   ],
   "herramienta": [
@@ -6985,6 +7105,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title1",
       "art-2",
       "Artículo 2. Fines de la ley."
+    ],
+    [
+      "BOE-A-2020-2110",
+      "title2",
+      "art-9",
+      "Artículo 9. Gestión de estiércoles en la explotación."
     ]
   ],
   "herencia": [
@@ -8073,6 +8199,24 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title3",
       "art-44",
       "Artículo 44."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title36",
+      "art-608",
+      "Artículo 608."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title36",
+      "art-614",
+      "Artículo 614."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title36",
+      "art-778",
+      "Artículo 778."
     ]
   ],
   "herbicidas": [
@@ -8469,6 +8613,66 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title1",
       "articulo-primero",
       "Artículo primero."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title4",
+      "art-57",
+      "Artículo 57."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title4",
+      "art-84",
+      "Artículo 84."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title15",
+      "art-173",
+      "Artículo 173."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title22",
+      "art-268",
+      "Artículo 268."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title32",
+      "art-454",
+      "Artículo 454."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title5",
+      "art-102",
+      "Artículo 102."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title5",
+      "art-103",
+      "Artículo 103."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title5",
+      "art-109-bis",
+      "Artículo 109 bis."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title20",
+      "art-416",
+      "Artículo 416."
+    ],
+    [
+      "BOE-A-2026-5713",
+      "title4",
+      "art-10",
+      "Artículo 10. Deducciones de la renta familiar."
     ]
   ],
   "hepatitis": [
@@ -8663,6 +8867,36 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title25",
       "art-918",
       "Artículo 918."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title2",
+      "art-23",
+      "Artículo 23."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title17",
+      "art-188",
+      "Artículo 188."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title31",
+      "art-425",
+      "Artículo 425."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title31",
+      "art-443",
+      "Artículo 443."
+    ],
+    [
+      "BOE-A-2026-5713",
+      "title4",
+      "art-10",
+      "Artículo 10. Deducciones de la renta familiar."
     ]
   ],
   "heligoland": [
@@ -9547,6 +9781,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title7",
       "art-39",
       "Artículo 39. Entidades sin presencia en territorio espa"
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title20",
+      "art-411",
+      "Artículo 411."
     ]
   ],
   "hereditarias": [
@@ -9891,6 +10131,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title5",
       "art-36",
       "Artículo 36. Requisitos que han de acreditar los damnif"
+    ],
+    [
+      "BOE-A-2020-4666",
+      "title3",
+      "art-17",
+      "Artículo 17. Inscripción de las máquinas."
     ]
   ],
   "helvetica": [
@@ -10164,6 +10410,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
     ],
     [
       "BOE-A-2025-4320",
+      "title4",
+      "art-10",
+      "Artículo 10. Deducciones de la renta familiar."
+    ],
+    [
+      "BOE-A-2026-5713",
       "title4",
       "art-10",
       "Artículo 10. Deducciones de la renta familiar."
@@ -10669,6 +10921,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title3",
       "art-21",
       "Artículo 21. Objeto del programa."
+    ],
+    [
+      "BOE-A-2020-5899",
+      "title1",
+      "articulo-tercero-modificacion-del-real-decreto-1338-2018-de-",
+      "Artículo tercero. Modificación del Real Decreto 1338/20"
     ]
   ],
   "hermosura": [
@@ -10843,6 +11101,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title1",
       "art-4",
       "Artículo 4. Condiciones mínimas que deben reunir las ex"
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title20",
+      "art-350",
+      "Artículo 350."
     ]
   ],
   "heladas": [
@@ -10943,6 +11207,24 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title2",
       "art-13",
       "Artículo 13. Nombramientos, ceses y empleos militares d"
+    ],
+    [
+      "BOE-A-2013-13616",
+      "title3",
+      "art-32",
+      "Artículo 32. Recompensas, cruces, medallas y pensiones "
+    ],
+    [
+      "BOE-A-2009-20765",
+      "title3",
+      "art-35",
+      "Artículo 35. Recompensas, cruces, medallas y pensiones "
+    ],
+    [
+      "BOE-A-2008-20744",
+      "title3",
+      "art-35",
+      "Artículo 35. Recompensas, cruces, medallas y pensiones "
     ]
   ],
   "henares": [
@@ -11425,6 +11707,18 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title3",
       "art-41",
       "Artículo 41."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title36",
+      "art-612",
+      "Artículo 612."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title20",
+      "art-355",
+      "Artículo 355."
     ]
   ],
   "helio": [
@@ -11853,6 +12147,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title20",
       "art-591",
       "Artículo 591."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title22",
+      "art-246",
+      "Artículo 246."
     ]
   ],
   "heredaran": [
@@ -12305,6 +12605,46 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title1",
       "articulo-primero-modificacion-del-reglamento-electrotecnico-",
       "Artículo primero. Modificación del Reglamento electroté"
+    ]
+  ],
+  "herrumbre": [
+    [
+      "BOE-A-2009-18004",
+      "title5",
+      "art-49",
+      "Artículo 49. Presunciones de exoneración."
+    ]
+  ],
+  "hertzios": [
+    [
+      "BOE-A-2009-20765",
+      "title6",
+      "art-84",
+      "Artículo 84. Tasa por prestación de servicios y utiliza"
+    ]
+  ],
+  "helice": [
+    [
+      "BOE-A-2026-5877",
+      "title1",
+      "art-6",
+      "Artículo 6. Autorización para la instalación de sistema"
+    ]
+  ],
+  "hermana": [
+    [
+      "BOE-A-2026-5713",
+      "title4",
+      "art-10",
+      "Artículo 10. Deducciones de la renta familiar."
+    ]
+  ],
+  "heterogeneas": [
+    [
+      "BOE-A-2023-16650",
+      "title2",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ]
 };

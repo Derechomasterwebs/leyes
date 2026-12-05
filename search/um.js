@@ -739,6 +739,48 @@ window.BOE_SEARCH_SHARDS["um"] = {
       "title3",
       "art-17",
       "Artículo 17. Acceso a la ayuda."
+    ],
+    [
+      "BOE-A-2026-5713",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2026-5713",
+      "title2",
+      "art-3",
+      "Artículo 3. Cuantías de las becas y ayudas al estudio d"
+    ],
+    [
+      "BOE-A-2026-5713",
+      "title2",
+      "art-4",
+      "Artículo 4. Cuantías de las becas y ayudas al estudio d"
+    ],
+    [
+      "BOE-A-2026-5713",
+      "title4",
+      "art-8",
+      "Artículo 8. Umbrales de renta familiar."
+    ],
+    [
+      "BOE-A-2026-5713",
+      "title4",
+      "art-11",
+      "Artículo 11. Otros umbrales indicativos."
+    ],
+    [
+      "BOE-A-2023-16650",
+      "title4",
+      "art-25",
+      "Artículo 25. Productos de apoyo a la audición."
+    ],
+    [
+      "BOE-A-2006-13555",
+      "title3",
+      "art-27",
+      "Artículo 27. Requisitos de los procesos de producción y"
     ]
   ],
   "umbral": [
@@ -1563,6 +1605,48 @@ window.BOE_SEARCH_SHARDS["um"] = {
       "title4",
       "art-31",
       "Artículo 31. Determinación del peaje de transporte y di"
+    ],
+    [
+      "BOE-A-2009-18004",
+      "title3",
+      "art-38",
+      "Artículo 38. Revisión del precio del transporte por car"
+    ],
+    [
+      "BOE-A-2026-5713",
+      "title2",
+      "art-3",
+      "Artículo 3. Cuantías de las becas y ayudas al estudio d"
+    ],
+    [
+      "BOE-A-2026-5713",
+      "title2",
+      "art-4",
+      "Artículo 4. Cuantías de las becas y ayudas al estudio d"
+    ],
+    [
+      "BOE-A-2026-5713",
+      "title2",
+      "art-5",
+      "Artículo 5. Cuantía variable."
+    ],
+    [
+      "BOE-A-2026-5713",
+      "title2",
+      "art-6",
+      "Artículo 6. Cuantías adicionales."
+    ],
+    [
+      "BOE-A-2026-5713",
+      "title4",
+      "art-8",
+      "Artículo 8. Umbrales de renta familiar."
+    ],
+    [
+      "BOE-A-2026-5713",
+      "title4",
+      "art-11",
+      "Artículo 11. Otros umbrales indicativos."
     ]
   ],
   "umts": [
@@ -1577,6 +1661,18 @@ window.BOE_SEARCH_SHARDS["um"] = {
       "title6",
       "art-70",
       "Artículo 70. Cuantificación de la tasa por reserva del "
+    ],
+    [
+      "BOE-A-2009-20765",
+      "title6",
+      "art-86",
+      "Artículo 86. Cuantificación de la tasa por reserva del "
+    ],
+    [
+      "BOE-A-2008-20744",
+      "title6",
+      "art-77",
+      "Artículo 77. Cuantificación de la tasa por reserva del "
     ]
   ],
   "ume": [

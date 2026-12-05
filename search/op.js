@@ -3329,6 +3329,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title4",
       "art-25",
       "Artículo 25. Criterios para la determinación de las tar"
+    ],
+    [
+      "BOE-A-2013-13616",
+      "title3",
+      "art-21",
+      "Artículo 21. Oferta de empleo público u otro instrument"
     ]
   ],
   "operen": [
@@ -9229,6 +9235,18 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title2",
       "art-13",
       "Artículo 13. Normas de Gestión Técnica del Sistema."
+    ],
+    [
+      "BOE-A-2020-8296",
+      "title1",
+      "art-8",
+      "Artículo 8. Tramitación, resolución, pago y control de "
+    ],
+    [
+      "BOE-A-2026-5713",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "operador": [
@@ -15959,6 +15977,18 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title3",
       "art-8",
       "Artículo 8. Competencias y funciones."
+    ],
+    [
+      "BOE-A-2011-20638",
+      "title6",
+      "art-13",
+      "Artículo 13. Actualización de las bases y tipos de coti"
+    ],
+    [
+      "BOE-A-2010-17861",
+      "title2",
+      "art-3",
+      "Artículo 3. Objeto del Consejo de Seguridad Nuclear."
     ]
   ],
   "operara": [
@@ -16195,6 +16225,18 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title8",
       "art-52",
       "Artículo 52. Cuantía de las ayudas."
+    ],
+    [
+      "BOE-A-2020-8296",
+      "title1",
+      "art-8",
+      "Artículo 8. Tramitación, resolución, pago y control de "
+    ],
+    [
+      "BOE-A-2007-22440",
+      "title2",
+      "art-4",
+      "Artículo 4. Modificaciones de la Ley 34/2002, de 11 de "
     ]
   ],
   "optara": [
@@ -17995,6 +18037,48 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title1",
       "art-2",
       "Artículo 2. Acceso extraordinario a la prestación por d"
+    ],
+    [
+      "BOE-A-2009-18004",
+      "title4",
+      "art-44",
+      "Artículo 44. Depósito de las mercancías en los supuesto"
+    ],
+    [
+      "BOE-A-2013-13616",
+      "title8",
+      "art-128",
+      "Artículo 128. Bases y tipos de cotización a la Segurida"
+    ],
+    [
+      "BOE-A-2009-20765",
+      "title8",
+      "art-129",
+      "Artículo 129. Bases y tipos de cotización a la Segurida"
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title36",
+      "art-776",
+      "Artículo 776."
+    ],
+    [
+      "BOE-A-1994-10830",
+      "title6",
+      "art-163",
+      "Artículo 163."
+    ],
+    [
+      "BOE-A-2008-20744",
+      "title8",
+      "art-120",
+      "Artículo 120. Bases y tipos de cotización a la Segurida"
+    ],
+    [
+      "BOE-A-2012-14696",
+      "title3",
+      "art-5",
+      "Artículo 5. Cumplimiento de la obligación de expedir fa"
     ]
   ],
   "opten": [
@@ -18519,6 +18603,30 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title3",
       "art-24",
       "Artículo 24. Garantías financieras."
+    ],
+    [
+      "BOE-A-2026-7442",
+      "title4",
+      "art-9",
+      "Artículo 9. Personas Académicas Supernumerarias."
+    ],
+    [
+      "BOE-A-2013-13616",
+      "title4",
+      "art-47",
+      "Artículo 47. Pensiones del extinguido Seguro Obligatori"
+    ],
+    [
+      "BOE-A-2026-5713",
+      "title2",
+      "art-3",
+      "Artículo 3. Cuantías de las becas y ayudas al estudio d"
+    ],
+    [
+      "BOE-A-2026-5713",
+      "title2",
+      "art-4",
+      "Artículo 4. Cuantías de las becas y ayudas al estudio d"
     ]
   ],
   "opta": [
@@ -18809,6 +18917,30 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title3",
       "art-27",
       "Artículo 27. Presentación y requisitos de los candidato"
+    ],
+    [
+      "BOE-A-2026-7442",
+      "title4",
+      "art-9",
+      "Artículo 9. Personas Académicas Supernumerarias."
+    ],
+    [
+      "BOE-A-2013-13616",
+      "title8",
+      "art-128",
+      "Artículo 128. Bases y tipos de cotización a la Segurida"
+    ],
+    [
+      "BOE-A-2009-20765",
+      "title8",
+      "art-129",
+      "Artículo 129. Bases y tipos de cotización a la Segurida"
+    ],
+    [
+      "BOE-A-2008-20744",
+      "title8",
+      "art-120",
+      "Artículo 120. Bases y tipos de cotización a la Segurida"
     ]
   ],
   "opte": [
@@ -19435,6 +19567,24 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title1",
       "articulo-primero-modificacion-del-plan-general-de-contabilid",
       "Artículo primero. Modificación del Plan General de Cont"
+    ],
+    [
+      "BOE-A-2013-13616",
+      "title8",
+      "art-128",
+      "Artículo 128. Bases y tipos de cotización a la Segurida"
+    ],
+    [
+      "BOE-A-2009-20765",
+      "title8",
+      "art-129",
+      "Artículo 129. Bases y tipos de cotización a la Segurida"
+    ],
+    [
+      "BOE-A-2008-20744",
+      "title8",
+      "art-120",
+      "Artículo 120. Bases y tipos de cotización a la Segurida"
     ]
   ],
   "opiniones": [
@@ -19899,6 +20049,24 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title5",
       "art-109",
       "Artículo 109."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title33",
+      "art-498",
+      "Artículo 498."
+    ],
+    [
+      "BOE-A-1994-10830",
+      "title2",
+      "art-21",
+      "Artículo 21."
+    ],
+    [
+      "BOE-A-2026-4520",
+      "title1",
+      "art-3",
+      "Artículo 3. Funciones."
     ]
   ],
   "oportunidad": [
@@ -20795,6 +20963,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title6",
       "art-19",
       "Artículo 19. Ámbito de la gestión de activos."
+    ],
+    [
+      "BOE-A-2011-4038",
+      "title1",
+      "art-4",
+      "Artículo 4. Control y actuación administrativa."
     ]
   ],
   "operativos": [
@@ -22955,6 +23129,30 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title4",
       "art-31",
       "Artículo 31."
+    ],
+    [
+      "BOE-A-2009-20765",
+      "title6",
+      "art-87",
+      "Artículo 87. Tasas de la Propiedad Industrial: Marcas."
+    ],
+    [
+      "BOE-A-2009-20765",
+      "title6",
+      "art-88",
+      "Artículo 88. Tasas de la Propiedad Industrial: Patentes"
+    ],
+    [
+      "BOE-A-2009-20765",
+      "title6",
+      "art-89",
+      "Artículo 89. Tasas de la Propiedad Industrial: Diseño I"
+    ],
+    [
+      "BOE-A-2006-13555",
+      "title2",
+      "art-14",
+      "Artículo 14. Publicidad de las solicitudes."
     ]
   ],
   "operaran": [
@@ -23017,6 +23215,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title4",
       "art-80",
       "Artículo 80. Forma de presentación de la documentación."
+    ],
+    [
+      "BOE-A-2020-2110",
+      "title2",
+      "art-5",
+      "Artículo 5. Condiciones sobre bioseguridad, infraestruc"
     ]
   ],
   "opere": [
@@ -25081,6 +25285,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title8",
       "art-39",
       "Artículo 39. Servicio automático de información termina"
+    ],
+    [
+      "BOE-A-2010-17861",
+      "title4",
+      "art-39",
+      "Artículo 39. Funciones y estructura de las Direcciones "
     ]
   ],
   "operativas": [
@@ -25827,6 +26037,36 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title1",
       "art-2",
       "Artículo 2. Medidas urgentes de coordinación instrument"
+    ],
+    [
+      "BOE-A-2013-13616",
+      "title1",
+      "art-11",
+      "Artículo 11. De las limitaciones presupuestarias."
+    ],
+    [
+      "BOE-A-2009-20765",
+      "title1",
+      "art-11",
+      "Artículo 11. Competencias específicas en materia de mod"
+    ],
+    [
+      "BOE-A-2009-20765",
+      "title1",
+      "art-12",
+      "Artículo 12. De las limitaciones presupuestarias."
+    ],
+    [
+      "BOE-A-2008-20744",
+      "title1",
+      "art-10",
+      "Artículo 10. Competencias específicas en materia de mod"
+    ],
+    [
+      "BOE-A-2008-20744",
+      "title1",
+      "art-11",
+      "Artículo 11. De las limitaciones presupuestarias."
     ]
   ],
   "optimizando": [
@@ -26187,6 +26427,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title3",
       "art-9",
       "Artículo 9. Obligaciones de los fabricantes."
+    ],
+    [
+      "BOE-A-2020-8296",
+      "title1",
+      "art-9",
+      "Artículo 9. Compatibilidad y cuantía de las subvencione"
     ]
   ],
   "operarse": [
@@ -26391,6 +26637,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title4",
       "art-35",
       "Artículo 35. Procedimiento de concesión de las ayudas."
+    ],
+    [
+      "BOE-A-2012-14696",
+      "title3",
+      "art-7",
+      "Artículo 7. Contenido de las facturas simplificadas."
     ]
   ],
   "oponer": [
@@ -26579,6 +26831,18 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title16",
       "art-284",
       "Artículo 284. Consecuencias del incumplimiento del empr"
+    ],
+    [
+      "BOE-A-1994-10830",
+      "title4",
+      "art-106",
+      "Artículo 106."
+    ],
+    [
+      "BOE-A-1994-10830",
+      "title4",
+      "art-143",
+      "Artículo 143."
     ]
   ],
   "oportunamente": [
@@ -26923,6 +27187,48 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title8",
       "art-74",
       "Artículo 74. Propuestas sancionadoras."
+    ],
+    [
+      "BOE-A-2026-7442",
+      "title8",
+      "art-44",
+      "Artículo 44. Sesiones académicas Públicas."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title7",
+      "art-161",
+      "Artículo 161."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title12",
+      "art-242",
+      "Artículo 242."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title20",
+      "art-342",
+      "Artículo 342."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title21",
+      "art-493",
+      "Artículo 493."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title30",
+      "art-659",
+      "Artículo 659."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title32",
+      "art-701",
+      "Artículo 701."
     ]
   ],
   "optase": [
@@ -27131,6 +27437,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title2",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2012-14696",
+      "title3",
+      "art-20",
+      "Artículo 20. Formas de conservación de las facturas y o"
     ]
   ],
   "optico": [
@@ -27613,6 +27925,36 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title4",
       "art-13",
       "Artículo 13. Continuidad de los contratos."
+    ],
+    [
+      "BOE-A-2009-18004",
+      "title8",
+      "art-72",
+      "Artículo 72. Regulación."
+    ],
+    [
+      "BOE-A-2009-20765",
+      "title3",
+      "art-22",
+      "Artículo 22. Bases y coordinación de la planificación g"
+    ],
+    [
+      "BOE-A-1964-7544",
+      "title15",
+      "articulo-noventa-y-cinco",
+      "Artículo noventa y cinco."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title52",
+      "art-884",
+      "Artículo 884."
+    ],
+    [
+      "BOE-A-2008-20744",
+      "title3",
+      "art-22",
+      "Artículo 22. Bases y coordinación de la planificación g"
     ]
   ],
   "oponga": [
@@ -27939,6 +28281,60 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title5",
       "art-209",
       "Artículo 209."
+    ],
+    [
+      "BOE-A-2026-7442",
+      "title7",
+      "art-41",
+      "Artículo 41. Cargos de la Junta Directiva: Responsabili"
+    ],
+    [
+      "BOE-A-2013-13616",
+      "title6",
+      "art-83",
+      "Artículo 83. Tasas en materia de telecomunicaciones."
+    ],
+    [
+      "BOE-A-2011-20638",
+      "title4",
+      "art-9",
+      "Artículo 9. Tasas en materia de telecomunicaciones."
+    ],
+    [
+      "BOE-A-2009-20765",
+      "title6",
+      "art-86",
+      "Artículo 86. Cuantificación de la tasa por reserva del "
+    ],
+    [
+      "BOE-A-2008-591",
+      "title2",
+      "art-3",
+      "Artículo 3. Régimen jurídico."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title35",
+      "art-589",
+      "Artículo 589."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title52",
+      "art-850",
+      "Artículo 850."
+    ],
+    [
+      "BOE-A-1994-10830",
+      "title4",
+      "art-126-ter",
+      "Artículo 126 ter."
+    ],
+    [
+      "BOE-A-2008-20744",
+      "title6",
+      "art-77",
+      "Artículo 77. Cuantificación de la tasa por reserva del "
     ]
   ],
   "oponen": [
@@ -28093,6 +28489,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title4",
       "art-89",
       "Artículo 89."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title23",
+      "art-570",
+      "Artículo 570."
     ]
   ],
   "optaran": [
@@ -28137,6 +28539,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title1",
       "articulo-unico-modificaciones-de-la-ley-organica-del-poder-j",
       "Artículo único. Modificaciones de la Ley Orgánica del P"
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title7",
+      "art-164",
+      "Artículo 164."
     ]
   ],
   "optativo": [
@@ -28263,6 +28671,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title1",
       "art-43",
       "Artículo 43. Responsabilidad."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title34",
+      "art-550",
+      "Artículo 550."
     ]
   ],
   "optimizar": [
@@ -28685,6 +29099,42 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title2",
       "art-6",
       "Artículo 6. Consejo sobre la Calidad de la Arquitectura"
+    ],
+    [
+      "BOE-A-2013-13616",
+      "title5",
+      "art-60",
+      "Artículo 60. Reembolsos del Estado al Instituto de Créd"
+    ],
+    [
+      "BOE-A-2020-2110",
+      "title2",
+      "art-5",
+      "Artículo 5. Condiciones sobre bioseguridad, infraestruc"
+    ],
+    [
+      "BOE-A-2009-20765",
+      "title5",
+      "art-58",
+      "Artículo 58. Reembolsos del Estado al Instituto de Créd"
+    ],
+    [
+      "BOE-A-2026-5877",
+      "title1",
+      "art-6",
+      "Artículo 6. Autorización para la instalación de sistema"
+    ],
+    [
+      "BOE-A-2001-16975",
+      "title1",
+      "art-13",
+      "Artículo 13. La Comisión Delegada para la Investigación"
+    ],
+    [
+      "BOE-A-2008-20744",
+      "title5",
+      "art-58",
+      "Artículo 58. Reembolsos del Estado al Instituto de Créd"
     ]
   ],
   "operatividad": [
@@ -28861,6 +29311,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title1",
       "art-16",
       "Artículo 16. Grupos de trabajo."
+    ],
+    [
+      "BOE-A-2010-17861",
+      "title4",
+      "art-39",
+      "Artículo 39. Funciones y estructura de las Direcciones "
     ]
   ],
   "optimicen": [
@@ -29349,6 +29805,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title1",
       "art-4",
       "Artículo 4. Principio de calidad en la arquitectura."
+    ],
+    [
+      "BOE-A-2026-5877",
+      "title1",
+      "art-6",
+      "Artículo 6. Autorización para la instalación de sistema"
     ]
   ],
   "oponible": [
@@ -30041,6 +30503,24 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title5",
       "art-14",
       "Artículo 14. La solicitud de arbitraje."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title4",
+      "art-49",
+      "Artículo 49."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title7",
+      "art-129-bis",
+      "Artículo 129 bis."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title21",
+      "art-520",
+      "Artículo 520."
     ]
   ],
   "opuesto": [
@@ -30311,6 +30791,42 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title27",
       "art-1275",
       "Artículo 1275."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title37",
+      "art-784",
+      "Artículo 784."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title46",
+      "art-803-ter-a",
+      "Artículo 803 ter a. Resolución judicial de llamada al p"
+    ],
+    [
+      "BOE-A-1994-10830",
+      "title3",
+      "art-53",
+      "Artículo 53."
+    ],
+    [
+      "BOE-A-1994-10830",
+      "title3",
+      "art-55",
+      "Artículo 55."
+    ],
+    [
+      "BOE-A-1994-10830",
+      "title3",
+      "art-56-quater-1",
+      "Artículo 56 quater 1."
+    ],
+    [
+      "BOE-A-1994-10830",
+      "title4",
+      "art-126-ter",
+      "Artículo 126 ter."
     ]
   ],
   "optare": [
@@ -30777,6 +31293,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title2",
       "art-5",
       "Artículo 5. Encuadramiento."
+    ],
+    [
+      "BOE-A-2023-16650",
+      "title3",
+      "art-9",
+      "Artículo 9. Del aprendizaje en la formación reglada."
     ]
   ],
   "operados": [
@@ -30827,6 +31349,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title3",
       "art-19",
       "Artículo 19. Objeto y características."
+    ],
+    [
+      "BOE-A-2026-4518",
+      "title3",
+      "art-14",
+      "Artículo 14. Relaciones de colaboración y cooperación."
     ]
   ],
   "optoacoplador": [
@@ -30855,6 +31383,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title2",
       "art-5",
       "Artículo 5. Modificación de la Ley 34/1998, de 7 de oct"
+    ],
+    [
+      "BOE-A-2020-2110",
+      "title2",
+      "art-5",
+      "Artículo 5. Condiciones sobre bioseguridad, infraestruc"
     ]
   ],
   "operada": [
@@ -31033,6 +31567,18 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title1",
       "articulo-primero-modificacion-del-codigo-de-comercio",
       "Artículo primero. Modificación del Código de Comercio."
+    ],
+    [
+      "BOE-A-2020-8296",
+      "title1",
+      "art-8",
+      "Artículo 8. Tramitación, resolución, pago y control de "
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title1",
+      "art-2",
+      "Artículo 2º."
     ]
   ],
   "opuestos": [
@@ -31255,6 +31801,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title4",
       "art-196",
       "Artículo 196. Catálogo de Aguas Privadas."
+    ],
+    [
+      "BOE-A-2020-5899",
+      "title1",
+      "articulo-segundo-modificacion-del-real-decreto-1179-2018-de-",
+      "Artículo segundo. Modificación del Real Decreto 1179/20"
     ]
   ],
   "opusiesen": [
@@ -31407,6 +31959,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title2",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title36",
+      "art-607-bis",
+      "Artículo 607 bis."
     ]
   ],
   "opticamente": [
@@ -31691,6 +32249,14 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title2",
       "art-8",
       "Artículo 8. Presentación de ofertas de venta de energía"
+    ]
+  ],
+  "opine": [
+    [
+      "BOE-A-1882-6036",
+      "title28",
+      "art-645",
+      "Artículo 645."
     ]
   ]
 };

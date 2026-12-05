@@ -16,5 +16,13 @@ window.BOE_SEARCH_SHARDS["bt"] = {
       "art-75",
       "Artículo 75. Medidas de apoyo del Instituto Geográfico "
     ]
+  ],
+  "btp": [
+    [
+      "BOE-A-2008-20744",
+      "title6",
+      "art-76",
+      "Artículo 76. Tasas de la Jefatura Central de Tráfico."
+    ]
   ]
 };

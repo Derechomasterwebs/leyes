@@ -71,6 +71,12 @@ window.BOE_SEARCH_SHARDS["ye"] = {
       "title4",
       "art-238",
       "Artículo 238. Otras operaciones especiales en la zona f"
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title20",
+      "art-354",
+      "Artículo 354."
     ]
   ],
   "yecla": [

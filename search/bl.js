@@ -409,6 +409,24 @@ window.BOE_SEARCH_SHARDS["bl"] = {
       "title5",
       "art-9",
       "Artículo 9. Transporte del cemento."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title22",
+      "art-292",
+      "Artículo 292."
+    ],
+    [
+      "BOE-A-1994-10830",
+      "title1",
+      "art-6",
+      "Artículo 6."
+    ],
+    [
+      "BOE-A-1994-10830",
+      "title9",
+      "art-186",
+      "Artículo 186."
     ]
   ],
   "blanqueo": [
@@ -1731,6 +1749,12 @@ window.BOE_SEARCH_SHARDS["bl"] = {
       "title1",
       "art-5",
       "Artículo 5."
+    ],
+    [
+      "BOE-A-1994-10830",
+      "title3",
+      "art-102",
+      "Artículo 102."
     ]
   ],
   "bloqueo": [
@@ -2003,6 +2027,48 @@ window.BOE_SEARCH_SHARDS["bl"] = {
       "title2",
       "art-16",
       "Artículo 16. Prestación diferenciada de la actividad de"
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title9",
+      "art-143-bis",
+      "Artículo 143 bis."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title11",
+      "art-156-ter",
+      "Artículo 156 ter."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title17",
+      "art-189-bis",
+      "Artículo 189 bis."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title22",
+      "art-270",
+      "Artículo 270."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title29",
+      "art-361-bis",
+      "Artículo 361 bis."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title33",
+      "art-510",
+      "Artículo 510."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title3",
+      "art-13",
+      "Artículo 13."
     ]
   ],
   "bloque": [
@@ -2979,6 +3045,12 @@ window.BOE_SEARCH_SHARDS["bl"] = {
       "title1",
       "art-6",
       "Artículo 6. Actuaciones ante el tráfico no permitido qu"
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title17",
+      "art-189",
+      "Artículo 189."
     ]
   ],
   "blending": [
@@ -3317,6 +3389,12 @@ window.BOE_SEARCH_SHARDS["bl"] = {
       "title1",
       "articulo-undecimo-modificacion-de-los-puntos-3-y-5-del-apart",
       "Artículo undécimo. Modificación de los puntos 3 y 5 del"
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title29",
+      "art-348",
+      "Artículo 348."
     ]
   ],
   "blecida": [

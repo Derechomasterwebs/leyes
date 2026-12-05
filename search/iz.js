@@ -422,5 +422,13 @@ window.BOE_SEARCH_SHARDS["iz"] = {
       "art-16",
       "Artículo 16. Las Direcciones Funcionales."
     ]
+  ],
+  "izando": [
+    [
+      "BOE-A-2007-19488",
+      "title3",
+      "art-16",
+      "Artículo 16. Uso de bandera y escudo nacionales."
+    ]
   ]
 };

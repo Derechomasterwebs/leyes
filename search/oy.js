@@ -139,6 +139,36 @@ window.BOE_SEARCH_SHARDS["oy"] = {
       "title3",
       "art-20",
       "Artículo 20. Atribuciones como Jefe de Personal."
+    ],
+    [
+      "BOE-A-1964-7544",
+      "title12",
+      "articulo-ochenta-y-dos",
+      "Artículo ochenta y dos."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title3",
+      "art-27",
+      "Artículo 27."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title3",
+      "art-29",
+      "Artículo 29."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title3",
+      "art-32",
+      "Artículo 32."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title53",
+      "art-959",
+      "Artículo 959."
     ]
   ],
   "oyente": [

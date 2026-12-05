@@ -9597,6 +9597,24 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title2",
       "art-5",
       "Artículo 5. Director General."
+    ],
+    [
+      "BOE-A-2020-5899",
+      "title1",
+      "articulo-segundo-modificacion-del-real-decreto-1179-2018-de-",
+      "Artículo segundo. Modificación del Real Decreto 1179/20"
+    ],
+    [
+      "BOE-A-2008-591",
+      "title4",
+      "art-26",
+      "Artículo 26. Organización de la actividad investigadora"
+    ],
+    [
+      "BOE-A-2001-16975",
+      "title1",
+      "art-13",
+      "Artículo 13. La Comisión Delegada para la Investigación"
     ]
   ],
   "planeamiento": [
@@ -11559,6 +11577,18 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title2",
       "art-9",
       "Artículo 9. Obligaciones de las administraciones públic"
+    ],
+    [
+      "BOE-A-2026-5877",
+      "title1",
+      "art-4",
+      "Artículo 4. Protección general."
+    ],
+    [
+      "BOE-A-2026-5877",
+      "title1",
+      "art-7",
+      "Artículo 7. Gestión de restos de Posidonia oceanica y C"
     ]
   ],
   "pleno": [
@@ -13827,6 +13857,30 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title2",
       "art-5",
       "Artículo 5. Eficacia del Registro."
+    ],
+    [
+      "BOE-A-2013-13616",
+      "title3",
+      "art-21",
+      "Artículo 21. Oferta de empleo público u otro instrument"
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title33",
+      "art-505",
+      "Artículo 505."
+    ],
+    [
+      "BOE-A-1994-10830",
+      "title3",
+      "art-86",
+      "Artículo 86."
+    ],
+    [
+      "BOE-A-1994-10830",
+      "title3",
+      "art-92",
+      "Artículo 92."
     ]
   ],
   "plenamente": [
@@ -16247,6 +16301,24 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title5",
       "art-97",
       "Artículo 97."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title38",
+      "art-785",
+      "Artículo 785."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title55",
+      "art-988-bis",
+      "Artículo 988 bis."
+    ],
+    [
+      "BOE-A-2026-4518",
+      "title4",
+      "art-19",
+      "Artículo 19. Funciones del Consejo."
     ]
   ],
   "plurianuales": [
@@ -17525,6 +17597,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title3",
       "art-12",
       "Artículo 12. Obligaciones de los distribuidores."
+    ],
+    [
+      "BOE-A-1994-10830",
+      "title9",
+      "art-188",
+      "Artículo 188."
     ]
   ],
   "planteara": [
@@ -18167,6 +18245,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "art-20",
       "Artículo 20. Obligaciones de las entidades o agrupacion"
+    ],
+    [
+      "BOE-A-2006-13555",
+      "title2",
+      "art-18",
+      "Artículo 18. Oposición."
     ]
   ],
   "planteamiento": [
@@ -18529,6 +18613,30 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title3",
       "art-8",
       "Artículo 8. Derechos de ejercicio colectivo."
+    ],
+    [
+      "BOE-A-2011-4038",
+      "title1",
+      "art-13",
+      "Artículo 13. Pequeñas y medianas empresas."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title38",
+      "art-789",
+      "Artículo 789."
+    ],
+    [
+      "BOE-A-1994-10830",
+      "title4",
+      "art-108",
+      "Artículo 108."
+    ],
+    [
+      "BOE-A-1994-10830",
+      "title9",
+      "art-187",
+      "Artículo 187."
     ]
   ],
   "planteada": [
@@ -18789,6 +18897,24 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title5",
       "art-97",
       "Artículo 97."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title4",
+      "art-90",
+      "Artículo 90."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title46",
+      "art-803-ter-d",
+      "Artículo 803 ter d. Incomparecencia del tercero afectad"
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title46",
+      "art-803-ter-p",
+      "Artículo 803 ter p. Efectos de la sentencia de decomiso"
     ]
   ],
   "pluralidad": [
@@ -19409,6 +19535,66 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title2",
       "art-14",
       "Artículo 14. Disponibilidad del servicio de atención a "
+    ],
+    [
+      "BOE-A-2009-18004",
+      "title1",
+      "art-8",
+      "Artículo 8. Transporte continuado."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title4",
+      "art-74",
+      "Artículo 74."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title11",
+      "art-152-bis",
+      "Artículo 152 bis."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title19",
+      "art-201",
+      "Artículo 201."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title22",
+      "art-286",
+      "Artículo 286."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title22",
+      "art-287",
+      "Artículo 287."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title22",
+      "art-296",
+      "Artículo 296."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title25",
+      "art-311",
+      "Artículo 311."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title5",
+      "art-109-bis",
+      "Artículo 109 bis."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title7",
+      "art-164",
+      "Artículo 164."
     ]
   ],
   "plantear": [
@@ -20437,6 +20623,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "art-84",
       "Artículo 84. Suspensión y excedencias."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title5",
+      "art-102",
+      "Artículo 102."
     ]
   ],
   "plenaria": [
@@ -20697,6 +20889,156 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title5",
       "art-106",
       "Artículo 106."
+    ],
+    [
+      "BOE-A-2009-20765",
+      "title7",
+      "art-123",
+      "Artículo 123. Garantía de financiación de los servicios"
+    ],
+    [
+      "BOE-A-2009-20765",
+      "title7",
+      "art-126",
+      "Artículo 126. Dotación Complementaria para la Financiac"
+    ],
+    [
+      "BOE-A-2009-20765",
+      "title7",
+      "art-127",
+      "Artículo 127. Dotación de Compensación de Insularidad."
+    ],
+    [
+      "BOE-A-1994-10830",
+      "title1",
+      "art-13",
+      "Artículo 13."
+    ],
+    [
+      "BOE-A-1994-10830",
+      "title3",
+      "art-44-bis",
+      "Artículo 44 bis."
+    ],
+    [
+      "BOE-A-1994-10830",
+      "title3",
+      "art-56-bis-8",
+      "Artículo 56 bis 8."
+    ],
+    [
+      "BOE-A-1994-10830",
+      "title3",
+      "art-61",
+      "Artículo 61."
+    ],
+    [
+      "BOE-A-1994-10830",
+      "title3",
+      "art-76",
+      "Artículo 76."
+    ],
+    [
+      "BOE-A-1994-10830",
+      "title4",
+      "art-123",
+      "Artículo 123."
+    ],
+    [
+      "BOE-A-1994-10830",
+      "title4",
+      "art-125",
+      "Artículo 125."
+    ],
+    [
+      "BOE-A-1994-10830",
+      "title4",
+      "art-126-bis",
+      "Artículo 126 bis."
+    ],
+    [
+      "BOE-A-1994-10830",
+      "title4",
+      "art-128",
+      "Artículo 128."
+    ],
+    [
+      "BOE-A-1994-10830",
+      "title4",
+      "art-143",
+      "Artículo 143."
+    ],
+    [
+      "BOE-A-1994-10830",
+      "title4",
+      "art-150",
+      "Artículo 150."
+    ],
+    [
+      "BOE-A-1994-10830",
+      "title4",
+      "art-151",
+      "Artículo 151."
+    ],
+    [
+      "BOE-A-1994-10830",
+      "title6",
+      "art-163",
+      "Artículo 163."
+    ],
+    [
+      "BOE-A-1994-10830",
+      "title6",
+      "art-165",
+      "Artículo 165."
+    ],
+    [
+      "BOE-A-1994-10830",
+      "title7",
+      "art-175",
+      "Artículo 175."
+    ],
+    [
+      "BOE-A-1994-10830",
+      "title7",
+      "art-176",
+      "Artículo 176."
+    ],
+    [
+      "BOE-A-1994-10830",
+      "title7",
+      "art-176-ter",
+      "Artículo 176 ter."
+    ],
+    [
+      "BOE-A-1994-10830",
+      "title9",
+      "art-189-quater",
+      "Artículo 189 quater. Informes del Defensor del Pueblo."
+    ],
+    [
+      "BOE-A-1994-10830",
+      "title11",
+      "art-195",
+      "Artículo 195."
+    ],
+    [
+      "BOE-A-2008-20744",
+      "title7",
+      "art-115",
+      "Artículo 115. Garantía de financiación de los servicios"
+    ],
+    [
+      "BOE-A-2008-20744",
+      "title7",
+      "art-118",
+      "Artículo 118. Dotación Complementaria para la Financiac"
+    ],
+    [
+      "BOE-A-2008-20744",
+      "title7",
+      "art-119",
+      "Artículo 119. Dotación de Compensación de Insularidad."
     ]
   ],
   "plenas": [
@@ -24635,6 +24977,18 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "articulo-undecimo-modificacion-del-reglamento-de-instalacion",
       "Artículo undécimo. Modificación del Reglamento de insta"
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title35",
+      "art-583",
+      "Artículo 583."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title35",
+      "art-600",
+      "Artículo 600."
     ]
   ],
   "plata": [
@@ -25081,6 +25435,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2020-5899",
+      "title1",
+      "articulo-segundo-modificacion-del-real-decreto-1179-2018-de-",
+      "Artículo segundo. Modificación del Real Decreto 1179/20"
     ]
   ],
   "plasma": [
@@ -25597,6 +25957,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title2",
       "art-5",
       "Artículo 5. Medidas para que los poderes públicos prese"
+    ],
+    [
+      "BOE-A-2008-20744",
+      "title6",
+      "art-76",
+      "Artículo 76. Tasas de la Jefatura Central de Tráfico."
     ]
   ],
   "plastico": [
@@ -26533,6 +26899,18 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "articulo-decimo-modificacion-de-la-ley-43-2002-de-20-de-novi",
       "Artículo décimo. Modificación de la Ley 43/2002, de 20 "
+    ],
+    [
+      "BOE-A-2020-5899",
+      "title1",
+      "articulo-segundo-modificacion-del-real-decreto-1179-2018-de-",
+      "Artículo segundo. Modificación del Real Decreto 1179/20"
+    ],
+    [
+      "BOE-A-2020-5899",
+      "title1",
+      "articulo-tercero-modificacion-del-real-decreto-1338-2018-de-",
+      "Artículo tercero. Modificación del Real Decreto 1338/20"
     ]
   ],
   "plantaciones": [
@@ -27093,6 +27471,30 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title4",
       "art-66",
       "Artículo 66."
+    ],
+    [
+      "BOE-A-2020-5899",
+      "title1",
+      "articulo-tercero-modificacion-del-real-decreto-1338-2018-de-",
+      "Artículo tercero. Modificación del Real Decreto 1338/20"
+    ],
+    [
+      "BOE-A-2006-13555",
+      "title1",
+      "art-3",
+      "Artículo 3. Concepto de semillas, plantas de vivero y v"
+    ],
+    [
+      "BOE-A-2006-13555",
+      "title3",
+      "art-24",
+      "Artículo 24. Producción y comercialización."
+    ],
+    [
+      "BOE-A-2006-13555",
+      "title5",
+      "art-54",
+      "Artículo 54. Tasa por la realización del ensayo de iden"
     ]
   ],
   "plantas": [
@@ -28141,6 +28543,36 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "articulo-primero-modificacion-del-plan-general-de-contabilid",
       "Artículo primero. Modificación del Plan General de Cont"
+    ],
+    [
+      "BOE-A-2013-13616",
+      "title4",
+      "art-44",
+      "Artículo 44. Reconocimiento de complementos para mínimo"
+    ],
+    [
+      "BOE-A-2009-20765",
+      "title4",
+      "art-47",
+      "Artículo 47. Reconocimiento de complementos para mínimo"
+    ],
+    [
+      "BOE-A-2009-20765",
+      "title4",
+      "art-48",
+      "Artículo 48. Reconocimiento de los complementos para la"
+    ],
+    [
+      "BOE-A-2008-20744",
+      "title4",
+      "art-47",
+      "Artículo 47. Reconocimiento de complementos para mínimo"
+    ],
+    [
+      "BOE-A-2008-20744",
+      "title4",
+      "art-48",
+      "Artículo 48. Reconocimiento de los complementos para la"
     ]
   ],
   "planchas": [
@@ -28673,6 +29105,18 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title4",
       "art-40",
       "Artículo 40. Órganos de coordinación."
+    ],
+    [
+      "BOE-A-2020-11417",
+      "title3",
+      "art-11",
+      "Artículo 11. Medidas para las enseñanzas profesionales "
+    ],
+    [
+      "BOE-A-2020-11417",
+      "title3",
+      "art-12",
+      "Artículo 12. Medidas para las enseñanzas artísticas sup"
     ]
   ],
   "platicas": [
@@ -29639,6 +30083,30 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "articulo-unico-modificaciones-de-la-ley-organica-del-poder-j",
       "Artículo único. Modificaciones de la Ley Orgánica del P"
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title5",
+      "art-114",
+      "Artículo 114."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title5",
+      "art-117",
+      "Artículo 117."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title30",
+      "art-659",
+      "Artículo 659."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title38",
+      "art-786",
+      "Artículo 786."
     ]
   ],
   "plano": [
@@ -30193,6 +30661,66 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title4",
       "art-19",
       "Artículo 19. Clases y tipos de billetes de entrada."
+    ],
+    [
+      "BOE-A-2020-5899",
+      "title1",
+      "articulo-segundo-modificacion-del-real-decreto-1179-2018-de-",
+      "Artículo segundo. Modificación del Real Decreto 1179/20"
+    ],
+    [
+      "BOE-A-2020-2110",
+      "title2",
+      "art-7",
+      "Artículo 7. Condiciones sobre ubicación y separación sa"
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title3",
+      "art-22",
+      "Artículo 22."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title3",
+      "art-23",
+      "Artículo 23."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title4",
+      "art-94",
+      "Artículo 94."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title11",
+      "art-230",
+      "Artículo 230."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title16",
+      "art-263-bis",
+      "Artículo 263 bis."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title20",
+      "art-327",
+      "Artículo 327."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title52",
+      "art-893",
+      "Artículo 893."
+    ],
+    [
+      "BOE-A-2001-16975",
+      "title1",
+      "art-3",
+      "Artículo 3. Funciones."
     ]
   ],
   "planificara": [
@@ -30603,6 +31131,78 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title11",
       "art-74",
       "Artículo 74. Órganos competentes para el seguimiento de"
+    ],
+    [
+      "BOE-A-1994-10830",
+      "title2",
+      "art-20",
+      "Artículo 20."
+    ],
+    [
+      "BOE-A-1994-10830",
+      "title3",
+      "art-36",
+      "Artículo 36."
+    ],
+    [
+      "BOE-A-1994-10830",
+      "title3",
+      "art-41",
+      "Artículo 41."
+    ],
+    [
+      "BOE-A-1994-10830",
+      "title3",
+      "art-44",
+      "Artículo 44."
+    ],
+    [
+      "BOE-A-1994-10830",
+      "title3",
+      "art-56-ter",
+      "Artículo 56 ter."
+    ],
+    [
+      "BOE-A-1994-10830",
+      "title3",
+      "art-72",
+      "Artículo 72."
+    ],
+    [
+      "BOE-A-1994-10830",
+      "title3",
+      "art-92",
+      "Artículo 92."
+    ],
+    [
+      "BOE-A-1994-10830",
+      "title4",
+      "art-106",
+      "Artículo 106."
+    ],
+    [
+      "BOE-A-1994-10830",
+      "title4",
+      "art-108",
+      "Artículo 108."
+    ],
+    [
+      "BOE-A-1994-10830",
+      "title6",
+      "art-163",
+      "Artículo 163."
+    ],
+    [
+      "BOE-A-2023-16650",
+      "title3",
+      "art-15",
+      "Artículo 15. Participación política."
+    ],
+    [
+      "BOE-A-2023-16650",
+      "title4",
+      "art-23",
+      "Artículo 23. Participación política."
     ]
   ],
   "plenarios": [
@@ -31089,6 +31689,18 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title2",
       "art-3",
       "Artículo 3."
+    ],
+    [
+      "BOE-A-2006-13555",
+      "title2",
+      "art-19",
+      "Artículo 19. Examen técnico."
+    ],
+    [
+      "BOE-A-2006-13555",
+      "title2",
+      "art-23",
+      "Artículo 23. Cancelación."
     ]
   ],
   "plasmara": [
@@ -31623,6 +32235,30 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title3",
       "art-49",
       "Artículo 49. En el Régimen Especial de los Trabajadores"
+    ],
+    [
+      "BOE-A-2013-13616",
+      "title8",
+      "art-128",
+      "Artículo 128. Bases y tipos de cotización a la Segurida"
+    ],
+    [
+      "BOE-A-2009-20765",
+      "title8",
+      "art-129",
+      "Artículo 129. Bases y tipos de cotización a la Segurida"
+    ],
+    [
+      "BOE-A-2008-20744",
+      "title8",
+      "art-120",
+      "Artículo 120. Bases y tipos de cotización a la Segurida"
+    ],
+    [
+      "BOE-A-2026-2548",
+      "title1",
+      "art-3",
+      "Artículo 3. Actualización del tope máximo y mínimo de l"
     ]
   ],
   "platano": [
@@ -31981,6 +32617,18 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title23",
       "art-617",
       "Artículo 617."
+    ],
+    [
+      "BOE-A-2026-5877",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2026-5877",
+      "title1",
+      "art-7",
+      "Artículo 7. Gestión de restos de Posidonia oceanica y C"
     ]
   ],
   "plastica": [
@@ -32671,6 +33319,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "articulo-decimo-modificacion-de-la-ley-43-2002-de-20-de-novi",
       "Artículo décimo. Modificación de la Ley 43/2002, de 20 "
+    ],
+    [
+      "BOE-A-2026-5877",
+      "title1",
+      "art-11",
+      "Artículo 11. Investigación y restauración."
     ]
   ],
   "platipus": [
@@ -32895,6 +33549,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title9",
       "art-181",
       "Artículo 181. Bonificaciones."
+    ],
+    [
+      "BOE-A-2026-5877",
+      "title1",
+      "art-4",
+      "Artículo 4. Protección general."
     ]
   ],
   "planeado": [
@@ -33343,6 +34003,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "art-4",
       "Artículo 4. La Secretaría General de Universidades."
+    ],
+    [
+      "BOE-A-2024-519",
+      "title1",
+      "art-2",
+      "Artículo 2. Comisión Delegada del Gobierno para Asuntos"
     ]
   ],
   "plurirregional": [
@@ -33557,6 +34223,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title5",
       "art-116",
       "Artículo 116. Declaración de interés general de determi"
+    ],
+    [
+      "BOE-A-2020-15393",
+      "title1",
+      "art-5",
+      "Artículo 5. Creación y constitución de juzgados."
     ]
   ],
   "plumas": [
@@ -34287,6 +34959,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title34",
+      "art-551",
+      "Artículo 551."
     ]
   ],
   "plantarse": [
@@ -34459,6 +35137,46 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title7",
       "art-33",
       "Artículo 33. Alturas mínimas en vuelos con reglas de vu"
+    ]
+  ],
+  "platerina": [
+    [
+      "BOE-A-2020-5899",
+      "title1",
+      "articulo-segundo-modificacion-del-real-decreto-1179-2018-de-",
+      "Artículo segundo. Modificación del Real Decreto 1179/20"
+    ]
+  ],
+  "plagie": [
+    [
+      "BOE-A-1995-25444",
+      "title22",
+      "art-270",
+      "Artículo 270."
+    ]
+  ],
+  "plosivos": [
+    [
+      "BOE-A-1995-25444",
+      "title29",
+      "art-348",
+      "Artículo 348."
+    ]
+  ],
+  "pleo": [
+    [
+      "BOE-A-1995-25444",
+      "title29",
+      "art-348",
+      "Artículo 348."
+    ]
+  ],
+  "plantio": [
+    [
+      "BOE-A-1995-25444",
+      "title29",
+      "art-357",
+      "Artículo 357."
     ]
   ]
 };

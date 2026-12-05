@@ -315,6 +315,36 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title2",
       "art-14",
       "Artículo 14. Funciones."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title11",
+      "art-156-bis",
+      "Artículo 156 bis."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title29",
+      "art-371",
+      "Artículo 371."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title33",
+      "art-513",
+      "Artículo 513."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title33",
+      "art-515",
+      "Artículo 515."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title16",
+      "art-263-bis",
+      "Artículo 263 bis."
     ]
   ],
   "ilegal": [
@@ -857,6 +887,78 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title3",
       "art-8",
       "Artículo 8. De los voluntarios."
+    ],
+    [
+      "BOE-A-2009-20765",
+      "title3",
+      "art-32",
+      "Artículo 32. Retribuciones de los miembros de las Carre"
+    ],
+    [
+      "BOE-A-2026-5877",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title4",
+      "art-66-bis",
+      "Artículo 66 bis."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title14",
+      "art-165",
+      "Artículo 165."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title14",
+      "art-166",
+      "Artículo 166."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title25",
+      "art-312",
+      "Artículo 312."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title27",
+      "art-327",
+      "Artículo 327."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title29",
+      "art-348",
+      "Artículo 348."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title29",
+      "art-368",
+      "Artículo 368."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title31",
+      "art-409",
+      "Artículo 409."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title32",
+      "art-451",
+      "Artículo 451."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title34",
+      "art-573-bis",
+      "Artículo 573 bis."
     ]
   ],
   "ilegibilidad": [
@@ -1209,6 +1311,84 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title9",
       "art-41",
       "Artículo 41. Indicación por parte de la aeronave de la "
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title7",
+      "art-127-ter",
+      "Artículo 127 ter."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title7",
+      "art-127-quater",
+      "Artículo 127 quater."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title8",
+      "art-132",
+      "Artículo 132."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title11",
+      "art-156-bis",
+      "Artículo 156 bis."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title14",
+      "art-169",
+      "Artículo 169."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title22",
+      "art-249",
+      "Artículo 249."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title22",
+      "art-264",
+      "Artículo 264."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title22",
+      "art-264-bis",
+      "Artículo 264 bis."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title22",
+      "art-272",
+      "Artículo 272."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title22",
+      "art-292",
+      "Artículo 292."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title33",
+      "art-519",
+      "Artículo 519."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title33",
+      "art-520",
+      "Artículo 520."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title33",
+      "art-521",
+      "Artículo 521."
     ]
   ],
   "ilicito": [
@@ -1601,6 +1781,78 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title4",
       "art-9",
       "Artículo 9. Deberes."
+    ],
+    [
+      "BOE-A-2010-17861",
+      "title4",
+      "art-39",
+      "Artículo 39. Funciones y estructura de las Direcciones "
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title7",
+      "art-127-quater",
+      "Artículo 127 quater."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title11",
+      "art-156-bis",
+      "Artículo 156 bis."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title19",
+      "art-197",
+      "Artículo 197."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title22",
+      "art-270",
+      "Artículo 270."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title22",
+      "art-280",
+      "Artículo 280."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title22",
+      "art-301",
+      "Artículo 301."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title29",
+      "art-371",
+      "Artículo 371."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title18",
+      "art-282-bis",
+      "Artículo 282 bis."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title20",
+      "art-367-quinquies",
+      "Artículo 367 quinquies."
+    ],
+    [
+      "BOE-A-2006-13555",
+      "title6",
+      "art-66",
+      "Artículo 66. Graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2007-19321",
+      "title3",
+      "art-16",
+      "Artículo 16. Sanciones."
     ]
   ],
   "ilegalidad": [
@@ -1741,6 +1993,12 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title4",
       "art-32",
       "Artículo 32. Calificación previa."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title31",
+      "art-405",
+      "Artículo 405."
     ]
   ],
   "ilimitada": [
@@ -1885,6 +2143,42 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title2",
       "art-4",
       "Artículo 4. Cooperación y colaboración entre las admini"
+    ],
+    [
+      "BOE-A-2013-11728",
+      "title1",
+      "art-6",
+      "Artículo 6. Sitio web de la Agencia Española de Medicam"
+    ],
+    [
+      "BOE-A-2013-11728",
+      "title1",
+      "art-7",
+      "Artículo 7. Sitio web de las autoridades competentes de"
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title33",
+      "art-529",
+      "Artículo 529."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title34",
+      "art-564",
+      "Artículo 564."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title34",
+      "art-573-bis",
+      "Artículo 573 bis."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title36",
+      "art-611",
+      "Artículo 611."
     ]
   ],
   "ilicitos": [
@@ -2097,6 +2391,48 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title9",
       "art-80",
       "Artículo 80. Garantías de cumplimiento de las sanciones"
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title4",
+      "art-66-bis",
+      "Artículo 66 bis."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title34",
+      "art-565",
+      "Artículo 565."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title34",
+      "art-578",
+      "Artículo 578."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title3",
+      "art-13",
+      "Artículo 13."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title18",
+      "art-282-bis",
+      "Artículo 282 bis."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title23",
+      "art-588-ter-c",
+      "Artículo 588 ter c. Afectación a tercero."
+    ],
+    [
+      "BOE-A-2007-22440",
+      "title2",
+      "art-4",
+      "Artículo 4. Modificaciones de la Ley 34/2002, de 11 de "
     ]
   ],
   "ilustrisima": [
@@ -2135,6 +2471,12 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title3",
       "art-34",
       "Artículo 34."
+    ],
+    [
+      "BOE-A-2026-7442",
+      "title5",
+      "art-25",
+      "Artículo 25. Derechos de las personas Académicas Corres"
     ]
   ],
   "illes": [
@@ -3357,6 +3699,42 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title10",
       "art-94",
       "Artículo 94. Faltas muy graves."
+    ],
+    [
+      "BOE-A-2026-5877",
+      "title1",
+      "art-5",
+      "Artículo 5. Regulación del fondeo de buques y embarcaci"
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title4",
+      "art-90",
+      "Artículo 90."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title4",
+      "art-92",
+      "Artículo 92."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title25",
+      "art-311",
+      "Artículo 311."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title27",
+      "art-329",
+      "Artículo 329."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title35",
+      "art-590",
+      "Artículo 590."
     ]
   ],
   "ilegitimamente": [
@@ -3401,6 +3779,12 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title3",
       "art-60",
       "Artículo 60."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title30",
+      "art-402",
+      "Artículo 402."
     ]
   ],
   "ilicitud": [
@@ -3505,6 +3889,24 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title1",
       "articulo-septimo",
       "Artículo séptimo."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title2",
+      "art-14",
+      "Artículo 14."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title2",
+      "art-20",
+      "Artículo 20."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title34",
+      "art-569",
+      "Artículo 569."
     ]
   ],
   "ilegitimos": [
@@ -3571,6 +3973,12 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title22",
       "art-197",
       "Artículo 197. Límites a la propiedad intelectual y medi"
+    ],
+    [
+      "BOE-A-1994-10830",
+      "title3",
+      "art-89",
+      "Artículo 89."
     ]
   ],
   "ilegibles": [
@@ -3629,6 +4037,30 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title21",
       "art-195",
       "Artículo 195. Función de salvaguarda de los derechos en"
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title11",
+      "art-156-bis",
+      "Artículo 156 bis."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title22",
+      "art-249",
+      "Artículo 249."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title22",
+      "art-271",
+      "Artículo 271."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title22",
+      "art-276",
+      "Artículo 276."
     ]
   ],
   "ilustrada": [
@@ -3727,6 +4159,18 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title4",
       "art-46",
       "Artículo 46. Medicamentos de origen humano."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title33",
+      "art-514",
+      "Artículo 514."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title33",
+      "art-522",
+      "Artículo 522."
     ]
   ],
   "ilimitado": [
@@ -3841,6 +4285,18 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title5",
       "articulo-cincuenta-y-uno",
       "Artículo cincuenta y uno."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title2",
+      "art-20",
+      "Artículo 20."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title32",
+      "art-449",
+      "Artículo 449."
     ]
   ],
   "ilmo": [
@@ -4221,6 +4677,44 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title6",
       "articulo-cuarenta-y-cuatro",
       "Artículo cuarenta y cuatro."
+    ],
+    [
+      "BOE-A-2026-7442",
+      "title5",
+      "art-25",
+      "Artículo 25. Derechos de las personas Académicas Corres"
+    ]
+  ],
+  "ilusoria": [
+    [
+      "BOE-A-1995-25444",
+      "title1",
+      "art-4",
+      "Artículo 4."
+    ]
+  ],
+  "ilustrarle": [
+    [
+      "BOE-A-1882-6036",
+      "title20",
+      "art-378",
+      "Artículo 378."
+    ]
+  ],
+  "ilustren": [
+    [
+      "BOE-A-1882-6036",
+      "title32",
+      "art-733",
+      "Artículo 733."
+    ]
+  ],
+  "ilustrar": [
+    [
+      "BOE-A-1994-10830",
+      "title3",
+      "art-84",
+      "Artículo 84."
     ]
   ]
 };

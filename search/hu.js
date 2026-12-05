@@ -3861,6 +3861,18 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-1964-7544",
+      "title1",
+      "articulo-segundo-definiciones",
+      "Artículo segundo. Definiciones."
+    ],
+    [
+      "BOE-A-2023-16650",
+      "title2",
+      "art-5",
+      "Artículo 5. Principios."
     ]
   ],
   "hundimiento": [
@@ -8691,6 +8703,18 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title1",
       "art-3",
       "Artículo 3. Requisitos de las setas comercializadas."
+    ],
+    [
+      "BOE-A-2009-18004",
+      "title5",
+      "art-51",
+      "Artículo 51. Transporte con vehículos especialmente aco"
+    ],
+    [
+      "BOE-A-2020-2110",
+      "title2",
+      "art-9",
+      "Artículo 9. Gestión de estiércoles en la explotación."
     ]
   ],
   "huida": [
@@ -8705,6 +8729,24 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title3",
       "art-24",
       "Artículo 24. Obligaciones generales con respecto a los "
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title4",
+      "art-86",
+      "Artículo 86."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title22",
+      "art-237",
+      "Artículo 237."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title22",
+      "art-242",
+      "Artículo 242."
     ]
   ],
   "humanistico": [
@@ -8815,6 +8857,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title2",
       "art-5",
       "Artículo 5. Medidas para que los poderes públicos prese"
+    ],
+    [
+      "BOE-A-2001-16975",
+      "title1",
+      "art-2",
+      "Artículo 2. Fines."
     ]
   ],
   "huelga": [
@@ -9057,6 +9105,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title3",
       "art-8",
       "Artículo 8. Derechos de ejercicio colectivo."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title25",
+      "art-315",
+      "Artículo 315."
     ]
   ],
   "huespedes": [
@@ -9641,6 +9695,24 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title1",
       "art-10",
       "Artículo 10. Tramitación de urgencia."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title16",
+      "art-177-bis",
+      "Artículo 177 bis."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title26",
+      "art-318-bis",
+      "Artículo 318 bis."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title36",
+      "art-612",
+      "Artículo 612."
     ]
   ],
   "huelgas": [
@@ -10287,6 +10359,18 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title3",
       "art-34",
       "Artículo 34. Beneficiarios."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title4",
+      "art-36",
+      "Artículo 36."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title22",
+      "art-286-quater",
+      "Artículo 286 quater."
     ]
   ],
   "humanitario": [
@@ -10603,6 +10687,36 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title3",
       "art-34",
       "Artículo 34. Beneficiarios."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title8",
+      "art-131",
+      "Artículo 131."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title8",
+      "art-133",
+      "Artículo 133."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title32",
+      "art-451",
+      "Artículo 451."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title33",
+      "art-510",
+      "Artículo 510."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title36",
+      "art-607-bis",
+      "Artículo 607 bis."
     ]
   ],
   "humillen": [
@@ -10703,6 +10817,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title2",
       "art-106",
       "Artículo 106."
+    ],
+    [
+      "BOE-A-2013-13616",
+      "title6",
+      "art-86",
+      "Artículo 86. Prestaciones Patrimoniales de carácter púb"
     ]
   ],
   "humedales": [
@@ -11139,6 +11259,48 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title3",
       "art-30",
       "Artículo 30. Autorización de la información contenida e"
+    ],
+    [
+      "BOE-A-2013-13616",
+      "title4",
+      "art-39",
+      "Artículo 39. Determinación inicial de las pensiones esp"
+    ],
+    [
+      "BOE-A-2013-13616",
+      "title4",
+      "art-44",
+      "Artículo 44. Reconocimiento de complementos para mínimo"
+    ],
+    [
+      "BOE-A-2011-20638",
+      "title3",
+      "art-5",
+      "Artículo 5. Normas sobre determinación y revalorización"
+    ],
+    [
+      "BOE-A-2009-20765",
+      "title4",
+      "art-41",
+      "Artículo 41. Determinación inicial y cuantía de las pen"
+    ],
+    [
+      "BOE-A-2009-20765",
+      "title4",
+      "art-47",
+      "Artículo 47. Reconocimiento de complementos para mínimo"
+    ],
+    [
+      "BOE-A-2008-20744",
+      "title4",
+      "art-41",
+      "Artículo 41. Determinación inicial y cuantía de las pen"
+    ],
+    [
+      "BOE-A-2008-20744",
+      "title4",
+      "art-47",
+      "Artículo 47. Reconocimiento de complementos para mínimo"
     ]
   ],
   "humanizacion": [
@@ -11635,6 +11797,24 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title1",
       "art-7",
       "Artículo 7. Beneficiarios."
+    ],
+    [
+      "BOE-A-2013-13616",
+      "title4",
+      "art-45",
+      "Artículo 45. Reconocimiento de los complementos para mí"
+    ],
+    [
+      "BOE-A-2009-20765",
+      "title4",
+      "art-48",
+      "Artículo 48. Reconocimiento de los complementos para la"
+    ],
+    [
+      "BOE-A-2008-20744",
+      "title4",
+      "art-48",
+      "Artículo 48. Reconocimiento de los complementos para la"
     ]
   ],
   "huerfanas": [
@@ -11709,6 +11889,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title12",
       "art-80",
       "Artículo 80. Subvención para financiar prestaciones bás"
+    ],
+    [
+      "BOE-A-2010-17861",
+      "title4",
+      "art-39",
+      "Artículo 39. Funciones y estructura de las Direcciones "
     ]
   ],
   "huertos": [
@@ -11915,6 +12101,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title6",
       "art-36",
       "Artículo 36. Actuaciones subvencionables."
+    ],
+    [
+      "BOE-A-2020-2110",
+      "title2",
+      "art-5",
+      "Artículo 5. Condiciones sobre bioseguridad, infraestruc"
     ]
   ],
   "hungria": [
@@ -11973,6 +12165,48 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title3",
       "art-59",
       "Artículo 59."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title22",
+      "art-234",
+      "Artículo 234."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title22",
+      "art-235",
+      "Artículo 235."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title22",
+      "art-244",
+      "Artículo 244."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title5",
+      "art-105",
+      "Artículo 105."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title20",
+      "art-364",
+      "Artículo 364."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title41",
+      "art-795",
+      "Artículo 795."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title54",
+      "art-962",
+      "Artículo 962."
     ]
   ],
   "huelva": [
@@ -12089,6 +12323,30 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title2",
       "art-106",
       "Artículo 106."
+    ],
+    [
+      "BOE-A-2013-13616",
+      "title6",
+      "art-88",
+      "Artículo 88. Coeficientes correctores de aplicación a l"
+    ],
+    [
+      "BOE-A-2020-15393",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2020-15393",
+      "title1",
+      "art-5",
+      "Artículo 5. Creación y constitución de juzgados."
+    ],
+    [
+      "BOE-A-2020-15393",
+      "title1",
+      "art-6",
+      "Artículo 6. Transformación de juzgados y modificación d"
     ]
   ],
   "huella": [
@@ -12269,6 +12527,18 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title2",
       "art-9",
       "Artículo 9. Principio de responsabilidad social."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title15",
+      "art-173",
+      "Artículo 173."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title36",
+      "art-612",
+      "Artículo 612."
     ]
   ],
   "hundimientos": [
@@ -12309,6 +12579,18 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title2",
       "art-6",
       "Artículo 6. Definiciones."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title15",
+      "art-173",
+      "Artículo 173."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title17",
+      "art-184",
+      "Artículo 184."
     ]
   ],
   "huertas": [
@@ -12543,6 +12825,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title7",
       "art-75",
       "Artículo 75. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2007-19321",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "huron": [
@@ -12637,6 +12925,24 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title7",
       "art-61",
       "Artículo 61. Defensa del honor y la dignidad de las víc"
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title14",
+      "art-172-ter",
+      "Artículo 172 ter."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title33",
+      "art-510",
+      "Artículo 510."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title34",
+      "art-578",
+      "Artículo 578."
     ]
   ],
   "huerfana": [
@@ -12871,6 +13177,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title1",
       "art-4",
       "Artículo 4. Configuración general de las pruebas."
+    ],
+    [
+      "BOE-A-2001-16975",
+      "title1",
+      "art-10",
+      "Artículo 10. Las comisiones de personas expertas."
     ]
   ],
   "huesped": [
@@ -12899,6 +13211,24 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title12",
       "art-82",
       "Artículo 82. Subvenciones de concesión directa a las en"
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title20",
+      "art-326",
+      "Artículo 326."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title20",
+      "art-330",
+      "Artículo 330."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title20",
+      "art-331",
+      "Artículo 331."
     ]
   ],
   "hurtada": [
@@ -12923,6 +13253,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title43",
       "art-1956",
       "Artículo 1956."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title20",
+      "art-364",
+      "Artículo 364."
     ]
   ],
   "humillar": [
@@ -13023,6 +13359,14 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title6",
       "art-29",
       "Artículo 29. Exenciones ATFM"
+    ]
+  ],
+  "humamos": [
+    [
+      "BOE-A-2001-16975",
+      "title1",
+      "art-9",
+      "Artículo 9. Los centros asesores."
     ]
   ]
 };

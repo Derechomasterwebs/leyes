@@ -21,6 +21,18 @@ window.BOE_SEARCH_SHARDS["ln"] = {
       "title7",
       "art-129",
       "Artículo 129. Fondos de Compensación Interterritorial."
+    ],
+    [
+      "BOE-A-2009-20765",
+      "title7",
+      "art-125",
+      "Artículo 125. Fondos de Compensación Interterritorial."
+    ],
+    [
+      "BOE-A-2008-20744",
+      "title7",
+      "art-117",
+      "Artículo 117. Fondos de Compensación Interterritorial."
     ]
   ],
   "lnstituciones": [
@@ -45,6 +57,14 @@ window.BOE_SEARCH_SHARDS["ln"] = {
       "title1",
       "articulo-tercero",
       "Artículo tercero."
+    ]
+  ],
+  "lnr": [
+    [
+      "BOE-A-2020-4666",
+      "title2",
+      "art-10",
+      "Artículo 10. Estación de Mecánica Agrícola (EMA)."
     ]
   ]
 };

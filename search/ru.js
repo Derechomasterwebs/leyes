@@ -1523,6 +1523,12 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title3",
       "art-10",
       "Artículo 10. Determinación de la altura significativa d"
+    ],
+    [
+      "BOE-A-2009-18004",
+      "title3",
+      "art-28",
+      "Artículo 28. Custodia y transporte."
     ]
   ],
   "ruct": [
@@ -1791,6 +1797,12 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title9",
       "art-228",
       "Artículo 228."
+    ],
+    [
+      "BOE-A-2025-7097",
+      "title2",
+      "art-7",
+      "Artículo 7. Atribuciones y deberes de las personas que "
     ]
   ],
   "rubrica": [
@@ -2039,6 +2051,24 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title1",
       "articulo-unico-modificacion-del-texto-refundido-de-la-ley-co",
       "Artículo único. Modificación del texto refundido de la "
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title7",
+      "art-141",
+      "Artículo 141."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title18",
+      "art-293",
+      "Artículo 293."
+    ],
+    [
+      "BOE-A-2007-22440",
+      "title2",
+      "art-4",
+      "Artículo 4. Modificaciones de la Ley 34/2002, de 11 de "
     ]
   ],
   "rurales": [
@@ -2737,6 +2767,30 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title7",
       "art-40",
       "Artículo 40. Objeto del programa."
+    ],
+    [
+      "BOE-A-2013-13616",
+      "title6",
+      "art-83",
+      "Artículo 83. Tasas en materia de telecomunicaciones."
+    ],
+    [
+      "BOE-A-2011-20638",
+      "title4",
+      "art-9",
+      "Artículo 9. Tasas en materia de telecomunicaciones."
+    ],
+    [
+      "BOE-A-2009-20765",
+      "title6",
+      "art-86",
+      "Artículo 86. Cuantificación de la tasa por reserva del "
+    ],
+    [
+      "BOE-A-2008-20744",
+      "title6",
+      "art-77",
+      "Artículo 77. Cuantificación de la tasa por reserva del "
     ]
   ],
   "rustico": [
@@ -3281,6 +3335,24 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title6",
       "art-51",
       "Artículo 51."
+    ],
+    [
+      "BOE-A-1990-30735",
+      "title2",
+      "art-9",
+      "Artículo 9. Cooperativas Agroalimentarias."
+    ],
+    [
+      "BOE-A-1990-30735",
+      "title2",
+      "art-10",
+      "Artículo 10. Cooperativas de Explotación Comunitaria de"
+    ],
+    [
+      "BOE-A-1990-30735",
+      "title4",
+      "art-33",
+      "Artículo 33. Beneficios fiscales reconocidos a las coop"
     ]
   ],
   "rusticos": [
@@ -3529,6 +3601,36 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title1",
       "articulo-tercero-modificacion-del-texto-refundido-de-la-ley-",
       "Artículo tercero. Modificación del Texto Refundido de l"
+    ],
+    [
+      "BOE-A-2013-13616",
+      "title7",
+      "art-104",
+      "Artículo 104. Participación de los municipios en los tr"
+    ],
+    [
+      "BOE-A-2009-20765",
+      "title6",
+      "art-78",
+      "Artículo 78. Impuesto sobre Bienes Inmuebles."
+    ],
+    [
+      "BOE-A-2009-20765",
+      "title7",
+      "art-98",
+      "Artículo 98. Participación de los municipios en los tri"
+    ],
+    [
+      "BOE-A-2008-20744",
+      "title6",
+      "art-72",
+      "Artículo 72. Impuesto sobre Bienes Inmuebles."
+    ],
+    [
+      "BOE-A-2008-20744",
+      "title7",
+      "art-91",
+      "Artículo 91. Participación de los municipios en los tri"
     ]
   ],
   "ruedas": [
@@ -3861,6 +3963,18 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title1",
       "articulo-primero",
       "Artículo primero."
+    ],
+    [
+      "BOE-A-2013-13616",
+      "title6",
+      "art-90",
+      "Artículo 90. Tipo de gravamen a la Tasa de actividad."
+    ],
+    [
+      "BOE-A-2020-2110",
+      "title2",
+      "art-5",
+      "Artículo 5. Condiciones sobre bioseguridad, infraestruc"
     ]
   ],
   "rubi": [
@@ -3961,6 +4075,30 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title5",
       "art-97",
       "Artículo 97."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title8",
+      "art-171",
+      "Artículo 171."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title16",
+      "art-266",
+      "Artículo 266."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title16",
+      "art-267",
+      "Artículo 267."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title17",
+      "art-277",
+      "Artículo 277."
     ]
   ],
   "rubricado": [
@@ -3987,6 +4125,12 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title4",
       "art-222",
       "Artículo 222."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title7",
+      "art-154",
+      "Artículo 154."
     ]
   ],
   "ruido": [
@@ -4229,6 +4373,18 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title6",
       "art-36",
       "Artículo 36. Actuaciones subvencionables."
+    ],
+    [
+      "BOE-A-2023-16650",
+      "title2",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2008-20744",
+      "title6",
+      "art-81",
+      "Artículo 81. Tasa de aterrizaje."
     ]
   ],
   "rumores": [
@@ -4243,6 +4399,18 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title5",
       "art-39",
       "Artículo 39. Manipulación de cotizaciones."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title22",
+      "art-284",
+      "Artículo 284."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title35",
+      "art-594",
+      "Artículo 594."
     ]
   ],
   "rusticas": [
@@ -4335,6 +4503,12 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title5",
       "art-43",
       "Artículo 43."
+    ],
+    [
+      "BOE-A-2026-5713",
+      "title4",
+      "art-11",
+      "Artículo 11. Otros umbrales indicativos."
     ]
   ],
   "ruinas": [
@@ -4485,6 +4659,18 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title4",
       "art-12",
       "Artículo 12. Obras y actividades prohibidas."
+    ],
+    [
+      "BOE-A-2020-2110",
+      "title2",
+      "art-5",
+      "Artículo 5. Condiciones sobre bioseguridad, infraestruc"
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title27",
+      "art-325",
+      "Artículo 325."
     ]
   ],
   "rumania": [
@@ -4763,6 +4949,12 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title4",
       "art-305",
       "Artículo 305 (1)."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title23",
+      "art-574",
+      "Artículo 574."
     ]
   ],
   "rubricaran": [
@@ -4777,6 +4969,12 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title6",
       "art-387",
       "Artículo 387."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title23",
+      "art-586",
+      "Artículo 586."
     ]
   ],
   "rubricada": [
@@ -4837,6 +5035,12 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title1",
       "art-2",
       "Artículo 2. Modificación de la Ley 43/1995, de 27 de di"
+    ],
+    [
+      "BOE-A-2020-2110",
+      "title2",
+      "art-5",
+      "Artículo 5. Condiciones sobre bioseguridad, infraestruc"
     ]
   ],
   "rumbo": [
@@ -5051,6 +5255,12 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title8",
       "art-205",
       "Artículo 205."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title13",
+      "art-254",
+      "Artículo 254."
     ]
   ],
   "rusa": [
@@ -5109,6 +5319,18 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title3",
       "art-12",
       "Artículo 12. Otras condiciones."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title20",
+      "art-369",
+      "Artículo 369."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title43",
+      "art-797",
+      "Artículo 797."
     ]
   ],
   "rutinaria": [
@@ -5215,6 +5437,14 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title1",
       "art-3",
       "Artículo 3. Composición del Observatorio de la Lectura "
+    ]
+  ],
+  "rubricandolas": [
+    [
+      "BOE-A-1882-6036",
+      "title7",
+      "art-162",
+      "Artículo 162."
     ]
   ]
 };

@@ -97,6 +97,18 @@ window.BOE_SEARCH_SHARDS["pc"] = {
       "title7",
       "art-109",
       "Artículo 109. Cesión de la recaudación líquida del Impu"
+    ],
+    [
+      "BOE-A-2013-13616",
+      "title7",
+      "art-99",
+      "Artículo 99. Cesión de la recaudación líquida del Impue"
+    ],
+    [
+      "BOE-A-2013-13616",
+      "title7",
+      "art-107",
+      "Artículo 107. Cesión de la recaudación líquida del Impu"
     ]
   ],
   "pciiee": [
@@ -147,6 +159,30 @@ window.BOE_SEARCH_SHARDS["pc"] = {
       "title7",
       "art-111",
       "Artículo 111. Cesión de la recaudación líquida por Impu"
+    ],
+    [
+      "BOE-A-2013-13616",
+      "title7",
+      "art-100",
+      "Artículo 100. Cesión de la recaudación líquida por Impu"
+    ],
+    [
+      "BOE-A-2013-13616",
+      "title7",
+      "art-101",
+      "Artículo 101. Cesión de la recaudación líquida por Impu"
+    ],
+    [
+      "BOE-A-2013-13616",
+      "title7",
+      "art-108",
+      "Artículo 108. Cesión de la recaudación líquida por Impu"
+    ],
+    [
+      "BOE-A-2013-13616",
+      "title7",
+      "art-109",
+      "Artículo 109. Cesión de la recaudación líquida por Impu"
     ]
   ],
   "pcr": [

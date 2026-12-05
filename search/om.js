@@ -2041,6 +2041,18 @@ window.BOE_SEARCH_SHARDS["om"] = {
       "title3",
       "art-35",
       "Artículo 35. Efectos especiales de las altas y bajas de"
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title24",
+      "art-310",
+      "Artículo 310."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title21",
+      "art-506",
+      "Artículo 506."
     ]
   ],
   "omitir": [
@@ -2187,6 +2199,24 @@ window.BOE_SEARCH_SHARDS["om"] = {
       "title3",
       "art-6",
       "Artículo 6. Características generales de la información"
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title22",
+      "art-243",
+      "Artículo 243."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title20",
+      "art-421",
+      "Artículo 421."
+    ],
+    [
+      "BOE-A-2012-14696",
+      "title3",
+      "art-6",
+      "Artículo 6. Contenido de la factura."
     ]
   ],
   "omitido": [
@@ -2429,6 +2459,42 @@ window.BOE_SEARCH_SHARDS["om"] = {
       "title2",
       "art-30",
       "Artículo 30. Reintegro y graduación de incumplimientos."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title24",
+      "art-310",
+      "Artículo 310."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title27",
+      "art-320",
+      "Artículo 320."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title27",
+      "art-329",
+      "Artículo 329."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title31",
+      "art-419",
+      "Artículo 419."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title7",
+      "art-161",
+      "Artículo 161."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title52",
+      "art-850",
+      "Artículo 850."
     ]
   ],
   "omitida": [
@@ -2493,6 +2559,12 @@ window.BOE_SEARCH_SHARDS["om"] = {
       "title4",
       "art-38",
       "Artículo 38. Responsabilidad del folleto."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title1",
+      "art-7",
+      "Artículo 7."
     ]
   ],
   "omitiendo": [
@@ -2617,6 +2689,12 @@ window.BOE_SEARCH_SHARDS["om"] = {
       "title1",
       "art-6",
       "Artículo 6. Reglas de comportamiento del militar."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title36",
+      "art-612",
+      "Artículo 612."
     ]
   ],
   "omitan": [
@@ -2655,6 +2733,12 @@ window.BOE_SEARCH_SHARDS["om"] = {
       "title11",
       "art-113",
       "Artículo 113. Infracciones en materia de productos cosm"
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title32",
+      "art-468",
+      "Artículo 468."
     ]
   ],
   "omitirse": [
@@ -2845,6 +2929,12 @@ window.BOE_SEARCH_SHARDS["om"] = {
       "title1",
       "articulo-decimoquinto-modificacion-de-la-ley-1-2000-de-7-de-",
       "Artículo decimoquinto. Modificación de la Ley 1/2000, d"
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title21",
+      "art-506",
+      "Artículo 506."
     ]
   ],
   "omitiran": [
@@ -3001,6 +3091,12 @@ window.BOE_SEARCH_SHARDS["om"] = {
       "title8",
       "art-38",
       "Artículo 38. Infracciones y sujetos responsables."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title22",
+      "art-259",
+      "Artículo 259."
     ]
   ],
   "omitiendose": [
@@ -3033,6 +3129,42 @@ window.BOE_SEARCH_SHARDS["om"] = {
       "title3",
       "art-8",
       "Artículo 8. Competencias y funciones."
+    ]
+  ],
+  "omisivas": [
+    [
+      "BOE-A-2010-17861",
+      "title3",
+      "art-8",
+      "Artículo 8. Sanciones, apercibimientos y amonestaciones"
+    ],
+    [
+      "BOE-A-1964-7544",
+      "title14",
+      "articulo-noventa-y-uno-procedimiento-y-competencias",
+      "Artículo noventa y uno. Procedimiento y competencias."
+    ]
+  ],
+  "omitente": [
+    [
+      "BOE-A-1995-25444",
+      "title2",
+      "art-11",
+      "Artículo 11."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title34",
+      "art-762",
+      "Artículo 762."
+    ]
+  ],
+  "omitio": [
+    [
+      "BOE-A-1995-25444",
+      "title18",
+      "art-195",
+      "Artículo 195."
     ]
   ]
 };

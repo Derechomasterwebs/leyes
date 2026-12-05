@@ -3479,6 +3479,48 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title5",
       "art-9",
       "Artículo 9. El Consejo Rector."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title5",
+      "art-109-bis",
+      "Artículo 109 bis."
+    ],
+    [
+      "BOE-A-2023-17169",
+      "title1",
+      "art-5",
+      "Artículo 5. El Pleno."
+    ],
+    [
+      "BOE-A-2001-16975",
+      "title1",
+      "art-5",
+      "Artículo 5. El Consejo Rector."
+    ],
+    [
+      "BOE-A-2001-16975",
+      "title1",
+      "art-8",
+      "Artículo 8. La Secretaría General."
+    ],
+    [
+      "BOE-A-2024-519",
+      "title1",
+      "art-2",
+      "Artículo 2. Comisión Delegada del Gobierno para Asuntos"
+    ],
+    [
+      "BOE-A-2024-519",
+      "title1",
+      "art-5",
+      "Artículo 5. Comisión Delegada del Gobierno para el Reto"
+    ],
+    [
+      "BOE-A-2024-519",
+      "title1",
+      "art-6",
+      "Artículo 6. Comisión Delegada del Gobierno para la Agen"
     ]
   ],
   "oscilaciones": [
@@ -3845,6 +3887,12 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title1",
       "articulo-unico-modificaciones-de-la-ley-organica-del-poder-j",
       "Artículo único. Modificaciones de la Ley Orgánica del P"
+    ],
+    [
+      "BOE-A-2001-16975",
+      "title1",
+      "art-13",
+      "Artículo 13. La Comisión Delegada para la Investigación"
     ]
   ],
   "ostenta": [
@@ -4741,6 +4789,12 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title2",
       "art-6",
       "Artículo 6. Subdirecciones Generales."
+    ],
+    [
+      "BOE-A-2025-7097",
+      "title3",
+      "art-21",
+      "Artículo 21. Resolución de los procedimientos de inscri"
     ]
   ],
   "ostentan": [
@@ -5139,6 +5193,18 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title6",
       "art-120",
       "Artículo 120."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title3",
+      "art-31-bis",
+      "Artículo 31 bis."
+    ],
+    [
+      "BOE-A-2025-7097",
+      "title2",
+      "art-9",
+      "Artículo 9. Régimen de sesiones."
     ]
   ],
   "ostentando": [
@@ -5369,6 +5435,12 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title2",
       "art-8",
       "Artículo 8. Comisión de Adjudicación de bienes producto"
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title20",
+      "art-384-bis",
+      "Artículo 384 bis."
     ]
   ],
   "ostentaria": [
@@ -5405,6 +5477,12 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title5",
       "art-52",
       "Artículo 52. Autoridades competentes y procedimiento."
+    ],
+    [
+      "BOE-A-1994-10830",
+      "title3",
+      "art-62",
+      "Artículo 62."
     ]
   ],
   "ostentadas": [
@@ -5529,6 +5607,12 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title3",
       "art-8",
       "Artículo 8. Sistemas de selección."
+    ],
+    [
+      "BOE-A-2010-17861",
+      "title4",
+      "art-37",
+      "Artículo 37. La Secretaría General del Consejo de Segur"
     ]
   ],
   "oscilara": [
@@ -5645,6 +5729,12 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title1",
       "articulo-unico-modificaciones-de-la-ley-organica-del-poder-j",
       "Artículo único. Modificaciones de la Ley Orgánica del P"
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title7",
+      "art-161",
+      "Artículo 161."
     ]
   ],
   "ostentarse": [
@@ -5765,6 +5855,18 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title1",
       "art-26",
       "Artículo 26. Denegación de la autorización."
+    ],
+    [
+      "BOE-A-2010-17861",
+      "title4",
+      "art-25",
+      "Artículo 25. Composición, nombramiento y duración del m"
+    ],
+    [
+      "BOE-A-1964-7544",
+      "title2",
+      "articulo-noveno",
+      "Artículo noveno."
     ]
   ],
   "oscilar": [
@@ -5815,6 +5917,12 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title6",
       "art-75",
       "Artículo 75. Deberes procesales de las partes."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title52",
+      "art-870",
+      "Artículo 870."
     ]
   ],
   "ostentare": [
@@ -5841,6 +5949,18 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title1",
       "art-9",
       "Artículo 9."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title21",
+      "art-233",
+      "Artículo 233."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title33",
+      "art-507",
+      "Artículo 507."
     ]
   ],
   "oscura": [
@@ -5897,6 +6017,12 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title5",
       "art-242-ter",
       "Artículo 242 ter. Efectos de la aprobación del deslinde"
+    ],
+    [
+      "BOE-A-2020-4666",
+      "title2",
+      "art-5",
+      "Artículo 5. Información y publicidad."
     ]
   ],
   "oscile": [
@@ -5941,6 +6067,12 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title8",
       "art-167",
       "Artículo 167."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title32",
+      "art-448",
+      "Artículo 448."
     ]
   ],
   "osuna": [
@@ -6097,6 +6229,14 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title2",
       "art-8",
       "Artículo 8. Denegación de las solicitudes de autorizaci"
+    ]
+  ],
+  "oscuros": [
+    [
+      "BOE-A-1882-6036",
+      "title20",
+      "art-436",
+      "Artículo 436."
     ]
   ]
 };

@@ -85,6 +85,18 @@ window.BOE_SEARCH_SHARDS["ol"] = {
       "title4",
       "art-35",
       "Artículo 35."
+    ],
+    [
+      "BOE-A-2026-5877",
+      "title1",
+      "art-4",
+      "Artículo 4. Protección general."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title29",
+      "art-346",
+      "Artículo 346."
     ]
   ],
   "olite": [
@@ -759,6 +771,12 @@ window.BOE_SEARCH_SHARDS["ol"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2020-2110",
+      "title2",
+      "art-5",
+      "Artículo 5. Condiciones sobre bioseguridad, infraestruc"
     ]
   ],
   "olvido": [
@@ -865,6 +883,12 @@ window.BOE_SEARCH_SHARDS["ol"] = {
       "title3",
       "art-50",
       "Artículo 50. Aplicación del Memorándum de acuerdo sobre"
+    ],
+    [
+      "BOE-A-2006-13555",
+      "title5",
+      "art-55",
+      "Artículo 55. Tasa por la realización del ensayo de valo"
     ]
   ],
   "olografa": [

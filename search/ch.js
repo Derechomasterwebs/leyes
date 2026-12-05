@@ -393,6 +393,24 @@ window.BOE_SEARCH_SHARDS["ch"] = {
       "title1",
       "articulo-quinto-modificacion-de-la-ley-58-2003-de-17-de-dici",
       "Artículo quinto. Modificación de la Ley 58/2003, de 17 "
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title22",
+      "art-249",
+      "Artículo 249."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title30",
+      "art-399-bis",
+      "Artículo 399 bis."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title18",
+      "art-282-bis",
+      "Artículo 282 bis."
     ]
   ],
   "chipre": [
@@ -597,6 +615,12 @@ window.BOE_SEARCH_SHARDS["ch"] = {
       "title3",
       "art-9",
       "Artículo 9. Reducción en 2020 del rendimiento neto calc"
+    ],
+    [
+      "BOE-A-2012-14696",
+      "title3",
+      "art-4",
+      "Artículo 4. Facturas simplificadas."
     ]
   ],
   "chapas": [
@@ -865,6 +889,12 @@ window.BOE_SEARCH_SHARDS["ch"] = {
       "title3",
       "art-9",
       "Artículo 9. Reducción en 2020 del rendimiento neto calc"
+    ],
+    [
+      "BOE-A-1990-15103",
+      "title1",
+      "articulo-unico",
+      "Artículo único."
     ]
   ],
   "chafarinas": [
@@ -1847,6 +1877,12 @@ window.BOE_SEARCH_SHARDS["ch"] = {
       "title1",
       "art-5",
       "Artículo 5. Programa nacional voluntario para la preven"
+    ],
+    [
+      "BOE-A-2011-4817",
+      "title3",
+      "art-10",
+      "Artículo 10. Especialidades en el movimiento de animale"
     ]
   ],
   "chemistry": [
@@ -2017,6 +2053,14 @@ window.BOE_SEARCH_SHARDS["ch"] = {
       "title1",
       "articulo-primero-modificacion-del-reglamento-electrotecnico-",
       "Artículo primero. Modificación del Reglamento electroté"
+    ]
+  ],
+  "chiqueros": [
+    [
+      "BOE-A-2011-4817",
+      "title3",
+      "art-11",
+      "Artículo 11. Disposiciones comunes."
     ]
   ]
 };

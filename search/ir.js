@@ -91,6 +91,36 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title3",
       "art-21",
       "Artículo 21."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title24",
+      "art-305",
+      "Artículo 305."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title24",
+      "art-307",
+      "Artículo 307."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title24",
+      "art-307-ter",
+      "Artículo 307 ter."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title24",
+      "art-308",
+      "Artículo 308."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title27",
+      "art-621-bis",
+      "Artículo 621 bis."
     ]
   ],
   "iran": [
@@ -783,6 +813,24 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title6",
       "art-36",
       "Artículo 36. Subasta presencial."
+    ],
+    [
+      "BOE-A-2013-11728",
+      "title1",
+      "art-12",
+      "Artículo 12. Devoluciones."
+    ],
+    [
+      "BOE-A-2020-5899",
+      "title1",
+      "articulo-segundo-modificacion-del-real-decreto-1179-2018-de-",
+      "Artículo segundo. Modificación del Real Decreto 1179/20"
+    ],
+    [
+      "BOE-A-1964-7544",
+      "title6",
+      "articulo-cuarenta-y-uno",
+      "Artículo cuarenta y uno."
     ]
   ],
   "ira": [
@@ -2549,6 +2597,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title9",
       "art-113",
       "Artículo 113. Derechos morales."
+    ],
+    [
+      "BOE-A-2001-16975",
+      "title1",
+      "art-3",
+      "Artículo 3. Funciones."
     ]
   ],
   "irretroactividad": [
@@ -2745,6 +2799,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title1",
       "art-13",
       "Artículo 13. Inspección, incumplimientos y reintegro."
+    ],
+    [
+      "BOE-A-1964-7544",
+      "title14",
+      "articulo-ochenta-y-seis-infracciones",
+      "Artículo ochenta y seis. Infracciones."
     ]
   ],
   "irregularidades": [
@@ -3413,6 +3473,30 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title1",
       "art-20",
       "Artículo 20. Obligaciones de las entidades o agrupacion"
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title22",
+      "art-259",
+      "Artículo 259."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title24",
+      "art-305",
+      "Artículo 305."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title24",
+      "art-307",
+      "Artículo 307."
+    ],
+    [
+      "BOE-A-2008-4730",
+      "title1",
+      "art-6",
+      "Artículo 6. Resultado de las actuaciones de control."
     ]
   ],
   "irrevocables": [
@@ -3761,6 +3845,18 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto, finalidad y régimen jurídico."
+    ],
+    [
+      "BOE-A-2009-18004",
+      "title2",
+      "art-13",
+      "Artículo 13. Irregularidad o inexistencia de la carta d"
+    ],
+    [
+      "BOE-A-2009-18004",
+      "title3",
+      "art-23",
+      "Artículo 23. Documentación de la mercancía."
     ]
   ],
   "irrevocable": [
@@ -3967,6 +4063,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title1",
       "articulo-primero-modificacion-del-plan-general-de-contabilid",
       "Artículo primero. Modificación del Plan General de Cont"
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title53",
+      "art-959",
+      "Artículo 959."
     ]
   ],
   "irse": [
@@ -4149,6 +4251,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title1",
       "art-2",
       "Artículo 2. Requisitos para la percepción de las indemn"
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title16",
+      "art-177-bis",
+      "Artículo 177 bis."
     ]
   ],
   "irroguen": [
@@ -4373,6 +4481,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title3",
       "art-40",
       "Artículo 40."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title6",
+      "art-113",
+      "Artículo 113."
     ]
   ],
   "irrespetuosas": [
@@ -4491,6 +4605,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title7",
       "art-101",
       "Artículo 101. Insuficiencia temporal de condiciones psi"
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title27",
+      "art-327",
+      "Artículo 327."
     ]
   ],
   "irrogarian": [
@@ -4603,6 +4723,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title19",
       "art-594",
       "Artículo 594. Posterior transmisión de bienes embargado"
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title6",
+      "art-111",
+      "Artículo 111."
     ]
   ],
   "irreversibilidad": [
@@ -4765,6 +4891,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-1964-7544",
+      "title1",
+      "articulo-segundo-definiciones",
+      "Artículo segundo. Definiciones."
     ]
   ],
   "irrogados": [
@@ -4899,6 +5031,24 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title1",
       "art-6",
       "Artículo 6. Beneficiarios directos y destinatarios últi"
+    ],
+    [
+      "BOE-A-2009-20765",
+      "title7",
+      "art-122",
+      "Artículo 122. Liquidación definitiva de los recursos de"
+    ],
+    [
+      "BOE-A-2008-20744",
+      "title7",
+      "art-85",
+      "Artículo 85. Cesión de rendimientos recaudatorios del I"
+    ],
+    [
+      "BOE-A-2008-20744",
+      "title7",
+      "art-93",
+      "Artículo 93. Cesión de rendimientos recaudatorios del I"
     ]
   ],
   "irrogase": [
@@ -4907,6 +5057,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title1",
       "articulo-segundo-modificacion-de-la-ley-de-enjuiciamiento-cr",
       "Artículo segundo. Modificación de la Ley de Enjuiciamie"
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title29",
+      "art-646",
+      "Artículo 646."
     ]
   ],
   "irreversibles": [
@@ -5157,6 +5313,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title2",
       "art-15",
       "Artículo 15. Hecho imponible."
+    ],
+    [
+      "BOE-A-1964-7544",
+      "title14",
+      "articulo-ochenta-y-seis-infracciones",
+      "Artículo ochenta y seis. Infracciones."
     ]
   ],
   "irav": [
@@ -5263,6 +5425,18 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title3",
       "art-17",
       "Artículo 17. Instalaciones nucleares."
+    ],
+    [
+      "BOE-A-1964-7544",
+      "title1",
+      "articulo-segundo-definiciones",
+      "Artículo segundo. Definiciones."
+    ],
+    [
+      "BOE-A-1964-7544",
+      "title14",
+      "articulo-ochenta-y-nueve-sanciones",
+      "Artículo ochenta y nueve. Sanciones."
     ]
   ],
   "irrealizable": [
@@ -5435,6 +5609,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2020-5899",
+      "title1",
+      "articulo-cuarto-modificacion-del-real-decreto-1363-2018-de-2",
+      "Artículo cuarto. Modificación del Real Decreto 1363/201"
     ]
   ],
   "irreconciliables": [
@@ -5541,6 +5721,48 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title4",
       "art-20",
       "Artículo 20. Anverso y reverso de las entradas."
+    ]
+  ],
+  "irresponsable": [
+    [
+      "BOE-A-1995-25444",
+      "title22",
+      "art-300",
+      "Artículo 300."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title32",
+      "art-453",
+      "Artículo 453."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title50",
+      "art-840",
+      "Artículo 840."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title50",
+      "art-844",
+      "Artículo 844."
+    ]
+  ],
+  "irrepartibles": [
+    [
+      "BOE-A-1990-30735",
+      "title2",
+      "art-13",
+      "Artículo 13. Causas de pérdida de la condición de coope"
+    ]
+  ],
+  "irreemplazable": [
+    [
+      "BOE-A-2006-13555",
+      "title1",
+      "art-3",
+      "Artículo 3. Concepto de semillas, plantas de vivero y v"
     ]
   ]
 };

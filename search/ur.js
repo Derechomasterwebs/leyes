@@ -5473,6 +5473,24 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title6",
       "art-50",
       "Artículo 50. Votación."
+    ],
+    [
+      "BOE-A-2026-7442",
+      "title7",
+      "art-41",
+      "Artículo 41. Cargos de la Junta Directiva: Responsabili"
+    ],
+    [
+      "BOE-A-2026-5877",
+      "title1",
+      "art-4",
+      "Artículo 4. Protección general."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title33",
+      "art-526",
+      "Artículo 526."
     ]
   ],
   "urbano": [
@@ -9521,6 +9539,12 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title4",
       "art-87",
       "Artículo 87. Uso privativo de aguas subterráneas por di"
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title27",
+      "art-319",
+      "Artículo 319."
     ]
   ],
   "urbanisticos": [
@@ -12259,6 +12283,18 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title3",
       "art-15",
       "Artículo 15. Elección del representante del personal de"
+    ],
+    [
+      "BOE-A-1994-10830",
+      "title1",
+      "art-6",
+      "Artículo 6."
+    ],
+    [
+      "BOE-A-1994-10830",
+      "title3",
+      "art-99",
+      "Artículo 99."
     ]
   ],
   "urgencias": [
@@ -12363,6 +12399,42 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title1",
       "art-3",
       "Artículo 3. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2024-13418",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2024-13418",
+      "title1",
+      "art-2",
+      "Artículo 2. Perfil profesional de la persona especialis"
+    ],
+    [
+      "BOE-A-2024-13418",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito de actuación de la persona especiali"
+    ],
+    [
+      "BOE-A-2024-13418",
+      "title1",
+      "art-4",
+      "Artículo 4. Programas formativos y unidades docentes."
+    ],
+    [
+      "BOE-A-2024-13418",
+      "title1",
+      "art-5",
+      "Artículo 5. Órganos asesores."
+    ],
+    [
+      "BOE-A-2024-13418",
+      "title1",
+      "art-6",
+      "Artículo 6. Formación para una nueva especialización."
     ]
   ],
   "urbanizado": [
@@ -12563,6 +12635,12 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title2",
       "articulo-decimo-modificacion-del-texto-refundido-de-la-ley-d",
       "Artículo décimo. Modificación del Texto Refundido de la"
+    ],
+    [
+      "BOE-A-2026-5877",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "urbanizables": [
@@ -12997,6 +13075,30 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title6",
       "art-87",
       "Artículo 87. Tasa por reserva del dominio público radio"
+    ],
+    [
+      "BOE-A-2013-13616",
+      "title6",
+      "art-83",
+      "Artículo 83. Tasas en materia de telecomunicaciones."
+    ],
+    [
+      "BOE-A-2011-20638",
+      "title4",
+      "art-9",
+      "Artículo 9. Tasas en materia de telecomunicaciones."
+    ],
+    [
+      "BOE-A-2009-20765",
+      "title6",
+      "art-86",
+      "Artículo 86. Cuantificación de la tasa por reserva del "
+    ],
+    [
+      "BOE-A-2008-20744",
+      "title6",
+      "art-77",
+      "Artículo 77. Cuantificación de la tasa por reserva del "
     ]
   ],
   "urgell": [
@@ -13049,6 +13151,24 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title2",
       "art-17",
       "Artículo 17. Base imponible."
+    ],
+    [
+      "BOE-A-1999-10035",
+      "title2",
+      "art-14",
+      "Artículo 14. Tasa por los estudios, informes o inspecci"
+    ],
+    [
+      "BOE-A-2010-17861",
+      "title4",
+      "art-39",
+      "Artículo 39. Funciones y estructura de las Direcciones "
+    ],
+    [
+      "BOE-A-1964-7544",
+      "title1",
+      "articulo-segundo-definiciones",
+      "Artículo segundo. Definiciones."
     ]
   ],
   "urola": [

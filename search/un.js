@@ -6589,6 +6589,60 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title1",
       "articulo-undecimo-modificacion-del-reglamento-de-instalacion",
       "Artículo undécimo. Modificación del Reglamento de insta"
+    ],
+    [
+      "BOE-A-2011-4038",
+      "title1",
+      "art-10",
+      "Artículo 10. Presunción de conformidad y normas armoniz"
+    ],
+    [
+      "BOE-A-2013-13616",
+      "title1",
+      "art-6",
+      "Artículo 6. Presupuesto del Banco de España."
+    ],
+    [
+      "BOE-A-2013-13616",
+      "title6",
+      "art-83",
+      "Artículo 83. Tasas en materia de telecomunicaciones."
+    ],
+    [
+      "BOE-A-2020-4666",
+      "title2",
+      "art-9",
+      "Artículo 9. Codificación de las máquinas agrícolas."
+    ],
+    [
+      "BOE-A-2011-20638",
+      "title4",
+      "art-9",
+      "Artículo 9. Tasas en materia de telecomunicaciones."
+    ],
+    [
+      "BOE-A-2009-20765",
+      "title1",
+      "art-7",
+      "Artículo 7. Presupuesto del Banco de España."
+    ],
+    [
+      "BOE-A-2009-20765",
+      "title6",
+      "art-86",
+      "Artículo 86. Cuantificación de la tasa por reserva del "
+    ],
+    [
+      "BOE-A-2008-20744",
+      "title1",
+      "art-7",
+      "Artículo 7. Presupuesto del Banco de España."
+    ],
+    [
+      "BOE-A-2008-20744",
+      "title6",
+      "art-77",
+      "Artículo 77. Cuantificación de la tasa por reserva del "
     ]
   ],
   "unidades": [
@@ -13285,6 +13339,24 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title2",
       "art-16-quinquies",
       "Artículo 16 quinquies. Extinción y revocación de la ces"
+    ],
+    [
+      "BOE-A-2013-13616",
+      "title3",
+      "art-34",
+      "Artículo 34. Requisitos para la determinación o modific"
+    ],
+    [
+      "BOE-A-2009-20765",
+      "title3",
+      "art-37",
+      "Artículo 37. Requisitos para la determinación o modific"
+    ],
+    [
+      "BOE-A-2008-20744",
+      "title3",
+      "art-37",
+      "Artículo 37. Requisitos para la determinación o modific"
     ]
   ],
   "unilaterales": [
@@ -13521,6 +13593,24 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title1",
       "art-14",
       "Artículo 14. Actas del Consejo y de la Comisión Permane"
+    ],
+    [
+      "BOE-A-2010-17861",
+      "title4",
+      "art-35",
+      "Artículo 35. Actas de las reuniones."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title8",
+      "art-166",
+      "Artículo 166."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title50",
+      "art-838",
+      "Artículo 838."
     ]
   ],
   "uniones": [
@@ -13985,6 +14075,18 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title1",
       "articulo-undecimo-modificacion-del-reglamento-de-instalacion",
       "Artículo undécimo. Modificación del Reglamento de insta"
+    ],
+    [
+      "BOE-A-1990-30735",
+      "title4",
+      "art-36",
+      "Artículo 36. Uniones, Federaciones y Confederaciones de"
+    ],
+    [
+      "BOE-A-2025-7097",
+      "title3",
+      "art-18",
+      "Artículo 18. Estructura y contenido del Registro Estata"
     ]
   ],
   "unanimemente": [
@@ -14301,6 +14403,72 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title1",
       "art-2",
       "Artículo 2. Áreas funcionales de Trabajo y Asuntos Soci"
+    ],
+    [
+      "BOE-A-2013-13616",
+      "title7",
+      "art-97",
+      "Artículo 97. Régimen jurídico y saldos deudores."
+    ],
+    [
+      "BOE-A-2013-13616",
+      "title7",
+      "art-111",
+      "Artículo 111. Liquidación definitiva."
+    ],
+    [
+      "BOE-A-2013-13616",
+      "title7",
+      "art-112",
+      "Artículo 112. Determinación de las entregas a cuenta."
+    ],
+    [
+      "BOE-A-2013-13616",
+      "title7",
+      "art-113",
+      "Artículo 113. Liquidación definitiva."
+    ],
+    [
+      "BOE-A-2013-13616",
+      "title7",
+      "art-120",
+      "Artículo 120. Anticipos a favor de los Ayuntamientos po"
+    ],
+    [
+      "BOE-A-2009-20765",
+      "title7",
+      "art-106",
+      "Artículo 106. Determinación de las entregas a cuenta."
+    ],
+    [
+      "BOE-A-2009-20765",
+      "title7",
+      "art-107",
+      "Artículo 107. Liquidación definitiva."
+    ],
+    [
+      "BOE-A-2009-20765",
+      "title7",
+      "art-114",
+      "Artículo 114. Anticipos a favor de los Ayuntamientos po"
+    ],
+    [
+      "BOE-A-2008-20744",
+      "title7",
+      "art-99",
+      "Artículo 99. Determinación de las entregas a cuenta."
+    ],
+    [
+      "BOE-A-2008-20744",
+      "title7",
+      "art-100",
+      "Artículo 100. Liquidación definitiva."
+    ],
+    [
+      "BOE-A-2008-20744",
+      "title7",
+      "art-107",
+      "Artículo 107. Anticipos a favor de los Ayuntamientos po"
     ]
   ],
   "universalmente": [
@@ -14423,6 +14591,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title1",
       "art-5",
       "Artículo 5. Información sobre el servicio de atención a"
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title36",
+      "art-607-bis",
+      "Artículo 607 bis."
     ]
   ],
   "unanimidad": [
@@ -14575,6 +14749,24 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title1",
       "art-5",
       "Artículo 5. Transmisión de posibilidades."
+    ],
+    [
+      "BOE-A-2010-17861",
+      "title4",
+      "art-33",
+      "Artículo 33. Convocatoria y orden del día."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title52",
+      "art-889",
+      "Artículo 889."
+    ],
+    [
+      "BOE-A-1994-10830",
+      "title3",
+      "art-44-bis",
+      "Artículo 44 bis."
     ]
   ],
   "unidas": [
@@ -15309,6 +15501,30 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title2",
       "art-5",
       "Artículo 5. Valores, principios y dimensiones de la acc"
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title29",
+      "art-371",
+      "Artículo 371."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title36",
+      "art-608",
+      "Artículo 608."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title36",
+      "art-612",
+      "Artículo 612."
+    ],
+    [
+      "BOE-A-2007-21492",
+      "title1",
+      "art-2",
+      "Artículo 2. Personas trabajadoras en inserción."
     ]
   ],
   "undecima": [
@@ -15611,6 +15827,18 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-20-2011-de-21-de-julio",
       "Artículo único. Modificación de la Ley 20/2011, de 21 d"
+    ],
+    [
+      "BOE-A-2020-5899",
+      "title1",
+      "articulo-cuarto-modificacion-del-real-decreto-1363-2018-de-2",
+      "Artículo cuarto. Modificación del Real Decreto 1363/201"
+    ],
+    [
+      "BOE-A-2007-22440",
+      "title2",
+      "art-5",
+      "Artículo 5. Modificaciones de la Ley 59/2003, de 19 de "
     ]
   ],
   "universalidad": [
@@ -16781,6 +17009,54 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title8",
       "art-39",
       "Artículo 39. Sistema educativo policial."
+    ],
+    [
+      "BOE-A-2013-13616",
+      "title4",
+      "art-38",
+      "Artículo 38. Determinación inicial de las pensiones del"
+    ],
+    [
+      "BOE-A-2013-13616",
+      "title6",
+      "art-83",
+      "Artículo 83. Tasas en materia de telecomunicaciones."
+    ],
+    [
+      "BOE-A-2011-20638",
+      "title4",
+      "art-9",
+      "Artículo 9. Tasas en materia de telecomunicaciones."
+    ],
+    [
+      "BOE-A-2009-20765",
+      "title4",
+      "art-40",
+      "Artículo 40. Determinación inicial de las pensiones del"
+    ],
+    [
+      "BOE-A-2009-20765",
+      "title6",
+      "art-86",
+      "Artículo 86. Cuantificación de la tasa por reserva del "
+    ],
+    [
+      "BOE-A-2008-20744",
+      "title4",
+      "art-40",
+      "Artículo 40. Determinación inicial de las pensiones del"
+    ],
+    [
+      "BOE-A-2008-20744",
+      "title6",
+      "art-77",
+      "Artículo 77. Cuantificación de la tasa por reserva del "
+    ],
+    [
+      "BOE-A-2012-14696",
+      "title3",
+      "art-6",
+      "Artículo 6. Contenido de la factura."
     ]
   ],
   "unesco": [
@@ -17549,6 +17825,36 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title4",
       "art-25",
       "Artículo 25. Criterios para la determinación de las tar"
+    ],
+    [
+      "BOE-A-2011-4817",
+      "title3",
+      "art-7",
+      "Artículo 7. Movimiento en relación con las explotacione"
+    ],
+    [
+      "BOE-A-2011-4817",
+      "title3",
+      "art-8",
+      "Artículo 8. Movimiento en relación con las explotacione"
+    ],
+    [
+      "BOE-A-2011-4817",
+      "title3",
+      "art-9",
+      "Artículo 9. Movimientos desde los centros de concentrac"
+    ],
+    [
+      "BOE-A-2023-16650",
+      "title2",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2008-20744",
+      "title6",
+      "art-69",
+      "Artículo 69. Obligación de declarar."
     ]
   ],
   "unitaria": [
@@ -17953,6 +18259,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title3",
       "art-12",
       "Artículo 12. Bases específicas."
+    ],
+    [
+      "BOE-A-2009-20765",
+      "title6",
+      "art-83",
+      "Artículo 83. Tasa de aproximación."
     ]
   ],
   "unida": [
@@ -18147,6 +18459,24 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title1",
       "art-4",
       "Artículo 4."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title19",
+      "art-197",
+      "Artículo 197."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title5",
+      "art-109-bis",
+      "Artículo 109 bis."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title20",
+      "art-416",
+      "Artículo 416."
     ]
   ],
   "unido": [
@@ -18491,6 +18821,30 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title6",
       "art-79",
       "Artículo 79."
+    ],
+    [
+      "BOE-A-2013-13616",
+      "title4",
+      "art-45",
+      "Artículo 45. Reconocimiento de los complementos para mí"
+    ],
+    [
+      "BOE-A-2009-20765",
+      "title4",
+      "art-48",
+      "Artículo 48. Reconocimiento de los complementos para la"
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title40",
+      "art-794",
+      "Artículo 794."
+    ],
+    [
+      "BOE-A-2008-20744",
+      "title4",
+      "art-48",
+      "Artículo 48. Reconocimiento de los complementos para la"
     ]
   ],
   "unipersonales": [
@@ -18889,6 +19243,18 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title7",
       "art-73",
       "Artículo 73. Evaluación externa de los institutos."
+    ],
+    [
+      "BOE-A-2008-591",
+      "title3",
+      "art-11",
+      "Artículo 11. Presidente del CSIC."
+    ],
+    [
+      "BOE-A-2008-591",
+      "title4",
+      "art-26",
+      "Artículo 26. Organización de la actividad investigadora"
     ]
   ],
   "unspsc": [
@@ -19775,6 +20141,18 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title4",
       "art-26",
       "Artículo 26. Elementos generales de cálculo para las ta"
+    ],
+    [
+      "BOE-A-2001-7425",
+      "title1",
+      "art-2",
+      "Artículo 2. Funciones."
+    ],
+    [
+      "BOE-A-2026-5877",
+      "title1",
+      "art-6",
+      "Artículo 6. Autorización para la instalación de sistema"
     ]
   ],
   "uniformidad": [
@@ -21561,6 +21939,24 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title8",
       "art-267",
       "Artículo 267. Control de la Intervención General de la "
+    ],
+    [
+      "BOE-A-2013-13616",
+      "title2",
+      "art-16",
+      "Artículo 16. Autorización de los costes de personal de "
+    ],
+    [
+      "BOE-A-2009-20765",
+      "title2",
+      "art-18",
+      "Artículo 18. Autorización de los costes de personal de "
+    ],
+    [
+      "BOE-A-2008-20744",
+      "title2",
+      "art-18",
+      "Artículo 18. Autorización de los costes de personal de "
     ]
   ],
   "universales": [
@@ -21793,6 +22189,18 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title8",
       "art-160",
       "Artículo 160."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title21",
+      "art-514",
+      "Artículo 514."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title30",
+      "art-657",
+      "Artículo 657."
     ]
   ],
   "uniforme": [
@@ -22245,6 +22653,30 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title1",
       "articulo-primero-modificacion-del-reglamento-electrotecnico-",
       "Artículo primero. Modificación del Reglamento electroté"
+    ],
+    [
+      "BOE-A-2026-7442",
+      "title5",
+      "art-19",
+      "Artículo 19. Derechos de las personas Académicas de Núm"
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title30",
+      "art-402-bis",
+      "Artículo 402 bis."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title34",
+      "art-554",
+      "Artículo 554."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title36",
+      "art-612",
+      "Artículo 612."
     ]
   ],
   "unan": [
@@ -22699,6 +23131,48 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title3",
       "art-3",
       "Artículo 3. Principios rectores en la selección para el"
+    ],
+    [
+      "BOE-A-2013-13616",
+      "title8",
+      "art-128",
+      "Artículo 128. Bases y tipos de cotización a la Segurida"
+    ],
+    [
+      "BOE-A-2009-20765",
+      "title8",
+      "art-129",
+      "Artículo 129. Bases y tipos de cotización a la Segurida"
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title3",
+      "art-14",
+      "Artículo 14."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title34",
+      "art-757",
+      "Artículo 757."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title41",
+      "art-795",
+      "Artículo 795."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title52",
+      "art-889",
+      "Artículo 889."
+    ],
+    [
+      "BOE-A-2008-20744",
+      "title8",
+      "art-120",
+      "Artículo 120. Bases y tipos de cotización a la Segurida"
     ]
   ],
   "unificar": [
@@ -23105,6 +23579,48 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title2",
       "articulo-cuarenta-y-seis",
       "Artículo cuarenta y seis."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title6",
+      "art-123",
+      "Artículo 123."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title8",
+      "art-179",
+      "Artículo 179."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title11",
+      "art-228",
+      "Artículo 228."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title25",
+      "art-595",
+      "Artículo 595."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title34",
+      "art-762",
+      "Artículo 762."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title52",
+      "art-883",
+      "Artículo 883."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title55",
+      "art-997",
+      "Artículo 997."
     ]
   ],
   "unidos": [
@@ -23395,6 +23911,30 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title1",
       "articulo-primero",
       "Artículo primero."
+    ],
+    [
+      "BOE-A-2013-13616",
+      "title7",
+      "art-119",
+      "Artículo 119. Otras compensaciones y subvenciones a las"
+    ],
+    [
+      "BOE-A-2009-20765",
+      "title7",
+      "art-113",
+      "Artículo 113. Otras subvenciones a las Entidades locale"
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title48",
+      "art-823",
+      "Artículo 823."
+    ],
+    [
+      "BOE-A-2008-20744",
+      "title7",
+      "art-106",
+      "Artículo 106. Otras subvenciones a las Entidades locale"
     ]
   ],
   "unificadas": [
@@ -23741,6 +24281,42 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title1",
       "art-12",
       "Artículo 12. Estructura orgánica."
+    ],
+    [
+      "BOE-A-2013-13616",
+      "title4",
+      "art-44",
+      "Artículo 44. Reconocimiento de complementos para mínimo"
+    ],
+    [
+      "BOE-A-2013-13616",
+      "title4",
+      "art-45",
+      "Artículo 45. Reconocimiento de los complementos para mí"
+    ],
+    [
+      "BOE-A-2009-20765",
+      "title4",
+      "art-47",
+      "Artículo 47. Reconocimiento de complementos para mínimo"
+    ],
+    [
+      "BOE-A-2009-20765",
+      "title4",
+      "art-48",
+      "Artículo 48. Reconocimiento de los complementos para la"
+    ],
+    [
+      "BOE-A-2008-20744",
+      "title4",
+      "art-47",
+      "Artículo 47. Reconocimiento de complementos para mínimo"
+    ],
+    [
+      "BOE-A-2008-20744",
+      "title4",
+      "art-48",
+      "Artículo 48. Reconocimiento de los complementos para la"
     ]
   ],
   "unifican": [
@@ -23823,6 +24399,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title33",
       "art-1668",
       "Artículo 1668."
+    ],
+    [
+      "BOE-A-1964-7544",
+      "title8",
+      "articulo-cincuenta-y-ocho",
+      "Artículo cincuenta y ocho."
     ]
   ],
   "unificadora": [
@@ -24101,6 +24683,24 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title9",
       "art-61",
       "Artículo 61. Incremento de cuantía de la ayuda para jóv"
+    ],
+    [
+      "BOE-A-2009-20765",
+      "title6",
+      "art-83",
+      "Artículo 83. Tasa de aproximación."
+    ],
+    [
+      "BOE-A-2026-5877",
+      "title1",
+      "art-5",
+      "Artículo 5. Regulación del fondeo de buques y embarcaci"
+    ],
+    [
+      "BOE-A-2026-5877",
+      "title1",
+      "art-6",
+      "Artículo 6. Autorización para la instalación de sistema"
     ]
   ],
   "unifilar": [
@@ -24221,6 +24821,18 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title15",
       "art-375",
       "Artículo 375."
+    ],
+    [
+      "BOE-A-2013-13616",
+      "title1",
+      "art-7",
+      "Artículo 7. Presupuesto de los Consorcios de la disposi"
+    ],
+    [
+      "BOE-A-2009-20765",
+      "title1",
+      "art-8",
+      "Artículo 8. Presupuesto de los Consorcios de la Disposi"
     ]
   ],
   "unicliente": [
@@ -24355,6 +24967,30 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title6",
       "art-87",
       "Artículo 87. Tasa por reserva del dominio público radio"
+    ],
+    [
+      "BOE-A-2013-13616",
+      "title6",
+      "art-83",
+      "Artículo 83. Tasas en materia de telecomunicaciones."
+    ],
+    [
+      "BOE-A-2011-20638",
+      "title4",
+      "art-9",
+      "Artículo 9. Tasas en materia de telecomunicaciones."
+    ],
+    [
+      "BOE-A-2009-20765",
+      "title6",
+      "art-86",
+      "Artículo 86. Cuantificación de la tasa por reserva del "
+    ],
+    [
+      "BOE-A-2008-20744",
+      "title6",
+      "art-77",
+      "Artículo 77. Cuantificación de la tasa por reserva del "
     ]
   ],
   "unaime": [

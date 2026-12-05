@@ -8,5 +8,13 @@ window.BOE_SEARCH_SHARDS["pg"] = {
       "art-37",
       "Artículo 37. Criterios para la gestión de las zonas inu"
     ]
+  ],
+  "pge": [
+    [
+      "BOE-A-2009-20765",
+      "title2",
+      "art-18",
+      "Artículo 18. Autorización de los costes de personal de "
+    ]
   ]
 };

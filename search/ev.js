@@ -289,6 +289,24 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title5",
       "art-42",
       "Artículo 42. Coordinación con los Registros Mercantiles"
+    ],
+    [
+      "BOE-A-2013-13616",
+      "title3",
+      "art-34",
+      "Artículo 34. Requisitos para la determinación o modific"
+    ],
+    [
+      "BOE-A-2009-20765",
+      "title3",
+      "art-37",
+      "Artículo 37. Requisitos para la determinación o modific"
+    ],
+    [
+      "BOE-A-2008-20744",
+      "title3",
+      "art-37",
+      "Artículo 37. Requisitos para la determinación o modific"
     ]
   ],
   "evaluacion": [
@@ -2893,6 +2911,42 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title1",
       "articulo-undecimo-modificacion-del-reglamento-de-instalacion",
       "Artículo undécimo. Modificación del Reglamento de insta"
+    ],
+    [
+      "BOE-A-1964-7544",
+      "title11",
+      "articulo-setenta-y-uno",
+      "Artículo setenta y uno."
+    ],
+    [
+      "BOE-A-1964-7544",
+      "title14",
+      "articulo-ochenta-y-seis-infracciones",
+      "Artículo ochenta y seis. Infracciones."
+    ],
+    [
+      "BOE-A-1964-7544",
+      "title14",
+      "articulo-ochenta-y-nueve-sanciones",
+      "Artículo ochenta y nueve. Sanciones."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title20",
+      "art-421",
+      "Artículo 421."
+    ],
+    [
+      "BOE-A-2023-16650",
+      "title3",
+      "art-12",
+      "Artículo 12. Acceso a los bienes y servicios a disposic"
+    ],
+    [
+      "BOE-A-2023-16650",
+      "title4",
+      "art-20",
+      "Artículo 20. Acceso a los bienes y servicios a disposic"
     ]
   ],
   "evacuaciones": [
@@ -5335,6 +5389,30 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title2",
       "art-6",
       "Artículo 6. Subdirecciones Generales."
+    ],
+    [
+      "BOE-A-2009-18004",
+      "title2",
+      "art-10",
+      "Artículo 10. Contenido de la carta de porte."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title25",
+      "art-592",
+      "Artículo 592."
+    ],
+    [
+      "BOE-A-1994-10830",
+      "title2",
+      "art-28",
+      "Artículo 28."
+    ],
+    [
+      "BOE-A-1994-10830",
+      "title2",
+      "art-33",
+      "Artículo 33."
     ]
   ],
   "eventos": [
@@ -6455,6 +6533,18 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title6",
       "art-22",
       "Artículo 22. Tasación de los bienes."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title20",
+      "art-449-ter",
+      "Artículo 449 ter."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title24",
+      "art-588-sexies-c",
+      "Artículo 588 sexies c. Autorización judicial."
     ]
   ],
   "evaluara": [
@@ -8187,6 +8277,24 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title5",
       "art-44",
       "Artículo 44. Control de acceso al recinto."
+    ],
+    [
+      "BOE-A-2020-2110",
+      "title2",
+      "art-5",
+      "Artículo 5. Condiciones sobre bioseguridad, infraestruc"
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title32",
+      "art-707",
+      "Artículo 707."
+    ],
+    [
+      "BOE-A-2026-4518",
+      "title5",
+      "art-42",
+      "Artículo 42. Código de Conducta Ética."
     ]
   ],
   "eventuales": [
@@ -9127,6 +9235,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title1",
       "art-3",
       "Artículo 3. Objetivos específicos de las enseñanzas pro"
+    ],
+    [
+      "BOE-A-2026-4518",
+      "title3",
+      "art-10",
+      "Artículo 10. Sistema de investigación técnica de accide"
     ]
   ],
   "evento": [
@@ -9381,6 +9495,36 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title6",
       "art-61",
       "Artículo 61. Funciones del Coordinador de Seguridad en "
+    ],
+    [
+      "BOE-A-2011-4817",
+      "title3",
+      "art-7",
+      "Artículo 7. Movimiento en relación con las explotacione"
+    ],
+    [
+      "BOE-A-2011-4817",
+      "title3",
+      "art-10",
+      "Artículo 10. Especialidades en el movimiento de animale"
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title6",
+      "art-117",
+      "Artículo 117."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title28",
+      "art-340-bis",
+      "Artículo 340 bis."
+    ],
+    [
+      "BOE-A-2007-19321",
+      "title2",
+      "art-7-bis",
+      "Artículo 7 bis. Ferias, exposiciones y concursos, romer"
     ]
   ],
   "evaluado": [
@@ -10901,6 +11045,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title1",
       "art-4",
       "Artículo 4. Principios generales."
+    ],
+    [
+      "BOE-A-2010-17861",
+      "title5",
+      "art-53",
+      "Artículo 53. Carrera profesional."
     ]
   ],
   "evidencia": [
@@ -12949,6 +13099,18 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title5",
       "art-39",
       "Artículo 39."
+    ],
+    [
+      "BOE-A-2026-5877",
+      "title1",
+      "art-6",
+      "Artículo 6. Autorización para la instalación de sistema"
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title2",
+      "art-16",
+      "Artículo 16."
     ]
   ],
   "evaluada": [
@@ -13523,6 +13685,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title5",
       "art-34",
       "Artículo 34. Evaluación de proyectos."
+    ],
+    [
+      "BOE-A-2011-4038",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "evacuar": [
@@ -13729,6 +13897,24 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title5",
       "art-259-ter",
       "Artículo 259 ter. Desbordamientos del sistema de saneam"
+    ],
+    [
+      "BOE-A-2026-7442",
+      "title3",
+      "art-6",
+      "Artículo 6. Fines."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title31",
+      "art-443",
+      "Artículo 443."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title30",
+      "art-655",
+      "Artículo 655."
     ]
   ],
   "evaluadas": [
@@ -13977,6 +14163,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title1",
       "art-4",
       "Artículo 4. Evaluación de la discapacidad."
+    ],
+    [
+      "BOE-A-2020-5899",
+      "title1",
+      "articulo-cuarto-modificacion-del-real-decreto-1363-2018-de-2",
+      "Artículo cuarto. Modificación del Real Decreto 1363/201"
     ]
   ],
   "evaluables": [
@@ -14159,6 +14351,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title2",
       "art-6",
       "Artículo 6. Consejo sobre la Calidad de la Arquitectura"
+    ],
+    [
+      "BOE-A-2020-11417",
+      "title3",
+      "art-4",
+      "Artículo 4. Adaptación del currículo y de las programac"
     ]
   ],
   "evacuados": [
@@ -14379,6 +14577,18 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title2",
       "art-40",
       "Artículo 40. Tramitación."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title3",
+      "art-43",
+      "Artículo 43."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title26",
+      "art-617",
+      "Artículo 617."
     ]
   ],
   "evidente": [
@@ -14597,6 +14807,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title2",
       "art-49",
       "Artículo 49. Concesión directa de las ayudas."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title23",
+      "art-588-bis-j",
+      "Artículo 588 bis j. Cese de la medida."
     ]
   ],
   "evaporada": [
@@ -15129,6 +15345,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title3",
       "art-9",
       "Artículo 9. Compromiso de larga duración."
+    ],
+    [
+      "BOE-A-2007-19321",
+      "title2",
+      "art-7",
+      "Artículo 7. Centros o establecimientos destinados a la "
     ]
   ],
   "evitarla": [
@@ -15237,6 +15459,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title1",
       "art-6",
       "Artículo 6. Justificación por objetivos de interés públ"
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title32",
+      "art-470",
+      "Artículo 470."
     ]
   ],
   "eviten": [
@@ -15587,6 +15815,24 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title5",
       "art-44",
       "Artículo 44. Control de acceso al recinto."
+    ],
+    [
+      "BOE-A-2020-2110",
+      "title2",
+      "art-5",
+      "Artículo 5. Condiciones sobre bioseguridad, infraestruc"
+    ],
+    [
+      "BOE-A-2020-2110",
+      "title2",
+      "art-9",
+      "Artículo 9. Gestión de estiércoles en la explotación."
+    ],
+    [
+      "BOE-A-2007-19321",
+      "title2",
+      "art-5",
+      "Artículo 5. Transporte de animales."
     ]
   ],
   "evitarse": [
@@ -15727,6 +15973,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title5",
       "art-25",
       "Artículo 25. Condiciones generales de los procedimiento"
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title23",
+      "art-552",
+      "Artículo 552."
     ]
   ],
   "evaluarle": [
@@ -16931,6 +17183,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title1",
       "articulo-noveno-modificacion-del-reglamento-sobre-condicione",
       "Artículo noveno. Modificación del Reglamento sobre cond"
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title2",
+      "art-11",
+      "Artículo 11."
     ]
   ],
   "evacuen": [
@@ -17583,6 +17841,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title3",
       "art-26",
       "Artículo 26."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title22",
+      "art-270",
+      "Artículo 270."
     ]
   ],
   "evitan": [
@@ -17785,6 +18049,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title2",
       "art-6",
       "Artículo 6. Objetivos y medidas de prevención."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title23",
+      "art-579-bis",
+      "Artículo 579 bis. Utilización de la información obtenid"
     ]
   ],
   "evacue": [
@@ -17811,6 +18081,24 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title4",
       "art-19",
       "Artículo 19. Instalaciones existentes que se incorporen"
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title3",
+      "art-31",
+      "Artículo 31."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title20",
+      "art-349",
+      "Artículo 349."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title20",
+      "art-384",
+      "Artículo 384."
     ]
   ],
   "evitados": [
@@ -17867,6 +18155,18 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title5",
       "art-106",
       "Artículo 106. Modificación de la Ley 24/1998, de 13 de "
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title22",
+      "art-284",
+      "Artículo 284."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title22",
+      "art-285",
+      "Artículo 285."
     ]
   ],
   "evalue": [
@@ -18193,6 +18493,18 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title6",
       "art-30",
       "Artículo 30. Cumplimiento de los requisitos y méritos d"
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title34",
+      "art-565",
+      "Artículo 565."
+    ],
+    [
+      "BOE-A-2008-4730",
+      "title1",
+      "art-6",
+      "Artículo 6. Resultado de las actuaciones de control."
     ]
   ],
   "evitaran": [
@@ -18345,6 +18657,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title5",
       "art-10",
       "Artículo 10. Almacenamiento."
+    ],
+    [
+      "BOE-A-2007-19321",
+      "title2",
+      "art-6",
+      "Artículo 6. Sacrificio o matanza de animales."
     ]
   ],
   "eventualidad": [
@@ -18653,6 +18971,18 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title9",
       "art-312",
       "Artículo 312. Sanciones por infracciones muy graves."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title22",
+      "art-284",
+      "Artículo 284."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title22",
+      "art-285",
+      "Artículo 285."
     ]
   ],
   "evidentemente": [
@@ -19061,6 +19391,18 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title31",
       "art-38-7",
       "Artículo 38. Medidas relativas a las masas de agua subt"
+    ],
+    [
+      "BOE-A-2009-20765",
+      "title7",
+      "art-123",
+      "Artículo 123. Garantía de financiación de los servicios"
+    ],
+    [
+      "BOE-A-2008-20744",
+      "title7",
+      "art-115",
+      "Artículo 115. Garantía de financiación de los servicios"
     ]
   ],
   "evaluarlo": [
@@ -19205,6 +19547,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title4",
       "art-76",
       "Art. 76. Emergencias. Clase 6.1."
+    ],
+    [
+      "BOE-A-2026-7442",
+      "title3",
+      "art-6",
+      "Artículo 6. Fines."
     ]
   ],
   "evacuarlos": [
@@ -19573,6 +19921,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title2",
       "art-7",
       "Artículo 7. Contabilidad y auditoría."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title6",
+      "art-118",
+      "Artículo 118."
     ]
   ],
   "eventulaes": [
@@ -19597,6 +19951,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title6",
       "art-18",
       "Artículo 18. El libro del residente. Concepto, caracter"
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title4",
+      "art-80",
+      "Artículo 80."
     ]
   ],
   "evaluandose": [
@@ -19613,6 +19973,52 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title1",
       "articulo-primero-modificacion-del-plan-general-de-contabilid",
       "Artículo primero. Modificación del Plan General de Cont"
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title53",
+      "art-958",
+      "Artículo 958."
+    ]
+  ],
+  "evocando": [
+    [
+      "BOE-A-2026-7442",
+      "title2",
+      "art-5",
+      "Artículo 5. Emblemas y distintivos."
+    ]
+  ],
+  "evolucionara": [
+    [
+      "BOE-A-1995-25444",
+      "title5",
+      "art-97",
+      "Artículo 97."
+    ]
+  ],
+  "evadido": [
+    [
+      "BOE-A-1995-25444",
+      "title5",
+      "art-100",
+      "Artículo 100."
+    ]
+  ],
+  "evacuandose": [
+    [
+      "BOE-A-1882-6036",
+      "title20",
+      "art-396",
+      "Artículo 396."
+    ]
+  ],
+  "evitarles": [
+    [
+      "BOE-A-1882-6036",
+      "title22",
+      "art-544-ter",
+      "Artículo 544 ter."
     ]
   ]
 };

@@ -273,6 +273,18 @@ window.BOE_SEARCH_SHARDS["od"] = {
       "title3",
       "art-20",
       "Artículo 20."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title33",
+      "art-510",
+      "Artículo 510."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title33",
+      "art-515",
+      "Artículo 515."
     ]
   ],
   "odontologo": [
@@ -517,6 +529,14 @@ window.BOE_SEARCH_SHARDS["od"] = {
       "title1",
       "art-14",
       "Artículo 14. Inspección General de Sanidad de la Defens"
+    ]
+  ],
+  "odalidades": [
+    [
+      "BOE-A-2013-13616",
+      "title6",
+      "art-83",
+      "Artículo 83. Tasas en materia de telecomunicaciones."
     ]
   ]
 };

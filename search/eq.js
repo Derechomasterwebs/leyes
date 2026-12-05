@@ -4083,6 +4083,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title1",
       "art-4",
       "Artículo 4. Principios generales."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title6",
+      "art-118",
+      "Artículo 118."
     ]
   ],
   "equivalencia": [
@@ -7431,6 +7437,30 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title1",
       "art-6",
       "Artículo 6. Puestos de Pedagogía Terapéutica y de Audic"
+    ],
+    [
+      "BOE-A-2009-18004",
+      "title5",
+      "art-54",
+      "Artículo 54. Supuestos de equiparación a pérdida total."
+    ],
+    [
+      "BOE-A-2013-13616",
+      "title2",
+      "art-15",
+      "Artículo 15. Módulo económico de distribución de fondos"
+    ],
+    [
+      "BOE-A-2009-20765",
+      "title2",
+      "art-17",
+      "Artículo 17. Módulo económico de distribución de fondos"
+    ],
+    [
+      "BOE-A-2008-20744",
+      "title2",
+      "art-17",
+      "Artículo 17. Módulo económico de distribución de fondos"
     ]
   ],
   "equivalentes": [
@@ -8497,6 +8527,18 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title1",
       "articulo-primero-modificacion-del-plan-general-de-contabilid",
       "Artículo primero. Modificación del Plan General de Cont"
+    ],
+    [
+      "BOE-A-2009-18004",
+      "title5",
+      "art-53",
+      "Artículo 53. Indemnización por averías."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title4",
+      "art-53",
+      "Artículo 53."
     ]
   ],
   "equipajes": [
@@ -8799,6 +8841,18 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title6",
       "art-197",
       "Artículo 197."
+    ],
+    [
+      "BOE-A-2008-20744",
+      "title6",
+      "art-83",
+      "Artículo 83. Tasa de seguridad aeroportuaria."
+    ],
+    [
+      "BOE-A-2012-14696",
+      "title3",
+      "art-4",
+      "Artículo 4. Facturas simplificadas."
     ]
   ],
   "equipamiento": [
@@ -9979,6 +10033,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title1",
       "articulo-primero-modificacion-del-reglamento-electrotecnico-",
       "Artículo primero. Modificación del Reglamento electroté"
+    ],
+    [
+      "BOE-A-2008-591",
+      "title6",
+      "art-38",
+      "Artículo 38. Régimen presupuestario."
     ]
   ],
   "equilibrio": [
@@ -11029,6 +11089,48 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2013-13616",
+      "title4",
+      "art-44",
+      "Artículo 44. Reconocimiento de complementos para mínimo"
+    ],
+    [
+      "BOE-A-2013-13616",
+      "title4",
+      "art-45",
+      "Artículo 45. Reconocimiento de los complementos para mí"
+    ],
+    [
+      "BOE-A-2009-20765",
+      "title4",
+      "art-47",
+      "Artículo 47. Reconocimiento de complementos para mínimo"
+    ],
+    [
+      "BOE-A-2009-20765",
+      "title4",
+      "art-48",
+      "Artículo 48. Reconocimiento de los complementos para la"
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title30",
+      "art-387",
+      "Artículo 387."
+    ],
+    [
+      "BOE-A-2008-20744",
+      "title4",
+      "art-47",
+      "Artículo 47. Reconocimiento de complementos para mínimo"
+    ],
+    [
+      "BOE-A-2008-20744",
+      "title4",
+      "art-48",
+      "Artículo 48. Reconocimiento de los complementos para la"
     ]
   ],
   "equitativo": [
@@ -11391,6 +11493,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title1",
       "art-8",
       "Artículo 8. Gastos subvencionables."
+    ],
+    [
+      "BOE-A-2026-5714",
+      "title1",
+      "art-4",
+      "Artículo 4. Colectivos de especial protección."
     ]
   ],
   "equiparada": [
@@ -11423,6 +11531,24 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title1",
       "art-4",
       "Artículo 4. Profesión regulada."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title17",
+      "art-190",
+      "Artículo 190."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title30",
+      "art-388",
+      "Artículo 388."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title34",
+      "art-580",
+      "Artículo 580."
     ]
   ],
   "equipararse": [
@@ -11919,6 +12045,42 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title8",
       "art-105",
       "Artículo 105. Sistema retributivo."
+    ],
+    [
+      "BOE-A-2013-13616",
+      "title3",
+      "art-20",
+      "Artículo 20. Bases y coordinación de la planificación g"
+    ],
+    [
+      "BOE-A-2020-2110",
+      "title1",
+      "art-3",
+      "Artículo 3. Clasificación de las explotaciones de ganad"
+    ],
+    [
+      "BOE-A-2009-20765",
+      "title3",
+      "art-22",
+      "Artículo 22. Bases y coordinación de la planificación g"
+    ],
+    [
+      "BOE-A-2026-5713",
+      "title2",
+      "art-4",
+      "Artículo 4. Cuantías de las becas y ayudas al estudio d"
+    ],
+    [
+      "BOE-A-2008-20744",
+      "title3",
+      "art-22",
+      "Artículo 22. Bases y coordinación de la planificación g"
+    ],
+    [
+      "BOE-A-2006-13555",
+      "title3",
+      "art-34",
+      "Artículo 34. Condiciones para la importación de semilla"
     ]
   ],
   "equiparable": [
@@ -12721,6 +12883,18 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title6",
       "art-197",
       "Artículo 197."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title2",
+      "art-11",
+      "Artículo 11."
+    ],
+    [
+      "BOE-A-2026-5714",
+      "title1",
+      "art-3",
+      "Artículo 3. Procedimiento para solicitar el reconocimie"
     ]
   ],
   "equiparados": [
@@ -13437,6 +13611,18 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title5",
       "art-9",
       "Artículo 9. Transporte del cemento."
+    ],
+    [
+      "BOE-A-2020-4666",
+      "title2",
+      "art-7",
+      "Artículo 7. Estructuras de seguridad en caso de vuelco."
+    ],
+    [
+      "BOE-A-1964-7544",
+      "title1",
+      "articulo-segundo-definiciones",
+      "Artículo segundo. Definiciones."
     ]
   ],
   "equipar": [
@@ -13463,6 +13649,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title3",
       "art-17",
       "Artículo 17. Competencia general del ciclo final de gra"
+    ],
+    [
+      "BOE-A-2020-4666",
+      "title2",
+      "art-7",
+      "Artículo 7. Estructuras de seguridad en caso de vuelco."
     ]
   ],
   "equivaler": [
@@ -14043,6 +14235,18 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title1",
       "art-14",
       "Artículo 14. Existencias estratégicas de hidrocarburos "
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title2",
+      "art-11",
+      "Artículo 11."
+    ],
+    [
+      "BOE-A-1994-10830",
+      "title9",
+      "art-186",
+      "Artículo 186."
     ]
   ],
   "equiparaciones": [
@@ -14129,6 +14333,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title9",
       "art-226",
       "Artículo 226. Cuota íntegra."
+    ],
+    [
+      "BOE-A-2026-5877",
+      "title1",
+      "art-4",
+      "Artículo 4. Protección general."
     ]
   ],
   "equipada": [
@@ -14167,6 +14377,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title9",
       "art-41",
       "Artículo 41. Indicación por parte de la aeronave de la "
+    ],
+    [
+      "BOE-A-2020-4666",
+      "title3",
+      "art-18",
+      "Artículo 18. Requisitos mínimos para la inscripción en "
     ]
   ],
   "equiparando": [
@@ -14309,6 +14525,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title1",
       "articulo-undecimo-modificacion-del-reglamento-de-instalacion",
       "Artículo undécimo. Modificación del Reglamento de insta"
+    ],
+    [
+      "BOE-A-2020-4666",
+      "title2",
+      "art-3",
+      "Artículo 3. Potencia."
     ]
   ],
   "equiparse": [
@@ -14355,6 +14577,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title1",
       "articulo-septimo",
       "Artículo séptimo."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title52",
+      "art-849",
+      "Artículo 849."
     ]
   ],
   "equivocaciones": [
@@ -14369,6 +14597,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title6",
       "art-418",
       "Artículo 418."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title20",
+      "art-450",
+      "Artículo 450."
     ]
   ],
   "equiv": [
@@ -14625,6 +14859,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title2",
       "art-2",
       "Artículo 2. Funciones."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title6",
+      "art-118",
+      "Artículo 118."
     ]
   ],
   "equitacion": [
@@ -14805,6 +15045,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2007-19321",
+      "title3",
+      "art-14",
+      "Artículo 14. Infracciones."
     ]
   ],
   "equinas": [

@@ -247,6 +247,18 @@ window.BOE_SEARCH_SHARDS["ie"] = {
       "title3",
       "art-52",
       "Artículo 52. Convocatoria extraordinaria para la integr"
+    ],
+    [
+      "BOE-A-2008-591",
+      "title3",
+      "art-20",
+      "Artículo 20. Otros órganos directivos."
+    ],
+    [
+      "BOE-A-2008-591",
+      "title4",
+      "art-26-bis",
+      "Artículo 26 bis. Creación de los Centros Nacionales Ins"
     ]
   ],
   "ief": [

@@ -170,5 +170,13 @@ window.BOE_SEARCH_SHARDS["pn"] = {
       "art-40",
       "Artículo 40. Inspecciones o controles."
     ]
+  ],
+  "pncca": [
+    [
+      "BOE-A-2020-2110",
+      "title4",
+      "art-18",
+      "Artículo 18. Mesa de ordenación de los sectores ganader"
+    ]
   ]
 };

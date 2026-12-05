@@ -267,6 +267,24 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title5",
       "art-244-bis",
       "Artículo 244 bis. Reservas hidrológicas. Concepto y tip"
+    ],
+    [
+      "BOE-A-2020-2110",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2026-5877",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2026-5877",
+      "title1",
+      "art-4",
+      "Artículo 4. Protección general."
     ]
   ],
   "les": [
@@ -2457,6 +2475,24 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title3",
       "art-38",
       "Artículo 38. Competencias del administrador."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title20",
+      "art-470",
+      "Artículo 470."
+    ],
+    [
+      "BOE-A-2006-13555",
+      "title6",
+      "art-68",
+      "Artículo 68. Medidas provisionales."
+    ],
+    [
+      "BOE-A-2026-4518",
+      "title4",
+      "art-20",
+      "Artículo 20. Funcionamiento del Consejo."
     ]
   ],
   "legales": [
@@ -8453,6 +8489,78 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "art-2",
       "Artículo 2. Requisitos para la percepción de las indemn"
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title6",
+      "art-121",
+      "Artículo 121."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title11",
+      "art-147",
+      "Artículo 147."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title11",
+      "art-153",
+      "Artículo 153."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title12",
+      "art-157",
+      "Artículo 157."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title15",
+      "art-177",
+      "Artículo 177."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title28",
+      "art-340-bis",
+      "Artículo 340 bis."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title29",
+      "art-346",
+      "Artículo 346."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title33",
+      "art-486",
+      "Artículo 486."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title34",
+      "art-573-bis",
+      "Artículo 573 bis."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title34",
+      "art-577",
+      "Artículo 577."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title36",
+      "art-605",
+      "Artículo 605."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title36",
+      "art-607",
+      "Artículo 607."
     ]
   ],
   "legislativo": [
@@ -10811,6 +10919,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title3",
       "art-10",
       "Artículo 10. Requisitos de forma e información resaltad"
+    ],
+    [
+      "BOE-A-2012-14696",
+      "title3",
+      "art-21",
+      "Artículo 21. Conservación de las facturas y otros docum"
     ]
   ],
   "legitimo": [
@@ -12467,6 +12581,66 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "art-6",
       "Artículo 6. Puestos de Pedagogía Terapéutica y de Audic"
+    ],
+    [
+      "BOE-A-2026-7442",
+      "title3",
+      "art-6",
+      "Artículo 6. Fines."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title5",
+      "art-109",
+      "Artículo 109."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title6",
+      "art-118",
+      "Artículo 118."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title20",
+      "art-433",
+      "Artículo 433."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title21",
+      "art-520",
+      "Artículo 520."
+    ],
+    [
+      "BOE-A-2026-5713",
+      "title3",
+      "art-7",
+      "Artículo 7. Estudios comprendidos y cuantías."
+    ],
+    [
+      "BOE-A-2023-16650",
+      "title2",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2023-16650",
+      "title3",
+      "art-12",
+      "Artículo 12. Acceso a los bienes y servicios a disposic"
+    ],
+    [
+      "BOE-A-2023-16650",
+      "title4",
+      "art-17",
+      "Artículo 17. Del aprendizaje en la formación reglada."
+    ],
+    [
+      "BOE-A-2012-14696",
+      "title3",
+      "art-21",
+      "Artículo 21. Conservación de las facturas y otros docum"
     ]
   ],
   "lectivos": [
@@ -12559,6 +12733,24 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title2",
       "art-17",
       "Artículo 17. Particularidades de los convenios de coope"
+    ],
+    [
+      "BOE-A-2020-11417",
+      "title3",
+      "art-8",
+      "Artículo 8. Cómputo del calendario escolar."
+    ],
+    [
+      "BOE-A-2026-5713",
+      "title2",
+      "art-3",
+      "Artículo 3. Cuantías de las becas y ayudas al estudio d"
+    ],
+    [
+      "BOE-A-2026-5713",
+      "title2",
+      "art-4",
+      "Artículo 4. Cuantías de las becas y ayudas al estudio d"
     ]
   ],
   "lectiva": [
@@ -13233,6 +13425,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "articulo-unico-modificaciones-de-la-ley-organica-del-poder-j",
       "Artículo único. Modificaciones de la Ley Orgánica del P"
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title11",
+      "art-152-bis",
+      "Artículo 152 bis."
     ]
   ],
   "legitimados": [
@@ -14063,6 +14261,18 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title8",
       "art-209",
       "Artículo 209."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title5",
+      "art-109-bis",
+      "Artículo 109 bis."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title53",
+      "art-955",
+      "Artículo 955."
     ]
   ],
   "lectura": [
@@ -15771,6 +15981,36 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title6",
       "art-36",
       "Artículo 36. Subasta presencial."
+    ],
+    [
+      "BOE-A-2010-17861",
+      "title4",
+      "art-35",
+      "Artículo 35. Actas de las reuniones."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title20",
+      "art-327",
+      "Artículo 327."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title23",
+      "art-569",
+      "Artículo 569."
+    ],
+    [
+      "BOE-A-2025-7097",
+      "title2",
+      "art-13",
+      "Artículo 13. Actas."
+    ],
+    [
+      "BOE-A-2024-519",
+      "title1",
+      "art-7",
+      "Artículo 7. Régimen interno de funcionamiento."
     ]
   ],
   "legitimidad": [
@@ -15947,6 +16187,18 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title2",
       "art-4",
       "Artículo 4."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title20",
+      "art-391",
+      "Artículo 391."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title23",
+      "art-579-bis",
+      "Artículo 579 bis. Utilización de la información obtenid"
     ]
   ],
   "legitimacion": [
@@ -17307,6 +17559,18 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title14",
       "art-89",
       "Artículo 89. Organizaciones sindicales representativas."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title5",
+      "art-109-bis",
+      "Artículo 109 bis."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title46",
+      "art-803-ter-l",
+      "Artículo 803 ter l. Demanda de solicitud de decomiso au"
     ]
   ],
   "legitima": [
@@ -17999,6 +18263,84 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "articulo-primero",
       "Artículo primero."
+    ],
+    [
+      "BOE-A-2011-4038",
+      "title1",
+      "art-11",
+      "Artículo 11. Requisitos para componentes y subconjuntos"
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title33",
+      "art-473",
+      "Artículo 473."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title33",
+      "art-480",
+      "Artículo 480."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title33",
+      "art-539",
+      "Artículo 539."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title4",
+      "art-52",
+      "Artículo 52."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title4",
+      "art-74",
+      "Artículo 74."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title8",
+      "art-176",
+      "Artículo 176."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title18",
+      "art-282",
+      "Artículo 282."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title18",
+      "art-290",
+      "Artículo 290."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title20",
+      "art-379",
+      "Artículo 379."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title21",
+      "art-487",
+      "Artículo 487."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title24",
+      "art-588-sexies-a",
+      "Artículo 588 sexies a. Necesidad de motivación individu"
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title30",
+      "art-661",
+      "Artículo 661."
     ]
   ],
   "lealtad": [
@@ -19607,6 +19949,36 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title3",
       "art-134",
       "Artículo 134. Elaboración y formulación."
+    ],
+    [
+      "BOE-A-1994-10830",
+      "title3",
+      "art-65-bis",
+      "Artículo 65 bis."
+    ],
+    [
+      "BOE-A-1994-10830",
+      "title3",
+      "art-71",
+      "Artículo 71."
+    ],
+    [
+      "BOE-A-1994-10830",
+      "title4",
+      "art-104",
+      "Artículo 104."
+    ],
+    [
+      "BOE-A-1994-10830",
+      "title4",
+      "art-119",
+      "Artículo 119."
+    ],
+    [
+      "BOE-A-1994-10830",
+      "title4",
+      "art-136",
+      "Artículo 136."
     ]
   ],
   "legislador": [
@@ -20367,6 +20739,156 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "art-3",
       "Artículo 3. Requisitos de las setas comercializadas."
+    ],
+    [
+      "BOE-A-2011-4817",
+      "title2",
+      "art-6",
+      "Artículo 6. Sospecha y confirmación de la enfermedad."
+    ],
+    [
+      "BOE-A-1964-7544",
+      "title1",
+      "articulo-segundo-definiciones",
+      "Artículo segundo. Definiciones."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title4",
+      "art-57",
+      "Artículo 57."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title8",
+      "art-132",
+      "Artículo 132."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title9",
+      "art-142-bis",
+      "Artículo 142 bis."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title11",
+      "art-147",
+      "Artículo 147."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title11",
+      "art-148",
+      "Artículo 148."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title11",
+      "art-152",
+      "Artículo 152."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title11",
+      "art-152-bis",
+      "Artículo 152 bis."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title11",
+      "art-155",
+      "Artículo 155."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title14",
+      "art-169",
+      "Artículo 169."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title17",
+      "art-180",
+      "Artículo 180."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title17",
+      "art-181",
+      "Artículo 181."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title26",
+      "art-318-bis",
+      "Artículo 318 bis."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title27",
+      "art-326",
+      "Artículo 326."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title27",
+      "art-326-bis",
+      "Artículo 326 bis."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title28",
+      "art-340-bis",
+      "Artículo 340 bis."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title29",
+      "art-345",
+      "Artículo 345."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title29",
+      "art-382-bis",
+      "Artículo 382 bis."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title33",
+      "art-486",
+      "Artículo 486."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title34",
+      "art-551",
+      "Artículo 551."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title34",
+      "art-557",
+      "Artículo 557."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title34",
+      "art-573-bis",
+      "Artículo 573 bis."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title36",
+      "art-605",
+      "Artículo 605."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title36",
+      "art-607",
+      "Artículo 607."
     ]
   ],
   "lesividad": [
@@ -21205,6 +21727,36 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title9",
       "art-32",
       "Artículo 32. Financiación."
+    ],
+    [
+      "BOE-A-2026-7442",
+      "title9",
+      "art-48",
+      "Artículo 48. Premios establecidos por fundaciones y leg"
+    ],
+    [
+      "BOE-A-2026-7442",
+      "title11",
+      "art-51",
+      "Artículo 51. Fondos de la Real Academia."
+    ],
+    [
+      "BOE-A-2008-591",
+      "title6",
+      "art-37",
+      "Artículo 37. Financiación."
+    ],
+    [
+      "BOE-A-2001-16975",
+      "title1",
+      "art-15",
+      "Artículo 15. Recursos económicos y patrimonio."
+    ],
+    [
+      "BOE-A-2010-14304",
+      "title1",
+      "art-6",
+      "Artículo 6. Medios y régimen económico, presupuestario "
     ]
   ],
   "lesivas": [
@@ -22945,6 +23497,138 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title3",
       "art-103",
       "Artículo 103. Enmiendas."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title33",
+      "art-472",
+      "Artículo 472."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title33",
+      "art-493",
+      "Artículo 493."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title33",
+      "art-494",
+      "Artículo 494."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title33",
+      "art-495",
+      "Artículo 495."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title33",
+      "art-496",
+      "Artículo 496."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title33",
+      "art-497",
+      "Artículo 497."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title33",
+      "art-498",
+      "Artículo 498."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title33",
+      "art-499",
+      "Artículo 499."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title33",
+      "art-500",
+      "Artículo 500."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title33",
+      "art-501",
+      "Artículo 501."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title33",
+      "art-502",
+      "Artículo 502."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title52",
+      "art-888",
+      "Artículo 888."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title52",
+      "art-905",
+      "Artículo 905."
+    ],
+    [
+      "BOE-A-1994-10830",
+      "title1",
+      "art-12",
+      "Artículo 12."
+    ],
+    [
+      "BOE-A-1994-10830",
+      "title1",
+      "art-19",
+      "Artículo 19."
+    ],
+    [
+      "BOE-A-1994-10830",
+      "title2",
+      "art-32",
+      "Artículo 32."
+    ],
+    [
+      "BOE-A-1994-10830",
+      "title3",
+      "art-56",
+      "Artículo 56."
+    ],
+    [
+      "BOE-A-1994-10830",
+      "title3",
+      "art-56-bis-5",
+      "Artículo 56 bis 5."
+    ],
+    [
+      "BOE-A-1994-10830",
+      "title3",
+      "art-56-quater-2",
+      "Artículo 56 quater 2."
+    ],
+    [
+      "BOE-A-1994-10830",
+      "title4",
+      "art-128",
+      "Artículo 128."
+    ],
+    [
+      "BOE-A-1994-10830",
+      "title4",
+      "art-130",
+      "Artículo 130."
+    ],
+    [
+      "BOE-A-1994-10830",
+      "title4",
+      "art-143",
+      "Artículo 143."
     ]
   ],
   "legislatura": [
@@ -23145,6 +23829,54 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title3",
       "art-19",
       "Artículo 19."
+    ],
+    [
+      "BOE-A-1994-10830",
+      "title1",
+      "art-1",
+      "Artículo 1."
+    ],
+    [
+      "BOE-A-1994-10830",
+      "title1",
+      "art-18",
+      "Artículo 18."
+    ],
+    [
+      "BOE-A-1994-10830",
+      "title2",
+      "art-27",
+      "Artículo 27."
+    ],
+    [
+      "BOE-A-1994-10830",
+      "title2",
+      "art-31",
+      "Artículo 31."
+    ],
+    [
+      "BOE-A-1994-10830",
+      "title3",
+      "art-49",
+      "Artículo 49."
+    ],
+    [
+      "BOE-A-1994-10830",
+      "title3",
+      "art-50",
+      "Artículo 50."
+    ],
+    [
+      "BOE-A-1994-10830",
+      "title3",
+      "art-52",
+      "Artículo 52."
+    ],
+    [
+      "BOE-A-1994-10830",
+      "title3",
+      "art-64-bis",
+      "Artículo 64 bis."
     ]
   ],
   "legitimos": [
@@ -23945,6 +24677,18 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title7",
       "art-152",
       "Artículo 152."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title17",
+      "art-191",
+      "Artículo 191."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title5",
+      "art-104",
+      "Artículo 104."
     ]
   ],
   "levantan": [
@@ -24153,6 +24897,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title5",
       "art-22",
       "Artículo 22. Autoridad notificante."
+    ],
+    [
+      "BOE-A-2007-21492",
+      "title2",
+      "art-5",
+      "Artículo 5. Requisitos de las empresas de inserción."
     ]
   ],
   "leve": [
@@ -25717,6 +26467,36 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title6",
       "art-38",
       "Artículo 38. Actividades de vigilancia del mercado."
+    ],
+    [
+      "BOE-A-2020-5899",
+      "title1",
+      "articulo-cuarto-modificacion-del-real-decreto-1363-2018-de-2",
+      "Artículo cuarto. Modificación del Real Decreto 1363/201"
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title29",
+      "art-346",
+      "Artículo 346."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title20",
+      "art-354",
+      "Artículo 354."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title35",
+      "art-773",
+      "Artículo 773."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title36",
+      "art-778",
+      "Artículo 778."
     ]
   ],
   "legalizados": [
@@ -26547,6 +27327,30 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "art-23",
       "Artículo 23. Comprobación y control."
+    ],
+    [
+      "BOE-A-2009-18004",
+      "title5",
+      "art-49",
+      "Artículo 49. Presunciones de exoneración."
+    ],
+    [
+      "BOE-A-2009-18004",
+      "title8",
+      "art-75",
+      "Artículo 75. Presunciones de exoneración."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title30",
+      "art-400-bis",
+      "Artículo 400 bis."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title53",
+      "art-954",
+      "Artículo 954."
     ]
   ],
   "leyendas": [
@@ -27335,6 +28139,24 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title4",
       "art-16",
       "Artículo 16. Marcado CE."
+    ],
+    [
+      "BOE-A-2012-14696",
+      "title3",
+      "art-8",
+      "Artículo 8. Medios de expedición de las facturas."
+    ],
+    [
+      "BOE-A-2012-14696",
+      "title3",
+      "art-20",
+      "Artículo 20. Formas de conservación de las facturas y o"
+    ],
+    [
+      "BOE-A-2012-14696",
+      "title3",
+      "art-21",
+      "Artículo 21. Conservación de las facturas y otros docum"
     ]
   ],
   "lectora": [
@@ -27563,6 +28385,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title6",
       "art-357",
       "Artículo 357."
+    ],
+    [
+      "BOE-A-2011-4817",
+      "title2",
+      "art-6",
+      "Artículo 6. Sospecha y confirmación de la enfermedad."
     ]
   ],
   "letrada": [
@@ -28593,6 +29421,18 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "art-5",
       "Artículo 5. Solicitudes con una o varias propuestas de "
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title21",
+      "art-520",
+      "Artículo 520."
+    ],
+    [
+      "BOE-A-2026-5713",
+      "title2",
+      "art-6",
+      "Artículo 6. Cuantías adicionales."
     ]
   ],
   "lesa": [
@@ -28625,6 +29465,36 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title5",
       "art-56",
       "Artículo 56. Responsabilidades penales graves en relaci"
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title8",
+      "art-131",
+      "Artículo 131."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title8",
+      "art-133",
+      "Artículo 133."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title32",
+      "art-451",
+      "Artículo 451."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title33",
+      "art-510",
+      "Artículo 510."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title36",
+      "art-607-bis",
+      "Artículo 607 bis."
     ]
   ],
   "letrado": [
@@ -30635,6 +31505,24 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title15",
       "art-236",
       "Artículo 236. Revisión y error judicial, competencia y "
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title15",
+      "art-258-bis",
+      "Artículo 258 bis. Celebración de actos procesales media"
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title38",
+      "art-786",
+      "Artículo 786."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title53",
+      "art-954",
+      "Artículo 954."
     ]
   ],
   "leera": [
@@ -30673,6 +31561,48 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title3",
       "art-101",
       "Artículo 101. Forma de despachar."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title20",
+      "art-396",
+      "Artículo 396."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title20",
+      "art-402",
+      "Artículo 402."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title20",
+      "art-443",
+      "Artículo 443."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title32",
+      "art-743",
+      "Artículo 743."
+    ],
+    [
+      "BOE-A-1994-10830",
+      "title1",
+      "art-4-bis",
+      "Artículo 4 bis."
+    ],
+    [
+      "BOE-A-1994-10830",
+      "title1",
+      "art-6",
+      "Artículo 6."
+    ],
+    [
+      "BOE-A-1994-10830",
+      "title3",
+      "art-99",
+      "Artículo 99."
     ]
   ],
   "legitimas": [
@@ -30849,6 +31779,24 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title10",
       "art-95",
       "Artículo 95. Faltas graves."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title17",
+      "art-184",
+      "Artículo 184."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title22",
+      "art-239",
+      "Artículo 239."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title33",
+      "art-480",
+      "Artículo 480."
     ]
   ],
   "lesionen": [
@@ -30965,6 +31913,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title8",
       "art-219",
       "Artículo 219."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title33",
+      "art-510",
+      "Artículo 510."
     ]
   ],
   "legitime": [
@@ -31359,6 +32313,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title2",
       "art-7",
       "Artículo 7. La Casa de la Arquitectura."
+    ],
+    [
+      "BOE-A-2023-16650",
+      "title3",
+      "art-8",
+      "Artículo 8. Protección y promoción de la lengua de sign"
     ]
   ],
   "lectivo": [
@@ -31457,6 +32417,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-7-1985-de-2-de-abril",
       "Artículo primero. Modificación de la Ley 7/1985, de 2 d"
+    ],
+    [
+      "BOE-A-2026-7442",
+      "title8",
+      "art-42",
+      "Artículo 42. Períodos de actividad académica."
     ]
   ],
   "lesionan": [
@@ -31471,6 +32437,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title8",
       "art-219",
       "Artículo 219."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title20",
+      "art-208",
+      "Artículo 208."
     ]
   ],
   "levantadas": [
@@ -31627,6 +32599,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title5",
       "art-72",
       "Artículo 72."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title32",
+      "art-730",
+      "Artículo 730."
     ]
   ],
   "leida": [
@@ -31677,6 +32655,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title3",
       "art-97",
       "Artículo 97. Sesiones públicas."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title32",
+      "art-714",
+      "Artículo 714."
     ]
   ],
   "leido": [
@@ -31715,6 +32699,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title3",
       "art-25",
       "Artículo 25."
+    ],
+    [
+      "BOE-A-2026-7442",
+      "title4",
+      "art-9",
+      "Artículo 9. Personas Académicas Supernumerarias."
     ]
   ],
   "levantada": [
@@ -31861,6 +32851,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title5",
       "art-88",
       "Artículo 88."
+    ],
+    [
+      "BOE-A-2009-18004",
+      "title3",
+      "art-26",
+      "Artículo 26. Examen de las mercancías."
     ]
   ],
   "legatarios": [
@@ -32123,6 +33119,24 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title4",
       "art-24",
       "Artículo 24. Arrendamientos."
+    ],
+    [
+      "BOE-A-2013-13616",
+      "title5",
+      "art-54",
+      "Artículo 54. Avales para garantizar valores de renta fi"
+    ],
+    [
+      "BOE-A-2020-4666",
+      "title3",
+      "art-17",
+      "Artículo 17. Inscripción de las máquinas."
+    ],
+    [
+      "BOE-A-2020-4666",
+      "title3",
+      "art-18",
+      "Artículo 18. Requisitos mínimos para la inscripción en "
     ]
   ],
   "lectivas": [
@@ -32293,6 +33307,30 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "articulo-quinto-modificacion-de-la-instruccion-tecnica-compl",
       "Artículo quinto. Modificación de la Instrucción técnica"
+    ],
+    [
+      "BOE-A-2013-13616",
+      "title2",
+      "art-15",
+      "Artículo 15. Módulo económico de distribución de fondos"
+    ],
+    [
+      "BOE-A-2009-20765",
+      "title2",
+      "art-17",
+      "Artículo 17. Módulo económico de distribución de fondos"
+    ],
+    [
+      "BOE-A-2026-5713",
+      "title2",
+      "art-3",
+      "Artículo 3. Cuantías de las becas y ayudas al estudio d"
+    ],
+    [
+      "BOE-A-2008-20744",
+      "title2",
+      "art-17",
+      "Artículo 17. Módulo económico de distribución de fondos"
     ]
   ],
   "lechos": [
@@ -33027,6 +34065,54 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "art-5",
       "Artículo 5. Financiación del Plan."
+    ],
+    [
+      "BOE-A-2013-13616",
+      "title6",
+      "art-83",
+      "Artículo 83. Tasas en materia de telecomunicaciones."
+    ],
+    [
+      "BOE-A-2013-13616",
+      "title6",
+      "art-86",
+      "Artículo 86. Prestaciones Patrimoniales de carácter púb"
+    ],
+    [
+      "BOE-A-2013-13616",
+      "title7",
+      "art-127",
+      "Artículo 127. Fondos de Compensación Interterritorial."
+    ],
+    [
+      "BOE-A-2020-15393",
+      "title1",
+      "art-5",
+      "Artículo 5. Creación y constitución de juzgados."
+    ],
+    [
+      "BOE-A-2011-20638",
+      "title4",
+      "art-9",
+      "Artículo 9. Tasas en materia de telecomunicaciones."
+    ],
+    [
+      "BOE-A-2009-20765",
+      "title1",
+      "art-11",
+      "Artículo 11. Competencias específicas en materia de mod"
+    ],
+    [
+      "BOE-A-2009-20765",
+      "title7",
+      "art-125",
+      "Artículo 125. Fondos de Compensación Interterritorial."
+    ],
+    [
+      "BOE-A-2008-20744",
+      "title7",
+      "art-117",
+      "Artículo 117. Fondos de Compensación Interterritorial."
     ]
   ],
   "lesivos": [
@@ -33107,6 +34193,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title2",
       "articulo-dieciocho",
       "Artículo dieciocho."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title36",
+      "art-609",
+      "Artículo 609."
     ]
   ],
   "lento": [
@@ -33293,6 +34385,42 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-20-2011-de-21-de-julio",
       "Artículo único. Modificación de la Ley 20/2011, de 21 d"
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title14",
+      "art-172",
+      "Artículo 172."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title14",
+      "art-172-ter",
+      "Artículo 172 ter."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title22",
+      "art-236",
+      "Artículo 236."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title18",
+      "art-282-bis",
+      "Artículo 282 bis."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title20",
+      "art-462",
+      "Artículo 462."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title23",
+      "art-569",
+      "Artículo 569."
     ]
   ],
   "legitiman": [
@@ -33337,6 +34465,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title3",
       "art-10",
       "Artículo 10. Supuestos que legitiman el tratamiento o c"
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title24",
+      "art-588-sexies-a",
+      "Artículo 588 sexies a. Necesidad de motivación individu"
     ]
   ],
   "lesbianas": [
@@ -33753,6 +34887,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title2",
       "art-10",
       "Artículo 10. Derechos y obligaciones de los titulares d"
+    ],
+    [
+      "BOE-A-1994-10830",
+      "title3",
+      "art-89",
+      "Artículo 89."
     ]
   ],
   "leyenda": [
@@ -33833,6 +34973,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title4",
       "art-58",
       "Artículo 58. Etiquetado de los medicamentos homeopático"
+    ],
+    [
+      "BOE-A-2026-7442",
+      "title2",
+      "art-5",
+      "Artículo 5. Emblemas y distintivos."
     ]
   ],
   "ler": [
@@ -34119,6 +35265,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title7",
       "art-113",
       "Artículo 113."
+    ],
+    [
+      "BOE-A-2009-18004",
+      "title2",
+      "art-15",
+      "Artículo 15. Carta de porte emitida electrónicamente."
     ]
   ],
   "lenguajes": [
@@ -34233,6 +35385,36 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title7",
       "art-96",
       "Artículo 96. Carga de la prueba en casos de discriminac"
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title22",
+      "art-292",
+      "Artículo 292."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title29",
+      "art-343",
+      "Artículo 343."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title29",
+      "art-382",
+      "Artículo 382."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title20",
+      "art-455",
+      "Artículo 455."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title32",
+      "art-713",
+      "Artículo 713."
     ]
   ],
   "lecciones": [
@@ -34475,6 +35657,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title5",
       "art-17",
       "Artículo 17. Deducciones."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title20",
+      "art-375",
+      "Artículo 375."
     ]
   ],
   "levantando": [
@@ -34751,6 +35939,18 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title2",
       "articulo-decimo-modificacion-del-texto-refundido-de-la-ley-d",
       "Artículo décimo. Modificación del Texto Refundido de la"
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title23",
+      "art-570",
+      "Artículo 570."
+    ],
+    [
+      "BOE-A-1994-10830",
+      "title3",
+      "art-39",
+      "Artículo 39."
     ]
   ],
   "leyendo": [
@@ -34783,6 +35983,18 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title3",
       "art-118",
       "Artículo 118. Despacho."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title8",
+      "art-166",
+      "Artículo 166."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title20",
+      "art-452",
+      "Artículo 452."
     ]
   ],
   "levanto": [
@@ -34859,6 +36071,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title3",
       "art-158",
       "Artículo 158."
+    ],
+    [
+      "BOE-A-2026-7442",
+      "title2",
+      "art-5",
+      "Artículo 5. Emblemas y distintivos."
     ]
   ],
   "ley38": [
@@ -35115,6 +36333,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title9",
       "art-105",
       "Artículo 105. Definición de artistas intérpretes o ejec"
+    ],
+    [
+      "BOE-A-1994-10830",
+      "title1",
+      "art-2",
+      "Artículo 2."
     ]
   ],
   "legalizar": [
@@ -35153,6 +36377,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title3",
       "art-31",
       "Artículo 31. Modelos de documentos de control aplicable"
+    ],
+    [
+      "BOE-A-2007-19488",
+      "title3",
+      "art-14",
+      "Artículo 14. Atribuciones."
     ]
   ],
   "lejona": [
@@ -35261,6 +36491,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title9",
       "art-86",
       "Artículo 86. Permuta."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title2",
+      "art-20",
+      "Artículo 20."
     ]
   ],
   "letristas": [
@@ -35343,6 +36579,24 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title2",
       "art-6",
       "Artículo 6."
+    ],
+    [
+      "BOE-A-2020-2110",
+      "title1",
+      "art-3",
+      "Artículo 3. Clasificación de las explotaciones de ganad"
+    ],
+    [
+      "BOE-A-2020-2110",
+      "title2",
+      "art-5",
+      "Artículo 5. Condiciones sobre bioseguridad, infraestruc"
+    ],
+    [
+      "BOE-A-2020-2110",
+      "title3",
+      "art-16",
+      "Artículo 16. Obligaciones de los titulares de las explo"
     ]
   ],
   "lee": [
@@ -35423,6 +36677,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title5",
       "art-26",
       "Artículo 26. Acciones de cesación."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title33",
+      "art-510",
+      "Artículo 510."
     ]
   ],
   "lema": [
@@ -35831,6 +37091,18 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title6",
       "art-98",
       "Artículo 98."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title11",
+      "art-148",
+      "Artículo 148."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title36",
+      "art-778",
+      "Artículo 778."
     ]
   ],
   "legitimaban": [
@@ -35917,6 +37189,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title3",
       "art-25",
       "Artículo 25."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title23",
+      "art-586",
+      "Artículo 586."
     ]
   ],
   "leyo": [
@@ -36143,6 +37421,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title2",
       "art-3",
       "Artículo 3. Violación de secretos empresariales."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title33",
+      "art-473",
+      "Artículo 473."
     ]
   ],
   "leporidos": [
@@ -36445,6 +37729,30 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title2",
       "art-6",
       "Artículo 6."
+    ],
+    [
+      "BOE-A-2011-4817",
+      "title3",
+      "art-8",
+      "Artículo 8. Movimiento en relación con las explotacione"
+    ],
+    [
+      "BOE-A-2011-4817",
+      "title3",
+      "art-9",
+      "Artículo 9. Movimientos desde los centros de concentrac"
+    ],
+    [
+      "BOE-A-2011-4817",
+      "title3",
+      "art-10",
+      "Artículo 10. Especialidades en el movimiento de animale"
+    ],
+    [
+      "BOE-A-2011-4817",
+      "title3",
+      "art-11",
+      "Artículo 11. Disposiciones comunes."
     ]
   ],
   "levadizos": [
@@ -36887,6 +38195,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "art-2",
       "Artículo 2. Requisitos para la percepción de las indemn"
+    ],
+    [
+      "BOE-A-2024-13418",
+      "title1",
+      "art-2",
+      "Artículo 2. Perfil profesional de la persona especialis"
     ]
   ],
   "led": [
@@ -36895,6 +38209,66 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title6",
       "art-36",
       "Artículo 36. Actuaciones subvencionables."
+    ]
+  ],
+  "levantare": [
+    [
+      "BOE-A-1995-25444",
+      "title35",
+      "art-595",
+      "Artículo 595."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title21",
+      "art-504",
+      "Artículo 504."
+    ]
+  ],
+  "leeran": [
+    [
+      "BOE-A-1882-6036",
+      "title7",
+      "art-160",
+      "Artículo 160."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title20",
+      "art-408",
+      "Artículo 408."
+    ]
+  ],
+  "lesionadas": [
+    [
+      "BOE-A-1882-6036",
+      "title32",
+      "art-681",
+      "Artículo 681."
+    ]
+  ],
+  "levanta": [
+    [
+      "BOE-A-1994-10830",
+      "title3",
+      "art-80",
+      "Artículo 80."
+    ]
+  ],
+  "letizia": [
+    [
+      "BOE-A-2001-16975",
+      "title1",
+      "art-3",
+      "Artículo 3. Funciones."
+    ]
+  ],
+  "lectoescritura": [
+    [
+      "BOE-A-2001-16975",
+      "title1",
+      "art-9",
+      "Artículo 9. Los centros asesores."
     ]
   ]
 };

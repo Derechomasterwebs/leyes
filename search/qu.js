@@ -6411,6 +6411,24 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title3",
       "art-18",
       "Artículo 18."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title22",
+      "art-235",
+      "Artículo 235."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title22",
+      "art-248",
+      "Artículo 248."
+    ],
+    [
+      "BOE-A-2006-13555",
+      "title6",
+      "art-62",
+      "Artículo 62. Infracciones muy graves."
     ]
   ],
   "quedara": [
@@ -8395,6 +8413,18 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title3",
       "art-9",
       "Artículo 9. Obligaciones de los fabricantes."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title14",
+      "art-172",
+      "Artículo 172."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title21",
+      "art-520",
+      "Artículo 520."
     ]
   ],
   "quality": [
@@ -8495,6 +8525,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title8",
       "art-71",
       "Artículo 71. Licencias por enfermedad. Situaciones de i"
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title32",
+      "art-746",
+      "Artículo 746."
     ]
   ],
   "quinientos": [
@@ -8659,6 +8695,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title3",
       "art-48",
       "Artículo 48. Ejercicios."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title22",
+      "art-285",
+      "Artículo 285."
     ]
   ],
   "quorum": [
@@ -9027,6 +9069,36 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title3",
       "art-12",
       "Artículo 12. Elección de los representantes de los prof"
+    ],
+    [
+      "BOE-A-2010-17861",
+      "title4",
+      "art-46",
+      "Artículo 46. Quórum de constitución y de adopción de ac"
+    ],
+    [
+      "BOE-A-1994-10830",
+      "title3",
+      "art-82",
+      "Artículo 82."
+    ],
+    [
+      "BOE-A-1994-10830",
+      "title3",
+      "art-93",
+      "Artículo 93."
+    ],
+    [
+      "BOE-A-1994-10830",
+      "title9",
+      "art-185",
+      "Artículo 185."
+    ],
+    [
+      "BOE-A-2001-16975",
+      "title1",
+      "art-13",
+      "Artículo 13. La Comisión Delegada para la Investigación"
     ]
   ],
   "quejas": [
@@ -11691,6 +11763,48 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title4",
       "art-13",
       "Artículo 13. Régimen económico."
+    ],
+    [
+      "BOE-A-2013-13616",
+      "title8",
+      "art-128",
+      "Artículo 128. Bases y tipos de cotización a la Segurida"
+    ],
+    [
+      "BOE-A-2009-20765",
+      "title8",
+      "art-129",
+      "Artículo 129. Bases y tipos de cotización a la Segurida"
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title3",
+      "art-31-quinquies",
+      "Artículo 31 quinquies."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title7",
+      "art-127-quinquies",
+      "Artículo 127 quinquies."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title11",
+      "art-156-quinquies",
+      "Artículo 156 quinquies."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title19",
+      "art-197-quinquies",
+      "Artículo 197 quinquies."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title28",
+      "art-340-quinquies",
+      "Artículo 340 quinquies."
     ]
   ],
   "quimicas": [
@@ -12215,6 +12329,36 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title4",
       "art-8",
       "Artículo 8. Fases del control en la recepción del cemen"
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title34",
+      "art-566",
+      "Artículo 566."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title34",
+      "art-567",
+      "Artículo 567."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title34",
+      "art-574",
+      "Artículo 574."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title34",
+      "art-575",
+      "Artículo 575."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title20",
+      "art-356",
+      "Artículo 356."
     ]
   ],
   "quioscos": [
@@ -12773,6 +12917,144 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title2",
       "art-18",
       "Artículo 18. Implantación de un sistema de valoración d"
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title4",
+      "art-94",
+      "Artículo 94."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title4",
+      "art-95",
+      "Artículo 95."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title4",
+      "art-99",
+      "Artículo 99."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title10",
+      "art-200",
+      "Artículo 200."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title10",
+      "art-213",
+      "Artículo 213."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title11",
+      "art-216",
+      "Artículo 216."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title11",
+      "art-218",
+      "Artículo 218."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title11",
+      "art-219",
+      "Artículo 219."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title11",
+      "art-220",
+      "Artículo 220."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title11",
+      "art-221",
+      "Artículo 221."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title11",
+      "art-233",
+      "Artículo 233."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title18",
+      "art-290",
+      "Artículo 290."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title19",
+      "art-309-bis",
+      "Artículo 309 bis."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title19",
+      "art-311",
+      "Artículo 311."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title20",
+      "art-384",
+      "Artículo 384."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title52",
+      "art-862",
+      "Artículo 862."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title52",
+      "art-864",
+      "Artículo 864."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title52",
+      "art-866",
+      "Artículo 866."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title52",
+      "art-867",
+      "Artículo 867."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title52",
+      "art-868",
+      "Artículo 868."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title52",
+      "art-870",
+      "Artículo 870."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title52",
+      "art-871",
+      "Artículo 871."
+    ],
+    [
+      "BOE-A-2007-22440",
+      "title2",
+      "art-4",
+      "Artículo 4. Modificaciones de la Ley 34/2002, de 11 de "
     ]
   ],
   "quinto": [
@@ -14029,6 +14311,30 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title1",
       "articulo-unico-modificaciones-de-la-ley-organica-del-poder-j",
       "Artículo único. Modificaciones de la Ley Orgánica del P"
+    ],
+    [
+      "BOE-A-2010-17861",
+      "title4",
+      "art-25",
+      "Artículo 25. Composición, nombramiento y duración del m"
+    ],
+    [
+      "BOE-A-2010-17861",
+      "title4",
+      "art-46",
+      "Artículo 46. Quórum de constitución y de adopción de ac"
+    ],
+    [
+      "BOE-A-1994-10830",
+      "title5",
+      "art-156",
+      "Artículo 156."
+    ],
+    [
+      "BOE-A-2025-7097",
+      "title2",
+      "art-8",
+      "Artículo 8. Comisión sobre violaciones de los derechos "
     ]
   ],
   "quieran": [
@@ -14445,6 +14751,18 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title1",
       "articulo-undecimo-modificacion-del-reglamento-de-instalacion",
       "Artículo undécimo. Modificación del Reglamento de insta"
+    ],
+    [
+      "BOE-A-2020-8296",
+      "title1",
+      "art-5",
+      "Artículo 5. Plan de participación de las explotaciones "
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title32",
+      "art-698",
+      "Artículo 698."
     ]
   ],
   "quebrantos": [
@@ -15811,6 +16129,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title1",
       "art-1",
       "Artículo 1. Integración del Servicio Militar de Constru"
+    ],
+    [
+      "BOE-A-2026-2548",
+      "title1",
+      "art-2",
+      "Artículo 2. Revalorización de las pensiones y de otras "
     ]
   ],
   "quedo": [
@@ -16599,6 +16923,54 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title1",
       "articulo-undecimo-modificacion-del-reglamento-de-instalacion",
       "Artículo undécimo. Modificación del Reglamento de insta"
+    ],
+    [
+      "BOE-A-2011-4038",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2008-591",
+      "title4",
+      "art-26-bis",
+      "Artículo 26 bis. Creación de los Centros Nacionales Ins"
+    ],
+    [
+      "BOE-A-2026-5877",
+      "title1",
+      "art-6",
+      "Artículo 6. Autorización para la instalación de sistema"
+    ],
+    [
+      "BOE-A-1964-7544",
+      "title2",
+      "articulo-sexto",
+      "Artículo sexto."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title29",
+      "art-359",
+      "Artículo 359."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title34",
+      "art-574",
+      "Artículo 574."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title20",
+      "art-363",
+      "Artículo 363."
+    ],
+    [
+      "BOE-A-2006-13555",
+      "title1",
+      "art-3",
+      "Artículo 3. Concepto de semillas, plantas de vivero y v"
     ]
   ],
   "quesos": [
@@ -17123,6 +17495,84 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title3",
       "art-20",
       "Artículo 20. Características de los contratos bilateral"
+    ],
+    [
+      "BOE-A-2013-13616",
+      "title7",
+      "art-123",
+      "Artículo 123. Retenciones a practicar a las Entidades l"
+    ],
+    [
+      "BOE-A-2009-20765",
+      "title7",
+      "art-117",
+      "Artículo 117. Retenciones a practicar a las Entidades l"
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title4",
+      "art-80",
+      "Artículo 80."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title4",
+      "art-90",
+      "Artículo 90."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title4",
+      "art-92",
+      "Artículo 92."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title36",
+      "art-610",
+      "Artículo 610."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title7",
+      "art-141",
+      "Artículo 141."
+    ],
+    [
+      "BOE-A-1994-10830",
+      "title3",
+      "art-92",
+      "Artículo 92."
+    ],
+    [
+      "BOE-A-1994-10830",
+      "title4",
+      "art-116",
+      "Artículo 116."
+    ],
+    [
+      "BOE-A-1994-10830",
+      "title4",
+      "art-126-bis",
+      "Artículo 126 bis."
+    ],
+    [
+      "BOE-A-1994-10830",
+      "title6",
+      "art-172",
+      "Artículo 172."
+    ],
+    [
+      "BOE-A-1994-10830",
+      "title7",
+      "art-175",
+      "Artículo 175."
+    ],
+    [
+      "BOE-A-2008-20744",
+      "title7",
+      "art-110",
+      "Artículo 110. Retenciones a practicar a las Entidades l"
     ]
   ],
   "quaterdecies": [
@@ -17571,6 +18021,24 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title2",
       "art-10",
       "Artículo 10. Indicación de la razón social mediante un "
+    ],
+    [
+      "BOE-A-2020-5899",
+      "title1",
+      "articulo-cuarto-modificacion-del-real-decreto-1363-2018-de-2",
+      "Artículo cuarto. Modificación del Real Decreto 1363/201"
+    ],
+    [
+      "BOE-A-2020-2110",
+      "title2",
+      "art-5",
+      "Artículo 5. Condiciones sobre bioseguridad, infraestruc"
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title48",
+      "art-816",
+      "Artículo 816."
     ]
   ],
   "quisiera": [
@@ -17845,6 +18313,228 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title1",
       "articulo-unico-modificaciones-de-la-ley-organica-del-poder-j",
       "Artículo único. Modificaciones de la Ley Orgánica del P"
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title4",
+      "art-80",
+      "Artículo 80."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title8",
+      "art-132",
+      "Artículo 132."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title17",
+      "art-191",
+      "Artículo 191."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title20",
+      "art-215",
+      "Artículo 215."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title24",
+      "art-305",
+      "Artículo 305."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title24",
+      "art-307",
+      "Artículo 307."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title24",
+      "art-307-ter",
+      "Artículo 307 ter."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title24",
+      "art-308",
+      "Artículo 308."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title5",
+      "art-102",
+      "Artículo 102."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title5",
+      "art-105",
+      "Artículo 105."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title5",
+      "art-112",
+      "Artículo 112."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title6",
+      "art-118",
+      "Artículo 118."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title6",
+      "art-119",
+      "Artículo 119."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title7",
+      "art-142",
+      "Artículo 142."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title9",
+      "art-188",
+      "Artículo 188."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title11",
+      "art-220",
+      "Artículo 220."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title16",
+      "art-264",
+      "Artículo 264."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title17",
+      "art-271",
+      "Artículo 271."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title17",
+      "art-272",
+      "Artículo 272."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title17",
+      "art-274",
+      "Artículo 274."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title17",
+      "art-275",
+      "Artículo 275."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title17",
+      "art-276",
+      "Artículo 276."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title17",
+      "art-277",
+      "Artículo 277."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title17",
+      "art-278",
+      "Artículo 278."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title19",
+      "art-309-bis",
+      "Artículo 309 bis."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title19",
+      "art-312",
+      "Artículo 312."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title19",
+      "art-313",
+      "Artículo 313."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title20",
+      "art-421",
+      "Artículo 421."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title34",
+      "art-761",
+      "Artículo 761."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title35",
+      "art-771",
+      "Artículo 771."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title47",
+      "art-804",
+      "Artículo 804."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title47",
+      "art-805",
+      "Artículo 805."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title47",
+      "art-808",
+      "Artículo 808."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title47",
+      "art-809",
+      "Artículo 809."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title47",
+      "art-811",
+      "Artículo 811."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title54",
+      "art-967",
+      "Artículo 967."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title54",
+      "art-969",
+      "Artículo 969."
     ]
   ],
   "quebrantamiento": [
@@ -18033,6 +18723,90 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title6",
       "art-197",
       "Artículo 197."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title4",
+      "art-83",
+      "Artículo 83."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title5",
+      "art-100",
+      "Artículo 100."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title8",
+      "art-134",
+      "Artículo 134."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title3",
+      "art-14",
+      "Artículo 14."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title39",
+      "art-790",
+      "Artículo 790."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title39",
+      "art-792",
+      "Artículo 792."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title51",
+      "art-846-bis-3",
+      "Artículo 846 bis c)"
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title52",
+      "art-847",
+      "Artículo 847."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title52",
+      "art-850",
+      "Artículo 850."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title52",
+      "art-855",
+      "Artículo 855."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title52",
+      "art-861",
+      "Artículo 861."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title52",
+      "art-874",
+      "Artículo 874."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title52",
+      "art-901-bis",
+      "Artículo 901 bis a)"
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title52",
+      "art-901-bis-2",
+      "Artículo 901 bis b)"
     ]
   ],
   "quebrantado": [
@@ -18053,6 +18827,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title1",
       "art-1",
       "Artículo 1."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title3",
+      "art-14",
+      "Artículo 14."
     ]
   ],
   "quebrantarse": [
@@ -18099,6 +18879,66 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title1",
       "articulo-unico-modificaciones-de-la-ley-organica-del-poder-j",
       "Artículo único. Modificaciones de la Ley Orgánica del P"
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title8",
+      "art-132",
+      "Artículo 132."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title17",
+      "art-272",
+      "Artículo 272."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title17",
+      "art-277",
+      "Artículo 277."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title17",
+      "art-278",
+      "Artículo 278."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title47",
+      "art-804",
+      "Artículo 804."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title47",
+      "art-807",
+      "Artículo 807."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title47",
+      "art-808",
+      "Artículo 808."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title47",
+      "art-811",
+      "Artículo 811."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title47",
+      "art-812",
+      "Artículo 812."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title47",
+      "art-814",
+      "Artículo 814."
     ]
   ],
   "quedaren": [
@@ -18659,6 +19499,36 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title1",
       "articulo-undecimo-modificacion-del-reglamento-de-instalacion",
       "Artículo undécimo. Modificación del Reglamento de insta"
+    ],
+    [
+      "BOE-A-1964-7544",
+      "title14",
+      "articulo-ochenta-y-seis-infracciones",
+      "Artículo ochenta y seis. Infracciones."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title17",
+      "art-180",
+      "Artículo 180."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title17",
+      "art-181",
+      "Artículo 181."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title34",
+      "art-567",
+      "Artículo 567."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title20",
+      "art-356",
+      "Artículo 356."
     ]
   ],
   "quimico": [
@@ -19117,6 +19987,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title3",
       "art-111",
       "Artículo 111."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title20",
+      "art-356",
+      "Artículo 356."
     ]
   ],
   "quiebra": [
@@ -19551,6 +20427,48 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title1",
       "art-10",
       "Artículo 10. Sanciones."
+    ],
+    [
+      "BOE-A-2013-13616",
+      "title7",
+      "art-104",
+      "Artículo 104. Participación de los municipios en los tr"
+    ],
+    [
+      "BOE-A-2009-20765",
+      "title7",
+      "art-98",
+      "Artículo 98. Participación de los municipios en los tri"
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title22",
+      "art-264-quater",
+      "Artículo 264 quater."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title23",
+      "art-304-bis",
+      "Artículo 304 bis"
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title29",
+      "art-366",
+      "Artículo 366."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title34",
+      "art-576",
+      "Artículo 576."
+    ],
+    [
+      "BOE-A-2008-20744",
+      "title7",
+      "art-91",
+      "Artículo 91. Participación de los municipios en los tri"
     ]
   ],
   "quincena": [
@@ -19649,6 +20567,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title5",
       "art-214",
       "Artículo 214."
+    ],
+    [
+      "BOE-A-2026-7442",
+      "title8",
+      "art-43",
+      "Artículo 43. Comienzo y final de la actividad académica"
     ]
   ],
   "quirurgicos": [
@@ -20085,6 +21009,24 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title29",
       "art-1447",
       "Artículo 1447."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title8",
+      "art-171",
+      "Artículo 171."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title20",
+      "art-400",
+      "Artículo 400."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title23",
+      "art-585",
+      "Artículo 585."
     ]
   ],
   "querido": [
@@ -20327,6 +21269,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title1",
       "articulo-decimoquinto-modificacion-de-la-ley-1-2000-de-7-de-",
       "Artículo decimoquinto. Modificación de la Ley 1/2000, d"
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title33",
+      "art-499",
+      "Artículo 499."
     ]
   ],
   "quirofanos": [
@@ -20517,6 +21465,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title2",
       "art-13",
       "Artículo 13. Resolución y notificación."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title21",
+      "art-526",
+      "Artículo 526."
     ]
   ],
   "quirurgico": [
@@ -20585,6 +21539,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title3",
       "art-6",
       "Artículo 6. Tecnologías objeto de la evaluación."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title11",
+      "art-147",
+      "Artículo 147."
     ]
   ],
   "quedaria": [
@@ -20713,6 +21673,18 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title3",
       "art-18",
       "Artículo 18. Presentación de candidaturas para la elecc"
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title20",
+      "art-448",
+      "Artículo 448."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title25",
+      "art-598",
+      "Artículo 598."
     ]
   ],
   "querellante": [
@@ -20721,6 +21693,180 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title1",
       "articulo-segundo-modificacion-de-la-ley-de-enjuiciamiento-cr",
       "Artículo segundo. Modificación de la Ley de Enjuiciamie"
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title12",
+      "art-240",
+      "Artículo 240."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title17",
+      "art-274",
+      "Artículo 274."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title17",
+      "art-275",
+      "Artículo 275."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title17",
+      "art-276",
+      "Artículo 276."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title17",
+      "art-277",
+      "Artículo 277."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title17",
+      "art-278",
+      "Artículo 278."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title17",
+      "art-280",
+      "Artículo 280."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title19",
+      "art-317",
+      "Artículo 317."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title20",
+      "art-385",
+      "Artículo 385."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title20",
+      "art-448",
+      "Artículo 448."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title20",
+      "art-468",
+      "Artículo 468."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title20",
+      "art-471",
+      "Artículo 471."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title20",
+      "art-476",
+      "Artículo 476."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title21",
+      "art-501",
+      "Artículo 501."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title28",
+      "art-623",
+      "Artículo 623."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title28",
+      "art-627",
+      "Artículo 627."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title28",
+      "art-629",
+      "Artículo 629."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title28",
+      "art-638",
+      "Artículo 638."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title28",
+      "art-642",
+      "Artículo 642."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title28",
+      "art-644",
+      "Artículo 644."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title28",
+      "art-645",
+      "Artículo 645."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title32",
+      "art-689",
+      "Artículo 689."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title47",
+      "art-804",
+      "Artículo 804."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title47",
+      "art-808",
+      "Artículo 808."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title47",
+      "art-810",
+      "Artículo 810."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title47",
+      "art-812",
+      "Artículo 812."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title54",
+      "art-964",
+      "Artículo 964."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title54",
+      "art-966",
+      "Artículo 966."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title54",
+      "art-969",
+      "Artículo 969."
     ]
   ],
   "quinquenales": [
@@ -20881,6 +22027,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title7",
       "art-118",
       "Artículo 118. Participación de las Comunidades Autónoma"
+    ],
+    [
+      "BOE-A-2009-20765",
+      "title6",
+      "art-89",
+      "Artículo 89. Tasas de la Propiedad Industrial: Diseño I"
     ]
   ],
   "quedasen": [
@@ -21075,6 +22227,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title1",
       "articulo-quinto-modificacion-del-reglamento-electrotecnico-p",
       "Artículo quinto. Modificación del Reglamento electrotéc"
+    ],
+    [
+      "BOE-A-2020-2110",
+      "title2",
+      "art-5",
+      "Artículo 5. Condiciones sobre bioseguridad, infraestruc"
     ]
   ],
   "quincenales": [
@@ -21277,6 +22435,30 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title3",
       "art-17",
       "Artículo 17. Indemnización por sacrificio."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title11",
+      "art-153",
+      "Artículo 153."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title14",
+      "art-171",
+      "Artículo 171."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title14",
+      "art-172",
+      "Artículo 172."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title15",
+      "art-173",
+      "Artículo 173."
     ]
   ],
   "quebrantaren": [
@@ -21285,6 +22467,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title5",
       "art-40",
       "Artículo 40. Quebrantamiento de condena."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title32",
+      "art-468",
+      "Artículo 468."
     ]
   ],
   "quedados": [
@@ -21459,6 +22647,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title4",
       "art-56",
       "Artículo 56. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title5",
+      "art-108",
+      "Artículo 108."
     ]
   ],
   "quemados": [
@@ -21635,6 +22829,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title4",
       "art-58",
       "Artículo 58. Efectos de la expulsión y devolución."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title5",
+      "art-100",
+      "Artículo 100."
     ]
   ],
   "quier": [
@@ -21669,6 +22869,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title29",
+      "art-355",
+      "Artículo 355."
     ]
   ],
   "quemas": [
@@ -21697,6 +22903,18 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title5",
       "art-57",
       "Artículo 57. Tasas y tributos parafiscales."
+    ],
+    [
+      "BOE-A-2009-20765",
+      "title6",
+      "art-87",
+      "Artículo 87. Tasas de la Propiedad Industrial: Marcas."
+    ],
+    [
+      "BOE-A-2009-20765",
+      "title6",
+      "art-89",
+      "Artículo 89. Tasas de la Propiedad Industrial: Diseño I"
     ]
   ],
   "quemandose": [
@@ -21761,6 +22979,152 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ]
+  ],
+  "queridos": [
+    [
+      "BOE-A-2009-18004",
+      "title5",
+      "art-62",
+      "Artículo 62. Pérdida del beneficio de limitación."
+    ],
+    [
+      "BOE-A-2009-18004",
+      "title9",
+      "art-79",
+      "Artículo 79. Plazos generales."
+    ]
+  ],
+  "querellada": [
+    [
+      "BOE-A-1995-25444",
+      "title8",
+      "art-132",
+      "Artículo 132."
+    ]
+  ],
+  "quintuple": [
+    [
+      "BOE-A-1995-25444",
+      "title11",
+      "art-156-bis",
+      "Artículo 156 bis."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title16",
+      "art-177-bis",
+      "Artículo 177 bis."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title17",
+      "art-189-ter",
+      "Artículo 189 ter."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title22",
+      "art-251-bis",
+      "Artículo 251 bis."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title22",
+      "art-288",
+      "Artículo 288."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title26",
+      "art-318-bis",
+      "Artículo 318 bis."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title29",
+      "art-369-bis",
+      "Artículo 369 bis."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title31",
+      "art-427-bis",
+      "Artículo 427 bis."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title31",
+      "art-435",
+      "Artículo 435."
+    ]
+  ],
+  "quebraren": [
+    [
+      "BOE-A-1995-25444",
+      "title22",
+      "art-262",
+      "Artículo 262."
+    ]
+  ],
+  "querellarse": [
+    [
+      "BOE-A-1882-6036",
+      "title17",
+      "art-270",
+      "Artículo 270."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title17",
+      "art-273",
+      "Artículo 273."
+    ]
+  ],
+  "querellados": [
+    [
+      "BOE-A-1882-6036",
+      "title17",
+      "art-272",
+      "Artículo 272."
+    ]
+  ],
+  "querellantes": [
+    [
+      "BOE-A-1882-6036",
+      "title20",
+      "art-471",
+      "Artículo 471."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title32",
+      "art-689",
+      "Artículo 689."
+    ]
+  ],
+  "quedandose": [
+    [
+      "BOE-A-1882-6036",
+      "title22",
+      "art-543",
+      "Artículo 543."
+    ]
+  ],
+  "quisiese": [
+    [
+      "BOE-A-1882-6036",
+      "title23",
+      "art-569",
+      "Artículo 569."
+    ]
+  ],
+  "querelle": [
+    [
+      "BOE-A-1882-6036",
+      "title47",
+      "art-811",
+      "Artículo 811."
     ]
   ]
 };

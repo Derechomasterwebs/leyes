@@ -325,6 +325,30 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title4",
       "art-62",
       "Artículo 62."
+    ],
+    [
+      "BOE-A-2026-5877",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2026-5877",
+      "title1",
+      "art-4",
+      "Artículo 4. Protección general."
+    ],
+    [
+      "BOE-A-2026-5877",
+      "title1",
+      "art-5",
+      "Artículo 5. Regulación del fondeo de buques y embarcaci"
+    ],
+    [
+      "BOE-A-2026-5877",
+      "title1",
+      "art-6",
+      "Artículo 6. Autorización para la instalación de sistema"
     ]
   ],
   "fondeados": [
@@ -2059,6 +2083,24 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title2",
       "art-16-quater",
       "Artículo 16 quater. Procedimiento para formalizar las c"
+    ],
+    [
+      "BOE-A-2009-18004",
+      "title2",
+      "art-16",
+      "Artículo 16. Formalización de los contratos de transpor"
+    ],
+    [
+      "BOE-A-2010-17861",
+      "title3",
+      "art-21",
+      "Artículo 21. Encomiendas a las Comunidades Autónomas."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title54",
+      "art-976",
+      "Artículo 976."
     ]
   ],
   "formulara": [
@@ -24469,6 +24511,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title1",
       "art-5",
       "Artículo 5. Información sobre el servicio de atención a"
+    ],
+    [
+      "BOE-A-2026-5714",
+      "title1",
+      "art-2",
+      "Artículo 2. Documentación a aportar para obtener el rec"
     ]
   ],
   "formando": [
@@ -24981,6 +25029,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title4",
       "art-7",
       "Artículo 7. Consideraciones generales y organización de"
+    ],
+    [
+      "BOE-A-1994-10830",
+      "title2",
+      "art-27",
+      "Artículo 27."
     ]
   ],
   "folletos": [
@@ -25139,6 +25193,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title1",
       "art-8",
       "Artículo 8. Gastos subvencionables."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title22",
+      "art-282-bis",
+      "Artículo 282 bis."
     ]
   ],
   "formados": [
@@ -25387,6 +25447,18 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title2",
       "art-6",
       "Artículo 6. Puesta en servicio y utilización."
+    ],
+    [
+      "BOE-A-2008-591",
+      "title4",
+      "art-26",
+      "Artículo 26. Organización de la actividad investigadora"
+    ],
+    [
+      "BOE-A-2023-16650",
+      "title4",
+      "art-20",
+      "Artículo 20. Acceso a los bienes y servicios a disposic"
     ]
   ],
   "foro": [
@@ -25929,6 +26001,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title2",
       "art-7",
       "Artículo 7. La Casa de la Arquitectura."
+    ],
+    [
+      "BOE-A-2001-16975",
+      "title1",
+      "art-5",
+      "Artículo 5. El Consejo Rector."
     ]
   ],
   "fomentaran": [
@@ -29327,6 +29405,42 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title1",
       "art-8",
       "Artículo 8. Comisión Permanente."
+    ],
+    [
+      "BOE-A-2020-4666",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2020-4666",
+      "title2",
+      "art-9",
+      "Artículo 9. Codificación de las máquinas agrícolas."
+    ],
+    [
+      "BOE-A-2020-4666",
+      "title3",
+      "art-16",
+      "Artículo 16. Máquinas de inscripción obligatoria."
+    ],
+    [
+      "BOE-A-2020-4666",
+      "title3",
+      "art-17",
+      "Artículo 17. Inscripción de las máquinas."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title29",
+      "art-355",
+      "Artículo 355."
+    ],
+    [
+      "BOE-A-2012-14696",
+      "title3",
+      "art-16",
+      "Artículo 16. Particularidades de la obligación de docum"
     ]
   ],
   "formaran": [
@@ -31661,6 +31775,24 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title2",
       "art-7",
       "Artículo 7. La Casa de la Arquitectura."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title33",
+      "art-510",
+      "Artículo 510."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title33",
+      "art-515",
+      "Artículo 515."
+    ],
+    [
+      "BOE-A-2007-21492",
+      "title5",
+      "art-16",
+      "Artículo 16. Promoción de las empresas de inserción."
     ]
   ],
   "for": [
@@ -32379,6 +32511,66 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title1",
       "art-3-bis",
       "Artículo 3 bis. Reserva de posibilidades de pesca."
+    ],
+    [
+      "BOE-A-2026-7442",
+      "title7",
+      "art-37",
+      "Artículo 37. Junta Directiva."
+    ],
+    [
+      "BOE-A-1964-7544",
+      "title2",
+      "articulo-octavo",
+      "Artículo octavo."
+    ],
+    [
+      "BOE-A-1964-7544",
+      "title2",
+      "articulo-trece",
+      "Artículo trece."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title34",
+      "art-570-bis",
+      "Artículo 570 bis"
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title4",
+      "art-64",
+      "Artículo 64."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title52",
+      "art-883",
+      "Artículo 883."
+    ],
+    [
+      "BOE-A-1990-30735",
+      "title1",
+      "art-5",
+      "Artículo 5. Junta Consultiva de Régimen Fiscal de las C"
+    ],
+    [
+      "BOE-A-1994-10830",
+      "title1",
+      "art-5",
+      "Artículo 5."
+    ],
+    [
+      "BOE-A-1994-10830",
+      "title3",
+      "art-53",
+      "Artículo 53."
+    ],
+    [
+      "BOE-A-2024-13418",
+      "title1",
+      "art-5",
+      "Artículo 5. Órganos asesores."
     ]
   ],
   "formule": [
@@ -35825,6 +36017,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title9",
       "art-57",
       "Artículo 57. Beneficiarios."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title16",
+      "art-268",
+      "Artículo 268."
     ]
   ],
   "formalice": [
@@ -36343,6 +36541,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title1",
       "art-5",
       "Artículo 5. Información sobre el servicio de atención a"
+    ],
+    [
+      "BOE-A-2007-22440",
+      "title2",
+      "art-4",
+      "Artículo 4. Modificaciones de la Ley 34/2002, de 11 de "
     ]
   ],
   "formalizarse": [
@@ -36939,6 +37143,48 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title1",
       "art-1",
       "Artículo 1. Sujetos obligados, plazo y alcance de la ob"
+    ],
+    [
+      "BOE-A-2009-18004",
+      "title2",
+      "art-10-bis",
+      "Artículo 10 bis. Carta de porte en los contratos celebr"
+    ],
+    [
+      "BOE-A-2013-13616",
+      "title3",
+      "art-21",
+      "Artículo 21. Oferta de empleo público u otro instrument"
+    ],
+    [
+      "BOE-A-2009-20765",
+      "title3",
+      "art-38",
+      "Artículo 38. Contratación de personal laboral con cargo"
+    ],
+    [
+      "BOE-A-1994-10830",
+      "title4",
+      "art-107",
+      "Artículo 107."
+    ],
+    [
+      "BOE-A-1994-10830",
+      "title4",
+      "art-143",
+      "Artículo 143."
+    ],
+    [
+      "BOE-A-2008-20744",
+      "title3",
+      "art-38",
+      "Artículo 38. Contratación de personal laboral con cargo"
+    ],
+    [
+      "BOE-A-2007-22440",
+      "title2",
+      "art-4",
+      "Artículo 4. Modificaciones de la Ley 34/2002, de 11 de "
     ]
   ],
   "formalizacion": [
@@ -38695,6 +38941,54 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title3",
       "art-19",
       "Artículo 19. Contratos bilaterales de energía eléctrica"
+    ],
+    [
+      "BOE-A-2009-18004",
+      "title2",
+      "art-10",
+      "Artículo 10. Contenido de la carta de porte."
+    ],
+    [
+      "BOE-A-2009-18004",
+      "title2",
+      "art-10-bis",
+      "Artículo 10 bis. Carta de porte en los contratos celebr"
+    ],
+    [
+      "BOE-A-2009-18004",
+      "title2",
+      "art-16",
+      "Artículo 16. Formalización de los contratos de transpor"
+    ],
+    [
+      "BOE-A-2013-13616",
+      "title3",
+      "art-35",
+      "Artículo 35. Contratación de personal laboral con cargo"
+    ],
+    [
+      "BOE-A-2009-20765",
+      "title3",
+      "art-38",
+      "Artículo 38. Contratación de personal laboral con cargo"
+    ],
+    [
+      "BOE-A-2010-17861",
+      "title4",
+      "art-36",
+      "Artículo 36. El Presidente."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title16",
+      "art-264",
+      "Artículo 264."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title27",
+      "art-621-ter",
+      "Artículo 621 ter."
     ]
   ],
   "forme": [
@@ -40163,6 +40457,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title10",
       "art-88",
       "Artículo 88. Modalidades y reglas de concesión."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title7",
+      "art-127-ter",
+      "Artículo 127 ter."
     ]
   ],
   "formulando": [
@@ -40369,6 +40669,18 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title1",
       "art-8",
       "Artículo 8. Funciones de los vocales del Observatorio E"
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title37",
+      "art-780",
+      "Artículo 780."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title52",
+      "art-897",
+      "Artículo 897."
     ]
   ],
   "formadas": [
@@ -40611,6 +40923,30 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title3",
       "art-8",
       "Artículo 8. Derechos de ejercicio colectivo."
+    ],
+    [
+      "BOE-A-2011-4817",
+      "title2",
+      "art-5",
+      "Artículo 5. Calificación o estatuto sanitario."
+    ],
+    [
+      "BOE-A-2013-13616",
+      "title7",
+      "art-117",
+      "Artículo 117. Subvenciones a las Entidades locales por "
+    ],
+    [
+      "BOE-A-1994-10830",
+      "title3",
+      "art-65-bis",
+      "Artículo 65 bis."
+    ],
+    [
+      "BOE-A-2010-14304",
+      "title1",
+      "art-5",
+      "Artículo 5. Organización."
     ]
   ],
   "formal": [
@@ -41719,6 +42055,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title1",
       "art-4",
       "Artículo 4. Requisitos de los sujetos del mercado de pr"
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title16",
+      "art-269",
+      "Artículo 269."
     ]
   ],
   "formularan": [
@@ -42315,6 +42657,24 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title3",
       "art-16",
       "Artículo 16. Documentación acreditativa."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title32",
+      "art-732",
+      "Artículo 732."
+    ],
+    [
+      "BOE-A-1994-10830",
+      "title6",
+      "art-167",
+      "Artículo 167"
+    ],
+    [
+      "BOE-A-1994-10830",
+      "title7",
+      "art-175",
+      "Artículo 175."
     ]
   ],
   "formulan": [
@@ -42449,6 +42809,18 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title6",
       "art-47",
       "Artículo 47."
+    ],
+    [
+      "BOE-A-2008-591",
+      "title6",
+      "art-39",
+      "Artículo 39. Contabilidad."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title36",
+      "art-779",
+      "Artículo 779."
     ]
   ],
   "fomente": [
@@ -42843,6 +43215,18 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title5",
       "art-46",
       "Artículo 46."
+    ],
+    [
+      "BOE-A-2010-17861",
+      "title3",
+      "art-15",
+      "Artículo 15. Publicidad de actuaciones, información a l"
+    ],
+    [
+      "BOE-A-1994-10830",
+      "title3",
+      "art-56",
+      "Artículo 56."
     ]
   ],
   "foral": [
@@ -44317,6 +44701,36 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title6",
       "art-51",
       "Artículo 51. Destinatarios últimos."
+    ],
+    [
+      "BOE-A-2013-13616",
+      "title7",
+      "art-114",
+      "Artículo 114. Participación de los Territorios Históric"
+    ],
+    [
+      "BOE-A-2009-20765",
+      "title7",
+      "art-108",
+      "Artículo 108. Participación de los Territorios Históric"
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title55",
+      "art-989",
+      "Artículo 989."
+    ],
+    [
+      "BOE-A-1990-30735",
+      "title1",
+      "art-1",
+      "Artículo 1. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2008-20744",
+      "title7",
+      "art-101",
+      "Artículo 101. Participación de los Territorios Históric"
     ]
   ],
   "forestales": [
@@ -45571,6 +45985,108 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title2",
       "art-5",
       "Artículo 5. Finalidad de los procedimientos."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title4",
+      "art-91",
+      "Artículo 91."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title20",
+      "art-326",
+      "Artículo 326."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title20",
+      "art-344",
+      "Artículo 344."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title20",
+      "art-345",
+      "Artículo 345."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title20",
+      "art-346",
+      "Artículo 346."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title20",
+      "art-347",
+      "Artículo 347."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title20",
+      "art-348",
+      "Artículo 348."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title20",
+      "art-349",
+      "Artículo 349."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title20",
+      "art-350",
+      "Artículo 350."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title20",
+      "art-351",
+      "Artículo 351."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title20",
+      "art-380",
+      "Artículo 380."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title21",
+      "art-510",
+      "Artículo 510."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title21",
+      "art-520",
+      "Artículo 520."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title21",
+      "art-527",
+      "Artículo 527."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title36",
+      "art-778",
+      "Artículo 778."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title42",
+      "art-796",
+      "Artículo 796."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title43",
+      "art-797",
+      "Artículo 797."
     ]
   ],
   "foros": [
@@ -46245,6 +46761,30 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title3",
       "art-5",
       "Artículo 5. Funciones."
+    ],
+    [
+      "BOE-A-2010-17861",
+      "title3",
+      "art-15",
+      "Artículo 15. Publicidad de actuaciones, información a l"
+    ],
+    [
+      "BOE-A-1994-10830",
+      "title3",
+      "art-56",
+      "Artículo 56."
+    ],
+    [
+      "BOE-A-2001-16975",
+      "title1",
+      "art-9",
+      "Artículo 9. Los centros asesores."
+    ],
+    [
+      "BOE-A-2026-4518",
+      "title3",
+      "art-15",
+      "Artículo 15. Relaciones de colaboración y cooperación d"
     ]
   ],
   "fomentara": [
@@ -49249,6 +49789,18 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title3",
       "art-19",
       "Artículo 19. Contratos bilaterales de energía eléctrica"
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title52",
+      "art-868",
+      "Artículo 868."
+    ],
+    [
+      "BOE-A-2026-4518",
+      "title4",
+      "art-21",
+      "Artículo 21. Funciones de la persona titular de la Pres"
     ]
   ],
   "formalizaran": [
@@ -49575,6 +50127,18 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title5",
       "art-56",
       "Artículo 56."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title34",
+      "art-764",
+      "Artículo 764."
+    ],
+    [
+      "BOE-A-2007-21492",
+      "title4",
+      "art-12",
+      "Artículo 12. Contrato para la transición al empleo ordi"
     ]
   ],
   "formulasen": [
@@ -49933,6 +50497,18 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title1",
       "articulo-segundo",
       "Artículo segundo."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title35",
+      "art-770",
+      "Artículo 770."
+    ],
+    [
+      "BOE-A-2012-14696",
+      "title3",
+      "art-4",
+      "Artículo 4. Facturas simplificadas."
     ]
   ],
   "formularse": [
@@ -50691,6 +51267,36 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title4",
       "art-42",
       "Artículo 42. Funciones del departamento de orientación."
+    ],
+    [
+      "BOE-A-2009-18004",
+      "title5",
+      "art-60",
+      "Artículo 60. Reservas."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title32",
+      "art-732",
+      "Artículo 732."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title53",
+      "art-954",
+      "Artículo 954."
+    ],
+    [
+      "BOE-A-1994-10830",
+      "title2",
+      "art-26",
+      "Artículo 26."
+    ],
+    [
+      "BOE-A-1994-10830",
+      "title4",
+      "art-149",
+      "Artículo 149."
     ]
   ],
   "fomentan": [
@@ -50975,6 +51581,18 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title1",
       "articulo-primero-modificacion-del-reglamento-electrotecnico-",
       "Artículo primero. Modificación del Reglamento electroté"
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title11",
+      "art-225",
+      "Artículo 225."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title28",
+      "art-627",
+      "Artículo 627."
     ]
   ],
   "fotograficos": [
@@ -51031,6 +51649,18 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title4",
       "art-20",
       "Artículo 20. Zonas restringidas al vuelo fotográfico."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title48",
+      "art-823-bis",
+      "Artículo 823 bis."
+    ],
+    [
+      "BOE-A-2012-14696",
+      "title3",
+      "art-4",
+      "Artículo 4. Facturas simplificadas."
     ]
   ],
   "fontaneria": [
@@ -51539,6 +52169,18 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title4",
       "art-22",
       "Artículo 22. Características del Libro de Registro de S"
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title22",
+      "art-544-ter",
+      "Artículo 544 ter."
+    ],
+    [
+      "BOE-A-2007-19488",
+      "title3",
+      "art-14",
+      "Artículo 14. Atribuciones."
     ]
   ],
   "fotograficas": [
@@ -51597,6 +52239,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title7",
       "art-89",
       "Artículo 89. Rectificación de las cuotas impositivas re"
+    ],
+    [
+      "BOE-A-2013-13616",
+      "title6",
+      "art-77",
+      "Artículo 77. Rectificación de cuotas impositivas reperc"
     ]
   ],
   "fotolito": [
@@ -51823,6 +52471,18 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title2",
       "art-17",
       "Artículo 17. Programación horaria final."
+    ],
+    [
+      "BOE-A-2013-13616",
+      "title5",
+      "art-57",
+      "Artículo 57. Fondo de Cooperación para la Promoción del"
+    ],
+    [
+      "BOE-A-2013-13616",
+      "title5",
+      "art-58",
+      "Artículo 58. Fondo de Cooperación para Agua y Saneamien"
     ]
   ],
   "forzoso": [
@@ -52329,6 +52989,18 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title3",
       "art-35",
       "Artículo 35. Cese del jefe de estudios y del secretario"
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title36",
+      "art-611",
+      "Artículo 611."
+    ],
+    [
+      "BOE-A-1994-10830",
+      "title3",
+      "art-56",
+      "Artículo 56."
     ]
   ],
   "fotocopias": [
@@ -53055,6 +53727,30 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title3",
       "art-22",
       "Artículo 22. Detección de casos de mutilación genital f"
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title4",
+      "art-83",
+      "Artículo 83."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title14",
+      "art-172-bis",
+      "Artículo 172 bis."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title36",
+      "art-611",
+      "Artículo 611."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title3",
+      "art-14",
+      "Artículo 14."
     ]
   ],
   "fotografia": [
@@ -53243,6 +53939,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title4",
       "art-20",
       "Artículo 20. Zonas restringidas al vuelo fotográfico."
+    ],
+    [
+      "BOE-A-2026-5714",
+      "title1",
+      "art-2",
+      "Artículo 2. Documentación a aportar para obtener el rec"
     ]
   ],
   "formulase": [
@@ -53459,6 +54161,18 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title1",
       "articulo-segundo-modificacion-del-plan-general-de-contabilid",
       "Artículo segundo. Modificación del Plan General de Cont"
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title36",
+      "art-607-bis",
+      "Artículo 607 bis."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title36",
+      "art-611",
+      "Artículo 611."
     ]
   ],
   "forenses": [
@@ -53737,6 +54451,54 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title4",
       "art-16",
       "Artículo 16. Beneficiarios."
+    ],
+    [
+      "BOE-A-2013-13616",
+      "title3",
+      "art-29",
+      "Artículo 29. Retribuciones de los miembros de las Carre"
+    ],
+    [
+      "BOE-A-2020-15393",
+      "title1",
+      "art-7",
+      "Artículo 7. Relaciones de puestos de trabajo del person"
+    ],
+    [
+      "BOE-A-2009-20765",
+      "title3",
+      "art-32",
+      "Artículo 32. Retribuciones de los miembros de las Carre"
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title20",
+      "art-343",
+      "Artículo 343."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title20",
+      "art-375",
+      "Artículo 375."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title20",
+      "art-381",
+      "Artículo 381."
+    ],
+    [
+      "BOE-A-2025-7097",
+      "title2",
+      "art-4",
+      "Artículo 4. Composición."
+    ],
+    [
+      "BOE-A-2008-20744",
+      "title3",
+      "art-32",
+      "Artículo 32. Retribuciones de los miembros de las Carre"
     ]
   ],
   "formasen": [
@@ -53927,6 +54689,18 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title7",
       "art-33",
       "Artículo 33. Alturas mínimas en vuelos con reglas de vu"
+    ],
+    [
+      "BOE-A-1964-7544",
+      "title11",
+      "articulo-setenta-y-siete",
+      "Artículo setenta y siete."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title36",
+      "art-607",
+      "Artículo 607."
     ]
   ],
   "formalizando": [
@@ -54096,6 +54870,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
     ],
     [
       "BOE-A-2025-4320",
+      "title2",
+      "art-6",
+      "Artículo 6. Cuantías adicionales."
+    ],
+    [
+      "BOE-A-2026-5713",
       "title2",
       "art-6",
       "Artículo 6. Cuantías adicionales."
@@ -54569,6 +55349,30 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title1",
       "art-4",
       "Artículo 4. Principio de calidad en la arquitectura."
+    ],
+    [
+      "BOE-A-2008-591",
+      "title2",
+      "art-5",
+      "Artículo 5. Funciones."
+    ],
+    [
+      "BOE-A-2008-591",
+      "title4",
+      "art-26-bis",
+      "Artículo 26 bis. Creación de los Centros Nacionales Ins"
+    ],
+    [
+      "BOE-A-2023-16650",
+      "title3",
+      "art-9",
+      "Artículo 9. Del aprendizaje en la formación reglada."
+    ],
+    [
+      "BOE-A-2023-16650",
+      "title5",
+      "art-27",
+      "Artículo 27. Centros de referencia estatal."
     ]
   ],
   "formulo": [
@@ -54837,6 +55641,18 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title3",
       "art-13",
       "Artículo 13. Elección de los representantes de los padr"
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title37",
+      "art-780",
+      "Artículo 780."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title37",
+      "art-784",
+      "Artículo 784."
     ]
   ],
   "fortalecimiento": [
@@ -55219,6 +56035,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title20",
       "art-589",
       "Artículo 589."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title35",
+      "art-583",
+      "Artículo 583."
     ]
   ],
   "formadores": [
@@ -55711,6 +56533,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title1",
       "articulo-primero-modificacion-del-plan-general-de-contabilid",
       "Artículo primero. Modificación del Plan General de Cont"
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title30",
+      "art-651",
+      "Artículo 651."
     ]
   ],
   "forzosas": [
@@ -56131,6 +56959,18 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title2",
       "art-10",
       "Artículo 10. Régimen de atención telefónica."
+    ],
+    [
+      "BOE-A-2009-20765",
+      "title3",
+      "art-38",
+      "Artículo 38. Contratación de personal laboral con cargo"
+    ],
+    [
+      "BOE-A-2008-20744",
+      "title3",
+      "art-38",
+      "Artículo 38. Contratación de personal laboral con cargo"
     ]
   ],
   "forestalmente": [
@@ -56327,6 +57167,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title6",
       "art-194",
       "Artículo 194."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title29",
+      "art-382-bis",
+      "Artículo 382 bis."
     ]
   ],
   "forjado": [
@@ -56409,6 +57255,24 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title1",
       "art-13",
       "Artículo 13. Presentación de solicitudes de ayuda."
+    ],
+    [
+      "BOE-A-2013-13616",
+      "title8",
+      "art-128",
+      "Artículo 128. Bases y tipos de cotización a la Segurida"
+    ],
+    [
+      "BOE-A-2009-20765",
+      "title8",
+      "art-129",
+      "Artículo 129. Bases y tipos de cotización a la Segurida"
+    ],
+    [
+      "BOE-A-2008-20744",
+      "title8",
+      "art-120",
+      "Artículo 120. Bases y tipos de cotización a la Segurida"
     ]
   ],
   "formulare": [
@@ -56635,6 +57499,36 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title1",
       "articulo-primero",
       "Artículo primero."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title20",
+      "art-418",
+      "Artículo 418."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title52",
+      "art-857",
+      "Artículo 857."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title52",
+      "art-875",
+      "Artículo 875."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title52",
+      "art-890",
+      "Artículo 890."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title52",
+      "art-901",
+      "Artículo 901."
     ]
   ],
   "foso": [
@@ -56737,6 +57631,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title4",
       "art-171",
       "Artículo 171. Procedimiento para la declaración de una "
+    ],
+    [
+      "BOE-A-2020-2110",
+      "title2",
+      "art-10",
+      "Artículo 10. Reducción de emisiones en la explotación."
     ]
   ],
   "fomentandose": [
@@ -56823,6 +57723,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title3",
       "art-49",
       "Artículo 49. Beneficiarios y requisitos."
+    ],
+    [
+      "BOE-A-2006-13555",
+      "title5",
+      "art-55",
+      "Artículo 55. Tasa por la realización del ensayo de valo"
     ]
   ],
   "fosil": [
@@ -58145,6 +59051,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title3",
       "art-59",
       "Artículo 59. Atribuciones en las sesiones."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title23",
+      "art-574",
+      "Artículo 574."
     ]
   ],
   "fortaleceran": [
@@ -58541,6 +59453,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title3",
       "art-16",
       "Artículo 16. Inembargabilidad de los recursos del Fondo"
+    ],
+    [
+      "BOE-A-2013-13616",
+      "title5",
+      "art-57",
+      "Artículo 57. Fondo de Cooperación para la Promoción del"
     ]
   ],
   "fonpyme": [
@@ -58729,6 +59647,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title14",
       "art-334",
       "Artículo 334."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title34",
+      "art-570-bis",
+      "Artículo 570 bis"
     ]
   ],
   "fol": [
@@ -58819,6 +59743,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title2",
       "art-9",
       "Artículo 9. Etiquetado."
+    ],
+    [
+      "BOE-A-2020-2110",
+      "title2",
+      "art-9",
+      "Artículo 9. Gestión de estiércoles en la explotación."
     ]
   ],
   "fonograficas": [
@@ -58913,6 +59843,30 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title6",
       "art-78",
       "Artículo 78. Normas sobre determinación y revalorizació"
+    ],
+    [
+      "BOE-A-2013-13616",
+      "title4",
+      "art-39",
+      "Artículo 39. Determinación inicial de las pensiones esp"
+    ],
+    [
+      "BOE-A-2011-20638",
+      "title3",
+      "art-5",
+      "Artículo 5. Normas sobre determinación y revalorización"
+    ],
+    [
+      "BOE-A-2009-20765",
+      "title4",
+      "art-41",
+      "Artículo 41. Determinación inicial y cuantía de las pen"
+    ],
+    [
+      "BOE-A-2008-20744",
+      "title4",
+      "art-41",
+      "Artículo 41. Determinación inicial y cuantía de las pen"
     ]
   ],
   "focit": [
@@ -58979,6 +59933,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title7",
       "art-130",
       "Art. 130. Extinción de incendios y salvamento con buque"
+    ],
+    [
+      "BOE-A-2026-5877",
+      "title1",
+      "art-6",
+      "Artículo 6. Autorización para la instalación de sistema"
     ]
   ],
   "foliaran": [
@@ -59237,6 +60197,30 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title6",
       "art-87",
       "Artículo 87. Tasa por reserva del dominio público radio"
+    ],
+    [
+      "BOE-A-2013-13616",
+      "title6",
+      "art-83",
+      "Artículo 83. Tasas en materia de telecomunicaciones."
+    ],
+    [
+      "BOE-A-2011-20638",
+      "title4",
+      "art-9",
+      "Artículo 9. Tasas en materia de telecomunicaciones."
+    ],
+    [
+      "BOE-A-2009-20765",
+      "title6",
+      "art-86",
+      "Artículo 86. Cuantificación de la tasa por reserva del "
+    ],
+    [
+      "BOE-A-2008-20744",
+      "title6",
+      "art-77",
+      "Artículo 77. Cuantificación de la tasa por reserva del "
     ]
   ],
   "formalizarlos": [
@@ -59313,6 +60297,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title1",
       "articulo-decimo-modificacion-de-la-ley-43-2002-de-20-de-novi",
       "Artículo décimo. Modificación de la Ley 43/2002, de 20 "
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title16",
+      "art-177-bis",
+      "Artículo 177 bis."
     ]
   ],
   "fotografica": [
@@ -59455,6 +60445,24 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title6",
       "art-199",
       "Artículo 199."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title14",
+      "art-172-bis",
+      "Artículo 172 bis."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title22",
+      "art-281",
+      "Artículo 281."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title31",
+      "art-439",
+      "Artículo 439."
     ]
   ],
   "forrajeros": [
@@ -59653,6 +60661,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title1",
       "art-2",
       "Artículo 2. Modificación de la Orden FOM/1882/2012, de "
+    ],
+    [
+      "BOE-A-2013-13616",
+      "title6",
+      "art-93",
+      "Artículo 93. Cuantía de los cánones ferroviarios."
     ]
   ],
   "fosfatasa": [
@@ -60139,6 +61153,24 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title4",
       "art-75",
       "Artículo 75. Autorizaciones para navegación y estableci"
+    ],
+    [
+      "BOE-A-2026-5877",
+      "title1",
+      "art-3",
+      "Artículo 3. Delimitación cartográfica."
+    ],
+    [
+      "BOE-A-2026-5877",
+      "title1",
+      "art-5",
+      "Artículo 5. Regulación del fondeo de buques y embarcaci"
+    ],
+    [
+      "BOE-A-2026-5877",
+      "title1",
+      "art-6",
+      "Artículo 6. Autorización para la instalación de sistema"
     ]
   ],
   "fotometria": [
@@ -60297,6 +61329,70 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title1",
       "articulo-undecimo-modificacion-del-reglamento-de-instalacion",
       "Artículo undécimo. Modificación del Reglamento de insta"
+    ]
+  ],
+  "fondearse": [
+    [
+      "BOE-A-1964-7544",
+      "title11",
+      "articulo-setenta-y-siete",
+      "Artículo setenta y siete."
+    ]
+  ],
+  "fortuitamente": [
+    [
+      "BOE-A-1995-25444",
+      "title18",
+      "art-195",
+      "Artículo 195."
+    ]
+  ],
+  "forzamiento": [
+    [
+      "BOE-A-1995-25444",
+      "title22",
+      "art-238",
+      "Artículo 238."
+    ]
+  ],
+  "forzaran": [
+    [
+      "BOE-A-1995-25444",
+      "title36",
+      "art-607-bis",
+      "Artículo 607 bis."
+    ]
+  ],
+  "fogoneros": [
+    [
+      "BOE-A-1882-6036",
+      "title20",
+      "art-422",
+      "Artículo 422."
+    ]
+  ],
+  "formulante": [
+    [
+      "BOE-A-1994-10830",
+      "title6",
+      "art-173",
+      "Artículo 173."
+    ]
+  ],
+  "fonemas": [
+    [
+      "BOE-A-2023-16650",
+      "title2",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ]
+  ],
+  "fonetico": [
+    [
+      "BOE-A-2023-16650",
+      "title2",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ]
 };

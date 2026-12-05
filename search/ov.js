@@ -689,6 +689,12 @@ window.BOE_SEARCH_SHARDS["ov"] = {
       "title1",
       "art-29",
       "Artículo 29. Tasa por inspecciones y controles veterina"
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title13",
+      "art-160",
+      "Artículo 160."
     ]
   ],
   "ovocitos": [

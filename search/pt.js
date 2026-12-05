@@ -28,5 +28,13 @@ window.BOE_SEARCH_SHARDS["pt"] = {
       "art-31",
       "Artículo 31. Determinación del peaje de transporte y di"
     ]
+  ],
+  "ptu": [
+    [
+      "BOE-A-2013-13616",
+      "title5",
+      "art-53",
+      "Artículo 53. Importe de los Avales del Estado."
+    ]
   ]
 };

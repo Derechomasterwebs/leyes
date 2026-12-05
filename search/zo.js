@@ -1913,6 +1913,24 @@ window.BOE_SEARCH_SHARDS["zo"] = {
       "title2",
       "art-7",
       "Artículo 7. Medidas extraordinarias en materia de cotiz"
+    ],
+    [
+      "BOE-A-2020-2110",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2020-2110",
+      "title2",
+      "art-8",
+      "Artículo 8. Movimiento de los animales de las explotaci"
+    ],
+    [
+      "BOE-A-2007-19321",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "zoologia": [
@@ -2357,6 +2375,12 @@ window.BOE_SEARCH_SHARDS["zo"] = {
       "title4",
       "art-23",
       "Artículo 23. El Comité Científico. Composición."
+    ],
+    [
+      "BOE-A-2008-591",
+      "title4",
+      "art-26-bis",
+      "Artículo 26 bis. Creación de los Centros Nacionales Ins"
     ]
   ],
   "zootecnica": [
@@ -2449,6 +2473,30 @@ window.BOE_SEARCH_SHARDS["zo"] = {
       "title3",
       "art-102",
       "Artículo 102. Beneficiarios y requisitos generales."
+    ],
+    [
+      "BOE-A-2020-2110",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2020-2110",
+      "title1",
+      "art-3",
+      "Artículo 3. Clasificación de las explotaciones de ganad"
+    ],
+    [
+      "BOE-A-2020-2110",
+      "title3",
+      "art-15",
+      "Artículo 15. Autorización de nuevas explotaciones, ampl"
+    ],
+    [
+      "BOE-A-2020-2110",
+      "title3",
+      "art-16",
+      "Artículo 16. Obligaciones de los titulares de las explo"
     ]
   ],
   "zootecnico": [
@@ -2647,6 +2695,36 @@ window.BOE_SEARCH_SHARDS["zo"] = {
       "title3",
       "art-10",
       "Artículo 10. Excepciones a los requisitos para la comer"
+    ],
+    [
+      "BOE-A-2011-4817",
+      "title2",
+      "art-3",
+      "Artículo 3. Requisitos de las explotaciones de reses de"
+    ],
+    [
+      "BOE-A-2020-8296",
+      "title1",
+      "art-4",
+      "Artículo 4. Beneficiarios."
+    ],
+    [
+      "BOE-A-2020-2110",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2020-2110",
+      "title1",
+      "art-3",
+      "Artículo 3. Clasificación de las explotaciones de ganad"
+    ],
+    [
+      "BOE-A-2020-2110",
+      "title2",
+      "art-9",
+      "Artículo 9. Gestión de estiércoles en la explotación."
     ]
   ],
   "zorro": [
@@ -2837,6 +2915,18 @@ window.BOE_SEARCH_SHARDS["zo"] = {
       "title3",
       "art-7",
       "Artículo 7. Requisitos zootécnicos, sanitarios y de tra"
+    ],
+    [
+      "BOE-A-2020-2110",
+      "title2",
+      "art-5",
+      "Artículo 5. Condiciones sobre bioseguridad, infraestruc"
+    ],
+    [
+      "BOE-A-2008-20744",
+      "title6",
+      "art-78",
+      "Artículo 78. Modificación de la Tasa por autorización y"
     ]
   ],
   "zoosanitario": [
@@ -3181,6 +3271,12 @@ window.BOE_SEARCH_SHARDS["zo"] = {
       "title5",
       "art-17",
       "Artículo 17. Inspección del comercio exterior."
+    ],
+    [
+      "BOE-A-2020-2110",
+      "title2",
+      "art-4",
+      "Artículo 4. Responsabilidades en materia de formación, "
     ]
   ],
   "zoonoticos": [
@@ -3267,6 +3363,14 @@ window.BOE_SEARCH_SHARDS["zo"] = {
       "title2",
       "art-1-bis",
       "Artículo 1 bis. Definiciones."
+    ]
+  ],
+  "zootecnicamente": [
+    [
+      "BOE-A-2011-4817",
+      "title3",
+      "art-7",
+      "Artículo 7. Movimiento en relación con las explotacione"
     ]
   ]
 };

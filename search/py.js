@@ -331,6 +331,12 @@ window.BOE_SEARCH_SHARDS["py"] = {
       "title1",
       "art-3",
       "Artículo 3. Requisitos de los trabajadores autónomos y "
+    ],
+    [
+      "BOE-A-2011-4038",
+      "title1",
+      "art-13",
+      "Artículo 13. Pequeñas y medianas empresas."
     ]
   ],
   "pymes": [
@@ -549,6 +555,24 @@ window.BOE_SEARCH_SHARDS["py"] = {
       "title7",
       "art-21",
       "Artículo 21. De la promoción del voluntariado desde las"
+    ],
+    [
+      "BOE-A-2013-13616",
+      "title1",
+      "art-2",
+      "Artículo 2. De la aprobación de los estados de gastos e"
+    ],
+    [
+      "BOE-A-2009-20765",
+      "title1",
+      "art-2",
+      "Artículo 2. De la aprobación de los estados de gastos e"
+    ],
+    [
+      "BOE-A-2008-20744",
+      "title1",
+      "art-2",
+      "Artículo 2. De la aprobación de los estados de gastos e"
     ]
   ],
   "pygmaeus": [

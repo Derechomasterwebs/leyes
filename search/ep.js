@@ -641,6 +641,12 @@ window.BOE_SEARCH_SHARDS["ep"] = {
       "title1",
       "art-2",
       "Artículo 2. Naturaleza y finalidad."
+    ],
+    [
+      "BOE-A-2020-2110",
+      "title2",
+      "art-5",
+      "Artículo 5. Condiciones sobre bioseguridad, infraestruc"
     ]
   ],
   "epigrafes": [
@@ -1135,6 +1141,36 @@ window.BOE_SEARCH_SHARDS["ep"] = {
       "title1",
       "art-4",
       "Artículo 4. Asignación de cuotas."
+    ],
+    [
+      "BOE-A-2013-13616",
+      "title6",
+      "art-83",
+      "Artículo 83. Tasas en materia de telecomunicaciones."
+    ],
+    [
+      "BOE-A-2011-20638",
+      "title4",
+      "art-9",
+      "Artículo 9. Tasas en materia de telecomunicaciones."
+    ],
+    [
+      "BOE-A-2009-20765",
+      "title6",
+      "art-86",
+      "Artículo 86. Cuantificación de la tasa por reserva del "
+    ],
+    [
+      "BOE-A-2009-20765",
+      "title6",
+      "art-88",
+      "Artículo 88. Tasas de la Propiedad Industrial: Patentes"
+    ],
+    [
+      "BOE-A-2008-20744",
+      "title6",
+      "art-77",
+      "Artículo 77. Cuantificación de la tasa por reserva del "
     ]
   ],
   "epigrafe": [
@@ -2325,6 +2361,12 @@ window.BOE_SEARCH_SHARDS["ep"] = {
       "title2",
       "art-11",
       "Artículo 11. Comunicación de datos."
+    ],
+    [
+      "BOE-A-2020-2110",
+      "title2",
+      "art-7",
+      "Artículo 7. Condiciones sobre ubicación y separación sa"
     ]
   ],
   "epizootias": [
@@ -2561,6 +2603,12 @@ window.BOE_SEARCH_SHARDS["ep"] = {
       "title6",
       "art-399",
       "Artículo 399."
+    ],
+    [
+      "BOE-A-2008-591",
+      "title4",
+      "art-26-bis",
+      "Artículo 26 bis. Creación de los Centros Nacionales Ins"
     ]
   ],
   "episiotomia": [
@@ -2589,6 +2637,12 @@ window.BOE_SEARCH_SHARDS["ep"] = {
       "title6",
       "art-76",
       "Artículo 76. Recargo por ruido."
+    ],
+    [
+      "BOE-A-2008-20744",
+      "title6",
+      "art-81",
+      "Artículo 81. Tasa de aterrizaje."
     ]
   ],
   "episodio": [
@@ -3467,6 +3521,12 @@ window.BOE_SEARCH_SHARDS["ep"] = {
       "title1",
       "art-8",
       "Artículo 8. Programas sanitarios."
+    ],
+    [
+      "BOE-A-2011-4817",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "epizootiologicas": [
@@ -3589,6 +3649,14 @@ window.BOE_SEARCH_SHARDS["ep"] = {
       "title4",
       "art-204",
       "Artículo 204."
+    ]
+  ],
+  "epidemiologicamente": [
+    [
+      "BOE-A-2020-2110",
+      "title2",
+      "art-7",
+      "Artículo 7. Condiciones sobre ubicación y separación sa"
     ]
   ]
 };

@@ -37,6 +37,30 @@ window.BOE_SEARCH_SHARDS["92"] = {
       "title1",
       "art-10",
       "Artículo 10. De las limitaciones presupuestarias."
+    ],
+    [
+      "BOE-A-2013-13616",
+      "title1",
+      "art-11",
+      "Artículo 11. De las limitaciones presupuestarias."
+    ],
+    [
+      "BOE-A-2013-13616",
+      "title5",
+      "art-61",
+      "Artículo 61. Adquisición de acciones y participaciones "
+    ],
+    [
+      "BOE-A-2009-20765",
+      "title1",
+      "art-12",
+      "Artículo 12. De las limitaciones presupuestarias."
+    ],
+    [
+      "BOE-A-2008-20744",
+      "title1",
+      "art-11",
+      "Artículo 11. De las limitaciones presupuestarias."
     ]
   ],
   "923m": [
@@ -83,6 +107,24 @@ window.BOE_SEARCH_SHARDS["92"] = {
       "title5",
       "art-58",
       "Artículo 58. Adquisición de acciones y participaciones "
+    ],
+    [
+      "BOE-A-2013-13616",
+      "title5",
+      "art-61",
+      "Artículo 61. Adquisición de acciones y participaciones "
+    ],
+    [
+      "BOE-A-2009-20765",
+      "title5",
+      "art-60",
+      "Artículo 60. Fondo de Ayuda al Desarrollo."
+    ],
+    [
+      "BOE-A-2008-20744",
+      "title5",
+      "art-61",
+      "Artículo 61. Fondo de Ayuda al Desarrollo."
     ]
   ],
   "921p": [

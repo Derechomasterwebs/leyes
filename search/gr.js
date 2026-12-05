@@ -1719,6 +1719,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title6",
       "art-34",
       "Artículo 34. Certificación de la adjudicación."
+    ],
+    [
+      "BOE-A-2013-13616",
+      "title6",
+      "art-89",
+      "Artículo 89. Tipo de gravamen a la tasa de ocupación."
     ]
   ],
   "grave": [
@@ -5587,6 +5593,42 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title2",
       "art-13",
       "Artículo 13. Resolución y notificación."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title19",
+      "art-197",
+      "Artículo 197."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title23",
+      "art-588-ter-f",
+      "Artículo 588 ter f. Control de la medida."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title23",
+      "art-588-ter-i",
+      "Artículo 588 ter i. Acceso de las partes a las grabacio"
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title23",
+      "art-588-quater-d",
+      "Artículo 588 quater d. Control de la medida."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title32",
+      "art-743",
+      "Artículo 743."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title39",
+      "art-791",
+      "Artículo 791."
     ]
   ],
   "gravemente": [
@@ -7145,6 +7187,30 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title4",
       "art-28",
       "Artículo 28. Efectividad de las obligaciones legales."
+    ],
+    [
+      "BOE-A-1964-7544",
+      "title14",
+      "articulo-ochenta-y-ocho-graduacion-de-las-sanciones",
+      "Artículo ochenta y ocho. Graduación de las sanciones."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title22",
+      "art-544-bis",
+      "Artículo 544 bis."
+    ],
+    [
+      "BOE-A-2006-13555",
+      "title6",
+      "art-66",
+      "Artículo 66. Graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2007-19321",
+      "title3",
+      "art-18",
+      "Artículo 18. Graduación de las sanciones."
     ]
   ],
   "gratuito": [
@@ -9675,6 +9741,24 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title1",
       "art-7",
       "Artículo 7. Reglas de comportamiento del guardia civil."
+    ],
+    [
+      "BOE-A-2013-13616",
+      "title2",
+      "art-15",
+      "Artículo 15. Módulo económico de distribución de fondos"
+    ],
+    [
+      "BOE-A-2009-20765",
+      "title2",
+      "art-17",
+      "Artículo 17. Módulo económico de distribución de fondos"
+    ],
+    [
+      "BOE-A-2008-20744",
+      "title2",
+      "art-17",
+      "Artículo 17. Módulo económico de distribución de fondos"
     ]
   ],
   "grafica": [
@@ -10169,6 +10253,18 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title10",
       "art-87",
       "Artículo 87. Creación."
+    ],
+    [
+      "BOE-A-2011-4038",
+      "title1",
+      "art-6",
+      "Artículo 6. Marcado y Declaración de Conformidad CE."
+    ],
+    [
+      "BOE-A-2012-14696",
+      "title3",
+      "art-6",
+      "Artículo 6. Contenido de la factura."
     ]
   ],
   "grosor": [
@@ -10269,6 +10365,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title2",
       "art-13",
       "Artículo 13. Resolución y notificación."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title24",
+      "art-588-quinquies-a",
+      "Artículo 588 quinquies a. Captación de imágenes en luga"
     ]
   ],
   "grabacion": [
@@ -10649,6 +10751,126 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title2",
       "art-12",
       "Artículo 12. Constancia de la consulta, queja, reclamac"
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title19",
+      "art-197",
+      "Artículo 197."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title33",
+      "art-536",
+      "Artículo 536."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title6",
+      "art-118",
+      "Artículo 118."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title6",
+      "art-123",
+      "Artículo 123."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title18",
+      "art-282-bis",
+      "Artículo 282 bis."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title20",
+      "art-433",
+      "Artículo 433."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title20",
+      "art-449-bis",
+      "Artículo 449 bis."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title23",
+      "art-588-ter-d",
+      "Artículo 588 ter d. Solicitud de autorización judicial."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title23",
+      "art-588-ter-i",
+      "Artículo 588 ter i. Acceso de las partes a las grabacio"
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title23",
+      "art-588-quater-a",
+      "Artículo 588 quater a. Grabación de las comunicaciones "
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title23",
+      "art-588-quater-e",
+      "Artículo 588 quater e. Cese."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title32",
+      "art-703-bis",
+      "Artículo 703 bis."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title32",
+      "art-730",
+      "Artículo 730."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title32",
+      "art-743",
+      "Artículo 743."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title36",
+      "art-777",
+      "Artículo 777."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title38",
+      "art-788",
+      "Artículo 788."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title39",
+      "art-791",
+      "Artículo 791."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title43",
+      "art-797",
+      "Artículo 797."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title54",
+      "art-972",
+      "Artículo 972."
+    ],
+    [
+      "BOE-A-1994-10830",
+      "title10",
+      "art-190",
+      "Artículo 190."
     ]
   ],
   "graduado": [
@@ -11467,6 +11689,42 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title1",
       "articulo-quinto-modificacion-de-la-instruccion-tecnica-compl",
       "Artículo quinto. Modificación de la Instrucción técnica"
+    ],
+    [
+      "BOE-A-2026-7442",
+      "title4",
+      "art-8",
+      "Artículo 8. Personas Académicas de Número."
+    ],
+    [
+      "BOE-A-2026-7442",
+      "title5",
+      "art-13",
+      "Artículo 13. Requisitos de las personas Académicas de N"
+    ],
+    [
+      "BOE-A-2026-7442",
+      "title5",
+      "art-22",
+      "Artículo 22. Requisitos y elección de personas Académic"
+    ],
+    [
+      "BOE-A-2020-11417",
+      "title3",
+      "art-6",
+      "Artículo 6. Criterios para la titulación en la Educació"
+    ],
+    [
+      "BOE-A-2010-17861",
+      "title5",
+      "art-57",
+      "Artículo 57. Selección."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title32",
+      "art-461",
+      "Artículo 461."
     ]
   ],
   "graduada": [
@@ -11613,6 +11871,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title4",
       "art-12",
       "Artículo 12. Nombramiento de vocales y Secretaría del C"
+    ],
+    [
+      "BOE-A-2010-17861",
+      "title5",
+      "art-57",
+      "Artículo 57. Selección."
     ]
   ],
   "grados": [
@@ -12577,6 +12841,24 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title8",
       "articulo-sesenta-y-siete",
       "Artículo sesenta y siete."
+    ],
+    [
+      "BOE-A-2013-13616",
+      "title3",
+      "art-26",
+      "Artículo 26. Retribuciones del personal de las Fuerzas "
+    ],
+    [
+      "BOE-A-2009-20765",
+      "title3",
+      "art-29",
+      "Artículo 29. Retribuciones del personal de las Fuerzas "
+    ],
+    [
+      "BOE-A-2008-20744",
+      "title3",
+      "art-29",
+      "Artículo 29. Retribuciones del personal de las Fuerzas "
     ]
   ],
   "gratificaciones": [
@@ -12915,6 +13197,96 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title4",
       "art-61",
       "Artículo 61."
+    ],
+    [
+      "BOE-A-2026-7442",
+      "title7",
+      "art-37",
+      "Artículo 37. Junta Directiva."
+    ],
+    [
+      "BOE-A-2026-7442",
+      "title11",
+      "art-52",
+      "Artículo 52. Aplicación de los fondos."
+    ],
+    [
+      "BOE-A-2013-13616",
+      "title3",
+      "art-24",
+      "Artículo 24. Retribuciones de los funcionarios del Esta"
+    ],
+    [
+      "BOE-A-2013-13616",
+      "title3",
+      "art-26",
+      "Artículo 26. Retribuciones del personal de las Fuerzas "
+    ],
+    [
+      "BOE-A-2013-13616",
+      "title3",
+      "art-27",
+      "Artículo 27. Retribuciones del personal del Cuerpo de l"
+    ],
+    [
+      "BOE-A-2013-13616",
+      "title3",
+      "art-28",
+      "Artículo 28. Retribuciones del personal del Cuerpo Naci"
+    ],
+    [
+      "BOE-A-2009-20765",
+      "title3",
+      "art-28",
+      "Artículo 28. Retribuciones de los funcionarios del Esta"
+    ],
+    [
+      "BOE-A-2009-20765",
+      "title3",
+      "art-29",
+      "Artículo 29. Retribuciones del personal de las Fuerzas "
+    ],
+    [
+      "BOE-A-2009-20765",
+      "title3",
+      "art-30",
+      "Artículo 30. Retribuciones del personal del Cuerpo de l"
+    ],
+    [
+      "BOE-A-2009-20765",
+      "title3",
+      "art-31",
+      "Artículo 31. Retribuciones del personal del Cuerpo Naci"
+    ],
+    [
+      "BOE-A-2008-20744",
+      "title3",
+      "art-22",
+      "Artículo 22. Bases y coordinación de la planificación g"
+    ],
+    [
+      "BOE-A-2008-20744",
+      "title3",
+      "art-28",
+      "Artículo 28. Retribuciones de los funcionarios del Esta"
+    ],
+    [
+      "BOE-A-2008-20744",
+      "title3",
+      "art-29",
+      "Artículo 29. Retribuciones del personal de las Fuerzas "
+    ],
+    [
+      "BOE-A-2008-20744",
+      "title3",
+      "art-30",
+      "Artículo 30. Retribuciones del personal del Cuerpo de l"
+    ],
+    [
+      "BOE-A-2008-20744",
+      "title3",
+      "art-31",
+      "Artículo 31. Retribuciones del personal del Cuerpo Naci"
     ]
   ],
   "gran": [
@@ -14055,6 +14427,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title10",
       "art-168",
       "Artículo 168. Inicio del procedimiento de repatriación "
+    ],
+    [
+      "BOE-A-2026-4518",
+      "title4",
+      "art-20",
+      "Artículo 20. Funcionamiento del Consejo."
     ]
   ],
   "graduaciones": [
@@ -15167,6 +15545,24 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title6",
       "art-201",
       "Artículo 201."
+    ],
+    [
+      "BOE-A-1964-7544",
+      "title14",
+      "articulo-ochenta-y-ocho-graduacion-de-las-sanciones",
+      "Artículo ochenta y ocho. Graduación de las sanciones."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title6",
+      "art-118",
+      "Artículo 118."
+    ],
+    [
+      "BOE-A-2007-19321",
+      "title3",
+      "art-18",
+      "Artículo 18. Graduación de las sanciones."
     ]
   ],
   "grandes": [
@@ -17071,6 +17467,18 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title5",
       "art-18",
       "Artículo 18. Actas de las sesiones."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title23",
+      "art-588-ter-f",
+      "Artículo 588 ter f. Control de la medida."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title32",
+      "art-682",
+      "Artículo 682."
     ]
   ],
   "gracias": [
@@ -17145,6 +17553,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title1",
       "art-8",
       "Artículo 8. Agua."
+    ],
+    [
+      "BOE-A-2006-13555",
+      "title2",
+      "art-19",
+      "Artículo 19. Examen técnico."
     ]
   ],
   "granel": [
@@ -17687,6 +18101,30 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title5",
       "art-10",
       "Artículo 10. Almacenamiento."
+    ],
+    [
+      "BOE-A-2013-13616",
+      "title6",
+      "art-90",
+      "Artículo 90. Tipo de gravamen a la Tasa de actividad."
+    ],
+    [
+      "BOE-A-2006-13555",
+      "title3",
+      "art-31",
+      "Artículo 31. Precintado de semillas y plantas de vivero"
+    ],
+    [
+      "BOE-A-2006-13555",
+      "title6",
+      "art-58",
+      "Artículo 58. Responsabilidad por infracciones."
+    ],
+    [
+      "BOE-A-2006-13555",
+      "title6",
+      "art-61",
+      "Artículo 61. Infracciones graves."
     ]
   ],
   "gracia": [
@@ -17761,6 +18199,126 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title5",
       "art-20",
       "Artículo 20. Condiciones financieras de la financiación"
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title1",
+      "art-5",
+      "Artículo 5º."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title4",
+      "art-99",
+      "Artículo 99."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title9",
+      "art-196",
+      "Artículo 196."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title10",
+      "art-200",
+      "Artículo 200."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title13",
+      "art-250",
+      "Artículo 250."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title13",
+      "art-251",
+      "Artículo 251."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title13",
+      "art-257",
+      "Artículo 257."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title19",
+      "art-304",
+      "Artículo 304."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title20",
+      "art-345",
+      "Artículo 345."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title20",
+      "art-359",
+      "Artículo 359."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title20",
+      "art-360",
+      "Artículo 360."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title20",
+      "art-361",
+      "Artículo 361."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title20",
+      "art-379",
+      "Artículo 379."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title20",
+      "art-424",
+      "Artículo 424."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title23",
+      "art-560",
+      "Artículo 560."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title30",
+      "art-665",
+      "Artículo 665."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title33",
+      "art-756",
+      "Artículo 756."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title49",
+      "art-831",
+      "Artículo 831."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title49",
+      "art-833",
+      "Artículo 833."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title53",
+      "art-956",
+      "Artículo 956."
     ]
   ],
   "grava": [
@@ -18215,6 +18773,18 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title2",
       "articulo-treinta-y-cuatro",
       "Artículo treinta y cuatro."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title6",
+      "art-118",
+      "Artículo 118."
+    ],
+    [
+      "BOE-A-2007-22440",
+      "title1",
+      "art-2-bis",
+      "Artículo 2 bis. Factura electrónica en el sector privad"
     ]
   ],
   "graficos": [
@@ -18343,6 +18913,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title1",
       "articulo-undecimo-modificacion-del-reglamento-de-instalacion",
       "Artículo undécimo. Modificación del Reglamento de insta"
+    ],
+    [
+      "BOE-A-1994-10830",
+      "title3",
+      "art-84",
+      "Artículo 84."
     ]
   ],
   "gratuitos": [
@@ -18651,6 +19227,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title6",
       "art-71",
       "Artículo 71. Gratuidad de las enseñanzas en los institu"
+    ],
+    [
+      "BOE-A-2007-22440",
+      "title1",
+      "art-2-bis",
+      "Artículo 2 bis. Factura electrónica en el sector privad"
     ]
   ],
   "gramos": [
@@ -18857,6 +19439,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title4",
       "art-25",
       "Artículo 25. Condiciones de los productos que se introd"
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title29",
+      "art-379",
+      "Artículo 379."
     ]
   ],
   "gratuitamente": [
@@ -19651,6 +20239,18 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title2",
       "art-16-2",
       "Artículo 16. bis. Cesión de uso de bienes inmuebles. Di"
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title21",
+      "art-520",
+      "Artículo 520."
+    ],
+    [
+      "BOE-A-2007-22440",
+      "title2",
+      "art-7",
+      "Artículo 7. Modificaciones de la Ley 32/2003, de 3 de n"
     ]
   ],
   "grabados": [
@@ -20075,6 +20675,78 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title1",
       "articulo-segundo-modificacion-de-la-ley-13-1996-de-30-de-dic",
       "Artículo segundo. Modificación de la Ley 13/1996, de 30"
+    ],
+    [
+      "BOE-A-2013-13616",
+      "title6",
+      "art-83",
+      "Artículo 83. Tasas en materia de telecomunicaciones."
+    ],
+    [
+      "BOE-A-2011-20638",
+      "title4",
+      "art-8",
+      "Artículo 8. Tipos de gravamen del Impuesto sobre Bienes"
+    ],
+    [
+      "BOE-A-2011-20638",
+      "title4",
+      "art-9",
+      "Artículo 9. Tasas en materia de telecomunicaciones."
+    ],
+    [
+      "BOE-A-2009-20765",
+      "title6",
+      "art-86",
+      "Artículo 86. Cuantificación de la tasa por reserva del "
+    ],
+    [
+      "BOE-A-1999-10035",
+      "title2",
+      "art-10",
+      "Artículo 10. Tasa por inspección y control de funcionam"
+    ],
+    [
+      "BOE-A-1999-10035",
+      "title2",
+      "art-11",
+      "Artículo 11. Tasa por estudios, informes o inspecciones"
+    ],
+    [
+      "BOE-A-1999-10035",
+      "title2",
+      "art-13",
+      "Artículo 13. Tasa por la realización de estudios e info"
+    ],
+    [
+      "BOE-A-1999-10035",
+      "title2",
+      "art-14",
+      "Artículo 14. Tasa por los estudios, informes o inspecci"
+    ],
+    [
+      "BOE-A-1999-10035",
+      "title2",
+      "art-15",
+      "Artículo 15. Tasa por estudios, informes o inspecciones"
+    ],
+    [
+      "BOE-A-1999-10035",
+      "title2",
+      "art-18",
+      "Artículo 18. Tasa por inspección y control del desmante"
+    ],
+    [
+      "BOE-A-1999-10035",
+      "title2",
+      "art-30",
+      "Artículo 30. Tasa por inspección, control y elaboración"
+    ],
+    [
+      "BOE-A-2008-20744",
+      "title6",
+      "art-77",
+      "Artículo 77. Cuantificación de la tasa por reserva del "
     ]
   ],
   "grasas": [
@@ -20813,6 +21485,24 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title6",
       "art-83",
       "Artículo 83."
+    ],
+    [
+      "BOE-A-1999-10035",
+      "title2",
+      "art-9",
+      "Artículo 9. Tasa por estudios, informes e inspecciones "
+    ],
+    [
+      "BOE-A-1999-10035",
+      "title2",
+      "art-15",
+      "Artículo 15. Tasa por estudios, informes o inspecciones"
+    ],
+    [
+      "BOE-A-1999-10035",
+      "title2",
+      "art-19",
+      "Artículo 19. Tasa por pruebas, estudios, informes y eva"
     ]
   ],
   "gravado": [
@@ -21261,6 +21951,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title6",
       "art-23",
       "Artículo 23. Análisis económico."
+    ],
+    [
+      "BOE-A-2009-20765",
+      "title6",
+      "art-79",
+      "Artículo 79. Impuesto sobre el Valor Añadido."
     ]
   ],
   "granalla": [
@@ -21553,6 +22249,24 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title6",
       "art-88",
       "Artículo 88. Tarifa del Impuesto sobre la Renta de las "
+    ],
+    [
+      "BOE-A-2009-20765",
+      "title6",
+      "art-68",
+      "Artículo 68. Escalas general y complementaria del Impue"
+    ],
+    [
+      "BOE-A-1990-30735",
+      "title2",
+      "art-12",
+      "Artículo 12. Cooperativas de Consumidores y Usuarios."
+    ],
+    [
+      "BOE-A-2008-20744",
+      "title6",
+      "art-67",
+      "Artículo 67. Escalas general y complementaria del Impue"
     ]
   ],
   "grandeza": [
@@ -21609,6 +22323,24 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title6",
       "art-104",
       "Artículo 104. Impuesto sobre Transmisiones Patrimoniale"
+    ],
+    [
+      "BOE-A-2013-13616",
+      "title6",
+      "art-80",
+      "Artículo 80. Escala por transmisiones y rehabilitacione"
+    ],
+    [
+      "BOE-A-2009-20765",
+      "title6",
+      "art-80",
+      "Artículo 80. Escala por transmisiones y rehabilitacione"
+    ],
+    [
+      "BOE-A-2008-20744",
+      "title6",
+      "art-73",
+      "Artículo 73. Escala por transmisiones y rehabilitacione"
     ]
   ],
   "gravoso": [
@@ -21741,6 +22473,18 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title4",
       "art-9",
       "Artículo 9. Procedimiento de conformidad de la producci"
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title20",
+      "art-449-ter",
+      "Artículo 449 ter."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title39",
+      "art-791",
+      "Artículo 791."
     ]
   ],
   "graduara": [
@@ -21923,6 +22667,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title6",
       "art-67",
       "Artículo 67. Sanciones."
+    ],
+    [
+      "BOE-A-2007-22440",
+      "title1",
+      "art-2-bis",
+      "Artículo 2 bis. Factura electrónica en el sector privad"
     ]
   ],
   "grabado": [
@@ -22069,6 +22819,42 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title1",
       "articulo-unico-modificaciones-de-la-ley-organica-del-poder-j",
       "Artículo único. Modificaciones de la Ley Orgánica del P"
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title32",
+      "art-743",
+      "Artículo 743."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title39",
+      "art-790",
+      "Artículo 790."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title48",
+      "art-816",
+      "Artículo 816."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title48",
+      "art-817",
+      "Artículo 817."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title48",
+      "art-823",
+      "Artículo 823."
+    ],
+    [
+      "BOE-A-2023-16650",
+      "title2",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "graduandose": [
@@ -22341,6 +23127,18 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title6",
       "art-284",
       "Artículo 284. Canon de utilización del dominio público "
+    ],
+    [
+      "BOE-A-2009-20765",
+      "title6",
+      "art-69",
+      "Artículo 69. Tipos de gravamen del ahorro."
+    ],
+    [
+      "BOE-A-1990-30735",
+      "title5",
+      "art-40",
+      "Artículo 40. Beneficios fiscales reconocidos."
     ]
   ],
   "grandezas": [
@@ -22409,6 +23207,24 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title1",
       "art-12",
       "Artículo 12. Subsecretaría de la Presidencia, Justicia "
+    ],
+    [
+      "BOE-A-2013-13616",
+      "title6",
+      "art-80",
+      "Artículo 80. Escala por transmisiones y rehabilitacione"
+    ],
+    [
+      "BOE-A-2009-20765",
+      "title6",
+      "art-80",
+      "Artículo 80. Escala por transmisiones y rehabilitacione"
+    ],
+    [
+      "BOE-A-2008-20744",
+      "title6",
+      "art-73",
+      "Artículo 73. Escala por transmisiones y rehabilitacione"
     ]
   ],
   "gravaran": [
@@ -22453,6 +23269,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title6",
       "art-25",
       "Artículo 25. Cuota tributaria."
+    ],
+    [
+      "BOE-A-1999-10035",
+      "title3",
+      "art-31",
+      "Artículo 31. Precios públicos por la realización de inf"
     ]
   ],
   "gradualmente": [
@@ -22655,6 +23477,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title1",
       "art-7-ter",
       "Artículo 7 ter. Planes de ordenación de las granjas."
+    ],
+    [
+      "BOE-A-2020-8296",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "gravan": [
@@ -22831,6 +23659,24 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title4",
       "art-62-quinquies",
       "Artículo 62 quinquies. Medidas de seguridad."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title4",
+      "art-60",
+      "Artículo 60."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title19",
+      "art-325",
+      "Artículo 325."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title32",
+      "art-731-bis",
+      "Artículo 731 bis."
     ]
   ],
   "gravosas": [
@@ -22881,6 +23727,36 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title6",
       "art-220",
       "Artículo 220. Derechos de la representación del estudia"
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title1",
+      "art-6",
+      "Artículo 6."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title4",
+      "art-85",
+      "Artículo 85."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title17",
+      "art-187",
+      "Artículo 187."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title21",
+      "art-502",
+      "Artículo 502."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title23",
+      "art-588-bis-a",
+      "Artículo 588 bis a. Principios rectores."
     ]
   ],
   "graficas": [
@@ -23279,6 +24155,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title4",
       "art-35",
       "Artículo 35."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title18",
+      "art-284",
+      "Artículo 284."
     ]
   ],
   "granada": [
@@ -23425,6 +24307,24 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title1",
       "articulo-octavo-tasas-de-aeropuertos-espanoles-y-navegacion-",
       "Artículo octavo. Tasas de Aeropuertos Españoles y Naveg"
+    ],
+    [
+      "BOE-A-2013-13616",
+      "title6",
+      "art-86",
+      "Artículo 86. Prestaciones Patrimoniales de carácter púb"
+    ],
+    [
+      "BOE-A-2020-15393",
+      "title1",
+      "art-5",
+      "Artículo 5. Creación y constitución de juzgados."
+    ],
+    [
+      "BOE-A-2009-20765",
+      "title6",
+      "art-83",
+      "Artículo 83. Tasa de aproximación."
     ]
   ],
   "graciable": [
@@ -23867,6 +24767,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title1",
       "art-7-ter",
       "Artículo 7 ter. Planes de ordenación de las granjas."
+    ],
+    [
+      "BOE-A-2020-2110",
+      "title2",
+      "art-10",
+      "Artículo 10. Reducción de emisiones en la explotación."
     ]
   ],
   "graciosa": [
@@ -24175,6 +25081,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title29",
       "art-1448",
       "Artículo 1448."
+    ],
+    [
+      "BOE-A-2006-13555",
+      "title3",
+      "art-32",
+      "Artículo 32. Almacenamiento."
     ]
   ],
   "gramofonos": [
@@ -24311,6 +25223,30 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title32",
       "art-1627",
       "Artículo 1627."
+    ],
+    [
+      "BOE-A-2013-13616",
+      "title6",
+      "art-83",
+      "Artículo 83. Tasas en materia de telecomunicaciones."
+    ],
+    [
+      "BOE-A-2011-20638",
+      "title4",
+      "art-9",
+      "Artículo 9. Tasas en materia de telecomunicaciones."
+    ],
+    [
+      "BOE-A-2009-20765",
+      "title6",
+      "art-86",
+      "Artículo 86. Cuantificación de la tasa por reserva del "
+    ],
+    [
+      "BOE-A-2008-20744",
+      "title6",
+      "art-77",
+      "Artículo 77. Cuantificación de la tasa por reserva del "
     ]
   ],
   "gradualidad": [
@@ -24853,6 +25789,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title25",
       "art-859",
       "Artículo 859."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title22",
+      "art-251",
+      "Artículo 251."
     ]
   ],
   "graviten": [
@@ -24953,6 +25895,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title3",
       "art-48",
       "Artículo 48. Objeto, ámbito de aplicación y dotación."
+    ],
+    [
+      "BOE-A-2006-13555",
+      "title5",
+      "art-55",
+      "Artículo 55. Tasa por la realización del ensayo de valo"
     ]
   ],
   "gramatical": [
@@ -25115,6 +26063,72 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title1",
       "articulo-tercero-modificacion-de-la-instruccion-tecnica-comp",
       "Artículo tercero. Modificación de la Instrucción técnic"
+    ]
+  ],
+  "granjeado": [
+    [
+      "BOE-A-2026-7442",
+      "title5",
+      "art-13",
+      "Artículo 13. Requisitos de las personas Académicas de N"
+    ]
+  ],
+  "grabadora": [
+    [
+      "BOE-A-1995-25444",
+      "title3",
+      "art-30",
+      "Artículo 30."
+    ]
+  ],
+  "grabe": [
+    [
+      "BOE-A-1882-6036",
+      "title32",
+      "art-682",
+      "Artículo 682."
+    ]
+  ],
+  "graben": [
+    [
+      "BOE-A-1882-6036",
+      "title32",
+      "art-682",
+      "Artículo 682."
+    ]
+  ],
+  "gramaticales": [
+    [
+      "BOE-A-1994-10830",
+      "title4",
+      "art-110",
+      "Artículo 110."
+    ],
+    [
+      "BOE-A-1994-10830",
+      "title4",
+      "art-115",
+      "Artículo 115."
+    ],
+    [
+      "BOE-A-1994-10830",
+      "title4",
+      "art-125",
+      "Artículo 125."
+    ],
+    [
+      "BOE-A-2023-16650",
+      "title2",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ]
+  ],
+  "grata": [
+    [
+      "BOE-A-2007-19488",
+      "title3",
+      "art-24",
+      "Artículo 24. Condiciones que permiten proponer el cese."
     ]
   ]
 };

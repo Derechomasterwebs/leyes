@@ -2899,6 +2899,18 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title7",
       "art-123",
       "Artículo 123."
+    ],
+    [
+      "BOE-A-2020-11417",
+      "title2",
+      "art-2",
+      "Artículo 2. Exención temporal del requisito de formació"
+    ],
+    [
+      "BOE-A-2026-4518",
+      "title2",
+      "art-4",
+      "Artículo 4. Potestades administrativas."
     ]
   ],
   "agrupar": [
@@ -3093,6 +3105,18 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title3",
       "art-7",
       "Artículo 7."
+    ],
+    [
+      "BOE-A-1994-10830",
+      "title4",
+      "art-116",
+      "Artículo 116."
+    ],
+    [
+      "BOE-A-1994-10830",
+      "title4",
+      "art-126-bis",
+      "Artículo 126 bis."
     ]
   ],
   "agente": [
@@ -5843,6 +5867,36 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title6",
       "art-135",
       "Artículo 135. Criterios de graduación de las sanciones."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title2",
+      "art-14",
+      "Artículo 14."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title4",
+      "art-66",
+      "Artículo 66."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title17",
+      "art-189",
+      "Artículo 189."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title17",
+      "art-190",
+      "Artículo 190."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title34",
+      "art-580",
+      "Artículo 580."
     ]
   ],
   "agencias": [
@@ -8709,6 +8763,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title9",
       "art-80",
       "Artículo 80. Ordenación de puestos de trabajo. Relación"
+    ],
+    [
+      "BOE-A-2011-4817",
+      "title2",
+      "art-3",
+      "Artículo 3. Requisitos de las explotaciones de reses de"
     ]
   ],
   "agroalimentaria": [
@@ -9197,6 +9257,18 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "art-21",
       "Artículo 21. Seguimiento y control."
+    ],
+    [
+      "BOE-A-2020-2110",
+      "title4",
+      "art-19",
+      "Artículo 19. Régimen sancionador."
+    ],
+    [
+      "BOE-A-2020-4666",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "agropecuaria": [
@@ -9265,6 +9337,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title3",
       "art-22",
       "Artículo 22. Cálculo y duración del pago."
+    ],
+    [
+      "BOE-A-2020-2110",
+      "title2",
+      "art-4",
+      "Artículo 4. Responsabilidades en materia de formación, "
     ]
   ],
   "agregados": [
@@ -9839,6 +9917,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "art-6",
       "Artículo 6. Secretaría General de Consumo y Juego."
+    ],
+    [
+      "BOE-A-2008-591",
+      "title4",
+      "art-26-bis",
+      "Artículo 26 bis. Creación de los Centros Nacionales Ins"
     ]
   ],
   "agrario": [
@@ -10471,6 +10555,48 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "art-6",
       "Artículo 6. Vocalías por designación."
+    ],
+    [
+      "BOE-A-2020-5899",
+      "title1",
+      "articulo-cuarto-modificacion-del-real-decreto-1363-2018-de-2",
+      "Artículo cuarto. Modificación del Real Decreto 1363/201"
+    ],
+    [
+      "BOE-A-2020-4666",
+      "title3",
+      "art-17",
+      "Artículo 17. Inscripción de las máquinas."
+    ],
+    [
+      "BOE-A-2011-20638",
+      "title6",
+      "art-13",
+      "Artículo 13. Actualización de las bases y tipos de coti"
+    ],
+    [
+      "BOE-A-2009-20765",
+      "title6",
+      "art-78",
+      "Artículo 78. Impuesto sobre Bienes Inmuebles."
+    ],
+    [
+      "BOE-A-2009-20765",
+      "title8",
+      "art-129",
+      "Artículo 129. Bases y tipos de cotización a la Segurida"
+    ],
+    [
+      "BOE-A-2008-20744",
+      "title6",
+      "art-72",
+      "Artículo 72. Impuesto sobre Bienes Inmuebles."
+    ],
+    [
+      "BOE-A-2008-20744",
+      "title8",
+      "art-120",
+      "Artículo 120. Bases y tipos de cotización a la Segurida"
     ]
   ],
   "agrarias": [
@@ -11633,6 +11759,18 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "art-31",
       "Artículo 31. Ayudas de Estado."
+    ],
+    [
+      "BOE-A-1990-30735",
+      "title2",
+      "art-9",
+      "Artículo 9. Cooperativas Agroalimentarias."
+    ],
+    [
+      "BOE-A-2006-13555",
+      "title4",
+      "art-48",
+      "Artículo 48. Programa nacional de conservación y utiliz"
     ]
   ],
   "agricola": [
@@ -12597,6 +12735,18 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "articulo-septimo-la-comision-general",
       "Artículo séptimo. La Comisión General."
+    ],
+    [
+      "BOE-A-2001-16975",
+      "title1",
+      "art-5",
+      "Artículo 5. El Consejo Rector."
+    ],
+    [
+      "BOE-A-2001-16975",
+      "title1",
+      "art-13",
+      "Artículo 13. La Comisión Delegada para la Investigación"
     ]
   ],
   "agilidad": [
@@ -12863,6 +13013,24 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title3",
       "art-3",
       "Artículo 3. Principios rectores en la selección para el"
+    ],
+    [
+      "BOE-A-2008-591",
+      "title5",
+      "art-30",
+      "Artículo 30. Régimen de personal."
+    ],
+    [
+      "BOE-A-2008-591",
+      "title5",
+      "art-31",
+      "Artículo 31. Acceso y selección de personal."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title22",
+      "art-544-ter",
+      "Artículo 544 ter."
     ]
   ],
   "agrupen": [
@@ -13165,6 +13333,24 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title2",
       "art-1",
       "Artículo 1."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title5",
+      "art-109-bis",
+      "Artículo 109 bis."
+    ],
+    [
+      "BOE-A-2007-22440",
+      "title1",
+      "art-1",
+      "Artículo 1. Medidas de impulso de la factura electrónic"
+    ],
+    [
+      "BOE-A-2007-22440",
+      "title1",
+      "art-2",
+      "Artículo 2. Obligación de disponer de un medio de inter"
     ]
   ],
   "agoten": [
@@ -15647,6 +15833,18 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "art-7",
       "Artículo 7. Beneficiarios."
+    ],
+    [
+      "BOE-A-2013-13616",
+      "title5",
+      "art-54",
+      "Artículo 54. Avales para garantizar valores de renta fi"
+    ],
+    [
+      "BOE-A-2007-21492",
+      "title1",
+      "art-2",
+      "Artículo 2. Personas trabajadoras en inserción."
     ]
   ],
   "agota": [
@@ -16329,6 +16527,30 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title6",
       "art-68",
       "Artículo 68. Programaciones didácticas."
+    ],
+    [
+      "BOE-A-2020-2110",
+      "title2",
+      "art-12",
+      "Artículo 12. Producción en fases."
+    ],
+    [
+      "BOE-A-2020-2110",
+      "title3",
+      "art-14",
+      "Artículo 14. Registro de explotaciones de ganado porcin"
+    ],
+    [
+      "BOE-A-1994-10830",
+      "title4",
+      "art-116",
+      "Artículo 116."
+    ],
+    [
+      "BOE-A-2006-13555",
+      "title3",
+      "art-31",
+      "Artículo 31. Precintado de semillas y plantas de vivero"
     ]
   ],
   "agregada": [
@@ -16949,6 +17171,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title4",
       "art-29",
       "Artículo 29. Definición de los peajes y cánones de los "
+    ],
+    [
+      "BOE-A-2020-2110",
+      "title2",
+      "art-11",
+      "Artículo 11. Registro de Mejores Técnicas Disponibles d"
     ]
   ],
   "agrupando": [
@@ -17375,6 +17603,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title39",
+      "art-790",
+      "Artículo 790."
     ]
   ],
   "agrupados": [
@@ -19693,6 +19927,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title2",
       "art-17",
       "Artículo 17. Programación horaria final."
+    ],
+    [
+      "BOE-A-2026-5713",
+      "title4",
+      "art-9",
+      "Artículo 9. Cálculo de la renta familiar."
     ]
   ],
   "agropecuarios": [
@@ -20757,6 +20997,24 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title3",
       "art-39",
       "Artículo 39. Competencia sancionadora."
+    ],
+    [
+      "BOE-A-2013-13616",
+      "title2",
+      "art-15",
+      "Artículo 15. Módulo económico de distribución de fondos"
+    ],
+    [
+      "BOE-A-2020-2110",
+      "title1",
+      "art-3",
+      "Artículo 3. Clasificación de las explotaciones de ganad"
+    ],
+    [
+      "BOE-A-1999-10035",
+      "title2",
+      "art-10",
+      "Artículo 10. Tasa por inspección y control de funcionam"
     ]
   ],
   "agrupan": [
@@ -20843,6 +21101,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title3",
       "art-17",
       "Artículo 17. Categorías."
+    ],
+    [
+      "BOE-A-2008-20744",
+      "title6",
+      "art-79",
+      "Artículo 79. Tasas Agencia Estatal Boletín Oficial del "
     ]
   ],
   "agricultores": [
@@ -21613,6 +21877,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title7",
       "art-17",
       "Artículo 17."
+    ],
+    [
+      "BOE-A-2006-13555",
+      "title4",
+      "art-51",
+      "Artículo 51. Derechos de los agricultores."
     ]
   ],
   "agotadas": [
@@ -21701,6 +21971,30 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "art-74",
       "Artículo 74. Balance final."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title2",
+      "art-23",
+      "Artículo 23."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title6",
+      "art-113",
+      "Artículo 113."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title20",
+      "art-364",
+      "Artículo 364."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title52",
+      "art-862",
+      "Artículo 862."
     ]
   ],
   "agresor": [
@@ -21727,6 +22021,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title4",
       "art-62-quinquies",
       "Artículo 62 quinquies. Medidas de seguridad."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title22",
+      "art-544-ter",
+      "Artículo 544 ter."
     ]
   ],
   "agresiones": [
@@ -21783,6 +22083,30 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title3",
       "articulo-veintidos",
       "Artículo veintidós."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title7",
+      "art-127-bis",
+      "Artículo 127 bis."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title17",
+      "art-180",
+      "Artículo 180."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title17",
+      "art-187",
+      "Artículo 187."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title17",
+      "art-191",
+      "Artículo 191."
     ]
   ],
   "agotaren": [
@@ -21925,6 +22249,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "art-10",
       "Artículo 10. Procedimiento de concesión del Bono Cultur"
+    ],
+    [
+      "BOE-A-2020-8296",
+      "title1",
+      "art-10",
+      "Artículo 10. Criterios objetivos de concesión de las su"
     ]
   ],
   "agresion": [
@@ -22017,6 +22347,60 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "articulo-unico-modificaciones-de-la-ley-organica-del-poder-j",
       "Artículo único. Modificaciones de la Ley Orgánica del P"
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title2",
+      "art-20",
+      "Artículo 20."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title4",
+      "art-36",
+      "Artículo 36."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title11",
+      "art-148",
+      "Artículo 148."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title17",
+      "art-178",
+      "Artículo 178."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title17",
+      "art-179",
+      "Artículo 179."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title17",
+      "art-180",
+      "Artículo 180."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title17",
+      "art-181",
+      "Artículo 181."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title36",
+      "art-607-bis",
+      "Artículo 607 bis."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title36",
+      "art-611",
+      "Artículo 611."
     ]
   ],
   "agrupado": [
@@ -22055,6 +22439,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "articulo-unico-modificaciones-de-la-ley-organica-del-poder-j",
       "Artículo único. Modificaciones de la Ley Orgánica del P"
+    ],
+    [
+      "BOE-A-2013-13616",
+      "title4",
+      "art-38",
+      "Artículo 38. Determinación inicial de las pensiones del"
     ]
   ],
   "agotados": [
@@ -22397,6 +22787,30 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title4",
       "art-126-ter",
       "Artículo 126 ter. Criterios de diseño y conservación pa"
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title2",
+      "art-23",
+      "Artículo 23."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title4",
+      "art-65",
+      "Artículo 65."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title22",
+      "art-539",
+      "Artículo 539."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title39",
+      "art-792",
+      "Artículo 792."
     ]
   ],
   "agilizar": [
@@ -22567,6 +22981,18 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "art-1",
       "Artículo 1. Contratación de personal laboral de los org"
+    ],
+    [
+      "BOE-A-2020-15393",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2022-15818",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto de la Ley."
     ]
   ],
   "agregaciones": [
@@ -24353,6 +24779,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title2",
       "art-24",
       "Artículo 24."
+    ],
+    [
+      "BOE-A-2001-16975",
+      "title1",
+      "art-18",
+      "Artículo 18. Actos que agotan la vía administrativa."
     ]
   ],
   "agruparan": [
@@ -24485,6 +24917,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title4",
       "art-16",
       "Artículo 16."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title3",
+      "art-31-ter",
+      "Artículo 31 ter."
     ]
   ],
   "agravado": [
@@ -24499,6 +24937,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title11",
       "art-456",
       "Artículo 456. Condena a la cobertura del déficit."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title4",
+      "art-80",
+      "Artículo 80."
     ]
   ],
   "agravacion": [
@@ -24585,6 +25029,24 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title4",
       "art-23",
       "Artículo 23. Infracciones y sanciones."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title4",
+      "art-66",
+      "Artículo 66."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title38",
+      "art-788",
+      "Artículo 788."
+    ],
+    [
+      "BOE-A-1994-10830",
+      "title3",
+      "art-102",
+      "Artículo 102."
     ]
   ],
   "agotar": [
@@ -24731,6 +25193,24 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "art-15",
       "Artículo 15. Instrucción del procedimiento y comisión d"
+    ],
+    [
+      "BOE-A-2013-13616",
+      "title7",
+      "art-117",
+      "Artículo 117. Subvenciones a las Entidades locales por "
+    ],
+    [
+      "BOE-A-2009-20765",
+      "title7",
+      "art-111",
+      "Artículo 111. Subvenciones a las Entidades locales por "
+    ],
+    [
+      "BOE-A-2008-20744",
+      "title7",
+      "art-104",
+      "Artículo 104. Subvenciones a las Entidades locales por "
     ]
   ],
   "agricultora": [
@@ -25359,6 +25839,108 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title25",
       "art-756",
       "Artículo 756."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title8",
+      "art-130",
+      "Artículo 130."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title9",
+      "art-142",
+      "Artículo 142."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title11",
+      "art-147",
+      "Artículo 147."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title11",
+      "art-152",
+      "Artículo 152."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title13",
+      "art-161",
+      "Artículo 161."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title14",
+      "art-171",
+      "Artículo 171."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title14",
+      "art-172",
+      "Artículo 172."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title14",
+      "art-172-ter",
+      "Artículo 172 ter."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title14",
+      "art-172-quater",
+      "Artículo 172 quater."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title15",
+      "art-173",
+      "Artículo 173."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title17",
+      "art-191",
+      "Artículo 191."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title19",
+      "art-201",
+      "Artículo 201."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title21",
+      "art-228",
+      "Artículo 228."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title22",
+      "art-267",
+      "Artículo 267."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title22",
+      "art-287",
+      "Artículo 287."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title22",
+      "art-296",
+      "Artículo 296."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title5",
+      "art-105",
+      "Artículo 105."
     ]
   ],
   "agregue": [
@@ -25925,6 +26507,36 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title3",
       "art-56",
       "Artículo 56. Beneficiarios y requisitos."
+    ],
+    [
+      "BOE-A-2006-13555",
+      "title2",
+      "art-9",
+      "Artículo 9. Requisitos que debe cumplir la variedad par"
+    ],
+    [
+      "BOE-A-2006-13555",
+      "title2",
+      "art-10",
+      "Artículo 10. Valor agronómico o de utilización."
+    ],
+    [
+      "BOE-A-2006-13555",
+      "title2",
+      "art-19",
+      "Artículo 19. Examen técnico."
+    ],
+    [
+      "BOE-A-2006-13555",
+      "title2",
+      "art-23",
+      "Artículo 23. Cancelación."
+    ],
+    [
+      "BOE-A-2006-13555",
+      "title5",
+      "art-55",
+      "Artículo 55. Tasa por la realización del ensayo de valo"
     ]
   ],
   "agronomicas": [
@@ -25969,6 +26581,18 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title3",
       "art-9",
       "Artículo 9. Régimen de incompatibilidades."
+    ],
+    [
+      "BOE-A-2006-13555",
+      "title2",
+      "art-6",
+      "Artículo 6. Limitaciones a la comercialización de varie"
+    ],
+    [
+      "BOE-A-2006-13555",
+      "title2",
+      "art-19",
+      "Artículo 19. Examen técnico."
     ]
   ],
   "agronomica": [
@@ -26001,6 +26625,24 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title5",
       "art-21",
       "Artículo 21. Modificación de los anexos."
+    ],
+    [
+      "BOE-A-2020-2110",
+      "title2",
+      "art-9",
+      "Artículo 9. Gestión de estiércoles en la explotación."
+    ],
+    [
+      "BOE-A-2020-4666",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y fines."
+    ],
+    [
+      "BOE-A-2020-4666",
+      "title2",
+      "art-11",
+      "Artículo 11. Las marcas de calidad."
     ]
   ],
   "agrupadoras": [
@@ -26537,6 +27179,66 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title9",
       "art-196",
       "Artículo 196. Criterios de graduación de las sanciones."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title2",
+      "art-22",
+      "Artículo 22."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title4",
+      "art-52",
+      "Artículo 52."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title4",
+      "art-65",
+      "Artículo 65."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title4",
+      "art-66",
+      "Artículo 66."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title4",
+      "art-67",
+      "Artículo 67."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title28",
+      "art-340-bis",
+      "Artículo 340 bis."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title33",
+      "art-485",
+      "Artículo 485."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title7",
+      "art-142",
+      "Artículo 142."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title30",
+      "art-650",
+      "Artículo 650."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title32",
+      "art-733",
+      "Artículo 733."
     ]
   ],
   "agonistas": [
@@ -27141,6 +27843,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "articulo-segundo",
       "Artículo segundo."
+    ],
+    [
+      "BOE-A-2006-13555",
+      "title2",
+      "art-10",
+      "Artículo 10. Valor agronómico o de utilización."
     ]
   ],
   "aguantarse": [
@@ -27225,6 +27933,24 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title4",
       "art-19",
       "Artículo 19. Competencias."
+    ],
+    [
+      "BOE-A-2013-13616",
+      "title8",
+      "art-128",
+      "Artículo 128. Bases y tipos de cotización a la Segurida"
+    ],
+    [
+      "BOE-A-2009-20765",
+      "title8",
+      "art-129",
+      "Artículo 129. Bases y tipos de cotización a la Segurida"
+    ],
+    [
+      "BOE-A-2008-20744",
+      "title8",
+      "art-120",
+      "Artículo 120. Bases y tipos de cotización a la Segurida"
     ]
   ],
   "aglutina": [
@@ -27261,6 +27987,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "art-12",
       "Artículo 12."
+    ],
+    [
+      "BOE-A-2007-19321",
+      "title3",
+      "art-14",
+      "Artículo 14. Infracciones."
     ]
   ],
   "agresividad": [
@@ -27407,6 +28139,18 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "art-22-bis",
       "Artículo 22 bis. Presencia de los recursos preventivos."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title2",
+      "art-22",
+      "Artículo 22."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title4",
+      "art-66",
+      "Artículo 66."
     ]
   ],
   "agronomia": [
@@ -27483,6 +28227,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y finalidad."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title16",
+      "art-177-bis",
+      "Artículo 177 bis."
     ]
   ],
   "agroseguro": [
@@ -27691,6 +28441,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title5",
       "art-24",
       "Artículo 24. Toma de muestras."
+    ],
+    [
+      "BOE-A-2007-19321",
+      "title2",
+      "art-6",
+      "Artículo 6. Sacrificio o matanza de animales."
     ]
   ],
   "agarrar": [
@@ -27975,6 +28731,18 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title4",
       "art-171",
       "Artículo 171. Procedimiento para la declaración de una "
+    ],
+    [
+      "BOE-A-1964-7544",
+      "title9",
+      "articulo-sesenta-y-siete",
+      "Artículo sesenta y siete."
+    ],
+    [
+      "BOE-A-1994-10830",
+      "title3",
+      "art-102",
+      "Artículo 102."
     ]
   ],
   "agrosilvopastorales": [
@@ -28159,6 +28927,18 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title3",
       "articulo-cuarenta-y-seis",
       "Artículo cuarenta y seis"
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title4",
+      "art-99",
+      "Artículo 99."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title20",
+      "art-366",
+      "Artículo 366."
     ]
   ],
   "aguadas": [
@@ -28265,6 +29045,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "articulo-quinto-modificacion-de-la-instruccion-tecnica-compl",
       "Artículo quinto. Modificación de la Instrucción técnica"
+    ],
+    [
+      "BOE-A-2014-13362",
+      "title1",
+      "art-3",
+      "Artículo 3. Titulares del derecho a obtener la tarjeta "
     ]
   ],
   "agrado": [
@@ -28281,6 +29067,60 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "art-1",
       "Artículo 1."
+    ]
+  ],
+  "aguardara": [
+    [
+      "BOE-A-2009-18004",
+      "title3",
+      "art-36",
+      "Artículo 36. Impedimentos a la entrega."
+    ]
+  ],
+  "agrup": [
+    [
+      "BOE-A-2013-13616",
+      "title8",
+      "art-129",
+      "Artículo 129. Cotización a derechos pasivos y a las Mut"
+    ],
+    [
+      "BOE-A-2011-20638",
+      "title6",
+      "art-14",
+      "Artículo 14. Cotizaciones a derechos pasivos y a las mu"
+    ]
+  ],
+  "agravaran": [
+    [
+      "BOE-A-1995-25444",
+      "title4",
+      "art-65",
+      "Artículo 65."
+    ]
+  ],
+  "agredieren": [
+    [
+      "BOE-A-1995-25444",
+      "title34",
+      "art-550",
+      "Artículo 550."
+    ]
+  ],
+  "agredieran": [
+    [
+      "BOE-A-1995-25444",
+      "title36",
+      "art-607",
+      "Artículo 607."
+    ]
+  ],
+  "agrediere": [
+    [
+      "BOE-A-1994-10830",
+      "title3",
+      "art-102",
+      "Artículo 102."
     ]
   ]
 };

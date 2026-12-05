@@ -24,5 +24,25 @@ window.BOE_SEARCH_SHARDS["dl"] = {
       "articulo-unico",
       "Artículo único."
     ]
+  ],
+  "dlse": [
+    [
+      "BOE-A-2020-17274",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios generales."
+    ],
+    [
+      "BOE-A-2001-16975",
+      "title1",
+      "art-3",
+      "Artículo 3. Funciones."
+    ],
+    [
+      "BOE-A-2001-16975",
+      "title1",
+      "art-9",
+      "Artículo 9. Los centros asesores."
+    ]
   ]
 };

@@ -255,6 +255,18 @@ window.BOE_SEARCH_SHARDS["xv"] = {
       "title5",
       "art-24",
       "Artículo 24. Menciones relativas al envejecimiento del "
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title22",
+      "art-301",
+      "Artículo 301."
+    ],
+    [
+      "BOE-A-2008-20744",
+      "title5",
+      "art-52",
+      "Artículo 52. Asunción de deuda del Ente Público Radiote"
     ]
   ],
   "xviii": [

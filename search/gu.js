@@ -1323,6 +1323,30 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title8",
       "art-74",
       "Artículo 74. Propuestas sancionadoras."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title4",
+      "art-89",
+      "Artículo 89."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title5",
+      "art-108",
+      "Artículo 108."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title33",
+      "art-479",
+      "Artículo 479."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title55",
+      "art-990",
+      "Artículo 990."
     ]
   ],
   "guias": [
@@ -4325,6 +4349,36 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title1",
       "articulo-primero",
       "Artículo primero."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title17",
+      "art-192",
+      "Artículo 192."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title21",
+      "art-223",
+      "Artículo 223."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title21",
+      "art-224",
+      "Artículo 224."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title21",
+      "art-225",
+      "Artículo 225."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title21",
+      "art-229",
+      "Artículo 229."
     ]
   ],
   "guardador": [
@@ -4453,6 +4507,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title4",
       "articulo-treinta-y-ocho",
       "Artículo treinta y ocho."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title17",
+      "art-189",
+      "Artículo 189."
     ]
   ],
   "guardadora": [
@@ -6213,6 +6273,42 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title6",
       "art-28",
       "Artículo 28. Requisitos."
+    ],
+    [
+      "BOE-A-2009-20765",
+      "title3",
+      "art-24",
+      "Artículo 24. Personal del sector público estatal someti"
+    ],
+    [
+      "BOE-A-2008-591",
+      "title5",
+      "art-32",
+      "Artículo 32. Autorización para la realización de labore"
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title22",
+      "art-259",
+      "Artículo 259."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title18",
+      "art-282-bis",
+      "Artículo 282 bis."
+    ],
+    [
+      "BOE-A-1990-30735",
+      "title1",
+      "art-5",
+      "Artículo 5. Junta Consultiva de Régimen Fiscal de las C"
+    ],
+    [
+      "BOE-A-2008-20744",
+      "title3",
+      "art-24",
+      "Artículo 24. Personal del sector público estatal someti"
     ]
   ],
   "gubernativas": [
@@ -6383,6 +6479,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title10",
       "art-88",
       "Artículo 88. Modalidades y reglas de concesión."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title4",
+      "art-34",
+      "Artículo 34."
     ]
   ],
   "guarde": [
@@ -6637,6 +6739,42 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title6",
       "art-29",
       "Artículo 29. Fases del proceso selectivo."
+    ],
+    [
+      "BOE-A-2013-13616",
+      "title4",
+      "art-43",
+      "Artículo 43. Limitación del importe de la revalorizació"
+    ],
+    [
+      "BOE-A-2009-20765",
+      "title4",
+      "art-46",
+      "Artículo 46. Limitación del importe de la revalorizació"
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title2",
+      "art-21",
+      "Artículo 21."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title7",
+      "art-128",
+      "Artículo 128."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title8",
+      "art-130",
+      "Artículo 130."
+    ],
+    [
+      "BOE-A-2008-20744",
+      "title4",
+      "art-46",
+      "Artículo 46. Limitación del importe de la revalorizació"
     ]
   ],
   "guie": [
@@ -7223,6 +7361,24 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title4",
       "art-16",
       "Artículo 16. Beneficiarios."
+    ],
+    [
+      "BOE-A-2007-21492",
+      "title1",
+      "art-2",
+      "Artículo 2. Personas trabajadoras en inserción."
+    ],
+    [
+      "BOE-A-2026-5714",
+      "title1",
+      "art-2",
+      "Artículo 2. Documentación a aportar para obtener el rec"
+    ],
+    [
+      "BOE-A-2026-4520",
+      "title1",
+      "art-3",
+      "Artículo 3. Funciones."
     ]
   ],
   "guerra": [
@@ -9613,6 +9769,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title3",
       "art-15",
       "Artículo 15. Requisitos generales de las personas aspir"
+    ],
+    [
+      "BOE-A-2026-4518",
+      "title4",
+      "art-20",
+      "Artículo 20. Funcionamiento del Consejo."
     ]
   ],
   "guiara": [
@@ -9877,6 +10039,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title2",
       "art-5",
       "Artículo 5. Oficinas para la evaluación de las tecnolog"
+    ],
+    [
+      "BOE-A-2023-16650",
+      "title2",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "guardas": [
@@ -9951,6 +10119,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title6",
       "art-363",
       "Artículo 363."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title18",
+      "art-283",
+      "Artículo 283."
     ]
   ],
   "guinovart": [
@@ -10047,6 +10221,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title4",
       "art-49-bis",
       "Artículo 49 bis. Orden de preferencia de usos privativo"
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title21",
+      "art-221",
+      "Artículo 221."
     ]
   ],
   "guarismos": [
@@ -10763,6 +10943,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title1",
       "articulo-segundo-modificacion-de-la-ley-de-enjuiciamiento-cr",
       "Artículo segundo. Modificación de la Ley de Enjuiciamie"
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title25",
+      "art-598",
+      "Artículo 598."
     ]
   ],
   "guadalajara": [
@@ -11191,6 +11377,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title4",
       "art-36",
       "Artículo 36. Determinación inicial de las pensiones del"
+    ],
+    [
+      "BOE-A-2013-13616",
+      "title4",
+      "art-38",
+      "Artículo 38. Determinación inicial de las pensiones del"
     ]
   ],
   "guardase": [
@@ -11595,6 +11787,18 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title4",
       "art-20",
       "Artículo 20. Detección de tecnologías emergentes."
+    ],
+    [
+      "BOE-A-2023-16650",
+      "title3",
+      "art-15",
+      "Artículo 15. Participación política."
+    ],
+    [
+      "BOE-A-2023-16650",
+      "title4",
+      "art-23",
+      "Artículo 23. Participación política."
     ]
   ],
   "guardada": [
@@ -11849,6 +12053,14 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title1",
       "art-3",
       "Artículo 3. Requisitos de las setas comercializadas."
+    ]
+  ],
+  "guardagujas": [
+    [
+      "BOE-A-1882-6036",
+      "title20",
+      "art-422",
+      "Artículo 422."
     ]
   ]
 };

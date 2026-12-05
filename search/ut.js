@@ -5545,6 +5545,12 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title3",
       "art-15",
       "Artículo 15."
+    ],
+    [
+      "BOE-A-2020-4666",
+      "title2",
+      "art-14",
+      "Artículo 14. Uso de las marcas de calidad."
     ]
   ],
   "utiles": [
@@ -6147,6 +6153,54 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title8",
       "art-68",
       "Artículo 68."
+    ],
+    [
+      "BOE-A-2013-13616",
+      "title4",
+      "art-47",
+      "Artículo 47. Pensiones del extinguido Seguro Obligatori"
+    ],
+    [
+      "BOE-A-2011-20638",
+      "title3",
+      "art-5",
+      "Artículo 5. Normas sobre determinación y revalorización"
+    ],
+    [
+      "BOE-A-2009-20765",
+      "title4",
+      "art-49",
+      "Artículo 49. Pensiones del extinguido Seguro Obligatori"
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title22",
+      "art-262",
+      "Artículo 262."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title22",
+      "art-288-bis",
+      "Artículo 288 bis."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title30",
+      "art-400",
+      "Artículo 400."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title23",
+      "art-588-bis-a",
+      "Artículo 588 bis a. Principios rectores."
+    ],
+    [
+      "BOE-A-2008-20744",
+      "title4",
+      "art-49",
+      "Artículo 49. Pensiones del extinguido Seguro Obligatori"
     ]
   ],
   "utilizaran": [
@@ -8055,6 +8109,12 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title4",
       "art-37",
       "Artículo 37."
+    ],
+    [
+      "BOE-A-2011-4817",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "utilizan": [
@@ -8597,6 +8657,42 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title1",
       "articulo-undecimo-modificacion-del-reglamento-de-instalacion",
       "Artículo undécimo. Modificación del Reglamento de insta"
+    ],
+    [
+      "BOE-A-2011-4038",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title22",
+      "art-235",
+      "Artículo 235."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title22",
+      "art-298",
+      "Artículo 298."
+    ],
+    [
+      "BOE-A-2023-16650",
+      "title2",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2023-16650",
+      "title2",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2007-19321",
+      "title2",
+      "art-7",
+      "Artículo 7. Centros o establecimientos destinados a la "
     ]
   ],
   "utilicen": [
@@ -10439,6 +10535,12 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title5",
       "art-18",
       "Artículo 18. Actas de las sesiones."
+    ],
+    [
+      "BOE-A-2026-4518",
+      "title4",
+      "art-20",
+      "Artículo 20. Funcionamiento del Consejo."
     ]
   ],
   "utilizada": [
@@ -14375,6 +14477,12 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title1",
       "articulo-unico-modificaciones-de-la-ley-organica-del-poder-j",
       "Artículo único. Modificaciones de la Ley Orgánica del P"
+    ],
+    [
+      "BOE-A-2023-16650",
+      "title2",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "utensilios": [
@@ -15205,6 +15313,18 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title1",
       "articulo-noveno-modificacion-de-la-instruccion-tecnica-compl",
       "Artículo noveno. Modificación de la Instrucción Técnica"
+    ],
+    [
+      "BOE-A-2013-13616",
+      "title6",
+      "art-83",
+      "Artículo 83. Tasas en materia de telecomunicaciones."
+    ],
+    [
+      "BOE-A-2011-20638",
+      "title4",
+      "art-9",
+      "Artículo 9. Tasas en materia de telecomunicaciones."
     ]
   ],
   "utilizandolas": [
@@ -15665,6 +15785,30 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title4",
       "art-116",
       "Artículo 116. Compatibilidad de los regímenes de pagos "
+    ],
+    [
+      "BOE-A-2013-13616",
+      "title6",
+      "art-83",
+      "Artículo 83. Tasas en materia de telecomunicaciones."
+    ],
+    [
+      "BOE-A-2011-20638",
+      "title4",
+      "art-9",
+      "Artículo 9. Tasas en materia de telecomunicaciones."
+    ],
+    [
+      "BOE-A-2009-20765",
+      "title6",
+      "art-86",
+      "Artículo 86. Cuantificación de la tasa por reserva del "
+    ],
+    [
+      "BOE-A-2008-20744",
+      "title6",
+      "art-77",
+      "Artículo 77. Cuantificación de la tasa por reserva del "
     ]
   ],
   "uti": [
@@ -15775,6 +15919,12 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title6",
       "art-47",
       "Artículo 47."
+    ],
+    [
+      "BOE-A-2020-2110",
+      "title2",
+      "art-5",
+      "Artículo 5. Condiciones sobre bioseguridad, infraestruc"
     ]
   ],
   "uterinos": [
@@ -15789,6 +15939,18 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title7",
       "art-144",
       "Artículo 144."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title5",
+      "art-102",
+      "Artículo 102."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title20",
+      "art-416",
+      "Artículo 416."
     ]
   ],
   "utileria": [
@@ -15839,6 +16001,12 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title4",
       "art-11",
       "Artículo 11. Requisitos higiénico-sanitarios."
+    ],
+    [
+      "BOE-A-2020-2110",
+      "title2",
+      "art-5",
+      "Artículo 5. Condiciones sobre bioseguridad, infraestruc"
     ]
   ],
   "utilizaron": [
@@ -15937,6 +16105,24 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title28",
       "art-1352",
       "Artículo 1352."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title17",
+      "art-194",
+      "Artículo 194."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title21",
+      "art-232",
+      "Artículo 232."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title22",
+      "art-248",
+      "Artículo 248."
     ]
   ],
   "utilizare": [
@@ -15945,6 +16131,42 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title20",
       "art-544",
       "Artículo 544."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title17",
+      "art-189",
+      "Artículo 189."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title22",
+      "art-244",
+      "Artículo 244."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title33",
+      "art-491",
+      "Artículo 491."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title33",
+      "art-536",
+      "Artículo 536."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title35",
+      "art-602",
+      "Artículo 602."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title4",
+      "art-79",
+      "Artículo 79."
     ]
   ],
   "utilizaba": [
@@ -15953,6 +16175,22 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title2",
       "art-3",
       "Artículo 3. Violación de secretos empresariales."
+    ]
+  ],
+  "utilizadores": [
+    [
+      "BOE-A-2020-4666",
+      "title3",
+      "art-17",
+      "Artículo 17. Inscripción de las máquinas."
+    ]
+  ],
+  "utilizandolo": [
+    [
+      "BOE-A-1882-6036",
+      "title20",
+      "art-384",
+      "Artículo 384."
     ]
   ]
 };

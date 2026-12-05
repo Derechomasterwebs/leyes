@@ -377,6 +377,12 @@ window.BOE_SEARCH_SHARDS["eb"] = {
       "title8",
       "art-131",
       "Artículo 131. Cotización a derechos pasivos y a las Mut"
+    ],
+    [
+      "BOE-A-2009-20765",
+      "title3",
+      "art-23",
+      "Artículo 23. Oferta de Empleo Público u otro instrument"
     ]
   ],
   "eba": [
@@ -401,6 +407,14 @@ window.BOE_SEARCH_SHARDS["eb"] = {
       "title5",
       "art-116",
       "Artículo 116. Declaración de interés general de determi"
+    ]
+  ],
+  "ebrio": [
+    [
+      "BOE-A-1995-25444",
+      "title6",
+      "art-118",
+      "Artículo 118."
     ]
   ]
 };

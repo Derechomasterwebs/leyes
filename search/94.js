@@ -91,6 +91,108 @@ window.BOE_SEARCH_SHARDS["94"] = {
       "title1",
       "art-9",
       "Artículo 9. Actualización de las entregas a cuenta de l"
+    ],
+    [
+      "BOE-A-2013-13616",
+      "title7",
+      "art-102",
+      "Artículo 102. Determinación de las entregas a cuenta."
+    ],
+    [
+      "BOE-A-2013-13616",
+      "title7",
+      "art-103",
+      "Artículo 103. Liquidación definitiva."
+    ],
+    [
+      "BOE-A-2013-13616",
+      "title7",
+      "art-104",
+      "Artículo 104. Participación de los municipios en los tr"
+    ],
+    [
+      "BOE-A-2013-13616",
+      "title7",
+      "art-110",
+      "Artículo 110. Determinación de las entregas a cuenta."
+    ],
+    [
+      "BOE-A-2013-13616",
+      "title7",
+      "art-111",
+      "Artículo 111. Liquidación definitiva."
+    ],
+    [
+      "BOE-A-2013-13616",
+      "title7",
+      "art-112",
+      "Artículo 112. Determinación de las entregas a cuenta."
+    ],
+    [
+      "BOE-A-2013-13616",
+      "title7",
+      "art-113",
+      "Artículo 113. Liquidación definitiva."
+    ],
+    [
+      "BOE-A-2009-20765",
+      "title7",
+      "art-97",
+      "Artículo 97. Liquidación definitiva."
+    ],
+    [
+      "BOE-A-2009-20765",
+      "title7",
+      "art-98",
+      "Artículo 98. Participación de los municipios en los tri"
+    ],
+    [
+      "BOE-A-2009-20765",
+      "title7",
+      "art-105",
+      "Artículo 105. Liquidación definitiva."
+    ],
+    [
+      "BOE-A-2009-20765",
+      "title7",
+      "art-106",
+      "Artículo 106. Determinación de las entregas a cuenta."
+    ],
+    [
+      "BOE-A-2009-20765",
+      "title7",
+      "art-107",
+      "Artículo 107. Liquidación definitiva."
+    ],
+    [
+      "BOE-A-2008-20744",
+      "title7",
+      "art-90",
+      "Artículo 90. Liquidación definitiva."
+    ],
+    [
+      "BOE-A-2008-20744",
+      "title7",
+      "art-91",
+      "Artículo 91. Participación de los municipios en los tri"
+    ],
+    [
+      "BOE-A-2008-20744",
+      "title7",
+      "art-98",
+      "Artículo 98. Liquidación definitiva."
+    ],
+    [
+      "BOE-A-2008-20744",
+      "title7",
+      "art-99",
+      "Artículo 99. Determinación de las entregas a cuenta."
+    ],
+    [
+      "BOE-A-2008-20744",
+      "title7",
+      "art-100",
+      "Artículo 100. Liquidación definitiva."
     ]
   ],
   "942n": [
@@ -141,6 +243,48 @@ window.BOE_SEARCH_SHARDS["94"] = {
       "title7",
       "art-121",
       "Artículo 121. Otras compensaciones y subvenciones a las"
+    ],
+    [
+      "BOE-A-2013-13616",
+      "title7",
+      "art-117",
+      "Artículo 117. Subvenciones a las Entidades locales por "
+    ],
+    [
+      "BOE-A-2013-13616",
+      "title7",
+      "art-118",
+      "Artículo 118. Compensación a los Ayuntamientos de los b"
+    ],
+    [
+      "BOE-A-2013-13616",
+      "title7",
+      "art-119",
+      "Artículo 119. Otras compensaciones y subvenciones a las"
+    ],
+    [
+      "BOE-A-2009-20765",
+      "title7",
+      "art-113",
+      "Artículo 113. Otras subvenciones a las Entidades locale"
+    ],
+    [
+      "BOE-A-2009-20765",
+      "title7",
+      "art-118",
+      "Artículo 118. Financiación de instituciones del municip"
+    ],
+    [
+      "BOE-A-2008-20744",
+      "title7",
+      "art-106",
+      "Artículo 106. Otras subvenciones a las Entidades locale"
+    ],
+    [
+      "BOE-A-2008-20744",
+      "title7",
+      "art-111",
+      "Artículo 111. Financiación de instituciones del Municip"
     ]
   ],
   "941m": [
@@ -197,6 +341,60 @@ window.BOE_SEARCH_SHARDS["94"] = {
       "title1",
       "art-7",
       "Artículo 7. Actualización de entregas a cuenta de comun"
+    ],
+    [
+      "BOE-A-2013-13616",
+      "title7",
+      "art-124",
+      "Artículo 124. Entregas a cuenta del Fondo de Suficienci"
+    ],
+    [
+      "BOE-A-2013-13616",
+      "title7",
+      "art-125",
+      "Artículo 125. Liquidación definitiva de los recursos de"
+    ],
+    [
+      "BOE-A-2011-20638",
+      "title5",
+      "art-11",
+      "Artículo 11. Entregas a cuenta del Fondo de Suficiencia"
+    ],
+    [
+      "BOE-A-2009-20765",
+      "title7",
+      "art-121",
+      "Artículo 121. Entregas a cuenta del Fondo de Suficienci"
+    ],
+    [
+      "BOE-A-2009-20765",
+      "title7",
+      "art-122",
+      "Artículo 122. Liquidación definitiva de los recursos de"
+    ],
+    [
+      "BOE-A-2009-20765",
+      "title7",
+      "art-123",
+      "Artículo 123. Garantía de financiación de los servicios"
+    ],
+    [
+      "BOE-A-2008-20744",
+      "title7",
+      "art-113",
+      "Artículo 113. Entregas a cuenta del Fondo de Suficienci"
+    ],
+    [
+      "BOE-A-2008-20744",
+      "title7",
+      "art-114",
+      "Artículo 114. Liquidación definitiva del Fondo de Sufic"
+    ],
+    [
+      "BOE-A-2008-20744",
+      "title7",
+      "art-115",
+      "Artículo 115. Garantía de financiación de los servicios"
     ]
   ],
   "941o": [
@@ -211,6 +409,48 @@ window.BOE_SEARCH_SHARDS["94"] = {
       "title7",
       "art-114",
       "Artículo 114. Dotación de Compensación de Insularidad."
+    ],
+    [
+      "BOE-A-2009-20765",
+      "title1",
+      "art-11",
+      "Artículo 11. Competencias específicas en materia de mod"
+    ],
+    [
+      "BOE-A-2009-20765",
+      "title7",
+      "art-126",
+      "Artículo 126. Dotación Complementaria para la Financiac"
+    ],
+    [
+      "BOE-A-2009-20765",
+      "title7",
+      "art-127",
+      "Artículo 127. Dotación de Compensación de Insularidad."
+    ],
+    [
+      "BOE-A-2009-20765",
+      "title7",
+      "art-128",
+      "Artículo 128. Anticipo a cuenta de los recursos previst"
+    ],
+    [
+      "BOE-A-2008-20744",
+      "title1",
+      "art-10",
+      "Artículo 10. Competencias específicas en materia de mod"
+    ],
+    [
+      "BOE-A-2008-20744",
+      "title7",
+      "art-118",
+      "Artículo 118. Dotación Complementaria para la Financiac"
+    ],
+    [
+      "BOE-A-2008-20744",
+      "title7",
+      "art-119",
+      "Artículo 119. Dotación de Compensación de Insularidad."
     ]
   ],
   "942a": [
@@ -219,6 +459,14 @@ window.BOE_SEARCH_SHARDS["94"] = {
       "title2",
       "art-7",
       "Artículo 7. Régimen de ayudas a entidades locales para "
+    ]
+  ],
+  "941n": [
+    [
+      "BOE-A-2013-13616",
+      "title7",
+      "art-127",
+      "Artículo 127. Fondos de Compensación Interterritorial."
     ]
   ]
 };

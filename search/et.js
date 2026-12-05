@@ -709,6 +709,18 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title10",
       "art-85",
       "Artículo 85. Composición."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title14",
+      "art-170",
+      "Artículo 170."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title36",
+      "art-607",
+      "Artículo 607."
     ]
   ],
   "etiquetado": [
@@ -3079,6 +3091,36 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title6",
       "art-37",
       "Artículo 37. Incumplimiento formal."
+    ],
+    [
+      "BOE-A-2011-4038",
+      "title1",
+      "art-10",
+      "Artículo 10. Presunción de conformidad y normas armoniz"
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title23",
+      "art-588-ter-d",
+      "Artículo 588 ter d. Solicitud de autorización judicial."
+    ],
+    [
+      "BOE-A-2006-13555",
+      "title3",
+      "art-31",
+      "Artículo 31. Precintado de semillas y plantas de vivero"
+    ],
+    [
+      "BOE-A-2006-13555",
+      "title6",
+      "art-58",
+      "Artículo 58. Responsabilidad por infracciones."
+    ],
+    [
+      "BOE-A-2006-13555",
+      "title6",
+      "art-62",
+      "Artículo 62. Infracciones muy graves."
     ]
   ],
   "etapas": [
@@ -3921,6 +3963,42 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title6",
       "art-68",
       "Artículo 68. Programaciones didácticas."
+    ],
+    [
+      "BOE-A-2011-4038",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2020-11417",
+      "title4",
+      "art-15",
+      "Artículo 15. Medidas excepcionales sobre las condicione"
+    ],
+    [
+      "BOE-A-1964-7544",
+      "title6",
+      "articulo-treinta-y-ocho",
+      "Artículo treinta y ocho."
+    ],
+    [
+      "BOE-A-2023-16650",
+      "title3",
+      "art-12",
+      "Artículo 12. Acceso a los bienes y servicios a disposic"
+    ],
+    [
+      "BOE-A-2023-16650",
+      "title4",
+      "art-20",
+      "Artículo 20. Acceso a los bienes y servicios a disposic"
+    ],
+    [
+      "BOE-A-2023-16650",
+      "title5",
+      "art-27",
+      "Artículo 27. Centros de referencia estatal."
     ]
   ],
   "etiquetada": [
@@ -5461,6 +5539,12 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title4",
       "art-6",
       "Artículo 6. Principios básicos de actuación."
+    ],
+    [
+      "BOE-A-2008-591",
+      "title3",
+      "art-17",
+      "Artículo 17. Comité de Ética."
     ]
   ],
   "etiquetas": [
@@ -5919,6 +6003,30 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title4",
       "art-21",
       "Artículo 21. Términos tradicionales."
+    ],
+    [
+      "BOE-A-2011-4038",
+      "title1",
+      "art-10",
+      "Artículo 10. Presunción de conformidad y normas armoniz"
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title23",
+      "art-588-ter-l",
+      "Artículo 588 ter l. Identificación de los terminales me"
+    ],
+    [
+      "BOE-A-2006-13555",
+      "title3",
+      "art-31",
+      "Artículo 31. Precintado de semillas y plantas de vivero"
+    ],
+    [
+      "BOE-A-2006-13555",
+      "title6",
+      "art-61",
+      "Artículo 61. Infracciones graves."
     ]
   ],
   "etico": [
@@ -6433,6 +6541,18 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title2",
       "art-15",
       "Artículo 15. Derecho a la igualdad de trato y no discri"
+    ],
+    [
+      "BOE-A-2013-13616",
+      "title6",
+      "art-74",
+      "Artículo 74. Exenciones en operaciones interiores."
+    ],
+    [
+      "BOE-A-2007-21492",
+      "title1",
+      "art-2",
+      "Artículo 2. Personas trabajadoras en inserción."
     ]
   ],
   "etilico": [
@@ -7029,6 +7149,54 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title4",
       "art-6",
       "Artículo 6. Principios básicos de actuación."
+    ],
+    [
+      "BOE-A-2008-591",
+      "title3",
+      "art-7",
+      "Artículo 7. Órganos de gobierno, ejecutivos y de apoyo."
+    ],
+    [
+      "BOE-A-2008-591",
+      "title3",
+      "art-17",
+      "Artículo 17. Comité de Ética."
+    ],
+    [
+      "BOE-A-2026-4518",
+      "title2",
+      "art-3",
+      "Artículo 3. Autonomía e independencia."
+    ],
+    [
+      "BOE-A-2026-4518",
+      "title3",
+      "art-9",
+      "Artículo 9. Transparencia y publicidad."
+    ],
+    [
+      "BOE-A-2026-4518",
+      "title4",
+      "art-18",
+      "Artículo 18. Consejo."
+    ],
+    [
+      "BOE-A-2026-4518",
+      "title4",
+      "art-19",
+      "Artículo 19. Funciones del Consejo."
+    ],
+    [
+      "BOE-A-2026-4518",
+      "title4",
+      "art-20",
+      "Artículo 20. Funcionamiento del Consejo."
+    ],
+    [
+      "BOE-A-2026-4518",
+      "title5",
+      "art-42",
+      "Artículo 42. Código de Conducta Ética."
     ]
   ],
   "etiquetados": [
@@ -7133,6 +7301,12 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title2",
       "art-3",
       "Artículo 3. Obligación de etiquetar."
+    ],
+    [
+      "BOE-A-2006-13555",
+      "title3",
+      "art-31",
+      "Artículo 31. Precintado de semillas y plantas de vivero"
     ]
   ],
   "etnica": [
@@ -7183,6 +7357,12 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title2",
       "art-18",
       "Artículo 18. Modificación de la Ley 62/2003, de 30 de d"
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title36",
+      "art-607-bis",
+      "Artículo 607 bis."
     ]
   ],
   "etnicidad": [
@@ -7447,6 +7627,42 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title4",
       "art-20",
       "Artículo 20. Anverso y reverso de las entradas."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title2",
+      "art-22",
+      "Artículo 22."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title25",
+      "art-314",
+      "Artículo 314."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title33",
+      "art-510",
+      "Artículo 510."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title33",
+      "art-511",
+      "Artículo 511."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title33",
+      "art-512",
+      "Artículo 512."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title33",
+      "art-515",
+      "Artículo 515."
     ]
   ],
   "etnicos": [
@@ -7497,6 +7713,12 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title4",
       "art-7",
       "Artículo 7. Principios generales."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title36",
+      "art-607-bis",
+      "Artículo 607 bis."
     ]
   ],
   "etarias": [
@@ -7667,6 +7889,12 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title2",
       "art-30",
       "Art. 30. Obligaciones del operador del muelle."
+    ],
+    [
+      "BOE-A-2006-13555",
+      "title3",
+      "art-31",
+      "Artículo 31. Precintado de semillas y plantas de vivero"
     ]
   ],
   "eter": [
@@ -7827,6 +8055,30 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title5",
       "art-27",
       "Artículo 27. Financiación del Sistema para la evaluació"
+    ],
+    [
+      "BOE-A-2013-13616",
+      "title6",
+      "art-83",
+      "Artículo 83. Tasas en materia de telecomunicaciones."
+    ],
+    [
+      "BOE-A-2011-20638",
+      "title4",
+      "art-9",
+      "Artículo 9. Tasas en materia de telecomunicaciones."
+    ],
+    [
+      "BOE-A-2009-20765",
+      "title6",
+      "art-86",
+      "Artículo 86. Cuantificación de la tasa por reserva del "
+    ],
+    [
+      "BOE-A-2008-20744",
+      "title6",
+      "art-77",
+      "Artículo 77. Cuantificación de la tasa por reserva del "
     ]
   ],
   "etologicas": [
@@ -7853,6 +8105,12 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title2",
       "art-6",
       "Artículo 6. Condiciones generales de alojamiento y cuid"
+    ],
+    [
+      "BOE-A-2007-19321",
+      "title2",
+      "art-4",
+      "Artículo 4. Explotaciones de animales."
     ]
   ],
   "etologia": [

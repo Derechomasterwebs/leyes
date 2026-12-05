@@ -103,6 +103,12 @@ window.BOE_SEARCH_SHARDS["eh"] = {
       "title1",
       "art-21",
       "Artículo 21. Justificación de los gastos y solicitud de"
+    ],
+    [
+      "BOE-A-2026-4518",
+      "title6",
+      "art-52",
+      "Artículo 52. Contabilidad."
     ]
   ]
 };

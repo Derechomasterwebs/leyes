@@ -859,6 +859,24 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title2",
       "art-122",
       "Artículo 122. Actuaciones subvencionables."
+    ],
+    [
+      "BOE-A-2011-4817",
+      "title2",
+      "art-5",
+      "Artículo 5. Calificación o estatuto sanitario."
+    ],
+    [
+      "BOE-A-2011-4817",
+      "title3",
+      "art-10",
+      "Artículo 10. Especialidades en el movimiento de animale"
+    ],
+    [
+      "BOE-A-2011-4817",
+      "title3",
+      "art-12",
+      "Artículo 12. Régimen especial de movimiento y pruebas s"
     ]
   ],
   "errores": [
@@ -2809,6 +2827,12 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title4",
       "art-25",
       "Artículo 25. Medidas de recuperación del potencial prod"
+    ],
+    [
+      "BOE-A-2006-13555",
+      "title1",
+      "art-3",
+      "Artículo 3. Concepto de semillas, plantas de vivero y v"
     ]
   ],
   "erradicar": [
@@ -3071,6 +3095,12 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title2",
       "art-10",
       "Artículo 10. Documentación acreditativa."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title7",
+      "art-127-quater",
+      "Artículo 127 quater."
     ]
   ],
   "erupciones": [
@@ -3211,6 +3241,12 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title4",
       "art-35",
       "Artículo 35."
+    ],
+    [
+      "BOE-A-2026-5713",
+      "title4",
+      "art-11",
+      "Artículo 11. Otros umbrales indicativos."
     ]
   ],
   "erario": [
@@ -3379,6 +3415,12 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title4",
       "art-58",
       "Artículo 58. Principios generales."
+    ],
+    [
+      "BOE-A-2006-13555",
+      "title6",
+      "art-58",
+      "Artículo 58. Responsabilidad por infracciones."
     ]
   ],
   "eruptivos": [
@@ -4227,6 +4269,18 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title8",
       "art-130",
       "Artículo 130. Bases y tipos de cotización a la Segurida"
+    ],
+    [
+      "BOE-A-2013-13616",
+      "title8",
+      "art-128",
+      "Artículo 128. Bases y tipos de cotización a la Segurida"
+    ],
+    [
+      "BOE-A-2011-20638",
+      "title6",
+      "art-13",
+      "Artículo 13. Actualización de las bases y tipos de coti"
     ]
   ],
   "eresma": [
@@ -4277,6 +4331,12 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title9",
       "art-34-5",
       "Artículo 34. Desbordamientos de las redes de saneamient"
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title29",
+      "art-353",
+      "Artículo 353."
     ]
   ],
   "erosiva": [
@@ -4415,6 +4475,14 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title3",
       "art-21",
       "Artículo 21. Objeto del programa."
+    ]
+  ],
+  "erradicadas": [
+    [
+      "BOE-A-2026-5877",
+      "title1",
+      "art-11",
+      "Artículo 11. Investigación y restauración."
     ]
   ]
 };

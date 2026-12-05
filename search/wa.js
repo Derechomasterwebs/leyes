@@ -13,6 +13,12 @@ window.BOE_SEARCH_SHARDS["wa"] = {
       "title4",
       "art-69",
       "Artículo 69. Modificación de la disposición adicional v"
+    ],
+    [
+      "BOE-A-2021-20371",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "warrants": [

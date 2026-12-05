@@ -15875,6 +15875,24 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title7",
       "art-70",
       "Artículo 70. Documentación justificativa."
+    ],
+    [
+      "BOE-A-2009-18004",
+      "title9",
+      "art-79",
+      "Artículo 79. Plazos generales."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title31",
+      "art-668",
+      "Artículo 668."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title34",
+      "art-766",
+      "Artículo 766."
     ]
   ],
   "jurisdiccional": [
@@ -23201,6 +23219,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title3",
       "art-32",
       "Artículo 32. Suspensión de cuentas de juego por autoexc"
+    ],
+    [
+      "BOE-A-2009-20765",
+      "title6",
+      "art-81",
+      "Artículo 81. Tasas."
     ]
   ],
   "jugadores": [
@@ -23413,6 +23437,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title1",
       "art-8",
       "Artículo 8. Dirección General de Ordenación del Juego."
+    ],
+    [
+      "BOE-A-2009-20765",
+      "title6",
+      "art-81",
+      "Artículo 81. Tasas."
     ]
   ],
   "jugada": [
@@ -23923,6 +23953,48 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title1",
       "art-8",
       "Artículo 8. Gastos subvencionables."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title14",
+      "art-172",
+      "Artículo 172."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title11",
+      "art-235",
+      "Artículo 235."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title20",
+      "art-359",
+      "Artículo 359."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title20",
+      "art-360",
+      "Artículo 360."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title20",
+      "art-470",
+      "Artículo 470."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title44",
+      "art-802",
+      "Artículo 802."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title54",
+      "art-968",
+      "Artículo 968."
     ]
   ],
   "justifican": [
@@ -24609,6 +24681,42 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title6",
       "art-33",
       "Artículo 33. Compromiso de permanencia."
+    ],
+    [
+      "BOE-A-2009-18004",
+      "title4",
+      "art-44",
+      "Artículo 44. Depósito de las mercancías en los supuesto"
+    ],
+    [
+      "BOE-A-2010-17861",
+      "title4",
+      "art-34",
+      "Artículo 34. Debates y votaciones."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title21",
+      "art-506",
+      "Artículo 506."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title21",
+      "art-527",
+      "Artículo 527."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title23",
+      "art-588-ter-j",
+      "Artículo 588 ter j. Datos obrantes en archivos automati"
+    ],
+    [
+      "BOE-A-2025-7097",
+      "title2",
+      "art-7",
+      "Artículo 7. Atribuciones y deberes de las personas que "
     ]
   ],
   "jubilacion": [
@@ -25699,6 +25807,18 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title13",
       "art-87",
       "Artículo 87. Funcionarios jubilados."
+    ],
+    [
+      "BOE-A-2013-13616",
+      "title4",
+      "art-38",
+      "Artículo 38. Determinación inicial de las pensiones del"
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title7",
+      "art-155",
+      "Artículo 155."
     ]
   ],
   "justifique": [
@@ -27209,6 +27329,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title4",
       "art-12",
       "Artículo 12. Obligaciones y responsabilidades."
+    ],
+    [
+      "BOE-A-2013-13616",
+      "title5",
+      "art-49",
+      "Artículo 49. Operaciones de crédito autorizadas a organ"
     ]
   ],
   "justificaron": [
@@ -27493,6 +27619,42 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title9",
       "art-38",
       "Artículo 38. Control de eficacia y supervisión continua"
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title21",
+      "art-504",
+      "Artículo 504."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title23",
+      "art-579",
+      "Artículo 579. De la correspondencia escrita o telegráfi"
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title23",
+      "art-588-bis-j",
+      "Artículo 588 bis j. Cese de la medida."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title23",
+      "art-588-ter-d",
+      "Artículo 588 ter d. Solicitud de autorización judicial."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title24",
+      "art-588-sexies-c",
+      "Artículo 588 sexies c. Autorización judicial."
+    ],
+    [
+      "BOE-A-2026-4518",
+      "title6",
+      "art-55",
+      "Artículo 55. Control de eficacia y de supervisión conti"
     ]
   ],
   "justificado": [
@@ -28559,6 +28721,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title1",
       "art-23",
       "Artículo 23. Comprobación y control."
+    ],
+    [
+      "BOE-A-2020-5899",
+      "title1",
+      "articulo-cuarto-modificacion-del-real-decreto-1363-2018-de-2",
+      "Artículo cuarto. Modificación del Real Decreto 1363/201"
     ]
   ],
   "juntas": [
@@ -30135,6 +30303,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title2",
       "art-16-quater",
       "Artículo 16 quater. Procedimiento para formalizar las c"
+    ],
+    [
+      "BOE-A-2012-14696",
+      "title1",
+      "art-2",
+      "Artículo 2. Justificación de determinadas operaciones f"
     ]
   ],
   "justificandolo": [
@@ -30595,6 +30769,66 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title16",
       "art-247-ter",
       "Artículo 247 ter. Extensión de efectos en caso de proce"
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title3",
+      "art-14",
+      "Artículo 14."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title15",
+      "art-258-bis",
+      "Artículo 258 bis. Celebración de actos procesales media"
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title21",
+      "art-512",
+      "Artículo 512."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title30",
+      "art-655",
+      "Artículo 655."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title38",
+      "art-785",
+      "Artículo 785."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title38",
+      "art-786",
+      "Artículo 786."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title38",
+      "art-787",
+      "Artículo 787."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title38",
+      "art-787-ter",
+      "Artículo 787 ter."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title44",
+      "art-802",
+      "Artículo 802."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title55",
+      "art-988-bis",
+      "Artículo 988 bis."
     ]
   ],
   "justa": [
@@ -31619,6 +31853,18 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title4",
       "art-66",
       "Artículo 66. Criterios de adjudicación del contrato."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title20",
+      "art-359",
+      "Artículo 359."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title20",
+      "art-465",
+      "Artículo 465."
     ]
   ],
   "justificando": [
@@ -32005,6 +32251,18 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title6",
       "art-30",
       "Artículo 30. Funciones del operador del sistema."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title20",
+      "art-379",
+      "Artículo 379."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title46",
+      "art-803-ter-l",
+      "Artículo 803 ter l. Demanda de solicitud de decomiso au"
     ]
   ],
   "justificados": [
@@ -33131,6 +33389,24 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title4",
       "art-34",
       "Artículo 34. Disposiciones generales y trámites previos"
+    ],
+    [
+      "BOE-A-2010-17861",
+      "title4",
+      "art-37",
+      "Artículo 37. La Secretaría General del Consejo de Segur"
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title2",
+      "art-11",
+      "Artículo 11."
+    ],
+    [
+      "BOE-A-2001-16975",
+      "title1",
+      "art-13",
+      "Artículo 13. La Comisión Delegada para la Investigación"
     ]
   ],
   "jueces": [
@@ -35375,6 +35651,30 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title6",
       "art-122",
       "Artículo 122."
+    ],
+    [
+      "BOE-A-2013-11728",
+      "title1",
+      "art-10",
+      "Artículo 10. Requisitos de la dispensación y el uso rac"
+    ],
+    [
+      "BOE-A-2010-17861",
+      "title4",
+      "art-43",
+      "Artículo 43. Composición del Comité Asesor y mandato de"
+    ],
+    [
+      "BOE-A-1964-7544",
+      "title4",
+      "articulo-veinte",
+      "Artículo veinte."
+    ],
+    [
+      "BOE-A-1964-7544",
+      "title10",
+      "articulo-sesenta-y-ocho",
+      "Artículo sesenta y ocho."
     ]
   ],
   "juvenil": [
@@ -36959,6 +37259,72 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title1",
       "art-4",
       "Artículo 4. Juramento o promesa ante la Bandera de Espa"
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title20",
+      "art-429",
+      "Artículo 429."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title20",
+      "art-433",
+      "Artículo 433."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title20",
+      "art-434",
+      "Artículo 434."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title20",
+      "art-440",
+      "Artículo 440."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title20",
+      "art-442",
+      "Artículo 442."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title20",
+      "art-448",
+      "Artículo 448."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title20",
+      "art-452",
+      "Artículo 452."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title20",
+      "art-474",
+      "Artículo 474."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title32",
+      "art-706",
+      "Artículo 706."
+    ],
+    [
+      "BOE-A-1994-10830",
+      "title1",
+      "art-4-bis",
+      "Artículo 4 bis."
+    ],
+    [
+      "BOE-A-1994-10830",
+      "title1",
+      "art-12",
+      "Artículo 12."
     ]
   ],
   "juventud": [
@@ -37555,6 +37921,36 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title1",
       "art-3",
       "Artículo 3. Composición del Observatorio de la Lectura "
+    ],
+    [
+      "BOE-A-2013-13616",
+      "title6",
+      "art-74",
+      "Artículo 74. Exenciones en operaciones interiores."
+    ],
+    [
+      "BOE-A-2025-7097",
+      "title2",
+      "art-4",
+      "Artículo 4. Composición."
+    ],
+    [
+      "BOE-A-2024-519",
+      "title1",
+      "art-5",
+      "Artículo 5. Comisión Delegada del Gobierno para el Reto"
+    ],
+    [
+      "BOE-A-2024-519",
+      "title1",
+      "art-6",
+      "Artículo 6. Comisión Delegada del Gobierno para la Agen"
+    ],
+    [
+      "BOE-A-2007-22440",
+      "title2",
+      "art-4",
+      "Artículo 4. Modificaciones de la Ley 34/2002, de 11 de "
     ]
   ],
   "juristas": [
@@ -39347,6 +39743,24 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title4",
       "art-46",
       "Artículo 46. Modalidades de justificación de las subven"
+    ],
+    [
+      "BOE-A-2013-13616",
+      "title7",
+      "art-121",
+      "Artículo 121. Normas de gestión presupuestaria de deter"
+    ],
+    [
+      "BOE-A-2009-20765",
+      "title7",
+      "art-115",
+      "Artículo 115. Normas de gestión presupuestaria de deter"
+    ],
+    [
+      "BOE-A-2008-20744",
+      "title7",
+      "art-108",
+      "Artículo 108. Normas de gestión presupuestaria de deter"
     ]
   ],
   "justificandose": [
@@ -39441,6 +39855,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title4",
       "art-74",
       "Artículo 74. Perfil de contratante."
+    ],
+    [
+      "BOE-A-2007-19488",
+      "title3",
+      "art-21",
+      "Artículo 21. Nombramiento de la misma persona por un te"
     ]
   ],
   "jurada": [
@@ -40435,6 +40855,18 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title2",
       "art-13",
       "Artículo 13. Resolución y notificación."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title21",
+      "art-514",
+      "Artículo 514."
+    ],
+    [
+      "BOE-A-2012-14696",
+      "title3",
+      "art-2-2",
+      "Artículo 2. Obligación de expedir factura."
     ]
   ],
   "justificandolas": [
@@ -40955,6 +41387,24 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title4",
       "art-30",
       "Artículo 30."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title21",
+      "art-491",
+      "Artículo 491."
+    ],
+    [
+      "BOE-A-2007-22440",
+      "title2",
+      "art-8",
+      "Artículo 8. Modificación de los apartados 9 y 10 de la "
+    ],
+    [
+      "BOE-A-2012-14696",
+      "title1",
+      "art-2",
+      "Artículo 2. Justificación de determinadas operaciones f"
     ]
   ],
   "justificables": [
@@ -41163,6 +41613,18 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title6",
       "art-38",
       "Artículo 38. Actividades de vigilancia del mercado."
+    ],
+    [
+      "BOE-A-2009-18004",
+      "title3",
+      "art-25",
+      "Artículo 25. Reconocimiento externo."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title37",
+      "art-781",
+      "Artículo 781."
     ]
   ],
   "jurado": [
@@ -41423,6 +41885,60 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title2",
       "art-6",
       "Artículo 6. Consejo sobre la Calidad de la Arquitectura"
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title3",
+      "art-14",
+      "Artículo 14."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title15",
+      "art-258-bis",
+      "Artículo 258 bis. Celebración de actos procesales media"
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title19",
+      "art-306",
+      "Artículo 306."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title19",
+      "art-309-bis",
+      "Artículo 309 bis."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title31",
+      "art-678",
+      "Artículo 678."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title34",
+      "art-760",
+      "Artículo 760."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title35",
+      "art-773",
+      "Artículo 773."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title51",
+      "art-846-bis",
+      "Artículo 846 bis a)"
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title51",
+      "art-846-bis-3",
+      "Artículo 846 bis c)"
     ]
   ],
   "justifica": [
@@ -41791,6 +42307,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title2",
       "art-22",
       "Artículo 22. Financiación del Plan."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title5",
+      "art-108",
+      "Artículo 108."
     ]
   ],
   "justificaciones": [
@@ -42147,6 +42669,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title1",
       "art-21",
       "Artículo 21. Justificación de los gastos y solicitud de"
+    ],
+    [
+      "BOE-A-2020-2110",
+      "title2",
+      "art-7",
+      "Artículo 7. Condiciones sobre ubicación y separación sa"
     ]
   ],
   "justificase": [
@@ -42473,6 +43001,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title8",
       "art-75",
       "Artículo 75. Funciones de la junta de delegados."
+    ],
+    [
+      "BOE-A-2013-13616",
+      "title6",
+      "art-74",
+      "Artículo 74. Exenciones en operaciones interiores."
     ]
   ],
   "juridic": [
@@ -42555,6 +43089,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title6",
       "art-179",
       "Artículo 179. Profesorado sustituto."
+    ],
+    [
+      "BOE-A-2008-591",
+      "title5",
+      "art-32",
+      "Artículo 32. Autorización para la realización de labore"
     ]
   ],
   "juezas": [
@@ -42899,6 +43439,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title8",
       "art-87",
       "Artículo 87. Consejo Consultivo para la Transformación "
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title38",
+      "art-786",
+      "Artículo 786."
     ]
   ],
   "juzgando": [
@@ -42913,6 +43459,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title7",
       "art-117",
       "Artículo 117"
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title32",
+      "art-733",
+      "Artículo 733."
     ]
   ],
   "jurisprudencia": [
@@ -43083,6 +43635,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title3",
       "art-134",
       "Artículo 134. Elaboración y formulación."
+    ],
+    [
+      "BOE-A-2010-14304",
+      "title1",
+      "art-1",
+      "Artículo 1. Naturaleza y constitución."
     ]
   ],
   "juicios": [
@@ -43649,6 +44207,102 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title2",
       "art-6",
       "Artículo 6. Consejo sobre la Calidad de la Arquitectura"
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title2",
+      "art-4-2",
+      "Artículo 4."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title3",
+      "art-10",
+      "Artículo 10."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title3",
+      "art-14",
+      "Artículo 14."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title4",
+      "art-72",
+      "Artículo 72."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title6",
+      "art-122",
+      "Artículo 122."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title10",
+      "art-203",
+      "Artículo 203."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title13",
+      "art-247",
+      "Artículo 247."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title14",
+      "art-258",
+      "Artículo 258."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title15",
+      "art-258-bis",
+      "Artículo 258 bis. Celebración de actos procesales media"
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title32",
+      "art-746",
+      "Artículo 746."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title37",
+      "art-784",
+      "Artículo 784."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title37",
+      "art-800",
+      "Artículo 800."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title52",
+      "art-854",
+      "Artículo 854."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title54",
+      "art-965",
+      "Artículo 965."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title54",
+      "art-969",
+      "Artículo 969."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title55",
+      "art-984",
+      "Artículo 984."
     ]
   ],
   "jubilados": [
@@ -43901,6 +44555,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title3",
       "art-15",
       "Artículo 15. Posesión."
+    ],
+    [
+      "BOE-A-1994-10830",
+      "title1",
+      "art-4-bis",
+      "Artículo 4 bis."
     ]
   ],
   "jurar": [
@@ -44011,6 +44671,18 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title1",
       "articulo-primero",
       "Artículo primero."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title22",
+      "art-268",
+      "Artículo 268."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title32",
+      "art-724",
+      "Artículo 724."
     ]
   ],
   "juzgar": [
@@ -44091,6 +44763,36 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title5",
       "art-39",
       "Artículo 39."
+    ],
+    [
+      "BOE-A-2026-7442",
+      "title7",
+      "art-37",
+      "Artículo 37. Junta Directiva."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title32",
+      "art-448",
+      "Artículo 448."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title3",
+      "art-16",
+      "Artículo 16."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title34",
+      "art-762",
+      "Artículo 762."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title38",
+      "art-788",
+      "Artículo 788."
     ]
   ],
   "jurisprudencial": [
@@ -44371,6 +45073,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title7",
       "art-109",
       "Artículo 109."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title5",
+      "art-108",
+      "Artículo 108."
     ]
   ],
   "juzguen": [
@@ -44529,6 +45237,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title4",
       "art-24",
       "Artículo 24. Alto riesgo."
+    ],
+    [
+      "BOE-A-2010-17861",
+      "title3",
+      "art-7",
+      "Artículo 7. Inspección, control y suspensión de instala"
     ]
   ],
   "jurados": [
@@ -44705,6 +45419,30 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title2",
       "art-11",
       "Artículo 11."
+    ],
+    [
+      "BOE-A-2026-7442",
+      "title7",
+      "art-37",
+      "Artículo 37. Junta Directiva."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title31",
+      "art-423",
+      "Artículo 423."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title18",
+      "art-283",
+      "Artículo 283."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title51",
+      "art-846-bis-3",
+      "Artículo 846 bis c)"
     ]
   ],
   "juan": [
@@ -44811,6 +45549,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title5",
       "art-16",
       "Artículo 16. Expediente personal."
+    ],
+    [
+      "BOE-A-2011-20638",
+      "title2",
+      "art-3",
+      "Artículo 3. Oferta de empleo público u otro instrumento"
     ]
   ],
   "juzgada": [
@@ -45053,6 +45797,30 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title2",
       "articulo-cuarenta",
       "Artículo cuarenta"
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title7",
+      "art-127-bis",
+      "Artículo 127 bis."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title21",
+      "art-504",
+      "Artículo 504."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title31",
+      "art-666",
+      "Artículo 666."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title46",
+      "art-803-ter-p",
+      "Artículo 803 ter p. Efectos de la sentencia de decomiso"
     ]
   ],
   "juzgador": [
@@ -45067,6 +45835,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title12",
       "art-207",
       "Artículo 207. Motivos del recurso de casación."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title52",
+      "art-849",
+      "Artículo 849."
     ]
   ],
   "justificarlas": [
@@ -45081,6 +45855,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title10",
       "art-379",
       "Artículo 379. Prueba y oposición sobre las tachas."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title4",
+      "art-83",
+      "Artículo 83."
     ]
   ],
   "juzga": [
@@ -45337,6 +46117,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title3",
       "art-9",
       "Artículo 9. Reducción en 2020 del rendimiento neto calc"
+    ],
+    [
+      "BOE-A-1964-7544",
+      "title14",
+      "articulo-ochenta-y-seis-infracciones",
+      "Artículo ochenta y seis. Infracciones."
     ]
   ],
   "justos": [
@@ -45791,6 +46577,24 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title2",
       "art-121",
       "Artículo 121. Expedientes de infracción."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title21",
+      "art-487",
+      "Artículo 487."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title22",
+      "art-534",
+      "Artículo 534."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title22",
+      "art-542",
+      "Artículo 542."
     ]
   ],
   "juguete": [
@@ -46061,6 +46865,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title4",
       "art-17",
       "Artículo 17. Simplificación de procedimientos."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title55",
+      "art-994",
+      "Artículo 994."
     ]
   ],
   "junco": [
@@ -46099,6 +46909,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title2",
       "art-15",
       "Artículo 15."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title19",
+      "art-321",
+      "Artículo 321."
     ]
   ],
   "justica": [
@@ -46775,6 +47591,18 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title5",
       "art-45",
       "Art. 45."
+    ],
+    [
+      "BOE-A-1994-10830",
+      "title3",
+      "art-61",
+      "Artículo 61."
+    ],
+    [
+      "BOE-A-1994-10830",
+      "title3",
+      "art-76",
+      "Artículo 76."
     ]
   ],
   "jubile": [
@@ -46923,6 +47751,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title1",
       "art-4",
       "Artículo 4. Juramento o promesa ante la Bandera de Espa"
+    ],
+    [
+      "BOE-A-1994-10830",
+      "title1",
+      "art-4-bis",
+      "Artículo 4 bis."
     ]
   ],
   "jubiladas": [
@@ -47037,6 +47871,36 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title2",
       "art-16",
       "Artículo 16. Mensajes específicos de autoevaluación."
+    ]
+  ],
+  "justiciable": [
+    [
+      "BOE-A-1882-6036",
+      "title32",
+      "art-733",
+      "Artículo 733."
+    ]
+  ],
+  "juzgarles": [
+    [
+      "BOE-A-1882-6036",
+      "title32",
+      "art-746",
+      "Artículo 746."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title52",
+      "art-850",
+      "Artículo 850."
+    ]
+  ],
+  "juzgan": [
+    [
+      "BOE-A-1994-10830",
+      "title4",
+      "art-139",
+      "Artículo 139."
     ]
   ]
 };

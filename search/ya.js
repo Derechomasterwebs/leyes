@@ -301,6 +301,42 @@ window.BOE_SEARCH_SHARDS["ya"] = {
       "title1",
       "art-1",
       "Artículo 1."
+    ],
+    [
+      "BOE-A-1964-7544",
+      "title2",
+      "articulo-sexto",
+      "Artículo sexto."
+    ],
+    [
+      "BOE-A-1964-7544",
+      "title4",
+      "articulo-veintiuno",
+      "Artículo veintiuno."
+    ],
+    [
+      "BOE-A-1964-7544",
+      "title4",
+      "articulo-veintitres",
+      "Artículo veintitrés."
+    ],
+    [
+      "BOE-A-1964-7544",
+      "title15",
+      "articulo-noventa-y-cinco",
+      "Artículo noventa y cinco."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title27",
+      "art-323",
+      "Artículo 323."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title27",
+      "art-324",
+      "Artículo 324."
     ]
   ],
   "yacentes": [
@@ -375,6 +411,12 @@ window.BOE_SEARCH_SHARDS["ya"] = {
       "title2",
       "art-5",
       "Artículo 5. Definición de agricultor activo."
+    ],
+    [
+      "BOE-A-2006-13555",
+      "title6",
+      "art-58",
+      "Artículo 58. Responsabilidad por infracciones."
     ]
   ],
   "yacente": [
@@ -577,6 +619,12 @@ window.BOE_SEARCH_SHARDS["ya"] = {
       "title10",
       "art-80",
       "Artículo 80."
+    ],
+    [
+      "BOE-A-1964-7544",
+      "title4",
+      "articulo-veintiuno",
+      "Artículo veintiuno."
     ]
   ],
   "yacijas": [

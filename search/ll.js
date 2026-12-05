@@ -763,6 +763,78 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title4",
       "art-22",
       "Artículo 22. Incorporación al curso de formación profes"
+    ],
+    [
+      "BOE-A-2011-4038",
+      "title1",
+      "art-8",
+      "Artículo 8. Cláusula de salvaguardia."
+    ],
+    [
+      "BOE-A-2013-13616",
+      "title6",
+      "art-83",
+      "Artículo 83. Tasas en materia de telecomunicaciones."
+    ],
+    [
+      "BOE-A-2013-13616",
+      "title8",
+      "art-128",
+      "Artículo 128. Bases y tipos de cotización a la Segurida"
+    ],
+    [
+      "BOE-A-2011-20638",
+      "title4",
+      "art-9",
+      "Artículo 9. Tasas en materia de telecomunicaciones."
+    ],
+    [
+      "BOE-A-2009-20765",
+      "title6",
+      "art-86",
+      "Artículo 86. Cuantificación de la tasa por reserva del "
+    ],
+    [
+      "BOE-A-2009-20765",
+      "title8",
+      "art-129",
+      "Artículo 129. Bases y tipos de cotización a la Segurida"
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title22",
+      "art-262",
+      "Artículo 262."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title22",
+      "art-288-bis",
+      "Artículo 288 bis."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title5",
+      "art-116",
+      "Artículo 116."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title5",
+      "art-117",
+      "Artículo 117."
+    ],
+    [
+      "BOE-A-2008-20744",
+      "title6",
+      "art-77",
+      "Artículo 77. Cuantificación de la tasa por reserva del "
+    ],
+    [
+      "BOE-A-2008-20744",
+      "title8",
+      "art-120",
+      "Artículo 120. Bases y tipos de cotización a la Segurida"
     ]
   ],
   "llevara": [
@@ -4841,6 +4913,30 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title5",
       "art-45",
       "Artículo 45. Procedimiento de concesión de las ayudas."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title22",
+      "art-279",
+      "Artículo 279."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title18",
+      "art-282-bis",
+      "Artículo 282 bis."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title24",
+      "art-588-quinquies-a",
+      "Artículo 588 quinquies a. Captación de imágenes en luga"
+    ],
+    [
+      "BOE-A-2026-4518",
+      "title4",
+      "art-22",
+      "Artículo 22. Funciones de los Consejeros y Consejeras."
     ]
   ],
   "llevarse": [
@@ -7139,6 +7235,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title6",
       "art-29",
       "Artículo 29. Fases del proceso selectivo."
+    ],
+    [
+      "BOE-A-2007-22440",
+      "title2",
+      "art-7",
+      "Artículo 7. Modificaciones de la Ley 32/2003, de 3 de n"
     ]
   ],
   "llevando": [
@@ -7441,6 +7543,24 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title6",
       "art-30",
       "Artículo 30. Funciones del operador del sistema."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title14",
+      "art-172-ter",
+      "Artículo 172 ter."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title29",
+      "art-355",
+      "Artículo 355."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title37",
+      "art-800",
+      "Artículo 800."
     ]
   ],
   "llevan": [
@@ -7845,6 +7965,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title5",
       "art-23",
       "Artículo 23. Requisitos relativos a la autoridad notifi"
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title4",
+      "art-54",
+      "Artículo 54."
     ]
   ],
   "llamamiento": [
@@ -8147,6 +8273,120 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title5",
       "art-101",
       "Artículo 101."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title8",
+      "art-175",
+      "Artículo 175."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title18",
+      "art-292",
+      "Artículo 292."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title20",
+      "art-410",
+      "Artículo 410."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title20",
+      "art-412",
+      "Artículo 412."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title20",
+      "art-419",
+      "Artículo 419."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title20",
+      "art-420",
+      "Artículo 420."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title20",
+      "art-461",
+      "Artículo 461."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title20",
+      "art-462",
+      "Artículo 462."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title20",
+      "art-463",
+      "Artículo 463."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title21",
+      "art-503",
+      "Artículo 503."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title21",
+      "art-504",
+      "Artículo 504."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title22",
+      "art-534",
+      "Artículo 534."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title22",
+      "art-537",
+      "Artículo 537."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title22",
+      "art-542",
+      "Artículo 542."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title37",
+      "art-784",
+      "Artículo 784."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title50",
+      "art-836",
+      "Artículo 836."
+    ],
+    [
+      "BOE-A-1994-10830",
+      "title1",
+      "art-6",
+      "Artículo 6."
+    ],
+    [
+      "BOE-A-1994-10830",
+      "title3",
+      "art-92",
+      "Artículo 92."
+    ],
+    [
+      "BOE-A-1994-10830",
+      "title3",
+      "art-96",
+      "Artículo 96."
     ]
   ],
   "llegue": [
@@ -8599,6 +8839,42 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title1",
       "art-4",
       "Artículo 4. Asignación de cuotas."
+    ],
+    [
+      "BOE-A-2011-4038",
+      "title1",
+      "art-6",
+      "Artículo 6. Marcado y Declaración de Conformidad CE."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title22",
+      "art-282-bis",
+      "Artículo 282 bis."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title29",
+      "art-354",
+      "Artículo 354."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title6",
+      "art-118",
+      "Artículo 118."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title11",
+      "art-235",
+      "Artículo 235."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title25",
+      "art-613",
+      "Artículo 613."
     ]
   ],
   "llevadas": [
@@ -9423,6 +9699,24 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title6",
       "art-70",
       "Artículo 70. Autonomía de gestión económica."
+    ],
+    [
+      "BOE-A-2020-4666",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2026-5877",
+      "title1",
+      "art-4",
+      "Artículo 4. Protección general."
+    ],
+    [
+      "BOE-A-2026-4518",
+      "title4",
+      "art-20",
+      "Artículo 20. Funcionamiento del Consejo."
     ]
   ],
   "llevado": [
@@ -11477,6 +11771,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title4",
       "art-22",
       "Artículo 22. Características del Libro de Registro de S"
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title22",
+      "art-259",
+      "Artículo 259."
     ]
   ],
   "llega": [
@@ -11593,6 +11893,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title9",
       "art-231",
       "Artículo 231."
+    ],
+    [
+      "BOE-A-1994-10830",
+      "title4",
+      "art-116",
+      "Artículo 116."
     ]
   ],
   "llegado": [
@@ -12033,6 +12339,42 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title1",
       "articulo-primero",
       "Artículo primero."
+    ],
+    [
+      "BOE-A-2009-18004",
+      "title3",
+      "art-35",
+      "Artículo 35. Derechos del destinatario."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title32",
+      "art-446",
+      "Artículo 446."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title33",
+      "art-474",
+      "Artículo 474."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title1",
+      "art-2",
+      "Artículo 2º."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title10",
+      "art-204",
+      "Artículo 204."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title32",
+      "art-734",
+      "Artículo 734."
     ]
   ],
   "llevaron": [
@@ -12617,6 +12959,24 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title2",
       "articulo-cuarenta-y-tres",
       "Artículo cuarenta y tres."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title9",
+      "art-143",
+      "Artículo 143."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title33",
+      "art-475",
+      "Artículo 475."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title35",
+      "art-590",
+      "Artículo 590."
     ]
   ],
   "llengua": [
@@ -12717,6 +13077,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title2",
       "art-7",
       "Artículo 7. De los programas de voluntariado."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title24",
+      "art-588-sexies-c",
+      "Artículo 588 sexies c. Autorización judicial."
     ]
   ],
   "llamada": [
@@ -13145,6 +13511,24 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title2",
       "art-16",
       "Artículo 16. Prestación diferenciada de la actividad de"
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title20",
+      "art-425",
+      "Artículo 425."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title46",
+      "art-803-ter-a",
+      "Artículo 803 ter a. Resolución judicial de llamada al p"
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title50",
+      "art-839-bis",
+      "Artículo 839 bis."
     ]
   ],
   "llamamientos": [
@@ -13569,6 +13953,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title1",
       "art-6",
       "Artículo 6. Beneficiarios directos y destinatarios últi"
+    ],
+    [
+      "BOE-A-2007-19321",
+      "title2",
+      "art-6",
+      "Artículo 6. Sacrificio o matanza de animales."
     ]
   ],
   "llamados": [
@@ -13781,6 +14171,36 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title1",
       "articulo-unico-modificaciones-de-la-ley-organica-del-poder-j",
       "Artículo único. Modificaciones de la Ley Orgánica del P"
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title32",
+      "art-704",
+      "Artículo 704."
+    ],
+    [
+      "BOE-A-1994-10830",
+      "title3",
+      "art-96",
+      "Artículo 96."
+    ],
+    [
+      "BOE-A-1994-10830",
+      "title3",
+      "art-97",
+      "Artículo 97."
+    ],
+    [
+      "BOE-A-1994-10830",
+      "title3",
+      "art-101",
+      "Artículo 101."
+    ],
+    [
+      "BOE-A-1994-10830",
+      "title3",
+      "art-103",
+      "Artículo 103."
     ]
   ],
   "llamando": [
@@ -13917,6 +14337,30 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title2",
       "art-39",
       "Artículo 39. Competencias de las Juntas de explotación "
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title7",
+      "art-144-bis",
+      "Artículo 144 bis."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title28",
+      "art-643",
+      "Artículo 643."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title32",
+      "art-684",
+      "Artículo 684."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title52",
+      "art-897",
+      "Artículo 897."
     ]
   ],
   "llamado": [
@@ -14141,6 +14585,60 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title5",
       "art-101",
       "Artículo 101."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title3",
+      "art-31",
+      "Artículo 31."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title17",
+      "art-272",
+      "Artículo 272."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title21",
+      "art-492",
+      "Artículo 492."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title22",
+      "art-530",
+      "Artículo 530."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title22",
+      "art-532",
+      "Artículo 532."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title45",
+      "art-803-bis-a",
+      "Artículo 803 bis a. Requisitos del proceso por aceptaci"
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title50",
+      "art-835",
+      "Artículo 835."
+    ],
+    [
+      "BOE-A-1994-10830",
+      "title3",
+      "art-84",
+      "Artículo 84."
+    ],
+    [
+      "BOE-A-1994-10830",
+      "title3",
+      "art-101",
+      "Artículo 101."
     ]
   ],
   "llamaran": [
@@ -14181,6 +14679,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title25",
       "art-924",
       "Artículo 924."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title7",
+      "art-141",
+      "Artículo 141."
     ]
   ],
   "llevarlas": [
@@ -14329,6 +14833,18 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title2",
       "art-22",
       "Artículo 22."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title10",
+      "art-145",
+      "Artículo 145."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title16",
+      "art-177-bis",
+      "Artículo 177 bis."
     ]
   ],
   "llegaran": [
@@ -14415,6 +14931,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title3",
       "art-21",
       "Artículo 21."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title34",
+      "art-576",
+      "Artículo 576."
     ]
   ],
   "llevarlos": [
@@ -14629,6 +15151,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title2",
       "art-46",
       "Artículo 46."
+    ],
+    [
+      "BOE-A-2020-2110",
+      "title2",
+      "art-5",
+      "Artículo 5. Condiciones sobre bioseguridad, infraestruc"
     ]
   ],
   "llull": [
@@ -14659,6 +15187,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title25",
       "art-771",
       "Artículo 771."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title21",
+      "art-492",
+      "Artículo 492."
     ]
   ],
   "llevasen": [
@@ -14723,6 +15257,30 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title5",
       "articulo-setenta-y-seis",
       "Artículo setenta y seis"
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title22",
+      "art-290",
+      "Artículo 290."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title31",
+      "art-433-bis",
+      "Artículo 433 bis."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title48",
+      "art-820",
+      "Artículo 820."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title52",
+      "art-857",
+      "Artículo 857."
     ]
   ],
   "llevandose": [
@@ -14779,6 +15337,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title2",
       "art-59",
       "Artículo 59."
+    ],
+    [
+      "BOE-A-2010-17861",
+      "title5",
+      "art-50",
+      "Artículo 50. Subdirectores."
     ]
   ],
   "llenadores": [
@@ -15153,6 +15717,18 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title5",
       "art-39",
       "Artículo 39. Planos de instalaciones y llaves maestras."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title22",
+      "art-238",
+      "Artículo 238."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title22",
+      "art-239",
+      "Artículo 239."
     ]
   ],
   "llevo": [
@@ -15427,6 +16003,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title3",
       "art-21",
       "Artículo 21."
+    ],
+    [
+      "BOE-A-2026-5877",
+      "title1",
+      "art-7",
+      "Artículo 7. Gestión de restos de Posidonia oceanica y C"
     ]
   ],
   "llubi": [
@@ -15607,6 +16189,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title4",
       "art-176",
       "Artículo 176 (1)."
+    ],
+    [
+      "BOE-A-2020-2110",
+      "title2",
+      "art-5",
+      "Artículo 5. Condiciones sobre bioseguridad, infraestruc"
     ]
   ],
   "llenar": [
@@ -15657,6 +16245,18 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title27",
       "art-1279",
       "Artículo 1279."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title20",
+      "art-350",
+      "Artículo 350."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title20",
+      "art-362",
+      "Artículo 362."
     ]
   ],
   "llanta": [
@@ -15709,6 +16309,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title5",
       "art-183",
       "Artículo 183."
+    ],
+    [
+      "BOE-A-2009-18004",
+      "title3",
+      "art-40",
+      "Artículo 40. Enajenación de las mercancías por impago d"
     ]
   ],
   "lleida": [
@@ -16357,6 +16963,18 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title5",
       "art-50",
       "Artículo 50. Placas de matrícula, distintivos y documen"
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title25",
+      "art-311",
+      "Artículo 311."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title25",
+      "art-315",
+      "Artículo 315."
     ]
   ],
   "llamativos": [
@@ -16427,6 +17045,14 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title10",
       "art-72",
       "Artículo 72. Concesión directa de subvenciones a entida"
+    ]
+  ],
+  "llevandole": [
+    [
+      "BOE-A-1995-25444",
+      "title22",
+      "art-250",
+      "Artículo 250."
     ]
   ]
 };

@@ -19,6 +19,12 @@ window.BOE_SEARCH_SHARDS["41"] = {
       "title2",
       "art-10",
       "Artículo 10. Dotación de créditos."
+    ],
+    [
+      "BOE-A-2020-8296",
+      "title1",
+      "art-12",
+      "Artículo 12. Financiación y distribución territorial de"
     ]
   ],
   "411m": [

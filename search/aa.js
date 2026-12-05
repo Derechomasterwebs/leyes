@@ -29,6 +29,12 @@ window.BOE_SEARCH_SHARDS["aa"] = {
       "title1",
       "art-4",
       "Artículo 4. Asignación de cuotas."
+    ],
+    [
+      "BOE-A-2020-8296",
+      "title1",
+      "art-4",
+      "Artículo 4. Beneficiarios."
     ]
   ]
 };

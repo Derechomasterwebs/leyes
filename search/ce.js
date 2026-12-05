@@ -139,6 +139,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-7",
       "Artículo 7. Estructura orgánica."
+    ],
+    [
+      "BOE-A-2020-2110",
+      "title1",
+      "art-3",
+      "Artículo 3. Clasificación de las explotaciones de ganad"
     ]
   ],
   "ceuta": [
@@ -4169,6 +4175,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title3",
       "art-10",
       "Artículo 10. Junta electoral."
+    ],
+    [
+      "BOE-A-2020-4666",
+      "title3",
+      "art-17",
+      "Artículo 17. Inscripción de las máquinas."
     ]
   ],
   "cesion": [
@@ -10081,6 +10093,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-84",
       "Artículo 84. Suspensión y excedencias."
+    ],
+    [
+      "BOE-A-2010-17861",
+      "title3",
+      "art-8",
+      "Artículo 8. Sanciones, apercibimientos y amonestaciones"
+    ],
+    [
+      "BOE-A-1964-7544",
+      "title14",
+      "articulo-noventa-y-uno-procedimiento-y-competencias",
+      "Artículo noventa y uno. Procedimiento y competencias."
     ]
   ],
   "certificado": [
@@ -12385,6 +12409,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-2",
       "Artículo 2. Gestión financiera de los organismos públic"
+    ],
+    [
+      "BOE-A-1990-30735",
+      "title1",
+      "art-3",
+      "Artículo 3. Domicilio fiscal."
+    ],
+    [
+      "BOE-A-2026-4518",
+      "title6",
+      "art-49",
+      "Artículo 49. Contratación."
     ]
   ],
   "cerdas": [
@@ -12405,6 +12441,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-29",
       "Artículo 29. Tasa por inspecciones y controles veterina"
+    ],
+    [
+      "BOE-A-2020-2110",
+      "title3",
+      "art-16",
+      "Artículo 16. Obligaciones de los titulares de las explo"
     ]
   ],
   "cerdo": [
@@ -12473,6 +12515,30 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2020-8296",
+      "title1",
+      "art-4",
+      "Artículo 4. Beneficiarios."
+    ],
+    [
+      "BOE-A-2020-8296",
+      "title1",
+      "art-5",
+      "Artículo 5. Plan de participación de las explotaciones "
+    ],
+    [
+      "BOE-A-2020-8296",
+      "title1",
+      "art-6",
+      "Artículo 6. Animales subvencionables y requisitos."
+    ],
+    [
+      "BOE-A-2020-8296",
+      "title1",
+      "art-8",
+      "Artículo 8. Tramitación, resolución, pago y control de "
     ]
   ],
   "cerdos": [
@@ -12589,6 +12655,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title6",
       "art-385",
       "Artículo 385."
+    ],
+    [
+      "BOE-A-2020-2110",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "certificacion": [
@@ -13679,6 +13751,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "articulo-decimo-modificacion-de-la-ley-43-2002-de-20-de-novi",
       "Artículo décimo. Modificación de la Ley 43/2002, de 20 "
+    ],
+    [
+      "BOE-A-2006-13555",
+      "title5",
+      "art-55",
+      "Artículo 55. Tasa por la realización del ensayo de valo"
     ]
   ],
   "cebo": [
@@ -13825,6 +13903,48 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-4",
       "Artículo 4. Asignación de cuotas."
+    ],
+    [
+      "BOE-A-2020-8296",
+      "title1",
+      "art-4",
+      "Artículo 4. Beneficiarios."
+    ],
+    [
+      "BOE-A-2020-2110",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2020-2110",
+      "title1",
+      "art-3",
+      "Artículo 3. Clasificación de las explotaciones de ganad"
+    ],
+    [
+      "BOE-A-2020-2110",
+      "title2",
+      "art-5",
+      "Artículo 5. Condiciones sobre bioseguridad, infraestruc"
+    ],
+    [
+      "BOE-A-2020-2110",
+      "title3",
+      "art-16",
+      "Artículo 16. Obligaciones de los titulares de las explo"
+    ],
+    [
+      "BOE-A-2026-5877",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2007-19321",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "censo": [
@@ -16687,6 +16807,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-13",
       "Artículo 13. Resolución y notificación."
+    ],
+    [
+      "BOE-A-1994-10830",
+      "title4",
+      "art-126",
+      "Artículo 126."
     ]
   ],
   "certificara": [
@@ -16929,6 +17055,24 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "articulo-decimo-modificacion-del-reglamento-sobre-condicione",
       "Artículo décimo. Modificación del Reglamento sobre cond"
+    ],
+    [
+      "BOE-A-2009-20765",
+      "title7",
+      "art-119",
+      "Artículo 119. Fondo especial de financiación a favor de"
+    ],
+    [
+      "BOE-A-2008-20744",
+      "title7",
+      "art-112",
+      "Artículo 112. Fondo especial de financiación a favor de"
+    ],
+    [
+      "BOE-A-2006-13555",
+      "title3",
+      "art-40",
+      "Artículo 40. Certificación de semillas y plantas de viv"
     ]
   ],
   "certificar": [
@@ -17411,6 +17555,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-9",
       "Artículo 9. Información."
+    ],
+    [
+      "BOE-A-2007-21492",
+      "title1",
+      "art-3",
+      "Artículo 3. Actuaciones de las Administraciones pública"
     ]
   ],
   "celebradas": [
@@ -17599,6 +17749,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-30",
       "Artículo 30. Asamblea General de Delegados."
+    ],
+    [
+      "BOE-A-1994-10830",
+      "title1",
+      "art-1",
+      "Artículo 1."
     ]
   ],
   "cedidas": [
@@ -22087,6 +22243,66 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title6",
       "art-35",
       "Artículo 35. Subasta electrónica."
+    ],
+    [
+      "BOE-A-2010-17861",
+      "title4",
+      "art-31",
+      "Artículo 31. Sesiones."
+    ],
+    [
+      "BOE-A-2010-17861",
+      "title4",
+      "art-33",
+      "Artículo 33. Convocatoria y orden del día."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title11",
+      "art-230",
+      "Artículo 230."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title21",
+      "art-520",
+      "Artículo 520."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title34",
+      "art-759",
+      "Artículo 759."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title39",
+      "art-791",
+      "Artículo 791."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title51",
+      "art-846-bis-5",
+      "Artículo 846 bis e)"
+    ],
+    [
+      "BOE-A-1994-10830",
+      "title3",
+      "art-56-bis-7",
+      "Artículo 56 bis 7."
+    ],
+    [
+      "BOE-A-1994-10830",
+      "title3",
+      "art-56-bis-8",
+      "Artículo 56 bis 8."
+    ],
+    [
+      "BOE-A-1994-10830",
+      "title3",
+      "art-76",
+      "Artículo 76."
     ]
   ],
   "cedida": [
@@ -22715,6 +22931,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title6",
       "art-25",
       "Artículo 25. Actuaciones previas a la realización de lo"
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title21",
+      "art-504",
+      "Artículo 504."
     ]
   ],
   "cesionaria": [
@@ -24939,6 +25161,60 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title6",
       "art-36",
       "Artículo 36. Subasta presencial."
+    ],
+    [
+      "BOE-A-2009-20765",
+      "title7",
+      "art-126",
+      "Artículo 126. Dotación Complementaria para la Financiac"
+    ],
+    [
+      "BOE-A-2009-20765",
+      "title7",
+      "art-127",
+      "Artículo 127. Dotación de Compensación de Insularidad."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title22",
+      "art-544-ter",
+      "Artículo 544 ter."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title32",
+      "art-749",
+      "Artículo 749."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title55",
+      "art-988-bis",
+      "Artículo 988 bis."
+    ],
+    [
+      "BOE-A-1994-10830",
+      "title7",
+      "art-176",
+      "Artículo 176."
+    ],
+    [
+      "BOE-A-2008-20744",
+      "title7",
+      "art-118",
+      "Artículo 118. Dotación Complementaria para la Financiac"
+    ],
+    [
+      "BOE-A-2008-20744",
+      "title7",
+      "art-119",
+      "Artículo 119. Dotación de Compensación de Insularidad."
+    ],
+    [
+      "BOE-A-2026-4518",
+      "title4",
+      "art-20",
+      "Artículo 20. Funcionamiento del Consejo."
     ]
   ],
   "cesar": [
@@ -26071,6 +26347,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title4",
       "art-72",
       "Artículo 72."
+    ],
+    [
+      "BOE-A-2013-13616",
+      "title3",
+      "art-21",
+      "Artículo 21. Oferta de empleo público u otro instrument"
     ]
   ],
   "cerradas": [
@@ -26283,6 +26565,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "articulo-primero-modificacion-del-reglamento-electrotecnico-",
       "Artículo primero. Modificación del Reglamento electroté"
+    ],
+    [
+      "BOE-A-2020-2110",
+      "title2",
+      "art-5",
+      "Artículo 5. Condiciones sobre bioseguridad, infraestruc"
     ]
   ],
   "cerrado": [
@@ -27847,6 +28135,42 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title3",
       "art-5",
       "Artículo 5. Protocolos de Seguridad, Prevención y Contr"
+    ],
+    [
+      "BOE-A-2020-2110",
+      "title2",
+      "art-7",
+      "Artículo 7. Condiciones sobre ubicación y separación sa"
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title22",
+      "art-238",
+      "Artículo 238."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title18",
+      "art-282-bis",
+      "Artículo 282 bis."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title23",
+      "art-547",
+      "Artículo 547."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title23",
+      "art-588-quater-a",
+      "Artículo 588 quater a. Grabación de las comunicaciones "
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title28",
+      "art-626",
+      "Artículo 626."
     ]
   ],
   "cesados": [
@@ -28065,6 +28389,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title5",
       "art-14",
       "Artículo 14. El Consejo Científico Técnico."
+    ],
+    [
+      "BOE-A-2010-17861",
+      "title5",
+      "art-50",
+      "Artículo 50. Subdirectores."
     ]
   ],
   "cesado": [
@@ -29119,6 +29449,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-4-septies",
       "Artículo 4 septies. Gestión de posibilidades de pesca n"
+    ],
+    [
+      "BOE-A-1990-30735",
+      "title2",
+      "art-10",
+      "Artículo 10. Cooperativas de Explotación Comunitaria de"
     ]
   ],
   "cesionarias": [
@@ -29639,6 +29975,42 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-15",
       "Artículo 15. Mercado intradiario."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title7",
+      "art-150",
+      "Artículo 150."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title23",
+      "art-587",
+      "Artículo 587."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title32",
+      "art-681",
+      "Artículo 681."
+    ],
+    [
+      "BOE-A-1994-10830",
+      "title3",
+      "art-52",
+      "Artículo 52."
+    ],
+    [
+      "BOE-A-1994-10830",
+      "title3",
+      "art-75",
+      "Artículo 75."
+    ],
+    [
+      "BOE-A-1994-10830",
+      "title10",
+      "art-190",
+      "Artículo 190."
     ]
   ],
   "celebra": [
@@ -30325,6 +30697,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title5",
       "art-108",
       "Artículo 108."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title33",
+      "art-538",
+      "Artículo 538."
     ]
   ],
   "cesara": [
@@ -30933,6 +31311,24 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title5",
       "art-62",
       "Artículo 62. Jefaturas de residencia adjuntas."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title3",
+      "art-12",
+      "Artículo 12."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title23",
+      "art-588-bis-e",
+      "Artículo 588 bis e. Duración."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title35",
+      "art-773",
+      "Artículo 773."
     ]
   ],
   "cesante": [
@@ -31229,6 +31625,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title9",
       "art-78",
       "Artículo 78."
+    ],
+    [
+      "BOE-A-2010-17861",
+      "title4",
+      "art-29",
+      "Artículo 29. Cese."
     ]
   ],
   "cesa": [
@@ -31489,6 +31891,24 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "articulo-primero",
       "Artículo primero."
+    ],
+    [
+      "BOE-A-2009-18004",
+      "title3",
+      "art-36",
+      "Artículo 36. Impedimentos a la entrega."
+    ],
+    [
+      "BOE-A-2013-13616",
+      "title3",
+      "art-21",
+      "Artículo 21. Oferta de empleo público u otro instrument"
+    ],
+    [
+      "BOE-A-2013-13616",
+      "title6",
+      "art-67",
+      "Artículo 67. Reglas de valoración: cambios de residenci"
     ]
   ],
   "cedido": [
@@ -32043,6 +32463,48 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-97",
       "Artículo 97. Pago de la ayuda a la persona beneficiaria"
+    ],
+    [
+      "BOE-A-2013-13616",
+      "title5",
+      "art-54",
+      "Artículo 54. Avales para garantizar valores de renta fi"
+    ],
+    [
+      "BOE-A-2009-20765",
+      "title5",
+      "art-57",
+      "Artículo 57. Avales para garantizar valores de renta fi"
+    ],
+    [
+      "BOE-A-2008-591",
+      "title5",
+      "art-32",
+      "Artículo 32. Autorización para la realización de labore"
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title19",
+      "art-197",
+      "Artículo 197."
+    ],
+    [
+      "BOE-A-1990-30735",
+      "title2",
+      "art-18",
+      "Artículo 18. Supuestos especiales de gastos deducibles."
+    ],
+    [
+      "BOE-A-1990-30735",
+      "title2",
+      "art-20",
+      "Artículo 20. Gastos no deducibles."
+    ],
+    [
+      "BOE-A-2008-20744",
+      "title5",
+      "art-57",
+      "Artículo 57. Avales para garantizar valores de renta fi"
     ]
   ],
   "cede": [
@@ -32375,6 +32837,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-2-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2013-13616",
+      "title5",
+      "art-54",
+      "Artículo 54. Avales para garantizar valores de renta fi"
+    ],
+    [
+      "BOE-A-2009-20765",
+      "title5",
+      "art-57",
+      "Artículo 57. Avales para garantizar valores de renta fi"
     ]
   ],
   "certificaran": [
@@ -33973,6 +34447,30 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title4",
       "art-35",
       "Artículo 35. Procedimiento de concesión de las ayudas."
+    ],
+    [
+      "BOE-A-1999-10035",
+      "title2",
+      "art-30",
+      "Artículo 30. Tasa por inspección, control y elaboración"
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title52",
+      "art-858",
+      "Artículo 858."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title52",
+      "art-863",
+      "Artículo 863."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title52",
+      "art-868",
+      "Artículo 868."
     ]
   ],
   "celebrando": [
@@ -34053,6 +34551,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title5",
       "art-95",
       "Artículo 95."
+    ],
+    [
+      "BOE-A-2010-17861",
+      "title4",
+      "art-36",
+      "Artículo 36. El Presidente."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title32",
+      "art-743",
+      "Artículo 743."
     ]
   ],
   "certificarse": [
@@ -35039,6 +35549,24 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title6",
       "art-31",
       "Artículo 31. Requisitos para licitar."
+    ],
+    [
+      "BOE-A-2013-13616",
+      "title5",
+      "art-54",
+      "Artículo 54. Avales para garantizar valores de renta fi"
+    ],
+    [
+      "BOE-A-2009-20765",
+      "title5",
+      "art-57",
+      "Artículo 57. Avales para garantizar valores de renta fi"
+    ],
+    [
+      "BOE-A-1990-30735",
+      "title2",
+      "art-10",
+      "Artículo 10. Cooperativas de Explotación Comunitaria de"
     ]
   ],
   "cesiones": [
@@ -35725,6 +36253,36 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-16-quater",
       "Artículo 16 quater. Procedimiento para formalizar las c"
+    ],
+    [
+      "BOE-A-2013-13616",
+      "title5",
+      "art-54",
+      "Artículo 54. Avales para garantizar valores de renta fi"
+    ],
+    [
+      "BOE-A-2009-20765",
+      "title5",
+      "art-57",
+      "Artículo 57. Avales para garantizar valores de renta fi"
+    ],
+    [
+      "BOE-A-2009-20765",
+      "title6",
+      "art-88",
+      "Artículo 88. Tasas de la Propiedad Industrial: Patentes"
+    ],
+    [
+      "BOE-A-1990-30735",
+      "title2",
+      "art-15",
+      "Artículo 15. Valoración de las operaciones cooperativiz"
+    ],
+    [
+      "BOE-A-2026-4518",
+      "title3",
+      "art-13",
+      "Artículo 13. Sistema de protección de la información."
     ]
   ],
   "centralizar": [
@@ -36213,6 +36771,36 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title4",
       "art-38",
       "Artículo 38. Límite y clase de la autorización."
+    ],
+    [
+      "BOE-A-2013-13616",
+      "title5",
+      "art-54",
+      "Artículo 54. Avales para garantizar valores de renta fi"
+    ],
+    [
+      "BOE-A-2009-20765",
+      "title5",
+      "art-57",
+      "Artículo 57. Avales para garantizar valores de renta fi"
+    ],
+    [
+      "BOE-A-2009-20765",
+      "title6",
+      "art-71",
+      "Artículo 71. Importe de los pagos a cuenta."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title19",
+      "art-197",
+      "Artículo 197."
+    ],
+    [
+      "BOE-A-1990-30735",
+      "title2",
+      "art-10",
+      "Artículo 10. Cooperativas de Explotación Comunitaria de"
     ]
   ],
   "cedulas": [
@@ -36841,6 +37429,126 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title8",
       "art-153",
       "Artículo 153."
+    ],
+    [
+      "BOE-A-2026-7442",
+      "title5",
+      "art-19",
+      "Artículo 19. Derechos de las personas Académicas de Núm"
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title8",
+      "art-167",
+      "Artículo 167."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title8",
+      "art-168",
+      "Artículo 168."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title8",
+      "art-169",
+      "Artículo 169."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title8",
+      "art-170",
+      "Artículo 170."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title8",
+      "art-172",
+      "Artículo 172."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title8",
+      "art-173",
+      "Artículo 173."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title8",
+      "art-174",
+      "Artículo 174."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title8",
+      "art-175",
+      "Artículo 175."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title8",
+      "art-176",
+      "Artículo 176."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title8",
+      "art-177",
+      "Artículo 177."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title8",
+      "art-179",
+      "Artículo 179."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title10",
+      "art-208",
+      "Artículo 208."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title16",
+      "art-268",
+      "Artículo 268."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title20",
+      "art-428",
+      "Artículo 428."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title20",
+      "art-430",
+      "Artículo 430."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title20",
+      "art-433",
+      "Artículo 433."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title20",
+      "art-460",
+      "Artículo 460."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title34",
+      "art-762",
+      "Artículo 762."
+    ],
+    [
+      "BOE-A-2026-5714",
+      "title1",
+      "art-2",
+      "Artículo 2. Documentación a aportar para obtener el rec"
     ]
   ],
   "cesen": [
@@ -37251,6 +37959,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title4",
       "art-22",
       "Artículo 22. Incorporación al curso de formación profes"
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title1",
+      "art-4",
+      "Artículo 4º."
     ]
   ],
   "cerramientos": [
@@ -37663,6 +38377,66 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-7",
       "Artículo 7. Actualización de entregas a cuenta de comun"
+    ],
+    [
+      "BOE-A-2013-13616",
+      "title7",
+      "art-100",
+      "Artículo 100. Cesión de la recaudación líquida por Impu"
+    ],
+    [
+      "BOE-A-2013-13616",
+      "title7",
+      "art-108",
+      "Artículo 108. Cesión de la recaudación líquida por Impu"
+    ],
+    [
+      "BOE-A-2009-20765",
+      "title7",
+      "art-91",
+      "Artículo 91. Régimen jurídico y saldos deudores."
+    ],
+    [
+      "BOE-A-2009-20765",
+      "title7",
+      "art-94",
+      "Artículo 94. Cesión de la recaudación líquida por Impue"
+    ],
+    [
+      "BOE-A-2009-20765",
+      "title7",
+      "art-102",
+      "Artículo 102. Cesión de la recaudación líquida por Impu"
+    ],
+    [
+      "BOE-A-2009-20765",
+      "title7",
+      "art-122",
+      "Artículo 122. Liquidación definitiva de los recursos de"
+    ],
+    [
+      "BOE-A-2009-20765",
+      "title7",
+      "art-123",
+      "Artículo 123. Garantía de financiación de los servicios"
+    ],
+    [
+      "BOE-A-2008-20744",
+      "title7",
+      "art-87",
+      "Artículo 87. Cesión de la recaudación líquida por Impue"
+    ],
+    [
+      "BOE-A-2008-20744",
+      "title7",
+      "art-95",
+      "Artículo 95. Cesión de la recaudación líquida por Impue"
+    ],
+    [
+      "BOE-A-2008-20744",
+      "title7",
+      "art-115",
+      "Artículo 115. Garantía de financiación de los servicios"
     ]
   ],
   "ceremonias": [
@@ -37707,6 +38481,24 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title4",
       "art-31",
       "Artículo 31. Uso de dispositivos pirotécnicos en aconte"
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title33",
+      "art-523",
+      "Artículo 523."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title33",
+      "art-524",
+      "Artículo 524."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title33",
+      "art-525",
+      "Artículo 525."
     ]
   ],
   "cementerios": [
@@ -37923,6 +38715,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title5",
       "art-13",
       "Artículo 13. Uso de los cementos."
+    ],
+    [
+      "BOE-A-2026-5877",
+      "title1",
+      "art-4",
+      "Artículo 4. Protección general."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title33",
+      "art-526",
+      "Artículo 526."
     ]
   ],
   "certificadas": [
@@ -38129,6 +38933,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-11",
       "Artículo 11."
+    ],
+    [
+      "BOE-A-2020-4666",
+      "title2",
+      "art-14",
+      "Artículo 14. Uso de las marcas de calidad."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title52",
+      "art-864",
+      "Artículo 864."
     ]
   ],
   "cesionarios": [
@@ -38365,6 +39181,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title10",
       "art-73",
       "Artículo 73. Arrendatarios y cesionarios."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title22",
+      "art-270",
+      "Artículo 270."
     ]
   ],
   "cedan": [
@@ -38493,6 +39315,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-103",
       "Artículo 103. Personas beneficiarias de las ayudas."
+    ],
+    [
+      "BOE-A-1990-30735",
+      "title2",
+      "art-10",
+      "Artículo 10. Cooperativas de Explotación Comunitaria de"
     ]
   ],
   "cero": [
@@ -39359,6 +40187,42 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title7",
       "art-120",
       "Artículo 120."
+    ],
+    [
+      "BOE-A-2013-13616",
+      "title6",
+      "art-63",
+      "Artículo 63. Reducción del rendimiento neto de activida"
+    ],
+    [
+      "BOE-A-2013-13616",
+      "title6",
+      "art-70",
+      "Artículo 70. Tipo de gravamen reducido en el Impuesto s"
+    ],
+    [
+      "BOE-A-2013-13616",
+      "title8",
+      "art-128",
+      "Artículo 128. Bases y tipos de cotización a la Segurida"
+    ],
+    [
+      "BOE-A-2009-20765",
+      "title6",
+      "art-72",
+      "Artículo 72. Reducción del rendimiento neto de las acti"
+    ],
+    [
+      "BOE-A-2009-20765",
+      "title6",
+      "art-77",
+      "Artículo 77. Tipo de gravamen reducido por mantenimient"
+    ],
+    [
+      "BOE-A-2009-20765",
+      "title8",
+      "art-129",
+      "Artículo 129. Bases y tipos de cotización a la Segurida"
     ]
   ],
   "ceramica": [
@@ -39507,6 +40371,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title4",
       "art-68",
       "Artículo 68."
+    ],
+    [
+      "BOE-A-2013-13616",
+      "title2",
+      "art-18",
+      "Artículo 18. Aplicación de remanentes de tesorería en e"
+    ],
+    [
+      "BOE-A-2026-5713",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "certifique": [
@@ -39791,6 +40667,24 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title7",
       "art-70",
       "Artículo 70. Documentación justificativa."
+    ],
+    [
+      "BOE-A-2020-4666",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y fines."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title4",
+      "art-80",
+      "Artículo 80."
+    ],
+    [
+      "BOE-A-2007-21492",
+      "title4",
+      "art-14",
+      "Artículo 14. Suspensión y extinción del contrato de tra"
     ]
   ],
   "centesima": [
@@ -40209,6 +41103,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title3",
       "art-31",
       "Artículo 31. Cese del director."
+    ],
+    [
+      "BOE-A-2026-7442",
+      "title6",
+      "art-32",
+      "Artículo 32. Reuniones de las Secciones."
     ]
   ],
   "censal": [
@@ -40511,6 +41411,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title3",
       "art-10",
       "Artículo 10. Reducción del número de períodos impositiv"
+    ],
+    [
+      "BOE-A-2020-2110",
+      "title3",
+      "art-16",
+      "Artículo 16. Obligaciones de los titulares de las explo"
+    ],
+    [
+      "BOE-A-2012-14696",
+      "title3",
+      "art-5",
+      "Artículo 5. Cumplimiento de la obligación de expedir fa"
     ]
   ],
   "centrara": [
@@ -40989,6 +41901,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title4",
       "art-52",
       "Artículo 52. Cese de los jefes de departamento."
+    ],
+    [
+      "BOE-A-2010-17861",
+      "title4",
+      "art-29",
+      "Artículo 29. Cese."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title18",
+      "art-286",
+      "Artículo 286."
     ]
   ],
   "cervantes": [
@@ -41105,6 +42029,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title3",
       "art-12",
       "Artículo 12."
+    ],
+    [
+      "BOE-A-2009-20765",
+      "title1",
+      "art-5",
+      "Artículo 5. De la cuenta de operaciones comerciales."
+    ],
+    [
+      "BOE-A-2008-20744",
+      "title1",
+      "art-5",
+      "Artículo 5. De la cuenta de operaciones comerciales."
     ]
   ],
   "certificando": [
@@ -41361,6 +42297,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title6",
       "art-34",
       "Artículo 34. Órganos rectores."
+    ],
+    [
+      "BOE-A-2010-17861",
+      "title4",
+      "art-41",
+      "Artículo 41. Órganos de asistencia a la Presidencia y a"
     ]
   ],
   "cesaron": [
@@ -41793,6 +42735,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "articulo-unico-modificaciones-de-la-ley-organica-del-poder-j",
       "Artículo único. Modificaciones de la Ley Orgánica del P"
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title20",
+      "art-214",
+      "Artículo 214."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title47",
+      "art-810",
+      "Artículo 810."
     ]
   ],
   "censales": [
@@ -42017,6 +42971,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title5",
       "art-57",
       "Artículo 57.Índice de entidades."
+    ],
+    [
+      "BOE-A-1990-30735",
+      "title1",
+      "art-4",
+      "Artículo 4. Inscripción en el Censo Nacional de Entidad"
     ]
   ],
   "centrarse": [
@@ -42567,6 +43527,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title4",
       "art-10",
       "Artículo 10. El Consejo Rector."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title23",
+      "art-588-quater-e",
+      "Artículo 588 quater e. Cese."
     ]
   ],
   "centraran": [
@@ -42643,6 +43609,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title9",
       "art-234",
       "Artículo 234."
+    ],
+    [
+      "BOE-A-2011-4817",
+      "title3",
+      "art-12",
+      "Artículo 12. Régimen especial de movimiento y pruebas s"
+    ],
+    [
+      "BOE-A-2020-2110",
+      "title1",
+      "art-3",
+      "Artículo 3. Clasificación de las explotaciones de ganad"
     ]
   ],
   "cerebrales": [
@@ -42713,6 +43691,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-4",
       "Artículo 4. Principios de continuidad territorial y lib"
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title14",
+      "art-172-ter",
+      "Artículo 172 ter."
     ]
   ],
   "cederse": [
@@ -42835,6 +43819,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title7",
       "art-108",
       "Artículo 108."
+    ],
+    [
+      "BOE-A-1994-10830",
+      "title3",
+      "art-84",
+      "Artículo 84."
     ]
   ],
   "cercanas": [
@@ -42921,6 +43911,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title6",
       "art-19",
       "Artículo 19. Colaboración de las entidades locales."
+    ],
+    [
+      "BOE-A-2026-5877",
+      "title1",
+      "art-4",
+      "Artículo 4. Protección general."
+    ],
+    [
+      "BOE-A-2026-4518",
+      "title4",
+      "art-24",
+      "Artículo 24. Secretaría General."
     ]
   ],
   "centenario": [
@@ -43015,6 +44017,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-5",
       "Artículo 5. Información sobre el servicio de atención a"
+    ],
+    [
+      "BOE-A-2001-16975",
+      "title1",
+      "art-9",
+      "Artículo 9. Los centros asesores."
     ]
   ],
   "ceso": [
@@ -43095,6 +44103,30 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title5",
       "art-50",
       "Artículo 50."
+    ],
+    [
+      "BOE-A-2013-13616",
+      "title8",
+      "art-128",
+      "Artículo 128. Bases y tipos de cotización a la Segurida"
+    ],
+    [
+      "BOE-A-2009-20765",
+      "title8",
+      "art-129",
+      "Artículo 129. Bases y tipos de cotización a la Segurida"
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title8",
+      "art-132",
+      "Artículo 132."
+    ],
+    [
+      "BOE-A-2008-20744",
+      "title8",
+      "art-120",
+      "Artículo 120. Bases y tipos de cotización a la Segurida"
     ]
   ],
   "cercas": [
@@ -43379,6 +44411,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title25",
       "art-974",
       "Artículo 974."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title21",
+      "art-218",
+      "Artículo 218."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title39",
+      "art-803",
+      "Artículo 803."
     ]
   ],
   "ceros": [
@@ -43695,6 +44739,30 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title3",
       "art-12",
       "Artículo 12. Obligaciones de los distribuidores."
+    ],
+    [
+      "BOE-A-2014-13362",
+      "title1",
+      "art-2",
+      "Artículo 2. Definición de la tarjeta de estacionamiento"
+    ],
+    [
+      "BOE-A-2026-5877",
+      "title1",
+      "art-6",
+      "Artículo 6. Autorización para la instalación de sistema"
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title23",
+      "art-559",
+      "Artículo 559."
+    ],
+    [
+      "BOE-A-1994-10830",
+      "title3",
+      "art-68",
+      "Artículo 68."
     ]
   ],
   "cercarlo": [
@@ -44237,6 +45305,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-6",
       "Artículo 6. Ámbitos de actuación del voluntariado."
+    ],
+    [
+      "BOE-A-2020-2110",
+      "title3",
+      "art-15",
+      "Artículo 15. Autorización de nuevas explotaciones, ampl"
     ]
   ],
   "cerramiento": [
@@ -44725,6 +45799,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title4",
       "art-32",
       "Artículo 32. Adopción de acuerdos."
+    ],
+    [
+      "BOE-A-2026-7442",
+      "title7",
+      "art-38",
+      "Artículo 38. Elección de las personas integrantes de la"
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title38",
+      "art-785",
+      "Artículo 785."
     ]
   ],
   "cerrara": [
@@ -44871,6 +45957,24 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title5",
       "art-94",
       "Artículo 94."
+    ],
+    [
+      "BOE-A-2026-7442",
+      "title8",
+      "art-44",
+      "Artículo 44. Sesiones académicas Públicas."
+    ],
+    [
+      "BOE-A-1994-10830",
+      "title3",
+      "art-80",
+      "Artículo 80."
+    ],
+    [
+      "BOE-A-2007-22440",
+      "title1",
+      "art-3",
+      "Artículo 3. Ofertas públicas de contratación electrónic"
     ]
   ],
   "cesadas": [
@@ -45305,6 +46409,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title5",
       "art-94",
       "Artículo 94. Metodología para la aprobación o modificac"
+    ],
+    [
+      "BOE-A-2013-13616",
+      "title6",
+      "art-82",
+      "Artículo 82. Tasas."
     ]
   ],
   "centralizando": [
@@ -46067,6 +47177,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title4",
       "art-47",
       "Artículo 47. Medicamentos de terapia avanzada."
+    ],
+    [
+      "BOE-A-2008-20744",
+      "title6",
+      "art-77",
+      "Artículo 77. Cuantificación de la tasa por reserva del "
     ]
   ],
   "certifican": [
@@ -46217,6 +47333,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-7",
       "Artículo 7."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title20",
+      "art-347",
+      "Artículo 347."
     ]
   ],
   "cerraran": [
@@ -46381,6 +47503,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title4",
       "art-249",
       "Artículo 249 (1)."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title23",
+      "art-570",
+      "Artículo 570."
+    ],
+    [
+      "BOE-A-1994-10830",
+      "title3",
+      "art-66",
+      "Artículo 66."
     ]
   ],
   "cepilleria": [
@@ -46705,6 +47839,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title7",
       "art-109",
       "Artículo 109. Centros de referencia para la accesibilid"
+    ],
+    [
+      "BOE-A-2001-16975",
+      "title1",
+      "art-9",
+      "Artículo 9. Los centros asesores."
+    ],
+    [
+      "BOE-A-2001-16975",
+      "title1",
+      "art-13",
+      "Artículo 13. La Comisión Delegada para la Investigación"
     ]
   ],
   "certamen": [
@@ -46775,6 +47921,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title3",
       "art-87",
       "Artículo 87. Beneficiarios y requisitos generales."
+    ],
+    [
+      "BOE-A-2007-19321",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "censado": [
@@ -46937,6 +48089,24 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title7",
       "art-83",
       "Artículo 83. Subvenciones a las Entidades locales por s"
+    ],
+    [
+      "BOE-A-2013-13616",
+      "title7",
+      "art-117",
+      "Artículo 117. Subvenciones a las Entidades locales por "
+    ],
+    [
+      "BOE-A-2009-20765",
+      "title7",
+      "art-111",
+      "Artículo 111. Subvenciones a las Entidades locales por "
+    ],
+    [
+      "BOE-A-2008-20744",
+      "title7",
+      "art-104",
+      "Artículo 104. Subvenciones a las Entidades locales por "
     ]
   ],
   "cerradura": [
@@ -46981,6 +48151,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title36",
       "art-1769",
       "Artículo 1769."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title22",
+      "art-239",
+      "Artículo 239."
     ]
   ],
   "cena": [
@@ -47177,6 +48353,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-58",
       "Artículo 58."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title22",
+      "art-241",
+      "Artículo 241."
     ]
   ],
   "cenira": [
@@ -47191,6 +48373,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title4",
       "art-75",
       "Artículo 75. Ejecución de la maniobra de cambio de dire"
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title46",
+      "art-803-ter-d",
+      "Artículo 803 ter d. Incomparecencia del tercero afectad"
     ]
   ],
   "ceee": [
@@ -47899,6 +49087,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title3",
       "art-12",
       "Artículo 12. Otras condiciones."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title22",
+      "art-238",
+      "Artículo 238."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title23",
+      "art-570",
+      "Artículo 570."
     ]
   ],
   "ceim": [
@@ -48001,6 +49201,30 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title3",
       "art-90",
       "Artículo 90. Beneficiarios y requisitos generales."
+    ],
+    [
+      "BOE-A-2011-4817",
+      "title3",
+      "art-7",
+      "Artículo 7. Movimiento en relación con las explotacione"
+    ],
+    [
+      "BOE-A-2011-4817",
+      "title3",
+      "art-8",
+      "Artículo 8. Movimiento en relación con las explotacione"
+    ],
+    [
+      "BOE-A-2011-4817",
+      "title3",
+      "art-11",
+      "Artículo 11. Disposiciones comunes."
+    ],
+    [
+      "BOE-A-2020-2110",
+      "title1",
+      "art-3",
+      "Artículo 3. Clasificación de las explotaciones de ganad"
     ]
   ],
   "cebaderos": [
@@ -48193,6 +49417,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-7",
       "Artículo 7."
+    ],
+    [
+      "BOE-A-2026-7442",
+      "title5",
+      "art-15",
+      "Artículo 15. Toma de posesión y discurso de ingreso."
     ]
   ],
   "ceseden": [
@@ -48273,6 +49503,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-94",
       "Artículo 94. Objeto y ámbito."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title19",
+      "art-197",
+      "Artículo 197."
     ]
   ],
   "centrar": [
@@ -48331,6 +49567,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title20",
       "art-602",
       "Artículo 602."
+    ],
+    [
+      "BOE-A-2020-2110",
+      "title2",
+      "art-9",
+      "Artículo 9. Gestión de estiércoles en la explotación."
     ]
   ],
   "cercare": [
@@ -48759,6 +50001,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-11",
       "Artículo 11. Normas específicas sobre inversiones en ac"
+    ],
+    [
+      "BOE-A-2020-5899",
+      "title1",
+      "articulo-segundo-modificacion-del-real-decreto-1179-2018-de-",
+      "Artículo segundo. Modificación del Real Decreto 1179/20"
     ]
   ],
   "cepross": [
@@ -48843,6 +50091,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title3",
       "art-90",
       "Artículo 90. Beneficiarios y requisitos generales."
+    ],
+    [
+      "BOE-A-2020-8296",
+      "title1",
+      "art-6",
+      "Artículo 6. Animales subvencionables y requisitos."
     ]
   ],
   "certera": [
@@ -48957,6 +50211,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-3",
       "Artículo 3. Sujetos pasivos y responsables."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title22",
+      "art-278",
+      "Artículo 278."
     ]
   ],
   "cesiona": [
@@ -49101,6 +50361,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-99",
       "Artículo 99. Objeto y ámbito."
+    ],
+    [
+      "BOE-A-1990-30735",
+      "title2",
+      "art-11",
+      "Artículo 11. Cooperativas del Mar."
     ]
   ],
   "cepe": [
@@ -49231,6 +50497,80 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "articulo-primero-modificacion-del-reglamento-electrotecnico-",
       "Artículo primero. Modificación del Reglamento electroté"
+    ]
+  ],
+  "cediere": [
+    [
+      "BOE-A-1995-25444",
+      "title19",
+      "art-200",
+      "Artículo 200."
+    ]
+  ],
+  "celebraren": [
+    [
+      "BOE-A-1995-25444",
+      "title33",
+      "art-514",
+      "Artículo 514."
+    ]
+  ],
+  "celadores": [
+    [
+      "BOE-A-1882-6036",
+      "title18",
+      "art-283",
+      "Artículo 283."
+    ]
+  ],
+  "ceacog": [
+    [
+      "BOE-A-2001-16975",
+      "title1",
+      "art-9",
+      "Artículo 9. Los centros asesores."
+    ],
+    [
+      "BOE-A-2001-16975",
+      "title1",
+      "art-13",
+      "Artículo 13. La Comisión Delegada para la Investigación"
+    ]
+  ],
+  "cedid": [
+    [
+      "BOE-A-2001-16975",
+      "title1",
+      "art-9",
+      "Artículo 9. Los centros asesores."
+    ],
+    [
+      "BOE-A-2001-16975",
+      "title1",
+      "art-13",
+      "Artículo 13. La Comisión Delegada para la Investigación"
+    ]
+  ],
+  "cetea": [
+    [
+      "BOE-A-2001-16975",
+      "title1",
+      "art-9",
+      "Artículo 9. Los centros asesores."
+    ],
+    [
+      "BOE-A-2001-16975",
+      "title1",
+      "art-13",
+      "Artículo 13. La Comisión Delegada para la Investigación"
+    ]
+  ],
+  "cepos": [
+    [
+      "BOE-A-2007-19321",
+      "title3",
+      "art-14",
+      "Artículo 14. Infracciones."
     ]
   ]
 };

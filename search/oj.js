@@ -85,6 +85,12 @@ window.BOE_SEARCH_SHARDS["oj"] = {
       "title3",
       "art-91",
       "Artículo 91. Emblema."
+    ],
+    [
+      "BOE-A-2014-13362",
+      "title1",
+      "art-3",
+      "Artículo 3. Titulares del derecho a obtener la tarjeta "
     ]
   ]
 };

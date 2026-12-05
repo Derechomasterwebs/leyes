@@ -7,6 +7,18 @@ window.BOE_SEARCH_SHARDS["nr"] = {
       "title4",
       "art-36",
       "Artículo 36. Retribución por otros costes operativos."
+    ],
+    [
+      "BOE-A-2008-4730",
+      "title1",
+      "art-2",
+      "Artículo 2. Control previo a la importación."
+    ],
+    [
+      "BOE-A-2008-4730",
+      "title1",
+      "art-6",
+      "Artículo 6. Resultado de las actuaciones de control."
     ]
   ],
   "nren": [

@@ -1331,6 +1331,12 @@ window.BOE_SEARCH_SHARDS["is"] = {
       "title1",
       "articulo-undecimo-modificacion-del-reglamento-de-instalacion",
       "Artículo undécimo. Modificación del Reglamento de insta"
+    ],
+    [
+      "BOE-A-2011-4038",
+      "title1",
+      "art-10",
+      "Artículo 10. Presunción de conformidad y normas armoniz"
     ]
   ],
   "isla": [
@@ -1993,6 +1999,18 @@ window.BOE_SEARCH_SHARDS["is"] = {
       "title4",
       "art-75",
       "Artículo 75."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title6",
+      "art-121",
+      "Artículo 121."
+    ],
+    [
+      "BOE-A-2026-5713",
+      "title4",
+      "art-11",
+      "Artículo 11. Otros umbrales indicativos."
     ]
   ],
   "islenos": [
@@ -2665,6 +2683,30 @@ window.BOE_SEARCH_SHARDS["is"] = {
       "title3",
       "art-8",
       "Artículo 8. Incorporación y acceso a los datos del regi"
+    ],
+    [
+      "BOE-A-2013-13616",
+      "title8",
+      "art-129",
+      "Artículo 129. Cotización a derechos pasivos y a las Mut"
+    ],
+    [
+      "BOE-A-2011-20638",
+      "title6",
+      "art-14",
+      "Artículo 14. Cotizaciones a derechos pasivos y a las mu"
+    ],
+    [
+      "BOE-A-2009-20765",
+      "title8",
+      "art-130",
+      "Artículo 130. Cotización a las Mutualidades Generales d"
+    ],
+    [
+      "BOE-A-2008-20744",
+      "title8",
+      "art-121",
+      "Artículo 121. Cotización a las Mutualidades Generales d"
     ]
   ],
   "isciii": [
@@ -2863,6 +2905,18 @@ window.BOE_SEARCH_SHARDS["is"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-1964-7544",
+      "title1",
+      "articulo-segundo-definiciones",
+      "Artículo segundo. Definiciones."
+    ],
+    [
+      "BOE-A-1964-7544",
+      "title2",
+      "articulo-sexto",
+      "Artículo sexto."
     ]
   ],
   "israel": [
@@ -3317,6 +3371,14 @@ window.BOE_SEARCH_SHARDS["is"] = {
       "title4",
       "art-35",
       "Artículo 35."
+    ]
+  ],
+  "ista": [
+    [
+      "BOE-A-2006-13555",
+      "title3",
+      "art-27",
+      "Artículo 27. Requisitos de los procesos de producción y"
     ]
   ]
 };

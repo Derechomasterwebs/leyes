@@ -62,5 +62,19 @@ window.BOE_SEARCH_SHARDS["33"] = {
       "art-17",
       "Artículo 17. Sistema de ayudas extraordinarias al tejid"
     ]
+  ],
+  "334a": [
+    [
+      "BOE-A-2009-20765",
+      "title7",
+      "art-118",
+      "Artículo 118. Financiación de instituciones del municip"
+    ],
+    [
+      "BOE-A-2008-20744",
+      "title7",
+      "art-111",
+      "Artículo 111. Financiación de instituciones del Municip"
+    ]
   ]
 };

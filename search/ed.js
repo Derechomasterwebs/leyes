@@ -2123,6 +2123,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title2",
       "articulo-cuarenta-y-ocho",
       "Artículo cuarenta y ocho."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title28",
+      "art-643",
+      "Artículo 643."
     ]
   ],
   "edicto": [
@@ -2251,6 +2257,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title6",
       "art-361",
       "Artículo 361."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title46",
+      "art-803-ter-j",
+      "Artículo 803 ter j. Legitimación pasiva y citación a ju"
     ]
   ],
   "editar": [
@@ -10641,6 +10653,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title1",
       "art-10",
       "Artículo 10. Secretaría General Técnica."
+    ],
+    [
+      "BOE-A-2008-591",
+      "title3",
+      "art-18",
+      "Artículo 18. Vicepresidencias."
     ]
   ],
   "editor": [
@@ -11247,6 +11265,18 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title7",
       "art-113",
       "Artículo 113."
+    ],
+    [
+      "BOE-A-2023-16650",
+      "title2",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2023-16650",
+      "title3",
+      "art-10",
+      "Artículo 10. Del aprendizaje en la formación no reglada"
     ]
   ],
   "ediciones": [
@@ -11339,6 +11369,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title1",
       "art-3",
       "Artículo 3. Composición del Observatorio de la Lectura "
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title33",
+      "art-538",
+      "Artículo 538."
     ]
   ],
   "edictal": [
@@ -11443,6 +11479,24 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title4",
       "art-59",
       "Artículo 59. Comunicación edictal."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title21",
+      "art-512",
+      "Artículo 512."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title21",
+      "art-514",
+      "Artículo 514."
+    ],
+    [
+      "BOE-A-1882-6036",
+      "title28",
+      "art-643",
+      "Artículo 643."
     ]
   ],
   "edificabilidad": [
@@ -11725,6 +11779,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title4",
       "art-12",
       "Artículo 12. Sistema de ayudas extraordinarias al secto"
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title6",
+      "art-120",
+      "Artículo 120."
     ]
   ],
   "editara": [
@@ -12177,6 +12237,36 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title4",
       "art-45",
       "Artículo 45. Uso seguro y responsable de Internet."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title21",
+      "art-222",
+      "Artículo 222."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title22",
+      "art-303",
+      "Artículo 303."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title29",
+      "art-362-quater",
+      "Artículo 362 quater."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title29",
+      "art-369",
+      "Artículo 369."
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title29",
+      "art-372",
+      "Artículo 372."
     ]
   ],
   "educadores": [
@@ -12899,6 +12989,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title1",
       "articulo-primero",
       "Artículo primero."
+    ],
+    [
+      "BOE-A-2007-19321",
+      "title3",
+      "art-14",
+      "Artículo 14. Infracciones."
     ]
   ],
   "edu": [
@@ -12907,6 +13003,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2020-11417",
+      "title2",
+      "art-2",
+      "Artículo 2. Exención temporal del requisito de formació"
     ]
   ],
   "edificatorias": [
@@ -13147,6 +13249,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title1",
       "art-13",
       "Artículo 13. Secretaría General Técnica-Secretariado de"
+    ],
+    [
+      "BOE-A-1995-25444",
+      "title3",
+      "art-30",
+      "Artículo 30."
     ]
   ],
   "educarlos": [
@@ -13367,6 +13475,14 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title2",
       "art-5",
       "Artículo 5. Valores, principios y dimensiones de la acc"
+    ]
+  ],
+  "edi": [
+    [
+      "BOE-A-2012-14696",
+      "title3",
+      "art-10",
+      "Artículo 10. Autenticidad e integridad de la factura el"
     ]
   ]
 };

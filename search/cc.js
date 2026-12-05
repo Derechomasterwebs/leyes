@@ -151,6 +151,12 @@ window.BOE_SEARCH_SHARDS["cc"] = {
       "title4",
       "art-44",
       "Artículo 44. Ejecución de los créditos que hayan de dis"
+    ],
+    [
+      "BOE-A-2013-13616",
+      "title7",
+      "art-125",
+      "Artículo 125. Liquidación definitiva de los recursos de"
     ]
   ],
   "cceguci": [
@@ -159,6 +165,20 @@ window.BOE_SEARCH_SHARDS["cc"] = {
       "title5",
       "art-48",
       "Artículo 48. Catálogo de Cualificaciones Específicas de"
+    ]
+  ],
+  "ccp": [
+    [
+      "BOE-A-2013-13616",
+      "title6",
+      "art-94",
+      "Artículo 94. Tasas de la Propiedad Industrial: Patentes"
+    ],
+    [
+      "BOE-A-2009-20765",
+      "title6",
+      "art-88",
+      "Artículo 88. Tasas de la Propiedad Industrial: Patentes"
     ]
   ]
 };

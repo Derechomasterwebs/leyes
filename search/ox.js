@@ -131,6 +131,12 @@ window.BOE_SEARCH_SHARDS["ox"] = {
       "title5",
       "art-13",
       "Artículo 13. Uso de los cementos."
+    ],
+    [
+      "BOE-A-1964-7544",
+      "title4",
+      "articulo-veinticuatro",
+      "Artículo veinticuatro."
     ]
   ],
   "oxigeno": [

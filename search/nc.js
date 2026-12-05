@@ -138,5 +138,13 @@ window.BOE_SEARCH_SHARDS["nc"] = {
       "art-5",
       "Artículo 5. Dirección General de Relaciones Internacion"
     ]
+  ],
+  "ncop": [
+    [
+      "BOE-A-2022-15818",
+      "title3",
+      "art-8",
+      "Artículo 8. Modificación de la Ley 12/2012, de 26 de di"
+    ]
   ]
 };
