@@ -7683,6 +7683,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title2",
       "art-13",
       "Artículo 13. Titular de la dirección científica del bio"
+    ],
+    [
+      "BOE-A-2011-18541",
+      "title4",
+      "art-28",
+      "Artículo 28. Solicitud de consulta de documentos de acc"
     ]
   ],
   "historicos": [
@@ -8875,6 +8881,18 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title2",
       "art-6",
       "Artículo 6. Solicitud de autorización para la constituc"
+    ],
+    [
+      "BOE-A-2011-18541",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2011-18541",
+      "title3",
+      "art-19",
+      "Artículo 19. Difusión de los documentos de archivo y de"
     ]
   ],
   "hidraulicos": [
@@ -9426,6 +9444,54 @@ window.BOE_SEARCH_SHARDS["hi"] = {
     ],
     [
       "BOE-A-2011-19208",
+      "title1",
+      "art-5",
+      "Artículo 5. Distribución de vocales."
+    ],
+    [
+      "BOE-A-2011-17178",
+      "title1",
+      "art-2",
+      "Artículo 2. Funciones del Consejo."
+    ],
+    [
+      "BOE-A-2011-17178",
+      "title1",
+      "art-5",
+      "Artículo 5. Distribución de vocales."
+    ],
+    [
+      "BOE-A-2011-17175",
+      "title1",
+      "art-2",
+      "Artículo 2. Funciones del Consejo."
+    ],
+    [
+      "BOE-A-2011-17175",
+      "title1",
+      "art-5",
+      "Artículo 5. Distribución de vocales."
+    ],
+    [
+      "BOE-A-2011-17176",
+      "title1",
+      "art-2",
+      "Artículo 2. Funciones del Consejo."
+    ],
+    [
+      "BOE-A-2011-17176",
+      "title1",
+      "art-5",
+      "Artículo 5. Distribución de vocales."
+    ],
+    [
+      "BOE-A-2011-17177",
+      "title1",
+      "art-2",
+      "Artículo 2. Funciones del Consejo."
+    ],
+    [
+      "BOE-A-2011-17177",
       "title1",
       "art-5",
       "Artículo 5. Distribución de vocales."
@@ -13191,6 +13257,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title1",
       "art-3",
       "Artículo 3. Supresión de los incentivos económicos para"
+    ],
+    [
+      "BOE-A-2011-14985",
+      "title1",
+      "art-2",
+      "Artículo 2. Condiciones para la realización de las infr"
     ]
   ],
   "hidricos": [
@@ -17499,6 +17571,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2011-17178",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "hicieron": [
@@ -17669,6 +17747,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-29-1994-de-24-de-nov",
       "Artículo primero. Modificación de la Ley 29/1994, de 24"
+    ],
+    [
+      "BOE-A-2011-15723",
+      "title2",
+      "art-19",
+      "Artículo 19. Solicitud de autorización."
     ]
   ],
   "hipotecaria": [
@@ -20093,6 +20177,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2011-15723",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "hipotecados": [
@@ -20563,6 +20653,18 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title4",
       "art-12",
       "Artículo 12. Procedimiento de ejecución extrajudicial"
+    ],
+    [
+      "BOE-A-2011-15937",
+      "title1",
+      "articulo-cuarto-modificacion-de-la-ley-1-2000-de-7-de-enero-",
+      "Artículo cuarto. Modificación de la Ley 1/2000, de 7 de"
+    ],
+    [
+      "BOE-A-2011-15938",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
+      "Artículo único. Modificación de la Ley 22/2003, de 9 de"
     ]
   ],
   "historial": [
@@ -22391,6 +22493,18 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title5",
       "art-23",
       "Artículo 23. De las modalidades procesales"
+    ],
+    [
+      "BOE-A-2011-15937",
+      "title1",
+      "articulo-cuarto-modificacion-de-la-ley-1-2000-de-7-de-enero-",
+      "Artículo cuarto. Modificación de la Ley 1/2000, de 7 de"
+    ],
+    [
+      "BOE-A-2011-15938",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
+      "Artículo único. Modificación de la Ley 22/2003, de 9 de"
     ]
   ],
   "hipotecarias": [
@@ -30927,6 +31041,18 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title2",
       "art-6",
       "Artículo 6. Cuantías adicionales."
+    ],
+    [
+      "BOE-A-2011-17170",
+      "title1",
+      "art-10",
+      "Artículo 10. Beneficios fiscales para la isla de El Hie"
+    ],
+    [
+      "BOE-A-2011-17170",
+      "title1",
+      "art-11",
+      "Artículo 11. Medidas laborales y de Seguridad Social pa"
     ]
   ],
   "higienica": [
@@ -35429,6 +35555,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title6",
       "art-11",
       "Artículo 11. Inspecciones."
+    ],
+    [
+      "BOE-A-2011-17629",
+      "title4",
+      "art-10",
+      "Articulo 10. Clases de explotaciones rurales."
     ]
   ],
   "histidina": [

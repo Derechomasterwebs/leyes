@@ -1241,6 +1241,24 @@ window.BOE_SEARCH_SHARDS["ib"] = {
       "title1",
       "art-8",
       "Artículo 8. Comisión Delegada del Gobierno para Asuntos"
+    ],
+    [
+      "BOE-A-2011-18541",
+      "title2",
+      "art-3",
+      "Artículo 3. El Sistema Español de Archivos."
+    ],
+    [
+      "BOE-A-2011-18541",
+      "title3",
+      "art-13",
+      "Artículo 13. Coordinación archivística."
+    ],
+    [
+      "BOE-A-2011-18541",
+      "title3",
+      "art-19",
+      "Artículo 19. Difusión de los documentos de archivo y de"
     ]
   ],
   "iberoamericana": [

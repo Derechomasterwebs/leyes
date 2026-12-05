@@ -16903,6 +16903,12 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title7",
       "art-48",
       "Artículo 48. Contabilidad."
+    ],
+    [
+      "BOE-A-2011-17629",
+      "title3",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "utilizable": [

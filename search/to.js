@@ -13567,6 +13567,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title2",
       "art-3",
       "Artículo 3. Modificación de la Ley 32/2003, de 3 de nov"
+    ],
+    [
+      "BOE-A-2011-15723",
+      "title1",
+      "art-8",
+      "Artículo 8. Determinación de la amenaza base de diseño."
     ]
   ],
   "toman": [
@@ -13677,6 +13683,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title3",
       "art-47",
       "Artículo 47. Tormentas."
+    ],
+    [
+      "BOE-A-2011-15723",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "tomadora": [
@@ -16583,6 +16595,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-22-1988-de-28-de-jul",
       "Artículo primero. Modificación de la Ley 22/1988, de 28"
+    ],
+    [
+      "BOE-A-2011-15723",
+      "title2",
+      "art-14",
+      "Artículo 14. Documentación."
     ]
   ],
   "toneladas": [
@@ -17371,6 +17389,18 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2011-17837",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2011-17837",
+      "title1",
+      "art-5",
+      "Artículo 5. Cobertura contra reclamaciones de derecho m"
     ]
   ],
   "torturas": [
@@ -25463,6 +25493,14 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ]
+  ],
+  "toxicologicamente": [
+    [
+      "BOE-A-2011-14223",
+      "title1",
+      "art-5",
+      "Artículo 5. Criterios de pureza."
     ]
   ]
 };

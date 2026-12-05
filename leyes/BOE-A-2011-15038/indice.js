@@ -1,0 +1,101 @@
+// Índice de artículos de BOE-A-2011-15038 agrupados por Título.
+window.BOE_INDICES = window.BOE_INDICES || {};
+window.BOE_INDICES["BOE-A-2011-15038"] = {
+  "idBoe": "BOE-A-2011-15038",
+  "titulo": "Ley 28/2011, de 22 de septiembre, por la que se procede a la integración del Régimen Especial Agrario de la Seguridad Social en el Régimen General de la Seguridad Social.",
+  "rango": "Ley",
+  "ambito": "Estatal",
+  "fechaDisposicion": "20110922",
+  "fechaPublicacion": "20110923",
+  "fechaVigencia": "20120101",
+  "fechaActualizacionBoe": "20251219T130701Z",
+  "estatusDerogacion": "",
+  "fechaDerogacion": "",
+  "estatusAnulacion": "",
+  "fechaAnulacion": "",
+  "vigenciaAgotada": "N",
+  "urlEli": "https://www.boe.es/eli/es/l/2011/09/22/28",
+  "actualizadoLocal": "2026-12-05",
+  "proximaVigenciaBoe": "",
+  "totalBloques": 1,
+  "articulos": [
+    {
+      "id": "art-1",
+      "titulo": "Artículo 1. Integración en el Régimen General de la Seguridad Social del Régimen Especial Agrario de la Seguridad Social.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2011-15038/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-2",
+      "titulo": "Artículo 2. Creación del Sistema Especial para Trabajadores por Cuenta Ajena Agrarios incluidos en el Régimen General de la Seguridad Social.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2011-15038/title1.md",
+      "historial": true,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-3",
+      "titulo": "Artículo 3. Particularidades en el encuadramiento de los trabajadores por cuenta ajena agrarios.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2011-15038/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-4",
+      "titulo": "Artículo 4. Particularidades en la cotización de los trabajadores por cuenta ajena agrarios.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2011-15038/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-5",
+      "titulo": "Artículo 5. Responsabilidad en el ingreso de las cotizaciones correspondientes a los trabajadores por cuenta ajena agrarios.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2011-15038/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-6",
+      "titulo": "Artículo 6. Particularidades de la acción protectora de los trabajadores por cuenta ajena agrarios.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2011-15038/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    }
+  ]
+};

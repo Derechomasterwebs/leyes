@@ -12141,6 +12141,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title7",
       "art-40",
       "Artículo 40. Régimen disciplinario."
+    ],
+    [
+      "BOE-A-2011-15938",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
+      "Artículo único. Modificación de la Ley 22/2003, de 9 de"
     ]
   ],
   "clases": [
@@ -13891,6 +13897,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-16-2002-de-1-de-juli",
       "Artículo primero. Modificación de la Ley 16/2002, de 1 "
+    ],
+    [
+      "BOE-A-2011-15723",
+      "title2",
+      "art-15",
+      "Artículo 15. Cese de actividades."
     ]
   ],
   "clandestinamente": [
@@ -14795,6 +14807,18 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title2",
       "art-8",
       "Artículo 8. Prospectiva del título en el sector o secto"
+    ],
+    [
+      "BOE-A-2011-17837",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2011-17837",
+      "title1",
+      "art-7",
+      "Artículo 7. Entidades suscriptoras."
     ]
   ],
   "clara": [
@@ -19319,6 +19343,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title6",
       "art-74",
       "Artículo 74. Tasas en materia de telecomunicaciones."
+    ],
+    [
+      "BOE-A-2011-18541",
+      "title3",
+      "art-21",
+      "Artículo 21. Aplicación de las tecnologías de la inform"
     ]
   ],
   "clemencia": [
@@ -20109,6 +20139,18 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title3",
       "art-30",
       "Artículo 30. Retribuciones del personal del Cuerpo Naci"
+    ],
+    [
+      "BOE-A-2011-15723",
+      "title1",
+      "art-5",
+      "Artículo 5. Tratamiento de la información."
+    ],
+    [
+      "BOE-A-2011-15567",
+      "title1",
+      "art-9",
+      "Artículo 9. Informe anual nacional del estado de aplica"
     ]
   ],
   "clasificado": [
@@ -22345,6 +22387,18 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title1",
       "art-2",
       "Artículo 2. Modificación de la Ley 34/1998, de 7 de oct"
+    ],
+    [
+      "BOE-A-2011-17975",
+      "title3",
+      "art-11",
+      "Artículo 11. Extinción del contrato."
+    ],
+    [
+      "BOE-A-2011-13317",
+      "title1",
+      "art-7",
+      "Artículo 7. Nivel de Máster."
     ]
   ],
   "clinicos": [
@@ -28905,6 +28959,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title3",
       "art-13",
       "Artículo 13. Inicio del procedimiento de queja."
+    ],
+    [
+      "BOE-A-2011-15723",
+      "title7",
+      "art-43",
+      "Artículo 43. Acta de inspección."
     ]
   ],
   "cluster": [

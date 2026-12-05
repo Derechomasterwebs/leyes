@@ -6423,6 +6423,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title8",
       "art-118",
       "Artículo 118. Consumidores de explosivos."
+    ],
+    [
+      "BOE-A-2011-17975",
+      "title1",
+      "art-2",
+      "Artículo 2. Exclusiones."
     ]
   ],
   "esten": [
@@ -54671,6 +54677,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title3",
       "art-9",
       "Artículo 9. Objetivos generales."
+    ],
+    [
+      "BOE-A-2011-13317",
+      "title1",
+      "art-5",
+      "Artículo 5. Técnico Superior."
     ]
   ],
   "estatutos": [
@@ -67439,6 +67451,18 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title4",
       "art-9",
       "Artículo 9. Condiciones y requisitos de las telepromoci"
+    ],
+    [
+      "BOE-A-2011-17629",
+      "title4",
+      "art-11",
+      "Artículo 11. Criterios generales de capitalización de l"
+    ],
+    [
+      "BOE-A-2011-15723",
+      "title5",
+      "art-30",
+      "Artículo 30. Medidas generales de protección física de "
     ]
   ],
   "especias": [
@@ -83825,6 +83849,36 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title5",
       "art-35",
       "Artículo 35. Titulares."
+    ],
+    [
+      "BOE-A-2011-13317",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2011-13317",
+      "title1",
+      "art-5",
+      "Artículo 5. Técnico Superior."
+    ],
+    [
+      "BOE-A-2011-13317",
+      "title1",
+      "art-6",
+      "Artículo 6. Nivel de Grado."
+    ],
+    [
+      "BOE-A-2011-13317",
+      "title1",
+      "art-7",
+      "Artículo 7. Nivel de Máster."
+    ],
+    [
+      "BOE-A-2011-13317",
+      "title1",
+      "art-8",
+      "Artículo 8. Nivel de Doctor."
     ]
   ],
   "estrechamente": [
@@ -100085,6 +100139,18 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title1",
       "art-2",
       "Artículo 2. Modificación de la Ley 34/1998, de 7 de oct"
+    ],
+    [
+      "BOE-A-2011-16175",
+      "title1",
+      "art-7",
+      "Artículo 7. Responsabilidades de los distribuidores."
+    ],
+    [
+      "BOE-A-2011-16175",
+      "title1",
+      "art-8",
+      "Artículo 8. Venta a distancia y otras formas de venta."
     ]
   ],
   "espera": [
@@ -104289,6 +104355,18 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title5",
       "art-52",
       "Artículo 52. Importe de los Avales del Estado."
+    ],
+    [
+      "BOE-A-2011-17173",
+      "title3",
+      "art-21",
+      "Artículo 21. Reservas y excedentes."
+    ],
+    [
+      "BOE-A-2011-17173",
+      "title3",
+      "art-22",
+      "Artículo 22. Viabilidad financiera del sistema de prote"
     ]
   ],
   "estimara": [
@@ -105083,6 +105161,24 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title3",
       "art-10",
       "Artículo 10. Criterios de valoración específicos para l"
+    ],
+    [
+      "BOE-A-2011-17629",
+      "title2",
+      "art-3",
+      "Artículo 3. Evaluación y seguimiento de la sostenibilid"
+    ],
+    [
+      "BOE-A-2011-15937",
+      "title1",
+      "articulo-cuarto-modificacion-de-la-ley-1-2000-de-7-de-enero-",
+      "Artículo cuarto. Modificación de la Ley 1/2000, de 7 de"
+    ],
+    [
+      "BOE-A-2011-15938",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
+      "Artículo único. Modificación de la Ley 22/2003, de 9 de"
     ]
   ],
   "especificacion": [
@@ -107479,6 +107575,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title4",
       "art-24",
       "Artículo 24. Funciones del Decano-Presidente."
+    ],
+    [
+      "BOE-A-2011-17173",
+      "title1",
+      "art-3",
+      "Artículo 3. Situación legal de cese de actividad. Regla"
     ]
   ],
   "escrutinio": [
@@ -108449,6 +108551,18 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title7",
       "art-43",
       "Artículo 43. Gestión de instrumentos híbridos de capita"
+    ],
+    [
+      "BOE-A-2011-15937",
+      "title1",
+      "articulo-cuarto-modificacion-de-la-ley-1-2000-de-7-de-enero-",
+      "Artículo cuarto. Modificación de la Ley 1/2000, de 7 de"
+    ],
+    [
+      "BOE-A-2011-15938",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
+      "Artículo único. Modificación de la Ley 22/2003, de 9 de"
     ]
   ],
   "estimaciones": [
@@ -114445,6 +114559,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title5",
       "art-74",
       "Artículo 74. Disposiciones especiales de las IIC de IIC"
+    ],
+    [
+      "BOE-A-2011-17629",
+      "title5",
+      "art-24",
+      "Artículo 24. Tasación conjunta del suelo y la edificaci"
     ]
   ],
   "estatutario": [
@@ -118759,6 +118879,24 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title3",
       "art-14",
       "Artículo 14. Retribución de almacenamientos subterráneo"
+    ],
+    [
+      "BOE-A-2011-18541",
+      "title3",
+      "art-14",
+      "Artículo 14. Ciclo vital de los documentos."
+    ],
+    [
+      "BOE-A-2011-18541",
+      "title3",
+      "art-20",
+      "Artículo 20. Condiciones para la recuperación y conserv"
+    ],
+    [
+      "BOE-A-2011-18541",
+      "title3",
+      "art-22",
+      "Artículo 22. Documentos en formato electrónico transfer"
     ]
   ],
   "estancados": [
@@ -119773,6 +119911,30 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title1",
       "art-2",
       "Artículo 2. Funciones del Consejo."
+    ],
+    [
+      "BOE-A-2011-17178",
+      "title1",
+      "art-2",
+      "Artículo 2. Funciones del Consejo."
+    ],
+    [
+      "BOE-A-2011-17175",
+      "title1",
+      "art-2",
+      "Artículo 2. Funciones del Consejo."
+    ],
+    [
+      "BOE-A-2011-17176",
+      "title1",
+      "art-2",
+      "Artículo 2. Funciones del Consejo."
+    ],
+    [
+      "BOE-A-2011-17177",
+      "title1",
+      "art-2",
+      "Artículo 2. Funciones del Consejo."
     ]
   ],
   "estella": [
@@ -120609,6 +120771,18 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2011-14118",
+      "title1",
+      "art-3",
+      "Artículo 3. Actos o disposiciones objeto de informe y d"
+    ],
+    [
+      "BOE-A-2011-14118",
+      "title3",
+      "art-10",
+      "Artículo 10. Apertura al tráfico de los aeródromos de u"
     ]
   ],
   "escolares": [
@@ -122993,6 +123167,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title4",
       "art-4",
       "Artículo 4. Modificación de la Ley 29/2006, de 26 de ju"
+    ],
+    [
+      "BOE-A-2011-15567",
+      "title1",
+      "art-6",
+      "Artículo 6. Duración, compromisos y contraprestaciones "
     ]
   ],
   "escogido": [
@@ -123303,6 +123483,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title6",
       "art-44",
       "Artículo 44. Valores límite de emisión."
+    ],
+    [
+      "BOE-A-2011-14557",
+      "title2",
+      "art-8",
+      "Artículo 8. Asistencia al Presidente y a los vocales de"
     ]
   ],
   "escolarizacion": [
@@ -125205,6 +125391,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title2",
       "art-14",
       "Artículo 14. Tipo de proyectos."
+    ],
+    [
+      "BOE-A-2011-18541",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "estandarizadas": [
@@ -125873,6 +126065,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title1",
       "art-3",
       "Artículo 3. Funciones."
+    ],
+    [
+      "BOE-A-2011-18321",
+      "title4",
+      "art-14",
+      "Artículo 14. Comunicación de los conciertos con medios "
     ]
   ],
   "estipulado": [
@@ -128527,6 +128725,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title3",
       "art-11",
       "Artículo 11. Bonificación de derechos arancelarios"
+    ],
+    [
+      "BOE-A-2011-15938",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
+      "Artículo único. Modificación de la Ley 22/2003, de 9 de"
     ]
   ],
   "escritas": [
@@ -129371,6 +129575,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title1",
       "art-1",
       "Artículo 1. Reestructuración de la entidad pública empr"
+    ],
+    [
+      "BOE-A-2011-18143",
+      "title1",
+      "art-5",
+      "Artículo 5. Estructura organizativa interna."
     ]
   ],
   "estimarse": [
@@ -130821,6 +131031,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title8",
       "art-133",
       "Artículo 133. Liquidación de la suscripción y reembolso"
+    ],
+    [
+      "BOE-A-2011-16175",
+      "title1",
+      "art-8",
+      "Artículo 8. Venta a distancia y otras formas de venta."
     ]
   ],
   "estructurados": [
@@ -131063,6 +131279,18 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title6",
       "art-105",
       "Artículo 105. Utilización de instrumentos financieros d"
+    ],
+    [
+      "BOE-A-2011-15723",
+      "title5",
+      "art-30",
+      "Artículo 30. Medidas generales de protección física de "
+    ],
+    [
+      "BOE-A-2011-13317",
+      "title1",
+      "art-6",
+      "Artículo 6. Nivel de Grado."
     ]
   ],
   "estructurado": [
@@ -131323,6 +131551,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title1",
       "art-1",
       "Artículo 1. Concepto."
+    ],
+    [
+      "BOE-A-2011-14074",
+      "title1",
+      "art-2",
+      "Artículo 2. Criterios de la evaluación."
     ]
   ],
   "estimar": [
@@ -131955,6 +132189,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title2",
       "art-3",
       "Artículo 3. Modificación de la Ley 32/2003, de 3 de nov"
+    ],
+    [
+      "BOE-A-2011-15937",
+      "title1",
+      "articulo-cuarto-modificacion-de-la-ley-1-2000-de-7-de-enero-",
+      "Artículo cuarto. Modificación de la Ley 1/2000, de 7 de"
     ]
   ],
   "escenarios": [
@@ -132503,6 +132743,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-organica-2-2012-de-2",
       "Artículo primero. Modificación de la Ley Orgánica 2/201"
+    ],
+    [
+      "BOE-A-2011-17629",
+      "title2",
+      "art-3",
+      "Artículo 3. Evaluación y seguimiento de la sostenibilid"
     ]
   ],
   "estandar": [
@@ -135429,6 +135675,18 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-22-1988-de-28-de-jul",
       "Artículo primero. Modificación de la Ley 22/1988, de 28"
+    ],
+    [
+      "BOE-A-2011-15357",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2011-15357",
+      "title3",
+      "art-10",
+      "Artículo 10. Funciones del servicio de dirección en la "
     ]
   ],
   "estipulaciones": [
@@ -138967,6 +139225,24 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title3",
       "art-11",
       "Artículo 11. Espacios y equipamientos."
+    ],
+    [
+      "BOE-A-2011-17629",
+      "title4",
+      "art-17",
+      "Artículo 17. Factor de corrección por localización."
+    ],
+    [
+      "BOE-A-2011-17629",
+      "title5",
+      "art-20",
+      "Artículo 20. Determinación del uso y edificabilidad de "
+    ],
+    [
+      "BOE-A-2011-17629",
+      "title5",
+      "art-21",
+      "Artículo 21. Edificabilidad media del ámbito espacial h"
     ]
   ],
   "escoriales": [
@@ -144831,6 +145107,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title5",
       "art-8",
       "Artículo 8. Modificación de la Ley 44/2003, de 21 de no"
+    ],
+    [
+      "BOE-A-2011-13317",
+      "title1",
+      "art-9",
+      "Artículo 9. Definición de referentes temáticos para los"
     ]
   ],
   "esfuerzos": [
@@ -147903,6 +148185,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title3",
       "art-6",
       "Artículo 6. Funciones."
+    ],
+    [
+      "BOE-A-2011-15937",
+      "title1",
+      "articulo-cuarto-modificacion-de-la-ley-1-2000-de-7-de-enero-",
+      "Artículo cuarto. Modificación de la Ley 1/2000, de 7 de"
     ]
   ],
   "estimaren": [
@@ -151705,6 +151993,18 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title4",
       "art-8",
       "Artículo 8. Autorización y registro."
+    ],
+    [
+      "BOE-A-2011-17891",
+      "title1",
+      "art-4",
+      "Artículo 4. Condiciones generales para la lectura, fact"
+    ],
+    [
+      "BOE-A-2011-15567",
+      "title1",
+      "art-5",
+      "Artículo 5. Beneficiarios de los contratos."
     ]
   ],
   "esporadicos": [
@@ -152121,6 +152421,18 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title4",
       "art-23",
       "Artículo 23. Folleto."
+    ],
+    [
+      "BOE-A-2011-17560",
+      "title2",
+      "art-2",
+      "Artículo 2. Autorización general para la reutilización "
+    ],
+    [
+      "BOE-A-2011-17560",
+      "title2",
+      "art-4",
+      "Artículo 4. Información sobre los documentos susceptibl"
     ]
   ],
   "esperarian": [
@@ -153001,6 +153313,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title4",
       "art-16",
       "Artículo 16. Capital asegurado."
+    ],
+    [
+      "BOE-A-2011-15938",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
+      "Artículo único. Modificación de la Ley 22/2003, de 9 de"
     ]
   ],
   "estudiantiles": [
@@ -156339,6 +156657,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title1",
       "art-1",
       "Artículo 1. Prórroga de los expedientes de regulación t"
+    ],
+    [
+      "BOE-A-2011-18541",
+      "title4",
+      "art-29",
+      "Artículo 29. Tramitación y resolución."
     ]
   ],
   "esclarecer": [
@@ -159613,6 +159937,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title1",
       "art-2",
       "Artículo 2. Supresión de la entidad pública empresarial"
+    ],
+    [
+      "BOE-A-2011-15723",
+      "title5",
+      "art-38",
+      "Artículo 38. Niveles mínimos de protección física para "
     ]
   ],
   "esporadicas": [
@@ -161205,6 +161535,30 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title3",
       "art-71",
       "Artículo 71. Cumplimiento de las obligaciones y Certifi"
+    ],
+    [
+      "BOE-A-2011-17629",
+      "title4",
+      "art-8",
+      "Artículo 8. Renta real y renta potencial."
+    ],
+    [
+      "BOE-A-2011-17629",
+      "title4",
+      "art-9",
+      "Artículo 9. Cálculo de la renta de la explotación."
+    ],
+    [
+      "BOE-A-2011-17629",
+      "title5",
+      "art-22",
+      "Artículo 22. Valoración en situación de suelo urbanizad"
+    ],
+    [
+      "BOE-A-2011-17629",
+      "title5",
+      "art-24",
+      "Artículo 24. Tasación conjunta del suelo y la edificaci"
     ]
   ],
   "espan": [
@@ -161981,6 +162335,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2011-15357",
+      "title3",
+      "art-10",
+      "Artículo 10. Funciones del servicio de dirección en la "
     ]
   ],
   "esforzara": [
@@ -163855,6 +164215,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title3",
       "art-11",
       "Artículo 11. Criterios de valoración específicos para l"
+    ],
+    [
+      "BOE-A-2011-17629",
+      "title4",
+      "art-12",
+      "Artículo 12. Tipos de capitalización."
     ]
   ],
   "estrangulamiento": [
@@ -168661,6 +169027,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title6",
       "art-22",
       "Artículo 22. Recursos económicos."
+    ],
+    [
+      "BOE-A-2011-15624",
+      "title5",
+      "art-19",
+      "Artículo 19. Recursos económicos."
     ]
   ],
   "estudiarse": [
@@ -169217,6 +169589,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title4",
       "art-49-bis",
       "Artículo 49 bis. Orden de preferencia de usos privativo"
+    ],
+    [
+      "BOE-A-2011-17629",
+      "title4",
+      "art-10",
+      "Articulo 10. Clases de explotaciones rurales."
     ]
   ],
   "escombrera": [
@@ -170519,6 +170897,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title1",
       "art-3",
       "Artículo 3. Normas complementarias para la producción, "
+    ],
+    [
+      "BOE-A-2011-17629",
+      "title5",
+      "art-22",
+      "Artículo 22. Valoración en situación de suelo urbanizad"
     ]
   ],
   "escorrentias": [
@@ -172889,6 +173273,36 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title3",
       "art-14",
       "Artículo 14. Datos a consignar."
+    ],
+    [
+      "BOE-A-2011-14074",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2011-14074",
+      "title1",
+      "art-2",
+      "Artículo 2. Criterios de la evaluación."
+    ],
+    [
+      "BOE-A-2011-14074",
+      "title1",
+      "art-3",
+      "Artículo 3. Proceso de evaluación."
+    ],
+    [
+      "BOE-A-2011-14074",
+      "title1",
+      "art-4",
+      "Artículo 4. Reconocimiento de la consideración de estup"
+    ],
+    [
+      "BOE-A-2011-14074",
+      "title1",
+      "art-5",
+      "Artículo 5. Medidas de fiscalización."
     ]
   ],
   "esparrago": [

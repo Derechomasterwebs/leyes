@@ -1521,6 +1521,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-16-1987-de-30-de-jul",
       "Artículo primero. Modificación de la Ley 16/1987, de 30"
+    ],
+    [
+      "BOE-A-2011-15938",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
+      "Artículo único. Modificación de la Ley 22/2003, de 9 de"
     ]
   ],
   "piensos": [
@@ -2997,6 +3003,24 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title4",
       "art-16",
       "Artículo 16. Revocación."
+    ],
+    [
+      "BOE-A-2011-18458",
+      "title1",
+      "art-6",
+      "Artículo 6. Ámbito de aplicación de las normas de regis"
+    ],
+    [
+      "BOE-A-2011-18458",
+      "title1",
+      "art-8",
+      "Artículo 8. Criterios específicos aplicables por microe"
+    ],
+    [
+      "BOE-A-2011-14190",
+      "title1",
+      "art-6",
+      "Artículo 6. Pérdida y suspensión de la garantía."
     ]
   ],
   "pierdan": [
@@ -4787,6 +4811,18 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title2",
       "art-53",
       "Artículo 53. Modificación de la Ley 21/2003, de 7 de ju"
+    ],
+    [
+      "BOE-A-2011-15357",
+      "title4",
+      "art-13",
+      "Artículo 13. Obligaciones de los usuarios del servicio "
+    ],
+    [
+      "BOE-A-2011-15357",
+      "title5",
+      "art-17",
+      "Artículo 17. Formación inicial."
     ]
   ],
   "piedras": [
@@ -7471,6 +7507,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title4",
       "art-18",
       "Artículo 18. Niveles de capacitación."
+    ],
+    [
+      "BOE-A-2011-15357",
+      "title3",
+      "art-10",
+      "Artículo 10. Funciones del servicio de dirección en la "
     ]
   ],
   "pie": [
@@ -8673,6 +8715,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title2",
       "articulo-cuarto-modificacion-de-la-ley-1-2000-de-7-de-enero-",
       "Artículo cuarto. Modificación de la Ley 1/2000, de 7 de"
+    ],
+    [
+      "BOE-A-2011-15937",
+      "title1",
+      "articulo-tercero-modificacion-de-la-ley-29-1998-de-13-de-jul",
+      "Artículo tercero. Modificación de la Ley 29/1998, de 13"
     ]
   ],
   "pidiera": [
@@ -8941,6 +8989,18 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title3",
       "art-7",
       "Artículo 7. Modificación de la Ley 1/2000, de 7 de ener"
+    ],
+    [
+      "BOE-A-2011-15937",
+      "title1",
+      "articulo-cuarto-modificacion-de-la-ley-1-2000-de-7-de-enero-",
+      "Artículo cuarto. Modificación de la Ley 1/2000, de 7 de"
+    ],
+    [
+      "BOE-A-2011-15938",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
+      "Artículo único. Modificación de la Ley 22/2003, de 9 de"
     ]
   ],
   "pidiere": [
@@ -9461,6 +9521,30 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title5",
       "art-28",
       "Artículo 28. Modificación de las condiciones de segurid"
+    ],
+    [
+      "BOE-A-2011-15357",
+      "title3",
+      "art-10",
+      "Artículo 10. Funciones del servicio de dirección en la "
+    ],
+    [
+      "BOE-A-2011-14118",
+      "title1",
+      "art-5",
+      "Artículo 5. Modificaciones estructurales o funcionales."
+    ],
+    [
+      "BOE-A-2011-14118",
+      "title3",
+      "art-9",
+      "Artículo 9. Establecimiento de aeródromos de uso públic"
+    ],
+    [
+      "BOE-A-2011-14118",
+      "title4",
+      "art-12",
+      "Artículo 12. Establecimiento y modificaciones de los ae"
     ]
   ],
   "pipa": [
@@ -10029,6 +10113,24 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title2",
       "art-53",
       "Artículo 53. Modificación de la Ley 21/2003, de 7 de ju"
+    ],
+    [
+      "BOE-A-2011-14118",
+      "title1",
+      "art-5",
+      "Artículo 5. Modificaciones estructurales o funcionales."
+    ],
+    [
+      "BOE-A-2011-14118",
+      "title3",
+      "art-9",
+      "Artículo 9. Establecimiento de aeródromos de uso públic"
+    ],
+    [
+      "BOE-A-2011-14118",
+      "title4",
+      "art-12",
+      "Artículo 12. Establecimiento y modificaciones de los ae"
     ]
   ],
   "pignorado": [
@@ -10101,6 +10203,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title6",
       "art-295",
       "Artículo 295. Liquidaciones complementarias."
+    ],
+    [
+      "BOE-A-2011-17629",
+      "title4",
+      "art-10",
+      "Articulo 10. Clases de explotaciones rurales."
     ]
   ],
   "pisshiki": [
@@ -13077,6 +13185,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2011-15357",
+      "title3",
+      "art-10",
+      "Artículo 10. Funciones del servicio de dirección en la "
     ]
   ],
   "pistolas": [
@@ -15215,6 +15329,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title1",
       "art-4",
       "Artículo 4. Zona periférica de protección."
+    ],
+    [
+      "BOE-A-2011-17170",
+      "title1",
+      "art-10",
+      "Artículo 10. Beneficios fiscales para la isla de El Hie"
     ]
   ],
   "piperita": [

@@ -6369,6 +6369,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title2",
       "art-7",
       "Artículo 7. Entorno profesional."
+    ],
+    [
+      "BOE-A-2011-17837",
+      "title1",
+      "art-3",
+      "Artículo 3. Excepciones."
     ]
   ],
   "naturaleza": [
@@ -10131,6 +10137,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title8",
       "art-405",
       "Artículo 405. Procedimiento y caducidad del derecho a l"
+    ],
+    [
+      "BOE-A-2011-17837",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "naufragados": [
@@ -13245,6 +13257,36 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title1",
       "art-4",
       "Artículo 4. Objetivos de la RAMPE."
+    ],
+    [
+      "BOE-A-2011-17629",
+      "title4",
+      "art-17",
+      "Artículo 17. Factor de corrección por localización."
+    ],
+    [
+      "BOE-A-2011-15567",
+      "title1",
+      "art-3",
+      "Artículo 3. Finalidades del contrato territorial."
+    ],
+    [
+      "BOE-A-2011-15567",
+      "title1",
+      "art-6",
+      "Artículo 6. Duración, compromisos y contraprestaciones "
+    ],
+    [
+      "BOE-A-2011-15567",
+      "title1",
+      "art-7",
+      "Artículo 7. Prioridades entre beneficiarios para la sus"
+    ],
+    [
+      "BOE-A-2011-15567",
+      "title1",
+      "art-9",
+      "Artículo 9. Informe anual nacional del estado de aplica"
     ]
   ],
   "nacera": [
@@ -13607,6 +13649,30 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title4",
       "art-31",
       "Artículo 31. Participaciones significativas."
+    ],
+    [
+      "BOE-A-2011-17173",
+      "title2",
+      "art-11",
+      "Artículo 11. Solicitud y nacimiento del derecho a la pr"
+    ],
+    [
+      "BOE-A-2011-17173",
+      "title2",
+      "art-15",
+      "Artículo 15. Suspensión y reanudación del derecho a la "
+    ],
+    [
+      "BOE-A-2011-17173",
+      "title2",
+      "art-16",
+      "Artículo 16. Opción y reapertura del derecho a la prote"
+    ],
+    [
+      "BOE-A-2011-17173",
+      "title2",
+      "art-17",
+      "Artículo 17. Cese de actividad, incapacidad temporal, m"
     ]
   ],
   "navidad": [
@@ -13829,6 +13895,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title2",
       "art-10",
       "Artículo 10. Obligaciones de suministro de información."
+    ],
+    [
+      "BOE-A-2011-15938",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
+      "Artículo único. Modificación de la Ley 22/2003, de 9 de"
     ]
   ],
   "nacido": [
@@ -15635,6 +15707,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title4",
       "art-16",
       "Artículo 16. Junta de Gobierno: composición y cargos."
+    ],
+    [
+      "BOE-A-2011-15624",
+      "title2",
+      "art-7",
+      "Artículo 7. Composición."
     ]
   ],
   "nauticos": [
@@ -19789,6 +19867,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title2",
       "art-6",
       "Artículo 6. Duración y efectos."
+    ],
+    [
+      "BOE-A-2011-15938",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
+      "Artículo único. Modificación de la Ley 22/2003, de 9 de"
     ]
   ],
   "nacionalizado": [
@@ -21627,6 +21711,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2011-17629",
+      "title5",
+      "art-22",
+      "Artículo 22. Valoración en situación de suelo urbanizad"
     ]
   ],
   "nazantini": [
@@ -22483,6 +22573,18 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title2",
       "art-12",
       "Artículo 12. Jurisdicción sobre buques extranjeros."
+    ],
+    [
+      "BOE-A-2011-17837",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2011-17837",
+      "title1",
+      "art-5",
+      "Artículo 5. Cobertura contra reclamaciones de derecho m"
     ]
   ],
   "navio": [

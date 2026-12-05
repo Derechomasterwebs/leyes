@@ -1945,6 +1945,12 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title1",
       "art-8",
       "Artículo 8. Procedimientos de tramitación de quejas y m"
+    ],
+    [
+      "BOE-A-2011-15937",
+      "title1",
+      "articulo-cuarto-modificacion-de-la-ley-1-2000-de-7-de-enero-",
+      "Artículo cuarto. Modificación de la Ley 1/2000, de 7 de"
     ]
   ],
   "vulnerables": [
@@ -3449,6 +3455,12 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title4",
       "art-16",
       "Artículo 16. Revocación."
+    ],
+    [
+      "BOE-A-2011-14118",
+      "title3",
+      "art-9",
+      "Artículo 9. Establecimiento de aeródromos de uso públic"
     ]
   ],
   "vuelo": [

@@ -16091,6 +16091,30 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title2",
       "art-8",
       "Artículo 8. Prospectiva del título en el sector o secto"
+    ],
+    [
+      "BOE-A-2011-17837",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2011-17837",
+      "title1",
+      "art-5",
+      "Artículo 5. Cobertura contra reclamaciones de derecho m"
+    ],
+    [
+      "BOE-A-2011-15815",
+      "title1",
+      "art-2",
+      "Artículo 2. Condiciones del Plan."
+    ],
+    [
+      "BOE-A-2011-14222",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-1-2000-de-7-de-enero-d",
+      "Artículo único. Modificación de la Ley 1/2000, de 7 de "
     ]
   ],
   "parcialmente": [
@@ -20699,6 +20723,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "art-8",
       "Artículo 8. Sistema de asignación de puntos a capitanes"
+    ],
+    [
+      "BOE-A-2011-17837",
+      "title1",
+      "art-8",
+      "Artículo 8. Control e inspecciones."
     ]
   ],
   "paisajisticos": [
@@ -20845,6 +20875,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "art-2",
       "Artículo 2. Principios de actuación del MARM en relació"
+    ],
+    [
+      "BOE-A-2011-17629",
+      "title4",
+      "art-17",
+      "Artículo 17. Factor de corrección por localización."
     ]
   ],
   "patente": [
@@ -32429,6 +32465,36 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title9",
       "art-39",
       "Artículo 39. Limpieza de los equipos de tratamiento."
+    ],
+    [
+      "BOE-A-2011-17629",
+      "title3",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2011-17629",
+      "title5",
+      "art-20",
+      "Artículo 20. Determinación del uso y edificabilidad de "
+    ],
+    [
+      "BOE-A-2011-17629",
+      "title5",
+      "art-21",
+      "Artículo 21. Edificabilidad media del ámbito espacial h"
+    ],
+    [
+      "BOE-A-2011-17629",
+      "title5",
+      "art-24",
+      "Artículo 24. Tasación conjunta del suelo y la edificaci"
+    ],
+    [
+      "BOE-A-2011-17629",
+      "title5",
+      "art-27",
+      "Artículo 27. Valoración del suelo en régimen de equidis"
     ]
   ],
   "paletas": [
@@ -37823,6 +37889,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto del Sistema Nacional de Respuesta an"
+    ],
+    [
+      "BOE-A-2011-14021",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley 29/2006, de 26 de ju"
     ]
   ],
   "parametros": [
@@ -45123,6 +45195,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title2",
       "art-4",
       "Artículo 4. Moderación de los intereses moratorios."
+    ],
+    [
+      "BOE-A-2011-17975",
+      "title2",
+      "art-5",
+      "Artículo 5. Forma del contrato."
     ]
   ],
   "parientes": [
@@ -45851,6 +45929,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title6",
       "art-68",
       "Artículo 68. Exención de los servicios prestados por la"
+    ],
+    [
+      "BOE-A-2011-14021",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley 29/2006, de 26 de ju"
     ]
   ],
   "pactadas": [
@@ -46267,6 +46351,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title3",
       "art-10",
       "Artículo 10. Movilidad funcional."
+    ],
+    [
+      "BOE-A-2011-15567",
+      "title1",
+      "art-5",
+      "Artículo 5. Beneficiarios de los contratos."
     ]
   ],
   "pactada": [
@@ -46773,6 +46863,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title3",
       "art-14",
       "Artículo 14. Negociación colectiva."
+    ],
+    [
+      "BOE-A-2011-15938",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
+      "Artículo único. Modificación de la Ley 22/2003, de 9 de"
     ]
   ],
   "padres": [
@@ -48535,6 +48631,18 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "art-12",
       "Artículo 12. Convocatorias y sesiones."
+    ],
+    [
+      "BOE-A-2011-15937",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-de-enjuiciamiento-cr",
+      "Artículo primero. Modificación de la Ley de Enjuiciamie"
+    ],
+    [
+      "BOE-A-2011-14557",
+      "title3",
+      "art-11",
+      "Artículo 11. El Pleno."
     ]
   ],
   "pactado": [
@@ -54423,6 +54531,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title2",
       "art-10",
       "Artículo 10. Coberturas adicionales."
+    ],
+    [
+      "BOE-A-2011-15938",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
+      "Artículo único. Modificación de la Ley 22/2003, de 9 de"
     ]
   ],
   "pagas": [
@@ -55993,6 +56107,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title3",
       "art-31",
       "Artículo 31. Retribuciones de los miembros de las Carre"
+    ],
+    [
+      "BOE-A-2011-15937",
+      "title1",
+      "articulo-cuarto-modificacion-de-la-ley-1-2000-de-7-de-enero-",
+      "Artículo cuarto. Modificación de la Ley 1/2000, de 7 de"
     ]
   ],
   "pagar": [
@@ -57453,6 +57573,18 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title2",
       "art-28",
       "Artículo 28. Seguro."
+    ],
+    [
+      "BOE-A-2011-15938",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
+      "Artículo único. Modificación de la Ley 22/2003, de 9 de"
+    ],
+    [
+      "BOE-A-2011-15625",
+      "title4",
+      "art-14",
+      "Artículo 14. Cuantía y pago de la compensación."
     ]
   ],
   "paliativos": [
@@ -60927,6 +61059,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "art-5",
       "Artículo 5. Cuentas de situación de fondos destinadas a"
+    ],
+    [
+      "BOE-A-2011-17975",
+      "title2",
+      "art-6",
+      "Artículo 6. Duración del contrato y periodo de prueba."
     ]
   ],
   "papeletas": [
@@ -61791,6 +61929,18 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title3",
       "art-2",
       "Artículo 2. Fondos de inversión."
+    ],
+    [
+      "BOE-A-2011-16173",
+      "title1",
+      "art-2",
+      "Artículo 2. Creación del Fondo de Garantía de Depósitos"
+    ],
+    [
+      "BOE-A-2011-15938",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
+      "Artículo único. Modificación de la Ley 22/2003, de 9 de"
     ]
   ],
   "paralizado": [
@@ -63697,6 +63847,18 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title5",
       "art-13",
       "Artículo 13. Programas en los que no se admite el patro"
+    ],
+    [
+      "BOE-A-2011-15624",
+      "title1",
+      "art-1",
+      "Artículo 1. Denominación y naturaleza."
+    ],
+    [
+      "BOE-A-2011-15624",
+      "title5",
+      "art-19",
+      "Artículo 19. Recursos económicos."
     ]
   ],
   "pase": [
@@ -74537,6 +74699,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "articulo-unico-modificacion-del-reglamento-de-los-impuestos-",
       "Artículo único. Modificación del Reglamento de los Impu"
+    ],
+    [
+      "BOE-A-2011-15723",
+      "title5",
+      "art-35",
+      "Artículo 35. Medidas generales de protección física de "
     ]
   ],
   "parlamentaria": [
@@ -78685,6 +78853,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "art-3",
       "Artículo 3. Régimen jurídico de protección."
+    ],
+    [
+      "BOE-A-2011-15567",
+      "title1",
+      "art-3",
+      "Artículo 3. Finalidades del contrato territorial."
     ]
   ],
   "paridad": [
@@ -79025,6 +79199,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-42-2007-de-13-de-dicie",
       "Artículo único. Modificación de la Ley 42/2007, de 13 d"
+    ],
+    [
+      "BOE-A-2011-17629",
+      "title4",
+      "art-17",
+      "Artículo 17. Factor de corrección por localización."
     ]
   ],
   "parlamentario": [
@@ -80627,6 +80807,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title7",
       "art-84",
       "Artículo 84. Determinación de la participación total en"
+    ],
+    [
+      "BOE-A-2011-15038",
+      "title1",
+      "art-6",
+      "Artículo 6. Particularidades de la acción protectora de"
     ]
   ],
   "participativas": [
@@ -81141,6 +81327,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2011-15938",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
+      "Artículo único. Modificación de la Ley 22/2003, de 9 de"
     ]
   ],
   "paradores": [
@@ -87031,6 +87223,18 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title5",
       "art-283",
       "Artículo 283. Limitación de la responsabilidad por retr"
+    ],
+    [
+      "BOE-A-2011-15937",
+      "title1",
+      "articulo-cuarto-modificacion-de-la-ley-1-2000-de-7-de-enero-",
+      "Artículo cuarto. Modificación de la Ley 1/2000, de 7 de"
+    ],
+    [
+      "BOE-A-2011-15938",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
+      "Artículo único. Modificación de la Ley 22/2003, de 9 de"
     ]
   ],
   "particularizarse": [
@@ -88721,6 +88925,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title3",
       "art-4",
       "Artículo 4. Funciones."
+    ],
+    [
+      "BOE-A-2011-15938",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
+      "Artículo único. Modificación de la Ley 22/2003, de 9 de"
     ]
   ],
   "paladio": [
@@ -90649,6 +90859,24 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title5",
       "art-52",
       "Artículo 52. Requisitos para la inversión en instrument"
+    ],
+    [
+      "BOE-A-2011-17629",
+      "title6",
+      "art-29",
+      "Artículo 29. Indemnización de la iniciativa y promoción"
+    ],
+    [
+      "BOE-A-2011-15815",
+      "title1",
+      "art-4",
+      "Artículo 4. Financiación de los desguaces."
+    ],
+    [
+      "BOE-A-2011-15815",
+      "title1",
+      "art-5",
+      "Artículo 5. Plan de Paralizaciones Definitivas."
     ]
   ],
   "participaba": [
@@ -91497,6 +91725,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "art-14",
       "Artículo 14. Disposiciones específicas para los contrat"
+    ],
+    [
+      "BOE-A-2011-15937",
+      "title1",
+      "articulo-cuarto-modificacion-de-la-ley-1-2000-de-7-de-enero-",
+      "Artículo cuarto. Modificación de la Ley 1/2000, de 7 de"
     ]
   ],
   "particiones": [
@@ -96335,6 +96569,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "art-3",
       "Artículo 3. Principios generales."
+    ],
+    [
+      "BOE-A-2011-15938",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
+      "Artículo único. Modificación de la Ley 22/2003, de 9 de"
     ]
   ],
   "paternidad": [
@@ -96907,6 +97147,42 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "art-6",
       "Artículo 6. Subsidios por riesgo durante el embarazo y "
+    ],
+    [
+      "BOE-A-2011-17173",
+      "title2",
+      "art-17",
+      "Artículo 17. Cese de actividad, incapacidad temporal, m"
+    ],
+    [
+      "BOE-A-2011-15038",
+      "title1",
+      "art-2",
+      "Artículo 2. Creación del Sistema Especial para Trabajad"
+    ],
+    [
+      "BOE-A-2011-15038",
+      "title1",
+      "art-4",
+      "Artículo 4. Particularidades en la cotización de los tr"
+    ],
+    [
+      "BOE-A-2011-15038",
+      "title1",
+      "art-5",
+      "Artículo 5. Responsabilidad en el ingreso de las cotiza"
+    ],
+    [
+      "BOE-A-2011-15038",
+      "title1",
+      "art-6",
+      "Artículo 6. Particularidades de la acción protectora de"
+    ],
+    [
+      "BOE-A-2011-14220",
+      "title1",
+      "art-1",
+      "Artículo 1. Contrato para la formación y el aprendizaje"
     ]
   ],
   "participase": [
@@ -97103,6 +97379,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "art-5",
       "Artículo 5. Modificación del título VI de la Ley 34/199"
+    ],
+    [
+      "BOE-A-2011-17975",
+      "title1",
+      "art-2",
+      "Artículo 2. Exclusiones."
     ]
   ],
   "pareceres": [
@@ -101067,6 +101349,24 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "articulo-segundo-modificacion-del-codigo-civil",
       "Artículo segundo. Modificación del Código Civil."
+    ],
+    [
+      "BOE-A-2011-15625",
+      "title1",
+      "art-2",
+      "Artículo 2. Naturaleza."
+    ],
+    [
+      "BOE-A-2011-15625",
+      "title2",
+      "art-5",
+      "Artículo 5. Reparto de rendimientos."
+    ],
+    [
+      "BOE-A-2011-15625",
+      "title3",
+      "art-10",
+      "Artículo 10. Medidas en materia de Seguridad Social."
     ]
   ],
   "padezcan": [
@@ -105609,6 +105909,18 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title2",
       "art-7",
       "Artículo 7. Entorno profesional."
+    ],
+    [
+      "BOE-A-2011-14021",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley 29/2006, de 26 de ju"
+    ],
+    [
+      "BOE-A-2011-14190",
+      "title1",
+      "art-4",
+      "Artículo 4. Criterios marco para garantizar tiempos máx"
     ]
   ],
   "pandemias": [
@@ -107381,6 +107693,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title4",
       "art-42",
       "Artículo 42. Informe anual."
+    ],
+    [
+      "BOE-A-2011-15938",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
+      "Artículo único. Modificación de la Ley 22/2003, de 9 de"
     ]
   ],
   "pagando": [
@@ -108319,6 +108637,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title7",
       "art-27",
       "Artículo 27. Suministros eventuales y de temporada."
+    ],
+    [
+      "BOE-A-2011-16173",
+      "title2",
+      "art-11",
+      "Artículo 11. Medidas de apoyo a la resolución de una en"
     ]
   ],
   "padecida": [
@@ -110113,6 +110437,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title4",
       "art-16",
       "Artículo 16. Pago de la deuda."
+    ],
+    [
+      "BOE-A-2011-15938",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
+      "Artículo único. Modificación de la Ley 22/2003, de 9 de"
     ]
   ],
   "pagare": [
@@ -112323,6 +112653,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title7",
       "art-105",
       "Artículo 105. Subvenciones a las Entidades locales por "
+    ],
+    [
+      "BOE-A-2011-15815",
+      "title1",
+      "art-5",
+      "Artículo 5. Plan de Paralizaciones Definitivas."
     ]
   ],
   "paliativas": [
@@ -114099,6 +114435,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "art-4",
       "Artículo 4. Ámbito de aplicación y actuaciones financia"
+    ],
+    [
+      "BOE-A-2011-17629",
+      "title4",
+      "art-17",
+      "Artículo 17. Factor de corrección por localización."
     ]
   ],
   "paja": [
@@ -115475,6 +115817,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title4",
       "art-30",
       "Artículo 30. Funciones."
+    ],
+    [
+      "BOE-A-2011-18541",
+      "title2",
+      "art-4",
+      "Artículo 4. La cooperación archivística."
     ]
   ],
   "patologica": [
@@ -118305,6 +118653,24 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title9",
       "art-432",
       "Artículo 432. Daños y perjuicios excluidos."
+    ],
+    [
+      "BOE-A-2011-15815",
+      "title1",
+      "art-2",
+      "Artículo 2. Condiciones del Plan."
+    ],
+    [
+      "BOE-A-2011-15815",
+      "title1",
+      "art-4",
+      "Artículo 4. Financiación de los desguaces."
+    ],
+    [
+      "BOE-A-2011-15815",
+      "title1",
+      "art-5",
+      "Artículo 5. Plan de Paralizaciones Definitivas."
     ]
   ],
   "palangreros": [
@@ -118583,6 +118949,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "art-5",
       "Artículo 5. Pausas."
+    ],
+    [
+      "BOE-A-2011-17975",
+      "title3",
+      "art-9",
+      "Artículo 9. Tiempo de trabajo."
     ]
   ],
   "paraliza": [
@@ -122149,6 +122521,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2011-17629",
+      "title4",
+      "art-10",
+      "Articulo 10. Clases de explotaciones rurales."
     ]
   ],
   "patogeno": [
@@ -124247,6 +124625,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title7",
       "art-25",
       "Artículo 25. Eliminación de obstáculos y limitación o p"
+    ],
+    [
+      "BOE-A-2011-17629",
+      "title5",
+      "art-25",
+      "Artículo 25. Valoración en situación de suelo urbanizad"
     ]
   ],
   "parrales": [
@@ -127237,6 +127621,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-37-2007-de-16-de-novie",
       "Artículo único. Modificación de la Ley 37/2007, de 16 d"
+    ],
+    [
+      "BOE-A-2011-17560",
+      "title3",
+      "art-7",
+      "Artículo 7. Condiciones generales de puesta a disposici"
     ]
   ],
   "parquesol": [
@@ -127337,6 +127727,14 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title4",
       "art-9",
       "Artículo 9. Condiciones y requisitos de las telepromoci"
+    ]
+  ],
+  "pajaro": [
+    [
+      "BOE-A-2011-17629",
+      "title4",
+      "art-17",
+      "Artículo 17. Factor de corrección por localización."
     ]
   ]
 };

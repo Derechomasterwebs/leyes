@@ -5621,6 +5621,18 @@ window.BOE_SEARCH_SHARDS["eu"] = {
       "title1",
       "articulo-unico-modificacion-del-real-decreto-1199-1999-de-9-",
       "Artículo único. Modificación del Real Decreto 1199/1999"
+    ],
+    [
+      "BOE-A-2011-18458",
+      "title1",
+      "art-6",
+      "Artículo 6. Ámbito de aplicación de las normas de regis"
+    ],
+    [
+      "BOE-A-2011-14021",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley 29/2006, de 26 de ju"
     ]
   ],
   "europa": [
@@ -7287,6 +7299,18 @@ window.BOE_SEARCH_SHARDS["eu"] = {
       "title3",
       "art-61",
       "Artículo 61. Cuantía mínima del margen de solvencia en "
+    ],
+    [
+      "BOE-A-2011-15567",
+      "title1",
+      "art-4",
+      "Artículo 4. Tipología y contenido de los contratos terr"
+    ],
+    [
+      "BOE-A-2011-15567",
+      "title1",
+      "art-9",
+      "Artículo 9. Informe anual nacional del estado de aplica"
     ]
   ],
   "eurocopa": [

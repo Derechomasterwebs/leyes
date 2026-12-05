@@ -3385,6 +3385,18 @@ window.BOE_SEARCH_SHARDS["jo"] = {
       "title1",
       "art-12",
       "Artículo 12. Primer empleo joven."
+    ],
+    [
+      "BOE-A-2011-18062",
+      "title1",
+      "art-2",
+      "Artículo 2. Definición."
+    ],
+    [
+      "BOE-A-2011-18062",
+      "title1",
+      "art-3",
+      "Artículo 3. Destinatarios de las prácticas no laborales"
     ]
   ],
   "joyas": [

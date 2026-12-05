@@ -5417,6 +5417,24 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title1",
       "articulo-unico-modificacion-del-reglamento-de-los-impuestos-",
       "Artículo único. Modificación del Reglamento de los Impu"
+    ],
+    [
+      "BOE-A-2011-15723",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2011-14985",
+      "title1",
+      "art-1",
+      "Artículo 1. Aprobación del Plan de gestión del distrito"
+    ],
+    [
+      "BOE-A-2011-14985",
+      "title1",
+      "art-2",
+      "Artículo 2. Condiciones para la realización de las infr"
     ]
   ],
   "flujo": [
@@ -6259,6 +6277,12 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2011-15723",
+      "title2",
+      "art-14",
+      "Artículo 14. Documentación."
     ]
   ],
   "fluviales": [
@@ -6567,6 +6591,12 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title1",
       "articulo-unico-modificacion-del-reglamento-de-los-impuestos-",
       "Artículo único. Modificación del Reglamento de los Impu"
+    ],
+    [
+      "BOE-A-2011-17837",
+      "title1",
+      "art-7",
+      "Artículo 7. Entidades suscriptoras."
     ]
   ],
   "fletamento": [
@@ -10335,6 +10365,12 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title8",
       "art-395",
       "Artículo 395. Regímenes especiales de limitación."
+    ],
+    [
+      "BOE-A-2011-17837",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "fluidificantes": [

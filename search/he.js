@@ -589,6 +589,18 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title12",
       "art-53",
       "Artículo 53. Cálculo del indicador de uso individualiza"
+    ],
+    [
+      "BOE-A-2011-17629",
+      "title4",
+      "art-9",
+      "Artículo 9. Cálculo de la renta de la explotación."
+    ],
+    [
+      "BOE-A-2011-17629",
+      "title4",
+      "art-13",
+      "Artículo 13. Capitalización de la renta real o potencia"
     ]
   ],
   "hecha": [
@@ -4939,6 +4951,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title3",
       "art-6",
       "Artículo 6. Funciones."
+    ],
+    [
+      "BOE-A-2011-15624",
+      "title5",
+      "art-19",
+      "Artículo 19. Recursos económicos."
     ]
   ],
   "helipuertos": [
@@ -5271,6 +5289,90 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title2",
       "art-53",
       "Artículo 53. Modificación de la Ley 21/2003, de 7 de ju"
+    ],
+    [
+      "BOE-A-2011-15357",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2011-14251",
+      "title1",
+      "articulo-unico-modificacion-del-real-decreto-2858-1981-de-27",
+      "Artículo único. Modificación del Real Decreto 2858/1981"
+    ],
+    [
+      "BOE-A-2011-14118",
+      "title1",
+      "art-3",
+      "Artículo 3. Actos o disposiciones objeto de informe y d"
+    ],
+    [
+      "BOE-A-2011-14118",
+      "title1",
+      "art-4",
+      "Artículo 4. Contenido de los informes y certificados de"
+    ],
+    [
+      "BOE-A-2011-14118",
+      "title3",
+      "art-9",
+      "Artículo 9. Establecimiento de aeródromos de uso públic"
+    ],
+    [
+      "BOE-A-2011-14118",
+      "title3",
+      "art-10",
+      "Artículo 10. Apertura al tráfico de los aeródromos de u"
+    ],
+    [
+      "BOE-A-2011-14118",
+      "title3",
+      "art-11",
+      "Artículo 11. Modificaciones estructurales o funcionales"
+    ],
+    [
+      "BOE-A-2011-14118",
+      "title4",
+      "art-12",
+      "Artículo 12. Establecimiento y modificaciones de los ae"
+    ],
+    [
+      "BOE-A-2011-14118",
+      "title4",
+      "art-13",
+      "Artículo 13. Apertura al tráfico de aeródromos de uso r"
+    ],
+    [
+      "BOE-A-2011-14118",
+      "title5",
+      "art-14",
+      "Artículo 14. Establecimiento y modificaciones de helipu"
+    ],
+    [
+      "BOE-A-2011-14118",
+      "title5",
+      "art-15",
+      "Artículo 15. Apertura al tráfico de helipuertos."
+    ],
+    [
+      "BOE-A-2011-14118",
+      "title6",
+      "art-16",
+      "Artículo 16. Aeródromos eventuales."
+    ],
+    [
+      "BOE-A-2011-14118",
+      "title7",
+      "art-19",
+      "Artículo 19. Procedimiento de emisión de informes en re"
+    ],
+    [
+      "BOE-A-2011-14118",
+      "title7",
+      "art-20",
+      "Artículo 20. Procedimiento de emisión de informe o cert"
     ]
   ],
   "hemerotecas": [
@@ -12859,6 +12961,24 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title2",
       "art-8",
       "Artículo 8. Normas técnicas de seguridad operacional y "
+    ],
+    [
+      "BOE-A-2011-14118",
+      "title1",
+      "art-4",
+      "Artículo 4. Contenido de los informes y certificados de"
+    ],
+    [
+      "BOE-A-2011-14118",
+      "title5",
+      "art-15",
+      "Artículo 15. Apertura al tráfico de helipuertos."
+    ],
+    [
+      "BOE-A-2011-14118",
+      "title7",
+      "art-20",
+      "Artículo 20. Procedimiento de emisión de informe o cert"
     ]
   ],
   "helicopteros": [
@@ -14453,6 +14573,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title2",
       "art-31",
       "Artículo 31. Reconocimiento del sistema propulsivo."
+    ],
+    [
+      "BOE-A-2011-15357",
+      "title3",
+      "art-10",
+      "Artículo 10. Funciones del servicio de dirección en la "
     ]
   ],
   "hemoderivados": [
@@ -15603,6 +15729,14 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title7",
       "art-62",
       "Artículo 62. Descripción de las condecoraciones."
+    ]
+  ],
+  "hemerograficos": [
+    [
+      "BOE-A-2011-18541",
+      "title3",
+      "art-19",
+      "Artículo 19. Difusión de los documentos de archivo y de"
     ]
   ]
 };

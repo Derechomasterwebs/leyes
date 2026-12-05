@@ -7165,6 +7165,12 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title3",
       "art-10",
       "Artículo 10. Módulos profesionales."
+    ],
+    [
+      "BOE-A-2011-17170",
+      "title1",
+      "art-10",
+      "Artículo 10. Beneficios fiscales para la isla de El Hie"
     ]
   ],
   "bursatil": [
@@ -9421,6 +9427,12 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title5",
       "art-61",
       "Artículo 61. Facultades del Gobierno para la administra"
+    ],
+    [
+      "BOE-A-2011-16175",
+      "title1",
+      "art-9",
+      "Artículo 9. Contratación pública e incentivos."
     ]
   ],
   "burunduky": [

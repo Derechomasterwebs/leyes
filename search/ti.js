@@ -13489,6 +13489,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-16-2002-de-1-de-juli",
       "Artículo primero. Modificación de la Ley 16/2002, de 1 "
+    ],
+    [
+      "BOE-A-2011-16173",
+      "title1",
+      "art-5",
+      "Artículo 5. Entidades adheridas."
     ]
   ],
   "titulados": [
@@ -14277,6 +14283,24 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title8",
       "art-120",
       "Artículo 120. Bases y tipos de cotización a la Segurida"
+    ],
+    [
+      "BOE-A-2011-17896",
+      "title1",
+      "art-6",
+      "Artículo 6. Procedimiento."
+    ],
+    [
+      "BOE-A-2011-17890",
+      "title1",
+      "art-7",
+      "Artículo 7. Procedimiento."
+    ],
+    [
+      "BOE-A-2011-15938",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
+      "Artículo único. Modificación de la Ley 22/2003, de 9 de"
     ]
   ],
   "tituladas": [
@@ -16553,6 +16577,18 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title8",
       "art-9-4",
       "Artículo 9. Modelos y tipologías de los precintos."
+    ],
+    [
+      "BOE-A-2011-17629",
+      "title5",
+      "art-20",
+      "Artículo 20. Determinación del uso y edificabilidad de "
+    ],
+    [
+      "BOE-A-2011-17629",
+      "title5",
+      "art-22",
+      "Artículo 22. Valoración en situación de suelo urbanizad"
     ]
   ],
   "tipologia": [
@@ -22009,6 +22045,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-22-1988-de-28-de-jul",
       "Artículo primero. Modificación de la Ley 22/1988, de 28"
+    ],
+    [
+      "BOE-A-2011-15938",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
+      "Artículo único. Modificación de la Ley 22/2003, de 9 de"
     ]
   ],
   "ticket": [
@@ -23111,6 +23153,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title10",
       "art-170",
       "Artículo 170. Carga y descarga."
+    ],
+    [
+      "BOE-A-2011-17629",
+      "title3",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "tiro": [
@@ -23335,6 +23383,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-42-2007-de-13-de-dicie",
       "Artículo único. Modificación de la Ley 42/2007, de 13 d"
+    ],
+    [
+      "BOE-A-2011-17629",
+      "title4",
+      "art-10",
+      "Articulo 10. Clases de explotaciones rurales."
     ]
   ],
   "titeres": [
@@ -23981,6 +24035,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title2",
       "art-8",
       "Artículo 8. Prospectiva del título en el sector o secto"
+    ],
+    [
+      "BOE-A-2011-15567",
+      "title1",
+      "art-3",
+      "Artículo 3. Finalidades del contrato territorial."
     ]
   ],
   "tiva": [

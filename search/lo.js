@@ -2581,6 +2581,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-16-1987-de-30-de-jul",
       "Artículo primero. Modificación de la Ley 16/1987, de 30"
+    ],
+    [
+      "BOE-A-2011-17629",
+      "title4",
+      "art-10",
+      "Articulo 10. Clases de explotaciones rurales."
     ]
   ],
   "localizada": [
@@ -6705,6 +6711,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title1",
       "art-3",
       "Artículo 3. Uso del logotipo."
+    ],
+    [
+      "BOE-A-2011-15938",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
+      "Artículo único. Modificación de la Ley 22/2003, de 9 de"
     ]
   ],
   "lonchas": [
@@ -8609,6 +8621,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title2",
       "art-52",
       "Artículo 52. Modificación de la ley 13/1996, de 30 de d"
+    ],
+    [
+      "BOE-A-2011-16173",
+      "title2",
+      "art-8",
+      "Artículo 8. Garantía de depósitos."
     ]
   ],
   "lograrlos": [
@@ -15183,6 +15201,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title3",
       "art-9",
       "Artículo 9. Objetivos generales."
+    ],
+    [
+      "BOE-A-2011-15723",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "logo": [
@@ -16307,6 +16331,54 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title5",
       "art-12",
       "Artículo 12. Aplazamiento de deudas tributarias."
+    ],
+    [
+      "BOE-A-2011-17170",
+      "title1",
+      "art-1",
+      "Artículo 1. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2011-17170",
+      "title1",
+      "art-2",
+      "Artículo 2. Ayudas al comercio de Lorca."
+    ],
+    [
+      "BOE-A-2011-17170",
+      "title1",
+      "art-3",
+      "Artículo 3. Programa específico para la dinamización in"
+    ],
+    [
+      "BOE-A-2011-17170",
+      "title1",
+      "art-4",
+      "Artículo 4. Subvención extraordinaria para infraestruct"
+    ],
+    [
+      "BOE-A-2011-17170",
+      "title1",
+      "art-6",
+      "Artículo 6. Deducciones fiscales para la recuperación d"
+    ],
+    [
+      "BOE-A-2011-17170",
+      "title1",
+      "art-7",
+      "Artículo 7. Bonificaciones en aranceles notariales y re"
+    ],
+    [
+      "BOE-A-2011-17170",
+      "title1",
+      "art-8",
+      "Artículo 8. Bonificación de la inscripción de nuevas so"
+    ],
+    [
+      "BOE-A-2011-17170",
+      "title1",
+      "art-9",
+      "Artículo 9. Bonificación de licencias de apertura."
     ]
   ],
   "loteria": [

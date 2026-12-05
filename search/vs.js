@@ -132,5 +132,13 @@ window.BOE_SEARCH_SHARDS["vs"] = {
       "art-23",
       "Artículo 23. Base liquidable en el almacenamiento centr"
     ]
+  ],
+  "vso": [
+    [
+      "BOE-A-2011-17629",
+      "title5",
+      "art-22",
+      "Artículo 22. Valoración en situación de suelo urbanizad"
+    ]
   ]
 };

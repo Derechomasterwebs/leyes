@@ -2731,6 +2731,12 @@ window.BOE_SEARCH_SHARDS["je"] = {
       "title10",
       "art-149",
       "Artículo 149. Requisitos para que una sociedad gestora "
+    ],
+    [
+      "BOE-A-2011-15723",
+      "title5",
+      "art-30",
+      "Artículo 30. Medidas generales de protección física de "
     ]
   ],
   "jerarquico": [
@@ -3441,6 +3447,12 @@ window.BOE_SEARCH_SHARDS["je"] = {
       "title3",
       "art-33",
       "Artículo 33. Instrucción y resolución."
+    ],
+    [
+      "BOE-A-2011-18541",
+      "title4",
+      "art-27",
+      "Artículo 27. Solicitud de consulta de documentos de acc"
     ]
   ],
   "jefatura": [

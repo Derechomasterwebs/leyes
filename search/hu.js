@@ -10813,6 +10813,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title9",
       "art-418",
       "Artículo 418. Exclusión de algunos riesgos."
+    ],
+    [
+      "BOE-A-2011-14190",
+      "title1",
+      "art-6",
+      "Artículo 6. Pérdida y suspensión de la garantía."
     ]
   ],
   "humanitarias": [
@@ -12951,6 +12957,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title4",
       "art-45",
       "Artículo 45. Reconocimiento de complementos para mínimo"
+    ],
+    [
+      "BOE-A-2011-14021",
+      "title1",
+      "art-4",
+      "Artículo 4. Modificación del Real Decreto Ley 8/2010, d"
     ]
   ],
   "humanizacion": [
@@ -13809,6 +13821,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title3",
       "art-6",
       "Artículo 6. Fin de la condición de obra huérfana."
+    ],
+    [
+      "BOE-A-2011-15723",
+      "title5",
+      "art-33",
+      "Artículo 33. Control y contabilidad de los materiales n"
     ]
   ],
   "huertos": [
@@ -14247,6 +14265,18 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title8",
       "art-82",
       "Artículo 82."
+    ],
+    [
+      "BOE-A-2011-15723",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2011-15723",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "huelva": [
@@ -14474,6 +14504,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
     ],
     [
       "BOE-A-2011-19208",
+      "title1",
+      "art-5",
+      "Artículo 5. Distribución de vocales."
+    ],
+    [
+      "BOE-A-2011-17178",
       "title1",
       "art-5",
       "Artículo 5. Distribución de vocales."

@@ -6993,6 +6993,36 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-16-1987-de-30-de-jul",
       "Artículo primero. Modificación de la Ley 16/1987, de 30"
+    ],
+    [
+      "BOE-A-2011-16175",
+      "title1",
+      "art-4",
+      "Artículo 4. Vigilancia del mercado."
+    ],
+    [
+      "BOE-A-2011-16175",
+      "title1",
+      "art-6",
+      "Artículo 6. Responsabilidades de los proveedores."
+    ],
+    [
+      "BOE-A-2011-16175",
+      "title1",
+      "art-7",
+      "Artículo 7. Responsabilidades de los distribuidores."
+    ],
+    [
+      "BOE-A-2011-16175",
+      "title1",
+      "art-12",
+      "Artículo 12. Régimen sancionador."
+    ],
+    [
+      "BOE-A-2011-14223",
+      "title1",
+      "art-6",
+      "Artículo 6. Etiquetado de los disolventes de extracción"
     ]
   ],
   "etico": [
@@ -9167,6 +9197,12 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title1",
       "art-8",
       "Artículo 8. Comercialización."
+    ],
+    [
+      "BOE-A-2011-14118",
+      "title3",
+      "art-10",
+      "Artículo 10. Apertura al tráfico de los aeródromos de u"
     ]
   ],
   "etanol": [

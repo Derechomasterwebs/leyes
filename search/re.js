@@ -10199,6 +10199,24 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-5",
       "Artículo 5. Registros del Banco de España."
+    ],
+    [
+      "BOE-A-2011-18541",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2011-18458",
+      "title1",
+      "art-6",
+      "Artículo 6. Ámbito de aplicación de las normas de regis"
+    ],
+    [
+      "BOE-A-2011-18458",
+      "title1",
+      "art-8",
+      "Artículo 8. Criterios específicos aplicables por microe"
     ]
   ],
   "recreo": [
@@ -83475,6 +83493,18 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-6",
       "Artículo 6. Designación de los vocales representantes d"
+    ],
+    [
+      "BOE-A-2011-15937",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-de-enjuiciamiento-cr",
+      "Artículo primero. Modificación de la Ley de Enjuiciamie"
+    ],
+    [
+      "BOE-A-2011-15938",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
+      "Artículo único. Modificación de la Ley 22/2003, de 9 de"
     ]
   ],
   "renovable": [
@@ -85051,6 +85081,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title2",
       "art-8",
       "Artículo 8. Suma asegurada."
+    ],
+    [
+      "BOE-A-2011-15938",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
+      "Artículo único. Modificación de la Ley 22/2003, de 9 de"
     ]
   ],
   "representen": [
@@ -156651,6 +156687,18 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title3",
       "art-12",
       "Artículo 12. Modificación sustancial de condiciones de "
+    ],
+    [
+      "BOE-A-2011-17173",
+      "title1",
+      "art-9",
+      "Artículo 9. Acreditación de la situación legal de cese "
+    ],
+    [
+      "BOE-A-2011-15938",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
+      "Artículo único. Modificación de la Ley 22/2003, de 9 de"
     ]
   ],
   "requerimiento": [
@@ -171941,6 +171989,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2011-15723",
+      "title5",
+      "art-38",
+      "Artículo 38. Niveles mínimos de protección física para "
     ]
   ],
   "reciban": [
@@ -178091,6 +178145,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title4",
       "art-9",
       "Artículo 9. Condición de agente edificador de SEPES en "
+    ],
+    [
+      "BOE-A-2011-17629",
+      "title3",
+      "art-5",
+      "Artículo 5. Edificaciones, construcciones e instalacion"
     ]
   ],
   "reduccion": [
@@ -183825,6 +183885,24 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title4",
       "art-17",
       "Artículo 17. Suspensión temporal de la aplicación del a"
+    ],
+    [
+      "BOE-A-2011-14910",
+      "title1",
+      "art-3",
+      "Artículo 3. Modificación del Real Decreto Legislativo 1"
+    ],
+    [
+      "BOE-A-2011-14220",
+      "title2",
+      "art-4",
+      "Artículo 4. Conversión de contratos temporales en contr"
+    ],
+    [
+      "BOE-A-2011-14220",
+      "title3",
+      "art-6",
+      "Artículo 6. Prórroga del programa de recualificación pr"
     ]
   ],
   "regulado": [
@@ -187067,6 +187145,18 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title3",
       "art-16",
       "Artículo 16. Registro de los tratamientos fitosanitario"
+    ],
+    [
+      "BOE-A-2011-16173",
+      "title1",
+      "art-6",
+      "Artículo 6. Patrimonio."
+    ],
+    [
+      "BOE-A-2011-14783",
+      "title1",
+      "art-3",
+      "Artículo 3. Obligaciones de la autoridad competente."
     ]
   ],
   "respetando": [
@@ -208531,6 +208621,18 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title3",
       "art-31",
       "Artículo 31. Retribuciones de los miembros de las Carre"
+    ],
+    [
+      "BOE-A-2011-17896",
+      "title1",
+      "art-3",
+      "Artículo 3. Reconocimiento de efectos civiles."
+    ],
+    [
+      "BOE-A-2011-17890",
+      "title1",
+      "art-3",
+      "Artículo 3. Reconocimiento de efectos civiles."
     ]
   ],
   "reinstaure": [
@@ -213293,6 +213395,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-4",
       "Artículo 4. Condiciones de acceso a las prestaciones."
+    ],
+    [
+      "BOE-A-2011-18458",
+      "title1",
+      "art-8",
+      "Artículo 8. Criterios específicos aplicables por microe"
     ]
   ],
   "reto": [
@@ -217011,6 +217119,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title2",
       "art-2",
       "Artículo 2. Definición de demasías."
+    ],
+    [
+      "BOE-A-2011-15938",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
+      "Artículo único. Modificación de la Ley 22/2003, de 9 de"
     ]
   ],
   "recuperacion": [
@@ -223203,6 +223317,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-1",
       "Artículo 1. Medidas para el saneamiento de los balances"
+    ],
+    [
+      "BOE-A-2011-15938",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
+      "Artículo único. Modificación de la Ley 22/2003, de 9 de"
     ]
   ],
   "resuelva": [
@@ -230975,6 +231095,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title3",
       "art-14",
       "Artículo 14. Tipos de asientos."
+    ],
+    [
+      "BOE-A-2011-15723",
+      "title5",
+      "art-33",
+      "Artículo 33. Control y contabilidad de los materiales n"
     ]
   ],
   "reuniran": [
@@ -231533,6 +231659,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-12",
       "Artículo 12. Convocatorias y sesiones."
+    ],
+    [
+      "BOE-A-2011-14557",
+      "title3",
+      "art-11",
+      "Artículo 11. El Pleno."
     ]
   ],
   "reproducibles": [
@@ -237003,6 +237135,18 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title6",
       "art-62",
       "Artículo 62. Coeficientes de corrección monetaria."
+    ],
+    [
+      "BOE-A-2011-17891",
+      "title1",
+      "art-5",
+      "Artículo 5. Impago de los peajes de acceso a aplicar a "
+    ],
+    [
+      "BOE-A-2011-17629",
+      "title3",
+      "art-5",
+      "Artículo 5. Edificaciones, construcciones e instalacion"
     ]
   ],
   "recojan": [
@@ -239783,6 +239927,24 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title4",
       "art-10",
       "Artículo 10. Procedimiento para la atribución de actuac"
+    ],
+    [
+      "BOE-A-2011-18541",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2011-17629",
+      "title4",
+      "art-18",
+      "Artículo 18. Valoración de las edificaciones, construcc"
+    ],
+    [
+      "BOE-A-2011-17170",
+      "title1",
+      "art-7",
+      "Artículo 7. Bonificaciones en aranceles notariales y re"
     ]
   ],
   "residente": [
@@ -247751,6 +247913,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-10",
       "Artículo 10. Operaciones de endeudamiento."
+    ],
+    [
+      "BOE-A-2011-15938",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
+      "Artículo único. Modificación de la Ley 22/2003, de 9 de"
     ]
   ],
   "recoja": [
@@ -255279,6 +255447,18 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title4",
       "art-13",
       "Artículo 13. Funcionamiento del Consejo de Orientación "
+    ],
+    [
+      "BOE-A-2011-15938",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
+      "Artículo único. Modificación de la Ley 22/2003, de 9 de"
+    ],
+    [
+      "BOE-A-2011-14220",
+      "title1",
+      "art-1",
+      "Artículo 1. Contrato para la formación y el aprendizaje"
     ]
   ],
   "refuerce": [
@@ -256975,6 +257155,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-4",
       "Artículo 4. Suspensión del procedimiento de preasignaci"
+    ],
+    [
+      "BOE-A-2011-15938",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
+      "Artículo único. Modificación de la Ley 22/2003, de 9 de"
     ]
   ],
   "renueve": [
@@ -258025,6 +258211,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title2",
       "art-11",
       "Artículo 11. Mandato y renovación de los consejeros gen"
+    ],
+    [
+      "BOE-A-2011-15624",
+      "title2",
+      "art-7",
+      "Artículo 7. Composición."
     ]
   ],
   "renovada": [
@@ -259293,6 +259485,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-5",
       "Artículo 5. Subsidio por incapacidad temporal."
+    ],
+    [
+      "BOE-A-2011-15937",
+      "title1",
+      "articulo-tercero-modificacion-de-la-ley-29-1998-de-13-de-jul",
+      "Artículo tercero. Modificación de la Ley 29/1998, de 13"
     ]
   ],
   "resuelvan": [
@@ -259757,6 +259955,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-22-1988-de-28-de-jul",
       "Artículo primero. Modificación de la Ley 22/1988, de 28"
+    ],
+    [
+      "BOE-A-2011-15938",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
+      "Artículo único. Modificación de la Ley 22/2003, de 9 de"
     ]
   ],
   "revisiones": [
@@ -263893,6 +264097,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-6-1985-de-1-d",
       "Artículo único. Modificación de la Ley Orgánica 6/1985,"
+    ],
+    [
+      "BOE-A-2011-17975",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
     ]
   ],
   "resolveran": [
@@ -266649,6 +266859,24 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title8",
       "art-133",
       "Artículo 133. Liquidación de la suscripción y reembolso"
+    ],
+    [
+      "BOE-A-2011-15723",
+      "title2",
+      "art-19",
+      "Artículo 19. Solicitud de autorización."
+    ],
+    [
+      "BOE-A-2011-15723",
+      "title5",
+      "art-35",
+      "Artículo 35. Medidas generales de protección física de "
+    ],
+    [
+      "BOE-A-2011-15357",
+      "title5",
+      "art-19",
+      "Artículo 19. Formación continuada."
     ]
   ],
   "relevo": [
@@ -270459,6 +270687,18 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-2",
       "Artículo 2. Formación profesional."
+    ],
+    [
+      "BOE-A-2011-17975",
+      "title3",
+      "art-9",
+      "Artículo 9. Tiempo de trabajo."
+    ],
+    [
+      "BOE-A-2011-15938",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
+      "Artículo único. Modificación de la Ley 22/2003, de 9 de"
     ]
   ],
   "retributivo": [
@@ -275495,6 +275735,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title2",
       "art-9",
       "Artículo 9. Condiciones de dispensación."
+    ],
+    [
+      "BOE-A-2011-18458",
+      "title1",
+      "art-8",
+      "Artículo 8. Criterios específicos aplicables por microe"
     ]
   ],
   "resumenes": [
@@ -276497,6 +276743,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-1",
       "Artículo 1. Fomento del trabajo a tiempo parcial y de l"
+    ],
+    [
+      "BOE-A-2011-17975",
+      "title3",
+      "art-9",
+      "Artículo 9. Tiempo de trabajo."
     ]
   ],
   "reducira": [
@@ -278531,6 +278783,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title2",
       "art-4",
       "Artículo 4. Contrato de trabajo por tiempo indefinido d"
+    ],
+    [
+      "BOE-A-2011-15937",
+      "title1",
+      "articulo-cuarto-modificacion-de-la-ley-1-2000-de-7-de-enero-",
+      "Artículo cuarto. Modificación de la Ley 1/2000, de 7 de"
     ]
   ],
   "reciprocas": [
@@ -278881,6 +279139,18 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title8",
       "art-226",
       "Artículo 226. Deberes de información mutua, coordinació"
+    ],
+    [
+      "BOE-A-2011-18321",
+      "title3",
+      "art-9",
+      "Artículo 9. Colaboración con las Administraciones públi"
+    ],
+    [
+      "BOE-A-2011-15938",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
+      "Artículo único. Modificación de la Ley 22/2003, de 9 de"
     ]
   ],
   "recuperar": [
@@ -282733,6 +283003,18 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-3",
       "Artículo 3. Estructura y contenido."
+    ],
+    [
+      "BOE-A-2011-17173",
+      "title1",
+      "art-9",
+      "Artículo 9. Acreditación de la situación legal de cese "
+    ],
+    [
+      "BOE-A-2011-15938",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
+      "Artículo único. Modificación de la Ley 22/2003, de 9 de"
     ]
   ],
   "revelar": [
@@ -284685,6 +284967,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title3",
       "art-14",
       "Artículo 14. Agentes y distribuidores."
+    ],
+    [
+      "BOE-A-2011-15938",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
+      "Artículo único. Modificación de la Ley 22/2003, de 9 de"
     ]
   ],
   "reembolso": [
@@ -288249,6 +288537,18 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-9",
       "Artículo 9. Procedimiento para el nombramiento de los v"
+    ],
+    [
+      "BOE-A-2011-15815",
+      "title1",
+      "art-4",
+      "Artículo 4. Financiación de los desguaces."
+    ],
+    [
+      "BOE-A-2011-15815",
+      "title1",
+      "art-5",
+      "Artículo 5. Plan de Paralizaciones Definitivas."
     ]
   ],
   "realizasen": [
@@ -288469,6 +288769,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title2",
       "art-12",
       "Artículo 12. Proyecto de las instalaciones."
+    ],
+    [
+      "BOE-A-2011-18541",
+      "title4",
+      "art-29",
+      "Artículo 29. Tramitación y resolución."
     ]
   ],
   "recurra": [
@@ -294357,6 +294663,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title5",
       "art-45",
       "Artículo 45. Derechos de los empleados públicos."
+    ],
+    [
+      "BOE-A-2011-15624",
+      "title5",
+      "art-20",
+      "Artículo 20. Ingresos por acceso a las colecciones y ce"
     ]
   ],
   "residan": [
@@ -299171,6 +299483,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title6",
       "art-33",
       "Artículo 33. Modificación del Real Decreto-ley 13/2010,"
+    ],
+    [
+      "BOE-A-2011-15938",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
+      "Artículo único. Modificación de la Ley 22/2003, de 9 de"
     ]
   ],
   "repuesto": [
@@ -300929,6 +301247,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title4",
       "art-8",
       "Artículo 8. Funcionamiento del Consejo Rector."
+    ],
+    [
+      "BOE-A-2011-15938",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
+      "Artículo único. Modificación de la Ley 22/2003, de 9 de"
     ]
   ],
   "respondera": [
@@ -305463,6 +305787,18 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title5",
       "art-23",
       "Artículo 23. De las modalidades procesales."
+    ],
+    [
+      "BOE-A-2011-17173",
+      "title1",
+      "art-2",
+      "Artículo 2. Requisitos para el nacimiento del derecho a"
+    ],
+    [
+      "BOE-A-2011-15038",
+      "title1",
+      "art-2",
+      "Artículo 2. Creación del Sistema Especial para Trabajad"
     ]
   ],
   "registrado": [
@@ -307213,6 +307549,36 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-12",
       "Artículo 12. Convocatorias y sesiones."
+    ],
+    [
+      "BOE-A-2011-17173",
+      "title2",
+      "art-12",
+      "Artículo 12. Duración de la prestación económica."
+    ],
+    [
+      "BOE-A-2011-17173",
+      "title2",
+      "art-15",
+      "Artículo 15. Suspensión y reanudación del derecho a la "
+    ],
+    [
+      "BOE-A-2011-17173",
+      "title4",
+      "art-28",
+      "Artículo 28. Órganos gestores de la protección por cese"
+    ],
+    [
+      "BOE-A-2011-15938",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
+      "Artículo único. Modificación de la Ley 22/2003, de 9 de"
+    ],
+    [
+      "BOE-A-2011-14557",
+      "title3",
+      "art-11",
+      "Artículo 11. El Pleno."
     ]
   ],
   "retrotraeran": [
@@ -307611,6 +307977,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title4",
       "art-45",
       "Artículo 45. Reconocimiento de complementos para mínimo"
+    ],
+    [
+      "BOE-A-2011-15625",
+      "title2",
+      "art-6",
+      "Artículo 6. Registro de titularidad compartida."
     ]
   ],
   "rendimientos": [
@@ -311281,6 +311653,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title2",
       "art-5",
       "Artículo 5. Sujeción al Código de Buenas Prácticas."
+    ],
+    [
+      "BOE-A-2011-15723",
+      "title4",
+      "art-28",
+      "Artículo 28. Inscripción en el Registro."
     ]
   ],
   "redunden": [
@@ -314105,6 +314483,18 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title4",
       "art-18",
       "Artículo 18. Extinción del contrato de trabajo."
+    ],
+    [
+      "BOE-A-2011-17173",
+      "title5",
+      "art-31",
+      "Artículo 31. Reintegro de prestaciones indebidamente pe"
+    ],
+    [
+      "BOE-A-2011-16173",
+      "title2",
+      "art-8",
+      "Artículo 8. Garantía de depósitos."
     ]
   ],
   "recaera": [
@@ -315475,6 +315865,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title4",
       "art-5",
       "Artículo 5. Remuneraciones en las entidades que reciban"
+    ],
+    [
+      "BOE-A-2011-17173",
+      "title3",
+      "art-22",
+      "Artículo 22. Viabilidad financiera del sistema de prote"
     ]
   ],
   "repetidas": [
@@ -315605,6 +316001,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title2",
       "articulo-tercero-modificacion-de-la-ley-15-2007-de-3-de-juli",
       "Artículo tercero. Modificación de la Ley 15/2007, de 3 "
+    ],
+    [
+      "BOE-A-2011-15567",
+      "title1",
+      "art-3",
+      "Artículo 3. Finalidades del contrato territorial."
     ]
   ],
   "realizarlo": [
@@ -315895,6 +316297,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title11",
       "art-49",
       "Artículo 49. Condicionamientos generales para los usos "
+    ],
+    [
+      "BOE-A-2011-15038",
+      "title1",
+      "art-5",
+      "Artículo 5. Responsabilidad en el ingreso de las cotiza"
     ]
   ],
   "revisables": [
@@ -319011,6 +319419,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title2",
       "art-19",
       "Artículo 19. Comunicación del inicio del procedimiento "
+    ],
+    [
+      "BOE-A-2011-15723",
+      "title4",
+      "art-28",
+      "Artículo 28. Inscripción en el Registro."
     ]
   ],
   "revocaciones": [
@@ -320977,6 +321391,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-4",
       "Artículo 4. Diseño de pruebas de certificación."
+    ],
+    [
+      "BOE-A-2011-15625",
+      "title2",
+      "art-5",
+      "Artículo 5. Reparto de rendimientos."
     ]
   ],
   "resultaren": [
@@ -323403,6 +323823,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title4",
       "art-23",
       "Artículo 23. Funciones de las Delegaciones territoriale"
+    ],
+    [
+      "BOE-A-2011-15937",
+      "title1",
+      "articulo-cuarto-modificacion-de-la-ley-1-2000-de-7-de-enero-",
+      "Artículo cuarto. Modificación de la Ley 1/2000, de 7 de"
     ]
   ],
   "recibira": [
@@ -327545,6 +327971,18 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title4",
       "art-19",
       "Artículo 19. Fondo de Garantía Salarial."
+    ],
+    [
+      "BOE-A-2011-18321",
+      "title3",
+      "art-9",
+      "Artículo 9. Colaboración con las Administraciones públi"
+    ],
+    [
+      "BOE-A-2011-18321",
+      "title5",
+      "art-18",
+      "Artículo 18. Procedimiento de reclamación de la deuda."
     ]
   ],
   "recurrible": [
@@ -328195,6 +328633,30 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title5",
       "art-23",
       "Artículo 23. De las modalidades procesales"
+    ],
+    [
+      "BOE-A-2011-15937",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-de-enjuiciamiento-cr",
+      "Artículo primero. Modificación de la Ley de Enjuiciamie"
+    ],
+    [
+      "BOE-A-2011-15937",
+      "title1",
+      "articulo-tercero-modificacion-de-la-ley-29-1998-de-13-de-jul",
+      "Artículo tercero. Modificación de la Ley 29/1998, de 13"
+    ],
+    [
+      "BOE-A-2011-15937",
+      "title1",
+      "articulo-cuarto-modificacion-de-la-ley-1-2000-de-7-de-enero-",
+      "Artículo cuarto. Modificación de la Ley 1/2000, de 7 de"
+    ],
+    [
+      "BOE-A-2011-15938",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
+      "Artículo único. Modificación de la Ley 22/2003, de 9 de"
     ]
   ],
   "renunciado": [
@@ -329333,6 +329795,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title3",
       "art-14",
       "Artículo 14. Negociación colectiva."
+    ],
+    [
+      "BOE-A-2011-15815",
+      "title1",
+      "art-4",
+      "Artículo 4. Financiación de los desguaces."
     ]
   ],
   "revisar": [
@@ -331699,6 +332167,24 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title5",
       "art-35",
       "Artículo 35. Juntas de Gobierno Territoriales."
+    ],
+    [
+      "BOE-A-2011-18541",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2011-18541",
+      "title3",
+      "art-6",
+      "Artículo 6. Definición."
+    ],
+    [
+      "BOE-A-2011-18541",
+      "title3",
+      "art-11",
+      "Artículo 11. Archivo intermedio."
     ]
   ],
   "relacionarse": [
@@ -333939,6 +334425,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-2",
       "Artículo 2. Solicitudes de autorización."
+    ],
+    [
+      "BOE-A-2011-17975",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
     ]
   ],
   "recusado": [
@@ -334495,6 +334987,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title8",
       "art-40",
       "Artículo 40. Constitución, autorización y funcionamient"
+    ],
+    [
+      "BOE-A-2011-18132",
+      "title1",
+      "art-2",
+      "Artículo 2. Medidas de seguridad social para las person"
     ]
   ],
   "reiniciandose": [
@@ -337867,6 +338365,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title3",
       "art-16",
       "Artículo 16. Reposición del derecho a la prestación por"
+    ],
+    [
+      "BOE-A-2011-15815",
+      "title1",
+      "art-2",
+      "Artículo 2. Condiciones del Plan."
     ]
   ],
   "reindustrializacion": [
@@ -338013,6 +338517,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title5",
       "art-71",
       "Artículo 71. Avales del Crédito Oficial por reconversió"
+    ],
+    [
+      "BOE-A-2011-17170",
+      "title1",
+      "art-3",
+      "Artículo 3. Programa específico para la dinamización in"
     ]
   ],
   "revisaran": [
@@ -343489,6 +343999,18 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title10",
       "art-43",
       "Artículo 43. Estructura y funcionamiento del Registro."
+    ],
+    [
+      "BOE-A-2011-18541",
+      "title3",
+      "art-12",
+      "Artículo 12. Archivos históricos."
+    ],
+    [
+      "BOE-A-2011-15938",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
+      "Artículo único. Modificación de la Ley 22/2003, de 9 de"
     ]
   ],
   "remanentes": [
@@ -344573,6 +345095,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-6",
       "Artículo 6. Grupos de trabajo."
+    ],
+    [
+      "BOE-A-2011-15938",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
+      "Artículo único. Modificación de la Ley 22/2003, de 9 de"
     ]
   ],
   "restringida": [
@@ -345073,6 +345601,24 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-15",
       "Artículo 15. Formalización conjunta de acuerdos marco p"
+    ],
+    [
+      "BOE-A-2011-16175",
+      "title1",
+      "art-4",
+      "Artículo 4. Vigilancia del mercado."
+    ],
+    [
+      "BOE-A-2011-14021",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación del Real Decreto 1345/2007, de"
+    ],
+    [
+      "BOE-A-2011-14118",
+      "title6",
+      "art-16",
+      "Artículo 16. Aeródromos eventuales."
     ]
   ],
   "repite": [
@@ -349497,6 +350043,30 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title2",
       "art-17",
       "Artículo 17. Modificación del Texto Refundido de la Ley"
+    ],
+    [
+      "BOE-A-2011-17173",
+      "title2",
+      "art-15",
+      "Artículo 15. Suspensión y reanudación del derecho a la "
+    ],
+    [
+      "BOE-A-2011-17173",
+      "title2",
+      "art-17",
+      "Artículo 17. Cese de actividad, incapacidad temporal, m"
+    ],
+    [
+      "BOE-A-2011-15723",
+      "title2",
+      "art-22",
+      "Artículo 22. Resolución de la solicitud."
+    ],
+    [
+      "BOE-A-2011-14190",
+      "title1",
+      "art-6",
+      "Artículo 6. Pérdida y suspensión de la garantía."
     ]
   ],
   "realizare": [
@@ -353063,6 +353633,18 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "articulo-segundo-modificacion-del-real-decreto-legislativo-1",
       "Artículo segundo. Modificación del Real Decreto Legisla"
+    ],
+    [
+      "BOE-A-2011-14910",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley 56/2003, de 16 de di"
+    ],
+    [
+      "BOE-A-2011-14220",
+      "title2",
+      "art-4",
+      "Artículo 4. Conversión de contratos temporales en contr"
     ]
   ],
   "residenciales": [
@@ -355953,6 +356535,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title8",
       "art-54",
       "Artículo 54. Gobierno del Fondo de Reestructuración Ord"
+    ],
+    [
+      "BOE-A-2011-16173",
+      "title1",
+      "art-7",
+      "Artículo 7. Comisión Gestora."
     ]
   ],
   "recabados": [
@@ -361183,6 +361771,18 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-4",
       "Artículo 4. Consulta de información y expedición de cer"
+    ],
+    [
+      "BOE-A-2011-15938",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
+      "Artículo único. Modificación de la Ley 22/2003, de 9 de"
+    ],
+    [
+      "BOE-A-2011-14190",
+      "title1",
+      "art-6",
+      "Artículo 6. Pérdida y suspensión de la garantía."
     ]
   ],
   "regadios": [
@@ -361854,6 +362454,30 @@ window.BOE_SEARCH_SHARDS["re"] = {
     ],
     [
       "BOE-A-2011-19208",
+      "title1",
+      "art-7",
+      "Artículo 7. Composición de la Comisión de Planificación"
+    ],
+    [
+      "BOE-A-2011-17178",
+      "title1",
+      "art-7",
+      "Artículo 7. Composición de la Comisión de Planificación"
+    ],
+    [
+      "BOE-A-2011-17175",
+      "title1",
+      "art-7",
+      "Artículo 7. Composición de la Comisión de Planificación"
+    ],
+    [
+      "BOE-A-2011-17176",
+      "title1",
+      "art-7",
+      "Artículo 7. Composición de la Comisión de Planificación"
+    ],
+    [
+      "BOE-A-2011-17177",
       "title1",
       "art-7",
       "Artículo 7. Composición de la Comisión de Planificación"
@@ -366427,6 +367051,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "articulo-tercero-modificacion-de-la-ley-21-2003-de-7-de-juli",
       "Artículo tercero. Modificación de la Ley 21/2003, de 7 "
+    ],
+    [
+      "BOE-A-2011-17891",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "representarle": [
@@ -368385,6 +369015,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title6",
       "art-68",
       "Artículo 68. Exención de los servicios prestados por la"
+    ],
+    [
+      "BOE-A-2011-16594",
+      "title1",
+      "art-1",
+      "Artículo único. Desarrollo del artículo 1 del Acuerdo d"
     ]
   ],
   "reinsertarse": [
@@ -369785,6 +370421,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title2",
       "art-7",
       "Artículo 7. Deber de comunicación del asegurador."
+    ],
+    [
+      "BOE-A-2011-15938",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
+      "Artículo único. Modificación de la Ley 22/2003, de 9 de"
     ]
   ],
   "reproductiva": [
@@ -370413,6 +371055,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title5",
       "art-58",
       "Artículo 58. Reembolsos del Estado al Instituto de Créd"
+    ],
+    [
+      "BOE-A-2011-17173",
+      "title2",
+      "art-12",
+      "Artículo 12. Duración de la prestación económica."
     ]
   ],
   "respetuosa": [
@@ -377355,6 +378003,42 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title4",
       "art-27",
       "Artículo 27. Daños en sedes de partidos políticos, sind"
+    ],
+    [
+      "BOE-A-2011-17896",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2011-17896",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2011-17896",
+      "title1",
+      "art-3",
+      "Artículo 3. Reconocimiento de efectos civiles."
+    ],
+    [
+      "BOE-A-2011-17896",
+      "title1",
+      "art-5",
+      "Artículo 5. Diligenciado de los títulos."
+    ],
+    [
+      "BOE-A-2011-17890",
+      "title1",
+      "art-3",
+      "Artículo 3. Reconocimiento de efectos civiles."
+    ],
+    [
+      "BOE-A-2011-16594",
+      "title1",
+      "art-1",
+      "Artículo único. Desarrollo del artículo 1 del Acuerdo d"
     ]
   ],
   "remunerado": [
@@ -379601,6 +380285,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title2",
       "art-30",
       "Artículo 30. Forma y contenido mínimo del contrato."
+    ],
+    [
+      "BOE-A-2011-15723",
+      "title1",
+      "art-9",
+      "Artículo 9. Responsabilidad en materia de protección fí"
     ]
   ],
   "revalorizacion": [
@@ -381759,6 +382449,18 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title2",
       "art-6",
       "Artículo 6. Trabajo a distancia."
+    ],
+    [
+      "BOE-A-2011-17975",
+      "title3",
+      "art-10",
+      "Artículo 10. Conservación del contrato de empleados de "
+    ],
+    [
+      "BOE-A-2011-15038",
+      "title1",
+      "art-6",
+      "Artículo 6. Particularidades de la acción protectora de"
     ]
   ],
   "reanudarse": [
@@ -383333,6 +384035,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title6",
       "art-52",
       "Artículo 52. Suspensión del procedimiento."
+    ],
+    [
+      "BOE-A-2011-14118",
+      "title7",
+      "art-21",
+      "Artículo 21. Emisión de los informes o certificados de "
     ]
   ],
   "remitirla": [
@@ -384925,6 +385633,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-7",
       "Artículo 7. Ayuda económica de acompañamiento."
+    ],
+    [
+      "BOE-A-2011-17173",
+      "title1",
+      "art-8",
+      "Artículo 8. Acreditación de la situación legal de cese "
     ]
   ],
   "revisada": [
@@ -385473,6 +386187,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title2",
       "art-3",
       "Artículo 3. Modificación de la Ley 32/2003, de 3 de nov"
+    ],
+    [
+      "BOE-A-2011-15938",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
+      "Artículo único. Modificación de la Ley 22/2003, de 9 de"
     ]
   ],
   "regularizar": [
@@ -388933,6 +389653,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "articulo-tercero-modificacion-de-la-ley-24-1988-de-28-de-jul",
       "Artículo tercero. Modificación de la Ley 24/1988, de 28"
+    ],
+    [
+      "BOE-A-2011-14190",
+      "title1",
+      "art-6",
+      "Artículo 6. Pérdida y suspensión de la garantía."
     ]
   ],
   "reciprocamente": [
@@ -392439,6 +393165,30 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "articulo-unico-modificacion-del-reglamento-de-los-impuestos-",
       "Artículo único. Modificación del Reglamento de los Impu"
+    ],
+    [
+      "BOE-A-2011-18541",
+      "title4",
+      "art-27",
+      "Artículo 27. Solicitud de consulta de documentos de acc"
+    ],
+    [
+      "BOE-A-2011-16594",
+      "title1",
+      "art-1",
+      "Artículo único. Desarrollo del artículo 1 del Acuerdo d"
+    ],
+    [
+      "BOE-A-2011-15723",
+      "title2",
+      "art-17",
+      "Artículo 17. Otras obligaciones."
+    ],
+    [
+      "BOE-A-2011-15723",
+      "title3",
+      "art-26",
+      "Artículo 26. Protección física de los transportes."
     ]
   ],
   "recaen": [
@@ -392623,6 +393373,18 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title6",
       "art-47",
       "Artículo 47. Tratamiento de los accionistas."
+    ],
+    [
+      "BOE-A-2011-15938",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
+      "Artículo único. Modificación de la Ley 22/2003, de 9 de"
+    ],
+    [
+      "BOE-A-2011-14190",
+      "title1",
+      "art-6",
+      "Artículo 6. Pérdida y suspensión de la garantía."
     ]
   ],
   "reequilibrio": [
@@ -396401,6 +397163,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title5",
       "art-20",
       "Artículo 20. De las sesiones del Consejo de Personal."
+    ],
+    [
+      "BOE-A-2011-15723",
+      "title5",
+      "art-32",
+      "Artículo 32. Medidas generales de protección física de "
     ]
   ],
   "retiradas": [
@@ -397837,6 +398605,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title6",
       "art-36",
       "Artículo 36. Renta básica de emancipación."
+    ],
+    [
+      "BOE-A-2011-17173",
+      "title2",
+      "art-15",
+      "Artículo 15. Suspensión y reanudación del derecho a la "
     ]
   ],
   "reiniciar": [
@@ -399241,6 +400015,18 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title4",
       "art-14",
       "Artículo 14. Modificación de proyectos de constitución,"
+    ],
+    [
+      "BOE-A-2011-15937",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-de-enjuiciamiento-cr",
+      "Artículo primero. Modificación de la Ley de Enjuiciamie"
+    ],
+    [
+      "BOE-A-2011-15938",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
+      "Artículo único. Modificación de la Ley 22/2003, de 9 de"
     ]
   ],
   "reiterada": [
@@ -400955,6 +401741,18 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title7",
       "art-16",
       "Artículo 16. Inserción de comunicación comercial que no"
+    ],
+    [
+      "BOE-A-2011-17975",
+      "title3",
+      "art-9",
+      "Artículo 9. Tiempo de trabajo."
+    ],
+    [
+      "BOE-A-2011-17629",
+      "title5",
+      "art-22",
+      "Artículo 22. Valoración en situación de suelo urbanizad"
     ]
   ],
   "reflejen": [
@@ -402495,6 +403293,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title5",
       "art-22",
       "Artículo 22. Deber de constitución de una entidad de di"
+    ],
+    [
+      "BOE-A-2011-15723",
+      "title8",
+      "art-47",
+      "Artículo 47. Suspensión o revocación de autorizaciones."
     ]
   ],
   "reelegidos": [
@@ -405479,6 +406283,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title2",
       "art-3",
       "Artículo 3. Procedimiento de concesión de las ayudas."
+    ],
+    [
+      "BOE-A-2011-16173",
+      "title2",
+      "art-8",
+      "Artículo 8. Garantía de depósitos."
     ]
   ],
   "redactarse": [
@@ -407589,6 +408399,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title5",
       "art-58",
       "Artículo 58. Reembolsos del Estado al Instituto de Créd"
+    ],
+    [
+      "BOE-A-2011-15815",
+      "title1",
+      "art-4",
+      "Artículo 4. Financiación de los desguaces."
     ]
   ],
   "recompradas": [
@@ -408173,6 +408989,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title5",
       "art-79",
       "Artículo 79. Fondos de inversión cotizados y SICAV índi"
+    ],
+    [
+      "BOE-A-2011-15938",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
+      "Artículo único. Modificación de la Ley 22/2003, de 9 de"
     ]
   ],
   "reproduzca": [
@@ -410343,6 +411165,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-2",
       "Artículo 2. Modificación de la Ley 34/1998, de 7 de oct"
+    ],
+    [
+      "BOE-A-2011-15625",
+      "title2",
+      "art-7",
+      "Artículo 7. Coordinación registral."
     ]
   ],
   "residual": [
@@ -410819,6 +411647,24 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title6",
       "art-80",
       "Artículo 80. Actualización de los precios básicos del c"
+    ],
+    [
+      "BOE-A-2011-17629",
+      "title5",
+      "art-22",
+      "Artículo 22. Valoración en situación de suelo urbanizad"
+    ],
+    [
+      "BOE-A-2011-17629",
+      "title5",
+      "art-23",
+      "Artículo 23. Valoración en situación de suelo urbanizad"
+    ],
+    [
+      "BOE-A-2011-17629",
+      "title5",
+      "art-25",
+      "Artículo 25. Valoración en situación de suelo urbanizad"
     ]
   ],
   "reflejando": [
@@ -412577,6 +413423,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title2",
       "art-5",
       "Artículo 5. Requisitos mínimos para la concesión de la "
+    ],
+    [
+      "BOE-A-2011-15567",
+      "title1",
+      "art-3",
+      "Artículo 3. Finalidades del contrato territorial."
     ]
   ],
   "repetitivas": [
@@ -415349,6 +416201,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title7",
       "art-93",
       "Artículo 93. Entregas a cuenta."
+    ],
+    [
+      "BOE-A-2011-15567",
+      "title1",
+      "art-6",
+      "Artículo 6. Duración, compromisos y contraprestaciones "
     ]
   ],
   "reponer": [
@@ -417395,6 +418253,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title5",
       "art-16",
       "Artículo 16. Objeto."
+    ],
+    [
+      "BOE-A-2011-15937",
+      "title1",
+      "articulo-cuarto-modificacion-de-la-ley-1-2000-de-7-de-enero-",
+      "Artículo cuarto. Modificación de la Ley 1/2000, de 7 de"
     ]
   ],
   "restituirse": [
@@ -421901,6 +422765,48 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "articulo-tercero-modificacion-de-la-ley-22-2011-de-28-de-jul",
       "Artículo tercero. Modificación de la Ley 22/2011, de 28"
+    ],
+    [
+      "BOE-A-2011-17560",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2011-17560",
+      "title2",
+      "art-2",
+      "Artículo 2. Autorización general para la reutilización "
+    ],
+    [
+      "BOE-A-2011-17560",
+      "title2",
+      "art-3",
+      "Artículo 3. Coordinación en materia de reutilización de"
+    ],
+    [
+      "BOE-A-2011-17560",
+      "title2",
+      "art-4",
+      "Artículo 4. Información sobre los documentos susceptibl"
+    ],
+    [
+      "BOE-A-2011-17560",
+      "title2",
+      "art-5",
+      "Artículo 5. Catálogo de Información Pública reutilizabl"
+    ],
+    [
+      "BOE-A-2011-17560",
+      "title3",
+      "art-7",
+      "Artículo 7. Condiciones generales de puesta a disposici"
+    ],
+    [
+      "BOE-A-2011-17560",
+      "title3",
+      "art-8",
+      "Artículo 8. Modalidades de puesta a disposición de los "
     ]
   ],
   "requirieran": [
@@ -423283,6 +424189,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "articulo-segundo-modificacion-del-codigo-civil",
       "Artículo segundo. Modificación del Código Civil."
+    ],
+    [
+      "BOE-A-2011-15938",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
+      "Artículo único. Modificación de la Ley 22/2003, de 9 de"
     ]
   ],
   "reemplazada": [
@@ -424455,6 +425367,30 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title3",
       "art-6",
       "Artículo 6. Procedimiento de liquidación."
+    ],
+    [
+      "BOE-A-2011-18321",
+      "title3",
+      "art-9",
+      "Artículo 9. Colaboración con las Administraciones públi"
+    ],
+    [
+      "BOE-A-2011-15937",
+      "title1",
+      "articulo-cuarto-modificacion-de-la-ley-1-2000-de-7-de-enero-",
+      "Artículo cuarto. Modificación de la Ley 1/2000, de 7 de"
+    ],
+    [
+      "BOE-A-2011-15938",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
+      "Artículo único. Modificación de la Ley 22/2003, de 9 de"
+    ],
+    [
+      "BOE-A-2011-14557",
+      "title3",
+      "art-10",
+      "Artículo 10. Pleno y Comisión Permanente."
     ]
   ],
   "reajustarse": [
@@ -424579,6 +425515,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title4",
       "art-43",
       "Artículo 43. Normas específicas relativas al contenido "
+    ],
+    [
+      "BOE-A-2011-17629",
+      "title2",
+      "art-3",
+      "Artículo 3. Evaluación y seguimiento de la sostenibilid"
     ]
   ],
   "respuestas": [
@@ -426253,6 +427195,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title5",
       "art-49",
       "Artículo 49. Deuda Pública."
+    ],
+    [
+      "BOE-A-2011-14220",
+      "title2",
+      "art-3",
+      "Artículo 3. Fondo de capitalización."
     ]
   ],
   "remediar": [
@@ -426973,6 +427921,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title2",
       "art-3",
       "Artículo 3. Modificación de la Ley 32/2003, de 3 de nov"
+    ],
+    [
+      "BOE-A-2011-14809",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-19-1991-de-6-de-junio-",
+      "Artículo único. Modificación de la Ley 19/1991, de 6 de"
     ]
   ],
   "restrinjan": [
@@ -432645,6 +433599,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title2",
       "art-32",
       "Artículo 32. Resolución por falta de pago de las cuotas"
+    ],
+    [
+      "BOE-A-2011-15937",
+      "title1",
+      "articulo-cuarto-modificacion-de-la-ley-1-2000-de-7-de-enero-",
+      "Artículo cuarto. Modificación de la Ley 1/2000, de 7 de"
     ]
   ],
   "rebajar": [
@@ -433251,6 +434211,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title4",
       "art-12",
       "Artículo 12. Procedimiento de ejecución extrajudicial"
+    ],
+    [
+      "BOE-A-2011-15937",
+      "title1",
+      "articulo-cuarto-modificacion-de-la-ley-1-2000-de-7-de-enero-",
+      "Artículo cuarto. Modificación de la Ley 1/2000, de 7 de"
     ]
   ],
   "reiterados": [
@@ -434385,6 +435351,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title5",
       "art-24",
       "Artículo 24. Separación de actividades por cuenta propi"
+    ],
+    [
+      "BOE-A-2011-17975",
+      "title3",
+      "art-8",
+      "Artículo 8. Retribuciones."
     ]
   ],
   "reiterarse": [
@@ -437597,6 +438569,18 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-3",
       "Artículo 3. Cuantía de la pensión."
+    ],
+    [
+      "BOE-A-2011-16175",
+      "title1",
+      "art-9",
+      "Artículo 9. Contratación pública e incentivos."
+    ],
+    [
+      "BOE-A-2011-14021",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley 29/2006, de 26 de ju"
     ]
   ],
   "revertira": [
@@ -439073,6 +440057,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-8",
       "Artículo 8. Modificaciones estructurales de entidades d"
+    ],
+    [
+      "BOE-A-2011-15937",
+      "title1",
+      "articulo-cuarto-modificacion-de-la-ley-1-2000-de-7-de-enero-",
+      "Artículo cuarto. Modificación de la Ley 1/2000, de 7 de"
     ]
   ],
   "redondas": [
@@ -440193,6 +441183,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title4",
       "art-14",
       "Artículo 14. Persona de contacto de farmacovigilancia."
+    ],
+    [
+      "BOE-A-2011-13317",
+      "title1",
+      "art-6",
+      "Artículo 6. Nivel de Grado."
     ]
   ],
   "relacionara": [
@@ -440309,6 +441305,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title2",
       "art-1",
       "Artículo 1. Naturaleza, régimen jurídico y relaciones c"
+    ],
+    [
+      "BOE-A-2011-15620",
+      "title1",
+      "art-2",
+      "Artículo 2. Relaciones con la Administración General de"
     ]
   ],
   "reclame": [
@@ -440737,6 +441739,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-2",
       "Artículo 2. Modificación de la Ley 34/1998, de 7 de oct"
+    ],
+    [
+      "BOE-A-2011-15937",
+      "title1",
+      "articulo-cuarto-modificacion-de-la-ley-1-2000-de-7-de-enero-",
+      "Artículo cuarto. Modificación de la Ley 1/2000, de 7 de"
     ]
   ],
   "representara": [
@@ -441327,6 +442335,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-5",
       "Artículo 5. Modificación de la Ley 37/1992, de 28 de di"
+    ],
+    [
+      "BOE-A-2011-16173",
+      "title1",
+      "art-3",
+      "Artículo 3. Naturaleza y régimen jurídico."
     ]
   ],
   "respalden": [
@@ -442225,6 +443239,18 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title3",
       "art-7",
       "Artículo 7. Modificación de la Ley 1/2000, de 7 de ener"
+    ],
+    [
+      "BOE-A-2011-15937",
+      "title1",
+      "articulo-cuarto-modificacion-de-la-ley-1-2000-de-7-de-enero-",
+      "Artículo cuarto. Modificación de la Ley 1/2000, de 7 de"
+    ],
+    [
+      "BOE-A-2011-15938",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
+      "Artículo único. Modificación de la Ley 22/2003, de 9 de"
     ]
   ],
   "rematante": [
@@ -442353,6 +443379,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title3",
       "art-7",
       "Artículo 7. Modificación de la Ley 1/2000, de 7 de ener"
+    ],
+    [
+      "BOE-A-2011-15937",
+      "title1",
+      "articulo-cuarto-modificacion-de-la-ley-1-2000-de-7-de-enero-",
+      "Artículo cuarto. Modificación de la Ley 1/2000, de 7 de"
     ]
   ],
   "republica": [
@@ -442712,6 +443744,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
     ],
     [
       "BOE-A-2011-19245",
+      "title1",
+      "art-3",
+      "Artículo 3. Estructura."
+    ],
+    [
+      "BOE-A-2011-17177",
       "title1",
       "art-3",
       "Artículo 3. Estructura."
@@ -443597,6 +444635,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title7",
       "art-114",
       "Artículo 114. Entregas a cuenta del Fondo de Suficienci"
+    ],
+    [
+      "BOE-A-2011-17891",
+      "title1",
+      "art-4",
+      "Artículo 4. Condiciones generales para la lectura, fact"
     ]
   ],
   "resultarian": [
@@ -446469,6 +447513,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "articulo-unico-modificacion-del-reglamento-de-los-impuestos-",
       "Artículo único. Modificación del Reglamento de los Impu"
+    ],
+    [
+      "BOE-A-2011-14021",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley 29/2006, de 26 de ju"
     ]
   ],
   "repercutira": [
@@ -447687,6 +448737,18 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "articulo-unico-modificacion-del-reglamento-de-los-impuestos-",
       "Artículo único. Modificación del Reglamento de los Impu"
+    ],
+    [
+      "BOE-A-2011-17975",
+      "title3",
+      "art-8",
+      "Artículo 8. Retribuciones."
+    ],
+    [
+      "BOE-A-2011-17170",
+      "title1",
+      "art-10",
+      "Artículo 10. Beneficios fiscales para la isla de El Hie"
     ]
   ],
   "reduciendo": [
@@ -448025,6 +449087,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title7",
       "art-31",
       "Artículo 31. Medidas para evitar la contaminación difus"
+    ],
+    [
+      "BOE-A-2011-15567",
+      "title1",
+      "art-3",
+      "Artículo 3. Finalidades del contrato territorial."
     ]
   ],
   "repostar": [
@@ -450093,6 +451161,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title4",
       "art-17",
       "Artículo 17. Sistema de información."
+    ],
+    [
+      "BOE-A-2011-15938",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
+      "Artículo único. Modificación de la Ley 22/2003, de 9 de"
     ]
   ],
   "remitente": [
@@ -450683,6 +451757,18 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title2",
       "art-4",
       "Artículo 4. Modificación de la Ley 34/2002, de 11 de ju"
+    ],
+    [
+      "BOE-A-2011-15723",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2011-15723",
+      "title5",
+      "art-38",
+      "Artículo 38. Niveles mínimos de protección física para "
     ]
   ],
   "recipientes": [
@@ -452169,6 +453255,18 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-5",
       "Artículo 5. Amortización de Notarías."
+    ],
+    [
+      "BOE-A-2011-15624",
+      "title1",
+      "art-1",
+      "Artículo 1. Denominación y naturaleza."
+    ],
+    [
+      "BOE-A-2011-15624",
+      "title2",
+      "art-7",
+      "Artículo 7. Composición."
     ]
   ],
   "recuerdos": [
@@ -454883,6 +455981,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-6",
       "Artículo 6. Modificación de la Ley 20/1991, de 7 de jun"
+    ],
+    [
+      "BOE-A-2011-15938",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
+      "Artículo único. Modificación de la Ley 22/2003, de 9 de"
     ]
   ],
   "recortes": [
@@ -455797,6 +456901,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-6",
       "Artículo 6. Modificación de la Ley 20/1991, de 7 de jun"
+    ],
+    [
+      "BOE-A-2011-15938",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
+      "Artículo único. Modificación de la Ley 22/2003, de 9 de"
     ]
   ],
   "realizaba": [
@@ -459303,6 +460413,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "articulo-unico-modificacion-del-reglamento-de-los-impuestos-",
       "Artículo único. Modificación del Reglamento de los Impu"
+    ],
+    [
+      "BOE-A-2011-18541",
+      "title4",
+      "art-27",
+      "Artículo 27. Solicitud de consulta de documentos de acc"
     ]
   ],
   "resultare": [
@@ -460097,6 +461213,18 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-4",
       "Artículo 4. Régimen de contratación."
+    ],
+    [
+      "BOE-A-2011-15937",
+      "title1",
+      "articulo-cuarto-modificacion-de-la-ley-1-2000-de-7-de-enero-",
+      "Artículo cuarto. Modificación de la Ley 1/2000, de 7 de"
+    ],
+    [
+      "BOE-A-2011-15938",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
+      "Artículo único. Modificación de la Ley 22/2003, de 9 de"
     ]
   ],
   "regularizaran": [
@@ -461757,6 +462885,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title8",
       "art-129",
       "Artículo 129. Función de custodia de activos financiero"
+    ],
+    [
+      "BOE-A-2011-14783",
+      "title1",
+      "art-4",
+      "Artículo 4. Registro español de «ayudas de minimis» en "
     ]
   ],
   "remota": [
@@ -463467,6 +464601,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title4",
       "art-39",
       "Artículo 39. Determinación inicial de las pensiones del"
+    ],
+    [
+      "BOE-A-2011-14118",
+      "title7",
+      "art-17",
+      "Artículo 17. Solicitud y documentación."
     ]
   ],
   "remunerara": [
@@ -466633,6 +467773,18 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-6",
       "Artículo 6. De los presupuestos de los Entes referidos "
+    ],
+    [
+      "BOE-A-2011-15723",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2011-14021",
+      "title1",
+      "art-8",
+      "Artículo 8. Elaboración de la Estrategia de Coordinació"
     ]
   ],
   "revestira": [
@@ -468409,6 +469561,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title3",
       "art-35",
       "Artículo 35. Procedimiento de transformación de las caj"
+    ],
+    [
+      "BOE-A-2011-16173",
+      "title1",
+      "art-5",
+      "Artículo 5. Entidades adheridas."
     ]
   ],
   "reiniciado": [
@@ -470867,6 +472025,18 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title5",
       "art-12",
       "Artículo 12. Facultades y obligaciones de los órganos d"
+    ],
+    [
+      "BOE-A-2011-15937",
+      "title1",
+      "articulo-tercero-modificacion-de-la-ley-29-1998-de-13-de-jul",
+      "Artículo tercero. Modificación de la Ley 29/1998, de 13"
+    ],
+    [
+      "BOE-A-2011-15938",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
+      "Artículo único. Modificación de la Ley 22/2003, de 9 de"
     ]
   ],
   "residen": [
@@ -472265,6 +473435,18 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title4",
       "art-12",
       "Artículo 12. Consejo de Orientación Estratégica."
+    ],
+    [
+      "BOE-A-2011-13317",
+      "title1",
+      "art-6",
+      "Artículo 6. Nivel de Grado."
+    ],
+    [
+      "BOE-A-2011-13317",
+      "title1",
+      "art-7",
+      "Artículo 7. Nivel de Máster."
     ]
   ],
   "regrese": [
@@ -473355,6 +474537,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title2",
       "art-5",
       "Artículo 5. Obligaciones generales de los socios de una"
+    ],
+    [
+      "BOE-A-2011-17173",
+      "title4",
+      "art-28",
+      "Artículo 28. Órganos gestores de la protección por cese"
     ]
   ],
   "recurridas": [
@@ -473687,6 +474875,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-2",
       "Artículo 2. Modificación de la Ley 34/1998, de 7 de oct"
+    ],
+    [
+      "BOE-A-2011-15937",
+      "title1",
+      "articulo-cuarto-modificacion-de-la-ley-1-2000-de-7-de-enero-",
+      "Artículo cuarto. Modificación de la Ley 1/2000, de 7 de"
     ]
   ],
   "relacionen": [
@@ -474955,6 +476149,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title2",
       "art-3",
       "Artículo 3. Modificación de la Ley 32/2003, de 3 de nov"
+    ],
+    [
+      "BOE-A-2011-15938",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
+      "Artículo único. Modificación de la Ley 22/2003, de 9 de"
     ]
   ],
   "recaida": [
@@ -475467,6 +476667,18 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-1",
       "Artículo 1. Régimen de autorización y registro de las e"
+    ],
+    [
+      "BOE-A-2011-18541",
+      "title4",
+      "art-32",
+      "Artículo 32. Régimen de impugnaciones."
+    ],
+    [
+      "BOE-A-2011-15938",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
+      "Artículo único. Modificación de la Ley 22/2003, de 9 de"
     ]
   ],
   "reuniera": [
@@ -475819,6 +477031,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "articulo-sexto",
       "Artículo sexto."
+    ],
+    [
+      "BOE-A-2011-15937",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-de-enjuiciamiento-cr",
+      "Artículo primero. Modificación de la Ley de Enjuiciamie"
     ]
   ],
   "relato": [
@@ -476153,6 +477371,18 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title7",
       "art-43",
       "Artículo 43. Gestión de instrumentos híbridos de capita"
+    ],
+    [
+      "BOE-A-2011-16173",
+      "title1",
+      "art-6",
+      "Artículo 6. Patrimonio."
+    ],
+    [
+      "BOE-A-2011-15567",
+      "title1",
+      "art-3",
+      "Artículo 3. Finalidades del contrato territorial."
     ]
   ],
   "rebelion": [
@@ -477171,6 +478401,126 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title5",
       "art-39",
       "Artículo 39. Protocolo."
+    ],
+    [
+      "BOE-A-2011-15624",
+      "title1",
+      "art-1",
+      "Artículo 1. Denominación y naturaleza."
+    ],
+    [
+      "BOE-A-2011-15624",
+      "title1",
+      "art-2",
+      "Artículo 2. Régimen jurídico y autonomía."
+    ],
+    [
+      "BOE-A-2011-15624",
+      "title1",
+      "art-3",
+      "Artículo 3. Objetivos y fines."
+    ],
+    [
+      "BOE-A-2011-15624",
+      "title2",
+      "art-4",
+      "Artículo 4. Órganos rectores del Museo Nacional Centro "
+    ],
+    [
+      "BOE-A-2011-15624",
+      "title2",
+      "art-5",
+      "Artículo 5. Competencias."
+    ],
+    [
+      "BOE-A-2011-15624",
+      "title2",
+      "art-6",
+      "Artículo 6. Competencias."
+    ],
+    [
+      "BOE-A-2011-15624",
+      "title2",
+      "art-7",
+      "Artículo 7. Composición."
+    ],
+    [
+      "BOE-A-2011-15624",
+      "title2",
+      "art-8",
+      "Artículo 8. Funciones."
+    ],
+    [
+      "BOE-A-2011-15624",
+      "title3",
+      "art-12",
+      "Artículo 12. Personal del Museo Nacional Centro de Arte"
+    ],
+    [
+      "BOE-A-2011-15624",
+      "title4",
+      "art-14",
+      "Artículo 14. Régimen patrimonial."
+    ],
+    [
+      "BOE-A-2011-15624",
+      "title4",
+      "art-15",
+      "Artículo 15. Bienes propios."
+    ],
+    [
+      "BOE-A-2011-15624",
+      "title4",
+      "art-16",
+      "Artículo 16. Bienes adscritos."
+    ],
+    [
+      "BOE-A-2011-15624",
+      "title5",
+      "art-18",
+      "Artículo 18. Régimen de contratación."
+    ],
+    [
+      "BOE-A-2011-15624",
+      "title5",
+      "art-19",
+      "Artículo 19. Recursos económicos."
+    ],
+    [
+      "BOE-A-2011-15624",
+      "title5",
+      "art-20",
+      "Artículo 20. Ingresos por acceso a las colecciones y ce"
+    ],
+    [
+      "BOE-A-2011-15624",
+      "title5",
+      "art-21",
+      "Artículo 21. Participación en sociedades o fundaciones."
+    ],
+    [
+      "BOE-A-2011-15624",
+      "title5",
+      "art-23",
+      "Artículo 23. Régimen presupuestario."
+    ],
+    [
+      "BOE-A-2011-15624",
+      "title5",
+      "art-24",
+      "Artículo 24. Contabilidad."
+    ],
+    [
+      "BOE-A-2011-15624",
+      "title5",
+      "art-25",
+      "Artículo 25. Control económico-financiero."
+    ],
+    [
+      "BOE-A-2011-15624",
+      "title5",
+      "art-26",
+      "Artículo 26. Asistencia jurídica."
     ]
   ],
   "recusaciones": [
@@ -477575,6 +478925,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title2",
       "art-21",
       "Artículo 21. Conservación de los números telefónicos po"
+    ],
+    [
+      "BOE-A-2011-15625",
+      "title2",
+      "art-5",
+      "Artículo 5. Reparto de rendimientos."
     ]
   ],
   "registradoras": [
@@ -478543,6 +479899,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title2",
       "art-3",
       "Artículo 3. Modificación del Real Decreto-ley 9/2009, d"
+    ],
+    [
+      "BOE-A-2011-15567",
+      "title1",
+      "art-3",
+      "Artículo 3. Finalidades del contrato territorial."
     ]
   ],
   "resena": [
@@ -480583,6 +481945,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-4",
       "Artículo 4. Exclusiones."
+    ],
+    [
+      "BOE-A-2011-18541",
+      "title4",
+      "art-25",
+      "Artículo 25. Autorización de entrada a los archivos y d"
     ]
   ],
   "repetirlo": [
@@ -480933,6 +482301,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito subjetivo. Concepto general de vícti"
+    ],
+    [
+      "BOE-A-2011-17629",
+      "title4",
+      "art-17",
+      "Artículo 17. Factor de corrección por localización."
     ]
   ],
   "renunciante": [
@@ -483151,6 +484525,18 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-2",
       "Artículo 2. Vocales representantes de las infraestructu"
+    ],
+    [
+      "BOE-A-2011-15723",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2011-15723",
+      "title1",
+      "art-5",
+      "Artículo 5. Tratamiento de la información."
     ]
   ],
   "reproche": [
@@ -483839,6 +485225,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-7-2010-de-31-de-marzo-",
       "Artículo único. Modificación de la Ley 7/2010, de 31 de"
+    ],
+    [
+      "BOE-A-2011-14021",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación del Real Decreto 1345/2007, de"
     ]
   ],
   "removido": [
@@ -486949,6 +488341,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title3",
       "art-12",
       "Artículo 12. Presentación, tramitación y acuerdo de que"
+    ],
+    [
+      "BOE-A-2011-15938",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
+      "Artículo único. Modificación de la Ley 22/2003, de 9 de"
     ]
   ],
   "reservistas": [
@@ -487631,6 +489029,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "articulo-sexto-modificacion-del-texto-refundido-de-la-ley-de",
       "Artículo sexto. Modificación del Texto Refundido de la "
+    ],
+    [
+      "BOE-A-2011-14021",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley 29/2006, de 26 de ju"
     ]
   ],
   "reafirma": [
@@ -488597,6 +490001,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title4",
       "art-6",
       "Artículo 6. Presidencia."
+    ],
+    [
+      "BOE-A-2011-15938",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
+      "Artículo único. Modificación de la Ley 22/2003, de 9 de"
     ]
   ],
   "resolutiva": [
@@ -489855,6 +491265,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "articulo-primero-modificacion-del-texto-refundido-de-la-ley-",
       "Artículo primero. Modificación del texto refundido de l"
+    ],
+    [
+      "BOE-A-2011-17629",
+      "title4",
+      "art-10",
+      "Articulo 10. Clases de explotaciones rurales."
     ]
   ],
   "regulando": [
@@ -490288,6 +491704,30 @@ window.BOE_SEARCH_SHARDS["re"] = {
     ],
     [
       "BOE-A-2011-19208",
+      "title1",
+      "art-7",
+      "Artículo 7. Composición de la Comisión de Planificación"
+    ],
+    [
+      "BOE-A-2011-17178",
+      "title1",
+      "art-7",
+      "Artículo 7. Composición de la Comisión de Planificación"
+    ],
+    [
+      "BOE-A-2011-17175",
+      "title1",
+      "art-7",
+      "Artículo 7. Composición de la Comisión de Planificación"
+    ],
+    [
+      "BOE-A-2011-17176",
+      "title1",
+      "art-7",
+      "Artículo 7. Composición de la Comisión de Planificación"
+    ],
+    [
+      "BOE-A-2011-17177",
       "title1",
       "art-7",
       "Artículo 7. Composición de la Comisión de Planificación"
@@ -490881,6 +492321,24 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title2",
       "art-22",
       "Artículo 22. Medidas de apoyo en el ámbito de la partic"
+    ],
+    [
+      "BOE-A-2011-17173",
+      "title4",
+      "art-25",
+      "Artículo 25. Justificación y documentación a remitir po"
+    ],
+    [
+      "BOE-A-2011-17173",
+      "title4",
+      "art-26",
+      "Artículo 26. Remanentes."
+    ],
+    [
+      "BOE-A-2011-17173",
+      "title5",
+      "art-32",
+      "Artículo 32. Aplicación a presupuestos."
     ]
   ],
   "recapitulativas": [
@@ -492685,6 +494143,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title4",
       "art-29",
       "Artículo 29. Reconocimiento de responsabilidad."
+    ],
+    [
+      "BOE-A-2011-15938",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
+      "Artículo único. Modificación de la Ley 22/2003, de 9 de"
     ]
   ],
   "retribuyendo": [
@@ -496447,6 +497911,18 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title6",
       "art-23",
       "Artículo 23. Sistema de notificación y gestión de reacc"
+    ],
+    [
+      "BOE-A-2011-15723",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2011-15357",
+      "title3",
+      "art-10",
+      "Artículo 10. Funciones del servicio de dirección en la "
     ]
   ],
   "respecte": [
@@ -496873,6 +498349,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title3",
       "art-9",
       "Artículo 9. Objetivos generales."
+    ],
+    [
+      "BOE-A-2011-17173",
+      "title4",
+      "art-27",
+      "Artículo 27. Colaboración entre los órganos gestores y "
     ]
   ],
   "reglamentara": [
@@ -500023,6 +501505,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title3",
       "art-10",
       "Artículo 10. Colaboración en la conservación de las pub"
+    ],
+    [
+      "BOE-A-2011-18541",
+      "title3",
+      "art-21",
+      "Artículo 21. Aplicación de las tecnologías de la inform"
     ]
   ],
   "reembolsables": [
@@ -500427,6 +501915,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title5",
       "art-50",
       "Artículo 50. Operaciones de crédito autorizadas a Organ"
+    ],
+    [
+      "BOE-A-2011-17170",
+      "title1",
+      "art-3",
+      "Artículo 3. Programa específico para la dinamización in"
     ]
   ],
   "representarse": [
@@ -502043,6 +503537,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "articulo-segundo-modificacion-del-codigo-civil",
       "Artículo segundo. Modificación del Código Civil."
+    ],
+    [
+      "BOE-A-2011-17975",
+      "title3",
+      "art-10",
+      "Artículo 10. Conservación del contrato de empleados de "
     ]
   ],
   "realizandolas": [
@@ -502549,6 +504049,18 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2011-16173",
+      "title2",
+      "art-8",
+      "Artículo 8. Garantía de depósitos."
+    ],
+    [
+      "BOE-A-2011-15938",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
+      "Artículo único. Modificación de la Ley 22/2003, de 9 de"
     ]
   ],
   "recomendara": [
@@ -502909,6 +504421,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title2",
       "art-3",
       "Artículo 3. Obligaciones de información sobre los acuer"
+    ],
+    [
+      "BOE-A-2011-15938",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
+      "Artículo único. Modificación de la Ley 22/2003, de 9 de"
     ]
   ],
   "reformulaciones": [
@@ -503293,6 +504811,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title3",
       "art-13",
       "Artículo 13. Cese temporal de la actividad y cierre de "
+    ],
+    [
+      "BOE-A-2011-15938",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
+      "Artículo único. Modificación de la Ley 22/2003, de 9 de"
     ]
   ],
   "remitirsele": [
@@ -504089,6 +505613,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title2",
       "art-32",
       "Artículo 32. Resolución por falta de pago de las cuotas"
+    ],
+    [
+      "BOE-A-2011-15938",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
+      "Artículo único. Modificación de la Ley 22/2003, de 9 de"
     ]
   ],
   "resolutorias": [
@@ -504235,6 +505765,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title3",
       "art-140",
       "Artículo 140. Ejercicio del derecho de hipoteca."
+    ],
+    [
+      "BOE-A-2011-15938",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
+      "Artículo único. Modificación de la Ley 22/2003, de 9 de"
     ]
   ],
   "reconocimentos": [
@@ -509441,6 +510977,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title9",
       "art-138",
       "Artículo 138. Contenido del acuerdo escrito del deposit"
+    ],
+    [
+      "BOE-A-2011-17560",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
     ]
   ],
   "reutilizado": [
@@ -509693,6 +511235,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title13",
       "art-287",
       "Artículo 287."
+    ],
+    [
+      "BOE-A-2011-17173",
+      "title5",
+      "art-32",
+      "Artículo 32. Aplicación a presupuestos."
     ]
   ],
   "reembolsados": [
@@ -510201,6 +511749,30 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title3",
       "art-16",
       "Artículo 16. Reposición del derecho a la prestación por"
+    ],
+    [
+      "BOE-A-2011-17173",
+      "title2",
+      "art-16",
+      "Artículo 16. Opción y reapertura del derecho a la prote"
+    ],
+    [
+      "BOE-A-2011-17173",
+      "title4",
+      "art-28",
+      "Artículo 28. Órganos gestores de la protección por cese"
+    ],
+    [
+      "BOE-A-2011-17170",
+      "title1",
+      "art-9",
+      "Artículo 9. Bonificación de licencias de apertura."
+    ],
+    [
+      "BOE-A-2011-15938",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
+      "Artículo único. Modificación de la Ley 22/2003, de 9 de"
     ]
   ],
   "recuperadoras": [
@@ -510263,6 +511835,18 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title2",
       "art-29",
       "Artículo 29. Disposición de bienes."
+    ],
+    [
+      "BOE-A-2011-18321",
+      "title1",
+      "art-1",
+      "Artículo 1. Prestaciones sanitarias y recuperadoras de "
+    ],
+    [
+      "BOE-A-2011-18321",
+      "title2",
+      "art-6",
+      "Artículo 6. Colaboración entre mutuas."
     ]
   ],
   "recien": [
@@ -511131,6 +512715,18 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-12",
       "Artículo 12. Dirección General de Cartera Básica de Ser"
+    ],
+    [
+      "BOE-A-2011-14021",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley 29/2006, de 26 de ju"
+    ],
+    [
+      "BOE-A-2011-14021",
+      "title1",
+      "art-7",
+      "Artículo 7. Receta electrónica."
     ]
   ],
   "retiro": [
@@ -514723,6 +516319,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title2",
       "art-6",
       "Artículo 6. Duración y efectos."
+    ],
+    [
+      "BOE-A-2011-17173",
+      "title1",
+      "art-2",
+      "Artículo 2. Requisitos para el nacimiento del derecho a"
     ]
   ],
   "revoque": [
@@ -514953,6 +516555,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title5",
       "art-27",
       "Artículo 27. Suspensión y revocación de la autorización"
+    ],
+    [
+      "BOE-A-2011-15938",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
+      "Artículo único. Modificación de la Ley 22/2003, de 9 de"
     ]
   ],
   "reconsiderara": [
@@ -515565,6 +517173,18 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title6",
       "art-63",
       "Artículo 63. Pago fraccionado del Impuesto sobre Socied"
+    ],
+    [
+      "BOE-A-2011-14146",
+      "title1",
+      "art-3",
+      "Artículo 3. Informe mensual."
+    ],
+    [
+      "BOE-A-2011-14021",
+      "title2",
+      "art-9",
+      "Artículo 9. Modificaciones relativas al Impuesto sobre "
     ]
   ],
   "restablecera": [
@@ -515915,6 +517535,18 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title3",
       "art-13",
       "Artículo 13. Cese temporal de la actividad y cierre de "
+    ],
+    [
+      "BOE-A-2011-17170",
+      "title1",
+      "art-10",
+      "Artículo 10. Beneficios fiscales para la isla de El Hie"
+    ],
+    [
+      "BOE-A-2011-15038",
+      "title1",
+      "art-2",
+      "Artículo 2. Creación del Sistema Especial para Trabajad"
     ]
   ],
   "reaseguradas": [
@@ -516075,6 +517707,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title8",
       "art-120",
       "Artículo 120. Bases y tipos de cotización a la Segurida"
+    ],
+    [
+      "BOE-A-2011-17173",
+      "title2",
+      "art-16",
+      "Artículo 16. Opción y reapertura del derecho a la prote"
     ]
   ],
   "restaba": [
@@ -519246,6 +520884,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
     ],
     [
       "BOE-A-2015-5744",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
+      "Artículo único. Modificación de la Ley 22/2003, de 9 de"
+    ],
+    [
+      "BOE-A-2011-15938",
       "title1",
       "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
       "Artículo único. Modificación de la Ley 22/2003, de 9 de"
@@ -523059,6 +524703,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-1",
       "Artículo 1. Modificación de la Ley 58/2003, de 17 de di"
+    ],
+    [
+      "BOE-A-2011-15938",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
+      "Artículo único. Modificación de la Ley 22/2003, de 9 de"
     ]
   ],
   "retenedor": [
@@ -524697,6 +526347,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title5",
       "art-23",
       "Artículo 23. De las modalidades procesales"
+    ],
+    [
+      "BOE-A-2011-15938",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
+      "Artículo único. Modificación de la Ley 22/2003, de 9 de"
     ]
   ],
   "realizables": [
@@ -524953,6 +526609,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-20",
       "Artículo 20. Procedimiento especial sumario de retenció"
+    ],
+    [
+      "BOE-A-2011-15937",
+      "title1",
+      "articulo-tercero-modificacion-de-la-ley-29-1998-de-13-de-jul",
+      "Artículo tercero. Modificación de la Ley 29/1998, de 13"
     ]
   ],
   "rectifica": [
@@ -525493,6 +527155,24 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-1",
       "Artículo 1. Modificación de la Ley 16/2003, de 28 de ma"
+    ],
+    [
+      "BOE-A-2011-15937",
+      "title1",
+      "articulo-tercero-modificacion-de-la-ley-29-1998-de-13-de-jul",
+      "Artículo tercero. Modificación de la Ley 29/1998, de 13"
+    ],
+    [
+      "BOE-A-2011-15938",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
+      "Artículo único. Modificación de la Ley 22/2003, de 9 de"
+    ],
+    [
+      "BOE-A-2011-14222",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-1-2000-de-7-de-enero-d",
+      "Artículo único. Modificación de la Ley 1/2000, de 7 de "
     ]
   ],
   "reproduzcan": [
@@ -526477,6 +528157,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title3",
       "art-23",
       "Artículo 23. Consentimiento para la obtención, el almac"
+    ],
+    [
+      "BOE-A-2011-17173",
+      "title5",
+      "art-31",
+      "Artículo 31. Reintegro de prestaciones indebidamente pe"
     ]
   ],
   "reproducirse": [
@@ -526851,6 +528537,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-1-2000-de-7-de-enero-d",
       "Artículo único. Modificación de la Ley 1/2000, de 7 de "
+    ],
+    [
+      "BOE-A-2011-15938",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
+      "Artículo único. Modificación de la Ley 22/2003, de 9 de"
     ]
   ],
   "repartido": [
@@ -527041,6 +528733,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title4",
       "art-55",
       "Artículo 55. La Asamblea General. Funcionamiento."
+    ],
+    [
+      "BOE-A-2011-15938",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
+      "Artículo único. Modificación de la Ley 22/2003, de 9 de"
     ]
   ],
   "requirentes": [
@@ -528545,6 +530243,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "articulo-segundo-modificacion-de-la-ley-1-2000-de-7-de-enero",
       "Artículo segundo. Modificación de la Ley 1/2000, de 7 d"
+    ],
+    [
+      "BOE-A-2011-15937",
+      "title1",
+      "articulo-cuarto-modificacion-de-la-ley-1-2000-de-7-de-enero-",
+      "Artículo cuarto. Modificación de la Ley 1/2000, de 7 de"
     ]
   ],
   "recurriera": [
@@ -528571,6 +530275,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "articulo-segundo-modificacion-de-la-ley-1-2000-de-7-de-enero",
       "Artículo segundo. Modificación de la Ley 1/2000, de 7 d"
+    ],
+    [
+      "BOE-A-2011-15937",
+      "title1",
+      "articulo-cuarto-modificacion-de-la-ley-1-2000-de-7-de-enero-",
+      "Artículo cuarto. Modificación de la Ley 1/2000, de 7 de"
     ]
   ],
   "relacionando": [
@@ -529109,6 +530819,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-3-2013-de-20-",
       "Artículo único. Modificación de la Ley Orgánica 3/2013,"
+    ],
+    [
+      "BOE-A-2011-15937",
+      "title1",
+      "articulo-cuarto-modificacion-de-la-ley-1-2000-de-7-de-enero-",
+      "Artículo cuarto. Modificación de la Ley 1/2000, de 7 de"
     ]
   ],
   "reponiendolas": [
@@ -529323,6 +531039,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title5",
       "art-62",
       "Artículo 62. Faltas graves."
+    ],
+    [
+      "BOE-A-2011-15937",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-de-enjuiciamiento-cr",
+      "Artículo primero. Modificación de la Ley de Enjuiciamie"
     ]
   ],
   "retroceder": [
@@ -530893,6 +532615,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "articulo-segundo-modificacion-de-la-ley-1-2000-de-7-de-enero",
       "Artículo segundo. Modificación de la Ley 1/2000, de 7 d"
+    ],
+    [
+      "BOE-A-2011-16175",
+      "title1",
+      "art-10",
+      "Artículo 10. Procedimiento de adopción de medidas."
     ]
   ],
   "rehusando": [
@@ -531642,6 +533370,30 @@ window.BOE_SEARCH_SHARDS["re"] = {
     ],
     [
       "BOE-A-2011-19208",
+      "title1",
+      "art-8",
+      "Artículo 8. Régimen de funcionamiento."
+    ],
+    [
+      "BOE-A-2011-17178",
+      "title1",
+      "art-8",
+      "Artículo 8. Régimen de funcionamiento."
+    ],
+    [
+      "BOE-A-2011-17175",
+      "title1",
+      "art-8",
+      "Artículo 8. Régimen de funcionamiento."
+    ],
+    [
+      "BOE-A-2011-17176",
+      "title1",
+      "art-8",
+      "Artículo 8. Régimen de funcionamiento."
+    ],
+    [
+      "BOE-A-2011-17177",
       "title1",
       "art-8",
       "Artículo 8. Régimen de funcionamiento."
@@ -532589,6 +534341,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title3",
       "art-12",
       "Artículo 12. Requisitos y funciones de los CSIRT de ref"
+    ],
+    [
+      "BOE-A-2011-15723",
+      "title5",
+      "art-30",
+      "Artículo 30. Medidas generales de protección física de "
     ]
   ],
   "repotenciacion": [
@@ -535293,6 +537051,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title4",
       "art-16",
       "Artículo 16. Planes de inversión y autorización del vol"
+    ],
+    [
+      "BOE-A-2011-15723",
+      "title5",
+      "art-35",
+      "Artículo 35. Medidas generales de protección física de "
     ]
   ],
   "recompensa": [
@@ -537061,6 +538825,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title11",
       "art-48",
       "Artículo 48. Obligaciones operativas de los organismos "
+    ],
+    [
+      "BOE-A-2011-17560",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
     ]
   ],
   "reembolsaran": [
@@ -537141,6 +538911,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title4",
       "art-26",
       "Artículo 26. Venta del negocio de la entidad."
+    ],
+    [
+      "BOE-A-2011-16173",
+      "title1",
+      "art-5",
+      "Artículo 5. Entidades adheridas."
     ]
   ],
   "reprogramar": [
@@ -538345,6 +540121,24 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-37-2007-de-16-de-novie",
       "Artículo único. Modificación de la Ley 37/2007, de 16 d"
+    ],
+    [
+      "BOE-A-2011-17560",
+      "title2",
+      "art-4",
+      "Artículo 4. Información sobre los documentos susceptibl"
+    ],
+    [
+      "BOE-A-2011-17560",
+      "title2",
+      "art-5",
+      "Artículo 5. Catálogo de Información Pública reutilizabl"
+    ],
+    [
+      "BOE-A-2011-17560",
+      "title3",
+      "art-8",
+      "Artículo 8. Modalidades de puesta a disposición de los "
     ]
   ],
   "reparables": [
@@ -539423,6 +541217,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-13-bis",
       "Artículo 13 bis. Modificaciones."
+    ],
+    [
+      "BOE-A-2011-17629",
+      "title3",
+      "art-5",
+      "Artículo 5. Edificaciones, construcciones e instalacion"
     ]
   ],
   "recordatorio": [
@@ -539661,6 +541461,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title3",
       "art-5",
       "Artículo 5. Actividades de la Academia."
+    ],
+    [
+      "BOE-A-2011-15938",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
+      "Artículo único. Modificación de la Ley 22/2003, de 9 de"
     ]
   ],
   "reps": [
@@ -542321,6 +544127,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title5",
       "art-38",
       "Artículo 38. Periodicidad de las mediciones de las emis"
+    ],
+    [
+      "BOE-A-2011-15815",
+      "title1",
+      "art-4",
+      "Artículo 4. Financiación de los desguaces."
     ]
   ],
   "reagrupamiento": [
@@ -547691,6 +549503,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title5",
       "art-28",
       "Artículo 28. Modificación de la Ley 7/1996, de 15 de en"
+    ],
+    [
+      "BOE-A-2011-17170",
+      "title1",
+      "art-7",
+      "Artículo 7. Bonificaciones en aranceles notariales y re"
     ]
   ],
   "retrocesiones": [
@@ -548263,6 +550081,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title7",
       "art-49",
       "Artículo 49. Constatación de la referencia catastral."
+    ],
+    [
+      "BOE-A-2011-15938",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
+      "Artículo único. Modificación de la Ley 22/2003, de 9 de"
     ]
   ],
   "recopilada": [
@@ -552071,6 +553895,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title8",
       "art-67",
       "Artículo 67. Condiciones aplicables a las operaciones f"
+    ],
+    [
+      "BOE-A-2011-15938",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
+      "Artículo único. Modificación de la Ley 22/2003, de 9 de"
     ]
   ],
   "rescisorias": [
@@ -552148,6 +553978,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
     ],
     [
       "BOE-A-2015-5744",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
+      "Artículo único. Modificación de la Ley 22/2003, de 9 de"
+    ],
+    [
+      "BOE-A-2011-15938",
       "title1",
       "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
       "Artículo único. Modificación de la Ley 22/2003, de 9 de"
@@ -552303,6 +554139,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-9",
       "Artículo 9. Uso de la denominación reservada, medidas o"
+    ],
+    [
+      "BOE-A-2011-15938",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
+      "Artículo único. Modificación de la Ley 22/2003, de 9 de"
     ]
   ],
   "representaba": [
@@ -552393,6 +554235,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2011-15938",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
+      "Artículo único. Modificación de la Ley 22/2003, de 9 de"
     ]
   ],
   "rehabilitar": [
@@ -552663,6 +554511,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title3",
       "art-37",
       "Artículo 37."
+    ],
+    [
+      "BOE-A-2011-15938",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
+      "Artículo único. Modificación de la Ley 22/2003, de 9 de"
     ]
   ],
   "reivindicarse": [
@@ -552853,6 +554707,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title11",
       "art-456",
       "Artículo 456. Condena a la cobertura del déficit."
+    ],
+    [
+      "BOE-A-2011-15938",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
+      "Artículo único. Modificación de la Ley 22/2003, de 9 de"
     ]
   ],
   "revocando": [
@@ -552965,6 +554825,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-5",
       "Artículo 5. Carácter preferente del trabajo a distancia"
+    ],
+    [
+      "BOE-A-2011-15938",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
+      "Artículo único. Modificación de la Ley 22/2003, de 9 de"
     ]
   ],
   "relicto": [
@@ -553295,6 +555161,24 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title2",
       "art-10",
       "Artículo 10. Deber de información sobre contratación en"
+    ],
+    [
+      "BOE-A-2011-18321",
+      "title2",
+      "art-8",
+      "Artículo 8. Comunicación de los acuerdos."
+    ],
+    [
+      "BOE-A-2011-18321",
+      "title3",
+      "art-10",
+      "Artículo 10. Aprobación de los instrumentos de colabora"
+    ],
+    [
+      "BOE-A-2011-18321",
+      "title4",
+      "art-14",
+      "Artículo 14. Comunicación de los conciertos con medios "
     ]
   ],
   "regfer": [
@@ -554071,6 +555955,18 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-9",
       "Artículo 9. Extinción y suspensión de la ayuda."
+    ],
+    [
+      "BOE-A-2011-17173",
+      "title2",
+      "art-15",
+      "Artículo 15. Suspensión y reanudación del derecho a la "
+    ],
+    [
+      "BOE-A-2011-17173",
+      "title2",
+      "art-16",
+      "Artículo 16. Opción y reapertura del derecho a la prote"
     ]
   ],
   "revoco": [
@@ -554707,6 +556603,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title25",
       "art-760",
       "Artículo 760."
+    ],
+    [
+      "BOE-A-2011-16173",
+      "title2",
+      "art-8",
+      "Artículo 8. Garantía de depósitos."
     ]
   ],
   "rentista": [
@@ -555611,6 +557513,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title10",
       "art-149",
       "Artículo 149. Requisitos para que una sociedad gestora "
+    ],
+    [
+      "BOE-A-2011-17173",
+      "title3",
+      "art-22",
+      "Artículo 22. Viabilidad financiera del sistema de prote"
     ]
   ],
   "recurren": [
@@ -558633,6 +560541,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-42-2007-de-13-de-dicie",
       "Artículo único. Modificación de la Ley 42/2007, de 13 d"
+    ],
+    [
+      "BOE-A-2011-15938",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
+      "Artículo único. Modificación de la Ley 22/2003, de 9 de"
     ]
   ],
   "renumeradas": [
@@ -559607,6 +561521,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title11",
       "art-202",
       "Artículo 202. Emisión de una orden europea de investiga"
+    ],
+    [
+      "BOE-A-2011-18458",
+      "title1",
+      "art-8",
+      "Artículo 8. Criterios específicos aplicables por microe"
     ]
   ],
   "redimir": [
@@ -560655,6 +562575,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title7",
       "art-53",
       "Artículo 53. Mecanismos de financiación y dotación pres"
+    ],
+    [
+      "BOE-A-2011-16173",
+      "title1",
+      "art-6",
+      "Artículo 6. Patrimonio."
     ]
   ],
   "resumir": [
@@ -561303,6 +563229,42 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-12",
       "Artículo 12. Dirección General de Cartera Básica de Ser"
+    ],
+    [
+      "BOE-A-2011-14146",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2011-14146",
+      "title1",
+      "art-3",
+      "Artículo 3. Informe mensual."
+    ],
+    [
+      "BOE-A-2011-14146",
+      "title1",
+      "art-4",
+      "Artículo 4. Conservación y empleo de la información."
+    ],
+    [
+      "BOE-A-2011-14146",
+      "title1",
+      "art-5",
+      "Artículo 5. Protección de datos en el proceso de tratam"
+    ],
+    [
+      "BOE-A-2011-14021",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley 29/2006, de 26 de ju"
+    ],
+    [
+      "BOE-A-2011-14021",
+      "title1",
+      "art-3",
+      "Artículo 3. Modificación del Real Decreto 823/2008, de "
     ]
   ],
   "reorganizar": [
@@ -561495,6 +563457,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title2",
       "art-16",
       "Artículo 16. Régimen general."
+    ],
+    [
+      "BOE-A-2011-15938",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
+      "Artículo único. Modificación de la Ley 22/2003, de 9 de"
     ]
   ],
   "resarce": [
@@ -562917,6 +564885,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-16-1987-de-30-de-jul",
       "Artículo primero. Modificación de la Ley 16/1987, de 30"
+    ],
+    [
+      "BOE-A-2011-15723",
+      "title5",
+      "art-30",
+      "Artículo 30. Medidas generales de protección física de "
     ]
   ],
   "remitentes": [
@@ -563003,6 +564977,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "articulo-unico-modificacion-del-reglamento-de-los-impuestos-",
       "Artículo único. Modificación del Reglamento de los Impu"
+    ],
+    [
+      "BOE-A-2011-15723",
+      "title5",
+      "art-35",
+      "Artículo 35. Medidas generales de protección física de "
     ]
   ],
   "retenerlas": [
@@ -563161,6 +565141,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title6",
       "art-334",
       "Artículo 334. Limitación de la responsabilidad."
+    ],
+    [
+      "BOE-A-2011-15723",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "remesas": [
@@ -563217,6 +565203,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title16",
       "art-263-bis",
       "Artículo 263 bis."
+    ],
+    [
+      "BOE-A-2011-15723",
+      "title2",
+      "art-18",
+      "Artículo 18. Tipos de autorización."
     ]
   ],
   "relacciones": [
@@ -569051,6 +571043,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-9",
       "Artículo 9. Condiciones aplicables a la producción de c"
+    ],
+    [
+      "BOE-A-2011-15723",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "recomendados": [
@@ -569301,6 +571299,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-12",
       "Artículo 12. Convocatorias y sesiones."
+    ],
+    [
+      "BOE-A-2011-14557",
+      "title3",
+      "art-11",
+      "Artículo 11. El Pleno."
     ]
   ],
   "replanteos": [
@@ -569847,6 +571851,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title6",
       "art-42",
       "Artículo 42. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2011-15723",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "rehabilitadas": [
@@ -575981,6 +577991,72 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title6",
       "art-42",
       "Artículo 42. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2011-18321",
+      "title1",
+      "art-1",
+      "Artículo 1. Prestaciones sanitarias y recuperadoras de "
+    ],
+    [
+      "BOE-A-2011-18321",
+      "title1",
+      "art-2",
+      "Artículo 2. Criterios para la creación de instalaciones"
+    ],
+    [
+      "BOE-A-2011-18321",
+      "title2",
+      "art-3",
+      "Artículo 3. Creación y modificación de instalaciones y "
+    ],
+    [
+      "BOE-A-2011-18321",
+      "title2",
+      "art-4",
+      "Artículo 4. Acreditación de suficiencia. Supresión de i"
+    ],
+    [
+      "BOE-A-2011-18321",
+      "title2",
+      "art-6",
+      "Artículo 6. Colaboración entre mutuas."
+    ],
+    [
+      "BOE-A-2011-18321",
+      "title2",
+      "art-7",
+      "Artículo 7. Condiciones económicas."
+    ],
+    [
+      "BOE-A-2011-18321",
+      "title3",
+      "art-9",
+      "Artículo 9. Colaboración con las Administraciones públi"
+    ],
+    [
+      "BOE-A-2011-18321",
+      "title4",
+      "art-11",
+      "Artículo 11. Prestación de servicios sanitarios y recup"
+    ],
+    [
+      "BOE-A-2011-18321",
+      "title4",
+      "art-12",
+      "Artículo 12. Requisitos de los medios sanitarios y recu"
+    ],
+    [
+      "BOE-A-2011-18321",
+      "title4",
+      "art-13",
+      "Artículo 13. Condiciones económicas de los conciertos."
+    ],
+    [
+      "BOE-A-2011-18321",
+      "title4",
+      "art-14",
+      "Artículo 14. Comunicación de los conciertos con medios "
     ]
   ],
   "reexpide": [
@@ -577567,6 +579643,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-5",
       "Artículo 5. Beneficios fiscales."
+    ],
+    [
+      "BOE-A-2011-17170",
+      "title1",
+      "art-10",
+      "Artículo 10. Beneficios fiscales para la isla de El Hie"
     ]
   ],
   "rehabilitarlos": [
@@ -578227,6 +580309,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title5",
       "art-194",
       "Artículo 194. Sociedades de cartera de seguros intermed"
+    ],
+    [
+      "BOE-A-2011-14118",
+      "title2",
+      "art-7",
+      "Artículo 7. Incidencia en el espacio aéreo, tránsito y "
     ]
   ],
   "redundaran": [
@@ -581137,6 +583225,24 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-37-2007-de-16-de-novie",
       "Artículo único. Modificación de la Ley 37/2007, de 16 d"
+    ],
+    [
+      "BOE-A-2011-17560",
+      "title2",
+      "art-4",
+      "Artículo 4. Información sobre los documentos susceptibl"
+    ],
+    [
+      "BOE-A-2011-17560",
+      "title3",
+      "art-7",
+      "Artículo 7. Condiciones generales de puesta a disposici"
+    ],
+    [
+      "BOE-A-2011-17560",
+      "title3",
+      "art-8",
+      "Artículo 8. Modalidades de puesta a disposición de los "
     ]
   ],
   "replicarse": [
@@ -581671,6 +583777,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-organica-1-1996-de-1",
       "Artículo primero. Modificación de la Ley Orgánica 1/199"
+    ],
+    [
+      "BOE-A-2011-15937",
+      "title1",
+      "articulo-tercero-modificacion-de-la-ley-29-1998-de-13-de-jul",
+      "Artículo tercero. Modificación de la Ley 29/1998, de 13"
     ]
   ],
   "residiesen": [
@@ -583805,6 +585917,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title4",
       "art-26",
       "Artículo 26. Medidas de protección para menores, person"
+    ],
+    [
+      "BOE-A-2011-17560",
+      "title3",
+      "art-8",
+      "Artículo 8. Modalidades de puesta a disposición de los "
     ]
   ],
   "reprodujese": [
@@ -584561,6 +586679,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "articulo-tercero-modificacion-de-la-ley-54-2007-de-28-de-dic",
       "Artículo tercero. Modificación de la Ley 54/2007, de 28"
+    ],
+    [
+      "BOE-A-2011-15938",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
+      "Artículo único. Modificación de la Ley 22/2003, de 9 de"
     ]
   ],
   "reubicarse": [
@@ -586187,6 +588311,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2011-17629",
+      "title4",
+      "art-15",
+      "Artículo 15. Capitalización de la renta real o potencia"
     ]
   ],
   "recabadas": [
@@ -588685,6 +590815,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "articulo-septimo-modificacion-de-la-ley-15-2015-de-2-de-juli",
       "Artículo séptimo. Modificación de la Ley 15/2015, de 2 "
+    ],
+    [
+      "BOE-A-2011-15938",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
+      "Artículo único. Modificación de la Ley 22/2003, de 9 de"
     ]
   ],
   "retirasen": [
@@ -589411,6 +591547,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title2",
       "art-1",
       "Artículo 1. Servicios y actividades de seguridad privad"
+    ],
+    [
+      "BOE-A-2011-17173",
+      "title2",
+      "art-13",
+      "Artículo 13. Cuantía de la prestación económica por ces"
     ]
   ],
   "responsabilizado": [
@@ -591161,6 +593303,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title15",
       "art-80",
       "Artículo 80. Modificación del texto refundido de la Ley"
+    ],
+    [
+      "BOE-A-2011-15938",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
+      "Artículo único. Modificación de la Ley 22/2003, de 9 de"
     ]
   ],
   "restandola": [
@@ -592173,6 +594321,18 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-37-2007-de-16-de-novie",
       "Artículo único. Modificación de la Ley 37/2007, de 16 d"
+    ],
+    [
+      "BOE-A-2011-17560",
+      "title2",
+      "art-3",
+      "Artículo 3. Coordinación en materia de reutilización de"
+    ],
+    [
+      "BOE-A-2011-17560",
+      "title3",
+      "art-8",
+      "Artículo 8. Modalidades de puesta a disposición de los "
     ]
   ],
   "rescritura": [
@@ -593543,6 +595703,70 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title3",
       "art-4",
       "Artículo 4. Autopromociones relativas a la programación"
+    ]
+  ],
+  "recuperadora": [
+    [
+      "BOE-A-2011-18321",
+      "title2",
+      "art-3",
+      "Artículo 3. Creación y modificación de instalaciones y "
+    ],
+    [
+      "BOE-A-2011-18321",
+      "title4",
+      "art-11",
+      "Artículo 11. Prestación de servicios sanitarios y recup"
+    ],
+    [
+      "BOE-A-2011-18321",
+      "title4",
+      "art-14",
+      "Artículo 14. Comunicación de los conciertos con medios "
+    ],
+    [
+      "BOE-A-2011-18321",
+      "title4",
+      "art-15",
+      "Artículo 15. Utilización de personal sanitario de las m"
+    ]
+  ],
+  "reutilizador": [
+    [
+      "BOE-A-2011-17560",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2011-17560",
+      "title3",
+      "art-7",
+      "Artículo 7. Condiciones generales de puesta a disposici"
+    ]
+  ],
+  "reampesca": [
+    [
+      "BOE-A-2011-14783",
+      "title1",
+      "art-4",
+      "Artículo 4. Registro español de «ayudas de minimis» en "
+    ]
+  ],
+  "reenumerando": [
+    [
+      "BOE-A-2011-14021",
+      "title1",
+      "art-3",
+      "Artículo 3. Modificación del Real Decreto 823/2008, de "
+    ]
+  ],
+  "reimplantes": [
+    [
+      "BOE-A-2011-14190",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ]
 };

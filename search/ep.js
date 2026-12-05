@@ -4005,6 +4005,12 @@ window.BOE_SEARCH_SHARDS["ep"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-16-1987-de-30-de-jul",
       "Artículo primero. Modificación de la Ley 16/1987, de 30"
+    ],
+    [
+      "BOE-A-2011-14190",
+      "title1",
+      "art-6",
+      "Artículo 6. Pérdida y suspensión de la garantía."
     ]
   ],
   "epitome": [

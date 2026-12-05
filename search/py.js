@@ -1065,6 +1065,24 @@ window.BOE_SEARCH_SHARDS["py"] = {
       "title2",
       "art-7",
       "Artículo 7. Entorno profesional."
+    ],
+    [
+      "BOE-A-2011-18458",
+      "title1",
+      "art-6",
+      "Artículo 6. Ámbito de aplicación de las normas de regis"
+    ],
+    [
+      "BOE-A-2011-18458",
+      "title1",
+      "art-7",
+      "Artículo 7. Aplicación del Plan General de Contabilidad"
+    ],
+    [
+      "BOE-A-2011-18458",
+      "title1",
+      "art-8",
+      "Artículo 8. Criterios específicos aplicables por microe"
     ]
   ],
   "pygmaeus": [

@@ -191,6 +191,12 @@ window.BOE_SEARCH_SHARDS["41"] = {
       "title2",
       "art-31",
       "Artículo 31. Créditos extraordinarios en el Ministerio "
+    ],
+    [
+      "BOE-A-2011-15815",
+      "title1",
+      "art-4",
+      "Artículo 4. Financiación de los desguaces."
     ]
   ],
   "412m": [

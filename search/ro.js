@@ -597,6 +597,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title1",
       "art-7",
       "Artículo 7. Documentación."
+    ],
+    [
+      "BOE-A-2011-17173",
+      "title1",
+      "art-4",
+      "Artículo 4. Acreditación de la situación legal de cese "
     ]
   ],
   "rojo": [
@@ -1803,6 +1809,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title2",
       "art-5",
       "Artículo 5. Composición del Pleno."
+    ],
+    [
+      "BOE-A-2011-15624",
+      "title2",
+      "art-7",
+      "Artículo 7. Composición."
     ]
   ],
   "robo": [
@@ -2147,6 +2159,30 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title2",
       "art-20",
       "Artículo 20. Ausencia de control de la doble tipificaci"
+    ],
+    [
+      "BOE-A-2011-15723",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2011-15723",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2011-15723",
+      "title1",
+      "art-5",
+      "Artículo 5. Tratamiento de la información."
+    ],
+    [
+      "BOE-A-2011-15723",
+      "title5",
+      "art-31",
+      "Artículo 31. Medidas generales de protección física en "
     ]
   ],
   "rodio": [
@@ -3183,6 +3219,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title4",
       "art-17",
       "Artículo 17. Condiciones de recogida y transporte de RA"
+    ],
+    [
+      "BOE-A-2011-15723",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "rodaje": [
@@ -3557,6 +3599,24 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title2",
       "art-6",
       "Artículo 6. Símbolos."
+    ],
+    [
+      "BOE-A-2011-15723",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2011-15723",
+      "title5",
+      "art-31",
+      "Artículo 31. Medidas generales de protección física en "
+    ],
+    [
+      "BOE-A-2011-15723",
+      "title5",
+      "art-38",
+      "Artículo 38. Niveles mínimos de protección física para "
     ]
   ],
   "rotulos": [
@@ -4895,6 +4955,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title2",
       "art-20",
       "Artículo 20. Ausencia de control de la doble tipificaci"
+    ],
+    [
+      "BOE-A-2011-15723",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "roma": [

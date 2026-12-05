@@ -7555,6 +7555,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title2",
       "art-7",
       "Artículo 7. Entorno profesional."
+    ],
+    [
+      "BOE-A-2011-17837",
+      "title1",
+      "art-6",
+      "Artículo 6. Certificados de cobertura."
     ]
   ],
   "medidas": [
@@ -25497,6 +25503,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title1",
       "art-4",
       "Artículo 4. Objetivos de la RAMPE."
+    ],
+    [
+      "BOE-A-2011-18541",
+      "title2",
+      "art-3",
+      "Artículo 3. El Sistema Español de Archivos."
     ]
   ],
   "mencion": [
@@ -35937,6 +35949,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title1",
       "art-5",
       "Artículo 5. Criterios de integración de los espacios pr"
+    ],
+    [
+      "BOE-A-2011-17629",
+      "title4",
+      "art-17",
+      "Artículo 17. Factor de corrección por localización."
     ]
   ],
   "metodos": [
@@ -40631,6 +40649,42 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title1",
       "art-5",
       "Artículo 5. Correspondencias con el Marco Español de Cu"
+    ],
+    [
+      "BOE-A-2011-13317",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2011-13317",
+      "title1",
+      "art-4",
+      "Artículo 4. Estructura del MECES."
+    ],
+    [
+      "BOE-A-2011-13317",
+      "title1",
+      "art-6",
+      "Artículo 6. Nivel de Grado."
+    ],
+    [
+      "BOE-A-2011-13317",
+      "title1",
+      "art-7",
+      "Artículo 7. Nivel de Máster."
+    ],
+    [
+      "BOE-A-2011-13317",
+      "title1",
+      "art-8",
+      "Artículo 8. Nivel de Doctor."
+    ],
+    [
+      "BOE-A-2011-13317",
+      "title1",
+      "art-9",
+      "Artículo 9. Definición de referentes temáticos para los"
     ]
   ],
   "medira": [
@@ -43691,6 +43745,36 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title3",
       "art-25",
       "Artículo 25. Presidente/a."
+    ],
+    [
+      "BOE-A-2011-18458",
+      "title1",
+      "art-8",
+      "Artículo 8. Criterios específicos aplicables por microe"
+    ],
+    [
+      "BOE-A-2011-17560",
+      "title3",
+      "art-7",
+      "Artículo 7. Condiciones generales de puesta a disposici"
+    ],
+    [
+      "BOE-A-2011-17560",
+      "title3",
+      "art-8",
+      "Artículo 8. Modalidades de puesta a disposición de los "
+    ],
+    [
+      "BOE-A-2011-16173",
+      "title2",
+      "art-8",
+      "Artículo 8. Garantía de depósitos."
+    ],
+    [
+      "BOE-A-2011-15723",
+      "title7",
+      "art-43",
+      "Artículo 43. Acta de inspección."
     ]
   ],
   "mensuales": [
@@ -50967,6 +51051,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title3",
       "art-13",
       "Artículo 13. Actuación del mediador."
+    ],
+    [
+      "BOE-A-2011-17975",
+      "title3",
+      "art-9",
+      "Artículo 9. Tiempo de trabajo."
     ]
   ],
   "meteorologicos": [
@@ -51251,6 +51341,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title1",
       "art-4",
       "Artículo 4. Proveedores de productos y servicios aeroná"
+    ],
+    [
+      "BOE-A-2011-15723",
+      "title2",
+      "art-14",
+      "Artículo 14. Documentación."
     ]
   ],
   "mesas": [
@@ -63373,6 +63469,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title3",
       "art-15",
       "Artículo 15. Externalización de funciones."
+    ],
+    [
+      "BOE-A-2011-16173",
+      "title1",
+      "art-7",
+      "Artículo 7. Comisión Gestora."
     ]
   ],
   "meramente": [
@@ -67605,6 +67707,24 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title2",
       "art-5",
       "Artículo 5. Sujeción al Código de Buenas Prácticas."
+    ],
+    [
+      "BOE-A-2011-17629",
+      "title5",
+      "art-21",
+      "Artículo 21. Edificabilidad media del ámbito espacial h"
+    ],
+    [
+      "BOE-A-2011-17629",
+      "title5",
+      "art-22",
+      "Artículo 22. Valoración en situación de suelo urbanizad"
+    ],
+    [
+      "BOE-A-2011-17629",
+      "title5",
+      "art-24",
+      "Artículo 24. Tasación conjunta del suelo y la edificaci"
     ]
   ],
   "merezca": [
@@ -68091,6 +68211,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title5",
       "art-34-bis",
       "Artículo 34 bis. Obligaciones de los establecimientos d"
+    ],
+    [
+      "BOE-A-2011-17560",
+      "title3",
+      "art-7",
+      "Artículo 7. Condiciones generales de puesta a disposici"
     ]
   ],
   "mensurables": [
@@ -68117,6 +68243,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-21-2013-de-9-de-diciem",
       "Artículo único. Modificación de la Ley 21/2013, de 9 de"
+    ],
+    [
+      "BOE-A-2011-16175",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "mejorada": [
@@ -68793,6 +68925,24 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title4",
       "art-41",
       "Artículo 41. Limitación del señalamiento inicial de las"
+    ],
+    [
+      "BOE-A-2011-18541",
+      "title3",
+      "art-18",
+      "Artículo 18. Medidas de fomento del patrimonio document"
+    ],
+    [
+      "BOE-A-2011-17629",
+      "title6",
+      "art-28",
+      "Artículo 28. Indemnización de la facultad de participar"
+    ],
+    [
+      "BOE-A-2011-17629",
+      "title6",
+      "art-29",
+      "Artículo 29. Indemnización de la iniciativa y promoción"
     ]
   ],
   "mencionaran": [
@@ -73041,6 +73191,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title8",
       "art-14",
       "Artículo 14. Modificación del Texto Refundido de la Ley"
+    ],
+    [
+      "BOE-A-2011-17170",
+      "title1",
+      "art-6",
+      "Artículo 6. Deducciones fiscales para la recuperación d"
     ]
   ],
   "mediado": [
@@ -73415,6 +73571,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title1",
       "art-6",
       "Artículo 6. Modificación de la Ley 20/1991, de 7 de jun"
+    ],
+    [
+      "BOE-A-2011-15938",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
+      "Artículo único. Modificación de la Ley 22/2003, de 9 de"
     ]
   ],
   "mentales": [
@@ -76077,6 +76239,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-42-2007-de-13-de-dicie",
       "Artículo único. Modificación de la Ley 42/2007, de 13 d"
+    ],
+    [
+      "BOE-A-2011-15723",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "mensualidad": [
@@ -76889,6 +77057,18 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title3",
       "art-31",
       "Artículo 31. Retribuciones de los miembros de las Carre"
+    ],
+    [
+      "BOE-A-2011-17173",
+      "title3",
+      "art-20",
+      "Artículo 20. Pago de la prestación y cotización a Segur"
+    ],
+    [
+      "BOE-A-2011-15038",
+      "title1",
+      "art-2",
+      "Artículo 2. Creación del Sistema Especial para Trabajad"
     ]
   ],
   "mediadora": [
@@ -79591,6 +79771,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title2",
       "art-8",
       "Artículo 8. Prospectiva del título en el sector o secto"
+    ],
+    [
+      "BOE-A-2011-15624",
+      "title1",
+      "art-3",
+      "Artículo 3. Objetivos y fines."
     ]
   ],
   "mejoraran": [
@@ -80875,6 +81061,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title3",
       "art-7",
       "Artículo 7. Modificación de la Ley 1/2000, de 7 de ener"
+    ],
+    [
+      "BOE-A-2011-17173",
+      "title2",
+      "art-11",
+      "Artículo 11. Solicitud y nacimiento del derecho a la pr"
     ]
   ],
   "mecanizacion": [
@@ -87261,6 +87453,30 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title1",
       "art-2",
       "Artículo 2. Puntos de Atención al Emprendedor."
+    ],
+    [
+      "BOE-A-2011-18541",
+      "title3",
+      "art-20",
+      "Artículo 20. Condiciones para la recuperación y conserv"
+    ],
+    [
+      "BOE-A-2011-18541",
+      "title3",
+      "art-21",
+      "Artículo 21. Aplicación de las tecnologías de la inform"
+    ],
+    [
+      "BOE-A-2011-17560",
+      "title2",
+      "art-2",
+      "Artículo 2. Autorización general para la reutilización "
+    ],
+    [
+      "BOE-A-2011-17560",
+      "title3",
+      "art-7",
+      "Artículo 7. Condiciones generales de puesta a disposici"
     ]
   ],
   "mecu": [
@@ -88131,6 +88347,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title5",
       "art-39",
       "Artículo 39. Modificación de la Ley 34/1998, de 7 de oc"
+    ],
+    [
+      "BOE-A-2011-14223",
+      "title1",
+      "art-6",
+      "Artículo 6. Etiquetado de los disolventes de extracción"
     ]
   ],
   "metrologica": [
@@ -95303,6 +95525,14 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title3",
       "art-9",
       "Artículo 9. Objetivos generales."
+    ]
+  ],
+  "metadato": [
+    [
+      "BOE-A-2011-18541",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ]
 };

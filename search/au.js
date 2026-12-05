@@ -21621,6 +21621,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title4",
       "art-121",
       "Artículo 121. Ordenación de los incentivos al autoemple"
+    ],
+    [
+      "BOE-A-2011-14910",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley 56/2003, de 16 de di"
     ]
   ],
   "autonomicos": [
@@ -26855,6 +26861,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title10",
       "art-490",
       "Artículo 490. Contenido de la solicitud."
+    ],
+    [
+      "BOE-A-2011-17837",
+      "title1",
+      "art-6",
+      "Artículo 6. Certificados de cobertura."
+    ],
+    [
+      "BOE-A-2011-17837",
+      "title1",
+      "art-8",
+      "Artículo 8. Control e inspecciones."
     ]
   ],
   "autos": [
@@ -33499,6 +33517,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title2",
       "art-8",
       "Artículo 8. Instalaciones."
+    ],
+    [
+      "BOE-A-2011-15357",
+      "title6",
+      "art-21",
+      "Artículo 21. Requisitos de los centros de formación ini"
     ]
   ],
   "audiovisuales": [
@@ -44553,6 +44577,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title7",
       "art-43",
       "Artículo 43. Tramitación de expedientes."
+    ],
+    [
+      "BOE-A-2011-15937",
+      "title1",
+      "articulo-cuarto-modificacion-de-la-ley-1-2000-de-7-de-enero-",
+      "Artículo cuarto. Modificación de la Ley 1/2000, de 7 de"
+    ],
+    [
+      "BOE-A-2011-13317",
+      "title1",
+      "art-6",
+      "Artículo 6. Nivel de Grado."
     ]
   ],
   "autorizante": [
@@ -54527,6 +54563,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title3",
       "art-23",
       "Artículo 23. Oferta de empleo público u otro instrument"
+    ],
+    [
+      "BOE-A-2011-17560",
+      "title2",
+      "art-2",
+      "Artículo 2. Autorización general para la reutilización "
     ]
   ],
   "autorizo": [
@@ -57101,6 +57143,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "art-7",
       "Artículo 7. Deber de información y publicidad por parte"
+    ],
+    [
+      "BOE-A-2011-15567",
+      "title1",
+      "art-3",
+      "Artículo 3. Finalidades del contrato territorial."
     ]
   ],
   "autorizan": [
@@ -57565,6 +57613,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title2",
       "art-18",
       "Artículo 18. Autorización de los costes de personal de "
+    ],
+    [
+      "BOE-A-2011-15937",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-de-enjuiciamiento-cr",
+      "Artículo primero. Modificación de la Ley de Enjuiciamie"
     ]
   ],
   "auditada": [
@@ -60543,6 +60597,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title6",
       "art-43",
       "Artículo 43. Pasivos susceptibles de exclusión de la re"
+    ],
+    [
+      "BOE-A-2011-18458",
+      "title1",
+      "art-8",
+      "Artículo 8. Criterios específicos aplicables por microe"
+    ],
+    [
+      "BOE-A-2011-17629",
+      "title5",
+      "art-22",
+      "Artículo 22. Valoración en situación de suelo urbanizad"
     ]
   ],
   "automaticidad": [
@@ -63359,6 +63425,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "art-3",
       "Artículo 3. Coordinación y cooperación en la aplicación"
+    ],
+    [
+      "BOE-A-2011-15357",
+      "title3",
+      "art-10",
+      "Artículo 10. Funciones del servicio de dirección en la "
     ]
   ],
   "autoestima": [
@@ -63851,6 +63923,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "articulo-tercero-modificacion-de-la-ley-42-1997-de-14-de-nov",
       "Artículo tercero. Modificación de la Ley 42/1997, de 14"
+    ],
+    [
+      "BOE-A-2011-17560",
+      "title2",
+      "art-2",
+      "Artículo 2. Autorización general para la reutilización "
+    ],
+    [
+      "BOE-A-2011-17560",
+      "title2",
+      "art-4",
+      "Artículo 4. Información sobre los documentos susceptibl"
     ]
   ],
   "autocontratacion": [
@@ -65067,6 +65151,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2011-17629",
+      "title5",
+      "art-22",
+      "Artículo 22. Valoración en situación de suelo urbanizad"
     ]
   ],
   "autoliquidando": [
@@ -65503,6 +65593,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title4",
       "art-17",
       "Artículo 17. Junta de Gobierno: elección de cargos y du"
+    ],
+    [
+      "BOE-A-2011-17837",
+      "title1",
+      "art-6",
+      "Artículo 6. Certificados de cobertura."
     ]
   ],
   "autocamiones": [
@@ -68567,6 +68663,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "art-7",
       "Artículo 7. Conservación y acceso a las grabaciones del"
+    ],
+    [
+      "BOE-A-2011-17896",
+      "title1",
+      "art-6",
+      "Artículo 6. Procedimiento."
+    ],
+    [
+      "BOE-A-2011-17890",
+      "title1",
+      "art-7",
+      "Artículo 7. Procedimiento."
     ]
   ],
   "autocaravana": [
@@ -70051,6 +70159,22 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title2",
       "art-8",
       "Artículo 8. Prospectiva del título en el sector o secto"
+    ]
+  ],
+  "automatizable": [
+    [
+      "BOE-A-2011-18541",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ]
+  ],
+  "autoseguro": [
+    [
+      "BOE-A-2011-17837",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ]
 };

@@ -10903,6 +10903,24 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title2",
       "art-2",
       "Artículo 2. Modificación de la Ley 16/2003, de 28 de ma"
+    ],
+    [
+      "BOE-A-2011-14021",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley 29/2006, de 26 de ju"
+    ],
+    [
+      "BOE-A-2011-14021",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación del Real Decreto 1345/2007, de"
+    ],
+    [
+      "BOE-A-2011-13317",
+      "title1",
+      "art-7",
+      "Artículo 7. Nivel de Máster."
     ]
   ],
   "multilingues": [
@@ -11329,6 +11347,18 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-2",
       "Artículo 2. Finalidad."
+    ],
+    [
+      "BOE-A-2011-18541",
+      "title3",
+      "art-10",
+      "Artículo 10. Archivos generales o centrales de los Mini"
+    ],
+    [
+      "BOE-A-2011-13317",
+      "title1",
+      "art-8",
+      "Artículo 8. Nivel de Doctor."
     ]
   ],
   "mundial": [
@@ -26635,6 +26665,18 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title2",
       "art-8",
       "Artículo 8. Prospectiva del título en el sector o secto"
+    ],
+    [
+      "BOE-A-2011-17560",
+      "title4",
+      "art-10",
+      "Artículo 10. Ejercicio de los derechos de propiedad int"
+    ],
+    [
+      "BOE-A-2011-15624",
+      "title2",
+      "art-10",
+      "Artículo 10. Nombramiento."
     ]
   ],
   "multiplex": [
@@ -31493,6 +31535,24 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-7",
       "Artículo 7. Composición de la Comisión de Planificación"
+    ],
+    [
+      "BOE-A-2011-17170",
+      "title1",
+      "art-1",
+      "Artículo 1. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2011-17170",
+      "title1",
+      "art-4",
+      "Artículo 4. Subvención extraordinaria para infraestruct"
+    ],
+    [
+      "BOE-A-2011-17170",
+      "title1",
+      "art-6",
+      "Artículo 6. Deducciones fiscales para la recuperación d"
     ]
   ],
   "musical": [
@@ -33979,6 +34039,18 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title8",
       "art-121",
       "Artículo 121. Cotización a derechos pasivos y a las Mut"
+    ],
+    [
+      "BOE-A-2011-14146",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2011-14021",
+      "title1",
+      "art-3",
+      "Artículo 3. Modificación del Real Decreto 823/2008, de "
     ]
   ],
   "mutilaciones": [
@@ -34535,6 +34607,18 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title8",
       "art-121",
       "Artículo 121. Cotización a derechos pasivos y a las Mut"
+    ],
+    [
+      "BOE-A-2011-14146",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2011-14021",
+      "title1",
+      "art-3",
+      "Artículo 3. Modificación del Real Decreto 823/2008, de "
     ]
   ],
   "multiplicara": [
@@ -34897,6 +34981,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title7",
       "art-92",
       "Artículo 92. Participación de los municipios en los tri"
+    ],
+    [
+      "BOE-A-2011-17629",
+      "title6",
+      "art-29",
+      "Artículo 29. Indemnización de la iniciativa y promoción"
     ]
   ],
   "mueran": [
@@ -35469,6 +35559,18 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title6",
       "art-101",
       "Artículo 101. Contabilidad de los recursos propios."
+    ],
+    [
+      "BOE-A-2011-18458",
+      "title1",
+      "art-6",
+      "Artículo 6. Ámbito de aplicación de las normas de regis"
+    ],
+    [
+      "BOE-A-2011-18458",
+      "title1",
+      "art-8",
+      "Artículo 8. Criterios específicos aplicables por microe"
     ]
   ],
   "multado": [
@@ -37611,6 +37713,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title2",
       "art-2",
       "Artículo 2. Objetivos y fines."
+    ],
+    [
+      "BOE-A-2011-15624",
+      "title1",
+      "art-3",
+      "Artículo 3. Objetivos y fines."
     ]
   ],
   "museologico": [
@@ -37767,6 +37875,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-11",
       "Artículo 11. Funciones y composición del Comité Científ"
+    ],
+    [
+      "BOE-A-2011-15624",
+      "title1",
+      "art-3",
+      "Artículo 3. Objetivos y fines."
     ]
   ],
   "museal": [
@@ -37907,6 +38021,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-10",
       "Artículo 10. Dirección del Museo."
+    ],
+    [
+      "BOE-A-2011-15624",
+      "title1",
+      "art-2",
+      "Artículo 2. Régimen jurídico y autonomía."
     ]
   ],
   "museistico": [
@@ -43175,6 +43295,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title6",
       "art-18",
       "Artículo 18. Comité de seguimiento de las medidas de ac"
+    ],
+    [
+      "BOE-A-2011-15567",
+      "title1",
+      "art-3",
+      "Artículo 3. Finalidades del contrato territorial."
     ]
   ],
   "multirriesgo": [
@@ -43355,6 +43481,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title4",
       "art-32",
       "Artículo 32. Constitución."
+    ],
+    [
+      "BOE-A-2011-14557",
+      "title3",
+      "art-10",
+      "Artículo 10. Pleno y Comisión Permanente."
     ]
   ],
   "multirreincidencia": [
@@ -43891,6 +44023,14 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title2",
       "art-8",
       "Artículo 8. Prospectiva del título en el sector o secto"
+    ]
+  ],
+  "musulmanas": [
+    [
+      "BOE-A-2011-16594",
+      "title1",
+      "art-1",
+      "Artículo único. Desarrollo del artículo 1 del Acuerdo d"
     ]
   ]
 };

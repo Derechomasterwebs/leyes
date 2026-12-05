@@ -14053,6 +14053,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title1",
       "art-6",
       "Artículo 6. Designación de los vocales representantes d"
+    ],
+    [
+      "BOE-A-2011-15938",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
+      "Artículo único. Modificación de la Ley 22/2003, de 9 de"
     ]
   ],
   "atribuyendose": [
@@ -14863,6 +14869,18 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title5",
       "art-22",
       "Artículo 22. Beneficiarios."
+    ],
+    [
+      "BOE-A-2011-17629",
+      "title5",
+      "art-20",
+      "Artículo 20. Determinación del uso y edificabilidad de "
+    ],
+    [
+      "BOE-A-2011-15938",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
+      "Artículo único. Modificación de la Ley 22/2003, de 9 de"
     ]
   ],
   "atribuyen": [
@@ -16109,6 +16127,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title3",
       "art-11",
       "Artículo 11. Valoración de los proyectos operativos."
+    ],
+    [
+      "BOE-A-2011-15938",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
+      "Artículo único. Modificación de la Ley 22/2003, de 9 de"
     ]
   ],
   "atendera": [
@@ -18407,6 +18431,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title7",
       "art-44",
       "Artículo 44. Régimen presupuestario."
+    ],
+    [
+      "BOE-A-2011-18321",
+      "title5",
+      "art-16",
+      "Artículo 16. Tarifa aplicable."
     ]
   ],
   "atribuirle": [
@@ -18487,6 +18517,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title3",
       "art-9",
       "Artículo 9. Agente de pagos."
+    ],
+    [
+      "BOE-A-2011-15938",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
+      "Artículo único. Modificación de la Ley 22/2003, de 9 de"
     ]
   ],
   "atendidas": [
@@ -22161,6 +22197,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title3",
       "art-14",
       "Artículo 14. Organismos independientes de control."
+    ],
+    [
+      "BOE-A-2011-17629",
+      "title4",
+      "art-9",
+      "Artículo 9. Cálculo de la renta de la explotación."
     ]
   ],
   "atenuantes": [
@@ -22861,6 +22903,18 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title7",
       "art-92",
       "Artículo 92. Participación de los municipios en los tri"
+    ],
+    [
+      "BOE-A-2011-17629",
+      "title4",
+      "art-8",
+      "Artículo 8. Renta real y renta potencial."
+    ],
+    [
+      "BOE-A-2011-17629",
+      "title5",
+      "art-24",
+      "Artículo 24. Tasación conjunta del suelo y la edificaci"
     ]
   ],
   "atribuyera": [
@@ -28627,6 +28681,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title5",
       "art-21",
       "Artículo 21. Entidades de dinero electrónico híbridas."
+    ],
+    [
+      "BOE-A-2011-15357",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y fines."
     ]
   ],
   "atraviesen": [
@@ -29437,6 +29497,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title1",
       "articulo-segundo-modificacion-de-la-ley-1-2000-de-7-de-enero",
       "Artículo segundo. Modificación de la Ley 1/2000, de 7 d"
+    ],
+    [
+      "BOE-A-2011-15937",
+      "title1",
+      "articulo-cuarto-modificacion-de-la-ley-1-2000-de-7-de-enero-",
+      "Artículo cuarto. Modificación de la Ley 1/2000, de 7 de"
     ]
   ],
   "atendiera": [
@@ -29865,6 +29931,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title4",
       "articulo-sesenta-y-tres",
       "Artículo sesenta y tres"
+    ],
+    [
+      "BOE-A-2011-14190",
+      "title1",
+      "art-6",
+      "Artículo 6. Pérdida y suspensión de la garantía."
     ]
   ],
   "atractivo": [
@@ -29933,6 +30005,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title5",
       "art-27",
       "Artículo 27. Modificación de la Ley 1/2004, de 21 de di"
+    ],
+    [
+      "BOE-A-2011-17170",
+      "title1",
+      "art-3",
+      "Artículo 3. Programa específico para la dinamización in"
     ]
   ],
   "atraer": [
@@ -30533,6 +30611,18 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2011-17629",
+      "title5",
+      "art-24",
+      "Artículo 24. Tasación conjunta del suelo y la edificaci"
+    ],
+    [
+      "BOE-A-2011-15723",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "atendiendose": [
@@ -30935,6 +31025,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title1",
       "art-4",
       "Artículo 4. Evaluación de peligros de accidente grave p"
+    ],
+    [
+      "BOE-A-2011-15723",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "aterrizaje": [
@@ -33843,6 +33939,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title10",
       "art-124",
       "Artículo 124. Tipos de expedientes de autorización de o"
+    ],
+    [
+      "BOE-A-2011-18541",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "atravesadas": [
@@ -35131,6 +35233,18 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title2",
       "art-5",
       "Artículo 5. Diseño de estructuras de espacio aéreo perm"
+    ],
+    [
+      "BOE-A-2011-14118",
+      "title3",
+      "art-9",
+      "Artículo 9. Establecimiento de aeródromos de uso públic"
+    ],
+    [
+      "BOE-A-2011-14118",
+      "title3",
+      "art-10",
+      "Artículo 10. Apertura al tráfico de los aeródromos de u"
     ]
   ],
   "atfmx": [

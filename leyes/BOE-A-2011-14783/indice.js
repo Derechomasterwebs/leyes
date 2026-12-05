@@ -1,0 +1,101 @@
+// Índice de artículos de BOE-A-2011-14783 agrupados por Título.
+window.BOE_INDICES = window.BOE_INDICES || {};
+window.BOE_INDICES["BOE-A-2011-14783"] = {
+  "idBoe": "BOE-A-2011-14783",
+  "titulo": "Real Decreto 1149/2011, de 29 de julio, por el que se establece y regula el registro español de ayudas \"de minimis\" en el sector pesquero.",
+  "rango": "Real Decreto",
+  "ambito": "Estatal",
+  "fechaDisposicion": "20110729",
+  "fechaPublicacion": "20110916",
+  "fechaVigencia": "20120316",
+  "fechaActualizacionBoe": "20251219T130658Z",
+  "estatusDerogacion": "",
+  "fechaDerogacion": "",
+  "estatusAnulacion": "",
+  "fechaAnulacion": "",
+  "vigenciaAgotada": "N",
+  "urlEli": "https://www.boe.es/eli/es/rd/2011/07/29/1149",
+  "actualizadoLocal": "2026-12-05",
+  "proximaVigenciaBoe": "",
+  "totalBloques": 1,
+  "articulos": [
+    {
+      "id": "art-1",
+      "titulo": "Artículo 1. Objeto y ámbito de aplicación.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2011-14783/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-2",
+      "titulo": "Artículo 2. Definiciones.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2011-14783/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-3",
+      "titulo": "Artículo 3. Obligaciones de la autoridad competente.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2011-14783/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-4",
+      "titulo": "Artículo 4. Registro español de «ayudas de minimis» en el sector pesquero (REAMPesca).",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2011-14783/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-5",
+      "titulo": "Artículo 5. Obligaciones de los solicitantes de ayudas.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2011-14783/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-6",
+      "titulo": "Artículo 6. Confidencialidad de los datos.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2011-14783/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    }
+  ]
+};

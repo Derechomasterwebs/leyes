@@ -3180,5 +3180,13 @@ window.BOE_SEARCH_SHARDS["ch"] = {
       "art-7",
       "Artículo 7. Indicaciones facultativas para la categoría"
     ]
+  ],
+  "christiana": [
+    [
+      "BOE-A-2011-17890",
+      "title1",
+      "art-3",
+      "Artículo 3. Reconocimiento de efectos civiles."
+    ]
   ]
 };

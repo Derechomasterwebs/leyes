@@ -1715,5 +1715,37 @@ window.BOE_DESCARTADAS = {
   "BOE-A-2011-19243": {
     "fechaAct": "20251219T130738Z",
     "motivo": "sin fecha informada"
+  },
+  "BOE-A-2011-18401": {
+    "fechaAct": "20251219T130730Z",
+    "motivo": "sin fecha informada"
+  },
+  "BOE-A-2011-18067": {
+    "fechaAct": "20251219T130727Z",
+    "motivo": "sin fecha informada"
+  },
+  "BOE-A-2011-18146": {
+    "fechaAct": "20251219T130727Z",
+    "motivo": "sin fecha informada"
+  },
+  "BOE-A-2011-17465": {
+    "fechaAct": "20251219T130718Z",
+    "motivo": "sin fecha informada"
+  },
+  "BOE-A-2011-17395": {
+    "fechaAct": "20251219T130716Z",
+    "motivo": "sin fecha informada"
+  },
+  "BOE-A-2011-16118": {
+    "fechaAct": "20251219T130708Z",
+    "motivo": "sin fecha informada"
+  },
+  "BOE-A-2011-15568": {
+    "fechaAct": "20251219T130703Z",
+    "motivo": "sin fecha informada"
+  },
+  "BOE-A-2011-15363": {
+    "fechaAct": "20251219T130702Z",
+    "motivo": "sin fecha informada"
   }
 };

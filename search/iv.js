@@ -817,6 +817,12 @@ window.BOE_SEARCH_SHARDS["iv"] = {
       "title7",
       "art-87",
       "Artículo 87. Cesión de la recaudación líquida del Impue"
+    ],
+    [
+      "BOE-A-2011-14021",
+      "title1",
+      "art-3",
+      "Artículo 3. Modificación del Real Decreto 823/2008, de "
     ]
   ],
   "ive": [

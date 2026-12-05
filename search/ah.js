@@ -1617,6 +1617,12 @@ window.BOE_SEARCH_SHARDS["ah"] = {
       "title3",
       "art-4",
       "Artículo 4. Modificación del Real Decreto-ley 11/2010, "
+    ],
+    [
+      "BOE-A-2011-16173",
+      "title1",
+      "art-7",
+      "Artículo 7. Comisión Gestora."
     ]
   ],
   "ahorradores": [

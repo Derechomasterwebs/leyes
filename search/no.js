@@ -13691,6 +13691,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title4",
       "art-9",
       "Artículo 9. Condición de agente edificador de SEPES en "
+    ],
+    [
+      "BOE-A-2011-17170",
+      "title1",
+      "art-10",
+      "Artículo 10. Beneficios fiscales para la isla de El Hie"
     ]
   ],
   "notificado": [
@@ -24199,6 +24205,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title6",
       "art-72",
       "Artículo 72. Deberes de los colegiados."
+    ],
+    [
+      "BOE-A-2011-15938",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
+      "Artículo único. Modificación de la Ley 22/2003, de 9 de"
     ]
   ],
   "notaria": [
@@ -26379,6 +26391,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title1",
       "art-2",
       "Artículo 2. Formación profesional."
+    ],
+    [
+      "BOE-A-2011-14220",
+      "title1",
+      "art-1",
+      "Artículo 1. Contrato para la formación y el aprendizaje"
     ]
   ],
   "noventa": [
@@ -27511,6 +27529,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title1",
       "art-3",
       "Artículo 3. Tiempo de trabajo."
+    ],
+    [
+      "BOE-A-2011-17975",
+      "title3",
+      "art-9",
+      "Artículo 9. Tiempo de trabajo."
     ]
   ],
   "noche": [
@@ -27825,6 +27849,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title4",
       "art-23",
       "Artículo 23. Modificación de la Ley 37/1992, de 28 de d"
+    ],
+    [
+      "BOE-A-2011-17975",
+      "title3",
+      "art-9",
+      "Artículo 9. Tiempo de trabajo."
     ]
   ],
   "normalmente": [
@@ -28673,6 +28703,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title2",
       "art-3",
       "Artículo 3. Modificación de la Ley 32/2003, de 3 de nov"
+    ],
+    [
+      "BOE-A-2011-18458",
+      "title1",
+      "art-8",
+      "Artículo 8. Criterios específicos aplicables por microe"
     ]
   ],
   "notificadas": [
@@ -30297,6 +30333,24 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title2",
       "art-2",
       "Artículo 2. Identificación."
+    ],
+    [
+      "BOE-A-2011-16175",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2011-16175",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2011-16175",
+      "title1",
+      "art-12",
+      "Artículo 12. Régimen sancionador."
     ]
   ],
   "notifique": [
@@ -34829,6 +34883,18 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title1",
       "art-4",
       "Artículo 4. Comisión de Seguimiento del contrato Gobier"
+    ],
+    [
+      "BOE-A-2011-16173",
+      "title1",
+      "art-7",
+      "Artículo 7. Comisión Gestora."
+    ],
+    [
+      "BOE-A-2011-15938",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
+      "Artículo único. Modificación de la Ley 22/2003, de 9 de"
     ]
   ],
   "nominativas": [
@@ -37701,6 +37767,30 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title3",
       "art-11",
       "Artículo 11. Bonificación de derechos arancelarios"
+    ],
+    [
+      "BOE-A-2011-17892",
+      "title1",
+      "art-1",
+      "Artículo 1. De la Apostilla de documentos administrativ"
+    ],
+    [
+      "BOE-A-2011-17892",
+      "title1",
+      "art-3",
+      "Artículo 3. De la Apostilla de documentos notariales."
+    ],
+    [
+      "BOE-A-2011-17170",
+      "title1",
+      "art-7",
+      "Artículo 7. Bonificaciones en aranceles notariales y re"
+    ],
+    [
+      "BOE-A-2011-15938",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
+      "Artículo único. Modificación de la Ley 22/2003, de 9 de"
     ]
   ],
   "nombrarle": [
@@ -40955,6 +41045,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title1",
       "art-2",
       "Artículo 2. Solicitudes de autorización."
+    ],
+    [
+      "BOE-A-2011-18541",
+      "title4",
+      "art-28",
+      "Artículo 28. Solicitud de consulta de documentos de acc"
     ]
   ],
   "notablemente": [
@@ -42661,6 +42757,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title8",
       "art-120",
       "Artículo 120. Bases y tipos de cotización a la Segurida"
+    ],
+    [
+      "BOE-A-2011-14118",
+      "title3",
+      "art-10",
+      "Artículo 10. Apertura al tráfico de los aeródromos de u"
     ]
   ],
   "nominados": [
@@ -42693,6 +42795,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title3",
       "art-29",
       "Artículo 29."
+    ],
+    [
+      "BOE-A-2011-16173",
+      "title2",
+      "art-10",
+      "Artículo 10. Importes garantizados."
     ]
   ],
   "notificarles": [
@@ -47805,6 +47913,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title5",
       "art-75",
       "Artículo 75. Denegación de las solicitudes de utilizaci"
+    ],
+    [
+      "BOE-A-2011-15938",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
+      "Artículo único. Modificación de la Ley 22/2003, de 9 de"
     ]
   ],
   "nombrarse": [
@@ -50869,6 +50983,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title4",
       "art-4",
       "Artículo 4. Modificación de la Ley 29/2006, de 26 de ju"
+    ],
+    [
+      "BOE-A-2011-14021",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley 29/2006, de 26 de ju"
     ]
   ],
   "notificando": [
@@ -52833,6 +52953,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title3",
       "art-11",
       "Artículo 11. Bonificación de derechos arancelarios"
+    ],
+    [
+      "BOE-A-2011-15937",
+      "title1",
+      "articulo-cuarto-modificacion-de-la-ley-1-2000-de-7-de-enero-",
+      "Artículo cuarto. Modificación de la Ley 1/2000, de 7 de"
     ]
   ],
   "notoriedad": [
@@ -53531,6 +53657,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title2",
       "art-17",
       "Artículo 17. Módulo económico de distribución de fondos"
+    ],
+    [
+      "BOE-A-2011-17173",
+      "title3",
+      "art-20",
+      "Artículo 20. Pago de la prestación y cotización a Segur"
     ]
   ],
   "notifico": [
@@ -53853,6 +53985,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title2",
       "art-27",
       "Artículo 27. Inscripción del régimen y su modificación."
+    ],
+    [
+      "BOE-A-2011-15937",
+      "title1",
+      "articulo-cuarto-modificacion-de-la-ley-1-2000-de-7-de-enero-",
+      "Artículo cuarto. Modificación de la Ley 1/2000, de 7 de"
     ]
   ],
   "notificase": [
@@ -54773,6 +54911,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title4",
       "art-186",
       "Artículo 186. Obligación de comunicar accidentes."
+    ],
+    [
+      "BOE-A-2011-14021",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación del Real Decreto 1345/2007, de"
     ]
   ],
   "novedosas": [
@@ -54887,6 +55031,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title1",
       "art-3",
       "Artículo 3. Gestión del conocimiento."
+    ],
+    [
+      "BOE-A-2011-18541",
+      "title3",
+      "art-13",
+      "Artículo 13. Coordinación archivística."
     ]
   ],
   "notificarselo": [

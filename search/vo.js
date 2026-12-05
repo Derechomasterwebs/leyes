@@ -12825,6 +12825,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title4",
       "art-56",
       "Artículo 56. Cuestión de confianza."
+    ],
+    [
+      "BOE-A-2011-15938",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
+      "Artículo único. Modificación de la Ley 22/2003, de 9 de"
     ]
   ],
   "votada": [
@@ -15177,6 +15183,18 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title3",
       "art-7",
       "Artículo 7. Riesgos extraordinarios."
+    ],
+    [
+      "BOE-A-2011-17170",
+      "title1",
+      "art-10",
+      "Artículo 10. Beneficios fiscales para la isla de El Hie"
+    ],
+    [
+      "BOE-A-2011-17170",
+      "title1",
+      "art-11",
+      "Artículo 11. Medidas laborales y de Seguridad Social pa"
     ]
   ],
   "voluntariedad": [
@@ -15371,6 +15389,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title9",
       "art-33",
       "Artículo 33. Infracciones."
+    ],
+    [
+      "BOE-A-2011-18541",
+      "title2",
+      "art-3",
+      "Artículo 3. El Sistema Español de Archivos."
     ]
   ],
   "volado": [
@@ -20841,6 +20865,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title8",
       "art-6-4",
       "Artículo 6. Identificaciones."
+    ],
+    [
+      "BOE-A-2011-17629",
+      "title3",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "voladizos": [
@@ -21463,6 +21493,14 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title5",
       "art-29",
       "Artículo 29. Clases de votaciones."
+    ]
+  ],
+  "vor": [
+    [
+      "BOE-A-2011-14118",
+      "title3",
+      "art-10",
+      "Artículo 10. Apertura al tráfico de los aeródromos de u"
     ]
   ]
 };

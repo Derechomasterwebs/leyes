@@ -4549,6 +4549,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title2",
       "art-1",
       "Artículo 1. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2011-17975",
+      "title1",
+      "art-2",
+      "Artículo 2. Exclusiones."
     ]
   ],
   "beneficios": [
@@ -11119,6 +11125,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title1",
       "art-5",
       "Artículo 5. Área de influencia socioeconómica."
+    ],
+    [
+      "BOE-A-2011-15625",
+      "title3",
+      "art-12",
+      "Artículo 12. Medidas de fomento y ayudas públicas."
     ]
   ],
   "benefician": [
@@ -12503,6 +12515,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title4",
       "art-11",
       "Artículo 11. Umbrales indicativos de patrimonio familia"
+    ],
+    [
+      "BOE-A-2011-18062",
+      "title1",
+      "art-3",
+      "Artículo 3. Destinatarios de las prácticas no laborales"
     ]
   ],
   "becarios": [

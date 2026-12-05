@@ -3589,6 +3589,18 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title3",
       "art-7",
       "Artículo 7. Riesgos extraordinarios."
+    ],
+    [
+      "BOE-A-2011-17170",
+      "title1",
+      "art-10",
+      "Artículo 10. Beneficios fiscales para la isla de El Hie"
+    ],
+    [
+      "BOE-A-2011-17170",
+      "title1",
+      "art-11",
+      "Artículo 11. Medidas laborales y de Seguridad Social pa"
     ]
   ],
   "erario": [
@@ -4779,6 +4791,12 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title5",
       "art-62",
       "Artículo 62. Infracciones."
+    ],
+    [
+      "BOE-A-2011-17890",
+      "title1",
+      "art-3",
+      "Artículo 3. Reconocimiento de efectos civiles."
     ]
   ],
   "erizos": [

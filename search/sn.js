@@ -195,6 +195,12 @@ window.BOE_SEARCH_SHARDS["sn"] = {
       "title2",
       "art-8",
       "Artículo 8. Composición de la Comisión de Evaluación."
+    ],
+    [
+      "BOE-A-2011-14021",
+      "title1",
+      "art-6",
+      "Artículo 6. Historia Clínica Digital."
     ]
   ],
   "sng": [

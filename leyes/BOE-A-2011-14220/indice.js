@@ -1,0 +1,101 @@
+// Índice de artículos de BOE-A-2011-14220 agrupados por Título.
+window.BOE_INDICES = window.BOE_INDICES || {};
+window.BOE_INDICES["BOE-A-2011-14220"] = {
+  "idBoe": "BOE-A-2011-14220",
+  "titulo": "Real Decreto-ley 10/2011, de 26 de agosto, de medidas urgentes para la promoción del empleo de los jóvenes, el fomento de la estabilidad en el empleo y el mantenimiento del programa de recualificación profesional de las personas que agoten su protección por desempleo.",
+  "rango": "Real Decreto-ley",
+  "ambito": "Estatal",
+  "fechaDisposicion": "20110826",
+  "fechaPublicacion": "20110830",
+  "fechaVigencia": "20110831",
+  "fechaActualizacionBoe": "20251219T130654Z",
+  "estatusDerogacion": "",
+  "fechaDerogacion": "",
+  "estatusAnulacion": "",
+  "fechaAnulacion": "",
+  "vigenciaAgotada": "N",
+  "urlEli": "https://www.boe.es/eli/es/rdl/2011/08/26/10",
+  "actualizadoLocal": "2026-12-05",
+  "proximaVigenciaBoe": "",
+  "totalBloques": 3,
+  "articulos": [
+    {
+      "id": "art-1",
+      "titulo": "Artículo 1. Contrato para la formación y el aprendizaje.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2011-14220/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "CAPÍTULO I — Medidas para promover el empleo de los jóvenes",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-2",
+      "titulo": "Artículo 2. Reducciones de cuotas en los contratos para la formación y el aprendizaje.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2011-14220/title1.md",
+      "historial": true,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "CAPÍTULO I — Medidas para promover el empleo de los jóvenes",
+      "seccion": "",
+      "derogado": true,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-3",
+      "titulo": "Artículo 3. Fondo de capitalización.",
+      "bloque": "title2",
+      "archivo": "leyes/BOE-A-2011-14220/title2.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "CAPÍTULO II — Medidas de fomento de la contratación",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-4",
+      "titulo": "Artículo 4. Conversión de contratos temporales en contratos de fomento de la contratación indefinida.",
+      "bloque": "title2",
+      "archivo": "leyes/BOE-A-2011-14220/title2.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "CAPÍTULO II — Medidas de fomento de la contratación",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-5",
+      "titulo": "Artículo 5. Suspensión temporal de la aplicación del artículo 15.5 del Estatuto de los Trabajadores.",
+      "bloque": "title2",
+      "archivo": "leyes/BOE-A-2011-14220/title2.md",
+      "historial": true,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "CAPÍTULO II — Medidas de fomento de la contratación",
+      "seccion": "",
+      "derogado": true,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-6",
+      "titulo": "Artículo 6. Prórroga del programa de recualificación profesional de las personas que agoten su protección por desempleo.",
+      "bloque": "title3",
+      "archivo": "leyes/BOE-A-2011-14220/title3.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "CAPÍTULO III — Medidas para favorecer la formación y la protección de las personas desempleadas",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    }
+  ]
+};

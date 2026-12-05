@@ -12429,6 +12429,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title2",
       "art-3",
       "Artículo 3. Obligaciones de información sobre los acuer"
+    ],
+    [
+      "BOE-A-2011-15938",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
+      "Artículo único. Modificación de la Ley 22/2003, de 9 de"
     ]
   ],
   "necrofaga": [
@@ -22949,6 +22955,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title5",
       "art-90",
       "Artículo 90. Inversión en inmuebles y liquidez."
+    ],
+    [
+      "BOE-A-2011-15938",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
+      "Artículo único. Modificación de la Ley 22/2003, de 9 de"
     ]
   ],
   "neta": [
@@ -23839,6 +23851,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title5",
       "art-49",
       "Artículo 49. Deuda Pública."
+    ],
+    [
+      "BOE-A-2011-14223",
+      "title1",
+      "art-6",
+      "Artículo 6. Etiquetado de los disolventes de extracción"
     ]
   ],
   "necesiten": [
@@ -27713,6 +27731,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title1",
       "art-1",
       "Artículo 1. Modificaciones relativas al Impuesto sobre "
+    ],
+    [
+      "BOE-A-2011-14021",
+      "title2",
+      "art-9",
+      "Artículo 9. Modificaciones relativas al Impuesto sobre "
     ]
   ],
   "negare": [
@@ -30395,6 +30419,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title5",
       "art-49",
       "Artículo 49. Deuda Pública."
+    ],
+    [
+      "BOE-A-2011-16173",
+      "title2",
+      "art-11",
+      "Artículo 11. Medidas de apoyo a la resolución de una en"
     ]
   ],
   "necesitase": [
@@ -32929,6 +32959,22 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title3",
       "art-9",
       "Artículo 9. Requisitos para la obtención de órganos de "
+    ]
+  ],
+  "neutralizarlo": [
+    [
+      "BOE-A-2011-15723",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ]
+  ],
+  "neutronica": [
+    [
+      "BOE-A-2011-15723",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ]
 };

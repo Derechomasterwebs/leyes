@@ -2169,6 +2169,18 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title1",
       "art-3",
       "Artículo 3. La Delegación del Gobierno para la Violenci"
+    ],
+    [
+      "BOE-A-2011-15723",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2011-15723",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "ilicito": [
@@ -2885,6 +2897,18 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title1",
       "art-7",
       "Artículo 7. La Delegación del Gobierno para el Plan Nac"
+    ],
+    [
+      "BOE-A-2011-15723",
+      "title6",
+      "art-39",
+      "Artículo 39. Gestión de los sucesos de tráfico ilícito."
+    ],
+    [
+      "BOE-A-2011-15723",
+      "title6",
+      "art-40",
+      "Artículo 40. Base de datos de tráfico ilícito de materi"
     ]
   ],
   "ilegalidad": [
@@ -3183,6 +3207,24 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title2",
       "art-45",
       "Artículo 45. Otros documentos a bordo."
+    ],
+    [
+      "BOE-A-2011-17629",
+      "title4",
+      "art-11",
+      "Artículo 11. Criterios generales de capitalización de l"
+    ],
+    [
+      "BOE-A-2011-17629",
+      "title4",
+      "art-13",
+      "Artículo 13. Capitalización de la renta real o potencia"
+    ],
+    [
+      "BOE-A-2011-15625",
+      "title2",
+      "art-4",
+      "Artículo 4. Administración, representación y responsabi"
     ]
   ],
   "ilegalidades": [
@@ -5931,6 +5973,12 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title4",
       "art-10",
       "Artículo 10. Contenido del reglamento de gestión."
+    ],
+    [
+      "BOE-A-2011-17629",
+      "title4",
+      "art-11",
+      "Artículo 11. Criterios generales de capitalización de l"
     ]
   ],
   "iluminadores": [
@@ -6433,6 +6481,12 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title1",
       "art-20",
       "Artículo 20. Tasa por prestación de servicios y realiza"
+    ],
+    [
+      "BOE-A-2011-14118",
+      "title3",
+      "art-10",
+      "Artículo 10. Apertura al tráfico de los aeródromos de u"
     ]
   ],
   "ilustrativos": [

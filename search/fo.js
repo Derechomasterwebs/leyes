@@ -13551,6 +13551,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title3",
       "art-11",
       "Artículo 11. Bonificación de derechos arancelarios"
+    ],
+    [
+      "BOE-A-2011-15938",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
+      "Artículo único. Modificación de la Ley 22/2003, de 9 de"
     ]
   ],
   "formulados": [
@@ -25929,6 +25935,24 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title1",
       "art-4",
       "Artículo 4. Régimen de contratación."
+    ],
+    [
+      "BOE-A-2011-17975",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2011-15938",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
+      "Artículo único. Modificación de la Ley 22/2003, de 9 de"
+    ],
+    [
+      "BOE-A-2011-14021",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley 29/2006, de 26 de ju"
     ]
   ],
   "folletos": [
@@ -26225,6 +26249,24 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title1",
       "articulo-tercero-modificacion-de-la-ley-24-1988-de-28-de-jul",
       "Artículo tercero. Modificación de la Ley 24/1988, de 28"
+    ],
+    [
+      "BOE-A-2011-16175",
+      "title1",
+      "art-5",
+      "Artículo 5. Información obligatoria."
+    ],
+    [
+      "BOE-A-2011-16175",
+      "title1",
+      "art-6",
+      "Artículo 6. Responsabilidades de los proveedores."
+    ],
+    [
+      "BOE-A-2011-16175",
+      "title1",
+      "art-12",
+      "Artículo 12. Régimen sancionador."
     ]
   ],
   "formados": [
@@ -26641,6 +26683,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title7",
       "art-105",
       "Artículo 105. Subvenciones a las Entidades locales por "
+    ],
+    [
+      "BOE-A-2011-17560",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
     ]
   ],
   "foro": [
@@ -38821,6 +38869,18 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title1",
       "art-7",
       "Artículo 7. Plan de ajuste."
+    ],
+    [
+      "BOE-A-2011-17975",
+      "title2",
+      "art-5",
+      "Artículo 5. Forma del contrato."
+    ],
+    [
+      "BOE-A-2011-15723",
+      "title7",
+      "art-43",
+      "Artículo 43. Acta de inspección."
     ]
   ],
   "formalizarse": [
@@ -43669,6 +43729,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title8",
       "art-110",
       "Artículo 110. Procedimiento disciplinario."
+    ],
+    [
+      "BOE-A-2011-15937",
+      "title1",
+      "articulo-cuarto-modificacion-de-la-ley-1-2000-de-7-de-enero-",
+      "Artículo cuarto. Modificación de la Ley 1/2000, de 7 de"
     ]
   ],
   "formadas": [
@@ -44085,6 +44151,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title1",
       "art-2",
       "Artículo 2. Modificación de la Ley 34/1998, de 7 de oct"
+    ],
+    [
+      "BOE-A-2011-15357",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "formal": [
@@ -46995,6 +47067,18 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title1",
       "articulo-tercero-modificacion-de-la-ley-24-1988-de-28-de-jul",
       "Artículo tercero. Modificación de la Ley 24/1988, de 28"
+    ],
+    [
+      "BOE-A-2011-15937",
+      "title1",
+      "articulo-cuarto-modificacion-de-la-ley-1-2000-de-7-de-enero-",
+      "Artículo cuarto. Modificación de la Ley 1/2000, de 7 de"
+    ],
+    [
+      "BOE-A-2011-15938",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
+      "Artículo único. Modificación de la Ley 22/2003, de 9 de"
     ]
   ],
   "foral": [
@@ -48775,6 +48859,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title7",
       "art-102",
       "Artículo 102. Participación de los Territorios Históric"
+    ],
+    [
+      "BOE-A-2011-15625",
+      "title3",
+      "art-9",
+      "Artículo 9. Régimen fiscal de la titularidad compartida"
     ]
   ],
   "forestales": [
@@ -54643,6 +54733,18 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title6",
       "art-24",
       "Artículo 24. Cuentas de pago."
+    ],
+    [
+      "BOE-A-2011-18321",
+      "title2",
+      "art-8",
+      "Artículo 8. Comunicación de los acuerdos."
+    ],
+    [
+      "BOE-A-2011-18062",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "formalizaran": [
@@ -55151,6 +55253,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title5",
       "art-27",
       "Artículo 27. Elección de destinos."
+    ],
+    [
+      "BOE-A-2011-14557",
+      "title3",
+      "art-10",
+      "Artículo 10. Pleno y Comisión Permanente."
     ]
   ],
   "fotografias": [
@@ -56861,6 +56969,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title4",
       "art-20",
       "Artículo 20. Libro de contabilidad de estupefacientes."
+    ],
+    [
+      "BOE-A-2011-15938",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
+      "Artículo único. Modificación de la Ley 22/2003, de 9 de"
     ]
   ],
   "fotograficos": [
@@ -60365,6 +60479,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title2",
       "art-7",
       "Artículo 7. Entorno profesional."
+    ],
+    [
+      "BOE-A-2011-15624",
+      "title1",
+      "art-3",
+      "Artículo 3. Objetivos y fines."
     ]
   ],
   "formulase": [
@@ -60583,6 +60703,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-hipotecaria-en-su-re",
       "Artículo primero. Modificación de la Ley Hipotecaria en"
+    ],
+    [
+      "BOE-A-2011-15938",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
+      "Artículo único. Modificación de la Ley 22/2003, de 9 de"
     ]
   ],
   "forzadas": [
@@ -61757,6 +61883,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-16-1987-de-30-de-jul",
       "Artículo primero. Modificación de la Ley 16/1987, de 30"
+    ],
+    [
+      "BOE-A-2011-14021",
+      "title1",
+      "art-3",
+      "Artículo 3. Modificación del Real Decreto 823/2008, de "
     ]
   ],
   "formalizando": [
@@ -62693,6 +62825,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title2",
       "art-3",
       "Artículo 3. Modificación de la Ley 32/2003, de 3 de nov"
+    ],
+    [
+      "BOE-A-2011-15567",
+      "title1",
+      "art-3",
+      "Artículo 3. Finalidades del contrato territorial."
     ]
   ],
   "formulo": [
@@ -62803,6 +62941,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title1",
       "articulo-tercero-modificacion-de-la-ley-24-1988-de-28-de-jul",
       "Artículo tercero. Modificación de la Ley 24/1988, de 28"
+    ],
+    [
+      "BOE-A-2011-15938",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
+      "Artículo único. Modificación de la Ley 22/2003, de 9 de"
     ]
   ],
   "fotocopia": [
@@ -64395,6 +64539,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title3",
       "art-37",
       "Artículo 37. Acceso a las infraestructuras susceptibles"
+    ],
+    [
+      "BOE-A-2011-17629",
+      "title6",
+      "art-28",
+      "Artículo 28. Indemnización de la facultad de participar"
     ]
   ],
   "fotovoltaicas": [
@@ -65045,6 +65195,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title1",
       "articulo-primero-modificacion-del-texto-refundido-de-la-ley-",
       "Artículo primero. Modificación del Texto Refundido de l"
+    ],
+    [
+      "BOE-A-2011-15938",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
+      "Artículo único. Modificación de la Ley 22/2003, de 9 de"
     ]
   ],
   "forjado": [
@@ -68049,6 +68205,18 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title1",
       "articulo-cuarto-modificacion-del-real-decreto-1491-2011-de-2",
       "Artículo cuarto. Modificación del Real Decreto 1491/201"
+    ],
+    [
+      "BOE-A-2011-18458",
+      "title1",
+      "art-6",
+      "Artículo 6. Ámbito de aplicación de las normas de regis"
+    ],
+    [
+      "BOE-A-2011-18458",
+      "title1",
+      "art-8",
+      "Artículo 8. Criterios específicos aplicables por microe"
     ]
   ],
   "formo": [
@@ -69021,6 +69189,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title8",
       "art-166",
       "Artículo 166. Medición general y certificación final de"
+    ],
+    [
+      "BOE-A-2011-14021",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley 29/2006, de 26 de ju"
     ]
   ],
   "fonia": [
@@ -69835,6 +70009,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title1",
       "art-4",
       "Artículo 4. Transmisión electrónica de datos."
+    ],
+    [
+      "BOE-A-2011-15357",
+      "title5",
+      "art-16",
+      "Artículo 16. Competencia lingüística."
     ]
   ],
   "fosfatasa": [
@@ -69977,6 +70157,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title4",
       "art-41",
       "Artículo 41. Elecciones."
+    ],
+    [
+      "BOE-A-2011-17173",
+      "title1",
+      "art-4",
+      "Artículo 4. Acreditación de la situación legal de cese "
     ]
   ],
   "fotogramas": [
@@ -71003,6 +71189,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title2",
       "art-19",
       "Artículo 19. Modificación del texto refundido de la Ley"
+    ],
+    [
+      "BOE-A-2011-15938",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
+      "Artículo único. Modificación de la Ley 22/2003, de 9 de"
     ]
   ],
   "fonologica": [

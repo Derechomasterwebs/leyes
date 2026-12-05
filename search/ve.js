@@ -11529,6 +11529,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title4",
       "art-47",
       "Artículo 47. Determinación inicial y revalorización de "
+    ],
+    [
+      "BOE-A-2011-16173",
+      "title1",
+      "art-6",
+      "Artículo 6. Patrimonio."
     ]
   ],
   "vendran": [
@@ -12883,6 +12889,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title2",
       "art-18",
       "Artículo 18. Modificación de la Ley 56/2003, de 16 de d"
+    ],
+    [
+      "BOE-A-2011-17173",
+      "title4",
+      "art-27",
+      "Artículo 27. Colaboración entre los órganos gestores y "
     ]
   ],
   "verificacion": [
@@ -20917,6 +20929,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-6-1985-de-1-d",
       "Artículo único. Modificación de la Ley Orgánica 6/1985,"
+    ],
+    [
+      "BOE-A-2011-14118",
+      "title7",
+      "art-23",
+      "Artículo 23. Acreditación de las condiciones establecid"
     ]
   ],
   "velaran": [
@@ -22387,6 +22405,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-6-1985-de-1-d",
       "Artículo único. Modificación de la Ley Orgánica 6/1985,"
+    ],
+    [
+      "BOE-A-2011-17975",
+      "title1",
+      "art-2",
+      "Artículo 2. Exclusiones."
     ]
   ],
   "ventura": [
@@ -24265,6 +24289,24 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title1",
       "articulo-tercero-modificacion-de-la-ley-24-1988-de-28-de-jul",
       "Artículo tercero. Modificación de la Ley 24/1988, de 28"
+    ],
+    [
+      "BOE-A-2011-17176",
+      "title1",
+      "art-5",
+      "Artículo 5. Distribución de vocales."
+    ],
+    [
+      "BOE-A-2011-15937",
+      "title1",
+      "articulo-cuarto-modificacion-de-la-ley-1-2000-de-7-de-enero-",
+      "Artículo cuarto. Modificación de la Ley 1/2000, de 7 de"
+    ],
+    [
+      "BOE-A-2011-15938",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
+      "Artículo único. Modificación de la Ley 22/2003, de 9 de"
     ]
   ],
   "venian": [
@@ -24471,6 +24513,18 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title1",
       "art-4",
       "Artículo 4. Supresión de la Gerencia del Sector de la C"
+    ],
+    [
+      "BOE-A-2011-18132",
+      "title1",
+      "art-2",
+      "Artículo 2. Medidas de seguridad social para las person"
+    ],
+    [
+      "BOE-A-2011-17173",
+      "title1",
+      "art-8",
+      "Artículo 8. Acreditación de la situación legal de cese "
     ]
   ],
   "versar": [
@@ -24755,6 +24809,18 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title4",
       "art-18",
       "Artículo 18. Extinción del contrato de trabajo."
+    ],
+    [
+      "BOE-A-2011-15937",
+      "title1",
+      "articulo-tercero-modificacion-de-la-ley-29-1998-de-13-de-jul",
+      "Artículo tercero. Modificación de la Ley 29/1998, de 13"
+    ],
+    [
+      "BOE-A-2011-14118",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
     ]
   ],
   "vendra": [
@@ -28827,6 +28893,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title1",
       "articulo-tercero-modificacion-de-la-ley-24-1988-de-28-de-jul",
       "Artículo tercero. Modificación de la Ley 24/1988, de 28"
+    ],
+    [
+      "BOE-A-2011-15937",
+      "title1",
+      "articulo-cuarto-modificacion-de-la-ley-1-2000-de-7-de-enero-",
+      "Artículo cuarto. Modificación de la Ley 1/2000, de 7 de"
     ]
   ],
   "verificara": [
@@ -30957,6 +31029,18 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title7",
       "art-17",
       "Artículo 17. Disposiciones comunes."
+    ],
+    [
+      "BOE-A-2011-15937",
+      "title1",
+      "articulo-cuarto-modificacion-de-la-ley-1-2000-de-7-de-enero-",
+      "Artículo cuarto. Modificación de la Ley 1/2000, de 7 de"
+    ],
+    [
+      "BOE-A-2011-15938",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
+      "Artículo único. Modificación de la Ley 22/2003, de 9 de"
     ]
   ],
   "veintiuno": [
@@ -31817,6 +31901,18 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title1",
       "articulo-tercero-modificacion-de-la-ley-24-1988-de-28-de-jul",
       "Artículo tercero. Modificación de la Ley 24/1988, de 28"
+    ],
+    [
+      "BOE-A-2011-15937",
+      "title1",
+      "articulo-cuarto-modificacion-de-la-ley-1-2000-de-7-de-enero-",
+      "Artículo cuarto. Modificación de la Ley 1/2000, de 7 de"
+    ],
+    [
+      "BOE-A-2011-15938",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
+      "Artículo único. Modificación de la Ley 22/2003, de 9 de"
     ]
   ],
   "vencido": [
@@ -32653,6 +32749,18 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2011-15938",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
+      "Artículo único. Modificación de la Ley 22/2003, de 9 de"
+    ],
+    [
+      "BOE-A-2011-14021",
+      "title2",
+      "art-9",
+      "Artículo 9. Modificaciones relativas al Impuesto sobre "
     ]
   ],
   "vehiculo": [
@@ -34717,6 +34825,18 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title1",
       "articulo-tercero-modificacion-de-la-ley-24-1988-de-28-de-jul",
       "Artículo tercero. Modificación de la Ley 24/1988, de 28"
+    ],
+    [
+      "BOE-A-2011-15937",
+      "title1",
+      "articulo-cuarto-modificacion-de-la-ley-1-2000-de-7-de-enero-",
+      "Artículo cuarto. Modificación de la Ley 1/2000, de 7 de"
+    ],
+    [
+      "BOE-A-2011-15938",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
+      "Artículo único. Modificación de la Ley 22/2003, de 9 de"
     ]
   ],
   "veintiseis": [
@@ -35577,6 +35697,24 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title1",
       "art-5",
       "Artículo 5. Distribución de vocales."
+    ],
+    [
+      "BOE-A-2011-17175",
+      "title1",
+      "art-5",
+      "Artículo 5. Distribución de vocales."
+    ],
+    [
+      "BOE-A-2011-15937",
+      "title1",
+      "articulo-cuarto-modificacion-de-la-ley-1-2000-de-7-de-enero-",
+      "Artículo cuarto. Modificación de la Ley 1/2000, de 7 de"
+    ],
+    [
+      "BOE-A-2011-15938",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
+      "Artículo único. Modificación de la Ley 22/2003, de 9 de"
     ]
   ],
   "ventilacion": [
@@ -37641,6 +37779,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title1",
       "articulo-quinto-modificacion-del-texto-refundido-de-la-ley-d",
       "Artículo quinto. Modificación del texto refundido de la"
+    ],
+    [
+      "BOE-A-2011-15624",
+      "title2",
+      "art-8",
+      "Artículo 8. Funciones."
     ]
   ],
   "version": [
@@ -39157,6 +39301,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title11",
       "art-49",
       "Artículo 49. Condicionamientos generales para los usos "
+    ],
+    [
+      "BOE-A-2011-15937",
+      "title1",
+      "articulo-cuarto-modificacion-de-la-ley-1-2000-de-7-de-enero-",
+      "Artículo cuarto. Modificación de la Ley 1/2000, de 7 de"
     ]
   ],
   "vegueria": [
@@ -40317,6 +40467,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title6",
       "art-25",
       "Artículo 25. Programa marco de calidad y seguridad."
+    ],
+    [
+      "BOE-A-2011-15567",
+      "title1",
+      "art-6",
+      "Artículo 6. Duración, compromisos y contraprestaciones "
     ]
   ],
   "vendedor": [
@@ -42683,6 +42839,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title1",
       "art-3",
       "Artículo 3. Obligaciones de suministro de información p"
+    ],
+    [
+      "BOE-A-2011-15938",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
+      "Artículo único. Modificación de la Ley 22/2003, de 9 de"
     ]
   ],
   "veran": [
@@ -44371,6 +44533,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title5",
       "art-22",
       "Artículo 22. Requisitos de formación en la distribución"
+    ],
+    [
+      "BOE-A-2011-15938",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
+      "Artículo único. Modificación de la Ley 22/2003, de 9 de"
     ]
   ],
   "ventajosa": [
@@ -44649,6 +44817,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title4",
       "art-19",
       "Artículo 19. Desarrollo de la subasta pública de los bi"
+    ],
+    [
+      "BOE-A-2011-16175",
+      "title1",
+      "art-9",
+      "Artículo 9. Contratación pública e incentivos."
     ]
   ],
   "venga": [
@@ -47635,6 +47809,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title3",
       "art-7",
       "Artículo 7. Modificación de la Ley 1/2000, de 7 de ener"
+    ],
+    [
+      "BOE-A-2011-15937",
+      "title1",
+      "articulo-cuarto-modificacion-de-la-ley-1-2000-de-7-de-enero-",
+      "Artículo cuarto. Modificación de la Ley 1/2000, de 7 de"
     ]
   ],
   "verifique": [
@@ -48787,6 +48967,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title3",
       "art-14",
       "Artículo 14. Retribución de almacenamientos subterráneo"
+    ],
+    [
+      "BOE-A-2011-15723",
+      "title5",
+      "art-31",
+      "Artículo 31. Medidas generales de protección física en "
     ]
   ],
   "venia": [
@@ -49999,6 +50185,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title3",
       "art-33",
       "Artículo 33. Modificación de la Ley 3/2004, de 29 de di"
+    ],
+    [
+      "BOE-A-2011-15937",
+      "title1",
+      "articulo-cuarto-modificacion-de-la-ley-1-2000-de-7-de-enero-",
+      "Artículo cuarto. Modificación de la Ley 1/2000, de 7 de"
     ]
   ],
   "ventajosas": [
@@ -50097,6 +50289,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title7",
       "art-53",
       "Artículo 53."
+    ],
+    [
+      "BOE-A-2011-18321",
+      "title4",
+      "art-11",
+      "Artículo 11. Prestación de servicios sanitarios y recup"
     ]
   ],
   "verbal": [
@@ -51571,6 +51769,24 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title4",
       "art-35",
       "Artículo 35. Disolución y liquidación de los fondos de "
+    ],
+    [
+      "BOE-A-2011-16173",
+      "title2",
+      "art-8",
+      "Artículo 8. Garantía de depósitos."
+    ],
+    [
+      "BOE-A-2011-15937",
+      "title1",
+      "articulo-cuarto-modificacion-de-la-ley-1-2000-de-7-de-enero-",
+      "Artículo cuarto. Modificación de la Ley 1/2000, de 7 de"
+    ],
+    [
+      "BOE-A-2011-15938",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
+      "Artículo único. Modificación de la Ley 22/2003, de 9 de"
     ]
   ],
   "vencidas": [
@@ -52041,6 +52257,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2011-15937",
+      "title1",
+      "articulo-cuarto-modificacion-de-la-ley-1-2000-de-7-de-enero-",
+      "Artículo cuarto. Modificación de la Ley 1/2000, de 7 de"
     ]
   ],
   "venzan": [
@@ -52163,6 +52385,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title2",
       "art-14",
       "Artículo 14. Restablecimiento de la proporción."
+    ],
+    [
+      "BOE-A-2011-15937",
+      "title1",
+      "articulo-cuarto-modificacion-de-la-ley-1-2000-de-7-de-enero-",
+      "Artículo cuarto. Modificación de la Ley 1/2000, de 7 de"
     ]
   ],
   "venderlos": [
@@ -53623,6 +53851,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2011-16175",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "vendidos": [
@@ -54111,6 +54345,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title5",
       "art-93",
       "Artículo 93. Régimen de los fondos de inversión inmobil"
+    ],
+    [
+      "BOE-A-2011-15938",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
+      "Artículo único. Modificación de la Ley 22/2003, de 9 de"
     ]
   ],
   "veterinario": [
@@ -57749,6 +57989,18 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title1",
       "articulo-tercero-modificacion-de-la-ley-24-1988-de-28-de-jul",
       "Artículo tercero. Modificación de la Ley 24/1988, de 28"
+    ],
+    [
+      "BOE-A-2011-15937",
+      "title1",
+      "articulo-cuarto-modificacion-de-la-ley-1-2000-de-7-de-enero-",
+      "Artículo cuarto. Modificación de la Ley 1/2000, de 7 de"
+    ],
+    [
+      "BOE-A-2011-15938",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
+      "Artículo único. Modificación de la Ley 22/2003, de 9 de"
     ]
   ],
   "veintiocho": [
@@ -58507,6 +58759,24 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title1",
       "art-5",
       "Artículo 5. Distribución de vocales."
+    ],
+    [
+      "BOE-A-2011-15937",
+      "title1",
+      "articulo-cuarto-modificacion-de-la-ley-1-2000-de-7-de-enero-",
+      "Artículo cuarto. Modificación de la Ley 1/2000, de 7 de"
+    ],
+    [
+      "BOE-A-2011-15938",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
+      "Artículo único. Modificación de la Ley 22/2003, de 9 de"
+    ],
+    [
+      "BOE-A-2011-14557",
+      "title2",
+      "art-3",
+      "Artículo 3. Miembros del Consejo."
     ]
   ],
   "verosimilitud": [
@@ -61307,6 +61577,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title2",
       "art-32",
       "Artículo 32. Régimen de las tarifas aeroportuarias."
+    ],
+    [
+      "BOE-A-2011-15567",
+      "title1",
+      "art-3",
+      "Artículo 3. Finalidades del contrato territorial."
     ]
   ],
   "velando": [
@@ -62629,6 +62905,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title3",
       "art-19",
       "Artículo 19. Suspensión y revocación de la autorización"
+    ],
+    [
+      "BOE-A-2011-14021",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley 29/2006, de 26 de ju"
     ]
   ],
   "vendida": [
@@ -63003,6 +63285,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title1",
       "articulo-unico-modificacion-del-reglamento-de-los-impuestos-",
       "Artículo único. Modificación del Reglamento de los Impu"
+    ],
+    [
+      "BOE-A-2011-17891",
+      "title1",
+      "art-4",
+      "Artículo 4. Condiciones generales para la lectura, fact"
     ]
   ],
   "venderse": [
@@ -65277,6 +65565,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title1",
       "art-12",
       "Artículo 12. Derecho de desistimiento."
+    ],
+    [
+      "BOE-A-2011-17891",
+      "title1",
+      "art-3",
+      "Artículo 3. Condiciones generales de aplicación del pea"
     ]
   ],
   "velen": [
@@ -65395,6 +65689,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title3",
       "art-35",
       "Artículo 35. Descripción registral de las fincas que in"
+    ],
+    [
+      "BOE-A-2011-17891",
+      "title1",
+      "art-4",
+      "Artículo 4. Condiciones generales para la lectura, fact"
     ]
   ],
   "vende": [
@@ -68757,6 +69057,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-16-1987-de-30-de-jul",
       "Artículo primero. Modificación de la Ley 16/1987, de 30"
+    ],
+    [
+      "BOE-A-2011-14021",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley 29/2006, de 26 de ju"
     ]
   ],
   "venteada": [
@@ -69079,6 +69385,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title4",
       "art-28",
       "Artículo 28. Daños en vehículos."
+    ],
+    [
+      "BOE-A-2011-15938",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
+      "Artículo único. Modificación de la Ley 22/2003, de 9 de"
     ]
   ],
   "ventilara": [
@@ -69905,6 +70217,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title4",
       "art-34",
       "Artículo 34."
+    ],
+    [
+      "BOE-A-2011-15723",
+      "title5",
+      "art-33",
+      "Artículo 33. Control y contabilidad de los materiales n"
     ]
   ],
   "venciendo": [
@@ -73069,6 +73387,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2011-15723",
+      "title1",
+      "art-10",
+      "Artículo 10. Notificación a las Autoridades competentes"
     ]
   ],
   "vegas": [
@@ -73299,6 +73623,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title1",
       "art-1",
       "Artículo 1. Modificación de la deducción por inversión "
+    ],
+    [
+      "BOE-A-2011-18321",
+      "title4",
+      "art-13",
+      "Artículo 13. Condiciones económicas de los conciertos."
     ]
   ],
   "veinteavos": [
@@ -73319,6 +73649,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title4",
       "art-26",
       "Artículo 26. Modificaciones relativas al Impuesto sobre"
+    ],
+    [
+      "BOE-A-2011-14021",
+      "title2",
+      "art-9",
+      "Artículo 9. Modificaciones relativas al Impuesto sobre "
     ]
   ],
   "verificarla": [
@@ -74513,6 +74849,14 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title9",
       "art-136",
       "Artículo 136. Acción de responsabilidad."
+    ]
+  ],
+  "vertiendo": [
+    [
+      "BOE-A-2011-17891",
+      "title1",
+      "art-3",
+      "Artículo 3. Condiciones generales de aplicación del pea"
     ]
   ]
 };

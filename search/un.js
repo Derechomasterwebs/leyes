@@ -2189,6 +2189,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title4",
       "art-16",
       "Artículo 16. Requisitos de garantía."
+    ],
+    [
+      "BOE-A-2011-15937",
+      "title1",
+      "articulo-cuarto-modificacion-de-la-ley-1-2000-de-7-de-enero-",
+      "Artículo cuarto. Modificación de la Ley 1/2000, de 7 de"
     ]
   ],
   "uniformes": [
@@ -2563,6 +2569,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title7",
       "art-97",
       "Artículo 97. Organización, edición y distribución."
+    ],
+    [
+      "BOE-A-2011-18541",
+      "title2",
+      "art-5",
+      "Artículo 5. El Consejo de Cooperación Archivística."
     ]
   ],
   "unicamente": [
@@ -18155,6 +18167,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title1",
       "art-10",
       "Artículo 10. Secretaría General de Sanidad y Consumo."
+    ],
+    [
+      "BOE-A-2011-15938",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
+      "Artículo único. Modificación de la Ley 22/2003, de 9 de"
     ]
   ],
   "universalidad": [
@@ -18651,6 +18669,18 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title3",
       "art-15",
       "Artículo 15. Asistencia psicológica y financiera."
+    ],
+    [
+      "BOE-A-2011-15937",
+      "title1",
+      "articulo-tercero-modificacion-de-la-ley-29-1998-de-13-de-jul",
+      "Artículo tercero. Modificación de la Ley 29/1998, de 13"
+    ],
+    [
+      "BOE-A-2011-15620",
+      "title1",
+      "art-3",
+      "Artículo 3. Unificación de Colegios y Consejos Autonómi"
     ]
   ],
   "unitario": [
@@ -21283,6 +21313,18 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title5",
       "art-20",
       "Artículo 20. Documentación."
+    ],
+    [
+      "BOE-A-2011-15938",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
+      "Artículo único. Modificación de la Ley 22/2003, de 9 de"
+    ],
+    [
+      "BOE-A-2011-15625",
+      "title3",
+      "art-12",
+      "Artículo 12. Medidas de fomento y ayudas públicas."
     ]
   ],
   "unida": [
@@ -21669,6 +21711,18 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title2",
       "art-56",
       "Artículo 56. Modificación del Texto Refundido de la Ley"
+    ],
+    [
+      "BOE-A-2011-17892",
+      "title2",
+      "art-7",
+      "Artículo 7. Forma de la Apostilla."
+    ],
+    [
+      "BOE-A-2011-15625",
+      "title1",
+      "art-2",
+      "Artículo 2. Naturaleza."
     ]
   ],
   "unido": [
@@ -22169,6 +22223,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title4",
       "art-46",
       "Artículo 46. Reconocimiento de los complementos para mí"
+    ],
+    [
+      "BOE-A-2011-15938",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
+      "Artículo único. Modificación de la Ley 22/2003, de 9 de"
     ]
   ],
   "unipersonales": [
@@ -24619,6 +24679,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title6",
       "art-69",
       "Artículo 69. Limitación de la exención en los contratos"
+    ],
+    [
+      "BOE-A-2011-17629",
+      "title5",
+      "art-22",
+      "Artículo 22. Valoración en situación de suelo urbanizad"
     ]
   ],
   "unir": [
@@ -25313,6 +25379,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title1",
       "art-2",
       "Artículo 2. Procesos de integración."
+    ],
+    [
+      "BOE-A-2011-17891",
+      "title1",
+      "art-4",
+      "Artículo 4. Condiciones generales para la lectura, fact"
     ]
   ],
   "unit": [
@@ -26279,6 +26351,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title2",
       "art-3",
       "Artículo 3. Modificación de la Ley 32/2003, de 3 de nov"
+    ],
+    [
+      "BOE-A-2011-15938",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
+      "Artículo único. Modificación de la Ley 22/2003, de 9 de"
     ]
   ],
   "uniran": [
@@ -26464,6 +26542,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
     ],
     [
       "BOE-A-2015-5744",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
+      "Artículo único. Modificación de la Ley 22/2003, de 9 de"
+    ],
+    [
+      "BOE-A-2011-15938",
       "title1",
       "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
       "Artículo único. Modificación de la Ley 22/2003, de 9 de"
@@ -28057,6 +28141,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title8",
       "art-120",
       "Artículo 120. Bases y tipos de cotización a la Segurida"
+    ],
+    [
+      "BOE-A-2011-17892",
+      "title2",
+      "art-8",
+      "Artículo 8. Registro Electrónico."
     ]
   ],
   "unificar": [
@@ -29137,6 +29227,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title7",
       "art-107",
       "Artículo 107. Otras compensaciones y subvenciones a las"
+    ],
+    [
+      "BOE-A-2011-17629",
+      "title3",
+      "art-6",
+      "Artículo 6. Ámbito de las valoraciones y criterios gene"
     ]
   ],
   "unificadas": [
@@ -31089,6 +31185,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title4",
       "art-192",
       "Artículo 192. Contenido del Registro y código de identi"
+    ],
+    [
+      "BOE-A-2011-18541",
+      "title3",
+      "art-20",
+      "Artículo 20. Condiciones para la recuperación y conserv"
     ]
   ],
   "une0080": [

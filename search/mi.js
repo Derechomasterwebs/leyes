@@ -12469,6 +12469,24 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "art-1",
       "Artículo 1. Modificaciones relativas al Impuesto sobre "
+    ],
+    [
+      "BOE-A-2011-17170",
+      "title1",
+      "art-2",
+      "Artículo 2. Ayudas al comercio de Lorca."
+    ],
+    [
+      "BOE-A-2011-17170",
+      "title1",
+      "art-3",
+      "Artículo 3. Programa específico para la dinamización in"
+    ],
+    [
+      "BOE-A-2011-17170",
+      "title1",
+      "art-4",
+      "Artículo 4. Subvención extraordinaria para infraestruct"
     ]
   ],
   "mientras": [
@@ -23259,6 +23277,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title4",
       "art-4",
       "Artículo 4. Modificación de la Ley 29/2006, de 26 de ju"
+    ],
+    [
+      "BOE-A-2011-17629",
+      "title4",
+      "art-10",
+      "Articulo 10. Clases de explotaciones rurales."
     ]
   ],
   "minas": [
@@ -24843,6 +24867,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-22-1988-de-28-de-jul",
       "Artículo primero. Modificación de la Ley 22/1988, de 28"
+    ],
+    [
+      "BOE-A-2011-17629",
+      "title4",
+      "art-10",
+      "Articulo 10. Clases de explotaciones rurales."
     ]
   ],
   "mixtos": [
@@ -30023,6 +30053,24 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-16-2002-de-1-de-juli",
       "Artículo primero. Modificación de la Ley 16/2002, de 1 "
+    ],
+    [
+      "BOE-A-2011-17629",
+      "title4",
+      "art-10",
+      "Articulo 10. Clases de explotaciones rurales."
+    ],
+    [
+      "BOE-A-2011-15723",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2011-15723",
+      "title2",
+      "art-17",
+      "Artículo 17. Otras obligaciones."
     ]
   ],
   "minoraciones": [
@@ -32339,6 +32387,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "art-2",
       "Artículo 2. Modificación de la Ley 34/1998, de 7 de oct"
+    ],
+    [
+      "BOE-A-2011-16175",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "milesima": [
@@ -33881,6 +33935,24 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "art-5",
       "Artículo 5. Criterios de integración de los espacios pr"
+    ],
+    [
+      "BOE-A-2011-18541",
+      "title3",
+      "art-11",
+      "Artículo 11. Archivo intermedio."
+    ],
+    [
+      "BOE-A-2011-18541",
+      "title3",
+      "art-12",
+      "Artículo 12. Archivos históricos."
+    ],
+    [
+      "BOE-A-2011-18541",
+      "title3",
+      "art-20",
+      "Artículo 20. Condiciones para la recuperación y conserv"
     ]
   ],
   "minoria": [
@@ -35341,6 +35413,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "art-6",
       "Artículo 6. Designación de los vocales."
+    ],
+    [
+      "BOE-A-2011-17178",
+      "title1",
+      "art-6",
+      "Artículo 6. Designación de los vocales."
     ]
   ],
   "microempresas": [
@@ -36489,6 +36567,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title9",
       "art-136",
       "Artículo 136. Acción de responsabilidad."
+    ],
+    [
+      "BOE-A-2011-15723",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "minimamente": [
@@ -41647,6 +41731,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title3",
       "art-6",
       "Artículo 6. Titulares."
+    ],
+    [
+      "BOE-A-2011-15625",
+      "title3",
+      "art-11",
+      "Artículo 11. Régimen de las ayudas agrarias."
     ]
   ],
   "milimetro": [
@@ -42105,6 +42195,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title3",
       "art-16",
       "Artículo 16. Cuantificación de las ayudas."
+    ],
+    [
+      "BOE-A-2011-17629",
+      "title4",
+      "art-10",
+      "Articulo 10. Clases de explotaciones rurales."
     ]
   ],
   "mino": [
@@ -42347,6 +42443,18 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "art-2",
       "Artículo 2. Aprobación de la revisión y actualización d"
+    ],
+    [
+      "BOE-A-2011-17176",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2011-17176",
+      "title1",
+      "art-4",
+      "Artículo 4. Composición del Pleno."
     ]
   ],
   "minusvaloren": [
@@ -43247,6 +43355,30 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "art-11",
       "Artículo 11. Acumulación y compatibilidad de las ayudas"
+    ],
+    [
+      "BOE-A-2011-14783",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2011-14783",
+      "title1",
+      "art-3",
+      "Artículo 3. Obligaciones de la autoridad competente."
+    ],
+    [
+      "BOE-A-2011-14783",
+      "title1",
+      "art-4",
+      "Artículo 4. Registro español de «ayudas de minimis» en "
+    ],
+    [
+      "BOE-A-2011-14783",
+      "title1",
+      "art-5",
+      "Artículo 5. Obligaciones de los solicitantes de ayudas."
     ]
   ],
   "mibgas": [
@@ -46211,6 +46343,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2011-15723",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "minutara": [
@@ -46583,6 +46721,28 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ]
+  ],
+  "microentidades": [
+    [
+      "BOE-A-2011-18458",
+      "title1",
+      "art-5",
+      "Artículo 5. Aplicación del Plan General de Contabilidad"
+    ],
+    [
+      "BOE-A-2011-18458",
+      "title1",
+      "art-8",
+      "Artículo 8. Criterios específicos aplicables por microe"
+    ]
+  ],
+  "microentidad": [
+    [
+      "BOE-A-2011-18458",
+      "title1",
+      "art-8",
+      "Artículo 8. Criterios específicos aplicables por microe"
     ]
   ]
 };

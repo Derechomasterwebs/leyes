@@ -19119,6 +19119,18 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title6",
       "art-36",
       "Artículo 36. Renta básica de emancipación."
+    ],
+    [
+      "BOE-A-2011-16173",
+      "title2",
+      "art-8",
+      "Artículo 8. Garantía de depósitos."
+    ],
+    [
+      "BOE-A-2011-15937",
+      "title1",
+      "articulo-cuarto-modificacion-de-la-ley-1-2000-de-7-de-enero-",
+      "Artículo cuarto. Modificación de la Ley 1/2000, de 7 de"
     ]
   ],
   "habilitante": [
@@ -22873,6 +22885,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title4",
       "art-117",
       "Artículo 117. Modificación de la Ley 56/2003, de 16 de "
+    ],
+    [
+      "BOE-A-2011-17975",
+      "title2",
+      "art-4",
+      "Artículo 4. Ingreso al trabajo."
     ]
   ],
   "haciendose": [
@@ -26881,6 +26899,18 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title2",
       "art-3",
       "Artículo 3. Modificación de la Ley 32/2003, de 3 de nov"
+    ],
+    [
+      "BOE-A-2011-17629",
+      "title4",
+      "art-8",
+      "Artículo 8. Renta real y renta potencial."
+    ],
+    [
+      "BOE-A-2011-17173",
+      "title1",
+      "art-6",
+      "Artículo 6. Acreditación de la situación legal de cese "
     ]
   ],
   "habilitar": [
@@ -29037,6 +29067,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title6",
       "art-66",
       "Artículo 66. Denegación de colegiación."
+    ],
+    [
+      "BOE-A-2011-15938",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
+      "Artículo único. Modificación de la Ley 22/2003, de 9 de"
     ]
   ],
   "habilidades": [
@@ -31187,6 +31223,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-21-2013-de-9-de-diciem",
       "Artículo único. Modificación de la Ley 21/2013, de 9 de"
+    ],
+    [
+      "BOE-A-2011-15938",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
+      "Artículo único. Modificación de la Ley 22/2003, de 9 de"
     ]
   ],
   "haberla": [
@@ -32957,6 +32999,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title1",
       "art-13",
       "Artículo 13. Dirección General de Ordenación Profesiona"
+    ],
+    [
+      "BOE-A-2011-15938",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
+      "Artículo único. Modificación de la Ley 22/2003, de 9 de"
     ]
   ],
   "hacersele": [
@@ -44161,6 +44209,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title3",
       "art-9",
       "Artículo 9. Instituto para la Diversificación y Ahorro "
+    ],
+    [
+      "BOE-A-2011-17173",
+      "title1",
+      "art-4",
+      "Artículo 4. Acreditación de la situación legal de cese "
     ]
   ],
   "habido": [
@@ -46971,6 +47025,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title4",
       "art-15",
       "Artículo 15. Convalidaciones y exenciones."
+    ],
+    [
+      "BOE-A-2011-17170",
+      "title1",
+      "art-11",
+      "Artículo 11. Medidas laborales y de Seguridad Social pa"
     ]
   ],
   "hallan": [
@@ -50387,6 +50447,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title1",
       "art-4",
       "Artículo 4. Inscripción en el Registro Nacional de Infr"
+    ],
+    [
+      "BOE-A-2011-17173",
+      "title4",
+      "art-24",
+      "Artículo 24. Libramientos a las Comunidades Autónomas."
     ]
   ],
   "habilitaba": [
@@ -50979,6 +51045,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-58-2003-de-17-de-dicie",
       "Artículo único. Modificación de la Ley 58/2003, de 17 d"
+    ],
+    [
+      "BOE-A-2011-16173",
+      "title1",
+      "art-3",
+      "Artículo 3. Naturaleza y régimen jurídico."
     ]
   ],
   "habilitarlos": [
@@ -52043,6 +52115,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title1",
       "art-2",
       "Artículo 2. Modificación del Reglamento General sobre i"
+    ],
+    [
+      "BOE-A-2011-17975",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
     ]
   ],
   "habiten": [
@@ -52753,6 +52831,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title4",
       "art-52",
       "Artículo 52. Elementos de evaluación de riesgos de las "
+    ],
+    [
+      "BOE-A-2011-15038",
+      "title1",
+      "art-5",
+      "Artículo 5. Responsabilidad en el ingreso de las cotiza"
     ]
   ],
   "haberlas": [
@@ -54391,6 +54475,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title4",
       "art-19",
       "Artículo 19. Acceso a la formación."
+    ],
+    [
+      "BOE-A-2011-15938",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
+      "Artículo único. Modificación de la Ley 22/2003, de 9 de"
     ]
   ],
   "habitada": [
@@ -54681,6 +54771,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title7",
       "art-92",
       "Artículo 92. Impago de cuotas."
+    ],
+    [
+      "BOE-A-2011-15938",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
+      "Artículo único. Modificación de la Ley 22/2003, de 9 de"
     ]
   ],
   "habilitarla": [

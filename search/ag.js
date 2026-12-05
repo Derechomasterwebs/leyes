@@ -10063,6 +10063,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title4",
       "art-18",
       "Artículo 18. Niveles de capacitación."
+    ],
+    [
+      "BOE-A-2011-17629",
+      "title4",
+      "art-10",
+      "Articulo 10. Clases de explotaciones rurales."
     ]
   ],
   "agregados": [
@@ -11045,6 +11051,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title2",
       "art-7",
       "Artículo 7. Entorno profesional."
+    ],
+    [
+      "BOE-A-2011-18132",
+      "title1",
+      "art-2",
+      "Artículo 2. Medidas de seguridad social para las person"
     ]
   ],
   "agrario": [
@@ -15729,6 +15741,18 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title4",
       "art-17",
       "Artículo 17. Suspensión temporal de la aplicación del a"
+    ],
+    [
+      "BOE-A-2011-14910",
+      "title1",
+      "art-3",
+      "Artículo 3. Modificación del Real Decreto Legislativo 1"
+    ],
+    [
+      "BOE-A-2011-14220",
+      "title3",
+      "art-6",
+      "Artículo 6. Prórroga del programa de recualificación pr"
     ]
   ],
   "agrupaciones": [
@@ -18425,6 +18449,24 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title3",
       "art-16",
       "Artículo 16. Reposición del derecho a la prestación por"
+    ],
+    [
+      "BOE-A-2011-18541",
+      "title3",
+      "art-9",
+      "Artículo 9. Archivos de oficina o de gestión."
+    ],
+    [
+      "BOE-A-2011-17629",
+      "title4",
+      "art-14",
+      "Artículo 14. Capitalización de la renta real o potencia"
+    ],
+    [
+      "BOE-A-2011-14220",
+      "title3",
+      "art-6",
+      "Artículo 6. Prórroga del programa de recualificación pr"
     ]
   ],
   "agota": [
@@ -19323,6 +19365,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title4",
       "art-4",
       "Artículo 4. Modificación de la Ley 29/2006, de 26 de ju"
+    ],
+    [
+      "BOE-A-2011-14021",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley 29/2006, de 26 de ju"
     ]
   ],
   "agregada": [
@@ -23865,6 +23913,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "art-9",
       "Artículo 9. Beneficios derivados del reconocimiento."
+    ],
+    [
+      "BOE-A-2011-17629",
+      "title4",
+      "art-17",
+      "Artículo 17. Factor de corrección por localización."
     ]
   ],
   "agraria": [
@@ -26829,6 +26883,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title5",
       "art-91",
       "Artículo 91. Contenido del proyecto."
+    ],
+    [
+      "BOE-A-2011-15723",
+      "title5",
+      "art-30",
+      "Artículo 30. Medidas generales de protección física de "
     ]
   ],
   "agrupado": [
@@ -28813,6 +28873,18 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title5",
       "art-22",
       "Artículo 22. De la evitación del proceso"
+    ],
+    [
+      "BOE-A-2011-17629",
+      "title4",
+      "art-14",
+      "Artículo 14. Capitalización de la renta real o potencia"
+    ],
+    [
+      "BOE-A-2011-17173",
+      "title2",
+      "art-15",
+      "Artículo 15. Suspensión y reanudación del derecho a la "
     ]
   ],
   "agrarios": [
@@ -30423,6 +30495,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title9",
       "art-437",
       "Artículo 437. Liquidación del siniestro y pago de la in"
+    ],
+    [
+      "BOE-A-2011-15938",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
+      "Artículo único. Modificación de la Ley 22/2003, de 9 de"
     ]
   ],
   "agotar": [
@@ -31491,6 +31569,18 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title9",
       "art-41",
       "Artículo 41. Residuos y envases de productos fitosanita"
+    ],
+    [
+      "BOE-A-2011-15625",
+      "title3",
+      "art-12",
+      "Artículo 12. Medidas de fomento y ayudas públicas."
+    ],
+    [
+      "BOE-A-2011-15567",
+      "title1",
+      "art-7",
+      "Artículo 7. Prioridades entre beneficiarios para la sus"
     ]
   ],
   "agroturismo": [
@@ -33913,6 +34003,24 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "articulo-primero-modificacion-del-texto-refundido-de-la-ley-",
       "Artículo primero. Modificación del texto refundido de l"
+    ],
+    [
+      "BOE-A-2011-17629",
+      "title4",
+      "art-10",
+      "Articulo 10. Clases de explotaciones rurales."
+    ],
+    [
+      "BOE-A-2011-17629",
+      "title4",
+      "art-12",
+      "Artículo 12. Tipos de capitalización."
+    ],
+    [
+      "BOE-A-2011-17629",
+      "title4",
+      "art-13",
+      "Artículo 13. Capitalización de la renta real o potencia"
     ]
   ],
   "agotando": [
@@ -36915,6 +37023,14 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title2",
       "art-6",
       "Artículo 6. Relación de cualificaciones y unidades de c"
+    ]
+  ],
+  "agroenergeticas": [
+    [
+      "BOE-A-2011-17629",
+      "title4",
+      "art-10",
+      "Articulo 10. Clases de explotaciones rurales."
     ]
   ]
 };

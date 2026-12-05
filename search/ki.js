@@ -969,6 +969,12 @@ window.BOE_SEARCH_SHARDS["ki"] = {
       "title1",
       "articulo-unico-modificacion-del-reglamento-de-los-impuestos-",
       "Artículo único. Modificación del Reglamento de los Impu"
+    ],
+    [
+      "BOE-A-2011-15723",
+      "title2",
+      "art-17",
+      "Artículo 17. Otras obligaciones."
     ]
   ],
   "kilovatio": [
@@ -2605,6 +2611,12 @@ window.BOE_SEARCH_SHARDS["ki"] = {
       "title3",
       "art-74",
       "Artículo 74."
+    ],
+    [
+      "BOE-A-2011-17629",
+      "title4",
+      "art-17",
+      "Artículo 17. Factor de corrección por localización."
     ]
   ],
   "kilometricas": [

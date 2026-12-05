@@ -1585,6 +1585,12 @@ window.BOE_SEARCH_SHARDS["gi"] = {
       "title3",
       "art-9",
       "Artículo 9. Formas de admisión a las enseñanzas univers"
+    ],
+    [
+      "BOE-A-2011-14222",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-1-2000-de-7-de-enero-d",
+      "Artículo único. Modificación de la Ley 1/2000, de 7 de "
     ]
   ],
   "ginecologicas": [

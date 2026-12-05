@@ -20551,6 +20551,24 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title1",
       "art-12",
       "Artículo 12. Convocatorias y sesiones."
+    ],
+    [
+      "BOE-A-2011-14557",
+      "title3",
+      "art-10",
+      "Artículo 10. Pleno y Comisión Permanente."
+    ],
+    [
+      "BOE-A-2011-14557",
+      "title3",
+      "art-11",
+      "Artículo 11. El Pleno."
+    ],
+    [
+      "BOE-A-2011-14557",
+      "title3",
+      "art-12",
+      "Artículo 12. La Comisión Permanente."
     ]
   ],
   "directivos": [
@@ -37201,6 +37219,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title2",
       "art-8",
       "Artículo 8. Prospectiva del título en el sector o secto"
+    ],
+    [
+      "BOE-A-2011-14190",
+      "title1",
+      "art-4",
+      "Artículo 4. Criterios marco para garantizar tiempos máx"
     ]
   ],
   "dictadas": [
@@ -41339,6 +41363,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title7",
       "art-105",
       "Artículo 105. Subvenciones a las Entidades locales por "
+    ],
+    [
+      "BOE-A-2011-18541",
+      "title3",
+      "art-14",
+      "Artículo 14. Ciclo vital de los documentos."
     ]
   ],
   "diferente": [
@@ -50873,6 +50903,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title4",
       "art-114",
       "Artículo 114. Modificación de la Ley 56/2003, de 16 de "
+    ],
+    [
+      "BOE-A-2011-17170",
+      "title1",
+      "art-3",
+      "Artículo 3. Programa específico para la dinamización in"
     ]
   ],
   "discapacidad": [
@@ -67907,6 +67943,18 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title3",
       "art-32",
       "Artículo 32. Disponibilidad de la información."
+    ],
+    [
+      "BOE-A-2011-18541",
+      "title4",
+      "art-28",
+      "Artículo 28. Solicitud de consulta de documentos de acc"
+    ],
+    [
+      "BOE-A-2011-17560",
+      "title4",
+      "art-11",
+      "Artículo 11. Reutilización de los documentos que conten"
     ]
   ],
   "dictada": [
@@ -76397,6 +76445,18 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title10",
       "art-50",
       "Artículo 50. Del ejercicio profesional bajo forma socie"
+    ],
+    [
+      "BOE-A-2011-18541",
+      "title2",
+      "art-3",
+      "Artículo 3. El Sistema Español de Archivos."
+    ],
+    [
+      "BOE-A-2011-13317",
+      "title1",
+      "art-6",
+      "Artículo 6. Nivel de Grado."
     ]
   ],
   "digitales": [
@@ -77935,6 +77995,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title3",
       "art-22",
       "Artículo 22. Alta y baja en el Registro de Mediadores e"
+    ],
+    [
+      "BOE-A-2011-15938",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
+      "Artículo único. Modificación de la Ley 22/2003, de 9 de"
     ]
   ],
   "diferenciar": [
@@ -78659,6 +78725,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title1",
       "art-2",
       "Artículo 2. Modificación de la Ley 34/1998, de 7 de oct"
+    ],
+    [
+      "BOE-A-2011-15567",
+      "title1",
+      "art-9",
+      "Artículo 9. Informe anual nacional del estado de aplica"
     ]
   ],
   "diploma": [
@@ -79333,6 +79405,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title5",
       "art-9",
       "Artículo 9. Modificación de la Ley 16/2003, de 28 de ma"
+    ],
+    [
+      "BOE-A-2011-13317",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "discrepancias": [
@@ -81861,6 +81939,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title2",
       "art-23",
       "Artículo 23. Ámbitos objetivo y subjetivo."
+    ],
+    [
+      "BOE-A-2011-18541",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "dispensado": [
@@ -82097,6 +82181,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title1",
       "art-12",
       "Artículo 12. Dirección General de Cartera Básica de Ser"
+    ],
+    [
+      "BOE-A-2011-14021",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley 29/2006, de 26 de ju"
     ]
   ],
   "discriminadas": [
@@ -86213,6 +86303,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title4",
       "art-18",
       "Artículo 18. Extinción del contrato de trabajo."
+    ],
+    [
+      "BOE-A-2011-15038",
+      "title1",
+      "art-3",
+      "Artículo 3. Particularidades en el encuadramiento de lo"
     ]
   ],
   "diera": [
@@ -88291,6 +88387,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title8",
       "art-120",
       "Artículo 120. Bases y tipos de cotización a la Segurida"
+    ],
+    [
+      "BOE-A-2011-15038",
+      "title1",
+      "art-4",
+      "Artículo 4. Particularidades en la cotización de los tr"
     ]
   ],
   "diaria": [
@@ -94347,6 +94449,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title4",
       "art-4",
       "Artículo 4. Modificación de la Ley 29/2006, de 26 de ju"
+    ],
+    [
+      "BOE-A-2011-14021",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley 29/2006, de 26 de ju"
     ]
   ],
   "distribuir": [
@@ -95773,6 +95881,18 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title8",
       "art-120",
       "Artículo 120. Bases y tipos de cotización a la Segurida"
+    ],
+    [
+      "BOE-A-2011-17975",
+      "title3",
+      "art-9",
+      "Artículo 9. Tiempo de trabajo."
+    ],
+    [
+      "BOE-A-2011-15038",
+      "title1",
+      "art-4",
+      "Artículo 4. Particularidades en la cotización de los tr"
     ]
   ],
   "diferencias": [
@@ -98543,6 +98663,24 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title3",
       "art-11",
       "Artículo 11. Beneficiarios."
+    ],
+    [
+      "BOE-A-2011-17173",
+      "title1",
+      "art-3",
+      "Artículo 3. Situación legal de cese de actividad. Regla"
+    ],
+    [
+      "BOE-A-2011-17173",
+      "title1",
+      "art-8",
+      "Artículo 8. Acreditación de la situación legal de cese "
+    ],
+    [
+      "BOE-A-2011-16173",
+      "title2",
+      "art-10",
+      "Artículo 10. Importes garantizados."
     ]
   ],
   "disfrutar": [
@@ -102669,6 +102807,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title3",
       "art-15",
       "Artículo 15. Medidas de apoyo a la suspensión de contra"
+    ],
+    [
+      "BOE-A-2011-17975",
+      "title3",
+      "art-7",
+      "Artículo 7. Derechos y deberes."
     ]
   ],
   "disenado": [
@@ -112693,6 +112837,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title1",
       "art-2",
       "Artículo 2. Modificación de la Ley 34/1998, de 7 de oct"
+    ],
+    [
+      "BOE-A-2011-15938",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
+      "Artículo único. Modificación de la Ley 22/2003, de 9 de"
     ]
   ],
   "discrepen": [
@@ -118667,6 +118817,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title3",
       "art-36",
       "Artículo 36. Procedimiento en el caso de instrumentos d"
+    ],
+    [
+      "BOE-A-2011-16175",
+      "title1",
+      "art-6",
+      "Artículo 6. Responsabilidades de los proveedores."
     ]
   ],
   "dirige": [
@@ -119739,6 +119895,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title3",
       "art-15",
       "Artículo 15. Competencias."
+    ],
+    [
+      "BOE-A-2011-18541",
+      "title3",
+      "art-19",
+      "Artículo 19. Difusión de los documentos de archivo y de"
     ]
   ],
   "directorios": [
@@ -123399,6 +123561,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title2",
       "articulo-cincuenta-y-uno",
       "Artículo cincuenta y uno."
+    ],
+    [
+      "BOE-A-2011-14118",
+      "title7",
+      "art-19",
+      "Artículo 19. Procedimiento de emisión de informes en re"
     ]
   ],
   "diputacion": [
@@ -126225,6 +126393,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title7",
       "art-25",
       "Artículo 25. Criterios para la determinación de los pag"
+    ],
+    [
+      "BOE-A-2011-15723",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "digna": [
@@ -127077,6 +127251,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title5",
       "art-18",
       "Artículo 18. Comisiones."
+    ],
+    [
+      "BOE-A-2011-14223",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "dictaminar": [
@@ -129407,6 +129587,18 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title6",
       "art-26",
       "Artículo 26. Actuaciones subvencionables."
+    ],
+    [
+      "BOE-A-2011-14985",
+      "title1",
+      "art-1",
+      "Artículo 1. Aprobación del Plan de gestión del distrito"
+    ],
+    [
+      "BOE-A-2011-14985",
+      "title1",
+      "art-2",
+      "Artículo 2. Condiciones para la realización de las infr"
     ]
   ],
   "diplomas": [
@@ -133657,6 +133849,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title5",
       "art-128",
       "Artículo 128. Competencia para el otorgamiento de las a"
+    ],
+    [
+      "BOE-A-2011-17629",
+      "title5",
+      "art-22",
+      "Artículo 22. Valoración en situación de suelo urbanizad"
     ]
   ],
   "diarios": [
@@ -136693,6 +136891,18 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title5",
       "art-93",
       "Artículo 93. Resolución de libertad vigilada."
+    ],
+    [
+      "BOE-A-2011-17170",
+      "title1",
+      "art-5",
+      "Artículo 5. Ampliación del plazo de ingreso de cuotas d"
+    ],
+    [
+      "BOE-A-2011-17170",
+      "title1",
+      "art-11",
+      "Artículo 11. Medidas laborales y de Seguridad Social pa"
     ]
   ],
   "dinerario": [
@@ -137469,6 +137679,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title3",
       "art-22",
       "Artículo 22. Bases y coordinación de la planificación g"
+    ],
+    [
+      "BOE-A-2011-15938",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
+      "Artículo único. Modificación de la Ley 22/2003, de 9 de"
     ]
   ],
   "dinerarias": [
@@ -141765,6 +141981,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title1",
       "art-2",
       "Artículo 2. Modificación de la Ley 34/1998, de 7 de oct"
+    ],
+    [
+      "BOE-A-2011-17629",
+      "title3",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "divida": [
@@ -143079,6 +143301,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title3",
       "art-10-2",
       "Artículo 10. Venteos normal y de emergencia."
+    ],
+    [
+      "BOE-A-2011-18541",
+      "title3",
+      "art-19",
+      "Artículo 19. Difusión de los documentos de archivo y de"
     ]
   ],
   "dividido": [
@@ -144711,6 +144939,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title2",
       "art-11",
       "Artículo 11. Respuesta a consultas formuladas por la au"
+    ],
+    [
+      "BOE-A-2011-15937",
+      "title1",
+      "articulo-cuarto-modificacion-de-la-ley-1-2000-de-7-de-enero-",
+      "Artículo cuarto. Modificación de la Ley 1/2000, de 7 de"
     ]
   ],
   "dilacion": [
@@ -145745,6 +145979,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title4",
       "art-52",
       "Artículo 52. Objeto del contrato."
+    ],
+    [
+      "BOE-A-2011-15938",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
+      "Artículo único. Modificación de la Ley 22/2003, de 9 de"
     ]
   ],
   "divisa": [
@@ -146017,6 +146257,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title5",
       "art-80",
       "Artículo 80. Concepto, capital social y obligaciones fr"
+    ],
+    [
+      "BOE-A-2011-16173",
+      "title2",
+      "art-10",
+      "Artículo 10. Importes garantizados."
     ]
   ],
   "disponiendo": [
@@ -146613,6 +146859,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title6",
       "art-73",
       "Artículo 73. Prohibiciones."
+    ],
+    [
+      "BOE-A-2011-15723",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "dimensiones": [
@@ -148743,6 +148995,18 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title3",
       "art-4",
       "Artículo 4. Fines y funciones."
+    ],
+    [
+      "BOE-A-2011-18541",
+      "title3",
+      "art-19",
+      "Artículo 19. Difusión de los documentos de archivo y de"
+    ],
+    [
+      "BOE-A-2011-13317",
+      "title1",
+      "art-8",
+      "Artículo 8. Nivel de Doctor."
     ]
   ],
   "divulgarse": [
@@ -149023,6 +149287,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title10",
       "art-181",
       "Artículo 181. Procedimiento para el reconocimiento y ej"
+    ],
+    [
+      "BOE-A-2011-15938",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
+      "Artículo único. Modificación de la Ley 22/2003, de 9 de"
     ]
   ],
   "dialogar": [
@@ -151223,6 +151493,18 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title4",
       "art-5",
       "Artículo 5. Modificación del Real Decreto 823/2008, de "
+    ],
+    [
+      "BOE-A-2011-15567",
+      "title1",
+      "art-6",
+      "Artículo 6. Duración, compromisos y contraprestaciones "
+    ],
+    [
+      "BOE-A-2011-14021",
+      "title1",
+      "art-3",
+      "Artículo 3. Modificación del Real Decreto 823/2008, de "
     ]
   ],
   "dividendos": [
@@ -152909,6 +153191,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title3",
       "art-9",
       "Artículo 9. Objetivos generales."
+    ],
+    [
+      "BOE-A-2011-14190",
+      "title1",
+      "art-6",
+      "Artículo 6. Pérdida y suspensión de la garantía."
     ]
   ],
   "distincion": [
@@ -153817,6 +154105,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title2",
       "art-12",
       "Artículo 12. Límites de emisión de los bonos de interna"
+    ],
+    [
+      "BOE-A-2011-16173",
+      "title2",
+      "art-9",
+      "Artículo 9. Otras garantías."
     ]
   ],
   "difirieran": [
@@ -155675,6 +155969,36 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-16-2002-de-1-de-juli",
       "Artículo primero. Modificación de la Ley 16/2002, de 1 "
+    ],
+    [
+      "BOE-A-2011-14223",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2011-14223",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2011-14223",
+      "title1",
+      "art-4",
+      "Artículo 4. Disolventes de extracción autorizados."
+    ],
+    [
+      "BOE-A-2011-14223",
+      "title1",
+      "art-5",
+      "Artículo 5. Criterios de pureza."
+    ],
+    [
+      "BOE-A-2011-14223",
+      "title1",
+      "art-6",
+      "Artículo 6. Etiquetado de los disolventes de extracción"
     ]
   ],
   "disminuidas": [
@@ -157255,6 +157579,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title1",
       "art-1",
       "Artículo 1. Modificaciones relativas al Impuesto sobre "
+    ],
+    [
+      "BOE-A-2011-15937",
+      "title1",
+      "articulo-cuarto-modificacion-de-la-ley-1-2000-de-7-de-enero-",
+      "Artículo cuarto. Modificación de la Ley 1/2000, de 7 de"
     ]
   ],
   "diversa": [
@@ -159097,6 +159427,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title3",
       "art-15",
       "Artículo 15. Coste de la mediación."
+    ],
+    [
+      "BOE-A-2011-16173",
+      "title1",
+      "art-6",
+      "Artículo 6. Patrimonio."
     ]
   ],
   "dicta": [
@@ -159643,6 +159979,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title1",
       "art-2",
       "Artículo 2. Modificación del texto refundido de la Ley "
+    ],
+    [
+      "BOE-A-2011-18132",
+      "title1",
+      "art-1",
+      "Artículo 1. Bonificación de cuotas a la Seguridad Socia"
     ]
   ],
   "digitalizados": [
@@ -162529,6 +162871,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title3",
       "art-8",
       "Artículo 8. Inaplicación del régimen económico primado "
+    ],
+    [
+      "BOE-A-2011-15938",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
+      "Artículo único. Modificación de la Ley 22/2003, de 9 de"
     ]
   ],
   "dieron": [
@@ -163795,6 +164143,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title5",
       "art-82",
       "Artículo 82. Admisión a negociación en bolsa."
+    ],
+    [
+      "BOE-A-2011-15937",
+      "title1",
+      "articulo-cuarto-modificacion-de-la-ley-1-2000-de-7-de-enero-",
+      "Artículo cuarto. Modificación de la Ley 1/2000, de 7 de"
     ]
   ],
   "dispensaran": [
@@ -164445,6 +164799,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title4",
       "art-24",
       "Artículo 24. Bibliotecario."
+    ],
+    [
+      "BOE-A-2011-13317",
+      "title1",
+      "art-8",
+      "Artículo 8. Nivel de Doctor."
     ]
   ],
   "discusion": [
@@ -164879,6 +165239,36 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title1",
       "art-8",
       "Artículo 8. Régimen de funcionamiento."
+    ],
+    [
+      "BOE-A-2011-17178",
+      "title1",
+      "art-8",
+      "Artículo 8. Régimen de funcionamiento."
+    ],
+    [
+      "BOE-A-2011-17175",
+      "title1",
+      "art-8",
+      "Artículo 8. Régimen de funcionamiento."
+    ],
+    [
+      "BOE-A-2011-17176",
+      "title1",
+      "art-8",
+      "Artículo 8. Régimen de funcionamiento."
+    ],
+    [
+      "BOE-A-2011-17177",
+      "title1",
+      "art-8",
+      "Artículo 8. Régimen de funcionamiento."
+    ],
+    [
+      "BOE-A-2011-15938",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
+      "Artículo único. Modificación de la Ley 22/2003, de 9 de"
     ]
   ],
   "disintiere": [
@@ -166921,6 +167311,18 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title1",
       "art-12",
       "Artículo 12. Dirección General de Cartera Básica de Ser"
+    ],
+    [
+      "BOE-A-2011-14146",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2011-14021",
+      "title1",
+      "art-3",
+      "Artículo 3. Modificación del Real Decreto 823/2008, de "
     ]
   ],
   "disciplinarios": [
@@ -172975,6 +173377,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title7",
       "art-105",
       "Artículo 105. Subvenciones a las Entidades locales por "
+    ],
+    [
+      "BOE-A-2011-17629",
+      "title3",
+      "art-6",
+      "Artículo 6. Ámbito de las valoraciones y criterios gene"
     ]
   ],
   "distorsionadores": [
@@ -173105,6 +173513,18 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-58-2003-de-17-de-dicie",
       "Artículo único. Modificación de la Ley 58/2003, de 17 d"
+    ],
+    [
+      "BOE-A-2011-17896",
+      "title1",
+      "art-5",
+      "Artículo 5. Diligenciado de los títulos."
+    ],
+    [
+      "BOE-A-2011-17890",
+      "title1",
+      "art-6",
+      "Artículo 6. Diligenciado de los títulos."
     ]
   ],
   "dificultado": [
@@ -174845,6 +175265,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title1",
       "articulo-unico-modificacion-del-reglamento-de-los-impuestos-",
       "Artículo único. Modificación del Reglamento de los Impu"
+    ],
+    [
+      "BOE-A-2011-18321",
+      "title4",
+      "art-11",
+      "Artículo 11. Prestación de servicios sanitarios y recup"
     ]
   ],
   "diagnosticadas": [
@@ -176383,6 +176809,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title3",
       "art-6",
       "Artículo 6. Académicos y Académicas de número."
+    ],
+    [
+      "BOE-A-2011-15624",
+      "title2",
+      "art-7",
+      "Artículo 7. Composición."
     ]
   ],
   "disponente": [
@@ -178807,6 +179239,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title1",
       "art-14",
       "Artículo 14. Protección y mejora del dominio público hi"
+    ],
+    [
+      "BOE-A-2011-17629",
+      "title3",
+      "art-6",
+      "Artículo 6. Ámbito de las valoraciones y criterios gene"
     ]
   ],
   "dimensionamiento": [
@@ -179053,6 +179491,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title2",
       "art-8",
       "Artículo 8. Valoración del informe sobre el nivel de ac"
+    ],
+    [
+      "BOE-A-2011-18541",
+      "title3",
+      "art-15",
+      "Artículo 15. Identificación, valoración y eliminación."
     ]
   ],
   "dispensacion": [
@@ -180125,6 +180569,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title4",
       "art-4",
       "Artículo 4. Modificación de la Ley 29/2006, de 26 de ju"
+    ],
+    [
+      "BOE-A-2011-14021",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley 29/2006, de 26 de ju"
     ]
   ],
   "dictamine": [
@@ -180235,6 +180685,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-1-2000-de-7-de-enero-d",
       "Artículo único. Modificación de la Ley 1/2000, de 7 de "
+    ],
+    [
+      "BOE-A-2011-14118",
+      "title7",
+      "art-19",
+      "Artículo 19. Procedimiento de emisión de informes en re"
     ]
   ],
   "distribuyendose": [
@@ -180455,6 +180911,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title1",
       "art-1",
       "Artículo 1. Modificación de la Ley 58/2003, de 17 de di"
+    ],
+    [
+      "BOE-A-2011-17173",
+      "title3",
+      "art-22",
+      "Artículo 22. Viabilidad financiera del sistema de prote"
     ]
   ],
   "dispensa": [
@@ -181039,6 +181501,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title4",
       "art-4",
       "Artículo 4. Modificación de la Ley 29/2006, de 26 de ju"
+    ],
+    [
+      "BOE-A-2011-18321",
+      "title5",
+      "art-16",
+      "Artículo 16. Tarifa aplicable."
     ]
   ],
   "dispensadas": [
@@ -181471,6 +181939,18 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title1",
       "art-4",
       "Artículo 4. Actuaciones objeto de subvención."
+    ],
+    [
+      "BOE-A-2011-18321",
+      "title3",
+      "art-9",
+      "Artículo 9. Colaboración con las Administraciones públi"
+    ],
+    [
+      "BOE-A-2011-14190",
+      "title1",
+      "art-8",
+      "Artículo 8. Actualización de los tiempos máximos de acc"
     ]
   ],
   "distingan": [
@@ -182217,6 +182697,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title5",
       "art-28",
       "Artículo 28. Modificación de la Ley 7/1996, de 15 de en"
+    ],
+    [
+      "BOE-A-2011-17173",
+      "title1",
+      "art-4",
+      "Artículo 4. Acreditación de la situación legal de cese "
     ]
   ],
   "disfrutado": [
@@ -182459,6 +182945,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title2",
       "art-5",
       "Artículo 5. Sujeción al Código de Buenas Prácticas."
+    ],
+    [
+      "BOE-A-2011-17173",
+      "title2",
+      "art-11",
+      "Artículo 11. Solicitud y nacimiento del derecho a la pr"
     ]
   ],
   "divorciado": [
@@ -182883,6 +183375,24 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title4",
       "art-26",
       "Artículo 26. Informe anual."
+    ],
+    [
+      "BOE-A-2011-17892",
+      "title1",
+      "art-1",
+      "Artículo 1. De la Apostilla de documentos administrativ"
+    ],
+    [
+      "BOE-A-2011-17892",
+      "title1",
+      "art-2",
+      "Artículo 2. De la Apostilla de documentos judiciales."
+    ],
+    [
+      "BOE-A-2011-16173",
+      "title1",
+      "art-6",
+      "Artículo 6. Patrimonio."
     ]
   ],
   "diga": [
@@ -183303,6 +183813,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title6",
       "art-20",
       "Artículo 20. Reconocimiento de recetas extendidas en ot"
+    ],
+    [
+      "BOE-A-2011-18321",
+      "title2",
+      "art-3",
+      "Artículo 3. Creación y modificación de instalaciones y "
     ]
   ],
   "dirigiendose": [
@@ -184377,6 +184893,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title1",
       "art-2",
       "Artículo 2. Modificación de la Ley 34/1998, de 7 de oct"
+    ],
+    [
+      "BOE-A-2011-17629",
+      "title4",
+      "art-9",
+      "Artículo 9. Cálculo de la renta de la explotación."
     ]
   ],
   "dispusiere": [
@@ -184677,6 +185199,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-1-2000-de-7-de-enero-d",
       "Artículo único. Modificación de la Ley 1/2000, de 7 de "
+    ],
+    [
+      "BOE-A-2011-18541",
+      "title3",
+      "art-19",
+      "Artículo 19. Difusión de los documentos de archivo y de"
     ]
   ],
   "diligenciar": [
@@ -185431,6 +185959,30 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title1",
       "articulo-unico-modificacion-del-reglamento-de-los-impuestos-",
       "Artículo único. Modificación del Reglamento de los Impu"
+    ],
+    [
+      "BOE-A-2011-17896",
+      "title1",
+      "art-5",
+      "Artículo 5. Diligenciado de los títulos."
+    ],
+    [
+      "BOE-A-2011-17896",
+      "title1",
+      "art-6",
+      "Artículo 6. Procedimiento."
+    ],
+    [
+      "BOE-A-2011-17890",
+      "title1",
+      "art-6",
+      "Artículo 6. Diligenciado de los títulos."
+    ],
+    [
+      "BOE-A-2011-17890",
+      "title1",
+      "art-7",
+      "Artículo 7. Procedimiento."
     ]
   ],
   "discrepe": [
@@ -190493,6 +191045,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title3",
       "art-6",
       "Artículo 6. Modelos únicos."
+    ],
+    [
+      "BOE-A-2011-15357",
+      "title6",
+      "art-23",
+      "Artículo 23. Aceptación de los cursos de formación inic"
     ]
   ],
   "dilucidaran": [
@@ -191295,6 +191853,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title3",
       "art-25",
       "Artículo 25. Prioridad de los intereses asistenciales d"
+    ],
+    [
+      "BOE-A-2011-14190",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "distintivas": [
@@ -191683,6 +192247,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title1",
       "art-4",
       "Artículo 4. Funciones."
+    ],
+    [
+      "BOE-A-2011-15624",
+      "title1",
+      "art-3",
+      "Artículo 3. Objetivos y fines."
     ]
   ],
   "discutidos": [
@@ -192643,6 +193213,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title4",
       "art-17",
       "Artículo 17. Sistema de información."
+    ],
+    [
+      "BOE-A-2011-14021",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley 29/2006, de 26 de ju"
     ]
   ],
   "distinguida": [
@@ -195211,6 +195787,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title2",
       "art-3",
       "Artículo 3. Publicaciones en línea objeto de depósito l"
+    ],
+    [
+      "BOE-A-2011-18541",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "disidentes": [
@@ -195279,6 +195861,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title2",
       "art-14",
       "Artículo 14. Organización y funcionamiento de la asambl"
+    ],
+    [
+      "BOE-A-2011-15938",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
+      "Artículo único. Modificación de la Ley 22/2003, de 9 de"
     ]
   ],
   "disminuyendose": [
@@ -195373,6 +195961,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title3",
       "art-13",
       "Artículo 13. Retribución del servicio de interrumpibili"
+    ],
+    [
+      "BOE-A-2011-18132",
+      "title1",
+      "art-2",
+      "Artículo 2. Medidas de seguridad social para las person"
     ]
   ],
   "disenando": [
@@ -197049,6 +197643,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title1",
       "art-2",
       "Artículo 2. Objeto de las condecoraciones."
+    ],
+    [
+      "BOE-A-2011-15038",
+      "title1",
+      "art-4",
+      "Artículo 4. Particularidades en la cotización de los tr"
     ]
   ],
   "discursos": [
@@ -198851,6 +199451,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title1",
       "art-9",
       "Artículo 9. Intensidad e importe de la ayuda."
+    ],
+    [
+      "BOE-A-2011-18458",
+      "title1",
+      "art-8",
+      "Artículo 8. Criterios específicos aplicables por microe"
     ]
   ],
   "distribuirlo": [
@@ -198871,6 +199477,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title7",
       "art-35",
       "Artículo 35. Criterios generales para la valoración de "
+    ],
+    [
+      "BOE-A-2011-17629",
+      "title3",
+      "art-6",
+      "Artículo 6. Ámbito de las valoraciones y criterios gene"
     ]
   ],
   "disienta": [
@@ -202067,6 +202679,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title4",
       "art-24",
       "Artículo 24. Condiciones relativas a los sistemas de ac"
+    ],
+    [
+      "BOE-A-2011-15723",
+      "title5",
+      "art-30",
+      "Artículo 30. Medidas generales de protección física de "
     ]
   ],
   "disfagia": [
@@ -203089,6 +203707,18 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title1",
       "art-11",
       "Artículo 11. Funcionamiento."
+    ],
+    [
+      "BOE-A-2011-16173",
+      "title1",
+      "art-2",
+      "Artículo 2. Creación del Fondo de Garantía de Depósitos"
+    ],
+    [
+      "BOE-A-2011-14557",
+      "title3",
+      "art-13",
+      "Artículo 13. Grupos de trabajo."
     ]
   ],
   "diborano": [
@@ -203499,6 +204129,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title2",
       "art-8",
       "Artículo 8. Prospectiva del título en el sector o secto"
+    ],
+    [
+      "BOE-A-2011-15938",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
+      "Artículo único. Modificación de la Ley 22/2003, de 9 de"
     ]
   ],
   "disolvente": [
@@ -203525,6 +204161,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-16-2002-de-1-de-juli",
       "Artículo primero. Modificación de la Ley 16/2002, de 1 "
+    ],
+    [
+      "BOE-A-2011-14223",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "distaran": [
@@ -203863,6 +204505,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title6",
       "art-80",
       "Artículo 80. Prestaciones patrimoniales de carácter púb"
+    ],
+    [
+      "BOE-A-2011-14190",
+      "title1",
+      "art-4",
+      "Artículo 4. Criterios marco para garantizar tiempos máx"
     ]
   ],
   "diverja": [
@@ -207709,6 +208357,14 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title2",
       "art-4",
       "Artículo 4. Modificación de la Ley 34/2002, de 11 de ju"
+    ]
+  ],
+  "dipuesto": [
+    [
+      "BOE-A-2011-14146",
+      "title1",
+      "art-3",
+      "Artículo 3. Informe mensual."
     ]
   ]
 };

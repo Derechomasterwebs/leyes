@@ -4221,6 +4221,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title2",
       "art-3",
       "Artículo 3. Modificación de la Ley 32/2003, de 3 de nov"
+    ],
+    [
+      "BOE-A-2011-17629",
+      "title4",
+      "art-14",
+      "Artículo 14. Capitalización de la renta real o potencia"
     ]
   ],
   "rigen": [
@@ -6573,6 +6579,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title8",
       "art-134",
       "Artículo 134. Función de vigilancia y supervisión."
+    ],
+    [
+      "BOE-A-2011-15357",
+      "title4",
+      "art-13",
+      "Artículo 13. Obligaciones de los usuarios del servicio "
     ]
   ],
   "riego": [
@@ -12153,6 +12165,30 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title7",
       "art-99",
       "Artículo 99. Liquidación definitiva."
+    ],
+    [
+      "BOE-A-2011-17175",
+      "title1",
+      "art-5",
+      "Artículo 5. Distribución de vocales."
+    ],
+    [
+      "BOE-A-2011-17175",
+      "title1",
+      "art-7",
+      "Artículo 7. Composición de la Comisión de Planificación"
+    ],
+    [
+      "BOE-A-2011-17177",
+      "title1",
+      "art-5",
+      "Artículo 5. Distribución de vocales."
+    ],
+    [
+      "BOE-A-2011-17177",
+      "title1",
+      "art-7",
+      "Artículo 7. Composición de la Comisión de Planificación"
     ]
   ],
   "rico": [

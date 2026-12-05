@@ -4301,6 +4301,30 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-hipotecaria-en-su-re",
       "Artículo primero. Modificación de la Ley Hipotecaria en"
+    ],
+    [
+      "BOE-A-2011-15815",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2011-15815",
+      "title1",
+      "art-2",
+      "Artículo 2. Condiciones del Plan."
+    ],
+    [
+      "BOE-A-2011-15815",
+      "title1",
+      "art-3",
+      "Artículo 3. Reducción de la capacidad pesquera."
+    ],
+    [
+      "BOE-A-2011-15815",
+      "title1",
+      "art-4",
+      "Artículo 4. Financiación de los desguaces."
     ]
   ],
   "cesion": [
@@ -18027,6 +18051,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title3",
       "art-11",
       "Artículo 11. Reuniones de la Asamblea General."
+    ],
+    [
+      "BOE-A-2011-14118",
+      "title1",
+      "art-3",
+      "Artículo 3. Actos o disposiciones objeto de informe y d"
+    ],
+    [
+      "BOE-A-2011-14118",
+      "title7",
+      "art-20",
+      "Artículo 20. Procedimiento de emisión de informe o cert"
     ]
   ],
   "certificar": [
@@ -27819,6 +27855,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "articulo-primero-modificacion-del-texto-refundido-de-la-ley-",
       "Artículo primero. Modificación del Texto Refundido de l"
+    ],
+    [
+      "BOE-A-2011-15937",
+      "title1",
+      "articulo-tercero-modificacion-de-la-ley-29-1998-de-13-de-jul",
+      "Artículo tercero. Modificación de la Ley 29/1998, de 13"
     ]
   ],
   "cesar": [
@@ -44325,6 +44367,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-1",
       "Artículo 1. Régimen de incompatibilidades de pensiones "
+    ],
+    [
+      "BOE-A-2011-18132",
+      "title1",
+      "art-2",
+      "Artículo 2. Medidas de seguridad social para las person"
     ]
   ],
   "cerramientos": [
@@ -48223,6 +48271,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-1",
       "Artículo 1. Modificaciones relativas al Impuesto sobre "
+    ],
+    [
+      "BOE-A-2011-14021",
+      "title2",
+      "art-9",
+      "Artículo 9. Modificaciones relativas al Impuesto sobre "
     ]
   ],
   "celebraran": [
@@ -48795,6 +48849,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-13",
       "Artículo 13. Régimen de funcionamiento del Comité Consu"
+    ],
+    [
+      "BOE-A-2011-18062",
+      "title1",
+      "art-4",
+      "Artículo 4. Convenios de colaboración para las práctica"
     ]
   ],
   "censal": [
@@ -50151,6 +50211,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-10",
       "Artículo 10. Cese de los vocales."
+    ],
+    [
+      "BOE-A-2011-16173",
+      "title1",
+      "art-7",
+      "Artículo 7. Comisión Gestora."
+    ],
+    [
+      "BOE-A-2011-15938",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
+      "Artículo único. Modificación de la Ley 22/2003, de 9 de"
     ]
   ],
   "cervantes": [
@@ -54001,6 +54073,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2011-17892",
+      "title2",
+      "art-7",
+      "Artículo 7. Forma de la Apostilla."
     ]
   ],
   "cervezas": [
@@ -56805,6 +56883,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-6",
       "Artículo 6. Escenario plurianual."
+    ],
+    [
+      "BOE-A-2011-17629",
+      "title5",
+      "art-24",
+      "Artículo 24. Tasación conjunta del suelo y la edificaci"
     ]
   ],
   "cercana": [
@@ -56951,6 +57035,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-16",
       "Artículo 16. Normas especiales de recogida y eliminació"
+    ],
+    [
+      "BOE-A-2011-17629",
+      "title4",
+      "art-17",
+      "Artículo 17. Factor de corrección por localización."
     ]
   ],
   "cederlas": [
@@ -60513,6 +60603,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-16-2002-de-1-de-juli",
       "Artículo primero. Modificación de la Ley 16/2002, de 1 "
+    ],
+    [
+      "BOE-A-2011-17629",
+      "title4",
+      "art-10",
+      "Articulo 10. Clases de explotaciones rurales."
     ]
   ],
   "cercados": [
@@ -63263,6 +63359,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-3",
       "Artículo 3. Domicilio."
+    ],
+    [
+      "BOE-A-2011-17170",
+      "title1",
+      "art-8",
+      "Artículo 8. Bonificación de la inscripción de nuevas so"
     ]
   ],
   "censurados": [

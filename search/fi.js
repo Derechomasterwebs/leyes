@@ -36093,6 +36093,18 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title1",
       "articulo-unico-modificacion-del-reglamento-de-los-impuestos-",
       "Artículo único. Modificación del Reglamento de los Impu"
+    ],
+    [
+      "BOE-A-2011-15937",
+      "title1",
+      "articulo-cuarto-modificacion-de-la-ley-1-2000-de-7-de-enero-",
+      "Artículo cuarto. Modificación de la Ley 1/2000, de 7 de"
+    ],
+    [
+      "BOE-A-2011-15938",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
+      "Artículo único. Modificación de la Ley 22/2003, de 9 de"
     ]
   ],
   "fileteado": [
@@ -48501,6 +48513,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title5",
       "art-23",
       "Artículo 23. De las modalidades procesales"
+    ],
+    [
+      "BOE-A-2011-15938",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
+      "Artículo único. Modificación de la Ley 22/2003, de 9 de"
     ]
   ],
   "firmado": [
@@ -52731,6 +52749,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title1",
       "art-6",
       "Artículo 6. Aplicación del artículo 31 del Estatuto de "
+    ],
+    [
+      "BOE-A-2011-17975",
+      "title3",
+      "art-9",
+      "Artículo 9. Tiempo de trabajo."
     ]
   ],
   "fijen": [
@@ -57793,6 +57817,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title3",
       "art-10",
       "Artículo 10. Propuesta de resolución."
+    ],
+    [
+      "BOE-A-2011-15038",
+      "title1",
+      "art-3",
+      "Artículo 3. Particularidades en el encuadramiento de lo"
     ]
   ],
   "fijando": [
@@ -63281,6 +63311,18 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title2",
       "art-4",
       "Artículo 4. Modificación de la Ley 2/1981, de 25 de mar"
+    ],
+    [
+      "BOE-A-2011-18132",
+      "title1",
+      "art-2",
+      "Artículo 2. Medidas de seguridad social para las person"
+    ],
+    [
+      "BOE-A-2011-16819",
+      "title1",
+      "art-5",
+      "Artículo 5. Derechos y obligaciones empresariales."
     ]
   ],
   "firmara": [
@@ -63793,6 +63835,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title3",
       "art-13",
       "Artículo 13. Condiciones de prescripción."
+    ],
+    [
+      "BOE-A-2011-17170",
+      "title1",
+      "art-4",
+      "Artículo 4. Subvención extraordinaria para infraestruct"
     ]
   ],
   "fiscalizador": [
@@ -64043,6 +64091,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title1",
       "art-18",
       "Artículo octavo. Modificación del párrafo inicial, supr"
+    ],
+    [
+      "BOE-A-2011-17173",
+      "title4",
+      "art-25",
+      "Artículo 25. Justificación y documentación a remitir po"
     ]
   ],
   "filosoficas": [
@@ -64287,6 +64341,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title1",
       "art-1",
       "Artículo 1. Modificación del texto refundido de la Ley "
+    ],
+    [
+      "BOE-A-2011-14783",
+      "title1",
+      "art-3",
+      "Artículo 3. Obligaciones de la autoridad competente."
     ]
   ],
   "figuras": [
@@ -67745,6 +67805,36 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title4",
       "art-4",
       "Artículo 4. Modificación de la Ley 29/2006, de 26 de ju"
+    ],
+    [
+      "BOE-A-2011-16175",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2011-16175",
+      "title1",
+      "art-5",
+      "Artículo 5. Información obligatoria."
+    ],
+    [
+      "BOE-A-2011-16175",
+      "title1",
+      "art-6",
+      "Artículo 6. Responsabilidades de los proveedores."
+    ],
+    [
+      "BOE-A-2011-16175",
+      "title1",
+      "art-8",
+      "Artículo 8. Venta a distancia y otras formas de venta."
+    ],
+    [
+      "BOE-A-2011-16175",
+      "title1",
+      "art-10",
+      "Artículo 10. Procedimiento de adopción de medidas."
     ]
   ],
   "fichas": [
@@ -68239,6 +68329,30 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title5",
       "art-21",
       "Artículo 21. Medidas cautelares."
+    ],
+    [
+      "BOE-A-2011-16175",
+      "title1",
+      "art-4",
+      "Artículo 4. Vigilancia del mercado."
+    ],
+    [
+      "BOE-A-2011-16175",
+      "title1",
+      "art-6",
+      "Artículo 6. Responsabilidades de los proveedores."
+    ],
+    [
+      "BOE-A-2011-16175",
+      "title1",
+      "art-7",
+      "Artículo 7. Responsabilidades de los distribuidores."
+    ],
+    [
+      "BOE-A-2011-16175",
+      "title1",
+      "art-12",
+      "Artículo 12. Régimen sancionador."
     ]
   ],
   "finalizados": [
@@ -68619,6 +68733,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title5",
       "art-86",
       "Artículo 86. Delimitación del objeto."
+    ],
+    [
+      "BOE-A-2011-14021",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley 29/2006, de 26 de ju"
     ]
   ],
   "fiabilidad": [
@@ -70995,6 +71115,24 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title3",
       "art-23",
       "Artículo 23. Consentimiento para la obtención, el almac"
+    ],
+    [
+      "BOE-A-2011-18321",
+      "title3",
+      "art-9",
+      "Artículo 9. Colaboración con las Administraciones públi"
+    ],
+    [
+      "BOE-A-2011-17975",
+      "title3",
+      "art-9",
+      "Artículo 9. Tiempo de trabajo."
+    ],
+    [
+      "BOE-A-2011-14021",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley 29/2006, de 26 de ju"
     ]
   ],
   "financiado": [
@@ -71923,6 +72061,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title3",
       "art-14",
       "Artículo 14. Datos a consignar."
+    ],
+    [
+      "BOE-A-2011-17560",
+      "title3",
+      "art-8",
+      "Artículo 8. Modalidades de puesta a disposición de los "
     ]
   ],
   "fidelizacion": [
@@ -74477,6 +74621,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title5",
       "art-50",
       "Artículo 50. Operaciones de crédito autorizadas a Organ"
+    ],
+    [
+      "BOE-A-2011-16819",
+      "title1",
+      "art-1",
+      "Artículo 1. Asimilación a trabajadores por cuenta ajena"
     ]
   ],
   "figurase": [
@@ -74641,6 +74791,18 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title5",
       "art-12",
       "Artículo 12. Aplazamiento de deudas tributarias."
+    ],
+    [
+      "BOE-A-2011-15938",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
+      "Artículo único. Modificación de la Ley 22/2003, de 9 de"
+    ],
+    [
+      "BOE-A-2011-14809",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-19-1991-de-6-de-junio-",
+      "Artículo único. Modificación de la Ley 19/1991, de 6 de"
     ]
   ],
   "filial": [
@@ -83947,6 +84109,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-1-2000-de-7-de-enero-d",
       "Artículo único. Modificación de la Ley 1/2000, de 7 de "
+    ],
+    [
+      "BOE-A-2011-15938",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
+      "Artículo único. Modificación de la Ley 22/2003, de 9 de"
     ]
   ],
   "fiscalizar": [
@@ -86197,6 +86365,18 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title3",
       "art-22",
       "Artículo 22. Contrato de acceso de personal investigado"
+    ],
+    [
+      "BOE-A-2011-15937",
+      "title1",
+      "articulo-cuarto-modificacion-de-la-ley-1-2000-de-7-de-enero-",
+      "Artículo cuarto. Modificación de la Ley 1/2000, de 7 de"
+    ],
+    [
+      "BOE-A-2011-15567",
+      "title1",
+      "art-9",
+      "Artículo 9. Informe anual nacional del estado de aplica"
     ]
   ],
   "filmacion": [
@@ -86545,6 +86725,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title2",
       "art-3-bis",
       "Artículo 3 bis. Fiadores, avalistas e hipotecantes no d"
+    ],
+    [
+      "BOE-A-2011-15938",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
+      "Artículo único. Modificación de la Ley 22/2003, de 9 de"
     ]
   ],
   "filtros": [
@@ -87927,6 +88113,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title3",
       "art-6",
       "Artículo 6. Riesgos políticos."
+    ],
+    [
+      "BOE-A-2011-15938",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
+      "Artículo único. Modificación de la Ley 22/2003, de 9 de"
     ]
   ],
   "fine": [
@@ -88081,6 +88273,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title2",
       "art-17",
       "Artículo 17. Exención de fiscalización previa."
+    ],
+    [
+      "BOE-A-2011-17173",
+      "title4",
+      "art-26",
+      "Artículo 26. Remanentes."
     ]
   ],
   "fideicomisos": [
@@ -91211,6 +91409,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title3",
       "art-19",
       "Artículo 19. Disposiciones comunes a las diligencias de"
+    ],
+    [
+      "BOE-A-2011-15723",
+      "title7",
+      "art-43",
+      "Artículo 43. Acta de inspección."
     ]
   ],
   "firmando": [
@@ -93535,6 +93739,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title1",
       "art-13",
       "Artículo 13. Servicios postales."
+    ],
+    [
+      "BOE-A-2011-14557",
+      "title2",
+      "art-5",
+      "Artículo 5. Vocales."
     ]
   ],
   "finalizarlo": [
@@ -94343,6 +94553,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title1",
       "art-6",
       "Artículo 6. Vocales."
+    ],
+    [
+      "BOE-A-2011-14557",
+      "title1",
+      "art-1",
+      "Artículo 1. Naturaleza y adscripción."
     ]
   ],
   "filatelia": [

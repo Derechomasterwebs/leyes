@@ -21005,6 +21005,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title1",
       "art-2",
       "Artículo 2. Requisitos."
+    ],
+    [
+      "BOE-A-2011-14223",
+      "title1",
+      "art-5",
+      "Artículo 5. Criterios de pureza."
     ]
   ],
   "puro": [
@@ -21295,6 +21301,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title1",
       "articulo-unico-modificacion-del-reglamento-de-los-impuestos-",
       "Artículo único. Modificación del Reglamento de los Impu"
+    ],
+    [
+      "BOE-A-2011-15937",
+      "title1",
+      "articulo-tercero-modificacion-de-la-ley-29-1998-de-13-de-jul",
+      "Artículo tercero. Modificación de la Ley 29/1998, de 13"
     ]
   ],
   "publicitarias": [
@@ -25011,6 +25023,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title3",
       "art-6",
       "Artículo 6. Funciones."
+    ],
+    [
+      "BOE-A-2011-15938",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
+      "Artículo único. Modificación de la Ley 22/2003, de 9 de"
     ]
   ],
   "publicado": [
@@ -28911,6 +28929,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title9",
       "art-138",
       "Artículo 138. Contenido del acuerdo escrito del deposit"
+    ],
+    [
+      "BOE-A-2011-16173",
+      "title2",
+      "art-10",
+      "Artículo 10. Importes garantizados."
     ]
   ],
   "puestas": [
@@ -33007,6 +33031,18 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title1",
       "articulo-tercero-modificacion-de-la-ley-24-1988-de-28-de-jul",
       "Artículo tercero. Modificación de la Ley 24/1988, de 28"
+    ],
+    [
+      "BOE-A-2011-16175",
+      "title1",
+      "art-6",
+      "Artículo 6. Responsabilidades de los proveedores."
+    ],
+    [
+      "BOE-A-2011-15938",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
+      "Artículo único. Modificación de la Ley 22/2003, de 9 de"
     ]
   ],
   "punibles": [
@@ -35005,6 +35041,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title10",
       "art-146",
       "Artículo 146. Separación del depositario."
+    ],
+    [
+      "BOE-A-2011-16173",
+      "title1",
+      "art-7",
+      "Artículo 7. Comisión Gestora."
     ]
   ],
   "publicarlas": [
@@ -36951,6 +36993,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title3",
       "art-7",
       "Artículo 7. Información de programación y productos no "
+    ],
+    [
+      "BOE-A-2011-17975",
+      "title1",
+      "art-2",
+      "Artículo 2. Exclusiones."
     ]
   ],
   "puentes": [
@@ -41229,6 +41277,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title5",
       "art-192",
       "Artículo 192. Estado de navegabilidad a la entrega."
+    ],
+    [
+      "BOE-A-2011-15938",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
+      "Artículo único. Modificación de la Ley 22/2003, de 9 de"
     ]
   ],
   "puso": [
@@ -43069,6 +43123,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title4",
       "art-20",
       "Artículo 20 Concepto de entidad inviable."
+    ],
+    [
+      "BOE-A-2011-14021",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley 29/2006, de 26 de ju"
     ]
   ],
   "puntuaciones": [
@@ -44015,6 +44075,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title3",
       "art-22",
       "Artículo 22."
+    ],
+    [
+      "BOE-A-2011-15938",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
+      "Artículo único. Modificación de la Ley 22/2003, de 9 de"
     ]
   ],
   "publicandola": [

@@ -22697,6 +22697,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title2",
       "art-3",
       "Artículo 3. Obligaciones de información sobre los acuer"
+    ],
+    [
+      "BOE-A-2011-15937",
+      "title1",
+      "articulo-cuarto-modificacion-de-la-ley-1-2000-de-7-de-enero-",
+      "Artículo cuarto. Modificación de la Ley 1/2000, de 7 de"
     ]
   ],
   "fundamentada": [
@@ -22909,6 +22915,18 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title3",
       "art-9",
       "Artículo 9. Objetivos generales."
+    ],
+    [
+      "BOE-A-2011-13317",
+      "title1",
+      "art-7",
+      "Artículo 7. Nivel de Máster."
+    ],
+    [
+      "BOE-A-2011-13317",
+      "title1",
+      "art-8",
+      "Artículo 8. Nivel de Doctor."
     ]
   ],
   "fundamento": [
@@ -25085,6 +25103,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title1",
       "art-7",
       "Artículo 7. Modificación de la Ley 1/2004, de 21 de dic"
+    ],
+    [
+      "BOE-A-2011-15938",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
+      "Artículo único. Modificación de la Ley 22/2003, de 9 de"
     ]
   ],
   "funcionalmente": [
@@ -28101,6 +28125,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title3",
       "art-14",
       "Artículo 14. Informe sobre la concurrencia de las circu"
+    ],
+    [
+      "BOE-A-2011-13317",
+      "title1",
+      "art-7",
+      "Artículo 7. Nivel de Máster."
     ]
   ],
   "futura": [
@@ -34151,6 +34181,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title6",
       "art-68",
       "Artículo 68. Exención de los servicios prestados por la"
+    ],
+    [
+      "BOE-A-2011-15723",
+      "title2",
+      "art-23",
+      "Artículo 23. Renovación de la autorización."
     ]
   ],
   "funciona": [
@@ -34273,6 +34309,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title2",
       "art-9",
       "Artículo 9. Normas comunes de procedimiento de la Comis"
+    ],
+    [
+      "BOE-A-2011-15624",
+      "title2",
+      "art-6",
+      "Artículo 6. Competencias."
     ]
   ],
   "fundacional": [
@@ -34815,6 +34857,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title4",
       "art-36",
       "Artículo 36. Escritura de constitución."
+    ],
+    [
+      "BOE-A-2011-18458",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito de aplicación de las normas de adapt"
     ]
   ],
   "fundar": [
@@ -36371,6 +36419,24 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title1",
       "art-11",
       "Artículo 11. Dirección General de Salud Pública, Calida"
+    ],
+    [
+      "BOE-A-2011-15938",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
+      "Artículo único. Modificación de la Ley 22/2003, de 9 de"
+    ],
+    [
+      "BOE-A-2011-14074",
+      "title1",
+      "art-2",
+      "Artículo 2. Criterios de la evaluación."
+    ],
+    [
+      "BOE-A-2011-13317",
+      "title1",
+      "art-6",
+      "Artículo 6. Nivel de Grado."
     ]
   ],
   "funde": [
@@ -36997,6 +37063,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title1",
       "art-6",
       "Artículo 6. Modificación de la Ley 20/1991, de 7 de jun"
+    ],
+    [
+      "BOE-A-2011-15937",
+      "title1",
+      "articulo-cuarto-modificacion-de-la-ley-1-2000-de-7-de-enero-",
+      "Artículo cuarto. Modificación de la Ley 1/2000, de 7 de"
     ]
   ],
   "fundadamente": [
@@ -37583,6 +37655,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title4",
       "art-8",
       "Artículo 8. Modificación del Real Decreto-ley 6/2012, d"
+    ],
+    [
+      "BOE-A-2011-17975",
+      "title3",
+      "art-11",
+      "Artículo 11. Extinción del contrato."
     ]
   ],
   "fundacionales": [
@@ -41621,6 +41699,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title6",
       "art-71",
       "Artículo 71. Derechos de los colegiados y de las socied"
+    ],
+    [
+      "BOE-A-2011-13317",
+      "title1",
+      "art-5",
+      "Artículo 5. Técnico Superior."
     ]
   ],
   "fundamentarlo": [
@@ -42927,6 +43011,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title5",
       "art-23",
       "Artículo 23. De las modalidades procesales"
+    ],
+    [
+      "BOE-A-2011-14222",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-1-2000-de-7-de-enero-d",
+      "Artículo único. Modificación de la Ley 1/2000, de 7 de "
     ]
   ],
   "funcionado": [
@@ -45277,6 +45367,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title1",
       "art-5",
       "Artículo 5. Valoración."
+    ],
+    [
+      "BOE-A-2011-15938",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
+      "Artículo único. Modificación de la Ley 22/2003, de 9 de"
     ]
   ],
   "fundamentarse": [
@@ -47243,6 +47339,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title5",
       "art-108",
       "Artículo 108. Devolución de la resolución de libertad v"
+    ],
+    [
+      "BOE-A-2011-15723",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "fuerte": [
@@ -47407,6 +47509,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-22-1988-de-28-de-jul",
       "Artículo primero. Modificación de la Ley 22/1988, de 28"
+    ],
+    [
+      "BOE-A-2011-17629",
+      "title5",
+      "art-22",
+      "Artículo 22. Valoración en situación de suelo urbanizad"
     ]
   ],
   "fundadora": [
@@ -49261,6 +49369,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title1",
       "art-8",
       "Artículo 8. Indicaciones facultativas para las bebidas "
+    ],
+    [
+      "BOE-A-2011-15723",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "fumigenos": [
@@ -49725,6 +49839,14 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title4",
       "art-18",
       "Artículo 18. Niveles de capacitación."
+    ]
+  ],
+  "fundando": [
+    [
+      "BOE-A-2011-15937",
+      "title1",
+      "articulo-cuarto-modificacion-de-la-ley-1-2000-de-7-de-enero-",
+      "Artículo cuarto. Modificación de la Ley 1/2000, de 7 de"
     ]
   ]
 };

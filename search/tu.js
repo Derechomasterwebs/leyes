@@ -6361,6 +6361,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title1",
       "art-4",
       "Artículo 4. Ratios."
+    ],
+    [
+      "BOE-A-2011-18062",
+      "title1",
+      "art-5",
+      "Artículo 5. Contratación de personas jóvenes que realiz"
     ]
   ],
   "tutora": [
@@ -10055,6 +10061,18 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title1",
       "art-12",
       "Artículo 12. Convocatorias y sesiones."
+    ],
+    [
+      "BOE-A-2011-14557",
+      "title3",
+      "art-11",
+      "Artículo 11. El Pleno."
+    ],
+    [
+      "BOE-A-2011-14220",
+      "title1",
+      "art-1",
+      "Artículo 1. Contrato para la formación y el aprendizaje"
     ]
   ],
   "tuviese": [
@@ -12725,6 +12743,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title4",
       "art-18",
       "Artículo 18. Extinción del contrato de trabajo."
+    ],
+    [
+      "BOE-A-2011-15938",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
+      "Artículo único. Modificación de la Ley 22/2003, de 9 de"
     ]
   ],
   "tuvo": [
@@ -13399,6 +13423,18 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title5",
       "art-23",
       "Artículo 23. De las modalidades procesales"
+    ],
+    [
+      "BOE-A-2011-17173",
+      "title1",
+      "art-9",
+      "Artículo 9. Acreditación de la situación legal de cese "
+    ],
+    [
+      "BOE-A-2011-15938",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
+      "Artículo único. Modificación de la Ley 22/2003, de 9 de"
     ]
   ],
   "tuviesen": [
@@ -17855,6 +17891,18 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title3",
       "art-30",
       "Artículo 30. Programa de formación."
+    ],
+    [
+      "BOE-A-2011-18062",
+      "title1",
+      "art-3",
+      "Artículo 3. Destinatarios de las prácticas no laborales"
+    ],
+    [
+      "BOE-A-2011-18062",
+      "title1",
+      "art-4",
+      "Artículo 4. Convenios de colaboración para las práctica"
     ]
   ],
   "turbinado": [
@@ -18365,6 +18413,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title3",
       "art-9",
       "Artículo 9. Actualización de balances."
+    ],
+    [
+      "BOE-A-2011-17170",
+      "title1",
+      "art-7",
+      "Artículo 7. Bonificaciones en aranceles notariales y re"
     ]
   ],
   "tutelante": [

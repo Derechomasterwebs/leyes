@@ -3231,6 +3231,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title2",
       "art-8",
       "Artículo 8. Criterios generales de redes."
+    ],
+    [
+      "BOE-A-2011-16175",
+      "title1",
+      "art-10",
+      "Artículo 10. Procedimiento de adopción de medidas."
     ]
   ],
   "octubre": [
@@ -25169,6 +25175,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title9",
       "art-466",
       "Artículo 466. Límite de la cobertura."
+    ],
+    [
+      "BOE-A-2011-15723",
+      "title5",
+      "art-35",
+      "Artículo 35. Medidas generales de protección física de "
     ]
   ],
   "ocean": [
@@ -25305,6 +25317,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title10",
       "art-472",
       "Artículo 472. Embargo por créditos marítimos."
+    ],
+    [
+      "BOE-A-2011-14222",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-1-2000-de-7-de-enero-d",
+      "Artículo único. Modificación de la Ley 1/2000, de 7 de "
     ]
   ],
   "ocupaba": [
@@ -26099,6 +26117,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title1",
       "articulo-quinto-modificacion-de-la-ley-1-2005-de-9-de-marzo-",
       "Artículo quinto. Modificación de la Ley 1/2005, de 9 de"
+    ],
+    [
+      "BOE-A-2011-14021",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley 29/2006, de 26 de ju"
     ]
   ],
   "ocasionara": [
@@ -27389,6 +27413,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title1",
       "art-2",
       "Artículo 2. Naturaleza y adscripción."
+    ],
+    [
+      "BOE-A-2011-17629",
+      "title6",
+      "art-28",
+      "Artículo 28. Indemnización de la facultad de participar"
     ]
   ],
   "ocana": [

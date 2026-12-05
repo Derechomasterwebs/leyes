@@ -7873,6 +7873,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title2",
       "art-56",
       "Artículo 56. Modificación del Texto Refundido de la Ley"
+    ],
+    [
+      "BOE-A-2011-15723",
+      "title1",
+      "art-6",
+      "Artículo 6. Autoridades competentes y competencias."
     ]
   ],
   "vigilar": [
@@ -14715,6 +14721,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title3",
       "art-47",
       "Artículo 47. Derechos específicos de los usuarios final"
+    ],
+    [
+      "BOE-A-2011-18541",
+      "title3",
+      "art-20",
+      "Artículo 20. Condiciones para la recuperación y conserv"
     ]
   ],
   "violencia": [
@@ -21005,6 +21017,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title3",
       "art-9",
       "Artículo 9. Objetivos generales."
+    ],
+    [
+      "BOE-A-2011-15624",
+      "title1",
+      "art-3",
+      "Artículo 3. Objetivos y fines."
     ]
   ],
   "vii": [
@@ -22047,6 +22065,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title4",
       "art-51",
       "Artículo 51. Secretario."
+    ],
+    [
+      "BOE-A-2011-15938",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
+      "Artículo único. Modificación de la Ley 22/2003, de 9 de"
     ]
   ],
   "vinculada": [
@@ -24427,6 +24451,18 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-5",
       "Artículo 5. Dirección General del Instituto de Turismo "
+    ],
+    [
+      "BOE-A-2011-18541",
+      "title3",
+      "art-19",
+      "Artículo 19. Difusión de los documentos de archivo y de"
+    ],
+    [
+      "BOE-A-2011-17560",
+      "title2",
+      "art-6",
+      "Artículo 6. Coordinación en materia de reutilización de"
     ]
   ],
   "viabilidad": [
@@ -32327,6 +32363,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title4",
       "art-18",
       "Artículo 18. Extinción del contrato de trabajo."
+    ],
+    [
+      "BOE-A-2011-15938",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
+      "Artículo único. Modificación de la Ley 22/2003, de 9 de"
     ]
   ],
   "vigesimoquinta": [
@@ -41683,6 +41725,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title2",
       "art-27",
       "Artículo 27. Emplazamientos y comunicaciones judiciales"
+    ],
+    [
+      "BOE-A-2011-15723",
+      "title1",
+      "art-6",
+      "Artículo 6. Autoridades competentes y competencias."
     ]
   ],
   "visiblemente": [
@@ -42227,6 +42275,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title5",
       "art-21",
       "Artículo 21. Entidades de dinero electrónico híbridas."
+    ],
+    [
+      "BOE-A-2011-15938",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
+      "Artículo único. Modificación de la Ley 22/2003, de 9 de"
     ]
   ],
   "vial": [
@@ -43269,6 +43323,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-7",
       "Artículo 7. Instalación de despachos."
+    ],
+    [
+      "BOE-A-2011-18143",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación del Archivo General e Histórico de"
     ]
   ],
   "vicepresidentes": [
@@ -44051,6 +44111,54 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-4",
       "Artículo 4. Composición del Pleno."
+    ],
+    [
+      "BOE-A-2011-17178",
+      "title1",
+      "art-4",
+      "Artículo 4. Composición del Pleno."
+    ],
+    [
+      "BOE-A-2011-17175",
+      "title1",
+      "art-4",
+      "Artículo 4. Composición del Pleno."
+    ],
+    [
+      "BOE-A-2011-17176",
+      "title1",
+      "art-4",
+      "Artículo 4. Composición del Pleno."
+    ],
+    [
+      "BOE-A-2011-17177",
+      "title1",
+      "art-4",
+      "Artículo 4. Composición del Pleno."
+    ],
+    [
+      "BOE-A-2011-14557",
+      "title2",
+      "art-3",
+      "Artículo 3. Miembros del Consejo."
+    ],
+    [
+      "BOE-A-2011-14557",
+      "title2",
+      "art-4",
+      "Artículo 4. Presidente y Vicepresidentes."
+    ],
+    [
+      "BOE-A-2011-14557",
+      "title2",
+      "art-6",
+      "Artículo 6. Secretaría del Consejo."
+    ],
+    [
+      "BOE-A-2011-14557",
+      "title3",
+      "art-11",
+      "Artículo 11. El Pleno."
     ]
   ],
   "vinculan": [
@@ -45383,6 +45491,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title6",
       "art-96",
       "Artículo 96. Requisitos de los agentes y apoderados."
+    ],
+    [
+      "BOE-A-2011-15938",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
+      "Artículo único. Modificación de la Ley 22/2003, de 9 de"
     ]
   ],
   "vicepresidencia": [
@@ -47627,6 +47741,18 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-13-1985-de-25-de-may",
       "Artículo primero. Modificación de la Ley 13/1985, de 25"
+    ],
+    [
+      "BOE-A-2011-15937",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-de-enjuiciamiento-cr",
+      "Artículo primero. Modificación de la Ley de Enjuiciamie"
+    ],
+    [
+      "BOE-A-2011-15938",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
+      "Artículo único. Modificación de la Ley 22/2003, de 9 de"
     ]
   ],
   "viniendo": [
@@ -51557,6 +51683,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title4",
       "art-8",
       "Artículo 8. Modificación del Real Decreto-ley 6/2012, d"
+    ],
+    [
+      "BOE-A-2011-15938",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
+      "Artículo único. Modificación de la Ley 22/2003, de 9 de"
     ]
   ],
   "vincular": [
@@ -57679,6 +57811,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title5",
       "art-27",
       "Artículo 27. Modificación de la Ley 1/2004, de 21 de di"
+    ],
+    [
+      "BOE-A-2011-15624",
+      "title5",
+      "art-20",
+      "Artículo 20. Ingresos por acceso a las colecciones y ce"
     ]
   ],
   "visuales": [
@@ -60285,6 +60423,30 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title2",
       "art-11",
       "Artículo 11. Actuación en España de entidades de dinero"
+    ],
+    [
+      "BOE-A-2011-13317",
+      "title1",
+      "art-5",
+      "Artículo 5. Técnico Superior."
+    ],
+    [
+      "BOE-A-2011-13317",
+      "title1",
+      "art-6",
+      "Artículo 6. Nivel de Grado."
+    ],
+    [
+      "BOE-A-2011-13317",
+      "title1",
+      "art-7",
+      "Artículo 7. Nivel de Máster."
+    ],
+    [
+      "BOE-A-2011-13317",
+      "title1",
+      "art-8",
+      "Artículo 8. Nivel de Doctor."
     ]
   ],
   "viajen": [
@@ -62489,6 +62651,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "articulo-cuarto-modificacion-de-la-ley-24-1988-de-28-de-juli",
       "Artículo cuarto. Modificación de la Ley 24/1988, de 28 "
+    ],
+    [
+      "BOE-A-2011-17173",
+      "title1",
+      "art-4",
+      "Artículo 4. Acreditación de la situación legal de cese "
     ]
   ],
   "vinculaciones": [
@@ -62969,6 +63137,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "articulo-primero-modificacion-del-texto-refundido-de-la-ley-",
       "Artículo primero. Modificación del texto refundido de l"
+    ],
+    [
+      "BOE-A-2011-17560",
+      "title3",
+      "art-7",
+      "Artículo 7. Condiciones generales de puesta a disposici"
     ]
   ],
   "viese": [
@@ -64631,6 +64805,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title3",
       "art-9",
       "Artículo 9. Objetivos generales."
+    ],
+    [
+      "BOE-A-2011-15624",
+      "title1",
+      "art-3",
+      "Artículo 3. Objetivos y fines."
     ]
   ],
   "viario": [
@@ -65943,6 +66123,24 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title6",
       "art-21",
       "Artículo 21. Caracterización de los donantes y los órga"
+    ],
+    [
+      "BOE-A-2011-15723",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2011-15723",
+      "title2",
+      "art-14",
+      "Artículo 14. Documentación."
+    ],
+    [
+      "BOE-A-2011-15723",
+      "title5",
+      "art-30",
+      "Artículo 30. Medidas generales de protección física de "
     ]
   ],
   "videos": [
@@ -69387,6 +69585,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "articulo-unico-modificacion-del-reglamento-de-los-impuestos-",
       "Artículo único. Modificación del Reglamento de los Impu"
+    ],
+    [
+      "BOE-A-2011-14223",
+      "title1",
+      "art-6",
+      "Artículo 6. Etiquetado de los disolventes de extracción"
     ]
   ],
   "vispera": [
@@ -69827,6 +70031,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title4",
       "art-51",
       "Artículo 51. Criterios que deben de cumplir los medicam"
+    ],
+    [
+      "BOE-A-2011-14223",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito de aplicación."
     ]
   ],
   "vitalizantes": [
@@ -70987,6 +71197,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title2",
       "art-7",
       "Artículo 7. Entorno profesional."
+    ],
+    [
+      "BOE-A-2011-17629",
+      "title4",
+      "art-10",
+      "Articulo 10. Clases de explotaciones rurales."
     ]
   ],
   "visitan": [
@@ -73703,6 +73919,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title6",
       "art-78",
       "Artículo 78. Coeficientes correctores de aplicación a l"
+    ],
+    [
+      "BOE-A-2011-17176",
+      "title1",
+      "art-5",
+      "Artículo 5. Distribución de vocales."
     ]
   ],
   "visitante": [
@@ -75233,6 +75455,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title20",
       "art-20-3",
       "Artículo 20. Almacenamiento en edificios."
+    ],
+    [
+      "BOE-A-2011-15723",
+      "title5",
+      "art-31",
+      "Artículo 31. Medidas generales de protección física en "
     ]
   ],
   "visionados": [
@@ -75845,6 +76073,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title7",
       "art-142",
       "Artículo 142. Finalización de las medidas adoptadas en "
+    ],
+    [
+      "BOE-A-2011-15723",
+      "title5",
+      "art-38",
+      "Artículo 38. Niveles mínimos de protección física para "
     ]
   ],
   "viejos": [
@@ -80717,6 +80951,14 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title2",
       "art-1",
       "Artículo 1. Naturaleza, adscripción y denominación."
+    ]
+  ],
+  "vinculandoles": [
+    [
+      "BOE-A-2011-17560",
+      "title3",
+      "art-8",
+      "Artículo 8. Modalidades de puesta a disposición de los "
     ]
   ]
 };

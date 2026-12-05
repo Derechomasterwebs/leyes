@@ -16201,6 +16201,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title2",
       "art-3",
       "Artículo 3. Procedimiento de concesión de las ayudas."
+    ],
+    [
+      "BOE-A-2011-15937",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-de-enjuiciamiento-cr",
+      "Artículo primero. Modificación de la Ley de Enjuiciamie"
     ]
   ],
   "encomiende": [
@@ -27041,6 +27047,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title6",
       "art-118",
       "Artículo 118. Sustitución."
+    ],
+    [
+      "BOE-A-2011-15938",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
+      "Artículo único. Modificación de la Ley 22/2003, de 9 de"
     ]
   ],
   "enfoque": [
@@ -43401,6 +43413,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title5",
       "art-93",
       "Artículo 93. Régimen de los fondos de inversión inmobil"
+    ],
+    [
+      "BOE-A-2011-15937",
+      "title1",
+      "articulo-cuarto-modificacion-de-la-ley-1-2000-de-7-de-enero-",
+      "Artículo cuarto. Modificación de la Ley 1/2000, de 7 de"
     ]
   ],
   "enmarcadas": [
@@ -48397,6 +48415,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title5",
       "art-21",
       "Artículo 21. Entidades de dinero electrónico híbridas."
+    ],
+    [
+      "BOE-A-2011-15723",
+      "title1",
+      "art-5",
+      "Artículo 5. Tratamiento de la información."
     ]
   ],
   "entregando": [
@@ -50781,6 +50805,24 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title1",
       "art-3",
       "Artículo 3. Modificación del Reglamento General sobre c"
+    ],
+    [
+      "BOE-A-2011-16819",
+      "title1",
+      "art-2",
+      "Artículo 2. Actos de encuadramiento."
+    ],
+    [
+      "BOE-A-2011-15625",
+      "title3",
+      "art-10",
+      "Artículo 10. Medidas en materia de Seguridad Social."
+    ],
+    [
+      "BOE-A-2011-15038",
+      "title1",
+      "art-3",
+      "Artículo 3. Particularidades en el encuadramiento de lo"
     ]
   ],
   "encargarse": [
@@ -52577,6 +52619,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title7",
       "art-110",
       "Artículo 110. Información a suministrar por las Corpora"
+    ],
+    [
+      "BOE-A-2011-17629",
+      "title4",
+      "art-17",
+      "Artículo 17. Factor de corrección por localización."
     ]
   ],
   "entienden": [
@@ -61585,6 +61633,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title4",
       "art-32",
       "Artículo 32. Distribución de resultados."
+    ],
+    [
+      "BOE-A-2011-15938",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
+      "Artículo único. Modificación de la Ley 22/2003, de 9 de"
     ]
   ],
   "enunciado": [
@@ -66693,6 +66747,24 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title2",
       "art-8",
       "Artículo 8. Prospectiva del título en el sector o secto"
+    ],
+    [
+      "BOE-A-2011-18541",
+      "title3",
+      "art-17",
+      "Artículo 17. Enriquecimiento del patrimonio documental."
+    ],
+    [
+      "BOE-A-2011-17629",
+      "title4",
+      "art-10",
+      "Articulo 10. Clases de explotaciones rurales."
+    ],
+    [
+      "BOE-A-2011-15624",
+      "title1",
+      "art-3",
+      "Artículo 3. Objetivos y fines."
     ]
   ],
   "envases": [
@@ -69223,6 +69295,18 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-16-1987-de-30-de-jul",
       "Artículo primero. Modificación de la Ley 16/1987, de 30"
+    ],
+    [
+      "BOE-A-2011-18541",
+      "title4",
+      "art-26",
+      "Artículo 26. Acceso restringido."
+    ],
+    [
+      "BOE-A-2011-15723",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "enumerados": [
@@ -71203,6 +71287,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title1",
       "art-1",
       "Artículo 1. Creación de la entidad ADIF-Alta Velocidad."
+    ],
+    [
+      "BOE-A-2011-15624",
+      "title5",
+      "art-26",
+      "Artículo 26. Asistencia jurídica."
     ]
   ],
   "encontrandose": [
@@ -79163,6 +79253,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title10",
       "art-147",
       "Artículo 147. Deber de actuación en interés de las IIC "
+    ],
+    [
+      "BOE-A-2011-18541",
+      "title3",
+      "art-19",
+      "Artículo 19. Difusión de los documentos de archivo y de"
     ]
   ],
   "enumera": [
@@ -82095,6 +82191,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title6",
       "art-69",
       "Artículo 69. Sujeto pasivo en las adquisiciones intraco"
+    ],
+    [
+      "BOE-A-2011-15938",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
+      "Artículo único. Modificación de la Ley 22/2003, de 9 de"
     ]
   ],
   "enclavadas": [
@@ -83541,6 +83643,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title1",
       "art-12",
       "Artículo 12. Derecho de desistimiento."
+    ],
+    [
+      "BOE-A-2011-18541",
+      "title3",
+      "art-18",
+      "Artículo 18. Medidas de fomento del patrimonio document"
     ]
   ],
   "envien": [
@@ -86371,6 +86479,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title11",
       "art-51",
       "Artículo 51. Gestión de los envases vacíos y restos de "
+    ],
+    [
+      "BOE-A-2011-15723",
+      "title7",
+      "art-43",
+      "Artículo 43. Acta de inspección."
     ]
   ],
   "encuentro": [
@@ -86770,6 +86884,30 @@ window.BOE_SEARCH_SHARDS["en"] = {
     ],
     [
       "BOE-A-2011-19208",
+      "title1",
+      "art-3",
+      "Artículo 3. Estructura."
+    ],
+    [
+      "BOE-A-2011-17178",
+      "title1",
+      "art-3",
+      "Artículo 3. Estructura."
+    ],
+    [
+      "BOE-A-2011-17175",
+      "title1",
+      "art-3",
+      "Artículo 3. Estructura."
+    ],
+    [
+      "BOE-A-2011-17176",
+      "title1",
+      "art-3",
+      "Artículo 3. Estructura."
+    ],
+    [
+      "BOE-A-2011-17177",
       "title1",
       "art-3",
       "Artículo 3. Estructura."
@@ -88889,6 +89027,24 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title4",
       "art-39",
       "Artículo 39. Determinación inicial de las pensiones del"
+    ],
+    [
+      "BOE-A-2011-15938",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
+      "Artículo único. Modificación de la Ley 22/2003, de 9 de"
+    ],
+    [
+      "BOE-A-2011-15723",
+      "title5",
+      "art-29",
+      "Artículo 29. Medidas generales de protección física."
+    ],
+    [
+      "BOE-A-2011-15723",
+      "title5",
+      "art-35",
+      "Artículo 35. Medidas generales de protección física de "
     ]
   ],
   "enfermeria": [
@@ -92745,6 +92901,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title2",
       "art-18",
       "Artículo 18. Diseño y fabricación de emisiones."
+    ],
+    [
+      "BOE-A-2011-15723",
+      "title5",
+      "art-29",
+      "Artículo 29. Medidas generales de protección física."
     ]
   ],
   "entorpezca": [
@@ -96645,6 +96807,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title2",
       "art-7",
       "Artículo 7. Entorno profesional."
+    ],
+    [
+      "BOE-A-2011-15723",
+      "title5",
+      "art-30",
+      "Artículo 30. Medidas generales de protección física de "
     ]
   ],
   "ensenas": [
@@ -100761,6 +100929,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title3",
       "art-31",
       "Artículo 31. Retribuciones de los miembros de las Carre"
+    ],
+    [
+      "BOE-A-2011-18143",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación del Archivo General e Histórico de"
     ]
   ],
   "entable": [
@@ -101305,6 +101479,18 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title5",
       "art-17",
       "Artículo 17. Régimen del personal directivo."
+    ],
+    [
+      "BOE-A-2011-17629",
+      "title4",
+      "art-9",
+      "Artículo 9. Cálculo de la renta de la explotación."
+    ],
+    [
+      "BOE-A-2011-17170",
+      "title1",
+      "art-11",
+      "Artículo 11. Medidas laborales y de Seguridad Social pa"
     ]
   ],
   "enviadas": [
@@ -103049,6 +103235,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title1",
       "articulo-segundo-modificacion-de-la-ley-1-2000-de-7-de-enero",
       "Artículo segundo. Modificación de la Ley 1/2000, de 7 d"
+    ],
+    [
+      "BOE-A-2011-15937",
+      "title1",
+      "articulo-cuarto-modificacion-de-la-ley-1-2000-de-7-de-enero-",
+      "Artículo cuarto. Modificación de la Ley 1/2000, de 7 de"
     ]
   ],
   "enervacion": [
@@ -103117,6 +103309,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title1",
       "articulo-segundo-modificacion-de-la-ley-1-2000-de-7-de-enero",
       "Artículo segundo. Modificación de la Ley 1/2000, de 7 d"
+    ],
+    [
+      "BOE-A-2011-15937",
+      "title1",
+      "articulo-cuarto-modificacion-de-la-ley-1-2000-de-7-de-enero-",
+      "Artículo cuarto. Modificación de la Ley 1/2000, de 7 de"
     ]
   ],
   "enervada": [
@@ -103137,6 +103335,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title1",
       "articulo-segundo-modificacion-de-la-ley-1-2000-de-7-de-enero",
       "Artículo segundo. Modificación de la Ley 1/2000, de 7 d"
+    ],
+    [
+      "BOE-A-2011-15937",
+      "title1",
+      "articulo-cuarto-modificacion-de-la-ley-1-2000-de-7-de-enero-",
+      "Artículo cuarto. Modificación de la Ley 1/2000, de 7 de"
     ]
   ],
   "enervar": [
@@ -103195,6 +103399,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title1",
       "articulo-segundo-modificacion-de-la-ley-1-2000-de-7-de-enero",
       "Artículo segundo. Modificación de la Ley 1/2000, de 7 d"
+    ],
+    [
+      "BOE-A-2011-15937",
+      "title1",
+      "articulo-cuarto-modificacion-de-la-ley-1-2000-de-7-de-enero-",
+      "Artículo cuarto. Modificación de la Ley 1/2000, de 7 de"
     ]
   ],
   "entendiere": [
@@ -103335,6 +103545,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title1",
       "articulo-segundo-modificacion-del-codigo-civil",
       "Artículo segundo. Modificación del Código Civil."
+    ],
+    [
+      "BOE-A-2011-15937",
+      "title1",
+      "articulo-cuarto-modificacion-de-la-ley-1-2000-de-7-de-enero-",
+      "Artículo cuarto. Modificación de la Ley 1/2000, de 7 de"
     ]
   ],
   "encontrada": [
@@ -103603,6 +103819,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title7",
       "art-29",
       "Artículo 29. Excedente."
+    ],
+    [
+      "BOE-A-2011-15937",
+      "title1",
+      "articulo-cuarto-modificacion-de-la-ley-1-2000-de-7-de-enero-",
+      "Artículo cuarto. Modificación de la Ley 1/2000, de 7 de"
     ]
   ],
   "enerven": [
@@ -109231,6 +109453,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title4",
       "art-42",
       "Artículo 42. De los equipos de intervención."
+    ],
+    [
+      "BOE-A-2011-15723",
+      "title5",
+      "art-30",
+      "Artículo 30. Medidas generales de protección física de "
     ]
   ],
   "encubrimiento": [
@@ -110255,6 +110483,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
       "Artículo único. Modificación de la Ley 22/2003, de 9 de"
+    ],
+    [
+      "BOE-A-2011-15938",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
+      "Artículo único. Modificación de la Ley 22/2003, de 9 de"
     ]
   ],
   "enajenara": [
@@ -111193,6 +111427,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title2",
       "art-9",
       "Artículo 9. Herramientas regulatorias para el cálculo d"
+    ],
+    [
+      "BOE-A-2011-17560",
+      "title2",
+      "art-5",
+      "Artículo 5. Catálogo de Información Pública reutilizabl"
     ]
   ],
   "entrevistarse": [
@@ -111415,6 +111655,24 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title1",
       "art-2",
       "Artículo 2. Registro Nacional de Infracciones Graves a "
+    ],
+    [
+      "BOE-A-2011-17837",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2011-17837",
+      "title1",
+      "art-5",
+      "Artículo 5. Cobertura contra reclamaciones de derecho m"
+    ],
+    [
+      "BOE-A-2011-14222",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-1-2000-de-7-de-enero-d",
+      "Artículo único. Modificación de la Ley 1/2000, de 7 de "
     ]
   ],
   "enmendaba": [
@@ -112955,6 +113213,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title3",
       "art-5",
       "Artículo 5. Requisitos de la información alimentaria ob"
+    ],
+    [
+      "BOE-A-2011-14223",
+      "title1",
+      "art-6",
+      "Artículo 6. Etiquetado de los disolventes de extracción"
     ]
   ],
   "encaminen": [
@@ -114179,6 +114443,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2011-15723",
+      "title1",
+      "art-6",
+      "Artículo 6. Autoridades competentes y competencias."
     ]
   ],
   "enfocada": [
@@ -114245,6 +114515,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2011-15723",
+      "title5",
+      "art-33",
+      "Artículo 33. Control y contabilidad de los materiales n"
     ]
   ],
   "encapsulada": [
@@ -114803,6 +115079,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title1",
       "articulo-segundo-modificacion-del-codigo-civil",
       "Artículo segundo. Modificación del Código Civil."
+    ],
+    [
+      "BOE-A-2011-15723",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "enmascaramiento": [
@@ -115821,6 +116103,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title5",
       "art-15",
       "Artículo 15. Destino de los bienes, medios e instrument"
+    ],
+    [
+      "BOE-A-2011-18458",
+      "title1",
+      "art-7",
+      "Artículo 7. Aplicación del Plan General de Contabilidad"
     ]
   ],
   "encamine": [
@@ -116195,6 +116483,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title7",
       "art-29",
       "Artículo 29. Inspección de buques pesqueros con pabelló"
+    ],
+    [
+      "BOE-A-2011-15723",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "encarnan": [
@@ -116359,6 +116653,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title9",
       "art-38-5",
       "Artículo 38. Ocupación o utilización de terrenos de dom"
+    ],
+    [
+      "BOE-A-2011-17629",
+      "title4",
+      "art-10",
+      "Articulo 10. Clases de explotaciones rurales."
     ]
   ],
   "enmedio": [
@@ -117855,6 +118155,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title1",
       "art-4",
       "Artículo 4. Requisitos de los proyectos de inversión y "
+    ],
+    [
+      "BOE-A-2011-15567",
+      "title2",
+      "art-10",
+      "Artículo 10. Definición y ámbito de aplicación."
     ]
   ],
   "enlazaran": [
@@ -118185,6 +118491,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title32",
       "art-1653",
       "Artículo 1653."
+    ],
+    [
+      "BOE-A-2011-17629",
+      "title4",
+      "art-9",
+      "Artículo 9. Cálculo de la renta de la explotación."
     ]
   ],
   "enfiteutica": [
@@ -118475,6 +118787,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title14",
       "art-163",
       "Artículo 163."
+    ],
+    [
+      "BOE-A-2011-15723",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "encausada": [
@@ -119347,6 +119665,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title1",
       "articulo-tercero-modificacion-de-las-normas-para-la-formulac",
       "Artículo tercero. Modificación de las Normas para la Fo"
+    ],
+    [
+      "BOE-A-2011-16173",
+      "title2",
+      "art-8",
+      "Artículo 8. Garantía de depósitos."
     ]
   ],
   "enerva": [
@@ -121331,6 +121655,14 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title3",
       "art-9",
       "Artículo 9. Objetivos generales."
+    ]
+  ],
+  "encapsulado": [
+    [
+      "BOE-A-2011-15723",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ]
 };

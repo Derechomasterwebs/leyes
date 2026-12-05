@@ -19423,6 +19423,18 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title1",
       "articulo-septimo-modificacion-de-la-ley-5-2005-de-22-de-abri",
       "Artículo séptimo. Modificación de la Ley 5/2005, de 22 "
+    ],
+    [
+      "BOE-A-2011-18541",
+      "title3",
+      "art-11",
+      "Artículo 11. Archivo intermedio."
+    ],
+    [
+      "BOE-A-2011-18541",
+      "title3",
+      "art-12",
+      "Artículo 12. Archivos históricos."
     ]
   ],
   "elaborada": [
@@ -20235,6 +20247,18 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title1",
       "art-2",
       "Artículo 2. Modificación de la Ley 34/1998, de 7 de oct"
+    ],
+    [
+      "BOE-A-2011-16175",
+      "title1",
+      "art-6",
+      "Artículo 6. Responsabilidades de los proveedores."
+    ],
+    [
+      "BOE-A-2011-14021",
+      "title1",
+      "art-8",
+      "Artículo 8. Elaboración de la Estrategia de Coordinació"
     ]
   ],
   "electronicas": [
@@ -36229,6 +36253,18 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title1",
       "art-12",
       "Artículo 12. Determinación de las unidades electorales "
+    ],
+    [
+      "BOE-A-2011-17975",
+      "title3",
+      "art-9",
+      "Artículo 9. Tiempo de trabajo."
+    ],
+    [
+      "BOE-A-2011-15624",
+      "title2",
+      "art-7",
+      "Artículo 7. Composición."
     ]
   ],
   "els": [
@@ -37997,6 +38033,18 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title2",
       "art-3",
       "Artículo 3. Modificación de la Ley 32/2003, de 3 de nov"
+    ],
+    [
+      "BOE-A-2011-15567",
+      "title1",
+      "art-9",
+      "Artículo 9. Informe anual nacional del estado de aplica"
+    ],
+    [
+      "BOE-A-2011-14021",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley 29/2006, de 26 de ju"
     ]
   ],
   "eleven": [
@@ -39239,6 +39287,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title1",
       "articulo-segundo-modificacion-de-la-ley-3-2009-de-3-de-abril",
       "Artículo segundo. Modificación de la Ley 3/2009, de 3 d"
+    ],
+    [
+      "BOE-A-2011-17170",
+      "title1",
+      "art-6",
+      "Artículo 6. Deducciones fiscales para la recuperación d"
     ]
   ],
   "elevado": [
@@ -50355,6 +50409,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title3",
       "art-9",
       "Artículo 9. Actualización de balances."
+    ],
+    [
+      "BOE-A-2011-14223",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "electrodomesticos": [
@@ -51735,6 +51795,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title1",
       "articulo-cuarto-modificacion-del-real-decreto-1491-2011-de-2",
       "Artículo cuarto. Modificación del Real Decreto 1491/201"
+    ],
+    [
+      "BOE-A-2011-18458",
+      "title1",
+      "art-6",
+      "Artículo 6. Ámbito de aplicación de las normas de regis"
     ]
   ],
   "elaboradoras": [

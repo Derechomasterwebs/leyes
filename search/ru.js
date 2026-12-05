@@ -2741,6 +2741,18 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title5",
       "art-23",
       "Artículo 23. De las modalidades procesales"
+    ],
+    [
+      "BOE-A-2011-15937",
+      "title1",
+      "articulo-cuarto-modificacion-de-la-ley-1-2000-de-7-de-enero-",
+      "Artículo cuarto. Modificación de la Ley 1/2000, de 7 de"
+    ],
+    [
+      "BOE-A-2011-15938",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
+      "Artículo único. Modificación de la Ley 22/2003, de 9 de"
     ]
   ],
   "rurales": [
@@ -3917,6 +3929,30 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title3",
       "art-15",
       "Artículo 15. Entrada y registro en domicilio y edificio"
+    ],
+    [
+      "BOE-A-2011-17629",
+      "title3",
+      "art-5",
+      "Artículo 5. Edificaciones, construcciones e instalacion"
+    ],
+    [
+      "BOE-A-2011-17629",
+      "title5",
+      "art-19",
+      "Artículo 19. Valoración en situación de suelo urbanizad"
+    ],
+    [
+      "BOE-A-2011-17629",
+      "title5",
+      "art-22",
+      "Artículo 22. Valoración en situación de suelo urbanizad"
+    ],
+    [
+      "BOE-A-2011-17629",
+      "title5",
+      "art-25",
+      "Artículo 25. Valoración en situación de suelo urbanizad"
     ]
   ],
   "ruptura": [
@@ -4075,6 +4111,18 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-16-1987-de-30-de-jul",
       "Artículo primero. Modificación de la Ley 16/1987, de 30"
+    ],
+    [
+      "BOE-A-2011-17173",
+      "title1",
+      "art-8",
+      "Artículo 8. Acreditación de la situación legal de cese "
+    ],
+    [
+      "BOE-A-2011-15625",
+      "title2",
+      "art-8",
+      "Artículo 8. Extinción."
     ]
   ],
   "ruinosas": [
@@ -4451,6 +4499,12 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title9",
       "art-16",
       "Artículo 16. Modificación del Texto Refundido de la Ley"
+    ],
+    [
+      "BOE-A-2011-15937",
+      "title1",
+      "articulo-cuarto-modificacion-de-la-ley-1-2000-de-7-de-enero-",
+      "Artículo cuarto. Modificación de la Ley 1/2000, de 7 de"
     ]
   ],
   "rusticos": [
@@ -4885,6 +4939,12 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title7",
       "art-92",
       "Artículo 92. Participación de los municipios en los tri"
+    ],
+    [
+      "BOE-A-2011-17629",
+      "title3",
+      "art-6",
+      "Artículo 6. Ámbito de las valoraciones y criterios gene"
     ]
   ],
   "ruedas": [

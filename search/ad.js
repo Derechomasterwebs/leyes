@@ -15403,6 +15403,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title1",
       "art-7",
       "Artículo 7. La Delegación del Gobierno para el Plan Nac"
+    ],
+    [
+      "BOE-A-2011-15938",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
+      "Artículo único. Modificación de la Ley 22/2003, de 9 de"
     ]
   ],
   "adecuadamente": [
@@ -37275,6 +37281,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title2",
       "art-17",
       "Artículo 17. Módulo económico de distribución de fondos"
+    ],
+    [
+      "BOE-A-2011-14021",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley 29/2006, de 26 de ju"
     ]
   ],
   "adoptaran": [
@@ -40383,6 +40395,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title2",
       "art-5",
       "Artículo 5. Sujeción al Código de Buenas Prácticas."
+    ],
+    [
+      "BOE-A-2011-16173",
+      "title2",
+      "art-9",
+      "Artículo 9. Otras garantías."
     ]
   ],
   "adulto": [
@@ -43173,6 +43191,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title1",
       "art-2",
       "Artículo 2. Secretaría de Estado de Servicios Sociales "
+    ],
+    [
+      "BOE-A-2011-15567",
+      "title1",
+      "art-6",
+      "Artículo 6. Duración, compromisos y contraprestaciones "
     ]
   ],
   "advertidos": [
@@ -50659,6 +50683,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title1",
       "art-6",
       "Artículo 6. Modificación de los Estatutos sociales."
+    ],
+    [
+      "BOE-A-2011-17173",
+      "title2",
+      "art-11",
+      "Artículo 11. Solicitud y nacimiento del derecho a la pr"
     ]
   ],
   "adecua": [
@@ -51455,6 +51485,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title3",
       "art-11",
       "Artículo 11. Bonificación de derechos arancelarios"
+    ],
+    [
+      "BOE-A-2011-15723",
+      "title5",
+      "art-35",
+      "Artículo 35. Medidas generales de protección física de "
     ]
   ],
   "adoptandose": [
@@ -51667,6 +51703,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title7",
       "art-109",
       "Artículo 109. Normas de gestión presupuestaria de deter"
+    ],
+    [
+      "BOE-A-2011-17629",
+      "title4",
+      "art-7",
+      "Artículo 7. Valoración en situación de suelo rural."
     ]
   ],
   "adscritas": [
@@ -54613,6 +54655,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title3",
       "art-11",
       "Artículo 11. Condiciones para ejercer de mediador."
+    ],
+    [
+      "BOE-A-2011-15938",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
+      "Artículo único. Modificación de la Ley 22/2003, de 9 de"
     ]
   ],
   "adquiriran": [
@@ -64421,6 +64469,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title3",
       "art-14",
       "Artículo 14. Negociación colectiva."
+    ],
+    [
+      "BOE-A-2011-14190",
+      "title1",
+      "art-8",
+      "Artículo 8. Actualización de los tiempos máximos de acc"
     ]
   ],
   "adherirse": [
@@ -64951,6 +65005,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title6",
       "art-124",
       "Artículo 124. Comunicación de la apertura de sucursales"
+    ],
+    [
+      "BOE-A-2011-18541",
+      "title3",
+      "art-19",
+      "Artículo 19. Difusión de los documentos de archivo y de"
     ]
   ],
   "adicionalmente": [
@@ -68539,6 +68599,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title2",
       "art-18",
       "Artículo 18. Cambio de denominación."
+    ],
+    [
+      "BOE-A-2011-15624",
+      "title5",
+      "art-18",
+      "Artículo 18. Régimen de contratación."
     ]
   ],
   "adjudicados": [
@@ -70363,6 +70429,18 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title1",
       "art-12",
       "Artículo 12. Dirección General de Cartera Básica de Ser"
+    ],
+    [
+      "BOE-A-2011-18541",
+      "title3",
+      "art-13",
+      "Artículo 13. Coordinación archivística."
+    ],
+    [
+      "BOE-A-2011-15723",
+      "title4",
+      "art-27",
+      "Artículo 27. Creación del Registro."
     ]
   ],
   "adscribira": [
@@ -71217,6 +71295,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title1",
       "art-7",
       "Artículo 7. La Delegación del Gobierno para el Plan Nac"
+    ],
+    [
+      "BOE-A-2011-15937",
+      "title1",
+      "articulo-cuarto-modificacion-de-la-ley-1-2000-de-7-de-enero-",
+      "Artículo cuarto. Modificación de la Ley 1/2000, de 7 de"
     ]
   ],
   "aduana": [
@@ -75919,6 +76003,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title2",
       "art-3",
       "Artículo 3. Modificación de la Ley 32/2003, de 3 de nov"
+    ],
+    [
+      "BOE-A-2011-15815",
+      "title1",
+      "art-4",
+      "Artículo 4. Financiación de los desguaces."
     ]
   ],
   "adopta": [
@@ -76377,6 +76467,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title1",
       "art-2",
       "Artículo 2. Predicción de aportaciones mensuales."
+    ],
+    [
+      "BOE-A-2011-17975",
+      "title3",
+      "art-11",
+      "Artículo 11. Extinción del contrato."
     ]
   ],
   "adjudica": [
@@ -79409,6 +79505,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title1",
       "articulo-unico-modificacion-del-reglamento-de-los-impuestos-",
       "Artículo único. Modificación del Reglamento de los Impu"
+    ],
+    [
+      "BOE-A-2011-15938",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
+      "Artículo único. Modificación de la Ley 22/2003, de 9 de"
     ]
   ],
   "adheridos": [
@@ -82787,6 +82889,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-16-1987-de-30-de-jul",
       "Artículo primero. Modificación de la Ley 16/1987, de 30"
+    ],
+    [
+      "BOE-A-2011-13317",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "admitirse": [
@@ -83401,6 +83509,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title5",
       "art-23",
       "Artículo 23. De las modalidades procesales"
+    ],
+    [
+      "BOE-A-2011-15938",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
+      "Artículo único. Modificación de la Ley 22/2003, de 9 de"
     ]
   ],
   "adheridas": [
@@ -83907,6 +84021,30 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title1",
       "art-8",
       "Artículo 8. Designación del vocal representante de los "
+    ],
+    [
+      "BOE-A-2011-16173",
+      "title1",
+      "art-5",
+      "Artículo 5. Entidades adheridas."
+    ],
+    [
+      "BOE-A-2011-16173",
+      "title1",
+      "art-6",
+      "Artículo 6. Patrimonio."
+    ],
+    [
+      "BOE-A-2011-16173",
+      "title1",
+      "art-7",
+      "Artículo 7. Comisión Gestora."
+    ],
+    [
+      "BOE-A-2011-16173",
+      "title2",
+      "art-11",
+      "Artículo 11. Medidas de apoyo a la resolución de una en"
     ]
   ],
   "admisibles": [
@@ -87977,6 +88115,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title10",
       "art-145",
       "Artículo 145. Régimen específico de los conflictos de i"
+    ],
+    [
+      "BOE-A-2011-16173",
+      "title1",
+      "art-7",
+      "Artículo 7. Comisión Gestora."
     ]
   ],
   "adaptan": [
@@ -88421,6 +88565,18 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title1",
       "articulo-segundo-modificacion-de-la-ley-1-2000-de-7-de-enero",
       "Artículo segundo. Modificación de la Ley 1/2000, de 7 d"
+    ],
+    [
+      "BOE-A-2011-15937",
+      "title1",
+      "articulo-cuarto-modificacion-de-la-ley-1-2000-de-7-de-enero-",
+      "Artículo cuarto. Modificación de la Ley 1/2000, de 7 de"
+    ],
+    [
+      "BOE-A-2011-15938",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
+      "Artículo único. Modificación de la Ley 22/2003, de 9 de"
     ]
   ],
   "adjudicatarias": [
@@ -89845,6 +90001,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title1",
       "art-2",
       "Artículo 2. Modificación de la Ley 34/1998, de 7 de oct"
+    ],
+    [
+      "BOE-A-2011-15937",
+      "title1",
+      "articulo-cuarto-modificacion-de-la-ley-1-2000-de-7-de-enero-",
+      "Artículo cuarto. Modificación de la Ley 1/2000, de 7 de"
     ]
   ],
   "adquirente": [
@@ -90893,6 +91055,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title3",
       "articulo-cuarto-modificacion-del-texto-refundido-de-la-ley-g",
       "Artículo cuarto. Modificación del texto refundido de la"
+    ],
+    [
+      "BOE-A-2011-15723",
+      "title2",
+      "art-15",
+      "Artículo 15. Cese de actividades."
     ]
   ],
   "adjudique": [
@@ -95089,6 +95257,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title5",
       "art-27",
       "Artículo 27. Actas de la sesiones."
+    ],
+    [
+      "BOE-A-2011-16175",
+      "title1",
+      "art-7",
+      "Artículo 7. Responsabilidades de los distribuidores."
     ]
   ],
   "advertiran": [
@@ -96743,6 +96917,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title3",
       "art-36",
       "Artículo 36. Requisitos para la determinación o modific"
+    ],
+    [
+      "BOE-A-2011-15938",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
+      "Artículo único. Modificación de la Ley 22/2003, de 9 de"
     ]
   ],
   "adjudicando": [
@@ -97671,6 +97851,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title2",
       "art-3",
       "Artículo 3. Definición del umbral de exclusión."
+    ],
+    [
+      "BOE-A-2011-15938",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
+      "Artículo único. Modificación de la Ley 22/2003, de 9 de"
     ]
   ],
   "adyacentes": [
@@ -98457,6 +98643,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title5",
       "art-79",
       "Artículo 79. Fondos de inversión cotizados y SICAV índi"
+    ],
+    [
+      "BOE-A-2011-15938",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
+      "Artículo único. Modificación de la Ley 22/2003, de 9 de"
     ]
   ],
   "adorno": [
@@ -100383,6 +100575,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2011-13317",
+      "title1",
+      "art-7",
+      "Artículo 7. Nivel de Máster."
     ]
   ],
   "adoptivos": [
@@ -102085,6 +102283,24 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title1",
       "art-2",
       "Artículo 2. Modificación del Real Decreto 661/2007, de "
+    ],
+    [
+      "BOE-A-2011-15723",
+      "title2",
+      "art-23",
+      "Artículo 23. Renovación de la autorización."
+    ],
+    [
+      "BOE-A-2011-15723",
+      "title4",
+      "art-28",
+      "Artículo 28. Inscripción en el Registro."
+    ],
+    [
+      "BOE-A-2011-15723",
+      "title5",
+      "art-35",
+      "Artículo 35. Medidas generales de protección física de "
     ]
   ],
   "adjuntado": [
@@ -107415,6 +107631,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title5",
       "art-22",
       "Artículo 22. Requisitos de formación en la distribución"
+    ],
+    [
+      "BOE-A-2011-15937",
+      "title1",
+      "articulo-cuarto-modificacion-de-la-ley-1-2000-de-7-de-enero-",
+      "Artículo cuarto. Modificación de la Ley 1/2000, de 7 de"
     ]
   ],
   "admitan": [
@@ -109323,6 +109545,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title1",
       "art-10",
       "Artículo 10. Régimen sancionador."
+    ],
+    [
+      "BOE-A-2011-14223",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito de aplicación."
     ]
   ],
   "adaptables": [
@@ -109939,6 +110167,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title1",
       "articulo-segundo-modificacion-de-la-ley-1-2000-de-7-de-enero",
       "Artículo segundo. Modificación de la Ley 1/2000, de 7 d"
+    ],
+    [
+      "BOE-A-2011-15937",
+      "title1",
+      "articulo-cuarto-modificacion-de-la-ley-1-2000-de-7-de-enero-",
+      "Artículo cuarto. Modificación de la Ley 1/2000, de 7 de"
     ]
   ],
   "adjuntaran": [
@@ -110739,6 +110973,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title1",
       "art-20",
       "Artículo 20. Justificación de las subvenciones."
+    ],
+    [
+      "BOE-A-2011-15937",
+      "title1",
+      "articulo-cuarto-modificacion-de-la-ley-1-2000-de-7-de-enero-",
+      "Artículo cuarto. Modificación de la Ley 1/2000, de 7 de"
     ]
   ],
   "aduzcan": [
@@ -110809,6 +111049,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title5",
       "art-110",
       "Artículo 110."
+    ],
+    [
+      "BOE-A-2011-15937",
+      "title1",
+      "articulo-cuarto-modificacion-de-la-ley-1-2000-de-7-de-enero-",
+      "Artículo cuarto. Modificación de la Ley 1/2000, de 7 de"
     ]
   ],
   "aduce": [
@@ -114697,6 +114943,18 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title1",
       "art-2",
       "Artículo 2. Modificación de la Ley 34/1998, de 7 de oct"
+    ],
+    [
+      "BOE-A-2011-15937",
+      "title1",
+      "articulo-segundo-modificacion-de-la-ley-28-1998-de-13-de-jul",
+      "Artículo segundo. Modificación de la Ley 28/1998, de 13"
+    ],
+    [
+      "BOE-A-2011-15938",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
+      "Artículo único. Modificación de la Ley 22/2003, de 9 de"
     ]
   ],
   "adenda": [
@@ -114809,6 +115067,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title2",
       "art-11",
       "Artículo 11. Subsanación de la solicitud del deudor."
+    ],
+    [
+      "BOE-A-2011-15938",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
+      "Artículo único. Modificación de la Ley 22/2003, de 9 de"
     ]
   ],
   "admitiendola": [
@@ -114823,6 +115087,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title18",
       "art-644",
       "Artículo 644. Admisión a trámite."
+    ],
+    [
+      "BOE-A-2011-15938",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
+      "Artículo único. Modificación de la Ley 22/2003, de 9 de"
     ]
   ],
   "adhiere": [
@@ -115851,6 +116121,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title1",
       "art-3",
       "Artículo 3. Listado de especies alóctonas potencialment"
+    ],
+    [
+      "BOE-A-2011-14074",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "adjunten": [
@@ -116861,6 +117137,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title1",
       "art-1",
       "Artículo 1. Modificación de la Ley 54/1997, de 27 de no"
+    ],
+    [
+      "BOE-A-2011-15938",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
+      "Artículo único. Modificación de la Ley 22/2003, de 9 de"
     ]
   ],
   "admitirlo": [
@@ -117297,6 +117579,36 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title36",
       "art-613",
       "Artículo 613."
+    ],
+    [
+      "BOE-A-2011-15723",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2011-15723",
+      "title1",
+      "art-5",
+      "Artículo 5. Tratamiento de la información."
+    ],
+    [
+      "BOE-A-2011-15723",
+      "title5",
+      "art-29",
+      "Artículo 29. Medidas generales de protección física."
+    ],
+    [
+      "BOE-A-2011-15723",
+      "title5",
+      "art-30",
+      "Artículo 30. Medidas generales de protección física de "
+    ],
+    [
+      "BOE-A-2011-15723",
+      "title5",
+      "art-35",
+      "Artículo 35. Medidas generales de protección física de "
     ]
   ],
   "adblue": [
@@ -119831,6 +120143,30 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title2",
       "art-18",
       "Artículo 18. Diseño y fabricación de emisiones."
+    ]
+  ],
+  "adverada": [
+    [
+      "BOE-A-2011-17170",
+      "title1",
+      "art-4",
+      "Artículo 4. Subvención extraordinaria para infraestruct"
+    ]
+  ],
+  "adelanten": [
+    [
+      "BOE-A-2011-16173",
+      "title1",
+      "art-7",
+      "Artículo 7. Comisión Gestora."
+    ]
+  ],
+  "adversarios": [
+    [
+      "BOE-A-2011-15723",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ]
 };

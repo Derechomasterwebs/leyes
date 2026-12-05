@@ -12107,6 +12107,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title7",
       "art-17",
       "Artículo 17. Disposiciones comunes."
+    ],
+    [
+      "BOE-A-2011-16175",
+      "title1",
+      "art-7",
+      "Artículo 7. Responsabilidades de los distribuidores."
     ]
   ],
   "legitimo": [
@@ -13353,6 +13359,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "art-1",
       "Artículo 1. Modificación de la Ley 58/2003, de 17 de di"
+    ],
+    [
+      "BOE-A-2011-15723",
+      "title7",
+      "art-43",
+      "Artículo 43. Acta de inspección."
     ]
   ],
   "lenguaje": [
@@ -14569,6 +14581,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title2",
       "art-21",
       "Artículo 21. Acuerdo para la actividad formativa en el "
+    ],
+    [
+      "BOE-A-2011-16819",
+      "title1",
+      "art-2",
+      "Artículo 2. Actos de encuadramiento."
     ]
   ],
   "lectiva": [
@@ -15413,6 +15431,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "art-3",
       "Artículo 3. La Delegación del Gobierno para la Violenci"
+    ],
+    [
+      "BOE-A-2011-15938",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
+      "Artículo único. Modificación de la Ley 22/2003, de 9 de"
     ]
   ],
   "lesiona": [
@@ -21763,6 +21787,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title2",
       "art-10",
       "Artículo 10. Las partes en la mediación."
+    ],
+    [
+      "BOE-A-2011-17975",
+      "title3",
+      "art-11",
+      "Artículo 11. Extinción del contrato."
     ]
   ],
   "legislativas": [
@@ -25105,6 +25135,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title6",
       "art-18",
       "Artículo 18. Recursos."
+    ],
+    [
+      "BOE-A-2011-15624",
+      "title5",
+      "art-19",
+      "Artículo 19. Recursos económicos."
     ]
   ],
   "lesivas": [
@@ -31497,6 +31533,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title6",
       "art-36",
       "Artículo 36. Régimen de la transmisión de activos."
+    ],
+    [
+      "BOE-A-2011-15938",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
+      "Artículo único. Modificación de la Ley 22/2003, de 9 de"
     ]
   ],
   "leyendas": [
@@ -32865,6 +32907,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title4",
       "art-15",
       "Artículo 15. Reformas permitidas."
+    ],
+    [
+      "BOE-A-2011-17629",
+      "title3",
+      "art-5",
+      "Artículo 5. Edificaciones, construcciones e instalacion"
     ]
   ],
   "levantaran": [
@@ -36833,6 +36881,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "art-21",
       "Artículo 21. Acción de cesación."
+    ],
+    [
+      "BOE-A-2011-15938",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
+      "Artículo único. Modificación de la Ley 22/2003, de 9 de"
     ]
   ],
   "legitime": [
@@ -37553,6 +37607,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "art-26",
       "Artículo 26. Actas de evaluación."
+    ],
+    [
+      "BOE-A-2011-16819",
+      "title1",
+      "art-1",
+      "Artículo 1. Asimilación a trabajadores por cuenta ajena"
     ]
   ],
   "lesionan": [
@@ -39589,6 +39649,54 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "art-9",
       "Artículo 9. Secretaría General Técnica de Sanidad, Serv"
+    ],
+    [
+      "BOE-A-2011-17892",
+      "title1",
+      "art-1",
+      "Artículo 1. De la Apostilla de documentos administrativ"
+    ],
+    [
+      "BOE-A-2011-17892",
+      "title1",
+      "art-2",
+      "Artículo 2. De la Apostilla de documentos judiciales."
+    ],
+    [
+      "BOE-A-2011-17892",
+      "title1",
+      "art-3",
+      "Artículo 3. De la Apostilla de documentos notariales."
+    ],
+    [
+      "BOE-A-2011-17892",
+      "title1",
+      "art-4",
+      "Artículo 4. De la Apostilla de los documentos autorizad"
+    ],
+    [
+      "BOE-A-2011-17892",
+      "title1",
+      "art-5",
+      "Artículo 5. De la Apostilla de otros documentos público"
+    ],
+    [
+      "BOE-A-2011-17892",
+      "title1",
+      "art-6",
+      "Artículo 6. De los documentos privados."
+    ],
+    [
+      "BOE-A-2011-17892",
+      "title2",
+      "art-7",
+      "Artículo 7. Forma de la Apostilla."
+    ],
+    [
+      "BOE-A-2011-17892",
+      "title2",
+      "art-9",
+      "Artículo 9. Validez de las Apostillas Electrónicas"
     ]
   ],
   "leon": [
@@ -40667,6 +40775,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title3",
       "art-23",
       "Artículo 23. Funciones de la Junta Ejecutiva Permanente"
+    ],
+    [
+      "BOE-A-2011-15938",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
+      "Artículo único. Modificación de la Ley 22/2003, de 9 de"
     ]
   ],
   "lento": [
@@ -41631,6 +41745,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title3",
       "art-9",
       "Artículo 9. Objetivos generales."
+    ],
+    [
+      "BOE-A-2011-17891",
+      "title1",
+      "art-4",
+      "Artículo 4. Condiciones generales para la lectura, fact"
     ]
   ],
   "leyenda": [
@@ -42333,6 +42453,18 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-16-1987-de-30-de-jul",
       "Artículo primero. Modificación de la Ley 16/1987, de 30"
+    ],
+    [
+      "BOE-A-2011-18541",
+      "title3",
+      "art-20",
+      "Artículo 20. Condiciones para la recuperación y conserv"
+    ],
+    [
+      "BOE-A-2011-14223",
+      "title1",
+      "art-6",
+      "Artículo 6. Etiquetado de los disolventes de extracción"
     ]
   ],
   "lenguajes": [
@@ -42691,6 +42823,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title5",
       "art-25",
       "Artículo 25. Atribuciones del Presidente de la Junta."
+    ],
+    [
+      "BOE-A-2011-17892",
+      "title2",
+      "art-8",
+      "Artículo 8. Registro Electrónico."
     ]
   ],
   "legalizado": [
@@ -43233,6 +43371,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title3",
       "art-30",
       "Artículo 30."
+    ],
+    [
+      "BOE-A-2011-16173",
+      "title2",
+      "art-8",
+      "Artículo 8. Garantía de depósitos."
     ]
   ],
   "lenosa": [
@@ -44791,6 +44935,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title5",
       "art-25",
       "Artículo 25. Atribuciones del Presidente de la Junta."
+    ],
+    [
+      "BOE-A-2011-17629",
+      "title6",
+      "art-29",
+      "Artículo 29. Indemnización de la iniciativa y promoción"
     ]
   ],
   "legitimando": [
@@ -45497,6 +45647,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title7",
       "art-35",
       "Artículo 35. Criterios generales para la valoración de "
+    ],
+    [
+      "BOE-A-2011-17629",
+      "title3",
+      "art-5",
+      "Artículo 5. Edificaciones, construcciones e instalacion"
     ]
   ],
   "legitimen": [

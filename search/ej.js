@@ -12937,6 +12937,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title2",
       "art-2",
       "Artículo 2. Ejes de la asignación tributaria del Impues"
+    ],
+    [
+      "BOE-A-2011-17170",
+      "title1",
+      "art-2",
+      "Artículo 2. Ayudas al comercio de Lorca."
     ]
   ],
   "eje": [
@@ -16673,6 +16679,24 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title4",
       "art-23",
       "Artículo 23. Modificación de la Ley 37/1992, de 28 de d"
+    ],
+    [
+      "BOE-A-2011-17173",
+      "title1",
+      "art-3",
+      "Artículo 3. Situación legal de cese de actividad. Regla"
+    ],
+    [
+      "BOE-A-2011-17173",
+      "title1",
+      "art-4",
+      "Artículo 4. Acreditación de la situación legal de cese "
+    ],
+    [
+      "BOE-A-2011-15938",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
+      "Artículo único. Modificación de la Ley 22/2003, de 9 de"
     ]
   ],
   "ejercido": [
@@ -20961,6 +20985,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title1",
       "articulo-segundo-modificacion-de-la-ley-3-2009-de-3-de-abril",
       "Artículo segundo. Modificación de la Ley 3/2009, de 3 d"
+    ],
+    [
+      "BOE-A-2011-15938",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
+      "Artículo único. Modificación de la Ley 22/2003, de 9 de"
     ]
   ],
   "ejercitarse": [
@@ -22897,6 +22927,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title5",
       "art-25",
       "Artículo 25. Formalización del título ejecutivo."
+    ],
+    [
+      "BOE-A-2011-14118",
+      "title7",
+      "art-22",
+      "Artículo 22. Vigencia de los informes o certificados de"
     ]
   ],
   "ejecutivos": [
@@ -25339,6 +25375,18 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title2",
       "art-32",
       "Artículo 32. Resolución por falta de pago de las cuotas"
+    ],
+    [
+      "BOE-A-2011-15937",
+      "title1",
+      "articulo-cuarto-modificacion-de-la-ley-1-2000-de-7-de-enero-",
+      "Artículo cuarto. Modificación de la Ley 1/2000, de 7 de"
+    ],
+    [
+      "BOE-A-2011-15938",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
+      "Artículo único. Modificación de la Ley 22/2003, de 9 de"
     ]
   ],
   "ejemplo": [
@@ -28555,6 +28603,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title1",
       "art-1",
       "Artículo 1. Régimen de autorización y registro de las e"
+    ],
+    [
+      "BOE-A-2011-15938",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
+      "Artículo único. Modificación de la Ley 22/2003, de 9 de"
     ]
   ],
   "ejecuten": [
@@ -34701,6 +34755,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title1",
       "art-2",
       "Artículo 2. Modificación de la Ley 34/1998, de 7 de oct"
+    ],
+    [
+      "BOE-A-2011-15938",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
+      "Artículo único. Modificación de la Ley 22/2003, de 9 de"
     ]
   ],
   "ejercio": [
@@ -35113,6 +35173,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title8",
       "art-396",
       "Artículo 396. Reclamaciones sujetas a limitación."
+    ],
+    [
+      "BOE-A-2011-15937",
+      "title1",
+      "articulo-cuarto-modificacion-de-la-ley-1-2000-de-7-de-enero-",
+      "Artículo cuarto. Modificación de la Ley 1/2000, de 7 de"
     ]
   ],
   "ejerciten": [
@@ -35643,6 +35709,18 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title5",
       "art-22",
       "Artículo 22. De la evitación del proceso"
+    ],
+    [
+      "BOE-A-2011-15937",
+      "title1",
+      "articulo-cuarto-modificacion-de-la-ley-1-2000-de-7-de-enero-",
+      "Artículo cuarto. Modificación de la Ley 1/2000, de 7 de"
+    ],
+    [
+      "BOE-A-2011-15938",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
+      "Artículo único. Modificación de la Ley 22/2003, de 9 de"
     ]
   ],
   "ejercerlo": [
@@ -36933,6 +37011,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title3",
       "art-32",
       "Artículo 32. Control de ingresos y gastos."
+    ],
+    [
+      "BOE-A-2011-17173",
+      "title1",
+      "art-4",
+      "Artículo 4. Acreditación de la situación legal de cese "
     ]
   ],
   "ejercitando": [
@@ -37435,6 +37519,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title1",
       "articulo-cuarto-modificacion-de-la-ley-1-2000-de-7-de-enero-",
       "Artículo cuarto. Modificación de la Ley 1/2000, de 7 de"
+    ],
+    [
+      "BOE-A-2011-15938",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
+      "Artículo único. Modificación de la Ley 22/2003, de 9 de"
     ]
   ],
   "ejecutoriados": [
@@ -38399,6 +38489,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title4",
       "art-12",
       "Artículo 12. Procedimiento de ejecución extrajudicial"
+    ],
+    [
+      "BOE-A-2011-15937",
+      "title1",
+      "articulo-cuarto-modificacion-de-la-ley-1-2000-de-7-de-enero-",
+      "Artículo cuarto. Modificación de la Ley 1/2000, de 7 de"
     ]
   ],
   "ejerciera": [
@@ -38473,6 +38569,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title6",
       "art-118",
       "Artículo 118. Sustitución."
+    ],
+    [
+      "BOE-A-2011-17173",
+      "title1",
+      "art-4",
+      "Artículo 4. Acreditación de la situación legal de cese "
     ]
   ],
   "ejercitados": [
@@ -41591,6 +41693,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2011-17629",
+      "title5",
+      "art-27",
+      "Artículo 27. Valoración del suelo en régimen de equidis"
     ]
   ],
   "ejeme": [

@@ -5161,6 +5161,18 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title5",
       "art-52-bis",
       "Artículo 52 bis. Avales para garantizar emisiones de bo"
+    ],
+    [
+      "BOE-A-2011-18458",
+      "title1",
+      "art-8",
+      "Artículo 8. Criterios específicos aplicables por microe"
+    ],
+    [
+      "BOE-A-2011-17173",
+      "title2",
+      "art-16",
+      "Artículo 16. Opción y reapertura del derecho a la prote"
     ]
   ],
   "irse": [
@@ -6247,6 +6259,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title1",
       "art-11",
       "Artículo 11. Responsabilidades específicas en las unida"
+    ],
+    [
+      "BOE-A-2011-15723",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "irrogados": [
@@ -6879,6 +6897,18 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title1",
       "art-10",
       "Artículo 10. Modificación a la Ley 15/2012, de 27 de di"
+    ],
+    [
+      "BOE-A-2011-15723",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2011-15723",
+      "title2",
+      "art-12",
+      "Artículo 12. Otras obligaciones."
     ]
   ],
   "irav": [
@@ -7487,6 +7517,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title3",
       "art-112",
       "Artículo 112. Obligación de entrega y recepción."
+    ],
+    [
+      "BOE-A-2011-18541",
+      "title4",
+      "art-29",
+      "Artículo 29. Tramitación y resolución."
     ]
   ],
   "irion": [

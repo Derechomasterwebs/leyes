@@ -2587,6 +2587,18 @@ window.BOE_SEARCH_SHARDS["is"] = {
       "title1",
       "art-4",
       "Artículo 4. Funcionamiento del intercambio de energía e"
+    ],
+    [
+      "BOE-A-2011-17170",
+      "title1",
+      "art-10",
+      "Artículo 10. Beneficios fiscales para la isla de El Hie"
+    ],
+    [
+      "BOE-A-2011-17170",
+      "title1",
+      "art-11",
+      "Artículo 11. Medidas laborales y de Seguridad Social pa"
     ]
   ],
   "islenos": [
@@ -2789,6 +2801,12 @@ window.BOE_SEARCH_SHARDS["is"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-19-1994-de-6-de-julio-",
       "Artículo único. Modificación de la Ley 19/1994, de 6 de"
+    ],
+    [
+      "BOE-A-2011-16594",
+      "title1",
+      "art-1",
+      "Artículo único. Desarrollo del artículo 1 del Acuerdo d"
     ]
   ],
   "isfas": [
@@ -3367,6 +3385,18 @@ window.BOE_SEARCH_SHARDS["is"] = {
       "title8",
       "art-121",
       "Artículo 121. Cotización a derechos pasivos y a las Mut"
+    ],
+    [
+      "BOE-A-2011-14146",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2011-14021",
+      "title1",
+      "art-3",
+      "Artículo 3. Modificación del Real Decreto 823/2008, de "
     ]
   ],
   "isciii": [
@@ -3549,6 +3579,12 @@ window.BOE_SEARCH_SHARDS["is"] = {
       "title3",
       "art-10",
       "Artículo 10. Concepto de empresario en la Seguridad Soc"
+    ],
+    [
+      "BOE-A-2011-16594",
+      "title1",
+      "art-1",
+      "Artículo único. Desarrollo del artículo 1 del Acuerdo d"
     ]
   ],
   "isv": [
@@ -3628,6 +3664,12 @@ window.BOE_SEARCH_SHARDS["is"] = {
     ],
     [
       "BOE-A-2015-14082",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2011-15723",
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
@@ -3889,6 +3931,12 @@ window.BOE_SEARCH_SHARDS["is"] = {
       "title2",
       "art-8",
       "Artículo 8. Actuaciones en caso de detección de materia"
+    ],
+    [
+      "BOE-A-2011-15723",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "isodosis": [

@@ -1395,6 +1395,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "art-7",
       "Artículo 7. Documentación."
+    ],
+    [
+      "BOE-A-2011-15815",
+      "title1",
+      "art-4",
+      "Artículo 4. Financiación de los desguaces."
     ]
   ],
   "transporte": [
@@ -17619,6 +17625,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "articulo-tercero-modificacion-de-la-ley-24-1988-de-28-de-jul",
       "Artículo tercero. Modificación de la Ley 24/1988, de 28"
+    ],
+    [
+      "BOE-A-2011-15938",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
+      "Artículo único. Modificación de la Ley 22/2003, de 9 de"
     ]
   ],
   "tripulacion": [
@@ -21517,6 +21529,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title7",
       "art-108",
       "Artículo 108. Anticipos a favor de los Ayuntamientos po"
+    ],
+    [
+      "BOE-A-2011-18541",
+      "title3",
+      "art-10",
+      "Artículo 10. Archivos generales o centrales de los Mini"
     ]
   ],
   "transitoria": [
@@ -29861,6 +29879,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-16-1987-de-30-de-jul",
       "Artículo primero. Modificación de la Ley 16/1987, de 30"
+    ],
+    [
+      "BOE-A-2011-15723",
+      "title2",
+      "art-18",
+      "Artículo 18. Tipos de autorización."
     ]
   ],
   "traspasar": [
@@ -36389,6 +36413,24 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title2",
       "art-6",
       "Artículo 6. Bases de datos."
+    ],
+    [
+      "BOE-A-2011-16173",
+      "title1",
+      "art-5",
+      "Artículo 5. Entidades adheridas."
+    ],
+    [
+      "BOE-A-2011-15815",
+      "title1",
+      "art-5",
+      "Artículo 5. Plan de Paralizaciones Definitivas."
+    ],
+    [
+      "BOE-A-2011-15723",
+      "title1",
+      "art-6",
+      "Artículo 6. Autoridades competentes y competencias."
     ]
   ],
   "trasladar": [
@@ -38933,6 +38975,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "art-9",
       "Artículo 9. Personas expertas."
+    ],
+    [
+      "BOE-A-2011-18541",
+      "title3",
+      "art-12",
+      "Artículo 12. Archivos históricos."
     ]
   ],
   "trabajado": [
@@ -39307,6 +39355,18 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title2",
       "art-17",
       "Artículo 17. Modificación del Texto Refundido de la Ley"
+    ],
+    [
+      "BOE-A-2011-18132",
+      "title1",
+      "art-2",
+      "Artículo 2. Medidas de seguridad social para las person"
+    ],
+    [
+      "BOE-A-2011-17975",
+      "title3",
+      "art-8",
+      "Artículo 8. Retribuciones."
     ]
   ],
   "tripartito": [
@@ -43479,6 +43539,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "art-12",
       "Artículo 12. Determinación de las unidades electorales "
+    ],
+    [
+      "BOE-A-2011-18541",
+      "title3",
+      "art-22",
+      "Artículo 22. Documentos en formato electrónico transfer"
     ]
   ],
   "tratamiento": [
@@ -55587,6 +55653,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title7",
       "art-105",
       "Artículo 105. Subvenciones a las Entidades locales por "
+    ],
+    [
+      "BOE-A-2011-17629",
+      "title4",
+      "art-17",
+      "Artículo 17. Factor de corrección por localización."
     ]
   ],
   "transferir": [
@@ -61793,6 +61865,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title2",
       "art-4",
       "Artículo 4. Establecimiento del tipo para la determinac"
+    ],
+    [
+      "BOE-A-2011-17975",
+      "title3",
+      "art-8",
+      "Artículo 8. Retribuciones."
     ]
   ],
   "tramitadora": [
@@ -65407,6 +65485,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title3",
       "art-14",
       "Artículo 14. Cuantía."
+    ],
+    [
+      "BOE-A-2011-15938",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
+      "Artículo único. Modificación de la Ley 22/2003, de 9 de"
     ]
   ],
   "trabajasen": [
@@ -65603,6 +65687,18 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title2",
       "art-17",
       "Artículo 17. Modificación del Texto Refundido de la Ley"
+    ],
+    [
+      "BOE-A-2011-17975",
+      "title3",
+      "art-8",
+      "Artículo 8. Retribuciones."
+    ],
+    [
+      "BOE-A-2011-17975",
+      "title3",
+      "art-9",
+      "Artículo 9. Tiempo de trabajo."
     ]
   ],
   "transferirse": [
@@ -66153,6 +66249,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title3",
       "art-69",
       "Artículo 69. Bienes inscribibles."
+    ],
+    [
+      "BOE-A-2011-15723",
+      "title4",
+      "art-27",
+      "Artículo 27. Creación del Registro."
     ]
   ],
   "tradicion": [
@@ -69045,6 +69147,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title9",
       "art-39",
       "Artículo 39. Limpieza de los equipos de tratamiento."
+    ],
+    [
+      "BOE-A-2011-15723",
+      "title2",
+      "art-20",
+      "Artículo 20. Presentación de la solicitud."
     ]
   ],
   "tramitado": [
@@ -69917,6 +70025,24 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title6",
       "art-19",
       "Artículo 19. Elaboración del presupuesto."
+    ],
+    [
+      "BOE-A-2011-17560",
+      "title3",
+      "art-8",
+      "Artículo 8. Modalidades de puesta a disposición de los "
+    ],
+    [
+      "BOE-A-2011-15937",
+      "title1",
+      "articulo-cuarto-modificacion-de-la-ley-1-2000-de-7-de-enero-",
+      "Artículo cuarto. Modificación de la Ley 1/2000, de 7 de"
+    ],
+    [
+      "BOE-A-2011-15938",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
+      "Artículo único. Modificación de la Ley 22/2003, de 9 de"
     ]
   ],
   "tratase": [
@@ -70741,6 +70867,18 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title4",
       "art-44",
       "Artículo 44. Limitación del importe de la revalorizació"
+    ],
+    [
+      "BOE-A-2011-15937",
+      "title1",
+      "articulo-cuarto-modificacion-de-la-ley-1-2000-de-7-de-enero-",
+      "Artículo cuarto. Modificación de la Ley 1/2000, de 7 de"
+    ],
+    [
+      "BOE-A-2011-15938",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
+      "Artículo único. Modificación de la Ley 22/2003, de 9 de"
     ]
   ],
   "transgresion": [
@@ -72677,6 +72815,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title2",
       "art-5",
       "Artículo 5. Modificación del texto refundido de la Ley "
+    ],
+    [
+      "BOE-A-2011-15038",
+      "title1",
+      "art-6",
+      "Artículo 6. Particularidades de la acción protectora de"
     ]
   ],
   "transcurrir": [
@@ -79085,6 +79229,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title3",
       "art-14",
       "Artículo 14. Criterios de modificación sustancial."
+    ],
+    [
+      "BOE-A-2011-14220",
+      "title2",
+      "art-4",
+      "Artículo 4. Conversión de contratos temporales en contr"
     ]
   ],
   "transformarse": [
@@ -85241,6 +85391,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title4",
       "art-36",
       "Artículo 36. Fusiones."
+    ],
+    [
+      "BOE-A-2011-16173",
+      "title1",
+      "art-5",
+      "Artículo 5. Entidades adheridas."
     ]
   ],
   "transitorias": [
@@ -86005,6 +86161,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "art-1",
       "Artículo 1. Modificación de la Ley 54/1997, de 27 de no"
+    ],
+    [
+      "BOE-A-2011-15624",
+      "title3",
+      "art-12",
+      "Artículo 12. Personal del Museo Nacional Centro de Arte"
     ]
   ],
   "tributo": [
@@ -88035,6 +88197,24 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title3",
       "art-19",
       "Artículo 19. Remisión a la Agencia «Boletín Oficial del"
+    ],
+    [
+      "BOE-A-2011-17560",
+      "title2",
+      "art-3",
+      "Artículo 3. Coordinación en materia de reutilización de"
+    ],
+    [
+      "BOE-A-2011-15938",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
+      "Artículo único. Modificación de la Ley 22/2003, de 9 de"
+    ],
+    [
+      "BOE-A-2011-15723",
+      "title1",
+      "art-6",
+      "Artículo 6. Autoridades competentes y competencias."
     ]
   ],
   "trasvase": [
@@ -94095,6 +94275,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title8",
       "art-132",
       "Artículo 132. Función de control de efectivo."
+    ],
+    [
+      "BOE-A-2011-14021",
+      "title1",
+      "art-4",
+      "Artículo 4. Modificación del Real Decreto Ley 8/2010, d"
     ]
   ],
   "transferido": [
@@ -94673,6 +94859,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title7",
       "art-116",
       "Artículo 116. Transferencias a Comunidades Autónomas co"
+    ],
+    [
+      "BOE-A-2011-17173",
+      "title3",
+      "art-19",
+      "Artículo 19. Régimen financiero."
     ]
   ],
   "transitorio": [
@@ -96689,6 +96881,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "art-9",
       "Artículo 9. Secretaría General Técnica de Sanidad, Serv"
+    ],
+    [
+      "BOE-A-2011-18541",
+      "title4",
+      "art-31",
+      "Artículo 31. Obtención de copias."
     ]
   ],
   "traducidas": [
@@ -98489,6 +98687,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "art-1",
       "Artículo 1. Modificaciones relativas al Impuesto sobre "
+    ],
+    [
+      "BOE-A-2011-14809",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-19-1991-de-6-de-junio-",
+      "Artículo único. Modificación de la Ley 19/1991, de 6 de"
     ]
   ],
   "transferiran": [
@@ -98743,6 +98947,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title4",
       "art-38",
       "Artículo 38. Fusión y escisión."
+    ],
+    [
+      "BOE-A-2011-18541",
+      "title3",
+      "art-15",
+      "Artículo 15. Identificación, valoración y eliminación."
     ]
   ],
   "transformarlo": [
@@ -101863,6 +102073,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title3",
       "art-10",
       "Artículo 10. Modificación de la Ley 35/2006, de 28 de n"
+    ],
+    [
+      "BOE-A-2011-15938",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
+      "Artículo único. Modificación de la Ley 22/2003, de 9 de"
     ]
   ],
   "trasmitida": [
@@ -102909,6 +103125,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title2",
       "art-6",
       "Artículo 6. Requisito de procedibilidad y libre disposi"
+    ],
+    [
+      "BOE-A-2011-15938",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
+      "Artículo único. Modificación de la Ley 22/2003, de 9 de"
     ]
   ],
   "traspasa": [
@@ -105879,6 +106101,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "art-9",
       "Artículo 9. Condiciones aplicables a la producción de c"
+    ],
+    [
+      "BOE-A-2011-14220",
+      "title2",
+      "art-4",
+      "Artículo 4. Conversión de contratos temporales en contr"
     ]
   ],
   "transportaron": [
@@ -107561,6 +107789,18 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2011-15723",
+      "title2",
+      "art-19",
+      "Artículo 19. Solicitud de autorización."
+    ],
+    [
+      "BOE-A-2011-15723",
+      "title5",
+      "art-35",
+      "Artículo 35. Medidas generales de protección física de "
     ]
   ],
   "trofeos": [
@@ -116237,6 +116477,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title7",
       "art-78",
       "Artículo 78. Áreas de servicio promovidas por terceros."
+    ],
+    [
+      "BOE-A-2011-18541",
+      "title4",
+      "art-30",
+      "Artículo 30. Plazo para resolver y sentido del silencio"
     ]
   ],
   "traspasadas": [
@@ -118855,6 +119101,24 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title2",
       "art-9",
       "Artículo 9. Confidencialidad."
+    ],
+    [
+      "BOE-A-2011-18541",
+      "title3",
+      "art-11",
+      "Artículo 11. Archivo intermedio."
+    ],
+    [
+      "BOE-A-2011-17173",
+      "title3",
+      "art-22",
+      "Artículo 22. Viabilidad financiera del sistema de prote"
+    ],
+    [
+      "BOE-A-2011-15938",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
+      "Artículo único. Modificación de la Ley 22/2003, de 9 de"
     ]
   ],
   "trienio": [
@@ -120369,6 +120633,24 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title7",
       "art-109",
       "Artículo 109. Normas de gestión presupuestaria de deter"
+    ],
+    [
+      "BOE-A-2011-17170",
+      "title1",
+      "art-10",
+      "Artículo 10. Beneficios fiscales para la isla de El Hie"
+    ],
+    [
+      "BOE-A-2011-17170",
+      "title1",
+      "art-11",
+      "Artículo 11. Medidas laborales y de Seguridad Social pa"
+    ],
+    [
+      "BOE-A-2011-15938",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
+      "Artículo único. Modificación de la Ley 22/2003, de 9 de"
     ]
   ],
   "tranquilidad": [
@@ -121883,6 +122165,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "art-7",
       "Artículo 7. Coordinación de los procedimientos de conce"
+    ],
+    [
+      "BOE-A-2011-14251",
+      "title1",
+      "articulo-unico-modificacion-del-real-decreto-2858-1981-de-27",
+      "Artículo único. Modificación del Real Decreto 2858/1981"
     ]
   ],
   "transeuropeas": [
@@ -126611,6 +126899,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "art-11",
       "Artículo 11. Excepciones."
+    ],
+    [
+      "BOE-A-2011-13317",
+      "title1",
+      "art-8",
+      "Artículo 8. Nivel de Doctor."
     ]
   ],
   "transcritas": [
@@ -128409,6 +128703,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "art-1",
       "Artículo 1. Modificación de la Ley 58/2003, de 17 de di"
+    ],
+    [
+      "BOE-A-2011-15938",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
+      "Artículo único. Modificación de la Ley 22/2003, de 9 de"
     ]
   ],
   "trabas": [
@@ -128991,6 +129291,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title3",
       "art-7",
       "Artículo 7. Modificación de la Ley 1/2000, de 7 de ener"
+    ],
+    [
+      "BOE-A-2011-15938",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
+      "Artículo único. Modificación de la Ley 22/2003, de 9 de"
     ]
   ],
   "trabajase": [
@@ -129005,6 +129311,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-1-2000-de-7-de-enero-d",
       "Artículo único. Modificación de la Ley 1/2000, de 7 de "
+    ],
+    [
+      "BOE-A-2011-17975",
+      "title3",
+      "art-9",
+      "Artículo 9. Tiempo de trabajo."
     ]
   ],
   "trascendente": [
@@ -129225,6 +129537,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title4",
       "art-21",
       "Artículo 21. Solicitud de cambios significativos."
+    ],
+    [
+      "BOE-A-2011-17891",
+      "title1",
+      "art-3",
+      "Artículo 3. Condiciones generales de aplicación del pea"
     ]
   ],
   "trascender": [
@@ -130015,6 +130333,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title3",
       "art-8",
       "Artículo 8. Retención de la participación de las Entida"
+    ],
+    [
+      "BOE-A-2011-15815",
+      "title1",
+      "art-4",
+      "Artículo 4. Financiación de los desguaces."
     ]
   ],
   "trabara": [
@@ -131405,6 +131729,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "art-23",
       "Artículo 23. Alimentos para animales de compañía y otro"
+    ],
+    [
+      "BOE-A-2011-15723",
+      "title4",
+      "art-28",
+      "Artículo 28. Inscripción en el Registro."
     ]
   ],
   "transbordando": [
@@ -132329,6 +132659,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-7-2010-de-31-de-marzo-",
       "Artículo único. Modificación de la Ley 7/2010, de 31 de"
+    ],
+    [
+      "BOE-A-2011-15938",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
+      "Artículo único. Modificación de la Ley 22/2003, de 9 de"
     ]
   ],
   "traumatologia": [
@@ -132753,6 +133089,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "articulo-primero-modificacion-del-plan-general-de-contabilid",
       "Artículo primero. Modificación del Plan General de Cont"
+    ],
+    [
+      "BOE-A-2011-15815",
+      "title1",
+      "art-4",
+      "Artículo 4. Financiación de los desguaces."
     ]
   ],
   "trasferidos": [
@@ -136279,6 +136621,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "art-13",
       "Artículo 13. Dirección General de Ordenación Profesiona"
+    ],
+    [
+      "BOE-A-2011-14190",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "transfusional": [
@@ -137763,6 +138111,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "art-2",
       "Artículo 2. Modificaciones en el Impuesto sobre la Rent"
+    ],
+    [
+      "BOE-A-2011-14021",
+      "title2",
+      "art-9",
+      "Artículo 9. Modificaciones relativas al Impuesto sobre "
     ]
   ],
   "transmisoras": [
@@ -138181,6 +138535,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title2",
       "art-3",
       "Artículo 3. Modificación de la Ley 32/2003, de 3 de nov"
+    ],
+    [
+      "BOE-A-2011-16173",
+      "title2",
+      "art-10",
+      "Artículo 10. Importes garantizados."
     ]
   ],
   "traduzcan": [
@@ -138321,6 +138681,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "articulo-unico-modificacion-del-reglamento-general-de-la-ley",
       "Artículo único. Modificación del Reglamento general de "
+    ],
+    [
+      "BOE-A-2011-17629",
+      "title4",
+      "art-11",
+      "Artículo 11. Criterios generales de capitalización de l"
     ]
   ],
   "tremolita": [
@@ -144147,6 +144513,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title6",
       "art-45",
       "Artículo 45. Liquidación del procedimiento."
+    ],
+    [
+      "BOE-A-2011-18143",
+      "title1",
+      "art-4",
+      "Artículo 4. Funciones del archivo."
     ]
   ],
   "transijan": [
@@ -146037,6 +146409,22 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title3",
       "art-4",
       "Artículo 4. Autopromociones relativas a la programación"
+    ]
+  ],
+  "tramitaren": [
+    [
+      "BOE-A-2011-15937",
+      "title1",
+      "articulo-cuarto-modificacion-de-la-ley-1-2000-de-7-de-enero-",
+      "Artículo cuarto. Modificación de la Ley 1/2000, de 7 de"
+    ]
+  ],
+  "trascurra": [
+    [
+      "BOE-A-2011-15938",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
+      "Artículo único. Modificación de la Ley 22/2003, de 9 de"
     ]
   ]
 };

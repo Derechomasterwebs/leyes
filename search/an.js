@@ -4685,6 +4685,18 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-2",
       "Artículo 2. Funciones del Consejo."
+    ],
+    [
+      "BOE-A-2011-17178",
+      "title1",
+      "art-2",
+      "Artículo 2. Funciones del Consejo."
+    ],
+    [
+      "BOE-A-2011-17175",
+      "title1",
+      "art-2",
+      "Artículo 2. Funciones del Consejo."
     ]
   ],
   "anclado": [
@@ -9139,6 +9151,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title2",
       "art-9",
       "Artículo 9. Principio de responsabilidad social."
+    ],
+    [
+      "BOE-A-2011-15723",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "anteriormente": [
@@ -10859,6 +10877,18 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-1",
       "Artículo 1. Modificación de la Ley 17/2006, de 5 de jun"
+    ],
+    [
+      "BOE-A-2011-17629",
+      "title3",
+      "art-6",
+      "Artículo 6. Ámbito de las valoraciones y criterios gene"
+    ],
+    [
+      "BOE-A-2011-15937",
+      "title1",
+      "articulo-cuarto-modificacion-de-la-ley-1-2000-de-7-de-enero-",
+      "Artículo cuarto. Modificación de la Ley 1/2000, de 7 de"
     ]
   ],
   "anteproyecto": [
@@ -15711,6 +15741,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title2",
       "art-15",
       "Artículo 15. Solicitudes de emisiones."
+    ],
+    [
+      "BOE-A-2011-17173",
+      "title1",
+      "art-2",
+      "Artículo 2. Requisitos para el nacimiento del derecho a"
     ]
   ],
   "analizar": [
@@ -21271,6 +21307,18 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title2",
       "art-18",
       "Artículo 18. Solicitud de anotación y documentación que"
+    ],
+    [
+      "BOE-A-2011-16594",
+      "title1",
+      "art-1",
+      "Artículo único. Desarrollo del artículo 1 del Acuerdo d"
+    ],
+    [
+      "BOE-A-2011-15938",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
+      "Artículo único. Modificación de la Ley 22/2003, de 9 de"
     ]
   ],
   "anomalias": [
@@ -21867,6 +21915,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title8",
       "art-134",
       "Artículo 134. Función de vigilancia y supervisión."
+    ],
+    [
+      "BOE-A-2011-15723",
+      "title5",
+      "art-33",
+      "Artículo 33. Control y contabilidad de los materiales n"
     ]
   ],
   "anuncios": [
@@ -23949,6 +24003,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-3",
       "Artículo 3. Modificación de la Ley 35/2006, de 28 de no"
+    ],
+    [
+      "BOE-A-2011-15938",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
+      "Artículo único. Modificación de la Ley 22/2003, de 9 de"
     ]
   ],
   "anotadas": [
@@ -24203,6 +24263,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title4",
       "art-10",
       "Artículo 10. Actuaciones del órgano competente en mater"
+    ],
+    [
+      "BOE-A-2011-15938",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
+      "Artículo único. Modificación de la Ley 22/2003, de 9 de"
     ]
   ],
   "anuncio": [
@@ -26101,6 +26167,18 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title4",
       "art-16",
       "Artículo 16. Efectos de la autorización."
+    ],
+    [
+      "BOE-A-2011-17896",
+      "title1",
+      "art-7",
+      "Artículo 7. Evaluación por la Agencia Nacional de Evalu"
+    ],
+    [
+      "BOE-A-2011-13317",
+      "title1",
+      "art-9",
+      "Artículo 9. Definición de referentes temáticos para los"
     ]
   ],
   "and": [
@@ -32599,6 +32677,24 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title4",
       "art-44",
       "Artículo 44. Limitación del importe de la revalorizació"
+    ],
+    [
+      "BOE-A-2011-17629",
+      "title4",
+      "art-10",
+      "Articulo 10. Clases de explotaciones rurales."
+    ],
+    [
+      "BOE-A-2011-15567",
+      "title1",
+      "art-6",
+      "Artículo 6. Duración, compromisos y contraprestaciones "
+    ],
+    [
+      "BOE-A-2011-14021",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley 29/2006, de 26 de ju"
     ]
   ],
   "anulabilidad": [
@@ -38855,6 +38951,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "articulo-septimo-modificacion-de-la-ley-5-2005-de-22-de-abri",
       "Artículo séptimo. Modificación de la Ley 5/2005, de 22 "
+    ],
+    [
+      "BOE-A-2011-15938",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
+      "Artículo único. Modificación de la Ley 22/2003, de 9 de"
     ]
   ],
   "andenes": [
@@ -41373,6 +41475,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-4",
       "Artículo 4. Modificación del texto refundido de la Ley "
+    ],
+    [
+      "BOE-A-2011-15938",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
+      "Artículo único. Modificación de la Ley 22/2003, de 9 de"
     ]
   ],
   "analoga": [
@@ -49907,6 +50015,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title2",
       "art-15",
       "Artículo 15. Solicitudes de emisiones."
+    ],
+    [
+      "BOE-A-2011-15723",
+      "title2",
+      "art-13",
+      "Artículo 13. Solicitud de autorización."
     ]
   ],
   "antieconomica": [
@@ -52397,6 +52511,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title4",
       "art-28",
       "Artículo 28. Remisión del expediente."
+    ],
+    [
+      "BOE-A-2011-14223",
+      "title1",
+      "art-4",
+      "Artículo 4. Disolventes de extracción autorizados."
     ]
   ],
   "anunciados": [
@@ -56459,6 +56579,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title4",
       "art-5",
       "Artículo 5. Modificación del Real Decreto 823/2008, de "
+    ],
+    [
+      "BOE-A-2011-14021",
+      "title1",
+      "art-3",
+      "Artículo 3. Modificación del Real Decreto 823/2008, de "
     ]
   ],
   "anadirla": [
@@ -56937,6 +57063,18 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-16-1987-de-30-de-jul",
       "Artículo primero. Modificación de la Ley 16/1987, de 30"
+    ],
+    [
+      "BOE-A-2011-17173",
+      "title3",
+      "art-21",
+      "Artículo 21. Reservas y excedentes."
+    ],
+    [
+      "BOE-A-2011-14557",
+      "title1",
+      "art-2",
+      "Artículo 2. Funciones."
     ]
   ],
   "angulo": [
@@ -57151,6 +57289,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-12",
       "Artículo 12. Dirección General de Europa Occidental, Ce"
+    ],
+    [
+      "BOE-A-2011-17177",
+      "title1",
+      "art-3",
+      "Artículo 3. Estructura."
     ]
   ],
   "anularan": [
@@ -62099,6 +62243,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title2",
       "art-11",
       "Artículo 11. Revalorización de las pensiones del sistem"
+    ],
+    [
+      "BOE-A-2011-14118",
+      "title7",
+      "art-21",
+      "Artículo 21. Emisión de los informes o certificados de "
     ]
   ],
   "antifraude": [
@@ -63743,6 +63893,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title3",
       "art-9",
       "Artículo 9. Objetivos generales."
+    ],
+    [
+      "BOE-A-2011-15723",
+      "title5",
+      "art-35",
+      "Artículo 35. Medidas generales de protección física de "
     ]
   ],
   "aniversario": [
@@ -65271,6 +65427,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title2",
       "art-5",
       "Artículo 5. Cuantía de la pensión de jubilación en los "
+    ],
+    [
+      "BOE-A-2011-14021",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley 29/2006, de 26 de ju"
     ]
   ],
   "antieconomicos": [
@@ -67201,6 +67363,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "articulo-unico-modificacion-del-real-decreto-1199-1999-de-9-",
       "Artículo único. Modificación del Real Decreto 1199/1999"
+    ],
+    [
+      "BOE-A-2011-14074",
+      "title1",
+      "art-5",
+      "Artículo 5. Medidas de fiscalización."
     ]
   ],
   "antivertido": [
@@ -68635,6 +68803,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title3",
       "art-13",
       "Artículo 13. Funcionamiento."
+    ],
+    [
+      "BOE-A-2011-15938",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
+      "Artículo único. Modificación de la Ley 22/2003, de 9 de"
     ]
   ],
   "anunciandola": [
@@ -71521,6 +71695,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title3",
       "art-31",
       "Artículo 31. Retribuciones de los miembros de las Carre"
+    ],
+    [
+      "BOE-A-2011-14074",
+      "title1",
+      "art-3",
+      "Artículo 3. Proceso de evaluación."
     ]
   ],
   "anodos": [

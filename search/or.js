@@ -15953,6 +15953,42 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title3",
       "art-4",
       "Artículo 4. Modificación del Real Decreto-ley 11/2010, "
+    ],
+    [
+      "BOE-A-2011-17173",
+      "title1",
+      "art-3",
+      "Artículo 3. Situación legal de cese de actividad. Regla"
+    ],
+    [
+      "BOE-A-2011-17173",
+      "title1",
+      "art-4",
+      "Artículo 4. Acreditación de la situación legal de cese "
+    ],
+    [
+      "BOE-A-2011-15723",
+      "title2",
+      "art-14",
+      "Artículo 14. Documentación."
+    ],
+    [
+      "BOE-A-2011-15723",
+      "title2",
+      "art-19",
+      "Artículo 19. Solicitud de autorización."
+    ],
+    [
+      "BOE-A-2011-15723",
+      "title5",
+      "art-30",
+      "Artículo 30. Medidas generales de protección física de "
+    ],
+    [
+      "BOE-A-2011-15723",
+      "title5",
+      "art-35",
+      "Artículo 35. Medidas generales de protección física de "
     ]
   ],
   "ordinarios": [
@@ -21937,6 +21973,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title2",
       "art-10",
       "Artículo 10. Las partes en la mediación."
+    ],
+    [
+      "BOE-A-2011-18541",
+      "title3",
+      "art-13",
+      "Artículo 13. Coordinación archivística."
     ]
   ],
   "orientara": [
@@ -22337,6 +22379,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title1",
       "articulo-tercero-modificacion-de-la-ley-42-1997-de-14-de-nov",
       "Artículo tercero. Modificación de la Ley 42/1997, de 14"
+    ],
+    [
+      "BOE-A-2011-17975",
+      "title4",
+      "art-12",
+      "Artículo 12. Comprobación de infracciones."
     ]
   ],
   "ordenadas": [
@@ -22831,6 +22879,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title1",
       "art-3",
       "Artículo 3. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2011-15938",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
+      "Artículo único. Modificación de la Ley 22/2003, de 9 de"
     ]
   ],
   "orientada": [
@@ -23337,6 +23391,18 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title2",
       "art-3",
       "Artículo 3. Modificación de la Ley 32/2003, de 3 de nov"
+    ],
+    [
+      "BOE-A-2011-13317",
+      "title1",
+      "art-6",
+      "Artículo 6. Nivel de Grado."
+    ],
+    [
+      "BOE-A-2011-13317",
+      "title1",
+      "art-7",
+      "Artículo 7. Nivel de Máster."
     ]
   ],
   "organolepticas": [
@@ -24327,6 +24393,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title5",
       "art-78",
       "Artículo 78. Cálculo del valor liquidativo y régimen de"
+    ],
+    [
+      "BOE-A-2011-15938",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
+      "Artículo único. Modificación de la Ley 22/2003, de 9 de"
     ]
   ],
   "orientadores": [
@@ -28429,6 +28501,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title5",
       "art-25",
       "Artículo 25. Cargos directivos de la Academia."
+    ],
+    [
+      "BOE-A-2011-18541",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "ordenando": [
@@ -28935,6 +29013,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title5",
       "art-204",
       "Artículo 204. Fletamento por tiempo y por viaje."
+    ],
+    [
+      "BOE-A-2011-15938",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
+      "Artículo único. Modificación de la Ley 22/2003, de 9 de"
     ]
   ],
   "ordenado": [
@@ -33453,6 +33537,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title2",
       "art-5",
       "Artículo 5. Criterios para la definición de las categor"
+    ],
+    [
+      "BOE-A-2011-18321",
+      "title3",
+      "art-9",
+      "Artículo 9. Colaboración con las Administraciones públi"
     ]
   ],
   "organizados": [
@@ -35683,6 +35773,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title5",
       "art-75",
       "Artículo 75. Fondos y compartimentos de propósito espec"
+    ],
+    [
+      "BOE-A-2011-15937",
+      "title1",
+      "articulo-tercero-modificacion-de-la-ley-29-1998-de-13-de-jul",
+      "Artículo tercero. Modificación de la Ley 29/1998, de 13"
     ]
   ],
   "origino": [
@@ -36015,6 +36111,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title1",
       "art-5",
       "Artículo 5. Contenido de los distintos planes de contin"
+    ],
+    [
+      "BOE-A-2011-14190",
+      "title1",
+      "art-5",
+      "Artículo 5. Ejercicio de la garantía."
     ]
   ],
   "organiza": [
@@ -38007,6 +38109,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title1",
       "art-10",
       "Artículo 10. Secretaría General de Sanidad y Consumo."
+    ],
+    [
+      "BOE-A-2011-18541",
+      "title4",
+      "art-24",
+      "Artículo 24. Solicitud de acceso."
     ]
   ],
   "ordenan": [
@@ -38827,6 +38935,18 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title3",
       "art-10",
       "Artículo 10. Módulos profesionales."
+    ],
+    [
+      "BOE-A-2011-15567",
+      "title1",
+      "art-9",
+      "Artículo 9. Informe anual nacional del estado de aplica"
+    ],
+    [
+      "BOE-A-2011-14557",
+      "title3",
+      "art-10",
+      "Artículo 10. Pleno y Comisión Permanente."
     ]
   ],
   "originaria": [
@@ -39423,6 +39543,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title4",
       "art-59",
       "Artículo 59. Condiciones que deben cumplir las instalac"
+    ],
+    [
+      "BOE-A-2011-15624",
+      "title4",
+      "art-16",
+      "Artículo 16. Bienes adscritos."
     ]
   ],
   "organizativa": [
@@ -41553,6 +41679,24 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title1",
       "art-5",
       "Artículo 5. Modificación la Ley 33/2003, de 3 de noviem"
+    ],
+    [
+      "BOE-A-2011-15567",
+      "title1",
+      "art-2",
+      "Artículo 2. Definición y carácter del contrato."
+    ],
+    [
+      "BOE-A-2011-15567",
+      "title1",
+      "art-3",
+      "Artículo 3. Finalidades del contrato territorial."
+    ],
+    [
+      "BOE-A-2011-15567",
+      "title1",
+      "art-9",
+      "Artículo 9. Informe anual nacional del estado de aplica"
     ]
   ],
   "originarios": [
@@ -51125,6 +51269,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title6",
       "art-34",
       "Artículo 34. Modificación de la Ley 21/2003, de 7 de ju"
+    ],
+    [
+      "BOE-A-2011-14190",
+      "title1",
+      "art-4",
+      "Artículo 4. Criterios marco para garantizar tiempos máx"
     ]
   ],
   "ortopedias": [
@@ -52245,6 +52395,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2011-18541",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "organizadores": [
@@ -53083,6 +53239,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2011-17629",
+      "title5",
+      "art-25",
+      "Artículo 25. Valoración en situación de suelo urbanizad"
     ]
   ],
   "originarian": [
@@ -54999,6 +55161,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title1",
       "art-2",
       "Artículo 2. Modificación del Reglamento General sobre i"
+    ],
+    [
+      "BOE-A-2011-15937",
+      "title1",
+      "articulo-cuarto-modificacion-de-la-ley-1-2000-de-7-de-enero-",
+      "Artículo cuarto. Modificación de la Ley 1/2000, de 7 de"
     ]
   ],
   "ordinal": [
@@ -55379,6 +55547,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title1",
       "art-5",
       "Artículo 5. Modificación de la Ley 37/1992, de 28 de di"
+    ],
+    [
+      "BOE-A-2011-15937",
+      "title1",
+      "articulo-cuarto-modificacion-de-la-ley-1-2000-de-7-de-enero-",
+      "Artículo cuarto. Modificación de la Ley 1/2000, de 7 de"
     ]
   ],
   "originarias": [
@@ -57311,6 +57485,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2011-14021",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley 29/2006, de 26 de ju"
     ]
   ],
   "ordeno": [
@@ -57867,6 +58047,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title3",
       "art-28",
       "Artículo 28. Retribuciones del personal de las Fuerzas "
+    ],
+    [
+      "BOE-A-2011-18458",
+      "title1",
+      "art-8",
+      "Artículo 8. Criterios específicos aplicables por microe"
     ]
   ],
   "ordenen": [
@@ -62001,6 +62187,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-16-2002-de-1-de-juli",
       "Artículo primero. Modificación de la Ley 16/2002, de 1 "
+    ],
+    [
+      "BOE-A-2011-14021",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley 29/2006, de 26 de ju"
     ]
   ],
   "oran": [
@@ -63099,6 +63291,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title6",
       "art-119",
       "Artículo 119. Operaciones societarias de las SGIIC."
+    ],
+    [
+      "BOE-A-2011-15624",
+      "title1",
+      "art-3",
+      "Artículo 3. Objetivos y fines."
     ]
   ],
   "ordenarte": [

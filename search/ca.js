@@ -18551,6 +18551,48 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-3",
       "Artículo 3. Notificación previa a la llegada a puerto d"
+    ],
+    [
+      "BOE-A-2011-17178",
+      "title1",
+      "art-5",
+      "Artículo 5. Distribución de vocales."
+    ],
+    [
+      "BOE-A-2011-17178",
+      "title1",
+      "art-6",
+      "Artículo 6. Designación de los vocales."
+    ],
+    [
+      "BOE-A-2011-17173",
+      "title1",
+      "art-4",
+      "Artículo 4. Acreditación de la situación legal de cese "
+    ],
+    [
+      "BOE-A-2011-17176",
+      "title1",
+      "art-5",
+      "Artículo 5. Distribución de vocales."
+    ],
+    [
+      "BOE-A-2011-17176",
+      "title1",
+      "art-6",
+      "Artículo 6. Designación de los vocales."
+    ],
+    [
+      "BOE-A-2011-17177",
+      "title1",
+      "art-5",
+      "Artículo 5. Distribución de vocales."
+    ],
+    [
+      "BOE-A-2011-17177",
+      "title1",
+      "art-6",
+      "Artículo 6. Designación de los vocales."
     ]
   ],
   "cargadores": [
@@ -23281,6 +23323,30 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title3",
       "art-9",
       "Artículo 9. Objetivos generales."
+    ],
+    [
+      "BOE-A-2011-13317",
+      "title1",
+      "art-5",
+      "Artículo 5. Técnico Superior."
+    ],
+    [
+      "BOE-A-2011-13317",
+      "title1",
+      "art-6",
+      "Artículo 6. Nivel de Grado."
+    ],
+    [
+      "BOE-A-2011-13317",
+      "title1",
+      "art-7",
+      "Artículo 7. Nivel de Máster."
+    ],
+    [
+      "BOE-A-2011-13317",
+      "title1",
+      "art-8",
+      "Artículo 8. Nivel de Doctor."
     ]
   ],
   "canales": [
@@ -25687,6 +25753,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-8",
       "Artículo 8. Sistema de asignación de puntos a capitanes"
+    ],
+    [
+      "BOE-A-2011-17837",
+      "title1",
+      "art-8",
+      "Artículo 8. Control e inspecciones."
     ]
   ],
   "cautelar": [
@@ -28043,6 +28115,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-6",
       "Artículo 6. Designación de los vocales."
+    ],
+    [
+      "BOE-A-2011-17837",
+      "title1",
+      "art-8",
+      "Artículo 8. Control e inspecciones."
     ]
   ],
   "canal": [
@@ -35543,6 +35621,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title5",
       "art-34",
       "Artículo 34. Valores límite de emisión a las aguas."
+    ],
+    [
+      "BOE-A-2011-17629",
+      "title5",
+      "art-24",
+      "Artículo 24. Tasación conjunta del suelo y la edificaci"
     ]
   ],
   "cargadas": [
@@ -40217,6 +40301,18 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title2",
       "art-8",
       "Artículo 8. Prospectiva del título en el sector o secto"
+    ],
+    [
+      "BOE-A-2011-14223",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2011-13317",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "cartera": [
@@ -49849,6 +49945,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-5",
       "Artículo 5. Cancelación en el Registro Nacional de Infr"
+    ],
+    [
+      "BOE-A-2011-15938",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
+      "Artículo único. Modificación de la Ley 22/2003, de 9 de"
     ]
   ],
   "categoria": [
@@ -51691,6 +51793,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title8",
       "art-104",
       "Artículo 104. Potestad sancionadora."
+    ],
+    [
+      "BOE-A-2011-18541",
+      "title4",
+      "art-26",
+      "Artículo 26. Acceso restringido."
     ]
   ],
   "cargan": [
@@ -56031,6 +56139,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title2",
       "art-11",
       "Artículo 11. Proyecto de gestión del CESED."
+    ],
+    [
+      "BOE-A-2011-15624",
+      "title2",
+      "art-9",
+      "Artículo 9. Principios fundamentales del Real Patronato"
     ]
   ],
   "calificaciones": [
@@ -57921,6 +58035,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title2",
       "art-8",
       "Artículo 8. Prospectiva del título en el sector o secto"
+    ],
+    [
+      "BOE-A-2011-13317",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "calendario": [
@@ -67587,6 +67707,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title4",
       "art-25",
       "Artículo 25. Alojamiento provisional."
+    ],
+    [
+      "BOE-A-2011-14190",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "causante": [
@@ -70489,6 +70615,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title8",
       "art-78",
       "Artículo 78. Infracciones leves."
+    ],
+    [
+      "BOE-A-2011-15938",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
+      "Artículo único. Modificación de la Ley 22/2003, de 9 de"
     ]
   ],
   "causadas": [
@@ -71945,6 +72077,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-1",
       "Artículo 1. Modificaciones relativas al Impuesto sobre "
+    ],
+    [
+      "BOE-A-2011-15938",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
+      "Artículo único. Modificación de la Ley 22/2003, de 9 de"
     ]
   ],
   "caducara": [
@@ -73029,6 +73167,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-12",
       "Artículo 12. De las limitaciones presupuestarias."
+    ],
+    [
+      "BOE-A-2011-14118",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
     ]
   ],
   "candidatura": [
@@ -91061,6 +91205,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title3",
       "art-9",
       "Artículo 9. Objetivos generales."
+    ],
+    [
+      "BOE-A-2011-17629",
+      "title4",
+      "art-10",
+      "Articulo 10. Clases de explotaciones rurales."
     ]
   ],
   "cajas": [
@@ -100395,6 +100545,60 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-8",
       "Artículo 8. Reconocimiento del derecho y pago."
+    ],
+    [
+      "BOE-A-2011-17629",
+      "title4",
+      "art-7",
+      "Artículo 7. Valoración en situación de suelo rural."
+    ],
+    [
+      "BOE-A-2011-17629",
+      "title4",
+      "art-11",
+      "Artículo 11. Criterios generales de capitalización de l"
+    ],
+    [
+      "BOE-A-2011-17629",
+      "title4",
+      "art-12",
+      "Artículo 12. Tipos de capitalización."
+    ],
+    [
+      "BOE-A-2011-17629",
+      "title4",
+      "art-13",
+      "Artículo 13. Capitalización de la renta real o potencia"
+    ],
+    [
+      "BOE-A-2011-17629",
+      "title4",
+      "art-14",
+      "Artículo 14. Capitalización de la renta real o potencia"
+    ],
+    [
+      "BOE-A-2011-17629",
+      "title4",
+      "art-15",
+      "Artículo 15. Capitalización de la renta real o potencia"
+    ],
+    [
+      "BOE-A-2011-17629",
+      "title4",
+      "art-16",
+      "Artículo 16. Capitalización de la renta en caso de impo"
+    ],
+    [
+      "BOE-A-2011-17629",
+      "title4",
+      "art-17",
+      "Artículo 17. Factor de corrección por localización."
+    ],
+    [
+      "BOE-A-2011-14220",
+      "title2",
+      "art-3",
+      "Artículo 3. Fondo de capitalización."
     ]
   ],
   "careceran": [
@@ -102299,6 +102503,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title3",
       "art-9",
       "Artículo 9. Objetivos generales."
+    ],
+    [
+      "BOE-A-2011-16175",
+      "title1",
+      "art-6",
+      "Artículo 6. Responsabilidades de los proveedores."
     ]
   ],
   "carteras": [
@@ -105471,6 +105681,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title2",
       "art-5",
       "Artículo 5. Consejeros generales elegidos en representa"
+    ],
+    [
+      "BOE-A-2011-16173",
+      "title1",
+      "art-6",
+      "Artículo 6. Patrimonio."
     ]
   ],
   "canalizado": [
@@ -105883,6 +106099,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title5",
       "art-270",
       "Artículo 270. Fuerza probatoria de las cartas de porte "
+    ],
+    [
+      "BOE-A-2011-14118",
+      "title3",
+      "art-10",
+      "Artículo 10. Apertura al tráfico de los aeródromos de u"
     ]
   ],
   "calculado": [
@@ -107569,6 +107791,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "articulo-primero-modificacion-del-texto-refundido-de-la-ley-",
       "Artículo primero. Modificación del texto refundido de l"
+    ],
+    [
+      "BOE-A-2011-16175",
+      "title1",
+      "art-12",
+      "Artículo 12. Régimen sancionador."
     ]
   ],
   "cautelares": [
@@ -110107,6 +110335,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title8",
       "art-121",
       "Artículo 121. Cotización a derechos pasivos y a las Mut"
+    ],
+    [
+      "BOE-A-2011-14021",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley 29/2006, de 26 de ju"
     ]
   ],
   "capitalizar": [
@@ -110755,6 +110989,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-42-2007-de-13-de-dicie",
       "Artículo único. Modificación de la Ley 42/2007, de 13 d"
+    ],
+    [
+      "BOE-A-2011-14190",
+      "title1",
+      "art-6",
+      "Artículo 6. Pérdida y suspensión de la garantía."
     ]
   ],
   "calidades": [
@@ -111639,6 +111879,18 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
       "Artículo único. Modificación de la Ley 22/2003, de 9 de"
+    ],
+    [
+      "BOE-A-2011-15938",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
+      "Artículo único. Modificación de la Ley 22/2003, de 9 de"
+    ],
+    [
+      "BOE-A-2011-14251",
+      "title1",
+      "articulo-unico-modificacion-del-real-decreto-2858-1981-de-27",
+      "Artículo único. Modificación del Real Decreto 2858/1981"
     ]
   ],
   "caracterizacion": [
@@ -112613,6 +112865,36 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-12",
       "Artículo 12. Secretaría General Técnica."
+    ],
+    [
+      "BOE-A-2011-18541",
+      "title3",
+      "art-10",
+      "Artículo 10. Archivos generales o centrales de los Mini"
+    ],
+    [
+      "BOE-A-2011-18541",
+      "title3",
+      "art-11",
+      "Artículo 11. Archivo intermedio."
+    ],
+    [
+      "BOE-A-2011-18541",
+      "title3",
+      "art-13",
+      "Artículo 13. Coordinación archivística."
+    ],
+    [
+      "BOE-A-2011-18541",
+      "title3",
+      "art-15",
+      "Artículo 15. Identificación, valoración y eliminación."
+    ],
+    [
+      "BOE-A-2011-18541",
+      "title4",
+      "art-26",
+      "Artículo 26. Acceso restringido."
     ]
   ],
   "cancelar": [
@@ -113335,6 +113617,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title4",
       "art-16",
       "Artículo 16. Requisitos de garantía."
+    ],
+    [
+      "BOE-A-2011-17173",
+      "title5",
+      "art-31",
+      "Artículo 31. Reintegro de prestaciones indebidamente pe"
     ]
   ],
   "canalizaciones": [
@@ -118397,6 +118685,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title3",
       "art-9",
       "Artículo 9. Instrucción del procedimiento y confidencia"
+    ],
+    [
+      "BOE-A-2011-15567",
+      "title1",
+      "art-7",
+      "Artículo 7. Prioridades entre beneficiarios para la sus"
     ]
   ],
   "carbon": [
@@ -123147,6 +123441,18 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-7-2010-de-31-de-marzo-",
       "Artículo único. Modificación de la Ley 7/2010, de 31 de"
+    ],
+    [
+      "BOE-A-2011-18541",
+      "title3",
+      "art-19",
+      "Artículo 19. Difusión de los documentos de archivo y de"
+    ],
+    [
+      "BOE-A-2011-15624",
+      "title1",
+      "art-3",
+      "Artículo 3. Objetivos y fines."
     ]
   ],
   "calendarios": [
@@ -123563,6 +123869,30 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title2",
       "art-6",
       "Artículo 6. Contenido del Plan de Acción Nacional."
+    ],
+    [
+      "BOE-A-2011-18541",
+      "title3",
+      "art-10",
+      "Artículo 10. Archivos generales o centrales de los Mini"
+    ],
+    [
+      "BOE-A-2011-18541",
+      "title3",
+      "art-11",
+      "Artículo 11. Archivo intermedio."
+    ],
+    [
+      "BOE-A-2011-18541",
+      "title3",
+      "art-14",
+      "Artículo 14. Ciclo vital de los documentos."
+    ],
+    [
+      "BOE-A-2011-18541",
+      "title3",
+      "art-15",
+      "Artículo 15. Identificación, valoración y eliminación."
     ]
   ],
   "carton": [
@@ -124581,6 +124911,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title6",
       "art-68",
       "Artículo 68. Servicios de restauración y catering."
+    ],
+    [
+      "BOE-A-2011-15357",
+      "title3",
+      "art-10",
+      "Artículo 10. Funciones del servicio de dirección en la "
     ]
   ],
   "cargado": [
@@ -124789,6 +125125,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title3",
       "art-120",
       "Artículo 120. Caducidad."
+    ],
+    [
+      "BOE-A-2011-17173",
+      "title3",
+      "art-20",
+      "Artículo 20. Pago de la prestación y cotización a Segur"
     ]
   ],
   "cargados": [
@@ -125485,6 +125827,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title4",
       "art-18",
       "Artículo 18. Cálculo de los requerimientos de recursos "
+    ],
+    [
+      "BOE-A-2011-17629",
+      "title4",
+      "art-9",
+      "Artículo 9. Cálculo de la renta de la explotación."
     ]
   ],
   "cargada": [
@@ -128711,6 +129059,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title3",
       "art-12",
       "Artículo 12. Atención de las consultas."
+    ],
+    [
+      "BOE-A-2011-17837",
+      "title1",
+      "art-6",
+      "Artículo 6. Certificados de cobertura."
     ]
   ],
   "calificador": [
@@ -130683,6 +131037,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title3",
       "art-10",
       "Artículo 10. Determinación del coste de la energía en e"
+    ],
+    [
+      "BOE-A-2011-15938",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
+      "Artículo único. Modificación de la Ley 22/2003, de 9 de"
     ]
   ],
   "candidatas": [
@@ -131303,6 +131663,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title3",
       "art-18",
       "Artículo 18. Presentación de candidaturas para la elecc"
+    ],
+    [
+      "BOE-A-2011-18062",
+      "title1",
+      "art-4",
+      "Artículo 4. Convenios de colaboración para las práctica"
     ]
   ],
   "capitalizable": [
@@ -131453,6 +131819,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-hipotecaria-en-su-re",
       "Artículo primero. Modificación de la Ley Hipotecaria en"
+    ],
+    [
+      "BOE-A-2011-17173",
+      "title3",
+      "art-22",
+      "Artículo 22. Viabilidad financiera del sistema de prote"
     ]
   ],
   "califiquen": [
@@ -133231,6 +133603,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title5",
       "art-28",
       "Artículo 28. Modificación de la Ley 7/1996, de 15 de en"
+    ],
+    [
+      "BOE-A-2011-15938",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
+      "Artículo único. Modificación de la Ley 22/2003, de 9 de"
     ]
   ],
   "cardinal": [
@@ -133301,6 +133679,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "articulo-segundo-modificacion-del-codigo-civil",
       "Artículo segundo. Modificación del Código Civil."
+    ],
+    [
+      "BOE-A-2011-15937",
+      "title1",
+      "articulo-cuarto-modificacion-de-la-ley-1-2000-de-7-de-enero-",
+      "Artículo cuarto. Modificación de la Ley 1/2000, de 7 de"
     ]
   ],
   "careos": [
@@ -136003,6 +136387,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title3",
       "art-12",
       "Artículo 12. Derechos."
+    ],
+    [
+      "BOE-A-2011-15937",
+      "title1",
+      "articulo-cuarto-modificacion-de-la-ley-1-2000-de-7-de-enero-",
+      "Artículo cuarto. Modificación de la Ley 1/2000, de 7 de"
     ]
   ],
   "caserios": [
@@ -136471,6 +136861,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title3",
       "art-9",
       "Artículo 9. Objetivos generales."
+    ],
+    [
+      "BOE-A-2011-17837",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "cartografico": [
@@ -138293,6 +138689,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "articulo-primero-modificacion-del-texto-refundido-de-la-ley-",
       "Artículo primero. Modificación del texto refundido de l"
+    ],
+    [
+      "BOE-A-2011-15038",
+      "title1",
+      "art-6",
+      "Artículo 6. Particularidades de la acción protectora de"
     ]
   ],
   "caudal": [
@@ -139347,6 +139749,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title3",
       "art-32",
       "Artículo 32. Retribuciones del personal estatutario y d"
+    ],
+    [
+      "BOE-A-2011-15038",
+      "title1",
+      "art-4",
+      "Artículo 4. Particularidades en la cotización de los tr"
     ]
   ],
   "careciera": [
@@ -139541,6 +139949,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "articulo-segundo-modificacion-de-la-ley-3-2009-de-3-de-abril",
       "Artículo segundo. Modificación de la Ley 3/2009, de 3 d"
+    ],
+    [
+      "BOE-A-2011-17173",
+      "title3",
+      "art-20",
+      "Artículo 20. Pago de la prestación y cotización a Segur"
     ]
   ],
   "causahabientes": [
@@ -143347,6 +143761,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-hipotecaria-en-su-re",
       "Artículo primero. Modificación de la Ley Hipotecaria en"
+    ],
+    [
+      "BOE-A-2011-15938",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
+      "Artículo único. Modificación de la Ley 22/2003, de 9 de"
     ]
   ],
   "campeonato": [
@@ -144505,6 +144925,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title3",
       "art-13",
       "Artículo 13."
+    ],
+    [
+      "BOE-A-2011-17629",
+      "title4",
+      "art-16",
+      "Artículo 16. Capitalización de la renta en caso de impo"
     ]
   ],
   "capitalizara": [
@@ -144691,6 +145117,30 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-3",
       "Artículo 3. Hecho causante de la pensión de jubilación "
+    ],
+    [
+      "BOE-A-2011-17890",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2011-17890",
+      "title1",
+      "art-3",
+      "Artículo 3. Reconocimiento de efectos civiles."
+    ],
+    [
+      "BOE-A-2011-17890",
+      "title1",
+      "art-5",
+      "Artículo 5. Requisitos."
+    ],
+    [
+      "BOE-A-2011-17890",
+      "title1",
+      "art-6",
+      "Artículo 6. Diligenciado de los títulos."
     ]
   ],
   "catedraticas": [
@@ -145663,6 +146113,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-11",
       "Artículo 11. Tarjeta del centro técnico."
+    ],
+    [
+      "BOE-A-2011-15938",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
+      "Artículo único. Modificación de la Ley 22/2003, de 9 de"
     ]
   ],
   "calificativo": [
@@ -150551,6 +151007,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title4",
       "art-106",
       "Artículo 106. Medidas y acciones."
+    ],
+    [
+      "BOE-A-2011-14910",
+      "title1",
+      "art-3",
+      "Artículo 3. Modificación del Real Decreto Legislativo 1"
     ]
   ],
   "calas": [
@@ -152801,6 +153263,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-de-enjuiciamiento-crim",
       "Artículo único. Modificación de la Ley de Enjuiciamient"
+    ],
+    [
+      "BOE-A-2011-15937",
+      "title1",
+      "articulo-cuarto-modificacion-de-la-ley-1-2000-de-7-de-enero-",
+      "Artículo cuarto. Modificación de la Ley 1/2000, de 7 de"
     ]
   ],
   "casando": [
@@ -153737,6 +154205,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-42-2007-de-13-de-dicie",
       "Artículo único. Modificación de la Ley 42/2007, de 13 d"
+    ],
+    [
+      "BOE-A-2011-17629",
+      "title3",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "cargoso": [
@@ -153983,6 +154457,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
     [
       "BOE-A-2024-25205",
       "title2",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2011-15723",
+      "title1",
       "art-2",
       "Artículo 2. Definiciones."
     ]
@@ -154235,6 +154715,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2011-17629",
+      "title3",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "cajetilla": [
@@ -158695,6 +159181,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title3",
       "art-30",
       "Artículo 30. Cálculo y publicación de los resultados ec"
+    ],
+    [
+      "BOE-A-2011-15625",
+      "title4",
+      "art-13",
+      "Artículo 13. Reconocimiento del derecho a la compensaci"
     ]
   ],
   "cardiovasculares": [
@@ -161501,6 +161993,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title2",
       "art-8",
       "Artículo 8. Categorización."
+    ],
+    [
+      "BOE-A-2011-15723",
+      "title5",
+      "art-31",
+      "Artículo 31. Medidas generales de protección física en "
     ]
   ],
   "canamo": [
@@ -163765,6 +164263,30 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title3",
       "art-9",
       "Artículo 9. Objetivos generales."
+    ],
+    [
+      "BOE-A-2011-15815",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2011-15815",
+      "title1",
+      "art-2",
+      "Artículo 2. Condiciones del Plan."
+    ],
+    [
+      "BOE-A-2011-15815",
+      "title1",
+      "art-3",
+      "Artículo 3. Reducción de la capacidad pesquera."
+    ],
+    [
+      "BOE-A-2011-15815",
+      "title1",
+      "art-4",
+      "Artículo 4. Financiación de los desguaces."
     ]
   ],
   "caneros": [
@@ -165335,6 +165857,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title3",
       "art-9",
       "Artículo 9. Actualización de balances."
+    ],
+    [
+      "BOE-A-2011-18458",
+      "title1",
+      "art-8",
+      "Artículo 8. Criterios específicos aplicables por microe"
     ]
   ],
   "caleta": [
@@ -166457,6 +166985,30 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-7",
       "Artículo 7. Composición de la Comisión de Planificación"
+    ],
+    [
+      "BOE-A-2011-17175",
+      "title1",
+      "art-5",
+      "Artículo 5. Distribución de vocales."
+    ],
+    [
+      "BOE-A-2011-17175",
+      "title1",
+      "art-7",
+      "Artículo 7. Composición de la Comisión de Planificación"
+    ],
+    [
+      "BOE-A-2011-17177",
+      "title1",
+      "art-5",
+      "Artículo 5. Distribución de vocales."
+    ],
+    [
+      "BOE-A-2011-17177",
+      "title1",
+      "art-7",
+      "Artículo 7. Composición de la Comisión de Planificación"
     ]
   ],
   "cantabros": [
@@ -166879,6 +167431,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title4",
       "art-18",
       "Artículo 18. Condiciones para el ascenso."
+    ],
+    [
+      "BOE-A-2011-14910",
+      "title2",
+      "art-5",
+      "Artículo 5. Permanencia en el servicio activo de los ca"
     ]
   ],
   "carro": [
@@ -174993,6 +175551,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title4",
       "art-46",
       "Artículo 46. Prohibiciones en la zona de servidumbre de"
+    ],
+    [
+      "BOE-A-2011-17629",
+      "title4",
+      "art-10",
+      "Articulo 10. Clases de explotaciones rurales."
     ]
   ],
   "cascos": [
@@ -176275,6 +176839,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2011-13317",
+      "title1",
+      "art-5",
+      "Artículo 5. Técnico Superior."
     ]
   ],
   "case": [
@@ -178021,6 +178591,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title5",
       "articulo-ochenta",
       "Artículo ochenta."
+    ],
+    [
+      "BOE-A-2011-17890",
+      "title1",
+      "art-3",
+      "Artículo 3. Reconocimiento de efectos civiles."
     ]
   ],
   "caduquen": [
@@ -181037,6 +181613,22 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-5",
       "Artículo 5. Criterios de integración de los espacios pr"
+    ]
+  ],
+  "canodromos": [
+    [
+      "BOE-A-2011-17629",
+      "title4",
+      "art-10",
+      "Articulo 10. Clases de explotaciones rurales."
+    ]
+  ],
+  "caiss": [
+    [
+      "BOE-A-2011-17170",
+      "title1",
+      "art-11",
+      "Artículo 11. Medidas laborales y de Seguridad Social pa"
     ]
   ]
 };

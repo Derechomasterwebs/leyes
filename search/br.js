@@ -4403,6 +4403,12 @@ window.BOE_SEARCH_SHARDS["br"] = {
       "title3",
       "art-7",
       "Artículo 7. Contenido de la resolución."
+    ],
+    [
+      "BOE-A-2011-14783",
+      "title1",
+      "art-3",
+      "Artículo 3. Obligaciones de la autoridad competente."
     ]
   ],
   "bruta": [

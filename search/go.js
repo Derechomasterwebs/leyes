@@ -3201,6 +3201,12 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2011-15938",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
+      "Artículo único. Modificación de la Ley 22/2003, de 9 de"
     ]
   ],
   "gobiernos": [
@@ -3767,6 +3773,12 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title1",
       "art-3",
       "Artículo 3. Reserva de Competencias."
+    ],
+    [
+      "BOE-A-2011-15624",
+      "title2",
+      "art-7",
+      "Artículo 7. Composición."
     ]
   ],
   "goce": [
@@ -5507,6 +5519,12 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title3",
       "art-3",
       "Artículo 3. Fondo de Garantía Asistencial."
+    ],
+    [
+      "BOE-A-2011-15938",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
+      "Artículo único. Modificación de la Ley 22/2003, de 9 de"
     ]
   ],
   "goza": [
@@ -5797,6 +5815,12 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title2",
       "art-1",
       "Artículo 1. Naturaleza, adscripción y denominación."
+    ],
+    [
+      "BOE-A-2011-15723",
+      "title7",
+      "art-43",
+      "Artículo 43. Acta de inspección."
     ]
   ],
   "gocen": [
@@ -6417,6 +6441,12 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title4",
       "art-4",
       "Artículo 4. Modificación de la Ley 29/2006, de 26 de ju"
+    ],
+    [
+      "BOE-A-2011-15938",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
+      "Artículo único. Modificación de la Ley 22/2003, de 9 de"
     ]
   ],
   "gob": [
@@ -7187,6 +7217,24 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title6",
       "art-48",
       "Artículo 48. Iniciación del procedimiento. Forma y luga"
+    ],
+    [
+      "BOE-A-2011-17560",
+      "title2",
+      "art-4",
+      "Artículo 4. Información sobre los documentos susceptibl"
+    ],
+    [
+      "BOE-A-2011-17560",
+      "title3",
+      "art-7",
+      "Artículo 7. Condiciones generales de puesta a disposici"
+    ],
+    [
+      "BOE-A-2011-14021",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley 29/2006, de 26 de ju"
     ]
   ],
   "goya": [
@@ -9113,6 +9161,12 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title4",
       "art-49-bis",
       "Artículo 49 bis. Orden de preferencia de usos privativo"
+    ],
+    [
+      "BOE-A-2011-17629",
+      "title4",
+      "art-10",
+      "Articulo 10. Clases de explotaciones rurales."
     ]
   ],
   "gonzalo": [

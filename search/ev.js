@@ -631,6 +631,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title4",
       "art-18",
       "Artículo 18. Extinción del contrato de trabajo."
+    ],
+    [
+      "BOE-A-2011-15938",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
+      "Artículo único. Modificación de la Ley 22/2003, de 9 de"
     ]
   ],
   "evaluacion": [
@@ -15759,6 +15765,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title5",
       "art-16",
       "Artículo 16. Autorización de los almacenes de medicamen"
+    ],
+    [
+      "BOE-A-2011-15938",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
+      "Artículo único. Modificación de la Ley 22/2003, de 9 de"
     ]
   ],
   "evita": [
@@ -15803,6 +15815,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2011-14190",
+      "title1",
+      "art-4",
+      "Artículo 4. Criterios marco para garantizar tiempos máx"
     ]
   ],
   "evidentes": [
@@ -16265,6 +16283,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title5",
       "art-53",
       "Artículo 53. Liquidez."
+    ],
+    [
+      "BOE-A-2011-16175",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "evacuar": [
@@ -16977,6 +17001,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title2",
       "art-11",
       "Artículo 11. Implantación de enseñanzas universitarias "
+    ],
+    [
+      "BOE-A-2011-17896",
+      "title1",
+      "art-7",
+      "Artículo 7. Evaluación por la Agencia Nacional de Evalu"
     ]
   ],
   "evaluables": [
@@ -17909,6 +17939,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title1",
       "art-3",
       "Artículo 3. Carácter singular de las ayudas."
+    ],
+    [
+      "BOE-A-2011-15938",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
+      "Artículo único. Modificación de la Ley 22/2003, de 9 de"
     ]
   ],
   "evaporada": [
@@ -18837,6 +18873,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title2",
       "art-3",
       "Artículo 3. Modificación de la Ley 32/2003, de 3 de nov"
+    ],
+    [
+      "BOE-A-2011-17629",
+      "title2",
+      "art-3",
+      "Artículo 3. Evaluación y seguimiento de la sostenibilid"
     ]
   ],
   "evitarla": [
@@ -20059,6 +20101,30 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title3",
       "art-10",
       "Artículo 10. Concepto de empresario en la Seguridad Soc"
+    ],
+    [
+      "BOE-A-2011-17896",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2011-17896",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2011-17896",
+      "title1",
+      "art-3",
+      "Artículo 3. Reconocimiento de efectos civiles."
+    ],
+    [
+      "BOE-A-2011-17896",
+      "title1",
+      "art-5",
+      "Artículo 5. Diligenciado de los títulos."
     ]
   ],
   "evaluador": [
@@ -21043,6 +21109,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title3",
       "art-8",
       "Artículo 8. Requisitos para la obtención y renovación d"
+    ],
+    [
+      "BOE-A-2011-18541",
+      "title3",
+      "art-20",
+      "Artículo 20. Condiciones para la recuperación y conserv"
     ]
   ],
   "evolucionar": [
@@ -22167,6 +22239,24 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title4",
       "art-4",
       "Artículo 4. Modificación de la Ley 29/2006, de 26 de ju"
+    ],
+    [
+      "BOE-A-2011-15357",
+      "title5",
+      "art-19",
+      "Artículo 19. Formación continuada."
+    ],
+    [
+      "BOE-A-2011-15357",
+      "title6",
+      "art-21",
+      "Artículo 21. Requisitos de los centros de formación ini"
+    ],
+    [
+      "BOE-A-2011-15357",
+      "title6",
+      "art-22",
+      "Artículo 22. Profesores y evaluadores de formación inic"
     ]
   ],
   "evaluarlos": [
@@ -24713,6 +24803,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title7",
       "art-115",
       "Artículo 115. Garantía de financiación de los servicios"
+    ],
+    [
+      "BOE-A-2011-17629",
+      "title4",
+      "art-13",
+      "Artículo 13. Capitalización de la renta real o potencia"
     ]
   ],
   "evaluarlo": [
@@ -25399,6 +25495,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title6",
       "art-73",
       "Artículo 73. Prohibiciones."
+    ],
+    [
+      "BOE-A-2011-15357",
+      "title4",
+      "art-11",
+      "Artículo 11. Obligaciones del gestor de la infraestruct"
     ]
   ],
   "evaluandose": [

@@ -11383,6 +11383,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title4",
       "art-24",
       "Artículo 24. Medidas preliminares."
+    ],
+    [
+      "BOE-A-2011-13317",
+      "title1",
+      "art-8",
+      "Artículo 8. Nivel de Doctor."
     ]
   ],
   "criticos": [
@@ -15517,6 +15523,18 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title3",
       "art-6",
       "Artículo 6. Concepto y número mínimo de accionistas."
+    ],
+    [
+      "BOE-A-2011-18541",
+      "title3",
+      "art-7",
+      "Artículo 7. Composición."
+    ],
+    [
+      "BOE-A-2011-14021",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley 29/2006, de 26 de ju"
     ]
   ],
   "creen": [
@@ -18705,6 +18723,18 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title3",
       "art-9",
       "Artículo 9. Objetivos generales."
+    ],
+    [
+      "BOE-A-2011-13317",
+      "title1",
+      "art-5",
+      "Artículo 5. Técnico Superior."
+    ],
+    [
+      "BOE-A-2011-13317",
+      "title1",
+      "art-6",
+      "Artículo 6. Nivel de Grado."
     ]
   ],
   "crueldad": [
@@ -19569,6 +19599,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title3",
       "art-9",
       "Artículo 9. Objetivos generales."
+    ],
+    [
+      "BOE-A-2011-13317",
+      "title1",
+      "art-5",
+      "Artículo 5. Técnico Superior."
     ]
   ],
   "crimen": [
@@ -25259,6 +25295,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title2",
       "art-10",
       "Artículo 10. Determinación del límite máximo de residuo"
+    ],
+    [
+      "BOE-A-2011-13317",
+      "title1",
+      "art-5",
+      "Artículo 5. Técnico Superior."
     ]
   ],
   "crecidas": [
@@ -28859,6 +28901,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title6",
       "art-124",
       "Artículo 124."
+    ],
+    [
+      "BOE-A-2011-18541",
+      "title3",
+      "art-20",
+      "Artículo 20. Condiciones para la recuperación y conserv"
     ]
   ],
   "cronico": [

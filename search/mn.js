@@ -22,5 +22,19 @@ window.BOE_SEARCH_SHARDS["mn"] = {
       "art-12",
       "Artículo 12. De la Seguridad Social."
     ]
+  ],
+  "mncars": [
+    [
+      "BOE-A-2011-15624",
+      "title1",
+      "art-3",
+      "Artículo 3. Objetivos y fines."
+    ],
+    [
+      "BOE-A-2011-15624",
+      "title4",
+      "art-17",
+      "Artículo 17. Programa de gestión y evaluación."
+    ]
   ]
 };

@@ -170,5 +170,13 @@ window.BOE_SEARCH_SHARDS["ms"] = {
       "art-60",
       "Artículo 60. Solicitudes."
     ]
+  ],
+  "msps": [
+    [
+      "BOE-A-2011-14021",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley 29/2006, de 26 de ju"
+    ]
   ]
 };

@@ -28969,6 +28969,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-16-1987-de-30-de-jul",
       "Artículo primero. Modificación de la Ley 16/1987, de 30"
+    ],
+    [
+      "BOE-A-2011-18541",
+      "title4",
+      "art-28",
+      "Artículo 28. Solicitud de consulta de documentos de acc"
     ]
   ],
   "justificado": [
@@ -30257,6 +30263,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title3",
       "art-14",
       "Artículo 14. Negociación colectiva."
+    ],
+    [
+      "BOE-A-2011-18321",
+      "title4",
+      "art-15",
+      "Artículo 15. Utilización de personal sanitario de las m"
     ]
   ],
   "juntas": [
@@ -34357,6 +34369,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title3",
       "art-26",
       "Artículo 26. Obtención y utilización de muestras biológ"
+    ],
+    [
+      "BOE-A-2011-15938",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
+      "Artículo único. Modificación de la Ley 22/2003, de 9 de"
     ]
   ],
   "justificados": [
@@ -38545,6 +38563,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title4",
       "art-113",
       "Artículo 113. Normas aplicables a los procedimientos re"
+    ],
+    [
+      "BOE-A-2011-18062",
+      "title1",
+      "art-3",
+      "Artículo 3. Destinatarios de las prácticas no laborales"
     ]
   ],
   "junta": [
@@ -41461,6 +41485,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title3",
       "art-7",
       "Artículo 7. Expropiaciones."
+    ],
+    [
+      "BOE-A-2011-17629",
+      "title3",
+      "art-6",
+      "Artículo 6. Ámbito de las valoraciones y criterios gene"
     ]
   ],
   "judicialmente": [
@@ -43379,6 +43409,24 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title2",
       "art-30",
       "Artículo 30. Forma y contenido mínimo del contrato."
+    ],
+    [
+      "BOE-A-2011-17173",
+      "title1",
+      "art-2",
+      "Artículo 2. Requisitos para el nacimiento del derecho a"
+    ],
+    [
+      "BOE-A-2011-17173",
+      "title1",
+      "art-4",
+      "Artículo 4. Acreditación de la situación legal de cese "
+    ],
+    [
+      "BOE-A-2011-17173",
+      "title1",
+      "art-5",
+      "Artículo 5. Acreditación de la situación legal de cese "
     ]
   ],
   "justificante": [
@@ -47073,6 +47121,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title3",
       "art-13",
       "Artículo 13. Audiencia y propuesta de resolución."
+    ],
+    [
+      "BOE-A-2011-15625",
+      "title3",
+      "art-12",
+      "Artículo 12. Medidas de fomento y ayudas públicas."
     ]
   ],
   "justificase": [
@@ -49247,6 +49301,24 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title3",
       "art-6",
       "Artículo 6. Funciones."
+    ],
+    [
+      "BOE-A-2011-15937",
+      "title1",
+      "articulo-cuarto-modificacion-de-la-ley-1-2000-de-7-de-enero-",
+      "Artículo cuarto. Modificación de la Ley 1/2000, de 7 de"
+    ],
+    [
+      "BOE-A-2011-15938",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
+      "Artículo único. Modificación de la Ley 22/2003, de 9 de"
+    ],
+    [
+      "BOE-A-2011-13317",
+      "title1",
+      "art-7",
+      "Artículo 7. Nivel de Máster."
     ]
   ],
   "jubilados": [
@@ -51521,6 +51593,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title5",
       "art-23",
       "Artículo 23. De las modalidades procesales"
+    ],
+    [
+      "BOE-A-2011-15938",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
+      "Artículo único. Modificación de la Ley 22/2003, de 9 de"
     ]
   ],
   "juzgador": [
@@ -51637,6 +51715,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title3",
       "art-10",
       "Artículo 10."
+    ],
+    [
+      "BOE-A-2011-15937",
+      "title1",
+      "articulo-cuarto-modificacion-de-la-ley-1-2000-de-7-de-enero-",
+      "Artículo cuarto. Modificación de la Ley 1/2000, de 7 de"
     ]
   ],
   "justipreciados": [
@@ -54095,6 +54179,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title3",
       "art-26",
       "Artículo 26. Convocatoria y presentación de solicitudes"
+    ],
+    [
+      "BOE-A-2011-17892",
+      "title2",
+      "art-8",
+      "Artículo 8. Registro Electrónico."
     ]
   ],
   "justiciables": [
@@ -54143,6 +54233,14 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title2",
       "art-3",
       "Artículo 3. Composición y símbolos."
+    ]
+  ],
+  "justificaba": [
+    [
+      "BOE-A-2011-14190",
+      "title1",
+      "art-6",
+      "Artículo 6. Pérdida y suspensión de la garantía."
     ]
   ]
 };

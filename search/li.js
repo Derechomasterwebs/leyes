@@ -17141,6 +17141,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title8",
       "art-222",
       "Artículo 222. Supuestos de informe preceptivo y vincula"
+    ],
+    [
+      "BOE-A-2011-15938",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
+      "Artículo único. Modificación de la Ley 22/2003, de 9 de"
     ]
   ],
   "libertades": [
@@ -18321,6 +18327,24 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-17",
       "Artículo séptimo. Modificación del artículo 17 de la Le"
+    ],
+    [
+      "BOE-A-2011-17173",
+      "title3",
+      "art-20",
+      "Artículo 20. Pago de la prestación y cotización a Segur"
+    ],
+    [
+      "BOE-A-2011-17173",
+      "title3",
+      "art-22",
+      "Artículo 22. Viabilidad financiera del sistema de prote"
+    ],
+    [
+      "BOE-A-2011-17173",
+      "title4",
+      "art-25",
+      "Artículo 25. Justificación y documentación a remitir po"
     ]
   ],
   "listado": [
@@ -20053,6 +20077,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "articulo-cuarto-modificacion-de-la-ley-24-1988-de-28-de-juli",
       "Artículo cuarto. Modificación de la Ley 24/1988, de 28 "
+    ],
+    [
+      "BOE-A-2011-17173",
+      "title1",
+      "art-10",
+      "Artículo 10. Acreditación de la situación legal de cese"
     ]
   ],
   "lineales": [
@@ -21073,6 +21103,18 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-2",
       "Artículo 2. Vocales representantes de las infraestructu"
+    ],
+    [
+      "BOE-A-2011-16173",
+      "title2",
+      "art-10",
+      "Artículo 10. Importes garantizados."
+    ],
+    [
+      "BOE-A-2011-14021",
+      "title1",
+      "art-8",
+      "Artículo 8. Elaboración de la Estrategia de Coordinació"
     ]
   ],
   "licito": [
@@ -25861,6 +25903,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title3",
       "art-6",
       "Artículo 6. Funciones."
+    ],
+    [
+      "BOE-A-2011-17173",
+      "title3",
+      "art-22",
+      "Artículo 22. Viabilidad financiera del sistema de prote"
     ]
   ],
   "limitrofes": [
@@ -27361,6 +27409,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title5",
       "art-24",
       "Artículo 24. De los medios de impugnación."
+    ],
+    [
+      "BOE-A-2011-15937",
+      "title1",
+      "articulo-tercero-modificacion-de-la-ley-29-1998-de-13-de-jul",
+      "Artículo tercero. Modificación de la Ley 29/1998, de 13"
     ]
   ],
   "licenciados": [
@@ -28693,6 +28747,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title4",
       "art-35",
       "Artículo 35. Disolución y liquidación de los fondos de "
+    ],
+    [
+      "BOE-A-2011-15938",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
+      "Artículo único. Modificación de la Ley 22/2003, de 9 de"
     ]
   ],
   "liquidables": [
@@ -30001,6 +30061,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-1",
       "Artículo 1. Ámbito de los Presupuestos Generales del Es"
+    ],
+    [
+      "BOE-A-2011-17629",
+      "title3",
+      "art-6",
+      "Artículo 6. Ámbito de las valoraciones y criterios gene"
     ]
   ],
   "limitara": [
@@ -33699,6 +33765,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title2",
       "art-3",
       "Artículo 3. Modificación de la Ley 32/2003, de 3 de nov"
+    ],
+    [
+      "BOE-A-2011-15357",
+      "title5",
+      "art-16",
+      "Artículo 16. Competencia lingüística."
     ]
   ],
   "linguisticos": [
@@ -37959,6 +38031,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-5",
       "Artículo 5. Obligaciones de información."
+    ],
+    [
+      "BOE-A-2011-15938",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
+      "Artículo único. Modificación de la Ley 22/2003, de 9 de"
     ]
   ],
   "liquidez": [
@@ -39013,6 +39091,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title6",
       "art-34",
       "Artículo 34. Modificación de la Ley 21/2003, de 7 de ju"
+    ],
+    [
+      "BOE-A-2011-14021",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley 29/2006, de 26 de ju"
     ]
   ],
   "licitacion": [
@@ -42347,6 +42431,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title2",
       "art-8",
       "Artículo 8. Prospectiva del título en el sector o secto"
+    ],
+    [
+      "BOE-A-2011-13317",
+      "title1",
+      "art-7",
+      "Artículo 7. Nivel de Máster."
     ]
   ],
   "licitaciones": [
@@ -44493,6 +44583,18 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "articulo-unico-modificacion-del-reglamento-de-los-impuestos-",
       "Artículo único. Modificación del Reglamento de los Impu"
+    ],
+    [
+      "BOE-A-2011-17560",
+      "title2",
+      "art-4",
+      "Artículo 4. Información sobre los documentos susceptibl"
+    ],
+    [
+      "BOE-A-2011-15938",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
+      "Artículo único. Modificación de la Ley 22/2003, de 9 de"
     ]
   ],
   "licitante": [
@@ -44883,6 +44985,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-6",
       "Artículo 6. Acreditación de la aportación de las comuni"
+    ],
+    [
+      "BOE-A-2011-17173",
+      "title4",
+      "art-24",
+      "Artículo 24. Libramientos a las Comunidades Autónomas."
     ]
   ],
   "livigno": [
@@ -47059,6 +47167,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title2",
       "art-3",
       "Artículo 3. Modificación de la Ley 32/2003, de 3 de nov"
+    ],
+    [
+      "BOE-A-2011-15624",
+      "title5",
+      "art-18",
+      "Artículo 18. Régimen de contratación."
     ]
   ],
   "lingotes": [
@@ -48645,6 +48759,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2011-17629",
+      "title4",
+      "art-11",
+      "Artículo 11. Criterios generales de capitalización de l"
     ]
   ],
   "lienzos": [
@@ -49159,6 +49279,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title7",
       "art-115",
       "Artículo 115. Liquidación definitiva de los recursos de"
+    ],
+    [
+      "BOE-A-2011-18321",
+      "title5",
+      "art-18",
+      "Artículo 18. Procedimiento de reclamación de la deuda."
     ]
   ],
   "liquidadas": [
@@ -50605,6 +50731,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title2",
       "art-3",
       "Artículo 3. Modificación de la Ley 32/2003, de 3 de nov"
+    ],
+    [
+      "BOE-A-2011-17629",
+      "title4",
+      "art-10",
+      "Articulo 10. Clases de explotaciones rurales."
     ]
   ],
   "limitativas": [
@@ -51389,6 +51521,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-6-1985-de-1-d",
       "Artículo único. Modificación de la Ley Orgánica 6/1985,"
+    ],
+    [
+      "BOE-A-2011-15937",
+      "title1",
+      "articulo-tercero-modificacion-de-la-ley-29-1998-de-13-de-jul",
+      "Artículo tercero. Modificación de la Ley 29/1998, de 13"
     ]
   ],
   "litispendencia": [
@@ -54009,6 +54147,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title2",
       "art-25",
       "Artículo 25. Constitución del régimen."
+    ],
+    [
+      "BOE-A-2011-15723",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "libramientos": [
@@ -54491,6 +54635,24 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title4",
       "art-49",
       "Artículo 49. Presidente."
+    ],
+    [
+      "BOE-A-2011-17173",
+      "title4",
+      "art-24",
+      "Artículo 24. Libramientos a las Comunidades Autónomas."
+    ],
+    [
+      "BOE-A-2011-17173",
+      "title4",
+      "art-25",
+      "Artículo 25. Justificación y documentación a remitir po"
+    ],
+    [
+      "BOE-A-2011-17173",
+      "title4",
+      "art-26",
+      "Artículo 26. Remanentes."
     ]
   ],
   "librados": [
@@ -54667,6 +54829,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title3",
       "art-10",
       "Artículo 10. Procedimiento de cuantificación de importe"
+    ],
+    [
+      "BOE-A-2011-17173",
+      "title4",
+      "art-25",
+      "Artículo 25. Justificación y documentación a remitir po"
     ]
   ],
   "limita": [
@@ -57403,6 +57571,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title4",
       "art-4",
       "Artículo 4. Modificación de la Ley 29/2006, de 26 de ju"
+    ],
+    [
+      "BOE-A-2011-14809",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-19-1991-de-6-de-junio-",
+      "Artículo único. Modificación de la Ley 19/1991, de 6 de"
     ]
   ],
   "liquidaran": [
@@ -58589,6 +58763,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-7",
       "Artículo 7. Modificación del texto refundido de la Ley "
+    ],
+    [
+      "BOE-A-2011-17629",
+      "title3",
+      "art-6",
+      "Artículo 6. Ámbito de las valoraciones y criterios gene"
     ]
   ],
   "liberalizadoras": [
@@ -59551,6 +59731,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title6",
       "art-335",
       "Artículo 335. Socios trabajadores de cooperativas de tr"
+    ],
+    [
+      "BOE-A-2011-17173",
+      "title1",
+      "art-10",
+      "Artículo 10. Acreditación de la situación legal de cese"
     ]
   ],
   "liquida": [
@@ -61857,6 +62043,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-1-2000-de-7-de-enero-d",
       "Artículo único. Modificación de la Ley 1/2000, de 7 de "
+    ],
+    [
+      "BOE-A-2011-15937",
+      "title1",
+      "articulo-cuarto-modificacion-de-la-ley-1-2000-de-7-de-enero-",
+      "Artículo cuarto. Modificación de la Ley 1/2000, de 7 de"
     ]
   ],
   "litigantes": [
@@ -62135,6 +62327,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-1-2000-de-7-de-enero-d",
       "Artículo único. Modificación de la Ley 1/2000, de 7 de "
+    ],
+    [
+      "BOE-A-2011-15937",
+      "title1",
+      "articulo-cuarto-modificacion-de-la-ley-1-2000-de-7-de-enero-",
+      "Artículo cuarto. Modificación de la Ley 1/2000, de 7 de"
     ]
   ],
   "literales": [
@@ -62587,6 +62785,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title3",
       "art-6",
       "Artículo 6. Ejercicio de la profesión."
+    ],
+    [
+      "BOE-A-2011-16175",
+      "title1",
+      "art-5",
+      "Artículo 5. Información obligatoria."
     ]
   ],
   "liberalizadas": [
@@ -62739,6 +62943,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-11",
       "Artículo 11. Dirección General de Agenda 2030."
+    ],
+    [
+      "BOE-A-2011-13317",
+      "title1",
+      "art-8",
+      "Artículo 8. Nivel de Doctor."
     ]
   ],
   "listo": [
@@ -65799,6 +66009,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title7",
       "art-45",
       "Artículo 45. Recursos económicos."
+    ],
+    [
+      "BOE-A-2011-15938",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
+      "Artículo único. Modificación de la Ley 22/2003, de 9 de"
     ]
   ],
   "liberaran": [
@@ -65929,6 +66145,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title8",
       "art-133",
       "Artículo 133. Liquidación de la suscripción y reembolso"
+    ],
+    [
+      "BOE-A-2011-15938",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
+      "Artículo único. Modificación de la Ley 22/2003, de 9 de"
     ]
   ],
   "liquidativa": [
@@ -69715,6 +69937,20 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title2",
       "art-7",
       "Artículo 7. Entorno profesional."
+    ]
+  ],
+  "licentiatus": [
+    [
+      "BOE-A-2011-17890",
+      "title1",
+      "art-3",
+      "Artículo 3. Reconocimiento de efectos civiles."
+    ],
+    [
+      "BOE-A-2011-17890",
+      "title1",
+      "art-5",
+      "Artículo 5. Requisitos."
     ]
   ]
 };

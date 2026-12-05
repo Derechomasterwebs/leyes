@@ -129,6 +129,12 @@ window.BOE_SEARCH_SHARDS["oa"] = {
       "title2",
       "art-53",
       "Artículo 53. Modificación de la Ley 21/2003, de 7 de ju"
+    ],
+    [
+      "BOE-A-2011-15357",
+      "title5",
+      "art-16",
+      "Artículo 16. Competencia lingüística."
     ]
   ],
   "oamr": [

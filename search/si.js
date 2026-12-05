@@ -18639,6 +18639,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-16-1987-de-30-de-jul",
       "Artículo primero. Modificación de la Ley 16/1987, de 30"
+    ],
+    [
+      "BOE-A-2011-16175",
+      "title1",
+      "art-4",
+      "Artículo 4. Vigilancia del mercado."
     ]
   ],
   "situarse": [
@@ -21331,6 +21337,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title2",
       "art-8",
       "Artículo 8. Prospectiva del título en el sector o secto"
+    ],
+    [
+      "BOE-A-2011-15567",
+      "title1",
+      "art-3",
+      "Artículo 3. Finalidades del contrato territorial."
     ]
   ],
   "silvestres": [
@@ -26997,6 +27009,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title5",
       "art-64",
       "Artículo 64. Auditores de las IIC principal y subordina"
+    ],
+    [
+      "BOE-A-2011-15723",
+      "title2",
+      "art-13",
+      "Artículo 13. Solicitud de autorización."
     ]
   ],
   "sincronicas": [
@@ -29197,6 +29215,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title26",
       "art-8-5",
       "Artículo 8. Cimentaciones."
+    ],
+    [
+      "BOE-A-2011-15937",
+      "title1",
+      "articulo-cuarto-modificacion-de-la-ley-1-2000-de-7-de-enero-",
+      "Artículo cuarto. Modificación de la Ley 1/2000, de 7 de"
     ]
   ],
   "significativa": [
@@ -30217,6 +30241,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title4",
       "art-43",
       "Artículo 43. Normas específicas relativas al contenido "
+    ],
+    [
+      "BOE-A-2011-17629",
+      "title3",
+      "art-6",
+      "Artículo 6. Ámbito de las valoraciones y criterios gene"
     ]
   ],
   "similar": [
@@ -32489,6 +32519,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title1",
       "art-13",
       "Artículo 13. Deber de sigilo."
+    ],
+    [
+      "BOE-A-2011-14557",
+      "title3",
+      "art-14",
+      "Artículo 14. Deber de sigilo."
     ]
   ],
   "simultanearse": [
@@ -37401,6 +37437,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title5",
       "art-31",
       "Artículo 31. Modificación de la Ley 44/2002, de 22 de n"
+    ],
+    [
+      "BOE-A-2011-17891",
+      "title1",
+      "art-4",
+      "Artículo 4. Condiciones generales para la lectura, fact"
     ]
   ],
   "simplicidad": [
@@ -39425,6 +39467,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title1",
       "art-8",
       "Artículo 8. Subsecretaría de Sanidad, Servicios Sociale"
+    ],
+    [
+      "BOE-A-2011-18541",
+      "title3",
+      "art-13",
+      "Artículo 13. Coordinación archivística."
     ]
   ],
   "singularidades": [
@@ -45231,6 +45279,18 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title1",
       "art-7",
       "Artículo 7. La Delegación del Gobierno para el Plan Nac"
+    ],
+    [
+      "BOE-A-2011-17891",
+      "title1",
+      "art-4",
+      "Artículo 4. Condiciones generales para la lectura, fact"
+    ],
+    [
+      "BOE-A-2011-13317",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "simbolico": [
@@ -52751,6 +52811,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title1",
       "articulo-unico-modificacion-del-reglamento-de-los-impuestos-",
       "Artículo único. Modificación del Reglamento de los Impu"
+    ],
+    [
+      "BOE-A-2011-17975",
+      "title1",
+      "art-2",
+      "Artículo 2. Exclusiones."
     ]
   ],
   "sirvieron": [
@@ -53191,6 +53257,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title7",
       "art-43",
       "Artículo 43. Tramitación de expedientes."
+    ],
+    [
+      "BOE-A-2011-14118",
+      "title7",
+      "art-20",
+      "Artículo 20. Procedimiento de emisión de informe o cert"
     ]
   ],
   "siga": [
@@ -58013,6 +58085,36 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title5",
       "art-12",
       "Artículo 12. Aplazamiento de deudas tributarias."
+    ],
+    [
+      "BOE-A-2011-17170",
+      "title1",
+      "art-1",
+      "Artículo 1. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2011-17170",
+      "title1",
+      "art-4",
+      "Artículo 4. Subvención extraordinaria para infraestruct"
+    ],
+    [
+      "BOE-A-2011-17170",
+      "title1",
+      "art-7",
+      "Artículo 7. Bonificaciones en aranceles notariales y re"
+    ],
+    [
+      "BOE-A-2011-17170",
+      "title1",
+      "art-10",
+      "Artículo 10. Beneficios fiscales para la isla de El Hie"
+    ],
+    [
+      "BOE-A-2011-17170",
+      "title1",
+      "art-11",
+      "Artículo 11. Medidas laborales y de Seguridad Social pa"
     ]
   ],
   "sismicidad": [
@@ -61237,6 +61339,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title3",
       "art-11",
       "Artículo 11. Calificación de las lesiones."
+    ],
+    [
+      "BOE-A-2011-13317",
+      "title1",
+      "art-8",
+      "Artículo 8. Nivel de Doctor."
     ]
   ],
   "sips": [
@@ -61987,6 +62095,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title4",
       "art-9",
       "Artículo 9. Obligaciones de las instalaciones que emite"
+    ],
+    [
+      "BOE-A-2011-14809",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-19-1991-de-6-de-junio-",
+      "Artículo único. Modificación de la Ley 19/1991, de 6 de"
     ]
   ],
   "sinonimos": [
@@ -62645,6 +62759,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title1",
       "art-3",
       "Artículo 3. Reserva de Competencias."
+    ],
+    [
+      "BOE-A-2011-15357",
+      "title6",
+      "art-21",
+      "Artículo 21. Requisitos de los centros de formación ini"
     ]
   ],
   "sistematizacion": [
@@ -62737,6 +62857,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-43-2003-de-21-de-novie",
       "Artículo único. Modificación de la Ley 43/2003, de 21 d"
+    ],
+    [
+      "BOE-A-2011-18541",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "sistematicas": [
@@ -63709,6 +63835,18 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title4",
       "art-18",
       "Artículo 18. Reserva de denominación."
+    ],
+    [
+      "BOE-A-2011-17176",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2011-17176",
+      "title1",
+      "art-4",
+      "Artículo 4. Composición del Pleno."
     ]
   ],
   "siex": [
@@ -66727,6 +66865,18 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title11",
       "art-75",
       "Artículo 75. Medidas de apoyo del Instituto Geográfico "
+    ],
+    [
+      "BOE-A-2011-15567",
+      "title1",
+      "art-4",
+      "Artículo 4. Tipología y contenido de los contratos terr"
+    ],
+    [
+      "BOE-A-2011-15567",
+      "title1",
+      "art-9",
+      "Artículo 9. Informe anual nacional del estado de aplica"
     ]
   ],
   "sinhogarismo": [
@@ -68943,6 +69093,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title26",
       "art-8-5",
       "Artículo 8. Cimentaciones."
+    ],
+    [
+      "BOE-A-2011-17170",
+      "title1",
+      "art-10",
+      "Artículo 10. Beneficios fiscales para la isla de El Hie"
     ]
   ],
   "simultanearlas": [
@@ -69257,6 +69413,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2011-14118",
+      "title3",
+      "art-10",
+      "Artículo 10. Apertura al tráfico de los aeródromos de u"
     ]
   ],
   "simultanearan": [

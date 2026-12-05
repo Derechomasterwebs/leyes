@@ -727,6 +727,12 @@ window.BOE_SEARCH_SHARDS["ww"] = {
       "title3",
       "art-7",
       "Artículo 7. Iniciación del procedimiento de asignación."
+    ],
+    [
+      "BOE-A-2011-14783",
+      "title1",
+      "art-4",
+      "Artículo 4. Registro español de «ayudas de minimis» en "
     ]
   ],
   "wwwx": [

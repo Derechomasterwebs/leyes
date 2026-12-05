@@ -3499,6 +3499,18 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title5",
       "art-19",
       "Artículo 19. Revalidación y renovación de títulos."
+    ],
+    [
+      "BOE-A-2011-15357",
+      "title5",
+      "art-15",
+      "Artículo 15. Aptitud psicofísica."
+    ],
+    [
+      "BOE-A-2011-15357",
+      "title5",
+      "art-20",
+      "Artículo 20. Pérdida de aptitud psicofísica."
     ]
   ],
   "psicofisicas": [
@@ -6085,6 +6097,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title1",
       "art-8",
       "Artículo 8. Disminución de la aptitud física y uso de s"
+    ],
+    [
+      "BOE-A-2011-15357",
+      "title5",
+      "art-20",
+      "Artículo 20. Pérdida de aptitud psicofísica."
     ]
   ],
   "psl": [

@@ -3355,6 +3355,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title9",
       "art-135",
       "Artículo 135. Delegación de la función de depósito."
+    ],
+    [
+      "BOE-A-2011-18541",
+      "title3",
+      "art-12",
+      "Artículo 12. Archivos históricos."
     ]
   ],
   "identificara": [
@@ -10379,6 +10385,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title3",
       "art-5",
       "Artículo 5. Autopromociones de productos."
+    ],
+    [
+      "BOE-A-2011-15938",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
+      "Artículo único. Modificación de la Ley 22/2003, de 9 de"
     ]
   ],
   "idioma": [
@@ -13761,6 +13773,24 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y actividades subvencionables."
+    ],
+    [
+      "BOE-A-2011-13317",
+      "title1",
+      "art-5",
+      "Artículo 5. Técnico Superior."
+    ],
+    [
+      "BOE-A-2011-13317",
+      "title1",
+      "art-6",
+      "Artículo 6. Nivel de Grado."
+    ],
+    [
+      "BOE-A-2011-13317",
+      "title1",
+      "art-8",
+      "Artículo 8. Nivel de Doctor."
     ]
   ],
   "identificarse": [
@@ -14585,6 +14615,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title4",
       "art-5",
       "Artículo 5. Remuneraciones en las entidades que reciban"
+    ],
+    [
+      "BOE-A-2011-15723",
+      "title7",
+      "art-41",
+      "Artículo 41. Personal de inspección."
     ]
   ],
   "idoneos": [
@@ -20697,6 +20733,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title1",
       "art-5",
       "Artículo 5. Formadores."
+    ],
+    [
+      "BOE-A-2011-17975",
+      "title1",
+      "art-2",
+      "Artículo 2. Exclusiones."
     ]
   ],
   "idea": [
@@ -21919,6 +21961,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title4",
       "art-37",
       "Artículo 37. Inscripción de datos en el Registro Nacion"
+    ],
+    [
+      "BOE-A-2011-18541",
+      "title3",
+      "art-20",
+      "Artículo 20. Condiciones para la recuperación y conserv"
     ]
   ],
   "ida": [
@@ -23985,6 +24033,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title6",
       "art-106-bis",
       "Artículo 106 bis. Gestión del riesgo."
+    ],
+    [
+      "BOE-A-2011-15938",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
+      "Artículo único. Modificación de la Ley 22/2003, de 9 de"
     ]
   ],
   "ideales": [
@@ -24341,6 +24395,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title3",
       "art-47",
       "Artículo 47. Control de fugas estructurales."
+    ],
+    [
+      "BOE-A-2011-17629",
+      "title5",
+      "art-20",
+      "Artículo 20. Determinación del uso y edificabilidad de "
     ]
   ],
   "identificativas": [

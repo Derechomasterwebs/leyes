@@ -3863,6 +3863,12 @@ window.BOE_SEARCH_SHARDS["aj"] = {
       "title4",
       "art-19",
       "Artículo 19. Fondo de Garantía Salarial."
+    ],
+    [
+      "BOE-A-2011-17629",
+      "title3",
+      "art-5",
+      "Artículo 5. Edificaciones, construcciones e instalacion"
     ]
   ],
   "ajena": [
@@ -5631,6 +5637,18 @@ window.BOE_SEARCH_SHARDS["aj"] = {
       "title5",
       "art-23",
       "Artículo 23. De las modalidades procesales"
+    ],
+    [
+      "BOE-A-2011-17629",
+      "title3",
+      "art-5",
+      "Artículo 5. Edificaciones, construcciones e instalacion"
+    ],
+    [
+      "BOE-A-2011-15938",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
+      "Artículo único. Modificación de la Ley 22/2003, de 9 de"
     ]
   ],
   "ajustan": [
@@ -6431,6 +6449,12 @@ window.BOE_SEARCH_SHARDS["aj"] = {
       "title1",
       "art-1",
       "Artículo 1. Intermediación laboral."
+    ],
+    [
+      "BOE-A-2011-17629",
+      "title3",
+      "art-5",
+      "Artículo 5. Edificaciones, construcciones e instalacion"
     ]
   ],
   "ajusta": [
@@ -7201,6 +7225,12 @@ window.BOE_SEARCH_SHARDS["aj"] = {
       "title6",
       "art-100",
       "Artículo 100. Recursos propios."
+    ],
+    [
+      "BOE-A-2011-15723",
+      "title2",
+      "art-21",
+      "Artículo 21. Tramitación de la solicitud."
     ]
   ],
   "ajustes": [
@@ -11105,6 +11135,12 @@ window.BOE_SEARCH_SHARDS["aj"] = {
       "title5",
       "art-29",
       "Artículo 29. Modificación de la Ley 10/1970, de 4 de ju"
+    ],
+    [
+      "BOE-A-2011-18458",
+      "title1",
+      "art-4",
+      "Artículo 4. Ámbito de aplicación del plan de actuación "
     ]
   ],
   "ajusten": [
@@ -13571,6 +13607,18 @@ window.BOE_SEARCH_SHARDS["aj"] = {
       "title4",
       "art-23",
       "Artículo 23. El acuerdo de mediación."
+    ],
+    [
+      "BOE-A-2011-18321",
+      "title4",
+      "art-14",
+      "Artículo 14. Comunicación de los conciertos con medios "
+    ],
+    [
+      "BOE-A-2011-17975",
+      "title2",
+      "art-6",
+      "Artículo 6. Duración del contrato y periodo de prueba."
     ]
   ],
   "ajeno": [

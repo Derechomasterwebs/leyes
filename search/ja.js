@@ -1083,6 +1083,12 @@ window.BOE_SEARCH_SHARDS["ja"] = {
       "title11",
       "art-48",
       "Artículo 48. Condicionamientos para los usos no profesi"
+    ],
+    [
+      "BOE-A-2011-17975",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
     ]
   ],
   "jaen": [

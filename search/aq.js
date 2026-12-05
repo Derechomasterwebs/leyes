@@ -69,6 +69,12 @@ window.BOE_SEARCH_SHARDS["aq"] = {
       "title1",
       "art-2",
       "Artículo 2. Clases de vehículos de transporte sanitario"
+    ],
+    [
+      "BOE-A-2011-18321",
+      "title2",
+      "art-3",
+      "Artículo 3. Creación y modificación de instalaciones y "
     ]
   ],
   "aquatic": [

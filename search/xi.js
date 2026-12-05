@@ -601,6 +601,12 @@ window.BOE_SEARCH_SHARDS["xi"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2011-17892",
+      "title2",
+      "art-9",
+      "Artículo 9. Validez de las Apostillas Electrónicas"
     ]
   ],
   "xiv": [
@@ -969,6 +975,12 @@ window.BOE_SEARCH_SHARDS["xi"] = {
       "title5",
       "art-10",
       "Artículo 10. Modificación de la Ley 55/2003, de 16 de d"
+    ],
+    [
+      "BOE-A-2011-15723",
+      "title8",
+      "art-46",
+      "Artículo 46. Normativa aplicable en las sanciones de lo"
     ]
   ],
   "xiii": [

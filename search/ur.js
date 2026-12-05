@@ -10231,6 +10231,18 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title6",
       "art-27",
       "Artículo 27. Condiciones particulares de los ámbitos y "
+    ],
+    [
+      "BOE-A-2011-17629",
+      "title5",
+      "art-20",
+      "Artículo 20. Determinación del uso y edificabilidad de "
+    ],
+    [
+      "BOE-A-2011-17629",
+      "title5",
+      "art-24",
+      "Artículo 24. Tasación conjunta del suelo y la edificaci"
     ]
   ],
   "urbana": [
@@ -11261,6 +11273,12 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title6",
       "art-69",
       "Artículo 69. Limitación de la exención en los contratos"
+    ],
+    [
+      "BOE-A-2011-17629",
+      "title4",
+      "art-17",
+      "Artículo 17. Factor de corrección por localización."
     ]
   ],
   "url": [
@@ -13073,6 +13091,66 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title2",
       "art-5",
       "Artículo 5. Criterios para la definición de las categor"
+    ],
+    [
+      "BOE-A-2011-17629",
+      "title3",
+      "art-5",
+      "Artículo 5. Edificaciones, construcciones e instalacion"
+    ],
+    [
+      "BOE-A-2011-17629",
+      "title3",
+      "art-6",
+      "Artículo 6. Ámbito de las valoraciones y criterios gene"
+    ],
+    [
+      "BOE-A-2011-17629",
+      "title5",
+      "art-19",
+      "Artículo 19. Valoración en situación de suelo urbanizad"
+    ],
+    [
+      "BOE-A-2011-17629",
+      "title5",
+      "art-20",
+      "Artículo 20. Determinación del uso y edificabilidad de "
+    ],
+    [
+      "BOE-A-2011-17629",
+      "title5",
+      "art-22",
+      "Artículo 22. Valoración en situación de suelo urbanizad"
+    ],
+    [
+      "BOE-A-2011-17629",
+      "title5",
+      "art-23",
+      "Artículo 23. Valoración en situación de suelo urbanizad"
+    ],
+    [
+      "BOE-A-2011-17629",
+      "title5",
+      "art-25",
+      "Artículo 25. Valoración en situación de suelo urbanizad"
+    ],
+    [
+      "BOE-A-2011-17629",
+      "title5",
+      "art-26",
+      "Artículo 26. Valoración en situación de suelo urbanizad"
+    ],
+    [
+      "BOE-A-2011-17629",
+      "title6",
+      "art-28",
+      "Artículo 28. Indemnización de la facultad de participar"
+    ],
+    [
+      "BOE-A-2011-17629",
+      "title6",
+      "art-29",
+      "Artículo 29. Indemnización de la iniciativa y promoción"
     ]
   ],
   "urbanizables": [
@@ -13175,6 +13253,12 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title18",
       "art-25-4",
       "Artículo 25. Normas singulares sobre autorizaciones de "
+    ],
+    [
+      "BOE-A-2011-17629",
+      "title5",
+      "art-22",
+      "Artículo 22. Valoración en situación de suelo urbanizad"
     ]
   ],
   "urbanizada": [
@@ -13555,6 +13639,12 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title1",
       "articulo-tercero",
       "Artículo tercero."
+    ],
+    [
+      "BOE-A-2011-17629",
+      "title5",
+      "art-25",
+      "Artículo 25. Valoración en situación de suelo urbanizad"
     ]
   ],
   "urgel": [
@@ -13733,6 +13823,24 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title1",
       "art-10",
       "Artículo 10. Modificación a la Ley 15/2012, de 27 de di"
+    ],
+    [
+      "BOE-A-2011-15723",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2011-15723",
+      "title2",
+      "art-12",
+      "Artículo 12. Otras obligaciones."
+    ],
+    [
+      "BOE-A-2011-15723",
+      "title2",
+      "art-17",
+      "Artículo 17. Otras obligaciones."
     ]
   ],
   "urola": [

@@ -8099,6 +8099,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title8",
       "art-113",
       "Artículo 113. Bases y tipos de cotización a la Segurida"
+    ],
+    [
+      "BOE-A-2011-17173",
+      "title2",
+      "art-12",
+      "Artículo 12. Duración de la prestación económica."
     ]
   ],
   "ambientales": [
@@ -12139,6 +12145,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title2",
       "art-5",
       "Artículo 5. Confidencialidad y protección de datos pers"
+    ],
+    [
+      "BOE-A-2011-17975",
+      "title1",
+      "art-2",
+      "Artículo 2. Exclusiones."
     ]
   ],
   "ampliables": [
@@ -15363,6 +15375,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title2",
       "art-3",
       "Artículo 3. Modificación de la Ley 32/2003, de 3 de nov"
+    ],
+    [
+      "BOE-A-2011-18541",
+      "title4",
+      "art-30",
+      "Artículo 30. Plazo para resolver y sentido del silencio"
     ]
   ],
   "amortizacion": [
@@ -16953,6 +16971,18 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title4",
       "art-10",
       "Artículo 10. Procedimiento para la atribución de actuac"
+    ],
+    [
+      "BOE-A-2011-17170",
+      "title1",
+      "art-11",
+      "Artículo 11. Medidas laborales y de Seguridad Social pa"
+    ],
+    [
+      "BOE-A-2011-15723",
+      "title4",
+      "art-28",
+      "Artículo 28. Inscripción en el Registro."
     ]
   ],
   "amortizar": [
@@ -18011,6 +18041,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "art-2",
       "Artículo 2. Modificaciones en el Impuesto sobre la Rent"
+    ],
+    [
+      "BOE-A-2011-17629",
+      "title4",
+      "art-9",
+      "Artículo 9. Cálculo de la renta de la explotación."
     ]
   ],
   "ampliada": [
@@ -25929,6 +25965,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title3",
       "art-7",
       "Artículo 7. Establecimiento de medidas en los sistemas "
+    ],
+    [
+      "BOE-A-2011-18458",
+      "title1",
+      "art-8",
+      "Artículo 8. Criterios específicos aplicables por microe"
     ]
   ],
   "aminoradas": [
@@ -28641,6 +28683,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "art-5",
       "Artículo 5. Elaboración de informes, opiniones y estudi"
+    ],
+    [
+      "BOE-A-2011-13317",
+      "title1",
+      "art-7",
+      "Artículo 7. Nivel de Máster."
     ]
   ],
   "ambigua": [
@@ -31333,6 +31381,14 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-16-2002-de-1-de-juli",
       "Artículo primero. Modificación de la Ley 16/2002, de 1 "
+    ]
+  ],
+  "ame": [
+    [
+      "BOE-A-2011-15357",
+      "title5",
+      "art-15",
+      "Artículo 15. Aptitud psicofísica."
     ]
   ]
 };

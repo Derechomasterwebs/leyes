@@ -26851,6 +26851,24 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title2",
       "art-25",
       "Artículo 25. Constitución del régimen."
+    ],
+    [
+      "BOE-A-2011-17629",
+      "title5",
+      "art-27",
+      "Artículo 27. Valoración del suelo en régimen de equidis"
+    ],
+    [
+      "BOE-A-2011-17629",
+      "title6",
+      "art-29",
+      "Artículo 29. Indemnización de la iniciativa y promoción"
+    ],
+    [
+      "BOE-A-2011-15938",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
+      "Artículo único. Modificación de la Ley 22/2003, de 9 de"
     ]
   ],
   "terminacion": [
@@ -31063,6 +31081,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title4",
       "art-14",
       "Artículo 14. Funciones del Consejo de Orientación Estra"
+    ],
+    [
+      "BOE-A-2011-15357",
+      "title4",
+      "art-11",
+      "Artículo 11. Obligaciones del gestor de la infraestruct"
     ]
   ],
   "ter": [
@@ -34359,6 +34383,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title3",
       "art-28",
       "Artículo 28. Objeto y finalidades."
+    ],
+    [
+      "BOE-A-2011-17170",
+      "title1",
+      "art-3",
+      "Artículo 3. Programa específico para la dinamización in"
     ]
   ],
   "tendones": [
@@ -40401,6 +40431,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title2",
       "art-11",
       "Artículo 11. Comunicaciones y notificaciones por canale"
+    ],
+    [
+      "BOE-A-2011-15567",
+      "title1",
+      "art-3",
+      "Artículo 3. Finalidades del contrato territorial."
     ]
   ],
   "teoricas": [
@@ -41323,6 +41359,36 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "articulo-unico-modificacion-del-reglamento-de-los-impuestos-",
       "Artículo único. Modificación del Reglamento de los Impu"
+    ],
+    [
+      "BOE-A-2011-17629",
+      "title4",
+      "art-16",
+      "Artículo 16. Capitalización de la renta en caso de impo"
+    ],
+    [
+      "BOE-A-2011-15357",
+      "title5",
+      "art-17",
+      "Artículo 17. Formación inicial."
+    ],
+    [
+      "BOE-A-2011-15357",
+      "title5",
+      "art-18",
+      "Artículo 18. Formación en la dependencia."
+    ],
+    [
+      "BOE-A-2011-15357",
+      "title6",
+      "art-21",
+      "Artículo 21. Requisitos de los centros de formación ini"
+    ],
+    [
+      "BOE-A-2011-15357",
+      "title6",
+      "art-23",
+      "Artículo 23. Aceptación de los cursos de formación inic"
     ]
   ],
   "tematicamente": [
@@ -41567,6 +41633,18 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "art-5",
       "Artículo 5. Régimen de concesión y Financiación."
+    ],
+    [
+      "BOE-A-2011-13317",
+      "title1",
+      "art-7",
+      "Artículo 7. Nivel de Máster."
+    ],
+    [
+      "BOE-A-2011-13317",
+      "title1",
+      "art-8",
+      "Artículo 8. Nivel de Doctor."
     ]
   ],
   "tercio": [
@@ -48017,6 +48095,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title3",
       "art-30",
       "Artículo 30. Gratuidad de la donación y utilización de "
+    ],
+    [
+      "BOE-A-2011-14190",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "terminado": [
@@ -52265,6 +52349,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title8",
       "art-66",
       "Artículo 66. Otras condiciones aplicables."
+    ],
+    [
+      "BOE-A-2011-18062",
+      "title1",
+      "art-3",
+      "Artículo 3. Destinatarios de las prácticas no laborales"
     ]
   ],
   "testigo": [
@@ -53017,6 +53107,18 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title11",
       "art-216",
       "Artículo 216. Ejecución de una orden europea de investi"
+    ],
+    [
+      "BOE-A-2011-15937",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-de-enjuiciamiento-cr",
+      "Artículo primero. Modificación de la Ley de Enjuiciamie"
+    ],
+    [
+      "BOE-A-2011-15723",
+      "title7",
+      "art-42",
+      "Artículo 42. Obligaciones de los responsables de las in"
     ]
   ],
   "tenerla": [
@@ -57217,6 +57319,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "art-13",
       "Artículo 13. Régimen de funcionamiento del Comité Consu"
+    ],
+    [
+      "BOE-A-2011-15938",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
+      "Artículo único. Modificación de la Ley 22/2003, de 9 de"
     ]
   ],
   "termales": [
@@ -62853,6 +62961,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "articulo-segundo-modificacion-de-la-ley-1-2000-de-7-de-enero",
       "Artículo segundo. Modificación de la Ley 1/2000, de 7 d"
+    ],
+    [
+      "BOE-A-2011-15937",
+      "title1",
+      "articulo-cuarto-modificacion-de-la-ley-1-2000-de-7-de-enero-",
+      "Artículo cuarto. Modificación de la Ley 1/2000, de 7 de"
     ]
   ],
   "telematicas": [
@@ -66213,6 +66327,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title4",
       "art-31",
       "Artículo 31. Resolución."
+    ],
+    [
+      "BOE-A-2011-15937",
+      "title1",
+      "articulo-tercero-modificacion-de-la-ley-29-1998-de-13-de-jul",
+      "Artículo tercero. Modificación de la Ley 29/1998, de 13"
     ]
   ],
   "telefono": [
@@ -69387,6 +69507,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title4",
       "art-22",
       "Artículo 22. Terminación del procedimiento."
+    ],
+    [
+      "BOE-A-2011-17629",
+      "title2",
+      "art-3",
+      "Artículo 3. Evaluación y seguimiento de la sostenibilid"
     ]
   ],
   "tenedores": [
@@ -71789,6 +71915,18 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title4",
       "art-4",
       "Artículo 4. Modificación de la Ley 29/2006, de 26 de ju"
+    ],
+    [
+      "BOE-A-2011-14021",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley 29/2006, de 26 de ju"
+    ],
+    [
+      "BOE-A-2011-14190",
+      "title1",
+      "art-8",
+      "Artículo 8. Actualización de los tiempos máximos de acc"
     ]
   ],
   "telex": [
@@ -76853,6 +76991,18 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title2",
       "art-3",
       "Artículo 3. Modificación de la Ley 32/2003, de 3 de nov"
+    ],
+    [
+      "BOE-A-2011-14118",
+      "title3",
+      "art-9",
+      "Artículo 9. Establecimiento de aeródromos de uso públic"
+    ],
+    [
+      "BOE-A-2011-14118",
+      "title3",
+      "art-10",
+      "Artículo 10. Apertura al tráfico de los aeródromos de u"
     ]
   ],
   "teu": [
@@ -78801,6 +78951,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title7",
       "art-43",
       "Artículo 43. Tramitación de expedientes."
+    ],
+    [
+      "BOE-A-2011-15938",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
+      "Artículo único. Modificación de la Ley 22/2003, de 9 de"
     ]
   ],
   "temporero": [
@@ -83119,6 +83275,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title9",
       "art-72",
       "Artículo 72. Especialidades del recurso contra las deci"
+    ],
+    [
+      "BOE-A-2011-14190",
+      "title1",
+      "art-4",
+      "Artículo 4. Criterios marco para garantizar tiempos máx"
     ]
   ],
   "teledeteccion": [
@@ -83467,6 +83629,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-7-2010-de-31-de-marzo-",
       "Artículo único. Modificación de la Ley 7/2010, de 31 de"
+    ],
+    [
+      "BOE-A-2011-13317",
+      "title1",
+      "art-9",
+      "Artículo 9. Definición de referentes temáticos para los"
     ]
   ],
   "tensiones": [
@@ -84671,6 +84839,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-1-2000-de-7-de-enero-d",
       "Artículo único. Modificación de la Ley 1/2000, de 7 de "
+    ],
+    [
+      "BOE-A-2011-15937",
+      "title1",
+      "articulo-cuarto-modificacion-de-la-ley-1-2000-de-7-de-enero-",
+      "Artículo cuarto. Modificación de la Ley 1/2000, de 7 de"
     ]
   ],
   "tercerias": [
@@ -86467,6 +86641,24 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title3",
       "art-25",
       "Artículo 25. Prioridad de los intereses asistenciales d"
+    ],
+    [
+      "BOE-A-2011-14021",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley 29/2006, de 26 de ju"
+    ],
+    [
+      "BOE-A-2011-14074",
+      "title1",
+      "art-2",
+      "Artículo 2. Criterios de la evaluación."
+    ],
+    [
+      "BOE-A-2011-14190",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "terrazas": [
@@ -90053,6 +90245,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "art-9",
       "Artículo 9. Costes complementarios."
+    ],
+    [
+      "BOE-A-2011-15937",
+      "title1",
+      "articulo-cuarto-modificacion-de-la-ley-1-2000-de-7-de-enero-",
+      "Artículo cuarto. Modificación de la Ley 1/2000, de 7 de"
     ]
   ],
   "telefax": [
@@ -90133,6 +90331,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "articulo-unico-modificacion-del-texto-refundido-de-la-ley-ge",
       "Artículo único. Modificación del texto refundido de la "
+    ],
+    [
+      "BOE-A-2011-15937",
+      "title1",
+      "articulo-cuarto-modificacion-de-la-ley-1-2000-de-7-de-enero-",
+      "Artículo cuarto. Modificación de la Ley 1/2000, de 7 de"
     ]
   ],
   "terciarios": [
@@ -90955,6 +91159,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title2",
       "art-3",
       "Artículo 3. Modificación de la Ley 32/2003, de 3 de nov"
+    ],
+    [
+      "BOE-A-2011-16175",
+      "title1",
+      "art-8",
+      "Artículo 8. Venta a distancia y otras formas de venta."
     ]
   ],
   "telegestion": [
@@ -91687,6 +91897,24 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "art-5",
       "Artículo 5. Contenido de los distintos planes de contin"
+    ],
+    [
+      "BOE-A-2011-13317",
+      "title1",
+      "art-6",
+      "Artículo 6. Nivel de Grado."
+    ],
+    [
+      "BOE-A-2011-13317",
+      "title1",
+      "art-7",
+      "Artículo 7. Nivel de Máster."
+    ],
+    [
+      "BOE-A-2011-13317",
+      "title1",
+      "art-8",
+      "Artículo 8. Nivel de Doctor."
     ]
   ],
   "teleformacion": [
@@ -92451,6 +92679,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title3",
       "art-25",
       "Artículo 25. Prioridad de los intereses asistenciales d"
+    ],
+    [
+      "BOE-A-2011-14021",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley 29/2006, de 26 de ju"
     ]
   ],
   "teorias": [
@@ -93647,6 +93881,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "art-6",
       "Artículo 6. Contenido y ámbitos formativos de los módul"
+    ],
+    [
+      "BOE-A-2011-13317",
+      "title1",
+      "art-7",
+      "Artículo 7. Nivel de Máster."
     ]
   ],
   "tempranamente": [
@@ -96821,6 +97061,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title3",
       "art-45",
       "Artículo 45. Infraestructuras comunes y redes de comuni"
+    ],
+    [
+      "BOE-A-2011-17629",
+      "title4",
+      "art-17",
+      "Artículo 17. Factor de corrección por localización."
     ]
   ],
   "televisivos": [
@@ -97873,6 +98119,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title3",
       "art-42",
       "Artículo 42. Régimen especial de los trabajadores de te"
+    ],
+    [
+      "BOE-A-2011-17975",
+      "title3",
+      "art-8",
+      "Artículo 8. Retribuciones."
     ]
   ],
   "territorializaran": [
@@ -97977,6 +98229,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title2",
       "art-24",
       "Artículo 24. Financiación y gestión."
+    ],
+    [
+      "BOE-A-2011-17173",
+      "title3",
+      "art-19",
+      "Artículo 19. Régimen financiero."
     ]
   ],
   "terraza": [
@@ -99067,6 +99325,30 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "art-11",
       "Artículo 11."
+    ],
+    [
+      "BOE-A-2011-17896",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2011-17896",
+      "title1",
+      "art-3",
+      "Artículo 3. Reconocimiento de efectos civiles."
+    ],
+    [
+      "BOE-A-2011-17896",
+      "title1",
+      "art-4",
+      "Artículo 4. Requisitos."
+    ],
+    [
+      "BOE-A-2011-17896",
+      "title1",
+      "art-5",
+      "Artículo 5. Diligenciado de los títulos."
     ]
   ],
   "terapeutas": [
@@ -100757,6 +101039,38 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title5",
       "art-13",
       "Artículo 13. Programas en los que no se admite el patro"
+    ]
+  ],
+  "teologico": [
+    [
+      "BOE-A-2011-17896",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2011-17896",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2011-17896",
+      "title1",
+      "art-3",
+      "Artículo 3. Reconocimiento de efectos civiles."
+    ],
+    [
+      "BOE-A-2011-17896",
+      "title1",
+      "art-4",
+      "Artículo 4. Requisitos."
+    ],
+    [
+      "BOE-A-2011-17896",
+      "title1",
+      "art-5",
+      "Artículo 5. Diligenciado de los títulos."
     ]
   ]
 };

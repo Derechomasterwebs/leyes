@@ -9291,6 +9291,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title1",
       "art-11",
       "Artículo 11. Dirección General de Salud Pública, Calida"
+    ],
+    [
+      "BOE-A-2011-15937",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-de-enjuiciamiento-cr",
+      "Artículo primero. Modificación de la Ley de Enjuiciamie"
     ]
   ],
   "asignados": [
@@ -23275,6 +23281,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title4",
       "art-15",
       "Artículo 15. Centros de actuación de ICEX."
+    ],
+    [
+      "BOE-A-2011-18321",
+      "title3",
+      "art-9",
+      "Artículo 9. Colaboración con las Administraciones públi"
     ]
   ],
   "asumidos": [
@@ -39921,6 +39933,18 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title4",
       "art-10",
       "Artículo 10. Consejería delegada."
+    ],
+    [
+      "BOE-A-2011-16819",
+      "title1",
+      "art-5",
+      "Artículo 5. Derechos y obligaciones empresariales."
+    ],
+    [
+      "BOE-A-2011-14557",
+      "title2",
+      "art-9",
+      "Artículo 9. Cese de los vocales."
     ]
   ],
   "ascendientes": [
@@ -58551,6 +58575,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title1",
       "art-3",
       "Artículo 3. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2011-14190",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "asimila": [
@@ -59017,6 +59047,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title3",
       "art-35",
       "Artículo 35. Otras normas comunes."
+    ],
+    [
+      "BOE-A-2011-16819",
+      "title1",
+      "art-1",
+      "Artículo 1. Asimilación a trabajadores por cuenta ajena"
     ]
   ],
   "ascensores": [
@@ -60379,6 +60415,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title4",
       "art-37",
       "Artículo 37. Autorización de fusiones cuando al menos u"
+    ],
+    [
+      "BOE-A-2011-15723",
+      "title1",
+      "art-6",
+      "Artículo 6. Autoridades competentes y competencias."
     ]
   ],
   "aspira": [
@@ -64449,6 +64491,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title4",
       "art-57",
       "Artículo 57. Comisiones asesoras."
+    ],
+    [
+      "BOE-A-2011-16594",
+      "title1",
+      "art-1",
+      "Artículo único. Desarrollo del artículo 1 del Acuerdo d"
     ]
   ],
   "asociarse": [
@@ -66757,6 +66805,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title1",
       "art-1",
       "Artículo 1. Modificación de la Ley 16/2003, de 28 de ma"
+    ],
+    [
+      "BOE-A-2011-15038",
+      "title1",
+      "art-2",
+      "Artículo 2. Creación del Sistema Especial para Trabajad"
     ]
   ],
   "asignan": [
@@ -74201,6 +74255,18 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title4",
       "art-6",
       "Artículo 6. Medidas relativas a la atención farmacéutic"
+    ],
+    [
+      "BOE-A-2011-15938",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
+      "Artículo único. Modificación de la Ley 22/2003, de 9 de"
+    ],
+    [
+      "BOE-A-2011-14557",
+      "title2",
+      "art-8",
+      "Artículo 8. Asistencia al Presidente y a los vocales de"
     ]
   ],
   "asegurables": [
@@ -74499,6 +74565,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title4",
       "art-162",
       "Artículo 162. Nacionalidad de las dotaciones."
+    ],
+    [
+      "BOE-A-2011-15038",
+      "title1",
+      "art-2",
+      "Artículo 2. Creación del Sistema Especial para Trabajad"
     ]
   ],
   "asimiladas": [
@@ -75173,6 +75245,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title1",
       "art-1",
       "Artículo 1. Modificación de la Ley 16/2003, de 28 de ma"
+    ],
+    [
+      "BOE-A-2011-15938",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
+      "Artículo único. Modificación de la Ley 22/2003, de 9 de"
     ]
   ],
   "asilados": [
@@ -77149,6 +77227,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-organica-1-1996-de-1",
       "Artículo primero. Modificación de la Ley Orgánica 1/199"
+    ],
+    [
+      "BOE-A-2011-15937",
+      "title1",
+      "articulo-tercero-modificacion-de-la-ley-29-1998-de-13-de-jul",
+      "Artículo tercero. Modificación de la Ley 29/1998, de 13"
     ]
   ],
   "ascendiente": [
@@ -80599,6 +80683,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title4",
       "art-16",
       "Artículo 16. Acreditación de los períodos de embarco."
+    ],
+    [
+      "BOE-A-2011-17173",
+      "title1",
+      "art-10",
+      "Artículo 10. Acreditación de la situación legal de cese"
     ]
   ],
   "aspiren": [
@@ -80819,6 +80909,18 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title4",
       "art-18",
       "Artículo 18. Carácter de las solicitudes."
+    ],
+    [
+      "BOE-A-2011-15357",
+      "title4",
+      "art-11",
+      "Artículo 11. Obligaciones del gestor de la infraestruct"
+    ],
+    [
+      "BOE-A-2011-14190",
+      "title1",
+      "art-7",
+      "Artículo 7. Obligaciones de los usuarios."
     ]
   ],
   "asignarles": [
@@ -82781,6 +82883,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title1",
       "art-3",
       "Artículo 3. Disposiciones generales sobre la competenci"
+    ],
+    [
+      "BOE-A-2011-15357",
+      "title4",
+      "art-11",
+      "Artículo 11. Obligaciones del gestor de la infraestruct"
     ]
   ],
   "aseis": [
@@ -83047,6 +83155,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title6",
       "art-72",
       "Artículo 72. Exención para vehículos matriculados en ot"
+    ],
+    [
+      "BOE-A-2011-17975",
+      "title1",
+      "art-2",
+      "Artículo 2. Exclusiones."
     ]
   ],
   "aseguraba": [
@@ -87177,6 +87291,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title5",
       "art-58",
       "Artículo 58. Reembolsos del Estado al Instituto de Créd"
+    ],
+    [
+      "BOE-A-2011-15815",
+      "title1",
+      "art-3",
+      "Artículo 3. Reducción de la capacidad pesquera."
     ]
   ],
   "asimilar": [
@@ -88239,6 +88359,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title4",
       "art-18",
       "Artículo 18. Deber de información y ejercicio de los de"
+    ],
+    [
+      "BOE-A-2011-16173",
+      "title2",
+      "art-11",
+      "Artículo 11. Medidas de apoyo a la resolución de una en"
     ]
   ],
   "aseverar": [
@@ -88609,6 +88735,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title6",
       "art-43",
       "Artículo 43. Responsabilidad, y utilización del sello a"
+    ],
+    [
+      "BOE-A-2011-15723",
+      "title7",
+      "art-43",
+      "Artículo 43. Acta de inspección."
     ]
   ],
   "asistirle": [
@@ -89243,6 +89375,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title4",
       "art-49-bis",
       "Artículo 49 bis. Orden de preferencia de usos privativo"
+    ],
+    [
+      "BOE-A-2011-17629",
+      "title4",
+      "art-10",
+      "Articulo 10. Clases de explotaciones rurales."
     ]
   ],
   "asimilaria": [
@@ -89829,6 +89967,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title10",
       "art-100",
       "Artículo 100. Acreditación del contenido y vigencia de "
+    ],
+    [
+      "BOE-A-2011-15625",
+      "title2",
+      "art-6",
+      "Artículo 6. Registro de titularidad compartida."
     ]
   ],
   "asegurarlo": [

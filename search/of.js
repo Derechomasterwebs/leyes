@@ -6221,6 +6221,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title3",
       "art-17",
       "Artículo 17. Funciones."
+    ],
+    [
+      "BOE-A-2011-14021",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley 29/2006, de 26 de ju"
     ]
   ],
   "oficiales": [
@@ -12673,6 +12679,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title7",
       "art-105",
       "Artículo 105. Subvenciones a las Entidades locales por "
+    ],
+    [
+      "BOE-A-2011-14190",
+      "title1",
+      "art-6",
+      "Artículo 6. Pérdida y suspensión de la garantía."
     ]
   ],
   "ofertada": [
@@ -15385,6 +15397,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title3",
       "art-8",
       "Artículo 8. Condiciones de la solicitud."
+    ],
+    [
+      "BOE-A-2011-15937",
+      "title1",
+      "articulo-cuarto-modificacion-de-la-ley-1-2000-de-7-de-enero-",
+      "Artículo cuarto. Modificación de la Ley 1/2000, de 7 de"
     ]
   ],
   "ofrecen": [
@@ -16041,6 +16059,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title2",
       "art-8",
       "Artículo 8. Prospectiva del título en el sector o secto"
+    ],
+    [
+      "BOE-A-2011-18541",
+      "title3",
+      "art-19",
+      "Artículo 19. Difusión de los documentos de archivo y de"
     ]
   ],
   "oferentes": [
@@ -16106,6 +16130,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
     ],
     [
       "BOE-A-2015-5744",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
+      "Artículo único. Modificación de la Ley 22/2003, de 9 de"
+    ],
+    [
+      "BOE-A-2011-15938",
       "title1",
       "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
       "Artículo único. Modificación de la Ley 22/2003, de 9 de"
@@ -16705,6 +16735,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title2",
       "art-8",
       "Artículo 8. Prospectiva del título en el sector o secto"
+    ],
+    [
+      "BOE-A-2011-18541",
+      "title4",
+      "art-23",
+      "Artículo 23. Derecho de acceso a documentos y archivos."
     ]
   ],
   "ofertado": [
@@ -17055,6 +17091,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title1",
       "art-8",
       "Artículo 8. Mecanismo de financiación."
+    ],
+    [
+      "BOE-A-2011-14190",
+      "title1",
+      "art-6",
+      "Artículo 6. Pérdida y suspensión de la garantía."
     ]
   ],
   "ofreceran": [
@@ -18217,6 +18259,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title3",
       "art-15",
       "Artículo 15. Condiciones de dispensación."
+    ],
+    [
+      "BOE-A-2011-14021",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley 29/2006, de 26 de ju"
     ]
   ],
   "oferte": [
@@ -18547,6 +18595,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title4",
       "art-29",
       "Artículo 29. Ascenso al empleo de cabo por el sistema d"
+    ],
+    [
+      "BOE-A-2011-14190",
+      "title1",
+      "art-5",
+      "Artículo 5. Ejercicio de la garantía."
     ]
   ],
   "ofendido": [
@@ -19305,6 +19359,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title4",
       "art-51",
       "Artículo 51. Secretario."
+    ],
+    [
+      "BOE-A-2011-15938",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
+      "Artículo único. Modificación de la Ley 22/2003, de 9 de"
     ]
   ],
   "ofimaticos": [
@@ -19707,6 +19767,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
       "Artículo único. Modificación de la Ley 22/2003, de 9 de"
+    ],
+    [
+      "BOE-A-2011-15938",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
+      "Artículo único. Modificación de la Ley 22/2003, de 9 de"
     ]
   ],
   "ofreciese": [
@@ -19745,6 +19811,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title4",
       "art-20",
       "Artículo 20."
+    ],
+    [
+      "BOE-A-2011-15938",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
+      "Artículo único. Modificación de la Ley 22/2003, de 9 de"
     ]
   ],
   "ofrecio": [
@@ -20271,6 +20343,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title3",
       "art-12",
       "Artículo 12. Oferta formativa para trabajadores desempl"
+    ],
+    [
+      "BOE-A-2011-18062",
+      "title1",
+      "art-2",
+      "Artículo 2. Definición."
     ]
   ],
   "ofenda": [
@@ -20475,6 +20553,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title4",
       "art-4",
       "Artículo 4. Modificación de la Ley 29/2006, de 26 de ju"
+    ],
+    [
+      "BOE-A-2011-14021",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley 29/2006, de 26 de ju"
     ]
   ],
   "ofrecieran": [

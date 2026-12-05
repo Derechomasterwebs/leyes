@@ -12135,6 +12135,12 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title2",
       "art-3",
       "Artículo 3. Modificación de la Ley 32/2003, de 3 de nov"
+    ],
+    [
+      "BOE-A-2011-15938",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
+      "Artículo único. Modificación de la Ley 22/2003, de 9 de"
     ]
   ],
   "efectuara": [
@@ -17717,6 +17723,12 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title3",
       "art-7",
       "Artículo 7. Modificación de la Ley 1/2000, de 7 de ener"
+    ],
+    [
+      "BOE-A-2011-15038",
+      "title1",
+      "art-5",
+      "Artículo 5. Responsabilidad en el ingreso de las cotiza"
     ]
   ],
   "efectue": [
@@ -22567,6 +22579,12 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title4",
       "art-16",
       "Artículo 16. Elección de cargos."
+    ],
+    [
+      "BOE-A-2011-15625",
+      "title3",
+      "art-11",
+      "Artículo 11. Régimen de las ayudas agrarias."
     ]
   ],
   "efectuarla": [
@@ -24055,6 +24073,18 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title1",
       "art-2",
       "Artículo 2. Modificación de la Ley 34/1998, de 7 de oct"
+    ],
+    [
+      "BOE-A-2011-16175",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2011-16175",
+      "title1",
+      "art-9",
+      "Artículo 9. Contratación pública e incentivos."
     ]
   ],
   "efectuando": [

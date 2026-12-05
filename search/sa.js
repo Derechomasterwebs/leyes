@@ -13363,6 +13363,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title4",
       "art-12",
       "Artículo 12. Procedimiento de ejecución extrajudicial"
+    ],
+    [
+      "BOE-A-2011-15937",
+      "title1",
+      "articulo-cuarto-modificacion-de-la-ley-1-2000-de-7-de-enero-",
+      "Artículo cuarto. Modificación de la Ley 1/2000, de 7 de"
     ]
   ],
   "salvaguardar": [
@@ -26073,6 +26079,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title3",
       "art-9",
       "Artículo 9. Objetivos generales."
+    ],
+    [
+      "BOE-A-2011-13317",
+      "title1",
+      "art-5",
+      "Artículo 5. Técnico Superior."
     ]
   ],
   "salariales": [
@@ -26903,6 +26915,24 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-2",
       "Artículo 2. Secretaría de Estado de Servicios Sociales "
+    ],
+    [
+      "BOE-A-2011-17975",
+      "title2",
+      "art-5",
+      "Artículo 5. Forma del contrato."
+    ],
+    [
+      "BOE-A-2011-17975",
+      "title3",
+      "art-8",
+      "Artículo 8. Retribuciones."
+    ],
+    [
+      "BOE-A-2011-15938",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
+      "Artículo único. Modificación de la Ley 22/2003, de 9 de"
     ]
   ],
   "salarial": [
@@ -29213,6 +29243,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title4",
       "art-25",
       "Artículo 25. Documento con los datos fundamentales para"
+    ],
+    [
+      "BOE-A-2011-14021",
+      "title1",
+      "art-4",
+      "Artículo 4. Modificación del Real Decreto Ley 8/2010, d"
     ]
   ],
   "salario": [
@@ -32889,6 +32925,18 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title4",
       "art-18",
       "Artículo 18. Extinción del contrato de trabajo."
+    ],
+    [
+      "BOE-A-2011-15937",
+      "title1",
+      "articulo-cuarto-modificacion-de-la-ley-1-2000-de-7-de-enero-",
+      "Artículo cuarto. Modificación de la Ley 1/2000, de 7 de"
+    ],
+    [
+      "BOE-A-2011-15938",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
+      "Artículo único. Modificación de la Ley 22/2003, de 9 de"
     ]
   ],
   "satisfechos": [
@@ -33865,6 +33913,18 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-4",
       "Artículo 4. Condiciones generales de los contratos de t"
+    ],
+    [
+      "BOE-A-2011-17975",
+      "title3",
+      "art-9",
+      "Artículo 9. Tiempo de trabajo."
+    ],
+    [
+      "BOE-A-2011-17891",
+      "title1",
+      "art-3",
+      "Artículo 3. Condiciones generales de aplicación del pea"
     ]
   ],
   "sancionadores": [
@@ -35219,6 +35279,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title9",
       "art-74",
       "Artículo 74. Imposibilidad de ejecución de sentencia di"
+    ],
+    [
+      "BOE-A-2011-15938",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
+      "Artículo único. Modificación de la Ley 22/2003, de 9 de"
     ]
   ],
   "sancionarse": [
@@ -35721,6 +35787,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title6",
       "art-97",
       "Artículo 97. Régimen de la representación."
+    ],
+    [
+      "BOE-A-2011-15357",
+      "title6",
+      "art-21",
+      "Artículo 21. Requisitos de los centros de formación ini"
     ]
   ],
   "sancionaran": [
@@ -41415,6 +41487,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title4",
       "art-4",
       "Artículo 4. Modificación de la Ley 29/2006, de 26 de ju"
+    ],
+    [
+      "BOE-A-2011-15624",
+      "title5",
+      "art-22",
+      "Artículo 22. Régimen económico-financiero."
     ]
   ],
   "satisfacerlas": [
@@ -41725,6 +41803,24 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-16-1987-de-30-de-jul",
       "Artículo primero. Modificación de la Ley 16/1987, de 30"
+    ],
+    [
+      "BOE-A-2011-15357",
+      "title5",
+      "art-17",
+      "Artículo 17. Formación inicial."
+    ],
+    [
+      "BOE-A-2011-15357",
+      "title5",
+      "art-18",
+      "Artículo 18. Formación en la dependencia."
+    ],
+    [
+      "BOE-A-2011-13317",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "satisface": [
@@ -42959,6 +43055,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title2",
       "art-3",
       "Artículo 3. Modificación de la Ley 32/2003, de 3 de nov"
+    ],
+    [
+      "BOE-A-2011-17629",
+      "title5",
+      "art-24",
+      "Artículo 24. Tasación conjunta del suelo y la edificaci"
     ]
   ],
   "sanguineo": [
@@ -43773,6 +43875,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "articulo-unico-modificacion-del-reglamento-de-los-impuestos-",
       "Artículo único. Modificación del Reglamento de los Impu"
+    ],
+    [
+      "BOE-A-2011-15723",
+      "title5",
+      "art-33",
+      "Artículo 33. Control y contabilidad de los materiales n"
     ]
   ],
   "sake": [
@@ -44615,6 +44723,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-8",
       "Artículo 8. Régimen sancionador."
+    ],
+    [
+      "BOE-A-2011-17837",
+      "title1",
+      "art-9",
+      "Artículo 9. Sanciones."
     ]
   ],
   "satisfara": [
@@ -44803,6 +44917,24 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title5",
       "art-52-bis",
       "Artículo 52 bis. Avales para garantizar emisiones de bo"
+    ],
+    [
+      "BOE-A-2011-16173",
+      "title2",
+      "art-8",
+      "Artículo 8. Garantía de depósitos."
+    ],
+    [
+      "BOE-A-2011-15938",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
+      "Artículo único. Modificación de la Ley 22/2003, de 9 de"
+    ],
+    [
+      "BOE-A-2011-15625",
+      "title4",
+      "art-14",
+      "Artículo 14. Cuantía y pago de la compensación."
     ]
   ],
   "sano": [
@@ -45245,6 +45377,18 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title2",
       "art-2",
       "Artículo 2. Ejes de la asignación tributaria del Impues"
+    ],
+    [
+      "BOE-A-2011-17890",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2011-17890",
+      "title1",
+      "art-3",
+      "Artículo 3. Reconocimiento de efectos civiles."
     ]
   ],
   "salvoconductos": [
@@ -48195,6 +48339,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title6",
       "art-108",
       "Artículo 108. Requisitos de la solicitud."
+    ],
+    [
+      "BOE-A-2011-14118",
+      "title7",
+      "art-21",
+      "Artículo 21. Emisión de los informes o certificados de "
     ]
   ],
   "salubridad": [
@@ -48633,6 +48783,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title4",
       "art-26",
       "Artículo 26. Infracciones."
+    ],
+    [
+      "BOE-A-2011-15723",
+      "title8",
+      "art-46",
+      "Artículo 46. Normativa aplicable en las sanciones de lo"
     ]
   ],
   "salvado": [
@@ -52289,6 +52445,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title2",
       "art-3",
       "Artículo 3. Modificación de la Ley 32/2003, de 3 de nov"
+    ],
+    [
+      "BOE-A-2011-15723",
+      "title6",
+      "art-39",
+      "Artículo 39. Gestión de los sucesos de tráfico ilícito."
     ]
   ],
   "saborizantes": [
@@ -58337,6 +58499,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2011-14118",
+      "title7",
+      "art-21",
+      "Artículo 21. Emisión de los informes o certificados de "
     ]
   ],
   "sancipes": [
@@ -59857,6 +60025,66 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title2",
       "art-20",
       "Artículo 20. Ausencia de control de la doble tipificaci"
+    ],
+    [
+      "BOE-A-2011-15723",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2011-15723",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2011-15723",
+      "title1",
+      "art-5",
+      "Artículo 5. Tratamiento de la información."
+    ],
+    [
+      "BOE-A-2011-15723",
+      "title1",
+      "art-10",
+      "Artículo 10. Notificación a las Autoridades competentes"
+    ],
+    [
+      "BOE-A-2011-15723",
+      "title2",
+      "art-15",
+      "Artículo 15. Cese de actividades."
+    ],
+    [
+      "BOE-A-2011-15723",
+      "title3",
+      "art-24",
+      "Artículo 24. Protección física de las fuentes radiactiv"
+    ],
+    [
+      "BOE-A-2011-15723",
+      "title5",
+      "art-29",
+      "Artículo 29. Medidas generales de protección física."
+    ],
+    [
+      "BOE-A-2011-15723",
+      "title5",
+      "art-30",
+      "Artículo 30. Medidas generales de protección física de "
+    ],
+    [
+      "BOE-A-2011-15723",
+      "title5",
+      "art-31",
+      "Artículo 31. Medidas generales de protección física en "
+    ],
+    [
+      "BOE-A-2011-15723",
+      "title5",
+      "art-35",
+      "Artículo 35. Medidas generales de protección física de "
     ]
   ],
   "sarc": [
@@ -60105,6 +60333,14 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title2",
       "art-1",
       "Artículo 1. Naturaleza jurídica de la Organización Cole"
+    ]
+  ],
+  "sapientia": [
+    [
+      "BOE-A-2011-17890",
+      "title1",
+      "art-3",
+      "Artículo 3. Reconocimiento de efectos civiles."
     ]
   ]
 };

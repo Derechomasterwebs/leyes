@@ -2267,6 +2267,12 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title6",
       "art-34",
       "Artículo 34. Modificación de la Ley 21/2003, de 7 de ju"
+    ],
+    [
+      "BOE-A-2011-15357",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y fines."
     ]
   ],
   "aereas": [
@@ -5991,6 +5997,36 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title6",
       "art-33",
       "Artículo 33. Modificación del Real Decreto-ley 13/2010,"
+    ],
+    [
+      "BOE-A-2011-14118",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2011-14118",
+      "title1",
+      "art-3",
+      "Artículo 3. Actos o disposiciones objeto de informe y d"
+    ],
+    [
+      "BOE-A-2011-14118",
+      "title2",
+      "art-6",
+      "Artículo 6. Planificación de aeródromos y delimitación "
+    ],
+    [
+      "BOE-A-2011-14118",
+      "title2",
+      "art-7",
+      "Artículo 7. Incidencia en el espacio aéreo, tránsito y "
+    ],
+    [
+      "BOE-A-2011-14118",
+      "title2",
+      "art-8",
+      "Artículo 8. Incidencia en las infraestructuras aeronáut"
     ]
   ],
   "aespj": [
@@ -7509,6 +7545,54 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title6",
       "art-33",
       "Artículo 33. Modificación del Real Decreto-ley 13/2010,"
+    ],
+    [
+      "BOE-A-2011-15357",
+      "title2",
+      "art-5",
+      "Artículo 5. Obligación de disponer de un servicio de di"
+    ],
+    [
+      "BOE-A-2011-15357",
+      "title2",
+      "art-6",
+      "Artículo 6. Información aeronáutica."
+    ],
+    [
+      "BOE-A-2011-15357",
+      "title2",
+      "art-7",
+      "Artículo 7. Planes de transición."
+    ],
+    [
+      "BOE-A-2011-15357",
+      "title3",
+      "art-8",
+      "Artículo 8. Proveedor del servicio."
+    ],
+    [
+      "BOE-A-2011-15357",
+      "title3",
+      "art-9",
+      "Artículo 9. Requisitos del proveedor."
+    ],
+    [
+      "BOE-A-2011-15357",
+      "title3",
+      "art-10",
+      "Artículo 10. Funciones del servicio de dirección en la "
+    ],
+    [
+      "BOE-A-2011-15357",
+      "title4",
+      "art-11",
+      "Artículo 11. Obligaciones del gestor de la infraestruct"
+    ],
+    [
+      "BOE-A-2011-15357",
+      "title4",
+      "art-12",
+      "Artículo 12. Sistema de gestión de seguridad del aeropu"
     ]
   ],
   "aeronave": [
@@ -9891,6 +9975,30 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title3",
       "art-21",
       "Artículo 21. Inspección y control."
+    ],
+    [
+      "BOE-A-2011-15357",
+      "title2",
+      "art-6",
+      "Artículo 6. Información aeronáutica."
+    ],
+    [
+      "BOE-A-2011-15357",
+      "title2",
+      "art-7",
+      "Artículo 7. Planes de transición."
+    ],
+    [
+      "BOE-A-2011-14118",
+      "title5",
+      "art-14",
+      "Artículo 14. Establecimiento y modificaciones de helipu"
+    ],
+    [
+      "BOE-A-2011-14118",
+      "title6",
+      "art-16",
+      "Artículo 16. Aeródromos eventuales."
     ]
   ],
   "aerodromo": [
@@ -10343,6 +10451,108 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title6",
       "art-81",
       "Artículo 81. Actualización de las prestaciones patrimon"
+    ],
+    [
+      "BOE-A-2011-15357",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y fines."
+    ],
+    [
+      "BOE-A-2011-15357",
+      "title2",
+      "art-5",
+      "Artículo 5. Obligación de disponer de un servicio de di"
+    ],
+    [
+      "BOE-A-2011-15357",
+      "title2",
+      "art-7",
+      "Artículo 7. Planes de transición."
+    ],
+    [
+      "BOE-A-2011-15357",
+      "title3",
+      "art-8",
+      "Artículo 8. Proveedor del servicio."
+    ],
+    [
+      "BOE-A-2011-15357",
+      "title3",
+      "art-9",
+      "Artículo 9. Requisitos del proveedor."
+    ],
+    [
+      "BOE-A-2011-15357",
+      "title3",
+      "art-10",
+      "Artículo 10. Funciones del servicio de dirección en la "
+    ],
+    [
+      "BOE-A-2011-15357",
+      "title4",
+      "art-11",
+      "Artículo 11. Obligaciones del gestor de la infraestruct"
+    ],
+    [
+      "BOE-A-2011-15357",
+      "title5",
+      "art-18",
+      "Artículo 18. Formación en la dependencia."
+    ],
+    [
+      "BOE-A-2011-14118",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2011-14118",
+      "title1",
+      "art-4",
+      "Artículo 4. Contenido de los informes y certificados de"
+    ],
+    [
+      "BOE-A-2011-14118",
+      "title1",
+      "art-5",
+      "Artículo 5. Modificaciones estructurales o funcionales."
+    ],
+    [
+      "BOE-A-2011-14118",
+      "title3",
+      "art-9",
+      "Artículo 9. Establecimiento de aeródromos de uso públic"
+    ],
+    [
+      "BOE-A-2011-14118",
+      "title3",
+      "art-10",
+      "Artículo 10. Apertura al tráfico de los aeródromos de u"
+    ],
+    [
+      "BOE-A-2011-14118",
+      "title4",
+      "art-12",
+      "Artículo 12. Establecimiento y modificaciones de los ae"
+    ],
+    [
+      "BOE-A-2011-14118",
+      "title4",
+      "art-13",
+      "Artículo 13. Apertura al tráfico de aeródromos de uso r"
+    ],
+    [
+      "BOE-A-2011-14118",
+      "title7",
+      "art-20",
+      "Artículo 20. Procedimiento de emisión de informe o cert"
+    ],
+    [
+      "BOE-A-2011-14118",
+      "title7",
+      "art-21",
+      "Artículo 21. Emisión de los informes o certificados de "
     ]
   ],
   "aerodromos": [
@@ -10963,6 +11173,120 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title1",
       "art-4",
       "Artículo 4. Proveedores de productos y servicios aeroná"
+    ],
+    [
+      "BOE-A-2011-15357",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2011-15357",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2011-15357",
+      "title7",
+      "art-25",
+      "Artículo 25. Descripción del servicio en el manual del "
+    ],
+    [
+      "BOE-A-2011-14251",
+      "title1",
+      "articulo-unico-modificacion-del-real-decreto-2858-1981-de-27",
+      "Artículo único. Modificación del Real Decreto 2858/1981"
+    ],
+    [
+      "BOE-A-2011-14118",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2011-14118",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2011-14118",
+      "title1",
+      "art-3",
+      "Artículo 3. Actos o disposiciones objeto de informe y d"
+    ],
+    [
+      "BOE-A-2011-14118",
+      "title1",
+      "art-4",
+      "Artículo 4. Contenido de los informes y certificados de"
+    ],
+    [
+      "BOE-A-2011-14118",
+      "title2",
+      "art-6",
+      "Artículo 6. Planificación de aeródromos y delimitación "
+    ],
+    [
+      "BOE-A-2011-14118",
+      "title2",
+      "art-8",
+      "Artículo 8. Incidencia en las infraestructuras aeronáut"
+    ],
+    [
+      "BOE-A-2011-14118",
+      "title3",
+      "art-9",
+      "Artículo 9. Establecimiento de aeródromos de uso públic"
+    ],
+    [
+      "BOE-A-2011-14118",
+      "title3",
+      "art-10",
+      "Artículo 10. Apertura al tráfico de los aeródromos de u"
+    ],
+    [
+      "BOE-A-2011-14118",
+      "title3",
+      "art-11",
+      "Artículo 11. Modificaciones estructurales o funcionales"
+    ],
+    [
+      "BOE-A-2011-14118",
+      "title4",
+      "art-12",
+      "Artículo 12. Establecimiento y modificaciones de los ae"
+    ],
+    [
+      "BOE-A-2011-14118",
+      "title4",
+      "art-13",
+      "Artículo 13. Apertura al tráfico de aeródromos de uso r"
+    ],
+    [
+      "BOE-A-2011-14118",
+      "title6",
+      "art-16",
+      "Artículo 16. Aeródromos eventuales."
+    ],
+    [
+      "BOE-A-2011-14118",
+      "title7",
+      "art-19",
+      "Artículo 19. Procedimiento de emisión de informes en re"
+    ],
+    [
+      "BOE-A-2011-14118",
+      "title7",
+      "art-20",
+      "Artículo 20. Procedimiento de emisión de informe o cert"
+    ],
+    [
+      "BOE-A-2011-14118",
+      "title7",
+      "art-21",
+      "Artículo 21. Emisión de los informes o certificados de "
     ]
   ],
   "aesa": [
@@ -11603,6 +11927,54 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title6",
       "art-33",
       "Artículo 33. Modificación del Real Decreto-ley 13/2010,"
+    ],
+    [
+      "BOE-A-2011-14118",
+      "title1",
+      "art-4",
+      "Artículo 4. Contenido de los informes y certificados de"
+    ],
+    [
+      "BOE-A-2011-14118",
+      "title2",
+      "art-7",
+      "Artículo 7. Incidencia en el espacio aéreo, tránsito y "
+    ],
+    [
+      "BOE-A-2011-14118",
+      "title2",
+      "art-8",
+      "Artículo 8. Incidencia en las infraestructuras aeronáut"
+    ],
+    [
+      "BOE-A-2011-14118",
+      "title3",
+      "art-9",
+      "Artículo 9. Establecimiento de aeródromos de uso públic"
+    ],
+    [
+      "BOE-A-2011-14118",
+      "title3",
+      "art-10",
+      "Artículo 10. Apertura al tráfico de los aeródromos de u"
+    ],
+    [
+      "BOE-A-2011-14118",
+      "title4",
+      "art-12",
+      "Artículo 12. Establecimiento y modificaciones de los ae"
+    ],
+    [
+      "BOE-A-2011-14118",
+      "title7",
+      "art-19",
+      "Artículo 19. Procedimiento de emisión de informes en re"
+    ],
+    [
+      "BOE-A-2011-14118",
+      "title7",
+      "art-20",
+      "Artículo 20. Procedimiento de emisión de informe o cert"
     ]
   ],
   "aeroespaciales": [
@@ -14223,6 +14595,12 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title6",
       "art-25",
       "Artículo 25. Seguimiento del cumplimiento de la polític"
+    ],
+    [
+      "BOE-A-2011-15357",
+      "title5",
+      "art-17",
+      "Artículo 17. Formación inicial."
     ]
   ],
   "aeronautico": [
@@ -14753,6 +15131,30 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title6",
       "art-74",
       "Artículo 74. Tasas en materia de telecomunicaciones."
+    ],
+    [
+      "BOE-A-2011-15357",
+      "title2",
+      "art-5",
+      "Artículo 5. Obligación de disponer de un servicio de di"
+    ],
+    [
+      "BOE-A-2011-15357",
+      "title2",
+      "art-7",
+      "Artículo 7. Planes de transición."
+    ],
+    [
+      "BOE-A-2011-15357",
+      "title5",
+      "art-15",
+      "Artículo 15. Aptitud psicofísica."
+    ],
+    [
+      "BOE-A-2011-15357",
+      "title5",
+      "art-16",
+      "Artículo 16. Competencia lingüística."
     ]
   ],
   "aeronavegabilidad": [
@@ -17289,6 +17691,12 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title1",
       "art-3",
       "Artículo 3. Licencia de mecánico de a bordo."
+    ],
+    [
+      "BOE-A-2011-15357",
+      "title5",
+      "art-15",
+      "Artículo 15. Aptitud psicofísica."
     ]
   ],
   "aerosolizacion": [
@@ -17311,6 +17719,18 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2011-14118",
+      "title3",
+      "art-9",
+      "Artículo 9. Establecimiento de aeródromos de uso públic"
+    ],
+    [
+      "BOE-A-2011-14118",
+      "title3",
+      "art-10",
+      "Artículo 10. Apertura al tráfico de los aeródromos de u"
     ]
   ],
   "aerorrefrigerantes": [

@@ -4213,6 +4213,12 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title4",
       "art-17",
       "Artículo 17. Procedimiento de recogida y comunicación d"
+    ],
+    [
+      "BOE-A-2011-17975",
+      "title3",
+      "art-9",
+      "Artículo 9. Tiempo de trabajo."
     ]
   ],
   "lucrativos": [
@@ -4929,6 +4935,60 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title2",
       "art-8",
       "Artículo 8. Prospectiva del título en el sector o secto"
+    ],
+    [
+      "BOE-A-2011-18458",
+      "title1",
+      "art-1",
+      "Artículo 1. Aprobación de las normas de adaptación del "
+    ],
+    [
+      "BOE-A-2011-18458",
+      "title1",
+      "art-2",
+      "Artículo 2. Aprobación del plan de actuación de las ent"
+    ],
+    [
+      "BOE-A-2011-18458",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito de aplicación de las normas de adapt"
+    ],
+    [
+      "BOE-A-2011-18458",
+      "title1",
+      "art-4",
+      "Artículo 4. Ámbito de aplicación del plan de actuación "
+    ],
+    [
+      "BOE-A-2011-18458",
+      "title1",
+      "art-5",
+      "Artículo 5. Aplicación del Plan General de Contabilidad"
+    ],
+    [
+      "BOE-A-2011-18458",
+      "title1",
+      "art-6",
+      "Artículo 6. Ámbito de aplicación de las normas de regis"
+    ],
+    [
+      "BOE-A-2011-18458",
+      "title1",
+      "art-7",
+      "Artículo 7. Aplicación del Plan General de Contabilidad"
+    ],
+    [
+      "BOE-A-2011-18458",
+      "title1",
+      "art-8",
+      "Artículo 8. Criterios específicos aplicables por microe"
+    ],
+    [
+      "BOE-A-2011-17170",
+      "title1",
+      "art-6",
+      "Artículo 6. Deducciones fiscales para la recuperación d"
     ]
   ],
   "luchar": [
@@ -6493,6 +6553,12 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title4",
       "art-17",
       "Artículo 17. Objeto social."
+    ],
+    [
+      "BOE-A-2011-18458",
+      "title1",
+      "art-5",
+      "Artículo 5. Aplicación del Plan General de Contabilidad"
     ]
   ],
   "luminica": [
@@ -6901,6 +6967,12 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-16-1987-de-30-de-jul",
       "Artículo primero. Modificación de la Ley 16/1987, de 30"
+    ],
+    [
+      "BOE-A-2011-15357",
+      "title3",
+      "art-10",
+      "Artículo 10. Funciones del servicio de dirección en la "
     ]
   ],
   "lucernarios": [

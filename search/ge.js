@@ -10543,6 +10543,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title2",
       "art-10",
       "Artículo 10. Incompatibilidad de los consejeros general"
+    ],
+    [
+      "BOE-A-2011-17892",
+      "title1",
+      "art-1",
+      "Artículo 1. De la Apostilla de documentos administrativ"
+    ],
+    [
+      "BOE-A-2011-17892",
+      "title1",
+      "art-2",
+      "Artículo 2. De la Apostilla de documentos judiciales."
     ]
   ],
   "geograficos": [
@@ -16293,6 +16305,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-1",
       "Artículo 1. Modificaciones relativas al Impuesto sobre "
+    ],
+    [
+      "BOE-A-2011-15567",
+      "title1",
+      "art-3",
+      "Artículo 3. Finalidades del contrato territorial."
+    ],
+    [
+      "BOE-A-2011-15567",
+      "title1",
+      "art-6",
+      "Artículo 6. Duración, compromisos y contraprestaciones "
     ]
   ],
   "geografico": [
@@ -17877,6 +17901,24 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-2",
       "Artículo 2. Modificación de la Ley 34/1998, de 7 de oct"
+    ],
+    [
+      "BOE-A-2011-18321",
+      "title2",
+      "art-6",
+      "Artículo 6. Colaboración entre mutuas."
+    ],
+    [
+      "BOE-A-2011-18143",
+      "title1",
+      "art-3",
+      "Artículo 3. Procedencia de sus fondos."
+    ],
+    [
+      "BOE-A-2011-17173",
+      "title3",
+      "art-21",
+      "Artículo 21. Reservas y excedentes."
     ]
   ],
   "genitales": [
@@ -18945,6 +18987,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title3",
       "art-34",
       "Artículo 34. Cesión de muestras biológicas de origen hu"
+    ],
+    [
+      "BOE-A-2011-15567",
+      "title1",
+      "art-3",
+      "Artículo 3. Finalidades del contrato territorial."
     ]
   ],
   "genealogico": [
@@ -20415,6 +20463,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title7",
       "art-61",
       "Artículo 61. Carácter de las condecoraciones y tratamie"
+    ],
+    [
+      "BOE-A-2011-14190",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "generador": [
@@ -20765,6 +20819,24 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title5",
       "art-30",
       "Artículo 30. Entrega y recepción de los residuos."
+    ],
+    [
+      "BOE-A-2011-17891",
+      "title1",
+      "art-3",
+      "Artículo 3. Condiciones generales de aplicación del pea"
+    ],
+    [
+      "BOE-A-2011-17891",
+      "title1",
+      "art-4",
+      "Artículo 4. Condiciones generales para la lectura, fact"
+    ],
+    [
+      "BOE-A-2011-17891",
+      "title1",
+      "art-5",
+      "Artículo 5. Impago de los peajes de acceso a aplicar a "
     ]
   ],
   "generalista": [
@@ -24619,6 +24691,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title3",
       "art-6",
       "Artículo 6. Riesgos políticos."
+    ],
+    [
+      "BOE-A-2011-14021",
+      "title1",
+      "art-6",
+      "Artículo 6. Historia Clínica Digital."
     ]
   ],
   "generalizado": [
@@ -27693,6 +27771,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-2",
       "Artículo 2. Principios de actuación del MARM en relació"
+    ],
+    [
+      "BOE-A-2011-18541",
+      "title3",
+      "art-16",
+      "Artículo 16. Conservación del patrimonio documental."
     ]
   ],
   "generaus": [
@@ -31569,6 +31653,30 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-18",
       "Artículo 18. Información al consumidor."
+    ],
+    [
+      "BOE-A-2011-15723",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2011-15723",
+      "title2",
+      "art-18",
+      "Artículo 18. Tipos de autorización."
+    ],
+    [
+      "BOE-A-2011-15723",
+      "title2",
+      "art-19",
+      "Artículo 19. Solicitud de autorización."
+    ],
+    [
+      "BOE-A-2011-14021",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley 29/2006, de 26 de ju"
     ]
   ],
   "generalmente": [
@@ -33193,6 +33301,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title4",
       "art-6",
       "Artículo 6. Presidencia."
+    ],
+    [
+      "BOE-A-2011-17170",
+      "title1",
+      "art-4",
+      "Artículo 4. Subvención extraordinaria para infraestruct"
     ]
   ],
   "generico": [
@@ -33753,6 +33867,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title5",
       "art-23",
       "Artículo 23. De las modalidades procesales"
+    ],
+    [
+      "BOE-A-2011-14021",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley 29/2006, de 26 de ju"
+    ],
+    [
+      "BOE-A-2011-14021",
+      "title1",
+      "art-4",
+      "Artículo 4. Modificación del Real Decreto Ley 8/2010, d"
     ]
   ],
   "geotecnico": [
@@ -33901,6 +34027,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title2",
       "art-7",
       "Artículo 7. Modificación del texto refundido de la Ley "
+    ],
+    [
+      "BOE-A-2011-17629",
+      "title5",
+      "art-24",
+      "Artículo 24. Tasación conjunta del suelo y la edificaci"
     ]
   ],
   "generalizar": [
@@ -34533,6 +34665,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-2",
       "Artículo 2. Modificación de la Ley 34/1998, de 7 de oct"
+    ],
+    [
+      "BOE-A-2011-17891",
+      "title1",
+      "art-3",
+      "Artículo 3. Condiciones generales de aplicación del pea"
+    ],
+    [
+      "BOE-A-2011-17891",
+      "title1",
+      "art-5",
+      "Artículo 5. Impago de los peajes de acceso a aplicar a "
     ]
   ],
   "gerencia": [
@@ -36265,6 +36409,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title4",
       "art-39",
       "Artículo 39. Determinación inicial de las pensiones del"
+    ],
+    [
+      "BOE-A-2011-18321",
+      "title4",
+      "art-12",
+      "Artículo 12. Requisitos de los medios sanitarios y recu"
+    ],
+    [
+      "BOE-A-2011-18321",
+      "title4",
+      "art-15",
+      "Artículo 15. Utilización de personal sanitario de las m"
     ]
   ],
   "genericos": [
@@ -36651,6 +36807,24 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-12",
       "Artículo 12. Dirección General de Cartera Básica de Ser"
+    ],
+    [
+      "BOE-A-2011-14021",
+      "title1",
+      "art-4",
+      "Artículo 4. Modificación del Real Decreto Ley 8/2010, d"
+    ],
+    [
+      "BOE-A-2011-13317",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2011-13317",
+      "title1",
+      "art-5",
+      "Artículo 5. Técnico Superior."
     ]
   ],
   "gestacion": [
@@ -37887,6 +38061,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones, peso y talla de las capturas."
+    ],
+    [
+      "BOE-A-2011-14985",
+      "title1",
+      "art-1",
+      "Artículo 1. Aprobación del Plan de gestión del distrito"
     ]
   ],
   "gerencias": [
@@ -38087,6 +38267,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-9",
       "Artículo 9. Modificación del texto refundido de la Ley "
+    ],
+    [
+      "BOE-A-2011-17892",
+      "title1",
+      "art-1",
+      "Artículo 1. De la Apostilla de documentos administrativ"
+    ],
+    [
+      "BOE-A-2011-17892",
+      "title1",
+      "art-2",
+      "Artículo 2. De la Apostilla de documentos judiciales."
     ]
   ],
   "gestionaran": [
@@ -38603,6 +38795,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title2",
       "art-8",
       "Artículo 8. Prospectiva del título en el sector o secto"
+    ],
+    [
+      "BOE-A-2011-17629",
+      "title4",
+      "art-13",
+      "Artículo 13. Capitalización de la renta real o potencia"
     ]
   ],
   "generaria": [
@@ -40151,6 +40349,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-5",
       "Artículo 5. Criterios de integración de los espacios pr"
+    ],
+    [
+      "BOE-A-2011-17629",
+      "title4",
+      "art-10",
+      "Articulo 10. Clases de explotaciones rurales."
     ]
   ],
   "geologico": [
@@ -41083,6 +41287,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title6",
       "art-65",
       "Artículo 65. Conversión de activos por impuesto diferid"
+    ],
+    [
+      "BOE-A-2011-17173",
+      "title2",
+      "art-16",
+      "Artículo 16. Opción y reapertura del derecho a la prote"
     ]
   ],
   "gestionada": [

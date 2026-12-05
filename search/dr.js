@@ -951,6 +951,12 @@ window.BOE_SEARCH_SHARDS["dr"] = {
       "title1",
       "art-7",
       "Artículo 7. La Delegación del Gobierno para el Plan Nac"
+    ],
+    [
+      "BOE-A-2011-14074",
+      "title1",
+      "art-4",
+      "Artículo 4. Reconocimiento de la consideración de estup"
     ]
   ],
   "dramaticos": [

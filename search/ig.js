@@ -4031,6 +4031,12 @@ window.BOE_SEARCH_SHARDS["ig"] = {
       "title8",
       "art-8-8",
       "Artículo 8. Reparaciones."
+    ],
+    [
+      "BOE-A-2011-16173",
+      "title1",
+      "art-6",
+      "Artículo 6. Patrimonio."
     ]
   ],
   "igualitario": [
@@ -4467,6 +4473,30 @@ window.BOE_SEARCH_SHARDS["ig"] = {
       "title2",
       "art-18",
       "Artículo 18. Solicitud de anotación y documentación que"
+    ],
+    [
+      "BOE-A-2011-17890",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2011-17890",
+      "title1",
+      "art-3",
+      "Artículo 3. Reconocimiento de efectos civiles."
+    ],
+    [
+      "BOE-A-2011-17890",
+      "title1",
+      "art-5",
+      "Artículo 5. Requisitos."
+    ],
+    [
+      "BOE-A-2011-17890",
+      "title1",
+      "art-6",
+      "Artículo 6. Diligenciado de los títulos."
     ]
   ],
   "ignorancia": [

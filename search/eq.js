@@ -4335,6 +4335,18 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title1",
       "art-2",
       "Artículo 2. Modificación de la Ley 34/1998, de 7 de oct"
+    ],
+    [
+      "BOE-A-2011-17629",
+      "title5",
+      "art-27",
+      "Artículo 27. Valoración del suelo en régimen de equidis"
+    ],
+    [
+      "BOE-A-2011-15938",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
+      "Artículo único. Modificación de la Ley 22/2003, de 9 de"
     ]
   ],
   "equivalencia": [
@@ -9145,6 +9157,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title1",
       "articulo-cuarto-modificacion-de-la-ley-26-1988-de-29-de-juli",
       "Artículo cuarto. Modificación de la Ley 26/1988, de 29 "
+    ],
+    [
+      "BOE-A-2011-15937",
+      "title1",
+      "articulo-cuarto-modificacion-de-la-ley-1-2000-de-7-de-enero-",
+      "Artículo cuarto. Modificación de la Ley 1/2000, de 7 de"
     ]
   ],
   "equipajes": [
@@ -10885,6 +10903,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title4",
       "art-21",
       "Artículo 21. Desarrollo de las actuaciones de mediación"
+    ],
+    [
+      "BOE-A-2011-18541",
+      "title2",
+      "art-3",
+      "Artículo 3. El Sistema Español de Archivos."
     ]
   ],
   "equilibrio": [
@@ -11819,6 +11843,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title5",
       "art-66",
       "Artículo 66. Los hermanos."
+    ],
+    [
+      "BOE-A-2011-15938",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
+      "Artículo único. Modificación de la Ley 22/2003, de 9 de"
     ]
   ],
   "equipararan": [
@@ -13521,6 +13551,24 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title5",
       "art-10",
       "Artículo 10. Modificación de la Ley 55/2003, de 16 de d"
+    ],
+    [
+      "BOE-A-2011-17896",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2011-17896",
+      "title1",
+      "art-7",
+      "Artículo 7. Evaluación por la Agencia Nacional de Evalu"
+    ],
+    [
+      "BOE-A-2011-17890",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "equiparable": [
@@ -15711,6 +15759,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title7",
       "art-368",
       "Artículo 368. Bienes salvados de propiedad desconocida."
+    ],
+    [
+      "BOE-A-2011-15723",
+      "title5",
+      "art-30",
+      "Artículo 30. Medidas generales de protección física de "
     ]
   ],
   "equipar": [
@@ -17533,6 +17587,18 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title6",
       "art-30",
       "Artículo 30. Gestión de las subvenciones."
+    ],
+    [
+      "BOE-A-2011-17629",
+      "title5",
+      "art-19",
+      "Artículo 19. Valoración en situación de suelo urbanizad"
+    ],
+    [
+      "BOE-A-2011-17629",
+      "title5",
+      "art-27",
+      "Artículo 27. Valoración del suelo en régimen de equidis"
     ]
   ],
   "equitativamente": [

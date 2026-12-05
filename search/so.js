@@ -11895,6 +11895,18 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title3",
       "art-6",
       "Artículo 6. Procedimiento de liquidación."
+    ],
+    [
+      "BOE-A-2011-15937",
+      "title1",
+      "articulo-cuarto-modificacion-de-la-ley-1-2000-de-7-de-enero-",
+      "Artículo cuarto. Modificación de la Ley 1/2000, de 7 de"
+    ],
+    [
+      "BOE-A-2011-15938",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
+      "Artículo único. Modificación de la Ley 22/2003, de 9 de"
     ]
   ],
   "solicitudes": [
@@ -22163,6 +22175,18 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title3",
       "art-12",
       "Artículo 12. Garantía equivalente al seguro de responsa"
+    ],
+    [
+      "BOE-A-2011-15625",
+      "title2",
+      "art-4",
+      "Artículo 4. Administración, representación y responsabi"
+    ],
+    [
+      "BOE-A-2011-15567",
+      "title1",
+      "art-5",
+      "Artículo 5. Beneficiarios de los contratos."
     ]
   ],
   "sociales": [
@@ -24839,6 +24863,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title4",
       "art-14",
       "Artículo 14. Modificación de proyectos de constitución,"
+    ],
+    [
+      "BOE-A-2011-14118",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
     ]
   ],
   "solicitantes": [
@@ -36171,6 +36201,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "art-12",
       "Artículo 12. Patronato del Parque Nacional."
+    ],
+    [
+      "BOE-A-2011-14190",
+      "title1",
+      "art-8",
+      "Artículo 8. Actualización de los tiempos máximos de acc"
     ]
   ],
   "solidarias": [
@@ -44537,6 +44573,24 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title2",
       "art-15",
       "Artículo 15. Comités externos del biobanco."
+    ],
+    [
+      "BOE-A-2011-15937",
+      "title1",
+      "articulo-cuarto-modificacion-de-la-ley-1-2000-de-7-de-enero-",
+      "Artículo cuarto. Modificación de la Ley 1/2000, de 7 de"
+    ],
+    [
+      "BOE-A-2011-15624",
+      "title2",
+      "art-5",
+      "Artículo 5. Competencias."
+    ],
+    [
+      "BOE-A-2011-14557",
+      "title1",
+      "art-2",
+      "Artículo 2. Funciones."
     ]
   ],
   "solucionado": [
@@ -50681,6 +50735,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "art-7",
       "Artículo 7. Documentación que debe aportarse con la sol"
+    ],
+    [
+      "BOE-A-2011-17173",
+      "title1",
+      "art-10",
+      "Artículo 10. Acreditación de la situación legal de cese"
     ]
   ],
   "solicitarle": [
@@ -52679,6 +52739,18 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title2",
       "art-8",
       "Artículo 8. Prospectiva del título en el sector o secto"
+    ],
+    [
+      "BOE-A-2011-15815",
+      "title1",
+      "art-4",
+      "Artículo 4. Financiación de los desguaces."
+    ],
+    [
+      "BOE-A-2011-15815",
+      "title1",
+      "art-5",
+      "Artículo 5. Plan de Paralizaciones Definitivas."
     ]
   ],
   "sostenimiento": [
@@ -56513,6 +56585,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title2",
       "art-5",
       "Artículo 5. Objetivos de la ordenación del espacio marí"
+    ],
+    [
+      "BOE-A-2011-14021",
+      "title1",
+      "art-3",
+      "Artículo 3. Modificación del Real Decreto 823/2008, de "
     ]
   ],
   "solida": [
@@ -56851,6 +56929,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title4",
       "art-4",
       "Artículo 4. Modificación de la Ley 29/2006, de 26 de ju"
+    ],
+    [
+      "BOE-A-2011-15723",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "socavar": [
@@ -59147,6 +59231,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title4",
       "art-22",
       "Artículo 22. Funciones."
+    ],
+    [
+      "BOE-A-2011-14557",
+      "title1",
+      "art-2",
+      "Artículo 2. Funciones."
     ]
   ],
   "sobrepase": [
@@ -60329,6 +60419,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title2",
       "art-3",
       "Artículo 3. Modificación del Real Decreto-ley 9/2009, d"
+    ],
+    [
+      "BOE-A-2011-14118",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "soportado": [
@@ -61039,6 +61135,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title3",
       "art-5",
       "Artículo 5. Comisiones y gastos."
+    ],
+    [
+      "BOE-A-2011-15938",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
+      "Artículo único. Modificación de la Ley 22/2003, de 9 de"
     ]
   ],
   "solicitarlo": [
@@ -61527,6 +61629,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title6",
       "art-125",
       "Artículo 125. Apertura de sucursales y prestación de se"
+    ],
+    [
+      "BOE-A-2011-15567",
+      "title1",
+      "art-5",
+      "Artículo 5. Beneficiarios de los contratos."
     ]
   ],
   "societarios": [
@@ -63729,6 +63837,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title5",
       "art-78",
       "Artículo 78. Cálculo del valor liquidativo y régimen de"
+    ],
+    [
+      "BOE-A-2011-15937",
+      "title1",
+      "articulo-cuarto-modificacion-de-la-ley-1-2000-de-7-de-enero-",
+      "Artículo cuarto. Modificación de la Ley 1/2000, de 7 de"
     ]
   ],
   "solicitarla": [
@@ -63887,6 +64001,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title2",
       "art-10",
       "Artículo 10. Revocación de la autorización para la cons"
+    ],
+    [
+      "BOE-A-2011-15938",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
+      "Artículo único. Modificación de la Ley 22/2003, de 9 de"
     ]
   ],
   "solar": [
@@ -65191,6 +65311,18 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title5",
       "art-20",
       "Artículo 20. Actuaciones subvencionables."
+    ],
+    [
+      "BOE-A-2011-18458",
+      "title1",
+      "art-8",
+      "Artículo 8. Criterios específicos aplicables por microe"
+    ],
+    [
+      "BOE-A-2011-17629",
+      "title4",
+      "art-10",
+      "Articulo 10. Clases de explotaciones rurales."
     ]
   ],
   "sobrevuelen": [
@@ -66071,6 +66203,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "art-2",
       "Artículo 2. Modificación de la Ley 47/2003, de 26 de no"
+    ],
+    [
+      "BOE-A-2011-15938",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
+      "Artículo único. Modificación de la Ley 22/2003, de 9 de"
     ]
   ],
   "soportarlo": [
@@ -69217,6 +69355,18 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "art-1",
       "Artículo 1. Modificación de la Ley 54/1997, de 27 de no"
+    ],
+    [
+      "BOE-A-2011-18321",
+      "title4",
+      "art-15",
+      "Artículo 15. Utilización de personal sanitario de las m"
+    ],
+    [
+      "BOE-A-2011-17173",
+      "title1",
+      "art-10",
+      "Artículo 10. Acreditación de la situación legal de cese"
     ]
   ],
   "soberana": [
@@ -70923,6 +71073,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title2",
       "art-30",
       "Artículo 30. Forma y contenido mínimo del contrato."
+    ],
+    [
+      "BOE-A-2011-17173",
+      "title1",
+      "art-9",
+      "Artículo 9. Acreditación de la situación legal de cese "
     ]
   ],
   "sobrepasarse": [
@@ -71355,6 +71511,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "articulo-tercero-modificacion-de-la-ley-24-1988-de-28-de-jul",
       "Artículo tercero. Modificación de la Ley 24/1988, de 28"
+    ],
+    [
+      "BOE-A-2011-16175",
+      "title1",
+      "art-4",
+      "Artículo 4. Vigilancia del mercado."
     ]
   ],
   "sospechosas": [
@@ -71972,6 +72134,30 @@ window.BOE_SEARCH_SHARDS["so"] = {
     ],
     [
       "BOE-A-2011-19208",
+      "title1",
+      "art-2",
+      "Artículo 2. Funciones del Consejo."
+    ],
+    [
+      "BOE-A-2011-17178",
+      "title1",
+      "art-2",
+      "Artículo 2. Funciones del Consejo."
+    ],
+    [
+      "BOE-A-2011-17175",
+      "title1",
+      "art-2",
+      "Artículo 2. Funciones del Consejo."
+    ],
+    [
+      "BOE-A-2011-17176",
+      "title1",
+      "art-2",
+      "Artículo 2. Funciones del Consejo."
+    ],
+    [
+      "BOE-A-2011-17177",
       "title1",
       "art-2",
       "Artículo 2. Funciones del Consejo."
@@ -73253,6 +73439,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title7",
       "art-17",
       "Artículo 17. Disposiciones comunes."
+    ],
+    [
+      "BOE-A-2011-15567",
+      "title1",
+      "art-4",
+      "Artículo 4. Tipología y contenido de los contratos terr"
     ]
   ],
   "sordociegas": [
@@ -75803,6 +75995,126 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title10",
       "art-42",
       "Artículo 42. Idioma de las comunicaciones tierra-aire."
+    ],
+    [
+      "BOE-A-2011-15624",
+      "title1",
+      "art-1",
+      "Artículo 1. Denominación y naturaleza."
+    ],
+    [
+      "BOE-A-2011-15624",
+      "title1",
+      "art-2",
+      "Artículo 2. Régimen jurídico y autonomía."
+    ],
+    [
+      "BOE-A-2011-15624",
+      "title1",
+      "art-3",
+      "Artículo 3. Objetivos y fines."
+    ],
+    [
+      "BOE-A-2011-15624",
+      "title2",
+      "art-4",
+      "Artículo 4. Órganos rectores del Museo Nacional Centro "
+    ],
+    [
+      "BOE-A-2011-15624",
+      "title2",
+      "art-5",
+      "Artículo 5. Competencias."
+    ],
+    [
+      "BOE-A-2011-15624",
+      "title2",
+      "art-6",
+      "Artículo 6. Competencias."
+    ],
+    [
+      "BOE-A-2011-15624",
+      "title2",
+      "art-7",
+      "Artículo 7. Composición."
+    ],
+    [
+      "BOE-A-2011-15624",
+      "title2",
+      "art-8",
+      "Artículo 8. Funciones."
+    ],
+    [
+      "BOE-A-2011-15624",
+      "title3",
+      "art-12",
+      "Artículo 12. Personal del Museo Nacional Centro de Arte"
+    ],
+    [
+      "BOE-A-2011-15624",
+      "title4",
+      "art-14",
+      "Artículo 14. Régimen patrimonial."
+    ],
+    [
+      "BOE-A-2011-15624",
+      "title4",
+      "art-15",
+      "Artículo 15. Bienes propios."
+    ],
+    [
+      "BOE-A-2011-15624",
+      "title4",
+      "art-16",
+      "Artículo 16. Bienes adscritos."
+    ],
+    [
+      "BOE-A-2011-15624",
+      "title5",
+      "art-18",
+      "Artículo 18. Régimen de contratación."
+    ],
+    [
+      "BOE-A-2011-15624",
+      "title5",
+      "art-19",
+      "Artículo 19. Recursos económicos."
+    ],
+    [
+      "BOE-A-2011-15624",
+      "title5",
+      "art-20",
+      "Artículo 20. Ingresos por acceso a las colecciones y ce"
+    ],
+    [
+      "BOE-A-2011-15624",
+      "title5",
+      "art-21",
+      "Artículo 21. Participación en sociedades o fundaciones."
+    ],
+    [
+      "BOE-A-2011-15624",
+      "title5",
+      "art-23",
+      "Artículo 23. Régimen presupuestario."
+    ],
+    [
+      "BOE-A-2011-15624",
+      "title5",
+      "art-24",
+      "Artículo 24. Contabilidad."
+    ],
+    [
+      "BOE-A-2011-15624",
+      "title5",
+      "art-25",
+      "Artículo 25. Control económico-financiero."
+    ],
+    [
+      "BOE-A-2011-15624",
+      "title5",
+      "art-26",
+      "Artículo 26. Asistencia jurídica."
     ]
   ],
   "solucionarlas": [
@@ -76113,6 +76425,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title3",
       "art-10",
       "Artículo 10. Junta Directiva."
+    ],
+    [
+      "BOE-A-2011-18062",
+      "title1",
+      "art-5",
+      "Artículo 5. Contratación de personas jóvenes que realiz"
     ]
   ],
   "sobrerrepresentacion": [
@@ -76533,6 +76851,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title2",
       "art-8",
       "Artículo 8. Prospectiva del título en el sector o secto"
+    ],
+    [
+      "BOE-A-2011-15937",
+      "title1",
+      "articulo-tercero-modificacion-de-la-ley-29-1998-de-13-de-jul",
+      "Artículo tercero. Modificación de la Ley 29/1998, de 13"
     ]
   ],
   "sociosanitaria": [
@@ -76607,6 +76931,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "art-2",
       "Artículo 2. Criterios generales y operativos de definic"
+    ],
+    [
+      "BOE-A-2011-14021",
+      "title1",
+      "art-8",
+      "Artículo 8. Elaboración de la Estrategia de Coordinació"
     ]
   ],
   "sociosanitarias": [
@@ -80487,6 +80817,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title5",
       "art-39",
       "Artículo 39. Zonas geográficas de UAS generales por raz"
+    ],
+    [
+      "BOE-A-2011-17173",
+      "title2",
+      "art-13",
+      "Artículo 13. Cuantía de la prestación económica por ces"
     ]
   ],
   "sospechoso": [
@@ -84097,6 +84433,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title4",
       "art-32",
       "Artículo 32. Funciones de la Tesorería."
+    ],
+    [
+      "BOE-A-2011-14557",
+      "title3",
+      "art-10",
+      "Artículo 10. Pleno y Comisión Permanente."
     ]
   ],
   "sobreviniesen": [
@@ -84432,6 +84774,30 @@ window.BOE_SEARCH_SHARDS["so"] = {
     ],
     [
       "BOE-A-2011-19208",
+      "title1",
+      "art-2",
+      "Artículo 2. Funciones del Consejo."
+    ],
+    [
+      "BOE-A-2011-17178",
+      "title1",
+      "art-2",
+      "Artículo 2. Funciones del Consejo."
+    ],
+    [
+      "BOE-A-2011-17175",
+      "title1",
+      "art-2",
+      "Artículo 2. Funciones del Consejo."
+    ],
+    [
+      "BOE-A-2011-17176",
+      "title1",
+      "art-2",
+      "Artículo 2. Funciones del Consejo."
+    ],
+    [
+      "BOE-A-2011-17177",
       "title1",
       "art-2",
       "Artículo 2. Funciones del Consejo."

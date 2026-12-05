@@ -2639,6 +2639,12 @@ window.BOE_SEARCH_SHARDS["oi"] = {
       "title2",
       "art-3",
       "Artículo 3. Modificación de la Ley 32/2003, de 3 de nov"
+    ],
+    [
+      "BOE-A-2011-15938",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
+      "Artículo único. Modificación de la Ley 22/2003, de 9 de"
     ]
   ],
   "oidas": [
@@ -3523,6 +3529,12 @@ window.BOE_SEARCH_SHARDS["oi"] = {
       "title8",
       "art-120",
       "Artículo 120. Bases y tipos de cotización a la Segurida"
+    ],
+    [
+      "BOE-A-2011-15625",
+      "title3",
+      "art-12",
+      "Artículo 12. Medidas de fomento y ayudas públicas."
     ]
   ],
   "oicvm": [
@@ -4261,6 +4273,12 @@ window.BOE_SEARCH_SHARDS["oi"] = {
       "title3",
       "art-7",
       "Artículo 7. Modificación de la Ley 1/2000, de 7 de ener"
+    ],
+    [
+      "BOE-A-2011-15937",
+      "title1",
+      "articulo-tercero-modificacion-de-la-ley-29-1998-de-13-de-jul",
+      "Artículo tercero. Modificación de la Ley 29/1998, de 13"
     ]
   ],
   "oiran": [
@@ -4695,6 +4713,14 @@ window.BOE_SEARCH_SHARDS["oi"] = {
       "title9",
       "art-3-5",
       "Artículo 3. Generalidades."
+    ]
+  ],
+  "oiea": [
+    [
+      "BOE-A-2011-15723",
+      "title6",
+      "art-40",
+      "Artículo 40. Base de datos de tráfico ilícito de materi"
     ]
   ]
 };

@@ -6283,6 +6283,12 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title4",
       "art-23",
       "Artículo 23. Modificación de la Ley 37/1992, de 28 de d"
+    ],
+    [
+      "BOE-A-2011-13317",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "niquel": [

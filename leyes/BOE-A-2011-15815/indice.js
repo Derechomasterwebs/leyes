@@ -1,0 +1,101 @@
+// Índice de artículos de BOE-A-2011-15815 agrupados por Título.
+window.BOE_INDICES = window.BOE_INDICES || {};
+window.BOE_INDICES["BOE-A-2011-15815"] = {
+  "idBoe": "BOE-A-2011-15815",
+  "titulo": "Real Decreto 1362/2011, de 7 de octubre, por el que se establece un Plan Nacional de Desmantelamiento mediante la paralización definitiva de las actividades de buques pesqueros españoles incluidos en censos de caladeros internacionales y países terceros.",
+  "rango": "Real Decreto",
+  "ambito": "Estatal",
+  "fechaDisposicion": "20111007",
+  "fechaPublicacion": "20111008",
+  "fechaVigencia": "20111009",
+  "fechaActualizacionBoe": "20251219T130707Z",
+  "estatusDerogacion": "",
+  "fechaDerogacion": "",
+  "estatusAnulacion": "",
+  "fechaAnulacion": "",
+  "vigenciaAgotada": "N",
+  "urlEli": "https://www.boe.es/eli/es/rd/2011/10/07/1362",
+  "actualizadoLocal": "2026-12-05",
+  "proximaVigenciaBoe": "",
+  "totalBloques": 1,
+  "articulos": [
+    {
+      "id": "art-1",
+      "titulo": "Artículo 1. Objeto.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2011-15815/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-2",
+      "titulo": "Artículo 2. Condiciones del Plan.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2011-15815/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-3",
+      "titulo": "Artículo 3. Reducción de la capacidad pesquera.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2011-15815/title1.md",
+      "historial": true,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-4",
+      "titulo": "Artículo 4. Financiación de los desguaces.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2011-15815/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-5",
+      "titulo": "Artículo 5. Plan de Paralizaciones Definitivas.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2011-15815/title1.md",
+      "historial": true,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-6",
+      "titulo": "Artículo 6. Cuantía de las ayudas.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2011-15815/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    }
+  ]
+};

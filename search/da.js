@@ -4505,6 +4505,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title2",
       "art-14",
       "Artículo 14. Presunciones."
+    ],
+    [
+      "BOE-A-2011-15625",
+      "title1",
+      "art-3",
+      "Artículo 3. Requisitos de las personas titulares."
     ]
   ],
   "datos": [
@@ -6613,6 +6619,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title2",
       "art-6",
       "Artículo 6. Determinación concreta de las categorías de"
+    ],
+    [
+      "BOE-A-2011-17170",
+      "title1",
+      "art-10",
+      "Artículo 10. Beneficios fiscales para la isla de El Hie"
     ]
   ],
   "dato": [
@@ -10739,6 +10751,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title5",
       "art-12",
       "Artículo 12. Condiciones y requisitos del patrocinio pa"
+    ],
+    [
+      "BOE-A-2011-14809",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-19-1991-de-6-de-junio-",
+      "Artículo único. Modificación de la Ley 19/1991, de 6 de"
     ]
   ],
   "dada": [
@@ -15361,6 +15379,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title5",
       "art-22",
       "Artículo 22. Siniestro y su notificación."
+    ],
+    [
+      "BOE-A-2011-17170",
+      "title1",
+      "art-2",
+      "Artículo 2. Ayudas al comercio de Lorca."
     ]
   ],
   "danado": [
@@ -17093,6 +17117,20 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title2",
       "art-6",
       "Artículo 6. Símbolos."
+    ]
+  ],
+  "datosabiertos": [
+    [
+      "BOE-A-2011-17560",
+      "title2",
+      "art-4",
+      "Artículo 4. Información sobre los documentos susceptibl"
+    ],
+    [
+      "BOE-A-2011-17560",
+      "title3",
+      "art-7",
+      "Artículo 7. Condiciones generales de puesta a disposici"
     ]
   ]
 };

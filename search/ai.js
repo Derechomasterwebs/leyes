@@ -2549,6 +2549,12 @@ window.BOE_SEARCH_SHARDS["ai"] = {
       "title7",
       "art-27",
       "Artículo 27. Régimen sancionador."
+    ],
+    [
+      "BOE-A-2011-16173",
+      "title1",
+      "art-5",
+      "Artículo 5. Entidades adheridas."
     ]
   ],
   "aisladamente": [
@@ -4865,6 +4871,12 @@ window.BOE_SEARCH_SHARDS["ai"] = {
       "title7",
       "art-15",
       "Artículo 15. Emisión de comunicación comercial que inte"
+    ],
+    [
+      "BOE-A-2011-14021",
+      "title1",
+      "art-3",
+      "Artículo 3. Modificación del Real Decreto 823/2008, de "
     ]
   ],
   "aires": [
@@ -5235,6 +5247,12 @@ window.BOE_SEARCH_SHARDS["ai"] = {
       "title3",
       "art-5",
       "Artículo 5. Objeto y funciones de Enaire, E.P.E."
+    ],
+    [
+      "BOE-A-2011-15357",
+      "title2",
+      "art-6",
+      "Artículo 6. Información aeronáutica."
     ]
   ],
   "aida": [
@@ -5659,6 +5677,12 @@ window.BOE_SEARCH_SHARDS["ai"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2011-15357",
+      "title2",
+      "art-6",
+      "Artículo 6. Información aeronáutica."
     ]
   ],
   "aiv": [

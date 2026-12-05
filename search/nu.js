@@ -7641,6 +7641,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title5",
       "art-23",
       "Artículo 23. De las modalidades procesales"
+    ],
+    [
+      "BOE-A-2011-15567",
+      "title1",
+      "art-5",
+      "Artículo 5. Beneficiarios de los contratos."
     ]
   ],
   "nula": [
@@ -15001,6 +15007,18 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title3",
       "art-11",
       "Artículo 11. Requisitos y formato de la receta oficial "
+    ],
+    [
+      "BOE-A-2011-15723",
+      "title2",
+      "art-20",
+      "Artículo 20. Presentación de la solicitud."
+    ],
+    [
+      "BOE-A-2011-15723",
+      "title2",
+      "art-21",
+      "Artículo 21. Tramitación de la solicitud."
     ]
   ],
   "numericas": [
@@ -17441,6 +17459,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title5",
       "art-9",
       "Artículo 9. Modificación de la Ley 16/2003, de 28 de ma"
+    ],
+    [
+      "BOE-A-2011-16173",
+      "title1",
+      "art-6",
+      "Artículo 6. Patrimonio."
     ]
   ],
   "nuda": [
@@ -19029,6 +19053,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title1",
       "art-1",
       "Artículo 1. Modificación de la Ley 58/2003, de 17 de di"
+    ],
+    [
+      "BOE-A-2011-15938",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
+      "Artículo único. Modificación de la Ley 22/2003, de 9 de"
     ]
   ],
   "nutria": [
@@ -19101,6 +19131,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title3",
       "art-25",
       "Artículo 25."
+    ],
+    [
+      "BOE-A-2011-16173",
+      "title1",
+      "art-6",
+      "Artículo 6. Patrimonio."
     ]
   ],
   "numerario": [
@@ -20659,6 +20695,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2011-14223",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito de aplicación."
     ]
   ],
   "nuliparas": [

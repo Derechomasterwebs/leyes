@@ -21,6 +21,24 @@ window.BOE_SEARCH_SHARDS["wg"] = {
       "title1",
       "art-1",
       "Artículo 1. Establecimiento de una zona económica exclu"
+    ],
+    [
+      "BOE-A-2011-14118",
+      "title2",
+      "art-7",
+      "Artículo 7. Incidencia en el espacio aéreo, tránsito y "
+    ],
+    [
+      "BOE-A-2011-14118",
+      "title3",
+      "art-9",
+      "Artículo 9. Establecimiento de aeródromos de uso públic"
+    ],
+    [
+      "BOE-A-2011-14118",
+      "title4",
+      "art-12",
+      "Artículo 12. Establecimiento y modificaciones de los ae"
     ]
   ]
 };

@@ -8985,6 +8985,36 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title3",
       "art-5",
       "Artículo 5. Comisiones y gastos."
+    ],
+    [
+      "BOE-A-2011-15723",
+      "title1",
+      "art-6",
+      "Artículo 6. Autoridades competentes y competencias."
+    ],
+    [
+      "BOE-A-2011-15723",
+      "title1",
+      "art-9",
+      "Artículo 9. Responsabilidad en materia de protección fí"
+    ],
+    [
+      "BOE-A-2011-15723",
+      "title3",
+      "art-26",
+      "Artículo 26. Protección física de los transportes."
+    ],
+    [
+      "BOE-A-2011-15723",
+      "title4",
+      "art-27",
+      "Artículo 27. Creación del Registro."
+    ],
+    [
+      "BOE-A-2011-15723",
+      "title7",
+      "art-41",
+      "Artículo 41. Personal de inspección."
     ]
   ],
   "llamamiento": [
@@ -9569,6 +9599,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title5",
       "art-51",
       "Artículo 51. Compromiso de mantenimiento del empleo."
+    ],
+    [
+      "BOE-A-2011-14190",
+      "title1",
+      "art-7",
+      "Artículo 7. Obligaciones de los usuarios."
     ]
   ],
   "llegue": [
@@ -10333,6 +10369,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title2",
       "art-3",
       "Artículo 3. Modificación de la Ley 32/2003, de 3 de nov"
+    ],
+    [
+      "BOE-A-2011-13317",
+      "title1",
+      "art-6",
+      "Artículo 6. Nivel de Grado."
     ]
   ],
   "llevadas": [
@@ -15905,6 +15947,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title2",
       "art-3",
       "Artículo 3. Modificación de la Ley 32/2003, de 3 de nov"
+    ],
+    [
+      "BOE-A-2011-15937",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-de-enjuiciamiento-cr",
+      "Artículo primero. Modificación de la Ley de Enjuiciamie"
     ]
   ],
   "llamamientos": [
@@ -16641,6 +16689,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title1",
       "articulo-unico-modificacion-del-reglamento-de-los-impuestos-",
       "Artículo único. Modificación del Reglamento de los Impu"
+    ],
+    [
+      "BOE-A-2011-16175",
+      "title1",
+      "art-4",
+      "Artículo 4. Vigilancia del mercado."
     ]
   ],
   "llamados": [
@@ -18645,6 +18699,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title4",
       "art-70",
       "Artículo 70."
+    ],
+    [
+      "BOE-A-2011-17837",
+      "title1",
+      "art-10",
+      "Artículo 10. Medidas complementarias."
     ]
   ],
   "llegare": [
@@ -19439,6 +19499,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title2",
       "articulo-segundo-modificacion-de-la-ley-10-2010-de-28-de-abr",
       "Artículo segundo. Modificación de la Ley 10/2010, de 28"
+    ],
+    [
+      "BOE-A-2011-17173",
+      "title2",
+      "art-11",
+      "Artículo 11. Solicitud y nacimiento del derecho a la pr"
     ]
   ],
   "llama": [
@@ -20239,6 +20305,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-16-1987-de-30-de-jul",
       "Artículo primero. Modificación de la Ley 16/1987, de 30"
+    ],
+    [
+      "BOE-A-2011-14118",
+      "title3",
+      "art-10",
+      "Artículo 10. Apertura al tráfico de los aeródromos de u"
     ]
   ],
   "lleida": [

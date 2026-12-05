@@ -2111,6 +2111,18 @@ window.BOE_SEARCH_SHARDS["om"] = {
       "title1",
       "art-4",
       "Artículo 4. Forma y condiciones de pago en concepto de "
+    ],
+    [
+      "BOE-A-2011-17837",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2011-17837",
+      "title1",
+      "art-6",
+      "Artículo 6. Certificados de cobertura."
     ]
   ],
   "omitidos": [

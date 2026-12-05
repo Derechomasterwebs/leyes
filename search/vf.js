@@ -49,6 +49,24 @@ window.BOE_SEARCH_SHARDS["vf"] = {
       "title2",
       "art-10",
       "Artículo 10. Limitaciones de uso y operación."
+    ],
+    [
+      "BOE-A-2011-14118",
+      "title1",
+      "art-5",
+      "Artículo 5. Modificaciones estructurales o funcionales."
+    ],
+    [
+      "BOE-A-2011-14118",
+      "title2",
+      "art-7",
+      "Artículo 7. Incidencia en el espacio aéreo, tránsito y "
+    ],
+    [
+      "BOE-A-2011-14118",
+      "title3",
+      "art-9",
+      "Artículo 9. Establecimiento de aeródromos de uso públic"
     ]
   ]
 };

@@ -57,6 +57,18 @@ window.BOE_SEARCH_SHARDS["tm"] = {
       "title1",
       "art-9",
       "Artículo segundo. Modificación de la Orden TMA/378/2020"
+    ],
+    [
+      "BOE-A-2011-14118",
+      "title3",
+      "art-9",
+      "Artículo 9. Establecimiento de aeródromos de uso públic"
+    ],
+    [
+      "BOE-A-2011-14118",
+      "title3",
+      "art-10",
+      "Artículo 10. Apertura al tráfico de los aeródromos de u"
     ]
   ],
   "tmn": [

@@ -4131,6 +4131,18 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title4",
       "art-18",
       "Artículo 18. Extinción del contrato de trabajo."
+    ],
+    [
+      "BOE-A-2011-15938",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
+      "Artículo único. Modificación de la Ley 22/2003, de 9 de"
+    ],
+    [
+      "BOE-A-2011-15620",
+      "title1",
+      "art-3",
+      "Artículo 3. Unificación de Colegios y Consejos Autonómi"
     ]
   ],
   "ostentada": [
@@ -6191,6 +6203,12 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title4",
       "art-36",
       "Artículo 36. Segregación."
+    ],
+    [
+      "BOE-A-2011-18321",
+      "title5",
+      "art-17",
+      "Artículo 17. Sujetos obligados al pago."
     ]
   ],
   "ostentaria": [

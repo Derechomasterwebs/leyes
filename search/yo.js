@@ -73,6 +73,12 @@ window.BOE_SEARCH_SHARDS["yo"] = {
       "title7",
       "art-356",
       "Artículo 356. Libertad de pactos."
+    ],
+    [
+      "BOE-A-2011-15723",
+      "title1",
+      "art-6",
+      "Artículo 6. Autoridades competentes y competencias."
     ]
   ],
   "yodada": [

@@ -817,6 +817,12 @@ window.BOE_SEARCH_SHARDS["io"] = {
       "title5",
       "art-18",
       "Artículo 18. Evaluación y clasificación de zonas."
+    ],
+    [
+      "BOE-A-2011-15723",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "iones": [
