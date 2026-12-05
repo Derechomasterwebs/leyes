@@ -1319,6 +1319,7 @@
     const cat = await ensureCatalogo();
     const normas = cat.normas || {};
     const citas = (remNorma.articulos && remNorma.articulos[artSlug]) || [];
+    const salientes = remNorma.citasSalientes || [];
     const citadaPor = remNorma.citadaPor || [];
 
     drawer.hidden = false;
@@ -1341,8 +1342,21 @@
         `;
       }).join("") : `<p style="font-size:0.84rem;color:var(--text-muted);">Sin remisiones directas detectadas.</p>`}
 
+      ${salientes.length ? `
+        <div class="sidebar-section-title" style="margin-top:20px;">Normas modificadas o citadas por esta ley (${salientes.length})</div>
+        ${salientes.slice(0, 20).map((ref) => {
+          const refMeta = normas[ref.idBoe];
+          return `
+            <a href="/l/${ref.idBoe}/title1" class="toc-link" data-link>
+              <span class="tag">${escapeHtml(ref.relacion)}</span> ${escapeHtml(ref.idBoe)}<br>
+              <span style="font-size:0.76rem;color:var(--text-muted);">${escapeHtml(refMeta ? refMeta.titulo : "")}</span>
+            </a>
+          `;
+        }).join("")}
+      ` : ""}
+
       <div class="sidebar-section-title" style="margin-top:20px;">Normas que modifican o citan esta ley (${citadaPor.length})</div>
-      ${citadaPor.slice(0, 20).map((ref) => {
+      ${citadaPor.length ? citadaPor.slice(0, 20).map((ref) => {
         const refMeta = normas[ref.idBoe];
         return `
           <a href="/l/${ref.idBoe}/title1" class="toc-link" data-link>
@@ -1350,7 +1364,7 @@
             <span style="font-size:0.76rem;color:var(--text-muted);">${escapeHtml(refMeta ? refMeta.titulo : "")}</span>
           </a>
         `;
-      }).join("")}
+      }).join("") : `<p style="font-size:0.84rem;color:var(--text-muted);">Sin referencias posteriores registradas aún.</p>`}
     `;
 
     document.getElementById("btn-close-drawer").onclick = () => { drawer.hidden = true; };
@@ -1560,6 +1574,7 @@
         seenInTerm.add(key);
         const entry = scored.get(key) || { ref, score: 0 };
         entry.score += termIdx === 0 ? 2 : 1;
+        entry.score += ((metaNorma.relevancia || 2) - 2) * 0.35;
         if ((metaNorma.ambito || "").toLowerCase().includes("estatal")) {
           entry.score += 0.5;
         }
@@ -1665,24 +1680,48 @@
     const normasMap = cat.normas || {};
     const normas = Object.values(normasMap);
     const qLower = q.toLowerCase();
+    const qNorm = normalizeSearchToken(q);
 
     const { refs: articleRefs, effectiveTerms, corrections } = await queryShardIndex(q, normasMap);
     if (token !== STATE.renderToken) return;
 
     const terminosNorma = [qLower, ...effectiveTerms];
     const lawMatches = normas
-      .filter((n) => {
-        if (!cumpleFiltroAmbito(n) || !cumpleFiltroFechaNorma(n)) return false;
+      .map((n) => {
+        if (!cumpleFiltroAmbito(n) || !cumpleFiltroFechaNorma(n)) return null;
         const tit = (n.titulo || "").toLowerCase();
         const id = (n.idBoe || "").toLowerCase();
-        return terminosNorma.some((t) => t.length >= 3 && (tit.includes(t) || id.includes(t)));
+        const aliases = Array.isArray(n.alias) ? n.alias : [];
+
+        let score = 0;
+
+        if (aliases.some((a) => a === qLower || normalizeSearchToken(a) === qNorm)) {
+          score += 120;
+        } else if (qNorm.length >= 2 && aliases.some((a) => a.startsWith(qLower) || normalizeSearchToken(a).startsWith(qNorm))) {
+          score += 55;
+        }
+
+        if (id === qLower) score += 100;
+        else if (qLower.length >= 3 && id.includes(qLower)) score += 60;
+
+        if (qLower.length >= 3 && tit.includes(qLower)) {
+          score += 30;
+        } else if (terminosNorma.some((t) => t.length >= 3 && tit.includes(t))) {
+          score += 18;
+        }
+
+        if (score === 0) return null;
+
+        score += (n.relevancia || 2) * 12;
+        if ((n.ambito || "").toLowerCase().includes("estatal")) score += 6;
+        if (!STATE.caseDate && esNormaBaja(n)) score -= 18;
+
+        return { norma: n, score };
       })
-      .sort((a, b) => {
-        const aEst = (a.ambito || "").toLowerCase().includes("estatal") ? 0 : 1;
-        const bEst = (b.ambito || "").toLowerCase().includes("estatal") ? 0 : 1;
-        return aEst - bEst;
-      })
-      .slice(0, 12);
+      .filter(Boolean)
+      .sort((a, b) => b.score - a.score)
+      .slice(0, 12)
+      .map((x) => x.norma);
 
     if (lawMatches.length || articleRefs.length) {
       saveSearchHistory(q);
