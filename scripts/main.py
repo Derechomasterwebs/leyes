@@ -24,7 +24,12 @@ def lanzar_script(nombre_script: str, *args: str) -> int:
 
 
 def main() -> int:
-    # 1. Sincronizar catálogo BOE y descargar/actualizar hasta 50 normas
+    # 0. Radar ligero de metadatos: actualiza cola priorizada y filtra lista negra
+    rc = lanzar_script("00_radar_catalogo.py")
+    if rc != 0:
+        return rc
+
+    # 1. Descargar/actualizar hasta 50 normas desde la cola priorizada
     rc = lanzar_script("01_sync_lote.py", "--limite", "50")
     if rc != 0:
         return rc
@@ -41,10 +46,10 @@ def main() -> int:
     # 5. Garbage collector: purgar normas que hayan superado los 5 años derogadas/anuladas
     lanzar_script("04_garbage_collector.py")
 
-    # 6. Actualizar grafo de remisiones y concordancias entre artículos/leyes
+    # 6. Actualizar grafo bidireccional de remisiones y concordancias entre artículos/leyes
     lanzar_script("05_remisiones.py")
 
-    # 7. Actualizar robots.txt, sitemap.xml, prerender SEO y shards de búsqueda
+    # 7. Actualizar relevancia/alias, API estática, robots.txt, sitemap.xml, prerender SEO y shards
     lanzar_script("06_seo_y_buscador.py")
 
     print("\nPipeline finalizado correctamente.")
