@@ -1157,6 +1157,30 @@ window.BOE_SEARCH_SHARDS["is"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2025-13409",
+      "title3",
+      "art-34",
+      "Artículo 34. Laboratorios oficiales."
+    ],
+    [
+      "BOE-A-2008-4209",
+      "title1",
+      "art-3",
+      "Artículo 3. Paneles de catadores autorizados para la re"
+    ],
+    [
+      "BOE-A-2008-4209",
+      "title1",
+      "art-7",
+      "Artículo 7. Ensayos de aptitud."
+    ],
+    [
+      "BOE-A-2008-4209",
+      "title1",
+      "art-8",
+      "Articulo 8. Resultados de los ensayos de aptitud."
     ]
   ],
   "isla": [
@@ -1537,6 +1561,138 @@ window.BOE_SEARCH_SHARDS["is"] = {
       "title1",
       "art-9",
       "Artículo 9. Traslado de animales entre explotaciones de"
+    ],
+    [
+      "BOE-A-2021-16231",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2021-16231",
+      "title1",
+      "art-2",
+      "Artículo 2. Cooperación entre Administraciones Públicas"
+    ],
+    [
+      "BOE-A-2021-16231",
+      "title1",
+      "art-3",
+      "Artículo 3. Régimen jurídico de las ayudas y subvencion"
+    ],
+    [
+      "BOE-A-2021-16231",
+      "title3",
+      "art-9",
+      "Artículo 9. Plan Extraordinario de Empleo y Formación p"
+    ],
+    [
+      "BOE-A-2021-16231",
+      "title3",
+      "art-10",
+      "Artículo 10. Aplazamiento y moratoria en el ingreso de "
+    ],
+    [
+      "BOE-A-2021-16231",
+      "title4",
+      "art-12",
+      "Artículo 12. Ejercicio del derecho de desistimiento u o"
+    ],
+    [
+      "BOE-A-2021-16231",
+      "title4",
+      "art-13",
+      "Artículo 13. Obligaciones derivadas de contratos afecta"
+    ],
+    [
+      "BOE-A-2021-16231",
+      "title4",
+      "art-14",
+      "Artículo 14. Forma y plazos para el ejercicio de derech"
+    ],
+    [
+      "BOE-A-2021-16231",
+      "title4",
+      "art-15",
+      "Artículo 15. Objeto."
+    ],
+    [
+      "BOE-A-2021-16231",
+      "title4",
+      "art-16",
+      "Artículo 16. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2021-16231",
+      "title5",
+      "art-27",
+      "Artículo 27. Aplazamiento de deudas tributarias."
+    ],
+    [
+      "BOE-A-2021-16231",
+      "title5",
+      "art-28",
+      "Artículo 28. Deducciones fiscales para la recuperación "
+    ],
+    [
+      "BOE-A-2021-16231",
+      "title5",
+      "art-29",
+      "Artículo 29. Medidas en materia catastral."
+    ],
+    [
+      "BOE-A-2021-16231",
+      "title5",
+      "art-30",
+      "Artículo 30. Bonificación extraordinaria en incentivos "
+    ],
+    [
+      "BOE-A-2021-16231",
+      "title6",
+      "art-31",
+      "Artículo 31. Contrato de navegación Canarias-península."
+    ],
+    [
+      "BOE-A-2021-16231",
+      "title6",
+      "art-32",
+      "Artículo 32. Flexibilización de los contratos de sumini"
+    ],
+    [
+      "BOE-A-2021-16231",
+      "title6",
+      "art-33",
+      "Artículo 33. Aplazamiento de facturas correspondientes "
+    ],
+    [
+      "BOE-A-2021-16231",
+      "title6",
+      "art-34",
+      "Artículo 34. Resolución y suspensión temporal de los co"
+    ],
+    [
+      "BOE-A-2021-16231",
+      "title9",
+      "art-49",
+      "Artículo 49. Medidas organizativas en materia notarial "
+    ],
+    [
+      "BOE-A-2021-16231",
+      "title9",
+      "art-50",
+      "Artículo 50. Subvención para financiar prestaciones bás"
+    ],
+    [
+      "BOE-A-2021-16231",
+      "title9",
+      "art-52",
+      "Artículo 52. Medidas de actuación y fomento en el ámbit"
+    ],
+    [
+      "BOE-A-2018-15139",
+      "title1",
+      "articulo-uno-modificacion-de-la-ley-19-1994-de-6-de-julio-de",
+      "Artículo uno. Modificación de la Ley 19/1994, de 6 de j"
     ]
   ],
   "islenos": [
@@ -2065,6 +2221,12 @@ window.BOE_SEARCH_SHARDS["is"] = {
       "title10",
       "art-106",
       "Artículo 106. Gestión de información sobre prestación f"
+    ],
+    [
+      "BOE-A-1992-28826",
+      "title9",
+      "art-99",
+      "Artículo 99. Cotización a las Mutualidades Generales de"
     ]
   ],
   "isciii": [
@@ -2209,6 +2371,18 @@ window.BOE_SEARCH_SHARDS["is"] = {
       "title4",
       "art-19",
       "Artículo 19. Refugios, isletas o dispositivos de guía."
+    ],
+    [
+      "BOE-A-2025-20206",
+      "title9",
+      "art-115",
+      "Artículo 115. Travesías."
+    ],
+    [
+      "BOE-A-2025-20206",
+      "title10",
+      "art-124",
+      "Artículo 124. Tipos de expedientes de autorización de o"
     ]
   ],
   "isfg": [
@@ -2395,6 +2569,30 @@ window.BOE_SEARCH_SHARDS["is"] = {
       "title2",
       "art-2",
       "Artículo 2. Definiciones."
+    ]
+  ],
+  "isag": [
+    [
+      "BOE-A-2019-2859",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ]
+  ],
+  "isoglucosa": [
+    [
+      "BOE-A-1995-18266",
+      "title2",
+      "art-89",
+      "Artículo 89. Deber de colaboración."
+    ]
+  ],
+  "isomerizacion": [
+    [
+      "BOE-A-1995-18266",
+      "title2",
+      "art-116",
+      "Artículo 116. Porcentajes de pérdidas admisibles en los"
     ]
   ]
 };

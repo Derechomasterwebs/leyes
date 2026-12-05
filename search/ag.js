@@ -2979,6 +2979,30 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title11",
       "art-112",
       "Artículo 112. Infracciones en materia de productos sani"
+    ],
+    [
+      "BOE-A-1995-18266",
+      "title2",
+      "art-7",
+      "Artículo 7. Devoluciones por exportación."
+    ],
+    [
+      "BOE-A-2011-12961",
+      "title4",
+      "art-34",
+      "Artículo 34. Composición."
+    ],
+    [
+      "BOE-A-2026-16661",
+      "title3",
+      "art-10",
+      "Artículo 10. Contenido y formato detallado de los plane"
+    ],
+    [
+      "BOE-A-2026-16661",
+      "title4",
+      "art-16",
+      "Artículo 16. Contenido y formato detallado de los plane"
     ]
   ],
   "agente": [
@@ -8511,6 +8535,24 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title8",
       "art-20-2",
       "Artículo 20. Obligaciones de los participantes."
+    ],
+    [
+      "BOE-A-1995-18266",
+      "title2",
+      "art-51",
+      "Artículo 51. Recuentos de existencias."
+    ],
+    [
+      "BOE-A-2015-13057",
+      "title3",
+      "art-99",
+      "Artículo 99. Cesión de cartera entre entidades asegurad"
+    ],
+    [
+      "BOE-A-2023-25758",
+      "title11",
+      "art-110",
+      "Artículo 110. Estructuración de puestos."
     ]
   ],
   "agroalimentaria": [
@@ -8825,6 +8867,54 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title2",
       "art-10",
       "Artículo 10. Laboratorio Nacional de Referencia de Insp"
+    ],
+    [
+      "BOE-A-2025-13409",
+      "title2",
+      "art-19",
+      "Artículo 19. Laboratorios Nacionales de Referencia."
+    ],
+    [
+      "BOE-A-2025-13409",
+      "title5",
+      "art-40",
+      "Artículo 40. Comisión Nacional de Coordinación del Plan"
+    ],
+    [
+      "BOE-A-2025-13409",
+      "title5",
+      "art-41",
+      "Artículo 41. Comisión Nacional de Coordinación del Cont"
+    ],
+    [
+      "BOE-A-2006-9740",
+      "title3",
+      "art-9",
+      "Artículo 9. Laboratorios Nacionales de Referencia y Lab"
+    ],
+    [
+      "BOE-A-1991-18407",
+      "title1",
+      "art-10",
+      "Art. 10. Responsabilidades y régimen sancionador."
+    ],
+    [
+      "BOE-A-1995-18266",
+      "title2",
+      "art-106",
+      "Artículo 106. Aplicación del tipo reducido del epígrafe"
+    ],
+    [
+      "BOE-A-2021-15773",
+      "title1",
+      "art-6",
+      "Artículo 6. Instrucción."
+    ],
+    [
+      "BOE-A-2021-15773",
+      "title1",
+      "art-14",
+      "Artículo 14. Seguimiento de las ayudas."
     ]
   ],
   "agropecuaria": [
@@ -9177,6 +9267,30 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title2",
       "art-4",
       "Artículo 4. Fijación de los precios de referencia."
+    ],
+    [
+      "BOE-A-2003-21340",
+      "title3",
+      "art-32",
+      "Artículo 32. Registros."
+    ],
+    [
+      "BOE-A-2024-3791",
+      "title1",
+      "art-4",
+      "Artículo 4. Dirección General de Estrategia e Innovació"
+    ],
+    [
+      "BOE-A-2015-13057",
+      "title4",
+      "art-158",
+      "Artículo 158. Transparencia de la actuación supervisora"
+    ],
+    [
+      "BOE-A-2015-13057",
+      "title5",
+      "art-186",
+      "Artículo 186. Método de deducción y agregación."
     ]
   ],
   "agroalimentario": [
@@ -9691,6 +9805,36 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "art-3",
       "Artículo 3. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2021-16231",
+      "title7",
+      "art-38",
+      "Artículo 38. Ayudas directas para la compensación de lo"
+    ],
+    [
+      "BOE-A-1992-28826",
+      "title6",
+      "art-74",
+      "Artículo 74. Impuestos sobre Bienes Inmuebles."
+    ],
+    [
+      "BOE-A-1992-28826",
+      "title7",
+      "art-80",
+      "Artículo 80. Participación de los municipios en los tri"
+    ],
+    [
+      "BOE-A-1992-28826",
+      "title9",
+      "art-98",
+      "Artículo 98. Bases y tipos de cotización a la Seguridad"
+    ],
+    [
+      "BOE-A-2018-15139",
+      "title1",
+      "articulo-uno-modificacion-de-la-ley-19-1994-de-6-de-julio-de",
+      "Artículo uno. Modificación de la Ley 19/1994, de 6 de j"
     ]
   ],
   "agrarias": [
@@ -10733,6 +10877,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title18",
       "art-25-4",
       "Artículo 25. Normas singulares sobre autorizaciones de "
+    ],
+    [
+      "BOE-A-2021-16231",
+      "title7",
+      "art-41",
+      "Artículo 41. Promoción del empleo de suelo de carácter "
     ]
   ],
   "agricola": [
@@ -11837,6 +11987,24 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title4",
       "art-26",
       "Artículo 26. Deber de información sobre el control ofic"
+    ],
+    [
+      "BOE-A-2023-25758",
+      "title12",
+      "art-112",
+      "Artículo 112. Principios rectores de acceso al empleo p"
+    ],
+    [
+      "BOE-A-2023-25758",
+      "title12",
+      "art-114",
+      "Artículo 114. Sistemas y procesos de selección."
+    ],
+    [
+      "BOE-A-2023-25758",
+      "title12",
+      "art-115",
+      "Artículo 115. Órganos de selección."
     ]
   ],
   "agrupen": [
@@ -12061,6 +12229,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "art-5",
       "Artículo 5. Prioridades y periodicidad."
+    ],
+    [
+      "BOE-A-1995-18266",
+      "title2",
+      "art-26",
+      "Artículo 26. Marcas fiscales."
     ]
   ],
   "agoten": [
@@ -13153,6 +13327,18 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title14",
       "art-130",
       "Artículo 130. Recursos y Régimen Jurisdiccional."
+    ],
+    [
+      "BOE-A-2024-22928",
+      "title4",
+      "art-24",
+      "Artículo 24. Medidas para los trabajadores por cuenta p"
+    ],
+    [
+      "BOE-A-2015-13057",
+      "title2",
+      "art-42",
+      "Artículo 42. Procedimiento de autorización de sucursale"
     ]
   ],
   "agrupacion": [
@@ -14297,6 +14483,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "art-7",
       "Artículo 7. Obligaciones específicas en relación con lo"
+    ],
+    [
+      "BOE-A-2023-25766",
+      "title3",
+      "art-11",
+      "Artículo 11. Plazos para iniciar y resolver el procedim"
     ]
   ],
   "agota": [
@@ -14521,6 +14713,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title2",
       "art-5",
       "Artículo 5. Régimen de concesión, financiación y cuantí"
+    ],
+    [
+      "BOE-A-2021-15773",
+      "title1",
+      "art-7",
+      "Artículo 7. Resolución."
     ]
   ],
   "agrupadas": [
@@ -14667,6 +14865,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title10",
       "art-98",
       "Artículo 98. Sistema de precios de referencia."
+    ],
+    [
+      "BOE-A-2026-16661",
+      "title3",
+      "art-9",
+      "Artículo 9. Control de ejecución de los planes de inver"
     ]
   ],
   "agregada": [
@@ -15125,6 +15329,18 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title7",
       "art-43",
       "Artículo 43. Expedición de garantías de origen para pro"
+    ],
+    [
+      "BOE-A-2015-3444",
+      "title4",
+      "art-22",
+      "Artículo 22. Información proporcionada por la Oficina d"
+    ],
+    [
+      "BOE-A-2015-13057",
+      "title2",
+      "art-26",
+      "Artículo 26. Deber de información estadística relativa "
     ]
   ],
   "agrupando": [
@@ -15399,6 +15615,24 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title4",
       "art-26",
       "Artículo 26. Emisión de créditos de electricidad renova"
+    ],
+    [
+      "BOE-A-2018-15139",
+      "title1",
+      "articulo-tres-modificacion-del-real-decreto-ley-15-2014-de-1",
+      "Artículo tres. Modificación del Real Decreto-ley 15/201"
+    ],
+    [
+      "BOE-A-2015-13057",
+      "title3",
+      "art-76",
+      "Artículo 76. Peculiaridades del cálculo del capital de "
+    ],
+    [
+      "BOE-A-2015-13057",
+      "title5",
+      "art-186",
+      "Artículo 186. Método de deducción y agregación."
     ]
   ],
   "agravamiento": [
@@ -15461,6 +15695,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title3",
       "art-13",
       "Artículo 13. Línea de ayudas ICO-MAPA-SAECA BORRASCAS d"
+    ],
+    [
+      "BOE-A-2011-13384",
+      "title5",
+      "art-96",
+      "Artículo 96. Declaración y revisión de la gran invalide"
     ]
   ],
   "agrupados": [
@@ -15685,6 +15925,114 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title3",
       "art-17",
       "Artículo 17. Dispositivos facultativos de alumbrado y s"
+    ],
+    [
+      "BOE-A-2012-7706",
+      "title4",
+      "art-13",
+      "Artículo 13. Estructura de los ciclos inicial y final d"
+    ],
+    [
+      "BOE-A-2020-344",
+      "title4",
+      "art-25",
+      "Artículo 25. Estructura de los ciclos inicial de grado "
+    ],
+    [
+      "BOE-A-2007-19880",
+      "title4",
+      "art-27",
+      "Artículo 27. Cuerpo General del Ejército de Tierra."
+    ],
+    [
+      "BOE-A-2007-19880",
+      "title4",
+      "art-28",
+      "Artículo 28. Cuerpo de Intendencia del Ejército de Tier"
+    ],
+    [
+      "BOE-A-2007-19880",
+      "title4",
+      "art-29",
+      "Artículo 29. Cuerpo de Ingenieros Politécnicos del Ejér"
+    ],
+    [
+      "BOE-A-2007-19880",
+      "title4",
+      "art-30",
+      "Artículo 30. Cuerpo General de la Armada."
+    ],
+    [
+      "BOE-A-2007-19880",
+      "title4",
+      "art-31",
+      "Artículo 31. Cuerpo de Infantería de Marina."
+    ],
+    [
+      "BOE-A-2007-19880",
+      "title4",
+      "art-32",
+      "Artículo 32. Cuerpo de Intendencia de la Armada."
+    ],
+    [
+      "BOE-A-2007-19880",
+      "title4",
+      "art-33",
+      "Artículo 33. Cuerpo de Ingenieros de la Armada."
+    ],
+    [
+      "BOE-A-2007-19880",
+      "title4",
+      "art-34",
+      "Artículo 34. Cuerpo General del Ejército del Aire."
+    ],
+    [
+      "BOE-A-2007-19880",
+      "title4",
+      "art-35",
+      "Artículo 35. Cuerpo de Intendencia del Ejército del Air"
+    ],
+    [
+      "BOE-A-2007-19880",
+      "title4",
+      "art-36",
+      "Artículo 36. Cuerpo de Ingenieros del Ejército del Aire"
+    ],
+    [
+      "BOE-A-2007-19880",
+      "title4",
+      "art-37",
+      "Artículo 37. Cuerpo Jurídico Militar."
+    ],
+    [
+      "BOE-A-2007-19880",
+      "title4",
+      "art-38",
+      "Artículo 38. Cuerpo Militar de Intervención."
+    ],
+    [
+      "BOE-A-2007-19880",
+      "title4",
+      "art-39",
+      "Artículo 39. Cuerpo Militar de Sanidad."
+    ],
+    [
+      "BOE-A-2007-19880",
+      "title4",
+      "art-40",
+      "Artículo 40. Cuerpo de Músicas Militares."
+    ],
+    [
+      "BOE-A-2010-8698",
+      "title2",
+      "art-3",
+      "Artículo 3. Especialidades fundamentales."
+    ],
+    [
+      "BOE-A-2015-12739",
+      "title4",
+      "art-22",
+      "Artículo 22. Estructura del ciclo inicial de grado medi"
     ]
   ],
   "agiles": [
@@ -15735,6 +16083,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "art-10",
       "Artículo 10. Obligación de información de los destinata"
+    ],
+    [
+      "BOE-A-2026-16172",
+      "title3",
+      "art-14",
+      "Artículo 14. Dirección de prevención, estudios y estadí"
     ]
   ],
   "agregadas": [
@@ -15877,6 +16231,18 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "art-2",
       "Artículo 2. Funciones de las inspecciones generales."
+    ],
+    [
+      "BOE-A-2024-22928",
+      "title6",
+      "art-41",
+      "Artículo 41. Agilización judicial."
+    ],
+    [
+      "BOE-A-2023-25758",
+      "title4",
+      "art-36",
+      "Artículo 36. Intercambios orientados al dato."
     ]
   ],
   "agrupa": [
@@ -17233,6 +17599,102 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2024-22935",
+      "title5",
+      "art-13",
+      "Artículo 13. Competencias de la Agencia Estatal de Admi"
+    ],
+    [
+      "BOE-A-2015-13057",
+      "title3",
+      "art-69",
+      "Artículo 69. Configuración del capital de solvencia obl"
+    ],
+    [
+      "BOE-A-2015-13057",
+      "title3",
+      "art-148",
+      "Artículo 148. Cálculo del capital de solvencia obligato"
+    ],
+    [
+      "BOE-A-2015-13057",
+      "title3",
+      "art-152",
+      "Artículo 152. Módulo de riesgo de mercado del capital o"
+    ],
+    [
+      "BOE-A-2015-13057",
+      "title5",
+      "art-186",
+      "Artículo 186. Método de deducción y agregación."
+    ],
+    [
+      "BOE-A-2015-13057",
+      "title5",
+      "art-187",
+      "Artículo 187. Inclusión de la participación proporciona"
+    ],
+    [
+      "BOE-A-2015-13057",
+      "title5",
+      "art-192",
+      "Artículo 192. Equivalencia respecto de entidades asegur"
+    ],
+    [
+      "BOE-A-2015-13057",
+      "title5",
+      "art-195",
+      "Artículo 195. Entidades de crédito, empresas de servici"
+    ],
+    [
+      "BOE-A-2023-25886",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2023-25886",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2023-25886",
+      "title2",
+      "art-9",
+      "Artículo 9. Estructura."
+    ],
+    [
+      "BOE-A-2023-25886",
+      "title2",
+      "art-13",
+      "Artículo 13. Datos del servicio objeto de inscripción."
+    ],
+    [
+      "BOE-A-2023-25886",
+      "title3",
+      "art-22",
+      "Artículo 22. Práctica de la primera inscripción."
+    ],
+    [
+      "BOE-A-2023-25886",
+      "title3",
+      "art-29",
+      "Artículo 29. Causas de la pérdida de la condición de lo"
+    ],
+    [
+      "BOE-A-2023-25886",
+      "title3",
+      "art-30",
+      "Artículo 30. Procedimiento de declaración de la pérdida"
+    ],
+    [
+      "BOE-A-2023-25758",
+      "title7",
+      "art-81",
+      "Artículo 81. Del Portal de datos de la Administración d"
     ]
   ],
   "agropecuarios": [
@@ -18113,6 +18575,54 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title3",
       "art-13",
       "Artículo 13. Unidad de Formación de la Inspección."
+    ],
+    [
+      "BOE-A-2002-22649",
+      "title2",
+      "art-13",
+      "Artículo 13. Obligaciones de los particulares."
+    ],
+    [
+      "BOE-A-2021-16231",
+      "title7",
+      "art-42",
+      "Artículo 42. Actuaciones en relación con la financiació"
+    ],
+    [
+      "BOE-A-1992-28826",
+      "title7",
+      "art-80",
+      "Artículo 80. Participación de los municipios en los tri"
+    ],
+    [
+      "BOE-A-2021-15773",
+      "title1",
+      "art-2",
+      "Artículo 2. Régimen jurídico aplicable."
+    ],
+    [
+      "BOE-A-2021-15773",
+      "title1",
+      "art-4",
+      "Artículo 4. Obligaciones de los beneficiarios."
+    ],
+    [
+      "BOE-A-2021-15773",
+      "title1",
+      "art-6",
+      "Artículo 6. Instrucción."
+    ],
+    [
+      "BOE-A-2021-15773",
+      "title1",
+      "art-7",
+      "Artículo 7. Resolución."
+    ],
+    [
+      "BOE-A-2021-15773",
+      "title1",
+      "art-9",
+      "Artículo 9. Pago y verificaciones posteriores."
     ]
   ],
   "aguamarina": [
@@ -18227,6 +18737,18 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title3",
       "art-54",
       "Artículo 54. Derecho de participación en la vida públic"
+    ],
+    [
+      "BOE-A-2007-19880",
+      "title4",
+      "art-20",
+      "Artículo 20. Categorías militares."
+    ],
+    [
+      "BOE-A-2007-19880",
+      "title4",
+      "art-25",
+      "Artículo 25. Cuerpos y escalas."
     ]
   ],
   "agricultores": [
@@ -18547,6 +19069,24 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title2",
       "art-8",
       "Artículo 8. Personal de la ITEAF."
+    ],
+    [
+      "BOE-A-2002-22649",
+      "title2",
+      "art-5",
+      "Artículo 5. Obligaciones de los particulares."
+    ],
+    [
+      "BOE-A-2002-22649",
+      "title3",
+      "art-25",
+      "Artículo 25. Racionalización del uso de medios de defen"
+    ],
+    [
+      "BOE-A-2018-15139",
+      "title1",
+      "articulo-uno-modificacion-de-la-ley-19-1994-de-6-de-julio-de",
+      "Artículo uno. Modificación de la Ley 19/1994, de 6 de j"
     ]
   ],
   "agotadas": [
@@ -18733,6 +19273,30 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title5",
       "art-43",
       "Artículo 43. Ampliación de plazos para ejecutar inversi"
+    ],
+    [
+      "BOE-A-2021-16231",
+      "title4",
+      "art-17",
+      "Artículo 17. Fiadores, avalistas e hipotecantes no deud"
+    ],
+    [
+      "BOE-A-2024-22928",
+      "title5",
+      "art-33",
+      "Artículo 33. Fiadores, avalistas e hipotecantes no deud"
+    ],
+    [
+      "BOE-A-2026-16661",
+      "title3",
+      "art-9",
+      "Artículo 9. Control de ejecución de los planes de inver"
+    ],
+    [
+      "BOE-A-2026-16661",
+      "title4",
+      "art-15",
+      "Artículo 15. Control de ejecución de los planes de inve"
     ]
   ],
   "agresion": [
@@ -18807,6 +19371,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title6",
       "art-112",
       "Artículo 112. Protección de población especialmente vul"
+    ],
+    [
+      "BOE-A-2007-19880",
+      "title6",
+      "art-101",
+      "Artículo 101. Provisión de destinos."
     ]
   ],
   "agrupado": [
@@ -18833,6 +19403,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title4",
       "art-36",
       "Artículo 36. Determinación inicial de las pensiones del"
+    ],
+    [
+      "BOE-A-2003-10463",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-de-contratos-de-las-ad",
+      "Artículo único. Modificación de la Ley de Contratos de "
     ]
   ],
   "agotados": [
@@ -19035,6 +19611,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title3",
       "art-46",
       "Artículo 46. Cómputo de las participaciones en empresas"
+    ],
+    [
+      "BOE-A-2015-13057",
+      "title2",
+      "art-17",
+      "Artículo 17. Cómputo de las participaciones significati"
     ]
   ],
   "agravar": [
@@ -19177,6 +19759,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title6",
       "art-53",
       "Artículo 53. Sistema de información sanitaria del Siste"
+    ],
+    [
+      "BOE-A-2015-13057",
+      "title6",
+      "art-217",
+      "Artículo 217. Intervención en la liquidación."
     ]
   ],
   "agregaciones": [
@@ -19355,6 +19943,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "art-11",
       "Artículo 11. Solución pública de facturación electrónic"
+    ],
+    [
+      "BOE-A-2015-13057",
+      "title3",
+      "art-96",
+      "Artículo 96. Libros y registros contables de las entida"
     ]
   ],
   "agotamiento": [
@@ -19621,6 +20215,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title7",
       "art-94",
       "Artículo 94. Procedimiento sancionador abreviado."
+    ],
+    [
+      "BOE-A-2011-13384",
+      "title5",
+      "art-89",
+      "Artículo 89. Extinción del derecho al subsidio."
     ]
   ],
   "agrarios": [
@@ -20499,6 +21099,30 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "art-5",
       "Artículo 5. Prioridades y periodicidad."
+    ],
+    [
+      "BOE-A-2025-13409",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2025-13409",
+      "title5",
+      "art-40",
+      "Artículo 40. Comisión Nacional de Coordinación del Plan"
+    ],
+    [
+      "BOE-A-2019-2859",
+      "title2",
+      "art-7",
+      "Artículo 7. Reconocimiento de las asociaciones."
+    ],
+    [
+      "BOE-A-2019-2859",
+      "title2",
+      "art-9",
+      "Artículo 9. Competencias para el reconocimiento de asoc"
     ]
   ],
   "agotan": [
@@ -20609,6 +21233,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title2",
       "articulo-treinta",
       "Artículo treinta"
+    ],
+    [
+      "BOE-A-2024-15944",
+      "title3",
+      "art-12",
+      "Artículo 12. La Presidencia."
     ]
   ],
   "agruparan": [
@@ -20665,6 +21295,18 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "art-4",
       "Artículo 4. Situación de los fondos."
+    ],
+    [
+      "BOE-A-2003-21340",
+      "title3",
+      "art-19",
+      "Artículo 19. Estructura general de las especialidades."
+    ],
+    [
+      "BOE-A-2015-13057",
+      "title3",
+      "art-81",
+      "Artículo 81. Política de modificación de modelos intern"
     ]
   ],
   "agilizara": [
@@ -21121,6 +21763,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title2",
       "articulo-veinticuatro",
       "Artículo veinticuatro."
+    ],
+    [
+      "BOE-A-2015-13057",
+      "title3",
+      "art-81",
+      "Artículo 81. Política de modificación de modelos intern"
     ]
   ],
   "agraviada": [
@@ -21767,6 +22415,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "art-7",
       "Artículo 7. Subsecretaría de Educación, Formación Profe"
+    ],
+    [
+      "BOE-A-2024-3791",
+      "title1",
+      "art-15",
+      "Artículo 15. Secretaría General de Política de Defensa."
     ]
   ],
   "agroalimentarios": [
@@ -21979,6 +22633,24 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title3",
       "art-86",
       "Artículo 86. Objeto de la ayuda."
+    ],
+    [
+      "BOE-A-2024-3794",
+      "title1",
+      "art-2",
+      "Artículo 2. Secretaría de Estado de Vivienda y Agenda U"
+    ],
+    [
+      "BOE-A-2024-3794",
+      "title1",
+      "art-3",
+      "Artículo 3. Secretaría General de Agenda Urbana, Vivien"
+    ],
+    [
+      "BOE-A-2024-3794",
+      "title1",
+      "art-4",
+      "Artículo 4. Dirección General de Agenda Urbana y Arquit"
     ]
   ],
   "agregando": [
@@ -21987,6 +22659,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title5",
       "art-20",
       "Artículo 20. Procedimiento para la celebración de concu"
+    ],
+    [
+      "BOE-A-2015-13057",
+      "title3",
+      "art-148",
+      "Artículo 148. Cálculo del capital de solvencia obligato"
     ]
   ],
   "agrupara": [
@@ -22157,6 +22835,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "art-26",
       "Artículo 26. Impulso del biometano en el marco de la re"
+    ],
+    [
+      "BOE-A-2018-15139",
+      "title1",
+      "articulo-uno-modificacion-de-la-ley-19-1994-de-6-de-julio-de",
+      "Artículo uno. Modificación de la Ley 19/1994, de 6 de j"
     ]
   ],
   "agaete": [
@@ -22313,6 +22997,18 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "art-19",
       "Artículo 19. Derogación parcial de la Reglamentación Té"
+    ],
+    [
+      "BOE-A-1995-18266",
+      "title2",
+      "art-96",
+      "Artículo 96. Contabilidad reglamentaria."
+    ],
+    [
+      "BOE-A-1995-18266",
+      "title2",
+      "art-97",
+      "Artículo 97. Circulación."
     ]
   ],
   "aguada": [
@@ -22329,6 +23025,30 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title4",
       "art-67",
       "Artículo 67."
+    ],
+    [
+      "BOE-A-1995-18266",
+      "title2",
+      "art-92",
+      "Artículo 92. Definiciones particulares."
+    ],
+    [
+      "BOE-A-1995-18266",
+      "title2",
+      "art-96",
+      "Artículo 96. Contabilidad reglamentaria."
+    ],
+    [
+      "BOE-A-1995-18266",
+      "title2",
+      "art-98",
+      "Artículo 98. Entrega de precintas."
+    ],
+    [
+      "BOE-A-1995-18266",
+      "title2",
+      "art-100",
+      "Artículo 100. Devolución del impuesto."
     ]
   ],
   "aguarras": [
@@ -22357,6 +23077,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title2",
       "art-2",
       "Artículo 2. De la financiación de las presentaciones de"
+    ],
+    [
+      "BOE-A-2015-13057",
+      "title3",
+      "art-70",
+      "Artículo 70. Cálculo del capital de solvencia obligator"
     ]
   ],
   "agronomicos": [
@@ -22479,6 +23205,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title7",
       "art-74",
       "Artículo 74. Infracciones graves."
+    ],
+    [
+      "BOE-A-1991-18227",
+      "title1",
+      "art-12",
+      "Artículo 12."
     ]
   ],
   "agresividad": [
@@ -22869,6 +23601,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title9",
       "art-87",
       "Artículo 87. Prescripción de medicamentos y productos s"
+    ],
+    [
+      "BOE-A-2011-13384",
+      "title5",
+      "art-68",
+      "Artículo 68. Contenido de la asistencia sanitaria por e"
     ]
   ],
   "agotaron": [
@@ -22925,6 +23663,38 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title4",
       "art-70",
       "Artículo 70. Vehículos no prioritarios en servicio de u"
+    ]
+  ],
+  "agroecologico": [
+    [
+      "BOE-A-2021-16231",
+      "title8",
+      "art-44",
+      "Artículo 44. Ayudas destinadas a recuperar el entorno s"
+    ]
+  ],
+  "agradecera": [
+    [
+      "BOE-A-2007-19880",
+      "title1",
+      "art-7",
+      "Artículo 7. Juramento o promesa ante la Bandera de Espa"
+    ]
+  ],
+  "agroindustria": [
+    [
+      "BOE-A-2018-15139",
+      "title1",
+      "articulo-uno-modificacion-de-la-ley-19-1994-de-6-de-julio-de",
+      "Artículo uno. Modificación de la Ley 19/1994, de 6 de j"
+    ]
+  ],
+  "aglutinar": [
+    [
+      "BOE-A-2026-16661",
+      "title4",
+      "art-13",
+      "Artículo 13. Límite máximo de inversión anual en la red"
     ]
   ]
 };

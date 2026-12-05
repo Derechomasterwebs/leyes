@@ -2141,6 +2141,30 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title4",
       "art-88",
       "Artículo 88. Vehículos inmovilizados."
+    ],
+    [
+      "BOE-A-1992-28826",
+      "title7",
+      "art-82",
+      "Artículo 82. Entregas a cuenta y liquidación definitiva"
+    ],
+    [
+      "BOE-A-2007-19880",
+      "title6",
+      "art-110",
+      "Artículo 110. Situación de excedencia."
+    ],
+    [
+      "BOE-A-2015-13057",
+      "title3",
+      "art-113",
+      "Artículo 113. Escisión de entidades aseguradoras."
+    ],
+    [
+      "BOE-A-2023-25758",
+      "title14",
+      "art-127",
+      "Artículo 127. Nombramiento, duración del nombramiento y"
     ]
   ],
   "identicas": [
@@ -2419,6 +2443,36 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title1",
       "articulo-tercero",
       "Artículo tercero."
+    ],
+    [
+      "BOE-A-1992-28826",
+      "title2",
+      "art-17",
+      "Artículo 17. Gestión de subvenciones a favor de las Com"
+    ],
+    [
+      "BOE-A-1992-28826",
+      "title3",
+      "art-28",
+      "Artículo 28. Retribuciones del personal del Cuerpo Naci"
+    ],
+    [
+      "BOE-A-1992-28826",
+      "title7",
+      "art-83",
+      "Artículo 83. Subvenciones a las Entidades locales por s"
+    ],
+    [
+      "BOE-A-2025-20206",
+      "title4",
+      "art-25",
+      "Artículo 25. Elaboración y aprobación de programas, est"
+    ],
+    [
+      "BOE-A-2015-13057",
+      "title3",
+      "art-69",
+      "Artículo 69. Configuración del capital de solvencia obl"
     ]
   ],
   "identificara": [
@@ -2811,6 +2865,42 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title2",
       "art-5",
       "Artículo 5. Código de identificación de los agentes, es"
+    ],
+    [
+      "BOE-A-2025-13409",
+      "title2",
+      "art-9",
+      "Artículo 9. Procedimiento general para la toma de muest"
+    ],
+    [
+      "BOE-A-2025-13409",
+      "title3",
+      "art-25",
+      "Artículo 25. Procedimiento general para la toma de mues"
+    ],
+    [
+      "BOE-A-2015-3444",
+      "title4",
+      "art-22",
+      "Artículo 22. Información proporcionada por la Oficina d"
+    ],
+    [
+      "BOE-A-2015-13057",
+      "title3",
+      "art-81",
+      "Artículo 81. Política de modificación de modelos intern"
+    ],
+    [
+      "BOE-A-2015-13057",
+      "title4",
+      "art-168",
+      "Artículo 168. Iniciación del procedimiento de supervisi"
+    ],
+    [
+      "BOE-A-2023-25766",
+      "title3",
+      "art-23",
+      "Artículo 23. Solicitud de autorización judicial para la"
     ]
   ],
   "identificados": [
@@ -3599,6 +3689,60 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title2",
       "art-10",
       "Artículo 10. Contenido de las etiquetas y de los docume"
+    ],
+    [
+      "BOE-A-2019-2859",
+      "title2",
+      "art-26",
+      "Artículo 26. Requisitos para reconocimiento y obligacio"
+    ],
+    [
+      "BOE-A-2021-16231",
+      "title6",
+      "art-33",
+      "Artículo 33. Aplazamiento de facturas correspondientes "
+    ],
+    [
+      "BOE-A-2010-10313",
+      "title1",
+      "art-7",
+      "Artículo 7. Gestión."
+    ],
+    [
+      "BOE-A-2007-19880",
+      "title6",
+      "art-101",
+      "Artículo 101. Provisión de destinos."
+    ],
+    [
+      "BOE-A-1995-18266",
+      "title2",
+      "art-5",
+      "Artículo 5. Suministros de carburantes en el marco de l"
+    ],
+    [
+      "BOE-A-1995-18266",
+      "title2",
+      "art-105",
+      "Artículo 105. Proyectos piloto relativos a biocarburant"
+    ],
+    [
+      "BOE-A-1995-18266",
+      "title2",
+      "art-107",
+      "Artículo 107. Medios de pago específicos."
+    ],
+    [
+      "BOE-A-2025-20206",
+      "title8",
+      "art-107",
+      "Artículo 107. Afección de la publicidad y carteles info"
+    ],
+    [
+      "BOE-A-2023-25886",
+      "title2",
+      "art-11",
+      "Artículo 11. Asientos registrales y hoja electrónica re"
     ]
   ],
   "identificaran": [
@@ -4051,6 +4195,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title2",
       "art-2",
       "Artículo 2. Registro Nacional de Vehículos."
+    ],
+    [
+      "BOE-A-2015-13057",
+      "title3",
+      "art-96",
+      "Artículo 96. Libros y registros contables de las entida"
     ]
   ],
   "identificar": [
@@ -5465,6 +5615,48 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title7",
       "art-82",
       "Artículo 82. Responsables."
+    ],
+    [
+      "BOE-A-2012-7706",
+      "title2",
+      "art-2",
+      "Artículo 2. Identificación del título de Técnico Deport"
+    ],
+    [
+      "BOE-A-2020-344",
+      "title2",
+      "art-3",
+      "Artículo 3. Identificación de los títulos de Técnico De"
+    ],
+    [
+      "BOE-A-1995-18266",
+      "title2",
+      "art-129",
+      "Artículo 129. Normas específicas sobre la primera trans"
+    ],
+    [
+      "BOE-A-2025-20206",
+      "title7",
+      "art-70",
+      "Artículo 70. Exenciones de peaje."
+    ],
+    [
+      "BOE-A-2015-12739",
+      "title2",
+      "art-2",
+      "Artículo 2. Identificación de los títulos de Técnico De"
+    ],
+    [
+      "BOE-A-2023-25758",
+      "title4",
+      "art-50",
+      "Artículo 50. Actos procesales de comunicación por medio"
+    ],
+    [
+      "BOE-A-2023-25758",
+      "title12",
+      "art-112",
+      "Artículo 112. Principios rectores de acceso al empleo p"
     ]
   ],
   "identificadas": [
@@ -6073,6 +6265,30 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title5",
       "art-13",
       "Artículo 13. Toma de muestras en la explotación."
+    ],
+    [
+      "BOE-A-2024-3791",
+      "title1",
+      "art-5",
+      "Artículo 5. Dirección General de Asuntos Económicos."
+    ],
+    [
+      "BOE-A-1995-18266",
+      "title2",
+      "art-107",
+      "Artículo 107. Medios de pago específicos."
+    ],
+    [
+      "BOE-A-2015-13057",
+      "title3",
+      "art-55",
+      "Artículo 55. Ajuste por casamiento de flujos de la estr"
+    ],
+    [
+      "BOE-A-2023-25766",
+      "title3",
+      "art-22",
+      "Artículo 22. Resolución del procedimiento."
     ]
   ],
   "identidad": [
@@ -7229,6 +7445,30 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title3",
       "art-8",
       "Artículo 8. Marcas."
+    ],
+    [
+      "BOE-A-2025-20206",
+      "title4",
+      "art-32",
+      "Artículo 32. Proyectos básicos o de trazado."
+    ],
+    [
+      "BOE-A-2025-20206",
+      "title4",
+      "art-33",
+      "Artículo 33. Proyectos de construcción."
+    ],
+    [
+      "BOE-A-2015-13057",
+      "title3",
+      "art-130",
+      "Artículo 130. Provisión de primas."
+    ],
+    [
+      "BOE-A-2023-25758",
+      "title5",
+      "art-60",
+      "Artículo 60. Regla general de identificación y firma."
     ]
   ],
   "idioma": [
@@ -7663,6 +7903,18 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title5",
       "art-56",
       "Artículo 56. Lengua."
+    ],
+    [
+      "BOE-A-2015-13057",
+      "title2",
+      "art-36",
+      "Artículo 36. Autorización de sucursales de entidades as"
+    ],
+    [
+      "BOE-A-2023-25886",
+      "title2",
+      "art-13",
+      "Artículo 13. Datos del servicio objeto de inscripción."
     ]
   ],
   "identico": [
@@ -8073,6 +8325,30 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title7",
       "art-26",
       "Artículo 26. Identificación de animales procedentes de "
+    ],
+    [
+      "BOE-A-2003-10463",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-de-contratos-de-las-ad",
+      "Artículo único. Modificación de la Ley de Contratos de "
+    ],
+    [
+      "BOE-A-1992-28826",
+      "title4",
+      "art-44",
+      "Artículo 44. Limitación del importe de la revalorizació"
+    ],
+    [
+      "BOE-A-1995-18266",
+      "title2",
+      "art-108-bis",
+      "Artículo 108 bis. Productos a los que se refieren los a"
+    ],
+    [
+      "BOE-A-2025-20206",
+      "title4",
+      "art-42",
+      "Artículo 42. Tramitación de la información pública."
     ]
   ],
   "identificativos": [
@@ -8531,6 +8807,96 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-29-1994-de-24-de-nov",
       "Artículo primero. Modificación de la Ley 29/1994, de 24"
+    ],
+    [
+      "BOE-A-2002-22649",
+      "title3",
+      "art-40",
+      "Artículo 40. Obligaciones relativas a la producción y c"
+    ],
+    [
+      "BOE-A-2008-4209",
+      "title1",
+      "art-8",
+      "Articulo 8. Resultados de los ensayos de aptitud."
+    ],
+    [
+      "BOE-A-1995-18266",
+      "title2",
+      "art-22",
+      "Artículo 22. Documento administrativo electrónico."
+    ],
+    [
+      "BOE-A-1995-18266",
+      "title2",
+      "art-41",
+      "Artículo 41. El código de actividad y establecimiento."
+    ],
+    [
+      "BOE-A-1995-18266",
+      "title2",
+      "art-55",
+      "Artículo 55. Devolución por inadecuación para consumo h"
+    ],
+    [
+      "BOE-A-1995-18266",
+      "title2",
+      "art-101",
+      "Artículo 101. Avituallamiento a aeronaves."
+    ],
+    [
+      "BOE-A-1995-18266",
+      "title2",
+      "art-102",
+      "Artículo 102. Avituallamiento a embarcaciones."
+    ],
+    [
+      "BOE-A-1995-18266",
+      "title2",
+      "art-112",
+      "Artículo 112. Devolución por productos mezclados o cont"
+    ],
+    [
+      "BOE-A-1995-18266",
+      "title2",
+      "art-124",
+      "Artículo 124. Reciclado y destrucción."
+    ],
+    [
+      "BOE-A-1995-18266",
+      "title2",
+      "art-133",
+      "Artículo 133. Reciclado y destrucción."
+    ],
+    [
+      "BOE-A-1995-18266",
+      "title4",
+      "art-138",
+      "Artículo 138. Inscripción en el Registro Territorial."
+    ],
+    [
+      "BOE-A-2011-13384",
+      "title8",
+      "art-139",
+      "Artículo 139. Infracciones del personal al servicio de "
+    ],
+    [
+      "BOE-A-2015-13057",
+      "title3",
+      "art-96",
+      "Artículo 96. Libros y registros contables de las entida"
+    ],
+    [
+      "BOE-A-2023-25758",
+      "title4",
+      "art-43",
+      "Artículo 43. Presentación de documentos en papel o en o"
+    ],
+    [
+      "BOE-A-2021-15773",
+      "title1",
+      "art-6",
+      "Artículo 6. Instrucción."
     ]
   ],
   "identificativo": [
@@ -8695,6 +9061,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title6",
       "art-87",
       "Artículo 87. Tasa por reserva del dominio público radio"
+    ],
+    [
+      "BOE-A-2025-13409",
+      "title4",
+      "art-38",
+      "Artículo 38. Responsabilidad por incumplimientos."
     ]
   ],
   "ideas": [
@@ -9173,6 +9545,60 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title2",
       "art-16",
       "Artículo 16. Plazos de identificación."
+    ],
+    [
+      "BOE-A-2025-13409",
+      "title2",
+      "art-4",
+      "Artículo 4. Ejecución de los controles oficiales."
+    ],
+    [
+      "BOE-A-2025-13409",
+      "title2",
+      "art-11",
+      "Artículo 11. Excepciones a la recogida de suficiente ca"
+    ],
+    [
+      "BOE-A-2025-13409",
+      "title3",
+      "art-21",
+      "Artículo 21. Ejecución de los controles oficiales y otr"
+    ],
+    [
+      "BOE-A-2025-13409",
+      "title3",
+      "art-27",
+      "Artículo 27. Excepciones a la recogida de suficiente ca"
+    ],
+    [
+      "BOE-A-2025-13409",
+      "title3",
+      "art-33",
+      "Artículo 33. Toma de muestras de mercancías comercializ"
+    ],
+    [
+      "BOE-A-2023-25758",
+      "title3",
+      "art-13",
+      "Artículo 13. La Carpeta en el ámbito de la Administraci"
+    ],
+    [
+      "BOE-A-2023-25758",
+      "title3",
+      "art-24",
+      "Artículo 24. Sistemas de identificación de la Administr"
+    ],
+    [
+      "BOE-A-2023-25758",
+      "title3",
+      "art-29",
+      "Artículo 29. Identificación de los ciudadanos y ciudada"
+    ],
+    [
+      "BOE-A-2023-25758",
+      "title5",
+      "art-60",
+      "Artículo 60. Regla general de identificación y firma."
     ]
   ],
   "idoneos": [
@@ -9403,6 +9829,42 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title3",
       "art-5",
       "Artículo 5. Señalización de obstáculos y peligros."
+    ],
+    [
+      "BOE-A-2020-16834",
+      "title1",
+      "art-14",
+      "Artículo 14. Medidas cautelares."
+    ],
+    [
+      "BOE-A-2007-19880",
+      "title6",
+      "art-88",
+      "Artículo 88. Régimen y sistemas de ascensos."
+    ],
+    [
+      "BOE-A-2025-20206",
+      "title4",
+      "art-30",
+      "Artículo 30. Estudios informativos."
+    ],
+    [
+      "BOE-A-2015-3444",
+      "title2",
+      "art-2",
+      "Artículo 2. Nombramiento."
+    ],
+    [
+      "BOE-A-2015-13057",
+      "title2",
+      "art-35",
+      "Artículo 35. Requisitos y procedimiento de autorización"
+    ],
+    [
+      "BOE-A-2023-25758",
+      "title3",
+      "art-29",
+      "Artículo 29. Identificación de los ciudadanos y ciudada"
     ]
   ],
   "identica": [
@@ -9945,6 +10407,36 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title2",
       "articulo-diez",
       "Artículo diez."
+    ],
+    [
+      "BOE-A-2025-13409",
+      "title5",
+      "art-40",
+      "Artículo 40. Comisión Nacional de Coordinación del Plan"
+    ],
+    [
+      "BOE-A-2015-3444",
+      "title5",
+      "art-25",
+      "Artículo 25. Infracciones."
+    ],
+    [
+      "BOE-A-2015-13057",
+      "title2",
+      "art-33",
+      "Artículo 33. Entidades reaseguradoras domiciliadas en o"
+    ],
+    [
+      "BOE-A-2015-13057",
+      "title3",
+      "art-117",
+      "Artículo 117. Pólizas y tarifas de primas."
+    ],
+    [
+      "BOE-A-2015-13057",
+      "title3",
+      "art-127",
+      "Artículo 127. Publicidad."
     ]
   ],
   "identificada": [
@@ -10181,6 +10673,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2002-22649",
+      "title4",
+      "art-57",
+      "Artículo 57. Responsabilidad por infracciones."
     ]
   ],
   "identificativa": [
@@ -10339,6 +10837,24 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title4",
       "art-22-bis",
       "Artículo 22 bis. Vehículos de movilidad personal."
+    ],
+    [
+      "BOE-A-1995-18266",
+      "title2",
+      "art-107",
+      "Artículo 107. Medios de pago específicos."
+    ],
+    [
+      "BOE-A-1995-18266",
+      "title2",
+      "art-108",
+      "Artículo 108. Aplicación de otros tipos reducidos."
+    ],
+    [
+      "BOE-A-1995-18266",
+      "title4",
+      "art-138",
+      "Artículo 138. Inscripción en el Registro Territorial."
     ]
   ],
   "idoneo": [
@@ -10485,6 +11001,30 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title3",
       "art-48",
       "Art. 48."
+    ],
+    [
+      "BOE-A-2025-13409",
+      "title2",
+      "art-15",
+      "Artículo 15. Segundo análisis, ensayo o diagnóstico en "
+    ],
+    [
+      "BOE-A-2025-13409",
+      "title3",
+      "art-31",
+      "Artículo 31. Segundo análisis, ensayo o diagnóstico en "
+    ],
+    [
+      "BOE-A-2007-19880",
+      "title6",
+      "art-77",
+      "Artículo 77. Adquisición de la condición y compromisos "
+    ],
+    [
+      "BOE-A-1995-18266",
+      "title2",
+      "art-48",
+      "Artículo 48. Régimen de intervención."
     ]
   ],
   "ideologicas": [
@@ -10529,6 +11069,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title3",
       "art-31",
       "Artículo 31. Incautaciones de bienes y sanciones económ"
+    ],
+    [
+      "BOE-A-2011-12961",
+      "title4",
+      "art-33",
+      "Artículo 33. Finalidad, ámbito y duración."
     ]
   ],
   "idae": [
@@ -10645,6 +11191,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title7",
       "art-119",
       "Artículo 119. Subvenciones a las Entidades locales por "
+    ],
+    [
+      "BOE-A-1992-28826",
+      "title1",
+      "art-6",
+      "Artículo 6. De los presupuestos de los Entes referidos "
     ]
   ],
   "idoneas": [
@@ -10845,6 +11397,18 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title3",
       "art-13",
       "Artículo 13. Unidad de Formación de la Inspección."
+    ],
+    [
+      "BOE-A-2015-3444",
+      "title2",
+      "art-2",
+      "Artículo 2. Nombramiento."
+    ],
+    [
+      "BOE-A-2023-25758",
+      "title7",
+      "art-83",
+      "Artículo 83. Datos automáticamente procesables."
     ]
   ],
   "identifique": [
@@ -11195,6 +11759,24 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title9",
       "art-55",
       "Artículo 55. Inspecciones y auditorías comunitarias."
+    ],
+    [
+      "BOE-A-1995-18266",
+      "title2",
+      "art-29",
+      "Artículo 29. Expedición de productos que circulan al am"
+    ],
+    [
+      "BOE-A-2023-25758",
+      "title4",
+      "art-49",
+      "Artículo 49. Comunicaciones electrónicas en el ámbito d"
+    ],
+    [
+      "BOE-A-2023-25766",
+      "title3",
+      "art-14",
+      "Artículo 14. Requerimiento previo."
     ]
   ],
   "identificable": [
@@ -11275,6 +11857,48 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title6",
       "art-122",
       "Artículo 122. Incentivos en relación con el análisis."
+    ],
+    [
+      "BOE-A-1995-18266",
+      "title2",
+      "art-29",
+      "Artículo 29. Expedición de productos que circulan al am"
+    ],
+    [
+      "BOE-A-1995-18266",
+      "title2",
+      "art-34",
+      "Artículo 34. Circulación por carretera."
+    ],
+    [
+      "BOE-A-1995-18266",
+      "title2",
+      "art-35",
+      "Artículo 35. Circulación por ferrocarril."
+    ],
+    [
+      "BOE-A-1995-18266",
+      "title2",
+      "art-38",
+      "Artículo 38. Reintroducción en el establecimiento de or"
+    ],
+    [
+      "BOE-A-2025-20206",
+      "title7",
+      "art-70",
+      "Artículo 70. Exenciones de peaje."
+    ],
+    [
+      "BOE-A-2024-15944",
+      "title2",
+      "art-10",
+      "Artículo 10. Transparencia."
+    ],
+    [
+      "BOE-A-2015-13057",
+      "title5",
+      "art-181",
+      "Artículo 181. Informe sobre la situación financiera y d"
     ]
   ],
   "idiomas": [
@@ -11535,6 +12159,18 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title7",
       "art-102",
       "Artículo 102. Documentos."
+    ],
+    [
+      "BOE-A-2018-15139",
+      "title1",
+      "articulo-uno-modificacion-de-la-ley-19-1994-de-6-de-julio-de",
+      "Artículo uno. Modificación de la Ley 19/1994, de 6 de j"
+    ],
+    [
+      "BOE-A-2023-25886",
+      "title2",
+      "art-13",
+      "Artículo 13. Datos del servicio objeto de inscripción."
     ]
   ],
   "idea": [
@@ -11611,6 +12247,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title1",
       "art-5",
       "Artículo 5. Dirección General para la Igualdad real y e"
+    ],
+    [
+      "BOE-A-2024-15944",
+      "title3",
+      "art-19",
+      "Artículo 19. Renovación."
     ]
   ],
   "identificadores": [
@@ -11885,6 +12527,18 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title2",
       "art-15",
       "Artículo 15. Régimen de los medios de identificación."
+    ],
+    [
+      "BOE-A-2020-16834",
+      "title1",
+      "art-5",
+      "Artículo 5. Identificación, garantía de información y p"
+    ],
+    [
+      "BOE-A-1995-18266",
+      "title2",
+      "art-30",
+      "Artículo 30. Procedimiento a seguir al inicio de la cir"
     ]
   ],
   "identificables": [
@@ -12123,6 +12777,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title5",
       "art-73",
       "Artículo 73. Reducción del precio de abonos y títulos m"
+    ],
+    [
+      "BOE-A-2018-15139",
+      "title1",
+      "articulo-uno-modificacion-de-la-ley-19-1994-de-6-de-julio-de",
+      "Artículo uno. Modificación de la Ley 19/1994, de 6 de j"
     ]
   ],
   "idoneamente": [
@@ -12523,6 +13183,48 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title2",
       "art-13",
       "Artículo 13. Actividades de promoción."
+    ],
+    [
+      "BOE-A-2024-3791",
+      "title1",
+      "art-7",
+      "Artículo 7. El Centro de Sistemas y Tecnologías de la I"
+    ],
+    [
+      "BOE-A-2024-22935",
+      "title2",
+      "art-5",
+      "Artículo 5. Las Comisiones Ministeriales de Administrac"
+    ],
+    [
+      "BOE-A-2024-22935",
+      "title2",
+      "art-7",
+      "Artículo 7. Unidades de Tecnologías de la Información y"
+    ],
+    [
+      "BOE-A-2023-25766",
+      "title3",
+      "art-15",
+      "Artículo 15. Denuncia."
+    ],
+    [
+      "BOE-A-2026-16172",
+      "title2",
+      "art-4",
+      "Artículo 4. Funciones."
+    ],
+    [
+      "BOE-A-2026-16172",
+      "title3",
+      "art-13",
+      "Artículo 13. Dirección de atención a víctimas de discri"
+    ],
+    [
+      "BOE-A-2026-16172",
+      "title3",
+      "art-14",
+      "Artículo 14. Dirección de prevención, estudios y estadí"
     ]
   ],
   "identifica": [
@@ -12753,6 +13455,18 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title2",
       "art-12",
       "Artículo 12. Evaluación de los planes de recuperación."
+    ],
+    [
+      "BOE-A-1995-18266",
+      "title2",
+      "art-41",
+      "Artículo 41. El código de actividad y establecimiento."
+    ],
+    [
+      "BOE-A-1995-18266",
+      "title4",
+      "art-138",
+      "Artículo 138. Inscripción en el Registro Territorial."
     ]
   ],
   "identificandose": [
@@ -12773,6 +13487,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title1",
       "art-15",
       "Artículo 15. Registros del Banco de España."
+    ],
+    [
+      "BOE-A-2007-19880",
+      "title6",
+      "art-115",
+      "Artículo 115. Militares retirados."
     ]
   ],
   "idiomaticos": [
@@ -13027,6 +13747,24 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title3",
       "art-4",
       "Artículo 4. Contenido."
+    ],
+    [
+      "BOE-A-2007-19880",
+      "title6",
+      "art-87",
+      "Artículo 87. Órganos de evaluación."
+    ],
+    [
+      "BOE-A-1995-18266",
+      "title2",
+      "art-41",
+      "Artículo 41. El código de actividad y establecimiento."
+    ],
+    [
+      "BOE-A-1995-18266",
+      "title4",
+      "art-138",
+      "Artículo 138. Inscripción en el Registro Territorial."
     ]
   ],
   "identification": [
@@ -13111,6 +13849,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title5",
       "art-62",
       "Artículo 62. Infracciones."
+    ],
+    [
+      "BOE-A-2023-25766",
+      "title3",
+      "art-15",
+      "Artículo 15. Denuncia."
     ]
   ],
   "idi": [
@@ -13231,6 +13975,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title5",
       "art-24",
       "Artículo 24. Requisitos de la solicitud."
+    ],
+    [
+      "BOE-A-1991-18407",
+      "title1",
+      "art-8",
+      "Art. 8.º Exportación e importación."
     ]
   ],
   "identificarlos": [

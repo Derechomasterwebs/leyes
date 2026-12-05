@@ -92,5 +92,13 @@ window.BOE_SEARCH_SHARDS["cs"] = {
       "art-13",
       "Artículo 13. La Dirección."
     ]
+  ],
+  "csn": [
+    [
+      "BOE-A-2026-18149",
+      "title1",
+      "art-7",
+      "Artículo 7. Mecanismos de coordinación y gestión de cri"
+    ]
   ]
 };

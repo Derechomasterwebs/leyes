@@ -583,6 +583,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2015-13057",
+      "title3",
+      "art-89-ter",
+      "Artículo 89 ter. Publicidad relativa a la estrategia de"
     ]
   ],
   "roles": [
@@ -1315,6 +1321,24 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title3",
       "art-7",
       "Artículo 7. Competencias profesionales, personales y so"
+    ],
+    [
+      "BOE-A-2020-344",
+      "title3",
+      "art-17",
+      "Artículo 17. Competencia general del ciclo final de gra"
+    ],
+    [
+      "BOE-A-2020-344",
+      "title3",
+      "art-18",
+      "Artículo 18. Competencias profesionales, personales y s"
+    ],
+    [
+      "BOE-A-2020-344",
+      "title5",
+      "art-32",
+      "Artículo 32. Requisitos de acceso específicos a los cic"
     ]
   ],
   "rotura": [
@@ -1425,6 +1449,18 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title3",
       "art-13",
       "Artículo 13. Condiciones técnicas de los dispositivos d"
+    ],
+    [
+      "BOE-A-2025-20206",
+      "title10",
+      "art-123",
+      "Artículo 123. Situaciones de emergencia."
+    ],
+    [
+      "BOE-A-2025-20206",
+      "title10",
+      "art-124",
+      "Artículo 124. Tipos de expedientes de autorización de o"
     ]
   ],
   "rodaje": [
@@ -1687,6 +1723,24 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title5",
       "art-110",
       "Art. 110. Manipulación."
+    ],
+    [
+      "BOE-A-2025-20206",
+      "title8",
+      "art-103",
+      "Artículo 103. Prohibición de publicidad."
+    ],
+    [
+      "BOE-A-2025-20206",
+      "title8",
+      "art-104",
+      "Artículo 104. Carteles informativos."
+    ],
+    [
+      "BOE-A-2025-20206",
+      "title8",
+      "art-106",
+      "Artículo 106. Rótulos o carteles de actividades mercant"
     ]
   ],
   "rodadura": [
@@ -1981,6 +2035,18 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title3",
       "art-7",
       "Artículo 7. Competencias de los municipios."
+    ],
+    [
+      "BOE-A-2025-20206",
+      "title8",
+      "art-107",
+      "Artículo 107. Afección de la publicidad y carteles info"
+    ],
+    [
+      "BOE-A-2025-20206",
+      "title10",
+      "art-124",
+      "Artículo 124. Tipos de expedientes de autorización de o"
     ]
   ],
   "rotulo": [
@@ -2043,6 +2109,18 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title2",
       "articulo-veintiuno",
       "Artículo veintiuno."
+    ],
+    [
+      "BOE-A-2025-20206",
+      "title8",
+      "art-106",
+      "Artículo 106. Rótulos o carteles de actividades mercant"
+    ],
+    [
+      "BOE-A-2015-13057",
+      "title2",
+      "art-10",
+      "Artículo 10. Domicilio social."
     ]
   ],
   "rotaciones": [
@@ -2185,6 +2263,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title2",
       "art-28",
       "Artículo 28. Estudios sismológicos y sismorresistentes."
+    ],
+    [
+      "BOE-A-2015-12739",
+      "title2",
+      "art-2",
+      "Artículo 2. Identificación de los títulos de Técnico De"
     ]
   ],
   "roj": [
@@ -2525,6 +2609,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title5",
       "art-348",
       "Artículo 348."
+    ],
+    [
+      "BOE-A-2002-22649",
+      "title4",
+      "art-55",
+      "Artículo 55. Infracciones graves."
     ]
   ],
   "roturas": [
@@ -2551,6 +2641,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title17",
       "art-19-2",
       "Artículo 19. Condiciones para admitir el deterioro temp"
+    ],
+    [
+      "BOE-A-2002-22649",
+      "title4",
+      "art-55",
+      "Artículo 55. Infracciones graves."
     ]
   ],
   "robotizacion": [
@@ -3187,6 +3283,38 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title1",
       "art-4",
       "Artículo 4. Condiciones mínimas que deben reunir las ex"
+    ]
+  ],
+  "rompan": [
+    [
+      "BOE-A-2002-22649",
+      "title3",
+      "art-40",
+      "Artículo 40. Obligaciones relativas a la producción y c"
+    ]
+  ],
+  "rocodromos": [
+    [
+      "BOE-A-2020-344",
+      "title3",
+      "art-17",
+      "Artículo 17. Competencia general del ciclo final de gra"
+    ]
+  ],
+  "rodee": [
+    [
+      "BOE-A-1995-18266",
+      "title2",
+      "art-26",
+      "Artículo 26. Marcas fiscales."
+    ]
+  ],
+  "rompiese": [
+    [
+      "BOE-A-1995-18266",
+      "title2",
+      "art-82",
+      "Artículo 82. Declaración de trabajo."
     ]
   ]
 };

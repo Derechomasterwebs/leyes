@@ -22,5 +22,13 @@ window.BOE_SEARCH_SHARDS["tm"] = {
       "art-7",
       "Artículo 7. Espacios públicos urbanizados, infraestruct"
     ]
+  ],
+  "tmn": [
+    [
+      "BOE-A-1992-28826",
+      "title7",
+      "art-80",
+      "Artículo 80. Participación de los municipios en los tri"
+    ]
   ]
 };

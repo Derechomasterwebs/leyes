@@ -3411,6 +3411,54 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title3",
       "art-11",
       "Artículo 11. Medidas de control en las partidas present"
+    ],
+    [
+      "BOE-A-2002-22649",
+      "title1",
+      "art-4",
+      "Artículo 4. Deber de información."
+    ],
+    [
+      "BOE-A-2026-18149",
+      "title1",
+      "art-7",
+      "Artículo 7. Mecanismos de coordinación y gestión de cri"
+    ],
+    [
+      "BOE-A-2024-22928",
+      "title6",
+      "art-45",
+      "Artículo 45. Medidas en el ámbito del Registro Civil."
+    ],
+    [
+      "BOE-A-1992-24853",
+      "title1",
+      "art-8",
+      "Artículo 8."
+    ],
+    [
+      "BOE-A-2011-12961",
+      "title3",
+      "art-27",
+      "Artículo 27. Prevención de riesgos y protección de la s"
+    ],
+    [
+      "BOE-A-2018-15139",
+      "title1",
+      "articulo-uno-modificacion-de-la-ley-19-1994-de-6-de-julio-de",
+      "Artículo uno. Modificación de la Ley 19/1994, de 6 de j"
+    ],
+    [
+      "BOE-A-2026-16172",
+      "title2",
+      "art-4",
+      "Artículo 4. Funciones."
+    ],
+    [
+      "BOE-A-2026-16172",
+      "title3",
+      "art-14",
+      "Artículo 14. Dirección de prevención, estudios y estadí"
     ]
   ],
   "facultad": [
@@ -5535,6 +5583,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title5",
       "art-45",
       "Artículo 45. Iniciativa sectorial de investigación en s"
+    ],
+    [
+      "BOE-A-2019-2859",
+      "title2",
+      "art-17",
+      "Artículo 17. Red Española de Bancos de Germoplasma y ot"
     ]
   ],
   "favorables": [
@@ -6077,6 +6131,18 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title4",
       "art-42",
       "Artículo 42. Movimiento y reposición."
+    ],
+    [
+      "BOE-A-2002-22649",
+      "title3",
+      "art-25",
+      "Artículo 25. Racionalización del uso de medios de defen"
+    ],
+    [
+      "BOE-A-2025-20206",
+      "title4",
+      "art-53",
+      "Artículo 53. Informes a instrumentos de planificación, "
     ]
   ],
   "favorecer": [
@@ -7197,6 +7263,18 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title2",
       "art-6",
       "Artículo 6. Modalidades de reparto."
+    ],
+    [
+      "BOE-A-1995-18266",
+      "title2",
+      "art-120",
+      "Artículo 120. Órganos administrativos competentes."
+    ],
+    [
+      "BOE-A-2005-14549",
+      "title1",
+      "art-7",
+      "Artículo 7. Vocales."
     ]
   ],
   "facultada": [
@@ -7379,6 +7457,36 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title2",
       "art-1",
       "Artículo 1. Ambito de aplicación y definiciones."
+    ],
+    [
+      "BOE-A-2007-19880",
+      "title6",
+      "art-100",
+      "Artículo 100. Clasificación de los destinos."
+    ],
+    [
+      "BOE-A-2025-20206",
+      "title8",
+      "art-86",
+      "Artículo 86. Dominio público viario."
+    ],
+    [
+      "BOE-A-2025-20206",
+      "title8",
+      "art-92",
+      "Artículo 92. Zona de servidumbre."
+    ],
+    [
+      "BOE-A-2015-13057",
+      "title2",
+      "art-17",
+      "Artículo 17. Cómputo de las participaciones significati"
+    ],
+    [
+      "BOE-A-2015-13057",
+      "title5",
+      "art-178",
+      "Artículo 178. Acceso a la información y verificación."
     ]
   ],
   "facturar": [
@@ -8115,6 +8223,84 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title7",
       "art-92",
       "Artículo 92. Tablón Edictal de Sanciones de Tráfico (TE"
+    ],
+    [
+      "BOE-A-2025-13409",
+      "title2",
+      "art-14",
+      "Artículo 14. Revisión documental en el marco del contro"
+    ],
+    [
+      "BOE-A-2025-13409",
+      "title3",
+      "art-30",
+      "Artículo 30. Revisión documental en el marco del contro"
+    ],
+    [
+      "BOE-A-2020-16834",
+      "title1",
+      "art-10",
+      "Artículo 10. Incompatibilidades."
+    ],
+    [
+      "BOE-A-2024-22928",
+      "title4",
+      "art-25",
+      "Artículo 25. Consideración excepcional como situación a"
+    ],
+    [
+      "BOE-A-1992-28826",
+      "title3",
+      "art-28",
+      "Artículo 28. Retribuciones del personal del Cuerpo Naci"
+    ],
+    [
+      "BOE-A-2011-13384",
+      "title2",
+      "art-11",
+      "Artículo 11. Baja, mantenimiento facultativo y suspensi"
+    ],
+    [
+      "BOE-A-2011-13384",
+      "title3",
+      "art-27",
+      "Artículo 27. Régimen singular de cotización."
+    ],
+    [
+      "BOE-A-2011-13384",
+      "title3",
+      "art-28",
+      "Artículo 28. Pago de las cuotas durante el mantenimient"
+    ],
+    [
+      "BOE-A-2011-13384",
+      "title3",
+      "art-32",
+      "Artículo 32. Recargo."
+    ],
+    [
+      "BOE-A-2011-13384",
+      "title5",
+      "art-66",
+      "Artículo 66. Duración de la asistencia sanitaria."
+    ],
+    [
+      "BOE-A-2011-13384",
+      "title5",
+      "art-84",
+      "Artículo 84. Duración de la situación de incapacidad te"
+    ],
+    [
+      "BOE-A-2024-15944",
+      "title3",
+      "art-13",
+      "Artículo 13. Funciones."
+    ],
+    [
+      "BOE-A-2024-15944",
+      "title3",
+      "art-23",
+      "Artículo 23. Subdirección General de Reclamaciones de á"
     ]
   ],
   "facilitada": [
@@ -8963,6 +9149,36 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title3",
       "art-17",
       "Artículo 17. Introducción de animales de especies porta"
+    ],
+    [
+      "BOE-A-2003-21340",
+      "title5",
+      "art-44",
+      "Artículo 44. Publicidad del ejercicio profesional priva"
+    ],
+    [
+      "BOE-A-2015-13057",
+      "title3",
+      "art-124",
+      "Artículo 124. Deber particular de información en los se"
+    ],
+    [
+      "BOE-A-2015-13057",
+      "title5",
+      "art-202",
+      "Artículo 202. Supervisión de la concentración de riesgo"
+    ],
+    [
+      "BOE-A-2015-13057",
+      "title5",
+      "art-203",
+      "Artículo 203. Supervisión de las operaciones intragrupo"
+    ],
+    [
+      "BOE-A-2023-25758",
+      "title3",
+      "art-8",
+      "Artículo 8. Sede judicial electrónica."
     ]
   ],
   "falta": [
@@ -10985,6 +11201,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title8",
       "art-39",
       "Artículo 39. Sanciones."
+    ],
+    [
+      "BOE-A-2015-3444",
+      "title5",
+      "art-25",
+      "Artículo 25. Infracciones."
     ]
   ],
   "facultado": [
@@ -11389,6 +11611,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "art-7",
       "Artículo 7. Otras obligaciones."
+    ],
+    [
+      "BOE-A-2007-19880",
+      "title1",
+      "art-2",
+      "Artículo 2. Empleos militares del Rey y del Príncipe de"
     ]
   ],
   "faciliten": [
@@ -12821,6 +13049,36 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title2",
       "articulo-segundo-modificacion-de-la-ley-49-1960-de-21-de-jul",
       "Artículo segundo. Modificación de la Ley 49/1960, de 21"
+    ],
+    [
+      "BOE-A-2024-3794",
+      "title1",
+      "art-4",
+      "Artículo 4. Dirección General de Agenda Urbana y Arquit"
+    ],
+    [
+      "BOE-A-2011-12961",
+      "title4",
+      "art-33",
+      "Artículo 33. Finalidad, ámbito y duración."
+    ],
+    [
+      "BOE-A-2018-15139",
+      "title1",
+      "articulo-uno-modificacion-de-la-ley-19-1994-de-6-de-julio-de",
+      "Artículo uno. Modificación de la Ley 19/1994, de 6 de j"
+    ],
+    [
+      "BOE-A-2023-25758",
+      "title2",
+      "art-6",
+      "Artículo 6. Derechos y deberes de los y las profesional"
+    ],
+    [
+      "BOE-A-2023-25758",
+      "title4",
+      "art-35",
+      "Artículo 35. Principio general de orientación al dato."
     ]
   ],
   "familiar": [
@@ -15167,6 +15425,24 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title8",
       "art-44",
       "Artículo 44. Infracciones y sanciones."
+    ],
+    [
+      "BOE-A-2015-3444",
+      "title2",
+      "art-2",
+      "Artículo 2. Nombramiento."
+    ],
+    [
+      "BOE-A-2023-25886",
+      "title3",
+      "art-16",
+      "Artículo 16. Presentación de la comunicación previa de "
+    ],
+    [
+      "BOE-A-2023-25886",
+      "title3",
+      "art-27",
+      "Artículo 27. Causas de la pérdida de la condición de pr"
     ]
   ],
   "fases": [
@@ -16695,6 +16971,60 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title6",
       "art-36",
       "Artículo 36. Acreditación de la verificación de las car"
+    ],
+    [
+      "BOE-A-1989-6150",
+      "title1",
+      "art-3",
+      "Artículo 3. Normas de emisión."
+    ],
+    [
+      "BOE-A-1992-28826",
+      "title7",
+      "art-80",
+      "Artículo 80. Participación de los municipios en los tri"
+    ],
+    [
+      "BOE-A-2011-12961",
+      "title1",
+      "art-6",
+      "Artículo 6. Reglas de comportamiento del militar."
+    ],
+    [
+      "BOE-A-2015-3444",
+      "title2",
+      "art-3",
+      "Artículo 3. Ejercicio del alto cargo."
+    ],
+    [
+      "BOE-A-2015-13057",
+      "title3",
+      "art-57",
+      "Artículo 57. Ajuste por volatilidad de la estructura te"
+    ],
+    [
+      "BOE-A-2026-16661",
+      "title2",
+      "art-6",
+      "Artículo 6. Factor de Retardo Retributivo de la Inversi"
+    ],
+    [
+      "BOE-A-2026-16661",
+      "title3",
+      "art-8",
+      "Artículo 8. Planes de inversión de distribución y autor"
+    ],
+    [
+      "BOE-A-2026-16661",
+      "title3",
+      "art-10",
+      "Artículo 10. Contenido y formato detallado de los plane"
+    ],
+    [
+      "BOE-A-2026-16661",
+      "title4",
+      "art-14",
+      "Artículo 14. Planes de inversión de transporte y autori"
     ]
   ],
   "facturas": [
@@ -17653,6 +17983,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title2",
       "art-10",
       "Artículo 10. Contenido de las etiquetas y de los docume"
+    ],
+    [
+      "BOE-A-2015-13057",
+      "title3",
+      "art-96",
+      "Artículo 96. Libros y registros contables de las entida"
     ]
   ],
   "fase": [
@@ -23159,6 +23495,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title6",
       "art-43",
       "Artículo 43. Supuestos sometidos a información previa a"
+    ],
+    [
+      "BOE-A-2015-13057",
+      "title4",
+      "art-159",
+      "Artículo 159. Información que deberá facilitarse a efec"
     ]
   ],
   "facilitado": [
@@ -23605,6 +23947,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title5",
       "art-117",
       "Artículo 117. Cinturones de seguridad y sistemas de ret"
+    ],
+    [
+      "BOE-A-2015-13057",
+      "title3",
+      "art-124",
+      "Artículo 124. Deber particular de información en los se"
     ]
   ],
   "familia": [
@@ -25483,6 +25831,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title7",
       "art-106",
       "Artículo 106. Tratamiento residual del vehículo."
+    ],
+    [
+      "BOE-A-2007-19880",
+      "title6",
+      "art-113",
+      "Artículo 113. Situación de reserva."
     ]
   ],
   "facultativa": [
@@ -25707,6 +26061,18 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title4",
       "art-14",
       "Artículo 14. Bebidas alcohólicas y drogas."
+    ],
+    [
+      "BOE-A-2007-19880",
+      "title6",
+      "art-101",
+      "Artículo 101. Provisión de destinos."
+    ],
+    [
+      "BOE-A-2011-13384",
+      "title3",
+      "art-22",
+      "Artículo 22. Sujetos obligados a cotizar."
     ]
   ],
   "facultadas": [
@@ -27027,6 +27393,18 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title4",
       "art-86",
       "Artículo 86. Obligaciones de su conductor."
+    ],
+    [
+      "BOE-A-2024-22935",
+      "title2",
+      "art-5",
+      "Artículo 5. Las Comisiones Ministeriales de Administrac"
+    ],
+    [
+      "BOE-A-2015-13057",
+      "title3",
+      "art-122",
+      "Artículo 122. Deber general de información a facilitar "
     ]
   ],
   "falsa": [
@@ -27317,6 +27695,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title4",
       "art-52",
       "Artículo 52. Publicidad."
+    ],
+    [
+      "BOE-A-2019-2859",
+      "title2",
+      "art-7",
+      "Artículo 7. Reconocimiento de las asociaciones."
     ]
   ],
   "falseados": [
@@ -27777,6 +28161,42 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title5",
       "art-23",
       "Artículo 23. Revisión de la inscripción."
+    ],
+    [
+      "BOE-A-2002-22649",
+      "title3",
+      "art-31",
+      "Artículo 31. Duración de la autorización."
+    ],
+    [
+      "BOE-A-2002-22649",
+      "title4",
+      "art-55",
+      "Artículo 55. Infracciones graves."
+    ],
+    [
+      "BOE-A-2002-22649",
+      "title4",
+      "art-56",
+      "Artículo 56. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2011-13384",
+      "title8",
+      "art-137",
+      "Artículo 137. Infracciones de los mutualistas y benefic"
+    ],
+    [
+      "BOE-A-2011-13384",
+      "title8",
+      "art-139",
+      "Artículo 139. Infracciones del personal al servicio de "
+    ],
+    [
+      "BOE-A-2015-3444",
+      "title5",
+      "art-25",
+      "Artículo 25. Infracciones."
     ]
   ],
   "favorecida": [
@@ -28423,6 +28843,78 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title11",
       "art-71",
       "Artículo 71. Funciones."
+    ],
+    [
+      "BOE-A-2020-16834",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2020-16834",
+      "title1",
+      "art-6",
+      "Artículo 6. Servicios y establecimientos farmacéuticos "
+    ],
+    [
+      "BOE-A-2020-16834",
+      "title1",
+      "art-7",
+      "Artículo 7. Centros de fabricación."
+    ],
+    [
+      "BOE-A-2020-16834",
+      "title1",
+      "art-9",
+      "Artículo 9. Oficinas y servicios de farmacia."
+    ],
+    [
+      "BOE-A-1992-28426",
+      "title2",
+      "art-4",
+      "Artículo 4. Transferencia de competencias de ejecución."
+    ],
+    [
+      "BOE-A-1992-28826",
+      "title1",
+      "art-9",
+      "Artículo 9. Competencias específicas en materia de modi"
+    ],
+    [
+      "BOE-A-2003-21340",
+      "title2",
+      "art-6",
+      "Artículo 6. Licenciados sanitarios."
+    ],
+    [
+      "BOE-A-1995-18266",
+      "title2",
+      "art-76",
+      "Artículo 76. Fabricación de medicamentos."
+    ],
+    [
+      "BOE-A-2011-13384",
+      "title5",
+      "art-61",
+      "Artículo 61. Objeto y régimen jurídico de la prestación"
+    ],
+    [
+      "BOE-A-2011-13384",
+      "title5",
+      "art-68",
+      "Artículo 68. Contenido de la asistencia sanitaria por e"
+    ],
+    [
+      "BOE-A-2011-13384",
+      "title5",
+      "art-77",
+      "Artículo 77. Prescripción de medicamentos."
+    ],
+    [
+      "BOE-A-2018-15139",
+      "title1",
+      "articulo-uno-modificacion-de-la-ley-19-1994-de-6-de-julio-de",
+      "Artículo uno. Modificación de la Ley 19/1994, de 6 de j"
     ]
   ],
   "farmaceutica": [
@@ -29109,6 +29601,78 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title3",
       "articulo-ciento-cinco",
       "Artículo ciento cinco."
+    ],
+    [
+      "BOE-A-2020-16834",
+      "title1",
+      "art-4",
+      "Artículo 4. Procesos de fabricación."
+    ],
+    [
+      "BOE-A-2020-16834",
+      "title1",
+      "art-6",
+      "Artículo 6. Servicios y establecimientos farmacéuticos "
+    ],
+    [
+      "BOE-A-2020-16834",
+      "title1",
+      "art-8",
+      "Artículo 8. Instalaciones de almacenamiento y distribuc"
+    ],
+    [
+      "BOE-A-2020-16834",
+      "title1",
+      "art-9",
+      "Artículo 9. Oficinas y servicios de farmacia."
+    ],
+    [
+      "BOE-A-2020-16834",
+      "title1",
+      "art-13",
+      "Artículo 13. Inspección."
+    ],
+    [
+      "BOE-A-2020-16834",
+      "title1",
+      "art-14",
+      "Artículo 14. Medidas cautelares."
+    ],
+    [
+      "BOE-A-2024-3791",
+      "title1",
+      "art-14",
+      "Artículo 14. Inspección General de Sanidad de la Defens"
+    ],
+    [
+      "BOE-A-1995-18266",
+      "title2",
+      "art-76",
+      "Artículo 76. Fabricación de medicamentos."
+    ],
+    [
+      "BOE-A-2011-13384",
+      "title5",
+      "art-68",
+      "Artículo 68. Contenido de la asistencia sanitaria por e"
+    ],
+    [
+      "BOE-A-2011-13384",
+      "title5",
+      "art-70",
+      "Artículo 70. Contenido de la asistencia sanitaria por a"
+    ],
+    [
+      "BOE-A-2011-13384",
+      "title5",
+      "art-76",
+      "Artículo 76. Contenido de la prestación farmacéutica."
+    ],
+    [
+      "BOE-A-2011-13384",
+      "title5",
+      "art-77",
+      "Artículo 77. Prescripción de medicamentos."
     ]
   ],
   "facilitandoles": [
@@ -29677,6 +30241,66 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title6",
       "art-141",
       "Artículo 141. Señales con el brazo y otras."
+    ],
+    [
+      "BOE-A-1991-18407",
+      "title1",
+      "art-6",
+      "Art. 6.º Almacenamiento, transporte y distribución."
+    ],
+    [
+      "BOE-A-2003-21340",
+      "title5",
+      "art-44",
+      "Artículo 44. Publicidad del ejercicio profesional priva"
+    ],
+    [
+      "BOE-A-2025-20206",
+      "title8",
+      "art-96",
+      "Artículo 96. Zona de limitación a la edificabilidad."
+    ],
+    [
+      "BOE-A-2025-20206",
+      "title8",
+      "art-106",
+      "Artículo 106. Rótulos o carteles de actividades mercant"
+    ],
+    [
+      "BOE-A-2025-20206",
+      "title10",
+      "art-124",
+      "Artículo 124. Tipos de expedientes de autorización de o"
+    ],
+    [
+      "BOE-A-2015-13057",
+      "title3",
+      "art-89-bis",
+      "Artículo 89 bis. Política de implicación."
+    ],
+    [
+      "BOE-A-2015-13057",
+      "title3",
+      "art-89-ter",
+      "Artículo 89 ter. Publicidad relativa a la estrategia de"
+    ],
+    [
+      "BOE-A-2015-13057",
+      "title3",
+      "art-124",
+      "Artículo 124. Deber particular de información en los se"
+    ],
+    [
+      "BOE-A-2015-13057",
+      "title3",
+      "art-126",
+      "Artículo 126. Deber particular de información en los se"
+    ],
+    [
+      "BOE-A-2026-16172",
+      "title8",
+      "art-36",
+      "Artículo 36. Accesibilidad y lenguaje sencillo y no sex"
     ]
   ],
   "facilite": [
@@ -30629,6 +31253,30 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title6",
       "art-120",
       "Artículo 120. Incentivos."
+    ],
+    [
+      "BOE-A-1994-25190",
+      "title1",
+      "art-1",
+      "Artículo 1."
+    ],
+    [
+      "BOE-A-2024-15944",
+      "title2",
+      "art-5",
+      "Artículo 5. Colaboración con las comunidades autónomas "
+    ],
+    [
+      "BOE-A-2023-25766",
+      "title3",
+      "art-15",
+      "Artículo 15. Denuncia."
+    ],
+    [
+      "BOE-A-2026-16172",
+      "title7",
+      "art-33",
+      "Artículo 33. Colaboración."
     ]
   ],
   "facil": [
@@ -31099,6 +31747,24 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title2",
       "art-9",
       "Artículo 9. Requisitos de los establecimientos de fabri"
+    ],
+    [
+      "BOE-A-2025-20206",
+      "title10",
+      "art-124",
+      "Artículo 124. Tipos de expedientes de autorización de o"
+    ],
+    [
+      "BOE-A-2015-13057",
+      "title3",
+      "art-117",
+      "Artículo 117. Pólizas y tarifas de primas."
+    ],
+    [
+      "BOE-A-2026-16172",
+      "title8",
+      "art-36",
+      "Artículo 36. Accesibilidad y lenguaje sencillo y no sex"
     ]
   ],
   "faculta": [
@@ -31593,6 +32259,42 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title7",
       "art-35",
       "Artículo 35. Requisitos de las habilitaciones."
+    ],
+    [
+      "BOE-A-2021-16231",
+      "title6",
+      "art-35",
+      "Artículo 35. Régimen de ayudas a entidades locales para"
+    ],
+    [
+      "BOE-A-1992-28826",
+      "title2",
+      "art-13",
+      "Artículo 13. Módulo económico de distribución de fondos"
+    ],
+    [
+      "BOE-A-1992-28826",
+      "title9",
+      "art-98",
+      "Artículo 98. Bases y tipos de cotización a la Seguridad"
+    ],
+    [
+      "BOE-A-2003-21340",
+      "title2",
+      "art-6",
+      "Artículo 6. Licenciados sanitarios."
+    ],
+    [
+      "BOE-A-2003-21340",
+      "title2",
+      "art-7",
+      "Artículo 7. Diplomados sanitarios."
+    ],
+    [
+      "BOE-A-2007-19880",
+      "title4",
+      "art-23",
+      "Artículo 23. Facultades y antigüedad en el empleo milit"
     ]
   ],
   "facultativamente": [
@@ -31661,6 +32363,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title4",
       "art-39",
       "Artículo 39. Limitaciones a la circulación."
+    ],
+    [
+      "BOE-A-2011-13384",
+      "title2",
+      "art-11",
+      "Artículo 11. Baja, mantenimiento facultativo y suspensi"
     ]
   ],
   "facilitarles": [
@@ -31735,6 +32443,18 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title4",
       "art-69",
       "Artículo 69. Comportamiento de los demás conductores re"
+    ],
+    [
+      "BOE-A-2021-16231",
+      "title9",
+      "art-49",
+      "Artículo 49. Medidas organizativas en materia notarial "
+    ],
+    [
+      "BOE-A-2024-22928",
+      "title6",
+      "art-43",
+      "Artículo 43. Medidas en el ámbito notarial."
     ]
   ],
   "favoreceran": [
@@ -31929,6 +32649,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title2",
       "art-3",
       "Artículo 3. Principio de desarrollo territorial y urban"
+    ],
+    [
+      "BOE-A-2023-25758",
+      "title8",
+      "art-87",
+      "Artículo 87. Consejo Consultivo para la Transformación "
     ]
   ],
   "fabricas": [
@@ -32207,6 +32933,246 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title3",
       "art-28",
       "Artículo 28. Modificación de la Ley 38/1992, de 28 de d"
+    ],
+    [
+      "BOE-A-1995-18266",
+      "title2",
+      "art-15",
+      "Artículo 15. Pérdidas dentro de fábricas y depósitos fi"
+    ],
+    [
+      "BOE-A-1995-18266",
+      "title2",
+      "art-18",
+      "Artículo 18. Repercusión."
+    ],
+    [
+      "BOE-A-1995-18266",
+      "title2",
+      "art-22",
+      "Artículo 22. Documento administrativo electrónico."
+    ],
+    [
+      "BOE-A-1995-18266",
+      "title2",
+      "art-26",
+      "Artículo 26. Marcas fiscales."
+    ],
+    [
+      "BOE-A-1995-18266",
+      "title2",
+      "art-39",
+      "Artículo 39. Justificación de la circulación y tenencia"
+    ],
+    [
+      "BOE-A-1995-18266",
+      "title2",
+      "art-40",
+      "Artículo 40. Inscripción en el Registro Territorial."
+    ],
+    [
+      "BOE-A-1995-18266",
+      "title2",
+      "art-43",
+      "Artículo 43. Garantías."
+    ],
+    [
+      "BOE-A-1995-18266",
+      "title2",
+      "art-45",
+      "Artículo 45. Otras normas generales de gestión."
+    ],
+    [
+      "BOE-A-1995-18266",
+      "title2",
+      "art-46",
+      "Artículo 46. Control de actividades y locales."
+    ],
+    [
+      "BOE-A-1995-18266",
+      "title2",
+      "art-50",
+      "Artículo 50. Controles contables."
+    ],
+    [
+      "BOE-A-1995-18266",
+      "title2",
+      "art-52",
+      "Artículo 52. Tratamiento fiscal de las diferencias habi"
+    ],
+    [
+      "BOE-A-1995-18266",
+      "title2",
+      "art-55",
+      "Artículo 55. Devolución por inadecuación para consumo h"
+    ],
+    [
+      "BOE-A-1995-18266",
+      "title2",
+      "art-56",
+      "Artículo 56. Fabricación de los productos gravados."
+    ],
+    [
+      "BOE-A-1995-18266",
+      "title2",
+      "art-56-bis",
+      "Artículo 56 bis. Desalcoholización parcial de productos"
+    ],
+    [
+      "BOE-A-1995-18266",
+      "title2",
+      "art-58",
+      "Artículo 58. Instalación de fábricas y control de opera"
+    ],
+    [
+      "BOE-A-1995-18266",
+      "title2",
+      "art-60",
+      "Artículo 60. Contabilidad reglamentaria."
+    ],
+    [
+      "BOE-A-1995-18266",
+      "title2",
+      "art-61",
+      "Artículo 61. Porcentajes de pérdidas."
+    ],
+    [
+      "BOE-A-1995-18266",
+      "title2",
+      "art-65",
+      "Artículo 65. Instalación de fábricas."
+    ],
+    [
+      "BOE-A-1995-18266",
+      "title2",
+      "art-68",
+      "Artículo 68. Normas especiales de circulación."
+    ],
+    [
+      "BOE-A-1995-18266",
+      "title2",
+      "art-70",
+      "Artículo 70. Instalación de las fábricas."
+    ],
+    [
+      "BOE-A-1995-18266",
+      "title2",
+      "art-73",
+      "Artículo 73. Alcohol desnaturalizado. Normas generales."
+    ],
+    [
+      "BOE-A-1995-18266",
+      "title2",
+      "art-75-bis",
+      "Artículo 75 bis. Destrucción de residuos alcohólicos."
+    ],
+    [
+      "BOE-A-1995-18266",
+      "title2",
+      "art-75-ter",
+      "Artículo 75 ter. Regeneración de residuos alcohólicos."
+    ],
+    [
+      "BOE-A-1995-18266",
+      "title2",
+      "art-81",
+      "Artículo 81. Instalación de fábricas."
+    ],
+    [
+      "BOE-A-1995-18266",
+      "title2",
+      "art-82",
+      "Artículo 82. Declaración de trabajo."
+    ],
+    [
+      "BOE-A-1995-18266",
+      "title2",
+      "art-84",
+      "Artículo 84. Prevenciones generales en la fabricación d"
+    ],
+    [
+      "BOE-A-1995-18266",
+      "title2",
+      "art-85",
+      "Artículo 85. Contabilidad de las fábricas de alcohol."
+    ],
+    [
+      "BOE-A-1995-18266",
+      "title2",
+      "art-86",
+      "Artículo 86. Prevenciones generales en la elaboración d"
+    ],
+    [
+      "BOE-A-1995-18266",
+      "title2",
+      "art-87",
+      "Artículo 87. Contabilidad en fábricas de bebidas deriva"
+    ],
+    [
+      "BOE-A-1995-18266",
+      "title2",
+      "art-88",
+      "Artículo 88. Fabricación de extractos y concentrados al"
+    ],
+    [
+      "BOE-A-1995-18266",
+      "title2",
+      "art-89",
+      "Artículo 89. Deber de colaboración."
+    ],
+    [
+      "BOE-A-1995-18266",
+      "title2",
+      "art-90",
+      "Artículo 90. Porcentajes de pérdidas."
+    ],
+    [
+      "BOE-A-1995-18266",
+      "title2",
+      "art-108",
+      "Artículo 108. Aplicación de otros tipos reducidos."
+    ],
+    [
+      "BOE-A-1995-18266",
+      "title2",
+      "art-114",
+      "Artículo 114. Adición de marcadores."
+    ],
+    [
+      "BOE-A-1995-18266",
+      "title2",
+      "art-116",
+      "Artículo 116. Porcentajes de pérdidas admisibles en los"
+    ],
+    [
+      "BOE-A-1995-18266",
+      "title2",
+      "art-116-bis",
+      "Artículo 116 bis. Productos comprendidos en la tarifa 2"
+    ],
+    [
+      "BOE-A-1995-18266",
+      "title2",
+      "art-122",
+      "Artículo 122. Destrucción y desnaturalización de labore"
+    ],
+    [
+      "BOE-A-1995-18266",
+      "title2",
+      "art-126",
+      "Artículo 126. Contabilidad reglamentaria."
+    ],
+    [
+      "BOE-A-1995-18266",
+      "title2",
+      "art-129",
+      "Artículo 129. Normas específicas sobre la primera trans"
+    ],
+    [
+      "BOE-A-1995-18266",
+      "title2",
+      "art-130",
+      "Artículo 130. Destrucción de los productos objeto del i"
     ]
   ],
   "fabricaciones": [
@@ -32215,6 +33181,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title2",
       "art-30",
       "Artículo 30. Ejecución directa de prestaciones por la A"
+    ],
+    [
+      "BOE-A-1995-18266",
+      "title2",
+      "art-117",
+      "Artículo 117. Declaración de pequeñas fabricaciones."
     ]
   ],
   "fax": [
@@ -32473,6 +33445,18 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title11",
       "art-113",
       "Artículo 113. Infracciones en materia de productos cosm"
+    ],
+    [
+      "BOE-A-2002-22649",
+      "title4",
+      "art-55",
+      "Artículo 55. Infracciones graves."
+    ],
+    [
+      "BOE-A-2011-13384",
+      "title8",
+      "art-139",
+      "Artículo 139. Infracciones del personal al servicio de "
     ]
   ],
   "falsee": [
@@ -34063,6 +35047,78 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title3",
       "art-14",
       "Artículo 14. Sistemas internos de control de calidad."
+    ],
+    [
+      "BOE-A-2002-22649",
+      "title3",
+      "art-40",
+      "Artículo 40. Obligaciones relativas a la producción y c"
+    ],
+    [
+      "BOE-A-2020-16834",
+      "title1",
+      "art-7",
+      "Artículo 7. Centros de fabricación."
+    ],
+    [
+      "BOE-A-1995-18266",
+      "title2",
+      "art-3",
+      "Artículo 3. Perfeccionamiento fiscal."
+    ],
+    [
+      "BOE-A-1995-18266",
+      "title2",
+      "art-26",
+      "Artículo 26. Marcas fiscales."
+    ],
+    [
+      "BOE-A-1995-18266",
+      "title2",
+      "art-43",
+      "Artículo 43. Garantías."
+    ],
+    [
+      "BOE-A-1995-18266",
+      "title2",
+      "art-59",
+      "Artículo 59. Obligaciones específicas de los fabricante"
+    ],
+    [
+      "BOE-A-1995-18266",
+      "title2",
+      "art-66",
+      "Artículo 66. Obligaciones específicas de los fabricante"
+    ],
+    [
+      "BOE-A-1995-18266",
+      "title2",
+      "art-84",
+      "Artículo 84. Prevenciones generales en la fabricación d"
+    ],
+    [
+      "BOE-A-1995-18266",
+      "title2",
+      "art-86",
+      "Artículo 86. Prevenciones generales en la elaboración d"
+    ],
+    [
+      "BOE-A-1995-18266",
+      "title2",
+      "art-89",
+      "Artículo 89. Deber de colaboración."
+    ],
+    [
+      "BOE-A-1995-18266",
+      "title2",
+      "art-128",
+      "Artículo 128. Comunicaciones de fabricantes e importado"
+    ],
+    [
+      "BOE-A-2018-15139",
+      "title1",
+      "articulo-uno-modificacion-de-la-ley-19-1994-de-6-de-julio-de",
+      "Artículo uno. Modificación de la Ley 19/1994, de 6 de j"
     ]
   ],
   "fabricante": [
@@ -34803,6 +35859,78 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title5",
       "art-22",
       "Artículo 22. Inclusión de nuevos tipos de sustratos o d"
+    ],
+    [
+      "BOE-A-2002-22649",
+      "title3",
+      "art-40",
+      "Artículo 40. Obligaciones relativas a la producción y c"
+    ],
+    [
+      "BOE-A-2002-22649",
+      "title5",
+      "art-67",
+      "Artículo 67. Hecho imponible y cuantías."
+    ],
+    [
+      "BOE-A-1991-18407",
+      "title1",
+      "art-7",
+      "Art. 7.º Envasado y etiquetado."
+    ],
+    [
+      "BOE-A-1995-18266",
+      "title2",
+      "art-3",
+      "Artículo 3. Perfeccionamiento fiscal."
+    ],
+    [
+      "BOE-A-1995-18266",
+      "title2",
+      "art-43",
+      "Artículo 43. Garantías."
+    ],
+    [
+      "BOE-A-1995-18266",
+      "title2",
+      "art-58",
+      "Artículo 58. Instalación de fábricas y control de opera"
+    ],
+    [
+      "BOE-A-1995-18266",
+      "title2",
+      "art-66",
+      "Artículo 66. Obligaciones específicas de los fabricante"
+    ],
+    [
+      "BOE-A-1995-18266",
+      "title2",
+      "art-81",
+      "Artículo 81. Instalación de fábricas."
+    ],
+    [
+      "BOE-A-1995-18266",
+      "title2",
+      "art-82",
+      "Artículo 82. Declaración de trabajo."
+    ],
+    [
+      "BOE-A-1995-18266",
+      "title2",
+      "art-83",
+      "Artículo 83. Interrupción de operaciones."
+    ],
+    [
+      "BOE-A-1995-18266",
+      "title2",
+      "art-88",
+      "Artículo 88. Fabricación de extractos y concentrados al"
+    ],
+    [
+      "BOE-A-1995-18266",
+      "title2",
+      "art-128",
+      "Artículo 128. Comunicaciones de fabricantes e importado"
     ]
   ],
   "facilita": [
@@ -34937,6 +36065,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2015-13057",
+      "title3",
+      "art-124",
+      "Artículo 124. Deber particular de información en los se"
     ]
   ],
   "facilitadas": [
@@ -35089,6 +36223,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title2",
       "art-21",
       "Artículo 21. Actualización de la cartera de servicios d"
+    ],
+    [
+      "BOE-A-2003-21340",
+      "title2",
+      "art-9",
+      "Artículo 9. Relaciones interprofesionales y trabajo en "
     ]
   ],
   "favorecera": [
@@ -35223,6 +36363,18 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title6",
       "art-53",
       "Artículo 53. Sistema de información sanitaria del Siste"
+    ],
+    [
+      "BOE-A-2023-25758",
+      "title4",
+      "art-36",
+      "Artículo 36. Intercambios orientados al dato."
+    ],
+    [
+      "BOE-A-2023-25758",
+      "title4",
+      "art-56",
+      "Artículo 56. Actuaciones automatizadas."
     ]
   ],
   "fabriquen": [
@@ -35357,6 +36509,30 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "art-6-bis",
       "Artículo 6 bis. Abonos a base de nitrato amónico con al"
+    ],
+    [
+      "BOE-A-2002-22649",
+      "title4",
+      "art-56",
+      "Artículo 56. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-1995-18266",
+      "title2",
+      "art-56",
+      "Artículo 56. Fabricación de los productos gravados."
+    ],
+    [
+      "BOE-A-1995-18266",
+      "title2",
+      "art-60",
+      "Artículo 60. Contabilidad reglamentaria."
+    ],
+    [
+      "BOE-A-1995-18266",
+      "title2",
+      "art-126",
+      "Artículo 126. Contabilidad reglamentaria."
     ]
   ],
   "fabricado": [
@@ -35455,6 +36631,18 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title4",
       "art-39",
       "Artículo 39. Confirmación de la enfermedad."
+    ],
+    [
+      "BOE-A-1995-18266",
+      "title2",
+      "art-11",
+      "Artículo 11. Depósitos fiscales."
+    ],
+    [
+      "BOE-A-1995-18266",
+      "title2",
+      "art-81",
+      "Artículo 81. Instalación de fábricas."
     ]
   ],
   "facturacion": [
@@ -36911,6 +38099,366 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title3",
       "art-28",
       "Artículo 28. Modificación de la Ley 38/1992, de 28 de d"
+    ],
+    [
+      "BOE-A-1992-28826",
+      "title1",
+      "art-6",
+      "Artículo 6. De los presupuestos de los Entes referidos "
+    ],
+    [
+      "BOE-A-1995-18266",
+      "title2",
+      "art-4",
+      "Artículo 4. Exenciones en el marco de las relaciones in"
+    ],
+    [
+      "BOE-A-1995-18266",
+      "title2",
+      "art-6",
+      "Artículo 6. Normas generales sobre las devoluciones."
+    ],
+    [
+      "BOE-A-1995-18266",
+      "title2",
+      "art-8",
+      "Artículo 8. Devoluciones por introducción en fábrica o "
+    ],
+    [
+      "BOE-A-1995-18266",
+      "title2",
+      "art-10",
+      "Artículo 10. Devolución en el sistema de ventas a dista"
+    ],
+    [
+      "BOE-A-1995-18266",
+      "title2",
+      "art-11",
+      "Artículo 11. Depósitos fiscales."
+    ],
+    [
+      "BOE-A-1995-18266",
+      "title2",
+      "art-14",
+      "Artículo 14. Ultimación del régimen suspensivo."
+    ],
+    [
+      "BOE-A-1995-18266",
+      "title2",
+      "art-15",
+      "Artículo 15. Pérdidas dentro de fábricas y depósitos fi"
+    ],
+    [
+      "BOE-A-1995-18266",
+      "title2",
+      "art-18",
+      "Artículo 18. Repercusión."
+    ],
+    [
+      "BOE-A-1995-18266",
+      "title2",
+      "art-22",
+      "Artículo 22. Documento administrativo electrónico."
+    ],
+    [
+      "BOE-A-1995-18266",
+      "title2",
+      "art-26",
+      "Artículo 26. Marcas fiscales."
+    ],
+    [
+      "BOE-A-1995-18266",
+      "title2",
+      "art-27",
+      "Artículo 27. Ventas en ruta."
+    ],
+    [
+      "BOE-A-1995-18266",
+      "title2",
+      "art-31",
+      "Artículo 31. Recepción de productos que circulan al amp"
+    ],
+    [
+      "BOE-A-1995-18266",
+      "title2",
+      "art-38",
+      "Artículo 38. Reintroducción en el establecimiento de or"
+    ],
+    [
+      "BOE-A-1995-18266",
+      "title2",
+      "art-40",
+      "Artículo 40. Inscripción en el Registro Territorial."
+    ],
+    [
+      "BOE-A-1995-18266",
+      "title2",
+      "art-43",
+      "Artículo 43. Garantías."
+    ],
+    [
+      "BOE-A-1995-18266",
+      "title2",
+      "art-45",
+      "Artículo 45. Otras normas generales de gestión."
+    ],
+    [
+      "BOE-A-1995-18266",
+      "title2",
+      "art-50",
+      "Artículo 50. Controles contables."
+    ],
+    [
+      "BOE-A-1995-18266",
+      "title2",
+      "art-55",
+      "Artículo 55. Devolución por inadecuación para consumo h"
+    ],
+    [
+      "BOE-A-1995-18266",
+      "title2",
+      "art-56-bis",
+      "Artículo 56 bis. Desalcoholización parcial de productos"
+    ],
+    [
+      "BOE-A-1995-18266",
+      "title2",
+      "art-58",
+      "Artículo 58. Instalación de fábricas y control de opera"
+    ],
+    [
+      "BOE-A-1995-18266",
+      "title2",
+      "art-59",
+      "Artículo 59. Obligaciones específicas de los fabricante"
+    ],
+    [
+      "BOE-A-1995-18266",
+      "title2",
+      "art-60",
+      "Artículo 60. Contabilidad reglamentaria."
+    ],
+    [
+      "BOE-A-1995-18266",
+      "title2",
+      "art-65",
+      "Artículo 65. Instalación de fábricas."
+    ],
+    [
+      "BOE-A-1995-18266",
+      "title2",
+      "art-66",
+      "Artículo 66. Obligaciones específicas de los fabricante"
+    ],
+    [
+      "BOE-A-1995-18266",
+      "title2",
+      "art-70",
+      "Artículo 70. Instalación de las fábricas."
+    ],
+    [
+      "BOE-A-1995-18266",
+      "title2",
+      "art-73",
+      "Artículo 73. Alcohol desnaturalizado. Normas generales."
+    ],
+    [
+      "BOE-A-1995-18266",
+      "title2",
+      "art-75-bis",
+      "Artículo 75 bis. Destrucción de residuos alcohólicos."
+    ],
+    [
+      "BOE-A-1995-18266",
+      "title2",
+      "art-75-ter",
+      "Artículo 75 ter. Regeneración de residuos alcohólicos."
+    ],
+    [
+      "BOE-A-1995-18266",
+      "title2",
+      "art-81",
+      "Artículo 81. Instalación de fábricas."
+    ],
+    [
+      "BOE-A-1995-18266",
+      "title2",
+      "art-82",
+      "Artículo 82. Declaración de trabajo."
+    ],
+    [
+      "BOE-A-1995-18266",
+      "title2",
+      "art-84",
+      "Artículo 84. Prevenciones generales en la fabricación d"
+    ],
+    [
+      "BOE-A-1995-18266",
+      "title2",
+      "art-85",
+      "Artículo 85. Contabilidad de las fábricas de alcohol."
+    ],
+    [
+      "BOE-A-1995-18266",
+      "title2",
+      "art-85-bis",
+      "Artículo 85 bis. Depuración y recuperación del alcohol "
+    ],
+    [
+      "BOE-A-1995-18266",
+      "title2",
+      "art-86",
+      "Artículo 86. Prevenciones generales en la elaboración d"
+    ],
+    [
+      "BOE-A-1995-18266",
+      "title2",
+      "art-87",
+      "Artículo 87. Contabilidad en fábricas de bebidas deriva"
+    ],
+    [
+      "BOE-A-1995-18266",
+      "title2",
+      "art-88",
+      "Artículo 88. Fabricación de extractos y concentrados al"
+    ],
+    [
+      "BOE-A-1995-18266",
+      "title2",
+      "art-92",
+      "Artículo 92. Definiciones particulares."
+    ],
+    [
+      "BOE-A-1995-18266",
+      "title2",
+      "art-93",
+      "Artículo 93. Instalación de los aparatos de producción."
+    ],
+    [
+      "BOE-A-1995-18266",
+      "title2",
+      "art-95",
+      "Artículo 95. Autorización para destilar."
+    ],
+    [
+      "BOE-A-1995-18266",
+      "title2",
+      "art-96",
+      "Artículo 96. Contabilidad reglamentaria."
+    ],
+    [
+      "BOE-A-1995-18266",
+      "title2",
+      "art-97",
+      "Artículo 97. Circulación."
+    ],
+    [
+      "BOE-A-1995-18266",
+      "title2",
+      "art-100",
+      "Artículo 100. Devolución del impuesto."
+    ],
+    [
+      "BOE-A-1995-18266",
+      "title2",
+      "art-105",
+      "Artículo 105. Proyectos piloto relativos a biocarburant"
+    ],
+    [
+      "BOE-A-1995-18266",
+      "title2",
+      "art-106",
+      "Artículo 106. Aplicación del tipo reducido del epígrafe"
+    ],
+    [
+      "BOE-A-1995-18266",
+      "title2",
+      "art-108-bis",
+      "Artículo 108 bis. Productos a los que se refieren los a"
+    ],
+    [
+      "BOE-A-1995-18266",
+      "title2",
+      "art-108-ter",
+      "Artículo 108 ter. Autorizaciones especiales para realiz"
+    ],
+    [
+      "BOE-A-1995-18266",
+      "title2",
+      "art-112",
+      "Artículo 112. Devolución por productos mezclados o cont"
+    ],
+    [
+      "BOE-A-1995-18266",
+      "title2",
+      "art-114",
+      "Artículo 114. Adición de marcadores."
+    ],
+    [
+      "BOE-A-1995-18266",
+      "title2",
+      "art-115",
+      "Artículo 115. Contabilidad reglamentaria."
+    ],
+    [
+      "BOE-A-1995-18266",
+      "title2",
+      "art-116",
+      "Artículo 116. Porcentajes de pérdidas admisibles en los"
+    ],
+    [
+      "BOE-A-1995-18266",
+      "title2",
+      "art-116-bis",
+      "Artículo 116 bis. Productos comprendidos en la tarifa 2"
+    ],
+    [
+      "BOE-A-1995-18266",
+      "title2",
+      "art-117",
+      "Artículo 117. Declaración de pequeñas fabricaciones."
+    ],
+    [
+      "BOE-A-1995-18266",
+      "title2",
+      "art-122",
+      "Artículo 122. Destrucción y desnaturalización de labore"
+    ],
+    [
+      "BOE-A-1995-18266",
+      "title2",
+      "art-123",
+      "Artículo 123. Análisis científicos o de calidad."
+    ],
+    [
+      "BOE-A-1995-18266",
+      "title2",
+      "art-124",
+      "Artículo 124. Reciclado y destrucción."
+    ],
+    [
+      "BOE-A-1995-18266",
+      "title2",
+      "art-130",
+      "Artículo 130. Destrucción de los productos objeto del i"
+    ],
+    [
+      "BOE-A-1995-18266",
+      "title2",
+      "art-131",
+      "Artículo 131. Análisis científicos o de calidad."
+    ],
+    [
+      "BOE-A-1995-18266",
+      "title2",
+      "art-133",
+      "Artículo 133. Reciclado y destrucción."
+    ],
+    [
+      "BOE-A-2025-20206",
+      "title10",
+      "art-124",
+      "Artículo 124. Tipos de expedientes de autorización de o"
     ]
   ],
   "fachadas": [
@@ -37287,6 +38835,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title6",
       "art-33",
       "Artículo 33. Bonificación por rentas obtenidas en Ceuta"
+    ],
+    [
+      "BOE-A-2018-15139",
+      "title1",
+      "articulo-uno-modificacion-de-la-ley-19-1994-de-6-de-julio-de",
+      "Artículo uno. Modificación de la Ley 19/1994, de 6 de j"
     ]
   ],
   "favorablemente": [
@@ -37595,6 +39149,24 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title5",
       "art-33",
       "Artículo 33. Tramitación."
+    ],
+    [
+      "BOE-A-2021-16231",
+      "title5",
+      "art-30",
+      "Artículo 30. Bonificación extraordinaria en incentivos "
+    ],
+    [
+      "BOE-A-1992-28826",
+      "title3",
+      "art-22",
+      "Artículo 22. Personal laboral del sector público estata"
+    ],
+    [
+      "BOE-A-2025-20206",
+      "title9",
+      "art-118",
+      "Artículo 118. Estudios de delimitación de tramos urbano"
     ]
   ],
   "farmacia": [
@@ -38257,6 +39829,102 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "art-17",
       "Artículo 17. Modificación de la Ley 39/2007, de 19 de n"
+    ],
+    [
+      "BOE-A-2020-16834",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2020-16834",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2020-16834",
+      "title1",
+      "art-3",
+      "Artículo 3. Inscripción en el Registro de medicamentos,"
+    ],
+    [
+      "BOE-A-2020-16834",
+      "title1",
+      "art-4",
+      "Artículo 4. Procesos de fabricación."
+    ],
+    [
+      "BOE-A-2020-16834",
+      "title1",
+      "art-5",
+      "Artículo 5. Identificación, garantía de información y p"
+    ],
+    [
+      "BOE-A-2020-16834",
+      "title1",
+      "art-6",
+      "Artículo 6. Servicios y establecimientos farmacéuticos "
+    ],
+    [
+      "BOE-A-2020-16834",
+      "title1",
+      "art-8",
+      "Artículo 8. Instalaciones de almacenamiento y distribuc"
+    ],
+    [
+      "BOE-A-2020-16834",
+      "title1",
+      "art-9",
+      "Artículo 9. Oficinas y servicios de farmacia."
+    ],
+    [
+      "BOE-A-2020-16834",
+      "title1",
+      "art-11",
+      "Artículo 11. Sistemas de vigilancia."
+    ],
+    [
+      "BOE-A-2003-21340",
+      "title1",
+      "art-2",
+      "Artículo 2. Profesiones sanitarias tituladas."
+    ],
+    [
+      "BOE-A-2003-21340",
+      "title1",
+      "art-3",
+      "Artículo 3. Profesionales del área sanitaria de formaci"
+    ],
+    [
+      "BOE-A-2003-21340",
+      "title2",
+      "art-6",
+      "Artículo 6. Licenciados sanitarios."
+    ],
+    [
+      "BOE-A-2007-19880",
+      "title4",
+      "art-39",
+      "Artículo 39. Cuerpo Militar de Sanidad."
+    ],
+    [
+      "BOE-A-2011-13384",
+      "title5",
+      "art-78",
+      "Artículo 78. Dispensación de medicamentos."
+    ],
+    [
+      "BOE-A-2011-13384",
+      "title5",
+      "art-79",
+      "Artículo 79. Tipo de aportación económica."
+    ],
+    [
+      "BOE-A-2010-8698",
+      "title2",
+      "art-28",
+      "Artículo 28. Escala de oficiales."
     ]
   ],
   "falsificados": [
@@ -38447,6 +40115,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title4",
       "art-36",
       "Artículo 36. Formación de pregrado."
+    ],
+    [
+      "BOE-A-2011-12961",
+      "title4",
+      "art-40",
+      "Artículo 40. Derechos de las asociaciones profesionales"
     ]
   ],
   "falsificacion": [
@@ -38551,6 +40225,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title3",
       "art-20",
       "Artículo 20. Sanciones."
+    ],
+    [
+      "BOE-A-2002-22649",
+      "title4",
+      "art-57",
+      "Artículo 57. Responsabilidad por infracciones."
     ]
   ],
   "factico": [
@@ -39353,6 +41033,18 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title7",
       "art-150",
       "Artículo 150. Revocación de autorizaciones."
+    ],
+    [
+      "BOE-A-2002-22649",
+      "title4",
+      "art-55",
+      "Artículo 55. Infracciones graves."
+    ],
+    [
+      "BOE-A-2003-21340",
+      "title5",
+      "art-44",
+      "Artículo 44. Publicidad del ejercicio profesional priva"
     ]
   ],
   "farmaceuticas": [
@@ -39463,6 +41155,42 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title3",
       "art-9",
       "Artículo 9. Prestación farmacéutica del sistema especia"
+    ],
+    [
+      "BOE-A-1995-18266",
+      "title2",
+      "art-76",
+      "Artículo 76. Fabricación de medicamentos."
+    ],
+    [
+      "BOE-A-2011-13384",
+      "title5",
+      "art-61",
+      "Artículo 61. Objeto y régimen jurídico de la prestación"
+    ],
+    [
+      "BOE-A-2011-13384",
+      "title5",
+      "art-68",
+      "Artículo 68. Contenido de la asistencia sanitaria por e"
+    ],
+    [
+      "BOE-A-2011-13384",
+      "title5",
+      "art-69",
+      "Artículo 69. Contenido de la asistencia sanitaria por m"
+    ],
+    [
+      "BOE-A-2011-13384",
+      "title5",
+      "art-76",
+      "Artículo 76. Contenido de la prestación farmacéutica."
+    ],
+    [
+      "BOE-A-2018-15139",
+      "title1",
+      "articulo-uno-modificacion-de-la-ley-19-1994-de-6-de-julio-de",
+      "Artículo uno. Modificación de la Ley 19/1994, de 6 de j"
     ]
   ],
   "faltando": [
@@ -40179,6 +41907,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title7",
       "art-100-bis",
       "Artículo 100 bis. Cesión de datos a las entidades respo"
+    ],
+    [
+      "BOE-A-2011-12961",
+      "title4",
+      "art-51",
+      "Artículo 51. Derechos de los miembros del Consejo de Pe"
     ]
   ],
   "fallado": [
@@ -40569,6 +42303,36 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title7",
       "art-77",
       "Artículo 77. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2025-13409",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-1986-8176",
+      "title1",
+      "articulo-segundo",
+      "Artículo segundo."
+    ],
+    [
+      "BOE-A-1992-28826",
+      "title4",
+      "art-38",
+      "Artículo 38. Determinación inicial de pensiones de Clas"
+    ],
+    [
+      "BOE-A-2011-13384",
+      "title5",
+      "art-77",
+      "Artículo 77. Prescripción de medicamentos."
+    ],
+    [
+      "BOE-A-2023-25758",
+      "title5",
+      "art-62",
+      "Artículo 62. Puntos de acceso seguros y lugares seguros"
     ]
   ],
   "faltaren": [
@@ -40735,6 +42499,18 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title6",
       "art-78",
       "Artículo 78. Normas sobre determinación y revalorizació"
+    ],
+    [
+      "BOE-A-2024-3791",
+      "title1",
+      "art-10",
+      "Artículo 10. Dirección General de Personal."
+    ],
+    [
+      "BOE-A-2007-19880",
+      "title4",
+      "art-24",
+      "Artículo 24. Empleos con carácter honorífico."
     ]
   ],
   "falsedades": [
@@ -40943,6 +42719,24 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title7",
       "art-35",
       "Artículo 35. Requisitos de las habilitaciones."
+    ],
+    [
+      "BOE-A-2002-22649",
+      "title2",
+      "art-16",
+      "Artículo 16. Situación de emergencia fitosanitaria."
+    ],
+    [
+      "BOE-A-2025-20206",
+      "title5",
+      "art-58",
+      "Artículo 58. Servicios afectados."
+    ],
+    [
+      "BOE-A-2025-20206",
+      "title5",
+      "art-59",
+      "Artículo 59. Reposición de caminos y vías de comunicaci"
     ]
   ],
   "facilitan": [
@@ -41061,6 +42855,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title3",
       "art-18",
       "Artículo 18. Contenido del derecho."
+    ],
+    [
+      "BOE-A-2007-19880",
+      "title6",
+      "art-83",
+      "Artículo 83. Expediente de aptitud psicofísica."
     ]
   ],
   "falseando": [
@@ -41567,6 +43367,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title10",
       "art-96",
       "Artículo 96. Derecho al testamento digital."
+    ],
+    [
+      "BOE-A-2024-22928",
+      "title2",
+      "art-7",
+      "Artículo 7. Tramitación por el Consorcio de Compensació"
     ]
   ],
   "fair": [
@@ -41671,6 +43477,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title9",
       "art-85",
       "Artículo 85. Farmacia hospitalaria."
+    ],
+    [
+      "BOE-A-2020-16834",
+      "title1",
+      "art-6",
+      "Artículo 6. Servicios y establecimientos farmacéuticos "
     ]
   ],
   "fallecimientos": [
@@ -41789,6 +43601,18 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title10",
       "art-96",
       "Artículo 96. Derecho al testamento digital."
+    ],
+    [
+      "BOE-A-2024-22928",
+      "title2",
+      "art-3",
+      "Artículo 3. Ayudas destinadas a paliar daños personales"
+    ],
+    [
+      "BOE-A-2011-13384",
+      "title5",
+      "art-112",
+      "Artículo 112. Beneficiarios del subsidio."
     ]
   ],
   "fallecido": [
@@ -42211,6 +44035,30 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title3",
       "articulo-ciento-seis-bis",
       "Artículo ciento seis bis."
+    ],
+    [
+      "BOE-A-2024-22928",
+      "title2",
+      "art-3",
+      "Artículo 3. Ayudas destinadas a paliar daños personales"
+    ],
+    [
+      "BOE-A-2007-19880",
+      "title6",
+      "art-91",
+      "Artículo 91. Vacantes para el ascenso."
+    ],
+    [
+      "BOE-A-2011-13384",
+      "title4",
+      "art-51",
+      "Artículo 51. Sucesión en el ejercicio de los derechos."
+    ],
+    [
+      "BOE-A-2011-13384",
+      "title5",
+      "art-104",
+      "Artículo 104. Prestación social de Ayuda por gastos de "
     ]
   ],
   "fabriles": [
@@ -42231,6 +44079,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title4",
       "art-281",
       "Artículo 281."
+    ],
+    [
+      "BOE-A-1995-18266",
+      "title2",
+      "art-59",
+      "Artículo 59. Obligaciones específicas de los fabricante"
     ]
   ],
   "facilitasen": [
@@ -42343,6 +44197,18 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title4",
       "art-17",
       "Artículo 17. Positividad."
+    ],
+    [
+      "BOE-A-2002-22649",
+      "title3",
+      "art-37",
+      "Artículo 37. Acceso a la documentación para evitar la r"
+    ],
+    [
+      "BOE-A-1995-18266",
+      "title2",
+      "art-108-bis",
+      "Artículo 108 bis. Productos a los que se refieren los a"
     ]
   ],
   "fabricarse": [
@@ -42375,6 +44241,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title4",
       "art-52",
       "Artículo 52. Gases medicinales."
+    ],
+    [
+      "BOE-A-1995-18266",
+      "title2",
+      "art-88",
+      "Artículo 88. Fabricación de extractos y concentrados al"
     ]
   ],
   "fabricados": [
@@ -42623,6 +44495,36 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title6",
       "art-45",
       "Artículo 45. Vacunación."
+    ],
+    [
+      "BOE-A-1995-18266",
+      "title2",
+      "art-3",
+      "Artículo 3. Perfeccionamiento fiscal."
+    ],
+    [
+      "BOE-A-1995-18266",
+      "title2",
+      "art-15",
+      "Artículo 15. Pérdidas dentro de fábricas y depósitos fi"
+    ],
+    [
+      "BOE-A-1995-18266",
+      "title2",
+      "art-42",
+      "Artículo 42. Cambio de titular de los establecimientos "
+    ],
+    [
+      "BOE-A-1995-18266",
+      "title2",
+      "art-43",
+      "Artículo 43. Garantías."
+    ],
+    [
+      "BOE-A-1995-18266",
+      "title2",
+      "art-56",
+      "Artículo 56. Fabricación de los productos gravados."
     ]
   ],
   "fabricadas": [
@@ -42679,6 +44581,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title4",
       "art-11",
       "Artículo 11. Garantías de calidad."
+    ],
+    [
+      "BOE-A-1995-18266",
+      "title2",
+      "art-26",
+      "Artículo 26. Marcas fiscales."
     ]
   ],
   "fallido": [
@@ -42747,6 +44655,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title6",
       "art-146",
       "Artículo 146."
+    ],
+    [
+      "BOE-A-2003-10463",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-de-contratos-de-las-ad",
+      "Artículo único. Modificación de la Ley de Contratos de "
     ]
   ],
   "fallidos": [
@@ -43157,6 +45071,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title2",
       "art-6",
       "Artículo 6. Plazos de aplicación de los nuevos precios "
+    ],
+    [
+      "BOE-A-1995-18266",
+      "title2",
+      "art-35",
+      "Artículo 35. Circulación por ferrocarril."
     ]
   ],
   "facturados": [
@@ -43753,6 +45673,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title4",
       "art-51",
       "Artículo 51. Obligaciones en caso de accidente o avería"
+    ],
+    [
+      "BOE-A-2025-20206",
+      "title5",
+      "art-58",
+      "Artículo 58. Servicios afectados."
     ]
   ],
   "fabrique": [
@@ -43791,6 +45717,18 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title6",
       "art-63",
       "Artículo 63. Autorización del laboratorio farmacéutico."
+    ],
+    [
+      "BOE-A-2002-22649",
+      "title3",
+      "art-40",
+      "Artículo 40. Obligaciones relativas a la producción y c"
+    ],
+    [
+      "BOE-A-1995-18266",
+      "title2",
+      "art-56",
+      "Artículo 56. Fabricación de los productos gravados."
     ]
   ],
   "farmaceutico": [
@@ -44171,6 +46109,42 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title11",
       "art-71",
       "Artículo 71. Funciones."
+    ],
+    [
+      "BOE-A-2020-16834",
+      "title1",
+      "art-7",
+      "Artículo 7. Centros de fabricación."
+    ],
+    [
+      "BOE-A-2020-16834",
+      "title1",
+      "art-8",
+      "Artículo 8. Instalaciones de almacenamiento y distribuc"
+    ],
+    [
+      "BOE-A-2020-16834",
+      "title1",
+      "art-9",
+      "Artículo 9. Oficinas y servicios de farmacia."
+    ],
+    [
+      "BOE-A-2024-3791",
+      "title1",
+      "art-14",
+      "Artículo 14. Inspección General de Sanidad de la Defens"
+    ],
+    [
+      "BOE-A-2007-19880",
+      "title4",
+      "art-39",
+      "Artículo 39. Cuerpo Militar de Sanidad."
+    ],
+    [
+      "BOE-A-1995-18266",
+      "title2",
+      "art-76",
+      "Artículo 76. Fabricación de medicamentos."
     ]
   ],
   "farmacologia": [
@@ -44543,6 +46517,18 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title6",
       "art-45",
       "Artículo 45. Vacunación."
+    ],
+    [
+      "BOE-A-2020-16834",
+      "title1",
+      "art-11",
+      "Artículo 11. Sistemas de vigilancia."
+    ],
+    [
+      "BOE-A-2020-16834",
+      "title1",
+      "art-13",
+      "Artículo 13. Inspección."
     ]
   ],
   "farmacoepidemiologia": [
@@ -44613,6 +46599,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title5",
       "art-14",
       "Artículo 14. Análisis de las muestras tomadas en la exp"
+    ],
+    [
+      "BOE-A-2025-13409",
+      "title5",
+      "art-41",
+      "Artículo 41. Comisión Nacional de Coordinación del Cont"
     ]
   ],
   "farmacopeas": [
@@ -44707,6 +46699,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title4",
       "art-16",
       "Artículo 16. Programa plurianual de controles oficiales"
+    ],
+    [
+      "BOE-A-2019-2859",
+      "title2",
+      "art-5",
+      "Artículo 5. Contenido."
     ]
   ],
   "favorecedor": [
@@ -45057,6 +47055,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title2",
       "art-7",
       "Artículo 7. Faltas graves."
+    ],
+    [
+      "BOE-A-2011-13384",
+      "title2",
+      "art-19",
+      "Artículo 19. Suministro de información."
     ]
   ],
   "faltara": [
@@ -45271,6 +47275,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title5",
       "art-37",
       "Artículo 37. Alternancia de artes menores."
+    ],
+    [
+      "BOE-A-2021-16231",
+      "title7",
+      "art-39",
+      "Artículo 39. Ayudas directas para la compensación de lo"
     ]
   ],
   "faenan": [
@@ -45439,6 +47449,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title2",
       "art-8",
       "Artículo 8. Obligaciones de los interesados."
+    ],
+    [
+      "BOE-A-2007-19880",
+      "title5",
+      "art-62",
+      "Artículo 62. Cambio de escala."
     ]
   ],
   "facto": [
@@ -45791,6 +47807,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title4",
       "art-13",
       "Artículo 13. La Dirección."
+    ],
+    [
+      "BOE-A-2024-3791",
+      "title1",
+      "art-9",
+      "Artículo 9. Secretaría General Técnica."
     ]
   ],
   "factibilidad": [
@@ -45799,6 +47821,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title2",
       "art-17",
       "Artículo 17. Modalidades de Financiación."
+    ],
+    [
+      "BOE-A-2010-10313",
+      "title1",
+      "art-4",
+      "Artículo 4. Financiación."
     ]
   ],
   "farmacologica": [
@@ -45955,6 +47983,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title4",
       "art-42",
       "Artículo 42. Cálculo de la misma."
+    ],
+    [
+      "BOE-A-2011-13384",
+      "title4",
+      "art-51",
+      "Artículo 51. Sucesión en el ejercicio de los derechos."
     ]
   ],
   "fallezcan": [
@@ -46347,6 +48381,30 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title7",
       "art-99",
       "Artículo 99. Punto de contacto nacional."
+    ]
+  ],
+  "farmacoterapeuticos": [
+    [
+      "BOE-A-2003-21340",
+      "title2",
+      "art-6",
+      "Artículo 6. Licenciados sanitarios."
+    ]
+  ],
+  "fabril": [
+    [
+      "BOE-A-1995-18266",
+      "title2",
+      "art-115",
+      "Artículo 115. Contabilidad reglamentaria."
+    ]
+  ],
+  "favoreciendose": [
+    [
+      "BOE-A-2018-15139",
+      "title1",
+      "articulo-uno-modificacion-de-la-ley-19-1994-de-6-de-julio-de",
+      "Artículo uno. Modificación de la Ley 19/1994, de 6 de j"
     ]
   ]
 };

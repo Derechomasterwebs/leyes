@@ -1,7 +1,7 @@
 // Tablón cronológico de cambios normativos consolidados.
 window.BOE_TABLON_CAMBIOS = {
-  "generado": "2026-12-05T01:02:22.579989+00:00",
-  "total": 61,
+  "generado": "2026-12-05T01:32:38.666143+00:00",
+  "total": 64,
   "entradas": [
     {
       "fecha": "2026-11-28",
@@ -5972,6 +5972,372 @@ window.BOE_TABLON_CAMBIOS = {
         }
       ],
       "indiceScript": "leyes/BOE-A-2026-18203/indice.js"
+    },
+    {
+      "fecha": "2026-08-26",
+      "idBoe": "BOE-A-2026-18149",
+      "titulo": "Real Decreto 681/2026, de 25 de agosto, por el que se declara la situación de interés para la seguridad nacional en la ciudad de Ceuta.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "estado": "Nueva",
+      "proximaVigencia": "",
+      "articulosAfectados": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Declaración de la situación de interés para la Seguridad Nacional.",
+          "nota": "Ref. BOE-A-2026-18149 (vigencia 2026-08-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Definición de la crisis.",
+          "nota": "Ref. BOE-A-2026-18149 (vigencia 2026-08-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Ámbito territorial.",
+          "nota": "Ref. BOE-A-2026-18149 (vigencia 2026-08-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Duración.",
+          "nota": "Ref. BOE-A-2026-18149 (vigencia 2026-08-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Autoridad Funcional.",
+          "nota": "Ref. BOE-A-2026-18149 (vigencia 2026-08-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Competencias de la Autoridad Funcional.",
+          "nota": "Ref. BOE-A-2026-18149 (vigencia 2026-08-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Mecanismos de coordinación y gestión de crisis.",
+          "nota": "Ref. BOE-A-2026-18149 (vigencia 2026-08-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Contribución de recursos.",
+          "nota": "Ref. BOE-A-2026-18149 (vigencia 2026-08-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Obligación de colaboración.",
+          "nota": "Ref. BOE-A-2026-18149 (vigencia 2026-08-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Comunicación pública.",
+          "nota": "Ref. BOE-A-2026-18149 (vigencia 2026-08-26)",
+          "derogado": false
+        }
+      ],
+      "indiceScript": "leyes/BOE-A-2026-18149/indice.js"
+    },
+    {
+      "fecha": "2026-07-31",
+      "idBoe": "BOE-A-2026-16661",
+      "titulo": "Real Decreto 640/2026, de 29 de julio, por el que se regulan los planes de inversión de las redes de transporte y distribución de energía eléctrica.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "estado": "Nueva",
+      "proximaVigencia": "",
+      "articulosAfectados": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2026-16661 (vigencia 2026-08-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Ámbito de aplicación.",
+          "nota": "Ref. BOE-A-2026-16661 (vigencia 2026-08-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Red de distribución de energía eléctrica.",
+          "nota": "Ref. BOE-A-2026-16661 (vigencia 2026-08-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Red de transporte de energía eléctrica.",
+          "nota": "Ref. BOE-A-2026-16661 (vigencia 2026-08-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Previsión del valor del producto interior bruto.",
+          "nota": "Ref. BOE-A-2026-16661 (vigencia 2026-08-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Factor de Retardo Retributivo de la Inversión.",
+          "nota": "Ref. BOE-A-2026-16661 (vigencia 2026-08-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Límite máximo de inversión anual en la red de distribución con derecho retribución con cargo al sistema.",
+          "nota": "Ref. BOE-A-2026-16661 (vigencia 2026-08-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Planes de inversión de distribución y autorización del volumen de inversión a cargo del sistema.",
+          "nota": "Ref. BOE-A-2026-16661 (vigencia 2026-08-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Control de ejecución de los planes de inversión de distribución.",
+          "nota": "Ref. BOE-A-2026-16661 (vigencia 2026-08-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Contenido y formato detallado de los planes de inversión de distribución y de la información para el control sobre su ejecución.",
+          "nota": "Ref. BOE-A-2026-16661 (vigencia 2026-08-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Publicidad del contenido de los planes de inversión de distribución e informes de cumplimiento.",
+          "nota": "Ref. BOE-A-2026-16661 (vigencia 2026-08-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Instalaciones existentes que se incorporen a la red de distribución.",
+          "nota": "Ref. BOE-A-2026-16661 (vigencia 2026-08-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Límite máximo de inversión anual en la red de transporte con derecho a retribución con cargo al sistema.",
+          "nota": "Ref. BOE-A-2026-16661 (vigencia 2026-08-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Planes de inversión de transporte y autorización del volumen de inversión a cargo del sistema.",
+          "nota": "Ref. BOE-A-2026-16661 (vigencia 2026-08-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Control de ejecución de los planes de inversión de transporte.",
+          "nota": "Ref. BOE-A-2026-16661 (vigencia 2026-08-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Contenido y formato detallado de los planes de inversión de transporte y de la información para el control sobre su ejecución.",
+          "nota": "Ref. BOE-A-2026-16661 (vigencia 2026-08-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Publicidad del contenido de los planes de inversión de transporte.",
+          "nota": "Ref. BOE-A-2026-16661 (vigencia 2026-08-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Adecuación del contenido de los planes de inversión con la planificación de la red de transporte.",
+          "nota": "Ref. BOE-A-2026-16661 (vigencia 2026-08-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Instalaciones existentes que se incorporen a la red de transporte.",
+          "nota": "Ref. BOE-A-2026-16661 (vigencia 2026-08-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Régimen sancionador.",
+          "nota": "Ref. BOE-A-2026-16661 (vigencia 2026-08-01)",
+          "derogado": false
+        }
+      ],
+      "indiceScript": "leyes/BOE-A-2026-16661/indice.js"
+    },
+    {
+      "fecha": "2026-07-25",
+      "idBoe": "BOE-A-2026-16172",
+      "titulo": "Real Decreto 606/2026, de 22 de julio, por el que se aprueba el Estatuto de la Autoridad Independiente para la Igualdad de Trato y la No Discriminación, A.A.I.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "estado": "Nueva",
+      "proximaVigencia": "",
+      "articulosAfectados": [
+        {
+          "slug": "articulo-unico-aprobacion-del-estatuto-de-la-autoridad-indep",
+          "titulo": "Artículo único. Aprobación del Estatuto de la Autoridad Independiente para la Igualdad de Trato y la No Discriminación, A.A.I.",
+          "nota": "Ref. BOE-A-2026-16172 (vigencia 2026-07-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Naturaleza, régimen jurídico y sede.",
+          "nota": "Ref. BOE-A-2026-16172 (vigencia 2026-07-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Fines.",
+          "nota": "Ref. BOE-A-2026-16172 (vigencia 2026-07-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Autonomía e independencia.",
+          "nota": "Ref. BOE-A-2026-16172 (vigencia 2026-07-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Funciones.",
+          "nota": "Ref. BOE-A-2026-16172 (vigencia 2026-07-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Información y planificación estratégica.",
+          "nota": "Ref. BOE-A-2026-16172 (vigencia 2026-07-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Potestades administrativas.",
+          "nota": "Ref. BOE-A-2026-16172 (vigencia 2026-07-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Estructura orgánica de la Autoridad Independiente para la Igualdad de Trato y la No Discriminación, A.A.I.",
+          "nota": "Ref. BOE-A-2026-16172 (vigencia 2026-07-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. La Presidencia.",
+          "nota": "Ref. BOE-A-2026-16172 (vigencia 2026-07-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Independencia.",
+          "nota": "Ref. BOE-A-2026-16172 (vigencia 2026-07-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Funciones de la Presidencia.",
+          "nota": "Ref. BOE-A-2026-16172 (vigencia 2026-07-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Delegación de competencias de la Presidencia.",
+          "nota": "Redactado conforme a la corrección de errores publicada en BOE núm. 226, de 12 de septiembre de 2026. Ref. BOE-A-2026-19049",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Régimen de suplencia de la Presidencia.",
+          "nota": "Ref. BOE-A-2026-16172 (vigencia 2026-07-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Dirección de atención a víctimas de discriminación.",
+          "nota": "Ref. BOE-A-2026-16172 (vigencia 2026-07-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Dirección de prevención, estudios y estadísticas.",
+          "nota": "Redactadas las letras h) y j) conforme a la corrección de errores publicada en BOE núm. 226, de 12 de septiembre de 2026. Ref. BOE-A-2026-19049",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. La Secretaría General.",
+          "nota": "Redactada la letra d) del apartado 1 conforme a la corrección de errores publicada en BOE núm. 226, de 12 de septiembre de 2026. Ref. BOE-A-2026-19049",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. El Consejo Consultivo para la Igualdad de Trato y la No Discriminación.",
+          "nota": "Redactado el apartado 1 conforme a la corrección de errores publicada en BOE núm. 226, de 12 de septiembre de 2026. Ref. BOE-A-2026-19049",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Mandato y renovación del Consejo Consultivo para la Igualdad de Trato y la No Discriminación.",
+          "nota": "Ref. BOE-A-2026-16172 (vigencia 2026-07-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Funcionamiento del Consejo Consultivo para la Igualdad de Trato y la No Discriminación.",
+          "nota": "Ref. BOE-A-2026-16172 (vigencia 2026-07-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Régimen general de personal.",
+          "nota": "Redactado el apartado 2 conforme a la corrección de errores publicada en BOE núm. 226, de 12 de septiembre de 2026. Ref. BOE-A-2026-19049",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Clases de personal.",
+          "nota": "Ref. BOE-A-2026-16172 (vigencia 2026-07-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Relación de puestos de trabajo.",
+          "nota": "Ref. BOE-A-2026-16172 (vigencia 2026-07-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Retribuciones.",
+          "nota": "Redactado conforme a la corrección de errores publicada en BOE núm. 226, de 12 de septiembre de 2026. Ref. BOE-A-2026-19049",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Evaluación del desempeño.",
+          "nota": "Ref. BOE-A-2026-16172 (vigencia 2026-07-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Incompatibilidades del personal de la Autoridad.",
+          "nota": "Ref. BOE-A-2026-16172 (vigencia 2026-07-26)",
+          "derogado": false
+        }
+      ],
+      "indiceScript": "leyes/BOE-A-2026-16172/indice.js"
     },
     {
       "fecha": "2026-07-23",

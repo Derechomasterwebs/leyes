@@ -617,6 +617,12 @@ window.BOE_SEARCH_SHARDS["sg"] = {
       "title4",
       "art-16",
       "Artículo 16. Programa plurianual de controles oficiales"
+    ],
+    [
+      "BOE-A-2025-13409",
+      "title4",
+      "art-36",
+      "Artículo 36. Notificación y publicidad de la informació"
     ]
   ]
 };

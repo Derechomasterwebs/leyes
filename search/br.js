@@ -781,6 +781,48 @@ window.BOE_SEARCH_SHARDS["br"] = {
       "title5",
       "art-33",
       "Artículo 33. Sistema de balance de masa y transformació"
+    ],
+    [
+      "BOE-A-1992-28826",
+      "title7",
+      "art-81",
+      "Artículo 81. Participación de las provincias, Comunidad"
+    ],
+    [
+      "BOE-A-1995-18266",
+      "title4",
+      "art-138",
+      "Artículo 138. Inscripción en el Registro Territorial."
+    ],
+    [
+      "BOE-A-2018-15139",
+      "title1",
+      "articulo-uno-modificacion-de-la-ley-19-1994-de-6-de-julio-de",
+      "Artículo uno. Modificación de la Ley 19/1994, de 6 de j"
+    ],
+    [
+      "BOE-A-2015-13057",
+      "title3",
+      "art-128",
+      "Artículo 128. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2015-13057",
+      "title3",
+      "art-149",
+      "Artículo 149. Módulo de riesgo de suscripción del segur"
+    ],
+    [
+      "BOE-A-2015-13057",
+      "title3",
+      "art-150",
+      "Artículo 150. Módulo de riesgo de suscripción del segur"
+    ],
+    [
+      "BOE-A-2026-16661",
+      "title2",
+      "art-5",
+      "Artículo 5. Previsión del valor del producto interior b"
     ]
   ],
   "brote": [
@@ -1449,6 +1491,30 @@ window.BOE_SEARCH_SHARDS["br"] = {
       "title4",
       "art-38",
       "Artículo 38. Sospecha de la enfermedad."
+    ],
+    [
+      "BOE-A-2025-13409",
+      "title4",
+      "art-37",
+      "Artículo 37. Publicidad de incidentes y situaciones de "
+    ],
+    [
+      "BOE-A-1995-18266",
+      "title2",
+      "art-40",
+      "Artículo 40. Inscripción en el Registro Territorial."
+    ],
+    [
+      "BOE-A-2015-13057",
+      "title3",
+      "art-92",
+      "Artículo 92. Contenido del informe sobre la situación f"
+    ],
+    [
+      "BOE-A-2015-13057",
+      "title6",
+      "art-217",
+      "Artículo 217. Intervención en la liquidación."
     ]
   ],
   "brasil": [
@@ -1527,6 +1593,12 @@ window.BOE_SEARCH_SHARDS["br"] = {
       "title1",
       "art-35",
       "Artículo 35. Derogación parcial de las normas de calida"
+    ],
+    [
+      "BOE-A-2024-3791",
+      "title1",
+      "art-16",
+      "Artículo 16. Dirección General de Política de Defensa."
     ]
   ],
   "brevedad": [
@@ -1895,6 +1967,36 @@ window.BOE_SEARCH_SHARDS["br"] = {
       "title7",
       "art-93",
       "Artículo 93. Clases de procedimientos sancionadores."
+    ],
+    [
+      "BOE-A-2006-9740",
+      "title1",
+      "art-5",
+      "Artículo 5. Medidas de control en colmenas."
+    ],
+    [
+      "BOE-A-2021-16231",
+      "title4",
+      "art-13",
+      "Artículo 13. Obligaciones derivadas de contratos afecta"
+    ],
+    [
+      "BOE-A-2024-22928",
+      "title6",
+      "art-47",
+      "Artículo 47. Obligaciones derivadas de contratos afecta"
+    ],
+    [
+      "BOE-A-2025-20206",
+      "title8",
+      "art-101",
+      "Artículo 101. Limitaciones a la circulación."
+    ],
+    [
+      "BOE-A-2025-20206",
+      "title10",
+      "art-123",
+      "Artículo 123. Situaciones de emergencia."
     ]
   ],
   "brigada": [
@@ -1909,6 +2011,78 @@ window.BOE_SEARCH_SHARDS["br"] = {
       "title2",
       "art-5",
       "Artículo 5. Reclasificación de Personal de las Fuerzas "
+    ],
+    [
+      "BOE-A-1992-28826",
+      "title3",
+      "art-25",
+      "Artículo 25. Retribuciones del personal de las Fuerzas "
+    ],
+    [
+      "BOE-A-2007-19880",
+      "title2",
+      "art-14",
+      "Artículo 14. De los Consejos Superiores del Ejército de"
+    ],
+    [
+      "BOE-A-2007-19880",
+      "title4",
+      "art-21",
+      "Artículo 21. Empleos militares."
+    ],
+    [
+      "BOE-A-2007-19880",
+      "title4",
+      "art-37",
+      "Artículo 37. Cuerpo Jurídico Militar."
+    ],
+    [
+      "BOE-A-2007-19880",
+      "title4",
+      "art-40",
+      "Artículo 40. Cuerpo de Músicas Militares."
+    ],
+    [
+      "BOE-A-2007-19880",
+      "title6",
+      "art-75",
+      "Artículo 75. Desarrollo de la carrera."
+    ],
+    [
+      "BOE-A-2007-19880",
+      "title6",
+      "art-87",
+      "Artículo 87. Órganos de evaluación."
+    ],
+    [
+      "BOE-A-2007-19880",
+      "title6",
+      "art-89",
+      "Artículo 89. Ascenso a los diferentes empleos."
+    ],
+    [
+      "BOE-A-2007-19880",
+      "title6",
+      "art-90",
+      "Artículo 90. Condiciones para el ascenso."
+    ],
+    [
+      "BOE-A-2007-19880",
+      "title6",
+      "art-93",
+      "Artículo 93. Evaluaciones para el ascenso por elección."
+    ],
+    [
+      "BOE-A-2007-19880",
+      "title6",
+      "art-97",
+      "Artículo 97. Concesión de los ascensos."
+    ],
+    [
+      "BOE-A-2007-19880",
+      "title6",
+      "art-113",
+      "Artículo 113. Situación de reserva."
     ]
   ],
   "brigadas": [
@@ -2147,6 +2321,18 @@ window.BOE_SEARCH_SHARDS["br"] = {
       "title7",
       "art-125",
       "Artículo 125. Retenciones a practicar a las Entidades l"
+    ],
+    [
+      "BOE-A-2015-13057",
+      "title3",
+      "art-48",
+      "Artículo 48. Cálculo de las provisiones técnicas: princ"
+    ],
+    [
+      "BOE-A-2015-13057",
+      "title3",
+      "art-128",
+      "Artículo 128. Ámbito de aplicación."
     ]
   ],
   "bruta": [
@@ -2377,6 +2563,24 @@ window.BOE_SEARCH_SHARDS["br"] = {
       "title3",
       "art-23",
       "Artículo 23. Personal laboral del sector público estata"
+    ],
+    [
+      "BOE-A-1992-28826",
+      "title3",
+      "art-22",
+      "Artículo 22. Personal laboral del sector público estata"
+    ],
+    [
+      "BOE-A-1992-28826",
+      "title8",
+      "art-97",
+      "Artículo 97. Agencia Estatal de Administración Tributar"
+    ],
+    [
+      "BOE-A-2021-15773",
+      "title1",
+      "art-6",
+      "Artículo 6. Instrucción."
     ]
   ],
   "brinda": [
@@ -2417,6 +2621,12 @@ window.BOE_SEARCH_SHARDS["br"] = {
       "title3",
       "art-7",
       "Artículo 7. Valores límite de emisión y medidas técnica"
+    ],
+    [
+      "BOE-A-1991-18407",
+      "title1",
+      "art-5",
+      "Art. 5.º Temperaturas y tolerancias."
     ]
   ],
   "brillo": [
@@ -2547,6 +2757,12 @@ window.BOE_SEARCH_SHARDS["br"] = {
       "title3",
       "art-68",
       "Artículo 68. Contenido del informe de control."
+    ],
+    [
+      "BOE-A-2025-13409",
+      "title4",
+      "art-35",
+      "Artículo 35. Medidas en situaciones de riesgo o de sosp"
     ]
   ],
   "breistchwaz": [
@@ -2695,6 +2911,18 @@ window.BOE_SEARCH_SHARDS["br"] = {
       "title4",
       "art-56",
       "Artículo 56. Contratos de cesión de derechos de usos de"
+    ],
+    [
+      "BOE-A-2015-13057",
+      "title3",
+      "art-128",
+      "Artículo 128. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2015-13057",
+      "title4",
+      "art-161",
+      "Artículo 161. Limitación de la presentación de informac"
     ]
   ],
   "brazoladas": [
@@ -2995,6 +3223,12 @@ window.BOE_SEARCH_SHARDS["br"] = {
       "title4",
       "art-9",
       "Artículo 9. Investigación epidemiológica de los brotes "
+    ],
+    [
+      "BOE-A-2015-13057",
+      "title3",
+      "art-73",
+      "Artículo 73. Módulo de riesgo de suscripción del seguro"
     ]
   ],
   "bromo": [
@@ -3165,6 +3399,12 @@ window.BOE_SEARCH_SHARDS["br"] = {
       "title4",
       "art-53",
       "Artículo 53. Reducción de velocidad."
+    ],
+    [
+      "BOE-A-2015-13057",
+      "title6",
+      "art-212",
+      "Artículo 212. Situaciones adversas excepcionales y cont"
     ]
   ],
   "bruscamente": [
@@ -3179,6 +3419,190 @@ window.BOE_SEARCH_SHARDS["br"] = {
       "title4",
       "art-26",
       "Artículo 26. Cesión de paso e intersecciones."
+    ]
+  ],
+  "bridas": [
+    [
+      "BOE-A-1995-18266",
+      "title2",
+      "art-56-bis",
+      "Artículo 56 bis. Desalcoholización parcial de productos"
+    ],
+    [
+      "BOE-A-1995-18266",
+      "title2",
+      "art-81",
+      "Artículo 81. Instalación de fábricas."
+    ]
+  ],
+  "bravas": [
+    [
+      "BOE-A-2015-12739",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2015-12739",
+      "title2",
+      "art-2",
+      "Artículo 2. Identificación de los títulos de Técnico De"
+    ],
+    [
+      "BOE-A-2015-12739",
+      "title2",
+      "art-3",
+      "Artículo 3. Organización de las enseñanzas conducentes "
+    ],
+    [
+      "BOE-A-2015-12739",
+      "title2",
+      "art-5",
+      "Artículo 5. Organización de las enseñanzas conducentes "
+    ],
+    [
+      "BOE-A-2015-12739",
+      "title2",
+      "art-6",
+      "Artículo 6. Especializaciones de los títulos de Técnico"
+    ],
+    [
+      "BOE-A-2015-12739",
+      "title3",
+      "art-7",
+      "Artículo 7. Perfil profesional de los ciclos inicial de"
+    ],
+    [
+      "BOE-A-2015-12739",
+      "title3",
+      "art-8",
+      "Artículo 8. Competencia general del ciclo inicial de gr"
+    ],
+    [
+      "BOE-A-2015-12739",
+      "title3",
+      "art-9",
+      "Artículo 9. Competencias profesionales, personales y so"
+    ],
+    [
+      "BOE-A-2015-12739",
+      "title3",
+      "art-10",
+      "Artículo 10. Relación de cualificaciones y unidades de "
+    ],
+    [
+      "BOE-A-2015-12739",
+      "title3",
+      "art-12",
+      "Artículo 12. Competencia general del ciclo final de gra"
+    ],
+    [
+      "BOE-A-2015-12739",
+      "title3",
+      "art-13",
+      "Artículo 13. Competencias profesionales, personales y s"
+    ],
+    [
+      "BOE-A-2015-12739",
+      "title3",
+      "art-14",
+      "Artículo 14. Entorno profesional, laboral y deportivo d"
+    ],
+    [
+      "BOE-A-2015-12739",
+      "title3",
+      "art-18",
+      "Artículo 18. Competencia general del ciclo final de gra"
+    ],
+    [
+      "BOE-A-2015-12739",
+      "title3",
+      "art-19",
+      "Artículo 19. Competencias profesionales, personales y s"
+    ],
+    [
+      "BOE-A-2015-12739",
+      "title3",
+      "art-20",
+      "Artículo 20. Entorno profesional, laboral y deportivo d"
+    ],
+    [
+      "BOE-A-2015-12739",
+      "title3",
+      "art-21",
+      "Artículo 21. Relación de cualificaciones y unidades de "
+    ],
+    [
+      "BOE-A-2015-12739",
+      "title4",
+      "art-22",
+      "Artículo 22. Estructura del ciclo inicial de grado medi"
+    ],
+    [
+      "BOE-A-2015-12739",
+      "title4",
+      "art-23",
+      "Artículo 23. Ratio profesor/alumno."
+    ],
+    [
+      "BOE-A-2015-12739",
+      "title4",
+      "art-24",
+      "Artículo 24. Módulo de formación práctica."
+    ],
+    [
+      "BOE-A-2015-12739",
+      "title4",
+      "art-26",
+      "Artículo 26. Espacios y equipamientos deportivos."
+    ],
+    [
+      "BOE-A-2015-12739",
+      "title5",
+      "art-27",
+      "Artículo 27. Requisitos generales de acceso a los ciclo"
+    ],
+    [
+      "BOE-A-2015-12739",
+      "title5",
+      "art-29",
+      "Artículo 29. Requisitos de acceso específicos a los cic"
+    ],
+    [
+      "BOE-A-2015-12739",
+      "title5",
+      "art-30",
+      "Artículo 30. Efectos y vigencia de las pruebas de carác"
+    ],
+    [
+      "BOE-A-2015-12739",
+      "title5",
+      "art-31",
+      "Artículo 31. Exención de la superación de la prueba de "
+    ],
+    [
+      "BOE-A-2015-12739",
+      "title5",
+      "art-33",
+      "Artículo 33. Composición y perfil del tribunal de la pr"
+    ],
+    [
+      "BOE-A-2015-12739",
+      "title6",
+      "art-35",
+      "Artículo 35. Requisitos de titulación del profesorado e"
+    ],
+    [
+      "BOE-A-2015-12739",
+      "title7",
+      "art-37",
+      "Artículo 37. Acceso a otros estudios."
+    ],
+    [
+      "BOE-A-2015-12739",
+      "title7",
+      "art-38",
+      "Artículo 38. Convalidación de estas enseñanzas."
     ]
   ]
 };

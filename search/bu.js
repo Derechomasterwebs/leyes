@@ -3217,6 +3217,60 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title7",
       "art-100-bis",
       "Artículo 100 bis. Cesión de datos a las entidades respo"
+    ],
+    [
+      "BOE-A-2002-22649",
+      "title3",
+      "art-25",
+      "Artículo 25. Racionalización del uso de medios de defen"
+    ],
+    [
+      "BOE-A-2021-16231",
+      "title6",
+      "art-36",
+      "Artículo 36. Medidas de apoyo y cooperación para el res"
+    ],
+    [
+      "BOE-A-2021-16231",
+      "title6",
+      "art-37",
+      "Artículo 37. Medidas de apoyo y cooperación para el res"
+    ],
+    [
+      "BOE-A-2024-3790",
+      "title1",
+      "art-3",
+      "Artículo 3. Secretaría General para la Innovación y Cal"
+    ],
+    [
+      "BOE-A-2024-3790",
+      "title1",
+      "art-5",
+      "Artículo 5. Gerencias Territoriales del Ministerio de l"
+    ],
+    [
+      "BOE-A-2024-3790",
+      "title1",
+      "art-7",
+      "Artículo 7. Dirección General de Seguridad Jurídica y F"
+    ],
+    [
+      "BOE-A-2018-15139",
+      "title1",
+      "articulo-uno-modificacion-de-la-ley-19-1994-de-6-de-julio-de",
+      "Artículo uno. Modificación de la Ley 19/1994, de 6 de j"
+    ],
+    [
+      "BOE-A-2023-25758",
+      "title4",
+      "art-35",
+      "Artículo 35. Principio general de orientación al dato."
+    ],
+    [
+      "BOE-A-2023-25758",
+      "title4",
+      "art-54",
+      "Artículo 54. Comunicación edictal electrónica."
     ]
   ],
   "buscan": [
@@ -5713,6 +5767,12 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title8",
       "art-91",
       "Artículo 91. Tipos impositivos reducidos."
+    ],
+    [
+      "BOE-A-2002-22649",
+      "title5",
+      "art-67",
+      "Artículo 67. Hecho imponible y cuantías."
     ]
   ],
   "bultos": [
@@ -6689,6 +6749,12 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title3",
       "art-47",
       "Artículo 47. Exclusiones en el cómputo de una participa"
+    ],
+    [
+      "BOE-A-2015-13057",
+      "title2",
+      "art-17",
+      "Artículo 17. Cómputo de las participaciones significati"
     ]
   ],
   "buceadores": [
@@ -6763,6 +6829,12 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title6",
       "art-28",
       "Artículo 28. Buques que requieren autorización expresa "
+    ],
+    [
+      "BOE-A-2024-3794",
+      "title1",
+      "art-4",
+      "Artículo 4. Dirección General de Agenda Urbana y Arquit"
     ]
   ],
   "bucodental": [
@@ -6783,6 +6855,18 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title2",
       "art-12",
       "Artículo 12. Prestación de atención primaria."
+    ],
+    [
+      "BOE-A-2003-21340",
+      "title1",
+      "art-3",
+      "Artículo 3. Profesionales del área sanitaria de formaci"
+    ],
+    [
+      "BOE-A-2003-21340",
+      "title2",
+      "art-6",
+      "Artículo 6. Licenciados sanitarios."
     ]
   ],
   "buscando": [
@@ -6839,6 +6923,18 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title5",
       "art-18",
       "Artículo 18. Proyectos educativos de los centros."
+    ],
+    [
+      "BOE-A-2015-13057",
+      "title3",
+      "art-89",
+      "Artículo 89. Normas sobre inversiones de las entidades "
+    ],
+    [
+      "BOE-A-2023-25758",
+      "title11",
+      "art-107",
+      "Artículo 107. La planificación estratégica de los recur"
     ]
   ],
   "buscaran": [
@@ -7273,6 +7369,12 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title6",
       "art-63",
       "Artículo 63. Prestación farmacéutica."
+    ],
+    [
+      "BOE-A-2011-13384",
+      "title5",
+      "art-76",
+      "Artículo 76. Contenido de la prestación farmacéutica."
     ]
   ],
   "butroe": [
@@ -7375,6 +7477,30 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title2",
       "articulo-quinto",
       "Artículo quinto."
+    ]
+  ],
+  "bum": [
+    [
+      "BOE-A-1992-28826",
+      "title7",
+      "art-80",
+      "Artículo 80. Participación de los municipios en los tri"
+    ]
+  ],
+  "bun": [
+    [
+      "BOE-A-1992-28826",
+      "title7",
+      "art-80",
+      "Artículo 80. Participación de los municipios en los tri"
+    ]
+  ],
+  "buco": [
+    [
+      "BOE-A-2003-21340",
+      "title2",
+      "art-6",
+      "Artículo 6. Licenciados sanitarios."
     ]
   ]
 };

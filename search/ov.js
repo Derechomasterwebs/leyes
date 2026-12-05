@@ -67,6 +67,18 @@ window.BOE_SEARCH_SHARDS["ov"] = {
       "title4",
       "art-42",
       "Artículo 42. Movimiento y reposición."
+    ],
+    [
+      "BOE-A-2019-2859",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2019-2859",
+      "title2",
+      "art-8",
+      "Artículo 8. Aprobación de los Programas de Cría."
     ]
   ],
   "ovino": [
@@ -424,6 +436,12 @@ window.BOE_SEARCH_SHARDS["ov"] = {
   "ovocitos": [
     [
       "BOE-A-2003-8510",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2019-2859",
       "title1",
       "art-3",
       "Artículo 3. Definiciones."

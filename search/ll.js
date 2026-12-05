@@ -421,6 +421,18 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title5",
       "art-130",
       "Artículo 130. Inmovilización del vehículo y caída de la"
+    ],
+    [
+      "BOE-A-2019-2859",
+      "title2",
+      "art-8",
+      "Artículo 8. Aprobación de los Programas de Cría."
+    ],
+    [
+      "BOE-A-2015-13057",
+      "title5",
+      "art-201",
+      "Artículo 201. Terminación de la aplicación del régimen "
     ]
   ],
   "llevara": [
@@ -2989,6 +3001,42 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-29-1994-de-24-de-nov",
       "Artículo primero. Modificación de la Ley 29/1994, de 24"
+    ],
+    [
+      "BOE-A-2021-21651",
+      "title1",
+      "art-2",
+      "Artículo 2. Procesos de estabilización de empleo tempor"
+    ],
+    [
+      "BOE-A-1995-18266",
+      "title2",
+      "art-19",
+      "Artículo 19. Régimen general de la circulación."
+    ],
+    [
+      "BOE-A-1995-18266",
+      "title2",
+      "art-33-septies",
+      "Artículo 33 septies. Pruebas de recepción alternativas."
+    ],
+    [
+      "BOE-A-1995-18266",
+      "title2",
+      "art-55",
+      "Artículo 55. Devolución por inadecuación para consumo h"
+    ],
+    [
+      "BOE-A-1995-18266",
+      "title2",
+      "art-57",
+      "Artículo 57. Disposiciones particulares en relación con"
+    ],
+    [
+      "BOE-A-1995-18266",
+      "title2",
+      "art-69",
+      "Artículo 69. Supuestos de no sujeción."
     ]
   ],
   "llevaran": [
@@ -4259,6 +4307,36 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title8",
       "art-44",
       "Artículo 44. Infracciones y sanciones."
+    ],
+    [
+      "BOE-A-2020-16834",
+      "title1",
+      "art-8",
+      "Artículo 8. Instalaciones de almacenamiento y distribuc"
+    ],
+    [
+      "BOE-A-1995-18266",
+      "title2",
+      "art-34",
+      "Artículo 34. Circulación por carretera."
+    ],
+    [
+      "BOE-A-1995-18266",
+      "title2",
+      "art-120",
+      "Artículo 120. Órganos administrativos competentes."
+    ],
+    [
+      "BOE-A-2025-20206",
+      "title5",
+      "art-58",
+      "Artículo 58. Servicios afectados."
+    ],
+    [
+      "BOE-A-2023-25758",
+      "title5",
+      "art-61",
+      "Artículo 61. Efectos de las actuaciones por videoconfer"
     ]
   ],
   "llevarse": [
@@ -7223,6 +7301,18 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title5",
       "art-31",
       "Artículo 31. Prohibición del despido."
+    ],
+    [
+      "BOE-A-2011-12961",
+      "title4",
+      "art-42",
+      "Artículo 42. Exclusiones."
+    ],
+    [
+      "BOE-A-2015-13057",
+      "title7",
+      "art-224",
+      "Artículo 224. Documentación a remitir a la Dirección Ge"
     ]
   ],
   "llegue": [
@@ -7537,6 +7627,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title4",
       "art-61",
       "Artículo 61. Paso de puentes u obras de paso señalizado"
+    ],
+    [
+      "BOE-A-2025-20206",
+      "title10",
+      "art-124",
+      "Artículo 124. Tipos de expedientes de autorización de o"
     ]
   ],
   "llevadas": [
@@ -8151,6 +8247,24 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title3",
       "art-7",
       "Artículo 7. Competencias de los municipios."
+    ],
+    [
+      "BOE-A-2025-13409",
+      "title3",
+      "art-20",
+      "Artículo 20. Organización de los controles oficiales y "
+    ],
+    [
+      "BOE-A-1995-18266",
+      "title2",
+      "art-56-bis",
+      "Artículo 56 bis. Desalcoholización parcial de productos"
+    ],
+    [
+      "BOE-A-2026-16661",
+      "title3",
+      "art-7",
+      "Artículo 7. Límite máximo de inversión anual en la red "
     ]
   ],
   "llevado": [
@@ -8765,6 +8879,42 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title6",
       "art-37",
       "Artículo 37. Inspección del cumplimiento de los requisi"
+    ],
+    [
+      "BOE-A-2021-16231",
+      "title2",
+      "art-6",
+      "Artículo 6. Ayudas a corporaciones locales por gastos o"
+    ],
+    [
+      "BOE-A-2021-16231",
+      "title2",
+      "art-7",
+      "Artículo 7. Ayudas a personas físicas o jurídicas por p"
+    ],
+    [
+      "BOE-A-2024-22928",
+      "title2",
+      "art-4",
+      "Artículo 4. Régimen de ayudas a corporaciones locales."
+    ],
+    [
+      "BOE-A-1995-18266",
+      "title2",
+      "art-33-sexies",
+      "Artículo 33 sexies. Procedimiento de recepción de produ"
+    ],
+    [
+      "BOE-A-2015-13057",
+      "title7",
+      "art-225",
+      "Artículo 225. Deber de colaboración de los antiguos adm"
+    ],
+    [
+      "BOE-A-2023-25766",
+      "title2",
+      "art-6",
+      "Artículo 6. Funcionamiento."
     ]
   ],
   "llevarla": [
@@ -8947,6 +9097,18 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title2",
       "art-8",
       "Artículo 8. Obligaciones de los interesados."
+    ],
+    [
+      "BOE-A-2002-22649",
+      "title4",
+      "art-55",
+      "Artículo 55. Infracciones graves."
+    ],
+    [
+      "BOE-A-2025-20206",
+      "title8",
+      "art-105",
+      "Artículo 105. Autorización de carteles informativos."
     ]
   ],
   "llegasen": [
@@ -9635,6 +9797,72 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title2",
       "art-2",
       "Artículo 2. Registros oficiales."
+    ],
+    [
+      "BOE-A-1995-18266",
+      "title2",
+      "art-26",
+      "Artículo 26. Marcas fiscales."
+    ],
+    [
+      "BOE-A-1995-18266",
+      "title2",
+      "art-48",
+      "Artículo 48. Régimen de intervención."
+    ],
+    [
+      "BOE-A-1995-18266",
+      "title2",
+      "art-50",
+      "Artículo 50. Controles contables."
+    ],
+    [
+      "BOE-A-1995-18266",
+      "title2",
+      "art-85",
+      "Artículo 85. Contabilidad de las fábricas de alcohol."
+    ],
+    [
+      "BOE-A-1995-18266",
+      "title2",
+      "art-96",
+      "Artículo 96. Contabilidad reglamentaria."
+    ],
+    [
+      "BOE-A-2024-3790",
+      "title1",
+      "art-7",
+      "Artículo 7. Dirección General de Seguridad Jurídica y F"
+    ],
+    [
+      "BOE-A-2024-3790",
+      "title1",
+      "art-14",
+      "Artículo 14. Dirección General de Servicios."
+    ],
+    [
+      "BOE-A-2024-15944",
+      "title3",
+      "art-25",
+      "Artículo 25. Secretaría General."
+    ],
+    [
+      "BOE-A-2015-3444",
+      "title4",
+      "art-19",
+      "Artículo 19. Oficina de Conflictos de Intereses."
+    ],
+    [
+      "BOE-A-2015-13057",
+      "title3",
+      "art-96",
+      "Artículo 96. Libros y registros contables de las entida"
+    ],
+    [
+      "BOE-A-2015-13057",
+      "title4",
+      "art-170",
+      "Artículo 170. Excusa, negativa o resistencia a la actua"
     ]
   ],
   "llega": [
@@ -10023,6 +10251,60 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-29-1994-de-24-de-nov",
       "Artículo primero. Modificación de la Ley 29/1994, de 24"
+    ],
+    [
+      "BOE-A-1995-18266",
+      "title2",
+      "art-8",
+      "Artículo 8. Devoluciones por introducción en fábrica o "
+    ],
+    [
+      "BOE-A-1995-18266",
+      "title2",
+      "art-14",
+      "Artículo 14. Ultimación del régimen suspensivo."
+    ],
+    [
+      "BOE-A-1995-18266",
+      "title2",
+      "art-28",
+      "Artículo 28. Validez de los documentos de circulación."
+    ],
+    [
+      "BOE-A-1995-18266",
+      "title2",
+      "art-33-septies",
+      "Artículo 33 septies. Pruebas de recepción alternativas."
+    ],
+    [
+      "BOE-A-1995-18266",
+      "title2",
+      "art-53",
+      "Artículo 53. Exención por obtención de vinagre."
+    ],
+    [
+      "BOE-A-1995-18266",
+      "title2",
+      "art-56-bis",
+      "Artículo 56 bis. Desalcoholización parcial de productos"
+    ],
+    [
+      "BOE-A-1995-18266",
+      "title2",
+      "art-73",
+      "Artículo 73. Alcohol desnaturalizado. Normas generales."
+    ],
+    [
+      "BOE-A-2026-16661",
+      "title4",
+      "art-15",
+      "Artículo 15. Control de ejecución de los planes de inve"
+    ],
+    [
+      "BOE-A-2023-25758",
+      "title3",
+      "art-19",
+      "Artículo 19. Sistemas de identificación admitidos por l"
     ]
   ],
   "llevaron": [
@@ -10327,6 +10609,42 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title4",
       "art-95",
       "Artículo 95. Obligaciones de los usuarios y titulares d"
+    ],
+    [
+      "BOE-A-2002-22649",
+      "title3",
+      "art-39",
+      "Artículo 39. Procedimiento de acceso a documentación."
+    ],
+    [
+      "BOE-A-1995-18266",
+      "title2",
+      "art-17",
+      "Artículo 17. Irregularidades en la circulación intracom"
+    ],
+    [
+      "BOE-A-2011-13384",
+      "title2",
+      "art-13",
+      "Artículo 13. Personal en prácticas."
+    ],
+    [
+      "BOE-A-2025-20206",
+      "title9",
+      "art-115",
+      "Artículo 115. Travesías."
+    ],
+    [
+      "BOE-A-2026-16661",
+      "title3",
+      "art-9",
+      "Artículo 9. Control de ejecución de los planes de inver"
+    ],
+    [
+      "BOE-A-2026-16661",
+      "title4",
+      "art-15",
+      "Artículo 15. Control de ejecución de los planes de inve"
     ]
   ],
   "llegaren": [
@@ -10433,6 +10751,18 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title4",
       "art-21",
       "Artículo 21. Tratamientos relacionados con la realizaci"
+    ],
+    [
+      "BOE-A-2003-10463",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-de-contratos-de-las-ad",
+      "Artículo único. Modificación de la Ley de Contratos de "
+    ],
+    [
+      "BOE-A-1995-18266",
+      "title2",
+      "art-17",
+      "Artículo 17. Irregularidades en la circulación intracom"
     ]
   ],
   "llengua": [
@@ -10805,6 +11135,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title7",
       "art-52",
       "Artículo 52. Deber de colaboración."
+    ],
+    [
+      "BOE-A-1995-18266",
+      "title2",
+      "art-58",
+      "Artículo 58. Instalación de fábricas y control de opera"
     ]
   ],
   "llamamientos": [
@@ -11085,6 +11421,54 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title6",
       "art-27",
       "Artículo 27. Programa de controles oficiales."
+    ],
+    [
+      "BOE-A-2019-2859",
+      "title2",
+      "art-5",
+      "Artículo 5. Contenido."
+    ],
+    [
+      "BOE-A-2021-16231",
+      "title2",
+      "art-6",
+      "Artículo 6. Ayudas a corporaciones locales por gastos o"
+    ],
+    [
+      "BOE-A-2024-22928",
+      "title2",
+      "art-4",
+      "Artículo 4. Régimen de ayudas a corporaciones locales."
+    ],
+    [
+      "BOE-A-1995-18266",
+      "title2",
+      "art-48",
+      "Artículo 48. Régimen de intervención."
+    ],
+    [
+      "BOE-A-1995-18266",
+      "title2",
+      "art-56-bis",
+      "Artículo 56 bis. Desalcoholización parcial de productos"
+    ],
+    [
+      "BOE-A-2015-3444",
+      "title2",
+      "art-8",
+      "Artículo 8. Recursos humanos y materiales."
+    ],
+    [
+      "BOE-A-2023-25758",
+      "title1",
+      "art-4",
+      "Artículo 4. Servicios electrónicos de la Administración"
+    ],
+    [
+      "BOE-A-2023-25758",
+      "title3",
+      "art-23",
+      "Artículo 23. Sistema de identificación seguro en videoc"
     ]
   ],
   "llamados": [
@@ -11219,6 +11603,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title2",
       "art-8",
       "Artículo 8. Información general."
+    ],
+    [
+      "BOE-A-2007-19880",
+      "title7",
+      "art-122",
+      "Artículo 122. Reservistas."
     ]
   ],
   "llamando": [
@@ -11603,6 +11993,24 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title3",
       "art-42",
       "Artículo 42. Declaración de cierre."
+    ],
+    [
+      "BOE-A-1995-18266",
+      "title2",
+      "art-53-bis",
+      "Artículo 53 bis. Exención para tiendas libres de impues"
+    ],
+    [
+      "BOE-A-2025-20206",
+      "title8",
+      "art-93",
+      "Artículo 93. Uso de la zona de servidumbre por el Minis"
+    ],
+    [
+      "BOE-A-2025-20206",
+      "title10",
+      "art-124",
+      "Artículo 124. Tipos de expedientes de autorización de o"
     ]
   ],
   "llevare": [
@@ -11839,6 +12247,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title5",
       "art-24",
       "Artículo 24. Toma de muestras."
+    ],
+    [
+      "BOE-A-1995-18266",
+      "title2",
+      "art-61",
+      "Artículo 61. Porcentajes de pérdidas."
     ]
   ],
   "llull": [
@@ -12151,6 +12565,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title4",
       "art-97",
       "Artículo 97. Detención de un vehículo en paso a nivel, "
+    ],
+    [
+      "BOE-A-1995-18266",
+      "title2",
+      "art-81",
+      "Artículo 81. Instalación de fábricas."
     ]
   ],
   "llaves": [
@@ -12231,6 +12651,30 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-29-1994-de-24-de-nov",
       "Artículo primero. Modificación de la Ley 29/1994, de 24"
+    ],
+    [
+      "BOE-A-1995-18266",
+      "title2",
+      "art-56-bis",
+      "Artículo 56 bis. Desalcoholización parcial de productos"
+    ],
+    [
+      "BOE-A-1995-18266",
+      "title2",
+      "art-81",
+      "Artículo 81. Instalación de fábricas."
+    ],
+    [
+      "BOE-A-1995-18266",
+      "title2",
+      "art-82",
+      "Artículo 82. Declaración de trabajo."
+    ],
+    [
+      "BOE-A-1995-18266",
+      "title2",
+      "art-91",
+      "Artículo 91. Requisitos de los envases."
     ]
   ],
   "llevo": [
@@ -12345,6 +12789,18 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title6",
       "art-150",
       "Artículo 150. Resolución."
+    ],
+    [
+      "BOE-A-2026-16661",
+      "title3",
+      "art-8",
+      "Artículo 8. Planes de inversión de distribución y autor"
+    ],
+    [
+      "BOE-A-2026-16661",
+      "title4",
+      "art-14",
+      "Artículo 14. Planes de inversión de transporte y autori"
     ]
   ],
   "llegarse": [
@@ -12475,6 +12931,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title1",
       "art-54",
       "Artículo 54."
+    ],
+    [
+      "BOE-A-1992-28826",
+      "title7",
+      "art-84",
+      "Artículo 84. Compensación de los beneficios fiscales co"
     ]
   ],
   "llego": [
@@ -12857,6 +13319,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title3",
       "art-29",
       "Artículo 29. Zona de dominio público."
+    ],
+    [
+      "BOE-A-2021-16231",
+      "title9",
+      "art-49",
+      "Artículo 49. Medidas organizativas en materia notarial "
     ]
   ],
   "llenador": [

@@ -52,5 +52,13 @@ window.BOE_SEARCH_SHARDS["eg"] = {
       "art-41",
       "Artículo 41. Supresión de títulos nobiliarios."
     ]
+  ],
+  "egb": [
+    [
+      "BOE-A-1992-28826",
+      "title2",
+      "art-13",
+      "Artículo 13. Módulo económico de distribución de fondos"
+    ]
   ]
 };

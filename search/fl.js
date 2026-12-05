@@ -1295,6 +1295,72 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2010-10313",
+      "title1",
+      "art-12",
+      "Artículo 12. Recursos del FIEM."
+    ],
+    [
+      "BOE-A-2018-15139",
+      "title1",
+      "articulo-uno-modificacion-de-la-ley-19-1994-de-6-de-julio-de",
+      "Artículo uno. Modificación de la Ley 19/1994, de 6 de j"
+    ],
+    [
+      "BOE-A-2015-13057",
+      "title2",
+      "art-11",
+      "Artículo 11. Programa de actividades."
+    ],
+    [
+      "BOE-A-2015-13057",
+      "title3",
+      "art-45",
+      "Artículo 45. Gestión de riesgos."
+    ],
+    [
+      "BOE-A-2015-13057",
+      "title3",
+      "art-48",
+      "Artículo 48. Cálculo de las provisiones técnicas: princ"
+    ],
+    [
+      "BOE-A-2015-13057",
+      "title3",
+      "art-55",
+      "Artículo 55. Ajuste por casamiento de flujos de la estr"
+    ],
+    [
+      "BOE-A-2015-13057",
+      "title3",
+      "art-56",
+      "Artículo 56. Cálculo del ajuste por casamiento de flujo"
+    ],
+    [
+      "BOE-A-2015-13057",
+      "title3",
+      "art-57",
+      "Artículo 57. Ajuste por volatilidad de la estructura te"
+    ],
+    [
+      "BOE-A-2015-13057",
+      "title3",
+      "art-131",
+      "Artículo 131. La provisión de seguros de vida."
+    ],
+    [
+      "BOE-A-2015-13057",
+      "title3",
+      "art-133",
+      "Artículo 133. Tablas de mortalidad, de supervivencia, d"
+    ],
+    [
+      "BOE-A-2015-13057",
+      "title3",
+      "art-148",
+      "Artículo 148. Cálculo del capital de solvencia obligato"
     ]
   ],
   "flexibilizar": [
@@ -1635,6 +1701,12 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title5",
       "art-27",
       "Artículo 27. Finalidad de la verificación de la sosteni"
+    ],
+    [
+      "BOE-A-2018-15139",
+      "title1",
+      "articulo-uno-modificacion-de-la-ley-19-1994-de-6-de-julio-de",
+      "Artículo uno. Modificación de la Ley 19/1994, de 6 de j"
     ]
   ],
   "flexible": [
@@ -2337,6 +2409,12 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title10",
       "art-89",
       "Artículo 89. Derecho a la intimidad frente al uso de di"
+    ],
+    [
+      "BOE-A-1995-25714",
+      "title1",
+      "articulo-cuarto-modificaciones-de-la-ley-organica-2-1989-de-",
+      "Artículo cuarto. Modificaciones de la Ley Orgánica 2/19"
     ]
   ],
   "fluvial": [
@@ -2615,6 +2693,18 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-1995-18266",
+      "title2",
+      "art-43",
+      "Artículo 43. Garantías."
+    ],
+    [
+      "BOE-A-2015-12739",
+      "title3",
+      "art-21",
+      "Artículo 21. Relación de cualificaciones y unidades de "
     ]
   ],
   "flujo": [
@@ -3055,6 +3145,18 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-1995-18266",
+      "title2",
+      "art-11",
+      "Artículo 11. Depósitos fiscales."
+    ],
+    [
+      "BOE-A-2018-15139",
+      "title1",
+      "articulo-uno-modificacion-de-la-ley-19-1994-de-6-de-julio-de",
+      "Artículo uno. Modificación de la Ley 19/1994, de 6 de j"
     ]
   ],
   "fluviales": [
@@ -3409,6 +3511,12 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title4",
       "art-92",
       "Artículo 92. Colocación del vehículo."
+    ],
+    [
+      "BOE-A-1991-18407",
+      "title1",
+      "art-4",
+      "Art. 4.º Sustancias congelantes."
     ]
   ],
   "fletamiento": [
@@ -3437,6 +3545,12 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title10",
       "art-44",
       "Artículo 44. Concepto de explotación agrícola, forestal"
+    ],
+    [
+      "BOE-A-2002-22649",
+      "title5",
+      "art-67",
+      "Artículo 67. Hecho imponible y cuantías."
     ]
   ],
   "fletadores": [
@@ -3709,6 +3823,24 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title3",
       "art-34",
       "Artículo 34. Prórroga de la flexibilización temporal de"
+    ],
+    [
+      "BOE-A-2021-16231",
+      "title4",
+      "art-22",
+      "Artículo 22. Consecuencias de la aplicación indebida po"
+    ],
+    [
+      "BOE-A-2021-16231",
+      "title6",
+      "art-32",
+      "Artículo 32. Flexibilización de los contratos de sumini"
+    ],
+    [
+      "BOE-A-2024-22928",
+      "title5",
+      "art-38",
+      "Artículo 38. Consecuencias de la aplicación indebida po"
     ]
   ],
   "flexibles": [
@@ -4329,6 +4461,30 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title9",
       "art-261",
       "Artículo 261. Directrices sobre fondos propios adiciona"
+    ],
+    [
+      "BOE-A-1991-18407",
+      "title1",
+      "art-5",
+      "Art. 5.º Temperaturas y tolerancias."
+    ],
+    [
+      "BOE-A-2015-13057",
+      "title3",
+      "art-71",
+      "Artículo 71. Módulo de riesgo de suscripción del seguro"
+    ],
+    [
+      "BOE-A-2015-13057",
+      "title3",
+      "art-73",
+      "Artículo 73. Módulo de riesgo de suscripción del seguro"
+    ],
+    [
+      "BOE-A-2015-13057",
+      "title3",
+      "art-124",
+      "Artículo 124. Deber particular de información en los se"
     ]
   ],
   "fluctuacion": [
@@ -4509,6 +4665,18 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title7",
       "art-76",
       "Artículo 76. Infracciones graves."
+    ],
+    [
+      "BOE-A-2025-20206",
+      "title4",
+      "art-33",
+      "Artículo 33. Proyectos de construcción."
+    ],
+    [
+      "BOE-A-2025-20206",
+      "title7",
+      "art-67",
+      "Artículo 67. Concepto de explotación."
     ]
   ],
   "flamenco": [
@@ -4835,6 +5003,12 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title4",
       "art-9",
       "Artículo 9. Estructura de ciclo de grado superior de Es"
+    ],
+    [
+      "BOE-A-2012-7706",
+      "title4",
+      "art-13",
+      "Artículo 13. Estructura de los ciclos inicial y final d"
     ]
   ],
   "fluoruro": [
@@ -4955,6 +5129,12 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title1",
       "art-3",
       "Artículo 3. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-1995-18266",
+      "title2",
+      "art-72",
+      "Artículo 72. Porcentajes de pérdidas."
     ]
   ],
   "flecha": [
@@ -4963,6 +5143,12 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title6",
       "art-146",
       "Artículo 146. Señales de indicación. Objeto y tipos."
+    ],
+    [
+      "BOE-A-2025-20206",
+      "title10",
+      "art-124",
+      "Artículo 124. Tipos de expedientes de autorización de o"
     ]
   ],
   "fli": [

@@ -55,6 +55,24 @@ window.BOE_SEARCH_SHARDS["ol"] = {
       "title1",
       "art-10",
       "Artículo 10. Contabilización de existencias mínimas de "
+    ],
+    [
+      "BOE-A-1995-18266",
+      "title2",
+      "art-11",
+      "Artículo 11. Depósitos fiscales."
+    ],
+    [
+      "BOE-A-1995-18266",
+      "title2",
+      "art-51",
+      "Artículo 51. Recuentos de existencias."
+    ],
+    [
+      "BOE-A-1995-18266",
+      "title2",
+      "art-116",
+      "Artículo 116. Porcentajes de pérdidas admisibles en los"
     ]
   ],
   "olite": [
@@ -149,6 +167,12 @@ window.BOE_SEARCH_SHARDS["ol"] = {
       "title4",
       "art-13",
       "Artículo 13. Prevención del dopaje a través de la educa"
+    ],
+    [
+      "BOE-A-1992-28826",
+      "title5",
+      "art-51",
+      "Artículo 51. Asunción por el Estado de Deuda del «Comit"
     ]
   ],
   "oleaginosos": [
@@ -393,6 +417,42 @@ window.BOE_SEARCH_SHARDS["ol"] = {
       "title1",
       "art-10",
       "Artículo 10. Mejora de la percepción de los consumidore"
+    ],
+    [
+      "BOE-A-2025-13409",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2008-4209",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y autoridad competente."
+    ],
+    [
+      "BOE-A-2008-4209",
+      "title1",
+      "art-2",
+      "Artículo 2. Paneles de catadores."
+    ],
+    [
+      "BOE-A-2008-4209",
+      "title1",
+      "art-3",
+      "Artículo 3. Paneles de catadores autorizados para la re"
+    ],
+    [
+      "BOE-A-2008-4209",
+      "title1",
+      "art-4",
+      "Artículo 4. Formación de los componentes de los paneles"
+    ],
+    [
+      "BOE-A-2008-4209",
+      "title1",
+      "art-7",
+      "Artículo 7. Ensayos de aptitud."
     ]
   ],
   "olimpicas": [
@@ -545,6 +605,12 @@ window.BOE_SEARCH_SHARDS["ol"] = {
       "title5",
       "art-24",
       "Artículo 24. Toma de muestras."
+    ],
+    [
+      "BOE-A-2025-13409",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "olimpica": [
@@ -655,6 +721,12 @@ window.BOE_SEARCH_SHARDS["ol"] = {
       "title4",
       "art-335",
       "Artículo 335 (1)."
+    ],
+    [
+      "BOE-A-2015-12739",
+      "title2",
+      "art-2",
+      "Artículo 2. Identificación de los títulos de Técnico De"
     ]
   ],
   "oleoducto": [
@@ -927,6 +999,14 @@ window.BOE_SEARCH_SHARDS["ol"] = {
       "title1",
       "art-8",
       "Artículo 8. Prácticas prohibidas."
+    ]
+  ],
+  "olefinas": [
+    [
+      "BOE-A-1995-18266",
+      "title2",
+      "art-116",
+      "Artículo 116. Porcentajes de pérdidas admisibles en los"
     ]
   ]
 };

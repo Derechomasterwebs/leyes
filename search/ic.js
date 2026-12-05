@@ -233,6 +233,30 @@ window.BOE_SEARCH_SHARDS["ic"] = {
       "title6",
       "art-86-bis",
       "Artículo 86 bis. Régimen de cobranza."
+    ],
+    [
+      "BOE-A-2010-10313",
+      "title1",
+      "art-7",
+      "Artículo 7. Gestión."
+    ],
+    [
+      "BOE-A-2024-22928",
+      "title5",
+      "art-29",
+      "Artículo 29. Aprobación de una línea de avales para la "
+    ],
+    [
+      "BOE-A-2024-22928",
+      "title5",
+      "art-37",
+      "Artículo 37. Efectos de la moratoria."
+    ],
+    [
+      "BOE-A-1992-28826",
+      "title1",
+      "art-6",
+      "Artículo 6. De los presupuestos de los Entes referidos "
     ]
   ],
   "icom": [
@@ -309,6 +333,12 @@ window.BOE_SEARCH_SHARDS["ic"] = {
       "title3",
       "art-27",
       "Artículo 27. Programa ICEX Internacionalización para em"
+    ],
+    [
+      "BOE-A-2005-20554",
+      "title1",
+      "art-2",
+      "Artículo 2. Funciones."
     ]
   ],
   "icts": [
@@ -611,6 +641,18 @@ window.BOE_SEARCH_SHARDS["ic"] = {
       "title4",
       "art-16",
       "Artículo 16. Laboratorio nacional de referencia."
+    ],
+    [
+      "BOE-A-2019-2859",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2019-2859",
+      "title2",
+      "art-18",
+      "Artículo 18. Laboratorios de genética molecular animal."
     ]
   ]
 };

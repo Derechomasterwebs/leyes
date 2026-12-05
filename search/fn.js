@@ -22,5 +22,13 @@ window.BOE_SEARCH_SHARDS["fn"] = {
       "art-4",
       "Artículo 4. Aportaciones para la financiación de actuac"
     ]
+  ],
+  "fnmt": [
+    [
+      "BOE-A-1992-28826",
+      "title1",
+      "art-6",
+      "Artículo 6. De los presupuestos de los Entes referidos "
+    ]
   ]
 };

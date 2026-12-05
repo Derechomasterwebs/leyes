@@ -3451,6 +3451,60 @@ window.BOE_SEARCH_SHARDS["ul"] = {
       "title5",
       "art-33",
       "Artículo 33. Sistema de balance de masa y transformació"
+    ],
+    [
+      "BOE-A-2002-22649",
+      "title4",
+      "art-55",
+      "Artículo 55. Infracciones graves."
+    ],
+    [
+      "BOE-A-2002-22649",
+      "title4",
+      "art-56",
+      "Artículo 56. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-1992-28826",
+      "title3",
+      "art-24",
+      "Artículo 24. Retribuciones de los funcionarios del Esta"
+    ],
+    [
+      "BOE-A-1995-18266",
+      "title2",
+      "art-11",
+      "Artículo 11. Depósitos fiscales."
+    ],
+    [
+      "BOE-A-1995-18266",
+      "title2",
+      "art-40",
+      "Artículo 40. Inscripción en el Registro Territorial."
+    ],
+    [
+      "BOE-A-1995-18266",
+      "title2",
+      "art-105",
+      "Artículo 105. Proyectos piloto relativos a biocarburant"
+    ],
+    [
+      "BOE-A-1995-18266",
+      "title2",
+      "art-129",
+      "Artículo 129. Normas específicas sobre la primera trans"
+    ],
+    [
+      "BOE-A-1995-18266",
+      "title5",
+      "art-146",
+      "Artículo 146. Inscripción en el Registro territorial."
+    ],
+    [
+      "BOE-A-2023-25758",
+      "title7",
+      "art-82",
+      "Artículo 82. Sobre las condiciones y licencias de reuti"
     ]
   ],
   "ultimar": [
@@ -3471,6 +3525,18 @@ window.BOE_SEARCH_SHARDS["ul"] = {
       "title8",
       "art-181",
       "Artículo 181. Proceso de liquidación."
+    ],
+    [
+      "BOE-A-2025-20206",
+      "title3",
+      "art-22",
+      "Artículo 22. Naturaleza, vigencia y procedimiento de ap"
+    ],
+    [
+      "BOE-A-2025-20206",
+      "title4",
+      "art-27",
+      "Artículo 27. Procedimiento de aprobación y revisión de "
     ]
   ],
   "ultimada": [
@@ -3497,6 +3563,18 @@ window.BOE_SEARCH_SHARDS["ul"] = {
       "title4",
       "art-45",
       "Artículo 45."
+    ],
+    [
+      "BOE-A-1995-18266",
+      "title2",
+      "art-14",
+      "Artículo 14. Ultimación del régimen suspensivo."
+    ],
+    [
+      "BOE-A-1995-18266",
+      "title2",
+      "art-83",
+      "Artículo 83. Interrupción de operaciones."
     ]
   ],
   "ultimas": [
@@ -4727,6 +4805,48 @@ window.BOE_SEARCH_SHARDS["ul"] = {
       "title4",
       "art-75",
       "Artículo 75. Tutela judicial y protección contra las re"
+    ],
+    [
+      "BOE-A-1995-18266",
+      "title2",
+      "art-26",
+      "Artículo 26. Marcas fiscales."
+    ],
+    [
+      "BOE-A-1995-18266",
+      "title2",
+      "art-115",
+      "Artículo 115. Contabilidad reglamentaria."
+    ],
+    [
+      "BOE-A-2011-13384",
+      "title2",
+      "art-14",
+      "Artículo 14. Beneficiarios de los mutualistas."
+    ],
+    [
+      "BOE-A-2025-20206",
+      "title6",
+      "art-65",
+      "Artículo 65. Convenios con el sector público y otros or"
+    ],
+    [
+      "BOE-A-2015-13057",
+      "title3",
+      "art-45",
+      "Artículo 45. Gestión de riesgos."
+    ],
+    [
+      "BOE-A-2015-13057",
+      "title3",
+      "art-66",
+      "Artículo 66. Procedimiento para exigencia de capital de"
+    ],
+    [
+      "BOE-A-2015-13057",
+      "title6",
+      "art-213",
+      "Artículo 213. Procedimiento de adopción de medidas de c"
     ]
   ],
   "ultimaran": [
@@ -4839,6 +4959,12 @@ window.BOE_SEARCH_SHARDS["ul"] = {
       "title1",
       "art-2",
       "Artículo 2. Definición de Estado miembro de origen."
+    ],
+    [
+      "BOE-A-1999-345",
+      "title1",
+      "art-3",
+      "Artículo 3. Cálculo de la pensión."
     ]
   ],
   "ultimacion": [
@@ -4919,6 +5045,60 @@ window.BOE_SEARCH_SHARDS["ul"] = {
       "title6",
       "art-197-quater",
       "Artículo 197 quater. Reglas generales de la tramitación"
+    ],
+    [
+      "BOE-A-1995-18266",
+      "title2",
+      "art-11",
+      "Artículo 11. Depósitos fiscales."
+    ],
+    [
+      "BOE-A-1995-18266",
+      "title2",
+      "art-14",
+      "Artículo 14. Ultimación del régimen suspensivo."
+    ],
+    [
+      "BOE-A-1995-18266",
+      "title2",
+      "art-25",
+      "Artículo 25. Documentos aduaneros."
+    ],
+    [
+      "BOE-A-1995-18266",
+      "title2",
+      "art-26",
+      "Artículo 26. Marcas fiscales."
+    ],
+    [
+      "BOE-A-1995-18266",
+      "title2",
+      "art-38",
+      "Artículo 38. Reintroducción en el establecimiento de or"
+    ],
+    [
+      "BOE-A-1995-18266",
+      "title2",
+      "art-40",
+      "Artículo 40. Inscripción en el Registro Territorial."
+    ],
+    [
+      "BOE-A-1995-18266",
+      "title2",
+      "art-83",
+      "Artículo 83. Interrupción de operaciones."
+    ],
+    [
+      "BOE-A-1995-18266",
+      "title2",
+      "art-100",
+      "Artículo 100. Devolución del impuesto."
+    ],
+    [
+      "BOE-A-1995-18266",
+      "title2",
+      "art-105",
+      "Artículo 105. Proyectos piloto relativos a biocarburant"
     ]
   ],
   "ultimen": [
@@ -5035,6 +5215,12 @@ window.BOE_SEARCH_SHARDS["ul"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2018-15139",
+      "title1",
+      "articulo-uno-modificacion-de-la-ley-19-1994-de-6-de-julio-de",
+      "Artículo uno. Modificación de la Ley 19/1994, de 6 de j"
     ]
   ],
   "ultimados": [
@@ -5173,6 +5359,36 @@ window.BOE_SEARCH_SHARDS["ul"] = {
       "title4",
       "art-77",
       "Artículo 77. Actuaciones de asistencia tributaria."
+    ],
+    [
+      "BOE-A-2007-19880",
+      "title6",
+      "art-110",
+      "Artículo 110. Situación de excedencia."
+    ],
+    [
+      "BOE-A-2007-19880",
+      "title6",
+      "art-117",
+      "Artículo 117. Renuncia a la condición de militar de car"
+    ],
+    [
+      "BOE-A-1995-18266",
+      "title2",
+      "art-14",
+      "Artículo 14. Ultimación del régimen suspensivo."
+    ],
+    [
+      "BOE-A-1995-18266",
+      "title2",
+      "art-26",
+      "Artículo 26. Marcas fiscales."
+    ],
+    [
+      "BOE-A-1995-18266",
+      "title2",
+      "art-39",
+      "Artículo 39. Justificación de la circulación y tenencia"
     ]
   ],
   "ultraperiferica": [
@@ -5277,6 +5493,12 @@ window.BOE_SEARCH_SHARDS["ul"] = {
       "title7",
       "art-129",
       "Artículo 129. Fondos de Compensación Interterritorial."
+    ],
+    [
+      "BOE-A-2018-15139",
+      "title1",
+      "articulo-uno-modificacion-de-la-ley-19-1994-de-6-de-julio-de",
+      "Artículo uno. Modificación de la Ley 19/1994, de 6 de j"
     ]
   ],
   "ultrarrapida": [
@@ -5319,6 +5541,12 @@ window.BOE_SEARCH_SHARDS["ul"] = {
       "title3",
       "art-3",
       "Artículo 3. Formas de presentación, conservación y prep"
+    ],
+    [
+      "BOE-A-1991-18407",
+      "title1",
+      "art-2",
+      "Art. 2.º Definición."
     ]
   ],
   "ultracongelado": [
@@ -5327,6 +5555,12 @@ window.BOE_SEARCH_SHARDS["ul"] = {
       "title3",
       "art-3",
       "Artículo 3. Formas de presentación, conservación y prep"
+    ],
+    [
+      "BOE-A-1991-18407",
+      "title1",
+      "art-7",
+      "Art. 7.º Envasado y etiquetado."
     ]
   ],
   "ultimadas": [
@@ -5429,6 +5663,18 @@ window.BOE_SEARCH_SHARDS["ul"] = {
       "title6",
       "art-197-quater",
       "Artículo 197 quater. Reglas generales de la tramitación"
+    ],
+    [
+      "BOE-A-1995-18266",
+      "title2",
+      "art-14",
+      "Artículo 14. Ultimación del régimen suspensivo."
+    ],
+    [
+      "BOE-A-2011-13384",
+      "title4",
+      "art-51",
+      "Artículo 51. Sucesión en el ejercicio de los derechos."
     ]
   ],
   "ultimamente": [
@@ -5529,6 +5775,12 @@ window.BOE_SEARCH_SHARDS["ul"] = {
       "title2",
       "art-37",
       "Artículo 37. Principios rectores."
+    ],
+    [
+      "BOE-A-2018-15139",
+      "title1",
+      "articulo-uno-modificacion-de-la-ley-19-1994-de-6-de-julio-de",
+      "Artículo uno. Modificación de la Ley 19/1994, de 6 de j"
     ]
   ],
   "ultraperiferico": [
@@ -5549,6 +5801,12 @@ window.BOE_SEARCH_SHARDS["ul"] = {
       "title7",
       "art-165",
       "Artículo 165. Disposiciones generales."
+    ],
+    [
+      "BOE-A-2018-15139",
+      "title1",
+      "articulo-uno-modificacion-de-la-ley-19-1994-de-6-de-julio-de",
+      "Artículo uno. Modificación de la Ley 19/1994, de 6 de j"
     ]
   ],
   "ultravioleta": [
@@ -5609,6 +5867,78 @@ window.BOE_SEARCH_SHARDS["ul"] = {
       "title15",
       "art-17-11",
       "Artículo 17. Sistema Cenia-Maestrazgo."
+    ]
+  ],
+  "ultracongelados": [
+    [
+      "BOE-A-1991-18407",
+      "title1",
+      "articulo-unico",
+      "Artículo único."
+    ],
+    [
+      "BOE-A-1991-18407",
+      "title1",
+      "art-1",
+      "Art. 1.º Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-1991-18407",
+      "title1",
+      "art-2",
+      "Art. 2.º Definición."
+    ],
+    [
+      "BOE-A-1991-18407",
+      "title1",
+      "art-3",
+      "Art. 3.º Materias primas y equipos técnicos."
+    ],
+    [
+      "BOE-A-1991-18407",
+      "title1",
+      "art-4",
+      "Art. 4.º Sustancias congelantes."
+    ],
+    [
+      "BOE-A-1991-18407",
+      "title1",
+      "art-5",
+      "Art. 5.º Temperaturas y tolerancias."
+    ],
+    [
+      "BOE-A-1991-18407",
+      "title1",
+      "art-6",
+      "Art. 6.º Almacenamiento, transporte y distribución."
+    ],
+    [
+      "BOE-A-1991-18407",
+      "title1",
+      "art-7",
+      "Art. 7.º Envasado y etiquetado."
+    ],
+    [
+      "BOE-A-1991-18407",
+      "title1",
+      "art-11",
+      "Art. 11. Toma de muestras y métodos analíticos."
+    ]
+  ],
+  "ultimandose": [
+    [
+      "BOE-A-1995-18266",
+      "title2",
+      "art-1",
+      "Artículo 1. Conceptos y definiciones"
+    ]
+  ],
+  "ultraforming": [
+    [
+      "BOE-A-1995-18266",
+      "title2",
+      "art-116",
+      "Artículo 116. Porcentajes de pérdidas admisibles en los"
     ]
   ]
 };

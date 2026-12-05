@@ -67,6 +67,12 @@ window.BOE_SEARCH_SHARDS["eh"] = {
       "title4",
       "art-25",
       "Artículo 25. Ayuda extraordinaria y temporal para sufra"
+    ],
+    [
+      "BOE-A-2024-15944",
+      "title4",
+      "art-30",
+      "Artículo 30. Contabilidad."
     ]
   ]
 };

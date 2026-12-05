@@ -709,6 +709,24 @@ window.BOE_SEARCH_SHARDS["oi"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2003-21340",
+      "title3",
+      "art-26",
+      "Artículo 26. Acreditación de centros y unidades docente"
+    ],
+    [
+      "BOE-A-2011-12961",
+      "title4",
+      "art-49",
+      "Artículo 49. Funciones del Consejo."
+    ],
+    [
+      "BOE-A-2018-15139",
+      "title1",
+      "articulo-uno-modificacion-de-la-ley-19-1994-de-6-de-julio-de",
+      "Artículo uno. Modificación de la Ley 19/1994, de 6 de j"
     ]
   ],
   "oida": [
@@ -1047,6 +1065,36 @@ window.BOE_SEARCH_SHARDS["oi"] = {
       "title2",
       "articulo-dieciocho",
       "Artículo dieciocho."
+    ],
+    [
+      "BOE-A-2002-22649",
+      "title3",
+      "art-26",
+      "Artículo 26. Inclusión de sustancias activas en la list"
+    ],
+    [
+      "BOE-A-2025-13409",
+      "title5",
+      "art-41",
+      "Artículo 41. Comisión Nacional de Coordinación del Cont"
+    ],
+    [
+      "BOE-A-1992-24853",
+      "title1",
+      "art-2",
+      "Artículo 2."
+    ],
+    [
+      "BOE-A-2003-21340",
+      "title3",
+      "art-28",
+      "Artículo 28. Comisiones Nacionales de Especialidad."
+    ],
+    [
+      "BOE-A-2003-21340",
+      "title4",
+      "art-39",
+      "Artículo 39. Homologación del reconocimiento del desarr"
     ]
   ],
   "oidos": [
@@ -1355,6 +1403,30 @@ window.BOE_SEARCH_SHARDS["oi"] = {
       "title3",
       "art-41",
       "Artículo 41."
+    ],
+    [
+      "BOE-A-2003-10463",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-de-contratos-de-las-ad",
+      "Artículo único. Modificación de la Ley de Contratos de "
+    ],
+    [
+      "BOE-A-2007-19880",
+      "title2",
+      "art-14",
+      "Artículo 14. De los Consejos Superiores del Ejército de"
+    ],
+    [
+      "BOE-A-2025-20206",
+      "title8",
+      "art-88",
+      "Artículo 88. Deslinde."
+    ],
+    [
+      "BOE-A-2023-25758",
+      "title8",
+      "art-90",
+      "Artículo 90. Consejos Generales y profesiones colegiada"
     ]
   ],
   "oidas": [
@@ -1759,6 +1831,18 @@ window.BOE_SEARCH_SHARDS["oi"] = {
       "title8",
       "art-130",
       "Artículo 130. Bases y tipos de cotización a la Segurida"
+    ],
+    [
+      "BOE-A-2002-22649",
+      "title2",
+      "art-9",
+      "Artículo 9. Medidas fitosanitarias de salvaguardia."
+    ],
+    [
+      "BOE-A-1992-28826",
+      "title2",
+      "art-13",
+      "Artículo 13. Módulo económico de distribución de fondos"
     ]
   ],
   "oicvm": [
@@ -1785,6 +1869,12 @@ window.BOE_SEARCH_SHARDS["oi"] = {
       "title8",
       "art-208",
       "Artículo 208. Instrumentos financieros no complejos."
+    ],
+    [
+      "BOE-A-2015-13057",
+      "title3",
+      "art-147",
+      "Artículo 147. Valoración de activos."
     ]
   ],
   "oirescon": [
@@ -1987,6 +2077,12 @@ window.BOE_SEARCH_SHARDS["oi"] = {
       "title4",
       "art-42",
       "Art. 42."
+    ],
+    [
+      "BOE-A-2007-19880",
+      "title6",
+      "art-97",
+      "Artículo 97. Concesión de los ascensos."
     ]
   ],
   "oiran": [

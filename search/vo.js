@@ -4209,6 +4209,36 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title4",
       "art-22",
       "Artículo 22. Composición."
+    ],
+    [
+      "BOE-A-1995-25714",
+      "title1",
+      "articulo-tercero-modificaciones-de-la-ley-organica-4-1987-de",
+      "Artículo tercero. Modificaciones de la Ley Orgánica 4/1"
+    ],
+    [
+      "BOE-A-2003-21340",
+      "title3",
+      "art-28",
+      "Artículo 28. Comisiones Nacionales de Especialidad."
+    ],
+    [
+      "BOE-A-2024-15944",
+      "title3",
+      "art-18",
+      "Artículo 18. Mandato y vacantes."
+    ],
+    [
+      "BOE-A-2005-14549",
+      "title1",
+      "art-7",
+      "Artículo 7. Vocales."
+    ],
+    [
+      "BOE-A-2005-14549",
+      "title1",
+      "art-14",
+      "Artículo 14. Cese de los miembros del Consejo."
     ]
   ],
   "vocales": [
@@ -8623,6 +8653,84 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title1",
       "art-7",
       "Artículo 7. Otras obligaciones."
+    ],
+    [
+      "BOE-A-2019-2859",
+      "title2",
+      "art-9",
+      "Artículo 9. Competencias para el reconocimiento de asoc"
+    ],
+    [
+      "BOE-A-2021-16231",
+      "title6",
+      "art-32",
+      "Artículo 32. Flexibilización de los contratos de sumini"
+    ],
+    [
+      "BOE-A-2021-16231",
+      "title9",
+      "art-49",
+      "Artículo 49. Medidas organizativas en materia notarial "
+    ],
+    [
+      "BOE-A-2024-22928",
+      "title6",
+      "art-43",
+      "Artículo 43. Medidas en el ámbito notarial."
+    ],
+    [
+      "BOE-A-2003-21340",
+      "title4",
+      "art-37",
+      "Artículo 37. Normas generales."
+    ],
+    [
+      "BOE-A-2003-21340",
+      "title4",
+      "art-38",
+      "Artículo 38. Desarrollo profesional."
+    ],
+    [
+      "BOE-A-2003-21340",
+      "title5",
+      "art-42",
+      "Artículo 42. Prestación de servicios por cuenta propia."
+    ],
+    [
+      "BOE-A-2007-19880",
+      "title6",
+      "art-95",
+      "Artículo 95. Evaluaciones para el ascenso por concurso "
+    ],
+    [
+      "BOE-A-2011-13384",
+      "title5",
+      "art-103",
+      "Artículo 103. Asistencia al jubilado."
+    ],
+    [
+      "BOE-A-2023-25758",
+      "title8",
+      "art-98",
+      "Artículo 98. Transferencia de tecnología entre administ"
+    ],
+    [
+      "BOE-A-2023-25766",
+      "title3",
+      "art-21",
+      "Artículo 21. Fase de prueba, propuesta de resolución y "
+    ],
+    [
+      "BOE-A-2023-25766",
+      "title3",
+      "art-23",
+      "Artículo 23. Solicitud de autorización judicial para la"
+    ],
+    [
+      "BOE-A-2023-25766",
+      "title3",
+      "art-25",
+      "Artículo 25. Especialidades en el caso de servicios anó"
     ]
   ],
   "voluntarias": [
@@ -9039,6 +9147,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2023-25758",
+      "title13",
+      "art-119",
+      "Artículo 119. Efectos de la evaluación del desempeño."
     ]
   ],
   "votacion": [
@@ -10195,6 +10309,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title6",
       "art-142",
       "Artículo 142. Política de implicación de las empresas d"
+    ],
+    [
+      "BOE-A-2015-13057",
+      "title3",
+      "art-89-bis",
+      "Artículo 89 bis. Política de implicación."
     ]
   ],
   "voten": [
@@ -10651,6 +10771,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title2",
       "articulo-diecinueve",
       "Artículo diecinueve."
+    ],
+    [
+      "BOE-A-2015-13057",
+      "title3",
+      "art-106",
+      "Artículo 106. Transformación de entidades aseguradoras."
     ]
   ],
   "vote": [
@@ -11125,6 +11251,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title3",
       "art-62",
       "Artículo 62. Voluntariado."
+    ],
+    [
+      "BOE-A-1992-28826",
+      "title3",
+      "art-27",
+      "Artículo 27. Retribuciones del Voluntariado Especial de"
     ]
   ],
   "vocalias": [
@@ -11493,6 +11625,72 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title4",
       "art-15",
       "Artículo 15. Comisión Nacional de Control Lechero."
+    ],
+    [
+      "BOE-A-2025-13409",
+      "title5",
+      "art-40",
+      "Artículo 40. Comisión Nacional de Coordinación del Plan"
+    ],
+    [
+      "BOE-A-2025-13409",
+      "title5",
+      "art-41",
+      "Artículo 41. Comisión Nacional de Coordinación del Cont"
+    ],
+    [
+      "BOE-A-2024-15944",
+      "title3",
+      "art-16",
+      "Artículo 16. Composición."
+    ],
+    [
+      "BOE-A-2024-15944",
+      "title3",
+      "art-17",
+      "Artículo 17. Propuesta y nombramiento."
+    ],
+    [
+      "BOE-A-2024-15944",
+      "title3",
+      "art-20",
+      "Artículo 20. Funcionamiento."
+    ],
+    [
+      "BOE-A-2015-13057",
+      "title1",
+      "art-3",
+      "Artículo 3. Junta Consultiva de Seguros y Fondos de Pen"
+    ],
+    [
+      "BOE-A-2026-16172",
+      "title4",
+      "art-16",
+      "Artículo 16. El Consejo Consultivo para la Igualdad de "
+    ],
+    [
+      "BOE-A-2026-16172",
+      "title4",
+      "art-17",
+      "Artículo 17. Mandato y renovación del Consejo Consultiv"
+    ],
+    [
+      "BOE-A-2026-16172",
+      "title4",
+      "art-18",
+      "Artículo 18. Funcionamiento del Consejo Consultivo para"
+    ],
+    [
+      "BOE-A-2026-16172",
+      "title5",
+      "art-25",
+      "Artículo 25. Deber de secreto profesional."
+    ],
+    [
+      "BOE-A-2005-14549",
+      "title1",
+      "art-4",
+      "Artículo 4. Composición."
     ]
   ],
   "vocabulario": [
@@ -11673,6 +11871,42 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title6",
       "art-91",
       "Artículo 91. Modificación del Real Decreto-ley 20/2021,"
+    ],
+    [
+      "BOE-A-2021-16231",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2021-16231",
+      "title4",
+      "art-15",
+      "Artículo 15. Objeto."
+    ],
+    [
+      "BOE-A-2021-16231",
+      "title4",
+      "art-16",
+      "Artículo 16. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2021-16231",
+      "title4",
+      "art-18",
+      "Artículo 18. Acreditación de las condiciones de pertene"
+    ],
+    [
+      "BOE-A-2021-16231",
+      "title5",
+      "art-29",
+      "Artículo 29. Medidas en materia catastral."
+    ],
+    [
+      "BOE-A-2021-16231",
+      "title9",
+      "art-52",
+      "Artículo 52. Medidas de actuación y fomento en el ámbit"
     ]
   ],
   "voluntariedad": [
@@ -11841,6 +12075,30 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title2",
       "art-52",
       "Artículo 52. Cálculo de la ayuda."
+    ],
+    [
+      "BOE-A-1995-18266",
+      "title2",
+      "art-26",
+      "Artículo 26. Marcas fiscales."
+    ],
+    [
+      "BOE-A-1995-18266",
+      "title2",
+      "art-58",
+      "Artículo 58. Instalación de fábricas y control de opera"
+    ],
+    [
+      "BOE-A-1995-18266",
+      "title2",
+      "art-64",
+      "Artículo 64. Bebidas fermentadas."
+    ],
+    [
+      "BOE-A-1995-18266",
+      "title2",
+      "art-81",
+      "Artículo 81. Instalación de fábricas."
     ]
   ],
   "volvera": [
@@ -11957,6 +12215,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title4",
       "art-35",
       "Artículo 35. Ejecución."
+    ],
+    [
+      "BOE-A-2024-22928",
+      "title3",
+      "art-16",
+      "Artículo 16. Período de ingreso del segundo plazo de Im"
     ]
   ],
   "voluntarios": [
@@ -12223,6 +12487,144 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title6",
       "art-38",
       "Artículo 38. Inspección del cumplimiento de los requisi"
+    ],
+    [
+      "BOE-A-2024-3791",
+      "title1",
+      "art-10",
+      "Artículo 10. Dirección General de Personal."
+    ],
+    [
+      "BOE-A-2024-3791",
+      "title1",
+      "art-11",
+      "Artículo 11. Dirección General de Reclutamiento y Enseñ"
+    ],
+    [
+      "BOE-A-2007-19880",
+      "title7",
+      "art-122",
+      "Artículo 122. Reservistas."
+    ],
+    [
+      "BOE-A-2007-19880",
+      "title7",
+      "art-123",
+      "Artículo 123. Incorporación de reservistas."
+    ],
+    [
+      "BOE-A-2007-19880",
+      "title7",
+      "art-125",
+      "Artículo 125. Condiciones para el ingreso de los reserv"
+    ],
+    [
+      "BOE-A-2007-19880",
+      "title7",
+      "art-126",
+      "Artículo 126. Compromiso de los reservistas voluntarios"
+    ],
+    [
+      "BOE-A-2007-19880",
+      "title7",
+      "art-127",
+      "Artículo 127. Formación de los reservistas voluntarios."
+    ],
+    [
+      "BOE-A-2007-19880",
+      "title7",
+      "art-128",
+      "Artículo 128. Empleos de los reservistas voluntarios."
+    ],
+    [
+      "BOE-A-2007-19880",
+      "title7",
+      "art-129",
+      "Artículo 129. Derechos de los reservistas voluntarios."
+    ],
+    [
+      "BOE-A-2007-19880",
+      "title7",
+      "art-130",
+      "Artículo 130. Acceso a reservistas voluntarios de los m"
+    ],
+    [
+      "BOE-A-2007-19880",
+      "title7",
+      "art-131",
+      "Artículo 131. Activación de reservistas voluntarios."
+    ],
+    [
+      "BOE-A-2007-19880",
+      "title7",
+      "art-132",
+      "Artículo 132. Régimen de personal de los reservistas vo"
+    ],
+    [
+      "BOE-A-2007-19880",
+      "title7",
+      "art-133",
+      "Artículo 133. Destinos de los reservistas voluntarios."
+    ],
+    [
+      "BOE-A-2007-19880",
+      "title7",
+      "art-134",
+      "Artículo 134. Derechos de carácter laboral y de segurid"
+    ],
+    [
+      "BOE-A-2007-19880",
+      "title7",
+      "art-135",
+      "Artículo 135. Colaboración con las Administraciones Púb"
+    ],
+    [
+      "BOE-A-2007-19880",
+      "title7",
+      "art-140",
+      "Artículo 140. Régimen de personal de los reservistas ob"
+    ],
+    [
+      "BOE-A-2011-13384",
+      "title2",
+      "art-7",
+      "Artículo 7. Incorporación a instancia de parte."
+    ],
+    [
+      "BOE-A-2011-13384",
+      "title2",
+      "art-11",
+      "Artículo 11. Baja, mantenimiento facultativo y suspensi"
+    ],
+    [
+      "BOE-A-2011-13384",
+      "title3",
+      "art-22",
+      "Artículo 22. Sujetos obligados a cotizar."
+    ],
+    [
+      "BOE-A-2011-13384",
+      "title3",
+      "art-23",
+      "Artículo 23. Nacimiento, duración y extinción de la obl"
+    ],
+    [
+      "BOE-A-2011-13384",
+      "title3",
+      "art-24",
+      "Artículo 24. Contenido de la obligación de cotizar."
+    ],
+    [
+      "BOE-A-2011-13384",
+      "title4",
+      "art-48",
+      "Artículo 48. Condiciones del derecho a las prestaciones"
+    ],
+    [
+      "BOE-A-2023-25766",
+      "title2",
+      "art-5",
+      "Artículo 5. Actuaciones para el ejercicio de su función"
     ]
   ],
   "volante": [
@@ -12507,6 +12909,18 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title4",
       "art-28",
       "Artículo 28. Levantamiento de la suspensión de los plaz"
+    ],
+    [
+      "BOE-A-2007-19880",
+      "title6",
+      "art-92",
+      "Artículo 92. Evaluaciones para el ascenso."
+    ],
+    [
+      "BOE-A-2007-19880",
+      "title6",
+      "art-96",
+      "Artículo 96. Evaluaciones para el ascenso por antigüeda"
     ]
   ],
   "votantes": [
@@ -12653,6 +13067,90 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title6",
       "art-82",
       "Artículo 82. Prórroga de los expedientes de regulación "
+    ],
+    [
+      "BOE-A-2021-16231",
+      "title3",
+      "art-9",
+      "Artículo 9. Plan Extraordinario de Empleo y Formación p"
+    ],
+    [
+      "BOE-A-2021-16231",
+      "title3",
+      "art-10",
+      "Artículo 10. Aplazamiento y moratoria en el ingreso de "
+    ],
+    [
+      "BOE-A-2021-16231",
+      "title3",
+      "art-11",
+      "Artículo 11. Disponibilidad excepcional de derechos con"
+    ],
+    [
+      "BOE-A-2021-16231",
+      "title4",
+      "art-13",
+      "Artículo 13. Obligaciones derivadas de contratos afecta"
+    ],
+    [
+      "BOE-A-2021-16231",
+      "title4",
+      "art-16",
+      "Artículo 16. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2021-16231",
+      "title5",
+      "art-25",
+      "Artículo 25. Beneficios fiscales."
+    ],
+    [
+      "BOE-A-2021-16231",
+      "title6",
+      "art-32",
+      "Artículo 32. Flexibilización de los contratos de sumini"
+    ],
+    [
+      "BOE-A-2021-16231",
+      "title6",
+      "art-33",
+      "Artículo 33. Aplazamiento de facturas correspondientes "
+    ],
+    [
+      "BOE-A-2021-16231",
+      "title6",
+      "art-34",
+      "Artículo 34. Resolución y suspensión temporal de los co"
+    ],
+    [
+      "BOE-A-2021-16231",
+      "title7",
+      "art-39",
+      "Artículo 39. Ayudas directas para la compensación de lo"
+    ],
+    [
+      "BOE-A-2021-16231",
+      "title8",
+      "art-45",
+      "Artículo 45. Ayudas destinadas a la recuperación en el "
+    ],
+    [
+      "BOE-A-2021-16231",
+      "title8",
+      "art-46",
+      "Artículo 46. Ayudas a la Comunidad Autónoma de Canarias"
+    ],
+    [
+      "BOE-A-2021-16231",
+      "title9",
+      "art-47",
+      "Artículo 47. Medidas organizativas en materia registral"
+    ],
+    [
+      "BOE-A-2021-16231",
+      "title9",
+      "art-50",
+      "Artículo 50. Subvención para financiar prestaciones bás"
     ]
   ],
   "volumenes": [
@@ -13297,6 +13795,36 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title4",
       "art-11",
       "Artículo 11. Garantías de calidad."
+    ],
+    [
+      "BOE-A-1995-18266",
+      "title2",
+      "art-11",
+      "Artículo 11. Depósitos fiscales."
+    ],
+    [
+      "BOE-A-1995-18266",
+      "title2",
+      "art-60",
+      "Artículo 60. Contabilidad reglamentaria."
+    ],
+    [
+      "BOE-A-2026-16661",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2026-16661",
+      "title3",
+      "art-9",
+      "Artículo 9. Control de ejecución de los planes de inver"
+    ],
+    [
+      "BOE-A-2026-16661",
+      "title4",
+      "art-15",
+      "Artículo 15. Control de ejecución de los planes de inve"
     ]
   ],
   "volatilidad": [
@@ -13359,6 +13887,90 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title3",
       "art-45",
       "Artículo 45. Valores unitarios de aplicación para la fi"
+    ],
+    [
+      "BOE-A-2015-13057",
+      "title3",
+      "art-45",
+      "Artículo 45. Gestión de riesgos."
+    ],
+    [
+      "BOE-A-2015-13057",
+      "title3",
+      "art-46",
+      "Artículo 46. Evaluación interna de riesgos y solvencia."
+    ],
+    [
+      "BOE-A-2015-13057",
+      "title3",
+      "art-55",
+      "Artículo 55. Ajuste por casamiento de flujos de la estr"
+    ],
+    [
+      "BOE-A-2015-13057",
+      "title3",
+      "art-57",
+      "Artículo 57. Ajuste por volatilidad de la estructura te"
+    ],
+    [
+      "BOE-A-2015-13057",
+      "title3",
+      "art-65",
+      "Artículo 65. Exigencia de capital de solvencia obligato"
+    ],
+    [
+      "BOE-A-2015-13057",
+      "title3",
+      "art-70",
+      "Artículo 70. Cálculo del capital de solvencia obligator"
+    ],
+    [
+      "BOE-A-2015-13057",
+      "title3",
+      "art-72",
+      "Artículo 72. Módulo de riesgo de suscripción del seguro"
+    ],
+    [
+      "BOE-A-2015-13057",
+      "title3",
+      "art-73",
+      "Artículo 73. Módulo de riesgo de suscripción del seguro"
+    ],
+    [
+      "BOE-A-2015-13057",
+      "title3",
+      "art-74",
+      "Artículo 74. Módulo de riesgo de mercado del capital ob"
+    ],
+    [
+      "BOE-A-2015-13057",
+      "title3",
+      "art-92",
+      "Artículo 92. Contenido del informe sobre la situación f"
+    ],
+    [
+      "BOE-A-2015-13057",
+      "title3",
+      "art-119",
+      "Artículo 119. Peculiaridades de las bases técnicas de l"
+    ],
+    [
+      "BOE-A-2015-13057",
+      "title3",
+      "art-132",
+      "Artículo 132. Tipo de interés."
+    ],
+    [
+      "BOE-A-2015-13057",
+      "title3",
+      "art-142",
+      "Artículo 142. Provisión del seguro de decesos."
+    ],
+    [
+      "BOE-A-2015-13057",
+      "title4",
+      "art-161",
+      "Artículo 161. Limitación de la presentación de informac"
     ]
   ],
   "vocaciones": [
@@ -13473,6 +14085,54 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title18",
       "art-45-5",
       "Artículo 45. Normas específicas sobre concesiones y aut"
+    ],
+    [
+      "BOE-A-1995-18266",
+      "title2",
+      "art-26",
+      "Artículo 26. Marcas fiscales."
+    ],
+    [
+      "BOE-A-1995-18266",
+      "title2",
+      "art-55",
+      "Artículo 55. Devolución por inadecuación para consumo h"
+    ],
+    [
+      "BOE-A-1995-18266",
+      "title2",
+      "art-58",
+      "Artículo 58. Instalación de fábricas y control de opera"
+    ],
+    [
+      "BOE-A-1995-18266",
+      "title2",
+      "art-64",
+      "Artículo 64. Bebidas fermentadas."
+    ],
+    [
+      "BOE-A-1995-18266",
+      "title2",
+      "art-69",
+      "Artículo 69. Supuestos de no sujeción."
+    ],
+    [
+      "BOE-A-1995-18266",
+      "title2",
+      "art-71",
+      "Artículo 71. Contabilidad reglamentaria."
+    ],
+    [
+      "BOE-A-1995-18266",
+      "title2",
+      "art-95",
+      "Artículo 95. Autorización para destilar."
+    ],
+    [
+      "BOE-A-1995-18266",
+      "title2",
+      "art-100",
+      "Artículo 100. Devolución del impuesto."
     ]
   ],
   "vocalia": [
@@ -13559,6 +14219,30 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title4",
       "art-15",
       "Artículo 15. Comisión Nacional de Control Lechero."
+    ],
+    [
+      "BOE-A-2025-13409",
+      "title5",
+      "art-40",
+      "Artículo 40. Comisión Nacional de Coordinación del Plan"
+    ],
+    [
+      "BOE-A-2015-13057",
+      "title1",
+      "art-3",
+      "Artículo 3. Junta Consultiva de Seguros y Fondos de Pen"
+    ],
+    [
+      "BOE-A-2026-16172",
+      "title4",
+      "art-17",
+      "Artículo 17. Mandato y renovación del Consejo Consultiv"
+    ],
+    [
+      "BOE-A-2005-14549",
+      "title1",
+      "art-7",
+      "Artículo 7. Vocales."
     ]
   ],
   "voluminosos": [
@@ -13611,6 +14295,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title3",
       "art-69",
       "Artículo 69. Procedimiento de reconocimiento de cualifi"
+    ],
+    [
+      "BOE-A-1991-18227",
+      "title1",
+      "art-5",
+      "Artículo 5."
     ]
   ],
   "vocacional": [
@@ -13663,6 +14353,24 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title6",
       "art-15",
       "Articulo 15. Grasas comestibles."
+    ],
+    [
+      "BOE-A-2025-13409",
+      "title2",
+      "art-11",
+      "Artículo 11. Excepciones a la recogida de suficiente ca"
+    ],
+    [
+      "BOE-A-2025-13409",
+      "title3",
+      "art-27",
+      "Artículo 27. Excepciones a la recogida de suficiente ca"
+    ],
+    [
+      "BOE-A-1995-18266",
+      "title2",
+      "art-116",
+      "Artículo 116. Porcentajes de pérdidas admisibles en los"
     ]
   ],
   "voltio": [
@@ -13931,6 +14639,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title4",
       "art-298",
       "Artículo 298."
+    ],
+    [
+      "BOE-A-2015-13057",
+      "title3",
+      "art-78",
+      "Artículo 78. Cálculo del capital de solvencia obligator"
     ]
   ],
   "volframio": [
@@ -14079,6 +14793,66 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title4",
       "art-40",
       "Artículo 40. Prohibiciones."
+    ]
+  ],
+  "volcan": [
+    [
+      "BOE-A-2021-16231",
+      "title4",
+      "art-12",
+      "Artículo 12. Ejercicio del derecho de desistimiento u o"
+    ],
+    [
+      "BOE-A-2021-16231",
+      "title4",
+      "art-13",
+      "Artículo 13. Obligaciones derivadas de contratos afecta"
+    ],
+    [
+      "BOE-A-2021-16231",
+      "title4",
+      "art-14",
+      "Artículo 14. Forma y plazos para el ejercicio de derech"
+    ],
+    [
+      "BOE-A-2021-16231",
+      "title6",
+      "art-36",
+      "Artículo 36. Medidas de apoyo y cooperación para el res"
+    ],
+    [
+      "BOE-A-2021-16231",
+      "title6",
+      "art-37",
+      "Artículo 37. Medidas de apoyo y cooperación para el res"
+    ],
+    [
+      "BOE-A-2021-16231",
+      "title8",
+      "art-46",
+      "Artículo 46. Ayudas a la Comunidad Autónoma de Canarias"
+    ],
+    [
+      "BOE-A-2021-16231",
+      "title9",
+      "art-49",
+      "Artículo 49. Medidas organizativas en materia notarial "
+    ]
+  ],
+  "volcanico": [
+    [
+      "BOE-A-2021-16231",
+      "title9",
+      "art-49",
+      "Artículo 49. Medidas organizativas en materia notarial "
+    ]
+  ],
+  "volcara": [
+    [
+      "BOE-A-1995-18266",
+      "title2",
+      "art-14",
+      "Artículo 14. Ultimación del régimen suspensivo."
     ]
   ]
 };

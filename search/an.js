@@ -4121,6 +4121,18 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title4",
       "art-35",
       "Artículo 35. Ejecución."
+    ],
+    [
+      "BOE-A-2025-20206",
+      "title8",
+      "art-91",
+      "Artículo 91. Zona de dominio público."
+    ],
+    [
+      "BOE-A-2025-20206",
+      "title10",
+      "art-124",
+      "Artículo 124. Tipos de expedientes de autorización de o"
     ]
   ],
   "anclado": [
@@ -7185,6 +7197,36 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title10",
       "art-67",
       "Artículo 67. Consejo de Participación Social del Sistem"
+    ],
+    [
+      "BOE-A-2003-10463",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-de-contratos-de-las-ad",
+      "Artículo único. Modificación de la Ley de Contratos de "
+    ],
+    [
+      "BOE-A-2024-3794",
+      "title1",
+      "art-8",
+      "Artículo 8. Secretaría General Técnica."
+    ],
+    [
+      "BOE-A-2025-20206",
+      "title4",
+      "art-31",
+      "Artículo 31. Anteproyectos."
+    ],
+    [
+      "BOE-A-2024-22935",
+      "title2",
+      "art-3",
+      "Artículo 3. Comisión de Estrategia Sobre Tecnologías de"
+    ],
+    [
+      "BOE-A-2023-25758",
+      "title8",
+      "art-85",
+      "Artículo 85. El Comité técnico estatal de la Administra"
     ]
   ],
   "anuales": [
@@ -9395,6 +9437,18 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title5",
       "art-37",
       "Artículo 37. Tramitación."
+    ],
+    [
+      "BOE-A-2011-13384",
+      "title5",
+      "art-90",
+      "Artículo 90. Denegación, anulación y suspensión del der"
+    ],
+    [
+      "BOE-A-2011-13384",
+      "title5",
+      "art-97",
+      "Artículo 97. Reconocimiento, anulación, suspensión y ex"
     ]
   ],
   "anteproyecto": [
@@ -10231,6 +10285,72 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title3",
       "art-21",
       "Artículo 21. Solicitud."
+    ],
+    [
+      "BOE-A-2003-10463",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-de-contratos-de-las-ad",
+      "Artículo único. Modificación de la Ley de Contratos de "
+    ],
+    [
+      "BOE-A-2024-3790",
+      "title1",
+      "art-14",
+      "Artículo 14. Dirección General de Servicios."
+    ],
+    [
+      "BOE-A-2024-3794",
+      "title1",
+      "art-3",
+      "Artículo 3. Secretaría General de Agenda Urbana, Vivien"
+    ],
+    [
+      "BOE-A-2024-3794",
+      "title1",
+      "art-5",
+      "Artículo 5. Dirección General de Vivienda y Suelo."
+    ],
+    [
+      "BOE-A-2024-3794",
+      "title1",
+      "art-7",
+      "Artículo 7. Subsecretaría de Vivienda y Agenda Urbana."
+    ],
+    [
+      "BOE-A-2024-3794",
+      "title1",
+      "art-8",
+      "Artículo 8. Secretaría General Técnica."
+    ],
+    [
+      "BOE-A-2025-20206",
+      "title4",
+      "art-28",
+      "Artículo 28. Estudios de Carreteras."
+    ],
+    [
+      "BOE-A-2025-20206",
+      "title4",
+      "art-31",
+      "Artículo 31. Anteproyectos."
+    ],
+    [
+      "BOE-A-2025-20206",
+      "title4",
+      "art-40",
+      "Artículo 40. Información oficial de los estudios inform"
+    ],
+    [
+      "BOE-A-2025-20206",
+      "title4",
+      "art-41",
+      "Artículo 41. Información pública sobre la declaración d"
+    ],
+    [
+      "BOE-A-2025-20206",
+      "title7",
+      "art-77",
+      "Artículo 77. Adjudicación de concesiones de áreas de se"
     ]
   ],
   "ano": [
@@ -11729,6 +11849,96 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title7",
       "art-149",
       "Artículo 149. Requisitos para obtener la autorización y"
+    ],
+    [
+      "BOE-A-2021-16231",
+      "title7",
+      "art-42",
+      "Artículo 42. Actuaciones en relación con la financiació"
+    ],
+    [
+      "BOE-A-1991-18227",
+      "title1",
+      "art-1",
+      "Artículo 1."
+    ],
+    [
+      "BOE-A-1991-18227",
+      "title1",
+      "art-3",
+      "Artículo 3."
+    ],
+    [
+      "BOE-A-1991-18227",
+      "title1",
+      "art-5",
+      "Artículo 5."
+    ],
+    [
+      "BOE-A-1991-18227",
+      "title1",
+      "art-7",
+      "Artículo 7."
+    ],
+    [
+      "BOE-A-1991-18227",
+      "title1",
+      "art-8",
+      "Artículo 8."
+    ],
+    [
+      "BOE-A-1991-18227",
+      "title1",
+      "art-9",
+      "Artículo 9."
+    ],
+    [
+      "BOE-A-1991-18227",
+      "title1",
+      "art-10",
+      "Artículo 10."
+    ],
+    [
+      "BOE-A-1991-18227",
+      "title1",
+      "art-12",
+      "Artículo 12."
+    ],
+    [
+      "BOE-A-1991-18227",
+      "title1",
+      "art-21",
+      "Artículo 21."
+    ],
+    [
+      "BOE-A-1992-28826",
+      "title1",
+      "art-6",
+      "Artículo 6. De los presupuestos de los Entes referidos "
+    ],
+    [
+      "BOE-A-1992-28826",
+      "title5",
+      "art-51",
+      "Artículo 51. Asunción por el Estado de Deuda del «Comit"
+    ],
+    [
+      "BOE-A-2015-13057",
+      "title2",
+      "art-41",
+      "Artículo 41. Régimen especial de establecimiento de suc"
+    ],
+    [
+      "BOE-A-2015-13057",
+      "title3",
+      "art-109",
+      "Artículo 109. Fusión de entidades aseguradoras."
+    ],
+    [
+      "BOE-A-2015-13057",
+      "title5",
+      "art-211",
+      "Artículo 211. Grupos mutuales."
     ]
   ],
   "anotados": [
@@ -12001,6 +12211,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title4",
       "art-160",
       "Artículo 160. Pérdida de la condición de entidad partic"
+    ],
+    [
+      "BOE-A-2003-10463",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-de-contratos-de-las-ad",
+      "Artículo único. Modificación de la Ley de Contratos de "
     ]
   ],
   "anulacion": [
@@ -12633,6 +12849,30 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title7",
       "art-104",
       "Artículo 104. Inmovilización del vehículo."
+    ],
+    [
+      "BOE-A-2024-22928",
+      "title3",
+      "art-8",
+      "Artículo 8. Suspensión de los plazos para los obligados"
+    ],
+    [
+      "BOE-A-2011-13384",
+      "title5",
+      "art-90",
+      "Artículo 90. Denegación, anulación y suspensión del der"
+    ],
+    [
+      "BOE-A-2011-13384",
+      "title5",
+      "art-97",
+      "Artículo 97. Reconocimiento, anulación, suspensión y ex"
+    ],
+    [
+      "BOE-A-2015-13057",
+      "title3",
+      "art-96",
+      "Artículo 96. Libros y registros contables de las entida"
     ]
   ],
   "antijuridicidad": [
@@ -12969,6 +13209,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "articulo-veintidos",
       "Artículo veintidós."
+    ],
+    [
+      "BOE-A-2015-12739",
+      "title2",
+      "art-2",
+      "Artículo 2. Identificación de los títulos de Técnico De"
     ]
   ],
   "analizar": [
@@ -13769,6 +14015,60 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title6",
       "art-39",
       "Artículo 39. Supervisión del funcionamiento de las enti"
+    ],
+    [
+      "BOE-A-2019-2859",
+      "title2",
+      "art-25",
+      "Artículo 25. Comisión Nacional de Zootecnia."
+    ],
+    [
+      "BOE-A-2021-16231",
+      "title9",
+      "art-48",
+      "Artículo 48. Medidas para el análisis del régimen juríd"
+    ],
+    [
+      "BOE-A-2020-344",
+      "title3",
+      "art-18",
+      "Artículo 18. Competencias profesionales, personales y s"
+    ],
+    [
+      "BOE-A-2024-3791",
+      "title1",
+      "art-7",
+      "Artículo 7. El Centro de Sistemas y Tecnologías de la I"
+    ],
+    [
+      "BOE-A-2025-20206",
+      "title8",
+      "art-97",
+      "Artículo 97. Paralización de obras o suspensión de usos"
+    ],
+    [
+      "BOE-A-2025-20206",
+      "title10",
+      "art-124",
+      "Artículo 124. Tipos de expedientes de autorización de o"
+    ],
+    [
+      "BOE-A-2011-12961",
+      "title4",
+      "art-49",
+      "Artículo 49. Funciones del Consejo."
+    ],
+    [
+      "BOE-A-2011-12961",
+      "title6",
+      "art-54",
+      "Artículo 54. Funciones."
+    ],
+    [
+      "BOE-A-2024-22935",
+      "title2",
+      "art-5",
+      "Artículo 5. Las Comisiones Ministeriales de Administrac"
     ]
   ],
   "analice": [
@@ -13897,6 +14197,18 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title2",
       "art-4-12",
       "Artículo 4. Adaptación al cambio climático."
+    ],
+    [
+      "BOE-A-2025-20206",
+      "title4",
+      "art-53",
+      "Artículo 53. Informes a instrumentos de planificación, "
+    ],
+    [
+      "BOE-A-2024-15944",
+      "title3",
+      "art-15",
+      "Artículo 15. Funciones."
     ]
   ],
   "animo": [
@@ -15059,6 +15371,36 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title2",
       "art-9",
       "Artículo 9. Bases de datos para el control lechero."
+    ],
+    [
+      "BOE-A-2010-10313",
+      "title2",
+      "art-14",
+      "Artículo 14. Coherencia del seguro con la sostenibilida"
+    ],
+    [
+      "BOE-A-2025-20206",
+      "title4",
+      "art-43",
+      "Artículo 43. Aprobación del expediente de información o"
+    ],
+    [
+      "BOE-A-2025-20206",
+      "title4",
+      "art-53",
+      "Artículo 53. Informes a instrumentos de planificación, "
+    ],
+    [
+      "BOE-A-2025-20206",
+      "title10",
+      "art-126",
+      "Artículo 126. Documentación a acompañar a la solicitud."
+    ],
+    [
+      "BOE-A-2011-12961",
+      "title3",
+      "art-28",
+      "Artículo 28. Iniciativas y quejas."
     ]
   ],
   "anticipar": [
@@ -15247,6 +15589,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title7",
       "art-122",
       "Artículo 122. Anticipos a favor de los Ayuntamientos po"
+    ],
+    [
+      "BOE-A-1992-28826",
+      "title7",
+      "art-86",
+      "Artículo 86. Anticipos de los Ayuntamientos por desfase"
     ]
   ],
   "animales": [
@@ -17221,6 +17569,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title2",
       "art-2",
       "Artículo 2. Registro Nacional de Vehículos."
+    ],
+    [
+      "BOE-A-1995-18266",
+      "title2",
+      "art-26",
+      "Artículo 26. Marcas fiscales."
     ]
   ],
   "anomalias": [
@@ -18173,6 +18527,108 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title2",
       "articulo-veintiuno-impago-de-los-gastos-comunes-medidas-prev",
       "Artículo veintiuno. Impago de los gastos comunes, medid"
+    ],
+    [
+      "BOE-A-2025-20206",
+      "title4",
+      "art-42",
+      "Artículo 42. Tramitación de la información pública."
+    ],
+    [
+      "BOE-A-2025-20206",
+      "title4",
+      "art-44",
+      "Artículo 44. Información pública sobre expropiación for"
+    ],
+    [
+      "BOE-A-2025-20206",
+      "title8",
+      "art-104",
+      "Artículo 104. Carteles informativos."
+    ],
+    [
+      "BOE-A-2025-20206",
+      "title10",
+      "art-122",
+      "Artículo 122. Consideraciones generales de la autorizac"
+    ],
+    [
+      "BOE-A-2025-20206",
+      "title10",
+      "art-127",
+      "Artículo 127. Tramitación de las solicitudes de autoriz"
+    ],
+    [
+      "BOE-A-2011-12961",
+      "title4",
+      "art-44",
+      "Artículo 44. Medios para las asociaciones."
+    ],
+    [
+      "BOE-A-2011-12961",
+      "title4",
+      "art-51",
+      "Artículo 51. Derechos de los miembros del Consejo de Pe"
+    ],
+    [
+      "BOE-A-2015-13057",
+      "title3",
+      "art-100",
+      "Artículo 100. Procedimiento de autorización de la cesió"
+    ],
+    [
+      "BOE-A-2015-13057",
+      "title3",
+      "art-107",
+      "Artículo 107. Procedimiento de autorización de la trans"
+    ],
+    [
+      "BOE-A-2015-13057",
+      "title3",
+      "art-108",
+      "Artículo 108. Traslado del domicilio social al extranje"
+    ],
+    [
+      "BOE-A-2015-13057",
+      "title3",
+      "art-110",
+      "Artículo 110. Procedimiento de autorización de la fusió"
+    ],
+    [
+      "BOE-A-2015-13057",
+      "title3",
+      "art-114",
+      "Artículo 114. Procedimiento de autorización de la escis"
+    ],
+    [
+      "BOE-A-2015-13057",
+      "title7",
+      "art-226",
+      "Artículo 226. Información a los acreedores."
+    ],
+    [
+      "BOE-A-2023-25758",
+      "title3",
+      "art-10",
+      "Artículo 10. Contenido y servicios de las sedes judicia"
+    ],
+    [
+      "BOE-A-2023-25758",
+      "title4",
+      "art-54",
+      "Artículo 54. Comunicación edictal electrónica."
+    ],
+    [
+      "BOE-A-2021-15773",
+      "title1",
+      "art-6",
+      "Artículo 6. Instrucción."
+    ],
+    [
+      "BOE-A-2021-15773",
+      "title1",
+      "art-7",
+      "Artículo 7. Resolución."
     ]
   ],
   "anotacion": [
@@ -19319,6 +19775,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title5",
       "art-32",
       "Artículo 32. Tramitación."
+    ],
+    [
+      "BOE-A-2003-10463",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-de-contratos-de-las-ad",
+      "Artículo único. Modificación de la Ley de Contratos de "
     ]
   ],
   "anuncio": [
@@ -24481,6 +24943,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title5",
       "art-37",
       "Artículo 37. Tramitación."
+    ],
+    [
+      "BOE-A-1995-18266",
+      "title2",
+      "art-29",
+      "Artículo 29. Expedición de productos que circulan al am"
     ]
   ],
   "anticipos": [
@@ -25095,6 +25563,66 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title6",
       "art-26",
       "Artículo 26. Instrucción, resolución, justificación, co"
+    ],
+    [
+      "BOE-A-2021-16231",
+      "title2",
+      "art-4-bis",
+      "Artículo 4 bis. Anticipos a cuenta."
+    ],
+    [
+      "BOE-A-2003-10463",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-de-contratos-de-las-ad",
+      "Artículo único. Modificación de la Ley de Contratos de "
+    ],
+    [
+      "BOE-A-2024-22928",
+      "title2",
+      "art-3-bis",
+      "Artículo 3 bis. Anticipos a cuenta."
+    ],
+    [
+      "BOE-A-1992-28826",
+      "title5",
+      "art-48",
+      "Artículo 48. Deuda Pública."
+    ],
+    [
+      "BOE-A-1992-28826",
+      "title7",
+      "art-86",
+      "Artículo 86. Anticipos de los Ayuntamientos por desfase"
+    ],
+    [
+      "BOE-A-1992-28826",
+      "title7",
+      "art-88",
+      "Artículo 88. Retenciones a practicar a los municipios e"
+    ],
+    [
+      "BOE-A-1992-28826",
+      "title7",
+      "art-93",
+      "Artículo 93. Fondo de Compensación Interterritorial."
+    ],
+    [
+      "BOE-A-2024-3790",
+      "title1",
+      "art-5",
+      "Artículo 5. Gerencias Territoriales del Ministerio de l"
+    ],
+    [
+      "BOE-A-2024-3790",
+      "title1",
+      "art-14",
+      "Artículo 14. Dirección General de Servicios."
+    ],
+    [
+      "BOE-A-2015-13057",
+      "title3",
+      "art-119",
+      "Artículo 119. Peculiaridades de las bases técnicas de l"
     ]
   ],
   "anualidad": [
@@ -25523,6 +26051,18 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-29-1994-de-24-de-nov",
       "Artículo primero. Modificación de la Ley 29/1994, de 24"
+    ],
+    [
+      "BOE-A-1992-28826",
+      "title7",
+      "art-86",
+      "Artículo 86. Anticipos de los Ayuntamientos por desfase"
+    ],
+    [
+      "BOE-A-2015-13057",
+      "title3",
+      "art-126",
+      "Artículo 126. Deber particular de información en los se"
     ]
   ],
   "anadir": [
@@ -25771,6 +26311,24 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title6",
       "art-137",
       "Artículo 137. Inscripciones."
+    ],
+    [
+      "BOE-A-1992-28826",
+      "title4",
+      "art-44",
+      "Artículo 44. Limitación del importe de la revalorizació"
+    ],
+    [
+      "BOE-A-2003-21340",
+      "title3",
+      "art-14",
+      "Artículo 14. Conciertos entre las universidades y los s"
+    ],
+    [
+      "BOE-A-2025-20206",
+      "title10",
+      "art-126",
+      "Artículo 126. Documentación a acompañar a la solicitud."
     ]
   ],
   "anulabilidad": [
@@ -26121,6 +26679,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title5",
       "art-16",
       "Artículo 16. Grupo Registrado de Control."
+    ],
+    [
+      "BOE-A-1995-18266",
+      "title2",
+      "art-43",
+      "Artículo 43. Garantías."
     ]
   ],
   "anualidades": [
@@ -26459,6 +27023,18 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-29-1994-de-24-de-nov",
       "Artículo primero. Modificación de la Ley 29/1994, de 24"
+    ],
+    [
+      "BOE-A-1992-28826",
+      "title7",
+      "art-86",
+      "Artículo 86. Anticipos de los Ayuntamientos por desfase"
+    ],
+    [
+      "BOE-A-2023-25758",
+      "title13",
+      "art-120",
+      "Artículo 120. Requisitos para el establecimiento de un "
     ]
   ],
   "antecedentes": [
@@ -30365,6 +30941,18 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title3",
       "art-31",
       "Artículo 31. Regulación de los permisos de acceso y con"
+    ],
+    [
+      "BOE-A-2023-25758",
+      "title9",
+      "art-103",
+      "Artículo 103. Modificación de la Ley 1/2000, de 7 de en"
+    ],
+    [
+      "BOE-A-2023-25758",
+      "title9",
+      "art-104",
+      "Artículo 104. Modificación de la Ley 36/2011, de 10 de "
     ]
   ],
   "andenes": [
@@ -31747,6 +32335,60 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title2",
       "articulo-diecisiete",
       "Artículo diecisiete."
+    ],
+    [
+      "BOE-A-1992-28826",
+      "title4",
+      "art-41",
+      "Artículo 41. Limitación del señalamiento inicial de pen"
+    ],
+    [
+      "BOE-A-1992-24853",
+      "title1",
+      "art-11",
+      "Artículo 11."
+    ],
+    [
+      "BOE-A-2025-20206",
+      "title2",
+      "art-17",
+      "Artículo 17. Cambio de titularidad de la Red de Carrete"
+    ],
+    [
+      "BOE-A-2025-20206",
+      "title4",
+      "art-29",
+      "Artículo 29. Estudios previos."
+    ],
+    [
+      "BOE-A-2025-20206",
+      "title4",
+      "art-30",
+      "Artículo 30. Estudios informativos."
+    ],
+    [
+      "BOE-A-2025-20206",
+      "title4",
+      "art-31",
+      "Artículo 31. Anteproyectos."
+    ],
+    [
+      "BOE-A-2025-20206",
+      "title4",
+      "art-32",
+      "Artículo 32. Proyectos básicos o de trazado."
+    ],
+    [
+      "BOE-A-2025-20206",
+      "title4",
+      "art-33",
+      "Artículo 33. Proyectos de construcción."
+    ],
+    [
+      "BOE-A-2025-20206",
+      "title4",
+      "art-34",
+      "Artículo 34. Documentos finales de obra."
     ]
   ],
   "antiguo": [
@@ -32001,6 +32643,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title4",
       "art-49",
       "Artículo 49. Instructor y secretario."
+    ],
+    [
+      "BOE-A-2007-19880",
+      "title2",
+      "art-13",
+      "Artículo 13. Nombramientos, ceses y empleos militares d"
     ]
   ],
   "analoga": [
@@ -33745,6 +34393,54 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title6",
       "art-26",
       "Artículo 26. Instrucción, resolución, justificación, co"
+    ],
+    [
+      "BOE-A-2021-16231",
+      "title3",
+      "art-11",
+      "Artículo 11. Disponibilidad excepcional de derechos con"
+    ],
+    [
+      "BOE-A-2003-10463",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-de-contratos-de-las-ad",
+      "Artículo único. Modificación de la Ley de Contratos de "
+    ],
+    [
+      "BOE-A-2026-18149",
+      "title1",
+      "art-4",
+      "Artículo 4. Duración."
+    ],
+    [
+      "BOE-A-2024-3790",
+      "title1",
+      "art-7",
+      "Artículo 7. Dirección General de Seguridad Jurídica y F"
+    ],
+    [
+      "BOE-A-2024-3794",
+      "title1",
+      "art-5",
+      "Artículo 5. Dirección General de Vivienda y Suelo."
+    ],
+    [
+      "BOE-A-2024-15944",
+      "title3",
+      "art-18",
+      "Artículo 18. Mandato y vacantes."
+    ],
+    [
+      "BOE-A-2015-13057",
+      "title3",
+      "art-144",
+      "Artículo 144. Provisión de desviaciones en las operacio"
+    ],
+    [
+      "BOE-A-2015-13057",
+      "title7",
+      "art-224",
+      "Artículo 224. Documentación a remitir a la Dirección Ge"
     ]
   ],
   "antisemitismo": [
@@ -34025,6 +34721,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title4",
       "art-81",
       "Art. 81."
+    ],
+    [
+      "BOE-A-2003-10463",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-de-contratos-de-las-ad",
+      "Artículo único. Modificación de la Ley de Contratos de "
     ]
   ],
   "analogo": [
@@ -34537,6 +35239,48 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-29-1994-de-24-de-nov",
       "Artículo primero. Modificación de la Ley 29/1994, de 24"
+    ],
+    [
+      "BOE-A-2021-16231",
+      "title2",
+      "art-6",
+      "Artículo 6. Ayudas a corporaciones locales por gastos o"
+    ],
+    [
+      "BOE-A-2024-22928",
+      "title2",
+      "art-4",
+      "Artículo 4. Régimen de ayudas a corporaciones locales."
+    ],
+    [
+      "BOE-A-1992-28826",
+      "title1",
+      "art-1",
+      "Artículo 1. Ambito de los Presupuestos Generales del Es"
+    ],
+    [
+      "BOE-A-1992-28826",
+      "title1",
+      "art-5",
+      "Artículo 5. De la Cuenta de operaciones comerciales de "
+    ],
+    [
+      "BOE-A-1992-28826",
+      "title3",
+      "art-21",
+      "Artículo 21. Personal del sector público estatal no som"
+    ],
+    [
+      "BOE-A-1995-18266",
+      "title2",
+      "art-18",
+      "Artículo 18. Repercusión."
+    ],
+    [
+      "BOE-A-2025-20206",
+      "title8",
+      "art-98",
+      "Artículo 98. Limitación de accesos."
     ]
   ],
   "anticiparse": [
@@ -35159,6 +35903,54 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title7",
       "art-122",
       "Artículo 122. Anticipos a favor de los Ayuntamientos po"
+    ],
+    [
+      "BOE-A-2021-16231",
+      "title4",
+      "art-21",
+      "Artículo 21. Efectos de las moratorias."
+    ],
+    [
+      "BOE-A-2021-16231",
+      "title8",
+      "art-44",
+      "Artículo 44. Ayudas destinadas a recuperar el entorno s"
+    ],
+    [
+      "BOE-A-2021-16231",
+      "title8",
+      "art-46",
+      "Artículo 46. Ayudas a la Comunidad Autónoma de Canarias"
+    ],
+    [
+      "BOE-A-2024-22928",
+      "title2",
+      "art-3-bis",
+      "Artículo 3 bis. Anticipos a cuenta."
+    ],
+    [
+      "BOE-A-2024-22928",
+      "title5",
+      "art-37",
+      "Artículo 37. Efectos de la moratoria."
+    ],
+    [
+      "BOE-A-1992-28826",
+      "title7",
+      "art-86",
+      "Artículo 86. Anticipos de los Ayuntamientos por desfase"
+    ],
+    [
+      "BOE-A-2015-13057",
+      "title7",
+      "art-222",
+      "Artículo 222. Vencimiento anticipado de los contratos d"
+    ],
+    [
+      "BOE-A-2015-13057",
+      "title7",
+      "art-226",
+      "Artículo 226. Información a los acreedores."
     ]
   ],
   "anadiendose": [
@@ -35727,6 +36519,138 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title6",
       "art-71",
       "Artículo 71. Régimen legal de los pagos fraccionados."
+    ],
+    [
+      "BOE-A-2003-10463",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-de-contratos-de-las-ad",
+      "Artículo único. Modificación de la Ley de Contratos de "
+    ],
+    [
+      "BOE-A-1991-18227",
+      "title1",
+      "art-1",
+      "Artículo 1."
+    ],
+    [
+      "BOE-A-1991-18227",
+      "title1",
+      "art-2",
+      "Artículo 2."
+    ],
+    [
+      "BOE-A-1991-18227",
+      "title1",
+      "art-3",
+      "Artículo 3."
+    ],
+    [
+      "BOE-A-1991-18227",
+      "title1",
+      "art-4",
+      "Artículo 4."
+    ],
+    [
+      "BOE-A-1991-18227",
+      "title1",
+      "art-5",
+      "Artículo 5."
+    ],
+    [
+      "BOE-A-1991-18227",
+      "title1",
+      "art-6",
+      "Artículo 6."
+    ],
+    [
+      "BOE-A-1991-18227",
+      "title1",
+      "art-7",
+      "Artículo 7."
+    ],
+    [
+      "BOE-A-1991-18227",
+      "title1",
+      "art-8",
+      "Artículo 8."
+    ],
+    [
+      "BOE-A-1991-18227",
+      "title1",
+      "art-9",
+      "Artículo 9."
+    ],
+    [
+      "BOE-A-1991-18227",
+      "title1",
+      "art-10",
+      "Artículo 10."
+    ],
+    [
+      "BOE-A-1991-18227",
+      "title1",
+      "art-11",
+      "Artículo 11."
+    ],
+    [
+      "BOE-A-1991-18227",
+      "title1",
+      "art-12",
+      "Artículo 12."
+    ],
+    [
+      "BOE-A-1991-18227",
+      "title1",
+      "art-16",
+      "Artículo 16."
+    ],
+    [
+      "BOE-A-1991-18227",
+      "title1",
+      "art-18",
+      "Artículo 18."
+    ],
+    [
+      "BOE-A-1991-18227",
+      "title1",
+      "art-19",
+      "Artículo 19."
+    ],
+    [
+      "BOE-A-1991-18227",
+      "title1",
+      "art-21",
+      "Artículo 21."
+    ],
+    [
+      "BOE-A-1991-18227",
+      "title1",
+      "art-22",
+      "Artículo 22."
+    ],
+    [
+      "BOE-A-1991-18227",
+      "title1",
+      "art-23",
+      "Artículo 23."
+    ],
+    [
+      "BOE-A-2015-3444",
+      "title3",
+      "art-14",
+      "Artículo 14. Limitaciones patrimoniales en participacio"
+    ],
+    [
+      "BOE-A-2015-13057",
+      "title3",
+      "art-106",
+      "Artículo 106. Transformación de entidades aseguradoras."
+    ],
+    [
+      "BOE-A-2015-13057",
+      "title3",
+      "art-109",
+      "Artículo 109. Fusión de entidades aseguradoras."
     ]
   ],
   "analogia": [
@@ -36475,6 +37399,42 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title3",
       "articulo-ochenta-y-siete",
       "Artículo ochenta y siete."
+    ],
+    [
+      "BOE-A-2021-16231",
+      "title2",
+      "art-4-bis",
+      "Artículo 4 bis. Anticipos a cuenta."
+    ],
+    [
+      "BOE-A-2024-22928",
+      "title2",
+      "art-3-bis",
+      "Artículo 3 bis. Anticipos a cuenta."
+    ],
+    [
+      "BOE-A-1992-28826",
+      "title2",
+      "art-16",
+      "Artículo 16. Modificación de las normas sobre gestión p"
+    ],
+    [
+      "BOE-A-1992-28826",
+      "title7",
+      "art-86",
+      "Artículo 86. Anticipos de los Ayuntamientos por desfase"
+    ],
+    [
+      "BOE-A-2024-3790",
+      "title1",
+      "art-5",
+      "Artículo 5. Gerencias Territoriales del Ministerio de l"
+    ],
+    [
+      "BOE-A-2025-20206",
+      "title10",
+      "art-124",
+      "Artículo 124. Tipos de expedientes de autorización de o"
     ]
   ],
   "anotara": [
@@ -36789,6 +37749,54 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title7",
       "art-109",
       "Artículo 109. Ejecución de la sanción de suspensión de "
+    ],
+    [
+      "BOE-A-2007-19880",
+      "title6",
+      "art-81",
+      "Artículo 81. Informes personales."
+    ],
+    [
+      "BOE-A-1995-18266",
+      "title2",
+      "art-31",
+      "Artículo 31. Recepción de productos que circulan al amp"
+    ],
+    [
+      "BOE-A-1995-18266",
+      "title2",
+      "art-35",
+      "Artículo 35. Circulación por ferrocarril."
+    ],
+    [
+      "BOE-A-1995-18266",
+      "title2",
+      "art-60",
+      "Artículo 60. Contabilidad reglamentaria."
+    ],
+    [
+      "BOE-A-1995-18266",
+      "title2",
+      "art-65",
+      "Artículo 65. Instalación de fábricas."
+    ],
+    [
+      "BOE-A-1995-18266",
+      "title2",
+      "art-77",
+      "Artículo 77. Utilización de alcohol en centros de atenc"
+    ],
+    [
+      "BOE-A-1995-18266",
+      "title2",
+      "art-85",
+      "Artículo 85. Contabilidad de las fábricas de alcohol."
+    ],
+    [
+      "BOE-A-1995-18266",
+      "title2",
+      "art-126",
+      "Artículo 126. Contabilidad reglamentaria."
     ]
   ],
   "anejas": [
@@ -38039,6 +39047,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title5",
       "art-25",
       "Artículo 25. Condiciones que debe cumplir la prueba de "
+    ],
+    [
+      "BOE-A-2008-4209",
+      "title1",
+      "art-8",
+      "Articulo 8. Resultados de los ensayos de aptitud."
     ]
   ],
   "antieconomica": [
@@ -38353,6 +39367,24 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title5",
       "articulo-ochenta-y-siete",
       "Artículo ochenta y siete."
+    ],
+    [
+      "BOE-A-2025-20206",
+      "title7",
+      "art-77",
+      "Artículo 77. Adjudicación de concesiones de áreas de se"
+    ],
+    [
+      "BOE-A-2025-20206",
+      "title10",
+      "art-122",
+      "Artículo 122. Consideraciones generales de la autorizac"
+    ],
+    [
+      "BOE-A-2025-20206",
+      "title10",
+      "art-127",
+      "Artículo 127. Tramitación de las solicitudes de autoriz"
     ]
   ],
   "anadido": [
@@ -39481,6 +40513,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title3",
       "art-57",
       "Artículo 57. Derechos adquiridos específicos de las mat"
+    ],
+    [
+      "BOE-A-2012-7706",
+      "title2",
+      "art-4",
+      "Artículo 4. Especializaciones del título de Técnico Dep"
     ]
   ],
   "anormales": [
@@ -39777,6 +40815,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title7",
       "art-74",
       "Artículo 74."
+    ],
+    [
+      "BOE-A-2023-25758",
+      "title6",
+      "art-70",
+      "Artículo 70. Registro judicial electrónico."
     ]
   ],
   "anunciado": [
@@ -39869,6 +40913,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title4",
       "art-73",
       "Artículo 73. Obligación de los demás conductores de fac"
+    ],
+    [
+      "BOE-A-2015-3444",
+      "title3",
+      "art-18",
+      "Artículo 18. Control y gestión de valores y activos fin"
     ]
   ],
   "antecedente": [
@@ -40261,6 +41311,24 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title5",
       "art-13",
       "Artículo 13. Toma de muestras en la explotación."
+    ],
+    [
+      "BOE-A-2007-19880",
+      "title6",
+      "art-86",
+      "Artículo 86. Normas generales de las evaluaciones."
+    ],
+    [
+      "BOE-A-2007-19880",
+      "title6",
+      "art-94",
+      "Artículo 94. Evaluaciones para el ascenso por clasifica"
+    ],
+    [
+      "BOE-A-2015-13057",
+      "title3",
+      "art-86",
+      "Artículo 86. Asignación de pérdidas y ganancias."
     ]
   ],
   "antiguedades": [
@@ -40609,6 +41677,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title6",
       "art-26",
       "Artículo 26. Instrucción, resolución, justificación, co"
+    ],
+    [
+      "BOE-A-2021-15773",
+      "title1",
+      "art-9",
+      "Artículo 9. Pago y verificaciones posteriores."
     ]
   ],
   "anticipadas": [
@@ -40911,6 +41985,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title6",
       "art-10",
       "Artículo 10. Etiquetado y rotulación."
+    ],
+    [
+      "BOE-A-2015-12739",
+      "title2",
+      "art-2",
+      "Artículo 2. Identificación de los títulos de Técnico De"
     ]
   ],
   "anticonceptivos": [
@@ -41041,6 +42121,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title7",
       "art-106",
       "Artículo 106. Participación de los municipios en los tr"
+    ],
+    [
+      "BOE-A-2015-13057",
+      "title3",
+      "art-96",
+      "Artículo 96. Libros y registros contables de las entida"
     ]
   ],
   "anatomia": [
@@ -41079,6 +42165,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title2",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2003-21340",
+      "title1",
+      "art-3",
+      "Artículo 3. Profesionales del área sanitaria de formaci"
     ]
   ],
   "anadira": [
@@ -41243,6 +42335,18 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-3",
       "Artículo 3. Calificación sanitaria de explotaciones."
+    ],
+    [
+      "BOE-A-2007-19880",
+      "title1",
+      "art-7",
+      "Artículo 7. Juramento o promesa ante la Bandera de Espa"
+    ],
+    [
+      "BOE-A-2007-19880",
+      "title6",
+      "art-93",
+      "Artículo 93. Evaluaciones para el ascenso por elección."
     ]
   ],
   "anadirla": [
@@ -41427,6 +42531,36 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2025-13409",
+      "title2",
+      "art-14",
+      "Artículo 14. Revisión documental en el marco del contro"
+    ],
+    [
+      "BOE-A-2025-13409",
+      "title3",
+      "art-30",
+      "Artículo 30. Revisión documental en el marco del contro"
+    ],
+    [
+      "BOE-A-2024-3791",
+      "title1",
+      "art-7",
+      "Artículo 7. El Centro de Sistemas y Tecnologías de la I"
+    ],
+    [
+      "BOE-A-2024-3790",
+      "title1",
+      "art-6",
+      "Artículo 6. Dirección General de Transformación Digital"
+    ],
+    [
+      "BOE-A-2024-15944",
+      "title4",
+      "art-30",
+      "Artículo 30. Contabilidad."
     ]
   ],
   "angulo": [
@@ -41905,6 +43039,108 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title4",
       "art-22",
       "Artículo 22. Realización de los reconocimientos psicofí"
+    ],
+    [
+      "BOE-A-2003-21340",
+      "title3",
+      "art-32",
+      "Artículo 32. Registros."
+    ],
+    [
+      "BOE-A-2007-19880",
+      "title6",
+      "art-84",
+      "Artículo 84. Registro de personal."
+    ],
+    [
+      "BOE-A-1995-18266",
+      "title2",
+      "art-8",
+      "Artículo 8. Devoluciones por introducción en fábrica o "
+    ],
+    [
+      "BOE-A-1995-18266",
+      "title2",
+      "art-9",
+      "Artículo 9. Devolución en el sistema de envíos garantiz"
+    ],
+    [
+      "BOE-A-1995-18266",
+      "title2",
+      "art-10",
+      "Artículo 10. Devolución en el sistema de ventas a dista"
+    ],
+    [
+      "BOE-A-1995-18266",
+      "title2",
+      "art-22",
+      "Artículo 22. Documento administrativo electrónico."
+    ],
+    [
+      "BOE-A-1995-18266",
+      "title2",
+      "art-60",
+      "Artículo 60. Contabilidad reglamentaria."
+    ],
+    [
+      "BOE-A-1995-18266",
+      "title2",
+      "art-66",
+      "Artículo 66. Obligaciones específicas de los fabricante"
+    ],
+    [
+      "BOE-A-1995-18266",
+      "title2",
+      "art-71",
+      "Artículo 71. Contabilidad reglamentaria."
+    ],
+    [
+      "BOE-A-1995-18266",
+      "title2",
+      "art-74",
+      "Artículo 74. Utilización de alcohol totalmente desnatur"
+    ],
+    [
+      "BOE-A-1995-18266",
+      "title2",
+      "art-75",
+      "Artículo 75. Utilización de alcohol parcialmente desnat"
+    ],
+    [
+      "BOE-A-1995-18266",
+      "title2",
+      "art-85",
+      "Artículo 85. Contabilidad de las fábricas de alcohol."
+    ],
+    [
+      "BOE-A-1995-18266",
+      "title2",
+      "art-87",
+      "Artículo 87. Contabilidad en fábricas de bebidas deriva"
+    ],
+    [
+      "BOE-A-1995-18266",
+      "title2",
+      "art-96",
+      "Artículo 96. Contabilidad reglamentaria."
+    ],
+    [
+      "BOE-A-1995-18266",
+      "title2",
+      "art-112-bis",
+      "Artículo 112 bis. Devolución del impuesto soportado en "
+    ],
+    [
+      "BOE-A-1995-18266",
+      "title2",
+      "art-126",
+      "Artículo 126. Contabilidad reglamentaria."
+    ],
+    [
+      "BOE-A-1995-18266",
+      "title2",
+      "art-129",
+      "Artículo 129. Normas específicas sobre la primera trans"
     ]
   ],
   "anotada": [
@@ -41985,6 +43221,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title6",
       "art-64",
       "Artículo 64. Pérdida de puntos."
+    ],
+    [
+      "BOE-A-2021-15773",
+      "title1",
+      "art-5",
+      "Artículo 5. Convocatoria."
     ]
   ],
   "antiguos": [
@@ -42101,6 +43343,24 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title9",
       "art-32-5",
       "Artículo 32. Otros usos."
+    ],
+    [
+      "BOE-A-1986-8176",
+      "title1",
+      "articulo-segundo",
+      "Artículo segundo."
+    ],
+    [
+      "BOE-A-2024-3794",
+      "title1",
+      "art-5",
+      "Artículo 5. Dirección General de Vivienda y Suelo."
+    ],
+    [
+      "BOE-A-2015-13057",
+      "title7",
+      "art-225",
+      "Artículo 225. Deber de colaboración de los antiguos adm"
     ]
   ],
   "andalucia": [
@@ -43017,6 +44277,30 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title9",
       "art-72",
       "Artículo 72. Infracciones consideradas muy graves."
+    ],
+    [
+      "BOE-A-2023-25758",
+      "title4",
+      "art-35",
+      "Artículo 35. Principio general de orientación al dato."
+    ],
+    [
+      "BOE-A-2023-25758",
+      "title7",
+      "art-81",
+      "Artículo 81. Del Portal de datos de la Administración d"
+    ],
+    [
+      "BOE-A-2023-25758",
+      "title8",
+      "art-100",
+      "Artículo 100. Protección de datos en los documentos jud"
+    ],
+    [
+      "BOE-A-2026-16172",
+      "title8",
+      "art-35",
+      "Artículo 35. Transparencia y acceso a los documentos."
     ]
   ],
   "anularse": [
@@ -43151,6 +44435,18 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title3",
       "art-60",
       "Artículo 60. Cálculo de los porcentajes de colchón de c"
+    ],
+    [
+      "BOE-A-1995-18266",
+      "title2",
+      "art-55",
+      "Artículo 55. Devolución por inadecuación para consumo h"
+    ],
+    [
+      "BOE-A-1995-18266",
+      "title2",
+      "art-69",
+      "Artículo 69. Supuestos de no sujeción."
     ]
   ],
   "anuncie": [
@@ -43241,6 +44537,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-9",
       "Artículo 9. Deducción por doble imposición internaciona"
+    ],
+    [
+      "BOE-A-2025-20206",
+      "title10",
+      "art-122",
+      "Artículo 122. Consideraciones generales de la autorizac"
     ]
   ],
   "anteiglesias": [
@@ -43443,6 +44745,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title3",
       "art-36",
       "Art. 36."
+    ],
+    [
+      "BOE-A-1992-28826",
+      "title2",
+      "art-13",
+      "Artículo 13. Módulo económico de distribución de fondos"
     ]
   ],
   "animacion": [
@@ -43577,6 +44885,54 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title7",
       "art-28",
       "Artículo 28. Convalidación de estas enseñanzas."
+    ],
+    [
+      "BOE-A-2012-7706",
+      "title7",
+      "art-29",
+      "Artículo 29. Convalidación de estas enseñanzas."
+    ],
+    [
+      "BOE-A-2020-344",
+      "title3",
+      "art-11",
+      "Artículo 11. Relación de cualificaciones y unidades de "
+    ],
+    [
+      "BOE-A-2020-344",
+      "title3",
+      "art-15",
+      "Artículo 15. Relación de cualificaciones y unidades de "
+    ],
+    [
+      "BOE-A-2020-344",
+      "title3",
+      "art-19",
+      "Artículo 19. Relación de cualificaciones y unidades de "
+    ],
+    [
+      "BOE-A-2020-344",
+      "title3",
+      "art-23",
+      "Artículo 23. Relación de cualificaciones y unidades de "
+    ],
+    [
+      "BOE-A-2020-344",
+      "title7",
+      "art-41",
+      "Artículo 41. Convalidación de estas enseñanzas."
+    ],
+    [
+      "BOE-A-2018-15139",
+      "title1",
+      "articulo-uno-modificacion-de-la-ley-19-1994-de-6-de-julio-de",
+      "Artículo uno. Modificación de la Ley 19/1994, de 6 de j"
+    ],
+    [
+      "BOE-A-2015-12739",
+      "title7",
+      "art-38",
+      "Artículo 38. Convalidación de estas enseñanzas."
     ]
   ],
   "anule": [
@@ -43693,6 +45049,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "articulo-primero-regimen-local",
       "Artículo primero. Régimen Local."
+    ],
+    [
+      "BOE-A-2010-10313",
+      "title1",
+      "art-13",
+      "Artículo 13. Efectos del incumplimiento de las condicio"
     ]
   ],
   "anular": [
@@ -43851,6 +45213,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title5",
       "art-40",
       "Artículo 40. Vehículos en régimen de matrícula turístic"
+    ],
+    [
+      "BOE-A-1995-18266",
+      "title2",
+      "art-29",
+      "Artículo 29. Expedición de productos que circulan al am"
     ]
   ],
   "ancianidad": [
@@ -44071,6 +45439,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title6",
       "art-87",
       "Artículo 87. Tasa por reserva del dominio público radio"
+    ],
+    [
+      "BOE-A-2018-15139",
+      "title1",
+      "articulo-uno-modificacion-de-la-ley-19-1994-de-6-de-julio-de",
+      "Artículo uno. Modificación de la Ley 19/1994, de 6 de j"
     ]
   ],
   "analizando": [
@@ -44185,6 +45559,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-6",
       "Artículo 6. Secretaría de Estado de Telecomunicaciones "
+    ],
+    [
+      "BOE-A-2024-3794",
+      "title1",
+      "art-7",
+      "Artículo 7. Subsecretaría de Vivienda y Agenda Urbana."
     ]
   ],
   "antarticas": [
@@ -45015,6 +46395,24 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-6",
       "Artículo 6."
+    ],
+    [
+      "BOE-A-2011-13384",
+      "title5",
+      "art-95",
+      "Artículo 95. Gran invalidez."
+    ],
+    [
+      "BOE-A-2011-13384",
+      "title5",
+      "art-96",
+      "Artículo 96. Declaración y revisión de la gran invalide"
+    ],
+    [
+      "BOE-A-2011-13384",
+      "title5",
+      "art-101",
+      "Artículo 101. Lesiones permanentes no invalidantes."
     ]
   ],
   "anatomica": [
@@ -45103,6 +46501,18 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title2",
       "art-34",
       "Artículo 34. Modificación de la regulación de la invali"
+    ],
+    [
+      "BOE-A-2002-22649",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y fines."
+    ],
+    [
+      "BOE-A-2002-22649",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito de aplicación."
     ]
   ],
   "ancianos": [
@@ -45159,6 +46569,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title4",
       "art-13",
       "Artículo 13. Normas generales de conducción."
+    ],
+    [
+      "BOE-A-1992-28826",
+      "title1",
+      "art-10",
+      "Artículo 10. De las limitaciones presupuestarias."
     ]
   ],
   "anonimizar": [
@@ -45299,6 +46715,18 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "articulo-tercero-contingencias-protegidas-y-prestaciones",
       "Artículo tercero. Contingencias protegidas y prestacion"
+    ],
+    [
+      "BOE-A-2025-20206",
+      "title9",
+      "art-115",
+      "Artículo 115. Travesías."
+    ],
+    [
+      "BOE-A-2023-25886",
+      "title2",
+      "art-12",
+      "Artículo 12. Datos y actos del prestador objeto de insc"
     ]
   ],
   "anclados": [
@@ -45493,6 +46921,18 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title4",
       "art-3",
       "Artículo 3. Manipulaciones permitidas."
+    ],
+    [
+      "BOE-A-2025-13409",
+      "title2",
+      "art-7",
+      "Artículo 7. Registros escritos de los controles y otras"
+    ],
+    [
+      "BOE-A-2025-13409",
+      "title3",
+      "art-23",
+      "Artículo 23. Registros escritos de los controles y otra"
     ]
   ],
   "anadiendo": [
@@ -45549,6 +46989,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title3",
       "art-44",
       "Artículo 44. Previsiones relativas a la actualización d"
+    ],
+    [
+      "BOE-A-2018-15139",
+      "title1",
+      "articulo-uno-modificacion-de-la-ley-19-1994-de-6-de-julio-de",
+      "Artículo uno. Modificación de la Ley 19/1994, de 6 de j"
     ]
   ],
   "antieconomicos": [
@@ -45583,6 +47029,24 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title4",
       "art-48",
       "Artículo 48. Retribución del Agente Gestor."
+    ],
+    [
+      "BOE-A-2015-13057",
+      "title3",
+      "art-96",
+      "Artículo 96. Libros y registros contables de las entida"
+    ],
+    [
+      "BOE-A-2015-13057",
+      "title3",
+      "art-149",
+      "Artículo 149. Módulo de riesgo de suscripción del segur"
+    ],
+    [
+      "BOE-A-2015-13057",
+      "title3",
+      "art-150",
+      "Artículo 150. Módulo de riesgo de suscripción del segur"
     ]
   ],
   "analiticos": [
@@ -45825,6 +47289,30 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title3",
       "art-14",
       "Artículo 14. Sistemas internos de control de calidad."
+    ],
+    [
+      "BOE-A-2025-13409",
+      "title2",
+      "art-12",
+      "Artículo 12. Análisis, ensayo o diagnóstico."
+    ],
+    [
+      "BOE-A-2025-13409",
+      "title3",
+      "art-28",
+      "Artículo 28. Análisis, ensayo o diagnóstico."
+    ],
+    [
+      "BOE-A-1991-18407",
+      "title1",
+      "art-11",
+      "Art. 11. Toma de muestras y métodos analíticos."
+    ],
+    [
+      "BOE-A-2003-21340",
+      "title2",
+      "art-6",
+      "Artículo 6. Licenciados sanitarios."
     ]
   ],
   "analcoholica": [
@@ -45847,6 +47335,18 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title2",
       "art-24",
       "Artículo 24. Ambito objetivo."
+    ],
+    [
+      "BOE-A-1995-18266",
+      "title2",
+      "art-54",
+      "Artículo 54. Devolución por utilización en la preparaci"
+    ],
+    [
+      "BOE-A-1995-18266",
+      "title2",
+      "art-88",
+      "Artículo 88. Fabricación de extractos y concentrados al"
     ]
   ],
   "anhidrido": [
@@ -45861,6 +47361,18 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title6",
       "art-74",
       "Artículo 74. Impuesto sobre Actividades Económicas."
+    ],
+    [
+      "BOE-A-1991-18407",
+      "title1",
+      "art-4",
+      "Art. 4.º Sustancias congelantes."
+    ],
+    [
+      "BOE-A-1995-18266",
+      "title2",
+      "art-116",
+      "Artículo 116. Porcentajes de pérdidas admisibles en los"
     ]
   ],
   "anhidrico": [
@@ -46041,6 +47553,18 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title6",
       "art-147",
       "Artículo 147. Marcas viales. Objeto y clases."
+    ],
+    [
+      "BOE-A-2025-20206",
+      "title2",
+      "art-9",
+      "Artículo 9. Delimitación del concepto de carretera."
+    ],
+    [
+      "BOE-A-2025-20206",
+      "title8",
+      "art-96",
+      "Artículo 96. Zona de limitación a la edificabilidad."
     ]
   ],
   "anclajes": [
@@ -46159,6 +47683,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-36",
       "Artículo 36."
+    ],
+    [
+      "BOE-A-2025-20206",
+      "title10",
+      "art-122",
+      "Artículo 122. Consideraciones generales de la autorizac"
     ]
   ],
   "antedicho": [
@@ -46167,6 +47697,18 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title11",
       "art-421",
       "Artículo 421. Resolución en casos de litispendencia o c"
+    ],
+    [
+      "BOE-A-2025-20206",
+      "title9",
+      "art-115",
+      "Artículo 115. Travesías."
+    ],
+    [
+      "BOE-A-2025-20206",
+      "title9",
+      "art-116",
+      "Artículo 116. Tramos urbanos."
     ]
   ],
   "anunciar": [
@@ -46321,6 +47863,18 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title4",
       "art-49",
       "Artículo 49. Medicamentos con sustancias psicoactivas c"
+    ],
+    [
+      "BOE-A-2003-10463",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-de-contratos-de-las-ad",
+      "Artículo único. Modificación de la Ley de Contratos de "
+    ],
+    [
+      "BOE-A-2018-15139",
+      "title1",
+      "articulo-uno-modificacion-de-la-ley-19-1994-de-6-de-julio-de",
+      "Artículo uno. Modificación de la Ley 19/1994, de 6 de j"
     ]
   ],
   "antivertido": [
@@ -46391,6 +47945,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title6",
       "art-87",
       "Artículo 87. Tasa por reserva del dominio público radio"
+    ],
+    [
+      "BOE-A-1995-18266",
+      "title2",
+      "art-60",
+      "Artículo 60. Contabilidad reglamentaria."
     ]
   ],
   "anhidro": [
@@ -46907,6 +48467,36 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title3",
       "art-14",
       "Artículo 14. Sistemas internos de control de calidad."
+    ],
+    [
+      "BOE-A-2025-13409",
+      "title2",
+      "art-14",
+      "Artículo 14. Revisión documental en el marco del contro"
+    ],
+    [
+      "BOE-A-2025-13409",
+      "title2",
+      "art-15",
+      "Artículo 15. Segundo análisis, ensayo o diagnóstico en "
+    ],
+    [
+      "BOE-A-2025-13409",
+      "title3",
+      "art-30",
+      "Artículo 30. Revisión documental en el marco del contro"
+    ],
+    [
+      "BOE-A-2025-13409",
+      "title3",
+      "art-31",
+      "Artículo 31. Segundo análisis, ensayo o diagnóstico en "
+    ],
+    [
+      "BOE-A-2025-13409",
+      "title4",
+      "art-35",
+      "Artículo 35. Medidas en situaciones de riesgo o de sosp"
     ]
   ],
   "antropologico": [
@@ -47017,6 +48607,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title5",
       "articulo-sesenta",
       "Artículo sesenta."
+    ],
+    [
+      "BOE-A-2007-19880",
+      "title5",
+      "art-60",
+      "Artículo 60. Acceso a militar de complemento."
     ]
   ],
   "anunciandola": [
@@ -47627,6 +49223,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title5",
       "art-37",
       "Artículo 37. Tramitación."
+    ],
+    [
+      "BOE-A-1995-18266",
+      "title2",
+      "art-35",
+      "Artículo 35. Circulación por ferrocarril."
     ]
   ],
   "ancla": [
@@ -47709,6 +49311,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title8",
       "art-25",
       "Artículo 25. Comunicación de las calificaciones."
+    ],
+    [
+      "BOE-A-2023-25758",
+      "title3",
+      "art-26",
+      "Artículo 26. Sistemas de Código Seguro de Verificación."
     ]
   ],
   "antimicrobianos": [
@@ -47893,6 +49501,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title2",
       "art-13",
       "Artículo 13. Comunicación de deficiencias."
+    ],
+    [
+      "BOE-A-2023-25766",
+      "title3",
+      "art-25",
+      "Artículo 25. Especialidades en el caso de servicios anó"
     ]
   ],
   "anglosajon": [
@@ -47955,6 +49569,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title3",
       "art-22",
       "Artículo 22. Protección de información almacenada y en "
+    ],
+    [
+      "BOE-A-2025-20206",
+      "title4",
+      "art-53",
+      "Artículo 53. Informes a instrumentos de planificación, "
     ]
   ],
   "ana": [
@@ -48081,6 +49701,18 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title2",
       "articulo-cuarenta-y-uno",
       "Artículo cuarenta y uno."
+    ],
+    [
+      "BOE-A-1995-18266",
+      "title2",
+      "art-3",
+      "Artículo 3. Perfeccionamiento fiscal."
+    ],
+    [
+      "BOE-A-1995-18266",
+      "title2",
+      "art-12",
+      "Artículo 12. Depósitos de recepción."
     ]
   ],
   "anzuelos": [
@@ -48441,6 +50073,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title2",
       "art-13",
       "Artículo 13. Parte II: Medidas previstas para la rehabi"
+    ],
+    [
+      "BOE-A-1995-18266",
+      "title2",
+      "art-12",
+      "Artículo 12. Depósitos de recepción."
     ]
   ],
   "anverso": [
@@ -48591,6 +50229,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title5",
       "art-37",
       "Artículo 37. Tramitación."
+    ],
+    [
+      "BOE-A-1995-18266",
+      "title2",
+      "art-75-bis",
+      "Artículo 75 bis. Destrucción de residuos alcohólicos."
     ]
   ],
   "anonimizado": [
@@ -48759,6 +50403,18 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title7",
       "art-129",
       "Artículo 129. Fondos de Compensación Interterritorial."
+    ],
+    [
+      "BOE-A-1992-28826",
+      "title7",
+      "art-93",
+      "Artículo 93. Fondo de Compensación Interterritorial."
+    ],
+    [
+      "BOE-A-2025-20206",
+      "title8",
+      "art-88",
+      "Artículo 88. Deslinde."
     ]
   ],
   "analogias": [
@@ -49261,6 +50917,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title9",
       "art-26-5",
       "Artículo 26. Dotaciones de agua para regadío."
+    ],
+    [
+      "BOE-A-2023-25758",
+      "title3",
+      "art-26",
+      "Artículo 26. Sistemas de Código Seguro de Verificación."
     ]
   ],
   "andorranos": [
@@ -49481,6 +51143,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title4",
       "art-47",
       "Artículo 47. Medicamentos de terapia avanzada."
+    ],
+    [
+      "BOE-A-2025-20206",
+      "title9",
+      "art-115",
+      "Artículo 115. Travesías."
     ]
   ],
   "antimicrobiano": [
@@ -49699,6 +51367,138 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ]
+  ],
+  "antagonista": [
+    [
+      "BOE-A-2002-22649",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ]
+  ],
+  "analito": [
+    [
+      "BOE-A-2025-13409",
+      "title2",
+      "art-11",
+      "Artículo 11. Excepciones a la recogida de suficiente ca"
+    ],
+    [
+      "BOE-A-2025-13409",
+      "title3",
+      "art-27",
+      "Artículo 27. Excepciones a la recogida de suficiente ca"
+    ]
+  ],
+  "analizaron": [
+    [
+      "BOE-A-2025-13409",
+      "title3",
+      "art-31",
+      "Artículo 31. Segundo análisis, ensayo o diagnóstico en "
+    ]
+  ],
+  "antidotos": [
+    [
+      "BOE-A-2020-16834",
+      "title1",
+      "art-11",
+      "Artículo 11. Sistemas de vigilancia."
+    ]
+  ],
+  "antiterroristas": [
+    [
+      "BOE-A-2010-10313",
+      "title1",
+      "art-4",
+      "Artículo 4. Financiación."
+    ]
+  ],
+  "anadiendole": [
+    [
+      "BOE-A-1991-18227",
+      "title1",
+      "art-8",
+      "Artículo 8."
+    ]
+  ],
+  "anomala": [
+    [
+      "BOE-A-1991-18227",
+      "title1",
+      "art-9",
+      "Artículo 9."
+    ]
+  ],
+  "antideportivos": [
+    [
+      "BOE-A-1991-18227",
+      "title1",
+      "art-12",
+      "Artículo 12."
+    ]
+  ],
+  "anuente": [
+    [
+      "BOE-A-2007-19880",
+      "title6",
+      "art-113",
+      "Artículo 113. Situación de reserva."
+    ]
+  ],
+  "anejamiento": [
+    [
+      "BOE-A-1995-18266",
+      "title2",
+      "art-86",
+      "Artículo 86. Prevenciones generales en la elaboración d"
+    ],
+    [
+      "BOE-A-1995-18266",
+      "title2",
+      "art-90",
+      "Artículo 90. Porcentajes de pérdidas."
+    ]
+  ],
+  "antieconomicas": [
+    [
+      "BOE-A-2024-3790",
+      "title1",
+      "art-7",
+      "Artículo 7. Dirección General de Seguridad Jurídica y F"
+    ]
+  ],
+  "anclara": [
+    [
+      "BOE-A-2025-20206",
+      "title10",
+      "art-124",
+      "Artículo 124. Tipos de expedientes de autorización de o"
+    ]
+  ],
+  "ancladas": [
+    [
+      "BOE-A-2025-20206",
+      "title10",
+      "art-124",
+      "Artículo 124. Tipos de expedientes de autorización de o"
+    ]
+  ],
+  "anticipatorias": [
+    [
+      "BOE-A-2026-16661",
+      "title3",
+      "art-8",
+      "Artículo 8. Planes de inversión de distribución y autor"
+    ]
+  ],
+  "anonimizadas": [
+    [
+      "BOE-A-2023-25758",
+      "title4",
+      "art-40",
+      "Artículo 40. Documento original y copias electrónicas."
     ]
   ]
 };

@@ -133,6 +133,12 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title5",
       "art-25",
       "Artículo 25. Condiciones que debe cumplir la prueba de "
+    ],
+    [
+      "BOE-A-2018-15139",
+      "title1",
+      "articulo-uno-modificacion-de-la-ley-19-1994-de-6-de-julio-de",
+      "Artículo uno. Modificación de la Ley 19/1994, de 6 de j"
     ]
   ],
   "rural": [
@@ -1319,6 +1325,48 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title8",
       "art-27-2",
       "Artículo 27. Personal auxiliar."
+    ],
+    [
+      "BOE-A-1995-18266",
+      "title2",
+      "art-19",
+      "Artículo 19. Régimen general de la circulación."
+    ],
+    [
+      "BOE-A-1995-18266",
+      "title2",
+      "art-22",
+      "Artículo 22. Documento administrativo electrónico."
+    ],
+    [
+      "BOE-A-1995-18266",
+      "title2",
+      "art-24",
+      "Artículo 24. Albaranes de circulación."
+    ],
+    [
+      "BOE-A-1995-18266",
+      "title2",
+      "art-27",
+      "Artículo 27. Ventas en ruta."
+    ],
+    [
+      "BOE-A-1995-18266",
+      "title2",
+      "art-101",
+      "Artículo 101. Avituallamiento a aeronaves."
+    ],
+    [
+      "BOE-A-1995-18266",
+      "title2",
+      "art-102",
+      "Artículo 102. Avituallamiento a embarcaciones."
+    ],
+    [
+      "BOE-A-2015-12739",
+      "title2",
+      "art-2",
+      "Artículo 2. Identificación de los títulos de Técnico De"
     ]
   ],
   "ruct": [
@@ -1509,6 +1557,12 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title1",
       "articulo-primero-regimen-local",
       "Artículo primero. Régimen Local."
+    ],
+    [
+      "BOE-A-2005-14549",
+      "title1",
+      "art-7",
+      "Artículo 7. Vocales."
     ]
   ],
   "rubrica": [
@@ -1685,6 +1739,18 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title9",
       "art-89",
       "Artículo 89. Sustitución por el farmacéutico."
+    ],
+    [
+      "BOE-A-2023-25758",
+      "title9",
+      "art-102",
+      "Artículo 102. Modificación de la Ley 29/1998, de 13 de "
+    ],
+    [
+      "BOE-A-2023-25758",
+      "title9",
+      "art-103",
+      "Artículo 103. Modificación de la Ley 1/2000, de 7 de en"
     ]
   ],
   "rurales": [
@@ -2197,6 +2263,36 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title6",
       "art-21",
       "Artículo 21. Objeto de las subvenciones y régimen juríd"
+    ],
+    [
+      "BOE-A-2021-16231",
+      "title7",
+      "art-38",
+      "Artículo 38. Ayudas directas para la compensación de lo"
+    ],
+    [
+      "BOE-A-2020-344",
+      "title3",
+      "art-12",
+      "Artículo 12. Entorno profesional, laboral y deportivo d"
+    ],
+    [
+      "BOE-A-2020-344",
+      "title3",
+      "art-16",
+      "Artículo 16. Entorno profesional, laboral y deportivo d"
+    ],
+    [
+      "BOE-A-2020-344",
+      "title3",
+      "art-24",
+      "Artículo 24. Entorno profesional, laboral y deportivo d"
+    ],
+    [
+      "BOE-A-2025-20206",
+      "title9",
+      "art-116",
+      "Artículo 116. Tramos urbanos."
     ]
   ],
   "rustico": [
@@ -2351,6 +2447,12 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title7",
       "art-37",
       "Artículo 37. Valoración en el suelo urbanizado."
+    ],
+    [
+      "BOE-A-2025-20206",
+      "title8",
+      "art-97",
+      "Artículo 97. Paralización de obras o suspensión de usos"
     ]
   ],
   "ruptura": [
@@ -2425,6 +2527,12 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title31",
       "art-34-7",
       "Artículo 34. Ruptura de la continuidad del cauce."
+    ],
+    [
+      "BOE-A-2003-10463",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-de-contratos-de-las-ad",
+      "Artículo único. Modificación de la Ley de Contratos de "
     ]
   ],
   "ruinosas": [
@@ -2555,6 +2663,18 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title1",
       "art-28",
       "Artículo 28. Modificaciones de la Ley 39/1988, de 28 de"
+    ],
+    [
+      "BOE-A-1992-28826",
+      "title6",
+      "art-74",
+      "Artículo 74. Impuestos sobre Bienes Inmuebles."
+    ],
+    [
+      "BOE-A-1992-28826",
+      "title9",
+      "art-98",
+      "Artículo 98. Bases y tipos de cotización a la Seguridad"
     ]
   ],
   "rusticos": [
@@ -2761,6 +2881,18 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title3",
       "articulo-tercero-modificacion-de-la-ley-1-2000-de-7-de-enero",
       "Artículo tercero. Modificación de la Ley 1/2000, de 7 d"
+    ],
+    [
+      "BOE-A-2024-22928",
+      "title3",
+      "art-10",
+      "Artículo 10. Medidas en materia catastral en el ámbito "
+    ],
+    [
+      "BOE-A-2024-22928",
+      "title3",
+      "art-12",
+      "Artículo 12. Beneficios fiscales."
     ]
   ],
   "ruedas": [
@@ -3269,6 +3401,24 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title7",
       "art-104",
       "Artículo 104. Inmovilización del vehículo."
+    ],
+    [
+      "BOE-A-2025-20206",
+      "title4",
+      "art-53",
+      "Artículo 53. Informes a instrumentos de planificación, "
+    ],
+    [
+      "BOE-A-2025-20206",
+      "title4",
+      "art-54",
+      "Artículo 54. Zona de influencia."
+    ],
+    [
+      "BOE-A-2025-20206",
+      "title6",
+      "art-65",
+      "Artículo 65. Convenios con el sector público y otros or"
     ]
   ],
   "rumores": [
@@ -4007,6 +4157,22 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title2",
       "art-5",
       "Artículo 5. Programas coordinados de vigilancia."
+    ]
+  ],
+  "rubios": [
+    [
+      "BOE-A-1995-18266",
+      "title2",
+      "art-127",
+      "Artículo 127. Porcentajes de pérdidas admisibles."
+    ]
+  ],
+  "rubricar": [
+    [
+      "BOE-A-2015-13057",
+      "title4",
+      "art-172",
+      "Artículo 172. Formalización del acta de inspección."
     ]
   ]
 };

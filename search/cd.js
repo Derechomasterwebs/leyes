@@ -33,6 +33,12 @@ window.BOE_SEARCH_SHARDS["cd"] = {
       "title1",
       "art-10",
       "Artículo 10. Competencias específicas en materia de mod"
+    ],
+    [
+      "BOE-A-1992-28826",
+      "title1",
+      "art-6",
+      "Artículo 6. De los presupuestos de los Entes referidos "
     ]
   ],
   "cdgae": [
@@ -83,6 +89,18 @@ window.BOE_SEARCH_SHARDS["cd"] = {
       "title2",
       "art-18",
       "Artículo 18. Países destinatarios."
+    ],
+    [
+      "BOE-A-2010-10313",
+      "title1",
+      "art-8",
+      "Artículo 8. Aprobación de operaciones con cargo al Fond"
+    ],
+    [
+      "BOE-A-2010-10313",
+      "title2",
+      "art-14",
+      "Artículo 14. Coherencia del seguro con la sostenibilida"
     ]
   ]
 };

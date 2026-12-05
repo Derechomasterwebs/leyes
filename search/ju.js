@@ -11617,6 +11617,78 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title5",
       "art-23",
       "Artículo 23. Revisión de la inscripción."
+    ],
+    [
+      "BOE-A-2002-22649",
+      "title3",
+      "art-35",
+      "Artículo 35. Procedimiento de autorización."
+    ],
+    [
+      "BOE-A-2021-16231",
+      "title7",
+      "art-40",
+      "Artículo 40. Gestión de las ayudas."
+    ],
+    [
+      "BOE-A-2021-16231",
+      "title8",
+      "art-44",
+      "Artículo 44. Ayudas destinadas a recuperar el entorno s"
+    ],
+    [
+      "BOE-A-2021-16231",
+      "title8",
+      "art-46",
+      "Artículo 46. Ayudas a la Comunidad Autónoma de Canarias"
+    ],
+    [
+      "BOE-A-2021-16231",
+      "title9",
+      "art-51",
+      "Artículo 51. Subvención extraordinaria para atender a v"
+    ],
+    [
+      "BOE-A-2024-22928",
+      "title2",
+      "art-3",
+      "Artículo 3. Ayudas destinadas a paliar daños personales"
+    ],
+    [
+      "BOE-A-1995-18266",
+      "title2",
+      "art-50",
+      "Artículo 50. Controles contables."
+    ],
+    [
+      "BOE-A-1995-18266",
+      "title2",
+      "art-106",
+      "Artículo 106. Aplicación del tipo reducido del epígrafe"
+    ],
+    [
+      "BOE-A-1995-18266",
+      "title2",
+      "art-108",
+      "Artículo 108. Aplicación de otros tipos reducidos."
+    ],
+    [
+      "BOE-A-2018-15139",
+      "title1",
+      "articulo-uno-modificacion-de-la-ley-19-1994-de-6-de-julio-de",
+      "Artículo uno. Modificación de la Ley 19/1994, de 6 de j"
+    ],
+    [
+      "BOE-A-2015-13057",
+      "title2",
+      "art-11",
+      "Artículo 11. Programa de actividades."
+    ],
+    [
+      "BOE-A-2015-13057",
+      "title3",
+      "art-82",
+      "Artículo 82. Incumplimiento del modelo interno."
     ]
   ],
   "judicial": [
@@ -15569,6 +15641,18 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title5",
       "art-37",
       "Artículo 37. Tramitación."
+    ],
+    [
+      "BOE-A-2021-16231",
+      "title3",
+      "art-11",
+      "Artículo 11. Disponibilidad excepcional de derechos con"
+    ],
+    [
+      "BOE-A-2011-13384",
+      "title8",
+      "art-139",
+      "Artículo 139. Infracciones del personal al servicio de "
     ]
   ],
   "jurisdiccional": [
@@ -22545,6 +22629,36 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title2",
       "art-24",
       "Artículo 24. Comunicaciones comerciales a través de cor"
+    ],
+    [
+      "BOE-A-1992-28426",
+      "title2",
+      "art-2",
+      "Artículo 2. Transferencia de competencias exclusivas."
+    ],
+    [
+      "BOE-A-1992-28426",
+      "title2",
+      "art-7",
+      "Artículo 7. Competencia sobre casinos, juegos y apuesta"
+    ],
+    [
+      "BOE-A-2025-20206",
+      "title7",
+      "art-76",
+      "Artículo 76. Localización y servicios."
+    ],
+    [
+      "BOE-A-2025-20206",
+      "title7",
+      "art-80",
+      "Artículo 80. Uso y explotación."
+    ],
+    [
+      "BOE-A-2023-25886",
+      "title2",
+      "art-13",
+      "Artículo 13. Datos del servicio objeto de inscripción."
     ]
   ],
   "jugador": [
@@ -22717,6 +22831,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title2",
       "art-13",
       "Artículo 13. Actividades de promoción."
+    ],
+    [
+      "BOE-A-1991-18227",
+      "title1",
+      "art-12",
+      "Artículo 12."
     ]
   ],
   "jugada": [
@@ -23499,6 +23619,36 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title8",
       "art-67",
       "Artículo 67. Actuaciones previas de investigación."
+    ],
+    [
+      "BOE-A-2010-10313",
+      "title1",
+      "art-6",
+      "Artículo 6. Interés especial para la estrategia de inte"
+    ],
+    [
+      "BOE-A-1992-28826",
+      "title1",
+      "art-8",
+      "Artículo 8. Principios generales."
+    ],
+    [
+      "BOE-A-1995-18266",
+      "title2",
+      "art-13",
+      "Artículo 13. Almacenes fiscales."
+    ],
+    [
+      "BOE-A-2015-13057",
+      "title3",
+      "art-81",
+      "Artículo 81. Política de modificación de modelos intern"
+    ],
+    [
+      "BOE-A-2005-14549",
+      "title1",
+      "art-7",
+      "Artículo 7. Vocales."
     ]
   ],
   "jubilacion": [
@@ -24517,6 +24667,36 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title4",
       "art-36",
       "Artículo 36. Determinación inicial de las pensiones del"
+    ],
+    [
+      "BOE-A-2011-13384",
+      "title5",
+      "art-94",
+      "Artículo 94. Incapacidad permanente."
+    ],
+    [
+      "BOE-A-2011-13384",
+      "title5",
+      "art-95",
+      "Artículo 95. Gran invalidez."
+    ],
+    [
+      "BOE-A-2011-13384",
+      "title5",
+      "art-96",
+      "Artículo 96. Declaración y revisión de la gran invalide"
+    ],
+    [
+      "BOE-A-2011-13384",
+      "title5",
+      "art-98",
+      "Artículo 98. Prestación económica por gran invalidez."
+    ],
+    [
+      "BOE-A-2011-13384",
+      "title5",
+      "art-103",
+      "Artículo 103. Asistencia al jubilado."
     ]
   ],
   "justifique": [
@@ -26781,6 +26961,36 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title2",
       "art-13",
       "Artículo 13. Límites al reconocimiento de biocarburante"
+    ],
+    [
+      "BOE-A-1995-18266",
+      "title5",
+      "art-143",
+      "Artículo 143. Procedimiento para la aplicación de deter"
+    ],
+    [
+      "BOE-A-2025-20206",
+      "title10",
+      "art-124",
+      "Artículo 124. Tipos de expedientes de autorización de o"
+    ],
+    [
+      "BOE-A-2015-13057",
+      "title2",
+      "art-12",
+      "Artículo 12. Peculiaridades del programa de actividades"
+    ],
+    [
+      "BOE-A-2023-25758",
+      "title3",
+      "art-9",
+      "Artículo 9. Características de las sedes judiciales ele"
+    ],
+    [
+      "BOE-A-2023-25758",
+      "title4",
+      "art-31",
+      "Artículo 31. Integridad y registro de actividad."
     ]
   ],
   "justificativas": [
@@ -26885,6 +27095,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title7",
       "art-47",
       "Artículo 47. Zonas o compartimentos libres de enfermeda"
+    ],
+    [
+      "BOE-A-1995-18266",
+      "title4",
+      "art-141-bis",
+      "Artículo 141 bis. Aplicación de exenciones."
     ]
   ],
   "juntas": [
@@ -28233,6 +28449,54 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title2",
       "art-26",
       "Artículo 26. Ejecución de garantías y comunicación de r"
+    ],
+    [
+      "BOE-A-2025-13409",
+      "title2",
+      "art-11",
+      "Artículo 11. Excepciones a la recogida de suficiente ca"
+    ],
+    [
+      "BOE-A-2025-13409",
+      "title2",
+      "art-13",
+      "Artículo 13. Derecho del operador a un segundo dictamen"
+    ],
+    [
+      "BOE-A-2025-13409",
+      "title3",
+      "art-29",
+      "Artículo 29. Derecho del operador a un segundo dictamen"
+    ],
+    [
+      "BOE-A-1992-28826",
+      "title7",
+      "art-85",
+      "Artículo 85. Otras subvenciones a las Entidades Locales"
+    ],
+    [
+      "BOE-A-1995-18266",
+      "title2",
+      "art-1",
+      "Artículo 1. Conceptos y definiciones"
+    ],
+    [
+      "BOE-A-1995-18266",
+      "title2",
+      "art-79",
+      "Artículo 79. Utilización de alcohol en investigación ci"
+    ],
+    [
+      "BOE-A-2025-20206",
+      "title8",
+      "art-93",
+      "Artículo 93. Uso de la zona de servidumbre por el Minis"
+    ],
+    [
+      "BOE-A-2015-13057",
+      "title3",
+      "art-89-ter",
+      "Artículo 89 ter. Publicidad relativa a la estrategia de"
     ]
   ],
   "justificandolo": [
@@ -28307,6 +28571,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title6",
       "art-138",
       "Artículo 138. Procedimiento de enajenación."
+    ],
+    [
+      "BOE-A-2003-10463",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-de-contratos-de-las-ad",
+      "Artículo único. Modificación de la Ley de Contratos de "
     ]
   ],
   "jueza": [
@@ -28585,6 +28855,24 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title2",
       "articulo-ciento-uno",
       "Artículo ciento uno"
+    ],
+    [
+      "BOE-A-2023-25758",
+      "title3",
+      "art-23",
+      "Artículo 23. Sistema de identificación seguro en videoc"
+    ],
+    [
+      "BOE-A-2023-25758",
+      "title4",
+      "art-57",
+      "Artículo 57. Actuaciones asistidas."
+    ],
+    [
+      "BOE-A-2023-25758",
+      "title5",
+      "art-60",
+      "Artículo 60. Regla general de identificación y firma."
     ]
   ],
   "justa": [
@@ -29671,6 +29959,42 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title11",
       "art-113",
       "Artículo 113. Apreciación favorable de diseños."
+    ],
+    [
+      "BOE-A-1995-18266",
+      "title2",
+      "art-112",
+      "Artículo 112. Devolución por productos mezclados o cont"
+    ],
+    [
+      "BOE-A-1995-18266",
+      "title2",
+      "art-124",
+      "Artículo 124. Reciclado y destrucción."
+    ],
+    [
+      "BOE-A-1995-18266",
+      "title2",
+      "art-133",
+      "Artículo 133. Reciclado y destrucción."
+    ],
+    [
+      "BOE-A-2025-20206",
+      "title8",
+      "art-107",
+      "Artículo 107. Afección de la publicidad y carteles info"
+    ],
+    [
+      "BOE-A-2015-13057",
+      "title2",
+      "art-20",
+      "Artículo 20. Inscripción de los actos relativos a entid"
+    ],
+    [
+      "BOE-A-2015-13057",
+      "title7",
+      "art-223",
+      "Artículo 223. Cesión de oficio de la cartera de seguros"
     ]
   ],
   "justificados": [
@@ -30567,6 +30891,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title1",
       "art-4",
       "Artículo 4. Condiciones mínimas que deben reunir las ex"
+    ],
+    [
+      "BOE-A-2024-22928",
+      "title2",
+      "art-5",
+      "Artículo 5. Régimen de ayudas a entidades locales para "
     ]
   ],
   "juridicamente": [
@@ -30755,6 +31085,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title1",
       "art-5",
       "Artículo 5. Modificación de la Ley 30/1979, de 27 de oc"
+    ],
+    [
+      "BOE-A-2024-22928",
+      "title5",
+      "art-30",
+      "Artículo 30. Régimen de cobranza y garantías."
     ]
   ],
   "jueces": [
@@ -32487,6 +32823,78 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title2",
       "articulo-dieciocho",
       "Artículo dieciocho."
+    ],
+    [
+      "BOE-A-2002-22649",
+      "title4",
+      "art-55",
+      "Artículo 55. Infracciones graves."
+    ],
+    [
+      "BOE-A-1995-18266",
+      "title2",
+      "art-6",
+      "Artículo 6. Normas generales sobre las devoluciones."
+    ],
+    [
+      "BOE-A-1995-18266",
+      "title2",
+      "art-9",
+      "Artículo 9. Devolución en el sistema de envíos garantiz"
+    ],
+    [
+      "BOE-A-1995-18266",
+      "title2",
+      "art-10",
+      "Artículo 10. Devolución en el sistema de ventas a dista"
+    ],
+    [
+      "BOE-A-1995-18266",
+      "title2",
+      "art-19",
+      "Artículo 19. Régimen general de la circulación."
+    ],
+    [
+      "BOE-A-1995-18266",
+      "title2",
+      "art-53-bis",
+      "Artículo 53 bis. Exención para tiendas libres de impues"
+    ],
+    [
+      "BOE-A-1995-18266",
+      "title2",
+      "art-89",
+      "Artículo 89. Deber de colaboración."
+    ],
+    [
+      "BOE-A-1995-18266",
+      "title2",
+      "art-121",
+      "Artículo 121. Expedientes de infracción."
+    ],
+    [
+      "BOE-A-1995-18266",
+      "title2",
+      "art-123-bis",
+      "Artículo 123 bis. Exención para tiendas libres de impue"
+    ],
+    [
+      "BOE-A-1995-18266",
+      "title2",
+      "art-132",
+      "Artículo 132. Exención para tiendas libres de impuestos"
+    ],
+    [
+      "BOE-A-1995-18266",
+      "title4",
+      "art-139",
+      "Artículo 139. Devolución del impuesto."
+    ],
+    [
+      "BOE-A-2011-13384",
+      "title3",
+      "art-35",
+      "Artículo 35. Justificantes de pago."
     ]
   ],
   "juzgue": [
@@ -33025,6 +33433,36 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title4",
       "art-67",
       "Art. 67."
+    ],
+    [
+      "BOE-A-2020-344",
+      "title3",
+      "art-11",
+      "Artículo 11. Relación de cualificaciones y unidades de "
+    ],
+    [
+      "BOE-A-2020-344",
+      "title3",
+      "art-15",
+      "Artículo 15. Relación de cualificaciones y unidades de "
+    ],
+    [
+      "BOE-A-2020-344",
+      "title3",
+      "art-19",
+      "Artículo 19. Relación de cualificaciones y unidades de "
+    ],
+    [
+      "BOE-A-2020-344",
+      "title3",
+      "art-23",
+      "Artículo 23. Relación de cualificaciones y unidades de "
+    ],
+    [
+      "BOE-A-2023-25886",
+      "title2",
+      "art-13",
+      "Artículo 13. Datos del servicio objeto de inscripción."
     ]
   ],
   "junta": [
@@ -34181,6 +34619,18 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title2",
       "art-6",
       "Artículo 6. Símbolos de la Patria."
+    ],
+    [
+      "BOE-A-2007-19880",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2007-19880",
+      "title1",
+      "art-7",
+      "Artículo 7. Juramento o promesa ante la Bandera de Espa"
     ]
   ],
   "juventud": [
@@ -34507,6 +34957,36 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title4",
       "art-74",
       "Art. 74."
+    ],
+    [
+      "BOE-A-2026-18149",
+      "title1",
+      "art-7",
+      "Artículo 7. Mecanismos de coordinación y gestión de cri"
+    ],
+    [
+      "BOE-A-2020-344",
+      "title3",
+      "art-15",
+      "Artículo 15. Relación de cualificaciones y unidades de "
+    ],
+    [
+      "BOE-A-2020-344",
+      "title3",
+      "art-19",
+      "Artículo 19. Relación de cualificaciones y unidades de "
+    ],
+    [
+      "BOE-A-2020-344",
+      "title3",
+      "art-23",
+      "Artículo 23. Relación de cualificaciones y unidades de "
+    ],
+    [
+      "BOE-A-2005-14549",
+      "title1",
+      "art-7",
+      "Artículo 7. Vocales."
     ]
   ],
   "juristas": [
@@ -34921,6 +35401,18 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title8",
       "art-48",
       "Artículo 48. Supuestos indemnizatorios."
+    ],
+    [
+      "BOE-A-2025-20206",
+      "title4",
+      "art-53",
+      "Artículo 53. Informes a instrumentos de planificación, "
+    ],
+    [
+      "BOE-A-2025-20206",
+      "title5",
+      "art-56",
+      "Artículo 56. Tramitación del expediente de expropiación"
     ]
   ],
   "judicialmente": [
@@ -35511,6 +36003,24 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title2",
       "articulo-veintiuno-impago-de-los-gastos-comunes-medidas-prev",
       "Artículo veintiuno. Impago de los gastos comunes, medid"
+    ],
+    [
+      "BOE-A-2024-3790",
+      "title1",
+      "art-7",
+      "Artículo 7. Dirección General de Seguridad Jurídica y F"
+    ],
+    [
+      "BOE-A-2011-13384",
+      "title5",
+      "art-104",
+      "Artículo 104. Prestación social de Ayuda por gastos de "
+    ],
+    [
+      "BOE-A-2023-25766",
+      "title3",
+      "art-24",
+      "Artículo 24. Ejecución subsidiaria de la resolución."
     ]
   ],
   "justificaran": [
@@ -35795,6 +36305,66 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title4",
       "art-76",
       "Artículo 76. Supuestos especiales."
+    ],
+    [
+      "BOE-A-1995-18266",
+      "title2",
+      "art-3",
+      "Artículo 3. Perfeccionamiento fiscal."
+    ],
+    [
+      "BOE-A-1995-18266",
+      "title2",
+      "art-4",
+      "Artículo 4. Exenciones en el marco de las relaciones in"
+    ],
+    [
+      "BOE-A-1995-18266",
+      "title2",
+      "art-11",
+      "Artículo 11. Depósitos fiscales."
+    ],
+    [
+      "BOE-A-1995-18266",
+      "title2",
+      "art-13",
+      "Artículo 13. Almacenes fiscales."
+    ],
+    [
+      "BOE-A-1995-18266",
+      "title2",
+      "art-50",
+      "Artículo 50. Controles contables."
+    ],
+    [
+      "BOE-A-1995-18266",
+      "title2",
+      "art-85",
+      "Artículo 85. Contabilidad de las fábricas de alcohol."
+    ],
+    [
+      "BOE-A-1995-18266",
+      "title2",
+      "art-106",
+      "Artículo 106. Aplicación del tipo reducido del epígrafe"
+    ],
+    [
+      "BOE-A-1995-18266",
+      "title2",
+      "art-115",
+      "Artículo 115. Contabilidad reglamentaria."
+    ],
+    [
+      "BOE-A-1995-18266",
+      "title2",
+      "art-122",
+      "Artículo 122. Destrucción y desnaturalización de labore"
+    ],
+    [
+      "BOE-A-1995-18266",
+      "title2",
+      "art-130",
+      "Artículo 130. Destrucción de los productos objeto del i"
     ]
   ],
   "justificandose": [
@@ -35827,6 +36397,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title6",
       "art-391",
       "Artículo 391."
+    ],
+    [
+      "BOE-A-1995-18266",
+      "title2",
+      "art-50",
+      "Artículo 50. Controles contables."
     ]
   ],
   "justificarlo": [
@@ -35969,6 +36545,30 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title5",
       "art-26",
       "Artículo 26. Validez de los títulos y tarjetas."
+    ],
+    [
+      "BOE-A-2015-13057",
+      "title2",
+      "art-28",
+      "Artículo 28. Establecimiento de sucursales."
+    ],
+    [
+      "BOE-A-2015-13057",
+      "title2",
+      "art-29",
+      "Artículo 29. Comunicación para operar en libre prestaci"
+    ],
+    [
+      "BOE-A-2015-13057",
+      "title2",
+      "art-31",
+      "Artículo 31. Determinación de las condiciones de ejerci"
+    ],
+    [
+      "BOE-A-2015-13057",
+      "title2",
+      "art-36",
+      "Artículo 36. Autorización de sucursales de entidades as"
     ]
   ],
   "justificante": [
@@ -36589,6 +37189,42 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title8",
       "art-34-2",
       "Artículo 34. Normativa aplicable. Reglas generales."
+    ],
+    [
+      "BOE-A-1995-18266",
+      "title2",
+      "art-88",
+      "Artículo 88. Fabricación de extractos y concentrados al"
+    ],
+    [
+      "BOE-A-1995-18266",
+      "title2",
+      "art-101",
+      "Artículo 101. Avituallamiento a aeronaves."
+    ],
+    [
+      "BOE-A-1995-18266",
+      "title2",
+      "art-105",
+      "Artículo 105. Proyectos piloto relativos a biocarburant"
+    ],
+    [
+      "BOE-A-2011-13384",
+      "title5",
+      "art-80",
+      "Artículo 80. Talonarios de recetas."
+    ],
+    [
+      "BOE-A-2026-16661",
+      "title3",
+      "art-8",
+      "Artículo 8. Planes de inversión de distribución y autor"
+    ],
+    [
+      "BOE-A-2023-25758",
+      "title3",
+      "art-16",
+      "Artículo 16. Acceso de los ciudadanos y ciudadanas a lo"
     ]
   ],
   "justificandolas": [
@@ -36911,6 +37547,72 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title7",
       "art-41",
       "Artículo 41. Sistema de garantías de origen para gases "
+    ],
+    [
+      "BOE-A-1995-18266",
+      "title2",
+      "art-27",
+      "Artículo 27. Ventas en ruta."
+    ],
+    [
+      "BOE-A-1995-18266",
+      "title2",
+      "art-57",
+      "Artículo 57. Disposiciones particulares en relación con"
+    ],
+    [
+      "BOE-A-1995-18266",
+      "title2",
+      "art-85",
+      "Artículo 85. Contabilidad de las fábricas de alcohol."
+    ],
+    [
+      "BOE-A-1995-18266",
+      "title2",
+      "art-85-bis",
+      "Artículo 85 bis. Depuración y recuperación del alcohol "
+    ],
+    [
+      "BOE-A-1995-18266",
+      "title2",
+      "art-101",
+      "Artículo 101. Avituallamiento a aeronaves."
+    ],
+    [
+      "BOE-A-1995-18266",
+      "title2",
+      "art-105",
+      "Artículo 105. Proyectos piloto relativos a biocarburant"
+    ],
+    [
+      "BOE-A-1995-18266",
+      "title2",
+      "art-116-bis",
+      "Artículo 116 bis. Productos comprendidos en la tarifa 2"
+    ],
+    [
+      "BOE-A-2025-20206",
+      "title8",
+      "art-102",
+      "Artículo 102. Transportes especiales, pruebas deportiva"
+    ],
+    [
+      "BOE-A-2025-20206",
+      "title10",
+      "art-124",
+      "Artículo 124. Tipos de expedientes de autorización de o"
+    ],
+    [
+      "BOE-A-2025-20206",
+      "title10",
+      "art-126",
+      "Artículo 126. Documentación a acompañar a la solicitud."
+    ],
+    [
+      "BOE-A-2015-13057",
+      "title3",
+      "art-118",
+      "Artículo 118. Normas generales sobre bases técnicas."
     ]
   ],
   "justificables": [
@@ -37035,6 +37737,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title6",
       "art-142",
       "Artículo 142. Señalización circunstancial, elementos de"
+    ],
+    [
+      "BOE-A-2025-20206",
+      "title8",
+      "art-98",
+      "Artículo 98. Limitación de accesos."
     ]
   ],
   "jurado": [
@@ -37429,6 +38137,18 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title6",
       "art-136",
       "Artículo 136. Mercado objetivo y estrategia de distribu"
+    ],
+    [
+      "BOE-A-1995-18266",
+      "title2",
+      "art-14",
+      "Artículo 14. Ultimación del régimen suspensivo."
+    ],
+    [
+      "BOE-A-1995-18266",
+      "title3",
+      "art-137",
+      "Artículo 137. Documentación a aportar."
     ]
   ],
   "justificaciones": [
@@ -37641,6 +38361,66 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title2",
       "art-13",
       "Artículo 13. Caducidad de la autorización."
+    ],
+    [
+      "BOE-A-2021-16231",
+      "title8",
+      "art-46",
+      "Artículo 46. Ayudas a la Comunidad Autónoma de Canarias"
+    ],
+    [
+      "BOE-A-1995-18266",
+      "title2",
+      "art-121",
+      "Artículo 121. Expedientes de infracción."
+    ],
+    [
+      "BOE-A-2024-3790",
+      "title1",
+      "art-5",
+      "Artículo 5. Gerencias Territoriales del Ministerio de l"
+    ],
+    [
+      "BOE-A-2015-13057",
+      "title2",
+      "art-4",
+      "Artículo 4. Autorización administrativa."
+    ],
+    [
+      "BOE-A-2015-13057",
+      "title2",
+      "art-6",
+      "Artículo 6. Efectos de la autorización."
+    ],
+    [
+      "BOE-A-2015-13057",
+      "title2",
+      "art-11",
+      "Artículo 11. Programa de actividades."
+    ],
+    [
+      "BOE-A-2015-13057",
+      "title2",
+      "art-12",
+      "Artículo 12. Peculiaridades del programa de actividades"
+    ],
+    [
+      "BOE-A-2015-13057",
+      "title2",
+      "art-14",
+      "Artículo 14. Aumentos y reducciones de capital social y"
+    ],
+    [
+      "BOE-A-2015-13057",
+      "title2",
+      "art-28",
+      "Artículo 28. Establecimiento de sucursales."
+    ],
+    [
+      "BOE-A-2015-13057",
+      "title6",
+      "art-212",
+      "Artículo 212. Situaciones adversas excepcionales y cont"
     ]
   ],
   "justificase": [
@@ -37661,6 +38441,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title6",
       "art-137",
       "Artículo 137. Llamamiento y nombramiento de Secretarios"
+    ],
+    [
+      "BOE-A-2003-10463",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-de-contratos-de-las-ad",
+      "Artículo único. Modificación de la Ley de Contratos de "
     ]
   ],
   "justificadores": [
@@ -37815,6 +38601,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title3",
       "art-27",
       "Artículo 27. Transmisión de información entre autoridad"
+    ],
+    [
+      "BOE-A-2024-3790",
+      "title1",
+      "art-11",
+      "Artículo 11. Dirección General de Asuntos Constituciona"
     ]
   ],
   "juveniles": [
@@ -38225,6 +39017,42 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title2",
       "articulo-once",
       "Artículo once"
+    ],
+    [
+      "BOE-A-2024-3790",
+      "title1",
+      "art-5",
+      "Artículo 5. Gerencias Territoriales del Ministerio de l"
+    ],
+    [
+      "BOE-A-2023-25758",
+      "title3",
+      "art-27",
+      "Artículo 27. Sistemas de firma de quienes prestan servi"
+    ],
+    [
+      "BOE-A-2023-25758",
+      "title4",
+      "art-31",
+      "Artículo 31. Integridad y registro de actividad."
+    ],
+    [
+      "BOE-A-2023-25758",
+      "title5",
+      "art-64",
+      "Artículo 64. Actuaciones no jurisdiccionales."
+    ],
+    [
+      "BOE-A-2023-25758",
+      "title5",
+      "art-65",
+      "Artículo 65. Utilización de las salas de vistas virtual"
+    ],
+    [
+      "BOE-A-2023-25758",
+      "title8",
+      "art-87",
+      "Artículo 87. Consejo Consultivo para la Transformación "
     ]
   ],
   "juzgando": [
@@ -38723,6 +39551,66 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-de-enjuiciamiento-cr",
       "Artículo primero. Modificación de la Ley de Enjuiciamie"
+    ],
+    [
+      "BOE-A-2012-7706",
+      "title3",
+      "art-7",
+      "Artículo 7. Competencias profesionales, personales y so"
+    ],
+    [
+      "BOE-A-2012-7706",
+      "title3",
+      "art-11",
+      "Artículo 11. Competencias profesionales, personales y s"
+    ],
+    [
+      "BOE-A-2020-344",
+      "title3",
+      "art-10",
+      "Artículo 10. Competencias profesionales, personales y s"
+    ],
+    [
+      "BOE-A-2020-344",
+      "title3",
+      "art-18",
+      "Artículo 18. Competencias profesionales, personales y s"
+    ],
+    [
+      "BOE-A-2020-344",
+      "title3",
+      "art-22",
+      "Artículo 22. Competencias profesionales, personales y s"
+    ],
+    [
+      "BOE-A-2024-3790",
+      "title1",
+      "art-4",
+      "Artículo 4. Dirección General para la Eficiencia del Se"
+    ],
+    [
+      "BOE-A-2015-12739",
+      "title3",
+      "art-9",
+      "Artículo 9. Competencias profesionales, personales y so"
+    ],
+    [
+      "BOE-A-2015-12739",
+      "title3",
+      "art-13",
+      "Artículo 13. Competencias profesionales, personales y s"
+    ],
+    [
+      "BOE-A-2015-12739",
+      "title3",
+      "art-16",
+      "Artículo 16. Competencias profesionales, personales y s"
+    ],
+    [
+      "BOE-A-2015-12739",
+      "title3",
+      "art-19",
+      "Artículo 19. Competencias profesionales, personales y s"
     ]
   ],
   "jubilados": [
@@ -38851,6 +39739,36 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title4",
       "art-27",
       "Artículo 27."
+    ],
+    [
+      "BOE-A-2011-13384",
+      "title2",
+      "art-9",
+      "Artículo 9. Mutualistas titulares."
+    ],
+    [
+      "BOE-A-2011-13384",
+      "title2",
+      "art-10",
+      "Artículo 10. Altas."
+    ],
+    [
+      "BOE-A-2011-13384",
+      "title3",
+      "art-23",
+      "Artículo 23. Nacimiento, duración y extinción de la obl"
+    ],
+    [
+      "BOE-A-2011-13384",
+      "title5",
+      "art-63",
+      "Artículo 63. Personas protegidas de la asistencia sanit"
+    ],
+    [
+      "BOE-A-2011-13384",
+      "title5",
+      "art-102",
+      "Artículo 102. Prestaciones Sociales."
     ]
   ],
   "jurista": [
@@ -39243,6 +40161,18 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title6",
       "art-141",
       "Artículo 141. Obligaciones relativas a la gestión y eje"
+    ],
+    [
+      "BOE-A-1991-18227",
+      "title1",
+      "art-8",
+      "Artículo 8."
+    ],
+    [
+      "BOE-A-1995-18266",
+      "title2",
+      "art-48",
+      "Artículo 48. Régimen de intervención."
     ]
   ],
   "jurados": [
@@ -40013,6 +40943,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title1",
       "articulo-segundo-modificacion-de-la-ley-de-enjuiciamiento-cr",
       "Artículo segundo. Modificación de la Ley de Enjuiciamie"
+    ],
+    [
+      "BOE-A-1995-18266",
+      "title2",
+      "art-121",
+      "Artículo 121. Expedientes de infracción."
     ]
   ],
   "juguete": [
@@ -40787,6 +41723,50 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title2",
       "art-13",
       "Artículo 13. Actividades de promoción."
+    ]
+  ],
+  "junior": [
+    [
+      "BOE-A-2012-7706",
+      "title5",
+      "art-22",
+      "Artículo 22. Exención de la superación de la prueba de "
+    ],
+    [
+      "BOE-A-2015-12739",
+      "title5",
+      "art-31",
+      "Artículo 31. Exención de la superación de la prueba de "
+    ]
+  ],
+  "jurais": [
+    [
+      "BOE-A-2007-19880",
+      "title1",
+      "art-7",
+      "Artículo 7. Juramento o promesa ante la Bandera de Espa"
+    ]
+  ],
+  "jubiladas": [
+    [
+      "BOE-A-2011-13384",
+      "title2",
+      "art-15",
+      "Artículo 15. Personas beneficiarias en caso de fallecim"
+    ],
+    [
+      "BOE-A-2011-13384",
+      "title3",
+      "art-22",
+      "Artículo 22. Sujetos obligados a cotizar."
+    ]
+  ],
+  "jubilen": [
+    [
+      "BOE-A-2011-13384",
+      "title5",
+      "art-103",
+      "Artículo 103. Asistencia al jubilado."
     ]
   ]
 };

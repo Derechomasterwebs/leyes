@@ -79,6 +79,24 @@ window.BOE_SEARCH_SHARDS["ie"] = {
       "title7",
       "art-31",
       "Artículo 31. Laboratorios."
+    ],
+    [
+      "BOE-A-2025-13409",
+      "title3",
+      "art-34",
+      "Artículo 34. Laboratorios oficiales."
+    ],
+    [
+      "BOE-A-2008-4209",
+      "title1",
+      "art-3",
+      "Artículo 3. Paneles de catadores autorizados para la re"
+    ],
+    [
+      "BOE-A-2008-4209",
+      "title1",
+      "art-7",
+      "Artículo 7. Ensayos de aptitud."
     ]
   ],
   "iet": [
@@ -263,6 +281,14 @@ window.BOE_SEARCH_SHARDS["ie"] = {
       "title3",
       "art-12",
       "Artículo 12. Organismos de control y estaciones ITV."
+    ]
+  ],
+  "iep": [
+    [
+      "BOE-A-1992-28826",
+      "title7",
+      "art-90",
+      "Artículo 90. Participación de las Comunidades Autónomas"
     ]
   ]
 };

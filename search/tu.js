@@ -121,6 +121,66 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title3",
       "art-17",
       "Art. 17."
+    ],
+    [
+      "BOE-A-1995-18266",
+      "title2",
+      "art-11",
+      "Artículo 11. Depósitos fiscales."
+    ],
+    [
+      "BOE-A-1995-18266",
+      "title2",
+      "art-22",
+      "Artículo 22. Documento administrativo electrónico."
+    ],
+    [
+      "BOE-A-1995-18266",
+      "title2",
+      "art-37",
+      "Artículo 37. Circulación en determinados supuestos espe"
+    ],
+    [
+      "BOE-A-1995-18266",
+      "title2",
+      "art-43",
+      "Artículo 43. Garantías."
+    ],
+    [
+      "BOE-A-1995-18266",
+      "title2",
+      "art-56-bis",
+      "Artículo 56 bis. Desalcoholización parcial de productos"
+    ],
+    [
+      "BOE-A-1995-18266",
+      "title2",
+      "art-81",
+      "Artículo 81. Instalación de fábricas."
+    ],
+    [
+      "BOE-A-1995-18266",
+      "title2",
+      "art-113",
+      "Artículo 113. Establecimientos productores de hidrocarb"
+    ],
+    [
+      "BOE-A-1995-18266",
+      "title2",
+      "art-116",
+      "Artículo 116. Porcentajes de pérdidas admisibles en los"
+    ],
+    [
+      "BOE-A-2025-20206",
+      "title10",
+      "art-123",
+      "Artículo 123. Situaciones de emergencia."
+    ],
+    [
+      "BOE-A-2025-20206",
+      "title10",
+      "art-124",
+      "Artículo 124. Tipos de expedientes de autorización de o"
     ]
   ],
   "turismo": [
@@ -2185,6 +2245,36 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title1",
       "art-3",
       "Artículo 3. Principios de ejercicio del control interno"
+    ],
+    [
+      "BOE-A-2012-7706",
+      "title3",
+      "art-6",
+      "Artículo 6. Competencia general del ciclo inicial de gr"
+    ],
+    [
+      "BOE-A-2012-7706",
+      "title3",
+      "art-10",
+      "Artículo 10. Competencia general del ciclo final de gra"
+    ],
+    [
+      "BOE-A-2015-12739",
+      "title3",
+      "art-8",
+      "Artículo 8. Competencia general del ciclo inicial de gr"
+    ],
+    [
+      "BOE-A-2015-12739",
+      "title3",
+      "art-12",
+      "Artículo 12. Competencia general del ciclo final de gra"
+    ],
+    [
+      "BOE-A-2015-12739",
+      "title3",
+      "art-15",
+      "Artículo 15. Competencia general del ciclo final de gra"
     ]
   ],
   "tuviere": [
@@ -2577,6 +2667,24 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title5",
       "articulo-ochenta-y-siete",
       "Artículo ochenta y siete."
+    ],
+    [
+      "BOE-A-2007-19880",
+      "title6",
+      "art-104",
+      "Artículo 104. Cese en los destinos."
+    ],
+    [
+      "BOE-A-2007-19880",
+      "title6",
+      "art-110",
+      "Artículo 110. Situación de excedencia."
+    ],
+    [
+      "BOE-A-2007-19880",
+      "title6",
+      "art-121",
+      "Artículo 121. Insuficiencia de condiciones psicofísicas"
     ]
   ],
   "turisticos": [
@@ -2879,6 +2987,24 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title4",
       "art-12",
       "Artículo 12. Obras y actividades prohibidas."
+    ],
+    [
+      "BOE-A-2021-16231",
+      "title5",
+      "art-25",
+      "Artículo 25. Beneficios fiscales."
+    ],
+    [
+      "BOE-A-2024-22928",
+      "title3",
+      "art-12",
+      "Artículo 12. Beneficios fiscales."
+    ],
+    [
+      "BOE-A-2018-15139",
+      "title1",
+      "articulo-uno-modificacion-de-la-ley-19-1994-de-6-de-julio-de",
+      "Artículo uno. Modificación de la Ley 19/1994, de 6 de j"
     ]
   ],
   "tuvieran": [
@@ -4153,6 +4279,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title5",
       "art-19",
       "Artículo 19. Deber de facilitar los datos de localizaci"
+    ],
+    [
+      "BOE-A-2007-19880",
+      "title5",
+      "art-73",
+      "Artículo 73. Profesorado en la estructura docente del M"
     ]
   ],
   "tutora": [
@@ -4745,6 +4877,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title4",
       "art-13",
       "Artículo 13. Normas generales de conducción."
+    ],
+    [
+      "BOE-A-2003-21340",
+      "title3",
+      "art-28",
+      "Artículo 28. Comisiones Nacionales de Especialidad."
     ]
   ],
   "tutores": [
@@ -5113,6 +5251,18 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title7",
       "art-82",
       "Artículo 82. Responsables."
+    ],
+    [
+      "BOE-A-2003-21340",
+      "title2",
+      "art-11",
+      "Artículo 11. Investigación y docencia."
+    ],
+    [
+      "BOE-A-2003-21340",
+      "title3",
+      "art-27",
+      "Artículo 27. Comisiones de docencia."
     ]
   ],
   "tuviera": [
@@ -6667,6 +6817,24 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title7",
       "art-90",
       "Artículo 90. Práctica de la notificación de las denunci"
+    ],
+    [
+      "BOE-A-2003-10463",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-de-contratos-de-las-ad",
+      "Artículo único. Modificación de la Ley de Contratos de "
+    ],
+    [
+      "BOE-A-2025-20206",
+      "title9",
+      "art-116",
+      "Artículo 116. Tramos urbanos."
+    ],
+    [
+      "BOE-A-2026-16661",
+      "title3",
+      "art-9",
+      "Artículo 9. Control de ejecución de los planes de inver"
     ]
   ],
   "turno": [
@@ -7185,6 +7353,18 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title5",
       "art-12",
       "Artículo 12. Controles higiénico-sanitarios obligatorio"
+    ],
+    [
+      "BOE-A-1995-18266",
+      "title2",
+      "art-50",
+      "Artículo 50. Controles contables."
+    ],
+    [
+      "BOE-A-2023-25758",
+      "title12",
+      "art-115",
+      "Artículo 115. Órganos de selección."
     ]
   ],
   "tuvieren": [
@@ -7475,6 +7655,18 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title4",
       "art-20",
       "Artículo 20. Medios de almacenamiento para el desarroll"
+    ],
+    [
+      "BOE-A-1992-28826",
+      "title9",
+      "art-98",
+      "Artículo 98. Bases y tipos de cotización a la Seguridad"
+    ],
+    [
+      "BOE-A-1995-18266",
+      "title2",
+      "art-43",
+      "Artículo 43. Garantías."
     ]
   ],
   "tuvo": [
@@ -7693,6 +7885,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title1",
       "articulo-veinte",
       "Artículo veinte."
+    ],
+    [
+      "BOE-A-2018-15139",
+      "title1",
+      "articulo-uno-modificacion-de-la-ley-19-1994-de-6-de-julio-de",
+      "Artículo uno. Modificación de la Ley 19/1994, de 6 de j"
     ]
   ],
   "tuviesen": [
@@ -8031,6 +8229,36 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title4",
       "art-37",
       "Artículo 37. Responsabilidad."
+    ],
+    [
+      "BOE-A-2024-22928",
+      "title3",
+      "art-16",
+      "Artículo 16. Período de ingreso del segundo plazo de Im"
+    ],
+    [
+      "BOE-A-2007-19880",
+      "title6",
+      "art-109",
+      "Artículo 109. Situación de servicios especiales."
+    ],
+    [
+      "BOE-A-2015-3444",
+      "title2",
+      "art-5",
+      "Artículo 5. Protección social."
+    ],
+    [
+      "BOE-A-2015-13057",
+      "title2",
+      "art-18",
+      "Artículo 18. Honorabilidad y aptitud de quienes ejerzan"
+    ],
+    [
+      "BOE-A-2023-25758",
+      "title4",
+      "art-39",
+      "Artículo 39. Los documentos judiciales electrónicos."
     ]
   ],
   "tutelado": [
@@ -8441,6 +8669,18 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title7",
       "art-107",
       "Artículo 107. Entregas a cuenta."
+    ],
+    [
+      "BOE-A-2025-20206",
+      "title8",
+      "art-104",
+      "Artículo 104. Carteles informativos."
+    ],
+    [
+      "BOE-A-2018-15139",
+      "title1",
+      "articulo-uno-modificacion-de-la-ley-19-1994-de-6-de-julio-de",
+      "Artículo uno. Modificación de la Ley 19/1994, de 6 de j"
     ]
   ],
   "tumultuosos": [
@@ -8631,6 +8871,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title7",
       "art-76",
       "Artículo 76. Infracciones graves."
+    ],
+    [
+      "BOE-A-2025-20206",
+      "title8",
+      "art-91",
+      "Artículo 91. Zona de dominio público."
     ]
   ],
   "turisticas": [
@@ -8747,6 +8993,30 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title8",
       "art-32-2",
       "Artículo 32. Participación de vehículos históricos. Com"
+    ],
+    [
+      "BOE-A-2020-344",
+      "title3",
+      "art-12",
+      "Artículo 12. Entorno profesional, laboral y deportivo d"
+    ],
+    [
+      "BOE-A-2020-344",
+      "title3",
+      "art-16",
+      "Artículo 16. Entorno profesional, laboral y deportivo d"
+    ],
+    [
+      "BOE-A-2020-344",
+      "title3",
+      "art-24",
+      "Artículo 24. Entorno profesional, laboral y deportivo d"
+    ],
+    [
+      "BOE-A-2018-15139",
+      "title1",
+      "articulo-uno-modificacion-de-la-ley-19-1994-de-6-de-julio-de",
+      "Artículo uno. Modificación de la Ley 19/1994, de 6 de j"
     ]
   ],
   "tumbas": [
@@ -8811,6 +9081,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2002-22649",
+      "title5",
+      "art-67",
+      "Artículo 67. Hecho imponible y cuantías."
     ]
   ],
   "tunel": [
@@ -8933,6 +9209,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title4",
       "art-46",
       "Artículo 46. Apagado de motor."
+    ],
+    [
+      "BOE-A-2025-20206",
+      "title8",
+      "art-95",
+      "Artículo 95. Zona de afección."
     ]
   ],
   "turquesa": [
@@ -9119,6 +9401,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title3",
       "art-16",
       "Artículo 16. Competencias de los Secretarios de Gobiern"
+    ],
+    [
+      "BOE-A-2007-19880",
+      "title2",
+      "art-12",
+      "Artículo 12. De los Jefes de Estado Mayor del Ejército "
     ]
   ],
   "turistica": [
@@ -9367,6 +9655,18 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title2",
       "articulo-segundo-modificacion-de-la-ley-49-1960-de-21-de-jul",
       "Artículo segundo. Modificación de la Ley 49/1960, de 21"
+    ],
+    [
+      "BOE-A-2025-20206",
+      "title8",
+      "art-104",
+      "Artículo 104. Carteles informativos."
+    ],
+    [
+      "BOE-A-2018-15139",
+      "title1",
+      "articulo-uno-modificacion-de-la-ley-19-1994-de-6-de-julio-de",
+      "Artículo uno. Modificación de la Ley 19/1994, de 6 de j"
     ]
   ],
   "tuberia": [
@@ -9501,6 +9801,18 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title43",
       "art-25-12",
       "Artículo 25. Aprovechamiento de las aguas subterráneas."
+    ],
+    [
+      "BOE-A-2025-20206",
+      "title10",
+      "art-124",
+      "Artículo 124. Tipos de expedientes de autorización de o"
+    ],
+    [
+      "BOE-A-2018-15139",
+      "title1",
+      "articulo-uno-modificacion-de-la-ley-19-1994-de-6-de-julio-de",
+      "Artículo uno. Modificación de la Ley 19/1994, de 6 de j"
     ]
   ],
   "tutorias": [
@@ -9575,6 +9887,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title5",
       "art-76-ter",
       "Artículo 76 ter. Beneficiarios."
+    ],
+    [
+      "BOE-A-2003-21340",
+      "title2",
+      "art-10",
+      "Artículo 10. Gestión clínica en las organizaciones sani"
     ]
   ],
   "turbinado": [
@@ -9845,6 +10163,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title3",
       "art-53",
       "Artículo 53. Complemento de destino correspondiente a l"
+    ],
+    [
+      "BOE-A-2002-22649",
+      "title3",
+      "art-31",
+      "Artículo 31. Duración de la autorización."
     ]
   ],
   "tutelante": [
@@ -10589,6 +10913,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title18",
       "art-45-5",
       "Artículo 45. Normas específicas sobre concesiones y aut"
+    ],
+    [
+      "BOE-A-1995-18266",
+      "title2",
+      "art-81",
+      "Artículo 81. Instalación de fábricas."
     ]
   ],
   "tupidos": [
@@ -10625,6 +10955,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title2",
       "art-4",
       "Artículo 4. Derechos y deberes."
+    ],
+    [
+      "BOE-A-2003-21340",
+      "title3",
+      "art-20",
+      "Artículo 20. Sistema de formación de especialistas."
     ]
   ],
   "turnada": [
@@ -10839,6 +11175,28 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title4",
       "art-25",
       "Artículo 25. Sacrificio."
+    ]
+  ],
+  "turbas": [
+    [
+      "BOE-A-2002-22649",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito de aplicación."
+    ]
+  ],
+  "tuercas": [
+    [
+      "BOE-A-1995-18266",
+      "title2",
+      "art-56-bis",
+      "Artículo 56 bis. Desalcoholización parcial de productos"
+    ],
+    [
+      "BOE-A-1995-18266",
+      "title2",
+      "art-81",
+      "Artículo 81. Instalación de fábricas."
     ]
   ]
 };

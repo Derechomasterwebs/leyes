@@ -44,5 +44,13 @@ window.BOE_SEARCH_SHARDS["13"] = {
       "art-85",
       "Artículo 85. Tipo Impositivo."
     ]
+  ],
+  "13d": [
+    [
+      "BOE-A-2024-3791",
+      "title1",
+      "art-7",
+      "Artículo 7. El Centro de Sistemas y Tecnologías de la I"
+    ]
   ]
 };

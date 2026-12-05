@@ -1799,6 +1799,36 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title5",
       "art-19",
       "Artículo 19. Sistema de auditorías internas."
+    ],
+    [
+      "BOE-A-2010-10313",
+      "title1",
+      "art-7",
+      "Artículo 7. Gestión."
+    ],
+    [
+      "BOE-A-2010-10313",
+      "title1",
+      "art-11",
+      "Artículo 11. Agente Financiero y costes de gestión."
+    ],
+    [
+      "BOE-A-2008-4209",
+      "title1",
+      "art-3",
+      "Artículo 3. Paneles de catadores autorizados para la re"
+    ],
+    [
+      "BOE-A-2012-7706",
+      "title3",
+      "art-7",
+      "Artículo 7. Competencias profesionales, personales y so"
+    ],
+    [
+      "BOE-A-2012-7706",
+      "title3",
+      "art-11",
+      "Artículo 11. Competencias profesionales, personales y s"
     ]
   ],
   "larga": [
@@ -2473,6 +2503,54 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title2",
       "art-22",
       "Artículo 22. Base imponible."
+    ],
+    [
+      "BOE-A-1992-28826",
+      "title4",
+      "art-46",
+      "Artículo 46. Limitaciones para el reconocimiento de los"
+    ],
+    [
+      "BOE-A-2007-19880",
+      "title6",
+      "art-75",
+      "Artículo 75. Desarrollo de la carrera."
+    ],
+    [
+      "BOE-A-2007-19880",
+      "title6",
+      "art-78",
+      "Artículo 78. Adquisición de la condición y compromisos "
+    ],
+    [
+      "BOE-A-2007-19880",
+      "title6",
+      "art-109",
+      "Artículo 109. Situación de servicios especiales."
+    ],
+    [
+      "BOE-A-2007-19880",
+      "title6",
+      "art-110",
+      "Artículo 110. Situación de excedencia."
+    ],
+    [
+      "BOE-A-2007-19880",
+      "title6",
+      "art-118",
+      "Artículo 118. Finalización y resolución de compromisos "
+    ],
+    [
+      "BOE-A-2007-19880",
+      "title7",
+      "art-122",
+      "Artículo 122. Reservistas."
+    ],
+    [
+      "BOE-A-2018-15139",
+      "title1",
+      "articulo-uno-modificacion-de-la-ley-19-1994-de-6-de-julio-de",
+      "Artículo uno. Modificación de la Ley 19/1994, de 6 de j"
     ]
   ],
   "laborales": [
@@ -4741,6 +4819,42 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title3",
       "art-22",
       "Artículo 22. Sujetos obligados al reporte de informació"
+    ],
+    [
+      "BOE-A-2021-16231",
+      "title4",
+      "art-23",
+      "Artículo 23. Régimen de supervisión y sanción."
+    ],
+    [
+      "BOE-A-2024-22928",
+      "title5",
+      "art-39",
+      "Artículo 39. Régimen de supervisión y sanción."
+    ],
+    [
+      "BOE-A-2024-3790",
+      "title1",
+      "art-3",
+      "Artículo 3. Secretaría General para la Innovación y Cal"
+    ],
+    [
+      "BOE-A-2025-20206",
+      "title10",
+      "art-124",
+      "Artículo 124. Tipos de expedientes de autorización de o"
+    ],
+    [
+      "BOE-A-2015-13057",
+      "title3",
+      "art-138",
+      "Artículo 138. Provisión de siniestros pendientes."
+    ],
+    [
+      "BOE-A-2015-13057",
+      "title3",
+      "art-157",
+      "Artículo 157. Obligaciones derivadas de la gestión sepa"
     ]
   ],
   "lavado": [
@@ -6467,6 +6581,36 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title8",
       "art-130",
       "Artículo 130. Bases y tipos de cotización a la Segurida"
+    ],
+    [
+      "BOE-A-2011-13384",
+      "title3",
+      "art-22",
+      "Artículo 22. Sujetos obligados a cotizar."
+    ],
+    [
+      "BOE-A-2011-13384",
+      "title4",
+      "art-45",
+      "Artículo 45. Contingencias protegidas."
+    ],
+    [
+      "BOE-A-2011-13384",
+      "title4",
+      "art-46",
+      "Artículo 46. Prestaciones."
+    ],
+    [
+      "BOE-A-2011-13384",
+      "title4",
+      "art-51",
+      "Artículo 51. Sucesión en el ejercicio de los derechos."
+    ],
+    [
+      "BOE-A-2011-13384",
+      "title5",
+      "art-93",
+      "Artículo 93. Situación de riesgo durante el embarazo o "
     ]
   ],
   "lactante": [
@@ -6645,6 +6789,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title4",
       "art-70",
       "Art. 70."
+    ],
+    [
+      "BOE-A-1995-18266",
+      "title2",
+      "art-73",
+      "Artículo 73. Alcohol desnaturalizado. Normas generales."
     ]
   ],
   "laborable": [
@@ -8003,6 +8153,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title1",
       "art-5",
       "Artículo 5. Determinación de la base reguladora de la p"
+    ],
+    [
+      "BOE-A-1998-8424",
+      "title1",
+      "art-3",
+      "Artículo 3. Reconocimiento y cálculo de la pensión."
     ]
   ],
   "laboratorio": [
@@ -9427,6 +9583,18 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title4",
       "art-44",
       "Artículo 44. Utilización de las calzadas."
+    ],
+    [
+      "BOE-A-2025-20206",
+      "title8",
+      "art-84",
+      "Artículo 84. Arista exterior de la explanación."
+    ],
+    [
+      "BOE-A-2025-20206",
+      "title8",
+      "art-96",
+      "Artículo 96. Zona de limitación a la edificabilidad."
     ]
   ],
   "laicos": [
@@ -9699,6 +9867,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title4",
       "art-35",
       "Artículo 35. Ejecución."
+    ],
+    [
+      "BOE-A-2025-20206",
+      "title9",
+      "art-115",
+      "Artículo 115. Travesías."
     ]
   ],
   "laminados": [
@@ -10049,6 +10223,18 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title4",
       "art-19",
       "Artículo 19. Refugios, isletas o dispositivos de guía."
+    ],
+    [
+      "BOE-A-2025-20206",
+      "title8",
+      "art-96",
+      "Artículo 96. Zona de limitación a la edificabilidad."
+    ],
+    [
+      "BOE-A-2025-20206",
+      "title10",
+      "art-124",
+      "Artículo 124. Tipos de expedientes de autorización de o"
     ]
   ],
   "lapso": [
@@ -10241,6 +10427,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title22",
       "art-39-3",
       "Artículo 39. Limitaciones para aprovechamientos mineros"
+    ],
+    [
+      "BOE-A-2025-20206",
+      "title10",
+      "art-124",
+      "Artículo 124. Tipos de expedientes de autorización de o"
     ]
   ],
   "lacteos": [
@@ -10419,6 +10611,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title24",
       "art-20-4",
       "Artículo 20. Perímetros de protección."
+    ],
+    [
+      "BOE-A-2015-13057",
+      "title3",
+      "art-54",
+      "Artículo 54. Estructura temporal pertinente de tipos de"
     ]
   ],
   "latentes": [
@@ -10459,6 +10657,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title1",
       "art-5",
       "Artículo 5. Prioridades geográficas y temáticas."
+    ],
+    [
+      "BOE-A-2018-15139",
+      "title1",
+      "articulo-uno-modificacion-de-la-ley-19-1994-de-6-de-julio-de",
+      "Artículo uno. Modificación de la Ley 19/1994, de 6 de j"
     ]
   ],
   "lacteo": [
@@ -10811,6 +11015,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title6",
       "art-69",
       "Artículo 69. Deducción por inversiones en producciones "
+    ],
+    [
+      "BOE-A-2018-15139",
+      "title1",
+      "articulo-uno-modificacion-de-la-ley-19-1994-de-6-de-julio-de",
+      "Artículo uno. Modificación de la Ley 19/1994, de 6 de j"
     ]
   ],
   "lacustres": [
@@ -11147,6 +11357,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title3",
       "art-30",
       "Artículo 30. Recompensas, cruces, medallas y pensiones "
+    ],
+    [
+      "BOE-A-1992-28826",
+      "title3",
+      "art-34",
+      "Artículo 34. Recompensas, cruces y medallas."
     ]
   ],
   "lactacion": [
@@ -11653,6 +11869,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2015-13057",
+      "title5",
+      "art-196",
+      "Artículo 196. Falta de información sobre entidades vinc"
     ]
   ],
   "lavabos": [
@@ -11775,6 +11997,34 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title3",
       "art-11",
       "Artículo 11. Transporte colectivo de personas."
+    ]
+  ],
+  "lava": [
+    [
+      "BOE-A-2021-16231",
+      "title9",
+      "art-47",
+      "Artículo 47. Medidas organizativas en materia registral"
+    ],
+    [
+      "BOE-A-2021-16231",
+      "title9",
+      "art-48",
+      "Artículo 48. Medidas para el análisis del régimen juríd"
+    ]
+  ],
+  "laicidad": [
+    [
+      "BOE-A-2024-3790",
+      "title1",
+      "art-12",
+      "Artículo 12. Subsecretaría de la Presidencia, Justicia "
+    ],
+    [
+      "BOE-A-2024-3790",
+      "title1",
+      "art-15",
+      "Artículo 15. Dirección General de Libertad Religiosa."
     ]
   ]
 };

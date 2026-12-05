@@ -193,6 +193,42 @@ window.BOE_SEARCH_SHARDS["xi"] = {
       "title3",
       "art-19",
       "Artículo 19. Accesorios, repuestos y herramientas de lo"
+    ],
+    [
+      "BOE-A-2008-4209",
+      "title1",
+      "art-3",
+      "Artículo 3. Paneles de catadores autorizados para la re"
+    ],
+    [
+      "BOE-A-2012-7706",
+      "title7",
+      "art-30",
+      "Artículo 30. Exención del módulo de formación práctica."
+    ],
+    [
+      "BOE-A-2020-344",
+      "title5",
+      "art-32",
+      "Artículo 32. Requisitos de acceso específicos a los cic"
+    ],
+    [
+      "BOE-A-2020-344",
+      "title5",
+      "art-33",
+      "Artículo 33. Efectos y vigencia de las pruebas de carác"
+    ],
+    [
+      "BOE-A-2020-344",
+      "title5",
+      "art-37",
+      "Artículo 37. Funciones del tribunal evaluador de las pr"
+    ],
+    [
+      "BOE-A-2015-12739",
+      "title6",
+      "art-35",
+      "Artículo 35. Requisitos de titulación del profesorado e"
     ]
   ],
   "xiv": [
@@ -375,6 +411,24 @@ window.BOE_SEARCH_SHARDS["xi"] = {
       "title5",
       "art-36",
       "Artículo 36. Bajas temporales."
+    ],
+    [
+      "BOE-A-2020-344",
+      "title6",
+      "art-38",
+      "Artículo 38. Requisitos de titulación del profesorado e"
+    ],
+    [
+      "BOE-A-2015-12739",
+      "title6",
+      "art-36",
+      "Artículo 36. Los requisitos de titulación del profesora"
+    ],
+    [
+      "BOE-A-2023-25758",
+      "title9",
+      "art-101",
+      "Artículo 101. Modificación de la Ley de Enjuiciamiento "
     ]
   ],
   "xiii": [
@@ -515,6 +569,36 @@ window.BOE_SEARCH_SHARDS["xi"] = {
       "title5",
       "art-39",
       "Artículo 39. Vehículos en régimen de matrícula diplomát"
+    ],
+    [
+      "BOE-A-2012-7706",
+      "title7",
+      "art-31",
+      "Artículo 31. Correspondencia formativa de los módulos d"
+    ],
+    [
+      "BOE-A-2020-344",
+      "title5",
+      "art-32",
+      "Artículo 32. Requisitos de acceso específicos a los cic"
+    ],
+    [
+      "BOE-A-2020-344",
+      "title5",
+      "art-33",
+      "Artículo 33. Efectos y vigencia de las pruebas de carác"
+    ],
+    [
+      "BOE-A-2020-344",
+      "title5",
+      "art-37",
+      "Artículo 37. Funciones del tribunal evaluador de las pr"
+    ],
+    [
+      "BOE-A-2015-12739",
+      "title6",
+      "art-35",
+      "Artículo 35. Requisitos de titulación del profesorado e"
     ]
   ],
   "xiphias": [
@@ -591,6 +675,14 @@ window.BOE_SEARCH_SHARDS["xi"] = {
       "title5",
       "art-26",
       "Artículo 26. Medidas específicas que deben cumplir los "
+    ]
+  ],
+  "xileno": [
+    [
+      "BOE-A-1995-18266",
+      "title2",
+      "art-116",
+      "Artículo 116. Porcentajes de pérdidas admisibles en los"
     ]
   ]
 };

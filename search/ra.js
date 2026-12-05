@@ -187,6 +187,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title5",
       "art-127",
       "Artículo 127. Normas especiales."
+    ],
+    [
+      "BOE-A-2020-16834",
+      "title1",
+      "art-14",
+      "Artículo 14. Medidas cautelares."
     ]
   ],
   "razon": [
@@ -1511,6 +1517,168 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title4",
       "art-76",
       "Art. 76."
+    ],
+    [
+      "BOE-A-2003-21340",
+      "title2",
+      "art-5",
+      "Artículo 5. Principios generales de la relación entre l"
+    ],
+    [
+      "BOE-A-2003-21340",
+      "title5",
+      "art-42",
+      "Artículo 42. Prestación de servicios por cuenta propia."
+    ],
+    [
+      "BOE-A-2003-21340",
+      "title5",
+      "art-43",
+      "Artículo 43. Registros de profesionales."
+    ],
+    [
+      "BOE-A-2015-13057",
+      "title2",
+      "art-4",
+      "Artículo 4. Autorización administrativa."
+    ],
+    [
+      "BOE-A-2015-13057",
+      "title2",
+      "art-6",
+      "Artículo 6. Efectos de la autorización."
+    ],
+    [
+      "BOE-A-2015-13057",
+      "title2",
+      "art-7",
+      "Artículo 7. Requisitos para la ampliación de la autoriz"
+    ],
+    [
+      "BOE-A-2015-13057",
+      "title2",
+      "art-12",
+      "Artículo 12. Peculiaridades del programa de actividades"
+    ],
+    [
+      "BOE-A-2015-13057",
+      "title2",
+      "art-26",
+      "Artículo 26. Deber de información estadística relativa "
+    ],
+    [
+      "BOE-A-2015-13057",
+      "title2",
+      "art-28",
+      "Artículo 28. Establecimiento de sucursales."
+    ],
+    [
+      "BOE-A-2015-13057",
+      "title2",
+      "art-29",
+      "Artículo 29. Comunicación para operar en libre prestaci"
+    ],
+    [
+      "BOE-A-2015-13057",
+      "title2",
+      "art-36",
+      "Artículo 36. Autorización de sucursales de entidades as"
+    ],
+    [
+      "BOE-A-2015-13057",
+      "title2",
+      "art-41",
+      "Artículo 41. Régimen especial de establecimiento de suc"
+    ],
+    [
+      "BOE-A-2015-13057",
+      "title3",
+      "art-75",
+      "Artículo 75. Submódulo de riesgo de renta variable basa"
+    ],
+    [
+      "BOE-A-2015-13057",
+      "title3",
+      "art-76",
+      "Artículo 76. Peculiaridades del cálculo del capital de "
+    ],
+    [
+      "BOE-A-2015-13057",
+      "title3",
+      "art-89-bis",
+      "Artículo 89 bis. Política de implicación."
+    ],
+    [
+      "BOE-A-2015-13057",
+      "title3",
+      "art-89-ter",
+      "Artículo 89 ter. Publicidad relativa a la estrategia de"
+    ],
+    [
+      "BOE-A-2015-13057",
+      "title3",
+      "art-96",
+      "Artículo 96. Libros y registros contables de las entida"
+    ],
+    [
+      "BOE-A-2015-13057",
+      "title3",
+      "art-99",
+      "Artículo 99. Cesión de cartera entre entidades asegurad"
+    ],
+    [
+      "BOE-A-2015-13057",
+      "title3",
+      "art-100",
+      "Artículo 100. Procedimiento de autorización de la cesió"
+    ],
+    [
+      "BOE-A-2015-13057",
+      "title3",
+      "art-121",
+      "Artículo 121. Peculiaridades de las bases técnicas de l"
+    ],
+    [
+      "BOE-A-2015-13057",
+      "title3",
+      "art-125",
+      "Artículo 125. Deber particular de información en los se"
+    ],
+    [
+      "BOE-A-2015-13057",
+      "title3",
+      "art-126",
+      "Artículo 126. Deber particular de información en los se"
+    ],
+    [
+      "BOE-A-2015-13057",
+      "title3",
+      "art-130",
+      "Artículo 130. Provisión de primas."
+    ],
+    [
+      "BOE-A-2015-13057",
+      "title3",
+      "art-142",
+      "Artículo 142. Provisión del seguro de decesos."
+    ],
+    [
+      "BOE-A-2015-13057",
+      "title3",
+      "art-157",
+      "Artículo 157. Obligaciones derivadas de la gestión sepa"
+    ],
+    [
+      "BOE-A-2015-13057",
+      "title4",
+      "art-160",
+      "Artículo 160. Plazos de presentación de la información "
+    ],
+    [
+      "BOE-A-2015-13057",
+      "title7",
+      "art-218",
+      "Artículo 218. Falta de efectiva actividad y abandono de"
     ]
   ],
   "razones": [
@@ -4009,6 +4177,60 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "art-6",
       "Artículo 6. Modificación de la Ley 14/1986, de 25 de ab"
+    ],
+    [
+      "BOE-A-2019-2859",
+      "title2",
+      "art-8",
+      "Artículo 8. Aprobación de los Programas de Cría."
+    ],
+    [
+      "BOE-A-2021-16231",
+      "title9",
+      "art-51",
+      "Artículo 51. Subvención extraordinaria para atender a v"
+    ],
+    [
+      "BOE-A-1991-18227",
+      "title1",
+      "art-12",
+      "Artículo 12."
+    ],
+    [
+      "BOE-A-2011-12961",
+      "title1",
+      "art-4",
+      "Artículo 4. Principio de igualdad."
+    ],
+    [
+      "BOE-A-2026-16172",
+      "title2",
+      "art-4",
+      "Artículo 4. Funciones."
+    ],
+    [
+      "BOE-A-2026-16172",
+      "title2",
+      "art-5",
+      "Artículo 5. Información y planificación estratégica."
+    ],
+    [
+      "BOE-A-2026-16172",
+      "title3",
+      "art-14",
+      "Artículo 14. Dirección de prevención, estudios y estadí"
+    ],
+    [
+      "BOE-A-2026-16172",
+      "title7",
+      "art-33",
+      "Artículo 33. Colaboración."
+    ],
+    [
+      "BOE-A-2026-16172",
+      "title7",
+      "art-34",
+      "Artículo 34. Participación en otros foros y órganos."
     ]
   ],
   "radial": [
@@ -4121,6 +4343,162 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2019-2859",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2019-2859",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2019-2859",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2019-2859",
+      "title2",
+      "art-5",
+      "Artículo 5. Contenido."
+    ],
+    [
+      "BOE-A-2019-2859",
+      "title2",
+      "art-6",
+      "Artículo 6. Catálogo Oficial de Razas de Ganado de Espa"
+    ],
+    [
+      "BOE-A-2019-2859",
+      "title2",
+      "art-7",
+      "Artículo 7. Reconocimiento de las asociaciones."
+    ],
+    [
+      "BOE-A-2019-2859",
+      "title2",
+      "art-8",
+      "Artículo 8. Aprobación de los Programas de Cría."
+    ],
+    [
+      "BOE-A-2019-2859",
+      "title2",
+      "art-9",
+      "Artículo 9. Competencias para el reconocimiento de asoc"
+    ],
+    [
+      "BOE-A-2019-2859",
+      "title2",
+      "art-10",
+      "Artículo 10. Representatividad del sector."
+    ],
+    [
+      "BOE-A-2019-2859",
+      "title2",
+      "art-11",
+      "Artículo 11. Fomento de las razas ganaderas del Catálog"
+    ],
+    [
+      "BOE-A-2019-2859",
+      "title2",
+      "art-12",
+      "Artículo 12. Sistema Nacional de Información de Razas."
+    ],
+    [
+      "BOE-A-2019-2859",
+      "title2",
+      "art-14",
+      "Artículo 14. Bases de datos y página web de las asociac"
+    ],
+    [
+      "BOE-A-2019-2859",
+      "title2",
+      "art-15",
+      "Artículo 15. Bancos de germoplasma."
+    ],
+    [
+      "BOE-A-2019-2859",
+      "title2",
+      "art-16",
+      "Artículo 16. Banco Nacional de Germoplasma Animal."
+    ],
+    [
+      "BOE-A-2019-2859",
+      "title2",
+      "art-17",
+      "Artículo 17. Red Española de Bancos de Germoplasma y ot"
+    ],
+    [
+      "BOE-A-2019-2859",
+      "title2",
+      "art-19",
+      "Artículo 19. Centros cualificados de genética animal."
+    ],
+    [
+      "BOE-A-2019-2859",
+      "title2",
+      "art-21",
+      "Artículo 21. Programa de difusión de la mejora y certám"
+    ],
+    [
+      "BOE-A-2019-2859",
+      "title2",
+      "art-22",
+      "Artículo 22. Tipos de certámenes de ganado selecto."
+    ],
+    [
+      "BOE-A-2019-2859",
+      "title2",
+      "art-23",
+      "Artículo 23. Requisitos."
+    ],
+    [
+      "BOE-A-2019-2859",
+      "title2",
+      "art-24",
+      "Artículo 24. Calendario."
+    ],
+    [
+      "BOE-A-2019-2859",
+      "title2",
+      "art-25",
+      "Artículo 25. Comisión Nacional de Zootecnia."
+    ],
+    [
+      "BOE-A-2019-2859",
+      "title2",
+      "art-26",
+      "Artículo 26. Requisitos para reconocimiento y obligacio"
+    ],
+    [
+      "BOE-A-2019-2859",
+      "title3",
+      "art-27",
+      "Artículo 27. Registro, listas de asociaciones e informa"
+    ],
+    [
+      "BOE-A-2019-2859",
+      "title3",
+      "art-28",
+      "Artículo 28. Publicidad."
+    ],
+    [
+      "BOE-A-2019-2859",
+      "title4",
+      "art-30",
+      "Artículo 30. Otras actividades oficiales."
+    ],
+    [
+      "BOE-A-2018-15139",
+      "title1",
+      "articulo-uno-modificacion-de-la-ley-19-1994-de-6-de-julio-de",
+      "Artículo uno. Modificación de la Ley 19/1994, de 6 de j"
     ]
   ],
   "raza": [
@@ -4405,6 +4783,138 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title4",
       "art-11",
       "Artículo 11. Introducción de datos de animales no inscr"
+    ],
+    [
+      "BOE-A-2002-22649",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2019-2859",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2019-2859",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2019-2859",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2019-2859",
+      "title2",
+      "art-5",
+      "Artículo 5. Contenido."
+    ],
+    [
+      "BOE-A-2019-2859",
+      "title2",
+      "art-6",
+      "Artículo 6. Catálogo Oficial de Razas de Ganado de Espa"
+    ],
+    [
+      "BOE-A-2019-2859",
+      "title2",
+      "art-7",
+      "Artículo 7. Reconocimiento de las asociaciones."
+    ],
+    [
+      "BOE-A-2019-2859",
+      "title2",
+      "art-8",
+      "Artículo 8. Aprobación de los Programas de Cría."
+    ],
+    [
+      "BOE-A-2019-2859",
+      "title2",
+      "art-9",
+      "Artículo 9. Competencias para el reconocimiento de asoc"
+    ],
+    [
+      "BOE-A-2019-2859",
+      "title2",
+      "art-11",
+      "Artículo 11. Fomento de las razas ganaderas del Catálog"
+    ],
+    [
+      "BOE-A-2019-2859",
+      "title2",
+      "art-12",
+      "Artículo 12. Sistema Nacional de Información de Razas."
+    ],
+    [
+      "BOE-A-2019-2859",
+      "title2",
+      "art-14",
+      "Artículo 14. Bases de datos y página web de las asociac"
+    ],
+    [
+      "BOE-A-2019-2859",
+      "title2",
+      "art-15",
+      "Artículo 15. Bancos de germoplasma."
+    ],
+    [
+      "BOE-A-2019-2859",
+      "title2",
+      "art-19",
+      "Artículo 19. Centros cualificados de genética animal."
+    ],
+    [
+      "BOE-A-2019-2859",
+      "title2",
+      "art-21",
+      "Artículo 21. Programa de difusión de la mejora y certám"
+    ],
+    [
+      "BOE-A-2019-2859",
+      "title2",
+      "art-22",
+      "Artículo 22. Tipos de certámenes de ganado selecto."
+    ],
+    [
+      "BOE-A-2019-2859",
+      "title2",
+      "art-25",
+      "Artículo 25. Comisión Nacional de Zootecnia."
+    ],
+    [
+      "BOE-A-2019-2859",
+      "title2",
+      "art-26",
+      "Artículo 26. Requisitos para reconocimiento y obligacio"
+    ],
+    [
+      "BOE-A-2019-2859",
+      "title3",
+      "art-27",
+      "Artículo 27. Registro, listas de asociaciones e informa"
+    ],
+    [
+      "BOE-A-2019-2859",
+      "title3",
+      "art-28",
+      "Artículo 28. Publicidad."
+    ],
+    [
+      "BOE-A-2019-2859",
+      "title4",
+      "art-30",
+      "Artículo 30. Otras actividades oficiales."
+    ],
+    [
+      "BOE-A-2007-19880",
+      "title6",
+      "art-79",
+      "Artículo 79. Historial militar."
     ]
   ],
   "raciales": [
@@ -4981,6 +5491,30 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "art-4",
       "Artículo 4. Condiciones mínimas que deben reunir las ex"
+    ],
+    [
+      "BOE-A-2024-22928",
+      "title3",
+      "art-8",
+      "Artículo 8. Suspensión de los plazos para los obligados"
+    ],
+    [
+      "BOE-A-1991-18227",
+      "title1",
+      "art-19",
+      "Artículo 19."
+    ],
+    [
+      "BOE-A-1995-18266",
+      "title2",
+      "art-103",
+      "Artículo 103. Producción de electricidad, transporte fe"
+    ],
+    [
+      "BOE-A-2025-20206",
+      "title8",
+      "art-88",
+      "Artículo 88. Deslinde."
     ]
   ],
   "radique": [
@@ -5775,6 +6309,84 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title2",
       "art-3",
       "Artículo 3. Registro general de agentes y contenedores "
+    ],
+    [
+      "BOE-A-2019-2859",
+      "title2",
+      "art-9",
+      "Artículo 9. Competencias para el reconocimiento de asoc"
+    ],
+    [
+      "BOE-A-2024-22928",
+      "title5",
+      "art-29",
+      "Artículo 29. Aprobación de una línea de avales para la "
+    ],
+    [
+      "BOE-A-1995-18266",
+      "title2",
+      "art-22",
+      "Artículo 22. Documento administrativo electrónico."
+    ],
+    [
+      "BOE-A-1995-18266",
+      "title2",
+      "art-27",
+      "Artículo 27. Ventas en ruta."
+    ],
+    [
+      "BOE-A-1995-18266",
+      "title2",
+      "art-40",
+      "Artículo 40. Inscripción en el Registro Territorial."
+    ],
+    [
+      "BOE-A-1995-18266",
+      "title2",
+      "art-43",
+      "Artículo 43. Garantías."
+    ],
+    [
+      "BOE-A-1995-18266",
+      "title2",
+      "art-50",
+      "Artículo 50. Controles contables."
+    ],
+    [
+      "BOE-A-1995-18266",
+      "title2",
+      "art-106",
+      "Artículo 106. Aplicación del tipo reducido del epígrafe"
+    ],
+    [
+      "BOE-A-1995-18266",
+      "title2",
+      "art-108-ter",
+      "Artículo 108 ter. Autorizaciones especiales para realiz"
+    ],
+    [
+      "BOE-A-1995-18266",
+      "title4",
+      "art-138",
+      "Artículo 138. Inscripción en el Registro Territorial."
+    ],
+    [
+      "BOE-A-1995-18266",
+      "title5",
+      "art-145",
+      "Artículo 145. Procedimiento para la aplicación de la re"
+    ],
+    [
+      "BOE-A-2015-13057",
+      "title2",
+      "art-10",
+      "Artículo 10. Domicilio social."
+    ],
+    [
+      "BOE-A-2015-13057",
+      "title7",
+      "art-226",
+      "Artículo 226. Información a los acreedores."
     ]
   ],
   "rapidas": [
@@ -6971,6 +7583,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title3",
       "art-26",
       "Artículo 26. Planes de resolución de grupos."
+    ],
+    [
+      "BOE-A-2002-22649",
+      "title5",
+      "art-67",
+      "Artículo 67. Hecho imponible y cuantías."
     ]
   ],
   "razonable": [
@@ -8117,6 +8735,18 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title10",
       "art-80",
       "Artículo 80. Aplicación del requerimiento mínimo de fon"
+    ],
+    [
+      "BOE-A-2007-19880",
+      "title6",
+      "art-104",
+      "Artículo 104. Cese en los destinos."
+    ],
+    [
+      "BOE-A-2011-13384",
+      "title5",
+      "art-85",
+      "Artículo 85. Extinción de la situación de incapacidad t"
     ]
   ],
   "racionalizacion": [
@@ -8509,6 +9139,54 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title10",
       "art-101",
       "Artículo 101. Obligaciones de los pacientes."
+    ],
+    [
+      "BOE-A-2002-22649",
+      "title3",
+      "art-25",
+      "Artículo 25. Racionalización del uso de medios de defen"
+    ],
+    [
+      "BOE-A-2003-10463",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-de-contratos-de-las-ad",
+      "Artículo único. Modificación de la Ley de Contratos de "
+    ],
+    [
+      "BOE-A-2024-3790",
+      "title1",
+      "art-12",
+      "Artículo 12. Subsecretaría de la Presidencia, Justicia "
+    ],
+    [
+      "BOE-A-2024-22935",
+      "title2",
+      "art-3",
+      "Artículo 3. Comisión de Estrategia Sobre Tecnologías de"
+    ],
+    [
+      "BOE-A-2024-22935",
+      "title2",
+      "art-5",
+      "Artículo 5. Las Comisiones Ministeriales de Administrac"
+    ],
+    [
+      "BOE-A-2024-22935",
+      "title3",
+      "art-9",
+      "Artículo 9. Medios y servicios digitales comunes y decl"
+    ],
+    [
+      "BOE-A-2024-22935",
+      "title5",
+      "art-13",
+      "Artículo 13. Competencias de la Agencia Estatal de Admi"
+    ],
+    [
+      "BOE-A-2023-25758",
+      "title8",
+      "art-85",
+      "Artículo 85. El Comité técnico estatal de la Administra"
     ]
   ],
   "razonada": [
@@ -9093,6 +9771,54 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title5",
       "art-101",
       "Artículo 101. Iniciación y plazo de resolución."
+    ],
+    [
+      "BOE-A-2019-2859",
+      "title2",
+      "art-7",
+      "Artículo 7. Reconocimiento de las asociaciones."
+    ],
+    [
+      "BOE-A-1992-28826",
+      "title7",
+      "art-88",
+      "Artículo 88. Retenciones a practicar a los municipios e"
+    ],
+    [
+      "BOE-A-1995-18266",
+      "title2",
+      "art-11",
+      "Artículo 11. Depósitos fiscales."
+    ],
+    [
+      "BOE-A-1995-18266",
+      "title2",
+      "art-44-bis",
+      "Artículo 44 bis. Autoliquidaciones rectificativas."
+    ],
+    [
+      "BOE-A-1995-18266",
+      "title2",
+      "art-121",
+      "Artículo 121. Expedientes de infracción."
+    ],
+    [
+      "BOE-A-1995-18266",
+      "title4",
+      "art-140-bis",
+      "Artículo 140 bis. Autoliquidaciones rectificativas."
+    ],
+    [
+      "BOE-A-1995-18266",
+      "title5",
+      "art-147-bis",
+      "Artículo 147 bis. Autoliquidaciones rectificativas."
+    ],
+    [
+      "BOE-A-2015-3444",
+      "title2",
+      "art-2",
+      "Artículo 2. Nombramiento."
     ]
   ],
   "radicadas": [
@@ -9407,6 +10133,18 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title2",
       "art-7",
       "Artículo 7. Titulares de las ITEAF."
+    ],
+    [
+      "BOE-A-2018-15139",
+      "title1",
+      "articulo-uno-modificacion-de-la-ley-19-1994-de-6-de-julio-de",
+      "Artículo uno. Modificación de la Ley 19/1994, de 6 de j"
+    ],
+    [
+      "BOE-A-2023-25758",
+      "title1",
+      "art-4",
+      "Artículo 4. Servicios electrónicos de la Administración"
     ]
   ],
   "ratificados": [
@@ -9757,6 +10495,24 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title2",
       "art-1",
       "Artículo 1. Objeto de esta ley."
+    ],
+    [
+      "BOE-A-2010-10313",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios rectores de la gestión del Fondo"
+    ],
+    [
+      "BOE-A-2010-10313",
+      "title1",
+      "art-5",
+      "Artículo 5. Beneficiarios."
+    ],
+    [
+      "BOE-A-2003-21340",
+      "title3",
+      "art-21",
+      "Artículo 21. Programas de formación."
     ]
   ],
   "razonablemente": [
@@ -10413,6 +11169,24 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title3",
       "art-28",
       "Artículo 28. Pruebas para la detección de sustancias es"
+    ],
+    [
+      "BOE-A-2020-16834",
+      "title1",
+      "art-14",
+      "Artículo 14. Medidas cautelares."
+    ],
+    [
+      "BOE-A-1991-18227",
+      "title1",
+      "art-9",
+      "Artículo 9."
+    ],
+    [
+      "BOE-A-2011-13384",
+      "title5",
+      "art-93",
+      "Artículo 93. Situación de riesgo durante el embarazo o "
     ]
   ],
   "ratificacion": [
@@ -10793,6 +11567,18 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title7",
       "art-48",
       "Artículo 48. La Presidencia de la Agencia Española de P"
+    ],
+    [
+      "BOE-A-2015-13057",
+      "title6",
+      "art-213",
+      "Artículo 213. Procedimiento de adopción de medidas de c"
+    ],
+    [
+      "BOE-A-2015-13057",
+      "title7",
+      "art-230",
+      "Artículo 230. Liquidación de entidades insolventes."
     ]
   ],
   "ratificado": [
@@ -10903,6 +11689,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title2",
       "art-8",
       "Artículo 8. Envasado."
+    ],
+    [
+      "BOE-A-2015-13057",
+      "title7",
+      "art-229",
+      "Artículo 229. Liquidación de entidades solventes."
     ]
   ],
   "ratificar": [
@@ -11299,6 +12091,24 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title6",
       "art-87",
       "Artículo 87. Tasa por reserva del dominio público radio"
+    ],
+    [
+      "BOE-A-1992-28826",
+      "title1",
+      "art-1",
+      "Artículo 1. Ambito de los Presupuestos Generales del Es"
+    ],
+    [
+      "BOE-A-1992-28826",
+      "title1",
+      "art-6",
+      "Artículo 6. De los presupuestos de los Entes referidos "
+    ],
+    [
+      "BOE-A-1992-28826",
+      "title3",
+      "art-20",
+      "Artículo 20. Bases y coordinación de la planificación g"
     ]
   ],
   "radio": [
@@ -11949,6 +12759,30 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title5",
       "art-115",
       "Artículo 115. Apagado de motor."
+    ],
+    [
+      "BOE-A-1992-28426",
+      "title2",
+      "art-3",
+      "Artículo 3. Transferencia de competencias de desarrollo"
+    ],
+    [
+      "BOE-A-1992-28426",
+      "title2",
+      "art-15",
+      "Artículo 15. Competencia sobre prensa, radio, televisió"
+    ],
+    [
+      "BOE-A-1992-28826",
+      "title1",
+      "art-6",
+      "Artículo 6. De los presupuestos de los Entes referidos "
+    ],
+    [
+      "BOE-A-2023-25758",
+      "title7",
+      "art-82",
+      "Artículo 82. Sobre las condiciones y licencias de reuti"
     ]
   ],
   "radicados": [
@@ -12185,6 +13019,30 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title4",
       "art-22",
       "Artículo 22. Movimiento y reposición."
+    ],
+    [
+      "BOE-A-2021-16231",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2024-3790",
+      "title1",
+      "art-7",
+      "Artículo 7. Dirección General de Seguridad Jurídica y F"
+    ],
+    [
+      "BOE-A-2011-13384",
+      "title5",
+      "art-96",
+      "Artículo 96. Declaración y revisión de la gran invalide"
+    ],
+    [
+      "BOE-A-2018-15139",
+      "title1",
+      "articulo-uno-modificacion-de-la-ley-19-1994-de-6-de-julio-de",
+      "Artículo uno. Modificación de la Ley 19/1994, de 6 de j"
     ]
   ],
   "racismo": [
@@ -12783,6 +13641,96 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title3",
       "art-33",
       "Artículo 33. Colaboración de las oficinas de farmacia."
+    ],
+    [
+      "BOE-A-2002-22649",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2002-22649",
+      "title3",
+      "art-25",
+      "Artículo 25. Racionalización del uso de medios de defen"
+    ],
+    [
+      "BOE-A-2025-13409",
+      "title4",
+      "art-39",
+      "Artículo 39. Régimen sancionador."
+    ],
+    [
+      "BOE-A-2020-16834",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2020-16834",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2020-16834",
+      "title1",
+      "art-5",
+      "Artículo 5. Identificación, garantía de información y p"
+    ],
+    [
+      "BOE-A-2020-16834",
+      "title1",
+      "art-7",
+      "Artículo 7. Centros de fabricación."
+    ],
+    [
+      "BOE-A-2020-16834",
+      "title1",
+      "art-8",
+      "Artículo 8. Instalaciones de almacenamiento y distribuc"
+    ],
+    [
+      "BOE-A-2020-16834",
+      "title1",
+      "art-10",
+      "Artículo 10. Incompatibilidades."
+    ],
+    [
+      "BOE-A-2020-16834",
+      "title1",
+      "art-13",
+      "Artículo 13. Inspección."
+    ],
+    [
+      "BOE-A-2020-16834",
+      "title1",
+      "art-14",
+      "Artículo 14. Medidas cautelares."
+    ],
+    [
+      "BOE-A-2020-16834",
+      "title1",
+      "art-15",
+      "Artículo 15. Coordinación de competencias."
+    ],
+    [
+      "BOE-A-2003-21340",
+      "title2",
+      "art-5",
+      "Artículo 5. Principios generales de la relación entre l"
+    ],
+    [
+      "BOE-A-2011-13384",
+      "title5",
+      "art-78",
+      "Artículo 78. Dispensación de medicamentos."
+    ],
+    [
+      "BOE-A-2011-13384",
+      "title5",
+      "art-81",
+      "Artículo 81. Control y seguimiento del consumo de medic"
     ]
   ],
   "ratificada": [
@@ -12869,6 +13817,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title7",
       "art-48",
       "Artículo 48. La Presidencia de la Agencia Española de P"
+    ],
+    [
+      "BOE-A-2015-13057",
+      "title6",
+      "art-213",
+      "Artículo 213. Procedimiento de adopción de medidas de c"
     ]
   ],
   "ratifican": [
@@ -13335,6 +14289,30 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title3",
       "art-12",
       "Artículo 12. Otras condiciones."
+    ],
+    [
+      "BOE-A-1991-18407",
+      "title1",
+      "art-2",
+      "Art. 2.º Definición."
+    ],
+    [
+      "BOE-A-1991-18407",
+      "title1",
+      "art-3",
+      "Art. 3.º Materias primas y equipos técnicos."
+    ],
+    [
+      "BOE-A-1991-18407",
+      "title1",
+      "art-6",
+      "Art. 6.º Almacenamiento, transporte y distribución."
+    ],
+    [
+      "BOE-A-2026-16172",
+      "title8",
+      "art-36",
+      "Artículo 36. Accesibilidad y lenguaje sencillo y no sex"
     ]
   ],
   "ratificadas": [
@@ -13571,6 +14549,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title2",
       "art-21",
       "Artículo 21. Reglas de difusión de comunicaciones comer"
+    ],
+    [
+      "BOE-A-2023-25886",
+      "title2",
+      "art-13",
+      "Artículo 13. Datos del servicio objeto de inscripción."
     ]
   ],
   "rama": [
@@ -13765,6 +14749,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-1995-18266",
+      "title2",
+      "art-126",
+      "Artículo 126. Contabilidad reglamentaria."
     ]
   ],
   "razonadamente": [
@@ -14153,6 +15143,24 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title7",
       "art-119",
       "Artículo 119. Subvenciones a las Entidades locales por "
+    ],
+    [
+      "BOE-A-2012-7706",
+      "title4",
+      "art-14",
+      "Artículo 14. Ratio profesor/alumno."
+    ],
+    [
+      "BOE-A-2020-344",
+      "title4",
+      "art-26",
+      "Artículo 26. Ratio profesor/alumno."
+    ],
+    [
+      "BOE-A-2015-12739",
+      "title4",
+      "art-23",
+      "Artículo 23. Ratio profesor/alumno."
     ]
   ],
   "ratios": [
@@ -14343,6 +15351,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "art-1",
       "Artículo 1. Finalidad y objeto de la norma."
+    ],
+    [
+      "BOE-A-2026-16661",
+      "title3",
+      "art-9",
+      "Artículo 9. Control de ejecución de los planes de inver"
     ]
   ],
   "raiz": [
@@ -14489,6 +15503,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title7",
       "art-99",
       "Artículo 99. Punto de contacto nacional."
+    ],
+    [
+      "BOE-A-2025-13409",
+      "title4",
+      "art-37",
+      "Artículo 37. Publicidad de incidentes y situaciones de "
     ]
   ],
   "racionalizar": [
@@ -14587,6 +15607,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title10",
       "art-91",
       "Artículo 91. Principio de igualdad territorial y coordi"
+    ],
+    [
+      "BOE-A-2024-3791",
+      "title1",
+      "art-4-bis",
+      "Artículo 4 bis. Dirección General de Armamento y Materi"
     ]
   ],
   "ramos": [
@@ -14703,6 +15729,132 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title3",
       "art-18",
       "Artículo 18."
+    ],
+    [
+      "BOE-A-2015-13057",
+      "title2",
+      "art-6",
+      "Artículo 6. Efectos de la autorización."
+    ],
+    [
+      "BOE-A-2015-13057",
+      "title2",
+      "art-7",
+      "Artículo 7. Requisitos para la ampliación de la autoriz"
+    ],
+    [
+      "BOE-A-2015-13057",
+      "title2",
+      "art-11",
+      "Artículo 11. Programa de actividades."
+    ],
+    [
+      "BOE-A-2015-13057",
+      "title2",
+      "art-12",
+      "Artículo 12. Peculiaridades del programa de actividades"
+    ],
+    [
+      "BOE-A-2015-13057",
+      "title2",
+      "art-20",
+      "Artículo 20. Inscripción de los actos relativos a entid"
+    ],
+    [
+      "BOE-A-2015-13057",
+      "title2",
+      "art-28",
+      "Artículo 28. Establecimiento de sucursales."
+    ],
+    [
+      "BOE-A-2015-13057",
+      "title2",
+      "art-29",
+      "Artículo 29. Comunicación para operar en libre prestaci"
+    ],
+    [
+      "BOE-A-2015-13057",
+      "title2",
+      "art-31",
+      "Artículo 31. Determinación de las condiciones de ejerci"
+    ],
+    [
+      "BOE-A-2015-13057",
+      "title2",
+      "art-36",
+      "Artículo 36. Autorización de sucursales de entidades as"
+    ],
+    [
+      "BOE-A-2015-13057",
+      "title2",
+      "art-41",
+      "Artículo 41. Régimen especial de establecimiento de suc"
+    ],
+    [
+      "BOE-A-2015-13057",
+      "title3",
+      "art-70",
+      "Artículo 70. Cálculo del capital de solvencia obligator"
+    ],
+    [
+      "BOE-A-2015-13057",
+      "title3",
+      "art-76",
+      "Artículo 76. Peculiaridades del cálculo del capital de "
+    ],
+    [
+      "BOE-A-2015-13057",
+      "title3",
+      "art-96",
+      "Artículo 96. Libros y registros contables de las entida"
+    ],
+    [
+      "BOE-A-2015-13057",
+      "title3",
+      "art-99",
+      "Artículo 99. Cesión de cartera entre entidades asegurad"
+    ],
+    [
+      "BOE-A-2015-13057",
+      "title3",
+      "art-100",
+      "Artículo 100. Procedimiento de autorización de la cesió"
+    ],
+    [
+      "BOE-A-2015-13057",
+      "title3",
+      "art-113",
+      "Artículo 113. Escisión de entidades aseguradoras."
+    ],
+    [
+      "BOE-A-2015-13057",
+      "title3",
+      "art-128",
+      "Artículo 128. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2015-13057",
+      "title3",
+      "art-138",
+      "Artículo 138. Provisión de siniestros pendientes."
+    ],
+    [
+      "BOE-A-2015-13057",
+      "title4",
+      "art-161",
+      "Artículo 161. Limitación de la presentación de informac"
+    ],
+    [
+      "BOE-A-2015-13057",
+      "title7",
+      "art-218",
+      "Artículo 218. Falta de efectiva actividad y abandono de"
+    ],
+    [
+      "BOE-A-2015-13057",
+      "title7",
+      "art-221",
+      "Artículo 221. Procedimiento de disolución administrativ"
     ]
   ],
   "radiologicas": [
@@ -14869,6 +16021,24 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title7",
       "art-76",
       "Artículo 76. Infracciones graves."
+    ],
+    [
+      "BOE-A-2025-20206",
+      "title8",
+      "art-96",
+      "Artículo 96. Zona de limitación a la edificabilidad."
+    ],
+    [
+      "BOE-A-2025-20206",
+      "title8",
+      "art-106",
+      "Artículo 106. Rótulos o carteles de actividades mercant"
+    ],
+    [
+      "BOE-A-2025-20206",
+      "title10",
+      "art-124",
+      "Artículo 124. Tipos de expedientes de autorización de o"
     ]
   ],
   "razonamiento": [
@@ -14975,6 +16145,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title5",
       "art-153",
       "Artículo 153. Control de presentación de declaraciones,"
+    ],
+    [
+      "BOE-A-2025-13409",
+      "title2",
+      "art-6",
+      "Artículo 6. Controles oficiales de índole sanitaria par"
     ]
   ],
   "radiactivas": [
@@ -15671,6 +16847,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title4",
       "art-42",
       "Artículo 42. Bloqueo de pasos a nivel."
+    ],
+    [
+      "BOE-A-2011-12961",
+      "title1",
+      "art-6",
+      "Artículo 6. Reglas de comportamiento del militar."
     ]
   ],
   "racionales": [
@@ -15895,6 +17077,18 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title7",
       "art-104",
       "Artículo 104. Inmovilización del vehículo."
+    ],
+    [
+      "BOE-A-2011-13384",
+      "title5",
+      "art-81",
+      "Artículo 81. Control y seguimiento del consumo de medic"
+    ],
+    [
+      "BOE-A-2015-13057",
+      "title2",
+      "art-15",
+      "Artículo 15. Socios. Evaluación de la adquisición de pa"
     ]
   ],
   "razonar": [
@@ -16051,6 +17245,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title15",
       "art-21-11",
       "Artículo 21. Sistema Júcar."
+    ],
+    [
+      "BOE-A-2018-15139",
+      "title1",
+      "articulo-uno-modificacion-de-la-ley-19-1994-de-6-de-julio-de",
+      "Artículo uno. Modificación de la Ley 19/1994, de 6 de j"
     ]
   ],
   "radica": [
@@ -16125,6 +17325,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title3",
       "art-15",
       "Artículo 15. Obligaciones de los productores registrado"
+    ],
+    [
+      "BOE-A-2015-13057",
+      "title2",
+      "art-12",
+      "Artículo 12. Peculiaridades del programa de actividades"
     ]
   ],
   "radiotelevision": [
@@ -16181,6 +17387,30 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title3",
       "art-27",
       "Art. 27."
+    ],
+    [
+      "BOE-A-1992-28826",
+      "title1",
+      "art-1",
+      "Artículo 1. Ambito de los Presupuestos Generales del Es"
+    ],
+    [
+      "BOE-A-1992-28826",
+      "title1",
+      "art-6",
+      "Artículo 6. De los presupuestos de los Entes referidos "
+    ],
+    [
+      "BOE-A-1992-28826",
+      "title3",
+      "art-20",
+      "Artículo 20. Bases y coordinación de la planificación g"
+    ],
+    [
+      "BOE-A-1992-28826",
+      "title3",
+      "art-36",
+      "Artículo 36. Requisitos para la determinación o modific"
     ]
   ],
   "radicado": [
@@ -16769,6 +17999,18 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title6",
       "art-87",
       "Artículo 87. Tasa por reserva del dominio público radio"
+    ],
+    [
+      "BOE-A-2018-15139",
+      "title1",
+      "articulo-uno-modificacion-de-la-ley-19-1994-de-6-de-julio-de",
+      "Artículo uno. Modificación de la Ley 19/1994, de 6 de j"
+    ],
+    [
+      "BOE-A-2023-25886",
+      "title2",
+      "art-13",
+      "Artículo 13. Datos del servicio objeto de inscripción."
     ]
   ],
   "radiologica": [
@@ -17397,6 +18639,18 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "art-6",
       "Artículo 6. Libro de explotación."
+    ],
+    [
+      "BOE-A-1991-18407",
+      "title1",
+      "art-2",
+      "Art. 2.º Definición."
+    ],
+    [
+      "BOE-A-1991-18407",
+      "title1",
+      "art-7",
+      "Art. 7.º Envasado y etiquetado."
     ]
   ],
   "racionalmente": [
@@ -17525,6 +18779,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title4",
       "art-46",
       "Artículo 46. Moderación de la velocidad. Casos."
+    ],
+    [
+      "BOE-A-2002-22649",
+      "title3",
+      "art-25",
+      "Artículo 25. Racionalización del uso de medios de defen"
     ]
   ],
   "ratificando": [
@@ -17707,6 +18967,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title5",
       "art-40",
       "Artículo 40. Objetivos y criterios de la planificación "
+    ],
+    [
+      "BOE-A-2015-3444",
+      "title2",
+      "art-3",
+      "Artículo 3. Ejercicio del alto cargo."
     ]
   ],
   "ramon": [
@@ -19133,6 +20399,18 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "art-4",
       "Artículo 4. Tipos de vías pecuarias."
+    ],
+    [
+      "BOE-A-2025-20206",
+      "title8",
+      "art-96",
+      "Artículo 96. Zona de limitación a la edificabilidad."
+    ],
+    [
+      "BOE-A-2025-20206",
+      "title8",
+      "art-98",
+      "Artículo 98. Limitación de accesos."
     ]
   ],
   "railes": [
@@ -19713,6 +20991,30 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title11",
       "art-160",
       "Artículo 160. Sanciones."
+    ],
+    [
+      "BOE-A-2023-25886",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2023-25886",
+      "title2",
+      "art-9",
+      "Artículo 9. Estructura."
+    ],
+    [
+      "BOE-A-2023-25886",
+      "title2",
+      "art-12",
+      "Artículo 12. Datos y actos del prestador objeto de insc"
+    ],
+    [
+      "BOE-A-2023-25886",
+      "title2",
+      "art-13",
+      "Artículo 13. Datos del servicio objeto de inscripción."
     ]
   ],
   "rasco": [
@@ -20593,6 +21895,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title9",
       "art-149",
       "Artículo 149"
+    ],
+    [
+      "BOE-A-1992-28426",
+      "title2",
+      "art-15",
+      "Artículo 15. Competencia sobre prensa, radio, televisió"
     ]
   ],
   "radioaficionado": [
@@ -20783,6 +22091,18 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title4",
       "articulo-sesenta-y-cinco",
       "Artículo sesenta y cinco"
+    ],
+    [
+      "BOE-A-2019-2859",
+      "title2",
+      "art-7",
+      "Artículo 7. Reconocimiento de las asociaciones."
+    ],
+    [
+      "BOE-A-2019-2859",
+      "title2",
+      "art-26",
+      "Artículo 26. Requisitos para reconocimiento y obligacio"
     ]
   ],
   "ratificandola": [
@@ -21105,6 +22425,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title2",
       "art-9",
       "Artículo 9. Requisitos de los establecimientos de fabri"
+    ],
+    [
+      "BOE-A-2025-20206",
+      "title10",
+      "art-124",
+      "Artículo 124. Tipos de expedientes de autorización de o"
     ]
   ],
   "rastreos": [
@@ -21121,6 +22447,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title5",
       "art-77",
       "Artículo 77. Medidas cautelares."
+    ],
+    [
+      "BOE-A-2002-22649",
+      "title4",
+      "art-49",
+      "Artículo 49. Adopción de medidas cautelares."
     ]
   ],
   "rac": [
@@ -21251,6 +22583,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title4",
       "art-109",
       "Artículo 109. Advertencias ópticas."
+    ],
+    [
+      "BOE-A-2015-12739",
+      "title2",
+      "art-2",
+      "Artículo 2. Identificación de los títulos de Técnico De"
     ]
   ],
   "radiofonicas": [
@@ -21499,6 +22837,18 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title5",
       "art-20",
       "Artículo 20. Requisito de acceso específico al ciclo in"
+    ],
+    [
+      "BOE-A-2020-344",
+      "title5",
+      "art-32",
+      "Artículo 32. Requisitos de acceso específicos a los cic"
+    ],
+    [
+      "BOE-A-2015-12739",
+      "title5",
+      "art-29",
+      "Artículo 29. Requisitos de acceso específicos a los cic"
     ]
   ],
   "raid": [
@@ -21979,6 +23329,104 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title7",
       "art-77",
       "Artículo 77. Infracciones muy graves."
+    ]
+  ],
+  "rajada": [
+    [
+      "BOE-A-2021-16231",
+      "title4",
+      "art-16",
+      "Artículo 16. Ámbito de aplicación."
+    ]
+  ],
+  "ranking": [
+    [
+      "BOE-A-2012-7706",
+      "title5",
+      "art-22",
+      "Artículo 22. Exención de la superación de la prueba de "
+    ]
+  ],
+  "raquetas": [
+    [
+      "BOE-A-2020-344",
+      "title3",
+      "art-22",
+      "Artículo 22. Competencias profesionales, personales y s"
+    ]
+  ],
+  "radioterapia": [
+    [
+      "BOE-A-2003-21340",
+      "title1",
+      "art-3",
+      "Artículo 3. Profesionales del área sanitaria de formaci"
+    ]
+  ],
+  "raimundo": [
+    [
+      "BOE-A-2024-3790",
+      "title1",
+      "art-1",
+      "Artículo 1. Organización general del departamento."
+    ],
+    [
+      "BOE-A-2024-3790",
+      "title1",
+      "art-12",
+      "Artículo 12. Subsecretaría de la Presidencia, Justicia "
+    ]
+  ],
+  "ramal": [
+    [
+      "BOE-A-2025-20206",
+      "title8",
+      "art-106",
+      "Artículo 106. Rótulos o carteles de actividades mercant"
+    ]
+  ],
+  "ramaje": [
+    [
+      "BOE-A-2025-20206",
+      "title10",
+      "art-124",
+      "Artículo 124. Tipos de expedientes de autorización de o"
+    ]
+  ],
+  "racionalizaran": [
+    [
+      "BOE-A-2024-22935",
+      "title5",
+      "art-14",
+      "Artículo 14. Contenido y tramitación del informe técnic"
+    ]
+  ],
+  "rafting": [
+    [
+      "BOE-A-2015-12739",
+      "title2",
+      "art-2",
+      "Artículo 2. Identificación de los títulos de Técnico De"
+    ],
+    [
+      "BOE-A-2015-12739",
+      "title2",
+      "art-6",
+      "Artículo 6. Especializaciones de los títulos de Técnico"
+    ],
+    [
+      "BOE-A-2015-12739",
+      "title3",
+      "art-20",
+      "Artículo 20. Entorno profesional, laboral y deportivo d"
+    ]
+  ],
+  "racionaliza": [
+    [
+      "BOE-A-2023-25758",
+      "title11",
+      "art-109",
+      "Artículo 109. Las relaciones de puestos de trabajo."
     ]
   ]
 };

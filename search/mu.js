@@ -2857,6 +2857,66 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-29-1994-de-24-de-nov",
       "Artículo primero. Modificación de la Ley 29/1994, de 24"
+    ],
+    [
+      "BOE-A-2024-22928",
+      "title4",
+      "art-24",
+      "Artículo 24. Medidas para los trabajadores por cuenta p"
+    ],
+    [
+      "BOE-A-1992-28426",
+      "title2",
+      "art-2",
+      "Artículo 2. Transferencia de competencias exclusivas."
+    ],
+    [
+      "BOE-A-1992-28426",
+      "title2",
+      "art-7",
+      "Artículo 7. Competencia sobre casinos, juegos y apuesta"
+    ],
+    [
+      "BOE-A-2025-20206",
+      "title3",
+      "art-24",
+      "Artículo 24. Conciliación de los distintos planes de ca"
+    ],
+    [
+      "BOE-A-2015-13057",
+      "title3",
+      "art-59",
+      "Artículo 59. Determinación de los fondos propios."
+    ],
+    [
+      "BOE-A-2015-13057",
+      "title3",
+      "art-61",
+      "Artículo 61. Clasificación de los fondos propios especí"
+    ],
+    [
+      "BOE-A-2015-13057",
+      "title3",
+      "art-106",
+      "Artículo 106. Transformación de entidades aseguradoras."
+    ],
+    [
+      "BOE-A-2015-13057",
+      "title3",
+      "art-109",
+      "Artículo 109. Fusión de entidades aseguradoras."
+    ],
+    [
+      "BOE-A-2015-13057",
+      "title3",
+      "art-112",
+      "Artículo 112. Cesión global de activo y pasivo."
+    ],
+    [
+      "BOE-A-2015-13057",
+      "title5",
+      "art-211",
+      "Artículo 211. Grupos mutuales."
     ]
   ],
   "multa": [
@@ -8949,6 +9009,66 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title5",
       "art-32",
       "Artículo 32. Verificación del cumplimiento de las carac"
+    ],
+    [
+      "BOE-A-2025-13409",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2025-13409",
+      "title2",
+      "art-7",
+      "Artículo 7. Registros escritos de los controles y otras"
+    ],
+    [
+      "BOE-A-2025-13409",
+      "title2",
+      "art-9",
+      "Artículo 9. Procedimiento general para la toma de muest"
+    ],
+    [
+      "BOE-A-2025-13409",
+      "title2",
+      "art-13",
+      "Artículo 13. Derecho del operador a un segundo dictamen"
+    ],
+    [
+      "BOE-A-2025-13409",
+      "title2",
+      "art-14",
+      "Artículo 14. Revisión documental en el marco del contro"
+    ],
+    [
+      "BOE-A-2025-13409",
+      "title3",
+      "art-20",
+      "Artículo 20. Organización de los controles oficiales y "
+    ],
+    [
+      "BOE-A-2025-13409",
+      "title3",
+      "art-23",
+      "Artículo 23. Registros escritos de los controles y otra"
+    ],
+    [
+      "BOE-A-2025-13409",
+      "title3",
+      "art-25",
+      "Artículo 25. Procedimiento general para la toma de mues"
+    ],
+    [
+      "BOE-A-2025-13409",
+      "title3",
+      "art-29",
+      "Artículo 29. Derecho del operador a un segundo dictamen"
+    ],
+    [
+      "BOE-A-2025-13409",
+      "title3",
+      "art-30",
+      "Artículo 30. Revisión documental en el marco del contro"
     ]
   ],
   "muestre": [
@@ -9131,6 +9251,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title2",
       "art-6",
       "Artículo 6. Medios de identificación de los ovinos y ca"
+    ],
+    [
+      "BOE-A-2015-13057",
+      "title3",
+      "art-157",
+      "Artículo 157. Obligaciones derivadas de la gestión sepa"
     ]
   ],
   "multidisciplinar": [
@@ -9473,6 +9599,24 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title2",
       "art-6",
       "Artículo 6. Medios de identificación de los ovinos y ca"
+    ],
+    [
+      "BOE-A-2002-22649",
+      "title2",
+      "art-15",
+      "Artículo 15. Calificación de utilidad pública de la luc"
+    ],
+    [
+      "BOE-A-2024-3790",
+      "title1",
+      "art-7",
+      "Artículo 7. Dirección General de Seguridad Jurídica y F"
+    ],
+    [
+      "BOE-A-2015-13057",
+      "title3",
+      "art-157",
+      "Artículo 157. Obligaciones derivadas de la gestión sepa"
     ]
   ],
   "multidisciplinares": [
@@ -10119,6 +10263,18 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title6",
       "art-31",
       "Artículo 31. Requisitos de titulación del personal de l"
+    ],
+    [
+      "BOE-A-2006-9740",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2021-16231",
+      "title8",
+      "art-44",
+      "Artículo 44. Ayudas destinadas a recuperar el entorno s"
     ]
   ],
   "musicales": [
@@ -10259,6 +10415,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title2",
       "art-11",
       "Artículo 11. Principio de protección de menores de edad"
+    ],
+    [
+      "BOE-A-2018-15139",
+      "title1",
+      "articulo-uno-modificacion-de-la-ley-19-1994-de-6-de-julio-de",
+      "Artículo uno. Modificación de la Ley 19/1994, de 6 de j"
     ]
   ],
   "mutuo": [
@@ -11029,6 +11191,24 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title7",
       "art-42",
       "Artículo 42. Condiciones para el cómputo de gases renov"
+    ],
+    [
+      "BOE-A-2003-10463",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-de-contratos-de-las-ad",
+      "Artículo único. Modificación de la Ley de Contratos de "
+    ],
+    [
+      "BOE-A-2003-21340",
+      "title4",
+      "art-39",
+      "Artículo 39. Homologación del reconocimiento del desarr"
+    ],
+    [
+      "BOE-A-2015-13057",
+      "title5",
+      "art-211",
+      "Artículo 211. Grupos mutuales."
     ]
   ],
   "multiplicar": [
@@ -11703,6 +11883,30 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title4",
       "art-25",
       "Artículo 25. Ayuda extraordinaria y temporal para sufra"
+    ],
+    [
+      "BOE-A-1998-8424",
+      "title1",
+      "art-4",
+      "Artículo 4. Obligaciones de los interesados."
+    ],
+    [
+      "BOE-A-1995-18266",
+      "title2",
+      "art-98",
+      "Artículo 98. Entrega de precintas."
+    ],
+    [
+      "BOE-A-2011-13384",
+      "title5",
+      "art-113",
+      "Artículo 113. Cuantía del subsidio."
+    ],
+    [
+      "BOE-A-2015-13057",
+      "title3",
+      "art-130",
+      "Artículo 130. Provisión de primas."
     ]
   ],
   "multiples": [
@@ -12209,6 +12413,42 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-15",
       "Artículo 15. Modificación de la Ley 49/1960, de 21 de j"
+    ],
+    [
+      "BOE-A-2021-16231",
+      "title3",
+      "art-11",
+      "Artículo 11. Disponibilidad excepcional de derechos con"
+    ],
+    [
+      "BOE-A-1989-6150",
+      "title1",
+      "art-7",
+      "Artículo 7. Programas de eliminación de la contaminació"
+    ],
+    [
+      "BOE-A-2011-13384",
+      "title2",
+      "art-14",
+      "Artículo 14. Beneficiarios de los mutualistas."
+    ],
+    [
+      "BOE-A-2011-13384",
+      "title4",
+      "art-46",
+      "Artículo 46. Prestaciones."
+    ],
+    [
+      "BOE-A-2011-13384",
+      "title5",
+      "art-109",
+      "Artículo 109. Clases de prestaciones de protección a la"
+    ],
+    [
+      "BOE-A-2011-13384",
+      "title5",
+      "art-112",
+      "Artículo 112. Beneficiarios del subsidio."
     ]
   ],
   "multiple": [
@@ -12445,6 +12685,42 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title4",
       "art-67",
       "Artículo 67. Medidas de acción positiva."
+    ],
+    [
+      "BOE-A-2011-13384",
+      "title5",
+      "art-111",
+      "Artículo 111. Subsidio especial por maternidad o patern"
+    ],
+    [
+      "BOE-A-2011-13384",
+      "title5",
+      "art-112",
+      "Artículo 112. Beneficiarios del subsidio."
+    ],
+    [
+      "BOE-A-2011-13384",
+      "title5",
+      "art-114",
+      "Artículo 114. Prestación económica de pago único por pa"
+    ],
+    [
+      "BOE-A-2011-13384",
+      "title5",
+      "art-116",
+      "Artículo 116. Cuantía de la prestación."
+    ],
+    [
+      "BOE-A-2011-13384",
+      "title5",
+      "art-117",
+      "Artículo 117. Normas generales para las prestaciones de"
+    ],
+    [
+      "BOE-A-2026-16172",
+      "title2",
+      "art-2",
+      "Artículo 2. Fines."
     ]
   ],
   "muerte": [
@@ -13553,6 +13829,276 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title2",
       "art-39",
       "Artículo 39. Modificaciones en materia de Mutuas de Acc"
+    ],
+    [
+      "BOE-A-2021-16231",
+      "title3",
+      "art-11",
+      "Artículo 11. Disponibilidad excepcional de derechos con"
+    ],
+    [
+      "BOE-A-2011-13384",
+      "title2",
+      "art-7",
+      "Artículo 7. Incorporación a instancia de parte."
+    ],
+    [
+      "BOE-A-2011-13384",
+      "title2",
+      "art-9",
+      "Artículo 9. Mutualistas titulares."
+    ],
+    [
+      "BOE-A-2011-13384",
+      "title2",
+      "art-11",
+      "Artículo 11. Baja, mantenimiento facultativo y suspensi"
+    ],
+    [
+      "BOE-A-2011-13384",
+      "title2",
+      "art-14",
+      "Artículo 14. Beneficiarios de los mutualistas."
+    ],
+    [
+      "BOE-A-2011-13384",
+      "title2",
+      "art-15",
+      "Artículo 15. Personas beneficiarias en caso de fallecim"
+    ],
+    [
+      "BOE-A-2011-13384",
+      "title2",
+      "art-16",
+      "Artículo 16. Reconocimiento y mantenimiento del derecho"
+    ],
+    [
+      "BOE-A-2011-13384",
+      "title2",
+      "art-19",
+      "Artículo 19. Suministro de información."
+    ],
+    [
+      "BOE-A-2011-13384",
+      "title3",
+      "art-22",
+      "Artículo 22. Sujetos obligados a cotizar."
+    ],
+    [
+      "BOE-A-2011-13384",
+      "title3",
+      "art-23",
+      "Artículo 23. Nacimiento, duración y extinción de la obl"
+    ],
+    [
+      "BOE-A-2011-13384",
+      "title3",
+      "art-24",
+      "Artículo 24. Contenido de la obligación de cotizar."
+    ],
+    [
+      "BOE-A-2011-13384",
+      "title3",
+      "art-26",
+      "Artículo 26. Régimen general de cotización."
+    ],
+    [
+      "BOE-A-2011-13384",
+      "title3",
+      "art-27",
+      "Artículo 27. Régimen singular de cotización."
+    ],
+    [
+      "BOE-A-2011-13384",
+      "title3",
+      "art-28",
+      "Artículo 28. Pago de las cuotas durante el mantenimient"
+    ],
+    [
+      "BOE-A-2011-13384",
+      "title3",
+      "art-30",
+      "Artículo 30. Sujetos responsables del ingreso de las cu"
+    ],
+    [
+      "BOE-A-2011-13384",
+      "title3",
+      "art-34",
+      "Artículo 34. Documentación de los ingresos."
+    ],
+    [
+      "BOE-A-2011-13384",
+      "title3",
+      "art-35",
+      "Artículo 35. Justificantes de pago."
+    ],
+    [
+      "BOE-A-2011-13384",
+      "title3",
+      "art-38",
+      "Artículo 38. Devolución de cuotas."
+    ],
+    [
+      "BOE-A-2011-13384",
+      "title4",
+      "art-44",
+      "Artículo 44. Normas reguladoras de la acción protectora"
+    ],
+    [
+      "BOE-A-2011-13384",
+      "title4",
+      "art-45",
+      "Artículo 45. Contingencias protegidas."
+    ],
+    [
+      "BOE-A-2011-13384",
+      "title4",
+      "art-46",
+      "Artículo 46. Prestaciones."
+    ],
+    [
+      "BOE-A-2011-13384",
+      "title4",
+      "art-48",
+      "Artículo 48. Condiciones del derecho a las prestaciones"
+    ],
+    [
+      "BOE-A-2011-13384",
+      "title4",
+      "art-54",
+      "Artículo 54. Reintegro de prestaciones indebidas."
+    ],
+    [
+      "BOE-A-2011-13384",
+      "title5",
+      "art-63",
+      "Artículo 63. Personas protegidas de la asistencia sanit"
+    ],
+    [
+      "BOE-A-2011-13384",
+      "title5",
+      "art-64",
+      "Artículo 64. Personas protegidas de la asistencia sanit"
+    ],
+    [
+      "BOE-A-2011-13384",
+      "title5",
+      "art-71",
+      "Artículo 71. Asistencia sanitaria prestada en territori"
+    ],
+    [
+      "BOE-A-2011-13384",
+      "title5",
+      "art-74",
+      "Artículo 74. Asistencia sanitaria a los mutualistas des"
+    ],
+    [
+      "BOE-A-2011-13384",
+      "title5",
+      "art-75",
+      "Artículo 75. Obligaciones de mutualistas y beneficiario"
+    ],
+    [
+      "BOE-A-2011-13384",
+      "title5",
+      "art-87",
+      "Artículo 87. Beneficiarios del subsidio por incapacidad"
+    ],
+    [
+      "BOE-A-2011-13384",
+      "title5",
+      "art-94",
+      "Artículo 94. Incapacidad permanente."
+    ],
+    [
+      "BOE-A-2011-13384",
+      "title5",
+      "art-103",
+      "Artículo 103. Asistencia al jubilado."
+    ],
+    [
+      "BOE-A-2011-13384",
+      "title5",
+      "art-107",
+      "Artículo 107. Asistencia Social."
+    ],
+    [
+      "BOE-A-2011-13384",
+      "title5",
+      "art-111",
+      "Artículo 111. Subsidio especial por maternidad o patern"
+    ],
+    [
+      "BOE-A-2011-13384",
+      "title5",
+      "art-112",
+      "Artículo 112. Beneficiarios del subsidio."
+    ],
+    [
+      "BOE-A-2011-13384",
+      "title8",
+      "art-136",
+      "Artículo 136. Disposiciones Generales."
+    ],
+    [
+      "BOE-A-2011-13384",
+      "title8",
+      "art-137",
+      "Artículo 137. Infracciones de los mutualistas y benefic"
+    ],
+    [
+      "BOE-A-2011-13384",
+      "title8",
+      "art-138",
+      "Artículo 138. Sanciones a los mutualistas y beneficiari"
+    ],
+    [
+      "BOE-A-2011-13384",
+      "title8",
+      "art-139",
+      "Artículo 139. Infracciones del personal al servicio de "
+    ],
+    [
+      "BOE-A-2011-13384",
+      "title8",
+      "art-140",
+      "Artículo 140. Procedimiento."
+    ],
+    [
+      "BOE-A-2011-13384",
+      "title8",
+      "art-141",
+      "Artículo 141. Recursos y prescripción."
+    ],
+    [
+      "BOE-A-2015-13057",
+      "title3",
+      "art-59",
+      "Artículo 59. Determinación de los fondos propios."
+    ],
+    [
+      "BOE-A-2015-13057",
+      "title3",
+      "art-106",
+      "Artículo 106. Transformación de entidades aseguradoras."
+    ],
+    [
+      "BOE-A-2015-13057",
+      "title3",
+      "art-124",
+      "Artículo 124. Deber particular de información en los se"
+    ],
+    [
+      "BOE-A-2015-13057",
+      "title5",
+      "art-211",
+      "Artículo 211. Grupos mutuales."
+    ],
+    [
+      "BOE-A-2015-13057",
+      "title7",
+      "art-229",
+      "Artículo 229. Liquidación de entidades solventes."
     ]
   ],
   "mujer": [
@@ -16037,6 +16583,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-4",
       "Artículo 4. Supuestos de no aplicación de los requisito"
+    ],
+    [
+      "BOE-A-2024-3791",
+      "title1",
+      "art-4",
+      "Artículo 4. Dirección General de Estrategia e Innovació"
     ]
   ],
   "multimodal": [
@@ -17001,6 +17553,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title5",
       "art-48-bis",
       "Artículo 48 bis. Supuestos y requisitos para su concesi"
+    ],
+    [
+      "BOE-A-1992-28426",
+      "title2",
+      "art-4",
+      "Artículo 4. Transferencia de competencias de ejecución."
     ]
   ],
   "muros": [
@@ -17117,6 +17675,24 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title3",
       "art-17",
       "Art. 17."
+    ],
+    [
+      "BOE-A-2025-20206",
+      "title8",
+      "art-84",
+      "Artículo 84. Arista exterior de la explanación."
+    ],
+    [
+      "BOE-A-2025-20206",
+      "title10",
+      "art-124",
+      "Artículo 124. Tipos de expedientes de autorización de o"
+    ],
+    [
+      "BOE-A-2025-20206",
+      "title10",
+      "art-126",
+      "Artículo 126. Documentación a acompañar a la solicitud."
     ]
   ],
   "multilaterales": [
@@ -17959,6 +18535,42 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-6",
       "Artículo 6. Objeto."
+    ],
+    [
+      "BOE-A-2010-10313",
+      "title1",
+      "art-8",
+      "Artículo 8. Aprobación de operaciones con cargo al Fond"
+    ],
+    [
+      "BOE-A-2010-10313",
+      "title1",
+      "art-12",
+      "Artículo 12. Recursos del FIEM."
+    ],
+    [
+      "BOE-A-2010-10313",
+      "title2",
+      "art-14",
+      "Artículo 14. Coherencia del seguro con la sostenibilida"
+    ],
+    [
+      "BOE-A-2024-3791",
+      "title1",
+      "art-15",
+      "Artículo 15. Secretaría General de Política de Defensa."
+    ],
+    [
+      "BOE-A-2024-3791",
+      "title1",
+      "art-16",
+      "Artículo 16. Dirección General de Política de Defensa."
+    ],
+    [
+      "BOE-A-2015-3444",
+      "title3",
+      "art-18",
+      "Artículo 18. Control y gestión de valores y activos fin"
     ]
   ],
   "mutualidades": [
@@ -18495,6 +19107,114 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title2",
       "art-6",
       "Artículo 6. Plazos de aplicación de los nuevos precios "
+    ],
+    [
+      "BOE-A-2021-16231",
+      "title3",
+      "art-11",
+      "Artículo 11. Disponibilidad excepcional de derechos con"
+    ],
+    [
+      "BOE-A-1992-28826",
+      "title1",
+      "art-11",
+      "Artículo 11. De la Seguridad Social."
+    ],
+    [
+      "BOE-A-1992-28826",
+      "title4",
+      "art-41",
+      "Artículo 41. Limitación del señalamiento inicial de pen"
+    ],
+    [
+      "BOE-A-1992-28826",
+      "title4",
+      "art-42",
+      "Artículo 42. Revalorización y modificación de los valor"
+    ],
+    [
+      "BOE-A-1992-28826",
+      "title4",
+      "art-43",
+      "Artículo 43. Pensiones no revalorizables para 1993."
+    ],
+    [
+      "BOE-A-1992-28826",
+      "title9",
+      "art-99",
+      "Artículo 99. Cotización a las Mutualidades Generales de"
+    ],
+    [
+      "BOE-A-2011-12961",
+      "title4",
+      "art-49",
+      "Artículo 49. Funciones del Consejo."
+    ],
+    [
+      "BOE-A-2015-13057",
+      "title2",
+      "art-7",
+      "Artículo 7. Requisitos para la ampliación de la autoriz"
+    ],
+    [
+      "BOE-A-2015-13057",
+      "title3",
+      "art-59",
+      "Artículo 59. Determinación de los fondos propios."
+    ],
+    [
+      "BOE-A-2015-13057",
+      "title3",
+      "art-70",
+      "Artículo 70. Cálculo del capital de solvencia obligator"
+    ],
+    [
+      "BOE-A-2015-13057",
+      "title3",
+      "art-99",
+      "Artículo 99. Cesión de cartera entre entidades asegurad"
+    ],
+    [
+      "BOE-A-2015-13057",
+      "title3",
+      "art-106",
+      "Artículo 106. Transformación de entidades aseguradoras."
+    ],
+    [
+      "BOE-A-2015-13057",
+      "title3",
+      "art-109",
+      "Artículo 109. Fusión de entidades aseguradoras."
+    ],
+    [
+      "BOE-A-2015-13057",
+      "title3",
+      "art-114",
+      "Artículo 114. Procedimiento de autorización de la escis"
+    ],
+    [
+      "BOE-A-2015-13057",
+      "title3",
+      "art-124",
+      "Artículo 124. Deber particular de información en los se"
+    ],
+    [
+      "BOE-A-2015-13057",
+      "title3",
+      "art-148",
+      "Artículo 148. Cálculo del capital de solvencia obligato"
+    ],
+    [
+      "BOE-A-2015-13057",
+      "title3",
+      "art-150",
+      "Artículo 150. Módulo de riesgo de suscripción del segur"
+    ],
+    [
+      "BOE-A-2015-13057",
+      "title5",
+      "art-211",
+      "Artículo 211. Grupos mutuales."
     ]
   ],
   "mutuamente": [
@@ -19941,6 +20661,36 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title4",
       "art-76",
       "Art. 76."
+    ],
+    [
+      "BOE-A-2007-19880",
+      "title4",
+      "art-40",
+      "Artículo 40. Cuerpo de Músicas Militares."
+    ],
+    [
+      "BOE-A-2007-19880",
+      "title5",
+      "art-47",
+      "Artículo 47. Enseñanza de formación de tropa y marinerí"
+    ],
+    [
+      "BOE-A-2010-8698",
+      "title2",
+      "art-7",
+      "Artículo 7. Escala de tropa."
+    ],
+    [
+      "BOE-A-2010-8698",
+      "title2",
+      "art-16",
+      "Artículo 16. Escala de tropa."
+    ],
+    [
+      "BOE-A-2010-8698",
+      "title2",
+      "art-22",
+      "Artículo 22. Escala de tropa."
     ]
   ],
   "multilateralidad": [
@@ -20447,6 +21197,18 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title2",
       "art-23",
       "Artículo 23. Base liquidable en el almacenamiento centr"
+    ],
+    [
+      "BOE-A-1992-28826",
+      "title4",
+      "art-38",
+      "Artículo 38. Determinación inicial de pensiones de Clas"
+    ],
+    [
+      "BOE-A-2011-13384",
+      "title5",
+      "art-113",
+      "Artículo 113. Cuantía del subsidio."
     ]
   ],
   "mutual": [
@@ -20521,6 +21283,66 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title9",
       "art-190",
       "Artículo 190. Sujetos infractores."
+    ],
+    [
+      "BOE-A-2015-13057",
+      "title2",
+      "art-4",
+      "Artículo 4. Autorización administrativa."
+    ],
+    [
+      "BOE-A-2015-13057",
+      "title2",
+      "art-7",
+      "Artículo 7. Requisitos para la ampliación de la autoriz"
+    ],
+    [
+      "BOE-A-2015-13057",
+      "title2",
+      "art-14",
+      "Artículo 14. Aumentos y reducciones de capital social y"
+    ],
+    [
+      "BOE-A-2015-13057",
+      "title2",
+      "art-20",
+      "Artículo 20. Inscripción de los actos relativos a entid"
+    ],
+    [
+      "BOE-A-2015-13057",
+      "title2",
+      "art-36",
+      "Artículo 36. Autorización de sucursales de entidades as"
+    ],
+    [
+      "BOE-A-2015-13057",
+      "title3",
+      "art-59",
+      "Artículo 59. Determinación de los fondos propios."
+    ],
+    [
+      "BOE-A-2015-13057",
+      "title3",
+      "art-106",
+      "Artículo 106. Transformación de entidades aseguradoras."
+    ],
+    [
+      "BOE-A-2015-13057",
+      "title3",
+      "art-107",
+      "Artículo 107. Procedimiento de autorización de la trans"
+    ],
+    [
+      "BOE-A-2015-13057",
+      "title3",
+      "art-157",
+      "Artículo 157. Obligaciones derivadas de la gestión sepa"
+    ],
+    [
+      "BOE-A-2015-13057",
+      "title5",
+      "art-211",
+      "Artículo 211. Grupos mutuales."
     ]
   ],
   "mutualidad": [
@@ -21075,6 +21897,354 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-3",
       "Artículo 3. Titulares del derecho a la protección a la "
+    ],
+    [
+      "BOE-A-1992-28826",
+      "title1",
+      "art-7",
+      "Artículo 7. Del presupuesto resumen de la Mutualidad Na"
+    ],
+    [
+      "BOE-A-1992-28826",
+      "title3",
+      "art-20",
+      "Artículo 20. Bases y coordinación de la planificación g"
+    ],
+    [
+      "BOE-A-1992-28826",
+      "title3",
+      "art-36",
+      "Artículo 36. Requisitos para la determinación o modific"
+    ],
+    [
+      "BOE-A-1992-28826",
+      "title4",
+      "art-41",
+      "Artículo 41. Limitación del señalamiento inicial de pen"
+    ],
+    [
+      "BOE-A-1992-28826",
+      "title4",
+      "art-42",
+      "Artículo 42. Revalorización y modificación de los valor"
+    ],
+    [
+      "BOE-A-1992-28826",
+      "title4",
+      "art-43",
+      "Artículo 43. Pensiones no revalorizables para 1993."
+    ],
+    [
+      "BOE-A-1992-28826",
+      "title4",
+      "art-44",
+      "Artículo 44. Limitación del importe de la revalorizació"
+    ],
+    [
+      "BOE-A-1992-28826",
+      "title4",
+      "art-45",
+      "Artículo 45. Limitaciones para el reconocimiento de com"
+    ],
+    [
+      "BOE-A-1992-28826",
+      "title9",
+      "art-99",
+      "Artículo 99. Cotización a las Mutualidades Generales de"
+    ],
+    [
+      "BOE-A-2024-3790",
+      "title1",
+      "art-1",
+      "Artículo 1. Organización general del departamento."
+    ],
+    [
+      "BOE-A-2024-3790",
+      "title1",
+      "art-2",
+      "Artículo 2. Secretaría de Estado de Justicia."
+    ],
+    [
+      "BOE-A-2024-3790",
+      "title1",
+      "art-14",
+      "Artículo 14. Dirección General de Servicios."
+    ],
+    [
+      "BOE-A-2011-13384",
+      "title1",
+      "art-3",
+      "Artículo 3. Campo de aplicación del Mutualismo judicial"
+    ],
+    [
+      "BOE-A-2011-13384",
+      "title1",
+      "art-4",
+      "Artículo 4. La gestión del Mutualismo Judicial."
+    ],
+    [
+      "BOE-A-2011-13384",
+      "title2",
+      "art-5",
+      "Artículo 5. Obligatoriedad."
+    ],
+    [
+      "BOE-A-2011-13384",
+      "title2",
+      "art-6",
+      "Artículo 6. Incorporación de oficio."
+    ],
+    [
+      "BOE-A-2011-13384",
+      "title2",
+      "art-7",
+      "Artículo 7. Incorporación a instancia de parte."
+    ],
+    [
+      "BOE-A-2011-13384",
+      "title2",
+      "art-8",
+      "Artículo 8. Documento de Afiliación."
+    ],
+    [
+      "BOE-A-2011-13384",
+      "title2",
+      "art-10",
+      "Artículo 10. Altas."
+    ],
+    [
+      "BOE-A-2011-13384",
+      "title2",
+      "art-11",
+      "Artículo 11. Baja, mantenimiento facultativo y suspensi"
+    ],
+    [
+      "BOE-A-2011-13384",
+      "title2",
+      "art-12",
+      "Artículo 12. Cambio de Cuerpo y derecho de afiliación a"
+    ],
+    [
+      "BOE-A-2011-13384",
+      "title2",
+      "art-13",
+      "Artículo 13. Personal en prácticas."
+    ],
+    [
+      "BOE-A-2011-13384",
+      "title2",
+      "art-16",
+      "Artículo 16. Reconocimiento y mantenimiento del derecho"
+    ],
+    [
+      "BOE-A-2011-13384",
+      "title2",
+      "art-17",
+      "Artículo 17. Acreditación de los beneficiarios."
+    ],
+    [
+      "BOE-A-2011-13384",
+      "title2",
+      "art-19",
+      "Artículo 19. Suministro de información."
+    ],
+    [
+      "BOE-A-2011-13384",
+      "title2",
+      "art-20",
+      "Artículo 20. Obligaciones y derechos referentes a la in"
+    ],
+    [
+      "BOE-A-2011-13384",
+      "title3",
+      "art-21",
+      "Artículo 21. Obligación de cotizar: Objeto."
+    ],
+    [
+      "BOE-A-2011-13384",
+      "title3",
+      "art-23",
+      "Artículo 23. Nacimiento, duración y extinción de la obl"
+    ],
+    [
+      "BOE-A-2011-13384",
+      "title3",
+      "art-24",
+      "Artículo 24. Contenido de la obligación de cotizar."
+    ],
+    [
+      "BOE-A-2011-13384",
+      "title3",
+      "art-26",
+      "Artículo 26. Régimen general de cotización."
+    ],
+    [
+      "BOE-A-2011-13384",
+      "title3",
+      "art-27",
+      "Artículo 27. Régimen singular de cotización."
+    ],
+    [
+      "BOE-A-2011-13384",
+      "title3",
+      "art-29",
+      "Artículo 29. Competencia y formas de recaudación."
+    ],
+    [
+      "BOE-A-2011-13384",
+      "title3",
+      "art-32",
+      "Artículo 32. Recargo."
+    ],
+    [
+      "BOE-A-2011-13384",
+      "title3",
+      "art-33",
+      "Artículo 33. Lugar de ingreso de las cotizaciones."
+    ],
+    [
+      "BOE-A-2011-13384",
+      "title3",
+      "art-34",
+      "Artículo 34. Documentación de los ingresos."
+    ],
+    [
+      "BOE-A-2011-13384",
+      "title3",
+      "art-35",
+      "Artículo 35. Justificantes de pago."
+    ],
+    [
+      "BOE-A-2011-13384",
+      "title3",
+      "art-36",
+      "Artículo 36. Control de la recaudación."
+    ],
+    [
+      "BOE-A-2011-13384",
+      "title3",
+      "art-37",
+      "Artículo 37. Recaudación en vía ejecutiva."
+    ],
+    [
+      "BOE-A-2011-13384",
+      "title3",
+      "art-38",
+      "Artículo 38. Devolución de cuotas."
+    ],
+    [
+      "BOE-A-2011-13384",
+      "title3",
+      "art-39",
+      "Artículo 39. Prescripción."
+    ],
+    [
+      "BOE-A-2011-13384",
+      "title3",
+      "art-40",
+      "Artículo 40. Prelación de créditos."
+    ],
+    [
+      "BOE-A-2011-13384",
+      "title3",
+      "art-41",
+      "Artículo 41. Importe."
+    ],
+    [
+      "BOE-A-2011-13384",
+      "title3",
+      "art-42",
+      "Artículo 42. Procedimiento."
+    ],
+    [
+      "BOE-A-2011-13384",
+      "title4",
+      "art-44",
+      "Artículo 44. Normas reguladoras de la acción protectora"
+    ],
+    [
+      "BOE-A-2011-13384",
+      "title4",
+      "art-47",
+      "Artículo 47. Caracteres de las prestaciones."
+    ],
+    [
+      "BOE-A-2011-13384",
+      "title4",
+      "art-48",
+      "Artículo 48. Condiciones del derecho a las prestaciones"
+    ],
+    [
+      "BOE-A-2011-13384",
+      "title4",
+      "art-49",
+      "Artículo 49. Reconocimiento del derecho a las prestacio"
+    ],
+    [
+      "BOE-A-2011-13384",
+      "title4",
+      "art-50",
+      "Artículo 50. Adopción de medidas cautelares en el mante"
+    ],
+    [
+      "BOE-A-2011-13384",
+      "title4",
+      "art-52",
+      "Artículo 52. Prescripción y caducidad del derecho al re"
+    ],
+    [
+      "BOE-A-2011-13384",
+      "title4",
+      "art-54",
+      "Artículo 54. Reintegro de prestaciones indebidas."
+    ],
+    [
+      "BOE-A-2011-13384",
+      "title4",
+      "art-55",
+      "Artículo 55. Prescripción de la obligación de reintegro"
+    ],
+    [
+      "BOE-A-2011-13384",
+      "title4",
+      "art-56",
+      "Artículo 56. Aplazamiento y fraccionamiento de la deuda"
+    ],
+    [
+      "BOE-A-2011-13384",
+      "title4",
+      "art-59",
+      "Artículo 59. Reconocimiento de los derechos derivados d"
+    ],
+    [
+      "BOE-A-2011-13384",
+      "title5",
+      "art-64",
+      "Artículo 64. Personas protegidas de la asistencia sanit"
+    ],
+    [
+      "BOE-A-2011-13384",
+      "title5",
+      "art-65",
+      "Artículo 65. Nacimiento y efectividad del derecho de as"
+    ],
+    [
+      "BOE-A-2011-13384",
+      "title5",
+      "art-71",
+      "Artículo 71. Asistencia sanitaria prestada en territori"
+    ],
+    [
+      "BOE-A-2011-13384",
+      "title5",
+      "art-72",
+      "Artículo 72. Asistencia sanitaria prestada por medios a"
+    ],
+    [
+      "BOE-A-2011-13384",
+      "title5",
+      "art-73",
+      "Artículo 73. Asistencia sanitaria prestada fuera de ter"
     ]
   ],
   "multiadscripcion": [
@@ -21253,6 +22423,18 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title2",
       "art-17-quater",
       "Artículo 17 quáter. Liquidación y pago."
+    ],
+    [
+      "BOE-A-2021-16231",
+      "title3",
+      "art-11",
+      "Artículo 11. Disponibilidad excepcional de derechos con"
+    ],
+    [
+      "BOE-A-1995-18266",
+      "title2",
+      "art-26",
+      "Artículo 26. Marcas fiscales."
     ]
   ],
   "multiplo": [
@@ -21585,6 +22767,18 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title7",
       "art-119",
       "Artículo 119. Subvenciones a las Entidades locales por "
+    ],
+    [
+      "BOE-A-1992-28826",
+      "title4",
+      "art-38",
+      "Artículo 38. Determinación inicial de pensiones de Clas"
+    ],
+    [
+      "BOE-A-2015-13057",
+      "title3",
+      "art-149",
+      "Artículo 149. Módulo de riesgo de suscripción del segur"
     ]
   ],
   "mutilacion": [
@@ -21689,6 +22883,30 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title4",
       "art-37",
       "Artículo 37. Determinación inicial de las pensiones esp"
+    ],
+    [
+      "BOE-A-1992-28826",
+      "title3",
+      "art-34",
+      "Artículo 34. Recompensas, cruces y medallas."
+    ],
+    [
+      "BOE-A-1992-28826",
+      "title4",
+      "art-39",
+      "Artículo 39. Determinación inicial de pensiones especia"
+    ],
+    [
+      "BOE-A-2011-13384",
+      "title4",
+      "art-46",
+      "Artículo 46. Prestaciones."
+    ],
+    [
+      "BOE-A-2011-13384",
+      "title5",
+      "art-101",
+      "Artículo 101. Lesiones permanentes no invalidantes."
     ]
   ],
   "mutualismo": [
@@ -21829,6 +23047,150 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-8",
       "Artículo 8. Secretaría de Estado de Función Pública."
+    ],
+    [
+      "BOE-A-2011-13384",
+      "title1",
+      "articulo-unico-aprobacion-del-reglamento-del-mutualismo-judi",
+      "Artículo único. Aprobación del Reglamento del Mutualism"
+    ],
+    [
+      "BOE-A-2011-13384",
+      "title1",
+      "art-2",
+      "Artículo 2. Mecanismos de cobertura del Régimen especia"
+    ],
+    [
+      "BOE-A-2011-13384",
+      "title1",
+      "art-3",
+      "Artículo 3. Campo de aplicación del Mutualismo judicial"
+    ],
+    [
+      "BOE-A-2011-13384",
+      "title1",
+      "art-4",
+      "Artículo 4. La gestión del Mutualismo Judicial."
+    ],
+    [
+      "BOE-A-2011-13384",
+      "title2",
+      "art-5",
+      "Artículo 5. Obligatoriedad."
+    ],
+    [
+      "BOE-A-2011-13384",
+      "title2",
+      "art-6",
+      "Artículo 6. Incorporación de oficio."
+    ],
+    [
+      "BOE-A-2011-13384",
+      "title2",
+      "art-13",
+      "Artículo 13. Personal en prácticas."
+    ],
+    [
+      "BOE-A-2011-13384",
+      "title2",
+      "art-14",
+      "Artículo 14. Beneficiarios de los mutualistas."
+    ],
+    [
+      "BOE-A-2011-13384",
+      "title2",
+      "art-15",
+      "Artículo 15. Personas beneficiarias en caso de fallecim"
+    ],
+    [
+      "BOE-A-2011-13384",
+      "title2",
+      "art-18",
+      "Artículo 18. Incompatibilidades."
+    ],
+    [
+      "BOE-A-2011-13384",
+      "title2",
+      "art-19",
+      "Artículo 19. Suministro de información."
+    ],
+    [
+      "BOE-A-2011-13384",
+      "title3",
+      "art-40",
+      "Artículo 40. Prelación de créditos."
+    ],
+    [
+      "BOE-A-2011-13384",
+      "title4",
+      "art-44",
+      "Artículo 44. Normas reguladoras de la acción protectora"
+    ],
+    [
+      "BOE-A-2011-13384",
+      "title4",
+      "art-47",
+      "Artículo 47. Caracteres de las prestaciones."
+    ],
+    [
+      "BOE-A-2011-13384",
+      "title4",
+      "art-50",
+      "Artículo 50. Adopción de medidas cautelares en el mante"
+    ],
+    [
+      "BOE-A-2011-13384",
+      "title4",
+      "art-51",
+      "Artículo 51. Sucesión en el ejercicio de los derechos."
+    ],
+    [
+      "BOE-A-2011-13384",
+      "title4",
+      "art-56",
+      "Artículo 56. Aplazamiento y fraccionamiento de la deuda"
+    ],
+    [
+      "BOE-A-2011-13384",
+      "title4",
+      "art-59",
+      "Artículo 59. Reconocimiento de los derechos derivados d"
+    ],
+    [
+      "BOE-A-2011-13384",
+      "title5",
+      "art-93",
+      "Artículo 93. Situación de riesgo durante el embarazo o "
+    ],
+    [
+      "BOE-A-2011-13384",
+      "title5",
+      "art-101",
+      "Artículo 101. Lesiones permanentes no invalidantes."
+    ],
+    [
+      "BOE-A-2011-13384",
+      "title8",
+      "art-136",
+      "Artículo 136. Disposiciones Generales."
+    ],
+    [
+      "BOE-A-2011-13384",
+      "title8",
+      "art-139",
+      "Artículo 139. Infracciones del personal al servicio de "
+    ],
+    [
+      "BOE-A-2011-13384",
+      "title8",
+      "art-140",
+      "Artículo 140. Procedimiento."
+    ],
+    [
+      "BOE-A-2011-13384",
+      "title8",
+      "art-141",
+      "Artículo 141. Recursos y prescripción."
     ]
   ],
   "multisectoriales": [
@@ -22199,6 +23561,54 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title5",
       "art-73",
       "Artículo 73. Reducción del precio de abonos y títulos m"
+    ],
+    [
+      "BOE-A-1992-28426",
+      "title2",
+      "art-2",
+      "Artículo 2. Transferencia de competencias exclusivas."
+    ],
+    [
+      "BOE-A-1992-28426",
+      "title2",
+      "art-3",
+      "Artículo 3. Transferencia de competencias de desarrollo"
+    ],
+    [
+      "BOE-A-1992-28426",
+      "title2",
+      "art-4",
+      "Artículo 4. Transferencia de competencias de ejecución."
+    ],
+    [
+      "BOE-A-1992-28426",
+      "title2",
+      "art-5",
+      "Artículo 5. Transferencias a determinadas Comunidades A"
+    ],
+    [
+      "BOE-A-1992-28426",
+      "title3",
+      "art-19",
+      "Artículo 19. Transferencia de la competencia de desarro"
+    ],
+    [
+      "BOE-A-1992-28826",
+      "title7",
+      "art-89",
+      "Artículo 89. Porcentajes definitivos de participación d"
+    ],
+    [
+      "BOE-A-1992-28826",
+      "title7",
+      "art-93",
+      "Artículo 93. Fondo de Compensación Interterritorial."
+    ],
+    [
+      "BOE-A-1992-28826",
+      "title9",
+      "art-98",
+      "Artículo 98. Bases y tipos de cotización a la Seguridad"
     ]
   ],
   "musical": [
@@ -22249,6 +23659,18 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title6",
       "art-49",
       "Artículo 49. Concesión directa de subvenciones a entida"
+    ],
+    [
+      "BOE-A-2010-8698",
+      "title2",
+      "art-31",
+      "Artículo 31. Escala de suboficiales."
+    ],
+    [
+      "BOE-A-2018-15139",
+      "title1",
+      "articulo-uno-modificacion-de-la-ley-19-1994-de-6-de-julio-de",
+      "Artículo uno. Modificación de la Ley 19/1994, de 6 de j"
     ]
   ],
   "municipalizacion": [
@@ -22967,6 +24389,138 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title4",
       "art-14",
       "Artículo 14. Bebidas alcohólicas y drogas."
+    ],
+    [
+      "BOE-A-2025-13409",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2025-13409",
+      "title2",
+      "art-5",
+      "Artículo 5. Controles oficiales sobre productos para de"
+    ],
+    [
+      "BOE-A-2025-13409",
+      "title2",
+      "art-7",
+      "Artículo 7. Registros escritos de los controles y otras"
+    ],
+    [
+      "BOE-A-2025-13409",
+      "title2",
+      "art-9",
+      "Artículo 9. Procedimiento general para la toma de muest"
+    ],
+    [
+      "BOE-A-2025-13409",
+      "title2",
+      "art-10",
+      "Artículo 10. Situaciones particulares para el procedimi"
+    ],
+    [
+      "BOE-A-2025-13409",
+      "title2",
+      "art-11",
+      "Artículo 11. Excepciones a la recogida de suficiente ca"
+    ],
+    [
+      "BOE-A-2025-13409",
+      "title2",
+      "art-12",
+      "Artículo 12. Análisis, ensayo o diagnóstico."
+    ],
+    [
+      "BOE-A-2025-13409",
+      "title2",
+      "art-13",
+      "Artículo 13. Derecho del operador a un segundo dictamen"
+    ],
+    [
+      "BOE-A-2025-13409",
+      "title2",
+      "art-14",
+      "Artículo 14. Revisión documental en el marco del contro"
+    ],
+    [
+      "BOE-A-2025-13409",
+      "title2",
+      "art-15",
+      "Artículo 15. Segundo análisis, ensayo o diagnóstico en "
+    ],
+    [
+      "BOE-A-2025-13409",
+      "title3",
+      "art-23",
+      "Artículo 23. Registros escritos de los controles y otra"
+    ],
+    [
+      "BOE-A-2025-13409",
+      "title3",
+      "art-25",
+      "Artículo 25. Procedimiento general para la toma de mues"
+    ],
+    [
+      "BOE-A-2025-13409",
+      "title3",
+      "art-26",
+      "Artículo 26. Situaciones particulares para el procedimi"
+    ],
+    [
+      "BOE-A-2025-13409",
+      "title3",
+      "art-27",
+      "Artículo 27. Excepciones a la recogida de suficiente ca"
+    ],
+    [
+      "BOE-A-2025-13409",
+      "title3",
+      "art-28",
+      "Artículo 28. Análisis, ensayo o diagnóstico."
+    ],
+    [
+      "BOE-A-2025-13409",
+      "title3",
+      "art-29",
+      "Artículo 29. Derecho del operador a un segundo dictamen"
+    ],
+    [
+      "BOE-A-2025-13409",
+      "title3",
+      "art-30",
+      "Artículo 30. Revisión documental en el marco del contro"
+    ],
+    [
+      "BOE-A-2025-13409",
+      "title3",
+      "art-31",
+      "Artículo 31. Segundo análisis, ensayo o diagnóstico en "
+    ],
+    [
+      "BOE-A-1995-18266",
+      "title2",
+      "art-69",
+      "Artículo 69. Supuestos de no sujeción."
+    ],
+    [
+      "BOE-A-2015-13057",
+      "title3",
+      "art-118",
+      "Artículo 118. Normas generales sobre bases técnicas."
+    ],
+    [
+      "BOE-A-2015-13057",
+      "title3",
+      "art-133",
+      "Artículo 133. Tablas de mortalidad, de supervivencia, d"
+    ],
+    [
+      "BOE-A-2015-13057",
+      "title6",
+      "art-212",
+      "Artículo 212. Situaciones adversas excepcionales y cont"
     ]
   ],
   "multimodalidad": [
@@ -23021,6 +24575,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title3",
       "art-19",
       "Artículo 19. Derecho a la atención integral."
+    ],
+    [
+      "BOE-A-2003-21340",
+      "title2",
+      "art-4",
+      "Artículo 4. Principios generales."
     ]
   ],
   "museisticas": [
@@ -23357,6 +24917,234 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-7",
       "Artículo 7. Cuantía de la pensión en los supuestos de j"
+    ],
+    [
+      "BOE-A-2011-13384",
+      "title2",
+      "art-8",
+      "Artículo 8. Documento de Afiliación."
+    ],
+    [
+      "BOE-A-2011-13384",
+      "title2",
+      "art-10",
+      "Artículo 10. Altas."
+    ],
+    [
+      "BOE-A-2011-13384",
+      "title2",
+      "art-11",
+      "Artículo 11. Baja, mantenimiento facultativo y suspensi"
+    ],
+    [
+      "BOE-A-2011-13384",
+      "title2",
+      "art-12",
+      "Artículo 12. Cambio de Cuerpo y derecho de afiliación a"
+    ],
+    [
+      "BOE-A-2011-13384",
+      "title2",
+      "art-13",
+      "Artículo 13. Personal en prácticas."
+    ],
+    [
+      "BOE-A-2011-13384",
+      "title2",
+      "art-14",
+      "Artículo 14. Beneficiarios de los mutualistas."
+    ],
+    [
+      "BOE-A-2011-13384",
+      "title2",
+      "art-15",
+      "Artículo 15. Personas beneficiarias en caso de fallecim"
+    ],
+    [
+      "BOE-A-2011-13384",
+      "title2",
+      "art-16",
+      "Artículo 16. Reconocimiento y mantenimiento del derecho"
+    ],
+    [
+      "BOE-A-2011-13384",
+      "title2",
+      "art-17",
+      "Artículo 17. Acreditación de los beneficiarios."
+    ],
+    [
+      "BOE-A-2011-13384",
+      "title2",
+      "art-18",
+      "Artículo 18. Incompatibilidades."
+    ],
+    [
+      "BOE-A-2011-13384",
+      "title3",
+      "art-21",
+      "Artículo 21. Obligación de cotizar: Objeto."
+    ],
+    [
+      "BOE-A-2011-13384",
+      "title3",
+      "art-24",
+      "Artículo 24. Contenido de la obligación de cotizar."
+    ],
+    [
+      "BOE-A-2011-13384",
+      "title3",
+      "art-25",
+      "Artículo 25. Cumplimiento de la obligación de cotizar."
+    ],
+    [
+      "BOE-A-2011-13384",
+      "title3",
+      "art-26",
+      "Artículo 26. Régimen general de cotización."
+    ],
+    [
+      "BOE-A-2011-13384",
+      "title3",
+      "art-27",
+      "Artículo 27. Régimen singular de cotización."
+    ],
+    [
+      "BOE-A-2011-13384",
+      "title3",
+      "art-28",
+      "Artículo 28. Pago de las cuotas durante el mantenimient"
+    ],
+    [
+      "BOE-A-2011-13384",
+      "title4",
+      "art-58",
+      "Artículo 58. Concepto de enfermedad profesional."
+    ],
+    [
+      "BOE-A-2011-13384",
+      "title4",
+      "art-59",
+      "Artículo 59. Reconocimiento de los derechos derivados d"
+    ],
+    [
+      "BOE-A-2011-13384",
+      "title5",
+      "art-65",
+      "Artículo 65. Nacimiento y efectividad del derecho de as"
+    ],
+    [
+      "BOE-A-2011-13384",
+      "title5",
+      "art-73",
+      "Artículo 73. Asistencia sanitaria prestada fuera de ter"
+    ],
+    [
+      "BOE-A-2011-13384",
+      "title5",
+      "art-75",
+      "Artículo 75. Obligaciones de mutualistas y beneficiario"
+    ],
+    [
+      "BOE-A-2011-13384",
+      "title5",
+      "art-80",
+      "Artículo 80. Talonarios de recetas."
+    ],
+    [
+      "BOE-A-2011-13384",
+      "title5",
+      "art-82",
+      "Artículo 82. Situación de incapacidad temporal."
+    ],
+    [
+      "BOE-A-2011-13384",
+      "title5",
+      "art-84",
+      "Artículo 84. Duración de la situación de incapacidad te"
+    ],
+    [
+      "BOE-A-2011-13384",
+      "title5",
+      "art-85",
+      "Artículo 85. Extinción de la situación de incapacidad t"
+    ],
+    [
+      "BOE-A-2011-13384",
+      "title5",
+      "art-86",
+      "Artículo 86. Prestación económica."
+    ],
+    [
+      "BOE-A-2011-13384",
+      "title5",
+      "art-93",
+      "Artículo 93. Situación de riesgo durante el embarazo o "
+    ],
+    [
+      "BOE-A-2011-13384",
+      "title5",
+      "art-94",
+      "Artículo 94. Incapacidad permanente."
+    ],
+    [
+      "BOE-A-2011-13384",
+      "title5",
+      "art-95",
+      "Artículo 95. Gran invalidez."
+    ],
+    [
+      "BOE-A-2011-13384",
+      "title5",
+      "art-96",
+      "Artículo 96. Declaración y revisión de la gran invalide"
+    ],
+    [
+      "BOE-A-2011-13384",
+      "title5",
+      "art-98",
+      "Artículo 98. Prestación económica por gran invalidez."
+    ],
+    [
+      "BOE-A-2011-13384",
+      "title5",
+      "art-101",
+      "Artículo 101. Lesiones permanentes no invalidantes."
+    ],
+    [
+      "BOE-A-2011-13384",
+      "title5",
+      "art-103",
+      "Artículo 103. Asistencia al jubilado."
+    ],
+    [
+      "BOE-A-2011-13384",
+      "title5",
+      "art-104",
+      "Artículo 104. Prestación social de Ayuda por gastos de "
+    ],
+    [
+      "BOE-A-2011-13384",
+      "title5",
+      "art-112",
+      "Artículo 112. Beneficiarios del subsidio."
+    ],
+    [
+      "BOE-A-2011-13384",
+      "title5",
+      "art-113",
+      "Artículo 113. Cuantía del subsidio."
+    ],
+    [
+      "BOE-A-2011-13384",
+      "title5",
+      "art-115",
+      "Artículo 115. Beneficiarios de la prestación."
+    ],
+    [
+      "BOE-A-2015-13057",
+      "title3",
+      "art-124",
+      "Artículo 124. Deber particular de información en los se"
     ]
   ],
   "mugeju": [
@@ -23407,6 +25195,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title10",
       "art-106",
       "Artículo 106. Gestión de información sobre prestación f"
+    ],
+    [
+      "BOE-A-1992-28826",
+      "title9",
+      "art-99",
+      "Artículo 99. Cotización a las Mutualidades Generales de"
     ]
   ],
   "mutilaciones": [
@@ -23487,6 +25281,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-52",
       "Artículo 52."
+    ],
+    [
+      "BOE-A-2011-13384",
+      "title5",
+      "art-101",
+      "Artículo 101. Lesiones permanentes no invalidantes."
     ]
   ],
   "muface": [
@@ -23561,6 +25361,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title10",
       "art-106",
       "Artículo 106. Gestión de información sobre prestación f"
+    ],
+    [
+      "BOE-A-1992-28826",
+      "title9",
+      "art-99",
+      "Artículo 99. Cotización a las Mutualidades Generales de"
     ]
   ],
   "multiplicara": [
@@ -23683,6 +25489,24 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title7",
       "art-106",
       "Artículo 106. Participación de los municipios en los tr"
+    ],
+    [
+      "BOE-A-2011-13384",
+      "title5",
+      "art-113",
+      "Artículo 113. Cuantía del subsidio."
+    ],
+    [
+      "BOE-A-2015-13057",
+      "title3",
+      "art-149",
+      "Artículo 149. Módulo de riesgo de suscripción del segur"
+    ],
+    [
+      "BOE-A-2015-13057",
+      "title3",
+      "art-150",
+      "Artículo 150. Módulo de riesgo de suscripción del segur"
     ]
   ],
   "mueran": [
@@ -23803,6 +25627,18 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-1992-28826",
+      "title4",
+      "art-38",
+      "Artículo 38. Determinación inicial de pensiones de Clas"
+    ],
+    [
+      "BOE-A-1992-28826",
+      "title7",
+      "art-80",
+      "Artículo 80. Participación de los municipios en los tri"
     ]
   ],
   "multigrupo": [
@@ -25367,6 +27203,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title9",
       "art-40",
       "Artículo 40. Cambio de uso y cambio de actividad en el "
+    ],
+    [
+      "BOE-A-2024-3791",
+      "title1",
+      "art-7",
+      "Artículo 7. El Centro de Sistemas y Tecnologías de la I"
     ]
   ],
   "multiculturales": [
@@ -25789,6 +27631,36 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title2",
       "art-8",
       "Artículo 8. Obligaciones de mantenimiento de registros "
+    ],
+    [
+      "BOE-A-2019-2859",
+      "title2",
+      "art-26",
+      "Artículo 26. Requisitos para reconocimiento y obligacio"
+    ],
+    [
+      "BOE-A-1995-18266",
+      "title2",
+      "art-30",
+      "Artículo 30. Procedimiento a seguir al inicio de la cir"
+    ],
+    [
+      "BOE-A-1995-18266",
+      "title2",
+      "art-33-quinquies",
+      "Artículo 33 quinquies. Procedimiento a seguir al inicio"
+    ],
+    [
+      "BOE-A-1995-18266",
+      "title2",
+      "art-33-sexies",
+      "Artículo 33 sexies. Procedimiento de recepción de produ"
+    ],
+    [
+      "BOE-A-1995-18266",
+      "title2",
+      "art-108",
+      "Artículo 108. Aplicación de otros tipos reducidos."
     ]
   ],
   "mutandis": [
@@ -26019,6 +27891,36 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title2",
       "art-8",
       "Artículo 8. Obligaciones de mantenimiento de registros "
+    ],
+    [
+      "BOE-A-2019-2859",
+      "title2",
+      "art-26",
+      "Artículo 26. Requisitos para reconocimiento y obligacio"
+    ],
+    [
+      "BOE-A-1995-18266",
+      "title2",
+      "art-30",
+      "Artículo 30. Procedimiento a seguir al inicio de la cir"
+    ],
+    [
+      "BOE-A-1995-18266",
+      "title2",
+      "art-33-quinquies",
+      "Artículo 33 quinquies. Procedimiento a seguir al inicio"
+    ],
+    [
+      "BOE-A-1995-18266",
+      "title2",
+      "art-33-sexies",
+      "Artículo 33 sexies. Procedimiento de recepción de produ"
+    ],
+    [
+      "BOE-A-1995-18266",
+      "title2",
+      "art-108",
+      "Artículo 108. Aplicación de otros tipos reducidos."
     ]
   ],
   "muestrear": [
@@ -26591,6 +28493,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title3",
       "art-43",
       "Artículo 43. Mutualidades de previsión social."
+    ],
+    [
+      "BOE-A-2015-13057",
+      "title5",
+      "art-211",
+      "Artículo 211. Grupos mutuales."
     ]
   ],
   "mucho": [
@@ -26723,6 +28631,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-2",
       "Artículo 2. Métodos de muestreo."
+    ],
+    [
+      "BOE-A-1989-6150",
+      "title1",
+      "art-10",
+      "Artículo 10. Funciones de las Comunidades Autónomas."
     ]
   ],
   "mudas": [
@@ -26793,6 +28707,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title6",
       "art-121",
       "Art. 121. Segregación."
+    ],
+    [
+      "BOE-A-2018-15139",
+      "title1",
+      "articulo-uno-modificacion-de-la-ley-19-1994-de-6-de-julio-de",
+      "Artículo uno. Modificación de la Ley 19/1994, de 6 de j"
     ]
   ],
   "mutacion": [
@@ -27251,6 +29171,48 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title3",
       "art-33",
       "Artículo 33. Zona de limitación a la edificabilidad."
+    ],
+    [
+      "BOE-A-2025-20206",
+      "title2",
+      "art-3",
+      "Artículo 3. Definiciones, concepto y clases de carreter"
+    ],
+    [
+      "BOE-A-2025-20206",
+      "title2",
+      "art-6",
+      "Artículo 6. Carreteras multicarril."
+    ],
+    [
+      "BOE-A-2025-20206",
+      "title2",
+      "art-7",
+      "Artículo 7. Carreteras convencionales."
+    ],
+    [
+      "BOE-A-2025-20206",
+      "title8",
+      "art-98",
+      "Artículo 98. Limitación de accesos."
+    ],
+    [
+      "BOE-A-2025-20206",
+      "title8",
+      "art-106",
+      "Artículo 106. Rótulos o carteles de actividades mercant"
+    ],
+    [
+      "BOE-A-2025-20206",
+      "title10",
+      "art-124",
+      "Artículo 124. Tipos de expedientes de autorización de o"
+    ],
+    [
+      "BOE-A-2025-20206",
+      "title10",
+      "art-126",
+      "Artículo 126. Documentación a acompañar a la solicitud."
     ]
   ],
   "multicriterio": [
@@ -27343,6 +29305,72 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title2",
       "art-1-2",
       "Artículo 1. Escalas a integrar."
+    ],
+    [
+      "BOE-A-2024-3791",
+      "title1",
+      "art-1",
+      "Artículo 1. Organización general del Departamento."
+    ],
+    [
+      "BOE-A-2024-3791",
+      "title1",
+      "art-18",
+      "Artículo 18. Juntas Superiores."
+    ],
+    [
+      "BOE-A-2007-19880",
+      "title4",
+      "art-26",
+      "Artículo 26. Cuerpos militares."
+    ],
+    [
+      "BOE-A-2007-19880",
+      "title4",
+      "art-40",
+      "Artículo 40. Cuerpo de Músicas Militares."
+    ],
+    [
+      "BOE-A-2007-19880",
+      "title5",
+      "art-45",
+      "Artículo 45. Enseñanza de formación de suboficiales."
+    ],
+    [
+      "BOE-A-2007-19880",
+      "title5",
+      "art-58",
+      "Artículo 58. Requisitos específicos para el ingreso en "
+    ],
+    [
+      "BOE-A-2007-19880",
+      "title5",
+      "art-59",
+      "Artículo 59. Acceso a las escalas de oficiales y subofi"
+    ],
+    [
+      "BOE-A-2007-19880",
+      "title5",
+      "art-62",
+      "Artículo 62. Cambio de escala."
+    ],
+    [
+      "BOE-A-2007-19880",
+      "title6",
+      "art-97",
+      "Artículo 97. Concesión de los ascensos."
+    ],
+    [
+      "BOE-A-2010-8698",
+      "title2",
+      "art-30",
+      "Artículo 30. Escala de oficiales."
+    ],
+    [
+      "BOE-A-2010-8698",
+      "title2",
+      "art-31",
+      "Artículo 31. Escala de suboficiales."
     ]
   ],
   "multipropiedad": [
@@ -27511,6 +29539,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title2",
       "art-4",
       "Artículo 4. Plagas cuarentenarias de zonas protegidas."
+    ],
+    [
+      "BOE-A-2015-13057",
+      "title3",
+      "art-141",
+      "Artículo 141. Provisión de gastos internos de liquidaci"
     ]
   ],
   "multinivel": [
@@ -27533,6 +29567,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title4",
       "art-36",
       "Artículo 36. Formación de pregrado."
+    ],
+    [
+      "BOE-A-2003-21340",
+      "title2",
+      "art-9",
+      "Artículo 9. Relaciones interprofesionales y trabajo en "
     ]
   ],
   "muestreado": [
@@ -27541,6 +29581,18 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-4",
       "Artículo 4. Actuaciones generales del programa nacional"
+    ],
+    [
+      "BOE-A-2025-13409",
+      "title2",
+      "art-11",
+      "Artículo 11. Excepciones a la recogida de suficiente ca"
+    ],
+    [
+      "BOE-A-2025-13409",
+      "title3",
+      "art-27",
+      "Artículo 27. Excepciones a la recogida de suficiente ca"
     ]
   ],
   "museograficas": [
@@ -27549,6 +29601,38 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title5",
       "art-48-bis",
       "Artículo 48 bis. Supuestos y requisitos para su concesi"
+    ]
+  ],
+  "muera": [
+    [
+      "BOE-A-2006-9740",
+      "title1",
+      "art-5",
+      "Artículo 5. Medidas de control en colmenas."
+    ]
+  ],
+  "multidisciplinaria": [
+    [
+      "BOE-A-2003-21340",
+      "title2",
+      "art-9",
+      "Artículo 9. Relaciones interprofesionales y trabajo en "
+    ]
+  ],
+  "musico": [
+    [
+      "BOE-A-2007-19880",
+      "title4",
+      "art-40",
+      "Artículo 40. Cuerpo de Músicas Militares."
+    ]
+  ],
+  "multiusuario": [
+    [
+      "BOE-A-2024-22935",
+      "title2",
+      "art-7",
+      "Artículo 7. Unidades de Tecnologías de la Información y"
     ]
   ]
 };

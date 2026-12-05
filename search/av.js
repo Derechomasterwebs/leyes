@@ -43,6 +43,24 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title8",
       "art-21-2",
       "Artículo 21. Vehículos piloto de apoyo."
+    ],
+    [
+      "BOE-A-1995-18266",
+      "title2",
+      "art-4",
+      "Artículo 4. Exenciones en el marco de las relaciones in"
+    ],
+    [
+      "BOE-A-1995-18266",
+      "title2",
+      "art-22",
+      "Artículo 22. Documento administrativo electrónico."
+    ],
+    [
+      "BOE-A-1995-18266",
+      "title2",
+      "art-27",
+      "Artículo 27. Ventas en ruta."
     ]
   ],
   "avituallamiento": [
@@ -177,6 +195,30 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title1",
       "art-10",
       "Artículo 10. Contabilización de existencias mínimas de "
+    ],
+    [
+      "BOE-A-1995-18266",
+      "title2",
+      "art-13",
+      "Artículo 13. Almacenes fiscales."
+    ],
+    [
+      "BOE-A-1995-18266",
+      "title2",
+      "art-101",
+      "Artículo 101. Avituallamiento a aeronaves."
+    ],
+    [
+      "BOE-A-1995-18266",
+      "title2",
+      "art-102",
+      "Artículo 102. Avituallamiento a embarcaciones."
+    ],
+    [
+      "BOE-A-1995-18266",
+      "title2",
+      "art-110",
+      "Artículo 110. Avituallamiento de gasóleo a embarcacione"
     ]
   ],
   "avales": [
@@ -863,6 +905,78 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title2",
       "art-7",
       "Artículo 7. Titulares de las ITEAF."
+    ],
+    [
+      "BOE-A-2021-16231",
+      "title4",
+      "art-20",
+      "Artículo 20. Concesión de las moratorias."
+    ],
+    [
+      "BOE-A-2021-16231",
+      "title7",
+      "art-42",
+      "Artículo 42. Actuaciones en relación con la financiació"
+    ],
+    [
+      "BOE-A-2024-22928",
+      "title5",
+      "art-29",
+      "Artículo 29. Aprobación de una línea de avales para la "
+    ],
+    [
+      "BOE-A-2024-22928",
+      "title5",
+      "art-30",
+      "Artículo 30. Régimen de cobranza y garantías."
+    ],
+    [
+      "BOE-A-2024-22928",
+      "title5",
+      "art-36",
+      "Artículo 36. Concesión de las moratorias."
+    ],
+    [
+      "BOE-A-2024-22928",
+      "title5",
+      "art-37",
+      "Artículo 37. Efectos de la moratoria."
+    ],
+    [
+      "BOE-A-1991-18227",
+      "title1",
+      "art-13",
+      "Artículo 13."
+    ],
+    [
+      "BOE-A-1992-28826",
+      "title5",
+      "art-53",
+      "Artículo 53. Importe de los avales del Estado."
+    ],
+    [
+      "BOE-A-1992-28826",
+      "title5",
+      "art-54",
+      "Artículo 54. Avales de los Organismos Autónomos y otros"
+    ],
+    [
+      "BOE-A-1992-28826",
+      "title5",
+      "art-55",
+      "Artículo 55. Avales de Entidades de Crédito de Capital "
+    ],
+    [
+      "BOE-A-1992-28826",
+      "title5",
+      "art-56",
+      "Artículo 56. Información sobre avales públicos otorgado"
+    ],
+    [
+      "BOE-A-2003-21340",
+      "title5",
+      "art-40",
+      "Artículo 40. Modalidades y principios generales del eje"
     ]
   ],
   "aval": [
@@ -1531,6 +1645,72 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title6",
       "art-26",
       "Artículo 26. Instrucción, resolución, justificación, co"
+    ],
+    [
+      "BOE-A-2003-10463",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-de-contratos-de-las-ad",
+      "Artículo único. Modificación de la Ley de Contratos de "
+    ],
+    [
+      "BOE-A-2024-22928",
+      "title5",
+      "art-29",
+      "Artículo 29. Aprobación de una línea de avales para la "
+    ],
+    [
+      "BOE-A-2024-22928",
+      "title5",
+      "art-30-bis",
+      "Artículo 30 bis. Novación de las operaciones de financi"
+    ],
+    [
+      "BOE-A-2024-22928",
+      "title5",
+      "art-37",
+      "Artículo 37. Efectos de la moratoria."
+    ],
+    [
+      "BOE-A-1991-18227",
+      "title1",
+      "art-13",
+      "Artículo 13."
+    ],
+    [
+      "BOE-A-1992-28826",
+      "title5",
+      "art-51",
+      "Artículo 51. Asunción por el Estado de Deuda del «Comit"
+    ],
+    [
+      "BOE-A-1992-28826",
+      "title5",
+      "art-57",
+      "Artículo 57. Aval del Estado español al de Argentina"
+    ],
+    [
+      "BOE-A-2003-21340",
+      "title2",
+      "art-4",
+      "Artículo 4. Principios generales."
+    ],
+    [
+      "BOE-A-2003-21340",
+      "title5",
+      "art-46",
+      "Artículo 46. Cobertura de responsabilidad."
+    ],
+    [
+      "BOE-A-1995-18266",
+      "title2",
+      "art-43",
+      "Artículo 43. Garantías."
+    ],
+    [
+      "BOE-A-2025-20206",
+      "title6",
+      "art-66",
+      "Artículo 66. Colaboración de los particulares."
     ]
   ],
   "avanzada": [
@@ -1803,6 +1983,36 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title1",
       "art-13",
       "Artículo 13. Requisitos para operar como plataforma pri"
+    ],
+    [
+      "BOE-A-2020-344",
+      "title3",
+      "art-22",
+      "Artículo 22. Competencias profesionales, personales y s"
+    ],
+    [
+      "BOE-A-2003-21340",
+      "title3",
+      "art-28",
+      "Artículo 28. Comisiones Nacionales de Especialidad."
+    ],
+    [
+      "BOE-A-2003-21340",
+      "title3",
+      "art-34",
+      "Artículo 34. Comisión de Formación Continuada."
+    ],
+    [
+      "BOE-A-2003-21340",
+      "title3",
+      "art-36",
+      "Artículo 36. Diplomas de Acreditación y Diplomas de Acr"
+    ],
+    [
+      "BOE-A-2023-25758",
+      "title3",
+      "art-29",
+      "Artículo 29. Identificación de los ciudadanos y ciudada"
     ]
   ],
   "aviso": [
@@ -2429,6 +2639,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title4",
       "art-13",
       "Artículo 13. Normas generales de conducción."
+    ],
+    [
+      "BOE-A-2025-13409",
+      "title3",
+      "art-20",
+      "Artículo 20. Organización de los controles oficiales y "
     ]
   ],
   "avalen": [
@@ -2697,6 +2913,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title6",
       "art-86-bis",
       "Artículo 86 bis. Régimen de cobranza."
+    ],
+    [
+      "BOE-A-2024-22928",
+      "title5",
+      "art-29",
+      "Artículo 29. Aprobación de una línea de avales para la "
     ]
   ],
   "avalados": [
@@ -2753,6 +2975,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title6",
       "art-23",
       "Artículo 23. Actuaciones objeto de subvención."
+    ],
+    [
+      "BOE-A-2024-22928",
+      "title5",
+      "art-30-bis",
+      "Artículo 30 bis. Novación de las operaciones de financi"
     ]
   ],
   "avanza": [
@@ -2859,6 +3087,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title15",
       "art-15-4",
       "Artículo 15. Dotaciones objetivo para los distintos uso"
+    ],
+    [
+      "BOE-A-2024-22928",
+      "title5",
+      "art-30-bis",
+      "Artículo 30 bis. Novación de las operaciones de financi"
     ]
   ],
   "avalar": [
@@ -3485,6 +3719,36 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title4",
       "art-13",
       "Artículo 13. Normas generales de conducción."
+    ],
+    [
+      "BOE-A-2019-2859",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2019-2859",
+      "title2",
+      "art-18",
+      "Artículo 18. Laboratorios de genética molecular animal."
+    ],
+    [
+      "BOE-A-2003-21340",
+      "title3",
+      "art-13",
+      "Artículo 13. De la formación universitaria."
+    ],
+    [
+      "BOE-A-2015-13057",
+      "title3",
+      "art-45",
+      "Artículo 45. Gestión de riesgos."
+    ],
+    [
+      "BOE-A-2023-25766",
+      "title3",
+      "art-7",
+      "Artículo 7. Ámbito de aplicación."
     ]
   ],
   "averias": [
@@ -3667,6 +3931,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title3",
       "art-9",
       "Art. 9."
+    ],
+    [
+      "BOE-A-2015-13057",
+      "title1",
+      "art-3",
+      "Artículo 3. Junta Consultiva de Seguros y Fondos de Pen"
     ]
   ],
   "aviones": [
@@ -4525,6 +4795,30 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title5",
       "art-27",
       "Artículo 27. Finalidad de la verificación de la sosteni"
+    ],
+    [
+      "BOE-A-1995-18266",
+      "title2",
+      "art-11",
+      "Artículo 11. Depósitos fiscales."
+    ],
+    [
+      "BOE-A-2010-8698",
+      "title2",
+      "art-5",
+      "Artículo 5. Escala de oficiales."
+    ],
+    [
+      "BOE-A-2010-8698",
+      "title2",
+      "art-6",
+      "Artículo 6. Escala de suboficiales."
+    ],
+    [
+      "BOE-A-2018-15139",
+      "title1",
+      "articulo-uno-modificacion-de-la-ley-19-1994-de-6-de-julio-de",
+      "Artículo uno. Modificación de la Ley 19/1994, de 6 de j"
     ]
   ],
   "avanzado": [
@@ -5241,6 +5535,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title30",
       "art-17-9",
       "Artículo 17. Condiciones para admitir el deterioro temp"
+    ],
+    [
+      "BOE-A-2024-22928",
+      "title2",
+      "art-5",
+      "Artículo 5. Régimen de ayudas a entidades locales para "
     ]
   ],
   "avance": [
@@ -5543,6 +5843,24 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title4",
       "art-83",
       "Artículo 83. Adelantamiento en calzadas de varios carri"
+    ],
+    [
+      "BOE-A-2024-3794",
+      "title1",
+      "art-4",
+      "Artículo 4. Dirección General de Agenda Urbana y Arquit"
+    ],
+    [
+      "BOE-A-2025-20206",
+      "title3",
+      "art-22",
+      "Artículo 22. Naturaleza, vigencia y procedimiento de ap"
+    ],
+    [
+      "BOE-A-2025-20206",
+      "title4",
+      "art-27",
+      "Artículo 27. Procedimiento de aprobación y revisión de "
     ]
   ],
   "avanzados": [
@@ -5725,6 +6043,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title3",
       "art-20",
       "Artículo 20. Sujetos obligados a acreditar el cumplimie"
+    ],
+    [
+      "BOE-A-2018-15139",
+      "title1",
+      "articulo-uno-modificacion-de-la-ley-19-1994-de-6-de-julio-de",
+      "Artículo uno. Modificación de la Ley 19/1994, de 6 de j"
     ]
   ],
   "avisar": [
@@ -6063,6 +6387,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title7",
       "art-112",
       "Artículo 112. Prescripción y caducidad."
+    ],
+    [
+      "BOE-A-2011-13384",
+      "title4",
+      "art-59",
+      "Artículo 59. Reconocimiento de los derechos derivados d"
     ]
   ],
   "avalistas": [
@@ -6125,6 +6455,42 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title3",
       "art-56",
       "Artículo 56. Garantía constituida mediante aval."
+    ],
+    [
+      "BOE-A-2021-16231",
+      "title4",
+      "art-17",
+      "Artículo 17. Fiadores, avalistas e hipotecantes no deud"
+    ],
+    [
+      "BOE-A-2021-16231",
+      "title4",
+      "art-20",
+      "Artículo 20. Concesión de las moratorias."
+    ],
+    [
+      "BOE-A-2021-16231",
+      "title4",
+      "art-23",
+      "Artículo 23. Régimen de supervisión y sanción."
+    ],
+    [
+      "BOE-A-2024-22928",
+      "title5",
+      "art-33",
+      "Artículo 33. Fiadores, avalistas e hipotecantes no deud"
+    ],
+    [
+      "BOE-A-2024-22928",
+      "title5",
+      "art-36",
+      "Artículo 36. Concesión de las moratorias."
+    ],
+    [
+      "BOE-A-2024-22928",
+      "title5",
+      "art-39",
+      "Artículo 39. Régimen de supervisión y sanción."
     ]
   ],
   "averiguados": [
@@ -6427,6 +6793,30 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title6",
       "art-60",
       "Artículo 60. Domicilio y Dirección Electrónica Vial (DE"
+    ],
+    [
+      "BOE-A-2025-20206",
+      "title8",
+      "art-104",
+      "Artículo 104. Carteles informativos."
+    ],
+    [
+      "BOE-A-2023-25758",
+      "title4",
+      "art-49",
+      "Artículo 49. Comunicaciones electrónicas en el ámbito d"
+    ],
+    [
+      "BOE-A-2023-25758",
+      "title4",
+      "art-51",
+      "Artículo 51. Punto Común de Actos de Comunicación."
+    ],
+    [
+      "BOE-A-2023-25758",
+      "title4",
+      "art-56",
+      "Artículo 56. Actuaciones automatizadas."
     ]
   ],
   "avisado": [
@@ -6683,6 +7073,24 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title7",
       "art-106",
       "Artículo 106. Tratamiento residual del vehículo."
+    ],
+    [
+      "BOE-A-1995-18266",
+      "title2",
+      "art-83",
+      "Artículo 83. Interrupción de operaciones."
+    ],
+    [
+      "BOE-A-2025-20206",
+      "title8",
+      "art-107",
+      "Artículo 107. Afección de la publicidad y carteles info"
+    ],
+    [
+      "BOE-A-2025-20206",
+      "title10",
+      "art-124",
+      "Artículo 124. Tipos de expedientes de autorización de o"
     ]
   ],
   "avanzaran": [
@@ -7139,6 +7547,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title6",
       "art-86-bis",
       "Artículo 86 bis. Régimen de cobranza."
+    ],
+    [
+      "BOE-A-1991-18227",
+      "title1",
+      "art-13",
+      "Artículo 13."
     ]
   ],
   "avise": [
@@ -7495,6 +7909,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title4",
       "art-58",
       "Art. 58. Emergencias."
+    ],
+    [
+      "BOE-A-2025-20206",
+      "title10",
+      "art-129",
+      "Artículo 129. Efectos de la autorización."
     ]
   ],
   "averiada": [
@@ -7649,6 +8069,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title6",
       "art-92",
       "Artículo 92. Coeficientes correctores de aplicación a l"
+    ],
+    [
+      "BOE-A-1992-28826",
+      "title1",
+      "art-6",
+      "Artículo 6. De los presupuestos de los Entes referidos "
     ]
   ],
   "avod": [
@@ -7807,6 +8233,66 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title22",
       "art-42-3",
       "Artículo 42. Medidas relativas a la navegación y las ac"
+    ],
+    [
+      "BOE-A-2020-344",
+      "title3",
+      "art-9",
+      "Artículo 9. Competencia general del ciclo inicial de gr"
+    ],
+    [
+      "BOE-A-2020-344",
+      "title3",
+      "art-10",
+      "Artículo 10. Competencias profesionales, personales y s"
+    ],
+    [
+      "BOE-A-2020-344",
+      "title3",
+      "art-12",
+      "Artículo 12. Entorno profesional, laboral y deportivo d"
+    ],
+    [
+      "BOE-A-2020-344",
+      "title3",
+      "art-14",
+      "Artículo 14. Competencias profesionales, personales y s"
+    ],
+    [
+      "BOE-A-2020-344",
+      "title3",
+      "art-16",
+      "Artículo 16. Entorno profesional, laboral y deportivo d"
+    ],
+    [
+      "BOE-A-2020-344",
+      "title3",
+      "art-17",
+      "Artículo 17. Competencia general del ciclo final de gra"
+    ],
+    [
+      "BOE-A-2020-344",
+      "title3",
+      "art-18",
+      "Artículo 18. Competencias profesionales, personales y s"
+    ],
+    [
+      "BOE-A-2020-344",
+      "title3",
+      "art-20",
+      "Artículo 20. Entorno profesional, laboral y deportivo d"
+    ],
+    [
+      "BOE-A-2020-344",
+      "title3",
+      "art-22",
+      "Artículo 22. Competencias profesionales, personales y s"
+    ],
+    [
+      "BOE-A-2020-344",
+      "title3",
+      "art-24",
+      "Artículo 24. Entorno profesional, laboral y deportivo d"
     ]
   ],
   "avalan": [
@@ -7835,6 +8321,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title4",
       "art-26",
       "Artículo 26. Cesión de paso e intersecciones."
+    ],
+    [
+      "BOE-A-2003-21340",
+      "title3",
+      "art-20",
+      "Artículo 20. Sistema de formación de especialistas."
     ]
   ],
   "avisador": [
@@ -7851,6 +8343,22 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title4",
       "art-109",
       "Artículo 109. Advertencias ópticas."
+    ]
+  ],
+  "aviares": [
+    [
+      "BOE-A-2019-2859",
+      "title2",
+      "art-8",
+      "Artículo 8. Aprobación de los Programas de Cría."
+    ]
+  ],
+  "avituallados": [
+    [
+      "BOE-A-1995-18266",
+      "title2",
+      "art-4",
+      "Artículo 4. Exenciones en el marco de las relaciones in"
     ]
   ]
 };

@@ -2037,6 +2037,18 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title13",
       "art-123",
       "Artículo 123. Cuantía y particularidades que afectan al"
+    ],
+    [
+      "BOE-A-2019-2859",
+      "title2",
+      "art-9",
+      "Artículo 9. Competencias para el reconocimiento de asoc"
+    ],
+    [
+      "BOE-A-2019-2859",
+      "title2",
+      "art-25",
+      "Artículo 25. Comisión Nacional de Zootecnia."
     ]
   ],
   "hibrida": [
@@ -2661,6 +2673,78 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title7",
       "art-105",
       "Artículo 105. Retirada y depósito del vehículo."
+    ],
+    [
+      "BOE-A-2024-22928",
+      "title2",
+      "art-3-bis",
+      "Artículo 3 bis. Anticipos a cuenta."
+    ],
+    [
+      "BOE-A-2007-19880",
+      "title6",
+      "art-113",
+      "Artículo 113. Situación de reserva."
+    ],
+    [
+      "BOE-A-2011-13384",
+      "title5",
+      "art-85",
+      "Artículo 85. Extinción de la situación de incapacidad t"
+    ],
+    [
+      "BOE-A-2025-20206",
+      "title10",
+      "art-126",
+      "Artículo 126. Documentación a acompañar a la solicitud."
+    ],
+    [
+      "BOE-A-2015-13057",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2015-13057",
+      "title2",
+      "art-15",
+      "Artículo 15. Socios. Evaluación de la adquisición de pa"
+    ],
+    [
+      "BOE-A-2015-13057",
+      "title2",
+      "art-40",
+      "Artículo 40. Información a la Comisión Europea y a otro"
+    ],
+    [
+      "BOE-A-2026-16661",
+      "title3",
+      "art-8",
+      "Artículo 8. Planes de inversión de distribución y autor"
+    ],
+    [
+      "BOE-A-2026-16661",
+      "title3",
+      "art-12",
+      "Artículo 12. Instalaciones existentes que se incorporen"
+    ],
+    [
+      "BOE-A-2026-16661",
+      "title4",
+      "art-14",
+      "Artículo 14. Planes de inversión de transporte y autori"
+    ],
+    [
+      "BOE-A-2026-16661",
+      "title4",
+      "art-19",
+      "Artículo 19. Instalaciones existentes que se incorporen"
+    ],
+    [
+      "BOE-A-2023-25766",
+      "title3",
+      "art-15",
+      "Artículo 15. Denuncia."
     ]
   ],
   "hipoteca": [
@@ -3485,6 +3569,42 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title5",
       "art-37",
       "Artículo 37. Tramitación."
+    ],
+    [
+      "BOE-A-2021-16231",
+      "title4",
+      "art-20",
+      "Artículo 20. Concesión de las moratorias."
+    ],
+    [
+      "BOE-A-2021-16231",
+      "title4",
+      "art-24",
+      "Artículo 24. Otorgamiento unilateral por el acreedor de"
+    ],
+    [
+      "BOE-A-2003-10463",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-de-contratos-de-las-ad",
+      "Artículo único. Modificación de la Ley de Contratos de "
+    ],
+    [
+      "BOE-A-2024-22928",
+      "title5",
+      "art-36",
+      "Artículo 36. Concesión de las moratorias."
+    ],
+    [
+      "BOE-A-2024-22928",
+      "title5",
+      "art-40",
+      "Artículo 40. Otorgamiento unilateral por el acreedor de"
+    ],
+    [
+      "BOE-A-2015-13057",
+      "title3",
+      "art-147",
+      "Artículo 147. Valoración de activos."
     ]
   ],
   "hijas": [
@@ -3907,6 +4027,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title3",
       "art-21",
       "Artículo 21. Acreditación de los requisitos."
+    ],
+    [
+      "BOE-A-2011-13384",
+      "title2",
+      "art-15",
+      "Artículo 15. Personas beneficiarias en caso de fallecim"
     ]
   ],
   "hijos": [
@@ -5537,6 +5663,60 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title2",
       "articulo-cuarenta-y-tres",
       "Artículo cuarenta y tres."
+    ],
+    [
+      "BOE-A-2007-19880",
+      "title6",
+      "art-110",
+      "Artículo 110. Situación de excedencia."
+    ],
+    [
+      "BOE-A-2011-13384",
+      "title2",
+      "art-15",
+      "Artículo 15. Personas beneficiarias en caso de fallecim"
+    ],
+    [
+      "BOE-A-2011-13384",
+      "title4",
+      "art-46",
+      "Artículo 46. Prestaciones."
+    ],
+    [
+      "BOE-A-2011-13384",
+      "title5",
+      "art-86",
+      "Artículo 86. Prestación económica."
+    ],
+    [
+      "BOE-A-2011-13384",
+      "title5",
+      "art-93",
+      "Artículo 93. Situación de riesgo durante el embarazo o "
+    ],
+    [
+      "BOE-A-2011-13384",
+      "title5",
+      "art-109",
+      "Artículo 109. Clases de prestaciones de protección a la"
+    ],
+    [
+      "BOE-A-2011-13384",
+      "title5",
+      "art-110",
+      "Artículo 110. Prestación por hijo a cargo con discapaci"
+    ],
+    [
+      "BOE-A-2011-13384",
+      "title5",
+      "art-117",
+      "Artículo 117. Normas generales para las prestaciones de"
+    ],
+    [
+      "BOE-A-2011-13384",
+      "title5",
+      "art-118",
+      "Artículo 118. Prestación económica de pago único por na"
     ]
   ],
   "hija": [
@@ -5653,6 +5833,18 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title6",
       "art-78",
       "Artículo 78. Normas sobre determinación y revalorizació"
+    ],
+    [
+      "BOE-A-2011-13384",
+      "title2",
+      "art-15",
+      "Artículo 15. Personas beneficiarias en caso de fallecim"
+    ],
+    [
+      "BOE-A-2011-13384",
+      "title5",
+      "art-93",
+      "Artículo 93. Situación de riesgo durante el embarazo o "
     ]
   ],
   "historica": [
@@ -6641,6 +6833,24 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title3",
       "art-5",
       "Artículo 5. Competencias del Ministerio del Interior."
+    ],
+    [
+      "BOE-A-1992-28826",
+      "title7",
+      "art-81",
+      "Artículo 81. Participación de las provincias, Comunidad"
+    ],
+    [
+      "BOE-A-2012-7706",
+      "title3",
+      "art-7",
+      "Artículo 7. Competencias profesionales, personales y so"
+    ],
+    [
+      "BOE-A-2015-13057",
+      "title3",
+      "art-124",
+      "Artículo 124. Deber particular de información en los se"
     ]
   ],
   "historicas": [
@@ -6757,6 +6967,36 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title3",
       "art-31",
       "Artículo 31."
+    ],
+    [
+      "BOE-A-2019-2859",
+      "title2",
+      "art-15",
+      "Artículo 15. Bancos de germoplasma."
+    ],
+    [
+      "BOE-A-2023-25758",
+      "title4",
+      "art-43",
+      "Artículo 43. Presentación de documentos en papel o en o"
+    ],
+    [
+      "BOE-A-2026-16172",
+      "title2",
+      "art-4",
+      "Artículo 4. Funciones."
+    ],
+    [
+      "BOE-A-2026-16172",
+      "title3",
+      "art-13",
+      "Artículo 13. Dirección de atención a víctimas de discri"
+    ],
+    [
+      "BOE-A-2026-16172",
+      "title3",
+      "art-14",
+      "Artículo 14. Dirección de prevención, estudios y estadí"
     ]
   ],
   "hidraulicos": [
@@ -7005,6 +7245,30 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title1",
       "art-3",
       "Artículo 3. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-1992-28426",
+      "title2",
+      "art-2",
+      "Artículo 2. Transferencia de competencias exclusivas."
+    ],
+    [
+      "BOE-A-1992-28426",
+      "title2",
+      "art-6",
+      "Artículo 6. Competencia de ordenación y concesión de re"
+    ],
+    [
+      "BOE-A-2025-20206",
+      "title4",
+      "art-29",
+      "Artículo 29. Estudios previos."
+    ],
+    [
+      "BOE-A-2025-20206",
+      "title4",
+      "art-33",
+      "Artículo 33. Proyectos de construcción."
     ]
   ],
   "hierbas": [
@@ -7133,6 +7397,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title1",
       "art-4",
       "Artículo 4. Requisitos."
+    ],
+    [
+      "BOE-A-2002-22649",
+      "title5",
+      "art-67",
+      "Artículo 67. Hecho imponible y cuantías."
     ]
   ],
   "higiene": [
@@ -8555,6 +8825,24 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title4",
       "art-22",
       "Artículo 22. Realización de los reconocimientos psicofí"
+    ],
+    [
+      "BOE-A-2012-7706",
+      "title4",
+      "art-13",
+      "Artículo 13. Estructura de los ciclos inicial y final d"
+    ],
+    [
+      "BOE-A-2003-21340",
+      "title2",
+      "art-4",
+      "Artículo 4. Principios generales."
+    ],
+    [
+      "BOE-A-2007-19880",
+      "title5",
+      "art-64",
+      "Artículo 64. Enseñanza de formación."
     ]
   ],
   "hidraulica": [
@@ -9163,6 +9451,18 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title4",
       "art-29",
       "Artículo 29. Modificación del texto refundido de la Ley"
+    ],
+    [
+      "BOE-A-2025-20206",
+      "title8",
+      "art-91",
+      "Artículo 91. Zona de dominio público."
+    ],
+    [
+      "BOE-A-2025-20206",
+      "title10",
+      "art-124",
+      "Artículo 124. Tipos de expedientes de autorización de o"
     ]
   ],
   "hidraulicas": [
@@ -11909,6 +12209,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title7",
       "art-46",
       "Artículo 46. Calificación de España como libre de enfer"
+    ],
+    [
+      "BOE-A-1995-18266",
+      "title5",
+      "art-146",
+      "Artículo 146. Inscripción en el Registro territorial."
     ]
   ],
   "hipotecarios": [
@@ -12349,6 +12655,18 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title2",
       "articulo-cuarenta",
       "Artículo cuarenta."
+    ],
+    [
+      "BOE-A-2003-10463",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-de-contratos-de-las-ad",
+      "Artículo único. Modificación de la Ley de Contratos de "
+    ],
+    [
+      "BOE-A-2015-13057",
+      "title3",
+      "art-147",
+      "Artículo 147. Valoración de activos."
     ]
   ],
   "hidrologicos": [
@@ -12681,6 +12999,24 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title4",
       "art-56",
       "Artículo 56. Contratos de cesión de derechos de usos de"
+    ],
+    [
+      "BOE-A-2025-20206",
+      "title4",
+      "art-29",
+      "Artículo 29. Estudios previos."
+    ],
+    [
+      "BOE-A-2025-20206",
+      "title4",
+      "art-31",
+      "Artículo 31. Anteproyectos."
+    ],
+    [
+      "BOE-A-2025-20206",
+      "title4",
+      "art-33",
+      "Artículo 33. Proyectos de construcción."
     ]
   ],
   "hicieron": [
@@ -13501,6 +13837,132 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-29-1994-de-24-de-nov",
       "Artículo primero. Modificación de la Ley 29/1994, de 24"
+    ],
+    [
+      "BOE-A-2021-16231",
+      "title4",
+      "art-15",
+      "Artículo 15. Objeto."
+    ],
+    [
+      "BOE-A-2021-16231",
+      "title4",
+      "art-16",
+      "Artículo 16. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2021-16231",
+      "title4",
+      "art-17",
+      "Artículo 17. Fiadores, avalistas e hipotecantes no deud"
+    ],
+    [
+      "BOE-A-2021-16231",
+      "title4",
+      "art-18",
+      "Artículo 18. Acreditación de las condiciones de pertene"
+    ],
+    [
+      "BOE-A-2021-16231",
+      "title4",
+      "art-19",
+      "Artículo 19. Solicitud de las moratorias."
+    ],
+    [
+      "BOE-A-2021-16231",
+      "title4",
+      "art-20",
+      "Artículo 20. Concesión de las moratorias."
+    ],
+    [
+      "BOE-A-2021-16231",
+      "title4",
+      "art-21",
+      "Artículo 21. Efectos de las moratorias."
+    ],
+    [
+      "BOE-A-2021-16231",
+      "title4",
+      "art-22",
+      "Artículo 22. Consecuencias de la aplicación indebida po"
+    ],
+    [
+      "BOE-A-2021-16231",
+      "title4",
+      "art-24",
+      "Artículo 24. Otorgamiento unilateral por el acreedor de"
+    ],
+    [
+      "BOE-A-2003-10463",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-de-contratos-de-las-ad",
+      "Artículo único. Modificación de la Ley de Contratos de "
+    ],
+    [
+      "BOE-A-2024-22928",
+      "title5",
+      "art-31",
+      "Artículo 31. Objeto."
+    ],
+    [
+      "BOE-A-2024-22928",
+      "title5",
+      "art-32",
+      "Artículo 32. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2024-22928",
+      "title5",
+      "art-33",
+      "Artículo 33. Fiadores, avalistas e hipotecantes no deud"
+    ],
+    [
+      "BOE-A-2024-22928",
+      "title5",
+      "art-34",
+      "Artículo 34. Acreditación de las condiciones de pertene"
+    ],
+    [
+      "BOE-A-2024-22928",
+      "title5",
+      "art-35",
+      "Artículo 35. Solicitud de las moratorias."
+    ],
+    [
+      "BOE-A-2024-22928",
+      "title5",
+      "art-36",
+      "Artículo 36. Concesión de las moratorias."
+    ],
+    [
+      "BOE-A-2024-22928",
+      "title5",
+      "art-37",
+      "Artículo 37. Efectos de la moratoria."
+    ],
+    [
+      "BOE-A-2024-22928",
+      "title5",
+      "art-38",
+      "Artículo 38. Consecuencias de la aplicación indebida po"
+    ],
+    [
+      "BOE-A-2024-22928",
+      "title5",
+      "art-40",
+      "Artículo 40. Otorgamiento unilateral por el acreedor de"
+    ],
+    [
+      "BOE-A-2025-20206",
+      "title5",
+      "art-56",
+      "Artículo 56. Tramitación del expediente de expropiación"
+    ],
+    [
+      "BOE-A-2025-20206",
+      "title10",
+      "art-129",
+      "Artículo 129. Efectos de la autorización."
     ]
   ],
   "hipotecario": [
@@ -13911,6 +14373,30 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title2",
       "articulo-cuarenta-y-uno",
       "Artículo cuarenta y uno."
+    ],
+    [
+      "BOE-A-2003-10463",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-de-contratos-de-las-ad",
+      "Artículo único. Modificación de la Ley de Contratos de "
+    ],
+    [
+      "BOE-A-2024-22928",
+      "title6",
+      "art-44",
+      "Artículo 44. Medidas en el ámbito registral."
+    ],
+    [
+      "BOE-A-2015-13057",
+      "title3",
+      "art-89",
+      "Artículo 89. Normas sobre inversiones de las entidades "
+    ],
+    [
+      "BOE-A-2015-13057",
+      "title3",
+      "art-147",
+      "Artículo 147. Valoración de activos."
     ]
   ],
   "hipotesis": [
@@ -14171,6 +14657,162 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title3",
       "art-44",
       "Artículo 44. Previsiones relativas a la actualización d"
+    ],
+    [
+      "BOE-A-2015-13057",
+      "title2",
+      "art-11",
+      "Artículo 11. Programa de actividades."
+    ],
+    [
+      "BOE-A-2015-13057",
+      "title3",
+      "art-45",
+      "Artículo 45. Gestión de riesgos."
+    ],
+    [
+      "BOE-A-2015-13057",
+      "title3",
+      "art-46",
+      "Artículo 46. Evaluación interna de riesgos y solvencia."
+    ],
+    [
+      "BOE-A-2015-13057",
+      "title3",
+      "art-47",
+      "Artículo 47. Función actuarial."
+    ],
+    [
+      "BOE-A-2015-13057",
+      "title3",
+      "art-48",
+      "Artículo 48. Cálculo de las provisiones técnicas: princ"
+    ],
+    [
+      "BOE-A-2015-13057",
+      "title3",
+      "art-49",
+      "Artículo 49. Otros elementos que deben tenerse en cuent"
+    ],
+    [
+      "BOE-A-2015-13057",
+      "title3",
+      "art-52",
+      "Artículo 52. Calidad de los datos utilizados en el cálc"
+    ],
+    [
+      "BOE-A-2015-13057",
+      "title3",
+      "art-58",
+      "Artículo 58. Provisiones técnicas del seguro de decesos"
+    ],
+    [
+      "BOE-A-2015-13057",
+      "title3",
+      "art-64",
+      "Artículo 64. Métodos de cálculo del capital de solvenci"
+    ],
+    [
+      "BOE-A-2015-13057",
+      "title3",
+      "art-65",
+      "Artículo 65. Exigencia de capital de solvencia obligato"
+    ],
+    [
+      "BOE-A-2015-13057",
+      "title3",
+      "art-71",
+      "Artículo 71. Módulo de riesgo de suscripción del seguro"
+    ],
+    [
+      "BOE-A-2015-13057",
+      "title3",
+      "art-72",
+      "Artículo 72. Módulo de riesgo de suscripción del seguro"
+    ],
+    [
+      "BOE-A-2015-13057",
+      "title3",
+      "art-73",
+      "Artículo 73. Módulo de riesgo de suscripción del seguro"
+    ],
+    [
+      "BOE-A-2015-13057",
+      "title3",
+      "art-84",
+      "Artículo 84. Normas de calidad estadística de los model"
+    ],
+    [
+      "BOE-A-2015-13057",
+      "title3",
+      "art-85",
+      "Artículo 85. Normas de calibración de los modelos inter"
+    ],
+    [
+      "BOE-A-2015-13057",
+      "title3",
+      "art-87",
+      "Artículo 87. Normas de validación de los modelos intern"
+    ],
+    [
+      "BOE-A-2015-13057",
+      "title3",
+      "art-88",
+      "Artículo 88. Documentación de los modelos internos."
+    ],
+    [
+      "BOE-A-2015-13057",
+      "title3",
+      "art-92",
+      "Artículo 92. Contenido del informe sobre la situación f"
+    ],
+    [
+      "BOE-A-2015-13057",
+      "title3",
+      "art-118",
+      "Artículo 118. Normas generales sobre bases técnicas."
+    ],
+    [
+      "BOE-A-2015-13057",
+      "title3",
+      "art-131",
+      "Artículo 131. La provisión de seguros de vida."
+    ],
+    [
+      "BOE-A-2015-13057",
+      "title3",
+      "art-133",
+      "Artículo 133. Tablas de mortalidad, de supervivencia, d"
+    ],
+    [
+      "BOE-A-2015-13057",
+      "title3",
+      "art-136",
+      "Artículo 136. Provisión de seguros de vida cuando el to"
+    ],
+    [
+      "BOE-A-2015-13057",
+      "title5",
+      "art-180",
+      "Artículo 180. Supervisión de la solvencia de grupo"
+    ],
+    [
+      "BOE-A-2015-13057",
+      "title5",
+      "art-184",
+      "Artículo 184. Modelo interno del grupo consolidado y de"
+    ],
+    [
+      "BOE-A-2015-13057",
+      "title5",
+      "art-186",
+      "Artículo 186. Método de deducción y agregación."
+    ],
+    [
+      "BOE-A-2015-13057",
+      "title5",
+      "art-199",
+      "Artículo 199. Determinación del capital de solvencia ob"
     ]
   ],
   "hipotecados": [
@@ -14721,6 +15363,36 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title7",
       "art-113",
       "Artículo 113. Anotación y cancelación."
+    ],
+    [
+      "BOE-A-2007-19880",
+      "title6",
+      "art-79",
+      "Artículo 79. Historial militar."
+    ],
+    [
+      "BOE-A-2007-19880",
+      "title6",
+      "art-84",
+      "Artículo 84. Registro de personal."
+    ],
+    [
+      "BOE-A-2007-19880",
+      "title6",
+      "art-86",
+      "Artículo 86. Normas generales de las evaluaciones."
+    ],
+    [
+      "BOE-A-2007-19880",
+      "title6",
+      "art-87",
+      "Artículo 87. Órganos de evaluación."
+    ],
+    [
+      "BOE-A-2015-13057",
+      "title2",
+      "art-18",
+      "Artículo 18. Honorabilidad y aptitud de quienes ejerzan"
     ]
   ],
   "hipotecar": [
@@ -14735,6 +15407,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title1",
       "articulo-segundo",
       "Artículo segundo."
+    ],
+    [
+      "BOE-A-2003-10463",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-de-contratos-de-las-ad",
+      "Artículo único. Modificación de la Ley de Contratos de "
     ]
   ],
   "hipotecables": [
@@ -14755,6 +15433,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title2",
       "articulo-treinta-y-cuatro",
       "Artículo treinta y cuatro."
+    ],
+    [
+      "BOE-A-2003-10463",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-de-contratos-de-las-ad",
+      "Artículo único. Modificación de la Ley de Contratos de "
     ]
   ],
   "hipotecada": [
@@ -14805,6 +15489,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title5",
       "art-19",
       "Artículo 19. Línea TU CASA."
+    ],
+    [
+      "BOE-A-2003-10463",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-de-contratos-de-las-ad",
+      "Artículo único. Modificación de la Ley de Contratos de "
     ]
   ],
   "hiciere": [
@@ -14951,6 +15641,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title5",
       "articulo-ochenta-y-siete",
       "Artículo ochenta y siete."
+    ],
+    [
+      "BOE-A-2011-13384",
+      "title3",
+      "art-32",
+      "Artículo 32. Recargo."
     ]
   ],
   "hipotecarias": [
@@ -15697,6 +16393,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title3",
       "art-51",
       "Artículo 51. Clases de servicios sociales."
+    ],
+    [
+      "BOE-A-2011-12961",
+      "title4",
+      "art-36",
+      "Artículo 36. Inscripción de las asociaciones profesiona"
     ]
   ],
   "hitos": [
@@ -15891,6 +16593,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title3",
       "art-29",
       "Artículo 29. Extensión de los hitos administrativos est"
+    ],
+    [
+      "BOE-A-2025-20206",
+      "title8",
+      "art-88",
+      "Artículo 88. Deslinde."
     ]
   ],
   "hidroelectricos": [
@@ -16201,6 +16909,18 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title6",
       "art-25",
       "Artículo 25. Presentación de solicitudes."
+    ],
+    [
+      "BOE-A-1991-18227",
+      "title1",
+      "art-19",
+      "Artículo 19."
+    ],
+    [
+      "BOE-A-2021-15773",
+      "title1",
+      "art-6",
+      "Artículo 6. Instrucción."
     ]
   ],
   "hipocarbonicos": [
@@ -16473,6 +17193,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title2",
       "art-9",
       "Artículo 9. Requisitos de los establecimientos de fabri"
+    ],
+    [
+      "BOE-A-2025-13409",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
     ]
   ],
   "hidrologico": [
@@ -18265,6 +18991,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title7",
       "art-47",
       "Artículo 47. Zonas o compartimentos libres de enfermeda"
+    ],
+    [
+      "BOE-A-1995-18266",
+      "title5",
+      "art-145",
+      "Artículo 145. Procedimiento para la aplicación de la re"
     ]
   ],
   "hidrologia": [
@@ -19153,6 +19885,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title1",
       "articulo-decimoquinto-modificacion-de-la-ley-1-2000-de-7-de-",
       "Artículo decimoquinto. Modificación de la Ley 1/2000, d"
+    ],
+    [
+      "BOE-A-1991-18227",
+      "title1",
+      "art-19",
+      "Artículo 19."
     ]
   ],
   "hibridadas": [
@@ -19731,6 +20469,30 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2019-2859",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2019-2859",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2019-2859",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2019-2859",
+      "title2",
+      "art-8",
+      "Artículo 8. Aprobación de los Programas de Cría."
     ]
   ],
   "hibridaciones": [
@@ -20013,6 +20775,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2018-15139",
+      "title1",
+      "articulo-uno-modificacion-de-la-ley-19-1994-de-6-de-julio-de",
+      "Artículo uno. Modificación de la Ley 19/1994, de 6 de j"
     ]
   ],
   "higienica": [
@@ -20069,6 +20837,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title1",
       "art-4",
       "Artículo 4. Condiciones mínimas que deben reunir las ex"
+    ],
+    [
+      "BOE-A-2006-9740",
+      "title1",
+      "art-5",
+      "Artículo 5. Medidas de control en colmenas."
     ]
   ],
   "hidrogeno": [
@@ -20179,6 +20953,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title5",
       "art-31",
       "Artículo 31. Publicación anual de los valores de emisio"
+    ],
+    [
+      "BOE-A-1995-18266",
+      "title2",
+      "art-116",
+      "Artículo 116. Porcentajes de pérdidas admisibles en los"
     ]
   ],
   "historias": [
@@ -20521,6 +21301,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title28",
       "art-9-6",
       "Artículo 9. Régimen de caudales ecológicos."
+    ],
+    [
+      "BOE-A-2024-3791",
+      "title1",
+      "art-15",
+      "Artículo 15. Secretaría General de Política de Defensa."
     ]
   ],
   "hileras": [
@@ -20563,6 +21349,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title1",
       "art-3",
       "Artículo 3. Limitaciones y exclusiones."
+    ],
+    [
+      "BOE-A-2025-20206",
+      "title10",
+      "art-122",
+      "Artículo 122. Consideraciones generales de la autorizac"
     ]
   ],
   "hipoteticos": [
@@ -20577,6 +21369,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title2",
       "art-11",
       "Artículo 11. Planes de recuperación."
+    ],
+    [
+      "BOE-A-2015-13057",
+      "title3",
+      "art-124",
+      "Artículo 124. Deber particular de información en los se"
     ]
   ],
   "hipoteticamente": [
@@ -20883,6 +21681,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title3",
       "art-59",
       "Artículo 59."
+    ],
+    [
+      "BOE-A-1995-18266",
+      "title2",
+      "art-11",
+      "Artículo 11. Depósitos fiscales."
     ]
   ],
   "hilados": [
@@ -20943,6 +21747,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title7",
       "art-28",
       "Artículo 28. Manipulaciones permitidas."
+    ],
+    [
+      "BOE-A-1995-18266",
+      "title2",
+      "art-116",
+      "Artículo 116. Porcentajes de pérdidas admisibles en los"
     ]
   ],
   "higienizacion": [
@@ -20971,6 +21781,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title10",
       "art-106",
       "Artículo 106. Implantación por las compañías aéreas de "
+    ],
+    [
+      "BOE-A-2007-19880",
+      "title6",
+      "art-101",
+      "Artículo 101. Provisión de destinos."
     ]
   ],
   "hipodermicas": [
@@ -20987,6 +21803,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title1",
       "art-2",
       "Artículo 2. Suspensión de desahucios de personas vulner"
+    ],
+    [
+      "BOE-A-2025-20206",
+      "title8",
+      "art-95",
+      "Artículo 95. Zona de afección."
     ]
   ],
   "hidratados": [
@@ -21305,6 +22127,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title6",
       "art-81",
       "Artículo 81. Tipos de gravamen."
+    ],
+    [
+      "BOE-A-2019-2859",
+      "title2",
+      "art-8",
+      "Artículo 8. Aprobación de los Programas de Cría."
     ]
   ],
   "hidromasaje": [
@@ -22261,6 +23089,114 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title5",
       "art-33",
       "Artículo 33. Sistema de balance de masa y transformació"
+    ]
+  ],
+  "hipotecantes": [
+    [
+      "BOE-A-2021-16231",
+      "title4",
+      "art-17",
+      "Artículo 17. Fiadores, avalistas e hipotecantes no deud"
+    ],
+    [
+      "BOE-A-2024-22928",
+      "title5",
+      "art-33",
+      "Artículo 33. Fiadores, avalistas e hipotecantes no deud"
+    ]
+  ],
+  "hipc": [
+    [
+      "BOE-A-2010-10313",
+      "title1",
+      "art-8",
+      "Artículo 8. Aprobación de operaciones con cargo al Fond"
+    ],
+    [
+      "BOE-A-2010-10313",
+      "title2",
+      "art-14",
+      "Artículo 14. Coherencia del seguro con la sostenibilida"
+    ]
+  ],
+  "higienista": [
+    [
+      "BOE-A-2003-21340",
+      "title1",
+      "art-2",
+      "Artículo 2. Profesiones sanitarias tituladas."
+    ]
+  ],
+  "hidroalcoholica": [
+    [
+      "BOE-A-1995-18266",
+      "title2",
+      "art-56-bis",
+      "Artículo 56 bis. Desalcoholización parcial de productos"
+    ]
+  ],
+  "hidrocraqueo": [
+    [
+      "BOE-A-1995-18266",
+      "title2",
+      "art-116",
+      "Artículo 116. Porcentajes de pérdidas admisibles en los"
+    ]
+  ],
+  "hidrodesulfuracion": [
+    [
+      "BOE-A-1995-18266",
+      "title2",
+      "art-116",
+      "Artículo 116. Porcentajes de pérdidas admisibles en los"
+    ]
+  ],
+  "hincados": [
+    [
+      "BOE-A-2025-20206",
+      "title10",
+      "art-124",
+      "Artículo 124. Tipos de expedientes de autorización de o"
+    ]
+  ],
+  "hinca": [
+    [
+      "BOE-A-2025-20206",
+      "title10",
+      "art-124",
+      "Artículo 124. Tipos de expedientes de autorización de o"
+    ]
+  ],
+  "hidrotrineo": [
+    [
+      "BOE-A-2015-12739",
+      "title3",
+      "art-19",
+      "Artículo 19. Competencias profesionales, personales y s"
+    ],
+    [
+      "BOE-A-2015-12739",
+      "title3",
+      "art-20",
+      "Artículo 20. Entorno profesional, laboral y deportivo d"
+    ],
+    [
+      "BOE-A-2015-12739",
+      "title3",
+      "art-21",
+      "Artículo 21. Relación de cualificaciones y unidades de "
+    ],
+    [
+      "BOE-A-2015-12739",
+      "title4",
+      "art-22",
+      "Artículo 22. Estructura del ciclo inicial de grado medi"
+    ],
+    [
+      "BOE-A-2015-12739",
+      "title5",
+      "art-29",
+      "Artículo 29. Requisitos de acceso específicos a los cic"
     ]
   ]
 };

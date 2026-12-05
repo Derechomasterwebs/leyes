@@ -116,5 +116,19 @@ window.BOE_SEARCH_SHARDS["92"] = {
       "art-19",
       "Artículo 19. Condiciones para las nuevas modificaciones"
     ]
+  ],
+  "929d": [
+    [
+      "BOE-A-2024-22928",
+      "title2",
+      "art-4",
+      "Artículo 4. Régimen de ayudas a corporaciones locales."
+    ],
+    [
+      "BOE-A-2024-22928",
+      "title5",
+      "art-29",
+      "Artículo 29. Aprobación de una línea de avales para la "
+    ]
   ]
 };

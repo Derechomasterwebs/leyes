@@ -1121,6 +1121,24 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title1",
       "art-4",
       "Artículo 4. Condiciones mínimas que deben reunir las ex"
+    ],
+    [
+      "BOE-A-2025-13409",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2025-13409",
+      "title3",
+      "art-20",
+      "Artículo 20. Organización de los controles oficiales y "
+    ],
+    [
+      "BOE-A-2008-4209",
+      "title1",
+      "art-3",
+      "Artículo 3. Paneles de catadores autorizados para la re"
     ]
   ],
   "pienso": [
@@ -1341,6 +1359,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title4",
       "art-160",
       "Artículo 160. Pérdida de la condición de entidad partic"
+    ],
+    [
+      "BOE-A-2002-22649",
+      "title3",
+      "art-40",
+      "Artículo 40. Obligaciones relativas a la producción y c"
     ]
   ],
   "pierdan": [
@@ -1445,6 +1469,18 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title5",
       "art-76",
       "Artículo 76. Medidas de organización interna en materia"
+    ],
+    [
+      "BOE-A-2011-13384",
+      "title2",
+      "art-11",
+      "Artículo 11. Baja, mantenimiento facultativo y suspensi"
+    ],
+    [
+      "BOE-A-2025-20206",
+      "title2",
+      "art-16",
+      "Artículo 16. Modificación de la Red de Carreteras del E"
     ]
   ],
   "piden": [
@@ -1627,6 +1663,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title2",
       "articulo-cuarenta",
       "Artículo cuarenta."
+    ],
+    [
+      "BOE-A-2015-13057",
+      "title3",
+      "art-147",
+      "Artículo 147. Valoración de activos."
     ]
   ],
   "pignorar": [
@@ -1799,6 +1841,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title4",
       "art-107",
       "Artículo 107. Pérdida y suspensión de la condición de m"
+    ],
+    [
+      "BOE-A-2003-10463",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-de-contratos-de-las-ad",
+      "Artículo único. Modificación de la Ley de Contratos de "
     ]
   ],
   "pignoracion": [
@@ -1891,6 +1939,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title3",
       "articulo-noventa-y-nueve",
       "Artículo noventa y nueve."
+    ],
+    [
+      "BOE-A-2024-22928",
+      "title5",
+      "art-30",
+      "Artículo 30. Régimen de cobranza y garantías."
     ]
   ],
   "pignorase": [
@@ -2461,6 +2515,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title1",
       "articulo-primero-regimen-local",
       "Artículo primero. Régimen Local."
+    ],
+    [
+      "BOE-A-2002-22649",
+      "title3",
+      "art-36",
+      "Artículo 36. Confidencialidad y protección de datos."
     ]
   ],
   "pidieren": [
@@ -2539,6 +2599,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title5",
       "art-71",
       "Artículo 71. Actuación transfronteriza de las empresas "
+    ],
+    [
+      "BOE-A-1995-18266",
+      "title2",
+      "art-122",
+      "Artículo 122. Destrucción y desnaturalización de labore"
     ]
   ],
   "pia": [
@@ -2767,6 +2833,30 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title3",
       "art-18",
       "Artículo 18. Bases y coordinación de la planificación g"
+    ],
+    [
+      "BOE-A-1992-28826",
+      "title7",
+      "art-90",
+      "Artículo 90. Participación de las Comunidades Autónomas"
+    ],
+    [
+      "BOE-A-2026-16661",
+      "title2",
+      "art-5",
+      "Artículo 5. Previsión del valor del producto interior b"
+    ],
+    [
+      "BOE-A-2026-16661",
+      "title3",
+      "art-7",
+      "Artículo 7. Límite máximo de inversión anual en la red "
+    ],
+    [
+      "BOE-A-2026-16661",
+      "title4",
+      "art-13",
+      "Artículo 13. Límite máximo de inversión anual en la red"
     ]
   ],
   "piscinas": [
@@ -2871,6 +2961,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title3",
       "art-29",
       "Artículo 29. Condiciones previas a la concesión de la a"
+    ],
+    [
+      "BOE-A-2025-20206",
+      "title10",
+      "art-124",
+      "Artículo 124. Tipos de expedientes de autorización de o"
     ]
   ],
   "pivat": [
@@ -3065,6 +3161,24 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title4",
       "art-282",
       "Artículo 282."
+    ],
+    [
+      "BOE-A-1995-18266",
+      "title2",
+      "art-26",
+      "Artículo 26. Marcas fiscales."
+    ],
+    [
+      "BOE-A-1995-18266",
+      "title2",
+      "art-39",
+      "Artículo 39. Justificación de la circulación y tenencia"
+    ],
+    [
+      "BOE-A-1995-18266",
+      "title2",
+      "art-126",
+      "Artículo 126. Contabilidad reglamentaria."
     ]
   ],
   "piloto": [
@@ -3343,6 +3457,18 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title8",
       "art-23-2",
       "Artículo 23. Condiciones de la circulación."
+    ],
+    [
+      "BOE-A-1995-18266",
+      "title2",
+      "art-105",
+      "Artículo 105. Proyectos piloto relativos a biocarburant"
+    ],
+    [
+      "BOE-A-1995-18266",
+      "title2",
+      "art-111",
+      "Artículo 111. Experimentos tecnológicos."
     ]
   ],
   "pie": [
@@ -3591,6 +3717,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title8",
       "art-152",
       "Artículo 152. Normas básicas relativas a movilidad y es"
+    ],
+    [
+      "BOE-A-1992-28826",
+      "title7",
+      "art-91",
+      "Artículo 91. Liquidación definitiva de la participación"
     ]
   ],
   "pilas": [
@@ -3665,6 +3797,24 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title6",
       "art-84",
       "Artículo 84. Impuesto Especial sobre la Electricidad."
+    ],
+    [
+      "BOE-A-2005-20554",
+      "title1",
+      "art-2",
+      "Artículo 2. Funciones."
+    ],
+    [
+      "BOE-A-2025-20206",
+      "title10",
+      "art-124",
+      "Artículo 124. Tipos de expedientes de autorización de o"
+    ],
+    [
+      "BOE-A-2018-15139",
+      "title1",
+      "articulo-uno-modificacion-de-la-ley-19-1994-de-6-de-julio-de",
+      "Artículo uno. Modificación de la Ley 19/1994, de 6 de j"
     ]
   ],
   "pidan": [
@@ -3851,6 +4001,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title2",
       "art-4",
       "Artículo 4. Anticipos a cuenta."
+    ],
+    [
+      "BOE-A-2003-10463",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-de-contratos-de-las-ad",
+      "Artículo único. Modificación de la Ley de Contratos de "
     ]
   ],
   "pignorados": [
@@ -4391,6 +4547,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title2",
       "art-10",
       "Artículo 10. Contenido de las etiquetas y de los docume"
+    ],
+    [
+      "BOE-A-2025-20206",
+      "title8",
+      "art-106",
+      "Artículo 106. Rótulos o carteles de actividades mercant"
     ]
   ],
   "pictograma": [
@@ -4527,6 +4689,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title4",
       "art-38",
       "Artículo 38. Circulación en autopistas, autovías y otra"
+    ],
+    [
+      "BOE-A-2019-2859",
+      "title2",
+      "art-23",
+      "Artículo 23. Requisitos."
     ]
   ],
   "pignorado": [
@@ -4973,6 +5141,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title7",
       "art-28",
       "Artículo 28. Manipulaciones permitidas."
+    ],
+    [
+      "BOE-A-1995-18266",
+      "title2",
+      "art-127",
+      "Artículo 127. Porcentajes de pérdidas admisibles."
     ]
   ],
   "piel": [
@@ -5193,6 +5367,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2015-12739",
+      "title3",
+      "art-21",
+      "Artículo 21. Relación de cualificaciones y unidades de "
     ]
   ],
   "piara": [
@@ -5771,6 +5951,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title3",
       "art-12",
       "Artículo 12. Normas relativas a ciclomotores y motocicl"
+    ],
+    [
+      "BOE-A-2003-21340",
+      "title2",
+      "art-7",
+      "Artículo 7. Diplomados sanitarios."
     ]
   ],
   "piezometrica": [
@@ -6017,6 +6203,474 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title1",
       "art-3",
       "Artículo 3. Ámbito de aplicación."
+    ]
+  ],
+  "pignorantes": [
+    [
+      "BOE-A-2021-16231",
+      "title4",
+      "art-20",
+      "Artículo 20. Concesión de las moratorias."
+    ],
+    [
+      "BOE-A-2024-22928",
+      "title5",
+      "art-36",
+      "Artículo 36. Concesión de las moratorias."
+    ]
+  ],
+  "piquetas": [
+    [
+      "BOE-A-1995-18266",
+      "title2",
+      "art-89",
+      "Artículo 89. Deber de colaboración."
+    ]
+  ],
+  "pirolisis": [
+    [
+      "BOE-A-1995-18266",
+      "title2",
+      "art-116",
+      "Artículo 116. Porcentajes de pérdidas admisibles en los"
+    ]
+  ],
+  "pivotantes": [
+    [
+      "BOE-A-2025-20206",
+      "title10",
+      "art-124",
+      "Artículo 124. Tipos de expedientes de autorización de o"
+    ]
+  ],
+  "piraguismo": [
+    [
+      "BOE-A-2015-12739",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2015-12739",
+      "title2",
+      "art-2",
+      "Artículo 2. Identificación de los títulos de Técnico De"
+    ],
+    [
+      "BOE-A-2015-12739",
+      "title2",
+      "art-3",
+      "Artículo 3. Organización de las enseñanzas conducentes "
+    ],
+    [
+      "BOE-A-2015-12739",
+      "title2",
+      "art-4",
+      "Artículo 4. Organización de las enseñanzas conducentes "
+    ],
+    [
+      "BOE-A-2015-12739",
+      "title2",
+      "art-5",
+      "Artículo 5. Organización de las enseñanzas conducentes "
+    ],
+    [
+      "BOE-A-2015-12739",
+      "title2",
+      "art-6",
+      "Artículo 6. Especializaciones de los títulos de Técnico"
+    ],
+    [
+      "BOE-A-2015-12739",
+      "title3",
+      "art-7",
+      "Artículo 7. Perfil profesional de los ciclos inicial de"
+    ],
+    [
+      "BOE-A-2015-12739",
+      "title3",
+      "art-8",
+      "Artículo 8. Competencia general del ciclo inicial de gr"
+    ],
+    [
+      "BOE-A-2015-12739",
+      "title3",
+      "art-9",
+      "Artículo 9. Competencias profesionales, personales y so"
+    ],
+    [
+      "BOE-A-2015-12739",
+      "title3",
+      "art-10",
+      "Artículo 10. Relación de cualificaciones y unidades de "
+    ],
+    [
+      "BOE-A-2015-12739",
+      "title3",
+      "art-11",
+      "Artículo 11. Entorno profesional, laboral y deportivo d"
+    ],
+    [
+      "BOE-A-2015-12739",
+      "title3",
+      "art-13",
+      "Artículo 13. Competencias profesionales, personales y s"
+    ],
+    [
+      "BOE-A-2015-12739",
+      "title3",
+      "art-14",
+      "Artículo 14. Entorno profesional, laboral y deportivo d"
+    ],
+    [
+      "BOE-A-2015-12739",
+      "title3",
+      "art-15",
+      "Artículo 15. Competencia general del ciclo final de gra"
+    ],
+    [
+      "BOE-A-2015-12739",
+      "title3",
+      "art-16",
+      "Artículo 16. Competencias profesionales, personales y s"
+    ],
+    [
+      "BOE-A-2015-12739",
+      "title3",
+      "art-17",
+      "Artículo 17. Entorno profesional, laboral y deportivo d"
+    ],
+    [
+      "BOE-A-2015-12739",
+      "title3",
+      "art-18",
+      "Artículo 18. Competencia general del ciclo final de gra"
+    ],
+    [
+      "BOE-A-2015-12739",
+      "title3",
+      "art-19",
+      "Artículo 19. Competencias profesionales, personales y s"
+    ],
+    [
+      "BOE-A-2015-12739",
+      "title3",
+      "art-20",
+      "Artículo 20. Entorno profesional, laboral y deportivo d"
+    ],
+    [
+      "BOE-A-2015-12739",
+      "title3",
+      "art-21",
+      "Artículo 21. Relación de cualificaciones y unidades de "
+    ],
+    [
+      "BOE-A-2015-12739",
+      "title4",
+      "art-22",
+      "Artículo 22. Estructura del ciclo inicial de grado medi"
+    ],
+    [
+      "BOE-A-2015-12739",
+      "title4",
+      "art-23",
+      "Artículo 23. Ratio profesor/alumno."
+    ],
+    [
+      "BOE-A-2015-12739",
+      "title4",
+      "art-24",
+      "Artículo 24. Módulo de formación práctica."
+    ],
+    [
+      "BOE-A-2015-12739",
+      "title4",
+      "art-26",
+      "Artículo 26. Espacios y equipamientos deportivos."
+    ],
+    [
+      "BOE-A-2015-12739",
+      "title5",
+      "art-27",
+      "Artículo 27. Requisitos generales de acceso a los ciclo"
+    ],
+    [
+      "BOE-A-2015-12739",
+      "title5",
+      "art-28",
+      "Artículo 28. Requisitos de acceso al ciclo inicial de g"
+    ],
+    [
+      "BOE-A-2015-12739",
+      "title5",
+      "art-29",
+      "Artículo 29. Requisitos de acceso específicos a los cic"
+    ],
+    [
+      "BOE-A-2015-12739",
+      "title5",
+      "art-30",
+      "Artículo 30. Efectos y vigencia de las pruebas de carác"
+    ],
+    [
+      "BOE-A-2015-12739",
+      "title5",
+      "art-31",
+      "Artículo 31. Exención de la superación de la prueba de "
+    ],
+    [
+      "BOE-A-2015-12739",
+      "title5",
+      "art-33",
+      "Artículo 33. Composición y perfil del tribunal de la pr"
+    ],
+    [
+      "BOE-A-2015-12739",
+      "title6",
+      "art-35",
+      "Artículo 35. Requisitos de titulación del profesorado e"
+    ],
+    [
+      "BOE-A-2015-12739",
+      "title7",
+      "art-37",
+      "Artículo 37. Acceso a otros estudios."
+    ],
+    [
+      "BOE-A-2015-12739",
+      "title7",
+      "art-38",
+      "Artículo 38. Convalidación de estas enseñanzas."
+    ]
+  ],
+  "piraguista": [
+    [
+      "BOE-A-2015-12739",
+      "title3",
+      "art-11",
+      "Artículo 11. Entorno profesional, laboral y deportivo d"
+    ]
+  ],
+  "piragua": [
+    [
+      "BOE-A-2015-12739",
+      "title3",
+      "art-19",
+      "Artículo 19. Competencias profesionales, personales y s"
+    ],
+    [
+      "BOE-A-2015-12739",
+      "title5",
+      "art-29",
+      "Artículo 29. Requisitos de acceso específicos a los cic"
+    ]
+  ],
+  "pipi103": [
+    [
+      "BOE-A-2015-12739",
+      "title4",
+      "art-22",
+      "Artículo 22. Estructura del ciclo inicial de grado medi"
+    ]
+  ],
+  "piat209": [
+    [
+      "BOE-A-2015-12739",
+      "title4",
+      "art-22",
+      "Artículo 22. Estructura del ciclo inicial de grado medi"
+    ]
+  ],
+  "pipr217": [
+    [
+      "BOE-A-2015-12739",
+      "title4",
+      "art-22",
+      "Artículo 22. Estructura del ciclo inicial de grado medi"
+    ]
+  ],
+  "piat212": [
+    [
+      "BOE-A-2015-12739",
+      "title4",
+      "art-22",
+      "Artículo 22. Estructura del ciclo inicial de grado medi"
+    ]
+  ],
+  "piab206": [
+    [
+      "BOE-A-2015-12739",
+      "title4",
+      "art-22",
+      "Artículo 22. Estructura del ciclo inicial de grado medi"
+    ]
+  ],
+  "pipi107": [
+    [
+      "BOE-A-2015-12739",
+      "title4",
+      "art-22",
+      "Artículo 22. Estructura del ciclo inicial de grado medi"
+    ]
+  ],
+  "piab207": [
+    [
+      "BOE-A-2015-12739",
+      "title4",
+      "art-22",
+      "Artículo 22. Estructura del ciclo inicial de grado medi"
+    ]
+  ],
+  "piab208": [
+    [
+      "BOE-A-2015-12739",
+      "title4",
+      "art-22",
+      "Artículo 22. Estructura del ciclo inicial de grado medi"
+    ]
+  ],
+  "piat211": [
+    [
+      "BOE-A-2015-12739",
+      "title4",
+      "art-22",
+      "Artículo 22. Estructura del ciclo inicial de grado medi"
+    ]
+  ],
+  "pipi102": [
+    [
+      "BOE-A-2015-12739",
+      "title4",
+      "art-22",
+      "Artículo 22. Estructura del ciclo inicial de grado medi"
+    ]
+  ],
+  "pipi204": [
+    [
+      "BOE-A-2015-12739",
+      "title4",
+      "art-22",
+      "Artículo 22. Estructura del ciclo inicial de grado medi"
+    ]
+  ],
+  "pipi106": [
+    [
+      "BOE-A-2015-12739",
+      "title4",
+      "art-22",
+      "Artículo 22. Estructura del ciclo inicial de grado medi"
+    ]
+  ],
+  "pipr214": [
+    [
+      "BOE-A-2015-12739",
+      "title4",
+      "art-22",
+      "Artículo 22. Estructura del ciclo inicial de grado medi"
+    ]
+  ],
+  "pipr218": [
+    [
+      "BOE-A-2015-12739",
+      "title4",
+      "art-22",
+      "Artículo 22. Estructura del ciclo inicial de grado medi"
+    ]
+  ],
+  "pipr215": [
+    [
+      "BOE-A-2015-12739",
+      "title4",
+      "art-22",
+      "Artículo 22. Estructura del ciclo inicial de grado medi"
+    ]
+  ],
+  "pipi105": [
+    [
+      "BOE-A-2015-12739",
+      "title4",
+      "art-22",
+      "Artículo 22. Estructura del ciclo inicial de grado medi"
+    ]
+  ],
+  "piat210": [
+    [
+      "BOE-A-2015-12739",
+      "title4",
+      "art-22",
+      "Artículo 22. Estructura del ciclo inicial de grado medi"
+    ]
+  ],
+  "piab205": [
+    [
+      "BOE-A-2015-12739",
+      "title4",
+      "art-22",
+      "Artículo 22. Estructura del ciclo inicial de grado medi"
+    ]
+  ],
+  "pipi203": [
+    [
+      "BOE-A-2015-12739",
+      "title4",
+      "art-22",
+      "Artículo 22. Estructura del ciclo inicial de grado medi"
+    ]
+  ],
+  "pipr216": [
+    [
+      "BOE-A-2015-12739",
+      "title4",
+      "art-22",
+      "Artículo 22. Estructura del ciclo inicial de grado medi"
+    ]
+  ],
+  "pipi202": [
+    [
+      "BOE-A-2015-12739",
+      "title4",
+      "art-22",
+      "Artículo 22. Estructura del ciclo inicial de grado medi"
+    ]
+  ],
+  "pipi104": [
+    [
+      "BOE-A-2015-12739",
+      "title4",
+      "art-22",
+      "Artículo 22. Estructura del ciclo inicial de grado medi"
+    ]
+  ],
+  "piab201": [
+    [
+      "BOE-A-2015-12739",
+      "title5",
+      "art-29",
+      "Artículo 29. Requisitos de acceso específicos a los cic"
+    ]
+  ],
+  "pipr213": [
+    [
+      "BOE-A-2015-12739",
+      "title5",
+      "art-29",
+      "Artículo 29. Requisitos de acceso específicos a los cic"
+    ]
+  ],
+  "pipi101": [
+    [
+      "BOE-A-2015-12739",
+      "title5",
+      "art-29",
+      "Artículo 29. Requisitos de acceso específicos a los cic"
+    ]
+  ],
+  "pivotar": [
+    [
+      "BOE-A-2023-25758",
+      "title10",
+      "art-105",
+      "Artículo 105. Objeto, ámbito y principios de actuación."
     ]
   ]
 };

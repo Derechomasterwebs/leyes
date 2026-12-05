@@ -145,6 +145,18 @@ window.BOE_SEARCH_SHARDS["ch"] = {
       "title3",
       "art-24",
       "Artículo 24."
+    ],
+    [
+      "BOE-A-1995-18266",
+      "title2",
+      "art-106",
+      "Artículo 106. Aplicación del tipo reducido del epígrafe"
+    ],
+    [
+      "BOE-A-1995-18266",
+      "title2",
+      "art-107",
+      "Artículo 107. Medios de pago específicos."
     ]
   ],
   "cheques": [
@@ -285,6 +297,18 @@ window.BOE_SEARCH_SHARDS["ch"] = {
       "title1",
       "art-6",
       "Artículo 6. Disposición de fondos."
+    ],
+    [
+      "BOE-A-1995-18266",
+      "title2",
+      "art-106",
+      "Artículo 106. Aplicación del tipo reducido del epígrafe"
+    ],
+    [
+      "BOE-A-1995-18266",
+      "title2",
+      "art-107",
+      "Artículo 107. Medios de pago específicos."
     ]
   ],
   "chipre": [
@@ -433,6 +457,12 @@ window.BOE_SEARCH_SHARDS["ch"] = {
       "title2",
       "art-5",
       "Artículo 5. Restricciones al otorgamiento de apoyo fina"
+    ],
+    [
+      "BOE-A-2010-8698",
+      "title2",
+      "art-7",
+      "Artículo 7. Escala de tropa."
     ]
   ],
   "chocolaterias": [
@@ -1533,6 +1563,14 @@ window.BOE_SEARCH_SHARDS["ch"] = {
       "title5",
       "art-118",
       "Artículo 118. Cascos y otros elementos de protección."
+    ]
+  ],
+  "charters": [
+    [
+      "BOE-A-2018-15139",
+      "title1",
+      "articulo-uno-modificacion-de-la-ley-19-1994-de-6-de-julio-de",
+      "Artículo uno. Modificación de la Ley 19/1994, de 6 de j"
     ]
   ]
 };

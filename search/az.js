@@ -329,6 +329,12 @@ window.BOE_SEARCH_SHARDS["az"] = {
       "title2",
       "art-23",
       "Artículo 23. Comunicaciones comerciales en servicios de"
+    ],
+    [
+      "BOE-A-2025-20206",
+      "title7",
+      "art-76",
+      "Artículo 76. Localización y servicios."
     ]
   ],
   "azucares": [
@@ -451,6 +457,24 @@ window.BOE_SEARCH_SHARDS["az"] = {
       "title1",
       "art-42",
       "Artículo 42. Derogación de la Reglamentación Técnico-Sa"
+    ],
+    [
+      "BOE-A-1995-18266",
+      "title2",
+      "art-84",
+      "Artículo 84. Prevenciones generales en la fabricación d"
+    ],
+    [
+      "BOE-A-1995-18266",
+      "title2",
+      "art-89",
+      "Artículo 89. Deber de colaboración."
+    ],
+    [
+      "BOE-A-1995-18266",
+      "title2",
+      "art-90",
+      "Artículo 90. Porcentajes de pérdidas."
     ]
   ],
   "azul": [
@@ -893,6 +917,12 @@ window.BOE_SEARCH_SHARDS["az"] = {
       "title2",
       "art-2",
       "Artículo 2. Medidas de apoyo a través del seguro agrari"
+    ],
+    [
+      "BOE-A-1995-18266",
+      "title2",
+      "art-85",
+      "Artículo 85. Contabilidad de las fábricas de alcohol."
     ]
   ],
   "azarbe": [
@@ -959,6 +989,26 @@ window.BOE_SEARCH_SHARDS["az"] = {
       "title5",
       "art-24",
       "Artículo 24. Toma de muestras."
+    ]
+  ],
+  "azucaradas": [
+    [
+      "BOE-A-1995-18266",
+      "title2",
+      "art-84",
+      "Artículo 84. Prevenciones generales en la fabricación d"
+    ],
+    [
+      "BOE-A-1995-18266",
+      "title2",
+      "art-85",
+      "Artículo 85. Contabilidad de las fábricas de alcohol."
+    ],
+    [
+      "BOE-A-1995-18266",
+      "title2",
+      "art-90",
+      "Artículo 90. Porcentajes de pérdidas."
     ]
   ]
 };

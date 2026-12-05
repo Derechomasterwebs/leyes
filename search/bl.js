@@ -1415,6 +1415,12 @@ window.BOE_SEARCH_SHARDS["bl"] = {
       "title5",
       "art-46",
       "Artículo 46. Condiciones para circular con estos permis"
+    ],
+    [
+      "BOE-A-2015-12739",
+      "title2",
+      "art-2",
+      "Artículo 2. Identificación de los títulos de Técnico De"
     ]
   ],
   "bloqueada": [
@@ -1727,6 +1733,12 @@ window.BOE_SEARCH_SHARDS["bl"] = {
       "title4",
       "art-42",
       "Artículo 42. Bloqueo de pasos a nivel."
+    ],
+    [
+      "BOE-A-2023-25766",
+      "title3",
+      "art-24",
+      "Artículo 24. Ejecución subsidiaria de la resolución."
     ]
   ],
   "bloque": [
@@ -2281,6 +2293,108 @@ window.BOE_SEARCH_SHARDS["bl"] = {
       "title5",
       "art-76",
       "Artículo 76. Medidas de organización interna en materia"
+    ],
+    [
+      "BOE-A-2012-7706",
+      "title4",
+      "art-13",
+      "Artículo 13. Estructura de los ciclos inicial y final d"
+    ],
+    [
+      "BOE-A-2012-7706",
+      "title4",
+      "art-14",
+      "Artículo 14. Ratio profesor/alumno."
+    ],
+    [
+      "BOE-A-2012-7706",
+      "title6",
+      "art-26",
+      "Artículo 26. Requisitos de titulación del profesorado e"
+    ],
+    [
+      "BOE-A-2012-7706",
+      "title6",
+      "art-27",
+      "Artículo 27. Requisitos de titulación del profesorado e"
+    ],
+    [
+      "BOE-A-2012-7706",
+      "title7",
+      "art-29",
+      "Artículo 29. Convalidación de estas enseñanzas."
+    ],
+    [
+      "BOE-A-2020-344",
+      "title4",
+      "art-25",
+      "Artículo 25. Estructura de los ciclos inicial de grado "
+    ],
+    [
+      "BOE-A-2020-344",
+      "title4",
+      "art-26",
+      "Artículo 26. Ratio profesor/alumno."
+    ],
+    [
+      "BOE-A-2020-344",
+      "title6",
+      "art-38",
+      "Artículo 38. Requisitos de titulación del profesorado e"
+    ],
+    [
+      "BOE-A-2020-344",
+      "title6",
+      "art-39",
+      "Artículo 39. Los requisitos de titulación del profesora"
+    ],
+    [
+      "BOE-A-2020-344",
+      "title7",
+      "art-41",
+      "Artículo 41. Convalidación de estas enseñanzas."
+    ],
+    [
+      "BOE-A-2015-13057",
+      "title3",
+      "art-110",
+      "Artículo 110. Procedimiento de autorización de la fusió"
+    ],
+    [
+      "BOE-A-2015-13057",
+      "title3",
+      "art-113",
+      "Artículo 113. Escisión de entidades aseguradoras."
+    ],
+    [
+      "BOE-A-2015-12739",
+      "title4",
+      "art-22",
+      "Artículo 22. Estructura del ciclo inicial de grado medi"
+    ],
+    [
+      "BOE-A-2015-12739",
+      "title4",
+      "art-23",
+      "Artículo 23. Ratio profesor/alumno."
+    ],
+    [
+      "BOE-A-2015-12739",
+      "title6",
+      "art-35",
+      "Artículo 35. Requisitos de titulación del profesorado e"
+    ],
+    [
+      "BOE-A-2015-12739",
+      "title6",
+      "art-36",
+      "Artículo 36. Los requisitos de titulación del profesora"
+    ],
+    [
+      "BOE-A-2015-12739",
+      "title7",
+      "art-38",
+      "Artículo 38. Convalidación de estas enseñanzas."
     ]
   ],
   "bloquear": [
@@ -2325,6 +2439,12 @@ window.BOE_SEARCH_SHARDS["bl"] = {
       "title3",
       "art-11",
       "Artículo 11. Generalidades. Condiciones técnicas."
+    ],
+    [
+      "BOE-A-2023-25766",
+      "title3",
+      "art-10",
+      "Artículo 10. Colaboración."
     ]
   ],
   "blending": [
@@ -2585,6 +2705,14 @@ window.BOE_SEARCH_SHARDS["bl"] = {
       "title2",
       "art-23",
       "Artículo 23. Comunicaciones comerciales en servicios de"
+    ]
+  ],
+  "blanqueamiento": [
+    [
+      "BOE-A-2025-20206",
+      "title10",
+      "art-124",
+      "Artículo 124. Tipos de expedientes de autorización de o"
     ]
   ]
 };

@@ -715,6 +715,30 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title4",
       "art-40",
       "Artículo 40. Sacrificio."
+    ],
+    [
+      "BOE-A-2002-22649",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2002-22649",
+      "title2",
+      "art-14",
+      "Artículo 14. Actuaciones inmediatas y declaración de ex"
+    ],
+    [
+      "BOE-A-2002-22649",
+      "title2",
+      "art-15",
+      "Artículo 15. Calificación de utilidad pública de la luc"
+    ],
+    [
+      "BOE-A-2006-9740",
+      "title2",
+      "art-8",
+      "Artículo 8. Programas de erradicación."
     ]
   ],
   "errores": [
@@ -1449,6 +1473,36 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title7",
       "art-77",
       "Artículo 77. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2024-22928",
+      "title3",
+      "art-8",
+      "Artículo 8. Suspensión de los plazos para los obligados"
+    ],
+    [
+      "BOE-A-2007-19880",
+      "title7",
+      "art-137",
+      "Artículo 137. Comunicación a los reservistas obligatori"
+    ],
+    [
+      "BOE-A-2025-20206",
+      "title4",
+      "art-44",
+      "Artículo 44. Información pública sobre expropiación for"
+    ],
+    [
+      "BOE-A-2015-13057",
+      "title3",
+      "art-96",
+      "Artículo 96. Libros y registros contables de las entida"
+    ],
+    [
+      "BOE-A-2021-15773",
+      "title1",
+      "art-6",
+      "Artículo 6. Instrucción."
     ]
   ],
   "error": [
@@ -2237,6 +2291,36 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title2",
       "articulo-veintiocho",
       "Artículo veintiocho."
+    ],
+    [
+      "BOE-A-2025-13409",
+      "title2",
+      "art-13",
+      "Artículo 13. Derecho del operador a un segundo dictamen"
+    ],
+    [
+      "BOE-A-2025-13409",
+      "title3",
+      "art-29",
+      "Artículo 29. Derecho del operador a un segundo dictamen"
+    ],
+    [
+      "BOE-A-2011-13384",
+      "title3",
+      "art-32",
+      "Artículo 32. Recargo."
+    ],
+    [
+      "BOE-A-2011-13384",
+      "title4",
+      "art-55",
+      "Artículo 55. Prescripción de la obligación de reintegro"
+    ],
+    [
+      "BOE-A-2011-13384",
+      "title5",
+      "art-96",
+      "Artículo 96. Declaración y revisión de la gran invalide"
     ]
   ],
   "erosion": [
@@ -2353,6 +2437,12 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title3",
       "art-16",
       "Artículo 16. Contenido del derecho de propiedad del sue"
+    ],
+    [
+      "BOE-A-2018-15139",
+      "title1",
+      "articulo-uno-modificacion-de-la-ley-19-1994-de-6-de-julio-de",
+      "Artículo uno. Modificación de la Ley 19/1994, de 6 de j"
     ]
   ],
   "erradicar": [
@@ -2641,6 +2731,42 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title6",
       "art-91",
       "Artículo 91. Modificación del Real Decreto-ley 20/2021,"
+    ],
+    [
+      "BOE-A-2021-16231",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2021-16231",
+      "title4",
+      "art-15",
+      "Artículo 15. Objeto."
+    ],
+    [
+      "BOE-A-2021-16231",
+      "title4",
+      "art-16",
+      "Artículo 16. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2021-16231",
+      "title4",
+      "art-18",
+      "Artículo 18. Acreditación de las condiciones de pertene"
+    ],
+    [
+      "BOE-A-2021-16231",
+      "title5",
+      "art-29",
+      "Artículo 29. Medidas en materia catastral."
+    ],
+    [
+      "BOE-A-2021-16231",
+      "title9",
+      "art-52",
+      "Artículo 52. Medidas de actuación y fomento en el ámbit"
     ]
   ],
   "erario": [
@@ -2705,6 +2831,12 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title4",
       "art-78",
       "Artículo 78. Requisitos de funcionamiento."
+    ],
+    [
+      "BOE-A-2011-13384",
+      "title3",
+      "art-38",
+      "Artículo 38. Devolución de cuotas."
     ]
   ],
   "erronea": [
@@ -2761,6 +2893,12 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title2",
       "art-19",
       "Artículo 19. Revocación del derecho."
+    ],
+    [
+      "BOE-A-2002-22649",
+      "title4",
+      "art-57",
+      "Artículo 57. Responsabilidad por infracciones."
     ]
   ],
   "eruptivos": [
@@ -2873,6 +3011,12 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title7",
       "art-82",
       "Artículo 82. Responsables."
+    ],
+    [
+      "BOE-A-2019-2859",
+      "title2",
+      "art-7",
+      "Artículo 7. Reconocimiento de las asociaciones."
     ]
   ],
   "erasmus": [
@@ -3109,6 +3253,120 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title6",
       "art-82",
       "Artículo 82. Prórroga de los expedientes de regulación "
+    ],
+    [
+      "BOE-A-2021-16231",
+      "title2",
+      "art-6",
+      "Artículo 6. Ayudas a corporaciones locales por gastos o"
+    ],
+    [
+      "BOE-A-2021-16231",
+      "title3",
+      "art-9",
+      "Artículo 9. Plan Extraordinario de Empleo y Formación p"
+    ],
+    [
+      "BOE-A-2021-16231",
+      "title3",
+      "art-10",
+      "Artículo 10. Aplazamiento y moratoria en el ingreso de "
+    ],
+    [
+      "BOE-A-2021-16231",
+      "title3",
+      "art-11",
+      "Artículo 11. Disponibilidad excepcional de derechos con"
+    ],
+    [
+      "BOE-A-2021-16231",
+      "title4",
+      "art-12",
+      "Artículo 12. Ejercicio del derecho de desistimiento u o"
+    ],
+    [
+      "BOE-A-2021-16231",
+      "title4",
+      "art-13",
+      "Artículo 13. Obligaciones derivadas de contratos afecta"
+    ],
+    [
+      "BOE-A-2021-16231",
+      "title4",
+      "art-14",
+      "Artículo 14. Forma y plazos para el ejercicio de derech"
+    ],
+    [
+      "BOE-A-2021-16231",
+      "title4",
+      "art-16",
+      "Artículo 16. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2021-16231",
+      "title5",
+      "art-25",
+      "Artículo 25. Beneficios fiscales."
+    ],
+    [
+      "BOE-A-2021-16231",
+      "title6",
+      "art-32",
+      "Artículo 32. Flexibilización de los contratos de sumini"
+    ],
+    [
+      "BOE-A-2021-16231",
+      "title6",
+      "art-33",
+      "Artículo 33. Aplazamiento de facturas correspondientes "
+    ],
+    [
+      "BOE-A-2021-16231",
+      "title6",
+      "art-34",
+      "Artículo 34. Resolución y suspensión temporal de los co"
+    ],
+    [
+      "BOE-A-2021-16231",
+      "title6",
+      "art-36",
+      "Artículo 36. Medidas de apoyo y cooperación para el res"
+    ],
+    [
+      "BOE-A-2021-16231",
+      "title6",
+      "art-37",
+      "Artículo 37. Medidas de apoyo y cooperación para el res"
+    ],
+    [
+      "BOE-A-2021-16231",
+      "title7",
+      "art-39",
+      "Artículo 39. Ayudas directas para la compensación de lo"
+    ],
+    [
+      "BOE-A-2021-16231",
+      "title8",
+      "art-45",
+      "Artículo 45. Ayudas destinadas a la recuperación en el "
+    ],
+    [
+      "BOE-A-2021-16231",
+      "title8",
+      "art-46",
+      "Artículo 46. Ayudas a la Comunidad Autónoma de Canarias"
+    ],
+    [
+      "BOE-A-2021-16231",
+      "title9",
+      "art-49",
+      "Artículo 49. Medidas organizativas en materia notarial "
+    ],
+    [
+      "BOE-A-2021-16231",
+      "title9",
+      "art-50",
+      "Artículo 50. Subvención para financiar prestaciones bás"
     ]
   ],
   "erigidos": [
@@ -3163,6 +3421,12 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title3",
       "art-19",
       "Artículo 19. Vigencia del programa."
+    ],
+    [
+      "BOE-A-2002-22649",
+      "title2",
+      "art-15",
+      "Artículo 15. Calificación de utilidad pública de la luc"
     ]
   ],
   "erradicado": [
@@ -3321,6 +3585,22 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title2",
       "art-4",
       "Artículo 4. Principios."
+    ]
+  ],
+  "erradicarlas": [
+    [
+      "BOE-A-2025-13409",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ]
+  ],
+  "erte": [
+    [
+      "BOE-A-2021-16231",
+      "title3",
+      "art-11",
+      "Artículo 11. Disponibilidad excepcional de derechos con"
     ]
   ]
 };

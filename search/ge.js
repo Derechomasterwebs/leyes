@@ -2465,6 +2465,48 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-4",
       "Artículo 4. Condiciones mínimas que deben reunir las ex"
+    ],
+    [
+      "BOE-A-2025-13409",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2025-13409",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2025-13409",
+      "title4",
+      "art-39",
+      "Artículo 39. Régimen sancionador."
+    ],
+    [
+      "BOE-A-2020-344",
+      "title3",
+      "art-14",
+      "Artículo 14. Competencias profesionales, personales y s"
+    ],
+    [
+      "BOE-A-2025-20206",
+      "title4",
+      "art-30",
+      "Artículo 30. Estudios informativos."
+    ],
+    [
+      "BOE-A-2025-20206",
+      "title8",
+      "art-95",
+      "Artículo 95. Zona de afección."
+    ],
+    [
+      "BOE-A-2015-13057",
+      "title3",
+      "art-69",
+      "Artículo 69. Configuración del capital de solvencia obl"
     ]
   ],
   "gestionadas": [
@@ -3049,6 +3091,36 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title7",
       "art-41",
       "Artículo 41. Sistema de garantías de origen para gases "
+    ],
+    [
+      "BOE-A-1992-24853",
+      "title1",
+      "art-11",
+      "Artículo 11."
+    ],
+    [
+      "BOE-A-2015-13057",
+      "title2",
+      "art-17",
+      "Artículo 17. Cómputo de las participaciones significati"
+    ],
+    [
+      "BOE-A-2015-13057",
+      "title3",
+      "art-55",
+      "Artículo 55. Ajuste por casamiento de flujos de la estr"
+    ],
+    [
+      "BOE-A-2023-25758",
+      "title1",
+      "art-4",
+      "Artículo 4. Servicios electrónicos de la Administración"
+    ],
+    [
+      "BOE-A-2023-25758",
+      "title2",
+      "art-6",
+      "Artículo 6. Derechos y deberes de los y las profesional"
     ]
   ],
   "gestionados": [
@@ -5101,6 +5173,36 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title6",
       "art-142",
       "Artículo 142. Señalización circunstancial, elementos de"
+    ],
+    [
+      "BOE-A-2007-19880",
+      "title4",
+      "art-22",
+      "Artículo 22. Empleos con carácter eventual."
+    ],
+    [
+      "BOE-A-2025-20206",
+      "title8",
+      "art-91",
+      "Artículo 91. Zona de dominio público."
+    ],
+    [
+      "BOE-A-2025-20206",
+      "title10",
+      "art-124",
+      "Artículo 124. Tipos de expedientes de autorización de o"
+    ],
+    [
+      "BOE-A-2015-3444",
+      "title2",
+      "art-5",
+      "Artículo 5. Protección social."
+    ],
+    [
+      "BOE-A-2018-15139",
+      "title1",
+      "articulo-uno-modificacion-de-la-ley-19-1994-de-6-de-julio-de",
+      "Artículo uno. Modificación de la Ley 19/1994, de 6 de j"
     ]
   ],
   "gestores": [
@@ -7615,6 +7717,30 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-4",
       "Artículo 4. Condiciones mínimas que deben reunir las ex"
+    ],
+    [
+      "BOE-A-2025-20206",
+      "title4",
+      "art-40",
+      "Artículo 40. Información oficial de los estudios inform"
+    ],
+    [
+      "BOE-A-2025-20206",
+      "title8",
+      "art-93",
+      "Artículo 93. Uso de la zona de servidumbre por el Minis"
+    ],
+    [
+      "BOE-A-2015-13057",
+      "title2",
+      "art-35",
+      "Artículo 35. Requisitos y procedimiento de autorización"
+    ],
+    [
+      "BOE-A-2023-25758",
+      "title3",
+      "art-29",
+      "Artículo 29. Identificación de los ciudadanos y ciudada"
     ]
   ],
   "gestionara": [
@@ -7887,6 +8013,36 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title4",
       "art-15",
       "Artículo 15. Registro electrónico de transacciones y op"
+    ],
+    [
+      "BOE-A-2003-10463",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-de-contratos-de-las-ad",
+      "Artículo único. Modificación de la Ley de Contratos de "
+    ],
+    [
+      "BOE-A-2003-21340",
+      "title3",
+      "art-32",
+      "Artículo 32. Registros."
+    ],
+    [
+      "BOE-A-2007-19880",
+      "title6",
+      "art-118",
+      "Artículo 118. Finalización y resolución de compromisos "
+    ],
+    [
+      "BOE-A-2018-15139",
+      "title1",
+      "articulo-uno-modificacion-de-la-ley-19-1994-de-6-de-julio-de",
+      "Artículo uno. Modificación de la Ley 19/1994, de 6 de j"
+    ],
+    [
+      "BOE-A-2026-16172",
+      "title2",
+      "art-3",
+      "Artículo 3. Autonomía e independencia."
     ]
   ],
   "genere": [
@@ -8345,6 +8501,36 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title5",
       "art-28",
       "Artículo 28. Características de sostenibilidad y de red"
+    ],
+    [
+      "BOE-A-2011-13384",
+      "title2",
+      "art-16",
+      "Artículo 16. Reconocimiento y mantenimiento del derecho"
+    ],
+    [
+      "BOE-A-2025-20206",
+      "title10",
+      "art-130",
+      "Artículo 130. Modificación, suspensión o revocación de "
+    ],
+    [
+      "BOE-A-2015-13057",
+      "title2",
+      "art-18",
+      "Artículo 18. Honorabilidad y aptitud de quienes ejerzan"
+    ],
+    [
+      "BOE-A-2015-13057",
+      "title3",
+      "art-72",
+      "Artículo 72. Módulo de riesgo de suscripción del seguro"
+    ],
+    [
+      "BOE-A-2023-25758",
+      "title4",
+      "art-57",
+      "Artículo 57. Actuaciones asistidas."
     ]
   ],
   "gerentes": [
@@ -8649,6 +8835,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title2",
       "art-9",
       "Artículo 9. Atribuciones complementarias de las titulac"
+    ],
+    [
+      "BOE-A-2019-2859",
+      "title2",
+      "art-26",
+      "Artículo 26. Requisitos para reconocimiento y obligacio"
     ]
   ],
   "generar": [
@@ -9437,6 +9629,108 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title4",
       "art-12",
       "Artículo 12. Obras y actividades prohibidas."
+    ],
+    [
+      "BOE-A-2019-2859",
+      "title2",
+      "art-8",
+      "Artículo 8. Aprobación de los Programas de Cría."
+    ],
+    [
+      "BOE-A-2019-2859",
+      "title2",
+      "art-14",
+      "Artículo 14. Bases de datos y página web de las asociac"
+    ],
+    [
+      "BOE-A-2019-2859",
+      "title2",
+      "art-17",
+      "Artículo 17. Red Española de Bancos de Germoplasma y ot"
+    ],
+    [
+      "BOE-A-2019-2859",
+      "title2",
+      "art-26",
+      "Artículo 26. Requisitos para reconocimiento y obligacio"
+    ],
+    [
+      "BOE-A-1992-28826",
+      "title7",
+      "art-84",
+      "Artículo 84. Compensación de los beneficios fiscales co"
+    ],
+    [
+      "BOE-A-2011-13384",
+      "title5",
+      "art-92",
+      "Artículo 92. Régimen de incompatibilidades del subsidio"
+    ],
+    [
+      "BOE-A-2025-20206",
+      "title4",
+      "art-53",
+      "Artículo 53. Informes a instrumentos de planificación, "
+    ],
+    [
+      "BOE-A-2025-20206",
+      "title7",
+      "art-76",
+      "Artículo 76. Localización y servicios."
+    ],
+    [
+      "BOE-A-2025-20206",
+      "title8",
+      "art-99",
+      "Artículo 99. Estudios de tráfico."
+    ],
+    [
+      "BOE-A-2025-20206",
+      "title10",
+      "art-124",
+      "Artículo 124. Tipos de expedientes de autorización de o"
+    ],
+    [
+      "BOE-A-2018-15139",
+      "title1",
+      "articulo-uno-modificacion-de-la-ley-19-1994-de-6-de-julio-de",
+      "Artículo uno. Modificación de la Ley 19/1994, de 6 de j"
+    ],
+    [
+      "BOE-A-2023-25758",
+      "title3",
+      "art-25",
+      "Artículo 25. Sistemas de firma de la Administración de "
+    ],
+    [
+      "BOE-A-2023-25758",
+      "title4",
+      "art-56",
+      "Artículo 56. Actuaciones automatizadas."
+    ],
+    [
+      "BOE-A-2023-25766",
+      "title3",
+      "art-14",
+      "Artículo 14. Requerimiento previo."
+    ],
+    [
+      "BOE-A-2026-16172",
+      "title2",
+      "art-4",
+      "Artículo 4. Funciones."
+    ],
+    [
+      "BOE-A-2026-16172",
+      "title3",
+      "art-13",
+      "Artículo 13. Dirección de atención a víctimas de discri"
+    ],
+    [
+      "BOE-A-2026-16172",
+      "title3",
+      "art-14",
+      "Artículo 14. Dirección de prevención, estudios y estadí"
     ]
   ],
   "generados": [
@@ -13389,6 +13683,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title6",
       "art-27",
       "Artículo 27. Criterios aplicables a la territorializaci"
+    ],
+    [
+      "BOE-A-2023-25758",
+      "title5",
+      "art-65",
+      "Artículo 65. Utilización de las salas de vistas virtual"
     ]
   ],
   "geografico": [
@@ -14123,6 +14423,78 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title5",
       "art-27",
       "Artículo 27. Finalidad de la verificación de la sosteni"
+    ],
+    [
+      "BOE-A-2006-9740",
+      "title2",
+      "art-8",
+      "Artículo 8. Programas de erradicación."
+    ],
+    [
+      "BOE-A-2019-2859",
+      "title2",
+      "art-11",
+      "Artículo 11. Fomento de las razas ganaderas del Catálog"
+    ],
+    [
+      "BOE-A-2019-2859",
+      "title3",
+      "art-27",
+      "Artículo 27. Registro, listas de asociaciones e informa"
+    ],
+    [
+      "BOE-A-2021-16231",
+      "title3",
+      "art-11",
+      "Artículo 11. Disponibilidad excepcional de derechos con"
+    ],
+    [
+      "BOE-A-2021-16231",
+      "title7",
+      "art-38",
+      "Artículo 38. Ayudas directas para la compensación de lo"
+    ],
+    [
+      "BOE-A-2026-18149",
+      "title1",
+      "art-4",
+      "Artículo 4. Duración."
+    ],
+    [
+      "BOE-A-2020-344",
+      "title3",
+      "art-10",
+      "Artículo 10. Competencias profesionales, personales y s"
+    ],
+    [
+      "BOE-A-2003-21340",
+      "title5",
+      "art-45",
+      "Artículo 45. Seguridad y calidad en el ejercicio profes"
+    ],
+    [
+      "BOE-A-2007-19880",
+      "title4",
+      "art-42",
+      "Artículo 42. Capacidades profesionales."
+    ],
+    [
+      "BOE-A-2018-15139",
+      "title1",
+      "articulo-uno-modificacion-de-la-ley-19-1994-de-6-de-julio-de",
+      "Artículo uno. Modificación de la Ley 19/1994, de 6 de j"
+    ],
+    [
+      "BOE-A-2015-13057",
+      "title2",
+      "art-11",
+      "Artículo 11. Programa de actividades."
+    ],
+    [
+      "BOE-A-2023-25886",
+      "title2",
+      "art-13",
+      "Artículo 13. Datos del servicio objeto de inscripción."
     ]
   ],
   "gestionarse": [
@@ -14185,6 +14557,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title22",
       "art-28-3",
       "Artículo 28. Vertidos procedentes de instalaciones de r"
+    ],
+    [
+      "BOE-A-1992-28826",
+      "title2",
+      "art-17",
+      "Artículo 17. Gestión de subvenciones a favor de las Com"
     ]
   ],
   "gestionan": [
@@ -14421,6 +14799,36 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title6",
       "art-30",
       "Artículo 30. Deber de información."
+    ],
+    [
+      "BOE-A-2019-2859",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2024-3794",
+      "title1",
+      "art-4",
+      "Artículo 4. Dirección General de Agenda Urbana y Arquit"
+    ],
+    [
+      "BOE-A-2024-3794",
+      "title1",
+      "art-6",
+      "Artículo 6. Dirección General de Planificación y Evalua"
+    ],
+    [
+      "BOE-A-2015-13057",
+      "title3",
+      "art-89-bis",
+      "Artículo 89 bis. Política de implicación."
+    ],
+    [
+      "BOE-A-2015-13057",
+      "title3",
+      "art-152",
+      "Artículo 152. Módulo de riesgo de mercado del capital o"
     ]
   ],
   "genitales": [
@@ -14623,6 +15031,66 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2025-13409",
+      "title2",
+      "art-11",
+      "Artículo 11. Excepciones a la recogida de suficiente ca"
+    ],
+    [
+      "BOE-A-2019-2859",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2019-2859",
+      "title2",
+      "art-7",
+      "Artículo 7. Reconocimiento de las asociaciones."
+    ],
+    [
+      "BOE-A-2019-2859",
+      "title2",
+      "art-8",
+      "Artículo 8. Aprobación de los Programas de Cría."
+    ],
+    [
+      "BOE-A-2019-2859",
+      "title2",
+      "art-12",
+      "Artículo 12. Sistema Nacional de Información de Razas."
+    ],
+    [
+      "BOE-A-2019-2859",
+      "title2",
+      "art-15",
+      "Artículo 15. Bancos de germoplasma."
+    ],
+    [
+      "BOE-A-2019-2859",
+      "title2",
+      "art-16",
+      "Artículo 16. Banco Nacional de Germoplasma Animal."
+    ],
+    [
+      "BOE-A-2019-2859",
+      "title2",
+      "art-17",
+      "Artículo 17. Red Española de Bancos de Germoplasma y ot"
+    ],
+    [
+      "BOE-A-2019-2859",
+      "title2",
+      "art-21",
+      "Artículo 21. Programa de difusión de la mejora y certám"
+    ],
+    [
+      "BOE-A-2019-2859",
+      "title4",
+      "art-30",
+      "Artículo 30. Otras actividades oficiales."
     ]
   ],
   "genetica": [
@@ -14883,6 +15351,102 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-1",
       "Artículo 1. Finalidad, objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2019-2859",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2019-2859",
+      "title1",
+      "art-4",
+      "Artículo 4. Competencias."
+    ],
+    [
+      "BOE-A-2019-2859",
+      "title2",
+      "art-5",
+      "Artículo 5. Contenido."
+    ],
+    [
+      "BOE-A-2019-2859",
+      "title2",
+      "art-8",
+      "Artículo 8. Aprobación de los Programas de Cría."
+    ],
+    [
+      "BOE-A-2019-2859",
+      "title2",
+      "art-11",
+      "Artículo 11. Fomento de las razas ganaderas del Catálog"
+    ],
+    [
+      "BOE-A-2019-2859",
+      "title2",
+      "art-12",
+      "Artículo 12. Sistema Nacional de Información de Razas."
+    ],
+    [
+      "BOE-A-2019-2859",
+      "title2",
+      "art-14",
+      "Artículo 14. Bases de datos y página web de las asociac"
+    ],
+    [
+      "BOE-A-2019-2859",
+      "title2",
+      "art-15",
+      "Artículo 15. Bancos de germoplasma."
+    ],
+    [
+      "BOE-A-2019-2859",
+      "title2",
+      "art-18",
+      "Artículo 18. Laboratorios de genética molecular animal."
+    ],
+    [
+      "BOE-A-2019-2859",
+      "title2",
+      "art-19",
+      "Artículo 19. Centros cualificados de genética animal."
+    ],
+    [
+      "BOE-A-2019-2859",
+      "title2",
+      "art-20",
+      "Artículo 20. Centros Nacionales de Referencia."
+    ],
+    [
+      "BOE-A-2019-2859",
+      "title2",
+      "art-23",
+      "Artículo 23. Requisitos."
+    ],
+    [
+      "BOE-A-2019-2859",
+      "title2",
+      "art-25",
+      "Artículo 25. Comisión Nacional de Zootecnia."
+    ],
+    [
+      "BOE-A-2019-2859",
+      "title2",
+      "art-26",
+      "Artículo 26. Requisitos para reconocimiento y obligacio"
+    ],
+    [
+      "BOE-A-2019-2859",
+      "title3",
+      "art-27",
+      "Artículo 27. Registro, listas de asociaciones e informa"
+    ],
+    [
+      "BOE-A-2018-15139",
+      "title1",
+      "articulo-uno-modificacion-de-la-ley-19-1994-de-6-de-julio-de",
+      "Artículo uno. Modificación de la Ley 19/1994, de 6 de j"
     ]
   ],
   "genealogico": [
@@ -14945,6 +15509,36 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title4",
       "art-11",
       "Artículo 11. Introducción de datos de animales no inscr"
+    ],
+    [
+      "BOE-A-2019-2859",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2019-2859",
+      "title2",
+      "art-8",
+      "Artículo 8. Aprobación de los Programas de Cría."
+    ],
+    [
+      "BOE-A-2019-2859",
+      "title2",
+      "art-12",
+      "Artículo 12. Sistema Nacional de Información de Razas."
+    ],
+    [
+      "BOE-A-2019-2859",
+      "title2",
+      "art-22",
+      "Artículo 22. Tipos de certámenes de ganado selecto."
+    ],
+    [
+      "BOE-A-2019-2859",
+      "title2",
+      "art-26",
+      "Artículo 26. Requisitos para reconocimiento y obligacio"
     ]
   ],
   "gestor": [
@@ -16005,6 +16599,30 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title4",
       "art-17",
       "Artículo 17. Utilización de residuos."
+    ],
+    [
+      "BOE-A-1995-18266",
+      "title2",
+      "art-111",
+      "Artículo 111. Experimentos tecnológicos."
+    ],
+    [
+      "BOE-A-2025-20206",
+      "title8",
+      "art-99",
+      "Artículo 99. Estudios de tráfico."
+    ],
+    [
+      "BOE-A-2018-15139",
+      "title1",
+      "articulo-uno-modificacion-de-la-ley-19-1994-de-6-de-julio-de",
+      "Artículo uno. Modificación de la Ley 19/1994, de 6 de j"
+    ],
+    [
+      "BOE-A-2023-25758",
+      "title4",
+      "art-57",
+      "Artículo 57. Actuaciones asistidas."
     ]
   ],
   "generador": [
@@ -16279,6 +16897,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title4",
       "art-53",
       "Artículo 53. La prestación del servicio público de comu"
+    ],
+    [
+      "BOE-A-2023-25886",
+      "title2",
+      "art-13",
+      "Artículo 13. Datos del servicio objeto de inscripción."
     ]
   ],
   "genericas": [
@@ -16431,6 +17055,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title4",
       "art-50",
       "Artículo 50. Límites de velocidad en vías urbanas y tra"
+    ],
+    [
+      "BOE-A-2025-20206",
+      "title8",
+      "art-101",
+      "Artículo 101. Limitaciones a la circulación."
+    ],
+    [
+      "BOE-A-2023-25758",
+      "title12",
+      "art-113",
+      "Artículo 113. Acceso al empleo público de personas con "
     ]
   ],
   "gestionado": [
@@ -16877,6 +17513,42 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title7",
       "art-92",
       "Artículo 92. Tablón Edictal de Sanciones de Tráfico (TE"
+    ],
+    [
+      "BOE-A-2019-2859",
+      "title2",
+      "art-14",
+      "Artículo 14. Bases de datos y página web de las asociac"
+    ],
+    [
+      "BOE-A-2010-10313",
+      "title1",
+      "art-1",
+      "Artículo 1. El Fondo para la Internacionalización de la"
+    ],
+    [
+      "BOE-A-2010-10313",
+      "title2",
+      "art-14",
+      "Artículo 14. Coherencia del seguro con la sostenibilida"
+    ],
+    [
+      "BOE-A-1992-28826",
+      "title9",
+      "art-99",
+      "Artículo 99. Cotización a las Mutualidades Generales de"
+    ],
+    [
+      "BOE-A-2023-25758",
+      "title3",
+      "art-12",
+      "Artículo 12. Punto de Acceso General de la Administraci"
+    ],
+    [
+      "BOE-A-2023-25758",
+      "title6",
+      "art-73",
+      "Artículo 73. Registro Electrónico Común de la Administr"
     ]
   ],
   "generan": [
@@ -17047,6 +17719,42 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title2",
       "art-14",
       "Artículo 14. Prestación de atención sociosanitaria."
+    ],
+    [
+      "BOE-A-1995-18266",
+      "title5",
+      "art-144",
+      "Artículo 144. Obligación de rectificar los datos del su"
+    ],
+    [
+      "BOE-A-1995-18266",
+      "title5",
+      "art-145",
+      "Artículo 145. Procedimiento para la aplicación de la re"
+    ],
+    [
+      "BOE-A-2025-20206",
+      "title8",
+      "art-83",
+      "Artículo 83. Zonas de protección de la carretera."
+    ],
+    [
+      "BOE-A-2025-20206",
+      "title8",
+      "art-85",
+      "Artículo 85. Indemnización."
+    ],
+    [
+      "BOE-A-2018-15139",
+      "title1",
+      "articulo-uno-modificacion-de-la-ley-19-1994-de-6-de-julio-de",
+      "Artículo uno. Modificación de la Ley 19/1994, de 6 de j"
+    ],
+    [
+      "BOE-A-2015-13057",
+      "title3",
+      "art-128",
+      "Artículo 128. Ámbito de aplicación."
     ]
   ],
   "geolocalizacion": [
@@ -17085,6 +17793,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title10",
       "art-90",
       "Artículo 90. Derecho a la intimidad ante la utilización"
+    ],
+    [
+      "BOE-A-2021-16231",
+      "title9",
+      "art-47",
+      "Artículo 47. Medidas organizativas en materia registral"
+    ],
+    [
+      "BOE-A-2024-22928",
+      "title6",
+      "art-44",
+      "Artículo 44. Medidas en el ámbito registral."
     ]
   ],
   "generasen": [
@@ -18615,6 +19335,36 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title6",
       "art-34",
       "Artículo 34. Operadores económicos integrados en la cad"
+    ],
+    [
+      "BOE-A-2024-22928",
+      "title3",
+      "art-8",
+      "Artículo 8. Suspensión de los plazos para los obligados"
+    ],
+    [
+      "BOE-A-2024-22928",
+      "title5",
+      "art-29",
+      "Artículo 29. Aprobación de una línea de avales para la "
+    ],
+    [
+      "BOE-A-1995-18266",
+      "title2",
+      "art-14",
+      "Artículo 14. Ultimación del régimen suspensivo."
+    ],
+    [
+      "BOE-A-2025-20206",
+      "title10",
+      "art-126",
+      "Artículo 126. Documentación a acompañar a la solicitud."
+    ],
+    [
+      "BOE-A-2024-22935",
+      "title2",
+      "art-5",
+      "Artículo 5. Las Comisiones Ministeriales de Administrac"
     ]
   ],
   "gestantes": [
@@ -18867,6 +19617,24 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-3",
       "Artículo 3. Instrumentos financieros."
+    ],
+    [
+      "BOE-A-2015-13057",
+      "title3",
+      "art-147",
+      "Artículo 147. Valoración de activos."
+    ],
+    [
+      "BOE-A-2023-25758",
+      "title2",
+      "art-5",
+      "Artículo 5. Derechos de los ciudadanos y ciudadanas."
+    ],
+    [
+      "BOE-A-2023-25758",
+      "title3",
+      "art-8",
+      "Artículo 8. Sede judicial electrónica."
     ]
   ],
   "generada": [
@@ -19475,6 +20243,24 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title6",
       "art-39",
       "Artículo 39. Supervisión del funcionamiento de las enti"
+    ],
+    [
+      "BOE-A-2018-15139",
+      "title1",
+      "articulo-uno-modificacion-de-la-ley-19-1994-de-6-de-julio-de",
+      "Artículo uno. Modificación de la Ley 19/1994, de 6 de j"
+    ],
+    [
+      "BOE-A-2015-13057",
+      "title3",
+      "art-85",
+      "Artículo 85. Normas de calibración de los modelos inter"
+    ],
+    [
+      "BOE-A-2023-25758",
+      "title4",
+      "art-39",
+      "Artículo 39. Los documentos judiciales electrónicos."
     ]
   ],
   "generos": [
@@ -19867,6 +20653,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-3",
       "Artículo 3. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-1995-18266",
+      "title2",
+      "art-45",
+      "Artículo 45. Otras normas generales de gestión."
     ]
   ],
   "geotermicos": [
@@ -20931,6 +21723,24 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-10",
       "Artículo 10. De las limitaciones presupuestarias."
+    ],
+    [
+      "BOE-A-2019-2859",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-1992-28826",
+      "title1",
+      "art-9",
+      "Artículo 9. Competencias específicas en materia de modi"
+    ],
+    [
+      "BOE-A-1992-28826",
+      "title1",
+      "art-11",
+      "Artículo 11. De la Seguridad Social."
     ]
   ],
   "generaus": [
@@ -21055,6 +21865,24 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2002-22649",
+      "title3",
+      "art-23",
+      "Artículo 23. Condiciones generales de comercialización "
+    ],
+    [
+      "BOE-A-2025-13409",
+      "title4",
+      "art-39",
+      "Artículo 39. Régimen sancionador."
+    ],
+    [
+      "BOE-A-2019-2859",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "gestoras": [
@@ -22597,6 +23425,36 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title3",
       "art-28",
       "Artículo 28. Modificación de la Ley 38/1992, de 28 de d"
+    ],
+    [
+      "BOE-A-2019-2859",
+      "title2",
+      "art-26",
+      "Artículo 26. Requisitos para reconocimiento y obligacio"
+    ],
+    [
+      "BOE-A-2015-13057",
+      "title3",
+      "art-70",
+      "Artículo 70. Cálculo del capital de solvencia obligator"
+    ],
+    [
+      "BOE-A-2023-25758",
+      "title4",
+      "art-40",
+      "Artículo 40. Documento original y copias electrónicas."
+    ],
+    [
+      "BOE-A-2023-25758",
+      "title4",
+      "art-47",
+      "Artículo 47. Expediente judicial electrónico."
+    ],
+    [
+      "BOE-A-2023-25758",
+      "title4",
+      "art-57",
+      "Artículo 57. Actuaciones asistidas."
     ]
   ],
   "generadoras": [
@@ -22999,6 +23857,24 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title2",
       "articulo-setenta-y-uno",
       "Artículo setenta y uno."
+    ],
+    [
+      "BOE-A-2002-22649",
+      "title3",
+      "art-39",
+      "Artículo 39. Procedimiento de acceso a documentación."
+    ],
+    [
+      "BOE-A-2021-16231",
+      "title5",
+      "art-29",
+      "Artículo 29. Medidas en materia catastral."
+    ],
+    [
+      "BOE-A-2025-20206",
+      "title8",
+      "art-93",
+      "Artículo 93. Uso de la zona de servidumbre por el Minis"
     ]
   ],
   "generica": [
@@ -23343,6 +24219,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title4",
       "art-21",
       "Artículo 21. Límites de velocidad."
+    ],
+    [
+      "BOE-A-2025-20206",
+      "title9",
+      "art-118",
+      "Artículo 118. Estudios de delimitación de tramos urbano"
+    ],
+    [
+      "BOE-A-2015-13057",
+      "title3",
+      "art-118",
+      "Artículo 118. Normas generales sobre bases técnicas."
     ]
   ],
   "generalmente": [
@@ -23663,6 +24551,36 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-16",
       "Artículo 16. Modificación de la Ley 34/2002, de 11 de j"
+    ],
+    [
+      "BOE-A-2002-22649",
+      "title3",
+      "art-30",
+      "Artículo 30. Condiciones generales de la autorización."
+    ],
+    [
+      "BOE-A-2015-13057",
+      "title3",
+      "art-85",
+      "Artículo 85. Normas de calibración de los modelos inter"
+    ],
+    [
+      "BOE-A-2015-13057",
+      "title3",
+      "art-90",
+      "Artículo 90. Activos que representan las provisiones té"
+    ],
+    [
+      "BOE-A-2015-13057",
+      "title3",
+      "art-133",
+      "Artículo 133. Tablas de mortalidad, de supervivencia, d"
+    ],
+    [
+      "BOE-A-2015-12739",
+      "title2",
+      "art-2",
+      "Artículo 2. Identificación de los títulos de Técnico De"
     ]
   ],
   "gestione": [
@@ -24019,6 +24937,24 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title5",
       "art-73",
       "Artículo 73. Reducción del precio de abonos y títulos m"
+    ],
+    [
+      "BOE-A-2019-2859",
+      "title2",
+      "art-14",
+      "Artículo 14. Bases de datos y página web de las asociac"
+    ],
+    [
+      "BOE-A-2015-13057",
+      "title2",
+      "art-17",
+      "Artículo 17. Cómputo de las participaciones significati"
+    ],
+    [
+      "BOE-A-2023-25758",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y principios."
     ]
   ],
   "generico": [
@@ -24273,6 +25209,24 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title4",
       "art-50",
       "Artículo 50. Límites de velocidad en vías urbanas y tra"
+    ],
+    [
+      "BOE-A-2002-22649",
+      "title3",
+      "art-43",
+      "Artículo 43. Régimen especial de autorización de ensayo"
+    ],
+    [
+      "BOE-A-2025-20206",
+      "title8",
+      "art-84",
+      "Artículo 84. Arista exterior de la explanación."
+    ],
+    [
+      "BOE-A-2023-25758",
+      "title6",
+      "art-74",
+      "Artículo 74. El Registro Electrónico de Apoderamientos "
     ]
   ],
   "geotecnico": [
@@ -24293,6 +25247,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title2",
       "art-22",
       "Artículo 22. Estudio geológico-geotécnico del emplazami"
+    ],
+    [
+      "BOE-A-2025-20206",
+      "title10",
+      "art-124",
+      "Artículo 124. Tipos de expedientes de autorización de o"
     ]
   ],
   "geometrica": [
@@ -24331,6 +25291,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2025-20206",
+      "title4",
+      "art-34",
+      "Artículo 34. Documentos finales de obra."
+    ],
+    [
+      "BOE-A-2025-20206",
+      "title8",
+      "art-83",
+      "Artículo 83. Zonas de protección de la carretera."
     ]
   ],
   "generalizar": [
@@ -24339,6 +25311,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title10",
       "art-334",
       "Artículo 334. Estrategia Nacional de Contratación Públi"
+    ],
+    [
+      "BOE-A-2003-21340",
+      "title3",
+      "art-33",
+      "Artículo 33. Principios generales."
     ]
   ],
   "gestionandose": [
@@ -25025,6 +26003,24 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-9",
       "Artículo 9. Gestión y funcionamiento del Fondo."
+    ],
+    [
+      "BOE-A-2024-3790",
+      "title1",
+      "art-5",
+      "Artículo 5. Gerencias Territoriales del Ministerio de l"
+    ],
+    [
+      "BOE-A-2025-20206",
+      "title5",
+      "art-56",
+      "Artículo 56. Tramitación del expediente de expropiación"
+    ],
+    [
+      "BOE-A-2024-22935",
+      "title3",
+      "art-9",
+      "Artículo 9. Medios y servicios digitales comunes y decl"
     ]
   ],
   "gerente": [
@@ -25327,6 +26323,54 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title4",
       "art-36",
       "Artículo 36. Determinación inicial de las pensiones del"
+    ],
+    [
+      "BOE-A-1992-28826",
+      "title4",
+      "art-38",
+      "Artículo 38. Determinación inicial de pensiones de Clas"
+    ],
+    [
+      "BOE-A-2011-13384",
+      "title3",
+      "art-37",
+      "Artículo 37. Recaudación en vía ejecutiva."
+    ],
+    [
+      "BOE-A-2011-13384",
+      "title4",
+      "art-49",
+      "Artículo 49. Reconocimiento del derecho a las prestacio"
+    ],
+    [
+      "BOE-A-2011-13384",
+      "title4",
+      "art-56",
+      "Artículo 56. Aplazamiento y fraccionamiento de la deuda"
+    ],
+    [
+      "BOE-A-2011-13384",
+      "title5",
+      "art-104",
+      "Artículo 104. Prestación social de Ayuda por gastos de "
+    ],
+    [
+      "BOE-A-2011-13384",
+      "title5",
+      "art-105",
+      "Artículo 105. Programas sociosanitarios."
+    ],
+    [
+      "BOE-A-2011-13384",
+      "title5",
+      "art-107",
+      "Artículo 107. Asistencia Social."
+    ],
+    [
+      "BOE-A-2011-13384",
+      "title8",
+      "art-136",
+      "Artículo 136. Disposiciones Generales."
     ]
   ],
   "genericos": [
@@ -25515,6 +26559,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title4",
       "art-50",
       "Artículo 50. Límites de velocidad en vías urbanas y tra"
+    ],
+    [
+      "BOE-A-2002-22649",
+      "title5",
+      "art-67",
+      "Artículo 67. Hecho imponible y cuantías."
     ]
   ],
   "gestacion": [
@@ -25831,6 +26881,42 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title6",
       "art-122",
       "Artículo 122. Incentivos en relación con el análisis."
+    ],
+    [
+      "BOE-A-2024-3791",
+      "title1",
+      "art-7",
+      "Artículo 7. El Centro de Sistemas y Tecnologías de la I"
+    ],
+    [
+      "BOE-A-2024-3790",
+      "title1",
+      "art-3",
+      "Artículo 3. Secretaría General para la Innovación y Cal"
+    ],
+    [
+      "BOE-A-2024-3790",
+      "title1",
+      "art-14",
+      "Artículo 14. Dirección General de Servicios."
+    ],
+    [
+      "BOE-A-2011-13384",
+      "title1",
+      "art-4",
+      "Artículo 4. La gestión del Mutualismo Judicial."
+    ],
+    [
+      "BOE-A-2011-13384",
+      "title2",
+      "art-19",
+      "Artículo 19. Suministro de información."
+    ],
+    [
+      "BOE-A-2023-25758",
+      "title11",
+      "art-107",
+      "Artículo 107. La planificación estratégica de los recur"
     ]
   ],
   "geograficamente": [
@@ -26037,6 +27123,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title5",
       "art-73",
       "Artículo 73. Reducción del precio de abonos y títulos m"
+    ],
+    [
+      "BOE-A-2025-20206",
+      "title4",
+      "art-53",
+      "Artículo 53. Informes a instrumentos de planificación, "
     ]
   ],
   "gerencias": [
@@ -26099,6 +27191,30 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-28",
       "Artículo 28. Modificaciones de la Ley 39/1988, de 28 de"
+    ],
+    [
+      "BOE-A-2024-3790",
+      "title1",
+      "art-3",
+      "Artículo 3. Secretaría General para la Innovación y Cal"
+    ],
+    [
+      "BOE-A-2024-3790",
+      "title1",
+      "art-4",
+      "Artículo 4. Dirección General para la Eficiencia del Se"
+    ],
+    [
+      "BOE-A-2024-3790",
+      "title1",
+      "art-5",
+      "Artículo 5. Gerencias Territoriales del Ministerio de l"
+    ],
+    [
+      "BOE-A-2024-3790",
+      "title1",
+      "art-14",
+      "Artículo 14. Dirección General de Servicios."
     ]
   ],
   "gestionaran": [
@@ -26245,6 +27361,42 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-4",
       "Artículo 4. Censo de equipos a inspeccionar."
+    ],
+    [
+      "BOE-A-2021-16231",
+      "title7",
+      "art-40",
+      "Artículo 40. Gestión de las ayudas."
+    ],
+    [
+      "BOE-A-2003-21340",
+      "title3",
+      "art-32",
+      "Artículo 32. Registros."
+    ],
+    [
+      "BOE-A-2024-3790",
+      "title1",
+      "art-5",
+      "Artículo 5. Gerencias Territoriales del Ministerio de l"
+    ],
+    [
+      "BOE-A-2011-12961",
+      "title4",
+      "art-45",
+      "Artículo 45. Convocatoria y celebración de reuniones de"
+    ],
+    [
+      "BOE-A-2015-3444",
+      "title2",
+      "art-3",
+      "Artículo 3. Ejercicio del alto cargo."
+    ],
+    [
+      "BOE-A-2015-3444",
+      "title2",
+      "art-8",
+      "Artículo 8. Recursos humanos y materiales."
     ]
   ],
   "gestoria": [
@@ -26445,6 +27597,24 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title4",
       "art-17-ter",
       "Artículo 17 ter. Subproductos de la industria alimentar"
+    ],
+    [
+      "BOE-A-2020-344",
+      "title3",
+      "art-10",
+      "Artículo 10. Competencias profesionales, personales y s"
+    ],
+    [
+      "BOE-A-2024-3791",
+      "title1",
+      "art-6",
+      "Artículo 6. Dirección General de Infraestructura."
+    ],
+    [
+      "BOE-A-2024-3790",
+      "title1",
+      "art-5",
+      "Artículo 5. Gerencias Territoriales del Ministerio de l"
     ]
   ],
   "genericamente": [
@@ -26501,6 +27671,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title2",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2019-2859",
+      "title2",
+      "art-10",
+      "Artículo 10. Representatividad del sector."
     ]
   ],
   "geoportal": [
@@ -26539,6 +27715,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title7",
       "art-13-12",
       "Artículo 13. Registro de Zonas Protegidas."
+    ],
+    [
+      "BOE-A-2021-16231",
+      "title9",
+      "art-47",
+      "Artículo 47. Medidas organizativas en materia registral"
+    ],
+    [
+      "BOE-A-2024-22928",
+      "title6",
+      "art-44",
+      "Artículo 44. Medidas en el ámbito registral."
     ]
   ],
   "generaliza": [
@@ -27015,6 +28203,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title22",
       "art-32-3",
       "Artículo 32. Normas específicas para el otorgamiento de"
+    ],
+    [
+      "BOE-A-2025-20206",
+      "title8",
+      "art-95",
+      "Artículo 95. Zona de afección."
     ]
   ],
   "geologicos": [
@@ -27149,6 +28343,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title34",
       "art-25-9",
       "Artículo 25. Medidas relativas a la protección de las a"
+    ],
+    [
+      "BOE-A-2025-20206",
+      "title4",
+      "art-31",
+      "Artículo 31. Anteproyectos."
+    ],
+    [
+      "BOE-A-2025-20206",
+      "title4",
+      "art-33",
+      "Artículo 33. Proyectos de construcción."
     ]
   ],
   "geologico": [
@@ -27295,6 +28501,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title5",
       "art-47",
       "Artículo 47. Operaciones de crédito autorizadas a organ"
+    ],
+    [
+      "BOE-A-2025-20206",
+      "title10",
+      "art-124",
+      "Artículo 124. Tipos de expedientes de autorización de o"
     ]
   ],
   "generaran": [
@@ -27411,6 +28623,24 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title2",
       "art-6",
       "Artículo 6. Respeto a la autonomía de las personas con "
+    ],
+    [
+      "BOE-A-2025-20206",
+      "title8",
+      "art-95",
+      "Artículo 95. Zona de afección."
+    ],
+    [
+      "BOE-A-2023-25758",
+      "title6",
+      "art-71",
+      "Artículo 71. Funcionamiento."
+    ],
+    [
+      "BOE-A-2023-25758",
+      "title6",
+      "art-73",
+      "Artículo 73. Registro Electrónico Común de la Administr"
     ]
   ],
   "generarse": [
@@ -27503,6 +28733,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title2",
       "art-9",
       "Artículo 9. Requisitos de los establecimientos de fabri"
+    ],
+    [
+      "BOE-A-1995-18266",
+      "title2",
+      "art-43",
+      "Artículo 43. Garantías."
     ]
   ],
   "generaron": [
@@ -27867,6 +29103,42 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-5",
       "Artículo 5. Sistema español de factura electrónica."
+    ],
+    [
+      "BOE-A-2019-2859",
+      "title2",
+      "art-11",
+      "Artículo 11. Fomento de las razas ganaderas del Catálog"
+    ],
+    [
+      "BOE-A-2019-2859",
+      "title2",
+      "art-14",
+      "Artículo 14. Bases de datos y página web de las asociac"
+    ],
+    [
+      "BOE-A-2019-2859",
+      "title2",
+      "art-15",
+      "Artículo 15. Bancos de germoplasma."
+    ],
+    [
+      "BOE-A-2015-13057",
+      "title2",
+      "art-17",
+      "Artículo 17. Cómputo de las participaciones significati"
+    ],
+    [
+      "BOE-A-2023-25758",
+      "title3",
+      "art-13",
+      "Artículo 13. La Carpeta en el ámbito de la Administraci"
+    ],
+    [
+      "BOE-A-2023-25758",
+      "title5",
+      "art-68",
+      "Artículo 68. Entornos remotos de trabajo."
     ]
   ],
   "germenes": [
@@ -27931,6 +29203,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title17",
       "art-186",
       "Artículo 186. Destino del superávit del Sector Eléctric"
+    ],
+    [
+      "BOE-A-2007-19880",
+      "title6",
+      "art-110",
+      "Artículo 110. Situación de excedencia."
     ]
   ],
   "geotermicas": [
@@ -28099,6 +29377,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title18",
       "art-45-6",
       "Artículo 45. Normas generales relativas a las concesion"
+    ],
+    [
+      "BOE-A-2025-20206",
+      "title4",
+      "art-32",
+      "Artículo 32. Proyectos básicos o de trazado."
     ]
   ],
   "gestionarlos": [
@@ -28203,6 +29487,30 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title2",
       "art-7",
       "Artículo 7. Requisitos para la autorización de las enti"
+    ],
+    [
+      "BOE-A-2019-2859",
+      "title2",
+      "art-8",
+      "Artículo 8. Aprobación de los Programas de Cría."
+    ],
+    [
+      "BOE-A-2019-2859",
+      "title2",
+      "art-14",
+      "Artículo 14. Bases de datos y página web de las asociac"
+    ],
+    [
+      "BOE-A-2019-2859",
+      "title2",
+      "art-23",
+      "Artículo 23. Requisitos."
+    ],
+    [
+      "BOE-A-2019-2859",
+      "title2",
+      "art-26",
+      "Artículo 26. Requisitos para reconocimiento y obligacio"
     ]
   ],
   "gestionables": [
@@ -28549,6 +29857,24 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title2",
       "art-9",
       "Artículo 9. Bases de datos para el control lechero."
+    ],
+    [
+      "BOE-A-2019-2859",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2019-2859",
+      "title2",
+      "art-14",
+      "Artículo 14. Bases de datos y página web de las asociac"
+    ],
+    [
+      "BOE-A-2019-2859",
+      "title2",
+      "art-19",
+      "Artículo 19. Centros cualificados de genética animal."
     ]
   ],
   "gerontologica": [
@@ -28875,6 +30201,42 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title6",
       "art-18",
       "Artículo 18. Comité sobre acceso y utilización de los r"
+    ],
+    [
+      "BOE-A-2019-2859",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2019-2859",
+      "title2",
+      "art-8",
+      "Artículo 8. Aprobación de los Programas de Cría."
+    ],
+    [
+      "BOE-A-2019-2859",
+      "title2",
+      "art-11",
+      "Artículo 11. Fomento de las razas ganaderas del Catálog"
+    ],
+    [
+      "BOE-A-2019-2859",
+      "title2",
+      "art-14",
+      "Artículo 14. Bases de datos y página web de las asociac"
+    ],
+    [
+      "BOE-A-2019-2859",
+      "title2",
+      "art-18",
+      "Artículo 18. Laboratorios de genética molecular animal."
+    ],
+    [
+      "BOE-A-2019-2859",
+      "title2",
+      "art-20",
+      "Artículo 20. Centros Nacionales de Referencia."
     ]
   ],
   "geoespaciales": [
@@ -29013,6 +30375,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title3",
       "art-96",
       "Artículo 96. Controles específicos adicionales relativo"
+    ],
+    [
+      "BOE-A-2025-20206",
+      "title10",
+      "art-126",
+      "Artículo 126. Documentación a acompañar a la solicitud."
     ]
   ],
   "georreferenciada": [
@@ -29039,6 +30407,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title3",
       "art-53",
       "Artículo 53. Incorporación de la información geográfica"
+    ],
+    [
+      "BOE-A-2025-20206",
+      "title8",
+      "art-88",
+      "Artículo 88. Deslinde."
     ]
   ],
   "gespro": [
@@ -29070,6 +30444,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
     ],
     [
       "BOE-A-2023-16725",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2019-2859",
       "title1",
       "art-1",
       "Artículo 1. Objeto."
@@ -29287,6 +30667,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title3",
       "art-88",
       "Artículo 88. Acuerdo para la gestión de áreas de regene"
+    ],
+    [
+      "BOE-A-2021-16231",
+      "title9",
+      "art-47",
+      "Artículo 47. Medidas organizativas en materia registral"
+    ],
+    [
+      "BOE-A-2024-22928",
+      "title6",
+      "art-44",
+      "Artículo 44. Medidas en el ámbito registral."
     ]
   ],
   "geologica": [
@@ -29385,6 +30777,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title3",
       "art-12",
       "Artículo 12. El director de obra."
+    ],
+    [
+      "BOE-A-2025-20206",
+      "title8",
+      "art-95",
+      "Artículo 95. Zona de afección."
     ]
   ],
   "generalidades": [
@@ -29427,6 +30825,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title5",
       "art-16",
       "Artículo 16. Información básica de la Red Nacional."
+    ],
+    [
+      "BOE-A-2025-20206",
+      "title8",
+      "art-88",
+      "Artículo 88. Deslinde."
     ]
   ],
   "geltru": [
@@ -29499,6 +30903,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title5",
       "art-21",
       "Artículo 21. Información desde los laboratorios de anál"
+    ],
+    [
+      "BOE-A-2025-20206",
+      "title2",
+      "art-15",
+      "Artículo 15. Inventario de las carreteras del Estado."
     ]
   ],
   "geles": [
@@ -29523,6 +30933,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-6",
       "Artículo 6. Secretaría General de Sanidad y Consumo."
+    ],
+    [
+      "BOE-A-2019-2859",
+      "title2",
+      "art-8",
+      "Artículo 8. Aprobación de los Programas de Cría."
+    ],
+    [
+      "BOE-A-2019-2859",
+      "title2",
+      "art-17",
+      "Artículo 17. Red Española de Bancos de Germoplasma y ot"
     ]
   ],
   "generalhasta": [
@@ -29659,6 +31081,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title3",
       "art-53",
       "Artículo 53. Incorporación de la información geográfica"
+    ],
+    [
+      "BOE-A-2025-20206",
+      "title4",
+      "art-34",
+      "Artículo 34. Documentos finales de obra."
+    ],
+    [
+      "BOE-A-2025-20206",
+      "title8",
+      "art-87",
+      "Artículo 87. Uso especial del dominio público viario."
     ]
   ],
   "geodiversidad": [
@@ -29831,6 +31265,30 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title2",
       "art-29",
       "Artículo 29. Proyecto constructivo de instalaciones de "
+    ],
+    [
+      "BOE-A-2025-20206",
+      "title4",
+      "art-29",
+      "Artículo 29. Estudios previos."
+    ],
+    [
+      "BOE-A-2025-20206",
+      "title4",
+      "art-31",
+      "Artículo 31. Anteproyectos."
+    ],
+    [
+      "BOE-A-2025-20206",
+      "title4",
+      "art-33",
+      "Artículo 33. Proyectos de construcción."
+    ],
+    [
+      "BOE-A-2025-20206",
+      "title10",
+      "art-124",
+      "Artículo 124. Tipos de expedientes de autorización de o"
     ]
   ],
   "geomecanicas": [
@@ -29899,6 +31357,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title6",
       "art-89",
       "Artículo 89. Tripulantes con funciones de asistencia al"
+    ],
+    [
+      "BOE-A-1991-18227",
+      "title1",
+      "art-12",
+      "Artículo 12."
     ]
   ],
   "gel": [
@@ -29949,6 +31413,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title15",
       "art-14-2",
       "Artículo 14. Dotaciones de agua para abastecimiento urb"
+    ],
+    [
+      "BOE-A-2018-15139",
+      "title1",
+      "articulo-uno-modificacion-de-la-ley-19-1994-de-6-de-julio-de",
+      "Artículo uno. Modificación de la Ley 19/1994, de 6 de j"
     ]
   ],
   "geomorfologia": [
@@ -30049,6 +31519,72 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-3",
       "Artículo 3. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2019-2859",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2019-2859",
+      "title1",
+      "art-4",
+      "Artículo 4. Competencias."
+    ],
+    [
+      "BOE-A-2019-2859",
+      "title2",
+      "art-5",
+      "Artículo 5. Contenido."
+    ],
+    [
+      "BOE-A-2019-2859",
+      "title2",
+      "art-8",
+      "Artículo 8. Aprobación de los Programas de Cría."
+    ],
+    [
+      "BOE-A-2019-2859",
+      "title2",
+      "art-11",
+      "Artículo 11. Fomento de las razas ganaderas del Catálog"
+    ],
+    [
+      "BOE-A-2019-2859",
+      "title2",
+      "art-12",
+      "Artículo 12. Sistema Nacional de Información de Razas."
+    ],
+    [
+      "BOE-A-2019-2859",
+      "title2",
+      "art-15",
+      "Artículo 15. Bancos de germoplasma."
+    ],
+    [
+      "BOE-A-2019-2859",
+      "title2",
+      "art-16",
+      "Artículo 16. Banco Nacional de Germoplasma Animal."
+    ],
+    [
+      "BOE-A-2019-2859",
+      "title2",
+      "art-17",
+      "Artículo 17. Red Española de Bancos de Germoplasma y ot"
+    ],
+    [
+      "BOE-A-2019-2859",
+      "title2",
+      "art-25",
+      "Artículo 25. Comisión Nacional de Zootecnia."
+    ],
+    [
+      "BOE-A-2019-2859",
+      "title3",
+      "art-27",
+      "Artículo 27. Registro, listas de asociaciones e informa"
     ]
   ],
   "generacional": [
@@ -30073,6 +31609,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2020-344",
+      "title4",
+      "art-25",
+      "Artículo 25. Estructura de los ciclos inicial de grado "
     ]
   ],
   "genotipo": [
@@ -30137,6 +31679,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title6",
       "art-15",
       "Artículo 15. Laboratorios oficiales de las comunidades "
+    ],
+    [
+      "BOE-A-2019-2859",
+      "title2",
+      "art-20",
+      "Artículo 20. Centros Nacionales de Referencia."
     ]
   ],
   "genealogica": [
@@ -30161,6 +31709,84 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ]
+  ],
+  "genotipicas": [
+    [
+      "BOE-A-2019-2859",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ]
+  ],
+  "genoma": [
+    [
+      "BOE-A-2019-2859",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2019-2859",
+      "title2",
+      "art-18",
+      "Artículo 18. Laboratorios de genética molecular animal."
+    ],
+    [
+      "BOE-A-2019-2859",
+      "title2",
+      "art-20",
+      "Artículo 20. Centros Nacionales de Referencia."
+    ]
+  ],
+  "genealogia": [
+    [
+      "BOE-A-2019-2859",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ]
+  ],
+  "genealogias": [
+    [
+      "BOE-A-2019-2859",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2019-2859",
+      "title2",
+      "art-11",
+      "Artículo 11. Fomento de las razas ganaderas del Catálog"
+    ],
+    [
+      "BOE-A-2019-2859",
+      "title2",
+      "art-14",
+      "Artículo 14. Bases de datos y página web de las asociac"
+    ],
+    [
+      "BOE-A-2019-2859",
+      "title2",
+      "art-26",
+      "Artículo 26. Requisitos para reconocimiento y obligacio"
+    ]
+  ],
+  "geopolitica": [
+    [
+      "BOE-A-2024-3791",
+      "title1",
+      "art-15",
+      "Artículo 15. Secretaría General de Política de Defensa."
+    ]
+  ],
+  "generatriz": [
+    [
+      "BOE-A-2025-20206",
+      "title10",
+      "art-124",
+      "Artículo 124. Tipos de expedientes de autorización de o"
     ]
   ]
 };

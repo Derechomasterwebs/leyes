@@ -1319,6 +1319,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title2",
       "art-7",
       "Artículo 7. Finalidad y funciones."
+    ],
+    [
+      "BOE-A-2018-15139",
+      "title1",
+      "articulo-uno-modificacion-de-la-ley-19-1994-de-6-de-julio-de",
+      "Artículo uno. Modificación de la Ley 19/1994, de 6 de j"
     ]
   ],
   "duelo": [
@@ -1677,6 +1683,66 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title7",
       "art-80",
       "Artículo 80. Tipos."
+    ],
+    [
+      "BOE-A-2021-16231",
+      "title9",
+      "art-49",
+      "Artículo 49. Medidas organizativas en materia notarial "
+    ],
+    [
+      "BOE-A-2024-22928",
+      "title6",
+      "art-43",
+      "Artículo 43. Medidas en el ámbito notarial."
+    ],
+    [
+      "BOE-A-2011-13384",
+      "title2",
+      "art-10",
+      "Artículo 10. Altas."
+    ],
+    [
+      "BOE-A-2011-13384",
+      "title2",
+      "art-11",
+      "Artículo 11. Baja, mantenimiento facultativo y suspensi"
+    ],
+    [
+      "BOE-A-2011-13384",
+      "title5",
+      "art-86",
+      "Artículo 86. Prestación económica."
+    ],
+    [
+      "BOE-A-2011-13384",
+      "title5",
+      "art-91",
+      "Artículo 91. Cuantía del subsidio."
+    ],
+    [
+      "BOE-A-2011-13384",
+      "title5",
+      "art-93",
+      "Artículo 93. Situación de riesgo durante el embarazo o "
+    ],
+    [
+      "BOE-A-2015-3444",
+      "title2",
+      "art-2",
+      "Artículo 2. Nombramiento."
+    ],
+    [
+      "BOE-A-2015-3444",
+      "title3",
+      "art-17",
+      "Artículo 17. Declaración de bienes y derechos."
+    ],
+    [
+      "BOE-A-2015-3444",
+      "title3",
+      "art-18",
+      "Artículo 18. Control y gestión de valores y activos fin"
     ]
   ],
   "duplicacion": [
@@ -1757,6 +1823,18 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title5",
       "art-76",
       "Artículo 76. Ámbito de aplicación de los sistemas de ca"
+    ],
+    [
+      "BOE-A-2025-20206",
+      "title8",
+      "art-98",
+      "Artículo 98. Limitación de accesos."
+    ],
+    [
+      "BOE-A-2025-20206",
+      "title10",
+      "art-124",
+      "Artículo 124. Tipos de expedientes de autorización de o"
     ]
   ],
   "duplicidad": [
@@ -2025,6 +2103,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title5",
       "art-42",
       "Artículo 42. Fundaciones y asociaciones."
+    ],
+    [
+      "BOE-A-2024-22935",
+      "title2",
+      "art-5",
+      "Artículo 5. Las Comisiones Ministeriales de Administrac"
     ]
   ],
   "duplo": [
@@ -2129,6 +2213,18 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title3",
       "art-22-ter",
       "Artículo 22 ter. Anticipos y pagos a cuenta."
+    ],
+    [
+      "BOE-A-2002-22649",
+      "title4",
+      "art-58",
+      "Artículo 58. Tipos de sanciones."
+    ],
+    [
+      "BOE-A-1991-18227",
+      "title1",
+      "art-3",
+      "Artículo 3."
     ]
   ],
   "dudas": [
@@ -2545,6 +2641,42 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title7",
       "art-41",
       "Artículo 41. Sistema de garantías de origen para gases "
+    ],
+    [
+      "BOE-A-2019-2859",
+      "title2",
+      "art-25",
+      "Artículo 25. Comisión Nacional de Zootecnia."
+    ],
+    [
+      "BOE-A-2019-2859",
+      "title3",
+      "art-27",
+      "Artículo 27. Registro, listas de asociaciones e informa"
+    ],
+    [
+      "BOE-A-2003-10463",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-de-contratos-de-las-ad",
+      "Artículo único. Modificación de la Ley de Contratos de "
+    ],
+    [
+      "BOE-A-2015-13057",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2015-13057",
+      "title2",
+      "art-18",
+      "Artículo 18. Honorabilidad y aptitud de quienes ejerzan"
+    ],
+    [
+      "BOE-A-2023-25758",
+      "title4",
+      "art-42",
+      "Artículo 42. Presentación de documentos por medios elec"
     ]
   ],
   "durara": [
@@ -3107,6 +3239,30 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title3",
       "articulo-ochenta-y-tres-a",
       "Artículo ochenta y tres a)."
+    ],
+    [
+      "BOE-A-2015-13057",
+      "title3",
+      "art-122",
+      "Artículo 122. Deber general de información a facilitar "
+    ],
+    [
+      "BOE-A-2015-13057",
+      "title3",
+      "art-124",
+      "Artículo 124. Deber particular de información en los se"
+    ],
+    [
+      "BOE-A-2015-13057",
+      "title3",
+      "art-125",
+      "Artículo 125. Deber particular de información en los se"
+    ],
+    [
+      "BOE-A-2015-13057",
+      "title3",
+      "art-126",
+      "Artículo 126. Deber particular de información en los se"
     ]
   ],
   "duplicados": [
@@ -3229,6 +3385,24 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title5",
       "art-30",
       "Artículo 30. Duplicados y renovaciones del permiso o li"
+    ],
+    [
+      "BOE-A-2021-16231",
+      "title5",
+      "art-25",
+      "Artículo 25. Beneficios fiscales."
+    ],
+    [
+      "BOE-A-2024-22928",
+      "title3",
+      "art-12",
+      "Artículo 12. Beneficios fiscales."
+    ],
+    [
+      "BOE-A-1995-18266",
+      "title2",
+      "art-27",
+      "Artículo 27. Ventas en ruta."
     ]
   ],
   "duda": [
@@ -3477,6 +3651,18 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title4",
       "art-24",
       "Artículo 24. Tramos estrechos y de gran pendiente."
+    ],
+    [
+      "BOE-A-2025-13409",
+      "title4",
+      "art-37",
+      "Artículo 37. Publicidad de incidentes y situaciones de "
+    ],
+    [
+      "BOE-A-2015-13057",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "duren": [
@@ -4403,6 +4589,48 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title5",
       "art-45",
       "Artículo 45. Boletines de circulación."
+    ],
+    [
+      "BOE-A-2019-2859",
+      "title2",
+      "art-16",
+      "Artículo 16. Banco Nacional de Germoplasma Animal."
+    ],
+    [
+      "BOE-A-2019-2859",
+      "title2",
+      "art-17",
+      "Artículo 17. Red Española de Bancos de Germoplasma y ot"
+    ],
+    [
+      "BOE-A-1992-24853",
+      "title1",
+      "art-7",
+      "Artículo 7."
+    ],
+    [
+      "BOE-A-1995-18266",
+      "title2",
+      "art-82",
+      "Artículo 82. Declaración de trabajo."
+    ],
+    [
+      "BOE-A-2015-13057",
+      "title3",
+      "art-117",
+      "Artículo 117. Pólizas y tarifas de primas."
+    ],
+    [
+      "BOE-A-2015-13057",
+      "title4",
+      "art-171",
+      "Artículo 171. Diligencias."
+    ],
+    [
+      "BOE-A-2015-13057",
+      "title4",
+      "art-172",
+      "Artículo 172. Formalización del acta de inspección."
     ]
   ],
   "duodecimo": [
@@ -4441,6 +4669,18 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title2",
       "articulo-duodecimo-requisitos",
       "Artículo duodécimo. Requisitos."
+    ],
+    [
+      "BOE-A-1995-18266",
+      "title2",
+      "art-41",
+      "Artículo 41. El código de actividad y establecimiento."
+    ],
+    [
+      "BOE-A-1995-18266",
+      "title4",
+      "art-138",
+      "Artículo 138. Inscripción en el Registro Territorial."
     ]
   ],
   "duraran": [
@@ -4613,6 +4853,36 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title9",
       "art-41",
       "Artículo 41. Control de la prestación."
+    ],
+    [
+      "BOE-A-1992-28826",
+      "title9",
+      "art-98",
+      "Artículo 98. Bases y tipos de cotización a la Seguridad"
+    ],
+    [
+      "BOE-A-2020-344",
+      "title5",
+      "art-30",
+      "Artículo 30. Requisitos generales de acceso a los ciclo"
+    ],
+    [
+      "BOE-A-2011-12961",
+      "title1",
+      "art-6",
+      "Artículo 6. Reglas de comportamiento del militar."
+    ],
+    [
+      "BOE-A-2018-15139",
+      "title1",
+      "articulo-tres-modificacion-del-real-decreto-ley-15-2014-de-1",
+      "Artículo tres. Modificación del Real Decreto-ley 15/201"
+    ],
+    [
+      "BOE-A-2015-13057",
+      "title3",
+      "art-46",
+      "Artículo 46. Evaluación interna de riesgos y solvencia."
     ]
   ],
   "duplicadas": [
@@ -4955,6 +5225,18 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title3",
       "art-46",
       "Artículo 46. Cómputo de las participaciones en empresas"
+    ],
+    [
+      "BOE-A-2015-13057",
+      "title2",
+      "art-15",
+      "Artículo 15. Socios. Evaluación de la adquisición de pa"
+    ],
+    [
+      "BOE-A-2015-13057",
+      "title2",
+      "art-17",
+      "Artículo 17. Cómputo de las participaciones significati"
     ]
   ],
   "dudar": [
@@ -5251,6 +5533,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title2",
       "articulo-tercero",
       "Artículo tercero."
+    ],
+    [
+      "BOE-A-2015-13057",
+      "title7",
+      "art-229",
+      "Artículo 229. Liquidación de entidades solventes."
     ]
   ],
   "duplicaran": [
@@ -6005,6 +6293,18 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title3",
       "art-30",
       "Artículo 30. Objetivos y principios de la financiación."
+    ],
+    [
+      "BOE-A-2026-16661",
+      "title3",
+      "art-9",
+      "Artículo 9. Control de ejecución de los planes de inver"
+    ],
+    [
+      "BOE-A-2026-16661",
+      "title4",
+      "art-15",
+      "Artículo 15. Control de ejecución de los planes de inve"
     ]
   ],
   "duplicaciones": [
@@ -6025,6 +6325,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title1",
       "art-4",
       "Artículo 4. Carreteras y Red de Carreteras del Estado."
+    ],
+    [
+      "BOE-A-2025-20206",
+      "title4",
+      "art-41",
+      "Artículo 41. Información pública sobre la declaración d"
     ]
   ],
   "duros": [
@@ -6051,6 +6357,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title15",
       "art-20-7",
       "Artículo 20. Dotaciones y medidas para garantizar la de"
+    ],
+    [
+      "BOE-A-2015-12739",
+      "title2",
+      "art-2",
+      "Artículo 2. Identificación de los títulos de Técnico De"
     ]
   ],
   "duques": [
@@ -6149,6 +6461,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title22",
       "art-37-3",
       "Artículo 37. Medidas relativas al régimen concesional."
+    ],
+    [
+      "BOE-A-2015-13057",
+      "title3",
+      "art-96",
+      "Artículo 96. Libros y registros contables de las entida"
     ]
   ],
   "duplicar": [
@@ -6323,6 +6641,14 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title2",
       "art-4",
       "Artículo 4. Laboratorios autorizados o reconocidos."
+    ]
+  ],
+  "dualidad": [
+    [
+      "BOE-A-2019-2859",
+      "title2",
+      "art-16",
+      "Artículo 16. Banco Nacional de Germoplasma Animal."
     ]
   ]
 };

@@ -109,6 +109,12 @@ window.BOE_SEARCH_SHARDS["lg"] = {
       "title3",
       "art-7",
       "Artículo 7. Derecho a la igualdad."
+    ],
+    [
+      "BOE-A-2026-16172",
+      "title7",
+      "art-34",
+      "Artículo 34. Participación en otros foros y órganos."
     ]
   ],
   "lgtbifobia": [
@@ -129,6 +135,12 @@ window.BOE_SEARCH_SHARDS["lg"] = {
       "title3",
       "art-7-bis",
       "Artículo 7 bis. Funciones del Comité Ejecutivo del Depo"
+    ],
+    [
+      "BOE-A-2021-16231",
+      "title9",
+      "art-51",
+      "Artículo 51. Subvención extraordinaria para atender a v"
     ]
   ],
   "lgtbifobica": [

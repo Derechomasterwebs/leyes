@@ -289,6 +289,12 @@ window.BOE_SEARCH_SHARDS["ox"] = {
       "title6",
       "art-59",
       "Artículo 59. Prestaciones complementarias."
+    ],
+    [
+      "BOE-A-2011-13384",
+      "title5",
+      "art-68",
+      "Artículo 68. Contenido de la asistencia sanitaria por e"
     ]
   ],
   "oxidados": [
@@ -313,6 +319,14 @@ window.BOE_SEARCH_SHARDS["ox"] = {
       "title5",
       "art-25",
       "Artículo 25. Condiciones que debe cumplir la prueba de "
+    ]
+  ],
+  "oxileno": [
+    [
+      "BOE-A-1995-18266",
+      "title2",
+      "art-116",
+      "Artículo 116. Porcentajes de pérdidas admisibles en los"
     ]
   ]
 };

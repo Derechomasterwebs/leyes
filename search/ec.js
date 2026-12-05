@@ -2543,6 +2543,90 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title2",
       "art-14",
       "Artículo 14. Aplicaciones de juego gratuito."
+    ],
+    [
+      "BOE-A-2002-22649",
+      "title2",
+      "art-15",
+      "Artículo 15. Calificación de utilidad pública de la luc"
+    ],
+    [
+      "BOE-A-2002-22649",
+      "title3",
+      "art-25",
+      "Artículo 25. Racionalización del uso de medios de defen"
+    ],
+    [
+      "BOE-A-1989-6150",
+      "title1",
+      "art-5",
+      "Artículo 5. Condiciones."
+    ],
+    [
+      "BOE-A-1989-6150",
+      "title1",
+      "art-7",
+      "Artículo 7. Programas de eliminación de la contaminació"
+    ],
+    [
+      "BOE-A-1989-6150",
+      "title1",
+      "art-8",
+      "Artículo 8. Programas para reducir la contaminación."
+    ],
+    [
+      "BOE-A-1992-28826",
+      "title1",
+      "art-2",
+      "Artículo 2. De la aprobación de los estados de gastos e"
+    ],
+    [
+      "BOE-A-2007-19880",
+      "title5",
+      "art-71",
+      "Artículo 71. Pérdida de la condición de alumno."
+    ],
+    [
+      "BOE-A-2007-19880",
+      "title6",
+      "art-117",
+      "Artículo 117. Renuncia a la condición de militar de car"
+    ],
+    [
+      "BOE-A-2025-20206",
+      "title6",
+      "art-66",
+      "Artículo 66. Colaboración de los particulares."
+    ],
+    [
+      "BOE-A-2025-20206",
+      "title8",
+      "art-91",
+      "Artículo 91. Zona de dominio público."
+    ],
+    [
+      "BOE-A-2025-20206",
+      "title8",
+      "art-93",
+      "Artículo 93. Uso de la zona de servidumbre por el Minis"
+    ],
+    [
+      "BOE-A-2025-20206",
+      "title8",
+      "art-98",
+      "Artículo 98. Limitación de accesos."
+    ],
+    [
+      "BOE-A-2025-20206",
+      "title10",
+      "art-124",
+      "Artículo 124. Tipos de expedientes de autorización de o"
+    ],
+    [
+      "BOE-A-2025-20206",
+      "title10",
+      "art-126",
+      "Artículo 126. Documentación a acompañar a la solicitud."
     ]
   ],
   "economica": [
@@ -7167,6 +7251,12 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title4",
       "art-10",
       "Artículo 10. El Consejo Rector."
+    ],
+    [
+      "BOE-A-2021-16231",
+      "title8",
+      "art-44",
+      "Artículo 44. Ayudas destinadas a recuperar el entorno s"
     ]
   ],
   "economias": [
@@ -7229,6 +7319,12 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title4",
       "art-18-bis",
       "Artículo 18 bis. La Dirección de Tecnologías Disruptiva"
+    ],
+    [
+      "BOE-A-2024-22935",
+      "title3",
+      "art-9",
+      "Artículo 9. Medios y servicios digitales comunes y decl"
     ]
   ],
   "eco": [
@@ -8039,6 +8135,36 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title4",
       "art-56",
       "Artículo 56. Contratos de cesión de derechos de usos de"
+    ],
+    [
+      "BOE-A-2025-13409",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2025-13409",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2025-13409",
+      "title4",
+      "art-35",
+      "Artículo 35. Medidas en situaciones de riesgo o de sosp"
+    ],
+    [
+      "BOE-A-2003-10463",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-de-contratos-de-las-ad",
+      "Artículo único. Modificación de la Ley de Contratos de "
+    ],
+    [
+      "BOE-A-2005-20554",
+      "title1",
+      "art-2",
+      "Artículo 2. Funciones."
     ]
   ],
   "economatos": [
@@ -8129,6 +8255,12 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title1",
       "art-3",
       "Artículo 3."
+    ],
+    [
+      "BOE-A-1992-24853",
+      "title1",
+      "art-11",
+      "Artículo 11."
     ]
   ],
   "eclesiastica": [
@@ -8535,6 +8667,90 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title3",
       "art-22",
       "Artículo 22. Solicitud."
+    ],
+    [
+      "BOE-A-2025-13409",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2025-13409",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2025-13409",
+      "title2",
+      "art-3",
+      "Artículo 3. Organización de los controles oficiales."
+    ],
+    [
+      "BOE-A-2025-13409",
+      "title2",
+      "art-4",
+      "Artículo 4. Ejecución de los controles oficiales."
+    ],
+    [
+      "BOE-A-2025-13409",
+      "title2",
+      "art-8",
+      "Artículo 8. Transparencia y confidencialidad de los con"
+    ],
+    [
+      "BOE-A-2025-13409",
+      "title2",
+      "art-12",
+      "Artículo 12. Análisis, ensayo o diagnóstico."
+    ],
+    [
+      "BOE-A-2025-13409",
+      "title2",
+      "art-13",
+      "Artículo 13. Derecho del operador a un segundo dictamen"
+    ],
+    [
+      "BOE-A-2025-13409",
+      "title2",
+      "art-14",
+      "Artículo 14. Revisión documental en el marco del contro"
+    ],
+    [
+      "BOE-A-2025-13409",
+      "title2",
+      "art-15",
+      "Artículo 15. Segundo análisis, ensayo o diagnóstico en "
+    ],
+    [
+      "BOE-A-2025-13409",
+      "title2",
+      "art-16",
+      "Artículo 16. Toma de muestras y análisis, ensayo o diag"
+    ],
+    [
+      "BOE-A-2025-13409",
+      "title2",
+      "art-17",
+      "Artículo 17. Toma de muestras de animales y mercancías "
+    ],
+    [
+      "BOE-A-2025-13409",
+      "title4",
+      "art-35",
+      "Artículo 35. Medidas en situaciones de riesgo o de sosp"
+    ],
+    [
+      "BOE-A-2025-13409",
+      "title4",
+      "art-36",
+      "Artículo 36. Notificación y publicidad de la informació"
+    ],
+    [
+      "BOE-A-1989-6150",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "economizando": [
@@ -8587,6 +8803,12 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title4",
       "art-8",
       "Art. 8.º"
+    ],
+    [
+      "BOE-A-1992-24853",
+      "title1",
+      "art-10",
+      "Artículo 10."
     ]
   ],
   "economato": [
@@ -9849,6 +10071,12 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title9",
       "art-298",
       "Artículo 298. Infracciones relativas al incumplimiento "
+    ],
+    [
+      "BOE-A-2024-22928",
+      "title2",
+      "art-6",
+      "Artículo 6. Excepciones a la aplicación de la franquici"
     ]
   ],
   "ecoturisticas": [
@@ -10181,6 +10409,14 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title13",
       "art-123",
       "Artículo 123. Cuantía y particularidades que afectan al"
+    ]
+  ],
+  "ecs": [
+    [
+      "BOE-A-1995-18266",
+      "title2",
+      "art-14",
+      "Artículo 14. Ultimación del régimen suspensivo."
     ]
   ]
 };

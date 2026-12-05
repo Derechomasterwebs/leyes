@@ -43,6 +43,12 @@ window.BOE_SEARCH_SHARDS["xx"] = {
       "title4",
       "art-22-bis",
       "Artículo 22 bis. Vehículos de movilidad personal."
+    ],
+    [
+      "BOE-A-2023-25758",
+      "title10",
+      "art-105",
+      "Artículo 105. Objeto, ámbito y principios de actuación."
     ]
   ],
   "xxii": [

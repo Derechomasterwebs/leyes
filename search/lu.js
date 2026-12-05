@@ -2021,6 +2021,18 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title1",
       "art-19",
       "Artículo 19. Modificación de la Ley 13/1982, de 7 de ab"
+    ],
+    [
+      "BOE-A-2011-12961",
+      "title4",
+      "art-33",
+      "Artículo 33. Finalidad, ámbito y duración."
+    ],
+    [
+      "BOE-A-2011-12961",
+      "title4",
+      "art-37",
+      "Artículo 37. Estatutos."
     ]
   ],
   "lugares": [
@@ -4323,6 +4335,24 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2021-16231",
+      "title5",
+      "art-28",
+      "Artículo 28. Deducciones fiscales para la recuperación "
+    ],
+    [
+      "BOE-A-2015-3444",
+      "title3",
+      "art-13",
+      "Artículo 13. Dedicación exclusiva al cargo."
+    ],
+    [
+      "BOE-A-2023-25758",
+      "title16",
+      "art-129",
+      "Artículo 129. Modificación de la Ley 49/2002, de 23 de "
     ]
   ],
   "luchar": [
@@ -4427,6 +4457,18 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title5",
       "art-86",
       "Artículo 86. Desarrollo y financiación."
+    ],
+    [
+      "BOE-A-2002-22649",
+      "title3",
+      "art-25",
+      "Artículo 25. Racionalización del uso de medios de defen"
+    ],
+    [
+      "BOE-A-2018-15139",
+      "title1",
+      "articulo-uno-modificacion-de-la-ley-19-1994-de-6-de-julio-de",
+      "Artículo uno. Modificación de la Ley 19/1994, de 6 de j"
     ]
   ],
   "lugano": [
@@ -4599,6 +4641,12 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-29-1994-de-24-de-nov",
       "Artículo primero. Modificación de la Ley 29/1994, de 24"
+    ],
+    [
+      "BOE-A-2023-25766",
+      "title3",
+      "art-15",
+      "Artículo 15. Denuncia."
     ]
   ],
   "lubricantes": [
@@ -4643,6 +4691,12 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title3",
       "art-34",
       "Artículo 34. Medidas de financiación de los costes adic"
+    ],
+    [
+      "BOE-A-1995-18266",
+      "title2",
+      "art-116",
+      "Artículo 116. Porcentajes de pérdidas admisibles en los"
     ]
   ],
   "lubrificantes": [
@@ -5531,6 +5585,12 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2025-20206",
+      "title8",
+      "art-107",
+      "Artículo 107. Afección de la publicidad y carteles info"
     ]
   ],
   "ludica": [
@@ -5559,6 +5619,12 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title7",
       "articulo-cuarenta-y-siete",
       "Artículo cuarenta y siete"
+    ],
+    [
+      "BOE-A-2020-344",
+      "title3",
+      "art-10",
+      "Artículo 10. Competencias profesionales, personales y s"
     ]
   ],
   "lujo": [
@@ -5883,6 +5949,12 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title4",
       "art-81",
       "Art. 81."
+    ],
+    [
+      "BOE-A-2025-20206",
+      "title8",
+      "art-106",
+      "Artículo 106. Rótulos o carteles de actividades mercant"
     ]
   ],
   "luto": [
@@ -5937,6 +6009,12 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title4",
       "art-44",
       "Artículo 44. Normas generales."
+    ],
+    [
+      "BOE-A-2025-20206",
+      "title8",
+      "art-107",
+      "Artículo 107. Afección de la publicidad y carteles info"
     ]
   ],
   "luminosamente": [

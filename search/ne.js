@@ -3517,6 +3517,48 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title6",
       "art-39",
       "Artículo 39. Supervisión del funcionamiento de las enti"
+    ],
+    [
+      "BOE-A-2025-13409",
+      "title2",
+      "art-7",
+      "Artículo 7. Registros escritos de los controles y otras"
+    ],
+    [
+      "BOE-A-2025-13409",
+      "title3",
+      "art-23",
+      "Artículo 23. Registros escritos de los controles y otra"
+    ],
+    [
+      "BOE-A-1991-18227",
+      "title1",
+      "art-3",
+      "Artículo 3."
+    ],
+    [
+      "BOE-A-1995-18266",
+      "title2",
+      "art-27",
+      "Artículo 27. Ventas en ruta."
+    ],
+    [
+      "BOE-A-2015-13057",
+      "title3",
+      "art-130",
+      "Artículo 130. Provisión de primas."
+    ],
+    [
+      "BOE-A-2015-13057",
+      "title3",
+      "art-144",
+      "Artículo 144. Provisión de desviaciones en las operacio"
+    ],
+    [
+      "BOE-A-2023-25758",
+      "title5",
+      "art-61",
+      "Artículo 61. Efectos de las actuaciones por videoconfer"
     ]
   ],
   "necesaria": [
@@ -4721,6 +4763,36 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title1",
       "art-16",
       "Artículo 16. Requisitos de los agentes."
+    ],
+    [
+      "BOE-A-2025-20206",
+      "title4",
+      "art-54",
+      "Artículo 54. Zona de influencia."
+    ],
+    [
+      "BOE-A-2025-20206",
+      "title8",
+      "art-91",
+      "Artículo 91. Zona de dominio público."
+    ],
+    [
+      "BOE-A-2025-20206",
+      "title8",
+      "art-98",
+      "Artículo 98. Limitación de accesos."
+    ],
+    [
+      "BOE-A-2025-20206",
+      "title10",
+      "art-124",
+      "Artículo 124. Tipos de expedientes de autorización de o"
+    ],
+    [
+      "BOE-A-2015-13057",
+      "title6",
+      "art-212",
+      "Artículo 212. Situaciones adversas excepcionales y cont"
     ]
   ],
   "necesario": [
@@ -8967,6 +9039,24 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title5",
       "art-21",
       "Artículo 21. Extinción de autorizaciones de ensayos con"
+    ],
+    [
+      "BOE-A-2002-22649",
+      "title4",
+      "art-57",
+      "Artículo 57. Responsabilidad por infracciones."
+    ],
+    [
+      "BOE-A-2003-10463",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-de-contratos-de-las-ad",
+      "Artículo único. Modificación de la Ley de Contratos de "
+    ],
+    [
+      "BOE-A-2025-20206",
+      "title8",
+      "art-113",
+      "Artículo 113. Sanciones."
     ]
   ],
   "negativa": [
@@ -10815,6 +10905,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title3",
       "art-23",
       "Artículo 23. Personal laboral del sector público estata"
+    ],
+    [
+      "BOE-A-1992-28826",
+      "title3",
+      "art-36",
+      "Artículo 36. Requisitos para la determinación o modific"
     ]
   ],
   "necrofaga": [
@@ -11001,6 +11097,18 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title3",
       "art-4",
       "Artículo 4. Actividades que afectan a la seguridad de l"
+    ],
+    [
+      "BOE-A-2023-25766",
+      "title3",
+      "art-25",
+      "Artículo 25. Especialidades en el caso de servicios anó"
+    ],
+    [
+      "BOE-A-2021-15773",
+      "title1",
+      "art-6",
+      "Artículo 6. Instrucción."
     ]
   ],
   "negociados": [
@@ -11561,6 +11669,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title3",
       "art-44",
       "Artículo 44. Previsiones relativas a la actualización d"
+    ],
+    [
+      "BOE-A-2015-13057",
+      "title3",
+      "art-89",
+      "Artículo 89. Normas sobre inversiones de las entidades "
     ]
   ],
   "negociadora": [
@@ -13869,6 +13983,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title4",
       "art-17",
       "Artículo 17. Utilización del arcén."
+    ],
+    [
+      "BOE-A-2015-3444",
+      "title3",
+      "art-16",
+      "Artículo 16. Declaración de actividades."
     ]
   ],
   "negociar": [
@@ -14327,6 +14447,18 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title5",
       "art-73",
       "Artículo 73. Operaciones por cuenta propia de determina"
+    ],
+    [
+      "BOE-A-2024-3791",
+      "title1",
+      "art-4",
+      "Artículo 4. Dirección General de Estrategia e Innovació"
+    ],
+    [
+      "BOE-A-2023-25758",
+      "title12",
+      "art-114",
+      "Artículo 114. Sistemas y procesos de selección."
     ]
   ],
   "neonato": [
@@ -15617,6 +15749,42 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title10",
       "art-80",
       "Artículo 80. Derecho a la neutralidad de Internet."
+    ],
+    [
+      "BOE-A-2011-12961",
+      "title1",
+      "art-7",
+      "Artículo 7. Neutralidad política y sindical."
+    ],
+    [
+      "BOE-A-2011-12961",
+      "title2",
+      "art-12",
+      "Artículo 12. Libertad de expresión y de información."
+    ],
+    [
+      "BOE-A-2011-12961",
+      "title4",
+      "art-33",
+      "Artículo 33. Finalidad, ámbito y duración."
+    ],
+    [
+      "BOE-A-2011-12961",
+      "title5",
+      "art-52",
+      "Artículo 52. Régimen de derechos fundamentales y libert"
+    ],
+    [
+      "BOE-A-2023-25758",
+      "title3",
+      "art-8",
+      "Artículo 8. Sede judicial electrónica."
+    ],
+    [
+      "BOE-A-2026-16172",
+      "title8",
+      "art-37",
+      "Artículo 37. Atención a personas con discapacidad."
     ]
   ],
   "negociarse": [
@@ -17027,6 +17195,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title5",
       "art-98",
       "Artículo 98. Negociación algorítmica como estrategia de"
+    ],
+    [
+      "BOE-A-2003-10463",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-de-contratos-de-las-ad",
+      "Artículo único. Modificación de la Ley de Contratos de "
     ]
   ],
   "negociaran": [
@@ -17249,6 +17423,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title6",
       "art-62",
       "Artículo 62. Centros de formación y reconocimiento de c"
+    ],
+    [
+      "BOE-A-1991-18227",
+      "title1",
+      "art-15",
+      "Artículo 15."
     ]
   ],
   "negociadores": [
@@ -18089,6 +18269,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title6",
       "art-128",
       "Artículo 128. Mercado objetivo o destinatario de los in"
+    ],
+    [
+      "BOE-A-2015-13057",
+      "title3",
+      "art-147",
+      "Artículo 147. Valoración de activos."
     ]
   ],
   "neta": [
@@ -18547,6 +18733,30 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title5",
       "art-46",
       "Artículo 46. Deuda Pública."
+    ],
+    [
+      "BOE-A-1991-18407",
+      "title1",
+      "art-7",
+      "Art. 7.º Envasado y etiquetado."
+    ],
+    [
+      "BOE-A-1992-28826",
+      "title5",
+      "art-48",
+      "Artículo 48. Deuda Pública."
+    ],
+    [
+      "BOE-A-2018-15139",
+      "title1",
+      "articulo-uno-modificacion-de-la-ley-19-1994-de-6-de-julio-de",
+      "Artículo uno. Modificación de la Ley 19/1994, de 6 de j"
+    ],
+    [
+      "BOE-A-2015-13057",
+      "title3",
+      "art-149",
+      "Artículo 149. Módulo de riesgo de suscripción del segur"
     ]
   ],
   "necesiten": [
@@ -18861,6 +19071,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title4",
       "art-36",
       "Artículo 36. Utilización de los arcenes."
+    ],
+    [
+      "BOE-A-2023-25758",
+      "title5",
+      "art-65",
+      "Artículo 65. Utilización de las salas de vistas virtual"
     ]
   ],
   "netos": [
@@ -19307,6 +19523,36 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title6",
       "art-59",
       "Artículo 59. Reducción por obtención de rendimientos de"
+    ],
+    [
+      "BOE-A-2021-16231",
+      "title2",
+      "art-4",
+      "Artículo 4. Ayudas destinadas a paliar daños personales"
+    ],
+    [
+      "BOE-A-2024-22928",
+      "title2",
+      "art-3",
+      "Artículo 3. Ayudas destinadas a paliar daños personales"
+    ],
+    [
+      "BOE-A-1991-18227",
+      "title1",
+      "art-3",
+      "Artículo 3."
+    ],
+    [
+      "BOE-A-2018-15139",
+      "title1",
+      "articulo-uno-modificacion-de-la-ley-19-1994-de-6-de-julio-de",
+      "Artículo uno. Modificación de la Ley 19/1994, de 6 de j"
+    ],
+    [
+      "BOE-A-2015-13057",
+      "title3",
+      "art-150",
+      "Artículo 150. Módulo de riesgo de suscripción del segur"
     ]
   ],
   "negativos": [
@@ -19777,6 +20023,30 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title4",
       "art-42",
       "Artículo 42. Movimiento y reposición."
+    ],
+    [
+      "BOE-A-2010-10313",
+      "title1",
+      "art-7",
+      "Artículo 7. Gestión."
+    ],
+    [
+      "BOE-A-1991-18227",
+      "title1",
+      "art-3",
+      "Artículo 3."
+    ],
+    [
+      "BOE-A-2015-13057",
+      "title2",
+      "art-35-bis",
+      "Artículo 35 bis. Plataformas colaborativas."
+    ],
+    [
+      "BOE-A-2015-13057",
+      "title3",
+      "art-124",
+      "Artículo 124. Deber particular de información en los se"
     ]
   ],
   "necesitadas": [
@@ -20357,6 +20627,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title4",
       "art-42",
       "Artículo 42. Movimiento y reposición."
+    ],
+    [
+      "BOE-A-2023-25758",
+      "title14",
+      "art-127",
+      "Artículo 127. Nombramiento, duración del nombramiento y"
     ]
   ],
   "negare": [
@@ -20419,6 +20695,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title7",
       "art-75",
       "Artículo 75."
+    ],
+    [
+      "BOE-A-2015-13057",
+      "title4",
+      "art-171",
+      "Artículo 171. Diligencias."
     ]
   ],
   "negocial": [
@@ -20561,6 +20843,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title4",
       "art-61",
       "Artículo 61. Paso de puentes u obras de paso señalizado"
+    ],
+    [
+      "BOE-A-2025-20206",
+      "title7",
+      "art-77",
+      "Artículo 77. Adjudicación de concesiones de áreas de se"
     ]
   ],
   "negar": [
@@ -20665,6 +20953,18 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title4",
       "art-81",
       "Art. 81."
+    ],
+    [
+      "BOE-A-2002-22649",
+      "title4",
+      "art-55",
+      "Artículo 55. Infracciones graves."
+    ],
+    [
+      "BOE-A-2015-13057",
+      "title4",
+      "art-170",
+      "Artículo 170. Excusa, negativa o resistencia a la actua"
     ]
   ],
   "negociable": [
@@ -20989,6 +21289,18 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title4",
       "art-12",
       "Artículo 12. Obras y actividades prohibidas."
+    ],
+    [
+      "BOE-A-2011-13384",
+      "title5",
+      "art-95",
+      "Artículo 95. Gran invalidez."
+    ],
+    [
+      "BOE-A-2026-16172",
+      "title8",
+      "art-36",
+      "Artículo 36. Accesibilidad y lenguaje sencillo y no sex"
     ]
   ],
   "negros": [
@@ -21021,6 +21333,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title1",
       "art-4",
       "Artículo 4. Instalaciones híbridas."
+    ],
+    [
+      "BOE-A-1995-18266",
+      "title2",
+      "art-127",
+      "Artículo 127. Porcentajes de pérdidas admisibles."
     ]
   ],
   "negando": [
@@ -21773,6 +22091,30 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-1992-28826",
+      "title5",
+      "art-48",
+      "Artículo 48. Deuda Pública."
+    ],
+    [
+      "BOE-A-2015-13057",
+      "title3",
+      "art-130",
+      "Artículo 130. Provisión de primas."
+    ],
+    [
+      "BOE-A-2015-13057",
+      "title3",
+      "art-149",
+      "Artículo 149. Módulo de riesgo de suscripción del segur"
+    ],
+    [
+      "BOE-A-2015-13057",
+      "title3",
+      "art-150",
+      "Artículo 150. Módulo de riesgo de suscripción del segur"
     ]
   ],
   "necesitase": [
@@ -21787,6 +22129,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title4",
       "art-104",
       "Artículo 104."
+    ],
+    [
+      "BOE-A-1995-18266",
+      "title2",
+      "art-82",
+      "Artículo 82. Declaración de trabajo."
     ]
   ],
   "negarsele": [
@@ -21941,6 +22289,24 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title3",
       "art-7",
       "Artículo 7. Competencias profesionales, personales y so"
+    ],
+    [
+      "BOE-A-2020-344",
+      "title3",
+      "art-23",
+      "Artículo 23. Relación de cualificaciones y unidades de "
+    ],
+    [
+      "BOE-A-2020-344",
+      "title3",
+      "art-24",
+      "Artículo 24. Entorno profesional, laboral y deportivo d"
+    ],
+    [
+      "BOE-A-2020-344",
+      "title4",
+      "art-25",
+      "Artículo 25. Estructura de los ciclos inicial de grado "
     ]
   ],
   "net": [
@@ -22071,6 +22437,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title1",
       "art-3",
       "Artículo 3. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2018-15139",
+      "title1",
+      "articulo-uno-modificacion-de-la-ley-19-1994-de-6-de-julio-de",
+      "Artículo uno. Modificación de la Ley 19/1994, de 6 de j"
     ]
   ],
   "network": [
@@ -22337,6 +22709,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title3",
       "art-13",
       "Artículo 13. Programa de formación y divulgación."
+    ],
+    [
+      "BOE-A-2018-15139",
+      "title1",
+      "articulo-uno-modificacion-de-la-ley-19-1994-de-6-de-julio-de",
+      "Artículo uno. Modificación de la Ley 19/1994, de 6 de j"
     ]
   ],
   "neumatica": [
@@ -22345,6 +22723,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title6",
       "art-33",
       "Artículo 33. De las embarcaciones de las escuelas."
+    ],
+    [
+      "BOE-A-2015-12739",
+      "title3",
+      "art-20",
+      "Artículo 20. Entorno profesional, laboral y deportivo d"
     ]
   ],
   "neumaticas": [
@@ -22353,6 +22737,18 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title4",
       "art-23",
       "Artículo 23. Vehículos de tracción animal."
+    ],
+    [
+      "BOE-A-2015-12739",
+      "title2",
+      "art-6",
+      "Artículo 6. Especializaciones de los títulos de Técnico"
+    ],
+    [
+      "BOE-A-2015-12739",
+      "title3",
+      "art-21",
+      "Artículo 21. Relación de cualificaciones y unidades de "
     ]
   ],
   "nevada": [
@@ -22381,6 +22777,14 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ]
+  ],
+  "negociabilidad": [
+    [
+      "BOE-A-2015-13057",
+      "title3",
+      "art-90",
+      "Artículo 90. Activos que representan las provisiones té"
     ]
   ]
 };

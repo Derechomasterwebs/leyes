@@ -5027,6 +5027,54 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title7",
       "art-93",
       "Artículo 93. Clases de procedimientos sancionadores."
+    ],
+    [
+      "BOE-A-2007-19880",
+      "title5",
+      "art-54",
+      "Artículo 54. Régimen de los centros docentes militares."
+    ],
+    [
+      "BOE-A-1995-18266",
+      "title2",
+      "art-41",
+      "Artículo 41. El código de actividad y establecimiento."
+    ],
+    [
+      "BOE-A-1995-18266",
+      "title2",
+      "art-43",
+      "Artículo 43. Garantías."
+    ],
+    [
+      "BOE-A-1995-18266",
+      "title2",
+      "art-50",
+      "Artículo 50. Controles contables."
+    ],
+    [
+      "BOE-A-1995-18266",
+      "title2",
+      "art-61",
+      "Artículo 61. Porcentajes de pérdidas."
+    ],
+    [
+      "BOE-A-1995-18266",
+      "title2",
+      "art-116-bis",
+      "Artículo 116 bis. Productos comprendidos en la tarifa 2"
+    ],
+    [
+      "BOE-A-2025-20206",
+      "title7",
+      "art-73",
+      "Artículo 73. Facultades inspectoras en supuestos de exp"
+    ],
+    [
+      "BOE-A-2015-13057",
+      "title5",
+      "art-197",
+      "Artículo 197. Régimen de grupos con gestión centralizad"
     ]
   ],
   "eficiente": [
@@ -11511,6 +11559,18 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-1992-28826",
+      "title7",
+      "art-92",
+      "Artículo 92. Transferencias a Comunidades Autónomas cor"
+    ],
+    [
+      "BOE-A-2015-13057",
+      "title3",
+      "art-75",
+      "Artículo 75. Submódulo de riesgo de renta variable basa"
     ]
   ],
   "efectuara": [
@@ -14115,6 +14175,24 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title8",
       "art-115",
       "Artículo 115. Finalidad."
+    ],
+    [
+      "BOE-A-2002-22649",
+      "title2",
+      "art-9-bis",
+      "Artículo 9 bis. Medidas en caso de especies que tengan "
+    ],
+    [
+      "BOE-A-2003-10463",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-de-contratos-de-las-ad",
+      "Artículo único. Modificación de la Ley de Contratos de "
+    ],
+    [
+      "BOE-A-1992-28826",
+      "title7",
+      "art-90",
+      "Artículo 90. Participación de las Comunidades Autónomas"
     ]
   ],
   "eficaces": [
@@ -14837,6 +14915,12 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title2",
       "art-7",
       "Artículo 7. Controles oficiales y otras actividades ofi"
+    ],
+    [
+      "BOE-A-2024-3790",
+      "title1",
+      "art-7",
+      "Artículo 7. Dirección General de Seguridad Jurídica y F"
     ]
   ],
   "efectuada": [
@@ -16739,6 +16823,12 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title7",
       "art-95",
       "Artículo 95. Procedimiento sancionador ordinario."
+    ],
+    [
+      "BOE-A-1995-18266",
+      "title2",
+      "art-105",
+      "Artículo 105. Proyectos piloto relativos a biocarburant"
     ]
   ],
   "efectue": [
@@ -21639,6 +21729,30 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title4",
       "art-34",
       "Artículo 34. Precauciones previas."
+    ],
+    [
+      "BOE-A-2007-19880",
+      "title6",
+      "art-97",
+      "Artículo 97. Concesión de los ascensos."
+    ],
+    [
+      "BOE-A-1995-18266",
+      "title2",
+      "art-6",
+      "Artículo 6. Normas generales sobre las devoluciones."
+    ],
+    [
+      "BOE-A-2015-13057",
+      "title5",
+      "art-178",
+      "Artículo 178. Acceso a la información y verificación."
+    ],
+    [
+      "BOE-A-2005-14549",
+      "title1",
+      "art-14",
+      "Artículo 14. Cese de los miembros del Consejo."
     ]
   ],
   "eficazmente": [
@@ -21791,6 +21905,18 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title3",
       "art-14",
       "Artículo 14. Disposición de la carga."
+    ],
+    [
+      "BOE-A-2019-2859",
+      "title2",
+      "art-26",
+      "Artículo 26. Requisitos para reconocimiento y obligacio"
+    ],
+    [
+      "BOE-A-2015-13057",
+      "title3",
+      "art-88",
+      "Artículo 88. Documentación de los modelos internos."
     ]
   ],
   "eficientes": [
@@ -22087,6 +22213,18 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title2",
       "art-3",
       "Artículo 3. Principio de desarrollo territorial y urban"
+    ],
+    [
+      "BOE-A-2025-20206",
+      "title4",
+      "art-51",
+      "Artículo 51. Estudios de rentabilidad y viabilidad fina"
+    ],
+    [
+      "BOE-A-2023-25758",
+      "title7",
+      "art-82",
+      "Artículo 82. Sobre las condiciones y licencias de reuti"
     ]
   ],
   "efectuando": [
@@ -22251,6 +22389,30 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title4",
       "art-36",
       "Artículo 36. Vehículo adelantado."
+    ],
+    [
+      "BOE-A-2024-3791",
+      "title1",
+      "art-6",
+      "Artículo 6. Dirección General de Infraestructura."
+    ],
+    [
+      "BOE-A-2024-3790",
+      "title1",
+      "art-5",
+      "Artículo 5. Gerencias Territoriales del Ministerio de l"
+    ],
+    [
+      "BOE-A-2015-13057",
+      "title2",
+      "art-15",
+      "Artículo 15. Socios. Evaluación de la adquisición de pa"
+    ],
+    [
+      "BOE-A-2015-13057",
+      "title6",
+      "art-217",
+      "Artículo 217. Intervención en la liquidación."
     ]
   ],
   "efectuarlas": [
@@ -22431,6 +22593,18 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title7",
       "art-125",
       "Artículo 125. Retenciones a practicar a las Entidades l"
+    ],
+    [
+      "BOE-A-1991-18227",
+      "title1",
+      "art-19",
+      "Artículo 19."
+    ],
+    [
+      "BOE-A-1995-18266",
+      "title2",
+      "art-26",
+      "Artículo 26. Marcas fiscales."
     ]
   ],
   "efluente": [
@@ -22645,6 +22819,12 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title6",
       "art-36",
       "Artículo 36. Derechos y obligaciones del transportista."
+    ],
+    [
+      "BOE-A-2003-21340",
+      "title2",
+      "art-9",
+      "Artículo 9. Relaciones interprofesionales y trabajo en "
     ]
   ],
   "efe": [
@@ -22793,6 +22973,12 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title5",
       "art-26",
       "Artículo 26. Medidas específicas que deben cumplir los "
+    ],
+    [
+      "BOE-A-2025-13409",
+      "title5",
+      "art-40",
+      "Artículo 40. Comisión Nacional de Coordinación del Plan"
     ]
   ],
   "eficiencias": [

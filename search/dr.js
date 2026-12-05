@@ -67,6 +67,12 @@ window.BOE_SEARCH_SHARDS["dr"] = {
       "title24",
       "art-17-4",
       "Artículo 17. Zonas de protección de hábitats y especies"
+    ],
+    [
+      "BOE-A-1995-18266",
+      "title2",
+      "art-104",
+      "Artículo 104. Operaciones de dragado."
     ]
   ],
   "drogas": [
@@ -375,6 +381,18 @@ window.BOE_SEARCH_SHARDS["dr"] = {
       "title7",
       "art-98",
       "Artículo 98. Infracciones."
+    ],
+    [
+      "BOE-A-1992-28826",
+      "title3",
+      "art-29",
+      "Artículo 29. Retribuciones de los miembros de las Carre"
+    ],
+    [
+      "BOE-A-2007-19880",
+      "title6",
+      "art-83",
+      "Artículo 83. Expediente de aptitud psicofísica."
     ]
   ],
   "dramaticos": [
@@ -583,6 +601,54 @@ window.BOE_SEARCH_SHARDS["dr"] = {
       "title22",
       "art-46-2",
       "Artículo 46. Riesgo de inundación y planificación terri"
+    ],
+    [
+      "BOE-A-2025-20206",
+      "title4",
+      "art-31",
+      "Artículo 31. Anteproyectos."
+    ],
+    [
+      "BOE-A-2025-20206",
+      "title7",
+      "art-79",
+      "Artículo 79. Proyecto."
+    ],
+    [
+      "BOE-A-2025-20206",
+      "title8",
+      "art-83",
+      "Artículo 83. Zonas de protección de la carretera."
+    ],
+    [
+      "BOE-A-2025-20206",
+      "title8",
+      "art-91",
+      "Artículo 91. Zona de dominio público."
+    ],
+    [
+      "BOE-A-2025-20206",
+      "title8",
+      "art-93",
+      "Artículo 93. Uso de la zona de servidumbre por el Minis"
+    ],
+    [
+      "BOE-A-2025-20206",
+      "title10",
+      "art-122",
+      "Artículo 122. Consideraciones generales de la autorizac"
+    ],
+    [
+      "BOE-A-2025-20206",
+      "title10",
+      "art-124",
+      "Artículo 124. Tipos de expedientes de autorización de o"
+    ],
+    [
+      "BOE-A-2025-20206",
+      "title10",
+      "art-126",
+      "Artículo 126. Documentación a acompañar a la solicitud."
     ]
   ],
   "dragados": [
@@ -651,6 +717,12 @@ window.BOE_SEARCH_SHARDS["dr"] = {
       "title16",
       "art-15-9",
       "Artículo 15. Perímetros de protección."
+    ],
+    [
+      "BOE-A-1989-6150",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "dramaticas": [
@@ -781,6 +853,12 @@ window.BOE_SEARCH_SHARDS["dr"] = {
       "title5",
       "art-59",
       "Artículo 59. Personas destinatarias."
+    ],
+    [
+      "BOE-A-2011-13384",
+      "title5",
+      "art-105",
+      "Artículo 105. Programas sociosanitarios."
     ]
   ],
   "droga": [
@@ -895,6 +973,14 @@ window.BOE_SEARCH_SHARDS["dr"] = {
       "title31",
       "art-59-2",
       "Artículo 59. Medidas relativas al control de la expansi"
+    ]
+  ],
+  "dragon": [
+    [
+      "BOE-A-2015-12739",
+      "title2",
+      "art-6",
+      "Artículo 6. Especializaciones de los títulos de Técnico"
     ]
   ]
 };

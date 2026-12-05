@@ -8,5 +8,13 @@ window.BOE_SEARCH_SHARDS["ft"] = {
       "art-18",
       "Artículo 18. Medidas de prevención."
     ]
+  ],
+  "ftalico": [
+    [
+      "BOE-A-1995-18266",
+      "title2",
+      "art-116",
+      "Artículo 116. Porcentajes de pérdidas admisibles en los"
+    ]
   ]
 };

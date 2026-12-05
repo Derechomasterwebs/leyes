@@ -257,6 +257,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title6",
       "art-92",
       "Artículo 92. Coeficientes correctores de aplicación a l"
+    ],
+    [
+      "BOE-A-1992-28826",
+      "title1",
+      "art-6",
+      "Artículo 6. De los presupuestos de los Entes referidos "
     ]
   ],
   "rios": [
@@ -697,6 +703,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title34",
       "art-21-9",
       "Artículo 21. Medidas relativas a los aprovechamientos d"
+    ],
+    [
+      "BOE-A-2020-344",
+      "title3",
+      "art-22",
+      "Artículo 22. Competencias profesionales, personales y s"
     ]
   ],
   "riesgo": [
@@ -1747,6 +1759,18 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title5",
       "art-21",
       "Artículo 21. Régimen sancionador."
+    ],
+    [
+      "BOE-A-1992-28826",
+      "title6",
+      "art-74",
+      "Artículo 74. Impuestos sobre Bienes Inmuebles."
+    ],
+    [
+      "BOE-A-2015-3444",
+      "title4",
+      "art-21",
+      "Artículo 21. Registros."
     ]
   ],
   "rinones": [
@@ -2803,6 +2827,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title2",
       "art-10",
       "Artículo 10. Controladores autorizados."
+    ],
+    [
+      "BOE-A-2023-25758",
+      "title7",
+      "art-81",
+      "Artículo 81. Del Portal de datos de la Administración d"
     ]
   ],
   "ritmo": [
@@ -2925,6 +2955,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title1",
       "art-12",
       "Artículo 12. De la Seguridad Social."
+    ],
+    [
+      "BOE-A-2002-22649",
+      "title2",
+      "art-15",
+      "Artículo 15. Calificación de utilidad pública de la luc"
     ]
   ],
   "rigen": [
@@ -3599,6 +3635,24 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title2",
       "art-1",
       "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2025-13409",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2011-12961",
+      "title3",
+      "art-19",
+      "Artículo 19. Formación y perfeccionamiento."
+    ],
+    [
+      "BOE-A-2015-13057",
+      "title6",
+      "art-217",
+      "Artículo 217. Intervención en la liquidación."
     ]
   ],
   "rige": [
@@ -4129,6 +4183,54 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title4",
       "art-12",
       "Artículo 12. Obras y actividades prohibidas."
+    ],
+    [
+      "BOE-A-2003-21340",
+      "title2",
+      "art-5",
+      "Artículo 5. Principios generales de la relación entre l"
+    ],
+    [
+      "BOE-A-2024-3791",
+      "title1",
+      "art-2",
+      "Artículo 2. Fuerzas Armadas."
+    ],
+    [
+      "BOE-A-2007-19880",
+      "title1",
+      "art-3",
+      "Artículo 3. Vinculación con las Fuerzas Armadas."
+    ],
+    [
+      "BOE-A-2024-22935",
+      "title2",
+      "art-4",
+      "Artículo 4. La Agencia Estatal de Administración Digita"
+    ],
+    [
+      "BOE-A-2015-13057",
+      "title2",
+      "art-36",
+      "Artículo 36. Autorización de sucursales de entidades as"
+    ],
+    [
+      "BOE-A-2015-13057",
+      "title2",
+      "art-41",
+      "Artículo 41. Régimen especial de establecimiento de suc"
+    ],
+    [
+      "BOE-A-2015-13057",
+      "title3",
+      "art-125",
+      "Artículo 125. Deber particular de información en los se"
+    ],
+    [
+      "BOE-A-2015-13057",
+      "title3",
+      "art-126",
+      "Artículo 126. Deber particular de información en los se"
     ]
   ],
   "rijan": [
@@ -4377,6 +4479,36 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title1",
       "art-26",
       "Artículo 26. Denegación de la autorización."
+    ],
+    [
+      "BOE-A-2003-10463",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-de-contratos-de-las-ad",
+      "Artículo único. Modificación de la Ley de Contratos de "
+    ],
+    [
+      "BOE-A-2025-20206",
+      "title7",
+      "art-78",
+      "Artículo 78. Áreas de servicio promovidas por terceros."
+    ],
+    [
+      "BOE-A-2015-13057",
+      "title2",
+      "art-40",
+      "Artículo 40. Información a la Comisión Europea y a otro"
+    ],
+    [
+      "BOE-A-2026-16172",
+      "title2",
+      "art-4",
+      "Artículo 4. Funciones."
+    ],
+    [
+      "BOE-A-2026-16172",
+      "title3",
+      "art-14",
+      "Artículo 14. Dirección de prevención, estudios y estadí"
     ]
   ],
   "riego": [
@@ -4919,6 +5051,24 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title4",
       "art-60",
       "Artículo 60. Nuevas actuaciones en relación con el cost"
+    ],
+    [
+      "BOE-A-2025-20206",
+      "title6",
+      "art-65",
+      "Artículo 65. Convenios con el sector público y otros or"
+    ],
+    [
+      "BOE-A-2025-20206",
+      "title10",
+      "art-124",
+      "Artículo 124. Tipos de expedientes de autorización de o"
+    ],
+    [
+      "BOE-A-2018-15139",
+      "title1",
+      "articulo-uno-modificacion-de-la-ley-19-1994-de-6-de-julio-de",
+      "Artículo uno. Modificación de la Ley 19/1994, de 6 de j"
     ]
   ],
   "rinde": [
@@ -5121,6 +5271,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title1",
       "art-2",
       "Artículo 2. Régimen jurídico."
+    ],
+    [
+      "BOE-A-2025-20206",
+      "title7",
+      "art-76",
+      "Artículo 76. Localización y servicios."
     ]
   ],
   "rite": [
@@ -5347,6 +5503,18 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title2",
       "art-13",
       "Artículo 13. Tipo impositivo del Impuesto Especial sobr"
+    ],
+    [
+      "BOE-A-1995-18266",
+      "title5",
+      "art-145",
+      "Artículo 145. Procedimiento para la aplicación de la re"
+    ],
+    [
+      "BOE-A-1995-18266",
+      "title5",
+      "art-146",
+      "Artículo 146. Inscripción en el Registro territorial."
     ]
   ],
   "rigiendo": [
@@ -5623,6 +5791,18 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title1",
       "art-5",
       "Artículo 5. Grupos y tipos de productos fertilizantes."
+    ],
+    [
+      "BOE-A-1995-18266",
+      "title2",
+      "art-82",
+      "Artículo 82. Declaración de trabajo."
+    ],
+    [
+      "BOE-A-1995-18266",
+      "title2",
+      "art-84",
+      "Artículo 84. Prevenciones generales en la fabricación d"
     ]
   ],
   "riadas": [
@@ -6547,6 +6727,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title4",
       "articulo-setenta-y-uno",
       "Artículo setenta y uno."
+    ],
+    [
+      "BOE-A-2003-21340",
+      "title2",
+      "art-4",
+      "Artículo 4. Principios generales."
     ]
   ],
   "ritmos": [
@@ -6659,6 +6845,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title1",
       "articulo-segundo",
       "Artículo segundo."
+    ],
+    [
+      "BOE-A-1992-24853",
+      "title1",
+      "art-8",
+      "Artículo 8."
     ]
   ],
   "riia": [
@@ -6791,6 +6983,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title4",
       "art-95",
       "Artículo 95. Obligaciones de los usuarios y titulares d"
+    ],
+    [
+      "BOE-A-2003-21340",
+      "title5",
+      "art-44",
+      "Artículo 44. Publicidad del ejercicio profesional priva"
     ]
   ],
   "rina": [
@@ -6897,6 +7095,36 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title4",
       "art-54",
       "Artículo 54. De la Comisión Permanente de la Sequía de "
+    ],
+    [
+      "BOE-A-1992-28426",
+      "title2",
+      "art-2",
+      "Artículo 2. Transferencia de competencias exclusivas."
+    ],
+    [
+      "BOE-A-1992-28426",
+      "title2",
+      "art-3",
+      "Artículo 3. Transferencia de competencias de desarrollo"
+    ],
+    [
+      "BOE-A-1992-28426",
+      "title2",
+      "art-4",
+      "Artículo 4. Transferencia de competencias de ejecución."
+    ],
+    [
+      "BOE-A-1992-28426",
+      "title3",
+      "art-19",
+      "Artículo 19. Transferencia de la competencia de desarro"
+    ],
+    [
+      "BOE-A-1992-28826",
+      "title7",
+      "art-89",
+      "Artículo 89. Porcentajes definitivos de participación d"
     ]
   ],
   "rico": [
@@ -7161,6 +7389,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title2",
       "art-3",
       "Art. 3. Definiciones."
+    ],
+    [
+      "BOE-A-1995-18266",
+      "title2",
+      "art-81",
+      "Artículo 81. Instalación de fábricas."
     ]
   ],
   "rigidas": [
@@ -7181,6 +7415,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title31",
       "art-35-7",
       "Artículo 35. Criterios generales de diseño para obras d"
+    ],
+    [
+      "BOE-A-1995-18266",
+      "title2",
+      "art-81",
+      "Artículo 81. Instalación de fábricas."
     ]
   ],
   "riaza": [
@@ -7301,6 +7541,14 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title1",
       "art-3",
       "Artículo 3. Calificación sanitaria de explotaciones."
+    ]
+  ],
+  "rizomas": [
+    [
+      "BOE-A-2002-22649",
+      "title5",
+      "art-67",
+      "Artículo 67. Hecho imponible y cuantías."
     ]
   ]
 };

@@ -421,6 +421,12 @@ window.BOE_SEARCH_SHARDS["ja"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2025-20206",
+      "title9",
+      "art-115",
+      "Artículo 115. Travesías."
     ]
   ],
   "jazz": [
@@ -925,6 +931,12 @@ window.BOE_SEARCH_SHARDS["ja"] = {
       "title6",
       "art-63",
       "Artículo 63. Prestación farmacéutica."
+    ],
+    [
+      "BOE-A-2011-13384",
+      "title5",
+      "art-76",
+      "Artículo 76. Contenido de la prestación farmacéutica."
     ]
   ],
   "jauria": [

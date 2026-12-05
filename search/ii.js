@@ -1588,5 +1588,13 @@ window.BOE_SEARCH_SHARDS["ii"] = {
       "art-2",
       "Artículo 2. Ámbito de aplicación y Iímites."
     ]
+  ],
+  "iintjn": [
+    [
+      "BOE-A-2026-16661",
+      "title4",
+      "art-14",
+      "Artículo 14. Planes de inversión de transporte y autori"
+    ]
   ]
 };

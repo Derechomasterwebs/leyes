@@ -113,6 +113,18 @@ window.BOE_SEARCH_SHARDS["hf"] = {
       "title4",
       "art-25",
       "Artículo 25. Ayuda extraordinaria y temporal para sufra"
+    ],
+    [
+      "BOE-A-2024-22928",
+      "title3",
+      "art-13",
+      "Artículo 13. Reducciones fiscales especiales para las a"
+    ],
+    [
+      "BOE-A-2024-22928",
+      "title3",
+      "art-17",
+      "Artículo 17. Excepciones a la extensión de plazos para "
     ]
   ]
 };

@@ -1773,6 +1773,30 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title8",
       "art-4-2",
       "Artículo 4. Uso de las vías."
+    ],
+    [
+      "BOE-A-1995-18266",
+      "title2",
+      "art-120",
+      "Artículo 120. Órganos administrativos competentes."
+    ],
+    [
+      "BOE-A-2011-13384",
+      "title3",
+      "art-40",
+      "Artículo 40. Prelación de créditos."
+    ],
+    [
+      "BOE-A-2015-13057",
+      "title3",
+      "art-85",
+      "Artículo 85. Normas de calibración de los modelos inter"
+    ],
+    [
+      "BOE-A-2023-25758",
+      "title4",
+      "art-40",
+      "Artículo 40. Documento original y copias electrónicas."
     ]
   ],
   "gobernanza": [
@@ -2273,6 +2297,48 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title6",
       "art-36",
       "Artículo 36. Acreditación de la verificación de las car"
+    ],
+    [
+      "BOE-A-2024-3790",
+      "title1",
+      "art-6",
+      "Artículo 6. Dirección General de Transformación Digital"
+    ],
+    [
+      "BOE-A-2024-22935",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2024-22935",
+      "title2",
+      "art-3",
+      "Artículo 3. Comisión de Estrategia Sobre Tecnologías de"
+    ],
+    [
+      "BOE-A-2015-13057",
+      "title5",
+      "art-182",
+      "Artículo 182. Publicidad de la estructura del grupo."
+    ],
+    [
+      "BOE-A-2023-25758",
+      "title8",
+      "art-86",
+      "Artículo 86. Relaciones con otros órganos."
+    ],
+    [
+      "BOE-A-2026-16172",
+      "title3",
+      "art-14",
+      "Artículo 14. Dirección de prevención, estudios y estadí"
+    ],
+    [
+      "BOE-A-2026-16172",
+      "title7",
+      "art-33",
+      "Artículo 33. Colaboración."
     ]
   ],
   "gozando": [
@@ -2499,6 +2565,12 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title6",
       "art-84",
       "Artículo 84. Impuesto Especial sobre la Electricidad."
+    ],
+    [
+      "BOE-A-1995-18266",
+      "title5",
+      "art-145",
+      "Artículo 145. Procedimiento para la aplicación de la re"
     ]
   ],
   "gobiernos": [
@@ -2789,6 +2861,12 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title5",
       "art-40",
       "Artículo 40. Vehículos en régimen de matrícula turístic"
+    ],
+    [
+      "BOE-A-2007-19880",
+      "title6",
+      "art-109",
+      "Artículo 109. Situación de servicios especiales."
     ]
   ],
   "goce": [
@@ -3019,6 +3097,12 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-29-1994-de-24-de-nov",
       "Artículo primero. Modificación de la Ley 29/1994, de 24"
+    ],
+    [
+      "BOE-A-1995-18266",
+      "title2",
+      "art-69",
+      "Artículo 69. Supuestos de no sujeción."
     ]
   ],
   "gozara": [
@@ -3725,6 +3809,12 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title3",
       "art-7-bis",
       "Artículo 7 bis. Respeto al derecho a la familia, al hog"
+    ],
+    [
+      "BOE-A-1992-24853",
+      "title1",
+      "art-2",
+      "Artículo 2."
     ]
   ],
   "goza": [
@@ -3835,6 +3925,12 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title7",
       "art-64",
       "Artículo 64. Reconocimiento del papel y la relevancia d"
+    ],
+    [
+      "BOE-A-2015-13057",
+      "title3",
+      "art-153",
+      "Artículo 153. Módulo de riesgo de incumplimiento de la "
     ]
   ],
   "gocen": [
@@ -4325,6 +4421,18 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title3",
       "art-14",
       "Artículo 14. Autorización de productores."
+    ],
+    [
+      "BOE-A-2021-15773",
+      "title1",
+      "art-6",
+      "Artículo 6. Instrucción."
+    ],
+    [
+      "BOE-A-2021-15773",
+      "title1",
+      "art-7",
+      "Artículo 7. Resolución."
     ]
   ],
   "goya": [
@@ -4747,6 +4855,12 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title4",
       "art-30",
       "Artículo 30. Ayudas a los servicios de transporte marít"
+    ],
+    [
+      "BOE-A-2018-15139",
+      "title1",
+      "articulo-uno-modificacion-de-la-ley-19-1994-de-6-de-julio-de",
+      "Artículo uno. Modificación de la Ley 19/1994, de 6 de j"
     ]
   ],
   "gondola": [
@@ -5381,6 +5495,12 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title5",
       "art-25",
       "Artículo 25. Autorizaciones para navegar durante la tra"
+    ],
+    [
+      "BOE-A-2015-12739",
+      "title3",
+      "art-15",
+      "Artículo 15. Competencia general del ciclo final de gra"
     ]
   ],
   "gotas": [
@@ -5389,6 +5509,14 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ]
+  ],
+  "goteros": [
+    [
+      "BOE-A-2025-20206",
+      "title10",
+      "art-124",
+      "Artículo 124. Tipos de expedientes de autorización de o"
     ]
   ]
 };

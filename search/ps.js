@@ -139,6 +139,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title9",
       "art-80",
       "Artículo 80. Garantías en la publicidad de medicamentos"
+    ],
+    [
+      "BOE-A-2007-19880",
+      "title6",
+      "art-83",
+      "Artículo 83. Expediente de aptitud psicofísica."
     ]
   ],
   "psicologicos": [
@@ -413,6 +419,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title3",
       "art-15",
       "Artículo 15. Atención, tratamiento y orientación psicol"
+    ],
+    [
+      "BOE-A-2021-16231",
+      "title9",
+      "art-51",
+      "Artículo 51. Subvención extraordinaria para atender a v"
     ]
   ],
   "psiquiatricos": [
@@ -657,6 +669,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title5",
       "art-102",
       "Artículo 102. Medidas cautelares."
+    ],
+    [
+      "BOE-A-2007-19880",
+      "title7",
+      "art-131",
+      "Artículo 131. Activación de reservistas voluntarios."
     ]
   ],
   "psicologos": [
@@ -677,6 +695,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title3",
       "art-19-bis",
       "Artículo 19 bis. Derecho a la atención sanitaria."
+    ],
+    [
+      "BOE-A-2003-21340",
+      "title2",
+      "art-6",
+      "Artículo 6. Licenciados sanitarios."
     ]
   ],
   "psicologico": [
@@ -811,6 +835,24 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title1",
       "art-5",
       "Artículo 5. Modificación de la Ley 30/1979, de 27 de oc"
+    ],
+    [
+      "BOE-A-2021-16231",
+      "title9",
+      "art-50",
+      "Artículo 50. Subvención para financiar prestaciones bás"
+    ],
+    [
+      "BOE-A-2024-3791",
+      "title1",
+      "art-14",
+      "Artículo 14. Inspección General de Sanidad de la Defens"
+    ],
+    [
+      "BOE-A-2026-16172",
+      "title3",
+      "art-13",
+      "Artículo 13. Dirección de atención a víctimas de discri"
     ]
   ],
   "psiquico": [
@@ -1119,6 +1161,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title4",
       "art-21",
       "Artículo 21. Límites de velocidad."
+    ],
+    [
+      "BOE-A-2003-21340",
+      "title2",
+      "art-7",
+      "Artículo 7. Diplomados sanitarios."
     ]
   ],
   "psiquicos": [
@@ -1267,6 +1315,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title4",
       "art-22",
       "Art. 22."
+    ],
+    [
+      "BOE-A-2023-25758",
+      "title12",
+      "art-114",
+      "Artículo 114. Sistemas y procesos de selección."
     ]
   ],
   "ps40": [
@@ -1417,6 +1471,24 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title5",
       "art-26",
       "Artículo 26. Validez de los títulos y tarjetas."
+    ],
+    [
+      "BOE-A-2007-19880",
+      "title6",
+      "art-79",
+      "Artículo 79. Historial militar."
+    ],
+    [
+      "BOE-A-2007-19880",
+      "title6",
+      "art-83",
+      "Artículo 83. Expediente de aptitud psicofísica."
+    ],
+    [
+      "BOE-A-2011-13384",
+      "title5",
+      "art-94",
+      "Artículo 94. Incapacidad permanente."
     ]
   ],
   "psicofisicas": [
@@ -1533,6 +1605,72 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title6",
       "art-70",
       "Artículo 70. Pérdida de vigencia por desaparición de lo"
+    ],
+    [
+      "BOE-A-2007-19880",
+      "title5",
+      "art-56",
+      "Artículo 56. Requisitos generales para el ingreso en lo"
+    ],
+    [
+      "BOE-A-2007-19880",
+      "title5",
+      "art-71",
+      "Artículo 71. Pérdida de la condición de alumno."
+    ],
+    [
+      "BOE-A-2007-19880",
+      "title6",
+      "art-83",
+      "Artículo 83. Expediente de aptitud psicofísica."
+    ],
+    [
+      "BOE-A-2007-19880",
+      "title6",
+      "art-85",
+      "Artículo 85. Finalidad de las evaluaciones."
+    ],
+    [
+      "BOE-A-2007-19880",
+      "title6",
+      "art-86",
+      "Artículo 86. Normas generales de las evaluaciones."
+    ],
+    [
+      "BOE-A-2007-19880",
+      "title6",
+      "art-101",
+      "Artículo 101. Provisión de destinos."
+    ],
+    [
+      "BOE-A-2007-19880",
+      "title6",
+      "art-114",
+      "Artículo 114. Pase a retiro."
+    ],
+    [
+      "BOE-A-2007-19880",
+      "title6",
+      "art-118",
+      "Artículo 118. Finalización y resolución de compromisos "
+    ],
+    [
+      "BOE-A-2007-19880",
+      "title6",
+      "art-120",
+      "Artículo 120. Evaluaciones para determinar si existe in"
+    ],
+    [
+      "BOE-A-2007-19880",
+      "title6",
+      "art-121",
+      "Artículo 121. Insuficiencia de condiciones psicofísicas"
+    ],
+    [
+      "BOE-A-2007-19880",
+      "title7",
+      "art-139",
+      "Artículo 139. Activación de los reservistas obligatorio"
     ]
   ],
   "psiquiatrico": [
@@ -1577,6 +1715,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title7",
       "art-114",
       "Artículo 114. Determinación de las entregas a cuenta."
+    ],
+    [
+      "BOE-A-1992-28826",
+      "title7",
+      "art-81",
+      "Artículo 81. Participación de las provincias, Comunidad"
     ]
   ],
   "psicosocial": [
@@ -1773,6 +1917,30 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title3",
       "art-11",
       "Artículo 11. Competencias profesionales, personales y s"
+    ],
+    [
+      "BOE-A-2007-19880",
+      "title6",
+      "art-83",
+      "Artículo 83. Expediente de aptitud psicofísica."
+    ],
+    [
+      "BOE-A-2007-19880",
+      "title6",
+      "art-120",
+      "Artículo 120. Evaluaciones para determinar si existe in"
+    ],
+    [
+      "BOE-A-2007-19880",
+      "title6",
+      "art-121",
+      "Artículo 121. Insuficiencia de condiciones psicofísicas"
+    ],
+    [
+      "BOE-A-2007-19880",
+      "title7",
+      "art-139",
+      "Artículo 139. Activación de los reservistas obligatorio"
     ]
   ],
   "psicopedagogia": [
@@ -1821,6 +1989,18 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title3",
       "art-47",
       "Artículo 47. Formación en Odontología."
+    ],
+    [
+      "BOE-A-2007-19880",
+      "title4",
+      "art-39",
+      "Artículo 39. Cuerpo Militar de Sanidad."
+    ],
+    [
+      "BOE-A-2010-8698",
+      "title2",
+      "art-28",
+      "Artículo 28. Escala de oficiales."
     ]
   ],
   "psicofarmacos": [
@@ -1893,6 +2073,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title6",
       "art-57",
       "Artículo 57. Contenido de las prestaciones sanitarias."
+    ],
+    [
+      "BOE-A-2011-13384",
+      "title5",
+      "art-68",
+      "Artículo 68. Contenido de la asistencia sanitaria por e"
     ]
   ],
   "psiquiatria": [
@@ -1935,6 +2121,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title6",
       "art-57",
       "Artículo 57. Contenido de las prestaciones sanitarias."
+    ],
+    [
+      "BOE-A-2011-13384",
+      "title5",
+      "art-68",
+      "Artículo 68. Contenido de la asistencia sanitaria por e"
     ]
   ],
   "psicogeriatria": [
@@ -1987,6 +2179,18 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title13",
       "art-123",
       "Artículo 123. Cuantía y particularidades que afectan al"
+    ],
+    [
+      "BOE-A-2020-16834",
+      "title1",
+      "art-13",
+      "Artículo 13. Inspección."
+    ],
+    [
+      "BOE-A-2011-13384",
+      "title5",
+      "art-80",
+      "Artículo 80. Talonarios de recetas."
     ]
   ],
   "psitacidas": [
@@ -2027,6 +2231,22 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title4",
       "art-22",
       "Artículo 22. Realización de los reconocimientos psicofí"
+    ]
+  ],
+  "psicologo": [
+    [
+      "BOE-A-2007-19880",
+      "title4",
+      "art-39",
+      "Artículo 39. Cuerpo Militar de Sanidad."
+    ]
+  ],
+  "psicometricas": [
+    [
+      "BOE-A-2023-25758",
+      "title12",
+      "art-114",
+      "Artículo 114. Sistemas y procesos de selección."
     ]
   ]
 };

@@ -80,5 +80,13 @@ window.BOE_SEARCH_SHARDS["rc"] = {
       "art-21-11",
       "Artículo 21. Sistema Júcar."
     ]
+  ],
+  "rc0": [
+    [
+      "BOE-A-1992-28826",
+      "title7",
+      "art-80",
+      "Artículo 80. Participación de los municipios en los tri"
+    ]
   ]
 };

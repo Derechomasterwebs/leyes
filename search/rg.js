@@ -22,5 +22,13 @@ window.BOE_SEARCH_SHARDS["rg"] = {
       "art-9",
       "Artículo 9. Registro General de la Flota Pesquera."
     ]
+  ],
+  "rglamento": [
+    [
+      "BOE-A-1995-18266",
+      "title2",
+      "art-97",
+      "Artículo 97. Circulación."
+    ]
   ]
 };

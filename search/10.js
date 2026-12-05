@@ -15,6 +15,12 @@ window.BOE_SEARCH_SHARDS["10"] = {
       "title4",
       "art-21",
       "Artículo 21. Línea de ayudas directas a empresas y prof"
+    ],
+    [
+      "BOE-A-2024-22928",
+      "title3",
+      "art-11",
+      "Artículo 11. Línea de ayudas directas a empresas y prof"
     ]
   ],
   "10mee": [

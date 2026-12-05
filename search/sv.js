@@ -7,6 +7,12 @@ window.BOE_SEARCH_SHARDS["sv"] = {
       "title2",
       "art-129",
       "Artículo 129. Normas de procedimiento, autenticación y "
+    ],
+    [
+      "BOE-A-2024-22928",
+      "title4",
+      "art-26",
+      "Artículo 26. Medidas para la tramitación de determinado"
     ]
   ],
   "svd": [

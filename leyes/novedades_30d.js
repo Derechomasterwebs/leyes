@@ -1,9 +1,9 @@
 // Notificaciones de cambios normativos (últimos 30 días y vacatio legis próxima).
 window.BOE_NOVEDADES_30D = {
-  "generado": "2026-12-05T01:02:22.579989+00:00",
+  "generado": "2026-12-05T01:32:38.666143+00:00",
   "desde": "2026-11-05",
   "hasta": "2026-12-05",
-  "total": 81,
+  "total": 83,
   "items": [
     {
       "idBoe": "BOE-A-2026-24928",
@@ -460,6 +460,30 @@ window.BOE_NOVEDADES_30D = {
       "modificados": 0,
       "cambios": [],
       "indiceScript": "leyes/BOE-A-2026-19846/indice.js"
+    },
+    {
+      "idBoe": "BOE-A-1999-345",
+      "titulo": "Real Decreto 2665/1998, de 11 de diciembre, por el que se completa el Real Decreto 487/1998, de 27 de marzo, sobre reconocimiento, como cotizados a la Seguridad Social, de los períodos de actividad sacerdotal o religiosa a los sacerdotes y religiosos o religiosas de la Iglesia Católica secularizados.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "tipo": "proxima_entrada_vigor",
+      "fecha": "2026-12-25",
+      "totalArticulos": 4,
+      "modificados": 0,
+      "cambios": [],
+      "indiceScript": "leyes/BOE-A-1999-345/indice.js"
+    },
+    {
+      "idBoe": "BOE-A-1998-8424",
+      "titulo": "Real Decreto 487/1998, de 27 de marzo, sobre reconocimiento, como cotizados a la Seguridad Social, de períodos de actividad sacerdotal o religiosa de los sacerdotes y religiosos o religiosas de la Iglesia Católica secularizados.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "tipo": "proxima_entrada_vigor",
+      "fecha": "2026-12-25",
+      "totalArticulos": 5,
+      "modificados": 0,
+      "cambios": [],
+      "indiceScript": "leyes/BOE-A-1998-8424/indice.js"
     },
     {
       "idBoe": "BOE-A-2026-24315",

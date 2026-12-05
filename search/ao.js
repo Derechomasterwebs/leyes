@@ -59,6 +59,12 @@ window.BOE_SEARCH_SHARDS["ao"] = {
       "title4",
       "art-38",
       "Artículo 38. Organizaciones No Gubernamentales para el "
+    ],
+    [
+      "BOE-A-2010-10313",
+      "title1",
+      "art-12",
+      "Artículo 12. Recursos del FIEM."
     ]
   ],
   "aotds": [

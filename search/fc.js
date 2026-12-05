@@ -326,5 +326,13 @@ window.BOE_SEARCH_SHARDS["fc"] = {
       "art-69",
       "Artículo 69. Amortización acelerada de determinados veh"
     ]
+  ],
+  "fcc": [
+    [
+      "BOE-A-1995-18266",
+      "title2",
+      "art-116",
+      "Artículo 116. Porcentajes de pérdidas admisibles en los"
+    ]
   ]
 };

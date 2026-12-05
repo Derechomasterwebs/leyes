@@ -171,6 +171,12 @@ window.BOE_SEARCH_SHARDS["uv"] = {
       "title1",
       "art-41",
       "Artículo 41. Derogación parcial del Real Decreto 1044/1"
+    ],
+    [
+      "BOE-A-1995-18266",
+      "title2",
+      "art-92",
+      "Artículo 92. Definiciones particulares."
     ]
   ]
 };

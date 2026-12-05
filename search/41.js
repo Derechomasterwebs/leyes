@@ -196,5 +196,13 @@ window.BOE_SEARCH_SHARDS["41"] = {
       "art-8",
       "Artículo 8. Créditos vinculantes."
     ]
+  ],
+  "414b": [
+    [
+      "BOE-A-2021-15773",
+      "title1",
+      "art-8",
+      "Artículo 8. Financiación y cuantía de las subvenciones."
+    ]
   ]
 };

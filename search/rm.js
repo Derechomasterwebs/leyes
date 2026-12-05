@@ -8,5 +8,13 @@ window.BOE_SEARCH_SHARDS["rm"] = {
       "art-22",
       "Artículo 22. Retribución por mejoras de productividad."
     ]
+  ],
+  "rmblp": [
+    [
+      "BOE-A-2021-16231",
+      "title8",
+      "art-44",
+      "Artículo 44. Ayudas destinadas a recuperar el entorno s"
+    ]
   ]
 };

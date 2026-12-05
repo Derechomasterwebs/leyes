@@ -8,5 +8,13 @@ window.BOE_SEARCH_SHARDS["91"] = {
       "art-27",
       "Artículo 27. Suplementos de crédito en el presupuesto d"
     ]
+  ],
+  "912c": [
+    [
+      "BOE-A-1992-28826",
+      "title7",
+      "art-85",
+      "Artículo 85. Otras subvenciones a las Entidades Locales"
+    ]
   ]
 };

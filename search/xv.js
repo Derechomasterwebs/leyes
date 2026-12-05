@@ -73,6 +73,18 @@ window.BOE_SEARCH_SHARDS["xv"] = {
       "title5",
       "art-48-bis",
       "Artículo 48 bis. Supuestos y requisitos para su concesi"
+    ],
+    [
+      "BOE-A-2020-344",
+      "title7",
+      "art-41",
+      "Artículo 41. Convalidación de estas enseñanzas."
+    ],
+    [
+      "BOE-A-2015-12739",
+      "title7",
+      "art-40",
+      "Artículo 40. Correspondencia formativa de los módulos d"
     ]
   ],
   "xvi": [
@@ -111,6 +123,24 @@ window.BOE_SEARCH_SHARDS["xv"] = {
       "title5",
       "art-40",
       "Artículo 40. Vehículos en régimen de matrícula turístic"
+    ],
+    [
+      "BOE-A-2020-344",
+      "title6",
+      "art-39",
+      "Artículo 39. Los requisitos de titulación del profesora"
+    ],
+    [
+      "BOE-A-2018-15139",
+      "title1",
+      "articulo-cuatro-pagos-fraccionados-de-las-entidades-inscrita",
+      "Artículo cuatro. Pagos fraccionados de las entidades in"
+    ],
+    [
+      "BOE-A-2015-12739",
+      "title7",
+      "art-39",
+      "Artículo 39. Exención del módulo de formación práctica."
     ]
   ],
   "xviii": [
@@ -137,6 +167,12 @@ window.BOE_SEARCH_SHARDS["xv"] = {
       "title5",
       "art-49",
       "Artículo 49. Caracteres, dimensiones y otros requisitos"
+    ],
+    [
+      "BOE-A-2020-344",
+      "title7",
+      "art-42",
+      "Artículo 42. Exención del módulo de formación práctica."
     ]
   ]
 };

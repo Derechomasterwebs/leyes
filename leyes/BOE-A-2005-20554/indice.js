@@ -1,0 +1,101 @@
+// Índice de artículos de BOE-A-2005-20554 agrupados por Título.
+window.BOE_INDICES = window.BOE_INDICES || {};
+window.BOE_INDICES["BOE-A-2005-20554"] = {
+  "idBoe": "BOE-A-2005-20554",
+  "titulo": "Real Decreto 1456/2005, de 2 de diciembre, por el que se regulan las Direcciones Territoriales y Provinciales de Comercio.",
+  "rango": "Real Decreto",
+  "ambito": "Estatal",
+  "fechaDisposicion": "20051202",
+  "fechaPublicacion": "20051215",
+  "fechaVigencia": "20060101",
+  "fechaActualizacionBoe": "20260928T092055Z",
+  "estatusDerogacion": "",
+  "fechaDerogacion": "",
+  "estatusAnulacion": "",
+  "fechaAnulacion": "",
+  "vigenciaAgotada": "N",
+  "urlEli": "https://www.boe.es/eli/es/rd/2005/12/02/1456",
+  "actualizadoLocal": "2026-12-05",
+  "proximaVigenciaBoe": "",
+  "totalBloques": 1,
+  "articulos": [
+    {
+      "id": "art-1",
+      "titulo": "Artículo 1. Organización y dependencia.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2005-20554/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-2",
+      "titulo": "Artículo 2. Funciones.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2005-20554/title1.md",
+      "historial": true,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-3",
+      "titulo": "Artículo 3. Dotación de personal y presupuestaria.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2005-20554/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-4",
+      "titulo": "Artículo 4. Nombramiento de los Directores de las Direcciones Territoriales y Provinciales de Comercio.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2005-20554/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-5",
+      "titulo": "Artículo 5. Actos y convocatorias públicas.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2005-20554/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-6",
+      "titulo": "Artículo 6. Funciones de coordinación de las Delegaciones y Subdelegaciones del Gobierno.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2005-20554/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    }
+  ]
+};

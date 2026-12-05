@@ -118,5 +118,19 @@ window.BOE_SEARCH_SHARDS["cm"] = {
       "art-17-ter",
       "Artículo 17 ter. Subproductos de la industria alimentar"
     ]
+  ],
+  "cmad": [
+    [
+      "BOE-A-2024-22935",
+      "title2",
+      "art-5",
+      "Artículo 5. Las Comisiones Ministeriales de Administrac"
+    ],
+    [
+      "BOE-A-2024-22935",
+      "title4",
+      "art-11",
+      "Artículo 11. Planes de acción departamentales para la t"
+    ]
   ]
 };

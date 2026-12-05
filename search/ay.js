@@ -3955,6 +3955,18 @@ window.BOE_SEARCH_SHARDS["ay"] = {
       "title9",
       "art-86",
       "Artículo 86. Oficinas de farmacia."
+    ],
+    [
+      "BOE-A-1986-8176",
+      "title1",
+      "articulo-segundo",
+      "Artículo segundo."
+    ],
+    [
+      "BOE-A-2023-25758",
+      "title5",
+      "art-62",
+      "Artículo 62. Puntos de acceso seguros y lugares seguros"
     ]
   ],
   "ayudarse": [
@@ -4047,6 +4059,18 @@ window.BOE_SEARCH_SHARDS["ay"] = {
       "title6",
       "art-120",
       "Artículo 120. Incentivos."
+    ],
+    [
+      "BOE-A-2007-19880",
+      "title7",
+      "art-124",
+      "Artículo 124. Asociaciones de reservistas."
+    ],
+    [
+      "BOE-A-2011-12961",
+      "title6",
+      "art-54",
+      "Artículo 54. Funciones."
     ]
   ],
   "ayude": [
@@ -4061,6 +4085,12 @@ window.BOE_SEARCH_SHARDS["ay"] = {
       "title2",
       "art-8",
       "Artículo 8. Información a las mujeres extranjeras."
+    ],
+    [
+      "BOE-A-2018-15139",
+      "title1",
+      "articulo-uno-modificacion-de-la-ley-19-1994-de-6-de-julio-de",
+      "Artículo uno. Modificación de la Ley 19/1994, de 6 de j"
     ]
   ],
   "ayudara": [
@@ -4129,6 +4159,20 @@ window.BOE_SEARCH_SHARDS["ay"] = {
       "title11",
       "art-44",
       "Art. 44."
+    ]
+  ],
+  "ayjn": [
+    [
+      "BOE-A-2026-16661",
+      "title3",
+      "art-8",
+      "Artículo 8. Planes de inversión de distribución y autor"
+    ],
+    [
+      "BOE-A-2026-16661",
+      "title4",
+      "art-14",
+      "Artículo 14. Planes de inversión de transporte y autori"
     ]
   ]
 };

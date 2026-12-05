@@ -2127,6 +2127,12 @@ window.BOE_SEARCH_SHARDS["om"] = {
       "title4",
       "art-31",
       "Artículo 31. Información sobre solvencia de las empresa"
+    ],
+    [
+      "BOE-A-2011-13384",
+      "title8",
+      "art-137",
+      "Artículo 137. Infracciones de los mutualistas y benefic"
     ]
   ],
   "omitido": [
@@ -2279,6 +2285,12 @@ window.BOE_SEARCH_SHARDS["om"] = {
       "title2",
       "art-29",
       "Artículo 29. De la omisión de intervención."
+    ],
+    [
+      "BOE-A-1991-18227",
+      "title1",
+      "art-19",
+      "Artículo 19."
     ]
   ],
   "omitida": [
@@ -2425,6 +2437,12 @@ window.BOE_SEARCH_SHARDS["om"] = {
       "title4",
       "art-52",
       "Art. 52."
+    ],
+    [
+      "BOE-A-2011-12961",
+      "title1",
+      "art-6",
+      "Artículo 6. Reglas de comportamiento del militar."
     ]
   ],
   "omitan": [
@@ -2667,6 +2685,12 @@ window.BOE_SEARCH_SHARDS["om"] = {
       "title4",
       "art-21",
       "Artículo 21. Infracciones leves."
+    ],
+    [
+      "BOE-A-2011-13384",
+      "title8",
+      "art-139",
+      "Artículo 139. Infracciones del personal al servicio de "
     ]
   ],
   "omg": [
@@ -2719,6 +2743,14 @@ window.BOE_SEARCH_SHARDS["om"] = {
       "title8",
       "art-38",
       "Artículo 38. Infracciones y sujetos responsables."
+    ]
+  ],
+  "omitiendose": [
+    [
+      "BOE-A-2015-3444",
+      "title4",
+      "art-21",
+      "Artículo 21. Registros."
     ]
   ]
 };
