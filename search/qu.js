@@ -8845,6 +8845,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title1",
       "art-3",
       "Artículo 3. Clasificación obligatoria de canales y exce"
+    ],
+    [
+      "BOE-A-2017-2313",
+      "title10",
+      "art-156",
+      "Artículo 156. Paradas."
     ]
   ],
   "quorum": [
@@ -9387,6 +9393,18 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title4",
       "art-12",
       "Artículo 12. Reuniones de la Comisión."
+    ],
+    [
+      "BOE-A-2017-2063",
+      "title4",
+      "art-12",
+      "Artículo 12. Quórum de asistencia y votaciones."
+    ],
+    [
+      "BOE-A-2016-3",
+      "title1",
+      "art-6",
+      "Artículo 6. Normas de funcionamiento."
     ]
   ],
   "quejas": [
@@ -12893,6 +12911,18 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title44",
       "art-20-8",
       "Artículo 20. Generalidades."
+    ],
+    [
+      "BOE-A-2016-5530",
+      "title2",
+      "art-3",
+      "Artículo 3. Trazabilidad, exactitud e incertidumbre de "
+    ],
+    [
+      "BOE-A-2016-5530",
+      "title2",
+      "art-4",
+      "Artículo 4. Trazabilidad y certificación de los materia"
     ]
   ],
   "quioscos": [
@@ -13901,6 +13931,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title3",
       "art-28",
       "Artículo 28. Memoria anual."
+    ],
+    [
+      "BOE-A-2016-7604",
+      "title10",
+      "art-33",
+      "Artículo 33. Memoria Anual."
     ]
   ],
   "quinto": [
@@ -14981,6 +15017,18 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title2",
       "art-9",
       "Artículo 9. Costes del vertido de residuos."
+    ],
+    [
+      "BOE-A-2016-6474",
+      "title1",
+      "art-5",
+      "Artículo 5. Plan estratégico."
+    ],
+    [
+      "BOE-A-2016-6474",
+      "title4",
+      "art-21",
+      "Artículo 21. Solicitud de cambios significativos."
     ]
   ],
   "quintos": [
@@ -15235,6 +15283,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title4",
       "art-15",
       "Artículo 15. De las Comisiones."
+    ],
+    [
+      "BOE-A-2017-2063",
+      "title13",
+      "art-57",
+      "Artículo 57. Disolución del Colegio."
     ]
   ],
   "quieran": [
@@ -15765,6 +15819,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title2",
       "art-22",
       "Artículo 22. Revocación, renuncia y caducidad de la aut"
+    ],
+    [
+      "BOE-A-2015-13872",
+      "title2",
+      "art-6",
+      "Artículo 6. Información complementaria."
     ]
   ],
   "quebrantos": [
@@ -19767,6 +19827,18 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title4",
       "art-29",
       "Artículo 29. Solicitudes de ayuda."
+    ],
+    [
+      "BOE-A-2017-2313",
+      "title2",
+      "art-20",
+      "Artículo 20. Marcado CE."
+    ],
+    [
+      "BOE-A-2017-1674",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-3-2013-de-20-",
+      "Artículo único. Modificación de la Ley Orgánica 3/2013,"
     ]
   ],
   "quisiera": [
@@ -20685,6 +20757,18 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title9",
       "art-47",
       "Artículo 47. Faltas disciplinarias muy graves."
+    ],
+    [
+      "BOE-A-2017-1674",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-3-2013-de-20-",
+      "Artículo único. Modificación de la Ley Orgánica 3/2013,"
+    ],
+    [
+      "BOE-A-2017-1677",
+      "title5",
+      "art-44",
+      "Artículo 44. Requisitos para la concesión de permisos o"
     ]
   ],
   "quebrantado": [
@@ -21021,6 +21105,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title2",
       "art-16",
       "Artículo 16. Régimen de cobranza."
+    ],
+    [
+      "BOE-A-2016-11475",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificaciones en la Ley 20/1990, de 19 de "
     ]
   ],
   "quimica": [
@@ -21659,6 +21749,24 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title2",
       "art-6",
       "Artículo 6. Relación de cualificaciones y unidades de c"
+    ],
+    [
+      "BOE-A-2017-2309",
+      "title2",
+      "art-6",
+      "Artículo 6. Relación de cualificaciones y unidades de c"
+    ],
+    [
+      "BOE-A-2017-2313",
+      "title2",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2016-5530",
+      "title2",
+      "art-4",
+      "Artículo 4. Trazabilidad y certificación de los materia"
     ]
   ],
   "quimico": [
@@ -22925,6 +23033,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title1",
       "art-8",
       "Artículo 8. Instrucción y resolución."
+    ],
+    [
+      "BOE-A-2016-7604",
+      "title8",
+      "art-30",
+      "Artículo 30. Presupuesto del Consejo General."
     ]
   ],
   "quirurgicos": [
@@ -23059,6 +23173,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title3",
       "art-44",
       "Artículo 44. Procedimiento para la rectificación regist"
+    ],
+    [
+      "BOE-A-2015-14082",
+      "title4",
+      "art-16",
+      "Artículo 16. Normas generales de funcionamiento de los "
     ]
   ],
   "quirurgicas": [
@@ -23917,6 +24037,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title2",
       "art-3-10",
       "Artículo 3. Definiciones usadas en esta instrucción."
+    ],
+    [
+      "BOE-A-2016-888",
+      "title1",
+      "art-4",
+      "Artículo 4. Producción de patata de siembra."
     ]
   ],
   "quieren": [
@@ -25023,6 +25149,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title13",
       "art-287",
       "Artículo 287."
+    ],
+    [
+      "BOE-A-2017-2313",
+      "title3",
+      "art-30",
+      "Artículo 30. Instalaciones en desuso."
     ]
   ],
   "queso": [
@@ -25871,6 +26003,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title3",
       "art-21",
       "Artículo 21. Sanciones."
+    ],
+    [
+      "BOE-A-2017-1674",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-3-2013-de-20-",
+      "Artículo único. Modificación de la Ley Orgánica 3/2013,"
     ]
   ],
   "quier": [
@@ -26397,6 +26535,30 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title16",
       "art-9-6",
       "Artículo 9. Utilización."
+    ]
+  ],
+  "quedandole": [
+    [
+      "BOE-A-2017-2313",
+      "title3",
+      "art-54",
+      "Artículo 54. Normas relativas al desarrollo de la activ"
+    ]
+  ],
+  "quebrada": [
+    [
+      "BOE-A-2017-2313",
+      "title4",
+      "art-76",
+      "Artículo 76. Polvorines de productos terminados y de co"
+    ]
+  ],
+  "quiste": [
+    [
+      "BOE-A-2016-888",
+      "title1",
+      "art-4",
+      "Artículo 4. Producción de patata de siembra."
     ]
   ]
 };

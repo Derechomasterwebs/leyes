@@ -212,5 +212,37 @@ window.BOE_SEARCH_SHARDS["vl"] = {
       "art-33",
       "Artículo 33. Ayudas a los servicios de transporte marít"
     ]
+  ],
+  "vle": [
+    [
+      "BOE-A-2016-7303",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2016-7303",
+      "title1",
+      "art-4",
+      "Artículo 4. Disposiciones encaminadas a evitar o reduci"
+    ],
+    [
+      "BOE-A-2016-7303",
+      "title1",
+      "art-5",
+      "Artículo 5. Valores límite de exposición y niveles de a"
+    ],
+    [
+      "BOE-A-2016-7303",
+      "title1",
+      "art-6",
+      "Artículo 6. Evaluación de los riesgos."
+    ],
+    [
+      "BOE-A-2016-7303",
+      "title1",
+      "art-7",
+      "Artículo 7. Limitación de la exposición."
+    ]
   ]
 };

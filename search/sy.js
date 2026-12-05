@@ -79,6 +79,12 @@ window.BOE_SEARCH_SHARDS["sy"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2017-1674",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-3-2013-de-20-",
+      "Artículo único. Modificación de la Ley Orgánica 3/2013,"
     ]
   ],
   "symbols": [
@@ -107,6 +113,14 @@ window.BOE_SEARCH_SHARDS["sy"] = {
       "title1",
       "art-3",
       "Artículo 3. Ámbito de aplicación."
+    ]
+  ],
+  "synchytrium": [
+    [
+      "BOE-A-2016-888",
+      "title1",
+      "art-4",
+      "Artículo 4. Producción de patata de siembra."
     ]
   ]
 };

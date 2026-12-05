@@ -3547,6 +3547,66 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title3",
       "articulo-quinto-modificacion-del-real-decreto-ley-9-2014-de-",
       "Artículo quinto. Modificación del Real Decreto-ley 9/20"
+    ],
+    [
+      "BOE-A-2017-2313",
+      "title5",
+      "art-106",
+      "Artículo 106. Etiquetado del explosivo."
+    ],
+    [
+      "BOE-A-2017-1674",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-3-2013-de-20-",
+      "Artículo único. Modificación de la Ley Orgánica 3/2013,"
+    ],
+    [
+      "BOE-A-2016-12273",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2016-12273",
+      "title1",
+      "art-10",
+      "Artículo 10. Etiqueta electrónica."
+    ],
+    [
+      "BOE-A-2016-11132",
+      "title2",
+      "art-3",
+      "Artículo 3. Finalidades y requisitos mínimos de las org"
+    ],
+    [
+      "BOE-A-2016-5530",
+      "title3",
+      "art-12",
+      "Artículo 12. Comercialización y puesta en servicio."
+    ],
+    [
+      "BOE-A-2016-5530",
+      "title3",
+      "art-21",
+      "Artículo 21. Marcado de verificación."
+    ],
+    [
+      "BOE-A-2016-5530",
+      "title3",
+      "art-24",
+      "Artículo 24. Marcado de conformidad."
+    ],
+    [
+      "BOE-A-2016-5530",
+      "title8",
+      "art-2-4",
+      "Artículo 2. Verificación después de reparación o modifi"
+    ],
+    [
+      "BOE-A-2016-5530",
+      "title8",
+      "art-3-4",
+      "Artículo 3. Vida útil."
     ]
   ],
   "etapas": [
@@ -5487,6 +5547,18 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title3",
       "art-13",
       "Artículo 13. Deberes específicos en materia de investig"
+    ],
+    [
+      "BOE-A-2015-14082",
+      "title2",
+      "art-5",
+      "Artículo 5. Ensayos clínicos con menores."
+    ],
+    [
+      "BOE-A-2015-14082",
+      "title2",
+      "art-6",
+      "Artículo 6. Ensayos clínicos con personas con la capaci"
     ]
   ],
   "etnologico": [
@@ -6151,6 +6223,42 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title2",
       "articulo-segundo-modificacion-de-la-ley-10-2010-de-28-de-abr",
       "Artículo segundo. Modificación de la Ley 10/2010, de 28"
+    ],
+    [
+      "BOE-A-2016-7604",
+      "title2",
+      "art-2",
+      "Artículo 2. Funciones del Consejo General."
+    ],
+    [
+      "BOE-A-2015-14082",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2015-14082",
+      "title2",
+      "art-3",
+      "Artículo 3. Requisitos generales."
+    ],
+    [
+      "BOE-A-2015-14082",
+      "title4",
+      "art-11",
+      "Artículo 11. Supervisión y coordinación de los Comités "
+    ],
+    [
+      "BOE-A-2015-14082",
+      "title4",
+      "art-12",
+      "Artículo 12. Funciones de los Comités de Ética de la In"
+    ],
+    [
+      "BOE-A-2015-14082",
+      "title4",
+      "art-15",
+      "Artículo 15. Composición de los Comités de Ética de la "
     ]
   ],
   "etiquetas": [
@@ -6711,6 +6819,66 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title16",
       "art-9-6",
       "Artículo 9. Utilización."
+    ],
+    [
+      "BOE-A-2017-2313",
+      "title5",
+      "art-100",
+      "Artículo 100. Homologación."
+    ],
+    [
+      "BOE-A-2017-2313",
+      "title5",
+      "art-102",
+      "Artículo 102. Envases y embalajes vacíos."
+    ],
+    [
+      "BOE-A-2017-2313",
+      "title10",
+      "art-155",
+      "Artículo 155. Competencias."
+    ],
+    [
+      "BOE-A-2017-2313",
+      "title10",
+      "art-168",
+      "Artículo 168. Normas generales."
+    ],
+    [
+      "BOE-A-2016-11480",
+      "title1",
+      "art-4",
+      "Artículo 4. Etiquetado."
+    ],
+    [
+      "BOE-A-2016-7303",
+      "title1",
+      "art-4",
+      "Artículo 4. Disposiciones encaminadas a evitar o reduci"
+    ],
+    [
+      "BOE-A-2016-5530",
+      "title8",
+      "art-2-4",
+      "Artículo 2. Verificación después de reparación o modifi"
+    ],
+    [
+      "BOE-A-2016-5530",
+      "title11",
+      "art-2-7",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2016-888",
+      "title1",
+      "art-5",
+      "Artículo 5. Precintado de la patata de siembra."
+    ],
+    [
+      "BOE-A-2016-888",
+      "title1",
+      "art-8",
+      "Artículo 8. Comercialización."
     ]
   ],
   "etico": [
@@ -8199,6 +8367,96 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title10",
       "art-71",
       "Artículo 71. Faltas graves."
+    ],
+    [
+      "BOE-A-2017-2063",
+      "title3",
+      "art-5",
+      "Artículo 5. Fines."
+    ],
+    [
+      "BOE-A-2017-2063",
+      "title8",
+      "art-47",
+      "Artículo 47. Infracciones."
+    ],
+    [
+      "BOE-A-2016-7604",
+      "title2",
+      "art-2",
+      "Artículo 2. Funciones del Consejo General."
+    ],
+    [
+      "BOE-A-2016-7604",
+      "title3",
+      "art-13",
+      "Artículo 13. Derechos y deberes de los miembros de la A"
+    ],
+    [
+      "BOE-A-2016-6474",
+      "title1",
+      "art-4",
+      "Artículo 4. Requisitos necesarios para el otorgamiento "
+    ],
+    [
+      "BOE-A-2015-14082",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2015-14082",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2015-14082",
+      "title2",
+      "art-3",
+      "Artículo 3. Requisitos generales."
+    ],
+    [
+      "BOE-A-2015-14082",
+      "title4",
+      "art-11",
+      "Artículo 11. Supervisión y coordinación de los Comités "
+    ],
+    [
+      "BOE-A-2015-14082",
+      "title4",
+      "art-12",
+      "Artículo 12. Funciones de los Comités de Ética de la In"
+    ],
+    [
+      "BOE-A-2015-14082",
+      "title4",
+      "art-13",
+      "Artículo 13. Acreditación de los Comités de Ética de la"
+    ],
+    [
+      "BOE-A-2015-14082",
+      "title4",
+      "art-15",
+      "Artículo 15. Composición de los Comités de Ética de la "
+    ],
+    [
+      "BOE-A-2015-14082",
+      "title4",
+      "art-16",
+      "Artículo 16. Normas generales de funcionamiento de los "
+    ],
+    [
+      "BOE-A-2015-14082",
+      "title5",
+      "art-17",
+      "Artículo 17. Requisitos para la realización de ensayos "
+    ],
+    [
+      "BOE-A-2015-13207",
+      "title2",
+      "art-19",
+      "Artículo 19. Festivales y filmotecas."
     ]
   ],
   "etiquetados": [
@@ -8351,6 +8609,18 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title3",
       "art-9-11",
       "Artículo 9. Organización y seguridad del almacenamiento"
+    ],
+    [
+      "BOE-A-2017-2313",
+      "title5",
+      "art-105",
+      "Artículo 105. Garantía del etiquetado."
+    ],
+    [
+      "BOE-A-2016-11480",
+      "title1",
+      "art-3",
+      "Artículo 3. Comercialización."
     ]
   ],
   "etnica": [
@@ -8549,6 +8819,12 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title40",
       "art-20-7",
       "Artículo 20. Recipientes de almacenamiento."
+    ],
+    [
+      "BOE-A-2016-888",
+      "title1",
+      "art-8",
+      "Artículo 8. Comercialización."
     ]
   ],
   "etanol": [
@@ -8773,6 +9049,12 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title1",
       "art-1",
       "Artículo 1. Declaración de servicio esencial."
+    ],
+    [
+      "BOE-A-2015-14263",
+      "title3",
+      "art-30",
+      "Artículo 30. Evaluación individual de las víctimas a fi"
     ]
   ],
   "etnicos": [
@@ -8949,6 +9231,12 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title4",
       "art-30",
       "Artículo 30. Parámetros de clasificación de los vehícul"
+    ],
+    [
+      "BOE-A-2016-12273",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "etrs": [
@@ -9077,6 +9365,12 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title4",
       "art-19",
       "Artículo 19. Etiquetado."
+    ],
+    [
+      "BOE-A-2015-14082",
+      "title9",
+      "art-39",
+      "Artículo 39. Promotor."
     ]
   ],
   "eter": [
@@ -9875,6 +10169,14 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title3",
       "articulo-quinto-modificacion-del-real-decreto-ley-9-2014-de-",
       "Artículo quinto. Modificación del Real Decreto-ley 9/20"
+    ]
+  ],
+  "etiquetadora": [
+    [
+      "BOE-A-2016-5530",
+      "title11",
+      "art-2-7",
+      "Artículo 2. Definiciones."
     ]
   ]
 };

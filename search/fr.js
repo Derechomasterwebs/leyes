@@ -987,6 +987,18 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title6",
       "art-65",
       "Artículo 65. Tasa por reserva del dominio público radio"
+    ],
+    [
+      "BOE-A-2016-7303",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2016-7303",
+      "title1",
+      "art-6",
+      "Artículo 6. Evaluación de los riesgos."
     ]
   ],
   "frente": [
@@ -2233,6 +2245,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title6",
       "art-72",
       "Artículo 72. Canon por utilización de las instalaciones"
+    ],
+    [
+      "BOE-A-2017-2313",
+      "title3",
+      "art-52",
+      "Artículo 52. Cerramiento y vigilancia de las fábricas."
     ]
   ],
   "fresco": [
@@ -2385,6 +2403,18 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title4",
       "art-17",
       "Artículo 17. Funciones principales de seguridad."
+    ],
+    [
+      "BOE-A-2016-11951",
+      "title1",
+      "art-5",
+      "Artículo 5. Información alimentaria."
+    ],
+    [
+      "BOE-A-2016-6569",
+      "title3",
+      "art-16",
+      "Artículo 16. Disposiciones sobre el mecanismo de almace"
     ]
   ],
   "frondosas": [
@@ -5727,6 +5757,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title4",
       "art-53",
       "Artículo 53. La Asamblea. Composición."
+    ],
+    [
+      "BOE-A-2016-5530",
+      "title20",
+      "art-2-16",
+      "Artículo 2. Definiciones."
     ]
   ],
   "fraccionada": [
@@ -6207,6 +6243,18 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title2",
       "articulo-tercero-modificacion-de-la-ley-10-2010-de-28-de-abr",
       "Artículo tercero. Modificación de la Ley 10/2010, de 28"
+    ],
+    [
+      "BOE-A-2016-7156",
+      "title2",
+      "art-2",
+      "Artículo 2. Definición de demasías."
+    ],
+    [
+      "BOE-A-2016-7156",
+      "title3",
+      "art-4",
+      "Artículo 4. Definición de demasías."
     ]
   ],
   "fraudulentos": [
@@ -6885,6 +6933,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title2",
       "art-8",
       "Artículo 8. Obligaciones de los miembros y los socios d"
+    ],
+    [
+      "BOE-A-2017-2313",
+      "title9",
+      "art-141",
+      "Artículo 141. Disposiciones generales."
     ]
   ],
   "fraudulentas": [
@@ -7171,6 +7225,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title2",
       "art-8",
       "Artículo 8. Otras obligaciones de las comunidades autón"
+    ],
+    [
+      "BOE-A-2016-5530",
+      "title8",
+      "art-11-4",
+      "Artículo 11. Modificación de precintos en fase de instr"
     ]
   ],
   "frecuencia": [
@@ -8213,6 +8273,30 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title26",
       "art-16-6",
       "Artículo 16. Cubetos de retención."
+    ],
+    [
+      "BOE-A-2017-2313",
+      "title3",
+      "art-53",
+      "Artículo 53. Controles de entrada y salida."
+    ],
+    [
+      "BOE-A-2017-2313",
+      "title4",
+      "art-87",
+      "Artículo 87. Controles de entrada y salida"
+    ],
+    [
+      "BOE-A-2016-5530",
+      "title6",
+      "art-13-2",
+      "Artículo 13. Módulo F: Conformidad con el tipo basada e"
+    ],
+    [
+      "BOE-A-2016-5530",
+      "title6",
+      "art-14-2",
+      "Artículo 14. Módulo F1: Conformidad basada en la verifi"
     ]
   ],
   "fraccionadas": [
@@ -8735,6 +8819,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title1",
       "art-4",
       "Artículo 4. Contenido del proyecto de la instalación."
+    ],
+    [
+      "BOE-A-2016-5530",
+      "title8",
+      "art-11-4",
+      "Artículo 11. Modificación de precintos en fase de instr"
     ]
   ],
   "francesa": [
@@ -9645,6 +9735,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title1",
       "art-6",
       "Artículo 6. Requisitos generales y contenido de los pro"
+    ],
+    [
+      "BOE-A-2016-1460",
+      "title4",
+      "art-13",
+      "Artículo 13. Promoción de la eficiencia energética en l"
     ]
   ],
   "fronteriza": [
@@ -9875,6 +9971,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title3",
       "art-7",
       "Artículo 7. Controles oficiales."
+    ],
+    [
+      "BOE-A-2017-2313",
+      "title10",
+      "art-162",
+      "Artículo 162. Normas generales."
     ]
   ],
   "franca": [
@@ -11935,6 +12037,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title1",
       "art-18",
       "Artículo 18. Delimitación de la ayuda."
+    ],
+    [
+      "BOE-A-2016-11952",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones relativas a los productos y a "
     ]
   ],
   "franqueados": [
@@ -12317,6 +12425,18 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title1",
       "art-11",
       "Artículo 11. Documentación a presentar."
+    ],
+    [
+      "BOE-A-2016-7156",
+      "title2",
+      "art-2",
+      "Artículo 2. Definición de demasías."
+    ],
+    [
+      "BOE-A-2016-7156",
+      "title3",
+      "art-5",
+      "Artículo 5. Tramitación de los expedientes de demasías."
     ]
   ],
   "frances": [
@@ -14105,6 +14225,18 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title3",
       "articulo-tercero-modificacion-de-la-ley-14-2013-de-27-de-sep",
       "Artículo tercero. Modificación de la Ley 14/2013, de 27"
+    ],
+    [
+      "BOE-A-2017-1674",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-3-2013-de-20-",
+      "Artículo único. Modificación de la Ley Orgánica 3/2013,"
+    ],
+    [
+      "BOE-A-2016-5530",
+      "title8",
+      "art-9-4",
+      "Artículo 9. Modelos y tipologías de los precintos."
     ]
   ],
   "fraccionados": [
@@ -14635,6 +14767,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title7",
       "art-84",
       "Artículo 84. Cesión de rendimientos recaudatorios del I"
+    ],
+    [
+      "BOE-A-2016-11475",
+      "title1",
+      "art-6",
+      "Artículo 6. Modificación de la Ley 58/2003, de 17 de di"
     ]
   ],
   "frustrado": [
@@ -16223,6 +16361,24 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title6",
       "art-27",
       "Artículo 27. Establecimientos fraccionadores."
+    ],
+    [
+      "BOE-A-2016-11475",
+      "title1",
+      "art-6",
+      "Artículo 6. Modificación de la Ley 58/2003, de 17 de di"
+    ],
+    [
+      "BOE-A-2016-10461",
+      "title1",
+      "art-3",
+      "Artículo 3. Componentes de la subvención de la Administ"
+    ],
+    [
+      "BOE-A-2016-10461",
+      "title1",
+      "art-7",
+      "Artículo 7. Requisitos específicos de la subvención adi"
     ]
   ],
   "francisco": [
@@ -16643,6 +16799,18 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title4",
       "art-40",
       "Artículo 40. Limitaciones a la utilización del instrume"
+    ],
+    [
+      "BOE-A-2017-1674",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-3-2013-de-20-",
+      "Artículo único. Modificación de la Ley Orgánica 3/2013,"
+    ],
+    [
+      "BOE-A-2016-5530",
+      "title7",
+      "art-10-3",
+      "Artículo 10. Aptitud."
     ]
   ],
   "fracaso": [
@@ -16739,6 +16907,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title3",
       "art-6",
       "Artículo 6. Alojamiento a bordo de los buques pesqueros"
+    ],
+    [
+      "BOE-A-2016-5530",
+      "title12",
+      "art-1-8",
+      "Artículo 1. Objeto."
     ]
   ],
   "frigorificos": [
@@ -16855,6 +17029,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title1",
       "art-1",
       "Artículo 1."
+    ],
+    [
+      "BOE-A-2016-888",
+      "title1",
+      "art-7",
+      "Artículo 7. Productores de patata de siembra."
     ]
   ],
   "frigorificas": [
@@ -17449,6 +17629,18 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title3",
       "art-5",
       "Artículo 5. Definición de potencia instalada a efectos "
+    ],
+    [
+      "BOE-A-2017-2313",
+      "title4",
+      "art-58",
+      "Artículo 58. Polvorines superficiales y semienterrados."
+    ],
+    [
+      "BOE-A-2017-2313",
+      "title4",
+      "art-97",
+      "Artículo 97. Almacenamientos especiales."
     ]
   ],
   "fruto": [
@@ -18777,6 +18969,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title43",
       "art-19-8",
       "Artículo 19. Proceso de evaluación del almacenamiento c"
+    ],
+    [
+      "BOE-A-2017-2313",
+      "title5",
+      "art-101",
+      "Artículo 101. Frases obligatorias."
     ]
   ],
   "freila": [
@@ -19107,6 +19305,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title2",
       "art-7",
       "Artículo 7. Derivados cárnicos pasteurizados."
+    ],
+    [
+      "BOE-A-2016-11951",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones y denominaciones."
     ]
   ],
   "frias": [
@@ -19381,6 +19585,18 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title1",
       "art-5",
       "Artículo 5. Elaboración de pruebas de certificación."
+    ],
+    [
+      "BOE-A-2017-2313",
+      "title2",
+      "art-8",
+      "Artículo 8. Divisiones de riesgo."
+    ],
+    [
+      "BOE-A-2016-11951",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones y denominaciones."
     ]
   ],
   "friccion": [
@@ -19407,6 +19623,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title26",
       "art-8-5",
       "Artículo 8. Cimentaciones."
+    ],
+    [
+      "BOE-A-2017-2313",
+      "title5",
+      "art-101",
+      "Artículo 101. Frases obligatorias."
     ]
   ],
   "fricciones": [
@@ -19415,6 +19637,18 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title4",
       "art-67",
       "Art. 67. Manipulación."
+    ],
+    [
+      "BOE-A-2017-2313",
+      "title3",
+      "art-46",
+      "Artículo 46. Funcionamiento, personal, señalización y l"
+    ],
+    [
+      "BOE-A-2017-2313",
+      "title3",
+      "art-50",
+      "Artículo 50. Transporte en la fábrica."
     ]
   ],
   "fregar": [
@@ -19827,6 +20061,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title3",
       "art-9",
       "Artículo 9. Instalaciones de inspección."
+    ],
+    [
+      "BOE-A-2017-2313",
+      "title10",
+      "art-156",
+      "Artículo 156. Paradas."
     ]
   ],
   "freno": [
@@ -20563,6 +20803,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2017-2313",
+      "title3",
+      "art-47",
+      "Artículo 47. Seguridad de las instalaciones."
     ]
   ],
   "fragmentables": [
@@ -20593,6 +20839,14 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title6",
       "art-27",
       "Artículo 27. Establecimientos fraccionadores."
+    ]
+  ],
+  "froude": [
+    [
+      "BOE-A-2016-2578",
+      "title10",
+      "art-38",
+      "Artículo 38. Emisiones sonoras."
     ]
   ]
 };

@@ -825,6 +825,12 @@ window.BOE_SEARCH_SHARDS["xi"] = {
       "title4",
       "art-21",
       "Artículo 21. Infracciones y sanciones."
+    ],
+    [
+      "BOE-A-2016-1460",
+      "title2",
+      "art-6",
+      "Artículo 6. Registro Administrativo de Auditorías Energ"
     ]
   ],
   "xiii": [

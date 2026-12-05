@@ -6435,6 +6435,18 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title2",
       "articulo-cuarto-modificacion-de-la-ley-1-2000-de-7-de-enero-",
       "Artículo cuarto. Modificación de la Ley 1/2000, de 7 de"
+    ],
+    [
+      "BOE-A-2017-1935",
+      "title1",
+      "art-13",
+      "Artículo 13. Otros requisitos que deben cumplirse duran"
+    ],
+    [
+      "BOE-A-2016-12605",
+      "title1",
+      "articulo-unico-normas-sobre-determinacion-y-revalorizacion-d",
+      "Artículo único. Normas sobre determinación y revaloriza"
     ]
   ],
   "utilizaran": [
@@ -9191,6 +9203,48 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title4",
       "art-10",
       "Artículo 10. Requisitos de las empresas instaladoras."
+    ],
+    [
+      "BOE-A-2017-2313",
+      "title10",
+      "art-147",
+      "Artículo 147. Normas generales."
+    ],
+    [
+      "BOE-A-2017-1674",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-3-2013-de-20-",
+      "Artículo único. Modificación de la Ley Orgánica 3/2013,"
+    ],
+    [
+      "BOE-A-2016-5530",
+      "title2",
+      "art-4",
+      "Artículo 4. Trazabilidad y certificación de los materia"
+    ],
+    [
+      "BOE-A-2016-5530",
+      "title3",
+      "art-34",
+      "Artículo 34. Requisitos generales."
+    ],
+    [
+      "BOE-A-2016-5530",
+      "title4",
+      "art-42",
+      "Artículo 42. El Centro Español de Metrología y los Labo"
+    ],
+    [
+      "BOE-A-2016-5530",
+      "title20",
+      "art-1-16",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2015-14082",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "utilicen": [
@@ -12063,6 +12117,12 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title16",
       "art-9-6",
       "Artículo 9. Utilización."
+    ],
+    [
+      "BOE-A-2016-12273",
+      "title1",
+      "art-11",
+      "Artículo 11. Obligaciones de los fabricantes."
     ]
   ],
   "utilizadas": [
@@ -15047,6 +15107,12 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title3",
       "art-45",
       "Artículo 45. Procedimiento."
+    ],
+    [
+      "BOE-A-2017-2313",
+      "title10",
+      "art-157",
+      "Artículo 157. Protocolo de emergencia."
     ]
   ],
   "utensilios": [
@@ -15247,6 +15313,12 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title4",
       "art-18",
       "Artículo 18. Infracciones de las normas de convivencia."
+    ],
+    [
+      "BOE-A-2017-2313",
+      "title3",
+      "art-46",
+      "Artículo 46. Funcionamiento, personal, señalización y l"
     ]
   ],
   "utilizo": [
@@ -15509,6 +15581,12 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title1",
       "art-20",
       "Artículo 20. Confidencialidad y protección de datos de "
+    ],
+    [
+      "BOE-A-2016-888",
+      "title1",
+      "art-6",
+      "Artículo 6. Ensayos de pre y postcontrol."
     ]
   ],
   "utiliza": [
@@ -16189,6 +16267,42 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title3",
       "articulo-quinto-modificacion-del-real-decreto-ley-9-2014-de-",
       "Artículo quinto. Modificación del Real Decreto-ley 9/20"
+    ],
+    [
+      "BOE-A-2017-2313",
+      "title2",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2016-5530",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2016-5530",
+      "title9",
+      "art-2-5",
+      "Artículo 2. Términos y definiciones."
+    ],
+    [
+      "BOE-A-2016-2578",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2015-14082",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2015-13207",
+      "title4",
+      "art-31",
+      "Artículo 31. Documentación."
     ]
   ],
   "utilizandolas": [
@@ -17055,6 +17169,12 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title13",
       "art-305",
       "Art. 305."
+    ],
+    [
+      "BOE-A-2017-1677",
+      "title3",
+      "art-24",
+      "Artículo 24. Obligaciones del interno."
     ]
   ],
   "utillajes": [
@@ -17349,6 +17469,12 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title5",
       "art-15",
       "Artículo 15. Exención del canon de regulación y de la t"
+    ],
+    [
+      "BOE-A-2016-1460",
+      "title3",
+      "art-7",
+      "Artículo 7. Requisitos para el ejercicio de la activida"
     ]
   ],
   "ute06": [

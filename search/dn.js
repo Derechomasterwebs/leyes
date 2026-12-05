@@ -421,6 +421,18 @@ window.BOE_SEARCH_SHARDS["dn"] = {
       "title1",
       "art-12",
       "Artículo 12. Tramitación de las ayudas por los puntos d"
+    ],
+    [
+      "BOE-A-2017-2063",
+      "title5",
+      "art-37",
+      "Artículo 37. Solicitud de ingreso."
+    ],
+    [
+      "BOE-A-2016-6569",
+      "title2",
+      "art-9",
+      "Artículo 9. Reconocimiento y reestructuración de las OP"
     ]
   ],
   "dnsh": [

@@ -4043,6 +4043,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title3",
       "art-19",
       "Artículo 19. Tarifas de inspección."
+    ],
+    [
+      "BOE-A-2016-11094",
+      "title1",
+      "articulo-unico-modificacion-del-real-decreto-216-2014-de-28-",
+      "Artículo único. Modificación del Real Decreto 216/2014,"
     ]
   ],
   "tasa": [
@@ -7509,6 +7515,24 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title3",
       "articulo-quinto-modificacion-del-real-decreto-ley-9-2014-de-",
       "Artículo quinto. Modificación del Real Decreto-ley 9/20"
+    ],
+    [
+      "BOE-A-2017-2313",
+      "title11",
+      "art-181",
+      "Artículo 181. Inspección y sanciones."
+    ],
+    [
+      "BOE-A-2016-5530",
+      "title7",
+      "art-7-3",
+      "Artículo 7. Discriminación y Sensibilidad."
+    ],
+    [
+      "BOE-A-2016-5530",
+      "title9",
+      "art-2-5",
+      "Artículo 2. Términos y definiciones."
     ]
   ],
   "taquillas": [
@@ -7577,6 +7601,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title5",
       "art-36",
       "Artículo 36."
+    ],
+    [
+      "BOE-A-2015-13207",
+      "title2",
+      "art-16",
+      "Artículo 16. Información para el público."
     ]
   ],
   "tarde": [
@@ -8155,6 +8185,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title1",
       "art-14",
       "Artículo 14. Informe sobre la aplicación de la Ley que "
+    ],
+    [
+      "BOE-A-2017-913",
+      "title1",
+      "art-10",
+      "Artículo 10. Pago de anticipo.069."
     ]
   ],
   "tacita": [
@@ -9209,6 +9245,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title1",
       "art-12",
       "Artículo 12. Ordenación, instrucción y resolución."
+    ],
+    [
+      "BOE-A-2016-10461",
+      "title1",
+      "art-15",
+      "Artículo 15. Instrucción y resolución."
     ]
   ],
   "tablones": [
@@ -13777,6 +13819,30 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title4",
       "art-15",
       "Artículo 15. Correspondencia de los módulos profesional"
+    ],
+    [
+      "BOE-A-2017-2309",
+      "title4",
+      "art-15",
+      "Artículo 15. Convalidaciones y exenciones."
+    ],
+    [
+      "BOE-A-2016-7303",
+      "title1",
+      "art-5",
+      "Artículo 5. Valores límite de exposición y niveles de a"
+    ],
+    [
+      "BOE-A-2016-5530",
+      "title8",
+      "art-6-4",
+      "Artículo 6. Identificaciones."
+    ],
+    [
+      "BOE-A-2016-2578",
+      "title1",
+      "art-3",
+      "Artículo 3. Exclusiones."
     ]
   ],
   "taxonomia": [
@@ -14085,6 +14151,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title2",
       "art-4",
       "Artículo 4. Fines y funciones del Colegio."
+    ],
+    [
+      "BOE-A-2017-2063",
+      "title3",
+      "art-6",
+      "Artículo 6. Funciones."
     ]
   ],
   "tarifa": [
@@ -15145,6 +15217,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title1",
       "articulo-segundo-modificacion-del-codigo-civil",
       "Artículo segundo. Modificación del Código Civil."
+    ],
+    [
+      "BOE-A-2015-14082",
+      "title2",
+      "art-5",
+      "Artículo 5. Ensayos clínicos con menores."
     ]
   ],
   "tasador": [
@@ -16581,6 +16659,30 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title3",
       "art-18",
       "Artículo 18. Cumplimentación de las tarjetas ITV."
+    ],
+    [
+      "BOE-A-2017-1935",
+      "title1",
+      "art-9",
+      "Artículo 9. Autorización de los centros técnicos."
+    ],
+    [
+      "BOE-A-2017-1935",
+      "title1",
+      "art-11",
+      "Artículo 11. Tarjeta del centro técnico."
+    ],
+    [
+      "BOE-A-2017-1935",
+      "title1",
+      "art-13",
+      "Artículo 13. Otros requisitos que deben cumplirse duran"
+    ],
+    [
+      "BOE-A-2017-1935",
+      "title1",
+      "art-16",
+      "Artículo 16. Suspensión temporal y revocación de la aut"
     ]
   ],
   "talones": [
@@ -16655,6 +16757,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title2",
       "articulo-ciento-treinta-y-cinco",
       "Artículo ciento treinta y cinco"
+    ],
+    [
+      "BOE-A-2016-7604",
+      "title6",
+      "art-24",
+      "Artículo 24. De la Tesorería."
     ]
   ],
   "tafia": [
@@ -17295,6 +17403,72 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title41",
       "art-22-6",
       "Artículo 22. Tipo de instalaciones expuestas."
+    ],
+    [
+      "BOE-A-2017-2313",
+      "title3",
+      "art-22",
+      "Artículo 22. Fabricación de explosivos."
+    ],
+    [
+      "BOE-A-2017-2313",
+      "title3",
+      "art-43",
+      "Artículo 43. Dirección técnica."
+    ],
+    [
+      "BOE-A-2017-2313",
+      "title6",
+      "art-110",
+      "Artículo 110. Personas autorizadas para la compra de ex"
+    ],
+    [
+      "BOE-A-2017-2313",
+      "title10",
+      "art-162",
+      "Artículo 162. Normas generales."
+    ],
+    [
+      "BOE-A-2017-1935",
+      "title1",
+      "art-4",
+      "Artículo 4. Entidades que pueden ser autorizadas como c"
+    ],
+    [
+      "BOE-A-2017-1677",
+      "title3",
+      "art-33",
+      "Artículo 33. Del régimen ordinario."
+    ],
+    [
+      "BOE-A-2017-1677",
+      "title4",
+      "art-37",
+      "Artículo 37. Participación del interno en el tratamient"
+    ],
+    [
+      "BOE-A-2017-1677",
+      "title4",
+      "art-39",
+      "Artículo 39. Actividades y talleres."
+    ],
+    [
+      "BOE-A-2017-1677",
+      "title4",
+      "art-40",
+      "Artículo 40. Lugar de realización de las actividades o "
+    ],
+    [
+      "BOE-A-2017-1677",
+      "title10",
+      "art-60",
+      "Artículo 60. Formas de cumplimiento de la pena."
+    ],
+    [
+      "BOE-A-2017-1677",
+      "title11",
+      "art-67",
+      "Artículo 67. El Juez Togado Militar de Vigilancia Penit"
     ]
   ],
   "tabletas": [
@@ -19157,6 +19331,30 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title3",
       "art-12",
       "Artículo 12. Seguimiento de las deficiencias graves o p"
+    ],
+    [
+      "BOE-A-2017-2313",
+      "title2",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2017-2313",
+      "title3",
+      "art-43",
+      "Artículo 43. Dirección técnica."
+    ],
+    [
+      "BOE-A-2017-2313",
+      "title9",
+      "art-128",
+      "Artículo 128. Registro oficial de importadores."
+    ],
+    [
+      "BOE-A-2017-1935",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "tableros": [
@@ -20535,6 +20733,24 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title1",
       "art-7",
       "Artículo 7. Etiquetado de estuches y embalajes de huevo"
+    ],
+    [
+      "BOE-A-2016-11951",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones y denominaciones."
+    ],
+    [
+      "BOE-A-2016-5530",
+      "title8",
+      "art-2-4",
+      "Artículo 2. Verificación después de reparación o modifi"
+    ],
+    [
+      "BOE-A-2016-5530",
+      "title8",
+      "art-3-4",
+      "Artículo 3. Vida útil."
     ]
   ],
   "tacticos": [
@@ -21025,6 +21241,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title3",
       "art-38",
       "Artículo 38."
+    ],
+    [
+      "BOE-A-2017-2313",
+      "title2",
+      "art-21",
+      "Artículo 21. Excepciones al marcado CE para fabricantes"
     ]
   ],
   "taxativo": [
@@ -21095,6 +21317,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title1",
       "art-12",
       "Artículo 12. Actuaciones en el dominio público hidráuli"
+    ],
+    [
+      "BOE-A-2016-11738",
+      "title1",
+      "art-7",
+      "Artículo 7. Información a los usuarios."
     ]
   ],
   "tarragona": [
@@ -21321,6 +21549,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title3",
       "art-38",
       "Artículo 38. Objeto, ámbito de aplicación y régimen jur"
+    ],
+    [
+      "BOE-A-2016-5530",
+      "title17",
+      "art-2-13",
+      "Artículo 2. Definiciones."
     ]
   ],
   "taxi": [
@@ -22555,6 +22789,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title6",
       "art-72",
       "Artículo 72. Canon por utilización de las instalaciones"
+    ],
+    [
+      "BOE-A-2016-11094",
+      "title1",
+      "articulo-unico-modificacion-del-real-decreto-216-2014-de-28-",
+      "Artículo único. Modificación del Real Decreto 216/2014,"
     ]
   ],
   "taurina": [
@@ -22631,6 +22871,18 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2017-2313",
+      "title4",
+      "art-76",
+      "Artículo 76. Polvorines de productos terminados y de co"
+    ],
+    [
+      "BOE-A-2016-5530",
+      "title8",
+      "art-9-4",
+      "Artículo 9. Modelos y tipologías de los precintos."
     ]
   ],
   "talud": [
@@ -22663,6 +22915,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title9",
       "art-357",
       "Artículo 357. Definiciones."
+    ],
+    [
+      "BOE-A-2017-2313",
+      "title4",
+      "art-58",
+      "Artículo 58. Polvorines superficiales y semienterrados."
     ]
   ],
   "talar": [
@@ -22915,6 +23173,18 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title2",
       "art-9",
       "Artículo 9. Objeto y cuantía de las ayudas."
+    ],
+    [
+      "BOE-A-2017-2313",
+      "title3",
+      "art-49",
+      "Artículo 49. Comunicación de accidentes."
+    ],
+    [
+      "BOE-A-2017-2313",
+      "title4",
+      "art-79",
+      "Artículo 79. Comunicación de accidentes."
     ]
   ],
   "tallo": [
@@ -24279,6 +24549,18 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title6",
       "art-24",
       "Artículo 24. Infracciones."
+    ],
+    [
+      "BOE-A-2016-888",
+      "title1",
+      "art-4",
+      "Artículo 4. Producción de patata de siembra."
+    ],
+    [
+      "BOE-A-2016-888",
+      "title1",
+      "art-6",
+      "Artículo 6. Ensayos de pre y postcontrol."
     ]
   ],
   "talla": [
@@ -25831,6 +26113,36 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title4",
       "art-16",
       "Artículo 16. Tecnologías admisibles en el SET."
+    ],
+    [
+      "BOE-A-2017-1935",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2017-1935",
+      "title1",
+      "art-6",
+      "Artículo 6. Requisitos del personal que realiza las int"
+    ],
+    [
+      "BOE-A-2017-1935",
+      "title1",
+      "art-8",
+      "Artículo 8. Certificación de los centros técnicos."
+    ],
+    [
+      "BOE-A-2017-1935",
+      "title1",
+      "art-11",
+      "Artículo 11. Tarjeta del centro técnico."
+    ],
+    [
+      "BOE-A-2017-1935",
+      "title1",
+      "art-13",
+      "Artículo 13. Otros requisitos que deben cumplirse duran"
     ]
   ],
   "taludes": [
@@ -27065,6 +27377,66 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title3",
       "art-14",
       "Artículo 14. Requisitos de las estaciones ITV."
+    ],
+    [
+      "BOE-A-2017-1935",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2017-1935",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2017-1935",
+      "title1",
+      "art-4",
+      "Artículo 4. Entidades que pueden ser autorizadas como c"
+    ],
+    [
+      "BOE-A-2017-1935",
+      "title1",
+      "art-6",
+      "Artículo 6. Requisitos del personal que realiza las int"
+    ],
+    [
+      "BOE-A-2017-1935",
+      "title1",
+      "art-7",
+      "Artículo 7. Requisitos de los equipos de intervención t"
+    ],
+    [
+      "BOE-A-2017-1935",
+      "title1",
+      "art-8",
+      "Artículo 8. Certificación de los centros técnicos."
+    ],
+    [
+      "BOE-A-2017-1935",
+      "title1",
+      "art-9",
+      "Artículo 9. Autorización de los centros técnicos."
+    ],
+    [
+      "BOE-A-2017-1935",
+      "title1",
+      "art-11",
+      "Artículo 11. Tarjeta del centro técnico."
+    ],
+    [
+      "BOE-A-2017-1935",
+      "title1",
+      "art-13",
+      "Artículo 13. Otros requisitos que deben cumplirse duran"
+    ],
+    [
+      "BOE-A-2017-1935",
+      "title1",
+      "art-15",
+      "Artículo 15. Señalización de los centros técnicos."
     ]
   ],
   "taponara": [
@@ -27295,6 +27667,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title2",
       "art-9",
       "Art. 9."
+    ],
+    [
+      "BOE-A-2016-2578",
+      "title4",
+      "art-18",
+      "Artículo 18. Designación de los representantes autoriza"
     ]
   ],
   "tac": [
@@ -27533,6 +27911,18 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title3",
       "art-14",
       "Artículo 14. Requisitos de las estaciones ITV."
+    ],
+    [
+      "BOE-A-2016-5530",
+      "title17",
+      "art-1-13",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2016-5530",
+      "title17",
+      "art-4-13",
+      "Artículo 4. Requisitos esenciales."
     ]
   ],
   "taradas": [
@@ -27557,6 +27947,22 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title27",
       "art-12-5",
       "Artículo 12. Inspecciones y pruebas."
+    ]
+  ],
+  "tamiz": [
+    [
+      "BOE-A-2016-11951",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones y denominaciones."
+    ]
+  ],
+  "tabla1": [
+    [
+      "BOE-A-2016-5530",
+      "title8",
+      "art-6-4",
+      "Artículo 6. Identificaciones."
     ]
   ]
 };

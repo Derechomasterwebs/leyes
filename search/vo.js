@@ -11629,6 +11629,24 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title4",
       "art-42",
       "Artículo 42. Junta de Decanos."
+    ],
+    [
+      "BOE-A-2017-2063",
+      "title4",
+      "art-12",
+      "Artículo 12. Quórum de asistencia y votaciones."
+    ],
+    [
+      "BOE-A-2017-2063",
+      "title4",
+      "art-26",
+      "Artículo 26. Asambleas Autonómicas o Territoriales."
+    ],
+    [
+      "BOE-A-2017-2063",
+      "title5",
+      "art-40",
+      "Artículo 40. Derechos de los colegiados."
     ]
   ],
   "voten": [
@@ -11939,6 +11957,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title4",
       "art-15",
       "Artículo 15. Ejecución."
+    ],
+    [
+      "BOE-A-2017-2313",
+      "title11",
+      "art-183",
+      "Artículo 183. Prescripción de las sanciones."
     ]
   ],
   "votado": [
@@ -13387,6 +13411,78 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title1",
       "art-4",
       "Artículo 4. La Dirección General de Servicios para la F"
+    ],
+    [
+      "BOE-A-2016-6166",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2016-6166",
+      "title1",
+      "art-4",
+      "Artículo 4. Tipología de los programas subvencionables "
+    ],
+    [
+      "BOE-A-2016-6166",
+      "title1",
+      "art-5",
+      "Artículo 5. Conceptos susceptibles de subvención."
+    ],
+    [
+      "BOE-A-2016-6166",
+      "title1",
+      "art-6",
+      "Artículo 6. Beneficiarios."
+    ],
+    [
+      "BOE-A-2016-6166",
+      "title1",
+      "art-7",
+      "Artículo 7. Iniciación del procedimiento."
+    ],
+    [
+      "BOE-A-2016-6166",
+      "title1",
+      "art-8",
+      "Artículo 8. Presentación de solicitudes."
+    ],
+    [
+      "BOE-A-2016-6166",
+      "title1",
+      "art-9",
+      "Artículo 9. Ordenación e instrucción."
+    ],
+    [
+      "BOE-A-2016-6166",
+      "title1",
+      "art-10",
+      "Artículo 10. Evaluación de las solicitudes."
+    ],
+    [
+      "BOE-A-2016-6166",
+      "title1",
+      "art-11",
+      "Artículo 11. Propuesta de resolución provisional y defi"
+    ],
+    [
+      "BOE-A-2016-6166",
+      "title1",
+      "art-13",
+      "Artículo 13. Modificación de la resolución."
+    ],
+    [
+      "BOE-A-2016-6166",
+      "title1",
+      "art-16",
+      "Artículo 16. Obligaciones de los beneficiarios."
+    ],
+    [
+      "BOE-A-2015-14264",
+      "title1",
+      "art-9",
+      "Artículo 9. Certificación de los datos inscritos."
     ]
   ],
   "vocalias": [
@@ -14363,6 +14459,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title18",
       "art-87",
       "Artículo 87. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2016-5530",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "vocacion": [
@@ -14897,6 +14999,24 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title2",
       "art-9",
       "Artículo 9. Voluntariedad."
+    ],
+    [
+      "BOE-A-2016-8044",
+      "title1",
+      "art-4",
+      "Artículo 4. Requisitos para obtener la autorización."
+    ],
+    [
+      "BOE-A-2016-6569",
+      "title2",
+      "art-9",
+      "Artículo 9. Reconocimiento y reestructuración de las OP"
+    ],
+    [
+      "BOE-A-2016-6569",
+      "title2",
+      "art-9-bis",
+      "Artículo 9 bis. Reconocimiento de las organizaciones in"
     ]
   ],
   "volado": [
@@ -15075,6 +15195,18 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title6",
       "art-76",
       "Artículo 76. Impuesto sobre la cerveza."
+    ],
+    [
+      "BOE-A-2016-11475",
+      "title1",
+      "art-5",
+      "Artículo 5. Modificación de la Ley 38/1992, de 28 de di"
+    ],
+    [
+      "BOE-A-2016-5530",
+      "title20",
+      "art-2-16",
+      "Artículo 2. Definiciones."
     ]
   ],
   "volvera": [
@@ -17045,6 +17177,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title4",
       "art-15",
       "Artículo 15. El Pleno."
+    ],
+    [
+      "BOE-A-2017-2063",
+      "title4",
+      "art-12",
+      "Artículo 12. Quórum de asistencia y votaciones."
     ]
   ],
   "volantes": [
@@ -18585,6 +18723,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title2",
       "art-11",
       "Artículo 11. Justificación del destino del alcohol obte"
+    ],
+    [
+      "BOE-A-2016-11475",
+      "title1",
+      "art-5",
+      "Artículo 5. Modificación de la Ley 38/1992, de 28 de di"
     ]
   ],
   "vocalia": [
@@ -19085,6 +19229,18 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title1",
       "art-5",
       "Artículo 5. Órganos de gobierno y unipersonales."
+    ],
+    [
+      "BOE-A-2016-3",
+      "title1",
+      "art-7",
+      "Artículo 7. Composición."
+    ],
+    [
+      "BOE-A-2016-3",
+      "title1",
+      "art-8",
+      "Artículo 8. Nombramiento, sustitución y cese de titular"
     ]
   ],
   "voluminosos": [
@@ -19303,6 +19459,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title10",
       "art-48",
       "Artículo 48. Vaporizadores."
+    ],
+    [
+      "BOE-A-2016-5530",
+      "title9",
+      "art-5-5",
+      "Artículo 5. Requisitos iniciales comunes."
     ]
   ],
   "voltio": [
@@ -19379,6 +19541,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title3",
       "art-16",
       "Artículo 16. Votación."
+    ],
+    [
+      "BOE-A-2017-2063",
+      "title4",
+      "art-12",
+      "Artículo 12. Quórum de asistencia y votaciones."
     ]
   ],
   "voluntades": [
@@ -19481,6 +19649,18 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title6",
       "art-7-6",
       "Artículo 7. Inspección periódica de las botellas."
+    ],
+    [
+      "BOE-A-2016-5530",
+      "title13",
+      "art-1-9",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2016-5530",
+      "title13",
+      "art-4-9",
+      "Artículo 4. Requisitos esenciales."
     ]
   ],
   "vota": [
@@ -19863,6 +20043,24 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title2",
       "art-28",
       "Artículo 28. Estudios sismológicos y sismorresistentes."
+    ],
+    [
+      "BOE-A-2017-2313",
+      "title8",
+      "art-118",
+      "Artículo 118. Consumidores de explosivos."
+    ],
+    [
+      "BOE-A-2017-2313",
+      "title8",
+      "art-119",
+      "Artículo 119. Autorización para la utilización de explo"
+    ],
+    [
+      "BOE-A-2017-2313",
+      "title8",
+      "art-125",
+      "Artículo 125. Voladuras y utilización de explosivos."
     ]
   ],
   "volcarlos": [
@@ -19927,6 +20125,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title1",
       "art-7",
       "Artículo 7. Materias primas e ingredientes facultativos"
+    ],
+    [
+      "BOE-A-2016-5530",
+      "title9",
+      "art-5-5",
+      "Artículo 5. Requisitos iniciales comunes."
     ]
   ],
   "volumetria": [
@@ -19935,6 +20139,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2016-5530",
+      "title8",
+      "art-6-4",
+      "Artículo 6. Identificaciones."
     ]
   ],
   "voladizos": [
@@ -20285,6 +20495,42 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2017-2313",
+      "title2",
+      "art-7",
+      "Artículo 7. Identificación y trazabilidad de los explos"
+    ],
+    [
+      "BOE-A-2017-2313",
+      "title2",
+      "art-20",
+      "Artículo 20. Marcado CE."
+    ],
+    [
+      "BOE-A-2017-2313",
+      "title8",
+      "art-120",
+      "Artículo 120. Solicitud del pedido de suministro."
+    ],
+    [
+      "BOE-A-2017-2313",
+      "title8",
+      "art-122",
+      "Artículo 122. Libros de registro y actas de uso en expl"
+    ],
+    [
+      "BOE-A-2017-2313",
+      "title8",
+      "art-123",
+      "Artículo 123. Vigilancia."
+    ],
+    [
+      "BOE-A-2017-2313",
+      "title8",
+      "art-124",
+      "Artículo 124. Personal que interviene en el manejo y co"
     ]
   ],
   "vos": [
@@ -20425,6 +20671,14 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title1",
       "art-3",
       "Artículo 3. Gestión de la Organización por Procesos de "
+    ]
+  ],
+  "volumica": [
+    [
+      "BOE-A-2016-11952",
+      "title1",
+      "art-9",
+      "Artículo 9. Métodos analíticos."
     ]
   ]
 };

@@ -2549,6 +2549,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title8",
       "art-14",
       "Artículo 14. Equiparación a efectos de las contingencia"
+    ],
+    [
+      "BOE-A-2016-5530",
+      "title7",
+      "art-12-3",
+      "Artículo 12. Información que deberá figurar en el instr"
     ]
   ],
   "identicas": [
@@ -3193,6 +3199,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title27",
       "art-12-5",
       "Artículo 12. Inspecciones y pruebas."
+    ],
+    [
+      "BOE-A-2016-5530",
+      "title3",
+      "art-13",
+      "Artículo 13. Documentación técnica."
     ]
   ],
   "identificara": [
@@ -4083,6 +4095,18 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title1",
       "art-3",
       "Artículo 3. Evaluación normativa."
+    ],
+    [
+      "BOE-A-2016-7303",
+      "title1",
+      "art-6",
+      "Artículo 6. Evaluación de los riesgos."
+    ],
+    [
+      "BOE-A-2016-5530",
+      "title6",
+      "art-2-2",
+      "Artículo 2. Modulo A: Control interno de la producción."
     ]
   ],
   "identificados": [
@@ -5863,6 +5887,30 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title7",
       "art-82",
       "Artículo 82. Participación de los municipios en los tri"
+    ],
+    [
+      "BOE-A-2017-2313",
+      "title2",
+      "art-5",
+      "Artículo 5. Obligaciones de los agentes económicos."
+    ],
+    [
+      "BOE-A-2016-12273",
+      "title1",
+      "art-13",
+      "Artículo 13. Otros agentes económicos."
+    ],
+    [
+      "BOE-A-2016-7303",
+      "title1",
+      "art-4",
+      "Artículo 4. Disposiciones encaminadas a evitar o reduci"
+    ],
+    [
+      "BOE-A-2016-5530",
+      "title3",
+      "art-30",
+      "Artículo 30. Identificación de los agentes económicos."
     ]
   ],
   "identificar": [
@@ -10103,6 +10151,18 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title1",
       "art-8",
       "Artículo 8. Créditos vinculantes."
+    ],
+    [
+      "BOE-A-2016-12433",
+      "title1",
+      "art-3",
+      "Artículo 3. Funciones."
+    ],
+    [
+      "BOE-A-2016-6474",
+      "title1",
+      "art-4",
+      "Artículo 4. Requisitos necesarios para el otorgamiento "
     ]
   ],
   "idioma": [
@@ -13213,6 +13273,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title2",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2015-14083",
+      "title2",
+      "art-7",
+      "Artículo 7. Contenido del registro."
     ]
   ],
   "ideas": [
@@ -14683,6 +14749,18 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title4",
       "art-29",
       "Artículo 29. Ascenso al empleo de cabo por el sistema d"
+    ],
+    [
+      "BOE-A-2017-2313",
+      "title3",
+      "art-46",
+      "Artículo 46. Funcionamiento, personal, señalización y l"
+    ],
+    [
+      "BOE-A-2017-1935",
+      "title1",
+      "art-7",
+      "Artículo 7. Requisitos de los equipos de intervención t"
     ]
   ],
   "identica": [
@@ -16085,6 +16163,18 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title1",
       "art-12",
       "Artículo 12. Formulación de solicitudes y documentación"
+    ],
+    [
+      "BOE-A-2016-888",
+      "title1",
+      "art-4",
+      "Artículo 4. Producción de patata de siembra."
+    ],
+    [
+      "BOE-A-2016-888",
+      "title1",
+      "art-5",
+      "Artículo 5. Precintado de la patata de siembra."
     ]
   ],
   "identificativa": [
@@ -16435,6 +16525,24 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title4",
       "art-16",
       "Artículo 16. El Inventario Nacional de recursos fitogen"
+    ],
+    [
+      "BOE-A-2017-2313",
+      "title3",
+      "art-46",
+      "Artículo 46. Funcionamiento, personal, señalización y l"
+    ],
+    [
+      "BOE-A-2017-2313",
+      "title4",
+      "art-77",
+      "Artículo 77. Señalización."
+    ],
+    [
+      "BOE-A-2017-1935",
+      "title1",
+      "art-10",
+      "Artículo 10. Contraseña y registro de centros técnicos."
     ]
   ],
   "idoneo": [
@@ -16839,6 +16947,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title26",
       "art-15-6",
       "Artículo 15. Cimentaciones."
+    ],
+    [
+      "BOE-A-2017-2313",
+      "title10",
+      "art-175",
+      "Artículo 175. Zona de carga y descarga."
     ]
   ],
   "ideologicas": [
@@ -18677,6 +18791,24 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title4",
       "art-15",
       "Artículo 15. Requisitos de las empresas mantenedoras."
+    ],
+    [
+      "BOE-A-2017-1674",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-3-2013-de-20-",
+      "Artículo único. Modificación de la Ley Orgánica 3/2013,"
+    ],
+    [
+      "BOE-A-2016-1460",
+      "title3",
+      "art-7",
+      "Artículo 7. Requisitos para el ejercicio de la activida"
+    ],
+    [
+      "BOE-A-2015-14082",
+      "title5",
+      "art-18",
+      "Artículo 18. Colaboración e intercambio de información "
     ]
   ],
   "identificable": [
@@ -18961,6 +19093,30 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title3",
       "art-8-11",
       "Artículo 8. Señalización del almacenamiento y etiquetad"
+    ],
+    [
+      "BOE-A-2017-1674",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-3-2013-de-20-",
+      "Artículo único. Modificación de la Ley Orgánica 3/2013,"
+    ],
+    [
+      "BOE-A-2016-5530",
+      "title3",
+      "art-17",
+      "Artículo 17. Instrumentos testigo."
+    ],
+    [
+      "BOE-A-2016-5530",
+      "title5",
+      "art-56",
+      "Artículo 56. Organismos internos acreditados."
+    ],
+    [
+      "BOE-A-2016-5530",
+      "title7",
+      "art-10-3",
+      "Artículo 10. Aptitud."
     ]
   ],
   "idiomas": [
@@ -19689,6 +19845,18 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2016-12273",
+      "title1",
+      "art-15",
+      "Artículo 15. Declaración UE de conformidad."
+    ],
+    [
+      "BOE-A-2016-6846",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "idea": [
@@ -19775,6 +19943,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title2",
       "art-8",
       "Artículo 8. Prospectiva del título en el sector o secto"
+    ],
+    [
+      "BOE-A-2016-888",
+      "title1",
+      "art-8",
+      "Artículo 8. Comercialización."
     ]
   ],
   "identidades": [
@@ -20079,6 +20253,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title1",
       "art-4",
       "Artículo 4. Contenido del proyecto de la instalación."
+    ],
+    [
+      "BOE-A-2015-14264",
+      "title1",
+      "art-10",
+      "Artículo 10. Cancelación de datos relativos a penas y m"
     ]
   ],
   "identificador": [
@@ -20489,6 +20669,42 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title3",
       "articulo-quinto-modificacion-del-real-decreto-ley-9-2014-de-",
       "Artículo quinto. Modificación del Real Decreto-ley 9/20"
+    ],
+    [
+      "BOE-A-2016-5530",
+      "title9",
+      "art-2-5",
+      "Artículo 2. Términos y definiciones."
+    ],
+    [
+      "BOE-A-2015-14264",
+      "title1",
+      "art-5",
+      "Artículo 5. Información contenida en las inscripciones."
+    ],
+    [
+      "BOE-A-2015-14264",
+      "title1",
+      "art-8",
+      "Artículo 8. Acceso a la información contenida en las in"
+    ],
+    [
+      "BOE-A-2015-14264",
+      "title1",
+      "art-10",
+      "Artículo 10. Cancelación de datos relativos a penas y m"
+    ],
+    [
+      "BOE-A-2015-14083",
+      "title2",
+      "art-7",
+      "Artículo 7. Contenido del registro."
+    ],
+    [
+      "BOE-A-2015-13207",
+      "title2",
+      "art-16",
+      "Artículo 16. Información para el público."
     ]
   ],
   "identificables": [
@@ -21853,6 +22069,24 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title1",
       "art-3",
       "Artículo 3. Evaluación normativa."
+    ],
+    [
+      "BOE-A-2017-2309",
+      "title3",
+      "art-9",
+      "Artículo 9. Objetivos generales."
+    ],
+    [
+      "BOE-A-2016-8044",
+      "title1",
+      "art-3",
+      "Artículo 3. Documentos a adjuntar a la solicitud."
+    ],
+    [
+      "BOE-A-2016-888",
+      "title1",
+      "art-8",
+      "Artículo 8. Comercialización."
     ]
   ],
   "identifica": [
@@ -22203,6 +22437,18 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title3",
       "articulo-quinto-modificacion-del-real-decreto-ley-9-2014-de-",
       "Artículo quinto. Modificación del Real Decreto-ley 9/20"
+    ],
+    [
+      "BOE-A-2017-1935",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2016-5530",
+      "title8",
+      "art-8-4",
+      "Artículo 8. Identificación de precintos."
     ]
   ],
   "identificandose": [
@@ -22777,6 +23023,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title2",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2016-5530",
+      "title8",
+      "art-6-4",
+      "Artículo 6. Identificaciones."
     ]
   ],
   "identification": [
@@ -23005,6 +23257,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title2",
       "art-13",
       "Artículo 13. Neutralidad ideológica y política."
+    ],
+    [
+      "BOE-A-2017-1677",
+      "title2",
+      "art-4",
+      "Artículo 4. Derechos de los internos."
     ]
   ],
   "ideologia": [
@@ -23181,6 +23439,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title1",
       "art-2",
       "Artículo 2. Secretaría de Estado de Servicios Sociales "
+    ],
+    [
+      "BOE-A-2015-14263",
+      "title3",
+      "art-30",
+      "Artículo 30. Evaluación individual de las víctimas a fi"
     ]
   ],
   "identificarlas": [
@@ -23395,6 +23659,24 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title5",
       "art-43",
       "Artículo 43. Servicios de protección personal."
+    ],
+    [
+      "BOE-A-2016-5530",
+      "title8",
+      "art-6-4",
+      "Artículo 6. Identificaciones."
+    ],
+    [
+      "BOE-A-2016-5530",
+      "title8",
+      "art-8-4",
+      "Artículo 8. Identificación de precintos."
+    ],
+    [
+      "BOE-A-2016-5530",
+      "title8",
+      "art-9-4",
+      "Artículo 9. Modelos y tipologías de los precintos."
     ]
   ],
   "idem": [

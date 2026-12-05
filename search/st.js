@@ -858,5 +858,13 @@ window.BOE_SEARCH_SHARDS["st"] = {
       "articulo-segundo-modificacion-del-real-decreto-1460-2009-de-",
       "Artículo segundo. Modificación del Real Decreto 1460/20"
     ]
+  ],
+  "stone": [
+    [
+      "BOE-A-2016-888",
+      "title1",
+      "art-4",
+      "Artículo 4. Producción de patata de siembra."
+    ]
   ]
 };

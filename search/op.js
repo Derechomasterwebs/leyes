@@ -2977,6 +2977,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title4",
       "art-23",
       "Artículo 23. Calificación ambiental y sísmica de estruc"
+    ],
+    [
+      "BOE-A-2017-2309",
+      "title3",
+      "art-9",
+      "Artículo 9. Objetivos generales."
     ]
   ],
   "optimas": [
@@ -3749,6 +3755,18 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title3",
       "art-19",
       "Artículo 19. Oferta de Empleo Público u otro instrument"
+    ],
+    [
+      "BOE-A-2017-2309",
+      "title2",
+      "art-6",
+      "Artículo 6. Relación de cualificaciones y unidades de c"
+    ],
+    [
+      "BOE-A-2016-6474",
+      "title2",
+      "art-11",
+      "Artículo 11. Criterios de evaluación."
     ]
   ],
   "operen": [
@@ -9769,6 +9787,30 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title6",
       "art-71",
       "Artículo 71. Canon por utilización de las líneas ferrov"
+    ],
+    [
+      "BOE-A-2016-5530",
+      "title5",
+      "art-58",
+      "Artículo 58. Requisitos relativos a los organismos noti"
+    ],
+    [
+      "BOE-A-2016-5530",
+      "title5",
+      "art-65",
+      "Artículo 65. Obligaciones operativas de los organismos "
+    ],
+    [
+      "BOE-A-2016-2578",
+      "title11",
+      "art-42",
+      "Artículo 42. Requisitos relativos a los organismos de e"
+    ],
+    [
+      "BOE-A-2016-2578",
+      "title11",
+      "art-48",
+      "Artículo 48. Obligaciones operativas de los organismos "
     ]
   ],
   "operador": [
@@ -12821,6 +12863,18 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title1",
       "art-9",
       "Artículo 9. Condiciones de la retirada y depósito de ve"
+    ],
+    [
+      "BOE-A-2017-2313",
+      "title3",
+      "art-46",
+      "Artículo 46. Funcionamiento, personal, señalización y l"
+    ],
+    [
+      "BOE-A-2017-1935",
+      "title1",
+      "art-11",
+      "Artículo 11. Tarjeta del centro técnico."
     ]
   ],
   "opciones": [
@@ -14789,6 +14843,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title1",
       "art-9",
       "Artículo 9. Organización del cuarto curso."
+    ],
+    [
+      "BOE-A-2017-1677",
+      "title3",
+      "art-33",
+      "Artículo 33. Del régimen ordinario."
     ]
   ],
   "oportuna": [
@@ -21103,6 +21163,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title8",
       "art-106",
       "Artículo 106. Bases y tipos de cotización a la Segurida"
+    ],
+    [
+      "BOE-A-2016-6474",
+      "title1",
+      "art-7",
+      "Artículo 7. Presentación de documentación."
     ]
   ],
   "opiniones": [
@@ -21801,6 +21867,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title2",
       "art-20",
       "Artículo 20. Intervención de la comprobación material d"
+    ],
+    [
+      "BOE-A-2015-13872",
+      "title2",
+      "art-12",
+      "Artículo 12. Control de calidad y remisión a los intere"
     ]
   ],
   "oportunidad": [
@@ -29283,6 +29355,18 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title3",
       "art-16",
       "Artículo 16. Procedimiento de concesión de las ayudas p"
+    ],
+    [
+      "BOE-A-2017-2313",
+      "title3",
+      "art-22",
+      "Artículo 22. Fabricación de explosivos."
+    ],
+    [
+      "BOE-A-2015-14082",
+      "title9",
+      "art-39",
+      "Artículo 39. Promotor."
     ]
   ],
   "oponer": [
@@ -30049,6 +30133,18 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title1",
       "art-3",
       "Artículo 3. Memoria abreviada."
+    ],
+    [
+      "BOE-A-2016-888",
+      "title1",
+      "art-6",
+      "Artículo 6. Ensayos de pre y postcontrol."
+    ],
+    [
+      "BOE-A-2016-888",
+      "title1",
+      "art-7",
+      "Artículo 7. Productores de patata de siembra."
     ]
   ],
   "optase": [
@@ -31063,6 +31159,18 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title3",
       "art-18",
       "Artículo 18. Bases y coordinación de la planificación g"
+    ],
+    [
+      "BOE-A-2017-2063",
+      "title3",
+      "art-6",
+      "Artículo 6. Funciones."
+    ],
+    [
+      "BOE-A-2016-888",
+      "title1",
+      "art-1",
+      "Artículo 1. Especies sujetas al Reglamento técnico."
     ]
   ],
   "oponga": [
@@ -31581,6 +31689,18 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title6",
       "art-65",
       "Artículo 65. Tasa por reserva del dominio público radio"
+    ],
+    [
+      "BOE-A-2017-2313",
+      "title8",
+      "art-125",
+      "Artículo 125. Voladuras y utilización de explosivos."
+    ],
+    [
+      "BOE-A-2016-1460",
+      "title2",
+      "art-3",
+      "Artículo 3. Alcance de la exigencia y criterios mínimos"
     ]
   ],
   "oponen": [
@@ -31934,6 +32054,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
     ],
     [
       "BOE-A-2017-7982",
+      "title3",
+      "art-10",
+      "Artículo 10. Módulos profesionales."
+    ],
+    [
+      "BOE-A-2017-2309",
       "title3",
       "art-10",
       "Artículo 10. Módulos profesionales."
@@ -32633,6 +32759,18 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title2",
       "art-2",
       "Artículo 2. Objetivos del Programa Nacional."
+    ],
+    [
+      "BOE-A-2016-11132",
+      "title2",
+      "art-3",
+      "Artículo 3. Finalidades y requisitos mínimos de las org"
+    ],
+    [
+      "BOE-A-2015-14263",
+      "title3",
+      "art-34",
+      "Artículo 34. La red de coordinación."
     ]
   ],
   "operatividad": [
@@ -33609,6 +33747,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title3",
       "art-26",
       "Artículo 26. Eficacia y eficiencia."
+    ],
+    [
+      "BOE-A-2016-5530",
+      "title4",
+      "art-42",
+      "Artículo 42. El Centro Español de Metrología y los Labo"
     ]
   ],
   "oponible": [
@@ -35285,6 +35429,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title27",
       "art-11-5",
       "Artículo 11. Diseño."
+    ],
+    [
+      "BOE-A-2016-5530",
+      "title9",
+      "art-2-5",
+      "Artículo 2. Términos y definiciones."
     ]
   ],
   "opcionales": [
@@ -35497,6 +35647,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title3",
       "art-12",
       "Artículo 12. Profesorado."
+    ],
+    [
+      "BOE-A-2017-2309",
+      "title3",
+      "art-12",
+      "Artículo 12. Profesorado."
     ]
   ],
   "optativa": [
@@ -35565,6 +35721,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title1",
       "art-8",
       "Artículo 8. Organización de los tres primeros cursos."
+    ],
+    [
+      "BOE-A-2016-5530",
+      "title8",
+      "art-9-4",
+      "Artículo 9. Modelos y tipologías de los precintos."
     ]
   ],
   "operados": [
@@ -36241,6 +36403,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title4",
       "art-13",
       "Artículo 13. Criterios objetivos de otorgamiento, ponde"
+    ],
+    [
+      "BOE-A-2016-1460",
+      "title2",
+      "art-3",
+      "Artículo 3. Alcance de la exigencia y criterios mínimos"
     ]
   ],
   "opiaceos": [
@@ -36349,6 +36517,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title22",
       "art-24-5",
       "Artículo 24. Instalaciones de seguridad."
+    ],
+    [
+      "BOE-A-2016-5530",
+      "title11",
+      "art-2-7",
+      "Artículo 2. Definiciones."
     ]
   ],
   "opinar": [
@@ -36851,6 +37025,78 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title1",
       "art-11",
       "Artículo 11. Primera fase de evaluación."
+    ],
+    [
+      "BOE-A-2016-6569",
+      "title2",
+      "art-2",
+      "Artículo 2. Disposiciones generales."
+    ],
+    [
+      "BOE-A-2016-6569",
+      "title2",
+      "art-3",
+      "Artículo 3. De las organizaciones de productores pesque"
+    ],
+    [
+      "BOE-A-2016-6569",
+      "title2",
+      "art-4",
+      "Artículo 4. De las asociaciones de organizaciones de pr"
+    ],
+    [
+      "BOE-A-2016-6569",
+      "title2",
+      "art-6",
+      "Artículo 6. Sistema informático de gestión y funcionami"
+    ],
+    [
+      "BOE-A-2016-6569",
+      "title2",
+      "art-8",
+      "Artículo 8. Registro de organizaciones profesionales."
+    ],
+    [
+      "BOE-A-2016-6569",
+      "title2",
+      "art-9",
+      "Artículo 9. Reconocimiento y reestructuración de las OP"
+    ],
+    [
+      "BOE-A-2016-6569",
+      "title3",
+      "art-11",
+      "Artículo 11. Extensión de normas de las organizaciones "
+    ],
+    [
+      "BOE-A-2016-6569",
+      "title3",
+      "art-12",
+      "Artículo 12. Autorización de la extensión de normas."
+    ],
+    [
+      "BOE-A-2016-6569",
+      "title3",
+      "art-14",
+      "Artículo 14. Características y plazos."
+    ],
+    [
+      "BOE-A-2016-6569",
+      "title3",
+      "art-15",
+      "Artículo 15. Informes anuales."
+    ],
+    [
+      "BOE-A-2016-6569",
+      "title3",
+      "art-16",
+      "Artículo 16. Disposiciones sobre el mecanismo de almace"
+    ],
+    [
+      "BOE-A-2016-6569",
+      "title3",
+      "art-17",
+      "Artículo 17. Gestión y plazos."
     ]
   ],
   "opps": [
@@ -36885,6 +37131,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title3",
       "art-32",
       "Artículo 32. Cálculo de la cuantía de la ayuda."
+    ],
+    [
+      "BOE-A-2016-6569",
+      "title2",
+      "art-6",
+      "Artículo 6. Sistema informático de gestión y funcionami"
     ]
   ],
   "optante": [

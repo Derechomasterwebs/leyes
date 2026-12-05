@@ -355,6 +355,18 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title1",
       "art-6",
       "Artículo 6. Requisitos generales y contenido de los pro"
+    ],
+    [
+      "BOE-A-2016-8429",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2016-888",
+      "title1",
+      "art-7",
+      "Artículo 7. Productores de patata de siembra."
     ]
   ],
   "ilicitas": [
@@ -2007,6 +2019,12 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title1",
       "art-3",
       "Artículo 3. La Delegación del Gobierno para la Violenci"
+    ],
+    [
+      "BOE-A-2017-2313",
+      "title6",
+      "art-111",
+      "Artículo 111. Autorizaciones de comercialización."
     ]
   ],
   "ilicito": [
@@ -2609,6 +2627,24 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title1",
       "art-6",
       "Artículo 6. La Delegación del Gobierno para el Plan Nac"
+    ],
+    [
+      "BOE-A-2017-2313",
+      "title2",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2017-2313",
+      "title9",
+      "art-141",
+      "Artículo 141. Disposiciones generales."
+    ],
+    [
+      "BOE-A-2017-2313",
+      "title11",
+      "art-180",
+      "Artículo 180. Infracciones muy graves."
     ]
   ],
   "ilegalidad": [
@@ -3381,6 +3417,18 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title3",
       "art-33",
       "Artículo 33. Procedimiento disciplinario."
+    ],
+    [
+      "BOE-A-2017-2313",
+      "title9",
+      "art-141",
+      "Artículo 141. Disposiciones generales."
+    ],
+    [
+      "BOE-A-2017-1674",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-3-2013-de-20-",
+      "Artículo único. Modificación de la Ley Orgánica 3/2013,"
     ]
   ],
   "ilustrisima": [
@@ -4829,6 +4877,12 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title2",
       "art-6",
       "Artículo 6. Inoponibilidad por el asegurador."
+    ],
+    [
+      "BOE-A-2017-1674",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-3-2013-de-20-",
+      "Artículo único. Modificación de la Ley Orgánica 3/2013,"
     ]
   ],
   "ilicitud": [
@@ -4965,6 +5019,12 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title3",
       "art-14",
       "Artículo 14. Formas de ejercicio profesional. Sociedade"
+    ],
+    [
+      "BOE-A-2017-1674",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-3-2013-de-20-",
+      "Artículo único. Modificación de la Ley Orgánica 3/2013,"
     ]
   ],
   "ilustrado": [
@@ -5153,6 +5213,12 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-17-2001-de-7-de-dici",
       "Artículo primero. Modificación de la Ley 17/2001, de 7 "
+    ],
+    [
+      "BOE-A-2017-2313",
+      "title2",
+      "art-20",
+      "Artículo 20. Marcado CE."
     ]
   ],
   "ilustrada": [
@@ -5461,6 +5527,12 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title5",
       "art-50",
       "Artículo 50. Responsabilidad del personal que presta se"
+    ],
+    [
+      "BOE-A-2017-1674",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-3-2013-de-20-",
+      "Artículo único. Modificación de la Ley Orgánica 3/2013,"
     ]
   ],
   "ilmo": [
@@ -5629,6 +5701,12 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title2",
       "art-15",
       "Artículo 15. Sistemas de grabación de imágenes y sonido"
+    ],
+    [
+      "BOE-A-2015-14263",
+      "title3",
+      "art-33",
+      "Artículo 33. La Oficina de Información y Asistencia a l"
     ]
   ],
   "ilegitimidad": [

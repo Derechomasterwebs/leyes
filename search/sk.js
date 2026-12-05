@@ -14,5 +14,13 @@ window.BOE_SEARCH_SHARDS["sk"] = {
       "art-4",
       "Artículo 4. Especializaciones de los títulos de Técnico"
     ]
+  ],
+  "skapt": [
+    [
+      "BOE-A-2016-888",
+      "title1",
+      "art-4",
+      "Artículo 4. Producción de patata de siembra."
+    ]
   ]
 };

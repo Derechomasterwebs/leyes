@@ -4579,6 +4579,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title1",
       "art-4",
       "Artículo 4. Criterios de valoración."
+    ],
+    [
+      "BOE-A-2015-14082",
+      "title4",
+      "art-16",
+      "Artículo 16. Normas generales de funcionamiento de los "
     ]
   ],
   "bolsa": [
@@ -7323,6 +7329,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title3",
       "art-6",
       "Artículo 6. Consecuencias de la aplicación indebida del"
+    ],
+    [
+      "BOE-A-2016-12267",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley 24/2013, de 26 de di"
     ]
   ],
   "botanicos": [
@@ -8389,6 +8401,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title3",
       "art-9",
       "Artículo 9. Derecho de acceso a la información."
+    ],
+    [
+      "BOE-A-2016-5530",
+      "title4",
+      "art-41",
+      "Artículo 41. Guías y Directrices del Consejo Superior d"
     ]
   ],
   "borrara": [
@@ -8717,6 +8735,18 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title1",
       "art-3",
       "Artículo 3. Evaluación normativa."
+    ],
+    [
+      "BOE-A-2017-2313",
+      "title3",
+      "art-25",
+      "Artículo 25. Solicitud de autorización de fábrica."
+    ],
+    [
+      "BOE-A-2017-2313",
+      "title4",
+      "art-63",
+      "Artículo 63. Solicitudes."
     ]
   ],
   "bonificara": [
@@ -9177,6 +9207,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title42",
       "art-29-4",
       "Artículo 29. Revisiones periódicas."
+    ],
+    [
+      "BOE-A-2017-2313",
+      "title8",
+      "art-125",
+      "Artículo 125. Voladuras y utilización de explosivos."
     ]
   ],
   "bonald": [
@@ -9423,6 +9459,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title16",
       "art-6-6",
       "Artículo 6. Exigencias para cada categoría."
+    ],
+    [
+      "BOE-A-2016-8429",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "bonificada": [
@@ -10613,6 +10655,24 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title1",
       "art-6",
       "Artículo 6. Requisitos generales y contenido de los pro"
+    ],
+    [
+      "BOE-A-2017-2313",
+      "title10",
+      "art-158",
+      "Artículo 158. Normas generales."
+    ],
+    [
+      "BOE-A-2016-7303",
+      "title1",
+      "art-4",
+      "Artículo 4. Disposiciones encaminadas a evitar o reduci"
+    ],
+    [
+      "BOE-A-2016-7303",
+      "title1",
+      "art-6",
+      "Artículo 6. Evaluación de los riesgos."
     ]
   ],
   "boquillas": [
@@ -10675,6 +10735,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title13",
       "art-15-2",
       "Artículo 15. Riesgo de derrames."
+    ],
+    [
+      "BOE-A-2016-11738",
+      "title1",
+      "art-7",
+      "Artículo 7. Información a los usuarios."
     ]
   ],
   "bonificadas": [
@@ -10901,6 +10967,18 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title22",
       "art-24-5",
       "Artículo 24. Instalaciones de seguridad."
+    ],
+    [
+      "BOE-A-2016-11951",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones y denominaciones."
+    ],
+    [
+      "BOE-A-2016-11951",
+      "title1",
+      "art-4",
+      "Artículo 4. Características de los productos terminados"
     ]
   ],
   "bombeos": [
@@ -11787,6 +11865,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title3",
       "art-17",
       "Artículo 17. Solicitudes de ayuda."
+    ],
+    [
+      "BOE-A-2017-2313",
+      "title10",
+      "art-147",
+      "Artículo 147. Normas generales."
     ]
   ],
   "boyas": [
@@ -12179,6 +12263,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title16",
       "art-7-6",
       "Artículo 7. Medidas para reducción de categoría."
+    ],
+    [
+      "BOE-A-2016-2578",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "bonifica": [
@@ -12455,6 +12545,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2016-2578",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "bobj": [
@@ -13309,6 +13405,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title4",
       "art-15",
       "Artículo 15. Extintores portátiles."
+    ],
+    [
+      "BOE-A-2017-1674",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-3-2013-de-20-",
+      "Artículo único. Modificación de la Ley Orgánica 3/2013,"
     ]
   ],
   "boro": [
@@ -13675,6 +13777,18 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2016-5530",
+      "title9",
+      "art-5-5",
+      "Artículo 5. Requisitos iniciales comunes."
+    ],
+    [
+      "BOE-A-2015-14264",
+      "title1",
+      "art-10",
+      "Artículo 10. Cancelación de datos relativos a penas y m"
     ]
   ],
   "bovinas": [
@@ -13847,6 +13961,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title2",
       "art-3",
       "Artículo 3. Tipos de botiquines y su contenido."
+    ],
+    [
+      "BOE-A-2017-1674",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-3-2013-de-20-",
+      "Artículo único. Modificación de la Ley Orgánica 3/2013,"
     ]
   ],
   "borrones": [
@@ -14013,6 +14133,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title1",
       "articulo-unico-modificacion-del-real-decreto-1060-2015-de-20",
       "Artículo único. Modificación del Real Decreto 1060/2015"
+    ],
+    [
+      "BOE-A-2016-6166",
+      "title1",
+      "art-4",
+      "Artículo 4. Tipología de los programas subvencionables "
     ]
   ],
   "boat": [

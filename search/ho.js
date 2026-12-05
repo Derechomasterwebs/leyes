@@ -253,6 +253,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title1",
       "art-5",
       "Artículo 5. Comité Técnico y Grupos de Trabajo."
+    ],
+    [
+      "BOE-A-2016-11954",
+      "title1",
+      "articulo-tercero-modificacion-del-real-decreto-1159-2010-de-",
+      "Artículo tercero. Modificación del Real Decreto 1159/20"
     ]
   ],
   "horizonte": [
@@ -2631,6 +2637,30 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title1",
       "art-4",
       "Artículo 4. Conceptos subvencionables."
+    ],
+    [
+      "BOE-A-2017-2313",
+      "title4",
+      "art-96",
+      "Artículo 96. Polvorines transportables."
+    ],
+    [
+      "BOE-A-2017-1674",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-3-2013-de-20-",
+      "Artículo único. Modificación de la Ley Orgánica 3/2013,"
+    ],
+    [
+      "BOE-A-2016-2578",
+      "title2",
+      "art-10",
+      "Artículo 10. Comercialización de motores."
+    ],
+    [
+      "BOE-A-2015-13207",
+      "title2",
+      "art-17",
+      "Artículo 17. Información sobre asistencia y rendimiento"
     ]
   ],
   "hospital": [
@@ -2909,6 +2939,30 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title1",
       "art-3",
       "Artículo 3. Arrastre de cuota de emisiones en el period"
+    ],
+    [
+      "BOE-A-2015-14082",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2015-14082",
+      "title3",
+      "art-9",
+      "Artículo 9. Indemnización por daños y perjuicios."
+    ],
+    [
+      "BOE-A-2015-14082",
+      "title4",
+      "art-15",
+      "Artículo 15. Composición de los Comités de Ética de la "
+    ],
+    [
+      "BOE-A-2015-14082",
+      "title9",
+      "art-43",
+      "Artículo 43. Contenido y conservación del archivo maest"
     ]
   ],
   "hora": [
@@ -5525,6 +5579,30 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title3",
       "art-26",
       "Artículo 26. Retribuciones del personal del Cuerpo Naci"
+    ],
+    [
+      "BOE-A-2016-11475",
+      "title1",
+      "art-3",
+      "Artículo 3. Modificaciones de la Ley 27/2014, de 27 de "
+    ],
+    [
+      "BOE-A-2016-11094",
+      "title1",
+      "articulo-unico-modificacion-del-real-decreto-216-2014-de-28-",
+      "Artículo único. Modificación del Real Decreto 216/2014,"
+    ],
+    [
+      "BOE-A-2016-5530",
+      "title6",
+      "art-13-2",
+      "Artículo 13. Módulo F: Conformidad con el tipo basada e"
+    ],
+    [
+      "BOE-A-2016-5530",
+      "title6",
+      "art-14-2",
+      "Artículo 14. Módulo F1: Conformidad basada en la verifi"
     ]
   ],
   "homogeneo": [
@@ -5755,6 +5833,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title26",
       "art-15-6",
       "Artículo 15. Cimentaciones."
+    ],
+    [
+      "BOE-A-2016-5530",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "homogeneidad": [
@@ -6507,6 +6591,18 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title1",
       "art-7",
       "Artículo 7. Subsecretaría de Sanidad, Servicios Sociale"
+    ],
+    [
+      "BOE-A-2016-5530",
+      "title6",
+      "art-13-2",
+      "Artículo 13. Módulo F: Conformidad con el tipo basada e"
+    ],
+    [
+      "BOE-A-2016-5530",
+      "title6",
+      "art-14-2",
+      "Artículo 14. Módulo F1: Conformidad basada en la verifi"
     ]
   ],
   "hombre": [
@@ -7561,6 +7657,24 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title3",
       "art-28",
       "Artículo 28. Retribuciones del personal estatutario y d"
+    ],
+    [
+      "BOE-A-2017-2313",
+      "title4",
+      "art-95",
+      "Artículo 95. Polvorines auxiliares de distribución."
+    ],
+    [
+      "BOE-A-2017-2313",
+      "title5",
+      "art-100",
+      "Artículo 100. Homologación."
+    ],
+    [
+      "BOE-A-2017-2063",
+      "title5",
+      "art-35",
+      "Artículo 35. Adquisición de la condición de colegiado."
     ]
   ],
   "homologara": [
@@ -11995,6 +12109,36 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title1",
       "art-1",
       "Artículo 1. Creación y finalidad."
+    ],
+    [
+      "BOE-A-2017-2063",
+      "title4",
+      "art-20",
+      "Artículo 20. Competencias de la Junta de Gobierno."
+    ],
+    [
+      "BOE-A-2017-2063",
+      "title5",
+      "art-33",
+      "Artículo 33. Clases de colegiados."
+    ],
+    [
+      "BOE-A-2017-2063",
+      "title8",
+      "art-47",
+      "Artículo 47. Infracciones."
+    ],
+    [
+      "BOE-A-2017-2063",
+      "title9",
+      "art-52",
+      "Artículo 52. Distinciones."
+    ],
+    [
+      "BOE-A-2017-1677",
+      "title2",
+      "art-4",
+      "Artículo 4. Derechos de los internos."
     ]
   ],
   "horario": [
@@ -13745,6 +13889,18 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title1",
       "art-2",
       "Artículo 2. Modificación del texto refundido de la Ley "
+    ],
+    [
+      "BOE-A-2017-1150",
+      "title3",
+      "art-6",
+      "Artículo 6. Supuestos en los que puede aprobarse un rég"
+    ],
+    [
+      "BOE-A-2016-11094",
+      "title1",
+      "articulo-unico-modificacion-del-real-decreto-216-2014-de-28-",
+      "Artículo único. Modificación del Real Decreto 216/2014,"
     ]
   ],
   "hospitalizacion": [
@@ -14047,6 +14203,24 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title1",
       "art-2",
       "Artículo 2. Modificación del texto refundido de la Ley "
+    ],
+    [
+      "BOE-A-2015-14263",
+      "title3",
+      "art-23",
+      "Artículo 23. La asistencia social."
+    ],
+    [
+      "BOE-A-2015-14263",
+      "title3",
+      "art-28",
+      "Artículo 28. Fase de intervención."
+    ],
+    [
+      "BOE-A-2015-14082",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "hospitalizados": [
@@ -14777,6 +14951,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title3",
       "articulo-quinto-modificacion-del-real-decreto-ley-9-2014-de-",
       "Artículo quinto. Modificación del Real Decreto-ley 9/20"
+    ],
+    [
+      "BOE-A-2015-14082",
+      "title4",
+      "art-15",
+      "Artículo 15. Composición de los Comités de Ética de la "
     ]
   ],
   "hospitalizado": [
@@ -15713,6 +15893,24 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title7",
       "art-95",
       "Artículo 95. Subvenciones a las Entidades locales por s"
+    ],
+    [
+      "BOE-A-2016-11738",
+      "title1",
+      "art-7",
+      "Artículo 7. Información a los usuarios."
+    ],
+    [
+      "BOE-A-2016-7604",
+      "title9",
+      "art-32",
+      "Artículo 32. Registro Central de la Profesión Médica y "
+    ],
+    [
+      "BOE-A-2016-888",
+      "title1",
+      "art-4",
+      "Artículo 4. Producción de patata de siembra."
     ]
   ],
   "homogeneizar": [
@@ -18039,6 +18237,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title7",
       "art-104",
       "Artículo 104. Reducciones de jornada para conciliar la "
+    ],
+    [
+      "BOE-A-2017-1677",
+      "title2",
+      "art-18",
+      "Artículo 18. Salidas de internos para consultas o ingre"
     ]
   ],
   "honorables": [
@@ -18919,6 +19123,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title1",
       "art-3",
       "Artículo 3. Anotación."
+    ],
+    [
+      "BOE-A-2016-888",
+      "title1",
+      "art-4",
+      "Artículo 4. Producción de patata de siembra."
     ]
   ],
   "hospitales": [
@@ -19587,6 +19797,54 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title1",
       "art-11",
       "Artículo 11. Dirección General de Cartera Básica de Ser"
+    ],
+    [
+      "BOE-A-2017-1677",
+      "title2",
+      "art-18",
+      "Artículo 18. Salidas de internos para consultas o ingre"
+    ],
+    [
+      "BOE-A-2016-7604",
+      "title7",
+      "art-28",
+      "Artículo 28. Secciones Colegiales."
+    ],
+    [
+      "BOE-A-2016-6474",
+      "title1",
+      "art-2",
+      "Artículo 2. Finalidad."
+    ],
+    [
+      "BOE-A-2016-6474",
+      "title1",
+      "art-3",
+      "Artículo 3. Entidades integrantes de los IIS."
+    ],
+    [
+      "BOE-A-2016-6474",
+      "title1",
+      "art-4",
+      "Artículo 4. Requisitos necesarios para el otorgamiento "
+    ],
+    [
+      "BOE-A-2016-6474",
+      "title1",
+      "art-5",
+      "Artículo 5. Plan estratégico."
+    ],
+    [
+      "BOE-A-2016-6474",
+      "title2",
+      "art-11",
+      "Artículo 11. Criterios de evaluación."
+    ],
+    [
+      "BOE-A-2015-14082",
+      "title8",
+      "art-34",
+      "Artículo 34. Fabricación e importación de los medicamen"
     ]
   ],
   "horizontal": [
@@ -21519,6 +21777,18 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title1",
       "art-4",
       "Artículo 4. Conceptos subvencionables."
+    ],
+    [
+      "BOE-A-2017-2313",
+      "title3",
+      "art-22",
+      "Artículo 22. Fabricación de explosivos."
+    ],
+    [
+      "BOE-A-2015-14083",
+      "title1",
+      "art-5",
+      "Artículo 5. Funciones de los órganos competentes."
     ]
   ],
   "homologada": [
@@ -23599,6 +23869,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title6",
       "art-71",
       "Artículo 71. Canon por utilización de las líneas ferrov"
+    ],
+    [
+      "BOE-A-2016-11094",
+      "title1",
+      "articulo-unico-modificacion-del-real-decreto-216-2014-de-28-",
+      "Artículo único. Modificación del Real Decreto 216/2014,"
     ]
   ],
   "honorifica": [
@@ -23747,6 +24023,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title3",
       "art-14",
       "Artículo 14. Derechos y obligaciones de los alumnos."
+    ],
+    [
+      "BOE-A-2017-1677",
+      "title3",
+      "art-34",
+      "Artículo 34. Del régimen abierto."
     ]
   ],
   "horizontales": [
@@ -24133,6 +24415,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title32",
       "art-14-6",
       "Artículo 14. Distancias entre recipientes."
+    ],
+    [
+      "BOE-A-2016-12433",
+      "title1",
+      "art-3",
+      "Artículo 3. Funciones."
     ]
   ],
   "honorario": [
@@ -24529,6 +24817,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title1",
       "art-11",
       "Artículo 11. Comprobación de la actuación susceptible d"
+    ],
+    [
+      "BOE-A-2015-14082",
+      "title12",
+      "art-53",
+      "Artículo 53. Informe anual de seguridad y otros informe"
     ]
   ],
   "homologuen": [
@@ -25031,6 +25325,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title7",
       "art-91",
       "Artículo 91. Liquidación definitiva."
+    ],
+    [
+      "BOE-A-2015-13872",
+      "title3",
+      "art-14",
+      "Artículo 14. Contraprestación de la pericia."
     ]
   ],
   "hospederia": [
@@ -26077,6 +26377,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title6",
       "art-72",
       "Artículo 72. Canon por utilización de las instalaciones"
+    ],
+    [
+      "BOE-A-2017-2313",
+      "title4",
+      "art-95",
+      "Artículo 95. Polvorines auxiliares de distribución."
     ]
   ],
   "homopolar": [
@@ -26251,6 +26557,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title2",
       "art-10",
       "Artículo 10. Vinculación honorífica."
+    ],
+    [
+      "BOE-A-2017-2063",
+      "title5",
+      "art-33",
+      "Artículo 33. Clases de colegiados."
     ]
   ],
   "horquillas": [
@@ -26455,6 +26767,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title5",
       "art-25",
       "Artículo 25. Tramitación de incidentes con impacto tran"
+    ],
+    [
+      "BOE-A-2016-5530",
+      "title4",
+      "art-43",
+      "Artículo 43. Autoridad notificante y cooperación e inte"
     ]
   ],
   "homofobico": [

@@ -17633,6 +17633,12 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title1",
       "art-4",
       "Artículo 4. Beneficios en materia de cotización de los "
+    ],
+    [
+      "BOE-A-2016-10461",
+      "title1",
+      "art-6",
+      "Artículo 6. Requisitos específicos de la subvención adi"
     ]
   ],
   "efectue": [
@@ -22827,6 +22833,18 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title1",
       "art-12",
       "Artículo 12. Ordenación, instrucción y resolución."
+    ],
+    [
+      "BOE-A-2017-1935",
+      "title1",
+      "art-6",
+      "Artículo 6. Requisitos del personal que realiza las int"
+    ],
+    [
+      "BOE-A-2016-6166",
+      "title1",
+      "art-11",
+      "Artículo 11. Propuesta de resolución provisional y defi"
     ]
   ],
   "eficazmente": [
@@ -23779,6 +23797,24 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title2",
       "art-4",
       "Artículo 4. Funciones."
+    ],
+    [
+      "BOE-A-2017-2309",
+      "title2",
+      "art-8",
+      "Artículo 8. Prospectiva del título en el sector o secto"
+    ],
+    [
+      "BOE-A-2016-11094",
+      "title1",
+      "articulo-unico-modificacion-del-real-decreto-216-2014-de-28-",
+      "Artículo único. Modificación del Real Decreto 216/2014,"
+    ],
+    [
+      "BOE-A-2016-1460",
+      "title4",
+      "art-13",
+      "Artículo 13. Promoción de la eficiencia energética en l"
     ]
   ],
   "efectuando": [
@@ -24051,6 +24087,18 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title1",
       "art-4",
       "Artículo 4. Contenido del proyecto de la instalación."
+    ],
+    [
+      "BOE-A-2016-7604",
+      "title6",
+      "art-24",
+      "Artículo 24. De la Tesorería."
+    ],
+    [
+      "BOE-A-2015-14263",
+      "title3",
+      "art-34",
+      "Artículo 34. La red de coordinación."
     ]
   ],
   "efectuarlas": [
@@ -24495,6 +24543,12 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title7",
       "art-101",
       "Artículo 101. Retenciones a practicar a las Entidades l"
+    ],
+    [
+      "BOE-A-2016-5530",
+      "title4",
+      "art-50",
+      "Artículo 50. Incorporación, modificación y bajas de dat"
     ]
   ],
   "efluente": [

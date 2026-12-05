@@ -127,6 +127,18 @@ window.BOE_SEARCH_SHARDS["pv"] = {
       "title1",
       "art-7",
       "Artículo 7. Liquidación del mecanismo de ajuste."
+    ],
+    [
+      "BOE-A-2017-1150",
+      "title3",
+      "art-6",
+      "Artículo 6. Supuestos en los que puede aprobarse un rég"
+    ],
+    [
+      "BOE-A-2016-11094",
+      "title1",
+      "articulo-unico-modificacion-del-real-decreto-216-2014-de-28-",
+      "Artículo único. Modificación del Real Decreto 216/2014,"
     ]
   ],
   "pvc": [

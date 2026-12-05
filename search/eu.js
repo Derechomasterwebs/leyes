@@ -4747,6 +4747,18 @@ window.BOE_SEARCH_SHARDS["eu"] = {
       "title3",
       "art-6",
       "Artículo 6. Elaboración y aprobación del Programa nacio"
+    ],
+    [
+      "BOE-A-2016-11952",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones relativas a los productos y a "
+    ],
+    [
+      "BOE-A-2016-11952",
+      "title1",
+      "art-9",
+      "Artículo 9. Métodos analíticos."
     ]
   ],
   "eutanasia": [
@@ -5441,6 +5453,30 @@ window.BOE_SEARCH_SHARDS["eu"] = {
       "title1",
       "art-4",
       "Artículo 4. Conceptos subvencionables."
+    ],
+    [
+      "BOE-A-2017-913",
+      "title1",
+      "art-10",
+      "Artículo 10. Pago de anticipo.069."
+    ],
+    [
+      "BOE-A-2016-11954",
+      "title1",
+      "articulo-primero-modificacion-del-real-decreto-1514-2007-de-",
+      "Artículo primero. Modificación del Real Decreto 1514/20"
+    ],
+    [
+      "BOE-A-2016-11954",
+      "title1",
+      "articulo-segundo-modificacion-del-real-decreto-1515-2007-de-",
+      "Artículo segundo. Modificación del Real Decreto 1515/20"
+    ],
+    [
+      "BOE-A-2016-2578",
+      "title2",
+      "art-10",
+      "Artículo 10. Comercialización de motores."
     ]
   ],
   "europa": [
@@ -6199,6 +6235,18 @@ window.BOE_SEARCH_SHARDS["eu"] = {
       "title1",
       "art-2",
       "Artículo 2. Secretaría de Estado de Servicios Sociales "
+    ],
+    [
+      "BOE-A-2017-913",
+      "title1",
+      "art-3",
+      "Artículo 3. Presentación de las solicitudes y selección"
+    ],
+    [
+      "BOE-A-2015-14264",
+      "title1",
+      "art-3",
+      "Artículo 3. Naturaleza y finalidad."
     ]
   ],
   "euromediterranea": [
@@ -6611,6 +6659,12 @@ window.BOE_SEARCH_SHARDS["eu"] = {
       "title1",
       "art-9",
       "Artículo 9. Cuantía de la subvención."
+    ],
+    [
+      "BOE-A-2017-913",
+      "title1",
+      "art-15",
+      "Artículo 15. Rechazo de costes no subvencionables y rec"
     ]
   ],
   "eurogrupo": [
@@ -7455,6 +7509,12 @@ window.BOE_SEARCH_SHARDS["eu"] = {
       "title4",
       "art-15",
       "Artículo 15. Comunicación de sospechas de reacciones ad"
+    ],
+    [
+      "BOE-A-2015-14082",
+      "title12",
+      "art-51",
+      "Artículo 51. Notificación de sospechas de reacción adve"
     ]
   ],
   "euoag": [
@@ -7485,6 +7545,14 @@ window.BOE_SEARCH_SHARDS["eu"] = {
       "title3",
       "articulo-quinto-modificacion-del-real-decreto-ley-9-2014-de-",
       "Artículo quinto. Modificación del Real Decreto-ley 9/20"
+    ]
+  ],
+  "eudract": [
+    [
+      "BOE-A-2015-14082",
+      "title11",
+      "art-46",
+      "Artículo 46. Sistemas de información."
     ]
   ]
 };

@@ -4629,6 +4629,12 @@ window.BOE_SEARCH_SHARDS["ul"] = {
       "title6",
       "art-46",
       "Artículo 46. Tramitación anticipada de los expedientes "
+    ],
+    [
+      "BOE-A-2017-2313",
+      "title4",
+      "art-66",
+      "Artículo 66. Concesión de autorización de establecimien"
     ]
   ],
   "ulteriores": [
@@ -6067,6 +6073,18 @@ window.BOE_SEARCH_SHARDS["ul"] = {
       "title2",
       "art-13",
       "Artículo 13. Entidades obligadas en el sector público."
+    ],
+    [
+      "BOE-A-2017-2313",
+      "title3",
+      "art-38",
+      "Artículo 38. Caducidad de las autorizaciones y cese de "
+    ],
+    [
+      "BOE-A-2017-2313",
+      "title4",
+      "art-68",
+      "Artículo 68. Caducidad de las autorizaciones."
     ]
   ],
   "ultraperiferica": [
@@ -6493,6 +6511,12 @@ window.BOE_SEARCH_SHARDS["ul"] = {
       "title3",
       "art-11",
       "Artículo 11. Normas aplicables."
+    ],
+    [
+      "BOE-A-2017-2313",
+      "title3",
+      "art-26",
+      "Artículo 26. Autorizaciones de establecimiento de fábri"
     ]
   ],
   "ultramar": [

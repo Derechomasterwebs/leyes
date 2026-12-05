@@ -5787,6 +5787,30 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title6",
       "art-72",
       "Artículo 72. Canon por utilización de las instalaciones"
+    ],
+    [
+      "BOE-A-2017-2313",
+      "title3",
+      "art-47",
+      "Artículo 47. Seguridad de las instalaciones."
+    ],
+    [
+      "BOE-A-2017-2313",
+      "title4",
+      "art-76",
+      "Artículo 76. Polvorines de productos terminados y de co"
+    ],
+    [
+      "BOE-A-2017-2313",
+      "title4",
+      "art-91",
+      "Artículo 91. Polvorines auxiliares asociados a fábricas"
+    ],
+    [
+      "BOE-A-2016-11480",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "laboratorios": [
@@ -7081,6 +7105,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title2",
       "art-11",
       "Artículo 11. De servicio."
+    ],
+    [
+      "BOE-A-2017-2063",
+      "title3",
+      "art-6",
+      "Artículo 6. Funciones."
     ]
   ],
   "laudos": [
@@ -7335,6 +7365,18 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title4",
       "articulo-septimo-modificacion-del-texto-refundido-de-la-ley-",
       "Artículo séptimo. Modificación del texto refundido de l"
+    ],
+    [
+      "BOE-A-2017-2063",
+      "title4",
+      "art-20",
+      "Artículo 20. Competencias de la Junta de Gobierno."
+    ],
+    [
+      "BOE-A-2017-1674",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-3-2013-de-20-",
+      "Artículo único. Modificación de la Ley Orgánica 3/2013,"
     ]
   ],
   "lactancia": [
@@ -8601,6 +8643,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title3",
       "art-37",
       "Artículo 37. Actualización de información."
+    ],
+    [
+      "BOE-A-2017-1935",
+      "title1",
+      "art-6",
+      "Artículo 6. Requisitos del personal que realiza las int"
     ]
   ],
   "laborable": [
@@ -11997,6 +12045,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title2",
       "art-6",
       "Artículo 6. Cuantías adicionales."
+    ],
+    [
+      "BOE-A-2016-6846",
+      "title2",
+      "art-6",
+      "Artículo 6. Cuantías adicionales."
     ]
   ],
   "lanzamientos": [
@@ -12451,6 +12505,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2016-2578",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "lateral": [
@@ -13493,6 +13553,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title28",
       "art-13-4",
       "Artículo 13. Instalaciones de seguridad."
+    ],
+    [
+      "BOE-A-2016-888",
+      "title1",
+      "art-5",
+      "Artículo 5. Precintado de la patata de siembra."
     ]
   ],
   "lapso": [
@@ -13683,6 +13749,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title1",
       "art-6",
       "Artículo 6. Descripción de la condecoración correspondi"
+    ],
+    [
+      "BOE-A-2017-2063",
+      "title2",
+      "art-2",
+      "Artículo 2. Naturaleza, régimen jurídico y competencia."
     ]
   ],
   "latitud": [
@@ -13733,6 +13805,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title1",
       "art-1",
       "Artículo 1. Declaración del Corredor de migración de ce"
+    ],
+    [
+      "BOE-A-2016-7156",
+      "title3",
+      "art-4",
+      "Artículo 4. Definición de demasías."
     ]
   ],
   "lazo": [
@@ -14161,6 +14239,24 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title1",
       "art-18",
       "Artículo 18. Delimitación de la ayuda."
+    ],
+    [
+      "BOE-A-2017-1370",
+      "title1",
+      "art-3",
+      "Artículo 3. Beneficiarios."
+    ],
+    [
+      "BOE-A-2016-11951",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones y denominaciones."
+    ],
+    [
+      "BOE-A-2016-11480",
+      "title1",
+      "art-4",
+      "Artículo 4. Etiquetado."
     ]
   ],
   "largos": [
@@ -14529,6 +14625,18 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title4",
       "art-27",
       "Artículo 27. Requisitos adicionales para la comercializ"
+    ],
+    [
+      "BOE-A-2017-1370",
+      "title1",
+      "art-3",
+      "Artículo 3. Beneficiarios."
+    ],
+    [
+      "BOE-A-2016-11480",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "lactea": [
@@ -14957,6 +15065,30 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title1",
       "articulo-tercero-modificacion-de-la-ley-27-2014-de-27-de-nov",
       "Artículo tercero. Modificación de la Ley 27/2014, de 27"
+    ],
+    [
+      "BOE-A-2015-13207",
+      "title3",
+      "art-21",
+      "Artículo 21. Intensidad de las ayudas a la producción."
+    ],
+    [
+      "BOE-A-2015-13207",
+      "title3",
+      "art-22",
+      "Artículo 22. Excepción cultural."
+    ],
+    [
+      "BOE-A-2015-13207",
+      "title3",
+      "art-24",
+      "Artículo 24. Requisitos para obtener la condición de Be"
+    ],
+    [
+      "BOE-A-2015-13207",
+      "title4",
+      "art-33",
+      "Artículo 33. La Comisión de ayudas a la producción de l"
     ]
   ],
   "lacustres": [
@@ -17263,6 +17395,14 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title32",
       "art-13-6",
       "Artículo 13. Distancias entre instalaciones."
+    ]
+  ],
+  "lambda": [
+    [
+      "BOE-A-2016-5530",
+      "title20",
+      "art-2-16",
+      "Artículo 2. Definiciones."
     ]
   ]
 };

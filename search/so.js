@@ -2093,6 +2093,30 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2017-2313",
+      "title10",
+      "art-167",
+      "Artículo 167. Jurisdicción de las aguas."
+    ],
+    [
+      "BOE-A-2016-12273",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2016-2578",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2016-2578",
+      "title12",
+      "art-56",
+      "Artículo 56. Vigilancia del mercado, control de product"
     ]
   ],
   "soberania": [
@@ -2929,6 +2953,42 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2017-2313",
+      "title9",
+      "art-133",
+      "Artículo 133. Autorización de tránsito de origen extrac"
+    ],
+    [
+      "BOE-A-2017-2313",
+      "title9",
+      "art-136",
+      "Artículo 136. Autorización de tránsito de origen comuni"
+    ],
+    [
+      "BOE-A-2017-2313",
+      "title10",
+      "art-167",
+      "Artículo 167. Jurisdicción de las aguas."
+    ],
+    [
+      "BOE-A-2016-12273",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2016-2578",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2016-2578",
+      "title12",
+      "art-56",
+      "Artículo 56. Vigilancia del mercado, control de product"
     ]
   ],
   "sometidas": [
@@ -24419,6 +24479,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title4",
       "art-34",
       "Artículo 34. Evaluaciones para la selección de asistent"
+    ],
+    [
+      "BOE-A-2016-6166",
+      "title1",
+      "art-13",
+      "Artículo 13. Modificación de la resolución."
     ]
   ],
   "solicitantes": [
@@ -31885,6 +31951,66 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "art-3",
       "Artículo 3. Servicios comunes en el área de las Tecnolo"
+    ],
+    [
+      "BOE-A-2016-5530",
+      "title3",
+      "art-13",
+      "Artículo 13. Documentación técnica."
+    ],
+    [
+      "BOE-A-2016-5530",
+      "title7",
+      "art-10-3",
+      "Artículo 10. Aptitud."
+    ],
+    [
+      "BOE-A-2016-5530",
+      "title7",
+      "art-11-3",
+      "Artículo 11. Protección contra la corrupción."
+    ],
+    [
+      "BOE-A-2016-5530",
+      "title9",
+      "art-1-5",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2016-5530",
+      "title9",
+      "art-2-5",
+      "Artículo 2. Términos y definiciones."
+    ],
+    [
+      "BOE-A-2016-5530",
+      "title9",
+      "art-3-5",
+      "Artículo 3. Generalidades."
+    ],
+    [
+      "BOE-A-2016-5530",
+      "title9",
+      "art-4-5",
+      "Artículo 4. Modificación del software."
+    ],
+    [
+      "BOE-A-2016-5530",
+      "title9",
+      "art-5-5",
+      "Artículo 5. Requisitos iniciales comunes."
+    ],
+    [
+      "BOE-A-2016-5530",
+      "title9",
+      "art-6-5",
+      "Artículo 6. Certificado de conformidad."
+    ],
+    [
+      "BOE-A-2016-5530",
+      "title19",
+      "art-5-15",
+      "Artículo 5. Módulos para la evaluación de la conformida"
     ]
   ],
   "soporta": [
@@ -35523,6 +35649,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title3",
       "art-7",
       "Artículo 7. Acciones del Programa Nacional."
+    ],
+    [
+      "BOE-A-2016-12433",
+      "title1",
+      "art-4",
+      "Artículo 4. Composición."
     ]
   ],
   "solidarias": [
@@ -35977,6 +36109,18 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title2",
       "art-23",
       "Artículo 23. Utilización de agentes y delegación de la "
+    ],
+    [
+      "BOE-A-2015-14082",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2015-14082",
+      "title5",
+      "art-29",
+      "Artículo 29. Comunicación de incumplimientos graves."
     ]
   ],
   "solucion": [
@@ -42265,6 +42409,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title3",
       "art-38",
       "Artículo 38. Procedimiento de disolución y régimen de l"
+    ],
+    [
+      "BOE-A-2015-14082",
+      "title8",
+      "art-37",
+      "Artículo 37. Medicación sobrante de un ensayo clínico."
     ]
   ],
   "sola": [
@@ -43625,6 +43775,18 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title3",
       "art-12",
       "Artículo 12. Seguimiento de las deficiencias graves o p"
+    ],
+    [
+      "BOE-A-2017-2313",
+      "title2",
+      "art-8",
+      "Artículo 8. Divisiones de riesgo."
+    ],
+    [
+      "BOE-A-2017-2313",
+      "title3",
+      "art-22",
+      "Artículo 22. Fabricación de explosivos."
     ]
   ],
   "solucionado": [
@@ -44603,6 +44765,18 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "art-8",
       "Artículo 8. Secretaría General Técnica."
+    ],
+    [
+      "BOE-A-2017-2063",
+      "title4",
+      "art-10",
+      "Artículo 10. Carácter y composición."
+    ],
+    [
+      "BOE-A-2017-2063",
+      "title5",
+      "art-36",
+      "Artículo 36. La colegiación y el ejercicio profesional "
     ]
   ],
   "soportar": [
@@ -45085,6 +45259,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title3",
       "art-33",
       "Artículo 33. Ejecución de las actuaciones de auditoría "
+    ],
+    [
+      "BOE-A-2017-1150",
+      "title2",
+      "art-4",
+      "Artículo 4. Principio de eficiencia y buena gestión emp"
     ]
   ],
   "soportes": [
@@ -46625,6 +46805,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title2",
       "art-5",
       "Artículo 5. Objetivos de la ordenación del espacio marí"
+    ],
+    [
+      "BOE-A-2016-11132",
+      "title2",
+      "art-3",
+      "Artículo 3. Finalidades y requisitos mínimos de las org"
     ]
   ],
   "sobrevenidos": [
@@ -47927,6 +48113,24 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "art-2-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2017-2313",
+      "title3",
+      "art-26",
+      "Artículo 26. Autorizaciones de establecimiento de fábri"
+    ],
+    [
+      "BOE-A-2017-2313",
+      "title4",
+      "art-66",
+      "Artículo 66. Concesión de autorización de establecimien"
+    ],
+    [
+      "BOE-A-2016-11951",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones y denominaciones."
     ]
   ],
   "sobreseimiento": [
@@ -48709,6 +48913,18 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title2",
       "articulo-tercero-modificacion-de-la-ley-15-2007-de-3-de-juli",
       "Artículo tercero. Modificación de la Ley 15/2007, de 3 "
+    ],
+    [
+      "BOE-A-2017-2313",
+      "title11",
+      "art-184",
+      "Artículo 184. Procedimiento sancionador."
+    ],
+    [
+      "BOE-A-2015-14263",
+      "title3",
+      "art-27",
+      "Artículo 27. Fase de información."
     ]
   ],
   "soivre": [
@@ -51071,6 +51287,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-21-2013-de-9-de-diciem",
       "Artículo único. Modificación de la Ley 21/2013, de 9 de"
+    ],
+    [
+      "BOE-A-2017-2309",
+      "title2",
+      "art-8",
+      "Artículo 8. Prospectiva del título en el sector o secto"
     ]
   ],
   "sostenimiento": [
@@ -51865,6 +52087,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title2",
       "art-13",
       "Artículo 13. Módulo económico de distribución de fondos"
+    ],
+    [
+      "BOE-A-2017-2063",
+      "title5",
+      "art-41",
+      "Artículo 41. Deberes de los colegiados."
     ]
   ],
   "socio": [
@@ -53359,6 +53587,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "art-2-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2015-13207",
+      "title2",
+      "art-16",
+      "Artículo 16. Información para el público."
     ]
   ],
   "someterla": [
@@ -53867,6 +54101,30 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title3",
       "art-15",
       "Artículo 15. Ejercicio profesional bajo forma societari"
+    ],
+    [
+      "BOE-A-2017-2063",
+      "title5",
+      "art-36",
+      "Artículo 36. La colegiación y el ejercicio profesional "
+    ],
+    [
+      "BOE-A-2016-11954",
+      "title1",
+      "articulo-primero-modificacion-del-real-decreto-1514-2007-de-",
+      "Artículo primero. Modificación del Real Decreto 1514/20"
+    ],
+    [
+      "BOE-A-2016-11954",
+      "title1",
+      "articulo-segundo-modificacion-del-real-decreto-1515-2007-de-",
+      "Artículo segundo. Modificación del Real Decreto 1515/20"
+    ],
+    [
+      "BOE-A-2016-11475",
+      "title1",
+      "art-3",
+      "Artículo 3. Modificaciones de la Ley 27/2014, de 27 de "
     ]
   ],
   "societarias": [
@@ -56225,6 +56483,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title6",
       "art-23",
       "Artículo 23. Incumplimiento sobrevenido de la declaraci"
+    ],
+    [
+      "BOE-A-2016-11132",
+      "title2",
+      "art-6",
+      "Artículo 6. Retirada del reconocimiento."
     ]
   ],
   "sobrevaloracion": [
@@ -57475,6 +57739,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title44",
       "art-25-7",
       "Artículo 25. Productos tóxicos."
+    ],
+    [
+      "BOE-A-2016-11954",
+      "title1",
+      "articulo-tercero-modificacion-del-real-decreto-1159-2010-de-",
+      "Artículo tercero. Modificación del Real Decreto 1159/20"
     ]
   ],
   "sobrepasara": [
@@ -58037,6 +58307,24 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title44",
       "art-21-7",
       "Artículo 21. Productos inflamables."
+    ],
+    [
+      "BOE-A-2017-2313",
+      "title4",
+      "art-64",
+      "Artículo 64. Modificaciones en depósitos."
+    ],
+    [
+      "BOE-A-2016-5530",
+      "title7",
+      "art-3-3",
+      "Artículo 3. Requisitos esenciales."
+    ],
+    [
+      "BOE-A-2016-888",
+      "title1",
+      "art-4",
+      "Artículo 4. Producción de patata de siembra."
     ]
   ],
   "soportado": [
@@ -58633,6 +58921,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title2",
       "articulo-tercero-modificacion-de-la-ley-15-2007-de-3-de-juli",
       "Artículo tercero. Modificación de la Ley 15/2007, de 3 "
+    ],
+    [
+      "BOE-A-2015-14263",
+      "title1",
+      "art-5",
+      "Artículo 5. Obligación de reembolso."
     ]
   ],
   "solicitarlo": [
@@ -59049,6 +59343,30 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title6",
       "art-27",
       "Artículo 27. Colaboración en la gestión financiera."
+    ],
+    [
+      "BOE-A-2016-10461",
+      "title1",
+      "art-6",
+      "Artículo 6. Requisitos específicos de la subvención adi"
+    ],
+    [
+      "BOE-A-2016-10461",
+      "title1",
+      "art-16",
+      "Artículo 16. Base de Datos para el Control Integral de "
+    ],
+    [
+      "BOE-A-2016-5530",
+      "title5",
+      "art-61",
+      "Artículo 61. Solicitud de designación."
+    ],
+    [
+      "BOE-A-2015-14263",
+      "title3",
+      "art-21",
+      "Artículo 21. La atención jurídica."
     ]
   ],
   "societarios": [
@@ -59231,6 +59549,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "art-3",
       "Artículo 3. Modificación del Real Decreto 897/2017, de "
+    ],
+    [
+      "BOE-A-2016-12267",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley 24/2013, de 26 de di"
     ]
   ],
   "solucionar": [
@@ -60467,6 +60791,18 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title2",
       "art-9",
       "Artículo 9. De ordenación del ejercicio profesional."
+    ],
+    [
+      "BOE-A-2017-2313",
+      "title9",
+      "art-140",
+      "Artículo 140. Medidas de seguridad."
+    ],
+    [
+      "BOE-A-2016-7604",
+      "title2",
+      "art-2",
+      "Artículo 2. Funciones del Consejo General."
     ]
   ],
   "sondeos": [
@@ -61145,6 +61481,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title3",
       "articulo-tercero-modificacion-de-la-ley-14-2013-de-27-de-sep",
       "Artículo tercero. Modificación de la Ley 14/2013, de 27"
+    ],
+    [
+      "BOE-A-2017-1674",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-3-2013-de-20-",
+      "Artículo único. Modificación de la Ley Orgánica 3/2013,"
     ]
   ],
   "solar": [
@@ -61887,6 +62229,24 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "art-4",
       "Artículo 4. Criterios de valoración."
+    ],
+    [
+      "BOE-A-2017-2313",
+      "title8",
+      "art-122",
+      "Artículo 122. Libros de registro y actas de uso en expl"
+    ],
+    [
+      "BOE-A-2017-2313",
+      "title8",
+      "art-123",
+      "Artículo 123. Vigilancia."
+    ],
+    [
+      "BOE-A-2015-14082",
+      "title8",
+      "art-37",
+      "Artículo 37. Medicación sobrante de un ensayo clínico."
     ]
   ],
   "soportaron": [
@@ -62763,6 +63123,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-17-2001-de-7-de-dici",
       "Artículo primero. Modificación de la Ley 17/2001, de 7 "
+    ],
+    [
+      "BOE-A-2016-2578",
+      "title10",
+      "art-38",
+      "Artículo 38. Emisiones sonoras."
     ]
   ],
   "solidarios": [
@@ -63435,6 +63801,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title38",
       "art-7-10",
       "Artículo 7. Control de temperaturas."
+    ],
+    [
+      "BOE-A-2016-5530",
+      "title8",
+      "art-9-4",
+      "Artículo 9. Modelos y tipologías de los precintos."
     ]
   ],
   "soporto": [
@@ -64807,6 +65179,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title2",
       "art-19",
       "Artículo 19. Capital y fondos propios."
+    ],
+    [
+      "BOE-A-2015-14082",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "sostuvieren": [
@@ -66073,6 +66451,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title5",
       "art-34",
       "Artículo 34. Operador del sistema."
+    ],
+    [
+      "BOE-A-2016-12267",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley 24/2013, de 26 de di"
     ]
   ],
   "soberana": [
@@ -66245,6 +66629,18 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title4",
       "art-15",
       "Artículo 15. Herramientas macroprudenciales."
+    ],
+    [
+      "BOE-A-2017-2313",
+      "title9",
+      "art-133",
+      "Artículo 133. Autorización de tránsito de origen extrac"
+    ],
+    [
+      "BOE-A-2017-2313",
+      "title9",
+      "art-136",
+      "Artículo 136. Autorización de tránsito de origen comuni"
     ]
   ],
   "soberanas": [
@@ -66637,6 +67033,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "art-2-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2016-12273",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "sod": [
@@ -66809,6 +67211,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title44",
       "art-21-7",
       "Artículo 21. Productos inflamables."
+    ],
+    [
+      "BOE-A-2017-2313",
+      "title2",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "sobrepresiones": [
@@ -67569,6 +67977,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title4",
       "art-25",
       "Artículo 25. Determinación de las zonas de escalafón."
+    ],
+    [
+      "BOE-A-2016-10461",
+      "title1",
+      "art-13",
+      "Artículo 13. Solicitud de subvención."
     ]
   ],
   "sobrepasarse": [
@@ -67649,6 +68063,18 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title26",
       "art-16-6",
       "Artículo 16. Cubetos de retención."
+    ],
+    [
+      "BOE-A-2017-2313",
+      "title4",
+      "art-95",
+      "Artículo 95. Polvorines auxiliares de distribución."
+    ],
+    [
+      "BOE-A-2016-888",
+      "title1",
+      "art-4",
+      "Artículo 4. Producción de patata de siembra."
     ]
   ],
   "sospechosa": [
@@ -68707,6 +69133,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title7",
       "art-31",
       "Art. 31. Responsabilidad empresarial."
+    ],
+    [
+      "BOE-A-2016-7604",
+      "title3",
+      "art-7",
+      "Artículo 7. Convocatoria de las elecciones, en caso de "
     ]
   ],
   "sobreviviente": [
@@ -70649,6 +71081,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "art-2",
       "Artículo 2. Características, compatibilidad y concurren"
+    ],
+    [
+      "BOE-A-2016-888",
+      "title1",
+      "art-4",
+      "Artículo 4. Producción de patata de siembra."
     ]
   ],
   "solapa": [
@@ -71137,6 +71575,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title3",
       "art-36",
       "Artículo 36. Compromisos de las personas demandantes de"
+    ],
+    [
+      "BOE-A-2017-2063",
+      "title11",
+      "art-55",
+      "Artículo 55. Adaptación de los Estatutos."
     ]
   ],
   "sospechas": [
@@ -71475,6 +71919,36 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title3",
       "art-8",
       "Artículo 8. Comunicación y transmisión de información e"
+    ],
+    [
+      "BOE-A-2015-14082",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2015-14082",
+      "title9",
+      "art-39",
+      "Artículo 39. Promotor."
+    ],
+    [
+      "BOE-A-2015-14082",
+      "title12",
+      "art-50",
+      "Artículo 50. Otras obligaciones del promotor en el regi"
+    ],
+    [
+      "BOE-A-2015-14082",
+      "title12",
+      "art-51",
+      "Artículo 51. Notificación de sospechas de reacción adve"
+    ],
+    [
+      "BOE-A-2015-14082",
+      "title12",
+      "art-52",
+      "Artículo 52. Intercambio de información sobre ensayos c"
     ]
   ],
   "someterlo": [
@@ -71561,6 +72035,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title3",
       "art-12",
       "Artículo 12. Seguimiento de las deficiencias graves o p"
+    ],
+    [
+      "BOE-A-2016-5530",
+      "title3",
+      "art-19",
+      "Artículo 19. Sujetos obligados."
     ]
   ],
   "sobresaliente": [
@@ -73789,6 +74269,30 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title2",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2016-2578",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2016-2578",
+      "title1",
+      "art-3",
+      "Artículo 3. Exclusiones."
+    ],
+    [
+      "BOE-A-2016-2578",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2016-2578",
+      "title10",
+      "art-38",
+      "Artículo 38. Emisiones sonoras."
     ]
   ],
   "soportarlos": [
@@ -74029,6 +74533,18 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title2",
       "art-6",
       "Artículo 6. Relación de cualificaciones y unidades de c"
+    ],
+    [
+      "BOE-A-2017-1677",
+      "title2",
+      "art-9",
+      "Artículo 9. Organización del Establecimiento Penitencia"
+    ],
+    [
+      "BOE-A-2017-1677",
+      "title4",
+      "art-38",
+      "Artículo 38. Forma de determinación de las actividades "
     ]
   ],
   "solados": [
@@ -76925,6 +77441,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title2",
       "art-77",
       "Artículo 77. Utilización de alcohol en centros de atenc"
+    ],
+    [
+      "BOE-A-2015-14082",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "soldadura": [
@@ -77327,6 +77849,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2016-11952",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones relativas a las materias prima"
     ]
   ],
   "solicitaciones": [
@@ -78477,6 +79005,18 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title3",
       "art-7-8",
       "Artículo 7. Diseño y construcción de recipientes."
+    ],
+    [
+      "BOE-A-2016-5530",
+      "title12",
+      "art-2-8",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2016-5530",
+      "title13",
+      "art-2-9",
+      "Artículo 2. Definiciones."
     ]
   ],
   "sobreprecios": [
@@ -80315,6 +80855,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title14",
       "articulo-ochenta-y-ocho-graduacion-de-las-sanciones",
       "Artículo ochenta y ocho. Graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2016-7303",
+      "title1",
+      "art-7",
+      "Artículo 7. Limitación de la exposición."
     ]
   ],
   "sorprendido": [
@@ -81129,6 +81675,30 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title2",
       "articulo-tercero-modificacion-de-la-ley-15-2007-de-3-de-juli",
       "Artículo tercero. Modificación de la Ley 15/2007, de 3 "
+    ]
+  ],
+  "solventara": [
+    [
+      "BOE-A-2016-7604",
+      "title7",
+      "art-27",
+      "Artículo 27. De la Asesoría Jurídica."
+    ]
+  ],
+  "soldada": [
+    [
+      "BOE-A-2016-5530",
+      "title8",
+      "art-9-4",
+      "Artículo 9. Modelos y tipologías de los precintos."
+    ]
+  ],
+  "solanacearum": [
+    [
+      "BOE-A-2016-888",
+      "title1",
+      "art-4",
+      "Artículo 4. Producción de patata de siembra."
     ]
   ]
 };

@@ -8647,6 +8647,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title7",
       "art-31",
       "Artículo 31. Deber de respeto."
+    ],
+    [
+      "BOE-A-2016-2578",
+      "title1",
+      "art-3",
+      "Artículo 3. Exclusiones."
     ]
   ],
   "hidraulicos": [
@@ -11111,6 +11117,42 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title1",
       "art-3",
       "Artículo 3. El Patronato."
+    ],
+    [
+      "BOE-A-2016-7303",
+      "title1",
+      "art-10",
+      "Artículo 10. Vigilancia de la salud."
+    ],
+    [
+      "BOE-A-2015-14082",
+      "title9",
+      "art-41",
+      "Artículo 41. Investigador."
+    ],
+    [
+      "BOE-A-2015-14082",
+      "title9",
+      "art-43",
+      "Artículo 43. Contenido y conservación del archivo maest"
+    ],
+    [
+      "BOE-A-2015-13872",
+      "title2",
+      "art-6",
+      "Artículo 6. Información complementaria."
+    ],
+    [
+      "BOE-A-2015-13436",
+      "title2",
+      "art-4",
+      "Artículo 4. Procedimiento para la evaluación de las con"
+    ],
+    [
+      "BOE-A-2015-13436",
+      "title2",
+      "art-5",
+      "Artículo 5. Procedimiento para la evaluación de las apt"
     ]
   ],
   "hidraulica": [
@@ -13205,6 +13247,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title4",
       "art-19",
       "Artículo 19. Destino del Factor de Insularidad."
+    ],
+    [
+      "BOE-A-2017-2309",
+      "title2",
+      "art-8",
+      "Artículo 8. Prospectiva del título en el sector o secto"
     ]
   ],
   "hidraulico": [
@@ -19241,6 +19289,18 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title26",
       "art-8-5",
       "Artículo 8. Cimentaciones."
+    ],
+    [
+      "BOE-A-2016-11954",
+      "title1",
+      "articulo-primero-modificacion-del-real-decreto-1514-2007-de-",
+      "Artículo primero. Modificación del Real Decreto 1514/20"
+    ],
+    [
+      "BOE-A-2016-11954",
+      "title1",
+      "articulo-segundo-modificacion-del-real-decreto-1515-2007-de-",
+      "Artículo segundo. Modificación del Real Decreto 1515/20"
     ]
   ],
   "hipotecados": [
@@ -20427,6 +20487,42 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title3",
       "art-5",
       "Artículo 5. Normas generales para las evaluaciones."
+    ],
+    [
+      "BOE-A-2016-7303",
+      "title1",
+      "art-10",
+      "Artículo 10. Vigilancia de la salud."
+    ],
+    [
+      "BOE-A-2016-6474",
+      "title2",
+      "art-11",
+      "Artículo 11. Criterios de evaluación."
+    ],
+    [
+      "BOE-A-2015-13872",
+      "title2",
+      "art-5",
+      "Artículo 5. Consentimiento y colaboración activa."
+    ],
+    [
+      "BOE-A-2015-13872",
+      "title2",
+      "art-9",
+      "Artículo 9. Citación y realización de la pericia."
+    ],
+    [
+      "BOE-A-2015-13436",
+      "title2",
+      "art-4",
+      "Artículo 4. Procedimiento para la evaluación de las con"
+    ],
+    [
+      "BOE-A-2015-13436",
+      "title2",
+      "art-5",
+      "Artículo 5. Procedimiento para la evaluación de las apt"
     ]
   ],
   "hipotecar": [
@@ -21281,6 +21377,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title2",
       "art-44",
       "Artículo 44. Situación de reserva."
+    ],
+    [
+      "BOE-A-2016-6166",
+      "title1",
+      "art-8",
+      "Artículo 8. Presentación de solicitudes."
     ]
   ],
   "hipotecarias": [
@@ -22465,6 +22567,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title1",
       "articulo-segundo-modificacion-del-codigo-civil",
       "Artículo segundo. Modificación del Código Civil."
+    ],
+    [
+      "BOE-A-2017-2313",
+      "title4",
+      "art-94",
+      "Artículo 94. Régimen."
     ]
   ],
   "hitos": [
@@ -23749,6 +23857,42 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title1",
       "art-10",
       "Artículo 10. Solicitudes."
+    ],
+    [
+      "BOE-A-2017-2063",
+      "title5",
+      "art-39",
+      "Artículo 39. Pérdida de la condición de colegiado."
+    ],
+    [
+      "BOE-A-2017-1674",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-3-2013-de-20-",
+      "Artículo único. Modificación de la Ley Orgánica 3/2013,"
+    ],
+    [
+      "BOE-A-2016-6569",
+      "title2",
+      "art-9",
+      "Artículo 9. Reconocimiento y reestructuración de las OP"
+    ],
+    [
+      "BOE-A-2016-6569",
+      "title2",
+      "art-9-bis",
+      "Artículo 9 bis. Reconocimiento de las organizaciones in"
+    ],
+    [
+      "BOE-A-2016-6569",
+      "title3",
+      "art-12",
+      "Artículo 12. Autorización de la extensión de normas."
+    ],
+    [
+      "BOE-A-2016-6569",
+      "title3",
+      "art-13-ter",
+      "Artículo 13 ter. Procedimiento de autorización de la ex"
     ]
   ],
   "hipocarbonicos": [
@@ -27949,6 +28093,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title1",
       "art-10",
       "Artículo 10. Dirección General de Salud Pública, Calida"
+    ],
+    [
+      "BOE-A-2017-1677",
+      "title2",
+      "art-9",
+      "Artículo 9. Organización del Establecimiento Penitencia"
     ]
   ],
   "hibridada": [
@@ -29061,6 +29211,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title12",
       "art-8-3",
       "Artículo 8. Construcción de recipientes, equipos y tube"
+    ],
+    [
+      "BOE-A-2016-6846",
+      "title2",
+      "art-6",
+      "Artículo 6. Cuantías adicionales."
     ]
   ],
   "higienica": [
@@ -29359,6 +29515,30 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title2",
       "art-3-10",
       "Artículo 3. Definiciones usadas en esta instrucción."
+    ],
+    [
+      "BOE-A-2016-11738",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2016-11738",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2016-11738",
+      "title1",
+      "art-5",
+      "Artículo 5. Suministro de hidrógeno para el transporte "
+    ],
+    [
+      "BOE-A-2016-11738",
+      "title1",
+      "art-7",
+      "Artículo 7. Información a los usuarios."
     ]
   ],
   "historias": [
@@ -29439,6 +29619,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title4",
       "art-17",
       "Artículo 17. Documentación clínica y derecho de acceso."
+    ],
+    [
+      "BOE-A-2016-7303",
+      "title1",
+      "art-10",
+      "Artículo 10. Vigilancia de la salud."
     ]
   ],
   "hincapie": [
@@ -33261,6 +33447,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2016-2578",
+      "title1",
+      "art-3",
+      "Artículo 3. Exclusiones."
     ]
   ],
   "hidrocarburado": [
@@ -33379,6 +33571,44 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title6",
       "art-25",
       "Artículo 25. Protección con agua."
+    ]
+  ],
+  "hidrogeles": [
+    [
+      "BOE-A-2017-2313",
+      "title2",
+      "art-9",
+      "Artículo 9. Clasificación."
+    ]
+  ],
+  "hidrolisis": [
+    [
+      "BOE-A-2016-11951",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones y denominaciones."
+    ],
+    [
+      "BOE-A-2016-11952",
+      "title1",
+      "art-4",
+      "Artículo 4. Prácticas prohibidas."
+    ]
+  ],
+  "hidroplaneador": [
+    [
+      "BOE-A-2016-2578",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ]
+  ],
+  "hipersensibles": [
+    [
+      "BOE-A-2016-888",
+      "title1",
+      "art-4",
+      "Artículo 4. Producción de patata de siembra."
     ]
   ]
 };

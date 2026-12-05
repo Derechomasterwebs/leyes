@@ -121,6 +121,12 @@ window.BOE_SEARCH_SHARDS["zu"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2016-11952",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones relativas a los productos y a "
     ]
   ],
   "zumo": [

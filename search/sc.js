@@ -435,6 +435,12 @@ window.BOE_SEARCH_SHARDS["sc"] = {
       "title1",
       "art-6",
       "Artículo 6. La Delegación del Gobierno para el Plan Nac"
+    ],
+    [
+      "BOE-A-2016-6474",
+      "title1",
+      "art-7",
+      "Artículo 7. Presentación de documentación."
     ]
   ],
   "scb": [
@@ -685,6 +691,14 @@ window.BOE_SEARCH_SHARDS["sc"] = {
       "title1",
       "art-2",
       "Artículo 2. Mejora de la protección de los beneficiario"
+    ]
+  ],
+  "schilb": [
+    [
+      "BOE-A-2016-888",
+      "title1",
+      "art-4",
+      "Artículo 4. Producción de patata de siembra."
     ]
   ]
 };

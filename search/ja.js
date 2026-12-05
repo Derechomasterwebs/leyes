@@ -1874,5 +1874,13 @@ window.BOE_SEARCH_SHARDS["ja"] = {
       "art-31-2",
       "Artículo 31. Revisiones antes de la puesta en servicio."
     ]
+  ],
+  "jarra": [
+    [
+      "BOE-A-2016-5530",
+      "title18",
+      "art-2-14",
+      "Artículo 2. Definiciones."
+    ]
   ]
 };

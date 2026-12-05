@@ -5959,6 +5959,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-13",
       "Artículo 13. Disposiciones financieras."
+    ],
+    [
+      "BOE-A-2016-3",
+      "title1",
+      "art-6",
+      "Artículo 6. Normas de funcionamiento."
     ]
   ],
   "gestores": [
@@ -9327,6 +9333,60 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title4",
       "art-16",
       "Artículo 16. El Inventario Nacional de recursos fitogen"
+    ],
+    [
+      "BOE-A-2017-1677",
+      "title2",
+      "art-9",
+      "Artículo 9. Organización del Establecimiento Penitencia"
+    ],
+    [
+      "BOE-A-2016-10461",
+      "title1",
+      "art-16",
+      "Artículo 16. Base de Datos para el Control Integral de "
+    ],
+    [
+      "BOE-A-2016-5530",
+      "title6",
+      "art-9-2",
+      "Artículo 9. Módulo D: Conformidad con el tipo basada en"
+    ],
+    [
+      "BOE-A-2016-5530",
+      "title6",
+      "art-10-2",
+      "Artículo 10. Módulo D1: Aseguramiento de la calidad del"
+    ],
+    [
+      "BOE-A-2016-5530",
+      "title6",
+      "art-11-2",
+      "Artículo 11. Módulo E: Conformidad con el tipo basada e"
+    ],
+    [
+      "BOE-A-2016-5530",
+      "title6",
+      "art-12-2",
+      "Artículo 12. Módulo E1: Aseguramiento de la calidad de "
+    ],
+    [
+      "BOE-A-2016-5530",
+      "title6",
+      "art-16-2",
+      "Artículo 16. Módulo H: Conformidad basada en el pleno a"
+    ],
+    [
+      "BOE-A-2016-5530",
+      "title6",
+      "art-17-2",
+      "Artículo 17. Módulo H1: Conformidad basada en el pleno "
+    ],
+    [
+      "BOE-A-2015-13207",
+      "title4",
+      "art-29",
+      "Artículo 29. Objeto del Registro Administrativo de Empr"
     ]
   ],
   "genere": [
@@ -10845,6 +10905,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-4",
       "Artículo 4. Contenido del proyecto de la instalación."
+    ],
+    [
+      "BOE-A-2016-6166",
+      "title1",
+      "art-4",
+      "Artículo 4. Tipología de los programas subvencionables "
     ]
   ],
   "generar": [
@@ -15909,6 +15975,36 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title3",
       "art-7",
       "Artículo 7. Contenido mínimo del Programa nacional de c"
+    ],
+    [
+      "BOE-A-2016-11475",
+      "title1",
+      "art-3",
+      "Artículo 3. Modificaciones de la Ley 27/2014, de 27 de "
+    ],
+    [
+      "BOE-A-2016-7156",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2016-7156",
+      "title2",
+      "art-3",
+      "Artículo 3. Tramitación de los expedientes de demasías."
+    ],
+    [
+      "BOE-A-2016-7156",
+      "title3",
+      "art-5",
+      "Artículo 5. Tramitación de los expedientes de demasías."
+    ],
+    [
+      "BOE-A-2015-14263",
+      "title3",
+      "art-28",
+      "Artículo 28. Fase de intervención."
     ]
   ],
   "geografico": [
@@ -17421,6 +17517,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title3",
       "art-18",
       "Artículo 18. Órganos competentes para ordenar e instrui"
+    ],
+    [
+      "BOE-A-2016-1460",
+      "title2",
+      "art-3",
+      "Artículo 3. Alcance de la exigencia y criterios mínimos"
     ]
   ],
   "genitales": [
@@ -17809,6 +17911,30 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title2",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2015-14264",
+      "title1",
+      "art-3",
+      "Artículo 3. Naturaleza y finalidad."
+    ],
+    [
+      "BOE-A-2015-14264",
+      "title1",
+      "art-5",
+      "Artículo 5. Información contenida en las inscripciones."
+    ],
+    [
+      "BOE-A-2015-14264",
+      "title1",
+      "art-8",
+      "Artículo 8. Acceso a la información contenida en las in"
+    ],
+    [
+      "BOE-A-2015-14264",
+      "title1",
+      "art-10",
+      "Artículo 10. Cancelación de datos relativos a penas y m"
     ]
   ],
   "genetica": [
@@ -18411,6 +18537,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title4",
       "art-15",
       "Artículo 15. El Centro Nacional de Recursos Fitogenétic"
+    ],
+    [
+      "BOE-A-2016-888",
+      "title1",
+      "art-4",
+      "Artículo 4. Producción de patata de siembra."
     ]
   ],
   "genealogico": [
@@ -20141,6 +20273,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title3",
       "art-13",
       "Artículo 13. Actuaciones subvencionables."
+    ],
+    [
+      "BOE-A-2016-5530",
+      "title17",
+      "art-1-13",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2016-5530",
+      "title17",
+      "art-2-13",
+      "Artículo 2. Definiciones."
     ]
   ],
   "generalista": [
@@ -21299,6 +21443,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title2",
       "art-6",
       "Artículo 6. Sistema de clasificación de riesgos."
+    ],
+    [
+      "BOE-A-2016-5530",
+      "title5",
+      "art-62",
+      "Artículo 62. Procedimiento de designación."
+    ],
+    [
+      "BOE-A-2015-13207",
+      "title4",
+      "art-29",
+      "Artículo 29. Objeto del Registro Administrativo de Empr"
     ]
   ],
   "generan": [
@@ -26763,6 +26919,24 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-10",
       "Artículo 10. De las limitaciones presupuestarias."
+    ],
+    [
+      "BOE-A-2016-888",
+      "title1",
+      "art-3",
+      "Artículo 3. Categorías de patata de siembra."
+    ],
+    [
+      "BOE-A-2016-888",
+      "title1",
+      "art-4",
+      "Artículo 4. Producción de patata de siembra."
+    ],
+    [
+      "BOE-A-2016-888",
+      "title1",
+      "art-5",
+      "Artículo 5. Precintado de la patata de siembra."
     ]
   ],
   "generaus": [
@@ -27037,6 +27211,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-9",
       "Artículo 9. Garantía de la coordinación interdepartamen"
+    ],
+    [
+      "BOE-A-2015-14082",
+      "title5",
+      "art-25",
+      "Artículo 25. Resolución de autorización."
     ]
   ],
   "gestoras": [
@@ -28073,6 +28253,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "articulo-segundo-modificacion-del-real-decreto-357-2015-de-8",
       "Artículo segundo. Modificación del Real Decreto 357/201"
+    ],
+    [
+      "BOE-A-2017-2313",
+      "title10",
+      "art-168",
+      "Artículo 168. Normas generales."
     ]
   ],
   "generado": [
@@ -29163,6 +29349,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-9",
       "Artículo 9. Cuantía de la subvención."
+    ],
+    [
+      "BOE-A-2016-11954",
+      "title1",
+      "articulo-primero-modificacion-del-real-decreto-1514-2007-de-",
+      "Artículo primero. Modificación del Real Decreto 1514/20"
+    ],
+    [
+      "BOE-A-2016-11954",
+      "title1",
+      "articulo-tercero-modificacion-del-real-decreto-1159-2010-de-",
+      "Artículo tercero. Modificación del Real Decreto 1159/20"
     ]
   ],
   "generadora": [
@@ -29333,6 +29531,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title3",
       "art-3-3",
       "Artículo 3. Categorías."
+    ],
+    [
+      "BOE-A-2016-11954",
+      "title1",
+      "articulo-primero-modificacion-del-real-decreto-1514-2007-de-",
+      "Artículo primero. Modificación del Real Decreto 1514/20"
+    ],
+    [
+      "BOE-A-2016-11954",
+      "title1",
+      "articulo-tercero-modificacion-del-real-decreto-1159-2010-de-",
+      "Artículo tercero. Modificación del Real Decreto 1159/20"
     ]
   ],
   "gestiones": [
@@ -30363,6 +30573,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title3",
       "articulo-quinto-modificacion-del-real-decreto-ley-9-2014-de-",
       "Artículo quinto. Modificación del Real Decreto-ley 9/20"
+    ],
+    [
+      "BOE-A-2016-11951",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones y denominaciones."
     ]
   ],
   "generalmente": [
@@ -31109,6 +31325,24 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title7",
       "art-95",
       "Artículo 95. Subvenciones a las Entidades locales por s"
+    ],
+    [
+      "BOE-A-2016-5530",
+      "title6",
+      "art-5-2",
+      "Artículo 5. Modulo B: Examen de tipo."
+    ],
+    [
+      "BOE-A-2016-5530",
+      "title6",
+      "art-17-2",
+      "Artículo 17. Módulo H1: Conformidad basada en el pleno "
+    ],
+    [
+      "BOE-A-2015-14082",
+      "title5",
+      "art-18",
+      "Artículo 18. Colaboración e intercambio de información "
     ]
   ],
   "gestione": [
@@ -31795,6 +32029,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title3",
       "art-17",
       "Artículo 17. Cobertura por accidente."
+    ],
+    [
+      "BOE-A-2016-8429",
+      "title2",
+      "art-5",
+      "Artículo 5. Información mínima relativa a infraestructu"
     ]
   ],
   "generico": [
@@ -32283,6 +32523,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title5",
       "art-73",
       "Artículo 73. Principio de no discriminación por razón d"
+    ],
+    [
+      "BOE-A-2016-11951",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones y denominaciones."
     ]
   ],
   "geotecnico": [
@@ -32413,6 +32659,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title4",
       "art-17",
       "Artículo 17. Distancia entre instalaciones en general."
+    ],
+    [
+      "BOE-A-2016-5530",
+      "title8",
+      "art-9-4",
+      "Artículo 9. Modelos y tipologías de los precintos."
     ]
   ],
   "generalizar": [
@@ -32949,6 +33201,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title6",
       "art-26",
       "Artículo 26. Protección con espuma para productos de la"
+    ],
+    [
+      "BOE-A-2017-2313",
+      "title3",
+      "art-47",
+      "Artículo 47. Seguridad de las instalaciones."
+    ],
+    [
+      "BOE-A-2016-11954",
+      "title1",
+      "articulo-cuarto-modificacion-del-real-decreto-1491-2011-de-2",
+      "Artículo cuarto. Modificación del Real Decreto 1491/201"
     ]
   ],
   "gerencia": [
@@ -34585,6 +34849,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title4",
       "art-36",
       "Artículo 36. Determinación inicial de las pensiones del"
+    ],
+    [
+      "BOE-A-2016-6569",
+      "title2",
+      "art-2",
+      "Artículo 2. Disposiciones generales."
     ]
   ],
   "genericos": [
@@ -34935,6 +35205,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-11",
       "Artículo 11. Dirección General de Cartera Básica de Ser"
+    ],
+    [
+      "BOE-A-2016-11951",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones y denominaciones."
     ]
   ],
   "gestacion": [
@@ -35575,6 +35851,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title3",
       "art-20",
       "Artículo 20. Inspectores y directores técnicos."
+    ],
+    [
+      "BOE-A-2017-1677",
+      "title2",
+      "art-9",
+      "Artículo 9. Organización del Establecimiento Penitencia"
     ]
   ],
   "geograficamente": [
@@ -36921,6 +37203,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title2",
       "articulo-tercero-modificacion-de-la-ley-10-2010-de-28-de-abr",
       "Artículo tercero. Modificación de la Ley 10/2010, de 28"
+    ],
+    [
+      "BOE-A-2017-2309",
+      "title2",
+      "art-5",
+      "Artículo 5. Competencias profesionales, personales y so"
     ]
   ],
   "genericamente": [
@@ -37409,6 +37697,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-7",
       "Artículo 7. Objetivos."
+    ],
+    [
+      "BOE-A-2017-2313",
+      "title8",
+      "art-119",
+      "Artículo 119. Autorización para la utilización de explo"
     ]
   ],
   "geofisicos": [
@@ -37573,6 +37867,24 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title2",
       "art-5",
       "Artículo 5. Contenido del catálogo."
+    ],
+    [
+      "BOE-A-2016-7156",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2016-7156",
+      "title2",
+      "art-3",
+      "Artículo 3. Tramitación de los expedientes de demasías."
+    ],
+    [
+      "BOE-A-2016-7156",
+      "title3",
+      "art-5",
+      "Artículo 5. Tramitación de los expedientes de demasías."
     ]
   ],
   "geoespacial": [
@@ -38431,6 +38743,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title5",
       "art-47",
       "Artículo 47. Operaciones de crédito autorizadas a organ"
+    ],
+    [
+      "BOE-A-2016-1460",
+      "title4",
+      "art-13",
+      "Artículo 13. Promoción de la eficiencia energética en l"
     ]
   ],
   "generaran": [
@@ -38649,6 +38967,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title3",
       "art-19",
       "Artículo 19. Oferta de Empleo Público u otro instrument"
+    ],
+    [
+      "BOE-A-2017-2063",
+      "title5",
+      "art-39",
+      "Artículo 39. Pérdida de la condición de colegiado."
+    ],
+    [
+      "BOE-A-2016-7156",
+      "title3",
+      "art-4",
+      "Artículo 4. Definición de demasías."
     ]
   ],
   "generarse": [
@@ -38923,6 +39253,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title3",
       "articulo-tercero-modificacion-de-la-ley-14-2013-de-27-de-sep",
       "Artículo tercero. Modificación de la Ley 14/2013, de 27"
+    ],
+    [
+      "BOE-A-2016-11475",
+      "title1",
+      "art-3",
+      "Artículo 3. Modificaciones de la Ley 27/2014, de 27 de "
     ]
   ],
   "gestionada": [
@@ -39441,6 +39777,42 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title3",
       "art-15",
       "Artículo 15. Comunicaciones."
+    ],
+    [
+      "BOE-A-2017-1150",
+      "title2",
+      "art-4",
+      "Artículo 4. Principio de eficiencia y buena gestión emp"
+    ],
+    [
+      "BOE-A-2016-11094",
+      "title1",
+      "articulo-unico-modificacion-del-real-decreto-216-2014-de-28-",
+      "Artículo único. Modificación del Real Decreto 216/2014,"
+    ],
+    [
+      "BOE-A-2016-8429",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2016-8429",
+      "title2",
+      "art-4",
+      "Artículo 4. Acceso a infraestructuras físicas susceptib"
+    ],
+    [
+      "BOE-A-2016-5717",
+      "title2",
+      "art-4",
+      "Artículo 4. El procedimiento de búsqueda diligente."
+    ],
+    [
+      "BOE-A-2016-5717",
+      "title3",
+      "art-6",
+      "Artículo 6. Fin de la condición de obra huérfana."
     ]
   ],
   "germenes": [
@@ -39907,6 +40279,24 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-4",
       "Artículo 4. Protección general."
+    ],
+    [
+      "BOE-A-2016-11952",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones relativas a las materias prima"
+    ],
+    [
+      "BOE-A-2016-888",
+      "title1",
+      "art-5",
+      "Artículo 5. Precintado de la patata de siembra."
+    ],
+    [
+      "BOE-A-2016-888",
+      "title1",
+      "art-7",
+      "Artículo 7. Productores de patata de siembra."
     ]
   ],
   "genealogicos": [
@@ -42081,6 +42471,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title26",
       "art-15-6",
       "Artículo 15. Cimentaciones."
+    ],
+    [
+      "BOE-A-2017-2313",
+      "title4",
+      "art-76",
+      "Artículo 76. Polvorines de productos terminados y de co"
     ]
   ],
   "generalidades": [
@@ -42233,6 +42629,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title44",
       "art-20-8",
       "Artículo 20. Generalidades."
+    ],
+    [
+      "BOE-A-2016-5530",
+      "title6",
+      "art-1-2",
+      "Artículo 1. Generalidades."
+    ],
+    [
+      "BOE-A-2016-5530",
+      "title9",
+      "art-3-5",
+      "Artículo 3. Generalidades."
     ]
   ],
   "gerona": [
@@ -42371,6 +42779,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title4",
       "art-21",
       "Artículo 21. Medidas en materia de biocidas."
+    ],
+    [
+      "BOE-A-2017-2313",
+      "title2",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2017-2313",
+      "title8",
+      "art-125",
+      "Artículo 125. Voladuras y utilización de explosivos."
     ]
   ],
   "geno": [
@@ -42405,6 +42825,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-9",
       "Artículo 9. Secretaría General de Sanidad y Consumo."
+    ],
+    [
+      "BOE-A-2016-6474",
+      "title2",
+      "art-11",
+      "Artículo 11. Criterios de evaluación."
     ]
   ],
   "generalhasta": [
@@ -42959,6 +43385,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title3",
       "art-31",
       "Artículo 31. Zonas de captación."
+    ],
+    [
+      "BOE-A-2016-7303",
+      "title1",
+      "art-6",
+      "Artículo 6. Evaluación de los riesgos."
     ]
   ],
   "germinales": [
@@ -43529,6 +43961,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title4",
       "art-47",
       "Artículo 47. Medicamentos de terapia avanzada."
+    ],
+    [
+      "BOE-A-2015-14082",
+      "title5",
+      "art-17",
+      "Artículo 17. Requisitos para la realización de ensayos "
     ]
   ],
   "gestual": [
@@ -43639,6 +44077,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title3",
       "art-8",
       "Artículo 8. Certificación de machos reproductores inscr"
+    ],
+    [
+      "BOE-A-2016-888",
+      "title1",
+      "art-4",
+      "Artículo 4. Producción de patata de siembra."
     ]
   ],
   "genotipos": [
@@ -43697,6 +44141,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2016-888",
+      "title1",
+      "art-3",
+      "Artículo 3. Categorías de patata de siembra."
     ]
   ],
   "genealogias": [
@@ -43767,6 +44217,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title2",
       "art-5",
       "Artículo 5. Excepciones a la patentabilidad."
+    ],
+    [
+      "BOE-A-2015-14082",
+      "title5",
+      "art-17",
+      "Artículo 17. Requisitos para la realización de ensayos "
     ]
   ],
   "generis": [
@@ -43957,6 +44413,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2016-7303",
+      "title1",
+      "art-4",
+      "Artículo 4. Disposiciones encaminadas a evitar o reduci"
     ]
   ],
   "gentes": [
@@ -43981,6 +44443,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-4",
       "Artículo 4. Aceites vegetales comestibles."
+    ],
+    [
+      "BOE-A-2016-11951",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones y denominaciones."
     ]
   ],
   "gelatinas": [
@@ -44155,6 +44623,22 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title4",
       "art-18",
       "Artículo 18. Distancia entre recipientes."
+    ]
+  ],
+  "gelatinosas": [
+    [
+      "BOE-A-2017-2313",
+      "title8",
+      "art-120",
+      "Artículo 120. Solicitud del pedido de suministro."
+    ]
+  ],
+  "genuinos": [
+    [
+      "BOE-A-2017-1674",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-3-2013-de-20-",
+      "Artículo único. Modificación de la Ley Orgánica 3/2013,"
     ]
   ]
 };

@@ -4403,6 +4403,18 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title6",
       "art-65",
       "Artículo 65. Tasa por reserva del dominio público radio"
+    ],
+    [
+      "BOE-A-2017-2313",
+      "title3",
+      "art-46",
+      "Artículo 46. Funcionamiento, personal, señalización y l"
+    ],
+    [
+      "BOE-A-2016-5530",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "datos": [
@@ -6469,6 +6481,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title28",
       "art-13-4",
       "Artículo 13. Instalaciones de seguridad."
+    ],
+    [
+      "BOE-A-2017-2313",
+      "title2",
+      "art-7",
+      "Artículo 7. Identificación y trazabilidad de los explos"
     ]
   ],
   "dato": [
@@ -10529,6 +10547,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title4",
       "art-54",
       "Artículo 54. La Asamblea General. Competencias."
+    ],
+    [
+      "BOE-A-2017-1677",
+      "title10",
+      "art-62",
+      "Artículo 62. Plan de ejecución de los trabajos en benef"
     ]
   ],
   "dada": [
@@ -11673,6 +11697,18 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title2",
       "art-8",
       "Artículo 8. Otras obligaciones de las comunidades autón"
+    ],
+    [
+      "BOE-A-2017-2313",
+      "title11",
+      "art-186",
+      "Artículo 186. Explosivos incautados."
+    ],
+    [
+      "BOE-A-2015-13872",
+      "title2",
+      "art-4",
+      "Artículo 4. Solicitud."
     ]
   ],
   "danoso": [
@@ -13081,6 +13117,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title1",
       "art-3",
       "Artículo 3. Beneficiarios."
+    ],
+    [
+      "BOE-A-2016-1460",
+      "title3",
+      "art-7",
+      "Artículo 7. Requisitos para el ejercicio de la activida"
     ]
   ],
   "darles": [
@@ -14889,6 +14931,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title4",
       "art-11",
       "Artículo 11. Reparación de ecosistemas dañados."
+    ],
+    [
+      "BOE-A-2017-1935",
+      "title1",
+      "art-13",
+      "Artículo 13. Otros requisitos que deben cumplirse duran"
     ]
   ],
   "damasquinados": [
@@ -15479,6 +15527,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title6",
       "art-48",
       "Artículo 48. Deberes de información e identificación."
+    ],
+    [
+      "BOE-A-2015-14082",
+      "title2",
+      "art-6",
+      "Artículo 6. Ensayos clínicos con personas con la capaci"
     ]
   ],
   "davis": [
@@ -15487,6 +15541,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title8",
       "art-146",
       "Artículo 146. Catálogo de acontecimientos de interés ge"
+    ],
+    [
+      "BOE-A-2016-888",
+      "title1",
+      "art-4",
+      "Artículo 4. Producción de patata de siembra."
     ]
   ],
   "dactilar": [

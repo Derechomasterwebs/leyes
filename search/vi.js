@@ -8601,6 +8601,24 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title40",
       "art-21-6",
       "Artículo 21. Recipientes de dosificación."
+    ],
+    [
+      "BOE-A-2017-2063",
+      "title3",
+      "art-6",
+      "Artículo 6. Funciones."
+    ],
+    [
+      "BOE-A-2016-5530",
+      "title3",
+      "art-8",
+      "Artículo 8. Competencia y ejecución."
+    ],
+    [
+      "BOE-A-2016-1460",
+      "title2",
+      "art-5",
+      "Artículo 5. Inspección de la realización de las auditor"
     ]
   ],
   "vicepresidente": [
@@ -14311,6 +14329,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-11",
       "Artículo 11. Comprobación de la actuación susceptible d"
+    ],
+    [
+      "BOE-A-2015-14082",
+      "title9",
+      "art-40",
+      "Artículo 40. Monitor."
     ]
   ],
   "visualizacion": [
@@ -14505,6 +14529,24 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-4",
       "Artículo 4. Requisitos para la instalación y funcionami"
+    ],
+    [
+      "BOE-A-2016-5530",
+      "title8",
+      "art-3-4",
+      "Artículo 3. Vida útil."
+    ],
+    [
+      "BOE-A-2016-5530",
+      "title8",
+      "art-8-4",
+      "Artículo 8. Identificación de precintos."
+    ],
+    [
+      "BOE-A-2016-5530",
+      "title9",
+      "art-2-5",
+      "Artículo 2. Términos y definiciones."
     ]
   ],
   "violencia": [
@@ -20627,6 +20669,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title3",
       "articulo-quinto-modificacion-del-real-decreto-ley-9-2014-de-",
       "Artículo quinto. Modificación del Real Decreto-ley 9/20"
+    ],
+    [
+      "BOE-A-2016-6569",
+      "title3",
+      "art-16",
+      "Artículo 16. Disposiciones sobre el mecanismo de almace"
     ]
   ],
   "vii": [
@@ -22591,6 +22639,18 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title4",
       "art-45",
       "Artículo 45. Aportación de documentos en las actuacione"
+    ],
+    [
+      "BOE-A-2017-1935",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2016-5530",
+      "title8",
+      "art-3-4",
+      "Artículo 3. Vida útil."
     ]
   ],
   "virtual": [
@@ -23427,6 +23487,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "articulo-tercero-modificacion-del-real-decreto-984-2015-de-3",
       "Artículo tercero. Modificación del Real Decreto 984/201"
+    ],
+    [
+      "BOE-A-2016-8044",
+      "title1",
+      "art-2",
+      "Artículo 2. Cumplimentación y presentación de la solici"
     ]
   ],
   "vincule": [
@@ -26295,6 +26361,24 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title3",
       "articulo-quinto-modificacion-del-real-decreto-ley-9-2014-de-",
       "Artículo quinto. Modificación del Real Decreto-ley 9/20"
+    ],
+    [
+      "BOE-A-2017-2313",
+      "title10",
+      "art-170",
+      "Artículo 170. Carga y descarga."
+    ],
+    [
+      "BOE-A-2017-2313",
+      "title10",
+      "art-171",
+      "Artículo 171. Competencias en transporte fluvial y emba"
+    ],
+    [
+      "BOE-A-2017-1674",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-3-2013-de-20-",
+      "Artículo único. Modificación de la Ley Orgánica 3/2013,"
     ]
   ],
   "vinculos": [
@@ -27161,6 +27245,18 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title3",
       "art-7",
       "Artículo 7. Contenido mínimo del Programa nacional de c"
+    ],
+    [
+      "BOE-A-2016-7303",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2016-6474",
+      "title1",
+      "art-5",
+      "Artículo 5. Plan estratégico."
     ]
   ],
   "videovigilancia": [
@@ -32223,6 +32319,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title2",
       "art-2",
       "Artículo 2. Objetivos del Programa Nacional."
+    ],
+    [
+      "BOE-A-2016-5530",
+      "title9",
+      "art-3-5",
+      "Artículo 3. Generalidades."
     ]
   ],
   "violacion": [
@@ -32933,6 +33035,24 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title2",
       "articulo-segundo-modificacion-de-la-ley-10-2010-de-28-de-abr",
       "Artículo segundo. Modificación de la Ley 10/2010, de 28"
+    ],
+    [
+      "BOE-A-2016-5530",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2016-5530",
+      "title8",
+      "art-9-4",
+      "Artículo 9. Modelos y tipologías de los precintos."
+    ],
+    [
+      "BOE-A-2016-5530",
+      "title8",
+      "art-11-4",
+      "Artículo 11. Modificación de precintos en fase de instr"
     ]
   ],
   "viii": [
@@ -35667,6 +35787,54 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-3",
       "Artículo 3. Funcionamiento."
+    ],
+    [
+      "BOE-A-2017-2063",
+      "title3",
+      "art-6",
+      "Artículo 6. Funciones."
+    ],
+    [
+      "BOE-A-2017-2063",
+      "title3",
+      "art-7",
+      "Artículo 7. Visado de los trabajos."
+    ],
+    [
+      "BOE-A-2017-2063",
+      "title4",
+      "art-20",
+      "Artículo 20. Competencias de la Junta de Gobierno."
+    ],
+    [
+      "BOE-A-2017-2063",
+      "title4",
+      "art-22",
+      "Artículo 22. Decano-Presidente."
+    ],
+    [
+      "BOE-A-2017-2063",
+      "title4",
+      "art-23",
+      "Artículo 23. Secretario General."
+    ],
+    [
+      "BOE-A-2017-2063",
+      "title4",
+      "art-27",
+      "Artículo 27. Junta Rectora Autonómica o Territorial."
+    ],
+    [
+      "BOE-A-2017-2063",
+      "title4",
+      "art-28",
+      "Artículo 28. Decanos Autonómicos o Territoriales."
+    ],
+    [
+      "BOE-A-2017-2063",
+      "title8",
+      "art-47",
+      "Artículo 47. Infracciones."
     ]
   ],
   "vinculo": [
@@ -36557,6 +36725,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-5",
       "Artículo 5. Datos del Registro de Nombres de Pasajeros "
+    ],
+    [
+      "BOE-A-2015-14082",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "vinculacion": [
@@ -38013,6 +38187,30 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-5",
       "Artículo 5. El Pleno."
+    ],
+    [
+      "BOE-A-2016-7604",
+      "title3",
+      "art-6",
+      "Artículo 6. Forma de elección."
+    ],
+    [
+      "BOE-A-2016-7604",
+      "title4",
+      "art-14",
+      "Artículo 14. Composición del Pleno del Consejo General."
+    ],
+    [
+      "BOE-A-2016-7604",
+      "title5",
+      "art-17",
+      "Artículo 17. Composición de la Comisión Permanente."
+    ],
+    [
+      "BOE-A-2016-7604",
+      "title6",
+      "art-21",
+      "Artículo 21. De las Vicepresidencias."
     ]
   ],
   "vigilara": [
@@ -38261,6 +38459,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title5",
       "art-41",
       "Artículo 41. Del Tesorero."
+    ],
+    [
+      "BOE-A-2015-14082",
+      "title9",
+      "art-39",
+      "Artículo 39. Promotor."
     ]
   ],
   "vinieran": [
@@ -39123,6 +39327,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-3",
       "Artículo 3. Servicios comunes en el área de las Tecnolo"
+    ],
+    [
+      "BOE-A-2015-14082",
+      "title4",
+      "art-16",
+      "Artículo 16. Normas generales de funcionamiento de los "
     ]
   ],
   "viajeros": [
@@ -40161,6 +40371,18 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title2",
       "art-6",
       "Artículo 6. Transformación o reversibilidad de la repre"
+    ],
+    [
+      "BOE-A-2016-5530",
+      "title17",
+      "art-1-13",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2016-5530",
+      "title17",
+      "art-2-13",
+      "Artículo 2. Definiciones."
     ]
   ],
   "viene": [
@@ -40625,6 +40847,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title2",
       "art-8",
       "Artículo 8. Prospectiva del título en el sector o secto"
+    ],
+    [
+      "BOE-A-2017-2063",
+      "title4",
+      "art-24",
+      "Artículo 24. Comisión Ejecutiva."
     ]
   ],
   "vial": [
@@ -49523,6 +49751,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-21-2013-de-9-de-diciem",
       "Artículo único. Modificación de la Ley 21/2013, de 9 de"
+    ],
+    [
+      "BOE-A-2016-8429",
+      "title2",
+      "art-4",
+      "Artículo 4. Acceso a infraestructuras físicas susceptib"
     ]
   ],
   "vincular": [
@@ -55545,6 +55779,18 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "articulo-unico-consideracion-como-genero-prohibido-de-determ",
       "Artículo único. Consideración como género prohibido de "
+    ],
+    [
+      "BOE-A-2016-5530",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2016-888",
+      "title1",
+      "art-4",
+      "Artículo 4. Producción de patata de siembra."
     ]
   ],
   "vistos": [
@@ -56047,6 +56293,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title2",
       "art-7",
       "Artículo 7. Comprobación de la identidad y otras circun"
+    ],
+    [
+      "BOE-A-2015-13207",
+      "title2",
+      "art-8",
+      "Artículo 8. Publicidad de la calificación por edades."
     ]
   ],
   "videocasetes": [
@@ -57663,6 +57915,18 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-4",
       "Artículo 4. Beneficiarios y requisitos."
+    ],
+    [
+      "BOE-A-2016-5530",
+      "title3",
+      "art-33",
+      "Artículo 33. Obligación de cooperación."
+    ],
+    [
+      "BOE-A-2016-888",
+      "title1",
+      "art-8",
+      "Artículo 8. Comercialización."
     ]
   ],
   "viajen": [
@@ -60589,6 +60853,18 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-1-2004-de-28-",
       "Artículo único. Modificación de la Ley Orgánica 1/2004,"
+    ],
+    [
+      "BOE-A-2015-14263",
+      "title3",
+      "art-24",
+      "Artículo 24. Las Oficinas de Asistencia a las Víctimas "
+    ],
+    [
+      "BOE-A-2015-14263",
+      "title3",
+      "art-30",
+      "Artículo 30. Evaluación individual de las víctimas a fi"
     ]
   ],
   "virus": [
@@ -60903,6 +61179,18 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-10",
       "Artículo 10. Dirección General de Salud Pública, Calida"
+    ],
+    [
+      "BOE-A-2016-12605",
+      "title1",
+      "articulo-unico-normas-sobre-determinacion-y-revalorizacion-d",
+      "Artículo único. Normas sobre determinación y revaloriza"
+    ],
+    [
+      "BOE-A-2016-888",
+      "title1",
+      "art-4",
+      "Artículo 4. Producción de patata de siembra."
     ]
   ],
   "visibilidad": [
@@ -61619,6 +61907,18 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-16",
       "Artículo 16. Publicidad sobre la distribución europea d"
+    ],
+    [
+      "BOE-A-2017-2313",
+      "title2",
+      "art-20",
+      "Artículo 20. Marcado CE."
+    ],
+    [
+      "BOE-A-2016-5530",
+      "title8",
+      "art-5-4",
+      "Artículo 5. Inhabilitación para el servicio."
     ]
   ],
   "viario": [
@@ -62707,6 +63007,24 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-6",
       "Artículo 6. Composición de la Junta de Planificación y "
+    ],
+    [
+      "BOE-A-2016-7604",
+      "title3",
+      "art-6",
+      "Artículo 6. Forma de elección."
+    ],
+    [
+      "BOE-A-2016-7604",
+      "title5",
+      "art-17",
+      "Artículo 17. Composición de la Comisión Permanente."
+    ],
+    [
+      "BOE-A-2016-7604",
+      "title6",
+      "art-23",
+      "Artículo 23. De la Vicesecretaría General."
     ]
   ],
   "vitales": [
@@ -63223,6 +63541,36 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-3",
       "Artículo 3. Funciones."
+    ],
+    [
+      "BOE-A-2015-14263",
+      "title3",
+      "art-12",
+      "Artículo 12. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2015-14263",
+      "title3",
+      "art-19",
+      "Artículo 19. Funciones de las Oficinas de Asistencia a "
+    ],
+    [
+      "BOE-A-2015-14263",
+      "title3",
+      "art-20",
+      "Artículo 20. La asistencia."
+    ],
+    [
+      "BOE-A-2015-14263",
+      "title3",
+      "art-22",
+      "Artículo 22. La asistencia psicológica."
+    ],
+    [
+      "BOE-A-2015-14263",
+      "title3",
+      "art-33",
+      "Artículo 33. La Oficina de Información y Asistencia a l"
     ]
   ],
   "visibilizando": [
@@ -63965,6 +64313,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title34",
       "art-22-9",
       "Artículo 22. Control de las autorizaciones de vertido."
+    ],
+    [
+      "BOE-A-2016-5530",
+      "title18",
+      "art-2-14",
+      "Artículo 2. Definiciones."
     ]
   ],
   "viudos": [
@@ -64081,6 +64435,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title4",
       "art-55",
       "Artículo 55. Ámbito de cobertura en MUFACE, MUGEJU e IS"
+    ],
+    [
+      "BOE-A-2016-7604",
+      "title2",
+      "art-2",
+      "Artículo 2. Funciones del Consejo General."
     ]
   ],
   "viudas": [
@@ -64815,6 +65175,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title4",
       "art-20",
       "Artículo 20. Funcionamiento del Consejo."
+    ],
+    [
+      "BOE-A-2017-2313",
+      "title10",
+      "art-153",
+      "Artículo 153. Guía de circulación."
     ]
   ],
   "viernes": [
@@ -65931,6 +66297,18 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title42",
       "art-28-5",
       "Artículo 28. Medidas de seguridad."
+    ],
+    [
+      "BOE-A-2017-2313",
+      "title5",
+      "art-100",
+      "Artículo 100. Homologación."
+    ],
+    [
+      "BOE-A-2016-11480",
+      "title1",
+      "art-4",
+      "Artículo 4. Etiquetado."
     ]
   ],
   "vispera": [
@@ -66067,6 +66445,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title10",
       "art-46",
       "Artículo 46. Almacenamiento de líquidos de la subclase "
+    ],
+    [
+      "BOE-A-2016-5530",
+      "title7",
+      "art-3-3",
+      "Artículo 3. Requisitos esenciales."
     ]
   ],
   "vientos": [
@@ -66977,6 +67361,24 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title2",
       "art-1",
       "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2016-888",
+      "title1",
+      "art-1",
+      "Artículo 1. Especies sujetas al Reglamento técnico."
+    ],
+    [
+      "BOE-A-2016-888",
+      "title1",
+      "art-5",
+      "Artículo 5. Precintado de la patata de siembra."
+    ],
+    [
+      "BOE-A-2016-888",
+      "title1",
+      "art-7",
+      "Artículo 7. Productores de patata de siembra."
     ]
   ],
   "vid": [
@@ -67479,6 +67881,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title2",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2015-13207",
+      "title2",
+      "art-18",
+      "Artículo 18. Exhibiciones cinematográficas efectuadas p"
     ]
   ],
   "vivencia": [
@@ -70733,6 +71141,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title28",
       "art-13-4",
       "Artículo 13. Instalaciones de seguridad."
+    ],
+    [
+      "BOE-A-2016-2578",
+      "title1",
+      "art-3",
+      "Artículo 3. Exclusiones."
     ]
   ],
   "viticultoras": [
@@ -71437,6 +71851,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-8",
       "Artículo 8. Control oficial del cumplimiento de la norm"
+    ],
+    [
+      "BOE-A-2015-13207",
+      "title2",
+      "art-16",
+      "Artículo 16. Información para el público."
     ]
   ],
   "visionarios": [
@@ -71817,6 +72237,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title3",
       "art-24",
       "Artículo 24. Visado."
+    ],
+    [
+      "BOE-A-2017-2063",
+      "title3",
+      "art-7",
+      "Artículo 7. Visado de los trabajos."
     ]
   ],
   "viso": [
@@ -71977,6 +72403,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title16",
       "art-357",
       "Art. 357."
+    ],
+    [
+      "BOE-A-2017-1677",
+      "title3",
+      "art-27",
+      "Artículo 27. Incomunicación de presos o detenidos."
     ]
   ],
   "vigile": [
@@ -72693,6 +73125,24 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title2",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2016-5530",
+      "title2",
+      "art-4",
+      "Artículo 4. Trazabilidad y certificación de los materia"
+    ],
+    [
+      "BOE-A-2016-888",
+      "title1",
+      "art-4",
+      "Artículo 4. Producción de patata de siembra."
+    ],
+    [
+      "BOE-A-2016-888",
+      "title1",
+      "art-7",
+      "Artículo 7. Productores de patata de siembra."
     ]
   ],
   "viscosidad": [
@@ -72949,6 +73399,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title26",
       "art-15-6",
       "Artículo 15. Cimentaciones."
+    ],
+    [
+      "BOE-A-2016-5530",
+      "title7",
+      "art-3-3",
+      "Artículo 3. Requisitos esenciales."
     ]
   ],
   "virolas": [
@@ -74065,6 +74521,42 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title6",
       "art-30",
       "Artículo 30. Alarmas."
+    ],
+    [
+      "BOE-A-2017-2313",
+      "title3",
+      "art-52",
+      "Artículo 52. Cerramiento y vigilancia de las fábricas."
+    ],
+    [
+      "BOE-A-2017-2313",
+      "title4",
+      "art-86",
+      "Artículo 86. Cerramiento y vigilancia de los depósitos."
+    ],
+    [
+      "BOE-A-2017-2313",
+      "title4",
+      "art-95",
+      "Artículo 95. Polvorines auxiliares de distribución."
+    ],
+    [
+      "BOE-A-2017-2313",
+      "title8",
+      "art-123",
+      "Artículo 123. Vigilancia."
+    ],
+    [
+      "BOE-A-2017-2313",
+      "title10",
+      "art-147",
+      "Artículo 147. Normas generales."
+    ],
+    [
+      "BOE-A-2017-2313",
+      "title10",
+      "art-148",
+      "Artículo 148. Inspección."
     ]
   ],
   "virtudes": [
@@ -74377,6 +74869,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title3",
       "art-14",
       "Artículo 14. Departamento de Patentes, Diseños e Inform"
+    ],
+    [
+      "BOE-A-2017-2313",
+      "title2",
+      "art-2",
+      "Artículo 2. Competencias administrativas."
     ]
   ],
   "vicealmirante": [
@@ -74947,6 +75445,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title4",
       "art-26",
       "Artículo 26. Profesiones de seguridad privada."
+    ],
+    [
+      "BOE-A-2017-2313",
+      "title4",
+      "art-95",
+      "Artículo 95. Polvorines auxiliares de distribución."
     ]
   ],
   "visiten": [
@@ -75151,6 +75655,42 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title6",
       "art-55",
       "Artículo 55. Del Decano territorial."
+    ],
+    [
+      "BOE-A-2017-2063",
+      "title4",
+      "art-18",
+      "Artículo 18. Composición y reuniones."
+    ],
+    [
+      "BOE-A-2017-2063",
+      "title4",
+      "art-19",
+      "Artículo 19. Asignación de cargos y substitución."
+    ],
+    [
+      "BOE-A-2017-2063",
+      "title4",
+      "art-20",
+      "Artículo 20. Competencias de la Junta de Gobierno."
+    ],
+    [
+      "BOE-A-2017-2063",
+      "title4",
+      "art-24",
+      "Artículo 24. Comisión Ejecutiva."
+    ],
+    [
+      "BOE-A-2017-2063",
+      "title4",
+      "art-27",
+      "Artículo 27. Junta Rectora Autonómica o Territorial."
+    ],
+    [
+      "BOE-A-2017-2063",
+      "title8",
+      "art-49",
+      "Artículo 49. Comité de Deontología. Composición y compe"
     ]
   ],
   "vigesimosexta": [
@@ -75565,6 +76105,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title2",
       "art-9",
       "Artículo 9. Régimen de sesiones."
+    ],
+    [
+      "BOE-A-2016-5530",
+      "title11",
+      "art-2-7",
+      "Artículo 2. Definiciones."
     ]
   ],
   "viceconsulado": [
@@ -76051,6 +76597,54 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title40",
       "art-20-7",
       "Artículo 20. Recipientes de almacenamiento."
+    ]
+  ],
+  "visualizadas": [
+    [
+      "BOE-A-2017-2309",
+      "title3",
+      "art-9",
+      "Artículo 9. Objetivos generales."
+    ]
+  ],
+  "violentados": [
+    [
+      "BOE-A-2016-5530",
+      "title3",
+      "art-8",
+      "Artículo 8. Competencia y ejecución."
+    ]
+  ],
+  "visores": [
+    [
+      "BOE-A-2016-5530",
+      "title3",
+      "art-12",
+      "Artículo 12. Comercialización y puesta en servicio."
+    ]
+  ],
+  "viroticas": [
+    [
+      "BOE-A-2016-888",
+      "title1",
+      "art-4",
+      "Artículo 4. Producción de patata de siembra."
+    ]
+  ],
+  "virosis": [
+    [
+      "BOE-A-2016-888",
+      "title1",
+      "art-4",
+      "Artículo 4. Producción de patata de siembra."
+    ]
+  ],
+  "vivenciar": [
+    [
+      "BOE-A-2015-14263",
+      "title3",
+      "art-32",
+      "Artículo 32. Plan de apoyo psicológico."
     ]
   ]
 };

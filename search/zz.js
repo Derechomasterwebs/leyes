@@ -8,5 +8,13 @@ window.BOE_SEARCH_SHARDS["zz"] = {
       "art-18",
       "Artículo 18. Número y placas de matrícula."
     ]
+  ],
+  "zzzz": [
+    [
+      "BOE-A-2016-5530",
+      "title8",
+      "art-6-4",
+      "Artículo 6. Identificaciones."
+    ]
   ]
 };

@@ -1546,5 +1546,53 @@ window.BOE_SEARCH_SHARDS["uc"] = {
       "art-6",
       "Artículo 6. Relación de cualificaciones y unidades de c"
     ]
+  ],
+  "uc0840": [
+    [
+      "BOE-A-2017-2309",
+      "title2",
+      "art-6",
+      "Artículo 6. Relación de cualificaciones y unidades de c"
+    ]
+  ],
+  "uc2205": [
+    [
+      "BOE-A-2017-2309",
+      "title2",
+      "art-6",
+      "Artículo 6. Relación de cualificaciones y unidades de c"
+    ]
+  ],
+  "uc2204": [
+    [
+      "BOE-A-2017-2309",
+      "title2",
+      "art-6",
+      "Artículo 6. Relación de cualificaciones y unidades de c"
+    ]
+  ],
+  "uc0839": [
+    [
+      "BOE-A-2017-2309",
+      "title2",
+      "art-6",
+      "Artículo 6. Relación de cualificaciones y unidades de c"
+    ]
+  ],
+  "uc0841": [
+    [
+      "BOE-A-2017-2309",
+      "title2",
+      "art-6",
+      "Artículo 6. Relación de cualificaciones y unidades de c"
+    ]
+  ],
+  "uc0838": [
+    [
+      "BOE-A-2017-2309",
+      "title2",
+      "art-6",
+      "Artículo 6. Relación de cualificaciones y unidades de c"
+    ]
   ]
 };

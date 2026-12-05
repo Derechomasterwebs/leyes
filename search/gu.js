@@ -4747,6 +4747,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title1",
       "art-3",
       "Artículo 3. Modificación del texto refundido de la Ley "
+    ],
+    [
+      "BOE-A-2015-14264",
+      "title1",
+      "art-9",
+      "Artículo 9. Certificación de los datos inscritos."
     ]
   ],
   "guardadora": [
@@ -5045,6 +5051,18 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title4",
       "art-18",
       "Artículo 18. Inspectores."
+    ],
+    [
+      "BOE-A-2017-1935",
+      "title1",
+      "art-12",
+      "Artículo 12. Registro de intervenciones técnicas."
+    ],
+    [
+      "BOE-A-2017-1935",
+      "title1",
+      "art-13",
+      "Artículo 13. Otros requisitos que deben cumplirse duran"
     ]
   ],
   "guardar": [
@@ -6777,6 +6795,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title3",
       "art-5",
       "Artículo 5. Normas generales para las evaluaciones."
+    ],
+    [
+      "BOE-A-2017-2063",
+      "title3",
+      "art-7",
+      "Artículo 7. Visado de los trabajos."
     ]
   ],
   "gubernativas": [
@@ -6965,6 +6989,18 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title1",
       "art-6",
       "Artículo 6. Plan MECUIDA."
+    ],
+    [
+      "BOE-A-2017-2313",
+      "title9",
+      "art-141",
+      "Artículo 141. Disposiciones generales."
+    ],
+    [
+      "BOE-A-2017-1677",
+      "title2",
+      "art-17",
+      "Artículo 17. Salidas de internos cumplimentando órdenes"
     ]
   ],
   "guarde": [
@@ -7417,6 +7453,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title3",
       "art-5",
       "Artículo 5. Normas generales para las evaluaciones."
+    ],
+    [
+      "BOE-A-2015-14082",
+      "title12",
+      "art-49",
+      "Artículo 49. Obligaciones de los investigadores en el r"
     ]
   ],
   "guie": [
@@ -9395,6 +9437,30 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title6",
       "art-61",
       "Artículo 61. Tipos impositivos. Equipos médicos, aparat"
+    ],
+    [
+      "BOE-A-2016-2578",
+      "title10",
+      "art-40",
+      "Artículo 40. Requisitos adicionales."
+    ],
+    [
+      "BOE-A-2015-13207",
+      "title2",
+      "art-5",
+      "Artículo 5. Certificado de nacionalidad española."
+    ],
+    [
+      "BOE-A-2015-13207",
+      "title2",
+      "art-10",
+      "Artículo 10. Requisitos para la coproducción."
+    ],
+    [
+      "BOE-A-2015-13207",
+      "title2",
+      "art-11",
+      "Artículo 11. Aportaciones."
     ]
   ],
   "guarderia": [
@@ -11239,6 +11305,24 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title2",
       "art-6",
       "Artículo 6. Documento de identificación."
+    ],
+    [
+      "BOE-A-2017-2313",
+      "title2",
+      "art-7",
+      "Artículo 7. Identificación y trazabilidad de los explos"
+    ],
+    [
+      "BOE-A-2017-2313",
+      "title3",
+      "art-41",
+      "Artículo 41. Obligaciones relativas a los depósitos int"
+    ],
+    [
+      "BOE-A-2017-2313",
+      "title3",
+      "art-47",
+      "Artículo 47. Seguridad de las instalaciones."
     ]
   ],
   "guiara": [
@@ -13075,6 +13159,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title16",
       "art-9-6",
       "Artículo 9. Utilización."
+    ],
+    [
+      "BOE-A-2016-7303",
+      "title1",
+      "art-4",
+      "Artículo 4. Disposiciones encaminadas a evitar o reduci"
     ]
   ],
   "guecho": [
@@ -13457,6 +13547,18 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title6",
       "art-198",
       "Artículo 198."
+    ],
+    [
+      "BOE-A-2017-1935",
+      "title1",
+      "art-13",
+      "Artículo 13. Otros requisitos que deben cumplirse duran"
+    ],
+    [
+      "BOE-A-2016-5530",
+      "title9",
+      "art-3-5",
+      "Artículo 3. Generalidades."
     ]
   ],
   "guarnicion": [
@@ -14285,6 +14387,14 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title1",
       "articulo-primero-modificacion-del-reglamento-de-armas-aproba",
       "Artículo primero. Modificación del Reglamento de Armas,"
+    ]
+  ],
+  "guionista": [
+    [
+      "BOE-A-2015-13207",
+      "title2",
+      "art-11",
+      "Artículo 11. Aportaciones."
     ]
   ]
 };

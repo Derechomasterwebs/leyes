@@ -163,6 +163,12 @@ window.BOE_SEARCH_SHARDS["ct"] = {
       "title1",
       "art-19",
       "Artículo 19. Rectificación de deficiencias e inmoviliza"
+    ],
+    [
+      "BOE-A-2015-14082",
+      "title12",
+      "art-51",
+      "Artículo 51. Notificación de sospechas de reacción adve"
     ]
   ],
   "ctn": [

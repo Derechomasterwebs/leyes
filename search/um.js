@@ -1917,6 +1917,12 @@ window.BOE_SEARCH_SHARDS["um"] = {
       "title3",
       "art-38",
       "Artículo 38. Personal mínimo."
+    ],
+    [
+      "BOE-A-2016-8044",
+      "title1",
+      "art-3",
+      "Artículo 3. Documentos a adjuntar a la solicitud."
     ]
   ],
   "umbilicales": [

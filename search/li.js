@@ -11793,6 +11793,18 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2016-6846",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2015-14082",
+      "title4",
+      "art-15",
+      "Artículo 15. Composición de los Comités de Ética de la "
     ]
   ],
   "limitacion": [
@@ -16937,6 +16949,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-2",
       "Artículo 2. Creación de un Fondo de apoyo a la solvenci"
+    ],
+    [
+      "BOE-A-2016-12273",
+      "title1",
+      "art-24",
+      "Artículo 24. Marco de vigilancia del mercado de la Unió"
     ]
   ],
   "libertades": [
@@ -19705,6 +19723,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-3",
       "Artículo 3. Anotación."
+    ],
+    [
+      "BOE-A-2016-5530",
+      "title8",
+      "art-4-4",
+      "Artículo 4. Uso restrictivo."
     ]
   ],
   "lineales": [
@@ -20135,6 +20159,18 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title3",
       "art-6",
       "Artículo 6. Académicos de Número."
+    ],
+    [
+      "BOE-A-2017-2309",
+      "title2",
+      "art-5",
+      "Artículo 5. Competencias profesionales, personales y so"
+    ],
+    [
+      "BOE-A-2017-2309",
+      "title3",
+      "art-9",
+      "Artículo 9. Objetivos generales."
     ]
   ],
   "ligados": [
@@ -25151,6 +25187,18 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title38",
       "art-12-9",
       "Artículo 12. Balsa de recogida."
+    ],
+    [
+      "BOE-A-2017-1677",
+      "title6",
+      "art-45",
+      "Artículo 45. Las comunicaciones orales, escritas o tele"
+    ],
+    [
+      "BOE-A-2015-14082",
+      "title9",
+      "art-43",
+      "Artículo 43. Contenido y conservación del archivo maest"
     ]
   ],
   "librar": [
@@ -25569,6 +25617,18 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title2",
       "art-5",
       "Artículo 5. Situaciones especiales."
+    ],
+    [
+      "BOE-A-2017-2313",
+      "title4",
+      "art-63",
+      "Artículo 63. Solicitudes."
+    ],
+    [
+      "BOE-A-2017-2313",
+      "title4",
+      "art-76",
+      "Artículo 76. Polvorines de productos terminados y de co"
     ]
   ],
   "litigios": [
@@ -27781,6 +27841,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title5",
       "art-16",
       "Artículo 16. Presentación de solicitud de inscripción."
+    ],
+    [
+      "BOE-A-2016-12267",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley 24/2013, de 26 de di"
     ]
   ],
   "liquidables": [
@@ -28945,6 +29011,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-9",
       "Artículo 9. Competencias específicas en materia de modi"
+    ],
+    [
+      "BOE-A-2017-2063",
+      "title3",
+      "art-6",
+      "Artículo 6. Funciones."
     ]
   ],
   "limitara": [
@@ -30095,6 +30167,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title2",
       "art-6",
       "Artículo 6. Identidad y atributos de los titulares de c"
+    ],
+    [
+      "BOE-A-2015-13207",
+      "title2",
+      "art-7",
+      "Artículo 7. Procedimiento de calificación efectuado por"
     ]
   ],
   "liquidar": [
@@ -32601,6 +32679,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-5",
       "Artículo 5. Elaboración de pruebas de certificación."
+    ],
+    [
+      "BOE-A-2015-14263",
+      "title3",
+      "art-27",
+      "Artículo 27. Fase de información."
     ]
   ],
   "linguisticos": [
@@ -35037,6 +35121,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-2",
       "Artículo 2. Características, compatibilidad y concurren"
+    ],
+    [
+      "BOE-A-2017-1150",
+      "title3",
+      "art-6",
+      "Artículo 6. Supuestos en los que puede aprobarse un rég"
     ]
   ],
   "liquidarlos": [
@@ -38915,6 +39005,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title2",
       "art-4",
       "Artículo 4. Compromisos nacionales de reducción de emis"
+    ],
+    [
+      "BOE-A-2016-11954",
+      "title1",
+      "articulo-primero-modificacion-del-real-decreto-1514-2007-de-",
+      "Artículo primero. Modificación del Real Decreto 1514/20"
     ]
   ],
   "liquidativo": [
@@ -40397,6 +40493,36 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title19",
       "art-17-3",
       "Artículo 17. Generalidades."
+    ],
+    [
+      "BOE-A-2016-6846",
+      "title2",
+      "art-3",
+      "Artículo 3. Cuantías de las becas y ayudas al estudio d"
+    ],
+    [
+      "BOE-A-2016-6846",
+      "title2",
+      "art-4",
+      "Artículo 4. Cuantías de las becas y ayudas al estudio d"
+    ],
+    [
+      "BOE-A-2016-5530",
+      "title5",
+      "art-54",
+      "Artículo 54. Designación, suspensión, retirada y modifi"
+    ],
+    [
+      "BOE-A-2016-5530",
+      "title9",
+      "art-2-5",
+      "Artículo 2. Términos y definiciones."
+    ],
+    [
+      "BOE-A-2015-14263",
+      "title3",
+      "art-30",
+      "Artículo 30. Evaluación individual de las víctimas a fi"
     ]
   ],
   "licitaciones": [
@@ -42417,6 +42543,30 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title2",
       "art-10",
       "Artículo 10. Contenido de los planes de ordenación del "
+    ],
+    [
+      "BOE-A-2017-1935",
+      "title1",
+      "art-10",
+      "Artículo 10. Contraseña y registro de centros técnicos."
+    ],
+    [
+      "BOE-A-2017-2063",
+      "title3",
+      "art-6",
+      "Artículo 6. Funciones."
+    ],
+    [
+      "BOE-A-2016-10461",
+      "title1",
+      "art-16",
+      "Artículo 16. Base de Datos para el Control Integral de "
+    ],
+    [
+      "BOE-A-2015-13207",
+      "title2",
+      "art-8",
+      "Artículo 8. Publicidad de la calificación por edades."
     ]
   ],
   "licitante": [
@@ -43003,6 +43153,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title3",
       "art-38",
       "Artículo 38. Procedimiento de disolución y régimen de l"
+    ],
+    [
+      "BOE-A-2017-2063",
+      "title13",
+      "art-57",
+      "Artículo 57. Disolución del Colegio."
     ]
   ],
   "liberales": [
@@ -44309,6 +44465,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title6",
       "art-63",
       "Artículo 63. Devolución parcial por el gasóleo empleado"
+    ],
+    [
+      "BOE-A-2016-11475",
+      "title1",
+      "art-5",
+      "Artículo 5. Modificación de la Ley 38/1992, de 28 de di"
     ]
   ],
   "ligadas": [
@@ -44779,6 +44941,18 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title26",
       "art-15-6",
       "Artículo 15. Cimentaciones."
+    ],
+    [
+      "BOE-A-2017-2313",
+      "title4",
+      "art-93",
+      "Artículo 93. Medidas de seguridad ciudadana."
+    ],
+    [
+      "BOE-A-2016-6846",
+      "title2",
+      "art-5",
+      "Artículo 5. Cuantía variable."
     ]
   ],
   "lingotes": [
@@ -46263,6 +46437,18 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title2",
       "articulo-cuarto-modificacion-de-la-ley-1-2000-de-7-de-enero-",
       "Artículo cuarto. Modificación de la Ley 1/2000, de 7 de"
+    ],
+    [
+      "BOE-A-2016-5530",
+      "title5",
+      "art-59",
+      "Artículo 59. Filiales y subcontratación."
+    ],
+    [
+      "BOE-A-2015-13207",
+      "title2",
+      "art-12",
+      "Artículo 12. Coproducciones financieras."
     ]
   ],
   "lienzos": [
@@ -46717,6 +46903,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title5",
       "articulo-decimo-modificacion-de-la-ley-37-1992-de-28-de-dici",
       "Artículo décimo. Modificación de la Ley 37/1992, de 28 "
+    ],
+    [
+      "BOE-A-2017-913",
+      "title1",
+      "art-10",
+      "Artículo 10. Pago de anticipo.069."
     ]
   ],
   "liquidadas": [
@@ -48007,6 +48199,18 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title5",
       "art-30",
       "Artículo 30. Autorización para la cesión de datos perso"
+    ],
+    [
+      "BOE-A-2017-1677",
+      "title2",
+      "art-3",
+      "Artículo 3. Los derechos fundamentales."
+    ],
+    [
+      "BOE-A-2017-1370",
+      "title1",
+      "art-6",
+      "Artículo 6. Información."
     ]
   ],
   "limitativas": [
@@ -49759,6 +49963,24 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-3",
       "Artículo 3. Financiación."
+    ],
+    [
+      "BOE-A-2017-1677",
+      "title3",
+      "art-30",
+      "Artículo 30. Ingreso de los penados."
+    ],
+    [
+      "BOE-A-2017-1677",
+      "title9",
+      "art-58",
+      "Artículo 58. Anotación en el expediente personal."
+    ],
+    [
+      "BOE-A-2015-14082",
+      "title5",
+      "art-25",
+      "Artículo 25. Resolución de autorización."
     ]
   ],
   "liberar": [
@@ -50231,6 +50453,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title7",
       "art-90",
       "Artículo 90. Determinación de las entregas a cuenta."
+    ],
+    [
+      "BOE-A-2016-6166",
+      "title1",
+      "art-14",
+      "Artículo 14. Pago."
     ]
   ],
   "liquidas": [
@@ -50647,6 +50875,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title7",
       "art-84",
       "Artículo 84. Cesión de rendimientos recaudatorios del I"
+    ],
+    [
+      "BOE-A-2017-2313",
+      "title2",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "liberado": [
@@ -50925,6 +51159,24 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title2",
       "art-51",
       "Artículo 51. Situaciones administrativas en la condició"
+    ],
+    [
+      "BOE-A-2017-1677",
+      "title3",
+      "art-28",
+      "Artículo 28. Libertad de presos y detenidos."
+    ],
+    [
+      "BOE-A-2017-1677",
+      "title8",
+      "art-55",
+      "Artículo 55. Vigilancia de conducta del liberado condic"
+    ],
+    [
+      "BOE-A-2015-14263",
+      "title3",
+      "art-27",
+      "Artículo 27. Fase de información."
     ]
   ],
   "libramientos": [
@@ -51335,6 +51587,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title2",
       "art-24",
       "Artículo 24. Fiscalización previa de las órdenes de pag"
+    ],
+    [
+      "BOE-A-2016-7604",
+      "title6",
+      "art-24",
+      "Artículo 24. De la Tesorería."
     ]
   ],
   "librados": [
@@ -51499,6 +51757,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title7",
       "art-110",
       "Artículo 110. Asunción por los Ayuntamientos de la reca"
+    ],
+    [
+      "BOE-A-2016-7604",
+      "title6",
+      "art-24",
+      "Artículo 24. De la Tesorería."
     ]
   ],
   "limita": [
@@ -51831,6 +52095,36 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title3",
       "art-8",
       "Artículo 8. Comunicación y transmisión de información e"
+    ],
+    [
+      "BOE-A-2017-2313",
+      "title7",
+      "art-114",
+      "Artículo 114. Procedimiento en el caso de explosivos qu"
+    ],
+    [
+      "BOE-A-2016-12273",
+      "title1",
+      "art-25",
+      "Artículo 25. Procedimiento en el caso de equipos marino"
+    ],
+    [
+      "BOE-A-2016-5530",
+      "title3",
+      "art-36",
+      "Artículo 36. Procedimiento en el caso de instrumentos d"
+    ],
+    [
+      "BOE-A-2016-5530",
+      "title5",
+      "art-53",
+      "Artículo 53. Incompatibilidades."
+    ],
+    [
+      "BOE-A-2016-2578",
+      "title12",
+      "art-54",
+      "Artículo 54. Procedimiento en el caso de productos que "
     ]
   ],
   "limpias": [
@@ -52393,6 +52687,18 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-6",
       "Artículo 6. Requisitos generales y contenido de los pro"
+    ],
+    [
+      "BOE-A-2017-1674",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-3-2013-de-20-",
+      "Artículo único. Modificación de la Ley Orgánica 3/2013,"
+    ],
+    [
+      "BOE-A-2016-11951",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones y denominaciones."
     ]
   ],
   "ligas": [
@@ -52713,6 +53019,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title4",
       "art-46",
       "Artículo 46. Comité Sancionador Antidopaje."
+    ],
+    [
+      "BOE-A-2017-1674",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-3-2013-de-20-",
+      "Artículo único. Modificación de la Ley Orgánica 3/2013,"
     ]
   ],
   "liga": [
@@ -53075,6 +53387,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title2",
       "art-12",
       "Artículo 12. Subvenciones para el fútbol femenino y par"
+    ],
+    [
+      "BOE-A-2017-1674",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-3-2013-de-20-",
+      "Artículo único. Modificación de la Ley Orgánica 3/2013,"
     ]
   ],
   "licenciatura": [
@@ -54759,6 +55077,18 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title23",
       "art-31-2",
       "Artículo 31. Revisiones antes de la puesta en servicio."
+    ],
+    [
+      "BOE-A-2017-2313",
+      "title5",
+      "art-102",
+      "Artículo 102. Envases y embalajes vacíos."
+    ],
+    [
+      "BOE-A-2016-11951",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones y denominaciones."
     ]
   ],
   "lisboa": [
@@ -55487,6 +55817,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title3",
       "art-18-bis",
       "Artículo 18 bis. Adhesión a la retribución del régimen "
+    ],
+    [
+      "BOE-A-2017-913",
+      "title1",
+      "art-10",
+      "Artículo 10. Pago de anticipo.069."
     ]
   ],
   "liquidatorias": [
@@ -57073,6 +57409,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title6",
       "art-80",
       "Artículo 80. Impuesto sobre las labores del tabaco."
+    ],
+    [
+      "BOE-A-2016-11475",
+      "title1",
+      "art-5",
+      "Artículo 5. Modificación de la Ley 38/1992, de 28 de di"
     ]
   ],
   "ligaduras": [
@@ -57723,6 +58065,18 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-5",
       "Artículo 5. Régimen de concesión y Financiación."
+    ],
+    [
+      "BOE-A-2016-11738",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2016-2578",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "linealmente": [
@@ -58937,6 +59291,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2017-2313",
+      "title10",
+      "art-168",
+      "Artículo 168. Normas generales."
     ]
   ],
   "liberalizacion": [
@@ -59201,6 +59561,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title3",
       "art-4",
       "Artículo 4. Funciones."
+    ],
+    [
+      "BOE-A-2017-1677",
+      "title9",
+      "art-57",
+      "Artículo 57. De la puesta en libertad definitiva."
     ]
   ],
   "ligero": [
@@ -59299,6 +59665,18 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title38",
       "art-9-10",
       "Artículo 9. Dispositivos de descompresión de emergencia"
+    ],
+    [
+      "BOE-A-2017-2313",
+      "title2",
+      "art-8",
+      "Artículo 8. Divisiones de riesgo."
+    ],
+    [
+      "BOE-A-2016-5530",
+      "title15",
+      "art-1-11",
+      "Artículo 1. Objeto y ámbito de aplicación"
     ]
   ],
   "limitarlo": [
@@ -59833,6 +60211,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-7",
       "Artículo 7. Lugar de realización de las prestaciones de"
+    ],
+    [
+      "BOE-A-2017-2313",
+      "title2",
+      "art-8",
+      "Artículo 8. Divisiones de riesgo."
     ]
   ],
   "licenciatario": [
@@ -60115,6 +60499,18 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-2",
       "Artículo 2. Educación Infantil."
+    ],
+    [
+      "BOE-A-2016-1460",
+      "title3",
+      "art-7",
+      "Artículo 7. Requisitos para el ejercicio de la activida"
+    ],
+    [
+      "BOE-A-2016-1460",
+      "title3",
+      "art-8",
+      "Artículo 8. Requisitos para el ejercicio de la activida"
     ]
   ],
   "limitantes": [
@@ -60255,6 +60651,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title3",
       "art-15",
       "Artículo 15. Ejercicio profesional bajo forma societari"
+    ],
+    [
+      "BOE-A-2017-2063",
+      "title5",
+      "art-36",
+      "Artículo 36. La colegiación y el ejercicio profesional "
     ]
   ],
   "libranza": [
@@ -60509,6 +60911,18 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title7",
       "art-95",
       "Artículo 95. Subvenciones a las Entidades locales por s"
+    ],
+    [
+      "BOE-A-2016-5530",
+      "title12",
+      "art-1-8",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2016-5530",
+      "title12",
+      "art-4-8",
+      "Artículo 4. Requisitos esenciales."
     ]
   ],
   "licitadas": [
@@ -60831,6 +61245,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-2",
       "Artículo 2. Expedientes de regulación temporal de emple"
+    ],
+    [
+      "BOE-A-2016-11951",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones y denominaciones."
     ]
   ],
   "li2i": [
@@ -61301,6 +61721,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title7",
       "art-98",
       "Artículo 98. Anticipos a favor de los Ayuntamientos por"
+    ],
+    [
+      "BOE-A-2017-1677",
+      "title3",
+      "art-28",
+      "Artículo 28. Libertad de presos y detenidos."
     ]
   ],
   "libretas": [
@@ -62103,6 +62529,30 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title26",
       "art-7-9",
       "Artículo 7. Normas sobre el diseño y construcción de lo"
+    ],
+    [
+      "BOE-A-2016-5530",
+      "title7",
+      "art-3-3",
+      "Artículo 3. Requisitos esenciales."
+    ],
+    [
+      "BOE-A-2016-5530",
+      "title12",
+      "art-1-8",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2016-5530",
+      "title13",
+      "art-1-9",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2016-5530",
+      "title14",
+      "art-1-10",
+      "Artículo 1. Objeto."
     ]
   ],
   "liberalidad": [
@@ -62189,6 +62639,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title5",
       "art-35",
       "Artículo 35. Artes menores de trampa."
+    ],
+    [
+      "BOE-A-2017-2313",
+      "title3",
+      "art-47",
+      "Artículo 47. Seguridad de las instalaciones."
     ]
   ],
   "linternas": [
@@ -62223,6 +62679,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-52",
       "Artículo 52."
+    ],
+    [
+      "BOE-A-2017-2313",
+      "title3",
+      "art-47",
+      "Artículo 47. Seguridad de las instalaciones."
     ]
   ],
   "liofilizado": [
@@ -62373,6 +62835,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title4",
       "art-20",
       "Artículo 20. Reglas para la denominación de venta de lo"
+    ],
+    [
+      "BOE-A-2017-2313",
+      "title3",
+      "art-47",
+      "Artículo 47. Seguridad de las instalaciones."
     ]
   ],
   "lideradas": [
@@ -62813,6 +63281,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title16",
       "art-2-7",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2017-2313",
+      "title10",
+      "art-168",
+      "Artículo 168. Normas generales."
     ]
   ],
   "limpiarse": [
@@ -64123,6 +64597,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title2",
       "art-4",
       "Artículo 4. Medidas para reducir el consumo de bolsas d"
+    ],
+    [
+      "BOE-A-2016-5530",
+      "title7",
+      "art-3-3",
+      "Artículo 3. Requisitos esenciales."
     ]
   ],
   "liechtenstein": [
@@ -65079,6 +65559,14 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-6",
       "Artículo 6. Descripción de la condecoración correspondi"
+    ]
+  ],
+  "licuada": [
+    [
+      "BOE-A-2016-11738",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ]
 };

@@ -6665,6 +6665,24 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title2",
       "articulo-segundo-modificacion-de-la-ley-38-2015-de-29-de-sep",
       "Artículo segundo. Modificación de la Ley 38/2015, de 29"
+    ],
+    [
+      "BOE-A-2016-5530",
+      "title3",
+      "art-13",
+      "Artículo 13. Documentación técnica."
+    ],
+    [
+      "BOE-A-2016-5530",
+      "title3",
+      "art-14",
+      "Artículo 14. Normas armonizadas y documentos normativos"
+    ],
+    [
+      "BOE-A-2015-14263",
+      "title3",
+      "art-28",
+      "Artículo 28. Fase de intervención."
     ]
   ],
   "garantizara": [
@@ -10803,6 +10821,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title2",
       "art-23",
       "Artículo 23. Principios de independencia e imparcialida"
+    ],
+    [
+      "BOE-A-2016-6569",
+      "title3",
+      "art-13-sexies",
+      "Artículo 13 sexies. Información y transparencia."
     ]
   ],
   "garantizando": [
@@ -13503,6 +13527,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title1",
       "art-5",
       "Artículo 5. Requisitos mínimos para la autorización."
+    ],
+    [
+      "BOE-A-2017-1370",
+      "title1",
+      "art-3",
+      "Artículo 3. Beneficiarios."
     ]
   ],
   "ganado": [
@@ -16997,6 +17027,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title2",
       "art-9",
       "Artículo 9. Comunicación de la clasificación."
+    ],
+    [
+      "BOE-A-2016-10461",
+      "title1",
+      "art-6",
+      "Artículo 6. Requisitos específicos de la subvención adi"
     ]
   ],
   "garantiza": [
@@ -18771,6 +18807,36 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title40",
       "art-20-7",
       "Artículo 20. Recipientes de almacenamiento."
+    ],
+    [
+      "BOE-A-2017-2313",
+      "title2",
+      "art-20",
+      "Artículo 20. Marcado CE."
+    ],
+    [
+      "BOE-A-2016-12273",
+      "title1",
+      "art-9",
+      "Artículo 9. Reglas y condiciones para la colocación de "
+    ],
+    [
+      "BOE-A-2016-8044",
+      "title1",
+      "art-4",
+      "Artículo 4. Requisitos para obtener la autorización."
+    ],
+    [
+      "BOE-A-2016-5530",
+      "title8",
+      "art-1-4",
+      "Artículo 1. Marcados de conformidad."
+    ],
+    [
+      "BOE-A-2016-5530",
+      "title9",
+      "art-3-5",
+      "Artículo 3. Generalidades."
     ]
   ],
   "garantizado": [
@@ -27493,6 +27559,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title1",
       "art-3",
       "Artículo 3. Financiación."
+    ],
+    [
+      "BOE-A-2016-5530",
+      "title8",
+      "art-6-4",
+      "Artículo 6. Identificaciones."
     ]
   ],
   "gallego": [
@@ -28423,6 +28495,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title2",
       "art-8",
       "Artículo 8. Prospectiva del título en el sector o secto"
+    ],
+    [
+      "BOE-A-2016-5530",
+      "title7",
+      "art-2-3",
+      "Artículo 2. Definiciones."
     ]
   ],
   "gananciales": [
@@ -29429,6 +29507,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title1",
       "art-6",
       "Artículo 6. Cuantía de las ayudas."
+    ],
+    [
+      "BOE-A-2016-5530",
+      "title20",
+      "art-1-16",
+      "Artículo 1. Objeto."
     ]
   ],
   "gasoleo": [
@@ -30997,6 +31081,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title1",
       "articulo-segundo-modificacion-del-real-decreto-1434-2002-de-",
       "Artículo segundo. Modificación del Real Decreto 1434/20"
+    ],
+    [
+      "BOE-A-2017-1150",
+      "title3",
+      "art-6",
+      "Artículo 6. Supuestos en los que puede aprobarse un rég"
     ]
   ],
   "galvanica": [
@@ -31119,6 +31209,18 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title21",
       "art-23-3",
       "Artículo 23. Recipientes móviles."
+    ],
+    [
+      "BOE-A-2016-11738",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2016-11952",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones relativas a los productos y a "
     ]
   ],
   "gasoducto": [
@@ -31483,6 +31585,18 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2016-8044",
+      "title1",
+      "art-3",
+      "Artículo 3. Documentos a adjuntar a la solicitud."
+    ],
+    [
+      "BOE-A-2016-8044",
+      "title1",
+      "art-4",
+      "Artículo 4. Requisitos para obtener la autorización."
     ]
   ],
   "garantizandoles": [
@@ -31615,6 +31729,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title1",
       "art-5",
       "Artículo 5. El Pleno."
+    ],
+    [
+      "BOE-A-2017-2313",
+      "title4",
+      "art-76",
+      "Artículo 76. Polvorines de productos terminados y de co"
     ]
   ],
   "garantir": [
@@ -33489,6 +33609,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title3",
       "art-22",
       "Artículo 22. Prácticas señuelo y prácticas promocionale"
+    ],
+    [
+      "BOE-A-2017-1674",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-3-2013-de-20-",
+      "Artículo único. Modificación de la Ley Orgánica 3/2013,"
     ]
   ],
   "gastrostomia": [

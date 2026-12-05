@@ -331,6 +331,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-2-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2017-2313",
+      "title10",
+      "art-170",
+      "Artículo 170. Carga y descarga."
     ]
   ],
   "municipal": [
@@ -5763,6 +5769,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2016-7303",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "muscular": [
@@ -5789,6 +5801,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title3",
       "art-3",
       "Artículo 3. Grasas animales."
+    ],
+    [
+      "BOE-A-2016-7303",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "municipio": [
@@ -9897,6 +9915,36 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title2",
       "art-27",
       "Artículo 27. Intervención de las cuentas justificativas"
+    ],
+    [
+      "BOE-A-2016-12273",
+      "title1",
+      "art-24",
+      "Artículo 24. Marco de vigilancia del mercado de la Unió"
+    ],
+    [
+      "BOE-A-2016-5530",
+      "title6",
+      "art-4-2",
+      "Artículo 4. Módulo A2: Control interno de la producción"
+    ],
+    [
+      "BOE-A-2016-5530",
+      "title6",
+      "art-8-2",
+      "Artículo 8. Módulo C2: Conformidad con el tipo basada e"
+    ],
+    [
+      "BOE-A-2016-5530",
+      "title6",
+      "art-13-2",
+      "Artículo 13. Módulo F: Conformidad con el tipo basada e"
+    ],
+    [
+      "BOE-A-2016-5530",
+      "title6",
+      "art-14-2",
+      "Artículo 14. Módulo F1: Conformidad basada en la verifi"
     ]
   ],
   "muestre": [
@@ -10223,6 +10271,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title2",
       "articulo-segundo-modificacion-de-la-ley-10-2010-de-28-de-abr",
       "Artículo segundo. Modificación de la Ley 10/2010, de 28"
+    ],
+    [
+      "BOE-A-2016-5530",
+      "title2",
+      "art-5",
+      "Artículo 5. Indicaciones de magnitud en los instrumento"
     ]
   ],
   "multidisciplinar": [
@@ -10621,6 +10675,36 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title3",
       "art-18",
       "Artículo 18. Pérdida de la condición de colegiado."
+    ],
+    [
+      "BOE-A-2017-2063",
+      "title5",
+      "art-33",
+      "Artículo 33. Clases de colegiados."
+    ],
+    [
+      "BOE-A-2017-2063",
+      "title5",
+      "art-39",
+      "Artículo 39. Pérdida de la condición de colegiado."
+    ],
+    [
+      "BOE-A-2015-14263",
+      "title3",
+      "art-15",
+      "Artículo 15. Naturaleza Jurídica de las Oficinas de Asi"
+    ],
+    [
+      "BOE-A-2015-14082",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2015-14028",
+      "title3",
+      "art-7",
+      "Artículo 7. Funciones de la Comisión Permanente de Farm"
     ]
   ],
   "multilingues": [
@@ -10859,6 +10943,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-3",
       "Artículo 3. Composición."
+    ],
+    [
+      "BOE-A-2016-5530",
+      "title2",
+      "art-5",
+      "Artículo 5. Indicaciones de magnitud en los instrumento"
     ]
   ],
   "multidisciplinares": [
@@ -11017,6 +11107,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title6",
       "art-49",
       "Artículo 49. Información complementaria."
+    ],
+    [
+      "BOE-A-2016-6474",
+      "title1",
+      "art-2",
+      "Artículo 2. Finalidad."
     ]
   ],
   "mundial": [
@@ -21461,6 +21557,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title44",
       "art-21-7",
       "Artículo 21. Productos inflamables."
+    ],
+    [
+      "BOE-A-2017-2313",
+      "title3",
+      "art-47",
+      "Artículo 47. Seguridad de las instalaciones."
     ]
   ],
   "multilaterales": [
@@ -23723,6 +23825,18 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title3",
       "articulo-quinto-modificacion-del-real-decreto-ley-9-2014-de-",
       "Artículo quinto. Modificación del Real Decreto-ley 9/20"
+    ],
+    [
+      "BOE-A-2017-2313",
+      "title3",
+      "art-55",
+      "Artículo 55. Funcionamiento de las fábricas de explosiv"
+    ],
+    [
+      "BOE-A-2015-14082",
+      "title10",
+      "art-44",
+      "Artículo 44. Disposiciones generales en materia de insp"
     ]
   ],
   "mutua": [
@@ -26149,6 +26263,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-10",
       "Artículo 10. Sede."
+    ],
+    [
+      "BOE-A-2017-1674",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-3-2013-de-20-",
+      "Artículo único. Modificación de la Ley Orgánica 3/2013,"
     ]
   ],
   "multiplex": [
@@ -26507,6 +26627,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title4",
       "art-36",
       "Artículo 36. Determinación inicial de las pensiones del"
+    ],
+    [
+      "BOE-A-2016-888",
+      "title1",
+      "art-7",
+      "Artículo 7. Productores de patata de siembra."
     ]
   ],
   "mutual": [
@@ -28839,6 +28965,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title7",
       "art-95",
       "Artículo 95. Subvenciones a las Entidades locales por s"
+    ],
+    [
+      "BOE-A-2016-10461",
+      "title1",
+      "art-12",
+      "Artículo 12. Cálculo de la subvención total aplicable."
     ]
   ],
   "mutilacion": [
@@ -30527,6 +30659,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-3",
       "Artículo 3. Financiación."
+    ],
+    [
+      "BOE-A-2016-5530",
+      "title8",
+      "art-6-4",
+      "Artículo 6. Identificaciones."
     ]
   ],
   "musical": [
@@ -33793,6 +33931,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title7",
       "art-82",
       "Artículo 82. Participación de los municipios en los tri"
+    ],
+    [
+      "BOE-A-2016-6846",
+      "title4",
+      "art-11",
+      "Artículo 11. Otros umbrales indicativos."
     ]
   ],
   "mueran": [
@@ -34237,6 +34381,24 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title4",
       "art-36",
       "Artículo 36. Determinación inicial de las pensiones del"
+    ],
+    [
+      "BOE-A-2017-2313",
+      "title2",
+      "art-9",
+      "Artículo 9. Clasificación."
+    ],
+    [
+      "BOE-A-2016-6846",
+      "title4",
+      "art-11",
+      "Artículo 11. Otros umbrales indicativos."
+    ],
+    [
+      "BOE-A-2016-888",
+      "title1",
+      "art-7",
+      "Artículo 7. Productores de patata de siembra."
     ]
   ],
   "multigrupo": [
@@ -34287,6 +34449,24 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-11",
       "Artículo 11. Comprobación de la actuación susceptible d"
+    ],
+    [
+      "BOE-A-2016-11954",
+      "title1",
+      "articulo-primero-modificacion-del-real-decreto-1514-2007-de-",
+      "Artículo primero. Modificación del Real Decreto 1514/20"
+    ],
+    [
+      "BOE-A-2016-11954",
+      "title1",
+      "articulo-segundo-modificacion-del-real-decreto-1515-2007-de-",
+      "Artículo segundo. Modificación del Real Decreto 1515/20"
+    ],
+    [
+      "BOE-A-2016-11954",
+      "title1",
+      "articulo-cuarto-modificacion-del-real-decreto-1491-2011-de-2",
+      "Artículo cuarto. Modificación del Real Decreto 1491/201"
     ]
   ],
   "multado": [
@@ -34523,6 +34703,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-5",
       "Artículo 5. Condiciones generales de aplicación de las "
+    ],
+    [
+      "BOE-A-2016-888",
+      "title1",
+      "art-5",
+      "Artículo 5. Precintado de la patata de siembra."
     ]
   ],
   "mutagenicas": [
@@ -35075,6 +35261,18 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title6",
       "art-72",
       "Artículo 72. Canon por utilización de las instalaciones"
+    ],
+    [
+      "BOE-A-2017-2313",
+      "title10",
+      "art-168",
+      "Artículo 168. Normas generales."
+    ],
+    [
+      "BOE-A-2016-3652",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "multiplicacion": [
@@ -35311,6 +35509,36 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title3",
       "art-7",
       "Artículo 7. Acciones del Programa Nacional."
+    ],
+    [
+      "BOE-A-2016-888",
+      "title1",
+      "art-3",
+      "Artículo 3. Categorías de patata de siembra."
+    ],
+    [
+      "BOE-A-2016-888",
+      "title1",
+      "art-4",
+      "Artículo 4. Producción de patata de siembra."
+    ],
+    [
+      "BOE-A-2016-888",
+      "title1",
+      "art-5",
+      "Artículo 5. Precintado de la patata de siembra."
+    ],
+    [
+      "BOE-A-2016-888",
+      "title1",
+      "art-6",
+      "Artículo 6. Ensayos de pre y postcontrol."
+    ],
+    [
+      "BOE-A-2016-888",
+      "title1",
+      "art-7",
+      "Artículo 7. Productores de patata de siembra."
     ]
   ],
   "multiplicados": [
@@ -36677,6 +36905,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title9",
       "art-104",
       "Artículo 104. Emprendimiento."
+    ],
+    [
+      "BOE-A-2016-5530",
+      "title19",
+      "art-2-15",
+      "Artículo 2. Definiciones."
     ]
   ],
   "multilinguismo": [
@@ -36873,6 +37107,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title35",
       "art-6-9",
       "Artículo 6. Distancias."
+    ],
+    [
+      "BOE-A-2016-6846",
+      "title4",
+      "art-11",
+      "Artículo 11. Otros umbrales indicativos."
     ]
   ],
   "mutilados": [
@@ -37079,6 +37319,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title4",
       "art-45",
       "Artículo 45. Pensiones del extinguido Seguro Obligatori"
+    ],
+    [
+      "BOE-A-2016-12605",
+      "title1",
+      "articulo-unico-normas-sobre-determinacion-y-revalorizacion-d",
+      "Artículo único. Normas sobre determinación y revaloriza"
     ]
   ],
   "mutatis": [
@@ -37471,6 +37717,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-10",
       "Artículo 10. Transmisión de información a la base de da"
+    ],
+    [
+      "BOE-A-2016-12273",
+      "title1",
+      "art-17",
+      "Artículo 17. Autoridades notificantes."
     ]
   ],
   "mutandis": [
@@ -37839,6 +38091,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-10",
       "Artículo 10. Transmisión de información a la base de da"
+    ],
+    [
+      "BOE-A-2016-12273",
+      "title1",
+      "art-17",
+      "Artículo 17. Autoridades notificantes."
     ]
   ],
   "muestrear": [
@@ -38091,6 +38349,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title3",
       "art-15",
       "Artículo 15. Representaciones militares nacionales y ot"
+    ],
+    [
+      "BOE-A-2015-14082",
+      "title5",
+      "art-18",
+      "Artículo 18. Colaboración e intercambio de información "
     ]
   ],
   "muflon": [
@@ -39675,6 +39939,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "articulo-primero-modificacion-del-reglamento-de-armas-aproba",
       "Artículo primero. Modificación del Reglamento de Armas,"
+    ],
+    [
+      "BOE-A-2017-2313",
+      "title9",
+      "art-141",
+      "Artículo 141. Disposiciones generales."
     ]
   ],
   "multipunto": [
@@ -41071,6 +41341,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title6",
       "art-61",
       "Artículo 61. Límites generales y agotamiento del derech"
+    ],
+    [
+      "BOE-A-2016-888",
+      "title1",
+      "art-4",
+      "Artículo 4. Producción de patata de siembra."
     ]
   ],
   "munich": [
@@ -41703,6 +41979,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title2",
       "art-12",
       "Artículo 12. Derivados cárnicos oreados."
+    ],
+    [
+      "BOE-A-2016-7303",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "muschata": [
@@ -41911,6 +42193,62 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title4",
       "art-14",
       "Artículo 14. Obligaciones de las colecciones del Progra"
+    ]
+  ],
+  "multideportivas": [
+    [
+      "BOE-A-2017-1674",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-3-2013-de-20-",
+      "Artículo único. Modificación de la Ley Orgánica 3/2013,"
+    ]
+  ],
+  "multicereales": [
+    [
+      "BOE-A-2016-11951",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones y denominaciones."
+    ]
+  ],
+  "mundialmente": [
+    [
+      "BOE-A-2016-5530",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ]
+  ],
+  "mundus": [
+    [
+      "BOE-A-2016-5339",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ]
+  ],
+  "multicentrico": [
+    [
+      "BOE-A-2015-14082",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ]
+  ],
+  "multiconferencia": [
+    [
+      "BOE-A-2015-14082",
+      "title4",
+      "art-16",
+      "Artículo 16. Normas generales de funcionamiento de los "
+    ]
+  ],
+  "multipartitas": [
+    [
+      "BOE-A-2015-13207",
+      "title2",
+      "art-10",
+      "Artículo 10. Requisitos para la coproducción."
     ]
   ]
 };

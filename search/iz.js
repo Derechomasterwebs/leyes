@@ -411,6 +411,12 @@ window.BOE_SEARCH_SHARDS["iz"] = {
       "title1",
       "art-6",
       "Artículo 6. Descripción de la condecoración correspondi"
+    ],
+    [
+      "BOE-A-2017-2063",
+      "title2",
+      "art-2",
+      "Artículo 2. Naturaleza, régimen jurídico y competencia."
     ]
   ],
   "izado": [

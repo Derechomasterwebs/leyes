@@ -2935,6 +2935,12 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title27",
       "art-11-5",
       "Artículo 11. Diseño."
+    ],
+    [
+      "BOE-A-2016-888",
+      "title1",
+      "art-4",
+      "Artículo 4. Producción de patata de siembra."
     ]
   ],
   "erradicar": [
@@ -3733,6 +3739,36 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title1",
       "art-6",
       "Artículo 6. Contribuyentes, sujetos pasivos y responsab"
+    ],
+    [
+      "BOE-A-2016-6569",
+      "title2",
+      "art-9",
+      "Artículo 9. Reconocimiento y reestructuración de las OP"
+    ],
+    [
+      "BOE-A-2016-6569",
+      "title2",
+      "art-9-bis",
+      "Artículo 9 bis. Reconocimiento de las organizaciones in"
+    ],
+    [
+      "BOE-A-2016-6569",
+      "title3",
+      "art-12",
+      "Artículo 12. Autorización de la extensión de normas."
+    ],
+    [
+      "BOE-A-2016-6569",
+      "title3",
+      "art-13-ter",
+      "Artículo 13 ter. Procedimiento de autorización de la ex"
+    ],
+    [
+      "BOE-A-2016-5530",
+      "title9",
+      "art-5-5",
+      "Artículo 5. Requisitos iniciales comunes."
     ]
   ],
   "eruptivos": [
@@ -4099,6 +4135,12 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title1",
       "art-4",
       "Artículo 4. Subsecretaría de Juventud e Infancia."
+    ],
+    [
+      "BOE-A-2016-5339",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "erroneo": [
@@ -4732,6 +4774,12 @@ window.BOE_SEARCH_SHARDS["er"] = {
     ],
     [
       "BOE-A-2017-7982",
+      "title3",
+      "art-11",
+      "Artículo 11. Espacios y equipamientos."
+    ],
+    [
+      "BOE-A-2017-2309",
       "title3",
       "art-11",
       "Artículo 11. Espacios y equipamientos."

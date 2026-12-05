@@ -12851,6 +12851,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title3",
       "art-13",
       "Artículo 13. Deberes específicos en materia de investig"
+    ],
+    [
+      "BOE-A-2015-14082",
+      "title10",
+      "art-45",
+      "Artículo 45. Procedimiento de inspección."
     ]
   ],
   "halle": [
@@ -16611,6 +16617,30 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title3",
       "art-6",
       "Artículo 6. Colegiación."
+    ],
+    [
+      "BOE-A-2017-2063",
+      "title5",
+      "art-35",
+      "Artículo 35. Adquisición de la condición de colegiado."
+    ],
+    [
+      "BOE-A-2017-2063",
+      "title5",
+      "art-40",
+      "Artículo 40. Derechos de los colegiados."
+    ],
+    [
+      "BOE-A-2015-14264",
+      "title1",
+      "art-9",
+      "Artículo 9. Certificación de los datos inscritos."
+    ],
+    [
+      "BOE-A-2015-13207",
+      "title2",
+      "art-16",
+      "Artículo 16. Información para el público."
     ]
   ],
   "halla": [
@@ -17171,6 +17201,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title1",
       "art-7",
       "Artículo 7. Solicitudes y documentación."
+    ],
+    [
+      "BOE-A-2017-1677",
+      "title3",
+      "art-28",
+      "Artículo 28. Libertad de presos y detenidos."
     ]
   ],
   "haciendo": [
@@ -18801,6 +18837,18 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title1",
       "art-15",
       "Artículo 15. Causas de reintegro de las ayudas."
+    ],
+    [
+      "BOE-A-2017-1150",
+      "title3",
+      "art-10",
+      "Artículo 10. Período de recuperación de la inversión de"
+    ],
+    [
+      "BOE-A-2016-11475",
+      "title1",
+      "art-3",
+      "Artículo 3. Modificaciones de la Ley 27/2014, de 27 de "
     ]
   ],
   "habilitante": [
@@ -23109,6 +23157,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title2",
       "art-6",
       "Artículo 6. Fecha y frecuencia de las inspecciones técn"
+    ],
+    [
+      "BOE-A-2017-1677",
+      "title9",
+      "art-57",
+      "Artículo 57. De la puesta en libertad definitiva."
     ]
   ],
   "habilitadas": [
@@ -26931,6 +26985,18 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title1",
       "art-4",
       "Artículo 4. Principios del ejercicio del control intern"
+    ],
+    [
+      "BOE-A-2016-8429",
+      "title2",
+      "art-5",
+      "Artículo 5. Información mínima relativa a infraestructu"
+    ],
+    [
+      "BOE-A-2016-6569",
+      "title3",
+      "art-12",
+      "Artículo 12. Autorización de la extensión de normas."
     ]
   ],
   "hardware": [
@@ -28365,6 +28431,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title3",
       "art-17",
       "Artículo 17. Adquisición de la condición de colegiado y"
+    ],
+    [
+      "BOE-A-2017-2313",
+      "title3",
+      "art-55",
+      "Artículo 55. Funcionamiento de las fábricas de explosiv"
     ]
   ],
   "habilidades": [
@@ -30709,6 +30781,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title4",
       "art-27",
       "Artículo 27. Actividades previas a la inspección."
+    ],
+    [
+      "BOE-A-2016-5530",
+      "title3",
+      "art-16",
+      "Artículo 16. El control metrológico del Estado durante "
     ]
   ],
   "habil": [
@@ -33257,6 +33335,36 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title1",
       "art-10",
       "Artículo 10. Procedimiento para el pago."
+    ],
+    [
+      "BOE-A-2017-2313",
+      "title6",
+      "art-110",
+      "Artículo 110. Personas autorizadas para la compra de ex"
+    ],
+    [
+      "BOE-A-2017-2313",
+      "title8",
+      "art-118",
+      "Artículo 118. Consumidores de explosivos."
+    ],
+    [
+      "BOE-A-2017-2313",
+      "title8",
+      "art-119",
+      "Artículo 119. Autorización para la utilización de explo"
+    ],
+    [
+      "BOE-A-2017-2313",
+      "title8",
+      "art-124",
+      "Artículo 124. Personal que interviene en el manejo y co"
+    ],
+    [
+      "BOE-A-2016-11738",
+      "title1",
+      "art-7",
+      "Artículo 7. Información a los usuarios."
     ]
   ],
   "habiendo": [
@@ -35697,6 +35805,24 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title3",
       "art-8",
       "Artículo 8. Información de la cadena de suministro."
+    ],
+    [
+      "BOE-A-2017-1935",
+      "title1",
+      "art-6",
+      "Artículo 6. Requisitos del personal que realiza las int"
+    ],
+    [
+      "BOE-A-2015-13436",
+      "title2",
+      "art-14",
+      "Artículo 14. Especialidades del procedimiento para el r"
+    ],
+    [
+      "BOE-A-2015-13436",
+      "title2",
+      "art-15",
+      "Artículo 15. Especialidades del procedimiento para el r"
     ]
   ],
   "habitantes": [
@@ -39191,6 +39317,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title5",
       "art-28",
       "Artículo 28. Justificación y reembolso de gastos."
+    ],
+    [
+      "BOE-A-2017-1677",
+      "title3",
+      "art-23",
+      "Artículo 23. Distribución de los internos."
     ]
   ],
   "habilitarse": [
@@ -40813,6 +40945,18 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title1",
       "art-3",
       "Artículo 3. Evaluación normativa."
+    ],
+    [
+      "BOE-A-2017-2063",
+      "title8",
+      "art-51",
+      "Artículo 51. Extinción de la responsabilidad disciplina"
+    ],
+    [
+      "BOE-A-2015-14082",
+      "title2",
+      "art-4",
+      "Artículo 4. Consentimiento informado."
     ]
   ],
   "hallarse": [
@@ -42907,6 +43051,30 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title1",
       "art-7",
       "Artículo 7. Ejecución de los cometidos."
+    ],
+    [
+      "BOE-A-2017-2313",
+      "title10",
+      "art-175",
+      "Artículo 175. Zona de carga y descarga."
+    ],
+    [
+      "BOE-A-2016-8429",
+      "title3",
+      "art-7",
+      "Artículo 7. Información mínima relativa a obras civiles"
+    ],
+    [
+      "BOE-A-2016-1460",
+      "title3",
+      "art-11",
+      "Artículo 11. Control del Listado de Proveedores de Serv"
+    ],
+    [
+      "BOE-A-2015-14264",
+      "title1",
+      "art-8",
+      "Artículo 8. Acceso a la información contenida en las in"
     ]
   ],
   "habido": [
@@ -43449,6 +43617,24 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title3",
       "art-9",
       "Artículo 9. Régimen de las incorporaciones colegiales."
+    ],
+    [
+      "BOE-A-2016-10461",
+      "title1",
+      "art-6",
+      "Artículo 6. Requisitos específicos de la subvención adi"
+    ],
+    [
+      "BOE-A-2016-10461",
+      "title1",
+      "art-13",
+      "Artículo 13. Solicitud de subvención."
+    ],
+    [
+      "BOE-A-2015-14082",
+      "title7",
+      "art-32",
+      "Artículo 32. Aspectos económicos del ensayo clínico."
     ]
   ],
   "hacerlas": [
@@ -43565,6 +43751,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title3",
       "art-41",
       "Artículo 41. Autoridad y acción de mando."
+    ],
+    [
+      "BOE-A-2015-13207",
+      "title2",
+      "art-8",
+      "Artículo 8. Publicidad de la calificación por edades."
     ]
   ],
   "habersela": [
@@ -44265,6 +44457,24 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title1",
       "art-8",
       "Artículo 8. Efectos de la cancelación."
+    ],
+    [
+      "BOE-A-2017-2313",
+      "title8",
+      "art-124",
+      "Artículo 124. Personal que interviene en el manejo y co"
+    ],
+    [
+      "BOE-A-2016-7604",
+      "title8",
+      "art-30",
+      "Artículo 30. Presupuesto del Consejo General."
+    ],
+    [
+      "BOE-A-2016-5530",
+      "title3",
+      "art-20",
+      "Artículo 20. Reparadores."
     ]
   ],
   "haberlos": [
@@ -45357,6 +45567,24 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title8",
       "art-106",
       "Artículo 106. Bases y tipos de cotización a la Segurida"
+    ],
+    [
+      "BOE-A-2017-2309",
+      "title4",
+      "art-15",
+      "Artículo 15. Convalidaciones y exenciones."
+    ],
+    [
+      "BOE-A-2016-7303",
+      "title1",
+      "art-11",
+      "Artículo 11. Excepciones."
+    ],
+    [
+      "BOE-A-2016-5530",
+      "title3",
+      "art-36",
+      "Artículo 36. Procedimiento en el caso de instrumentos d"
     ]
   ],
   "hallan": [
@@ -45593,6 +45821,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title4",
       "art-8",
       "Artículo 8. Incorporación al Colegio."
+    ],
+    [
+      "BOE-A-2016-6166",
+      "title1",
+      "art-16",
+      "Artículo 16. Obligaciones de los beneficiarios."
     ]
   ],
   "hayanse": [
@@ -45881,6 +46115,24 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title4",
       "art-72",
       "Artículo 72.Tipo impositivo aplicable temporalmente del"
+    ],
+    [
+      "BOE-A-2016-11951",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2016-11951",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones y denominaciones."
+    ],
+    [
+      "BOE-A-2016-11951",
+      "title1",
+      "art-4",
+      "Artículo 4. Características de los productos terminados"
     ]
   ],
   "habitualidad": [
@@ -46993,6 +47245,18 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title2",
       "articulo-tercero-modificacion-de-la-ley-15-2007-de-3-de-juli",
       "Artículo tercero. Modificación de la Ley 15/2007, de 3 "
+    ],
+    [
+      "BOE-A-2017-1674",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-3-2013-de-20-",
+      "Artículo único. Modificación de la Ley Orgánica 3/2013,"
+    ],
+    [
+      "BOE-A-2017-1150",
+      "title2",
+      "art-4",
+      "Artículo 4. Principio de eficiencia y buena gestión emp"
     ]
   ],
   "habitante": [
@@ -47873,6 +48137,24 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title2",
       "art-12",
       "Artículo 12. Situaciones administrativas."
+    ],
+    [
+      "BOE-A-2017-2313",
+      "title3",
+      "art-47",
+      "Artículo 47. Seguridad de las instalaciones."
+    ],
+    [
+      "BOE-A-2017-2313",
+      "title3",
+      "art-52",
+      "Artículo 52. Cerramiento y vigilancia de las fábricas."
+    ],
+    [
+      "BOE-A-2016-6569",
+      "title2",
+      "art-2",
+      "Artículo 2. Disposiciones generales."
     ]
   ],
   "habitan": [
@@ -48981,6 +49263,18 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-17-2001-de-7-de-dici",
       "Artículo primero. Modificación de la Ley 17/2001, de 7 "
+    ],
+    [
+      "BOE-A-2017-2313",
+      "title3",
+      "art-36",
+      "Artículo 36. Paralización de la actividad."
+    ],
+    [
+      "BOE-A-2017-2313",
+      "title4",
+      "art-85",
+      "Artículo 85. Paralización de la actividad."
     ]
   ],
   "habilitarlos": [
@@ -52173,6 +52467,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title16",
       "art-6-6",
       "Artículo 6. Exigencias para cada categoría."
+    ],
+    [
+      "BOE-A-2017-2313",
+      "title10",
+      "art-156",
+      "Artículo 156. Paradas."
     ]
   ],
   "hallaba": [
@@ -52491,6 +52791,18 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title3",
       "art-11",
       "Artículo 11. Reprocesamiento de productos de un solo us"
+    ],
+    [
+      "BOE-A-2016-11738",
+      "title1",
+      "art-7",
+      "Artículo 7. Información a los usuarios."
+    ],
+    [
+      "BOE-A-2016-6474",
+      "title4",
+      "art-21",
+      "Artículo 21. Solicitud de cambios significativos."
     ]
   ],
   "habilitarla": [
@@ -52833,6 +53145,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title3",
       "art-7",
       "Artículo 7. Acciones del Programa Nacional."
+    ],
+    [
+      "BOE-A-2016-12433",
+      "title1",
+      "art-3",
+      "Artículo 3. Funciones."
     ]
   ],
   "habitarlas": [
@@ -52955,6 +53273,18 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title4",
       "art-16",
       "Artículo 16. Retribuciones de los cargos directivos y r"
+    ],
+    [
+      "BOE-A-2017-1150",
+      "title3",
+      "art-8",
+      "Artículo 8. Revisión periódica y predeterminada de prec"
+    ],
+    [
+      "BOE-A-2016-11475",
+      "title1",
+      "art-7",
+      "Artículo 7. Coeficientes de actualización de valores ca"
     ]
   ],
   "haria": [
@@ -53055,6 +53385,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title16",
       "art-6-6",
       "Artículo 6. Exigencias para cada categoría."
+    ],
+    [
+      "BOE-A-2016-5530",
+      "title14",
+      "art-2-10",
+      "Artículo 2. Definiciones."
     ]
   ],
   "halar": [
@@ -53551,6 +53887,30 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title1",
       "art-6",
       "Artículo 6. Excepciones relativas a la producción, come"
+    ],
+    [
+      "BOE-A-2016-11951",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones y denominaciones."
+    ],
+    [
+      "BOE-A-2016-11951",
+      "title1",
+      "art-3",
+      "Artículo 3. Materias primas y características. Otros in"
+    ],
+    [
+      "BOE-A-2016-11951",
+      "title1",
+      "art-4",
+      "Artículo 4. Características de los productos terminados"
+    ],
+    [
+      "BOE-A-2016-11951",
+      "title1",
+      "art-5",
+      "Artículo 5. Información alimentaria."
     ]
   ],
   "hambrunas": [
@@ -53765,6 +54125,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title4",
       "art-26",
       "Artículo 26. Derechos de la persona investigada."
+    ],
+    [
+      "BOE-A-2015-14263",
+      "title3",
+      "art-27",
+      "Artículo 27. Fase de información."
     ]
   ],
   "habas": [
@@ -54361,6 +54727,22 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title2",
       "art-5",
       "Artículo 5. Mecanismos de flexibilidad."
+    ]
+  ],
+  "hangares": [
+    [
+      "BOE-A-2017-2313",
+      "title10",
+      "art-162",
+      "Artículo 162. Normas generales."
+    ]
+  ],
+  "habilitaron": [
+    [
+      "BOE-A-2016-5530",
+      "title5",
+      "art-67",
+      "Artículo 67. Obligaciones de información y colaboración"
     ]
   ]
 };

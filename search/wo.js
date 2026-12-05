@@ -16,5 +16,13 @@ window.BOE_SEARCH_SHARDS["wo"] = {
       "art-2",
       "Artículo 2. Definiciones."
     ]
+  ],
+  "woll": [
+    [
+      "BOE-A-2016-888",
+      "title1",
+      "art-4",
+      "Artículo 4. Producción de patata de siembra."
+    ]
   ]
 };

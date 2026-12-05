@@ -71,6 +71,12 @@ window.BOE_SEARCH_SHARDS["mb"] = {
       "title3",
       "art-48",
       "Artículo 48. Estudios geográficos."
+    ],
+    [
+      "BOE-A-2016-8429",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "mbt": [

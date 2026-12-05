@@ -217,6 +217,12 @@ window.BOE_SEARCH_SHARDS["gn"] = {
       "title1",
       "art-5",
       "Artículo 5. Régimen de concesión y Financiación."
+    ],
+    [
+      "BOE-A-2016-11738",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "gnc": [
@@ -303,6 +309,18 @@ window.BOE_SEARCH_SHARDS["gn"] = {
       "title1",
       "art-5",
       "Artículo 5. Régimen de concesión y Financiación."
+    ],
+    [
+      "BOE-A-2016-11738",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2016-11738",
+      "title1",
+      "art-6",
+      "Artículo 6. Suministro de gas natural para el transport"
     ]
   ],
   "gnss": [

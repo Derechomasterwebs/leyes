@@ -11999,6 +11999,18 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title2",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2016-1460",
+      "title2",
+      "art-3",
+      "Artículo 3. Alcance de la exigencia y criterios mínimos"
+    ],
+    [
+      "BOE-A-2015-14028",
+      "title3",
+      "art-6",
+      "Artículo 6. Elaboración y validación de protocolos y gu"
     ]
   ],
   "vayan": [
@@ -13797,6 +13809,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title3",
       "articulo-quinto-modificacion-del-real-decreto-ley-9-2014-de-",
       "Artículo quinto. Modificación del Real Decreto-ley 9/20"
+    ],
+    [
+      "BOE-A-2017-2309",
+      "title2",
+      "art-8",
+      "Artículo 8. Prospectiva del título en el sector o secto"
     ]
   ],
   "validada": [
@@ -14045,6 +14063,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title3",
       "art-18",
       "Artículo 18. Cumplimentación de las tarjetas ITV."
+    ],
+    [
+      "BOE-A-2015-14082",
+      "title11",
+      "art-48",
+      "Artículo 48. Procedimiento para la publicación de un es"
     ]
   ],
   "valorada": [
@@ -14455,6 +14479,18 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "art-3",
       "Artículo 3. Medios de prueba."
+    ],
+    [
+      "BOE-A-2016-11475",
+      "title1",
+      "art-3",
+      "Artículo 3. Modificaciones de la Ley 27/2014, de 27 de "
+    ],
+    [
+      "BOE-A-2015-14028",
+      "title4",
+      "art-8",
+      "Artículo 8. Aspectos generales de la acreditación."
     ]
   ],
   "validaciones": [
@@ -25597,6 +25633,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title2",
       "art-42",
       "Artículo 42. Declaración y cese en la situación de susp"
+    ],
+    [
+      "BOE-A-2015-13207",
+      "title3",
+      "art-22",
+      "Artículo 22. Excepción cultural."
     ]
   ],
   "vagones": [
@@ -26013,6 +26055,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title33",
       "art-20-6",
       "Artículo 20. Cargaderos."
+    ],
+    [
+      "BOE-A-2016-5530",
+      "title11",
+      "art-2-7",
+      "Artículo 2. Definiciones."
     ]
   ],
   "vascuence": [
@@ -26175,6 +26223,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title3",
       "art-32",
       "Artículo 32. Méritos generales."
+    ],
+    [
+      "BOE-A-2017-1677",
+      "title3",
+      "art-34",
+      "Artículo 34. Del régimen abierto."
     ]
   ],
   "vasco": [
@@ -27295,6 +27349,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "art-8",
       "Artículo 8. Obligaciones esenciales de los beneficiario"
+    ],
+    [
+      "BOE-A-2016-5717",
+      "title3",
+      "art-6",
+      "Artículo 6. Fin de la condición de obra huérfana."
     ]
   ],
   "valorado": [
@@ -27753,6 +27813,18 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title7",
       "art-101",
       "Artículo 101. Retenciones a practicar a las Entidades l"
+    ],
+    [
+      "BOE-A-2016-11954",
+      "title1",
+      "articulo-primero-modificacion-del-real-decreto-1514-2007-de-",
+      "Artículo primero. Modificación del Real Decreto 1514/20"
+    ],
+    [
+      "BOE-A-2016-11954",
+      "title1",
+      "articulo-segundo-modificacion-del-real-decreto-1515-2007-de-",
+      "Artículo segundo. Modificación del Real Decreto 1515/20"
     ]
   ],
   "valoren": [
@@ -28411,6 +28483,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title4",
       "art-38",
       "Artículo 38. Aplazamientos y bajas de los cursos de cap"
+    ],
+    [
+      "BOE-A-2016-10461",
+      "title1",
+      "art-12",
+      "Artículo 12. Cálculo de la subvención total aplicable."
     ]
   ],
   "valorativas": [
@@ -28479,6 +28557,30 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "articulo-segundo",
       "Artículo segundo."
+    ],
+    [
+      "BOE-A-2016-11954",
+      "title1",
+      "articulo-primero-modificacion-del-real-decreto-1514-2007-de-",
+      "Artículo primero. Modificación del Real Decreto 1514/20"
+    ],
+    [
+      "BOE-A-2016-11954",
+      "title1",
+      "articulo-segundo-modificacion-del-real-decreto-1515-2007-de-",
+      "Artículo segundo. Modificación del Real Decreto 1515/20"
+    ],
+    [
+      "BOE-A-2016-11954",
+      "title1",
+      "articulo-tercero-modificacion-del-real-decreto-1159-2010-de-",
+      "Artículo tercero. Modificación del Real Decreto 1159/20"
+    ],
+    [
+      "BOE-A-2016-11954",
+      "title1",
+      "articulo-cuarto-modificacion-del-real-decreto-1491-2011-de-2",
+      "Artículo cuarto. Modificación del Real Decreto 1491/201"
     ]
   ],
   "valiendose": [
@@ -29179,6 +29281,18 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title2",
       "articulo-cuarto-modificacion-de-la-ley-1-2000-de-7-de-enero-",
       "Artículo cuarto. Modificación de la Ley 1/2000, de 7 de"
+    ],
+    [
+      "BOE-A-2016-8044",
+      "title1",
+      "art-5",
+      "Artículo 5. Instrucción y resolución del procedimiento."
+    ],
+    [
+      "BOE-A-2015-13872",
+      "title2",
+      "art-6",
+      "Artículo 6. Información complementaria."
     ]
   ],
   "varien": [
@@ -29969,6 +30083,30 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title13",
       "art-16-2",
       "Artículo 16. Riesgo de polimerización."
+    ],
+    [
+      "BOE-A-2017-1935",
+      "title1",
+      "art-9",
+      "Artículo 9. Autorización de los centros técnicos."
+    ],
+    [
+      "BOE-A-2017-1674",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-3-2013-de-20-",
+      "Artículo único. Modificación de la Ley Orgánica 3/2013,"
+    ],
+    [
+      "BOE-A-2016-5530",
+      "title3",
+      "art-8",
+      "Artículo 8. Competencia y ejecución."
+    ],
+    [
+      "BOE-A-2016-5530",
+      "title8",
+      "art-2-4",
+      "Artículo 2. Verificación después de reparación o modifi"
     ]
   ],
   "variantes": [
@@ -30241,6 +30379,24 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-21-2013-de-9-de-diciem",
       "Artículo único. Modificación de la Ley 21/2013, de 9 de"
+    ],
+    [
+      "BOE-A-2016-2578",
+      "title10",
+      "art-40",
+      "Artículo 40. Requisitos adicionales."
+    ],
+    [
+      "BOE-A-2015-13436",
+      "title2",
+      "art-4",
+      "Artículo 4. Procedimiento para la evaluación de las con"
+    ],
+    [
+      "BOE-A-2015-13436",
+      "title2",
+      "art-5",
+      "Artículo 5. Procedimiento para la evaluación de las apt"
     ]
   ],
   "variaran": [
@@ -30617,6 +30773,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title2",
       "art-41",
       "Artículo 41. Situación de suspensión de funciones."
+    ],
+    [
+      "BOE-A-2017-1674",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-3-2013-de-20-",
+      "Artículo único. Modificación de la Ley Orgánica 3/2013,"
     ]
   ],
   "valorados": [
@@ -31183,6 +31345,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title4",
       "art-35",
       "Artículo 35. Evaluaciones para el curso de capacitación"
+    ],
+    [
+      "BOE-A-2016-11475",
+      "title1",
+      "art-7",
+      "Artículo 7. Coeficientes de actualización de valores ca"
     ]
   ],
   "valorizacion": [
@@ -32245,6 +32413,18 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "art-4",
       "Artículo 4. Conceptos subvencionables."
+    ],
+    [
+      "BOE-A-2017-2313",
+      "title4",
+      "art-96",
+      "Artículo 96. Polvorines transportables."
+    ],
+    [
+      "BOE-A-2016-10461",
+      "title1",
+      "art-6",
+      "Artículo 6. Requisitos específicos de la subvención adi"
     ]
   ],
   "valencia": [
@@ -33365,6 +33545,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "art-3",
       "Artículo 3. Financiación."
+    ],
+    [
+      "BOE-A-2016-5530",
+      "title8",
+      "art-6-4",
+      "Artículo 6. Identificaciones."
     ]
   ],
   "valenciano": [
@@ -34123,6 +34309,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "art-4",
       "Artículo 4. Composición."
+    ],
+    [
+      "BOE-A-2016-3",
+      "title1",
+      "art-7",
+      "Artículo 7. Composición."
     ]
   ],
   "valora": [
@@ -34441,6 +34633,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2016-5530",
+      "title9",
+      "art-6-5",
+      "Artículo 6. Certificado de conformidad."
     ]
   ],
   "variabilidad": [
@@ -35395,6 +35593,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title16",
       "art-9-6",
       "Artículo 9. Utilización."
+    ],
+    [
+      "BOE-A-2017-2313",
+      "title5",
+      "art-102",
+      "Artículo 102. Envases y embalajes vacíos."
     ]
   ],
   "variado": [
@@ -35619,6 +35823,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "art-5",
       "Artículo 5. Elaboración de pruebas de certificación."
+    ],
+    [
+      "BOE-A-2016-11951",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones y denominaciones."
     ]
   ],
   "variedades": [
@@ -36913,6 +37123,24 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title40",
       "art-21-6",
       "Artículo 21. Recipientes de dosificación."
+    ],
+    [
+      "BOE-A-2017-2313",
+      "title3",
+      "art-47",
+      "Artículo 47. Seguridad de las instalaciones."
+    ],
+    [
+      "BOE-A-2016-5530",
+      "title7",
+      "art-4-3",
+      "Artículo 4. Ensayos."
+    ],
+    [
+      "BOE-A-2016-2578",
+      "title1",
+      "art-3",
+      "Artículo 3. Exclusiones."
     ]
   ],
   "variante": [
@@ -37663,6 +37891,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title42",
       "art-29-4",
       "Artículo 29. Revisiones periódicas."
+    ],
+    [
+      "BOE-A-2017-2313",
+      "title3",
+      "art-23",
+      "Artículo 23. Instalaciones en fábricas."
     ]
   ],
   "valorizar": [
@@ -37857,6 +38091,18 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title7",
       "art-35",
       "Artículo 35. Cargaderos."
+    ],
+    [
+      "BOE-A-2017-2313",
+      "title10",
+      "art-147",
+      "Artículo 147. Normas generales."
+    ],
+    [
+      "BOE-A-2017-2313",
+      "title10",
+      "art-162",
+      "Artículo 162. Normas generales."
     ]
   ],
   "vacias": [
@@ -39477,6 +39723,24 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title2",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2016-11952",
+      "title1",
+      "art-7",
+      "Artículo 7. Información alimentaria facilitada al consu"
+    ],
+    [
+      "BOE-A-2016-888",
+      "title1",
+      "art-4",
+      "Artículo 4. Producción de patata de siembra."
+    ],
+    [
+      "BOE-A-2016-888",
+      "title1",
+      "art-5",
+      "Artículo 5. Precintado de la patata de siembra."
     ]
   ],
   "varietales": [
@@ -39863,6 +40127,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2015-14028",
+      "title2",
+      "art-3",
+      "Artículo 3. Indicación, uso y autorización de dispensac"
     ]
   ],
   "variados": [
@@ -40141,6 +40411,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title3",
       "art-147",
       "Artículo 147. Valoración de activos."
+    ],
+    [
+      "BOE-A-2017-1150",
+      "title3",
+      "art-9",
+      "Artículo 9. Revisión periódica y predeterminada de prec"
     ]
   ],
   "vajdmi": [
@@ -40807,6 +41083,36 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title2",
       "art-5",
       "Artículo 5. Requisitos del contrato."
+    ],
+    [
+      "BOE-A-2017-1370",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y presupuesto."
+    ],
+    [
+      "BOE-A-2016-3652",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2016-3652",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2016-3652",
+      "title1",
+      "art-3",
+      "Artículo 3. Obligación de declarar."
+    ],
+    [
+      "BOE-A-2016-3652",
+      "title1",
+      "art-5",
+      "Artículo 5. Código de Buenas Prácticas Mercantiles en l"
     ]
   ],
   "varillas": [
@@ -41033,6 +41339,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "art-7",
       "Artículo 7. Criterios objetivos de otorgamiento."
+    ],
+    [
+      "BOE-A-2016-11954",
+      "title1",
+      "articulo-primero-modificacion-del-real-decreto-1514-2007-de-",
+      "Artículo primero. Modificación del Real Decreto 1514/20"
     ]
   ],
   "varada": [
@@ -41951,6 +42263,18 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title40",
       "art-21-6",
       "Artículo 21. Recipientes de dosificación."
+    ],
+    [
+      "BOE-A-2017-2313",
+      "title2",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2017-2313",
+      "title3",
+      "art-47",
+      "Artículo 47. Seguridad de las instalaciones."
     ]
   ],
   "valles": [
@@ -42415,6 +42739,24 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title6",
       "art-24",
       "Artículo 24. Comité Nacional de Expertos en Clasificaci"
+    ],
+    [
+      "BOE-A-2017-1370",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y presupuesto."
+    ],
+    [
+      "BOE-A-2017-1370",
+      "title1",
+      "art-3",
+      "Artículo 3. Beneficiarios."
+    ],
+    [
+      "BOE-A-2017-1370",
+      "title1",
+      "art-4",
+      "Artículo 4. Importe de la ayuda."
     ]
   ],
   "valorizara": [
@@ -42683,6 +43025,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title2",
       "art-8",
       "Artículo 8."
+    ],
+    [
+      "BOE-A-2017-1677",
+      "title3",
+      "art-32",
+      "Artículo 32. Internos calificados de peligrosidad extre"
     ]
   ],
   "validara": [
@@ -42983,6 +43331,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title3",
       "art-11",
       "Artículo 11. Condiciones de autorización."
+    ],
+    [
+      "BOE-A-2016-5530",
+      "title18",
+      "art-2-14",
+      "Artículo 2. Definiciones."
     ]
   ],
   "variada": [
@@ -43451,6 +43805,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title2",
       "art-12",
       "Artículo 12. Uso de leche cruda procedente de rebaños q"
+    ],
+    [
+      "BOE-A-2017-1370",
+      "title1",
+      "art-8",
+      "Artículo 8. Concesión, instrucción y pago."
     ]
   ],
   "vaciar": [
@@ -44161,6 +44521,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title9",
       "art-66",
       "Artículo 66. Modificación de la calificación de un medi"
+    ],
+    [
+      "BOE-A-2015-14028",
+      "title2",
+      "art-3",
+      "Artículo 3. Indicación, uso y autorización de dispensac"
     ]
   ],
   "vacunales": [

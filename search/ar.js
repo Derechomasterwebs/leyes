@@ -783,6 +783,18 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-4",
       "Artículo 4. Productos."
+    ],
+    [
+      "BOE-A-2017-2313",
+      "title3",
+      "art-47",
+      "Artículo 47. Seguridad de las instalaciones."
+    ],
+    [
+      "BOE-A-2017-2313",
+      "title4",
+      "art-58",
+      "Artículo 58. Polvorines superficiales y semienterrados."
     ]
   ],
   "artefacto": [
@@ -863,6 +875,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2017-2313",
+      "title2",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
     ]
   ],
   "arsenales": [
@@ -1353,6 +1371,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title8",
       "art-106",
       "Artículo 106. Bases y tipos de cotización a la Segurida"
+    ],
+    [
+      "BOE-A-2015-13207",
+      "title1",
+      "art-3",
+      "Artículo 3. Órganos competentes."
     ]
   ],
   "areas": [
@@ -6765,6 +6789,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-5",
       "Artículo 5. Actuaciones susceptibles de ayuda y caracte"
+    ],
+    [
+      "BOE-A-2016-6569",
+      "title2",
+      "art-3",
+      "Artículo 3. De las organizaciones de productores pesque"
     ]
   ],
   "armas": [
@@ -8731,6 +8761,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-13",
       "Artículo 13. Formación en protección radiológica."
+    ],
+    [
+      "BOE-A-2017-1370",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y presupuesto."
     ]
   ],
   "articule": [
@@ -14021,6 +14057,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title4",
       "articulo-septimo-modificacion-del-texto-refundido-de-la-ley-",
       "Artículo séptimo. Modificación del texto refundido de l"
+    ],
+    [
+      "BOE-A-2017-1674",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-3-2013-de-20-",
+      "Artículo único. Modificación de la Ley Orgánica 3/2013,"
     ]
   ],
   "archivados": [
@@ -18793,6 +18835,18 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title2",
       "art-13",
       "Artículo 13. Módulo económico de distribución de fondos"
+    ],
+    [
+      "BOE-A-2017-1677",
+      "title2",
+      "art-16",
+      "Artículo 16. Vigilancia interior."
+    ],
+    [
+      "BOE-A-2016-6474",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "arancel": [
@@ -21067,6 +21121,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title7",
       "art-70",
       "Artículo 70. Competencias exclusivas."
+    ],
+    [
+      "BOE-A-2016-11952",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones relativas a los productos y a "
     ]
   ],
   "arquitectonico": [
@@ -23179,6 +23239,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-3",
       "Artículo 3. Impartición de enseñanzas."
+    ],
+    [
+      "BOE-A-2015-13207",
+      "title2",
+      "art-5",
+      "Artículo 5. Certificado de nacionalidad española."
     ]
   ],
   "articulado": [
@@ -24063,6 +24129,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-1",
       "Artículo 1. Creación, finalidad y sede."
+    ],
+    [
+      "BOE-A-2016-7604",
+      "title6",
+      "art-20",
+      "Artículo 20. De la Presidencia del Consejo General."
     ]
   ],
   "artesanal": [
@@ -24209,6 +24281,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-4",
       "Artículo 4. Criterios de valoración."
+    ],
+    [
+      "BOE-A-2016-11475",
+      "title1",
+      "art-5",
+      "Artículo 5. Modificación de la Ley 38/1992, de 28 de di"
     ]
   ],
   "archiveros": [
@@ -25555,6 +25633,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title4",
       "art-45",
       "Artículo 45. Funciones del Consejo General."
+    ],
+    [
+      "BOE-A-2016-5530",
+      "title3",
+      "art-6",
+      "Artículo 6. Instrumentos de medida sometidos a control."
     ]
   ],
   "arbitrarse": [
@@ -25763,6 +25847,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-5",
       "Artículo 5. Autoridades competentes."
+    ],
+    [
+      "BOE-A-2016-7604",
+      "title9",
+      "art-31",
+      "Artículo 31. Ventanilla única."
     ]
   ],
   "armonizadas": [
@@ -26467,6 +26557,198 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title44",
       "art-20-8",
       "Artículo 20. Generalidades."
+    ],
+    [
+      "BOE-A-2017-2313",
+      "title2",
+      "art-5",
+      "Artículo 5. Obligaciones de los agentes económicos."
+    ],
+    [
+      "BOE-A-2017-2313",
+      "title2",
+      "art-10",
+      "Artículo 10. Presunción de conformidad del explosivo."
+    ],
+    [
+      "BOE-A-2017-2313",
+      "title5",
+      "art-106",
+      "Artículo 106. Etiquetado del explosivo."
+    ],
+    [
+      "BOE-A-2017-2313",
+      "title7",
+      "art-114",
+      "Artículo 114. Procedimiento en el caso de explosivos qu"
+    ],
+    [
+      "BOE-A-2017-2313",
+      "title7",
+      "art-115",
+      "Artículo 115. Procedimiento de salvaguardia de la Unión"
+    ],
+    [
+      "BOE-A-2016-5530",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2016-5530",
+      "title3",
+      "art-13",
+      "Artículo 13. Documentación técnica."
+    ],
+    [
+      "BOE-A-2016-5530",
+      "title3",
+      "art-14",
+      "Artículo 14. Normas armonizadas y documentos normativos"
+    ],
+    [
+      "BOE-A-2016-5530",
+      "title3",
+      "art-25",
+      "Artículo 25. Obligaciones de los fabricantes."
+    ],
+    [
+      "BOE-A-2016-5530",
+      "title3",
+      "art-36",
+      "Artículo 36. Procedimiento en el caso de instrumentos d"
+    ],
+    [
+      "BOE-A-2016-5530",
+      "title5",
+      "art-58",
+      "Artículo 58. Requisitos relativos a los organismos noti"
+    ],
+    [
+      "BOE-A-2016-5530",
+      "title5",
+      "art-60",
+      "Artículo 60. Presunción de conformidad de los organismo"
+    ],
+    [
+      "BOE-A-2016-5530",
+      "title5",
+      "art-65",
+      "Artículo 65. Obligaciones operativas de los organismos "
+    ],
+    [
+      "BOE-A-2016-5530",
+      "title6",
+      "art-3-2",
+      "Artículo 3. Módulo A1 Control interno de la producción "
+    ],
+    [
+      "BOE-A-2016-5530",
+      "title6",
+      "art-4-2",
+      "Artículo 4. Módulo A2: Control interno de la producción"
+    ],
+    [
+      "BOE-A-2016-5530",
+      "title6",
+      "art-5-2",
+      "Artículo 5. Modulo B: Examen de tipo."
+    ],
+    [
+      "BOE-A-2016-5530",
+      "title6",
+      "art-8-2",
+      "Artículo 8. Módulo C2: Conformidad con el tipo basada e"
+    ],
+    [
+      "BOE-A-2016-5530",
+      "title6",
+      "art-13-2",
+      "Artículo 13. Módulo F: Conformidad con el tipo basada e"
+    ],
+    [
+      "BOE-A-2016-5530",
+      "title6",
+      "art-14-2",
+      "Artículo 14. Módulo F1: Conformidad basada en la verifi"
+    ],
+    [
+      "BOE-A-2016-5530",
+      "title6",
+      "art-15-2",
+      "Artículo 15. Módulo G: Conformidad basada en la verific"
+    ],
+    [
+      "BOE-A-2016-5530",
+      "title6",
+      "art-16-2",
+      "Artículo 16. Módulo H: Conformidad basada en el pleno a"
+    ],
+    [
+      "BOE-A-2016-5530",
+      "title6",
+      "art-17-2",
+      "Artículo 17. Módulo H1: Conformidad basada en el pleno "
+    ],
+    [
+      "BOE-A-2016-5530",
+      "title9",
+      "art-3-5",
+      "Artículo 3. Generalidades."
+    ],
+    [
+      "BOE-A-2016-2578",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2016-2578",
+      "title3",
+      "art-13",
+      "Artículo 13. Fabricación en serie."
+    ],
+    [
+      "BOE-A-2016-2578",
+      "title9",
+      "art-28",
+      "Artículo 28. Presunción de conformidad."
+    ],
+    [
+      "BOE-A-2016-2578",
+      "title10",
+      "art-35",
+      "Artículo 35. Diseño y construcción de las embarcaciones"
+    ],
+    [
+      "BOE-A-2016-2578",
+      "title11",
+      "art-42",
+      "Artículo 42. Requisitos relativos a los organismos de e"
+    ],
+    [
+      "BOE-A-2016-2578",
+      "title11",
+      "art-43",
+      "Artículo 43. Presunción de conformidad."
+    ],
+    [
+      "BOE-A-2016-2578",
+      "title11",
+      "art-48",
+      "Artículo 48. Obligaciones operativas de los organismos "
+    ],
+    [
+      "BOE-A-2016-2578",
+      "title12",
+      "art-54",
+      "Artículo 54. Procedimiento en el caso de productos que "
+    ],
+    [
+      "BOE-A-2016-2578",
+      "title12",
+      "art-56",
+      "Artículo 56. Vigilancia del mercado, control de product"
     ]
   ],
   "arbitrar": [
@@ -26607,6 +26889,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title4",
       "art-45",
       "Artículo 45. Funciones del Consejo General."
+    ],
+    [
+      "BOE-A-2017-2063",
+      "title4",
+      "art-27",
+      "Artículo 27. Junta Rectora Autonómica o Territorial."
     ]
   ],
   "armonizada": [
@@ -27341,6 +27629,126 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title3",
       "art-5",
       "Artículo 5. Acreditación del cumplimiento de los requis"
+    ],
+    [
+      "BOE-A-2017-2313",
+      "title2",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2016-5530",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2016-5530",
+      "title3",
+      "art-7",
+      "Artículo 7. Fases del control metrológico del Estado."
+    ],
+    [
+      "BOE-A-2016-5530",
+      "title3",
+      "art-8",
+      "Artículo 8. Competencia y ejecución."
+    ],
+    [
+      "BOE-A-2016-5530",
+      "title3",
+      "art-10",
+      "Artículo 10. Evaluación de la conformidad."
+    ],
+    [
+      "BOE-A-2016-5530",
+      "title3",
+      "art-14",
+      "Artículo 14. Normas armonizadas y documentos normativos"
+    ],
+    [
+      "BOE-A-2016-5530",
+      "title5",
+      "art-53",
+      "Artículo 53. Incompatibilidades."
+    ],
+    [
+      "BOE-A-2016-5530",
+      "title6",
+      "art-1-2",
+      "Artículo 1. Generalidades."
+    ],
+    [
+      "BOE-A-2016-5530",
+      "title6",
+      "art-4-2",
+      "Artículo 4. Módulo A2: Control interno de la producción"
+    ],
+    [
+      "BOE-A-2016-5530",
+      "title6",
+      "art-5-2",
+      "Artículo 5. Modulo B: Examen de tipo."
+    ],
+    [
+      "BOE-A-2016-5530",
+      "title6",
+      "art-9-2",
+      "Artículo 9. Módulo D: Conformidad con el tipo basada en"
+    ],
+    [
+      "BOE-A-2016-5530",
+      "title6",
+      "art-10-2",
+      "Artículo 10. Módulo D1: Aseguramiento de la calidad del"
+    ],
+    [
+      "BOE-A-2016-5530",
+      "title6",
+      "art-11-2",
+      "Artículo 11. Módulo E: Conformidad con el tipo basada e"
+    ],
+    [
+      "BOE-A-2016-5530",
+      "title6",
+      "art-12-2",
+      "Artículo 12. Módulo E1: Aseguramiento de la calidad de "
+    ],
+    [
+      "BOE-A-2016-5530",
+      "title6",
+      "art-13-2",
+      "Artículo 13. Módulo F: Conformidad con el tipo basada e"
+    ],
+    [
+      "BOE-A-2016-5530",
+      "title6",
+      "art-16-2",
+      "Artículo 16. Módulo H: Conformidad basada en el pleno a"
+    ],
+    [
+      "BOE-A-2016-5530",
+      "title6",
+      "art-17-2",
+      "Artículo 17. Módulo H1: Conformidad basada en el pleno "
+    ],
+    [
+      "BOE-A-2016-2578",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2016-2578",
+      "title10",
+      "art-37",
+      "Artículo 37. Emisiones de escape."
+    ],
+    [
+      "BOE-A-2016-2578",
+      "title10",
+      "art-38",
+      "Artículo 38. Emisiones sonoras."
     ]
   ],
   "armadas": [
@@ -28913,6 +29321,48 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title2",
       "art-43",
       "Artículo 43. Efectos del pase a la situación de suspens"
+    ],
+    [
+      "BOE-A-2017-2313",
+      "title2",
+      "art-2",
+      "Artículo 2. Competencias administrativas."
+    ],
+    [
+      "BOE-A-2017-2313",
+      "title3",
+      "art-22",
+      "Artículo 22. Fabricación de explosivos."
+    ],
+    [
+      "BOE-A-2017-2313",
+      "title3",
+      "art-31",
+      "Artículo 31. Certificado de idoneidad y puesta en march"
+    ],
+    [
+      "BOE-A-2017-2313",
+      "title3",
+      "art-32",
+      "Artículo 32. Inspecciones de las fábricas en materia de"
+    ],
+    [
+      "BOE-A-2017-2313",
+      "title10",
+      "art-147",
+      "Artículo 147. Normas generales."
+    ],
+    [
+      "BOE-A-2017-1150",
+      "title3",
+      "art-8",
+      "Artículo 8. Revisión periódica y predeterminada de prec"
+    ],
+    [
+      "BOE-A-2017-1150",
+      "title3",
+      "art-9",
+      "Artículo 9. Revisión periódica y predeterminada de prec"
     ]
   ],
   "aritmetico": [
@@ -29229,6 +29679,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-14",
       "Artículo 14. Autonomía de los centros."
+    ],
+    [
+      "BOE-A-2015-14082",
+      "title2",
+      "art-4",
+      "Artículo 4. Consentimiento informado."
     ]
   ],
   "arquitectura": [
@@ -34115,6 +34571,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2016-6846",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "arrendamientos": [
@@ -36367,6 +36829,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-10",
       "Artículo 10. Características de las cualificaciones de "
+    ],
+    [
+      "BOE-A-2015-13207",
+      "title3",
+      "art-24",
+      "Artículo 24. Requisitos para obtener la condición de Be"
     ]
   ],
   "arroz": [
@@ -37521,6 +37989,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title44",
       "art-21-7",
       "Artículo 21. Productos inflamables."
+    ],
+    [
+      "BOE-A-2017-1935",
+      "title1",
+      "art-13",
+      "Artículo 13. Otros requisitos que deben cumplirse duran"
     ]
   ],
   "arrienden": [
@@ -38371,6 +38845,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-6",
       "Artículo 6. Sistema de información oncológica de radiot"
+    ],
+    [
+      "BOE-A-2017-2313",
+      "title10",
+      "art-153",
+      "Artículo 153. Guía de circulación."
     ]
   ],
   "armonia": [
@@ -38887,6 +39367,24 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title5",
       "art-36",
       "Artículo 36. Asientos electrónicos."
+    ],
+    [
+      "BOE-A-2017-2313",
+      "title3",
+      "art-34",
+      "Artículo 34. Registro de inspecciones."
+    ],
+    [
+      "BOE-A-2017-2313",
+      "title4",
+      "art-83",
+      "Artículo 83. Registro de inspecciones."
+    ],
+    [
+      "BOE-A-2015-14082",
+      "title9",
+      "art-43",
+      "Artículo 43. Contenido y conservación del archivo maest"
     ]
   ],
   "armado": [
@@ -39689,6 +40187,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title3",
       "art-10",
       "Artículo 10. Requisitos y documentación necesaria para "
+    ],
+    [
+      "BOE-A-2017-1677",
+      "title4",
+      "art-42",
+      "Artículo 42. El trabajo penitenciario."
     ]
   ],
   "artesanas": [
@@ -40489,6 +40993,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-1-2005-de-9-de-marzo-p",
       "Artículo único. Modificación de la Ley 1/2005, de 9 de "
+    ],
+    [
+      "BOE-A-2016-5530",
+      "title6",
+      "art-1-2",
+      "Artículo 1. Generalidades."
     ]
   ],
   "aragones": [
@@ -41447,6 +41957,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-3",
       "Artículo 3. Financiación."
+    ],
+    [
+      "BOE-A-2016-5530",
+      "title8",
+      "art-6-4",
+      "Artículo 6. Identificaciones."
     ]
   ],
   "aragoneses": [
@@ -44375,6 +44891,18 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title3",
       "art-11",
       "Artículo 11. Inspección de la sujeción de la carga."
+    ],
+    [
+      "BOE-A-2016-5530",
+      "title7",
+      "art-3-3",
+      "Artículo 3. Requisitos esenciales."
+    ],
+    [
+      "BOE-A-2016-888",
+      "title1",
+      "art-4",
+      "Artículo 4. Producción de patata de siembra."
     ]
   ],
   "armonizara": [
@@ -45201,6 +45729,18 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title16",
       "art-5-6",
       "Artículo 5. Características generales de los almacenes."
+    ],
+    [
+      "BOE-A-2016-6569",
+      "title2",
+      "art-3",
+      "Artículo 3. De las organizaciones de productores pesque"
+    ],
+    [
+      "BOE-A-2016-5530",
+      "title17",
+      "art-2-13",
+      "Artículo 2. Definiciones."
     ]
   ],
   "arboladas": [
@@ -45387,6 +45927,18 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2017-2313",
+      "title3",
+      "art-47",
+      "Artículo 47. Seguridad de las instalaciones."
+    ],
+    [
+      "BOE-A-2017-2313",
+      "title4",
+      "art-59",
+      "Artículo 59. Polvorines subterráneos."
     ]
   ],
   "arqueos": [
@@ -45431,6 +45983,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title3",
       "art-33",
       "Artículo 33. Ayudas a los servicios de transporte marít"
+    ],
+    [
+      "BOE-A-2016-7604",
+      "title6",
+      "art-24",
+      "Artículo 24. De la Tesorería."
     ]
   ],
   "arc": [
@@ -46227,6 +46785,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title2",
       "art-30",
       "Artículo 30. Desarrollo del procedimiento de acreditaci"
+    ],
+    [
+      "BOE-A-2017-1935",
+      "title1",
+      "art-13",
+      "Artículo 13. Otros requisitos que deben cumplirse duran"
     ]
   ],
   "argumentar": [
@@ -46375,6 +46939,30 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title2",
       "art-3",
       "Artículo 3. Permisos para investigación o conservación "
+    ],
+    [
+      "BOE-A-2017-2313",
+      "title2",
+      "art-6",
+      "Artículo 6. Entidades colaboradoras de la Administració"
+    ],
+    [
+      "BOE-A-2017-2313",
+      "title7",
+      "art-114",
+      "Artículo 114. Procedimiento en el caso de explosivos qu"
+    ],
+    [
+      "BOE-A-2016-12273",
+      "title1",
+      "art-25",
+      "Artículo 25. Procedimiento en el caso de equipos marino"
+    ],
+    [
+      "BOE-A-2016-5530",
+      "title3",
+      "art-36",
+      "Artículo 36. Procedimiento en el caso de instrumentos d"
     ]
   ],
   "articulo134": [
@@ -47551,6 +48139,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title9",
       "art-61",
       "Artículo 61. Recursos económicos del Colegio."
+    ],
+    [
+      "BOE-A-2017-2063",
+      "title3",
+      "art-6",
+      "Artículo 6. Funciones."
     ]
   ],
   "aridas": [
@@ -47751,6 +48345,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-7",
       "Artículo 7. Etiquetado de estuches y embalajes de huevo"
+    ],
+    [
+      "BOE-A-2016-11952",
+      "title1",
+      "art-5",
+      "Artículo 5. Otros ingredientes."
     ]
   ],
   "arbitre": [
@@ -47839,6 +48439,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title6",
       "art-66",
       "Artículo 66."
+    ],
+    [
+      "BOE-A-2016-5530",
+      "title19",
+      "art-2-15",
+      "Artículo 2. Definiciones."
     ]
   ],
   "arista": [
@@ -49481,6 +50087,18 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title3",
       "art-11",
       "Artículo 11. Inspección de la sujeción de la carga."
+    ],
+    [
+      "BOE-A-2017-2313",
+      "title4",
+      "art-76",
+      "Artículo 76. Polvorines de productos terminados y de co"
+    ],
+    [
+      "BOE-A-2017-1674",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-3-2013-de-20-",
+      "Artículo único. Modificación de la Ley Orgánica 3/2013,"
     ]
   ],
   "arrendar": [
@@ -51333,6 +51951,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-10",
       "Artículo 10. Solicitudes."
+    ],
+    [
+      "BOE-A-2017-2313",
+      "title3",
+      "art-47",
+      "Artículo 47. Seguridad de las instalaciones."
     ]
   ],
   "armazon": [
@@ -52371,6 +52995,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title3",
       "art-9",
       "Artículo 9. Obras audiovisuales europeas objeto de la o"
+    ],
+    [
+      "BOE-A-2015-13207",
+      "title2",
+      "art-7",
+      "Artículo 7. Procedimiento de calificación efectuado por"
     ]
   ],
   "arabe": [
@@ -52521,6 +53151,18 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title4",
       "art-25",
       "Artículo 25. Elaboración artesana de los derivados cárn"
+    ],
+    [
+      "BOE-A-2016-11952",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones relativas a los productos y a "
+    ],
+    [
+      "BOE-A-2016-11952",
+      "title1",
+      "art-7",
+      "Artículo 7. Información alimentaria facilitada al consu"
     ]
   ],
   "arredramiento": [
@@ -52675,6 +53317,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title3",
       "art-46",
       "Artículo 46. Conciencia informativa e investigaciones."
+    ],
+    [
+      "BOE-A-2017-2313",
+      "title9",
+      "art-141",
+      "Artículo 141. Disposiciones generales."
     ]
   ],
   "articulo102": [
@@ -52943,6 +53591,24 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title2",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2017-2313",
+      "title2",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2016-5530",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2016-2578",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "arbitra": [
@@ -53013,6 +53679,30 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-15",
       "Artículo 15. Regulación de usos que puedan dar lugar a "
+    ],
+    [
+      "BOE-A-2017-2313",
+      "title4",
+      "art-76",
+      "Artículo 76. Polvorines de productos terminados y de co"
+    ],
+    [
+      "BOE-A-2017-2313",
+      "title4",
+      "art-91",
+      "Artículo 91. Polvorines auxiliares asociados a fábricas"
+    ],
+    [
+      "BOE-A-2016-5530",
+      "title7",
+      "art-5-3",
+      "Artículo 5. Reproducibilidad."
+    ],
+    [
+      "BOE-A-2016-5530",
+      "title7",
+      "art-6-3",
+      "Artículo 6. Repetibilidad."
     ]
   ],
   "arbitrarias": [
@@ -53445,6 +54135,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "articulo-primero-modificacion-del-reglamento-de-armas-aproba",
       "Artículo primero. Modificación del Reglamento de Armas,"
+    ],
+    [
+      "BOE-A-2017-1677",
+      "title3",
+      "art-25",
+      "Artículo 25. Traslado de personal interno por razones e"
     ]
   ],
   "artificieros": [
@@ -53561,6 +54257,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title4",
       "art-46",
       "Art. 46. Clasificación."
+    ],
+    [
+      "BOE-A-2017-2313",
+      "title2",
+      "art-8",
+      "Artículo 8. Divisiones de riesgo."
     ]
   ],
   "arreglos": [
@@ -53689,6 +54391,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2017-913",
+      "title1",
+      "art-6",
+      "Artículo 6. Solicitudes."
     ]
   ],
   "arroyo": [
@@ -54733,6 +55441,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title5",
       "art-67",
       "Artículo 67. Trámites especiales para el ejercicio de l"
+    ],
+    [
+      "BOE-A-2017-1674",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-3-2013-de-20-",
+      "Artículo único. Modificación de la Ley Orgánica 3/2013,"
     ]
   ],
   "armonizaciones": [
@@ -54921,6 +55635,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title3",
       "art-11",
       "Artículo 11. Transporte colectivo de personas."
+    ],
+    [
+      "BOE-A-2016-888",
+      "title1",
+      "art-4",
+      "Artículo 4. Producción de patata de siembra."
     ]
   ],
   "arcen": [
@@ -55495,6 +56215,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title4",
       "art-30",
       "Artículo 30. Competencias."
+    ],
+    [
+      "BOE-A-2016-7604",
+      "title8",
+      "art-30",
+      "Artículo 30. Presupuesto del Consejo General."
     ]
   ],
   "aromatizar": [
@@ -55523,6 +56249,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-13",
       "Artículo 13. Información alimentaria facilitada al cons"
+    ],
+    [
+      "BOE-A-2016-11952",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones relativas a los productos y a "
     ]
   ],
   "arrendaticio": [
@@ -56463,6 +57195,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2016-11952",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones relativas a los productos y a "
     ]
   ],
   "aromatizado": [
@@ -56733,6 +57471,18 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "articulo-primero-modificacion-del-reglamento-de-armas-aproba",
       "Artículo primero. Modificación del Reglamento de Armas,"
+    ],
+    [
+      "BOE-A-2017-2313",
+      "title6",
+      "art-109",
+      "Artículo 109. Personas autorizadas para la comercializa"
+    ],
+    [
+      "BOE-A-2017-2313",
+      "title6",
+      "art-111",
+      "Artículo 111. Autorizaciones de comercialización."
     ]
   ],
   "arrendarlo": [
@@ -56793,6 +57543,48 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title33",
       "art-20-6",
       "Artículo 20. Cargaderos."
+    ]
+  ],
+  "artesanias": [
+    [
+      "BOE-A-2017-2309",
+      "title2",
+      "art-6",
+      "Artículo 6. Relación de cualificaciones y unidades de c"
+    ]
+  ],
+  "artillero": [
+    [
+      "BOE-A-2017-2313",
+      "title8",
+      "art-118",
+      "Artículo 118. Consumidores de explosivos."
+    ],
+    [
+      "BOE-A-2017-2313",
+      "title8",
+      "art-119",
+      "Artículo 119. Autorización para la utilización de explo"
+    ],
+    [
+      "BOE-A-2017-2313",
+      "title8",
+      "art-124",
+      "Artículo 124. Personal que interviene en el manejo y co"
+    ],
+    [
+      "BOE-A-2017-2313",
+      "title8",
+      "art-125",
+      "Artículo 125. Voladuras y utilización de explosivos."
+    ]
+  ],
+  "artilleros": [
+    [
+      "BOE-A-2017-2313",
+      "title8",
+      "art-124",
+      "Artículo 124. Personal que interviene en el manejo y co"
     ]
   ]
 };

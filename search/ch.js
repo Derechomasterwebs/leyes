@@ -727,6 +727,12 @@ window.BOE_SEARCH_SHARDS["ch"] = {
       "title12",
       "art-8-3",
       "Artículo 8. Construcción de recipientes, equipos y tube"
+    ],
+    [
+      "BOE-A-2016-2578",
+      "title9",
+      "art-32",
+      "Artículo 32. Reglas y condiciones para la colocación de"
     ]
   ],
   "chocolaterias": [
@@ -989,6 +995,48 @@ window.BOE_SEARCH_SHARDS["ch"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2017-2313",
+      "title4",
+      "art-76",
+      "Artículo 76. Polvorines de productos terminados y de co"
+    ],
+    [
+      "BOE-A-2016-7303",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2016-7303",
+      "title1",
+      "art-4",
+      "Artículo 4. Disposiciones encaminadas a evitar o reduci"
+    ],
+    [
+      "BOE-A-2016-7303",
+      "title1",
+      "art-5",
+      "Artículo 5. Valores límite de exposición y niveles de a"
+    ],
+    [
+      "BOE-A-2016-5530",
+      "title20",
+      "art-1-16",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2016-5530",
+      "title20",
+      "art-2-16",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2016-2578",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "chocolate": [
@@ -1475,6 +1523,12 @@ window.BOE_SEARCH_SHARDS["ch"] = {
       "title6",
       "art-253",
       "Artículo 253."
+    ],
+    [
+      "BOE-A-2016-2578",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "chispas": [
@@ -1567,6 +1621,18 @@ window.BOE_SEARCH_SHARDS["ch"] = {
       "title14",
       "art-22-2",
       "Artículo 22. Trasvase a/o desde equipos de transporte."
+    ],
+    [
+      "BOE-A-2017-2313",
+      "title3",
+      "art-46",
+      "Artículo 46. Funcionamiento, personal, señalización y l"
+    ],
+    [
+      "BOE-A-2016-7303",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "choque": [
@@ -1629,6 +1695,12 @@ window.BOE_SEARCH_SHARDS["ch"] = {
       "title21",
       "art-22-3",
       "Artículo 22. Recipientes semi-móviles."
+    ],
+    [
+      "BOE-A-2017-2313",
+      "title5",
+      "art-101",
+      "Artículo 101. Frases obligatorias."
     ]
   ],
   "chera": [
@@ -1797,6 +1869,12 @@ window.BOE_SEARCH_SHARDS["ch"] = {
       "title11",
       "art-50",
       "Artículo 50. Operación y mantenimiento."
+    ],
+    [
+      "BOE-A-2016-2578",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "chanclas": [
@@ -2587,6 +2665,18 @@ window.BOE_SEARCH_SHARDS["ch"] = {
       "title10",
       "art-46",
       "Artículo 46. Almacenamiento de líquidos de la subclase "
+    ],
+    [
+      "BOE-A-2017-2313",
+      "title3",
+      "art-46",
+      "Artículo 46. Funcionamiento, personal, señalización y l"
+    ],
+    [
+      "BOE-A-2017-2313",
+      "title3",
+      "art-50",
+      "Artículo 50. Transporte en la fábrica."
     ]
   ],
   "chiqueros": [
@@ -2839,6 +2929,20 @@ window.BOE_SEARCH_SHARDS["ch"] = {
       "title1",
       "art-4",
       "Artículo 4. Conceptos subvencionables."
+    ]
+  ],
+  "chafea": [
+    [
+      "BOE-A-2017-913",
+      "title1",
+      "art-3",
+      "Artículo 3. Presentación de las solicitudes y selección"
+    ],
+    [
+      "BOE-A-2017-913",
+      "title1",
+      "art-6",
+      "Artículo 6. Solicitudes."
     ]
   ]
 };

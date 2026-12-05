@@ -4767,6 +4767,12 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title5",
       "art-44",
       "Artículo 44. Anotación y cancelación de las sanciones."
+    ],
+    [
+      "BOE-A-2017-1674",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-3-2013-de-20-",
+      "Artículo único. Modificación de la Ley Orgánica 3/2013,"
     ]
   ],
   "gozan": [
@@ -5533,6 +5539,12 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title5",
       "art-48",
       "Artículo 48. Composición y competencias."
+    ],
+    [
+      "BOE-A-2017-2063",
+      "title8",
+      "art-49",
+      "Artículo 49. Comité de Deontología. Composición y compe"
     ]
   ],
   "gocen": [
@@ -6033,6 +6045,18 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title2",
       "articulo-segundo-modificacion-de-la-ley-10-2010-de-28-de-abr",
       "Artículo segundo. Modificación de la Ley 10/2010, de 28"
+    ],
+    [
+      "BOE-A-2017-2313",
+      "title3",
+      "art-53",
+      "Artículo 53. Controles de entrada y salida."
+    ],
+    [
+      "BOE-A-2017-2313",
+      "title4",
+      "art-87",
+      "Artículo 87. Controles de entrada y salida"
     ]
   ],
   "gob": [
@@ -6677,6 +6701,54 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title1",
       "art-9",
       "Artículo 9. Procedimiento de concesión."
+    ],
+    [
+      "BOE-A-2017-913",
+      "title1",
+      "art-5",
+      "Artículo 5. Selección de los organismos de ejecución y "
+    ],
+    [
+      "BOE-A-2017-913",
+      "title1",
+      "art-6",
+      "Artículo 6. Solicitudes."
+    ],
+    [
+      "BOE-A-2017-913",
+      "title1",
+      "art-8",
+      "Artículo 8. Celebración de contratos."
+    ],
+    [
+      "BOE-A-2017-913",
+      "title1",
+      "art-10",
+      "Artículo 10. Pago de anticipo.069."
+    ],
+    [
+      "BOE-A-2017-913",
+      "title1",
+      "art-11",
+      "Artículo 11. Solicitudes de pagos intermedios."
+    ],
+    [
+      "BOE-A-2017-913",
+      "title1",
+      "art-12",
+      "Artículo 12. Solicitud de pago del saldo."
+    ],
+    [
+      "BOE-A-2016-10461",
+      "title1",
+      "art-15",
+      "Artículo 15. Instrucción y resolución."
+    ],
+    [
+      "BOE-A-2016-6166",
+      "title1",
+      "art-7",
+      "Artículo 7. Iniciación del procedimiento."
     ]
   ],
   "goya": [
@@ -7582,6 +7654,12 @@ window.BOE_SEARCH_SHARDS["go"] = {
     ],
     [
       "BOE-A-2017-8618",
+      "title2",
+      "art-6",
+      "Artículo 6. Cuantías adicionales."
+    ],
+    [
+      "BOE-A-2016-6846",
       "title2",
       "art-6",
       "Artículo 6. Cuantías adicionales."
@@ -8639,6 +8717,12 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title1",
       "art-10",
       "Artículo 10. Zonas y períodos permitidos de navegación."
+    ],
+    [
+      "BOE-A-2017-2313",
+      "title10",
+      "art-171",
+      "Artículo 171. Competencias en transporte fluvial y emba"
     ]
   ],
   "gotas": [
@@ -8927,6 +9011,14 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title2",
       "art-8",
       "Artículo 8. Prospectiva del título en el sector o secto"
+    ]
+  ],
+  "gondolas": [
+    [
+      "BOE-A-2016-2578",
+      "title1",
+      "art-3",
+      "Artículo 3. Exclusiones."
     ]
   ]
 };

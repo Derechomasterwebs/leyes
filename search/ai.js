@@ -2501,6 +2501,12 @@ window.BOE_SEARCH_SHARDS["ai"] = {
       "title40",
       "art-20-7",
       "Artículo 20. Recipientes de almacenamiento."
+    ],
+    [
+      "BOE-A-2016-11951",
+      "title1",
+      "art-5",
+      "Artículo 5. Información alimentaria."
     ]
   ],
   "aisladamente": [
@@ -3585,6 +3591,12 @@ window.BOE_SEARCH_SHARDS["ai"] = {
       "title4",
       "articulo-sexto-modificacion-de-la-ley-45-1999-de-29-de-novie",
       "Artículo sexto. Modificación de la Ley 45/1999, de 29 d"
+    ],
+    [
+      "BOE-A-2017-2313",
+      "title10",
+      "art-175",
+      "Artículo 175. Zona de carga y descarga."
     ]
   ],
   "aisladas": [
@@ -4085,6 +4097,12 @@ window.BOE_SEARCH_SHARDS["ai"] = {
       "title1",
       "art-6",
       "Artículo 6. Requisitos generales y contenido de los pro"
+    ],
+    [
+      "BOE-A-2016-888",
+      "title1",
+      "art-4",
+      "Artículo 4. Producción de patata de siembra."
     ]
   ],
   "aislando": [
@@ -4661,6 +4679,12 @@ window.BOE_SEARCH_SHARDS["ai"] = {
       "title40",
       "art-20-7",
       "Artículo 20. Recipientes de almacenamiento."
+    ],
+    [
+      "BOE-A-2017-2313",
+      "title4",
+      "art-59",
+      "Artículo 59. Polvorines subterráneos."
     ]
   ],
   "aires": [
@@ -4891,6 +4915,12 @@ window.BOE_SEARCH_SHARDS["ai"] = {
       "title4",
       "art-180",
       "Artículo 180. Condiciones que se imponen en la autoriza"
+    ],
+    [
+      "BOE-A-2016-888",
+      "title1",
+      "art-4",
+      "Artículo 4. Producción de patata de siembra."
     ]
   ],
   "aireacion": [
@@ -4929,6 +4959,18 @@ window.BOE_SEARCH_SHARDS["ai"] = {
       "title16",
       "art-5-6",
       "Artículo 5. Características generales de los almacenes."
+    ],
+    [
+      "BOE-A-2017-2313",
+      "title4",
+      "art-76",
+      "Artículo 76. Polvorines de productos terminados y de co"
+    ],
+    [
+      "BOE-A-2017-2313",
+      "title4",
+      "art-91",
+      "Artículo 91. Polvorines auxiliares asociados a fábricas"
     ]
   ],
   "aitat": [
@@ -5037,6 +5079,12 @@ window.BOE_SEARCH_SHARDS["ai"] = {
       "title12",
       "art-8-3",
       "Artículo 8. Construcción de recipientes, equipos y tube"
+    ],
+    [
+      "BOE-A-2016-7303",
+      "title1",
+      "art-4",
+      "Artículo 4. Disposiciones encaminadas a evitar o reduci"
     ]
   ],
   "aireado": [
@@ -5129,6 +5177,12 @@ window.BOE_SEARCH_SHARDS["ai"] = {
       "title1",
       "art-10",
       "Artículo 10. Alta de los sujetos obligados."
+    ],
+    [
+      "BOE-A-2016-3652",
+      "title1",
+      "art-4",
+      "Artículo 4. Control."
     ]
   ],
   "aisle": [

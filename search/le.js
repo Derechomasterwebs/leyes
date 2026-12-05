@@ -265,6 +265,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title3",
       "art-47",
       "Artículo 47. Calificación de las infracciones."
+    ],
+    [
+      "BOE-A-2016-5530",
+      "title3",
+      "art-6",
+      "Artículo 6. Instrumentos de medida sometidos a control."
     ]
   ],
   "lecho": [
@@ -2853,6 +2859,18 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "art-8",
       "Artículo 8. Secretaría de la Junta de Planificación y E"
+    ],
+    [
+      "BOE-A-2016-12273",
+      "title1",
+      "art-24",
+      "Artículo 24. Marco de vigilancia del mercado de la Unió"
+    ],
+    [
+      "BOE-A-2016-7604",
+      "title6",
+      "art-20",
+      "Artículo 20. De la Presidencia del Consejo General."
     ]
   ],
   "legales": [
@@ -11723,6 +11741,48 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title3",
       "articulo-quinto-modificacion-del-real-decreto-ley-9-2014-de-",
       "Artículo quinto. Modificación del Real Decreto-ley 9/20"
+    ],
+    [
+      "BOE-A-2017-2313",
+      "title2",
+      "art-20",
+      "Artículo 20. Marcado CE."
+    ],
+    [
+      "BOE-A-2017-2313",
+      "title5",
+      "art-105",
+      "Artículo 105. Garantía del etiquetado."
+    ],
+    [
+      "BOE-A-2017-2313",
+      "title5",
+      "art-106",
+      "Artículo 106. Etiquetado del explosivo."
+    ],
+    [
+      "BOE-A-2016-12273",
+      "title1",
+      "art-9",
+      "Artículo 9. Reglas y condiciones para la colocación de "
+    ],
+    [
+      "BOE-A-2016-5530",
+      "title3",
+      "art-12",
+      "Artículo 12. Comercialización y puesta en servicio."
+    ],
+    [
+      "BOE-A-2016-5530",
+      "title8",
+      "art-1-4",
+      "Artículo 1. Marcados de conformidad."
+    ],
+    [
+      "BOE-A-2016-2578",
+      "title9",
+      "art-32",
+      "Artículo 32. Reglas y condiciones para la colocación de"
     ]
   ],
   "legitimo": [
@@ -13769,6 +13829,30 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title3",
       "art-7",
       "Artículo 7. Estudios comprendidos."
+    ],
+    [
+      "BOE-A-2016-6846",
+      "title3",
+      "art-7",
+      "Artículo 7. Estudios comprendidos."
+    ],
+    [
+      "BOE-A-2015-14263",
+      "title3",
+      "art-19",
+      "Artículo 19. Funciones de las Oficinas de Asistencia a "
+    ],
+    [
+      "BOE-A-2015-14263",
+      "title3",
+      "art-21",
+      "Artículo 21. La atención jurídica."
+    ],
+    [
+      "BOE-A-2015-14082",
+      "title11",
+      "art-48",
+      "Artículo 48. Procedimiento para la publicación de un es"
     ]
   ],
   "lectivos": [
@@ -14032,6 +14116,18 @@ window.BOE_SEARCH_SHARDS["le"] = {
     ],
     [
       "BOE-A-2017-8618",
+      "title2",
+      "art-4",
+      "Artículo 4. Cuantías de las becas y ayudas al estudio d"
+    ],
+    [
+      "BOE-A-2016-6846",
+      "title2",
+      "art-3",
+      "Artículo 3. Cuantías de las becas y ayudas al estudio d"
+    ],
+    [
+      "BOE-A-2016-6846",
       "title2",
       "art-4",
       "Artículo 4. Cuantías de las becas y ayudas al estudio d"
@@ -14801,6 +14897,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "art-3",
       "Artículo 3. La Delegación del Gobierno para la Violenci"
+    ],
+    [
+      "BOE-A-2016-10461",
+      "title1",
+      "art-17",
+      "Artículo 17. Control de subvenciones."
     ]
   ],
   "lesiona": [
@@ -15033,6 +15135,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title3",
       "art-11",
       "Artículo 11. Derechos de los colegiados. Derechos de la"
+    ],
+    [
+      "BOE-A-2017-2063",
+      "title5",
+      "art-40",
+      "Artículo 40. Derechos de los colegiados."
     ]
   ],
   "legitimados": [
@@ -19467,6 +19575,18 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title4",
       "art-64",
       "Artículo 64. Eficacia de los acuerdos."
+    ],
+    [
+      "BOE-A-2017-1674",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-3-2013-de-20-",
+      "Artículo único. Modificación de la Ley Orgánica 3/2013,"
+    ],
+    [
+      "BOE-A-2016-7604",
+      "title9",
+      "art-31",
+      "Artículo 31. Ventanilla única."
     ]
   ],
   "legitima": [
@@ -20971,6 +21091,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-21-2013-de-9-de-diciem",
       "Artículo único. Modificación de la Ley 21/2013, de 9 de"
+    ],
+    [
+      "BOE-A-2016-5530",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "legislativas": [
@@ -24199,6 +24325,24 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title3",
       "art-40",
       "Artículo 40. Recursos económicos."
+    ],
+    [
+      "BOE-A-2016-11954",
+      "title1",
+      "articulo-primero-modificacion-del-real-decreto-1514-2007-de-",
+      "Artículo primero. Modificación del Real Decreto 1514/20"
+    ],
+    [
+      "BOE-A-2016-11954",
+      "title1",
+      "articulo-segundo-modificacion-del-real-decreto-1515-2007-de-",
+      "Artículo segundo. Modificación del Real Decreto 1515/20"
+    ],
+    [
+      "BOE-A-2016-7604",
+      "title8",
+      "art-30",
+      "Artículo 30. Presupuesto del Consejo General."
     ]
   ],
   "lesivas": [
@@ -27525,6 +27669,36 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title2",
       "art-1",
       "Artículo 1. Objeto y ámbito de aplicación material."
+    ],
+    [
+      "BOE-A-2017-2313",
+      "title2",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2016-7156",
+      "title2",
+      "art-2",
+      "Artículo 2. Definición de demasías."
+    ],
+    [
+      "BOE-A-2016-7156",
+      "title3",
+      "art-4",
+      "Artículo 4. Definición de demasías."
+    ],
+    [
+      "BOE-A-2016-5530",
+      "title3",
+      "art-14",
+      "Artículo 14. Normas armonizadas y documentos normativos"
+    ],
+    [
+      "BOE-A-2015-13207",
+      "title2",
+      "art-10",
+      "Artículo 10. Requisitos para la coproducción."
     ]
   ],
   "leve": [
@@ -31479,6 +31653,24 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "art-18",
       "Artículo 18. Delimitación de la ayuda."
+    ],
+    [
+      "BOE-A-2017-1370",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y presupuesto."
+    ],
+    [
+      "BOE-A-2017-1370",
+      "title1",
+      "art-3",
+      "Artículo 3. Beneficiarios."
+    ],
+    [
+      "BOE-A-2017-1370",
+      "title1",
+      "art-4",
+      "Artículo 4. Importe de la ayuda."
     ]
   ],
   "legibilidad": [
@@ -31595,6 +31787,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "art-5",
       "Artículo 5. Pesaje, clasificación y marcado."
+    ],
+    [
+      "BOE-A-2017-2313",
+      "title2",
+      "art-20",
+      "Artículo 20. Marcado CE."
     ]
   ],
   "lectora": [
@@ -31877,6 +32075,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title6",
       "art-62",
       "Artículo 62."
+    ],
+    [
+      "BOE-A-2015-14082",
+      "title10",
+      "art-45",
+      "Artículo 45. Procedimiento de inspección."
     ]
   ],
   "letrada": [
@@ -36117,6 +36321,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title11",
       "art-85",
       "Artículo 85. Recursos económicos de los Colegios de la "
+    ],
+    [
+      "BOE-A-2017-2063",
+      "title3",
+      "art-5",
+      "Artículo 5. Fines."
     ]
   ],
   "lectivo": [
@@ -36411,6 +36621,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title2",
       "art-13",
       "Artículo 13. Uso de leche cruda que supera los parámetr"
+    ],
+    [
+      "BOE-A-2017-1674",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-3-2013-de-20-",
+      "Artículo único. Modificación de la Ley Orgánica 3/2013,"
     ]
   ],
   "legalizada": [
@@ -36493,6 +36709,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title32",
       "art-730",
       "Artículo 730."
+    ],
+    [
+      "BOE-A-2016-5530",
+      "title7",
+      "art-13-3",
+      "Artículo 13. Indicación del resultado."
     ]
   ],
   "leida": [
@@ -36799,6 +37021,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title5",
       "art-17",
       "Artículo 17. Deber de colaboración."
+    ],
+    [
+      "BOE-A-2017-1674",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-3-2013-de-20-",
+      "Artículo único. Modificación de la Ley Orgánica 3/2013,"
     ]
   ],
   "legatarios": [
@@ -37609,6 +37837,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title2",
       "art-13",
       "Artículo 13. Módulo económico de distribución de fondos"
+    ],
+    [
+      "BOE-A-2016-6846",
+      "title2",
+      "art-3",
+      "Artículo 3. Cuantías de las becas y ayudas al estudio d"
     ]
   ],
   "lechos": [
@@ -38089,6 +38323,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "art-8",
       "Artículo 8. Secretaría General Técnica."
+    ],
+    [
+      "BOE-A-2017-2063",
+      "title6",
+      "art-42",
+      "Artículo 42. Recursos económicos."
     ]
   ],
   "leon": [
@@ -39993,6 +40233,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title5",
       "art-13-5",
       "Artículo 13. Cimentaciones."
+    ],
+    [
+      "BOE-A-2016-5530",
+      "title9",
+      "art-5-5",
+      "Artículo 5. Requisitos iniciales comunes."
     ]
   ],
   "leyenda": [
@@ -40169,6 +40415,18 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title4",
       "art-17",
       "Artículo 17. Distancia entre instalaciones en general."
+    ],
+    [
+      "BOE-A-2016-11951",
+      "title1",
+      "art-5",
+      "Artículo 5. Información alimentaria."
+    ],
+    [
+      "BOE-A-2016-5530",
+      "title8",
+      "art-4-4",
+      "Artículo 4. Uso restrictivo."
     ]
   ],
   "ler": [
@@ -40563,6 +40821,36 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title2",
       "art-7",
       "Artículo 7. Identificación y marcado de las canales."
+    ],
+    [
+      "BOE-A-2016-11480",
+      "title1",
+      "art-4",
+      "Artículo 4. Etiquetado."
+    ],
+    [
+      "BOE-A-2016-5530",
+      "title7",
+      "art-13-3",
+      "Artículo 13. Indicación del resultado."
+    ],
+    [
+      "BOE-A-2016-5530",
+      "title9",
+      "art-2-5",
+      "Artículo 2. Términos y definiciones."
+    ],
+    [
+      "BOE-A-2016-888",
+      "title1",
+      "art-5",
+      "Artículo 5. Precintado de la patata de siembra."
+    ],
+    [
+      "BOE-A-2015-14082",
+      "title9",
+      "art-43",
+      "Artículo 43. Contenido y conservación del archivo maest"
     ]
   ],
   "lenguajes": [
@@ -40971,6 +41259,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "art-5",
       "Artículo 5. Exenciones y bonificaciones."
+    ],
+    [
+      "BOE-A-2015-13207",
+      "title2",
+      "art-7",
+      "Artículo 7. Procedimiento de calificación efectuado por"
     ]
   ],
   "lex": [
@@ -42629,6 +42923,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "articulo-unico-aprobacion-de-la-norma-de-calidad-para-determ",
       "Artículo único. Aprobación de la Norma de calidad para "
+    ],
+    [
+      "BOE-A-2016-3652",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "lejias": [
@@ -42885,6 +43185,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title2",
       "art-3",
       "Artículo 3. Legislación reguladora."
+    ],
+    [
+      "BOE-A-2015-14082",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "lesionado": [
@@ -43211,6 +43517,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title3",
       "art-40",
       "Artículo 40."
+    ],
+    [
+      "BOE-A-2015-13872",
+      "title2",
+      "art-9",
+      "Artículo 9. Citación y realización de la pericia."
     ]
   ],
   "legitimaban": [
@@ -43601,6 +43913,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-17-2001-de-7-de-dici",
       "Artículo primero. Modificación de la Ley 17/2001, de 7 "
+    ],
+    [
+      "BOE-A-2016-11951",
+      "title1",
+      "art-3",
+      "Artículo 3. Materias primas y características. Otros in"
     ]
   ],
   "leporidos": [
@@ -43809,6 +44127,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title2",
       "art-21",
       "Artículo 21."
+    ],
+    [
+      "BOE-A-2017-1370",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y presupuesto."
     ]
   ],
   "lecheras": [
@@ -44459,6 +44783,48 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title5",
       "art-103",
       "Artículo 103. Reglas de aplicación del perjuicio estéti"
+    ],
+    [
+      "BOE-A-2015-13872",
+      "title2",
+      "art-4",
+      "Artículo 4. Solicitud."
+    ],
+    [
+      "BOE-A-2015-13872",
+      "title2",
+      "art-5",
+      "Artículo 5. Consentimiento y colaboración activa."
+    ],
+    [
+      "BOE-A-2015-13872",
+      "title2",
+      "art-7",
+      "Artículo 7. Admisión y recursos contra la denegación de"
+    ],
+    [
+      "BOE-A-2015-13872",
+      "title2",
+      "art-9",
+      "Artículo 9. Citación y realización de la pericia."
+    ],
+    [
+      "BOE-A-2015-13872",
+      "title2",
+      "art-10",
+      "Artículo 10. El informe pericial."
+    ],
+    [
+      "BOE-A-2015-13872",
+      "title2",
+      "art-11",
+      "Artículo 11. Contenido del informe."
+    ],
+    [
+      "BOE-A-2015-13872",
+      "title2",
+      "art-12",
+      "Artículo 12. Control de calidad y remisión a los intere"
     ]
   ],
   "led": [
@@ -44629,6 +44995,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "art-8",
       "Artículo 8. Prácticas permitidas en las diferentes cate"
+    ],
+    [
+      "BOE-A-2016-11952",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones relativas a los productos y a "
     ]
   ],
   "lechoso": [
@@ -44779,6 +45151,30 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ]
+  ],
+  "lentas": [
+    [
+      "BOE-A-2017-2313",
+      "title2",
+      "art-9",
+      "Artículo 9. Clasificación."
+    ]
+  ],
+  "leporidae": [
+    [
+      "BOE-A-2016-11132",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ]
+  ],
+  "lego": [
+    [
+      "BOE-A-2015-14082",
+      "title4",
+      "art-15",
+      "Artículo 15. Composición de los Comités de Ética de la "
     ]
   ]
 };

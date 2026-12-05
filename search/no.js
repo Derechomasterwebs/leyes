@@ -11787,6 +11787,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title4",
       "articulo-sexto-modificacion-de-la-ley-45-1999-de-29-de-novie",
       "Artículo sexto. Modificación de la Ley 45/1999, de 29 d"
+    ],
+    [
+      "BOE-A-2016-11738",
+      "title1",
+      "art-4",
+      "Artículo 4. Suministro de electricidad para el transpor"
     ]
   ],
   "normativas": [
@@ -18149,6 +18155,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title1",
       "art-3",
       "Artículo 3. Vigilancia de la cultura justa en la notifi"
+    ],
+    [
+      "BOE-A-2016-6474",
+      "title1",
+      "art-6",
+      "Artículo 6. Órgano instructor de los procedimientos."
     ]
   ],
   "notificacion": [
@@ -23929,6 +23941,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title1",
       "art-8",
       "Artículo 8. Efectos de la cancelación."
+    ],
+    [
+      "BOE-A-2016-5530",
+      "title3",
+      "art-36",
+      "Artículo 36. Procedimiento en el caso de instrumentos d"
     ]
   ],
   "notaria": [
@@ -28211,6 +28229,36 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title4",
       "articulo-sexto-modificacion-de-la-ley-45-1999-de-29-de-novie",
       "Artículo sexto. Modificación de la Ley 45/1999, de 29 d"
+    ],
+    [
+      "BOE-A-2017-2313",
+      "title2",
+      "art-8",
+      "Artículo 8. Divisiones de riesgo."
+    ],
+    [
+      "BOE-A-2016-11738",
+      "title1",
+      "art-7",
+      "Artículo 7. Información a los usuarios."
+    ],
+    [
+      "BOE-A-2016-11954",
+      "title1",
+      "articulo-primero-modificacion-del-real-decreto-1514-2007-de-",
+      "Artículo primero. Modificación del Real Decreto 1514/20"
+    ],
+    [
+      "BOE-A-2016-11954",
+      "title1",
+      "articulo-segundo-modificacion-del-real-decreto-1515-2007-de-",
+      "Artículo segundo. Modificación del Real Decreto 1515/20"
+    ],
+    [
+      "BOE-A-2016-5530",
+      "title7",
+      "art-14-3",
+      "Artículo 14. Otros procesamientos de datos para conclui"
     ]
   ],
   "notificadas": [
@@ -29035,6 +29083,42 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title1",
       "art-13",
       "Artículo 13. Tramitación, evaluación, selección, resolu"
+    ],
+    [
+      "BOE-A-2017-2313",
+      "title9",
+      "art-141",
+      "Artículo 141. Disposiciones generales."
+    ],
+    [
+      "BOE-A-2017-1674",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-3-2013-de-20-",
+      "Artículo único. Modificación de la Ley Orgánica 3/2013,"
+    ],
+    [
+      "BOE-A-2017-1677",
+      "title11",
+      "art-67",
+      "Artículo 67. El Juez Togado Militar de Vigilancia Penit"
+    ],
+    [
+      "BOE-A-2015-14263",
+      "title1",
+      "art-7",
+      "Artículo 7. Derecho a la información."
+    ],
+    [
+      "BOE-A-2015-14263",
+      "title3",
+      "art-27",
+      "Artículo 27. Fase de información."
+    ],
+    [
+      "BOE-A-2015-14082",
+      "title4",
+      "art-13",
+      "Artículo 13. Acreditación de los Comités de Ética de la"
     ]
   ],
   "normalizada": [
@@ -29607,6 +29691,18 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title8",
       "art-106",
       "Artículo 106. Bases y tipos de cotización a la Segurida"
+    ],
+    [
+      "BOE-A-2017-2309",
+      "title2",
+      "art-2",
+      "Artículo 2. Identificación."
+    ],
+    [
+      "BOE-A-2016-5530",
+      "title20",
+      "art-2-16",
+      "Artículo 2. Definiciones."
     ]
   ],
   "notifique": [
@@ -32295,6 +32391,24 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title4",
       "art-13",
       "Artículo 13. Red de Colecciones del Programa Nacional."
+    ],
+    [
+      "BOE-A-2016-11738",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2016-6474",
+      "title1",
+      "art-7",
+      "Artículo 7. Presentación de documentación."
+    ],
+    [
+      "BOE-A-2016-4777",
+      "title3",
+      "art-9",
+      "Artículo 9. Competencia para la tramitación y resolució"
     ]
   ],
   "nominativamente": [
@@ -34507,6 +34621,18 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title7",
       "art-97",
       "Artículo 97. Otras compensaciones y subvenciones a las "
+    ],
+    [
+      "BOE-A-2016-10461",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2016-10461",
+      "title1",
+      "art-5",
+      "Artículo 5. Requisitos específicos de la subvención adi"
     ]
   ],
   "nomenclatura": [
@@ -39997,6 +40123,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title3",
       "art-34",
       "Artículo 34. Régimen de premios y distinciones."
+    ],
+    [
+      "BOE-A-2017-2063",
+      "title9",
+      "art-52",
+      "Artículo 52. Distinciones."
     ]
   ],
   "notificarlo": [
@@ -40377,6 +40509,18 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title5",
       "art-24",
       "Artículo 24. Incidentes que afecten a servicios digital"
+    ],
+    [
+      "BOE-A-2015-14082",
+      "title10",
+      "art-44",
+      "Artículo 44. Disposiciones generales en materia de insp"
+    ],
+    [
+      "BOE-A-2015-13872",
+      "title2",
+      "art-9",
+      "Artículo 9. Citación y realización de la pericia."
     ]
   ],
   "normalizados": [
@@ -41093,6 +41237,54 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title1",
       "art-10",
       "Artículo 10. Solicitudes."
+    ],
+    [
+      "BOE-A-2017-1674",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-3-2013-de-20-",
+      "Artículo único. Modificación de la Ley Orgánica 3/2013,"
+    ],
+    [
+      "BOE-A-2016-8044",
+      "title1",
+      "art-2",
+      "Artículo 2. Cumplimentación y presentación de la solici"
+    ],
+    [
+      "BOE-A-2016-6474",
+      "title1",
+      "art-7",
+      "Artículo 7. Presentación de documentación."
+    ],
+    [
+      "BOE-A-2016-5530",
+      "title8",
+      "art-8-4",
+      "Artículo 8. Identificación de precintos."
+    ],
+    [
+      "BOE-A-2015-14082",
+      "title4",
+      "art-16",
+      "Artículo 16. Normas generales de funcionamiento de los "
+    ],
+    [
+      "BOE-A-2015-14082",
+      "title9",
+      "art-39",
+      "Artículo 39. Promotor."
+    ],
+    [
+      "BOE-A-2015-14082",
+      "title9",
+      "art-40",
+      "Artículo 40. Monitor."
+    ],
+    [
+      "BOE-A-2015-13207",
+      "title2",
+      "art-4",
+      "Artículo 4. Potestades administrativas y relaciones por"
     ]
   ],
   "normalizadas": [
@@ -41607,6 +41799,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title1",
       "art-13",
       "Artículo 13. Tramitación, evaluación, selección, resolu"
+    ],
+    [
+      "BOE-A-2016-6166",
+      "title1",
+      "art-17",
+      "Artículo 17. Modificación de las condiciones de ejecuci"
     ]
   ],
   "notoriamente": [
@@ -41939,6 +42137,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title2",
       "articulo-segundo-modificacion-de-la-ley-10-2010-de-28-de-abr",
       "Artículo segundo. Modificación de la Ley 10/2010, de 28"
+    ],
+    [
+      "BOE-A-2017-2313",
+      "title11",
+      "art-187",
+      "Artículo 187. Medidas cautelares."
     ]
   ],
   "notifican": [
@@ -42293,6 +42497,36 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title4",
       "art-42",
       "Artículo 42. Junta de Decanos."
+    ],
+    [
+      "BOE-A-2016-11951",
+      "title1",
+      "art-4",
+      "Artículo 4. Características de los productos terminados"
+    ],
+    [
+      "BOE-A-2016-5530",
+      "title3",
+      "art-13",
+      "Artículo 13. Documentación técnica."
+    ],
+    [
+      "BOE-A-2016-5530",
+      "title7",
+      "art-2-3",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2016-5530",
+      "title7",
+      "art-3-3",
+      "Artículo 3. Requisitos esenciales."
+    ],
+    [
+      "BOE-A-2016-5530",
+      "title7",
+      "art-12-3",
+      "Artículo 12. Información que deberá figurar en el instr"
     ]
   ],
   "notificados": [
@@ -43383,6 +43617,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title2",
       "art-4",
       "Artículo 4. Aplicación de medios electrónicos. Validez "
+    ],
+    [
+      "BOE-A-2015-14263",
+      "title1",
+      "art-7",
+      "Artículo 7. Derecho a la información."
     ]
   ],
   "norte": [
@@ -45717,6 +45957,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title1",
       "art-2",
       "Artículo 2. Estructura y contenido de la memoria del an"
+    ],
+    [
+      "BOE-A-2017-1677",
+      "title2",
+      "art-10",
+      "Artículo 10. El Servicio."
     ]
   ],
   "notorias": [
@@ -46945,6 +47191,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title2",
       "art-23",
       "Artículo 23. Principios de independencia e imparcialida"
+    ],
+    [
+      "BOE-A-2015-13207",
+      "title4",
+      "art-32",
+      "Artículo 32. La Comisión de Calificación."
     ]
   ],
   "noticias": [
@@ -48217,6 +48469,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title1",
       "art-4",
       "Artículo 4. Régimen de suplencias."
+    ],
+    [
+      "BOE-A-2016-7604",
+      "title6",
+      "art-24",
+      "Artículo 24. De la Tesorería."
     ]
   ],
   "nombrarlos": [
@@ -48851,6 +49109,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title2",
       "art-3",
       "Artículo 3. Requisitos para el otorgamiento o la transm"
+    ],
+    [
+      "BOE-A-2017-2313",
+      "title2",
+      "art-17",
+      "Artículo 17. Procedimiento de catalogación de explosivo"
     ]
   ],
   "nomenclator": [
@@ -48985,6 +49249,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title3",
       "art-12",
       "Artículo 12. Material náutico."
+    ],
+    [
+      "BOE-A-2015-14028",
+      "title3",
+      "art-7",
+      "Artículo 7. Funciones de la Comisión Permanente de Farm"
     ]
   ],
   "notificando": [
@@ -50339,6 +50609,84 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title5",
       "art-20",
       "Artículo 20. Protección del notificante."
+    ],
+    [
+      "BOE-A-2016-12273",
+      "title1",
+      "art-17",
+      "Artículo 17. Autoridades notificantes."
+    ],
+    [
+      "BOE-A-2016-12273",
+      "title1",
+      "art-19",
+      "Artículo 19. Filiales y subcontrataciones de los organi"
+    ],
+    [
+      "BOE-A-2016-5530",
+      "title4",
+      "art-43",
+      "Artículo 43. Autoridad notificante y cooperación e inte"
+    ],
+    [
+      "BOE-A-2016-5530",
+      "title5",
+      "art-54",
+      "Artículo 54. Designación, suspensión, retirada y modifi"
+    ],
+    [
+      "BOE-A-2016-5530",
+      "title5",
+      "art-55",
+      "Artículo 55. Cuestionamiento de la competencia de organ"
+    ],
+    [
+      "BOE-A-2016-5530",
+      "title5",
+      "art-59",
+      "Artículo 59. Filiales y subcontratación."
+    ],
+    [
+      "BOE-A-2016-5530",
+      "title5",
+      "art-62",
+      "Artículo 62. Procedimiento de designación."
+    ],
+    [
+      "BOE-A-2016-5530",
+      "title5",
+      "art-64",
+      "Artículo 64. Modificaciones en la designación."
+    ],
+    [
+      "BOE-A-2016-5530",
+      "title5",
+      "art-67",
+      "Artículo 67. Obligaciones de información y colaboración"
+    ],
+    [
+      "BOE-A-2016-2578",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2016-2578",
+      "title1",
+      "art-6",
+      "Artículo 6. Autoridad notificante."
+    ],
+    [
+      "BOE-A-2016-2578",
+      "title12",
+      "art-56",
+      "Artículo 56. Vigilancia del mercado, control de product"
+    ],
+    [
+      "BOE-A-2015-14082",
+      "title5",
+      "art-23",
+      "Artículo 23. Parte I del informe de evaluación."
     ]
   ],
   "noalcanzara": [
@@ -51355,6 +51703,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title2",
       "art-11",
       "Artículo 11. Recursos."
+    ],
+    [
+      "BOE-A-2016-5530",
+      "title6",
+      "art-9-2",
+      "Artículo 9. Módulo D: Conformidad con el tipo basada en"
     ]
   ],
   "notarialmente": [
@@ -51623,6 +51977,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title5",
       "art-18",
       "Artículo 18. Expedición de certificados de inscripción "
+    ],
+    [
+      "BOE-A-2016-4777",
+      "title3",
+      "art-8",
+      "Artículo 8. Tramitación del procedimiento iniciado a in"
     ]
   ],
   "notar": [
@@ -52057,6 +52417,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2015-14082",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "nocivas": [
@@ -52269,6 +52635,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title2",
       "art-8",
       "Artículo 8. Clasificación de las instalaciones portuari"
+    ],
+    [
+      "BOE-A-2016-888",
+      "title1",
+      "art-8",
+      "Artículo 8. Comercialización."
     ]
   ],
   "novedad": [
@@ -53289,6 +53661,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title2",
       "art-5",
       "Artículo 5. Forma del contrato predoctoral."
+    ],
+    [
+      "BOE-A-2016-5530",
+      "title5",
+      "art-60",
+      "Artículo 60. Presunción de conformidad de los organismo"
     ]
   ],
   "notada": [
@@ -53709,6 +54087,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title1",
       "art-3",
       "Artículo 3. Clasificación de las explotaciones de ganad"
+    ],
+    [
+      "BOE-A-2017-1370",
+      "title1",
+      "art-3",
+      "Artículo 3. Beneficiarios."
     ]
   ],
   "nodriza": [
@@ -54229,6 +54613,36 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title1",
       "art-4",
       "Artículo 4. Obligación de información de las autoridade"
+    ],
+    [
+      "BOE-A-2016-12273",
+      "title1",
+      "art-17",
+      "Artículo 17. Autoridades notificantes."
+    ],
+    [
+      "BOE-A-2016-12273",
+      "title1",
+      "art-18",
+      "Artículo 18. Obligación de información de las autoridad"
+    ],
+    [
+      "BOE-A-2016-12273",
+      "title1",
+      "art-20",
+      "Artículo 20. Cambios en las notificaciones."
+    ],
+    [
+      "BOE-A-2016-2578",
+      "title11",
+      "art-46",
+      "Artículo 46. Números de identificación y listas de orga"
+    ],
+    [
+      "BOE-A-2016-2578",
+      "title11",
+      "art-47",
+      "Artículo 47. Cambios en las notificaciones."
     ]
   ],
   "noah": [
@@ -54607,6 +55021,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title5",
       "art-44",
       "Artículo 44. Competencia para realizar el nombramiento "
+    ],
+    [
+      "BOE-A-2017-1674",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-3-2013-de-20-",
+      "Artículo único. Modificación de la Ley Orgánica 3/2013,"
     ]
   ],
   "noa": [
@@ -55005,6 +55425,14 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title3",
       "art-11-2",
       "Artículo 11. Sistemas de tuberías."
+    ]
+  ],
+  "normalizandola": [
+    [
+      "BOE-A-2015-14083",
+      "title1",
+      "art-5",
+      "Artículo 5. Funciones de los órganos competentes."
     ]
   ]
 };

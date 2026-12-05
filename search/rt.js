@@ -392,5 +392,13 @@ window.BOE_SEARCH_SHARDS["rt"] = {
       "art-45",
       "Artículo 45."
     ]
+  ],
+  "rtcef": [
+    [
+      "BOE-A-2016-11094",
+      "title1",
+      "articulo-unico-modificacion-del-real-decreto-216-2014-de-28-",
+      "Artículo único. Modificación del Real Decreto 216/2014,"
+    ]
   ]
 };

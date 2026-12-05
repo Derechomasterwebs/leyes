@@ -3809,6 +3809,24 @@ window.BOE_SEARCH_SHARDS["aj"] = {
       "title2",
       "art-8",
       "Artículo 8. Ayudas a deportistas de alto nivel."
+    ],
+    [
+      "BOE-A-2017-2313",
+      "title3",
+      "art-35",
+      "Artículo 35. Prescripciones obligatorias."
+    ],
+    [
+      "BOE-A-2017-2313",
+      "title4",
+      "art-84",
+      "Artículo 84. Prescripciones obligatorias."
+    ],
+    [
+      "BOE-A-2016-2578",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "ajena": [
@@ -5487,6 +5505,18 @@ window.BOE_SEARCH_SHARDS["aj"] = {
       "title40",
       "art-21-6",
       "Artículo 21. Recipientes de dosificación."
+    ],
+    [
+      "BOE-A-2016-6569",
+      "title2",
+      "art-9",
+      "Artículo 9. Reconocimiento y reestructuración de las OP"
+    ],
+    [
+      "BOE-A-2016-6569",
+      "title2",
+      "art-9-bis",
+      "Artículo 9 bis. Reconocimiento de las organizaciones in"
     ]
   ],
   "ajustan": [
@@ -6161,6 +6191,48 @@ window.BOE_SEARCH_SHARDS["aj"] = {
       "title2",
       "art-21",
       "Artículo 21. De la intervención formal del pago, objeto"
+    ],
+    [
+      "BOE-A-2017-913",
+      "title1",
+      "art-5",
+      "Artículo 5. Selección de los organismos de ejecución y "
+    ],
+    [
+      "BOE-A-2017-913",
+      "title1",
+      "art-9",
+      "Artículo 9. Obligaciones de los beneficiarios."
+    ],
+    [
+      "BOE-A-2016-5530",
+      "title3",
+      "art-13",
+      "Artículo 13. Documentación técnica."
+    ],
+    [
+      "BOE-A-2016-5530",
+      "title6",
+      "art-13-2",
+      "Artículo 13. Módulo F: Conformidad con el tipo basada e"
+    ],
+    [
+      "BOE-A-2016-5530",
+      "title6",
+      "art-14-2",
+      "Artículo 14. Módulo F1: Conformidad basada en la verifi"
+    ],
+    [
+      "BOE-A-2016-2578",
+      "title1",
+      "art-5",
+      "Artículo 5. Requisitos esenciales."
+    ],
+    [
+      "BOE-A-2015-14082",
+      "title9",
+      "art-39",
+      "Artículo 39. Promotor."
     ]
   ],
   "ajusta": [
@@ -6811,6 +6883,36 @@ window.BOE_SEARCH_SHARDS["aj"] = {
       "title3",
       "art-29",
       "Artículo 29. Formas de ejercicio."
+    ],
+    [
+      "BOE-A-2017-2313",
+      "title10",
+      "art-153",
+      "Artículo 153. Guía de circulación."
+    ],
+    [
+      "BOE-A-2017-1677",
+      "title6",
+      "art-46",
+      "Artículo 46. Régimen disciplinario."
+    ],
+    [
+      "BOE-A-2016-12273",
+      "title1",
+      "art-24",
+      "Artículo 24. Marco de vigilancia del mercado de la Unió"
+    ],
+    [
+      "BOE-A-2016-6569",
+      "title3",
+      "art-12",
+      "Artículo 12. Autorización de la extensión de normas."
+    ],
+    [
+      "BOE-A-2016-5530",
+      "title6",
+      "art-15-2",
+      "Artículo 15. Módulo G: Conformidad basada en la verific"
     ]
   ],
   "ajustes": [
@@ -9505,6 +9607,12 @@ window.BOE_SEARCH_SHARDS["aj"] = {
       "title1",
       "art-7",
       "Artículo 7. Cuantía de las ayudas y gastos subvencionab"
+    ],
+    [
+      "BOE-A-2016-6166",
+      "title1",
+      "art-11",
+      "Artículo 11. Propuesta de resolución provisional y defi"
     ]
   ],
   "ajustados": [
@@ -10005,6 +10113,30 @@ window.BOE_SEARCH_SHARDS["aj"] = {
       "title4",
       "art-12",
       "Artículo 12. Acceso a la información."
+    ],
+    [
+      "BOE-A-2016-8044",
+      "title1",
+      "art-4",
+      "Artículo 4. Requisitos para obtener la autorización."
+    ],
+    [
+      "BOE-A-2016-5530",
+      "title3",
+      "art-13",
+      "Artículo 13. Documentación técnica."
+    ],
+    [
+      "BOE-A-2016-5530",
+      "title6",
+      "art-5-2",
+      "Artículo 5. Modulo B: Examen de tipo."
+    ],
+    [
+      "BOE-A-2016-5530",
+      "title6",
+      "art-17-2",
+      "Artículo 17. Módulo H1: Conformidad basada en el pleno "
     ]
   ],
   "ajustandose": [
@@ -10577,6 +10709,12 @@ window.BOE_SEARCH_SHARDS["aj"] = {
       "title44",
       "art-23-7",
       "Artículo 23. Productos que experimentan calentamiento e"
+    ],
+    [
+      "BOE-A-2016-10461",
+      "title1",
+      "art-16",
+      "Artículo 16. Base de Datos para el Control Integral de "
     ]
   ],
   "ajusten": [
@@ -12923,6 +13061,18 @@ window.BOE_SEARCH_SHARDS["aj"] = {
       "title40",
       "art-20-7",
       "Artículo 20. Recipientes de almacenamiento."
+    ],
+    [
+      "BOE-A-2016-11954",
+      "title1",
+      "articulo-tercero-modificacion-del-real-decreto-1159-2010-de-",
+      "Artículo tercero. Modificación del Real Decreto 1159/20"
+    ],
+    [
+      "BOE-A-2015-13872",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito subjetivo y objetivo."
     ]
   ],
   "ajeno": [
@@ -13561,6 +13711,12 @@ window.BOE_SEARCH_SHARDS["aj"] = {
       "title2",
       "art-25",
       "Artículo 25. Programas específicos de interés para la s"
+    ],
+    [
+      "BOE-A-2015-14082",
+      "title4",
+      "art-15",
+      "Artículo 15. Composición de los Comités de Ética de la "
     ]
   ],
   "ajuar": [
@@ -13873,6 +14029,18 @@ window.BOE_SEARCH_SHARDS["aj"] = {
       "title2",
       "articulo-segundo-modificacion-de-la-ley-10-2010-de-28-de-abr",
       "Artículo segundo. Modificación de la Ley 10/2010, de 28"
+    ],
+    [
+      "BOE-A-2017-2309",
+      "title3",
+      "art-9",
+      "Artículo 9. Objetivos generales."
+    ],
+    [
+      "BOE-A-2016-5530",
+      "title3",
+      "art-20",
+      "Artículo 20. Reparadores."
     ]
   ],
   "ajustarla": [

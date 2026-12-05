@@ -281,6 +281,12 @@ window.BOE_SEARCH_SHARDS["ol"] = {
       "title2",
       "art-8",
       "Artículo 8. Ayudas a deportistas de alto nivel."
+    ],
+    [
+      "BOE-A-2017-1674",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-3-2013-de-20-",
+      "Artículo único. Modificación de la Ley Orgánica 3/2013,"
     ]
   ],
   "oleaginosos": [
@@ -733,6 +739,12 @@ window.BOE_SEARCH_SHARDS["ol"] = {
       "title4",
       "art-49",
       "Artículo 49. Recursos contra las resoluciones del Comit"
+    ],
+    [
+      "BOE-A-2017-1674",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-3-2013-de-20-",
+      "Artículo único. Modificación de la Ley Orgánica 3/2013,"
     ]
   ],
   "olimpiadas": [
@@ -987,6 +999,12 @@ window.BOE_SEARCH_SHARDS["ol"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-21-2013-de-9-de-diciem",
       "Artículo único. Modificación de la Ley 21/2013, de 9 de"
+    ],
+    [
+      "BOE-A-2016-11951",
+      "title1",
+      "art-3",
+      "Artículo 3. Materias primas y características. Otros in"
     ]
   ],
   "olvido": [
@@ -1715,6 +1733,14 @@ window.BOE_SEARCH_SHARDS["ol"] = {
       "title1",
       "art-1",
       "Artículo 1. Actualización de los criterios de distribuc"
+    ]
+  ],
+  "olivareras": [
+    [
+      "BOE-A-2016-10461",
+      "title1",
+      "art-5",
+      "Artículo 5. Requisitos específicos de la subvención adi"
     ]
   ]
 };

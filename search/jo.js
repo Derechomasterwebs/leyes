@@ -3325,6 +3325,24 @@ window.BOE_SEARCH_SHARDS["jo"] = {
       "title4",
       "art-59",
       "Artículo 59. El Secretario general."
+    ],
+    [
+      "BOE-A-2016-10461",
+      "title1",
+      "art-5",
+      "Artículo 5. Requisitos específicos de la subvención adi"
+    ],
+    [
+      "BOE-A-2016-10461",
+      "title1",
+      "art-6",
+      "Artículo 6. Requisitos específicos de la subvención adi"
+    ],
+    [
+      "BOE-A-2016-10461",
+      "title1",
+      "art-13",
+      "Artículo 13. Solicitud de subvención."
     ]
   ],
   "joyas": [

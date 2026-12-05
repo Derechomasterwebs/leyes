@@ -8799,6 +8799,30 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title2",
       "art-3",
       "Artículo 3. Requisitos de seguridad y medio ambiente pa"
+    ],
+    [
+      "BOE-A-2016-5530",
+      "title5",
+      "art-55",
+      "Artículo 55. Cuestionamiento de la competencia de organ"
+    ],
+    [
+      "BOE-A-2016-5530",
+      "title7",
+      "art-7-3",
+      "Artículo 7. Discriminación y Sensibilidad."
+    ],
+    [
+      "BOE-A-2016-5530",
+      "title7",
+      "art-12-3",
+      "Artículo 12. Información que deberá figurar en el instr"
+    ],
+    [
+      "BOE-A-2016-5530",
+      "title8",
+      "art-3-4",
+      "Artículo 3. Vida útil."
     ]
   ],
   "seran": [
@@ -12263,6 +12287,36 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title3",
       "art-31",
       "Artículo 31. Planificación del control financiero."
+    ],
+    [
+      "BOE-A-2017-2309",
+      "title3",
+      "art-9",
+      "Artículo 9. Objetivos generales."
+    ],
+    [
+      "BOE-A-2017-2313",
+      "title2",
+      "art-6",
+      "Artículo 6. Entidades colaboradoras de la Administració"
+    ],
+    [
+      "BOE-A-2017-913",
+      "title1",
+      "art-5",
+      "Artículo 5. Selección de los organismos de ejecución y "
+    ],
+    [
+      "BOE-A-2016-5530",
+      "title10",
+      "art-5-6",
+      "Artículo 5. Procedimientos de evaluación de la conformi"
+    ],
+    [
+      "BOE-A-2015-14082",
+      "title9",
+      "art-39",
+      "Artículo 39. Promotor."
     ]
   ],
   "sentido": [
@@ -33125,6 +33179,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title1",
       "articulo-tercero-modificacion-del-texto-refundido-de-la-ley-",
       "Artículo tercero. Modificación del Texto Refundido de l"
+    ],
+    [
+      "BOE-A-2016-6569",
+      "title3",
+      "art-13-sexies",
+      "Artículo 13 sexies. Información y transparencia."
     ]
   ],
   "septies": [
@@ -35431,6 +35491,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title5",
       "art-73",
       "Artículo 73. Principio de no discriminación por razón d"
+    ],
+    [
+      "BOE-A-2016-11954",
+      "title1",
+      "articulo-primero-modificacion-del-real-decreto-1514-2007-de-",
+      "Artículo primero. Modificación del Real Decreto 1514/20"
     ]
   ],
   "semiespinal": [
@@ -36721,6 +36787,36 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title1",
       "art-7",
       "Artículo 7. Ejecución de los cometidos."
+    ],
+    [
+      "BOE-A-2016-12273",
+      "title1",
+      "art-9",
+      "Artículo 9. Reglas y condiciones para la colocación de "
+    ],
+    [
+      "BOE-A-2016-11951",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones y denominaciones."
+    ],
+    [
+      "BOE-A-2016-11952",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones relativas a los productos y a "
+    ],
+    [
+      "BOE-A-2016-11480",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2016-11480",
+      "title1",
+      "art-4",
+      "Artículo 4. Etiquetado."
     ]
   ],
   "separar": [
@@ -37949,6 +38045,30 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title42",
       "art-28-5",
       "Artículo 28. Medidas de seguridad."
+    ],
+    [
+      "BOE-A-2017-1677",
+      "title6",
+      "art-45",
+      "Artículo 45. Las comunicaciones orales, escritas o tele"
+    ],
+    [
+      "BOE-A-2017-1677",
+      "title10",
+      "art-66",
+      "Artículo 66. Ejecución de la pena de localización perma"
+    ],
+    [
+      "BOE-A-2016-6846",
+      "title3",
+      "art-7",
+      "Artículo 7. Estudios comprendidos."
+    ],
+    [
+      "BOE-A-2016-5530",
+      "title5",
+      "art-67",
+      "Artículo 67. Obligaciones de información y colaboración"
     ]
   ],
   "secretaria": [
@@ -43003,6 +43123,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title26",
       "art-15-6",
       "Artículo 15. Cimentaciones."
+    ],
+    [
+      "BOE-A-2016-6474",
+      "title1",
+      "art-7",
+      "Artículo 7. Presentación de documentación."
     ]
   ],
   "separados": [
@@ -44663,6 +44789,78 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title3",
       "articulo-quinto-modificacion-del-real-decreto-ley-9-2014-de-",
       "Artículo quinto. Modificación del Real Decreto-ley 9/20"
+    ],
+    [
+      "BOE-A-2015-14263",
+      "title3",
+      "art-30",
+      "Artículo 30. Evaluación individual de las víctimas a fi"
+    ],
+    [
+      "BOE-A-2015-14264",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito."
+    ],
+    [
+      "BOE-A-2015-14264",
+      "title1",
+      "art-3",
+      "Artículo 3. Naturaleza y finalidad."
+    ],
+    [
+      "BOE-A-2015-14264",
+      "title1",
+      "art-4",
+      "Artículo 4. Organización."
+    ],
+    [
+      "BOE-A-2015-14264",
+      "title1",
+      "art-5",
+      "Artículo 5. Información contenida en las inscripciones."
+    ],
+    [
+      "BOE-A-2015-14264",
+      "title1",
+      "art-6",
+      "Artículo 6. Comunicación entre registros."
+    ],
+    [
+      "BOE-A-2015-14264",
+      "title1",
+      "art-8",
+      "Artículo 8. Acceso a la información contenida en las in"
+    ],
+    [
+      "BOE-A-2015-14264",
+      "title1",
+      "art-9",
+      "Artículo 9. Certificación de los datos inscritos."
+    ],
+    [
+      "BOE-A-2015-14264",
+      "title1",
+      "art-10",
+      "Artículo 10. Cancelación de datos relativos a penas y m"
+    ],
+    [
+      "BOE-A-2015-14264",
+      "title1",
+      "art-11",
+      "Artículo 11. Elaboración de estadísticas."
+    ],
+    [
+      "BOE-A-2015-14082",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2015-14082",
+      "title2",
+      "art-3",
+      "Artículo 3. Requisitos generales."
     ]
   ],
   "sesgo": [
@@ -44701,6 +44899,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title1",
       "art-8",
       "Artículo 8. Evaluación ex post."
+    ],
+    [
+      "BOE-A-2016-5530",
+      "title7",
+      "art-10-3",
+      "Artículo 10. Aptitud."
     ]
   ],
   "series": [
@@ -45201,6 +45405,30 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title4",
       "art-15",
       "Artículo 15. Libros-registro contables de los corredore"
+    ],
+    [
+      "BOE-A-2016-11952",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones relativas a los productos y a "
+    ],
+    [
+      "BOE-A-2015-13207",
+      "title2",
+      "art-5",
+      "Artículo 5. Certificado de nacionalidad española."
+    ],
+    [
+      "BOE-A-2015-13207",
+      "title2",
+      "art-6",
+      "Artículo 6. Calificación por edades."
+    ],
+    [
+      "BOE-A-2015-13207",
+      "title3",
+      "art-22",
+      "Artículo 22. Excepción cultural."
     ]
   ],
   "seguras": [
@@ -45539,6 +45767,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title5",
       "art-13-5",
       "Artículo 13. Cimentaciones."
+    ],
+    [
+      "BOE-A-2016-7303",
+      "title1",
+      "art-8",
+      "Artículo 8. Información y formación de los trabajadores"
     ]
   ],
   "secundarias": [
@@ -45709,6 +45943,18 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2017-2313",
+      "title3",
+      "art-52",
+      "Artículo 52. Cerramiento y vigilancia de las fábricas."
+    ],
+    [
+      "BOE-A-2017-2313",
+      "title4",
+      "art-86",
+      "Artículo 86. Cerramiento y vigilancia de los depósitos."
     ]
   ],
   "servidores": [
@@ -45783,6 +46029,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title1",
       "art-3",
       "Artículo 3. Servicios comunes en el área de las Tecnolo"
+    ],
+    [
+      "BOE-A-2015-13207",
+      "title2",
+      "art-8",
+      "Artículo 8. Publicidad de la calificación por edades."
     ]
   ],
   "septiembre": [
@@ -51971,6 +52223,24 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title4",
       "art-49",
       "Artículo 49. Solicitudes de devolución por operaciones "
+    ],
+    [
+      "BOE-A-2016-8429",
+      "title3",
+      "art-7",
+      "Artículo 7. Información mínima relativa a obras civiles"
+    ],
+    [
+      "BOE-A-2016-5530",
+      "title5",
+      "art-62",
+      "Artículo 62. Procedimiento de designación."
+    ],
+    [
+      "BOE-A-2016-2578",
+      "title11",
+      "art-45",
+      "Artículo 45. Procedimiento de notificación."
     ]
   ],
   "sesenta": [
@@ -54769,6 +55039,18 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title2",
       "art-6",
       "Artículo 6. Fecha y frecuencia de las inspecciones técn"
+    ],
+    [
+      "BOE-A-2017-2063",
+      "title4",
+      "art-17",
+      "Artículo 17. Desarrollo de las reuniones."
+    ],
+    [
+      "BOE-A-2016-6569",
+      "title2",
+      "art-8",
+      "Artículo 8. Registro de organizaciones profesionales."
     ]
   ],
   "seria": [
@@ -55137,6 +55419,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title2",
       "art-28",
       "Artículo 28. De la omisión de la función interventora."
+    ],
+    [
+      "BOE-A-2017-1674",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-3-2013-de-20-",
+      "Artículo único. Modificación de la Ley Orgánica 3/2013,"
     ]
   ],
   "sesgos": [
@@ -57689,6 +57977,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title17",
       "art-7-4",
       "Artículo 7. Diseño, construcción y número de recipiente"
+    ],
+    [
+      "BOE-A-2017-1674",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-3-2013-de-20-",
+      "Artículo único. Modificación de la Ley Orgánica 3/2013,"
     ]
   ],
   "senor": [
@@ -59419,6 +59713,18 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title17",
       "art-7-4",
       "Artículo 7. Diseño, construcción y número de recipiente"
+    ],
+    [
+      "BOE-A-2015-14082",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2015-14082",
+      "title4",
+      "art-16",
+      "Artículo 16. Normas generales de funcionamiento de los "
     ]
   ],
   "secreto": [
@@ -61321,6 +61627,18 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title7",
       "art-32",
       "Artículo 32. Protección."
+    ],
+    [
+      "BOE-A-2016-5530",
+      "title3",
+      "art-35",
+      "Artículo 35. Medidas de vigilancia de mercado."
+    ],
+    [
+      "BOE-A-2015-14082",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "setecientos": [
@@ -62225,6 +62543,18 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title3",
       "art-7",
       "Artículo 7. Evaluaciones para la selección de asistente"
+    ],
+    [
+      "BOE-A-2017-2063",
+      "title5",
+      "art-33",
+      "Artículo 33. Clases de colegiados."
+    ],
+    [
+      "BOE-A-2015-14082",
+      "title4",
+      "art-11",
+      "Artículo 11. Supervisión y coordinación de los Comités "
     ]
   ],
   "secreta": [
@@ -62761,6 +63091,18 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title4",
       "art-42",
       "Artículo 42. Junta de Decanos."
+    ],
+    [
+      "BOE-A-2017-2063",
+      "title4",
+      "art-12",
+      "Artículo 12. Quórum de asistencia y votaciones."
+    ],
+    [
+      "BOE-A-2017-2063",
+      "title4",
+      "art-31",
+      "Artículo 31. Requisitos de los cargos colegiales."
     ]
   ],
   "senale": [
@@ -64223,6 +64565,30 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title3",
       "art-9-8",
       "Artículo 9. Sistemas de tuberías."
+    ],
+    [
+      "BOE-A-2016-5530",
+      "title3",
+      "art-19",
+      "Artículo 19. Sujetos obligados."
+    ],
+    [
+      "BOE-A-2016-5530",
+      "title8",
+      "art-7-4",
+      "Artículo 7. Objeto."
+    ],
+    [
+      "BOE-A-2016-5530",
+      "title9",
+      "art-2-5",
+      "Artículo 2. Términos y definiciones."
+    ],
+    [
+      "BOE-A-2016-2578",
+      "title1",
+      "art-5",
+      "Artículo 5. Requisitos esenciales."
     ]
   ],
   "seguros": [
@@ -65907,6 +66273,30 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title3",
       "art-36",
       "Artículo 36. Destinatarios de los informes."
+    ],
+    [
+      "BOE-A-2017-1674",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-3-2013-de-20-",
+      "Artículo único. Modificación de la Ley Orgánica 3/2013,"
+    ],
+    [
+      "BOE-A-2016-6474",
+      "title2",
+      "art-11",
+      "Artículo 11. Criterios de evaluación."
+    ],
+    [
+      "BOE-A-2016-6474",
+      "title2",
+      "art-12",
+      "Artículo 12. Guía técnica de evaluación de acreditacion"
+    ],
+    [
+      "BOE-A-2015-14263",
+      "title3",
+      "art-16",
+      "Artículo 16. Creación y ámbito territorial de las Ofici"
     ]
   ],
   "sellos": [
@@ -66275,6 +66665,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title3",
       "art-30",
       "Artículo 30. Recursos económicos del Consejo General."
+    ],
+    [
+      "BOE-A-2017-2063",
+      "title6",
+      "art-42",
+      "Artículo 42. Recursos económicos."
     ]
   ],
   "sello": [
@@ -71447,6 +71843,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title1",
       "art-7",
       "Artículo 7. Subsecretaría de Sanidad, Servicios Sociale"
+    ],
+    [
+      "BOE-A-2016-7604",
+      "title2",
+      "art-2",
+      "Artículo 2. Funciones del Consejo General."
     ]
   ],
   "secundarios": [
@@ -73799,6 +74201,30 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title4",
       "art-38",
       "Artículo 38. Aplazamientos y bajas de los cursos de cap"
+    ],
+    [
+      "BOE-A-2017-2309",
+      "title3",
+      "art-9",
+      "Artículo 9. Objetivos generales."
+    ],
+    [
+      "BOE-A-2017-913",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2017-913",
+      "title1",
+      "art-3",
+      "Artículo 3. Presentación de las solicitudes y selección"
+    ],
+    [
+      "BOE-A-2017-913",
+      "title1",
+      "art-6",
+      "Artículo 6. Solicitudes."
     ]
   ],
   "serle": [
@@ -76573,6 +76999,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title1",
       "art-15",
       "Artículo 15. Justificación de la realización del proyec"
+    ],
+    [
+      "BOE-A-2016-11475",
+      "title1",
+      "art-7",
+      "Artículo 7. Coeficientes de actualización de valores ca"
     ]
   ],
   "sextuplo": [
@@ -76933,6 +77365,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title19",
       "art-17-3",
       "Artículo 17. Generalidades."
+    ],
+    [
+      "BOE-A-2016-5530",
+      "title7",
+      "art-12-3",
+      "Artículo 12. Información que deberá figurar en el instr"
     ]
   ],
   "senalizada": [
@@ -77061,6 +77499,18 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title28",
       "art-13-4",
       "Artículo 13. Instalaciones de seguridad."
+    ],
+    [
+      "BOE-A-2017-2313",
+      "title10",
+      "art-175",
+      "Artículo 175. Zona de carga y descarga."
+    ],
+    [
+      "BOE-A-2016-888",
+      "title1",
+      "art-6",
+      "Artículo 6. Ensayos de pre y postcontrol."
     ]
   ],
   "separadas": [
@@ -77789,6 +78239,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title2",
       "articulo-cuarto-modificacion-de-la-ley-1-2000-de-7-de-enero-",
       "Artículo cuarto. Modificación de la Ley 1/2000, de 7 de"
+    ],
+    [
+      "BOE-A-2017-1677",
+      "title3",
+      "art-23",
+      "Artículo 23. Distribución de los internos."
     ]
   ],
   "senadores": [
@@ -79485,6 +79941,48 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title1",
       "art-6",
       "Artículo 6. Cuantía de las ayudas."
+    ],
+    [
+      "BOE-A-2017-2313",
+      "title3",
+      "art-31",
+      "Artículo 31. Certificado de idoneidad y puesta en march"
+    ],
+    [
+      "BOE-A-2017-2313",
+      "title4",
+      "art-66",
+      "Artículo 66. Concesión de autorización de establecimien"
+    ],
+    [
+      "BOE-A-2017-2063",
+      "title8",
+      "art-50",
+      "Artículo 50. Procedimiento."
+    ],
+    [
+      "BOE-A-2016-11954",
+      "title1",
+      "articulo-primero-modificacion-del-real-decreto-1514-2007-de-",
+      "Artículo primero. Modificación del Real Decreto 1514/20"
+    ],
+    [
+      "BOE-A-2016-11954",
+      "title1",
+      "articulo-tercero-modificacion-del-real-decreto-1159-2010-de-",
+      "Artículo tercero. Modificación del Real Decreto 1159/20"
+    ],
+    [
+      "BOE-A-2016-6474",
+      "title3",
+      "art-13",
+      "Artículo 13. Iniciación del procedimiento."
+    ],
+    [
+      "BOE-A-2015-14263",
+      "title3",
+      "art-33",
+      "Artículo 33. La Oficina de Información y Asistencia a l"
     ]
   ],
   "servidumbres": [
@@ -82173,6 +82671,48 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title4",
       "art-14",
       "Artículo 14. Obligaciones de las colecciones del Progra"
+    ],
+    [
+      "BOE-A-2016-11951",
+      "title1",
+      "art-4",
+      "Artículo 4. Características de los productos terminados"
+    ],
+    [
+      "BOE-A-2016-888",
+      "title1",
+      "art-1",
+      "Artículo 1. Especies sujetas al Reglamento técnico."
+    ],
+    [
+      "BOE-A-2016-888",
+      "title1",
+      "art-3",
+      "Artículo 3. Categorías de patata de siembra."
+    ],
+    [
+      "BOE-A-2016-888",
+      "title1",
+      "art-4",
+      "Artículo 4. Producción de patata de siembra."
+    ],
+    [
+      "BOE-A-2016-888",
+      "title1",
+      "art-5",
+      "Artículo 5. Precintado de la patata de siembra."
+    ],
+    [
+      "BOE-A-2016-888",
+      "title1",
+      "art-6",
+      "Artículo 6. Ensayos de pre y postcontrol."
+    ],
+    [
+      "BOE-A-2016-888",
+      "title1",
+      "art-7",
+      "Artículo 7. Productores de patata de siembra."
     ]
   ],
   "sensibilizacion": [
@@ -83295,6 +83835,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title4",
       "art-39",
       "Artículo 39. Alegaciones y medios de prueba."
+    ],
+    [
+      "BOE-A-2017-1674",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-3-2013-de-20-",
+      "Artículo único. Modificación de la Ley Orgánica 3/2013,"
     ]
   ],
   "severa": [
@@ -83429,6 +83975,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title41",
       "art-24-6",
       "Artículo 24. Cálculo de las distancias de seguridad."
+    ],
+    [
+      "BOE-A-2017-1674",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-3-2013-de-20-",
+      "Artículo único. Modificación de la Ley Orgánica 3/2013,"
     ]
   ],
   "senalarse": [
@@ -84015,6 +84567,30 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title5",
       "art-135",
       "Artículo 135. Indemnización por traumatismos menores de"
+    ],
+    [
+      "BOE-A-2017-1674",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-3-2013-de-20-",
+      "Artículo único. Modificación de la Ley Orgánica 3/2013,"
+    ],
+    [
+      "BOE-A-2015-13872",
+      "title2",
+      "art-10",
+      "Artículo 10. El informe pericial."
+    ],
+    [
+      "BOE-A-2015-13872",
+      "title2",
+      "art-11",
+      "Artículo 11. Contenido del informe."
+    ],
+    [
+      "BOE-A-2015-13872",
+      "title3",
+      "art-14",
+      "Artículo 14. Contraprestación de la pericia."
     ]
   ],
   "sensorial": [
@@ -84673,6 +85249,30 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title3",
       "art-14",
       "Artículo 14. Instalación de recipientes dentro de edifi"
+    ],
+    [
+      "BOE-A-2017-2313",
+      "title2",
+      "art-8",
+      "Artículo 8. Divisiones de riesgo."
+    ],
+    [
+      "BOE-A-2016-5530",
+      "title7",
+      "art-7-3",
+      "Artículo 7. Discriminación y Sensibilidad."
+    ],
+    [
+      "BOE-A-2016-5530",
+      "title8",
+      "art-2-4",
+      "Artículo 2. Verificación después de reparación o modifi"
+    ],
+    [
+      "BOE-A-2016-5530",
+      "title8",
+      "art-3-4",
+      "Artículo 3. Vida útil."
     ]
   ],
   "senalaran": [
@@ -84915,6 +85515,24 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title1",
       "art-4",
       "Artículo 4. Contenido del proyecto de la instalación."
+    ],
+    [
+      "BOE-A-2017-1677",
+      "title3",
+      "art-33",
+      "Artículo 33. Del régimen ordinario."
+    ],
+    [
+      "BOE-A-2016-11954",
+      "title1",
+      "articulo-primero-modificacion-del-real-decreto-1514-2007-de-",
+      "Artículo primero. Modificación del Real Decreto 1514/20"
+    ],
+    [
+      "BOE-A-2016-11954",
+      "title1",
+      "articulo-segundo-modificacion-del-real-decreto-1515-2007-de-",
+      "Artículo segundo. Modificación del Real Decreto 1515/20"
     ]
   ],
   "serian": [
@@ -87989,6 +88607,30 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title2",
       "articulo-cuarto-modificacion-de-la-ley-1-2000-de-7-de-enero-",
       "Artículo cuarto. Modificación de la Ley 1/2000, de 7 de"
+    ],
+    [
+      "BOE-A-2017-2313",
+      "title2",
+      "art-8",
+      "Artículo 8. Divisiones de riesgo."
+    ],
+    [
+      "BOE-A-2016-7303",
+      "title1",
+      "art-4",
+      "Artículo 4. Disposiciones encaminadas a evitar o reduci"
+    ],
+    [
+      "BOE-A-2016-7303",
+      "title1",
+      "art-6",
+      "Artículo 6. Evaluación de los riesgos."
+    ],
+    [
+      "BOE-A-2016-7303",
+      "title1",
+      "art-8",
+      "Artículo 8. Información y formación de los trabajadores"
     ]
   ],
   "separables": [
@@ -91465,6 +92107,24 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title3",
       "articulo-cuarto-modificacion-del-reglamento-de-la-ley-organi",
       "Artículo cuarto. Modificación del Reglamento de la Ley "
+    ],
+    [
+      "BOE-A-2017-913",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2017-913",
+      "title1",
+      "art-8",
+      "Artículo 8. Celebración de contratos."
+    ],
+    [
+      "BOE-A-2016-11094",
+      "title1",
+      "articulo-unico-modificacion-del-real-decreto-216-2014-de-28-",
+      "Artículo único. Modificación del Real Decreto 216/2014,"
     ]
   ],
   "seleccionara": [
@@ -92273,6 +92933,54 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title1",
       "art-12",
       "Artículo 12. Ordenación, instrucción y resolución."
+    ],
+    [
+      "BOE-A-2017-2313",
+      "title2",
+      "art-20",
+      "Artículo 20. Marcado CE."
+    ],
+    [
+      "BOE-A-2017-1677",
+      "title5",
+      "art-43",
+      "Artículo 43. Permisos ordinarios y extraordinarios."
+    ],
+    [
+      "BOE-A-2016-11951",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones y denominaciones."
+    ],
+    [
+      "BOE-A-2016-11954",
+      "title1",
+      "articulo-primero-modificacion-del-real-decreto-1514-2007-de-",
+      "Artículo primero. Modificación del Real Decreto 1514/20"
+    ],
+    [
+      "BOE-A-2016-11954",
+      "title1",
+      "articulo-segundo-modificacion-del-real-decreto-1515-2007-de-",
+      "Artículo segundo. Modificación del Real Decreto 1515/20"
+    ],
+    [
+      "BOE-A-2016-6166",
+      "title1",
+      "art-11",
+      "Artículo 11. Propuesta de resolución provisional y defi"
+    ],
+    [
+      "BOE-A-2016-5530",
+      "title8",
+      "art-1-4",
+      "Artículo 1. Marcados de conformidad."
+    ],
+    [
+      "BOE-A-2016-2578",
+      "title9",
+      "art-32",
+      "Artículo 32. Reglas y condiciones para la colocación de"
     ]
   ],
   "serviran": [
@@ -92713,6 +93421,18 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title1",
       "art-16",
       "Artículo 16. Equipos."
+    ],
+    [
+      "BOE-A-2017-1674",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-3-2013-de-20-",
+      "Artículo único. Modificación de la Ley Orgánica 3/2013,"
+    ],
+    [
+      "BOE-A-2015-13207",
+      "title4",
+      "art-29",
+      "Artículo 29. Objeto del Registro Administrativo de Empr"
     ]
   ],
   "secuencia": [
@@ -92967,6 +93687,18 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title3",
       "articulo-quinto-modificacion-del-real-decreto-ley-9-2014-de-",
       "Artículo quinto. Modificación del Real Decreto-ley 9/20"
+    ],
+    [
+      "BOE-A-2016-5530",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2016-5530",
+      "title9",
+      "art-2-5",
+      "Artículo 2. Términos y definiciones."
     ]
   ],
   "seleccionadas": [
@@ -93587,6 +94319,24 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title1",
       "art-3",
       "Artículo 3. Evaluación normativa."
+    ],
+    [
+      "BOE-A-2016-11952",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones relativas a los productos y a "
+    ],
+    [
+      "BOE-A-2016-11094",
+      "title1",
+      "articulo-unico-modificacion-del-real-decreto-216-2014-de-28-",
+      "Artículo único. Modificación del Real Decreto 216/2014,"
+    ],
+    [
+      "BOE-A-2016-888",
+      "title1",
+      "art-4",
+      "Artículo 4. Producción de patata de siembra."
     ]
   ],
   "segundas": [
@@ -95793,6 +96543,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title4",
       "art-34",
       "Artículo 34. Evaluaciones para la selección de asistent"
+    ],
+    [
+      "BOE-A-2017-1677",
+      "title8",
+      "art-53",
+      "Artículo 53. Ejecución de la resolución de puesta en li"
     ]
   ],
   "secundaria": [
@@ -97079,6 +97835,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title23",
       "art-32-2",
       "Artículo 32. Revisiones e inspecciones periódicas."
+    ],
+    [
+      "BOE-A-2016-11480",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "sensoriales": [
@@ -97285,6 +98047,36 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title3",
       "art-13",
       "Artículo 13. Derechos sociales."
+    ],
+    [
+      "BOE-A-2016-7303",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2016-7303",
+      "title1",
+      "art-4",
+      "Artículo 4. Disposiciones encaminadas a evitar o reduci"
+    ],
+    [
+      "BOE-A-2016-7303",
+      "title1",
+      "art-5",
+      "Artículo 5. Valores límite de exposición y niveles de a"
+    ],
+    [
+      "BOE-A-2016-7303",
+      "title1",
+      "art-6",
+      "Artículo 6. Evaluación de los riesgos."
+    ],
+    [
+      "BOE-A-2016-7303",
+      "title1",
+      "art-7",
+      "Artículo 7. Limitación de la exposición."
     ]
   ],
   "semovientes": [
@@ -97943,6 +98735,18 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title2",
       "art-12",
       "Artículo 12. Acceso a los procedimientos."
+    ],
+    [
+      "BOE-A-2015-14263",
+      "title3",
+      "art-21",
+      "Artículo 21. La atención jurídica."
+    ],
+    [
+      "BOE-A-2015-14082",
+      "title11",
+      "art-48",
+      "Artículo 48. Procedimiento para la publicación de un es"
     ]
   ],
   "separador": [
@@ -98163,6 +98967,24 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title4",
       "art-15",
       "Artículo 15. Libros-registro contables de los corredore"
+    ],
+    [
+      "BOE-A-2016-11738",
+      "title1",
+      "art-7",
+      "Artículo 7. Información a los usuarios."
+    ],
+    [
+      "BOE-A-2016-5530",
+      "title7",
+      "art-11-3",
+      "Artículo 11. Protección contra la corrupción."
+    ],
+    [
+      "BOE-A-2016-5530",
+      "title9",
+      "art-3-5",
+      "Artículo 3. Generalidades."
     ]
   ],
   "selladas": [
@@ -99603,6 +100425,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title1",
       "art-11",
       "Artículo 11. Documentación a presentar."
+    ],
+    [
+      "BOE-A-2017-2063",
+      "title4",
+      "art-17",
+      "Artículo 17. Desarrollo de las reuniones."
     ]
   ],
   "seminaristas": [
@@ -100977,6 +101805,18 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title1",
       "art-4",
       "Artículo 4. Seguimiento y control de las ayudas directa"
+    ],
+    [
+      "BOE-A-2016-11954",
+      "title1",
+      "articulo-primero-modificacion-del-real-decreto-1514-2007-de-",
+      "Artículo primero. Modificación del Real Decreto 1514/20"
+    ],
+    [
+      "BOE-A-2016-11954",
+      "title1",
+      "articulo-segundo-modificacion-del-real-decreto-1515-2007-de-",
+      "Artículo segundo. Modificación del Real Decreto 1515/20"
     ]
   ],
   "servidas": [
@@ -101489,6 +102329,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title2",
       "art-4",
       "Artículo 4. Convocatoria, selección y nombramiento."
+    ],
+    [
+      "BOE-A-2017-1935",
+      "title1",
+      "art-11",
+      "Artículo 11. Tarjeta del centro técnico."
     ]
   ],
   "seleccionaran": [
@@ -101665,6 +102511,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title2",
       "art-12",
       "Artículo 12. Criterios de selección de asistentes a los"
+    ],
+    [
+      "BOE-A-2016-11094",
+      "title1",
+      "articulo-unico-modificacion-del-real-decreto-216-2014-de-28-",
+      "Artículo único. Modificación del Real Decreto 216/2014,"
     ]
   ],
   "senador": [
@@ -102787,6 +103639,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title2",
       "art-6",
       "Artículo 6. Seguimiento del cumplimiento del Código de "
+    ],
+    [
+      "BOE-A-2016-6569",
+      "title3",
+      "art-13-bis",
+      "Artículo 13 bis. Extensión de normas de organizaciones "
     ]
   ],
   "senala": [
@@ -105115,6 +105973,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-21-2013-de-9-de-diciem",
       "Artículo único. Modificación de la Ley 21/2013, de 9 de"
+    ],
+    [
+      "BOE-A-2017-1674",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-3-2013-de-20-",
+      "Artículo único. Modificación de la Ley Orgánica 3/2013,"
     ]
   ],
   "sendas": [
@@ -106947,6 +107811,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title2",
       "art-6",
       "Artículo 6. Fecha y frecuencia de las inspecciones técn"
+    ],
+    [
+      "BOE-A-2016-2578",
+      "title2",
+      "art-10",
+      "Artículo 10. Comercialización de motores."
     ]
   ],
   "seca": [
@@ -107135,6 +108005,18 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title2",
       "art-5-ter",
       "Artículo 5 ter. Métodos de producción tradicionales."
+    ],
+    [
+      "BOE-A-2016-11951",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones y denominaciones."
+    ],
+    [
+      "BOE-A-2016-11951",
+      "title1",
+      "art-4",
+      "Artículo 4. Características de los productos terminados"
     ]
   ],
   "seco": [
@@ -107497,6 +108379,24 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title23",
       "art-31-2",
       "Artículo 31. Revisiones antes de la puesta en servicio."
+    ],
+    [
+      "BOE-A-2016-11951",
+      "title1",
+      "art-5",
+      "Artículo 5. Información alimentaria."
+    ],
+    [
+      "BOE-A-2016-11952",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones relativas a los productos y a "
+    ],
+    [
+      "BOE-A-2016-11952",
+      "title1",
+      "art-9",
+      "Artículo 9. Métodos analíticos."
     ]
   ],
   "secundariamente": [
@@ -107545,6 +108445,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2016-2578",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "separando": [
@@ -108389,6 +109295,24 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title1",
       "art-18",
       "Artículo 18. De la entrega temporal a la Corte."
+    ],
+    [
+      "BOE-A-2017-1677",
+      "title8",
+      "art-55",
+      "Artículo 55. Vigilancia de conducta del liberado condic"
+    ],
+    [
+      "BOE-A-2017-1677",
+      "title9",
+      "art-57",
+      "Artículo 57. De la puesta en libertad definitiva."
+    ],
+    [
+      "BOE-A-2017-1677",
+      "title9",
+      "art-58",
+      "Artículo 58. Anotación en el expediente personal."
     ]
   ],
   "senalare": [
@@ -109179,6 +110103,30 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title6",
       "art-65",
       "Artículo 65. Tasa por reserva del dominio público radio"
+    ],
+    [
+      "BOE-A-2017-2313",
+      "title2",
+      "art-3",
+      "Artículo 3. Disposiciones generales sobre las empresas "
+    ],
+    [
+      "BOE-A-2017-1935",
+      "title1",
+      "art-15",
+      "Artículo 15. Señalización de los centros técnicos."
+    ],
+    [
+      "BOE-A-2016-5530",
+      "title17",
+      "art-1-13",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2016-5530",
+      "title17",
+      "art-2-13",
+      "Artículo 2. Definiciones."
     ]
   ],
   "semiurbanas": [
@@ -109563,6 +110511,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2016-12267",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley 24/2013, de 26 de di"
     ]
   ],
   "severo": [
@@ -110797,6 +111751,30 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title1",
       "art-4",
       "Artículo 4. Aceites vegetales comestibles."
+    ],
+    [
+      "BOE-A-2016-888",
+      "title1",
+      "art-1",
+      "Artículo 1. Especies sujetas al Reglamento técnico."
+    ],
+    [
+      "BOE-A-2016-888",
+      "title1",
+      "art-3",
+      "Artículo 3. Categorías de patata de siembra."
+    ],
+    [
+      "BOE-A-2016-888",
+      "title1",
+      "art-4",
+      "Artículo 4. Producción de patata de siembra."
+    ],
+    [
+      "BOE-A-2016-888",
+      "title1",
+      "art-5",
+      "Artículo 5. Precintado de la patata de siembra."
     ]
   ],
   "seleccionador": [
@@ -110811,6 +111789,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title7",
       "art-62",
       "Artículo 62. Pérdida de la condición de conservador."
+    ],
+    [
+      "BOE-A-2016-888",
+      "title1",
+      "art-7",
+      "Artículo 7. Productores de patata de siembra."
     ]
   ],
   "seleccionadores": [
@@ -110825,6 +111809,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title7",
       "art-61",
       "Artículo 61. Efectos de la inscripción."
+    ],
+    [
+      "BOE-A-2016-888",
+      "title1",
+      "art-7",
+      "Artículo 7. Productores de patata de siembra."
     ]
   ],
   "seccionamiento": [
@@ -113409,6 +114399,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title1",
       "art-5",
       "Artículo 5. Señalética informativa de los parques nacio"
+    ],
+    [
+      "BOE-A-2016-12433",
+      "title1",
+      "art-3",
+      "Artículo 3. Funciones."
     ]
   ],
   "sedentario": [
@@ -113787,6 +114783,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title1",
       "art-11",
       "Artículo 11. Justificación."
+    ],
+    [
+      "BOE-A-2017-2063",
+      "title4",
+      "art-13",
+      "Artículo 13. Actas de las reuniones."
     ]
   ],
   "seve": [
@@ -115049,6 +116051,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title3",
       "art-5-11",
       "Artículo 5. Principios para el almacenamiento de produc"
+    ],
+    [
+      "BOE-A-2016-11954",
+      "title1",
+      "articulo-tercero-modificacion-del-real-decreto-1159-2010-de-",
+      "Artículo tercero. Modificación del Real Decreto 1159/20"
     ]
   ],
   "separable": [
@@ -115337,6 +116345,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title4",
       "art-58",
       "Artículo 58. Compromisos de las personas demandantes de"
+    ],
+    [
+      "BOE-A-2016-8044",
+      "title1",
+      "art-4",
+      "Artículo 4. Requisitos para obtener la autorización."
     ]
   ],
   "serviciosmin": [
@@ -115447,6 +116461,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2016-7303",
+      "title1",
+      "art-4",
+      "Artículo 4. Disposiciones encaminadas a evitar o reduci"
     ]
   ],
   "sedimentacion": [
@@ -115531,6 +116551,72 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title5",
       "art-12",
       "Artículo 12. Bases para la utilización de cementos."
+    ],
+    [
+      "BOE-A-2016-5530",
+      "title10",
+      "art-5-6",
+      "Artículo 5. Procedimientos de evaluación de la conformi"
+    ],
+    [
+      "BOE-A-2016-5530",
+      "title11",
+      "art-5-7",
+      "Artículo 5. Procedimientos para la evaluación de la con"
+    ],
+    [
+      "BOE-A-2016-5530",
+      "title12",
+      "art-5-8",
+      "Artículo 5. Procedimientos de evaluación de la conformi"
+    ],
+    [
+      "BOE-A-2016-5530",
+      "title13",
+      "art-5-9",
+      "Artículo 5. Módulos para la evaluación de la conformida"
+    ],
+    [
+      "BOE-A-2016-5530",
+      "title14",
+      "art-5-10",
+      "Artículo 5. Módulos para la evaluación de la conformida"
+    ],
+    [
+      "BOE-A-2016-5530",
+      "title15",
+      "art-5-11",
+      "Artículo 5. Módulos para la evaluación de la conformida"
+    ],
+    [
+      "BOE-A-2016-5530",
+      "title16",
+      "art-5-12",
+      "Artículo 5. Módulos para la evaluación de la conformida"
+    ],
+    [
+      "BOE-A-2016-5530",
+      "title17",
+      "art-5-13",
+      "Artículo 5. Módulos para la evaluación de la conformida"
+    ],
+    [
+      "BOE-A-2016-5530",
+      "title18",
+      "art-5-14",
+      "Artículo 5. Módulos para la evaluación de la conformida"
+    ],
+    [
+      "BOE-A-2016-5530",
+      "title19",
+      "art-5-15",
+      "Artículo 5. Módulos para la evaluación de la conformida"
+    ],
+    [
+      "BOE-A-2016-5530",
+      "title20",
+      "art-5-16",
+      "Artículo 5. Módulos para la evaluación de la conformida"
     ]
   ],
   "secuenciacion": [
@@ -115597,6 +116683,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2017-1677",
+      "title8",
+      "art-54",
+      "Artículo 54. Septuagenarios y enfermos graves."
     ]
   ],
   "senalizado": [
@@ -116115,6 +117207,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title23",
       "art-32-2",
       "Artículo 32. Revisiones e inspecciones periódicas."
+    ],
+    [
+      "BOE-A-2017-1935",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "semigratuita": [
@@ -116385,6 +117483,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title1",
       "art-10",
       "Artículo 10. Resolución."
+    ],
+    [
+      "BOE-A-2016-10461",
+      "title1",
+      "art-15",
+      "Artículo 15. Instrucción y resolución."
     ]
   ],
   "secuenciar": [
@@ -116497,6 +117601,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title18",
       "art-283",
       "Artículo 283."
+    ],
+    [
+      "BOE-A-2016-888",
+      "title1",
+      "art-4",
+      "Artículo 4. Producción de patata de siembra."
     ]
   ],
   "seguirian": [
@@ -117083,6 +118193,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title4",
       "art-43",
       "Artículo 43. Publicidad ilícita."
+    ],
+    [
+      "BOE-A-2015-14082",
+      "title9",
+      "art-42",
+      "Artículo 42. Publicaciones."
     ]
   ],
   "sevimar": [
@@ -117527,6 +118643,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title3",
       "art-37",
       "Artículo 37. Descripción de la práctica de siembra dire"
+    ],
+    [
+      "BOE-A-2016-888",
+      "title1",
+      "art-6",
+      "Artículo 6. Ensayos de pre y postcontrol."
     ]
   ],
   "semidesgrasados": [
@@ -117625,6 +118747,30 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title1",
       "art-11",
       "Artículo 11. Materias primas y otros ingredientes."
+    ],
+    [
+      "BOE-A-2016-11951",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2016-11951",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones y denominaciones."
+    ],
+    [
+      "BOE-A-2016-11951",
+      "title1",
+      "art-4",
+      "Artículo 4. Características de los productos terminados"
+    ],
+    [
+      "BOE-A-2016-11951",
+      "title1",
+      "art-5",
+      "Artículo 5. Información alimentaria."
     ]
   ],
   "sentimiento": [
@@ -118687,6 +119833,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title3",
       "art-46",
       "Art. 46."
+    ],
+    [
+      "BOE-A-2016-5530",
+      "title11",
+      "art-2-7",
+      "Artículo 2. Definiciones."
     ]
   ],
   "separandolos": [
@@ -118915,6 +120067,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title1",
       "art-2-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2016-11951",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones y denominaciones."
     ]
   ],
   "senalarlo": [
@@ -118975,6 +120133,24 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title1",
       "art-6",
       "Artículo 6. Denominaciones del pan especial."
+    ],
+    [
+      "BOE-A-2016-11951",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones y denominaciones."
+    ],
+    [
+      "BOE-A-2016-11951",
+      "title1",
+      "art-4",
+      "Artículo 4. Características de los productos terminados"
+    ],
+    [
+      "BOE-A-2016-11951",
+      "title1",
+      "art-5",
+      "Artículo 5. Información alimentaria."
     ]
   ],
   "servilletas": [
@@ -119087,6 +120263,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title32",
       "art-13-6",
       "Artículo 13. Distancias entre instalaciones."
+    ],
+    [
+      "BOE-A-2017-2313",
+      "title10",
+      "art-147",
+      "Artículo 147. Normas generales."
     ]
   ],
   "segado": [
@@ -119161,6 +120343,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title7",
       "art-31",
       "Artículo 31. Insignias."
+    ],
+    [
+      "BOE-A-2016-888",
+      "title1",
+      "art-4",
+      "Artículo 4. Producción de patata de siembra."
     ]
   ],
   "segar": [
@@ -119613,6 +120801,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title3",
       "art-30",
       "Artículo 30. Requisitos de las nuevas plantaciones."
+    ],
+    [
+      "BOE-A-2016-5530",
+      "title11",
+      "art-2-7",
+      "Artículo 2. Definiciones."
     ]
   ],
   "selvicultores": [
@@ -119981,6 +121175,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title2",
       "art-4",
       "Artículo 4. Fines y funciones del Colegio."
+    ],
+    [
+      "BOE-A-2015-14263",
+      "title3",
+      "art-28",
+      "Artículo 28. Fase de intervención."
     ]
   ],
   "sepulcros": [
@@ -120845,6 +122045,24 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title40",
       "art-21-6",
       "Artículo 21. Recipientes de dosificación."
+    ],
+    [
+      "BOE-A-2017-1935",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2017-1935",
+      "title1",
+      "art-13",
+      "Artículo 13. Otros requisitos que deben cumplirse duran"
+    ],
+    [
+      "BOE-A-2016-5530",
+      "title15",
+      "art-2-11",
+      "Artículo 2. Definiciones."
     ]
   ],
   "semirrefrigerados": [
@@ -120931,6 +122149,114 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title1",
       "art-6",
       "Artículo 6. Cuantía de las ayudas."
+    ]
+  ],
+  "semienterrados": [
+    [
+      "BOE-A-2017-2313",
+      "title4",
+      "art-57",
+      "Artículo 57. Polvorines."
+    ],
+    [
+      "BOE-A-2017-2313",
+      "title4",
+      "art-58",
+      "Artículo 58. Polvorines superficiales y semienterrados."
+    ],
+    [
+      "BOE-A-2017-2313",
+      "title4",
+      "art-76",
+      "Artículo 76. Polvorines de productos terminados y de co"
+    ],
+    [
+      "BOE-A-2017-2313",
+      "title4",
+      "art-91",
+      "Artículo 91. Polvorines auxiliares asociados a fábricas"
+    ]
+  ],
+  "semienterrado": [
+    [
+      "BOE-A-2017-2313",
+      "title4",
+      "art-58",
+      "Artículo 58. Polvorines superficiales y semienterrados."
+    ]
+  ],
+  "sellarlas": [
+    [
+      "BOE-A-2017-2063",
+      "title4",
+      "art-18",
+      "Artículo 18. Composición y reuniones."
+    ]
+  ],
+  "semolosa": [
+    [
+      "BOE-A-2016-11951",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones y denominaciones."
+    ]
+  ],
+  "semiacabadas": [
+    [
+      "BOE-A-2016-2578",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2016-2578",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2016-2578",
+      "title2",
+      "art-8",
+      "Artículo 8. Comercialización de embarcaciones semiacaba"
+    ],
+    [
+      "BOE-A-2016-2578",
+      "title9",
+      "art-29",
+      "Artículo 29. Declaración UE de conformidad."
+    ]
+  ],
+  "semiacabada": [
+    [
+      "BOE-A-2016-2578",
+      "title2",
+      "art-8",
+      "Artículo 8. Comercialización de embarcaciones semiacaba"
+    ]
+  ],
+  "semitempranas": [
+    [
+      "BOE-A-2016-888",
+      "title1",
+      "art-4",
+      "Artículo 4. Producción de patata de siembra."
+    ]
+  ],
+  "sepedonicus": [
+    [
+      "BOE-A-2016-888",
+      "title1",
+      "art-4",
+      "Artículo 4. Producción de patata de siembra."
+    ]
+  ],
+  "sembrara": [
+    [
+      "BOE-A-2016-888",
+      "title1",
+      "art-4",
+      "Artículo 4. Producción de patata de siembra."
     ]
   ]
 };

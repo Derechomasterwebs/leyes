@@ -1377,6 +1377,18 @@ window.BOE_SEARCH_SHARDS["ah"] = {
       "title1",
       "articulo-unico-condiciones-especiales-de-aplicacion-del-regi",
       "Artículo único. Condiciones especiales de aplicación de"
+    ],
+    [
+      "BOE-A-2017-2309",
+      "title2",
+      "art-8",
+      "Artículo 8. Prospectiva del título en el sector o secto"
+    ],
+    [
+      "BOE-A-2016-1460",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y definiciones."
     ]
   ],
   "ahorradores": [
@@ -1561,6 +1573,14 @@ window.BOE_SEARCH_SHARDS["ah"] = {
       "title1",
       "art-4",
       "Artículo 4. Centro Nacional de Referencia de bienestar "
+    ]
+  ],
+  "ahorrada": [
+    [
+      "BOE-A-2016-1460",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y definiciones."
     ]
   ]
 };

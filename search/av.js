@@ -2619,6 +2619,24 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title3",
       "art-7",
       "Artículo 7. Acciones del Programa Nacional."
+    ],
+    [
+      "BOE-A-2015-14082",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2015-14082",
+      "title8",
+      "art-34",
+      "Artículo 34. Fabricación e importación de los medicamen"
+    ],
+    [
+      "BOE-A-2015-14082",
+      "title9",
+      "art-38",
+      "Artículo 38. Normas de buena práctica clínica."
     ]
   ],
   "aviso": [
@@ -3693,6 +3711,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title6",
       "art-53",
       "Artículo 53. Atribuciones de la Junta Directiva de la D"
+    ],
+    [
+      "BOE-A-2017-2063",
+      "title4",
+      "art-27",
+      "Artículo 27. Junta Rectora Autonómica o Territorial."
     ]
   ],
   "avocado": [
@@ -4777,6 +4801,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title1",
       "art-12",
       "Artículo 12. Dirección General de Ordenación Profesiona"
+    ],
+    [
+      "BOE-A-2015-14082",
+      "title4",
+      "art-16",
+      "Artículo 16. Normas generales de funcionamiento de los "
     ]
   ],
   "avalista": [
@@ -5687,6 +5717,36 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title1",
       "art-11",
       "Artículo 11. Dirección General de Cartera Básica de Ser"
+    ],
+    [
+      "BOE-A-2016-7303",
+      "title1",
+      "art-4",
+      "Artículo 4. Disposiciones encaminadas a evitar o reduci"
+    ],
+    [
+      "BOE-A-2015-14028",
+      "title3",
+      "art-7",
+      "Artículo 7. Funciones de la Comisión Permanente de Farm"
+    ],
+    [
+      "BOE-A-2015-13207",
+      "title2",
+      "art-8",
+      "Artículo 8. Publicidad de la calificación por edades."
+    ],
+    [
+      "BOE-A-2015-13207",
+      "title2",
+      "art-16",
+      "Artículo 16. Información para el público."
+    ],
+    [
+      "BOE-A-2015-13207",
+      "title3",
+      "art-25",
+      "Artículo 25. Obligaciones generales de los beneficiario"
     ]
   ],
   "averias": [
@@ -6199,6 +6259,24 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title4",
       "art-17",
       "Artículo 17. Obligaciones de las empresas mantenedoras."
+    ],
+    [
+      "BOE-A-2017-2309",
+      "title2",
+      "art-5",
+      "Artículo 5. Competencias profesionales, personales y so"
+    ],
+    [
+      "BOE-A-2017-2309",
+      "title3",
+      "art-9",
+      "Artículo 9. Objetivos generales."
+    ],
+    [
+      "BOE-A-2017-2313",
+      "title10",
+      "art-174",
+      "Artículo 174. Normas generales."
     ]
   ],
   "aviones": [
@@ -6369,6 +6447,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title1",
       "art-3",
       "Artículo 3. Licencia de mecánico de a bordo."
+    ],
+    [
+      "BOE-A-2017-2313",
+      "title10",
+      "art-147",
+      "Artículo 147. Normas generales."
     ]
   ],
   "avion": [
@@ -6533,6 +6617,18 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title2",
       "art-10",
       "Artículo 10. Momentos de la transmisión de datos."
+    ],
+    [
+      "BOE-A-2017-2313",
+      "title10",
+      "art-174",
+      "Artículo 174. Normas generales."
+    ],
+    [
+      "BOE-A-2017-2313",
+      "title10",
+      "art-176",
+      "Artículo 176. Vehículos."
     ]
   ],
   "aviacion": [
@@ -8497,6 +8593,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2017-1674",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-3-2013-de-20-",
+      "Artículo único. Modificación de la Ley Orgánica 3/2013,"
     ]
   ],
   "avenidas": [
@@ -9425,6 +9527,24 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title1",
       "art-9",
       "Artículo 9. Competencias."
+    ],
+    [
+      "BOE-A-2017-2313",
+      "title4",
+      "art-96",
+      "Artículo 96. Polvorines transportables."
+    ],
+    [
+      "BOE-A-2016-5530",
+      "title19",
+      "art-2-15",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2015-13207",
+      "title2",
+      "art-8",
+      "Artículo 8. Publicidad de la calificación por edades."
     ]
   ],
   "avanzados": [
@@ -9685,6 +9805,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title3",
       "art-31",
       "Artículo 31. Obligaciones de información en materia de "
+    ],
+    [
+      "BOE-A-2017-2309",
+      "title2",
+      "art-8",
+      "Artículo 8. Prospectiva del título en el sector o secto"
     ]
   ],
   "avisar": [
@@ -10159,6 +10285,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title4",
       "art-36",
       "Artículo 36. Información y diligencias reservadas."
+    ],
+    [
+      "BOE-A-2017-1674",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-3-2013-de-20-",
+      "Artículo único. Modificación de la Ley Orgánica 3/2013,"
     ]
   ],
   "averiguar": [
@@ -11053,6 +11185,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title2",
       "art-10",
       "Artículo 10. Documentación que se acompaña a las solici"
+    ],
+    [
+      "BOE-A-2017-1674",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-3-2013-de-20-",
+      "Artículo único. Modificación de la Ley Orgánica 3/2013,"
     ]
   ],
   "avisado": [
@@ -11633,6 +11771,24 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title28",
       "art-13-4",
       "Artículo 13. Instalaciones de seguridad."
+    ],
+    [
+      "BOE-A-2017-2313",
+      "title9",
+      "art-140",
+      "Artículo 140. Medidas de seguridad."
+    ],
+    [
+      "BOE-A-2017-2313",
+      "title10",
+      "art-156",
+      "Artículo 156. Paradas."
+    ],
+    [
+      "BOE-A-2016-5530",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "avanzaran": [
@@ -12635,6 +12791,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title5",
       "art-50",
       "Artículo 50. Importe de los avales del Estado."
+    ],
+    [
+      "BOE-A-2016-5530",
+      "title2",
+      "art-3",
+      "Artículo 3. Trazabilidad, exactitud e incertidumbre de "
     ]
   ],
   "avise": [
@@ -13207,6 +13369,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title16",
       "art-9-6",
       "Artículo 9. Utilización."
+    ],
+    [
+      "BOE-A-2017-2313",
+      "title10",
+      "art-162",
+      "Artículo 162. Normas generales."
     ]
   ],
   "averiada": [
@@ -14247,6 +14415,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title20",
       "art-330",
       "Artículo 330."
+    ],
+    [
+      "BOE-A-2017-1935",
+      "title1",
+      "art-13",
+      "Artículo 13. Otros requisitos que deben cumplirse duran"
     ]
   ],
   "avisada": [
@@ -14353,6 +14527,14 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title1",
       "articulo-primero-modificacion-del-reglamento-de-armas-aproba",
       "Artículo primero. Modificación del Reglamento de Armas,"
+    ]
+  ],
+  "avocarse": [
+    [
+      "BOE-A-2017-2063",
+      "title4",
+      "art-20",
+      "Artículo 20. Competencias de la Junta de Gobierno."
     ]
   ]
 };

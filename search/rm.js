@@ -38,5 +38,21 @@ window.BOE_SEARCH_SHARDS["rm"] = {
       "art-9",
       "Artículo 9. Modalidades de las becas en las enseñanzas "
     ]
+  ],
+  "rmrv": [
+    [
+      "BOE-A-2016-11094",
+      "title1",
+      "articulo-unico-modificacion-del-real-decreto-216-2014-de-28-",
+      "Artículo único. Modificación del Real Decreto 216/2014,"
+    ]
+  ],
+  "rmrf": [
+    [
+      "BOE-A-2016-11094",
+      "title1",
+      "articulo-unico-modificacion-del-real-decreto-216-2014-de-28-",
+      "Artículo único. Modificación del Real Decreto 216/2014,"
+    ]
   ]
 };

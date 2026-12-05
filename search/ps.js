@@ -445,6 +445,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title1",
       "art-4",
       "Artículo 4. Delitos de terrorismo y delitos graves."
+    ],
+    [
+      "BOE-A-2016-3",
+      "title1",
+      "art-2",
+      "Artículo 2. Naturaleza y adscripción."
     ]
   ],
   "psicologicos": [
@@ -603,6 +609,24 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title2",
       "art-7",
       "Artículo 7. Efectos de la autorización de residencia te"
+    ],
+    [
+      "BOE-A-2015-14263",
+      "title2",
+      "art-10",
+      "Artículo 10. El Consejo Asesor de Asistencia a las Víct"
+    ],
+    [
+      "BOE-A-2015-14263",
+      "title3",
+      "art-19",
+      "Artículo 19. Funciones de las Oficinas de Asistencia a "
+    ],
+    [
+      "BOE-A-2015-14263",
+      "title3",
+      "art-22",
+      "Artículo 22. La asistencia psicológica."
     ]
   ],
   "psicologica": [
@@ -989,6 +1013,36 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title1",
       "art-6",
       "Artículo 6. Contenido y ámbitos formativos de los módul"
+    ],
+    [
+      "BOE-A-2015-14263",
+      "title3",
+      "art-19",
+      "Artículo 19. Funciones de las Oficinas de Asistencia a "
+    ],
+    [
+      "BOE-A-2015-14263",
+      "title3",
+      "art-20",
+      "Artículo 20. La asistencia."
+    ],
+    [
+      "BOE-A-2015-14263",
+      "title3",
+      "art-22",
+      "Artículo 22. La asistencia psicológica."
+    ],
+    [
+      "BOE-A-2015-14263",
+      "title3",
+      "art-28",
+      "Artículo 28. Fase de intervención."
+    ],
+    [
+      "BOE-A-2015-14263",
+      "title3",
+      "art-33",
+      "Artículo 33. La Oficina de Información y Asistencia a l"
     ]
   ],
   "psiquiatricos": [
@@ -1491,6 +1545,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title3",
       "art-28",
       "Artículo 28. Infracciones."
+    ],
+    [
+      "BOE-A-2015-14263",
+      "title3",
+      "art-28",
+      "Artículo 28. Fase de intervención."
     ]
   ],
   "psicologos": [
@@ -1541,6 +1601,18 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title1",
       "art-4",
       "Artículo 4. Composición."
+    ],
+    [
+      "BOE-A-2015-14263",
+      "title2",
+      "art-10",
+      "Artículo 10. El Consejo Asesor de Asistencia a las Víct"
+    ],
+    [
+      "BOE-A-2015-14263",
+      "title3",
+      "art-18",
+      "Artículo 18. Personal de las Oficinas de Asistencia a l"
     ]
   ],
   "psicologico": [
@@ -1837,6 +1909,36 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title4",
       "art-18",
       "Artículo 18. Infracciones de las normas de convivencia."
+    ],
+    [
+      "BOE-A-2015-14263",
+      "title3",
+      "art-12",
+      "Artículo 12. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2015-14263",
+      "title3",
+      "art-17",
+      "Artículo 17. Objetivos de las Oficinas."
+    ],
+    [
+      "BOE-A-2015-14263",
+      "title3",
+      "art-19",
+      "Artículo 19. Funciones de las Oficinas de Asistencia a "
+    ],
+    [
+      "BOE-A-2015-14263",
+      "title3",
+      "art-28",
+      "Artículo 28. Fase de intervención."
+    ],
+    [
+      "BOE-A-2015-14263",
+      "title3",
+      "art-32",
+      "Artículo 32. Plan de apoyo psicológico."
     ]
   ],
   "psiquico": [
@@ -2173,6 +2275,48 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title3",
       "art-16",
       "Artículo 16. Exploraciones médico-forenses y de los equ"
+    ],
+    [
+      "BOE-A-2017-1677",
+      "title2",
+      "art-9",
+      "Artículo 9. Organización del Establecimiento Penitencia"
+    ],
+    [
+      "BOE-A-2017-1677",
+      "title4",
+      "art-38",
+      "Artículo 38. Forma de determinación de las actividades "
+    ],
+    [
+      "BOE-A-2015-14263",
+      "title3",
+      "art-19",
+      "Artículo 19. Funciones de las Oficinas de Asistencia a "
+    ],
+    [
+      "BOE-A-2015-14263",
+      "title3",
+      "art-27",
+      "Artículo 27. Fase de información."
+    ],
+    [
+      "BOE-A-2015-14263",
+      "title3",
+      "art-34",
+      "Artículo 34. La red de coordinación."
+    ],
+    [
+      "BOE-A-2015-14082",
+      "title2",
+      "art-5",
+      "Artículo 5. Ensayos clínicos con menores."
+    ],
+    [
+      "BOE-A-2015-14082",
+      "title2",
+      "art-6",
+      "Artículo 6. Ensayos clínicos con personas con la capaci"
     ]
   ],
   "psiquicas": [
@@ -2331,6 +2475,18 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title2",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2015-14263",
+      "title3",
+      "art-13",
+      "Artículo 13. Ámbito subjetivo."
+    ],
+    [
+      "BOE-A-2015-14263",
+      "title3",
+      "art-32",
+      "Artículo 32. Plan de apoyo psicológico."
     ]
   ],
   "psiquicos": [
@@ -2549,6 +2705,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title2",
       "art-36",
       "Artículo 36. Excedencia basada en la consideración de v"
+    ],
+    [
+      "BOE-A-2015-13872",
+      "title2",
+      "art-9",
+      "Artículo 9. Citación y realización de la pericia."
     ]
   ],
   "psicotecnicas": [
@@ -3687,6 +3849,30 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title3",
       "art-11",
       "Artículo 11. Composición y funciones de los órganos de "
+    ],
+    [
+      "BOE-A-2015-13436",
+      "title2",
+      "art-4",
+      "Artículo 4. Procedimiento para la evaluación de las con"
+    ],
+    [
+      "BOE-A-2015-13436",
+      "title2",
+      "art-5",
+      "Artículo 5. Procedimiento para la evaluación de las apt"
+    ],
+    [
+      "BOE-A-2015-13436",
+      "title2",
+      "art-6",
+      "Artículo 6. Competencia en relación con el procedimient"
+    ],
+    [
+      "BOE-A-2015-13436",
+      "title2",
+      "art-7",
+      "Artículo 7. Tramitación del procedimiento para el recon"
     ]
   ],
   "psiquiatrico": [
@@ -3907,6 +4093,18 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title3",
       "art-18",
       "Artículo 18. Objetivo."
+    ],
+    [
+      "BOE-A-2017-1677",
+      "title4",
+      "art-35",
+      "Artículo 35. Método para conseguir la reeducación y rei"
+    ],
+    [
+      "BOE-A-2017-1677",
+      "title4",
+      "art-39",
+      "Artículo 39. Actividades y talleres."
     ]
   ],
   "psicofisico": [
@@ -4311,6 +4509,18 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title3",
       "art-9",
       "Artículo 9. Evaluaciones extraordinarias para determina"
+    ],
+    [
+      "BOE-A-2015-14263",
+      "title3",
+      "art-27",
+      "Artículo 27. Fase de información."
+    ],
+    [
+      "BOE-A-2015-14263",
+      "title3",
+      "art-28",
+      "Artículo 28. Fase de intervención."
     ]
   ],
   "psicopedagogia": [
@@ -4831,6 +5041,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title5",
       "art-18",
       "Artículo 18. Informes complementarios."
+    ],
+    [
+      "BOE-A-2015-14263",
+      "title3",
+      "art-34",
+      "Artículo 34. La red de coordinación."
     ]
   ],
   "psics": [
@@ -4951,6 +5167,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title2",
       "art-20",
       "Artículo 20. Muestras."
+    ],
+    [
+      "BOE-A-2015-14082",
+      "title8",
+      "art-34",
+      "Artículo 34. Fabricación e importación de los medicamen"
     ]
   ],
   "psitacidas": [
@@ -5035,6 +5257,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title6",
       "art-35",
       "Artículo 35. Evaluación de las actitudes y valores del "
+    ],
+    [
+      "BOE-A-2017-1677",
+      "title2",
+      "art-13",
+      "Artículo 13. Equipo de Observación y Tratamiento."
     ]
   ],
   "psicometricas": [
@@ -5329,6 +5557,14 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title5",
       "art-18",
       "Artículo 18. Infracciones."
+    ]
+  ],
+  "psiquiatra": [
+    [
+      "BOE-A-2017-1677",
+      "title2",
+      "art-13",
+      "Artículo 13. Equipo de Observación y Tratamiento."
     ]
   ]
 };

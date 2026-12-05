@@ -165,6 +165,36 @@ window.BOE_SEARCH_SHARDS["sn"] = {
       "title1",
       "art-4",
       "Artículo 4. Notificación de sucesos en las actividades "
+    ],
+    [
+      "BOE-A-2016-6474",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2016-6474",
+      "title1",
+      "art-2",
+      "Artículo 2. Finalidad."
+    ],
+    [
+      "BOE-A-2016-6474",
+      "title1",
+      "art-3",
+      "Artículo 3. Entidades integrantes de los IIS."
+    ],
+    [
+      "BOE-A-2016-6474",
+      "title1",
+      "art-4",
+      "Artículo 4. Requisitos necesarios para el otorgamiento "
+    ],
+    [
+      "BOE-A-2016-6474",
+      "title2",
+      "art-8",
+      "Artículo 8. Composición de la Comisión de Evaluación."
     ]
   ],
   "sng": [

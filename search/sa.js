@@ -16845,6 +16845,36 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title4",
       "articulo-sexto-modificacion-de-la-ley-45-1999-de-29-de-novie",
       "Artículo sexto. Modificación de la Ley 45/1999, de 29 d"
+    ],
+    [
+      "BOE-A-2017-2063",
+      "title8",
+      "art-46",
+      "Artículo 46. Régimen disciplinario."
+    ],
+    [
+      "BOE-A-2017-2063",
+      "title8",
+      "art-51",
+      "Artículo 51. Extinción de la responsabilidad disciplina"
+    ],
+    [
+      "BOE-A-2017-1674",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-3-2013-de-20-",
+      "Artículo único. Modificación de la Ley Orgánica 3/2013,"
+    ],
+    [
+      "BOE-A-2017-1677",
+      "title3",
+      "art-23",
+      "Artículo 23. Distribución de los internos."
+    ],
+    [
+      "BOE-A-2016-7303",
+      "title1",
+      "art-12",
+      "Artículo 12. Infracciones y sanciones."
     ]
   ],
   "sancionado": [
@@ -19413,6 +19443,36 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-2",
       "Artículo 2. Beneficiarios."
+    ],
+    [
+      "BOE-A-2017-2313",
+      "title3",
+      "art-26",
+      "Artículo 26. Autorizaciones de establecimiento de fábri"
+    ],
+    [
+      "BOE-A-2017-2313",
+      "title11",
+      "art-184",
+      "Artículo 184. Procedimiento sancionador."
+    ],
+    [
+      "BOE-A-2017-1674",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-3-2013-de-20-",
+      "Artículo único. Modificación de la Ley Orgánica 3/2013,"
+    ],
+    [
+      "BOE-A-2016-2578",
+      "title13",
+      "art-57",
+      "Artículo 57. Normativa aplicable en el ámbito sancionad"
+    ],
+    [
+      "BOE-A-2015-14082",
+      "title11",
+      "art-48",
+      "Artículo 48. Procedimiento para la publicación de un es"
     ]
   ],
   "salazones": [
@@ -25767,6 +25827,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title2",
       "art-8",
       "Artículo 8. Prospectiva del título en el sector o secto"
+    ],
+    [
+      "BOE-A-2017-2309",
+      "title3",
+      "art-9",
+      "Artículo 9. Objetivos generales."
     ]
   ],
   "salariales": [
@@ -30455,6 +30521,96 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title3",
       "art-28",
       "Artículo 28. Retribuciones del personal estatutario y d"
+    ],
+    [
+      "BOE-A-2017-2063",
+      "title5",
+      "art-39",
+      "Artículo 39. Pérdida de la condición de colegiado."
+    ],
+    [
+      "BOE-A-2016-5530",
+      "title3",
+      "art-14",
+      "Artículo 14. Normas armonizadas y documentos normativos"
+    ],
+    [
+      "BOE-A-2016-5530",
+      "title6",
+      "art-2-2",
+      "Artículo 2. Modulo A: Control interno de la producción."
+    ],
+    [
+      "BOE-A-2016-5530",
+      "title6",
+      "art-3-2",
+      "Artículo 3. Módulo A1 Control interno de la producción "
+    ],
+    [
+      "BOE-A-2016-5530",
+      "title6",
+      "art-4-2",
+      "Artículo 4. Módulo A2: Control interno de la producción"
+    ],
+    [
+      "BOE-A-2016-5530",
+      "title6",
+      "art-5-2",
+      "Artículo 5. Modulo B: Examen de tipo."
+    ],
+    [
+      "BOE-A-2016-5530",
+      "title6",
+      "art-9-2",
+      "Artículo 9. Módulo D: Conformidad con el tipo basada en"
+    ],
+    [
+      "BOE-A-2016-5530",
+      "title6",
+      "art-10-2",
+      "Artículo 10. Módulo D1: Aseguramiento de la calidad del"
+    ],
+    [
+      "BOE-A-2016-5530",
+      "title6",
+      "art-11-2",
+      "Artículo 11. Módulo E: Conformidad con el tipo basada e"
+    ],
+    [
+      "BOE-A-2016-5530",
+      "title6",
+      "art-12-2",
+      "Artículo 12. Módulo E1: Aseguramiento de la calidad de "
+    ],
+    [
+      "BOE-A-2016-5530",
+      "title6",
+      "art-13-2",
+      "Artículo 13. Módulo F: Conformidad con el tipo basada e"
+    ],
+    [
+      "BOE-A-2016-5530",
+      "title6",
+      "art-14-2",
+      "Artículo 14. Módulo F1: Conformidad basada en la verifi"
+    ],
+    [
+      "BOE-A-2016-5530",
+      "title6",
+      "art-15-2",
+      "Artículo 15. Módulo G: Conformidad basada en la verific"
+    ],
+    [
+      "BOE-A-2016-5530",
+      "title6",
+      "art-16-2",
+      "Artículo 16. Módulo H: Conformidad basada en el pleno a"
+    ],
+    [
+      "BOE-A-2016-5530",
+      "title6",
+      "art-17-2",
+      "Artículo 17. Módulo H1: Conformidad basada en el pleno "
     ]
   ],
   "satisfechas": [
@@ -32067,6 +32223,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-2",
       "Artículo 2. Modificación del texto refundido de la Ley "
+    ],
+    [
+      "BOE-A-2016-11954",
+      "title1",
+      "articulo-primero-modificacion-del-real-decreto-1514-2007-de-",
+      "Artículo primero. Modificación del Real Decreto 1514/20"
     ]
   ],
   "satisfechos": [
@@ -32927,6 +33089,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "articulo-tercero-modificacion-de-la-ley-11-2015-de-18-de-jun",
       "Artículo tercero. Modificación de la Ley 11/2015, de 18"
+    ],
+    [
+      "BOE-A-2016-6569",
+      "title3",
+      "art-13-sexies",
+      "Artículo 13 sexies. Información y transparencia."
     ]
   ],
   "sabado": [
@@ -34731,6 +34899,18 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title2",
       "art-12",
       "Artículo 12. Seguimiento del cumplimiento del Código de"
+    ],
+    [
+      "BOE-A-2016-5530",
+      "title12",
+      "art-2-8",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2016-5530",
+      "title13",
+      "art-2-9",
+      "Artículo 2. Definiciones."
     ]
   ],
   "sancionaran": [
@@ -35435,6 +35615,24 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title7",
       "art-23",
       "Artículo 23. Infracciones y sanciones."
+    ],
+    [
+      "BOE-A-2017-1674",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-3-2013-de-20-",
+      "Artículo único. Modificación de la Ley Orgánica 3/2013,"
+    ],
+    [
+      "BOE-A-2016-10461",
+      "title1",
+      "art-19",
+      "Artículo 19. Infracciones y sanciones."
+    ],
+    [
+      "BOE-A-2016-2578",
+      "title13",
+      "art-57",
+      "Artículo 57. Normativa aplicable en el ámbito sancionad"
     ]
   ],
   "sancionada": [
@@ -36121,6 +36319,24 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-2",
       "Artículo 2. Beneficiarios."
+    ],
+    [
+      "BOE-A-2017-2313",
+      "title11",
+      "art-181",
+      "Artículo 181. Inspección y sanciones."
+    ],
+    [
+      "BOE-A-2017-2063",
+      "title8",
+      "art-48",
+      "Artículo 48. Sanciones disciplinarias."
+    ],
+    [
+      "BOE-A-2017-1674",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-3-2013-de-20-",
+      "Artículo único. Modificación de la Ley Orgánica 3/2013,"
     ]
   ],
   "sanguesa": [
@@ -37871,6 +38087,30 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title2",
       "art-2",
       "Artículo 2. Solicitudes de asignación gratuita de derec"
+    ],
+    [
+      "BOE-A-2017-2313",
+      "title3",
+      "art-31",
+      "Artículo 31. Certificado de idoneidad y puesta en march"
+    ],
+    [
+      "BOE-A-2017-2313",
+      "title4",
+      "art-67",
+      "Artículo 67. Certificado de idoneidad y puesta en march"
+    ],
+    [
+      "BOE-A-2016-5530",
+      "title5",
+      "art-58",
+      "Artículo 58. Requisitos relativos a los organismos noti"
+    ],
+    [
+      "BOE-A-2016-2578",
+      "title11",
+      "art-42",
+      "Artículo 42. Requisitos relativos a los organismos de e"
     ]
   ],
   "salvaguardando": [
@@ -37999,6 +38239,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title3",
       "art-18",
       "Artículo 18. Visado."
+    ],
+    [
+      "BOE-A-2015-14082",
+      "title10",
+      "art-45",
+      "Artículo 45. Procedimiento de inspección."
     ]
   ],
   "satisfacerla": [
@@ -38507,6 +38753,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title3",
       "art-48",
       "Artículo 48. Las sanciones y su clasificación."
+    ],
+    [
+      "BOE-A-2017-1674",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-3-2013-de-20-",
+      "Artículo único. Modificación de la Ley Orgánica 3/2013,"
     ]
   ],
   "saldos": [
@@ -39915,6 +40167,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "articulo-primero-modificacion-del-reglamento-del-impuesto-so",
       "Artículo primero. Modificación del Reglamento del Impue"
+    ],
+    [
+      "BOE-A-2015-13207",
+      "title2",
+      "art-11",
+      "Artículo 11. Aportaciones."
     ]
   ],
   "satisfacerlas": [
@@ -40177,6 +40435,18 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title2",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2016-5530",
+      "title6",
+      "art-13-2",
+      "Artículo 13. Módulo F: Conformidad con el tipo basada e"
+    ],
+    [
+      "BOE-A-2016-5530",
+      "title6",
+      "art-14-2",
+      "Artículo 14. Módulo F1: Conformidad basada en la verifi"
     ]
   ],
   "satisface": [
@@ -40485,6 +40755,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "articulo-unico-modificacion-del-real-decreto-1060-2015-de-20",
       "Artículo único. Modificación del Real Decreto 1060/2015"
+    ],
+    [
+      "BOE-A-2016-5530",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "satisfagan": [
@@ -41267,6 +41543,36 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title3",
       "art-18",
       "Artículo 18. Pérdida de la condición de colegiado."
+    ],
+    [
+      "BOE-A-2017-2063",
+      "title6",
+      "art-42",
+      "Artículo 42. Recursos económicos."
+    ],
+    [
+      "BOE-A-2016-11952",
+      "title1",
+      "art-7",
+      "Artículo 7. Información alimentaria facilitada al consu"
+    ],
+    [
+      "BOE-A-2016-5530",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2016-5530",
+      "title3",
+      "art-14",
+      "Artículo 14. Normas armonizadas y documentos normativos"
+    ],
+    [
+      "BOE-A-2016-5530",
+      "title5",
+      "art-62",
+      "Artículo 62. Procedimiento de designación."
     ]
   ],
   "sanguineo": [
@@ -41559,6 +41865,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title2",
       "art-14",
       "Artículo 14. Garantías en la práctica de los controles."
+    ],
+    [
+      "BOE-A-2016-8044",
+      "title1",
+      "art-3",
+      "Artículo 3. Documentos a adjuntar a la solicitud."
     ]
   ],
   "sanatorios": [
@@ -42695,6 +43007,36 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-12",
       "Artículo 12. Régimen sancionador."
+    ],
+    [
+      "BOE-A-2017-2063",
+      "title8",
+      "art-46",
+      "Artículo 46. Régimen disciplinario."
+    ],
+    [
+      "BOE-A-2017-1674",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-3-2013-de-20-",
+      "Artículo único. Modificación de la Ley Orgánica 3/2013,"
+    ],
+    [
+      "BOE-A-2016-11952",
+      "title1",
+      "art-10",
+      "Artículo 10. Régimen sancionador."
+    ],
+    [
+      "BOE-A-2016-6166",
+      "title1",
+      "art-20",
+      "Artículo 20. Infracciones y sanciones."
+    ],
+    [
+      "BOE-A-2016-1460",
+      "title5",
+      "art-14",
+      "Artículo 14. Infracciones y sanciones."
     ]
   ],
   "satisfara": [
@@ -44531,6 +44873,36 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title5",
       "art-38",
       "Artículo 38. Competencia."
+    ],
+    [
+      "BOE-A-2017-2313",
+      "title11",
+      "art-185",
+      "Artículo 185. Competencias."
+    ],
+    [
+      "BOE-A-2017-2313",
+      "title11",
+      "art-186",
+      "Artículo 186. Explosivos incautados."
+    ],
+    [
+      "BOE-A-2017-2063",
+      "title4",
+      "art-22",
+      "Artículo 22. Decano-Presidente."
+    ],
+    [
+      "BOE-A-2017-2063",
+      "title4",
+      "art-23",
+      "Artículo 23. Secretario General."
+    ],
+    [
+      "BOE-A-2017-2063",
+      "title4",
+      "art-28",
+      "Artículo 28. Decanos Autonómicos o Territoriales."
     ]
   ],
   "sabados": [
@@ -45777,6 +46149,30 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-3",
       "Artículo 3. Servicios comunes en el área de las Tecnolo"
+    ],
+    [
+      "BOE-A-2017-2313",
+      "title7",
+      "art-115",
+      "Artículo 115. Procedimiento de salvaguardia de la Unión"
+    ],
+    [
+      "BOE-A-2016-12273",
+      "title1",
+      "art-26",
+      "Artículo 26. Procedimiento de salvaguardia de la Unión "
+    ],
+    [
+      "BOE-A-2016-5530",
+      "title3",
+      "art-37",
+      "Artículo 37. Procedimiento de salvaguardia."
+    ],
+    [
+      "BOE-A-2016-2578",
+      "title12",
+      "art-56",
+      "Artículo 56. Vigilancia del mercado, control de product"
     ]
   ],
   "salubridad": [
@@ -46173,6 +46569,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title7",
       "art-60",
       "Artículo 60. Sanciones."
+    ],
+    [
+      "BOE-A-2016-10461",
+      "title1",
+      "art-19",
+      "Artículo 19. Infracciones y sanciones."
     ]
   ],
   "salvado": [
@@ -46325,6 +46727,18 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-15-2007-de-3-de-juli",
       "Artículo primero. Modificación de la Ley 15/2007, de 3 "
+    ],
+    [
+      "BOE-A-2016-11951",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones y denominaciones."
+    ],
+    [
+      "BOE-A-2016-11951",
+      "title1",
+      "art-4",
+      "Artículo 4. Características de los productos terminados"
     ]
   ],
   "saneen": [
@@ -46829,6 +47243,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-5",
       "Artículo 5. Competencias estatales."
+    ],
+    [
+      "BOE-A-2017-1674",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-3-2013-de-20-",
+      "Artículo único. Modificación de la Ley Orgánica 3/2013,"
     ]
   ],
   "satelite": [
@@ -47633,6 +48053,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-10",
       "Artículo 10. Funciones de las demás unidades de la estr"
+    ],
+    [
+      "BOE-A-2017-2313",
+      "title3",
+      "art-47",
+      "Artículo 47. Seguridad de las instalaciones."
     ]
   ],
   "satisfactorios": [
@@ -48393,6 +48819,18 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title11",
       "art-105",
       "Artículo 105. Reducción de tasas del apartado 1 del art"
+    ],
+    [
+      "BOE-A-2016-5530",
+      "title6",
+      "art-11-2",
+      "Artículo 11. Módulo E: Conformidad con el tipo basada e"
+    ],
+    [
+      "BOE-A-2016-2578",
+      "title11",
+      "art-45",
+      "Artículo 45. Procedimiento de notificación."
     ]
   ],
   "salvamentos": [
@@ -49037,6 +49475,18 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title8",
       "art-88",
       "Artículo 88."
+    ],
+    [
+      "BOE-A-2017-2313",
+      "title10",
+      "art-168",
+      "Artículo 168. Normas generales."
+    ],
+    [
+      "BOE-A-2017-1677",
+      "title5",
+      "art-43",
+      "Artículo 43. Permisos ordinarios y extraordinarios."
     ]
   ],
   "saben": [
@@ -49691,6 +50141,18 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-6",
       "Artículo 6. Optimización de las exposiciones médicas."
+    ],
+    [
+      "BOE-A-2016-11951",
+      "title1",
+      "art-3",
+      "Artículo 3. Materias primas y características. Otros in"
+    ],
+    [
+      "BOE-A-2016-888",
+      "title1",
+      "art-5",
+      "Artículo 5. Precintado de la patata de siembra."
     ]
   ],
   "sanas": [
@@ -49747,6 +50209,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-8",
       "Artículo 8. Características de los productos terminados"
+    ],
+    [
+      "BOE-A-2016-888",
+      "title1",
+      "art-4",
+      "Artículo 4. Producción de patata de siembra."
     ]
   ],
   "salvaguarde": [
@@ -50164,6 +50632,120 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "BOE-A-2020-12767",
       "title1",
       "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2017-2313",
+      "title2",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2016-7303",
+      "title1",
+      "art-5",
+      "Artículo 5. Valores límite de exposición y niveles de a"
+    ],
+    [
+      "BOE-A-2016-5530",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2016-5530",
+      "title6",
+      "art-2-2",
+      "Artículo 2. Modulo A: Control interno de la producción."
+    ],
+    [
+      "BOE-A-2016-5530",
+      "title6",
+      "art-3-2",
+      "Artículo 3. Módulo A1 Control interno de la producción "
+    ],
+    [
+      "BOE-A-2016-5530",
+      "title6",
+      "art-4-2",
+      "Artículo 4. Módulo A2: Control interno de la producción"
+    ],
+    [
+      "BOE-A-2016-5530",
+      "title6",
+      "art-6-2",
+      "Artículo 6. Módulo C: Conformidad con el tipo basada en"
+    ],
+    [
+      "BOE-A-2016-5530",
+      "title6",
+      "art-7-2",
+      "Artículo 7. Módulo C1 Conformidad con el tipo basada en"
+    ],
+    [
+      "BOE-A-2016-5530",
+      "title6",
+      "art-8-2",
+      "Artículo 8. Módulo C2: Conformidad con el tipo basada e"
+    ],
+    [
+      "BOE-A-2016-5530",
+      "title6",
+      "art-9-2",
+      "Artículo 9. Módulo D: Conformidad con el tipo basada en"
+    ],
+    [
+      "BOE-A-2016-5530",
+      "title6",
+      "art-10-2",
+      "Artículo 10. Módulo D1: Aseguramiento de la calidad del"
+    ],
+    [
+      "BOE-A-2016-5530",
+      "title6",
+      "art-11-2",
+      "Artículo 11. Módulo E: Conformidad con el tipo basada e"
+    ],
+    [
+      "BOE-A-2016-5530",
+      "title6",
+      "art-12-2",
+      "Artículo 12. Módulo E1: Aseguramiento de la calidad de "
+    ],
+    [
+      "BOE-A-2016-5530",
+      "title6",
+      "art-13-2",
+      "Artículo 13. Módulo F: Conformidad con el tipo basada e"
+    ],
+    [
+      "BOE-A-2016-5530",
+      "title6",
+      "art-14-2",
+      "Artículo 14. Módulo F1: Conformidad basada en la verifi"
+    ],
+    [
+      "BOE-A-2016-5530",
+      "title6",
+      "art-16-2",
+      "Artículo 16. Módulo H: Conformidad basada en el pleno a"
+    ],
+    [
+      "BOE-A-2016-5530",
+      "title6",
+      "art-17-2",
+      "Artículo 17. Módulo H1: Conformidad basada en el pleno "
+    ],
+    [
+      "BOE-A-2016-5530",
+      "title9",
+      "art-2-5",
+      "Artículo 2. Términos y definiciones."
+    ],
+    [
+      "BOE-A-2016-5530",
+      "title12",
+      "art-2-8",
       "Artículo 2. Definiciones."
     ]
   ],
@@ -51347,6 +51929,24 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-5",
       "Artículo 5. Actuaciones en relación con la Política Agr"
+    ],
+    [
+      "BOE-A-2016-10461",
+      "title1",
+      "art-3",
+      "Artículo 3. Componentes de la subvención de la Administ"
+    ],
+    [
+      "BOE-A-2016-10461",
+      "title1",
+      "art-7",
+      "Artículo 7. Requisitos específicos de la subvención adi"
+    ],
+    [
+      "BOE-A-2016-10461",
+      "title1",
+      "art-16",
+      "Artículo 16. Base de Datos para el Control Integral de "
     ]
   ],
   "salut": [
@@ -52119,6 +52719,18 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-11",
       "Artículo 11. Medidas para la promoción del reciclado de"
+    ],
+    [
+      "BOE-A-2016-888",
+      "title1",
+      "art-5",
+      "Artículo 5. Precintado de la patata de siembra."
+    ],
+    [
+      "BOE-A-2016-888",
+      "title1",
+      "art-8",
+      "Artículo 8. Comercialización."
     ]
   ],
   "salvas": [
@@ -54627,6 +55239,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title3",
       "art-11",
       "Artículo 11. Transporte colectivo de personas."
+    ],
+    [
+      "BOE-A-2016-5530",
+      "title7",
+      "art-3-3",
+      "Artículo 3. Requisitos esenciales."
     ]
   ],
   "salpicarse": [
@@ -54771,6 +55389,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title2",
       "art-58",
       "Artículo 58. Instalación de fábricas y control de opera"
+    ],
+    [
+      "BOE-A-2016-11952",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones relativas a las materias prima"
     ]
   ],
   "salvaguardadas": [
@@ -56221,6 +56845,22 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-10",
       "Artículo 10. Solicitudes."
+    ]
+  ],
+  "sah": [
+    [
+      "BOE-A-2016-11094",
+      "title1",
+      "articulo-unico-modificacion-del-real-decreto-216-2014-de-28-",
+      "Artículo único. Modificación del Real Decreto 216/2014,"
+    ]
+  ],
+  "sacudida": [
+    [
+      "BOE-A-2016-5530",
+      "title7",
+      "art-3-3",
+      "Artículo 3. Requisitos esenciales."
     ]
   ]
 };

@@ -5393,6 +5393,24 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title3",
       "art-27",
       "Artículo 27. Retribuciones de los miembros de las Carre"
+    ],
+    [
+      "BOE-A-2017-2063",
+      "title2",
+      "art-2",
+      "Artículo 2. Naturaleza, régimen jurídico y competencia."
+    ],
+    [
+      "BOE-A-2017-2063",
+      "title8",
+      "art-48",
+      "Artículo 48. Sanciones disciplinarias."
+    ],
+    [
+      "BOE-A-2017-1674",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-3-2013-de-20-",
+      "Artículo único. Modificación de la Ley Orgánica 3/2013,"
     ]
   ],
   "creditos": [
@@ -8587,6 +8605,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title3",
       "art-10",
       "Artículo 10. Evaluación de las deficiencias."
+    ],
+    [
+      "BOE-A-2016-6166",
+      "title1",
+      "art-11",
+      "Artículo 11. Propuesta de resolución provisional y defi"
     ]
   ],
   "crudo": [
@@ -8927,6 +8951,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title4",
       "art-112",
       "Artículo 112. Modificación y adaptación de las solicitu"
+    ],
+    [
+      "BOE-A-2017-2063",
+      "title2",
+      "art-2",
+      "Artículo 2. Naturaleza, régimen jurídico y competencia."
     ]
   ],
   "cruce": [
@@ -11035,6 +11065,18 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title3",
       "articulo-quinto-modificacion-del-real-decreto-ley-9-2014-de-",
       "Artículo quinto. Modificación del Real Decreto-ley 9/20"
+    ],
+    [
+      "BOE-A-2016-5530",
+      "title7",
+      "art-2-3",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2016-5530",
+      "title7",
+      "art-11-3",
+      "Artículo 11. Protección contra la corrupción."
     ]
   ],
   "criticos": [
@@ -11487,6 +11529,24 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title3",
       "articulo-quinto-modificacion-del-real-decreto-ley-9-2014-de-",
       "Artículo quinto. Modificación del Real Decreto-ley 9/20"
+    ],
+    [
+      "BOE-A-2016-11954",
+      "title1",
+      "articulo-primero-modificacion-del-real-decreto-1514-2007-de-",
+      "Artículo primero. Modificación del Real Decreto 1514/20"
+    ],
+    [
+      "BOE-A-2016-11954",
+      "title1",
+      "articulo-segundo-modificacion-del-real-decreto-1515-2007-de-",
+      "Artículo segundo. Modificación del Real Decreto 1515/20"
+    ],
+    [
+      "BOE-A-2016-5530",
+      "title2",
+      "art-4",
+      "Artículo 4. Trazabilidad y certificación de los materia"
     ]
   ],
   "creadas": [
@@ -12353,6 +12413,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title6",
       "art-64",
       "Artículo 64. Tasas."
+    ],
+    [
+      "BOE-A-2015-13207",
+      "title2",
+      "art-6",
+      "Artículo 6. Calificación por edades."
     ]
   ],
   "crediticia": [
@@ -14267,6 +14333,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title9",
       "art-67",
       "Artículo 67. Ventanilla única."
+    ],
+    [
+      "BOE-A-2015-14263",
+      "title3",
+      "art-16",
+      "Artículo 16. Creación y ámbito territorial de las Ofici"
     ]
   ],
   "crearse": [
@@ -14911,6 +14983,18 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title2",
       "art-4",
       "Artículo 4. Ámbito territorial."
+    ],
+    [
+      "BOE-A-2016-3",
+      "title1",
+      "art-9",
+      "Artículo 9. Presidencia."
+    ],
+    [
+      "BOE-A-2016-3",
+      "title1",
+      "art-12",
+      "Artículo 12. El pleno."
     ]
   ],
   "creen": [
@@ -15483,6 +15567,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title1",
       "art-10",
       "Artículo 10. Composición y competencias de la Comisión "
+    ],
+    [
+      "BOE-A-2016-11132",
+      "title2",
+      "art-3",
+      "Artículo 3. Finalidades y requisitos mínimos de las org"
     ]
   ],
   "cree": [
@@ -17787,6 +17877,18 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title3",
       "art-9",
       "Artículo 9. Objetivos generales."
+    ],
+    [
+      "BOE-A-2015-13207",
+      "title2",
+      "art-11",
+      "Artículo 11. Aportaciones."
+    ],
+    [
+      "BOE-A-2015-13207",
+      "title2",
+      "art-13",
+      "Artículo 13. Resolución."
     ]
   ],
   "crueldad": [
@@ -18271,6 +18373,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title2",
       "art-15",
       "Artículo 15. Protección de los datos de carácter person"
+    ],
+    [
+      "BOE-A-2015-14263",
+      "title3",
+      "art-30",
+      "Artículo 30. Evaluación individual de las víctimas a fi"
     ]
   ],
   "creatividad": [
@@ -18543,6 +18651,18 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title1",
       "art-7",
       "Artículo 7. Objetivos."
+    ],
+    [
+      "BOE-A-2017-2309",
+      "title2",
+      "art-5",
+      "Artículo 5. Competencias profesionales, personales y so"
+    ],
+    [
+      "BOE-A-2017-2309",
+      "title3",
+      "art-9",
+      "Artículo 9. Objetivos generales."
     ]
   ],
   "crimen": [
@@ -20249,6 +20369,30 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title3",
       "art-11-2",
       "Artículo 11. Sistemas de tuberías."
+    ],
+    [
+      "BOE-A-2016-8429",
+      "title2",
+      "art-4",
+      "Artículo 4. Acceso a infraestructuras físicas susceptib"
+    ],
+    [
+      "BOE-A-2016-8429",
+      "title2",
+      "art-5",
+      "Artículo 5. Información mínima relativa a infraestructu"
+    ],
+    [
+      "BOE-A-2016-8429",
+      "title3",
+      "art-6",
+      "Artículo 6. Coordinación de obras civiles."
+    ],
+    [
+      "BOE-A-2016-8429",
+      "title3",
+      "art-7",
+      "Artículo 7. Información mínima relativa a obras civiles"
     ]
   ],
   "criados": [
@@ -23195,6 +23339,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title1",
       "art-6",
       "Artículo 6. Dotación al Plan de Seguros Agrarios Combin"
+    ],
+    [
+      "BOE-A-2016-11094",
+      "title1",
+      "articulo-unico-modificacion-del-real-decreto-216-2014-de-28-",
+      "Artículo único. Modificación del Real Decreto 216/2014,"
     ]
   ],
   "cruzadas": [
@@ -23789,6 +23939,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title2",
       "art-25",
       "Artículo 25. Programas específicos de interés para la s"
+    ],
+    [
+      "BOE-A-2017-1674",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-3-2013-de-20-",
+      "Artículo único. Modificación de la Ley Orgánica 3/2013,"
     ]
   ],
   "crecidas": [
@@ -24499,6 +24655,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title5",
       "art-19",
       "Artículo 19. Materialización del pago."
+    ],
+    [
+      "BOE-A-2016-5530",
+      "title8",
+      "art-4-4",
+      "Artículo 4. Uso restrictivo."
     ]
   ],
   "crucetas": [
@@ -24681,6 +24843,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title2",
       "art-14",
       "Artículo 14. Características y descripción de salvocond"
+    ],
+    [
+      "BOE-A-2017-2313",
+      "title3",
+      "art-47",
+      "Artículo 47. Seguridad de las instalaciones."
     ]
   ],
   "criar": [
@@ -25641,6 +25809,30 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title1",
       "articulo-tercero-modificacion-de-la-ley-27-2014-de-27-de-nov",
       "Artículo tercero. Modificación de la Ley 27/2014, de 27"
+    ],
+    [
+      "BOE-A-2015-13207",
+      "title2",
+      "art-5",
+      "Artículo 5. Certificado de nacionalidad española."
+    ],
+    [
+      "BOE-A-2015-13207",
+      "title2",
+      "art-10",
+      "Artículo 10. Requisitos para la coproducción."
+    ],
+    [
+      "BOE-A-2015-13207",
+      "title2",
+      "art-11",
+      "Artículo 11. Aportaciones."
+    ],
+    [
+      "BOE-A-2015-13207",
+      "title3",
+      "art-24",
+      "Artículo 24. Requisitos para obtener la condición de Be"
     ]
   ],
   "cruzamientos": [
@@ -27013,6 +27205,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title5",
       "art-21",
       "Artículo 21. Factores para determinar la importancia de"
+    ],
+    [
+      "BOE-A-2015-14082",
+      "title12",
+      "art-49",
+      "Artículo 49. Obligaciones de los investigadores en el r"
     ]
   ],
   "crucero": [
@@ -27333,6 +27531,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title2",
       "art-27",
       "Artículo 27. Criterios de evaluación de las solicitudes"
+    ],
+    [
+      "BOE-A-2016-6474",
+      "title1",
+      "art-5",
+      "Artículo 5. Plan estratégico."
     ]
   ],
   "creador": [
@@ -28171,6 +28375,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title5",
       "art-106",
       "Artículo 106. Incidente para la ampliación de la prueba"
+    ],
+    [
+      "BOE-A-2016-5530",
+      "title2",
+      "art-3",
+      "Artículo 3. Trazabilidad, exactitud e incertidumbre de "
     ]
   ],
   "cromatografico": [
@@ -28263,6 +28473,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title5",
       "art-17",
       "Artículo 17. Solicitud para la constitución de una red "
+    ],
+    [
+      "BOE-A-2016-11952",
+      "title1",
+      "art-9",
+      "Artículo 9. Métodos analíticos."
     ]
   ],
   "cruzaron": [
@@ -28947,6 +29163,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title10",
       "art-74",
       "Artículo 74. Elementos para la determinación del requer"
+    ],
+    [
+      "BOE-A-2017-1674",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-3-2013-de-20-",
+      "Artículo único. Modificación de la Ley Orgánica 3/2013,"
     ]
   ],
   "cronicos": [
@@ -30069,6 +30291,34 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title4",
       "art-15",
       "Artículo 15. El Centro Nacional de Recursos Fitogenétic"
+    ]
+  ],
+  "criminologo": [
+    [
+      "BOE-A-2017-1677",
+      "title2",
+      "art-9",
+      "Artículo 9. Organización del Establecimiento Penitencia"
+    ],
+    [
+      "BOE-A-2017-1677",
+      "title2",
+      "art-13",
+      "Artículo 13. Equipo de Observación y Tratamiento."
+    ]
+  ],
+  "cro": [
+    [
+      "BOE-A-2015-14082",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2015-14082",
+      "title9",
+      "art-39",
+      "Artículo 39. Promotor."
     ]
   ]
 };

@@ -4021,6 +4021,18 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title3",
       "art-8",
       "Artículo 8. Información a suministrar."
+    ],
+    [
+      "BOE-A-2016-11952",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones relativas a los productos y a "
+    ],
+    [
+      "BOE-A-2016-11952",
+      "title1",
+      "art-4",
+      "Artículo 4. Prácticas prohibidas."
     ]
   ],
   "febrero": [
@@ -11147,6 +11159,18 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title2",
       "art-6",
       "Artículo 6. Fecha y frecuencia de las inspecciones técn"
+    ],
+    [
+      "BOE-A-2016-5530",
+      "title3",
+      "art-12",
+      "Artículo 12. Comercialización y puesta en servicio."
+    ],
+    [
+      "BOE-A-2016-2578",
+      "title1",
+      "art-5",
+      "Artículo 5. Requisitos esenciales."
     ]
   ],
   "ferrocarriles": [
@@ -11671,6 +11695,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title6",
       "art-65",
       "Artículo 65. Tasa por reserva del dominio público radio"
+    ],
+    [
+      "BOE-A-2016-8429",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "fedatarios": [
@@ -12013,6 +12043,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title3",
       "art-24",
       "Artículo 24. Bienes y servicios deportivos, recreativos"
+    ],
+    [
+      "BOE-A-2017-913",
+      "title1",
+      "art-8",
+      "Artículo 8. Celebración de contratos."
     ]
   ],
   "ferroviarios": [
@@ -14901,6 +14937,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title1",
       "art-7",
       "Artículo 7. Definición de productos semielaborados."
+    ],
+    [
+      "BOE-A-2016-11952",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones relativas a los productos y a "
     ]
   ],
   "festejos": [
@@ -16263,6 +16305,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title2",
       "art-13",
       "Artículo 13. Subvenciones a la promoción del movimiento"
+    ],
+    [
+      "BOE-A-2017-1674",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-3-2013-de-20-",
+      "Artículo único. Modificación de la Ley Orgánica 3/2013,"
     ]
   ],
   "federativos": [
@@ -16349,6 +16397,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title2",
       "art-13",
       "Artículo 13. Subvenciones a la promoción del movimiento"
+    ],
+    [
+      "BOE-A-2017-1674",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-3-2013-de-20-",
+      "Artículo único. Modificación de la Ley Orgánica 3/2013,"
     ]
   ],
   "federada": [
@@ -16489,6 +16543,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2017-1674",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-3-2013-de-20-",
+      "Artículo único. Modificación de la Ley Orgánica 3/2013,"
     ]
   ],
   "federatario": [
@@ -17563,6 +17623,18 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title5",
       "art-18",
       "Artículo 18. Sello y certificación de los Traductores J"
+    ],
+    [
+      "BOE-A-2017-913",
+      "title1",
+      "art-6",
+      "Artículo 6. Solicitudes."
+    ],
+    [
+      "BOE-A-2016-6474",
+      "title1",
+      "art-7",
+      "Artículo 7. Presentación de documentación."
     ]
   ],
   "feminizadas": [
@@ -18799,6 +18871,48 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title1",
       "art-14",
       "Artículo 14. Controles de las ayudas."
+    ],
+    [
+      "BOE-A-2017-1370",
+      "title1",
+      "art-5",
+      "Artículo 5. Financiación."
+    ],
+    [
+      "BOE-A-2017-913",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2017-913",
+      "title1",
+      "art-6-bis",
+      "Artículo 6 bis. Selección de los organismos de medición"
+    ],
+    [
+      "BOE-A-2017-913",
+      "title1",
+      "art-9",
+      "Artículo 9. Obligaciones de los beneficiarios."
+    ],
+    [
+      "BOE-A-2017-913",
+      "title1",
+      "art-10",
+      "Artículo 10. Pago de anticipo.069."
+    ],
+    [
+      "BOE-A-2017-913",
+      "title1",
+      "art-11",
+      "Artículo 11. Solicitudes de pagos intermedios."
+    ],
+    [
+      "BOE-A-2017-913",
+      "title1",
+      "art-12",
+      "Artículo 12. Solicitud de pago del saldo."
     ]
   ],
   "fempa": [
@@ -19367,6 +19481,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title1",
       "art-5",
       "Artículo 5. Ayuda de la Unión para el suministro y la d"
+    ],
+    [
+      "BOE-A-2016-10461",
+      "title1",
+      "art-5",
+      "Artículo 5. Requisitos específicos de la subvención adi"
     ]
   ],
   "feaga": [
@@ -20499,6 +20619,18 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title8",
       "art-89",
       "Artículo 89."
+    ],
+    [
+      "BOE-A-2015-13207",
+      "title2",
+      "art-8",
+      "Artículo 8. Publicidad de la calificación por edades."
+    ],
+    [
+      "BOE-A-2015-13207",
+      "title2",
+      "art-19",
+      "Artículo 19. Festivales y filmotecas."
     ]
   ],
   "fechando": [
@@ -21849,6 +21981,14 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title7",
       "art-35",
       "Artículo 35. Cargaderos."
+    ]
+  ],
+  "ferromagneticos": [
+    [
+      "BOE-A-2016-7303",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ]
 };

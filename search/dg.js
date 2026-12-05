@@ -72,5 +72,13 @@ window.BOE_SEARCH_SHARDS["dg"] = {
       "articulo-primero-modificacion-del-reglamento-electrotecnico-",
       "Artículo primero. Modificación del Reglamento electroté"
     ]
+  ],
+  "dgia": [
+    [
+      "BOE-A-2017-913",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ]
   ]
 };

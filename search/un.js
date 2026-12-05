@@ -2159,6 +2159,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title2",
       "art-6",
       "Artículo 6. Resolución de los contratos de cuentas de p"
+    ],
+    [
+      "BOE-A-2017-1150",
+      "title3",
+      "art-7",
+      "Artículo 7. Principios para el establecimiento de fórmu"
     ]
   ],
   "uniformes": [
@@ -4441,6 +4447,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title1",
       "art-7",
       "Artículo 7. Zonificación unificada."
+    ],
+    [
+      "BOE-A-2016-5339",
+      "title2",
+      "art-3",
+      "Artículo 3. Suplemento europeo al título de Doctor."
     ]
   ],
   "universal": [
@@ -14987,6 +14999,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title2",
       "articulo-tercero-modificacion-de-la-ley-15-2007-de-3-de-juli",
       "Artículo tercero. Modificación de la Ley 15/2007, de 3 "
+    ],
+    [
+      "BOE-A-2016-11475",
+      "title1",
+      "art-3",
+      "Artículo 3. Modificaciones de la Ley 27/2014, de 27 de "
     ]
   ],
   "unanimemente": [
@@ -16075,6 +16093,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title2",
       "art-19",
       "Artículo 19. Secretario."
+    ],
+    [
+      "BOE-A-2017-2063",
+      "title13",
+      "art-57",
+      "Artículo 57. Disolución del Colegio."
     ]
   ],
   "unidas": [
@@ -17949,6 +17973,24 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title2",
       "art-1",
       "Artículo 1. Naturaleza."
+    ],
+    [
+      "BOE-A-2017-2063",
+      "title4",
+      "art-15",
+      "Artículo 15. Competencias."
+    ],
+    [
+      "BOE-A-2017-2063",
+      "title4",
+      "art-25",
+      "Artículo 25. Organización Territorial."
+    ],
+    [
+      "BOE-A-2016-2578",
+      "title7",
+      "art-25",
+      "Artículo 25. Unificación de actividades."
     ]
   ],
   "unitario": [
@@ -18967,6 +19009,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title3",
       "art-30",
       "Artículo 30. Efectos de las sanciones."
+    ],
+    [
+      "BOE-A-2017-1674",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-3-2013-de-20-",
+      "Artículo único. Modificación de la Ley Orgánica 3/2013,"
     ]
   ],
   "univocamente": [
@@ -19865,6 +19913,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title1",
       "art-6",
       "Artículo 6. Efectos de la cancelación."
+    ],
+    [
+      "BOE-A-2016-11132",
+      "title2",
+      "art-9",
+      "Artículo 9. Externalización de actividades por parte de"
     ]
   ],
   "unitaria": [
@@ -20461,6 +20515,30 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title6",
       "art-72",
       "Artículo 72. Canon por utilización de las instalaciones"
+    ],
+    [
+      "BOE-A-2017-2313",
+      "title4",
+      "art-76",
+      "Artículo 76. Polvorines de productos terminados y de co"
+    ],
+    [
+      "BOE-A-2017-2313",
+      "title4",
+      "art-95",
+      "Artículo 95. Polvorines auxiliares de distribución."
+    ],
+    [
+      "BOE-A-2016-11094",
+      "title1",
+      "articulo-unico-modificacion-del-real-decreto-216-2014-de-28-",
+      "Artículo único. Modificación del Real Decreto 216/2014,"
+    ],
+    [
+      "BOE-A-2016-5530",
+      "title4",
+      "art-42",
+      "Artículo 42. El Centro Español de Metrología y los Labo"
     ]
   ],
   "unida": [
@@ -20763,6 +20841,36 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title5",
       "art-13",
       "Artículo 13. Representación en la Junta General."
+    ],
+    [
+      "BOE-A-2017-2313",
+      "title3",
+      "art-47",
+      "Artículo 47. Seguridad de las instalaciones."
+    ],
+    [
+      "BOE-A-2017-2313",
+      "title4",
+      "art-76",
+      "Artículo 76. Polvorines de productos terminados y de co"
+    ],
+    [
+      "BOE-A-2017-2313",
+      "title4",
+      "art-91",
+      "Artículo 91. Polvorines auxiliares asociados a fábricas"
+    ],
+    [
+      "BOE-A-2017-1677",
+      "title6",
+      "art-45",
+      "Artículo 45. Las comunicaciones orales, escritas o tele"
+    ],
+    [
+      "BOE-A-2015-14263",
+      "title3",
+      "art-13",
+      "Artículo 13. Ámbito subjetivo."
     ]
   ],
   "unido": [
@@ -21215,6 +21323,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title4",
       "art-43",
       "Artículo 43. Reconocimiento de los complementos por mín"
+    ],
+    [
+      "BOE-A-2017-1677",
+      "title5",
+      "art-43",
+      "Artículo 43. Permisos ordinarios y extraordinarios."
     ]
   ],
   "unipersonales": [
@@ -21745,6 +21859,30 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title1",
       "art-3",
       "Artículo 3. Órganos rectores."
+    ],
+    [
+      "BOE-A-2016-7604",
+      "title3",
+      "art-8",
+      "Artículo 8. Procedimiento electivo."
+    ],
+    [
+      "BOE-A-2016-7604",
+      "title3",
+      "art-9",
+      "Artículo 9. Toma de posesión, duración de los cargos y "
+    ],
+    [
+      "BOE-A-2016-7604",
+      "title3",
+      "art-10",
+      "Artículo 10. Incompatibilidades para los órganos uniper"
+    ],
+    [
+      "BOE-A-2016-7604",
+      "title3",
+      "art-12",
+      "Artículo 12. Funciones de la Asamblea General."
     ]
   ],
   "unspsc": [
@@ -22987,6 +23125,18 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title26",
       "art-8-5",
       "Artículo 8. Cimentaciones."
+    ],
+    [
+      "BOE-A-2016-12433",
+      "title1",
+      "art-3",
+      "Artículo 3. Funciones."
+    ],
+    [
+      "BOE-A-2016-5530",
+      "title2",
+      "art-3",
+      "Artículo 3. Trazabilidad, exactitud e incertidumbre de "
     ]
   ],
   "univoca": [
@@ -24131,6 +24281,18 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title4",
       "art-20",
       "Artículo 20. El Apoyo a la Fuerza."
+    ],
+    [
+      "BOE-A-2016-11738",
+      "title1",
+      "art-4",
+      "Artículo 4. Suministro de electricidad para el transpor"
+    ],
+    [
+      "BOE-A-2016-3652",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "unit": [
@@ -24145,6 +24307,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title2",
       "art-10",
       "Artículo 10. Documentación justificativa de los transpo"
+    ],
+    [
+      "BOE-A-2016-11952",
+      "title1",
+      "art-9",
+      "Artículo 9. Métodos analíticos."
     ]
   ],
   "uned": [
@@ -26103,6 +26271,36 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title2",
       "art-9",
       "Artículo 9. Derechos del personal retirado."
+    ],
+    [
+      "BOE-A-2017-2313",
+      "title2",
+      "art-7",
+      "Artículo 7. Identificación y trazabilidad de los explos"
+    ],
+    [
+      "BOE-A-2017-2063",
+      "title2",
+      "art-2",
+      "Artículo 2. Naturaleza, régimen jurídico y competencia."
+    ],
+    [
+      "BOE-A-2017-1677",
+      "title2",
+      "art-11",
+      "Artículo 11. El Servicio de vigilancia interior."
+    ],
+    [
+      "BOE-A-2017-1677",
+      "title2",
+      "art-12",
+      "Artículo 12. Número de identidad profesional."
+    ],
+    [
+      "BOE-A-2016-12273",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "unan": [
@@ -26707,6 +26905,18 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title8",
       "art-106",
       "Artículo 106. Bases y tipos de cotización a la Segurida"
+    ],
+    [
+      "BOE-A-2017-2313",
+      "title2",
+      "art-7",
+      "Artículo 7. Identificación y trazabilidad de los explos"
+    ],
+    [
+      "BOE-A-2017-2313",
+      "title4",
+      "art-76",
+      "Artículo 76. Polvorines de productos terminados y de co"
     ]
   ],
   "unificar": [
@@ -28295,6 +28505,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title4",
       "art-43",
       "Artículo 43. Reconocimiento de los complementos por mín"
+    ],
+    [
+      "BOE-A-2016-7604",
+      "title3",
+      "art-9",
+      "Artículo 9. Toma de posesión, duración de los cargos y "
     ]
   ],
   "unifican": [
@@ -28799,6 +29015,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title6",
       "art-70",
       "Artículo 70. Cánones ferroviarios."
+    ],
+    [
+      "BOE-A-2017-1370",
+      "title1",
+      "art-8",
+      "Artículo 8. Concesión, instrucción y pago."
     ]
   ],
   "unifilar": [
@@ -28911,6 +29133,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title6",
       "art-69",
       "Artículo 69. Tipos de análisis y frecuencia de los cont"
+    ],
+    [
+      "BOE-A-2016-11951",
+      "title1",
+      "art-4",
+      "Artículo 4. Características de los productos terminados"
     ]
   ],
   "unen": [
@@ -28955,6 +29183,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title14",
       "art-22-2",
       "Artículo 22. Trasvase a/o desde equipos de transporte."
+    ],
+    [
+      "BOE-A-2016-6569",
+      "title2",
+      "art-2",
+      "Artículo 2. Disposiciones generales."
     ]
   ],
   "unicliente": [
@@ -29707,6 +29941,14 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title1",
       "articulo-tercero-modificacion-del-texto-refundido-de-la-ley-",
       "Artículo tercero. Modificación del Texto Refundido de l"
+    ]
+  ],
+  "units": [
+    [
+      "BOE-A-2017-2313",
+      "title2",
+      "art-20",
+      "Artículo 20. Marcado CE."
     ]
   ]
 };

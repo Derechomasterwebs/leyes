@@ -5001,6 +5001,12 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title3",
       "art-8",
       "Artículo 8. Objeto de las inspecciones técnicas en carr"
+    ],
+    [
+      "BOE-A-2016-2578",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "rubi": [
@@ -5495,6 +5501,12 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-21-2013-de-9-de-diciem",
       "Artículo único. Modificación de la Ley 21/2013, de 9 de"
+    ],
+    [
+      "BOE-A-2017-2313",
+      "title2",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
     ]
   ],
   "rumores": [
@@ -5748,6 +5760,12 @@ window.BOE_SEARCH_SHARDS["ru"] = {
     ],
     [
       "BOE-A-2017-8618",
+      "title4",
+      "art-11",
+      "Artículo 11. Otros umbrales indicativos."
+    ],
+    [
+      "BOE-A-2016-6846",
       "title4",
       "art-11",
       "Artículo 11. Otros umbrales indicativos."
@@ -6825,6 +6843,72 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title43",
       "art-797",
       "Artículo 797."
+    ],
+    [
+      "BOE-A-2016-12273",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2016-12273",
+      "title1",
+      "art-7",
+      "Artículo 7. Transferencia de buques extracomunitarios a"
+    ],
+    [
+      "BOE-A-2016-12273",
+      "title1",
+      "art-8",
+      "Artículo 8. Marca de la rueda de timón."
+    ],
+    [
+      "BOE-A-2016-12273",
+      "title1",
+      "art-9",
+      "Artículo 9. Reglas y condiciones para la colocación de "
+    ],
+    [
+      "BOE-A-2016-12273",
+      "title1",
+      "art-10",
+      "Artículo 10. Etiqueta electrónica."
+    ],
+    [
+      "BOE-A-2016-12273",
+      "title1",
+      "art-11",
+      "Artículo 11. Obligaciones de los fabricantes."
+    ],
+    [
+      "BOE-A-2016-12273",
+      "title1",
+      "art-12",
+      "Artículo 12. Representante autorizado."
+    ],
+    [
+      "BOE-A-2016-12273",
+      "title1",
+      "art-13",
+      "Artículo 13. Otros agentes económicos."
+    ],
+    [
+      "BOE-A-2016-12273",
+      "title1",
+      "art-24",
+      "Artículo 24. Marco de vigilancia del mercado de la Unió"
+    ],
+    [
+      "BOE-A-2016-12273",
+      "title1",
+      "art-28",
+      "Artículo 28. Incumplimiento formal."
+    ],
+    [
+      "BOE-A-2016-12273",
+      "title1",
+      "art-31",
+      "Artículo 31. Expedición de certificados de aprobación p"
     ]
   ],
   "rutinaria": [
@@ -7195,6 +7279,22 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title3",
       "art-9",
       "Artículo 9. Objetivos generales."
+    ]
+  ],
+  "runitaria": [
+    [
+      "BOE-A-2016-11094",
+      "title1",
+      "articulo-unico-modificacion-del-real-decreto-216-2014-de-28-",
+      "Artículo único. Modificación del Real Decreto 216/2014,"
+    ]
+  ],
+  "ruede": [
+    [
+      "BOE-A-2015-13207",
+      "title2",
+      "art-11",
+      "Artículo 11. Aportaciones."
     ]
   ]
 };

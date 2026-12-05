@@ -6845,6 +6845,12 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2017-2309",
+      "title4",
+      "art-14",
+      "Artículo 14. Acceso y vinculación a otros estudios."
     ]
   ],
   "ecologia": [
@@ -7883,6 +7889,12 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2016-11132",
+      "title2",
+      "art-3",
+      "Artículo 3. Finalidades y requisitos mínimos de las org"
     ]
   ],
   "eco": [
@@ -8199,6 +8211,12 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-21-2013-de-9-de-diciem",
       "Artículo único. Modificación de la Ley 21/2013, de 9 de"
+    ],
+    [
+      "BOE-A-2016-888",
+      "title1",
+      "art-4",
+      "Artículo 4. Producción de patata de siembra."
     ]
   ],
   "ecologicos": [
@@ -13081,6 +13099,20 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title4",
       "art-15",
       "Artículo 15. El Centro Nacional de Recursos Fitogenétic"
+    ]
+  ],
+  "eca": [
+    [
+      "BOE-A-2017-2313",
+      "title2",
+      "art-6",
+      "Artículo 6. Entidades colaboradoras de la Administració"
+    ],
+    [
+      "BOE-A-2017-2313",
+      "title3",
+      "art-31",
+      "Artículo 31. Certificado de idoneidad y puesta en march"
     ]
   ]
 };

@@ -133,6 +133,12 @@ window.BOE_SEARCH_SHARDS["ui"] = {
       "title1",
       "art-5-2",
       "Artículo 5. Coordinación internacional."
+    ],
+    [
+      "BOE-A-2016-12273",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "uimp": [

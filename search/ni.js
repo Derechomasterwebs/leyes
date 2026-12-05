@@ -6995,6 +6995,18 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title1",
       "art-12",
       "Artículo 12. Tramitación de las ayudas por los puntos d"
+    ],
+    [
+      "BOE-A-2016-11132",
+      "title2",
+      "art-8",
+      "Artículo 8. Registro nacional de organizaciones y asoci"
+    ],
+    [
+      "BOE-A-2016-10461",
+      "title1",
+      "art-16",
+      "Artículo 16. Base de Datos para el Control Integral de "
     ]
   ],
   "nie": [
@@ -7273,6 +7285,12 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title1",
       "art-12",
       "Artículo 12. Tramitación de las ayudas por los puntos d"
+    ],
+    [
+      "BOE-A-2017-2313",
+      "title8",
+      "art-120",
+      "Artículo 120. Solicitud del pedido de suministro."
     ]
   ],
   "nietos": [
@@ -9823,6 +9841,12 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title36",
       "art-8-9",
       "Artículo 8. Condiciones de almacenamiento."
+    ],
+    [
+      "BOE-A-2017-2313",
+      "title2",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
     ]
   ],
   "nivel3": [
@@ -10085,6 +10109,12 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2016-888",
+      "title1",
+      "art-4",
+      "Artículo 4. Producción de patata de siembra."
     ]
   ],
   "nichos": [
@@ -10119,6 +10149,12 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title1",
       "art-54",
       "Artículo 54."
+    ],
+    [
+      "BOE-A-2017-2313",
+      "title4",
+      "art-59",
+      "Artículo 59. Polvorines subterráneos."
     ]
   ],
   "nimf": [
@@ -10513,6 +10549,14 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title15",
       "art-25-2",
       "Artículo 25. Operación, mantenimiento y revisiones peri"
+    ]
+  ],
+  "nir": [
+    [
+      "BOE-A-2016-11952",
+      "title1",
+      "art-9",
+      "Artículo 9. Métodos analíticos."
     ]
   ]
 };

@@ -189,6 +189,78 @@ window.BOE_SEARCH_SHARDS["ao"] = {
       "title3",
       "art-38",
       "Artículo 38. Cálculo de la cuantía de la ayuda."
+    ],
+    [
+      "BOE-A-2016-6569",
+      "title2",
+      "art-2",
+      "Artículo 2. Disposiciones generales."
+    ],
+    [
+      "BOE-A-2016-6569",
+      "title2",
+      "art-3",
+      "Artículo 3. De las organizaciones de productores pesque"
+    ],
+    [
+      "BOE-A-2016-6569",
+      "title2",
+      "art-4",
+      "Artículo 4. De las asociaciones de organizaciones de pr"
+    ],
+    [
+      "BOE-A-2016-6569",
+      "title2",
+      "art-8",
+      "Artículo 8. Registro de organizaciones profesionales."
+    ],
+    [
+      "BOE-A-2016-6569",
+      "title2",
+      "art-9",
+      "Artículo 9. Reconocimiento y reestructuración de las OP"
+    ],
+    [
+      "BOE-A-2016-6569",
+      "title2",
+      "art-10",
+      "Artículo 10. Plazos para resolver."
+    ],
+    [
+      "BOE-A-2016-6569",
+      "title3",
+      "art-11",
+      "Artículo 11. Extensión de normas de las organizaciones "
+    ],
+    [
+      "BOE-A-2016-6569",
+      "title3",
+      "art-12",
+      "Artículo 12. Autorización de la extensión de normas."
+    ],
+    [
+      "BOE-A-2016-6569",
+      "title3",
+      "art-14",
+      "Artículo 14. Características y plazos."
+    ],
+    [
+      "BOE-A-2016-6569",
+      "title3",
+      "art-15",
+      "Artículo 15. Informes anuales."
+    ],
+    [
+      "BOE-A-2016-6569",
+      "title3",
+      "art-16",
+      "Artículo 16. Disposiciones sobre el mecanismo de almace"
+    ],
+    [
+      "BOE-A-2016-6569",
+      "title3",
+      "art-17",
+      "Artículo 17. Gestión y plazos."
     ]
   ]
 };

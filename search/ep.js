@@ -229,6 +229,12 @@ window.BOE_SEARCH_SHARDS["ep"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2015-13207",
+      "title2",
+      "art-5",
+      "Artículo 5. Certificado de nacionalidad española."
     ]
   ],
   "epoca": [
@@ -471,6 +477,12 @@ window.BOE_SEARCH_SHARDS["ep"] = {
       "title28",
       "art-13-4",
       "Artículo 13. Instalaciones de seguridad."
+    ],
+    [
+      "BOE-A-2016-888",
+      "title1",
+      "art-6",
+      "Artículo 6. Ensayos de pre y postcontrol."
     ]
   ],
   "epidemiologica": [
@@ -815,6 +827,12 @@ window.BOE_SEARCH_SHARDS["ep"] = {
       "title1",
       "art-10",
       "Artículo 10. Dirección General de Salud Pública, Calida"
+    ],
+    [
+      "BOE-A-2015-14083",
+      "title1",
+      "art-3",
+      "Artículo 3. Naturaleza y finalidad del registro."
     ]
   ],
   "epigrafes": [
@@ -1483,6 +1501,24 @@ window.BOE_SEARCH_SHARDS["ep"] = {
       "title1",
       "art-5",
       "Artículo 5. De los deberes del órgano de control."
+    ],
+    [
+      "BOE-A-2016-11954",
+      "title1",
+      "articulo-primero-modificacion-del-real-decreto-1514-2007-de-",
+      "Artículo primero. Modificación del Real Decreto 1514/20"
+    ],
+    [
+      "BOE-A-2016-11954",
+      "title1",
+      "articulo-segundo-modificacion-del-real-decreto-1515-2007-de-",
+      "Artículo segundo. Modificación del Real Decreto 1515/20"
+    ],
+    [
+      "BOE-A-2016-11475",
+      "title1",
+      "art-5",
+      "Artículo 5. Modificación de la Ley 38/1992, de 28 de di"
     ]
   ],
   "epigrafe": [
@@ -2739,6 +2775,12 @@ window.BOE_SEARCH_SHARDS["ep"] = {
       "title1",
       "art-10",
       "Artículo 10. Requisitos adicionales en comarcas o unida"
+    ],
+    [
+      "BOE-A-2015-14083",
+      "title2",
+      "art-7",
+      "Artículo 7. Contenido del registro."
     ]
   ],
   "epizootias": [
@@ -4201,6 +4243,14 @@ window.BOE_SEARCH_SHARDS["ep"] = {
       "title6",
       "art-29",
       "Artículo 29. Planes de contingencia ante COVID-19."
+    ]
+  ],
+  "eprom": [
+    [
+      "BOE-A-2016-5530",
+      "title9",
+      "art-6-5",
+      "Artículo 6. Certificado de conformidad."
     ]
   ]
 };

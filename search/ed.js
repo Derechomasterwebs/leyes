@@ -8251,6 +8251,36 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title1",
       "art-16",
       "Artículo 16. Graduación de incumplimientos y obligación"
+    ],
+    [
+      "BOE-A-2015-13207",
+      "title2",
+      "art-4",
+      "Artículo 4. Potestades administrativas y relaciones por"
+    ],
+    [
+      "BOE-A-2015-13207",
+      "title2",
+      "art-6",
+      "Artículo 6. Calificación por edades."
+    ],
+    [
+      "BOE-A-2015-13207",
+      "title2",
+      "art-7",
+      "Artículo 7. Procedimiento de calificación efectuado por"
+    ],
+    [
+      "BOE-A-2015-13207",
+      "title2",
+      "art-8",
+      "Artículo 8. Publicidad de la calificación por edades."
+    ],
+    [
+      "BOE-A-2015-13207",
+      "title2",
+      "art-18",
+      "Artículo 18. Exhibiciones cinematográficas efectuadas p"
     ]
   ],
   "edificio": [
@@ -11251,6 +11281,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title1",
       "art-4",
       "Artículo 4. Productos."
+    ],
+    [
+      "BOE-A-2016-11951",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones y denominaciones."
     ]
   ],
   "edicion": [
@@ -12751,6 +12787,18 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title3",
       "art-21",
       "Artículo 21."
+    ],
+    [
+      "BOE-A-2017-2313",
+      "title3",
+      "art-24",
+      "Artículo 24. Alteraciones en el entorno."
+    ],
+    [
+      "BOE-A-2017-2313",
+      "title4",
+      "art-72",
+      "Artículo 72. Alteraciones en el entorno."
     ]
   ],
   "editando": [
@@ -13223,6 +13271,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title7",
       "art-29",
       "Artículo 29. Colaboración con las universidades y otras"
+    ],
+    [
+      "BOE-A-2017-1677",
+      "title2",
+      "art-13",
+      "Artículo 13. Equipo de Observación y Tratamiento."
     ]
   ],
   "ede": [
@@ -13395,6 +13449,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title3",
       "art-13",
       "Artículo 13. Actuaciones subvencionables."
+    ],
+    [
+      "BOE-A-2016-1460",
+      "title2",
+      "art-3",
+      "Artículo 3. Alcance de la exigencia y criterios mínimos"
     ]
   ],
   "editen": [

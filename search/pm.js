@@ -41,6 +41,12 @@ window.BOE_SEARCH_SHARDS["pm"] = {
       "title5",
       "art-14",
       "Artículo 14. Mecanismo de compensación simplificada."
+    ],
+    [
+      "BOE-A-2016-11094",
+      "title1",
+      "articulo-unico-modificacion-del-real-decreto-216-2014-de-28-",
+      "Artículo único. Modificación del Real Decreto 216/2014,"
     ]
   ],
   "pmin": [

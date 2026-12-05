@@ -5839,6 +5839,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title1",
       "articulo-primero-modificacion-del-reglamento-de-armas-aproba",
       "Artículo primero. Modificación del Reglamento de Armas,"
+    ],
+    [
+      "BOE-A-2015-13207",
+      "title2",
+      "art-18",
+      "Artículo 18. Exhibiciones cinematográficas efectuadas p"
     ]
   ],
   "gravemente": [
@@ -11369,6 +11375,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title1",
       "art-3",
       "Artículo 3. Impartición de enseñanzas."
+    ],
+    [
+      "BOE-A-2016-11738",
+      "title1",
+      "art-7",
+      "Artículo 7. Información a los usuarios."
     ]
   ],
   "grosor": [
@@ -11541,6 +11553,24 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title3",
       "art-14",
       "Artículo 14. Derechos y obligaciones de los alumnos."
+    ],
+    [
+      "BOE-A-2016-5530",
+      "title7",
+      "art-14-3",
+      "Artículo 14. Otros procesamientos de datos para conclui"
+    ],
+    [
+      "BOE-A-2016-5530",
+      "title8",
+      "art-9-4",
+      "Artículo 9. Modelos y tipologías de los precintos."
+    ],
+    [
+      "BOE-A-2015-13207",
+      "title2",
+      "art-16",
+      "Artículo 16. Información para el público."
     ]
   ],
   "grabacion": [
@@ -12287,6 +12317,24 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title3",
       "art-14",
       "Artículo 14. Derechos y obligaciones de los alumnos."
+    ],
+    [
+      "BOE-A-2016-5530",
+      "title7",
+      "art-13-3",
+      "Artículo 13. Indicación del resultado."
+    ],
+    [
+      "BOE-A-2016-5530",
+      "title8",
+      "art-3-4",
+      "Artículo 3. Vida útil."
+    ],
+    [
+      "BOE-A-2015-13207",
+      "title2",
+      "art-16",
+      "Artículo 16. Información para el público."
     ]
   ],
   "graduado": [
@@ -16301,6 +16349,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title6",
       "art-25",
       "Artículo 25. Sanciones."
+    ],
+    [
+      "BOE-A-2016-10461",
+      "title1",
+      "art-19",
+      "Artículo 19. Infracciones y sanciones."
     ]
   ],
   "gravedad": [
@@ -17477,6 +17531,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title3",
       "art-30",
       "Artículo 30. Correspondencia entre infracciones y sanci"
+    ],
+    [
+      "BOE-A-2016-10461",
+      "title1",
+      "art-19",
+      "Artículo 19. Infracciones y sanciones."
     ]
   ],
   "grandes": [
@@ -20195,6 +20255,42 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title36",
       "art-8-9",
       "Artículo 8. Condiciones de almacenamiento."
+    ],
+    [
+      "BOE-A-2017-2313",
+      "title4",
+      "art-56",
+      "Artículo 56. Depósitos."
+    ],
+    [
+      "BOE-A-2017-2313",
+      "title5",
+      "art-98",
+      "Artículo 98. Acondicionamiento de los explosivos."
+    ],
+    [
+      "BOE-A-2017-2313",
+      "title6",
+      "art-111",
+      "Artículo 111. Autorizaciones de comercialización."
+    ],
+    [
+      "BOE-A-2017-2313",
+      "title8",
+      "art-125",
+      "Artículo 125. Voladuras y utilización de explosivos."
+    ],
+    [
+      "BOE-A-2016-11951",
+      "title1",
+      "art-5",
+      "Artículo 5. Información alimentaria."
+    ],
+    [
+      "BOE-A-2016-5530",
+      "title11",
+      "art-2-7",
+      "Artículo 2. Definiciones."
     ]
   ],
   "gracia": [
@@ -20413,6 +20509,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title1",
       "art-3",
       "Artículo 3. El Patronato."
+    ],
+    [
+      "BOE-A-2017-1677",
+      "title9",
+      "art-58",
+      "Artículo 58. Anotación en el expediente personal."
     ]
   ],
   "grava": [
@@ -21035,6 +21137,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title1",
       "art-5",
       "Artículo 5. Contenidos y requisitos de las actividades "
+    ],
+    [
+      "BOE-A-2015-13207",
+      "title2",
+      "art-18",
+      "Artículo 18. Exhibiciones cinematográficas efectuadas p"
     ]
   ],
   "graficos": [
@@ -21893,6 +22001,18 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title1",
       "art-4",
       "Artículo 4. Conceptos subvencionables."
+    ],
+    [
+      "BOE-A-2016-11951",
+      "title1",
+      "art-4",
+      "Artículo 4. Características de los productos terminados"
+    ],
+    [
+      "BOE-A-2016-11480",
+      "title1",
+      "art-4",
+      "Artículo 4. Etiquetado."
     ]
   ],
   "gratuitamente": [
@@ -22899,6 +23019,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title7",
       "art-28",
       "Artículo 28. El Estandarte."
+    ],
+    [
+      "BOE-A-2016-5530",
+      "title7",
+      "art-13-3",
+      "Artículo 13. Indicación del resultado."
     ]
   ],
   "gravados": [
@@ -23441,6 +23567,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title6",
       "art-65",
       "Artículo 65. Tasa por reserva del dominio público radio"
+    ],
+    [
+      "BOE-A-2016-11475",
+      "title1",
+      "art-5",
+      "Artículo 5. Modificación de la Ley 38/1992, de 28 de di"
     ]
   ],
   "grasas": [
@@ -23899,6 +24031,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title1",
       "art-4",
       "Artículo 4. Productos."
+    ],
+    [
+      "BOE-A-2016-11951",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones y denominaciones."
     ]
   ],
   "grano": [
@@ -24015,6 +24153,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2016-11951",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones y denominaciones."
     ]
   ],
   "gravadas": [
@@ -24491,6 +24635,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title1",
       "art-9",
       "Artículo 9. Devengo."
+    ],
+    [
+      "BOE-A-2016-11475",
+      "title1",
+      "art-3",
+      "Artículo 3. Modificaciones de la Ley 27/2014, de 27 de "
     ]
   ],
   "gravado": [
@@ -25107,6 +25257,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title6",
       "art-74",
       "Artículo 74. Aplicación de impuestos indirectos."
+    ],
+    [
+      "BOE-A-2017-1150",
+      "title3",
+      "art-10",
+      "Artículo 10. Período de recuperación de la inversión de"
     ]
   ],
   "granalla": [
@@ -25513,6 +25669,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title7",
       "art-148",
       "Artículo 148."
+    ],
+    [
+      "BOE-A-2016-11475",
+      "title1",
+      "art-5",
+      "Artículo 5. Modificación de la Ley 38/1992, de 28 de di"
     ]
   ],
   "grandeza": [
@@ -27767,6 +27929,18 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title2",
       "art-6",
       "Artículo 6. Relación de cualificaciones y unidades de c"
+    ],
+    [
+      "BOE-A-2017-2309",
+      "title2",
+      "art-6",
+      "Artículo 6. Relación de cualificaciones y unidades de c"
+    ],
+    [
+      "BOE-A-2016-10461",
+      "title1",
+      "art-15",
+      "Artículo 15. Instrucción y resolución."
     ]
   ],
   "grande": [
@@ -28115,6 +28289,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title1",
       "art-17",
       "Artículo 17. Publicidad."
+    ],
+    [
+      "BOE-A-2016-2578",
+      "title1",
+      "art-5",
+      "Artículo 5. Requisitos esenciales."
     ]
   ],
   "granada": [
@@ -28599,6 +28779,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title18",
       "art-89",
       "Artículo 89. Vehículos excluidos."
+    ],
+    [
+      "BOE-A-2017-2313",
+      "title10",
+      "art-149",
+      "Artículo 149. Equipos de carga y descarga de productos."
     ]
   ],
   "grua": [
@@ -28999,6 +29185,24 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title27",
       "art-12-5",
       "Artículo 12. Inspecciones y pruebas."
+    ],
+    [
+      "BOE-A-2017-2313",
+      "title3",
+      "art-47",
+      "Artículo 47. Seguridad de las instalaciones."
+    ],
+    [
+      "BOE-A-2017-2313",
+      "title4",
+      "art-76",
+      "Artículo 76. Polvorines de productos terminados y de co"
+    ],
+    [
+      "BOE-A-2017-2313",
+      "title4",
+      "art-91",
+      "Artículo 91. Polvorines auxiliares asociados a fábricas"
     ]
   ],
   "gruesas": [
@@ -29013,6 +29217,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title7",
       "art-34",
       "Artículo 34. Edificios."
+    ],
+    [
+      "BOE-A-2016-11951",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones y denominaciones."
     ]
   ],
   "granizo": [
@@ -29299,6 +29509,24 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title36",
       "art-8-9",
       "Artículo 8. Condiciones de almacenamiento."
+    ],
+    [
+      "BOE-A-2016-11951",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones y denominaciones."
+    ],
+    [
+      "BOE-A-2016-11951",
+      "title1",
+      "art-3",
+      "Artículo 3. Materias primas y características. Otros in"
+    ],
+    [
+      "BOE-A-2016-11952",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones relativas a las materias prima"
     ]
   ],
   "gramofonos": [
@@ -30141,6 +30369,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title2",
       "art-6",
       "Artículo 6. Relación de cualificaciones y unidades de c"
+    ],
+    [
+      "BOE-A-2017-2309",
+      "title2",
+      "art-5",
+      "Artículo 5. Competencias profesionales, personales y so"
     ]
   ],
   "grafes": [
@@ -30441,6 +30675,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title2",
       "art-6",
       "Artículo 6."
+    ],
+    [
+      "BOE-A-2016-11951",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones y denominaciones."
     ]
   ],
   "gravisima": [
@@ -30703,6 +30943,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title1",
       "art-11",
       "Artículo 11. Materias primas y otros ingredientes."
+    ],
+    [
+      "BOE-A-2016-11951",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones y denominaciones."
     ]
   ],
   "gras": [
@@ -30925,6 +31171,42 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title16",
       "art-5-6",
       "Artículo 5. Características generales de los almacenes."
+    ]
+  ],
+  "gruesa": [
+    [
+      "BOE-A-2016-11951",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones y denominaciones."
+    ],
+    [
+      "BOE-A-2016-11951",
+      "title1",
+      "art-4",
+      "Artículo 4. Características de los productos terminados"
+    ]
+  ],
+  "granulometria": [
+    [
+      "BOE-A-2016-11951",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones y denominaciones."
+    ],
+    [
+      "BOE-A-2016-11951",
+      "title1",
+      "art-4",
+      "Artículo 4. Características de los productos terminados"
+    ]
+  ],
+  "gravimetrico": [
+    [
+      "BOE-A-2016-5530",
+      "title11",
+      "art-2-7",
+      "Artículo 2. Definiciones."
     ]
   ]
 };

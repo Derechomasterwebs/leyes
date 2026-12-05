@@ -355,6 +355,12 @@ window.BOE_SEARCH_SHARDS["fc"] = {
       "title2",
       "art-13",
       "Artículo 13. Módulo económico de distribución de fondos"
+    ],
+    [
+      "BOE-A-2017-1150",
+      "title3",
+      "art-10",
+      "Artículo 10. Período de recuperación de la inversión de"
     ]
   ],
   "fcas": [

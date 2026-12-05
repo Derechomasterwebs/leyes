@@ -8961,6 +8961,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title2",
       "art-14",
       "Artículo 14. Tesorería."
+    ],
+    [
+      "BOE-A-2017-2313",
+      "title3",
+      "art-47",
+      "Artículo 47. Seguridad de las instalaciones."
     ]
   ],
   "agroalimentaria": [
@@ -10443,6 +10449,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "articulo-primero-modificacion-del-real-decreto-949-2001-de-3",
       "Artículo primero. Modificación del Real Decreto 949/200"
+    ],
+    [
+      "BOE-A-2016-3652",
+      "title1",
+      "art-3",
+      "Artículo 3. Obligación de declarar."
     ]
   ],
   "agroalimentario": [
@@ -10823,6 +10835,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title4",
       "art-15",
       "Artículo 15. El Centro Nacional de Recursos Fitogenétic"
+    ],
+    [
+      "BOE-A-2017-1370",
+      "title1",
+      "art-3",
+      "Artículo 3. Beneficiarios."
     ]
   ],
   "agrario": [
@@ -13217,6 +13235,18 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "art-8",
       "Artículo 8. Documentación requerida con la solicitud."
+    ],
+    [
+      "BOE-A-2016-6569",
+      "title2",
+      "art-9-bis",
+      "Artículo 9 bis. Reconocimiento de las organizaciones in"
+    ],
+    [
+      "BOE-A-2016-6569",
+      "title3",
+      "art-13-ter",
+      "Artículo 13 ter. Procedimiento de autorización de la ex"
     ]
   ],
   "agricola": [
@@ -14579,6 +14609,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-21-2013-de-9-de-diciem",
       "Artículo único. Modificación de la Ley 21/2013, de 9 de"
+    ],
+    [
+      "BOE-A-2015-14264",
+      "title1",
+      "art-4",
+      "Artículo 4. Organización."
     ]
   ],
   "agrupen": [
@@ -15025,6 +15061,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "art-5",
       "Artículo 5. Entidades beneficiarias"
+    ],
+    [
+      "BOE-A-2016-11132",
+      "title2",
+      "art-3",
+      "Artículo 3. Finalidades y requisitos mínimos de las org"
     ]
   ],
   "agoten": [
@@ -15243,6 +15285,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title5",
       "art-39",
       "Artículo 39. Recursos."
+    ],
+    [
+      "BOE-A-2016-6166",
+      "title1",
+      "art-5",
+      "Artículo 5. Conceptos susceptibles de subvención."
     ]
   ],
   "agrupaciones": [
@@ -16339,6 +16387,18 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title11",
       "art-76",
       "Artículo 76. Recursos contra los actos colegiales."
+    ],
+    [
+      "BOE-A-2017-2063",
+      "title10",
+      "art-53",
+      "Artículo 53. Régimen jurídico de los actos de los órgan"
+    ],
+    [
+      "BOE-A-2016-7604",
+      "title8",
+      "art-30",
+      "Artículo 30. Presupuesto del Consejo General."
     ]
   ],
   "agrupacion": [
@@ -18151,6 +18211,24 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title5",
       "art-29",
       "Artículo 29. Reclamación de deudas contraídas con el In"
+    ],
+    [
+      "BOE-A-2017-2063",
+      "title8",
+      "art-49",
+      "Artículo 49. Comité de Deontología. Composición y compe"
+    ],
+    [
+      "BOE-A-2016-6569",
+      "title2",
+      "art-10",
+      "Artículo 10. Plazos para resolver."
+    ],
+    [
+      "BOE-A-2016-6569",
+      "title3",
+      "art-12",
+      "Artículo 12. Autorización de la extensión de normas."
     ]
   ],
   "agrupadas": [
@@ -19535,6 +19613,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "art-11",
       "Artículo 11. Dirección General de Cartera Básica de Ser"
+    ],
+    [
+      "BOE-A-2016-11954",
+      "title1",
+      "articulo-primero-modificacion-del-real-decreto-1514-2007-de-",
+      "Artículo primero. Modificación del Real Decreto 1514/20"
     ]
   ],
   "agrupando": [
@@ -19597,6 +19681,18 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "art-11",
       "Artículo 11. Justificación."
+    ],
+    [
+      "BOE-A-2016-11954",
+      "title1",
+      "articulo-primero-modificacion-del-real-decreto-1514-2007-de-",
+      "Artículo primero. Modificación del Real Decreto 1514/20"
+    ],
+    [
+      "BOE-A-2016-11954",
+      "title1",
+      "articulo-segundo-modificacion-del-real-decreto-1515-2007-de-",
+      "Artículo segundo. Modificación del Real Decreto 1515/20"
     ]
   ],
   "agregado": [
@@ -19953,6 +20049,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title2",
       "art-10",
       "Artículo 10. Requisitos de cobertura."
+    ],
+    [
+      "BOE-A-2016-11475",
+      "title1",
+      "art-3",
+      "Artículo 3. Modificaciones de la Ley 27/2014, de 27 de "
     ]
   ],
   "agravamiento": [
@@ -20671,6 +20773,30 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title3",
       "art-9-11",
       "Artículo 9. Organización y seguridad del almacenamiento"
+    ],
+    [
+      "BOE-A-2016-11132",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2016-6474",
+      "title2",
+      "art-8",
+      "Artículo 8. Composición de la Comisión de Evaluación."
+    ],
+    [
+      "BOE-A-2016-6166",
+      "title1",
+      "art-15",
+      "Artículo 15. Justificación."
+    ],
+    [
+      "BOE-A-2015-13207",
+      "title2",
+      "art-16",
+      "Artículo 16. Información para el público."
     ]
   ],
   "agiles": [
@@ -20903,6 +21029,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title4",
       "art-21",
       "Artículo 21. Participación en el mercado de las instala"
+    ],
+    [
+      "BOE-A-2016-1460",
+      "title2",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "agilizacion": [
@@ -21111,6 +21243,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title2",
       "art-4",
       "Artículo 4. Funciones."
+    ],
+    [
+      "BOE-A-2016-7604",
+      "title2",
+      "art-1",
+      "Artículo 1. Naturaleza."
     ]
   ],
   "agenda": [
@@ -22795,6 +22933,18 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title4",
       "art-9",
       "Artículo 9. Cálculo de la renta familiar."
+    ],
+    [
+      "BOE-A-2016-6846",
+      "title4",
+      "art-9",
+      "Artículo 9. Cálculo de la renta familiar."
+    ],
+    [
+      "BOE-A-2016-3652",
+      "title1",
+      "art-4",
+      "Artículo 4. Control."
     ]
   ],
   "agropecuarios": [
@@ -25299,6 +25449,24 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title4",
       "art-18",
       "Artículo 18. Infracciones de las normas de convivencia."
+    ],
+    [
+      "BOE-A-2016-5530",
+      "title8",
+      "art-9-4",
+      "Artículo 9. Modelos y tipologías de los precintos."
+    ],
+    [
+      "BOE-A-2015-14263",
+      "title3",
+      "art-32",
+      "Artículo 32. Plan de apoyo psicológico."
+    ],
+    [
+      "BOE-A-2015-14264",
+      "title1",
+      "art-3",
+      "Artículo 3. Naturaleza y finalidad."
     ]
   ],
   "agotaren": [
@@ -25725,6 +25893,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title16",
       "art-5-6",
       "Artículo 5. Características generales de los almacenes."
+    ],
+    [
+      "BOE-A-2017-1677",
+      "title3",
+      "art-25",
+      "Artículo 25. Traslado de personal interno por razones e"
     ]
   ],
   "agrupado": [
@@ -26533,6 +26707,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title3",
       "art-11",
       "Artículo 11. Composición y funciones de los órganos de "
+    ],
+    [
+      "BOE-A-2016-6846",
+      "title2",
+      "art-5",
+      "Artículo 5. Cuantía variable."
     ]
   ],
   "agregaciones": [
@@ -27481,6 +27661,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "art-9",
       "Artículo 9. Cuantía de la subvención."
+    ],
+    [
+      "BOE-A-2016-6166",
+      "title1",
+      "art-5",
+      "Artículo 5. Conceptos susceptibles de subvención."
     ]
   ],
   "agrarios": [
@@ -28607,6 +28793,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title3",
       "art-38",
       "Artículo 38. Recursos contra los actos y acuerdos."
+    ],
+    [
+      "BOE-A-2017-1674",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-3-2013-de-20-",
+      "Artículo único. Modificación de la Ley Orgánica 3/2013,"
     ]
   ],
   "agruparan": [
@@ -28729,6 +28921,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title3",
       "art-28",
       "Artículo 28. Asignación de derechos de la reserva nacio"
+    ],
+    [
+      "BOE-A-2016-6569",
+      "title2",
+      "art-2",
+      "Artículo 2. Disposiciones generales."
     ]
   ],
   "agilizara": [
@@ -28965,6 +29163,18 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title3",
       "art-48",
       "Artículo 48. Las sanciones y su clasificación."
+    ],
+    [
+      "BOE-A-2015-13436",
+      "title2",
+      "art-7",
+      "Artículo 7. Tramitación del procedimiento para el recon"
+    ],
+    [
+      "BOE-A-2015-13436",
+      "title2",
+      "art-9",
+      "Artículo 9. Revisión de grado."
     ]
   ],
   "agotar": [
@@ -29207,6 +29417,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "art-16",
       "Artículo 16. Publicidad sobre la distribución europea d"
+    ],
+    [
+      "BOE-A-2016-6846",
+      "title2",
+      "art-5",
+      "Artículo 5. Cuantía variable."
     ]
   ],
   "agricultora": [
@@ -29895,6 +30111,48 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "art-8",
       "Artículo 8. Criterios de valoración de las solicitudes."
+    ],
+    [
+      "BOE-A-2017-1370",
+      "title1",
+      "art-3",
+      "Artículo 3. Beneficiarios."
+    ],
+    [
+      "BOE-A-2016-10461",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2016-10461",
+      "title1",
+      "art-5",
+      "Artículo 5. Requisitos específicos de la subvención adi"
+    ],
+    [
+      "BOE-A-2016-10461",
+      "title1",
+      "art-6",
+      "Artículo 6. Requisitos específicos de la subvención adi"
+    ],
+    [
+      "BOE-A-2016-10461",
+      "title1",
+      "art-13",
+      "Artículo 13. Solicitud de subvención."
+    ],
+    [
+      "BOE-A-2016-888",
+      "title1",
+      "art-4",
+      "Artículo 4. Producción de patata de siembra."
+    ],
+    [
+      "BOE-A-2016-888",
+      "title1",
+      "art-5",
+      "Artículo 5. Precintado de la patata de siembra."
     ]
   ],
   "agroturismo": [
@@ -30055,6 +30313,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "art-4",
       "Artículo 4. Ámbito territorial."
+    ],
+    [
+      "BOE-A-2015-14082",
+      "title9",
+      "art-43",
+      "Artículo 43. Contenido y conservación del archivo maest"
     ]
   ],
   "agraviada": [
@@ -31683,6 +31947,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "art-8",
       "Artículo 8. Incorporación progresiva del coste de ajust"
+    ],
+    [
+      "BOE-A-2016-12267",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley 24/2013, de 26 de di"
     ]
   ],
   "agrupara": [
@@ -32045,6 +32315,24 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title2",
       "art-39",
       "Artículo 39. Propuesta y aprobación de la disolución."
+    ],
+    [
+      "BOE-A-2016-11952",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones relativas a las materias prima"
+    ],
+    [
+      "BOE-A-2016-7156",
+      "title3",
+      "art-5",
+      "Artículo 5. Tramitación de los expedientes de demasías."
+    ],
+    [
+      "BOE-A-2016-5530",
+      "title4",
+      "art-50",
+      "Artículo 50. Incorporación, modificación y bajas de dat"
     ]
   ],
   "agropecuarias": [
@@ -32961,6 +33249,24 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "art-1",
       "Artículo 1. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2015-14263",
+      "title3",
+      "art-23",
+      "Artículo 23. La asistencia social."
+    ],
+    [
+      "BOE-A-2015-13436",
+      "title2",
+      "art-4",
+      "Artículo 4. Procedimiento para la evaluación de las con"
+    ],
+    [
+      "BOE-A-2015-13436",
+      "title2",
+      "art-5",
+      "Artículo 5. Procedimiento para la evaluación de las apt"
     ]
   ],
   "aguda": [
@@ -33233,6 +33539,30 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title4",
       "art-24",
       "Artículo 24. Ayuda extraordinaria para compensar la pér"
+    ],
+    [
+      "BOE-A-2016-10461",
+      "title1",
+      "art-12",
+      "Artículo 12. Cálculo de la subvención total aplicable."
+    ],
+    [
+      "BOE-A-2016-10461",
+      "title1",
+      "art-13",
+      "Artículo 13. Solicitud de subvención."
+    ],
+    [
+      "BOE-A-2016-10461",
+      "title1",
+      "art-16",
+      "Artículo 16. Base de Datos para el Control Integral de "
+    ],
+    [
+      "BOE-A-2016-10461",
+      "title1",
+      "art-17",
+      "Artículo 17. Control de subvenciones."
     ]
   ],
   "agregarse": [
@@ -33543,6 +33873,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title2",
       "art-74",
       "Artículo 74. Contenido de la asistencia sanitaria por e"
+    ],
+    [
+      "BOE-A-2016-7303",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "agotaron": [
@@ -34173,6 +34509,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title2",
       "art-11",
       "Artículo 11. Acuerdos, decisiones y prácticas concertad"
+    ],
+    [
+      "BOE-A-2017-913",
+      "title1",
+      "art-3",
+      "Artículo 3. Presentación de las solicitudes y selección"
     ]
   ],
   "agravase": [

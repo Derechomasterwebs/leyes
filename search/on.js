@@ -2357,6 +2357,12 @@ window.BOE_SEARCH_SHARDS["on"] = {
       "title4",
       "art-35",
       "Artículo 35. Adquisición de equipamiento para la seguri"
+    ],
+    [
+      "BOE-A-2016-11954",
+      "title1",
+      "articulo-primero-modificacion-del-real-decreto-1514-2007-de-",
+      "Artículo primero. Modificación del Real Decreto 1514/20"
     ]
   ],
   "onomastica": [
@@ -2543,6 +2549,12 @@ window.BOE_SEARCH_SHARDS["on"] = {
       "title6",
       "art-65",
       "Artículo 65. Tasa por reserva del dominio público radio"
+    ],
+    [
+      "BOE-A-2017-2313",
+      "title2",
+      "art-8",
+      "Artículo 8. Divisiones de riesgo."
     ]
   ],
   "onr": [
@@ -3313,6 +3325,12 @@ window.BOE_SEARCH_SHARDS["on"] = {
       "title3",
       "art-7",
       "Artículo 7. Contenido mínimo del Programa nacional de c"
+    ],
+    [
+      "BOE-A-2017-2313",
+      "title9",
+      "art-134",
+      "Artículo 134. Solicitud de autorización de tránsito de "
     ]
   ],
   "onobrychis": [
@@ -3491,6 +3509,14 @@ window.BOE_SEARCH_SHARDS["on"] = {
       "title2",
       "art-8",
       "Artículo 8. Funciones."
+    ]
+  ],
+  "ont": [
+    [
+      "BOE-A-2016-8044",
+      "title1",
+      "art-2",
+      "Artículo 2. Cumplimentación y presentación de la solici"
     ]
   ]
 };

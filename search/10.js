@@ -38,5 +38,13 @@ window.BOE_SEARCH_SHARDS["10"] = {
       "art-5-7",
       "Artículo 5. Condiciones de utilización de los recipient"
     ]
+  ],
+  "10n": [
+    [
+      "BOE-A-2016-5530",
+      "title7",
+      "art-12-3",
+      "Artículo 12. Información que deberá figurar en el instr"
+    ]
   ]
 };

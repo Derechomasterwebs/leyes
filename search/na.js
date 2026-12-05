@@ -3521,6 +3521,36 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2016-2578",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2016-2578",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2016-2578",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2016-2578",
+      "title10",
+      "art-36",
+      "Artículo 36. Diseño y construcción de motos náuticas y "
+    ],
+    [
+      "BOE-A-2016-2578",
+      "title10",
+      "art-38",
+      "Artículo 38. Emisiones sonoras."
     ]
   ],
   "navegaciones": [
@@ -8313,6 +8343,18 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title3",
       "art-10",
       "Artículo 10. Luces, marcas y señales acústicas."
+    ],
+    [
+      "BOE-A-2016-2578",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2016-2578",
+      "title10",
+      "art-38",
+      "Artículo 38. Emisiones sonoras."
     ]
   ],
   "naval": [
@@ -13907,6 +13949,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title1",
       "art-3",
       "Artículo 3. El Patronato."
+    ],
+    [
+      "BOE-A-2016-7604",
+      "title6",
+      "art-25",
+      "Artículo 25. De los Representantes Nacionales de las Se"
     ]
   ],
   "nauticos": [
@@ -14943,6 +14991,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title2",
       "art-11",
       "Artículo 11. Aplicación de medidas restrictivas de la n"
+    ],
+    [
+      "BOE-A-2017-2313",
+      "title2",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "navarra": [
@@ -16767,6 +16821,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title5",
       "art-28",
       "Artículo 28. Funcionamiento de la Junta General."
+    ],
+    [
+      "BOE-A-2017-1674",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-3-2013-de-20-",
+      "Artículo único. Modificación de la Ley Orgánica 3/2013,"
     ]
   ],
   "nace": [
@@ -20779,6 +20839,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title1",
       "art-10",
       "Artículo 10. Resolución."
+    ],
+    [
+      "BOE-A-2016-10461",
+      "title1",
+      "art-15",
+      "Artículo 15. Instrucción y resolución."
     ]
   ],
   "nados": [
@@ -21013,6 +21079,22 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title26",
       "art-15-6",
       "Artículo 15. Cimentaciones."
+    ]
+  ],
+  "nafos": [
+    [
+      "BOE-A-2017-2313",
+      "title2",
+      "art-9",
+      "Artículo 9. Clasificación."
+    ]
+  ],
+  "nauseas": [
+    [
+      "BOE-A-2016-7303",
+      "title1",
+      "art-4",
+      "Artículo 4. Disposiciones encaminadas a evitar o reduci"
     ]
   ]
 };

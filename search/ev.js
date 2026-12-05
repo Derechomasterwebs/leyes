@@ -5947,6 +5947,36 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title5",
       "art-23",
       "Artículo 23. Límites exteriores de las instalaciones: v"
+    ],
+    [
+      "BOE-A-2017-2313",
+      "title3",
+      "art-44",
+      "Artículo 44. Seguridad industrial."
+    ],
+    [
+      "BOE-A-2017-2313",
+      "title4",
+      "art-78",
+      "Artículo 78. Servicio contra incendios."
+    ],
+    [
+      "BOE-A-2017-913",
+      "title1",
+      "art-6",
+      "Artículo 6. Solicitudes."
+    ],
+    [
+      "BOE-A-2016-11954",
+      "title1",
+      "articulo-primero-modificacion-del-real-decreto-1514-2007-de-",
+      "Artículo primero. Modificación del Real Decreto 1514/20"
+    ],
+    [
+      "BOE-A-2016-11954",
+      "title1",
+      "articulo-segundo-modificacion-del-real-decreto-1515-2007-de-",
+      "Artículo segundo. Modificación del Real Decreto 1515/20"
     ]
   ],
   "eventos": [
@@ -7241,6 +7271,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title36",
       "art-8-9",
       "Artículo 8. Condiciones de almacenamiento."
+    ],
+    [
+      "BOE-A-2017-2313",
+      "title10",
+      "art-156",
+      "Artículo 156. Paradas."
     ]
   ],
   "evaluara": [
@@ -10437,6 +10473,30 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title3",
       "art-9",
       "Artículo 9. Objetivos generales."
+    ],
+    [
+      "BOE-A-2017-1674",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-3-2013-de-20-",
+      "Artículo único. Modificación de la Ley Orgánica 3/2013,"
+    ],
+    [
+      "BOE-A-2017-913",
+      "title1",
+      "art-5",
+      "Artículo 5. Selección de los organismos de ejecución y "
+    ],
+    [
+      "BOE-A-2017-913",
+      "title1",
+      "art-8",
+      "Artículo 8. Celebración de contratos."
+    ],
+    [
+      "BOE-A-2017-913",
+      "title1",
+      "art-9",
+      "Artículo 9. Obligaciones de los beneficiarios."
     ]
   ],
   "evaluado": [
@@ -11123,6 +11183,30 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title4",
       "art-38",
       "Artículo 38. Aplazamientos y bajas de los cursos de cap"
+    ],
+    [
+      "BOE-A-2017-913",
+      "title1",
+      "art-3",
+      "Artículo 3. Presentación de las solicitudes y selección"
+    ],
+    [
+      "BOE-A-2016-6474",
+      "title2",
+      "art-11",
+      "Artículo 11. Criterios de evaluación."
+    ],
+    [
+      "BOE-A-2016-5530",
+      "title6",
+      "art-5-2",
+      "Artículo 5. Modulo B: Examen de tipo."
+    ],
+    [
+      "BOE-A-2015-14082",
+      "title4",
+      "art-16",
+      "Artículo 16. Normas generales de funcionamiento de los "
     ]
   ],
   "evaluativo": [
@@ -12829,6 +12913,24 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title3",
       "art-33",
       "Artículo 33. Ejecución de las actuaciones de auditoría "
+    ],
+    [
+      "BOE-A-2016-11954",
+      "title1",
+      "articulo-primero-modificacion-del-real-decreto-1514-2007-de-",
+      "Artículo primero. Modificación del Real Decreto 1514/20"
+    ],
+    [
+      "BOE-A-2016-11954",
+      "title1",
+      "articulo-segundo-modificacion-del-real-decreto-1515-2007-de-",
+      "Artículo segundo. Modificación del Real Decreto 1515/20"
+    ],
+    [
+      "BOE-A-2016-5530",
+      "title2",
+      "art-3",
+      "Artículo 3. Trazabilidad, exactitud e incertidumbre de "
     ]
   ],
   "evaluaran": [
@@ -13323,6 +13425,24 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title1",
       "art-3",
       "Artículo 3. Evaluación normativa."
+    ],
+    [
+      "BOE-A-2016-5530",
+      "title7",
+      "art-4-3",
+      "Artículo 4. Ensayos."
+    ],
+    [
+      "BOE-A-2015-14082",
+      "title5",
+      "art-20",
+      "Artículo 20. Aspectos de un ensayo clínico que requiere"
+    ],
+    [
+      "BOE-A-2015-14082",
+      "title5",
+      "art-26",
+      "Artículo 26. Modificación de las condiciones de autoriz"
     ]
   ],
   "evaluaciones": [
@@ -14737,6 +14857,18 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title4",
       "art-9",
       "Artículo 9. Ámbito de actuación de las empresas instala"
+    ],
+    [
+      "BOE-A-2017-2313",
+      "title10",
+      "art-162",
+      "Artículo 162. Normas generales."
+    ],
+    [
+      "BOE-A-2017-1674",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-3-2013-de-20-",
+      "Artículo único. Modificación de la Ley Orgánica 3/2013,"
     ]
   ],
   "evaluada": [
@@ -15057,6 +15189,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title2",
       "art-6",
       "Artículo 6. Identificación de servicios esenciales y de"
+    ],
+    [
+      "BOE-A-2016-5530",
+      "title9",
+      "art-4-5",
+      "Artículo 4. Modificación del software."
     ]
   ],
   "evita": [
@@ -15151,6 +15289,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title4",
       "art-29",
       "Artículo 29. Comercialización de moluscos gasterópodos "
+    ],
+    [
+      "BOE-A-2016-5530",
+      "title7",
+      "art-11-3",
+      "Artículo 11. Protección contra la corrupción."
     ]
   ],
   "evaluen": [
@@ -15333,6 +15477,42 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title1",
       "art-3",
       "Artículo 3. Evaluación normativa."
+    ],
+    [
+      "BOE-A-2016-5530",
+      "title5",
+      "art-56",
+      "Artículo 56. Organismos internos acreditados."
+    ],
+    [
+      "BOE-A-2016-5530",
+      "title5",
+      "art-58",
+      "Artículo 58. Requisitos relativos a los organismos noti"
+    ],
+    [
+      "BOE-A-2016-2578",
+      "title11",
+      "art-42",
+      "Artículo 42. Requisitos relativos a los organismos de e"
+    ],
+    [
+      "BOE-A-2016-2578",
+      "title11",
+      "art-49",
+      "Artículo 49. Obligaciones de información de los organis"
+    ],
+    [
+      "BOE-A-2015-13436",
+      "title2",
+      "art-4",
+      "Artículo 4. Procedimiento para la evaluación de las con"
+    ],
+    [
+      "BOE-A-2015-13436",
+      "title2",
+      "art-5",
+      "Artículo 5. Procedimiento para la evaluación de las apt"
     ]
   ],
   "evaluarse": [
@@ -15473,6 +15653,30 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-21-2013-de-9-de-diciem",
       "Artículo único. Modificación de la Ley 21/2013, de 9 de"
+    ],
+    [
+      "BOE-A-2016-5530",
+      "title3",
+      "art-6",
+      "Artículo 6. Instrumentos de medida sometidos a control."
+    ],
+    [
+      "BOE-A-2016-5530",
+      "title3",
+      "art-18",
+      "Artículo 18. Requisitos esenciales y procedimientos de "
+    ],
+    [
+      "BOE-A-2016-5530",
+      "title5",
+      "art-58",
+      "Artículo 58. Requisitos relativos a los organismos noti"
+    ],
+    [
+      "BOE-A-2016-2578",
+      "title11",
+      "art-42",
+      "Artículo 42. Requisitos relativos a los organismos de e"
     ]
   ],
   "evacuar": [
@@ -15799,6 +16003,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title33",
       "art-20-6",
       "Artículo 20. Cargaderos."
+    ],
+    [
+      "BOE-A-2017-1150",
+      "title3",
+      "art-9",
+      "Artículo 9. Revisión periódica y predeterminada de prec"
     ]
   ],
   "evaluadas": [
@@ -16125,6 +16335,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title1",
       "art-4",
       "Artículo 4. Informe Anual de Evaluación Normativa."
+    ],
+    [
+      "BOE-A-2016-11951",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones y denominaciones."
     ]
   ],
   "evaluables": [
@@ -16955,6 +17171,24 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title3",
       "art-8",
       "Artículo 8. Objeto de las inspecciones técnicas en carr"
+    ],
+    [
+      "BOE-A-2017-2313",
+      "title3",
+      "art-46",
+      "Artículo 46. Funcionamiento, personal, señalización y l"
+    ],
+    [
+      "BOE-A-2017-2313",
+      "title3",
+      "art-47",
+      "Artículo 47. Seguridad de las instalaciones."
+    ],
+    [
+      "BOE-A-2016-5530",
+      "title7",
+      "art-11-3",
+      "Artículo 11. Protección contra la corrupción."
     ]
   ],
   "evaporada": [
@@ -17799,6 +18033,30 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title3",
       "art-31",
       "Artículo 31. Planificación del control financiero."
+    ],
+    [
+      "BOE-A-2016-6474",
+      "title2",
+      "art-11",
+      "Artículo 11. Criterios de evaluación."
+    ],
+    [
+      "BOE-A-2016-2578",
+      "title11",
+      "art-42",
+      "Artículo 42. Requisitos relativos a los organismos de e"
+    ],
+    [
+      "BOE-A-2015-14082",
+      "title4",
+      "art-16",
+      "Artículo 16. Normas generales de funcionamiento de los "
+    ],
+    [
+      "BOE-A-2015-14082",
+      "title5",
+      "art-23",
+      "Artículo 23. Parte I del informe de evaluación."
     ]
   ],
   "evitarla": [
@@ -18437,6 +18695,18 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title32",
       "art-13-6",
       "Artículo 13. Distancias entre instalaciones."
+    ],
+    [
+      "BOE-A-2016-8429",
+      "title2",
+      "art-4",
+      "Artículo 4. Acceso a infraestructuras físicas susceptib"
+    ],
+    [
+      "BOE-A-2015-14263",
+      "title3",
+      "art-22",
+      "Artículo 22. La asistencia psicológica."
     ]
   ],
   "evitarse": [
@@ -18649,6 +18919,18 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title38",
       "art-12-9",
       "Artículo 12. Balsa de recogida."
+    ],
+    [
+      "BOE-A-2017-2313",
+      "title3",
+      "art-46",
+      "Artículo 46. Funcionamiento, personal, señalización y l"
+    ],
+    [
+      "BOE-A-2017-2313",
+      "title3",
+      "art-47",
+      "Artículo 47. Seguridad de las instalaciones."
     ]
   ],
   "evaluarle": [
@@ -19239,6 +19521,30 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title3",
       "art-15",
       "Artículo 15. Revisión de la evaluación."
+    ],
+    [
+      "BOE-A-2016-5530",
+      "title6",
+      "art-16-2",
+      "Artículo 16. Módulo H: Conformidad basada en el pleno a"
+    ],
+    [
+      "BOE-A-2016-5530",
+      "title6",
+      "art-17-2",
+      "Artículo 17. Módulo H1: Conformidad basada en el pleno "
+    ],
+    [
+      "BOE-A-2016-5530",
+      "title9",
+      "art-3-5",
+      "Artículo 3. Generalidades."
+    ],
+    [
+      "BOE-A-2016-5530",
+      "title9",
+      "art-4-5",
+      "Artículo 4. Modificación del software."
     ]
   ],
   "evitable": [
@@ -19795,6 +20101,24 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title4",
       "art-30",
       "Artículo 30. Requisitos para los establecimientos de co"
+    ],
+    [
+      "BOE-A-2017-1674",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-3-2013-de-20-",
+      "Artículo único. Modificación de la Ley Orgánica 3/2013,"
+    ],
+    [
+      "BOE-A-2016-8044",
+      "title1",
+      "art-4",
+      "Artículo 4. Requisitos para obtener la autorización."
+    ],
+    [
+      "BOE-A-2016-5530",
+      "title9",
+      "art-2-5",
+      "Artículo 2. Términos y definiciones."
     ]
   ],
   "evolucionar": [
@@ -20177,6 +20501,18 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title6",
       "art-19",
       "Artículo 19. Infracciones graves."
+    ],
+    [
+      "BOE-A-2017-2313",
+      "title3",
+      "art-47",
+      "Artículo 47. Seguridad de las instalaciones."
+    ],
+    [
+      "BOE-A-2017-1674",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-3-2013-de-20-",
+      "Artículo único. Modificación de la Ley Orgánica 3/2013,"
     ]
   ],
   "evacuen": [
@@ -20491,6 +20827,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title4",
       "art-11",
       "Artículo 11. Funcionamiento."
+    ],
+    [
+      "BOE-A-2016-5530",
+      "title5",
+      "art-60",
+      "Artículo 60. Presunción de conformidad de los organismo"
     ]
   ],
   "evaluadores": [
@@ -21559,6 +21901,18 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title1",
       "art-4",
       "Artículo 4. Funciones."
+    ],
+    [
+      "BOE-A-2015-14082",
+      "title4",
+      "art-16",
+      "Artículo 16. Normas generales de funcionamiento de los "
+    ],
+    [
+      "BOE-A-2015-14082",
+      "title12",
+      "art-53",
+      "Artículo 53. Informe anual de seguridad y otros informe"
     ]
   ],
   "evaluadoras": [
@@ -21993,6 +22347,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title17",
       "art-10-4",
       "Artículo 10. Tuberías y accesorios."
+    ],
+    [
+      "BOE-A-2016-5530",
+      "title3",
+      "art-17",
+      "Artículo 17. Instrumentos testigo."
     ]
   ],
   "eventualidad": [
@@ -22061,6 +22421,30 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title17",
       "art-10-4",
       "Artículo 10. Tuberías y accesorios."
+    ],
+    [
+      "BOE-A-2016-6166",
+      "title1",
+      "art-16",
+      "Artículo 16. Obligaciones de los beneficiarios."
+    ],
+    [
+      "BOE-A-2016-6166",
+      "title1",
+      "art-17",
+      "Artículo 17. Modificación de las condiciones de ejecuci"
+    ],
+    [
+      "BOE-A-2015-14082",
+      "title2",
+      "art-6",
+      "Artículo 6. Ensayos clínicos con personas con la capaci"
+    ],
+    [
+      "BOE-A-2015-14082",
+      "title2",
+      "art-7",
+      "Artículo 7. Ensayos clínicos en situaciones de urgencia"
     ]
   ],
   "evacuarse": [
@@ -22691,6 +23075,30 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title1",
       "art-4",
       "Artículo 4. Informe Anual de Evaluación Normativa."
+    ],
+    [
+      "BOE-A-2017-2313",
+      "title2",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2017-1677",
+      "title2",
+      "art-9",
+      "Artículo 9. Organización del Establecimiento Penitencia"
+    ],
+    [
+      "BOE-A-2016-5530",
+      "title5",
+      "art-58",
+      "Artículo 58. Requisitos relativos a los organismos noti"
+    ],
+    [
+      "BOE-A-2016-2578",
+      "title11",
+      "art-42",
+      "Artículo 42. Requisitos relativos a los organismos de e"
     ]
   ],
   "evisceracion": [
@@ -23113,6 +23521,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title3",
       "art-21",
       "Artículo 21. Competencias del consejo escolar. El conse"
+    ],
+    [
+      "BOE-A-2016-5530",
+      "title6",
+      "art-11-2",
+      "Artículo 11. Módulo E: Conformidad con el tipo basada e"
     ]
   ],
   "evacuadas": [
@@ -23225,6 +23639,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title3",
       "art-19",
       "Artículo 19. Suministro directo de pequeñas cantidades "
+    ],
+    [
+      "BOE-A-2017-2313",
+      "title3",
+      "art-50",
+      "Artículo 50. Transporte en la fábrica."
     ]
   ],
   "evaporaciones": [
@@ -23895,6 +24315,14 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title26",
       "art-9-5",
       "Artículo 9. Cubetos."
+    ]
+  ],
+  "evaluo": [
+    [
+      "BOE-A-2015-14082",
+      "title5",
+      "art-26",
+      "Artículo 26. Modificación de las condiciones de autoriz"
     ]
   ]
 };

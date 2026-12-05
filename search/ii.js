@@ -1680,5 +1680,97 @@ window.BOE_SEARCH_SHARDS["ii"] = {
       "art-18-8",
       "Artículo 18. Generalidades."
     ]
+  ],
+  "iis": [
+    [
+      "BOE-A-2016-6474",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2016-6474",
+      "title1",
+      "art-3",
+      "Artículo 3. Entidades integrantes de los IIS."
+    ],
+    [
+      "BOE-A-2016-6474",
+      "title1",
+      "art-4",
+      "Artículo 4. Requisitos necesarios para el otorgamiento "
+    ],
+    [
+      "BOE-A-2016-6474",
+      "title1",
+      "art-7",
+      "Artículo 7. Presentación de documentación."
+    ],
+    [
+      "BOE-A-2016-6474",
+      "title2",
+      "art-8",
+      "Artículo 8. Composición de la Comisión de Evaluación."
+    ],
+    [
+      "BOE-A-2016-6474",
+      "title2",
+      "art-10",
+      "Artículo 10. Funciones de la Comisión de Evaluación."
+    ],
+    [
+      "BOE-A-2016-6474",
+      "title2",
+      "art-11",
+      "Artículo 11. Criterios de evaluación."
+    ],
+    [
+      "BOE-A-2016-6474",
+      "title3",
+      "art-13",
+      "Artículo 13. Iniciación del procedimiento."
+    ],
+    [
+      "BOE-A-2016-6474",
+      "title3",
+      "art-14",
+      "Artículo 14. Instrucción del procedimiento."
+    ],
+    [
+      "BOE-A-2016-6474",
+      "title3",
+      "art-15",
+      "Artículo 15. Terminación del procedimiento."
+    ],
+    [
+      "BOE-A-2016-6474",
+      "title3",
+      "art-17",
+      "Artículo 17. Renovación de la acreditación."
+    ],
+    [
+      "BOE-A-2016-6474",
+      "title4",
+      "art-18",
+      "Artículo 18. Previsiones generales en materia de seguim"
+    ],
+    [
+      "BOE-A-2016-6474",
+      "title4",
+      "art-19",
+      "Artículo 19. Actuaciones de seguimiento."
+    ],
+    [
+      "BOE-A-2016-6474",
+      "title4",
+      "art-20",
+      "Artículo 20. Revocación de la acreditación."
+    ],
+    [
+      "BOE-A-2016-6474",
+      "title4",
+      "art-21",
+      "Artículo 21. Solicitud de cambios significativos."
+    ]
   ]
 };

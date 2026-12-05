@@ -4809,6 +4809,12 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title1",
       "art-8",
       "Artículo 8. Certificaciones."
+    ],
+    [
+      "BOE-A-2016-11954",
+      "title1",
+      "articulo-cuarto-modificacion-del-real-decreto-1491-2011-de-2",
+      "Artículo cuarto. Modificación del Real Decreto 1491/201"
     ]
   ],
   "luchar": [
@@ -5277,6 +5283,12 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title1",
       "art-5",
       "Artículo 5. Propiedad intelectual."
+    ],
+    [
+      "BOE-A-2015-14082",
+      "title9",
+      "art-39",
+      "Artículo 39. Promotor."
     ]
   ],
   "lubricantes": [
@@ -6059,6 +6071,12 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title2",
       "articulo-cuarto-modificacion-de-la-ley-1-2000-de-7-de-enero-",
       "Artículo cuarto. Modificación de la Ley 1/2000, de 7 de"
+    ],
+    [
+      "BOE-A-2016-11951",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones y denominaciones."
     ]
   ],
   "lucrativas": [
@@ -7213,6 +7231,12 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title2",
       "art-10",
       "Artículo 10. Principio de juego seguro."
+    ],
+    [
+      "BOE-A-2016-3",
+      "title1",
+      "art-2",
+      "Artículo 2. Naturaleza y adscripción."
     ]
   ],
   "luminosa": [
@@ -7555,6 +7579,30 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title3",
       "art-42",
       "Artículo 42. Compatibilidad y límites de las ayudas."
+    ],
+    [
+      "BOE-A-2016-11952",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones relativas a las materias prima"
+    ],
+    [
+      "BOE-A-2016-11952",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones relativas a los productos y a "
+    ],
+    [
+      "BOE-A-2016-11952",
+      "title1",
+      "art-4",
+      "Artículo 4. Prácticas prohibidas."
+    ],
+    [
+      "BOE-A-2016-11952",
+      "title1",
+      "art-9",
+      "Artículo 9. Métodos analíticos."
     ]
   ],
   "lustracio": [
@@ -7665,6 +7713,14 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title2",
       "art-16",
       "Artículo 16. Inversiones elegibles."
+    ]
+  ],
+  "lumbares": [
+    [
+      "BOE-A-2017-2313",
+      "title10",
+      "art-149",
+      "Artículo 149. Equipos de carga y descarga de productos."
     ]
   ]
 };

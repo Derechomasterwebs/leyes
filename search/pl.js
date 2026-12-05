@@ -9819,6 +9819,18 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "art-10",
       "Artículo 10. Dirección General de Salud Pública, Calida"
+    ],
+    [
+      "BOE-A-2017-2309",
+      "title2",
+      "art-5",
+      "Artículo 5. Competencias profesionales, personales y so"
+    ],
+    [
+      "BOE-A-2017-2309",
+      "title3",
+      "art-9",
+      "Artículo 9. Objetivos generales."
     ]
   ],
   "planeamiento": [
@@ -14427,6 +14439,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title3",
       "art-38",
       "Artículo 38. Procedimiento de disolución y régimen de l"
+    ],
+    [
+      "BOE-A-2016-3",
+      "title1",
+      "art-12",
+      "Artículo 12. El pleno."
     ]
   ],
   "plenamente": [
@@ -17063,6 +17081,18 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title2",
       "art-15",
       "Artículo 15. Discrepancias."
+    ],
+    [
+      "BOE-A-2017-2063",
+      "title8",
+      "art-50",
+      "Artículo 50. Procedimiento."
+    ],
+    [
+      "BOE-A-2017-1674",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-3-2013-de-20-",
+      "Artículo único. Modificación de la Ley Orgánica 3/2013,"
     ]
   ],
   "plurianuales": [
@@ -17923,6 +17953,18 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title3",
       "art-8",
       "Artículo 8. Unidades gestoras de los planes de actuació"
+    ],
+    [
+      "BOE-A-2016-6569",
+      "title3",
+      "art-15",
+      "Artículo 15. Informes anuales."
+    ],
+    [
+      "BOE-A-2016-6166",
+      "title1",
+      "art-15",
+      "Artículo 15. Justificación."
     ]
   ],
   "plantillas": [
@@ -18749,6 +18791,30 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title9",
       "art-188",
       "Artículo 188."
+    ],
+    [
+      "BOE-A-2017-1674",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-3-2013-de-20-",
+      "Artículo único. Modificación de la Ley Orgánica 3/2013,"
+    ],
+    [
+      "BOE-A-2016-5530",
+      "title3",
+      "art-36",
+      "Artículo 36. Procedimiento en el caso de instrumentos d"
+    ],
+    [
+      "BOE-A-2016-5530",
+      "title8",
+      "art-3-4",
+      "Artículo 3. Vida útil."
+    ],
+    [
+      "BOE-A-2015-14263",
+      "title3",
+      "art-26",
+      "Artículo 26. Fase de acogida-orientación."
     ]
   ],
   "planteara": [
@@ -19197,6 +19263,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "art-11",
       "Artículo 11. Dirección General de Cartera Básica de Ser"
+    ],
+    [
+      "BOE-A-2017-2309",
+      "title3",
+      "art-9",
+      "Artículo 9. Objetivos generales."
     ]
   ],
   "plantearse": [
@@ -19559,6 +19631,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title2",
       "art-3",
       "Artículo 3. Requisitos de seguridad y medio ambiente pa"
+    ],
+    [
+      "BOE-A-2015-14083",
+      "title2",
+      "art-7",
+      "Artículo 7. Contenido del registro."
     ]
   ],
   "planteamiento": [
@@ -20053,6 +20131,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title2",
       "art-14",
       "Artículo 14. Reparos y observaciones complementarias en"
+    ],
+    [
+      "BOE-A-2016-6474",
+      "title2",
+      "art-11",
+      "Artículo 11. Criterios de evaluación."
     ]
   ],
   "planteada": [
@@ -21311,6 +21395,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title3",
       "art-40",
       "Artículo 40. Coordinación y formalización de nombramien"
+    ],
+    [
+      "BOE-A-2015-13207",
+      "title4",
+      "art-32",
+      "Artículo 32. La Comisión de Calificación."
     ]
   ],
   "plantear": [
@@ -22057,6 +22147,42 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title2",
       "art-24",
       "Artículo 24. Actuaciones en caso de conflicto de intere"
+    ],
+    [
+      "BOE-A-2017-1674",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-3-2013-de-20-",
+      "Artículo único. Modificación de la Ley Orgánica 3/2013,"
+    ],
+    [
+      "BOE-A-2016-8429",
+      "title2",
+      "art-4",
+      "Artículo 4. Acceso a infraestructuras físicas susceptib"
+    ],
+    [
+      "BOE-A-2016-8429",
+      "title2",
+      "art-5",
+      "Artículo 5. Información mínima relativa a infraestructu"
+    ],
+    [
+      "BOE-A-2016-8429",
+      "title3",
+      "art-6",
+      "Artículo 6. Coordinación de obras civiles."
+    ],
+    [
+      "BOE-A-2016-8429",
+      "title3",
+      "art-7",
+      "Artículo 7. Información mínima relativa a obras civiles"
+    ],
+    [
+      "BOE-A-2016-5530",
+      "title3",
+      "art-34",
+      "Artículo 34. Requisitos generales."
     ]
   ],
   "pluriprovinciales": [
@@ -26135,6 +26261,60 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title4",
       "art-11",
       "Artículo 11. Funciones de la Comisión."
+    ],
+    [
+      "BOE-A-2017-2313",
+      "title2",
+      "art-5",
+      "Artículo 5. Obligaciones de los agentes económicos."
+    ],
+    [
+      "BOE-A-2017-1677",
+      "title2",
+      "art-10",
+      "Artículo 10. El Servicio."
+    ],
+    [
+      "BOE-A-2016-6166",
+      "title1",
+      "art-4",
+      "Artículo 4. Tipología de los programas subvencionables "
+    ],
+    [
+      "BOE-A-2016-5530",
+      "title3",
+      "art-25",
+      "Artículo 25. Obligaciones de los fabricantes."
+    ],
+    [
+      "BOE-A-2016-5530",
+      "title3",
+      "art-26",
+      "Artículo 26. Obligaciones de los representantes autoriz"
+    ],
+    [
+      "BOE-A-2016-5530",
+      "title3",
+      "art-27",
+      "Artículo 27. Obligaciones de los importadores."
+    ],
+    [
+      "BOE-A-2016-5530",
+      "title3",
+      "art-28",
+      "Artículo 28. Obligaciones de los distribuidores."
+    ],
+    [
+      "BOE-A-2016-5530",
+      "title3",
+      "art-35",
+      "Artículo 35. Medidas de vigilancia de mercado."
+    ],
+    [
+      "BOE-A-2016-5530",
+      "title3",
+      "art-38",
+      "Artículo 38. Instrumentos de medida que presentan un ri"
     ]
   ],
   "plurales": [
@@ -26541,6 +26721,36 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "art-12",
       "Artículo 12. Formulación de solicitudes y documentación"
+    ],
+    [
+      "BOE-A-2017-2313",
+      "title7",
+      "art-114",
+      "Artículo 114. Procedimiento en el caso de explosivos qu"
+    ],
+    [
+      "BOE-A-2017-2313",
+      "title7",
+      "art-116",
+      "Artículo 116. Explosivos conformes que presentan un rie"
+    ],
+    [
+      "BOE-A-2016-5530",
+      "title3",
+      "art-36",
+      "Artículo 36. Procedimiento en el caso de instrumentos d"
+    ],
+    [
+      "BOE-A-2016-5530",
+      "title3",
+      "art-39",
+      "Artículo 39. Instrumentos de medida conformes que prese"
+    ],
+    [
+      "BOE-A-2016-2578",
+      "title12",
+      "art-54",
+      "Artículo 54. Procedimiento en el caso de productos que "
     ]
   ],
   "planos": [
@@ -27845,6 +28055,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title2",
       "art-4",
       "Artículo 4. Obligaciones relativas a la prevención de r"
+    ],
+    [
+      "BOE-A-2016-5530",
+      "title8",
+      "art-9-4",
+      "Artículo 9. Modelos y tipologías de los precintos."
     ]
   ],
   "plasticos": [
@@ -28033,6 +28249,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2017-2313",
+      "title2",
+      "art-9",
+      "Artículo 9. Clasificación."
     ]
   ],
   "plasma": [
@@ -28711,6 +28933,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title2",
       "articulo-segundo-modificacion-de-la-ley-38-2015-de-29-de-sep",
       "Artículo segundo. Modificación de la Ley 38/2015, de 29"
+    ],
+    [
+      "BOE-A-2017-2313",
+      "title10",
+      "art-168",
+      "Artículo 168. Normas generales."
     ]
   ],
   "plastico": [
@@ -30019,6 +30247,18 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2016-888",
+      "title1",
+      "art-1",
+      "Artículo 1. Especies sujetas al Reglamento técnico."
+    ],
+    [
+      "BOE-A-2016-888",
+      "title1",
+      "art-4",
+      "Artículo 4. Producción de patata de siembra."
     ]
   ],
   "plantaciones": [
@@ -30789,6 +31029,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title2",
       "articulo-segundo-modificacion-de-la-ley-38-2015-de-29-de-sep",
       "Artículo segundo. Modificación de la Ley 38/2015, de 29"
+    ],
+    [
+      "BOE-A-2017-2313",
+      "title3",
+      "art-47",
+      "Artículo 47. Seguridad de las instalaciones."
     ]
   ],
   "plantas": [
@@ -32727,6 +32973,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title3",
       "articulo-cuarto-modificacion-del-reglamento-de-la-ley-organi",
       "Artículo cuarto. Modificación del Reglamento de la Ley "
+    ],
+    [
+      "BOE-A-2017-1674",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-3-2013-de-20-",
+      "Artículo único. Modificación de la Ley Orgánica 3/2013,"
     ]
   ],
   "pluripatologias": [
@@ -33501,6 +33753,42 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title10",
       "art-48",
       "Artículo 48. Vaporizadores."
+    ],
+    [
+      "BOE-A-2017-2313",
+      "title3",
+      "art-46",
+      "Artículo 46. Funcionamiento, personal, señalización y l"
+    ],
+    [
+      "BOE-A-2017-2313",
+      "title4",
+      "art-77",
+      "Artículo 77. Señalización."
+    ],
+    [
+      "BOE-A-2017-1935",
+      "title1",
+      "art-13",
+      "Artículo 13. Otros requisitos que deben cumplirse duran"
+    ],
+    [
+      "BOE-A-2017-1677",
+      "title2",
+      "art-12",
+      "Artículo 12. Número de identidad profesional."
+    ],
+    [
+      "BOE-A-2016-12273",
+      "title1",
+      "art-9",
+      "Artículo 9. Reglas y condiciones para la colocación de "
+    ],
+    [
+      "BOE-A-2016-5530",
+      "title8",
+      "art-1-4",
+      "Artículo 1. Marcados de conformidad."
     ]
   ],
   "pleito": [
@@ -36099,6 +36387,18 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title2",
       "art-2",
       "Artículo 2. Objetivos del Programa Nacional."
+    ],
+    [
+      "BOE-A-2016-888",
+      "title1",
+      "art-4",
+      "Artículo 4. Producción de patata de siembra."
+    ],
+    [
+      "BOE-A-2016-888",
+      "title1",
+      "art-8",
+      "Artículo 8. Comercialización."
     ]
   ],
   "plasmara": [
@@ -36167,6 +36467,36 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title3",
       "articulo-septimo-modificacion-de-la-ley-11-2015-de-18-de-jun",
       "Artículo séptimo. Modificación de la Ley 11/2015, de 18"
+    ],
+    [
+      "BOE-A-2017-2313",
+      "title9",
+      "art-143",
+      "Artículo 143. Transferencia directa."
+    ],
+    [
+      "BOE-A-2017-2313",
+      "title9",
+      "art-144",
+      "Artículo 144. Transferencia inversa."
+    ],
+    [
+      "BOE-A-2017-2313",
+      "title9",
+      "art-145",
+      "Artículo 145. Tránsito por territorio español."
+    ],
+    [
+      "BOE-A-2017-1674",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-3-2013-de-20-",
+      "Artículo único. Modificación de la Ley Orgánica 3/2013,"
+    ],
+    [
+      "BOE-A-2015-14082",
+      "title5",
+      "art-18",
+      "Artículo 18. Colaboración e intercambio de información "
     ]
   ],
   "planificadas": [
@@ -37157,6 +37487,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "articulo-segundo",
       "Artículo segundo."
+    ],
+    [
+      "BOE-A-2016-11954",
+      "title1",
+      "articulo-tercero-modificacion-del-real-decreto-1159-2010-de-",
+      "Artículo tercero. Modificación del Real Decreto 1159/20"
     ]
   ],
   "playa": [
@@ -38007,6 +38343,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title3",
       "art-30",
       "Artículo 30. Requisitos de las nuevas plantaciones."
+    ],
+    [
+      "BOE-A-2016-888",
+      "title1",
+      "art-4",
+      "Artículo 4. Producción de patata de siembra."
     ]
   ],
   "plus": [
@@ -38399,6 +38741,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title4",
       "art-21",
       "Artículo 21. La Escuela de la Inspección de Trabajo y S"
+    ],
+    [
+      "BOE-A-2017-2313",
+      "title7",
+      "art-114",
+      "Artículo 114. Procedimiento en el caso de explosivos qu"
     ]
   ],
   "planificados": [
@@ -38817,6 +39165,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "art-2",
       "Artículo 2. Objetivos de venta o consumo de biocarburan"
+    ],
+    [
+      "BOE-A-2016-888",
+      "title1",
+      "art-6",
+      "Artículo 6. Ensayos de pre y postcontrol."
     ]
   ],
   "plaga": [
@@ -39211,6 +39565,18 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title5",
       "art-30",
       "Artículo 30. Habilitación a los Presidentes de las Junt"
+    ],
+    [
+      "BOE-A-2016-5530",
+      "title3",
+      "art-38",
+      "Artículo 38. Instrumentos de medida que presentan un ri"
+    ],
+    [
+      "BOE-A-2016-5530",
+      "title3",
+      "art-39",
+      "Artículo 39. Instrumentos de medida conformes que prese"
     ]
   ],
   "platica": [
@@ -39731,6 +40097,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title2",
       "art-3",
       "Artículo 3. Requisitos mínimos de las organizaciones de"
+    ],
+    [
+      "BOE-A-2016-11132",
+      "title2",
+      "art-3",
+      "Artículo 3. Finalidades y requisitos mínimos de las org"
     ]
   ],
   "plaguicida": [
@@ -39943,6 +40315,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title7",
       "art-28",
       "Artículo 28. La comisión de docencia."
+    ],
+    [
+      "BOE-A-2017-2063",
+      "title4",
+      "art-23",
+      "Artículo 23. Secretario General."
     ]
   ],
   "placards": [
@@ -40179,6 +40557,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title5",
       "art-125",
       "Artículo 125. Modificaciones de la Ley 25/1990, de 20 d"
+    ],
+    [
+      "BOE-A-2015-14082",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "plasmaferesis": [
@@ -40819,6 +41203,28 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title4",
       "art-56",
       "Artículo 56. El Pleno de Consejeros. Competencias y com"
+    ]
+  ],
+  "plantara": [
+    [
+      "BOE-A-2016-888",
+      "title1",
+      "art-4",
+      "Artículo 4. Producción de patata de siembra."
+    ]
+  ],
+  "placebos": [
+    [
+      "BOE-A-2015-14082",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2015-14082",
+      "title12",
+      "art-53",
+      "Artículo 53. Informe anual de seguridad y otros informe"
     ]
   ]
 };

@@ -10469,6 +10469,30 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title31",
       "art-29-3",
       "Artículo 29. Recipientes."
+    ],
+    [
+      "BOE-A-2017-2313",
+      "title2",
+      "art-21",
+      "Artículo 21. Excepciones al marcado CE para fabricantes"
+    ],
+    [
+      "BOE-A-2017-2313",
+      "title4",
+      "art-62",
+      "Artículo 62. Autorización de depósitos de productos ter"
+    ],
+    [
+      "BOE-A-2016-7604",
+      "title3",
+      "art-13",
+      "Artículo 13. Derechos y deberes de los miembros de la A"
+    ],
+    [
+      "BOE-A-2016-5717",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "ampliar": [
@@ -11667,6 +11691,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title2",
       "art-4-11",
       "Artículo 4. Documentación."
+    ],
+    [
+      "BOE-A-2016-5530",
+      "title7",
+      "art-3-3",
+      "Artículo 3. Requisitos esenciales."
     ]
   ],
   "ampliando": [
@@ -12509,6 +12539,42 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "articulo-primero-modificacion-del-reglamento-de-armas-aproba",
       "Artículo primero. Modificación del Reglamento de Armas,"
+    ],
+    [
+      "BOE-A-2017-2313",
+      "title3",
+      "art-32",
+      "Artículo 32. Inspecciones de las fábricas en materia de"
+    ],
+    [
+      "BOE-A-2017-2313",
+      "title4",
+      "art-81",
+      "Artículo 81. Inspecciones de los depósitos."
+    ],
+    [
+      "BOE-A-2017-2313",
+      "title8",
+      "art-121",
+      "Artículo 121. Presentación del pedido de suministro."
+    ],
+    [
+      "BOE-A-2017-2313",
+      "title9",
+      "art-134",
+      "Artículo 134. Solicitud de autorización de tránsito de "
+    ],
+    [
+      "BOE-A-2016-6474",
+      "title1",
+      "art-4",
+      "Artículo 4. Requisitos necesarios para el otorgamiento "
+    ],
+    [
+      "BOE-A-2016-5530",
+      "title5",
+      "art-62",
+      "Artículo 62. Procedimiento de designación."
     ]
   ],
   "ampliaciones": [
@@ -14203,6 +14269,24 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title2",
       "art-21",
       "Artículo 21. Declaración de la situación de servicios e"
+    ],
+    [
+      "BOE-A-2017-2313",
+      "title10",
+      "art-153",
+      "Artículo 153. Guía de circulación."
+    ],
+    [
+      "BOE-A-2017-1674",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-3-2013-de-20-",
+      "Artículo único. Modificación de la Ley Orgánica 3/2013,"
+    ],
+    [
+      "BOE-A-2015-14082",
+      "title3",
+      "art-9",
+      "Artículo 9. Indemnización por daños y perjuicios."
     ]
   ],
   "ampliarse": [
@@ -14829,6 +14913,18 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "art-8",
       "Artículo 8. Objeto de la acción de restitución."
+    ],
+    [
+      "BOE-A-2016-8429",
+      "title4",
+      "art-8",
+      "Artículo 8. Medidas aplicables a los procedimientos de "
+    ],
+    [
+      "BOE-A-2016-5530",
+      "title3",
+      "art-17",
+      "Artículo 17. Instrumentos testigo."
     ]
   ],
   "amortizacion": [
@@ -17135,6 +17231,30 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title5",
       "art-48",
       "Artículo 48. Información de la evolución de la Deuda de"
+    ],
+    [
+      "BOE-A-2017-1150",
+      "title3",
+      "art-7",
+      "Artículo 7. Principios para el establecimiento de fórmu"
+    ],
+    [
+      "BOE-A-2016-11954",
+      "title1",
+      "articulo-primero-modificacion-del-real-decreto-1514-2007-de-",
+      "Artículo primero. Modificación del Real Decreto 1514/20"
+    ],
+    [
+      "BOE-A-2016-11954",
+      "title1",
+      "articulo-segundo-modificacion-del-real-decreto-1515-2007-de-",
+      "Artículo segundo. Modificación del Real Decreto 1515/20"
+    ],
+    [
+      "BOE-A-2016-11954",
+      "title1",
+      "articulo-tercero-modificacion-del-real-decreto-1159-2010-de-",
+      "Artículo tercero. Modificación del Real Decreto 1159/20"
     ]
   ],
   "ampliada": [
@@ -19123,6 +19243,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title2",
       "art-8",
       "Artículo 8. Prospectiva del título en el sector o secto"
+    ],
+    [
+      "BOE-A-2016-3",
+      "title1",
+      "art-7",
+      "Artículo 7. Composición."
     ]
   ],
   "amplie": [
@@ -19257,6 +19383,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "art-12",
       "Artículo 12. Presentación de solicitudes de ayuda."
+    ],
+    [
+      "BOE-A-2016-5530",
+      "title4",
+      "art-50",
+      "Artículo 50. Incorporación, modificación y bajas de dat"
     ]
   ],
   "amortizada": [
@@ -20041,6 +20173,18 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title2",
       "art-3",
       "Artículo 3. Limitaciones a la tenencia de determinados "
+    ],
+    [
+      "BOE-A-2017-2313",
+      "title6",
+      "art-111",
+      "Artículo 111. Autorizaciones de comercialización."
+    ],
+    [
+      "BOE-A-2017-2313",
+      "title10",
+      "art-151",
+      "Artículo 151. Documentación exigida."
     ]
   ],
   "amparara": [
@@ -20459,6 +20603,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title3",
       "art-6",
       "Artículo 6. Derecho de defensa y de asistencia por los "
+    ],
+    [
+      "BOE-A-2015-14082",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "amonestados": [
@@ -21003,6 +21153,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title5",
       "art-21",
       "Artículo 21. Pagos sobre anticipos de tesorería."
+    ],
+    [
+      "BOE-A-2016-10461",
+      "title1",
+      "art-20",
+      "Artículo 20. Financiación."
     ]
   ],
   "amenazados": [
@@ -22643,6 +22799,18 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title2",
       "art-1",
       "Artículo 1. Denominación, naturaleza jurídica y regulac"
+    ],
+    [
+      "BOE-A-2017-2063",
+      "title2",
+      "art-2",
+      "Artículo 2. Naturaleza, régimen jurídico y competencia."
+    ],
+    [
+      "BOE-A-2016-5530",
+      "title5",
+      "art-62",
+      "Artículo 62. Procedimiento de designación."
     ]
   ],
   "amortizadas": [
@@ -23199,6 +23367,18 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "art-9",
       "Artículo 9. Fondo Extraordinario de lucha contra la seq"
+    ],
+    [
+      "BOE-A-2015-14082",
+      "title3",
+      "art-9",
+      "Artículo 9. Indemnización por daños y perjuicios."
+    ],
+    [
+      "BOE-A-2015-14082",
+      "title7",
+      "art-33",
+      "Artículo 33. Tasas."
     ]
   ],
   "amplios": [
@@ -23315,6 +23495,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title33",
       "art-20-6",
       "Artículo 20. Cargaderos."
+    ],
+    [
+      "BOE-A-2017-2313",
+      "title2",
+      "art-13",
+      "Artículo 13. Catálogo de explosivos."
     ]
   ],
   "ambulatorio": [
@@ -23871,6 +24057,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title3",
       "art-22",
       "Artículo 22. Retribuciones de los funcionarios del Esta"
+    ],
+    [
+      "BOE-A-2016-8044",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "amenace": [
@@ -23951,6 +24143,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title7",
       "art-85",
       "Artículo 85."
+    ],
+    [
+      "BOE-A-2017-2313",
+      "title3",
+      "art-48",
+      "Artículo 48. Tormentas."
     ]
   ],
   "amigo": [
@@ -24173,6 +24371,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "art-4",
       "Artículo 4."
+    ],
+    [
+      "BOE-A-2017-2313",
+      "title3",
+      "art-47",
+      "Artículo 47. Seguridad de las instalaciones."
     ]
   ],
   "amoniaco": [
@@ -26935,6 +27139,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title3",
       "articulo-septimo-modificacion-de-la-ley-11-2015-de-18-de-jun",
       "Artículo séptimo. Modificación de la Ley 11/2015, de 18"
+    ],
+    [
+      "BOE-A-2016-11954",
+      "title1",
+      "articulo-primero-modificacion-del-real-decreto-1514-2007-de-",
+      "Artículo primero. Modificación del Real Decreto 1514/20"
     ]
   ],
   "amortizando": [
@@ -27413,6 +27623,18 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title4",
       "art-19",
       "Artículo 19. Vacantes para el ascenso."
+    ],
+    [
+      "BOE-A-2016-11954",
+      "title1",
+      "articulo-primero-modificacion-del-real-decreto-1514-2007-de-",
+      "Artículo primero. Modificación del Real Decreto 1514/20"
+    ],
+    [
+      "BOE-A-2016-11954",
+      "title1",
+      "articulo-segundo-modificacion-del-real-decreto-1515-2007-de-",
+      "Artículo segundo. Modificación del Real Decreto 1515/20"
     ]
   ],
   "amosita": [
@@ -27591,6 +27813,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title36",
       "art-8-9",
       "Artículo 8. Condiciones de almacenamiento."
+    ],
+    [
+      "BOE-A-2017-2313",
+      "title2",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
     ]
   ],
   "amamanten": [
@@ -27983,6 +28211,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title3",
       "art-11-2",
       "Artículo 11. AUT con carácter retroactivo."
+    ],
+    [
+      "BOE-A-2017-1674",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-3-2013-de-20-",
+      "Artículo único. Modificación de la Ley Orgánica 3/2013,"
     ]
   ],
   "amor": [
@@ -28557,6 +28791,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "art-5",
       "Artículo 5. Elaboración de pruebas de certificación."
+    ],
+    [
+      "BOE-A-2016-5530",
+      "title9",
+      "art-3-5",
+      "Artículo 3. Generalidades."
     ]
   ],
   "amc": [
@@ -28899,6 +29139,50 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title3",
       "art-9",
       "Artículo 9. Objetivos generales."
+    ]
+  ],
+  "amistades": [
+    [
+      "BOE-A-2017-1677",
+      "title6",
+      "art-45",
+      "Artículo 45. Las comunicaciones orales, escritas o tele"
+    ]
+  ],
+  "amilaceos": [
+    [
+      "BOE-A-2016-11952",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones relativas a las materias prima"
+    ],
+    [
+      "BOE-A-2016-11952",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones relativas a los productos y a "
+    ]
+  ],
+  "amargos": [
+    [
+      "BOE-A-2016-11952",
+      "title1",
+      "art-4",
+      "Artículo 4. Prácticas prohibidas."
+    ]
+  ],
+  "amargor": [
+    [
+      "BOE-A-2016-11952",
+      "title1",
+      "art-6",
+      "Artículo 6. Características de los productos terminados"
+    ],
+    [
+      "BOE-A-2016-11952",
+      "title1",
+      "art-9",
+      "Artículo 9. Métodos analíticos."
     ]
   ]
 };

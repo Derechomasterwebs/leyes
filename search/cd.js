@@ -185,6 +185,12 @@ window.BOE_SEARCH_SHARDS["cd"] = {
       "title1",
       "art-4",
       "Artículo 4. Elaboración y aprobación del Inventario Nac"
+    ],
+    [
+      "BOE-A-2016-11738",
+      "title1",
+      "art-8",
+      "Artículo 8. Informe."
     ]
   ],
   "cds": [

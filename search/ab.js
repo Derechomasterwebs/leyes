@@ -5007,6 +5007,18 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title1",
       "art-3",
       "Artículo 3. Obligación de consignación para los buques "
+    ],
+    [
+      "BOE-A-2016-12273",
+      "title1",
+      "art-6",
+      "Artículo 6. Funcionamiento del mercado interior."
+    ],
+    [
+      "BOE-A-2016-12273",
+      "title1",
+      "art-7",
+      "Artículo 7. Transferencia de buques extracomunitarios a"
     ]
   ],
   "abastecimiento": [
@@ -10621,6 +10633,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title1",
       "art-5",
       "Artículo 5. Límites relacionados con reparto de dividen"
+    ],
+    [
+      "BOE-A-2016-1460",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y definiciones."
     ]
   ],
   "abandonarla": [
@@ -17019,6 +17037,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title4",
       "art-36",
       "Artículo 36. Renuncias a la evaluación para los cursos "
+    ],
+    [
+      "BOE-A-2016-5530",
+      "title3",
+      "art-20",
+      "Artículo 20. Reparadores."
     ]
   ],
   "abonando": [
@@ -18061,6 +18085,18 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title2",
       "art-6",
       "Artículo 6. Duración."
+    ],
+    [
+      "BOE-A-2017-2313",
+      "title10",
+      "art-156",
+      "Artículo 156. Paradas."
+    ],
+    [
+      "BOE-A-2015-14082",
+      "title2",
+      "art-3",
+      "Artículo 3. Requisitos generales."
     ]
   ],
   "abuso": [
@@ -19255,6 +19291,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title1",
       "art-3",
       "Artículo 3. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2016-5717",
+      "title2",
+      "art-4",
+      "Artículo 4. El procedimiento de búsqueda diligente."
     ]
   ],
   "abstenerse": [
@@ -20043,6 +20085,30 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title4",
       "art-12",
       "Artículo 12. Obligaciones de las empresas instaladoras."
+    ],
+    [
+      "BOE-A-2017-2063",
+      "title4",
+      "art-12",
+      "Artículo 12. Quórum de asistencia y votaciones."
+    ],
+    [
+      "BOE-A-2017-2063",
+      "title4",
+      "art-26",
+      "Artículo 26. Asambleas Autonómicas o Territoriales."
+    ],
+    [
+      "BOE-A-2016-6474",
+      "title2",
+      "art-8",
+      "Artículo 8. Composición de la Comisión de Evaluación."
+    ],
+    [
+      "BOE-A-2016-5717",
+      "title3",
+      "art-6",
+      "Artículo 6. Fin de la condición de obra huérfana."
     ]
   ],
   "abstencion": [
@@ -21869,6 +21935,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title2",
       "art-13",
       "Artículo 13. Módulo económico de distribución de fondos"
+    ],
+    [
+      "BOE-A-2016-10461",
+      "title1",
+      "art-12",
+      "Artículo 12. Cálculo de la subvención total aplicable."
     ]
   ],
   "abogacia": [
@@ -24503,6 +24575,18 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title1",
       "art-3",
       "Artículo 3. Memoria abreviada."
+    ],
+    [
+      "BOE-A-2016-11954",
+      "title1",
+      "articulo-primero-modificacion-del-real-decreto-1514-2007-de-",
+      "Artículo primero. Modificación del Real Decreto 1514/20"
+    ],
+    [
+      "BOE-A-2016-11954",
+      "title1",
+      "articulo-cuarto-modificacion-del-real-decreto-1491-2011-de-2",
+      "Artículo cuarto. Modificación del Real Decreto 1491/201"
     ]
   ],
   "abiotica": [
@@ -24965,6 +25049,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title1",
       "art-2-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2017-1150",
+      "title3",
+      "art-7",
+      "Artículo 7. Principios para el establecimiento de fórmu"
     ]
   ],
   "abarcar": [
@@ -25321,6 +25411,18 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-21-2013-de-9-de-diciem",
       "Artículo único. Modificación de la Ley 21/2013, de 9 de"
+    ],
+    [
+      "BOE-A-2017-2063",
+      "title5",
+      "art-35",
+      "Artículo 35. Adquisición de la condición de colegiado."
+    ],
+    [
+      "BOE-A-2016-6569",
+      "title2",
+      "art-2",
+      "Artículo 2. Disposiciones generales."
     ]
   ],
   "abonado": [
@@ -26771,6 +26873,18 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title5",
       "art-27",
       "Artículo 27. Gastos por desplazamiento, alojamiento y m"
+    ],
+    [
+      "BOE-A-2016-5530",
+      "title17",
+      "art-1-13",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2016-5530",
+      "title17",
+      "art-2-13",
+      "Artículo 2. Definiciones."
     ]
   ],
   "absoluto": [
@@ -27265,6 +27379,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-41-1999-de-12-de-nov",
       "Artículo primero. Modificación de la Ley 41/1999, de 12"
+    ],
+    [
+      "BOE-A-2016-6846",
+      "title4",
+      "art-10",
+      "Artículo 10. Deducciones de la renta familiar."
     ]
   ],
   "absorbidas": [
@@ -28923,6 +29043,18 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title5",
       "art-13",
       "Artículo 13. Plan externo de emergencia."
+    ],
+    [
+      "BOE-A-2017-2313",
+      "title8",
+      "art-123",
+      "Artículo 123. Vigilancia."
+    ],
+    [
+      "BOE-A-2015-13872",
+      "title2",
+      "art-9",
+      "Artículo 9. Citación y realización de la pericia."
     ]
   ],
   "abran": [
@@ -28979,6 +29111,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title5",
       "art-23",
       "Artículo 23. Límites exteriores de las instalaciones: v"
+    ],
+    [
+      "BOE-A-2016-7604",
+      "title2",
+      "art-2",
+      "Artículo 2. Funciones del Consejo General."
     ]
   ],
   "abone": [
@@ -30075,6 +30213,18 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title3",
       "art-20",
       "Artículo 20. Retribuciones de los Altos Cargos del Gobi"
+    ],
+    [
+      "BOE-A-2017-2063",
+      "title6",
+      "art-42",
+      "Artículo 42. Recursos económicos."
+    ],
+    [
+      "BOE-A-2016-6569",
+      "title3",
+      "art-11",
+      "Artículo 11. Extensión de normas de las organizaciones "
     ]
   ],
   "abonables": [
@@ -30249,6 +30399,18 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title4",
       "art-12",
       "Artículo 12. Junta de Gobierno."
+    ],
+    [
+      "BOE-A-2017-2063",
+      "title4",
+      "art-12",
+      "Artículo 12. Quórum de asistencia y votaciones."
+    ],
+    [
+      "BOE-A-2017-2063",
+      "title4",
+      "art-26",
+      "Artículo 26. Asambleas Autonómicas o Territoriales."
     ]
   ],
   "abandonados": [
@@ -30551,6 +30713,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title3",
       "art-5",
       "Artículo 5. Obligaciones relativas a la entrega y recog"
+    ],
+    [
+      "BOE-A-2017-2313",
+      "title9",
+      "art-127",
+      "Artículo 127. Depósito reglamentario."
     ]
   ],
   "abstractos": [
@@ -31249,6 +31417,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title5",
       "art-41",
       "Artículo 41. Procedimiento disciplinario."
+    ],
+    [
+      "BOE-A-2016-11954",
+      "title1",
+      "articulo-primero-modificacion-del-real-decreto-1514-2007-de-",
+      "Artículo primero. Modificación del Real Decreto 1514/20"
     ]
   ],
   "abusivo": [
@@ -32411,6 +32585,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title2",
       "articulo-cuarto-modificacion-de-la-ley-1-2000-de-7-de-enero-",
       "Artículo cuarto. Modificación de la Ley 1/2000, de 7 de"
+    ],
+    [
+      "BOE-A-2017-1677",
+      "title9",
+      "art-58",
+      "Artículo 58. Anotación en el expediente personal."
     ]
   ],
   "absolutoria": [
@@ -32683,6 +32863,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title4",
       "art-31",
       "Artículo 31. Exclusión de la evaluación."
+    ],
+    [
+      "BOE-A-2017-2313",
+      "title11",
+      "art-184",
+      "Artículo 184. Procedimiento sancionador."
     ]
   ],
   "abstenga": [
@@ -33809,6 +33995,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title5",
       "art-28",
       "Artículo 28. Justificación y reembolso de gastos."
+    ],
+    [
+      "BOE-A-2016-5530",
+      "title17",
+      "art-2-13",
+      "Artículo 2. Definiciones."
     ]
   ],
   "abonandose": [
@@ -34323,6 +34515,30 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title3",
       "art-8",
       "Artículo 8. Evaluaciones extraordinarias para determina"
+    ],
+    [
+      "BOE-A-2017-2063",
+      "title4",
+      "art-25",
+      "Artículo 25. Organización Territorial."
+    ],
+    [
+      "BOE-A-2016-6569",
+      "title2",
+      "art-5",
+      "Artículo 5. De las organizaciones interprofesionales na"
+    ],
+    [
+      "BOE-A-2016-6569",
+      "title3",
+      "art-13-bis",
+      "Artículo 13 bis. Extensión de normas de organizaciones "
+    ],
+    [
+      "BOE-A-2016-1460",
+      "title4",
+      "art-13",
+      "Artículo 13. Promoción de la eficiencia energética en l"
     ]
   ],
   "abreviados": [
@@ -34385,6 +34601,18 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title4",
       "art-44",
       "Artículo 44. Casos en que no es necesario publicar conv"
+    ],
+    [
+      "BOE-A-2016-11954",
+      "title1",
+      "articulo-primero-modificacion-del-real-decreto-1514-2007-de-",
+      "Artículo primero. Modificación del Real Decreto 1514/20"
+    ],
+    [
+      "BOE-A-2016-11954",
+      "title1",
+      "articulo-cuarto-modificacion-del-real-decreto-1491-2011-de-2",
+      "Artículo cuarto. Modificación del Real Decreto 1491/201"
     ]
   ],
   "absorbida": [
@@ -36067,6 +36295,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title2",
       "art-8",
       "Artículo 8. Objeto de la inspección y métodos aplicados"
+    ],
+    [
+      "BOE-A-2016-1460",
+      "title2",
+      "art-3",
+      "Artículo 3. Alcance de la exigencia y criterios mínimos"
     ]
   ],
   "abogadas": [
@@ -36971,6 +37205,18 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title2",
       "art-42",
       "Artículo 42. Abastecimiento de labores y efectos."
+    ],
+    [
+      "BOE-A-2017-2313",
+      "title4",
+      "art-56",
+      "Artículo 56. Depósitos."
+    ],
+    [
+      "BOE-A-2017-2313",
+      "title10",
+      "art-174",
+      "Artículo 174. Normas generales."
     ]
   ],
   "abarquen": [
@@ -37505,6 +37751,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title3",
       "art-9",
       "Artículo 9. Funciones y facultades."
+    ],
+    [
+      "BOE-A-2017-1677",
+      "title4",
+      "art-35",
+      "Artículo 35. Método para conseguir la reeducación y rei"
     ]
   ],
   "absolvire": [
@@ -37581,6 +37833,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title3",
       "art-24",
       "Artículo 24. Visado."
+    ],
+    [
+      "BOE-A-2017-2063",
+      "title3",
+      "art-7",
+      "Artículo 7. Visado de los trabajos."
     ]
   ],
   "abanico": [
@@ -37871,6 +38129,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title44",
       "art-25-7",
       "Artículo 25. Productos tóxicos."
+    ],
+    [
+      "BOE-A-2017-2313",
+      "title4",
+      "art-76",
+      "Artículo 76. Polvorines de productos terminados y de co"
     ]
   ],
   "abordando": [
@@ -38423,6 +38687,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title39",
       "art-18-7",
       "Artículo 18. Almacenamientos intermedios."
+    ],
+    [
+      "BOE-A-2017-2313",
+      "title3",
+      "art-47",
+      "Artículo 47. Seguridad de las instalaciones."
     ]
   ],
   "aborde": [
@@ -38808,6 +39078,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
     ],
     [
       "BOE-A-2021-12609",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2016-10461",
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
@@ -39623,6 +39899,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title6",
       "art-94",
       "Artículo 94."
+    ],
+    [
+      "BOE-A-2015-14082",
+      "title7",
+      "art-33",
+      "Artículo 33. Tasas."
     ]
   ],
   "aborda": [
@@ -39649,6 +39931,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title1",
       "art-4",
       "Artículo 4. Principios generales."
+    ],
+    [
+      "BOE-A-2016-7303",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito de aplicación."
     ]
   ],
   "abonandoseles": [
@@ -40113,6 +40401,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2016-12273",
+      "title1",
+      "art-7",
+      "Artículo 7. Transferencia de buques extracomunitarios a"
     ]
   ],
   "abanderarlo": [
@@ -40129,6 +40423,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title4",
       "art-334",
       "Artículo 334."
+    ],
+    [
+      "BOE-A-2016-12273",
+      "title1",
+      "art-29",
+      "Artículo 29. Expedición de certificados especiales basa"
     ]
   ],
   "absorbibles": [
@@ -40331,6 +40631,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title4",
       "art-45",
       "Artículo 45. Pensiones del extinguido Seguro Obligatori"
+    ],
+    [
+      "BOE-A-2016-12605",
+      "title1",
+      "articulo-unico-normas-sobre-determinacion-y-revalorizacion-d",
+      "Artículo único. Normas sobre determinación y revaloriza"
     ]
   ],
   "abocadas": [
@@ -41131,6 +41437,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title5",
       "art-49",
       "Artículo 49. Formulación de cuentas anuales abreviadas."
+    ],
+    [
+      "BOE-A-2016-11954",
+      "title1",
+      "articulo-primero-modificacion-del-real-decreto-1514-2007-de-",
+      "Artículo primero. Modificación del Real Decreto 1514/20"
     ]
   ],
   "abolidas": [
@@ -41851,6 +42163,30 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title3",
       "art-20",
       "Artículo 20. Medidas de apoyo a la industria gas intens"
+    ],
+    [
+      "BOE-A-2016-5530",
+      "title8",
+      "art-2-4",
+      "Artículo 2. Verificación después de reparación o modifi"
+    ],
+    [
+      "BOE-A-2016-5530",
+      "title8",
+      "art-3-4",
+      "Artículo 3. Vida útil."
+    ],
+    [
+      "BOE-A-2016-5530",
+      "title8",
+      "art-5-4",
+      "Artículo 5. Inhabilitación para el servicio."
+    ],
+    [
+      "BOE-A-2016-5530",
+      "title8",
+      "art-9-4",
+      "Artículo 9. Modelos y tipologías de los precintos."
     ]
   ],
   "absolvera": [
@@ -42135,6 +42471,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title32",
       "art-742",
       "Artículo 742."
+    ],
+    [
+      "BOE-A-2017-1674",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-3-2013-de-20-",
+      "Artículo único. Modificación de la Ley Orgánica 3/2013,"
     ]
   ],
   "abandonarlas": [
@@ -42385,6 +42727,14 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title11",
       "art-50",
       "Artículo 50. Operación y mantenimiento."
+    ]
+  ],
+  "abarloar": [
+    [
+      "BOE-A-2017-2313",
+      "title10",
+      "art-168",
+      "Artículo 168. Normas generales."
     ]
   ]
 };

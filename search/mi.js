@@ -2797,6 +2797,18 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2016-5530",
+      "title14",
+      "art-2-10",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2016-5530",
+      "title17",
+      "art-2-13",
+      "Artículo 2. Definiciones."
     ]
   ],
   "millas": [
@@ -11867,6 +11879,24 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title3",
       "art-10-2",
       "Artículo 10. Venteos normal y de emergencia."
+    ],
+    [
+      "BOE-A-2017-1150",
+      "title4",
+      "art-12",
+      "Artículo 12. Contenido de la memoria económica."
+    ],
+    [
+      "BOE-A-2016-11738",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2015-14263",
+      "title3",
+      "art-20",
+      "Artículo 20. La asistencia."
     ]
   ],
   "millon": [
@@ -12193,6 +12223,18 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "art-6",
       "Artículo 6. Deber de notificación."
+    ],
+    [
+      "BOE-A-2016-11132",
+      "title2",
+      "art-3",
+      "Artículo 3. Finalidades y requisitos mínimos de las org"
+    ],
+    [
+      "BOE-A-2016-5530",
+      "title20",
+      "art-2-16",
+      "Artículo 2. Definiciones."
     ]
   ],
   "mientras": [
@@ -17171,6 +17213,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title2",
       "art-21",
       "Artículo 21. De la intervención formal del pago, objeto"
+    ],
+    [
+      "BOE-A-2016-6569",
+      "title2",
+      "art-3",
+      "Artículo 3. De las organizaciones de productores pesque"
     ]
   ],
   "migraciones": [
@@ -18873,6 +18921,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title6",
       "art-72",
       "Artículo 72. Canon por utilización de las instalaciones"
+    ],
+    [
+      "BOE-A-2016-7156",
+      "title3",
+      "art-4",
+      "Artículo 4. Definición de demasías."
     ]
   ],
   "ministerial": [
@@ -24219,6 +24273,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "art-12",
       "Artículo 12. Obligaciones de los beneficiarios."
+    ],
+    [
+      "BOE-A-2016-7156",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
     ]
   ],
   "mixtos": [
@@ -24713,6 +24773,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title2",
       "art-6",
       "Artículo 6. Fecha y frecuencia de las inspecciones técn"
+    ],
+    [
+      "BOE-A-2016-2578",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "mixta": [
@@ -25941,6 +26007,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "art-14",
       "Artículo 14. Justificación de los gastos y pago."
+    ],
+    [
+      "BOE-A-2016-2578",
+      "title10",
+      "art-38",
+      "Artículo 38. Emisiones sonoras."
     ]
   ],
   "minoraran": [
@@ -26153,6 +26225,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title3",
       "art-6",
       "Artículo 6. Tratamiento de créditos fiscales."
+    ],
+    [
+      "BOE-A-2016-11475",
+      "title1",
+      "art-3",
+      "Artículo 3. Modificaciones de la Ley 27/2014, de 27 de "
     ]
   ],
   "minusvalias": [
@@ -27015,6 +27093,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2016-11132",
+      "title2",
+      "art-3",
+      "Artículo 3. Finalidades y requisitos mínimos de las org"
     ]
   ],
   "minorara": [
@@ -27803,6 +27887,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title4",
       "art-41",
       "Artículo 41. Limitación del importe de la revalorizació"
+    ],
+    [
+      "BOE-A-2016-11475",
+      "title1",
+      "art-3",
+      "Artículo 3. Modificaciones de la Ley 27/2014, de 27 de "
     ]
   ],
   "mineras": [
@@ -28207,6 +28297,24 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title8",
       "art-106",
       "Artículo 106. Bases y tipos de cotización a la Segurida"
+    ],
+    [
+      "BOE-A-2017-2313",
+      "title8",
+      "art-125",
+      "Artículo 125. Voladuras y utilización de explosivos."
+    ],
+    [
+      "BOE-A-2016-7156",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2016-7156",
+      "title2",
+      "art-2",
+      "Artículo 2. Definición de demasías."
     ]
   ],
   "minusvalia": [
@@ -29089,6 +29197,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title2",
       "art-21",
       "Artículo 21. De la intervención formal del pago, objeto"
+    ],
+    [
+      "BOE-A-2016-6166",
+      "title1",
+      "art-8",
+      "Artículo 8. Presentación de solicitudes."
     ]
   ],
   "milesimas": [
@@ -29435,6 +29549,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "art-18",
       "Artículo 18. Incumplimientos, penalizaciones y reintegr"
+    ],
+    [
+      "BOE-A-2016-11475",
+      "title1",
+      "art-3",
+      "Artículo 3. Modificaciones de la Ley 27/2014, de 27 de "
     ]
   ],
   "mineralogia": [
@@ -32809,6 +32929,18 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title4",
       "art-45",
       "Artículo 45. Pensiones del extinguido Seguro Obligatori"
+    ],
+    [
+      "BOE-A-2016-12605",
+      "title1",
+      "articulo-unico-normas-sobre-determinacion-y-revalorizacion-d",
+      "Artículo único. Normas sobre determinación y revaloriza"
+    ],
+    [
+      "BOE-A-2015-14264",
+      "title1",
+      "art-10",
+      "Artículo 10. Cancelación de datos relativos a penas y m"
     ]
   ],
   "miras": [
@@ -34089,6 +34221,24 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title2",
       "articulo-tercero-modificacion-de-la-ley-15-2007-de-3-de-juli",
       "Artículo tercero. Modificación de la Ley 15/2007, de 3 "
+    ],
+    [
+      "BOE-A-2016-11954",
+      "title1",
+      "articulo-segundo-modificacion-del-real-decreto-1515-2007-de-",
+      "Artículo segundo. Modificación del Real Decreto 1515/20"
+    ],
+    [
+      "BOE-A-2016-10461",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2016-1460",
+      "title2",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "miento": [
@@ -34755,6 +34905,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title5",
       "art-28",
       "Artículo 28. Obligación de resolver los incidentes, de "
+    ],
+    [
+      "BOE-A-2016-11738",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "minimamente": [
@@ -35503,6 +35659,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title8",
       "art-106",
       "Artículo 106. Bases y tipos de cotización a la Segurida"
+    ],
+    [
+      "BOE-A-2016-7156",
+      "title2",
+      "art-3",
+      "Artículo 3. Tramitación de los expedientes de demasías."
     ]
   ],
   "minoritarios": [
@@ -37371,6 +37533,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title27",
       "art-11-5",
       "Artículo 11. Diseño."
+    ],
+    [
+      "BOE-A-2016-888",
+      "title1",
+      "art-5",
+      "Artículo 5. Precintado de la patata de siembra."
     ]
   ],
   "mililitro": [
@@ -37973,6 +38141,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title2",
       "art-13",
       "Artículo 13. Módulo económico de distribución de fondos"
+    ],
+    [
+      "BOE-A-2016-6569",
+      "title2",
+      "art-3",
+      "Artículo 3. De las organizaciones de productores pesque"
     ]
   ],
   "miercoles": [
@@ -38227,6 +38401,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2015-14082",
+      "title2",
+      "art-3",
+      "Artículo 3. Requisitos generales."
     ]
   ],
   "minimice": [
@@ -38531,6 +38711,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title28",
       "art-13-4",
       "Artículo 13. Instalaciones de seguridad."
+    ],
+    [
+      "BOE-A-2016-7156",
+      "title3",
+      "art-4",
+      "Artículo 4. Definición de demasías."
     ]
   ],
   "minimicen": [
@@ -38671,6 +38857,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title2",
       "art-8",
       "Artículo 8. Condiciones sobre ubicación y separación sa"
+    ],
+    [
+      "BOE-A-2015-14263",
+      "title3",
+      "art-22",
+      "Artículo 22. La asistencia psicológica."
     ]
   ],
   "minimizados": [
@@ -38723,6 +38915,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title5",
       "art-25",
       "Artículo 25. Información jurisdiccional del grupo multi"
+    ],
+    [
+      "BOE-A-2015-13207",
+      "title2",
+      "art-12",
+      "Artículo 12. Coproducciones financieras."
     ]
   ],
   "mida": [
@@ -38903,6 +39101,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title2",
       "art-15",
       "Artículo 15. Reducción de la frecuencia de muestreos mi"
+    ],
+    [
+      "BOE-A-2016-5530",
+      "title2",
+      "art-4",
+      "Artículo 4. Trazabilidad y certificación de los materia"
     ]
   ],
   "mitiguen": [
@@ -39023,6 +39227,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title6",
       "art-56",
       "Artículo 56. Modificación de la Ley 66/1997, de 30 de d"
+    ],
+    [
+      "BOE-A-2015-13207",
+      "title2",
+      "art-12",
+      "Artículo 12. Coproducciones financieras."
     ]
   ],
   "minimizaran": [
@@ -39301,6 +39511,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title4",
       "art-17",
       "Artículo 17. Elección de cargos de la Junta de Gobierno"
+    ],
+    [
+      "BOE-A-2017-1370",
+      "title1",
+      "art-3",
+      "Artículo 3. Beneficiarios."
     ]
   ],
   "milimetro": [
@@ -39675,6 +39891,36 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-21-2013-de-9-de-diciem",
       "Artículo único. Modificación de la Ley 21/2013, de 9 de"
+    ],
+    [
+      "BOE-A-2017-2313",
+      "title2",
+      "art-9",
+      "Artículo 9. Clasificación."
+    ],
+    [
+      "BOE-A-2017-2313",
+      "title4",
+      "art-76",
+      "Artículo 76. Polvorines de productos terminados y de co"
+    ],
+    [
+      "BOE-A-2017-2313",
+      "title8",
+      "art-119",
+      "Artículo 119. Autorización para la utilización de explo"
+    ],
+    [
+      "BOE-A-2017-2313",
+      "title8",
+      "art-124",
+      "Artículo 124. Personal que interviene en el manejo y co"
+    ],
+    [
+      "BOE-A-2017-2313",
+      "title8",
+      "art-125",
+      "Artículo 125. Voladuras y utilización de explosivos."
     ]
   ],
   "mino": [
@@ -40055,6 +40301,18 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title2",
       "art-4",
       "Artículo 4. Medidas para reducir el consumo de bolsas d"
+    ],
+    [
+      "BOE-A-2016-11951",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones y denominaciones."
+    ],
+    [
+      "BOE-A-2016-11951",
+      "title1",
+      "art-4",
+      "Artículo 4. Características de los productos terminados"
     ]
   ],
   "minoradas": [
@@ -40189,6 +40447,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title8",
       "art-107",
       "Artículo 107. Cotización a derechos pasivos y a las Mut"
+    ],
+    [
+      "BOE-A-2016-11475",
+      "title1",
+      "art-3",
+      "Artículo 3. Modificaciones de la Ley 27/2014, de 27 de "
     ]
   ],
   "midad": [
@@ -41243,6 +41507,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title4",
       "art-30",
       "Artículo 30. Requisitos para los establecimientos de co"
+    ],
+    [
+      "BOE-A-2016-5530",
+      "title2",
+      "art-4",
+      "Artículo 4. Trazabilidad y certificación de los materia"
     ]
   ],
   "migas": [
@@ -42799,6 +43069,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title4",
       "art-23",
       "Artículo 23. El Comité Científico. Composición."
+    ],
+    [
+      "BOE-A-2016-5530",
+      "title2",
+      "art-3",
+      "Artículo 3. Trazabilidad, exactitud e incertidumbre de "
     ]
   ],
   "microbiologicamente": [
@@ -43281,6 +43557,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "art-9",
       "Artículo 9. Procedimiento de concesión."
+    ],
+    [
+      "BOE-A-2016-6166",
+      "title1",
+      "art-7",
+      "Artículo 7. Iniciación del procedimiento."
     ]
   ],
   "minimiza": [
@@ -43617,6 +43899,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title4",
       "art-11",
       "Artículo 11. Defensa en profundidad."
+    ],
+    [
+      "BOE-A-2016-5530",
+      "title7",
+      "art-10-3",
+      "Artículo 10. Aptitud."
     ]
   ],
   "miniatura": [
@@ -43685,6 +43973,52 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title4",
       "art-18",
       "Artículo 18. Inspectores."
+    ]
+  ],
+  "micronizada": [
+    [
+      "BOE-A-2016-11951",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones y denominaciones."
+    ]
+  ],
+  "micropropagacion": [
+    [
+      "BOE-A-2016-888",
+      "title1",
+      "art-4",
+      "Artículo 4. Producción de patata de siembra."
+    ]
+  ],
+  "michiganensis": [
+    [
+      "BOE-A-2016-888",
+      "title1",
+      "art-4",
+      "Artículo 4. Producción de patata de siembra."
+    ]
+  ],
+  "microplantas": [
+    [
+      "BOE-A-2016-888",
+      "title1",
+      "art-4",
+      "Artículo 4. Producción de patata de siembra."
+    ],
+    [
+      "BOE-A-2016-888",
+      "title1",
+      "art-7",
+      "Artículo 7. Productores de patata de siembra."
+    ]
+  ],
+  "minoritario": [
+    [
+      "BOE-A-2015-13207",
+      "title2",
+      "art-11",
+      "Artículo 11. Aportaciones."
     ]
   ]
 };

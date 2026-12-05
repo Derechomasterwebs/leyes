@@ -559,6 +559,30 @@ window.BOE_SEARCH_SHARDS["ht"] = {
       "title1",
       "art-6",
       "Artículo 6. Ayuda de la Unión para medidas educativas d"
+    ],
+    [
+      "BOE-A-2017-913",
+      "title1",
+      "art-10",
+      "Artículo 10. Pago de anticipo.069."
+    ],
+    [
+      "BOE-A-2017-913",
+      "title1",
+      "art-11",
+      "Artículo 11. Solicitudes de pagos intermedios."
+    ],
+    [
+      "BOE-A-2017-913",
+      "title1",
+      "art-12",
+      "Artículo 12. Solicitud de pago del saldo."
+    ],
+    [
+      "BOE-A-2016-10461",
+      "title1",
+      "art-15",
+      "Artículo 15. Instrucción y resolución."
     ]
   ],
   "http": [
@@ -687,6 +711,36 @@ window.BOE_SEARCH_SHARDS["ht"] = {
       "title4",
       "art-13",
       "Artículo 13. Red de Colecciones del Programa Nacional."
+    ],
+    [
+      "BOE-A-2017-913",
+      "title1",
+      "art-3",
+      "Artículo 3. Presentación de las solicitudes y selección"
+    ],
+    [
+      "BOE-A-2017-913",
+      "title1",
+      "art-5",
+      "Artículo 5. Selección de los organismos de ejecución y "
+    ],
+    [
+      "BOE-A-2017-913",
+      "title1",
+      "art-6",
+      "Artículo 6. Solicitudes."
+    ],
+    [
+      "BOE-A-2017-913",
+      "title1",
+      "art-8",
+      "Artículo 8. Celebración de contratos."
+    ],
+    [
+      "BOE-A-2016-6166",
+      "title1",
+      "art-7",
+      "Artículo 7. Iniciación del procedimiento."
     ]
   ],
   "htm": [
@@ -709,6 +763,12 @@ window.BOE_SEARCH_SHARDS["ht"] = {
       "title8",
       "art-56",
       "Artículo 56. Ayudas directas a las entidades gestoras d"
+    ],
+    [
+      "BOE-A-2017-913",
+      "title1",
+      "art-3",
+      "Artículo 3. Presentación de las solicitudes y selección"
     ]
   ],
   "hta": [

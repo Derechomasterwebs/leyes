@@ -2509,6 +2509,24 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title8",
       "art-106",
       "Artículo 106. Bases y tipos de cotización a la Segurida"
+    ],
+    [
+      "BOE-A-2016-11475",
+      "title2",
+      "art-9",
+      "Artículo 9. Actualización del tope máximo y de las base"
+    ],
+    [
+      "BOE-A-2016-11475",
+      "title2",
+      "art-10",
+      "Artículo 10. Incrementos futuros del tope máximo y de l"
+    ],
+    [
+      "BOE-A-2016-5530",
+      "title18",
+      "art-2-14",
+      "Artículo 2. Definiciones."
     ]
   ],
   "toxicas": [
@@ -2937,6 +2955,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title7",
       "art-34",
       "Artículo 34. Edificios."
+    ],
+    [
+      "BOE-A-2016-3",
+      "title1",
+      "art-2",
+      "Artículo 2. Naturaleza y adscripción."
     ]
   ],
   "totalmente": [
@@ -5097,6 +5121,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title2",
       "art-36",
       "Artículo 36. Excedencia basada en la consideración de v"
+    ],
+    [
+      "BOE-A-2017-2313",
+      "title3",
+      "art-47",
+      "Artículo 47. Seguridad de las instalaciones."
     ]
   ],
   "torax": [
@@ -5733,6 +5763,18 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title3",
       "art-9",
       "Artículo 9. Objetivos generales."
+    ],
+    [
+      "BOE-A-2016-11951",
+      "title1",
+      "art-4",
+      "Artículo 4. Características de los productos terminados"
+    ],
+    [
+      "BOE-A-2016-11952",
+      "title1",
+      "art-9",
+      "Artículo 9. Métodos analíticos."
     ]
   ],
   "totalizara": [
@@ -6945,6 +6987,30 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title2",
       "art-4-8",
       "Artículo 4. Área de las instalaciones."
+    ],
+    [
+      "BOE-A-2016-5530",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2016-5530",
+      "title4",
+      "art-41",
+      "Artículo 41. Guías y Directrices del Consejo Superior d"
+    ],
+    [
+      "BOE-A-2016-5530",
+      "title6",
+      "art-4-2",
+      "Artículo 4. Módulo A2: Control interno de la producción"
+    ],
+    [
+      "BOE-A-2016-5530",
+      "title6",
+      "art-8-2",
+      "Artículo 8. Módulo C2: Conformidad con el tipo basada e"
     ]
   ],
   "tomo": [
@@ -9697,6 +9763,24 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title3",
       "art-42",
       "Artículo 42. Formalizaciones de cese y toma de posesión"
+    ],
+    [
+      "BOE-A-2017-1674",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-3-2013-de-20-",
+      "Artículo único. Modificación de la Ley Orgánica 3/2013,"
+    ],
+    [
+      "BOE-A-2017-1150",
+      "title4",
+      "art-12",
+      "Artículo 12. Contenido de la memoria económica."
+    ],
+    [
+      "BOE-A-2016-6569",
+      "title3",
+      "art-13-bis",
+      "Artículo 13 bis. Extensión de normas de organizaciones "
     ]
   ],
   "tomaran": [
@@ -11447,6 +11531,24 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title1",
       "art-3",
       "Artículo 3. Comunicación de la puesta en servicio de la"
+    ],
+    [
+      "BOE-A-2017-1674",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-3-2013-de-20-",
+      "Artículo único. Modificación de la Ley Orgánica 3/2013,"
+    ],
+    [
+      "BOE-A-2016-12273",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2016-8429",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "toxinas": [
@@ -12763,6 +12865,30 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title1",
       "art-13",
       "Artículo 13. Disposiciones financieras."
+    ],
+    [
+      "BOE-A-2017-2313",
+      "title3",
+      "art-46",
+      "Artículo 46. Funcionamiento, personal, señalización y l"
+    ],
+    [
+      "BOE-A-2017-2313",
+      "title3",
+      "art-47",
+      "Artículo 47. Seguridad de las instalaciones."
+    ],
+    [
+      "BOE-A-2016-5530",
+      "title3",
+      "art-25",
+      "Artículo 25. Obligaciones de los fabricantes."
+    ],
+    [
+      "BOE-A-2015-14263",
+      "title3",
+      "art-31",
+      "Artículo 31. Informe de la evaluación individualizada."
     ]
   ],
   "toman": [
@@ -12855,6 +12981,18 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title1",
       "art-3",
       "Artículo 3. Obligación de uso de la información más rec"
+    ],
+    [
+      "BOE-A-2017-2313",
+      "title3",
+      "art-48",
+      "Artículo 48. Tormentas."
+    ],
+    [
+      "BOE-A-2016-11132",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "tomadora": [
@@ -14337,6 +14475,24 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title1",
       "articulo-primero-modificacion-del-texto-refundido-de-la-ley-",
       "Artículo primero. Modificación del texto refundido de l"
+    ],
+    [
+      "BOE-A-2016-10461",
+      "title1",
+      "art-3",
+      "Artículo 3. Componentes de la subvención de la Administ"
+    ],
+    [
+      "BOE-A-2016-10461",
+      "title1",
+      "art-4",
+      "Artículo 4. Requisitos específicos de la subvención adi"
+    ],
+    [
+      "BOE-A-2016-10461",
+      "title1",
+      "art-17",
+      "Artículo 17. Control de subvenciones."
     ]
   ],
   "tome": [
@@ -14885,6 +15041,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title1",
       "art-8",
       "Artículo 8. Accidentes."
+    ],
+    [
+      "BOE-A-2016-5530",
+      "title5",
+      "art-55",
+      "Artículo 55. Cuestionamiento de la competencia de organ"
     ]
   ],
   "tomen": [
@@ -15361,6 +15523,18 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title3",
       "art-42",
       "Artículo 42. Formalizaciones de cese y toma de posesión"
+    ],
+    [
+      "BOE-A-2017-2313",
+      "title9",
+      "art-140",
+      "Artículo 140. Medidas de seguridad."
+    ],
+    [
+      "BOE-A-2017-1674",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-3-2013-de-20-",
+      "Artículo único. Modificación de la Ley Orgánica 3/2013,"
     ]
   ],
   "toxicomanos": [
@@ -16213,6 +16387,30 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2016-10461",
+      "title1",
+      "art-12",
+      "Artículo 12. Cálculo de la subvención total aplicable."
+    ],
+    [
+      "BOE-A-2016-6569",
+      "title2",
+      "art-2",
+      "Artículo 2. Disposiciones generales."
+    ],
+    [
+      "BOE-A-2016-6569",
+      "title2",
+      "art-9",
+      "Artículo 9. Reconocimiento y reestructuración de las OP"
+    ],
+    [
+      "BOE-A-2016-6569",
+      "title3",
+      "art-11",
+      "Artículo 11. Extensión de normas de las organizaciones "
     ]
   ],
   "torturas": [
@@ -16651,6 +16849,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title11",
       "art-163",
       "Artículo 163"
+    ],
+    [
+      "BOE-A-2017-1677",
+      "title11",
+      "art-67",
+      "Artículo 67. El Juez Togado Militar de Vigilancia Penit"
     ]
   ],
   "toxicologica": [
@@ -16861,6 +17065,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title1",
       "art-5",
       "Artículo 5. Responsabilidades."
+    ],
+    [
+      "BOE-A-2016-8429",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "toxico": [
@@ -17021,6 +17231,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title38",
       "art-10-10",
       "Artículo 10. Construcción y soluciones constructivas."
+    ],
+    [
+      "BOE-A-2017-2313",
+      "title3",
+      "art-48",
+      "Artículo 48. Tormentas."
     ]
   ],
   "tonelada": [
@@ -17411,6 +17627,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title5",
       "art-135",
       "Artículo 135. Indemnización por traumatismos menores de"
+    ],
+    [
+      "BOE-A-2017-2313",
+      "title4",
+      "art-63",
+      "Artículo 63. Solicitudes."
     ]
   ],
   "topograficas": [
@@ -18753,6 +18975,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title44",
       "art-25-7",
       "Artículo 25. Productos tóxicos."
+    ],
+    [
+      "BOE-A-2016-5530",
+      "title8",
+      "art-9-4",
+      "Artículo 9. Modelos y tipologías de los precintos."
     ]
   ],
   "toxica": [
@@ -19389,6 +19617,18 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title6",
       "art-72",
       "Artículo 72. Canon por utilización de las instalaciones"
+    ],
+    [
+      "BOE-A-2016-5530",
+      "title3",
+      "art-33",
+      "Artículo 33. Obligación de cooperación."
+    ],
+    [
+      "BOE-A-2015-14263",
+      "title3",
+      "art-31",
+      "Artículo 31. Informe de la evaluación individualizada."
     ]
   ],
   "tolerancias": [
@@ -19487,6 +19727,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title1",
       "art-17",
       "Artículo 17. Programa de mantenimiento."
+    ],
+    [
+      "BOE-A-2016-888",
+      "title1",
+      "art-4",
+      "Artículo 4. Producción de patata de siembra."
     ]
   ],
   "totalizador": [
@@ -19507,6 +19753,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title2",
       "art-81",
       "Artículo 81. Instalación de fábricas."
+    ],
+    [
+      "BOE-A-2016-5530",
+      "title11",
+      "art-2-7",
+      "Artículo 2. Definiciones."
     ]
   ],
   "toxicologicos": [
@@ -19979,6 +20231,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-17-2001-de-7-de-dici",
       "Artículo primero. Modificación de la Ley 17/2001, de 7 "
+    ],
+    [
+      "BOE-A-2016-11951",
+      "title1",
+      "art-4",
+      "Artículo 4. Características de los productos terminados"
     ]
   ],
   "tornilleria": [
@@ -20715,6 +20973,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title6",
       "art-71",
       "Artículo 71. Canon por utilización de las líneas ferrov"
+    ],
+    [
+      "BOE-A-2016-11475",
+      "title2",
+      "art-10",
+      "Artículo 10. Incrementos futuros del tope máximo y de l"
     ]
   ],
   "tortugas": [
@@ -22113,6 +22377,96 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title11",
       "art-166",
       "Artículo 166"
+    ],
+    [
+      "BOE-A-2017-1677",
+      "title2",
+      "art-17",
+      "Artículo 17. Salidas de internos cumplimentando órdenes"
+    ],
+    [
+      "BOE-A-2017-1677",
+      "title3",
+      "art-22",
+      "Artículo 22. Estructura de los establecimientos peniten"
+    ],
+    [
+      "BOE-A-2017-1677",
+      "title3",
+      "art-25",
+      "Artículo 25. Traslado de personal interno por razones e"
+    ],
+    [
+      "BOE-A-2017-1677",
+      "title3",
+      "art-31",
+      "Artículo 31. Del régimen penitenciario según el grado d"
+    ],
+    [
+      "BOE-A-2017-1677",
+      "title4",
+      "art-41",
+      "Artículo 41. Salidas programadas."
+    ],
+    [
+      "BOE-A-2017-1677",
+      "title5",
+      "art-43",
+      "Artículo 43. Permisos ordinarios y extraordinarios."
+    ],
+    [
+      "BOE-A-2017-1677",
+      "title6",
+      "art-45",
+      "Artículo 45. Las comunicaciones orales, escritas o tele"
+    ],
+    [
+      "BOE-A-2017-1677",
+      "title6",
+      "art-46",
+      "Artículo 46. Régimen disciplinario."
+    ],
+    [
+      "BOE-A-2017-1677",
+      "title7",
+      "art-51",
+      "Artículo 51. Adelantamiento de la libertad condicional."
+    ],
+    [
+      "BOE-A-2017-1677",
+      "title8",
+      "art-55",
+      "Artículo 55. Vigilancia de conducta del liberado condic"
+    ],
+    [
+      "BOE-A-2017-1677",
+      "title9",
+      "art-58",
+      "Artículo 58. Anotación en el expediente personal."
+    ],
+    [
+      "BOE-A-2017-1677",
+      "title10",
+      "art-62",
+      "Artículo 62. Plan de ejecución de los trabajos en benef"
+    ],
+    [
+      "BOE-A-2017-1677",
+      "title10",
+      "art-63",
+      "Artículo 63. Instrucciones para el cumplimiento de los "
+    ],
+    [
+      "BOE-A-2017-1677",
+      "title10",
+      "art-64",
+      "Artículo 64. Fin del Plan de ejecución."
+    ],
+    [
+      "BOE-A-2017-1677",
+      "title11",
+      "art-67",
+      "Artículo 67. El Juez Togado Militar de Vigilancia Penit"
     ]
   ],
   "togada": [
@@ -22507,6 +22861,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2017-2313",
+      "title3",
+      "art-48",
+      "Artículo 48. Tormentas."
     ]
   ],
   "tobarra": [
@@ -22655,6 +23015,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title1",
       "art-3",
       "Artículo 3. Denominaciones y definiciones de los produc"
+    ],
+    [
+      "BOE-A-2016-5530",
+      "title11",
+      "art-2-7",
+      "Artículo 2. Definiciones."
     ]
   ],
   "topografias": [
@@ -23101,6 +23467,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title1",
       "articulo-decimotercero-tasa-por-la-prestacion-de-servicios-d",
       "Artículo decimotercero. Tasa por la prestación de Servi"
+    ],
+    [
+      "BOE-A-2016-5530",
+      "title11",
+      "art-2-7",
+      "Artículo 2. Definiciones."
     ]
   ],
   "tomaren": [
@@ -23457,6 +23829,36 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title26",
       "art-8-5",
       "Artículo 8. Cimentaciones."
+    ]
+  ],
+  "tolerarse": [
+    [
+      "BOE-A-2017-2313",
+      "title3",
+      "art-24",
+      "Artículo 24. Alteraciones en el entorno."
+    ],
+    [
+      "BOE-A-2017-2313",
+      "title4",
+      "art-72",
+      "Artículo 72. Alteraciones en el entorno."
+    ]
+  ],
+  "tostados": [
+    [
+      "BOE-A-2016-11952",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones relativas a las materias prima"
+    ]
+  ],
+  "tovp": [
+    [
+      "BOE-A-2016-11094",
+      "title1",
+      "articulo-unico-modificacion-del-real-decreto-216-2014-de-28-",
+      "Artículo único. Modificación del Real Decreto 216/2014,"
     ]
   ]
 };

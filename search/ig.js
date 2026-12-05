@@ -4703,6 +4703,30 @@ window.BOE_SEARCH_SHARDS["ig"] = {
       "title16",
       "art-6-6",
       "Artículo 6. Exigencias para cada categoría."
+    ],
+    [
+      "BOE-A-2017-2313",
+      "title2",
+      "art-8",
+      "Artículo 8. Divisiones de riesgo."
+    ],
+    [
+      "BOE-A-2017-2313",
+      "title3",
+      "art-47",
+      "Artículo 47. Seguridad de las instalaciones."
+    ],
+    [
+      "BOE-A-2016-7303",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2016-5530",
+      "title20",
+      "art-2-16",
+      "Artículo 2. Definiciones."
     ]
   ],
   "igualacion": [
@@ -5097,6 +5121,12 @@ window.BOE_SEARCH_SHARDS["ig"] = {
       "title1",
       "articulo-cuarto-modificacion-de-la-ley-1-2000-de-7-de-enero-",
       "Artículo cuarto. Modificación de la Ley 1/2000, de 7 de"
+    ],
+    [
+      "BOE-A-2017-1674",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-3-2013-de-20-",
+      "Artículo único. Modificación de la Ley Orgánica 3/2013,"
     ]
   ],
   "ignorarse": [
@@ -5919,6 +5949,12 @@ window.BOE_SEARCH_SHARDS["ig"] = {
       "title1",
       "art-9",
       "Artículo 9. Procedimiento de concesión."
+    ],
+    [
+      "BOE-A-2016-6166",
+      "title1",
+      "art-7",
+      "Artículo 7. Iniciación del procedimiento."
     ]
   ],
   "ignora": [
@@ -6279,6 +6315,14 @@ window.BOE_SEARCH_SHARDS["ig"] = {
       "title12",
       "art-8-3",
       "Artículo 8. Construcción de recipientes, equipos y tube"
+    ]
+  ],
+  "igte": [
+    [
+      "BOE-A-2016-11475",
+      "title1",
+      "art-8",
+      "Artículo 8. Compensación por supresión del IGTE de Cana"
     ]
   ]
 };

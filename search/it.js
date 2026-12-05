@@ -3469,6 +3469,12 @@ window.BOE_SEARCH_SHARDS["it"] = {
       "title4",
       "art-18",
       "Artículo 18. Inspectores."
+    ],
+    [
+      "BOE-A-2017-1935",
+      "title1",
+      "art-4",
+      "Artículo 4. Entidades que pueden ser autorizadas como c"
     ]
   ],
   "items": [

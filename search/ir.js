@@ -2827,6 +2827,18 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title3",
       "art-47",
       "Artículo 47. Calificación de las infracciones."
+    ],
+    [
+      "BOE-A-2017-2313",
+      "title2",
+      "art-6",
+      "Artículo 6. Entidades colaboradoras de la Administració"
+    ],
+    [
+      "BOE-A-2016-5530",
+      "title19",
+      "art-2-15",
+      "Artículo 2. Definiciones."
     ]
   ],
   "irrecurrible": [
@@ -4691,6 +4703,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title2",
       "art-26",
       "Artículo 26. Supervisión."
+    ],
+    [
+      "BOE-A-2017-913",
+      "title1",
+      "art-14",
+      "Artículo 14. Controles administrativos y sobre el terre"
     ]
   ],
   "irrevocable": [
@@ -5083,6 +5101,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title3",
       "art-38",
       "Artículo 38. Recursos contra los actos y acuerdos."
+    ],
+    [
+      "BOE-A-2017-1674",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-3-2013-de-20-",
+      "Artículo único. Modificación de la Ley Orgánica 3/2013,"
     ]
   ],
   "irrelevante": [
@@ -7103,6 +7127,14 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ]
+  ],
+  "irm": [
+    [
+      "BOE-A-2016-7303",
+      "title1",
+      "art-11",
+      "Artículo 11. Excepciones."
     ]
   ]
 };

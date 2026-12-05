@@ -739,6 +739,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title2",
       "art-10",
       "Artículo 10. Contenido de los planes de ordenación del "
+    ],
+    [
+      "BOE-A-2016-8429",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "turismo": [
@@ -2959,6 +2965,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title1",
       "articulo-segundo-modificacion-del-codigo-civil",
       "Artículo segundo. Modificación del Código Civil."
+    ],
+    [
+      "BOE-A-2016-5530",
+      "title4",
+      "art-42",
+      "Artículo 42. El Centro Español de Metrología y los Labo"
     ]
   ],
   "tuviere": [
@@ -10567,6 +10579,18 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title6",
       "art-19",
       "Artículo 19. Infracciones graves."
+    ],
+    [
+      "BOE-A-2017-1674",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-3-2013-de-20-",
+      "Artículo único. Modificación de la Ley Orgánica 3/2013,"
+    ],
+    [
+      "BOE-A-2016-10461",
+      "title1",
+      "art-6",
+      "Artículo 6. Requisitos específicos de la subvención adi"
     ]
   ],
   "turno": [
@@ -12197,6 +12221,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title1",
       "art-7",
       "Artículo 7. Legitimación."
+    ],
+    [
+      "BOE-A-2016-2578",
+      "title3",
+      "art-14",
+      "Artículo 14. Falta de conformidad y riesgos de los prod"
     ]
   ],
   "tuvo": [
@@ -13431,6 +13461,30 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title2",
       "art-22",
       "Artículo 22. Efectos del pase a la situación de servici"
+    ],
+    [
+      "BOE-A-2017-2313",
+      "title3",
+      "art-33",
+      "Artículo 33. Frecuencia de las inspecciones."
+    ],
+    [
+      "BOE-A-2017-2313",
+      "title4",
+      "art-82",
+      "Artículo 82. Frecuencia de las inspecciones."
+    ],
+    [
+      "BOE-A-2017-1674",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-3-2013-de-20-",
+      "Artículo único. Modificación de la Ley Orgánica 3/2013,"
+    ],
+    [
+      "BOE-A-2016-10461",
+      "title1",
+      "art-6",
+      "Artículo 6. Requisitos específicos de la subvención adi"
     ]
   ],
   "tutelado": [
@@ -14607,6 +14661,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title2",
       "art-1",
       "Artículo 1. Objeto y ámbito de aplicación material."
+    ],
+    [
+      "BOE-A-2017-2313",
+      "title4",
+      "art-96",
+      "Artículo 96. Polvorines transportables."
     ]
   ],
   "turisticas": [
@@ -15021,6 +15081,30 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title4",
       "art-72",
       "Artículo 72.Tipo impositivo aplicable temporalmente del"
+    ],
+    [
+      "BOE-A-2016-888",
+      "title1",
+      "art-1",
+      "Artículo 1. Especies sujetas al Reglamento técnico."
+    ],
+    [
+      "BOE-A-2016-888",
+      "title1",
+      "art-4",
+      "Artículo 4. Producción de patata de siembra."
+    ],
+    [
+      "BOE-A-2016-888",
+      "title1",
+      "art-5",
+      "Artículo 5. Precintado de la patata de siembra."
+    ],
+    [
+      "BOE-A-2016-888",
+      "title1",
+      "art-6",
+      "Artículo 6. Ensayos de pre y postcontrol."
     ]
   ],
   "tunel": [
@@ -15179,6 +15263,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2017-2313",
+      "title4",
+      "art-59",
+      "Artículo 59. Polvorines subterráneos."
     ]
   ],
   "turquesa": [
@@ -16815,6 +16905,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title1",
       "articulo-decimoquinto-modificacion-de-la-ley-1-2000-de-7-de-",
       "Artículo decimoquinto. Modificación de la Ley 1/2000, d"
+    ],
+    [
+      "BOE-A-2016-6474",
+      "title2",
+      "art-11",
+      "Artículo 11. Criterios de evaluación."
     ]
   ],
   "tuvieron": [
@@ -17937,6 +18033,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title10",
       "art-48",
       "Artículo 48. Vaporizadores."
+    ],
+    [
+      "BOE-A-2017-2313",
+      "title3",
+      "art-47",
+      "Artículo 47. Seguridad de las instalaciones."
     ]
   ],
   "tur": [
@@ -17987,6 +18089,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title1",
       "art-3",
       "Artículo 3. Modificación del Real Decreto 897/2017, de "
+    ],
+    [
+      "BOE-A-2016-11094",
+      "title1",
+      "articulo-unico-modificacion-del-real-decreto-216-2014-de-28-",
+      "Artículo único. Modificación del Real Decreto 216/2014,"
     ]
   ],
   "tue": [
@@ -19369,6 +19477,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title7",
       "art-18",
       "Art. 18. Etiquetado y rotulación."
+    ],
+    [
+      "BOE-A-2016-888",
+      "title1",
+      "art-4",
+      "Artículo 4. Producción de patata de siembra."
     ]
   ],
   "turgencia": [
@@ -19479,6 +19593,14 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title14",
       "art-24-2",
       "Artículo 24. Reparaciones."
+    ]
+  ],
+  "tuitiva": [
+    [
+      "BOE-A-2015-14263",
+      "title3",
+      "art-27",
+      "Artículo 27. Fase de información."
     ]
   ]
 };

@@ -157,6 +157,12 @@ window.BOE_SEARCH_SHARDS["gl"] = {
       "title1",
       "articulo-segundo-modificacion-del-real-decreto-ley-16-2011-d",
       "Artículo segundo. Modificación del Real Decreto-ley 16/"
+    ],
+    [
+      "BOE-A-2015-13207",
+      "title2",
+      "art-12",
+      "Artículo 12. Coproducciones financieras."
     ]
   ],
   "globales": [
@@ -2403,6 +2409,18 @@ window.BOE_SEARCH_SHARDS["gl"] = {
       "title1",
       "art-6",
       "Artículo 6. Cuantía de las ayudas."
+    ],
+    [
+      "BOE-A-2016-11738",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2016-2578",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "globos": [
@@ -2625,6 +2643,12 @@ window.BOE_SEARCH_SHARDS["gl"] = {
       "title1",
       "art-11",
       "Artículo 11. Materias primas y otros ingredientes."
+    ],
+    [
+      "BOE-A-2016-11951",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones y denominaciones."
     ]
   ],
   "glifosato": [
@@ -2895,6 +2919,14 @@ window.BOE_SEARCH_SHARDS["gl"] = {
       "title2",
       "art-2",
       "Artículo 2. Funciones de la Oficina de Interpretación d"
+    ]
+  ],
+  "globodera": [
+    [
+      "BOE-A-2016-888",
+      "title1",
+      "art-4",
+      "Artículo 4. Producción de patata de siembra."
     ]
   ]
 };

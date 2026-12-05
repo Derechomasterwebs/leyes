@@ -6925,6 +6925,24 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title10",
       "art-72",
       "Artículo 72. Faltas muy graves."
+    ],
+    [
+      "BOE-A-2017-2063",
+      "title8",
+      "art-47",
+      "Artículo 47. Infracciones."
+    ],
+    [
+      "BOE-A-2015-13436",
+      "title2",
+      "art-14",
+      "Artículo 14. Especialidades del procedimiento para el r"
+    ],
+    [
+      "BOE-A-2015-13436",
+      "title2",
+      "art-15",
+      "Artículo 15. Especialidades del procedimiento para el r"
     ]
   ],
   "ateniendose": [
@@ -8107,6 +8125,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title2",
       "articulo-tercero-modificacion-de-la-ley-15-2007-de-3-de-juli",
       "Artículo tercero. Modificación de la Ley 15/2007, de 3 "
+    ],
+    [
+      "BOE-A-2017-1674",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-3-2013-de-20-",
+      "Artículo único. Modificación de la Ley Orgánica 3/2013,"
     ]
   ],
   "atender": [
@@ -10543,6 +10567,18 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title4",
       "art-10",
       "Artículo 10. Composición de la Comisión del Programa Na"
+    ],
+    [
+      "BOE-A-2017-1677",
+      "title2",
+      "art-13",
+      "Artículo 13. Equipo de Observación y Tratamiento."
+    ],
+    [
+      "BOE-A-2016-12267",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley 24/2013, de 26 de di"
     ]
   ],
   "atienden": [
@@ -10788,6 +10824,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
     ],
     [
       "BOE-A-2017-8618",
+      "title3",
+      "art-7",
+      "Artículo 7. Estudios comprendidos."
+    ],
+    [
+      "BOE-A-2016-6846",
       "title3",
       "art-7",
       "Artículo 7. Estudios comprendidos."
@@ -13465,6 +13507,24 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title4",
       "art-50",
       "Artículo 50. Recursos económicos."
+    ],
+    [
+      "BOE-A-2017-1674",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-3-2013-de-20-",
+      "Artículo único. Modificación de la Ley Orgánica 3/2013,"
+    ],
+    [
+      "BOE-A-2016-7156",
+      "title2",
+      "art-2",
+      "Artículo 2. Definición de demasías."
+    ],
+    [
+      "BOE-A-2016-7156",
+      "title3",
+      "art-5",
+      "Artículo 5. Tramitación de los expedientes de demasías."
     ]
   ],
   "atribuyendose": [
@@ -14179,6 +14239,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title4",
       "art-60",
       "Artículo 60. Responsabilidad del proveedor de servicios"
+    ],
+    [
+      "BOE-A-2017-2313",
+      "title5",
+      "art-98",
+      "Artículo 98. Acondicionamiento de los explosivos."
     ]
   ],
   "atribuyen": [
@@ -20959,6 +21025,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title1",
       "art-11",
       "Artículo 11. Modificación de la resolución y reintegro."
+    ],
+    [
+      "BOE-A-2016-5530",
+      "title4",
+      "art-42",
+      "Artículo 42. El Centro Español de Metrología y los Labo"
     ]
   ],
   "atribuibles": [
@@ -21371,6 +21443,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title1",
       "articulo-unico-consideracion-como-genero-prohibido-de-determ",
       "Artículo único. Consideración como género prohibido de "
+    ],
+    [
+      "BOE-A-2017-1674",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-3-2013-de-20-",
+      "Artículo único. Modificación de la Ley Orgánica 3/2013,"
     ]
   ],
   "atribuible": [
@@ -21841,6 +21919,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title7",
       "art-82",
       "Artículo 82. Participación de los municipios en los tri"
+    ],
+    [
+      "BOE-A-2016-11954",
+      "title1",
+      "articulo-tercero-modificacion-del-real-decreto-1159-2010-de-",
+      "Artículo tercero. Modificación del Real Decreto 1159/20"
     ]
   ],
   "atribuyera": [
@@ -22235,6 +22319,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title3",
       "art-55",
       "Artículo 55. Comisiones circunstanciales."
+    ],
+    [
+      "BOE-A-2017-1674",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-3-2013-de-20-",
+      "Artículo único. Modificación de la Ley Orgánica 3/2013,"
     ]
   ],
   "atraido": [
@@ -23391,6 +23481,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title3",
       "art-27",
       "Artículo 27. Infracciones graves."
+    ],
+    [
+      "BOE-A-2017-2313",
+      "title10",
+      "art-177",
+      "Artículo 177. Helicópteros."
     ]
   ],
   "ataudes": [
@@ -23871,6 +23967,54 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title3",
       "art-32",
       "Artículo 32. Requisitos para la determinación o modific"
+    ],
+    [
+      "BOE-A-2017-2309",
+      "title4",
+      "art-15",
+      "Artículo 15. Convalidaciones y exenciones."
+    ],
+    [
+      "BOE-A-2017-2313",
+      "title10",
+      "art-158",
+      "Artículo 158. Normas generales."
+    ],
+    [
+      "BOE-A-2017-2313",
+      "title10",
+      "art-161",
+      "Artículo 161. Vigilancia."
+    ],
+    [
+      "BOE-A-2017-2313",
+      "title10",
+      "art-163",
+      "Artículo 163. Regulación."
+    ],
+    [
+      "BOE-A-2017-2313",
+      "title10",
+      "art-165",
+      "Artículo 165. Vigilancia."
+    ],
+    [
+      "BOE-A-2017-2313",
+      "title10",
+      "art-171",
+      "Artículo 171. Competencias en transporte fluvial y emba"
+    ],
+    [
+      "BOE-A-2017-2313",
+      "title10",
+      "art-172",
+      "Artículo 172. Regulación."
+    ],
+    [
+      "BOE-A-2017-2313",
+      "title10",
+      "art-174",
+      "Artículo 174. Normas generales."
     ]
   ],
   "atribuyese": [
@@ -23923,6 +24067,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title2",
       "art-11",
       "Artículo 11. Aplicación de medidas restrictivas de la n"
+    ],
+    [
+      "BOE-A-2016-2578",
+      "title6",
+      "art-23",
+      "Artículo 23. Actuaciones atinentes a la comercializació"
     ]
   ],
   "atravesar": [
@@ -24021,6 +24171,18 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title40",
       "art-20-7",
       "Artículo 20. Recipientes de almacenamiento."
+    ],
+    [
+      "BOE-A-2017-2313",
+      "title10",
+      "art-156",
+      "Artículo 156. Paradas."
+    ],
+    [
+      "BOE-A-2017-2313",
+      "title10",
+      "art-162",
+      "Artículo 162. Normas generales."
     ]
   ],
   "atenderan": [
@@ -24713,6 +24875,18 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title3",
       "art-27",
       "Artículo 27. Competencia."
+    ],
+    [
+      "BOE-A-2016-8429",
+      "title3",
+      "art-6",
+      "Artículo 6. Coordinación de obras civiles."
+    ],
+    [
+      "BOE-A-2016-6846",
+      "title3",
+      "art-7",
+      "Artículo 7. Estudios comprendidos."
     ]
   ],
   "atribuyendoles": [
@@ -24935,6 +25109,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title9",
       "art-49",
       "Artículo 49. Faltas disciplinarias leves."
+    ],
+    [
+      "BOE-A-2017-1677",
+      "title3",
+      "art-32",
+      "Artículo 32. Internos calificados de peligrosidad extre"
     ]
   ],
   "atendran": [
@@ -25165,6 +25345,48 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title5",
       "art-19",
       "Artículo 19. Instalación."
+    ],
+    [
+      "BOE-A-2017-2309",
+      "title4",
+      "art-15",
+      "Artículo 15. Convalidaciones y exenciones."
+    ],
+    [
+      "BOE-A-2017-2313",
+      "title3",
+      "art-41",
+      "Artículo 41. Obligaciones relativas a los depósitos int"
+    ],
+    [
+      "BOE-A-2017-2313",
+      "title4",
+      "art-76",
+      "Artículo 76. Polvorines de productos terminados y de co"
+    ],
+    [
+      "BOE-A-2017-2313",
+      "title8",
+      "art-124",
+      "Artículo 124. Personal que interviene en el manejo y co"
+    ],
+    [
+      "BOE-A-2017-2313",
+      "title8",
+      "art-125",
+      "Artículo 125. Voladuras y utilización de explosivos."
+    ],
+    [
+      "BOE-A-2016-5530",
+      "title3",
+      "art-20",
+      "Artículo 20. Reparadores."
+    ],
+    [
+      "BOE-A-2016-1460",
+      "title2",
+      "art-3",
+      "Artículo 3. Alcance de la exigencia y criterios mínimos"
     ]
   ],
   "atenuando": [
@@ -26337,6 +26559,24 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title3",
       "art-13",
       "Artículo 13. Verificación independiente."
+    ],
+    [
+      "BOE-A-2017-2313",
+      "title3",
+      "art-53",
+      "Artículo 53. Controles de entrada y salida."
+    ],
+    [
+      "BOE-A-2017-2313",
+      "title4",
+      "art-87",
+      "Artículo 87. Controles de entrada y salida"
+    ],
+    [
+      "BOE-A-2016-5530",
+      "title8",
+      "art-9-4",
+      "Artículo 9. Modelos y tipologías de los precintos."
     ]
   ],
   "atentar": [
@@ -26513,6 +26753,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title4",
       "art-18",
       "Artículo 18. Infracciones de las normas de convivencia."
+    ],
+    [
+      "BOE-A-2017-2063",
+      "title8",
+      "art-47",
+      "Artículo 47. Infracciones."
     ]
   ],
   "atane": [
@@ -26821,6 +27067,18 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2016-12273",
+      "title1",
+      "art-17",
+      "Artículo 17. Autoridades notificantes."
+    ],
+    [
+      "BOE-A-2016-12273",
+      "title1",
+      "art-28",
+      "Artículo 28. Incumplimiento formal."
     ]
   ],
   "atraviesen": [
@@ -27363,6 +27621,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title6",
       "art-72",
       "Artículo 72. Impuesto Especial sobre la Electricidad."
+    ],
+    [
+      "BOE-A-2016-11738",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "atribuirla": [
@@ -27919,6 +28183,30 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title26",
       "art-16-6",
       "Artículo 16. Cubetos de retención."
+    ],
+    [
+      "BOE-A-2016-5530",
+      "title8",
+      "art-2-4",
+      "Artículo 2. Verificación después de reparación o modifi"
+    ],
+    [
+      "BOE-A-2016-5530",
+      "title8",
+      "art-3-4",
+      "Artículo 3. Vida útil."
+    ],
+    [
+      "BOE-A-2016-5530",
+      "title8",
+      "art-5-4",
+      "Artículo 5. Inhabilitación para el servicio."
+    ],
+    [
+      "BOE-A-2016-5530",
+      "title8",
+      "art-9-4",
+      "Artículo 9. Modelos y tipologías de los precintos."
     ]
   ],
   "atenderlo": [
@@ -28293,6 +28581,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title3",
       "art-48",
       "Artículo 48. Las sanciones y su clasificación."
+    ],
+    [
+      "BOE-A-2017-1674",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-3-2013-de-20-",
+      "Artículo único. Modificación de la Ley Orgánica 3/2013,"
     ]
   ],
   "atenderlas": [
@@ -28523,6 +28817,18 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title2",
       "art-7",
       "Artículo 7. Comprobación de la identidad y otras circun"
+    ],
+    [
+      "BOE-A-2016-5530",
+      "title6",
+      "art-13-2",
+      "Artículo 13. Módulo F: Conformidad con el tipo basada e"
+    ],
+    [
+      "BOE-A-2016-5530",
+      "title6",
+      "art-14-2",
+      "Artículo 14. Módulo F1: Conformidad basada en la verifi"
     ]
   ],
   "atendiendose": [
@@ -29527,6 +29833,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title2",
       "art-4-8",
       "Artículo 4. Área de las instalaciones."
+    ],
+    [
+      "BOE-A-2017-2313",
+      "title10",
+      "art-168",
+      "Artículo 168. Normas generales."
     ]
   ],
   "atracada": [
@@ -29713,6 +30025,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title2",
       "art-6",
       "Artículo 6. Fecha y frecuencia de las inspecciones técn"
+    ],
+    [
+      "BOE-A-2015-14263",
+      "title1",
+      "art-6",
+      "Artículo 6. Derecho a la traducción e interpretación."
     ]
   ],
   "atraso": [
@@ -30289,6 +30607,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title2",
       "art-13",
       "Artículo 13. Cálculo de la ayuda."
+    ],
+    [
+      "BOE-A-2016-10461",
+      "title1",
+      "art-8",
+      "Artículo 8. Requisitos específicos de la subvención adi"
     ]
   ],
   "atenderlos": [
@@ -30637,6 +30961,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title4",
       "art-49",
       "Artículo 49."
+    ],
+    [
+      "BOE-A-2017-1677",
+      "title4",
+      "art-42",
+      "Artículo 42. El trabajo penitenciario."
     ]
   ],
   "atenderla": [
@@ -30997,6 +31327,18 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title4",
       "art-40",
       "Artículo 40. Pensiones no revalorizables."
+    ],
+    [
+      "BOE-A-2017-2313",
+      "title9",
+      "art-141",
+      "Artículo 141. Disposiciones generales."
+    ],
+    [
+      "BOE-A-2016-12605",
+      "title1",
+      "articulo-unico-normas-sobre-determinacion-y-revalorizacion-d",
+      "Artículo único. Normas sobre determinación y revaloriza"
     ]
   ],
   "atractivos": [
@@ -32623,6 +32965,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title6",
       "art-267",
       "Artículo 267."
+    ],
+    [
+      "BOE-A-2016-888",
+      "title1",
+      "art-4",
+      "Artículo 4. Producción de patata de siembra."
     ]
   ],
   "atacado": [
@@ -33243,6 +33591,30 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title10",
       "art-47",
       "Artículo 47. Almacenamiento de líquidos de la subclase "
+    ]
+  ],
+  "atreo": [
+    [
+      "BOE-A-2017-2313",
+      "title2",
+      "art-21",
+      "Artículo 21. Excepciones al marcado CE para fabricantes"
+    ]
+  ],
+  "aterrizado": [
+    [
+      "BOE-A-2017-2313",
+      "title10",
+      "art-174",
+      "Artículo 174. Normas generales."
+    ]
+  ],
+  "atadas": [
+    [
+      "BOE-A-2017-2063",
+      "title2",
+      "art-2",
+      "Artículo 2. Naturaleza, régimen jurídico y competencia."
     ]
   ]
 };

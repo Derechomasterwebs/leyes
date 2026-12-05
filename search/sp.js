@@ -278,5 +278,13 @@ window.BOE_SEARCH_SHARDS["sp"] = {
       "art-28",
       "Artículo 28. Importación de productos cosméticos."
     ]
+  ],
+  "spieckermann": [
+    [
+      "BOE-A-2016-888",
+      "title1",
+      "art-4",
+      "Artículo 4. Producción de patata de siembra."
+    ]
   ]
 };

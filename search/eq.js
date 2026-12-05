@@ -4239,6 +4239,18 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title4",
       "art-13",
       "Artículo 13. Red de Colecciones del Programa Nacional."
+    ],
+    [
+      "BOE-A-2016-5717",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2016-5717",
+      "title3",
+      "art-7",
+      "Artículo 7. Compensación equitativa a los titulares de "
     ]
   ],
   "equivalencia": [
@@ -6525,6 +6537,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title3",
       "art-10",
       "Artículo 10. Tramitación y resolución."
+    ],
+    [
+      "BOE-A-2016-11952",
+      "title1",
+      "art-6",
+      "Artículo 6. Características de los productos terminados"
     ]
   ],
   "eqar": [
@@ -12411,6 +12429,18 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title2",
       "art-14-2",
       "Artículo 14. Calderas de recuperación de lejías negras."
+    ],
+    [
+      "BOE-A-2016-11738",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2016-5530",
+      "title11",
+      "art-2-7",
+      "Artículo 2. Definiciones."
     ]
   ],
   "equivalent": [
@@ -13615,6 +13645,18 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title4",
       "art-15",
       "Artículo 15. Correspondencia de los módulos profesional"
+    ],
+    [
+      "BOE-A-2017-2309",
+      "title3",
+      "art-10",
+      "Artículo 10. Módulos profesionales."
+    ],
+    [
+      "BOE-A-2017-2309",
+      "title4",
+      "art-15",
+      "Artículo 15. Convalidaciones y exenciones."
     ]
   ],
   "equilibrar": [
@@ -13755,6 +13797,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title2",
       "art-10",
       "Artículo 10. Requisitos de cobertura."
+    ],
+    [
+      "BOE-A-2016-5530",
+      "title10",
+      "art-5-6",
+      "Artículo 5. Procedimientos de evaluación de la conformi"
     ]
   ],
   "equitativos": [
@@ -13853,6 +13901,18 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title8",
       "art-42",
       "Artículo 42. Informes sobre honorarios."
+    ],
+    [
+      "BOE-A-2016-8429",
+      "title2",
+      "art-4",
+      "Artículo 4. Acceso a infraestructuras físicas susceptib"
+    ],
+    [
+      "BOE-A-2016-8429",
+      "title3",
+      "art-6",
+      "Artículo 6. Coordinación de obras civiles."
     ]
   ],
   "equiparara": [
@@ -14895,6 +14955,18 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title40",
       "art-20-7",
       "Artículo 20. Recipientes de almacenamiento."
+    ],
+    [
+      "BOE-A-2016-12273",
+      "title1",
+      "art-25",
+      "Artículo 25. Procedimiento en el caso de equipos marino"
+    ],
+    [
+      "BOE-A-2016-5530",
+      "title20",
+      "art-1-16",
+      "Artículo 1. Objeto."
     ]
   ],
   "equipar": [
@@ -15283,6 +15355,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title2",
       "articulo-segundo-modificacion-de-la-ley-38-2015-de-29-de-sep",
       "Artículo segundo. Modificación de la Ley 38/2015, de 29"
+    ],
+    [
+      "BOE-A-2016-8429",
+      "title2",
+      "art-4",
+      "Artículo 4. Acceso a infraestructuras físicas susceptib"
     ]
   ],
   "equivaldria": [
@@ -15765,6 +15843,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title7",
       "art-90",
       "Artículo 90. Liquidación definitiva de la participación"
+    ],
+    [
+      "BOE-A-2016-12273",
+      "title1",
+      "art-7",
+      "Artículo 7. Transferencia de buques extracomunitarios a"
     ]
   ],
   "equinoccial": [
@@ -16137,6 +16221,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title52",
       "art-849",
       "Artículo 849."
+    ],
+    [
+      "BOE-A-2017-2309",
+      "title3",
+      "art-9",
+      "Artículo 9. Objetivos generales."
     ]
   ],
   "equivocaciones": [
@@ -16209,6 +16299,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title4",
       "art-24",
       "Artículo 24. Información a los consumidores, usuarios, "
+    ],
+    [
+      "BOE-A-2015-13207",
+      "title2",
+      "art-12",
+      "Artículo 12. Coproducciones financieras."
     ]
   ],
   "equidos": [
@@ -17157,6 +17253,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title14",
       "art-22-2",
       "Artículo 22. Trasvase a/o desde equipos de transporte."
+    ],
+    [
+      "BOE-A-2016-7303",
+      "title1",
+      "art-4",
+      "Artículo 4. Disposiciones encaminadas a evitar o reduci"
     ]
   ]
 };

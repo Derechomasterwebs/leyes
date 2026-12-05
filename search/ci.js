@@ -5641,6 +5641,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "art-7",
       "Artículo 7. Subsecretaría de Sanidad, Servicios Sociale"
+    ],
+    [
+      "BOE-A-2017-2309",
+      "title3",
+      "art-9",
+      "Artículo 9. Objetivos generales."
     ]
   ],
   "circunstancia": [
@@ -8233,6 +8239,36 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title16",
       "art-9-6",
       "Artículo 9. Utilización."
+    ],
+    [
+      "BOE-A-2017-2313",
+      "title5",
+      "art-99",
+      "Artículo 99. Envases y embalajes."
+    ],
+    [
+      "BOE-A-2017-2313",
+      "title8",
+      "art-124",
+      "Artículo 124. Personal que interviene en el manejo y co"
+    ],
+    [
+      "BOE-A-2017-1674",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-3-2013-de-20-",
+      "Artículo único. Modificación de la Ley Orgánica 3/2013,"
+    ],
+    [
+      "BOE-A-2016-8429",
+      "title2",
+      "art-4",
+      "Artículo 4. Acceso a infraestructuras físicas susceptib"
+    ],
+    [
+      "BOE-A-2016-5530",
+      "title7",
+      "art-1-3",
+      "Artículo 1. Ámbito de aplicación."
     ]
   ],
   "citados": [
@@ -10849,6 +10885,18 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title7",
       "art-95",
       "Artículo 95. Subvenciones a las Entidades locales por s"
+    ],
+    [
+      "BOE-A-2016-11954",
+      "title1",
+      "articulo-primero-modificacion-del-real-decreto-1514-2007-de-",
+      "Artículo primero. Modificación del Real Decreto 1514/20"
+    ],
+    [
+      "BOE-A-2016-11954",
+      "title1",
+      "articulo-segundo-modificacion-del-real-decreto-1515-2007-de-",
+      "Artículo segundo. Modificación del Real Decreto 1515/20"
     ]
   ],
   "cincuenta": [
@@ -17743,6 +17791,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title3",
       "art-11",
       "Artículo 11. Destinatarios últimos de las ayudas."
+    ],
+    [
+      "BOE-A-2015-14264",
+      "title1",
+      "art-9",
+      "Artículo 9. Certificación de los datos inscritos."
     ]
   ],
   "ciclo": [
@@ -21911,6 +21965,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-21-2013-de-9-de-diciem",
       "Artículo único. Modificación de la Ley 21/2013, de 9 de"
+    ],
+    [
+      "BOE-A-2016-888",
+      "title1",
+      "art-4",
+      "Artículo 4. Producción de patata de siembra."
     ]
   ],
   "citara": [
@@ -26821,6 +26881,24 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title2",
       "art-2",
       "Artículo 2. Identificación del título."
+    ],
+    [
+      "BOE-A-2017-2309",
+      "title2",
+      "art-2",
+      "Artículo 2. Identificación."
+    ],
+    [
+      "BOE-A-2015-13207",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2015-13207",
+      "title2",
+      "art-15",
+      "Artículo 15. Exhibición de películas cinematográficas."
     ]
   ],
   "cigarritos": [
@@ -28811,6 +28889,102 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title7",
       "art-70",
       "Artículo 70. Competencias exclusivas."
+    ],
+    [
+      "BOE-A-2015-13207",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2015-13207",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2015-13207",
+      "title2",
+      "art-4",
+      "Artículo 4. Potestades administrativas y relaciones por"
+    ],
+    [
+      "BOE-A-2015-13207",
+      "title2",
+      "art-5",
+      "Artículo 5. Certificado de nacionalidad española."
+    ],
+    [
+      "BOE-A-2015-13207",
+      "title2",
+      "art-7",
+      "Artículo 7. Procedimiento de calificación efectuado por"
+    ],
+    [
+      "BOE-A-2015-13207",
+      "title2",
+      "art-10",
+      "Artículo 10. Requisitos para la coproducción."
+    ],
+    [
+      "BOE-A-2015-13207",
+      "title2",
+      "art-11",
+      "Artículo 11. Aportaciones."
+    ],
+    [
+      "BOE-A-2015-13207",
+      "title2",
+      "art-13",
+      "Artículo 13. Resolución."
+    ],
+    [
+      "BOE-A-2015-13207",
+      "title2",
+      "art-14",
+      "Artículo 14. Especialidades en materia de ayudas públic"
+    ],
+    [
+      "BOE-A-2015-13207",
+      "title2",
+      "art-16",
+      "Artículo 16. Información para el público."
+    ],
+    [
+      "BOE-A-2015-13207",
+      "title2",
+      "art-17",
+      "Artículo 17. Información sobre asistencia y rendimiento"
+    ],
+    [
+      "BOE-A-2015-13207",
+      "title2",
+      "art-19",
+      "Artículo 19. Festivales y filmotecas."
+    ],
+    [
+      "BOE-A-2015-13207",
+      "title3",
+      "art-21",
+      "Artículo 21. Intensidad de las ayudas a la producción."
+    ],
+    [
+      "BOE-A-2015-13207",
+      "title3",
+      "art-24",
+      "Artículo 24. Requisitos para obtener la condición de Be"
+    ],
+    [
+      "BOE-A-2015-13207",
+      "title4",
+      "art-30",
+      "Artículo 30. Procedimiento de inscripción."
+    ],
+    [
+      "BOE-A-2015-13207",
+      "title4",
+      "art-33",
+      "Artículo 33. La Comisión de ayudas a la producción de l"
     ]
   ],
   "circo": [
@@ -29135,6 +29309,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "articulo-septimo-modificacion-de-la-ley-15-2015-de-2-de-juli",
       "Artículo séptimo. Modificación de la Ley 15/2015, de 2 "
+    ],
+    [
+      "BOE-A-2016-5530",
+      "title9",
+      "art-6-5",
+      "Artículo 6. Certificado de conformidad."
     ]
   ],
   "circular": [
@@ -32653,6 +32833,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title7",
       "art-100",
       "Artículo 100. Información a suministrar por las Corpora"
+    ],
+    [
+      "BOE-A-2015-13436",
+      "title2",
+      "art-7",
+      "Artículo 7. Tramitación del procedimiento para el recon"
     ]
   ],
   "cinematograficas": [
@@ -33111,6 +33297,126 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "articulo-tercero-modificacion-de-la-ley-27-2014-de-27-de-nov",
       "Artículo tercero. Modificación de la Ley 27/2014, de 27"
+    ],
+    [
+      "BOE-A-2016-5717",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2016-5717",
+      "title2",
+      "art-4",
+      "Artículo 4. El procedimiento de búsqueda diligente."
+    ],
+    [
+      "BOE-A-2015-13207",
+      "title2",
+      "art-4",
+      "Artículo 4. Potestades administrativas y relaciones por"
+    ],
+    [
+      "BOE-A-2015-13207",
+      "title2",
+      "art-5",
+      "Artículo 5. Certificado de nacionalidad española."
+    ],
+    [
+      "BOE-A-2015-13207",
+      "title2",
+      "art-6",
+      "Artículo 6. Calificación por edades."
+    ],
+    [
+      "BOE-A-2015-13207",
+      "title2",
+      "art-7",
+      "Artículo 7. Procedimiento de calificación efectuado por"
+    ],
+    [
+      "BOE-A-2015-13207",
+      "title2",
+      "art-8",
+      "Artículo 8. Publicidad de la calificación por edades."
+    ],
+    [
+      "BOE-A-2015-13207",
+      "title2",
+      "art-9",
+      "Artículo 9. Régimen general."
+    ],
+    [
+      "BOE-A-2015-13207",
+      "title2",
+      "art-10",
+      "Artículo 10. Requisitos para la coproducción."
+    ],
+    [
+      "BOE-A-2015-13207",
+      "title2",
+      "art-14",
+      "Artículo 14. Especialidades en materia de ayudas públic"
+    ],
+    [
+      "BOE-A-2015-13207",
+      "title2",
+      "art-15",
+      "Artículo 15. Exhibición de películas cinematográficas."
+    ],
+    [
+      "BOE-A-2015-13207",
+      "title2",
+      "art-16",
+      "Artículo 16. Información para el público."
+    ],
+    [
+      "BOE-A-2015-13207",
+      "title2",
+      "art-17",
+      "Artículo 17. Información sobre asistencia y rendimiento"
+    ],
+    [
+      "BOE-A-2015-13207",
+      "title2",
+      "art-18",
+      "Artículo 18. Exhibiciones cinematográficas efectuadas p"
+    ],
+    [
+      "BOE-A-2015-13207",
+      "title3",
+      "art-22",
+      "Artículo 22. Excepción cultural."
+    ],
+    [
+      "BOE-A-2015-13207",
+      "title3",
+      "art-24",
+      "Artículo 24. Requisitos para obtener la condición de Be"
+    ],
+    [
+      "BOE-A-2015-13207",
+      "title3",
+      "art-25",
+      "Artículo 25. Obligaciones generales de los beneficiario"
+    ],
+    [
+      "BOE-A-2015-13207",
+      "title3",
+      "art-26",
+      "Artículo 26. Reconocimiento de los ingresos y del coste"
+    ],
+    [
+      "BOE-A-2015-13207",
+      "title4",
+      "art-29",
+      "Artículo 29. Objeto del Registro Administrativo de Empr"
+    ],
+    [
+      "BOE-A-2015-13207",
+      "title4",
+      "art-32",
+      "Artículo 32. La Comisión de Calificación."
     ]
   ],
   "ciegos": [
@@ -33505,6 +33811,30 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title14",
       "art-23-2",
       "Artículo 23. Toma de muestras."
+    ],
+    [
+      "BOE-A-2017-2313",
+      "title3",
+      "art-29",
+      "Artículo 29. Modificaciones."
+    ],
+    [
+      "BOE-A-2016-5530",
+      "title3",
+      "art-13",
+      "Artículo 13. Documentación técnica."
+    ],
+    [
+      "BOE-A-2016-5530",
+      "title6",
+      "art-3-2",
+      "Artículo 3. Módulo A1 Control interno de la producción "
+    ],
+    [
+      "BOE-A-2016-5530",
+      "title7",
+      "art-3-3",
+      "Artículo 3. Requisitos esenciales."
     ]
   ],
   "cigarrillos": [
@@ -33921,6 +34251,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title6",
       "art-103",
       "Artículo 103. Tipos impositivos de los Impuestos Especi"
+    ],
+    [
+      "BOE-A-2016-11475",
+      "title1",
+      "art-5",
+      "Artículo 5. Modificación de la Ley 38/1992, de 28 de di"
     ]
   ],
   "cientificos": [
@@ -34885,6 +35221,18 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title26",
       "art-7-9",
       "Artículo 7. Normas sobre el diseño y construcción de lo"
+    ],
+    [
+      "BOE-A-2016-5530",
+      "title7",
+      "art-3-3",
+      "Artículo 3. Requisitos esenciales."
+    ],
+    [
+      "BOE-A-2016-5530",
+      "title19",
+      "art-2-15",
+      "Artículo 2. Definiciones."
     ]
   ],
   "cientificas": [
@@ -36759,6 +37107,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title2",
       "art-6",
       "Artículo 6. Fecha y frecuencia de las inspecciones técn"
+    ],
+    [
+      "BOE-A-2016-2578",
+      "title2",
+      "art-10",
+      "Artículo 10. Comercialización de motores."
     ]
   ],
   "cinegeticas": [
@@ -37929,6 +38283,24 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "art-4",
       "Artículo 4. Conceptos subvencionables."
+    ],
+    [
+      "BOE-A-2016-5530",
+      "title14",
+      "art-2-10",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2016-5530",
+      "title15",
+      "art-2-11",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2016-5530",
+      "title16",
+      "art-2-12",
+      "Artículo 2. Definiciones."
     ]
   ],
   "circunstanciada": [
@@ -39105,6 +39477,150 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title5",
       "art-51",
       "Artículo 51. Fondo de Garantía Complementaria del Insti"
+    ],
+    [
+      "BOE-A-2015-13207",
+      "title1",
+      "art-3",
+      "Artículo 3. Órganos competentes."
+    ],
+    [
+      "BOE-A-2015-13207",
+      "title2",
+      "art-4",
+      "Artículo 4. Potestades administrativas y relaciones por"
+    ],
+    [
+      "BOE-A-2015-13207",
+      "title2",
+      "art-5",
+      "Artículo 5. Certificado de nacionalidad española."
+    ],
+    [
+      "BOE-A-2015-13207",
+      "title2",
+      "art-6",
+      "Artículo 6. Calificación por edades."
+    ],
+    [
+      "BOE-A-2015-13207",
+      "title2",
+      "art-7",
+      "Artículo 7. Procedimiento de calificación efectuado por"
+    ],
+    [
+      "BOE-A-2015-13207",
+      "title2",
+      "art-9",
+      "Artículo 9. Régimen general."
+    ],
+    [
+      "BOE-A-2015-13207",
+      "title2",
+      "art-10",
+      "Artículo 10. Requisitos para la coproducción."
+    ],
+    [
+      "BOE-A-2015-13207",
+      "title2",
+      "art-13",
+      "Artículo 13. Resolución."
+    ],
+    [
+      "BOE-A-2015-13207",
+      "title2",
+      "art-15",
+      "Artículo 15. Exhibición de películas cinematográficas."
+    ],
+    [
+      "BOE-A-2015-13207",
+      "title2",
+      "art-16",
+      "Artículo 16. Información para el público."
+    ],
+    [
+      "BOE-A-2015-13207",
+      "title2",
+      "art-17",
+      "Artículo 17. Información sobre asistencia y rendimiento"
+    ],
+    [
+      "BOE-A-2015-13207",
+      "title2",
+      "art-18",
+      "Artículo 18. Exhibiciones cinematográficas efectuadas p"
+    ],
+    [
+      "BOE-A-2015-13207",
+      "title3",
+      "art-20",
+      "Artículo 20. Marco normativo."
+    ],
+    [
+      "BOE-A-2015-13207",
+      "title3",
+      "art-21",
+      "Artículo 21. Intensidad de las ayudas a la producción."
+    ],
+    [
+      "BOE-A-2015-13207",
+      "title3",
+      "art-22",
+      "Artículo 22. Excepción cultural."
+    ],
+    [
+      "BOE-A-2015-13207",
+      "title3",
+      "art-25",
+      "Artículo 25. Obligaciones generales de los beneficiario"
+    ],
+    [
+      "BOE-A-2015-13207",
+      "title4",
+      "art-29",
+      "Artículo 29. Objeto del Registro Administrativo de Empr"
+    ],
+    [
+      "BOE-A-2015-13207",
+      "title4",
+      "art-30",
+      "Artículo 30. Procedimiento de inscripción."
+    ],
+    [
+      "BOE-A-2015-13207",
+      "title4",
+      "art-31",
+      "Artículo 31. Documentación."
+    ],
+    [
+      "BOE-A-2015-13207",
+      "title4",
+      "art-32",
+      "Artículo 32. La Comisión de Calificación."
+    ],
+    [
+      "BOE-A-2015-13207",
+      "title4",
+      "art-33",
+      "Artículo 33. La Comisión de ayudas a la producción de l"
+    ],
+    [
+      "BOE-A-2015-13207",
+      "title4",
+      "art-34",
+      "Artículo 34. Reglas generales de funcionamiento de los "
+    ],
+    [
+      "BOE-A-2015-13207",
+      "title5",
+      "art-35",
+      "Artículo 35. Verificación y control."
+    ],
+    [
+      "BOE-A-2015-13207",
+      "title5",
+      "art-36",
+      "Artículo 36. Procedimiento sancionador."
     ]
   ],
   "circunscriban": [
@@ -39595,6 +40111,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "articulo-primero-modificacion-del-texto-refundido-de-la-ley-",
       "Artículo primero. Modificación del texto refundido de l"
+    ],
+    [
+      "BOE-A-2016-12267",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley 24/2013, de 26 de di"
     ]
   ],
   "circulen": [
@@ -40179,6 +40701,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2017-2063",
+      "title4",
+      "art-22",
+      "Artículo 22. Decano-Presidente."
     ]
   ],
   "circenses": [
@@ -40317,6 +40845,30 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "art-66",
       "Artículo 66. Definiciones."
+    ],
+    [
+      "BOE-A-2015-13207",
+      "title2",
+      "art-7",
+      "Artículo 7. Procedimiento de calificación efectuado por"
+    ],
+    [
+      "BOE-A-2015-13207",
+      "title3",
+      "art-25",
+      "Artículo 25. Obligaciones generales de los beneficiario"
+    ],
+    [
+      "BOE-A-2015-13207",
+      "title4",
+      "art-29",
+      "Artículo 29. Objeto del Registro Administrativo de Empr"
+    ],
+    [
+      "BOE-A-2015-13207",
+      "title4",
+      "art-32",
+      "Artículo 32. La Comisión de Calificación."
     ]
   ],
   "cisternas": [
@@ -41275,6 +41827,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title33",
       "art-20-6",
       "Artículo 20. Cargaderos."
+    ],
+    [
+      "BOE-A-2017-2313",
+      "title2",
+      "art-7",
+      "Artículo 7. Identificación y trazabilidad de los explos"
     ]
   ],
   "circularan": [
@@ -42223,6 +42781,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title40",
       "art-20-7",
       "Artículo 20. Recipientes de almacenamiento."
+    ],
+    [
+      "BOE-A-2016-5530",
+      "title14",
+      "art-2-10",
+      "Artículo 2. Definiciones."
     ]
   ],
   "cimentaciones": [
@@ -43539,6 +44103,24 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "art-2",
       "Artículo 2. Funciones."
+    ],
+    [
+      "BOE-A-2016-7303",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2016-7303",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2016-6474",
+      "title1",
+      "art-2",
+      "Artículo 2. Finalidad."
     ]
   ],
   "cin": [
@@ -43923,6 +44505,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "art-7",
       "Artículo 7. Descripción del pasador de la medalla de ca"
+    ],
+    [
+      "BOE-A-2016-5530",
+      "title11",
+      "art-2-7",
+      "Artículo 2. Definiciones."
     ]
   ],
   "circundado": [
@@ -44017,6 +44605,30 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2017-2313",
+      "title8",
+      "art-118",
+      "Artículo 118. Consumidores de explosivos."
+    ],
+    [
+      "BOE-A-2016-8044",
+      "title1",
+      "art-5",
+      "Artículo 5. Instrucción y resolución del procedimiento."
+    ],
+    [
+      "BOE-A-2016-5717",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2015-13872",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito subjetivo y objetivo."
     ]
   ],
   "cierres": [
@@ -44265,6 +44877,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title5",
       "art-26",
       "Artículo 26. Garantías de transparencia y conflicto de "
+    ],
+    [
+      "BOE-A-2016-5530",
+      "title5",
+      "art-67",
+      "Artículo 67. Obligaciones de información y colaboración"
     ]
   ],
   "cil": [
@@ -45281,6 +45899,18 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "articulo-tercero-modificacion-de-la-ley-27-2014-de-27-de-nov",
       "Artículo tercero. Modificación de la Ley 27/2014, de 27"
+    ],
+    [
+      "BOE-A-2015-13207",
+      "title2",
+      "art-8",
+      "Artículo 8. Publicidad de la calificación por edades."
+    ],
+    [
+      "BOE-A-2015-13207",
+      "title2",
+      "art-18",
+      "Artículo 18. Exhibiciones cinematográficas efectuadas p"
     ]
   ],
   "circunscritos": [
@@ -46275,6 +46905,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title3",
       "art-16",
       "Artículo 16. Autoevaluación del centro docente militar."
+    ],
+    [
+      "BOE-A-2016-5530",
+      "title7",
+      "art-4-3",
+      "Artículo 4. Ensayos."
     ]
   ],
   "cistierna": [
@@ -47439,6 +48075,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "art-8",
       "Artículo 8. Criterios de valoración de las solicitudes."
+    ],
+    [
+      "BOE-A-2016-11952",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones relativas a los productos y a "
     ]
   ],
   "ciruelas": [
@@ -49051,6 +49693,26 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "art-6",
       "Artículo 6. Requisitos generales y contenido de los pro"
+    ]
+  ],
+  "cias": [
+    [
+      "BOE-A-2016-10461",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2016-10461",
+      "title1",
+      "art-14",
+      "Artículo 14. Documentación justificativa."
+    ],
+    [
+      "BOE-A-2016-10461",
+      "title1",
+      "art-16",
+      "Artículo 16. Base de Datos para el Control Integral de "
     ]
   ]
 };

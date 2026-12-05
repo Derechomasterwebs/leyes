@@ -21,6 +21,12 @@ window.BOE_SEARCH_SHARDS["pp"] = {
       "title2",
       "art-12",
       "Artículo 12. Diseño del producto, requisitos y condicio"
+    ],
+    [
+      "BOE-A-2016-5530",
+      "title20",
+      "art-2-16",
+      "Artículo 2. Definiciones."
     ]
   ],
   "ppg": [
@@ -129,6 +135,18 @@ window.BOE_SEARCH_SHARDS["pp"] = {
       "title3",
       "art-26",
       "Artículo 26. Cálculo de la cuantía de la ayuda."
+    ],
+    [
+      "BOE-A-2016-6569",
+      "title2",
+      "art-6",
+      "Artículo 6. Sistema informático de gestión y funcionami"
+    ],
+    [
+      "BOE-A-2016-6569",
+      "title3",
+      "art-14",
+      "Artículo 14. Características y plazos."
     ]
   ],
   "ppc": [
@@ -137,6 +155,18 @@ window.BOE_SEARCH_SHARDS["pp"] = {
       "title2",
       "art-2-ter",
       "Artículo 2 ter. Intensidad de ayuda y cofinanciación."
+    ],
+    [
+      "BOE-A-2016-6569",
+      "title2",
+      "art-2",
+      "Artículo 2. Disposiciones generales."
+    ],
+    [
+      "BOE-A-2016-6569",
+      "title2",
+      "art-4",
+      "Artículo 4. De las asociaciones de organizaciones de pr"
     ]
   ],
   "ppme": [

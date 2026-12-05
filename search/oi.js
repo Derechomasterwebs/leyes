@@ -2549,6 +2549,18 @@ window.BOE_SEARCH_SHARDS["oi"] = {
       "title2",
       "articulo-cuarto-modificacion-de-la-ley-1-2000-de-7-de-enero-",
       "Artículo cuarto. Modificación de la Ley 1/2000, de 7 de"
+    ],
+    [
+      "BOE-A-2017-2313",
+      "title3",
+      "art-22",
+      "Artículo 22. Fabricación de explosivos."
+    ],
+    [
+      "BOE-A-2017-2313",
+      "title4",
+      "art-62",
+      "Artículo 62. Autorización de depósitos de productos ter"
     ]
   ],
   "oidas": [
@@ -3991,6 +4003,12 @@ window.BOE_SEARCH_SHARDS["oi"] = {
       "title4",
       "art-20",
       "Artículo 20. Concesión de los ascensos."
+    ],
+    [
+      "BOE-A-2017-1674",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-3-2013-de-20-",
+      "Artículo único. Modificación de la Ley Orgánica 3/2013,"
     ]
   ],
   "oiran": [
@@ -4149,6 +4167,18 @@ window.BOE_SEARCH_SHARDS["oi"] = {
       "title9",
       "art-123",
       "Artículo 123"
+    ],
+    [
+      "BOE-A-2017-1674",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-3-2013-de-20-",
+      "Artículo único. Modificación de la Ley Orgánica 3/2013,"
+    ],
+    [
+      "BOE-A-2015-14082",
+      "title2",
+      "art-5",
+      "Artículo 5. Ensayos clínicos con menores."
     ]
   ],
   "oirle": [
@@ -4309,6 +4339,42 @@ window.BOE_SEARCH_SHARDS["oi"] = {
       "title3",
       "art-38",
       "Artículo 38. Cálculo de la cuantía de la ayuda."
+    ],
+    [
+      "BOE-A-2016-6569",
+      "title2",
+      "art-2",
+      "Artículo 2. Disposiciones generales."
+    ],
+    [
+      "BOE-A-2016-6569",
+      "title2",
+      "art-9-bis",
+      "Artículo 9 bis. Reconocimiento de las organizaciones in"
+    ],
+    [
+      "BOE-A-2016-6569",
+      "title3",
+      "art-11",
+      "Artículo 11. Extensión de normas de las organizaciones "
+    ],
+    [
+      "BOE-A-2016-6569",
+      "title3",
+      "art-13-bis",
+      "Artículo 13 bis. Extensión de normas de organizaciones "
+    ],
+    [
+      "BOE-A-2016-6569",
+      "title3",
+      "art-13-ter",
+      "Artículo 13 ter. Procedimiento de autorización de la ex"
+    ],
+    [
+      "BOE-A-2016-6569",
+      "title3",
+      "art-13-quater",
+      "Artículo 13 quater. Autorización de la Comisión de la e"
     ]
   ],
   "oipcmedio": [
@@ -4333,6 +4399,20 @@ window.BOE_SEARCH_SHARDS["oi"] = {
       "title7",
       "art-153",
       "Artículo 153."
+    ]
+  ],
+  "oiml": [
+    [
+      "BOE-A-2016-5530",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2016-5530",
+      "title9",
+      "art-3-5",
+      "Artículo 3. Generalidades."
     ]
   ]
 };

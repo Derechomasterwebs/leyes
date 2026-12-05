@@ -19423,6 +19423,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title3",
       "art-10",
       "Artículo 10. Módulos profesionales."
+    ],
+    [
+      "BOE-A-2017-2313",
+      "title3",
+      "art-46",
+      "Artículo 46. Funcionamiento, personal, señalización y l"
     ]
   ],
   "autonomo": [
@@ -23571,6 +23577,66 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title2",
       "art-45",
       "Artículo 45. Declaración del pase a la situación de res"
+    ],
+    [
+      "BOE-A-2016-5530",
+      "title3",
+      "art-25",
+      "Artículo 25. Obligaciones de los fabricantes."
+    ],
+    [
+      "BOE-A-2016-5530",
+      "title3",
+      "art-27",
+      "Artículo 27. Obligaciones de los importadores."
+    ],
+    [
+      "BOE-A-2016-5530",
+      "title3",
+      "art-28",
+      "Artículo 28. Obligaciones de los distribuidores."
+    ],
+    [
+      "BOE-A-2016-5530",
+      "title6",
+      "art-1-2",
+      "Artículo 1. Generalidades."
+    ],
+    [
+      "BOE-A-2016-5530",
+      "title10",
+      "art-1-6",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2016-5530",
+      "title10",
+      "art-2-6",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2016-5530",
+      "title10",
+      "art-4-6",
+      "Artículo 4. Requisitos esenciales."
+    ],
+    [
+      "BOE-A-2016-5530",
+      "title11",
+      "art-1-7",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2016-5530",
+      "title11",
+      "art-2-7",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2016-5530",
+      "title11",
+      "art-4-7",
+      "Artículo 4. Requisitos esenciales."
     ]
   ],
   "auditoria": [
@@ -31573,6 +31639,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title2",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2017-2309",
+      "title2",
+      "art-5",
+      "Artículo 5. Competencias profesionales, personales y so"
+    ],
+    [
+      "BOE-A-2016-5530",
+      "title11",
+      "art-2-7",
+      "Artículo 2. Definiciones."
     ]
   ],
   "audiovisual": [
@@ -32897,6 +32975,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "art-4",
       "Artículo 4. Conceptos subvencionables."
+    ],
+    [
+      "BOE-A-2016-11738",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2016-8429",
+      "title4",
+      "art-9",
+      "Artículo 9. Transparencia en materia de procedimientos "
     ]
   ],
   "aulas": [
@@ -36261,6 +36351,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "art-20",
       "Artículo 20. Confidencialidad y protección de datos de "
+    ],
+    [
+      "BOE-A-2017-2309",
+      "title2",
+      "art-8",
+      "Artículo 8. Prospectiva del título en el sector o secto"
+    ],
+    [
+      "BOE-A-2016-7604",
+      "title6",
+      "art-22",
+      "Artículo 22. De la Secretaría General."
     ]
   ],
   "automaticamente": [
@@ -39411,6 +39513,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title3",
       "art-33",
       "Artículo 33. Ejecución de las actuaciones de auditoría "
+    ],
+    [
+      "BOE-A-2016-6569",
+      "title2",
+      "art-10-ter",
+      "Artículo 10 ter. Obligaciones de las organizaciones int"
+    ],
+    [
+      "BOE-A-2016-1460",
+      "title2",
+      "art-4",
+      "Artículo 4. Auditores energéticos."
     ]
   ],
   "autoricen": [
@@ -40295,6 +40409,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title2",
       "art-23",
       "Artículo 23. De la intervención material del pago, obje"
+    ],
+    [
+      "BOE-A-2017-2063",
+      "title5",
+      "art-40",
+      "Artículo 40. Derechos de los colegiados."
     ]
   ],
   "autorice": [
@@ -41573,6 +41693,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "art-5",
       "Artículo 5. Régimen de concesión y Financiación."
+    ],
+    [
+      "BOE-A-2017-1935",
+      "title1",
+      "art-4",
+      "Artículo 4. Entidades que pueden ser autorizadas como c"
     ]
   ],
   "autentico": [
@@ -44449,6 +44575,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "art-13",
       "Artículo 13. Obligaciones de los destinatarios de las a"
+    ],
+    [
+      "BOE-A-2015-13207",
+      "title3",
+      "art-25",
+      "Artículo 25. Obligaciones generales de los beneficiario"
     ]
   ],
   "aumentar": [
@@ -46471,6 +46603,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title3",
       "articulo-quinto-modificacion-del-real-decreto-ley-9-2014-de-",
       "Artículo quinto. Modificación del Real Decreto-ley 9/20"
+    ],
+    [
+      "BOE-A-2016-6474",
+      "title4",
+      "art-18",
+      "Artículo 18. Previsiones generales en materia de seguim"
     ]
   ],
   "automoviles": [
@@ -47211,6 +47349,24 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title3",
       "art-14",
       "Artículo 14. Requisitos de las estaciones ITV."
+    ],
+    [
+      "BOE-A-2017-1935",
+      "title1",
+      "art-6",
+      "Artículo 6. Requisitos del personal que realiza las int"
+    ],
+    [
+      "BOE-A-2016-5530",
+      "title16",
+      "art-2-12",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2016-2578",
+      "title2",
+      "art-10",
+      "Artículo 10. Comercialización de motores."
     ]
   ],
   "aumentos": [
@@ -52707,6 +52863,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title3",
       "art-8",
       "Artículo 8. Responsables subsidiarios."
+    ],
+    [
+      "BOE-A-2017-2313",
+      "title10",
+      "art-153",
+      "Artículo 153. Guía de circulación."
     ]
   ],
   "autorizaran": [
@@ -53291,6 +53453,24 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title3",
       "art-19",
       "Artículo 19. Oferta de Empleo Público u otro instrument"
+    ],
+    [
+      "BOE-A-2017-2313",
+      "title3",
+      "art-41",
+      "Artículo 41. Obligaciones relativas a los depósitos int"
+    ],
+    [
+      "BOE-A-2017-2313",
+      "title4",
+      "art-62",
+      "Artículo 62. Autorización de depósitos de productos ter"
+    ],
+    [
+      "BOE-A-2017-2313",
+      "title9",
+      "art-135",
+      "Artículo 135. Competencia del Ministerio de Asuntos Ext"
     ]
   ],
   "autorizo": [
@@ -53551,6 +53731,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title2",
       "art-27",
       "Artículo 27. Finalización de la situación de servicios "
+    ],
+    [
+      "BOE-A-2017-1935",
+      "title1",
+      "art-13",
+      "Artículo 13. Otros requisitos que deben cumplirse duran"
     ]
   ],
   "ausentado": [
@@ -54807,6 +54993,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title4",
       "art-15",
       "Artículo 15. Certificados de conformidad de buenas prác"
+    ],
+    [
+      "BOE-A-2015-14082",
+      "title10",
+      "art-44",
+      "Artículo 44. Disposiciones generales en materia de insp"
     ]
   ],
   "ausente": [
@@ -55307,6 +55499,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title5",
       "art-42",
       "Artículo 42. Del Vicetesorero."
+    ],
+    [
+      "BOE-A-2016-7604",
+      "title6",
+      "art-23",
+      "Artículo 23. De la Vicesecretaría General."
     ]
   ],
   "autoadministre": [
@@ -57243,6 +57441,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title2",
       "art-7",
       "Artículo 7. Inversiones subvencionables."
+    ],
+    [
+      "BOE-A-2017-2309",
+      "title2",
+      "art-8",
+      "Artículo 8. Prospectiva del título en el sector o secto"
     ]
   ],
   "autofinanciacion": [
@@ -57495,6 +57699,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "art-6",
       "Artículo 6. Gastos subvencionables."
+    ],
+    [
+      "BOE-A-2016-7604",
+      "title3",
+      "art-12",
+      "Artículo 12. Funciones de la Asamblea General."
     ]
   ],
   "autorizando": [
@@ -57965,6 +58175,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title7",
       "art-98",
       "Artículo 98. Anticipos a favor de los Ayuntamientos por"
+    ],
+    [
+      "BOE-A-2016-7604",
+      "title6",
+      "art-24",
+      "Artículo 24. De la Tesorería."
+    ],
+    [
+      "BOE-A-2015-14082",
+      "title5",
+      "art-25",
+      "Artículo 25. Resolución de autorización."
     ]
   ],
   "autocartera": [
@@ -58335,6 +58557,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title8",
       "art-106",
       "Artículo 106. Bases y tipos de cotización a la Segurida"
+    ],
+    [
+      "BOE-A-2017-2309",
+      "title2",
+      "art-8",
+      "Artículo 8. Prospectiva del título en el sector o secto"
+    ],
+    [
+      "BOE-A-2016-2578",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "auna": [
@@ -58743,6 +58977,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title10",
       "art-46",
       "Artículo 46. Almacenamiento de líquidos de la subclase "
+    ],
+    [
+      "BOE-A-2016-5530",
+      "title8",
+      "art-1-4",
+      "Artículo 1. Marcados de conformidad."
     ]
   ],
   "automaticidad": [
@@ -59315,6 +59555,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title3",
       "art-33",
       "Artículo 33. Ejecución de las actuaciones de auditoría "
+    ],
+    [
+      "BOE-A-2016-6474",
+      "title4",
+      "art-18",
+      "Artículo 18. Previsiones generales en materia de seguim"
     ]
   ],
   "autoconsumidos": [
@@ -61235,6 +61481,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title42",
       "art-28-5",
       "Artículo 28. Medidas de seguridad."
+    ],
+    [
+      "BOE-A-2017-2313",
+      "title3",
+      "art-45",
+      "Artículo 45. Seguridad y salud en el trabajo."
+    ],
+    [
+      "BOE-A-2017-2313",
+      "title4",
+      "art-75",
+      "Artículo 75. Seguridad y salud en el trabajo."
     ]
   ],
   "autoestima": [
@@ -61279,6 +61537,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "art-6",
       "Artículo 6. Principios pedagógicos."
+    ],
+    [
+      "BOE-A-2015-14263",
+      "title3",
+      "art-32",
+      "Artículo 32. Plan de apoyo psicológico."
     ]
   ],
   "autoaprendizaje": [
@@ -61943,6 +62207,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title3",
       "art-39",
       "Artículo 39. Formación y autorregulación."
+    ],
+    [
+      "BOE-A-2015-13207",
+      "title2",
+      "art-6",
+      "Artículo 6. Calificación por edades."
+    ],
+    [
+      "BOE-A-2015-13207",
+      "title4",
+      "art-32",
+      "Artículo 32. La Comisión de Calificación."
     ]
   ],
   "autoctonos": [
@@ -62131,6 +62407,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title4",
       "art-46",
       "Artículo 46. Misiones Diplomáticas Especiales y Delegac"
+    ],
+    [
+      "BOE-A-2016-12273",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "aunar": [
@@ -62609,6 +62891,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2017-1935",
+      "title1",
+      "art-5",
+      "Artículo 5. Requisitos generales que deben cumplir los "
     ]
   ],
   "autenticadas": [
@@ -63099,6 +63387,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "art-5",
       "Artículo 5. Régimen de concesión y Financiación."
+    ],
+    [
+      "BOE-A-2017-1935",
+      "title1",
+      "art-4",
+      "Artículo 4. Entidades que pueden ser autorizadas como c"
     ]
   ],
   "auditables": [
@@ -64287,6 +64581,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "articulo-primero-modificacion-del-reglamento-electrotecnico-",
       "Artículo primero. Modificación del Reglamento electroté"
+    ],
+    [
+      "BOE-A-2017-2309",
+      "title3",
+      "art-10",
+      "Artículo 10. Módulos profesionales."
     ]
   ],
   "autopromocionada": [
@@ -65143,6 +65443,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title3",
       "art-12",
       "Artículo 12. Revisión por la Agencia Mundial Antidopaje"
+    ],
+    [
+      "BOE-A-2017-1674",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-3-2013-de-20-",
+      "Artículo único. Modificación de la Ley Orgánica 3/2013,"
     ]
   ],
   "autoverificacion": [
@@ -65715,6 +66021,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title2",
       "art-12",
       "Artículo 12. Resultados de las inspecciones."
+    ],
+    [
+      "BOE-A-2016-5530",
+      "title8",
+      "art-9-4",
+      "Artículo 9. Modelos y tipologías de los precintos."
     ]
   ],
   "autocanceladas": [
@@ -66603,6 +66915,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title3",
       "art-28",
       "Artículo 28. Servicios postales."
+    ],
+    [
+      "BOE-A-2016-5530",
+      "title16",
+      "art-2-12",
+      "Artículo 2. Definiciones."
     ]
   ],
   "autodesplegables": [
@@ -67171,6 +67489,50 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title3",
       "articulo-quinto-modificacion-del-real-decreto-ley-9-2014-de-",
       "Artículo quinto. Modificación del Real Decreto-ley 9/20"
+    ]
+  ],
+  "autologo": [
+    [
+      "BOE-A-2016-8044",
+      "title1",
+      "art-3",
+      "Artículo 3. Documentos a adjuntar a la solicitud."
+    ]
+  ],
+  "autodestructiva": [
+    [
+      "BOE-A-2016-5530",
+      "title8",
+      "art-2-4",
+      "Artículo 2. Verificación después de reparación o modifi"
+    ],
+    [
+      "BOE-A-2016-5530",
+      "title8",
+      "art-3-4",
+      "Artículo 3. Vida útil."
+    ],
+    [
+      "BOE-A-2016-5530",
+      "title8",
+      "art-5-4",
+      "Artículo 5. Inhabilitación para el servicio."
+    ]
+  ],
+  "automotores": [
+    [
+      "BOE-A-2016-2578",
+      "title2",
+      "art-10",
+      "Artículo 10. Comercialización de motores."
+    ]
+  ],
+  "autorizandolo": [
+    [
+      "BOE-A-2015-14082",
+      "title5",
+      "art-25",
+      "Artículo 25. Resolución de autorización."
     ]
   ]
 };

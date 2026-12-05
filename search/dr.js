@@ -795,6 +795,36 @@ window.BOE_SEARCH_SHARDS["dr"] = {
       "title1",
       "art-6",
       "Artículo 6. La Delegación del Gobierno para el Plan Nac"
+    ],
+    [
+      "BOE-A-2016-3",
+      "title1",
+      "art-2",
+      "Artículo 2. Naturaleza y adscripción."
+    ],
+    [
+      "BOE-A-2016-3",
+      "title1",
+      "art-3",
+      "Artículo 3. Fines."
+    ],
+    [
+      "BOE-A-2016-3",
+      "title1",
+      "art-4",
+      "Artículo 4. Funciones."
+    ],
+    [
+      "BOE-A-2016-3",
+      "title1",
+      "art-7",
+      "Artículo 7. Composición."
+    ],
+    [
+      "BOE-A-2016-3",
+      "title1",
+      "art-8",
+      "Artículo 8. Nombramiento, sustitución y cese de titular"
     ]
   ],
   "dramaticos": [
@@ -1261,6 +1291,18 @@ window.BOE_SEARCH_SHARDS["dr"] = {
       "title38",
       "art-6-10",
       "Artículo 6. Medidas de prevención y control de daños."
+    ],
+    [
+      "BOE-A-2017-2313",
+      "title3",
+      "art-47",
+      "Artículo 47. Seguridad de las instalaciones."
+    ],
+    [
+      "BOE-A-2016-8429",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "dragados": [
@@ -1733,6 +1775,12 @@ window.BOE_SEARCH_SHARDS["dr"] = {
       "title1",
       "art-6",
       "Artículo 6. La Delegación del Gobierno para el Plan Nac"
+    ],
+    [
+      "BOE-A-2016-3",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "drogodependientes": [

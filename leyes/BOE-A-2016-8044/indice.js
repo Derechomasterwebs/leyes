@@ -1,0 +1,101 @@
+// Índice de artículos de BOE-A-2016-8044 agrupados por Título.
+window.BOE_INDICES = window.BOE_INDICES || {};
+window.BOE_INDICES["BOE-A-2016-8044"] = {
+  "idBoe": "BOE-A-2016-8044",
+  "titulo": "Real Decreto 318/2016, de 5 de agosto, por el que se regula el procedimiento de autorización para la realización de actividades de promoción y publicidad de la donación de células y tejidos humanos.",
+  "rango": "Real Decreto",
+  "ambito": "Estatal",
+  "fechaDisposicion": "20160805",
+  "fechaPublicacion": "20160826",
+  "fechaVigencia": "20160827",
+  "fechaActualizacionBoe": "20251219T191847Z",
+  "estatusDerogacion": "",
+  "fechaDerogacion": "",
+  "estatusAnulacion": "",
+  "fechaAnulacion": "",
+  "vigenciaAgotada": "N",
+  "urlEli": "https://www.boe.es/eli/es/rd/2016/08/05/318",
+  "actualizadoLocal": "2026-12-05",
+  "proximaVigenciaBoe": "",
+  "totalBloques": 1,
+  "articulos": [
+    {
+      "id": "art-1",
+      "titulo": "Artículo 1. Objeto.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2016-8044/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-2",
+      "titulo": "Artículo 2. Cumplimentación y presentación de la solicitud.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2016-8044/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-3",
+      "titulo": "Artículo 3. Documentos a adjuntar a la solicitud.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2016-8044/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-4",
+      "titulo": "Artículo 4. Requisitos para obtener la autorización.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2016-8044/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-5",
+      "titulo": "Artículo 5. Instrucción y resolución del procedimiento.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2016-8044/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-6",
+      "titulo": "Artículo 6. Revocación de la autorización.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2016-8044/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    }
+  ]
+};

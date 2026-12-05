@@ -3583,6 +3583,18 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title2",
       "art-16",
       "Artículo 16. Servicios de asistencia."
+    ],
+    [
+      "BOE-A-2016-5530",
+      "title3",
+      "art-8",
+      "Artículo 8. Competencia y ejecución."
+    ],
+    [
+      "BOE-A-2016-3",
+      "title1",
+      "art-10",
+      "Artículo 10. Vicepresidencia."
     ]
   ],
   "ejercera": [
@@ -11051,6 +11063,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2015-13207",
+      "title3",
+      "art-26",
+      "Artículo 26. Reconocimiento de los ingresos y del coste"
     ]
   ],
   "ejecuta": [
@@ -11389,6 +11407,18 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title3",
       "art-9",
       "Artículo 9. Verificación independiente."
+    ],
+    [
+      "BOE-A-2017-1935",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2016-5530",
+      "title17",
+      "art-2-13",
+      "Artículo 2. Definiciones."
     ]
   ],
   "ejecutar": [
@@ -12509,6 +12539,30 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title12",
       "art-113",
       "Artículo 113. Ejecutividad."
+    ],
+    [
+      "BOE-A-2017-1677",
+      "title3",
+      "art-25",
+      "Artículo 25. Traslado de personal interno por razones e"
+    ],
+    [
+      "BOE-A-2017-1677",
+      "title3",
+      "art-31",
+      "Artículo 31. Del régimen penitenciario según el grado d"
+    ],
+    [
+      "BOE-A-2017-1677",
+      "title10",
+      "art-62",
+      "Artículo 62. Plan de ejecución de los trabajos en benef"
+    ],
+    [
+      "BOE-A-2017-1677",
+      "title10",
+      "art-66",
+      "Artículo 66. Ejecución de la pena de localización perma"
     ]
   ],
   "ejes": [
@@ -22369,6 +22423,18 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-41-1999-de-12-de-nov",
       "Artículo primero. Modificación de la Ley 41/1999, de 12"
+    ],
+    [
+      "BOE-A-2016-6166",
+      "title1",
+      "art-13",
+      "Artículo 13. Modificación de la resolución."
+    ],
+    [
+      "BOE-A-2016-6166",
+      "title1",
+      "art-17",
+      "Artículo 17. Modificación de las condiciones de ejecuci"
     ]
   ],
   "ejecutivos": [
@@ -26839,6 +26905,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title5",
       "art-9",
       "Artículo 9. Administración y custodia de la BDNS."
+    ],
+    [
+      "BOE-A-2017-2313",
+      "title11",
+      "art-185",
+      "Artículo 185. Competencias."
     ]
   ],
   "ejecutoriedad": [
@@ -31035,6 +31107,18 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title26",
       "art-7-9",
       "Artículo 7. Normas sobre el diseño y construcción de lo"
+    ],
+    [
+      "BOE-A-2017-1677",
+      "title8",
+      "art-55",
+      "Artículo 55. Vigilancia de conducta del liberado condic"
+    ],
+    [
+      "BOE-A-2016-4777",
+      "title2",
+      "art-3",
+      "Artículo 3. Devolución de ingresos de naturaleza públic"
     ]
   ],
   "ejecutarla": [
@@ -31279,6 +31363,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title2",
       "articulo-segundo-modificacion-de-la-ley-38-2015-de-29-de-sep",
       "Artículo segundo. Modificación de la Ley 38/2015, de 29"
+    ],
+    [
+      "BOE-A-2016-5530",
+      "title4",
+      "art-41",
+      "Artículo 41. Guías y Directrices del Consejo Superior d"
     ]
   ],
   "ejecutase": [
@@ -31849,6 +31939,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title13",
       "art-134",
       "Artículo 134. Ejecución de las sanciones."
+    ],
+    [
+      "BOE-A-2017-1674",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-3-2013-de-20-",
+      "Artículo único. Modificación de la Ley Orgánica 3/2013,"
     ]
   ],
   "ejecute": [
@@ -32577,6 +32673,24 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title4",
       "articulo-sexto-modificacion-de-la-ley-45-1999-de-29-de-novie",
       "Artículo sexto. Modificación de la Ley 45/1999, de 29 d"
+    ],
+    [
+      "BOE-A-2017-1935",
+      "title1",
+      "art-6",
+      "Artículo 6. Requisitos del personal que realiza las int"
+    ],
+    [
+      "BOE-A-2017-913",
+      "title1",
+      "art-6",
+      "Artículo 6. Solicitudes."
+    ],
+    [
+      "BOE-A-2016-8429",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "ejerciendolos": [
@@ -33205,6 +33319,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title1",
       "art-15",
       "Artículo 15. Plazo y forma de justificación."
+    ],
+    [
+      "BOE-A-2016-5530",
+      "title3",
+      "art-14",
+      "Artículo 14. Normas armonizadas y documentos normativos"
     ]
   ],
   "ejercitadas": [
@@ -34811,6 +34931,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title3",
       "art-49",
       "Artículo 49. Funciones docentes."
+    ],
+    [
+      "BOE-A-2017-1677",
+      "title3",
+      "art-34",
+      "Artículo 34. Del régimen abierto."
     ]
   ],
   "ejercientes": [
@@ -35881,6 +36007,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title5",
       "art-9",
       "Artículo 9. Administración y custodia de la BDNS."
+    ],
+    [
+      "BOE-A-2015-14263",
+      "title1",
+      "art-2",
+      "Artículo 2. Derechos de las víctimas."
     ]
   ],
   "ejecutoriados": [
@@ -38419,6 +38551,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title1",
       "art-9",
       "Artículo 9. Competencias específicas en materia de modi"
+    ],
+    [
+      "BOE-A-2017-2313",
+      "title3",
+      "art-55",
+      "Artículo 55. Funcionamiento de las fábricas de explosiv"
     ]
   ],
   "ejercieren": [
@@ -39561,6 +39699,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title5",
       "art-32",
       "Artículo 32. Subrogación."
+    ],
+    [
+      "BOE-A-2015-14263",
+      "title3",
+      "art-19",
+      "Artículo 19. Funciones de las Oficinas de Asistencia a "
     ]
   ],
   "ejercitante": [

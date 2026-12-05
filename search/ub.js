@@ -4127,6 +4127,12 @@ window.BOE_SEARCH_SHARDS["ub"] = {
       "title3",
       "articulo-quinto-modificacion-del-real-decreto-ley-9-2014-de-",
       "Artículo quinto. Modificación del Real Decreto-ley 9/20"
+    ],
+    [
+      "BOE-A-2016-5530",
+      "title9",
+      "art-6-5",
+      "Artículo 6. Certificado de conformidad."
     ]
   ],
   "ubiquen": [
@@ -4813,6 +4819,30 @@ window.BOE_SEARCH_SHARDS["ub"] = {
       "title1",
       "articulo-segundo-modificacion-del-real-decreto-1434-2002-de-",
       "Artículo segundo. Modificación del Real Decreto 1434/20"
+    ],
+    [
+      "BOE-A-2017-2313",
+      "title4",
+      "art-93",
+      "Artículo 93. Medidas de seguridad ciudadana."
+    ],
+    [
+      "BOE-A-2017-2313",
+      "title4",
+      "art-95",
+      "Artículo 95. Polvorines auxiliares de distribución."
+    ],
+    [
+      "BOE-A-2017-2313",
+      "title4",
+      "art-96",
+      "Artículo 96. Polvorines transportables."
+    ],
+    [
+      "BOE-A-2016-12433",
+      "title1",
+      "art-4",
+      "Artículo 4. Composición."
     ]
   ],
   "ubica": [
@@ -5903,6 +5933,12 @@ window.BOE_SEARCH_SHARDS["ub"] = {
       "title6",
       "art-65",
       "Artículo 65. Tasa por reserva del dominio público radio"
+    ],
+    [
+      "BOE-A-2017-2313",
+      "title3",
+      "art-33",
+      "Artículo 33. Frecuencia de las inspecciones."
     ]
   ],
   "ubicarla": [
@@ -6659,6 +6695,42 @@ window.BOE_SEARCH_SHARDS["ub"] = {
       "title1",
       "art-11",
       "Artículo 11. Documentación a presentar."
+    ],
+    [
+      "BOE-A-2017-2313",
+      "title3",
+      "art-49",
+      "Artículo 49. Comunicación de accidentes."
+    ],
+    [
+      "BOE-A-2017-2313",
+      "title4",
+      "art-79",
+      "Artículo 79. Comunicación de accidentes."
+    ],
+    [
+      "BOE-A-2017-2313",
+      "title4",
+      "art-82",
+      "Artículo 82. Frecuencia de las inspecciones."
+    ],
+    [
+      "BOE-A-2017-1935",
+      "title1",
+      "art-9",
+      "Artículo 9. Autorización de los centros técnicos."
+    ],
+    [
+      "BOE-A-2017-1935",
+      "title1",
+      "art-12",
+      "Artículo 12. Registro de intervenciones técnicas."
+    ],
+    [
+      "BOE-A-2016-5530",
+      "title3",
+      "art-17",
+      "Artículo 17. Instrumentos testigo."
     ]
   ],
   "ubicaran": [

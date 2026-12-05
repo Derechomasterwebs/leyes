@@ -745,6 +745,24 @@ window.BOE_SEARCH_SHARDS["iv"] = {
       "title1",
       "art-7",
       "Artículo 7. Inversiones y gastos elegibles."
+    ],
+    [
+      "BOE-A-2017-913",
+      "title1",
+      "art-6-bis",
+      "Artículo 6 bis. Selección de los organismos de medición"
+    ],
+    [
+      "BOE-A-2016-3652",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2015-13207",
+      "title2",
+      "art-16",
+      "Artículo 16. Información para el público."
     ]
   ],
   "ive": [

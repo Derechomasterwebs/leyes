@@ -2827,6 +2827,12 @@ window.BOE_SEARCH_SHARDS["ay"] = {
       "title3",
       "art-48",
       "Artículo 48. Personal mínimo."
+    ],
+    [
+      "BOE-A-2015-14028",
+      "title4",
+      "art-9",
+      "Artículo 9. Requisitos que deben reunir las enfermeras "
     ]
   ],
   "ayudar": [
@@ -3225,6 +3231,12 @@ window.BOE_SEARCH_SHARDS["ay"] = {
       "title4",
       "articulo-sexto-modificacion-de-la-ley-45-1999-de-29-de-novie",
       "Artículo sexto. Modificación de la Ley 45/1999, de 29 d"
+    ],
+    [
+      "BOE-A-2017-1674",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-3-2013-de-20-",
+      "Artículo único. Modificación de la Ley Orgánica 3/2013,"
     ]
   ],
   "ayuntamiento": [
@@ -4661,6 +4673,12 @@ window.BOE_SEARCH_SHARDS["ay"] = {
       "title22",
       "art-466",
       "Art. 466."
+    ],
+    [
+      "BOE-A-2017-1674",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-3-2013-de-20-",
+      "Artículo único. Modificación de la Ley Orgánica 3/2013,"
     ]
   ],
   "ayudara": [

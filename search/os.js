@@ -5649,6 +5649,12 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title2",
       "art-11",
       "Artículo 11. Composición y funciones."
+    ],
+    [
+      "BOE-A-2016-5717",
+      "title3",
+      "art-6",
+      "Artículo 6. Fin de la condición de obra huérfana."
     ]
   ],
   "ostentando": [
@@ -5963,6 +5969,12 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title12",
       "art-79",
       "Artículo 79. De la segregación de las Demarcaciones."
+    ],
+    [
+      "BOE-A-2017-2313",
+      "title2",
+      "art-3",
+      "Artículo 3. Disposiciones generales sobre las empresas "
     ]
   ],
   "ostentaria": [
@@ -6623,6 +6635,12 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title3",
       "art-52",
       "Artículo 52. Acceso a las infraestructuras susceptibles"
+    ],
+    [
+      "BOE-A-2016-8429",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "oscilacion": [
@@ -6697,6 +6715,12 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title10",
       "art-51-bis",
       "Artículo 51 bis. Concepto de oro de inversión."
+    ],
+    [
+      "BOE-A-2015-13207",
+      "title2",
+      "art-10",
+      "Artículo 10. Requisitos para la coproducción."
     ]
   ],
   "osos": [
@@ -6731,6 +6755,12 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title2",
       "art-8",
       "Artículo 8. Retirada del reconocimiento."
+    ],
+    [
+      "BOE-A-2016-11132",
+      "title2",
+      "art-6",
+      "Artículo 6. Retirada del reconocimiento."
     ]
   ],
   "oscuridad": [
@@ -7027,6 +7057,12 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title1",
       "art-16",
       "Artículo 16. Equipos."
+    ],
+    [
+      "BOE-A-2016-8044",
+      "title1",
+      "art-3",
+      "Artículo 3. Documentos a adjuntar a la solicitud."
     ]
   ],
   "oseo": [

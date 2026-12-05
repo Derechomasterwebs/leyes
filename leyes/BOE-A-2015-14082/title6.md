@@ -1,0 +1,4 @@
+<!-- ART:art-31 -->
+# Artículo 31. Continuación del tratamiento con un medicamento sin autorización de comercialización en España después de terminado el ensayo.
+
+Toda continuación en la administración de un medicamento en investigación sin autorización de comercialización en España a los sujetos que han finalizado su participación en un ensayo clínico, en tanto no se comercialice de forma efectiva el medicamento en España para esas condiciones de uso, se regirá por las normas establecidas en el Real Decreto 1015/2009, de 19 de junio, por el que se regula la disponibilidad de medicamentos en situaciones especiales. El suministro de los citados medicamentos deberá ajustarse a lo establecido en el párrafo f) del artículo 39.3, si el promotor obtiene alguna información de la administración y el uso del citado medicamento en estas condiciones.

@@ -1239,6 +1239,12 @@ window.BOE_SEARCH_SHARDS["ic"] = {
       "title3",
       "art-11",
       "Artículo 11. Concesión directa de subvenciones para tit"
+    ],
+    [
+      "BOE-A-2015-13207",
+      "title2",
+      "art-6",
+      "Artículo 6. Calificación por edades."
     ]
   ],
   "icar": [
@@ -1761,6 +1767,14 @@ window.BOE_SEARCH_SHARDS["ic"] = {
       "title1",
       "articulo-quinto-modificacion-del-reglamento-tecnico-de-distr",
       "Artículo quinto. Modificación del Reglamento técnico de"
+    ]
+  ],
+  "ich": [
+    [
+      "BOE-A-2015-14082",
+      "title9",
+      "art-38",
+      "Artículo 38. Normas de buena práctica clínica."
     ]
   ]
 };

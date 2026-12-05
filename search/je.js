@@ -1791,6 +1791,18 @@ window.BOE_SEARCH_SHARDS["je"] = {
       "title2",
       "art-6",
       "Artículo 6. Campañas de sensibilización e información."
+    ],
+    [
+      "BOE-A-2017-1677",
+      "title3",
+      "art-24",
+      "Artículo 24. Obligaciones del interno."
+    ],
+    [
+      "BOE-A-2017-1677",
+      "title3",
+      "art-32",
+      "Artículo 32. Internos calificados de peligrosidad extre"
     ]
   ],
   "jerarquica": [
@@ -2249,6 +2261,12 @@ window.BOE_SEARCH_SHARDS["je"] = {
       "title2",
       "art-15",
       "Artículo 15. Puestos de colaboración."
+    ],
+    [
+      "BOE-A-2016-5530",
+      "title2",
+      "art-3",
+      "Artículo 3. Trazabilidad, exactitud e incertidumbre de "
     ]
   ],
   "jerarquicamente": [

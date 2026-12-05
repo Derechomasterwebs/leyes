@@ -694,5 +694,19 @@ window.BOE_SEARCH_SHARDS["eb"] = {
       "art-2-4",
       "Artículo 2. Definiciones."
     ]
+  ],
+  "ebc": [
+    [
+      "BOE-A-2016-11952",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones relativas a los productos y a "
+    ],
+    [
+      "BOE-A-2016-11952",
+      "title1",
+      "art-9",
+      "Artículo 9. Métodos analíticos."
+    ]
   ]
 };

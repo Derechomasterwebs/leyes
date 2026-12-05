@@ -842,5 +842,13 @@ window.BOE_SEARCH_SHARDS["ya"] = {
       "art-7",
       "Artículo 7. Condiciones de bienestar de las aves de cor"
     ]
+  ],
+  "yabuuchi": [
+    [
+      "BOE-A-2016-888",
+      "title1",
+      "art-4",
+      "Artículo 4. Producción de patata de siembra."
+    ]
   ]
 };

@@ -37,6 +37,12 @@ window.BOE_SEARCH_SHARDS["eg"] = {
       "title2",
       "art-10",
       "Artículo 10. De representación y defensa de la profesió"
+    ],
+    [
+      "BOE-A-2017-2063",
+      "title3",
+      "art-6",
+      "Artículo 6. Funciones."
     ]
   ],
   "egbcj": [

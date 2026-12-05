@@ -105,6 +105,12 @@ window.BOE_SEARCH_SHARDS["oa"] = {
       "title1",
       "art-2-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2017-2313",
+      "title10",
+      "art-172",
+      "Artículo 172. Regulación."
     ]
   ],
   "oamr": [

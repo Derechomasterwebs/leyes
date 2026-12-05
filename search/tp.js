@@ -192,5 +192,21 @@ window.BOE_SEARCH_SHARDS["tp"] = {
       "art-10",
       "Artículo 10. Inversiones elegibles."
     ]
+  ],
+  "tpa": [
+    [
+      "BOE-A-2016-11094",
+      "title1",
+      "articulo-unico-modificacion-del-real-decreto-216-2014-de-28-",
+      "Artículo único. Modificación del Real Decreto 216/2014,"
+    ]
+  ],
+  "tpu": [
+    [
+      "BOE-A-2016-11094",
+      "title1",
+      "articulo-unico-modificacion-del-real-decreto-216-2014-de-28-",
+      "Artículo único. Modificación del Real Decreto 216/2014,"
+    ]
   ]
 };

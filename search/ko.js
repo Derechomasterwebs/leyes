@@ -56,5 +56,13 @@ window.BOE_SEARCH_SHARDS["ko"] = {
       "art-4",
       "Artículo 4. Aceites vegetales comestibles."
     ]
+  ],
+  "kotthoff": [
+    [
+      "BOE-A-2016-888",
+      "title1",
+      "art-4",
+      "Artículo 4. Producción de patata de siembra."
+    ]
   ]
 };

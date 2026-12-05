@@ -897,6 +897,12 @@ window.BOE_SEARCH_SHARDS["gi"] = {
       "title4",
       "art-30",
       "Artículo 30. Obligaciones y derechos de los productores"
+    ],
+    [
+      "BOE-A-2017-1150",
+      "title3",
+      "art-6",
+      "Artículo 6. Supuestos en los que puede aprobarse un rég"
     ]
   ],
   "girada": [
@@ -1093,6 +1099,18 @@ window.BOE_SEARCH_SHARDS["gi"] = {
       "title4",
       "art-16",
       "Artículo 16. Capital asegurado."
+    ],
+    [
+      "BOE-A-2017-2313",
+      "title3",
+      "art-31",
+      "Artículo 31. Certificado de idoneidad y puesta en march"
+    ],
+    [
+      "BOE-A-2017-2313",
+      "title4",
+      "art-67",
+      "Artículo 67. Certificado de idoneidad y puesta en march"
     ]
   ],
   "gimnasio": [

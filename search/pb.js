@@ -40,5 +40,19 @@ window.BOE_SEARCH_SHARDS["pb"] = {
       "art-19",
       "Artículo 19. Suministro de información sobre la protecc"
     ]
+  ],
+  "pbtc": [
+    [
+      "BOE-A-2016-888",
+      "title1",
+      "art-3",
+      "Artículo 3. Categorías de patata de siembra."
+    ],
+    [
+      "BOE-A-2016-888",
+      "title1",
+      "art-4",
+      "Artículo 4. Producción de patata de siembra."
+    ]
   ]
 };

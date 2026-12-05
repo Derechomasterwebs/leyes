@@ -259,6 +259,24 @@ window.BOE_SEARCH_SHARDS["bd"] = {
       "title1",
       "art-9",
       "Artículo 9. Procedimiento de concesión."
+    ],
+    [
+      "BOE-A-2016-10461",
+      "title1",
+      "art-15",
+      "Artículo 15. Instrucción y resolución."
+    ],
+    [
+      "BOE-A-2016-10461",
+      "title1",
+      "art-21",
+      "Artículo 21. Transparencia de las ayudas."
+    ],
+    [
+      "BOE-A-2016-6166",
+      "title1",
+      "art-7",
+      "Artículo 7. Iniciación del procedimiento."
     ]
   ],
   "bda": [
